@@ -7,9 +7,10 @@ import SwiftUI
 /// `content/build_catalog.py`) and picks the day's word with the same rule as
 /// the first word of the app's daily feed, so it needs nothing from the app.
 ///
-/// It cannot read the language chosen in the app, so it follows the device:
-/// the words of the device's language when the app teaches it
-/// (`words_<code>.json`), English otherwise.
+/// The language learned and the widget's colour are chosen in the app, which
+/// shares them through the App Group's defaults. Until the member has opened
+/// the app (or if the App Group is missing), the widget follows the device's
+/// language and stays blue.
 
 struct DayWord: Decodable {
     let lemma: String
@@ -38,8 +39,11 @@ enum WidgetCatalog {
         return texts
     }()
 
+    /// Shared with the app. Keep in step with `WidgetSettings` in the app.
+    private static var shared: UserDefaults? { UserDefaults(suiteName: "group.com.vikstudios.bovary") }
+
     /// The device's language when the app teaches it, English otherwise.
-    static let language: String = {
+    static var deviceLanguage: String {
         let preferred = Locale.preferredLanguages.first ?? "en"
         var code = String(preferred.prefix(2))
         if code == "pt" {
@@ -50,50 +54,94 @@ enum WidgetCatalog {
             code = "he"
         }
         return texts[code] == nil ? "en" : code
-    }()
+    }
 
-    static let displayName: String = texts[language]?["name"] ?? "Word of the day"
-    static let heading: String = displayName.uppercased()
-    static let summary: String = texts[language]?["summary"] ?? "A new word every day, with its meaning."
+    /// The language chosen in the app, read again at every refresh.
+    static var language: String {
+        if let chosen = shared?.string(forKey: "widgetLanguage"), texts[chosen] != nil {
+            return chosen
+        }
+        return deviceLanguage
+    }
 
-    static let all: [DayWord] = {
+    /// The colour chosen in the app: an index into `WidgetPalette.colors`.
+    static var color: Int {
+        min(max(shared?.integer(forKey: "widgetColor") ?? 0, 0), WidgetPalette.colors.count - 1)
+    }
+
+    static func heading(for language: String) -> String {
+        (texts[language]?["name"] ?? "Word of the day").uppercased()
+    }
+
+    // The widget gallery is shown in the device's language.
+    static var displayName: String { texts[deviceLanguage]?["name"] ?? "Word of the day" }
+    static var summary: String { texts[deviceLanguage]?["summary"] ?? "A new word every day, with its meaning." }
+
+    static func words(for language: String) -> [DayWord] {
         guard let url = Bundle.main.url(forResource: language == "en" ? "words" : "words_\(language)",
                                         withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let words = try? JSONDecoder().decode([DayWord].self, from: data) else { return [] }
         return words
-    }()
+    }
 
     static let fallback = DayWord(lemma: "ephemeral", partOfSpeech: "adj.", definition: "Lasting for a very short time")
 
-    static func word(on date: Date) -> DayWord {
-        guard !all.isEmpty else { return fallback }
+    static func word(on date: Date, among words: [DayWord]) -> DayWord {
+        guard !words.isEmpty else { return fallback }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
-        return all[(day * 20) % all.count]
+        return words[(day * 20) % words.count]
     }
+
+    /// The entries for some days, with the settings as they are now.
+    static func entries(on dates: [Date]) -> [WordEntry] {
+        let code = language
+        let words = words(for: code)
+        let heading = heading(for: code)
+        let chosen = color
+        return dates.map {
+            WordEntry(date: $0, word: word(on: $0, among: words), heading: heading, color: chosen)
+        }
+    }
+}
+
+/// Background and text colours. Keep in step with `WidgetSettings.colors` in the app.
+enum WidgetPalette {
+    private static func rgb(_ hex: UInt32) -> Color {
+        Color(red: Double((hex >> 16) & 0xFF) / 255, green: Double((hex >> 8) & 0xFF) / 255,
+              blue: Double(hex & 0xFF) / 255)
+    }
+
+    private static let ink = rgb(0x1B1A2E)
+
+    static let colors: [(background: Color, text: Color)] = [
+        (rgb(0x0A5CFF), .white), (rgb(0xFFF8F4), ink), (rgb(0xF54B40), .white), (rgb(0xFAB128), ink),
+        (rgb(0xE4F06A), ink), (rgb(0x762C89), .white), (rgb(0x1F8A8C), .white), (rgb(0xF9A8D4), ink)
+    ]
 }
 
 struct WordEntry: TimelineEntry {
     let date: Date
     let word: DayWord
+    let heading: String
+    let color: Int
 }
 
 struct WordProvider: TimelineProvider {
     func placeholder(in context: Context) -> WordEntry {
-        WordEntry(date: Date(), word: WidgetCatalog.fallback)
+        WordEntry(date: Date(), word: WidgetCatalog.fallback, heading: "WORD OF THE DAY", color: 0)
     }
 
     func getSnapshot(in context: Context, completion: @escaping (WordEntry) -> Void) {
-        completion(WordEntry(date: Date(), word: WidgetCatalog.word(on: Date())))
+        completion(WidgetCatalog.entries(on: [Date()])[0])
     }
 
     /// One entry per day for the coming week, each starting at midnight.
     func getTimeline(in context: Context, completion: @escaping (Timeline<WordEntry>) -> Void) {
         let calendar = Calendar.current
         let today = calendar.startOfDay(for: Date())
-        let entries = (0..<7).compactMap { calendar.date(byAdding: .day, value: $0, to: today) }
-            .map { WordEntry(date: $0, word: WidgetCatalog.word(on: $0)) }
-        completion(Timeline(entries: entries, policy: .atEnd))
+        let days = (0..<7).compactMap { calendar.date(byAdding: .day, value: $0, to: today) }
+        completion(Timeline(entries: WidgetCatalog.entries(on: days), policy: .atEnd))
     }
 }
 
@@ -101,13 +149,13 @@ struct WordWidgetView: View {
     @Environment(\.widgetFamily) private var family
     let entry: WordEntry
 
-    private let blue = Color(red: 10 / 255, green: 92 / 255, blue: 1)
+    private var style: (background: Color, text: Color) { WidgetPalette.colors[entry.color] }
 
     var body: some View {
         content
             .containerBackground(for: .widget) {
                 if family == .systemSmall || family == .systemMedium {
-                    blue
+                    style.background
                 } else {
                     Color.clear
                 }
@@ -131,7 +179,7 @@ struct WordWidgetView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
         default:
             VStack(alignment: .leading, spacing: 6) {
-                Text(WidgetCatalog.heading)
+                Text(entry.heading)
                     .font(.system(size: 10, weight: .bold))
                     .tracking(1)
                     .opacity(0.8)
@@ -144,7 +192,7 @@ struct WordWidgetView: View {
                     .lineLimit(family == .systemMedium ? 3 : 4)
                 Spacer(minLength: 0)
             }
-            .foregroundStyle(.white)
+            .foregroundStyle(style.text)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }
     }

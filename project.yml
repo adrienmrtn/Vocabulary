@@ -25,6 +25,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.bovary
+        CODE_SIGN_ENTITLEMENTS: Bovary.entitlements
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Bovary
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
@@ -45,6 +46,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.bovary.widget
+        CODE_SIGN_ENTITLEMENTS: BovaryWidget.entitlements
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_FILE: BovaryWidgetInfo.plist
         INFOPLIST_KEY_CFBundleDisplayName: Bovary

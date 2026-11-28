@@ -149,7 +149,17 @@ code is written in English; `tr("...")` looks each text up in
 `Bovary/strings_<code>.json` (English text to translation), and a text with no
 translation is shown in English. A new language needs a case in `AppLanguage`
 (`Language.swift`), a `strings_<code>.json` and a `words_<code>.json`. The
-widget cannot read the app's choice, so it follows the device language.
+app tells its widget which language is learned.
+
+The widget's colour is chosen in the onboarding (the page after the widget
+preview) and under Profile, Home Screen widgets, which also explains how to
+add the widget: iOS lets only the member place it. The app and the widget
+share the language and the colour through the App Group
+`group.com.vikstudios.bovary` (`Bovary.entitlements`,
+`BovaryWidget.entitlements`, `WidgetSettings.swift`). The group must exist in
+the Apple Developer account and be enabled for both identifiers; without it
+the app does not sign, and a widget that cannot read it follows the device
+language and stays blue.
 
 In Supabase a word is identified by its language and its lemma together
 (`words.language`), so the same spelling can be a word in several languages.
