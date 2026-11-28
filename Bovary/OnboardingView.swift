@@ -20,6 +20,8 @@ enum OnboardingStep {
     case text(String)
     case offer
     case widgets
+    /// The widget's colour, and how to put it on the Home Screen.
+    case widgetColor
     case gift
     case reminder
     case splash
@@ -52,6 +54,7 @@ enum OnboardingStep {
                ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
                 "Personalized quizzes and games"]),
         .widgets,
+        .widgetColor,
         .notifications,
         .icon,
         .theme,
@@ -248,6 +251,14 @@ struct OnboardingView: View {
             OfferView(onContinue: next)
         case .widgets:
             WidgetPage(next: next)
+        case .widgetColor:
+            Scaffold(title: "Choose your widget's color", cta: "Continue", next: next) {
+                VStack(spacing: 28) {
+                    WidgetColorPicker()
+                    WidgetSteps()
+                }
+                .padding(.horizontal, 20)
+            }
         case .gift:
             GiftPage(next: next)
         case .reminder:
