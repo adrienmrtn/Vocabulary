@@ -96,11 +96,11 @@ enum WidgetCatalog {
     /// The entries for some days, with the settings as they are now.
     static func entries(on dates: [Date]) -> [WordEntry] {
         let code = language
-        let words = words(for: code)
-        let heading = heading(for: code)
+        let catalogue = words(for: code)
+        let title = heading(for: code)
         let chosen = color
         return dates.map {
-            WordEntry(date: $0, word: word(on: $0, among: words), heading: heading, color: chosen)
+            WordEntry(date: $0, word: word(on: $0, among: catalogue), heading: title, color: chosen)
         }
     }
 }
