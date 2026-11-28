@@ -34,5 +34,10 @@ const out = path.join(__dirname, '..', '..', 'fastlane', 'screenshots');
     console.log(code, '->', entry.locale);
   }
   await browser.close();
+  // Regional App Store languages the app has no catalogue of their own for take the nearest set.
+  const copies = { 'en-AU': 'en-US', 'en-CA': 'en-US', 'en-GB': 'en-US', 'es-MX': 'es-ES' };
+  for (const [to, from] of Object.entries(copies)) {
+    if (fs.existsSync(path.join(out, from))) fs.cpSync(path.join(out, from), path.join(out, to), { recursive: true });
+  }
   if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 })();
