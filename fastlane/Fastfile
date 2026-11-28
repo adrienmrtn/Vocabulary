@@ -10,11 +10,11 @@ platform :ios do
       is_key_content_base64: true
     )
 
-    # One folder per language the app teaches, named as App Store Connect names them
-    # (the same list as LOCALES in marketing/screenshots/build_data.py).
+    # One folder per App Store Connect language: the app's languages (LOCALES in
+    # marketing/screenshots/build_data.py) and the regional ones render.js copies.
     languages = %w[
-      ar-SA cs da de-DE el en-US es-ES fi fr-FR he hr hu it ja nl-NL no pl
-      pt-BR pt-PT ro ru sk sl-SI sv tr
+      ar-SA cs da de-DE el en-AU en-CA en-GB en-US es-ES es-MX fi fr-FR he hr hu
+      it ja nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr
     ]
 
     # Screenshots only: no binary, no texts, and nothing is sent for review.
@@ -30,5 +30,31 @@ platform :ios do
       run_precheck_before_submit: false,
       force: true
     )
+  end
+
+  desc "Set the app's name and subtitle in each language from fastlane/metadata/<locale>/name.txt and subtitle.txt"
+  lane :upload_names do
+    api_key = app_store_connect_api_key(
+      key_id: ENV.fetch("ASC_KEY_ID"),
+      issuer_id: ENV.fetch("ASC_ISSUER_ID"),
+      key_content: ENV.fetch("ASC_KEY_P8_BASE64"),
+      is_key_content_base64: true
+    )
+    Spaceship::ConnectAPI.token = Spaceship::ConnectAPI::Token.from(hash: api_key)
+
+    app = Spaceship::ConnectAPI::App.find(CredentialsManager::AppfileConfig.try_fetch_value(:app_identifier))
+    # Only the name and the subtitle are changed; every other text stays as it is.
+    app.fetch_edit_app_info.get_app_info_localizations.each do |localization|
+      changes = {}
+      { name: "name.txt", subtitle: "subtitle.txt" }.each do |field, file|
+        path = File.expand_path("metadata/#{localization.locale}/#{file}", __dir__)
+        next unless File.exist?(path)
+        text = File.read(path).strip
+        changes[field] = text unless text == localization.send(field)
+      end
+      next if changes.empty?
+      localization.update(attributes: changes)
+      UI.success("#{localization.locale}: #{changes.values.join(' | ')}")
+    end
   end
 end
