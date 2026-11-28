@@ -23,14 +23,6 @@ For _fastlane_ installation instructions, see [Installing _fastlane_](https://do
 
 Upload the screenshots in fastlane/screenshots to App Store Connect
 
-### ios upload_names
-
-```sh
-[bundle exec] fastlane ios upload_names
-```
-
-Set the app's name in each language from fastlane/metadata/<locale>/name.txt
-
 ----
 
 This README.md is auto-generated and will be re-generated every time [_fastlane_](https://fastlane.tools) is run.
