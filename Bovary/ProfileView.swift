@@ -42,7 +42,7 @@ struct ProfileView: View {
                         NavigationLink { VoiceScreen() } label: {
                             ProfileTile(title: "Voices", image: "tile_voices")
                         }
-                        NavigationLink { PlaceholderScreen(title: "Home Screen widgets") } label: {
+                        NavigationLink { WidgetScreen() } label: {
                             ProfileTile(title: "Home Screen widgets", image: "tile_widgets")
                         }
                         NavigationLink { ThemesScreen() } label: {

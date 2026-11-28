@@ -5,6 +5,8 @@ import UIKit
 struct BovaryApp: App {
     init() {
         Fonts.register()
+        // The widget shows the words of the language learned in the app.
+        WidgetSettings.setLanguage(Translations.language)
         Backend.shared.start()
         Subscriptions.shared.start()
     }

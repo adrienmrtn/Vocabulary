@@ -147,6 +147,7 @@ final class LanguageStore: ObservableObject {
         Translations.load(new)
         Catalog.reload()
         language = new
+        WidgetSettings.setLanguage(new)
         Backend.shared.languageChanged()
     }
 }

@@ -285,6 +285,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
+				CODE_SIGN_ENTITLEMENTS = Bovary.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -312,6 +313,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
+				CODE_SIGN_ENTITLEMENTS = Bovary.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -334,6 +336,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
+				CODE_SIGN_ENTITLEMENTS = BovaryWidget.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -357,6 +360,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
+				CODE_SIGN_ENTITLEMENTS = BovaryWidget.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
