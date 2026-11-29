@@ -188,7 +188,12 @@ wrongly for some numbers.
   count and four reviews) in debug and TestFlight builds only. Replace it with real figures
   in `SocialProof` (`Motion.swift`) before release; an App Store build shows none.
 
-- Sign in with Apple and Google: the account is anonymous for now.
+- **Sign in with Apple and Google is written but not switched on.** The app
+  signs in natively with Apple and through Supabase's web flow with Google
+  (`Backend.signIn(with:)`), and Settings can sign out or delete the account.
+  It needs the "Sign in with Apple" capability on the app identifier, both
+  providers enabled in Supabase with `bovary://login-callback` among the
+  redirect URLs, and the migration `delete_account` applied.
 - Subscriptions are wired to RevenueCat, but no purchase has been tested yet:
   the products still await Apple's review screenshot and the Paid Apps agreement.
 - The paywall's Terms and Privacy links lead nowhere yet.

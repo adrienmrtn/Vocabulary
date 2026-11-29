@@ -431,16 +431,7 @@ struct SettingsScreen: View {
                 NavigationLink(tr("Themes")) { ThemesScreen() }
                 NavigationLink(tr("App icon")) { IconScreen() }
             }
-            Section {
-                Text(tr(Backend.shared.signedIn
-                     ? "Your progress is backed up."
-                     : "Your progress is saved on this device only."))
-                    .foregroundStyle(Color.muted)
-            } header: {
-                Text(tr("Account"))
-            } footer: {
-                Text(tr("Sign in with Apple or Google is coming, to keep your progress across devices."))
-            }
+            AccountSection()
             Section {
                 Button(tr("Replay the onboarding")) {
                     Haptics.tap()
@@ -459,5 +450,69 @@ struct SettingsScreen: View {
             Haptics.page()
         }
         .onDisappear { store.setName(name) }
+    }
+}
+
+/// Sign in with Apple or Google, or sign out and delete the account.
+private struct AccountSection: View {
+    @State private var hasAccount = Backend.shared.hasAccount
+    @State private var email = Backend.shared.accountEmail
+    @State private var busy = false
+    @State private var failed = false
+    @State private var confirmingDelete = false
+
+    var body: some View {
+        Section {
+            if hasAccount {
+                Text(email.map { tr("Signed in as %@", $0) } ?? tr("Your progress is backed up."))
+                    .foregroundStyle(Color.muted)
+                Button(tr("Sign out")) {
+                    run { await Backend.shared.signOut() }
+                }
+                Button(tr("Delete account"), role: .destructive) {
+                    confirmingDelete = true
+                }
+            } else {
+                Button(tr("Continue with Apple")) {
+                    run { try await Backend.shared.signIn(with: .apple) }
+                }
+                Button(tr("Continue with Google")) {
+                    run { try await Backend.shared.signIn(with: .google) }
+                }
+            }
+        } header: {
+            Text(tr("Account"))
+        } footer: {
+            if !hasAccount {
+                Text(tr("Sign in to find your progress on all your devices."))
+            }
+        }
+        .disabled(busy)
+        .alert(tr("Sign-in failed. Please try again."), isPresented: $failed) {
+            Button(tr("OK"), role: .cancel) {}
+        }
+        .alert(tr("Delete account"), isPresented: $confirmingDelete) {
+            Button(tr("Delete"), role: .destructive) {
+                run { try await Backend.shared.deleteAccount() }
+            }
+            Button(tr("Cancel"), role: .cancel) {}
+        } message: {
+            Text(tr("This erases your backed-up progress and cannot be undone."))
+        }
+    }
+
+    private func run(_ action: @escaping () async throws -> Void) {
+        Haptics.tap()
+        busy = true
+        Task { @MainActor in
+            do {
+                try await action()
+            } catch {
+                failed = !Backend.isCancellation(error)
+            }
+            hasAccount = Backend.shared.hasAccount
+            email = Backend.shared.accountEmail
+            busy = false
+        }
     }
 }
