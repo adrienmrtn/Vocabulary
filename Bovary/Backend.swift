@@ -1,5 +1,8 @@
+import AuthenticationServices
+import CryptoKit
 import Foundation
 import Supabase
+import UIKit
 
 /// The link to Supabase: the word catalogue, a silent anonymous account, and
 /// the backup of the member's data. Every call fails quietly, because the app
@@ -15,6 +18,18 @@ final class Backend {
 
     private(set) var signedIn = false
     private var pending: Task<Void, Never>?
+    private var appleSignIn: AppleSignIn?
+
+    /// True once the member has signed in with Apple or Google.
+    var hasAccount: Bool {
+        guard let user = client.auth.currentSession?.user else { return false }
+        return !user.isAnonymous
+    }
+
+    /// The address of the member's account, when the provider shared one.
+    var accountEmail: String? {
+        hasAccount ? client.auth.currentSession?.user.email : nil
+    }
 
     private init() {}
 
@@ -70,6 +85,70 @@ final class Backend {
         }
     }
 
+    // MARK: - Apple and Google
+
+    enum Provider {
+        case apple, google
+    }
+
+    /// Sign in with the member's own account. The account then holds the
+    /// progress: what it already has wins over this device, and a new account
+    /// receives what is on the device.
+    ///
+    /// Apple uses the system sheet and hands its identity token to Supabase.
+    /// Google opens Supabase's web sign-in and comes back through the
+    /// "bovary://login-callback" address, which must be in the project's
+    /// redirect URLs.
+    func signIn(with provider: Provider) async throws {
+        switch provider {
+        case .apple:
+            let helper = AppleSignIn()
+            appleSignIn = helper
+            defer { appleSignIn = nil }
+            let credential = try await helper.run()
+            _ = try await client.auth.signInWithIdToken(
+                credentials: OpenIDConnectCredentials(provider: .apple, idToken: credential.token,
+                                                      nonce: credential.nonce))
+        case .google:
+            _ = try await client.auth.signInWithOAuth(provider: .google,
+                                                      redirectTo: URL(string: "bovary://login-callback"))
+        }
+        signedIn = true
+        do {
+            let remote: UserState = try await client.rpc("get_user_state").execute().value
+            if remote.isEmpty {
+                await push()
+            } else {
+                await MainActor.run { UserStore.shared.adopt(remote) }
+            }
+        } catch {
+            // The next change retries.
+        }
+    }
+
+    /// The member closed the sheet: nothing to report.
+    static func isCancellation(_ error: Error) -> Bool {
+        if let error = error as? ASAuthorizationError, error.code == .canceled { return true }
+        if let error = error as? ASWebAuthenticationSessionError, error.code == .canceledLogin { return true }
+        return error is CancellationError
+    }
+
+    /// Back to an anonymous account. What is on the device stays on the device.
+    func signOut() async {
+        try? await client.auth.signOut()
+        signedIn = false
+        await signIn()
+    }
+
+    /// Erase the account and everything backed up under it (the database
+    /// function `delete_account`), then carry on anonymously.
+    func deleteAccount() async throws {
+        try await client.rpc("delete_account").execute()
+        try? await client.auth.signOut()
+        signedIn = false
+        await signIn()
+    }
+
     /// A fresh install takes the server's copy; otherwise the device wins.
     private func firstSync() async {
         guard signedIn else { return }
@@ -109,4 +188,50 @@ final class Backend {
 
 private struct SyncParameters: Encodable {
     let state: UserState
+}
+
+/// Runs the system's "Sign in with Apple" sheet and returns the identity token
+/// with the nonce it was issued for, which Supabase checks.
+final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
+                         ASAuthorizationControllerPresentationContextProviding {
+    struct Missing: Error {}
+
+    private var continuation: CheckedContinuation<(token: String, nonce: String), Error>?
+    private var nonce = ""
+
+    func run() async throws -> (token: String, nonce: String) {
+        nonce = UUID().uuidString + UUID().uuidString
+        let request = ASAuthorizationAppleIDProvider().createRequest()
+        request.requestedScopes = [.email, .fullName]
+        request.nonce = SHA256.hash(data: Data(nonce.utf8)).map { String(format: "%02x", $0) }.joined()
+        let controller = ASAuthorizationController(authorizationRequests: [request])
+        controller.delegate = self
+        controller.presentationContextProvider = self
+        return try await withCheckedThrowingContinuation { continuation in
+            self.continuation = continuation
+            controller.performRequests()
+        }
+    }
+
+    func authorizationController(controller: ASAuthorizationController,
+                                 didCompleteWithAuthorization authorization: ASAuthorization) {
+        if let credential = authorization.credential as? ASAuthorizationAppleIDCredential,
+           let data = credential.identityToken,
+           let token = String(data: data, encoding: .utf8) {
+            continuation?.resume(returning: (token, nonce))
+        } else {
+            continuation?.resume(throwing: Missing())
+        }
+        continuation = nil
+    }
+
+    func authorizationController(controller: ASAuthorizationController, didCompleteWithError error: Error) {
+        continuation?.resume(throwing: error)
+        continuation = nil
+    }
+
+    func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor {
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        return scenes.compactMap(\.keyWindow).first ?? ASPresentationAnchor()
+    }
 }

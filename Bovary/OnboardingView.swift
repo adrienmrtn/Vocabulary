@@ -452,7 +452,24 @@ private struct RatingPage: View {
 /// Offers to keep progress under an account, and always lets the member go on without one.
 private struct AccountPage: View {
     let next: () -> Void
-    @State private var notReady = false
+    @State private var failed = false
+    @State private var busy = false
+
+    private func signIn(_ provider: Backend.Provider) {
+        Haptics.tap()
+        guard !busy else { return }
+        busy = true
+        Task { @MainActor in
+            do {
+                try await Backend.shared.signIn(with: provider)
+                busy = false
+                next()
+            } catch {
+                busy = false
+                failed = !Backend.isCancellation(error)
+            }
+        }
+    }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -472,8 +489,7 @@ private struct AccountPage: View {
             Spacer(minLength: 12)
             VStack(spacing: 10) {
                 Button {
-                    Haptics.tap()
-                    notReady = true
+                    signIn(.apple)
                 } label: {
                     Text(tr("Continue with Apple"))
                         .font(.system(size: 17, weight: .semibold))
@@ -483,8 +499,7 @@ private struct AccountPage: View {
                         .background(Capsule().fill(Color.ink))
                 }
                 Button {
-                    Haptics.tap()
-                    notReady = true
+                    signIn(.google)
                 } label: {
                     Text(tr("Continue with Google"))
                         .font(.system(size: 17, weight: .semibold))
@@ -504,10 +519,10 @@ private struct AccountPage: View {
         }
         .padding(.horizontal, 16)
         .padding(.bottom, 12)
-        // Sign in with Apple and Google need the app identifier and the providers
-        // set up first. Until then both buttons say so and the flow carries on.
-        .alert(tr("Sign-in is not set up yet"), isPresented: $notReady) {
+        .disabled(busy)
+        .alert(tr("Sign-in failed. Please try again."), isPresented: $failed) {
             Button(tr("Continue without an account")) { next() }
+            Button(tr("Cancel"), role: .cancel) {}
         } message: {
             Text(tr("Your progress is still saved on this device."))
         }
