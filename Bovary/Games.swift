@@ -319,20 +319,14 @@ struct GameView: View {
                 Button {
                     choose(option)
                 } label: {
-                    HStack {
-                        Text(tr(option)).font(.system(size: 17, weight: .medium))
-                        Spacer()
+                    ChoicePill(text: tr(option), fill: fill(for: option, in: question),
+                               stroke: stroke(for: option, in: question)) {
                         if picked != nil && option == question.answer {
                             Image(systemName: "checkmark.circle.fill").foregroundStyle(good)
                         } else if picked == option {
                             Image(systemName: "xmark.circle.fill").foregroundStyle(bad)
                         }
                     }
-                    .foregroundStyle(Color.ink)
-                    .padding(.horizontal, 20)
-                    .frame(height: 56)
-                    .background(Capsule().fill(fill(for: option, in: question)))
-                    .overlay(Capsule().stroke(stroke(for: option, in: question), lineWidth: 1.5))
                 }
                 .disabled(picked != nil)
             }

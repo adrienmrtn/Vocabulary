@@ -10,18 +10,22 @@ enum OnboardingStep {
     case choice(title: String, subtitle: String?, options: [String], multiple: Bool, noneOption: String?)
     case art(image: String, title: String)
     case name
+    /// How many words a week, from 10 to 50, on a slider.
+    case weeklyGoal
     case yearly
     case streak
     case notifications
     case icon
     case theme
-    case voice
     case wordCard
     case text(String)
     case offer
     case widgets
     /// The widget's colour, and how to put it on the Home Screen.
     case widgetColor
+    /// What a richer vocabulary brings, then why Bovary exists. Both are written out word by word.
+    case benefits
+    case manifesto
     case gift
     case reminder
     case splash
@@ -46,8 +50,7 @@ enum OnboardingStep {
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"]),
         .single("Which option represents you best?", ["Female", "Male", "Other", "Prefer not to say"]),
         .name,
-        .single("How many words do you want to learn per week?",
-                ["10 words a week", "30 words a week", "50 words a week"]),
+        .weeklyGoal,
         .yearly,
         .streak,
         .multi("What would help make learning a daily habit?",
@@ -58,7 +61,6 @@ enum OnboardingStep {
         .notifications,
         .icon,
         .theme,
-        .voice,
         .multi("Which topics are you interested in?", ["Society", "Human body", "Emotions", "Business", "Other"]),
         .multi("What drives your curiosity?",
                ["Breaking out of my bubble", "Knowing more than others", "I'm a lifelong learner"]),
@@ -82,6 +84,8 @@ enum OnboardingStep {
         .profile,
         .rating,
         .account,
+        .benefits,
+        .manifesto,
         .gift,
         .reminder,
         .offer,
@@ -97,6 +101,7 @@ struct OnboardingView: View {
     @State private var index = 0
     @State private var answers: [Int: Set<Int>] = [:]
     @State private var name = ""
+    @State private var weekly = WeeklyGoal.standard
 
     private let steps = OnboardingStep.flow
 
@@ -153,6 +158,8 @@ struct OnboardingView: View {
             if !name.trimmingCharacters(in: .whitespaces).isEmpty {
                 UserStore.shared.setName(name)
             }
+        case .weeklyGoal:
+            UserStore.shared.setOnboarding(WeeklyGoal.question, answers: ["\(weekly)"])
         case .icon:
             AppIcon.apply(character: UserDefaults.standard.integer(forKey: "iconCharacter"),
                           background: UserDefaults.standard.integer(forKey: "iconBackground"))
@@ -195,6 +202,8 @@ struct OnboardingView: View {
                     .background(Capsule().fill(Color.white))
                     .overlay(Capsule().strokeBorder(Color.line, lineWidth: 1.5))
             }
+        case .weeklyGoal:
+            WeeklyGoalPage(weekly: $weekly, next: next)
         case .yearly:
             YearPage(next: next)
         case .streak:
@@ -218,10 +227,6 @@ struct OnboardingView: View {
             Scaffold(title: "Which theme would you like to start with?", cta: "Continue", next: next) {
                 ThemeGrid()
                     .padding(.top, 30)
-            }
-        case .voice:
-            Scaffold(title: "Choose a voice to pronounce words", cta: "Save voice selection", next: next) {
-                VoiceList()
             }
         case .wordCard:
             DeckPage(next: next)
@@ -259,6 +264,10 @@ struct OnboardingView: View {
                 }
                 .padding(.horizontal, 20)
             }
+        case .benefits:
+            BenefitsPage(next: next)
+        case .manifesto:
+            ManifestoPage(next: next)
         case .gift:
             GiftPage(next: next)
         case .reminder:
@@ -557,6 +566,8 @@ private struct ChoicePage: View {
                     if let subtitle {
                         Text(tr(subtitle))
                             .font(.system(size: 15))
+                            .multilineTextAlignment(.center)
+                            .padding(.horizontal, 12)
                             .padding(.bottom, 8)
                     }
                     ForEach(options.indices, id: \.self) { index in
@@ -591,20 +602,10 @@ private struct ChoicePage: View {
                 }
             }
         } label: {
-            HStack {
-                Text(tr(options[index])).font(.system(size: 16, weight: .medium))
-                Spacer()
-                Image(systemName: on ? (multiple ? "checkmark.circle.fill" : "largecircle.fill.circle") : "circle")
-                    .font(.system(size: 22))
-                    .foregroundStyle(on ? Color.brandBlue : Color(hex: 0x8A8390))
+            ChoicePill(text: tr(options[index]), fill: on ? Color.blueTint : Color.white,
+                       stroke: on ? Color.brandBlue : Color.line, strokeWidth: on ? 2 : 1.5) {
+                ChoiceMark(on: on, multiple: multiple)
             }
-            .foregroundStyle(Color.ink)
-            .padding(.leading, 20)
-            .padding(.trailing, 16)
-            .frame(height: 56)
-            .background(Capsule().fill(on ? Color.blueTint : Color.white))
-            // Drawn inside the edge: a stroke centred on it is cut off by the scroll view.
-            .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: on ? 2 : 1.5))
         }
     }
 }

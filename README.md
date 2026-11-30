@@ -19,15 +19,18 @@ then `xcodegen generate`).
 
 ## What is in this first version
 
-- **Onboarding**: 35 pages driven by one list in `OnboardingView.swift`, with a
+- **Onboarding**: 36 pages driven by one list in `OnboardingView.swift`, with a
   progress bar. No question can be skipped: an answer is chosen, then confirmed
   with Continue. Pages cross-fade with a slight rise; there is no swipe, and
   every page change, choice and button fires a haptic. The pages with an
   animation of their own are in `OnboardingPages.swift`: word cards dealt on
-  the welcome page, a year of words that fills square by square, an iPhone
+  the welcome page, a glass slider for the weekly goal (10 to 50 words), a
+  year of words that fills square by square, an iPhone
   showing the widget then the Lock Screen, a pile of word cards, a timed
-  loading page, the profile built from the answers, a gift that opens
-  onto the free trial, and the trial reminder written word by word.
+  loading page, the profile built from the answers, what a richer vocabulary
+  brings and why Bovary exists (both written word by word), a gift that opens
+  onto the free trial, and the trial reminder written word by word. Every list
+  of choices uses the same row, `ChoicePill` in `Theme.swift`.
 - **Tabs**: a native tab bar with Words, Topics, Practice, Stats and Profile.
   Topics, Practice, Stats and Profile use native navigation bars with large
   Alegreya titles; Topics has native search. Alegreya (SIL Open Font License) is
