@@ -13,6 +13,33 @@ private func pause(_ seconds: Double) async -> Bool {
     }
 }
 
+/// A sentence of which only the first `shown` words can be seen. The others
+/// already hold their place, so nothing moves while it is written out.
+private func written(_ words: [String], shown: Int) -> Text {
+    words.enumerated().reduce(Text(verbatim: "")) { text, item in
+        text + Text(verbatim: item.element + " ")
+            .foregroundColor(Color.ink.opacity(item.offset < shown ? 1 : 0))
+    }
+}
+
+private func split(_ sentence: String) -> [String] {
+    sentence.split(separator: " ").map(String.init)
+}
+
+/// The weekly goal: any number of words from 10 to 50, chosen on a slider.
+enum WeeklyGoal {
+    static let question = "How many words do you want to learn per week?"
+    static let range = 10...50
+    static let standard = 30
+
+    /// What the member chose, or the standard goal before they have.
+    static var current: Int {
+        let answer = UserStore.shared.state.onboarding[question]?.first ?? ""
+        guard let number = Int(answer.prefix { $0.isNumber }) else { return standard }
+        return min(max(number, range.lowerBound), range.upperBound)
+    }
+}
+
 // MARK: - Welcome
 
 /// The first page: words of the day dealt one after the other, each with a tap.
@@ -107,6 +134,188 @@ private struct DayCard: View {
     }
 }
 
+// MARK: - Weekly goal
+
+/// How many words a week. The number follows the slider as it moves.
+struct WeeklyGoalPage: View {
+    @Binding var weekly: Int
+    let next: () -> Void
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Spacer(minLength: 12)
+            FloatingArt(name: "onb_goal", size: 110)
+            Text(tr(WeeklyGoal.question))
+                .font(.serif(28))
+                .multilineTextAlignment(.center)
+                .padding(.horizontal, 12)
+                .padding(.top, 18)
+                .rise(0.05)
+            VStack(spacing: 0) {
+                Text(verbatim: "\(weekly)")
+                    .font(.serif(76))
+                    .foregroundStyle(Color.brandBlue)
+                    .monospacedDigit()
+                    .contentTransition(.numericText(value: Double(weekly)))
+                    .animation(.snappy(duration: 0.18), value: weekly)
+                Text(tr("words\na week").replacingOccurrences(of: "\n", with: " "))
+                    .font(.system(size: 16, weight: .medium))
+                    .foregroundStyle(Color.muted)
+                GlassSlider(value: $weekly, range: WeeklyGoal.range)
+                    .padding(.top, 22)
+                HStack {
+                    Text(verbatim: "\(WeeklyGoal.range.lowerBound)")
+                    Spacer()
+                    Text(verbatim: "\(WeeklyGoal.range.upperBound)")
+                }
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(Color.muted)
+                .padding(.horizontal, 10)
+                .padding(.top, 8)
+                .accessibilityHidden(true)
+            }
+            .padding(.horizontal, 18)
+            .padding(.top, 14)
+            .padding(.bottom, 16)
+            .background(GlassPanel())
+            .padding(.top, 26)
+            .rise(0.15)
+            Spacer(minLength: 12)
+            PrimaryButton(title: "Continue", action: next)
+        }
+        .padding(.horizontal, 16)
+        .padding(.bottom, 12)
+    }
+}
+
+/// Frosted glass over two soft lights, so there is something for it to blur.
+private struct GlassPanel: View {
+    private let shape = RoundedRectangle(cornerRadius: 32, style: .continuous)
+
+    var body: some View {
+        ZStack {
+            Circle()
+                .fill(Color.brandBlue.opacity(0.42))
+                .frame(width: 190, height: 190)
+                .blur(radius: 46)
+                .offset(x: -96, y: -34)
+            Circle()
+                .fill(Color(hex: 0xFF9E6B).opacity(0.5))
+                .frame(width: 170, height: 170)
+                .blur(radius: 46)
+                .offset(x: 104, y: 44)
+            shape.fill(.ultraThinMaterial)
+            shape.fill(Color.white.opacity(0.28))
+            shape.strokeBorder(
+                LinearGradient(colors: [Color.white, Color.white.opacity(0.25)],
+                               startPoint: .topLeading, endPoint: .bottomTrailing),
+                lineWidth: 1.5
+            )
+        }
+        .shadow(color: Color.ink.opacity(0.08), radius: 20, y: 12)
+        .accessibilityHidden(true)
+    }
+}
+
+/// A glass slider for whole numbers. The thumb follows the finger exactly, from
+/// left to right in every language; the value is the nearest number, with a
+/// tick each time it changes.
+private struct GlassSlider: View {
+    @Binding var value: Int
+    let range: ClosedRange<Int>
+
+    /// Where the thumb is, from 0 at the left to 1 at the right.
+    @State private var position: CGFloat
+    @State private var dragging = false
+
+    private let height: CGFloat = 64
+    private let thumb: CGFloat = 52
+    private let inset: CGFloat = 6
+
+    init(value: Binding<Int>, range: ClosedRange<Int>) {
+        _value = value
+        self.range = range
+        _position = State(initialValue: Self.place(of: value.wrappedValue, in: range))
+    }
+
+    private static func place(of value: Int, in range: ClosedRange<Int>) -> CGFloat {
+        CGFloat(value - range.lowerBound) / CGFloat(max(range.upperBound - range.lowerBound, 1))
+    }
+
+    var body: some View {
+        GeometryReader { proxy in
+            let travel = max(proxy.size.width - thumb - inset * 2, 1)
+            let x = inset + travel * position
+            ZStack(alignment: .leading) {
+                Capsule().fill(.ultraThinMaterial)
+                Capsule().fill(Color.white.opacity(0.35))
+                // The filled part wraps the thumb.
+                Capsule()
+                    .fill(LinearGradient(colors: [Color(hex: 0x7FAAFF), Color.brandBlue],
+                                         startPoint: .leading, endPoint: .trailing))
+                    .frame(width: x + thumb + inset)
+                    .shadow(color: Color.brandBlue.opacity(0.35), radius: 10, y: 4)
+                Capsule()
+                    .strokeBorder(
+                        LinearGradient(colors: [Color.white, Color.white.opacity(0.3)],
+                                       startPoint: .top, endPoint: .bottom),
+                        lineWidth: 1.5
+                    )
+                Circle()
+                    .fill(Color.white)
+                    .overlay(
+                        Circle().fill(LinearGradient(colors: [Color.white, Color(hex: 0xE3ECFF)],
+                                                     startPoint: .top, endPoint: .bottom))
+                    )
+                    .overlay(
+                        Image(systemName: "arrow.left.and.right")
+                            .font(.system(size: 15, weight: .bold))
+                            .foregroundStyle(Color.brandBlue)
+                    )
+                    .frame(width: thumb, height: thumb)
+                    .shadow(color: Color.ink.opacity(0.22), radius: dragging ? 10 : 6, y: 3)
+                    .scaleEffect(dragging ? 1.08 : 1)
+                    .offset(x: x)
+            }
+            .contentShape(Capsule())
+            .gesture(
+                DragGesture(minimumDistance: 0)
+                    .onChanged { drag in
+                        let spot = min(max((drag.location.x - inset - thumb / 2) / travel, 0), 1)
+                        withAnimation(.interactiveSpring(response: 0.18, dampingFraction: 0.86)) {
+                            position = spot
+                            dragging = true
+                        }
+                        let span = CGFloat(range.upperBound - range.lowerBound)
+                        let number = range.lowerBound + Int((spot * span).rounded())
+                        if number != value {
+                            value = number
+                            Haptics.select()
+                        }
+                    }
+                    .onEnded { _ in
+                        // Settle on the exact place of the number that was chosen.
+                        withAnimation(.spring(response: 0.3, dampingFraction: 0.75)) {
+                            position = Self.place(of: value, in: range)
+                            dragging = false
+                        }
+                    }
+            )
+        }
+        .frame(height: height)
+        .environment(\.layoutDirection, .leftToRight)
+        .accessibilityElement()
+        .accessibilityLabel(tr(WeeklyGoal.question))
+        .accessibilityValue("\(value)")
+        .accessibilityAdjustableAction { direction in
+            let step = direction == .increment ? 5 : -5
+            let number = min(max(value + step, range.lowerBound), range.upperBound)
+            value = number
+            position = Self.place(of: number, in: range)
+        }
+    }
+}
+
 // MARK: - A year of words
 
 /// Turns the weekly goal into a year: a number that counts up and a field of
@@ -116,10 +325,7 @@ struct YearPage: View {
     @State private var filled = 0
     @State private var finished = false
 
-    private let weekly: Int = {
-        let answer = UserStore.shared.state.onboarding["How many words do you want to learn per week?"]?.first ?? ""
-        return Int(answer.prefix { $0.isNumber }) ?? 30
-    }()
+    private let weekly = WeeklyGoal.current
 
     private var total: Int { weekly * 52 }
     private var squares: Int { total / 20 }
@@ -678,10 +884,7 @@ struct ProfilePage: View {
         known.score < 10 ? 0 : (known.score < 22 ? 1 : 2)
     }
 
-    private var weekly: Int {
-        let answer = answers["How many words do you want to learn per week?"]?.first ?? ""
-        return Int(answer.prefix { $0.isNumber }) ?? 30
-    }
+    private let weekly = WeeklyGoal.current
 
     private var topics: [String] { answers["Which topics are you interested in?"] ?? [] }
     private var focus: [String] { answers["Where does your vocabulary feel weakest?"] ?? [] }
@@ -744,29 +947,37 @@ struct ProfilePage: View {
                 }
                 Spacer(minLength: 0)
             }
-            ZStack(alignment: .bottom) {
-                DialArc(fraction: 1)
-                    .stroke(Color.white.opacity(0.22), style: StrokeStyle(lineWidth: 14, lineCap: .round))
-                DialArc(fraction: phase >= 1 ? max(0.06, Double(known.score) / 36) : 0)
-                    .stroke(Color(hex: 0xFFD84A), style: StrokeStyle(lineWidth: 14, lineCap: .round))
-                    .animation(.spring(response: 1.2, dampingFraction: 0.75).delay(0.3), value: phase)
-                VStack(spacing: 2) {
+            VStack(spacing: 6) {
+                ZStack(alignment: .bottom) {
+                    DialArc(fraction: 1)
+                        .stroke(Color.white.opacity(0.22), style: StrokeStyle(lineWidth: 14, lineCap: .round))
+                    DialArc(fraction: phase >= 1 ? max(0.06, Double(known.score) / 36) : 0)
+                        .stroke(Color(hex: 0xFFD84A), style: StrokeStyle(lineWidth: 14, lineCap: .round))
+                        .animation(.spring(response: 1.2, dampingFraction: 0.75).delay(0.3), value: phase)
+                    // Narrower than the inside of the arc at this height, in any language.
                     Text(tr(Self.levels[level]))
                         .font(.serif(30))
-                    Text(tr("%@ of 18 test words known", "\(known.count)"))
-                        .font(.system(size: 13))
-                        .opacity(0.8)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.5)
+                        .frame(width: 150)
+                        .padding(.bottom, 6)
                 }
+                .frame(width: 236, height: 126)
+                HStack {
+                    Text(tr("Beginner"))
+                    Spacer(minLength: 8)
+                    Text(tr("Advanced"))
+                }
+                .font(.system(size: 11, weight: .semibold))
+                .lineLimit(1)
+                .opacity(0.7)
+                .frame(width: 236)
             }
-            .frame(width: 236, height: 126)
-            HStack {
-                Text(tr("Beginner"))
-                Spacer()
-                Text(tr("Advanced"))
-            }
-            .font(.system(size: 11, weight: .semibold))
-            .opacity(0.7)
-            .frame(width: 262)
+            Text(tr("%@ of 18 test words known", "\(known.count)"))
+                .font(.system(size: 14, weight: .medium))
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .opacity(0.85)
         }
         .foregroundStyle(.white)
         .padding(20)
@@ -891,6 +1102,165 @@ private struct DialArc: Shape {
                     startAngle: .degrees(180), endAngle: .degrees(180 + 180 * min(max(fraction, 0), 1)),
                     clockwise: false)
         return path
+    }
+}
+
+// MARK: - Why words matter
+
+/// What a richer vocabulary brings: a title, then five benefits, all written
+/// out one word at a time. A tap finishes the writing at once.
+struct BenefitsPage: View {
+    let next: () -> Void
+    @State private var shown = 0
+    @State private var finished = false
+
+    private let title = split(tr("Learning new words every day helps you"))
+    private let benefits: [(symbol: String, words: [String])] = [
+        ("sparkles", split(tr("Think more clearly"))),
+        ("globe", split(tr("Understand your culture better"))),
+        ("heart.fill", split(tr("Put your emotions into words"))),
+        ("person.2.fill", split(tr("Feel more confident in conversations"))),
+        ("quote.bubble.fill", split(tr("Speak more eloquently")))
+    ]
+
+    /// How many words come before a given benefit.
+    private func start(_ index: Int) -> Int {
+        benefits.prefix(index).reduce(title.count) { $0 + $1.words.count }
+    }
+
+    private var total: Int { start(benefits.count) }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Spacer(minLength: 12)
+            written(title, shown: shown)
+                .font(.serif(30))
+                .multilineTextAlignment(.center)
+                .padding(.horizontal, 12)
+                .accessibilityLabel(title.joined(separator: " "))
+            VStack(spacing: 10) {
+                ForEach(benefits.indices, id: \.self) { index in
+                    HStack(spacing: 14) {
+                        Image(systemName: benefits[index].symbol)
+                            .font(.system(size: 16, weight: .semibold))
+                            .foregroundStyle(Color.brandBlue)
+                            .frame(width: 38, height: 38)
+                            .background(Circle().fill(Color.blueTint))
+                        written(benefits[index].words, shown: shown - start(index))
+                            .font(.system(size: 17, weight: .semibold))
+                            .multilineTextAlignment(.leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .accessibilityLabel(benefits[index].words.joined(separator: " "))
+                    }
+                    .padding(.leading, 10)
+                    .padding(.trailing, 18)
+                    .padding(.vertical, 9)
+                    .frame(minHeight: 56)
+                    .background(RoundedRectangle(cornerRadius: 28).fill(Color.white))
+                    .overlay(RoundedRectangle(cornerRadius: 28).strokeBorder(Color.line, lineWidth: 1.5))
+                    .reveal(shown > start(index))
+                }
+            }
+            .padding(.top, 30)
+            Spacer(minLength: 12)
+            PrimaryButton(title: "Continue", enabled: finished, action: next)
+                .reveal(finished)
+        }
+        .padding(.horizontal, 16)
+        .padding(.bottom, 12)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .contentShape(Rectangle())
+        .onTapGesture {
+            guard !finished else { return }
+            withAnimation(.easeOut(duration: 0.3)) {
+                shown = total
+                finished = true
+            }
+        }
+        .task {
+            guard await pause(0.5) else { return }
+            for index in 0..<total where !finished {
+                withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+                    shown = index + 1
+                }
+                Haptics.select()
+                guard await pause(0.16) else { return }
+            }
+            guard await pause(0.3) else { return }
+            if !finished { Haptics.success() }
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
+                finished = true
+            }
+        }
+    }
+}
+
+/// Why Bovary exists, in three short paragraphs written out one word at a
+/// time. A tap finishes the writing at once.
+struct ManifestoPage: View {
+    let next: () -> Void
+    @State private var shown = 0
+    @State private var finished = false
+
+    private let paragraphs = [
+        split(tr("Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought.")),
+        split(tr("That's why we built Bovary, named after one of the most iconic novels of all time.")),
+        split(tr("We want to help you grow closer to your language, as if you were playing a game."))
+    ]
+
+    /// How many words come before a given paragraph.
+    private func start(_ index: Int) -> Int {
+        paragraphs.prefix(index).reduce(0) { $0 + $1.count }
+    }
+
+    private var total: Int { start(paragraphs.count) }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Spacer(minLength: 12)
+            FloatingArt(name: "topic_literature", size: 120)
+            VStack(spacing: 16) {
+                ForEach(paragraphs.indices, id: \.self) { index in
+                    written(paragraphs[index], shown: shown - start(index))
+                        .font(.serif(index == 0 ? 25 : 21, weight: index == 0 ? .bold : .medium))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityLabel(paragraphs[index].joined(separator: " "))
+                }
+            }
+            .padding(.horizontal, 12)
+            .padding(.top, 30)
+            Spacer(minLength: 12)
+            PrimaryButton(title: "Continue", enabled: finished, action: next)
+                .reveal(finished)
+        }
+        .padding(.horizontal, 16)
+        .padding(.bottom, 12)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .contentShape(Rectangle())
+        .onTapGesture {
+            guard !finished else { return }
+            withAnimation(.easeOut(duration: 0.3)) {
+                shown = total
+                finished = true
+            }
+        }
+        .task {
+            guard await pause(0.7) else { return }
+            for index in 0..<total where !finished {
+                withAnimation(.easeOut(duration: 0.25)) {
+                    shown = index + 1
+                }
+                Haptics.select()
+                guard await pause(0.1) else { return }
+            }
+            guard await pause(0.3) else { return }
+            if !finished { Haptics.success() }
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
+                finished = true
+            }
+        }
     }
 }
 
@@ -1081,29 +1451,42 @@ struct LanguagePage: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            // The title and the line under it each keep a fixed place, outside the
+            // list: a new language changes their length, and nothing else moves.
+            Text(tr("Which language do you want to enrich?"))
+                .font(.serif(28))
+                .multilineTextAlignment(.center)
+                .lineLimit(3)
+                .minimumScaleFactor(0.6)
+                .frame(maxWidth: .infinity)
+                .frame(height: 108)
+                .padding(.horizontal, 12)
+                .padding(.top, 12)
+            Text(tr("Your words and the app will be in this language."))
+                .font(.system(size: 15))
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(0.7)
+                .frame(maxWidth: .infinity)
+                .frame(height: 40, alignment: .top)
+                .padding(.horizontal, 12)
+                .padding(.bottom, 12)
             ScrollView {
                 VStack(spacing: 10) {
-                    Text(tr("Which language do you want to enrich?"))
-                        .font(.serif(28))
-                        .multilineTextAlignment(.center)
-                        .padding(.horizontal, 12)
-                        .padding(.bottom, 8)
-                    Text(tr("Your words and the app will be in this language."))
-                        .font(.system(size: 15))
-                        .multilineTextAlignment(.center)
-                        .padding(.bottom, 8)
                     ForEach(AppLanguage.allCases) { language in
                         row(language)
                     }
                 }
-                .padding(.top, 28)
+                .padding(.vertical, 2)
             }
-            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
             PrimaryButton(title: "Continue", action: next)
                 .padding(.top, 8)
         }
         .padding(.horizontal, 16)
         .padding(.bottom, 12)
+        // Arabic and Hebrew would mirror the page under the finger.
+        .environment(\.layoutDirection, .leftToRight)
     }
 
     private func row(_ language: AppLanguage) -> some View {
@@ -1112,20 +1495,10 @@ struct LanguagePage: View {
             Haptics.select()
             store.choose(language)
         } label: {
-            HStack(spacing: 12) {
-                Text(language.flag).font(.system(size: 24))
-                Text(language.name).font(.system(size: 16, weight: .medium))
-                Spacer()
-                Image(systemName: on ? "largecircle.fill.circle" : "circle")
-                    .font(.system(size: 22))
-                    .foregroundStyle(on ? Color.brandBlue : Color(hex: 0x8A8390))
+            ChoicePill(text: language.name, emoji: language.flag, fill: on ? Color.blueTint : Color.white,
+                       stroke: on ? Color.brandBlue : Color.line, strokeWidth: on ? 2 : 1.5) {
+                ChoiceMark(on: on)
             }
-            .foregroundStyle(Color.ink)
-            .padding(.leading, 20)
-            .padding(.trailing, 16)
-            .frame(height: 56)
-            .background(Capsule().fill(on ? Color.blueTint : Color.white))
-            .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: on ? 2 : 1.5))
         }
     }
 }

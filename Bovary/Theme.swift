@@ -116,6 +116,62 @@ struct PrimaryButton: View {
     }
 }
 
+/// The row of every list of choices: the text on the leading side, a mark on
+/// the trailing side. A short text gives a 56-point pill; a longer one wraps,
+/// stays aligned on the leading edge, and the row grows with it.
+struct ChoicePill<Trailing: View>: View {
+    let text: String
+    /// An emoji drawn before the text, such as a flag.
+    var emoji: String? = nil
+    var fill: Color = .white
+    var stroke: Color = .line
+    var strokeWidth: CGFloat = 1.5
+    @ViewBuilder let trailing: () -> Trailing
+
+    // The corners of a 56-point capsule, kept when the row grows taller.
+    private let shape = RoundedRectangle(cornerRadius: 28)
+
+    var body: some View {
+        HStack(spacing: 12) {
+            if let emoji {
+                Text(emoji).font(.system(size: 24))
+            }
+            // A button centres the lines of its label unless told otherwise.
+            Text(text)
+                .font(.system(size: 16, weight: .medium))
+                .multilineTextAlignment(.leading)
+                .lineLimit(3)
+                .minimumScaleFactor(0.85)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            trailing()
+        }
+        .foregroundStyle(Color.ink)
+        .padding(.leading, 22)
+        .padding(.trailing, 16)
+        .padding(.vertical, 10)
+        .frame(minHeight: 56)
+        .background(shape.fill(fill))
+        // Drawn inside the edge: a stroke centred on it is cut off by a scroll view.
+        .overlay(shape.strokeBorder(stroke, lineWidth: strokeWidth))
+        .contentShape(shape)
+    }
+}
+
+/// The radio button or tick at the end of a choice. Its size never changes,
+/// so choosing a row does not move its text.
+struct ChoiceMark: View {
+    let on: Bool
+    var multiple: Bool = false
+
+    var body: some View {
+        Image(systemName: on ? (multiple ? "checkmark.circle.fill" : "largecircle.fill.circle") : "circle")
+            .font(.system(size: 22))
+            .foregroundStyle(on ? Color.brandBlue : Color(hex: 0x8A8390))
+            .frame(width: 26, height: 26)
+    }
+}
+
 struct CardStyle: ViewModifier {
     var radius: CGFloat = 16
 

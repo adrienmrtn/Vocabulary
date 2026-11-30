@@ -238,18 +238,11 @@ struct VoiceList: View {
                     voice = option.id
                     Speaker.shared.say(tr("Flaubert searched for the right word."), language: option.id)
                 } label: {
-                    HStack(spacing: 12) {
-                        Image(systemName: "play.fill")
-                        Text(tr(option.name)).font(.system(size: 16, weight: .semibold))
-                        Spacer()
-                        Image(systemName: voice == option.id ? "largecircle.fill.circle" : "circle")
-                            .foregroundStyle(voice == option.id ? Color.brandBlue : Color.muted)
+                    ChoicePill(text: tr(option.name), fill: voice == option.id ? Color.blueTint : Color.white,
+                               stroke: voice == option.id ? Color.brandBlue : Color.line,
+                               strokeWidth: voice == option.id ? 2 : 1.5) {
+                        ChoiceMark(on: voice == option.id)
                     }
-                    .foregroundStyle(Color.ink)
-                    .padding(.horizontal, 18)
-                    .frame(height: 58)
-                    .background(Capsule().fill(voice == option.id ? Color.blueTint : Color.white))
-                    .overlay(Capsule().stroke(voice == option.id ? Color.brandBlue : Color.line, lineWidth: 1.5))
                 }
             }
         }
