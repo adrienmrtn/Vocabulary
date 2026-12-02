@@ -58,6 +58,103 @@ struct UserState: Codable {
         favorites.isEmpty && collections.isEmpty && customWords.isEmpty && history.isEmpty
             && review.isEmpty && onboarding.isEmpty && activityDays.isEmpty
     }
+
+    /// This state (the device's) joined with the server's copy. Nothing is
+    /// lost on either side, and merging twice with the same copy changes nothing.
+    func merged(with remote: UserState) -> UserState {
+        var result = self
+
+        // Name and answers: the device's when it has them.
+        if displayName.isEmpty {
+            result.displayName = remote.displayName
+        }
+        for (question, answers) in remote.onboarding {
+            if !answers.isEmpty && (onboarding[question] ?? []).isEmpty {
+                result.onboarding[question] = answers
+            }
+        }
+
+        // Settings: the device's, unless it still has the default and the server does not.
+        if theme == 0 {
+            result.theme = remote.theme
+        }
+        if iconCharacter == 0 && iconBackground == 0 {
+            result.iconCharacter = remote.iconCharacter
+            result.iconBackground = remote.iconBackground
+        }
+
+        // Favorites: the device's order, then what only the server has.
+        var knownFavorites = Set(favorites)
+        for lemma in remote.favorites {
+            if knownFavorites.insert(lemma).inserted {
+                result.favorites.append(lemma)
+            }
+        }
+
+        // Collections: joined by id; one the device does not know joins the
+        // device's collection of the same name, so that signing out and back
+        // in (which renews the ids) does not double them.
+        for theirs in remote.collections {
+            var index = result.collections.firstIndex(where: { $0.id == theirs.id })
+            if index == nil {
+                index = collections.firstIndex(where: { $0.name == theirs.name })
+            }
+            if let index {
+                for lemma in theirs.words {
+                    if !result.collections[index].words.contains(lemma) {
+                        result.collections[index].words.append(lemma)
+                    }
+                }
+            } else {
+                result.collections.append(theirs)
+            }
+        }
+
+        // Own words: joined by id; the same word written the same way is kept once.
+        for theirs in remote.customWords {
+            let known = result.customWords.contains(where: { mine in
+                mine.id == theirs.id
+                    || (mine.word == theirs.word && mine.partOfSpeech == theirs.partOfSpeech
+                        && mine.definition == theirs.definition)
+            })
+            if !known {
+                result.customWords.append(theirs)
+            }
+        }
+
+        // History: each word once, at its latest date (ISO 8601 dates sort as text), newest first.
+        var latest: [String: String] = [:]
+        for entry in history + remote.history {
+            if let seen = latest[entry.lemma], seen >= entry.seenAt {
+                continue
+            }
+            latest[entry.lemma] = entry.seenAt
+        }
+        var entries: [HistoryEntry] = []
+        for (lemma, seenAt) in latest {
+            entries.append(HistoryEntry(lemma: lemma, seenAt: seenAt))
+        }
+        entries.sort { first, second in
+            if first.seenAt != second.seenAt {
+                return first.seenAt > second.seenAt
+            }
+            return first.lemma < second.lemma
+        }
+        result.history = Array(entries.prefix(500))
+
+        // Review: the higher box.
+        for (lemma, box) in remote.review {
+            if let mine = result.review[lemma], mine >= box {
+                continue
+            }
+            result.review[lemma] = box
+        }
+
+        // Active days: all of them, in order.
+        result.activityDays = Set(activityDays).union(remote.activityDays).sorted()
+
+        return result
+    }
 }
 
 /// The member's data. It lives on the device first, so the app works offline
@@ -127,10 +224,37 @@ final class UserStore: ObservableObject {
         commit()
     }
 
-    func addCollection(named name: String) {
+    func isSaved(_ lemma: String, in collectionID: String) -> Bool {
+        state.collections.contains { $0.id == collectionID && $0.words.contains(lemma) }
+    }
+
+    /// Puts the word in one collection, or takes it out of it.
+    func toggleSaved(_ lemma: String, in collectionID: String) {
+        guard let index = state.collections.firstIndex(where: { $0.id == collectionID }) else { return }
+        if let position = state.collections[index].words.firstIndex(of: lemma) {
+            state.collections[index].words.remove(at: position)
+        } else {
+            state.collections[index].words.insert(lemma, at: 0)
+        }
+        commit()
+    }
+
+    /// Returns the id of the new collection, or nil when the name is empty.
+    @discardableResult
+    func addCollection(named name: String) -> String? {
         let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty else { return }
-        state.collections.append(WordCollection(id: UUID().uuidString.lowercased(), name: trimmed, words: []))
+        guard !trimmed.isEmpty else { return nil }
+        let id = UUID().uuidString.lowercased()
+        state.collections.append(WordCollection(id: id, name: trimmed, words: []))
+        commit()
+        return id
+    }
+
+    func renameCollection(_ id: String, to name: String) {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty,
+              let index = state.collections.firstIndex(where: { $0.id == id }) else { return }
+        state.collections[index].name = trimmed
         commit()
     }
 
@@ -228,11 +352,15 @@ final class UserStore: ObservableObject {
     /// The last seven days, oldest first, for the streak row.
     var week: [(label: String, done: Bool)] {
         let calendar = Calendar.current
-        let symbols = calendar.shortWeekdaySymbols
+        // The labels are in the app's language, not the device's.
+        var named = Calendar(identifier: .gregorian)
+        named.locale = Locale(identifier: Translations.language.rawValue)
+        let symbols = named.veryShortStandaloneWeekdaySymbols
         return (0..<7).reversed().compactMap { offset -> (label: String, done: Bool)? in
             guard let date = calendar.date(byAdding: .day, value: -offset, to: Date()) else { return nil }
-            let weekday = calendar.component(.weekday, from: date)
-            return (String(symbols[weekday - 1].prefix(2)), wasActive(on: date))
+            let weekday = named.component(.weekday, from: date)
+            guard symbols.indices.contains(weekday - 1) else { return nil }
+            return (symbols[weekday - 1], wasActive(on: date))
         }
     }
 
@@ -272,6 +400,48 @@ final class UserStore: ObservableObject {
         UserDefaults.standard.set(remote.iconCharacter, forKey: "iconCharacter")
         UserDefaults.standard.set(remote.iconBackground, forKey: "iconBackground")
         ReviewStore.shared.replace(with: remote.review)
+        if let data = try? JSONEncoder().encode(state) {
+            UserDefaults.standard.set(data, forKey: UserStore.storageKey)
+        }
+    }
+
+    /// Join the server's copy with what is on the device, keep the result, and
+    /// return it. Nothing is sent from here: `Backend` pushes afterwards.
+    @discardableResult
+    func merge(_ remote: UserState) -> UserState {
+        let merged = snapshot().merged(with: remote)
+        adopt(merged)
+        return merged
+    }
+
+    /// Give every collection and own word a new id, keeping their contents.
+    /// Their ids belong to the account that backed them up: after a sign-out
+    /// the next account needs its own.
+    func renewIdentifiers() {
+        var copy = state
+        for index in copy.collections.indices {
+            copy.collections[index].id = UUID().uuidString.lowercased()
+        }
+        for index in copy.customWords.indices {
+            copy.customWords[index].id = UUID().uuidString.lowercased()
+        }
+        state = copy
+        save()
+    }
+
+    /// Erase everything the member owns on this device: favorites, collections,
+    /// own words, history, review, active days, onboarding answers and name.
+    /// Nothing is sent from here; `Backend.deleteMyData()` erases the server's
+    /// copy and then calls this. The settings kept outside this store (theme,
+    /// icon, reminders, voice, language) are left as they are.
+    func wipe() {
+        state = UserState()
+        ReviewStore.shared.replace(with: [:])
+        save()
+    }
+
+    /// Write the state to the device without asking for a sync.
+    private func save() {
         if let data = try? JSONEncoder().encode(state) {
             UserDefaults.standard.set(data, forKey: UserStore.storageKey)
         }

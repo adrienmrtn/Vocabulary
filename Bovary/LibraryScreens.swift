@@ -145,9 +145,10 @@ struct WordRow: View {
 
     @ObservedObject private var store = UserStore.shared
     @State private var showDetail = false
+    @State private var showCollections = false
 
     var body: some View {
-        HStack(alignment: .top, spacing: 12) {
+        HStack(alignment: .top, spacing: 4) {
             Button {
                 Haptics.tap()
                 showDetail = true

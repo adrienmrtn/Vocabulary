@@ -76,11 +76,34 @@ enum Haptics {
 }
 
 /// Speaks a word with the voice chosen in onboarding or Profile.
-final class Speaker {
+final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
     static let shared = Speaker()
     private let synthesizer = AVSpeechSynthesizer()
 
+    override init() {
+        super.init()
+        synthesizer.delegate = self
+    }
+
+    /// Makes the voice heard with the ring/silent switch on silent, and lowers
+    /// any music while it speaks. A failure only means the word may stay silent.
+    private func prepareSession() {
+        let session = AVAudioSession.sharedInstance()
+        if session.category != .playback || session.mode != .spokenAudio
+            || !session.categoryOptions.contains(.duckOthers) {
+            try? session.setCategory(.playback, mode: .spokenAudio, options: .duckOthers)
+        }
+        try? session.setActive(true)
+    }
+
+    /// The word is said: give the music its volume back.
+    func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
+        guard !synthesizer.isSpeaking else { return }
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+    }
+
     func say(_ text: String, language: String? = nil) {
+        prepareSession()
         // A voice saved for another language would mispronounce the word.
         let current = Translations.language
         let saved = UserDefaults.standard.string(forKey: "voiceLanguage")

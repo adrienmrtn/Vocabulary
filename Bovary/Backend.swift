@@ -20,6 +20,13 @@ final class Backend {
     private var pending: Task<Void, Never>?
     private var appleSignIn: AppleSignIn?
 
+    /// Goes up each time the account changes (sign-in, sign-out, deletion), so
+    /// that a request started for the previous account is not used for the next.
+    private var generation = 0
+    /// The generation whose server copy has been fetched and merged into the
+    /// device. Nothing is pushed for a generation before that has happened.
+    private var mergedGeneration = -1
+
     /// True once the member has signed in with Apple or Google.
     var hasAccount: Bool {
         guard let user = client.auth.currentSession?.user else { return false }
@@ -48,8 +55,7 @@ final class Backend {
     func start() {
         Task {
             await refreshCatalog()
-            await signIn()
-            await firstSync()
+            await sync()
         }
     }
 
@@ -91,9 +97,8 @@ final class Backend {
         case apple, google
     }
 
-    /// Sign in with the member's own account. The account then holds the
-    /// progress: what it already has wins over this device, and a new account
-    /// receives what is on the device.
+    /// Sign in with the member's own account. What the account already holds
+    /// is joined with what is on this device, and the result is kept on both.
     ///
     /// Apple uses the system sheet and hands its identity token to Supabase.
     /// Google opens Supabase's web sign-in and comes back through the
@@ -113,17 +118,11 @@ final class Backend {
             _ = try await client.auth.signInWithOAuth(provider: .google,
                                                       redirectTo: URL(string: "bovary://login-callback"))
         }
+        // Another account from here on: its copy has to be fetched and merged
+        // before anything is pushed to it.
+        generation += 1
         signedIn = true
-        do {
-            let remote: UserState = try await client.rpc("get_user_state").execute().value
-            if remote.isEmpty {
-                await push()
-            } else {
-                await MainActor.run { UserStore.shared.adopt(remote) }
-            }
-        } catch {
-            // The next change retries.
-        }
+        await sync()
     }
 
     /// The member closed the sheet: nothing to report.
@@ -133,36 +132,74 @@ final class Backend {
         return error is CancellationError
     }
 
-    /// Back to an anonymous account. What is on the device stays on the device.
+    /// Back to an anonymous account. What is on the device stays on the device,
+    /// but its collections and own words get new ids: the old ones belong to
+    /// the account just left, and the next account could not back them up.
     func signOut() async {
+        pending?.cancel()
+        generation += 1
         try? await client.auth.signOut()
         signedIn = false
+        await MainActor.run { UserStore.shared.renewIdentifiers() }
         await signIn()
+        scheduleSync()
     }
 
     /// Erase the account and everything backed up under it (the database
-    /// function `delete_account`), then carry on anonymously.
+    /// function `delete_account`), erase what is on this device too, then
+    /// carry on anonymously with nothing.
     func deleteAccount() async throws {
-        try await client.rpc("delete_account").execute()
-        try? await client.auth.signOut()
-        signedIn = false
+        try await deleteMyData()
+    }
+
+    /// Erase everything the member owns, on the server and on this device,
+    /// with or without an Apple or Google account. `delete_account` removes
+    /// the caller's own user, anonymous ones included, and the rows of every
+    /// member table go with it. Throws, and erases nothing here, when the
+    /// server could not be reached.
+    func deleteMyData() async throws {
+        // Nothing started before this point may push or adopt afterwards.
+        pending?.cancel()
+        generation += 1
+        if client.auth.currentSession != nil {
+            try await client.rpc("delete_account").execute()
+            try? await client.auth.signOut()
+            signedIn = false
+        }
+        // With no session, nothing was ever backed up from this install.
+        await MainActor.run { UserStore.shared.wipe() }
         await signIn()
     }
 
-    /// A fresh install takes the server's copy; otherwise the device wins.
-    private func firstSync() async {
-        guard signedIn else { return }
+    /// Fetch the server's copy, join it with the device's, keep the result
+    /// here, and say whether that worked. Until it has, nothing is pushed.
+    private func mergeRemote() async -> Bool {
+        let current = generation
         do {
             let remote: UserState = try await client.rpc("get_user_state").execute().value
-            let local = await MainActor.run { UserStore.shared.snapshot() }
-            if local.isEmpty && !remote.isEmpty {
-                await MainActor.run { UserStore.shared.adopt(remote) }
-            } else {
-                await push()
-            }
+            // The account changed while the request was out: this copy is not the right one.
+            guard current == generation else { return false }
+            await MainActor.run { _ = UserStore.shared.merge(remote) }
+            mergedGeneration = current
+            return current == generation
         } catch {
-            // Try again at the next change.
+            // Offline or refused: the next sync tries again, and nothing is pushed meanwhile.
+            return false
         }
+    }
+
+    /// Everything a sync needs, in order: an account (retried here when the
+    /// anonymous sign-in failed at launch), the merge with the server's copy
+    /// if it has not happened yet for this account, then the push.
+    private func sync() async {
+        if !signedIn {
+            await signIn()
+        }
+        guard signedIn else { return }
+        if mergedGeneration != generation {
+            guard await mergeRemote() else { return }
+        }
+        await push()
     }
 
     /// Called after every local change. Waits two seconds so a burst of changes is one request.
@@ -171,13 +208,16 @@ final class Backend {
         pending = Task {
             try? await Task.sleep(nanoseconds: 2_000_000_000)
             if Task.isCancelled { return }
-            await push()
+            await sync()
         }
     }
 
     private func push() async {
-        guard signedIn else { return }
+        let current = generation
+        guard signedIn, mergedGeneration == current else { return }
         let snapshot = await MainActor.run { UserStore.shared.snapshot() }
+        // Signed out or erased meanwhile: this copy must not reach the next account.
+        guard current == generation else { return }
         do {
             try await client.rpc("sync_user_state", params: SyncParameters(state: snapshot)).execute()
         } catch {

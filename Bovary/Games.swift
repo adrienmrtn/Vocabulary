@@ -197,7 +197,10 @@ struct GameView: View {
     var title: String? = nil
     /// Restrict the game to these words, for a topic. Nil means the whole catalogue.
     var pool: [Word]? = nil
+    /// The topic the words come from. A topic kept for subscribers does not start.
+    var topic: Topic? = nil
 
+    @ObservedObject private var subscriptions = Subscriptions.shared
     @Environment(\.dismiss) private var dismiss
     @State private var question: Question?
     @State private var queue: [Word] = []
@@ -212,10 +215,37 @@ struct GameView: View {
     private let good = Color(hex: 0x1F8A5B)
     private let bad = Color(hex: 0xD93A30)
 
+    /// Whether a game on these words can ask at least one question. The wrong
+    /// answers come from the whole catalogue, so one word is enough to play,
+    /// as long as the catalogue can fill the four options of a question.
+    static func canPlay(pool: [Word]?) -> Bool {
+        guard Catalog.all.count >= 4 else { return false }
+        return pool?.isEmpty != true
+    }
+
+    private var locked: Bool {
+        topic?.isLocked == true
+    }
+
+    /// The mode's number of questions, never more than there are words to ask:
+    /// a small topic asks each of its words once.
+    private var questionLimit: Int? {
+        guard let limit = mode.questionLimit else { return nil }
+        return min(limit, (pool ?? Catalog.all).count)
+    }
+
     var body: some View {
         ZStack {
             Color.cream.ignoresSafeArea()
-            if finished {
+            if locked {
+                LockedTopicNotice()
+            } else if !GameView.canPlay(pool: pool) {
+                Text(tr("Nothing here yet"))
+                    .font(.serif(20, weight: .medium))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 32)
+            } else if finished {
                 results
                     .transition(.opacity)
             } else if let question {
@@ -236,8 +266,14 @@ struct GameView: View {
                 start()
             }
         }
+        // The member subscribed from the locked screen: the game begins.
+        .onChange(of: subscriptions.isPremium) { _, _ in
+            if question == nil && !finished {
+                start()
+            }
+        }
         .onReceive(ticker) { _ in
-            guard !finished, question != nil else { return }
+            guard !locked, !finished, question != nil else { return }
             elapsed += 0.1
             if let limit = mode.timeLimit, elapsed >= limit {
                 finish()
@@ -263,7 +299,7 @@ struct GameView: View {
     }
 
     private var leftStatus: String {
-        if let limit = mode.questionLimit {
+        if let limit = questionLimit {
             return "\(min(asked + 1, limit)) / \(limit)"
         }
         return mode == .rush ? tr("%@ correct", "\(correct)") : tr("Streak %@", "\(correct)")
@@ -280,7 +316,7 @@ struct GameView: View {
         if let limit = mode.timeLimit {
             return min(max(1 - elapsed / limit, 0), 1)
         }
-        if let limit = mode.questionLimit {
+        if let limit = questionLimit, limit > 0 {
             return min(Double(asked) / Double(limit), 1)
         }
         return min(Double(correct % 10) / 10, 1)
@@ -393,6 +429,8 @@ struct GameView: View {
     // MARK: Flow
 
     private func start() {
+        // Nothing starts on a locked topic, or without a question to ask.
+        guard !locked, GameView.canPlay(pool: pool) else { return }
         asked = 0
         correct = 0
         elapsed = 0
@@ -404,7 +442,7 @@ struct GameView: View {
     }
 
     private func next() {
-        if let limit = mode.questionLimit, asked >= limit {
+        if let limit = questionLimit, asked >= limit {
             finish()
             return
         }
