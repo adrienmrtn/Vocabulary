@@ -245,11 +245,26 @@ struct OnboardingView: View {
         }
     }
 
+    /// The gift and the reminder promise three free days. They are shown
+    /// only when that is exactly what the member is about to be offered.
+    private func skipped(_ step: OnboardingStep) -> Bool {
+        switch step {
+        case .gift, .reminder:
+            return Subscriptions.shared.trialDays != 3
+        default:
+            return false
+        }
+    }
+
     private func advance() {
         // Counted from the moment the page really changes.
         lastMove = Date()
-        if index + 1 < steps.count {
-            index += 1
+        var target = index + 1
+        while target < steps.count - 1, skipped(steps[target]) {
+            target += 1
+        }
+        if target < steps.count {
+            index = target
         } else {
             // Changing the icon makes iOS show an alert: it comes once the pages are over.
             AppIcon.apply(character: UserDefaults.standard.integer(forKey: "iconCharacter"),
@@ -263,7 +278,7 @@ struct OnboardingView: View {
         Haptics.page()
         nameFocused = false
         var target = index - 1
-        while target > 0, steps[target].isInterlude {
+        while target > 0, steps[target].isInterlude || skipped(steps[target]) {
             target -= 1
         }
         index = target

@@ -36,6 +36,13 @@ final class Subscriptions: ObservableObject {
 
     var isConfigured: Bool { !Self.apiKey.isEmpty }
 
+    /// Length of the free trial the member can still have on the yearly plan,
+    /// or nil: no plan loaded, no trial on it, or a trial already used.
+    var trialDays: Int? {
+        guard trialEligible else { return nil }
+        return (main?.annual ?? main?.availablePackages.first)?.trialDays
+    }
+
     private init() {}
 
     func start() {
