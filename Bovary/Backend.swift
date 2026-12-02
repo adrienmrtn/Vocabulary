@@ -10,6 +10,11 @@ import UIKit
 final class Backend {
     static let shared = Backend()
 
+    /// Whether the device holds changes the server has not received, and the
+    /// account the last successful push went to.
+    private static let unsavedKey = "syncUnsaved"
+    private static let savedUserKey = "syncSavedUser"
+
     // The publishable key is meant to ship in the app; row-level security does the guarding.
     private static let projectURL = URL(string: "https://ybufanypeamzxnsqsvzf.supabase.co")!
     private static let publishableKey = "sb_publishable_twI_ctVHUTvuE6u76mRbbA_yJQ73WTS"
@@ -18,6 +23,8 @@ final class Backend {
 
     private(set) var signedIn = false
     private var pending: Task<Void, Never>?
+    /// Counts the local changes, to tell whether one arrived during a push.
+    private var changes = 0
     private var appleSignIn: AppleSignIn?
 
     /// Goes up each time the account changes (sign-in, sign-out, deletion), so
@@ -120,8 +127,14 @@ final class Backend {
         }
         // Another account from here on: its copy has to be fetched and merged
         // before anything is pushed to it.
+        pending?.cancel()
         generation += 1
         signedIn = true
+        // The collections and own words on this device were backed up under the
+        // anonymous account just left, which still owns their ids: with new
+        // ids, this account can keep them too.
+        await MainActor.run { UserStore.shared.renewIdentifiers() }
+        UserDefaults.standard.set(false, forKey: Self.unsavedKey)
         await sync()
     }
 
@@ -197,13 +210,26 @@ final class Backend {
         }
         guard signedIn else { return }
         if mergedGeneration != generation {
-            guard await mergeRemote() else { return }
+            // Changes made here that never reached the server (offline, or the
+            // app closed too soon) are the latest word for this same account:
+            // they are pushed as they are. Merging first would bring back what
+            // the member has just removed.
+            let user = client.auth.currentSession?.user.id.uuidString
+            let defaults = UserDefaults.standard
+            if defaults.bool(forKey: Self.unsavedKey), user != nil,
+               user == defaults.string(forKey: Self.savedUserKey) {
+                mergedGeneration = generation
+            } else {
+                guard await mergeRemote() else { return }
+            }
         }
         await push()
     }
 
     /// Called after every local change. Waits two seconds so a burst of changes is one request.
     func scheduleSync() {
+        UserDefaults.standard.set(true, forKey: Self.unsavedKey)
+        changes += 1
         pending?.cancel()
         pending = Task {
             try? await Task.sleep(nanoseconds: 2_000_000_000)
@@ -215,11 +241,17 @@ final class Backend {
     private func push() async {
         let current = generation
         guard signedIn, mergedGeneration == current else { return }
+        let sent = changes
         let snapshot = await MainActor.run { UserStore.shared.snapshot() }
         // Signed out or erased meanwhile: this copy must not reach the next account.
         guard current == generation else { return }
         do {
             try await client.rpc("sync_user_state", params: SyncParameters(state: snapshot)).execute()
+            // Nothing changed while the request was out: the server has it all.
+            if current == generation, sent == changes {
+                UserDefaults.standard.set(false, forKey: Self.unsavedKey)
+            }
+            UserDefaults.standard.set(client.auth.currentSession?.user.id.uuidString, forKey: Self.savedUserKey)
         } catch {
             // Kept locally; the next change retries.
         }

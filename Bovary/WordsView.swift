@@ -54,6 +54,10 @@ struct WordsView: View {
         .onChange(of: subscriptions.isPremium) { _, _ in
             load()
         }
+        .onChange(of: subscriptions.main == nil) { _, _ in
+            // The plans are known now: a filter kept from a lapsed subscription goes.
+            load()
+        }
         .sheet(item: $saving) { word in
             SaveToCollectionSheet(lemma: word.text)
         }
@@ -399,11 +403,14 @@ struct FeedFilter: Identifiable, Hashable {
                 Topic.all.first { $0.name == name }?.slug
             })
             func fit(_ word: Word) -> Int {
-                (word.topics?.contains { chosen.contains($0) } == true ? 2 : 0) + (word.level == level ? 1 : 0)
+                let onTopic = word.topics?.contains { chosen.contains($0) } == true
+                let onLevel = word.level == level
+                return (onTopic ? 2 : 0) + (onLevel ? 1 : 0)
             }
-            return Catalog.feed.enumerated()
-                .sorted { fit($0.element) != fit($1.element) ? fit($0.element) > fit($1.element) : $0.offset < $1.offset }
-                .map(\.element)
+            let ranked = Catalog.feed.enumerated().map { (offset: $0.offset, word: $0.element, fit: fit($0.element)) }
+            return ranked
+                .sorted { $0.fit != $1.fit ? $0.fit > $1.fit : $0.offset < $1.offset }
+                .map(\.word)
         }
         let seen = Set(store.state.history.map(\.lemma))
         let pool = Catalog.all.filter { word in
