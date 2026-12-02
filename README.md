@@ -10,7 +10,7 @@ or later) and press Run. Xcode downloads the Supabase package on first open.
 Every file in the `Bovary` folder is part of the app automatically; there is
 nothing to add by hand when a file is created.
 
-To install on a device, set your team under Signing & Capabilities. The bundle
+The project is signed automatically for team `K792T8TQ4X`; the bundle
 identifier is `com.vikstudios.bovary`.
 
 If the project does not open, it can be regenerated from `project.yml` with
