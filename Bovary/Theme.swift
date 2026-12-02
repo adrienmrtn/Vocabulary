@@ -97,11 +97,13 @@ final class Speaker {
 struct PrimaryButton: View {
     let title: String
     var enabled: Bool = true
+    /// Off where the action fires a haptic of its own, as a page change does.
+    var haptic: Bool = true
     let action: () -> Void
 
     var body: some View {
         Button {
-            Haptics.tap()
+            if haptic { Haptics.tap() }
             action()
         } label: {
             Text(tr(title))
@@ -110,8 +112,11 @@ struct PrimaryButton: View {
                 .frame(maxWidth: .infinity)
                 .frame(height: 60)
                 .background(Capsule().fill(Color.brandBlue))
+                .contentShape(Capsule())
         }
+        .buttonStyle(PressStyle())
         .opacity(enabled ? 1 : 0.45)
+        .animation(.easeOut(duration: 0.2), value: enabled)
         .disabled(!enabled)
     }
 }
@@ -121,6 +126,8 @@ struct PrimaryButton: View {
 /// stays aligned on the leading edge, and the row grows with it.
 struct ChoicePill<Trailing: View>: View {
     let text: String
+    /// A quieter line under the text, already translated.
+    var hint: String? = nil
     /// An emoji drawn before the text, such as a flag.
     var emoji: String? = nil
     var fill: Color = .white
@@ -137,13 +144,23 @@ struct ChoicePill<Trailing: View>: View {
                 Text(emoji).font(.system(size: 24))
             }
             // A button centres the lines of its label unless told otherwise.
-            Text(text)
-                .font(.system(size: 16, weight: .medium))
-                .multilineTextAlignment(.leading)
-                .lineLimit(3)
-                .minimumScaleFactor(0.85)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, alignment: .leading)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(text)
+                    .font(.system(size: 16, weight: hint == nil ? .medium : .semibold))
+                    .multilineTextAlignment(.leading)
+                    .lineLimit(3)
+                    .minimumScaleFactor(0.85)
+                    .fixedSize(horizontal: false, vertical: true)
+                if let hint {
+                    Text(hint)
+                        .font(.system(size: 14))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.leading)
+                        .lineLimit(2)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
             trailing()
         }
         .foregroundStyle(Color.ink)
@@ -169,6 +186,16 @@ struct ChoiceMark: View {
             .font(.system(size: 22))
             .foregroundStyle(on ? Color.brandBlue : Color(hex: 0x8A8390))
             .frame(width: 26, height: 26)
+    }
+}
+
+/// A button that gives a little under the finger.
+struct PressStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed ? 0.975 : 1)
+            .opacity(configuration.isPressed ? 0.9 : 1)
+            .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
     }
 }
 
