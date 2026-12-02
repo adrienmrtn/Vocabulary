@@ -29,3 +29,11 @@ jobs:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          # The same key under the other names it may have been stored as.
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_KEY_CONTENT: ${{ secrets.ASC_KEY_CONTENT }}
+          ASC_KEY: ${{ secrets.ASC_KEY }}
+          ASC_API_KEY: ${{ secrets.ASC_API_KEY }}
+          ASC_P8: ${{ secrets.ASC_P8 }}
+          ASC_AUTH_KEY: ${{ secrets.ASC_AUTH_KEY }}

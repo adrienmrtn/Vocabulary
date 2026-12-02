@@ -12,8 +12,15 @@ BUNDLE_ID = "com.vikstudios.bovary".freeze
 HOST = "api.appstoreconnect.apple.com".freeze
 
 def token
-  raw = ENV.fetch("ASC_KEY_P8_BASE64").strip
-  pem = raw.include?("BEGIN PRIVATE KEY") ? raw : Base64.decode64(raw)
+  # The private key, under whichever of these names it was stored, as the
+  # .p8 text itself or its base64.
+  names = %w[ASC_KEY_P8_BASE64 ASC_KEY_P8 ASC_PRIVATE_KEY ASC_KEY_CONTENT ASC_KEY ASC_API_KEY ASC_P8 ASC_AUTH_KEY]
+  name = names.find { |candidate| !ENV[candidate].to_s.strip.empty? }
+  abort "No private key: none of #{names.join(', ')} is set in the repository secrets." if name.nil?
+  puts "Private key read from #{name}."
+  raw = ENV[name].strip
+  pem = raw.include?("BEGIN") ? raw : Base64.decode64(raw)
+  pem = pem.gsub("\\n", "\n")
   key = OpenSSL::PKey.read(pem)
   now = Time.now.to_i
   JWT.encode({ iss: ENV.fetch("ASC_ISSUER_ID").strip, iat: now, exp: now + 900, aud: "appstoreconnect-v1" },
