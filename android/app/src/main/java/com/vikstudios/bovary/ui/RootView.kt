@@ -1,23 +1,19 @@
 package com.vikstudios.bovary.ui
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.material3.Text
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.ui.onboarding.OnboardingView
 
-/** The onboarding the first time, then the tabs. */
+/** Shows the onboarding once, then the tabbed app. The hand-off is a soft cross-fade. */
 @Composable
 fun RootView(onboarded: Boolean) {
-    if (!onboarded) {
-        OnboardingView(onFinish = { Settings.hasOnboarded.value = true })
-    } else {
-        Box(Modifier.fillMaxSize().background(Palette.cream), contentAlignment = Alignment.Center) {
-            Text("Bovary", style = serif(32), color = Palette.ink)
-        }
+    AnimatedContent(onboarded, transitionSpec = { fadeIn(tween(500)) togetherWith fadeOut(tween(500)) },
+        label = "root") { done ->
+        if (done) MainTabs() else OnboardingView(onFinish = { Settings.hasOnboarded.value = true })
     }
 }

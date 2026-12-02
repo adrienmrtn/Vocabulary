@@ -1,6 +1,7 @@
 package com.vikstudios.bovary
 
 import android.app.Application
+import com.vikstudios.bovary.billing.DiscountWindow
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.ReviewStore
@@ -23,6 +24,7 @@ class BovaryApplication : Application() {
         Catalog.init(this)
         UserStore.load()
         ReviewStore.load()
+        DiscountWindow.load()
         Speaker.init(this)
     }
 }
