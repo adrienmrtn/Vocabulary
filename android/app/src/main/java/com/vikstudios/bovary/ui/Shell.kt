@@ -129,7 +129,8 @@ fun MainTabs() {
                     if (screen == null) TabRoot(shownTab) else ScreenContent(screen)
                 }
             }
-            NavigationBar(containerColor = Color.White, tonalElevation = 0.dp) {
+            // A game fills the screen, as on iOS: the tab bar comes back with Done.
+            if (stack.lastOrNull() !is Screen.Game) NavigationBar(containerColor = Color.White, tonalElevation = 0.dp) {
                 tabs.forEachIndexed { index, item ->
                     val selected = index == tab
                     NavigationBarItem(

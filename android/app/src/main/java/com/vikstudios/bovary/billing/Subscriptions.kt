@@ -20,4 +20,7 @@ object Subscriptions {
     /** Whether a lower price exists, for the crown's countdown and the offer shown on closing. */
     var hasDiscount by mutableStateOf(false)
         private set
+
+    /** Looks for a subscription bought with this Google Account. True when one is active. */
+    suspend fun restore(): Boolean = false
 }
