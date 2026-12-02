@@ -11,6 +11,7 @@ import androidx.compose.runtime.key
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.RootView
@@ -25,6 +26,12 @@ class MainActivity : ComponentActivity() {
         )
         Haptics.attach(window.decorView)
         setContent { App() }
+    }
+
+    /** Back at the front: the plan of words is renewed, in the language of the moment. */
+    override fun onResume() {
+        super.onResume()
+        Notifications.scheduleWords(this)
     }
 
     /** The window's starting theme only shows the cream background; the real one follows. */
