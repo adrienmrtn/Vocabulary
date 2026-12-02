@@ -9,9 +9,11 @@ struct WordsView: View {
     @State private var detail: Word?
     @State private var showOptions = false
     @State private var showOffer = false
+    @State private var saving: Word?
     @State private var words: [Word] = []
-    /// The filter the words on screen were chosen with.
+    /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
+    @Environment(\.scenePhase) private var scenePhase
     @ObservedObject private var store = UserStore.shared
     @ObservedObject private var subscriptions = Subscriptions.shared
     @AppStorage("theme") private var themeIndex = 0
@@ -45,6 +47,16 @@ struct WordsView: View {
         .onAppear {
             load()
         }
+        .onChange(of: scenePhase) { _, phase in
+            // A new day brings new words, even if the app never left memory.
+            if phase == .active { load() }
+        }
+        .onChange(of: subscriptions.isPremium) { _, _ in
+            load()
+        }
+        .sheet(item: $saving) { word in
+            SaveToCollectionSheet(lemma: word.text)
+        }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
                 .presentationDetents([.medium, .large])
@@ -61,10 +73,19 @@ struct WordsView: View {
     /// Chooses the words for the current filter, once per filter: coming back
     /// to the tab keeps the feed where it was.
     private func load() {
+        var filter = FeedFilter.find(filterID)
+        // A topic kept for subscribers does not outlive the subscription. Checked
+        // once the plans are known, or a subscriber would lose their filter at launch.
+        if filter.locked, !subscriptions.isPremium, subscriptions.main != nil {
+            filterID = FeedFilter.everything.id
+            filter = FeedFilter.everything
+        }
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let key = "\(filter.id)|\(day)"
         // An empty feed is read again: a favorite may have been added meanwhile.
-        guard loaded != filterID || words.isEmpty else { return }
-        words = FeedFilter.find(filterID).words()
-        loaded = filterID
+        guard loaded != key || words.isEmpty else { return }
+        words = filter.words()
+        loaded = key
         current = nil
         if let first = words.first {
             store.markSeen(first.text)
@@ -263,6 +284,18 @@ struct WordsView: View {
                 .accessibilityLabel(tr("Share"))
                 Button {
                     Haptics.tap()
+                    saving = word
+                } label: {
+                    Image(systemName: store.isSaved(word.text) ? "bookmark.fill" : "bookmark")
+                        .font(.system(size: 22))
+                        .foregroundStyle(theme.text)
+                        .frame(width: 48, height: 48)
+                        .contentShape(Rectangle())
+                        .contentTransition(.symbolEffect(.replace))
+                }
+                .accessibilityLabel(tr("Add to a collection"))
+                Button {
+                    Haptics.tap()
                     store.toggleFavorite(word.text)
                 } label: {
                     Image(systemName: liked ? "heart.fill" : "heart")
@@ -297,6 +330,10 @@ struct FeedFilter: Identifiable, Hashable {
     }
 
     static let storageKey = "feedFilter"
+    /// The onboarding answers the feed reads: the level worked out by the test
+    /// and the topics chosen.
+    static let levelAnswer = "Estimated level"
+    static let topicsAnswer = "Which topics are you interested in?"
 
     let kind: Kind
     let name: String
@@ -352,10 +389,22 @@ struct FeedFilter: Identifiable, Hashable {
     /// Up to twenty words for today. Like the unfiltered feed, the selection
     /// changes each day and steps through everything the filter matches.
     func words() -> [Word] {
-        if case .everything = kind {
-            return Catalog.feed
-        }
         let store = UserStore.shared
+        if case .everything = kind {
+            // Today's words, starting with those that fit what the member said
+            // in the onboarding: their topics first, then their level.
+            let answers = store.state.onboarding
+            let level = Int(answers[Self.levelAnswer]?.first ?? "") ?? 0
+            let chosen = Set((answers[Self.topicsAnswer] ?? []).compactMap { name in
+                Topic.all.first { $0.name == name }?.slug
+            })
+            func fit(_ word: Word) -> Int {
+                (word.topics?.contains { chosen.contains($0) } == true ? 2 : 0) + (word.level == level ? 1 : 0)
+            }
+            return Catalog.feed.enumerated()
+                .sorted { fit($0.element) != fit($1.element) ? fit($0.element) > fit($1.element) : $0.offset < $1.offset }
+                .map(\.element)
+        }
         let seen = Set(store.state.history.map(\.lemma))
         let pool = Catalog.all.filter { word in
             switch kind {

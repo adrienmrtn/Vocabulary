@@ -1,5 +1,4 @@
 import SwiftUI
-import StoreKit
 
 /// One page of the onboarding. The list below is the whole flow, in order.
 enum OnboardingStep {
@@ -42,7 +41,6 @@ enum OnboardingStep {
     case splash
     case loading
     case profile
-    case rating
     case account
 
     static func single(_ title: String, _ options: [String], subtitle: String? = nil) -> OnboardingStep {
@@ -101,7 +99,9 @@ enum OnboardingStep {
         .notifications,
         .icon,
         .theme,
-        .multi("Which topics are you interested in?", ["Society", "Human body", "Emotions", "Business", "Other"]),
+        // The names of real topics: the feed starts with the ones chosen here.
+        .multi("Which topics are you interested in?",
+               ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"]),
         .multi("What drives your curiosity?",
                ["Breaking out of my bubble", "Knowing more than others", "I'm a lifelong learner"]),
         .single("What's your vocabulary level?", ["Beginner", "Intermediate", "Advanced"],
@@ -124,7 +124,6 @@ enum OnboardingStep {
         .profile,
         .growth,
         .languages,
-        .rating,
         .account,
         .benefits,
         .manifesto(part: 0),
@@ -372,8 +371,6 @@ struct OnboardingView: View {
             LoadingPage(next: next)
         case .profile:
             ProfilePage(next: next)
-        case .rating:
-            RatingPage(next: next)
         case .account:
             AccountPage(next: next)
         case .offer:
@@ -594,160 +591,6 @@ private struct AccountPage: View {
             .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
-    }
-}
-
-/// Asks for an App Store rating. The button opens Apple's own rating prompt,
-/// which iOS may decide not to show; either way the flow moves on.
-private struct RatingPage: View {
-    let next: () -> Void
-    @Environment(\.requestReview) private var requestReview
-    @Environment(\.scenePhase) private var scenePhase
-    @State private var asked = false
-    /// Apple's prompt takes the app out of the foreground while it is up.
-    @State private var promptUp = false
-    @State private var moved = false
-
-    private let proof = SocialProof.current
-    private let gold = Color(hex: 0xF2B01E)
-
-    var body: some View {
-        VStack(spacing: 0) {
-            GeometryReader { proxy in
-            ScrollView {
-                VStack(spacing: 0) {
-                    HStack(spacing: 6) {
-                        ForEach(0..<5, id: \.self) { star in
-                            Image(systemName: "star.fill")
-                                .font(.system(size: 24))
-                                .foregroundStyle(gold)
-                                .modifier(Pop(delay: Double(star) * 0.09))
-                        }
-                    }
-                    .accessibilityLabel(tr("Five stars"))
-                    Image("mascot_rate")
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 210, height: 210)
-                        .modifier(Pop(delay: 0.45))
-                    Text(tr("One tap. Two seconds. It means the world."))
-                        .font(.serif(28))
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 6)
-                        .rise(0.55)
-                    Text(tr("We're a small team up against big apps. Your rating helps more than you know."))
-                        .font(.system(size: 16))
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 10)
-                        .rise(0.65)
-                    if let proof {
-                        HStack(spacing: 12) {
-                            Image(systemName: "laurel.leading")
-                                .font(.system(size: 46))
-                                .foregroundStyle(gold)
-                            VStack(spacing: 2) {
-                                Text(proof.rating).font(.serif(34))
-                                HStack(spacing: 2) {
-                                    ForEach(0..<5, id: \.self) { _ in
-                                        Image(systemName: "star.fill")
-                                            .font(.system(size: 11))
-                                            .foregroundStyle(gold)
-                                    }
-                                }
-                                Text(tr("average rating"))
-                                    .font(.system(size: 12))
-                                    .foregroundStyle(Color.muted)
-                            }
-                            VStack(spacing: 6) {
-                                HStack(spacing: -10) {
-                                    IconTile(character: 2, background: 2).frame(width: 36, height: 36)
-                                    IconTile(character: 3, background: 3).frame(width: 36, height: 36)
-                                    IconTile(character: 6, background: 7).frame(width: 36, height: 36)
-                                }
-                                Text(tr("%@ users", tr(proof.users)))
-                                    .font(.system(size: 14, weight: .semibold))
-                            }
-                            Image(systemName: "laurel.trailing")
-                                .font(.system(size: 46))
-                                .foregroundStyle(gold)
-                        }
-                        .padding(.top, 22)
-                        .rise(0.75)
-
-                        Text(tr("What our users are saying"))
-                            .font(.system(size: 16, weight: .semibold))
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .padding(.top, 26)
-                            .rise(0.85)
-                        ForEach(Array(proof.reviews.enumerated()), id: \.element.id) { item in
-                            VStack(alignment: .leading, spacing: 8) {
-                                Text(tr(item.element.title))
-                                    .font(.system(size: 16, weight: .semibold))
-                                Text(tr(item.element.text))
-                                    .font(.system(size: 15))
-                                HStack(spacing: 6) {
-                                    Text(tr(item.element.author))
-                                        .font(.system(size: 14, weight: .medium))
-                                    HStack(spacing: 1) {
-                                        ForEach(0..<5, id: \.self) { _ in
-                                            Image(systemName: "star.fill")
-                                                .font(.system(size: 9))
-                                                .foregroundStyle(gold)
-                                        }
-                                    }
-                                    Spacer()
-                                    Text(tr(item.element.date))
-                                        .font(.system(size: 12))
-                                        .foregroundStyle(Color.muted)
-                                }
-                            }
-                            .padding(16)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .card()
-                            .padding(.top, 10)
-                            .rise(0.95 + Double(item.offset) * 0.1)
-                        }
-                    }
-                }
-                .padding(.top, OnboardingLayout.top)
-                .padding(.bottom, OnboardingLayout.gap)
-                // With no reviews to show, the short page sits in the middle.
-                .frame(maxWidth: .infinity, minHeight: proof == nil ? proxy.size.height : nil)
-            }
-            .scrollIndicators(.hidden)
-            .scrollBounceBehavior(.basedOnSize)
-            }
-            PrimaryButton(title: "Yes, I'll help!", enabled: !asked, haptic: false) {
-                Haptics.tap()
-                asked = true
-                requestReview()
-            }
-            .padding(.top, 8)
-        }
-        .padding(.horizontal, OnboardingLayout.side)
-        .padding(.bottom, OnboardingLayout.bottom)
-        // The prompt comes on this page, at the tap. The flow moves on when it
-        // is answered or declined.
-        .onChange(of: scenePhase) { _, phase in
-            guard asked else { return }
-            if phase != .active {
-                promptUp = true
-            } else if promptUp {
-                moveOn()
-            }
-        }
-        .task(id: asked) {
-            // iOS decides whether to show the prompt at all: with none after
-            // a moment, the flow goes on by itself.
-            guard asked, (try? await Task.sleep(nanoseconds: 2_200_000_000)) != nil else { return }
-            if !promptUp { moveOn() }
-        }
-    }
-
-    private func moveOn() {
-        guard !moved else { return }
-        moved = true
-        next()
     }
 }
 

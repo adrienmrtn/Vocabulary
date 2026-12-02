@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// The languages the app teaches. One choice sets the word catalogue and the
 /// interface together: a member who learns French words reads the app in French.
@@ -136,6 +137,12 @@ final class LanguageStore: ObservableObject {
 
     private init() {}
 
+    /// The tab bar and the navigation bars are UIKit's: they read from right
+    /// to left only when told so, whatever the content does.
+    static func alignSystemBars(with language: AppLanguage) {
+        UIView.appearance().semanticContentAttribute = language.isRightToLeft ? .forceRightToLeft : .forceLeftToRight
+    }
+
     func choose(_ new: AppLanguage) {
         UserDefaults.standard.set(new.rawValue, forKey: Translations.storageKey)
         // A voice of another language would mispronounce every word.
@@ -144,6 +151,7 @@ final class LanguageStore: ObservableObject {
             UserDefaults.standard.set(new.defaultVoice, forKey: "voiceLanguage")
         }
         guard new != language else { return }
+        Self.alignSystemBars(with: new)
         Translations.load(new)
         Catalog.reload()
         language = new
