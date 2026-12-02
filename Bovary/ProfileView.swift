@@ -13,7 +13,7 @@ struct ProfileView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(spacing: 16) {
                     ScreenHeader(title: "Profile") {
                         NavigationLink {
                             SettingsScreen()
@@ -23,14 +23,14 @@ struct ProfileView: View {
                                 .foregroundStyle(Color.ink)
                                 .frame(width: 44, height: 44)
                                 .background(Circle().fill(Color.white))
-                                .overlay(Circle().stroke(Color.line, lineWidth: 1.5))
+                                .overlay(Circle().strokeBorder(Color.line, lineWidth: 1.5))
+                                .contentShape(Circle())
                         }
+                        .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("Settings"))
                     }
-                    Text(tr("Customize the app"))
-                        .font(.system(size: 18, weight: .semibold))
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.top, 8)
+                    SectionTitle(text: "Customize the app")
+                        .rise(0.04)
 
                     LazyVGrid(columns: columns, spacing: 10) {
                         NavigationLink { PlaceholderScreen(title: "Topics you follow") } label: {
@@ -52,11 +52,11 @@ struct ProfileView: View {
                             ProfileTile(title: "App icon", image: "tile_appicon")
                         }
                     }
+                    .buttonStyle(PressStyle())
+                    .rise(0.08)
 
-                    Text(tr("Your Vocabulary"))
-                        .font(.system(size: 18, weight: .semibold))
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.top, 8)
+                    SectionTitle(text: "Your Vocabulary")
+                        .rise(0.12)
 
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(shortcuts, id: \.title) { shortcut in
@@ -70,17 +70,24 @@ struct ProfileView: View {
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
+                                        .multilineTextAlignment(.leading)
+                                        .lineLimit(2)
+                                        .minimumScaleFactor(0.8)
                                     Spacer(minLength: 0)
                                 }
-                                .padding(.horizontal, 8)
-                                .frame(height: 66)
+                                .padding(.leading, 8)
+                                .padding(.trailing, 10)
+                                .frame(height: 64)
                                 .card()
+                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                             }
+                            .buttonStyle(PressStyle())
                         }
                     }
+                    .rise(0.16)
                 }
                 .foregroundStyle(Color.ink)
-                .padding(.horizontal, 16)
+                .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
@@ -109,14 +116,17 @@ struct ProfileTile: View {
             FillImage(name: image)
                 .frame(height: 124)
             Text(tr(title))
-                .font(.system(size: 16, weight: .semibold))
+                .font(.serif(18))
                 .foregroundStyle(Color.ink)
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
+                .multilineTextAlignment(.leading)
+                .lineLimit(2, reservesSpace: true)
+                .minimumScaleFactor(0.85)
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(12)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
+        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }
 
@@ -151,6 +161,7 @@ struct IconPicker: View {
                                         .stroke(Color.brandBlue, lineWidth: index == safeCharacter ? 3 : 0)
                                 )
                         }
+                        .buttonStyle(PressStyle())
                         .accessibilityLabel(tr(IconOptions.characters[index].name))
                     }
                 }
@@ -175,7 +186,9 @@ struct IconPicker: View {
                                         .stroke(index == safeBackground ? Color.brandBlue : Color.line,
                                                 lineWidth: index == safeBackground ? 3 : 1.5)
                                 )
+                                .contentShape(Rectangle())
                         }
+                        .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("%@ background", "\(IconOptions.backgrounds[index].name)"))
                     }
                 }
@@ -244,6 +257,7 @@ struct VoiceList: View {
                         ChoiceMark(on: voice == option.id)
                     }
                 }
+                .buttonStyle(PressStyle())
             }
         }
     }
@@ -280,7 +294,7 @@ struct ReminderSettings: View {
             }
             .padding(.horizontal, 18)
             .frame(height: 58)
-            .card(radius: 29)
+            .card(radius: 20)
 
             VStack(spacing: 0) {
                 DatePicker(tr("Start at"), selection: binding($startMinutes), displayedComponents: .hourAndMinute)

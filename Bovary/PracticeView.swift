@@ -11,15 +11,17 @@ struct PracticeView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(spacing: 16) {
                     ScreenHeader(title: "Practice")
                     HStack(spacing: 14) {
                         VStack(alignment: .leading, spacing: 4) {
                             Text(tr("What's your level?"))
-                                .font(.system(size: 17, weight: .semibold))
+                                .font(.serif(20))
+                                .fixedSize(horizontal: false, vertical: true)
                             Text(tr("See how much you currently know"))
                                 .font(.system(size: 14))
                                 .foregroundStyle(Color.muted)
+                                .fixedSize(horizontal: false, vertical: true)
                             NavigationLink {
                                 GameView(mode: .shuffle, title: "Level test")
                             } label: {
@@ -29,7 +31,9 @@ struct PracticeView: View {
                                     .padding(.horizontal, 16)
                                     .frame(height: 44)
                                     .background(Capsule().fill(Color.blueTint))
+                                    .contentShape(Capsule())
                             }
+                            .buttonStyle(PressStyle())
                             .padding(.top, 8)
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -37,19 +41,24 @@ struct PracticeView: View {
                             .resizable()
                             .scaledToFill()
                             .frame(width: 92, height: 92)
-                            .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                     }
                     .padding(16)
                     .card()
+                    .rise(0.04)
 
-                    SectionLabel(text: "For you")
+                    SectionTitle(text: "For you")
+                        .rise(0.08)
                     NavigationLink {
                         HistoryScreen()
                     } label: {
                         ImageRow(title: "Your history", image: "history")
                     }
+                    .buttonStyle(PressStyle())
+                    .rise(0.08)
 
-                    SectionLabel(text: "Challenges")
+                    SectionTitle(text: "Challenges")
+                        .rise(0.12)
                     HStack(spacing: 10) {
                         ForEach(challenges, id: \.image) { challenge in
                             NavigationLink {
@@ -60,17 +69,20 @@ struct PracticeView: View {
                                         .frame(height: 76)
                                         .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                                     Text(tr(challenge.mode.title))
-                                        .font(.system(size: 16, weight: .semibold))
+                                        .font(.serif(17))
                                         .foregroundStyle(Color.ink)
                                         .lineLimit(1)
-                                        .minimumScaleFactor(0.8)
+                                        .minimumScaleFactor(0.7)
                                 }
                                 .padding(12)
                                 .frame(maxWidth: .infinity, alignment: .leading)
                                 .card()
+                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                             }
+                            .buttonStyle(PressStyle())
                         }
                     }
+                    .rise(0.12)
 
                     NavigationLink {
                         GameView(mode: .shuffle)
@@ -78,32 +90,46 @@ struct PracticeView: View {
                         HStack(spacing: 14) {
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(tr("Try Game shuffle"))
-                                    .font(.system(size: 17, weight: .semibold))
+                                    .font(.serif(20))
+                                    .multilineTextAlignment(.leading)
+                                    .fixedSize(horizontal: false, vertical: true)
                                 Text(tr(GameMode.shuffle.rule))
                                     .font(.system(size: 14))
                                     .foregroundStyle(Color.muted)
+                                    .multilineTextAlignment(.leading)
+                                    .fixedSize(horizontal: false, vertical: true)
                             }
                             .foregroundStyle(Color.ink)
-                            Spacer(minLength: 0)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                             Image(systemName: "shuffle")
                                 .font(.system(size: 22, weight: .semibold))
                                 .foregroundStyle(Color.brandBlue)
+                                .frame(width: 44, height: 44)
+                                .background(Circle().fill(Color.blueTint))
                         }
                         .padding(16)
                         .card()
+                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
+                    .buttonStyle(PressStyle())
+                    .rise(0.16)
 
-                    SectionLabel(text: "Categories")
-                    ForEach(categories) { topic in
-                        NavigationLink {
-                            GameView(mode: .shuffle, title: topic.name, pool: topic.words)
-                        } label: {
-                            ImageRow(title: topic.name, image: topic.image)
+                    SectionTitle(text: "Categories")
+                        .rise(0.2)
+                    VStack(spacing: 10) {
+                        ForEach(categories) { topic in
+                            NavigationLink {
+                                GameView(mode: .shuffle, title: topic.name, pool: topic.words)
+                            } label: {
+                                ImageRow(title: topic.name, image: topic.image)
+                            }
+                            .buttonStyle(PressStyle())
                         }
                     }
+                    .rise(0.2)
                 }
                 .foregroundStyle(Color.ink)
-                .padding(.horizontal, 16)
+                .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
@@ -118,14 +144,19 @@ struct ImageRow: View {
     var body: some View {
         HStack(spacing: 0) {
             Text(tr(title))
-                .font(.system(size: 17, weight: .semibold))
+                .font(.serif(20))
                 .foregroundStyle(Color.ink)
-                .padding(.leading, 18)
+                .multilineTextAlignment(.leading)
+                .lineLimit(2)
+                .minimumScaleFactor(0.8)
+                .padding(.leading, 16)
+                .padding(.trailing, 10)
             Spacer(minLength: 0)
             FillImage(name: image)
                 .frame(width: 110, height: 78)
         }
         .frame(height: 78)
         .card()
+        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }

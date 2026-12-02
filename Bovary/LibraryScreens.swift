@@ -21,40 +21,99 @@ struct AppTheme {
     }
 }
 
-/// The six word-feed themes, as tappable cards. Used in onboarding and Profile.
+/// The word-feed themes. On top, today's word dressed in the chosen theme: it
+/// changes colour as a swatch is tapped. Used in onboarding, on the home page
+/// and in Profile.
 struct ThemeGrid: View {
     @AppStorage("theme") private var theme = 0
 
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 3)
+    private let word = Catalog.featured
 
     var body: some View {
-        LazyVGrid(columns: columns, spacing: 10) {
-            ForEach(AppTheme.all.indices, id: \.self) { index in
-                Button {
-                    Haptics.select()
-                    theme = index
-                    Backend.shared.scheduleSync()
-                } label: {
-                    RoundedRectangle(cornerRadius: 16, style: .continuous)
-                        .fill(AppTheme.all[index].ground)
-                        .frame(height: 162)
-                        .overlay(Text(tr("Aa")).font(.serif(22)).foregroundStyle(AppTheme.all[index].text))
-                        .overlay(
-                            RoundedRectangle(cornerRadius: 16, style: .continuous)
-                                .stroke(index == theme ? Color.brandBlue : Color.line,
-                                        lineWidth: index == theme ? 3 : 1.5)
-                        )
-                        .overlay(alignment: .topTrailing) {
-                            if index == theme {
-                                Image(systemName: "checkmark.circle.fill")
-                                    .foregroundStyle(Color.brandBlue, .white)
-                                    .padding(8)
-                            }
-                        }
+        VStack(spacing: 18) {
+            preview(AppTheme.at(theme))
+            LazyVGrid(columns: columns, spacing: 14) {
+                ForEach(AppTheme.all.indices, id: \.self) { index in
+                    swatch(index)
+                        .rise(0.06 + Double(index) * 0.04)
                 }
-                .accessibilityLabel(tr("%@ theme", "\(AppTheme.all[index].name)"))
             }
         }
+    }
+
+    private func preview(_ chosen: AppTheme) -> some View {
+        VStack(spacing: 8) {
+            Text(tr("Word of the day").uppercased())
+                .font(.system(size: 11, weight: .bold))
+                .tracking(1.6)
+                .opacity(0.7)
+            Text(word.text)
+                .font(.serif(42))
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Text(word.definition)
+                .font(.serif(17, weight: .medium))
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .opacity(0.9)
+        }
+        .foregroundStyle(chosen.text)
+        .padding(.horizontal, 20)
+        .frame(maxWidth: .infinity)
+        .frame(height: 180)
+        .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(chosen.ground))
+        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).strokeBorder(Color.line, lineWidth: 1.5))
+        .shadow(color: Color.ink.opacity(0.12), radius: 16, y: 10)
+        .accessibilityHidden(true)
+    }
+
+    private func swatch(_ index: Int) -> some View {
+        let item = AppTheme.all[index]
+        let on = index == theme
+        return Button {
+            Haptics.select()
+            withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) {
+                theme = index
+            }
+            Backend.shared.scheduleSync()
+        } label: {
+            VStack(spacing: 8) {
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .fill(item.ground)
+                    .frame(height: 84)
+                    .overlay(Text(verbatim: "Aa").font(.serif(26)).foregroundStyle(item.text))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .strokeBorder(Color.line, lineWidth: 1.5)
+                    )
+                    // The ring sits outside the swatch, so it shows on every colour.
+                    .padding(4)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 22, style: .continuous)
+                            .strokeBorder(Color.brandBlue, lineWidth: on ? 2.5 : 0)
+                    )
+                    .overlay(alignment: .topTrailing) {
+                        if on {
+                            Image(systemName: "checkmark.circle.fill")
+                                .font(.system(size: 21))
+                                .foregroundStyle(Color.white, Color.brandBlue)
+                                .offset(x: 6, y: -6)
+                                .transition(.scale(scale: 0.3).combined(with: .opacity))
+                        }
+                    }
+                    .scaleEffect(on ? 1 : 0.93)
+                Text(tr(item.name))
+                    .font(.system(size: 13, weight: on ? .bold : .medium))
+                    .foregroundStyle(on ? Color.ink : Color.muted)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityLabel(tr("%@ theme", "\(item.name)"))
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
@@ -100,13 +159,15 @@ struct WordRow: View {
                         .multilineTextAlignment(.leading)
                     if let caption {
                         Text(tr(caption))
-                            .font(.system(size: 12))
+                            .font(.system(size: 13))
                             .foregroundStyle(Color.muted)
                     }
                 }
                 .foregroundStyle(Color.ink)
                 .frame(maxWidth: .infinity, alignment: .leading)
+                .contentShape(Rectangle())
             }
+            .buttonStyle(PressStyle())
             Button {
                 Haptics.tap()
                 store.toggleFavorite(word.text)
@@ -115,7 +176,9 @@ struct WordRow: View {
                     .font(.system(size: 20))
                     .foregroundStyle(store.isFavorite(word.text) ? Color.brandBlue : Color.ink)
                     .frame(width: 44, height: 44)
+                    .contentShape(Rectangle())
             }
+            .buttonStyle(PressStyle())
             .accessibilityLabel(tr(store.isFavorite(word.text) ? "Remove from favorites" : "Add to favorites"))
         }
         .padding(.leading, 16)
@@ -143,6 +206,7 @@ struct ListScreen<Content: View>: View {
                     .font(.serif(20, weight: .medium))
                     .foregroundStyle(Color.muted)
                     .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
                     .padding(.horizontal, 32)
                     .padding(.top, 120)
                     .frame(maxWidth: .infinity)
@@ -150,7 +214,8 @@ struct ListScreen<Content: View>: View {
                 LazyVStack(spacing: 10) {
                     content()
                 }
-                .padding(16)
+                .padding(.horizontal, 20)
+                .padding(.vertical, 16)
             }
         }
         .background(Color.cream)
@@ -213,12 +278,17 @@ struct TopicScreen: View {
                 GameView(mode: .shuffle, title: topic.name, pool: words)
             } label: {
                 Text(tr("Practice these %@ words", "\(words.count)"))
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(.system(size: 18, weight: .semibold))
                     .foregroundStyle(.white)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                    .padding(.horizontal, 16)
                     .frame(maxWidth: .infinity)
-                    .frame(height: 56)
+                    .frame(height: 60)
                     .background(Capsule().fill(Color.brandBlue))
+                    .contentShape(Capsule())
             }
+            .buttonStyle(PressStyle())
             ForEach(words) { word in
                 WordRow(word: word)
             }
@@ -242,12 +312,14 @@ struct CollectionsScreen: View {
                 } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(tr(collection.name)).font(.serif(22))
+                            Text(tr(collection.name))
+                                .font(.serif(22))
+                                .multilineTextAlignment(.leading)
                             Text(collection.words.count == 1 ? tr("1 word") : tr("%@ words", "\(collection.words.count)"))
                                 .font(.system(size: 14))
                                 .foregroundStyle(Color.muted)
                         }
-                        Spacer()
+                        .frame(maxWidth: .infinity, alignment: .leading)
                         Image(systemName: "chevron.right")
                             .font(.system(size: 14, weight: .semibold))
                             .foregroundStyle(Color.muted)
@@ -255,7 +327,9 @@ struct CollectionsScreen: View {
                     .foregroundStyle(Color.ink)
                     .padding(16)
                     .card()
+                    .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
+                .buttonStyle(PressStyle())
             }
         }
         .toolbar {
@@ -443,6 +517,9 @@ struct SettingsScreen: View {
                 Text(tr("Bovary %@", "\(version)"))
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Color.cream)
+        .tint(Color.brandBlue)
         .navigationTitle(tr("Settings"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {

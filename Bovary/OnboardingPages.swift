@@ -1508,11 +1508,19 @@ struct ManifestoPage: View {
     @State private var shown = 0
     @State private var finished = false
 
-    private let paragraphs = [
-        split(tr("Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought.")),
-        split(tr("That's why we built Bovary, named after one of the most iconic novels of all time.")),
-        split(tr("We want to help you grow closer to your language, as if you were playing a game."))
-    ]
+    private let paragraphs: [[String]]
+    /// The first page carries the conviction, set larger.
+    private let lead: Bool
+
+    init(part: Int, next: @escaping () -> Void) {
+        self.next = next
+        lead = part == 0
+        let texts = lead
+            ? ["Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought."]
+            : ["That's why we built Bovary, named after one of the most iconic novels of all time.",
+               "We want to help you grow closer to your language, as if you were playing a game."]
+        paragraphs = texts.map { split(tr($0)) }
+    }
 
     /// How many words come before a given paragraph.
     private func start(_ index: Int) -> Int {
@@ -1529,7 +1537,7 @@ struct ManifestoPage: View {
                 VStack(spacing: 14) {
                     ForEach(paragraphs.indices, id: \.self) { index in
                         written(paragraphs[index], shown: shown - start(index))
-                            .font(.serif(index == 0 ? 23 : 19, weight: index == 0 ? .bold : .medium))
+                            .font(.serif(lead ? 25 : 21, weight: lead ? .bold : .medium))
                             .lineSpacing(2)
                             .multilineTextAlignment(.center)
                             .minimumScaleFactor(0.8)
@@ -1652,8 +1660,15 @@ struct GiftPage: View {
                 }
                 .rotationEffect(.degrees(open > 0 ? 0 : (wobble ? 3 : -3)), anchor: .bottom)
             }
-            .frame(height: 320)
+            .frame(height: 300)
             .accessibilityHidden(true)
+            Text(tr("We really want you to try Bovary for free."))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 12)
+                .reveal(finished)
             Spacer(minLength: 12)
             TapToContinue(shown: finished, action: next)
         }
@@ -1720,6 +1735,14 @@ struct ReminderPage: View {
                 .padding(.horizontal, 12)
                 .padding(.top, 32)
                 .accessibilityLabel(words.joined(separator: " "))
+            Text(tr("So you can try the app with complete peace of mind."))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 12)
+                .padding(.top, 12)
+                .reveal(finished)
             HStack(spacing: 8) {
                 Image(systemName: "checkmark.seal.fill")
                     .foregroundStyle(Color.brandBlue)

@@ -33,7 +33,8 @@ enum OnboardingStep {
     case growth
     /// What a richer vocabulary brings, then why Bovary exists. Both are written out word by word.
     case benefits
-    case manifesto
+    /// In two pages: the conviction first, then the name and the promise.
+    case manifesto(part: Int)
     case gift
     case reminder
     case splash
@@ -123,7 +124,8 @@ enum OnboardingStep {
         .rating,
         .account,
         .benefits,
-        .manifesto,
+        .manifesto(part: 0),
+        .manifesto(part: 1),
         .gift,
         .reminder,
         .offer,
@@ -378,8 +380,8 @@ struct OnboardingView: View {
             GrowthPage(next: next)
         case .benefits:
             BenefitsPage(next: next)
-        case .manifesto:
-            ManifestoPage(next: next)
+        case let .manifesto(part):
+            ManifestoPage(part: part, next: next)
         case .gift:
             GiftPage(next: next)
         case .reminder:
@@ -495,10 +497,20 @@ private struct AccountPage: View {
             // The three choices share one width, one height and one text size,
             // and each logo sits in a slot of the same width.
             VStack(spacing: 10) {
-                provider(.apple, symbol: "apple.logo", title: "Continue with Apple", dark: true)
-                    .rise(0.2)
-                provider(.google, symbol: "g.circle.fill", title: "Continue with Google", dark: false)
-                    .rise(0.27)
+                provider(.apple, title: "Continue with Apple", dark: true) {
+                    Image(systemName: "apple.logo")
+                        .font(.system(size: 20, weight: .medium))
+                        // The glyph sits low in its box: lifted to look centred on the text.
+                        .offset(y: -1.5)
+                }
+                .rise(0.2)
+                provider(.google, title: "Continue with Google", dark: false) {
+                    Image("google_g")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 20, height: 20)
+                }
+                .rise(0.27)
                 Button {
                     next()
                 } label: {
@@ -525,14 +537,15 @@ private struct AccountPage: View {
         }
     }
 
-    private func provider(_ provider: Backend.Provider, symbol: String, title: String, dark: Bool) -> some View {
+    private func provider<Logo: View>(_ provider: Backend.Provider, title: String, dark: Bool,
+                                      @ViewBuilder logo: () -> Logo) -> some View {
         Button {
             signIn(provider)
         } label: {
             HStack(spacing: 10) {
-                Image(systemName: symbol)
-                    .font(.system(size: 19, weight: .semibold))
+                logo()
                     .frame(width: 24, height: 24)
+                    .accessibilityHidden(true)
                 Text(tr(title))
                     .font(.system(size: 17, weight: .semibold))
                     .lineLimit(1)
@@ -554,7 +567,11 @@ private struct AccountPage: View {
 private struct RatingPage: View {
     let next: () -> Void
     @Environment(\.requestReview) private var requestReview
+    @Environment(\.scenePhase) private var scenePhase
     @State private var asked = false
+    /// Apple's prompt takes the app out of the foreground while it is up.
+    @State private var promptUp = false
+    @State private var moved = false
 
     private let proof = SocialProof.current
     private let gold = Color(hex: 0xF2B01E)
@@ -666,15 +683,36 @@ private struct RatingPage: View {
             .scrollBounceBehavior(.basedOnSize)
             }
             PrimaryButton(title: "Yes, I'll help!", enabled: !asked, haptic: false) {
+                Haptics.tap()
                 asked = true
                 requestReview()
-                // Apple's prompt gets the screen to itself before the next page comes.
-                DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { next() }
             }
             .padding(.top, 8)
         }
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, OnboardingLayout.bottom)
+        // The prompt comes on this page, at the tap. The flow moves on when it
+        // is answered or declined.
+        .onChange(of: scenePhase) { _, phase in
+            guard asked else { return }
+            if phase != .active {
+                promptUp = true
+            } else if promptUp {
+                moveOn()
+            }
+        }
+        .task(id: asked) {
+            // iOS decides whether to show the prompt at all: with none after
+            // a moment, the flow goes on by itself.
+            guard asked, (try? await Task.sleep(nanoseconds: 2_200_000_000)) != nil else { return }
+            if !promptUp { moveOn() }
+        }
+    }
+
+    private func moveOn() {
+        guard !moved else { return }
+        moved = true
+        next()
     }
 }
 

@@ -7,6 +7,8 @@ import RevenueCat
 /// the discount once, if there is one, and after that simply moves on.
 struct OfferView: View {
     let onContinue: () -> Void
+    /// Opens straight on the lower price, while its 24 hours last.
+    var discountFirst: Bool = false
 
     @ObservedObject private var subscriptions = Subscriptions.shared
     @AppStorage("discountOffered") private var discountOffered = false
@@ -29,7 +31,7 @@ struct OfferView: View {
     var body: some View {
         ZStack {
             Color.cream.ignoresSafeArea()
-            if showDiscount, let offer = subscriptions.discount {
+            if showDiscount || (discountFirst && DiscountWindow.remaining() > 0), let offer = subscriptions.discount {
                 DiscountView(offer: offer, regular: plan, buy: buy, decline: onContinue)
                     .transition(.opacity.combined(with: .scale(scale: 1.04)))
             } else {
@@ -50,6 +52,13 @@ struct OfferView: View {
             Text(tr(message ?? ""))
         }
         .task { await subscriptions.refresh() }
+        .onDisappear {
+            // Closed or swiped away without subscribing: the lower price stays
+            // within reach for 24 hours, from the crown on the home page.
+            if !subscriptions.isPremium, subscriptions.discount != nil {
+                DiscountWindow.start()
+            }
+        }
         .task {
             for (step, delay) in [0.25, 0.6, 0.55, 0.55, 0.6].enumerated() {
                 guard (try? await Task.sleep(nanoseconds: UInt64(delay * 1_000_000_000))) != nil else { return }
@@ -79,32 +88,49 @@ struct OfferView: View {
                         .font(.system(size: 15, weight: .semibold))
                         .foregroundStyle(Color.muted)
                         .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .accessibilityLabel(tr("Close"))
                 .opacity(canClose || plan == nil ? 1 : 0)
                 .disabled(!(canClose || plan == nil))
                 Spacer()
             }
+            .padding(.horizontal, 8)
             if let plan {
-                if let days = trialDays {
-                    trialPage(plan, days: days)
-                } else {
-                    plainPage(plan)
+                // Bovary explains, the steps sit on one card, and the button
+                // stays at the bottom: the same frame as the onboarding pages.
+                ScrollView {
+                    VStack(spacing: 18) {
+                        if let days = trialDays {
+                            trialPage(plan, days: days)
+                        } else {
+                            plainPage(plan)
+                        }
+                    }
+                    .padding(.horizontal, OnboardingLayout.side)
+                    .padding(.bottom, OnboardingLayout.gap)
                 }
+                .scrollBounceBehavior(.basedOnSize)
+                .scrollIndicators(.hidden)
+                VStack(spacing: 10) {
+                    PrimaryButton(title: trialDays == nil ? "Subscribe" : "Start my free trial") { buy(plan) }
+                    priceLines(plan)
+                }
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, 8)
+                .reveal(phase >= 5)
             } else {
                 Spacer()
-                Text(tr("Unlock all of Bovary"))
-                    .font(.serif(30))
-                Text(tr("Plans are not available right now."))
-                    .font(.system(size: 15))
-                    .foregroundStyle(Color.muted)
-                    .padding(.top, 8)
+                Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
+                       mascot: 96)
+                    .padding(.horizontal, OnboardingLayout.side)
                 Spacer()
                 PrimaryButton(title: "Continue", action: onContinue)
+                    .padding(.horizontal, OnboardingLayout.side)
             }
             footer
+                .padding(.horizontal, OnboardingLayout.side)
         }
-        .padding(.horizontal, 20)
         .padding(.bottom, 8)
     }
 
@@ -112,20 +138,8 @@ struct OfferView: View {
     /// reminder comes and when the first payment is taken.
     @ViewBuilder
     private func trialPage(_ plan: Package, days: Int) -> some View {
-        Text(tr("How your free trial works"))
-            .font(.serif(30))
-            .multilineTextAlignment(.center)
-            .reveal(phase >= 1)
-        HStack(alignment: .firstTextBaseline, spacing: 8) {
-            Text(plan.zeroPrice)
-                .font(.serif(46))
-            Text(tr("today"))
-                .font(.system(size: 18, weight: .medium))
-                .foregroundStyle(Color.muted)
-        }
-        .padding(.top, 10)
-        .reveal(phase >= 1)
-
+        Speech(title: tr("Free for %@ days.", "\(days)"),
+               subtitle: tr("%@ today. Here is how your trial goes.", plan.zeroPrice), mascot: 64)
         VStack(alignment: .leading, spacing: 0) {
             TimelineRow(symbol: "lock.open.fill", when: "Today",
                         title: "You unlock everything",
@@ -140,22 +154,16 @@ struct OfferView: View {
                         detail: tr("You're charged %@ for the year, unless you cancel before.", "\(plan.price)"), last: true)
                 .reveal(phase >= 4)
         }
-        .padding(.top, 26)
-        Spacer(minLength: 12)
-        VStack(spacing: 10) {
-            PrimaryButton(title: "Start my free trial") { buy(plan) }
-            priceLines(plan, lead: tr("Free for %@ days, then %@ per %@", "\(days)", "\(plan.price)", plan.periodName))
-        }
-        .reveal(phase >= 5)
+        .padding(18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card(radius: 24)
+        .reveal(phase >= 1)
     }
 
-    /// The trial was already used: the same plain page, without the timeline.
+    /// The trial was already used: the same page, with what the subscription opens.
     @ViewBuilder
     private func plainPage(_ plan: Package) -> some View {
-        Text(tr("Unlock all of Bovary"))
-            .font(.serif(30))
-            .multilineTextAlignment(.center)
-            .reveal(phase >= 1)
+        Speech(title: tr("Unlock all of Bovary"), mascot: 64)
         VStack(alignment: .leading, spacing: 0) {
             TimelineRow(symbol: "text.book.closed.fill", when: "Words",
                         title: "Every word of the catalogue",
@@ -170,35 +178,34 @@ struct OfferView: View {
                         detail: "Short games that make the words stick.", last: true)
                 .reveal(phase >= 4)
         }
-        .padding(.top, 26)
-        Spacer(minLength: 12)
-        VStack(spacing: 10) {
-            PrimaryButton(title: "Subscribe") { buy(plan) }
-            priceLines(plan, lead: tr("%@ per %@", "\(plan.price)", plan.periodName))
-        }
-        .reveal(phase >= 5)
+        .padding(18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card(radius: 24)
+        .reveal(phase >= 1)
     }
 
-    /// Under the button: what is billed, then the same amount per month, larger.
-    private func priceLines(_ plan: Package, lead: String) -> some View {
-        VStack(spacing: 4) {
-            Text(tr(lead))
-                .font(.system(size: 15))
-            if let monthly = plan.monthlyEquivalent {
-                Text(tr("That's %@ per month", "\(monthly)"))
-                    .font(.serif(24))
+    /// Under the button: what is billed and when, then the way out.
+    private func priceLines(_ plan: Package) -> some View {
+        VStack(spacing: 3) {
+            if let days = trialDays {
+                Text(tr("Free for %@ days, then %@ per %@", "\(days)", "\(plan.price)", plan.periodName))
+                    .font(.system(size: 15, weight: .medium))
+            } else {
+                Text(tr("%@ per %@", "\(plan.price)", plan.periodName))
+                    .font(.system(size: 15, weight: .medium))
             }
             Text(tr("No commitment. Cancel anytime."))
                 .font(.system(size: 13))
                 .foregroundStyle(Color.muted)
-                .padding(.top, 2)
         }
         .multilineTextAlignment(.center)
+        .fixedSize(horizontal: false, vertical: true)
     }
 
     private var footer: some View {
         HStack {
             Button(tr("Restore")) { restore() }
+                .frame(minHeight: 40)
             Spacer()
             Button(tr("Terms & Conditions")) {}
             Spacer()
@@ -214,6 +221,7 @@ struct OfferView: View {
     private func close() {
         if subscriptions.discount != nil, !discountOffered {
             discountOffered = true
+            DiscountWindow.start()
             showDiscount = true
         } else {
             onContinue()
@@ -272,7 +280,7 @@ private struct TimelineRow: View {
                     .font(.system(size: 16, weight: .semibold))
                     .foregroundStyle(.white)
                     .frame(width: 40, height: 40)
-                    .background(Circle().fill(Color.ink))
+                    .background(Circle().fill(Color.brandBlue))
                 Rectangle()
                     .fill(Color.line)
                     .frame(width: 3)
@@ -298,8 +306,38 @@ private struct TimelineRow: View {
     }
 }
 
-/// The lower yearly price, shown once to someone who closed the main offer.
-/// "No thanks" only appears after a few seconds.
+/// The 24 hours during which the lower price can still be taken. They start
+/// when the offer is first closed or swiped away, and they never start again.
+enum DiscountWindow {
+    static let key = "discountUntil"
+    static let length: TimeInterval = 24 * 3600
+
+    static var end: Date? {
+        let stamp = UserDefaults.standard.double(forKey: key)
+        return stamp > 0 ? Date(timeIntervalSince1970: stamp) : nil
+    }
+
+    /// Starts the 24 hours, the first time only.
+    static func start() {
+        guard end == nil else { return }
+        UserDefaults.standard.set(Date().timeIntervalSince1970 + length, forKey: key)
+    }
+
+    static func remaining(at now: Date = Date()) -> TimeInterval {
+        guard let end else { return 0 }
+        return max(0, end.timeIntervalSince(now))
+    }
+
+    /// "23:59:07".
+    static func clock(_ seconds: TimeInterval) -> String {
+        let total = Int(seconds)
+        return String(format: "%02d:%02d:%02d", total / 3600, total / 60 % 60, total % 60)
+    }
+}
+
+/// The lower yearly price, for someone who closed the main offer: Bovary
+/// holds it out on a card, with the time it has left. "No thanks" only
+/// appears after a few seconds.
 private struct DiscountView: View {
     let offer: Offering
     let regular: Package?
@@ -307,9 +345,6 @@ private struct DiscountView: View {
     let decline: () -> Void
 
     @State private var canDecline = false
-    @State private var pulse = false
-
-    private let gold = Color(hex: 0xFFD84A)
 
     private var package: Package? { offer.annual ?? offer.availablePackages.first }
 
@@ -330,103 +365,51 @@ private struct DiscountView: View {
     }
 
     var body: some View {
-        ZStack {
-            LinearGradient(colors: [Color.brandBlue, Color(hex: 0x062E99)], startPoint: .top, endPoint: .bottom)
-                .ignoresSafeArea()
-            VStack(spacing: 0) {
-                Text(tr("ONE-TIME OFFER"))
-                    .font(.system(size: 13, weight: .heavy))
-                    .tracking(2)
-                    .foregroundStyle(Color.ink)
-                    .padding(.horizontal, 16)
-                    .padding(.vertical, 8)
-                    .background(Capsule().fill(gold))
-                    .padding(.top, 24)
-                    .rise(0.05)
-                Spacer(minLength: 8)
-                if let percent {
-                    ZStack {
-                        Image(systemName: "seal.fill")
-                            .font(.system(size: 190))
-                            .foregroundStyle(gold)
-                            .shadow(color: .black.opacity(0.25), radius: 18, y: 10)
-                        Text(tr("-%@%%", "\(percent)"))
-                            .font(.serif(54))
-                            .foregroundStyle(Color.ink)
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(spacing: 20) {
+                    Speech(title: tr("Wait, I kept something for you."),
+                           subtitle: tr("A lower price, for 24 hours only."), mascot: 84)
+                    if let package {
+                        card(package)
+                            .rise(0.25)
                     }
-                    .rotationEffect(.degrees(-9))
-                    .scaleEffect(pulse ? 1.05 : 0.97)
-                    .modifier(Pop(delay: 0.15))
-                    .accessibilityLabel(tr("%@ percent off", "\(percent)"))
                 }
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, 36)
+                .padding(.bottom, OnboardingLayout.gap)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            VStack(spacing: 8) {
                 if let package {
-                    Text(tr("A full %@ of Bovary for only", package.periodName))
-                        .font(.serif(24))
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 18)
-                        .rise(0.35)
-                    if let monthly = package.monthlyEquivalent {
-                        Text(monthly)
-                            .font(.serif(72))
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.6)
-                            .rise(0.45)
-                        Text(tr("per month"))
-                            .font(.system(size: 20, weight: .bold))
-                            .foregroundStyle(gold)
-                            .rise(0.55)
-                    } else {
-                        Text(package.price)
-                            .font(.serif(72))
-                            .rise(0.45)
-                    }
-                    Text(tr("You'll only see this price once."))
-                        .font(.system(size: 14))
-                        .opacity(0.8)
-                        .padding(.top, 8)
-                        .rise(0.75)
-                }
-                Spacer(minLength: 8)
-                if let package {
-                    Button {
-                        Haptics.tap()
-                        buy(package)
-                    } label: {
-                        Text(tr("Claim my discount"))
-                            .font(.system(size: 19, weight: .bold))
-                            .foregroundStyle(Color.ink)
-                            .frame(maxWidth: .infinity)
-                            .frame(height: 62)
-                            .background(Capsule().fill(gold))
-                            .shadow(color: .black.opacity(0.25), radius: 14, y: 8)
-                    }
-                    .scaleEffect(pulse ? 1.02 : 0.99)
-                    .rise(0.85)
-                    Text(tr(billed(package)))
+                    PrimaryButton(title: "Claim my discount") { buy(package) }
+                    Text(billed(package))
                         .font(.system(size: 12))
-                        .opacity(0.8)
+                        .foregroundStyle(Color.muted)
                         .multilineTextAlignment(.center)
-                        .padding(.top, 10)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
-                Button(tr("No thanks")) {
+                Button {
                     Haptics.tap()
                     decline()
+                } label: {
+                    Text(tr("No thanks"))
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundStyle(Color.muted)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 44)
+                        .contentShape(Rectangle())
                 }
-                .font(.system(size: 16, weight: .semibold))
-                .frame(height: 48)
-                .opacity(canDecline ? 0.85 : 0)
+                .opacity(canDecline ? 1 : 0)
                 .disabled(!canDecline)
             }
-            .foregroundStyle(.white)
-            .padding(.horizontal, 20)
+            .padding(.horizontal, OnboardingLayout.side)
+            .padding(.top, 8)
             .padding(.bottom, 8)
         }
-        .onAppear {
-            Haptics.success()
-            withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) {
-                pulse = true
-            }
-        }
+        .foregroundStyle(Color.ink)
+        .onAppear { Haptics.success() }
         .task {
             // The way out stays hidden for five seconds.
             guard (try? await Task.sleep(nanoseconds: 5_000_000_000)) != nil else { return }
@@ -434,5 +417,56 @@ private struct DiscountView: View {
                 canDecline = true
             }
         }
+    }
+
+    private func card(_ package: Package) -> some View {
+        VStack(spacing: 8) {
+            CardLabel(text: "ONE-TIME OFFER")
+            if let percent {
+                Text(tr("-%@%%", "\(percent)"))
+                    .font(.serif(76))
+                    .foregroundStyle(Color.brandBlue)
+                    .modifier(Pop(delay: 0.35))
+                    .accessibilityLabel(tr("%@ percent off", "\(percent)"))
+            }
+            Text(tr("A full %@ of Bovary for only", package.periodName))
+                .font(.serif(20, weight: .medium))
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                Text(package.price)
+                    .font(.serif(40))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                if let regular, percent != nil {
+                    Text(regular.price)
+                        .font(.system(size: 18))
+                        .strikethrough()
+                        .foregroundStyle(Color.muted)
+                }
+            }
+            if DiscountWindow.remaining() > 0 {
+                Rectangle()
+                    .fill(Color.line)
+                    .frame(height: 1)
+                    .padding(.vertical, 8)
+                HStack(spacing: 8) {
+                    Image(systemName: "clock")
+                        .font(.system(size: 15, weight: .semibold))
+                    Text(tr("This price is yours for"))
+                        .font(.system(size: 15))
+                    TimelineView(.periodic(from: .now, by: 1)) { context in
+                        Text(DiscountWindow.clock(DiscountWindow.remaining(at: context.date)))
+                            .font(.system(size: 16, weight: .bold))
+                            .monospacedDigit()
+                            .foregroundStyle(Color.brandBlue)
+                    }
+                }
+                .foregroundStyle(Color.muted)
+            }
+        }
+        .padding(22)
+        .frame(maxWidth: .infinity)
+        .card(radius: 28)
     }
 }

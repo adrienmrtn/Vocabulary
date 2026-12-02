@@ -20,7 +20,7 @@ struct TopicsView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(spacing: 16) {
                     ScreenHeader(title: "Explore topics")
                     HStack(spacing: 10) {
                         Image(systemName: "magnifyingglass")
@@ -29,9 +29,11 @@ struct TopicsView: View {
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
                     }
-                    .padding(.horizontal, 14)
-                    .frame(height: 46)
-                    .background(Capsule().fill(Color(hex: 0xF3EAE4)))
+                    .padding(.horizontal, 16)
+                    .frame(height: 48)
+                    .background(Capsule().fill(Color.white))
+                    .overlay(Capsule().strokeBorder(Color.line, lineWidth: 1.5))
+                    .rise(0.04)
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(shortcuts, id: \.title) { shortcut in
                             NavigationLink {
@@ -45,19 +47,23 @@ struct TopicsView: View {
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
+                                        .multilineTextAlignment(.leading)
+                                        .lineLimit(2)
+                                        .minimumScaleFactor(0.85)
                                     Spacer(minLength: 0)
                                 }
                                 .padding(.horizontal, 14)
-                                .frame(height: 62)
+                                .frame(height: 64)
                                 .card()
+                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                             }
+                            .buttonStyle(PressStyle())
                         }
                     }
+                    .rise(0.08)
 
-                    Text(tr("About ourselves"))
-                        .font(.system(size: 18, weight: .semibold))
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.top, 8)
+                    SectionTitle(text: "About ourselves")
+                        .rise(0.12)
 
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(topics) { topic in
@@ -66,11 +72,13 @@ struct TopicsView: View {
                             } label: {
                                 TopicTile(topic: topic)
                             }
+                            .buttonStyle(PressStyle())
                         }
                     }
+                    .rise(0.16)
                 }
                 .foregroundStyle(Color.ink)
-                .padding(.horizontal, 16)
+                .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
@@ -98,12 +106,31 @@ struct TopicTile: View {
             FillImage(name: topic.image)
                 .frame(height: 124)
             Text(tr(topic.name))
-                .font(.system(size: 16, weight: .semibold))
+                .font(.serif(18))
                 .foregroundStyle(Color.ink)
+                .multilineTextAlignment(.leading)
+                .lineLimit(2, reservesSpace: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(12)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
+        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+    }
+}
+
+/// The serif title that opens a group of cards on a tab. The key is translated here.
+struct SectionTitle: View {
+    let text: String
+
+    var body: some View {
+        Text(tr(text))
+            .font(.serif(22))
+            .foregroundStyle(Color.ink)
+            .multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.top, 8)
+            .accessibilityAddTraits(.isHeader)
     }
 }
 

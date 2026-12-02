@@ -19,7 +19,7 @@ then `xcodegen generate`).
 
 ## What is in this first version
 
-- **Onboarding**: 38 pages driven by one list in `OnboardingView.swift`, under
+- **Onboarding**: 39 pages driven by one list in `OnboardingView.swift`, under
   a bar with a back chevron and the progress. No question can be skipped: an
   answer is chosen, then confirmed with the button, which sits at the same
   place on every page. Pages cross-fade with a slight rise; there is no swipe,
@@ -43,7 +43,12 @@ then `xcodegen generate`).
   bundled in `Bovary/Fonts` and registered at launch.
 - **Words**: one word per screen in a vertical paging feed. The page follows
   the finger, snaps into place and gives a soft tap on landing. Tap the
-  pronunciation to hear it.
+  pronunciation to hear it, and "Discover its story" for the word's detail,
+  where the origin comes first. Above the feed, a crown opens the offer for
+  members who do not subscribe, and three dots open the feed's options:
+  sixteen filters read from the catalogue (the ten topics, the three levels,
+  words quoted by authors, favorites, words not seen yet), the history and the
+  themes. A filter keeps the same rule as the feed: up to twenty words a day.
 - **Practice**: mini-games built from the catalogue. Five kinds of question
   (meaning, fill the gap, synonym, true or false, listening) and four modes:
   Sprint (ten questions against the clock), Rush (60 seconds), Perfection
@@ -228,7 +233,10 @@ an app update:
 
 - the paywall sells the yearly package of the **current offering** and explains
   the trial as a timeline; its close button appears after eight seconds;
-- closing it shows the offering named `discount`, a single time ever;
+- closing it shows the offering named `discount`. From the first time the
+  paywall is closed or swiped away, that lower price stays available for 24
+  hours: the crown on the home page counts the time down and opens it. After
+  that the crown opens the regular offer, and the 24 hours never start again;
 - a trial purchase schedules a local notification for the day before it ends;
 - every plan unlocks the entitlement `premium`.
 
