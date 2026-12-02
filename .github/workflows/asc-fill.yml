@@ -1,0 +1,35 @@
+name: App Store Connect missing fields
+
+# Writes the privacy policy URL, the support URL, the copyright and the notes
+# for the reviewer where App Store Connect has none. A field that already
+# holds something is never overwritten. Started by hand, or by a push that
+# touches the script on a working branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - fastlane/asc_fill.rb
+      - .github/workflows/asc-fill.yml
+
+concurrency: app-store-connect-fill
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Fill the missing fields
+        run: bundle exec ruby fastlane/asc_fill.rb
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
