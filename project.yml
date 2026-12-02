@@ -31,6 +31,8 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.vikstudios.bovary
         CODE_SIGN_ENTITLEMENTS: Bovary.entitlements
         GENERATE_INFOPLIST_FILE: YES
+        # The languages the app is offered in, so iOS shows its own texts in them.
+        INFOPLIST_FILE: BovaryInfo.plist
         INFOPLIST_KEY_CFBundleDisplayName: Bovary
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
@@ -38,7 +40,7 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         # Ships every "Icon-<character>-<background>" set so the member can switch icon.
         ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS: YES
-        MARKETING_VERSION: "0.1.0"
+        MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "1"
@@ -54,6 +56,6 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_FILE: BovaryWidgetInfo.plist
         INFOPLIST_KEY_CFBundleDisplayName: Bovary
-        MARKETING_VERSION: 0.1.0
+        MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: 1
         SKIP_INSTALL: YES

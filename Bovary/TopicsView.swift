@@ -14,7 +14,10 @@ struct TopicsView: View {
     private var topics: [Topic] {
         let trimmed = query.trimmingCharacters(in: .whitespaces)
         guard !trimmed.isEmpty else { return Topic.all }
-        return Topic.all.filter { $0.name.localizedCaseInsensitiveContains(trimmed) }
+        // The name as the member reads it, whatever its case and accents.
+        return Topic.all.filter {
+            tr($0.name).localizedStandardContains(trimmed) || $0.name.localizedStandardContains(trimmed)
+        }
     }
 
     var body: some View {
@@ -67,12 +70,11 @@ struct TopicsView: View {
 
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(topics) { topic in
-                            NavigationLink {
+                            TopicLink(topic: topic) {
                                 TopicScreen(topic: topic)
                             } label: {
                                 TopicTile(topic: topic)
                             }
-                            .buttonStyle(PressStyle())
                         }
                     }
                     .rise(0.16)
@@ -98,13 +100,101 @@ extension TopicsView {
     }
 }
 
+/// The one way into a topic. A topic kept for subscribers opens the offer
+/// instead of its destination, and opens normally once the member subscribes.
+struct TopicLink<Destination: View, Label: View>: View {
+    let topic: Topic
+    @ViewBuilder let destination: () -> Destination
+    @ViewBuilder let label: () -> Label
+
+    @ObservedObject private var subscriptions = Subscriptions.shared
+    @State private var showOffer = false
+
+    var body: some View {
+        Group {
+            if topic.isLocked {
+                Button {
+                    Haptics.tap()
+                    showOffer = true
+                } label: {
+                    label()
+                }
+                .buttonStyle(PressStyle())
+            } else {
+                NavigationLink {
+                    destination()
+                } label: {
+                    label()
+                }
+                .buttonStyle(PressStyle())
+            }
+        }
+        .sheet(isPresented: $showOffer) {
+            OfferView(onContinue: { showOffer = false })
+                .presentationDetents([.large])
+        }
+    }
+}
+
+/// The small lock drawn on a topic kept for subscribers.
+struct LockBadge: View {
+    var body: some View {
+        Image(systemName: "lock.fill")
+            .font(.system(size: 12, weight: .bold))
+            .foregroundStyle(.white)
+            .frame(width: 28, height: 28)
+            .background(Circle().fill(Color.ink.opacity(0.78)))
+            .accessibilityLabel(tr("Premium"))
+    }
+}
+
+/// What a topic kept for subscribers shows to everyone else, wherever it was
+/// opened from: a lock, and the way to the offer.
+struct LockedTopicNotice: View {
+    @State private var showOffer = false
+
+    var body: some View {
+        VStack(spacing: 20) {
+            Image(systemName: "lock.fill")
+                .font(.system(size: 30, weight: .semibold))
+                .foregroundStyle(Color.brandBlue)
+                .frame(width: 84, height: 84)
+                .background(Circle().fill(Color.blueTint))
+                .accessibilityHidden(true)
+            Text(tr("All ten, in your feed, your lists and your games."))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+            PrimaryButton(title: "Unlock all of Bovary") {
+                showOffer = true
+            }
+        }
+        .padding(.horizontal, 32)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color.cream.ignoresSafeArea())
+        .sheet(isPresented: $showOffer) {
+            OfferView(onContinue: { showOffer = false })
+                .presentationDetents([.large])
+        }
+    }
+}
+
 struct TopicTile: View {
     let topic: Topic
+
+    @ObservedObject private var subscriptions = Subscriptions.shared
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             FillImage(name: topic.image)
                 .frame(height: 124)
+                .overlay(alignment: .topTrailing) {
+                    if topic.isLocked {
+                        LockBadge()
+                            .padding(8)
+                    }
+                }
             Text(tr(topic.name))
                 .font(.serif(18))
                 .foregroundStyle(Color.ink)
@@ -131,22 +221,5 @@ struct SectionTitle: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.top, 8)
             .accessibilityAddTraits(.isHeader)
-    }
-}
-
-/// Stand-in for screens that are not designed yet. Keeps navigation real.
-struct PlaceholderScreen: View {
-    let title: String
-
-    var body: some View {
-        ZStack {
-            Color.cream.ignoresSafeArea()
-            Text(tr("Coming soon"))
-                .font(.serif(22, weight: .medium))
-                .foregroundStyle(Color.muted)
-        }
-        .navigationTitle(tr(title))
-        .navigationBarTitleDisplayMode(.inline)
-        .onAppear { Haptics.page() }
     }
 }

@@ -1,10 +1,12 @@
 import SwiftUI
 import UIKit
+import StoreKit
 
 @main
 struct BovaryApp: App {
     init() {
         Fonts.register()
+        LanguageStore.alignSystemBars(with: Translations.language)
         // The widget shows the words of the language learned in the app.
         WidgetSettings.setLanguage(Translations.language)
         Backend.shared.start()
@@ -53,7 +55,14 @@ struct RootView: View {
 }
 
 struct MainTabView: View {
-    @State private var tab = 0
+    // Kept across a rebuild of the tabs: changing the language does not send
+    // the member back to the first tab.
+    @SceneStorage("selectedTab") private var tab = 0
+    @Environment(\.requestReview) private var requestReview
+    /// 0: never asked. 1: asked on arriving in the app. 2: asked again after a few days.
+    @AppStorage("reviewStage") private var reviewStage = 0
+    /// When the first request was made, in seconds since 1970.
+    @AppStorage("reviewFirstAsk") private var reviewFirstAsk = 0.0
 
     var body: some View {
         TabView(selection: $tab) {
@@ -75,6 +84,20 @@ struct MainTabView: View {
         }
         .onChange(of: tab) { _, _ in
             Haptics.select()
+        }
+        .task {
+            // Apple's own rating prompt, twice at most: once on arriving in the
+            // app for the first time, once after a few days of use. iOS decides
+            // whether it is shown at all.
+            let days = UserStore.shared.state.activityDays.count
+            let now = Date().timeIntervalSince1970
+            let later = reviewStage == 1 && days >= 4 && now - reviewFirstAsk >= 3 * 86_400
+            guard reviewStage == 0 || later else { return }
+            try? await Task.sleep(nanoseconds: 2_500_000_000)
+            guard !Task.isCancelled else { return }
+            if reviewStage == 0 { reviewFirstAsk = now }
+            reviewStage += 1
+            requestReview()
         }
     }
 }

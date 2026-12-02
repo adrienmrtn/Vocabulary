@@ -1311,10 +1311,6 @@ struct ProfilePage: View {
     private let character = UserDefaults.standard.integer(forKey: "iconCharacter")
     private let background = UserDefaults.standard.integer(forKey: "iconBackground")
 
-    private static let topicArt = [
-        "Society": "tile_topics", "Human body": "onb_people", "Emotions": "topic_emotions",
-        "Business": "topic_business", "Other": "topic_literature"
-    ]
     private static let levels = ["Beginner", "Intermediate", "Advanced"]
 
     /// Words ticked in the three tests, out of 18. Harder words weigh more.
@@ -1373,6 +1369,8 @@ struct ProfilePage: View {
             OnboardingFooter(cta: "Continue", action: next)
         }
         .task {
+            // Kept, so the feed can start with words of this level.
+            UserStore.shared.setOnboarding(FeedFilter.levelAnswer, answers: ["\(level + 1)"])
             for step in 1...5 {
                 // A part that is not shown takes no time.
                 if (step == 3 && topics.isEmpty) || (step == 4 && focus.isEmpty) {
@@ -1481,7 +1479,7 @@ struct ProfilePage: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 10) {
                     ForEach(topics, id: \.self) { topic in
-                        FillImage(name: Self.topicArt[topic] ?? "tile_topics")
+                        FillImage(name: Topic.all.first { $0.name == topic }?.image ?? "tile_topics")
                             .frame(width: 132, height: 92)
                             .overlay(alignment: .bottomLeading) {
                                 Text(tr(topic))

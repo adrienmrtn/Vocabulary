@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 import UserNotifications
 
 struct ProfileView: View {
@@ -33,9 +34,6 @@ struct ProfileView: View {
                         .rise(0.04)
 
                     LazyVGrid(columns: columns, spacing: 10) {
-                        NavigationLink { PlaceholderScreen(title: "Topics you follow") } label: {
-                            ProfileTile(title: "Topics you follow", image: "tile_topics")
-                        }
                         NavigationLink { RemindersScreen() } label: {
                             ProfileTile(title: "Reminders", image: "tile_reminders")
                         }
@@ -430,19 +428,108 @@ enum Notifications {
 }
 
 struct RemindersScreen: View {
+    /// The member refused notifications: only iOS Settings can allow them now.
+    @State private var denied = false
+    /// The reminders were just saved: the button shows a tick for a moment.
+    @State private var saved = false
+    @Environment(\.scenePhase) private var scenePhase
+
     var body: some View {
         ScrollView {
             VStack(spacing: 20) {
                 ReminderSettings()
-                PrimaryButton(title: "Allow and Save") {
-                    Notifications.requestPermission { Haptics.success() }
+                if denied {
+                    Text(tr("Allow notifications to get daily words"))
+                        .font(.system(size: 15))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
+                Button {
+                    Haptics.tap()
+                    if denied {
+                        openSettings()
+                    } else {
+                        save()
+                    }
+                } label: {
+                    ZStack {
+                        if saved {
+                            Image(systemName: "checkmark")
+                                .font(.system(size: 22, weight: .bold))
+                                .transition(.scale(scale: 0.4).combined(with: .opacity))
+                        } else {
+                            Text(tr(denied ? "Open Settings" : "Allow and Save"))
+                                .font(.system(size: 18, weight: .semibold))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.8)
+                                .padding(.horizontal, 16)
+                                .transition(.opacity)
+                        }
+                    }
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 60)
+                    .background(Capsule().fill(Color.brandBlue))
+                    .contentShape(Capsule())
+                }
+                .buttonStyle(PressStyle())
+                .disabled(saved)
+                .accessibilityLabel(tr(saved ? "Saved" : (denied ? "Open Settings" : "Allow and Save")))
             }
             .padding(20)
         }
         .background(Color.cream)
         .navigationTitle(tr("Reminders"))
         .navigationBarTitleDisplayMode(.inline)
-        .onAppear { Haptics.page() }
+        .onAppear {
+            Haptics.page()
+            readPermission()
+        }
+        // Back from iOS Settings: the permission may have changed there.
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { readPermission() }
+        }
+    }
+
+    private func readPermission() {
+        UNUserNotificationCenter.current().getNotificationSettings { settings in
+            let refused = settings.authorizationStatus == .denied
+            DispatchQueue.main.async {
+                denied = refused
+            }
+        }
+    }
+
+    private func openSettings() {
+        guard let url = URL(string: UIApplication.openSettingsURLString) else { return }
+        UIApplication.shared.open(url)
+    }
+
+    /// Asks for the permission if it was never asked, plans the words, then
+    /// says what happened: a tick when they are planned, the way to iOS
+    /// Settings when notifications are refused.
+    private func save() {
+        Notifications.requestPermission {
+            UNUserNotificationCenter.current().getNotificationSettings { settings in
+                let refused = settings.authorizationStatus == .denied
+                DispatchQueue.main.async {
+                    denied = refused
+                    if refused {
+                        Haptics.error()
+                        return
+                    }
+                    Haptics.success()
+                    withAnimation(.spring(response: 0.3, dampingFraction: 0.7)) {
+                        saved = true
+                    }
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.6) {
+                        withAnimation(.easeOut(duration: 0.2)) {
+                            saved = false
+                        }
+                    }
+                }
+            }
+        }
     }
 }

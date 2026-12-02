@@ -60,12 +60,14 @@ final class Subscriptions: ObservableObject {
             let status = await Purchases.shared.checkTrialOrIntroDiscountEligibility(product: product)
             eligible = status != .ineligible
         }
-        await show(main: offerings.current,
-                   discount: offerings.offering(identifier: Self.discountOffering),
-                   trialEligible: eligible)
+        // The member's status first: screens that wait for the plans to decide
+        // what is locked must already know who subscribes.
         if let info = try? await Purchases.shared.customerInfo() {
             await apply(info)
         }
+        await show(main: offerings.current,
+                   discount: offerings.offering(identifier: Self.discountOffering),
+                   trialEligible: eligible)
     }
 
     func buy(_ package: Package) async -> Outcome {

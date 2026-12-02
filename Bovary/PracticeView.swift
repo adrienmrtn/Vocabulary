@@ -15,19 +15,22 @@ struct PracticeView: View {
                     ScreenHeader(title: "Practice")
                     HStack(spacing: 14) {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(tr("What's your level?"))
+                            Text(tr("Quick quiz"))
                                 .font(.serif(20))
                                 .fixedSize(horizontal: false, vertical: true)
-                            Text(tr("See how much you currently know"))
+                            Text(tr("Ten questions, a mix of all games"))
                                 .font(.system(size: 14))
                                 .foregroundStyle(Color.muted)
                                 .fixedSize(horizontal: false, vertical: true)
                             NavigationLink {
-                                GameView(mode: .shuffle, title: "Level test")
+                                GameView(mode: .shuffle)
                             } label: {
-                                Text(tr("Take free test"))
+                                Text(tr("Start"))
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundStyle(Color(hex: 0x0A4FDB))
+                                    // One line in every language: a long label shrinks instead of wrapping.
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.7)
                                     .padding(.horizontal, 16)
                                     .frame(height: 44)
                                     .background(Capsule().fill(Color.blueTint))
@@ -118,12 +121,15 @@ struct PracticeView: View {
                         .rise(0.2)
                     VStack(spacing: 10) {
                         ForEach(categories) { topic in
-                            NavigationLink {
-                                GameView(mode: .shuffle, title: topic.name, pool: topic.words)
-                            } label: {
-                                ImageRow(title: topic.name, image: topic.image)
+                            let words = topic.words
+                            // A topic with no word in this language has nothing to play.
+                            if GameView.canPlay(pool: words) {
+                                TopicLink(topic: topic) {
+                                    GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
+                                } label: {
+                                    ImageRow(title: topic.name, image: topic.image, locked: topic.isLocked)
+                                }
                             }
-                            .buttonStyle(PressStyle())
                         }
                     }
                     .rise(0.2)
@@ -140,6 +146,8 @@ struct PracticeView: View {
 struct ImageRow: View {
     let title: String
     let image: String
+    /// Draws the small lock of a topic kept for subscribers.
+    var locked: Bool = false
 
     var body: some View {
         HStack(spacing: 0) {
@@ -154,6 +162,12 @@ struct ImageRow: View {
             Spacer(minLength: 0)
             FillImage(name: image)
                 .frame(width: 110, height: 78)
+                .overlay(alignment: .topTrailing) {
+                    if locked {
+                        LockBadge()
+                            .padding(6)
+                    }
+                }
         }
         .frame(height: 78)
         .card()

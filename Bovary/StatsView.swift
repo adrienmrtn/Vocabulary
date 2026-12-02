@@ -18,7 +18,7 @@ struct StatsView: View {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Word stats")
                     NavigationLink {
-                        GameView(mode: .shuffle, title: "Level test")
+                        GameView(mode: .shuffle)
                     } label: {
                         HStack(spacing: 14) {
                             Image("level")
@@ -31,14 +31,14 @@ struct StatsView: View {
                                     .font(.serif(20))
                                     .multilineTextAlignment(.leading)
                                     .fixedSize(horizontal: false, vertical: true)
-                                Text(tr("to see your current level"))
+                                Text(tr(GameMode.shuffle.rule))
                                     .font(.system(size: 14))
                                     .foregroundStyle(Color.muted)
                                     .multilineTextAlignment(.leading)
                                     .fixedSize(horizontal: false, vertical: true)
                             }
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            Image(systemName: "chevron.right")
+                            Image(systemName: "chevron.forward")
                                 .font(.system(size: 14, weight: .semibold))
                                 .foregroundStyle(Color.muted)
                         }
@@ -69,16 +69,22 @@ struct StatsView: View {
                         ForEach(counters, id: \.label) { counter in
                             VStack(alignment: .leading, spacing: 6) {
                                 HStack {
-                                    Text(tr(counter.value)).font(.serif(24))
-                                    Spacer()
+                                    Text(tr(counter.value))
+                                        .font(.serif(24))
+                                        .lineLimit(1)
+                                        .minimumScaleFactor(0.6)
+                                    Spacer(minLength: 4)
                                     Image(systemName: counter.symbol)
                                         .foregroundStyle(Color.brandBlue)
                                 }
+                                // Two lines for the long languages; every card keeps the same height.
                                 Text(tr(counter.label))
                                     .font(.system(size: 14))
                                     .foregroundStyle(Color.muted)
-                                    .lineLimit(1)
+                                    .multilineTextAlignment(.leading)
+                                    .lineLimit(2, reservesSpace: true)
                                     .minimumScaleFactor(0.75)
+                                    .frame(maxWidth: .infinity, alignment: .leading)
                             }
                             .padding(12)
                             .frame(maxWidth: .infinity, alignment: .leading)

@@ -141,8 +141,8 @@ struct OfferView: View {
                subtitle: tr("%@ today. Here is how your trial goes.", plan.zeroPrice), mascot: 64)
         VStack(alignment: .leading, spacing: 0) {
             TimelineRow(symbol: "lock.open.fill", when: "Today",
-                        title: "You unlock everything",
-                        detail: "Every word, topic and game in Bovary.", last: false)
+                        title: "You unlock every topic",
+                        detail: "All ten, in your feed, your lists and your games.", last: false)
                 .reveal(phase >= 2)
             TimelineRow(symbol: "bell.fill", when: days - 1 <= 1 ? "Tomorrow" : tr("In %@ days", "\(days - 1)"),
                         title: "We send you a reminder",
@@ -164,16 +164,16 @@ struct OfferView: View {
     private func plainPage(_ plan: Package) -> some View {
         Speech(title: tr("Unlock all of Bovary"), mascot: 64)
         VStack(alignment: .leading, spacing: 0) {
-            TimelineRow(symbol: "text.book.closed.fill", when: "Words",
-                        title: "Every word of the catalogue",
-                        detail: "With examples, synonyms and origins.", last: false)
-                .reveal(phase >= 2)
             TimelineRow(symbol: "square.grid.2x2.fill", when: "Topics",
                         title: "Every topic",
                         detail: "From emotions to science and literature.", last: false)
+                .reveal(phase >= 2)
+            TimelineRow(symbol: "text.book.closed.fill", when: "Words",
+                        title: "Your feed, by topic",
+                        detail: "Filter your daily words by any of the ten topics.", last: false)
                 .reveal(phase >= 3)
             TimelineRow(symbol: "gamecontroller.fill", when: "Games",
-                        title: "Every quiz",
+                        title: "Games on every topic",
                         detail: "Short games that make the words stick.", last: true)
                 .reveal(phase >= 4)
         }

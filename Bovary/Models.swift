@@ -128,19 +128,34 @@ enum Catalog {
 
     private static func load() -> [Word] {
         let language = Translations.language
+        let file = language == .english ? "words" : "words_\(language.rawValue)"
+        var bundled: [Word] = []
+        if let url = Bundle.main.url(forResource: file, withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let words = try? JSONDecoder().decode([Word].self, from: data) {
+            bundled = words
+        }
         if let data = try? Data(contentsOf: Backend.catalogCacheURL(for: language)),
            let words = try? JSONDecoder().decode([Word].self, from: data),
            !words.isEmpty {
-            return words
+            // The download comes in no particular order, and the feed and the
+            // widget pick the day's words by position: follow the bundled
+            // file's order, which is the one the widget has. Words the bundle
+            // does not know go last, in alphabetical order.
+            var rank: [String: Int] = [:]
+            for (position, word) in bundled.enumerated() where rank[word.text] == nil {
+                rank[word.text] = position
+            }
+            return words.sorted { first, second in
+                switch (rank[first.text], rank[second.text]) {
+                case let (a?, b?): return a < b
+                case (_?, nil): return true
+                case (nil, _?): return false
+                case (nil, nil): return first.text < second.text
+                }
+            }
         }
-        let file = language == .english ? "words" : "words_\(language.rawValue)"
-        guard let url = Bundle.main.url(forResource: file, withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let words = try? JSONDecoder().decode([Word].self, from: data),
-              !words.isEmpty else {
-            return [fallback]
-        }
-        return words
+        return bundled.isEmpty ? [fallback] : bundled
     }
 
     /// Shown only if the bundled file is missing or unreadable.
@@ -161,6 +176,12 @@ struct Topic: Identifiable, Hashable {
     let locked: Bool
 
     var id: String { slug }
+
+    /// Kept for subscribers, and the member is not one. The one rule every
+    /// screen follows: the feed's filters, the Topics tab and the games.
+    var isLocked: Bool {
+        locked && !Subscriptions.shared.isPremium
+    }
 
     /// The catalogue words tagged with this topic.
     var words: [Word] {
