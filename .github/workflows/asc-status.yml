@@ -1,10 +1,16 @@
 name: App Store Connect status
 
 # Reads what App Store Connect holds for the app (version, build, texts,
-# screenshots, subscriptions) and prints it in the log. Nothing is changed.
+# screenshots, subscriptions) and prints it in the log. Nothing is changed,
+# unless it is started by hand with "fill" ticked.
 # Started by hand, or by a push that touches the script on a working branch.
 on:
   workflow_dispatch:
+    inputs:
+      fill:
+        description: Also write the missing fields (privacy and support URLs, copyright, notes for the reviewer)
+        type: boolean
+        default: false
   push:
     branches: ["claude/**"]
     paths:
@@ -23,6 +29,15 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      # Only fields that are empty are written; nothing is overwritten.
+      - name: Fill the missing fields
+        if: inputs.fill
+        run: bundle exec ruby fastlane/asc_fill.rb
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
       - name: Read App Store Connect
         run: bundle exec ruby fastlane/asc_status.rb
         env:
