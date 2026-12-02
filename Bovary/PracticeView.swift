@@ -15,17 +15,17 @@ struct PracticeView: View {
                     ScreenHeader(title: "Practice")
                     HStack(spacing: 14) {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(tr("What's your level?"))
+                            Text(tr("Quick quiz"))
                                 .font(.serif(20))
                                 .fixedSize(horizontal: false, vertical: true)
-                            Text(tr("See how much you currently know"))
+                            Text(tr("Ten questions, a mix of all games"))
                                 .font(.system(size: 14))
                                 .foregroundStyle(Color.muted)
                                 .fixedSize(horizontal: false, vertical: true)
                             NavigationLink {
                                 GameView(mode: .shuffle)
                             } label: {
-                                Text(tr("Take free test"))
+                                Text(tr("Start"))
                                     .font(.system(size: 14, weight: .semibold))
                                     .foregroundStyle(Color(hex: 0x0A4FDB))
                                     // One line in every language: a long label shrinks instead of wrapping.

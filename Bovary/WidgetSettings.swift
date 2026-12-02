@@ -106,7 +106,7 @@ struct WidgetColorPicker: View {
 struct WidgetSteps: View {
     private let steps = [
         "Touch and hold an empty area of your Home Screen",
-        "Tap Edit, then Add Widget",
+        "Tap Edit or +, then Add Widget",
         "Search for Bovary and choose a size"
     ]
 

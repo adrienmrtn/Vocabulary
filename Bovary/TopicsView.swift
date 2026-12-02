@@ -161,7 +161,7 @@ struct LockedTopicNotice: View {
                 .frame(width: 84, height: 84)
                 .background(Circle().fill(Color.blueTint))
                 .accessibilityHidden(true)
-            Text(tr("Every word, topic and game in Bovary."))
+            Text(tr("All ten, in your feed, your lists and your games."))
                 .font(.serif(20, weight: .medium))
                 .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)

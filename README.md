@@ -194,13 +194,18 @@ wrongly for some numbers.
   Xcode at hand: build it and walk through the onboarding in another language
   before release.
 
-- **Nothing is locked**: every topic, game and statistic is free for now. The
-  subscription is sold in the onboarding, but the limit it lifts is still to
-  be built.
+- **Rating**: the onboarding no longer asks for one. Apple's own prompt is
+  requested twice at most, from `MainTabView`: on arriving in the app for the
+  first time, and after four active days. iOS decides whether to show it.
 
-- **The rating page shows placeholder social proof** (a 4.8 rating, a user
-  count and four reviews) in debug and TestFlight builds only. Replace it with real figures
-  in `SocialProof` (`Motion.swift`) before release; an App Store build shows none.
+- **What the subscription opens**: nine of the ten topics (`Topic.isLocked`),
+  everywhere they appear: the feed's filters, the Topics tab, a topic's list
+  and the games on a topic. Everything else is free.
+
+- **Sync merges**: at launch and on sign-in the app fetches the server copy,
+  merges it with the device's (`UserState.merged(with:)`) and only then
+  pushes. A removal that was never pushed can come back from another device:
+  there are no tombstones.
 
 - **Sign in with Apple and Google is written but not switched on.** The app
   signs in natively with Apple and through Supabase's web flow with Google
@@ -216,7 +221,6 @@ wrongly for some numbers.
   draw a new word by itself, so the plan is renewed each time the app comes to
   the front; a member who stays away long enough stops receiving them (six
   days at ten a day, two at thirty). Tapping one opens the app, not the word.
-- No widget target. "Topics you follow" and "Home Screen widgets" in Profile are placeholders.
 - Body text uses the system font (San Francisco), not Inter as in the mock-ups.
 
 ## Widget

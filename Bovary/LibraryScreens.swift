@@ -171,12 +171,27 @@ struct WordRow: View {
             .buttonStyle(PressStyle())
             Button {
                 Haptics.tap()
+                showCollections = true
+            } label: {
+                Image(systemName: store.isSaved(word.text) ? "bookmark.fill" : "bookmark")
+                    .font(.system(size: 19))
+                    .foregroundStyle(store.isSaved(word.text) ? Color.brandBlue : Color.ink)
+                    .frame(width: 40, height: 44)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(PressStyle())
+            .accessibilityLabel(tr("Add to a collection"))
+            .sheet(isPresented: $showCollections) {
+                SaveToCollectionSheet(lemma: word.text)
+            }
+            Button {
+                Haptics.tap()
                 store.toggleFavorite(word.text)
             } label: {
                 Image(systemName: store.isFavorite(word.text) ? "heart.fill" : "heart")
                     .font(.system(size: 20))
                     .foregroundStyle(store.isFavorite(word.text) ? Color.brandBlue : Color.ink)
-                    .frame(width: 44, height: 44)
+                    .frame(width: 40, height: 44)
                     .contentShape(Rectangle())
             }
             .buttonStyle(PressStyle())
@@ -271,25 +286,42 @@ struct HistoryScreen: View {
 struct TopicScreen: View {
     let topic: Topic
 
+    @ObservedObject private var subscriptions = Subscriptions.shared
+
     var body: some View {
+        if topic.isLocked {
+            // However the screen was reached, a topic kept for subscribers stays closed.
+            LockedTopicNotice()
+                .navigationTitle(tr(topic.name))
+                .navigationBarTitleDisplayMode(.inline)
+        } else {
+            list
+        }
+    }
+
+    private var list: some View {
         let words = topic.words
-        ListScreen(title: topic.name, isEmpty: words.isEmpty,
-                   emptyMessage: "No words in this topic yet.") {
-            NavigationLink {
-                GameView(mode: .shuffle, title: topic.name, pool: words)
-            } label: {
-                Text(tr("Practice these %@ words", "\(words.count)"))
-                    .font(.system(size: 18, weight: .semibold))
-                    .foregroundStyle(.white)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.8)
-                    .padding(.horizontal, 16)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 60)
-                    .background(Capsule().fill(Color.brandBlue))
-                    .contentShape(Capsule())
+        return ListScreen(title: topic.name, isEmpty: words.isEmpty,
+                          emptyMessage: "No words in this topic yet.") {
+            // No button when there is nothing to ask.
+            if GameView.canPlay(pool: words) {
+                NavigationLink {
+                    GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
+                } label: {
+                    // "these 1 words" reads wrong: a single word gets the plain verb.
+                    Text(words.count == 1 ? tr("Practice this word") : tr("Practice these %@ words", "\(words.count)"))
+                        .font(.system(size: 18, weight: .semibold))
+                        .foregroundStyle(.white)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.8)
+                        .padding(.horizontal, 16)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 60)
+                        .background(Capsule().fill(Color.brandBlue))
+                        .contentShape(Capsule())
+                }
+                .buttonStyle(PressStyle())
             }
-            .buttonStyle(PressStyle())
             ForEach(words) { word in
                 WordRow(word: word)
             }
@@ -303,6 +335,11 @@ struct CollectionsScreen: View {
     @ObservedObject private var store = UserStore.shared
     @State private var asking = false
     @State private var newName = ""
+    /// The collection the context menu was opened on.
+    @State private var target = ""
+    @State private var renaming = false
+    @State private var deleting = false
+    @State private var editedName = ""
 
     var body: some View {
         ListScreen(title: "Collections", isEmpty: store.state.collections.isEmpty,
@@ -321,7 +358,7 @@ struct CollectionsScreen: View {
                                 .foregroundStyle(Color.muted)
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        Image(systemName: "chevron.right")
+                        Image(systemName: "chevron.forward")
                             .font(.system(size: 14, weight: .semibold))
                             .foregroundStyle(Color.muted)
                     }
@@ -331,7 +368,37 @@ struct CollectionsScreen: View {
                     .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
                 .buttonStyle(PressStyle())
+                .contextMenu {
+                    Button {
+                        target = collection.id
+                        editedName = tr(collection.name)
+                        renaming = true
+                    } label: {
+                        Label(tr("Rename"), systemImage: "pencil")
+                    }
+                    Button(role: .destructive) {
+                        target = collection.id
+                        deleting = true
+                    } label: {
+                        Label(tr("Delete"), systemImage: "trash")
+                    }
+                }
             }
+        }
+        .alert(tr("Rename"), isPresented: $renaming) {
+            TextField(tr("New name"), text: $editedName)
+            Button(tr("Save")) {
+                store.renameCollection(target, to: editedName)
+                Haptics.success()
+            }
+            Button(tr("Cancel"), role: .cancel) {}
+        }
+        .alert(tr("Delete this collection?"), isPresented: $deleting) {
+            Button(tr("Delete"), role: .destructive) {
+                store.deleteCollection(target)
+                Haptics.success()
+            }
+            Button(tr("Cancel"), role: .cancel) {}
         }
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -360,6 +427,9 @@ struct CollectionScreen: View {
 
     @ObservedObject private var store = UserStore.shared
     @Environment(\.dismiss) private var dismiss
+    @State private var renaming = false
+    @State private var deleting = false
+    @State private var editedName = ""
 
     var body: some View {
         let collection = store.state.collections.first { $0.id == collectionID }
@@ -377,15 +447,117 @@ struct CollectionScreen: View {
         }
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                Button(role: .destructive) {
-                    store.deleteCollection(collectionID)
-                    dismiss()
+                Menu {
+                    Button {
+                        editedName = tr(collection?.name ?? "")
+                        renaming = true
+                    } label: {
+                        Label(tr("Rename"), systemImage: "pencil")
+                    }
+                    Button(role: .destructive) {
+                        deleting = true
+                    } label: {
+                        Label(tr("Delete collection"), systemImage: "trash")
+                    }
                 } label: {
-                    Image(systemName: "trash")
+                    Image(systemName: "ellipsis.circle")
                 }
-                .accessibilityLabel(tr("Delete collection"))
+                .accessibilityLabel(tr("Collection"))
             }
         }
+        .alert(tr("Rename"), isPresented: $renaming) {
+            TextField(tr("New name"), text: $editedName)
+            Button(tr("Save")) {
+                store.renameCollection(collectionID, to: editedName)
+                Haptics.success()
+            }
+            Button(tr("Cancel"), role: .cancel) {}
+        }
+        .alert(tr("Delete this collection?"), isPresented: $deleting) {
+            Button(tr("Delete"), role: .destructive) {
+                store.deleteCollection(collectionID)
+                Haptics.success()
+                dismiss()
+            }
+            Button(tr("Cancel"), role: .cancel) {}
+        }
+    }
+}
+
+/// The sheet behind every bookmark: the member's collections, ticked when the
+/// word is in them. A tap puts the word in or takes it out; the last row makes
+/// a new collection and puts the word in it.
+struct SaveToCollectionSheet: View {
+    let lemma: String
+
+    @ObservedObject private var store = UserStore.shared
+    @Environment(\.dismiss) private var dismiss
+    @State private var asking = false
+    @State private var newName = ""
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 10) {
+                    ForEach(store.state.collections) { collection in
+                        row(collection)
+                    }
+                    Button {
+                        Haptics.tap()
+                        newName = ""
+                        asking = true
+                    } label: {
+                        ChoicePill(text: tr("New collection"), fill: Color.blueTint, stroke: Color.blueTint) {
+                            Image(systemName: "plus")
+                                .font(.system(size: 18, weight: .semibold))
+                                .foregroundStyle(Color.brandBlue)
+                                .frame(width: 26, height: 26)
+                        }
+                    }
+                    .buttonStyle(PressStyle())
+                }
+                .padding(20)
+            }
+            .background(Color.cream)
+            .navigationTitle(tr("Add to a collection"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(tr("Done")) { dismiss() }
+                }
+            }
+            .alert(tr("New collection"), isPresented: $asking) {
+                TextField(tr("Name"), text: $newName)
+                Button(tr("Create")) {
+                    if let id = store.addCollection(named: newName) {
+                        store.toggleSaved(lemma, in: id)
+                        Haptics.success()
+                    }
+                }
+                Button(tr("Cancel"), role: .cancel) {}
+            }
+        }
+        .tint(Color.brandBlue)
+        .presentationDetents([.medium, .large])
+    }
+
+    private func row(_ collection: WordCollection) -> some View {
+        let on = store.isSaved(lemma, in: collection.id)
+        let count = collection.words.count
+        return Button {
+            Haptics.select()
+            store.toggleSaved(lemma, in: collection.id)
+        } label: {
+            ChoicePill(text: tr(collection.name),
+                       hint: count == 1 ? tr("1 word") : tr("%@ words", "\(count)"),
+                       fill: on ? Color.blueTint : Color.white,
+                       stroke: on ? Color.brandBlue : Color.line,
+                       strokeWidth: on ? 2 : 1.5) {
+                ChoiceMark(on: on, multiple: true)
+            }
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
@@ -506,18 +678,23 @@ struct SettingsScreen: View {
                 NavigationLink(tr("Themes")) { ThemesScreen() }
                 NavigationLink(tr("App icon")) { IconScreen() }
             }
+            SubscriptionSection()
             AccountSection()
             Section {
+                Link(tr("Support"), destination: Links.support)
                 Link(tr("Terms & Conditions"), destination: Links.terms)
                 Link(tr("Privacy Policy"), destination: Links.privacy)
             }
             Section {
+                // A tool for testing: it is not in the App Store build.
+                #if DEBUG
                 Button(tr("Replay the onboarding")) {
                     Haptics.tap()
                     withAnimation(.easeInOut(duration: 0.5)) {
                         hasOnboarded = false
                     }
                 }
+                #endif
             } footer: {
                 Text(tr("Bovary %@", "\(version)"))
             }
@@ -531,17 +708,78 @@ struct SettingsScreen: View {
             name = store.state.displayName
             Haptics.page()
         }
-        .onDisappear { store.setName(name) }
+        // The name can change under the field: erasing the data empties it.
+        .onChange(of: store.state.displayName) { _, new in
+            name = new
+        }
+        .onDisappear {
+            if name != store.state.displayName {
+                store.setName(name)
+            }
+        }
     }
 }
 
-/// Sign in with Apple or Google, or sign out and delete the account.
+/// Manage the subscription in the App Store, or find it again after a
+/// reinstall or on a new device.
+private struct SubscriptionSection: View {
+    @State private var busy = false
+    @State private var result = ""
+    @State private var showResult = false
+
+    private static let manage = URL(string: "https://apps.apple.com/account/subscriptions")!
+
+    var body: some View {
+        Section {
+            Link(tr("Manage subscription"), destination: SubscriptionSection.manage)
+            Button {
+                restore()
+            } label: {
+                HStack {
+                    Text(tr("Restore"))
+                    Spacer()
+                    if busy {
+                        ProgressView()
+                    }
+                }
+            }
+            .disabled(busy)
+        } header: {
+            Text(tr("Subscription"))
+        }
+        .alert(tr(result), isPresented: $showResult) {
+            Button(tr("OK"), role: .cancel) {}
+        }
+    }
+
+    private func restore() {
+        Haptics.tap()
+        busy = true
+        Task { @MainActor in
+            let found = await Subscriptions.shared.restore()
+            result = found ? "Your subscription is restored."
+                           : "No active subscription was found for this Apple Account."
+            busy = false
+            showResult = true
+            if found {
+                Haptics.success()
+            } else {
+                Haptics.error()
+            }
+        }
+    }
+}
+
+/// Sign in with Apple or Google, or sign out and delete the account. Erasing
+/// one's data is offered to everyone, signed in or not.
 private struct AccountSection: View {
     @State private var hasAccount = Backend.shared.hasAccount
     @State private var email = Backend.shared.accountEmail
     @State private var busy = false
     @State private var failed = false
+    @State private var failure = "Something went wrong. Please try again."
     @State private var confirmingDelete = false
+    @State private var confirmingErase = false
 
     var body: some View {
         Section {
@@ -556,11 +794,14 @@ private struct AccountSection: View {
                 }
             } else {
                 Button(tr("Continue with Apple")) {
-                    run { try await Backend.shared.signIn(with: .apple) }
+                    run(failure: "Sign-in failed. Please try again.") { try await Backend.shared.signIn(with: .apple) }
                 }
                 Button(tr("Continue with Google")) {
-                    run { try await Backend.shared.signIn(with: .google) }
+                    run(failure: "Sign-in failed. Please try again.") { try await Backend.shared.signIn(with: .google) }
                 }
+            }
+            Button(tr("Delete my data"), role: .destructive) {
+                confirmingErase = true
             }
         } header: {
             Text(tr("Account"))
@@ -570,8 +811,16 @@ private struct AccountSection: View {
             }
         }
         .disabled(busy)
-        .alert(tr("Sign-in failed. Please try again."), isPresented: $failed) {
+        .alert(tr(failure), isPresented: $failed) {
             Button(tr("OK"), role: .cancel) {}
+        }
+        .alert(tr("Delete my data"), isPresented: $confirmingErase) {
+            Button(tr("Delete"), role: .destructive) {
+                run { try await Backend.shared.deleteMyData() }
+            }
+            Button(tr("Cancel"), role: .cancel) {}
+        } message: {
+            Text(tr("This erases your words, history and progress, on this device and on our servers. It cannot be undone."))
         }
         .alert(tr("Delete account"), isPresented: $confirmingDelete) {
             Button(tr("Delete"), role: .destructive) {
@@ -583,13 +832,16 @@ private struct AccountSection: View {
         }
     }
 
-    private func run(_ action: @escaping () async throws -> Void) {
+    /// `failure` is the key of the message shown if the action throws.
+    private func run(failure message: String = "Something went wrong. Please try again.",
+                     _ action: @escaping () async throws -> Void) {
         Haptics.tap()
         busy = true
         Task { @MainActor in
             do {
                 try await action()
             } catch {
+                failure = message
                 failed = !Backend.isCancellation(error)
             }
             hasAccount = Backend.shared.hasAccount
