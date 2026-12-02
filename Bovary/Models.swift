@@ -162,6 +162,12 @@ struct Topic: Identifiable, Hashable {
 
     var id: String { slug }
 
+    /// Kept for subscribers, and the member is not one. The one rule every
+    /// screen follows: the feed's filters, the Topics tab and the games.
+    var isLocked: Bool {
+        locked && !Subscriptions.shared.isPremium
+    }
+
     /// The catalogue words tagged with this topic.
     var words: [Word] {
         Catalog.all.filter { $0.topics?.contains(slug) == true }
