@@ -46,6 +46,9 @@ object UserStore {
 
     private fun newId() = UUID.randomUUID().toString().lowercase()
 
+    /** A setting kept outside this store (theme, icon) changed: it is synced too. */
+    fun settingsChanged() = onChange()
+
     // Favorites
 
     fun isFavorite(lemma: String) = lemma in state.favorites

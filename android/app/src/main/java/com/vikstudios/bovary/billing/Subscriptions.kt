@@ -8,4 +8,8 @@ import androidx.compose.runtime.setValue
 object Subscriptions {
     var isPremium by mutableStateOf(false)
         private set
+
+    /** The free days of the offer the member would get now, or null when there are none. */
+    var trialDays by mutableStateOf<Int?>(null)
+        private set
 }

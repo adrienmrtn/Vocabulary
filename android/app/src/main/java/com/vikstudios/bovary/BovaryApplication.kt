@@ -9,8 +9,15 @@ import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.ui.Speaker
 
 class BovaryApplication : Application() {
+    companion object {
+        /** The application, for the places that need a context and are not on screen. */
+        lateinit var context: BovaryApplication
+            private set
+    }
+
     override fun onCreate() {
         super.onCreate()
+        context = this
         Prefs.init(this)
         Translations.init(this)
         Catalog.init(this)

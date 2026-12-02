@@ -2,12 +2,45 @@ package com.vikstudios.bovary
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
-import androidx.compose.material3.Text
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.key
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.Translations
+import com.vikstudios.bovary.ui.Haptics
+import com.vikstudios.bovary.ui.RootView
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplash()
         super.onCreate(savedInstanceState)
-        setContent { Text("Bovary") }
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
+        )
+        Haptics.attach(window.decorView)
+        setContent { App() }
+    }
+
+    /** The window's starting theme only shows the cream background; the real one follows. */
+    private fun installSplash() = setTheme(R.style.Theme_Bovary)
+}
+
+/** The whole app, in the language chosen in it: mirrored for Arabic and Hebrew. */
+@Composable
+fun App() {
+    val language = Translations.language
+    CompositionLocalProvider(
+        LocalLayoutDirection provides if (language.isRightToLeft) LayoutDirection.Rtl else LayoutDirection.Ltr,
+    ) {
+        // A new language rebuilds every screen, so every text is read again.
+        key(language) {
+            RootView(onboarded = Settings.hasOnboarded.value)
+        }
     }
 }
