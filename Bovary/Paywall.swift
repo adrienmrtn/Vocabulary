@@ -1,10 +1,10 @@
 import SwiftUI
 import RevenueCat
 
-/// The subscription offer: a plain page that explains how the free trial goes,
-/// with a single yearly plan and a single button. Its blocks arrive one after
-/// the other. The close button only shows after a few seconds; closing shows
-/// the discount once, if there is one, and after that simply moves on.
+/// The subscription offer: Bovary explains how the free trial goes, with a
+/// single yearly plan and a single button. Its blocks arrive one after the
+/// other. The close button only shows after a few seconds; closing shows the
+/// lower price, if there is one, for as long as its 24 hours last.
 struct OfferView: View {
     let onContinue: () -> Void
     /// Opens straight on the lower price, while its 24 hours last.
@@ -216,7 +216,7 @@ struct OfferView: View {
         .padding(.top, 4)
     }
 
-    /// The discount is offered a single time, ever. That keeps "one-time offer" true.
+    /// Closing shows the lower price while its 24 hours last, never after.
     private func close() {
         // Shown each time the offer is closed, for as long as its 24 hours last.
         let open = DiscountWindow.end == nil || DiscountWindow.remaining() > 0

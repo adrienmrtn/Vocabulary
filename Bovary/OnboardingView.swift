@@ -162,15 +162,18 @@ struct OnboardingView: View {
                     topBar
                 }
                 ZStack {
-                    page(steps[index])
-                        .id(index)
-                        // The page that leaves is gone before the next one rises, so two
-                        // titles are never read through each other.
-                        .transition(.asymmetric(
-                            insertion: .opacity.combined(with: .offset(x: 0, y: 14))
-                                .animation(.easeOut(duration: 0.32).delay(0.12)),
-                            removal: .opacity.animation(.easeIn(duration: 0.14))
-                        ))
+                    // Built once the launch screen lifts, so the first page makes its entrance in view.
+                    if !launching {
+                        page(steps[index])
+                            .id(index)
+                            // The page that leaves is gone before the next one rises, so two
+                            // titles are never read through each other.
+                            .transition(.asymmetric(
+                                insertion: .opacity.combined(with: .offset(x: 0, y: 14))
+                                    .animation(.easeOut(duration: 0.32).delay(0.12)),
+                                removal: .opacity.animation(.easeIn(duration: 0.14))
+                            ))
+                    }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             }

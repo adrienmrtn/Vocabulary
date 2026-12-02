@@ -370,7 +370,10 @@ enum Notifications {
             DispatchQueue.main.async {
                 let requests = wordRequests()
                 center.getPendingNotificationRequests { pending in
-                    let old = pending.map(\.identifier).filter { $0.hasPrefix("word-") }
+                    // Adding replaces a request of the same name: only those
+                    // that are not planned again need to go.
+                    let keep = Set(requests.map(\.identifier))
+                    let old = pending.map(\.identifier).filter { $0.hasPrefix("word-") && !keep.contains($0) }
                     center.removePendingNotificationRequests(withIdentifiers: old)
                     for request in requests {
                         center.add(request)
@@ -384,7 +387,9 @@ enum Notifications {
         let defaults = UserDefaults.standard
         let perDay = min(max(defaults.object(forKey: "remindersPerDay") as? Int ?? 10, 1), 30)
         let start = defaults.object(forKey: "reminderStart") as? Int ?? 9 * 60
-        let end = max(defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60, start)
+        // An end hour before the start hour means the small hours of the next day.
+        let chosenEnd = defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60
+        let end = chosenEnd > start ? chosenEnd : chosenEnd + 24 * 60
         let words = Catalog.all
         guard !words.isEmpty else { return [] }
 
@@ -396,9 +401,16 @@ enum Notifications {
         for day in 0..<14 {
             guard requests.count < wordLimit,
                   let midnight = calendar.date(byAdding: .day, value: day, to: today) else { break }
+            // Two words never share a minute, however short the span.
+            var lastMinute = -1
             for slot in 0..<perDay where requests.count < wordLimit {
                 let minute = perDay == 1 ? start : start + (end - start) * slot / (perDay - 1)
-                guard let fire = calendar.date(byAdding: .minute, value: minute, to: midnight),
+                guard minute != lastMinute else { continue }
+                lastMinute = minute
+                // By the clock, not by elapsed time: the hour holds when the clocks change.
+                let base = calendar.date(byAdding: .day, value: minute / 1440, to: midnight) ?? midnight
+                guard let fire = calendar.date(bySettingHour: minute / 60 % 24, minute: minute % 60,
+                                               second: 0, of: base),
                       fire > now.addingTimeInterval(60) else { continue }
                 // A different word for each notification, changing from day to day.
                 let word = words[((dayNumber + day) * perDay + slot) * 37 % words.count]

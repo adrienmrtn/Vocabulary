@@ -1110,7 +1110,8 @@ struct RemindersPage: View {
 
     /// Minutes since midnight of a given mark.
     private func minutes(_ slot: Int) -> Int {
-        let end = max(endMinutes, startMinutes)
+        // An end hour before the start hour means the small hours of the next day.
+        let end = endMinutes > startMinutes ? endMinutes : endMinutes + 24 * 60
         return perDay <= 1 ? startMinutes : startMinutes + (end - startMinutes) * slot / (perDay - 1)
     }
 
@@ -1216,7 +1217,7 @@ struct RemindersPage: View {
             HStack {
                 Text(clock(startMinutes))
                 Spacer()
-                Text(clock(max(endMinutes, startMinutes)))
+                Text(clock(endMinutes))
             }
             .font(.system(size: 13, weight: .medium))
             .foregroundStyle(Color.muted)
