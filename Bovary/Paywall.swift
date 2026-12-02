@@ -11,7 +11,6 @@ struct OfferView: View {
     var discountFirst: Bool = false
 
     @ObservedObject private var subscriptions = Subscriptions.shared
-    @AppStorage("discountOffered") private var discountOffered = false
     @State private var phase = 0
     @State private var canClose = false
     @State private var busy = false
@@ -55,8 +54,7 @@ struct OfferView: View {
         .onDisappear {
             // Closed or swiped away without subscribing: the lower price stays
             // within reach for 24 hours, from the crown on the home page.
-            // Not for someone who already saw the lower price and said no.
-            if !subscriptions.isPremium, subscriptions.discount != nil, !discountOffered {
+            if !subscriptions.isPremium, subscriptions.discount != nil {
                 DiscountWindow.start()
             }
         }
@@ -220,10 +218,9 @@ struct OfferView: View {
 
     /// The discount is offered a single time, ever. That keeps "one-time offer" true.
     private func close() {
-        // Never once its 24 hours are over, even for someone who only swiped the offer away.
+        // Shown each time the offer is closed, for as long as its 24 hours last.
         let open = DiscountWindow.end == nil || DiscountWindow.remaining() > 0
-        if subscriptions.discount != nil, !discountOffered, open {
-            discountOffered = true
+        if subscriptions.discount != nil, open {
             DiscountWindow.start()
             showDiscount = true
         } else {

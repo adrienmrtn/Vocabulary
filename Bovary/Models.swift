@@ -85,6 +85,27 @@ enum Catalog {
         b == 0 ? a : greatestCommonDivisor(b, a % b)
     }
 
+    /// The words dealt on the first page of the onboarding: rare, striking
+    /// ones, the kind that makes someone want to know more. Chosen by hand
+    /// where a list exists; elsewhere, taken among the hardest of the language.
+    static var showcase: [Word] {
+        let picked = (showcaseLemmas[Translations.language.rawValue] ?? []).compactMap { word(for: $0) }
+        if picked.count >= 5 {
+            return picked
+        }
+        let rare = all.filter { $0.level == 3 }
+        let pool = rare.count >= 5 ? rare : all
+        let step = max(1, pool.count / 8)
+        return stride(from: 0, to: pool.count, by: step).prefix(8).map { pool[$0] }
+    }
+
+    private static let showcaseLemmas: [String: [String]] = [
+        "en": ["petrichor", "sesquipedalian", "schadenfreude", "mellifluous", "halcyon", "quixotic",
+               "ineffable", "pulchritude"],
+        "fr": ["sibyllin", "thuriféraire", "pusillanime", "atrabilaire", "dithyrambique", "ineffable",
+               "zizanie", "palinodie"]
+    ]
+
     /// The word used in the onboarding preview card.
     static var featured: Word {
         let lemma = featuredLemmas[Translations.language.rawValue]

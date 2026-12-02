@@ -31,6 +31,8 @@ enum OnboardingStep {
     case widgetColor
     /// A few minutes a day against no routine at all, as two curves.
     case growth
+    /// The other languages Bovary teaches, for someone learning one.
+    case languages
     /// What a richer vocabulary brings, then why Bovary exists. Both are written out word by word.
     case benefits
     /// In two pages: the conviction first, then the name and the promise.
@@ -121,6 +123,7 @@ enum OnboardingStep {
         .loading,
         .profile,
         .growth,
+        .languages,
         .rating,
         .account,
         .benefits,
@@ -144,6 +147,8 @@ struct OnboardingView: View {
     @State private var weekly = WeeklyGoal.current
     /// When the page last changed: two taps in a row must not skip a page.
     @State private var lastMove = Date.distantPast
+    /// The app's icon and name, shown for a moment the first time the app opens.
+    @State private var launching = true
     @FocusState private var nameFocused: Bool
 
     private let steps = OnboardingStep.flow
@@ -168,6 +173,17 @@ struct OnboardingView: View {
                         ))
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+            if launching {
+                LaunchSplash()
+                    .transition(.opacity)
+                    .zIndex(1)
+            }
+        }
+        .task {
+            try? await Task.sleep(nanoseconds: 1_900_000_000)
+            withAnimation(.easeInOut(duration: 0.5)) {
+                launching = false
             }
         }
         .animation(.easeInOut(duration: 0.38), value: index)
@@ -334,14 +350,7 @@ struct OnboardingView: View {
         case .streak:
             StreakPage(next: next)
         case .notifications:
-            OnboardingPage(title: tr("Get words throughout the day"), subtitle: tr("Only words, never ads."),
-                           mascot: 60, cta: "Allow and Save",
-                           footnote: tr("No strings attached: you can change this anytime."),
-                           next: { Notifications.requestPermission(then: next) }) {
-                NotificationStack()
-                ReminderSettings()
-                    .rise(0.2)
-            }
+            RemindersPage(next: next)
         case .icon:
             OnboardingPage(title: tr("Which icon style do you like the most?"),
                            subtitle: tr("It's the one you'll see on your Home Screen."),
@@ -378,6 +387,8 @@ struct OnboardingView: View {
             }
         case .growth:
             GrowthPage(next: next)
+        case .languages:
+            LanguagesPage(next: next)
         case .benefits:
             BenefitsPage(next: next)
         case let .manifesto(part):
@@ -411,6 +422,27 @@ struct OnboardingView: View {
 }
 
 // MARK: - Pages
+
+/// What the app opens on, the very first time: its icon, then its name.
+private struct LaunchSplash: View {
+    var body: some View {
+        ZStack {
+            Color.cream.ignoresSafeArea()
+            VStack(spacing: 22) {
+                IconTile(character: 0, background: 0)
+                    .frame(width: 132, height: 132)
+                    .shadow(color: Color.brandBlue.opacity(0.3), radius: 24, y: 14)
+                    .modifier(Pop(delay: 0.15))
+                Text(verbatim: "Bovary")
+                    .font(.serif(44))
+                    .foregroundStyle(Color.ink)
+                    .rise(0.55)
+            }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Bovary")
+    }
+}
 
 /// A question and its answers. An answer is always needed, and it is always
 /// confirmed with the button.

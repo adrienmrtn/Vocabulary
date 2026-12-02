@@ -47,7 +47,7 @@ struct WelcomePage: View {
     let next: () -> Void
     @State private var step = 0
 
-    private let words = Array(Catalog.feed.prefix(8))
+    private let words = Catalog.showcase
 
     /// Where a card sits: 0 on top, 1 and 2 behind it, then out of sight at the
     /// back. The last place is the card that has just left, off to the side.
@@ -617,9 +617,9 @@ struct DailyPage: View {
                     .frame(height: 1)
                     .padding(.vertical, 14)
                 Text(word.origin)
-                    .font(.serif(19, weight: .medium))
-                    .lineSpacing(3)
-                    .minimumScaleFactor(0.7)
+                    .font(.serif(21, weight: .medium))
+                    .lineSpacing(4)
+                    .minimumScaleFactor(0.65)
             case .quote:
                 CardLabel(text: "In literature")
                 Image(systemName: "quote.opening")
@@ -1090,55 +1090,210 @@ struct LoadingPage: View {
     }
 }
 
-// MARK: - Notifications preview
+// MARK: - Words through the day
 
-/// Word notifications that arrive one after the other and pile up, as they
-/// would during a day.
-struct NotificationStack: View {
+/// Where the daily words are planned. A row of marks stands for the day: one
+/// mark per word, between the two hours chosen. The marks light up one after
+/// the other, and each one drops the notification the member would get then.
+struct RemindersPage: View {
+    let next: () -> Void
+    @AppStorage("remindersPerDay") private var perDay = 10
+    @AppStorage("reminderStart") private var startMinutes = 9 * 60
+    @AppStorage("reminderEnd") private var endMinutes = 22 * 60
     @State private var step = 0
 
-    private let words = Array(Catalog.feed.prefix(6))
-    private let ages = ["now", "2h ago", "5h ago"]
+    private let words = Catalog.showcase
+    private let gold = Color(hex: 0xF2B01E)
+
+    /// The mark that is lit, and the word that goes with it.
+    private var active: Int { step % max(perDay, 1) }
+
+    /// Minutes since midnight of a given mark.
+    private func minutes(_ slot: Int) -> Int {
+        let end = max(endMinutes, startMinutes)
+        return perDay <= 1 ? startMinutes : startMinutes + (end - startMinutes) * slot / (perDay - 1)
+    }
+
+    private func clock(_ minutes: Int) -> String {
+        let date = Calendar.current.date(bySettingHour: minutes / 60 % 24, minute: minutes % 60, second: 0,
+                                         of: Date()) ?? Date()
+        return date.formatted(Date.FormatStyle(date: .omitted, time: .shortened)
+            .locale(Locale(identifier: Translations.language.rawValue)))
+    }
 
     var body: some View {
-        VStack(spacing: 8) {
-            ForEach(Array(stride(from: step, through: max(0, step - 2), by: -1)), id: \.self) { id in
-                row(words[id % max(words.count, 1)], age: ages[step - id])
-                    .scaleEffect(1 - CGFloat(step - id) * 0.04)
-                    .opacity(1 - Double(step - id) * 0.22)
-                    .transition(.asymmetric(insertion: .move(edge: .top).combined(with: .opacity),
-                                            removal: .opacity))
+        OnboardingPage(title: tr("Get words throughout the day"), subtitle: tr("Only words, never ads."),
+                       mascot: 60, cta: "Allow and Save",
+                       footnote: tr("No strings attached: you can change this anytime."),
+                       next: { Notifications.requestPermission(then: next) }) {
+            VStack(spacing: 14) {
+                banner
+                day
+                    .rise(0.15)
+                settings
+                    .rise(0.25)
             }
         }
-        .frame(height: 218, alignment: .top)
-        .accessibilityHidden(true)
         .task {
-            // In silence: the page under it has steppers and pickers to set.
-            while await pause(1.8) {
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.75)) {
+            // In silence: there are controls to set on this page.
+            while await pause(1.7) {
+                withAnimation(.spring(response: 0.5, dampingFraction: 0.78)) {
                     step += 1
                 }
             }
         }
     }
 
-    private func row(_ word: Word, age: String) -> some View {
-        HStack(spacing: 12) {
-            IconTile(character: 0, background: 0).frame(width: 38, height: 38)
-            VStack(alignment: .leading, spacing: 2) {
-                HStack {
-                    Text(tr("Bovary")).font(.system(size: 13, weight: .semibold))
-                    Spacer()
-                    Text(tr(age)).font(.system(size: 13)).foregroundStyle(Color.muted)
+    /// One notification at a time, as it would land on the Lock Screen.
+    private var banner: some View {
+        let word = words[step % max(words.count, 1)]
+        return ZStack {
+            HStack(spacing: 12) {
+                IconTile(character: 0, background: 0)
+                    .frame(width: 40, height: 40)
+                VStack(alignment: .leading, spacing: 2) {
+                    HStack {
+                        Text(word.text.prefix(1).uppercased() + word.text.dropFirst())
+                            .font(.system(size: 15, weight: .semibold))
+                            .lineLimit(1)
+                        Spacer(minLength: 8)
+                        Text(clock(minutes(active)))
+                            .font(.system(size: 13))
+                            .foregroundStyle(Color.muted)
+                            .monospacedDigit()
+                    }
+                    Text(word.definition)
+                        .font(.system(size: 14))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(1)
                 }
-                Text("\(word.text.capitalized) \(word.definition)")
-                    .font(.system(size: 13))
-                    .lineLimit(1)
             }
+            .padding(.horizontal, 14)
+            .frame(height: 68)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white))
+            .shadow(color: Color.ink.opacity(0.1), radius: 12, y: 6)
+            .id(step)
+            .transition(.asymmetric(insertion: .move(edge: .top).combined(with: .opacity),
+                                    removal: .opacity.combined(with: .scale(scale: 0.96))))
         }
-        .padding(12)
-        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
-        .shadow(color: Color.ink.opacity(0.1), radius: 9, y: 6)
+        .frame(height: 72)
+        .accessibilityHidden(true)
+    }
+
+    /// The day as a row of marks, from the first hour to the last.
+    private var day: some View {
+        VStack(spacing: 10) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(tr("Your day, word by word"))
+                    .font(.serif(19))
+                Spacer(minLength: 8)
+                Text(tr("%@ a day", "\(perDay)"))
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(Color.brandBlue)
+                    .monospacedDigit()
+                    .contentTransition(.numericText(value: Double(perDay)))
+            }
+            GeometryReader { proxy in
+                let travel = max(proxy.size.width - 8, 1)
+                ZStack(alignment: .leading) {
+                    Capsule()
+                        .fill(Color.line)
+                        .frame(height: 4)
+                    ForEach(0..<max(perDay, 1), id: \.self) { slot in
+                        Capsule()
+                            .fill(slot == active ? gold : Color.brandBlue)
+                            .frame(width: 8, height: slot == active ? 30 : 18)
+                            .offset(x: perDay <= 1 ? 0 : travel * CGFloat(slot) / CGFloat(perDay - 1))
+                            .transition(.scale.combined(with: .opacity))
+                    }
+                }
+                .frame(height: 32)
+            }
+            .frame(height: 32)
+            // Time runs from left to right in every language.
+            .environment(\.layoutDirection, .leftToRight)
+            .animation(.spring(response: 0.35, dampingFraction: 0.7), value: perDay)
+            HStack {
+                Text(clock(startMinutes))
+                Spacer()
+                Text(clock(max(endMinutes, startMinutes)))
+            }
+            .font(.system(size: 13, weight: .medium))
+            .foregroundStyle(Color.muted)
+            .monospacedDigit()
+            .environment(\.layoutDirection, .leftToRight)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity)
+        .card(radius: 22)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(tr("%@ a day", "\(perDay)"))
+    }
+
+    /// How many, from when, until when: three lines on one card.
+    private var settings: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Text(tr("How many"))
+                Spacer()
+                stepButton("minus", label: "Fewer") {
+                    perDay = max(1, perDay - 1)
+                }
+                Text(verbatim: "\(perDay)")
+                    .font(.serif(22))
+                    .monospacedDigit()
+                    .frame(minWidth: 36)
+                    .contentTransition(.numericText(value: Double(perDay)))
+                stepButton("plus", label: "More") {
+                    perDay = min(30, perDay + 1)
+                }
+            }
+            .padding(.horizontal, 16)
+            .frame(height: 58)
+            Rectangle().fill(Color.line).frame(height: 1).padding(.leading, 16)
+            DatePicker(tr("Start at"), selection: time($startMinutes), displayedComponents: .hourAndMinute)
+                .padding(.horizontal, 16)
+                .frame(height: 58)
+            Rectangle().fill(Color.line).frame(height: 1).padding(.leading, 16)
+            DatePicker(tr("End at"), selection: time($endMinutes), displayedComponents: .hourAndMinute)
+                .padding(.horizontal, 16)
+                .frame(height: 58)
+        }
+        .font(.system(size: 16, weight: .medium))
+        .foregroundStyle(Color.ink)
+        .card(radius: 22)
+    }
+
+    private func stepButton(_ symbol: String, label: String, action: @escaping () -> Void) -> some View {
+        Button {
+            Haptics.select()
+            withAnimation(.snappy(duration: 0.2)) {
+                action()
+            }
+        } label: {
+            Image(systemName: symbol)
+                .font(.system(size: 14, weight: .bold))
+                .foregroundStyle(Color.brandBlue)
+                .frame(width: 38, height: 38)
+                .background(Circle().fill(Color.blueTint))
+                .contentShape(Circle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityLabel(tr(label))
+    }
+
+    /// A time of day kept as minutes since midnight.
+    private func time(_ minutes: Binding<Int>) -> Binding<Date> {
+        Binding<Date>(
+            get: {
+                Calendar.current.date(bySettingHour: minutes.wrappedValue / 60 % 24,
+                                      minute: minutes.wrappedValue % 60, second: 0, of: Date()) ?? Date()
+            },
+            set: { date in
+                let parts = Calendar.current.dateComponents([.hour, .minute], from: date)
+                minutes.wrappedValue = (parts.hour ?? 0) * 60 + (parts.minute ?? 0)
+            }
+        )
     }
 }
 
@@ -1416,7 +1571,7 @@ struct BenefitsPage: View {
     @State private var shown = 0
     @State private var finished = false
 
-    private let title = split(tr("Learning new words every day helps you"))
+    private let title = split(tr("Thanks to Bovary, you will be able to"))
     private let benefits: [(symbol: String, words: [String])] = [
         ("sparkles", split(tr("Think more clearly"))),
         ("globe", split(tr("Understand your culture better"))),
@@ -1708,8 +1863,8 @@ struct GiftPage: View {
 
 // MARK: - The reminder promise
 
-/// The promise that goes with the trial, written out one word at a time. The
-/// button only arrives once the sentence is complete.
+/// The promise that goes with the trial: Bovary says it, one word at a time,
+/// then the notification itself is shown, and the way out under it.
 struct ReminderPage: View {
     let next: () -> Void
     @State private var shown = 0
@@ -1718,58 +1873,121 @@ struct ReminderPage: View {
     private let words = tr("We'll send you a notification 1 day before your free trial ends.")
         .split(separator: " ").map(String.init)
 
-    private var sentence: Text {
-        words.enumerated().reduce(Text(tr(""))) { text, item in
-            text + Text(item.element + " ").foregroundColor(Color.ink.opacity(item.offset < shown ? 1 : 0))
-        }
-    }
-
     var body: some View {
-        VStack(spacing: 0) {
-            Spacer(minLength: 12)
-            FloatingArt(name: "tile_reminders", size: 170)
-            sentence
-                .font(.serif(28))
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 12)
-                .padding(.top, 32)
-                .accessibilityLabel(words.joined(separator: " "))
-            Text(tr("So you can try the app with complete peace of mind."))
-                .font(.serif(20, weight: .medium))
-                .foregroundStyle(Color.muted)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 12)
-                .padding(.top, 12)
+        OnboardingPage(centered: true, cta: "Continue", next: next) {
+            VStack(spacing: 18) {
+                Mascot(size: 96)
+                Bubble {
+                    VStack(spacing: 8) {
+                        written(words, shown: shown)
+                            .font(.serif(25))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .accessibilityLabel(words.joined(separator: " "))
+                        Text(tr("So you can try the app with complete peace of mind."))
+                            .font(.serif(18, weight: .medium))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .reveal(finished)
+                    }
+                }
+                .rise(0.2)
+                // The notification, as it will arrive.
+                HStack(spacing: 12) {
+                    Image(systemName: "bell.fill")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundStyle(.white)
+                        .frame(width: 40, height: 40)
+                        .background(Circle().fill(Color.brandBlue))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(verbatim: "Bovary")
+                            .font(.system(size: 13, weight: .semibold))
+                            .foregroundStyle(Color.muted)
+                        Text(tr("Your free trial ends tomorrow"))
+                            .font(.system(size: 15, weight: .semibold))
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity)
+                .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white))
+                .shadow(color: Color.ink.opacity(0.1), radius: 12, y: 6)
                 .reveal(finished)
-            HStack(spacing: 8) {
-                Image(systemName: "checkmark.seal.fill")
-                    .foregroundStyle(Color.brandBlue)
-                Text(tr("No commitment. Cancel anytime."))
-                    .font(.system(size: 16, weight: .semibold))
+                .accessibilityHidden(true)
+                HStack(spacing: 8) {
+                    Image(systemName: "checkmark.seal.fill")
+                        .foregroundStyle(Color.brandBlue)
+                    Text(tr("No commitment. Cancel anytime."))
+                        .font(.system(size: 15, weight: .semibold))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 10)
+                .background(Capsule().fill(Color.blueTint))
+                .frame(maxWidth: .infinity)
+                .reveal(finished)
             }
-            .padding(.top, 22)
-            .reveal(finished)
-            Spacer(minLength: 12)
-            PrimaryButton(title: "Continue", enabled: finished, haptic: false, action: next)
-                .reveal(finished)
         }
-        .padding(.horizontal, OnboardingLayout.side)
-        .padding(.bottom, OnboardingLayout.bottom)
+        .contentShape(Rectangle())
+        .onTapGesture {
+            guard !finished else { return }
+            withAnimation(.easeOut(duration: 0.3)) {
+                shown = words.count
+                finished = true
+            }
+        }
         .task {
-            guard await pause(0.7) else { return }
-            for index in words.indices {
+            guard await pause(0.8) else { return }
+            for index in words.indices where !finished {
                 withAnimation(.easeOut(duration: 0.25)) {
                     shown = index + 1
                 }
-                guard await pause(0.16) else { return }
+                guard await pause(0.14) else { return }
             }
-            guard await pause(0.4) else { return }
-            Haptics.success()
+            guard await pause(0.3) else { return }
+            if !finished { Haptics.success() }
             withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
                 finished = true
             }
+        }
+    }
+}
+
+// MARK: - Other languages
+
+/// Bovary teaches every language of the app: the flags arrive one by one,
+/// and the language being learned now wears a ring.
+struct LanguagesPage: View {
+    let next: () -> Void
+
+    private let languages = AppLanguage.allCases
+    private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 5)
+
+    var body: some View {
+        OnboardingPage(title: tr("I can teach you the languages you're learning, too."),
+                       subtitle: tr("English, Spanish, Italian, German... Switch language whenever you like, in your settings, and enrich your foreign languages as well."),
+                       mascot: 64, cta: "Continue", next: next) {
+            LazyVGrid(columns: columns, spacing: 12) {
+                ForEach(Array(languages.enumerated()), id: \.element) { item in
+                    let current = item.element == Translations.language
+                    Text(item.element.flag)
+                        .font(.system(size: 28))
+                        .frame(width: 54, height: 54)
+                        .background(Circle().fill(Color.white))
+                        .overlay(
+                            Circle().strokeBorder(current ? Color.brandBlue : Color.line,
+                                                  lineWidth: current ? 2.5 : 1.5)
+                        )
+                        .modifier(Pop(delay: 0.25 + Double(item.offset) * 0.035))
+                        .accessibilityLabel(item.element.name)
+                }
+            }
+            .padding(.top, 4)
+            // The same order of flags in every language.
+            .environment(\.layoutDirection, .leftToRight)
         }
     }
 }

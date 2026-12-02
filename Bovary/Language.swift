@@ -149,5 +149,7 @@ final class LanguageStore: ObservableObject {
         language = new
         WidgetSettings.setLanguage(new)
         Backend.shared.languageChanged()
+        // The notifications already planned carry words of the other language.
+        Notifications.scheduleWords()
     }
 }

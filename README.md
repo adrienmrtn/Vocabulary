@@ -19,7 +19,7 @@ then `xcodegen generate`).
 
 ## What is in this first version
 
-- **Onboarding**: 39 pages driven by one list in `OnboardingView.swift`, under
+- **Onboarding**: 40 pages driven by one list in `OnboardingView.swift`, under
   a bar with a back chevron and the progress. No question can be skipped: an
   answer is chosen, then confirmed with the button, which sits at the same
   place on every page. Pages cross-fade with a slight rise; there is no swipe,
@@ -211,7 +211,12 @@ wrongly for some numbers.
 - Subscriptions are wired to RevenueCat, but no purchase has been tested yet:
   the products still await Apple's review screenshot and the Paid Apps agreement.
 - The paywall's Terms and Privacy links lead nowhere yet.
-- Notifications ask for permission but schedule nothing.
+- Word notifications are local: `Notifications.scheduleWords` plans the next
+  sixty (iOS keeps at most 64 waiting), as many a day as the member chose,
+  between the two hours they chose, each with a different word. iOS cannot
+  draw a new word by itself, so the plan is renewed each time the app comes to
+  the front; a member who stays away long enough stops receiving them (six
+  days at ten a day, two at thirty). Tapping one opens the app, not the word.
 - No widget target. "Topics you follow" and "Home Screen widgets" in Profile are placeholders.
 - Body text uses the system font (San Francisco), not Inter as in the mock-ups.
 
@@ -233,10 +238,12 @@ an app update:
 
 - the paywall sells the yearly package of the **current offering** and explains
   the trial as a timeline; its close button appears after eight seconds;
-- closing it shows the offering named `discount`. From the first time the
-  paywall is closed or swiped away, that lower price stays available for 24
-  hours: the crown on the home page counts the time down and opens it. After
-  that the crown opens the regular offer, and the 24 hours never start again;
+- closing it shows the offering named `discount`, when that offering has a
+  package to sell. From the first time the paywall is closed or swiped away,
+  that lower price stays available for 24 hours: closing the paywall shows it
+  again, and the crown on the home page counts the time down and opens it.
+  After that the crown opens the regular offer, and the 24 hours never start
+  again;
 - a trial purchase schedules a local notification for the day before it ends;
 - every plan unlocks the entitlement `premium`.
 
