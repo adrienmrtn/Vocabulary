@@ -210,7 +210,6 @@ wrongly for some numbers.
   redirect URLs, and the migration `delete_account` applied.
 - Subscriptions are wired to RevenueCat, but no purchase has been tested yet:
   the products still await Apple's review screenshot and the Paid Apps agreement.
-- The paywall's Terms and Privacy links lead nowhere yet.
 - Word notifications are local: `Notifications.scheduleWords` plans the next
   sixty (iOS keeps at most 64 waiting), as many a day as the member chose,
   between the two hours they chose, each with a different word. iOS cannot

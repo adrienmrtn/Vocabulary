@@ -507,6 +507,10 @@ struct SettingsScreen: View {
             }
             AccountSection()
             Section {
+                Link(tr("Terms & Conditions"), destination: Links.terms)
+                Link(tr("Privacy Policy"), destination: Links.privacy)
+            }
+            Section {
                 Button(tr("Replay the onboarding")) {
                     Haptics.tap()
                     withAnimation(.easeInOut(duration: 0.5)) {

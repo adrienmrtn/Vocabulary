@@ -182,6 +182,13 @@ struct Topic: Identifiable, Hashable {
     ]
 }
 
+/// The app's public pages, on the publisher's site.
+enum Links {
+    static let terms = URL(string: "https://vikstudios.com/bovary/terms")!
+    static let privacy = URL(string: "https://vikstudios.com/bovary")!
+    static let support = URL(string: "https://vikstudios.com/bovary/support")!
+}
+
 /// The characters and backgrounds a member can combine into an app icon.
 enum IconOptions {
     /// The first character on the first background is the icon the app ships with

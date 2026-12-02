@@ -206,9 +206,11 @@ struct OfferView: View {
             Button(tr("Restore")) { restore() }
                 .frame(minHeight: 40)
             Spacer()
-            Button(tr("Terms & Conditions")) {}
+            Link(tr("Terms & Conditions"), destination: Links.terms)
+                .frame(minHeight: 40)
             Spacer()
-            Button(tr("Privacy Policy")) {}
+            Link(tr("Privacy Policy"), destination: Links.privacy)
+                .frame(minHeight: 40)
         }
         .font(.system(size: 12))
         .foregroundStyle(Color.muted)
