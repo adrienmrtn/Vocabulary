@@ -138,7 +138,7 @@ section("Versions") do
 end
 
 section("Builds (latest five)") do
-  builds = get("/v1/apps/#{app_id}/builds?limit=5&sort=-uploadedDate&include=preReleaseVersion") || { "data" => [] }
+  builds = get("/v1/builds?filter[app]=#{app_id}&limit=5&sort=-uploadedDate&include=preReleaseVersion") || { "data" => [] }
   versions = (builds["included"] || []).to_h { |x| [x["id"], x["attributes"]["version"]] }
   puts "   none uploaded" if builds["data"].empty?
   builds["data"].each do |build|
