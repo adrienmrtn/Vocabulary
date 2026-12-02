@@ -288,10 +288,8 @@ struct GameView: View {
 
     private func card(_ question: Question) -> some View {
         VStack(spacing: 14) {
-            Text(tr(question.caption).uppercased())
-                .font(.system(size: 13, weight: .semibold))
-                .kerning(1)
-                .foregroundStyle(Color.muted)
+            CardLabel(text: question.caption)
+                .multilineTextAlignment(.center)
                 .padding(.top, 12)
 
             if question.kind == .listen {
@@ -304,7 +302,9 @@ struct GameView: View {
                         .foregroundStyle(.white)
                         .frame(width: 96, height: 96)
                         .background(Circle().fill(Color.brandBlue))
+                        .contentShape(Circle())
                 }
+                .buttonStyle(PressStyle())
                 .accessibilityLabel(tr("Play the word again"))
                 .padding(.vertical, 12)
             } else {
@@ -312,6 +312,7 @@ struct GameView: View {
                     .font(.serif(question.kind == .synonym ? 40 : 26))
                     .multilineTextAlignment(.center)
                     .minimumScaleFactor(0.7)
+                    .frame(maxWidth: .infinity)
                     .padding(.bottom, 12)
             }
 
@@ -328,6 +329,7 @@ struct GameView: View {
                         }
                     }
                 }
+                .buttonStyle(PressStyle())
                 .disabled(picked != nil)
             }
             Spacer(minLength: 0)
@@ -354,19 +356,29 @@ struct GameView: View {
             Text("\(correct)")
                 .font(.serif(84))
             Text(tr(resultLine))
-                .font(.system(size: 17))
+                .font(.serif(20, weight: .medium))
                 .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
             Text(tr("Best: %@", "\(best)"))
                 .font(.system(size: 15, weight: .semibold))
                 .foregroundStyle(Color.muted)
             Spacer()
             PrimaryButton(title: "Play again") { start() }
-            Button(tr("Done")) { dismiss() }
-                .font(.system(size: 16, weight: .semibold))
-                .foregroundStyle(Color.ink)
-                .frame(height: 48)
+            Button {
+                dismiss()
+            } label: {
+                Text(tr("Done"))
+                    .font(.system(size: 16, weight: .semibold))
+                    .foregroundStyle(Color.ink)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 48)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(PressStyle())
         }
-        .padding(24)
+        .padding(.horizontal, 20)
+        .padding(.top, 20)
+        .padding(.bottom, 12)
     }
 
     private var resultLine: String {

@@ -13,7 +13,7 @@ struct ProfileView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(spacing: 16) {
                     ScreenHeader(title: "Profile") {
                         NavigationLink {
                             SettingsScreen()
@@ -23,14 +23,14 @@ struct ProfileView: View {
                                 .foregroundStyle(Color.ink)
                                 .frame(width: 44, height: 44)
                                 .background(Circle().fill(Color.white))
-                                .overlay(Circle().stroke(Color.line, lineWidth: 1.5))
+                                .overlay(Circle().strokeBorder(Color.line, lineWidth: 1.5))
+                                .contentShape(Circle())
                         }
+                        .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("Settings"))
                     }
-                    Text(tr("Customize the app"))
-                        .font(.system(size: 18, weight: .semibold))
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.top, 8)
+                    SectionTitle(text: "Customize the app")
+                        .rise(0.04)
 
                     LazyVGrid(columns: columns, spacing: 10) {
                         NavigationLink { PlaceholderScreen(title: "Topics you follow") } label: {
@@ -52,11 +52,11 @@ struct ProfileView: View {
                             ProfileTile(title: "App icon", image: "tile_appicon")
                         }
                     }
+                    .buttonStyle(PressStyle())
+                    .rise(0.08)
 
-                    Text(tr("Your Vocabulary"))
-                        .font(.system(size: 18, weight: .semibold))
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.top, 8)
+                    SectionTitle(text: "Your Vocabulary")
+                        .rise(0.12)
 
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(shortcuts, id: \.title) { shortcut in
@@ -70,17 +70,24 @@ struct ProfileView: View {
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
+                                        .multilineTextAlignment(.leading)
+                                        .lineLimit(2)
+                                        .minimumScaleFactor(0.8)
                                     Spacer(minLength: 0)
                                 }
-                                .padding(.horizontal, 8)
-                                .frame(height: 66)
+                                .padding(.leading, 8)
+                                .padding(.trailing, 10)
+                                .frame(height: 64)
                                 .card()
+                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                             }
+                            .buttonStyle(PressStyle())
                         }
                     }
+                    .rise(0.16)
                 }
                 .foregroundStyle(Color.ink)
-                .padding(.horizontal, 16)
+                .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
@@ -109,14 +116,17 @@ struct ProfileTile: View {
             FillImage(name: image)
                 .frame(height: 124)
             Text(tr(title))
-                .font(.system(size: 16, weight: .semibold))
+                .font(.serif(18))
                 .foregroundStyle(Color.ink)
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
+                .multilineTextAlignment(.leading)
+                .lineLimit(2, reservesSpace: true)
+                .minimumScaleFactor(0.85)
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(12)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
+        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }
 
@@ -151,6 +161,7 @@ struct IconPicker: View {
                                         .stroke(Color.brandBlue, lineWidth: index == safeCharacter ? 3 : 0)
                                 )
                         }
+                        .buttonStyle(PressStyle())
                         .accessibilityLabel(tr(IconOptions.characters[index].name))
                     }
                 }
@@ -175,7 +186,9 @@ struct IconPicker: View {
                                         .stroke(index == safeBackground ? Color.brandBlue : Color.line,
                                                 lineWidth: index == safeBackground ? 3 : 1.5)
                                 )
+                                .contentShape(Rectangle())
                         }
+                        .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("%@ background", "\(IconOptions.backgrounds[index].name)"))
                     }
                 }
@@ -244,6 +257,7 @@ struct VoiceList: View {
                         ChoiceMark(on: voice == option.id)
                     }
                 }
+                .buttonStyle(PressStyle())
             }
         }
     }
@@ -280,7 +294,7 @@ struct ReminderSettings: View {
             }
             .padding(.horizontal, 18)
             .frame(height: 58)
-            .card(radius: 29)
+            .card(radius: 20)
 
             VStack(spacing: 0) {
                 DatePicker(tr("Start at"), selection: binding($startMinutes), displayedComponents: .hourAndMinute)
@@ -330,13 +344,88 @@ enum Notifications {
         }
     }
 
-    /// Asks iOS for permission. Scheduling the daily words comes later.
+    /// Asks iOS for permission, plans the words if it is given, then goes on.
     static func requestPermission(then completion: @escaping () -> Void) {
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { _, _ in
             DispatchQueue.main.async {
+                scheduleWords()
                 completion()
             }
         }
+    }
+
+    /// iOS keeps at most 64 notifications waiting for an app.
+    private static let wordLimit = 60
+
+    /// Plans the coming word notifications: as many a day as the member
+    /// chose, spread between the two hours they chose, each with a different
+    /// word. Nothing happens without permission. iOS cannot draw a new word
+    /// by itself, so only the next sixty are planned, and the plan is renewed
+    /// each time the app comes to the front.
+    static func scheduleWords() {
+        let center = UNUserNotificationCenter.current()
+        center.getNotificationSettings { settings in
+            guard settings.authorizationStatus == .authorized
+                    || settings.authorizationStatus == .provisional else { return }
+            DispatchQueue.main.async {
+                let requests = wordRequests()
+                center.getPendingNotificationRequests { pending in
+                    // Adding replaces a request of the same name: only those
+                    // that are not planned again need to go.
+                    let keep = Set(requests.map(\.identifier))
+                    let old = pending.map(\.identifier).filter { $0.hasPrefix("word-") && !keep.contains($0) }
+                    center.removePendingNotificationRequests(withIdentifiers: old)
+                    for request in requests {
+                        center.add(request)
+                    }
+                }
+            }
+        }
+    }
+
+    private static func wordRequests() -> [UNNotificationRequest] {
+        let defaults = UserDefaults.standard
+        let perDay = min(max(defaults.object(forKey: "remindersPerDay") as? Int ?? 10, 1), 30)
+        let start = defaults.object(forKey: "reminderStart") as? Int ?? 9 * 60
+        // An end hour before the start hour means the small hours of the next day.
+        let chosenEnd = defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60
+        let end = chosenEnd > start ? chosenEnd : chosenEnd + 24 * 60
+        let words = Catalog.all
+        guard !words.isEmpty else { return [] }
+
+        let calendar = Calendar.current
+        let now = Date()
+        let today = calendar.startOfDay(for: now)
+        let dayNumber = calendar.ordinality(of: .day, in: .era, for: now) ?? 0
+        var requests: [UNNotificationRequest] = []
+        for day in 0..<14 {
+            guard requests.count < wordLimit,
+                  let midnight = calendar.date(byAdding: .day, value: day, to: today) else { break }
+            // Two words never share a minute, however short the span.
+            var lastMinute = -1
+            for slot in 0..<perDay where requests.count < wordLimit {
+                let minute = perDay == 1 ? start : start + (end - start) * slot / (perDay - 1)
+                guard minute != lastMinute else { continue }
+                lastMinute = minute
+                // By the clock, not by elapsed time: the hour holds when the clocks change.
+                let base = calendar.date(byAdding: .day, value: minute / 1440, to: midnight) ?? midnight
+                guard let fire = calendar.date(bySettingHour: minute / 60 % 24, minute: minute % 60,
+                                               second: 0, of: base),
+                      fire > now.addingTimeInterval(60) else { continue }
+                // A different word for each notification, changing from day to day.
+                let word = words[((dayNumber + day) * perDay + slot) * 37 % words.count]
+                let content = UNMutableNotificationContent()
+                content.title = word.text.prefix(1).uppercased() + word.text.dropFirst()
+                content.body = word.definition
+                // Only the first word of the day makes a sound.
+                if slot == 0 { content.sound = .default }
+                let parts = calendar.dateComponents([.year, .month, .day, .hour, .minute], from: fire)
+                requests.append(UNNotificationRequest(
+                    identifier: "word-\(day)-\(slot)", content: content,
+                    trigger: UNCalendarNotificationTrigger(dateMatching: parts, repeats: false)))
+            }
+        }
+        return requests
     }
 }
 

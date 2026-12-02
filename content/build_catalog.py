@@ -193,7 +193,7 @@ def check(entry):
     return issues
 
 
-FEATURED = {"fr": "éphémère", "es": "efímero", "it": "effimero", "de": "vergänglich"}
+FEATURED = {"en": "mercurial", "fr": "acariâtre", "es": "efímero", "it": "effimero", "de": "vergänglich"}
 
 
 def remember(path, value):
@@ -281,7 +281,7 @@ def main():
         light = [{key: entry[key] for key in ("lemma", "part_of_speech", "definition")} for entry in slim]
         json.dump(light, handle, ensure_ascii=False, separators=(",", ":"))
     remember(os.path.join(os.path.dirname(app_path), "featured.json"),
-             "ephemeral" if LANG == "en" else CONFIG.get("featured") or FEATURED.get(LANG))
+             CONFIG.get("featured") or FEATURED.get(LANG))
     strings = {}
     strings_path = os.path.join(os.path.dirname(app_path), f"strings_{LANG}.json")
     if os.path.exists(strings_path):

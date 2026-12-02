@@ -1,0 +1,232 @@
+import SwiftUI
+
+// The pieces every onboarding page is built from: the same margins, the same
+// place for the button, and Bovary speaking from the top of the page.
+
+/// The measures shared by all the pages, so nothing shifts from one to the next.
+enum OnboardingLayout {
+    static let side: CGFloat = 20
+    static let top: CGFloat = 14
+    static let bottom: CGFloat = 12
+    /// The space kept under the scrolling part, above the button.
+    static let gap: CGFloat = 20
+}
+
+/// Bovary herself: the app's icon. It pops in, then floats gently.
+struct Mascot: View {
+    var size: CGFloat = 72
+
+    @State private var shown = false
+    @State private var lifted = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        IconTile(character: 0, background: 0)
+            .frame(width: size, height: size)
+            .shadow(color: Color.ink.opacity(0.14), radius: size * 0.12, y: size * 0.08)
+            .rotationEffect(.degrees(lifted ? 2 : -2))
+            .offset(y: lifted ? -3 : 3)
+            .scaleEffect(shown ? 1 : 0.6)
+            .opacity(shown ? 1 : 0)
+            .onAppear {
+                withAnimation(.spring(response: 0.5, dampingFraction: 0.6)) {
+                    shown = true
+                }
+                guard !reduceMotion else { return }
+                withAnimation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true)) {
+                    lifted = true
+                }
+            }
+            .accessibilityHidden(true)
+    }
+}
+
+/// The little point that ties a bubble to whoever is speaking above it.
+private struct BubbleTip: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX, y: rect.maxY))
+        path.addLine(to: CGPoint(x: rect.midX, y: rect.minY))
+        path.addLine(to: CGPoint(x: rect.maxX, y: rect.maxY))
+        path.closeSubpath()
+        return path
+    }
+}
+
+/// A white speech bubble with a soft shadow, pointing up at the mascot.
+struct Bubble<Content: View>: View {
+    var pointer: Bool = true
+    @ViewBuilder let content: () -> Content
+
+    var body: some View {
+        content()
+            .padding(.horizontal, 20)
+            .padding(.vertical, 18)
+            .frame(maxWidth: .infinity)
+            .background(
+                ZStack(alignment: .top) {
+                    RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.white)
+                    if pointer {
+                        BubbleTip()
+                            .fill(Color.white)
+                            .frame(width: 24, height: 12)
+                            .offset(y: -11)
+                    }
+                }
+                .compositingGroup()
+                .shadow(color: Color.ink.opacity(0.09), radius: 14, y: 8)
+            )
+    }
+}
+
+/// Bovary and what she says: a title in serif, and a quieter line under it.
+/// Both texts are given already translated.
+struct Speech: View {
+    let title: String
+    var subtitle: String? = nil
+    var mascot: CGFloat = 72
+
+    var body: some View {
+        VStack(spacing: 16) {
+            Mascot(size: mascot)
+            Bubble {
+                VStack(spacing: 6) {
+                    Text(title)
+                        .font(.serif(26))
+                        .foregroundStyle(Color.ink)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if let subtitle {
+                        Text(subtitle)
+                            .font(.serif(17, weight: .medium))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+            }
+            .padding(.horizontal, 10)
+            .rise(0.08)
+        }
+        .frame(maxWidth: .infinity)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
+    }
+}
+
+/// The small capitals that name a card: "WORD OF THE DAY".
+struct CardLabel: View {
+    let text: String
+
+    var body: some View {
+        Text(tr(text).uppercased())
+            .font(.system(size: 12, weight: .bold))
+            .tracking(1.6)
+            .foregroundStyle(Color.brandBlue)
+    }
+}
+
+/// The main button of a page, always at the same place, with an optional
+/// reassuring line under it.
+struct OnboardingFooter: View {
+    let cta: String
+    var enabled: Bool = true
+    /// Already translated.
+    var footnote: String? = nil
+    let action: () -> Void
+
+    var body: some View {
+        VStack(spacing: 8) {
+            PrimaryButton(title: cta, enabled: enabled, haptic: false, action: action)
+            if let footnote {
+                Text(footnote)
+                    .font(.system(size: 13))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.top, 8)
+        .padding(.bottom, OnboardingLayout.bottom)
+    }
+}
+
+/// The frame of a page: Bovary and her line on top, the content under it, the
+/// button pinned at the bottom. The content scrolls only when it does not fit.
+/// With `centered`, a short page sits in the middle of the space it has.
+struct OnboardingPage<Content: View>: View {
+    /// Already translated. With no title, the content draws its own top.
+    var title: String? = nil
+    var subtitle: String? = nil
+    var mascot: CGFloat = 72
+    var centered: Bool = false
+    let cta: String
+    var enabled: Bool = true
+    var footnote: String? = nil
+    let next: () -> Void
+    @ViewBuilder let content: () -> Content
+
+    var body: some View {
+        VStack(spacing: 0) {
+            GeometryReader { proxy in
+                ScrollView {
+                    VStack(spacing: 20) {
+                        if let title {
+                            Speech(title: title, subtitle: subtitle, mascot: mascot)
+                        }
+                        content()
+                    }
+                    .frame(maxWidth: .infinity)
+                    .padding(.horizontal, OnboardingLayout.side)
+                    .padding(.top, OnboardingLayout.top)
+                    .padding(.bottom, OnboardingLayout.gap)
+                    .frame(minHeight: centered ? proxy.size.height : nil)
+                }
+                .scrollBounceBehavior(.basedOnSize)
+                .scrollIndicators(.hidden)
+                .scrollDismissesKeyboard(.interactively)
+            }
+            OnboardingFooter(cta: cta, enabled: enabled, footnote: footnote, action: next)
+        }
+    }
+}
+
+/// The bar that fills as the onboarding moves on.
+struct OnboardingProgress: View {
+    /// From 0 to 1.
+    let fraction: Double
+
+    var body: some View {
+        GeometryReader { proxy in
+            ZStack(alignment: .leading) {
+                Capsule().fill(Color.line)
+                Capsule()
+                    .fill(Color.brandBlue)
+                    .frame(width: max(6, proxy.size.width * min(max(fraction, 0), 1)))
+            }
+        }
+        .frame(height: 6)
+        .accessibilityElement()
+        .accessibilityLabel(tr("Progress"))
+        .accessibilityValue("\(Int(fraction * 100)) %")
+    }
+}
+
+/// The dots under a set of cards: the current one is a longer dash.
+struct PageDots: View {
+    let count: Int
+    let index: Int
+
+    var body: some View {
+        HStack(spacing: 6) {
+            ForEach(0..<count, id: \.self) { dot in
+                Capsule()
+                    .fill(dot == index ? Color.brandBlue : Color.line)
+                    .frame(width: dot == index ? 22 : 7, height: 7)
+            }
+        }
+        .animation(.spring(response: 0.35, dampingFraction: 0.8), value: index)
+        .accessibilityHidden(true)
+    }
+}

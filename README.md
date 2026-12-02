@@ -10,7 +10,7 @@ or later) and press Run. Xcode downloads the Supabase package on first open.
 Every file in the `Bovary` folder is part of the app automatically; there is
 nothing to add by hand when a file is created.
 
-To install on a device, set your team under Signing & Capabilities. The bundle
+The project is signed automatically for team `K792T8TQ4X`; the bundle
 identifier is `com.vikstudios.bovary`.
 
 If the project does not open, it can be regenerated from `project.yml` with
@@ -19,25 +19,36 @@ then `xcodegen generate`).
 
 ## What is in this first version
 
-- **Onboarding**: 36 pages driven by one list in `OnboardingView.swift`, with a
-  progress bar. No question can be skipped: an answer is chosen, then confirmed
-  with Continue. Pages cross-fade with a slight rise; there is no swipe, and
-  every page change, choice and button fires a haptic. The pages with an
-  animation of their own are in `OnboardingPages.swift`: word cards dealt on
-  the welcome page, a glass slider for the weekly goal (10 to 50 words), a
-  year of words that fills square by square, an iPhone
-  showing the widget then the Lock Screen, a pile of word cards, a timed
-  loading page, the profile built from the answers, what a richer vocabulary
-  brings and why Bovary exists (both written word by word), a gift that opens
-  onto the free trial, and the trial reminder written word by word. Every list
-  of choices uses the same row, `ChoicePill` in `Theme.swift`.
+- **Onboarding**: 40 pages driven by one list in `OnboardingView.swift`, under
+  a bar with a back chevron and the progress. No question can be skipped: an
+  answer is chosen, then confirmed with the button, which sits at the same
+  place on every page. Pages cross-fade with a slight rise; there is no swipe,
+  and a page change, a choice and a step of an animation each fire one haptic.
+  Bovary (the app's icon) speaks from the top of most pages, in a speech
+  bubble: these shared pieces (`Mascot`, `Speech`, `OnboardingPage`, the
+  margins) are in `OnboardingKit.swift`. The pages with an animation of their
+  own are in `OnboardingPages.swift`: word cards dealt on the welcome page,
+  Bovary introducing herself by the member's name, a glass slider for the
+  weekly goal (10 to 50 words), the goal turned into a week, a month and a
+  year that counts up, today's word shown card by card (the word, its story,
+  a quotation, a sentence), an iPhone showing the widget then the Lock Screen,
+  a timed loading page, the profile built from the answers, two curves (a few
+  minutes a day against no routine), what a richer vocabulary brings and why
+  Bovary exists (both written word by word), a gift that opens onto the free
+  trial, and the trial reminder written word by word. Every list of choices
+  uses the same row, `ChoicePill` in `Theme.swift`.
 - **Tabs**: a native tab bar with Words, Topics, Practice, Stats and Profile.
   Topics, Practice, Stats and Profile use native navigation bars with large
   Alegreya titles; Topics has native search. Alegreya (SIL Open Font License) is
   bundled in `Bovary/Fonts` and registered at launch.
 - **Words**: one word per screen in a vertical paging feed. The page follows
   the finger, snaps into place and gives a soft tap on landing. Tap the
-  pronunciation to hear it.
+  pronunciation to hear it, and "Discover its story" for the word's detail,
+  where the origin comes first. Above the feed, a crown opens the offer for
+  members who do not subscribe, and three dots open the feed's options:
+  sixteen filters read from the catalogue (the ten topics, the three levels,
+  words quoted by authors, favorites, words not seen yet), the history and the
+  themes. A filter keeps the same rule as the feed: up to twenty words a day.
 - **Practice**: mini-games built from the catalogue. Five kinds of question
   (meaning, fill the gap, synonym, true or false, listening) and four modes:
   Sprint (ten questions against the clock), Rush (60 seconds), Perfection
@@ -199,8 +210,12 @@ wrongly for some numbers.
   redirect URLs, and the migration `delete_account` applied.
 - Subscriptions are wired to RevenueCat, but no purchase has been tested yet:
   the products still await Apple's review screenshot and the Paid Apps agreement.
-- The paywall's Terms and Privacy links lead nowhere yet.
-- Notifications ask for permission but schedule nothing.
+- Word notifications are local: `Notifications.scheduleWords` plans the next
+  sixty (iOS keeps at most 64 waiting), as many a day as the member chose,
+  between the two hours they chose, each with a different word. iOS cannot
+  draw a new word by itself, so the plan is renewed each time the app comes to
+  the front; a member who stays away long enough stops receiving them (six
+  days at ten a day, two at thirty). Tapping one opens the app, not the word.
 - No widget target. "Topics you follow" and "Home Screen widgets" in Profile are placeholders.
 - Body text uses the system font (San Francisco), not Inter as in the mock-ups.
 
@@ -222,7 +237,12 @@ an app update:
 
 - the paywall sells the yearly package of the **current offering** and explains
   the trial as a timeline; its close button appears after eight seconds;
-- closing it shows the offering named `discount`, a single time ever;
+- closing it shows the offering named `discount`, when that offering has a
+  package to sell. From the first time the paywall is closed or swiped away,
+  that lower price stays available for 24 hours: closing the paywall shows it
+  again, and the crown on the home page counts the time down and opens it.
+  After that the crown opens the regular offer, and the 24 hours never start
+  again;
 - a trial purchase schedules a local notification for the day before it ends;
 - every plan unlocks the entitlement `premium`.
 

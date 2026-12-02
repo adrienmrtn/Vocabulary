@@ -92,7 +92,8 @@ final class Subscriptions: ObservableObject {
     @MainActor
     private func show(main: Offering?, discount: Offering?, trialEligible: Bool) {
         self.main = main
-        self.discount = discount
+        // An offering with nothing to sell is no offer at all.
+        self.discount = discount?.availablePackages.isEmpty == false ? discount : nil
         self.trialEligible = trialEligible
     }
 

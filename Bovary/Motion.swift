@@ -69,7 +69,11 @@ struct TapToContinue: View {
         .opacity(shown ? (pulse ? 1 : 0.45) : 0)
         .disabled(!shown)
         .onChange(of: shown) { _, now in
-            guard now else { return }
+            // Start again from still: the line can be shown more than once on a page.
+            guard now else {
+                pulse = false
+                return
+            }
             withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) {
                 pulse = true
             }
@@ -103,27 +107,6 @@ struct FloatingArt: View {
                 }
             }
             .accessibilityHidden(true)
-    }
-}
-
-/// Which illustration goes with which onboarding question or message.
-enum OnboardingArt {
-    private static let byText: [String: String] = [
-        "How old are you?": "onb_age",
-        "Which option represents you best?": "onb_people",
-        "How many words do you want to learn per week?": "onb_goal",
-        "What would help make learning a daily habit?": "onb_habit",
-        "Which topics are you interested in?": "tile_topics",
-        "What drives your curiosity?": "onb_curiosity",
-        "What's your vocabulary level?": "level",
-        "Do you often encounter words you don't know?": "onb_test",
-        "How would you describe your vocabulary?": "onb_voice",
-        "Where does your vocabulary feel weakest?": "topic_debate",
-        "Amazing! Let's test how many words you know...": "onb_test"
-    ]
-
-    static func image(for text: String) -> String? {
-        byText[text]
     }
 }
 

@@ -2,65 +2,146 @@ import SwiftUI
 
 /// The home tab: one word per screen, in a vertical feed that pages like a
 /// deck of cards. The word under the finger follows it, the next one rises
-/// into place, and each landing gives a soft tap.
+/// into place, and each landing gives a soft tap. Above the feed: the way to
+/// Premium on the leading side, and the feed's options on the trailing side.
 struct WordsView: View {
     @State private var current: String?
     @State private var detail: Word?
-    @State private var showThemes = false
+    @State private var showOptions = false
+    @State private var showOffer = false
+    @State private var words: [Word] = []
+    /// The filter the words on screen were chosen with.
+    @State private var loaded: String?
     @ObservedObject private var store = UserStore.shared
+    @ObservedObject private var subscriptions = Subscriptions.shared
     @AppStorage("theme") private var themeIndex = 0
+    @AppStorage(FeedFilter.storageKey) private var filterID = FeedFilter.everything.id
+    @AppStorage(DiscountWindow.key) private var discountUntil = 0.0
 
-    private let words = Word.samples
+    private let gold = Color(hex: 0xF2B01E)
 
     var body: some View {
         let theme = AppTheme.at(themeIndex)
 
-        ZStack(alignment: .topTrailing) {
-            feed(theme)
-            Button {
-                Haptics.tap()
-                showThemes = true
-            } label: {
-                Image(systemName: "paintpalette.fill")
-                    .font(.system(size: 17, weight: .semibold))
-                    .foregroundStyle(theme.text)
-                    .frame(width: 44, height: 44)
-                    .background(Circle().fill(theme.text.opacity(0.1)))
-                    .overlay(Circle().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+        ZStack(alignment: .top) {
+            if words.isEmpty {
+                empty(theme)
+            } else {
+                feed(theme)
+                    // A new filter is a new feed, read from its first word.
+                    .id(loaded)
             }
-            .accessibilityLabel(tr("Change theme"))
-            .padding(.trailing, 16)
-            .padding(.top, 8)
+            topBar(theme)
         }
+        .animation(.easeInOut(duration: 0.3), value: themeIndex)
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
             store.markSeen(landed)
         }
+        .onChange(of: filterID) { _, _ in
+            load()
+        }
         .onAppear {
-            if let first = words.first {
-                store.markSeen(current ?? first.text)
-            }
+            load()
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
                 .presentationDetents([.medium, .large])
         }
-        .sheet(isPresented: $showThemes) {
-            ScrollView {
-                VStack(spacing: 16) {
-                    Text(tr("Choose a theme"))
-                        .font(.serif(26))
-                        .foregroundStyle(Color.ink)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                    ThemeGrid()
-                }
-                .padding(20)
-            }
-            .background(Color.cream)
-            .presentationDetents([.medium, .large])
+        .sheet(isPresented: $showOptions) {
+            FeedSheet(filterID: $filterID)
+        }
+        .sheet(isPresented: $showOffer) {
+            OfferView(onContinue: { showOffer = false }, discountFirst: true)
+                .presentationDetents([.large])
         }
     }
+
+    /// Chooses the words for the current filter, once per filter: coming back
+    /// to the tab keeps the feed where it was.
+    private func load() {
+        // An empty feed is read again: a favorite may have been added meanwhile.
+        guard loaded != filterID || words.isEmpty else { return }
+        words = FeedFilter.find(filterID).words()
+        loaded = filterID
+        current = nil
+        if let first = words.first {
+            store.markSeen(first.text)
+        }
+    }
+
+    // MARK: Top bar
+
+    private func topBar(_ theme: AppTheme) -> some View {
+        HStack(spacing: 10) {
+            if !subscriptions.isPremium {
+                crown(theme)
+            }
+            Spacer(minLength: 8)
+            Button {
+                Haptics.tap()
+                showOptions = true
+            } label: {
+                Image(systemName: "ellipsis")
+                    .font(.system(size: 18, weight: .bold))
+                    .foregroundStyle(theme.text)
+                    .frame(width: 44, height: 44)
+                    .background(Circle().fill(theme.text.opacity(0.1)))
+                    .overlay(Circle().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+                    .overlay(alignment: .topTrailing) {
+                        // A dot says the feed is filtered.
+                        if filterID != FeedFilter.everything.id {
+                            Circle()
+                                .fill(gold)
+                                .frame(width: 11, height: 11)
+                                .overlay(Circle().stroke(theme.ground, lineWidth: 2))
+                        }
+                    }
+                    .contentShape(Circle())
+            }
+            .buttonStyle(PressStyle())
+            .accessibilityLabel(tr("Feed options"))
+        }
+        .padding(.horizontal, 16)
+        .padding(.top, 8)
+    }
+
+    /// The crown opens the offer. While the lower price has time left, it
+    /// counts that time down, second by second.
+    private func crown(_ theme: AppTheme) -> some View {
+        let counting = subscriptions.discount != nil && discountUntil > Date().timeIntervalSince1970
+        return Button {
+            Haptics.tap()
+            showOffer = true
+        } label: {
+            HStack(spacing: 7) {
+                Image(systemName: "crown.fill")
+                    .font(.system(size: 14, weight: .bold))
+                    .foregroundStyle(gold)
+                if counting {
+                    TimelineView(.periodic(from: .now, by: 1)) { context in
+                        let left = DiscountWindow.remaining(at: context.date)
+                        Text(left > 0 ? tr("Offer ends in %@", DiscountWindow.clock(left)) : tr("Premium"))
+                            .monospacedDigit()
+                    }
+                } else {
+                    Text(tr("Premium"))
+                }
+            }
+            .font(.system(size: 14, weight: .semibold))
+            .foregroundStyle(theme.text)
+            .lineLimit(1)
+            .padding(.horizontal, 14)
+            .frame(height: 44)
+            .background(Capsule().fill(theme.text.opacity(0.1)))
+            .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+            .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+    }
+
+    // MARK: Feed
 
     private func feed(_ theme: AppTheme) -> some View {
         GeometryReader { proxy in
@@ -89,6 +170,35 @@ struct WordsView: View {
         .ignoresSafeArea()
     }
 
+    /// The filter has no word to show: say so, and offer the way back.
+    private func empty(_ theme: AppTheme) -> some View {
+        VStack(spacing: 12) {
+            Text(tr("Nothing here yet"))
+                .font(.serif(30))
+            Text(tr("No word matches this filter for now."))
+                .font(.serif(19, weight: .medium))
+                .opacity(0.75)
+                .multilineTextAlignment(.center)
+            Button {
+                Haptics.tap()
+                filterID = FeedFilter.everything.id
+            } label: {
+                Text(tr("All words"))
+                    .font(.system(size: 16, weight: .semibold))
+                    .foregroundStyle(theme.ground)
+                    .padding(.horizontal, 24)
+                    .frame(height: 50)
+                    .background(Capsule().fill(theme.text))
+            }
+            .buttonStyle(PressStyle())
+            .padding(.top, 10)
+        }
+        .foregroundStyle(theme.text)
+        .padding(.horizontal, 28)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(theme.ground.ignoresSafeArea())
+    }
+
     private func page(_ word: Word, theme: AppTheme) -> some View {
         let liked = store.isFavorite(word.text)
 
@@ -112,54 +222,301 @@ struct WordsView: View {
                 .frame(height: 44)
                 .background(Capsule().fill(theme.text.opacity(0.08)))
                 .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+                .contentShape(Capsule())
             }
+            .buttonStyle(PressStyle())
             .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
 
             Text(word.definition)
                 .font(.serif(22, weight: .medium))
                 .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
 
-            HStack(spacing: 30) {
-                iconButton("info.circle", label: "More about this word", tint: theme.text) {
-                    detail = word
+            // The way into the word's story: the one thing to tap on the page.
+            Button {
+                Haptics.tap()
+                detail = word
+            } label: {
+                HStack(spacing: 9) {
+                    Image(systemName: "text.book.closed.fill")
+                        .font(.system(size: 15, weight: .semibold))
+                    Text(tr("Discover its story"))
+                        .font(.system(size: 17, weight: .semibold))
                 }
+                .foregroundStyle(theme.ground)
+                .padding(.horizontal, 24)
+                .frame(height: 52)
+                .background(Capsule().fill(theme.text))
+                .contentShape(Capsule())
+            }
+            .buttonStyle(PressStyle())
+            .padding(.top, 14)
+
+            HStack(spacing: 22) {
                 ShareLink(item: "\(word.text): \(word.definition)") {
                     Image(systemName: "square.and.arrow.up")
-                        .font(.system(size: 28))
+                        .font(.system(size: 22))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
+                        .contentShape(Rectangle())
                 }
-                iconButton(liked ? "heart.fill" : "heart", label: "Favorite", tint: theme.text) {
+                .accessibilityLabel(tr("Share"))
+                Button {
+                    Haptics.tap()
                     store.toggleFavorite(word.text)
+                } label: {
+                    Image(systemName: liked ? "heart.fill" : "heart")
+                        .font(.system(size: 22))
+                        .foregroundStyle(theme.text)
+                        .frame(width: 48, height: 48)
+                        .contentShape(Rectangle())
+                        .contentTransition(.symbolEffect(.replace))
                 }
+                .accessibilityLabel(tr("Favorite"))
             }
-            .padding(.top, 16)
+            .opacity(0.85)
         }
         .foregroundStyle(theme.text)
         .padding(.horizontal, 28)
     }
+}
 
-    private func iconButton(_ symbol: String, label: String, tint: Color = Color.ink,
-                            action: @escaping () -> Void) -> some View {
-        Button {
-            Haptics.tap()
-            action()
-        } label: {
-            Image(systemName: symbol)
-                .font(.system(size: 28))
-                .foregroundStyle(tint)
-                .frame(width: 48, height: 48)
+// MARK: - Filters
+
+/// One way to narrow the feed. Every filter reads what the catalogue already
+/// knows about a word (its topics, its level, its quotation) or what the
+/// member did with it.
+struct FeedFilter: Identifiable, Hashable {
+    enum Kind: Hashable {
+        case everything
+        case topic(String)
+        case level(Int)
+        case quoted
+        case favorites
+        case unseen
+    }
+
+    static let storageKey = "feedFilter"
+
+    let kind: Kind
+    let name: String
+    let symbol: String
+
+    var id: String {
+        switch kind {
+        case .everything: return "all"
+        case let .topic(slug): return "topic-\(slug)"
+        case let .level(level): return "level-\(level)"
+        case .quoted: return "quoted"
+        case .favorites: return "favorites"
+        case .unseen: return "unseen"
         }
-        .accessibilityLabel(tr(label))
+    }
+
+    /// Topics kept for subscribers stay so here.
+    var locked: Bool {
+        if case let .topic(slug) = kind {
+            return Topic.all.first { $0.slug == slug }?.locked ?? false
+        }
+        return false
+    }
+
+    static let everything = FeedFilter(kind: .everything, name: "All words", symbol: "sparkles")
+
+    private static let topicSymbols = [
+        "emotions": "heart", "character": "person", "persuasion": "megaphone",
+        "debate": "bubble.left.and.bubble.right", "business": "briefcase", "literature": "books.vertical",
+        "science": "atom", "nature": "leaf", "travel": "airplane", "society": "building.columns"
+    ]
+
+    static let topics: [FeedFilter] = Topic.all.map {
+        FeedFilter(kind: .topic($0.slug), name: $0.name, symbol: topicSymbols[$0.slug] ?? "tag")
+    }
+
+    static let levels: [FeedFilter] = [
+        FeedFilter(kind: .level(1), name: "Everyday words", symbol: "1.circle"),
+        FeedFilter(kind: .level(2), name: "Refined words", symbol: "2.circle"),
+        FeedFilter(kind: .level(3), name: "Rare words", symbol: "3.circle")
+    ]
+
+    static let personal: [FeedFilter] = [
+        FeedFilter(kind: .quoted, name: "Quoted by authors", symbol: "quote.opening"),
+        FeedFilter(kind: .favorites, name: "My favorites", symbol: "heart.fill"),
+        FeedFilter(kind: .unseen, name: "New to me", symbol: "eye.slash")
+    ]
+
+    static func find(_ id: String) -> FeedFilter {
+        ([everything] + topics + levels + personal).first { $0.id == id } ?? everything
+    }
+
+    /// Up to twenty words for today. Like the unfiltered feed, the selection
+    /// changes each day and steps through everything the filter matches.
+    func words() -> [Word] {
+        if case .everything = kind {
+            return Catalog.feed
+        }
+        let store = UserStore.shared
+        let seen = Set(store.state.history.map(\.lemma))
+        let pool = Catalog.all.filter { word in
+            switch kind {
+            case .everything: return true
+            case let .topic(slug): return word.topics?.contains(slug) == true
+            case let .level(level): return word.level == level
+            case .quoted: return !(word.quote ?? "").isEmpty
+            case .favorites: return store.isFavorite(word.text)
+            case .unseen: return !seen.contains(word.text)
+            }
+        }
+        guard !pool.isEmpty else { return [] }
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let start = (day * 20) % pool.count
+        return (0..<min(20, pool.count)).map { pool[(start + $0) % pool.count] }
     }
 }
 
+/// What the three dots open: the filters, then the history and the themes.
+struct FeedSheet: View {
+    @Binding var filterID: String
+    @Environment(\.dismiss) private var dismiss
+    @ObservedObject private var subscriptions = Subscriptions.shared
+    @State private var showOffer = false
+
+    private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 22) {
+                    chip(FeedFilter.everything)
+                        .rise(0.05)
+                    section("By theme", FeedFilter.topics)
+                        .rise(0.1)
+                    section("By level", FeedFilter.levels)
+                        .rise(0.15)
+                    section("Yours", FeedFilter.personal)
+                        .rise(0.2)
+                    VStack(spacing: 0) {
+                        NavigationLink {
+                            HistoryScreen()
+                        } label: {
+                            link("clock.arrow.circlepath", "History")
+                        }
+                        Rectangle()
+                            .fill(Color.line)
+                            .frame(height: 1)
+                            .padding(.leading, 52)
+                        NavigationLink {
+                            ThemesScreen()
+                        } label: {
+                            link("paintpalette", "Themes")
+                        }
+                    }
+                    .card(radius: 20)
+                    .rise(0.25)
+                }
+                .padding(.horizontal, 20)
+                .padding(.top, 12)
+                .padding(.bottom, 24)
+            }
+            .background(Color.cream)
+            .navigationTitle(tr("Your feed"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button(tr("Done")) { dismiss() }
+                        .fontWeight(.semibold)
+                }
+            }
+        }
+        .presentationDetents([.large])
+        .sheet(isPresented: $showOffer) {
+            OfferView(onContinue: { showOffer = false })
+                .presentationDetents([.large])
+        }
+    }
+
+    private func section(_ title: String, _ filters: [FeedFilter]) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            CardLabel(text: title)
+            LazyVGrid(columns: columns, spacing: 10) {
+                ForEach(filters) { filter in
+                    chip(filter)
+                }
+            }
+        }
+    }
+
+    private func chip(_ filter: FeedFilter) -> some View {
+        let on = filter.id == filterID
+        let locked = filter.locked && !subscriptions.isPremium
+        return Button {
+            if locked {
+                Haptics.tap()
+                showOffer = true
+            } else {
+                Haptics.select()
+                filterID = filter.id
+                dismiss()
+            }
+        } label: {
+            HStack(spacing: 10) {
+                Image(systemName: filter.symbol)
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundStyle(on ? Color.white : Color.brandBlue)
+                    .frame(width: 24)
+                Text(tr(filter.name))
+                    .font(.system(size: 15, weight: .semibold))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                Spacer(minLength: 0)
+                if locked {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 12))
+                        .foregroundStyle(Color.muted)
+                }
+            }
+            .foregroundStyle(on ? Color.white : Color.ink)
+            .padding(.horizontal, 14)
+            .frame(maxWidth: .infinity)
+            .frame(height: 52)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.brandBlue : Color.white))
+            .overlay(
+                RoundedRectangle(cornerRadius: 16, style: .continuous)
+                    .strokeBorder(on ? Color.clear : Color.line, lineWidth: 1.5)
+            )
+            .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    private func link(_ symbol: String, _ title: String) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol)
+                .font(.system(size: 16, weight: .semibold))
+                .foregroundStyle(Color.brandBlue)
+                .frame(width: 24)
+            Text(tr(title))
+                .font(.system(size: 16, weight: .medium))
+                .foregroundStyle(Color.ink)
+            Spacer()
+            Image(systemName: "chevron.forward")
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(Color.muted)
+        }
+        .padding(.horizontal, 16)
+        .frame(height: 56)
+        .contentShape(Rectangle())
+    }
+}
+
+/// Everything about one word. Its story comes first, on a card of its own.
 struct WordDetailView: View {
     let word: Word
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 18) {
+            VStack(alignment: .leading, spacing: 20) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(word.text)
                         .font(.serif(40))
@@ -171,11 +528,27 @@ struct WordDetailView: View {
                 }
                 Text(word.definition)
                     .font(.serif(22, weight: .medium))
+                    .fixedSize(horizontal: false, vertical: true)
+                if !word.origin.isEmpty {
+                    VStack(alignment: .leading, spacing: 8) {
+                        CardLabel(text: "Its story")
+                        Text(word.origin)
+                            .font(.serif(19, weight: .medium))
+                            .lineSpacing(3)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(18)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .card(radius: 22)
+                }
                 detail("Example", word.example)
                 if let quote = word.quote, !quote.isEmpty {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text(tr("In literature")).font(.system(size: 13)).foregroundStyle(Color.muted)
-                        Text(quote).font(.serif(18, weight: .medium))
+                        CardLabel(text: "In literature")
+                        Text(quote)
+                            .font(.serif(18, weight: .medium))
+                            .lineSpacing(2)
+                            .fixedSize(horizontal: false, vertical: true)
                         if let source = word.quoteSource, !source.isEmpty {
                             Text(tr("— %@", "\(source)")).font(.system(size: 14)).foregroundStyle(Color.muted)
                         }
@@ -183,21 +556,19 @@ struct WordDetailView: View {
                 }
                 if !word.synonyms.isEmpty {
                     VStack(alignment: .leading, spacing: 8) {
-                        Text(tr("Synonyms")).font(.system(size: 13)).foregroundStyle(Color.muted)
+                        CardLabel(text: "Synonyms")
                         HStack(spacing: 6) {
                             ForEach(word.synonyms, id: \.self) { synonym in
                                 Text(synonym)
                                     .font(.system(size: 14, weight: .medium))
                                     .foregroundStyle(Color(hex: 0x0A3FB3))
+                                    .lineLimit(1)
                                     .padding(.horizontal, 12)
                                     .padding(.vertical, 6)
                                     .background(Capsule().fill(Color.blueTint))
                             }
                         }
                     }
-                }
-                if !word.origin.isEmpty {
-                    detail("Origin", word.origin)
                 }
             }
             .foregroundStyle(Color.ink)
@@ -211,8 +582,11 @@ struct WordDetailView: View {
 
     private func detail(_ label: String, _ text: String) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(tr(label)).font(.system(size: 13)).foregroundStyle(Color.muted)
-            Text(tr(text)).font(.system(size: 16))
+            CardLabel(text: label)
+            Text(text)
+                .font(.system(size: 17))
+                .lineSpacing(2)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 }

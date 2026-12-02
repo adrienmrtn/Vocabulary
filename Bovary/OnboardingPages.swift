@@ -47,12 +47,12 @@ struct WelcomePage: View {
     let next: () -> Void
     @State private var step = 0
 
-    private let words = Array(Catalog.feed.prefix(8))
+    private let words = Catalog.showcase
 
     /// Where a card sits: 0 on top, 1 and 2 behind it, then out of sight at the
     /// back. The last place is the card that has just left, off to the side.
     private func place(_ index: Int) -> Int {
-        let count = words.count
+        let count = max(words.count, 1)
         return ((index - step) % count + count) % count
     }
 
@@ -62,7 +62,7 @@ struct WelcomePage: View {
             ZStack {
                 ForEach(words.indices, id: \.self) { index in
                     let spot = place(index)
-                    let gone = spot == words.count - 1
+                    let gone = words.count > 3 && spot == words.count - 1
                     let depth = min(spot, 3)
                     DayCard(word: words[index])
                         .scaleEffect(gone ? 1 : 1 - CGFloat(depth) * 0.07)
@@ -74,27 +74,33 @@ struct WelcomePage: View {
             }
             .frame(height: 300)
             .accessibilityHidden(true)
-            Text(tr("Expand your vocabulary in 1 minute a day"))
-                .font(.serif(32))
+            Text(tr("One word a day."))
+                .font(.serif(40))
                 .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 34)
                 .rise(0.2)
-            Text(tr("Learn new words with a daily habit that takes just 1 minute"))
-                .font(.system(size: 16))
+            Text(tr("Discover the richness of your language at last"))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)
-                .padding(.top, 12)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 12)
+                .padding(.top, 10)
                 .rise(0.3)
             Spacer(minLength: 12)
-            PrimaryButton(title: "Get started", action: next)
+            PrimaryButton(title: "Get started", haptic: false, action: next)
+                .rise(0.45)
         }
-        .padding(.horizontal, 24)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         .task {
+            // The cards turn in silence: a tick every two seconds would never end.
+            guard words.count > 1 else { return }
             while await pause(2.3) {
                 withAnimation(.spring(response: 0.6, dampingFraction: 0.76)) {
                     step += 1
                 }
-                Haptics.tap()
             }
         }
     }
@@ -142,15 +148,8 @@ struct WeeklyGoalPage: View {
     let next: () -> Void
 
     var body: some View {
-        VStack(spacing: 0) {
-            Spacer(minLength: 12)
-            FloatingArt(name: "onb_goal", size: 110)
-            Text(tr(WeeklyGoal.question))
-                .font(.serif(28))
-                .multilineTextAlignment(.center)
-                .padding(.horizontal, 12)
-                .padding(.top, 18)
-                .rise(0.05)
+        OnboardingPage(title: tr(WeeklyGoal.question), subtitle: tr("Even ten words a week add up."),
+                       mascot: 64, cta: "Continue", next: next) {
             VStack(spacing: 0) {
                 Text(verbatim: "\(weekly)")
                     .font(.serif(76))
@@ -178,13 +177,9 @@ struct WeeklyGoalPage: View {
             .padding(.top, 14)
             .padding(.bottom, 16)
             .background(GlassPanel())
-            .padding(.top, 26)
+            .padding(.top, 8)
             .rise(0.15)
-            Spacer(minLength: 12)
-            PrimaryButton(title: "Continue", action: next)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
     }
 }
 
@@ -316,88 +311,515 @@ private struct GlassSlider: View {
     }
 }
 
+// MARK: - Bovary says hello
+
+/// Right after the name: Bovary greets the member by it and says, one word at
+/// a time, what she is here for. A tap finishes the writing at once.
+struct HelloPage: View {
+    let next: () -> Void
+    @State private var shown = 0
+    @State private var finished = false
+
+    private let name = UserStore.shared.state.displayName
+    private let words = split(tr("Every day, I teach you new words, so that you grow more eloquent and truly understand your language."))
+
+    private var greeting: String {
+        name.isEmpty ? tr("Delighted. I'm Bovary.") : tr("Delighted, %@. I'm Bovary.", name)
+    }
+
+    var body: some View {
+        OnboardingPage(centered: true, cta: "Let's get acquainted", next: next) {
+            VStack(spacing: 20) {
+                Mascot(size: 148)
+                Bubble {
+                    VStack(spacing: 10) {
+                        Text(greeting)
+                            .font(.serif(28))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                        written(words, shown: shown)
+                            .font(.serif(20, weight: .medium))
+                            .lineSpacing(2)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .accessibilityLabel(words.joined(separator: " "))
+                    }
+                }
+                .rise(0.3)
+            }
+        }
+        .contentShape(Rectangle())
+        .onTapGesture {
+            guard !finished else { return }
+            finished = true
+            withAnimation(.easeOut(duration: 0.3)) {
+                shown = words.count
+            }
+        }
+        .task {
+            guard await pause(1.0) else { return }
+            for index in words.indices where !finished {
+                withAnimation(.easeOut(duration: 0.25)) {
+                    shown = index + 1
+                }
+                if index.isMultiple(of: 3) { Haptics.select() }
+                guard await pause(0.1) else { return }
+            }
+            finished = true
+        }
+    }
+}
+
 // MARK: - A year of words
 
-/// Turns the weekly goal into a year: a number that counts up and a field of
-/// squares that fills, one square for twenty words.
+/// Turns the weekly goal into a week, a month and a year. The three lines
+/// arrive one after the other, then the year counts up.
 struct YearPage: View {
     let next: () -> Void
-    @State private var filled = 0
-    @State private var finished = false
+    @State private var phase = 0
+    @State private var counted = 0
 
     private let weekly = WeeklyGoal.current
 
     private var total: Int { weekly * 52 }
-    private var squares: Int { total / 20 }
+    private var month: Int { Int((Double(total) / 12).rounded()) }
     private var perDay: String {
         let daily = Double(weekly) / 7
         return daily < 2 ? tr("more than one new word") : tr("about %@ new words", "\(Int(daily.rounded()))")
     }
 
-    private let columns = Array(repeating: GridItem(.fixed(16), spacing: 5), count: 13)
-
     var body: some View {
-        VStack(spacing: 0) {
-            ScrollView {
-                VStack(spacing: 14) {
-                    Text(tr("In one year, you'll know"))
-                        .font(.serif(26))
-                        .rise()
-                    Text("\(min(filled * 20, total).formatted())")
-                        .font(.serif(64))
-                        .foregroundStyle(Color.brandBlue)
-                        .monospacedDigit()
-                        .contentTransition(.numericText())
-                    Text(tr("more words"))
-                        .font(.serif(26))
-                        .rise(0.1)
-                    LazyVGrid(columns: columns, spacing: 5) {
-                        ForEach(0..<squares, id: \.self) { index in
-                            RoundedRectangle(cornerRadius: 4, style: .continuous)
-                                .fill(index < filled ? Color.brandBlue : Color.line)
-                                .frame(width: 16, height: 16)
-                                .scaleEffect(index < filled ? 1 : 0.7)
-                        }
-                    }
-                    .padding(.top, 14)
-                    .accessibilityHidden(true)
-                    VStack(spacing: 6) {
-                        Text(tr("Each square is 20 words you don't know yet."))
-                        Text(tr("That's %@ every day, with your goal of %@ words a week.", "\(perDay)", "\(weekly)"))
-                    }
+        OnboardingPage(title: tr("With me, in a year..."), subtitle: tr("At your own pace, never forced."),
+                       mascot: 64, cta: "Continue", next: next) {
+            VStack(spacing: 12) {
+                row("This week", weekly)
+                    .reveal(phase >= 1)
+                row("In a month", month)
+                    .reveal(phase >= 2)
+                yearCard
+                    .reveal(phase >= 3)
+                Text(tr("That's %@ every day, with your goal of %@ words a week.", "\(perDay)", "\(weekly)"))
                     .font(.system(size: 15))
+                    .foregroundStyle(Color.muted)
                     .multilineTextAlignment(.center)
-                    .padding(.horizontal, 12)
-                    .padding(.top, 10)
-                    .reveal(finished)
-                }
-                .frame(maxWidth: .infinity)
-                .padding(.top, 28)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 8)
+                    .padding(.top, 6)
+                    .reveal(phase >= 4)
             }
-            .scrollBounceBehavior(.basedOnSize)
-            PrimaryButton(title: "Continue", enabled: finished, action: next)
-                .padding(.top, 8)
-                .reveal(finished)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
         .task {
-            guard await pause(0.5) else { return }
-            // The whole field fills in about two and a half seconds, whatever its size.
-            let stride = max(1, squares / 26)
-            while filled < squares {
-                guard await pause(0.09) else { return }
-                withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) {
-                    filled = min(squares, filled + stride)
+            for step in 1...3 {
+                guard await pause(step == 1 ? 0.5 : 0.45) else { return }
+                withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
+                    phase = step
                 }
-                Haptics.select()
+                Haptics.tap()
             }
-            guard await pause(0.3) else { return }
+            // The year counts up to the exact total in a little over a second.
+            for tick in 1...24 {
+                guard await pause(0.045) else { return }
+                withAnimation(.snappy(duration: 0.12)) {
+                    counted = total * tick / 24
+                }
+                if tick.isMultiple(of: 6) { Haptics.select() }
+            }
+            guard await pause(0.25) else { return }
             Haptics.success()
             withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
-                finished = true
+                phase = 4
             }
         }
+    }
+
+    private func row(_ label: String, _ value: Int) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            Text(tr(label))
+                .font(.system(size: 17, weight: .medium))
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+            Spacer(minLength: 8)
+            Text(value.formatted())
+                .font(.serif(34))
+                .monospacedDigit()
+            Text(tr("words"))
+                .font(.system(size: 15))
+                .foregroundStyle(Color.muted)
+        }
+        .padding(.horizontal, 20)
+        .frame(maxWidth: .infinity)
+        .frame(height: 72)
+        .card(radius: 22)
+        .accessibilityElement(children: .combine)
+    }
+
+    private var yearCard: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(tr("In a year"))
+                .font(.system(size: 17, weight: .semibold))
+                .opacity(0.85)
+            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                Text(counted.formatted())
+                    .font(.serif(64))
+                    .monospacedDigit()
+                    .contentTransition(.numericText(value: Double(counted)))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Text(tr("more words"))
+                    .font(.system(size: 17, weight: .medium))
+                    .opacity(0.85)
+                    .lineLimit(2)
+            }
+        }
+        .foregroundStyle(.white)
+        .padding(.horizontal, 20)
+        .padding(.vertical, 18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 26, style: .continuous)
+                .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x0738B8)],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+        )
+        .shadow(color: Color.brandBlue.opacity(0.28), radius: 14, y: 8)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(tr("In a year")), \(total.formatted()) \(tr("more words"))")
+    }
+}
+
+// MARK: - The word of the day, card by card
+
+/// What a day with Bovary holds, shown on today's featured word: the word, its
+/// story, a quotation from a book when there is one, and how it is used. The
+/// button deals the next card; the last one moves on.
+struct DailyPage: View {
+    let next: () -> Void
+    @State private var index = 0
+
+    private let word = Catalog.featured
+
+    private enum Card {
+        case word, story, quote, use
+    }
+
+    private var cards: [Card] {
+        var list: [Card] = [.word]
+        if !word.origin.isEmpty { list.append(.story) }
+        if let quote = word.quote, !quote.isEmpty { list.append(.quote) }
+        list.append(.use)
+        return list
+    }
+
+    /// The word with a capital, as on a dictionary entry.
+    private var headword: String {
+        word.text.prefix(1).uppercased() + word.text.dropFirst()
+    }
+
+    private func title(_ card: Card) -> String {
+        switch card {
+        case .word: return "Here is your word of the day."
+        case .story: return "And the story it tells."
+        case .quote: return "In the words of great authors."
+        case .use: return "And how to make it yours."
+        }
+    }
+
+    private var cta: String {
+        if index == cards.count - 1 { return "All that, every day?" }
+        return index == 0 ? "And that's not all" : "What else?"
+    }
+
+    var body: some View {
+        let cards = self.cards
+        return OnboardingPage(title: tr(title(cards[index])), mascot: 64, cta: cta, next: advance) {
+            VStack(spacing: 6) {
+                ZStack(alignment: .top) {
+                    ForEach(cards.indices, id: \.self) { item in
+                        let gone = item < index
+                        let depth = min(max(item - index, 0), 2)
+                        face(cards[item])
+                            // The cards underneath are blank until their turn comes.
+                            .opacity(item <= index ? 1 : 0)
+                            .padding(22)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .frame(height: 300, alignment: .top)
+                            .background(RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.white))
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 26, style: .continuous)
+                                    .strokeBorder(Color.line, lineWidth: 1.5)
+                            )
+                            .shadow(color: Color.ink.opacity(0.07), radius: 12, y: 8)
+                            .scaleEffect(gone ? 1 : 1 - CGFloat(depth) * 0.05, anchor: .bottom)
+                            .offset(x: gone ? -460 : 0, y: gone ? -40 : CGFloat(depth) * 12)
+                            .rotationEffect(.degrees(gone ? -12 : 0))
+                            .opacity(gone || item - index > 2 ? 0 : 1)
+                            .zIndex(Double(cards.count - item))
+                            .accessibilityHidden(item != index)
+                    }
+                }
+                .frame(height: 324, alignment: .top)
+                .rise(0.15)
+                PageDots(count: cards.count, index: index)
+            }
+        }
+    }
+
+    private func advance() {
+        guard index + 1 < cards.count else {
+            next()
+            return
+        }
+        Haptics.page()
+        withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
+            index += 1
+        }
+    }
+
+    @ViewBuilder
+    private func face(_ card: Card) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
+            switch card {
+            case .word:
+                CardLabel(text: "Word of the day")
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    Text(headword)
+                        .font(.serif(40))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                    Text(word.partOfSpeech)
+                        .font(.serif(17, weight: .medium))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(1)
+                }
+                .padding(.top, 10)
+                if !word.pronunciation.isEmpty {
+                    Text(verbatim: "/\(word.pronunciation)/")
+                        .font(.system(size: 14))
+                        .foregroundStyle(Color.muted)
+                        .padding(.top, 2)
+                }
+                Rectangle()
+                    .fill(Color.line)
+                    .frame(height: 1)
+                    .padding(.vertical, 14)
+                Text(word.meaning)
+                    .font(.system(size: 18))
+                    .lineSpacing(3)
+                    .minimumScaleFactor(0.75)
+            case .story:
+                CardLabel(text: "Its story")
+                Text(headword)
+                    .font(.serif(26))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                    .padding(.top, 10)
+                Rectangle()
+                    .fill(Color.line)
+                    .frame(height: 1)
+                    .padding(.vertical, 14)
+                Text(word.origin)
+                    .font(.serif(21, weight: .medium))
+                    .lineSpacing(4)
+                    .minimumScaleFactor(0.65)
+            case .quote:
+                CardLabel(text: "In literature")
+                Image(systemName: "quote.opening")
+                    .font(.system(size: 20, weight: .bold))
+                    .foregroundStyle(Color.brandBlue.opacity(0.35))
+                    .padding(.top, 12)
+                Text(word.quote ?? "")
+                    .font(.serif(20, weight: .medium))
+                    .lineSpacing(3)
+                    .minimumScaleFactor(0.65)
+                    .padding(.top, 8)
+                if let source = word.quoteSource, !source.isEmpty {
+                    Text(source)
+                        .font(.system(size: 14))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(2)
+                        .padding(.top, 10)
+                }
+            case .use:
+                CardLabel(text: "In a sentence")
+                Text(word.example)
+                    .font(.serif(20, weight: .medium))
+                    .lineSpacing(3)
+                    .minimumScaleFactor(0.7)
+                    .padding(.top, 10)
+                if !word.synonyms.isEmpty {
+                    Rectangle()
+                        .fill(Color.line)
+                        .frame(height: 1)
+                        .padding(.vertical, 14)
+                    Text(tr("Synonyms"))
+                        .font(.system(size: 13, weight: .medium))
+                        .foregroundStyle(Color.muted)
+                    HStack(spacing: 6) {
+                        ForEach(Array(word.synonyms.prefix(3)), id: \.self) { synonym in
+                            Text(synonym)
+                                .font(.system(size: 13, weight: .medium))
+                                .foregroundStyle(Color(hex: 0x0A3FB3))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.7)
+                                .padding(.horizontal, 12)
+                                .padding(.vertical, 6)
+                                .background(Capsule().fill(Color.blueTint))
+                        }
+                    }
+                    .padding(.top, 8)
+                }
+            }
+            Spacer(minLength: 0)
+        }
+        .foregroundStyle(Color.ink)
+    }
+}
+
+// MARK: - A few minutes a day
+
+/// Two curves drawn side by side: a few minutes a day with Bovary, and no
+/// routine at all. The picture carries no figure; it shows a direction.
+struct GrowthPage: View {
+    let next: () -> Void
+    @State private var drawn: CGFloat = 0
+    @State private var listed = false
+
+    private let gains = ["your vocabulary", "the way you write", "your conversations"]
+    private let orange = Color(hex: 0xFF8A1F)
+
+    var body: some View {
+        OnboardingPage(title: tr("A few minutes a day change everything."), mascot: 64,
+                       cta: "Continue", next: next) {
+            VStack(spacing: 12) {
+                chart
+                    .rise(0.15)
+                gainsCard
+                    .reveal(listed)
+            }
+        }
+        .task {
+            guard await pause(0.7) else { return }
+            withAnimation(.easeInOut(duration: 1.5)) {
+                drawn = 1
+            }
+            guard await pause(1.4) else { return }
+            Haptics.success()
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
+                listed = true
+            }
+        }
+    }
+
+    private var chart: some View {
+        VStack(spacing: 12) {
+            ZStack {
+                VStack(spacing: 0) {
+                    ForEach(0..<3, id: \.self) { _ in
+                        Rectangle().fill(Color.line).frame(height: 1)
+                        Spacer(minLength: 0)
+                    }
+                    Rectangle().fill(Color.line).frame(height: 1.5)
+                }
+                GrowthCurve(end: 0.08, closed: true)
+                    .fill(LinearGradient(colors: [Color.brandBlue.opacity(0.2), Color.brandBlue.opacity(0)],
+                                         startPoint: .top, endPoint: .bottom))
+                    .opacity(Double(drawn))
+                GrowthCurve(end: 0.76)
+                    .trim(from: 0, to: drawn)
+                    .stroke(orange, style: StrokeStyle(lineWidth: 3, lineCap: .round, dash: [7, 7]))
+                GrowthCurve(end: 0.08)
+                    .trim(from: 0, to: drawn)
+                    .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 4, lineCap: .round))
+            }
+            .frame(height: 150)
+            // Time runs from left to right in every language.
+            .environment(\.layoutDirection, .leftToRight)
+            .accessibilityHidden(true)
+            HStack {
+                Text(tr("Today"))
+                    .foregroundStyle(Color.muted)
+                Spacer()
+                Text(tr("3 months"))
+                    .fontWeight(.semibold)
+            }
+            .font(.system(size: 14))
+            .environment(\.layoutDirection, .leftToRight)
+            HStack(spacing: 18) {
+                legend(Color.brandBlue, "With Bovary", dashed: false)
+                legend(orange, "Without a routine", dashed: true)
+            }
+        }
+        .padding(18)
+        .frame(maxWidth: .infinity)
+        .card(radius: 24)
+    }
+
+    private func legend(_ color: Color, _ text: String, dashed: Bool) -> some View {
+        HStack(spacing: 8) {
+            HStack(spacing: 3) {
+                ForEach(0..<(dashed ? 3 : 1), id: \.self) { _ in
+                    Capsule()
+                        .fill(color)
+                        .frame(width: dashed ? 6 : 24, height: 3.5)
+                }
+            }
+            .frame(width: 24)
+            Text(tr(text))
+                .font(.system(size: 14))
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+        }
+    }
+
+    private var gainsCard: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text(tr("With Bovary, you sharpen"))
+                .font(.serif(21))
+                .padding(.bottom, 8)
+            ForEach(gains.indices, id: \.self) { index in
+                HStack {
+                    Text(tr(gains[index]))
+                        .font(.system(size: 17))
+                    Spacer(minLength: 8)
+                    Image(systemName: "arrow.up.right")
+                        .font(.system(size: 14, weight: .bold))
+                        .foregroundStyle(Color.brandBlue)
+                }
+                .padding(.vertical, 9)
+                if index < gains.count - 1 {
+                    Rectangle().fill(Color.line).frame(height: 1)
+                }
+            }
+        }
+        .padding(.horizontal, 18)
+        .padding(.top, 16)
+        .padding(.bottom, 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card(radius: 24)
+    }
+}
+
+/// A curve that leaves the bottom left corner and reaches the right edge at
+/// `end`, a share of the height counted from the top. `closed` adds the area under it.
+private struct GrowthCurve: Shape {
+    let end: CGFloat
+    var closed = false
+
+    func path(in rect: CGRect) -> Path {
+        let start: CGFloat = 0.94
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX, y: rect.minY + rect.height * start))
+        path.addCurve(
+            to: CGPoint(x: rect.maxX, y: rect.minY + rect.height * end),
+            control1: CGPoint(x: rect.minX + rect.width * 0.4, y: rect.minY + rect.height * (start - 0.04)),
+            control2: CGPoint(x: rect.minX + rect.width * 0.7,
+                              y: rect.minY + rect.height * (end + (start - end) * 0.25))
+        )
+        if closed {
+            path.addLine(to: CGPoint(x: rect.maxX, y: rect.maxY))
+            path.addLine(to: CGPoint(x: rect.minX, y: rect.maxY))
+            path.closeSubpath()
+        }
+        return path
     }
 }
 
@@ -419,30 +841,25 @@ struct WidgetPage: View {
                  : "With widgets, you learn words without even opening the app"))
                 .font(.serif(26))
                 .multilineTextAlignment(.center)
+                .lineLimit(4)
+                .minimumScaleFactor(0.75)
                 .padding(.horizontal, 12)
-                .padding(.top, 28)
-                .frame(minHeight: 110, alignment: .top)
+                .padding(.top, OnboardingLayout.top)
+                // The same height for both titles, so the phone never moves.
+                .frame(height: 132, alignment: .top)
                 .id(lockScreen)
                 .transition(.opacity)
-            Spacer(minLength: 8)
-            PhoneFrame {
-                ZStack {
-                    if lockScreen {
-                        LockScreenArt(word: word)
-                            .transition(.opacity.combined(with: .scale(scale: 1.06)))
-                    } else {
-                        HomeScreenArt(word: word)
-                            .transition(.opacity.combined(with: .scale(scale: 0.94)))
-                    }
-                }
+            // The phone shrinks to the room there is, down to a small iPhone.
+            GeometryReader { proxy in
+                let scale = min(1, max(0.5, (proxy.size.height - 16) / 462))
+                phone
+                    .scaleEffect(scale)
+                    .frame(width: proxy.size.width, height: proxy.size.height)
             }
-            .modifier(Pop(delay: 0.1))
-            .accessibilityHidden(true)
-            Spacer(minLength: 8)
             TapToContinue(shown: ready, action: advance)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
         .onTapGesture {
@@ -450,8 +867,26 @@ struct WidgetPage: View {
         }
         .task(id: lockScreen) {
             guard await pause(1.4) else { return }
-            ready = true
+            withAnimation(.easeOut(duration: 0.3)) {
+                ready = true
+            }
         }
+    }
+
+    private var phone: some View {
+        PhoneFrame {
+            ZStack {
+                if lockScreen {
+                    LockScreenArt(word: word)
+                        .transition(.opacity.combined(with: .scale(scale: 1.06)))
+                } else {
+                    HomeScreenArt(word: word)
+                        .transition(.opacity.combined(with: .scale(scale: 0.94)))
+                }
+            }
+        }
+        .modifier(Pop(delay: 0.1))
+        .accessibilityHidden(true)
     }
 
     private func advance() {
@@ -578,148 +1013,6 @@ private struct LockScreenArt: View {
     }
 }
 
-// MARK: - The deck
-
-/// A pile of word cards. The top one fills in block by block; on "Tap to
-/// continue" the cards leave one after the other until the pile is gone.
-struct DeckPage: View {
-    let next: () -> Void
-    @State private var phase = 0
-    @State private var gone = 0
-    @State private var leaving = false
-
-    private let words: [Word] = {
-        let first = Catalog.featured
-        return [first] + Catalog.feed.filter { $0.text != first.text }.prefix(3)
-    }()
-
-    private var finished: Bool { phase >= 6 && !leaving }
-
-    var body: some View {
-        VStack(spacing: 0) {
-            Text(tr("Get deeper insight into each word you learn"))
-                .font(.serif(28))
-                .multilineTextAlignment(.center)
-                .padding(.horizontal, 12)
-                .padding(.top, 28)
-                .reveal(phase >= 1)
-            Spacer(minLength: 10)
-            ZStack {
-                ForEach(words.indices, id: \.self) { index in
-                    let left = index < gone
-                    let depth = max(0, index - gone)
-                    DeckCard(word: words[index], phase: index == 0 ? phase : 99)
-                        .scaleEffect(left ? 1 : 1 - CGFloat(depth) * 0.05)
-                        .offset(x: left ? (index.isMultiple(of: 2) ? -480 : 480) : 0,
-                                y: left ? -50 : CGFloat(depth) * 14)
-                        .rotationEffect(.degrees(left ? (index.isMultiple(of: 2) ? -16 : 16)
-                                                 : (depth == 0 ? 0 : (depth.isMultiple(of: 2) ? -2 : 2))))
-                        .opacity(left ? 0 : 1)
-                        .zIndex(Double(words.count - index))
-                }
-            }
-            .reveal(phase >= 2)
-            Spacer(minLength: 10)
-            TapToContinue(shown: finished, action: deal)
-        }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .contentShape(Rectangle())
-        .onTapGesture {
-            if finished { deal() }
-        }
-        .task {
-            for (step, delay) in [0.2, 0.6, 0.7, 0.7, 0.7, 0.9].enumerated() {
-                guard await pause(delay) else { return }
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
-                    phase = step + 1
-                }
-                Haptics.tap()
-            }
-        }
-    }
-
-    /// Sends the cards away one by one, then moves on.
-    private func deal() {
-        leaving = true
-        Task {
-            for _ in words {
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.82)) {
-                    gone += 1
-                }
-                Haptics.select()
-                guard await pause(0.32) else { return }
-            }
-            next()
-        }
-    }
-}
-
-/// One card of the pile: the word, then its example, synonyms and origin, each
-/// shown from a given phase on. Every card has the same height so the pile is even.
-private struct DeckCard: View {
-    let word: Word
-    let phase: Int
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Text(word.text)
-                .font(.serif(32))
-                .frame(maxWidth: .infinity)
-            Text(tr("/%@/", "\(word.pronunciation)"))
-                .font(.system(size: 14))
-                .frame(maxWidth: .infinity)
-            Text(word.definition)
-                .font(.system(size: 14))
-                .multilineTextAlignment(.center)
-                .lineLimit(2)
-                .frame(maxWidth: .infinity)
-            VStack(alignment: .leading, spacing: 6) {
-                label("Example")
-                Text(word.example).font(.system(size: 15)).lineLimit(3)
-            }
-            .reveal(phase >= 3)
-            VStack(alignment: .leading, spacing: 6) {
-                label("Synonyms")
-                HStack(spacing: 6) {
-                    ForEach(word.synonyms, id: \.self) { synonym in
-                        Text(synonym)
-                            .font(.system(size: 13, weight: .medium))
-                            .foregroundStyle(Color(hex: 0x0A3FB3))
-                            .lineLimit(1)
-                            .padding(.horizontal, 12)
-                            .padding(.vertical, 6)
-                            .background(Capsule().fill(Color.blueTint))
-                    }
-                }
-            }
-            .reveal(phase >= 4 && !word.synonyms.isEmpty)
-            VStack(alignment: .leading, spacing: 6) {
-                label("Origin")
-                Text(word.origin).font(.system(size: 15)).lineLimit(4)
-            }
-            .reveal(phase >= 5)
-            Spacer(minLength: 0)
-        }
-        .foregroundStyle(Color.ink)
-        .padding(20)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .frame(height: 410, alignment: .top)
-        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.white))
-        .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(Color.line, lineWidth: 1.5))
-        .shadow(color: Color.ink.opacity(0.08), radius: 12, y: 8)
-        .padding(.horizontal, 12)
-    }
-
-    private func label(_ text: String) -> some View {
-        Text(tr(text))
-            .font(.system(size: 12))
-            .foregroundStyle(Color.muted)
-            .padding(.top, 8)
-    }
-}
-
 // MARK: - Loading
 
 /// A short wait between the questions and the profile. Nothing is computed
@@ -737,8 +1030,9 @@ struct LoadingPage: View {
             Spacer(minLength: 12)
             FloatingArt(name: "result", size: 190)
             Text(tr(ready ? "Your profile is ready" : "Creating your profile"))
-                .font(.serif(30))
+                .font(.serif(28))
                 .multilineTextAlignment(.center)
+                .contentTransition(.opacity)
                 .padding(.top, 34)
                 .rise(0.15)
             Text(tr("%@%%", "\(Int(progress * 100))"))
@@ -767,11 +1061,11 @@ struct LoadingPage: View {
             }
             .padding(.top, 34)
             Spacer(minLength: 12)
-            PrimaryButton(title: "See my profile", enabled: ready, action: next)
+            PrimaryButton(title: "See my profile", enabled: ready, haptic: false, action: next)
                 .reveal(ready)
         }
-        .padding(.horizontal, 24)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         .task {
             // 40 small steps over about four seconds, with a tick as each line completes.
             for tick in 1...40 {
@@ -796,55 +1090,211 @@ struct LoadingPage: View {
     }
 }
 
-// MARK: - Notifications preview
+// MARK: - Words through the day
 
-/// Word notifications that arrive one after the other and pile up, as they
-/// would during a day.
-struct NotificationStack: View {
+/// Where the daily words are planned. A row of marks stands for the day: one
+/// mark per word, between the two hours chosen. The marks light up one after
+/// the other, and each one drops the notification the member would get then.
+struct RemindersPage: View {
+    let next: () -> Void
+    @AppStorage("remindersPerDay") private var perDay = 10
+    @AppStorage("reminderStart") private var startMinutes = 9 * 60
+    @AppStorage("reminderEnd") private var endMinutes = 22 * 60
     @State private var step = 0
 
-    private let words = Array(Catalog.feed.prefix(6))
-    private let ages = ["now", "2h ago", "5h ago"]
+    private let words = Catalog.showcase
+    private let gold = Color(hex: 0xF2B01E)
+
+    /// The mark that is lit, and the word that goes with it.
+    private var active: Int { step % max(perDay, 1) }
+
+    /// Minutes since midnight of a given mark.
+    private func minutes(_ slot: Int) -> Int {
+        // An end hour before the start hour means the small hours of the next day.
+        let end = endMinutes > startMinutes ? endMinutes : endMinutes + 24 * 60
+        return perDay <= 1 ? startMinutes : startMinutes + (end - startMinutes) * slot / (perDay - 1)
+    }
+
+    private func clock(_ minutes: Int) -> String {
+        let date = Calendar.current.date(bySettingHour: minutes / 60 % 24, minute: minutes % 60, second: 0,
+                                         of: Date()) ?? Date()
+        return date.formatted(Date.FormatStyle(date: .omitted, time: .shortened)
+            .locale(Locale(identifier: Translations.language.rawValue)))
+    }
 
     var body: some View {
-        VStack(spacing: 8) {
-            ForEach(Array(stride(from: step, through: max(0, step - 2), by: -1)), id: \.self) { id in
-                row(words[id % max(words.count, 1)], age: ages[step - id])
-                    .scaleEffect(1 - CGFloat(step - id) * 0.04)
-                    .opacity(1 - Double(step - id) * 0.22)
-                    .transition(.asymmetric(insertion: .move(edge: .top).combined(with: .opacity),
-                                            removal: .opacity))
+        OnboardingPage(title: tr("Get words throughout the day"), subtitle: tr("Only words, never ads."),
+                       mascot: 60, cta: "Allow and Save",
+                       footnote: tr("No strings attached: you can change this anytime."),
+                       next: { Notifications.requestPermission(then: next) }) {
+            VStack(spacing: 14) {
+                banner
+                day
+                    .rise(0.15)
+                settings
+                    .rise(0.25)
             }
         }
-        .frame(height: 218, alignment: .top)
-        .accessibilityHidden(true)
         .task {
-            while await pause(1.5) {
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.75)) {
+            // In silence: there are controls to set on this page.
+            while await pause(1.7) {
+                withAnimation(.spring(response: 0.5, dampingFraction: 0.78)) {
                     step += 1
                 }
-                Haptics.tap()
             }
         }
     }
 
-    private func row(_ word: Word, age: String) -> some View {
-        HStack(spacing: 12) {
-            IconTile(character: 0, background: 0).frame(width: 38, height: 38)
-            VStack(alignment: .leading, spacing: 2) {
-                HStack {
-                    Text(tr("Bovary")).font(.system(size: 13, weight: .semibold))
-                    Spacer()
-                    Text(tr(age)).font(.system(size: 13)).foregroundStyle(Color.muted)
+    /// One notification at a time, as it would land on the Lock Screen.
+    private var banner: some View {
+        let word = words[step % max(words.count, 1)]
+        return ZStack {
+            HStack(spacing: 12) {
+                IconTile(character: 0, background: 0)
+                    .frame(width: 40, height: 40)
+                VStack(alignment: .leading, spacing: 2) {
+                    HStack {
+                        Text(word.text.prefix(1).uppercased() + word.text.dropFirst())
+                            .font(.system(size: 15, weight: .semibold))
+                            .lineLimit(1)
+                        Spacer(minLength: 8)
+                        Text(clock(minutes(active)))
+                            .font(.system(size: 13))
+                            .foregroundStyle(Color.muted)
+                            .monospacedDigit()
+                    }
+                    Text(word.definition)
+                        .font(.system(size: 14))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(1)
                 }
-                Text("\(word.text.capitalized) \(word.definition)")
-                    .font(.system(size: 13))
-                    .lineLimit(1)
             }
+            .padding(.horizontal, 14)
+            .frame(height: 68)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white))
+            .shadow(color: Color.ink.opacity(0.1), radius: 12, y: 6)
+            .id(step)
+            .transition(.asymmetric(insertion: .move(edge: .top).combined(with: .opacity),
+                                    removal: .opacity.combined(with: .scale(scale: 0.96))))
         }
-        .padding(12)
-        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
-        .shadow(color: Color.ink.opacity(0.1), radius: 9, y: 6)
+        .frame(height: 72)
+        .accessibilityHidden(true)
+    }
+
+    /// The day as a row of marks, from the first hour to the last.
+    private var day: some View {
+        VStack(spacing: 10) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(tr("Your day, word by word"))
+                    .font(.serif(19))
+                Spacer(minLength: 8)
+                Text(tr("%@ a day", "\(perDay)"))
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(Color.brandBlue)
+                    .monospacedDigit()
+                    .contentTransition(.numericText(value: Double(perDay)))
+            }
+            GeometryReader { proxy in
+                let travel = max(proxy.size.width - 8, 1)
+                ZStack(alignment: .leading) {
+                    Capsule()
+                        .fill(Color.line)
+                        .frame(height: 4)
+                    ForEach(0..<max(perDay, 1), id: \.self) { slot in
+                        Capsule()
+                            .fill(slot == active ? gold : Color.brandBlue)
+                            .frame(width: 8, height: slot == active ? 30 : 18)
+                            .offset(x: perDay <= 1 ? 0 : travel * CGFloat(slot) / CGFloat(perDay - 1))
+                            .transition(.scale.combined(with: .opacity))
+                    }
+                }
+                .frame(height: 32)
+            }
+            .frame(height: 32)
+            // Time runs from left to right in every language.
+            .environment(\.layoutDirection, .leftToRight)
+            .animation(.spring(response: 0.35, dampingFraction: 0.7), value: perDay)
+            HStack {
+                Text(clock(startMinutes))
+                Spacer()
+                Text(clock(endMinutes))
+            }
+            .font(.system(size: 13, weight: .medium))
+            .foregroundStyle(Color.muted)
+            .monospacedDigit()
+            .environment(\.layoutDirection, .leftToRight)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity)
+        .card(radius: 22)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(tr("%@ a day", "\(perDay)"))
+    }
+
+    /// How many, from when, until when: three lines on one card.
+    private var settings: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Text(tr("How many"))
+                Spacer()
+                stepButton("minus", label: "Fewer") {
+                    perDay = max(1, perDay - 1)
+                }
+                Text(verbatim: "\(perDay)")
+                    .font(.serif(22))
+                    .monospacedDigit()
+                    .frame(minWidth: 36)
+                    .contentTransition(.numericText(value: Double(perDay)))
+                stepButton("plus", label: "More") {
+                    perDay = min(30, perDay + 1)
+                }
+            }
+            .padding(.horizontal, 16)
+            .frame(height: 58)
+            Rectangle().fill(Color.line).frame(height: 1).padding(.leading, 16)
+            DatePicker(tr("Start at"), selection: time($startMinutes), displayedComponents: .hourAndMinute)
+                .padding(.horizontal, 16)
+                .frame(height: 58)
+            Rectangle().fill(Color.line).frame(height: 1).padding(.leading, 16)
+            DatePicker(tr("End at"), selection: time($endMinutes), displayedComponents: .hourAndMinute)
+                .padding(.horizontal, 16)
+                .frame(height: 58)
+        }
+        .font(.system(size: 16, weight: .medium))
+        .foregroundStyle(Color.ink)
+        .card(radius: 22)
+    }
+
+    private func stepButton(_ symbol: String, label: String, action: @escaping () -> Void) -> some View {
+        Button {
+            Haptics.select()
+            withAnimation(.snappy(duration: 0.2)) {
+                action()
+            }
+        } label: {
+            Image(systemName: symbol)
+                .font(.system(size: 14, weight: .bold))
+                .foregroundStyle(Color.brandBlue)
+                .frame(width: 38, height: 38)
+                .background(Circle().fill(Color.blueTint))
+                .contentShape(Circle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityLabel(tr(label))
+    }
+
+    /// A time of day kept as minutes since midnight.
+    private func time(_ minutes: Binding<Int>) -> Binding<Date> {
+        Binding<Date>(
+            get: {
+                Calendar.current.date(bySettingHour: minutes.wrappedValue / 60 % 24,
+                                      minute: minutes.wrappedValue % 60, second: 0, of: Date()) ?? Date()
+            },
+            set: { date in
+                let parts = Calendar.current.dateComponents([.hour, .minute], from: date)
+                minutes.wrappedValue = (parts.hour ?? 0) * 60 + (parts.minute ?? 0)
+            }
+        )
     }
 }
 
@@ -899,6 +1349,11 @@ struct ProfilePage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 14) {
+                    Speech(title: name.isEmpty ? tr("Bravo!") : tr("Bravo, %@!", name),
+                           subtitle: tr("You already know %@ of the 18 words. The finest are still to come.",
+                                        "\(known.count)"),
+                           mascot: 64)
+                        .padding(.bottom, 6)
                     hero.reveal(phase >= 1)
                     figures.reveal(phase >= 2)
                     if !topics.isEmpty {
@@ -909,19 +1364,22 @@ struct ProfilePage: View {
                     }
                     wordsCard.reveal(phase >= 5)
                 }
-                .padding(.top, 20)
-                .padding(.bottom, 12)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, OnboardingLayout.top)
+                .padding(.bottom, OnboardingLayout.gap)
             }
             .scrollBounceBehavior(.basedOnSize)
-            PrimaryButton(title: "Continue", enabled: phase >= 6, action: next)
-                .padding(.top, 8)
-                .reveal(phase >= 6)
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: "Continue", action: next)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
         .task {
-            for step in 1...6 {
-                guard await pause(step == 1 ? 0.2 : 0.55) else { return }
+            for step in 1...5 {
+                // A part that is not shown takes no time.
+                if (step == 3 && topics.isEmpty) || (step == 4 && focus.isEmpty) {
+                    phase = step
+                    continue
+                }
+                guard await pause(step == 1 ? 0.5 : 0.45) else { return }
                 withAnimation(.spring(response: 0.6, dampingFraction: 0.8)) {
                     phase = step
                 }
@@ -940,7 +1398,7 @@ struct ProfilePage: View {
                         .font(.system(size: 11, weight: .bold))
                         .tracking(1.5)
                         .opacity(0.75)
-                    Text(tr(name.isEmpty ? "Your profile" : name))
+                    Text(name.isEmpty ? tr("Your profile") : name)
                         .font(.serif(28))
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
@@ -1114,7 +1572,7 @@ struct BenefitsPage: View {
     @State private var shown = 0
     @State private var finished = false
 
-    private let title = split(tr("Learning new words every day helps you"))
+    private let title = split(tr("Thanks to Bovary, you will be able to"))
     private let benefits: [(symbol: String, words: [String])] = [
         ("sparkles", split(tr("Think more clearly"))),
         ("globe", split(tr("Understand your culture better"))),
@@ -1134,7 +1592,7 @@ struct BenefitsPage: View {
         VStack(spacing: 0) {
             Spacer(minLength: 12)
             written(title, shown: shown)
-                .font(.serif(30))
+                .font(.serif(28))
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 12)
                 .accessibilityLabel(title.joined(separator: " "))
@@ -1164,11 +1622,11 @@ struct BenefitsPage: View {
             }
             .padding(.top, 30)
             Spacer(minLength: 12)
-            PrimaryButton(title: "Continue", enabled: finished, action: next)
+            PrimaryButton(title: "Continue", enabled: finished, haptic: false, action: next)
                 .reveal(finished)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
         .onTapGesture {
@@ -1184,8 +1642,11 @@ struct BenefitsPage: View {
                 withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
                     shown = index + 1
                 }
-                Haptics.select()
-                guard await pause(0.16) else { return }
+                // One tick as each line begins, not one per word.
+                if index + 1 == title.count || benefits.indices.contains(where: { start($0) == index }) {
+                    Haptics.select()
+                }
+                guard await pause(0.14) else { return }
             }
             guard await pause(0.3) else { return }
             if !finished { Haptics.success() }
@@ -1203,11 +1664,19 @@ struct ManifestoPage: View {
     @State private var shown = 0
     @State private var finished = false
 
-    private let paragraphs = [
-        split(tr("Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought.")),
-        split(tr("That's why we built Bovary, named after one of the most iconic novels of all time.")),
-        split(tr("We want to help you grow closer to your language, as if you were playing a game."))
-    ]
+    private let paragraphs: [[String]]
+    /// The first page carries the conviction, set larger.
+    private let lead: Bool
+
+    init(part: Int, next: @escaping () -> Void) {
+        self.next = next
+        lead = part == 0
+        let texts = lead
+            ? ["Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought."]
+            : ["That's why we built Bovary, named after one of the most iconic novels of all time.",
+               "We want to help you grow closer to your language, as if you were playing a game."]
+        paragraphs = texts.map { split(tr($0)) }
+    }
 
     /// How many words come before a given paragraph.
     private func start(_ index: Int) -> Int {
@@ -1219,24 +1688,26 @@ struct ManifestoPage: View {
     var body: some View {
         VStack(spacing: 0) {
             Spacer(minLength: 12)
-            FloatingArt(name: "topic_literature", size: 120)
-            VStack(spacing: 16) {
-                ForEach(paragraphs.indices, id: \.self) { index in
-                    written(paragraphs[index], shown: shown - start(index))
-                        .font(.serif(index == 0 ? 25 : 21, weight: index == 0 ? .bold : .medium))
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .accessibilityLabel(paragraphs[index].joined(separator: " "))
+            Mascot(size: 88)
+            Bubble {
+                VStack(spacing: 14) {
+                    ForEach(paragraphs.indices, id: \.self) { index in
+                        written(paragraphs[index], shown: shown - start(index))
+                            .font(.serif(lead ? 25 : 21, weight: lead ? .bold : .medium))
+                            .lineSpacing(2)
+                            .multilineTextAlignment(.center)
+                            .minimumScaleFactor(0.8)
+                            .accessibilityLabel(paragraphs[index].joined(separator: " "))
+                    }
                 }
             }
-            .padding(.horizontal, 12)
-            .padding(.top, 30)
+            .padding(.top, 16)
             Spacer(minLength: 12)
-            PrimaryButton(title: "Continue", enabled: finished, action: next)
+            PrimaryButton(title: "Continue", enabled: finished, haptic: false, action: next)
                 .reveal(finished)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
         .onTapGesture {
@@ -1252,8 +1723,11 @@ struct ManifestoPage: View {
                 withAnimation(.easeOut(duration: 0.25)) {
                     shown = index + 1
                 }
-                Haptics.select()
-                guard await pause(0.1) else { return }
+                // One tick as each paragraph begins, not one per word.
+                if paragraphs.indices.contains(where: { start($0) == index }) {
+                    Haptics.select()
+                }
+                guard await pause(0.09) else { return }
             }
             guard await pause(0.3) else { return }
             if !finished { Haptics.success() }
@@ -1295,11 +1769,12 @@ struct GiftPage: View {
                     .opacity(opened ? 1 : 0)
                     .accessibilityLabel(words.joined(separator: " "))
             }
-            .font(.serif(32))
+            .font(.serif(30))
             .multilineTextAlignment(.center)
+            .minimumScaleFactor(0.8)
             .padding(.horizontal, 8)
-            .padding(.top, 36)
-            .frame(minHeight: 170, alignment: .top)
+            .padding(.top, OnboardingLayout.top + 14)
+            .frame(height: 176, alignment: .top)
             Spacer(minLength: 12)
             ZStack {
                 Circle()
@@ -1341,13 +1816,20 @@ struct GiftPage: View {
                 }
                 .rotationEffect(.degrees(open > 0 ? 0 : (wobble ? 3 : -3)), anchor: .bottom)
             }
-            .frame(height: 320)
+            .frame(height: 300)
             .accessibilityHidden(true)
+            Text(tr("We really want you to try Bovary for free."))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 12)
+                .reveal(finished)
             Spacer(minLength: 12)
             TapToContinue(shown: finished, action: next)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
         .onTapGesture {
@@ -1370,8 +1852,7 @@ struct GiftPage: View {
                 withAnimation(.easeOut(duration: 0.25)) {
                     shown = index + 1
                 }
-                Haptics.select()
-                guard await pause(0.2) else { return }
+                guard await pause(0.16) else { return }
             }
             guard await pause(0.3) else { return }
             withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
@@ -1383,8 +1864,8 @@ struct GiftPage: View {
 
 // MARK: - The reminder promise
 
-/// The promise that goes with the trial, written out one word at a time. The
-/// button only arrives once the sentence is complete.
+/// The promise that goes with the trial: Bovary says it, one word at a time,
+/// then the notification itself is shown, and the way out under it.
 struct ReminderPage: View {
     let next: () -> Void
     @State private var shown = 0
@@ -1393,50 +1874,121 @@ struct ReminderPage: View {
     private let words = tr("We'll send you a notification 1 day before your free trial ends.")
         .split(separator: " ").map(String.init)
 
-    private var sentence: Text {
-        words.enumerated().reduce(Text(tr(""))) { text, item in
-            text + Text(item.element + " ").foregroundColor(Color.ink.opacity(item.offset < shown ? 1 : 0))
-        }
-    }
-
     var body: some View {
-        VStack(spacing: 0) {
-            Spacer(minLength: 12)
-            FloatingArt(name: "tile_reminders", size: 170)
-            sentence
-                .font(.serif(32))
-                .multilineTextAlignment(.center)
-                .padding(.horizontal, 12)
-                .padding(.top, 36)
-                .accessibilityLabel(words.joined(separator: " "))
-            HStack(spacing: 8) {
-                Image(systemName: "checkmark.seal.fill")
-                    .foregroundStyle(Color.brandBlue)
-                Text(tr("No commitment. Cancel anytime."))
-                    .font(.system(size: 16, weight: .semibold))
-            }
-            .padding(.top, 22)
-            .reveal(finished)
-            Spacer(minLength: 12)
-            PrimaryButton(title: "Continue", enabled: finished, action: next)
+        OnboardingPage(centered: true, cta: "Continue", next: next) {
+            VStack(spacing: 18) {
+                Mascot(size: 96)
+                Bubble {
+                    VStack(spacing: 8) {
+                        written(words, shown: shown)
+                            .font(.serif(25))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .accessibilityLabel(words.joined(separator: " "))
+                        Text(tr("So you can try the app with complete peace of mind."))
+                            .font(.serif(18, weight: .medium))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .reveal(finished)
+                    }
+                }
+                .rise(0.2)
+                // The notification, as it will arrive.
+                HStack(spacing: 12) {
+                    Image(systemName: "bell.fill")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundStyle(.white)
+                        .frame(width: 40, height: 40)
+                        .background(Circle().fill(Color.brandBlue))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(verbatim: "Bovary")
+                            .font(.system(size: 13, weight: .semibold))
+                            .foregroundStyle(Color.muted)
+                        Text(tr("Your free trial ends tomorrow"))
+                            .font(.system(size: 15, weight: .semibold))
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity)
+                .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white))
+                .shadow(color: Color.ink.opacity(0.1), radius: 12, y: 6)
                 .reveal(finished)
+                .accessibilityHidden(true)
+                HStack(spacing: 8) {
+                    Image(systemName: "checkmark.seal.fill")
+                        .foregroundStyle(Color.brandBlue)
+                    Text(tr("No commitment. Cancel anytime."))
+                        .font(.system(size: 15, weight: .semibold))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 10)
+                .background(Capsule().fill(Color.blueTint))
+                .frame(maxWidth: .infinity)
+                .reveal(finished)
+            }
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
+        .contentShape(Rectangle())
+        .onTapGesture {
+            guard !finished else { return }
+            withAnimation(.easeOut(duration: 0.3)) {
+                shown = words.count
+                finished = true
+            }
+        }
         .task {
-            guard await pause(0.7) else { return }
-            for index in words.indices {
+            guard await pause(0.8) else { return }
+            for index in words.indices where !finished {
                 withAnimation(.easeOut(duration: 0.25)) {
                     shown = index + 1
                 }
-                Haptics.select()
-                guard await pause(0.2) else { return }
+                guard await pause(0.14) else { return }
             }
-            guard await pause(0.4) else { return }
-            Haptics.success()
+            guard await pause(0.3) else { return }
+            if !finished { Haptics.success() }
             withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
                 finished = true
             }
+        }
+    }
+}
+
+// MARK: - Other languages
+
+/// Bovary teaches every language of the app: the flags arrive one by one,
+/// and the language being learned now wears a ring.
+struct LanguagesPage: View {
+    let next: () -> Void
+
+    private let languages = AppLanguage.allCases
+    private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 5)
+
+    var body: some View {
+        OnboardingPage(title: tr("I can teach you the languages you're learning, too."),
+                       subtitle: tr("English, Spanish, Italian, German... Switch language whenever you like, in your settings, and enrich your foreign languages as well."),
+                       mascot: 64, cta: "Continue", next: next) {
+            LazyVGrid(columns: columns, spacing: 12) {
+                ForEach(Array(languages.enumerated()), id: \.element) { item in
+                    let current = item.element == Translations.language
+                    Text(item.element.flag)
+                        .font(.system(size: 28))
+                        .frame(width: 54, height: 54)
+                        .background(Circle().fill(Color.white))
+                        .overlay(
+                            Circle().strokeBorder(current ? Color.brandBlue : Color.line,
+                                                  lineWidth: current ? 2.5 : 1.5)
+                        )
+                        .modifier(Pop(delay: 0.25 + Double(item.offset) * 0.035))
+                        .accessibilityLabel(item.element.name)
+                }
+            }
+            .padding(.top, 4)
+            // The same order of flags in every language.
+            .environment(\.layoutDirection, .leftToRight)
         }
     }
 }
@@ -1459,9 +2011,10 @@ struct LanguagePage: View {
                 .lineLimit(3)
                 .minimumScaleFactor(0.6)
                 .frame(maxWidth: .infinity)
-                .frame(height: 108)
+                .frame(height: 100)
                 .padding(.horizontal, 12)
-                .padding(.top, 12)
+                .padding(.top, 4)
+                .animation(.easeInOut(duration: 0.2), value: store.language)
             Text(tr("Your words and the app will be in this language."))
                 .font(.system(size: 15))
                 .multilineTextAlignment(.center)
@@ -1471,20 +2024,28 @@ struct LanguagePage: View {
                 .frame(height: 40, alignment: .top)
                 .padding(.horizontal, 12)
                 .padding(.bottom, 12)
-            ScrollView {
-                VStack(spacing: 10) {
-                    ForEach(AppLanguage.allCases) { language in
-                        row(language)
+            ScrollViewReader { reader in
+                ScrollView {
+                    VStack(spacing: 10) {
+                        ForEach(AppLanguage.allCases) { language in
+                            row(language)
+                                .id(language)
+                        }
                     }
+                    .padding(.vertical, 2)
                 }
-                .padding(.vertical, 2)
+                .scrollIndicators(.hidden)
+                .onAppear {
+                    // The language already chosen may be far down the list.
+                    reader.scrollTo(store.language, anchor: .center)
+                }
             }
-            .scrollIndicators(.hidden)
-            PrimaryButton(title: "Continue", action: next)
+            .rise(0.1)
+            PrimaryButton(title: "Continue", haptic: false, action: next)
                 .padding(.top, 8)
         }
-        .padding(.horizontal, 16)
-        .padding(.bottom, 12)
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, OnboardingLayout.bottom)
         // Arabic and Hebrew would mirror the page under the finger.
         .environment(\.layoutDirection, .leftToRight)
     }

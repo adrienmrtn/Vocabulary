@@ -22,6 +22,7 @@ struct BovaryApp: App {
 struct RootView: View {
     @AppStorage("hasOnboarded") private var hasOnboarded = false
     @ObservedObject private var language = LanguageStore.shared
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         ZStack {
@@ -41,6 +42,11 @@ struct RootView: View {
         }
         .tint(Color.brandBlue)
         .preferredColorScheme(.light)
+        // The word notifications are planned a few days ahead: each visit renews them.
+        .onAppear { Notifications.scheduleWords() }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { Notifications.scheduleWords() }
+        }
         .environment(\.locale, Locale(identifier: language.language.rawValue))
         .environment(\.layoutDirection, language.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }

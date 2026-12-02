@@ -3,6 +3,10 @@ options:
   bundleIdPrefix: com.example
   deploymentTarget:
     iOS: "17.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: K792T8TQ4X
+    CODE_SIGN_STYLE: Automatic
 packages:
   Supabase:
     url: https://github.com/supabase/supabase-swift

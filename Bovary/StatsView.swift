@@ -15,7 +15,7 @@ struct StatsView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 14) {
+                VStack(spacing: 16) {
                     ScreenHeader(title: "Word stats")
                     NavigationLink {
                         GameView(mode: .shuffle, title: "Level test")
@@ -27,30 +27,43 @@ struct StatsView: View {
                                 .frame(width: 52, height: 52)
                                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(tr("Take a test")).font(.system(size: 16, weight: .semibold))
-                                Text(tr("to see your current level")).font(.system(size: 15))
+                                Text(tr("Take a test"))
+                                    .font(.serif(20))
+                                    .multilineTextAlignment(.leading)
+                                    .fixedSize(horizontal: false, vertical: true)
+                                Text(tr("to see your current level"))
+                                    .font(.system(size: 14))
+                                    .foregroundStyle(Color.muted)
+                                    .multilineTextAlignment(.leading)
+                                    .fixedSize(horizontal: false, vertical: true)
                             }
-                            Spacer()
+                            .frame(maxWidth: .infinity, alignment: .leading)
                             Image(systemName: "chevron.right")
                                 .font(.system(size: 14, weight: .semibold))
                                 .foregroundStyle(Color.muted)
                         }
                         .foregroundStyle(Color.ink)
-                        .padding(.horizontal, 12)
+                        .padding(.horizontal, 16)
+                        .padding(.vertical, 12)
                         .frame(minHeight: 76)
                         .card()
+                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
+                    .buttonStyle(PressStyle())
+                    .rise(0.04)
 
                     HStack(spacing: 16) {
                         FlameView(day: store.streak)
                             .frame(width: 72, height: 72)
                         VStack(alignment: .leading, spacing: 10) {
-                            Text(tr("Your streak")).font(.system(size: 16, weight: .semibold))
+                            Text(tr("Your streak")).font(.serif(20))
                             WeekRow(items: store.week)
                         }
+                        .frame(maxWidth: .infinity, alignment: .leading)
                     }
                     .padding(16)
                     .card()
+                    .rise(0.08)
 
                     HStack(spacing: 10) {
                         ForEach(counters, id: \.label) { counter in
@@ -64,15 +77,18 @@ struct StatsView: View {
                                 Text(tr(counter.label))
                                     .font(.system(size: 14))
                                     .foregroundStyle(Color.muted)
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.75)
                             }
                             .padding(12)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .card()
                         }
                     }
+                    .rise(0.12)
                 }
                 .foregroundStyle(Color.ink)
-                .padding(.horizontal, 16)
+                .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
