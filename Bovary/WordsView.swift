@@ -61,7 +61,8 @@ struct WordsView: View {
     /// Chooses the words for the current filter, once per filter: coming back
     /// to the tab keeps the feed where it was.
     private func load() {
-        guard loaded != filterID else { return }
+        // An empty feed is read again: a favorite may have been added meanwhile.
+        guard loaded != filterID || words.isEmpty else { return }
         words = FeedFilter.find(filterID).words()
         loaded = filterID
         current = nil
