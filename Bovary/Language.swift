@@ -144,6 +144,8 @@ final class LanguageStore: ObservableObject {
             UserDefaults.standard.set(new.defaultVoice, forKey: "voiceLanguage")
         }
         guard new != language else { return }
+        Analytics.track("language_changed", ["to": new.rawValue, "from": language.rawValue,
+                                             "device_language": AppLanguage.device.rawValue])
         Translations.load(new)
         Catalog.reload()
         language = new

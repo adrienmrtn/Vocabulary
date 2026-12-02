@@ -42,6 +42,11 @@ final class Subscriptions: ObservableObject {
         guard isConfigured else { return }
         Purchases.logLevel = .warn
         Purchases.configure(withAPIKey: Self.apiKey)
+        // The webhook in Supabase finds the install, and the account, by these attributes.
+        Purchases.shared.attribution.setAttributes(["install_id": Analytics.shared.installID])
+        // RevenueCat resolves the Apple Search Ads campaign of each subscriber.
+        Purchases.shared.attribution.enableAdServicesAttributionTokenCollection()
+        Analytics.shared.subscription.appUserID = Purchases.shared.appUserID
         Task { await refresh() }
         Task {
             for await info in Purchases.shared.customerInfoStream {
@@ -66,6 +71,12 @@ final class Subscriptions: ObservableObject {
         if let info = try? await Purchases.shared.customerInfo() {
             await apply(info)
         }
+    }
+
+    /// Tells RevenueCat which Supabase account the member uses, for the webhook.
+    func identify(userID: String) {
+        guard isConfigured else { return }
+        Purchases.shared.attribution.setAttributes(["supabase_user_id": userID])
     }
 
     func buy(_ package: Package) async -> Outcome {
@@ -99,7 +110,30 @@ final class Subscriptions: ObservableObject {
 
     @MainActor
     private func apply(_ info: CustomerInfo) {
-        isPremium = info.entitlements[Self.entitlement]?.isActive == true
+        let entitlement = info.entitlements[Self.entitlement]
+        let active = entitlement?.isActive == true
+        let period: String?
+        switch entitlement?.periodType {
+        case .trial: period = "trial"
+        case .intro: period = "intro"
+        case .normal: period = "normal"
+        default: period = nil
+        }
+        Analytics.shared.subscription = Analytics.Subscription(
+            isPremium: active, period: active ? period : nil, product: entitlement?.productIdentifier,
+            expiresAt: entitlement?.expirationDate, willRenew: entitlement?.willRenew,
+            appUserID: Purchases.shared.appUserID)
+        // Recorded when the status really changes, not at each launch.
+        let status = active ? "premium_\(period ?? "unknown")" : "free"
+        let known = UserDefaults.standard.string(forKey: "analyticsPremiumStatus")
+        if known != status, known != nil || active {
+            Analytics.track("premium_status_changed", [
+                "status": status, "before": known, "product": entitlement?.productIdentifier,
+                "expires_at": entitlement?.expirationDate, "will_renew": entitlement?.willRenew
+            ])
+        }
+        UserDefaults.standard.set(status, forKey: "analyticsPremiumStatus")
+        isPremium = active
     }
 }
 

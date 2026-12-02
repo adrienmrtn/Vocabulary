@@ -95,8 +95,10 @@ final class UserStore: ObservableObject {
     func toggleFavorite(_ lemma: String) {
         if let index = state.favorites.firstIndex(of: lemma) {
             state.favorites.remove(at: index)
+            Analytics.track("favorite_removed", ["lemma": lemma, "count": state.favorites.count])
         } else {
             state.favorites.insert(lemma, at: 0)
+            Analytics.track("favorite_added", ["lemma": lemma, "count": state.favorites.count])
         }
         commit()
     }
@@ -109,6 +111,7 @@ final class UserStore: ObservableObject {
 
     /// The bookmark button: adds to the "Saved" collection, or removes from every collection.
     func toggleSaved(_ lemma: String) {
+        Analytics.track(isSaved(lemma) ? "saved_removed" : "saved_added", ["lemma": lemma])
         if isSaved(lemma) {
             for index in state.collections.indices {
                 state.collections[index].words.removeAll { $0 == lemma }
@@ -131,10 +134,14 @@ final class UserStore: ObservableObject {
         let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else { return }
         state.collections.append(WordCollection(id: UUID().uuidString.lowercased(), name: trimmed, words: []))
+        Analytics.track("collection_created", ["name": trimmed, "count": state.collections.count])
         commit()
     }
 
     func deleteCollection(_ id: String) {
+        if let collection = state.collections.first(where: { $0.id == id }) {
+            Analytics.track("collection_deleted", ["name": collection.name, "words": collection.words.count])
+        }
         state.collections.removeAll { $0.id == id }
         commit()
     }
@@ -142,6 +149,7 @@ final class UserStore: ObservableObject {
     func remove(_ lemma: String, fromCollection id: String) {
         guard let index = state.collections.firstIndex(where: { $0.id == id }) else { return }
         state.collections[index].words.removeAll { $0 == lemma }
+        Analytics.track("collection_word_removed", ["lemma": lemma, "collection": state.collections[index].name])
         commit()
     }
 
@@ -155,10 +163,18 @@ final class UserStore: ObservableObject {
                        definition: definition.trimmingCharacters(in: .whitespacesAndNewlines)),
             at: 0
         )
+        Analytics.track("custom_word_added", [
+            "word": trimmed, "part_of_speech": partOfSpeech,
+            "has_definition": !definition.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+            "count": state.customWords.count
+        ])
         commit()
     }
 
     func deleteCustomWord(_ id: String) {
+        if let word = state.customWords.first(where: { $0.id == id }) {
+            Analytics.track("custom_word_deleted", ["word": word.word])
+        }
         state.customWords.removeAll { $0.id == id }
         commit()
     }
@@ -239,7 +255,11 @@ final class UserStore: ObservableObject {
     // MARK: Profile
 
     func setName(_ name: String) {
-        state.displayName = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed != state.displayName, !state.displayName.isEmpty {
+            Analytics.track("name_changed", ["length": trimmed.count])
+        }
+        state.displayName = trimmed
         commit()
     }
 
@@ -289,7 +309,11 @@ enum AppIcon {
         guard UIApplication.shared.supportsAlternateIcons else { return }
         let wanted = name(character: character, background: background)
         guard UIApplication.shared.alternateIconName != wanted else { return }
-        UIApplication.shared.setAlternateIconName(wanted) { _ in }
+        UIApplication.shared.setAlternateIconName(wanted) { error in
+            Analytics.track("app_icon_applied", [
+                "icon": wanted ?? "default", "character": character, "background": background, "ok": error == nil
+            ])
+        }
         Backend.shared.scheduleSync()
     }
 }

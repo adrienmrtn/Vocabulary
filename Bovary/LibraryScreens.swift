@@ -74,6 +74,7 @@ struct ThemeGrid: View {
         return Button {
             Haptics.select()
             withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) {
+                Analytics.track("theme_changed", ["theme": index, "before": theme])
                 theme = index
             }
             Backend.shared.scheduleSync()
@@ -133,6 +134,7 @@ struct ThemesScreen: View {
         .navigationTitle(tr("Themes"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("themes")
     }
 }
 
@@ -151,6 +153,7 @@ struct WordRow: View {
             Button {
                 Haptics.tap()
                 showDetail = true
+                Analytics.track("word_detail_opened", ["lemma": word.text, "source": Analytics.shared.screen])
             } label: {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(word.text).font(.serif(22))
@@ -222,6 +225,7 @@ struct ListScreen<Content: View>: View {
         .navigationTitle(tr(title))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("list: \(title)", ["empty": isEmpty])
     }
 }
 
@@ -513,6 +517,7 @@ struct SettingsScreen: View {
             Section {
                 Button(tr("Replay the onboarding")) {
                     Haptics.tap()
+                    Analytics.track("onboarding_replayed")
                     withAnimation(.easeInOut(duration: 0.5)) {
                         hasOnboarded = false
                     }
@@ -530,6 +535,7 @@ struct SettingsScreen: View {
             name = store.state.displayName
             Haptics.page()
         }
+        .trackScreen("settings")
         .onDisappear { store.setName(name) }
     }
 }

@@ -207,6 +207,8 @@ struct GameView: View {
     @State private var elapsed: Double = 0
     @State private var finished = false
     @State private var best = 0
+    /// When the question on screen appeared, for the time taken to answer.
+    @State private var askedAt = Date()
 
     private let ticker = Timer.publish(every: 0.1, on: .main, in: .common).autoconnect()
     private let good = Color(hex: 0x1F8A5B)
@@ -235,6 +237,13 @@ struct GameView: View {
             if question == nil && !finished {
                 start()
             }
+        }
+        .onDisappear {
+            guard !finished, question != nil else { return }
+            Analytics.track("game_abandoned", [
+                "mode": mode.rawValue, "topic": title, "asked": asked, "correct_count": correct,
+                "seconds": Int(elapsed)
+            ])
         }
         .onReceive(ticker) { _ in
             guard !finished, question != nil else { return }
@@ -400,6 +409,9 @@ struct GameView: View {
         finished = false
         best = ReviewStore.shared.best(for: mode)
         queue = ReviewStore.shared.pick(count: 40, from: pool)
+        Analytics.track("game_started", [
+            "mode": mode.rawValue, "topic": title, "pool": pool?.count, "best": best
+        ])
         next()
     }
 
@@ -418,6 +430,7 @@ struct GameView: View {
         let word = queue.removeFirst()
         let made = QuestionFactory.make(mode.kinds.randomElement() ?? .meaning, for: word)
         picked = nil
+        askedAt = Date()
         withAnimation(.easeInOut(duration: 0.3)) {
             question = made
         }
@@ -432,6 +445,11 @@ struct GameView: View {
         asked += 1
         let right = option == current.answer
         ReviewStore.shared.record(current.word.text, correct: right)
+        Analytics.track("game_answer", [
+            "mode": mode.rawValue, "kind": String(describing: current.kind), "lemma": current.word.text,
+            "correct": right, "ms": Int(Date().timeIntervalSince(askedAt) * 1000), "number": asked,
+            "level": current.word.level
+        ])
         if right {
             correct += 1
             Haptics.success()
@@ -451,6 +469,10 @@ struct GameView: View {
 
     private func finish() {
         guard !finished else { return }
+        Analytics.track("game_finished", [
+            "mode": mode.rawValue, "topic": title, "asked": asked, "correct_count": correct,
+            "seconds": Int(elapsed), "best": best, "new_best": correct > best
+        ])
         ReviewStore.shared.saveBest(correct, for: mode)
         best = max(best, correct)
         finished = true

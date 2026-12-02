@@ -148,5 +148,6 @@ struct PlaceholderScreen: View {
         .navigationTitle(tr(title))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("placeholder: \(title)")
     }
 }

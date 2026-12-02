@@ -17,6 +17,8 @@ struct WordsView: View {
     @AppStorage("theme") private var themeIndex = 0
     @AppStorage(FeedFilter.storageKey) private var filterID = FeedFilter.everything.id
     @AppStorage(DiscountWindow.key) private var discountUntil = 0.0
+    /// The word on screen and since when, for the time spent on each word.
+    @State private var viewing: (lemma: String, since: Date)?
 
     private let gold = Color(hex: 0xF2B01E)
 
@@ -38,8 +40,10 @@ struct WordsView: View {
             guard let landed else { return }
             Haptics.page()
             store.markSeen(landed)
+            logView(landed)
         }
-        .onChange(of: filterID) { _, _ in
+        .onChange(of: filterID) { old, new in
+            Analytics.track("feed_filter_changed", ["filter": new, "before": old])
             load()
         }
         .onAppear {
@@ -53,7 +57,7 @@ struct WordsView: View {
             FeedSheet(filterID: $filterID)
         }
         .sheet(isPresented: $showOffer) {
-            OfferView(onContinue: { showOffer = false }, discountFirst: true)
+            OfferView(onContinue: { showOffer = false }, discountFirst: true, source: "home_crown")
                 .presentationDetents([.large])
         }
     }
@@ -68,7 +72,29 @@ struct WordsView: View {
         current = nil
         if let first = words.first {
             store.markSeen(first.text)
+            viewing = nil
+            logView(first.text)
         }
+    }
+
+    /// Records the word now on screen, with how long the previous one stayed.
+    private func logView(_ lemma: String) {
+        let now = Date()
+        let word = words.first { $0.text == lemma }
+        var details: [String: Any?] = [
+            "lemma": lemma,
+            "position": words.firstIndex(where: { $0.text == lemma }),
+            "filter": filterID,
+            "level": word?.level,
+            "topic": word?.topics?.first,
+            "favorite": store.isFavorite(lemma)
+        ]
+        if let viewing, viewing.lemma != lemma {
+            details["prev_lemma"] = viewing.lemma
+            details["prev_dwell_ms"] = Int(now.timeIntervalSince(viewing.since) * 1000)
+        }
+        viewing = (lemma, now)
+        Analytics.track("word_viewed", details)
     }
 
     // MARK: Top bar
@@ -113,6 +139,7 @@ struct WordsView: View {
         let counting = subscriptions.discount != nil && discountUntil > Date().timeIntervalSince1970
         return Button {
             Haptics.tap()
+            Analytics.track("premium_crown_tapped", ["counting": counting])
             showOffer = true
         } label: {
             HStack(spacing: 7) {
@@ -211,6 +238,7 @@ struct WordsView: View {
             Button {
                 Haptics.tap()
                 Speaker.shared.say(word.text)
+                Analytics.track("pronunciation_played", ["lemma": word.text, "source": "feed"])
             } label: {
                 HStack(spacing: 10) {
                     Text(tr(word.pronunciation.isEmpty ? "Listen" : word.pronunciation))
@@ -236,6 +264,7 @@ struct WordsView: View {
             Button {
                 Haptics.tap()
                 detail = word
+                Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
             } label: {
                 HStack(spacing: 9) {
                     Image(systemName: "text.book.closed.fill")
@@ -260,6 +289,9 @@ struct WordsView: View {
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
                 }
+                .simultaneousGesture(TapGesture().onEnded {
+                    Analytics.track("word_shared", ["lemma": word.text, "source": "feed"])
+                })
                 .accessibilityLabel(tr("Share"))
                 Button {
                     Haptics.tap()
@@ -430,7 +462,7 @@ struct FeedSheet: View {
         }
         .presentationDetents([.large])
         .sheet(isPresented: $showOffer) {
-            OfferView(onContinue: { showOffer = false })
+            OfferView(onContinue: { showOffer = false }, source: "feed_options")
                 .presentationDetents([.large])
         }
     }

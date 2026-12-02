@@ -152,6 +152,7 @@ struct IconPicker: View {
                     ForEach(IconOptions.characters.indices, id: \.self) { index in
                         Button {
                             Haptics.select()
+                            Analytics.track("icon_style_changed", ["character": index, "background": background])
                             character = index
                             Backend.shared.scheduleSync()
                         } label: {
@@ -175,6 +176,7 @@ struct IconPicker: View {
                     ForEach(IconOptions.backgrounds.indices, id: \.self) { index in
                         Button {
                             Haptics.select()
+                            Analytics.track("icon_style_changed", ["character": character, "background": index])
                             background = index
                             Backend.shared.scheduleSync()
                         } label: {
@@ -235,6 +237,7 @@ struct IconScreen: View {
         .navigationTitle(tr("App icon"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("app_icon")
     }
 }
 
@@ -248,6 +251,7 @@ struct VoiceList: View {
             ForEach(VoiceOption.all) { option in
                 Button {
                     Haptics.select()
+                    Analytics.track("voice_changed", ["voice": option.id, "before": voice])
                     voice = option.id
                     Speaker.shared.say(tr("Flaubert searched for the right word."), language: option.id)
                 } label: {
@@ -273,6 +277,7 @@ struct VoiceScreen: View {
         .navigationTitle(tr("Voices"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("voices")
     }
 }
 
@@ -346,7 +351,14 @@ enum Notifications {
 
     /// Asks iOS for permission, plans the words if it is given, then goes on.
     static func requestPermission(then completion: @escaping () -> Void) {
-        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { _, _ in
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
+            let defaults = UserDefaults.standard
+            Analytics.track("notification_permission", [
+                "granted": granted,
+                "per_day": defaults.object(forKey: "remindersPerDay") as? Int ?? 10,
+                "start": defaults.object(forKey: "reminderStart") as? Int ?? 9 * 60,
+                "end": defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60
+            ])
             DispatchQueue.main.async {
                 scheduleWords()
                 completion()
@@ -417,6 +429,7 @@ enum Notifications {
                 let content = UNMutableNotificationContent()
                 content.title = word.text.prefix(1).uppercased() + word.text.dropFirst()
                 content.body = word.definition
+                content.userInfo = ["lemma": word.text, "language": Translations.language.rawValue]
                 // Only the first word of the day makes a sound.
                 if slot == 0 { content.sound = .default }
                 let parts = calendar.dateComponents([.year, .month, .day, .hour, .minute], from: fire)
@@ -444,5 +457,6 @@ struct RemindersScreen: View {
         .navigationTitle(tr("Reminders"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("reminders")
     }
 }
