@@ -62,7 +62,7 @@ struct WelcomePage: View {
             ZStack {
                 ForEach(words.indices, id: \.self) { index in
                     let spot = place(index)
-                    let gone = spot == words.count - 1
+                    let gone = words.count > 3 && spot == words.count - 1
                     let depth = min(spot, 3)
                     DayCard(word: words[index])
                         .scaleEffect(gone ? 1 : 1 - CGFloat(depth) * 0.07)

@@ -226,6 +226,8 @@ struct OnboardingView: View {
     }
 
     private func advance() {
+        // Counted from the moment the page really changes.
+        lastMove = Date()
         if index + 1 < steps.count {
             index += 1
         } else {
