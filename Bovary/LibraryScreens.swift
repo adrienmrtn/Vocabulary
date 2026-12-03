@@ -574,7 +574,7 @@ struct OwnWordsScreen: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(entry.word).font(.serif(22))
                     if !entry.definition.isEmpty {
-                        Text(entry.partOfSpeech.isEmpty ? entry.definition : "(\(entry.partOfSpeech)) \(entry.definition)")
+                        Text(entry.partOfSpeech.isEmpty ? entry.definition : "(\(tr(entry.partOfSpeech))) \(entry.definition)")
                             .font(.system(size: 15))
                     }
                 }
@@ -653,53 +653,82 @@ struct AddWordSheet: View {
 struct SettingsScreen: View {
     @ObservedObject private var store = UserStore.shared
     @AppStorage("hasOnboarded") private var hasOnboarded = true
+    @AppStorage("iconCharacter") private var iconCharacter = 0
+    @AppStorage("iconBackground") private var iconBackground = 0
     @ObservedObject private var language = LanguageStore.shared
     @State private var name = ""
+    @FocusState private var editingName: Bool
 
     private var version: String {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
     }
 
     var body: some View {
-        Form {
-            Section(tr("You")) {
-                TextField(tr("Your name"), text: $name)
-                    .onSubmit { store.setName(name) }
-            }
-            Section(tr("App")) {
-                Picker(tr("Language"), selection: Binding(get: { language.language },
-                                                          set: { language.choose($0) })) {
-                    ForEach(AppLanguage.allCases) { option in
-                        Text(option.name).tag(option)
+        ScrollView {
+            VStack(spacing: 24) {
+                nameCard
+                    .rise(0.02)
+                SettingsGroup(title: "App") {
+                    languageRow
+                    SettingsDivider()
+                    NavigationLink { RemindersScreen() } label: {
+                        SettingsRow(symbol: "bell.fill", title: "Reminders") { SettingsChevron() }
                     }
+                    .buttonStyle(PressStyle())
+                    SettingsDivider()
+                    NavigationLink { VoiceScreen() } label: {
+                        SettingsRow(symbol: "waveform", title: "Voices") { SettingsChevron() }
+                    }
+                    .buttonStyle(PressStyle())
+                    SettingsDivider()
+                    NavigationLink { ThemesScreen() } label: {
+                        SettingsRow(symbol: "paintpalette.fill", title: "Themes") { SettingsChevron() }
+                    }
+                    .buttonStyle(PressStyle())
+                    SettingsDivider()
+                    NavigationLink { IconScreen() } label: {
+                        SettingsRow(symbol: "app.badge.fill", title: "App icon") { SettingsChevron() }
+                    }
+                    .buttonStyle(PressStyle())
                 }
-                NavigationLink(tr("Reminders")) { RemindersScreen() }
-                NavigationLink(tr("Voices")) { VoiceScreen() }
-                NavigationLink(tr("Themes")) { ThemesScreen() }
-                NavigationLink(tr("App icon")) { IconScreen() }
-            }
-            SubscriptionSection()
-            AccountSection()
-            Section {
-                Link(tr("Support"), destination: Links.support)
-                Link(tr("Terms & Conditions"), destination: Links.terms)
-                Link(tr("Privacy Policy"), destination: Links.privacy)
-            }
-            Section {
+                .rise(0.06)
+                SubscriptionSection()
+                    .rise(0.1)
+                AccountSection()
+                    .rise(0.14)
+                SettingsGroup(title: "Help") {
+                    linkRow("questionmark.circle.fill", "Support", Links.support)
+                    SettingsDivider()
+                    linkRow("doc.text.fill", "Terms & Conditions", Links.terms)
+                    SettingsDivider()
+                    linkRow("hand.raised.fill", "Privacy Policy", Links.privacy)
+                }
+                .rise(0.18)
                 // A tool for testing: it is not in the App Store build.
                 #if DEBUG
-                Button(tr("Replay the onboarding")) {
-                    Haptics.tap()
-                    withAnimation(.easeInOut(duration: 0.5)) {
-                        hasOnboarded = false
+                SettingsGroup(title: nil) {
+                    Button {
+                        Haptics.tap()
+                        withAnimation(.easeInOut(duration: 0.5)) {
+                            hasOnboarded = false
+                        }
+                    } label: {
+                        SettingsRow(symbol: "arrow.counterclockwise", title: "Replay the onboarding") { EmptyView() }
                     }
+                    .buttonStyle(PressStyle())
                 }
                 #endif
-            } footer: {
                 Text(tr("Bovary %@", "\(version)"))
+                    .font(.system(size: 13))
+                    .foregroundStyle(Color.muted)
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 4)
             }
+            .padding(.horizontal, 20)
+            .padding(.top, 12)
+            .padding(.bottom, 32)
         }
-        .scrollContentBackground(.hidden)
+        .scrollDismissesKeyboard(.interactively)
         .background(Color.cream)
         .tint(Color.brandBlue)
         .navigationTitle(tr("Settings"))
@@ -718,34 +747,183 @@ struct SettingsScreen: View {
             }
         }
     }
+
+    /// The member's icon and the name the app calls them by.
+    private var nameCard: some View {
+        HStack(spacing: 14) {
+            IconTile(character: min(max(iconCharacter, 0), IconOptions.characters.count - 1),
+                     background: min(max(iconBackground, 0), IconOptions.backgrounds.count - 1))
+                .frame(width: 56, height: 56)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(tr("Your name"))
+                    .font(.system(size: 12, weight: .medium))
+                    .foregroundStyle(Color.muted)
+                TextField(tr("Your name"), text: $name)
+                    .font(.serif(24))
+                    .foregroundStyle(Color.ink)
+                    .textContentType(.givenName)
+                    .submitLabel(.done)
+                    .focused($editingName)
+                    .onSubmit { store.setName(name) }
+            }
+            Image(systemName: "pencil")
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(Color.brandBlue)
+                .frame(width: 36, height: 36)
+                .background(Circle().fill(Color.blueTint))
+                .opacity(editingName ? 0 : 1)
+                .accessibilityHidden(true)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card(radius: 22)
+        .contentShape(Rectangle())
+        .onTapGesture { editingName = true }
+    }
+
+    /// The language, chosen from a menu: the whole app follows at once.
+    private var languageRow: some View {
+        Menu {
+            ForEach(AppLanguage.allCases) { option in
+                Button {
+                    Haptics.select()
+                    language.choose(option)
+                } label: {
+                    if option == language.language {
+                        Label(option.name, systemImage: "checkmark")
+                    } else {
+                        Text(option.name)
+                    }
+                }
+            }
+        } label: {
+            SettingsRow(symbol: "globe", title: "Language") {
+                HStack(spacing: 6) {
+                    Text(verbatim: "\(language.language.flag) \(language.language.name)")
+                        .font(.system(size: 15))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(1)
+                    Image(systemName: "chevron.up.chevron.down")
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundStyle(Color.muted)
+                }
+            }
+        }
+        .buttonStyle(PressStyle())
+    }
+
+    private func linkRow(_ symbol: String, _ title: String, _ url: URL) -> some View {
+        Link(destination: url) {
+            SettingsRow(symbol: symbol, title: title) {
+                Image(systemName: "arrow.up.forward")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(Color.muted)
+            }
+        }
+        .buttonStyle(PressStyle())
+    }
 }
 
-/// Manage the subscription in the App Store, or find it again after a
-/// reinstall or on a new device.
+// MARK: - Settings pieces
+
+/// A titled card of rows, as every part of Settings is drawn.
+private struct SettingsGroup<Content: View>: View {
+    /// A key of the strings files, or nil for no title.
+    let title: String?
+    var footer: String? = nil
+    @ViewBuilder let content: () -> Content
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if let title {
+                CardLabel(text: title)
+                    .padding(.leading, 6)
+            }
+            VStack(spacing: 0) {
+                content()
+            }
+            .card(radius: 20)
+            if let footer {
+                Text(tr(footer))
+                    .font(.system(size: 13))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 6)
+            }
+        }
+    }
+}
+
+/// One line of a group: a coloured symbol, its name, and what sits at its end.
+private struct SettingsRow<Trailing: View>: View {
+    let symbol: String
+    /// A key of the strings files.
+    let title: String
+    var destructive: Bool = false
+    @ViewBuilder let trailing: () -> Trailing
+
+    static var red: Color { Color(hex: 0xD93A2B) }
+
+    var body: some View {
+        let tint = destructive ? Self.red : Color.brandBlue
+        HStack(spacing: 14) {
+            Image(systemName: symbol)
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(tint)
+                .frame(width: 34, height: 34)
+                .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(tint.opacity(0.12)))
+            Text(tr(title))
+                .font(.system(size: 16, weight: .medium))
+                .foregroundStyle(destructive ? Self.red : Color.ink)
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 8)
+            trailing()
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 8)
+        .frame(minHeight: 58)
+        .contentShape(Rectangle())
+    }
+}
+
+private struct SettingsDivider: View {
+    var body: some View {
+        Rectangle()
+            .fill(Color.line)
+            .frame(height: 1)
+            .padding(.leading, 62)
+    }
+}
+
+private struct SettingsChevron: View {
+    var body: some View {
+        Image(systemName: "chevron.forward")
+            .font(.system(size: 13, weight: .semibold))
+            .foregroundStyle(Color.muted)
+    }
+}
+
+/// Find the subscription again after a reinstall or on a new device. The
+/// App Store lets the member manage or cancel it from their Apple account.
 private struct SubscriptionSection: View {
     @State private var busy = false
     @State private var result = ""
     @State private var showResult = false
 
-    private static let manage = URL(string: "https://apps.apple.com/account/subscriptions")!
-
     var body: some View {
-        Section {
-            Link(tr("Manage subscription"), destination: SubscriptionSection.manage)
+        SettingsGroup(title: "Subscription") {
             Button {
                 restore()
             } label: {
-                HStack {
-                    Text(tr("Restore"))
-                    Spacer()
+                SettingsRow(symbol: "arrow.clockwise", title: "Restore") {
                     if busy {
                         ProgressView()
                     }
                 }
             }
+            .buttonStyle(PressStyle())
             .disabled(busy)
-        } header: {
-            Text(tr("Subscription"))
         }
         .alert(tr(result), isPresented: $showResult) {
             Button(tr("OK"), role: .cancel) {}
@@ -782,33 +960,67 @@ private struct AccountSection: View {
     @State private var confirmingErase = false
 
     var body: some View {
-        Section {
+        SettingsGroup(title: "Account",
+                      footer: hasAccount ? nil : "Sign in to find your progress on all your devices.") {
             if hasAccount {
-                Text(email.map { tr("Signed in as %@", $0) } ?? tr("Your progress is backed up."))
-                    .foregroundStyle(Color.muted)
-                Button(tr("Sign out")) {
+                HStack(spacing: 14) {
+                    Image(systemName: "checkmark.seal.fill")
+                        .font(.system(size: 15, weight: .semibold))
+                        .foregroundStyle(Color.brandBlue)
+                        .frame(width: 34, height: 34)
+                        .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(Color.blueTint))
+                    Text(email.map { tr("Signed in as %@", $0) } ?? tr("Your progress is backed up."))
+                        .font(.system(size: 15))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.8)
+                    Spacer(minLength: 0)
+                }
+                .padding(.horizontal, 14)
+                .frame(minHeight: 58)
+                SettingsDivider()
+                Button {
                     run { await Backend.shared.signOut() }
+                } label: {
+                    SettingsRow(symbol: "rectangle.portrait.and.arrow.right", title: "Sign out") { EmptyView() }
                 }
-                Button(tr("Delete account"), role: .destructive) {
+                .buttonStyle(PressStyle())
+                SettingsDivider()
+                Button {
+                    Haptics.tap()
                     confirmingDelete = true
+                } label: {
+                    SettingsRow(symbol: "person.crop.circle.badge.xmark", title: "Delete account",
+                                destructive: true) { EmptyView() }
                 }
+                .buttonStyle(PressStyle())
             } else {
-                Button(tr("Continue with Apple")) {
+                Button {
                     run(failure: "Sign-in failed. Please try again.") { try await Backend.shared.signIn(with: .apple) }
+                } label: {
+                    SettingsRow(symbol: "apple.logo", title: "Continue with Apple") { SettingsChevron() }
                 }
-                Button(tr("Continue with Google")) {
+                .buttonStyle(PressStyle())
+                SettingsDivider()
+                Button {
                     run(failure: "Sign-in failed. Please try again.") { try await Backend.shared.signIn(with: .google) }
+                } label: {
+                    SettingsRow(symbol: "g.circle.fill", title: "Continue with Google") { SettingsChevron() }
+                }
+                .buttonStyle(PressStyle())
+            }
+            SettingsDivider()
+            Button {
+                Haptics.tap()
+                confirmingErase = true
+            } label: {
+                SettingsRow(symbol: "trash.fill", title: "Delete my data", destructive: true) {
+                    if busy {
+                        ProgressView()
+                    }
                 }
             }
-            Button(tr("Delete my data"), role: .destructive) {
-                confirmingErase = true
-            }
-        } header: {
-            Text(tr("Account"))
-        } footer: {
-            if !hasAccount {
-                Text(tr("Sign in to find your progress on all your devices."))
-            }
+            .buttonStyle(PressStyle())
         }
         .disabled(busy)
         .alert(tr(failure), isPresented: $failed) {

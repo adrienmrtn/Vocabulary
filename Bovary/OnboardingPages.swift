@@ -1753,7 +1753,7 @@ struct GiftPage: View {
         .split(separator: " ").map(String.init)
 
     private var sentence: Text {
-        words.enumerated().reduce(Text(tr(""))) { text, item in
+        words.enumerated().reduce(Text(verbatim: "")) { text, item in
             text + Text(item.element + " ").foregroundColor(Color.ink.opacity(item.offset < shown ? 1 : 0))
         }
     }

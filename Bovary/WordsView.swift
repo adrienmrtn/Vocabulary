@@ -407,8 +407,12 @@ struct FeedFilter: Identifiable, Hashable {
                 let onLevel = word.level == level
                 return (onTopic ? 2 : 0) + (onLevel ? 1 : 0)
             }
-            let ranked = Catalog.feed.enumerated().map { (offset: $0.offset, word: $0.element, fit: fit($0.element)) }
-            return ranked
+            // The first word stays first: it is the word of the day, the one the
+            // widget shows. The others are ordered for the member.
+            let feed = Catalog.feed
+            guard let first = feed.first else { return [] }
+            let ranked = feed.dropFirst().enumerated().map { (offset: $0.offset, word: $0.element, fit: fit($0.element)) }
+            return [first] + ranked
                 .sorted { $0.fit != $1.fit ? $0.fit > $1.fit : $0.offset < $1.offset }
                 .map(\.word)
         }
