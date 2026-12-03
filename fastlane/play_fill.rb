@@ -28,12 +28,13 @@ begin
   else
     patch = Google::Apis::AndroidpublisherV3::AppDetails.new(**changes)
     service.patch_edit_detail(PACKAGE, edit.id, patch)
-    # A draft app cannot send its changes for review yet: Play keeps them
-    # with the listing until the first review.
-    service.commit_edit(PACKAGE, edit.id, changes_not_sent_for_review: true)
+    service.commit_edit(PACKAGE, edit.id)
     committed = true
     puts "Contact details set: #{changes.keys.join(', ')}."
   end
+rescue Google::Apis::Error => e
+  # Google's own explanation, which the exception's message leaves out.
+  abort "Google Play refused: #{e.message} #{e.respond_to?(:body) ? e.body : ''}"
 ensure
   service.delete_edit(PACKAGE, edit.id) unless committed
 end
