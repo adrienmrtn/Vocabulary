@@ -9,6 +9,8 @@ struct OfferView: View {
     let onContinue: () -> Void
     /// Opens straight on the lower price, while its 24 hours last.
     var discountFirst: Bool = false
+    /// Where the offer was opened from, for the analytics.
+    var source: String = "unknown"
 
     @ObservedObject private var subscriptions = Subscriptions.shared
     @State private var phase = 0
@@ -16,6 +18,8 @@ struct OfferView: View {
     @State private var busy = false
     @State private var message: String?
     @State private var showDiscount = false
+    @State private var shownAt = Date()
+    @State private var purchased = false
 
     /// Always the yearly plan of the current offering.
     private var plan: Package? {
@@ -31,7 +35,7 @@ struct OfferView: View {
         ZStack {
             Color.cream.ignoresSafeArea()
             if showDiscount || (discountFirst && DiscountWindow.remaining() > 0), let offer = subscriptions.discount {
-                DiscountView(offer: offer, regular: plan, buy: buy, decline: onContinue)
+                DiscountView(offer: offer, regular: plan, buy: buy, decline: declineDiscount)
                     .transition(.opacity.combined(with: .scale(scale: 1.04)))
             } else {
                 page
@@ -51,7 +55,17 @@ struct OfferView: View {
             Text(tr(message ?? ""))
         }
         .task { await subscriptions.refresh() }
+        .onAppear {
+            shownAt = Date()
+            let discount = discountFirst && DiscountWindow.remaining() > 0 && subscriptions.discount != nil
+            logView(discount ? "discount" : "main")
+        }
         .onDisappear {
+            Analytics.track("paywall_dismissed", [
+                "source": source,
+                "seconds": Int(Date().timeIntervalSince(shownAt)),
+                "purchased": purchased
+            ])
             // Closed or swiped away without subscribing: the lower price stays
             // within reach for 24 hours, from the crown on the home page.
             if !subscriptions.isPremium, subscriptions.discount != nil {
@@ -220,32 +234,88 @@ struct OfferView: View {
 
     /// Closing shows the lower price while its 24 hours last, never after.
     private func close() {
+        Analytics.track("paywall_closed", [
+            "source": source, "paywall": "main", "seconds": Int(Date().timeIntervalSince(shownAt))
+        ])
         // Shown each time the offer is closed, for as long as its 24 hours last.
         let open = DiscountWindow.end == nil || DiscountWindow.remaining() > 0
         if subscriptions.discount != nil, open {
             DiscountWindow.start()
             showDiscount = true
+            logView("discount")
         } else {
             onContinue()
         }
     }
 
+    private func declineDiscount() {
+        Analytics.track("paywall_closed", [
+            "source": source, "paywall": "discount", "seconds": Int(Date().timeIntervalSince(shownAt))
+        ])
+        onContinue()
+    }
+
+    /// Which offer a plan belongs to: the lower price, or the regular one.
+    private func paywall(of package: Package) -> String {
+        let id = package.storeProduct.productIdentifier
+        let inDiscount = subscriptions.discount?.availablePackages.contains { $0.storeProduct.productIdentifier == id }
+        return inDiscount == true && plan?.storeProduct.productIdentifier != id ? "discount" : "main"
+    }
+
+    /// What a plan costs and offers, as sent with each purchase event.
+    private func details(_ package: Package?, paywall: String) -> [String: Any?] {
+        var details: [String: Any?] = [
+            "source": source,
+            "paywall": paywall,
+            "trial_eligible": subscriptions.trialEligible,
+            "discount_seconds_left": Int(DiscountWindow.remaining())
+        ]
+        if let package {
+            details["product"] = package.storeProduct.productIdentifier
+            details["package"] = package.identifier
+            details["price"] = NSDecimalNumber(decimal: package.storeProduct.price).doubleValue
+            details["currency"] = package.storeProduct.currencyCode
+            details["trial_days"] = subscriptions.trialEligible ? package.trialDays : nil
+        }
+        return details
+    }
+
+    private func logView(_ paywall: String) {
+        let package = paywall == "discount"
+            ? (subscriptions.discount?.annual ?? subscriptions.discount?.availablePackages.first)
+            : plan
+        var props = details(package, paywall: paywall)
+        props["has_plans"] = package != nil
+        Analytics.track("paywall_viewed", props)
+    }
+
     private func buy(_ package: Package) {
         let trial = subscriptions.trialEligible ? package.trialDays : nil
+        let props = details(package, paywall: paywall(of: package))
+        let started = Date()
+        Analytics.track("purchase_started", props)
         busy = true
         Task {
             let outcome = await subscriptions.buy(package)
             busy = false
+            var result = props
+            result["seconds"] = Int(Date().timeIntervalSince(started))
             switch outcome {
             case .purchased:
+                purchased = true
+                result["trial"] = trial != nil
+                Analytics.track("purchase_completed", result)
+                Analytics.shared.flush()
                 if let trial {
                     Notifications.scheduleTrialReminder(trialDays: trial)
                 }
                 Haptics.success()
                 onContinue()
             case .cancelled:
-                break
+                Analytics.track("purchase_cancelled", result)
             case let .failed(reason):
+                result["reason"] = reason
+                Analytics.track("purchase_failed", result)
                 Haptics.error()
                 message = reason
             }
@@ -254,10 +324,13 @@ struct OfferView: View {
 
     private func restore() {
         busy = true
+        Analytics.track("restore_started", ["source": source])
         Task {
             let found = await subscriptions.restore()
             busy = false
+            Analytics.track("restore_finished", ["source": source, "found": found])
             if found {
+                purchased = true
                 Haptics.success()
                 onContinue()
             } else {

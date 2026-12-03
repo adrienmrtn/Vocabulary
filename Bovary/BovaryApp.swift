@@ -1,6 +1,7 @@
 import SwiftUI
 import UIKit
 import StoreKit
+import UserNotifications
 
 @main
 struct BovaryApp: App {
@@ -9,6 +10,9 @@ struct BovaryApp: App {
         LanguageStore.alignSystemBars(with: Translations.language)
         // The widget shows the words of the language learned in the app.
         WidgetSettings.setLanguage(Translations.language)
+        // Knows when a notification is tapped; set before launch ends so the first tap is caught.
+        UNUserNotificationCenter.current().delegate = NotificationTracker.shared
+        Analytics.shared.start()
         Backend.shared.start()
         Subscriptions.shared.start()
     }
@@ -49,6 +53,15 @@ struct RootView: View {
         .onChange(of: scenePhase) { _, phase in
             if phase == .active { Notifications.scheduleWords() }
         }
+        // Sessions: a session starts when the app comes to the front after
+        // thirty minutes away, and the time spent is counted when it leaves.
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            switch phase {
+            case .active: Analytics.shared.didBecomeActive()
+            case .background: Analytics.shared.didEnterBackground()
+            default: break
+            }
+        }
         .environment(\.locale, Locale(identifier: language.language.rawValue))
         .environment(\.layoutDirection, language.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
@@ -63,6 +76,14 @@ struct MainTabView: View {
     @AppStorage("reviewStage") private var reviewStage = 0
     /// When the first request was made, in seconds since 1970.
     @AppStorage("reviewFirstAsk") private var reviewFirstAsk = 0.0
+    @Environment(\.scenePhase) private var scenePhase
+    /// A rating request whose outcome is not recorded yet, and whether Apple's
+    /// prompt took the app out of the foreground meanwhile (it does while it is up).
+    @State private var reviewPending = false
+    @State private var reviewPromptUp = false
+
+    /// The tabs' names in the analytics.
+    static let names = [0: "words", 1: "topics", 2: "practice", 3: "stats", 4: "profile"]
 
     var body: some View {
         TabView(selection: $tab) {
@@ -82,8 +103,9 @@ struct MainTabView: View {
                 .tabItem { Label(tr("Profile"), systemImage: "person") }
                 .tag(4)
         }
-        .onChange(of: tab) { _, _ in
-            Haptics.select()
+        .onChange(of: tab, initial: true) { old, new in
+            if old != new { Haptics.select() }
+            Analytics.screen(MainTabView.names[new] ?? "tab_\(new)")
         }
         .task {
             // Apple's own rating prompt, twice at most: once on arriving in the
@@ -97,7 +119,27 @@ struct MainTabView: View {
             guard !Task.isCancelled else { return }
             if reviewStage == 0 { reviewFirstAsk = now }
             reviewStage += 1
+            reviewPending = true
+            reviewPromptUp = false
+            Analytics.track("rating_prompt_requested", ["screen": "main", "stage": reviewStage])
             requestReview()
+            // iOS decides whether to show the prompt at all: none after a moment means none.
+            guard (try? await Task.sleep(nanoseconds: 2_200_000_000)) != nil else { return }
+            if reviewPending, !reviewPromptUp { logReviewResult() }
         }
+        .onChange(of: scenePhase) { _, phase in
+            guard reviewPending else { return }
+            if phase != .active {
+                reviewPromptUp = true
+            } else if reviewPromptUp {
+                logReviewResult()
+            }
+        }
+    }
+
+    /// Whether iOS showed its rating prompt: the app leaves the foreground while it is up.
+    private func logReviewResult() {
+        reviewPending = false
+        Analytics.track("rating_prompt_result", ["shown": reviewPromptUp, "stage": reviewStage])
     }
 }
