@@ -58,6 +58,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.getValue
@@ -80,6 +81,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.billing.OfferView
+import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.screens.AddWordSheet
@@ -107,6 +109,8 @@ fun MainTabs() {
     val stack = Nav.stacks[tab]
     // The system back closes a sheet, then a screen, then leaves the app.
     BackHandler(enabled = Nav.sheets.isNotEmpty() || stack.isNotEmpty()) { Nav.back() }
+    val activity = androidx.compose.ui.platform.LocalContext.current.findActivity()
+    LaunchedEffect(Unit) { activity?.let { ReviewPrompt.maybeAsk(it) } }
 
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         Column(Modifier.fillMaxSize()) {
