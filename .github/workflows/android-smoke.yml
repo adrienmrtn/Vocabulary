@@ -9,6 +9,12 @@ name: Android smoke test
 # purchases cannot be tested here (no Google account on the emulator).
 on:
   workflow_dispatch:
+    inputs:
+      variant:
+        description: "Which build to run: debug, or release (shrunk by R8 as on Google Play, signed with a throwaway key)"
+        type: choice
+        options: [debug, release]
+        default: debug
 
 concurrency:
   group: android-smoke-${{ github.ref }}
@@ -31,9 +37,24 @@ jobs:
           sdkmanager="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)"
           yes | "$sdkmanager" --licenses > /dev/null || true
           "$sdkmanager" "platforms;android-37.2" "build-tools;37.0.0"
-      - name: Build the debug app
+      - name: Build the app
         working-directory: android
-        run: ./gradlew :app:assembleDebug --console=plain
+        env:
+          VARIANT: ${{ inputs.variant || 'debug' }}
+        run: |
+          if [ "$VARIANT" = release ]; then
+            ./gradlew :app:assembleRelease --console=plain
+            # The store key stays a secret: a throwaway key is enough to install it here.
+            keytool -genkeypair -keystore "$RUNNER_TEMP/smoke.jks" -storepass smoke123 -keypass smoke123 \
+              -alias smoke -keyalg RSA -keysize 2048 -validity 1 -dname "CN=smoke" > /dev/null 2>&1
+            apk=$(ls app/build/outputs/apk/release/*.apk | head -1)
+            "$ANDROID_HOME/build-tools/37.0.0/apksigner" sign --ks "$RUNNER_TEMP/smoke.jks" --ks-pass pass:smoke123 \
+              --out app/build/outputs/smoke.apk "$apk"
+            cp app/build/outputs/mapping/release/mapping.txt "$RUNNER_TEMP/mapping.txt" 2>/dev/null || true
+          else
+            ./gradlew :app:assembleDebug --console=plain
+            cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/smoke.apk
+          fi
       - name: Install Maestro
         run: |
           curl -fsSL "https://get.maestro.mobile.dev" | bash
@@ -53,13 +74,13 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
-            adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+            adb install -r android/app/build/outputs/smoke.apk
             adb logcat -c
             mkdir -p smoke
             adb logcat -v time > smoke/logcat.txt 2>&1 &
             cd smoke && maestro test --format junit --output report.xml ../android/maestro || echo "MAESTRO_FAILED" > maestro-failed.txt
             cd .. && adb shell dumpsys activity exit-info com.vikstudios.bovary > smoke/exit-info.txt 2>&1 || true
-            grep -E "FATAL EXCEPTION|AndroidRuntime|ANR in" smoke/logcat.txt > smoke/crashes.txt || true
+            grep -E -A40 "FATAL EXCEPTION" smoke/logcat.txt > smoke/crashes.txt || true
       - name: Keep the screenshots and logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -74,6 +95,7 @@ jobs:
         run: |
           rm -rf "$RUNNER_TEMP/results" && mkdir -p "$RUNNER_TEMP/results"
           cp -r smoke/. "$RUNNER_TEMP/results/" 2>/dev/null || true
+          cp "$RUNNER_TEMP/mapping.txt" "$RUNNER_TEMP/results/" 2>/dev/null || true
           find ~/.maestro/tests -name '*.png' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
           find ~/.maestro/tests -name 'maestro.log' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
           cd "$RUNNER_TEMP/results"
