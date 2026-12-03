@@ -1,0 +1,192 @@
+package com.vikstudios.bovary.billing
+
+import android.app.Activity
+import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import com.revenuecat.purchases.CustomerInfo
+import com.revenuecat.purchases.LogLevel
+import com.revenuecat.purchases.Offering
+import com.revenuecat.purchases.Package
+import com.revenuecat.purchases.PackageType
+import com.revenuecat.purchases.PurchaseParams
+import com.revenuecat.purchases.Purchases
+import com.revenuecat.purchases.PurchasesConfiguration
+import com.revenuecat.purchases.PurchasesTransactionException
+import com.revenuecat.purchases.awaitCustomerInfo
+import com.revenuecat.purchases.awaitLogIn
+import com.revenuecat.purchases.awaitLogOut
+import com.revenuecat.purchases.awaitOfferings
+import com.revenuecat.purchases.awaitPurchase
+import com.revenuecat.purchases.awaitRestore
+import com.revenuecat.purchases.interfaces.UpdatedCustomerInfoListener
+import com.revenuecat.purchases.models.Period
+import com.vikstudios.bovary.BuildConfig
+import com.vikstudios.bovary.data.Translations
+import com.vikstudios.bovary.data.tr
+import kotlinx.coroutines.CancellationException
+import java.text.NumberFormat
+import java.util.Currency
+
+/**
+ * The link to RevenueCat: which plans are on sale, whether the member is
+ * subscribed, and the purchase itself, as `Subscriptions` on iOS.
+ *
+ * What is sold is decided in the RevenueCat dashboard, not here. The paywall
+ * shows the yearly package of the current offering ("default"), and the
+ * discount screen the offering named "discount".
+ */
+object Subscriptions {
+    /** Identifier of the entitlement that every plan unlocks. */
+    const val ENTITLEMENT = "premium"
+
+    /** Identifier of the offering shown once when the main paywall is closed. */
+    const val DISCOUNT_OFFERING = "discount"
+
+    sealed interface Outcome {
+        data object Purchased : Outcome
+        data object Cancelled : Outcome
+        data class Failed(val reason: String) : Outcome
+    }
+
+    var isPremium by mutableStateOf(false)
+        private set
+
+    var main by mutableStateOf<Offering?>(null)
+        private set
+
+    var discount by mutableStateOf<Offering?>(null)
+        private set
+
+    /** Whether the plans have been read from the store (a lapsed subscription is only judged then). */
+    var plansKnown by mutableStateOf(false)
+        private set
+
+    private var configured = false
+
+    /** Whether a lower price exists, for the crown's countdown and the offer shown on closing. */
+    val hasDiscount: Boolean get() = discount != null
+
+    /** Always the yearly plan of the current offering. */
+    val plan: Package? get() = main?.annual ?: main?.availablePackages?.firstOrNull()
+
+    /**
+     * Length of the free trial the member can still have on the yearly plan,
+     * or null. Google Play only offers a free phase to those still eligible.
+     */
+    val trialDays: Int? get() = plan?.trialDays
+
+    fun start(context: Context) {
+        if (BuildConfig.REVENUECAT_KEY.isEmpty() || configured) return
+        Purchases.logLevel = LogLevel.WARN
+        Purchases.configure(PurchasesConfiguration.Builder(context, BuildConfig.REVENUECAT_KEY).build())
+        configured = true
+        Purchases.sharedInstance.updatedCustomerInfoListener = UpdatedCustomerInfoListener { apply(it) }
+    }
+
+    /** Loads the plans and the member's status. Fails quietly: the paywall copes with no plans. */
+    suspend fun refresh() {
+        if (!configured) return
+        try {
+            val offerings = Purchases.sharedInstance.awaitOfferings()
+            // The member's status first: screens that wait for the plans to decide
+            // what is locked must already know who subscribes.
+            runCatching { apply(Purchases.sharedInstance.awaitCustomerInfo()) }
+            main = offerings.current
+            // An offering with nothing to sell is no offer at all.
+            discount = offerings[DISCOUNT_OFFERING]?.takeIf { it.availablePackages.isNotEmpty() }
+            plansKnown = true
+        } catch (error: Exception) {
+            if (error is CancellationException) throw error
+        }
+    }
+
+    suspend fun buy(activity: Activity, item: Package): Outcome {
+        if (!configured) return Outcome.Failed("Purchases are not set up yet.")
+        return try {
+            val result = Purchases.sharedInstance.awaitPurchase(PurchaseParams.Builder(activity, item).build())
+            apply(result.customerInfo)
+            Outcome.Purchased
+        } catch (error: PurchasesTransactionException) {
+            if (error.userCancelled) Outcome.Cancelled else Outcome.Failed(error.error.message)
+        } catch (error: Exception) {
+            if (error is CancellationException) throw error
+            Outcome.Failed(error.message ?: "")
+        }
+    }
+
+    /** Looks for a subscription bought with this Google Account. True when one is active. */
+    suspend fun restore(): Boolean {
+        if (!configured) return false
+        return try {
+            val info = Purchases.sharedInstance.awaitRestore()
+            apply(info)
+            info.entitlements[ENTITLEMENT]?.isActive == true
+        } catch (error: Exception) {
+            if (error is CancellationException) throw error
+            false
+        }
+    }
+
+    /** Ties the purchases to the Supabase account, so they follow the member to other devices. */
+    suspend fun logIn(userId: String?) {
+        if (!configured || userId.isNullOrEmpty()) return
+        runCatching { apply(Purchases.sharedInstance.awaitLogIn(userId).customerInfo) }
+    }
+
+    /** Back to an anonymous RevenueCat user after signing out or deleting the account. */
+    suspend fun logOut() {
+        if (!configured || Purchases.sharedInstance.isAnonymous) return
+        runCatching { apply(Purchases.sharedInstance.awaitLogOut()) }
+    }
+
+    private fun apply(info: CustomerInfo) {
+        isPremium = info.entitlements[ENTITLEMENT]?.isActive == true
+    }
+}
+
+/** "year", "month" or "week", for sentences such as "per year". */
+val Package.periodName: String
+    get() = when (packageType) {
+        PackageType.ANNUAL -> tr("year")
+        PackageType.SIX_MONTH -> tr("6 months")
+        PackageType.THREE_MONTH -> tr("3 months")
+        PackageType.TWO_MONTH -> tr("2 months")
+        PackageType.MONTHLY -> tr("month")
+        PackageType.WEEKLY -> tr("week")
+        else -> tr("period")
+    }
+
+/** The price as Google Play formats it for the member's country. */
+val Package.price: String get() = product.price.formatted
+
+/** Zero in the plan's currency, for "nothing due today". */
+val Package.zeroPrice: String
+    get() = runCatching {
+        NumberFormat.getCurrencyInstance(Translations.language.locale).apply {
+            currency = Currency.getInstance(product.price.currencyCode)
+        }.format(0)
+    }.getOrDefault("0")
+
+/** Length of the free trial in days, when the plan offers one to this member. */
+val Package.trialDays: Int?
+    get() = product.defaultOption?.freePhase?.billingPeriod?.let { Trial.days(it.unit, it.value) }
+
+/** The price of this plan divided by the regular one, for the discount's percentage. */
+fun Package.percentOff(regular: Package?): Int? = Trial.percentOff(product.price.amountMicros, regular?.product?.price?.amountMicros)
+
+/** Pure parts, tested on their own. */
+object Trial {
+    fun days(unit: Period.Unit, value: Int): Int? = when (unit) {
+        Period.Unit.DAY -> value
+        Period.Unit.WEEK -> value * 7
+        else -> null
+    }
+
+    /** How much cheaper the offer is than the regular plan, in percent; null when it is not cheaper. */
+    fun percentOff(offer: Long, regular: Long?): Int? {
+        if (regular == null || regular <= offer || regular <= 0) return null
+        return Math.round((1 - offer.toDouble() / regular) * 100).toInt()
+    }
+}

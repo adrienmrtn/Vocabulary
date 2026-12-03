@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The brand, the same in every language. Every other text comes from
+         the strings_<code>.json files through tr(); the widget's name and
+         description come from BovaryWidget/texts.json at build time. -->
+    <string name="app_name" translatable="false">Bovary</string>
+</resources>
