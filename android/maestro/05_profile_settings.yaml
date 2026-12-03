@@ -2,31 +2,39 @@
 appId: com.vikstudios.bovary
 ---
 - launchApp
-- extendedWaitUntil:
-    visible: "Profile"
-    timeout: 60000
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Profile"
 - tapOn: "Profile"
+- runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible: "Customize the app"
     timeout: 5000
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_01_profile
 - tapOn: "Reminders"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_02_reminders
 - scroll
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_03_reminders_bottom
 - back
 - tapOn: "Voices"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_04_voices
 - back
 - tapOn: "Home Screen widgets"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_05_widgets
 - back
 - tapOn: "Themes"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_06_themes
 - back
 - scrollUntilVisible:
@@ -34,16 +42,20 @@ appId: com.vikstudios.bovary
     direction: DOWN
 - tapOn: "App icon"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_07_app_icon
 - scroll
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_08_app_icon_bottom
 - back
 - scrollUntilVisible:
     element: "History"
     direction: DOWN
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_09_profile_bottom
 - tapOn: "History"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_10_history
 - back
 # Settings
@@ -52,13 +64,16 @@ appId: com.vikstudios.bovary
     direction: UP
 - tapOn: "Settings"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_11_settings
 - tapOn: "Language.*"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_12_language
 - back
 - tapOn: "Reminders"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_13_settings_reminders
 - back
 - tapOn: "Voices"
@@ -73,10 +88,12 @@ appId: com.vikstudios.bovary
 - scrollUntilVisible:
     element: "Continue with Google"
     direction: DOWN
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_14_settings_middle
 # Google sign-in cannot finish on the emulator: it must fail without a crash.
 - tapOn: "Continue with Google"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_15_google_signin
 - runFlow:
     when:
@@ -92,10 +109,12 @@ appId: com.vikstudios.bovary
 - assertVisible: "Settings"
 - tapOn: "Restore"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible: "OK"
     timeout: 15000
     optional: true
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_16_restore
 - runFlow:
     when:
@@ -105,5 +124,6 @@ appId: com.vikstudios.bovary
 - scrollUntilVisible:
     element: "Bovary .*"
     direction: DOWN
+- runFlow: common/anr.yaml
 - takeScreenshot: 05_17_settings_bottom
 - back

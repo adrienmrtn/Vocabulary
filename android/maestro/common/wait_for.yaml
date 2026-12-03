@@ -1,0 +1,14 @@
+# Waits up to a minute for ${TEXT}, clearing a system "isn't responding" dialog meanwhile.
+appId: com.vikstudios.bovary
+---
+- repeat:
+    times: 12
+    while:
+      notVisible: ${TEXT}
+    commands:
+      - runFlow: anr.yaml
+      - extendedWaitUntil:
+          visible: ${TEXT}
+          timeout: 5000
+          optional: true
+- assertVisible: ${TEXT}

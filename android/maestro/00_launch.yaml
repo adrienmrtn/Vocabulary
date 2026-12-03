@@ -5,8 +5,10 @@ appId: com.vikstudios.bovary
 ---
 - launchApp:
     clearState: true
-- extendedWaitUntil:
-    visible: "Get started"
-    timeout: 60000
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Get started"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 00_welcome

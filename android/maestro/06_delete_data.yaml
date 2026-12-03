@@ -2,10 +2,12 @@
 appId: com.vikstudios.bovary
 ---
 - launchApp
-- extendedWaitUntil:
-    visible: "Profile"
-    timeout: 60000
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Profile"
 - tapOn: "Profile"
+- runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible: "Customize the app"
     timeout: 5000
@@ -15,12 +17,15 @@ appId: com.vikstudios.bovary
     element: "Delete my data"
     direction: DOWN
 - tapOn: "Delete my data"
+- runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible: "Delete"
     timeout: 5000
+- runFlow: common/anr.yaml
 - takeScreenshot: 06_01_confirm
 - tapOn: "Delete"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 06_02_deleted
 - runFlow:
     when:
@@ -34,16 +39,20 @@ appId: com.vikstudios.bovary
     element: "Favorites"
     direction: DOWN
 - tapOn: "Favorites"
+- runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible: "Tap the heart on a word to keep it here."
     timeout: 5000
+- runFlow: common/anr.yaml
 - takeScreenshot: 06_03_favorites_empty
 - back
 - tapOn: "Collections"
 - waitForAnimationToEnd
 - assertNotVisible: "Weekend"
+- runFlow: common/anr.yaml
 - takeScreenshot: 06_04_collections_empty
 - back
 - tapOn: "Stats"
 - waitForAnimationToEnd
+- runFlow: common/anr.yaml
 - takeScreenshot: 06_05_stats_empty
