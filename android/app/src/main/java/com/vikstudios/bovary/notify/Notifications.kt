@@ -93,6 +93,7 @@ object Notifications {
 
     /** After a restart or a clock change: the alarms are gone or out of step. */
     fun restore(context: Context) {
+        com.vikstudios.bovary.widget.WidgetSync.refresh(context)
         scheduleWords(context)
         setTrialAlarm(context)
     }
