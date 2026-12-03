@@ -1,0 +1,9 @@
+# Opens the app on a fresh install and keeps a picture of the first screen.
+appId: com.vikstudios.bovary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Get started"
+    timeout: 20000
+- takeScreenshot: 00_welcome
