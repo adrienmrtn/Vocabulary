@@ -3,6 +3,9 @@ appId: com.vikstudios.bovary
 ---
 - launchApp:
     clearState: true
+- waitForAnimationToEnd:
+    timeout: 8000
+- takeScreenshot: 00a_first_screen
 - extendedWaitUntil:
     visible: "Get started"
     timeout: 20000
