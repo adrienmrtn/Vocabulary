@@ -1,0 +1,49 @@
+# Last: Settings, "Delete my data", confirm; the app comes back empty.
+appId: com.vikstudios.bovary
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Profile"
+    timeout: 60000
+- tapOn: "Profile"
+- extendedWaitUntil:
+    visible: "Customize the app"
+    timeout: 5000
+- tapOn: "Settings"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Delete my data"
+    direction: DOWN
+- tapOn: "Delete my data"
+- extendedWaitUntil:
+    visible: "Delete"
+    timeout: 5000
+- takeScreenshot: 06_01_confirm
+- tapOn: "Delete"
+- waitForAnimationToEnd
+- takeScreenshot: 06_02_deleted
+- runFlow:
+    when:
+      visible: "OK"
+    commands:
+      - takeScreenshot: 06_02b_delete_message
+      - tapOn: "OK"
+- back
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Favorites"
+    direction: DOWN
+- tapOn: "Favorites"
+- extendedWaitUntil:
+    visible: "Tap the heart on a word to keep it here."
+    timeout: 5000
+- takeScreenshot: 06_03_favorites_empty
+- back
+- tapOn: "Collections"
+- waitForAnimationToEnd
+- assertNotVisible: "Weekend"
+- takeScreenshot: 06_04_collections_empty
+- back
+- tapOn: "Stats"
+- waitForAnimationToEnd
+- takeScreenshot: 06_05_stats_empty

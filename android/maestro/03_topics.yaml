@@ -1,0 +1,63 @@
+# The Topics tab: the free topic, then a locked one (the offer shows).
+appId: com.vikstudios.bovary
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Topics"
+    timeout: 60000
+- tapOn: "Topics"
+- extendedWaitUntil:
+    visible: "Explore topics"
+    timeout: 5000
+- waitForAnimationToEnd
+- takeScreenshot: 03_01_topics
+- scrollUntilVisible:
+    element: "Emotions"
+    direction: DOWN
+- tapOn: "Emotions"
+- waitForAnimationToEnd
+- takeScreenshot: 03_02_emotions
+- back
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Science"
+    direction: DOWN
+- takeScreenshot: 03_03_topics_scrolled
+- tapOn: "Science"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Unlock all of Bovary.*|Restore"
+    timeout: 5000
+- takeScreenshot: 03_04_locked_offer
+- runFlow:
+    when:
+      visible: "Plans are not available right now."
+    commands:
+      - tapOn: "Continue"
+- runFlow:
+    when:
+      visible: "Restore"
+    commands:
+      - back
+- waitForAnimationToEnd
+- assertVisible: "Explore topics"
+# The shortcuts at the top
+- scrollUntilVisible:
+    element: "Favorites"
+    direction: UP
+- tapOn: "Favorites"
+- waitForAnimationToEnd
+- takeScreenshot: 03_05_favorites
+- back
+- tapOn: "Collections"
+- waitForAnimationToEnd
+- takeScreenshot: 03_06_collections
+- tapOn: "Weekend"
+- waitForAnimationToEnd
+- takeScreenshot: 03_07_collection
+- back
+- back
+- tapOn: "Your own words"
+- waitForAnimationToEnd
+- takeScreenshot: 03_08_own_words
+- back

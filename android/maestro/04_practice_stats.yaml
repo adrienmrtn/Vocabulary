@@ -1,0 +1,48 @@
+# Practice (a quick quiz, a few answers), then Stats.
+appId: com.vikstudios.bovary
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Practice"
+    timeout: 60000
+- tapOn: "Practice"
+- extendedWaitUntil:
+    visible: "Quick quiz"
+    timeout: 5000
+- waitForAnimationToEnd
+- takeScreenshot: 04_01_practice
+- tapOn: "Start"
+- extendedWaitUntil:
+    visible:
+      id: "answer"
+    timeout: 5000
+- takeScreenshot: 04_02_question_1
+- tapOn:
+    id: "answer"
+    index: 0
+- takeScreenshot: 04_03_answered_1
+- repeat:
+    times: 4
+    commands:
+      - extendedWaitUntil:
+          visible:
+            id: "answer"
+          timeout: 5000
+      - waitForAnimationToEnd
+      - takeScreenshot: 04_04_question
+      - tapOn:
+          id: "answer"
+          index: 1
+- waitForAnimationToEnd
+- takeScreenshot: 04_05_question_after
+- back
+- waitForAnimationToEnd
+- takeScreenshot: 04_06_practice_again
+- scroll
+- takeScreenshot: 04_07_practice_bottom
+# Stats
+- tapOn: "Stats"
+- waitForAnimationToEnd
+- takeScreenshot: 04_08_stats
+- scroll
+- takeScreenshot: 04_09_stats_bottom

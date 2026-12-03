@@ -40,6 +40,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.contentDescription
@@ -370,7 +371,7 @@ private fun QuestionCard(question: Question, picked: String?, choose: (String) -
                 picked == option -> Palette.bad
                 else -> Palette.line
             }
-            ChoicePill(tr(option), Modifier.pressable(enabled = picked == null) { choose(option) }, fill = fill, stroke = stroke) {
+            ChoicePill(tr(option), Modifier.testTag("answer").pressable(enabled = picked == null) { choose(option) }, fill = fill, stroke = stroke) {
                 if (picked != null && isAnswer) {
                     Icon(Icons.Filled.CheckCircle, null, tint = Palette.good)
                 } else if (picked == option) {

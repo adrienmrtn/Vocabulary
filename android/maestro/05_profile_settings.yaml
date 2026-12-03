@@ -1,0 +1,109 @@
+# Profile and Settings, each row; "Delete my data" is left to the next flow.
+appId: com.vikstudios.bovary
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Profile"
+    timeout: 60000
+- tapOn: "Profile"
+- extendedWaitUntil:
+    visible: "Customize the app"
+    timeout: 5000
+- waitForAnimationToEnd
+- takeScreenshot: 05_01_profile
+- tapOn: "Reminders"
+- waitForAnimationToEnd
+- takeScreenshot: 05_02_reminders
+- scroll
+- takeScreenshot: 05_03_reminders_bottom
+- back
+- tapOn: "Voices"
+- waitForAnimationToEnd
+- takeScreenshot: 05_04_voices
+- back
+- tapOn: "Home Screen widgets"
+- waitForAnimationToEnd
+- takeScreenshot: 05_05_widgets
+- back
+- tapOn: "Themes"
+- waitForAnimationToEnd
+- takeScreenshot: 05_06_themes
+- back
+- scrollUntilVisible:
+    element: "App icon"
+    direction: DOWN
+- tapOn: "App icon"
+- waitForAnimationToEnd
+- takeScreenshot: 05_07_app_icon
+- scroll
+- takeScreenshot: 05_08_app_icon_bottom
+- back
+- scrollUntilVisible:
+    element: "History"
+    direction: DOWN
+- takeScreenshot: 05_09_profile_bottom
+- tapOn: "History"
+- waitForAnimationToEnd
+- takeScreenshot: 05_10_history
+- back
+# Settings
+- scrollUntilVisible:
+    element: "Settings"
+    direction: UP
+- tapOn: "Settings"
+- waitForAnimationToEnd
+- takeScreenshot: 05_11_settings
+- tapOn: "Language.*"
+- waitForAnimationToEnd
+- takeScreenshot: 05_12_language
+- back
+- tapOn: "Reminders"
+- waitForAnimationToEnd
+- takeScreenshot: 05_13_settings_reminders
+- back
+- tapOn: "Voices"
+- waitForAnimationToEnd
+- back
+- tapOn: "Themes"
+- waitForAnimationToEnd
+- back
+- tapOn: "App icon"
+- waitForAnimationToEnd
+- back
+- scrollUntilVisible:
+    element: "Continue with Google"
+    direction: DOWN
+- takeScreenshot: 05_14_settings_middle
+# Google sign-in cannot finish on the emulator: it must fail without a crash.
+- tapOn: "Continue with Google"
+- waitForAnimationToEnd
+- takeScreenshot: 05_15_google_signin
+- runFlow:
+    when:
+      visible: "OK"
+    commands:
+      - tapOn: "OK"
+- runFlow:
+    when:
+      notVisible: "Settings"
+    commands:
+      - back
+- waitForAnimationToEnd
+- assertVisible: "Settings"
+- tapOn: "Restore"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "OK"
+    timeout: 15000
+    optional: true
+- takeScreenshot: 05_16_restore
+- runFlow:
+    when:
+      visible: "OK"
+    commands:
+      - tapOn: "OK"
+- scrollUntilVisible:
+    element: "Bovary .*"
+    direction: DOWN
+- takeScreenshot: 05_17_settings_bottom
+- back

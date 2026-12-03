@@ -1,7 +1,16 @@
-# The whole onboarding, page by page, from the welcome page left by
-# 00_launch to the main tabs.
+# The whole onboarding, page by page, from a fresh install to the main tabs.
+# Maestro brings the launcher to the front between flows, so every flow
+# launches the app itself.
 appId: com.vikstudios.bovary
 ---
+- launchApp:
+    clearState: true
+    # No permission granted ahead: the notifications page asks for it.
+    permissions:
+      all: unset
+- extendedWaitUntil:
+    visible: "Get started"
+    timeout: 60000
 - tapOn: "Get started"
 # Language: the emulator is in English, English stays chosen.
 - extendedWaitUntil:
@@ -114,9 +123,15 @@ appId: com.vikstudios.bovary
     visible:
       id: "com.android.permissioncontroller:id/permission_allow_button"
     timeout: 10000
-- takeScreenshot: 01_15_permission
-- tapOn:
-    id: "com.android.permissioncontroller:id/permission_allow_button"
+    optional: true
+- runFlow:
+    when:
+      visible:
+        id: "com.android.permissioncontroller:id/permission_allow_button"
+    commands:
+      - takeScreenshot: 01_15_permission
+      - tapOn:
+          id: "com.android.permissioncontroller:id/permission_allow_button"
 # Icon and theme
 - extendedWaitUntil:
     visible: "Which icon style do you like the most\\?.*"

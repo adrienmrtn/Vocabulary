@@ -1,0 +1,12 @@
+# Opened again without clearing anything: straight to the tabs, not the onboarding.
+appId: com.vikstudios.bovary
+---
+- stopApp
+- launchApp:
+    stopApp: true
+- extendedWaitUntil:
+    visible: "Practice"
+    timeout: 60000
+- assertNotVisible: "Get started"
+- waitForAnimationToEnd
+- takeScreenshot: 07_01_relaunch
