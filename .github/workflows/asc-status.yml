@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       fill:
-        description: Also write the missing fields (privacy and support URLs, copyright, notes for the reviewer)
+        description: Also write the missing fields (App Store: privacy and support URLs, copyright, reviewer notes; Google Play: contact e-mail and website)
         type: boolean
         default: false
   push:
@@ -38,6 +38,12 @@ jobs:
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+      - name: Fill the Google Play contact details
+        if: inputs.fill
+        continue-on-error: true
+        run: bundle exec ruby fastlane/play_fill.rb
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
       - name: Read Google Play
         continue-on-error: true
         run: bundle exec ruby fastlane/play_status.rb
