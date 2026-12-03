@@ -77,4 +77,20 @@ platform :android do
       release_status: ENV.fetch("PLAY_RELEASE_STATUS", "draft")
     )
   end
+
+  desc "Send the Play listing of every language: screenshots from play.py and, unless SEND_METADATA is false, the texts"
+  lane :play_listing do
+    upload_to_play_store(
+      package_name: "com.vikstudios.bovary",
+      json_key_data: ENV.fetch("PLAY_SERVICE_ACCOUNT_JSON"),
+      metadata_path: "./fastlane/metadata/android",
+      # The listing only: no bundle, no changelogs, no icon or feature graphic.
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_changelogs: true,
+      skip_upload_images: true,
+      skip_upload_metadata: ENV["SEND_METADATA"] == "false",
+      skip_upload_screenshots: false
+    )
+  end
 end
