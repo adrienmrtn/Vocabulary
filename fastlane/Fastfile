@@ -84,11 +84,14 @@ platform :android do
       package_name: "com.vikstudios.bovary",
       json_key_data: ENV.fetch("PLAY_SERVICE_ACCOUNT_JSON"),
       metadata_path: "./fastlane/metadata/android",
-      # The listing only: no bundle, no changelogs, no icon or feature graphic.
+      # supply needs a release on the track it reads, even with no bundle: the
+      # internal track, which must hold exactly one release.
+      track: "internal",
+      # The listing only: no bundle, no changelogs; the feature graphic is sent.
       skip_upload_apk: true,
       skip_upload_aab: true,
       skip_upload_changelogs: true,
-      skip_upload_images: true,
+      skip_upload_images: false,
       skip_upload_metadata: ENV["SEND_METADATA"] == "false",
       skip_upload_screenshots: false
     )
