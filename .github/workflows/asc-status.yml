@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       fill:
-        description: Also write the missing fields (App Store: privacy and support URLs, copyright, reviewer notes; Google Play: contact e-mail and website)
+        description: "Also write the missing fields (App Store: privacy and support URLs, copyright, reviewer notes; Google Play: contact e-mail and website)"
         type: boolean
         default: false
   push:
