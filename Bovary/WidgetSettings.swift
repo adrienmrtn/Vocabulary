@@ -81,6 +81,7 @@ struct WidgetColorPicker: View {
                     ForEach(WidgetSettings.colors.indices, id: \.self) { index in
                         Button {
                             Haptics.select()
+                            Analytics.track("widget_color_changed", ["color": WidgetSettings.colors[index].name])
                             color = index
                             WidgetSettings.reload()
                         } label: {
@@ -144,5 +145,6 @@ struct WidgetScreen: View {
         .navigationTitle(tr("Home Screen widgets"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("widgets")
     }
 }

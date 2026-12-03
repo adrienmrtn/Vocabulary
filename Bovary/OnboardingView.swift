@@ -71,6 +71,38 @@ enum OnboardingStep {
         "Never": "Or I no longer notice them"
     ]
 
+    /// The page's name in the analytics: the question for a question, the title for a message.
+    var analyticsName: String {
+        switch self {
+        case .welcome: return "welcome"
+        case .language: return "language"
+        case let .choice(key, _, _, _, _, _): return key
+        case let .message(_, title, _, _): return title
+        case .name: return "name"
+        case .hello: return "hello"
+        case .weeklyGoal: return "weekly_goal"
+        case .yearly: return "yearly"
+        case .daily: return "daily"
+        case .streak: return "streak"
+        case .notifications: return "notifications"
+        case .icon: return "icon"
+        case .theme: return "theme"
+        case .offer: return "offer"
+        case .widgets: return "widgets"
+        case .widgetColor: return "widget_color"
+        case .growth: return "growth"
+        case .languages: return "languages"
+        case .benefits: return "benefits"
+        case let .manifesto(part): return "manifesto_\(part + 1)"
+        case .gift: return "gift"
+        case .reminder: return "trial_reminder"
+        case .splash: return "splash"
+        case .loading: return "loading"
+        case .profile: return "profile"
+        case .account: return "account"
+        }
+    }
+
     /// A page that only plays and moves on: going back does not stop on it.
     var isInterlude: Bool {
         if case .loading = self { return true }
@@ -148,6 +180,9 @@ struct OnboardingView: View {
     @State private var lastMove = Date.distantPast
     /// The app's icon and name, shown for a moment the first time the app opens.
     @State private var launching = true
+    /// When the onboarding and the page on screen began, for the time spent on each.
+    @State private var startedAt = Date()
+    @State private var pageShownAt = Date()
     @FocusState private var nameFocused: Bool
 
     private let steps = OnboardingStep.flow
@@ -187,6 +222,11 @@ struct OnboardingView: View {
             withAnimation(.easeInOut(duration: 0.5)) {
                 launching = false
             }
+            startedAt = Date()
+            logPage(previous: nil)
+        }
+        .onChange(of: index) { old, _ in
+            logPage(previous: old)
         }
         .animation(.easeInOut(duration: 0.38), value: index)
         .foregroundStyle(Color.ink)
@@ -266,6 +306,13 @@ struct OnboardingView: View {
         if target < steps.count {
             index = target
         } else {
+            Analytics.track("onboarding_completed", [
+                "seconds": Int(Date().timeIntervalSince(startedAt)),
+                "pages": steps.count,
+                "is_premium": Subscriptions.shared.isPremium,
+                "has_account": Backend.shared.hasAccount
+            ])
+            Analytics.shared.flush()
             // Changing the icon makes iOS show an alert: it comes once the pages are over.
             AppIcon.apply(character: UserDefaults.standard.integer(forKey: "iconCharacter"),
                           background: UserDefaults.standard.integer(forKey: "iconBackground"))
@@ -273,9 +320,42 @@ struct OnboardingView: View {
         }
     }
 
+    /// Records the page now on screen, and how long the one before it stayed.
+    private func logPage(previous: Int?) {
+        let now = Date()
+        var details: [String: Any?] = [
+            "step": steps[index].analyticsName,
+            "index": index,
+            "total": steps.count
+        ]
+        if let previous {
+            details["prev_step"] = steps[previous].analyticsName
+            details["prev_index"] = previous
+            details["prev_seconds"] = (now.timeIntervalSince(pageShownAt) * 10).rounded() / 10
+            details["direction"] = previous < index ? "forward" : "back"
+        }
+        pageShownAt = now
+        Analytics.setScreen("onboarding")
+        Analytics.track("onboarding_step", details)
+    }
+
+    /// Records an answer, under the question's own name.
+    private func logAnswer(_ question: String, _ chosen: [String], extra: [String: Any?] = [:]) {
+        var details: [String: Any?] = [
+            "question": question,
+            "answers": chosen,
+            "answer": chosen.joined(separator: ", "),
+            "index": index,
+            "seconds": (Date().timeIntervalSince(pageShownAt) * 10).rounded() / 10
+        ]
+        details.merge(extra) { first, _ in first }
+        Analytics.track("onboarding_answer", details)
+    }
+
     private func back() {
         guard index > 0, settled() else { return }
         Haptics.page()
+        Analytics.track("onboarding_back", ["step": steps[index].analyticsName, "index": index])
         nameFocused = false
         var target = index - 1
         while target > 0, steps[target].isInterlude || skipped(steps[target]) {
@@ -287,19 +367,41 @@ struct OnboardingView: View {
     /// Keep what the member answered on the page they are leaving.
     private func save(_ step: OnboardingStep) {
         switch step {
-        case let .choice(key, _, _, options, _, noneOption):
+        case let .choice(key, _, _, options, multiple, noneOption):
             let chosen = (answers[index] ?? []).sorted().compactMap {
                 $0 < options.count ? options[$0] : noneOption
             }
             if !chosen.isEmpty {
                 UserStore.shared.setOnboarding(key, answers: chosen)
+                logAnswer(key, chosen, extra: ["multiple": multiple, "options": options.count])
             }
         case .name:
             if validName {
                 UserStore.shared.setName(name)
+                Analytics.track("onboarding_name", ["length": name.trimmingCharacters(in: .whitespaces).count])
             }
         case .weeklyGoal:
             UserStore.shared.setOnboarding(WeeklyGoal.question, answers: ["\(weekly)"])
+            logAnswer(WeeklyGoal.question, ["\(weekly)"])
+        case .language:
+            logAnswer("Which language do you want to enrich?", [Translations.language.rawValue],
+                      extra: ["device_language": AppLanguage.device.rawValue])
+        case .notifications:
+            let defaults = UserDefaults.standard
+            let perDay = defaults.object(forKey: "remindersPerDay") as? Int ?? 10
+            let start = defaults.object(forKey: "reminderStart") as? Int ?? 9 * 60
+            let end = defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60
+            logAnswer("Words per day", ["\(perDay)"])
+            logAnswer("Reminder hours", [String(format: "%02d:%02d-%02d:%02d", start / 60, start % 60, end / 60, end % 60)])
+        case .icon:
+            let defaults = UserDefaults.standard
+            logAnswer("Icon", ["\(defaults.integer(forKey: "iconCharacter"))-\(defaults.integer(forKey: "iconBackground"))"])
+        case .theme:
+            logAnswer("Theme", ["\(UserDefaults.standard.integer(forKey: "theme"))"])
+        case .widgetColor:
+            let color = WidgetSettings.defaults?.integer(forKey: WidgetSettings.colorKey) ?? 0
+            let name = WidgetSettings.colors.indices.contains(color) ? WidgetSettings.colors[color].name : "\(color)"
+            logAnswer("Widget color", [name])
         default:
             break
         }
@@ -389,7 +491,7 @@ struct OnboardingView: View {
         case .account:
             AccountPage(next: next)
         case .offer:
-            OfferView(onContinue: next)
+            OfferView(onContinue: next, source: "onboarding")
         case .widgets:
             WidgetPage(next: next)
         case .widgetColor:
@@ -559,6 +661,7 @@ private struct AccountPage: View {
                 }
                 .rise(0.27)
                 Button {
+                    Analytics.track("account_skipped", ["screen": "onboarding"])
                     next()
                 } label: {
                     Text(tr("Continue without an account"))

@@ -49,6 +49,11 @@ final class Subscriptions: ObservableObject {
         guard isConfigured else { return }
         Purchases.logLevel = .warn
         Purchases.configure(withAPIKey: Self.apiKey)
+        // The webhook in Supabase finds the install, and the account, by these attributes.
+        setAttributes()
+        // RevenueCat resolves the Apple Search Ads campaign of each subscriber.
+        Purchases.shared.attribution.enableAdServicesAttributionTokenCollection()
+        Analytics.shared.subscription.appUserID = Purchases.shared.appUserID
         // A member signed in with Apple or Google is known to RevenueCat by that account.
         identify(as: Backend.shared.accountUserID)
         Task { await refresh() }
@@ -86,6 +91,8 @@ final class Subscriptions: ObservableObject {
               Purchases.shared.appUserID != userID else { return }
         Task {
             if let result = try? await Purchases.shared.logIn(userID) {
+                // The attributes belong to each RevenueCat user: the new one gets them too.
+                setAttributes()
                 await apply(result.customerInfo)
             }
         }
@@ -96,9 +103,30 @@ final class Subscriptions: ObservableObject {
         guard isConfigured, Purchases.isConfigured, !Purchases.shared.isAnonymous else { return }
         Task {
             if let info = try? await Purchases.shared.logOut() {
+                setAttributes()
                 await apply(info)
             }
         }
+    }
+
+    /// The Supabase user (anonymous or not) the member is signed in as, for the webhook.
+    private var supabaseUserID: String?
+
+    /// Tells RevenueCat which Supabase account the member uses, for the webhook.
+    /// Kept until RevenueCat is configured when it comes before.
+    func identify(userID: String) {
+        supabaseUserID = userID
+        guard isConfigured, Purchases.isConfigured else { return }
+        setAttributes()
+    }
+
+    /// The attributes by which the webhook links RevenueCat's events to the install and the account.
+    private func setAttributes() {
+        var attributes = ["install_id": Analytics.shared.installID]
+        if let supabaseUserID {
+            attributes["supabase_user_id"] = supabaseUserID
+        }
+        Purchases.shared.attribution.setAttributes(attributes)
     }
 
     func buy(_ package: Package) async -> Outcome {
@@ -132,7 +160,30 @@ final class Subscriptions: ObservableObject {
 
     @MainActor
     private func apply(_ info: CustomerInfo) {
-        isPremium = info.entitlements[Self.entitlement]?.isActive == true
+        let entitlement = info.entitlements[Self.entitlement]
+        let active = entitlement?.isActive == true
+        let period: String?
+        switch entitlement?.periodType {
+        case .trial: period = "trial"
+        case .intro: period = "intro"
+        case .normal: period = "normal"
+        default: period = nil
+        }
+        Analytics.shared.subscription = Analytics.Subscription(
+            isPremium: active, period: active ? period : nil, product: entitlement?.productIdentifier,
+            expiresAt: entitlement?.expirationDate, willRenew: entitlement?.willRenew,
+            appUserID: Purchases.shared.appUserID)
+        // Recorded when the status really changes, not at each launch.
+        let status = active ? "premium_\(period ?? "unknown")" : "free"
+        let known = UserDefaults.standard.string(forKey: "analyticsPremiumStatus")
+        if known != status, known != nil || active {
+            Analytics.track("premium_status_changed", [
+                "status": status, "before": known, "product": entitlement?.productIdentifier,
+                "expires_at": entitlement?.expirationDate, "will_renew": entitlement?.willRenew
+            ])
+        }
+        UserDefaults.standard.set(status, forKey: "analyticsPremiumStatus")
+        isPremium = active
     }
 }
 
