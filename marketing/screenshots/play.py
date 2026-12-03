@@ -4,7 +4,10 @@ images/phoneScreenshots, where fastlane's upload_to_play_store looks for them.
 
 Google Play refuses an image more than twice as tall as it is wide. Each
 1290 x 2796 frame is therefore widened to 1398 x 2796: the frame is left as it
-is and both sides are filled with its own background colour."""
+is and both sides are filled with its own background colour.
+
+The feature graphic, marketing/screenshots/featureGraphic.png (1024 x 500), is
+copied to images/featureGraphic.png of every language."""
 import pathlib
 import shutil
 
@@ -13,6 +16,7 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "fastlane" / "screenshots"
 TARGET = ROOT / "fastlane" / "metadata" / "android"
+FEATURE = pathlib.Path(__file__).resolve().parent / "featureGraphic.png"
 
 # App Store Connect locale -> Google Play locale (the folders of fastlane/metadata/android)
 LOCALES = {
@@ -40,6 +44,7 @@ for store, play in LOCALES.items():
     out = TARGET / play / "images" / "phoneScreenshots"
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
+    shutil.copyfile(FEATURE, out.parent / "featureGraphic.png")
     for number, shot in enumerate(shots, 1):
         image = Image.open(shot).convert("RGB")
         width, height = image.size
