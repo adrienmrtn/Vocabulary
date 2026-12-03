@@ -22,9 +22,13 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: android-actions/setup-android@v3
+      # The runner already has the Android SDK: only the platform the app
+      # compiles against is added, with the SDK licences accepted.
       - name: Install the Android platform
-        run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0"
+        run: |
+          sdkmanager="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)"
+          yes | "$sdkmanager" --licenses > /dev/null || true
+          "$sdkmanager" "platforms;android-37.2" "build-tools;37.0.0"
       - name: Build and test
         working-directory: android
         run: ./gradlew :app:testDebugUnitTest :app:assembleDebug --console=plain
