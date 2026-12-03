@@ -23,4 +23,10 @@ object Subscriptions {
 
     /** Looks for a subscription bought with this Google Account. True when one is active. */
     suspend fun restore(): Boolean = false
+
+    /** Ties the purchases to the Supabase account, so they follow the member. */
+    suspend fun logIn(userId: String?) = Unit
+
+    /** Back to an anonymous RevenueCat user after signing out. */
+    suspend fun logOut() = Unit
 }

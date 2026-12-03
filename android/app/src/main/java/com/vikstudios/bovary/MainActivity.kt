@@ -1,5 +1,6 @@
 package com.vikstudios.bovary
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -10,6 +11,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.key
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
+import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.data.Translations
@@ -26,6 +28,14 @@ class MainActivity : ComponentActivity() {
         )
         Haptics.attach(window.decorView)
         setContent { App() }
+        Backend.handle(intent)
+    }
+
+    /** The sign-in link brings the member back here (singleTask). */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        Backend.handle(intent)
     }
 
     /** Back at the front: the plan of words is renewed, in the language of the moment. */
