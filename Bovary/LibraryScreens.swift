@@ -74,6 +74,7 @@ struct ThemeGrid: View {
         return Button {
             Haptics.select()
             withAnimation(.spring(response: 0.38, dampingFraction: 0.7)) {
+                Analytics.track("theme_changed", ["theme": index, "before": theme])
                 theme = index
             }
             Backend.shared.scheduleSync()
@@ -133,6 +134,7 @@ struct ThemesScreen: View {
         .navigationTitle(tr("Themes"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("themes")
     }
 }
 
@@ -152,6 +154,7 @@ struct WordRow: View {
             Button {
                 Haptics.tap()
                 showDetail = true
+                Analytics.track("word_detail_opened", ["lemma": word.text, "source": Analytics.shared.screen])
             } label: {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(word.text).font(.serif(22))
@@ -238,6 +241,7 @@ struct ListScreen<Content: View>: View {
         .navigationTitle(tr(title))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
+        .trackScreen("list: \(title)", ["empty": isEmpty])
     }
 }
 
@@ -709,6 +713,7 @@ struct SettingsScreen: View {
                 SettingsGroup(title: nil) {
                     Button {
                         Haptics.tap()
+                        Analytics.track("onboarding_replayed")
                         withAnimation(.easeInOut(duration: 0.5)) {
                             hasOnboarded = false
                         }
@@ -737,6 +742,7 @@ struct SettingsScreen: View {
             name = store.state.displayName
             Haptics.page()
         }
+        .trackScreen("settings")
         // The name can change under the field: erasing the data empties it.
         .onChange(of: store.state.displayName) { _, new in
             name = new
@@ -933,8 +939,10 @@ private struct SubscriptionSection: View {
     private func restore() {
         Haptics.tap()
         busy = true
+        Analytics.track("restore_started", ["source": "settings"])
         Task { @MainActor in
             let found = await Subscriptions.shared.restore()
+            Analytics.track("restore_finished", ["source": "settings", "found": found])
             result = found ? "Your subscription is restored."
                            : "No active subscription was found for this Apple Account."
             busy = false

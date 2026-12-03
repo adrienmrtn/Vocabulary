@@ -272,7 +272,7 @@ struct PremiumBanner: View {
             }
             .buttonStyle(.plain)
             .sheet(isPresented: $showOffer) {
-                OfferView(onContinue: { showOffer = false })
+                OfferView(onContinue: { showOffer = false }, source: "banner")
                     .presentationDetents([.large])
             }
         }

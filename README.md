@@ -256,6 +256,86 @@ the cheaper yearly plan. Five more products exist in App Store Connect and
 RevenueCat, attached to `premium` but in no offering. After adding or updating a package, regenerate
 `Package.resolved` with the Swift version Xcode Cloud uses.
 
+## Analytics
+
+`Analytics.swift` records how the app is used and sends it to Supabase, with
+or without an account (the same idea as Sophia and Artura). Each install has a
+random id, also kept in the Keychain so a reinstall is recognised. Events wait
+in a queue on disk and go in batches to the database function `log_events`
+every twenty seconds, when twenty-five are waiting and when the app leaves the
+screen. Each batch also describes the install as it is now: device, iOS,
+languages, region, time zone, learned language, voice, first name, weekly goal,
+reminders, theme, icon, widget colour, widgets placed, notification permission,
+account, subscription, counts of favorites, collections, own words, history,
+known words and streak, plus screen size, accessibility settings, low power
+mode and where the build comes from (`device.channel`: debug, testflight,
+appstore).
+
+| Event | When | Details |
+| --- | --- | --- |
+| `first_open`, `app_launch` | first launch of an install, every cold launch | `reinstall` |
+| `session_start` | the app comes to the front after 30 minutes away | `number`, `days_since_install`, `from_notification`, `hour`, `weekday`, `streak` |
+| `app_foreground`, `app_background` | back within 30 minutes; leaving | `away_seconds`; `seconds` in front |
+| `screen_viewed` | a tab (words, topics, practice, stats, profile) or a secondary screen (settings, themes, app_icon, voices, reminders, widgets, `list: <title>`) | `screen` |
+| `onboarding_step` | each page shown | `step`, `index`, `total`, `prev_step`, `prev_index`, `prev_seconds`, `direction` |
+| `onboarding_answer` | each answer, when the page is left (questions, language, weekly goal, reminders, icon, theme, widget colour) | `question`, `answers`, `answer`, `index`, `seconds`, `multiple`, `options` |
+| `onboarding_back`, `onboarding_name`, `onboarding_completed`, `onboarding_replayed` | going back a page; the name given; the last page; Replay the onboarding (debug builds only) | `step`; `length`; `seconds`, `pages`, `is_premium`, `has_account` for the whole onboarding |
+| `language_changed` | | `from`, `to`, `device_language` |
+| `notification_permission`, `notification_opened` | | `granted`, `per_day`, `start`, `end`; `id`, `kind`, `lemma`, `action` |
+| `word_viewed` | each word landing in the feed | `lemma`, `position`, `filter`, `level`, `topic`, `favorite`, `prev_lemma`, `prev_dwell_ms` |
+| `word_detail_opened`, `pronunciation_played`, `word_shared` | | `lemma`, `source` |
+| `favorite_added/removed` | the heart | `lemma`, `count` |
+| `saved_added/removed` | a word ticked or unticked in a collection, from the bookmark's sheet | `lemma`, `collection` |
+| `collection_created`, `collection_renamed`, `collection_deleted`, `collection_word_removed` | | `name`, `before`, `count`, `words`; `lemma`, `collection` |
+| `custom_word_added`, `custom_word_deleted`, `name_changed` | | `word`, `part_of_speech`, `has_definition`, `count`; `length` |
+| `feed_filter_changed`, `theme_changed`, `icon_style_changed`, `app_icon_applied`, `widget_color_changed`, `voice_changed`, `widgets_changed` | | the new value (`filter`, `theme`, `character`/`background`, `icon`, `color`, `voice`, `widgets`), and `before` |
+| `game_started`, `game_answer`, `game_finished`, `game_abandoned` | | `mode`, `topic`, `kind`, `lemma`, `correct`, `ms` to answer, `correct_count`, `best`, `new_best`, `seconds` |
+| `paywall_viewed`, `paywall_closed`, `paywall_dismissed` | | `source` (onboarding, home_crown, feed_options, banner, topic_lock, locked_topic), `paywall` (main, or discount: the lower price with its 24-hour countdown), product, price, trial |
+| `premium_crown_tapped` | the crown on the home page | `counting` (the discount countdown is running) |
+| `purchase_started/completed/cancelled/failed`, `restore_started/finished` | | the same, with `trial`, `reason`, `found`; a restore from Settings has `source` settings |
+| `premium_status_changed` | RevenueCat reports another status | `status`, `before`, `product`, `expires_at`, `will_renew` |
+| `account_sign_in_started`, `account_connected`, `account_failed`, `account_sign_in_cancelled`, `account_skipped`, `account_signed_out`, `account_deleted` | `account_deleted`: Delete account or Delete my data, once the server has erased it | `provider` (apple, google; none for an anonymous member), `error` |
+| `rating_prompt_requested`, `rating_prompt_result` | Apple's rating prompt, asked on arriving in the app and once more after a few days | `screen` (main), `stage` (1 or 2), `shown` |
+
+The install description carries `platform` (`ios`), at the top level and in
+`device`. The Android app sends the same events, with the same names and
+details, and `platform` `android`.
+
+In Supabase (`supabase/migrations/20261202170000_analytics.sql`):
+
+- `installs`: one row per install, everything above plus the onboarding
+  answers, the subscription (trial, first payment, cancellation, refund,
+  revenue in USD) and the Apple Search Ads campaign;
+- `app_events`: every event; `install_days`: the days each install was used;
+  `onboarding_answers`: the last answer of each install to each question;
+- `subscription_events`: RevenueCat's webhooks, linked to the install;
+- `daily_onboarding_stats`, `daily_usage_stats`, `daily_paywall_stats`,
+  `daily_word_stats`, `daily_game_stats`, `daily_cohort_retention`: computed
+  every hour by pg_cron for today and yesterday (retention for 95 days back);
+- views to read directly: `v_installs`, `v_onboarding_funnel` (last 30 days),
+  `v_onboarding_answers`, `v_retention` (D1 to D90 per cohort), `v_daily_kpis`
+  (installs, use, trials, revenue), `v_paywall_conversion`.
+
+None of it can be read with the publishable key: read it from the SQL editor.
+Deleting an account erases what was collected about its installs.
+
+Two Edge Functions complete it, both deployed with JWT verification off:
+
+- `revenuecat-webhook`: in RevenueCat, Integrations, Webhooks, set the URL
+  `https://ybufanypeamzxnsqsvzf.supabase.co/functions/v1/revenuecat-webhook`
+  and the authorization header `Bearer <secret>`, the same secret as the Edge
+  Function secret `REVENUECAT_WEBHOOK_SECRET`. The app sets the RevenueCat
+  attributes `install_id` and `supabase_user_id`, which link each event to its
+  install, and turns on RevenueCat's own Search Ads attribution;
+- `asa-attribution`: the app sends its AdServices token during its first week
+  until Apple answers; the campaign, ad group and keyword land in
+  `installs.attribution`.
+
+The App Store privacy answers must cover this: usage data, identifiers (the
+install id and the identifier for vendor), purchases, coarse location (region
+and time zone) and the first name, linked to the member when they have an
+account, and not used to track them across other companies' apps.
+
 ## App Store screenshots
 
 Seven screenshots for each of the twenty-five languages, drawn in HTML from

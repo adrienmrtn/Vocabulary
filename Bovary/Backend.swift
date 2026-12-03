@@ -96,8 +96,10 @@ final class Backend {
     /// An anonymous account, so data can be backed up before the member signs in
     /// with Apple or Google. Needs "Anonymous sign-ins" enabled in the project.
     private func signIn() async {
-        if client.auth.currentSession != nil {
+        if let id = client.auth.currentSession?.user.id {
             signedIn = true
+            // RevenueCat's webhook links its events to this Supabase user.
+            Subscriptions.shared.identify(userID: id.uuidString.lowercased())
             return
         }
         do {
@@ -105,6 +107,9 @@ final class Backend {
             signedIn = true
         } catch {
             signedIn = false
+        }
+        if let id = client.auth.currentSession?.user.id {
+            Subscriptions.shared.identify(userID: id.uuidString.lowercased())
         }
     }
 
@@ -122,6 +127,24 @@ final class Backend {
     /// "bovary://login-callback" address, which must be in the project's
     /// redirect URLs.
     func signIn(with provider: Provider) async throws {
+        let name = provider == .apple ? "apple" : "google"
+        Analytics.track("account_sign_in_started", ["provider": name])
+        do {
+            try await authenticate(with: provider)
+        } catch {
+            let cancelled = Backend.isCancellation(error)
+            Analytics.track(cancelled ? "account_sign_in_cancelled" : "account_failed",
+                            ["provider": name, "error": (cancelled ? nil : String(describing: error)) as String?])
+            throw error
+        }
+        UserDefaults.standard.set(name, forKey: "authProvider")
+        if let id = client.auth.currentSession?.user.id {
+            Subscriptions.shared.identify(userID: id.uuidString.lowercased())
+        }
+        Analytics.track("account_connected", ["provider": name])
+    }
+
+    private func authenticate(with provider: Provider) async throws {
         switch provider {
         case .apple:
             let helper = AppleSignIn()
@@ -169,6 +192,7 @@ final class Backend {
         UserDefaults.standard.set(false, forKey: Self.accountKey)
         Subscriptions.shared.forget()
         await MainActor.run { UserStore.shared.renewIdentifiers() }
+        Analytics.track("account_signed_out")
         await signIn()
         scheduleSync()
     }
@@ -189,6 +213,9 @@ final class Backend {
         // Nothing started before this point may push or adopt afterwards.
         pending?.cancel()
         generation += 1
+        // Read before the flag is cleared and the session is gone.
+        let provider = UserDefaults.standard.bool(forKey: Self.accountKey)
+            ? UserDefaults.standard.string(forKey: "authProvider") : nil
         if client.auth.currentSession != nil {
             try await client.rpc("delete_account").execute()
             try? await client.auth.signOut()
@@ -196,9 +223,36 @@ final class Backend {
         }
         UserDefaults.standard.set(false, forKey: Self.accountKey)
         Subscriptions.shared.forget()
+        Analytics.track("account_deleted", ["provider": provider])
         // With no session, nothing was ever backed up from this install.
         await MainActor.run { UserStore.shared.wipe() }
         await signIn()
+    }
+
+    // MARK: - Analytics
+
+    /// Sends a batch of events and the install's description to `log_events`.
+    /// Works with the publishable key alone, signed in or not.
+    func logEvents(install: [String: Analytics.Value], events: [Analytics.Event]) async -> Bool {
+        do {
+            try await client.rpc("log_events", params: LogEventsParameters(install: install, events: events)).execute()
+            return true
+        } catch {
+            return false
+        }
+    }
+
+    /// Hands Apple's Search Ads token to the Edge Function `asa-attribution`.
+    /// Returns "ok", "pending" or "invalid", or nil when the call failed.
+    func sendAttribution(installID: String, token: String) async -> String? {
+        do {
+            let result: AttributionResult = try await client.functions.invoke(
+                "asa-attribution",
+                options: FunctionInvokeOptions(body: AttributionRequest(installID: installID, token: token)))
+            return result.status
+        } catch {
+            return nil
+        }
     }
 
     /// Fetch the server's copy, join it with the device's, keep the result
@@ -277,6 +331,30 @@ final class Backend {
 
 private struct SyncParameters: Encodable {
     let state: UserState
+}
+
+private struct LogEventsParameters: Encodable {
+    let install: [String: Analytics.Value]
+    let events: [Analytics.Event]
+
+    enum CodingKeys: String, CodingKey {
+        case install = "p_install"
+        case events = "p_events"
+    }
+}
+
+private struct AttributionRequest: Encodable {
+    let installID: String
+    let token: String
+
+    enum CodingKeys: String, CodingKey {
+        case token
+        case installID = "install_id"
+    }
+}
+
+private struct AttributionResult: Decodable {
+    let status: String
 }
 
 /// Runs the system's "Sign in with Apple" sheet and returns the identity token

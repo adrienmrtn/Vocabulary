@@ -130,7 +130,7 @@ struct TopicLink<Destination: View, Label: View>: View {
             }
         }
         .sheet(isPresented: $showOffer) {
-            OfferView(onContinue: { showOffer = false })
+            OfferView(onContinue: { showOffer = false }, source: "topic_lock")
                 .presentationDetents([.large])
         }
     }
@@ -174,7 +174,7 @@ struct LockedTopicNotice: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color.cream.ignoresSafeArea())
         .sheet(isPresented: $showOffer) {
-            OfferView(onContinue: { showOffer = false })
+            OfferView(onContinue: { showOffer = false }, source: "locked_topic")
                 .presentationDetents([.large])
         }
     }
