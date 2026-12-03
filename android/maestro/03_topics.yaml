@@ -1,0 +1,65 @@
+# The Topics tab: the free topic, then a locked one (the offer shows).
+appId: com.vikstudios.bovary
+---
+- launchApp
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Topics"
+- tapOn: "Topics"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Explore topics"
+    timeout: 5000
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_01_topics
+- scrollUntilVisible:
+    element: "Emotions"
+    direction: DOWN
+- tapOn: "Emotions"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_02_emotions
+- back
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Science"
+    direction: DOWN
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_03_topics_scrolled
+- tapOn: "Science"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Unlock all of Bovary.*|Restore"
+    timeout: 5000
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_04_locked_offer
+- runFlow: common/close_offer.yaml
+- waitForAnimationToEnd
+- assertVisible: "Explore topics"
+# The shortcuts at the top
+- scrollUntilVisible:
+    element: "Favorites"
+    direction: UP
+- tapOn: "Favorites"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_05_favorites
+- back
+- tapOn: "Collections"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_06_collections
+- tapOn: "Weekend"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_07_collection
+- back
+- back
+- tapOn: "Your own words"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_08_own_words
+- back

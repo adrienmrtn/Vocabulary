@@ -303,9 +303,10 @@ internal fun ChoicePage(
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             options.forEachIndexed { index, option ->
                 val on = index in selection
-                ChoicePill(
+                // The rise sits outside the pill, which clips its ripple to its shape.
+                Box(Modifier.rise(0.14 + index * 0.05)) { ChoicePill(
                     tr(option),
-                    Modifier.rise(0.14 + index * 0.05).semantics { selected = on }.pressable {
+                    Modifier.semantics { selected = on }.pressable {
                         Haptics.select()
                         val none = if (exclusiveLast) options.size - 1 else -1
                         onSelection(
@@ -321,7 +322,7 @@ internal fun ChoicePage(
                     fill = if (on) Palette.blueTint else Color.White,
                     stroke = if (on) Palette.brandBlue else Palette.line,
                     strokeWidth = if (on) 2.dp else 1.5.dp,
-                ) { ChoiceMark(on, multiple) }
+                ) { ChoiceMark(on, multiple) } }
             }
         }
     }

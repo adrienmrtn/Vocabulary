@@ -22,7 +22,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBackIos
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.runtime.Composable
@@ -54,7 +54,6 @@ import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
-import com.vikstudios.bovary.ui.AppIcon
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.OnboardingProgress
@@ -62,11 +61,8 @@ import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.FloatingArt
 import com.vikstudios.bovary.ui.components.OnboardingPage
 import com.vikstudios.bovary.ui.components.rise
-import com.vikstudios.bovary.ui.screens.IconPicker
 import com.vikstudios.bovary.ui.screens.ThemeGrid
-import com.vikstudios.bovary.ui.screens.WidgetColorPicker
-import com.vikstudios.bovary.ui.screens.WidgetSteps
-import com.vikstudios.bovary.widget.WidgetSettings
+import com.vikstudios.bovary.data.Prefs
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -91,12 +87,10 @@ sealed interface OnboardingStep {
     data object Yearly : OnboardingStep
     data object Daily : OnboardingStep
     data object Streak : OnboardingStep
+    /** Asks for the right to notify (Android 13 and later), with a way to decline. */
     data object Notifications : OnboardingStep
-    data object Icon : OnboardingStep
     data object Theme : OnboardingStep
     data object Offer : OnboardingStep
-    data object Widgets : OnboardingStep
-    data object WidgetColor : OnboardingStep
     data object Growth : OnboardingStep
     data object Languages : OnboardingStep
     data object Benefits : OnboardingStep
@@ -125,11 +119,8 @@ sealed interface OnboardingStep {
             Daily -> "daily"
             Streak -> "streak"
             Notifications -> "notifications"
-            Icon -> "icon"
             Theme -> "theme"
             Offer -> "offer"
-            Widgets -> "widgets"
-            WidgetColor -> "widget_color"
             Growth -> "growth"
             Languages -> "languages"
             Benefits -> "benefits"
@@ -181,12 +172,8 @@ sealed interface OnboardingStep {
             Daily,
             Streak,
             multi("What would help make learning a daily habit?",
-                listOf("Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
-                    "Personalized quizzes and games")),
-            Widgets,
-            WidgetColor,
+                listOf("Getting regular reminders", "Tracking my progress", "Personalized quizzes and games")),
             Notifications,
-            Icon,
             Theme,
             // The names of real topics: the feed starts with the ones chosen here.
             multi("Which topics are you interested in?",
@@ -249,6 +236,50 @@ sealed interface OnboardingStep {
 }
 
 /**
+ * Where the member is in the onboarding, kept outside the composition:
+ * choosing another language rebuilds every screen, and the member must stay
+ * on the page they were on. The page number is also saved, so a member whose
+ * app the system closed in the background comes back to it.
+ */
+internal object OnboardingSession {
+    private const val INDEX_KEY = "onboardingIndex"
+
+    var index by mutableIntStateOf(Prefs.int(INDEX_KEY, 0).coerceIn(0, OnboardingStep.flow.size - 1))
+        private set
+    /** The rows ticked on each question page, by page. */
+    val answers = mutableStateMapOf<Int, Set<Int>>()
+    var name by mutableStateOf(UserStore.state.displayName)
+    var weekly by mutableIntStateOf(WeeklyGoal.current)
+    /** The splash plays once per launch of the process. */
+    var launching by mutableStateOf(true)
+    // For the analytics: when the onboarding and the page on screen began, and the last page recorded.
+    var startedAt = 0L
+    var pageShownAt = 0L
+    var loggedIndex = -1
+
+    fun moveTo(page: Int) {
+        index = page
+        Prefs.putInt(INDEX_KEY, page)
+    }
+
+    /** The onboarding is over: nothing to come back to. The pages on screen stay as they are while they fade out. */
+    fun finish() = Prefs.remove(INDEX_KEY)
+
+    /** The onboarding is replayed (a tool for testing): it starts again from the first page. */
+    fun reset() {
+        index = 0
+        Prefs.remove(INDEX_KEY)
+        answers.clear()
+        name = UserStore.state.displayName
+        weekly = WeeklyGoal.current
+        launching = true
+        startedAt = 0L
+        pageShownAt = 0L
+        loggedIndex = -1
+    }
+}
+
+/**
  * Runs the flow. Pages cross-fade with a slight rise; there is no swipe.
  * Every page change fires a soft haptic. The chevron, and the system back
  * gesture, go back one page.
@@ -256,35 +287,31 @@ sealed interface OnboardingStep {
 @Composable
 fun OnboardingView(onFinish: () -> Unit) {
     val steps = OnboardingStep.flow
-    val context = LocalContext.current
-    var index by rememberSaveable { mutableIntStateOf(0) }
-    val answers = remember { mutableStateMapOf<Int, Set<Int>>() }
-    var name by rememberSaveable { mutableStateOf(UserStore.state.displayName) }
-    var weekly by rememberSaveable { mutableIntStateOf(WeeklyGoal.current) }
+    val session = OnboardingSession
+    val index = session.index
+    val answers = session.answers
+    val name = session.name
+    val weekly = session.weekly
+    val launching = session.launching
     // When the page last changed: two taps in a row must not skip a page.
     val lastMove = remember { mutableLongStateOf(0L) }
-    var launching by rememberSaveable { mutableStateOf(true) }
     val keyboard = LocalSoftwareKeyboardController.current
     val focus = LocalFocusManager.current
     val scope = rememberCoroutineScope()
-    // For the analytics: when the onboarding and the page on screen began, and the last page recorded.
-    var startedAt by rememberSaveable { mutableLongStateOf(0L) }
-    var pageShownAt by rememberSaveable { mutableLongStateOf(0L) }
-    var loggedIndex by rememberSaveable { mutableIntStateOf(-1) }
 
     LaunchedEffect(Unit) {
-        if (launching) {
+        if (session.launching) {
             delay(1900)
-            launching = false
+            session.launching = false
         }
     }
 
     // Records the page now on screen, and how long the one before it stayed.
     LaunchedEffect(index, launching) {
-        if (launching || index == loggedIndex) return@LaunchedEffect
+        if (launching || index == session.loggedIndex) return@LaunchedEffect
         val now = System.currentTimeMillis()
-        val previous = loggedIndex.takeIf { it in steps.indices }
-        if (previous == null && startedAt == 0L) startedAt = now
+        val previous = session.loggedIndex.takeIf { it in steps.indices }
+        if (previous == null && session.startedAt == 0L) session.startedAt = now
         val details = mutableMapOf<String, Any?>(
             "step" to steps[index].analyticsName,
             "index" to index,
@@ -293,23 +320,24 @@ fun OnboardingView(onFinish: () -> Unit) {
         if (previous != null) {
             details["prev_step"] = steps[previous].analyticsName
             details["prev_index"] = previous
-            details["prev_seconds"] = Math.round((now - pageShownAt) / 100.0) / 10.0
+            details["prev_seconds"] = Math.round((now - session.pageShownAt) / 100.0) / 10.0
             details["direction"] = if (previous < index) "forward" else "back"
         }
-        pageShownAt = now
-        loggedIndex = index
+        session.pageShownAt = now
+        session.loggedIndex = index
         Analytics.setScreen("onboarding")
         Analytics.track("onboarding_step", details)
     }
 
     /** Records an answer, under the question's own name. */
     fun logAnswer(question: String, chosen: List<String>, extra: Map<String, Any?> = emptyMap()) {
+        val index = session.index
         Analytics.track("onboarding_answer", mapOf(
             "question" to question,
             "answers" to chosen,
             "answer" to chosen.joinToString(", "),
             "index" to index,
-            "seconds" to Math.round((System.currentTimeMillis() - pageShownAt) / 100.0) / 10.0,
+            "seconds" to Math.round((System.currentTimeMillis() - session.pageShownAt) / 100.0) / 10.0,
         ) + extra)
     }
 
@@ -323,7 +351,12 @@ fun OnboardingView(onFinish: () -> Unit) {
     val validName = name.isNotBlank()
 
     // Keep what the member answered on the page they are leaving.
+    // Read from the session, not from this composition: a page fading out may still call it.
     fun save(step: OnboardingStep) {
+        val index = session.index
+        val name = session.name
+        val weekly = session.weekly
+        val validName = name.isNotBlank()
         when (step) {
             is OnboardingStep.Choice -> {
                 val chosen = (answers[index] ?: emptySet()).sorted().mapNotNull {
@@ -344,34 +377,26 @@ fun OnboardingView(onFinish: () -> Unit) {
             }
             OnboardingStep.Language -> logAnswer("Which language do you want to enrich?", listOf(Translations.language.code),
                 mapOf("device_language" to AppLanguage.device().code))
-            OnboardingStep.Notifications -> {
-                val start = Settings.reminderStart.value
-                val end = Settings.reminderEnd.value
-                logAnswer("Words per day", listOf("${Settings.remindersPerDay.value}"))
-                logAnswer("Reminder hours", listOf("%02d:%02d-%02d:%02d".format(java.util.Locale.ROOT,
-                    start / 60, start % 60, end / 60, end % 60)))
-            }
-            OnboardingStep.Icon -> logAnswer("Icon", listOf("${Settings.iconCharacter.value}-${Settings.iconBackground.value}"))
             OnboardingStep.Theme -> logAnswer("Theme", listOf("${Settings.theme.value}"))
-            OnboardingStep.WidgetColor -> logAnswer("Widget color", listOf(WidgetSettings.style(Settings.widgetColor.value).name))
             else -> Unit
         }
     }
 
     fun advance() {
+        val index = session.index
         lastMove.longValue = System.currentTimeMillis()
         val target = OnboardingStep.nextIndex(index, Subscriptions.trialDays)
         if (target < steps.size) {
-            index = target
+            session.moveTo(target)
         } else {
             Analytics.track("onboarding_completed", mapOf(
-                "seconds" to ((System.currentTimeMillis() - startedAt) / 1000).toInt(),
+                "seconds" to ((System.currentTimeMillis() - session.startedAt) / 1000).toInt(),
                 "pages" to steps.size,
                 "is_premium" to Subscriptions.isPremium,
                 "has_account" to Backend.hasAccount,
             ))
             Analytics.flush()
-            AppIcon.apply(context, Settings.iconCharacter.value, Settings.iconBackground.value)
+            session.finish()
             onFinish()
         }
     }
@@ -379,6 +404,7 @@ fun OnboardingView(onFinish: () -> Unit) {
     fun next() {
         if (!settled()) return
         Haptics.page()
+        val index = session.index
         save(steps[index])
         if (steps[index] == OnboardingStep.Name) {
             // Let the keyboard go first, or the next page is laid out above it and then stretches.
@@ -394,15 +420,17 @@ fun OnboardingView(onFinish: () -> Unit) {
     }
 
     fun back() {
+        val index = session.index
         if (index <= 0 || !settled()) return
         Haptics.page()
         Analytics.track("onboarding_back", mapOf("step" to steps[index].analyticsName, "index" to index))
         focus.clearFocus()
-        index = OnboardingStep.previousIndex(index, Subscriptions.trialDays)
+        session.moveTo(OnboardingStep.previousIndex(index, Subscriptions.trialDays))
     }
 
-    // The system back follows the chevron; on the first page it leaves the app as usual.
-    BackHandler(enabled = index > 0 && !launching) { back() }
+    // The system back follows the arrow; on the first page it leaves the app as usual.
+    // The offer handles it itself, as its close button does.
+    BackHandler(enabled = index > 0 && !launching && steps[index] != OnboardingStep.Offer) { back() }
 
     val isOffer = steps[index] == OnboardingStep.Offer
     val showsBar = index > 0 && index < steps.size - 1
@@ -417,13 +445,13 @@ fun OnboardingView(onFinish: () -> Unit) {
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     IconButton(onClick = { back() }, enabled = showsBar,
-                        modifier = Modifier.size(44.dp).semantics { contentDescription = tr("Back") }) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBackIos, null, tint = Palette.ink,
-                            modifier = Modifier.size(18.dp))
+                        modifier = Modifier.size(48.dp).semantics { contentDescription = tr("Back") }) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, null, tint = Palette.ink,
+                            modifier = Modifier.size(24.dp))
                     }
                     OnboardingProgress(index.toFloat() / maxOf(steps.size - 1, 1), Modifier.weight(1f))
-                    // As wide as the chevron, so the bar is centred.
-                    Spacer(Modifier.size(44.dp))
+                    // As wide as the arrow, so the bar is centred.
+                    Spacer(Modifier.size(48.dp))
                 }
             }
             Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -438,8 +466,8 @@ fun OnboardingView(onFinish: () -> Unit) {
                         },
                         label = "page",
                     ) { shown ->
-                        Page(steps[shown], shown, answers, name, { name = it }, validName, weekly, { weekly = it },
-                            ::next)
+                        Page(steps[shown], shown, answers, name, { session.name = it }, validName, weekly,
+                            { session.weekly = it }, ::next)
                     }
                 }
             }
@@ -483,12 +511,7 @@ private fun Page(
         OnboardingStep.Yearly -> YearPage(next)
         OnboardingStep.Daily -> DailyPage(next)
         OnboardingStep.Streak -> StreakPage(next)
-        OnboardingStep.Notifications -> RemindersPage(next)
-        OnboardingStep.Icon -> OnboardingPage(cta = "Continue", next = next,
-            title = tr("Which icon style do you like the most?"),
-            subtitle = tr("It's the one you'll see on your Home Screen."), mascot = 60.dp) {
-            Box(Modifier.rise(0.15)) { IconPicker() }
-        }
+        OnboardingStep.Notifications -> NotificationsPage(next)
         OnboardingStep.Theme -> OnboardingPage(cta = "Continue", next = next,
             title = tr("Which theme would you like to start with?"),
             subtitle = tr("It colours your words. You can change it later."), mascot = 60.dp) {
@@ -498,14 +521,6 @@ private fun Page(
         OnboardingStep.Profile -> ProfilePage(next)
         OnboardingStep.Account -> AccountPage(next)
         OnboardingStep.Offer -> OfferView(onContinue = next, source = "onboarding")
-        OnboardingStep.Widgets -> WidgetPage(next)
-        OnboardingStep.WidgetColor -> OnboardingPage(cta = "Continue", next = next,
-            title = tr("Choose your widget's color"), mascot = 60.dp) {
-            Column(Modifier.rise(0.15), verticalArrangement = Arrangement.spacedBy(28.dp)) {
-                WidgetColorPicker()
-                WidgetSteps()
-            }
-        }
         OnboardingStep.Growth -> GrowthPage(next)
         OnboardingStep.Languages -> LanguagesPage(next)
         OnboardingStep.Benefits -> BenefitsPage(next)

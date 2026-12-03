@@ -34,7 +34,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForwardIos
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Remove
@@ -59,6 +59,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -83,7 +84,6 @@ import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.notify.Notifications
-import com.vikstudios.bovary.ui.AppIcon
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
@@ -110,9 +110,7 @@ fun ProfileView() {
     val tiles = listOf(
         Triple("Reminders", "tile_reminders", Screen.Reminders),
         Triple("Voices", "tile_voices", Screen.Voices),
-        Triple("Home Screen widgets", "tile_widgets", Screen.Widget),
         Triple("Themes", "tile_themes", Screen.Themes),
-        Triple("App icon", "tile_appicon", Screen.AppIcon),
     )
     val shortcuts = listOf(
         Triple("Favorites", "topic_emotions", Screen.Favorites),
@@ -123,7 +121,7 @@ fun ProfileView() {
     TabColumn {
         ScreenHeader("Profile") {
             val label = tr("Settings")
-            Box(Modifier.size(44.dp).semantics { contentDescription = label }.clip(CircleShape).background(Color.White)
+            Box(Modifier.size(48.dp).semantics { contentDescription = label }.clip(CircleShape).background(Color.White)
                 .border(1.5.dp, Palette.line, CircleShape).pressable { Nav.push(Screen.Settings) },
                 contentAlignment = Alignment.Center) {
                 Icon(Icons.Filled.Settings, null, tint = Palette.ink, modifier = Modifier.size(22.dp))
@@ -165,7 +163,6 @@ fun ProfileView() {
 /** The frame of a simple settings screen: a scrolling column on cream. */
 @Composable
 private fun SimpleScreen(title: String, content: @Composable ColumnScope.() -> Unit) {
-    LaunchedEffect(Unit) { Haptics.page() }
     ScreenFrame(title) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp), content = content)
@@ -173,25 +170,7 @@ private fun SimpleScreen(title: String, content: @Composable ColumnScope.() -> U
 }
 
 @Composable
-fun IconScreen() {
-    val context = LocalContext.current
-    SimpleScreen("App icon") {
-        IconPicker()
-        PrimaryButton("Use this icon") {
-            AppIcon.apply(context, Settings.iconCharacter.value, Settings.iconBackground.value)
-            Haptics.success()
-        }
-    }
-}
-
-@Composable
 fun VoiceScreen() = SimpleScreen("Voices") { VoiceList() }
-
-@Composable
-fun WidgetScreen() = SimpleScreen("Home Screen widgets") {
-    WidgetColorPicker()
-    WidgetSteps()
-}
 
 /** The languages, as the picker of Settings lists them. Choosing one switches the app at once. */
 @Composable
@@ -217,80 +196,52 @@ fun LanguageScreen() {
 
 // Reminders
 
-private const val ASKED_KEY = "notificationsAsked"
-
+/**
+ * How many words a day, and between which hours. The changes apply at once.
+ * When notifications are off, a card above says so: on Android 13 and later
+ * the system is asked once; after a refusal, or on older versions, only the
+ * app's notification settings can turn them back on.
+ */
 @Composable
 fun RemindersScreen() {
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    fun enabled() = NotificationManagerCompat.from(context).areNotificationsEnabled()
-    // The member refused notifications: only the system settings can allow them now.
-    fun refused() = !enabled() && (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU || Prefs.bool(ASKED_KEY, false))
-    var denied by remember { mutableStateOf(refused()) }
-    // The reminders were just saved: the button shows a tick for a moment.
-    var saved by remember { mutableStateOf(false) }
-
-    fun done(granted: Boolean) {
+    var allowed by remember { mutableStateOf(Notifications.allowed(context)) }
+    var canAsk by remember { mutableStateOf(Notifications.canAsk(context)) }
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        Notifications.markAsked()
         Analytics.track("notification_permission", mapOf(
             "granted" to granted,
+            "source" to "reminders",
             "per_day" to Settings.remindersPerDay.value,
             "start" to Settings.reminderStart.value,
             "end" to Settings.reminderEnd.value,
         ))
+        if (granted) Haptics.success()
+        allowed = Notifications.allowed(context)
+        canAsk = Notifications.canAsk(context)
         Notifications.scheduleWords(context)
-        denied = !granted
-        if (!granted) {
-            Haptics.error()
-            return
-        }
-        Haptics.success()
-        saved = true
-        scope.launch {
-            delay(1600)
-            saved = false
-        }
     }
-
-    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        Prefs.putBool(ASKED_KEY, true)
-        done(granted)
+    // Back from the system settings: notifications may have been turned on or off there.
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        allowed = Notifications.allowed(context)
+        canAsk = Notifications.canAsk(context)
     }
-    // Back from the system settings: the permission may have changed there.
-    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { denied = refused() }
 
     SimpleScreen("Reminders") {
-        ReminderSettings()
-        if (denied) {
-            Text(tr("Allow notifications to get daily words"), style = sans(15), color = Palette.muted,
-                textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
-        }
-        val title = if (saved) "Saved" else if (denied) "Open Settings" else "Allow and Save"
-        val label = tr(title)
-        Box(
-            Modifier.fillMaxWidth().height(60.dp).semantics { contentDescription = label }.clip(CircleShape)
-                .background(Palette.brandBlue)
-                .pressable(enabled = !saved) {
-                    Haptics.tap()
-                    when {
-                        denied -> context.startActivity(Intent(AndroidSettings.ACTION_APP_NOTIFICATION_SETTINGS)
-                            .putExtra(AndroidSettings.EXTRA_APP_PACKAGE, context.packageName))
-                        enabled() -> done(true)
-                        Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU ->
-                            permission.launch(Manifest.permission.POST_NOTIFICATIONS)
-                        else -> done(false)
+        if (!allowed) {
+            Column(Modifier.fillMaxWidth().card(22.dp).padding(18.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Text(tr("Notifications are off. To get your words through the day, turn them on for Bovary."),
+                    style = sans(16), color = Palette.ink)
+                PrimaryButton(if (canAsk) "Turn on notifications" else "Open notification settings") {
+                    if (canAsk && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                        permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    } else {
+                        Notifications.openSettings(context)
                     }
-                },
-            contentAlignment = Alignment.Center,
-        ) {
-            AnimatedContent(saved, label = "saved") { tick ->
-                if (tick) {
-                    Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(26.dp))
-                } else {
-                    Text(tr(if (denied) "Open Settings" else "Allow and Save"), style = sans(18, FontWeight.SemiBold),
-                        color = Color.White, maxLines = 1, modifier = Modifier.padding(horizontal = 16.dp))
                 }
             }
         }
+        ReminderSettings()
     }
 }
 
@@ -326,8 +277,6 @@ fun SettingsScreen() {
             Row_("Voices") { Nav.push(Screen.Voices) }
             Line()
             Row_("Themes") { Nav.push(Screen.Themes) }
-            Line()
-            Row_("App icon") { Nav.push(Screen.AppIcon) }
         }
         SubscriptionGroup()
         AccountGroup()
@@ -345,6 +294,7 @@ fun SettingsScreen() {
                     Haptics.tap()
                     Analytics.track("onboarding_replayed")
                     Nav.reset()
+                    com.vikstudios.bovary.ui.onboarding.OnboardingSession.reset()
                     Settings.hasOnboarded.value = false
                 }
             }
@@ -359,8 +309,8 @@ fun SettingsScreen() {
 private fun Group(title: String?, footer: String? = null, content: @Composable ColumnScope.() -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         if (title != null) {
-            Text(tr(title).uppercase(Translations.language.locale), style = sans(13), color = Palette.muted,
-                modifier = Modifier.padding(start = 16.dp))
+            Text(tr(title), style = sans(14, FontWeight.SemiBold), color = Palette.brandBlue,
+                modifier = Modifier.padding(start = 16.dp).semantics { heading() })
         }
         Column(Modifier.fillMaxWidth().card(16.dp), content = content)
         if (footer != null) Text(tr(footer), style = sans(13), color = Palette.muted, modifier = Modifier.padding(horizontal = 16.dp))
@@ -374,12 +324,14 @@ private fun Line() = Box(Modifier.padding(start = 16.dp).fillMaxWidth().height(1
 @Composable
 private fun Row_(title: String, value: String? = null, chevron: Boolean = true, color: Color = Palette.ink,
                  enabled: Boolean = true, busy: Boolean = false, onClick: () -> Unit) {
-    Row(Modifier.fillMaxWidth().heightIn(min = 52.dp).pressable(enabled = enabled, onClick = onClick).padding(horizontal = 16.dp),
+    Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable(enabled = enabled, onClick = onClick)
+        .padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(tr(title), style = sans(16), color = if (enabled) color else color.copy(alpha = 0.4f), modifier = Modifier.weight(1f))
-        if (value != null) Text(value, style = sans(16), color = Palette.muted, maxLines = 1)
+        if (value != null) Text(value, style = sans(16), color = Palette.muted, maxLines = 1, overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.widthIn(max = 160.dp))
         if (busy) CircularProgressIndicator(Modifier.size(18.dp), color = Palette.brandBlue, strokeWidth = 2.dp)
-        if (chevron) Icon(Icons.AutoMirrored.Filled.ArrowForwardIos, null, tint = Palette.muted, modifier = Modifier.size(13.dp))
+        if (chevron) Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
     }
 }
 
@@ -391,7 +343,12 @@ private fun InfoDialog(message: String, body: String? = null, onDismiss: () -> U
         confirmButton = { TextButton(onClick = onDismiss) { Text(tr("OK"), color = Palette.brandBlue) } })
 }
 
-/** Manage the subscription in Google Play, or find it again after a reinstall or on a new device. */
+/**
+ * Manage or cancel the subscription in Google Play's own page. "Restore" asks
+ * Google Play again for a subscription bought with this Google Account: Play
+ * keeps purchases with the account, so this is rarely needed, but it is
+ * harmless and helps after signing out or on a new device.
+ */
 @Composable
 private fun SubscriptionGroup() {
     val context = LocalContext.current
@@ -401,8 +358,7 @@ private fun SubscriptionGroup() {
     Group("Subscription") {
         Row_("Manage subscription", chevron = false) {
             runCatching {
-                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(
-                    "https://play.google.com/store/account/subscriptions?package=${context.packageName}")))
+                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(Subscriptions.manageUrl(context.packageName))))
             }
         }
         Line()
@@ -422,7 +378,7 @@ private fun SubscriptionGroup() {
     result?.let { InfoDialog(it) { result = null } }
 }
 
-/** Sign in with Apple or Google, or sign out and delete the account. Erasing one's data is offered to everyone. */
+/** Sign in with Google, or sign out and delete the account. Erasing one's data is offered to everyone. */
 @Composable
 private fun AccountGroup() {
     val context = LocalContext.current
@@ -456,10 +412,6 @@ private fun AccountGroup() {
             Row_("Delete account", chevron = false, color = Palette.bad, enabled = !busy) { confirmingDelete = true }
         } else {
             val activity = context.findActivity()
-            Row_("Continue with Apple", chevron = false, color = Palette.brandBlue, enabled = !busy && activity != null) {
-                run("Sign-in failed. Please try again.") { Backend.signIn(activity!!, Backend.Provider.APPLE) }
-            }
-            Line()
             Row_("Continue with Google", chevron = false, color = Palette.brandBlue, enabled = !busy && activity != null) {
                 run("Sign-in failed. Please try again.") { Backend.signIn(activity!!, Backend.Provider.GOOGLE) }
             }

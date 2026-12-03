@@ -1,0 +1,130 @@
+# Profile and Settings, each row; "Delete my data" is left to the next flow.
+appId: com.vikstudios.bovary
+---
+- launchApp
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Profile"
+- tapOn: "Profile"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Customize the app"
+    timeout: 5000
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_01_profile
+- tapOn: "Reminders"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_02_reminders
+- scroll
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_03_reminders_bottom
+- back
+- tapOn: "Voices"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_04_voices
+- back
+- assertNotVisible: "Home Screen widgets"
+- assertNotVisible: "App icon"
+- tapOn: "Themes"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_06_themes
+- back
+- scrollUntilVisible:
+    element: "History"
+    direction: DOWN
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_09_profile_bottom
+- tapOn: "History"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_10_history
+- back
+# Settings
+- scrollUntilVisible:
+    element: "Settings"
+    direction: UP
+- tapOn: "Settings"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_11_settings
+- tapOn: "Language.*"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_12_language
+- back
+- tapOn: "Reminders"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_13_settings_reminders
+- back
+- tapOn: "Voices"
+- waitForAnimationToEnd
+- back
+- tapOn: "Themes"
+- waitForAnimationToEnd
+- back
+- assertNotVisible: "App icon"
+- scrollUntilVisible:
+    element: "Continue with Google"
+    direction: DOWN
+- assertNotVisible: "Continue with Apple"
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_14_settings_middle
+# "Manage subscription" opens Google Play's subscriptions page; back returns here.
+- tapOn: "Manage subscription"
+- extendedWaitUntil:
+    notVisible: "Manage subscription"
+    timeout: 10000
+    optional: true
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_14b_manage_subscription
+- repeat:
+    times: 3
+    while:
+      notVisible: "Manage subscription"
+    commands:
+      - back
+      - waitForAnimationToEnd
+- assertVisible: "Manage subscription"
+# Google sign-in cannot finish on the emulator: it must fail without a crash.
+- tapOn: "Continue with Google"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_15_google_signin
+- runFlow:
+    when:
+      visible: "OK"
+    commands:
+      - tapOn: "OK"
+- runFlow:
+    when:
+      notVisible: "Settings"
+    commands:
+      - back
+- waitForAnimationToEnd
+- assertVisible: "Settings"
+- tapOn: "Restore"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "OK"
+    timeout: 15000
+    optional: true
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_16_restore
+- runFlow:
+    when:
+      visible: "OK"
+    commands:
+      - tapOn: "OK"
+- scrollUntilVisible:
+    element: "Bovary .*"
+    direction: DOWN
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_17_settings_bottom
+- back

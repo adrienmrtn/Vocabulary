@@ -40,6 +40,7 @@ import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.RadioButtonChecked
 import androidx.compose.material.icons.filled.RadioButtonUnchecked
 import androidx.compose.material3.Icon
+import androidx.compose.material3.ripple
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -57,10 +58,13 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -129,25 +133,22 @@ fun Modifier.reveal(shown: Boolean): Modifier = composed {
     }
 }
 
-/** A button that gives a little under the finger, with an optional haptic. */
+/**
+ * Something to tap, with the Material ripple (clipped by the shape clipped
+ * before it) and an optional haptic. `ripple = false` for wide surfaces that
+ * only catch taps, such as the veil over a page that is busy.
+ */
 fun Modifier.pressable(
     enabled: Boolean = true,
     haptic: Boolean = false,
+    ripple: Boolean = true,
     onClick: () -> Unit,
 ): Modifier = composed {
     val interaction = remember { MutableInteractionSource() }
-    val pressed by interaction.collectIsPressedAsState()
-    val scale by animateFloatAsState(if (pressed) 0.975f else 1f, spring(dampingRatio = 0.7f), label = "press")
-    this
-        .graphicsLayer {
-            scaleX = scale
-            scaleY = scale
-            alpha = if (pressed) 0.9f else 1f
-        }
-        .clickable(interactionSource = interaction, indication = null, enabled = enabled) {
-            if (haptic) Haptics.tap()
-            onClick()
-        }
+    this.clickable(interactionSource = interaction, indication = if (ripple) ripple() else null, enabled = enabled) {
+        if (haptic) Haptics.tap()
+        onClick()
+    }
 }
 
 /** The white card with a thin line around it (`.card()` on iOS). */
@@ -175,15 +176,18 @@ fun PrimaryButton(
     Box(
         modifier
             .fillMaxWidth()
-            .height(60.dp)
+            .heightIn(min = 60.dp)
             .graphicsLayer { this.alpha = alpha }
             .clip(CircleShape)
             .background(Palette.brandBlue)
+            .semantics { role = Role.Button }
             .pressable(enabled = enabled, haptic = haptic, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
-        Text(tr(title), style = sans(18, FontWeight.SemiBold), color = Color.White, maxLines = 1,
-            modifier = Modifier.padding(horizontal = 16.dp))
+        // Two lines at most, for long translations or large text.
+        Text(tr(title), style = sans(18, FontWeight.SemiBold), color = Color.White, maxLines = 2,
+            textAlign = TextAlign.Center, overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
     }
 }
 
@@ -205,8 +209,9 @@ fun ChoicePill(
     trailing: @Composable () -> Unit = {},
 ) {
     val shape = RoundedCornerShape(28.dp)
+    // Clipped first, so the ripple of a tap keeps the pill's rounded shape.
     Row(
-        modifier
+        Modifier.clip(shape).then(modifier)
             .fillMaxWidth()
             .heightIn(min = 56.dp)
             .clip(shape)
@@ -364,15 +369,32 @@ fun Speech(title: String, subtitle: String? = null, mascot: Dp = 72.dp, modifier
     }
 }
 
-/** The main button of a page, always at the same place, with an optional reassuring line under it. */
+/**
+ * The main button of a page, always at the same place, with an optional
+ * reassuring line under it, or a quieter second choice ("Not now").
+ */
 @Composable
-fun OnboardingFooter(cta: String, enabled: Boolean = true, footnote: String? = null, onClick: () -> Unit) {
+fun OnboardingFooter(
+    cta: String,
+    enabled: Boolean = true,
+    footnote: String? = null,
+    secondary: String? = null,
+    onSecondary: () -> Unit = {},
+    onClick: () -> Unit,
+) {
     Column(
         Modifier.padding(start = OnboardingLayout.side, end = OnboardingLayout.side, top = 8.dp,
             bottom = OnboardingLayout.bottom),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         PrimaryButton(cta, enabled = enabled, haptic = false, onClick = onClick)
+        if (secondary != null) {
+            Box(Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(CircleShape).semantics { role = Role.Button }
+                .pressable(onClick = onSecondary), contentAlignment = Alignment.Center) {
+                Text(tr(secondary), style = sans(16, FontWeight.SemiBold), color = Palette.brandBlue,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp))
+            }
+        }
         if (footnote != null) {
             Text(footnote, style = sans(13), color = Palette.muted, textAlign = TextAlign.Center)
         }
@@ -394,6 +416,8 @@ fun OnboardingPage(
     centered: Boolean = false,
     enabled: Boolean = true,
     footnote: String? = null,
+    secondary: String? = null,
+    onSecondary: () -> Unit = {},
     content: @Composable () -> Unit,
 ) {
     Column(Modifier.fillMaxSize()) {
@@ -414,7 +438,7 @@ fun OnboardingPage(
                 content()
             }
         }
-        OnboardingFooter(cta, enabled, footnote, next)
+        OnboardingFooter(cta, enabled, footnote, secondary, onSecondary, next)
     }
 }
 

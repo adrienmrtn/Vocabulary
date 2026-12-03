@@ -9,7 +9,20 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.key
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTagsAsResourceId
+import com.vikstudios.bovary.ui.Palette
 import androidx.compose.ui.unit.LayoutDirection
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
@@ -60,16 +73,26 @@ class MainActivity : ComponentActivity() {
     private fun installSplash() = setTheme(R.style.Theme_Bovary)
 }
 
-/** The whole app, in the language chosen in it: mirrored for Arabic and Hebrew. */
+/**
+ * The whole app, in the language chosen in it: mirrored for Arabic and Hebrew.
+ * Edge to edge: each screen keeps its content out of the status and navigation
+ * bars; the sides are kept clear here, for a camera cutout or a navigation bar
+ * on the side. The test tags are exposed as resource ids for the UI tests.
+ */
+@OptIn(ExperimentalComposeUiApi::class)
 @Composable
 fun App() {
     val language = Translations.language
     CompositionLocalProvider(
         LocalLayoutDirection provides if (language.isRightToLeft) LayoutDirection.Rtl else LayoutDirection.Ltr,
     ) {
-        // A new language rebuilds every screen, so every text is read again.
-        key(language) {
-            RootView(onboarded = Settings.hasOnboarded.value)
+        Box(Modifier.fillMaxSize().background(Palette.cream).semantics { testTagsAsResourceId = true }
+            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) {
+            // A new language rebuilds every screen, so every text is read again. The
+            // onboarding keeps its place (OnboardingSession), the tabs theirs (Nav).
+            key(language) {
+                RootView(onboarded = Settings.hasOnboarded.value)
+            }
         }
     }
 }

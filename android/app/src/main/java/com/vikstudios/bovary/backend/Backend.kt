@@ -9,6 +9,8 @@ import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
+import androidx.credentials.exceptions.GetCredentialProviderConfigurationException
+import androidx.credentials.exceptions.GetCredentialUnsupportedException
 import androidx.credentials.exceptions.NoCredentialException
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
@@ -26,7 +28,6 @@ import io.github.jan.supabase.SupabaseClient
 import io.github.jan.supabase.auth.Auth
 import io.github.jan.supabase.auth.auth
 import io.github.jan.supabase.auth.handleDeeplinks
-import io.github.jan.supabase.auth.providers.Apple
 import io.github.jan.supabase.auth.providers.Google
 import io.github.jan.supabase.auth.providers.builtin.IDToken
 import io.github.jan.supabase.auth.status.SessionStatus
@@ -59,7 +60,7 @@ import java.util.UUID
  * catalogue and the local store.
  */
 object Backend {
-    enum class Provider { APPLE, GOOGLE }
+    enum class Provider { GOOGLE }
 
     /** The member closed the sign-in without finishing it. */
     class Cancelled : Exception()
@@ -97,7 +98,7 @@ object Backend {
     /** The generation whose server copy has been fetched and merged into the device. */
     private var mergedGeneration = -1
 
-    /** True once the member has signed in with Apple or Google. */
+    /** True once the member has signed in with Google (or, on iOS, Apple). */
     var hasAccount by mutableStateOf(false)
         private set
 
@@ -160,7 +161,7 @@ object Backend {
 
     /**
      * An anonymous account, so data can be backed up before the member signs in
-     * with Apple or Google. Needs "Anonymous sign-ins" enabled in the project.
+     * with Google. Needs "Anonymous sign-ins" enabled in the project.
      */
     private suspend fun signInAnonymously() {
         client.auth.sessionStatus.first { it !is SessionStatus.Initializing }
@@ -183,25 +184,23 @@ object Backend {
         client.auth.currentUserOrNull()?.id?.let { Subscriptions.identify(it.lowercase()) }
     }
 
-    // Apple and Google
+    // Google
 
     /**
      * Sign in with the member's own account. What the account already holds
      * is joined with what is on this device, and the result is kept on both.
      *
      * Google uses the system's account sheet (Credential Manager) and hands its
-     * identity token to Supabase. Apple opens Supabase's web sign-in and comes
-     * back through "bovary://login-callback", which must be in the project's
-     * redirect URLs.
+     * identity token to Supabase. Without the web client id, or on a phone
+     * whose Google Play services cannot show that sheet, it opens Supabase's
+     * web sign-in instead, which comes back through "bovary://login-callback"
+     * (in the project's redirect URLs). Android has no Sign in with Apple.
      */
-    suspend fun signIn(activity: Activity, provider: Provider) {
-        val name = if (provider == Provider.APPLE) "apple" else "google"
+    suspend fun signIn(activity: Activity, provider: Provider = Provider.GOOGLE) {
+        val name = when (provider) { Provider.GOOGLE -> "google" }
         Analytics.track("account_sign_in_started", mapOf("provider" to name))
         try {
-            when (provider) {
-                Provider.GOOGLE -> if (BuildConfig.GOOGLE_WEB_CLIENT_ID.isEmpty()) web(activity, Google) else google(activity)
-                Provider.APPLE -> web(activity, Apple)
-            }
+            if (BuildConfig.GOOGLE_WEB_CLIENT_ID.isEmpty()) web(activity, Google) else google(activity)
         } catch (error: Exception) {
             val cancelled = isCancellation(error)
             Analytics.track(if (cancelled) "account_sign_in_cancelled" else "account_failed",
@@ -227,7 +226,7 @@ object Backend {
     }
 
     /**
-     * Ties the purchases to an Apple or Google account, never to an anonymous
+     * Ties the purchases to a Google (or, on iOS, Apple) account, never to an anonymous
      * one. The id is the Supabase id in lower case, exactly as iOS sends it, so
      * both apps share the same RevenueCat customer.
      */
@@ -248,7 +247,16 @@ object Backend {
         } catch (error: GetCredentialCancellationException) {
             throw Cancelled()
         } catch (error: NoCredentialException) {
-            throw Cancelled()
+            // No Google account on the phone: the browser lets the member sign in anyway.
+            web(activity, Google)
+            return
+        } catch (error: GetCredentialProviderConfigurationException) {
+            // Google Play services missing or too old for the account sheet.
+            web(activity, Google)
+            return
+        } catch (error: GetCredentialUnsupportedException) {
+            web(activity, Google)
+            return
         }
         val credential = result.credential
         if (credential !is CustomCredential || credential.type != GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
@@ -321,7 +329,7 @@ object Backend {
 
     /**
      * Erase everything the member owns, on the server and on this device,
-     * with or without an Apple or Google account. Throws, and erases nothing
+     * with or without a Google account. Throws, and erases nothing
      * here, when the server could not be reached.
      */
     suspend fun deleteMyData() {

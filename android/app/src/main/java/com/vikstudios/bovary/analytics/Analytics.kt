@@ -6,7 +6,6 @@ import android.os.Build
 import android.os.LocaleList
 import android.os.PowerManager
 import android.view.accessibility.AccessibilityManager
-import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
@@ -19,8 +18,6 @@ import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.onboarding.WeeklyGoal
-import com.vikstudios.bovary.widget.WidgetSettings
-import com.vikstudios.bovary.widget.WordWidget
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -117,7 +114,6 @@ object Analytics {
     private var launched = false
 
     @Volatile private var dirty = false
-    @Volatile private var widgets: List<String>? = null
 
     private fun newId() = UUID.randomUUID().toString().lowercase()
 
@@ -126,7 +122,7 @@ object Analytics {
     /**
      * In `Application.onCreate`, before RevenueCat: the install id, the queue
      * left on disk, and the sessions. The process also starts for alarms and
-     * widgets, so the launch is only counted when the app comes to the front.
+     * the boot receiver, so the launch is only counted when the app comes to the front.
      */
     fun start(context: Context) {
         if (queue != null) return
@@ -187,7 +183,6 @@ object Analytics {
             backgroundedAt = null
             foregroundSince = now
             track("app_foreground", mapOf("away_seconds" to ((now - away) / 1000).toInt()))
-            refreshContext()
             return
         }
         if (foregroundSince != null) return
@@ -207,7 +202,6 @@ object Analytics {
             "streak" to UserStore.streak,
         ))
         openedFromNotification = false
-        refreshContext()
     }
 
     /** The app left the screen: how long it was used, then send what is waiting. */
@@ -332,25 +326,6 @@ object Analytics {
     private fun notificationStatus(context: Context): String =
         if (Notifications.allowed(context)) "authorized" else "denied"
 
-    /** The widgets on the Home Screen, which Android only tells asynchronously. */
-    private fun refreshContext() {
-        val context = app ?: return
-        scope.launch {
-            val placed = try {
-                GlanceAppWidgetManager(context).getGlanceIds(WordWidget::class.java)
-            } catch (error: Exception) {
-                if (error is CancellationException) throw error
-                return@launch
-            }
-            val kinds = placed.map { "word" }
-            val previous = widgets
-            if (previous != null && previous != kinds) {
-                track("widgets_changed", mapOf("widgets" to kinds, "before" to previous))
-            }
-            widgets = kinds
-        }
-    }
-
     /** Everything known about the install right now, in the shape `log_events` reads. */
     private fun installContext(): JsonObject {
         val context = app
@@ -382,10 +357,6 @@ object Analytics {
             "reminder_start_min" to Settings.reminderStart.value,
             "reminder_end_min" to Settings.reminderEnd.value,
             "theme" to Settings.theme.value,
-            "icon_character" to Settings.iconCharacter.value,
-            "icon_background" to Settings.iconBackground.value,
-            "widget_color" to WidgetSettings.style(Settings.widgetColor.value).name,
-            "widgets" to widgets,
             "has_account" to hasAccount,
             "auth_provider" to if (hasAccount) Prefs.string(AUTH_PROVIDER_KEY) else null,
             "is_premium" to sub.isPremium,

@@ -40,7 +40,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBackIos
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Home
@@ -72,6 +72,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.graphics.luminance
+import androidx.core.view.WindowCompat
+import androidx.compose.runtime.SideEffect
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -111,10 +116,17 @@ fun MainTabs() {
     BackHandler(enabled = Nav.sheets.isNotEmpty() || stack.isNotEmpty()) { Nav.back() }
     val activity = androidx.compose.ui.platform.LocalContext.current.findActivity()
     LaunchedEffect(Unit) { activity?.let { ReviewPrompt.maybeAsk(it) } }
+    // The word feed is drawn on its theme's colour, often a dark one: the
+    // status bar's icons turn light over it, dark everywhere else.
+    val darkGround = tab == 0 && stack.isEmpty() &&
+        AppTheme.at(Settings.theme.value).ground.luminance() < 0.5f
+    SystemBarIcons(darkContent = !darkGround)
+    val game = stack.lastOrNull() is Screen.Game
 
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         Column(Modifier.fillMaxSize()) {
-            Box(Modifier.weight(1f).fillMaxWidth()) {
+            // A game fills the screen, above the gesture bar; elsewhere the navigation bar takes that inset.
+            Box(Modifier.weight(1f).fillMaxWidth().then(if (game) Modifier.navigationBarsPadding() else Modifier)) {
                 AnimatedContent(
                     targetState = tab to stack.lastOrNull(),
                     transitionSpec = {
@@ -134,7 +146,7 @@ fun MainTabs() {
                 }
             }
             // A game fills the screen, as on iOS: the tab bar comes back with Done.
-            if (stack.lastOrNull() !is Screen.Game) NavigationBar(containerColor = Color.White, tonalElevation = 0.dp) {
+            if (!game) NavigationBar(containerColor = Color.White, tonalElevation = 0.dp) {
                 tabs.forEachIndexed { index, item ->
                     val selected = index == tab
                     NavigationBarItem(
@@ -179,17 +191,18 @@ private fun SheetPanel(entry: Nav.SheetEntry) {
     val density = LocalDensity.current
     val scrim by animateFloatAsState(if (appear.currentState) 0.35f else 0f, tween(250), label = "scrim")
     Box(Modifier.fillMaxSize()) {
-        Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = scrim))
+        Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = scrim)).semantics { contentDescription = tr("Close") }
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {
                 Nav.sheets.remove(entry)
             })
-        AnimatedVisibility(appear, Modifier.align(Alignment.BottomCenter),
+        // Never under the status bar, whatever the screen's height.
+        AnimatedVisibility(appear, Modifier.align(Alignment.BottomCenter).statusBarsPadding().padding(top = 8.dp),
             enter = slideInVertically(tween(320)) { it }, exit = fadeOut()) {
             val shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
             Column(
                 Modifier
                     .fillMaxWidth()
-                    .fillMaxHeight(0.94f)
+                    .fillMaxHeight()
                     .offset { IntOffset(0, drag.roundToInt()) }
                     .clip(shape)
                     .background(Palette.cream)
@@ -235,8 +248,8 @@ private fun SheetContent(sheet: Sheet) {
 }
 
 /**
- * The frame of a pushed screen: a back chevron, the title in the middle, room
- * for buttons on the trailing side, and the cream ground.
+ * The frame of a pushed screen, as a Material top app bar: the back arrow,
+ * the title next to it, room for buttons at the end, and the cream ground.
  */
 @Composable
 fun ScreenFrame(
@@ -247,21 +260,20 @@ fun ScreenFrame(
     content: @Composable BoxScope.() -> Unit,
 ) {
     Column(modifier.fillMaxSize().background(Palette.cream)) {
-        Row(Modifier.fillMaxWidth().statusBarsPaddingIfRoot().height(52.dp).padding(horizontal = 4.dp),
+        Row(Modifier.fillMaxWidth().statusBarsPaddingIfRoot().heightIn(min = 64.dp)
+            .padding(start = if (showBack) 4.dp else 20.dp, end = 8.dp),
             verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.width(96.dp)) {
-                if (showBack) {
-                    val label = tr("Back")
-                    IconButton(onClick = { Nav.back() }, modifier = Modifier.semantics { contentDescription = label }) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBackIos, null, tint = Palette.brandBlue, modifier = Modifier.size(20.dp))
-                    }
+            if (showBack) {
+                val label = tr("Back")
+                IconButton(onClick = { Nav.back() }, modifier = Modifier.semantics { contentDescription = label }) {
+                    Icon(Icons.AutoMirrored.Filled.ArrowBack, null, tint = Palette.ink, modifier = Modifier.size(24.dp))
                 }
+                Spacer(Modifier.width(4.dp))
             }
-            Text(tr(title), style = sans(17, FontWeight.SemiBold), color = Palette.ink, maxLines = 1,
-                overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center,
-                modifier = Modifier.weight(1f).semantics { heading() })
-            Row(Modifier.width(96.dp), horizontalArrangement = Arrangement.End, verticalAlignment = Alignment.CenterVertically,
-                content = actions)
+            Text(tr(title), style = sans(20, FontWeight.SemiBold), color = Palette.ink, maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f).padding(vertical = 8.dp).semantics { heading() })
+            Row(horizontalArrangement = Arrangement.End, verticalAlignment = Alignment.CenterVertically, content = actions)
         }
         Box(Modifier.weight(1f).fillMaxWidth(), content = content)
     }
@@ -272,8 +284,8 @@ fun ScreenFrame(
 fun ToolbarButton(title: String, enabled: Boolean = true, bold: Boolean = true, onClick: () -> Unit) {
     Text(tr(title), style = sans(17, if (bold) FontWeight.SemiBold else FontWeight.Normal),
         color = if (enabled) Palette.brandBlue else Palette.muted.copy(alpha = 0.5f), maxLines = 1,
-        modifier = Modifier.clip(RoundedCornerShape(8.dp))
-            .clickable(enabled = enabled) { onClick() }.padding(horizontal = 12.dp, vertical = 8.dp))
+        modifier = Modifier.heightIn(min = 48.dp).clip(RoundedCornerShape(24.dp))
+            .clickable(enabled = enabled) { onClick() }.padding(horizontal = 12.dp, vertical = 12.dp))
 }
 
 /** True inside a sheet, where the status bar is already out of the way. */
@@ -283,3 +295,20 @@ val LocalInSheet = staticCompositionLocalOf { false }
 @Composable
 private fun Modifier.statusBarsPaddingIfRoot(): Modifier =
     if (LocalInSheet.current) this else this.statusBarsPadding()
+
+/**
+ * Light or dark icons in the status and navigation bars. The app keeps its
+ * own light palette whatever the system theme, so the icons follow what is
+ * drawn under them, not the system.
+ */
+@Composable
+fun SystemBarIcons(darkContent: Boolean) {
+    val view = LocalView.current
+    if (view.isInEditMode) return
+    SideEffect {
+        val window = view.context.findActivity()?.window ?: return@SideEffect
+        val controller = WindowCompat.getInsetsController(window, view)
+        controller.isAppearanceLightStatusBars = darkContent
+        controller.isAppearanceLightNavigationBars = true
+    }
+}

@@ -115,19 +115,15 @@ abstract class CopyBovaryAssets : DefaultTask() {
 /**
  * Turns the iOS asset catalogue and fonts into Android resources: every
  * picture of `Assets.xcassets` as a drawable of the same name, the two
- * Alegreya fonts, and one adaptive launcher icon per character and
- * background pair (the same 56 pairs as the iOS alternate icons, plus the
- * default one).
+ * Alegreya fonts, and the adaptive launcher icon (Emma on blue, the iOS
+ * default icon). Android keeps a single icon: switching launcher icons means
+ * disabling activity aliases, which restarts the app and removes the member's
+ * shortcuts on many launchers.
  */
 abstract class CopyBovaryResources : DefaultTask() {
     @get:InputDirectory
     @get:PathSensitive(PathSensitivity.RELATIVE)
     abstract val source: DirectoryProperty
-
-    /** The widget's name and description per language, from the iOS widget. */
-    @get:InputFile
-    @get:PathSensitive(PathSensitivity.RELATIVE)
-    abstract val widgetTexts: RegularFileProperty
 
     @get:OutputDirectory
     abstract val outputDir: DirectoryProperty
@@ -154,65 +150,26 @@ abstract class CopyBovaryResources : DefaultTask() {
                 picture.copyTo(drawable.resolve("$name.$extension"))
             }
 
-        // The widget's name and description, shown in the launcher's widget list
-        // in the device's language.
-        @Suppress("UNCHECKED_CAST")
-        val texts = groovy.json.JsonSlurper().parse(widgetTexts.get().asFile) as Map<String, Map<String, String>>
-        fun escape(text: String) = text.replace("&", "&amp;").replace("<", "&lt;")
-            .replace("'", "\\'").replace("\"", "\\\"")
-        texts.forEach { (code, values) ->
-            val qualifiers = when (code) {
-                "en" -> listOf("values")
-                "pt-BR" -> listOf("values-pt-rBR", "values-pt")
-                "pt-PT" -> listOf("values-pt-rPT")
-                "he" -> listOf("values-iw")
-                else -> listOf("values-$code")
-            }
-            qualifiers.forEach { folder ->
-                out.resolve(folder).apply { mkdirs() }.resolve("widget_strings.xml").writeText(
-                    "<resources>\n" +
-                        "    <string name=\"widget_name\">${escape(values["name"].orEmpty())}</string>\n" +
-                        "    <string name=\"widget_description\">${escape(values["summary"].orEmpty())}</string>\n" +
-                        "</resources>\n"
-                )
-            }
-        }
-
-        // Keep in step with IconOptions in the app (and in Models.swift).
-        val characters = listOf("char_emma", "char_flaubert", "char_sand", "char_austen", "char_woolf",
-            "char_shelley", "char_dickinson")
-        val backgrounds = listOf("0A5CFF", "FFF8F4", "F54B40", "FAB128", "E4F06A", "762C89", "1F8A8C", "F9A8D4")
-        val icons = out.resolve("mipmap-anydpi-v26").apply { mkdirs() }
-        val vectors = out.resolve("drawable").apply { mkdirs() }
-        val colors = StringBuilder("<resources>\n")
-        backgrounds.forEachIndexed { index, hex ->
-            colors.append("    <color name=\"icon_background_$index\">#$hex</color>\n")
-        }
-        colors.append("</resources>\n")
-        out.resolve("values").apply { mkdirs() }.resolve("icon_colors.xml").writeText(colors.toString())
-        characters.forEachIndexed { index, image ->
-            // The character fills the visible part of the adaptive icon, as it fills the iOS tile.
-            vectors.resolve("icon_foreground_$index.xml").writeText(
-                """
-                <inset xmlns:android="http://schemas.android.com/apk/res/android"
-                    android:drawable="@drawable/$image"
-                    android:inset="18dp" />
-                """.trimIndent() + "\n"
-            )
-        }
-        characters.indices.forEach { character ->
-            backgrounds.indices.forEach { background ->
-                icons.resolve("ic_launcher_${character}_$background.xml").writeText(
-                    """
-                    <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-                        <background android:drawable="@color/icon_background_$background" />
-                        <foreground android:drawable="@drawable/icon_foreground_$character" />
-                        <monochrome android:drawable="@drawable/icon_foreground_$character" />
-                    </adaptive-icon>
-                    """.trimIndent() + "\n"
-                )
-            }
-        }
+        // The launcher icon: Emma on the brand blue, as IconTile(0, 0) draws it in the app.
+        out.resolve("values").apply { mkdirs() }.resolve("icon_colors.xml").writeText(
+            "<resources>\n    <color name=\"icon_background\">#0A5CFF</color>\n</resources>\n"
+        )
+        out.resolve("drawable").apply { mkdirs() }.resolve("icon_foreground.xml").writeText(
+            """
+            <inset xmlns:android="http://schemas.android.com/apk/res/android"
+                android:drawable="@drawable/char_emma"
+                android:inset="18dp" />
+            """.trimIndent() + "\n"
+        )
+        out.resolve("mipmap-anydpi-v26").apply { mkdirs() }.resolve("ic_launcher.xml").writeText(
+            """
+            <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+                <background android:drawable="@color/icon_background" />
+                <foreground android:drawable="@drawable/icon_foreground" />
+                <monochrome android:drawable="@drawable/icon_foreground" />
+            </adaptive-icon>
+            """.trimIndent() + "\n"
+        )
     }
 }
 
@@ -223,7 +180,6 @@ val copyBovaryAssets = tasks.register<CopyBovaryAssets>("copyBovaryAssets") {
 
 val copyBovaryResources = tasks.register<CopyBovaryResources>("copyBovaryResources") {
     source.set(iosFolder)
-    widgetTexts.set(rootProject.projectDir.parentFile.resolve("BovaryWidget/texts.json"))
     outputDir.set(layout.buildDirectory.dir("generated/bovary/res"))
 }
 
@@ -257,8 +213,6 @@ dependencies {
     implementation(libs.ktor.okhttp)
 
     implementation(libs.revenuecat)
-    implementation(libs.glance.appwidget)
-    implementation(libs.glance.material3)
     implementation(libs.credentials)
     implementation(libs.credentials.play)
     implementation(libs.googleid)

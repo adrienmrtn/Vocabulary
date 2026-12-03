@@ -2,6 +2,7 @@ package com.vikstudios.bovary.billing
 
 import android.content.Intent
 import android.net.Uri
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -26,6 +27,7 @@ import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
@@ -53,6 +55,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
@@ -238,23 +241,39 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
     }
 
     val discounted = offer != null && (showDiscount || (discountFirst && DiscountWindow.remaining() > 0))
+
+    /** "No thanks" on the lower price. */
+    fun decline() {
+        Analytics.track("paywall_closed", mapOf("source" to source, "paywall" to "discount", "seconds" to seconds()))
+        onContinue()
+    }
+
+    // The system back does what the visible way out does: on the main offer
+    // it is the close button (which may bring the lower price), on the lower
+    // price it is "No thanks". Never while a purchase is under way.
+    BackHandler {
+        if (busy) return@BackHandler
+        when {
+            discounted -> decline()
+            plan == null -> onContinue()
+            else -> close()
+        }
+    }
     Box(Modifier.fillMaxSize().background(Palette.cream).systemBarsPadding()) {
         AnimatedContent(discounted, transitionSpec = {
             (fadeIn(tween(450)) + scaleIn(tween(450), initialScale = 1.04f)) togetherWith fadeOut(tween(300))
         }, label = "discount") { showing ->
             if (showing && offer != null) {
-                DiscountView(offer, plan, buy = ::buy, decline = {
-                    Analytics.track("paywall_closed", mapOf("source" to source, "paywall" to "discount", "seconds" to seconds()))
-                    onContinue()
-                })
+                DiscountView(offer, plan, buy = ::buy, decline = ::decline)
             } else {
                 Column(Modifier.fillMaxSize().padding(bottom = 8.dp)) {
                     Row(Modifier.padding(horizontal = 8.dp)) {
                         val visible = canClose || plan == null
                         val label = tr("Close")
-                        Box(Modifier.size(44.dp).alpha(if (visible) 1f else 0f).semantics { contentDescription = label }
-                            .pressable(enabled = visible) { Haptics.tap(); close() }, contentAlignment = Alignment.Center) {
-                            Icon(Icons.Filled.Close, null, tint = Palette.muted, modifier = Modifier.size(20.dp))
+                        Box(Modifier.size(48.dp).alpha(if (visible) 1f else 0f).semantics { contentDescription = label }
+                            .clip(CircleShape).pressable(enabled = visible) { Haptics.tap(); close() },
+                            contentAlignment = Alignment.Center) {
+                            Icon(Icons.Filled.Close, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
                         }
                     }
                     if (plan != null) {
@@ -269,7 +288,8 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
                             Text(if (trialDays != null) tr("Free for %@ days, then %@ per %@", "$trialDays", plan.price, plan.periodName)
                                 else tr("%@ per %@", plan.price, plan.periodName),
                                 style = sans(15, FontWeight.Medium), color = Palette.ink, textAlign = TextAlign.Center)
-                            Text(tr("No commitment. Cancel anytime."), style = sans(13), color = Palette.muted, textAlign = TextAlign.Center)
+                            Text(tr("Renews automatically. Cancel anytime in Google Play."), style = sans(13), color = Palette.muted,
+                                textAlign = TextAlign.Center)
                         }
                     } else {
                         Spacer(Modifier.weight(1f))
@@ -283,7 +303,7 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
             }
         }
         if (busy) {
-            Box(Modifier.fillMaxSize().pressable(enabled = true) {}, contentAlignment = Alignment.Center) {
+            Box(Modifier.fillMaxSize().pressable(ripple = false) {}, contentAlignment = Alignment.Center) {
                 CircularProgressIndicator(color = Palette.brandBlue)
             }
         }
@@ -348,7 +368,7 @@ private fun TimelineRow(icon: ImageVector, whenText: String, title: String, deta
 private fun Footer(onRestore: () -> Unit) {
     val context = LocalContext.current
     fun open(url: String) = runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }
-    Row(Modifier.fillMaxWidth().padding(horizontal = OnboardingLayout.side).padding(top = 4.dp).heightIn(min = 40.dp),
+    Row(Modifier.fillMaxWidth().padding(horizontal = OnboardingLayout.side).padding(top = 4.dp).heightIn(min = 48.dp),
         horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
         FooterLink("Restore", onRestore)
         FooterLink("Terms & Conditions") { open(Links.TERMS) }
@@ -358,7 +378,8 @@ private fun Footer(onRestore: () -> Unit) {
 
 @Composable
 private fun FooterLink(title: String, onClick: () -> Unit) {
-    Box(Modifier.heightIn(min = 40.dp).pressable(onClick = onClick).padding(horizontal = 4.dp), contentAlignment = Alignment.Center) {
+    Box(Modifier.heightIn(min = 48.dp).clip(RoundedCornerShape(8.dp)).pressable(onClick = onClick).padding(horizontal = 6.dp),
+        contentAlignment = Alignment.Center) {
         Text(tr(title), style = sans(12), color = Palette.muted)
     }
 }
@@ -389,10 +410,10 @@ private fun DiscountView(offer: Offering, regular: Package?, buy: (Package) -> U
                 PrimaryButton("Claim my discount") { buy(item) }
                 var line = tr("Charged %@ per %@", item.price, item.periodName)
                 if (regular != null && percent != null) line += tr(" instead of %@", regular.price)
-                Text(line + tr(". Renews automatically. Cancel anytime."), style = sans(12), color = Palette.muted,
+                Text(line + tr(". Renews automatically. Cancel anytime in Google Play."), style = sans(12), color = Palette.muted,
                     textAlign = TextAlign.Center)
             }
-            Box(Modifier.fillMaxWidth().height(44.dp).alpha(if (canDecline) 1f else 0f)
+            Box(Modifier.fillMaxWidth().heightIn(min = 48.dp).alpha(if (canDecline) 1f else 0f).clip(CircleShape)
                 .pressable(enabled = canDecline) { Haptics.tap(); decline() }, contentAlignment = Alignment.Center) {
                 Text(tr("No thanks"), style = sans(16, FontWeight.SemiBold), color = Palette.muted)
             }

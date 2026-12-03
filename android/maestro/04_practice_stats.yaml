@@ -1,0 +1,59 @@
+# Practice (a quick quiz, a few answers), then Stats.
+appId: com.vikstudios.bovary
+---
+- launchApp
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Practice"
+- tapOn: "Practice"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Quick quiz"
+    timeout: 5000
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_01_practice
+- tapOn: "Start"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible:
+      id: "answer"
+    timeout: 5000
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_02_question_1
+- tapOn:
+    id: "answer"
+    index: 0
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_03_answered_1
+- repeat:
+    times: 4
+    commands:
+      - extendedWaitUntil:
+          visible:
+            id: "answer"
+          timeout: 5000
+      - waitForAnimationToEnd
+      - takeScreenshot: 04_04_question
+      - tapOn:
+          id: "answer"
+          index: 1
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_05_question_after
+- back
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_06_practice_again
+- scroll
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_07_practice_bottom
+# Stats
+- tapOn: "Stats"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_08_stats
+- scroll
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_09_stats_bottom

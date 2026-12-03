@@ -1,6 +1,5 @@
 package com.vikstudios.bovary.ui.screens
 
-import android.appwidget.AppWidgetManager
 import android.content.ComponentName
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -40,7 +39,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Catalog
-import com.vikstudios.bovary.data.IconOptions
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.Translations
@@ -53,7 +51,6 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Speaker
 import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.ChoicePill
-import com.vikstudios.bovary.ui.components.IconTile
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.SectionLabel
 import com.vikstudios.bovary.ui.components.pressable
@@ -61,61 +58,6 @@ import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
-import com.vikstudios.bovary.widget.WidgetSettings
-import com.vikstudios.bovary.widget.WidgetSync
-import com.vikstudios.bovary.widget.WordWidgetReceiver
-
-/** Character and background pickers, shared by onboarding and Profile. */
-@Composable
-fun IconPicker() {
-    val character = Settings.iconCharacter.value.coerceIn(0, IconOptions.characters.size - 1)
-    val background = Settings.iconBackground.value.coerceIn(0, IconOptions.backgrounds.size - 1)
-    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(20.dp)) {
-        IconTile(character, background, Modifier.size(132.dp).softShadow(12.dp, RoundedCornerShape(30.dp), 0.14f))
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            SectionLabel("Character")
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                IconOptions.characters.forEachIndexed { index, option ->
-                    val shape = RoundedCornerShape(14.dp)
-                    IconTile(index, background, Modifier
-                        .weight(1f)
-                        .border(if (index == character) 3.dp else 0.dp,
-                            if (index == character) Palette.brandBlue else Color.Transparent, shape)
-                        .semantics { contentDescription = tr(option.name) }
-                        .pressable {
-                            Haptics.select()
-                            Analytics.track("icon_style_changed", mapOf("character" to index, "background" to background))
-                            Settings.iconCharacter.value = index
-                            UserStore.settingsChanged()
-                        })
-                }
-            }
-            Text(tr(IconOptions.characters[character].name), style = sans(15, FontWeight.SemiBold), color = Palette.ink)
-        }
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            SectionLabel("Background")
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                IconOptions.backgrounds.forEachIndexed { index, option ->
-                    val shape = RoundedCornerShape(12.dp)
-                    Box(Modifier
-                        .weight(1f)
-                        .height(44.dp)
-                        .clip(shape)
-                        .background(Color(option.color))
-                        .border(if (index == background) 3.dp else 1.5.dp,
-                            if (index == background) Palette.brandBlue else Palette.line, shape)
-                        .semantics { contentDescription = tr("%@ background", tr(option.name)) }
-                        .pressable {
-                            Haptics.select()
-                            Analytics.track("icon_style_changed", mapOf("character" to character, "background" to index))
-                            Settings.iconBackground.value = index
-                            UserStore.settingsChanged()
-                        })
-                }
-            }
-        }
-    }
-}
 
 /**
  * The word-feed themes. On top, today's word dressed in the chosen theme: it
@@ -190,94 +132,6 @@ private fun Swatch(item: AppTheme, on: Boolean, modifier: Modifier, onClick: () 
         }
         Text(tr(item.name), style = sans(13, if (on) FontWeight.Bold else FontWeight.Medium),
             color = if (on) Palette.ink else Palette.muted, maxLines = 1)
-    }
-}
-
-/** The small widget as it will look on the Home Screen. */
-@Composable
-fun WidgetPreview(color: Int) {
-    val style = WidgetSettings.style(color)
-    val word = Catalog.featured
-    val shape = RoundedCornerShape(26.dp)
-    Column(
-        Modifier
-            .size(158.dp)
-            .softShadow(12.dp, shape, 0.14f)
-            .clip(shape)
-            .background(style.background)
-            .border(1.5.dp, Palette.line, shape)
-            .padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(6.dp),
-    ) {
-        Text(tr("WORD OF THE DAY"), style = sans(10, FontWeight.Bold).copy(letterSpacing = 1.sp),
-            color = style.text.copy(alpha = 0.8f))
-        Text(word.text, style = serif(24), color = style.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
-        Text(word.definition, style = sans(13), color = style.text, maxLines = 4, overflow = TextOverflow.Ellipsis)
-    }
-}
-
-/** The preview and the row of colours, shared by onboarding and Profile. */
-@Composable
-fun WidgetColorPicker() {
-    val context = LocalContext.current
-    val chosen = Settings.widgetColor.value
-    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(20.dp)) {
-        WidgetPreview(chosen)
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            SectionLabel("Widget color")
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                WidgetSettings.colors.forEachIndexed { index, style ->
-                    val shape = RoundedCornerShape(12.dp)
-                    Box(Modifier
-                        .weight(1f)
-                        .height(44.dp)
-                        .clip(shape)
-                        .background(style.background)
-                        .border(if (index == chosen) 3.dp else 1.5.dp,
-                            if (index == chosen) Palette.brandBlue else Palette.line, shape)
-                        .semantics { contentDescription = tr(style.name) }
-                        .pressable {
-                            Haptics.select()
-                            Analytics.track("widget_color_changed", mapOf("color" to style.name))
-                            Settings.widgetColor.value = index
-                            WidgetSync.refresh(context)
-                        })
-                }
-            }
-        }
-    }
-}
-
-/**
- * How to put the widget on the Home Screen. Where the launcher allows it, a
- * button asks it to place the widget directly.
- */
-@Composable
-fun WidgetSteps() {
-    val context = LocalContext.current
-    val manager = AppWidgetManager.getInstance(context)
-    val canPin = manager?.isRequestPinAppWidgetSupported == true
-    val steps = listOf(
-        "Touch and hold an empty area of your Home Screen",
-        "Tap Widgets",
-        "Find Bovary, then touch and hold the widget to place it",
-    )
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        SectionLabel("Add it to your Home Screen")
-        steps.forEachIndexed { index, step ->
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Box(Modifier.size(26.dp).clip(CircleShape).background(Palette.brandBlue), contentAlignment = Alignment.Center) {
-                    Text("${index + 1}", style = sans(14, FontWeight.Bold), color = Color.White)
-                }
-                Text(tr(step), style = sans(16), color = Palette.ink, modifier = Modifier.weight(1f).padding(top = 2.dp))
-            }
-        }
-        if (canPin) {
-            Spacer(Modifier.height(4.dp))
-            PrimaryButton("Add to Home Screen") {
-                manager.requestPinAppWidget(ComponentName(context, WordWidgetReceiver::class.java), null, null)
-            }
-        }
     }
 }
 

@@ -46,6 +46,18 @@ object Subscriptions {
     /** Identifier of the offering shown once when the main paywall is closed. */
     const val DISCOUNT_OFFERING = "discount"
 
+    /** The subscription's product id in Google Play Console. */
+    const val PLAY_PRODUCT = "bovary_premium"
+
+    /**
+     * Google Play's page for this subscription, where it is changed or cancelled.
+     * RevenueCat names Play products "<subscription>:<base plan>"; the page wants the first part.
+     */
+    fun manageUrl(packageName: String): String {
+        val active = Analytics.subscription.product?.substringBefore(':')?.takeIf { it.isNotBlank() }
+        return "https://play.google.com/store/account/subscriptions?package=$packageName&sku=${active ?: PLAY_PRODUCT}"
+    }
+
     sealed interface Outcome {
         data object Purchased : Outcome
         data object Cancelled : Outcome

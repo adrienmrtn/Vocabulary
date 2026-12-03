@@ -75,7 +75,7 @@ never counted twice. Differences with iOS:
   apart); `device.installer` is the installing package. `device.font_scale`
   replaces `text_size`, `voiceover` means TalkBack, and `sdk` is added.
 - `app_launch` and `first_open` are counted when the app first comes to the
-  front, not when Android starts the process for an alarm or the widget.
+  front, not when Android starts the process for an alarm or after a restart.
 - The bookmark puts a word in a collection the member picks: `saved_added` and
   `saved_removed` carry that collection's name. `collection_renamed` exists
   only here. `restore_started/finished` are also sent from Settings
@@ -84,12 +84,35 @@ never counted twice. Differences with iOS:
 - The rating prompt is Google Play's, asked from the tabs, not in the
   onboarding: `rating_prompt_result` carries `available` and `completed`, since
   Play never says whether it was shown. The onboarding has no rating page.
-- `widgets` lists one `word` per widget placed (Android does not give a family).
+- No `widgets`, `widget_color`, `icon_character` or `icon_background`, and no
+  `widget_color_changed`, `widgets_changed`, `icon_style_changed` or
+  `app_icon_applied`: the Android app has no widget and keeps a single app icon.
+- The onboarding no longer sets the reminders: `notification_permission` from
+  the onboarding carries `asked` (the system's request was shown) and
+  `skipped` ("Not now"); from Reminders it carries `source: reminders`.
 - "Delete my data" also forgets the queue and the install id; the app goes on
   with a new id, and `account_deleted` is its first event.
 - Not on Android: Apple Search Ads attribution (`asa-attribution`, the AdServices
   token) and RevenueCat's AdServices collection. RevenueCat still receives the
   attributes `install_id` and `supabase_user_id`.
+
+## Android conventions
+
+The app was ported from iOS; these are the places where it deliberately
+differs:
+
+- Sign-in is Google only (Credential Manager, or the web sign-in through
+  `bovary://login-callback` when Play services cannot show the account sheet).
+- No Home Screen widget and no alternate app icons: switching launcher icons
+  needs activity aliases, which restarts the app and removes the member's
+  shortcuts on many launchers. The launcher icon is Emma on blue.
+- The notifications page of the onboarding only asks for the permission
+  (Android 13 and later) with "Not now"; the system is asked once, and
+  Profile → Reminders explains how to turn notifications on afterwards. Word
+  alarms are inexact (`setAndAllowWhileIdle`), so no exact-alarm permission.
+- System back goes back one page in the onboarding, closes sheets, and on the
+  offer does what its close button does.
+- "Manage subscription" opens Google Play's page for the subscription.
 
 ## Texts
 
