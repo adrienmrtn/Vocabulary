@@ -2,7 +2,13 @@ package com.vikstudios.bovary
 
 import android.app.Application
 import com.vikstudios.bovary.backend.Backend
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.ProcessLifecycleOwner
+import androidx.lifecycle.lifecycleScope
 import com.vikstudios.bovary.billing.DiscountWindow
+import com.vikstudios.bovary.billing.Subscriptions
+import kotlinx.coroutines.launch
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.ReviewStore
@@ -27,6 +33,13 @@ class BovaryApplication : Application() {
         ReviewStore.load()
         DiscountWindow.load()
         Speaker.init(this)
+        Subscriptions.start(this)
         Backend.start()
+        // The plans and the member's status, again each time the app comes to the front.
+        ProcessLifecycleOwner.get().lifecycle.addObserver(object : DefaultLifecycleObserver {
+            override fun onStart(owner: LifecycleOwner) {
+                owner.lifecycleScope.launch { Subscriptions.refresh() }
+            }
+        })
     }
 }

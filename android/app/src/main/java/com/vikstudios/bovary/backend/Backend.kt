@@ -120,6 +120,9 @@ object Backend {
         scope.launch {
             refreshCatalog()
             sync()
+            // Purchases follow the account, from one device to the next.
+            refreshAccount()
+            if (hasAccount) Subscriptions.logIn(client.auth.currentUserOrNull()?.id)
         }
     }
 
