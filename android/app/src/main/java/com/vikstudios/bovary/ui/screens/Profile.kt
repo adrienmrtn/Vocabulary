@@ -131,14 +131,15 @@ fun ProfileView() {
         Column(Modifier.rise(0.08), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             tiles.chunked(2).forEach { pair ->
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    // A tile alone on its row takes the whole row, rather than leaving a hole.
                     pair.forEach { (title, image, screen) ->
                         Column(Modifier.weight(1f).card().pressable { Nav.push(screen) }) {
                             FillImage(image, Modifier.fillMaxWidth().height(124.dp))
-                            Text(tr(title), style = serif(18), color = Palette.ink, maxLines = 2, minLines = 2,
+                            Text(tr(title), style = serif(18), color = Palette.ink, maxLines = 2,
+                                minLines = if (pair.size == 1) 1 else 2,
                                 overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(12.dp))
                         }
                     }
-                    if (pair.size == 1) Spacer(Modifier.weight(1f))
                 }
             }
         }

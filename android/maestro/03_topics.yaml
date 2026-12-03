@@ -38,7 +38,9 @@ appId: com.vikstudios.bovary
 - takeScreenshot: 03_04_locked_offer
 - runFlow: common/close_offer.yaml
 - waitForAnimationToEnd
-- assertVisible: "Explore topics"
+# Back on the topics, where the list was left.
+- assertVisible: "Science"
+- assertNotVisible: "Restore"
 # The shortcuts at the top
 - scrollUntilVisible:
     element: "Favorites"

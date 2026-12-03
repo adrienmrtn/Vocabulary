@@ -180,6 +180,7 @@ appId: com.vikstudios.bovary
     visible: "Which theme would you like to start with\\?.*"
     timeout: 10000
 - assertNotVisible: "Which icon style do you like the most\\?.*"
+- tapOn: "Night"
 - runFlow: common/anr.yaml
 - takeScreenshot: 01_17_theme
 - tapOn: "Continue"
