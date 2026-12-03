@@ -1,0 +1,53 @@
+"""Turns the App Store screenshots that render.js draws in fastlane/screenshots
+into Google Play phone screenshots, in fastlane/metadata/android/<locale>/
+images/phoneScreenshots, where fastlane's upload_to_play_store looks for them.
+
+Google Play refuses an image more than twice as tall as it is wide. Each
+1290 x 2796 frame is therefore widened to 1398 x 2796: the frame is left as it
+is and both sides are filled with its own background colour."""
+import pathlib
+import shutil
+
+from PIL import Image
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SOURCE = ROOT / "fastlane" / "screenshots"
+TARGET = ROOT / "fastlane" / "metadata" / "android"
+
+# App Store Connect locale -> Google Play locale (the folders of fastlane/metadata/android)
+LOCALES = {
+    "ar-SA": "ar", "cs": "cs-CZ", "da": "da-DK", "de-DE": "de-DE", "el": "el-GR",
+    "en-US": "en-US", "es-ES": "es-ES", "fi": "fi-FI", "fr-FR": "fr-FR", "he": "iw-IL",
+    "hr": "hr", "hu": "hu-HU", "it": "it-IT", "ja": "ja-JP", "nl-NL": "nl-NL",
+    "no": "no-NO", "pl": "pl-PL", "pt-BR": "pt-BR", "pt-PT": "pt-PT", "ro": "ro",
+    "ru": "ru-RU", "sk": "sk", "sl-SI": "sl", "sv": "sv-SE", "tr": "tr-TR",
+}
+
+
+def background(image):
+    """The median colour of the two outer columns on each side."""
+    width, height = image.size
+    edge = [image.getpixel((x, y)) for y in range(0, height, 4) for x in (0, 1, width - 2, width - 1)]
+    return tuple(sorted(pixel[k] for pixel in edge)[len(edge) // 2] for k in range(3))
+
+
+missing = []
+for store, play in LOCALES.items():
+    shots = sorted((SOURCE / store).glob("*.png"))
+    if not shots:
+        missing.append(store)
+        continue
+    out = TARGET / play / "images" / "phoneScreenshots"
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True)
+    for number, shot in enumerate(shots, 1):
+        image = Image.open(shot).convert("RGB")
+        width, height = image.size
+        canvas_width = max(width, -(-height // 2))
+        canvas = Image.new("RGB", (canvas_width, height), background(image))
+        canvas.paste(image, ((canvas_width - width) // 2, 0))
+        canvas.save(out / f"{number}_{play}.png", optimize=True)
+    print(store, "->", play, len(shots))
+
+if missing:
+    raise SystemExit("No screenshots for " + ", ".join(missing))
