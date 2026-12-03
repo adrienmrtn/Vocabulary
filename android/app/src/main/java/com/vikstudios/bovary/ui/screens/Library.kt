@@ -424,8 +424,9 @@ fun OwnWordsScreen() {
 fun AddWordSheet() {
     var word by remember { mutableStateOf("") }
     var definition by remember { mutableStateOf("") }
-    var part by remember { mutableStateOf("n.") }
-    val parts = listOf("n.", "v.", "adj.", "adv.")
+    // In the abbreviations of the chosen language, as the catalogue writes them.
+    val parts = listOf("n.", "v.", "adj.", "adv.").map { tr(it) }
+    var part by remember { mutableStateOf(parts[0]) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
     ScreenFrame("Add a word", showBack = false, actions = {
@@ -452,7 +453,7 @@ fun AddWordSheet() {
                         colors = SegmentedButtonDefaults.colors(activeContainerColor = Palette.blueTint,
                             activeContentColor = Palette.brandBlue, activeBorderColor = Palette.brandBlue,
                             inactiveContainerColor = Color.White),
-                        icon = {}) { Text(tr(item)) }
+                        icon = {}) { Text(item) }
                 }
             }
         }

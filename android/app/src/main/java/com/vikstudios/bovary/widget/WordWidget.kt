@@ -26,14 +26,15 @@ import androidx.glance.text.TextStyle
 import androidx.glance.unit.ColorProvider
 import com.vikstudios.bovary.MainActivity
 import com.vikstudios.bovary.data.Catalog
+import com.vikstudios.bovary.data.FeedFilter
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
 import java.time.LocalDate
 
 /**
- * The word of the day on the Home Screen, as the iOS widget: the same word on
- * the same day, in the language and colour chosen in the app.
+ * The word of the day on the Home Screen: the first word of today's feed, in
+ * the language and colour chosen in the app.
  */
 class WordWidget : GlanceAppWidget() {
     override val sizeMode = SizeMode.Exact
@@ -77,9 +78,12 @@ object DayWord {
         if (count <= 0) 0 else (((date.toEpochDay() + ERA_OFFSET) * 20) % count).toInt()
 
     fun today(context: Context, date: LocalDate = LocalDate.now()): Entry {
-        // The bundled words of the chosen language, as the iOS widget carries its own copy.
-        val words = Catalog.bundled(context, Translations.language).ifEmpty { listOf(Catalog.fallback) }
-        val word = words[index(date, words.size)]
+        // The first word of today's feed, so the widget and the app agree. The
+        // iOS rule over the bundled words stays as the fallback.
+        val word = runCatching { FeedFilter.everything.words().firstOrNull() }.getOrNull() ?: run {
+            val words = Catalog.bundled(context, Translations.language).ifEmpty { listOf(Catalog.fallback) }
+            words[index(date, words.size)]
+        }
         return Entry(word.text, word.definition)
     }
 }
