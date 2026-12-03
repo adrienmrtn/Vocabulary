@@ -122,7 +122,7 @@ object Backend {
             sync()
             // Purchases follow the account, from one device to the next.
             refreshAccount()
-            if (hasAccount) Subscriptions.logIn(client.auth.currentUserOrNull()?.id)
+            linkPurchases()
         }
     }
 
@@ -201,8 +201,19 @@ object Backend {
         // ids, this account can keep them too.
         UserStore.renewIdentifiers()
         Prefs.putBool(UNSAVED_KEY, false)
-        Subscriptions.logIn(client.auth.currentUserOrNull()?.id)
+        linkPurchases()
         sync()
+    }
+
+    /**
+     * Ties the purchases to an Apple or Google account, never to an anonymous
+     * one. The id is the Supabase id in lower case, exactly as iOS sends it, so
+     * both apps share the same RevenueCat customer.
+     */
+    private suspend fun linkPurchases() {
+        val user = client.auth.currentUserOrNull() ?: return
+        if (user.isAnonymous == true) return
+        Subscriptions.logIn(user.id.lowercase())
     }
 
     private suspend fun google(activity: Activity) {
@@ -295,14 +306,14 @@ object Backend {
         // Nothing started before this point may push or adopt afterwards.
         pending?.cancel()
         generation += 1
-        val hadAccount = hasAccount
         if (client.auth.currentSessionOrNull() != null) {
             client.postgrest.rpc("delete_account")
             runCatching { client.auth.signOut() }
             signedIn = false
             refreshAccount()
         }
-        if (hadAccount) Subscriptions.logOut()
+        // Back to an anonymous RevenueCat user, as on iOS (nothing happens if it already is one).
+        Subscriptions.logOut()
         // With no session, nothing was ever backed up from this install.
         UserStore.wipe()
         signInAnonymously()
