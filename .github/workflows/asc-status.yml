@@ -1,4 +1,4 @@
-name: App Store Connect status
+name: Store status
 
 # Reads what App Store Connect holds for the app (version, build, texts,
 # screenshots, subscriptions) and prints it in the log. Nothing is changed,
@@ -38,6 +38,11 @@ jobs:
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+      - name: Read Google Play
+        continue-on-error: true
+        run: bundle exec ruby fastlane/play_status.rb
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
       - name: Read App Store Connect
         run: bundle exec ruby fastlane/asc_status.rb
         env:
