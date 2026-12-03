@@ -53,6 +53,44 @@ from `fastlane/metadata/android`, written by `tools/play_metadata.py`.
 Google Play requires the very first bundle of a new app to be uploaded by hand
 in Play Console; the workflow takes over from the second one.
 
+## Analytics
+
+`app/src/main/java/com/vikstudios/bovary/analytics/Analytics.kt` sends the same
+events as the iOS app, with the same names and details, to the same database
+function `log_events` (see the table in the root README, section Analytics,
+which comes with the iOS analytics, and
+`supabase/migrations/20261202170000_analytics.sql`).
+Events wait in a queue on disk (`analytics_queue.json`) and leave in batches
+of at most 200: every twenty seconds, as soon as twenty-five wait, and when the
+app goes to the background. A batch leaves the queue only once the server took
+it; the server ignores an `event_id` it already has, so a batch sent again is
+never counted twice. Differences with iOS:
+
+- The install id lives in the app's preferences. Android has no Keychain:
+  `is_reinstall` is true only when Android's backup brings an id back, which a
+  marker in `noBackupFilesDir` reveals (the manifest has `allowBackup="false"`
+  today, so it stays false). No `idfv`.
+- `platform` is `android`, at the top of the install and in `device`.
+  `device.channel` is `debug` or `play` (internal testing cannot be told
+  apart); `device.installer` is the installing package. `device.font_scale`
+  replaces `text_size`, `voiceover` means TalkBack, and `sdk` is added.
+- `app_launch` and `first_open` are counted when the app first comes to the
+  front, not when Android starts the process for an alarm or the widget.
+- The bookmark puts a word in a collection the member picks: `saved_added` and
+  `saved_removed` carry that collection's name. `collection_renamed` exists
+  only here. `restore_started/finished` are also sent from Settings
+  (`source: settings`); the offer's other sources are `topic` and
+  `locked_topic` (no `banner`).
+- The rating prompt is Google Play's, asked from the tabs, not in the
+  onboarding: `rating_prompt_result` carries `available` and `completed`, since
+  Play never says whether it was shown. The onboarding has no rating page.
+- `widgets` lists one `word` per widget placed (Android does not give a family).
+- "Delete my data" also forgets the queue and the install id; the app goes on
+  with a new id, and `account_deleted` is its first event.
+- Not on Android: Apple Search Ads attribution (`asa-attribution`, the AdServices
+  token) and RevenueCat's AdServices collection. RevenueCat still receives the
+  attributes `install_id` and `supabase_user_id`.
+
 ## Texts
 
 Every visible text goes through `tr()` and lives in the 24

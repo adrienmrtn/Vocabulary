@@ -14,6 +14,7 @@ import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.vikstudios.bovary.BovaryApplication
 import com.vikstudios.bovary.BuildConfig
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.LanguageStore
@@ -44,6 +45,8 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import java.security.MessageDigest
@@ -161,17 +164,23 @@ object Backend {
      */
     private suspend fun signInAnonymously() {
         client.auth.sessionStatus.first { it !is SessionStatus.Initializing }
-        if (client.auth.currentSessionOrNull() != null) {
+        if (client.auth.currentSessionOrNull() == null) {
+            signedIn = try {
+                client.auth.signInAnonymously()
+                true
+            } catch (error: Exception) {
+                if (error is CancellationException) throw error
+                false
+            }
+        } else {
             signedIn = true
-            return
         }
-        signedIn = try {
-            client.auth.signInAnonymously()
-            true
-        } catch (error: Exception) {
-            if (error is CancellationException) throw error
-            false
-        }
+        identifyPurchases()
+    }
+
+    /** RevenueCat's webhook finds the Supabase account by this attribute, anonymous or not, as on iOS. */
+    private fun identifyPurchases() {
+        client.auth.currentUserOrNull()?.id?.let { Subscriptions.identify(it.lowercase()) }
     }
 
     // Apple and Google
@@ -186,10 +195,20 @@ object Backend {
      * redirect URLs.
      */
     suspend fun signIn(activity: Activity, provider: Provider) {
-        when (provider) {
-            Provider.GOOGLE -> if (BuildConfig.GOOGLE_WEB_CLIENT_ID.isEmpty()) web(activity, Google) else google(activity)
-            Provider.APPLE -> web(activity, Apple)
+        val name = if (provider == Provider.APPLE) "apple" else "google"
+        Analytics.track("account_sign_in_started", mapOf("provider" to name))
+        try {
+            when (provider) {
+                Provider.GOOGLE -> if (BuildConfig.GOOGLE_WEB_CLIENT_ID.isEmpty()) web(activity, Google) else google(activity)
+                Provider.APPLE -> web(activity, Apple)
+            }
+        } catch (error: Exception) {
+            val cancelled = isCancellation(error)
+            Analytics.track(if (cancelled) "account_sign_in_cancelled" else "account_failed",
+                mapOf("provider" to name, "error" to if (cancelled) null else error.toString()))
+            throw error
         }
+        Prefs.putString(Analytics.AUTH_PROVIDER_KEY, name)
         // Another account from here on: its copy has to be fetched and merged
         // before anything is pushed to it.
         pending?.cancel()
@@ -201,6 +220,8 @@ object Backend {
         // ids, this account can keep them too.
         UserStore.renewIdentifiers()
         Prefs.putBool(UNSAVED_KEY, false)
+        identifyPurchases()
+        Analytics.track("account_connected", mapOf("provider" to name))
         linkPurchases()
         sync()
     }
@@ -284,6 +305,7 @@ object Backend {
         runCatching { client.auth.signOut() }
         signedIn = false
         refreshAccount()
+        Analytics.track("account_signed_out")
         Subscriptions.logOut()
         UserStore.renewIdentifiers()
         signInAnonymously()
@@ -306,17 +328,38 @@ object Backend {
         // Nothing started before this point may push or adopt afterwards.
         pending?.cancel()
         generation += 1
+        val hadAccount = hasAccount
         if (client.auth.currentSessionOrNull() != null) {
             client.postgrest.rpc("delete_account")
             runCatching { client.auth.signOut() }
             signedIn = false
             refreshAccount()
         }
-        // Back to an anonymous RevenueCat user, as on iOS (nothing happens if it already is one).
+        // The server erased what was collected about this install: the events
+        // still waiting and the install id go too, and a fresh id takes over.
+        Analytics.forget()
+        Analytics.track("account_deleted", mapOf("had_account" to hadAccount))
+        // Back to an anonymous RevenueCat user, as on iOS (nothing happens if it
+        // already is one), which carries the new install id.
         Subscriptions.logOut()
         // With no session, nothing was ever backed up from this install.
         UserStore.wipe()
         signInAnonymously()
+    }
+
+    /**
+     * Sends a batch of events and the install's description to `log_events`.
+     * Works with the publishable key alone, signed in or not.
+     */
+    suspend fun logEvents(install: JsonObject, events: List<JsonObject>): Boolean = try {
+        client.postgrest.rpc("log_events", buildJsonObject {
+            put("p_install", install)
+            put("p_events", JsonArray(events))
+        })
+        true
+    } catch (error: Exception) {
+        if (error is CancellationException) throw error
+        false
     }
 
     /** Fetch the server's copy, join it with the device's, keep the result here, and say whether that worked. */

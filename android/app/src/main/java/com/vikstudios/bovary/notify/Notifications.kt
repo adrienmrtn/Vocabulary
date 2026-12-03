@@ -38,6 +38,9 @@ object Notifications {
     const val ACTION_TRIAL = "com.vikstudios.bovary.TRIAL"
     const val EXTRA_SERIAL = "serial"
     const val EXTRA_SLOT = "slot"
+    /** On the intent a notification opens: which notification ("word-3", "trial") and its word, for the analytics. */
+    const val EXTRA_NOTIFICATION = "notification"
+    const val EXTRA_LEMMA = "lemma"
 
     fun allowed(context: Context): Boolean = NotificationManagerCompat.from(context).areNotificationsEnabled()
 
@@ -98,9 +101,14 @@ object Notifications {
         setTrialAlarm(context)
     }
 
-    private fun openApp(context: Context): PendingIntent = PendingIntent.getActivity(context, 0,
-        Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP),
-        PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+    /** Opens the app; each notification has its own request code, so it keeps its own word. */
+    private fun openApp(context: Context, request: Int, id: String, lemma: String? = null): PendingIntent =
+        PendingIntent.getActivity(context, request,
+            Intent(context, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                .putExtra(EXTRA_NOTIFICATION, id)
+                .apply { if (lemma != null) putExtra(EXTRA_LEMMA, lemma) },
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
 
     @android.annotation.SuppressLint("MissingPermission")
     internal fun showWord(context: Context, serial: Long, slot: Int) {
@@ -113,7 +121,7 @@ object Notifications {
             .setContentTitle(word.text.replaceFirstChar { it.uppercase() })
             .setContentText(word.definition)
             .setStyle(NotificationCompat.BigTextStyle().bigText(word.definition))
-            .setContentIntent(openApp(context))
+            .setContentIntent(openApp(context, 100 + slot, "word-$slot", word.text))
             .setAutoCancel(true)
             .setSilent(slot != 0)
             .build()
@@ -132,7 +140,7 @@ object Notifications {
             .setContentTitle(tr("Your free trial ends tomorrow"))
             .setContentText(body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))
-            .setContentIntent(openApp(context))
+            .setContentIntent(openApp(context, 200, "trial"))
             .setAutoCancel(true)
             .build()
         NotificationManagerCompat.from(context).notify(TRIAL_ID, notification)

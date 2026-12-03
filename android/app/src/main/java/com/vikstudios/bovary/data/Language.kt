@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.vikstudios.bovary.analytics.Analytics
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonPrimitive
@@ -181,6 +182,8 @@ object LanguageStore {
         val voice = Prefs.string("voiceLanguage")
         if (voice?.startsWith(new.code) != true) Prefs.putString("voiceLanguage", new.defaultVoice)
         if (new == Translations.language) return
+        Analytics.track("language_changed", mapOf("to" to new.code, "from" to Translations.language.code,
+            "device_language" to AppLanguage.device().code))
         Translations.load(new)
         Catalog.reload()
         listeners.forEach { it(new) }

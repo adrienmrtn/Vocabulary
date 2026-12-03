@@ -60,6 +60,7 @@ import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
@@ -86,7 +87,10 @@ import java.time.Instant
 
 @Composable
 fun ThemesScreen() {
-    LaunchedEffect(Unit) { Haptics.page() }
+    LaunchedEffect(Unit) {
+        Haptics.page()
+        Analytics.screen("themes")
+    }
     ScreenFrame("Themes") {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -105,7 +109,11 @@ fun WordRow(word: Word, modifier: Modifier = Modifier, caption: String? = null) 
     val liked = UserStore.isFavorite(word.text)
     Row(modifier.fillMaxWidth().card().padding(start = 16.dp, end = 6.dp, top = 12.dp, bottom = 12.dp),
         verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-        Column(Modifier.weight(1f).pressable { Haptics.tap(); Nav.present(Sheet.WordDetail(word)) },
+        Column(Modifier.weight(1f).pressable {
+            Haptics.tap()
+            Nav.present(Sheet.WordDetail(word))
+            Analytics.track("word_detail_opened", mapOf("lemma" to word.text, "source" to Analytics.currentScreen))
+        },
             verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(word.text, style = serif(22), color = Palette.ink)
             Text(word.definition, style = sans(15), color = Palette.ink)
@@ -141,7 +149,10 @@ fun ListScreen(
     actions: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit = {},
     content: LazyListScope.() -> Unit,
 ) {
-    LaunchedEffect(Unit) { Haptics.page() }
+    LaunchedEffect(Unit) {
+        Haptics.page()
+        Analytics.screen("list: $title", mapOf("empty" to isEmpty))
+    }
     ScreenFrame(title, actions = actions) {
         if (isEmpty) {
             Text(tr(emptyMessage), style = serif(20, bold = false), color = Palette.muted, textAlign = TextAlign.Center,

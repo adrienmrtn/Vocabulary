@@ -227,7 +227,8 @@ private fun SheetContent(sheet: Sheet) {
     when (sheet) {
         is Sheet.WordDetail -> WordDetailView(sheet.word)
         is Sheet.SaveToCollection -> SaveToCollectionSheet(sheet.lemma)
-        is Sheet.Offer -> OfferView(onContinue = { Nav.dismiss(sheet) }, discountFirst = sheet.discountFirst)
+        is Sheet.Offer -> OfferView(onContinue = { Nav.dismiss(sheet) }, discountFirst = sheet.discountFirst,
+            source = sheet.source)
         Sheet.FeedOptions -> FeedSheet()
         Sheet.AddWord -> AddWordSheet()
     }

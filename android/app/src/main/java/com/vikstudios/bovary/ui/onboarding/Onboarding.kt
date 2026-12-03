@@ -45,9 +45,13 @@ import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.billing.OfferView
 import com.vikstudios.bovary.billing.Subscriptions
+import com.vikstudios.bovary.data.AppLanguage
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.AppIcon
@@ -62,6 +66,7 @@ import com.vikstudios.bovary.ui.screens.IconPicker
 import com.vikstudios.bovary.ui.screens.ThemeGrid
 import com.vikstudios.bovary.ui.screens.WidgetColorPicker
 import com.vikstudios.bovary.ui.screens.WidgetSteps
+import com.vikstudios.bovary.widget.WidgetSettings
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -105,6 +110,37 @@ sealed interface OnboardingStep {
 
     /** A page that only plays and moves on: going back does not stop on it. */
     val isInterlude: Boolean get() = this == Loading
+
+    /** The page's name in the analytics, as on iOS: the question for a question, the title for a message. */
+    val analyticsName: String
+        get() = when (this) {
+            Welcome -> "welcome"
+            Language -> "language"
+            is Choice -> key
+            is Message -> title
+            Name -> "name"
+            Hello -> "hello"
+            WeeklyGoal -> "weekly_goal"
+            Yearly -> "yearly"
+            Daily -> "daily"
+            Streak -> "streak"
+            Notifications -> "notifications"
+            Icon -> "icon"
+            Theme -> "theme"
+            Offer -> "offer"
+            Widgets -> "widgets"
+            WidgetColor -> "widget_color"
+            Growth -> "growth"
+            Languages -> "languages"
+            Benefits -> "benefits"
+            is Manifesto -> "manifesto_${part + 1}"
+            Gift -> "gift"
+            Reminder -> "trial_reminder"
+            Splash -> "splash"
+            Loading -> "loading"
+            Profile -> "profile"
+            Account -> "account"
+        }
 
     companion object {
         fun single(title: String, options: List<String>, subtitle: String? = null) =
@@ -231,12 +267,50 @@ fun OnboardingView(onFinish: () -> Unit) {
     val keyboard = LocalSoftwareKeyboardController.current
     val focus = LocalFocusManager.current
     val scope = rememberCoroutineScope()
+    // For the analytics: when the onboarding and the page on screen began, and the last page recorded.
+    var startedAt by rememberSaveable { mutableLongStateOf(0L) }
+    var pageShownAt by rememberSaveable { mutableLongStateOf(0L) }
+    var loggedIndex by rememberSaveable { mutableIntStateOf(-1) }
 
     LaunchedEffect(Unit) {
         if (launching) {
             delay(1900)
             launching = false
         }
+    }
+
+    // Records the page now on screen, and how long the one before it stayed.
+    LaunchedEffect(index, launching) {
+        if (launching || index == loggedIndex) return@LaunchedEffect
+        val now = System.currentTimeMillis()
+        val previous = loggedIndex.takeIf { it in steps.indices }
+        if (previous == null && startedAt == 0L) startedAt = now
+        val details = mutableMapOf<String, Any?>(
+            "step" to steps[index].analyticsName,
+            "index" to index,
+            "total" to steps.size,
+        )
+        if (previous != null) {
+            details["prev_step"] = steps[previous].analyticsName
+            details["prev_index"] = previous
+            details["prev_seconds"] = Math.round((now - pageShownAt) / 100.0) / 10.0
+            details["direction"] = if (previous < index) "forward" else "back"
+        }
+        pageShownAt = now
+        loggedIndex = index
+        Analytics.setScreen("onboarding")
+        Analytics.track("onboarding_step", details)
+    }
+
+    /** Records an answer, under the question's own name. */
+    fun logAnswer(question: String, chosen: List<String>, extra: Map<String, Any?> = emptyMap()) {
+        Analytics.track("onboarding_answer", mapOf(
+            "question" to question,
+            "answers" to chosen,
+            "answer" to chosen.joinToString(", "),
+            "index" to index,
+            "seconds" to Math.round((System.currentTimeMillis() - pageShownAt) / 100.0) / 10.0,
+        ) + extra)
     }
 
     fun settled(): Boolean {
@@ -255,10 +329,31 @@ fun OnboardingView(onFinish: () -> Unit) {
                 val chosen = (answers[index] ?: emptySet()).sorted().mapNotNull {
                     if (it < step.options.size) step.options[it] else step.noneOption
                 }
-                if (chosen.isNotEmpty()) UserStore.setOnboarding(step.key, chosen)
+                if (chosen.isNotEmpty()) {
+                    UserStore.setOnboarding(step.key, chosen)
+                    logAnswer(step.key, chosen, mapOf("multiple" to step.multiple, "options" to step.options.size))
+                }
             }
-            OnboardingStep.Name -> if (validName) UserStore.setName(name)
-            OnboardingStep.WeeklyGoal -> UserStore.setOnboarding(WeeklyGoal.QUESTION, listOf("$weekly"))
+            OnboardingStep.Name -> if (validName) {
+                UserStore.setName(name)
+                Analytics.track("onboarding_name", mapOf("length" to name.trim().length))
+            }
+            OnboardingStep.WeeklyGoal -> {
+                UserStore.setOnboarding(WeeklyGoal.QUESTION, listOf("$weekly"))
+                logAnswer(WeeklyGoal.QUESTION, listOf("$weekly"))
+            }
+            OnboardingStep.Language -> logAnswer("Which language do you want to enrich?", listOf(Translations.language.code),
+                mapOf("device_language" to AppLanguage.device().code))
+            OnboardingStep.Notifications -> {
+                val start = Settings.reminderStart.value
+                val end = Settings.reminderEnd.value
+                logAnswer("Words per day", listOf("${Settings.remindersPerDay.value}"))
+                logAnswer("Reminder hours", listOf("%02d:%02d-%02d:%02d".format(java.util.Locale.ROOT,
+                    start / 60, start % 60, end / 60, end % 60)))
+            }
+            OnboardingStep.Icon -> logAnswer("Icon", listOf("${Settings.iconCharacter.value}-${Settings.iconBackground.value}"))
+            OnboardingStep.Theme -> logAnswer("Theme", listOf("${Settings.theme.value}"))
+            OnboardingStep.WidgetColor -> logAnswer("Widget color", listOf(WidgetSettings.style(Settings.widgetColor.value).name))
             else -> Unit
         }
     }
@@ -269,6 +364,13 @@ fun OnboardingView(onFinish: () -> Unit) {
         if (target < steps.size) {
             index = target
         } else {
+            Analytics.track("onboarding_completed", mapOf(
+                "seconds" to ((System.currentTimeMillis() - startedAt) / 1000).toInt(),
+                "pages" to steps.size,
+                "is_premium" to Subscriptions.isPremium,
+                "has_account" to Backend.hasAccount,
+            ))
+            Analytics.flush()
             AppIcon.apply(context, Settings.iconCharacter.value, Settings.iconBackground.value)
             onFinish()
         }
@@ -294,6 +396,7 @@ fun OnboardingView(onFinish: () -> Unit) {
     fun back() {
         if (index <= 0 || !settled()) return
         Haptics.page()
+        Analytics.track("onboarding_back", mapOf("step" to steps[index].analyticsName, "index" to index))
         focus.clearFocus()
         index = OnboardingStep.previousIndex(index, Subscriptions.trialDays)
     }
@@ -394,7 +497,7 @@ private fun Page(
         OnboardingStep.Loading -> LoadingPage(next)
         OnboardingStep.Profile -> ProfilePage(next)
         OnboardingStep.Account -> AccountPage(next)
-        OnboardingStep.Offer -> OfferView(onContinue = next)
+        OnboardingStep.Offer -> OfferView(onContinue = next, source = "onboarding")
         OnboardingStep.Widgets -> WidgetPage(next)
         OnboardingStep.WidgetColor -> OnboardingPage(cta = "Continue", next = next,
             title = tr("Choose your widget's color"), mascot = 60.dp) {

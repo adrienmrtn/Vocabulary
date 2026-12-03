@@ -27,8 +27,11 @@ sealed interface Screen {
 sealed interface Sheet {
     data class WordDetail(val word: Word) : Sheet
     data class SaveToCollection(val lemma: String) : Sheet
-    /** The offer. With `discountFirst`, the lower price shows first while its 24 hours last. */
-    data class Offer(val discountFirst: Boolean = false) : Sheet
+    /**
+     * The offer. With `discountFirst`, the lower price shows first while its 24 hours last.
+     * `source` says where it was opened from, for the analytics.
+     */
+    data class Offer(val discountFirst: Boolean = false, val source: String = "unknown") : Sheet
     data object FeedOptions : Sheet
     data object AddWord : Sheet
 }

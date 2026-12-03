@@ -107,6 +107,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import com.vikstudios.bovary.R
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.AppLanguage
 import com.vikstudios.bovary.data.Catalog
@@ -183,7 +184,16 @@ internal fun RemindersPage(next: () -> Unit) {
     var step by remember { mutableIntStateOf(0) }
     val perDay = Settings.remindersPerDay.value
     val active = step % maxOf(perDay, 1)
-    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
+    fun logPermission(granted: Boolean) {
+        Analytics.track("notification_permission", mapOf(
+            "granted" to granted,
+            "per_day" to Settings.remindersPerDay.value,
+            "start" to Settings.reminderStart.value,
+            "end" to Settings.reminderEnd.value,
+        ))
+    }
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        logPermission(granted)
         Notifications.scheduleWords(context)
         next()
     }
@@ -201,6 +211,7 @@ internal fun RemindersPage(next: () -> Unit) {
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) ==
                 PackageManager.PERMISSION_GRANTED
             if (granted) {
+                logPermission(true)
                 Notifications.scheduleWords(context)
                 next()
             } else {
@@ -828,7 +839,10 @@ internal fun AccountPage(next: () -> Unit) {
                 onClick = { signIn(Backend.Provider.GOOGLE) }) {
                 androidx.compose.foundation.Image(painterResource(R.drawable.google_g), null, modifier = Modifier.size(20.dp))
             }
-            Box(Modifier.rise(0.34).fillMaxWidth().height(48.dp).pressable(enabled = !busy, onClick = next),
+            Box(Modifier.rise(0.34).fillMaxWidth().height(48.dp).pressable(enabled = !busy) {
+                Analytics.track("account_skipped", mapOf("screen" to "onboarding"))
+                next()
+            },
                 contentAlignment = Alignment.Center) {
                 Text(tr("Continue without an account"), style = sans(16, FontWeight.SemiBold), color = Palette.muted)
             }
