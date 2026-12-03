@@ -574,7 +574,7 @@ struct OwnWordsScreen: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(entry.word).font(.serif(22))
                     if !entry.definition.isEmpty {
-                        Text(entry.partOfSpeech.isEmpty ? entry.definition : "(\(entry.partOfSpeech)) \(entry.definition)")
+                        Text(entry.partOfSpeech.isEmpty ? entry.definition : "(\(tr(entry.partOfSpeech))) \(entry.definition)")
                             .font(.system(size: 15))
                     }
                 }

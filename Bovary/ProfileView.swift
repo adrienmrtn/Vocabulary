@@ -396,7 +396,9 @@ enum Notifications {
         let today = calendar.startOfDay(for: now)
         let dayNumber = calendar.ordinality(of: .day, in: .era, for: now) ?? 0
         var requests: [UNNotificationRequest] = []
-        for day in 0..<14 {
+        // From yesterday: when the span crosses midnight, last night's words
+        // still fall in the small hours of today.
+        for day in -1..<14 {
             guard requests.count < wordLimit,
                   let midnight = calendar.date(byAdding: .day, value: day, to: today) else { break }
             // Two words never share a minute, however short the span.

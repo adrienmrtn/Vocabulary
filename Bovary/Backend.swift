@@ -14,6 +14,16 @@ final class Backend {
     /// account the last successful push went to.
     private static let unsavedKey = "syncUnsaved"
     private static let savedUserKey = "syncSavedUser"
+    /// Whether the session is an Apple or Google account, not an anonymous one.
+    private static let accountKey = "signedInWithAccount"
+
+    /// The Supabase id of the member's Apple or Google account, in Supabase's
+    /// own lowercase form, or nil while they are anonymous. RevenueCat knows
+    /// the member under this id, on iOS and Android alike.
+    var accountUserID: String? {
+        guard UserDefaults.standard.bool(forKey: Self.accountKey) else { return nil }
+        return client.auth.currentSession?.user.id.uuidString.lowercased()
+    }
 
     // The publishable key is meant to ship in the app; row-level security does the guarding.
     private static let projectURL = URL(string: "https://ybufanypeamzxnsqsvzf.supabase.co")!
@@ -135,6 +145,9 @@ final class Backend {
         // ids, this account can keep them too.
         await MainActor.run { UserStore.shared.renewIdentifiers() }
         UserDefaults.standard.set(false, forKey: Self.unsavedKey)
+        UserDefaults.standard.set(true, forKey: Self.accountKey)
+        // Purchases follow the account, from one device to the next.
+        Subscriptions.shared.identify(as: accountUserID)
         await sync()
     }
 
@@ -153,6 +166,8 @@ final class Backend {
         generation += 1
         try? await client.auth.signOut()
         signedIn = false
+        UserDefaults.standard.set(false, forKey: Self.accountKey)
+        Subscriptions.shared.forget()
         await MainActor.run { UserStore.shared.renewIdentifiers() }
         await signIn()
         scheduleSync()
@@ -179,6 +194,8 @@ final class Backend {
             try? await client.auth.signOut()
             signedIn = false
         }
+        UserDefaults.standard.set(false, forKey: Self.accountKey)
+        Subscriptions.shared.forget()
         // With no session, nothing was ever backed up from this install.
         await MainActor.run { UserStore.shared.wipe() }
         await signIn()

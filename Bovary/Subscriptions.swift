@@ -49,6 +49,8 @@ final class Subscriptions: ObservableObject {
         guard isConfigured else { return }
         Purchases.logLevel = .warn
         Purchases.configure(withAPIKey: Self.apiKey)
+        // A member signed in with Apple or Google is known to RevenueCat by that account.
+        identify(as: Backend.shared.accountUserID)
         Task { await refresh() }
         Task {
             for await info in Purchases.shared.customerInfoStream {
@@ -75,6 +77,28 @@ final class Subscriptions: ObservableObject {
         await show(main: offerings.current,
                    discount: offerings.offering(identifier: Self.discountOffering),
                    trialEligible: eligible)
+    }
+
+    /// Ties the purchases to the member's account. RevenueCat merges what an
+    /// anonymous install bought into the account it signs in to.
+    func identify(as userID: String?) {
+        guard isConfigured, Purchases.isConfigured, let userID, !userID.isEmpty,
+              Purchases.shared.appUserID != userID else { return }
+        Task {
+            if let result = try? await Purchases.shared.logIn(userID) {
+                await apply(result.customerInfo)
+            }
+        }
+    }
+
+    /// Back to an anonymous buyer, when the member signs out or erases their data.
+    func forget() {
+        guard isConfigured, Purchases.isConfigured, !Purchases.shared.isAnonymous else { return }
+        Task {
+            if let info = try? await Purchases.shared.logOut() {
+                await apply(info)
+            }
+        }
     }
 
     func buy(_ package: Package) async -> Outcome {
