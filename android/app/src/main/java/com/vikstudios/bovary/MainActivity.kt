@@ -11,6 +11,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.key
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.notify.Notifications
@@ -29,6 +30,8 @@ class MainActivity : ComponentActivity() {
         Haptics.attach(window.decorView)
         setContent { App() }
         Backend.handle(intent)
+        // Not again when the activity is only recreated (a rotation keeps the same intent).
+        if (savedInstanceState == null) trackNotification(intent)
     }
 
     /** The sign-in link brings the member back here (singleTask). */
@@ -36,6 +39,15 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         Backend.handle(intent)
+        trackNotification(intent)
+    }
+
+    /** Opened from a word or the trial reminder: the analytics say which. */
+    private fun trackNotification(intent: Intent?) {
+        if (intent == null) return
+        val id = intent.getStringExtra(Notifications.EXTRA_NOTIFICATION) ?: return
+        Analytics.notificationOpened(id, intent.getStringExtra(Notifications.EXTRA_LEMMA))
+        intent.removeExtra(Notifications.EXTRA_NOTIFICATION)
     }
 
     /** Back at the front: the plan of words is renewed, in the language of the moment. */

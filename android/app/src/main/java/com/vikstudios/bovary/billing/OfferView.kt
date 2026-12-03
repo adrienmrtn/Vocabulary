@@ -65,6 +65,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.revenuecat.purchases.Offering
 import com.revenuecat.purchases.Package
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Links
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
@@ -93,7 +94,7 @@ import kotlinx.coroutines.launch
  * lower price, if there is one, for as long as its 24 hours last.
  */
 @Composable
-fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
+fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: String = "unknown") {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var phase by remember { mutableStateOf(0) }
@@ -104,7 +105,53 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
     val plan = Subscriptions.plan
     val trialDays = Subscriptions.trialDays
     val offer = Subscriptions.discount
+    // For the analytics: since when the offer is on screen, and whether it sold.
+    val shownAt = remember { System.currentTimeMillis() }
+    var purchased by remember { mutableStateOf(false) }
 
+    /** Which offer a plan belongs to: the lower price, or the regular one. */
+    fun paywallOf(item: Package): String {
+        val id = item.product.id
+        val inDiscount = Subscriptions.discount?.availablePackages?.any { it.product.id == id } == true
+        return if (inDiscount && Subscriptions.plan?.product?.id != id) "discount" else "main"
+    }
+
+    /** What a plan costs and offers, as sent with each paywall and purchase event. */
+    fun details(item: Package?, paywall: String): MutableMap<String, Any?> {
+        val trial = Subscriptions.trialDays
+        val details = mutableMapOf<String, Any?>(
+            "source" to source,
+            "paywall" to paywall,
+            "trial_eligible" to (trial != null),
+            "discount_seconds_left" to (DiscountWindow.remaining() / 1000).toInt(),
+        )
+        if (item != null) {
+            details["product"] = item.product.id
+            details["package"] = item.identifier
+            details["price"] = item.product.price.amountMicros / 1_000_000.0
+            details["currency"] = item.product.price.currencyCode
+            details["trial_days"] = item.trialDays
+        }
+        return details
+    }
+
+    fun logView(paywall: String) {
+        val item = if (paywall == "discount") {
+            Subscriptions.discount?.let { it.annual ?: it.availablePackages.firstOrNull() }
+        } else {
+            Subscriptions.plan
+        }
+        val props = details(item, paywall)
+        props["has_plans"] = item != null
+        Analytics.track("paywall_viewed", props)
+    }
+
+    fun seconds() = ((System.currentTimeMillis() - shownAt) / 1000).toInt()
+
+    LaunchedEffect(Unit) {
+        val discount = discountFirst && DiscountWindow.remaining() > 0 && Subscriptions.discount != null
+        logView(if (discount) "discount" else "main")
+    }
     LaunchedEffect(Unit) { Subscriptions.refresh() }
     LaunchedEffect(Unit) {
         for ((step, wait) in listOf(250L, 600L, 550L, 550L, 600L).withIndex()) {
@@ -120,6 +167,7 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
     }
     DisposableEffect(Unit) {
         onDispose {
+            Analytics.track("paywall_dismissed", mapOf("source" to source, "seconds" to seconds(), "purchased" to purchased))
             // Closed or swiped away without subscribing: the lower price stays
             // within reach for 24 hours, from the crown on the home page.
             if (!Subscriptions.isPremium && Subscriptions.discount != null) DiscountWindow.start()
@@ -129,18 +177,29 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
     fun buy(item: Package) {
         val activity = context.findActivity() ?: return
         val trial = item.trialDays
+        val props = details(item, paywallOf(item))
+        val started = System.currentTimeMillis()
+        Analytics.track("purchase_started", props)
         busy = true
         scope.launch {
             val outcome = Subscriptions.buy(activity, item)
             busy = false
+            val result = HashMap(props)
+            result["seconds"] = ((System.currentTimeMillis() - started) / 1000).toInt()
             when (outcome) {
                 Subscriptions.Outcome.Purchased -> {
+                    purchased = true
+                    result["trial"] = trial != null
+                    Analytics.track("purchase_completed", result)
+                    Analytics.flush()
                     if (trial != null) Notifications.scheduleTrialReminder(context, trial)
                     Haptics.success()
                     onContinue()
                 }
-                Subscriptions.Outcome.Cancelled -> Unit
+                Subscriptions.Outcome.Cancelled -> Analytics.track("purchase_cancelled", result)
                 is Subscriptions.Outcome.Failed -> {
+                    result["reason"] = outcome.reason
+                    Analytics.track("purchase_failed", result)
                     Haptics.error()
                     message = outcome.reason
                 }
@@ -150,10 +209,13 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
 
     fun restore() {
         busy = true
+        Analytics.track("restore_started", mapOf("source" to source))
         scope.launch {
             val found = Subscriptions.restore()
             busy = false
+            Analytics.track("restore_finished", mapOf("source" to source, "found" to found))
             if (found) {
+                purchased = true
                 Haptics.success()
                 onContinue()
             } else {
@@ -164,10 +226,12 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
 
     /** Closing shows the lower price while its 24 hours last, never after. */
     fun close() {
+        Analytics.track("paywall_closed", mapOf("source" to source, "paywall" to "main", "seconds" to seconds()))
         val open = DiscountWindow.end == 0L || DiscountWindow.remaining() > 0
         if (offer != null && open) {
             DiscountWindow.start()
             showDiscount = true
+            logView("discount")
         } else {
             onContinue()
         }
@@ -179,7 +243,10 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false) {
             (fadeIn(tween(450)) + scaleIn(tween(450), initialScale = 1.04f)) togetherWith fadeOut(tween(300))
         }, label = "discount") { showing ->
             if (showing && offer != null) {
-                DiscountView(offer, plan, buy = ::buy, decline = onContinue)
+                DiscountView(offer, plan, buy = ::buy, decline = {
+                    Analytics.track("paywall_closed", mapOf("source" to source, "paywall" to "discount", "seconds" to seconds()))
+                    onContinue()
+                })
             } else {
                 Column(Modifier.fillMaxSize().padding(bottom = 8.dp)) {
                     Row(Modifier.padding(horizontal = 8.dp)) {

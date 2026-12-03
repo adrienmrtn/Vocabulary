@@ -23,6 +23,8 @@ import com.revenuecat.purchases.awaitRestore
 import com.revenuecat.purchases.interfaces.UpdatedCustomerInfoListener
 import com.revenuecat.purchases.models.Period
 import com.vikstudios.bovary.BuildConfig
+import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
 import kotlinx.coroutines.CancellationException
@@ -82,7 +84,26 @@ object Subscriptions {
         Purchases.logLevel = LogLevel.WARN
         Purchases.configure(PurchasesConfiguration.Builder(context, BuildConfig.REVENUECAT_KEY).build())
         configured = true
+        tagInstall()
         Purchases.sharedInstance.updatedCustomerInfoListener = UpdatedCustomerInfoListener { apply(it) }
+    }
+
+    /**
+     * The webhook in Supabase finds the install by this attribute. Set again
+     * whenever RevenueCat changes user, and after the install id was renewed.
+     */
+    fun tagInstall() {
+        if (!configured || Analytics.installId.isEmpty()) return
+        runCatching {
+            Purchases.sharedInstance.setAttributes(mapOf("install_id" to Analytics.installId))
+            Analytics.subscription = Analytics.subscription.copy(appUserId = Purchases.sharedInstance.appUserID)
+        }
+    }
+
+    /** Tells RevenueCat which Supabase account the member uses, for the webhook (as on iOS). */
+    fun identify(userId: String) {
+        if (!configured || userId.isEmpty()) return
+        runCatching { Purchases.sharedInstance.setAttributes(mapOf("supabase_user_id" to userId)) }
     }
 
     /** Loads the plans and the member's status. Fails quietly: the paywall copes with no plans. */
@@ -133,16 +154,44 @@ object Subscriptions {
     suspend fun logIn(userId: String?) {
         if (!configured || userId.isNullOrEmpty()) return
         runCatching { apply(Purchases.sharedInstance.awaitLogIn(userId).customerInfo) }
+        tagInstall()
+        identify(userId)
     }
 
     /** Back to an anonymous RevenueCat user after signing out or deleting the account. */
     suspend fun logOut() {
-        if (!configured || Purchases.sharedInstance.isAnonymous) return
-        runCatching { apply(Purchases.sharedInstance.awaitLogOut()) }
+        if (!configured) return
+        if (!Purchases.sharedInstance.isAnonymous) runCatching { apply(Purchases.sharedInstance.awaitLogOut()) }
+        tagInstall()
     }
 
     private fun apply(info: CustomerInfo) {
-        isPremium = info.entitlements[ENTITLEMENT]?.isActive == true
+        val entitlement = info.entitlements[ENTITLEMENT]
+        val active = entitlement?.isActive == true
+        // "trial", "intro" or "normal", as on iOS.
+        val period = entitlement?.periodType?.name?.lowercase()?.takeIf { it in setOf("trial", "intro", "normal") }
+        Analytics.subscription = Analytics.Subscription(
+            isPremium = active,
+            period = if (active) period else null,
+            product = entitlement?.productIdentifier,
+            expiresAt = entitlement?.expirationDate,
+            willRenew = entitlement?.willRenew,
+            appUserId = runCatching { Purchases.sharedInstance.appUserID }.getOrNull(),
+        )
+        // Recorded when the status really changes, not at each launch.
+        val status = if (active) "premium_${period ?: "unknown"}" else "free"
+        val known = Prefs.string(Analytics.PREMIUM_STATUS_KEY)
+        if (known != status && (known != null || active)) {
+            Analytics.track("premium_status_changed", mapOf(
+                "status" to status,
+                "before" to known,
+                "product" to entitlement?.productIdentifier,
+                "expires_at" to entitlement?.expirationDate,
+                "will_renew" to entitlement?.willRenew,
+            ))
+        }
+        Prefs.putString(Analytics.PREMIUM_STATUS_KEY, status)
+        isPremium = active
     }
 }
 

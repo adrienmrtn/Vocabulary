@@ -28,10 +28,12 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableDoubleStateOf
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -45,6 +47,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.ReviewStore
@@ -88,7 +91,19 @@ enum class GameMode(val id: String, val title: String, val rule: String, val kin
     }
 }
 
-enum class QuestionKind { MEANING, GAP, SYNONYM, TRUE_FALSE, LISTEN }
+enum class QuestionKind {
+    MEANING, GAP, SYNONYM, TRUE_FALSE, LISTEN;
+
+    /** The name iOS gives the same kind, for the analytics. */
+    val analyticsName: String
+        get() = when (this) {
+            MEANING -> "meaning"
+            GAP -> "gap"
+            SYNONYM -> "synonym"
+            TRUE_FALSE -> "trueFalse"
+            LISTEN -> "listen"
+        }
+}
 
 data class Question(
     val kind: QuestionKind,
@@ -187,9 +202,15 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
     var elapsed by remember { mutableDoubleStateOf(0.0) }
     var finished by remember { mutableStateOf(false) }
     var best by remember { mutableIntStateOf(0) }
+    // When the question on screen appeared, for the time taken to answer.
+    var askedAt by remember { mutableLongStateOf(0L) }
 
     fun finish() {
         if (finished) return
+        Analytics.track("game_finished", mapOf(
+            "mode" to mode.id, "topic" to title, "asked" to asked, "correct_count" to correct,
+            "seconds" to elapsed.toInt(), "best" to best, "new_best" to (correct > best),
+        ))
         ReviewStore.saveBest(correct, mode.id)
         best = max(best, correct)
         finished = true
@@ -206,6 +227,7 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         queue = queue.drop(1)
         val made = QuestionFactory.make(mode.kinds.random(), word)
         picked = null
+        askedAt = System.currentTimeMillis()
         question = made
         if (made.kind == QuestionKind.LISTEN) Speaker.say(word.text)
     }
@@ -220,6 +242,7 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         finished = false
         best = ReviewStore.best(mode.id)
         queue = ReviewStore.pick(40, pool)
+        Analytics.track("game_started", mapOf("mode" to mode.id, "topic" to title, "pool" to pool?.size, "best" to best))
         next()
     }
 
@@ -230,6 +253,11 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         asked++
         val right = option == current.answer
         ReviewStore.record(current.word.text, right)
+        Analytics.track("game_answer", mapOf(
+            "mode" to mode.id, "kind" to current.kind.analyticsName, "lemma" to current.word.text,
+            "correct" to right, "ms" to (System.currentTimeMillis() - askedAt), "number" to asked,
+            "level" to current.word.level,
+        ))
         if (right) {
             correct++
             Haptics.success()
@@ -243,6 +271,17 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         }
     }
 
+    // Left in the middle of a game.
+    DisposableEffect(Unit) {
+        onDispose {
+            if (!finished && question != null) {
+                Analytics.track("game_abandoned", mapOf(
+                    "mode" to mode.id, "topic" to title, "asked" to asked, "correct_count" to correct,
+                    "seconds" to elapsed.toInt(),
+                ))
+            }
+        }
+    }
     // Started on arrival, or once the member subscribes from the locked screen.
     LaunchedEffect(locked) { if (question == null && !finished) start() }
     LaunchedEffect(question != null, finished, locked) {

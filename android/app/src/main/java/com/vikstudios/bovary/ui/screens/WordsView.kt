@@ -79,6 +79,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.DiscountWindow
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.Days
@@ -136,6 +137,14 @@ fun WordsView() {
         words.firstOrNull()?.let { UserStore.markSeen(it.text) }
     }
 
+    // The filter last seen here, to record each change once.
+    var shownFilter by remember { mutableStateOf(filterId) }
+    LaunchedEffect(filterId) {
+        if (filterId != shownFilter) {
+            Analytics.track("feed_filter_changed", mapOf("filter" to filterId, "before" to shownFilter))
+            shownFilter = filterId
+        }
+    }
     LaunchedEffect(filterId, Subscriptions.isPremium, Subscriptions.plansKnown) { load() }
     // A new day brings new words, even if the app never left memory.
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { load() }
@@ -157,12 +166,14 @@ private fun Feed(words: List<Word>, theme: AppTheme) {
     LaunchedEffect(pager) {
         var first = true
         snapshotFlow { pager.settledPage }.collect { page ->
+            val word = words.getOrNull(page)
+            if (word != null) FeedViews.log(word, page)
             if (first) {
                 first = false
                 return@collect
             }
             Haptics.page()
-            words.getOrNull(page)?.let { UserStore.markSeen(it.text) }
+            word?.let { UserStore.markSeen(it.text) }
         }
     }
     VerticalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1) { index ->
@@ -178,6 +189,33 @@ private fun Feed(words: List<Word>, theme: AppTheme) {
         ) {
             WordPage(words[index], theme)
         }
+    }
+}
+
+/** The word on screen and since when, for the time spent on each word (`word_viewed`). */
+private object FeedViews {
+    private var lemma: String? = null
+    private var since = 0L
+
+    /** Records the word now on screen, with how long the previous one stayed. Coming back to the same word is not a new view. */
+    fun log(word: Word, position: Int) {
+        if (word.text == lemma) return
+        val now = System.currentTimeMillis()
+        val details = mutableMapOf<String, Any?>(
+            "lemma" to word.text,
+            "position" to position,
+            "filter" to Settings.feedFilter.value,
+            "level" to word.level,
+            "topic" to word.topics?.firstOrNull(),
+            "favorite" to UserStore.isFavorite(word.text),
+        )
+        lemma?.let { previous ->
+            details["prev_lemma"] = previous
+            details["prev_dwell_ms"] = now - since
+        }
+        lemma = word.text
+        since = now
+        Analytics.track("word_viewed", details)
     }
 }
 
@@ -221,7 +259,11 @@ private fun Crown(theme: AppTheme) {
     Row(
         Modifier.height(44.dp).clip(CircleShape).background(theme.text.copy(alpha = 0.1f))
             .border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape)
-            .pressable { Haptics.tap(); Nav.present(Sheet.Offer(discountFirst = true)) }
+            .pressable {
+                Haptics.tap()
+                Analytics.track("premium_crown_tapped", mapOf("counting" to counting))
+                Nav.present(Sheet.Offer(discountFirst = true, source = "home_crown"))
+            }
             .padding(horizontal = 14.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(7.dp),
@@ -260,7 +302,11 @@ private fun WordPage(word: Word, theme: AppTheme) {
         Row(
             Modifier.height(44.dp).semantics { contentDescription = listen }.clip(CircleShape)
                 .background(theme.text.copy(alpha = 0.08f)).border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape)
-                .pressable { Haptics.tap(); Speaker.say(word.text) }.padding(horizontal = 16.dp),
+                .pressable {
+                    Haptics.tap()
+                    Speaker.say(word.text)
+                    Analytics.track("pronunciation_played", mapOf("lemma" to word.text, "source" to "feed"))
+                }.padding(horizontal = 16.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Text(tr(word.pronunciation.ifEmpty { "Listen" }), style = sans(16, FontWeight.Medium), color = theme.text)
@@ -270,7 +316,11 @@ private fun WordPage(word: Word, theme: AppTheme) {
         // The way into the word's story: the one thing to tap on the page.
         Row(
             Modifier.padding(top = 14.dp).height(52.dp).clip(CircleShape).background(theme.text)
-                .pressable { Haptics.tap(); Nav.present(Sheet.WordDetail(word)) }.padding(horizontal = 24.dp),
+                .pressable {
+                    Haptics.tap()
+                    Nav.present(Sheet.WordDetail(word))
+                    Analytics.track("word_detail_opened", mapOf("lemma" to word.text, "source" to "feed"))
+                }.padding(horizontal = 24.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(9.dp),
         ) {
             Icon(Icons.AutoMirrored.Filled.MenuBook, null, tint = theme.ground, modifier = Modifier.size(18.dp))
@@ -278,6 +328,7 @@ private fun WordPage(word: Word, theme: AppTheme) {
         }
         Row(Modifier.graphicsLayer { alpha = 0.85f }, horizontalArrangement = Arrangement.spacedBy(22.dp)) {
             PageAction(Icons.Filled.Share, "Share", theme) {
+                Analytics.track("word_shared", mapOf("lemma" to word.text, "source" to "feed"))
                 val intent = Intent(Intent.ACTION_SEND).setType("text/plain")
                     .putExtra(Intent.EXTRA_TEXT, "${word.text}: ${word.definition}")
                 context.startActivity(Intent.createChooser(intent, null))
@@ -374,7 +425,7 @@ private fun FilterChip(filter: FeedFilter, modifier: Modifier) {
             .pressable {
                 if (locked) {
                     Haptics.tap()
-                    Nav.present(Sheet.Offer())
+                    Nav.present(Sheet.Offer(source = "feed_options"))
                 } else {
                     Haptics.select()
                     Settings.feedFilter.value = filter.id

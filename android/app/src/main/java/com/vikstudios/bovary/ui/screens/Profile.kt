@@ -71,6 +71,7 @@ import androidx.core.app.NotificationManagerCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import com.vikstudios.bovary.BuildConfig
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.AppLanguage
@@ -230,6 +231,12 @@ fun RemindersScreen() {
     var saved by remember { mutableStateOf(false) }
 
     fun done(granted: Boolean) {
+        Analytics.track("notification_permission", mapOf(
+            "granted" to granted,
+            "per_day" to Settings.remindersPerDay.value,
+            "start" to Settings.reminderStart.value,
+            "end" to Settings.reminderEnd.value,
+        ))
         Notifications.scheduleWords(context)
         denied = !granted
         if (!granted) {
@@ -336,6 +343,7 @@ fun SettingsScreen() {
             Group(null) {
                 Row_("Replay the onboarding", chevron = false) {
                     Haptics.tap()
+                    Analytics.track("onboarding_replayed")
                     Nav.reset()
                     Settings.hasOnboarded.value = false
                 }
@@ -401,8 +409,10 @@ private fun SubscriptionGroup() {
         Row_("Restore", chevron = false, enabled = !busy, busy = busy) {
             Haptics.tap()
             busy = true
+            Analytics.track("restore_started", mapOf("source" to "settings"))
             scope.launch {
                 val found = Subscriptions.restore()
+                Analytics.track("restore_finished", mapOf("source" to "settings", "found" to found))
                 result = if (found) "Your subscription is restored." else "No active subscription was found for this Google Account."
                 busy = false
                 if (found) Haptics.success() else Haptics.error()

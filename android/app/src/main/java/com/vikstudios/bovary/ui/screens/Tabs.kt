@@ -157,7 +157,7 @@ fun TopicsView() {
 fun openTopic(topic: Topic, destination: Screen) {
     if (topic.isLocked(Subscriptions.isPremium)) {
         Haptics.tap()
-        Nav.present(Sheet.Offer())
+        Nav.present(Sheet.Offer(source = "topic"))
     } else {
         Nav.push(destination)
     }
@@ -196,7 +196,7 @@ fun LockedTopicNotice() {
         }
         Text(tr("All ten, in your feed, your lists and your games."), style = serif(20, bold = false), color = Palette.muted,
             textAlign = TextAlign.Center)
-        PrimaryButton("Unlock all of Bovary") { Nav.present(Sheet.Offer()) }
+        PrimaryButton("Unlock all of Bovary") { Nav.present(Sheet.Offer(source = "locked_topic")) }
     }
 }
 

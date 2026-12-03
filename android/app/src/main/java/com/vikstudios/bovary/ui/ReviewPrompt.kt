@@ -2,6 +2,7 @@ package com.vikstudios.bovary.ui
 
 import android.app.Activity
 import com.google.android.play.core.review.ReviewManagerFactory
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.UserStore
 import kotlinx.coroutines.delay
@@ -30,12 +31,20 @@ object ReviewPrompt {
         delay(2_500)
         if (stage == 0) Prefs.putLong(FIRST_KEY, now)
         Prefs.putInt(STAGE_KEY, stage + 1)
+        Analytics.track("rating_prompt_requested", mapOf("screen" to Analytics.currentScreen, "stage" to stage + 1))
         val manager = ReviewManagerFactory.create(activity)
         val info = suspendCancellableCoroutine<com.google.android.play.core.review.ReviewInfo?> { continuation ->
             manager.requestReviewFlow().addOnCompleteListener { task ->
                 continuation.resume(if (task.isSuccessful) task.result else null)
             }
-        } ?: return
-        manager.launchReviewFlow(activity, info)
+        }
+        if (info == null) {
+            Analytics.track("rating_prompt_result", mapOf("shown" to false, "available" to false))
+            return
+        }
+        // Play never says whether its prompt was shown: only that the flow ended.
+        manager.launchReviewFlow(activity, info).addOnCompleteListener { task ->
+            Analytics.track("rating_prompt_result", mapOf("available" to true, "completed" to task.isSuccessful))
+        }
     }
 }

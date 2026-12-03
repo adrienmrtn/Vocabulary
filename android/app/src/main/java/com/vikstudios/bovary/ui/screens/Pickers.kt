@@ -38,6 +38,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.IconOptions
 import com.vikstudios.bovary.data.Prefs
@@ -83,6 +84,7 @@ fun IconPicker() {
                         .semantics { contentDescription = tr(option.name) }
                         .pressable {
                             Haptics.select()
+                            Analytics.track("icon_style_changed", mapOf("character" to index, "background" to background))
                             Settings.iconCharacter.value = index
                             UserStore.settingsChanged()
                         })
@@ -105,6 +107,7 @@ fun IconPicker() {
                         .semantics { contentDescription = tr("%@ background", tr(option.name)) }
                         .pressable {
                             Haptics.select()
+                            Analytics.track("icon_style_changed", mapOf("character" to character, "background" to index))
                             Settings.iconBackground.value = index
                             UserStore.settingsChanged()
                         })
@@ -150,6 +153,7 @@ fun ThemeGrid() {
                     val index = row * 3 + column
                     Swatch(item, index == chosen, Modifier.weight(1f).rise(0.06 + index * 0.04)) {
                         Haptics.select()
+                        Analytics.track("theme_changed", mapOf("theme" to index, "before" to chosen))
                         Settings.theme.value = index
                         UserStore.settingsChanged()
                     }
@@ -234,6 +238,7 @@ fun WidgetColorPicker() {
                         .semantics { contentDescription = tr(style.name) }
                         .pressable {
                             Haptics.select()
+                            Analytics.track("widget_color_changed", mapOf("color" to style.name))
                             Settings.widgetColor.value = index
                             WidgetSync.refresh(context)
                         })
@@ -287,6 +292,7 @@ fun VoiceList() {
             val on = voice == option.id
             ChoicePill(tr(option.name), Modifier.pressable {
                 Haptics.select()
+                Analytics.track("voice_changed", mapOf("voice" to option.id, "before" to voice))
                 current.value = option.id
                 Prefs.putString(Speaker.VOICE_KEY, option.id)
                 Speaker.say(tr("Flaubert searched for the right word."), option.id)

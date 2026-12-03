@@ -3,6 +3,7 @@ package com.vikstudios.bovary.data
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.vikstudios.bovary.analytics.Analytics
 import kotlinx.serialization.json.Json
 import java.time.Instant
 import java.time.LocalDate
@@ -55,7 +56,10 @@ object UserStore {
 
     fun toggleFavorite(lemma: String) {
         val favorites = state.favorites.toMutableList()
-        if (!favorites.remove(lemma)) favorites.add(0, lemma)
+        val removed = favorites.remove(lemma)
+        if (!removed) favorites.add(0, lemma)
+        Analytics.track(if (removed) "favorite_removed" else "favorite_added",
+            mapOf("lemma" to lemma, "count" to favorites.size))
         commit(state.copy(favorites = favorites))
     }
 
@@ -68,6 +72,10 @@ object UserStore {
 
     /** Puts the word in one collection, or takes it out of it. */
     fun toggleSaved(lemma: String, collectionId: String) {
+        val collection = state.collections.firstOrNull { it.id == collectionId } ?: return
+        // On iOS the bookmark adds to "Saved"; here it puts the word in a collection of the member's choice.
+        Analytics.track(if (lemma in collection.words) "saved_removed" else "saved_added",
+            mapOf("lemma" to lemma, "collection" to collection.name))
         val collections = state.collections.map { collection ->
             if (collection.id != collectionId) {
                 collection
@@ -85,6 +93,7 @@ object UserStore {
         val trimmed = name.trim()
         if (trimmed.isEmpty()) return null
         val id = newId()
+        Analytics.track("collection_created", mapOf("name" to trimmed, "count" to state.collections.size + 1))
         commit(state.copy(collections = state.collections + WordCollection(id, trimmed)))
         return id
     }
@@ -92,14 +101,21 @@ object UserStore {
     fun renameCollection(id: String, name: String) {
         val trimmed = name.trim()
         if (trimmed.isEmpty() || state.collections.none { it.id == id }) return
+        Analytics.track("collection_renamed", mapOf("name" to trimmed))
         commit(state.copy(collections = state.collections.map { if (it.id == id) it.copy(name = trimmed) else it }))
     }
 
     fun deleteCollection(id: String) {
+        state.collections.firstOrNull { it.id == id }?.let {
+            Analytics.track("collection_deleted", mapOf("name" to it.name, "words" to it.words.size))
+        }
         commit(state.copy(collections = state.collections.filterNot { it.id == id }))
     }
 
     fun remove(lemma: String, collectionId: String) {
+        state.collections.firstOrNull { it.id == collectionId }?.let {
+            Analytics.track("collection_word_removed", mapOf("lemma" to lemma, "collection" to it.name))
+        }
         commit(state.copy(collections = state.collections.map {
             if (it.id == collectionId) it.copy(words = it.words.filterNot { word -> word == lemma }) else it
         }))
@@ -111,10 +127,13 @@ object UserStore {
         val trimmed = word.trim()
         if (trimmed.isEmpty()) return
         val entry = CustomWord(newId(), trimmed, partOfSpeech, definition.trim())
+        Analytics.track("custom_word_added", mapOf("word" to trimmed, "part_of_speech" to partOfSpeech,
+            "has_definition" to definition.isNotBlank(), "count" to state.customWords.size + 1))
         commit(state.copy(customWords = listOf(entry) + state.customWords))
     }
 
     fun deleteCustomWord(id: String) {
+        state.customWords.firstOrNull { it.id == id }?.let { Analytics.track("custom_word_deleted", mapOf("word" to it.word)) }
         commit(state.copy(customWords = state.customWords.filterNot { it.id == id }))
     }
 
@@ -157,7 +176,13 @@ object UserStore {
 
     // Profile
 
-    fun setName(name: String) = commit(state.copy(displayName = name.trim()))
+    fun setName(name: String) {
+        val trimmed = name.trim()
+        if (trimmed != state.displayName && state.displayName.isNotEmpty()) {
+            Analytics.track("name_changed", mapOf("length" to trimmed.length))
+        }
+        commit(state.copy(displayName = trimmed))
+    }
 
     fun setOnboarding(question: String, answers: List<String>) =
         commit(state.copy(onboarding = state.onboarding + (question to answers)))
