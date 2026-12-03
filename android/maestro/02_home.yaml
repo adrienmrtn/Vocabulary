@@ -1,0 +1,111 @@
+# The Words tab: the feed, a word's story, favourite, bookmark, the feed's options, the crown.
+appId: com.vikstudios.bovary
+---
+- launchApp
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Discover its story"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_01_feed
+- swipe:
+    direction: UP
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_02_feed_second
+- swipe:
+    direction: UP
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_03_feed_third
+# The word's story
+- tapOn: "Discover its story"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_04_story
+- scroll
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_05_story_bottom
+- back
+- waitForAnimationToEnd
+- assertVisible: "Discover its story"
+# Favourite
+- tapOn: "Favorite"
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_06_favorited
+# Bookmark: a new collection
+- tapOn: "Add to a collection"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "New collection"
+    timeout: 5000
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_07_collection_sheet
+- tapOn: "New collection"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Create"
+    timeout: 5000
+- inputText: "Weekend"
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_08_new_collection
+- tapOn: "Create"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_09_collection_created
+- assertVisible: "Weekend.*"
+- tapOn: "Done"
+- waitForAnimationToEnd
+# The three dots: a filter, then History
+- tapOn: "Feed options"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Your feed"
+    timeout: 5000
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_10_feed_options
+- tapOn: "Everyday words"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_11_filtered
+- runFlow:
+    when:
+      visible: "Plans are not available right now.|Restore"
+    commands:
+      - takeScreenshot: 02_11b_filter_offer
+      - runFlow: common/close_offer.yaml
+- tapOn: "Feed options"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Your feed"
+    timeout: 5000
+- tapOn: "All words"
+- waitForAnimationToEnd
+- tapOn: "Feed options"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Your feed"
+    timeout: 5000
+- scrollUntilVisible:
+    element: "History"
+    direction: DOWN
+- tapOn: "History"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_12_history
+- back
+- waitForAnimationToEnd
+- back
+- waitForAnimationToEnd
+# The crown opens the offer.
+- tapOn: "Premium|Offer ends in.*"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_13_crown_offer
+- runFlow: common/close_offer.yaml
+- waitForAnimationToEnd
+- assertVisible: "Discover its story"
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_14_back_home

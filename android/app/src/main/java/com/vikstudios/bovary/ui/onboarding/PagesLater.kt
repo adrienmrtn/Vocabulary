@@ -140,7 +140,6 @@ import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
-import com.vikstudios.bovary.widget.WidgetSettings
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.time.LocalTime
@@ -173,130 +172,65 @@ internal fun uses24Hours(): Boolean =
 // Words through the day
 
 /**
- * Where the daily words are planned. A row of marks stands for the day: one
- * mark per word, between the two hours chosen. The button asks for the right
- * to notify (Android 13 and later), then plans the words either way.
+ * Asks for the right to notify, the Android way: what Bovary will send, one
+ * button that shows the system's request (Android 13 and later), and "Not now".
+ * How many words and when stay in Profile, Reminders, with their defaults.
+ * The system is asked once: after a refusal the page only moves on, and
+ * Reminders explains how to turn notifications on.
  */
 @Composable
-internal fun RemindersPage(next: () -> Unit) {
+internal fun NotificationsPage(next: () -> Unit) {
     val context = LocalContext.current
-    val words = remember { Catalog.showcase }
-    var step by remember { mutableIntStateOf(0) }
-    val perDay = Settings.remindersPerDay.value
-    val active = step % maxOf(perDay, 1)
-    fun logPermission(granted: Boolean) {
+    // Read once: the answer to the system's request moves the page on.
+    val allowed = remember { Notifications.allowed(context) }
+    val canAsk = remember { Notifications.canAsk(context) }
+    fun log(granted: Boolean, asked: Boolean, skipped: Boolean = false) {
         Analytics.track("notification_permission", mapOf(
             "granted" to granted,
+            "asked" to asked,
+            "skipped" to skipped,
+            "source" to "onboarding",
             "per_day" to Settings.remindersPerDay.value,
             "start" to Settings.reminderStart.value,
             "end" to Settings.reminderEnd.value,
         ))
     }
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        logPermission(granted)
+        Notifications.markAsked()
+        log(granted, asked = true)
         Notifications.scheduleWords(context)
         next()
     }
-    LaunchedEffect(Unit) {
-        // In silence: there are controls to set on this page.
-        while (true) {
-            delay(1700)
-            step++
-        }
-    }
     OnboardingPage(
-        cta = "Allow and Save",
+        cta = if (allowed || !canAsk) "Continue" else "Turn on notifications",
         next = {
-            val granted = Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
-                ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) ==
-                PackageManager.PERMISSION_GRANTED
-            if (granted) {
-                logPermission(true)
-                Notifications.scheduleWords(context)
-                next()
-            } else {
-                permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+            when {
+                allowed -> {
+                    log(true, asked = false)
+                    Notifications.scheduleWords(context)
+                    next()
+                }
+                canAsk && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU ->
+                    permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                else -> {
+                    log(false, asked = false)
+                    next()
+                }
             }
         },
         title = tr("Get words throughout the day"),
-        subtitle = tr("Only words, never ads."),
-        mascot = 60.dp,
-        footnote = tr("No strings attached: you can change this anytime."),
+        subtitle = tr("Bovary sends you a few new words through the day. You choose how many and when, in Reminders."),
+        mascot = 112.dp,
+        centered = true,
+        secondary = if (!allowed && canAsk) "Not now" else null,
+        onSecondary = {
+            log(false, asked = false, skipped = true)
+            next()
+        },
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            if (words.isNotEmpty()) NotificationBanner(words[step % words.size], minutes(active))
-            DayMarks(active, Modifier.rise(0.15))
-            ReminderSettings(Modifier.rise(0.25))
-        }
-    }
-}
-
-/** Minutes since midnight of a given mark. An end before the start means the small hours of the next day. */
-internal fun minutes(slot: Int): Int {
-    val perDay = Settings.remindersPerDay.value
-    val start = Settings.reminderStart.value
-    val endSetting = Settings.reminderEnd.value
-    val end = if (endSetting > start) endSetting else endSetting + 24 * 60
-    return if (perDay <= 1) start else start + (end - start) * slot / (perDay - 1)
-}
-
-/** One notification at a time, as it would land on the screen. */
-@Composable
-private fun NotificationBanner(word: Word, at: Int) {
-    Box(Modifier.fillMaxWidth().height(72.dp).clearAndSetSemantics {}) {
-        AnimatedContent(word to at, transitionSpec = {
-            (slideInVertically { -it } + fadeIn()).togetherWith(fadeOut() + scaleOut(targetScale = 0.96f))
-        }, label = "banner") { (shown, time) ->
-            val shape = RoundedCornerShape(22.dp)
-            Row(Modifier.fillMaxWidth().height(68.dp).softShadow(12.dp, shape, 0.1f).clip(shape).background(Color.White)
-                .padding(horizontal = 14.dp), verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                IconTile(0, 0, Modifier.size(40.dp))
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Row {
-                        Text(shown.headword, style = sans(15, FontWeight.SemiBold), color = Palette.ink, maxLines = 1,
-                            overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
-                        Text(clock(time), style = sans(13), color = Palette.muted)
-                    }
-                    Text(shown.definition, style = sans(14), color = Palette.muted, maxLines = 1,
-                        overflow = TextOverflow.Ellipsis)
-                }
-            }
-        }
-    }
-}
-
-/** The day as a row of marks, from the first hour to the last. */
-@Composable
-private fun DayMarks(active: Int, modifier: Modifier) {
-    val perDay = Settings.remindersPerDay.value
-    val label = tr("%@ a day", "$perDay")
-    Column(modifier.fillMaxWidth().card(22.dp).padding(16.dp).clearAndSetSemantics { contentDescription = label },
-        verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Row(verticalAlignment = Alignment.Bottom) {
-            Text(tr("Your day, word by word"), style = serif(19), color = Palette.ink, modifier = Modifier.weight(1f))
-            Text(label, style = sans(14, FontWeight.SemiBold), color = Palette.brandBlue)
-        }
-        // Time runs from left to right in every language.
-        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-            BoxWithConstraints(Modifier.fillMaxWidth().height(32.dp), contentAlignment = Alignment.CenterStart) {
-                val travel = (maxWidth - 8.dp).coerceAtLeast(1.dp)
-                Box(Modifier.fillMaxWidth().height(4.dp).clip(CircleShape).background(Palette.line))
-                for (slot in 0 until maxOf(perDay, 1)) {
-                    val on = slot == active
-                    val height by animateFloatAsState(if (on) 30f else 18f, spring(dampingRatio = 0.7f), label = "mark")
-                    Box(Modifier
-                        .offset(x = if (perDay <= 1) 0.dp else travel * slot / (perDay - 1))
-                        .size(8.dp, height.dp)
-                        .clip(CircleShape)
-                        .background(if (on) Palette.gold else Palette.brandBlue))
-                }
-            }
-            Row {
-                Text(clock(Settings.reminderStart.value), style = sans(13, FontWeight.Medium), color = Palette.muted)
-                Spacer(Modifier.weight(1f))
-                Text(clock(Settings.reminderEnd.value), style = sans(13, FontWeight.Medium), color = Palette.muted)
-            }
+        Box(Modifier.size(72.dp).rise(0.2).clip(CircleShape).background(Palette.blueTint).clearAndSetSemantics {},
+            contentAlignment = Alignment.Center) {
+            Icon(Icons.Filled.Notifications, null, tint = Palette.brandBlue, modifier = Modifier.size(36.dp))
         }
     }
 }
@@ -375,83 +309,11 @@ private fun TimeDialog(minutes: Int, onDismiss: () -> Unit, onPick: (Int) -> Uni
 @Composable
 private fun StepButton(icon: ImageVector, label: String, action: () -> Unit) {
     val text = tr(label)
-    Box(Modifier.size(38.dp).clip(CircleShape).background(Palette.blueTint)
-        .semantics { contentDescription = text }
+    // 48 dp to touch, a 38 dp circle to see.
+    Box(Modifier.size(48.dp).semantics { contentDescription = text }.clip(CircleShape)
         .pressable { Haptics.select(); action() }, contentAlignment = Alignment.Center) {
-        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(18.dp))
-    }
-}
-
-// Widgets
-
-/**
- * A phone drawn in the page, its Home Screen holding the widget. Android
- * phones have no Lock Screen widgets, so unlike iOS there is one picture only.
- */
-@Composable
-internal fun WidgetPage(next: () -> Unit) {
-    val word = remember { Catalog.featured }
-    var ready by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) {
-        delay(1400)
-        ready = true
-    }
-    Column(
-        Modifier.fillMaxSize().tapAnywhere { if (ready) next() }
-            .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Box(Modifier.fillMaxWidth().height(132.dp).padding(horizontal = 12.dp).padding(top = OnboardingLayout.top),
-            contentAlignment = Alignment.TopCenter) {
-            Text(tr("With widgets, you learn words without even opening the app"), style = serif(26),
-                color = Palette.ink, textAlign = TextAlign.Center, maxLines = 4)
-        }
-        // The phone shrinks to the room there is.
-        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
-            val scale = ((maxHeight.value - 16f) / 462f).coerceIn(0.5f, 1f)
-            Box(Modifier.graphicsLayer { scaleX = scale; scaleY = scale }.pop(0.1)) { Phone(word) }
-        }
-        TapToContinue(ready, next)
-    }
-}
-
-@Composable
-private fun Phone(word: Word) {
-    val apps = listOf(0xFFF54B40, 0xFF145E61, 0xFFFFD84A, 0xFF762C89, 0xFF0A5CFF, 0xFFFF8A1F, 0xFF1B1A2E, 0xFF5FB37C)
-    val shape = RoundedCornerShape(40.dp)
-    val style = WidgetSettings.style(Settings.widgetColor.value)
-    Box(Modifier.size(226.dp, 462.dp).softShadow(22.dp, shape, 0.18f).clip(shape)
-        .background(Brush.verticalGradient(listOf(Color(0xFFCFE0FF), Color(0xFFFFE9DC))))
-        .border(7.dp, Palette.ink, shape)) {
-        // A punch-hole camera, as on most Android phones.
-        Box(Modifier.align(Alignment.TopCenter).padding(top = 16.dp).size(12.dp).clip(CircleShape).background(Palette.ink))
-        Column(Modifier.fillMaxSize().padding(top = 56.dp, bottom = 22.dp), horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            val widget = RoundedCornerShape(22.dp)
-            Column(Modifier.size(186.dp, 96.dp).softShadow(10.dp, widget, 0.2f).clip(widget).background(style.background)
-                .padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(tr("WORD OF THE DAY"), style = sans(8, FontWeight.Bold), color = style.text.copy(alpha = 0.8f))
-                Text(word.text, style = serif(24), color = style.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                Text(word.definition, style = sans(10.5), color = style.text, maxLines = 2, overflow = TextOverflow.Ellipsis)
-            }
-            for (row in 0 until 2) {
-                Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                    for (column in 0 until 4) {
-                        Box(Modifier.size(36.dp).clip(CircleShape).background(Color(apps[row * 4 + column]).copy(alpha = 0.85f)))
-                    }
-                }
-            }
-            Spacer(Modifier.weight(1f))
-            Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                for (index in 0 until 4) {
-                    Box(Modifier.size(36.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.9f)),
-                        contentAlignment = Alignment.Center) {
-                        Box(Modifier.size(14.dp).clip(CircleShape).background(Color(apps[index])))
-                    }
-                }
-            }
-            // The navigation handle.
-            Box(Modifier.size(70.dp, 4.dp).clip(CircleShape).background(Palette.ink.copy(alpha = 0.5f)))
+        Box(Modifier.size(38.dp).clip(CircleShape).background(Palette.blueTint), contentAlignment = Alignment.Center) {
+            Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(18.dp))
         }
     }
 }
@@ -831,10 +693,6 @@ internal fun AccountPage(next: () -> Unit) {
             tr("Keep your words, streak and favorites safe, and find them on all your devices."), mascot = 112.dp)
         Spacer(Modifier.weight(1f))
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            ProviderButton("Continue with Apple", dark = true, enabled = !busy, modifier = Modifier.rise(0.2),
-                onClick = { signIn(Backend.Provider.APPLE) }) {
-                Icon(painterResource(R.drawable.ic_apple), null, tint = Color.White, modifier = Modifier.size(20.dp))
-            }
             ProviderButton("Continue with Google", dark = false, enabled = !busy, modifier = Modifier.rise(0.27),
                 onClick = { signIn(Backend.Provider.GOOGLE) }) {
                 androidx.compose.foundation.Image(painterResource(R.drawable.google_g), null, modifier = Modifier.size(20.dp))

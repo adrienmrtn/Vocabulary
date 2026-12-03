@@ -173,7 +173,7 @@ fun fillTemplate(template: String, values: List<String>): String {
 
 /** The member's choice of language, and what follows it. */
 object LanguageStore {
-    /** Called after a new language is chosen: widget, catalogue download, notifications. */
+    /** Called after a new language is chosen: the catalogue download. */
     val listeners = mutableListOf<(AppLanguage) -> Unit>()
 
     fun choose(new: AppLanguage) {

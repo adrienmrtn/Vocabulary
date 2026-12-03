@@ -7,6 +7,8 @@ import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.os.Build
+import android.provider.Settings as AndroidSettings
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import com.vikstudios.bovary.MainActivity
@@ -22,9 +24,12 @@ import java.time.ZoneId
  *
  * Android has no queue of planned notifications: one alarm waits for the next
  * word, and when it rings the word is shown and the following alarm is set.
- * The alarms are inexact (no exact-alarm permission), so a word can come a few
- * minutes late while the phone sleeps. The plan is set again when the app comes
- * to the front, when a setting changes, and after a restart or a clock change.
+ * The alarms are inexact (`setAndAllowWhileIdle`: no exact-alarm permission,
+ * which Android 14 and later deny by default), so a word can come a few minutes
+ * late while the phone sleeps. The plan is set again when the app comes to the
+ * front, when a setting changes, and after a restart, an update or a clock
+ * change. Setting an alarm never throws out of here: a phone that refuses one
+ * only misses that word.
  */
 object Notifications {
     private const val WORDS_CHANNEL = "words"
@@ -42,7 +47,36 @@ object Notifications {
     const val EXTRA_NOTIFICATION = "notification"
     const val EXTRA_LEMMA = "lemma"
 
+    /** Set once the system has asked the member (Android 13 and later): it is never asked again from the app. */
+    private const val ASKED_KEY = "notificationsAsked"
+
     fun allowed(context: Context): Boolean = NotificationManagerCompat.from(context).areNotificationsEnabled()
+
+    /** Whether the app may still show the system's request (Android 13 and later, never asked yet). */
+    fun canAsk(context: Context): Boolean =
+        Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && !allowed(context) && !Prefs.bool(ASKED_KEY, false)
+
+    /** The system's request was shown and answered. */
+    fun markAsked() = Prefs.putBool(ASKED_KEY, true)
+
+    /**
+     * The app's notification settings, where a refusal can be undone. Falls
+     * back to the app's info page on the rare phone without that screen.
+     */
+    fun openSettings(context: Context) {
+        val notifications = Intent(AndroidSettings.ACTION_APP_NOTIFICATION_SETTINGS)
+            .putExtra(AndroidSettings.EXTRA_APP_PACKAGE, context.packageName)
+        val details = Intent(AndroidSettings.ACTION_APPLICATION_DETAILS_SETTINGS,
+            android.net.Uri.fromParts("package", context.packageName, null))
+        if (runCatching { context.startActivity(notifications) }.isFailure) {
+            runCatching { context.startActivity(details) }
+        }
+    }
+
+    /** An inexact alarm that may ring while the phone dozes. Some phones refuse alarms: the word is skipped, the app goes on. */
+    private fun setAlarm(context: Context, at: Long, intent: PendingIntent) {
+        runCatching { alarms(context)?.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, intent) }
+    }
 
     /** The channels, named in the app's language; creating them again renames them. */
     fun createChannels(context: Context) {
@@ -67,17 +101,17 @@ object Notifications {
     fun scheduleWords(context: Context, now: Long = System.currentTimeMillis()) {
         val alarms = alarms(context) ?: return
         if (!allowed(context)) {
-            alarms.cancel(pending(context, ACTION_WORD, WORD_REQUEST))
+            runCatching { alarms.cancel(pending(context, ACTION_WORD, WORD_REQUEST)) }
             return
         }
-        createChannels(context)
+        runCatching { createChannels(context) }
         val next = WordPlan.next(now, ZoneId.systemDefault(), Settings.remindersPerDay.value,
             Settings.reminderStart.value, Settings.reminderEnd.value) ?: return
         val intent = pending(context, ACTION_WORD, WORD_REQUEST) {
             putExtra(EXTRA_SERIAL, next.serial)
             putExtra(EXTRA_SLOT, next.slot)
         }
-        alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, next.fireAt, intent)
+        setAlarm(context, next.fireAt, intent)
     }
 
     /** The reminder promised with the free trial: one notification the day before it ends. */
@@ -90,13 +124,11 @@ object Notifications {
     private fun setTrialAlarm(context: Context) {
         val at = Prefs.long(TRIAL_KEY, 0)
         if (at <= 0) return
-        alarms(context)?.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, maxOf(at, System.currentTimeMillis() + 1000),
-            pending(context, ACTION_TRIAL, TRIAL_REQUEST))
+        setAlarm(context, maxOf(at, System.currentTimeMillis() + 1000), pending(context, ACTION_TRIAL, TRIAL_REQUEST))
     }
 
     /** After a restart or a clock change: the alarms are gone or out of step. */
     fun restore(context: Context) {
-        com.vikstudios.bovary.widget.WidgetSync.refresh(context)
         scheduleWords(context)
         setTrialAlarm(context)
     }
@@ -126,7 +158,7 @@ object Notifications {
             .setSilent(slot != 0)
             .build()
         // One notification per slot of the day, as each iOS request has its own name.
-        NotificationManagerCompat.from(context).notify(WORDS_CHANNEL, slot, notification)
+        runCatching { NotificationManagerCompat.from(context).notify(WORDS_CHANNEL, slot, notification) }
     }
 
     @android.annotation.SuppressLint("MissingPermission")
@@ -143,7 +175,7 @@ object Notifications {
             .setContentIntent(openApp(context, 200, "trial"))
             .setAutoCancel(true)
             .build()
-        NotificationManagerCompat.from(context).notify(TRIAL_ID, notification)
+        runCatching { NotificationManagerCompat.from(context).notify(TRIAL_ID, notification) }
     }
 }
 

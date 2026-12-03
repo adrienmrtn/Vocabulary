@@ -20,7 +20,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForwardIos
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
@@ -48,6 +48,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
@@ -87,10 +88,7 @@ import java.time.Instant
 
 @Composable
 fun ThemesScreen() {
-    LaunchedEffect(Unit) {
-        Haptics.page()
-        Analytics.screen("themes")
-    }
+    LaunchedEffect(Unit) { Analytics.screen("themes") }
     ScreenFrame("Themes") {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -149,10 +147,7 @@ fun ListScreen(
     actions: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit = {},
     content: LazyListScope.() -> Unit,
 ) {
-    LaunchedEffect(Unit) {
-        Haptics.page()
-        Analytics.screen("list: $title", mapOf("empty" to isEmpty))
-    }
+    LaunchedEffect(Unit) { Analytics.screen("list: $title", mapOf("empty" to isEmpty)) }
     ScreenFrame(title, actions = actions) {
         if (isEmpty) {
             Text(tr(emptyMessage), style = serif(20, bold = false), color = Palette.muted, textAlign = TextAlign.Center,
@@ -202,7 +197,7 @@ fun relative(stamp: String, now: Instant = Instant.now()): String? {
 
 // Collections
 
-/** A row that opens a menu on a long press, as `.contextMenu` does on iOS. */
+/** A row that opens a menu on a long press. */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun WithMenu(
@@ -212,7 +207,8 @@ fun WithMenu(
     content: @Composable () -> Unit,
 ) {
     var open by remember { mutableStateOf(false) }
-    Box(modifier.combinedClickable(interactionSource = remember { MutableInteractionSource() }, indication = null,
+    Box(modifier.clip(RoundedCornerShape(16.dp)).combinedClickable(interactionSource = remember { MutableInteractionSource() },
+        indication = androidx.compose.material3.ripple(),
         onLongClick = { Haptics.select(); open = true }, onClick = { onClick?.invoke() })) {
         content()
         DropdownMenu(open, onDismissRequest = { open = false }, containerColor = Color.White) {
@@ -286,7 +282,7 @@ fun CollectionsScreen() {
                         Text(tr(collection.name), style = serif(22), color = Palette.ink)
                         Text(count(collection.words.size), style = sans(14), color = Palette.muted)
                     }
-                    Icon(Icons.AutoMirrored.Filled.ArrowForwardIos, null, tint = Palette.muted, modifier = Modifier.size(14.dp))
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
                 }
             }
         }
@@ -316,7 +312,8 @@ fun CollectionsScreen() {
 @Composable
 fun AddButton(label: String, onClick: () -> Unit) {
     val text = tr(label)
-    Box(Modifier.size(44.dp).semantics { contentDescription = text }.pressable(onClick = onClick),
+    Box(Modifier.size(48.dp).semantics { contentDescription = text }.clip(androidx.compose.foundation.shape.CircleShape)
+        .pressable(onClick = onClick),
         contentAlignment = Alignment.Center) {
         Icon(Icons.Filled.Add, null, tint = Palette.brandBlue, modifier = Modifier.size(26.dp))
     }
@@ -334,7 +331,8 @@ fun CollectionScreen(id: String) {
         actions = {
             val label = tr("Collection")
             Box {
-                Box(Modifier.size(44.dp).semantics { contentDescription = label }.pressable { menu = true },
+                Box(Modifier.size(48.dp).semantics { contentDescription = label }.clip(androidx.compose.foundation.shape.CircleShape)
+                    .pressable { menu = true },
                     contentAlignment = Alignment.Center) {
                     Icon(Icons.Filled.MoreVert, null, tint = Palette.brandBlue)
                 }

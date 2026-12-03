@@ -16,8 +16,6 @@ sealed interface Screen {
     data object Settings : Screen
     data object Reminders : Screen
     data object Voices : Screen
-    data object AppIcon : Screen
-    data object Widget : Screen
     data object Language : Screen
     /** A game. `pool` names the words asked about; null is the whole catalogue. */
     data class Game(val mode: String, val title: String, val pool: List<String>? = null, val topic: String? = null) : Screen
@@ -56,7 +54,6 @@ object Nav {
 
     /** Pushes a screen where the member is: inside the top sheet if one is open, else on the current tab. */
     fun push(screen: Screen) {
-        Haptics.page()
         val top = sheets.lastOrNull()
         if (top != null) top.stack.add(screen) else stacks[tab].add(screen)
     }

@@ -1,0 +1,13 @@
+# Leaves the offer with the system back, as a member would: on the main offer
+# it does what the close button does (which may bring the lower price), on the
+# lower price what "No thanks" does.
+appId: com.vikstudios.bovary
+---
+- repeat:
+    times: 3
+    while:
+      visible: "Restore|No thanks|Claim my discount|Plans are not available right now."
+    commands:
+      - runFlow: anr.yaml
+      - back
+      - waitForAnimationToEnd

@@ -1,0 +1,15 @@
+# Maestro runs the flows of this folder in this order (not in file order by itself),
+# and goes on after a failure so each area gets its own result.
+flows:
+  - "*"
+executionOrder:
+  continueOnFailure: true
+  flowsOrder:
+    - 00_launch
+    - 01_onboarding
+    - 02_home
+    - 03_topics
+    - 04_practice_stats
+    - 05_profile_settings
+    - 06_delete_data
+    - 07_relaunch

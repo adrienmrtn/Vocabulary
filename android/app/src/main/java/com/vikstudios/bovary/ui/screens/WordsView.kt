@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -23,7 +24,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForwardIos
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.AccountBalance
@@ -42,7 +43,7 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LooksOne
 import androidx.compose.material.icons.filled.LooksTwo
 import androidx.compose.material.icons.filled.Looks3
-import androidx.compose.material.icons.filled.MoreHoriz
+import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Science
@@ -172,7 +173,6 @@ private fun Feed(words: List<Word>, theme: AppTheme) {
                 first = false
                 return@collect
             }
-            Haptics.page()
             word?.let { UserStore.markSeen(it.text) }
         }
     }
@@ -229,12 +229,12 @@ private fun TopBar(theme: AppTheme, filterId: String) {
         Spacer(Modifier.weight(1f))
         val label = tr("Feed options")
         Box(
-            Modifier.size(44.dp).semantics { contentDescription = label }
+            Modifier.size(48.dp).semantics { contentDescription = label }.clip(CircleShape)
                 .pressable { Haptics.tap(); Nav.present(Sheet.FeedOptions) },
         ) {
             Box(Modifier.fillMaxSize().clip(CircleShape).background(theme.text.copy(alpha = 0.1f))
                 .border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape), contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.MoreHoriz, null, tint = theme.text, modifier = Modifier.size(24.dp))
+                Icon(Icons.Filled.Tune, null, tint = theme.text, modifier = Modifier.size(22.dp))
             }
             // A dot says the feed is filtered.
             if (filterId != FeedFilter.everything.id) {
@@ -257,7 +257,7 @@ private fun Crown(theme: AppTheme) {
         }
     }
     Row(
-        Modifier.height(44.dp).clip(CircleShape).background(theme.text.copy(alpha = 0.1f))
+        Modifier.height(48.dp).clip(CircleShape).background(theme.text.copy(alpha = 0.1f))
             .border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape)
             .pressable {
                 Haptics.tap()
@@ -300,7 +300,7 @@ private fun WordPage(word: Word, theme: AppTheme) {
         Text(word.text, style = serif(52), color = theme.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
         val listen = tr("Listen to %@", word.text)
         Row(
-            Modifier.height(44.dp).semantics { contentDescription = listen }.clip(CircleShape)
+            Modifier.heightIn(min = 48.dp).semantics { contentDescription = listen }.clip(CircleShape)
                 .background(theme.text.copy(alpha = 0.08f)).border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape)
                 .pressable {
                     Haptics.tap()
@@ -315,7 +315,7 @@ private fun WordPage(word: Word, theme: AppTheme) {
         Text(word.definition, style = serif(22, bold = false), color = theme.text, textAlign = TextAlign.Center)
         // The way into the word's story: the one thing to tap on the page.
         Row(
-            Modifier.padding(top = 14.dp).height(52.dp).clip(CircleShape).background(theme.text)
+            Modifier.padding(top = 14.dp).heightIn(min = 52.dp).clip(CircleShape).background(theme.text)
                 .pressable {
                     Haptics.tap()
                     Nav.present(Sheet.WordDetail(word))
@@ -348,7 +348,7 @@ private fun WordPage(word: Word, theme: AppTheme) {
 @Composable
 private fun PageAction(icon: ImageVector, label: String, theme: AppTheme, onClick: () -> Unit) {
     val text = tr(label)
-    Box(Modifier.size(48.dp).semantics { contentDescription = text }.pressable(onClick = onClick),
+    Box(Modifier.size(48.dp).semantics { contentDescription = text }.clip(CircleShape).pressable(onClick = onClick),
         contentAlignment = Alignment.Center) {
         Icon(icon, null, tint = theme.text, modifier = Modifier.size(26.dp))
     }
@@ -419,7 +419,7 @@ private fun FilterChip(filter: FeedFilter, modifier: Modifier) {
     val locked = filter.isLocked(Subscriptions.isPremium)
     val shape = RoundedCornerShape(16.dp)
     Row(
-        modifier.fillMaxWidth().height(52.dp).semantics { selected = on }.clip(shape)
+        modifier.fillMaxWidth().heightIn(min = 52.dp).semantics { selected = on }.clip(shape)
             .background(if (on) Palette.brandBlue else Color.White)
             .border(1.5.dp, if (on) Color.Transparent else Palette.line, shape)
             .pressable {
@@ -446,12 +446,12 @@ private fun FilterChip(filter: FeedFilter, modifier: Modifier) {
 /** A row that opens another screen: an icon, a title, a chevron. */
 @Composable
 fun LinkRow(icon: ImageVector, title: String, trailing: String? = null, onClick: () -> Unit) {
-    Row(Modifier.fillMaxWidth().height(56.dp).pressable(onClick = onClick).padding(horizontal = 16.dp),
+    Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable(onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.width(24.dp).size(20.dp))
         Text(tr(title), style = sans(16, FontWeight.Medium), color = Palette.ink, modifier = Modifier.weight(1f))
         if (trailing != null) Text(trailing, style = sans(15), color = Palette.muted, maxLines = 1)
-        Icon(Icons.AutoMirrored.Filled.ArrowForwardIos, null, tint = Palette.muted, modifier = Modifier.size(13.dp))
+        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
     }
 }
 

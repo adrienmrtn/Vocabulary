@@ -1,0 +1,14 @@
+# Opened again without clearing anything: straight to the tabs, not the onboarding.
+appId: com.vikstudios.bovary
+---
+- stopApp
+- launchApp:
+    stopApp: true
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: "Practice"
+- assertNotVisible: "Get started"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 07_01_relaunch

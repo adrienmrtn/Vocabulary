@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -22,7 +23,7 @@ import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForwardIos
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.filled.FormatAlignLeft
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
@@ -80,7 +81,7 @@ import java.text.Normalizer
 @Composable
 fun TabColumn(content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit) {
     Column(
-        Modifier.fillMaxSize().background(Palette.cream).statusBarsPadding().verticalScroll(rememberScrollState())
+        Modifier.fillMaxSize().background(Palette.cream).statusBarsPadding().imePadding().verticalScroll(rememberScrollState())
             .padding(horizontal = 20.dp).padding(bottom = 24.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
         content = content,
@@ -235,7 +236,7 @@ fun PracticeView() {
                 Text(tr("Quick quiz"), style = serif(20), color = Palette.ink)
                 Text(tr("Ten questions, a mix of all games"), style = sans(14), color = Palette.muted)
                 Text(tr("Start"), style = sans(14, FontWeight.SemiBold), color = Color(0xFF0A4FDB), maxLines = 1,
-                    modifier = Modifier.padding(top = 8.dp).height(44.dp).clip(CircleShape).background(Palette.blueTint)
+                    modifier = Modifier.padding(top = 8.dp).heightIn(min = 48.dp).clip(CircleShape).background(Palette.blueTint)
                         .pressable { Nav.push(Screen.Game(GameMode.SHUFFLE.id, GameMode.SHUFFLE.title)) }
                         .padding(horizontal = 16.dp, vertical = 12.dp))
             }
@@ -314,7 +315,7 @@ fun StatsView() {
                 Text(tr("Take a test"), style = serif(20), color = Palette.ink)
                 Text(tr(GameMode.SHUFFLE.rule), style = sans(14), color = Palette.muted)
             }
-            Icon(Icons.AutoMirrored.Filled.ArrowForwardIos, null, tint = Palette.muted, modifier = Modifier.size(14.dp))
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
         }
         Row(Modifier.rise(0.08).fillMaxWidth().card().padding(16.dp), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(16.dp)) {

@@ -1,0 +1,10 @@
+# The CI emulator is slow: a system app (often the Pixel Launcher) can show
+# "isn't responding" over the app. Wait for it rather than fail.
+appId: com.vikstudios.bovary
+---
+- runFlow:
+    when:
+      visible: ".*isn't responding"
+    commands:
+      - takeScreenshot: system_anr_dialog
+      - tapOn: "Wait"

@@ -29,8 +29,6 @@ private fun analyticsName(screen: Screen): String? = when (screen) {
     Screen.Settings -> "settings"
     Screen.Reminders -> "reminders"
     Screen.Voices -> "voices"
-    Screen.AppIcon -> "app_icon"
-    Screen.Widget -> "widgets"
     Screen.Language -> "language"
     else -> null
 }
@@ -51,8 +49,6 @@ fun ScreenContent(screen: Screen) {
         Screen.Settings -> SettingsScreen()
         Screen.Reminders -> RemindersScreen()
         Screen.Voices -> VoiceScreen()
-        Screen.AppIcon -> IconScreen()
-        Screen.Widget -> WidgetScreen()
         Screen.Language -> LanguageScreen()
     }
 }
