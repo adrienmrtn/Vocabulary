@@ -15,6 +15,11 @@ on:
         type: choice
         options: [debug, release]
         default: debug
+      image:
+        description: "Emulator system image: google_apis, or google_apis_playstore (with Google Play, like a real phone)"
+        type: choice
+        options: [google_apis, google_apis_playstore]
+        default: google_apis
 
 concurrency:
   group: android-smoke-${{ github.ref }}
@@ -68,7 +73,7 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 35
-          target: google_apis
+          target: ${{ inputs.image || 'google_apis' }}
           arch: x86_64
           profile: pixel_7
           disable-animations: true
