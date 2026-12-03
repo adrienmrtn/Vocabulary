@@ -3,7 +3,9 @@ name: Android smoke test
 # Runs the debug app on an Android emulator and drives it with the Maestro
 # flows in android/maestro, in file order. Keeps a screenshot of each step,
 # the app's log and any crash, as the artifact "android-smoke". Started by
-# hand: choose the branch in "Use workflow from". Sign-in with Google and
+# hand: choose the branch in "Use workflow from". The same files are also
+# pushed, on their own, to the branch "ci/android-smoke-results" (replaced at
+# each run), so they can be read without downloading the artifact. Sign-in with Google and
 # purchases cannot be tested here (no Google account on the emulator).
 on:
   workflow_dispatch:
@@ -17,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -67,3 +69,17 @@ jobs:
             smoke
             ~/.maestro/tests
           if-no-files-found: warn
+      - name: Publish the results to their branch
+        if: always()
+        run: |
+          rm -rf "$RUNNER_TEMP/results" && mkdir -p "$RUNNER_TEMP/results"
+          cp -r smoke/. "$RUNNER_TEMP/results/" 2>/dev/null || true
+          find ~/.maestro/tests -name '*.png' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
+          find ~/.maestro/tests -name 'maestro.log' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
+          cd "$RUNNER_TEMP/results"
+          printf 'Run %s on %s (%s)\n' "$GITHUB_RUN_ID" "$GITHUB_REF_NAME" "$GITHUB_SHA" > RUN.txt
+          git init -q -b ci/android-smoke-results
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -q -m "Android smoke test results, run $GITHUB_RUN_ID"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ci/android-smoke-results
