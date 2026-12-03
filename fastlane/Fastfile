@@ -58,3 +58,23 @@ platform :ios do
     end
   end
 end
+
+platform :android do
+  desc "Send the signed bundle to the internal testing track of Google Play"
+  lane :internal do
+    upload_to_play_store(
+      package_name: "com.vikstudios.bovary",
+      json_key_data: ENV.fetch("PLAY_SERVICE_ACCOUNT_JSON"),
+      track: "internal",
+      aab: "android/app/build/outputs/bundle/release/app-release.aab",
+      metadata_path: "./fastlane/metadata/android",
+      # The store texts only when asked; never screenshots or changelogs from here.
+      skip_upload_metadata: ENV["SEND_METADATA"] != "true",
+      skip_upload_changelogs: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true,
+      # An app never published can only receive draft releases.
+      release_status: ENV.fetch("PLAY_RELEASE_STATUS", "draft")
+    )
+  end
+end
