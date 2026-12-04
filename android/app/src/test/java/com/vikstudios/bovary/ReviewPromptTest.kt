@@ -10,10 +10,12 @@ class ReviewPromptTest {
 
     @Test
     fun twiceAtMost() {
-        assertTrue(ReviewPrompt.shouldAsk(0, 0, 0, 0))
-        assertTrue(ReviewPrompt.shouldAsk(1, 4, 3 * day, 0))
-        assertFalse(ReviewPrompt.shouldAsk(1, 3, 10 * day, 0))
-        assertFalse(ReviewPrompt.shouldAsk(1, 9, 2 * day, 0))
+        assertFalse(ReviewPrompt.shouldAsk(0, 0, 0, 0))
+        assertFalse(ReviewPrompt.shouldAsk(0, 2, 0, 0))
+        assertTrue(ReviewPrompt.shouldAsk(0, 3, 0, 0))
+        assertTrue(ReviewPrompt.shouldAsk(1, 7, 7 * day, 0))
+        assertFalse(ReviewPrompt.shouldAsk(1, 6, 30 * day, 0))
+        assertFalse(ReviewPrompt.shouldAsk(1, 9, 6 * day, 0))
         assertFalse(ReviewPrompt.shouldAsk(2, 99, 99 * day, 0))
     }
 }
