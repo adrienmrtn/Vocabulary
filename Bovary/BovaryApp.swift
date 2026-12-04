@@ -108,13 +108,15 @@ struct MainTabView: View {
             Analytics.screen(MainTabView.names[new] ?? "tab_\(new)")
         }
         .task {
-            // Apple's own rating prompt, twice at most: once on arriving in the
-            // app for the first time, once after a few days of use. iOS decides
-            // whether it is shown at all.
+            // Apple's own rating prompt, twice at most and never on first launch
+            // or during onboarding: once after three days of use, once more after
+            // a week of use and at least a week later. iOS decides whether it is
+            // shown at all.
             let days = UserStore.shared.state.activityDays.count
             let now = Date().timeIntervalSince1970
-            let later = reviewStage == 1 && days >= 4 && now - reviewFirstAsk >= 3 * 86_400
-            guard reviewStage == 0 || later else { return }
+            let first = reviewStage == 0 && days >= 3
+            let later = reviewStage == 1 && days >= 7 && now - reviewFirstAsk >= 7 * 86_400
+            guard first || later else { return }
             try? await Task.sleep(nanoseconds: 2_500_000_000)
             guard !Task.isCancelled else { return }
             if reviewStage == 0 { reviewFirstAsk = now }

@@ -10,19 +10,20 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlin.coroutines.resume
 
 /**
- * Google Play's own rating prompt, twice at most, as on iOS: once on arriving
- * in the app for the first time, once after a few days of use. Play decides
- * whether it is shown at all.
+ * Google Play's own rating prompt, twice at most, as on iOS, and never on first
+ * launch or during onboarding: once after three days of use, once more after a
+ * week of use and at least a week later. Play decides whether it is shown at all.
  */
 object ReviewPrompt {
-    /** 0: never asked. 1: asked on arriving in the app. 2: asked again after a few days. */
+    /** 0: never asked. 1: asked after three days of use. 2: asked again after a week. */
     private const val STAGE_KEY = "reviewStage"
     /** When the first request was made, in milliseconds since 1970. */
     private const val FIRST_KEY = "reviewFirstAsk"
 
     /** Whether to ask now. Pure, for the tests. */
     fun shouldAsk(stage: Int, activeDays: Int, now: Long, firstAsk: Long): Boolean =
-        stage == 0 || (stage == 1 && activeDays >= 4 && now - firstAsk >= 3 * 86_400_000L)
+        (stage == 0 && activeDays >= 3) ||
+            (stage == 1 && activeDays >= 7 && now - firstAsk >= 7 * 86_400_000L)
 
     suspend fun maybeAsk(activity: Activity) {
         val stage = Prefs.int(STAGE_KEY, 0)
