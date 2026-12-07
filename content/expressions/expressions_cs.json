@@ -1,0 +1,890 @@
+[
+ {
+  "id": "cs-mit-maslo-na-hlave",
+  "expression": "Mít máslo na hlavě",
+  "meaning": "Mít špatné svědomí; být sám vinen tím, co vytýká jiným.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Lidová anekdota",
+  "hook": "Proč by si někdo dával máslo na hlavu?",
+  "story": [
+   {
+    "title": "Zloděj s kloboukem",
+    "text": "Rčení se vysvětluje lidovou historkou o člověku, který na trhu ukradl máslo a schoval si ho pod klobouk. Historka se vypráví v několika podobách."
+   },
+   {
+    "title": "Prozrazen sluncem",
+    "text": "Na slunci či v teple se máslo začalo rozpouštět a stékat mu po tváři. Zloděje tak prozradilo právě to, co ukradl."
+   },
+   {
+    "title": "I u sousedů",
+    "text": "Podobné rčení znají i Němci. Smysl je všude stejný: kdo má máslo na hlavě, neměl by soudit druhé."
+   }
+  ],
+  "today": "Dnes říkáme, že má máslo na hlavě ten, kdo kritizuje jiné, ač sám není bez viny.",
+  "examples": [
+   "Ať radši mlčí, sám má máslo na hlavě.",
+   "Kdo má máslo na hlavě, nemá chodit na slunce."
+  ],
+  "quiz": {
+   "question": "Co podle historky prozradilo zloděje?",
+   "choices": [
+    "Štěkající pes",
+    "Rozpouštějící se máslo",
+    "Prázdná kapsa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-koupit-zajice-v-pytli",
+  "expression": "Koupit zajíce v pytli",
+  "meaning": "Koupit něco neviděného a nechat se ošidit.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Středověk",
+  "hook": "Proč si Češi kupují v pytli zajíce, a ne kočku?",
+  "story": [
+   {
+    "title": "Zboží v pytli",
+    "text": "Na trzích se drobná zvířata a zvěřina prodávaly v pytlích, aby se dobře nesly domů. Kupec musel věřit slovu prodavače."
+   },
+   {
+    "title": "Kočka místo zajíce",
+    "text": "Nejčastěji se vysvětluje, že nepoctivý prodavač strčil do pytle místo zajíce kočku. Podvod se prozradil až doma."
+   },
+   {
+    "title": "Česká varianta",
+    "text": "Němci a Poláci kupují v pytli rovnou kočku, Angličané prase. Čeština si vybrala zajíce, ponaučení však zůstává stejné."
+   }
+  ],
+  "today": "Dnes to říkáme o každém nákupu či dohodě naslepo.",
+  "examples": [
+   "Koupit dům bez prohlídky je jako koupit zajíce v pytli.",
+   "Nechci kupovat zajíce v pytli, nejdřív to chci vidět."
+  ],
+  "quiz": {
+   "question": "Které zvíře podle vysvětlení podstrčil prodavač?",
+   "choices": [
+    "Krysu",
+    "Kočku",
+    "Slepici"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-prijit-s-krizkem-po-funuse",
+  "expression": "Přijít s křížkem po funuse",
+  "meaning": "Přijít s něčím pozdě, když už to nemá smysl.",
+  "level": 1,
+  "theme": "church",
+  "era": "Křesťanský pohřeb",
+  "hook": "Proč je kříž po pohřbu k ničemu?",
+  "story": [
+   {
+    "title": "Pohřební průvod",
+    "text": "Při tradičním křesťanském pohřbu se v čele průvodu nesl kříž. Za ním kráčel kněz, rakev a smuteční hosté."
+   },
+   {
+    "title": "Pozdě",
+    "text": "Kdo by s křížkem přiběhl až po skončení pohřbu, přinesl by věc, která už nemá své místo. Obřad je dávno u konce."
+   },
+   {
+    "title": "Pozdní nápady",
+    "text": "Odtud rčení o všech, kdo nabízejí pomoc, radu či omluvu ve chvíli, kdy už je pozdě."
+   }
+  ],
+  "today": "Dnes to říkáme o radách, nápadech a omluvách, které přicházejí příliš pozdě.",
+  "examples": [
+   "S tou radou jdeš s křížkem po funuse.",
+   "Úřad zareagoval s křížkem po funuse, škoda už byla napáchána."
+  ],
+  "quiz": {
+   "question": "Kde se nesl kříž při tradičním pohřbu?",
+   "choices": [
+    "V čele průvodu",
+    "Na konci průvodu",
+    "Vůbec se nenesl"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-mlatit-prazdnou-slamu",
+  "expression": "Mlátit prázdnou slámu",
+  "meaning": "Mluvit zbytečně, bez obsahu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Venkov",
+  "hook": "Co získáte, když mlátíte slámu bez zrní?",
+  "story": [
+   {
+    "title": "Cepy na mlatě",
+    "text": "Obilí se dlouho mlátilo ručně cepy na mlatě ve stodole. Údery uvolňovaly zrno z klasů a zůstávala sláma."
+   },
+   {
+    "title": "Marná práce",
+    "text": "Kdo by mlátil slámu, ze které už zrno vypadalo, nadřel by se a nezískal nic. Práce by byla hlučná, ale prázdná."
+   },
+   {
+    "title": "Řeči bez zrna",
+    "text": "Z venkovské zkušenosti vzniklo rčení o planých řečech. Kdo mlátí prázdnou slámu, mluví hodně, ale neřekne nic."
+   }
+  ],
+  "today": "Dnes to říkáme o poradách, projevech a debatách bez obsahu.",
+  "examples": [
+   "Celé odpoledne jsme na poradě mlátili prázdnou slámu.",
+   "Politici zase mlátí prázdnou slámu."
+  ],
+  "quiz": {
+   "question": "Čím se dříve ručně mlátilo obilí?",
+   "choices": [
+    "Kosami",
+    "Hráběmi",
+    "Cepy"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-kdo-driv-prijde-ten-driv-mele",
+  "expression": "Kdo dřív přijde, ten dřív mele",
+  "meaning": "Kdo přijde první, má přednost.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Středověk",
+  "hook": "Jak souvisí fronta ve mlýně se středověkým právem?",
+  "story": [
+   {
+    "title": "Ve mlýně",
+    "text": "Sedláci vozili obilí k mlynáři a čekali, až na ně přijde řada. Pořadí se řídilo jednoduchým pravidlem: kdo dorazil dřív, ten dřív mlel."
+   },
+   {
+    "title": "Psané právo",
+    "text": "Toto pravidlo zachytilo už ve 13. století Saské zrcadlo, slavná německá sbírka práva Eikeho z Repgow. Platilo tedy jako právní zásada, ne jen jako zvyk."
+   },
+   {
+    "title": "Fronta všude",
+    "text": "Rčení se ujalo v mnoha jazycích a dnes platí u přepážek, v obchodech i při rezervaci vstupenek."
+   }
+  ],
+  "today": "Dnes to říkáme, když se něco rozděluje podle pořadí příchodu.",
+  "examples": [
+   "Vstupenek je málo, kdo dřív přijde, ten dřív mele.",
+   "Na slevy platí: kdo dřív přijde, ten dřív mele."
+  ],
+  "quiz": {
+   "question": "Která středověká sbírka práva pravidlo zachytila?",
+   "choices": [
+    "Zlatá bula sicilská",
+    "Maiestas Carolina",
+    "Saské zrcadlo"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-pamatovat-marii-terezii",
+  "expression": "Pamatovat Marii Terezii",
+  "meaning": "Být velmi starý, zastaralý.",
+  "level": 1,
+  "theme": "court",
+  "era": "18. století",
+  "hook": "Proč staré věci „pamatují Marii Terezii“?",
+  "story": [
+   {
+    "title": "Panovnice",
+    "text": "Marie Terezie vládla habsburské monarchii, a tedy i českým zemím, v letech 1740 až 1780. Byla jedinou ženou, která vládla jako česká královna z vlastního práva."
+   },
+   {
+    "title": "Reformy",
+    "text": "Za její vlády vznikla řada institucí, které přetrvaly velmi dlouho. Roku 1774 například zavedla povinnou školní docházku."
+   },
+   {
+    "title": "Staré jako ona",
+    "text": "Proto se o něčem velmi starém říká, že to pamatuje Marii Terezii. Často jde o budovy, zákony nebo vybavení úřadů."
+   }
+  ],
+  "today": "Dnes to říkáme žertem o všem zastaralém, od nábytku po předpisy.",
+  "examples": [
+   "Ta kamna pamatují Marii Terezii.",
+   "Některé paragrafy pamatují snad ještě Marii Terezii."
+  ],
+  "quiz": {
+   "question": "Co Marie Terezie zavedla roku 1774?",
+   "choices": [
+    "Zrušení nevolnictví",
+    "Povinnou školní docházku",
+    "Občanský zákoník"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-delat-z-nekoho-kasparka",
+  "expression": "Dělat z někoho kašpárka",
+  "meaning": "Zesměšňovat někoho, dělat z něj šaška.",
+  "level": 1,
+  "theme": "stage",
+  "era": "18.–19. století",
+  "hook": "Odkud přišel do českých loutkových divadel Kašpárek?",
+  "story": [
+   {
+    "title": "Vídeňský Kasperl",
+    "text": "Postava Kašpárka vychází z vídeňského Kasperla, komické figury lidového divadla. Proslavil ji koncem 18. století herec Johann La Roche."
+   },
+   {
+    "title": "Česká loutka",
+    "text": "Kočovní loutkáři, mezi nimi Matěj Kopecký, hráli s komickou figurou i na loutkovém jevišti. Kašpárek se stal hlavním šprýmařem českého loutkového divadla."
+   },
+   {
+    "title": "Za blázna",
+    "text": "Kašpárek je ten, komu se všichni smějí. Kdo dělá z někoho kašpárka, staví ho do role směšné figurky."
+   }
+  ],
+  "today": "Dnes to říkáme, když si někdo z druhého dělá legraci nebo ho ponižuje.",
+  "examples": [
+   "Nenech ze sebe dělat kašpárka.",
+   "Šéf z nás na poradě udělal kašpárky."
+  ],
+  "quiz": {
+   "question": "Ze které postavy Kašpárek vychází?",
+   "choices": [
+    "Z italského Pulcinelly",
+    "Z vídeňského Kasperla",
+    "Z anglického Punche"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-trefa-do-cerneho",
+  "expression": "Trefa do černého",
+  "meaning": "Zásah přesně do podstaty; naprosto správný odhad.",
+  "level": 1,
+  "theme": "war",
+  "era": "Střelecká tradice",
+  "hook": "Proč je střed terče černý?",
+  "story": [
+   {
+    "title": "Terč",
+    "text": "Na střeleckém terči bývá střed zvýrazněn černou plochou. Zásah do ní znamená nejvyšší počet bodů."
+   },
+   {
+    "title": "Výcvik i zábava",
+    "text": "Střelba do terče byla po staletí součástí vojenského výcviku i oblíbenou soutěží měšťanských střelců."
+   },
+   {
+    "title": "Přesný zásah",
+    "text": "Kdo se trefí do černého, zasáhne přesně cíl. Dnes jde o trefnou poznámku, nápad nebo odhad."
+   }
+  ],
+  "today": "Dnes to říkáme o přesné poznámce, dárku nebo odhadu.",
+  "examples": [
+   "Tvoje poznámka byla trefa do černého.",
+   "S tím dárkem jsi trefil do černého."
+  ],
+  "quiz": {
+   "question": "Co znamená zásah do černé plochy terče?",
+   "choices": [
+    "Diskvalifikaci",
+    "Konec soutěže",
+    "Nejvyšší počet bodů"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-svejkovat",
+  "expression": "Švejkovat",
+  "meaning": "Předstírat horlivost či prostoduchost a tím nenápadně mařit příkazy.",
+  "level": 2,
+  "theme": "war",
+  "era": "1921–1923",
+  "hook": "Jak se dá vzdorovat armádě úsměvem?",
+  "story": [
+   {
+    "title": "Dobrý voják",
+    "text": "Jaroslav Hašek vydával v letech 1921 až 1923 román Osudy dobrého vojáka Švejka za světové války. Švejk slouží v rakousko-uherské armádě za první světové války."
+   },
+   {
+    "title": "Horlivá prostoduchost",
+    "text": "Švejk plní všechno s nadšením a doslova, až z rozkazů vzniká zmatek. Nikdo neví, zda je opravdu prostoduchý, nebo jen dokonale předstírá."
+   },
+   {
+    "title": "Sloveso",
+    "text": "Z jeho jména vzniklo sloveso švejkovat i podstatné jméno švejkování. Označují vzdor skrytý za poslušnou tváří."
+   }
+  ],
+  "today": "Dnes se tak říká pasivnímu odporu vůči úřadům či nadřízeným, schovanému za předstíranou ochotu.",
+  "examples": [
+   "Na úřadě se naučil dokonale švejkovat.",
+   "Celá parta švejkovala, dokud šéf příkaz nezrušil."
+  ],
+  "quiz": {
+   "question": "Kdo napsal Švejka?",
+   "choices": [
+    "Karel Čapek",
+    "Jaroslav Hašek",
+    "Bohumil Hrabal"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-hrat-prim",
+  "expression": "Hrát prim",
+  "meaning": "Mít hlavní slovo, vést.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Hudební tradice",
+  "hook": "Kdo v kapele hraje prim?",
+  "story": [
+   {
+    "title": "První hlas",
+    "text": "Prim je první, nejvyšší hlas v hudebním souboru, typicky první housle. Slovo pochází z latinského primus, první."
+   },
+   {
+    "title": "Primáš",
+    "text": "Primáš v lidové muzice vede kapelu, udává tempo a hraje melodii. Ostatní muzikanti se řídí podle něj."
+   },
+   {
+    "title": "Ve společnosti",
+    "text": "Kdo hraje prim, udává tón i mimo hudbu: ve firmě, v rodině nebo ve sportu."
+   }
+  ],
+  "today": "Dnes to říkáme o tom, kdo vede a ostatní se podle něj řídí.",
+  "examples": [
+   "Ve třídě hraje prim Petr.",
+   "Na trhu s auty hrají prim velké koncerny."
+  ],
+  "quiz": {
+   "question": "Jak se jmenuje vedoucí houslista lidové kapely?",
+   "choices": [
+    "Basista",
+    "Cimbalista",
+    "Primáš"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-dostat-se-pod-cepec",
+  "expression": "Dostat se pod čepec",
+  "meaning": "Vdát se (o ženě).",
+  "level": 2,
+  "theme": "farm",
+  "era": "Lidové svatební obyčeje",
+  "hook": "Proč nevěsta po svatbě měnila pokrývku hlavy?",
+  "story": [
+   {
+    "title": "Věneček a čepec",
+    "text": "Svobodné dívky nosily na hlavě věneček a vlasy volně nebo spletené. Vdaná žena si vlasy zakrývala čepcem."
+   },
+   {
+    "title": "Čepení",
+    "text": "Součástí lidové svatby bylo čepení. Ženy nevěstě sňaly věneček a nasadily jí čepec, znamení nového stavu."
+   },
+   {
+    "title": "Jen pro nevěsty",
+    "text": "Rčení se proto týká jen žen. Čepce ze všedního života dávno zmizely, ale v češtině rčení přežívá."
+   }
+  ],
+  "today": "Dnes to říkáme žertem o ženě, která se vdala.",
+  "examples": [
+   "Sestra se konečně dostala pod čepec.",
+   "Matka ji chtěla co nejdřív dostat pod čepec."
+  ],
+  "quiz": {
+   "question": "Co nevěstě při čepení sňaly?",
+   "choices": [
+    "Věneček",
+    "Závoj",
+    "Prsten"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-peceny-holub",
+  "expression": "Pečený holub nikomu do huby nevletí",
+  "meaning": "Nic není zadarmo, o vše se člověk musí přičinit.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Středověké představy",
+  "hook": "Kde létají pečení holubi?",
+  "story": [
+   {
+    "title": "Země hojnosti",
+    "text": "Ve středověkých a raně novověkých vyprávěních se objevuje pohádková země hojnosti, kde nikdo nepracuje. V německé tradici se jmenuje Schlaraffenland."
+   },
+   {
+    "title": "Holubi a klobásy",
+    "text": "V té zemi visí klobásy na plotech a pečení ptáci sami letí lidem do úst. Popsal ji například Hans Sachs roku 1530 a namaloval Pieter Bruegel starší."
+   },
+   {
+    "title": "Skutečnost",
+    "text": "Rčení je střízlivou odpovědí na tento sen. Ve skutečném světě pečený holub nikomu do huby nevletí."
+   }
+  ],
+  "today": "Dnes to říkáme těm, kdo čekají úspěch bez práce.",
+  "examples": [
+   "Musíš se učit, pečený holub ti do huby nevletí.",
+   "Zakázky si musíme shánět sami, pečený holub nám do huby nevletí."
+  ],
+  "quiz": {
+   "question": "Kdo zemi hojnosti namaloval?",
+   "choices": [
+    "Albrecht Dürer",
+    "Pieter Bruegel starší",
+    "Hieronymus Bosch"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-neni-zadne-terno",
+  "expression": "To není žádné terno",
+  "meaning": "Není to nic výhodného ani skvělého.",
+  "level": 2,
+  "theme": "trade",
+  "era": "18. století",
+  "hook": "Co bylo terno a proč po něm všichni toužili?",
+  "story": [
+   {
+    "title": "Loterie",
+    "text": "Číselná loterie se v habsburských zemích rozšířila v 18. století. Sázející tipovali čísla, z nichž se pak losovalo."
+   },
+   {
+    "title": "Tři čísla",
+    "text": "Terno, z italského slova pro trojici, znamenalo výhru tří uhodnutých čísel. Bylo to vzácné štěstí a slušný zisk."
+   },
+   {
+    "title": "Velká výhra",
+    "text": "Terno se proto stalo slovem pro mimořádnou výhru. Mnohem častěji ale slyšíme zápor: to tedy žádné terno není."
+   }
+  ],
+  "today": "Dnes to říkáme o nabídkách, pracích či koupích, které nijak neoslní.",
+  "examples": [
+   "Ta brigáda není žádné terno, ale něco vydělám.",
+   "Byt jsme koupili levně, to bylo terno!"
+  ],
+  "quiz": {
+   "question": "Kolik uhodnutých čísel znamenalo terno?",
+   "choices": [
+    "Tři",
+    "Dvě",
+    "Pět"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-pit-jako-duha",
+  "expression": "Pít jako duha",
+  "meaning": "Pít velmi mnoho, zvláště alkoholu.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Lidová víra",
+  "hook": "Proč by měla duha pít?",
+  "story": [
+   {
+    "title": "Lidová představa",
+    "text": "Podle staré lidové víry duha svými konci pije vodu z řek, rybníků a moří. Tou vodou pak prý znovu zaprší."
+   },
+   {
+    "title": "Nenasytná",
+    "text": "Duha tedy pije bez přestání a ve velkém. Podobné představy o pijící duze zaznamenali národopisci u řady evropských národů."
+   },
+   {
+    "title": "U stolu",
+    "text": "Kdo pije jako duha, je stejně nenasytný. Rčení se obvykle týká alkoholu."
+   }
+  ],
+  "today": "Dnes to říkáme o někom, kdo vypije velké množství, většinou alkoholu.",
+  "examples": [
+   "Na svatbě pil jako duha.",
+   "Po tom tréninku piju jako duha, ale jen vodu."
+  ],
+  "quiz": {
+   "question": "Co podle lidové víry duha pije?",
+   "choices": [
+    "Vodu z řek a moří",
+    "Rosu z trávy",
+    "Mléko z mraků"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-prijit-na-buben",
+  "expression": "Přijít na buben",
+  "meaning": "Zchudnout, přijít o majetek.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Veřejné dražby",
+  "hook": "Proč bubeník ohlašoval něčí krach?",
+  "story": [
+   {
+    "title": "Dražba",
+    "text": "Majetek dlužníků se dříve prodával ve veřejné dražbě. Aby se o ní dozvěděli zájemci, obecní bubeník ji vybubnoval po městě či obci."
+   },
+   {
+    "title": "Ostuda",
+    "text": "Bubnování všem ohlásilo, že se něčí statek bude prodávat. Kdo přišel na buben, přišel o majetek a jeho neúspěch znala celá obec."
+   },
+   {
+    "title": "Dodnes",
+    "text": "Bubeníci z obcí zmizeli, ale rčení zůstalo. Na buben dnes přicházejí firmy, kluby i jednotlivci."
+   }
+  ],
+  "today": "Dnes to říkáme o každém, kdo zkrachoval a přišel o majetek.",
+  "examples": [
+   "Kvůli dluhům přišel statek na buben.",
+   "Jestli to tak půjde dál, přijdeme na buben."
+  ],
+  "quiz": {
+   "question": "Kdo dražbu ohlašoval?",
+   "choices": [
+    "Ponocný",
+    "Kostelník",
+    "Obecní bubeník"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-skocit-nekomu-na-spek",
+  "expression": "Skočit někomu na špek",
+  "meaning": "Nechat se někým oklamat, naletět mu.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Lidová řeč",
+  "hook": "Proč myš skáče na špek?",
+  "story": [
+   {
+    "title": "Past",
+    "text": "Do pastí na myši a jiná zvířata se jako návnada dával kousek slaniny, tedy špeku. Jeho vůně zvíře přilákala."
+   },
+   {
+    "title": "Naletět",
+    "text": "Kdo skočí na špek, chytí se do pasti kvůli lákavé návnadě. Stejně dopadne člověk, kterého někdo nalákal na výhodnou nabídku."
+   },
+   {
+    "title": "Lest",
+    "text": "Rčení zdůrazňuje, že za podvodem stojí šikovná návnada. Ten, kdo ji nastražil, se směje; ten, kdo skočil, škodí sám sobě."
+   }
+  ],
+  "today": "Dnes to říkáme o každém, kdo naletí podvodníkovi, reklamě nebo vtipu.",
+  "examples": [
+   "Skočil jsem mu na špek a podepsal smlouvu.",
+   "Neskoč jim na špek, ta nabídka je až moc dobrá."
+  ],
+  "quiz": {
+   "question": "Co je to špek?",
+   "choices": [
+    "Slanina",
+    "Sýr",
+    "Chléb"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-mit-neco-na-rovasi",
+  "expression": "Mít něco na rováši",
+  "meaning": "Mít na svědomí nějaký prohřešek, za který se bude účtovat.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Středověk a novověk",
+  "hook": "Co je rováš a proč se na něj zapisovaly hříchy?",
+  "story": [
+   {
+    "title": "Dřevěná účetní kniha",
+    "text": "Rováš byla dřevěná hůlka, do které se vrubovaly zářezy. Sloužila k zaznamenávání dluhů a dodávek tam, kde se nepsalo."
+   },
+   {
+    "title": "Dvě poloviny",
+    "text": "Často se hůlka rozštípla podélně a každá strana si nechala jednu polovinu. Při vyrovnání se obě přiložily k sobě a vruby musely souhlasit."
+   },
+   {
+    "title": "Dluhy svědomí",
+    "text": "Z účetnictví přešel rováš do mravní řeči. Kdo má něco na rováši, má vroubek, který mu jednou někdo spočítá."
+   }
+  ],
+  "today": "Dnes to říkáme o člověku, který má za sebou nějaký prohřešek.",
+  "examples": [
+   "Ten kluk už má na rováši pár rozbitých oken.",
+   "Vláda má na rováši několik nesplněných slibů."
+  ],
+  "quiz": {
+   "question": "Co se do rováše vrubovalo?",
+   "choices": [
+    "Dluhy a dodávky",
+    "Modlitby",
+    "Jména svatých"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-kladivo-na-carodejnice",
+  "expression": "Kladivo na čarodějnice",
+  "meaning": "Nástroj zvůle a pronásledování, jímž se ničí nepohodlní lidé.",
+  "level": 3,
+  "theme": "court",
+  "era": "15. a 17. století",
+  "hook": "Jak se ze středověké knihy stalo české rčení?",
+  "story": [
+   {
+    "title": "Malleus maleficarum",
+    "text": "Kniha Kladivo na čarodějnice vyšla roku 1486 a jejím hlavním autorem byl dominikán Heinrich Kramer. Sloužila jako příručka k stíhání čarodějnictví."
+   },
+   {
+    "title": "Losiny a Šumperk",
+    "text": "Na severní Moravě proběhly v 70. až 90. letech 17. století čarodějnické procesy ve Velkých Losinách a v Šumperku. Vedl je inkviziční soudce Jindřich František Boblig z Edelstadtu."
+   },
+   {
+    "title": "Román a film",
+    "text": "Příběh zpracoval Václav Kaplický v románu Kladivo na čarodějnice a Otakar Vávra ve filmu z roku 1970. Od té doby je název synonymem zinscenovaného honu na nepohodlné."
+   }
+  ],
+  "today": "Dnes se o kladivu na čarodějnice mluví při nespravedlivých procesech a kampaních.",
+  "examples": [
+   "Ten zákon se stal kladivem na čarodějnice.",
+   "Kritici označili vyšetřování za kladivo na čarodějnice."
+  ],
+  "quiz": {
+   "question": "Kdo natočil film Kladivo na čarodějnice?",
+   "choices": [
+    "Miloš Forman",
+    "Jiří Menzel",
+    "Otakar Vávra"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-zlomit-nad-nekym-hul",
+  "expression": "Zlomit nad někým hůl",
+  "meaning": "Odsoudit někoho, přestat v něj věřit.",
+  "level": 3,
+  "theme": "court",
+  "era": "Středověké soudnictví",
+  "hook": "Proč soudce lámal hůl nad odsouzeným?",
+  "story": [
+   {
+    "title": "Soudcovská hůl",
+    "text": "Ve středověkém a raně novověkém soudnictví střední Evropy byla hůl znamením soudcovské moci. Soudce ji držel při vynášení rozsudku."
+   },
+   {
+    "title": "Zlomení",
+    "text": "Po vynesení rozsudku smrti soudce hůl zlomil a hodil ji před odsouzeného. Gesto říkalo, že jeho život propadl a slitování nebude."
+   },
+   {
+    "title": "Konec důvěry",
+    "text": "Dnes lámeme hůl nad tím, koho odepíšeme. Často zazní v záporu: ještě nad ním nelámejme hůl."
+   }
+  ],
+  "today": "Dnes to říkáme, když někoho předčasně odsoudíme nebo odepíšeme.",
+  "examples": [
+   "Nad tím studentem bych ještě hůl nelámal.",
+   "Novináři nad trenérem zlomili hůl po první porážce."
+  ],
+  "quiz": {
+   "question": "Kdy soudce hůl lámal?",
+   "choices": [
+    "Při korunovaci krále",
+    "Po vynesení rozsudku smrti",
+    "Na začátku každého soudu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-byt-na-indexu",
+  "expression": "Být na indexu",
+  "meaning": "Být zakázaný, nežádoucí.",
+  "level": 3,
+  "theme": "church",
+  "era": "1559–1966",
+  "hook": "Které knihy nesměl katolík číst?",
+  "story": [
+   {
+    "title": "Seznam zakázaných knih",
+    "text": "Roku 1559 vyšel první papežský Index zakázaných knih. Seznam se pak opakovaně doplňoval až do roku 1966, kdy byl zrušen."
+   },
+   {
+    "title": "Koniáš",
+    "text": "V Čechách se smutně proslavil jezuita Antonín Koniáš, který v 18. století sestavoval soupisy kacířských českých knih. Ty se pak zabavovaly a pálily."
+   },
+   {
+    "title": "Zakázaní dnes",
+    "text": "Na indexu se dnes ocitají knihy, filmy, lidé i témata, o kterých se nesmí mluvit, ať už ve škole, ve firmě, nebo v politice."
+   }
+  ],
+  "today": "Dnes to říkáme o čemkoli, co je zakázané nebo neoficiálně nežádoucí.",
+  "examples": [
+   "Za normalizace byl ten spisovatel na indexu.",
+   "U nás doma je mobil u stolu na indexu."
+  ],
+  "quiz": {
+   "question": "Kdy byl Index zakázaných knih zrušen?",
+   "choices": [
+    "1789",
+    "1918",
+    "1966"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-nemit-ani-vindru",
+  "expression": "Nemít ani vindru",
+  "meaning": "Nemít vůbec žádné peníze.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Středověk a novověk",
+  "hook": "Jaká mince byla vindra?",
+  "story": [
+   {
+    "title": "Vídeňský fenik",
+    "text": "Vindra byla drobná mince. Její jméno pochází z německého Wiener, tedy vídeňský, podle vídeňského feniku."
+   },
+   {
+    "title": "Nejmenší peníz",
+    "text": "Měla tak malou hodnotu, že se stala symbolem nejmenší možné částky. Kdo neměl ani vindru, neměl opravdu nic."
+   },
+   {
+    "title": "Přežila minci",
+    "text": "Vindry dávno zmizely z oběhu, ale v rčení přežily. Podobně mluvíme o zlámaném grošíku."
+   }
+  ],
+  "today": "Dnes to říkáme o úplném nedostatku peněz.",
+  "examples": [
+   "Na konci měsíce nemám ani vindru.",
+   "Přijel do Prahy bez vindry v kapse."
+  ],
+  "quiz": {
+   "question": "Odkud pochází jméno vindry?",
+   "choices": [
+    "Z latinského vinum",
+    "Ze jména mincmistra",
+    "Z německého Wiener, vídeňský"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "cs-jako-pilat-do-creda",
+  "expression": "Přijít k něčemu jako Pilát do kréda",
+  "meaning": "Dostat se k něčemu náhodou, nezaslouženě.",
+  "level": 3,
+  "theme": "church",
+  "era": "Raně křesťanský",
+  "hook": "Jak se římský místodržitel dostal do modlitby?",
+  "story": [
+   {
+    "title": "Vyznání víry",
+    "text": "Apoštolské vyznání víry, latinsky Credo, shrnuje základy křesťanství. Kromě Ježíše Krista a Panny Marie se v něm objevuje jediné další lidské jméno: Pontius Pilát."
+   },
+   {
+    "title": "Trpěl pod Pilátem",
+    "text": "Pilát tam figuruje ve slovech o Kristu, který trpěl pod Ponciem Pilátem. Jeho zmínka slouží k časovému zakotvení, ne k jeho poctě."
+   },
+   {
+    "title": "Nezasloužená sláva",
+    "text": "Lidová řeč si všimla paradoxu: muž, který Krista odsoudil, zaznívá v modlitbě milionů lidí. Kdo k něčemu přišel jako Pilát do kréda, dostal se tam bez zásluhy."
+   }
+  ],
+  "today": "Dnes to říkáme o tom, kdo se někam dostal nečekaně a nezaslouženě.",
+  "examples": [
+   "K té funkci přišel jako Pilát do kréda.",
+   "Do finále jsme se dostali jako Pilát do kréda."
+  ],
+  "quiz": {
+   "question": "Proč je Pilát zmíněn v krédu?",
+   "choices": [
+    "Protože byl svatořečen",
+    "Kvůli časovému zakotvení Kristova utrpení",
+    "Protože se obrátil na víru"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-zvonit-necemu-hrany",
+  "expression": "Zvonit něčemu hrany",
+  "meaning": "Ohlašovat konec, zánik něčeho.",
+  "level": 3,
+  "theme": "church",
+  "era": "Církevní tradice",
+  "hook": "Co jsou hrany a komu se zvoní?",
+  "story": [
+   {
+    "title": "Zvon za zemřelého",
+    "text": "Hrany je staré označení zvonění, kterým se ohlašovala smrt člověka ve farnosti. Často se k tomu užíval malý zvon, umíráček."
+   },
+   {
+    "title": "Zpráva pro všechny",
+    "text": "Když zazněly hrany, celá vesnice věděla, že někdo zemřel. Lidé se modlili a ptali se, komu se zvoní."
+   },
+   {
+    "title": "Zánik věcí",
+    "text": "Rčení se přeneslo na věci a jevy. Hrany můžeme zvonit starým zvykům, podnikům, technologiím i nadějím."
+   }
+  ],
+  "today": "Dnes to říkáme, když něco končí nebo se jeho konec předpovídá.",
+  "examples": [
+   "Internet zvoní hrany papírovým encyklopediím.",
+   "Ekonomové už zvoní hrany celému odvětví."
+  ],
+  "quiz": {
+   "question": "Co ohlašovaly hrany?",
+   "choices": [
+    "Smrt člověka",
+    "Začátek mše",
+    "Požár"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-myslivecka-latina",
+  "expression": "Myslivecká latina",
+  "meaning": "Přehánění a chlubivé historky, typické pro lovce.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Lovecká tradice",
+  "hook": "Proč myslivci mluví latinou?",
+  "story": [
+   {
+    "title": "Myslivecká mluva",
+    "text": "Myslivci mají bohatou odbornou mluvu. Laik nerozumí, co znamená světla, slechy nebo běhy, a tak mu to zní jako cizí jazyk."
+   },
+   {
+    "title": "Latina jako tajemství",
+    "text": "Latina byla dlouho jazykem učenců a pro obyčejné lidi symbolem učenosti i nesrozumitelnosti."
+   },
+   {
+    "title": "Lovecké historky",
+    "text": "Myslivecká latina ale neznamená jen odborná slova. Hlavně jde o neuvěřitelné historky o obrovských jelenech a zázračných ranách, při nichž se pravda volně ohýbá."
+   }
+  ],
+  "today": "Dnes to říkáme o každém přehánění, nejen u lovců.",
+  "examples": [
+   "To, co vyprávěl o té rybě, byla čistá myslivecká latina.",
+   "Nevěř mu, to je myslivecká latina."
+  ],
+  "quiz": {
+   "question": "Co znamená slovo slechy v myslivecké mluvě?",
+   "choices": [
+    "Uši",
+    "Oči",
+    "Nohy"
+   ],
+   "answer": 0
+  }
+ }
+]

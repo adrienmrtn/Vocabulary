@@ -1,0 +1,890 @@
+[
+ {
+  "id": "fi-menna-kuin-stromsossa",
+  "expression": "Mennä kuin Strömsössä",
+  "meaning": "Onnistua täydellisesti, juuri niin kuin suunniteltiin.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1990-luvun loppu",
+  "hook": "Mikä on Strömsö, ja miksi siellä kaikki onnistuu?",
+  "story": [
+   {
+    "title": "Televisio-ohjelma",
+    "text": "Strömsö on Ylen ruotsinkielinen tee se itse -ohjelma, jota on esitetty 1990-luvun lopulta asti. Siinä rakennetaan, laitetaan ruokaa ja sisustetaan kauniissa huvilassa."
+   },
+   {
+    "title": "Aina onnistuu",
+    "text": "Ohjelmassa kaikki sujuu: kakku kohoaa, hylly pysyy seinällä ja aurinko paistaa. Katsojat huomasivat pian, ettei kotona mene aivan samalla tavalla."
+   },
+   {
+    "title": "Sanonta syntyy",
+    "text": "Niinpä alettiin sanoa, että jokin meni kuin Strömsössä, kun se onnistui moitteettomasti. Useimmiten sanontaa käytetään kieltävänä: ei mennyt ihan kuin Strömsössä."
+   }
+  ],
+  "today": "Sanonta kuuluu nykyään kaikkien suomalaisten arkikieleen, vaikkei ohjelmaa olisi koskaan nähnyt.",
+  "examples": [
+   "Remontti ei mennyt ihan kuin Strömsössä.",
+   "Juhlat menivät kuin Strömsössä, jopa sää suosi."
+  ],
+  "quiz": {
+   "question": "Millainen ohjelma Strömsö on?",
+   "choices": [
+    "Ruotsinkielinen tee se itse -ohjelma",
+    "Saippuasarja",
+    "Uutislähetys"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-ostaa-sika-sakissa",
+  "expression": "Ostaa sika säkissä",
+  "meaning": "Ostaa jotakin näkemättä ja tulla petetyksi.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Keskiaika",
+  "hook": "Miksi kukaan ostaisi sian säkissä?",
+  "story": [
+   {
+    "title": "Markkinoilla",
+    "text": "Pieniä eläimiä, kuten porsaita, myytiin markkinoilla säkeissä, jotta ne pysyivät tallessa kotimatkalla. Ostaja joutui luottamaan myyjän sanaan."
+   },
+   {
+    "title": "Petos",
+    "text": "Yleisimmän selityksen mukaan epärehellinen myyjä saattoi pistää säkkiin jotain arvottomampaa, esimerkiksi kissan. Huijaus paljastui vasta kotona."
+   },
+   {
+    "title": "Yhteinen kuva",
+    "text": "Sama kuva tunnetaan monessa kielessä. Englannissa puhutaan sikakaupasta säkissä, ruotsissa ja saksassa ostetaan kissa säkissä."
+   }
+  ],
+  "today": "Sanontaa käytetään kaupoista ja sopimuksista, joissa ostaja ei tiedä, mitä saa.",
+  "examples": [
+   "Älä osta sikaa säkissä, vaan pyydä nähdä auto ensin.",
+   "Kokous osti sian säkissä ja hyväksyi suunnitelman lukematta sitä."
+  ],
+  "quiz": {
+   "question": "Mikä säkissä saattoi yleisen selityksen mukaan olla porsaan sijasta?",
+   "choices": [
+    "Kana",
+    "Kissa",
+    "Kivi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-ottaa-onkeensa",
+  "expression": "Ottaa onkeensa",
+  "meaning": "Loukkaantua jostakin, pahastua.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Kalastusperinne",
+  "hook": "Mitä onki tekee loukkaantumisessa?",
+  "story": [
+   {
+    "title": "Ongella",
+    "text": "Onki on vanha kalastusväline: vapa, siima ja koukku. Kala, joka nielaisee syötin, jää koukkuun eikä pääse irti."
+   },
+   {
+    "title": "Koukussa",
+    "text": "Ihminen, joka ottaa jonkin sanan onkeensa, tarttuu siihen kuin kala syöttiin. Sana jää kiinni, eikä siitä pääse eroon."
+   },
+   {
+    "title": "Kalastajakansan kieli",
+    "text": "Kalastus on Suomessa ollut tärkeä elinkeino järvien ja meren äärellä. Siksi kalastuksen kuvia on jäänyt kieleen runsaasti."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku pahastuu, usein tarpeettomasti.",
+  "examples": [
+   "Älä ota onkeesi, se oli vain vitsi.",
+   "Hän otti onkeensa esimiehen kommentin."
+  ],
+  "quiz": {
+   "question": "Mihin kuvaan sanonta perustuu?",
+   "choices": [
+    "Rikkinäiseen verkkoon",
+    "Kaatuneeseen veneeseen",
+    "Syöttiin tarttuvaan kalaan"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-kantaa-kortensa-kekoon",
+  "expression": "Kantaa kortensa kekoon",
+  "meaning": "Osallistua omalla panoksellaan yhteiseen hyvään.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansanperinne",
+  "hook": "Mikä on korsi, ja miksi se kannetaan kekoon?",
+  "story": [
+   {
+    "title": "Muurahaispesä",
+    "text": "Keko tarkoittaa tässä muurahaiskekoa, ja korsi on pieni oljenkorsi tai neulanen. Muurahaiset rakentavat pesänsä kantamalla tuhansia pieniä rakennusaineita yhteen."
+   },
+   {
+    "title": "Pienistä suurta",
+    "text": "Yksittäinen muurahainen kantaa vain yhden korren, mutta yhdessä ne rakentavat valtavan keon. Kuva on tuttu jokaiselle, joka on kulkenut suomalaisessa metsässä."
+   },
+   {
+    "title": "Yhteinen hyvä",
+    "text": "Sanonnasta tuli kuva kunkin omasta panoksesta. Jokainen kantaa oman pienen osuutensa, ja yhdessä syntyy jotain suurta."
+   }
+  ],
+  "today": "Sanontaa käytetään talkoista, hyväntekeväisyydestä ja kaikesta yhteisestä työstä.",
+  "examples": [
+   "Kannoin korteni kekoon ja luovutin verta.",
+   "Jokainen voi kantaa kortensa kekoon säästämällä energiaa."
+  ],
+  "quiz": {
+   "question": "Mikä keko sanonnassa on?",
+   "choices": [
+    "Muurahaiskeko",
+    "Heinäkeko",
+    "Lumikeko"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-pesta-katensa",
+  "expression": "Pestä kätensä",
+  "meaning": "Kieltäytyä vastuusta jostakin.",
+  "level": 1,
+  "theme": "church",
+  "era": "Uusi testamentti",
+  "hook": "Miksi roomalainen maaherra pesi kätensä kansan edessä?",
+  "story": [
+   {
+    "title": "Pilatuksen ele",
+    "text": "Matteuksen evankeliumin 27. luvussa Pontius Pilatus ottaa vettä ja pesee kätensä kansanjoukon edessä. Hän sanoo olevansa syytön tämän miehen vereen."
+   },
+   {
+    "title": "Puhdistautuminen",
+    "text": "Käsien peseminen oli vanha puhtauden merkki. Pilatus halusi näyttää, ettei hänellä ollut osuutta tuomioon, vaikka hän sen lopulta itse antoi."
+   },
+   {
+    "title": "Kielessä",
+    "text": "Raamatunkäännösten ja saarnojen kautta ele tuli tutuksi kaikille. Kätensä pesee nykyään se, joka pakoilee vastuuta."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku vetäytyy vastuusta ja sysää sen muille.",
+  "examples": [
+   "Johto pesi kätensä koko asiasta.",
+   "En voi pestä käsiäni, koska olin mukana päättämässä."
+  ],
+  "quiz": {
+   "question": "Kuka pesi kätensä Matteuksen evankeliumissa?",
+   "choices": [
+    "Herodes",
+    "Pontius Pilatus",
+    "Pietari"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-koyha-kuin-kirkonrotta",
+  "expression": "Köyhä kuin kirkonrotta",
+  "meaning": "Hyvin köyhä, vailla mitään.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vanha vertaus",
+  "hook": "Miksi juuri kirkon rotta olisi köyhä?",
+  "story": [
+   {
+    "title": "Tyhjä kirkko",
+    "text": "Kirkossa ei säilytetty ruokaa. Toisin kuin aitassa tai keittiössä, siellä ei ollut jyviä, leipää eikä muuta, mistä rotta olisi saanut ravintoa."
+   },
+   {
+    "title": "Laiha elämä",
+    "text": "Kirkossa asuva rotta oli siis kaikkein köyhin mahdollinen olento. Vertauksen nokkeluus on siinä, että komea kirkko oli rotalle karu koti."
+   },
+   {
+    "title": "Naapurikielissä",
+    "text": "Sama vertaus tunnetaan ruotsissa, ja saksassa köyhä on kuin kirkonhiiri. Suomessa ollaan köyhiä kuin kirkonrotta."
+   }
+  ],
+  "today": "Nykyään sanontaa käytetään usein leikillisesti, esimerkiksi opiskelijasta ennen opintotuen maksupäivää.",
+  "examples": [
+   "Opiskeluaikoina olin köyhä kuin kirkonrotta.",
+   "Hän muutti kaupunkiin köyhänä kuin kirkonrotta."
+  ],
+  "quiz": {
+   "question": "Miksi kirkonrotta on köyhä?",
+   "choices": [
+    "Kirkon kissa söi kaiken",
+    "Kirkossa ei säilytetty ruokaa",
+    "Rotat ajettiin kirkoista pois"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-panna-lusikkansa-soppaan",
+  "expression": "Panna lusikkansa soppaan",
+  "meaning": "Sekaantua asiaan, joka ei kuulu itselle.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kansanperinne",
+  "hook": "Kenen keitossa vieras lusikka on?",
+  "story": [
+   {
+    "title": "Yhteinen pata",
+    "text": "Vanhassa talonpoikaistalossa syötiin usein yhteisestä padasta tai vadista. Jokaisella oli oma lusikkansa."
+   },
+   {
+    "title": "Väärä lusikka",
+    "text": "Kun joku pistää lusikkansa toisen soppaan, hän tunkeutuu alueelle, joka ei ole hänen. Kuva on arkinen ja jokaiselle ymmärrettävä."
+   },
+   {
+    "title": "Nykyään",
+    "text": "Sanonta on säilynyt, vaikka yhteisestä padasta syöminen on unohtunut. Lusikka soppaan pannaan nykyään kokouksissa ja verkkokeskusteluissa."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku puuttuu toisten asioihin pyytämättä.",
+  "examples": [
+   "Älä pane lusikkaasi tähän soppaan.",
+   "Naapuri pani taas lusikkansa soppaan ja neuvoi meitä pihatöissä."
+  ],
+  "quiz": {
+   "question": "Millaisesta ruokailutavasta kuva on peräisin?",
+   "choices": [
+    "Noutopöydästä",
+    "Yhteisestä padasta syömisestä",
+    "Kenttäkeittiöstä"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-lyoda-katta-paalle",
+  "expression": "Lyödä kättä päälle",
+  "meaning": "Sopia kaupasta tai lupauksesta lopullisesti.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Vanha kauppatapa",
+  "hook": "Miksi kauppa ei ollut valmis ennen kuin kädet läiskähtivät?",
+  "story": [
+   {
+    "title": "Kättä lyöden",
+    "text": "Ennen kirjallisia sopimuksia kauppa vahvistettiin lyömällä kämmenet yhteen, usein todistajien nähden. Ele teki sopimuksesta sitovan."
+   },
+   {
+    "title": "Markkinoiden tapa",
+    "text": "Hevoskaupoissa ja markkinoilla kädenlyönti oli tuttu näky vielä 1900-luvulla. Kun kädet oli lyöty, kunniallinen ihminen ei perääntynyt kaupasta."
+   },
+   {
+    "title": "Kuva elää",
+    "text": "Nykyään sopimukset kirjoitetaan paperille, mutta sanonta elää. Kättä päälle lyödään yhä, kun halutaan sanoa, että asiasta on sovittu."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun jokin sovitaan lopullisesti, joskus kättelyn kera.",
+  "examples": [
+   "Lyötiin kättä päälle, ja talo vaihtoi omistajaa.",
+   "Lyödäänkö kättä päälle: sinä hoidat kahvit, minä pullat?"
+  ],
+  "quiz": {
+   "question": "Mitä kädenlyönti teki kaupasta?",
+   "choices": [
+    "Sitovan",
+    "Verovapaan",
+    "Salaisen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-vetaa-vesipera",
+  "expression": "Vetää vesiperä",
+  "meaning": "Epäonnistua, jäädä tyhjin käsin.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Nuottakalastus",
+  "hook": "Mitä nuotta toi rantaan, kun kalaa ei tullut?",
+  "story": [
+   {
+    "title": "Nuotta",
+    "text": "Nuotta on suuri verkko, jota vedetään veneillä ja köysillä kaaressa vesistön läpi ja lopulta rantaan tai avannosta jäälle. Se oli tärkeä pyyntiväline järvillä ja rannikolla."
+   },
+   {
+    "title": "Pelkkää vettä",
+    "text": "Kun nuotan perä nousi ylös tyhjänä, saalis oli pelkkää vettä. Sanonnan selitetään tavallisesti syntyneen tästä: veto oli vesiperä."
+   },
+   {
+    "title": "Arjen vesiperät",
+    "text": "Nykyään vesiperä vedetään haastatteluissa, hakemuksissa ja etsinnöissä. Sanonta kertoo pettymyksestä, joka tulee pitkän vaivan jälkeen."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun yrityksestä ei tule tulosta.",
+  "examples": [
+   "Poliisin etsinnät vetivät vesiperän.",
+   "Haimme asuntoa koko kevään, mutta vedimme vesiperän."
+  ],
+  "quiz": {
+   "question": "Mikä nuotta on?",
+   "choices": [
+    "Kalastusvene",
+    "Jäätuura",
+    "Suuri vedettävä verkko"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-olla-tuuliajolla",
+  "expression": "Olla tuuliajolla",
+  "meaning": "Olla vailla suuntaa ja hallintaa, ajelehtia.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Purjehdus",
+  "hook": "Mitä tapahtuu laivalle, jota ohjaa vain tuuli?",
+  "story": [
+   {
+    "title": "Ilman ohjausta",
+    "text": "Tuuliajolla oleva alus kulkee sinne, minne tuuli ja virtaukset sen vievät. Peräsin, purjeet tai kone eivät enää ohjaa sitä."
+   },
+   {
+    "title": "Vaaran merkki",
+    "text": "Merellä tuuliajo oli vakava tilanne. Tuuliajolle joutunut alus saattoi ajautua karille tai kauas reitiltään."
+   },
+   {
+    "title": "Elämän merillä",
+    "text": "Sanonta siirtyi kuvaamaan ihmistä tai yhteisöä, jolta puuttuu suunta. Tuuliajolla voi olla nuori, puolue tai kokonainen yritys."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku elää ilman päämäärää tai ohjausta.",
+  "examples": [
+   "Valmistumisen jälkeen olin vuoden tuuliajolla.",
+   "Hallitus vaikuttaa olevan tuuliajolla."
+  ],
+  "quiz": {
+   "question": "Mikä ohjaa tuuliajolla olevaa alusta?",
+   "choices": [
+    "Peräsin",
+    "Tuuli ja virtaukset",
+    "Luotsi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-menna-kuin-kuumille-kiville",
+  "expression": "Mennä kuin kuumille kiville",
+  "meaning": "Kadota tai kulua hetkessä.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Saunaperinne",
+  "hook": "Mitä vedelle tapahtuu, kun se heitetään kiukaalle?",
+  "story": [
+   {
+    "title": "Löyly",
+    "text": "Saunassa vettä heitetään kiukaan kuumille kiville, ja se muuttuu silmänräpäyksessä höyryksi eli löylyksi. Vesi katoaa saman tien."
+   },
+   {
+    "title": "Sauna pihapiirissä",
+    "text": "Sauna on kuulunut suomalaisen talon pihapiiriin vuosisatoja. Kuva oli siksi jokaiselle tuttu omasta kokemuksesta."
+   },
+   {
+    "title": "Raha ja ruoka",
+    "text": "Nykyään kuumille kiville menevät palkka, juhlien tarjoilut ja uutuustuotteet. Kaikki, mikä katoaa nopeasti, menee kuin kuumille kiville."
+   }
+  ],
+  "today": "Sanontaa käytetään erityisesti rahasta, ruoasta ja hyvin kaupaksi käyvistä tuotteista.",
+  "examples": [
+   "Pullat menivät kuin kuumille kiville.",
+   "Lomaraha meni kuin kuumille kiville."
+  ],
+  "quiz": {
+   "question": "Mihin sanonnan kuva perustuu?",
+   "choices": [
+    "Kiukaalle heitettyyn veteen",
+    "Kuumaan kattilaan",
+    "Tervahaudan liekkeihin"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-joutua-kujanjuoksuun",
+  "expression": "Joutua kujanjuoksuun",
+  "meaning": "Joutua monen tahon yhtäaikaisen arvostelun kohteeksi.",
+  "level": 2,
+  "theme": "war",
+  "era": "Ruotsin vallan aika",
+  "hook": "Miksi sotilas joutui juoksemaan kahden miesrivin välistä?",
+  "story": [
+   {
+    "title": "Rangaistus",
+    "text": "Kujanjuoksu oli sotaväen ruumiillinen rangaistus. Tuomittu juoksi kahden sotilasrivin välistä, ja rivien miehet löivät häntä kepeillä tai vitsoilla."
+   },
+   {
+    "title": "Euroopan armeijoissa",
+    "text": "Rangaistusta käytettiin monessa eurooppalaisessa armeijassa, myös Ruotsin sotaväessä, jonka osa Suomi oli. Ruotsiksi sitä kutsuttiin nimellä gatlopp."
+   },
+   {
+    "title": "Sana jäi",
+    "text": "Rangaistus on kauan sitten poistunut, mutta sana jäi. Kujanjuoksuun joutuu nykyään poliitikko tai julkisuuden henkilö, jota kaikki arvostelevat."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku joutuu ankaran ja laajan arvostelun kohteeksi.",
+  "examples": [
+   "Ministeri joutui kujanjuoksuun eduskunnassa.",
+   "Uusi valmentaja joutui kujanjuoksuun huonon alun jälkeen."
+  ],
+  "quiz": {
+   "question": "Mikä kujanjuoksu alun perin oli?",
+   "choices": [
+    "Juoksukilpailu",
+    "Sotaväen rangaistus",
+    "Kylän leikki"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-joutua-hapeapaaluun",
+  "expression": "Joutua häpeäpaaluun",
+  "meaning": "Joutua julkisen paheksunnan ja häpäisyn kohteeksi.",
+  "level": 2,
+  "theme": "court",
+  "era": "Vanha oikeudenkäyttö",
+  "hook": "Mikä paalu toi mukanaan häpeän?",
+  "story": [
+   {
+    "title": "Kirkon ja torin äärellä",
+    "text": "Häpeäpaalu eli kaakinpuu oli tolppa, johon tuomittu kytkettiin julkisesti, usein kirkon lähelle tai torille. Ohikulkijat näkivät, kuka oli rikkonut lakia."
+   },
+   {
+    "title": "Häpeä rangaistuksena",
+    "text": "Rangaistuksen tarkoitus oli häpäistä. Yhteisössä, jossa kaikki tunsivat toisensa, maine oli arvokas, ja sen menettäminen oli kova tuomio."
+   },
+   {
+    "title": "Uusi paalu",
+    "text": "Nykyään häpeäpaaluksi kutsutaan usein lehtien otsikoita ja sosiaalista mediaa. Sanonnassa on usein kriittinen sävy: julkinen häpäisy on ankara rangaistus."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku asetetaan julkisesti tuomittavaksi.",
+  "examples": [
+   "Iltapäivälehdet nostivat hänet häpeäpaaluun.",
+   "Kukaan ei ansaitse joutua häpeäpaaluun yhdestä virheestä."
+  ],
+  "quiz": {
+   "question": "Mikä on häpeäpaalun toinen vanha nimi?",
+   "choices": [
+    "Kaakinpuu",
+    "Riukuaita",
+    "Kirkkovene"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kuin-tervanjuontia",
+  "expression": "Kuin tervanjuontia",
+  "meaning": "Hyvin hidasta, tylsää ja vaivalloista.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Tervakauppa",
+  "hook": "Miltä tuntuisi juoda tervaa?",
+  "story": [
+   {
+    "title": "Tervan maa",
+    "text": "Suomi oli 1600-luvulta 1800-luvulle yksi Euroopan tärkeimmistä tervan tuottajista. Tervaa poltettiin metsissä tervahaudoissa ja vietiin laivoilla ulkomaille."
+   },
+   {
+    "title": "Paksua ja sitkeää",
+    "text": "Terva on paksua, tahmeaa ja hidasliikkeistä. Sen juominen on mahdoton ajatus, ja juuri siksi kuva on niin osuva."
+   },
+   {
+    "title": "Sanonnassa",
+    "text": "Tervanjuontia on se, mikä etenee tuskastuttavan hitaasti ja vaivalla: pitkä kokous, kankea kirja tai loputon byrokratia."
+   }
+  ],
+  "today": "Sanontaa käytetään tylsästä, hitaasta tai työläästä tekemisestä.",
+  "examples": [
+   "Lomakkeen täyttäminen oli kuin tervanjuontia.",
+   "Kirjan alku oli tervanjuontia, mutta loppu oli hieno."
+  ],
+  "quiz": {
+   "question": "Mihin Suomen historian vientituotteeseen sanonta liittyy?",
+   "choices": [
+    "Tervaan",
+    "Turkiksiin",
+    "Suolaan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-jobin-posti",
+  "expression": "Jobin posti",
+  "meaning": "Huono, järkyttävä uutinen.",
+  "level": 2,
+  "theme": "church",
+  "era": "Vanha testamentti",
+  "hook": "Kuka sai samana päivänä neljä kauheaa uutista?",
+  "story": [
+   {
+    "title": "Jobin kirja",
+    "text": "Vanhan testamentin Jobin kirjassa hurskas Job saa samana päivänä neljältä sanansaattajalta tiedon onnettomuuksista. Hän menettää karjansa, palvelijansa ja lapsensa."
+   },
+   {
+    "title": "Viesti viestin perään",
+    "text": "Jokainen sanansaattaja saapuu juuri, kun edellinen on lopettanut. Kertomus on Raamatun tunnetuimpia kuvauksia siitä, miten onnettomuudet kasautuvat."
+   },
+   {
+    "title": "Posti",
+    "text": "Sana posti tarkoittaa tässä viestiä. Jobin posti on siis uutinen, joka tuo tullessaan vain surua."
+   }
+  ],
+  "today": "Sanontaa käytetään yllättävästä ja raskaasta uutisesta.",
+  "examples": [
+   "Lääkäriltä tuli Jobin posti.",
+   "Pörssistä kantautui Jobin postia koko päivän."
+  ],
+  "quiz": {
+   "question": "Montako sanansaattajaa Jobin luo saapui?",
+   "choices": [
+    "Kaksi",
+    "Seitsemän",
+    "Neljä"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-olla-parrasvaloissa",
+  "expression": "Olla parrasvaloissa",
+  "meaning": "Olla huomion keskipisteenä.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Teatterin historia",
+  "hook": "Mikä parras teatterissa on, ja miksi se loistaa?",
+  "story": [
+   {
+    "title": "Näyttämön reuna",
+    "text": "Parras on näyttämön etureuna. Sen alareunaan sijoitettiin valot, jotka valaisivat näyttelijöitä alhaalta päin."
+   },
+   {
+    "title": "Kynttilästä sähköön",
+    "text": "Ennen sähköä parrasvaloina käytettiin kynttilöitä, öljylamppuja ja myöhemmin kaasuvaloa. Valorivi erotti näyttämön katsomosta."
+   },
+   {
+    "title": "Julkisuus",
+    "text": "Parrasvaloissa seisova näyttelijä oli kaikkien katseiden kohteena. Siksi parrasvaloihin nousee nykyään kuka tahansa, joka saa julkisuutta."
+   }
+  ],
+  "today": "Sanontaa käytetään julkisuudesta ja huomiosta.",
+  "examples": [
+   "Voitto nosti nuoren hiihtäjän parrasvaloihin.",
+   "Hän ei viihdy parrasvaloissa."
+  ],
+  "quiz": {
+   "question": "Missä parrasvalot sijaitsevat?",
+   "choices": [
+    "Katsomon katossa",
+    "Näyttämön etureunassa",
+    "Teatterin ulko-ovella"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-herran-kukkarossa",
+  "expression": "Olla kuin Herran kukkarossa",
+  "meaning": "Olla täysin turvassa ja hyvässä huolenpidossa.",
+  "level": 3,
+  "theme": "church",
+  "era": "Vanha testamentti",
+  "hook": "Mikä kukkaro suojelee ihmistä?",
+  "story": [
+   {
+    "title": "Abigailin sanat",
+    "text": "Sanonnan tausta on 1. Samuelin kirjan 25. luvussa. Abigail sanoo Daavidille, että hänen henkensä on tallessa elävien kukkarossa Herran luona."
+   },
+   {
+    "title": "Arvokas säilytys",
+    "text": "Kukkarossa säilytettiin arvokkainta, mitä ihmisellä oli. Kun henki on Herran kukkarossa, se on varmemmassa tallessa kuin missään muualla."
+   },
+   {
+    "title": "Arkikielessä",
+    "text": "Vanhojen raamatunkäännösten kieli siirtyi arkeen. Nykyään Herran kukkarossa on lapsi isovanhempien luona tai mökkiläinen syrjäisellä saarella."
+   }
+  ],
+  "today": "Sanontaa käytetään hyvin suojaisesta ja huolettomasta olosta.",
+  "examples": [
+   "Mummolassa lapset ovat kuin Herran kukkarossa.",
+   "Saaressa eläimet elävät kuin Herran kukkarossa."
+  ],
+  "quiz": {
+   "question": "Kuka puhuu kukkarosta Samuelin kirjassa?",
+   "choices": [
+    "Abigail",
+    "Batseba",
+    "Ester"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-pitaa-ruodussa",
+  "expression": "Pitää ruodussa",
+  "meaning": "Pitää kurissa ja järjestyksessä.",
+  "level": 3,
+  "theme": "war",
+  "era": "Ruotsin vallan aika",
+  "hook": "Mikä ruotu on, ja miksi siinä pitää pysyä?",
+  "story": [
+   {
+    "title": "Ruotsista lainattu",
+    "text": "Sana ruotu on lainattu ruotsin sanasta rote. Sillä on tarkoitettu sekä sotilaiden riviä että ruotujakolaitoksen yksikköä."
+   },
+   {
+    "title": "Ruotujakolaitos",
+    "text": "Ruotsin valtakunnassa otettiin 1600-luvun lopulla käyttöön ruotujakolaitos. Talot jaettiin ruotuihin, joista kukin varusti ja elätti yhden sotilaan."
+   },
+   {
+    "title": "Rivissä pysyminen",
+    "text": "Kumpi merkitys sanonnan taustalla tarkalleen on, ei ole varmaa. Molemmat liittyvät sotaväen järjestykseen, ja ruodussa pysyvä tekee, mitä käsketään."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku pidetään kurissa tai pysyy sovitussa järjestyksessä.",
+  "examples": [
+   "Uusi rehtori piti opettajat ruodussa.",
+   "Puoluejohto yritti pitää kansanedustajat ruodussa."
+  ],
+  "quiz": {
+   "question": "Mistä kielestä sana ruotu on lainattu?",
+   "choices": [
+    "Venäjästä",
+    "Saksasta",
+    "Ruotsista"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-paasta-kuin-koira-verajasta",
+  "expression": "Päästä kuin koira veräjästä",
+  "meaning": "Selvitä jostakin helposti, vähällä vaivalla.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Talonpoikaisaika",
+  "hook": "Miksi koira pääsee veräjästä helpommin kuin ihminen?",
+  "story": [
+   {
+    "title": "Veräjä",
+    "text": "Veräjä on aitaan tehty kulkuaukko, vanhastaan usein irrotettavista puomeista tehty portti. Sen läpi kulkiakseen ihmisen piti avata se."
+   },
+   {
+    "title": "Koiran oikotie",
+    "text": "Koira ei jäänyt avaamaan mitään. Se pujahti puomien välistä tai alta ja oli toisella puolella ennen kuin isäntä ehti tarttua puomiin."
+   },
+   {
+    "title": "Helppo pääsy",
+    "text": "Sanonnasta tuli kuva kaikesta, minkä joku selvittää ilman vaivaa: kokeen, tarkastuksen tai hankalan tilanteen."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku selviää odotettua helpommin.",
+  "examples": [
+   "Hän pääsi kokeesta läpi kuin koira veräjästä.",
+   "Yhtiö pääsi verotarkastuksesta kuin koira veräjästä."
+  ],
+  "quiz": {
+   "question": "Mikä veräjä on?",
+   "choices": [
+    "Aidan kulkuaukko",
+    "Saunan kiuas",
+    "Riihen lattia"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kruunun-kortteeri",
+  "expression": "Kruunun kortteeri",
+  "meaning": "Vankila.",
+  "level": 3,
+  "theme": "court",
+  "era": "Ruotsin ja Venäjän vallan aika",
+  "hook": "Kuka maksoi kruunun kortteerin vuokran?",
+  "story": [
+   {
+    "title": "Kruunu",
+    "text": "Vanhassa suomessa kruunu tarkoitti valtiota. Sana on tuttu yhdyssanoista kuten kruununvouti ja kruununmetsä."
+   },
+   {
+    "title": "Kortteeri",
+    "text": "Kortteeri puolestaan tarkoittaa majapaikkaa tai asuntoa, ja sana on lainattu ruotsista. Kruunun kortteeri on siis valtion tarjoama asunto."
+   },
+   {
+    "title": "Leikillinen kiertoilmaus",
+    "text": "Sanonta on ironinen kiertoilmaus vankilalle. Kruunun kortteerissa asuu ilmaiseksi, mutta vapaaehtoisesti sinne ei muuta kukaan."
+   }
+  ],
+  "today": "Sanontaa käytetään yhä leikillisesti vankeusrangaistuksesta.",
+  "examples": [
+   "Rattijuoppo päätyi kruunun kortteeriin.",
+   "Huijari asuu nyt kruunun kortteerissa."
+  ],
+  "quiz": {
+   "question": "Mitä kruunu tarkoitti vanhassa kielessä?",
+   "choices": [
+    "Kuningatarta",
+    "Valtiota",
+    "Kirkkoa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-lyoda-kirveensa-kiveen",
+  "expression": "Lyödä kirveensä kiveen",
+  "meaning": "Tehdä virhe, epäonnistua.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Metsätyön perinne",
+  "hook": "Mitä kivi tekee kirveelle?",
+  "story": [
+   {
+    "title": "Kirves työkaluna",
+    "text": "Kirves oli talonpojan tärkeimpiä työkaluja metsässä ja pihapiirissä. Sen terä teroitettiin huolellisesti, ja hyvä kirves oli arvokas."
+   },
+   {
+    "title": "Kivi tiellä",
+    "text": "Jos terä osui kiveen, se tylsyi tai lohkesi. Työ keskeytyi, ja kirves piti teroittaa uudelleen."
+   },
+   {
+    "title": "Erehdys",
+    "text": "Sanonnasta tuli kuva virheestä, joka maksaa vaivaa. Kirveensä kiveen lyö se, joka arvioi tilanteen väärin."
+   }
+  ],
+  "today": "Sanontaa käytetään selvästä virheestä tai väärästä arviosta.",
+  "examples": [
+   "Tällä kertaa ennustaja löi kirveensä kiveen.",
+   "Löin kirveeni kiveen, kun luotin myyjän lupauksiin."
+  ],
+  "quiz": {
+   "question": "Mitä kivi tekee kirveen terälle?",
+   "choices": [
+    "Teroittaa sen",
+    "Kiillottaa sen",
+    "Tylsyttää tai lohkaisee sen"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-kahden-tulen-valissa",
+  "expression": "Olla kahden tulen välissä",
+  "meaning": "Olla kahden vastakkaisen puolen puristuksessa.",
+  "level": 3,
+  "theme": "war",
+  "era": "Sodankäynti",
+  "hook": "Miksi kahden tulen välissä on paha olla?",
+  "story": [
+   {
+    "title": "Sotilaan kauhu",
+    "text": "Sotakielessä tuli tarkoittaa ampumista. Joukko, jota ammutaan kahdelta suunnalta yhtä aikaa, on äärimmäisen vaarallisessa asemassa."
+   },
+   {
+    "title": "Ei pakotietä",
+    "text": "Kahden tulen välistä ei voi perääntyä kumpaankaan suuntaan. Kuva kertoo tilanteesta, jossa kaikki vaihtoehdot ovat huonoja."
+   },
+   {
+    "title": "Arjen ristituli",
+    "text": "Nykyään kahden tulen välissä ovat esimiehet, välittäjät ja vanhemmat riitelevien lastensa välissä."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku joutuu kahden vastapuolen väliin.",
+  "examples": [
+   "Välijohtaja on aina kahden tulen välissä.",
+   "Joulun alla olin kahden tulen välissä, kun molemmat suvut halusivat meidät kylään."
+  ],
+  "quiz": {
+   "question": "Mitä tuli tarkoittaa sotakielessä?",
+   "choices": [
+    "Nuotiota",
+    "Merkkitulta",
+    "Ampumista"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-ottaa-lusikka-kauniiseen-kateen",
+  "expression": "Ottaa lusikka kauniiseen käteen",
+  "meaning": "Alistua tilanteeseen ja tyytyä siihen hyvällä.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Vanha kasvatustapa",
+  "hook": "Kumpi on kaunis käsi?",
+  "story": [
+   {
+    "title": "Oikea käsi",
+    "text": "Vanhassa kielessä kaunis käsi tarkoitti oikeaa kättä. Lapsia opetettiin syömään oikealla kädellä."
+   },
+   {
+    "title": "Kiltisti syömään",
+    "text": "Kun lapselle sanottiin, että ota lusikka kauniiseen käteen, häntä kehotettiin tottelemaan ja syömään nätisti, nurisematta."
+   },
+   {
+    "title": "Aikuisten nöyryys",
+    "text": "Myöhemmin sanonta laajeni koskemaan kaikkea, mihin on pakko suostua. Lusikka otetaan kauniiseen käteen, kun muuta vaihtoehtoa ei ole."
+   }
+  ],
+  "today": "Sanontaa käytetään, kun joku hyväksyy vastentahtoisesti jotakin, mitä ei voi muuttaa.",
+  "examples": [
+   "Oli otettava lusikka kauniiseen käteen ja lähdettävä töihin.",
+   "Hävinnyt puolue otti lusikan kauniiseen käteen."
+  ],
+  "quiz": {
+   "question": "Mitä kaunis käsi tarkoittaa?",
+   "choices": [
+    "Vasenta kättä",
+    "Puhdasta kättä",
+    "Oikeaa kättä"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fi-paasta-leivansyrjaan-kiinni",
+  "expression": "Päästä leivänsyrjään kiinni",
+  "meaning": "Saada toimeentulo, päästä ansiotyöhön.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Kansanperinne",
+  "hook": "Miksi leivän reuna tarkoittaa toimeentuloa?",
+  "story": [
+   {
+    "title": "Leipä elämänä",
+    "text": "Suomen kielessä leipä on pitkään tarkoittanut paitsi ruokaa myös elantoa. Puhutaan leipätyöstä ja siitä, että jokin tuo leivän pöytään."
+   },
+   {
+    "title": "Syrjästä kiinni",
+    "text": "Leivänsyrjä on leivän reuna. Joka pääsee siihen kiinni, saa ainakin palan, ensimmäisen otteen elannosta."
+   },
+   {
+    "title": "Työelämässä",
+    "text": "Sanontaa käytetään erityisesti silloin, kun nuori, muuttaja tai pitkään työtä etsinyt saa ensimmäisen vakituisen työpaikkansa."
+   }
+  ],
+  "today": "Sanontaa käytetään ensimmäisestä työpaikasta tai varmasta toimeentulosta.",
+  "examples": [
+   "Valmistumisen jälkeen pääsin vihdoin leivänsyrjään kiinni.",
+   "Kesätyö auttoi häntä pääsemään leivänsyrjään kiinni."
+  ],
+  "quiz": {
+   "question": "Mitä leipä tarkoittaa sanonnassa?",
+   "choices": [
+    "Leipomoa",
+    "Ehtoollista",
+    "Toimeentuloa"
+   ],
+   "answer": 2
+  }
+ }
+]
