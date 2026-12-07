@@ -1,0 +1,458 @@
+[
+ {
+  "id": "ro-a-taia-frunza-la-caini",
+  "expression": "A tăia frunză la câini",
+  "meaning": "A pierde vremea, a nu face nimic folositor.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Lumea satului",
+  "hook": "De ce n-ar tăia nimeni frunze pentru câini?",
+  "story": [
+   {"title": "Frunzarul", "text": "La sat, oamenii tăiau vara crengi cu frunze, le uscau și le păstrau ca nutreț pentru oi și capre în timpul iernii. Era o muncă grea, dar folositoare."},
+   {"title": "Pentru cine?", "text": "Câinii însă nu mănâncă frunze. Cine ar tăia frunză pentru ei ar trudi fără niciun rost, doar ca să pară ocupat."},
+   {"title": "Leneșul harnic", "text": "Așa a ajuns expresia să-l descrie pe cel care se învârte fără folos. Ironia e că pare că face ceva, dar munca lui nu folosește nimănui."}
+  ],
+  "today": "Azi spunem așa despre cel care chiulește la serviciu sau pierde vremea în loc să-și facă treaba.",
+  "examples": ["Toată ziua a tăiat frunză la câini și n-a terminat nimic.", "Nu sta să tai frunză la câini, apucă-te de învățat!"],
+  "quiz": {"question": "Pentru cine se tăiau, de fapt, crengile cu frunze?",
+           "choices": ["Pentru câini", "Pentru oi și capre", "Pentru cai"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-a-bate-apa-in-piua",
+  "expression": "A bate apa în piuă",
+  "meaning": "A vorbi mult și fără rost, a repeta mereu același lucru.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Lumea satului",
+  "hook": "Ce se bătea, de fapt, în piuă?",
+  "story": [
+   {"title": "Piua", "text": "Piua era o instalație țărănească pusă în mișcare de apă, în care se băteau țesăturile de lână ca să se îndesească. Așa se obțineau dimia și postavul gros pentru hainele de iarnă."},
+   {"title": "Fără stofă", "text": "Ciocanele de lemn loveau neîncetat. Dacă în piuă n-ai fi pus decât apă, zgomotul ar fi fost același, dar din atâta bătaie nu ieșea nimic."},
+   {"title": "Vorbă multă", "text": "Imaginea s-a mutat la vorbă: cel care bate apa în piuă face mult zgomot și repetă aceleași lucruri fără niciun rezultat."}
+  ],
+  "today": "O spunem despre ședințe lungi, discuții care se învârt în cerc sau explicații de prisos.",
+  "examples": ["Două ore am bătut apa în piuă și n-am hotărât nimic.", "Nu mai bate apa în piuă, am înțeles de prima dată."],
+  "quiz": {"question": "Ce se bătea în piuă?",
+           "choices": ["Grâul", "Strugurii", "Țesăturile de lână"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-a-avea-musca-pe-caciula",
+  "expression": "A avea musca pe căciulă",
+  "meaning": "A se ști vinovat, a avea conștiința încărcată.",
+  "level": 1,
+  "theme": "court",
+  "era": "Folclor",
+  "hook": "De ce s-ar teme un om de o muscă de pe căciulă?",
+  "story": [
+   {"title": "Anecdota", "text": "Se povestește că într-un sat se furase ceva, iar vinovatul nu se găsea. Un om isteț a strigat în mijlocul mulțimii că hoțul are o muscă pe căciulă."},
+   {"title": "Gestul trădător", "text": "Toți au rămas liniștiți, numai unul a dus repede mâna la căciulă să alunge musca. Așa s-a dat singur de gol."},
+   {"title": "Vina se vede", "text": "Anecdota circulă în mai multe variante, dar ideea e aceeași: cine are ceva pe conștiință se trădează singur. Tresare la orice aluzie, chiar dacă nimeni nu-l bănuiește."}
+  ],
+  "today": "Spunem așa despre cel care se agită sau se justifică prea repede, deși nimeni nu l-a acuzat.",
+  "examples": ["Dacă n-ai musca pe căciulă, de ce te superi?", "Se vedea că are musca pe căciulă, nu ne putea privi în ochi."],
+  "quiz": {"question": "Cum s-a dat de gol hoțul din anecdotă?",
+           "choices": ["A dus mâna la căciulă", "A fugit", "A mărturisit"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-si-pune-cenusa-in-cap",
+  "expression": "A-și pune cenușă în cap",
+  "meaning": "A-și recunoaște vina și a se căi în fața tuturor.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vechiul Testament",
+  "hook": "De unde vine obiceiul de a-ți presăra cenușă pe cap?",
+  "story": [
+   {"title": "Semn de jale", "text": "În Vechiul Testament, cenușa și țărâna presărate pe cap erau semne de jale și pocăință. Tamar, fiica regelui David, își pune cenușă pe cap în ziua nenorocirii ei."},
+   {"title": "Ninive", "text": "În Cartea lui Iona, când profetul vestește pieirea cetății Ninive, regele se ridică de pe tron, se îmbracă în sac și se așază în cenușă, iar tot poporul postește."},
+   {"title": "Gest public", "text": "Pocăința nu era o taină: se făcea la vedere, ca toți să știe. De aceea expresia înseamnă astăzi o recunoaștere publică a greșelii."}
+  ],
+  "today": "Azi își pune cenușă în cap politicianul care își cere scuze sau prietenul care recunoaște că a greșit.",
+  "examples": ["După înfrângere, antrenorul și-a pus cenușă în cap.", "Nu-ți cer să-ți pui cenușă în cap, doar să recunoști că ai greșit."],
+  "quiz": {"question": "În ce carte a Bibliei se așază regele Ninivei în cenușă?",
+           "choices": ["Cartea lui Iov", "Cartea lui Iona", "Exodul"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-a-si-da-arama-pe-fata",
+  "expression": "A-și da arama pe față",
+  "meaning": "A-și arăta adevărata fire, rea, ascunsă până atunci.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Monedele vechi",
+  "hook": "Ce ascundea o monedă care strălucea prea frumos?",
+  "story": [
+   {"title": "Monedele false", "text": "Încă din Antichitate, falsificatorii făceau monede din aramă sau alte metale ieftine și le acopereau cu un strat subțire de argint ori aur. La început arătau ca adevărate."},
+   {"title": "Stratul se roade", "text": "Trecând din mână în mână, poleiala se tocea, iar dedesubt ieșea la iveală arama roșiatică. Moneda își dădea arama pe față și toată lumea vedea înșelăciunea."},
+   {"title": "Omul și moneda", "text": "Expresia a trecut de la bani la oameni: cel care și-a dat arama pe față și-a pierdut poleiala și și-a arătat adevărata natură."}
+  ],
+  "today": "O spunem despre prietenul fals, despre șeful amabil doar la început sau despre politicianul care se dezvăluie după alegeri.",
+  "examples": ["Cât a avut nevoie de noi a fost blând, apoi și-a dat arama pe față.", "La primul conflict și-a dat arama pe față."],
+  "quiz": {"question": "Ce se afla sub stratul subțire al monedelor false?",
+           "choices": ["Plumb", "Lemn", "Aramă"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-a-nu-avea-para-chioara",
+  "expression": "A nu avea nicio para chioară",
+  "meaning": "A nu avea niciun ban.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Epoca otomană",
+  "hook": "Ce era paraua și de ce tocmai chioară?",
+  "story": [
+   {"title": "Paraua", "text": "Paraua era o monedă măruntă de argint a Imperiului Otoman, care a circulat multă vreme în Țara Românească și în Moldova. Numele vine din persană, unde înseamnă bucată."},
+   {"title": "Tot mai mică", "text": "Cu timpul, moneda a devenit tot mai ușoară și mai săracă în argint. Patruzeci de parale făceau un leu, așa că o singură para era un ban de nimic."},
+   {"title": "Chioară", "text": "Chior înseamnă cu un singur ochi sau orb. Adăugat parالei, cuvântul întărește ideea: o monedă și așa neînsemnată, pe deasupra și chioară. Cine n-are nici atât, n-are nimic."}
+  ],
+  "today": "Spunem așa la sfârșit de lună, când portofelul e gol, sau despre cineva rămas fără niciun ban.",
+  "examples": ["A venit la oraș fără nicio para chioară.", "Până la salariu n-am nicio para chioară."],
+  "quiz": {"question": "Câte parale făceau un leu?",
+           "choices": ["Zece", "Patruzeci", "O sută"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-a-astepta-mura-n-gura",
+  "expression": "A aștepta să-i pice mură-n gură",
+  "meaning": "A aștepta să obțină ceva fără niciun efort.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Lumea satului",
+  "hook": "Cine stă sub mur cu gura deschisă?",
+  "story": [
+   {"title": "Murele", "text": "Murele cresc pe tufe țepoase, la margine de pădure și prin poieni. Ca să le culegi, trebuie să întinzi mâna printre spini și să te zgârii."},
+   {"title": "Leneșul", "text": "Imaginea expresiei e a leneșului care se întinde sub tufă și așteaptă ca mura coaptă să-i cadă singură în gură, fără să miște un deget."},
+   {"title": "Mustrarea", "text": "Expresia e o dojană pentru cei care așteaptă totul de-a gata. Rodul vine doar pentru cel care întinde mâna, chiar și printre spini."}
+  ],
+  "today": "Se spune despre elevul care nu învață, dar vrea notă mare, sau despre cel care așteaptă ca alții să-i rezolve treburile.",
+  "examples": ["Nu mai aștepta să-ți pice mură-n gură, caută-ți de lucru!", "Toată viața a așteptat să-i pice mură-n gură."],
+  "quiz": {"question": "Ce așteaptă leneșul din expresie?",
+           "choices": ["Să plouă", "Să-i aducă cineva mure", "Să-i cadă mura în gură"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-a-merge-struna",
+  "expression": "A merge strună",
+  "meaning": "A merge foarte bine, fără nicio piedică.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Muzica veche",
+  "hook": "Ce legătură are o coardă de vioară cu un lucru reușit?",
+  "story": [
+   {"title": "Struna", "text": "Struna este coarda unui instrument muzical, de pildă a viorii, a cobzei sau a țambalului. Cuvântul a venit din slavă și e vechi în limba română."},
+   {"title": "Bine acordată", "text": "O strună bine întinsă și acordată sună curat, fără să zbârnâie. Când toate corzile sunt la locul lor, muzica merge de la sine."},
+   {"title": "De la vioară la viață", "text": "Așa a ajuns struna să însemne mersul fără cusur al lucrurilor. Tot din lumea muzicii vine și a cânta cuiva în strună: a-i da dreptate ca să-i faci pe plac."}
+  ],
+  "today": "Spunem că merge strună când proiectul, examenul sau afacerea înaintează fără nicio piedică.",
+  "examples": ["De când avem un nou director, totul merge strună.", "Mutarea a mers strună, am terminat într-o zi."],
+  "quiz": {"question": "Ce este struna?",
+           "choices": ["O coardă de instrument", "Un pas de dans", "Un fel de fluier"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-baga-zazanie",
+  "expression": "A băga zâzanie",
+  "meaning": "A semăna neînțelegere și ceartă între oameni.",
+  "level": 2,
+  "theme": "church",
+  "era": "Noul Testament",
+  "hook": "Cum a ajuns o buruiană să însemne cearta?",
+  "story": [
+   {"title": "Pilda", "text": "În Evanghelia după Matei, Iisus spune pilda unui om care și-a semănat ogorul cu grâu bun. Noaptea, pe când oamenii dormeau, a venit dușmanul și a semănat buruieni printre grâu."},
+   {"title": "Cuvântul grecesc", "text": "În textul grecesc al Evangheliei, buruienile acelea se numesc zizánia. Prin slavona bisericească, cuvântul a ajuns în română ca zâzanie."},
+   {"title": "Din ogor în suflete", "text": "Buruiana crește amestecată cu grâul și e greu de deosebit la început. Tot așa, cel care bagă zâzanie strică pacea fără să se vadă de unde vine răul."}
+  ],
+  "today": "Bagă zâzanie colegul care umblă cu vorbe, vecinul intrigant sau ruda care strică sărbătorile.",
+  "examples": ["A băgat zâzanie între cei doi frați.", "Nu mai băga zâzanie în echipă!"],
+  "quiz": {"question": "Ce a semănat dușmanul printre grâu, în pildă?",
+           "choices": ["Buruieni", "Pietre", "Sare"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-coada-de-topor",
+  "expression": "Coadă de topor",
+  "meaning": "Om care își trădează neamul sau tovarășii, slujind dușmanului.",
+  "level": 2,
+  "theme": "war",
+  "era": "Fabulă veche",
+  "hook": "Cum a ajuns pădurea să fie tăiată cu propriul lemn?",
+  "story": [
+   {"title": "Fabula", "text": "O fabulă veche, păstrată printre cele atribuite lui Esop, povestește cum un om le-a cerut copacilor puțin lemn pentru o coadă de topor. Copacii i-au dat-o fără grijă."},
+   {"title": "Pădurea tăiată", "text": "Cu toporul astfel întregit, omul a început să doboare copacii unul după altul. Prea târziu au înțeles aceștia că ei înșiși dăduseră unealta pieirii lor."},
+   {"title": "Trădătorul", "text": "Coada de topor a ajuns astfel numele celui care, ieșit din mijlocul alor săi, îi ajută pe dușmani să-i lovească."}
+  ],
+  "today": "Spunem așa despre cel care își trădează colegii, satul sau țara pentru un folos personal.",
+  "examples": ["Patronul a găsit o coadă de topor printre muncitori.", "Istoria nu iartă cozile de topor."],
+  "quiz": {"question": "Ce le-a cerut omul copacilor?",
+           "choices": ["Fructe", "Umbră", "Lemn pentru o coadă de topor"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-a-umbla-cu-ocaua-mica",
+  "expression": "A umbla cu ocaua mică",
+  "meaning": "A înșela, mai ales la cântar sau la socoteală.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Epoca otomană",
+  "hook": "Ce măsura ocaua și cum putea fi mai mică?",
+  "story": [
+   {"title": "Ocaua", "text": "Ocaua era o unitate de măsură de origine turcească, folosită în Țările Române pentru greutăți și pentru lichide. Avea puțin peste un kilogram, iar vinul, uleiul ori făina se vindeau cu ocaua."},
+   {"title": "Vasele de măsură", "text": "Negustorii aveau vase și greutăți de o oca, pe care autoritățile încercau să le țină sub control. Tentația de a fura din măsură era însă mereu mare."},
+   {"title": "Mai mică decât trebuie", "text": "Cine folosea o oca mai mică decât cea cuvenită dădea mai puțină marfă pe același preț. De aici expresia pentru orice înșelătorie măruntă."}
+  ],
+  "today": "O spunem despre negustorul care umblă la cântar, dar și despre cel care împarte nedrept sau socotește în favoarea lui.",
+  "examples": ["Piața aceea e plină de negustori care umblă cu ocaua mică.", "La împărțirea premiilor, organizatorii au umblat cu ocaua mică."],
+  "quiz": {"question": "Cam cât cântărea o oca?",
+           "choices": ["O sută de grame", "Puțin peste un kilogram", "Zece kilograme"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-bani-albi-pentru-zile-negre",
+  "expression": "Bani albi pentru zile negre",
+  "meaning": "Economii puse deoparte pentru vremuri grele.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Epoca otomană",
+  "hook": "De ce erau albi banii păstrați pentru zilele grele?",
+  "story": [
+   {"title": "Argintul alb", "text": "Banii albi sunt monedele de argint, care aveau o strălucire albicioasă, spre deosebire de cele de aramă. Ei aveau valoare adevărată și meritau păstrați."},
+   {"title": "Sora turcească", "text": "Turca are aceeași zicală: ak akçe kara gün içindir, banul alb e pentru ziua neagră. Akçe era chiar moneda de argint a Imperiului Otoman, iar numele ei înseamnă albicioasă."},
+   {"title": "Alb și negru", "text": "Jocul de culori a rămas viu în română: albul argintului se pune deoparte pentru negrul nenorocirii. Zicala vine din lumea negustorilor din Balcani, unde aceleași monede circulau peste tot."}
+  ],
+  "today": "Spunem așa despre economiile puse deoparte pentru boală, șomaj sau o reparație neprevăzută.",
+  "examples": ["Bunica avea mereu bani albi pentru zile negre.", "Strânge și tu niște bani albi pentru zile negre."],
+  "quiz": {"question": "Din ce metal erau banii albi?",
+           "choices": ["Din argint", "Din aur", "Din aramă"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-se-face-luntre-si-punte",
+  "expression": "A se face luntre și punte",
+  "meaning": "A face tot ce e cu putință pentru a obține sau a rezolva ceva.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Viața de pe ape",
+  "hook": "Cum se poate face un om și barcă, și pod?",
+  "story": [
+   {"title": "Trecerea apelor", "text": "Pe vremuri, râurile se treceau cu luntrea, o barcă lungă de lemn, ori pe punți și poduri, acolo unde existau. Fără una sau alta, apa era o piedică de netrecut."},
+   {"title": "Totul deodată", "text": "Cel care se face luntre și punte devine el însuși mijlocul de trecere: și barcă, și pod. Nu se lasă oprit de nicio apă."},
+   {"title": "Pentru alții", "text": "Expresia se folosește mai ales când cineva se zbate să ajute pe altcineva sau să-și atingă un scop, căutând orice cale."}
+  ],
+  "today": "Se face luntre și punte părintele care caută un medic bun sau prietenul care îți găsește un loc de muncă.",
+  "examples": ["S-a făcut luntre și punte ca să ne găsească bilete.", "Mama s-a făcut luntre și punte pentru studiile noastre."],
+  "quiz": {"question": "Ce este luntrea?",
+           "choices": ["Un pod", "O plasă de pescuit", "O barcă"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-nici-in-clin-nici-in-maneca",
+  "expression": "A nu avea nici în clin, nici în mânecă",
+  "meaning": "A nu avea nicio legătură cu ceva sau cu cineva.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Croitoria tradițională",
+  "hook": "Ce este clinul și de ce e pomenit alături de mânecă?",
+  "story": [
+   {"title": "Cămașa", "text": "Cămașa tradițională se croia din bucăți drepte de pânză: piept, spate, mâneci și clini. Clinii sunt bucățile adăugate, de obicei în formă de triunghi, ca să lărgească haina."},
+   {"title": "Totul se coase", "text": "În croitorie, fiecare bucată are rostul ei și se coase de celelalte. Ce nu intră nici în clin, nici în mânecă nu face parte din haină."},
+   {"title": "De la pânză la oameni", "text": "Expresia spune, așadar, că două lucruri sau doi oameni nu sunt cusuți împreună în niciun fel."}
+  ],
+  "today": "O folosim când cineva e amestecat pe nedrept într-o poveste cu care n-are nici în clin, nici în mânecă.",
+  "examples": ["Eu n-am nici în clin, nici în mânecă cu scandalul ăsta.", "Discuția n-avea nici în clin, nici în mânecă cu subiectul."],
+  "quiz": {"question": "Ce sunt clinii unei haine?",
+           "choices": ["Nasturii", "Bucăți care o lărgesc", "Broderiile"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-a-pune-mana-in-foc",
+  "expression": "A pune mâna în foc pentru cineva",
+  "meaning": "A garanta cu toată încrederea pentru cineva.",
+  "level": 2,
+  "theme": "court",
+  "era": "Evul Mediu",
+  "hook": "De ce trebuia odinioară să pui chiar mâna în foc?",
+  "story": [
+   {"title": "Judecata lui Dumnezeu", "text": "În Evul Mediu, pricinile încurcate se hotărau uneori prin ordalie, judecata lui Dumnezeu. Se credea că Dumnezeu nu-l lasă pe cel nevinovat să fie vătămat."},
+   {"title": "Registrul de la Oradea", "text": "Registrul de la Oradea, Regestrum Varadinense, a consemnat între 1208 și 1235 sute de probe cu fierul înroșit, multe privind oameni din Transilvania. Acuzatul purta fierul câțiva pași, apoi mâna îi era legată și cercetată după câteva zile."},
+   {"title": "Chezășia", "text": "Conciliul IV de la Lateran a interzis în 1215 preoților să ia parte la ordalii. Imaginea a rămas: cine pune mâna în foc pentru altul își riscă propria piele."}
+  ],
+  "today": "Azi punem mâna în foc pentru un prieten, un coleg sau un copil de a cărui cinste suntem siguri.",
+  "examples": ["Pun mâna în foc pentru el, n-ar minți niciodată.", "Nu pune mâna în foc pentru oameni pe care abia îi cunoști."],
+  "quiz": {"question": "În ce oraș s-a ținut registrul care consemna probele cu fierul înroșit?",
+           "choices": ["La Oradea", "La Iași", "La Brașov"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-pune-bete-in-roate",
+  "expression": "A pune bețe în roate",
+  "meaning": "A împiedica intenționat mersul unui lucru.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Vremea căruțelor",
+  "hook": "Ce se întâmplă cu o căruță când i se bagă un băț în roată?",
+  "story": [
+   {"title": "Roata cu spițe", "text": "Căruțele de altădată aveau roți de lemn cu spițe, legate cu șină de fier. Între spițe rămânea destul loc cât să intre un băț."},
+   {"title": "Frâna", "text": "La vale, căruțașii foloseau piedica, un lanț sau un lemn care bloca roata, ca să nu ia căruța la vale. Bine folosită, era o măsură de prudență."},
+   {"title": "Mâna altuia", "text": "Dar un băț vârât în roată de altcineva, pe drum drept, oprea căruța fără niciun rost. De aici expresia pentru cel care împiedică un lucru cu bună știință."}
+  ],
+  "today": "Pune bețe în roate colegul care sabotează un proiect sau funcționarul care tărăgănează o aprobare.",
+  "examples": ["Birocrații ne-au pus bețe în roate la fiecare pas.", "Nu-mi mai pune bețe în roate, lasă-mă să termin!"],
+  "quiz": {"question": "Cum se numea dispozitivul cu care căruțașii frânau la vale?",
+           "choices": ["Hamul", "Jugul", "Piedica"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-pe-vremea-lui-pazvante",
+  "expression": "Pe vremea lui Pazvante",
+  "meaning": "Demult, în vremuri tulburi și înapoiate.",
+  "level": 3,
+  "theme": "war",
+  "era": "Jurul anului 1800",
+  "hook": "Cine a fost Pazvante și de ce i se pomenește vremea?",
+  "story": [
+   {"title": "Pașa de la Vidin", "text": "Osman Pazvantoglu a fost pașa de la Vidin, pe malul bulgăresc al Dunării. La sfârșitul secolului al XVIII-lea s-a răsculat împotriva sultanului și și-a făcut acolo un fel de stăpânire proprie."},
+   {"title": "Prădăciunile", "text": "În jurul anului 1800, cetele lui au trecut de mai multe ori Dunărea și au prădat sate și târguri din Oltenia și din Țara Românească. Lumea le-a ținut minte cu groază."},
+   {"title": "Pazvante Chiorul", "text": "Poreclit Chiorul, Pazvante a rămas în limbă ca simbol al unor vremuri haotice și primitive. A spune că ceva e de pe vremea lui Pazvante înseamnă că e vechi și depășit."}
+  ],
+  "today": "O spunem despre aparatura învechită, despre metode depășite sau despre obiceiuri care nu mai au ce căuta azi.",
+  "examples": ["Calculatorul din secretariat e de pe vremea lui Pazvante.", "Aici se lucrează ca pe vremea lui Pazvante."],
+  "quiz": {"question": "Al cărui oraș pașă a fost Pazvante?",
+           "choices": ["Al Vidinului", "Al Silistrei", "Al Belgradului"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-face-temenele",
+  "expression": "A face temenele",
+  "meaning": "A se ploconi slugarnic în fața cuiva.",
+  "level": 3,
+  "theme": "court",
+  "era": "Epoca fanariotă",
+  "hook": "Ce era temeneaua și cui i se făcea?",
+  "story": [
+   {"title": "Salutul otoman", "text": "Temeneaua vine din turcescul temenna, un salut de curte otoman. Cel care saluta se înclina și ducea mâna dreaptă la piept, la buze și la frunte."},
+   {"title": "La curțile domnești", "text": "În Țările Române aflate sub suzeranitate otomană, mai ales în epoca fanariotă, acest salut se făcea în fața pașilor, a trimișilor Porții și a domnilor. Boierii știau bine cât de adânc trebuie să se plece."},
+   {"title": "Plecăciunea", "text": "Cu timpul, cuvântul a căpătat o nuanță ironică. Cine face temenele nu salută cu respect, ci se gudură pe lângă cei puternici."}
+  ],
+  "today": "Fac temenele subalternii lingușitori, funcționarii în fața șefului și curtenii oricărui om influent.",
+  "examples": ["Toată ziua face temenele directorului.", "Nu mai face atâtea temenele, omul e un simplu coleg."],
+  "quiz": {"question": "Din ce limbă vine cuvântul temenea?",
+           "choices": ["Din greacă", "Din turcă", "Din slavonă"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-cuiul-lui-pepelea",
+  "expression": "Cuiul lui Pepelea",
+  "meaning": "Pretext mărunt prin care cineva își păstrează un drept sau o influență asupra unui lucru cedat.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Folclor",
+  "hook": "Cum poate un singur cui să-ți aducă înapoi o casă întreagă?",
+  "story": [
+   {"title": "Vânzarea", "text": "În povestea populară, isteţul Pepelea își vinde casa unui om bogat, dar pune o condiție: un cui bătut în perete rămâne al lui."},
+   {"title": "Vizitele", "text": "De atunci, Pepelea vine mereu să-și vadă cuiul și să atârne de el câte ceva. În cele din urmă agață acolo un hoit urât mirositor, iar noul stăpân nu mai poate locui în casă."},
+   {"title": "Drept mărunt, folos mare", "text": "Cumpărătorul ajunge să-i lase casa înapoi. Cuiul lui Pepelea a devenit numele oricărui drept mic, păstrat cu viclenie, care strică o înțelegere întreagă."}
+  ],
+  "today": "Vorbim de cuiul lui Pepelea când o clauză mică dintr-un contract sau o pretenție veche ține în loc o înțelegere.",
+  "examples": ["Clauza aceea a rămas cuiul lui Pepelea în contract.", "Și-a păstrat un birou în clădire, ca un cui al lui Pepelea."],
+  "quiz": {"question": "Ce a păstrat Pepelea din casa vândută?",
+           "choices": ["O fereastră", "Pivnița", "Un cui în perete"],
+           "answer": 2}
+ },
+ {
+  "id": "ro-a-da-bir-cu-fugitii",
+  "expression": "A da bir cu fugiții",
+  "meaning": "A fugi, a dispărea pe neașteptate.",
+  "level": 3,
+  "theme": "court",
+  "era": "Evul Mediu târziu",
+  "hook": "Ce bir plăteau cei care fugeau de bir?",
+  "story": [
+   {"title": "Birul", "text": "Birul a fost multă vreme principala dare a țăranilor din Țara Românească și Moldova. Când devenea prea apăsător, mulți își lăsau satele și fugeau în altă parte, uneori peste hotar."},
+   {"title": "Povara celor rămași", "text": "Fuga nu micșora darea satului: partea celor plecați cădea adesea pe umerii celor rămași. Fugiții deveniseră astfel o categorie de birnici care nu plăteau nimic."},
+   {"title": "Alături de ei", "text": "A da bir cu fugiții înseamnă, în glumă, a te alătura acestor birnici fără bir. Cu timpul, expresia a ajuns să însemne pur și simplu a o lua la fugă."}
+  ],
+  "today": "Dă bir cu fugiții cel care dispare când vine nota de plată, când e de muncă sau când se lasă cu scandal.",
+  "examples": ["Când a venit nota, prietenul meu a dat bir cu fugiții.", "Hoțul a dat bir cu fugiții înainte să vină poliția."],
+  "quiz": {"question": "Ce era birul?",
+           "choices": ["O dare", "O pedeapsă", "Un tribunal"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-da-in-bobi",
+  "expression": "A da în bobi",
+  "meaning": "A ghici viitorul; ironic, a face presupuneri fără temei.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Practici populare",
+  "hook": "Cum puteau câteva boabe să arate viitorul?",
+  "story": [
+   {"title": "Boabele", "text": "Bobii sunt boabe, de fasole ori de porumb. În satele românești, ghicitoarele foloseau de obicei patruzeci și unu de boabe pentru a citi soarta."},
+   {"title": "Cititul", "text": "Boabele erau amestecate, împărțite în grămăjoare și așezate în rânduri. După numărul și ordinea lor, ghicitoarea spunea ce-l așteaptă pe cel venit să afle."},
+   {"title": "Din ironie", "text": "Practica ținea de credințele vechi ale satului. Astăzi, a da în bobi înseamnă mai ales a face prorociri fără niciun temei."}
+  ],
+  "today": "Spunem așa despre pronosticuri hazardate, prognoze economice fără date sau despre cine pretinde că știe viitorul.",
+  "examples": ["Nu pot să-ți spun cine câștigă, nu dau în bobi.", "Analistul mai mult a dat în bobi decât a analizat."],
+  "quiz": {"question": "Câte boabe foloseau de obicei ghicitoarele?",
+           "choices": ["Treisprezece", "Patruzeci și unu", "Nouă"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-a-da-ortul-popii",
+  "expression": "A da ortul popii",
+  "meaning": "A muri.",
+  "level": 3,
+  "theme": "church",
+  "era": "Evul Mediu târziu",
+  "hook": "Ce era ortul și de ce ajungea la preot?",
+  "story": [
+   {"title": "Ortul", "text": "Ortul era o monedă măruntă de argint. Numele vine din germanul Ort, care însemna sfert, căci valora un sfert dintr-o monedă mai mare."},
+   {"title": "Plata de la urmă", "text": "Explicația cea mai răspândită leagă expresia de plata cuvenită preotului pentru slujba de înmormântare. Ultimul ban al omului mergea la cel care îl petrecea pe drumul de pe urmă."},
+   {"title": "Alte păreri", "text": "Unii etnologi observă că un ort era prea puțin pentru o înmormântare și văd în el mai degrabă un dar simbolic. Oricum ar fi, a da ortul popii a rămas un fel glumeț de a spune că cineva a murit."}
+  ],
+  "today": "O spunem, cu umor negru, despre oameni, dar și despre mașini sau aparate care au încetat să funcționeze.",
+  "examples": ["Bătrânul Dacia a dat ortul popii pe autostradă.", "Mai aveam puțin și dădeam ortul popii de frică."],
+  "quiz": {"question": "Ce înseamnă cuvântul german Ort, de la care vine ortul?",
+           "choices": ["Sfert", "Argint", "Ban"],
+           "answer": 0}
+ },
+ {
+  "id": "ro-a-tine-isonul",
+  "expression": "A ține isonul",
+  "meaning": "A-l susține pe altul, a-i repeta vorbele, a-i da dreptate.",
+  "level": 3,
+  "theme": "church",
+  "era": "Muzica bizantină",
+  "hook": "Ce face cântărețul care ține isonul în strană?",
+  "story": [
+   {"title": "Cântarea de strană", "text": "În muzica bizantină, cântată în bisericile ortodoxe, melodia e intonată de psalt, iar alți cântăreți susțin un sunet lung și neschimbat, numit ison."},
+   {"title": "Sunetul de temelie", "text": "Cuvântul vine din grecescul íson, adică egal. Isonul nu are melodie proprie: el doar ține tonul de bază, ca să sprijine glasul celui care cântă."},
+   {"title": "Din strană în viață", "text": "Cine ține isonul cuiva îl acompaniază fără să spună ceva nou. Expresia descrie omul care aprobă și repetă tot ce spune altul."}
+  ],
+  "today": "Ține isonul colegul care aprobă tot ce zice șeful sau prietenul care îți dă mereu dreptate.",
+  "examples": ["Ea vorbea, iar el îi ținea isonul.", "Nu-i mai ține isonul, spune-ți și tu părerea!"],
+  "quiz": {"question": "Ce înseamnă cuvântul grecesc íson?",
+           "choices": ["Sfânt", "Egal", "Lung"],
+           "answer": 1}
+ },
+ {
+  "id": "ro-a-fi-la-ananghie",
+  "expression": "A fi la ananghie",
+  "meaning": "A fi la mare strâmtoare, în necaz.",
+  "level": 3,
+  "theme": "court",
+  "era": "Epoca fanariotă",
+  "hook": "Ce cuvânt grecesc ascunde ananghia?",
+  "story": [
+   {"title": "Necesitatea", "text": "Ananghie vine din grecescul anánghi, care înseamnă nevoie, necesitate. În greacă e un cuvânt vechi, încărcat de sensul unei sorți de care nu poți scăpa."},
+   {"title": "Domnii fanarioți", "text": "Între începutul secolului al XVIII-lea și 1821, Țara Românească și Moldova au fost conduse de domni greci din Fanar, cartierul Constantinopolului. Greaca era limba curții, iar multe cuvinte grecești au intrat atunci în română."},
+   {"title": "Vorbă de toată ziua", "text": "Alături de altele, precum a chivernisi, ananghia a ajuns din saloanele boierești în limba de toate zilele. Azi e la ananghie oricine dă de greu."}
+  ],
+  "today": "Ești la ananghie când rămâi fără bani, fără ajutor sau fără ieșire, iar prietenii adevărați se văd atunci.",
+  "examples": ["Prietenul la nevoie se cunoaște, mai ales când ești la ananghie.", "M-a ajutat când eram la ananghie."],
+  "quiz": {"question": "Ce înseamnă cuvântul grecesc de la care vine ananghia?",
+           "choices": ["Nevoie", "Datorie", "Furtună"],
+           "answer": 0}
+ }
+]
