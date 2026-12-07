@@ -2,6 +2,7 @@ name: iOS check
 
 # Compiles the iOS app for the simulator, without signing or uploading, to catch
 # build errors before a change reaches main (where Xcode Cloud archives it).
+# Then takes screenshots of the main screens and prints them, small, in the log.
 on:
   push:
     branches: ["claude/**"]
@@ -15,17 +16,48 @@ concurrency:
 jobs:
   build:
     runs-on: macos-15
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Build
         run: |
           set -o pipefail
           xcodebuild -project Bovary.xcodeproj -scheme Bovary \
-            -destination 'generic/platform=iOS Simulator' \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
             -skipPackagePluginValidation -skipMacroValidation \
             CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log | grep -E "error:|warning: unre|BUILD (SUCCEEDED|FAILED)" || true
           grep -q "BUILD SUCCEEDED" build.log
       - name: Errors
         if: failure()
         run: grep -E "error:" build.log | sort -u | head -80
+      - name: Screenshots
+        continue-on-error: true
+        run: |
+          APP=$(find build/Build/Products -name "Bovary.app" -maxdepth 2 | head -1)
+          DEVICE=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          ids=[x['udid'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone 16') and 'Plus' not in x['name'] and 'Pro' not in x['name']]
+          ids=ids or [x['udid'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')]
+          print(ids[0])")
+          xcrun simctl boot "$DEVICE"
+          xcrun simctl bootstatus "$DEVICE" -b
+          xcrun simctl install "$DEVICE" "$APP"
+          xcrun simctl privacy "$DEVICE" grant notifications com.vikstudios.bovary || true
+          mkdir -p shots
+          shoot() {
+            xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
+            xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded YES "$@"
+            sleep 7
+            xcrun simctl io "$DEVICE" screenshot "shots/$NAME.png"
+            sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$NAME.png" --out "shots/$NAME.jpg" >/dev/null
+          }
+          NAME=words shoot -screenshotTab 0
+          NAME=topics shoot -screenshotTab 1
+          NAME=practice shoot -screenshotTab 2
+          NAME=stats shoot -screenshotTab 3
+          NAME=profile shoot -screenshotTab 4
+          NAME=league shoot -screenshotTab 3 -screenshotScreen league
+          for f in shots/*.jpg; do
+            echo "SHOT-BEGIN $(basename $f)"; base64 -i "$f" | fold -w 4000; echo "SHOT-END"
+          done

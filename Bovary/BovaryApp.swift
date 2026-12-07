@@ -95,6 +95,7 @@ struct MainTabView: View {
     /// prompt took the app out of the foreground meanwhile (it does while it is up).
     @ObservedObject private var rewards = Rewards.shared
     @ObservedObject private var league = League.shared
+    @State private var shot: String?
     @State private var reviewPending = false
     @State private var reviewPromptUp = false
 
@@ -124,6 +125,20 @@ struct MainTabView: View {
                 MedalBanner(medal: medal)
                     .transition(.move(edge: .top).combined(with: .opacity))
                     .padding(.top, 4)
+            }
+        }
+        // Screenshots taken by CI open a given tab or screen: -screenshotTab 3 -screenshotScreen league
+        .onAppear {
+            if let value = UserDefaults.standard.string(forKey: "screenshotTab"), let index = Int(value) { tab = index }
+            if let screen = UserDefaults.standard.string(forKey: "screenshotScreen") { shot = screen }
+        }
+        .sheet(item: Binding(get: { shot.map(ScreenshotScreen.init) }, set: { shot = $0?.id })) { screen in
+            NavigationStack {
+                switch screen.id {
+                case "league": LeagueView()
+                case "delete": DeleteAccountScreen()
+                default: EmptyView()
+                }
             }
         }
         .fullScreenCover(item: $league.outcome) { outcome in
@@ -170,4 +185,9 @@ struct MainTabView: View {
         reviewPending = false
         Analytics.track("rating_prompt_result", ["shown": reviewPromptUp, "stage": reviewStage])
     }
+}
+
+/// A screen opened directly for a screenshot.
+struct ScreenshotScreen: Identifiable {
+    let id: String
 }
