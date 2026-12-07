@@ -14,8 +14,6 @@ struct WordsView: View {
     /// Expressions slipped into the feed, one every few words.
     @State private var idioms: [Idiom] = []
     @State private var story: Idiom?
-    /// A level opened from a question in the feed.
-    @State private var playing: LevelLaunch?
     /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
     @Environment(\.scenePhase) private var scenePhase
@@ -81,9 +79,6 @@ struct WordsView: View {
         }
         .fullScreenCover(item: $story) { idiom in
             ExpressionStoryView(item: idiom)
-        }
-        .fullScreenCover(item: $playing) { launch in
-            LevelPlayView(level: launch.level) { playing = nil }
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
@@ -252,9 +247,7 @@ struct WordsView: View {
                                     story = idiom
                                 }
                             case let .quiz(quiz):
-                                FeedQuizPage(quiz: quiz, theme: theme) {
-                                    playing = LevelLaunch(level: LevelStore.shared.current)
-                                }
+                                FeedQuizPage(quiz: quiz, theme: theme)
                             }
                         }
                             .frame(width: proxy.size.width, height: proxy.size.height)

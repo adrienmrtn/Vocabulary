@@ -1279,44 +1279,36 @@ struct FeedQuiz: Hashable {
     }
 }
 
-/// The feed's question page: Emma asks, three words to choose from, and the
-/// answer is told at once. Then the way to the levels.
+/// The feed's question page, dressed like a word page: a question in large
+/// type, three words to choose from, then the answer in full. Nothing else.
 struct FeedQuizPage: View {
     let quiz: FeedQuiz
     let theme: AppTheme
-    let onPlay: () -> Void
 
     @State private var picked: String?
-    @ObservedObject private var progress = LevelStore.shared
 
     private var right: Bool { picked == quiz.word.text }
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 80)
+            Spacer(minLength: 90)
             Text(tr("Quick question").uppercased())
                 .font(.system(size: 12, weight: .bold))
                 .tracking(2)
                 .opacity(0.6)
-            Image(picked == nil ? EmmaPose.think.rawValue : (right ? EmmaPose.cheer.rawValue : EmmaPose.kind.rawValue))
-                .resizable()
-                .scaledToFit()
-                .frame(height: 118)
-                .padding(.top, 14)
-                .id(picked == nil ? "think" : (right ? "cheer" : "kind"))
-                .transition(.scale(scale: 0.85).combined(with: .opacity))
-                .accessibilityHidden(true)
             Text(tr("You saw it a moment ago. Which word means:"))
                 .font(.system(size: 16, weight: .semibold))
                 .opacity(0.7)
                 .multilineTextAlignment(.center)
-                .padding(.top, 18)
-            Text(quiz.word.meaning)
-                .font(.serif(25))
+                .padding(.top, 14)
+            Text("“\(quiz.word.meaning)”")
+                .font(.serif(28))
                 .multilineTextAlignment(.center)
                 .lineSpacing(2)
+                .minimumScaleFactor(0.7)
                 .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 8)
+                .padding(.top, 10)
+
             VStack(spacing: 10) {
                 ForEach(quiz.options, id: \.self) { option in
                     Button {
@@ -1331,7 +1323,7 @@ struct FeedQuizPage: View {
                     } label: {
                         HStack {
                             Text(option)
-                                .font(.serif(20))
+                                .font(.serif(21))
                             Spacer(minLength: 0)
                             if picked != nil && option == quiz.word.text {
                                 Image(systemName: "checkmark.circle.fill")
@@ -1340,8 +1332,8 @@ struct FeedQuizPage: View {
                             }
                         }
                         .foregroundStyle(textColor(option))
-                        .padding(.horizontal, 20)
-                        .frame(height: 54)
+                        .padding(.horizontal, 22)
+                        .frame(height: 56)
                         .background(Capsule().fill(fill(option)))
                         .overlay(Capsule().strokeBorder(theme.text.opacity(picked == nil ? 0.25 : 0), lineWidth: 1.5))
                         .contentShape(Capsule())
@@ -1350,35 +1342,36 @@ struct FeedQuizPage: View {
                     .disabled(picked != nil)
                 }
             }
-            .padding(.top, 24)
+            .padding(.top, 30)
 
+            // The answer, once chosen: the word with how it sounds.
             ZStack {
                 if picked != nil {
-                    Button {
-                        Haptics.tap()
-                        Analytics.track("feed_quiz_level_tapped", ["level": progress.current])
-                        onPlay()
-                    } label: {
-                        HStack(spacing: 8) {
-                            Text(tr(right ? "Well done! Keep going with level %@" : "Train on it in level %@",
-                                    "\(progress.current)"))
-                                .multilineTextAlignment(.center)
-                            Image(systemName: "arrow.forward")
-                                .font(.system(size: 13, weight: .bold))
+                    VStack(spacing: 6) {
+                        Text(tr(right ? "Exactly!" : "Almost. Now you know it."))
+                            .font(.system(size: 15, weight: .semibold))
+                            .opacity(0.7)
+                        Button {
+                            Haptics.tap()
+                            Speaker.shared.say(quiz.word.text)
+                        } label: {
+                            HStack(spacing: 8) {
+                                Text(quiz.word.text)
+                                    .font(.serif(30))
+                                Image(systemName: "speaker.wave.2.fill")
+                                    .font(.system(size: 14, weight: .semibold))
+                                    .opacity(0.6)
+                            }
+                            .contentShape(Rectangle())
                         }
-                        .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(theme.text)
-                        .padding(.horizontal, 18)
-                        .frame(minHeight: 44)
-                        .background(Capsule().fill(theme.text.opacity(0.1)))
-                        .contentShape(Capsule())
+                        .buttonStyle(PressStyle())
+                        .accessibilityLabel(tr("Listen to %@", quiz.word.text))
                     }
-                    .buttonStyle(PressStyle())
                     .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
             }
-            .frame(height: 64)
-            .padding(.top, 14)
+            .frame(height: 90)
+            .padding(.top, 16)
 
             Spacer(minLength: 20)
             Image(systemName: "chevron.compact.down")

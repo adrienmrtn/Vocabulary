@@ -145,7 +145,7 @@ struct MainTabView: View {
                                     onNext: {}, onRetry: {}, onClose: { shot = nil })
                 case "feedquiz":
                     FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)]),
-                                 theme: AppTheme.at(0)) {}
+                                 theme: AppTheme.at(0))
                         .background(Color.cream.ignoresSafeArea())
                 default: EmptyView()
                 }
