@@ -9,18 +9,17 @@ final class Rewards: ObservableObject {
         let id: String
         let title: String
         let detail: String
-        let art: String
+        let symbol: String
+        let color: Color
     }
 
     static let medals: [Medal] = [
-        Medal(id: "first_word", title: "First bloom", detail: "Read your first word", art: "medal_first_word"),
-        Medal(id: "streak_7", title: "Steady flame", detail: "Seven days in a row", art: "medal_streak_7"),
-        Medal(id: "streak_30", title: "Bright sun", detail: "Thirty days in a row", art: "medal_streak_30"),
-        Medal(id: "words_100", title: "Library", detail: "A hundred words read", art: "medal_words_100"),
-        Medal(id: "expression", title: "Storyteller", detail: "Your first expression story", art: "medal_expression"),
-        Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", art: "medal_promotion"),
-        Medal(id: "perfect", title: "Sharp mind", detail: "Ten quiz answers right", art: "medal_perfect"),
-        Medal(id: "night", title: "Night owl", detail: "Read a word after ten at night", art: "medal_night")
+        Medal(id: "first_word", title: "First bloom", detail: "Read your first word", symbol: "leaf.fill", color: Color(hex: 0x2BB3A3)),
+        Medal(id: "streak_7", title: "Steady flame", detail: "Seven days in a row", symbol: "flame.fill", color: Color(hex: 0xF04E37)),
+        Medal(id: "streak_30", title: "Bright sun", detail: "Thirty days in a row", symbol: "sun.max.fill", color: Color(hex: 0xF5A623)),
+        Medal(id: "words_100", title: "Library", detail: "A hundred words read", symbol: "books.vertical.fill", color: Color(hex: 0x4FA3D9)),
+        Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", symbol: "arrow.up.forward", color: Color(hex: 0x0A5CFF)),
+        Medal(id: "night", title: "Night owl", detail: "Read a word after ten at night", symbol: "moon.stars.fill", color: Color(hex: 0x7B3F98))
     ]
 
     @Published private(set) var earned: Set<String>
@@ -107,15 +106,12 @@ struct MedalBanner: View {
             ZStack {
                 ForEach(0..<12, id: \.self) { ray in
                     Capsule()
-                        .fill(Color.ochre.opacity(0.35))
+                        .fill(medal.color.opacity(0.35))
                         .frame(width: 3, height: 14)
                         .offset(y: -30)
                         .rotationEffect(.degrees(Double(ray) * 30 + (spin ? 30 : 0)))
                 }
-                Image(medal.art)
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 50, height: 50)
+                MedalBadge(medal: medal, size: 48)
                     .scaleEffect(spin ? 1 : 0.4)
             }
             .frame(width: 64, height: 64)
@@ -123,7 +119,7 @@ struct MedalBanner: View {
                 Text(tr("New medal").uppercased())
                     .font(.system(size: 11, weight: .bold))
                     .kerning(1.5)
-                    .foregroundStyle(Color.ochre)
+                    .foregroundStyle(medal.color)
                 Text(tr(medal.title))
                     .font(.serif(22))
                 Text(tr(medal.detail))
@@ -134,8 +130,8 @@ struct MedalBanner: View {
         }
         .foregroundStyle(Color.ink)
         .padding(12)
-        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.paper))
-        .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.ochre, lineWidth: 1.5))
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.white))
+        .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.line, lineWidth: 1))
         .shadow(color: Color.ink.opacity(0.18), radius: 16, y: 8)
         .padding(.horizontal, 14)
         .onAppear {
@@ -162,7 +158,7 @@ struct MedalsGrid: View {
                     .font(.system(size: 14, weight: .semibold))
                     .foregroundStyle(Color.muted)
             }
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 4), spacing: 14) {
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 3), spacing: 16) {
                 ForEach(Array(Rewards.medals.enumerated()), id: \.element.id) { index, medal in
                     let has = rewards.earned.contains(medal.id)
                     Button {
@@ -170,19 +166,7 @@ struct MedalsGrid: View {
                         picked = medal
                     } label: {
                         VStack(spacing: 6) {
-                            Image(medal.art)
-                                .resizable()
-                                .scaledToFit()
-                                .frame(width: 56, height: 56)
-                                .saturation(has ? 1 : 0)
-                                .opacity(has ? 1 : 0.3)
-                                .overlay {
-                                    if !has {
-                                        Image(systemName: "lock.fill")
-                                            .font(.system(size: 14))
-                                            .foregroundStyle(Color.muted)
-                                    }
-                                }
+                            MedalBadge(medal: medal, size: 52, locked: !has)
                             Text(tr(medal.title))
                                 .font(.system(size: 11, weight: .medium))
                                 .foregroundStyle(has ? Color.ink : Color.muted)
@@ -212,28 +196,49 @@ struct SplashView: View {
 
     var body: some View {
         ZStack {
-            Color.paper.ignoresSafeArea()
-            VStack(spacing: 16) {
-                Image("emma_reading")
+            Color.cream.ignoresSafeArea()
+            VStack(spacing: 18) {
+                Image("char_emma")
                     .resizable()
-                    .scaledToFit()
-                    .frame(maxWidth: 300)
-                    .scaleEffect(shown ? 1 : 0.92)
+                    .scaledToFill()
+                    .frame(width: 150, height: 150)
+                    .clipShape(Circle())
+                    .scaleEffect(shown ? 1 : 0.85)
                     .opacity(shown ? 1 : 0)
                 Text("Bovary")
-                    .font(.serif(48))
-                    .foregroundStyle(Color.navy)
+                    .font(.serif(46))
+                    .foregroundStyle(Color.ink)
                     .opacity(shown ? 1 : 0)
                     .offset(y: shown ? 0 : 10)
-                Fleuron()
-                    .opacity(shown ? 1 : 0)
-                    .scaleEffect(x: shown ? 1 : 0.2)
+                Capsule()
+                    .fill(Color.brandBlue)
+                    .frame(width: shown ? 44 : 0, height: 4)
             }
             .padding(24)
         }
         .onAppear {
             withAnimation(.spring(response: 0.8, dampingFraction: 0.8)) { shown = true }
         }
+        .accessibilityHidden(true)
+    }
+}
+
+/// A medal: its symbol on a disc of its colour; grey with a lock until earned.
+struct MedalBadge: View {
+    let medal: Rewards.Medal
+    var size: CGFloat = 52
+    var locked = false
+
+    var body: some View {
+        ZStack {
+            Circle()
+                .fill(locked ? AnyShapeStyle(Color.line) : AnyShapeStyle(medal.color.gradient))
+            Image(systemName: locked ? "lock.fill" : medal.symbol)
+                .font(.system(size: size * (locked ? 0.32 : 0.42), weight: .semibold))
+                .foregroundStyle(locked ? Color.muted : .white)
+        }
+        .frame(width: size, height: size)
+        .shadow(color: locked ? .clear : medal.color.opacity(0.3), radius: size * 0.12, y: size * 0.06)
         .accessibilityHidden(true)
     }
 }

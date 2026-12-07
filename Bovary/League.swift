@@ -10,7 +10,8 @@ final class League: ObservableObject {
 
     struct Tier {
         let name: String
-        let art: String
+        let symbol: String
+        let color: Color
     }
 
     struct Reader: Identifiable {
@@ -30,12 +31,12 @@ final class League: ObservableObject {
     }
 
     static let tiers: [Tier] = [
-        Tier(name: "Quill", art: "league_1"),
-        Tier(name: "Inkwell", art: "league_2"),
-        Tier(name: "Lamp", art: "league_3"),
-        Tier(name: "Laurel", art: "league_4"),
-        Tier(name: "Silver Laurel", art: "league_5"),
-        Tier(name: "Pantheon", art: "league_6")
+        Tier(name: "Quill", symbol: "pencil", color: Color(hex: 0x4FA3D9)),
+        Tier(name: "Inkwell", symbol: "drop.fill", color: Color(hex: 0x2BB3A3)),
+        Tier(name: "Lamp", symbol: "lamp.desk.fill", color: Color(hex: 0xF5A623)),
+        Tier(name: "Laurel", symbol: "laurel.leading", color: Color(hex: 0xF04E37)),
+        Tier(name: "Silver Laurel", symbol: "rosette", color: Color(hex: 0x7B3F98)),
+        Tier(name: "Pantheon", symbol: "crown.fill", color: Color(hex: 0x0A5CFF))
     ]
 
     static let size = 20
@@ -256,7 +257,7 @@ struct ReaderBadge: View {
     let reader: League.Reader
     var size: CGFloat = 40
 
-    private static let hues: [Color] = [.navy, .brick, .ochre, Color(hex: 0x3C6E71), Color(hex: 0x7A5C8E), Color(hex: 0x8C6A4F)]
+    private static let hues: [Color] = [Color(hex: 0x4FA3D9), Color(hex: 0xF04E37), Color(hex: 0x2BB3A3), Color(hex: 0xF5A623), Color(hex: 0x7B3F98), Color(hex: 0x3C8D5A)]
 
     var body: some View {
         ZStack {
@@ -289,7 +290,7 @@ struct LeagueCard: View {
                         Text(tr("League").uppercased())
                             .font(.system(size: 12, weight: .bold))
                             .kerning(1.5)
-                            .foregroundStyle(Color.ochre)
+                            .foregroundStyle(Color.brandBlue)
                         Text(tr(tier.name))
                             .font(.serif(30))
                             .lineLimit(1)
@@ -299,10 +300,7 @@ struct LeagueCard: View {
                             .foregroundStyle(Color.muted)
                     }
                     Spacer(minLength: 8)
-                    Image(tier.art)
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 92, height: 92)
+                    TierEmblem(tier: tier, size: 84)
                         .offset(y: float ? -4 : 4)
                         .accessibilityHidden(true)
                 }
@@ -315,11 +313,7 @@ struct LeagueCard: View {
             }
             .foregroundStyle(Color.ink)
             .padding(16)
-            .background(
-                RoundedRectangle(cornerRadius: 18, style: .continuous)
-                    .fill(LinearGradient(colors: [Color.white, Color.paper], startPoint: .top, endPoint: .bottom))
-            )
-            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(Color.ochre.opacity(0.35), lineWidth: 1.5))
+            .card()
             .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
         }
         .buttonStyle(PressStyle())
@@ -354,15 +348,12 @@ struct TierLadder: View {
             ForEach(League.tiers.indices, id: \.self) { index in
                 let reached = index <= current
                 VStack(spacing: 4) {
-                    Image(League.tiers[index].art)
-                        .resizable()
-                        .scaledToFit()
-                        .frame(height: compact ? 26 : 40)
+                    TierEmblem(tier: League.tiers[index], size: compact ? 26 : 40)
                         .saturation(reached ? 1 : 0)
                         .opacity(reached ? 1 : 0.35)
                         .scaleEffect(index == current ? 1.2 : 1)
                     RoundedRectangle(cornerRadius: 3)
-                        .fill(index == current ? Color.brick : (reached ? Color.ochre : Color.line))
+                        .fill(index == current ? Color.brandBlue : (reached ? League.tiers[index].color.opacity(0.55) : Color.line))
                         .frame(height: (compact ? 6 : 10) + CGFloat(index) * (compact ? 3 : 6))
                 }
                 .frame(maxWidth: .infinity)
@@ -386,19 +377,15 @@ struct LeagueView: View {
         ScrollView {
             VStack(spacing: 18) {
                 VStack(spacing: 10) {
-                    Image(tier.art)
-                        .resizable()
-                        .scaledToFit()
-                        .frame(height: 130)
+                    TierEmblem(tier: tier, size: 120)
                         .scaleEffect(shown ? 1 : 0.6)
                         .rotationEffect(.degrees(shown ? 0 : -8))
                     Text(tr(tier.name))
                         .font(.serif(36))
                     HStack(spacing: 8) {
-                        Image("league_hourglass")
-                            .resizable()
-                            .scaledToFit()
-                            .frame(width: 22, height: 22)
+                        Image(systemName: "hourglass")
+                            .font(.system(size: 16, weight: .semibold))
+                            .foregroundStyle(Color.brandBlue)
                         Text(tr("Ends in %@ days", "\(league.daysLeft)"))
                             .font(.system(size: 15, weight: .medium))
                             .foregroundStyle(Color.muted)
@@ -423,7 +410,7 @@ struct LeagueView: View {
                             zoneLine(tr("Promotion zone"), color: Color(hex: 0x3C8D5A), symbol: "arrow.up")
                         }
                         if index == League.size - League.movers, league.tier > 0 {
-                            zoneLine(tr("Demotion zone"), color: .brick, symbol: "arrow.down")
+                            zoneLine(tr("Demotion zone"), color: Color(hex: 0xF04E37), symbol: "arrow.down")
                         }
                         row(reader, rank: index + 1)
                             .opacity(shown ? 1 : 0)
@@ -448,7 +435,7 @@ struct LeagueView: View {
         }
         .sheet(isPresented: $showRules) {
             LeagueRules()
-                .presentationDetents([.medium])
+                .presentationDetents([.medium, .large])
         }
     }
 
@@ -471,7 +458,7 @@ struct LeagueView: View {
                 if rank <= 3 {
                     Image(systemName: "laurel.leading")
                         .font(.system(size: 18, weight: .bold))
-                        .foregroundStyle([Color.ochre, Color(hex: 0x9AA0AC), Color(hex: 0xB0743A)][rank - 1])
+                        .foregroundStyle([Color(hex: 0xF5A623), Color(hex: 0x9AA0AC), Color(hex: 0xC27C4A)][rank - 1])
                         .overlay(Text("\(rank)").font(.system(size: 10, weight: .bold)).offset(x: 3))
                 } else {
                     Text("\(rank)")
@@ -506,12 +493,15 @@ struct LeagueView: View {
 struct LeagueRules: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
+            Image("league_hero")
+                .resizable()
+                .scaledToFill()
+                .frame(width: 72, height: 72)
+                .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             Text(tr("How to climb"))
                 .font(.serif(28))
             rule("text.book.closed.fill", tr("Each word you read: 10 points"))
             rule("calendar", tr("Each day you open Bovary: 20 points"))
-            rule("book.pages.fill", tr("Each expression story finished: 30 points"))
-            rule("checkmark.seal.fill", tr("Each right answer to a quiz: 15 points"))
             rule("arrow.up.circle.fill", tr("On Monday, the top five go up a tier and the last five go down one."))
         }
         .foregroundStyle(Color.ink)
@@ -522,7 +512,7 @@ struct LeagueRules: View {
     private func rule(_ symbol: String, _ text: String) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: symbol)
-                .foregroundStyle(Color.brick)
+                .foregroundStyle(Color.brandBlue)
                 .frame(width: 24)
             Text(text)
                 .font(.system(size: 16))
@@ -543,10 +533,12 @@ struct LeagueOutcomeView: View {
     var body: some View {
         VStack(spacing: 18) {
             Spacer()
-            Image(promoted ? "emma_cheer" : (demoted ? "emma_sleep" : "emma_wave"))
+            Image(promoted ? "result" : (demoted ? "onb_habit" : "league_hero"))
                 .resizable()
-                .scaledToFit()
-                .frame(height: 220)
+                .scaledToFill()
+                .frame(width: 200, height: 200)
+                .clipShape(RoundedRectangle(cornerRadius: 36, style: .continuous))
+                .shadow(color: Color.ink.opacity(0.12), radius: 18, y: 10)
                 .scaleEffect(shown ? 1 : 0.7)
                 .opacity(shown ? 1 : 0)
             Text(promoted ? tr("You climbed!") : (demoted ? tr("A quieter week") : tr("You held your place")))
@@ -556,15 +548,13 @@ struct LeagueOutcomeView: View {
                 .font(.system(size: 17))
                 .foregroundStyle(Color.muted)
             HStack(spacing: 16) {
-                Image(League.tiers[outcome.fromTier].art)
-                    .resizable().scaledToFit().frame(width: 64, height: 64)
+                TierEmblem(tier: League.tiers[outcome.fromTier], size: 64)
                     .opacity(promoted || demoted ? 0.5 : 1)
                 if promoted || demoted {
                     Image(systemName: promoted ? "arrow.right" : "arrow.right")
                         .font(.system(size: 20, weight: .bold))
-                        .foregroundStyle(promoted ? Color(hex: 0x3C8D5A) : .brick)
-                    Image(League.tiers[outcome.toTier].art)
-                        .resizable().scaledToFit().frame(width: 84, height: 84)
+                        .foregroundStyle(promoted ? Color(hex: 0x3C8D5A) : Color(hex: 0xF04E37))
+                    TierEmblem(tier: League.tiers[outcome.toTier], size: 84)
                         .scaleEffect(shown ? 1 : 0.3)
                 }
             }
@@ -591,5 +581,27 @@ struct LeagueOutcomeView: View {
             if promoted { Haptics.success() }
             withAnimation(.spring(response: 0.6, dampingFraction: 0.6).delay(0.15)) { shown = true }
         }
+    }
+}
+
+/// A tier's emblem: its symbol, white, on a disc of the tier's colour.
+struct TierEmblem: View {
+    let tier: League.Tier
+    var size: CGFloat = 60
+
+    var body: some View {
+        ZStack {
+            Circle()
+                .fill(tier.color.gradient)
+            Circle()
+                .strokeBorder(Color.white.opacity(0.35), lineWidth: max(1, size * 0.04))
+                .padding(size * 0.08)
+            Image(systemName: tier.symbol)
+                .font(.system(size: size * 0.42, weight: .semibold))
+                .foregroundStyle(.white)
+        }
+        .frame(width: size, height: size)
+        .shadow(color: tier.color.opacity(0.35), radius: size * 0.12, y: size * 0.06)
+        .accessibilityHidden(true)
     }
 }

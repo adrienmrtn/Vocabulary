@@ -35,6 +35,9 @@ struct Idiom: Identifiable, Hashable, Decodable {
 }
 
 enum ExpressionCatalog {
+    /// Off until the stories are ready to ship: the feed then shows words only.
+    static let enabled = false
+
     private static var cache: (language: String, items: [Idiom])?
 
     static var all: [Idiom] {
@@ -54,6 +57,7 @@ enum ExpressionCatalog {
     /// Today's expressions: unread ones first, closest to the member's level,
     /// changing every day.
     static func today(count: Int, level: Int) -> [Idiom] {
+        guard enabled else { return [] }
         let items = all
         guard !items.isEmpty else { return [] }
         let read = ExpressionProgress.read

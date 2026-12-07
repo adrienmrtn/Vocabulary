@@ -131,10 +131,11 @@ struct DeleteAccountScreen: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-                Image("emma_thinking")
+                Image("char_emma")
                     .resizable()
-                    .scaledToFit()
-                    .frame(height: 160)
+                    .scaledToFill()
+                    .frame(width: 120, height: 120)
+                    .clipShape(Circle())
                     .frame(maxWidth: .infinity)
                 Text(tr("Delete account"))
                     .font(.serif(32))
