@@ -14,6 +14,8 @@ struct WordsView: View {
     /// Expressions slipped into the feed, one every few words.
     @State private var idioms: [Idiom] = []
     @State private var story: Idiom?
+    /// A level opened from a question in the feed.
+    @State private var playing: LevelLaunch?
     /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
     @Environment(\.scenePhase) private var scenePhase
@@ -44,6 +46,10 @@ struct WordsView: View {
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
+            if landed.hasPrefix(FeedItem.quizPrefix) {
+                Analytics.track("feed_quiz_viewed", ["slot": String(landed.dropFirst(FeedItem.quizPrefix.count))])
+                return
+            }
             if landed.hasPrefix(FeedItem.idiomPrefix) {
                 Analytics.track("expression_viewed", ["id": String(landed.dropFirst(FeedItem.idiomPrefix.count))])
                 return
@@ -75,6 +81,9 @@ struct WordsView: View {
         }
         .fullScreenCover(item: $story) { idiom in
             ExpressionStoryView(item: idiom)
+        }
+        .fullScreenCover(item: $playing) { launch in
+            LevelPlayView(level: launch.level) { playing = nil }
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
@@ -212,7 +221,8 @@ struct WordsView: View {
 
     // MARK: Feed
 
-    /// The words, with an expression after every fourth one, from the fourth on.
+    /// The words, with an expression after every fourth one, from the fourth
+    /// on, and after every fifth word a question on one seen just before.
     private var items: [FeedItem] {
         var result: [FeedItem] = []
         var pending = idioms[...]
@@ -220,6 +230,9 @@ struct WordsView: View {
             result.append(.word(word))
             if (index + 1) % 4 == 0, let next = pending.popFirst() {
                 result.append(.idiom(next))
+            }
+            if (index + 1) % 5 == 0, words.count > index + 1 {
+                result.append(.quiz(FeedQuiz(slot: index, word: words[index - 2])))
             }
         }
         return result
@@ -237,6 +250,10 @@ struct WordsView: View {
                             case let .idiom(idiom):
                                 ExpressionPage(item: idiom, theme: theme) {
                                     story = idiom
+                                }
+                            case let .quiz(quiz):
+                                FeedQuizPage(quiz: quiz, theme: theme) {
+                                    playing = LevelLaunch(level: LevelStore.shared.current)
                                 }
                             }
                         }
@@ -777,13 +794,16 @@ struct WordDetailView: View {
 enum FeedItem: Identifiable {
     case word(Word)
     case idiom(Idiom)
+    case quiz(FeedQuiz)
 
     static let idiomPrefix = "idiom:"
+    static let quizPrefix = "quiz:"
 
     var id: String {
         switch self {
         case let .word(word): return word.text
         case let .idiom(idiom): return Self.idiomPrefix + idiom.id
+        case let .quiz(quiz): return Self.quizPrefix + "\(quiz.slot)"
         }
     }
 }

@@ -7,61 +7,16 @@ struct PracticeView: View {
         (.perfection, "ch_perfection")
     ]
     private let categories = Array(Topic.all.prefix(4))
+    @State private var playing: LevelLaunch?
 
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Practice")
-                    // The one thing to do here, drawn as the page's hero.
-                    HStack(spacing: 14) {
-                        VStack(alignment: .leading, spacing: 6) {
-                            Text(tr("Quick quiz"))
-                                .font(.serif(28))
-                                .fixedSize(horizontal: false, vertical: true)
-                            Text(tr("Ten questions, a mix of all games"))
-                                .font(.system(size: 15))
-                                .opacity(0.85)
-                                .fixedSize(horizontal: false, vertical: true)
-                            NavigationLink {
-                                GameView(mode: .shuffle)
-                            } label: {
-                                HStack(spacing: 8) {
-                                    Text(tr("Start"))
-                                    Image(systemName: "arrow.forward")
-                                        .font(.system(size: 13, weight: .bold))
-                                }
-                                .font(.system(size: 16, weight: .semibold))
-                                .foregroundStyle(Color.brandBlue)
-                                // One line in every language: a long label shrinks instead of wrapping.
-                                .lineLimit(1)
-                                .minimumScaleFactor(0.7)
-                                .padding(.horizontal, 20)
-                                .frame(height: 46)
-                                .background(Capsule().fill(Color.white))
-                                .contentShape(Capsule())
-                            }
-                            .buttonStyle(PressStyle())
-                            .padding(.top, 10)
-                        }
-                        .foregroundStyle(.white)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        Image("level")
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: 104, height: 104)
-                            .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
-                            .rotationEffect(.degrees(4))
-                            .shadow(color: Color.black.opacity(0.2), radius: 10, y: 6)
-                    }
-                    .padding(20)
-                    .background(
-                        RoundedRectangle(cornerRadius: 24, style: .continuous)
-                            .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x3D7BFF)],
-                                                 startPoint: .topLeading, endPoint: .bottomTrailing))
-                    )
-                    .shadow(color: Color.brandBlue.opacity(0.3), radius: 18, y: 10)
-                    .rise(0.04)
+                    // The one thing to do here, drawn as the page's hero: the next level.
+                    LevelHero { playing = LevelLaunch(level: LevelStore.shared.current) }
+                        .rise(0.04)
 
                     SectionTitle(text: "For you")
                         .rise(0.08)
@@ -148,6 +103,9 @@ struct PracticeView: View {
                 .padding(.bottom, 24)
             }
             .tabRoot()
+            .fullScreenCover(item: $playing) { launch in
+                LevelPlayView(level: launch.level) { playing = nil }
+            }
         }
     }
 }

@@ -137,6 +137,16 @@ struct MainTabView: View {
                 switch screen.id {
                 case "league": LeagueView()
                 case "delete": DeleteAccountScreen()
+                case "level": LevelPlayView(level: 1) { shot = nil }
+                case "levels": LevelPathView()
+                case "levelresult":
+                    LevelResultView(level: 4, results: [true, true, false, true, true, true, false, true], hearts: 1,
+                                    earned: 60, words: Array(Catalog.all.prefix(8)),
+                                    onNext: {}, onRetry: {}, onClose: { shot = nil })
+                case "feedquiz":
+                    FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)]),
+                                 theme: AppTheme.at(0)) {}
+                        .background(Color.cream.ignoresSafeArea())
                 default: EmptyView()
                 }
             }

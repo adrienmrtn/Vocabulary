@@ -63,6 +63,14 @@ jobs:
           NAME=stats shoot -screenshotTab 3
           NAME=profile shoot -screenshotTab 4
           NAME=league shoot -screenshotTab 3 -screenshotScreen league
+          NAME=delete shoot -screenshotTab 4 -screenshotScreen delete
+          NAME=practice_fr shoot -screenshotTab 2 -appLanguage fr
+          NAME=level_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level
+          NAME=level_right_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level -screenshotAnswer right
+          NAME=level_wrong_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level -screenshotAnswer wrong
+          NAME=level_result_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen levelresult
+          NAME=levels_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen levels
+          NAME=feedquiz_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen feedquiz
           for f in shots/*.jpg; do
             echo "SHOT-BEGIN $(basename $f)"; base64 -i "$f" | fold -w 4000; echo "SHOT-END"
           done

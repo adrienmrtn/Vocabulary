@@ -462,6 +462,7 @@ final class UserStore: ObservableObject {
     func wipe() {
         state = UserState()
         ReviewStore.shared.replace(with: [:])
+        LevelStore.shared.reset()
         save()
     }
 
