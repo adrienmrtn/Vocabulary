@@ -177,7 +177,13 @@ enum LevelQuestions {
         case .synonym:
             if let target = word.synonyms.first {
                 var wrong: [String] = []
-                for other in Catalog.all.shuffled() where other != word {
+                // Words of the same kind first, so the part of speech gives nothing away;
+                // never a word that is itself close in meaning.
+                let others = Catalog.all.shuffled().filter {
+                    $0.text != word.text && !$0.synonyms.contains(word.text) && !word.synonyms.contains($0.text)
+                }
+                let sameKind = others.filter { $0.partOfSpeech == word.partOfSpeech }
+                for other in sameKind + others.filter({ $0.partOfSpeech != word.partOfSpeech }) {
                     guard let candidate = other.synonyms.first else { continue }
                     if candidate != word.text && !word.synonyms.contains(candidate) && !wrong.contains(candidate) {
                         wrong.append(candidate)
@@ -210,7 +216,8 @@ enum LevelQuestions {
     static func distractors(_ word: Word, count: Int) -> [Word] {
         guard count > 0 else { return [] }
         let others = Catalog.all.filter {
-            $0.text != word.text && !word.synonyms.contains($0.text) && $0.meaning != word.meaning
+            $0.text != word.text && !word.synonyms.contains($0.text) && !$0.synonyms.contains(word.text)
+                && $0.meaning != word.meaning
         }
         let close = others.filter { $0.partOfSpeech == word.partOfSpeech && abs($0.level - word.level) <= 1 }
         let pool = close.count >= count ? close : others
@@ -238,7 +245,13 @@ enum LevelQuestions {
         if stem.count > 4 && (stem.hasSuffix("e") || stem.hasSuffix("y")) {
             stem = String(stem.dropLast())
         }
-        let pattern = "\\b" + NSRegularExpression.escapedPattern(for: stem) + "\\w*"
+        // Japanese has no spaces: a word followed by "\\w*" would swallow the sentence.
+        let ideographic = word.text.unicodeScalars.contains {
+            (0x3040...0x30FF).contains($0.value) || (0x4E00...0x9FFF).contains($0.value)
+        }
+        let pattern = ideographic
+            ? NSRegularExpression.escapedPattern(for: word.text)
+            : "\\b" + NSRegularExpression.escapedPattern(for: stem) + "\\w*"
         guard let regex = try? NSRegularExpression(pattern: pattern, options: [.caseInsensitive]) else { return nil }
         let range = NSRange(text.startIndex..., in: text)
         guard regex.firstMatch(in: text, range: range) != nil else { return nil }
@@ -332,6 +345,8 @@ struct LevelPlayView: View {
     @State private var startedAt = Date()
     @State private var askedAt = Date()
     @State private var earned = 0
+    /// A level finished before, played again: it opens nothing and earns no points.
+    @State private var replay = false
 
     private var question: LevelQuestion? {
         questions.indices.contains(index) ? questions[index] : nil
@@ -349,12 +364,29 @@ struct LevelPlayView: View {
         ZStack {
             Color.cream.ignoresSafeArea()
             if finished {
-                LevelResultView(level: level, results: results, hearts: hearts, earned: earned,
+                LevelResultView(level: level, results: results, hearts: hearts, earned: earned, replay: replay,
                                 words: questions.prefix(results.count).map(\.word),
-                                onNext: { start(level + 1) },
+                                onNext: { start(replay ? LevelStore.shared.current : level + 1) },
                                 onRetry: { start(level) },
                                 onClose: onClose)
                     .transition(.opacity.combined(with: .scale(scale: 0.98)))
+            } else if questions.isEmpty {
+                VStack(spacing: 16) {
+                    Text(tr("Nothing here yet"))
+                        .font(.serif(24))
+                    Button {
+                        Haptics.tap()
+                        onClose()
+                    } label: {
+                        Text(tr("Close"))
+                            .font(.system(size: 17, weight: .semibold))
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 28)
+                            .frame(height: 50)
+                            .background(Capsule().fill(Color.brandBlue))
+                    }
+                    .buttonStyle(PressStyle())
+                }
             } else if let question {
                 VStack(spacing: 0) {
                     header
@@ -614,6 +646,7 @@ struct LevelPlayView: View {
 
     private func start(_ number: Int) {
         level = number
+        replay = number < LevelStore.shared.current
         let words = LevelStore.words(for: number)
         let kinds = LevelStore.kinds(for: number)
         let choices = LevelStore.choices(for: number)
@@ -686,16 +719,18 @@ struct LevelPlayView: View {
         let right = results.filter { $0 }.count
         let passed = hearts > 0
         let stars = passed ? max(1, hearts) : 0
-        earned = right * 5 + (passed ? 20 + stars * 10 : 0)
+        earned = replay ? 0 : right * 5 + (passed ? 20 + stars * 10 : 0)
         if passed {
             LevelStore.shared.complete(level, stars: stars)
         }
-        League.shared.add(earned)
+        if earned > 0 {
+            League.shared.add(earned)
+        }
         UserStore.shared.markActive()
         Rewards.shared.check()
         Analytics.track("level_finished", [
             "level": level, "passed": passed, "stars": stars, "correct_count": right, "asked": results.count,
-            "seconds": Int(Date().timeIntervalSince(startedAt)), "points": earned
+            "seconds": Int(Date().timeIntervalSince(startedAt)), "points": earned, "replay": replay
         ])
         passed ? Haptics.success() : Haptics.error()
         finished = true
@@ -835,6 +870,7 @@ struct LevelResultView: View {
     let results: [Bool]
     let hearts: Int
     let earned: Int
+    var replay: Bool = false
     let words: [Word]
     let onNext: () -> Void
     let onRetry: () -> Void
@@ -885,8 +921,9 @@ struct LevelResultView: View {
                         Text(tr(passed ? "Level complete!" : "Out of hearts"))
                             .font(.serif(36))
                             .multilineTextAlignment(.center)
-                        Text(tr(passed ? "The next level is open. The words get a little rarer."
-                                : "The words you missed come back first. You'll get them this time."))
+                        Text(tr(!passed ? "The words you missed come back first. You'll get them this time."
+                                : (replay ? "Nicely done. Your best stars are kept."
+                                   : "The next level is open. The words get a little rarer.")))
                             .font(.system(size: 16))
                             .foregroundStyle(Color.muted)
                             .multilineTextAlignment(.center)
@@ -910,7 +947,9 @@ struct LevelResultView: View {
 
                     HStack(spacing: 10) {
                         stat("\(results.filter { $0 }.count)/\(results.count)", tr("Right"), "checkmark", .lagoon)
-                        stat("+\(earned)", tr("points"), "bolt.fill", .brandBlue)
+                        if !replay {
+                            stat("+\(earned)", tr("points"), "bolt.fill", .brandBlue)
+                        }
                         stat("\(store.streak)", tr("Day streak"), "flame.fill", .coral)
                     }
                     .rise(0.2)
@@ -951,7 +990,8 @@ struct LevelResultView: View {
             .scrollIndicators(.hidden)
 
             VStack(spacing: 4) {
-                PrimaryButton(title: passed ? tr("Level %@", "\(level + 1)") : tr("Try again")) {
+                PrimaryButton(title: passed ? tr("Level %@", "\(replay ? LevelStore.shared.current : level + 1)")
+                              : tr("Try again")) {
                     passed ? onNext() : onRetry()
                 }
                 Button {
@@ -1265,7 +1305,9 @@ struct FeedQuiz: Hashable {
             seed = seed &* 6364136223846793005 &+ 1442695040888963407
             return Int((seed >> 33) % UInt64(max(bound, 1)))
         }
-        let others = Catalog.all.filter { $0.text != word.text && !word.synonyms.contains($0.text) }
+        let others = Catalog.all.filter {
+            $0.text != word.text && !word.synonyms.contains($0.text) && !$0.synonyms.contains(word.text)
+        }
         let close = others.filter { $0.partOfSpeech == word.partOfSpeech }
         var pool = Array(Set((close.count >= 2 ? close : others).map(\.text))).sorted()
         var picked = [word.text]
