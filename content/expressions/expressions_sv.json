@@ -1,0 +1,890 @@
+[
+ {
+  "id": "sv-ingen-ko-pa-isen",
+  "expression": "Det är ingen ko på isen",
+  "meaning": "Det är ingen fara, ingen brådska.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Bondesamhället",
+  "hook": "Varför var en ko på isen något att oroa sig för?",
+  "story": [
+   {
+    "title": "Tung och klumpig",
+    "text": "En ko som gått ut på en frusen sjö eller å var i verklig fara. Hon kunde halka och bryta benen, eller gå igenom isen och drunkna. För en bondefamilj var kon en stor tillgång."
+   },
+   {
+    "title": "Den längre formen",
+    "text": "Talesättet har en längre form: det är ingen ko på isen så länge rumpan är på land. Så länge bakdelen är kvar på stranden kan kon backa och ingen skada är skedd."
+   },
+   {
+    "title": "Lugn i stormen",
+    "text": "Med tiden räckte den första halvan. Den som säger att det inte är någon ko på isen vill lugna: läget är under kontroll."
+   }
+  ],
+  "today": "Sägs när någon oroar sig i onödan eller när det finns gott om tid.",
+  "examples": [
+   "Vi hinner med tåget, det är ingen ko på isen.",
+   "Det är ingen ko på isen om rapporten kommer på måndag."
+  ],
+  "quiz": {
+   "question": "Hur lyder den längre formen av talesättet?",
+   "choices": [
+    "… så länge bonden ser på",
+    "… så länge rumpan är på land",
+    "… så länge isen är tjock"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-rent-mjol-i-pasen",
+  "expression": "Ha rent mjöl i påsen",
+  "meaning": "Ha ett gott samvete, inte ha något att dölja.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Äldre tid",
+  "hook": "Vad kunde finnas i påsen förutom mjöl?",
+  "story": [
+   {
+    "title": "Mjöl som handelsvara",
+    "text": "Mjöl var ett baslivsmedel som såldes och byttes i påsar och säckar. Köparen kunde sällan se exakt vad som fanns i påsen."
+   },
+   {
+    "title": "Utblandat",
+    "text": "Det förekom att mjöl drygades ut med billigare ämnen, sämre säd eller rentav krita och sand. Mjölnare och mjölhandlare hade länge rykte om sig att fuska."
+   },
+   {
+    "title": "Ärligt innehåll",
+    "text": "Den som hade rent mjöl i påsen sålde det han påstod sig sälja. Uttrycket gled över till människor: en hederlig person har inget att dölja."
+   }
+  ],
+  "today": "Ofta i frågeform eller nekande: har han verkligen rent mjöl i påsen?",
+  "examples": [
+   "Jag tror inte att bolaget har rent mjöl i påsen.",
+   "Hon har rent mjöl i påsen och vill gärna bli granskad."
+  ],
+  "quiz": {
+   "question": "Vad kunde mjöl blandas ut med?",
+   "choices": [
+    "Socker",
+    "Krita eller sand",
+    "Salt"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-satta-en-kapp-i-hjulet",
+  "expression": "Sätta en käpp i hjulet",
+  "meaning": "Hindra eller sabotera en plan.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Äldre tid",
+  "hook": "Vad händer när man stoppar en käpp mellan ekrarna?",
+  "story": [
+   {
+    "title": "Hjulets ekrar",
+    "text": "Gamla kärr- och vagnshjul hade ekrar av trä mellan nav och fälg. Mellan ekrarna fanns tomrum."
+   },
+   {
+    "title": "Broms eller sabotage",
+    "text": "Stack man in en käpp mellan ekrarna tog den emot vagnskorgen och hjulet låste sig. Det kunde användas som broms i en backe, men också för att stoppa någon annans vagn."
+   },
+   {
+    "title": "Planer som stannar",
+    "text": "Bilden är lätt att förstå: allt rullar på tills någon sätter en käpp i hjulet. I dag är det oftast planer och projekt som stoppas."
+   }
+  ],
+  "today": "Om personer eller händelser som stoppar ett projekt eller en plan.",
+  "examples": [
+   "Regnet satte en käpp i hjulet för utflykten.",
+   "Han försöker sätta en käpp i hjulet för reformen."
+  ],
+  "quiz": {
+   "question": "Varför kunde man medvetet sätta en käpp i hjulet?",
+   "choices": [
+    "För att bromsa i en backe",
+    "För att smörja axeln",
+    "För att räkna varven"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-lagga-ut-texten",
+  "expression": "Lägga ut texten",
+  "meaning": "Utveckla ett ämne utförligt, prata vidlyftigt.",
+  "level": 1,
+  "theme": "church",
+  "era": "Efter reformationen",
+  "hook": "Vilken text var det prästen lade ut varje söndag?",
+  "story": [
+   {
+    "title": "Dagens text",
+    "text": "I den svenska kyrkan efter reformationen fanns för varje söndag en bestämd bibeltext, oftast ur evangelierna. Den lästes upp i gudstjänsten."
+   },
+   {
+    "title": "Predikan",
+    "text": "Därefter skulle prästen ”lägga ut” texten, alltså förklara och tolka den för församlingen. En utläggning kunde bli mycket lång."
+   },
+   {
+    "title": "Från predikstolen",
+    "text": "Uttrycket gick från predikstolen till vardagen. Den som lägger ut texten breder ut sig över ett ämne, gärna längre än åhörarna önskar."
+   }
+  ],
+  "today": "Sägs om den som talar länge, gärna med glimten i ögat.",
+  "examples": [
+   "Nu ska jag inte lägga ut texten, men projektet är försenat.",
+   "Farfar lade ut texten om sina år till sjöss."
+  ],
+  "quiz": {
+   "question": "Vem lade ursprungligen ut texten?",
+   "choices": [
+    "Domaren",
+    "Läraren",
+    "Prästen"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-manga-jarn-i-elden",
+  "expression": "Ha många järn i elden",
+  "meaning": "Ha många saker på gång samtidigt.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Äldre tid",
+  "hook": "Varför lade smeden flera järn i ässjan samtidigt?",
+  "story": [
+   {
+    "title": "I smedjan",
+    "text": "En smed värmer järnet i ässjan tills det glöder och kan formas på städet. Medan han hamrar på ett stycke kan andra ligga och värmas."
+   },
+   {
+    "title": "Effektivt arbete",
+    "text": "Med flera järn i elden fanns alltid ett som var varmt nog att smida. Arbetet behövde inte stanna medan ett nytt stycke värmdes upp."
+   },
+   {
+    "title": "Risken",
+    "text": "Men den som har för många järn i elden hinner inte med: något järn blir för varmt eller kallnar. Därför kan uttrycket vara både beröm och varning."
+   }
+  ],
+  "today": "Om upptagna människor med många projekt eller jobb på en gång.",
+  "examples": [
+   "Hon har många järn i elden just nu.",
+   "Med så många järn i elden blir inget riktigt klart."
+  ],
+  "quiz": {
+   "question": "Var värms järnet i en smedja?",
+   "choices": [
+    "I brunnen",
+    "I bakugnen",
+    "I ässjan"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-spela-andra-fiolen",
+  "expression": "Spela andra fiolen",
+  "meaning": "Ha en underordnad roll.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1700-talet",
+  "hook": "Varför vill ingen spela andra fiolen?",
+  "story": [
+   {
+    "title": "Orkesterns ordning",
+    "text": "I orkestrar och stråkkvartetter är fiolerna uppdelade i första och andra fiol. De första spelar oftast melodin, högt och synligt."
+   },
+   {
+    "title": "Ackompanjemanget",
+    "text": "Andra fiolen spelar stämmor som stöder och fyller ut. Utan dem låter musiken tunn, men det är de första fiolerna publiken lägger märke till."
+   },
+   {
+    "title": "I livet",
+    "text": "Därför blev andra fiolen en bild för en roll i skuggan av någon annan. Den som spelar första fiolen bestämmer; den som spelar andra följer."
+   }
+  ],
+  "today": "Om personer som står i bakgrunden bakom en mer framträdande partner eller kollega.",
+  "examples": [
+   "Han tröttnade på att spela andra fiolen i företaget.",
+   "I det äktenskapet spelar ingen andra fiolen."
+  ],
+  "quiz": {
+   "question": "Vad spelar oftast första fiolen?",
+   "choices": [
+    "Basstämman",
+    "Melodin",
+    "Trumman"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ta-pa-bar-garning",
+  "expression": "Ta någon på bar gärning",
+  "meaning": "Komma på någon mitt i ett brott eller en förseelse.",
+  "level": 1,
+  "theme": "court",
+  "era": "Medeltiden",
+  "hook": "Vad betyder ”bar” i bar gärning?",
+  "story": [
+   {
+    "title": "Ett gammalt ord",
+    "text": "”Bar” betyder här uppenbar, blottad, synlig, samma ord som i bar mark och barhuvad. En bar gärning är alltså en handling som ligger öppen för alla."
+   },
+   {
+    "title": "Rättsspråk",
+    "text": "Uttrycket finns i äldre svenskt rättsspråk. Att gripa någon medan brottet pågick var det starkaste bevis man kunde ha."
+   },
+   {
+    "title": "Till vardags",
+    "text": "Från lagen gick uttrycket till vardagen. Nu tas både tjuvar och barn som snattar kakor på bar gärning."
+   }
+  ],
+  "today": "Om tjuvar, fuskare och syskon som ertappas mitt i akten.",
+  "examples": [
+   "Polisen tog inbrottstjuven på bar gärning.",
+   "Jag tog katten på bar gärning vid gräddkannan."
+  ],
+  "quiz": {
+   "question": "Vad betyder ”bar” i uttrycket?",
+   "choices": [
+    "Uppenbar, synlig",
+    "Naken",
+    "Ensam"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-pejla-laget",
+  "expression": "Pejla läget",
+  "meaning": "Ta reda på hur situationen ser ut.",
+  "level": 1,
+  "theme": "sea",
+  "era": "1600-talet",
+  "hook": "Vad pejlade sjömännen innan landkrabborna började?",
+  "story": [
+   {
+    "title": "Ett lånord",
+    "text": "Ordet pejla kommer från nederländskans peilen och hör till sjöfartens språk. Det betyder att mäta djup eller bestämma riktning."
+   },
+   {
+    "title": "På sjön",
+    "text": "Man pejlade djupet med ett lod i en lina, och man tog pejling på ett fyrljus eller en udde med kompassen för att se var fartyget låg."
+   },
+   {
+    "title": "I land",
+    "text": "Den som pejlar läget gör samma sak i överförd mening: tar ut riktningen innan man går vidare. Uttrycket har blivit vanligt långt från havet."
+   }
+  ],
+  "today": "Om att känna efter stämningen eller undersöka en situation.",
+  "examples": [
+   "Jag ska pejla läget på mötet innan jag säger något.",
+   "Hon ringde för att pejla läget hemma."
+  ],
+  "quiz": {
+   "question": "Från vilket språk kommer ordet pejla?",
+   "choices": [
+    "Franska",
+    "Finska",
+    "Nederländska"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-lopa-gatlopp",
+  "expression": "Löpa gatlopp",
+  "meaning": "Utsättas för hård kritik eller förakt från många håll.",
+  "level": 2,
+  "theme": "war",
+  "era": "1600-talet",
+  "hook": "Vilket svenskt ord blev ett straff i hela Europa?",
+  "story": [
+   {
+    "title": "Gatan och loppet",
+    "text": "Gatlopp betyder bokstavligen lopp genom en gata, det vill säga mellan två led av soldater. Det var ett militärt straff, känt i den svenska armén på 1600-talet."
+   },
+   {
+    "title": "Straffet",
+    "text": "Den dömde måste springa mellan leden, och varje soldat slog honom med ett spö. Antalet lopp bestämdes efter brottet."
+   },
+   {
+    "title": "Utomlands",
+    "text": "Under trettioåriga kriget spred sig ordet. Engelskans gantlope, senare gauntlet, går tillbaka på svenskans gatlopp."
+   }
+  ],
+  "today": "Om personer som drabbas av mediedrev eller kritik från alla håll.",
+  "examples": [
+   "Ministern fick löpa gatlopp i pressen.",
+   "Efter misstaget löpte han gatlopp på sociala medier."
+  ],
+  "quiz": {
+   "question": "Vilket engelskt ord går tillbaka på gatlopp?",
+   "choices": [
+    "Gallows",
+    "Gate",
+    "Gauntlet"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-hugget-som-stucket",
+  "expression": "Det är hugget som stucket",
+  "meaning": "Det kommer på ett ut, det spelar ingen roll.",
+  "level": 2,
+  "theme": "war",
+  "era": "Äldre tid",
+  "hook": "Varför spelar det ingen roll om man hugger eller sticker?",
+  "story": [
+   {
+    "title": "Två sätt att träffa",
+    "text": "Med svärd eller värja kan man antingen hugga med eggen eller sticka med spetsen. I fäktning och strid var det två olika tekniker."
+   },
+   {
+    "title": "Samma resultat",
+    "text": "För den som träffades var skillnaden ofta liten: både hugg och stick sårade. Ur den synvinkeln var det hugget som stucket."
+   },
+   {
+    "title": "I vardagen",
+    "text": "Uttrycket blev ett sätt att säga att två alternativ är lika goda, eller lika dåliga. Vapnet är glömt, jämförelsen lever kvar."
+   }
+  ],
+  "today": "Sägs när två val eller förslag i praktiken kommer på samma sak ut.",
+  "examples": [
+   "Buss eller tåg, det är hugget som stucket.",
+   "Vilken kandidat som vinner är hugget som stucket."
+  ],
+  "quiz": {
+   "question": "Vad gör man med spetsen på en värja?",
+   "choices": [
+    "Sticker",
+    "Hugger",
+    "Skär"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-i-skottgluggen",
+  "expression": "Hamna i skottgluggen",
+  "meaning": "Bli utsatt för kritik eller angrepp.",
+  "level": 2,
+  "theme": "war",
+  "era": "Äldre tid",
+  "hook": "Vad var en skottglugg, och varför ville ingen stå i den?",
+  "story": [
+   {
+    "title": "Gluggen i muren",
+    "text": "En skottglugg var en smal öppning i en borgmur, ett fartygs sida eller en skans. Genom den kunde försvararna skjuta ut mot fienden."
+   },
+   {
+    "title": "Mitt i skottlinjen",
+    "text": "Den som stod framför en skottglugg befann sig mitt i elden. Därifrån fanns ingenstans att gömma sig."
+   },
+   {
+    "title": "Mitt i kritiken",
+    "text": "Ordet glugg betyder öppning, som i vindsglugg. Den som hamnar i skottgluggen står i dag mitt i en storm av kritik."
+   }
+  ],
+  "today": "Ofta om politiker, chefer och företag som granskas hårt.",
+  "examples": [
+   "Chefen hamnade i skottgluggen efter nedskärningarna.",
+   "Med sitt utspel ställde hon sig själv i skottgluggen."
+  ],
+  "quiz": {
+   "question": "Vad betyder ordet glugg?",
+   "choices": [
+    "Öppning",
+    "Kanon",
+    "Vakt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-krypa-till-korset",
+  "expression": "Krypa till korset",
+  "meaning": "Ödmjukt ge med sig och erkänna sitt fel.",
+  "level": 2,
+  "theme": "church",
+  "era": "Medeltiden",
+  "hook": "Vilka kröp verkligen fram till korset?",
+  "story": [
+   {
+    "title": "Långfredagen",
+    "text": "I den medeltida katolska kyrkan förekom på långfredagen en ceremoni då de troende närmade sig ett kors på knä för att hylla och kyssa det."
+   },
+   {
+    "title": "Ödmjukhet",
+    "text": "Att krypa var en botgöring och ett tecken på underkastelse inför Kristi lidande. Reformationen avskaffade bruket i Sverige."
+   },
+   {
+    "title": "Kvar i språket",
+    "text": "Ceremonin försvann, men bilden blev kvar. Den som kryper till korset ger upp sitt motstånd och ber om förlåtelse."
+   }
+  ],
+  "today": "Om den som efter en strid ger med sig, ofta mot sin vilja.",
+  "examples": [
+   "Till slut fick bolaget krypa till korset och betala.",
+   "Han vägrade krypa till korset inför styrelsen."
+  ],
+  "quiz": {
+   "question": "På vilken dag hölls ceremonin?",
+   "choices": [
+    "Julafton",
+    "Långfredagen",
+    "Midsommar"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-som-en-skottspole",
+  "expression": "Fara fram och tillbaka som en skottspole",
+  "meaning": "Röra sig hastigt och oavbrutet fram och tillbaka.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Äldre tid",
+  "hook": "Vad var en skottspole, och varför var den så snabb?",
+  "story": [
+   {
+    "title": "Vävstolen",
+    "text": "I en vävstol löper varptrådarna på längden. Inslagsgarnet förs på tvären genom dem med hjälp av en skyttel, på svenska ofta kallad skottspole."
+   },
+   {
+    "title": "Fram och tillbaka",
+    "text": "Väveren skjuter skottspolen genom varpen, från ena sidan till den andra och tillbaka igen, rad för rad. Ordet skott syftar på just denna rörelse."
+   },
+   {
+    "title": "Ännu snabbare",
+    "text": "Engelsmannen John Kay uppfann 1733 den flygande skytteln, som gjorde rörelsen ännu snabbare. Bilden av den ilande spolen blev ett uttryck för jäkt."
+   }
+  ],
+  "today": "Om stressade föräldrar, servitörer och andra som springer fram och tillbaka.",
+  "examples": [
+   "Hon for som en skottspole mellan köket och matsalen.",
+   "Han åker som en skottspole mellan Stockholm och Göteborg."
+  ],
+  "quiz": {
+   "question": "Vad gör skottspolen i vävstolen?",
+   "choices": [
+    "Spänner varpen",
+    "För inslaget genom varpen",
+    "Klipper tygen"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ligga-i-la",
+  "expression": "Ligga i lä",
+  "meaning": "Vara underlägsen jämfört med någon eller något.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Seglationens tid",
+  "hook": "Varför var det en nackdel att ligga i lä?",
+  "story": [
+   {
+    "title": "Lovart och lä",
+    "text": "Till sjöss är lovart sidan som vinden kommer ifrån och lä sidan som den blåser mot. Bakom en ö eller ett annat fartyg ligger man i lä, i skydd från vinden."
+   },
+   {
+    "title": "Utan vind",
+    "text": "För ett segelfartyg var vind det samma som kraft. Låg man i lä bakom ett annat fartyg tog det vinden ur ens segel, och man blev efter."
+   },
+   {
+    "title": "Jämförelsen",
+    "text": "Därför betyder ligga i lä för något att stå sig slätt i jämförelse. Ordet lä används annars mest i positiv mening, om skydd."
+   }
+  ],
+  "today": "Vanligt i jämförelser: det mesta ligger i lä för originalet.",
+  "examples": [
+   "Alla andra bullar ligger i lä för mormors.",
+   "Den nya modellen ligger i lä jämfört med konkurrentens."
+  ],
+  "quiz": {
+   "question": "Vad heter sidan som vinden kommer ifrån?",
+   "choices": [
+    "Lä",
+    "Lovart",
+    "Babord"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-i-ottan",
+  "expression": "I ottan",
+  "meaning": "Mycket tidigt på morgonen.",
+  "level": 2,
+  "theme": "church",
+  "era": "Fornsvensk tid",
+  "hook": "Vad är en otta, och varför firas jul i den?",
+  "story": [
+   {
+    "title": "Ett gammalt ord",
+    "text": "Otta är ett fornnordiskt ord för den sista delen av natten, tiden före gryningen. Det finns i både fornsvenskan och fornisländskan."
+   },
+   {
+    "title": "Julottan",
+    "text": "Kyrkan förlade gudstjänster till denna tidiga stund. Julottan, ottesången på juldagens morgon, hölls tidigt i mörkret, och folk åkte dit i mörkret med facklor."
+   },
+   {
+    "title": "Morgonpigg",
+    "text": "Ordet lever kvar i julotta och i uttrycket i ottan. Den som går upp i ottan är uppe innan dagen ens har börjat."
+   }
+  ],
+  "today": "Om tidiga morgnar, flyg i gryningen och väckarklockor som ringer för tidigt.",
+  "examples": [
+   "Vi måste gå upp i ottan för att hinna med flyget.",
+   "Han var ute och fiskade i ottan."
+  ],
+  "quiz": {
+   "question": "Vilken gudstjänst bär ordet i sitt namn?",
+   "choices": [
+    "Julottan",
+    "Högmässan",
+    "Aftonsången"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-koka-soppa-pa-en-spik",
+  "expression": "Koka soppa på en spik",
+  "meaning": "Göra mycket av nästan ingenting.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Folksagor",
+  "hook": "Hur kokar man soppa på en spik?",
+  "story": [
+   {
+    "title": "Luffaren",
+    "text": "I en svensk folksaga kommer en luffare till en snål gumma och ber om mat. Hon säger att hon inte har något, och han erbjuder sig att koka soppa på en spik."
+   },
+   {
+    "title": "Lite av varje",
+    "text": "Medan spiken kokar påpekar luffaren att soppan skulle bli ännu bättre med lite mjöl, lite smör, kanske en bit kött. Gumman hämtar det ena efter det andra."
+   },
+   {
+    "title": "Samma saga överallt",
+    "text": "Sagan finns i många länder, ofta med en sten i stället för en spik. I Sverige blev spiksoppan ett begrepp för något stort skapat av nästan ingenting."
+   }
+  ],
+  "today": "Om att trolla fram något av små medel, eller om något mycket tunt.",
+  "examples": [
+   "Föreställningen var soppa på en spik, men publiken älskade den.",
+   "Den artikeln är soppa på en spik."
+  ],
+  "quiz": {
+   "question": "Vad använder sagan ofta i stället för en spik i andra länder?",
+   "choices": [
+    "En sko",
+    "Ett ben",
+    "En sten"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-rafst-och-rattarting",
+  "expression": "Hålla räfst och rättarting",
+  "meaning": "Ställa någon till svars och straffa, göra upp räkningen.",
+  "level": 3,
+  "theme": "court",
+  "era": "Medeltiden",
+  "hook": "Vilket slags domstol var ett räfsteting?",
+  "story": [
+   {
+    "title": "Räfst",
+    "text": "Ordet räfst hänger ihop med verbet refsa, straffa eller tillrättavisa. Ett räfsteting var en särskild domstol i det medeltida Sverige."
+   },
+   {
+    "title": "Kungens rannsakning",
+    "text": "Kungen eller hans sändebud kunde hålla räfsteting för att undersöka brott och övergrepp, till exempel från fogdar och stormän. Det var en rättvisa ovanifrån."
+   },
+   {
+    "title": "Rättarting",
+    "text": "Rättarting var ett vanligt ting där man dömde. Tillsammans blev orden en högtidlig formel för en grundlig uppgörelse."
+   }
+  ],
+  "today": "Om stränga utfrågningar och uppgörelser, ofta med en ironisk ton.",
+  "examples": [
+   "Efter valet höll partiet räfst och rättarting med ledningen.",
+   "Tränaren höll räfst och rättarting i omklädningsrummet."
+  ],
+  "quiz": {
+   "question": "Vilket verb hänger ihop med räfst?",
+   "choices": [
+    "Räkna",
+    "Riva",
+    "Refsa"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-inom-lyckta-dorrar",
+  "expression": "Inom lyckta dörrar",
+  "meaning": "I hemlighet, utan insyn från allmänheten.",
+  "level": 3,
+  "theme": "court",
+  "era": "Äldre tid",
+  "hook": "Vad betyder ”lyckta”, och var finns de dörrarna?",
+  "story": [
+   {
+    "title": "Ett gammalt verb",
+    "text": "Lyckta är ett gammalt particip av verbet lycka, stänga. Det har inget med lycka i betydelsen glädje att göra; ordet är släkt med lock."
+   },
+   {
+    "title": "Stängda förhandlingar",
+    "text": "Uttrycket används särskilt om domstolsförhandlingar där allmänheten inte får vara med. Rättegången hålls då inom lyckta dörrar."
+   },
+   {
+    "title": "Ofta felstavat",
+    "text": "Eftersom verbet har försvunnit ur vardagsspråket skriver många ”lykta dörrar”, som om det handlade om lyktor. Den rätta formen bevarar ett ord som annars är dött."
+   }
+  ],
+  "today": "Om förhandlingar, möten och beslut som hålls hemliga.",
+  "examples": [
+   "Förhandlingen hölls inom lyckta dörrar.",
+   "Beslutet fattades inom lyckta dörrar."
+  ],
+  "quiz": {
+   "question": "Vad betydde verbet lycka i uttrycket?",
+   "choices": [
+    "Glädja",
+    "Stänga",
+    "Lysa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ga-barsarkagang",
+  "expression": "Gå bärsärkagång",
+  "meaning": "Rasa vilt och okontrollerat.",
+  "level": 3,
+  "theme": "war",
+  "era": "Vikingatiden",
+  "hook": "Vilka var bärsärkarna, och varför skydde man dem?",
+  "story": [
+   {
+    "title": "Sagornas krigare",
+    "text": "I de fornnordiska sagorna förekommer bärsärkar, krigare som gick i strid i ett slags raseri. Snorre Sturlasson beskriver dem som män som bet i sina sköldar och var starka som björnar."
+   },
+   {
+    "title": "Björnskjorta eller bar skjorta?",
+    "text": "Ordets ursprung är omtvistat. Antingen betyder det björnskjorta, en krigare klädd i björnskinn, eller bar skjorta, en krigare utan brynja."
+   },
+   {
+    "title": "Raseriet",
+    "text": "Sagorna beskriver hur de stred utan att känna smärta. Att gå bärsärkagång blev beteckningen för vilt och obehärskat raseri."
+   }
+  ],
+  "today": "Om utbrott av ilska, men också om ivriga kampanjer och stormiga reformer.",
+  "examples": [
+   "Han gick bärsärkagång när han såg räkningen.",
+   "Myndigheten gick bärsärkagång mot reglerna."
+  ],
+  "quiz": {
+   "question": "Vem beskriver bärsärkarna i sina skrifter?",
+   "choices": [
+    "Snorre Sturlasson",
+    "Carl von Linné",
+    "Olaus Petri"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-i-stopsleven",
+  "expression": "Vara i stöpsleven",
+  "meaning": "Vara under omdaning, ännu inte ha fått sin slutliga form.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Äldre tid",
+  "hook": "Vad smälte man i en stöpslev?",
+  "story": [
+   {
+    "title": "Att stöpa",
+    "text": "Att stöpa betyder att gjuta. En stöpslev var en slev av järn där man smälte tenn eller bly över elden för att hälla det i formar, till exempel för att gjuta kulor."
+   },
+   {
+    "title": "Nyårstennet",
+    "text": "En gammal sed var att stöpa tenn på nyårsafton: man hällde smält tenn i kallt vatten och tydde de stelnade formerna som spådomar om året som kom."
+   },
+   {
+    "title": "Ännu flytande",
+    "text": "Det som ligger i stöpsleven är smält och har ingen bestämd form. Därför säger man att planer, lagar eller samhällen är i stöpsleven när allt fortfarande kan förändras."
+   }
+  ],
+  "today": "Om reformer, organisationer och planer som håller på att formas om.",
+  "examples": [
+   "Hela skolsystemet är i stöpsleven.",
+   "Partiets politik ligger just nu i stöpsleven."
+  ],
+  "quiz": {
+   "question": "Vad betyder att stöpa?",
+   "choices": [
+    "Att smida",
+    "Att slipa",
+    "Att gjuta"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-smorja-kraset",
+  "expression": "Smörja kråset",
+  "meaning": "Äta och dricka gott och rikligt.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Äldre tid",
+  "hook": "Vad är ett krås, och varför ska det smörjas?",
+  "story": [
+   {
+    "title": "Kråset",
+    "text": "Krås betyder bland annat fåglars inälvor, som hjärta, lever och krävan. I överförd mening fick ordet stå för magen eller strupen."
+   },
+   {
+    "title": "Fett och gott",
+    "text": "Att smörja något var att ge det fett, och fett var länge detsamma som god och mättande mat. Att smörja kråset var alltså att fylla magen med det bästa."
+   },
+   {
+    "title": "Festmåltid",
+    "text": "Uttrycket har en lätt skämtsam ton och används gärna om kalas, gästabud och goda middagar."
+   }
+  ],
+  "today": "Om festmåltider, julbord och påkostade middagar, ofta med en skämtsam ton.",
+  "examples": [
+   "På julbordet fick vi verkligen smörja kråset.",
+   "Gästerna smorde kråset på bröllopet."
+  ],
+  "quiz": {
+   "question": "Vad betyder krås bland annat?",
+   "choices": [
+    "Ett slags bröd",
+    "En sorts kjol",
+    "Fåglars inälvor"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sv-hoppa-over-skaklarna",
+  "expression": "Hoppa över skaklarna",
+  "meaning": "Bryta mot det väntade, ofta genom otrohet eller ett plötsligt snedsteg.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Bondesamhället",
+  "hook": "Vad var skaklarna, och varför hoppade hästen över dem?",
+  "story": [
+   {
+    "title": "Selen och skaklarna",
+    "text": "Skaklar är de två stänger som en häst går emellan när den är förspänd framför en kärra eller släde. De håller hästen på plats."
+   },
+   {
+    "title": "Ur kurs",
+    "text": "En häst som blev skrämd eller tredsk kunde försöka hoppa över skaklarna, slita sig ur selen och ställa till med oreda. Det var ett tecken på att djuret inte längre gick att styra."
+   },
+   {
+    "title": "Snedsteg",
+    "text": "Den som hoppar över skaklarna lämnar det spår man väntat sig: en gift man som är otrogen, en tjänsteman som bryter mot reglerna."
+   }
+  ],
+  "today": "Ofta om otrohet eller om någon som gör ett plötsligt snedsteg.",
+  "examples": [
+   "Han hoppade över skaklarna på konferensresan.",
+   "Hon hoppade över skaklarna och sa upp sig från banken."
+  ],
+  "quiz": {
+   "question": "Vad är skaklar?",
+   "choices": [
+    "Stänger som hästen går mellan",
+    "Hästskor",
+    "Tyglar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ga-i-kvav",
+  "expression": "Gå i kvav",
+  "meaning": "Misslyckas helt, gå under.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Äldre tid",
+  "hook": "Vad är kvav, och varför går fartyg dit?",
+  "story": [
+   {
+    "title": "Om fartyg",
+    "text": "Att gå i kvav sades ursprungligen om fartyg som sjönk. Uttrycket hörde till sjömansspråket."
+   },
+   {
+    "title": "Havsdjupet",
+    "text": "Kvav anses vara besläktat med fornnordiskans kaf, som betyder djup eller att vara under vattnet; isländskan har ännu uttrycket i kaf om att dyka ned."
+   },
+   {
+    "title": "Planer som sjunker",
+    "text": "Långt senare började man säga att planer, företag och förhandlingar går i kvav. Bilden är ett fartyg som försvinner i djupet."
+   }
+  ],
+  "today": "Om projekt, förhandlingar och företag som misslyckas.",
+  "examples": [
+   "Förhandlingarna gick i kvav efter en vecka.",
+   "Hans affärsidé gick i kvav redan första året."
+  ],
+  "quiz": {
+   "question": "Vad sades uttrycket ursprungligen om?",
+   "choices": [
+    "Fartyg som sjönk",
+    "Bönder som svalt",
+    "Hus som brann"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-lagga-sordin-pa",
+  "expression": "Lägga sordin på",
+  "meaning": "Dämpa stämningen eller glädjen.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1700-talet",
+  "hook": "Vad är en sordin, och hur dämpar den glädjen?",
+  "story": [
+   {
+    "title": "Ett musikinstrument",
+    "text": "En sordin är en dämpare för musikinstrument. På en fiol sätts den på stallet och gör tonen svagare och mattare; i en trumpet sätts den i klockan."
+   },
+   {
+    "title": "Från italienskan",
+    "text": "Ordet kommer från italienskans sordino, av sordo, döv. Notskriften anger con sordino när musikern ska spela med dämpare."
+   },
+   {
+    "title": "Dämpad stämning",
+    "text": "Den som lägger sordin på något gör samma sak som musikern: tar udden av ljudet. I dag dämpas oftast glädje, entusiasm eller festligheter."
+   }
+  ],
+  "today": "Om nyheter eller händelser som dämpar glädjen.",
+  "examples": [
+   "Regnet lade sordin på midsommarfirandet.",
+   "Beskedet om varsel lade sordin på julfesten."
+  ],
+  "quiz": {
+   "question": "Vad betyder italienskans sordo?",
+   "choices": [
+    "Mörk",
+    "Döv",
+    "Tyst"
+   ],
+   "answer": 1
+  }
+ }
+]

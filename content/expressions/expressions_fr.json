@@ -1,0 +1,890 @@
+[
+ {
+  "id": "fr-payer-en-monnaie-de-singe",
+  "expression": "Payer en monnaie de singe",
+  "meaning": "Payer en belles paroles, en grimaces ou en promesses, au lieu de payer réellement.",
+  "level": 1,
+  "theme": "trade",
+  "era": "XIIIe siècle",
+  "hook": "Comment un singe pouvait-il régler un péage ?",
+  "story": [
+   {
+    "title": "Le péage du Petit-Pont",
+    "text": "Au XIIIe siècle, quiconque entrait dans l'île de la Cité par le Petit-Pont devait acquitter un péage. Les marchands payaient selon ce qu'ils transportaient, y compris les animaux qu'ils comptaient vendre."
+   },
+   {
+    "title": "Le règlement d'Étienne Boileau",
+    "text": "Vers 1268, le prévôt de Paris Étienne Boileau consigne les usages des métiers dans son Livre des métiers. Un singe destiné à la vente doit quatre deniers, mais le singe d'un jongleur est exempté si son maître le fait jouer devant le péager."
+   },
+   {
+    "title": "Une grimace pour toute monnaie",
+    "text": "Quelques cabrioles suffisaient donc à franchir le pont sans débourser un sou. De cette exemption est née l'idée d'un paiement fait de tours et de grimaces, autrement dit de rien du tout."
+   }
+  ],
+  "today": "On l'emploie pour celui qui s'acquitte d'une dette par des promesses, des flatteries ou une monnaie sans valeur.",
+  "examples": [
+   "Il m'a payé en monnaie de singe : trois compliments et pas un euro.",
+   "Méfie-toi de ce client, il a la réputation de payer en monnaie de singe."
+  ],
+  "quiz": {
+   "question": "Qui était dispensé du péage grâce à son singe ?",
+   "choices": [
+    "Le marchand de singes",
+    "Le jongleur qui faisait jouer l'animal",
+    "Le prévôt de Paris"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-revenons-a-nos-moutons",
+  "expression": "Revenons à nos moutons",
+  "meaning": "Revenons au sujet principal, après une digression.",
+  "level": 1,
+  "theme": "stage",
+  "era": "XVe siècle",
+  "hook": "De quels moutons parle-t-on quand on reprend le fil ?",
+  "story": [
+   {
+    "title": "Une farce célèbre",
+    "text": "La Farce de maître Pathelin, comédie anonyme du XVe siècle, met en scène un avocat sans le sou qui escroque un drapier en lui emportant six aunes d'étoffe sans les payer."
+   },
+   {
+    "title": "Le procès des moutons",
+    "text": "Le même drapier poursuit ensuite son berger, qui lui a volé des moutons, et c'est Pathelin qui défend le berger. En reconnaissant l'avocat qui l'a dupé, le drapier s'embrouille et mélange son drap et ses bêtes."
+   },
+   {
+    "title": "Le juge s'impatiente",
+    "text": "Perdu dans ce plaidoyer confus, le juge le rappelle à l'ordre et le prie de revenir « à ces moutons ». La réplique a fait rire des générations de spectateurs avant de passer dans la langue."
+   }
+  ],
+  "today": "On la prononce, souvent avec un sourire, pour ramener une conversation ou une réunion à son véritable objet.",
+  "examples": [
+   "Bon, assez parlé de vacances : revenons à nos moutons.",
+   "Après une longue anecdote, le professeur conclut : « Revenons à nos moutons. »"
+  ],
+  "quiz": {
+   "question": "Dans la farce, qui rappelle tout le monde aux moutons ?",
+   "choices": [
+    "Le berger",
+    "Maître Pathelin",
+    "Le juge"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-faire-long-feu",
+  "expression": "Faire long feu",
+  "meaning": "Échouer, manquer son but ; à ne pas confondre avec « durer longtemps ».",
+  "level": 1,
+  "theme": "war",
+  "era": "XVIe-XVIIe siècle",
+  "hook": "Pourquoi un long feu est-il un échec ?",
+  "story": [
+   {
+    "title": "La mise à feu",
+    "text": "Dans les armes à poudre noire, une mèche ou un silex enflammait une petite charge d'amorce, qui devait à son tour embraser la charge principale et chasser le projectile."
+   },
+   {
+    "title": "Le coup qui traîne",
+    "text": "Quand la poudre était humide ou mal tassée, elle brûlait lentement au lieu d'exploser d'un coup. Le coup partait avec retard, sans force, ou ne partait pas du tout : l'arme avait fait long feu."
+   },
+   {
+    "title": "Du mousquet à la langue",
+    "text": "L'image est passée aux projets et aux plaisanteries qui manquent leur cible. La tournure « ne pas faire long feu », au sens de « ne pas durer », est venue plus tard et brouille souvent le sens d'origine."
+   }
+  ],
+  "today": "Au sens strict, une idée qui fait long feu rate son effet ; dans l'usage courant, on entend surtout « ne pas faire long feu ».",
+  "examples": [
+   "Sa tentative de coup d'éclat a fait long feu : personne n'a réagi.",
+   "La rumeur a fait long feu, faute de la moindre preuve."
+  ],
+  "quiz": {
+   "question": "Que désignait au départ un « long feu » ?",
+   "choices": [
+    "Une charge de poudre qui brûle trop lentement",
+    "Un feu de camp qui dure toute la nuit",
+    "Un signal lumineux entre deux navires"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-etre-sur-la-sellette",
+  "expression": "Être sur la sellette",
+  "meaning": "Être mis en cause, interrogé, jugé ; être au centre des critiques.",
+  "level": 1,
+  "theme": "court",
+  "era": "Ancien Régime",
+  "hook": "Qu'avait de si redoutable un petit tabouret ?",
+  "story": [
+   {
+    "title": "Un siège très bas",
+    "text": "Sous l'Ancien Régime, la sellette était un petit siège de bois, volontairement bas, sur lequel on faisait asseoir l'accusé devant ses juges."
+   },
+   {
+    "title": "Le dernier interrogatoire",
+    "text": "C'est là que se déroulait l'interrogatoire final, juste avant le jugement, dans les affaires criminelles graves. L'accusé, placé plus bas que tout le monde, répondait sous le regard de la cour."
+   },
+   {
+    "title": "Une humiliation abolie",
+    "text": "Cette pratique a été supprimée à la fin du XVIIIe siècle, mais le mot est resté. Être sur la sellette, c'est toujours être celui qu'on interroge et qu'on juge."
+   }
+  ],
+  "today": "Se dit d'une personne dont la conduite est examinée, dont le poste est menacé ou qui essuie toutes les critiques.",
+  "examples": [
+   "Après ces mauvais résultats, l'entraîneur est sur la sellette.",
+   "Le ministre s'est retrouvé sur la sellette devant la commission d'enquête."
+  ],
+  "quiz": {
+   "question": "Qu'était la sellette ?",
+   "choices": [
+    "Une selle de cheval",
+    "Une cloche de tribunal",
+    "Un petit siège bas pour l'accusé"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-avoir-du-pain-sur-la-planche",
+  "expression": "Avoir du pain sur la planche",
+  "meaning": "Avoir beaucoup de travail devant soi.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "France rurale d'autrefois",
+  "hook": "Pourquoi le pain d'avance est-il devenu une corvée ?",
+  "story": [
+   {
+    "title": "Le pain de plusieurs semaines",
+    "text": "Dans bien des campagnes, on ne cuisait pas le pain chaque jour : on enfournait de grosses miches qui devaient durer longtemps. On les rangeait sur une planche, souvent suspendue pour les protéger des rongeurs."
+   },
+   {
+    "title": "Un signe d'aisance",
+    "text": "Avoir du pain sur la planche signifiait d'abord avoir des réserves, ne pas craindre le lendemain. L'expression était rassurante."
+   },
+   {
+    "title": "Le sens se retourne",
+    "text": "Peu à peu, l'idée de provisions a cédé la place à celle d'une tâche qui attend. Les dictionnaires relèvent ce glissement sans pouvoir l'expliquer tout à fait : le pain à manger est devenu du travail à abattre."
+   }
+  ],
+  "today": "Aujourd'hui, elle annonce toujours une longue liste de choses à faire, jamais une réserve confortable.",
+  "examples": [
+   "Avec ce déménagement et le nouveau poste, on a du pain sur la planche.",
+   "Les secouristes ont du pain sur la planche après la tempête."
+  ],
+  "quiz": {
+   "question": "Que signifiait d'abord l'expression ?",
+   "choices": [
+    "Avoir des provisions d'avance",
+    "Travailler chez un boulanger",
+    "Être criblé de dettes"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-mettre-sa-main-au-feu",
+  "expression": "Mettre sa main au feu",
+  "meaning": "Affirmer quelque chose avec une totale certitude.",
+  "level": 1,
+  "theme": "church",
+  "era": "Moyen Âge",
+  "hook": "Qui mettait vraiment sa main dans les flammes ?",
+  "story": [
+   {
+    "title": "Le jugement de Dieu",
+    "text": "Au Moyen Âge, lorsqu'une preuve manquait, on pouvait recourir à l'ordalie, ou jugement de Dieu. On pensait que Dieu protégerait l'innocent et désignerait le coupable."
+   },
+   {
+    "title": "L'épreuve du feu",
+    "text": "Dans l'une de ces épreuves, l'accusé devait porter un fer rougi ou exposer sa main au feu. On bandait la blessure, puis on l'examinait quelques jours plus tard : une plaie saine passait pour un signe d'innocence."
+   },
+   {
+    "title": "La fin des ordalies",
+    "text": "En 1215, le IVe concile du Latran interdit aux clercs de bénir ces épreuves, qui déclinent ensuite. Il en reste une formule : on met sa main au feu pour une vérité dont on se porte garant."
+   }
+  ],
+  "today": "On l'emploie pour jurer de ce qu'on avance, souvent avec la nuance prudente « j'en mettrais ma main au feu ».",
+  "examples": [
+   "Il n'a pas pu tricher, j'en mettrais ma main au feu.",
+   "Je n'en mettrais pas ma main au feu, mais je crois qu'elle était là."
+  ],
+  "quiz": {
+   "question": "Quelle pratique médiévale est à l'origine de l'expression ?",
+   "choices": [
+    "Le serment des chevaliers",
+    "L'ordalie, ou jugement de Dieu",
+    "La cuisson du pain bénit"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-branle-bas-de-combat",
+  "expression": "Branle-bas de combat",
+  "meaning": "Grande agitation, préparatifs fébriles avant une action importante.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Marine à voile",
+  "hook": "Qu'avait-on à décrocher avant de livrer bataille ?",
+  "story": [
+   {
+    "title": "Le branle du matelot",
+    "text": "Dans la marine à voile, le « branle » désignait le hamac où dormaient les matelots, suspendu entre les ponts. Le mot vient du verbe branler, au sens ancien de balancer."
+   },
+   {
+    "title": "Tout mettre bas",
+    "text": "Avant un combat, l'ordre était donné de décrocher et de rouler les hamacs pour dégager les batteries et laisser la place aux canons et à leurs servants. C'était le branle-bas, souvent complété : « branle-bas de combat ! »"
+   },
+   {
+    "title": "Le pont en effervescence",
+    "text": "Ce moment de courses et de cris, où chacun gagne son poste, a fini par désigner toute agitation soudaine et générale, bien loin des vaisseaux."
+   }
+  ],
+  "today": "On parle de branle-bas de combat pour toute mobilisation précipitée, dans un bureau comme dans une famille.",
+  "examples": [
+   "Le ministre arrive demain : branle-bas de combat dans toute la préfecture.",
+   "À l'annonce des invités, ce fut le branle-bas de combat dans la cuisine."
+  ],
+  "quiz": {
+   "question": "Que désignait le mot « branle » à bord ?",
+   "choices": [
+    "La cloche du navire",
+    "Le hamac des marins",
+    "Le gouvernail"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-menager-la-chevre-et-le-chou",
+  "expression": "Ménager la chèvre et le chou",
+  "meaning": "Ménager deux partis opposés pour ne déplaire à aucun.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Énigme du haut Moyen Âge",
+  "hook": "Comment protéger à la fois une chèvre et un chou ?",
+  "story": [
+   {
+    "title": "Un passeur embarrassé",
+    "text": "Un vieux casse-tête met en scène un homme qui doit faire traverser une rivière à un loup, une chèvre et un chou, sur une barque qui ne peut porter qu'un seul passager avec lui."
+   },
+   {
+    "title": "Alcuin et ses énigmes",
+    "text": "On le trouve déjà dans un recueil de problèmes attribué à Alcuin, le savant de la cour de Charlemagne, vers l'an 800. Laissés seuls, le loup mangerait la chèvre et la chèvre mangerait le chou."
+   },
+   {
+    "title": "L'art de la prudence",
+    "text": "Le passeur doit donc multiplier les allers-retours pour qu'aucun ne nuise à l'autre. On rattache couramment l'expression à cette énigme, même si le lien n'est pas attesté noir sur blanc."
+   }
+  ],
+  "today": "Elle désigne une prudence diplomatique, parfois un peu lâche, qui évite de froisser deux camps.",
+  "examples": [
+   "En voulant ménager la chèvre et le chou, le maire a mécontenté tout le monde.",
+   "Elle ménage la chèvre et le chou entre ses deux associés."
+  ],
+  "quiz": {
+   "question": "Quel animal accompagne la chèvre et le chou dans l'énigme ?",
+   "choices": [
+    "Un renard",
+    "Un chien",
+    "Un loup"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-tomber-en-quenouille",
+  "expression": "Tomber en quenouille",
+  "meaning": "Passer sous l'autorité d'une femme ; par extension, tomber en décadence.",
+  "level": 2,
+  "theme": "court",
+  "era": "XIVe siècle",
+  "hook": "Pourquoi une quenouille ferait-elle tomber un royaume ?",
+  "story": [
+   {
+    "title": "L'outil des femmes",
+    "text": "La quenouille est le bâton autour duquel on enroulait la laine ou le lin avant de les filer. Filer étant l'ouvrage domestique des femmes, la quenouille est devenue leur symbole, comme l'épée celui des hommes."
+   },
+   {
+    "title": "Une couronne réservée",
+    "text": "Au début du XIVe siècle, à la mort des fils de Philippe le Bel, la couronne de France est réservée aux hommes. Des juristes justifient ensuite ce choix en invoquant une vieille loi des Francs saliens, la loi salique."
+   },
+   {
+    "title": "Le royaume ne tombe pas en quenouille",
+    "text": "On disait alors que le royaume de France ne pouvait « tomber en quenouille », c'est-à-dire passer aux mains d'une femme. L'expression s'est ensuite élargie à tout héritage mal gouverné."
+   }
+  ],
+  "today": "Aujourd'hui, on l'emploie surtout pour un bien ou une affaire laissée à l'abandon.",
+  "examples": [
+   "Faute de repreneur, la vieille maison de famille est tombée en quenouille.",
+   "Le club, autrefois prospère, est tombé en quenouille en quelques saisons."
+  ],
+  "quiz": {
+   "question": "D'où vient la quenouille de l'expression ?",
+   "choices": [
+    "Du filage de la laine",
+    "D'un jeu de cartes",
+    "De la marine"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-battre-la-chamade",
+  "expression": "Battre la chamade",
+  "meaning": "Pour le cœur, battre très fort et de façon désordonnée, sous l'effet de l'émotion.",
+  "level": 2,
+  "theme": "war",
+  "era": "XVIe-XVIIe siècle",
+  "hook": "Pourquoi le cœur bat-il comme une ville assiégée ?",
+  "story": [
+   {
+    "title": "Un signal de détresse",
+    "text": "Dans les guerres de siège, la chamade était une sonnerie de tambour ou de trompette par laquelle les assiégés demandaient à parlementer, le plus souvent pour se rendre."
+   },
+   {
+    "title": "Un mot venu du sud",
+    "text": "Le terme est emprunté à l'italien ou au portugais, où il signifie « appel ». Battre la chamade, c'était lancer cet appel du haut des remparts."
+   },
+   {
+    "title": "Du rempart au cœur",
+    "text": "Plus tard, les écrivains ont prêté ce battement précipité au cœur des amoureux et des angoissés. Le cœur qui bat la chamade est un cœur qui capitule."
+   }
+  ],
+  "today": "Elle ne s'emploie presque plus qu'avec le cœur : d'émotion, de peur ou d'amour.",
+  "examples": [
+   "En ouvrant l'enveloppe des résultats, son cœur battait la chamade.",
+   "Il l'a revue après dix ans et son cœur s'est mis à battre la chamade."
+  ],
+  "quiz": {
+   "question": "Que demandaient les assiégés en battant la chamade ?",
+   "choices": [
+    "Des renforts",
+    "L'assaut général",
+    "À parlementer"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-coiffer-sainte-catherine",
+  "expression": "Coiffer Sainte-Catherine",
+  "meaning": "Pour une jeune femme, atteindre vingt-cinq ans sans être mariée.",
+  "level": 2,
+  "theme": "church",
+  "era": "Tradition populaire",
+  "hook": "Pourquoi coiffer une sainte à vingt-cinq ans ?",
+  "story": [
+   {
+    "title": "La patronne des jeunes filles",
+    "text": "Sainte Catherine d'Alexandrie, fêtée le 25 novembre, était invoquée par les jeunes filles, dont elle passait pour la protectrice. Sa statue avait sa place dans bien des églises."
+   },
+   {
+    "title": "Une coiffe à renouveler",
+    "text": "La coutume voulait que les jeunes filles encore célibataires à vingt-cinq ans renouvellent la coiffure de la statue le jour de sa fête. On les appela les catherinettes."
+   },
+   {
+    "title": "Des chapeaux jaunes et verts",
+    "text": "Le monde de la mode parisienne a gardé la tradition : le 25 novembre, les catherinettes des maisons de couture portaient des chapeaux extravagants, souvent jaunes et verts."
+   }
+  ],
+  "today": "L'expression a vieilli avec l'âge du mariage, mais on l'emploie encore, avec humour, pour les vingt-cinq ans d'une célibataire.",
+  "examples": [
+   "Elle a coiffé Sainte-Catherine l'an dernier et en a ri la première.",
+   "Autrefois, on plaignait les filles qui coiffaient Sainte-Catherine."
+  ],
+  "quiz": {
+   "question": "Quel jour coiffe-t-on Sainte-Catherine ?",
+   "choices": [
+    "Le 25 novembre",
+    "Le 1er mai",
+    "Le 24 juin"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-avoir-maille-a-partir",
+  "expression": "Avoir maille à partir",
+  "meaning": "Avoir un différend, une querelle avec quelqu'un.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Moyen Âge",
+  "hook": "Qu'y avait-il de si difficile à partager dans une maille ?",
+  "story": [
+   {
+    "title": "La plus petite pièce",
+    "text": "Sous les Capétiens, la maille était la plus petite des monnaies : elle valait un demi-denier. On ne pouvait guère descendre plus bas."
+   },
+   {
+    "title": "Partir, c'est partager",
+    "text": "En ancien français, partir signifiait partager, sens qui survit dans « répartir ». Avoir maille à partir, c'était donc avoir une maille à se partager."
+   },
+   {
+    "title": "Une dispute sans fin",
+    "text": "Une pièce aussi minuscule ne se divise pas : à deux, on ne pouvait que se la disputer. L'expression a gardé cette querelle mesquine et interminable."
+   }
+  ],
+  "today": "On a maille à partir avec un voisin, une administration ou la justice : c'est un conflit qui dure.",
+  "examples": [
+   "Il a souvent eu maille à partir avec le fisc.",
+   "Les deux frères ont maille à partir depuis l'héritage."
+  ],
+  "quiz": {
+   "question": "Que signifie « partir » dans l'expression ?",
+   "choices": [
+    "S'en aller",
+    "Partager",
+    "Commencer"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-tirer-les-marrons-du-feu",
+  "expression": "Tirer les marrons du feu",
+  "meaning": "Courir des risques pour le profit d'un autre ; par glissement, tirer profit d'une situation.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "XVIIe siècle",
+  "hook": "Pourquoi le chat se brûle-t-il les pattes pour le singe ?",
+  "story": [
+   {
+    "title": "Deux compères",
+    "text": "Dans « Le Singe et le Chat », fable publiée par La Fontaine en 1679, Bertrand le singe et Raton le chat vivent chez le même maître et rivalisent de larcins."
+   },
+   {
+    "title": "Les marrons sous la cendre",
+    "text": "Voyant des marrons griller dans l'âtre, Bertrand persuade Raton de les retirer du feu. Le chat s'exécute d'une patte délicate, se brûle, et le singe croque les marrons à mesure."
+   },
+   {
+    "title": "Le sens qui glisse",
+    "text": "La morale vise ceux qui servent les intérêts d'autrui à leurs dépens. L'usage moderne a souvent retourné l'image : celui qui tire les marrons du feu est aujourd'hui celui qui en profite."
+   }
+  ],
+  "today": "Les deux sens coexistent : se démener pour autrui, ou rafler le bénéfice d'une affaire.",
+  "examples": [
+   "Il a pris tous les risques, et c'est son associé qui a tiré les marrons du feu.",
+   "Pendant que les grands se disputaient, un petit parti a tiré les marrons du feu."
+  ],
+  "quiz": {
+   "question": "Qui retire les marrons du feu dans la fable ?",
+   "choices": [
+    "Le singe Bertrand",
+    "Le chat Raton",
+    "Le maître de maison"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-faire-un-four",
+  "expression": "Faire un four",
+  "meaning": "Pour un spectacle ou une entreprise, essuyer un échec complet.",
+  "level": 2,
+  "theme": "stage",
+  "era": "XVIIe siècle",
+  "hook": "Que vient faire un four dans une salle de théâtre ?",
+  "story": [
+   {
+    "title": "Un mot de comédiens",
+    "text": "« Faire un four » appartient d'abord à la langue du théâtre : on le dit d'une pièce qui n'attire personne ou que le public boude."
+   },
+   {
+    "title": "La salle noire",
+    "text": "L'explication la plus souvent avancée tient à l'obscurité : quand il y avait trop peu de spectateurs, on renvoyait le public et l'on éteignait les chandelles. La salle devenait noire comme l'intérieur d'un four."
+   },
+   {
+    "title": "Une origine discutée",
+    "text": "Les lexicographes présentent cette hypothèse avec prudence, faute de témoignage décisif. L'image, elle, s'est imposée, et le four a quitté les planches pour toutes sortes de fiascos."
+   }
+  ],
+  "today": "Un film, un livre ou un produit qui ne trouve pas son public fait un four, parfois retentissant.",
+  "examples": [
+   "Malgré une affiche prestigieuse, la pièce a fait un four.",
+   "Son nouveau téléphone a fait un four dès la première semaine."
+  ],
+  "quiz": {
+   "question": "Quelle image explique le plus souvent l'expression ?",
+   "choices": [
+    "La chaleur des chandelles",
+    "Un décor en forme de four",
+    "Une salle plongée dans le noir"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-tenir-le-haut-du-pave",
+  "expression": "Tenir le haut du pavé",
+  "meaning": "Occuper le premier rang, avoir le prestige et l'influence.",
+  "level": 2,
+  "theme": "court",
+  "era": "Ancien Régime",
+  "hook": "Pourquoi le haut du pavé était-il si convoité ?",
+  "story": [
+   {
+    "title": "Des rues en creux",
+    "text": "Dans les villes anciennes, la chaussée penchait souvent vers un ruisseau central qui charriait eaux usées et immondices. Plus on s'en éloignait, plus on avait les pieds au sec."
+   },
+   {
+    "title": "Le côté des murs",
+    "text": "La partie haute, le long des maisons, était la plus propre et la plus sûre. Les personnes de qualité la gardaient pour elles et obligeaient les autres à s'écarter vers le ruisseau."
+   },
+   {
+    "title": "Une préséance de rue",
+    "text": "Céder le haut du pavé, c'était reconnaître la supériorité de l'autre ; le tenir, c'était afficher son rang. De la rue, l'expression est passée à toute hiérarchie sociale."
+   }
+  ],
+  "today": "On dit d'une personne ou d'une entreprise qu'elle tient le haut du pavé quand elle domine son milieu.",
+  "examples": [
+   "Cette maison d'édition tient le haut du pavé depuis un siècle.",
+   "Dans le quartier, les vieilles familles tiennent encore le haut du pavé."
+  ],
+  "quiz": {
+   "question": "Où se trouvait le « haut du pavé » ?",
+   "choices": [
+    "Le long des murs des maisons",
+    "Au milieu de la rue, près du ruisseau",
+    "Sur le parvis de l'église"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-tirer-a-boulets-rouges",
+  "expression": "Tirer à boulets rouges",
+  "meaning": "Attaquer quelqu'un avec une extrême violence, en paroles ou par écrit.",
+  "level": 2,
+  "theme": "war",
+  "era": "XVIIe-XVIIIe siècle",
+  "hook": "Pourquoi chauffait-on les boulets avant de tirer ?",
+  "story": [
+   {
+    "title": "Des boulets chauffés",
+    "text": "Les artilleurs ont longtemps chauffé des boulets de fonte dans des fourneaux jusqu'à ce qu'ils rougissent, avant de les charger dans le canon avec de grandes précautions."
+   },
+   {
+    "title": "Contre le bois",
+    "text": "Ces projectiles visaient surtout les navires et les charpentes : logés dans le bois, ils y mettaient le feu. Les batteries côtières en faisaient une arme redoutée des flottes."
+   },
+   {
+    "title": "Le feu des mots",
+    "text": "L'image d'un tir destiné à incendier plutôt qu'à percer est passée au langage. Tirer à boulets rouges, c'est critiquer sans retenue, avec l'intention de détruire."
+   }
+  ],
+  "today": "On l'emploie surtout pour des attaques verbales en politique, dans la presse ou sur les réseaux sociaux.",
+  "examples": [
+   "L'opposition tire à boulets rouges sur le projet de loi.",
+   "Dans sa critique, il tire à boulets rouges sur le dernier roman de l'auteur."
+  ],
+  "quiz": {
+   "question": "Que visaient surtout les boulets rouges ?",
+   "choices": [
+    "Les murailles de pierre",
+    "Les fossés pleins d'eau",
+    "Les navires et les charpentes de bois"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-etre-reduit-a-quia",
+  "expression": "Être réduit à quia",
+  "meaning": "Être réduit à ne plus pouvoir répondre, être à bout d'arguments.",
+  "level": 3,
+  "theme": "church",
+  "era": "Moyen Âge",
+  "hook": "Pourquoi un simple « parce que » vaut-il une défaite ?",
+  "story": [
+   {
+    "title": "La dispute scolastique",
+    "text": "Dans les universités médiévales, l'enseignement passait par la disputatio, débat en latin où maîtres et étudiants s'affrontaient à coups d'arguments et d'objections."
+   },
+   {
+    "title": "Quia, et rien après",
+    "text": "Quia veut dire « parce que ». Le disputeur incapable de poursuivre son raisonnement en restait à ce mot, sans pouvoir donner la suite : il était réduit à quia."
+   },
+   {
+    "title": "Le silence du vaincu",
+    "text": "L'expression a quitté les bancs de l'université pour désigner toute personne acculée, qui n'a plus rien à opposer."
+   }
+  ],
+  "today": "Littéraire, elle décrit un adversaire laissé sans réplique, ou quelqu'un à bout de ressources.",
+  "examples": [
+   "Face à ces chiffres, le contradicteur fut réduit à quia.",
+   "Les questions de l'enfant ont fini par réduire son père à quia."
+  ],
+  "quiz": {
+   "question": "Que signifie le mot latin « quia » ?",
+   "choices": [
+    "Parce que",
+    "Pourquoi",
+    "Jamais"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-gros-jean-comme-devant",
+  "expression": "Être Gros-Jean comme devant",
+  "meaning": "Se retrouver dans sa condition modeste d'avant, après avoir caressé de grands espoirs.",
+  "level": 3,
+  "theme": "farm",
+  "era": "XVIIe siècle",
+  "hook": "Qui est ce Gros-Jean qui revient toujours au point de départ ?",
+  "story": [
+   {
+    "title": "Perrette et son pot",
+    "text": "Dans « La Laitière et le Pot au lait », La Fontaine montre Perrette marchant vers la ville, son pot de lait sur la tête, et bâtissant déjà sa fortune : des œufs, des poulets, un cochon, une vache et son veau."
+   },
+   {
+    "title": "Le pot se brise",
+    "text": "Elle saute de joie, le pot tombe, et tout s'évanouit. La Fontaine s'inclut alors dans la leçon : chacun rêve de grandeurs, mais qu'un accident survienne, « Je suis Gros-Jean comme devant »."
+   },
+   {
+    "title": "Monsieur Tout-le-Monde",
+    "text": "Gros-Jean, nom populaire, désignait un homme du commun, sans importance. Être Gros-Jean comme devant, c'est redevenir ce petit personnage après s'être rêvé roi."
+   }
+  ],
+  "today": "On l'emploie, avec une ironie un peu mélancolique, quand un rêve ou un projet s'effondre sans laisser de gain.",
+  "examples": [
+   "Le contrat annulé, il s'est retrouvé Gros-Jean comme devant.",
+   "Après sa brève célébrité, elle était Gros-Jean comme devant."
+  ],
+  "quiz": {
+   "question": "Dans quelle fable apparaît la formule ?",
+   "choices": [
+    "Le Corbeau et le Renard",
+    "La Laitière et le Pot au lait",
+    "La Cigale et la Fourmi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-attendez-moi-sous-l-orme",
+  "expression": "Attendez-moi sous l'orme",
+  "meaning": "Formule ironique pour un rendez-vous auquel on n'a nulle intention de se rendre.",
+  "level": 3,
+  "theme": "court",
+  "era": "XVIIe siècle",
+  "hook": "Pourquoi attendre sous un orme, c'est attendre en vain ?",
+  "story": [
+   {
+    "title": "L'arbre du village",
+    "text": "On plantait volontiers un orme devant l'église ou sur la place du village. À son ombre, on se réunissait, on traitait des affaires et l'on rendait parfois la justice seigneuriale."
+   },
+   {
+    "title": "Un rendez-vous naturel",
+    "text": "L'orme était donc le lieu de rendez-vous par excellence, notamment, dit-on, pour régler ses dettes ou ses différends."
+   },
+   {
+    "title": "Un rendez-vous manqué",
+    "text": "Par ironie, « attendez-moi sous l'orme » est devenu la promesse de quelqu'un qui ne viendra jamais. À la fin du XVIIe siècle, une comédie a même porté ce titre."
+   }
+  ],
+  "today": "Rare et littéraire, elle sert à se moquer d'une promesse en l'air ou d'une attente sans espoir.",
+  "examples": [
+   "Il m'a promis de rembourser la semaine prochaine : attendez-moi sous l'orme !",
+   "Son « je te rappelle » sonnait comme un attendez-moi sous l'orme."
+  ],
+  "quiz": {
+   "question": "Où plantait-on volontiers l'orme ?",
+   "choices": [
+    "Au bord de la mer",
+    "Devant l'église ou sur la place",
+    "Dans la cour des monastères"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-rompre-en-visiere",
+  "expression": "Rompre en visière",
+  "meaning": "Attaquer ou contredire quelqu'un ouvertement, en face, sans ménagement.",
+  "level": 3,
+  "theme": "war",
+  "era": "Fin du Moyen Âge",
+  "hook": "Que brisait-on, et où, pour défier quelqu'un en face ?",
+  "story": [
+   {
+    "title": "La joute",
+    "text": "Dans les joutes et les tournois, deux chevaliers lancés au galop cherchaient à rompre leur lance sur l'adversaire. Le coup réussi faisait voler le bois en éclats."
+   },
+   {
+    "title": "Viser la tête",
+    "text": "La visière est la partie mobile du heaume qui protège le visage. Rompre sa lance en visière, c'était frapper l'adversaire à la tête, de face, de la manière la plus franche et la plus brutale."
+   },
+   {
+    "title": "Le combat des mots",
+    "text": "Passée au figuré, l'expression désigne une opposition déclarée, sans détour ni diplomatie. On rompt en visière avec quelqu'un quand on cesse de ménager son opinion."
+   }
+  ],
+  "today": "D'un registre soutenu, elle s'emploie pour une contradiction frontale, souvent publique.",
+  "examples": [
+   "Au conseil, il a rompu en visière avec le directeur.",
+   "Elle n'hésite pas à rompre en visière avec les idées reçues."
+  ],
+  "quiz": {
+   "question": "Qu'est-ce que la visière ?",
+   "choices": [
+    "Le bouclier du chevalier",
+    "La bannière du tournoi",
+    "La partie du heaume qui protège le visage"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-faire-amende-honorable",
+  "expression": "Faire amende honorable",
+  "meaning": "Reconnaître publiquement ses torts et en demander pardon.",
+  "level": 3,
+  "theme": "church",
+  "era": "Ancien Régime",
+  "hook": "Pourquoi une amende pouvait-elle se payer à genoux ?",
+  "story": [
+   {
+    "title": "Une peine infamante",
+    "text": "L'amende honorable était une peine judiciaire. Le condamné, en chemise, pieds nus, la corde au cou et un cierge à la main, était conduit devant la porte d'une église."
+   },
+   {
+    "title": "À genoux devant tous",
+    "text": "Là, à genoux, il devait confesser publiquement sa faute et demander pardon à Dieu, au roi et à la justice. Elle pouvait précéder une peine plus lourde, jusqu'à l'exécution."
+   },
+   {
+    "title": "De la peine au geste",
+    "text": "Supprimée avec la Révolution, la peine a laissé une locution : faire amende honorable, c'est désormais s'excuser, sans corde ni cierge."
+   }
+  ],
+  "today": "On fait amende honorable quand on reconnaît s'être trompé, souvent avec une pointe de solennité.",
+  "examples": [
+   "Le journal a fait amende honorable après la publication d'une fausse information.",
+   "J'avais tort, et je fais amende honorable."
+  ],
+  "quiz": {
+   "question": "Que tenait le condamné à la main ?",
+   "choices": [
+    "Un cierge",
+    "Une bourse",
+    "Un livre de prières"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-sabler-le-champagne",
+  "expression": "Sabler le champagne",
+  "meaning": "Boire du champagne pour célébrer un événement.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Époque classique",
+  "hook": "Que vient faire le sable dans une coupe de champagne ?",
+  "story": [
+   {
+    "title": "Un mot de fondeur",
+    "text": "Dans les fonderies, sabler signifiait couler le métal en fusion dans un moule de sable, d'un seul jet."
+   },
+   {
+    "title": "Boire d'un trait",
+    "text": "Dès l'époque classique, le verbe a pris le sens figuré de boire d'un coup, en vidant son verre aussi vite qu'on remplit un moule. On sablait le vin comme on sablait le bronze."
+   },
+   {
+    "title": "Ni sabre ni sable de plage",
+    "text": "Le champagne a fini par accaparer l'expression. Elle n'a rien à voir avec le sabre qui fait sauter le goulot, même si les deux se confondent souvent aujourd'hui."
+   }
+  ],
+  "today": "On sable le champagne pour un succès, un mariage ou une victoire ; « sabrer » désigne l'art d'ouvrir la bouteille au sabre.",
+  "examples": [
+   "Le contrat signé, toute l'équipe a sablé le champagne.",
+   "Ils ont sablé le champagne pour leurs noces d'or."
+  ],
+  "quiz": {
+   "question": "D'où vient le verbe « sabler » ?",
+   "choices": [
+    "Du sabre des hussards",
+    "Des carrières de sable de Champagne",
+    "De la fonderie"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-etre-a-la-cote",
+  "expression": "Être à la côte",
+  "meaning": "Être sans argent, dans la gêne.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Marine à voile",
+  "hook": "Pourquoi un navire à la côte est-il un navire ruiné ?",
+  "story": [
+   {
+    "title": "La hantise des marins",
+    "text": "Pour un voilier, la côte est un danger plus qu'un refuge. Poussé par le vent ou la tempête, un bâtiment pouvait être jeté sur le rivage, échoué ou brisé sur les rochers."
+   },
+   {
+    "title": "Le navire immobile",
+    "text": "Un navire « à la côte » ne naviguait plus : il fallait attendre du secours, réparer, souvent perdre sa cargaison. Il ne rapportait plus rien."
+   },
+   {
+    "title": "La bourse échouée",
+    "text": "L'image s'est appliquée aux personnes à court d'argent, immobilisées et sans ressources, comme une coque couchée sur le sable."
+   }
+  ],
+  "today": "Familière et un peu vieillie, elle se dit de quelqu'un qui est à sec, en fin de mois par exemple.",
+  "examples": [
+   "Prête-moi dix euros, je suis à la côte jusqu'à vendredi.",
+   "Après ses vacances, il était complètement à la côte."
+  ],
+  "quiz": {
+   "question": "Que signifiait « être à la côte » pour un navire ?",
+   "choices": [
+    "Être jeté et échoué sur le rivage",
+    "Longer prudemment le littoral",
+    "Rentrer à son port d'attache"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-payer-rubis-sur-l-ongle",
+  "expression": "Payer rubis sur l'ongle",
+  "meaning": "Payer comptant et intégralement, jusqu'au dernier centime.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Ancien Régime",
+  "hook": "Quel rubis pouvait-on poser sur un ongle ?",
+  "story": [
+   {
+    "title": "Un défi de buveurs",
+    "text": "On disait d'abord « boire rubis sur l'ongle ». Selon l'usage que décrivent les dictionnaires anciens, le buveur vidait son verre puis le renversait sur l'ongle du pouce : il ne devait plus en tomber qu'une goutte."
+   },
+   {
+    "title": "La perle rouge",
+    "text": "Cette dernière goutte de vin, posée sur l'ongle, brillait comme un petit rubis. Elle prouvait que le verre avait été bu jusqu'au fond."
+   },
+   {
+    "title": "Jusqu'au dernier sou",
+    "text": "De la boisson, l'image est passée au paiement : régler rubis sur l'ongle, c'est payer tout ce qu'on doit, sans laisser la moindre goutte de dette."
+   }
+  ],
+  "today": "On l'emploie pour un client qui règle sans discuter, comptant et en totalité.",
+  "examples": [
+   "Il a acheté la voiture et l'a payée rubis sur l'ongle.",
+   "Le notaire a été payé rubis sur l'ongle."
+  ],
+  "quiz": {
+   "question": "Que figurait le « rubis » ?",
+   "choices": [
+    "Une pièce d'or",
+    "Une goutte de vin",
+    "La bague d'un marchand"
+   ],
+   "answer": 1
+  }
+ }
+]
