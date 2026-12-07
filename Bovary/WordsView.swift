@@ -11,6 +11,9 @@ struct WordsView: View {
     @State private var showOffer = false
     @State private var saving: Word?
     @State private var words: [Word] = []
+    /// Expressions slipped into the feed, one every few words.
+    @State private var idioms: [Idiom] = []
+    @State private var story: Idiom?
     /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
     @Environment(\.scenePhase) private var scenePhase
@@ -41,8 +44,17 @@ struct WordsView: View {
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
+            if landed.hasPrefix(FeedItem.quizPrefix) {
+                Analytics.track("feed_quiz_viewed", ["slot": String(landed.dropFirst(FeedItem.quizPrefix.count))])
+                return
+            }
+            if landed.hasPrefix(FeedItem.idiomPrefix) {
+                Analytics.track("expression_viewed", ["id": String(landed.dropFirst(FeedItem.idiomPrefix.count))])
+                return
+            }
             store.markSeen(landed)
             logView(landed)
+            Rewards.shared.check()
         }
         .onChange(of: filterID) { old, new in
             Analytics.track("feed_filter_changed", ["filter": new, "before": old])
@@ -64,6 +76,9 @@ struct WordsView: View {
         }
         .sheet(item: $saving) { word in
             SaveToCollectionSheet(lemma: word.text)
+        }
+        .fullScreenCover(item: $story) { idiom in
+            ExpressionStoryView(item: idiom)
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
@@ -93,6 +108,12 @@ struct WordsView: View {
         // An empty feed is read again: a favorite may have been added meanwhile.
         guard loaded != key || words.isEmpty else { return }
         words = filter.words()
+        if case .everything = filter.kind {
+            let level = Int(store.state.onboarding[FeedFilter.levelAnswer]?.first ?? "") ?? 0
+            idioms = ExpressionCatalog.today(count: max(1, words.count / 4), level: level)
+        } else {
+            idioms = []
+        }
         loaded = key
         current = nil
         if let first = words.first {
@@ -195,12 +216,40 @@ struct WordsView: View {
 
     // MARK: Feed
 
+    /// The words, with an expression after every fourth one, from the fourth
+    /// on, and after every fifth word a question on one seen just before.
+    private var items: [FeedItem] {
+        var result: [FeedItem] = []
+        var pending = idioms[...]
+        for (index, word) in words.enumerated() {
+            result.append(.word(word))
+            if (index + 1) % 4 == 0, let next = pending.popFirst() {
+                result.append(.idiom(next))
+            }
+            if (index + 1) % 5 == 0, words.count > index + 1 {
+                result.append(.quiz(FeedQuiz(slot: index, word: words[index - 2])))
+            }
+        }
+        return result
+    }
+
     private func feed(_ theme: AppTheme) -> some View {
         GeometryReader { proxy in
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
-                    ForEach(words) { word in
-                        page(word, theme: theme)
+                    ForEach(items) { item in
+                        Group {
+                            switch item {
+                            case let .word(word):
+                                page(word, theme: theme, index: words.firstIndex(of: word) ?? 0)
+                            case let .idiom(idiom):
+                                ExpressionPage(item: idiom, theme: theme) {
+                                    story = idiom
+                                }
+                            case let .quiz(quiz):
+                                FeedQuizPage(quiz: quiz, theme: theme)
+                            }
+                        }
                             .frame(width: proxy.size.width, height: proxy.size.height)
                             .scrollTransition(.interactive, axis: .vertical) { content, phase in
                                 content
@@ -208,7 +257,7 @@ struct WordsView: View {
                                     .scaleEffect(phase.isIdentity ? 1 : 0.9)
                                     .blur(radius: phase.isIdentity ? 0 : 3)
                             }
-                            .id(word.text)
+                            .id(item.id)
                     }
                 }
                 .scrollTargetLayout()
@@ -251,39 +300,77 @@ struct WordsView: View {
         .background(theme.ground.ignoresSafeArea())
     }
 
-    private func page(_ word: Word, theme: AppTheme) -> some View {
+    /// What the small line above the word says: the word of the day first,
+    /// then how rare the word is.
+    private func eyebrow(_ word: Word, index: Int) -> String {
+        if index == 0, case .everything = FeedFilter.find(filterID).kind {
+            return tr("Word of the day")
+        }
+        switch word.level {
+        case 1: return tr("Everyday words")
+        case 3: return tr("Rare words")
+        default: return tr("Refined words")
+        }
+    }
+
+    private func page(_ word: Word, theme: AppTheme, index: Int) -> some View {
         let liked = store.isFavorite(word.text)
 
-        return VStack(spacing: 14) {
+        return VStack(spacing: 0) {
+            Spacer(minLength: 90)
+
+            Text(eyebrow(word, index: index).uppercased())
+                .font(.system(size: 12, weight: .bold))
+                .tracking(2)
+                .opacity(0.6)
+
             Text(word.text)
-                .font(.serif(52))
-                .minimumScaleFactor(0.6)
+                .font(.serif(58))
+                .minimumScaleFactor(0.5)
                 .lineLimit(1)
+                .padding(.top, 10)
 
             Button {
                 Haptics.tap()
                 Speaker.shared.say(word.text)
                 Analytics.track("pronunciation_played", ["lemma": word.text, "source": "feed"])
             } label: {
-                HStack(spacing: 10) {
-                    Text(tr(word.pronunciation.isEmpty ? "Listen" : word.pronunciation))
+                HStack(spacing: 8) {
                     Image(systemName: "speaker.wave.2.fill")
+                        .font(.system(size: 13, weight: .semibold))
+                    Text(tr(word.pronunciation.isEmpty ? "Listen" : word.pronunciation))
+                        .font(.system(size: 15, weight: .medium))
                 }
-                .font(.system(size: 16, weight: .medium))
                 .foregroundStyle(theme.text)
-                .padding(.horizontal, 16)
-                .frame(height: 44)
+                .padding(.horizontal, 14)
+                .frame(height: 36)
                 .background(Capsule().fill(theme.text.opacity(0.08)))
-                .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
                 .contentShape(Capsule())
             }
             .buttonStyle(PressStyle())
+            .padding(.top, 10)
             .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
 
+            Capsule()
+                .fill(theme.text.opacity(0.22))
+                .frame(width: 36, height: 3)
+                .padding(.vertical, 24)
+
             Text(word.definition)
-                .font(.serif(22, weight: .medium))
+                .font(.serif(23, weight: .medium))
                 .multilineTextAlignment(.center)
+                .lineSpacing(2)
                 .fixedSize(horizontal: false, vertical: true)
+
+            if !word.example.isEmpty {
+                Text("“\(word.example)”")
+                    .font(.serif(17, weight: .medium))
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(2)
+                    .lineLimit(3)
+                    .opacity(0.62)
+                    .padding(.top, 14)
+            }
 
             // The way into the word's story: the one thing to tap on the page.
             Button {
@@ -298,18 +385,21 @@ struct WordsView: View {
                         .font(.system(size: 17, weight: .semibold))
                 }
                 .foregroundStyle(theme.ground)
-                .padding(.horizontal, 24)
-                .frame(height: 52)
+                .padding(.horizontal, 26)
+                .frame(height: 54)
                 .background(Capsule().fill(theme.text))
+                .shadow(color: Color.black.opacity(0.12), radius: 12, y: 6)
                 .contentShape(Capsule())
             }
             .buttonStyle(PressStyle())
-            .padding(.top, 14)
+            .padding(.top, 30)
 
-            HStack(spacing: 22) {
+            Spacer(minLength: 20)
+
+            HStack(spacing: 26) {
                 ShareLink(item: "\(word.text): \(word.definition)") {
                     Image(systemName: "square.and.arrow.up")
-                        .font(.system(size: 22))
+                        .font(.system(size: 21))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
@@ -323,7 +413,7 @@ struct WordsView: View {
                     saving = word
                 } label: {
                     Image(systemName: store.isSaved(word.text) ? "bookmark.fill" : "bookmark")
-                        .font(.system(size: 22))
+                        .font(.system(size: 21))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
@@ -335,15 +425,25 @@ struct WordsView: View {
                     store.toggleFavorite(word.text)
                 } label: {
                     Image(systemName: liked ? "heart.fill" : "heart")
-                        .font(.system(size: 22))
+                        .font(.system(size: 21))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
                         .contentTransition(.symbolEffect(.replace))
+                        .symbolEffect(.bounce, value: liked)
                 }
                 .accessibilityLabel(tr("Favorite"))
             }
-            .opacity(0.85)
+            .opacity(0.9)
+
+            // Where the member is in today's words.
+            Text("\(index + 1) / \(words.count)")
+                .font(.system(size: 12, weight: .semibold))
+                .monospacedDigit()
+                .opacity(0.45)
+                .padding(.top, 6)
+                .padding(.bottom, 96)
+                .accessibilityHidden(true)
         }
         .foregroundStyle(theme.text)
         .padding(.horizontal, 28)
@@ -679,6 +779,24 @@ struct WordDetailView: View {
                 .font(.system(size: 17))
                 .lineSpacing(2)
                 .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+}
+
+/// One page of the home feed.
+enum FeedItem: Identifiable {
+    case word(Word)
+    case idiom(Idiom)
+    case quiz(FeedQuiz)
+
+    static let idiomPrefix = "idiom:"
+    static let quizPrefix = "quiz:"
+
+    var id: String {
+        switch self {
+        case let .word(word): return word.text
+        case let .idiom(idiom): return Self.idiomPrefix + idiom.id
+        case let .quiz(quiz): return Self.quizPrefix + "\(quiz.slot)"
         }
     }
 }

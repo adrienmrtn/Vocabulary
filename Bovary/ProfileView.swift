@@ -30,6 +30,9 @@ struct ProfileView: View {
                         .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("Settings"))
                     }
+                    ProfileHeaderCard()
+                        .rise(0.02)
+
                     SectionTitle(text: "Customize the app")
                         .rise(0.04)
 
@@ -64,7 +67,7 @@ struct ProfileView: View {
                                 HStack(spacing: 12) {
                                     FillImage(name: shortcut.image)
                                         .frame(width: 48, height: 48)
-                                        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                                        .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
@@ -83,12 +86,130 @@ struct ProfileView: View {
                         }
                     }
                     .rise(0.16)
+
+                    // Easy to find, as App Review asks: the way to delete the account.
+                    NavigationLink {
+                        DeleteAccountScreen()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "person.crop.circle.badge.xmark")
+                                .font(.system(size: 18))
+                            Text(tr("Delete account"))
+                                .font(.system(size: 16, weight: .medium))
+                            Spacer()
+                            Image(systemName: "chevron.forward")
+                                .font(.system(size: 13, weight: .semibold))
+                                .foregroundStyle(Color.muted)
+                        }
+                        .foregroundStyle(Color(hex: 0xC0392B))
+                        .padding(.horizontal, 16)
+                        .frame(height: 56)
+                        .card()
+                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    }
+                    .buttonStyle(PressStyle())
+                    .padding(.top, 12)
+                    .rise(0.2)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
+        }
+    }
+}
+
+/// Deleting the account, step by step: what it erases, then a confirmation.
+/// Without an account, it erases the data kept on this device and on our servers.
+struct DeleteAccountScreen: View {
+    @Environment(\.dismiss) private var dismiss
+    @State private var confirming = false
+    @State private var busy = false
+    @State private var failed = false
+    @State private var done = false
+
+    private var hasAccount: Bool { Backend.shared.hasAccount }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                Image("char_emma")
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: 120, height: 120)
+                    .clipShape(Circle())
+                    .frame(maxWidth: .infinity)
+                Text(tr("Delete account"))
+                    .font(.serif(32))
+                Text(hasAccount
+                     ? tr("Deleting your account erases your account, your words, collections, history and progress, on this device and on our servers. It cannot be undone.")
+                     : tr("You are not signed in, so there is no account to delete. You can still erase your words, history and progress, on this device and on our servers."))
+                    .font(.system(size: 16))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(tr("An active subscription is not cancelled by this: manage it in your Apple ID settings."))
+                    .font(.system(size: 14))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                if done {
+                    Label(tr("Done. Everything was erased."), systemImage: "checkmark.circle.fill")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundStyle(Color(hex: 0x3C8D5A))
+                } else {
+                    Button {
+                        Haptics.tap()
+                        confirming = true
+                    } label: {
+                        HStack {
+                            if busy { ProgressView().tint(.white) }
+                            Text(hasAccount ? tr("Delete my account") : tr("Delete my data"))
+                        }
+                        .font(.system(size: 17, weight: .semibold))
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 54)
+                        .background(Capsule().fill(Color(hex: 0xC0392B)))
+                    }
+                    .buttonStyle(PressStyle())
+                    .disabled(busy)
+                    .padding(.top, 8)
+                }
+            }
+            .foregroundStyle(Color.ink)
+            .padding(24)
+        }
+        .background(Color.cream.ignoresSafeArea())
+        .navigationBarTitleDisplayMode(.inline)
+        .onAppear { Analytics.track("delete_account_opened", ["signed_in": hasAccount]) }
+        .alert(hasAccount ? tr("Delete account") : tr("Delete my data"), isPresented: $confirming) {
+            Button(tr("Delete"), role: .destructive) { erase() }
+            Button(tr("Cancel"), role: .cancel) {}
+        } message: {
+            Text(tr("This cannot be undone."))
+        }
+        .alert(tr("Something went wrong. Please try again."), isPresented: $failed) {
+            Button(tr("OK"), role: .cancel) {}
+        }
+    }
+
+    private func erase() {
+        busy = true
+        let account = hasAccount
+        Task { @MainActor in
+            do {
+                if account {
+                    try await Backend.shared.deleteAccount()
+                } else {
+                    try await Backend.shared.deleteMyData()
+                }
+                Haptics.success()
+                done = true
+                Analytics.track("delete_account_done", ["signed_in": account])
+            } catch {
+                failed = !Backend.isCancellation(error)
+            }
+            busy = false
         }
     }
 }
@@ -102,6 +223,67 @@ extension ProfileView {
         case "Collections": CollectionsScreen()
         default: HistoryScreen()
         }
+    }
+}
+
+/// The top of Profile: Emma, the member's name and their three numbers.
+struct ProfileHeaderCard: View {
+    @ObservedObject private var store = UserStore.shared
+
+    var body: some View {
+        VStack(spacing: 16) {
+            HStack(spacing: 14) {
+                Image("char_emma")
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: 64, height: 64)
+                    .clipShape(Circle())
+                    .overlay(Circle().strokeBorder(Color.white, lineWidth: 3))
+                    .shadow(color: Color.ink.opacity(0.12), radius: 8, y: 4)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(store.state.displayName.isEmpty ? "Bovary" : store.state.displayName)
+                        .font(.serif(26))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                    Text(tr(League.tiers[League.shared.tier].name))
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(League.tiers[League.shared.tier].color)
+                }
+                Spacer(minLength: 0)
+            }
+            HStack(spacing: 0) {
+                number("\(store.streak)", "Your streak", "flame.fill", .coral)
+                divider
+                number("\(store.state.history.count)", "Read", "text.book.closed.fill", .brandBlue)
+                divider
+                number("\(store.state.favorites.count)", "Favorited", "heart.fill", .plum)
+            }
+        }
+        .foregroundStyle(Color.ink)
+        .padding(18)
+        .card(radius: 22)
+    }
+
+    private var divider: some View {
+        Rectangle().fill(Color.line).frame(width: 1, height: 34)
+    }
+
+    private func number(_ value: String, _ label: String, _ symbol: String, _ color: Color) -> some View {
+        VStack(spacing: 2) {
+            HStack(spacing: 5) {
+                Image(systemName: symbol)
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(color)
+                Text(value)
+                    .font(.serif(22))
+            }
+            Text(tr(label))
+                .font(.system(size: 12, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+        }
+        .frame(maxWidth: .infinity)
     }
 }
 
@@ -124,7 +306,7 @@ struct ProfileTile: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
-        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
 }
 
@@ -393,6 +575,44 @@ enum Notifications {
         }
     }
 
+    /// The words the notifications draw from: those of the member's level and
+    /// above, the topics they chose first, and none already seen when there are
+    /// enough others. A member at the hardest level gets only rare words; one
+    /// who did not take the test gets the refined and rare ones.
+    static func notificationWords() -> [Word] {
+        let all = Catalog.all
+        let answers = UserStore.shared.state.onboarding
+        let level = Int(answers[FeedFilter.levelAnswer]?.first ?? "") ?? 2
+        let chosen = Set((answers[FeedFilter.topicsAnswer] ?? []).compactMap { name in
+            Topic.all.first { $0.name == name }?.slug
+        })
+        let seen = Set(UserStore.shared.state.history.map(\.lemma))
+        var pool = all.filter { $0.level >= max(1, level) }
+        if pool.count < 30 { pool = all.filter { $0.level >= max(1, level - 1) } }
+        let fresh = pool.filter { !seen.contains($0.text) }
+        if fresh.count >= 30 { pool = fresh }
+        let onTopic = pool.filter { $0.topics?.contains { chosen.contains($0) } == true }
+        // Two thirds from their topics when there are enough of them.
+        if onTopic.count >= 20 {
+            let others = pool.filter { word in !onTopic.contains(word) }
+            var mixed: [Word] = []
+            var topicIndex = 0
+            var otherIndex = 0
+            while topicIndex < onTopic.count || otherIndex < others.count {
+                for _ in 0..<2 where topicIndex < onTopic.count {
+                    mixed.append(onTopic[topicIndex])
+                    topicIndex += 1
+                }
+                if otherIndex < others.count {
+                    mixed.append(others[otherIndex])
+                    otherIndex += 1
+                }
+            }
+            pool = mixed
+        }
+        return pool.isEmpty ? all : pool
+    }
+
     private static func wordRequests() -> [UNNotificationRequest] {
         let defaults = UserDefaults.standard
         let perDay = min(max(defaults.object(forKey: "remindersPerDay") as? Int ?? 10, 1), 30)
@@ -400,7 +620,7 @@ enum Notifications {
         // An end hour before the start hour means the small hours of the next day.
         let chosenEnd = defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60
         let end = chosenEnd > start ? chosenEnd : chosenEnd + 24 * 60
-        let words = Catalog.all
+        let words = notificationWords()
         guard !words.isEmpty else { return [] }
 
         let calendar = Calendar.current

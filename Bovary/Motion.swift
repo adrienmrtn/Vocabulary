@@ -115,23 +115,42 @@ struct FloatingArt: View {
 /// The large serif title at the top of a tab, with room for a button on the right.
 struct ScreenHeader<Trailing: View>: View {
     let title: String
+    /// A small line above the title, already translated: today's date by default.
+    var eyebrow: String? = ScreenHeader.today
     @ViewBuilder let trailing: () -> Trailing
 
+    /// Today, in the app's language: "Monday 7 December".
+    static var today: String {
+        Date().formatted(.dateTime.weekday(.wide).day().month(.wide).locale(Locale(identifier: Translations.language.rawValue)))
+    }
+
     var body: some View {
-        HStack(alignment: .center) {
-            Text(tr(title))
-                .font(.serif(34))
-                .foregroundStyle(Color.ink)
+        HStack(alignment: .bottom) {
+            VStack(alignment: .leading, spacing: 2) {
+                if let eyebrow {
+                    Text(eyebrow.uppercased())
+                        .font(.system(size: 12, weight: .bold))
+                        .tracking(1.4)
+                        .foregroundStyle(Color.muted)
+                }
+                Text(tr(title))
+                    .font(.serif(36))
+                    .foregroundStyle(Color.ink)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
             Spacer(minLength: 8)
             trailing()
         }
         .padding(.top, 8)
+        .padding(.bottom, 4)
+        .accessibilityElement(children: .contain)
     }
 }
 
 extension ScreenHeader where Trailing == EmptyView {
-    init(title: String) {
-        self.init(title: title, trailing: { EmptyView() })
+    init(title: String, eyebrow: String? = ScreenHeader.today) {
+        self.init(title: title, eyebrow: eyebrow, trailing: { EmptyView() })
     }
 }
 

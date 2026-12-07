@@ -1,0 +1,890 @@
+[
+ {
+  "id": "sk-hnat-vodu-na-svoj-mlyn",
+  "expression": "Hnať vodu na svoj mlyn",
+  "meaning": "Presadzovať vlastný prospech.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Mlynárstvo",
+  "hook": "Prečo sa mlynári hádali o vodu?",
+  "story": [
+   {
+    "title": "Sila vody",
+    "text": "Vodný mlyn poháňalo koleso, ktoré otáčal prúd potoka alebo rieky. Bez dostatku vody mlyn stál."
+   },
+   {
+    "title": "Spory o vodu",
+    "text": "Mlynári preto vodu usmerňovali náhonmi k svojmu kolesu. O právo na vodu sa viedli spory, lebo čo získal jeden, mohlo chýbať druhému."
+   },
+   {
+    "title": "Vlastný prospech",
+    "text": "Kto ženie vodu na svoj mlyn, myslí najmä na seba. Rovnaký obraz poznajú aj ďalšie európske jazyky."
+   }
+  ],
+  "today": "Dnes to hovoríme o tom, kto všetko obracia vo svoj prospech.",
+  "examples": [
+   "Každá strana ženie vodu na svoj mlyn.",
+   "Tie argumenty len ženú vodu na jeho mlyn."
+  ],
+  "quiz": {
+   "question": "Čo poháňalo koleso vodného mlyna?",
+   "choices": [
+    "Vietor",
+    "Kone",
+    "Prúd vody"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-kto-druhemu-jamu-kope",
+  "expression": "Kto druhému jamu kope, sám do nej padne",
+  "meaning": "Kto chystá zlo iným, sám na to doplatí.",
+  "level": 1,
+  "theme": "church",
+  "era": "Starý zákon",
+  "hook": "Kde sa po prvý raz píše o jame, do ktorej padne jej kopáč?",
+  "story": [
+   {
+    "title": "Biblický pôvod",
+    "text": "Myšlienka pochádza zo Starého zákona. V Knihe prísloví stojí, že kto kope jamu, padne do nej, a podobne hovoria aj žalmy."
+   },
+   {
+    "title": "Jama ako pasca",
+    "text": "Za obrazom je jama na lov zveri, prikrytá vetvami. Kto ju chystal pre iného, mohol sa do nej nepozorne chytiť sám."
+   },
+   {
+    "title": "Spravodlivosť",
+    "text": "Príslovie vyjadruje dôveru, že zlo sa vráti tomu, kto ho strojí. V slovenčine patrí k najznámejším porekadlám."
+   }
+  ],
+  "today": "Dnes to hovoríme, keď sa niekomu jeho zlý úmysel vráti.",
+  "examples": [
+   "Chcel ho očierniť a sám prišiel o miesto. Kto druhému jamu kope…",
+   "Pamätaj: kto druhému jamu kope, sám do nej padne."
+  ],
+  "quiz": {
+   "question": "V ktorej biblickej knihe nájdeme túto myšlienku?",
+   "choices": [
+    "V Knihe prísloví",
+    "V Knihe Rút",
+    "V Skutkoch apoštolov"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-kovacova-kobyla-chodi-bosa",
+  "expression": "Kováčova kobyla chodí bosá",
+  "meaning": "Remeselník či odborník zanedbáva doma to, čo robí pre iných.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Remeselná tradícia",
+  "hook": "Prečo by práve kováčova kobyla chodila bez podkov?",
+  "story": [
+   {
+    "title": "Kováč a podkovy",
+    "text": "Dedinský kováč kul podkovy a podkúval kone celej obce. Patril k najdôležitejším remeselníkom na vidieku."
+   },
+   {
+    "title": "Vlastná kobyla",
+    "text": "Pre samú prácu pre iných nemal kedy podkuť vlastného koňa. Jeho kobyla tak chodila bosá, teda nepodkutá."
+   },
+   {
+    "title": "Všade rovnako",
+    "text": "Porekadlo platí o krajčíroch v roztrhaných šatách aj o počítačových odborníkoch s pokazeným počítačom."
+   }
+  ],
+  "today": "Dnes to hovoríme o odborníkoch, ktorí nemajú čas na seba.",
+  "examples": [
+   "Je to elektrikár, ale doma mu nesvieti polovica svetiel. Kováčova kobyla chodí bosá.",
+   "Kaderníčka s neupravenými vlasmi? Kováčova kobyla chodí bosá."
+  ],
+  "quiz": {
+   "question": "Čo znamená, že kobyla chodí bosá?",
+   "choices": [
+    "Je chorá",
+    "Nie je podkutá",
+    "Nemá sedlo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-hadzat-hrach-na-stenu",
+  "expression": "Hádzať hrach na stenu",
+  "meaning": "Márne niekomu niečo vysvetľovať.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ľudová reč",
+  "hook": "Čo urobí hrach, keď ho hodíte na stenu?",
+  "story": [
+   {
+    "title": "Hrach",
+    "text": "Suchý hrach patril k základným potravinám slovenskej kuchyne. Jeho guľaté zrnká sú tvrdé a hladké."
+   },
+   {
+    "title": "Odrazí sa",
+    "text": "Keď hrach hodíte na stenu, neprilepí sa. Odrazí sa a rozkotúľa po zemi, akoby ste nič neurobili."
+   },
+   {
+    "title": "Hluché uši",
+    "text": "Rovnako márne sú slová, ktoré na niekoho nezaberú. Rovnaký obraz pozná aj čeština a poľština."
+   }
+  ],
+  "today": "Dnes to hovoríme, keď niekto nepočúva rady ani napomenutia.",
+  "examples": [
+   "Hovoriť mu o zdravej strave je ako hádzať hrach na stenu.",
+   "Vysvetľovala som to triede, ale bolo to ako hrach na stenu hádzať."
+  ],
+  "quiz": {
+   "question": "Prečo sa hrach na stene neudrží?",
+   "choices": [
+    "Je príliš ťažký",
+    "Je tvrdý a hladký, odrazí sa",
+    "Stena je mokrá"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-sedliacky-rozum",
+  "expression": "Sedliacky rozum",
+  "meaning": "Zdravý rozum, praktický úsudok bez učenosti.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vidiecka tradícia",
+  "hook": "Prečo by mal mať práve sedliak najzdravší rozum?",
+  "story": [
+   {
+    "title": "Sedliak",
+    "text": "Sedliak bol roľník, ktorý obrábal pôdu. Väčšina obyvateľov Slovenska žila po stáročia na vidieku a živila sa poľnohospodárstvom."
+   },
+   {
+    "title": "Skúsenosť namiesto kníh",
+    "text": "Sedliak nemal vzdelanie z univerzít, ale musel vedieť, kedy siať, ako sa postarať o dobytok a ako prežiť zimu. Jeho úsudok sa opieral o skúsenosť."
+   },
+   {
+    "title": "Proti učenosti",
+    "text": "Sedliacky rozum sa často stavia proti učeným rečiam. Hovorí sa: na to netreba diplom, stačí sedliacky rozum."
+   }
+  ],
+  "today": "Dnes sa ním myslí jednoduchý praktický úsudok.",
+  "examples": [
+   "Na to netreba štúdie, stačí sedliacky rozum.",
+   "Sedliacky rozum mi hovorí, že to nevyjde."
+  ],
+  "quiz": {
+   "question": "O čo sa opieral sedliacky rozum?",
+   "choices": [
+    "O skúsenosť",
+    "O latinské knihy",
+    "O úradné príkazy"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-tahat-za-nitky",
+  "expression": "Ťahať za nitky",
+  "meaning": "Tajne riadiť udalosti či ľudí z pozadia.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Bábkové divadlo",
+  "hook": "Kto drží nitky, keď bábka tancuje?",
+  "story": [
+   {
+    "title": "Marioneta",
+    "text": "Marioneta je bábka, ktorú bábkoherec ovláda zhora pomocou nití alebo drôtov. Divák vidí pohyb bábky, ale nie ruku, ktorá ju vedie."
+   },
+   {
+    "title": "Kočovní bábkari",
+    "text": "Kočovní bábkari s marionetami putovali po mestách a dedinách strednej Európy vrátane Slovenska. Ich predstavenia poznali deti aj dospelí."
+   },
+   {
+    "title": "Moc z pozadia",
+    "text": "Kto ťahá za nitky, ovláda iných tak, že to nie je vidieť. Obraz sa ujal v politike aj v podnikaní."
+   }
+  ],
+  "today": "Dnes to hovoríme o skrytých mocných, ktorí riadia dianie zo zákulisia.",
+  "examples": [
+   "Za nitky v tej strane ťahá niekto iný než predseda.",
+   "Všetci vedia, kto v rodine ťahá za nitky."
+  ],
+  "quiz": {
+   "question": "Ako sa ovláda marioneta?",
+   "choices": [
+    "Nitkami zhora",
+    "Rukou zvnútra",
+    "Paličkou zospodu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-robit-zo-seba-sasa",
+  "expression": "Robiť zo seba šaša",
+  "meaning": "Správať sa smiešne, zosmiešňovať sa.",
+  "level": 1,
+  "theme": "court",
+  "era": "Panovnícke dvory",
+  "hook": "Kto bol šašo na panovníckom dvore?",
+  "story": [
+   {
+    "title": "Dvorný šašo",
+    "text": "Na európskych panovníckych dvoroch pôsobili šašovia, ktorí mali zabávať panovníka a jeho hostí. Nosili pestré šaty a čiapky so zvončekmi."
+   },
+   {
+    "title": "Smiech a pravda",
+    "text": "Šašo si mohol dovoliť žartovať aj o veciach, o ktorých iní mlčali. Jeho úlohou však bolo predovšetkým rozosmievať, aj na vlastný účet."
+   },
+   {
+    "title": "Dobrovoľne smiešny",
+    "text": "Kto robí zo seba šaša, dobrovoľne sa stavia do tejto role. Robiť šaša z niekoho iného zas znamená zosmiešňovať ho."
+   }
+  ],
+  "today": "Dnes to hovoríme o niekom, kto sa správa smiešne alebo dovolí, aby sa mu iní smiali.",
+  "examples": [
+   "Nerob zo seba šaša a sadni si.",
+   "Nedovolím, aby zo mňa robili šaša."
+  ],
+  "quiz": {
+   "question": "Čo nosievali dvorní šašovia na hlave?",
+   "choices": [
+    "Korunu",
+    "Prilbu",
+    "Čiapky so zvončekmi"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-trafit-do-cierneho",
+  "expression": "Trafiť do čierneho",
+  "meaning": "Presne vystihnúť podstatu, dokonale odhadnúť.",
+  "level": 1,
+  "theme": "war",
+  "era": "Strelecká tradícia",
+  "hook": "Prečo je stred terča čierny?",
+  "story": [
+   {
+    "title": "Terč",
+    "text": "Na streleckom terči býva stred vyznačený čiernou plochou. Zásah do nej prináša najviac bodov."
+   },
+   {
+    "title": "Výcvik a zábava",
+    "text": "Streľba do terča bola po stáročia súčasťou vojenského výcviku aj obľúbenou súťažou mestských strelcov."
+   },
+   {
+    "title": "Presne do stredu",
+    "text": "Kto trafí do čierneho, zasiahne presne cieľ. Dnes to platí o poznámkach, darčekoch aj odhadoch."
+   }
+  ],
+  "today": "Dnes to hovoríme o presnej poznámke či dokonale zvolenom riešení.",
+  "examples": [
+   "Tvoja poznámka trafila do čierneho.",
+   "S týmto darčekom si trafil do čierneho."
+  ],
+  "quiz": {
+   "question": "Čo prináša zásah do čierneho stredu terča?",
+   "choices": [
+    "Diskvalifikáciu",
+    "Opakovanie výstrelu",
+    "Najviac bodov"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-postavit-na-pranier",
+  "expression": "Postaviť na pranier",
+  "meaning": "Verejne niekoho odsúdiť a zahanbiť.",
+  "level": 2,
+  "theme": "court",
+  "era": "Staré súdnictvo",
+  "hook": "Čo je klietka hanby v Levoči?",
+  "story": [
+   {
+    "title": "Pranier",
+    "text": "Pranier bol stĺp alebo zariadenie na námestí, kde vystavovali odsúdených na posmech. Trest mal predovšetkým zahanbiť."
+   },
+   {
+    "title": "Levočská klietka",
+    "text": "Na námestí v Levoči dodnes stojí renesančná klietka hanby. Zatvárali do nej previnilcov, aby ich videlo celé mesto."
+   },
+   {
+    "title": "Moderný pranier",
+    "text": "Dnes na pranier stavajú noviny, televízia a sociálne siete. Výraz často naznačuje, že verejné zahanbenie je krutý trest."
+   }
+  ],
+  "today": "Dnes to hovoríme, keď niekoho verejne odsudzujú a zahanbujú.",
+  "examples": [
+   "Médiá ho postavili na pranier skôr, než sa vec vyšetrila.",
+   "Nechcem nikoho stavať na pranier, ale toto sa nesmie opakovať."
+  ],
+  "quiz": {
+   "question": "V ktorom meste stojí známa klietka hanby?",
+   "choices": [
+    "V Nitre",
+    "V Komárne",
+    "V Levoči"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-mat-niekoho-na-muske",
+  "expression": "Mať niekoho na muške",
+  "meaning": "Sledovať niekoho s úmyslom zasiahnuť ho; mať ho vyhliadnutého.",
+  "level": 2,
+  "theme": "war",
+  "era": "Doba strelných zbraní",
+  "hook": "Aká muška sedí na hlavni pušky?",
+  "story": [
+   {
+    "title": "Nie hmyz",
+    "text": "Muška v tomto výraze nie je hmyz. Je to malý hrot na konci hlavne pušky alebo pištole, ktorý slúži na mierenie."
+   },
+   {
+    "title": "Mierenie",
+    "text": "Strelec zarovná mušku so zárezom hľadí a s cieľom. Keď má cieľ na muške, stačí stlačiť spúšť."
+   },
+   {
+    "title": "Vybraný terč",
+    "text": "Kto má niekoho na muške, pozorne ho sleduje a čaká na príležitosť. Výraz používame o úradoch, kritikoch aj konkurentoch."
+   }
+  ],
+  "today": "Dnes to hovoríme, keď je niekto pod drobnohľadom a hrozí mu útok či postih.",
+  "examples": [
+   "Daňový úrad má tú firmu na muške.",
+   "Novinári majú ministra na muške už mesiace."
+  ],
+  "quiz": {
+   "question": "Čo je muška v tomto výraze?",
+   "choices": [
+    "Hmyz na terči",
+    "Mieridlo na konci hlavne",
+    "Druh náboja"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-ako-v-kocurkove",
+  "expression": "Ako v Kocúrkove",
+  "meaning": "O pomeroch plných maloobčianskej obmedzenosti a absurdít.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1830",
+  "hook": "Kde leží Kocúrkovo a prečo sa mu smejeme?",
+  "story": [
+   {
+    "title": "Chalupkova veselohra",
+    "text": "Kocúrkovo je vymyslené mestečko z veselohry Jána Chalupku Kocúrkovo alebo Len aby sme v hanbe nezostali z roku 1830."
+   },
+   {
+    "title": "Satira",
+    "text": "Hra sa vysmieva malomeštiakom, ktorí sa naháňajú za zdaním, módou a cudzími vzormi. Patrí k základom slovenskej divadelnej komédie."
+   },
+   {
+    "title": "Kocúrkovo všade",
+    "text": "Názov hry zľudovel. Kocúrkovom dnes nazývame úrad, obec či inštitúciu, kde sa deje niečo smiešne a obmedzené."
+   }
+  ],
+  "today": "Dnes to hovoríme o absurdných pomeroch, najmä na úradoch a v malých komunitách.",
+  "examples": [
+   "Na tom úrade je to ako v Kocúrkove.",
+   "Celé to rokovanie bolo jedno veľké Kocúrkovo."
+  ],
+  "quiz": {
+   "question": "Kto napísal veselohru Kocúrkovo?",
+   "choices": [
+    "Jozef Gregor Tajovský",
+    "Ján Palárik",
+    "Ján Chalupka"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-sypat-si-popol-na-hlavu",
+  "expression": "Sypať si popol na hlavu",
+  "meaning": "Kajať sa, verejne priznávať vinu.",
+  "level": 2,
+  "theme": "church",
+  "era": "Starý zákon",
+  "hook": "Prečo si ľudia sypali na hlavu popol?",
+  "story": [
+   {
+    "title": "Znak smútku",
+    "text": "V Starom zákone si ľudia na znak žiaľu a pokánia sypali na hlavu prach a popol. Aj Jób sa na konci svojho príbehu kajá v prachu a popole."
+   },
+   {
+    "title": "Popolcová streda",
+    "text": "Kresťania si na začiatku pôstu pripomínajú pominuteľnosť a pokánie. Na Popolcovú stredu im kňaz robí popolom znamenie na čele alebo ho sype na hlavu."
+   },
+   {
+    "title": "Verejná ľútosť",
+    "text": "Výraz prešiel do bežnej reči. Kto si sype popol na hlavu, priznáva chybu, niekedy úprimne, inokedy len na oko."
+   }
+  ],
+  "today": "Dnes to hovoríme o verejnom priznaní viny, často s nádychom irónie.",
+  "examples": [
+   "Tréner si po prehre sypal popol na hlavu.",
+   "Nemusíš si sypať popol na hlavu, stáva sa to."
+  ],
+  "quiz": {
+   "question": "Kedy kresťania dostávajú znamenie popolom?",
+   "choices": [
+    "Na Popolcovú stredu",
+    "Na Veľkú noc",
+    "Na Vianoce"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-zo-psa-slanina-nebude",
+  "expression": "Zo psa slanina nebude",
+  "meaning": "Z niekoho zlého či neschopného nikdy nebude nič dobré.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Ľudová múdrosť",
+  "hook": "Prečo slanina nikdy nebude zo psa?",
+  "story": [
+   {
+    "title": "Slanina",
+    "text": "Slanina bola na slovenskom vidieku vzácnou zásobou. Získavala sa z ošípaných, ktoré sa chovali celý rok a zabíjali na zabíjačke."
+   },
+   {
+    "title": "Nesprávne zviera",
+    "text": "Pes sa choval na stráženie dvora, nie na mäso. Nech by bol akokoľvek tučný, slaninu z neho nikto nečakal."
+   },
+   {
+    "title": "Povaha sa nezmení",
+    "text": "Príslovie hovorí o ľuďoch, ktorí sa nezmenia. Kto je od prírody neschopný alebo nepoctivý, z toho dobrý človek nebude."
+   }
+  ],
+  "today": "Dnes ho používame s rezignáciou o niekom, od koho už nič dobré nečakáme.",
+  "examples": [
+   "Dávali mu šancu za šancou, ale zo psa slanina nebude.",
+   "Nechaj ho tak, zo psa slanina nebude."
+  ],
+  "quiz": {
+   "question": "Z ktorého zvieraťa sa získavala slanina?",
+   "choices": [
+    "Z ošípanej",
+    "Z ovce",
+    "Z kozy"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-hodit-niekomu-rukavicu",
+  "expression": "Hodiť niekomu rukavicu",
+  "meaning": "Vyzvať niekoho na súboj či súťaž.",
+  "level": 2,
+  "theme": "war",
+  "era": "Stredovek",
+  "hook": "Prečo rytier hádzal rukavicu pred súpera?",
+  "story": [
+   {
+    "title": "Rytierska výzva",
+    "text": "Medzi stredovekými rytiermi bola rukavica osobným znakom. Hodiť ju pred súpera znamenalo verejne ho vyzvať na súboj."
+   },
+   {
+    "title": "Zdvihnúť rukavicu",
+    "text": "Kto rukavicu zdvihol, výzvu prijal. Preto dodnes hovoríme aj o zdvihnutí rukavice."
+   },
+   {
+    "title": "Moderné súboje",
+    "text": "Dnes rukavicu hádžu politici, športovci a firmy. Meče už nepotrebujú, výzva však ostala."
+   }
+  ],
+  "today": "Dnes to hovoríme o otvorenej výzve na súťaž či spor.",
+  "examples": [
+   "Opozícia hodila vláde rukavicu.",
+   "Konkurencia zdvihla rukavicu a znížila ceny."
+  ],
+  "quiz": {
+   "question": "Čo znamenalo rukavicu zdvihnúť?",
+   "choices": [
+    "Vzdať sa",
+    "Prijať výzvu",
+    "Prosiť o milosť"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-kut-zelezo-kym-je-horuce",
+  "expression": "Kuť železo, kým je horúce",
+  "meaning": "Využiť priaznivú chvíľu, kým trvá.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Kováčske remeslo",
+  "hook": "Prečo kováč nemôže čakať?",
+  "story": [
+   {
+    "title": "Kováčska vyhňa",
+    "text": "Kováč rozžeravil železo vo vyhni. Len rozpálené železo je dosť poddajné, aby sa dalo kladivom tvarovať na nákove."
+   },
+   {
+    "title": "Chvíľa na prácu",
+    "text": "Keď železo vychladne, stvrdne a ďalšie údery ho môžu poškodiť. Kováč musí kuť rýchlo, kým je kov horúci."
+   },
+   {
+    "title": "Príležitosť",
+    "text": "Z kováčskej skúsenosti sa zrodilo porekadlo o príležitosti. Rovnakú múdrosť poznajú mnohé európske jazyky."
+   }
+  ],
+  "today": "Dnes to hovoríme, keď treba rýchlo využiť dobrú chvíľu.",
+  "examples": [
+   "Ponuka je dobrá, kuj železo, kým je horúce.",
+   "Tím kul železo, kým bolo horúce, a pridal druhý gól."
+  ],
+  "quiz": {
+   "question": "Prečo musí kováč kuť rýchlo?",
+   "choices": [
+    "Kladivo sa rýchlo opotrebuje",
+    "Vychladnuté železo stvrdne",
+    "Vyhňa zhasne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-dostat-sa-pod-cepiec",
+  "expression": "Dostať sa pod čepiec",
+  "meaning": "Vydať sa (o žene).",
+  "level": 2,
+  "theme": "farm",
+  "era": "Ľudová svadba",
+  "hook": "Čo dostávala nevesta na hlavu na konci svadby?",
+  "story": [
+   {
+    "title": "Parta a čepiec",
+    "text": "Slobodné dievčatá nosili na hlave partu alebo venček a vlasy mali zapletené. Vydatá žena si vlasy zakrývala čepcom."
+   },
+   {
+    "title": "Čepčenie",
+    "text": "Vrcholom ľudovej svadby bolo čepčenie. Ženy neveste sňali partu, upravili jej vlasy a nasadili čepiec, znak nového stavu."
+   },
+   {
+    "title": "Živá tradícia",
+    "text": "Na mnohých miestach Slovenska sa čepčenie dodnes dodržiava ako súčasť svadby. Výraz preto znie prirodzene aj dnes."
+   }
+  ],
+  "today": "Dnes to hovoríme o žene, ktorá sa vydala.",
+  "examples": [
+   "Najmladšia dcéra sa konečne dostala pod čepiec.",
+   "Mama by ju rada videla pod čepcom."
+  ],
+  "quiz": {
+   "question": "Čo neveste pri čepčení sňali?",
+   "choices": [
+    "Partu",
+    "Šatku",
+    "Náušnice"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-zlomit-nad-niekym-palicu",
+  "expression": "Zlomiť nad niekým palicu",
+  "meaning": "Odsúdiť niekoho, stratiť v neho dôveru.",
+  "level": 3,
+  "theme": "court",
+  "era": "Stredoveké súdnictvo",
+  "hook": "Prečo sudca lámal palicu nad odsúdeným?",
+  "story": [
+   {
+    "title": "Sudcovská palica",
+    "text": "V stredovekom a ranonovovekom súdnictve strednej Európy bola palica znakom sudcovskej moci. Sudca ju držal pri vynášaní rozsudku."
+   },
+   {
+    "title": "Gesto bez návratu",
+    "text": "Po vynesení rozsudku smrti sudca palicu zlomil a hodil ju pred odsúdeného. Znamenalo to, že jeho život prepadol."
+   },
+   {
+    "title": "Predčasný súd",
+    "text": "Dnes palicu lámeme nad tými, ktorých odpisujeme. Často zaznie upozornenie: ešte nad ním nelámme palicu."
+   }
+  ],
+  "today": "Dnes to hovoríme, keď niekoho predčasne odsúdime alebo odpíšeme.",
+  "examples": [
+   "Nad tým hráčom by som ešte palicu nelámal.",
+   "Rodičia nad ním zlomili palicu príliš skoro."
+  ],
+  "quiz": {
+   "question": "Kedy sudca palicu lámal?",
+   "choices": [
+    "Pri korunovácii",
+    "Po vynesení rozsudku smrti",
+    "Na začiatku pojednávania"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-mat-nieco-na-rovasi",
+  "expression": "Mať niečo na rováši",
+  "meaning": "Mať na svedomí nejaký priestupok, za ktorý sa bude účtovať.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Stredovek a novovek",
+  "hook": "Čo je rováš a prečo sa naň zapisujú hriechy?",
+  "story": [
+   {
+    "title": "Drevená účtovná kniha",
+    "text": "Rováš bola drevená palička, do ktorej sa vyrezávali zárezy. Slúžila na zaznamenávanie dlhov a dodávok tam, kde sa nepísalo."
+   },
+   {
+    "title": "Dve polovice",
+    "text": "Často sa palička rozštiepila pozdĺžne a každá strana si nechala jednu polovicu. Pri vyrovnaní sa obe priložili k sebe a zárezy museli sedieť."
+   },
+   {
+    "title": "Dlhy svedomia",
+    "text": "Z účtovníctva prešiel rováš do mravnej reči. Kto má niečo na rováši, má záznam, ktorý mu raz niekto spočíta."
+   }
+  ],
+  "today": "Dnes to hovoríme o človeku, ktorý má za sebou nejaký priestupok.",
+  "examples": [
+   "Ten chalan má na rováši už pár rozbitých okien.",
+   "Vláda má na rováši niekoľko nesplnených sľubov."
+  ],
+  "quiz": {
+   "question": "Čo sa do rováša zaznamenávalo?",
+   "choices": [
+    "Modlitby",
+    "Mená svätých",
+    "Dlhy a dodávky"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-prist-na-bubon",
+  "expression": "Prísť na bubon",
+  "meaning": "Schudobnieť, prísť o majetok.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Verejné dražby",
+  "hook": "Prečo bubeník ohlasoval niečí krach?",
+  "story": [
+   {
+    "title": "Dražba",
+    "text": "Majetok dlžníkov sa kedysi predával na verejnej dražbe. Aby sa o nej dozvedeli záujemcovia, obecný bubeník ju vybubnoval po meste či dedine."
+   },
+   {
+    "title": "Hanba",
+    "text": "Bubnovanie všetkým oznámilo, že sa niečí majetok bude predávať. Kto prišiel na bubon, prišiel o majetok a jeho nešťastie poznala celá obec."
+   },
+   {
+    "title": "Dodnes",
+    "text": "Obecní bubeníci zmizli, ale výraz ostal. Na bubon dnes prichádzajú firmy, kluby aj jednotlivci."
+   }
+  ],
+  "today": "Dnes to hovoríme o každom, kto skrachoval a prišiel o majetok.",
+  "examples": [
+   "Pre dlhy prišiel celý gazdovský dvor na bubon.",
+   "Ak to pôjde takto ďalej, prídeme na bubon."
+  ],
+  "quiz": {
+   "question": "Kto ohlasoval dražbu?",
+   "choices": [
+    "Nočný strážnik",
+    "Kostolník",
+    "Obecný bubeník"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "sk-salamunske-riesenie",
+  "expression": "Šalamúnske riešenie",
+  "meaning": "Dôvtipné riešenie sporu; často aj riešenie, ktoré šikovne obíde problém.",
+  "level": 3,
+  "theme": "court",
+  "era": "Starý zákon",
+  "hook": "Ako kráľ Šalamún zistil, ktorá žena je matkou?",
+  "story": [
+   {
+    "title": "Dve ženy",
+    "text": "V Prvej knihe kráľov prídu pred kráľa Šalamúna dve ženy. Obe tvrdia, že sú matkou toho istého dieťaťa."
+   },
+   {
+    "title": "Meč",
+    "text": "Šalamún prikáže dieťa rozťať a dať každej polovicu. Jedna žena súhlasí, druhá prosí, aby dieťa radšej dostala súperka. Kráľ v nej spozná pravú matku."
+   },
+   {
+    "title": "Múdrosť i kľučka",
+    "text": "Šalamúnske riešenie najprv označovalo múdry súd. Dnes sa výraz používa aj ironicky o riešení, ktoré sa problému šikovne vyhne."
+   }
+  ],
+  "today": "Dnes to hovoríme o dôvtipnom východisku, niekedy s iróniou.",
+  "examples": [
+   "Rozdelili si funkcie napoly, šalamúnske riešenie.",
+   "Hľadali šalamúnske riešenie, aby nikto nestratil tvár."
+  ],
+  "quiz": {
+   "question": "Čo prikázal Šalamún urobiť s dieťaťom?",
+   "choices": [
+    "Poslať ho do chrámu",
+    "Rozťať ho a rozdeliť",
+    "Dať ho tretej žene"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-vypit-kalich-horkosti-az-do-dna",
+  "expression": "Vypiť kalich horkosti až do dna",
+  "meaning": "Pretrpieť nešťastie či utrpenie až do konca.",
+  "level": 3,
+  "theme": "church",
+  "era": "Biblia",
+  "hook": "Aký kalich prosil Ježiš, aby ho minul?",
+  "story": [
+   {
+    "title": "Getsemanská záhrada",
+    "text": "V Matúšovom evanjeliu sa Ježiš v noci pred zatknutím modlí: Otče môj, ak je to možné, nech ma minie tento kalich. Kalich tu znamená utrpenie, ktoré ho čaká."
+   },
+   {
+    "title": "Až do dna",
+    "text": "Starý zákon pozná aj obraz kalicha Božieho hnevu, ktorý treba vypiť až do dna, napríklad u proroka Izaiáša. Výraz čerpá z týchto biblických obrazov."
+   },
+   {
+    "title": "V živote",
+    "text": "Kalich horkosti vypije človek, ktorý musí prejsť sklamaním, stratou či ponížením bez úniku."
+   }
+  ],
+  "today": "Dnes to hovoríme o niekom, kto musí zniesť utrpenie či sklamanie do posledného.",
+  "examples": [
+   "Mužstvo vypilo kalich horkosti až do dna, keď prehralo aj posledný zápas.",
+   "Po rozvode vypila kalich horkosti až do dna."
+  ],
+  "quiz": {
+   "question": "Kde sa Ježiš modlí, aby ho minul kalich?",
+   "choices": [
+    "Na hore Tábor",
+    "V Getsemanskej záhrade",
+    "V jeruzalemskom chráme"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-hrat-prim",
+  "expression": "Hrať prím",
+  "meaning": "Mať hlavné slovo, viesť.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Hudobná tradícia",
+  "hook": "Kto v ľudovej hudbe hrá prím?",
+  "story": [
+   {
+    "title": "Prvý hlas",
+    "text": "Prím je prvý, najvyšší hlas v hudobnom súbore, typicky prvé husle. Slovo pochádza z latinského primus, prvý."
+   },
+   {
+    "title": "Primáš",
+    "text": "Primáš v ľudovej hudbe vedie muzikantov, udáva tempo a hrá melódiu. Ostatní sa riadia podľa neho."
+   },
+   {
+    "title": "V spoločnosti",
+    "text": "Kto hrá prím, udáva tón aj mimo hudby: vo firme, v rodine či v športe."
+   }
+  ],
+  "today": "Dnes to hovoríme o tom, kto vedie a ostatní sa podľa neho riadia.",
+  "examples": [
+   "V triede hrá prím Peter.",
+   "Na trhu s autami hrajú prím veľké koncerny."
+  ],
+  "quiz": {
+   "question": "Ako sa volá vedúci huslista ľudovej hudby?",
+   "choices": [
+    "Primáš",
+    "Basista",
+    "Cimbalista"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-byt-na-indexe",
+  "expression": "Byť na indexe",
+  "meaning": "Byť zakázaný, nežiaduci.",
+  "level": 3,
+  "theme": "church",
+  "era": "1559–1966",
+  "hook": "Ktoré knihy nesmel katolík čítať?",
+  "story": [
+   {
+    "title": "Zoznam zakázaných kníh",
+    "text": "V roku 1559 vyšiel prvý pápežský Index zakázaných kníh. Katolíci knihy z neho nesmeli čítať, predávať ani prechovávať."
+   },
+   {
+    "title": "Štyri storočia",
+    "text": "Zoznam sa opakovane dopĺňal a ocitli sa na ňom diela mnohých filozofov, vedcov i spisovateľov. Zrušený bol až v roku 1966."
+   },
+   {
+    "title": "Nežiaduci dnes",
+    "text": "Výraz žije ďalej. Na indexe sa ocitajú knihy, mená, témy či ľudia, ktorých niekto zakázal alebo vytlačil na okraj."
+   }
+  ],
+  "today": "Dnes to hovoríme o čomkoľvek, čo je zakázané alebo neoficiálne nežiaduce.",
+  "examples": [
+   "Za normalizácie bol ten spisovateľ na indexe.",
+   "U nás doma je mobil pri stole na indexe."
+  ],
+  "quiz": {
+   "question": "Kedy bol Index zakázaných kníh zrušený?",
+   "choices": [
+    "1966",
+    "1789",
+    "1918"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-varit-pod-pokrievkou",
+  "expression": "Variť niečo pod pokrievkou",
+  "meaning": "Pripravovať niečo potajomky, mimo očí verejnosti.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Kuchynská skúsenosť",
+  "hook": "Čo sa skrýva pod pokrievkou hrnca?",
+  "story": [
+   {
+    "title": "Hrniec s pokrievkou",
+    "text": "Pokrievka zakrýva hrniec, aby jedlo rýchlejšie zovrelo a neunikala para. Kto do hrnca nevidí, nevie, čo sa v ňom varí."
+   },
+   {
+    "title": "Tajomstvo",
+    "text": "Z kuchyne sa obraz preniesol na tajné dohody a prípravy. Pod pokrievkou sa varí to, čo verejnosť nemá vidieť."
+   },
+   {
+    "title": "Kým nevykypí",
+    "text": "Obraz má aj pokračovanie: čo sa dlho varí pod pokrievkou, môže raz vykypieť. Tajnosti sa napokon často prevalia."
+   }
+  ],
+  "today": "Dnes to hovoríme o tajných rokovaniach a dohodách.",
+  "examples": [
+   "Dohoda sa varila pod pokrievkou niekoľko mesiacov.",
+   "Nemám rád, keď sa veci riešia pod pokrievkou."
+  ],
+  "quiz": {
+   "question": "Prečo sa hrniec prikrýva pokrievkou?",
+   "choices": [
+    "Aby sa jedlo ochladilo",
+    "Aby doň nepadal prach",
+    "Aby jedlo rýchlejšie zovrelo"
+   ],
+   "answer": 2
+  }
+ }
+]

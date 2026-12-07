@@ -1,0 +1,458 @@
+[
+ {
+  "id": "sl-s-trebuhom-za-kruhom",
+  "expression": "Iti s trebuhom za kruhom",
+  "meaning": "Oditi od doma, največkrat v tujino, da bi si zaslužili za preživetje.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Ljudski izrek",
+  "hook": "Zakaj gre trebuh pred človekom, ko ta odhaja z doma?",
+  "story": [
+   {"title": "Lačni trebuh vodi", "text": "Izrek je preprost in krut: ko doma ni kruha, človeka ne vodita ne glava ne srce, temveč lačen trebuh. Gre tja, kjer se da zaslužiti, pa naj bo še tako daleč."},
+   {"title": "Čez ocean", "text": "Konec 19. in v začetku 20. stoletja je na tisoče Slovencev odšlo v Ameriko, v rudnike in tovarne. Cleveland je tedaj postal eno največjih slovenskih mest zunaj domovine."},
+   {"title": "Aleksandrinke", "text": "Z Goriškega so v drugi polovici 19. stoletja v Egipt odhajala dekleta in žene, ki so v Aleksandriji in Kairu služile kot dojilje, varuške in kuharice. Tudi aleksandrinke so šle s trebuhom za kruhom."}
+  ],
+  "today": "Danes tako rečemo vsakomur, ki zaradi dela odide v tujino, naj bo to gradbinec v Avstriji ali zdravnica na Irskem.",
+  "examples": ["Pol vasi je po vojni šlo s trebuhom za kruhom v Nemčijo.", "Ni hotel oditi, a ga je pot s trebuhom za kruhom pripeljala vse do Kanade."],
+  "quiz": {"question": "Kam so odhajale aleksandrinke?",
+           "choices": ["V Ameriko", "V Egipt", "V Avstralijo"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-kupiti-macka-v-zaklju",
+  "expression": "Kupiti mačka v žaklju",
+  "meaning": "Kupiti kaj, ne da bi prej videli, kaj kupujemo; nasesti pri kupčiji.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Stari sejmi",
+  "hook": "Kaj je kupec pričakoval v vreči, ki je mijavkala?",
+  "story": [
+   {"title": "Pujsek v vreči", "text": "Na starih sejmih so kmetje mlade pujske in zajce pogosto prinašali v vrečah. Kupec je moral zaupati, da v žaklju res tiči to, kar je plačal."},
+   {"title": "Prevara", "text": "Razlaga, ki se je ohranila v več evropskih jezikih, pravi, da so goljufi v vrečo namesto pujska stlačili mačko. Kdor žaklja ni odprl na sejmu, je doma doživel grenko presenečenje."},
+   {"title": "Skupna podoba", "text": "Enako pravijo Nemci in Hrvati, kar kaže, kako razširjena je bila ta sejemska zvijača. Nauk je ostal isti: preden plačaš, poglej v vrečo."}
+  ],
+  "today": "Mačka v žaklju kupimo ob vsakem nakupu na slepo, od rabljenega avtomobila do stanovanja, ki ga nismo šli pogledat.",
+  "examples": ["Prek spleta je kupil kolo brez fotografij in res kupil mačka v žaklju.", "Raje si stanovanje oglej sam, da ne boš kupil mačka v žaklju."],
+  "quiz": {"question": "Kaj je kupec mislil, da kupuje?",
+           "choices": ["Psa", "Kokoš", "Mladega pujska"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-umiti-si-roke",
+  "expression": "Umiti si roke",
+  "meaning": "Odkloniti vsako odgovornost za kaj.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. stoletje",
+  "hook": "Kdo si je prvi umil roke pred razjarjeno množico?",
+  "story": [
+   {"title": "Pred upraviteljem", "text": "Matejev evangelij pripoveduje, da je rimski upravitelj Poncij Pilat videl, kako množica zahteva Jezusovo smrt in da se pripravlja nemir."},
+   {"title": "Voda in besede", "text": "Vzel je vodo, si pred ljudstvom umil roke in rekel, da je nedolžen pri krvi tega pravičnega. Nato je Jezusa vseeno izročil, da ga križajo."},
+   {"title": "Kretnja, ki obsoja", "text": "Umivanje rok je bilo znano znamenje očiščenja, a v tem prizoru je postalo podoba strahopetnosti. Kdor si umije roke, pusti, da se krivica zgodi brez njega."}
+  ],
+  "today": "Danes si roke umije politik, šef ali sosed, ki noče prevzeti odgovornosti za posledice.",
+  "examples": ["Ko je projekt propadel, si je direktor lepo umil roke.", "Ne moreš si kar umiti rok, saj si podpisal pogodbo."],
+  "quiz": {"question": "Kdo si je v evangeliju umil roke?",
+           "choices": ["Poncij Pilat", "Kralj Herod", "Veliki duhovnik Kajfa"],
+           "answer": 0}
+ },
+ {
+  "id": "sl-pasti-na-plodna-tla",
+  "expression": "Pasti na plodna tla",
+  "meaning": "Biti dobro sprejet, obroditi sad (o besedah, nasvetih, zamislih).",
+  "level": 1,
+  "theme": "church",
+  "era": "1. stoletje",
+  "hook": "Kaj ima sejalec opraviti z dobro sprejetim nasvetom?",
+  "story": [
+   {"title": "Prilika o sejalcu", "text": "V evangelijih Jezus pripoveduje o sejalcu. Nekaj semena pade na pot in ga pozobljejo ptice, nekaj na kamnita tla, kjer se posuši, nekaj med trnje, ki ga zaduši."},
+   {"title": "Dobra zemlja", "text": "Le seme, ki pade na dobro zemljo, obrodi, tudi trideset-, šestdeset- in stokratno. Jezus sam razloži, da je seme beseda, zemlja pa srce tistega, ki jo sliši."},
+   {"title": "Z njive v govor", "text": "Kmečki poslušalec je podobo razumel brez razlage. Tako je prilika postala vsakdanji izraz za nasvet ali zamisel, ki se prime in obrodi."}
+  ],
+  "today": "Na plodna tla danes padejo predlogi, opozorila in nasveti, ki jih kdo zares vzame k srcu.",
+  "examples": ["Učiteljeve besede so pri dijakih padle na plodna tla.", "Njegova zamisel o zadrugi je v vasi padla na plodna tla."],
+  "quiz": {"question": "Iz katere svetopisemske zgodbe izvira izraz?",
+           "choices": ["Iz zgodbe o Noetu", "Iz prilike o sejalcu", "Iz prilike o izgubljenem sinu"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-od-poncija-do-pilata",
+  "expression": "Hoditi od Poncija do Pilata",
+  "meaning": "Brez uspeha hoditi od urada do urada, od enega človeka do drugega.",
+  "level": 1,
+  "theme": "church",
+  "era": "Novi zakon",
+  "hook": "Koliko ljudi je v resnici skritih v Ponciju in Pilatu?",
+  "story": [
+   {"title": "Sem ter tja", "text": "Lukov evangelij pripoveduje, da je Pilat Jezusa, ko je izvedel, da je Galilejec, poslal h kralju Herodu. Herod ga je zasmehoval in ga poslal nazaj k Pilatu."},
+   {"title": "Šala v imenu", "text": "Poncij Pilat je ena sama oseba: Poncij je rodbinsko ime, Pilat vzdevek. Izraz pa ga razcepi na dva, kot bi šlo za dve pisarni, med katerima nekdo brezupno hodi."},
+   {"title": "Ime iz veroizpovedi", "text": "Pilatovo ime so verniki slišali v veroizpovedi in pasijonu, zato je bilo vsem domače. Tako se je rodila podoba človeka, ki ga pošiljajo sem in tja."}
+  ],
+  "today": "Od Poncija do Pilata danes hodimo predvsem po uradih, ko nas vsako okence pošlje k drugemu.",
+  "examples": ["Tri tedne sem hodil od Poncija do Pilata, da sem dobil eno samo potrdilo.", "Na zavarovalnici so ga pošiljali od Poncija do Pilata."],
+  "quiz": {"question": "Koliko oseb je v resnici skritih v izrazu?",
+           "choices": ["Dve", "Tri", "Ena"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-mlatiti-prazno-slamo",
+  "expression": "Mlatiti prazno slamo",
+  "meaning": "Govoriti veliko, a brez vsebine; truditi se zaman.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kmečka doba",
+  "hook": "Zakaj je mlatenje slame brez zrnja čista izguba časa?",
+  "story": [
+   {"title": "Cepci na podu", "text": "Preden so prišle mlatilnice, so kmetje žito mlatili ročno, s cepci na skednju ali podu. Enakomerni udarci so iz klasja izbijali zrnje."},
+   {"title": "Kar ostane", "text": "Ko je bilo zrnje izbito, je ostala prazna slama. Kdor bi jo mlatil še naprej, bi se potil in ropotal enako kot prej, zrna pa ne bi dobil nobenega."},
+   {"title": "S skednja v govor", "text": "Podoba je zlahka prešla na besede. Govornik, ki veliko udriha, pa nič ne pove, mlati prazno slamo."}
+  ],
+  "today": "Tako danes rečemo dolgim sestankom, praznim govorom in prepirom, ki se vrtijo v krogu.",
+  "examples": ["Na seji so dve uri mlatili prazno slamo in nič sklenili.", "Nehaj mlatiti prazno slamo in povej, kaj predlagaš."],
+  "quiz": {"question": "Kaj ostane v prazni slami po mlatenju?",
+           "choices": ["Polno zrnja", "Nič zrnja", "Moka"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-kot-macka-okoli-vrele-kase",
+  "expression": "Hoditi kot mačka okoli vrele kaše",
+  "meaning": "Izogibati se bistvu, oklevati in ne povedati naravnost.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ljudsko izročilo",
+  "hook": "Zakaj mačka ne plane na kašo, ki jo tako mika?",
+  "story": [
+   {"title": "Lonec na ognjišču", "text": "Kaša je bila stoletja vsakdanja hrana na kmetih. Prosena ali ajdova je vrela v loncu in se nato počasi hladila v skledi."},
+   {"title": "Skušnjava in strah", "text": "Mačka jo voha in bi jo rada, a je prevroča. Zato hodi okrog sklede, se približa in umakne, dokler se kaša ne shladi."},
+   {"title": "Od mačke do človeka", "text": "Isto podobo poznajo Nemci in Hrvati, tako vsakdanji je bil ta prizor. V jeziku je mačka postala človek, ki si ne upa naravnost k stvari."}
+  ],
+  "today": "Okoli vrele kaše hodimo, ko se izogibamo neprijetni temi, na primer plači, ločitvi ali slabi novici.",
+  "examples": ["Ne hodi kot mačka okoli vrele kaše, povej, kaj se je zgodilo.", "Ves večer je hodil okoli vrele kaše, preden jo je zaprosil za roko."],
+  "quiz": {"question": "Zakaj mačka ne poje kaše takoj?",
+           "choices": ["Ker je prevroča", "Ker je ne mara", "Ker jo gospodar straži"],
+           "answer": 0}
+ },
+ {
+  "id": "sl-ni-vreden-pocenega-grosa",
+  "expression": "Ni vreden počenega groša",
+  "meaning": "Je brez vsake vrednosti.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Srednji vek",
+  "hook": "Kakšen kovanec je bil groš in zakaj ravno počen?",
+  "story": [
+   {"title": "Debeli denar", "text": "Ime groš izhaja iz latinskega denarius grossus, debeli denar. Tako so v srednjem veku imenovali večje srebrnike, ki so nadomestili drobne, tanke novce."},
+   {"title": "Po vsej Srednji Evropi", "text": "Praški groš, kovan od leta 1300, je krožil daleč naokrog. Beseda se je ohranila v mnogih jezikih, pri nas tudi kot ime za drobiž sploh."},
+   {"title": "Počen novec", "text": "Groš ni bil nikoli bogastvo, počen pa sploh ni bil več za nikamor. Kdor ni vreden niti tega, je na samem dnu."}
+  ],
+  "today": "Rečemo ga o pokvarjeni stvari, prazni obljubi ali človeku, ki mu ne zaupamo niti malo.",
+  "examples": ["Ta stari pralni stroj ni vreden počenega groša.", "Njegove obljube niso vredne počenega groša."],
+  "quiz": {"question": "Kaj pomeni latinski izvor besede groš?",
+           "choices": ["Zlati novec", "Kraljev novec", "Debeli denar"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-imeti-maslo-na-glavi",
+  "expression": "Imeti maslo na glavi",
+  "meaning": "Imeti slabo vest, biti sam kriv česa in zato ne smeti soditi drugih.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Ljudski pregovor",
+  "hook": "Zakaj se človek z maslom na glavi ogiba sonca?",
+  "story": [
+   {"title": "Ves pregovor", "text": "Izraz je skrajšan pregovor: kdor ima maslo na glavi, naj ne hodi na sonce. Na soncu bi se maslo stopilo in steklo po obrazu, pa bi vsi videli, kaj skriva."},
+   {"title": "Srednjeevropska podoba", "text": "Enako rečejo Nemci, Čehi, Hrvati in Madžari. Podoba je skupna Srednji Evropi in je med sosednjimi jeziki potovala stoletja."},
+   {"title": "Kdo naj molči", "text": "Pomen je moralen: kdor ima sam kaj na vesti, naj se ne postavlja na ogled in naj ne kaže s prstom na druge, sicer bo njegova krivda prišla na dan."}
+  ],
+  "today": "Danes tako rečemo o kom, ki kritizira druge, čeprav je sam zakrivil podobno ali še huje.",
+  "examples": ["Najbolj glasno je obsojal podkupovanje, sam pa ima maslo na glavi.", "Tiho bodi, saj imaš tudi ti maslo na glavi."],
+  "quiz": {"question": "Kam po pregovoru ne sme človek z maslom na glavi?",
+           "choices": ["V cerkev", "Na sonce", "Na sejem"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-biti-pod-copato",
+  "expression": "Biti pod copato",
+  "meaning": "O možu: biti podrejen ženi in jo ubogati v vsem.",
+  "level": 2,
+  "theme": "court",
+  "era": "Novi vek",
+  "hook": "Kako je lahko copata znamenje oblasti v hiši?",
+  "story": [
+   {"title": "Čevelj in oblast", "text": "Čevelj je bil v starih pravnih navadah znamenje posesti in oblasti. Že Knjiga o Ruti pripoveduje, da je v Izraelu pri prenosu pravice eden sezul čevelj in ga dal drugemu."},
+   {"title": "Poročna navada", "text": "Pripovedujejo o srednjeevropski navadi, po kateri bo v zakonu gospodaril tisti, ki pri poroki prvi stopi drugemu na nogo. Nevesta, ki je bila hitrejša, je imela moža pod nogo."},
+   {"title": "Domača copata", "text": "Ko so domače copate postale del meščanske hiše, je podoba dobila šaljivo obliko: mož, ki ga žena drži pod copato. Enako pravijo Nemci in Hrvati."}
+  ],
+  "today": "Danes to rečemo napol za šalo, napol zares, kadar se zdi, da o vsem v hiši odloča žena.",
+  "examples": ["Brez ženinega dovoljenja ne gre niti na pivo, pravi pod copato je.", "Prijatelji ga zbadajo, da je pod copato, on pa se samo smeje."],
+  "quiz": {"question": "Kaj je bil čevelj v starih pravnih navadah?",
+           "choices": ["Darilo za god", "Znamenje žalovanja", "Znamenje posesti in oblasti"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-dati-kosarico",
+  "expression": "Dati komu košarico",
+  "meaning": "Zavrniti snubca ali povabilo, odkloniti koga.",
+  "level": 2,
+  "theme": "court",
+  "era": "Srednji vek",
+  "hook": "Kako lahko pletena košara zavrne zaljubljenca?",
+  "story": [
+   {"title": "Snubec pod oknom", "text": "Izraz je k nam prišel iz nemščine. Razlage se navezujejo na srednjeveške zgodbe o snubcih, ki so jih dekleta v košari vlekla k svojemu oknu."},
+   {"title": "Vergil v košari", "text": "Najbolj znana je srednjeveška legenda o pesniku Vergilu: gospa, ki jo je snubil, ga je v košari potegnila do polovice zidu in ga tam pustila viseti, v posmeh vsemu mestu."},
+   {"title": "Košara brez dna", "text": "Druga razlaga pravi, da je dekle nezaželenemu snubcu dalo košaro brez dna. Katera razlaga drži, ni gotovo, pomen pa je že stoletja jasen."}
+  ],
+  "today": "Košarico danes dobi vsak, ki ga kdo zavrne, pa naj gre za ples, zmenek ali poslovno ponudbo.",
+  "examples": ["Povabil jo je na ples, a mu je dala košarico.", "Podjetje je dobilo košarico od največjega kupca."],
+  "quiz": {"question": "Katerega pesnika je legenda pustila viseti v košari?",
+           "choices": ["Vergila", "Danteja", "Petrarko"],
+           "answer": 0}
+ },
+ {
+  "id": "sl-nositi-zvonec",
+  "expression": "Nositi zvonec",
+  "meaning": "Biti vodja, imeti glavno besedo.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Pastirska doba",
+  "hook": "Zakaj ima glavno besedo tisti, ki nosi zvonec?",
+  "story": [
+   {"title": "Na paši", "text": "Pastirji so v čredi eni od živali, navadno najbolj izkušeni ovci, kozi ali kravi, obesili zvonec. Po njegovem zvoku so vedeli, kje se čreda pase."},
+   {"title": "Za zvoncem", "text": "Druge živali so sledile tisti z zvoncem, zato je bila ta v resnici vodnica črede. Kamor je šla ona, je šla vsa čreda."},
+   {"title": "S paše v hišo", "text": "S pašnika se je podoba preselila v hišo, vas in pisarno. Zvonec nosi tisti, ki odloča in za katerim gredo drugi."}
+  ],
+  "today": "Danes zvonec nosi šef, vodja skupine ali tisti v družini, ki ima zadnjo besedo.",
+  "examples": ["Pri njih doma zvonec nosi babica.", "V razredu že od prvega dne zvonec nosi Maja."],
+  "quiz": {"question": "Zakaj so pastirji živali obesili zvonec?",
+           "choices": ["Za okras ob prazniku", "Da so slišali, kje je čreda", "Da bi odganjal muhe"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-iti-na-limanice",
+  "expression": "Iti na limanice",
+  "meaning": "Nasesti, pustiti se ujeti v past ali prevaro.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Ptičarstvo",
+  "hook": "Kaj so bile limanice in zakaj so nanje sedali ptiči?",
+  "story": [
+   {"title": "Lepljive šibe", "text": "Limanice so šibe ali paličice, namazane z lepljivim ptičjim limom. Ptičarji so jih nastavljali v grmovje in na drevje, kjer so ptiči radi posedali."},
+   {"title": "Ptičji lim", "text": "Lim so delali iz rastlin, med drugim iz jagod bele omele. Ptič, ki je sedel na tako šibo, se je prilepil in ni mogel več odleteti."},
+   {"title": "Stara past", "text": "Lov z limom so poznali že v antiki in se je ohranil še dolgo. Izraz pa je že zdavnaj preletel na ljudi, ki sedejo na lepe besede."}
+  ],
+  "today": "Na limanice gremo goljufom po telefonu, lažnim nagradnim igram in obljubam, ki so prelepe, da bi bile resnične.",
+  "examples": ["Babica je šla na limanice lažnemu vnuku po telefonu.", "Ne hodi na limanice vsakemu oglasu, ki obljublja hiter zaslužek."],
+  "quiz": {"question": "Iz česa so med drugim delali ptičji lim?",
+           "choices": ["Iz smrekove smole", "Iz medu", "Iz jagod bele omele"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-mesati-strene",
+  "expression": "Mešati komu štrene",
+  "meaning": "Kvariti komu načrte, povzročati zmedo.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kmečka doba",
+  "hook": "Kaj je štrena in zakaj se je ne sme zmešati?",
+  "story": [
+   {"title": "Preja na motovilu", "text": "Štrena je povesmo preje, navite na motovilo. V kmečkih hišah so ženske pozimi predle lan in volno, nato pa prejo navijale v štrene."},
+   {"title": "Vozel na vozlu", "text": "Če se štrena zmeša, se niti zapletejo in razpletanje traja ure. Kdor je komu zmešal štrene, mu je uničil dneve potrpežljivega dela."},
+   {"title": "Beseda in podoba", "text": "Beseda štrena je prišla iz nemške Strähne, podoba pa je domača, iz sveta kolovratov in preje. Danes nam štrene mešajo ljudje, okoliščine in vreme."}
+  ],
+  "today": "Rečemo ga, ko nam kdo nepričakovano prekriža načrte, pa naj bo to šef, sosed ali dež.",
+  "examples": ["Dež nam je pošteno zmešal štrene pri poroki na prostem.", "Nehaj mi mešati štrene, vse imam že dogovorjeno."],
+  "quiz": {"question": "Kaj je štrena?",
+           "choices": ["Vrsta kruha", "Povesmo preje", "Del pluga"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-ustreliti-kozla",
+  "expression": "Ustreliti kozla",
+  "meaning": "Narediti nerodno, smešno napako.",
+  "level": 2,
+  "theme": "war",
+  "era": "Novi vek",
+  "hook": "Zakaj strelec, ki največ zgreši, dobi kozla?",
+  "story": [
+   {"title": "Strelske prireditve", "text": "V nemških deželah so mesta in strelske družbe že od poznega srednjega veka prirejale strelska tekmovanja z nagradami za najboljše."},
+   {"title": "Tolažilna nagrada", "text": "Najbolj razširjena razlaga pravi, da je najslabši strelec za posmeh dobil kozla. Jezikoslovci omenjajo tudi druge razlage, a ta je najpogostejša."},
+   {"title": "Pot k nam", "text": "Izraz je k nam prišel iz nemškega einen Bock schießen. Udomačil se je tudi v madžarščini, kjer rečejo bakot lő."}
+  ],
+  "today": "Kozla ustrelimo na izpitu, v službi ali v družbi, ko izrečemo ali storimo kaj zelo nerodnega.",
+  "examples": ["Na razgovoru sem ustrelil kozla, ko sem zamenjal ime podjetja.", "Novinar je ustrelil kozla in ministra poimenoval po predhodniku."],
+  "quiz": {"question": "Kdo je po najpogostejši razlagi dobil kozla?",
+           "choices": ["Zmagovalec", "Sodnik", "Najslabši strelec"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-gresni-kozel",
+  "expression": "Grešni kozel",
+  "meaning": "Kdor nedolžen nosi krivdo za druge.",
+  "level": 2,
+  "theme": "church",
+  "era": "Stara zaveza",
+  "hook": "Zakaj so v puščavo pognali kozla, obloženega z grehi?",
+  "story": [
+   {"title": "Dan sprave", "text": "Tretja Mojzesova knjiga opisuje obred velikega dne sprave. Veliki duhovnik je vzel dva kozla in z žrebom določil, kateri bo darovan in kateri izpuščen."},
+   {"title": "Grehi na glavi", "text": "Na glavo drugega kozla je položil roke in nanj izpovedal grehe vsega ljudstva. Nato so ga odgnali v puščavo, da jih je odnesel s seboj."},
+   {"title": "Od obreda do krivice", "text": "Obred naj bi ljudstvo očistil. V govoru pa se je pomen obrnil: grešni kozel je danes nekdo, ki ga po krivici obtožijo, da bi se drugi oprali."}
+  ],
+  "today": "Grešnega kozla iščejo trenerji po porazu, vlade v krizi in sodelavci, ko gre kaj narobe.",
+  "examples": ["Za izgubo so naredili grešnega kozla iz najmlajšega uslužbenca.", "Vratar je postal grešni kozel, čeprav je igrala slabo vsa ekipa."],
+  "quiz": {"question": "Kam so odgnali kozla z grehi ljudstva?",
+           "choices": ["V puščavo", "V reko", "Na goro"],
+           "answer": 0}
+ },
+ {
+  "id": "sl-deseti-brat",
+  "expression": "Biti deseti brat",
+  "meaning": "Biti brez doma in prostora, potepati se po svetu; biti odveč.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Ljudsko verovanje",
+  "hook": "Zakaj je moral deseti sin zapustiti dom?",
+  "story": [
+   {"title": "Verovanje", "text": "Po starem ljudskem verovanju na Slovenskem je moral deseti sin v družini, ko je odrasel, zapustiti dom in iti po svetu. Doma zanj ni bilo prostora."},
+   {"title": "Prvi roman", "text": "Josip Jurčič je po tem verovanju naslovil Desetega brata, ki je izšel leta 1866 in velja za prvi slovenski roman. Deseti brat Martinek Spak v njem tava po svetu kot skrivnosten potepuh."},
+   {"title": "Iz knjige v jezik", "text": "Jurčičev roman je podobo utrdil v jeziku. Deseti brat je postal vsak, ki nima stalnega mesta, je odveč ali tava brez cilja."}
+  ],
+  "today": "Kot deseti brat se danes počuti tisti, ki ga družba odrine ali ki nikjer ne najde svojega kraja.",
+  "examples": ["Na družinskih srečanjih se počuti kot deseti brat.", "Po selitvi je dve leti živel kot deseti brat, od sobe do sobe."],
+  "quiz": {"question": "Kdo je napisal roman Deseti brat?",
+           "choices": ["Ivan Cankar", "Fran Levstik", "Josip Jurčič"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-jernejeva-pravica",
+  "expression": "Jernejeva pravica",
+  "meaning": "Pravica, ki jo kdo zaman išče pri oblasteh in je nihče ne prizna.",
+  "level": 3,
+  "theme": "court",
+  "era": "1907",
+  "hook": "Kam vse je hlapec Jernej nesel svojo pravico?",
+  "story": [
+   {"title": "Štirideset let dela", "text": "Ivan Cankar je leta 1907 izdal povest Hlapec Jernej in njegova pravica. Jernej je štirideset let delal na Sitarjevi domačiji, po gospodarjevi smrti pa ga mladi gospodar spodi."},
+   {"title": "Vse do cesarja", "text": "Jernej verjame, da je hiša tudi njegova, saj jo je gradil s svojim delom. Pravico išče pri županu, pri sodniku, v Ljubljani in na Dunaju, kjer hoče do cesarja, a ga povsod zavrnejo."},
+   {"title": "Ogenj", "text": "Na koncu zažge domačijo, kmetje pa ga vržejo v ogenj. Njegova pravica je odtlej v slovenščini ime za pravico, ki jo vsi preslišijo."}
+  ],
+  "today": "O Jernejevi pravici govorimo, ko kdo hodi od urada do urada in povsod naleti na gluha ušesa.",
+  "examples": ["Delavci brez plač iščejo Jernejevo pravico že tretje leto.", "Njegova pritožba je ostala Jernejeva pravica."],
+  "quiz": {"question": "Kdo je napisal povest o hlapcu Jerneju?",
+           "choices": ["Ivan Cankar", "Prežihov Voranc", "France Prešeren"],
+           "answer": 0}
+ },
+ {
+  "id": "sl-figa-v-zepu",
+  "expression": "Kazati figo v žepu",
+  "meaning": "Na skrivaj nasprotovati, na glas pa ubogati ali molčati.",
+  "level": 3,
+  "theme": "court",
+  "era": "Stara kretnja",
+  "hook": "Zakaj figa v žepu nikogar ne užali?",
+  "story": [
+   {"title": "Stara kretnja", "text": "Figa, palec med kazalcem in sredincem, je zelo stara kretnja. V antiki so jo poznali kot znamenje, ki odganja uroke, pozneje je postala žaljivka in posmeh."},
+   {"title": "Skrita v žepu", "text": "Kdor figo naredi v žepu, jo sicer pokaže, a je nihče ne vidi. Užitek upora ostane zaseben, nevarnosti pa ni nobene."},
+   {"title": "Slovenska drža", "text": "V slovenskem javnem govoru se izraz pogosto rabi za držo tistih, ki so se oblasti na skrivaj upirali, na glas pa niso rekli ničesar."}
+  ],
+  "today": "O figi v žepu govorimo, kadar kdo na sestanku prikimava, za vrati pa se pritožuje.",
+  "examples": ["Na sestanku je vse odobril, v žepu pa kazal figo.", "S figo v žepu se nobena reč ne spremeni."],
+  "quiz": {"question": "Čemu je figa služila v antiki?",
+           "choices": ["Za štetje", "Za odganjanje urokov", "Za pozdrav"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-priti-na-zeleno-vejo",
+  "expression": "Ne priti na zeleno vejo",
+  "meaning": "Ne uspeti, ne doseči blagostanja.",
+  "level": 3,
+  "theme": "court",
+  "era": "Srednji vek",
+  "hook": "Kaj ima zelena veja opraviti z lastništvom zemlje?",
+  "story": [
+   {"title": "Pravni obred", "text": "V starem germanskem pravu so pri prenosu zemljišča novemu lastniku izročili zeleno vejo in kos ruše z njegove zemlje. Veja in ruša sta pomenili posest."},
+   {"title": "Biti posestnik", "text": "Kdor je dobil zeleno vejo, je postal posestnik in imel svojo zemljo. Kdor nanjo ni prišel, je ostal brez nje in brez trdne prihodnosti."},
+   {"title": "Pot v slovenščino", "text": "Izraz je k nam prišel iz nemščine, kjer pravijo auf keinen grünen Zweig kommen. Tudi pri nas ga največkrat rabimo z nikalnico."}
+  ],
+  "today": "Na zeleno vejo ne pride podjetnik, ki mu nič ne uspe, ali kdor se kljub trudu ne izvleče iz težav.",
+  "examples": ["S tako slabim gospodarjenjem ne bodo nikoli prišli na zeleno vejo.", "Trudi se že leta, pa nikakor ne pride na zeleno vejo."],
+  "quiz": {"question": "Kaj je zelena veja pomenila v starem pravu?",
+           "choices": ["Mir med sosedi", "Posest zemlje", "Konec žalovanja"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-priti-na-psa",
+  "expression": "Priti na psa",
+  "meaning": "Obubožati, propasti.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Novi vek",
+  "hook": "Zakaj je propad, ko pridemo na psa?",
+  "story": [
+   {"title": "Dve razlagi", "text": "Izraz ima dvojnika v nemškem auf den Hund kommen. Od kod točno izhaja, jezikoslovci niso enotni, zato krožita dve glavni razlagi."},
+   {"title": "Pasja vprega", "text": "Po prvi je bil pes zadnja vprežna žival revežev. Kdor je imel prej konja, nato vola, na koncu pa le še psa, ki je vlekel voziček, je zares propadel."},
+   {"title": "Pes na dnu skrinje", "text": "Po drugi so na dno denarnih skrinj risali ali rezljali psa, ki naj bi varoval denar. Kdor je prišel do psa, je izpraznil skrinjo do dna."}
+  ],
+  "today": "Na psa pride, kdor izgubi premoženje, pa tudi stara hiša ali podjetje, ki razpada.",
+  "examples": ["Po stečaju je čisto prišel na psa.", "Nekoč ponosna gostilna je prišla na psa."],
+  "quiz": {"question": "Kje naj bi bil po eni od razlag narisan pes?",
+           "choices": ["Na vratih gostilne", "Na dnu denarne skrinje", "Na vozu"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-kot-bi-ga-picila-tarantela",
+  "expression": "Kot bi ga pičila tarantela",
+  "meaning": "Nenadoma, nemirno poskočiti ali divje vzrojiti.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Novi vek",
+  "hook": "Kako se je strupen pajek spremenil v ples?",
+  "story": [
+   {"title": "Pajek iz Taranta", "text": "Tarantela je ime dobila po mestu Taranto v Apuliji na jugu Italije. Tam so stoletja verjeli, da pik tega pajka povzroči nenavadno bolezen."},
+   {"title": "Ples zoper strup", "text": "Pičeni naj bi postali nemirni in otožni. Zdravili so jih z glasbo in vročičnim plesom, ki je trajal ure, tudi dneve; temu pojavu pravijo tarantizem."},
+   {"title": "Od plesa do besede", "text": "Iz tega izročila se je razvil živahni ljudski ples tarantela. V jeziku pa je ostal človek, ki poskoči, kot bi ga pičil strupen pajek."}
+  ],
+  "today": "Tako rečemo, ko kdo nenadoma skoči s stola, steče iz sobe ali divje vzroji.",
+  "examples": ["Ko je zaslišal novico, je skočil pokonci, kot bi ga pičila tarantela.", "Kaj pa tebe je pičila tarantela, da tako kričiš?"],
+  "quiz": {"question": "Po katerem mestu se imenuje tarantela?",
+           "choices": ["Po Neaplju", "Po Bariju", "Po Tarantu"],
+           "answer": 2}
+ },
+ {
+  "id": "sl-danes-hozana-jutri-krizaj-ga",
+  "expression": "Danes hozana, jutri križaj ga",
+  "meaning": "O nestalnosti množice, ki danes slavi, jutri pa obsoja.",
+  "level": 3,
+  "theme": "church",
+  "era": "Novi zakon",
+  "hook": "Kako se v nekaj dneh vzklik slave spremeni v obsodbo?",
+  "story": [
+   {"title": "Prihod v Jeruzalem", "text": "Evangeliji pripovedujejo, da je množica Jezusa ob prihodu v Jeruzalem pozdravljala z vzklikom hozana ter mu na pot razgrinjala oblačila in veje."},
+   {"title": "Pred Pilatom", "text": "Le nekaj dni pozneje je množica pred Pilatom kričala križaj ga. Cerkev se teh dogodkov spominja v velikem tednu, od cvetne nedelje do velikega petka."},
+   {"title": "Ljudski nauk", "text": "Pregovor je oba prizora strnil v en sam stavek. Postal je opomin, kako hitro se obrne javno mnenje in kako malo velja slava."}
+  ],
+  "today": "Rečemo ga, ko navijači, volivci ali mediji včerajšnjega junaka danes zmerjajo.",
+  "examples": ["Po porazu je trener spoznal, kaj pomeni danes hozana, jutri križaj ga.", "V politiki velja: danes hozana, jutri križaj ga."],
+  "quiz": {"question": "Kdaj se Cerkev spominja vzklikov hozana?",
+           "choices": ["Na binkošti", "Na cvetno nedeljo", "Na veliko noč"],
+           "answer": 1}
+ },
+ {
+  "id": "sl-pirova-zmaga",
+  "expression": "Pirova zmaga",
+  "meaning": "Zmaga, ki zmagovalca stane toliko, da je skoraj enaka porazu.",
+  "level": 3,
+  "theme": "war",
+  "era": "3. stoletje pr. n. št.",
+  "hook": "Katera zmaga je bila tako draga, da je kralj obupal?",
+  "story": [
+   {"title": "Kralj iz Epira", "text": "Pir, kralj Epira, je prišel na pomoč grškemu mestu Tarent in se spopadel z Rimljani. Leta 280 in 279 pr. n. št. jih je premagal pri Herakleji in Askulu."},
+   {"title": "Prevelika cena", "text": "Plutarh pripoveduje, da je po drugi bitki nekomu, ki mu je čestital, odvrnil: „Če Rimljane premagamo še v eni bitki, bomo popolnoma uničeni.“ Izgubil je velik del vojske in najboljše poveljnike."},
+   {"title": "Lekcija", "text": "Rimljani so izgube hitro nadomestili, Pir pa ni imel od kod. Zato pirova zmaga pomeni uspeh, ki zmagovalca izčrpa bolj kot poraz."}
+  ],
+  "today": "Pirova zmaga je pravda, dobljena za ceno vseh prihrankov, ali prevzem, ki kupca spravi na kolena.",
+  "examples": ["Volitve so dobili, a je bila to pirova zmaga, saj je stranka razpadla.", "Sodni spor je dobil, a stroški so iz zmage naredili pirovo zmago."],
+  "quiz": {"question": "Proti komu se je bojeval kralj Pir?",
+           "choices": ["Proti Perzijcem", "Proti Kartažanom", "Proti Rimljanom"],
+           "answer": 2}
+ }
+]

@@ -1,0 +1,890 @@
+[
+ {
+  "id": "it-fare-un-quarantotto",
+  "expression": "Fare un quarantotto",
+  "meaning": "Provocare una grande confusione, un putiferio.",
+  "level": 1,
+  "theme": "war",
+  "era": "1848",
+  "hook": "Perché un numero è diventato sinonimo di caos?",
+  "story": [
+   {
+    "title": "L'anno delle rivoluzioni",
+    "text": "Nel 1848 l'Europa fu scossa da una serie di insurrezioni. In Italia la scintilla partì da Palermo a gennaio; poi vennero le Cinque giornate di Milano e la prima guerra d'indipendenza."
+   },
+   {
+    "title": "Barricate e governi in fuga",
+    "text": "In pochi mesi caddero governi, si concessero costituzioni, si combatté nelle strade. Fu un anno di speranze e di disordine come pochi altri."
+   },
+   {
+    "title": "Un anno diventato parola",
+    "text": "Il ricordo di quel tumulto rimase così vivo che «quarantotto» passò a indicare qualsiasi scompiglio. Da qui anche «mandare a carte quarantotto», cioè mandare all'aria."
+   }
+  ],
+  "today": "Si dice di una lite, di un trambusto o di un gran disordine, anche domestico.",
+  "examples": [
+   "Quando ha scoperto il graffio sulla macchina, ha fatto un quarantotto.",
+   "In ufficio è successo un quarantotto per un errore nelle buste paga."
+  ],
+  "quiz": {
+   "question": "A quale anno allude l'espressione?",
+   "choices": [
+    "Al 1948",
+    "Al 1848",
+    "Al 1648"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-essere-al-verde",
+  "expression": "Essere al verde",
+  "meaning": "Essere senza soldi.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Età moderna",
+  "hook": "Perché il verde è il colore delle tasche vuote?",
+  "story": [
+   {
+    "title": "Candele colorate",
+    "text": "Secondo la spiegazione più accreditata, un tempo si usavano candele con la parte inferiore tinta di verde. Servivano fra l'altro a misurare il tempo concesso nelle aste e in altre occasioni pubbliche."
+   },
+   {
+    "title": "Quando la fiamma arriva al fondo",
+    "text": "Finché la candela bruciava si poteva offrire o trattare; quando la fiamma raggiungeva il verde, il tempo era scaduto. Essere al verde significava essere arrivati alla fine."
+   },
+   {
+    "title": "La fine delle risorse",
+    "text": "Dalla candela consumata si passò al denaro esaurito. Circolano anche altre ipotesi, ma questa è quella che i dizionari citano più spesso."
+   }
+  ],
+  "today": "Si usa per chi è rimasto senza un soldo, spesso in modo temporaneo.",
+  "examples": [
+   "Non posso venire al cinema, sono al verde fino allo stipendio.",
+   "Dopo le vacanze siamo rimasti tutti al verde."
+  ],
+  "quiz": {
+   "question": "Che cosa era tinto di verde, secondo la spiegazione più diffusa?",
+   "choices": [
+    "Le monete di rame",
+    "I banchi dei mercanti",
+    "Il fondo delle candele"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-piantare-in-asso",
+  "expression": "Piantare in asso",
+  "meaning": "Abbandonare qualcuno all'improvviso, lasciarlo solo.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Mito greco",
+  "hook": "Che cosa c'entra un'isola greca con chi viene abbandonato?",
+  "story": [
+   {
+    "title": "Arianna e Teseo",
+    "text": "Nel mito greco, Arianna aiuta Teseo a uscire dal labirinto del Minotauro grazie al suo filo, e parte con lui da Creta."
+   },
+   {
+    "title": "Sola sull'isola",
+    "text": "Durante il viaggio per mare, Teseo la lascia addormentata sull'isola di Nasso e riprende il largo senza di lei. L'abbandono di Arianna è diventato un tema celebre della poesia e della pittura."
+   },
+   {
+    "title": "Da Nasso ad asso",
+    "text": "Secondo una spiegazione diffusa, «piantare in Nasso» si sarebbe trasformato in «piantare in asso». Altri pensano invece all'asso delle carte, lasciato solo sul tavolo: la questione resta aperta."
+   }
+  ],
+  "today": "Si dice quando qualcuno se ne va lasciando l'altro nei guai, senza preavviso.",
+  "examples": [
+   "Mi ha piantato in asso a metà del trasloco.",
+   "Il fornitore ci ha piantati in asso a una settimana dall'inaugurazione."
+  ],
+  "quiz": {
+   "question": "Su quale isola fu abbandonata Arianna?",
+   "choices": [
+    "Nasso",
+    "Creta",
+    "Rodi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-ogni-morte-di-papa",
+  "expression": "Ogni morte di papa",
+  "meaning": "Molto raramente.",
+  "level": 1,
+  "theme": "church",
+  "era": "Tradizione popolare",
+  "hook": "Ogni quanto muore un papa?",
+  "story": [
+   {
+    "title": "Un evento raro",
+    "text": "Il papa resta di norma in carica fino alla morte, e i pontificati durano spesso molti anni. La scomparsa di un pontefice e il conclave che ne segue sono quindi eventi poco frequenti."
+   },
+   {
+    "title": "Roma si ferma",
+    "text": "Ogni volta la cristianità intera seguiva il lutto, le esequie e l'elezione del successore. Erano fatti che segnavano un'epoca e si ricordavano a lungo."
+   },
+   {
+    "title": "La misura del raro",
+    "text": "Il popolo ne ha fatto un'unità di tempo: ciò che accade ogni morte di papa accade di rado, a intervalli lunghi e imprevedibili."
+   }
+  ],
+  "today": "Si usa per abitudini o eventi molto rari, spesso con un velo di rimprovero.",
+  "examples": [
+   "Mio fratello telefona ogni morte di papa.",
+   "In questo paese l'autobus passa ogni morte di papa."
+  ],
+  "quiz": {
+   "question": "Perché la morte di un papa è un evento raro?",
+   "choices": [
+    "Perché i papi sono eletti ogni cento anni",
+    "Perché il conclave si tiene solo nei giubilei",
+    "Perché di norma il papa regna a vita"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-come-il-cacio-sui-maccheroni",
+  "expression": "Come il cacio sui maccheroni",
+  "meaning": "Arrivare a proposito, nel momento più opportuno.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Trecento",
+  "hook": "Da quanto tempo il formaggio sta così bene sulla pasta?",
+  "story": [
+   {
+    "title": "Un abbinamento antico",
+    "text": "Pasta e formaggio grattugiato sono un connubio antichissimo della cucina italiana. Già nel Trecento i maccheroni si accompagnavano al cacio."
+   },
+   {
+    "title": "Il paese di Bengodi",
+    "text": "Nel Decameron, Boccaccio fa descrivere a Maso il paese di Bengodi: una montagna di parmigiano grattugiato, in cima alla quale si fanno maccheroni e ravioli, cotti in brodo di capponi e poi gettati giù."
+   },
+   {
+    "title": "L'accordo perfetto",
+    "text": "Il cacio che cade sui maccheroni è il simbolo di ciò che si sposa alla perfezione. Da lì l'espressione indica qualcosa che arriva proprio quando serve."
+   }
+  ],
+  "today": "Si dice di un aiuto, una notizia o una persona che capita al momento giusto.",
+  "examples": [
+   "Il tuo bonifico è arrivato come il cacio sui maccheroni.",
+   "Quella battuta è caduta come il cacio sui maccheroni."
+  ],
+  "quiz": {
+   "question": "In quale opera si descrive la montagna di parmigiano di Bengodi?",
+   "choices": [
+    "Nel Decameron",
+    "Nella Divina Commedia",
+    "Nei Promessi sposi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-fare-fiasco",
+  "expression": "Fare fiasco",
+  "meaning": "Fallire clamorosamente.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Origine incerta",
+  "hook": "Perché un fiasco di vino è diventato un fallimento?",
+  "story": [
+   {
+    "title": "Il fiasco",
+    "text": "Il fiasco è il recipiente di vetro dal collo lungo e dal ventre tondo, spesso rivestito di paglia, legato soprattutto al vino toscano."
+   },
+   {
+    "title": "Le ipotesi",
+    "text": "L'origine dell'espressione è incerta. Una spiegazione la lega ai vetrai: un pezzo pregiato venuto male veniva ridotto a semplice fiasco. Un'altra la collega al teatro, a un comico che non riusciva a far ridere con un fiasco in mano."
+   },
+   {
+    "title": "Una parola che viaggia",
+    "text": "Qualunque ne sia la fonte, «fare fiasco» si affermò nel linguaggio dello spettacolo per un insuccesso clamoroso, e il francese e altre lingue lo hanno poi preso in prestito."
+   }
+  ],
+  "today": "Si usa per spettacoli, progetti, esami o appuntamenti finiti male.",
+  "examples": [
+   "La prima dello spettacolo ha fatto fiasco.",
+   "Il suo tentativo di conquistarla è stato un fiasco completo."
+  ],
+  "quiz": {
+   "question": "Che cosa si sa con certezza sull'origine dell'espressione?",
+   "choices": [
+    "Che risale a un editto papale",
+    "Che è incerta e se ne danno più spiegazioni",
+    "Che nasce da una battaglia navale"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-tagliare-la-corda",
+  "expression": "Tagliare la corda",
+  "meaning": "Andarsene in fretta, scappare.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Età moderna",
+  "hook": "Quale corda si taglia quando si scappa?",
+  "story": [
+   {
+    "title": "Due immagini",
+    "text": "L'espressione è antica, ma la sua origine non è sicura. Le spiegazioni più citate sono due, ed entrambe parlano di fughe."
+   },
+   {
+    "title": "La nave che salpa",
+    "text": "Secondo la prima, una nave che doveva partire d'urgenza non perdeva tempo a salpare l'ancora: tagliava la gomena e prendeva il largo."
+   },
+   {
+    "title": "Il prigioniero legato",
+    "text": "Secondo l'altra, era il prigioniero a tagliare la fune che lo tratteneva per darsi alla fuga. In entrambi i casi, chi taglia la corda se ne va senza voltarsi."
+   }
+  ],
+  "today": "Si usa, in tono familiare, per chi se la svigna da un luogo o da un impegno.",
+  "examples": [
+   "Appena ha visto il capo, ha tagliato la corda.",
+   "Tagliamo la corda prima che inizino i discorsi."
+  ],
+  "quiz": {
+   "question": "Secondo una delle ipotesi, che cosa tagliava la nave in fuga?",
+   "choices": [
+    "La vela maestra",
+    "La gomena dell'ancora",
+    "Il timone"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fumata-bianca",
+  "expression": "Fumata bianca",
+  "meaning": "Accordo finalmente raggiunto, esito positivo dopo una lunga attesa.",
+  "level": 1,
+  "theme": "church",
+  "era": "Conclavi in Vaticano",
+  "hook": "Perché tutto il mondo guarda un comignolo in Vaticano?",
+  "story": [
+   {
+    "title": "Il conclave",
+    "text": "Alla morte o alle dimissioni di un papa, i cardinali elettori si riuniscono in conclave nella Cappella Sistina per eleggere il successore, con votazioni ripetute."
+   },
+   {
+    "title": "Le schede bruciate",
+    "text": "Dopo gli scrutini, le schede vengono bruciate in una stufa il cui comignolo è visibile da piazza San Pietro. Il fumo nero annuncia che il papa non è stato eletto, quello bianco che l'elezione è avvenuta."
+   },
+   {
+    "title": "Dal Vaticano alla politica",
+    "text": "Oggi si aggiungono sostanze per rendere i colori inequivocabili, e le campane suonano a festa. Il linguaggio comune ha adottato la fumata bianca per ogni accordo atteso a lungo."
+   }
+  ],
+  "today": "Si usa per trattative sindacali, politiche o familiari che arrivano finalmente a una conclusione.",
+  "examples": [
+   "Dopo tre notti di trattative, fumata bianca per il contratto dei metalmeccanici.",
+   "Sulla meta delle vacanze, in famiglia, ancora nessuna fumata bianca."
+  ],
+  "quiz": {
+   "question": "Che cosa annuncia il fumo nero?",
+   "choices": [
+    "Che il papa è stato eletto",
+    "Che il conclave è sospeso",
+    "Che il papa non è stato eletto"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-andare-a-canossa",
+  "expression": "Andare a Canossa",
+  "meaning": "Umiliarsi, riconoscere il proprio torto davanti a chi si era sfidato.",
+  "level": 2,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Chi aspettò tre giorni nel gelo davanti a un castello?",
+  "story": [
+   {
+    "title": "Lo scontro",
+    "text": "Nell'XI secolo, l'imperatore Enrico IV e papa Gregorio VII si scontrarono sul diritto di nominare i vescovi. Il papa arrivò a scomunicare l'imperatore."
+   },
+   {
+    "title": "Il castello di Matilde",
+    "text": "Nel gennaio 1077 Gregorio VII si trovava a Canossa, sull'Appennino reggiano, ospite della contessa Matilde. Enrico IV vi si presentò da penitente e attese tre giorni davanti alle mura, nel freddo, prima di essere ricevuto e assolto."
+   },
+   {
+    "title": "Un simbolo",
+    "text": "L'episodio divenne il simbolo della sottomissione del potere politico a quello religioso. Ancora oggi andare a Canossa significa piegarsi davanti all'avversario."
+   }
+  ],
+  "today": "Si dice di chi deve fare pubblica ammenda o rimangiarsi una posizione.",
+  "examples": [
+   "Dopo le critiche, il sindaco è dovuto andare a Canossa e chiedere scusa.",
+   "Non andrò a Canossa per un errore che non ho commesso."
+  ],
+  "quiz": {
+   "question": "Quale imperatore si umiliò a Canossa?",
+   "choices": [
+    "Enrico IV",
+    "Federico Barbarossa",
+    "Carlo Magno"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-fare-le-cose-alla-carlona",
+  "expression": "Fare le cose alla carlona",
+  "meaning": "Fare le cose in modo sbrigativo e trascurato.",
+  "level": 2,
+  "theme": "court",
+  "era": "Tardo Medioevo",
+  "hook": "Che cosa c'entra Carlo Magno con il lavoro fatto male?",
+  "story": [
+   {
+    "title": "Il re dei poemi",
+    "text": "Carlo Magno, re dei Franchi e imperatore, è il grande sovrano della tradizione cavalleresca, cantato nei poemi e nei cantari che circolavano anche in Italia."
+   },
+   {
+    "title": "Un vecchio bonario",
+    "text": "In molti di questi racconti, e poi nel poema giocoso di Pulci, l'imperatore appare anziano, semplice, alla buona, persino credulone, ben lontano dalla figura storica."
+   },
+   {
+    "title": "Alla maniera di Carlo",
+    "text": "Da quel ritratto popolare nacque «alla carlona», cioè alla buona, senza cura né precisione. Il nome dell'imperatore è diventato un avverbio della trascuratezza."
+   }
+  ],
+  "today": "Si usa per lavori, decisioni o progetti condotti con approssimazione.",
+  "examples": [
+   "Hanno ristrutturato il bagno alla carlona e ora perde.",
+   "Non preparare l'esame alla carlona."
+  ],
+  "quiz": {
+   "question": "A quale sovrano allude l'espressione?",
+   "choices": [
+    "Carlo V",
+    "Carlo Alberto",
+    "Carlo Magno"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-essere-un-azzeccagarbugli",
+  "expression": "Essere un azzeccagarbugli",
+  "meaning": "Essere un avvocato cavilloso e poco onesto, o chiunque si districhi fra i cavilli.",
+  "level": 2,
+  "theme": "court",
+  "era": "Ottocento",
+  "hook": "Da quale romanzo esce l'avvocato più famoso d'Italia?",
+  "story": [
+   {
+    "title": "Renzo cerca aiuto",
+    "text": "Nel terzo capitolo dei Promessi sposi, Renzo, a cui don Rodrigo ha impedito le nozze con Lucia, va a Lecco a consultare un avvocato soprannominato Azzecca-garbugli."
+   },
+   {
+    "title": "I quattro capponi",
+    "text": "Su consiglio di Agnese, gli porta in dono quattro capponi. L'avvocato, credendolo un bravo, gli spiega come aggirare le gride; ma quando sente il nome di don Rodrigo lo caccia e gli restituisce i polli."
+   },
+   {
+    "title": "Un nome parlante",
+    "text": "Azzeccare i garbugli significa venire a capo degli imbrogli, o crearli. Manzoni ne ha fatto un tipo eterno: il legale pronto a servire il potente."
+   }
+  ],
+  "today": "Si dice di avvocati di pochi scrupoli o di chi usa cavilli e sofismi per confondere.",
+  "examples": [
+   "Si è affidato a un azzeccagarbugli e ha perso la causa.",
+   "Non fare l'azzeccagarbugli con il regolamento condominiale."
+  ],
+  "quiz": {
+   "question": "Che cosa porta Renzo in dono all'avvocato?",
+   "choices": [
+    "Quattro capponi",
+    "Una botte di vino",
+    "Un sacco di farina"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-andare-in-brodo-di-giuggiole",
+  "expression": "Andare in brodo di giuggiole",
+  "meaning": "Provare un piacere intenso, andare in visibilio.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Antica deformazione",
+  "hook": "Che cos'è il brodo di giuggiole e perché fa sciogliere?",
+  "story": [
+   {
+    "title": "Le giuggiole",
+    "text": "Le giuggiole sono i frutti del giuggiolo, piccoli e dolci. Se ne ricavano sciroppi e liquori, e il loro nome evoca subito la dolcezza."
+   },
+   {
+    "title": "Una deformazione",
+    "text": "Secondo i dizionari, l'espressione deriva da una forma più antica, «andare in brodo di succiole». Le succiole erano castagne lessate, che cuocendo si disfano nel loro brodo."
+   },
+   {
+    "title": "Sciogliersi di piacere",
+    "text": "Chi va in brodo di giuggiole si scioglie di gioia come una castagna nell'acqua bollente. Il frutto dolce ha preso il posto della castagna, rendendo l'immagine ancora più zuccherosa."
+   }
+  ],
+  "today": "Si dice di chi gongola per un complimento, una lode o una gioia.",
+  "examples": [
+   "Quando la nipote le ha detto che cucina meglio di tutti, la nonna è andata in brodo di giuggiole.",
+   "Il professore va in brodo di giuggiole quando parli di Dante."
+  ],
+  "quiz": {
+   "question": "Che cosa erano le «succiole» della forma antica?",
+   "choices": [
+    "Caramelle al miele",
+    "Castagne lessate",
+    "Piccoli pesci di fiume"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-essere-ai-ferri-corti",
+  "expression": "Essere ai ferri corti",
+  "meaning": "Essere in aperto contrasto, ai limiti dello scontro.",
+  "level": 2,
+  "theme": "war",
+  "era": "Medioevo",
+  "hook": "Quali erano i ferri corti dei combattenti?",
+  "story": [
+   {
+    "title": "Armi lunghe e armi corte",
+    "text": "Nei combattimenti di un tempo, lo scontro cominciava spesso con le armi lunghe, come lance, picche o spade, che tenevano l'avversario a distanza."
+   },
+   {
+    "title": "Il corpo a corpo",
+    "text": "Quando le file si mescolavano e non c'era più spazio, si passava ai ferri corti: pugnali e daghe, adatti alla lotta ravvicinata. Era la fase più cruenta e decisiva."
+   },
+   {
+    "title": "La lite senza ritorno",
+    "text": "Essere ai ferri corti significa dunque essere arrivati allo scontro diretto, senza più spazio per la diplomazia."
+   }
+  ],
+  "today": "Si usa per rapporti tesi fra persone, partiti o istituzioni sull'orlo della rottura.",
+  "examples": [
+   "I due soci sono ai ferri corti da mesi.",
+   "Governo e sindacati sono ai ferri corti sulla riforma."
+  ],
+  "quiz": {
+   "question": "Che cosa erano i «ferri corti»?",
+   "choices": [
+    "Ferri di cavallo",
+    "Pugnali e daghe",
+    "Catene da prigione"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-cavallo-di-battaglia",
+  "expression": "Cavallo di battaglia",
+  "meaning": "Il pezzo forte, ciò che una persona sa fare meglio.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Medioevo",
+  "hook": "Perché gli attori hanno un cavallo di battaglia?",
+  "story": [
+   {
+    "title": "Il destriero",
+    "text": "Il cavaliere medievale possedeva più cavalli: per il viaggio, per il trasporto e, soprattutto, il destriero, robusto e addestrato, riservato al combattimento."
+   },
+   {
+    "title": "Il migliore della scuderia",
+    "text": "Il cavallo di battaglia era dunque il più forte e il più fidato, quello su cui si contava nel momento decisivo."
+   },
+   {
+    "title": "Dal campo al palcoscenico",
+    "text": "L'espressione è passata al teatro e alla musica per indicare il pezzo con cui un artista è sicuro di trionfare, e poi a ogni specialità personale."
+   }
+  ],
+  "today": "Si dice del numero più riuscito di un artista o dell'argomento preferito di chiunque.",
+  "examples": [
+   "Il tiramisù è il cavallo di battaglia di mia zia.",
+   "Il cantante ha chiuso il concerto con il suo cavallo di battaglia."
+  ],
+  "quiz": {
+   "question": "A che cosa era riservato il cavallo di battaglia?",
+   "choices": [
+    "Al traino dei carri",
+    "Alle parate di corte",
+    "Al combattimento"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-non-avere-ne-arte-ne-parte",
+  "expression": "Non avere né arte né parte",
+  "meaning": "Non avere un mestiere né mezzi, non contare nulla.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Medioevo comunale",
+  "hook": "Che cosa mancava a chi non aveva né arte né parte?",
+  "story": [
+   {
+    "title": "Le Arti",
+    "text": "Nei comuni medievali, e soprattutto a Firenze, i mestieri erano organizzati in corporazioni chiamate Arti, dai giudici e notai ai lanaioli, dai medici e speziali ai fabbri."
+   },
+   {
+    "title": "Il peso politico",
+    "text": "A Firenze, con gli Ordinamenti di giustizia del 1293, l'iscrizione a un'Arte divenne condizione per accedere alle magistrature. Senza un'arte si restava ai margini della vita pubblica."
+   },
+   {
+    "title": "E la parte?",
+    "text": "Sul secondo termine le interpretazioni variano: c'è chi vi legge la fazione politica, chi la quota di beni o di eredità. In ogni caso, chi non aveva né l'una né l'altra cosa non contava nulla."
+   }
+  ],
+  "today": "Si dice di chi non ha un lavoro, una competenza o una posizione.",
+  "examples": [
+   "Era arrivato in città senza arte né parte.",
+   "Non puoi affidare l'azienda a uno senza arte né parte."
+  ],
+  "quiz": {
+   "question": "Che cos'erano le Arti?",
+   "choices": [
+    "Le corporazioni dei mestieri",
+    "Le scuole di pittura",
+    "I tribunali ecclesiastici"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-sbarcare-il-lunario",
+  "expression": "Sbarcare il lunario",
+  "meaning": "Riuscire a vivere con pochi mezzi, arrivando a stento alla fine del mese.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Età moderna",
+  "hook": "Che cosa c'è da sbarcare in un lunario?",
+  "story": [
+   {
+    "title": "Il lunario",
+    "text": "Il lunario era un almanacco annuale con le fasi della luna, le feste, le fiere e consigli per i lavori dei campi. Nelle case contadine era spesso uno dei pochi libri."
+   },
+   {
+    "title": "Arrivare in fondo",
+    "text": "Sbarcare, qui, vuol dire arrivare fino alla fine. Sbarcare il lunario era riuscire a tirare avanti fino all'ultima pagina dell'almanacco, cioè fino alla fine dell'anno."
+   },
+   {
+    "title": "Il mese invece dell'anno",
+    "text": "Oggi si pensa più allo stipendio che alle lune, ma il senso è lo stesso: tirare avanti con fatica, contando i giorni."
+   }
+  ],
+  "today": "Si usa per chi vive di lavori precari o di uno stipendio che basta appena.",
+  "examples": [
+   "Con due lavoretti riesce appena a sbarcare il lunario.",
+   "Da giovane sbarcava il lunario dando ripetizioni."
+  ],
+  "quiz": {
+   "question": "Che cos'era il lunario?",
+   "choices": [
+    "Una nave da carico",
+    "Una moneta d'argento",
+    "Un almanacco annuale"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-galeotto-fu-il-libro",
+  "expression": "Galeotto fu il libro",
+  "meaning": "Si dice di ciò che ha favorito un amore o un incontro decisivo.",
+  "level": 3,
+  "theme": "court",
+  "era": "Inizio del Trecento",
+  "hook": "Chi era Galeotto e perché un libro prese il suo nome?",
+  "story": [
+   {
+    "title": "Paolo e Francesca",
+    "text": "Nel quinto canto dell'Inferno, Dante incontra Francesca da Rimini e Paolo Malatesta, travolti per sempre dalla bufera dei lussuriosi. Francesca racconta come nacque il loro amore."
+   },
+   {
+    "title": "La lettura fatale",
+    "text": "Un giorno i due leggevano insieme il romanzo di Lancillotto. Al punto in cui la regina Ginevra viene baciata, Paolo baciò Francesca: «Galeotto fu 'l libro e chi lo scrisse»."
+   },
+   {
+    "title": "L'intermediario",
+    "text": "Nel romanzo, Galeotto è il cavaliere che favorisce l'incontro fra Lancillotto e Ginevra. Il suo nome è così diventato sinonimo di mezzano, e il verso dantesco un modo di dire."
+   }
+  ],
+  "today": "Si usa, spesso scherzosamente, per l'occasione, l'oggetto o la persona che ha fatto nascere un amore.",
+  "examples": [
+   "Si sono conosciuti a un corso di tango: galeotto fu il ballo.",
+   "Galeotto fu il treno in ritardo, e da lì è nata la loro storia."
+  ],
+  "quiz": {
+   "question": "Quale romanzo leggevano Paolo e Francesca?",
+   "choices": [
+    "Il romanzo di Lancillotto",
+    "L'Eneide",
+    "Il Decameron"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-senza-infamia-e-senza-lode",
+  "expression": "Senza infamia e senza lode",
+  "meaning": "In modo mediocre, senza meriti né demeriti.",
+  "level": 3,
+  "theme": "church",
+  "era": "Inizio del Trecento",
+  "hook": "Chi sono, in Dante, quelli senza infamia e senza lode?",
+  "story": [
+   {
+    "title": "L'Antinferno",
+    "text": "Nel terzo canto dell'Inferno, appena varcata la porta, Dante incontra una folla di anime che corrono dietro a un'insegna, punte da mosconi e vespe."
+   },
+   {
+    "title": "Gli ignavi",
+    "text": "Sono coloro «che visser sanza 'nfamia e sanza lodo»: non scelsero mai né il bene né il male, e per questo né il cielo né l'inferno li accoglie. Virgilio invita Dante a guardarli e passare."
+   },
+   {
+    "title": "Dalla condanna al giudizio tiepido",
+    "text": "Nella lingua di oggi la formula ha perso molto della sua severità. Indica una prestazione mediocre, che non merita né rimprovero né applauso."
+   }
+  ],
+  "today": "Si usa per voti, spettacoli o prestazioni appena sufficienti.",
+  "examples": [
+   "Il nuovo film? Senza infamia e senza lode.",
+   "Ha concluso la stagione senza infamia e senza lode."
+  ],
+  "quiz": {
+   "question": "A chi si riferisce Dante con quella formula?",
+   "choices": [
+    "Ai traditori",
+    "Agli ignavi",
+    "Ai golosi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-passare-sotto-le-forche-caudine",
+  "expression": "Passare sotto le forche caudine",
+  "meaning": "Subire un'umiliazione inevitabile, piegarsi a condizioni dure.",
+  "level": 3,
+  "theme": "war",
+  "era": "321 a.C.",
+  "hook": "Dove i soldati romani dovettero chinare la testa?",
+  "story": [
+   {
+    "title": "La trappola",
+    "text": "Nel 321 a.C., durante la seconda guerra sannitica, un esercito romano fu chiuso dai Sanniti in una stretta gola dell'Appennino, le Forche Caudine."
+   },
+   {
+    "title": "Il giogo",
+    "text": "Senza via d'uscita, i Romani dovettero arrendersi. Secondo il racconto di Tito Livio, furono costretti a passare disarmati sotto un giogo di lance, chinando il capo davanti ai vincitori."
+   },
+   {
+    "title": "Un'umiliazione proverbiale",
+    "text": "Per Roma fu una delle vergogne più cocenti della sua storia. Il nome di quel luogo è rimasto a indicare ogni resa umiliante."
+   }
+  ],
+  "today": "Si dice di chi deve accettare condizioni mortificanti, in un esame, una trattativa o una carriera.",
+  "examples": [
+   "Per ottenere il finanziamento, l'azienda è passata sotto le forche caudine della banca.",
+   "Ogni candidato deve passare sotto le forche caudine del colloquio finale."
+  ],
+  "quiz": {
+   "question": "Chi sconfisse i Romani alle Forche Caudine?",
+   "choices": [
+    "I Galli",
+    "I Sanniti",
+    "I Cartaginesi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-come-i-capponi-di-renzo",
+  "expression": "Fare come i capponi di Renzo",
+  "meaning": "Litigare fra persone che si trovano nella stessa sventura.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Ottocento",
+  "hook": "Perché i capponi di Renzo si beccavano a vicenda?",
+  "story": [
+   {
+    "title": "In cammino verso Lecco",
+    "text": "Nel terzo capitolo dei Promessi sposi, Renzo va dall'avvocato Azzecca-garbugli portando quattro capponi, legati per le zampe e tenuti a testa in giù."
+   },
+   {
+    "title": "Le teste penzoloni",
+    "text": "Agitato e infuriato, Renzo gesticola camminando, e le povere bestie sballottate s'ingegnano a beccarsi l'una con l'altra. Manzoni commenta che così accade troppo sovente tra compagni di sventura."
+   },
+   {
+    "title": "Una lezione amara",
+    "text": "L'immagine è diventata proverbiale: chi è nei guai insieme, invece di aiutarsi, finisce per azzuffarsi."
+   }
+  ],
+  "today": "Si usa per gruppi, famiglie o categorie che litigano fra loro mentre il vero problema resta fuori.",
+  "examples": [
+   "I lavoratori precari fanno come i capponi di Renzo e si accusano a vicenda.",
+   "Smettetela di fare come i capponi di Renzo: la colpa è di chi ha chiuso la fabbrica."
+  ],
+  "quiz": {
+   "question": "Come venivano portati i capponi?",
+   "choices": [
+    "In una gabbia di vimini",
+    "Al guinzaglio",
+    "Legati per le zampe, a testa in giù"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-fare-il-cicisbeo",
+  "expression": "Fare il cicisbeo",
+  "meaning": "Fare il galante cerimonioso e servizievole con una donna.",
+  "level": 3,
+  "theme": "court",
+  "era": "Settecento",
+  "hook": "Chi era il gentiluomo che accompagnava le dame sposate?",
+  "story": [
+   {
+    "title": "Il cavalier servente",
+    "text": "Nell'Italia del Settecento, nei salotti aristocratici di città come Genova, Venezia e Milano, era diffuso il costume del cicisbeo, o cavalier servente."
+   },
+   {
+    "title": "Un compagno ufficiale",
+    "text": "Era un gentiluomo che accompagnava una dama sposata a teatro, in visita, a passeggio, con il consenso del marito. Gli storici hanno trovato casi in cui il suo ruolo era previsto persino negli accordi matrimoniali."
+   },
+   {
+    "title": "La satira",
+    "text": "Giuseppe Parini, nel poemetto Il Giorno, mise alla berlina questo mondo di nobili oziosi. Il cicisbeo è rimasto a indicare il corteggiatore lezioso e un po' ridicolo."
+   }
+  ],
+  "today": "Si usa, con ironia, per un uomo che fa il cascamorto o il cavaliere premuroso.",
+  "examples": [
+   "Smettila di fare il cicisbeo con la nuova collega.",
+   "Le gira intorno come un cicisbeo del Settecento."
+  ],
+  "quiz": {
+   "question": "Chi mise in satira quel costume nel poemetto Il Giorno?",
+   "choices": [
+    "Giuseppe Parini",
+    "Carlo Goldoni",
+    "Ugo Foscolo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-paga-pantalone",
+  "expression": "Paga Pantalone",
+  "meaning": "Alla fine paga sempre lo stesso: il cittadino, il contribuente, il più ingenuo.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Commedia dell'arte",
+  "hook": "Perché è sempre Pantalone a pagare il conto?",
+  "story": [
+   {
+    "title": "Una maschera veneziana",
+    "text": "Pantalone è una delle maschere più antiche della commedia dell'arte: un vecchio mercante veneziano, ricco, avaro e spesso innamorato di ragazze troppo giovani per lui."
+   },
+   {
+    "title": "Il borsellino della commedia",
+    "text": "Nelle trame, servi furbi e giovani innamorati lo raggirano di continuo, e il suo denaro finisce per pagare imbrogli, doti e debiti altrui."
+   },
+   {
+    "title": "Il contribuente eterno",
+    "text": "Da qui il detto «paga Pantalone»: chi ha i soldi e meno astuzia finisce per pagare per tutti. Oggi Pantalone è spesso il cittadino che salda il conto delle scelte altrui."
+   }
+  ],
+  "today": "Si usa soprattutto in politica, per spese pubbliche o errori che ricadono sui contribuenti.",
+  "examples": [
+   "Il cantiere è costato il triplo, e come sempre paga Pantalone.",
+   "Loro sbagliano i conti e paga Pantalone."
+  ],
+  "quiz": {
+   "question": "Chi è Pantalone nella commedia dell'arte?",
+   "choices": [
+    "Un servo bergamasco",
+    "Un capitano spagnolo",
+    "Un vecchio mercante veneziano"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-andare-a-patrasso",
+  "expression": "Andare a Patrasso",
+  "meaning": "Morire; più spesso, andare in rovina.",
+  "level": 3,
+  "theme": "church",
+  "era": "Origine latina",
+  "hook": "Che cosa c'entra una città greca con chi va in rovina?",
+  "story": [
+   {
+    "title": "Una città vera",
+    "text": "Patrasso è una città portuale della Grecia, affacciata sul golfo omonimo. Ma l'espressione, secondo i linguisti, non nasce da un viaggio laggiù."
+   },
+   {
+    "title": "Ad patres",
+    "text": "La spiegazione accolta dai dizionari è una deformazione scherzosa del latino «ire ad patres», andare dai padri, cioè morire. La formula riecheggia la Bibbia, dove Dio promette ad Abramo che andrà in pace dai suoi padri."
+   },
+   {
+    "title": "Dal latino al gioco di parole",
+    "text": "Chi non sapeva il latino ha avvicinato quei suoni al nome noto di una città lontana. Così morire è diventato andare a Patrasso."
+   }
+  ],
+  "today": "Oggi si usa soprattutto per progetti, affari o piani che falliscono.",
+  "examples": [
+   "Con quella spesa, il bilancio è andato a Patrasso.",
+   "Se continui così, mandi a Patrasso tutto il lavoro."
+  ],
+  "quiz": {
+   "question": "Da quale formula latina deriva l'espressione?",
+   "choices": [
+    "Ire ad patres",
+    "Ad maiora",
+    "Pater noster"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-menare-il-can-per-l-aia",
+  "expression": "Menare il can per l'aia",
+  "meaning": "Tirare in lungo, girare intorno a un argomento senza concludere.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Tradizione contadina",
+  "hook": "Perché portare un cane sull'aia è tempo perso?",
+  "story": [
+   {
+    "title": "L'aia",
+    "text": "Nelle cascine e nei poderi, l'aia era lo spiazzo di terra battuta o di mattoni dove si trebbiava e si stendeva il grano a seccare."
+   },
+   {
+    "title": "Un giro inutile",
+    "text": "Secondo la spiegazione più comune, portare il cane sull'aia e farlo girare non serviva a nulla: lì non c'era selvaggina da stanare né greggi da sorvegliare. Era un andare e venire senza scopo."
+   },
+   {
+    "title": "Le parole che girano",
+    "text": "Allo stesso modo, chi mena il can per l'aia fa girare il discorso senza mai arrivare al punto, spesso per prendere tempo."
+   }
+  ],
+  "today": "Si usa per chi rimanda una decisione o evita una risposta chiara.",
+  "examples": [
+   "Smettila di menare il can per l'aia e dimmi la verità.",
+   "L'amministrazione mena il can per l'aia da mesi."
+  ],
+  "quiz": {
+   "question": "Che cos'era l'aia?",
+   "choices": [
+    "La stalla delle mucche",
+    "Lo spiazzo dove si trebbiava il grano",
+    "Il recinto dei cani"
+   ],
+   "answer": 1
+  }
+ }
+]
