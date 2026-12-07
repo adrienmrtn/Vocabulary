@@ -29,6 +29,7 @@ struct RootView: View {
     @AppStorage("hasOnboarded") private var hasOnboarded = false
     @ObservedObject private var language = LanguageStore.shared
     @Environment(\.scenePhase) private var scenePhase
+    @State private var splash = true
 
     var body: some View {
         ZStack {
@@ -45,13 +46,26 @@ struct RootView: View {
                 }
                 .transition(.opacity)
             }
+            if splash {
+                SplashView()
+                    .transition(.opacity)
+                    .zIndex(10)
+            }
+        }
+        .task {
+            try? await Task.sleep(nanoseconds: 1_500_000_000)
+            withAnimation(.easeInOut(duration: 0.5)) { splash = false }
         }
         .tint(Color.brandBlue)
         .preferredColorScheme(.light)
         // The word notifications are planned a few days ahead: each visit renews them.
         .onAppear { Notifications.scheduleWords() }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .active { Notifications.scheduleWords() }
+            if phase == .active {
+                Notifications.scheduleWords()
+                League.shared.refresh()
+                Rewards.shared.check()
+            }
         }
         // Sessions: a session starts when the app comes to the front after
         // thirty minutes away, and the time spent is counted when it leaves.
@@ -79,6 +93,8 @@ struct MainTabView: View {
     @Environment(\.scenePhase) private var scenePhase
     /// A rating request whose outcome is not recorded yet, and whether Apple's
     /// prompt took the app out of the foreground meanwhile (it does while it is up).
+    @ObservedObject private var rewards = Rewards.shared
+    @ObservedObject private var league = League.shared
     @State private var reviewPending = false
     @State private var reviewPromptUp = false
 
@@ -102,6 +118,16 @@ struct MainTabView: View {
             ProfileView()
                 .tabItem { Label(tr("Profile"), systemImage: "person") }
                 .tag(4)
+        }
+        .overlay(alignment: .top) {
+            if let medal = rewards.announcing {
+                MedalBanner(medal: medal)
+                    .transition(.move(edge: .top).combined(with: .opacity))
+                    .padding(.top, 4)
+            }
+        }
+        .fullScreenCover(item: $league.outcome) { outcome in
+            LeagueOutcomeView(outcome: outcome) { league.outcome = nil }
         }
         .onChange(of: tab, initial: true) { old, new in
             if old != new { Haptics.select() }

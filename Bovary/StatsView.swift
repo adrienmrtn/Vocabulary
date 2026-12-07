@@ -17,6 +17,8 @@ struct StatsView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Word stats")
+                    LeagueCard()
+                        .rise(0.02)
                     NavigationLink {
                         GameView(mode: .shuffle)
                     } label: {
@@ -92,6 +94,9 @@ struct StatsView: View {
                         }
                     }
                     .rise(0.12)
+
+                    MedalsGrid()
+                        .rise(0.16)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)

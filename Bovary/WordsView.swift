@@ -11,6 +11,9 @@ struct WordsView: View {
     @State private var showOffer = false
     @State private var saving: Word?
     @State private var words: [Word] = []
+    /// Expressions slipped into the feed, one every few words.
+    @State private var idioms: [Idiom] = []
+    @State private var story: Idiom?
     /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
     @Environment(\.scenePhase) private var scenePhase
@@ -41,8 +44,13 @@ struct WordsView: View {
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
+            if landed.hasPrefix(FeedItem.idiomPrefix) {
+                Analytics.track("expression_viewed", ["id": String(landed.dropFirst(FeedItem.idiomPrefix.count))])
+                return
+            }
             store.markSeen(landed)
             logView(landed)
+            Rewards.shared.check()
         }
         .onChange(of: filterID) { old, new in
             Analytics.track("feed_filter_changed", ["filter": new, "before": old])
@@ -64,6 +72,9 @@ struct WordsView: View {
         }
         .sheet(item: $saving) { word in
             SaveToCollectionSheet(lemma: word.text)
+        }
+        .fullScreenCover(item: $story) { idiom in
+            ExpressionStoryView(item: idiom)
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
@@ -93,6 +104,12 @@ struct WordsView: View {
         // An empty feed is read again: a favorite may have been added meanwhile.
         guard loaded != key || words.isEmpty else { return }
         words = filter.words()
+        if case .everything = filter.kind {
+            let level = Int(store.state.onboarding[FeedFilter.levelAnswer]?.first ?? "") ?? 0
+            idioms = ExpressionCatalog.today(count: max(1, words.count / 4), level: level)
+        } else {
+            idioms = []
+        }
         loaded = key
         current = nil
         if let first = words.first {
@@ -195,12 +212,34 @@ struct WordsView: View {
 
     // MARK: Feed
 
+    /// The words, with an expression after every fourth one, from the fourth on.
+    private var items: [FeedItem] {
+        var result: [FeedItem] = []
+        var pending = idioms[...]
+        for (index, word) in words.enumerated() {
+            result.append(.word(word))
+            if (index + 1) % 4 == 0, let next = pending.popFirst() {
+                result.append(.idiom(next))
+            }
+        }
+        return result
+    }
+
     private func feed(_ theme: AppTheme) -> some View {
         GeometryReader { proxy in
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
-                    ForEach(words) { word in
-                        page(word, theme: theme)
+                    ForEach(items) { item in
+                        Group {
+                            switch item {
+                            case let .word(word):
+                                page(word, theme: theme)
+                            case let .idiom(idiom):
+                                ExpressionPage(item: idiom, theme: theme) {
+                                    story = idiom
+                                }
+                            }
+                        }
                             .frame(width: proxy.size.width, height: proxy.size.height)
                             .scrollTransition(.interactive, axis: .vertical) { content, phase in
                                 content
@@ -208,7 +247,7 @@ struct WordsView: View {
                                     .scaleEffect(phase.isIdentity ? 1 : 0.9)
                                     .blur(radius: phase.isIdentity ? 0 : 3)
                             }
-                            .id(word.text)
+                            .id(item.id)
                     }
                 }
                 .scrollTargetLayout()
@@ -679,6 +718,21 @@ struct WordDetailView: View {
                 .font(.system(size: 17))
                 .lineSpacing(2)
                 .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+}
+
+/// One page of the home feed.
+enum FeedItem: Identifiable {
+    case word(Word)
+    case idiom(Idiom)
+
+    static let idiomPrefix = "idiom:"
+
+    var id: String {
+        switch self {
+        case let .word(word): return word.text
+        case let .idiom(idiom): return Self.idiomPrefix + idiom.id
         }
     }
 }
