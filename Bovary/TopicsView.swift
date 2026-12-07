@@ -4,11 +4,11 @@ struct TopicsView: View {
     @State private var query = ""
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
-    private let shortcuts: [(title: String, symbol: String)] = [
-        ("Favorites", "heart.fill"),
-        ("Collections", "bookmark"),
-        ("Your own words", "pencil.line"),
-        ("History", "clock")
+    private let shortcuts: [(title: String, symbol: String, color: Color)] = [
+        ("Favorites", "heart.fill", .coral),
+        ("Collections", "bookmark.fill", .lagoon),
+        ("Your own words", "pencil.line", .plum),
+        ("History", "clock.fill", .brandBlue)
     ]
 
     private var topics: [Topic] {
@@ -33,20 +33,18 @@ struct TopicsView: View {
                             .autocorrectionDisabled()
                     }
                     .padding(.horizontal, 16)
-                    .frame(height: 48)
+                    .frame(height: 50)
                     .background(Capsule().fill(Color.white))
-                    .overlay(Capsule().strokeBorder(Color.line, lineWidth: 1.5))
+                    .overlay(Capsule().strokeBorder(Color.line.opacity(0.8), lineWidth: 1))
+                    .shadow(color: Color.ink.opacity(0.05), radius: 12, y: 5)
                     .rise(0.04)
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(shortcuts, id: \.title) { shortcut in
                             NavigationLink {
                                 destination(for: shortcut.title)
                             } label: {
-                                HStack(spacing: 12) {
-                                    Image(systemName: shortcut.symbol)
-                                        .font(.system(size: 20))
-                                        .foregroundStyle(Color.brandBlue)
-                                        .frame(width: 26)
+                                HStack(spacing: 10) {
+                                    IconDisc(symbol: shortcut.symbol, color: shortcut.color, size: 38)
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
@@ -55,10 +53,10 @@ struct TopicsView: View {
                                         .minimumScaleFactor(0.85)
                                     Spacer(minLength: 0)
                                 }
-                                .padding(.horizontal, 14)
+                                .padding(.horizontal, 12)
                                 .frame(height: 64)
                                 .card()
-                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                                .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                             }
                             .buttonStyle(PressStyle())
                         }
@@ -188,7 +186,7 @@ struct TopicTile: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             FillImage(name: topic.image)
-                .frame(height: 124)
+                .frame(height: 132)
                 .overlay(alignment: .topTrailing) {
                     if topic.isLocked {
                         LockBadge()
@@ -205,7 +203,7 @@ struct TopicTile: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
-        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
 }
 
@@ -215,11 +213,11 @@ struct SectionTitle: View {
 
     var body: some View {
         Text(tr(text))
-            .font(.serif(22))
+            .font(.serif(24))
             .foregroundStyle(Color.ink)
             .multilineTextAlignment(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.top, 8)
+            .padding(.top, 12)
             .accessibilityAddTraits(.isHeader)
     }
 }

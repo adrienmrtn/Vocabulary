@@ -233,7 +233,7 @@ struct WordsView: View {
                         Group {
                             switch item {
                             case let .word(word):
-                                page(word, theme: theme)
+                                page(word, theme: theme, index: words.firstIndex(of: word) ?? 0)
                             case let .idiom(idiom):
                                 ExpressionPage(item: idiom, theme: theme) {
                                     story = idiom
@@ -290,39 +290,77 @@ struct WordsView: View {
         .background(theme.ground.ignoresSafeArea())
     }
 
-    private func page(_ word: Word, theme: AppTheme) -> some View {
+    /// What the small line above the word says: the word of the day first,
+    /// then how rare the word is.
+    private func eyebrow(_ word: Word, index: Int) -> String {
+        if index == 0, case .everything = FeedFilter.find(filterID).kind {
+            return tr("Word of the day")
+        }
+        switch word.level {
+        case 1: return tr("Everyday words")
+        case 3: return tr("Rare words")
+        default: return tr("Refined words")
+        }
+    }
+
+    private func page(_ word: Word, theme: AppTheme, index: Int) -> some View {
         let liked = store.isFavorite(word.text)
 
-        return VStack(spacing: 14) {
+        return VStack(spacing: 0) {
+            Spacer(minLength: 90)
+
+            Text(eyebrow(word, index: index).uppercased())
+                .font(.system(size: 12, weight: .bold))
+                .tracking(2)
+                .opacity(0.6)
+
             Text(word.text)
-                .font(.serif(52))
-                .minimumScaleFactor(0.6)
+                .font(.serif(58))
+                .minimumScaleFactor(0.5)
                 .lineLimit(1)
+                .padding(.top, 10)
 
             Button {
                 Haptics.tap()
                 Speaker.shared.say(word.text)
                 Analytics.track("pronunciation_played", ["lemma": word.text, "source": "feed"])
             } label: {
-                HStack(spacing: 10) {
-                    Text(tr(word.pronunciation.isEmpty ? "Listen" : word.pronunciation))
+                HStack(spacing: 8) {
                     Image(systemName: "speaker.wave.2.fill")
+                        .font(.system(size: 13, weight: .semibold))
+                    Text(tr(word.pronunciation.isEmpty ? "Listen" : word.pronunciation))
+                        .font(.system(size: 15, weight: .medium))
                 }
-                .font(.system(size: 16, weight: .medium))
                 .foregroundStyle(theme.text)
-                .padding(.horizontal, 16)
-                .frame(height: 44)
+                .padding(.horizontal, 14)
+                .frame(height: 36)
                 .background(Capsule().fill(theme.text.opacity(0.08)))
-                .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
                 .contentShape(Capsule())
             }
             .buttonStyle(PressStyle())
+            .padding(.top, 10)
             .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
 
+            Capsule()
+                .fill(theme.text.opacity(0.22))
+                .frame(width: 36, height: 3)
+                .padding(.vertical, 24)
+
             Text(word.definition)
-                .font(.serif(22, weight: .medium))
+                .font(.serif(23, weight: .medium))
                 .multilineTextAlignment(.center)
+                .lineSpacing(2)
                 .fixedSize(horizontal: false, vertical: true)
+
+            if !word.example.isEmpty {
+                Text("“\(word.example)”")
+                    .font(.serif(17, weight: .medium))
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(2)
+                    .lineLimit(3)
+                    .opacity(0.62)
+                    .padding(.top, 14)
+            }
 
             // The way into the word's story: the one thing to tap on the page.
             Button {
@@ -337,18 +375,21 @@ struct WordsView: View {
                         .font(.system(size: 17, weight: .semibold))
                 }
                 .foregroundStyle(theme.ground)
-                .padding(.horizontal, 24)
-                .frame(height: 52)
+                .padding(.horizontal, 26)
+                .frame(height: 54)
                 .background(Capsule().fill(theme.text))
+                .shadow(color: Color.black.opacity(0.12), radius: 12, y: 6)
                 .contentShape(Capsule())
             }
             .buttonStyle(PressStyle())
-            .padding(.top, 14)
+            .padding(.top, 30)
 
-            HStack(spacing: 22) {
+            Spacer(minLength: 20)
+
+            HStack(spacing: 26) {
                 ShareLink(item: "\(word.text): \(word.definition)") {
                     Image(systemName: "square.and.arrow.up")
-                        .font(.system(size: 22))
+                        .font(.system(size: 21))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
@@ -362,7 +403,7 @@ struct WordsView: View {
                     saving = word
                 } label: {
                     Image(systemName: store.isSaved(word.text) ? "bookmark.fill" : "bookmark")
-                        .font(.system(size: 22))
+                        .font(.system(size: 21))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
@@ -374,15 +415,25 @@ struct WordsView: View {
                     store.toggleFavorite(word.text)
                 } label: {
                     Image(systemName: liked ? "heart.fill" : "heart")
-                        .font(.system(size: 22))
+                        .font(.system(size: 21))
                         .foregroundStyle(theme.text)
                         .frame(width: 48, height: 48)
                         .contentShape(Rectangle())
                         .contentTransition(.symbolEffect(.replace))
+                        .symbolEffect(.bounce, value: liked)
                 }
                 .accessibilityLabel(tr("Favorite"))
             }
-            .opacity(0.85)
+            .opacity(0.9)
+
+            // Where the member is in today's words.
+            Text("\(index + 1) / \(words.count)")
+                .font(.system(size: 12, weight: .semibold))
+                .monospacedDigit()
+                .opacity(0.45)
+                .padding(.top, 6)
+                .padding(.bottom, 96)
+                .accessibilityHidden(true)
         }
         .foregroundStyle(theme.text)
         .padding(.horizontal, 28)

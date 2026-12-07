@@ -287,10 +287,10 @@ struct LeagueCard: View {
             VStack(alignment: .leading, spacing: 14) {
                 HStack(alignment: .center, spacing: 14) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(tr("League").uppercased())
+                        Text(tr("Tier %@ of %@", "\(league.tier + 1)", "\(League.tiers.count)").uppercased())
                             .font(.system(size: 12, weight: .bold))
-                            .kerning(1.5)
-                            .foregroundStyle(Color.brandBlue)
+                            .kerning(1.4)
+                            .foregroundStyle(tier.color)
                         Text(tr(tier.name))
                             .font(.serif(30))
                             .lineLimit(1)
@@ -313,8 +313,8 @@ struct LeagueCard: View {
             }
             .foregroundStyle(Color.ink)
             .padding(16)
-            .card()
-            .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .card(radius: 22)
+            .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
         }
         .buttonStyle(PressStyle())
         .onAppear {

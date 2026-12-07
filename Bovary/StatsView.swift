@@ -3,12 +3,12 @@ import SwiftUI
 struct StatsView: View {
     @ObservedObject private var store = UserStore.shared
 
-    private var counters: [(value: String, label: String, symbol: String)] {
+    private var counters: [(value: String, label: String, symbol: String, color: Color)] {
         let saved = Set(store.state.collections.flatMap(\.words)).count
         return [
-            ("\(store.state.history.count)", "Read", "text.justify.left"),
-            ("\(store.state.favorites.count)", "Favorited", "heart.fill"),
-            ("\(saved)", "Saved", "bookmark.fill")
+            ("\(store.state.history.count)", "Read", "text.book.closed.fill", .brandBlue),
+            ("\(store.state.favorites.count)", "Favorited", "heart.fill", .coral),
+            ("\(saved)", "Saved", "bookmark.fill", .lagoon)
         ]
     }
 
@@ -17,8 +17,62 @@ struct StatsView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Word stats")
+
+                    // The streak first: the habit is what the page is about.
+                    VStack(alignment: .leading, spacing: 16) {
+                        HStack(spacing: 16) {
+                            FlameView(day: store.streak)
+                                .frame(width: 78, height: 78)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(tr("Your streak").uppercased())
+                                    .font(.system(size: 12, weight: .bold))
+                                    .tracking(1.4)
+                                    .foregroundStyle(Color.coral)
+                                Text("\(store.streak)")
+                                    .font(.serif(44))
+                                    .contentTransition(.numericText())
+                            }
+                            Spacer(minLength: 0)
+                        }
+                        WeekRow(items: store.week)
+                    }
+                    .padding(18)
+                    .card(radius: 22)
+                    .rise(0.02)
+
+                    HStack(spacing: 10) {
+                        ForEach(counters, id: \.label) { counter in
+                            VStack(alignment: .leading, spacing: 10) {
+                                IconDisc(symbol: counter.symbol, color: counter.color, size: 34)
+                                VStack(alignment: .leading, spacing: 0) {
+                                    Text(counter.value)
+                                        .font(.serif(28))
+                                        .lineLimit(1)
+                                        .minimumScaleFactor(0.6)
+                                    // Two lines for the long languages; every card keeps the same height.
+                                    Text(tr(counter.label))
+                                        .font(.system(size: 13, weight: .medium))
+                                        .foregroundStyle(Color.muted)
+                                        .multilineTextAlignment(.leading)
+                                        .lineLimit(2, reservesSpace: true)
+                                        .minimumScaleFactor(0.75)
+                                }
+                            }
+                            .padding(14)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .card()
+                        }
+                    }
+                    .rise(0.06)
+
+                    SectionTitle(text: "League")
+                        .rise(0.1)
                     LeagueCard()
-                        .rise(0.02)
+                        .rise(0.1)
+
+                    MedalsGrid()
+                        .rise(0.14)
+
                     NavigationLink {
                         GameView(mode: .shuffle)
                     } label: {
@@ -26,8 +80,8 @@ struct StatsView: View {
                             Image("level")
                                 .resizable()
                                 .scaledToFill()
-                                .frame(width: 52, height: 52)
-                                .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                                .frame(width: 56, height: 56)
+                                .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(tr("Take a test"))
                                     .font(.serif(20))
@@ -47,56 +101,12 @@ struct StatsView: View {
                         .foregroundStyle(Color.ink)
                         .padding(.horizontal, 16)
                         .padding(.vertical, 12)
-                        .frame(minHeight: 76)
+                        .frame(minHeight: 80)
                         .card()
-                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                     }
                     .buttonStyle(PressStyle())
-                    .rise(0.04)
-
-                    HStack(spacing: 16) {
-                        FlameView(day: store.streak)
-                            .frame(width: 72, height: 72)
-                        VStack(alignment: .leading, spacing: 10) {
-                            Text(tr("Your streak")).font(.serif(20))
-                            WeekRow(items: store.week)
-                        }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                    .padding(16)
-                    .card()
-                    .rise(0.08)
-
-                    HStack(spacing: 10) {
-                        ForEach(counters, id: \.label) { counter in
-                            VStack(alignment: .leading, spacing: 6) {
-                                HStack {
-                                    Text(tr(counter.value))
-                                        .font(.serif(24))
-                                        .lineLimit(1)
-                                        .minimumScaleFactor(0.6)
-                                    Spacer(minLength: 4)
-                                    Image(systemName: counter.symbol)
-                                        .foregroundStyle(Color.brandBlue)
-                                }
-                                // Two lines for the long languages; every card keeps the same height.
-                                Text(tr(counter.label))
-                                    .font(.system(size: 14))
-                                    .foregroundStyle(Color.muted)
-                                    .multilineTextAlignment(.leading)
-                                    .lineLimit(2, reservesSpace: true)
-                                    .minimumScaleFactor(0.75)
-                                    .frame(maxWidth: .infinity, alignment: .leading)
-                            }
-                            .padding(12)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .card()
-                        }
-                    }
-                    .rise(0.12)
-
-                    MedalsGrid()
-                        .rise(0.16)
+                    .rise(0.18)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)

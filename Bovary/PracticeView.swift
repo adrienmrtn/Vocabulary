@@ -13,41 +13,54 @@ struct PracticeView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Practice")
+                    // The one thing to do here, drawn as the page's hero.
                     HStack(spacing: 14) {
-                        VStack(alignment: .leading, spacing: 4) {
+                        VStack(alignment: .leading, spacing: 6) {
                             Text(tr("Quick quiz"))
-                                .font(.serif(20))
+                                .font(.serif(28))
                                 .fixedSize(horizontal: false, vertical: true)
                             Text(tr("Ten questions, a mix of all games"))
-                                .font(.system(size: 14))
-                                .foregroundStyle(Color.muted)
+                                .font(.system(size: 15))
+                                .opacity(0.85)
                                 .fixedSize(horizontal: false, vertical: true)
                             NavigationLink {
                                 GameView(mode: .shuffle)
                             } label: {
-                                Text(tr("Start"))
-                                    .font(.system(size: 14, weight: .semibold))
-                                    .foregroundStyle(Color(hex: 0x0A4FDB))
-                                    // One line in every language: a long label shrinks instead of wrapping.
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.7)
-                                    .padding(.horizontal, 16)
-                                    .frame(height: 44)
-                                    .background(Capsule().fill(Color.blueTint))
-                                    .contentShape(Capsule())
+                                HStack(spacing: 8) {
+                                    Text(tr("Start"))
+                                    Image(systemName: "arrow.forward")
+                                        .font(.system(size: 13, weight: .bold))
+                                }
+                                .font(.system(size: 16, weight: .semibold))
+                                .foregroundStyle(Color.brandBlue)
+                                // One line in every language: a long label shrinks instead of wrapping.
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.7)
+                                .padding(.horizontal, 20)
+                                .frame(height: 46)
+                                .background(Capsule().fill(Color.white))
+                                .contentShape(Capsule())
                             }
                             .buttonStyle(PressStyle())
-                            .padding(.top, 8)
+                            .padding(.top, 10)
                         }
+                        .foregroundStyle(.white)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         Image("level")
                             .resizable()
                             .scaledToFill()
-                            .frame(width: 92, height: 92)
-                            .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                            .frame(width: 104, height: 104)
+                            .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                            .rotationEffect(.degrees(4))
+                            .shadow(color: Color.black.opacity(0.2), radius: 10, y: 6)
                     }
-                    .padding(16)
-                    .card()
+                    .padding(20)
+                    .background(
+                        RoundedRectangle(cornerRadius: 24, style: .continuous)
+                            .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x3D7BFF)],
+                                                 startPoint: .topLeading, endPoint: .bottomTrailing))
+                    )
+                    .shadow(color: Color.brandBlue.opacity(0.3), radius: 18, y: 10)
                     .rise(0.04)
 
                     SectionTitle(text: "For you")
@@ -104,11 +117,7 @@ struct PracticeView: View {
                             }
                             .foregroundStyle(Color.ink)
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            Image(systemName: "shuffle")
-                                .font(.system(size: 22, weight: .semibold))
-                                .foregroundStyle(Color.brandBlue)
-                                .frame(width: 44, height: 44)
-                                .background(Circle().fill(Color.blueTint))
+                            IconDisc(symbol: "shuffle", color: .brandBlue, size: 46)
                         }
                         .padding(16)
                         .card()
@@ -171,6 +180,6 @@ struct ImageRow: View {
         }
         .frame(height: 78)
         .card()
-        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
 }

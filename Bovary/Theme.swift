@@ -222,8 +222,10 @@ struct PressStyle: ButtonStyle {
     }
 }
 
+/// The white card every screen is built from: a hairline edge and a soft,
+/// low shadow, so cards sit on the cream rather than being drawn on it.
 struct CardStyle: ViewModifier {
-    var radius: CGFloat = 16
+    var radius: CGFloat = 18
 
     func body(content: Content) -> some View {
         content
@@ -231,13 +233,39 @@ struct CardStyle: ViewModifier {
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
             .overlay(
                 RoundedRectangle(cornerRadius: radius, style: .continuous)
-                    .strokeBorder(Color.line, lineWidth: 1.5)
+                    .strokeBorder(Color.line.opacity(0.8), lineWidth: 1)
             )
+            .shadow(color: Color.ink.opacity(0.05), radius: 14, x: 0, y: 6)
     }
 }
 
+/// A symbol on a soft disc of its colour: the icon of a row or a counter.
+struct IconDisc: View {
+    let symbol: String
+    var color: Color = .brandBlue
+    var size: CGFloat = 40
+
+    var body: some View {
+        Image(systemName: symbol)
+            .font(.system(size: size * 0.42, weight: .semibold))
+            .foregroundStyle(color)
+            .frame(width: size, height: size)
+            .background(Circle().fill(color.opacity(0.12)))
+            .accessibilityHidden(true)
+    }
+}
+
+/// The app's accents, shared by counters, tiers and medals.
+extension Color {
+    static let coral = Color(hex: 0xF04E37)
+    static let lagoon = Color(hex: 0x2BB3A3)
+    static let sky = Color(hex: 0x4FA3D9)
+    static let amber = Color(hex: 0xF5A623)
+    static let plum = Color(hex: 0x7B3F98)
+}
+
 extension View {
-    func card(radius: CGFloat = 16) -> some View {
+    func card(radius: CGFloat = 18) -> some View {
         modifier(CardStyle(radius: radius))
     }
 }

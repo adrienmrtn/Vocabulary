@@ -30,6 +30,9 @@ struct ProfileView: View {
                         .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("Settings"))
                     }
+                    ProfileHeaderCard()
+                        .rise(0.02)
+
                     SectionTitle(text: "Customize the app")
                         .rise(0.04)
 
@@ -64,7 +67,7 @@ struct ProfileView: View {
                                 HStack(spacing: 12) {
                                     FillImage(name: shortcut.image)
                                         .frame(width: 48, height: 48)
-                                        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                                        .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
@@ -223,6 +226,67 @@ extension ProfileView {
     }
 }
 
+/// The top of Profile: Emma, the member's name and their three numbers.
+struct ProfileHeaderCard: View {
+    @ObservedObject private var store = UserStore.shared
+
+    var body: some View {
+        VStack(spacing: 16) {
+            HStack(spacing: 14) {
+                Image("char_emma")
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: 64, height: 64)
+                    .clipShape(Circle())
+                    .overlay(Circle().strokeBorder(Color.white, lineWidth: 3))
+                    .shadow(color: Color.ink.opacity(0.12), radius: 8, y: 4)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(store.state.displayName.isEmpty ? "Bovary" : store.state.displayName)
+                        .font(.serif(26))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                    Text(tr(League.tiers[League.shared.tier].name))
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(League.tiers[League.shared.tier].color)
+                }
+                Spacer(minLength: 0)
+            }
+            HStack(spacing: 0) {
+                number("\(store.streak)", "Your streak", "flame.fill", .coral)
+                divider
+                number("\(store.state.history.count)", "Read", "text.book.closed.fill", .brandBlue)
+                divider
+                number("\(store.state.favorites.count)", "Favorited", "heart.fill", .plum)
+            }
+        }
+        .foregroundStyle(Color.ink)
+        .padding(18)
+        .card(radius: 22)
+    }
+
+    private var divider: some View {
+        Rectangle().fill(Color.line).frame(width: 1, height: 34)
+    }
+
+    private func number(_ value: String, _ label: String, _ symbol: String, _ color: Color) -> some View {
+        VStack(spacing: 2) {
+            HStack(spacing: 5) {
+                Image(systemName: symbol)
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(color)
+                Text(value)
+                    .font(.serif(22))
+            }
+            Text(tr(label))
+                .font(.system(size: 12, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+        }
+        .frame(maxWidth: .infinity)
+    }
+}
+
 struct ProfileTile: View {
     let title: String
     let image: String
@@ -242,7 +306,7 @@ struct ProfileTile: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .card()
-        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
 }
 

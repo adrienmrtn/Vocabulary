@@ -15,7 +15,12 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-15
+    # Two kinds of runner: whichever is free first gives the answer.
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
