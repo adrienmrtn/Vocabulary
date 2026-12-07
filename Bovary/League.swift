@@ -456,10 +456,12 @@ struct LeagueView: View {
         HStack(spacing: 12) {
             Group {
                 if rank <= 3 {
-                    Image(systemName: "laurel.leading")
-                        .font(.system(size: 18, weight: .bold))
-                        .foregroundStyle([Color(hex: 0xF5A623), Color(hex: 0x9AA0AC), Color(hex: 0xC27C4A)][rank - 1])
-                        .overlay(Text("\(rank)").font(.system(size: 10, weight: .bold)).offset(x: 3))
+                    // Gold, silver and bronze for the first three.
+                    Text("\(rank)")
+                        .font(.system(size: 13, weight: .heavy))
+                        .foregroundStyle(.white)
+                        .frame(width: 26, height: 26)
+                        .background(Circle().fill([Color(hex: 0xF5A623), Color(hex: 0xA4AAB6), Color(hex: 0xC27C4A)][rank - 1].gradient))
                 } else {
                     Text("\(rank)")
                         .font(.system(size: 15, weight: .semibold))
@@ -472,9 +474,15 @@ struct LeagueView: View {
                 Text(reader.name)
                     .font(.system(size: 16, weight: reader.isMe ? .bold : .medium))
                     .lineLimit(1)
-                Label(tr("%@ days", "\(reader.streak)"), systemImage: "flame.fill")
-                    .font(.system(size: 12))
-                    .foregroundStyle(Color.muted)
+                HStack(spacing: 3) {
+                    Image(systemName: "flame.fill")
+                        .foregroundStyle(Color.coral)
+                    Text("\(reader.streak)")
+                        .foregroundStyle(Color.muted)
+                }
+                .font(.system(size: 12, weight: .semibold))
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(tr("Streak flame, day %@", "\(reader.streak)"))
             }
             Spacer(minLength: 8)
             Text("\(reader.points)")
