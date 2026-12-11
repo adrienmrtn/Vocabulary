@@ -370,9 +370,9 @@ optimise for:
 | `level_finished` (passed, first time) | `fb_mobile_level_achieved` |
 | `acquisition_source` | `AcquisitionSource` (custom), with `source` |
 
-The SDK stays off until the app's Meta identifiers are set: `META_APP_ID` and
-`META_CLIENT_TOKEN` in `project.yml` for iOS, and as Gradle properties (or in
-`android/local.properties`, or the environment) for Android. On iOS, the
+The app's Meta identifiers are `META_APP_ID` and `META_CLIENT_TOKEN`: in
+`project.yml` (and the Xcode project) for iOS, and in `android/gradle.properties`
+for Android. Emptied, the SDK stays off. On iOS, the
 tracking prompt (App Tracking Transparency) is asked once, right after "How did
 you hear about Bovary?"; Meta's SKAdNetwork ids are in `BovaryInfo.plist`.
 Trials, subscriptions and purchases are logged by Meta's SDK itself
