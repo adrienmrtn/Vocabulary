@@ -1416,6 +1416,7 @@ struct FeedQuizPage: View {
                                 .multilineTextAlignment(.leading)
                                 .lineLimit(guessing ? 3 : 1)
                                 .minimumScaleFactor(0.8)
+                                .fixedSize(horizontal: false, vertical: guessing)
                             Spacer(minLength: 0)
                             if picked != nil && option == quiz.answer {
                                 Image(systemName: "checkmark.circle.fill")

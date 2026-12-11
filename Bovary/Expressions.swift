@@ -164,7 +164,7 @@ struct ExpressionPage: View {
     var body: some View {
         let choices = ExpressionCatalog.choices(for: item)
         VStack(spacing: 0) {
-            Spacer(minLength: 84)
+            Spacer(minLength: 70)
             HStack(spacing: 8) {
                 Image(systemName: item.symbol)
                     .font(.system(size: 13, weight: .bold))
@@ -212,7 +212,7 @@ struct ExpressionPage: View {
                                 .font(.system(size: 16, weight: .medium))
                                 .multilineTextAlignment(.leading)
                                 .lineLimit(3)
-                                .minimumScaleFactor(0.85)
+                                .fixedSize(horizontal: false, vertical: true)
                             Spacer(minLength: 0)
                             if picked != nil && index == choices.answer {
                                 Image(systemName: "checkmark.circle.fill")
