@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		F1A0000000000000000000A1 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = F1A0000000000000000000B2 /* Supabase */; };
 		F1A0000000000000000000A2 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = F1A0000000000000000000B4 /* RevenueCat */; };
+		F1A0000000000000000000A3 /* FacebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = F1A0000000000000000000B6 /* FacebookCore */; };
 		F1A0000000000000000000CD /* BovaryWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F1A0000000000000000000C1 /* BovaryWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -62,6 +63,7 @@
 			files = (
 				F1A0000000000000000000A1 /* Supabase in Frameworks */,
 				F1A0000000000000000000A2 /* RevenueCat in Frameworks */,
+				F1A0000000000000000000A3 /* FacebookCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -118,6 +120,7 @@
 			packageProductDependencies = (
 				F1A0000000000000000000B2 /* Supabase */,
 				F1A0000000000000000000B4 /* RevenueCat */,
+				F1A0000000000000000000B6 /* FacebookCore */,
 			);
 			productName = Bovary;
 			productReference = F1A000000000000000000001 /* Bovary.app */;
@@ -175,6 +178,7 @@
 			packageReferences = (
 				F1A0000000000000000000B1 /* XCRemoteSwiftPackageReference "supabase-swift" */,
 				F1A0000000000000000000B3 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				F1A0000000000000000000B5 /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = F1A000000000000000000005 /* Products */;
@@ -279,9 +283,11 @@
 				INFOPLIST_FILE = BovaryInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Bovary;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your answer lets us know which of our ads brought you here, so we can show Bovary to more people like you.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				META_APP_ID = "";
+				META_CLIENT_TOKEN = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -309,9 +315,11 @@
 				INFOPLIST_FILE = BovaryInfo.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Bovary;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your answer lets us know which of our ads brought you here, so we can show Bovary to more people like you.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				META_APP_ID = "";
+				META_CLIENT_TOKEN = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -425,6 +433,14 @@
 				minimumVersion = 5.0.0;
 			};
 		};
+		F1A0000000000000000000B5 /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/facebook-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 19.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -437,6 +453,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = F1A0000000000000000000B3 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
 			productName = RevenueCat;
+		};
+		F1A0000000000000000000B6 /* FacebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1A0000000000000000000B5 /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */;
+			productName = FacebookCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

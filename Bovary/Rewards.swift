@@ -190,8 +190,13 @@ struct MedalsGrid: View {
     }
 }
 
-/// Shown at each launch while the app gets ready: Emma reading, the name, a fleuron.
+/// Shown at each launch while the app gets ready: Emma, the name, a blue rule.
+/// The one splash of the app, on iOS as on Android (SplashView.kt): the system
+/// launch screen before it is the same cream, so nothing flashes.
 struct SplashView: View {
+    /// How long it stays before it fades out, in nanoseconds.
+    static let duration: UInt64 = 1_500_000_000
+
     @State private var shown = false
 
     var body: some View {

@@ -5,6 +5,9 @@ import UserNotifications
 
 @main
 struct BovaryApp: App {
+    /// Starts Meta's SDK at launch (MetaAds.swift).
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+
     init() {
         Fonts.register()
         LanguageStore.alignSystemBars(with: Translations.language)
@@ -20,6 +23,7 @@ struct BovaryApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .onOpenURL { MetaAds.open($0) }
         }
     }
 }
@@ -53,7 +57,7 @@ struct RootView: View {
             }
         }
         .task {
-            try? await Task.sleep(nanoseconds: 1_500_000_000)
+            try? await Task.sleep(nanoseconds: SplashView.duration)
             withAnimation(.easeInOut(duration: 0.5)) { splash = false }
         }
         .tint(Color.brandBlue)

@@ -69,6 +69,15 @@ appId: com.vikstudios.bovary
 - runFlow: common/anr.yaml
 - takeScreenshot: 01_04_gender
 - tapOn: "Continue"
+# Where the member heard of Bovary
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "How did you hear about Bovary\\?.*"
+    timeout: 10000
+- tapOn: ".*A friend or family member.*"
+- runFlow: common/anr.yaml
+- takeScreenshot: 01_04b_source
+- tapOn: "Continue"
 # Name
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
@@ -183,6 +192,14 @@ appId: com.vikstudios.bovary
 - tapOn: "Night"
 - runFlow: common/anr.yaml
 - takeScreenshot: 01_17_theme
+- tapOn: "Continue"
+# Shelves
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Let's fill your shelves..*"
+    timeout: 10000
+- runFlow: common/anr.yaml
+- takeScreenshot: 01_17b_shelves
 - tapOn: "Continue"
 # Questions
 - runFlow: common/anr.yaml

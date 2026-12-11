@@ -2,6 +2,7 @@ package com.vikstudios.bovary
 
 import android.app.Application
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.analytics.MetaAds
 import com.vikstudios.bovary.backend.Backend
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
@@ -36,6 +37,8 @@ class BovaryApplication : Application() {
         Speaker.init(this)
         // Before RevenueCat, which is given the install id.
         Analytics.start(this)
+        // Meta's SDK, for the ads: before the first events, so the launch counts.
+        MetaAds.start(this)
         Subscriptions.start(this)
         Backend.start()
         // The plans and the member's status, again each time the app comes to the front.

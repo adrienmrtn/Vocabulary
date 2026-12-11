@@ -14,6 +14,10 @@ packages:
   RevenueCat:
     url: https://github.com/RevenueCat/purchases-ios-spm
     from: "5.0.0"
+  # Meta's SDK: installs and events for the Facebook and Instagram ads (MetaAds.swift).
+  Facebook:
+    url: https://github.com/facebook/facebook-ios-sdk
+    from: "19.0.0"
 targets:
   Bovary:
     type: application
@@ -25,6 +29,8 @@ targets:
         product: Supabase
       - package: RevenueCat
         product: RevenueCat
+      - package: Facebook
+        product: FacebookCore
       - target: BovaryWidgetExtension
     settings:
       base:
@@ -35,7 +41,12 @@ targets:
         INFOPLIST_FILE: BovaryInfo.plist
         INFOPLIST_KEY_CFBundleDisplayName: Bovary
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        # The launch screen (UILaunchScreen) is in BovaryInfo.plist: the cream of the splash, so nothing flashes.
+        # Meta: the app's identifiers, from developers.facebook.com (App settings > Basic, and > Advanced
+        # for the client token). Both are public, meant to ship in the app. Empty, the SDK stays off.
+        META_APP_ID: ""
+        META_CLIENT_TOKEN: ""
+        INFOPLIST_KEY_NSUserTrackingUsageDescription: "Your answer lets us know which of our ads brought you here, so we can show Bovary to more people like you."
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         # Ships every "Icon-<character>-<background>" set so the member can switch icon.

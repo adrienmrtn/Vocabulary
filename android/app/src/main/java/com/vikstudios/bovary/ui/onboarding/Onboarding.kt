@@ -2,7 +2,6 @@ package com.vikstudios.bovary.ui.onboarding
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -45,6 +44,7 @@ import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.analytics.AcquisitionSource
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.billing.OfferView
@@ -56,6 +56,7 @@ import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.SPLASH_MILLIS
 import com.vikstudios.bovary.ui.components.OnboardingProgress
 import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.FloatingArt
@@ -157,14 +158,24 @@ sealed interface OnboardingStep {
             "Never" to "Or I no longer notice them",
         )
 
+        /** The illustration drawn in Bovary's place on some questions, by question. */
+        val art = mapOf(
+            AcquisitionSource.QUESTION to "onb_letter",
+            "What drives your curiosity?" to "onb_lamp",
+            "What's your vocabulary level?" to "onb_bookmark",
+            "How would you describe your vocabulary?" to "onb_typewriter",
+        )
+
         val flow: List<OnboardingStep> = listOf(
             Welcome,
             Language,
-            Message(null, "You've come to the right place.",
+            Message("onb_book", "You've come to the right place.",
                 "A few questions to choose your words, then we begin.", "Continue"),
             single("How old are you?", listOf("13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"),
                 subtitle = "So I pick words that speak to you."),
             single("Which option represents you best?", listOf("Female", "Male", "Other", "Prefer not to say")),
+            // Where the member heard of Bovary: the split of the installs by channel (see AcquisitionSource).
+            single(AcquisitionSource.QUESTION, AcquisitionSource.options, subtitle = AcquisitionSource.SUBTITLE),
             Name,
             Hello,
             WeeklyGoal,
@@ -175,6 +186,8 @@ sealed interface OnboardingStep {
                 listOf("Getting regular reminders", "Tracking my progress", "Personalized quizzes and games")),
             Notifications,
             Theme,
+            Message("onb_library", "Let's fill your shelves.",
+                "Tell me what you like, I'll choose your words from there.", "Continue"),
             // The names of real topics: the feed starts with the ones chosen here.
             multi("Which topics are you interested in?",
                 listOf("Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society")),
@@ -250,7 +263,8 @@ internal object OnboardingSession {
     val answers = mutableStateMapOf<Int, Set<Int>>()
     var name by mutableStateOf(UserStore.state.displayName)
     var weekly by mutableIntStateOf(WeeklyGoal.current)
-    /** The splash plays once per launch of the process. */
+    /** True while the launch splash (SplashView, drawn by RootView) is on screen: the first page
+     *  waits for it to lift, so it makes its entrance in view. Once per launch of the process. */
     var launching by mutableStateOf(true)
     // For the analytics: when the onboarding and the page on screen began, and the last page recorded.
     var startedAt = 0L
@@ -301,7 +315,7 @@ fun OnboardingView(onFinish: () -> Unit) {
 
     LaunchedEffect(Unit) {
         if (session.launching) {
-            delay(1900)
+            delay(SPLASH_MILLIS)
             session.launching = false
         }
     }
@@ -365,6 +379,7 @@ fun OnboardingView(onFinish: () -> Unit) {
                 if (chosen.isNotEmpty()) {
                     UserStore.setOnboarding(step.key, chosen)
                     logAnswer(step.key, chosen, mapOf("multiple" to step.multiple, "options" to step.options.size))
+                    if (step.key == AcquisitionSource.QUESTION) AcquisitionSource.record(chosen.first())
                 }
             }
             OnboardingStep.Name -> if (validName) {
@@ -472,9 +487,6 @@ fun OnboardingView(onFinish: () -> Unit) {
                 }
             }
         }
-        AnimatedVisibility(launching, enter = fadeIn(), exit = fadeOut(tween(500))) {
-            LaunchSplash()
-        }
     }
 }
 
@@ -494,7 +506,7 @@ private fun Page(
         OnboardingStep.Welcome -> WelcomePage(next)
         OnboardingStep.Language -> LanguagePage(next)
         is OnboardingStep.Choice -> ChoicePage(
-            title = step.title, subtitle = step.subtitle,
+            title = step.title, subtitle = step.subtitle, art = OnboardingStep.art[step.key],
             options = step.options + listOfNotNull(step.noneOption), multiple = step.multiple,
             exclusiveLast = step.noneOption != null,
             selection = answers[index] ?: emptySet(), onSelection = { answers[index] = it }, next = next,
