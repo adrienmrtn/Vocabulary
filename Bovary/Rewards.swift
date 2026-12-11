@@ -192,34 +192,48 @@ struct MedalsGrid: View {
 
 /// Shown at each launch while the app gets ready: Emma reading, the name, a fleuron.
 struct SplashView: View {
+    /// The icon the member chose, so the splash looks like what they tapped.
+    @AppStorage("iconCharacter") private var character = 0
+    @AppStorage("iconBackground") private var background = 0
     @State private var shown = false
+    @State private var glow = false
 
     var body: some View {
         ZStack {
+            // The same cream as the launch screen: the hand-off is seamless.
             Color.cream.ignoresSafeArea()
-            VStack(spacing: 18) {
-                Image("char_emma")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 150, height: 150)
-                    .clipShape(Circle())
-                    .scaleEffect(shown ? 1 : 0.85)
-                    .opacity(shown ? 1 : 0)
-                Text("Bovary")
-                    .font(.serif(46))
+            VStack(spacing: 20) {
+                ZStack {
+                    Circle()
+                        .fill(Color.brandBlue.opacity(0.12))
+                        .frame(width: 210, height: 210)
+                        .scaleEffect(glow ? 1.08 : 0.7)
+                        .opacity(glow ? 1 : 0)
+                    IconTile(character: min(max(character, 0), IconOptions.characters.count - 1),
+                             background: min(max(background, 0), IconOptions.backgrounds.count - 1))
+                        .frame(width: 124, height: 124)
+                        .shadow(color: Color.brandBlue.opacity(0.28), radius: 22, y: 12)
+                        .scaleEffect(shown ? 1 : 0.6)
+                        .rotationEffect(.degrees(shown ? 0 : -8))
+                        .opacity(shown ? 1 : 0)
+                }
+                Text(verbatim: "Bovary")
+                    .font(.serif(44))
                     .foregroundStyle(Color.ink)
                     .opacity(shown ? 1 : 0)
-                    .offset(y: shown ? 0 : 10)
+                    .offset(y: shown ? 0 : 12)
                 Capsule()
                     .fill(Color.brandBlue)
-                    .frame(width: shown ? 44 : 0, height: 4)
+                    .frame(width: shown ? 40 : 0, height: 4)
             }
             .padding(24)
         }
         .onAppear {
-            withAnimation(.spring(response: 0.8, dampingFraction: 0.8)) { shown = true }
+            withAnimation(.spring(response: 0.6, dampingFraction: 0.62)) { shown = true }
+            withAnimation(.easeOut(duration: 1.1).delay(0.15)) { glow = true }
         }
-        .accessibilityHidden(true)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: "Bovary"))
     }
 }
 

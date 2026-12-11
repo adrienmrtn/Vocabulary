@@ -35,7 +35,7 @@ targets:
         INFOPLIST_FILE: BovaryInfo.plist
         INFOPLIST_KEY_CFBundleDisplayName: Bovary
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        # The launch screen (a plain cream page) is in BovaryInfo.plist.
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         # Ships every "Icon-<character>-<background>" set so the member can switch icon.

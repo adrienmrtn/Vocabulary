@@ -58,19 +58,26 @@ jobs:
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$NAME.png" --out "shots/$NAME.jpg" >/dev/null
           }
           NAME=words shoot -screenshotTab 0
-          NAME=topics shoot -screenshotTab 1
           NAME=practice shoot -screenshotTab 2
-          NAME=stats shoot -screenshotTab 3
-          NAME=profile shoot -screenshotTab 4
-          NAME=league shoot -screenshotTab 3 -screenshotScreen league
-          NAME=delete shoot -screenshotTab 4 -screenshotScreen delete
           NAME=practice_fr shoot -screenshotTab 2 -appLanguage fr
           NAME=level_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level
-          NAME=level_right_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level -screenshotAnswer right
-          NAME=level_wrong_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level -screenshotAnswer wrong
-          NAME=level_result_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen levelresult
           NAME=levels_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen levels
           NAME=feedquiz_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen feedquiz
+          NAME=feedguess_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen feedguess
+          NAME=expression_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expression
+          NAME=story_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen story
+          NAME=storyend_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen storyend
+          NAME=expression_en shoot -screenshotTab 0 -screenshotScreen expression
+          # The splash, caught while it shows, then the first onboarding page.
+          xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
+          xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage fr
+          sleep 0.6
+          xcrun simctl io "$DEVICE" screenshot "shots/splash.png"
+          sleep 4
+          xcrun simctl io "$DEVICE" screenshot "shots/onboarding.png"
+          for n in splash onboarding; do
+            sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+          done
           for f in shots/*.jpg; do
             echo "SHOT-BEGIN $(basename $f)"; base64 -i "$f" | fold -w 4000; echo "SHOT-END"
           done

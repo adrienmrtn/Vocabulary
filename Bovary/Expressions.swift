@@ -27,16 +27,37 @@ struct Idiom: Identifiable, Hashable, Decodable {
     let examples: [String]
     let quiz: Quiz?
 
-    /// The engraving at the top of the story, chosen by the expression's world.
-    var art: String {
-        let known = ["sea", "war", "farm", "kitchen", "court", "stage", "church", "trade"]
-        return "exp_" + (known.contains(theme) ? theme : "court")
+    /// The world the expression was born in, as a symbol and a colour.
+    var symbol: String {
+        switch theme {
+        case "sea": return "sailboat.fill"
+        case "war": return "shield.lefthalf.filled"
+        case "farm": return "leaf.fill"
+        case "kitchen": return "fork.knife"
+        case "stage": return "theatermasks.fill"
+        case "church": return "bell.fill"
+        case "trade": return "banknote.fill"
+        default: return "crown.fill"
+        }
+    }
+
+    var color: Color {
+        switch theme {
+        case "sea": return .sky
+        case "war": return .coral
+        case "farm": return .lagoon
+        case "kitchen": return .amber
+        case "stage": return .plum
+        case "church": return .amber
+        case "trade": return .lagoon
+        default: return .brandBlue
+        }
     }
 }
 
 enum ExpressionCatalog {
-    /// Off until the stories are ready to ship: the feed then shows words only.
-    static let enabled = false
+    /// When off, the feed shows words and questions only.
+    static let enabled = true
 
     private static var cache: (language: String, items: [Idiom])?
 
@@ -75,6 +96,29 @@ enum ExpressionCatalog {
     }
 }
 
+extension ExpressionCatalog {
+    /// Three meanings to choose from for an expression: its own and two of
+    /// other expressions, always the same ones in the same order for it.
+    static func choices(for item: Idiom) -> (options: [String], answer: Int) {
+        var seed: UInt64 = 5381
+        for byte in item.id.utf8 {
+            seed = (seed &* 33) &+ UInt64(byte)
+        }
+        func roll(_ bound: Int) -> Int {
+            seed = seed &* 6364136223846793005 &+ 1442695040888963407
+            return Int((seed >> 33) % UInt64(max(bound, 1)))
+        }
+        var pool = all.filter { $0.id != item.id && $0.meaning != item.meaning }.map(\.meaning)
+        var options: [String] = []
+        while options.count < 2, !pool.isEmpty {
+            options.append(pool.remove(at: roll(pool.count)))
+        }
+        let answer = roll(options.count + 1)
+        options.insert(item.meaning, at: answer)
+        return (options, answer)
+    }
+}
+
 /// Which stories were opened and which quizzes were answered. Kept on this device.
 enum ExpressionProgress {
     private static let readKey = "expressionsRead"
@@ -105,108 +149,152 @@ enum ExpressionProgress {
     }
 }
 
-extension Color {
-    static let brick = Color(hex: 0xE8553F)
-    static let ochre = Color(hex: 0xC8962E)
-    static let navy = Color(hex: 0x1B2A4A)
-    static let paper = Color(hex: 0xFBF3E8)
-}
-
-/// A thin ornament between sections: two rules and a small lozenge.
-struct Fleuron: View {
-    var color: Color = .ochre
-
-    var body: some View {
-        HStack(spacing: 10) {
-            Rectangle().fill(color.opacity(0.6)).frame(height: 1)
-            Image(systemName: "suit.diamond.fill")
-                .font(.system(size: 8))
-                .foregroundStyle(color)
-            Rectangle().fill(color.opacity(0.6)).frame(height: 1)
-        }
-        .frame(maxWidth: 160)
-        .accessibilityHidden(true)
-    }
-}
-
 // MARK: - Feed page
 
-/// An expression in the home feed: its engraving, the question it raises, and
-/// the way into its story.
+/// An expression in the home feed: the question it raises, a guess at what
+/// it means, then the way into its story.
 struct ExpressionPage: View {
     let item: Idiom
     let theme: AppTheme
     let open: () -> Void
-    @State private var sway = false
+
+    @State private var picked: Int?
+    @State private var bob = false
 
     var body: some View {
-        VStack(spacing: 18) {
-            Text(tr("Expression").uppercased())
-                .font(.system(size: 12, weight: .bold))
-                .kerning(2)
-                .foregroundStyle(Color.ochre)
-            Image(item.art)
-                .resizable()
-                .scaledToFill()
-                .frame(height: 150)
-                .frame(maxWidth: .infinity)
-                .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                    .strokeBorder(theme.text.opacity(0.15), lineWidth: 1))
-                .rotationEffect(.degrees(sway ? 0.6 : -0.6))
-                .accessibilityHidden(true)
+        let choices = ExpressionCatalog.choices(for: item)
+        VStack(spacing: 0) {
+            Spacer(minLength: 84)
+            HStack(spacing: 8) {
+                Image(systemName: item.symbol)
+                    .font(.system(size: 13, weight: .bold))
+                Text(tr("Expression").uppercased())
+                    .font(.system(size: 12, weight: .bold))
+                    .tracking(2)
+                Text(verbatim: "·")
+                Text(item.era.uppercased())
+                    .font(.system(size: 12, weight: .bold))
+                    .tracking(1)
+                    .lineLimit(1)
+            }
+            .opacity(0.6)
             Text(item.expression)
-                .font(.serif(40))
+                .font(.serif(38))
                 .multilineTextAlignment(.center)
                 .minimumScaleFactor(0.6)
                 .lineLimit(3)
-            Fleuron()
+                .padding(.top, 14)
             Text(item.hook)
-                .font(.serif(21, weight: .medium))
+                .font(.serif(19, weight: .medium))
                 .italic()
                 .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .opacity(0.85)
+                .lineLimit(3)
+                .minimumScaleFactor(0.8)
+                .opacity(0.75)
+                .padding(.top, 10)
+
+            Text(tr("What do you think it means?"))
+                .font(.system(size: 15, weight: .semibold))
+                .opacity(0.7)
+                .padding(.top, 24)
+            VStack(spacing: 9) {
+                ForEach(Array(choices.options.enumerated()), id: \.offset) { index, option in
+                    Button {
+                        guard picked == nil else { return }
+                        let right = index == choices.answer
+                        right ? Haptics.success() : Haptics.error()
+                        withAnimation(.spring(response: 0.35, dampingFraction: 0.65)) { picked = index }
+                        if right { League.shared.add(5) }
+                        Analytics.track("expression_guessed", ["id": item.id, "right": right])
+                    } label: {
+                        HStack(spacing: 10) {
+                            Text(option)
+                                .font(.system(size: 16, weight: .medium))
+                                .multilineTextAlignment(.leading)
+                                .lineLimit(3)
+                                .minimumScaleFactor(0.85)
+                            Spacer(minLength: 0)
+                            if picked != nil && index == choices.answer {
+                                Image(systemName: "checkmark.circle.fill")
+                            } else if picked == index {
+                                Image(systemName: "xmark.circle.fill")
+                            }
+                        }
+                        .foregroundStyle(textColor(index, answer: choices.answer))
+                        .padding(.horizontal, 18)
+                        .padding(.vertical, 12)
+                        .frame(maxWidth: .infinity, minHeight: 54, alignment: .leading)
+                        .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .fill(fill(index, answer: choices.answer)))
+                        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .strokeBorder(theme.text.opacity(picked == nil ? 0.22 : 0), lineWidth: 1.5))
+                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                    }
+                    .buttonStyle(PressStyle())
+                    .disabled(picked != nil)
+                }
+            }
+            .padding(.top, 12)
+
             Button {
                 Haptics.tap()
                 open()
             } label: {
                 HStack(spacing: 9) {
-                    Image(systemName: "book.pages.fill")
+                    Image(systemName: ExpressionProgress.read.contains(item.id) ? "checkmark" : "book.fill")
                         .font(.system(size: 15, weight: .semibold))
-                    Text(tr("Read the story"))
+                    Text(tr(ExpressionProgress.read.contains(item.id) ? "Already read" : "Read the story"))
                         .font(.system(size: 17, weight: .semibold))
                 }
                 .foregroundStyle(theme.ground)
-                .padding(.horizontal, 24)
+                .padding(.horizontal, 26)
                 .frame(height: 52)
                 .background(Capsule().fill(theme.text))
                 .contentShape(Capsule())
             }
             .buttonStyle(PressStyle())
-            .padding(.top, 6)
-            if ExpressionProgress.read.contains(item.id) {
-                Label(tr("Already read"), systemImage: "checkmark.seal.fill")
-                    .font(.system(size: 13, weight: .medium))
-                    .opacity(0.6)
-            }
+            .scaleEffect(picked != nil && bob ? 1.05 : 1)
+            .padding(.top, 20)
+
+            Spacer(minLength: 16)
+            Image(systemName: "chevron.compact.down")
+                .font(.system(size: 26, weight: .semibold))
+                .opacity(0.35)
+                .padding(.bottom, 92)
+                .accessibilityHidden(true)
         }
         .foregroundStyle(theme.text)
-        .padding(.horizontal, 28)
-        .onAppear {
-            withAnimation(.easeInOut(duration: 3).repeatForever(autoreverses: true)) {
-                sway = true
+        .padding(.horizontal, 26)
+        .onChange(of: picked) { _, value in
+            guard value != nil else { return }
+            // Once the guess is made, the story button calls softly.
+            withAnimation(.easeInOut(duration: 0.8).repeatForever(autoreverses: true).delay(0.5)) {
+                bob = true
             }
         }
+    }
+
+    private func fill(_ index: Int, answer: Int) -> Color {
+        guard let picked else { return theme.text.opacity(0.06) }
+        if index == answer { return .lagoon }
+        return index == picked ? .coral : theme.text.opacity(0.06)
+    }
+
+    private func textColor(_ index: Int, answer: Int) -> Color {
+        guard let picked else { return theme.text }
+        if index == answer || index == picked { return .white }
+        return theme.text.opacity(0.5)
     }
 }
 
 // MARK: - The story
 
-/// The whole story of an expression, in chapters that appear one after the
-/// other, then how it is used today and a question to finish.
+/// The story of an expression, told one chapter at a time: each tap brings
+/// the next, the bar on top fills, and a question closes it.
 struct ExpressionStoryView: View {
     let item: Idiom
+    /// Every chapter at once: for the screenshots taken by CI.
+    var openAll = false
     @Environment(\.dismiss) private var dismiss
     @State private var chaptersShown = 1
     @State private var picked: Int?
@@ -214,13 +302,16 @@ struct ExpressionStoryView: View {
     @State private var opened = Date()
 
     private var allShown: Bool { chaptersShown >= item.story.count }
+    /// The chapters, then the question: what the bar on top counts.
+    private var steps: Int { item.story.count + (item.quiz == nil ? 0 : 1) }
+    private var done: Int { chaptersShown + (picked == nil ? 0 : 1) }
 
     var body: some View {
-        ZStack(alignment: .top) {
-            Color.paper.ignoresSafeArea()
+        VStack(spacing: 0) {
+            header
             ScrollViewReader { reader in
                 ScrollView {
-                    VStack(alignment: .leading, spacing: 22) {
+                    VStack(alignment: .leading, spacing: 18) {
                         hero
                         chapters
                         if allShown {
@@ -228,34 +319,40 @@ struct ExpressionStoryView: View {
                                 .id("after")
                                 .transition(.opacity.combined(with: .move(edge: .bottom)))
                         } else {
-                            nextButton {
+                            PrimaryButton(title: "Continue the story", haptic: false) {
+                                Haptics.page()
                                 withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
                                     chaptersShown += 1
                                 }
-                                Haptics.page()
                                 if chaptersShown >= item.story.count {
                                     ExpressionProgress.markRead(item.id)
                                     Analytics.track("expression_story_finished", ["id": item.id])
                                 }
-                                withAnimation(.easeInOut(duration: 0.5)) {
-                                    reader.scrollTo("chapter\(chaptersShown - 1)", anchor: .top)
+                                let target = chaptersShown - 1
+                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
+                                    withAnimation(.easeInOut(duration: 0.5)) {
+                                        reader.scrollTo("chapter\(target)", anchor: .top)
+                                    }
                                 }
                             }
+                            .padding(.top, 4)
                         }
                     }
-                    .padding(.horizontal, 22)
+                    .padding(.horizontal, 20)
+                    .padding(.top, 8)
                     .padding(.bottom, 48)
                 }
                 .scrollIndicators(.hidden)
             }
-            closeBar
         }
-        .foregroundStyle(Color.navy)
+        .background(Color.cream.ignoresSafeArea())
+        .foregroundStyle(Color.ink)
         .onAppear {
             opened = Date()
             Analytics.track("expression_story_opened", ["id": item.id, "level": item.level])
             withAnimation(.spring(response: 0.7, dampingFraction: 0.8)) { heroIn = true }
             if item.story.count <= 1 { ExpressionProgress.markRead(item.id) }
+            if openAll { chaptersShown = item.story.count }
         }
         .onDisappear {
             Analytics.track("expression_story_closed", [
@@ -266,64 +363,62 @@ struct ExpressionStoryView: View {
         }
     }
 
-    private var closeBar: some View {
-        HStack {
-            Spacer()
+    /// The way out, and how far into the story the member is.
+    private var header: some View {
+        HStack(spacing: 14) {
             Button {
                 Haptics.tap()
                 dismiss()
             } label: {
                 Image(systemName: "xmark")
                     .font(.system(size: 16, weight: .bold))
-                    .foregroundStyle(Color.navy)
+                    .foregroundStyle(Color.ink)
                     .frame(width: 40, height: 40)
-                    .background(Circle().fill(Color.paper.opacity(0.92)))
-                    .overlay(Circle().stroke(Color.navy.opacity(0.2), lineWidth: 1))
+                    .background(Circle().fill(Color.white))
+                    .overlay(Circle().stroke(Color.line, lineWidth: 1))
             }
+            .buttonStyle(PressStyle())
             .accessibilityLabel(tr("Close"))
+            HStack(spacing: 5) {
+                ForEach(0..<max(steps, 1), id: \.self) { index in
+                    Capsule()
+                        .fill(index < done ? item.color : Color.line)
+                        .frame(height: 6)
+                }
+            }
+            .animation(.spring(response: 0.4, dampingFraction: 0.8), value: done)
+            .accessibilityHidden(true)
         }
-        .padding(.horizontal, 16)
+        .padding(.horizontal, 20)
         .padding(.top, 8)
+        .padding(.bottom, 10)
     }
 
     private var hero: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Image(item.art)
-                .resizable()
-                .scaledToFill()
-                .frame(height: 220)
-                .frame(maxWidth: .infinity)
-                .clipped()
-                .overlay(alignment: .bottom) {
-                    LinearGradient(colors: [.clear, Color.paper], startPoint: .center, endPoint: .bottom)
-                        .frame(height: 90)
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 10) {
+                IconDisc(symbol: item.symbol, color: item.color, size: 46)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(item.era.uppercased())
+                        .font(.system(size: 12, weight: .bold))
+                        .tracking(1.2)
+                        .foregroundStyle(item.color)
+                    Text(levelName)
+                        .font(.system(size: 13, weight: .semibold))
+                        .foregroundStyle(Color.muted)
                 }
-                .padding(.horizontal, -22)
-                .scaleEffect(heroIn ? 1 : 1.08)
-                .accessibilityHidden(true)
-            HStack(spacing: 8) {
-                Text(item.era.uppercased())
-                    .font(.system(size: 12, weight: .bold))
-                    .kerning(1.5)
-                    .foregroundStyle(Color.ochre)
-                Circle().fill(Color.ochre).frame(width: 4, height: 4)
-                Text(levelName.uppercased())
-                    .font(.system(size: 12, weight: .bold))
-                    .kerning(1.5)
-                    .foregroundStyle(Color.navy.opacity(0.5))
             }
             Text(item.expression)
-                .font(.serif(40))
+                .font(.serif(38))
                 .fixedSize(horizontal: false, vertical: true)
             Text(item.meaning)
-                .font(.serif(20, weight: .medium))
-                .italic()
-                .foregroundStyle(Color.navy.opacity(0.75))
+                .font(.serif(19, weight: .medium))
+                .foregroundStyle(Color.ink.opacity(0.72))
                 .fixedSize(horizontal: false, vertical: true)
-            Fleuron().padding(.top, 4)
         }
         .opacity(heroIn ? 1 : 0)
         .offset(y: heroIn ? 0 : 20)
+        .padding(.bottom, 6)
     }
 
     private var levelName: String {
@@ -335,87 +430,57 @@ struct ExpressionStoryView: View {
     }
 
     private var chapters: some View {
-        VStack(alignment: .leading, spacing: 0) {
+        VStack(alignment: .leading, spacing: 12) {
             ForEach(Array(item.story.prefix(chaptersShown).enumerated()), id: \.offset) { index, chapter in
-                HStack(alignment: .top, spacing: 14) {
-                    VStack(spacing: 0) {
-                        ZStack {
-                            Circle().fill(Color.brick)
-                            Text(roman(index + 1))
-                                .font(.serif(15))
-                                .foregroundStyle(Color.paper)
-                        }
-                        .frame(width: 34, height: 34)
-                        if index < item.story.count - 1 {
-                            Rectangle()
-                                .fill(Color.brick.opacity(0.3))
-                                .frame(width: 2)
-                                .frame(maxHeight: .infinity)
-                        }
-                    }
-                    VStack(alignment: .leading, spacing: 8) {
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack(spacing: 10) {
+                        Text(verbatim: "\(index + 1)")
+                            .font(.system(size: 14, weight: .bold))
+                            .foregroundStyle(.white)
+                            .frame(width: 28, height: 28)
+                            .background(Circle().fill(item.color))
                         Text(chapter.title)
                             .font(.serif(22))
                             .fixedSize(horizontal: false, vertical: true)
-                        Text(chapter.text)
-                            .font(.serif(19, weight: .medium))
-                            .lineSpacing(4)
-                            .foregroundStyle(Color.navy.opacity(0.88))
-                            .fixedSize(horizontal: false, vertical: true)
                     }
-                    .padding(.bottom, 26)
+                    Text(chapter.text)
+                        .font(.serif(19, weight: .medium))
+                        .lineSpacing(4)
+                        .foregroundStyle(Color.ink.opacity(0.88))
+                        .fixedSize(horizontal: false, vertical: true)
                 }
+                .padding(18)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
                 .id("chapter\(index)")
                 .transition(.asymmetric(insertion: .opacity.combined(with: .offset(y: 24)), removal: .opacity))
             }
         }
     }
 
-    private func roman(_ number: Int) -> String {
-        ["I", "II", "III", "IV", "V", "VI"][min(max(number, 1), 6) - 1]
-    }
-
-    private func nextButton(_ action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            HStack(spacing: 8) {
-                Text(tr("Continue the story"))
-                Image(systemName: "arrow.down")
-            }
-            .font(.system(size: 17, weight: .semibold))
-            .foregroundStyle(Color.paper)
-            .frame(maxWidth: .infinity)
-            .frame(height: 54)
-            .background(Capsule().fill(Color.navy))
-        }
-        .buttonStyle(PressStyle())
-    }
-
     private var after: some View {
         VStack(alignment: .leading, spacing: 18) {
-            VStack(alignment: .leading, spacing: 8) {
-                Text(tr("Today").uppercased())
-                    .font(.system(size: 12, weight: .bold))
-                    .kerning(1.5)
-                    .foregroundStyle(Color.ochre)
+            VStack(alignment: .leading, spacing: 10) {
+                Label(tr("Today"), systemImage: "quote.bubble.fill")
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundStyle(item.color)
                 Text(item.today)
                     .font(.serif(19, weight: .medium))
                     .fixedSize(horizontal: false, vertical: true)
-            }
-            VStack(alignment: .leading, spacing: 10) {
                 ForEach(item.examples, id: \.self) { example in
                     HStack(alignment: .top, spacing: 10) {
-                        Rectangle().fill(Color.brick).frame(width: 3)
+                        Capsule().fill(item.color).frame(width: 3)
                         Text(example)
                             .font(.serif(18, weight: .medium))
                             .italic()
                             .fixedSize(horizontal: false, vertical: true)
                     }
+                    .padding(.top, 2)
                 }
             }
-            .padding(16)
+            .padding(18)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.7)))
-            .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(Color.ochre.opacity(0.35)))
+            .card()
             if let quiz = item.quiz {
                 quizCard(quiz)
             }
@@ -425,26 +490,23 @@ struct ExpressionStoryView: View {
                     Text(tr("Share"))
                 }
                 .font(.system(size: 16, weight: .semibold))
-                .foregroundStyle(Color.navy)
+                .foregroundStyle(Color.ink)
                 .frame(maxWidth: .infinity)
-                .frame(height: 50)
-                .overlay(Capsule().stroke(Color.navy.opacity(0.3), lineWidth: 1.5))
+                .frame(height: 52)
+                .background(Capsule().fill(Color.white))
+                .overlay(Capsule().stroke(Color.line, lineWidth: 1.5))
             }
+            .buttonStyle(PressStyle())
+            PrimaryButton(title: "Done") { dismiss() }
         }
     }
 
     private func quizCard(_ quiz: Idiom.Quiz) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack(spacing: 10) {
-                Image("emma_thinking")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 54, height: 54)
-                    .accessibilityHidden(true)
-                Text(quiz.question)
-                    .font(.serif(20))
-                    .fixedSize(horizontal: false, vertical: true)
-            }
+            EmmaSays(pose: picked == nil ? .think : (picked == quiz.answer ? .cheer : .kind),
+                     text: picked == nil ? quiz.question
+                        : (picked == quiz.answer ? tr("Well done!") : tr("Not quite. Now you know.")),
+                     height: 96)
             ForEach(Array(quiz.choices.enumerated()), id: \.offset) { index, choice in
                 Button {
                     guard picked == nil else { return }
@@ -456,41 +518,36 @@ struct ExpressionStoryView: View {
                 } label: {
                     HStack {
                         Text(choice)
-                            .font(.system(size: 16, weight: .medium))
+                            .font(.system(size: 17, weight: .semibold))
                             .multilineTextAlignment(.leading)
                         Spacer(minLength: 8)
-                        if let picked, index == quiz.answer {
-                            Image(systemName: "checkmark.circle.fill").foregroundStyle(Color(hex: 0x3C8D5A))
+                        if picked != nil, index == quiz.answer {
+                            Image(systemName: "checkmark.circle.fill")
                         } else if picked == index {
-                            Image(systemName: "xmark.circle.fill").foregroundStyle(Color.brick)
+                            Image(systemName: "xmark.circle.fill")
                         }
                     }
-                    .foregroundStyle(Color.navy)
-                    .padding(.horizontal, 14)
-                    .frame(minHeight: 50)
-                    .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(fill(index, quiz)))
-                    .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .strokeBorder(Color.navy.opacity(0.15)))
+                    .foregroundStyle(picked != nil && (index == quiz.answer || index == picked) ? Color.white : Color.ink)
+                    .padding(.horizontal, 18)
+                    .padding(.vertical, 12)
+                    .frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
+                    .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(fill(index, quiz)))
+                    .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .strokeBorder(Color.line, lineWidth: picked == nil ? 1.5 : 0))
+                    .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                 }
                 .buttonStyle(PressStyle())
+                .disabled(picked != nil)
                 .scaleEffect(picked == index && index == quiz.answer ? 1.03 : 1)
             }
-            if let picked {
-                Text(picked == quiz.answer ? tr("Well done!") : tr("Not quite. Now you know."))
-                    .font(.serif(18))
-                    .foregroundStyle(picked == quiz.answer ? Color(hex: 0x3C8D5A) : Color.brick)
-                    .transition(.scale.combined(with: .opacity))
-            }
         }
-        .padding(16)
-        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
-        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(Color.navy.opacity(0.12)))
+        .padding(.top, 6)
     }
 
     private func fill(_ index: Int, _ quiz: Idiom.Quiz) -> Color {
-        guard let picked else { return Color.paper }
-        if index == quiz.answer { return Color(hex: 0xE3F1E6) }
-        if index == picked { return Color(hex: 0xFBE3DE) }
-        return Color.paper
+        guard let picked else { return Color.white }
+        if index == quiz.answer { return .lagoon }
+        if index == picked { return .coral }
+        return Color.white
     }
 }

@@ -1,0 +1,890 @@
+[
+ {
+  "id": "pl-polak-madry-po-szkodzie",
+  "expression": "Polak mądry po szkodzie",
+  "meaning": "Ktoś wyciąga wnioski dopiero po nieszczęściu, gdy jest już za późno.",
+  "level": 1,
+  "theme": "war",
+  "era": "XVI wiek",
+  "hook": "Kto utrwalił gorzką prawdę o mądrości po szkodzie?",
+  "story": [
+   {
+    "title": "Najazd na Podole",
+    "text": "W 1575 roku Tatarzy spustoszyli Podole i uprowadzili w jasyr wielu ludzi. Jan Kochanowski odpowiedział na tę klęskę „Pieśnią o spustoszeniu Podola”."
+   },
+   {
+    "title": "Gorzki rym",
+    "text": "Poeta pisze, że cieszy go rym „Polak mądry po szkodzie”, ale dodaje, że jeśli i to zawiedzie, Polak kupi sobie nowe przysłowie: „że i przed szkodą, i po szkodzie głupi”."
+   },
+   {
+    "title": "Starsze niż pieśń",
+    "text": "Kochanowski nazywa to powiedzenie rymem, a więc było znane już wcześniej. Dopiero jednak jego pieśń utrwaliła je na wieki w polskiej pamięci."
+   }
+  ],
+  "today": "Dziś mówimy tak, gdy ktoś zabezpiecza się dopiero po pożarze, powodzi czy włamaniu.",
+  "examples": [
+   "Alarm założyli dopiero po kradzieży. Polak mądry po szkodzie.",
+   "Kask kupiłem po wypadku, typowy Polak mądry po szkodzie."
+  ],
+  "quiz": {
+   "question": "Jakie wydarzenie skłoniło Kochanowskiego do napisania pieśni?",
+   "choices": [
+    "Najazd tatarski na Podole",
+    "Pożar Krakowa",
+    "Śmierć Zygmunta Augusta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-wyrwac-sie-jak-filip-z-konopi",
+  "expression": "Wyrwać się jak Filip z konopi",
+  "meaning": "Powiedzieć coś niestosownego lub nie na temat, odezwać się nagle i niezręcznie.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna polszczyzna",
+  "hook": "Kim był Filip, który wyskakiwał z konopi?",
+  "story": [
+   {
+    "title": "Żaden człowiek",
+    "text": "Filip z tego powiedzenia to wcale nie człowiek. W dawnej polszczyźnie Filipem nazywano żartobliwie zająca."
+   },
+   {
+    "title": "W konopiach",
+    "text": "Zające chętnie kryły się w gęstych łanach konopi. Spłoszone wyskakiwały z nich nagle, ku zaskoczeniu ludzi i psów."
+   },
+   {
+    "title": "Wiejski obraz",
+    "text": "Tak samo nagle odzywa się ktoś, kto wtrąca coś nie w porę. Obraz przetrwał, choć mało kto pamięta już zajęczego Filipa."
+   }
+  ],
+  "today": "Dziś mówimy tak o kimś, kto palnie coś niestosownego lub zupełnie nie na temat.",
+  "examples": [
+   "Wyrwał się jak Filip z konopi z pytaniem o pensję.",
+   "Przepraszam, że wyrywam się jak Filip z konopi, ale czy ktoś widział moje klucze?"
+  ],
+  "quiz": {
+   "question": "Kim był Filip w dawnej polszczyźnie?",
+   "choices": [
+    "Zającem",
+    "Pastuchem",
+    "Wiejskim błaznem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-jak-na-tureckim-kazaniu",
+  "expression": "Siedzieć jak na tureckim kazaniu",
+  "meaning": "Nic nie rozumieć z tego, co się słyszy.",
+  "level": 1,
+  "theme": "church",
+  "era": "Dawna Rzeczpospolita",
+  "hook": "Dlaczego kazanie po turecku było symbolem niezrozumienia?",
+  "story": [
+   {
+    "title": "Kazanie",
+    "text": "Kazanie było dla dawnych Polaków czymś najzwyklejszym w świecie. Słuchano go co niedzielę, w dobrze znanym języku."
+   },
+   {
+    "title": "Turecka mowa",
+    "text": "Imperium osmańskie było przez stulecia sąsiadem i przeciwnikiem Rzeczypospolitej. Język turecki pozostawał jednak dla przeciętnego szlachcica czy chłopa zupełnie obcy."
+   },
+   {
+    "title": "Swoje i obce",
+    "text": "Kazanie wygłoszone po turecku byłoby więc całkowicie niezrozumiałe. Z połączenia tego, co swojskie, z tym, co obce, zrodził się obraz słuchacza, który nic nie pojmuje."
+   }
+  ],
+  "today": "Dziś mówimy tak o wykładach, zebraniach czy filmach, z których nic nie zrozumieliśmy.",
+  "examples": [
+   "Na wykładzie z fizyki kwantowej siedziałem jak na tureckim kazaniu.",
+   "Babcia słuchała rozmowy o kryptowalutach jak tureckiego kazania."
+  ],
+  "quiz": {
+   "question": "Co sprawiało, że tureckie kazanie było niezrozumiałe?",
+   "choices": [
+    "Zbyt długi czas trwania",
+    "Brak organów",
+    "Obcy język"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-kupic-kota-w-worku",
+  "expression": "Kupić kota w worku",
+  "meaning": "Kupić coś bez obejrzenia i dać się oszukać.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Średniowiecze",
+  "hook": "Kto i po co sprzedawał kota w worku?",
+  "story": [
+   {
+    "title": "Targ",
+    "text": "Na dawnych targach drobne zwierzęta, na przykład prosięta, sprzedawano w workach, żeby łatwo je było zanieść do domu. Kupujący musiał ufać sprzedawcy."
+   },
+   {
+    "title": "Podstęp",
+    "text": "Według najczęstszego wyjaśnienia nieuczciwy sprzedawca wkładał do worka kota zamiast obiecanego zwierzęcia. Kupujący odkrywał oszustwo dopiero w domu."
+   },
+   {
+    "title": "Wspólna przestroga",
+    "text": "Podobne powiedzenia znają Niemcy i Anglicy, a Czesi kupują w worku zająca. Wszędzie przestroga brzmi tak samo: nie płać za to, czego nie widziałeś."
+   }
+  ],
+  "today": "Dziś mówimy tak o każdym zakupie lub umowie zawartej w ciemno.",
+  "examples": [
+   "Kupiłem samochód przez internet i okazało się, że to kot w worku.",
+   "Nie podpisuj umowy w ciemno, bo kupisz kota w worku."
+  ],
+  "quiz": {
+   "question": "Jakie zwierzę według tradycji podkładano w worku?",
+   "choices": [
+    "Kurę",
+    "Szczura",
+    "Kota"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-jak-zablocki-na-mydle",
+  "expression": "Wyjść jak Zabłocki na mydle",
+  "meaning": "Ponieść stratę zamiast spodziewanego zysku.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Anegdota szlachecka",
+  "hook": "Co stało się z mydłem pana Zabłockiego?",
+  "story": [
+   {
+    "title": "Szlachcic i interes",
+    "text": "Powiedzenie łączy się z anegdotą o szlachcicu Zabłockim, który chciał zarobić na handlu mydłem. Jego osoby ani daty zdarzenia nie da się potwierdzić w dokumentach."
+   },
+   {
+    "title": "Mydło w wodzie",
+    "text": "Najczęściej opowiada się, że chcąc uniknąć cła, przewoził mydło rzeką zanurzone pod wodą. Mydło oczywiście się rozpuściło. W innych wersjach barka z towarem po prostu zatonęła."
+   },
+   {
+    "title": "Zysk na straty",
+    "text": "Niezależnie od wersji morał jest jeden: interes, który miał przynieść krocie, przyniósł same straty."
+   }
+  ],
+  "today": "Dziś mówimy tak o każdej inwestycji czy pomyśle, który zamiast zysku przyniósł stratę.",
+  "examples": [
+   "Na tej lokacie wyszedłem jak Zabłocki na mydle.",
+   "Miasto wyszło na festiwalu jak Zabłocki na mydle."
+  ],
+  "quiz": {
+   "question": "Co według najpopularniejszej wersji stało się z mydłem?",
+   "choices": [
+    "Zjadły je szczury",
+    "Zabrali je celnicy",
+    "Rozpuściło się w wodzie"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-bic-sie-w-piersi",
+  "expression": "Bić się w piersi",
+  "meaning": "Przyznawać się do winy, okazywać skruchę.",
+  "level": 1,
+  "theme": "church",
+  "era": "Tradycja chrześcijańska",
+  "hook": "Skąd wziął się gest uderzania się w pierś?",
+  "story": [
+   {
+    "title": "Celnik w świątyni",
+    "text": "W Ewangelii według świętego Łukasza celnik staje z daleka w świątyni i bije się w piersi, mówiąc: Boże, miej litość dla mnie, grzesznika."
+   },
+   {
+    "title": "W liturgii",
+    "text": "Gest wszedł do liturgii. W spowiedzi powszechnej, przy słowach „moja wina”, wierni po dziś dzień uderzają się w pierś."
+   },
+   {
+    "title": "Poza kościołem",
+    "text": "Ze świątyni gest przeszedł do języka. W piersi bije się polityk, który przeprasza, i każdy, kto publicznie przyznaje się do błędu."
+   }
+  ],
+  "today": "Dziś mówimy tak często z ironią, gdy czyjaś skrucha wydaje się na pokaz.",
+  "examples": [
+   "Minister bił się w piersi, ale nikt mu nie uwierzył.",
+   "Biję się w piersi: zapomniałem o twoich urodzinach."
+  ],
+  "quiz": {
+   "question": "Kto w Ewangelii Łukasza bije się w piersi?",
+   "choices": [
+    "Celnik",
+    "Faryzeusz",
+    "Piotr"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-szczury-uciekaja-z-tonacego-okretu",
+  "expression": "Szczury uciekają z tonącego okrętu",
+  "meaning": "Pierwsi porzucają wspólną sprawę ci, którzy wyczuwają klęskę, zwykle najmniej lojalni.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Epoka żagli",
+  "hook": "Czy szczury naprawdę wiedzą, że statek zatonie?",
+  "story": [
+   {
+    "title": "Wierzenie marynarzy",
+    "text": "Wśród żeglarzy krążyło przekonanie, że szczury opuszczają statek, któremu grozi nieszczęście. Ich ucieczka miała być złym znakiem."
+   },
+   {
+    "title": "Szekspir",
+    "text": "Ten obraz zna już Szekspir. W „Burzy” Prospero opowiada o zbutwiałej łodzi, którą nawet szczury instynktownie opuściły."
+   },
+   {
+    "title": "W polityce",
+    "text": "Dziś powiedzenie odnosi się do ludzi, którzy porzucają firmę, partię czy przywódcę, gdy tylko pojawiają się kłopoty."
+   }
+  ],
+  "today": "Mówimy tak z pogardą o tych, którzy porzucają wspólną sprawę w chwili kryzysu.",
+  "examples": [
+   "Gdy firma zaczęła tonąć w długach, szczury uciekały z tonącego okrętu.",
+   "Po przegranych wyborach posłowie uciekali jak szczury z tonącego okrętu."
+  ],
+  "quiz": {
+   "question": "W którym dramacie Szekspira szczury opuszczają łódź?",
+   "choices": [
+    "„Burza”",
+    "„Hamlet”",
+    "„Otello”"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-sloma-z-butow-wystaje",
+  "expression": "Słoma z butów wystaje",
+  "meaning": "Widać czyjeś proste pochodzenie lub brak ogłady.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna wieś",
+  "hook": "Dlaczego ze starych butów wystawała słoma?",
+  "story": [
+   {
+    "title": "Ciepło w trzewikach",
+    "text": "Na dawnej wsi do butów i chodaków wkładano słomę. Ocieplała stopy zimą i wypełniała za duże obuwie."
+   },
+   {
+    "title": "Znak rozpoznawczy",
+    "text": "Słoma wystająca z butów zdradzała, że ktoś przyszedł prosto ze wsi. W mieście czy na dworze był to wyraźny znak pochodzenia."
+   },
+   {
+    "title": "Pogardliwy przytyk",
+    "text": "Powiedzenie niesie w sobie pogardę wobec chłopskiego pochodzenia. Dziś używa się go wobec dorobkiewiczów, którzy mimo pieniędzy nie pozbyli się prostackich nawyków."
+   }
+  ],
+  "today": "Dziś mówimy tak o kimś, kto mimo awansu czy majątku zdradza brak ogłady.",
+  "examples": [
+   "Kupił willę i limuzynę, ale słoma z butów mu wystaje.",
+   "Uważaj, żeby nie wyszło, że słoma ci z butów wystaje."
+  ],
+  "quiz": {
+   "question": "Po co wkładano słomę do butów?",
+   "choices": [
+    "Dla ciepła i wypełnienia",
+    "Dla zapachu",
+    "Na szczęście"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-dostac-czarna-polewke",
+  "expression": "Dostać czarną polewkę",
+  "meaning": "Zostać odrzuconym jako kandydat do ręki panny; spotkać się z odmową.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Obyczaj szlachecki",
+  "hook": "Co oznaczała zupa podana konkurentowi w szlacheckim dworze?",
+  "story": [
+   {
+    "title": "Konkury",
+    "text": "W dawnej Polsce kandydat na męża przybywał do dworu panny w konkury. Rodzina nie zawsze odmawiała mu wprost, słowami."
+   },
+   {
+    "title": "Czernina",
+    "text": "Znakiem odmowy było podanie czarnej polewki, czyli czerniny, zupy z kaczej lub gęsiej krwi. Konkurent, który ją dostał, wiedział, że może wracać do domu."
+   },
+   {
+    "title": "Delikatna odmowa",
+    "text": "Taki sposób oszczędzał obu stronom przykrej rozmowy. Obyczaj zniknął, ale zwrot pozostał w języku i w literaturze."
+   }
+  ],
+  "today": "Dziś mówimy tak żartobliwie o każdej odmowie, nie tylko matrymonialnej.",
+  "examples": [
+   "Oświadczył się, ale dostał czarną polewkę.",
+   "Nasza oferta dostała od inwestora czarną polewkę."
+  ],
+  "quiz": {
+   "question": "Z czego przyrządzano czarną polewkę?",
+   "choices": [
+    "Z czarnej porzeczki",
+    "Z kaczej lub gęsiej krwi",
+    "Z jagód i miodu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-nie-zasypiac-gruszek-w-popiele",
+  "expression": "Nie zasypiać gruszek w popiele",
+  "meaning": "Nie zaniedbywać okazji ani obowiązków.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Dawna polszczyzna",
+  "hook": "Dlaczego gruszki trzymano w popiele?",
+  "story": [
+   {
+    "title": "Pieczenie w popiele",
+    "text": "Dawniej owoce, na przykład gruszki, pieczono w gorącym popiele paleniska. Był to prosty przysmak dawnej kuchni."
+   },
+   {
+    "title": "Uwaga przy ogniu",
+    "text": "Pieczenie w popiele wymagało czujności. Kto zasnął, mógł potem znaleźć gruszki spalone na węgiel."
+   },
+   {
+    "title": "Okazja, która przepada",
+    "text": "Z kuchennej przestrogi zrodziło się powiedzenie o czujności w życiu. Kto nie zasypia gruszek w popiele, nie przepuszcza żadnej szansy."
+   }
+  ],
+  "today": "Dziś mówimy tak o kimś, kto szybko wykorzystuje nadarzające się okazje.",
+  "examples": [
+   "Konkurencja nie zasypia gruszek w popiele.",
+   "Nie zasypiaj gruszek w popiele i złóż wniosek jeszcze dziś."
+  ],
+  "quiz": {
+   "question": "Co groziło gruszkom, gdy ktoś zasnął?",
+   "choices": [
+    "Zjedzenie przez psa",
+    "Spalenie",
+    "Zamarznięcie"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-ostal-ci-sie-ino-sznur",
+  "expression": "Ostał ci się ino sznur",
+  "meaning": "Zmarnowałeś wielką szansę i zostało ci tylko coś bezwartościowego.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1901",
+  "hook": "Jak Jasiek zgubił złoty róg?",
+  "story": [
+   {
+    "title": "„Wesele”",
+    "text": "Słowa pochodzą z dramatu Stanisława Wyspiańskiego „Wesele”, wystawionego po raz pierwszy w Krakowie w 1901 roku. Akcja toczy się podczas wesela w podkrakowskich Bronowicach."
+   },
+   {
+    "title": "Złoty róg",
+    "text": "Złoty róg, którego dźwięk ma poderwać naród do czynu, trafia do rąk Jaśka. Chłopak schyla się po swoją czapkę z pawich piór i gubi róg."
+   },
+   {
+    "title": "Pieśń Chochoła",
+    "text": "W finale Chochoł śpiewa: „Miałeś, chamie, złoty róg (…) ostał ci się ino sznur”. Słowa stały się symbolem zmarnowanej szansy."
+   }
+  ],
+  "today": "Dziś cytujemy te słowa, gdy ktoś zaprzepaścił wielką okazję przez drobiazg.",
+  "examples": [
+   "Mieli mistrzostwo na wyciągnięcie ręki, a ostał im się ino sznur.",
+   "Sprzedał akcje za wcześnie i ostał mu się ino sznur."
+  ],
+  "quiz": {
+   "question": "Po co schylił się Jasiek, gubiąc złoty róg?",
+   "choices": [
+    "Po kieliszek wódki",
+    "Po zgubioną podkowę",
+    "Po czapkę z pawich piór"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-spalic-na-panewce",
+  "expression": "Spalić na panewce",
+  "meaning": "Nie powieść się, nie przynieść skutku.",
+  "level": 2,
+  "theme": "war",
+  "era": "Czasy broni skałkowej",
+  "hook": "Co to była panewka i dlaczego coś na niej spalało?",
+  "story": [
+   {
+    "title": "Broń skałkowa",
+    "text": "W dawnych muszkietach i pistoletach skałkowych proch zapałowy sypano do małego wgłębienia zwanego panewką. Iskra z krzesiwa zapalała go."
+   },
+   {
+    "title": "Nieudany strzał",
+    "text": "Ogień z panewki miał przez otwór zapałowy dotrzeć do ładunku w lufie. Czasem jednak proch spłonął tylko na panewce: był błysk i dym, a strzału nie było."
+   },
+   {
+    "title": "Plany, które zawodzą",
+    "text": "Tak samo spala na panewce zamach, akcja czy wielki plan, który mimo hałasu i przygotowań kończy się niczym."
+   }
+  ],
+  "today": "Mówimy tak o przedsięwzięciach, które spełzły na niczym.",
+  "examples": [
+   "Plan obalenia prezesa spalił na panewce.",
+   "Reforma spaliła na panewce już po miesiącu."
+  ],
+  "quiz": {
+   "question": "Co to była panewka?",
+   "choices": [
+    "Mała patelnia obozowa",
+    "Rodzaj hełmu",
+    "Wgłębienie na proch zapałowy w broni"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-za-krola-sasa",
+  "expression": "Za króla Sasa jedz, pij i popuszczaj pasa",
+  "meaning": "O czasach beztroskiego dobrobytu i biesiad, bez troski o przyszłość.",
+  "level": 2,
+  "theme": "court",
+  "era": "XVIII wiek",
+  "hook": "Dlaczego za saskich królów trzeba było popuszczać pasa?",
+  "story": [
+   {
+    "title": "Sasi na tronie",
+    "text": "W latach 1697–1763 królami Polski byli dwaj elektorzy sascy: August II Mocny i August III. Ich panowanie nazwano czasami saskimi."
+   },
+   {
+    "title": "Biesiady",
+    "text": "Epoka zapisała się w pamięci jako czas wystawnych uczt, zabaw i szlacheckiego dostatku, przy jednoczesnym słabnięciu państwa."
+   },
+   {
+    "title": "Gorzka ocena",
+    "text": "Powiedzenie oddaje późniejszą, krytyczną ocenę tych lat. Dzisiejsi historycy patrzą na epokę saską bardziej wszechstronnie, ale przysłowie utrwaliło jej obraz jako czasu beztroski."
+   }
+  ],
+  "today": "Dziś cytujemy je o okresach beztroskiego dobrobytu i rozrzutności.",
+  "examples": [
+   "W firmie panowało „za króla Sasa jedz, pij i popuszczaj pasa”, aż przyszedł kryzys.",
+   "Święta u babci to zawsze czasy króla Sasa."
+  ],
+  "quiz": {
+   "question": "Skąd pochodzili królowie, o których mowa?",
+   "choices": [
+    "Z Saksonii",
+    "Ze Szwecji",
+    "Z Węgier"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-od-sasa-do-lasa",
+  "expression": "Od Sasa do lasa",
+  "meaning": "Bez ładu i składu; o czymś złożonym z niepasujących do siebie elementów.",
+  "level": 2,
+  "theme": "court",
+  "era": "XVIII wiek",
+  "hook": "Kim byli Sas i Las?",
+  "story": [
+   {
+    "title": "Dwóch królów",
+    "text": "Na początku XVIII wieku o polski tron rywalizowali August II Sas i Stanisław Leszczyński. Szlachta dzieliła się na ich stronników, a wielu zmieniało obóz."
+   },
+   {
+    "title": "Dwa wyjaśnienia",
+    "text": "Według jednego „Las” to skrót od nazwiska Leszczyńskiego, a powiedzenie kpi ze szlachty przechodzącej od jednego króla do drugiego. Według innego chodzi o przeciwników Sasa, którzy uciekali do lasów."
+   },
+   {
+    "title": "Bez ładu",
+    "text": "Z czasem zwrot oderwał się od polityki. Dziś „od Sasa do lasa” oznacza po prostu chaotyczną mieszaninę."
+   }
+  ],
+  "today": "Mówimy tak o wypowiedziach, programach czy zbiorach, w których wszystko jest pomieszane.",
+  "examples": [
+   "Jego wykład był od Sasa do lasa.",
+   "Na tej imprezie muzyka leciała od Sasa do lasa."
+  ],
+  "quiz": {
+   "question": "O jaki tron rywalizowali Sas i Leszczyński?",
+   "choices": [
+    "Polski",
+    "Szwedzki",
+    "Czeski"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-zaplacic-frycowe",
+  "expression": "Zapłacić frycowe",
+  "meaning": "Ponieść koszty lub straty z powodu braku doświadczenia.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Dawne zwyczaje",
+  "hook": "Kim był fryc i za co płacił?",
+  "story": [
+   {
+    "title": "Fryc",
+    "text": "Frycem nazywano nowicjusza, kogoś początkującego. Słowo pochodzi od niemieckiego imienia Fritz."
+   },
+   {
+    "title": "Opłata nowicjusza",
+    "text": "Frycowe było dawniej opłatą lub poczęstunkiem, którym nowicjusz wkupywał się do grona doświadczonych towarzyszy."
+   },
+   {
+    "title": "Nauka kosztuje",
+    "text": "Dziś frycowe płaci każdy, kto uczy się na własnych błędach. Strata jest ceną za doświadczenie."
+   }
+  ],
+  "today": "Mówimy tak o pierwszych, kosztownych błędach w nowej pracy, interesie czy roli.",
+  "examples": [
+   "Na pierwszym mieszkaniu zapłaciłem frycowe.",
+   "Beniaminek ligi płaci frycowe."
+  ],
+  "quiz": {
+   "question": "Od jakiego słowa pochodzi „fryc”?",
+   "choices": [
+    "Od łacińskiego frico",
+    "Od nazwy miasta Fryburg",
+    "Od niemieckiego imienia Fritz"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-spuscic-z-tonu",
+  "expression": "Spuścić z tonu",
+  "meaning": "Stać się mniej zarozumiałym, złagodzić żądania lub zachowanie.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Język muzyczny",
+  "hook": "Jak muzyka nauczyła nas pokory?",
+  "story": [
+   {
+    "title": "Ton w muzyce",
+    "text": "W muzyce ton to wysokość dźwięku. Spuścić z tonu znaczyło obniżyć dźwięk, zaśpiewać lub zagrać niżej."
+   },
+   {
+    "title": "Ton w mowie",
+    "text": "Ton ma także mowa. Podniesiony głos kojarzy się z wyniosłością i gniewem, niższy ze spokojem i ustępliwością."
+   },
+   {
+    "title": "Pokora",
+    "text": "Kto spuszcza z tonu, przestaje się wywyższać. Najczęściej robi to pod wpływem okoliczności: porażki, krytyki albo silniejszego przeciwnika."
+   }
+  ],
+  "today": "Mówimy tak o kimś, kto po porażce lub krytyce staje się mniej pewny siebie.",
+  "examples": [
+   "Po przegranej drużyna wyraźnie spuściła z tonu.",
+   "Szef spuścił z tonu, gdy zobaczył wyniki."
+  ],
+  "quiz": {
+   "question": "Co znaczy ton w języku muzyki?",
+   "choices": [
+    "Wysokość dźwięku",
+    "Szybkość utworu",
+    "Liczbę instrumentów"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-chocholi-taniec",
+  "expression": "Chocholi taniec",
+  "meaning": "Stan marazmu, bezwładu i zbiorowej niemocy.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1901",
+  "hook": "Kto tańczy w finale „Wesela” i dlaczego nie może przestać?",
+  "story": [
+   {
+    "title": "Chochoł",
+    "text": "Chochoł to krzak róży okryty na zimę słomą. W „Weselu” Wyspiańskiego ożywa i staje się jedną z najbardziej tajemniczych postaci dramatu."
+   },
+   {
+    "title": "Taniec bez końca",
+    "text": "W finale goście weselni, zamiast ruszyć do czynu, tańczą jak w transie w rytm muzyki Chochoła. Nikt nie potrafi się wyrwać."
+   },
+   {
+    "title": "Symbol",
+    "text": "Scena stała się symbolem zbiorowej niemocy i uśpienia. Publicyści sięgają po nią, gdy opisują społeczeństwo zamknięte w jałowym kręgu."
+   }
+  ],
+  "today": "Mówimy o chocholim tańcu, gdy ludzie lub instytucje kręcą się w miejscu, niezdolni do działania.",
+  "examples": [
+   "Debata o reformie zamieniła się w chocholi taniec.",
+   "Partie od lat tkwią w chocholim tańcu."
+  ],
+  "quiz": {
+   "question": "Czym jest chochoł poza sceną?",
+   "choices": [
+    "Strachem na wróble",
+    "Krzakiem okrytym słomą na zimę",
+    "Ludowym instrumentem"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-polozyc-sie-rejtanem",
+  "expression": "Położyć się Rejtanem",
+  "meaning": "Gwałtownie, z poświęceniem sprzeciwiać się czemuś.",
+  "level": 3,
+  "theme": "court",
+  "era": "1773",
+  "hook": "Dlaczego poseł położył się w progu sali obrad?",
+  "story": [
+   {
+    "title": "Sejm rozbiorowy",
+    "text": "W 1773 roku zebrał się w Warszawie sejm, który miał zatwierdzić pierwszy rozbiór Polski. Poseł nowogródzki Tadeusz Rejtan stanął na czele protestu."
+   },
+   {
+    "title": "Gest w progu",
+    "text": "Według relacji Rejtan położył się w drzwiach sali, by nie wypuścić posłów. Protest nie zatrzymał jednak biegu wydarzeń."
+   },
+   {
+    "title": "Obraz Matejki",
+    "text": "Scenę uwiecznił w 1866 roku Jan Matejko na obrazie „Rejtan – upadek Polski”. Odtąd gest posła stał się symbolem rozpaczliwego sprzeciwu."
+   }
+  ],
+  "today": "Dziś kładzie się Rejtanem ktoś, kto dramatycznie protestuje przeciw decyzji, zwykle bez skutku.",
+  "examples": [
+   "Opozycja położyła się Rejtanem przed głosowaniem.",
+   "Dziadek kładł się Rejtanem, gdy chcieliśmy sprzedać działkę."
+  ],
+  "quiz": {
+   "question": "Kto namalował scenę z Rejtanem?",
+   "choices": [
+    "Józef Chełmoński",
+    "Artur Grottger",
+    "Jan Matejko"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-prawem-kaduka",
+  "expression": "Prawem kaduka",
+  "meaning": "Bezprawnie, samowolnie, bez żadnego tytułu.",
+  "level": 3,
+  "theme": "court",
+  "era": "Dawna Rzeczpospolita",
+  "hook": "Co to był kaduk i dlaczego jego prawo stało się bezprawiem?",
+  "story": [
+   {
+    "title": "Spadek bez dziedzica",
+    "text": "Kaduk to dawny termin prawny: majątek, który pozostał bez prawowitego spadkobiercy. Instytucja wywodzi się z rzymskiego ius caducum."
+   },
+   {
+    "title": "Dar króla",
+    "text": "W Rzeczypospolitej taki majątek przypadał królowi, który mógł go nadać innej osobie. Konstytucje sejmowe z XVI wieku zobowiązały go do nadawania kaduków wyłącznie szlachcie."
+   },
+   {
+    "title": "Nadużycia",
+    "text": "Starania o kaduki bywały okazją do nadużyć i zawłaszczeń. Z czasem „prawem kaduka” zaczęło oznaczać zagarnięcie czegoś bez żadnego prawa."
+   }
+  ],
+  "today": "Mówimy tak o kimś, kto przywłaszcza sobie coś samowolnie, bez żadnego tytułu.",
+  "examples": [
+   "Sąsiad prawem kaduka zajął część naszej działki.",
+   "Rządzi tu prawem kaduka, choć nikt go nie wybrał."
+  ],
+  "quiz": {
+   "question": "Co oznaczał kaduk w dawnym prawie?",
+   "choices": [
+    "Karę chłosty",
+    "Majątek bez prawowitego dziedzica",
+    "Podatek od soli"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-pospolite-ruszenie",
+  "expression": "Pospolite ruszenie",
+  "meaning": "Masowe, zwykle spontaniczne zaangażowanie wielu ludzi w jakąś sprawę.",
+  "level": 3,
+  "theme": "war",
+  "era": "Dawna Rzeczpospolita",
+  "hook": "Kogo wzywano, gdy ogłaszano pospolite ruszenie?",
+  "story": [
+   {
+    "title": "Obowiązek szlachty",
+    "text": "Pospolite ruszenie było wezwaniem całej szlachty do zbrojnej obrony kraju. Na wici rozesłane z polecenia króla szlachcic miał stawić się konno i pod bronią."
+   },
+   {
+    "title": "Siła i słabość",
+    "text": "Pospolite ruszenie było liczne, ale słabo wyszkolone i trudne do dowodzenia. Z czasem jego znaczenie wojskowe malało na rzecz wojska zaciężnego."
+   },
+   {
+    "title": "Wszyscy do dzieła",
+    "text": "Dziś pospolitym ruszeniem nazywamy każdą masową mobilizację: przy powodzi, zbiórce czy sprzątaniu lasu."
+   }
+  ],
+  "today": "Dziś mówimy tak o masowej, zwykle oddolnej mobilizacji ludzi.",
+  "examples": [
+   "Do układania worków z piaskiem stanęło pospolite ruszenie mieszkańców.",
+   "Zbiórka na schronisko zamieniła się w pospolite ruszenie."
+  ],
+  "quiz": {
+   "question": "Kto podlegał obowiązkowi pospolitego ruszenia?",
+   "choices": [
+    "Chłopi",
+    "Szlachta",
+    "Mieszczanie"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-znac-sie-jak-lyse-konie",
+  "expression": "Znać się jak łyse konie",
+  "meaning": "Znać się bardzo dobrze i od dawna.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Dawna wieś",
+  "hook": "Dlaczego łyse konie łatwo rozpoznać?",
+  "story": [
+   {
+    "title": "Łysina konia",
+    "text": "Łysy koń to nie koń bez sierści. W języku hodowców łysina to biała pręga lub plama na czole i pysku konia."
+   },
+   {
+    "title": "Znak rozpoznawczy",
+    "text": "Konia z łysiną łatwo rozpoznać nawet z daleka i w gromadzie innych. Każdy we wsi wiedział, czyj to koń."
+   },
+   {
+    "title": "Ludzie jak konie",
+    "text": "Ludzie, którzy znają się jak łyse konie, rozpoznaliby się wszędzie. Powiedzenie podkreśla długą i dobrą, czasem aż za dobrą znajomość."
+   }
+  ],
+  "today": "Dziś mówimy tak o starych znajomych, którzy niczym się już nie zaskoczą.",
+  "examples": [
+   "Z Markiem znamy się jak łyse konie.",
+   "W tym miasteczku wszyscy znają się jak łyse konie."
+  ],
+  "quiz": {
+   "question": "Co oznacza łysina u konia?",
+   "choices": [
+    "Brak grzywy",
+    "Starość",
+    "Białą plamę lub pręgę na głowie"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "pl-isc-jak-po-grudzie",
+  "expression": "Iść jak po grudzie",
+  "meaning": "Postępować z wielkim trudem, opornie.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Dawne drogi",
+  "hook": "Czym była gruda, po której tak źle się szło?",
+  "story": [
+   {
+    "title": "Zamarznięte błoto",
+    "text": "Gruda to zamarznięta, nierówna ziemia lub błoto pełne twardych brył. Na nieutwardzonych drogach pojawiała się każdej jesieni i zimy."
+   },
+   {
+    "title": "Męka podróży",
+    "text": "Jazda wozem po grudzie była powolna i ciężka: koła podskakiwały, konie się męczyły, a podróż ciągnęła się bez końca."
+   },
+   {
+    "title": "Opór materii",
+    "text": "Tak samo idzie praca, rozmowa czy reforma, która posuwa się z trudem. Powiedzenie przypomina czasy, gdy każda droga była wyzwaniem."
+   }
+  ],
+  "today": "Mówimy tak o każdym zadaniu, które posuwa się powoli i z oporem.",
+  "examples": [
+   "Negocjacje szły jak po grudzie.",
+   "Nauka niemieckiego idzie mi jak po grudzie."
+  ],
+  "quiz": {
+   "question": "Czym jest gruda?",
+   "choices": [
+    "Rodzajem sań",
+    "Zamarzniętą, grudowatą ziemią",
+    "Bagnistą łąką"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-krakowskim-targiem",
+  "expression": "Krakowskim targiem",
+  "meaning": "Na zasadzie kompromisu, w połowie drogi.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Dawna Polska",
+  "hook": "Co ma Kraków wspólnego z kompromisem?",
+  "story": [
+   {
+    "title": "Targowanie się",
+    "text": "Na dawnych targach cena rzadko była stała. Kupujący i sprzedający targowali się, aż spotkali się gdzieś pośrodku."
+   },
+   {
+    "title": "Kraków",
+    "text": "Kraków był przez wieki jednym z największych ośrodków handlu w Polsce. Zwrot najczęściej wiąże się z targowaniem na tamtejszym rynku, choć pewnego źródła powiedzenia nie znamy."
+   },
+   {
+    "title": "Kompromis",
+    "text": "Dziś krakowskim targiem dochodzimy do porozumienia w polityce, w rodzinie i w pracy, gdy każda strona trochę ustępuje."
+   }
+  ],
+  "today": "Mówimy tak o ugodzie, w której każda strona rezygnuje z części żądań.",
+  "examples": [
+   "Krakowskim targiem ustaliliśmy cenę na tysiąc złotych.",
+   "Koalicja zawarła porozumienie krakowskim targiem."
+  ],
+  "quiz": {
+   "question": "Co znaczy dojść do zgody krakowskim targiem?",
+   "choices": [
+    "Ustąpić we wszystkim",
+    "Zawrzeć kompromis w połowie drogi",
+    "Rozstrzygnąć spór losowaniem"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-zastaw-sie-a-postaw-sie",
+  "expression": "Zastaw się, a postaw się",
+  "meaning": "Wydać ponad stan, byle wypaść okazale, zwłaszcza przy gościnie.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Kultura szlachecka",
+  "hook": "Dlaczego szlachcic zadłużał się, by ugościć sąsiadów?",
+  "story": [
+   {
+    "title": "Honor gospodarza",
+    "text": "W kulturze szlacheckiej gościnność była sprawą honoru. Hojny stół świadczył o pozycji i godności gospodarza."
+   },
+   {
+    "title": "Zastaw",
+    "text": "Zastawić się to oddać coś w zastaw, czyli pożyczyć pod zabezpieczenie. Powiedzenie mówi więc: zadłuż się, ale pokaż się z najlepszej strony."
+   },
+   {
+    "title": "Przestroga i ironia",
+    "text": "Rozrzutność na pokaz bywała krytykowana już w dawnej literaturze. Dziś powiedzenie brzmi ironicznie wobec wesel na kredyt i przyjęć ponad stan."
+   }
+  ],
+  "today": "Dziś mówimy tak ironicznie o wydatkach ponad stan, by zrobić wrażenie.",
+  "examples": [
+   "Wzięli kredyt na wesele, bo zastaw się, a postaw się.",
+   "U nich na święta zawsze zastaw się, a postaw się."
+  ],
+  "quiz": {
+   "question": "Co znaczy „zastawić się”?",
+   "choices": [
+    "Nakryć stół",
+    "Oddać coś w zastaw, zadłużyć się",
+    "Zasłonić się tarczą"
+   ],
+   "answer": 1
+  }
+ }
+]

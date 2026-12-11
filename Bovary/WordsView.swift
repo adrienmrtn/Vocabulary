@@ -13,6 +13,9 @@ struct WordsView: View {
     @State private var words: [Word] = []
     /// Expressions slipped into the feed, one every few words.
     @State private var idioms: [Idiom] = []
+    /// The pages of the feed, laid out once per load so a question keeps its
+    /// word and its choices while the member scrolls.
+    @State private var items: [FeedItem] = []
     @State private var story: Idiom?
     /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
@@ -114,6 +117,7 @@ struct WordsView: View {
         } else {
             idioms = []
         }
+        items = layout()
         loaded = key
         current = nil
         if let first = words.first {
@@ -216,18 +220,32 @@ struct WordsView: View {
 
     // MARK: Feed
 
-    /// The words, with an expression after every fourth one, from the fourth
-    /// on, and after every fifth word a question on one seen just before.
-    private var items: [FeedItem] {
+    /// The words, and after every second one something to play with, in
+    /// turn: a new word to guess, an expression and its story, a question on
+    /// a word seen a moment ago, another expression. Never after the last word.
+    private func layout() -> [FeedItem] {
         var result: [FeedItem] = []
         var pending = idioms[...]
+        var excluded = Set(words.map(\.text))
+        excluded.formUnion(store.state.history.map(\.lemma))
         for (index, word) in words.enumerated() {
             result.append(.word(word))
-            if (index + 1) % 4 == 0, let next = pending.popFirst() {
-                result.append(.idiom(next))
-            }
-            if (index + 1) % 5 == 0, words.count > index + 1 {
-                result.append(.quiz(FeedQuiz(slot: index, word: words[index - 2])))
+            let shown = index + 1
+            guard shown % 2 == 0, shown < words.count else { continue }
+            switch (shown / 2 - 1) % 4 {
+            case 0:
+                if let fresh = FeedQuiz.fresh(slot: index, excluding: excluded) {
+                    excluded.insert(fresh.text)
+                    result.append(.quiz(FeedQuiz(slot: index, word: fresh, kind: .guess)))
+                }
+            case 2:
+                if index >= 1 {
+                    result.append(.quiz(FeedQuiz(slot: index, word: words[index - 1], kind: .recall)))
+                }
+            default:
+                if let next = pending.popFirst() {
+                    result.append(.idiom(next))
+                }
             }
         }
         return result

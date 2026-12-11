@@ -1288,131 +1288,199 @@ struct LevelHero: View {
 
 /// A word shown a few pages earlier, asked back: recalling it is what makes it stay.
 struct FeedQuiz: Hashable {
+    enum Kind: String {
+        /// A word seen a moment ago: its meaning is given, the word is chosen.
+        case recall
+        /// A word not met yet: the word is given, its meaning is guessed.
+        case guess
+    }
+
     let slot: Int
+    let kind: Kind
     let word: Word
     let options: [String]
 
-    /// The page is drawn again as the feed changes: the same question must
-    /// keep the same choices in the same order, so nothing here is random.
-    init(slot: Int, word: Word) {
+    var answer: String { kind == .recall ? word.text : word.meaning }
+
+    /// The same question always has the same choices in the same order,
+    /// so nothing here is random.
+    init(slot: Int, word: Word, kind: Kind) {
         self.slot = slot
+        self.kind = kind
         self.word = word
-        var seed: UInt64 = 5381
-        for byte in "\(slot)\(word.text)".utf8 {
-            seed = (seed &* 33) &+ UInt64(byte)
-        }
-        func roll(_ bound: Int) -> Int {
-            seed = seed &* 6364136223846793005 &+ 1442695040888963407
-            return Int((seed >> 33) % UInt64(max(bound, 1)))
-        }
+        let roll = Self.dice("\(kind.rawValue)\(slot)\(word.text)")
         let others = Catalog.all.filter {
             $0.text != word.text && !word.synonyms.contains($0.text) && !$0.synonyms.contains(word.text)
+                && $0.meaning != word.meaning
         }
         let close = others.filter { $0.partOfSpeech == word.partOfSpeech }
-        var pool = Array(Set((close.count >= 2 ? close : others).map(\.text))).sorted()
-        var picked = [word.text]
-        while picked.count < 3, !pool.isEmpty {
+        let source = close.count >= 2 ? close : others
+        var pool = Array(Set(kind == .recall ? source.map(\.text) : source.map(\.meaning))).sorted()
+        let right = kind == .recall ? word.text : word.meaning
+        var picked: [String] = []
+        while picked.count < 2, !pool.isEmpty {
             picked.append(pool.remove(at: roll(pool.count)))
         }
         // The right answer goes to a place of its own.
-        let right = picked.removeFirst()
         picked.insert(right, at: roll(picked.count + 1))
         options = picked
     }
+
+    /// A word to guess: one the member has not met, from today's turn of the
+    /// catalogue, closest to their level first.
+    static func fresh(slot: Int, excluding: Set<String>) -> Word? {
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let roll = dice("fresh\(day)\(slot)")
+        let level = Int(UserStore.shared.state.onboarding[FeedFilter.levelAnswer]?.first ?? "") ?? 0
+        let unseen = Catalog.all.filter { !excluding.contains($0.text) && !$0.meaning.isEmpty }
+        let fitting = unseen.filter { level == 0 || $0.level == level }
+        let pool = fitting.count >= 10 ? fitting : unseen
+        guard !pool.isEmpty else { return nil }
+        return pool[roll(pool.count)]
+    }
+
+    /// A small seeded generator: the same text always gives the same rolls.
+    private static func dice(_ text: String) -> (Int) -> Int {
+        var seed: UInt64 = 5381
+        for byte in text.utf8 {
+            seed = (seed &* 33) &+ UInt64(byte)
+        }
+        return { bound in
+            seed = seed &* 6364136223846793005 &+ 1442695040888963407
+            return Int((seed >> 33) % UInt64(max(bound, 1)))
+        }
+    }
 }
 
-/// The feed's question page, dressed like a word page: a question in large
-/// type, three words to choose from, then the answer in full. Nothing else.
+/// The feed's question page, dressed like a word page. Either a word seen a
+/// moment ago to find from its meaning, or a new word whose meaning is to be
+/// guessed. Then the answer in full. Nothing else.
 struct FeedQuizPage: View {
     let quiz: FeedQuiz
     let theme: AppTheme
 
     @State private var picked: String?
 
-    private var right: Bool { picked == quiz.word.text }
+    private var right: Bool { picked == quiz.answer }
+    private var guessing: Bool { quiz.kind == .guess }
 
     var body: some View {
         VStack(spacing: 0) {
             Spacer(minLength: 90)
-            Text(tr("Quick question").uppercased())
+            Text(tr(guessing ? "New word" : "Quick question").uppercased())
                 .font(.system(size: 12, weight: .bold))
                 .tracking(2)
                 .opacity(0.6)
-            Text(tr("You saw it a moment ago. Which word means:"))
+            Text(tr(guessing ? "Guess what it means:" : "You saw it a moment ago. Which word means:"))
                 .font(.system(size: 16, weight: .semibold))
                 .opacity(0.7)
                 .multilineTextAlignment(.center)
                 .padding(.top, 14)
-            Text("“\(quiz.word.meaning)”")
-                .font(.serif(28))
-                .multilineTextAlignment(.center)
-                .lineSpacing(2)
-                .minimumScaleFactor(0.7)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 10)
+            if guessing {
+                Button {
+                    Haptics.tap()
+                    Speaker.shared.say(quiz.word.text)
+                } label: {
+                    HStack(spacing: 10) {
+                        Text(quiz.word.text)
+                            .font(.serif(50))
+                            .minimumScaleFactor(0.5)
+                            .lineLimit(1)
+                        Image(systemName: "speaker.wave.2.fill")
+                            .font(.system(size: 16, weight: .semibold))
+                            .opacity(0.55)
+                    }
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(PressStyle())
+                .accessibilityLabel(tr("Listen to %@", quiz.word.text))
+                .padding(.top, 8)
+            } else {
+                Text("“\(quiz.word.meaning)”")
+                    .font(.serif(28))
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(2)
+                    .minimumScaleFactor(0.7)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 10)
+            }
 
-            VStack(spacing: 10) {
+            VStack(spacing: guessing ? 9 : 10) {
                 ForEach(quiz.options, id: \.self) { option in
                     Button {
-                        guard picked == nil else { return }
-                        withAnimation(.spring(response: 0.35, dampingFraction: 0.65)) { picked = option }
-                        let correct = option == quiz.word.text
-                        correct ? Haptics.success() : Haptics.error()
-                        ReviewStore.shared.record(quiz.word.text, correct: correct)
-                        if correct { League.shared.add(5) }
-                        Analytics.track("feed_quiz_answered", ["lemma": quiz.word.text, "correct": correct,
-                                                               "slot": quiz.slot])
+                        choose(option)
                     } label: {
-                        HStack {
+                        HStack(spacing: 10) {
                             Text(option)
-                                .font(.serif(21))
+                                .font(guessing ? .system(size: 16, weight: .medium) : .serif(21))
+                                .multilineTextAlignment(.leading)
+                                .lineLimit(guessing ? 3 : 1)
+                                .minimumScaleFactor(0.8)
                             Spacer(minLength: 0)
-                            if picked != nil && option == quiz.word.text {
+                            if picked != nil && option == quiz.answer {
                                 Image(systemName: "checkmark.circle.fill")
                             } else if picked == option {
                                 Image(systemName: "xmark.circle.fill")
                             }
                         }
                         .foregroundStyle(textColor(option))
-                        .padding(.horizontal, 22)
-                        .frame(height: 56)
-                        .background(Capsule().fill(fill(option)))
-                        .overlay(Capsule().strokeBorder(theme.text.opacity(picked == nil ? 0.25 : 0), lineWidth: 1.5))
-                        .contentShape(Capsule())
+                        .padding(.horizontal, guessing ? 18 : 22)
+                        .padding(.vertical, guessing ? 12 : 0)
+                        .frame(maxWidth: .infinity, minHeight: guessing ? 54 : 56, alignment: .leading)
+                        .background(RoundedRectangle(cornerRadius: guessing ? 18 : 28, style: .continuous)
+                            .fill(fill(option)))
+                        .overlay(RoundedRectangle(cornerRadius: guessing ? 18 : 28, style: .continuous)
+                            .strokeBorder(theme.text.opacity(picked == nil ? 0.25 : 0), lineWidth: 1.5))
+                        .contentShape(RoundedRectangle(cornerRadius: guessing ? 18 : 28, style: .continuous))
                     }
                     .buttonStyle(PressStyle())
                     .disabled(picked != nil)
                 }
             }
-            .padding(.top, 30)
+            .padding(.top, guessing ? 24 : 30)
 
-            // The answer, once chosen: the word with how it sounds.
+            // The answer, once chosen.
             ZStack {
                 if picked != nil {
-                    VStack(spacing: 6) {
-                        Text(tr(right ? "Exactly!" : "Almost. Now you know it."))
-                            .font(.system(size: 15, weight: .semibold))
-                            .opacity(0.7)
-                        Button {
-                            Haptics.tap()
-                            Speaker.shared.say(quiz.word.text)
-                        } label: {
-                            HStack(spacing: 8) {
-                                Text(quiz.word.text)
-                                    .font(.serif(30))
-                                Image(systemName: "speaker.wave.2.fill")
-                                    .font(.system(size: 14, weight: .semibold))
-                                    .opacity(0.6)
-                            }
-                            .contentShape(Rectangle())
+                    if guessing {
+                        VStack(spacing: 6) {
+                            Text(tr(right ? "Exactly!" : "Almost. Now you know it."))
+                                .font(.system(size: 15, weight: .semibold))
+                                .opacity(0.7)
+                            Text(quiz.word.example)
+                                .font(.serif(18, weight: .medium))
+                                .italic()
+                                .multilineTextAlignment(.center)
+                                .lineLimit(3)
+                                .minimumScaleFactor(0.8)
                         }
-                        .buttonStyle(PressStyle())
-                        .accessibilityLabel(tr("Listen to %@", quiz.word.text))
+                        .transition(.move(edge: .bottom).combined(with: .opacity))
+                    } else {
+                        VStack(spacing: 6) {
+                            Text(tr(right ? "Exactly!" : "Almost. Now you know it."))
+                                .font(.system(size: 15, weight: .semibold))
+                                .opacity(0.7)
+                            Button {
+                                Haptics.tap()
+                                Speaker.shared.say(quiz.word.text)
+                            } label: {
+                                HStack(spacing: 8) {
+                                    Text(quiz.word.text)
+                                        .font(.serif(30))
+                                    Image(systemName: "speaker.wave.2.fill")
+                                        .font(.system(size: 14, weight: .semibold))
+                                        .opacity(0.6)
+                                }
+                                .contentShape(Rectangle())
+                            }
+                            .buttonStyle(PressStyle())
+                            .accessibilityLabel(tr("Listen to %@", quiz.word.text))
+                        }
+                        .transition(.move(edge: .bottom).combined(with: .opacity))
                     }
-                    .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
             }
-            .frame(height: 90)
+            .frame(height: guessing ? 100 : 90)
             .padding(.top, 16)
 
             Spacer(minLength: 20)
@@ -1427,15 +1495,28 @@ struct FeedQuizPage: View {
         .animation(.spring(response: 0.35, dampingFraction: 0.7), value: picked)
     }
 
+    private func choose(_ option: String) {
+        guard picked == nil else { return }
+        withAnimation(.spring(response: 0.35, dampingFraction: 0.65)) { picked = option }
+        let correct = option == quiz.answer
+        correct ? Haptics.success() : Haptics.error()
+        ReviewStore.shared.record(quiz.word.text, correct: correct)
+        if correct { League.shared.add(5) }
+        // A guessed word is a word met: it joins the history.
+        if guessing { UserStore.shared.markSeen(quiz.word.text) }
+        Analytics.track("feed_quiz_answered", ["lemma": quiz.word.text, "correct": correct,
+                                               "slot": quiz.slot, "kind": quiz.kind.rawValue])
+    }
+
     private func fill(_ option: String) -> Color {
         guard picked != nil else { return theme.text.opacity(0.06) }
-        if option == quiz.word.text { return .lagoon }
+        if option == quiz.answer { return .lagoon }
         return option == picked ? .coral : theme.text.opacity(0.06)
     }
 
     private func textColor(_ option: String) -> Color {
         guard picked != nil else { return theme.text }
-        if option == quiz.word.text || option == picked { return .white }
+        if option == quiz.answer || option == picked { return .white }
         return theme.text.opacity(0.5)
     }
 }

@@ -1,0 +1,890 @@
+[
+ {
+  "id": "da-kejserens-nye-klaeder",
+  "expression": "Kejserens nye klæder",
+  "meaning": "Noget, alle lader som om de beundrer, selv om der intet er at se.",
+  "level": 1,
+  "theme": "court",
+  "era": "1837",
+  "hook": "Hvem turde sige, at kejseren intet havde på?",
+  "story": [
+   {
+    "title": "To bedragere",
+    "text": "I H.C. Andersens eventyr fra 1837 lover to svindlere en forfængelig kejser et stof, der er usynligt for alle, som er dumme eller uegnede til deres embede. Ingen tør indrømme, at de intet ser."
+   },
+   {
+    "title": "En gammel spansk fortælling",
+    "text": "Andersen byggede på en historie fra den spanske adelsmand Don Juan Manuels samling El Conde Lucanor fra 1300-tallet. Dér var det kun ægte sønner af deres far, der kunne se stoffet."
+   },
+   {
+    "title": "Barnets råb",
+    "text": "Den berømte slutning, hvor et lille barn råber, at kejseren ingenting har på, kom først til i sidste øjeblik, da eventyret skulle trykkes. Netop den gjorde historien udødelig."
+   }
+  ],
+  "today": "Bruges om tomme moder, oppustede projekter og autoriteter, ingen tør modsige.",
+  "examples": [
+   "Den nye strategi er kejserens nye klæder.",
+   "Nogen må sige det: Det er kejserens nye klæder."
+  ],
+  "quiz": {
+   "question": "Hvem råber sandheden i Andersens eventyr?",
+   "choices": [
+    "Kejserens minister",
+    "Et lille barn",
+    "En af bedragerne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-fem-hoens",
+  "expression": "Det bliver til fem høns",
+  "meaning": "En lille sag vokser til en stor historie, når den går fra mund til mund.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1852",
+  "hook": "Hvordan bliver én fjer til fem døde høns?",
+  "story": [
+   {
+    "title": "En lille fjer",
+    "text": "I H.C. Andersens historie »Det er ganske vist!« fra 1852 taber en høne en lille fjer og siger i spøg, at hun bliver kønnere jo flere hun plukker af."
+   },
+   {
+    "title": "Fra hønsehus til avis",
+    "text": "En anden høne hører det, og så går snakken videre gennem ugler, duer og haner. For hver gang bliver historien større."
+   },
+   {
+    "title": "Fem plukkede høns",
+    "text": "Til sidst står det i avisen, at fem høns har plukket sig selv nøgne og er døde af kærlighed til en hane. Andersen slutter med morallen: Én lille fjer kan nok blive til fem høns."
+   }
+  ],
+  "today": "Siges om rygter, sladder og medier, der gør en lille sag stor.",
+  "examples": [
+   "En lille skramme på bilen, og nu er det blevet til fem høns.",
+   "Pas på, hvad du fortæller ham; han gør en fjer til fem høns."
+  ],
+  "quiz": {
+   "question": "Hvad hedder Andersens historie?",
+   "choices": [
+    "Den grimme ælling",
+    "Det er ganske vist!",
+    "Hvad fatter gør"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-ikke-en-roed-oere",
+  "expression": "Ikke en rød øre",
+  "meaning": "Ingen penge overhovedet.",
+  "level": 1,
+  "theme": "trade",
+  "era": "1870’erne",
+  "hook": "Hvorfor var øren rød?",
+  "story": [
+   {
+    "title": "Kroner og ører",
+    "text": "Danmark fik kroner og ører med Den Skandinaviske Møntunion i 1870’erne, sammen med Sverige og siden Norge. En krone blev delt i hundrede ører."
+   },
+   {
+    "title": "Kobberets farve",
+    "text": "De mindste mønter var lavet af bronze eller kobber, der har en rødlig farve. Den røde øre var landets allermindste mønt."
+   },
+   {
+    "title": "Mindre kan det ikke blive",
+    "text": "Hvis man ikke har en rød øre, har man altså ikke engang den mindste mønt. Den røde øre er for længst væk, men udtrykket lever."
+   }
+  ],
+  "today": "Siges om tom pengepung, gratis arbejde eller penge, man aldrig fik.",
+  "examples": [
+   "Jeg har ikke en rød øre tilbage før lønningsdag.",
+   "Han fik ikke en rød øre for sit arbejde."
+  ],
+  "quiz": {
+   "question": "Hvorfor var den mindste øre rød?",
+   "choices": [
+    "Den var af kobber eller bronze",
+    "Den var malet",
+    "Den var af guld"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-gaa-op-i-limningen",
+  "expression": "Gå op i limningen",
+  "meaning": "Miste fatningen, blive helt ude af sig selv.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Ældre tid",
+  "hook": "Hvad holdt limen sammen, før man gik op i den?",
+  "story": [
+   {
+    "title": "Snedkerens lim",
+    "text": "Møbler og andet træarbejde blev samlet med lim, tidligere ofte varm lim kogt af dyreben og huder. Samlingerne holdt stolen eller skabet sammen."
+   },
+   {
+    "title": "Når limen svigter",
+    "text": "Med fugt, varme eller alder kunne limen give efter. Så gik møblet op i limningen: samlingerne løsnede sig, og det faldt fra hinanden."
+   },
+   {
+    "title": "Et menneske i stykker",
+    "text": "Billedet blev overført til mennesker. Den, der går op i limningen, falder fra hinanden af vrede, sorg eller nervøsitet."
+   }
+  ],
+  "today": "Siges om udbrud af vrede, panik eller stress.",
+  "examples": [
+   "Han gik helt op i limningen, da flyet blev aflyst.",
+   "Gå nu ikke op i limningen over en ridse."
+  ],
+  "quiz": {
+   "question": "Hvad sker der med et møbel, der går op i limningen?",
+   "choices": [
+    "Det bliver malet om",
+    "Det bliver solgt",
+    "Samlingerne løsner sig"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-traekke-i-land",
+  "expression": "Trække i land",
+  "meaning": "Trække sig fra et standpunkt eller et løfte.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Ældre tid",
+  "hook": "Hvorfor trak fiskerne båden op på stranden?",
+  "story": [
+   {
+    "title": "Både på stranden",
+    "text": "Langs de danske kyster, især hvor der ingen havn var, trak fiskerne deres både op på stranden efter hver tur. Det kræver kræfter og samarbejde."
+   },
+   {
+    "title": "Når vejret vender",
+    "text": "Trak et uvejr op, gjaldt det om at komme i land og få båden op i sikkerhed. Så var turen forbi; man opgav at fiske og trak sig tilbage."
+   },
+   {
+    "title": "Fra hav til debat",
+    "text": "Billedet passer på den, der har vovet sig for langt ud med et udsagn og nu må tilbage. At trække i land er at moderere eller trække sine ord tilbage."
+   }
+  ],
+  "today": "Bruges ofte om politikere, der bløder op på et løfte eller en udtalelse.",
+  "examples": [
+   "Ministeren måtte trække i land efter kritikken.",
+   "Han trak i land og sagde, at det var en spøg."
+  ],
+  "quiz": {
+   "question": "Hvad gør den, der trækker i land?",
+   "choices": [
+    "Køber jord",
+    "Tager på fisketur",
+    "Trækker sig fra et standpunkt"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-komme-til-koejs",
+  "expression": "Komme til køjs",
+  "meaning": "Komme i seng.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Sejlskibstiden",
+  "hook": "Hvad er en køje, og hvor kommer den fra?",
+  "story": [
+   {
+    "title": "Sømandens seng",
+    "text": "En køje er en smal seng om bord på et skib, ofte en hængekøje eller en indbygget brits. Pladsen var trang, og sømændene sov i vagtskifte."
+   },
+   {
+    "title": "Et hollandsk ord",
+    "text": "Ordet kom til dansk fra nederlandsk kooi, der ellers betyder bur eller indhegning. Det var søfartens sprog, der bragte det til os."
+   },
+   {
+    "title": "I land",
+    "text": "Fra skibet gik udtrykket i land, så nu kommer man til køjs i et almindeligt soveværelse. Mange taler stadig om køjesenge til børn."
+   }
+  ],
+  "today": "Hverdagsudtryk for sengetid, især om børn og trætte voksne.",
+  "examples": [
+   "Nu er det på tide at komme til køjs.",
+   "Vi kom først til køjs klokken tre."
+  ],
+  "quiz": {
+   "question": "Fra hvilket sprog kommer ordet køje?",
+   "choices": [
+    "Fransk",
+    "Nederlandsk",
+    "Engelsk"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-laegge-an-paa",
+  "expression": "Lægge an på nogen",
+  "meaning": "Forsøge at vinde nogens gunst, flirte.",
+  "level": 1,
+  "theme": "war",
+  "era": "Ældre tid",
+  "hook": "Hvad har flirt med et gevær at gøre?",
+  "story": [
+   {
+    "title": "Lægge an",
+    "text": "At lægge an betyder oprindelig at sætte geværet til skulderen og sigte. På eksercerpladsen lød kommandoerne: lad, læg an, skyd."
+   },
+   {
+    "title": "Sigte mod et mål",
+    "text": "Den, der lægger an på noget, har altså udvalgt et mål. Udtrykket fik tidligt en overført betydning: at gå efter noget med vilje."
+   },
+   {
+    "title": "Fra mål til menneske",
+    "text": "I dag bruges det mest om flirt: man lægger an på en person, man gerne vil have. Skydevåbnet er glemt, men sigtet er det samme."
+   }
+  ],
+  "today": "Hverdagsudtryk for at flirte eller gøre tilnærmelser.",
+  "examples": [
+   "Han lagde an på hende hele aftenen.",
+   "Lægger du an på mig?"
+  ],
+  "quiz": {
+   "question": "Hvad betyder at lægge an oprindelig?",
+   "choices": [
+    "At sigte med et gevær",
+    "At lægge en plan",
+    "At tage tøj på"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-som-katten-om-den-varme-grod",
+  "expression": "Gå som katten om den varme grød",
+  "meaning": "Undgå at tale om det, der er sagens kerne.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ældre tid",
+  "hook": "Hvorfor går katten rundt om grøden i stedet for at spise?",
+  "story": [
+   {
+    "title": "Grøden",
+    "text": "Grød var i århundreder hverdagskost i danske hjem. Den blev kogt i en gryde over ilden og stillet til afkøling."
+   },
+   {
+    "title": "Kattens dilemma",
+    "text": "En kat bliver tiltrukket af duften, men grøden er for varm at spise. Så går den rundt om skålen, forsigtigt og længe, uden at turde gå til sagen."
+   },
+   {
+    "title": "Et gammelt ordsprog",
+    "text": "Billedet findes også i nabosprogene og er gammelt. Den, der går som katten om den varme grød, nærmer sig emnet uden at sige det, alle venter på."
+   }
+  ],
+  "today": "Siges, når nogen undviger et ømt emne i samtalen.",
+  "examples": [
+   "Hold op med at gå som katten om den varme grød, og sig det.",
+   "Hele mødet gik vi som katten om den varme grød."
+  ],
+  "quiz": {
+   "question": "Hvorfor spiser katten ikke grøden?",
+   "choices": [
+    "Den er for salt",
+    "Den er for gammel",
+    "Den er for varm"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-holde-skansen",
+  "expression": "Holde skansen",
+  "meaning": "Holde stand, passe på noget, mens andre er væk.",
+  "level": 2,
+  "theme": "war",
+  "era": "Ældre tid",
+  "hook": "Hvad var en skanse, og hvorfor skulle den holdes?",
+  "story": [
+   {
+    "title": "Jordvolde",
+    "text": "En skanse er et forsvarsanlæg af jord og tømmer, ofte bygget hurtigt i felten. Ordet kom til dansk fra tysk Schanze."
+   },
+   {
+    "title": "At holde stand",
+    "text": "At holde skansen var at forsvare den, til forstærkningerne kom. Tabte man den, var vejen åben for fjenden."
+   },
+   {
+    "title": "Dybbøl",
+    "text": "For danskere er de mest kendte skanser dem ved Dybbøl, der faldt den 18. april 1864. I dag holder man skansen på kontoret eller derhjemme, mens de andre er på ferie."
+   }
+  ],
+  "today": "Om den, der bliver tilbage og passer butikken, huset eller arbejdet.",
+  "examples": [
+   "Jeg holder skansen, mens I tager på ferie.",
+   "Hun holdt skansen på redaktionen hele julen."
+  ],
+  "quiz": {
+   "question": "Hvornår faldt Dybbøl Skanser?",
+   "choices": [
+    "1801",
+    "1940",
+    "1864"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-faa-skuden-til-at-gaa",
+  "expression": "Få skuden til at gå",
+  "meaning": "Få økonomien eller tingene til at hænge sammen.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Sejlskibstiden",
+  "hook": "Hvad var en skude, og hvorfor skulle den gå?",
+  "story": [
+   {
+    "title": "Skuden",
+    "text": "En skude var et mindre sejlskib, der blev brugt til fragt langs kysterne og mellem de danske øer. Mange skippere ejede selv deres skude."
+   },
+   {
+    "title": "Fragt og fortjeneste",
+    "text": "For at skuden kunne gå, skulle der være last, mandskab og vedligehold. Skipperen måtte få indtægterne til at dække udgifterne, ellers lå skibet stille."
+   },
+   {
+    "title": "Familiens skude",
+    "text": "Billedet blev overført til husholdninger og virksomheder. At få skuden til at gå er at få det hele til at løbe rundt."
+   }
+  ],
+  "today": "Om familier og små virksomheder, der kæmper for at få økonomien til at hænge sammen.",
+  "examples": [
+   "Med to job fik de skuden til at gå.",
+   "Det er svært at få skuden til at gå som enlig forsørger."
+  ],
+  "quiz": {
+   "question": "Hvad var en skude?",
+   "choices": [
+    "Et mindre sejlskib",
+    "En skubbekarre",
+    "En fiskekurv"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-tage-bestik-af",
+  "expression": "Tage bestik af",
+  "meaning": "Vurdere en situation, før man handler.",
+  "level": 2,
+  "theme": "sea",
+  "era": "1600-tallet",
+  "hook": "Hvilket bestik brugte styrmanden?",
+  "story": [
+   {
+    "title": "Ikke kniv og gaffel",
+    "text": "Bestik betyder her noget helt andet end spisebestik. Ordet kom fra nederlandsk bestek og hører til navigationen."
+   },
+   {
+    "title": "Skibets position",
+    "text": "Før satellitter beregnede styrmanden skibets position ud fra kurs, fart og tid. Den beregnede position kaldtes bestikket, og den blev ført ind i logbogen."
+   },
+   {
+    "title": "Overblik",
+    "text": "At tage bestik af noget er derfor at gøre status og regne ud, hvor man står. Udtrykket bruges om alt fra krisemøder til familieliv."
+   }
+  ],
+  "today": "Bruges, når man vurderer en situation, før man beslutter sig.",
+  "examples": [
+   "Lad os tage bestik af situationen, før vi handler.",
+   "Efter valget tog partiet bestik af nederlaget."
+  ],
+  "quiz": {
+   "question": "Hvad var bestikket på et skib?",
+   "choices": [
+    "Den beregnede position",
+    "Skibskokkens knive",
+    "Lastens værdi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-saette-i-gabestokken",
+  "expression": "Sætte nogen i gabestokken",
+  "meaning": "Udstille nogen offentligt til spot og skam.",
+  "level": 2,
+  "theme": "court",
+  "era": "Middelalder og nyere tid",
+  "hook": "Hvad var en gabestok, og hvem stod i den?",
+  "story": [
+   {
+    "title": "Skampælen",
+    "text": "En gabestok var en pæl eller et træstativ på torvet, hvor dømte blev låst fast, ofte med et halsjern eller med hoved og hænder i huller. Mange danske købstæder havde en."
+   },
+   {
+    "title": "Straffen",
+    "text": "Den dømte stod udstillet for byens øjne i timer. Folk kunne håne, spytte og kaste med skidt. Straffen ramte især småforbrydelser og bedrageri."
+   },
+   {
+    "title": "Moderne gabestokke",
+    "text": "Gabestokken forsvandt, men udtrykket blev. I dag taler man om at blive sat i gabestokken i medierne eller på de sociale netværk."
+   }
+  ],
+  "today": "Ofte om offentlig udskamning i medier og på nettet.",
+  "examples": [
+   "Avisen satte borgmesteren i gabestokken.",
+   "Han følte sig sat i gabestokken foran hele klassen."
+  ],
+  "quiz": {
+   "question": "Hvor stod gabestokken typisk?",
+   "choices": [
+    "I kirken",
+    "På torvet",
+    "På slottet"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-laese-nogen-teksten",
+  "expression": "Læse nogen teksten",
+  "meaning": "Give nogen en skarp irettesættelse.",
+  "level": 2,
+  "theme": "church",
+  "era": "Efter reformationen",
+  "hook": "Hvilken tekst læste præsten for menigheden?",
+  "story": [
+   {
+    "title": "Søndagens tekst",
+    "text": "I gudstjenesten læste præsten dagens tekst fra Bibelen op og prædikede derefter over den. Prædikenen kunne være lang og alvorlig."
+   },
+   {
+    "title": "Formaning",
+    "text": "Ofte brugte præsten teksten til at formane og irettesætte menigheden for deres synder. At få teksten læst var at få at vide, hvad man havde gjort forkert."
+   },
+   {
+    "title": "Uden for kirken",
+    "text": "Udtrykket flyttede ud af kirken. Nu er det chefer, forældre og trænere, der læser teksten for andre."
+   }
+  ],
+  "today": "Bruges om en skarp tale eller irettesættelse.",
+  "examples": [
+   "Træneren læste holdet teksten i pausen.",
+   "Mor læste mig teksten, da jeg kom for sent hjem."
+  ],
+  "quiz": {
+   "question": "Hvem læste oprindelig teksten?",
+   "choices": [
+    "Dommeren",
+    "Præsten",
+    "Kongen"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-det-er-pebernoedder",
+  "expression": "Det er pebernødder",
+  "meaning": "Det er småting, ubetydeligt i sammenligning.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Ældre tid",
+  "hook": "Hvorfor er pebernødder et billede på småting?",
+  "story": [
+   {
+    "title": "Julens småkager",
+    "text": "Pebernødder er små, runde småkager, der hører julen til i Danmark. Navnet svarer til tyskernes Pfeffernüsse."
+   },
+   {
+    "title": "Peber og krydderier",
+    "text": "Krydderier som peber, kanel og nellike var engang dyre importvarer, og i ældre sprog kunne peber dække krydderier i bred forstand. Kagerne var krydrede, men små."
+   },
+   {
+    "title": "Næsten ingenting",
+    "text": "En pebernød er så lille, at den næsten ikke tæller. Derfor siger man, at noget er pebernødder i forhold til noget andet, der er langt større."
+   }
+  ],
+  "today": "Bruges i sammenligninger: »Det er pebernødder mod det, vi skal betale næste år.«",
+  "examples": [
+   "Den regning er pebernødder mod reparationen af taget.",
+   "Hans tab er pebernødder i forhold til firmaets."
+  ],
+  "quiz": {
+   "question": "Hvornår spiser man traditionelt pebernødder?",
+   "choices": [
+    "Til påske",
+    "Til jul",
+    "Til sankthans"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-janteloven",
+  "expression": "Janteloven",
+  "meaning": "Den uskrevne regel, at man ikke må tro, man er bedre end andre.",
+  "level": 2,
+  "theme": "court",
+  "era": "1933",
+  "hook": "Hvem skrev Janteloven, og hvor ligger Jante?",
+  "story": [
+   {
+    "title": "En roman",
+    "text": "Janteloven stammer fra Aksel Sandemoses roman »En flygtning krydser sit spor« fra 1933. Sandemose var født i Nykøbing Mors, men skrev romanen på norsk."
+   },
+   {
+    "title": "Byen Jante",
+    "text": "Jante er en opdigtet by, men den bygger på Sandemoses erindringer om Nykøbing. Her hersker en lov i ti bud, der holder enhver nede."
+   },
+   {
+    "title": "Det første bud",
+    "text": "Det første bud lyder: »Du skal ikke tro, at du er noget.« Siden er Janteloven blevet et begreb i hele Norden for misundelse og social kontrol."
+   }
+  ],
+  "today": "Bruges om misundelse og mistro mod dem, der stikker ud.",
+  "examples": [
+   "Janteloven lever stadig i det lille sogn.",
+   "Hun flyttede for at slippe for Janteloven."
+  ],
+  "quiz": {
+   "question": "Hvad lyder Jantelovens første bud?",
+   "choices": [
+    "Du skal ikke tro, at du er noget",
+    "Du skal ikke stjæle",
+    "Du skal ære din far"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-en-klods-om-benet",
+  "expression": "En klods om benet",
+  "meaning": "Noget, der hæmmer og besværer én.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Ældre tid",
+  "hook": "Hvorfor bandt man en træklods om benet?",
+  "story": [
+   {
+    "title": "Dyr på græs",
+    "text": "For at forhindre husdyr i at løbe for langt bort kunne man binde en tung træklods til et ben på dem. Så kunne de græsse, men ikke stikke af."
+   },
+   {
+    "title": "Også mennesker",
+    "text": "Samme princip blev brugt på fanger, der fik lænker og vægte om benene, så de ikke kunne flygte."
+   },
+   {
+    "title": "Overført",
+    "text": "En klods om benet blev billedet på alt, der binder og sinker. I dag kan det være gæld, en dårlig vane eller en uduelig makker."
+   }
+  ],
+  "today": "Siges om byrder, forpligtelser eller personer, der holder én tilbage.",
+  "examples": [
+   "Lånet er blevet en klods om benet.",
+   "Han føler, at kollegaen er en klods om benet."
+  ],
+  "quiz": {
+   "question": "Hvorfor fik dyr en klods om benet?",
+   "choices": [
+    "Så de blev stærkere",
+    "Som pynt",
+    "Så de ikke kunne løbe bort"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-politisk-kandestoeber",
+  "expression": "En politisk kandestøber",
+  "meaning": "En person, der taler stort om politik uden at have forstand på det.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1722",
+  "hook": "Hvorfor er en tinstøber blevet et skældsord i politik?",
+  "story": [
+   {
+    "title": "Holbergs komedie",
+    "text": "Ludvig Holbergs komedie »Den politiske Kandestøber« var blandt de første stykker, der blev opført på det nye danske teater i Lille Grønnegade i København i 1722."
+   },
+   {
+    "title": "Herman von Bremen",
+    "text": "Hovedpersonen Herman von Bremen er kandestøber i Hamburg, en håndværker, der støber tinkander. Han forsømmer værkstedet for at sidde i et politisk kollegium og løse Europas problemer."
+   },
+   {
+    "title": "Borgmester for en dag",
+    "text": "Byens herrer narrer ham til at tro, at han er blevet borgmester, og han går fuldstændig i stå over for de mindste opgaver. Siden kalder man en skråsikker amatør i politik for en politisk kandestøber."
+   }
+  ],
+  "today": "Bruges om skråsikre amatører i den politiske debat.",
+  "examples": [
+   "Han er en ren politisk kandestøber.",
+   "Debatten er fuld af politiske kandestøbere."
+  ],
+  "quiz": {
+   "question": "Hvem skrev »Den politiske Kandestøber«?",
+   "choices": [
+    "H.C. Andersen",
+    "Søren Kierkegaard",
+    "Ludvig Holberg"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-jeppe-drikker",
+  "expression": "Alle siger, at Jeppe drikker, men ingen siger, hvorfor Jeppe drikker",
+  "meaning": "Man dømmer andre uden at spørge til årsagen bag deres opførsel.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1722",
+  "hook": "Hvorfor drak Jeppe på Bjerget?",
+  "story": [
+   {
+    "title": "Bonden Jeppe",
+    "text": "I Ludvig Holbergs komedie »Jeppe paa Bierget« fra 1722 er Jeppe en fattig bonde, der drikker. Hans kone Nille tæver ham med en pisk, som hun har kaldt Mester Erik."
+   },
+   {
+    "title": "Hans forsvar",
+    "text": "Jeppe klager selv: »Alle Folk siger, at Jeppe drikker, men ingen siger, hvorfor Jeppe drikker.« Han har slid, en hård kone og en hånende degn at drikke for."
+   },
+   {
+    "title": "Baron for en dag",
+    "text": "En baron lader den fulde Jeppe lægge i sin egen seng, så han vågner som herremand. Holberg viser, hvordan magt korrumperer, men replikken om Jeppe er blevet stående for sig selv."
+   }
+  ],
+  "today": "Bruges, når nogen dømmes for deres adfærd uden blik for årsagerne.",
+  "examples": [
+   "Alle taler om hans fravær, men ingen siger, hvorfor Jeppe drikker.",
+   "Det er som med Jeppe: Ingen spørger hvorfor."
+  ],
+  "quiz": {
+   "question": "Hvad har Nille kaldt sin pisk?",
+   "choices": [
+    "Herr Nilsen",
+    "Mester Erik",
+    "Den røde"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-den-faste-stok",
+  "expression": "Den faste stok",
+  "meaning": "Kernen af faste deltagere eller medarbejdere.",
+  "level": 3,
+  "theme": "sea",
+  "era": "1600-tallet",
+  "hook": "Hvem hørte til Holmens faste stok?",
+  "story": [
+   {
+    "title": "Holmen",
+    "text": "Holmen i København var flådens base og værft. Her arbejdede og boede flådens folk, og under Christian IV blev Nyboder bygget som boliger for dem."
+   },
+   {
+    "title": "Holmens faste stok",
+    "text": "De fastansatte matroser og håndværkere ved flåden kaldtes Holmens faste stok. De var den kerne, man altid kunne regne med, i modsætning til de folk, der blev hyret for et togt."
+   },
+   {
+    "title": "Kernen",
+    "text": "Udtrykket forbindes med flådens faste folk. I dag hører man til den faste stok på et værtshus, i en forening eller på en arbejdsplads."
+   }
+  ],
+  "today": "Om stamgæster, faste medlemmer og de medarbejdere, der altid er der.",
+  "examples": [
+   "Han hører til den faste stok på kroen.",
+   "Den faste stok i koret har sunget sammen i tyve år."
+  ],
+  "quiz": {
+   "question": "Hvor havde flåden sin base i København?",
+   "choices": [
+    "På Holmen",
+    "I Nyhavn",
+    "På Amager"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-vaere-til-fals",
+  "expression": "Være til fals",
+  "meaning": "Kunne købes, være til at bestikke.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Middelalderen",
+  "hook": "Hvad betyder det gamle ord fal?",
+  "story": [
+   {
+    "title": "Et gammelt handelsord",
+    "text": "Fal betyder til salg eller til at købe. Ordet kom ind i dansk fra nedertysk og er beslægtet med tysk feil, som også betyder til salg."
+   },
+   {
+    "title": "Fra varer til mennesker",
+    "text": "Først var det varer, der var til fals. Senere blev ordet brugt om mennesker og deres samvittighed, når de kunne købes for penge eller fordele."
+   },
+   {
+    "title": "En skarp anklage",
+    "text": "I dag er det næsten altid en kritik. Den, der er til fals, kan bestikkes, og udtrykket bruges mest nægtende: »Jeg er ikke til fals.«"
+   }
+  ],
+  "today": "Siges om korruption, og om dem, der ikke lader sig købe.",
+  "examples": [
+   "Hans stemme er ikke til fals.",
+   "Hun beskyldte dommeren for at være til fals."
+  ],
+  "quiz": {
+   "question": "Hvad betyder fal?",
+   "choices": [
+    "Falsk",
+    "Faldet",
+    "Til salg"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-gaa-bodsgang",
+  "expression": "Gå bodsgang",
+  "meaning": "Offentligt indrømme en fejl og bede om tilgivelse.",
+  "level": 3,
+  "theme": "church",
+  "era": "Middelalderen",
+  "hook": "Hvad var en bodsgang i kirken?",
+  "story": [
+   {
+    "title": "Bod for synder",
+    "text": "I middelalderen kunne kirken pålægge en synder bod: faste, bøn, pilgrimsrejser eller ydmygende handlinger foran andre. En bodsgang var vejen til at blive forsonet."
+   },
+   {
+    "title": "Åbenbart skriftemål",
+    "text": "Efter reformationen kendte den danske kirke længe det åbenbare skriftemål, hvor en synder offentligt måtte bekende sin synd foran menigheden, før han igen kunne gå til alters."
+   },
+   {
+    "title": "I dag",
+    "text": "Bodsgangen er nu verdslig. Politikere, direktører og kendte går bodsgang i medierne, når de har dummet sig."
+   }
+  ],
+  "today": "Om offentlige undskyldninger fra politikere, firmaer og kendte.",
+  "examples": [
+   "Direktøren måtte gå bodsgang efter skandalen.",
+   "Han gik bodsgang på tv og bad om undskyldning."
+  ],
+  "quiz": {
+   "question": "Hvad kaldtes den offentlige bekendelse i kirken efter reformationen?",
+   "choices": [
+    "Sjælemesse",
+    "Konfirmation",
+    "Åbenbart skriftemål"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "da-gaa-paa-listesko",
+  "expression": "Gå på listesko",
+  "meaning": "Gå forsigtigt og lydløst, ofte for ikke at vække opsigt.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Ældre tid",
+  "hook": "Hvad var listesko lavet af?",
+  "story": [
+   {
+    "title": "Lister af klæde",
+    "text": "Lister er smalle strimler, især de faste kanter på vævet klæde. Af sådanne strimler kunne man flette eller sy bløde sko."
+   },
+   {
+    "title": "Lydløse skridt",
+    "text": "Listesko havde ingen hårde såler og larmede ikke på gulvet. De blev brugt inden døre, og man kunne bevæge sig næsten uden en lyd."
+   },
+   {
+    "title": "At liste sig",
+    "text": "At gå på listesko blev billedet på at liste sig af sted, forsigtigt og diskret. Udtrykket bruges både om fysisk lydløshed og om forsigtig adfærd."
+   }
+  ],
+  "today": "Om at være forsigtig og diskret, fysisk eller i overført betydning.",
+  "examples": [
+   "Vi gik på listesko for ikke at vække baby.",
+   "Regeringen går på listesko omkring emnet."
+  ],
+  "quiz": {
+   "question": "Hvad var listesko lavet af?",
+   "choices": [
+    "Strimler af klæde",
+    "Træ",
+    "Læder med sømmede såler"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-skyde-papegoejen",
+  "expression": "Skyde papegøjen",
+  "meaning": "Få stort held, vinde det store lod.",
+  "level": 3,
+  "theme": "war",
+  "era": "Middelalder og nyere tid",
+  "hook": "Hvorfor skød man efter en papegøje af træ?",
+  "story": [
+   {
+    "title": "Fugleskydning",
+    "text": "I mange danske byer holdt skyttelav fugleskydning, en konkurrence hvor man skød efter en træfugl på en høj stang. Fuglen blev ofte kaldt papegøjen."
+   },
+   {
+    "title": "Kongen",
+    "text": "Fuglen blev skudt i stykker bid for bid. Den, der skød det sidste stykke ned, blev fugleskydningskonge og fik hædersbevisninger og fester."
+   },
+   {
+    "title": "Det store held",
+    "text": "At skyde papegøjen blev derfor billedet på at ramme det helt store. Skyttelavene var oprindelig borgernes våbenøvelse, men fugleskydningen blev en folkefest."
+   }
+  ],
+  "today": "Siges om store gevinster, gode handler og uventede succeser.",
+  "examples": [
+   "Med den lejlighed skød de virkelig papegøjen.",
+   "Han troede, han havde skudt papegøjen med sit nye job."
+  ],
+  "quiz": {
+   "question": "Hvad blev den, der skød det sidste stykke ned?",
+   "choices": [
+    "Fugleskydningskonge",
+    "Borgmester",
+    "Lavets kasserer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-gaa-til-staalet",
+  "expression": "Gå til stålet",
+  "meaning": "Gå helhjertet og hårdt til værks.",
+  "level": 3,
+  "theme": "war",
+  "era": "Ældre tid",
+  "hook": "Hvilket stål er det, man går til?",
+  "story": [
+   {
+    "title": "Den blanke klinge",
+    "text": "Stål er her et billede på sværdet eller kården, det blanke våben. At gå til stålet var at gå over fra ord og trusler til selve kampen."
+   },
+   {
+    "title": "Ingen tilbageholdenhed",
+    "text": "Den, der gik til stålet, holdt intet tilbage. Det var nærkamp, hvor man satte alt ind."
+   },
+   {
+    "title": "Ånd og handling",
+    "text": "Udtrykket lever videre om dem, der kaster sig fuldt ud i en opgave eller en debat. I sporten går man også til stålet, når der skal kæmpes."
+   }
+  ],
+  "today": "Bruges om ihærdig indsats i sport, arbejde og debat.",
+  "examples": [
+   "Holdet gik til stålet i anden halvleg.",
+   "Nu må vi gå til stålet, hvis vi skal nå det."
+  ],
+  "quiz": {
+   "question": "Hvad står stålet for i udtrykket?",
+   "choices": [
+    "Et jernbanespor",
+    "Den blanke klinge",
+    "En smedje"
+   ],
+   "answer": 1
+  }
+ }
+]
