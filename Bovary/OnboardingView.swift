@@ -211,15 +211,12 @@ struct OnboardingView: View {
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-            if launching {
-                LaunchSplash()
-                    .transition(.opacity)
-                    .zIndex(1)
-            }
         }
         .task {
-            try? await Task.sleep(nanoseconds: 1_900_000_000)
-            withAnimation(.easeInOut(duration: 0.5)) {
+            // The app's splash covers the first moments: the first page rises
+            // as it fades, so there is one splash, not two.
+            try? await Task.sleep(nanoseconds: 1_350_000_000)
+            withAnimation(.easeInOut(duration: 0.4)) {
                 launching = false
             }
             startedAt = Date()
@@ -539,27 +536,6 @@ struct OnboardingView: View {
 }
 
 // MARK: - Pages
-
-/// What the app opens on, the very first time: its icon, then its name.
-private struct LaunchSplash: View {
-    var body: some View {
-        ZStack {
-            Color.cream.ignoresSafeArea()
-            VStack(spacing: 22) {
-                IconTile(character: 0, background: 0)
-                    .frame(width: 132, height: 132)
-                    .shadow(color: Color.brandBlue.opacity(0.3), radius: 24, y: 14)
-                    .modifier(Pop(delay: 0.15))
-                Text(verbatim: "Bovary")
-                    .font(.serif(44))
-                    .foregroundStyle(Color.ink)
-                    .rise(0.55)
-            }
-        }
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Bovary")
-    }
-}
 
 /// A question and its answers. An answer is always needed, and it is always
 /// confirmed with the button.

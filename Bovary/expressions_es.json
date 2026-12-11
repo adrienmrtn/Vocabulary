@@ -1,0 +1,890 @@
+[
+ {
+  "id": "es-estar-en-babia",
+  "expression": "Estar en Babia",
+  "meaning": "Estar distraído, ajeno a lo que ocurre alrededor.",
+  "level": 1,
+  "theme": "court",
+  "era": "Edad Media",
+  "hook": "¿Qué tiene que ver una comarca de León con los despistados?",
+  "story": [
+   {
+    "title": "Una comarca de montaña",
+    "text": "Babia es una comarca de la montaña leonesa, de pastos altos y valles apartados. Todavía hoy es un rincón tranquilo, lejos de cualquier capital."
+   },
+   {
+    "title": "Los reyes ausentes",
+    "text": "Según la explicación tradicional, los reyes de León se retiraban allí a cazar y descansar, lejos de los asuntos de la corte. Cuando alguien preguntaba por el monarca, se respondía que estaba en Babia."
+   },
+   {
+    "title": "Una tradición sin crónica",
+    "text": "Ningún documento lo confirma punto por punto, pero es la explicación que recogen casi todos los repertorios. Del rey ausente se pasó a cualquier persona con la cabeza en otra parte."
+   }
+  ],
+  "today": "Se dice de quien no se entera de lo que pasa, sobre todo en clase o en una conversación.",
+  "examples": [
+   "Perdona, estaba en Babia: ¿qué me decías?",
+   "Mientras explicaban el plan, él estaba en Babia."
+  ],
+  "quiz": {
+   "question": "¿Dónde está Babia?",
+   "choices": [
+    "En la costa de Cádiz",
+    "En la montaña de León",
+    "En el Pirineo aragonés"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-a-buenas-horas-mangas-verdes",
+  "expression": "A buenas horas, mangas verdes",
+  "meaning": "Se dice de lo que llega tarde, cuando ya no sirve.",
+  "level": 1,
+  "theme": "court",
+  "era": "Finales del siglo XV",
+  "hook": "¿Quiénes llevaban mangas verdes y por qué llegaban tarde?",
+  "story": [
+   {
+    "title": "La Santa Hermandad",
+    "text": "En 1476 los Reyes Católicos organizaron la Santa Hermandad, una fuerza encargada de perseguir a los malhechores en caminos y despoblados."
+   },
+   {
+    "title": "Un uniforme reconocible",
+    "text": "Sus cuadrilleros vestían con mangas verdes, lo que los hacía fáciles de distinguir. Pronto ganaron fama de presentarse cuando el delito ya estaba consumado y el ladrón, lejos."
+   },
+   {
+    "title": "La burla popular",
+    "text": "Al verlos llegar a destiempo, la gente les soltaba con sorna: «¡A buenas horas, mangas verdes!». La frase sobrevivió a la propia Hermandad."
+   }
+  ],
+  "today": "Se usa ante cualquier ayuda, disculpa o solución que llega cuando ya no hace falta.",
+  "examples": [
+   "¿Ahora me traes el paraguas? A buenas horas, mangas verdes.",
+   "La subvención llegó cuando la tienda ya había cerrado: a buenas horas, mangas verdes."
+  ],
+  "quiz": {
+   "question": "¿A quién se refería la frase en su origen?",
+   "choices": [
+    "A los soldados de los tercios",
+    "A los jardineros del rey",
+    "A los cuadrilleros de la Santa Hermandad"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-poner-una-pica-en-flandes",
+  "expression": "Poner una pica en Flandes",
+  "meaning": "Conseguir algo muy difícil.",
+  "level": 1,
+  "theme": "war",
+  "era": "Siglos XVI-XVII",
+  "hook": "¿Por qué era una hazaña llevar una pica hasta Flandes?",
+  "story": [
+   {
+    "title": "La guerra lejana",
+    "text": "Desde 1568 y durante ochenta años, la Monarquía Hispánica combatió en los Países Bajos contra la rebelión de sus provincias. Flandes fue uno de los grandes escenarios de aquella guerra."
+   },
+   {
+    "title": "El largo camino",
+    "text": "Llevar soldados hasta allí exigía un esfuerzo enorme: muchas tropas salían de Italia y atravesaban media Europa por el llamado Camino Español. Había que pagarlas, alimentarlas y mantenerlas en marcha durante semanas."
+   },
+   {
+    "title": "Una pica, un soldado",
+    "text": "La pica era el arma de los piqueros de los tercios, y «una pica» equivalía a un soldado. Poner una pica en Flandes llegó a ser sinónimo de lograr algo casi imposible."
+   }
+  ],
+  "today": "Se dice de cualquier logro trabajoso, a menudo con ironía para cosas pequeñas.",
+  "examples": [
+   "Conseguir cita con el especialista ha sido como poner una pica en Flandes.",
+   "Que mi hijo recoja su cuarto es poner una pica en Flandes."
+  ],
+  "quiz": {
+   "question": "¿Qué representaba «una pica» en la expresión?",
+   "choices": [
+    "Un soldado",
+    "Una bandera",
+    "Una fortaleza"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-hacer-el-agosto",
+  "expression": "Hacer el agosto",
+  "meaning": "Hacer un buen negocio, ganar mucho dinero en poco tiempo.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Tradición agrícola",
+  "hook": "¿Por qué agosto es el mes de los buenos negocios?",
+  "story": [
+   {
+    "title": "El mes de la cosecha",
+    "text": "En la España rural, el verano era el tiempo de segar y trillar el cereal. Agosto concentraba buena parte de ese trabajo en las eras."
+   },
+   {
+    "title": "El granero lleno",
+    "text": "Era también el momento de recoger el fruto de todo el año: el grano se guardaba, se vendía y permitía pagar deudas. Agosto equivalía a cosecha, y cosecha a dinero."
+   },
+   {
+    "title": "Del campo al comercio",
+    "text": "Con el tiempo, «hacer el agosto» se aplicó a cualquiera que obtiene grandes ganancias aprovechando una buena ocasión, sea o no en verano."
+   }
+  ],
+  "today": "Se usa, a menudo con tono crítico, para quien saca tajada de una situación favorable.",
+  "examples": [
+   "Con la ola de calor, los vendedores de ventiladores hicieron el agosto.",
+   "Los revendedores hicieron su agosto con las entradas del concierto."
+  ],
+  "quiz": {
+   "question": "¿De qué actividad procede la expresión?",
+   "choices": [
+    "De las fiestas patronales",
+    "De la pesca del atún",
+    "De la cosecha del cereal"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-hacerse-el-sueco",
+  "expression": "Hacerse el sueco",
+  "meaning": "Fingir que no se entiende o no se oye algo.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Origen latino",
+  "hook": "¿Qué culpa tienen los suecos de los que se hacen los distraídos?",
+  "story": [
+   {
+    "title": "El zapato del cómico",
+    "text": "En el teatro romano, los actores de comedia calzaban el soccus, un zapato bajo y sin adornos, frente al alto coturno de la tragedia."
+   },
+   {
+    "title": "Del soccus al zueco",
+    "text": "De esa palabra latina procede «zueco», calzado tosco de madera. La Real Academia hace venir de ella el adjetivo «sueco», con el sentido de torpe o tosco, que nada tiene que ver con Suecia."
+   },
+   {
+    "title": "Una explicación popular",
+    "text": "Se cuenta también que en los puertos los marineros suecos fingían no entender el español para eludir tratos incómodos. Es una historia sabrosa, pero los etimologistas prefieren la vía latina."
+   }
+  ],
+  "today": "Se usa para quien se desentiende a propósito de una pregunta, un encargo o una deuda.",
+  "examples": [
+   "Le pedí que fregara los platos y se hizo el sueco.",
+   "Cuando salió el tema del dinero, todos se hicieron los suecos."
+  ],
+  "quiz": {
+   "question": "¿De qué palabra latina procede este «sueco»?",
+   "choices": [
+    "Soccus, el zapato de los cómicos",
+    "Suevus, el pueblo germánico",
+    "Sucus, el jugo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-haber-moros-en-la-costa",
+  "expression": "Haber moros en la costa",
+  "meaning": "Haber alguien presente ante quien conviene callar o tener cuidado.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Siglos XVI-XVII",
+  "hook": "¿Qué vigilaban los torreros desde lo alto de la costa?",
+  "story": [
+   {
+    "title": "Corsarios en el Mediterráneo",
+    "text": "Durante los siglos XVI y XVII, los corsarios berberiscos del norte de África asaltaban con frecuencia las costas españolas, saqueaban pueblos y se llevaban cautivos."
+   },
+   {
+    "title": "Las torres vigía",
+    "text": "Para defenderse, se levantaron a lo largo del litoral torres de vigilancia. Al divisar velas enemigas, los guardas daban la alarma con humo, fuego u otras señales para avisar a la población."
+   },
+   {
+    "title": "El aviso que quedó",
+    "text": "«Hay moros en la costa» era el grito que anunciaba el peligro. Hoy la frase avisa de un riesgo mucho más doméstico: alguien que no debe enterarse de lo que se dice."
+   }
+  ],
+  "today": "Se emplea, casi siempre en voz baja, para advertir de que alguien puede oír o ver lo que no debe.",
+  "examples": [
+   "Cambia de tema, que hay moros en la costa.",
+   "Esperó a que no hubiera moros en la costa para abrir el regalo."
+  ],
+  "quiz": {
+   "question": "¿Qué servía para dar la alarma en el litoral?",
+   "choices": [
+    "Los molinos de viento",
+    "Las torres vigía",
+    "Los faros romanos"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-quedarse-para-vestir-santos",
+  "expression": "Quedarse para vestir santos",
+  "meaning": "Quedarse soltera, sin casarse.",
+  "level": 1,
+  "theme": "church",
+  "era": "Tradición popular",
+  "hook": "¿Por qué vestir imágenes era cosa de solteras?",
+  "story": [
+   {
+    "title": "Imágenes con ropa",
+    "text": "En muchas iglesias españolas, las imágenes de vírgenes y santos se visten con mantos, sayas y joyas que se cambian según el tiempo litúrgico o las fiestas."
+   },
+   {
+    "title": "Manos dedicadas",
+    "text": "Cuidar ese ajuar, coserlo y cambiarlo requería tiempo y devoción. Tradicionalmente se encargaban de ello mujeres de la parroquia, a menudo solteras, sin familia propia que atender."
+   },
+   {
+    "title": "Una frase con poso",
+    "text": "De ahí se dijo que una mujer que no se casaba se había quedado «para vestir santos». La expresión refleja una época en que el matrimonio marcaba el destino de las mujeres."
+   }
+  ],
+  "today": "Hoy suena anticuada y se usa sobre todo en broma, a veces aplicada también a los hombres.",
+  "examples": [
+   "Mi abuela decía que, de seguir tan exigente, me quedaría para vestir santos.",
+   "Se ríe de quienes le auguraban que se quedaría para vestir santos."
+  ],
+  "quiz": {
+   "question": "¿Qué se viste en la expresión?",
+   "choices": [
+    "Muñecas de feria",
+    "Imágenes de iglesia",
+    "Novias del pueblo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-estar-sin-blanca",
+  "expression": "Estar sin blanca",
+  "meaning": "No tener dinero.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Baja Edad Media",
+  "hook": "¿Qué moneda faltaba en el bolsillo del que está sin blanca?",
+  "story": [
+   {
+    "title": "Una moneda pequeña",
+    "text": "La blanca fue una moneda castellana de poco valor que circuló desde finales de la Edad Media. Era de vellón, una aleación de cobre con algo de plata."
+   },
+   {
+    "title": "El color del nombre",
+    "text": "Debía su nombre al tono blanquecino que le daba la plata. Con el tiempo, su valor fue menguando hasta convertirse en calderilla."
+   },
+   {
+    "title": "Ni la más pequeña",
+    "text": "Si alguien no tenía ni siquiera una blanca, es que no tenía absolutamente nada. La moneda desapareció, pero la frase sigue en todos los bolsillos vacíos."
+   }
+  ],
+  "today": "Se usa para hablar de estrecheces económicas, a menudo pasajeras.",
+  "examples": [
+   "No puedo ir a cenar, estoy sin blanca hasta el día uno.",
+   "Volvió del viaje sin blanca, pero feliz."
+  ],
+  "quiz": {
+   "question": "¿Por qué se llamaba «blanca» la moneda?",
+   "choices": [
+    "Porque se acuñaba en Castilla la Blanca",
+    "Porque no llevaba grabado",
+    "Por su color blanquecino"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-armarse-la-de-san-quintin",
+  "expression": "Armarse la de San Quintín",
+  "meaning": "Producirse un gran alboroto o una pelea.",
+  "level": 2,
+  "theme": "war",
+  "era": "1557",
+  "hook": "¿Qué batalla dio nombre a las grandes trifulcas?",
+  "story": [
+   {
+    "title": "Una batalla en Picardía",
+    "text": "El 10 de agosto de 1557, las tropas de Felipe II, al mando de Manuel Filiberto de Saboya, derrotaron al ejército francés junto a la ciudad de San Quintín, en el norte de Francia."
+   },
+   {
+    "title": "Una victoria sonada",
+    "text": "La batalla fue un desastre para Francia y un gran triunfo para la Monarquía Hispánica. Se luchó con dureza, y su fama corrió por toda Europa."
+   },
+   {
+    "title": "El monasterio y la frase",
+    "text": "Como la victoria cayó en el día de San Lorenzo, Felipe II dedicó a ese santo el monasterio de El Escorial. El pueblo, por su parte, convirtió aquella batalla en sinónimo de jaleo monumental."
+   }
+  ],
+  "today": "Se dice de cualquier riña o follón de proporciones, de una reunión de vecinos a un partido.",
+  "examples": [
+   "Cuando se fue la luz en mitad de la boda, se armó la de San Quintín.",
+   "Como se enteren de la subida de precios, se arma la de San Quintín."
+  ],
+  "quiz": {
+   "question": "¿Qué edificio se dedicó a San Lorenzo en recuerdo de la victoria?",
+   "choices": [
+    "El monasterio de El Escorial",
+    "La catedral de Burgos",
+    "El Alcázar de Toledo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-dar-gato-por-liebre",
+  "expression": "Dar gato por liebre",
+  "meaning": "Engañar dando algo de menor calidad por otra cosa mejor.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Siglos XVI-XVII",
+  "hook": "¿Qué se servía de verdad en algunas ventas de camino?",
+  "story": [
+   {
+    "title": "Las ventas de camino",
+    "text": "Durante siglos, los viajeros comían en ventas y mesones a orillas de los caminos. Muchos tenían mala fama por lo que servían y por la honradez de sus dueños."
+   },
+   {
+    "title": "Un guiso sospechoso",
+    "text": "La liebre era un plato apreciado, y la sospecha de que algún ventero la sustituía por gato, bien guisado y especiado, se volvió proverbial. Una vez cocinadas, distinguir una carne de otra no era fácil."
+   },
+   {
+    "title": "El engaño en general",
+    "text": "El dicho pasó de la mesa a todos los tratos. Dar gato por liebre es colar una cosa peor haciéndola pasar por otra mejor."
+   }
+  ],
+  "today": "Se aplica a productos, servicios o promesas que no son lo que parecen.",
+  "examples": [
+   "Ese «jamón ibérico» era de cebo: nos dieron gato por liebre.",
+   "Revisa bien el contrato, que no te den gato por liebre."
+  ],
+  "quiz": {
+   "question": "¿Dónde nació la sospecha del gato guisado?",
+   "choices": [
+    "En los conventos",
+    "En los barcos de Indias",
+    "En las ventas de camino"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-a-ojo-de-buen-cubero",
+  "expression": "A ojo de buen cubero",
+  "meaning": "Aproximadamente, sin medir con exactitud.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Edad Moderna",
+  "hook": "¿Cómo calculaba un cubero sin regla ni medida?",
+  "story": [
+   {
+    "title": "El oficio del cubero",
+    "text": "El cubero era el artesano que fabricaba cubas y toneles para el vino, el aceite y otros líquidos, ensamblando duelas de madera y ciñéndolas con aros."
+   },
+   {
+    "title": "Medidas a ojo",
+    "text": "Durante siglos, las medidas variaban de un lugar a otro y no siempre había patrones exactos. El buen cubero calculaba a simple vista la capacidad de cada cuba, y su experiencia bastaba."
+   },
+   {
+    "title": "La precisión aproximada",
+    "text": "Su ojo entrenado se volvió proverbial. Hoy, «a ojo de buen cubero» es la forma de dar una cifra aproximada, con más confianza que exactitud."
+   }
+  ],
+  "today": "Se usa para cálculos rápidos y estimaciones sin instrumentos.",
+  "examples": [
+   "A ojo de buen cubero, habrá unas doscientas personas.",
+   "Echó la sal a ojo de buen cubero y le salió perfecto."
+  ],
+  "quiz": {
+   "question": "¿Qué fabricaba el cubero?",
+   "choices": [
+    "Cubas y toneles",
+    "Tejas y ladrillos",
+    "Herraduras"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-echar-un-capote",
+  "expression": "Echar un capote",
+  "meaning": "Ayudar a alguien que está en apuros.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Toreo moderno",
+  "hook": "¿Qué hace un torero cuando su compañero está en peligro?",
+  "story": [
+   {
+    "title": "El capote",
+    "text": "En la corrida, el capote es la amplia capa rosa y amarilla con que los toreros reciben y dirigen al toro en el primer tercio de la lidia."
+   },
+   {
+    "title": "El quite",
+    "text": "Cuando un torero cae o queda a merced del animal, un compañero corre a echarle el capote al toro para atraer su embestida y apartarlo del caído. Esa maniobra se llama quite."
+   },
+   {
+    "title": "La ayuda a tiempo",
+    "text": "Fuera de la plaza, echar un capote es salir en ayuda de alguien en un aprieto, a menudo atrayendo la atención hacia uno mismo."
+   }
+  ],
+  "today": "Se usa en reuniones, exámenes o conversaciones, cuando alguien rescata a otro de una situación incómoda.",
+  "examples": [
+   "Menos mal que me echaste un capote cuando el jefe preguntó por el informe.",
+   "Su hermana le echó un capote delante de sus padres."
+  ],
+  "quiz": {
+   "question": "¿Cómo se llama la maniobra de llevarse al toro para salvar a un compañero?",
+   "choices": [
+    "Verónica",
+    "Quite",
+    "Estocada"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-con-la-iglesia-hemos-topado",
+  "expression": "Con la Iglesia hemos topado",
+  "meaning": "Se dice al tropezar con un obstáculo poderoso, en especial una autoridad.",
+  "level": 2,
+  "theme": "church",
+  "era": "1615",
+  "hook": "¿Qué dijo en realidad Don Quijote al llegar a la iglesia?",
+  "story": [
+   {
+    "title": "Medianoche en El Toboso",
+    "text": "En la segunda parte del Quijote, publicada en 1615, el caballero y Sancho entran de noche en El Toboso buscando el palacio de Dulcinea."
+   },
+   {
+    "title": "Un bulto en la oscuridad",
+    "text": "Guiado por un gran bulto que se recorta en la noche, Don Quijote cree haber dado con el palacio. Al acercarse ve que es la torre de la iglesia, y dice: «Con la iglesia hemos dado, Sancho»."
+   },
+   {
+    "title": "Una frase reinterpretada",
+    "text": "Cervantes solo describía un tropiezo literal. El uso popular cambió «dado» por «topado» y convirtió la frase en una alusión al poder eclesiástico, y luego a cualquier poder difícil de sortear."
+   }
+  ],
+  "today": "Se dice, con resignación o ironía, al chocar con una institución o una persona influyente.",
+  "examples": [
+   "Quisimos cambiar el horario, pero con la Iglesia hemos topado: el director no quiere.",
+   "Intentó reclamar al banco y, claro, con la Iglesia hemos topado."
+  ],
+  "quiz": {
+   "question": "¿Qué verbo usó en realidad Cervantes?",
+   "choices": [
+    "Topar",
+    "Dar",
+    "Chocar"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-el-perro-del-hortelano",
+  "expression": "Ser como el perro del hortelano",
+  "meaning": "No aprovechar algo ni dejar que otros lo aprovechen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Refrán antiguo",
+  "hook": "¿Qué hacía ese perro que ni comía ni dejaba comer?",
+  "story": [
+   {
+    "title": "El refrán completo",
+    "text": "El dicho entero reza: «El perro del hortelano, que ni come las berzas ni las deja comer». El perro guarda la huerta, aunque las verduras no le interesan."
+   },
+   {
+    "title": "La comedia de Lope",
+    "text": "Lope de Vega lo tomó como título de una comedia publicada en 1618. En ella, Diana, condesa de Belflor, se enamora de su secretario Teodoro, pero ni se decide a quererlo ni soporta que él ame a otra."
+   },
+   {
+    "title": "Del huerto al corazón",
+    "text": "La comedia fijó el refrán en la memoria colectiva. Hoy se aplica a quien acapara algo que no disfruta solo para que no lo tenga nadie más."
+   }
+  ],
+  "today": "Se aplica en el amor, el trabajo o la herencia a quien bloquea lo que no quiere para sí.",
+  "examples": [
+   "No usa la plaza de garaje, pero tampoco la alquila: es como el perro del hortelano.",
+   "Ni sale con él ni lo deja en paz; parece el perro del hortelano."
+  ],
+  "quiz": {
+   "question": "¿Qué ni come ni deja comer el perro del refrán?",
+   "choices": [
+    "Los huesos",
+    "El pan",
+    "Las berzas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-tener-mas-cuento-que-calleja",
+  "expression": "Tener más cuento que Calleja",
+  "meaning": "Exagerar o inventar mucho; hacerse la víctima.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Finales del siglo XIX",
+  "hook": "¿Quién era Calleja y por qué tenía tantos cuentos?",
+  "story": [
+   {
+    "title": "Un editor madrileño",
+    "text": "Saturnino Calleja dirigió en Madrid, desde finales del siglo XIX, una editorial que se especializó en libros para niños."
+   },
+   {
+    "title": "Cuentos para todos",
+    "text": "Publicó miles de cuentos en ediciones baratas, de pequeño formato y vistosas ilustraciones, que llegaron a hogares y escuelas de España y América."
+   },
+   {
+    "title": "Del catálogo a la frase",
+    "text": "Su fondo era tan enorme que su apellido se volvió sinónimo de cuento. A quien inventa excusas o exagera sus penas se le dice que tiene más cuento que Calleja."
+   }
+  ],
+  "today": "Se dice de quien exagera, se hace la víctima o se inventa historias para salir del paso.",
+  "examples": [
+   "No le creas lo de la fiebre, tiene más cuento que Calleja.",
+   "Mi sobrino tiene más cuento que Calleja cuando toca hacer los deberes."
+  ],
+  "quiz": {
+   "question": "¿A qué se dedicaba Saturnino Calleja?",
+   "choices": [
+    "Era editor de cuentos infantiles",
+    "Era actor de zarzuela",
+    "Era maestro de escuela"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-estar-en-capilla",
+  "expression": "Estar en capilla",
+  "meaning": "Estar a punto de afrontar un trance difícil, como un examen o una decisión.",
+  "level": 2,
+  "theme": "church",
+  "era": "Edad Moderna",
+  "hook": "¿Qué capilla esperaba a los condenados?",
+  "story": [
+   {
+    "title": "La última noche",
+    "text": "Durante siglos, el reo condenado a muerte pasaba sus últimas horas en la capilla de la cárcel, a la espera de la ejecución."
+   },
+   {
+    "title": "Acompañado hasta el final",
+    "text": "Allí recibía la asistencia de sacerdotes y cofrades, que le ofrecían confesión y consuelo. «Poner en capilla» era el paso previo e inevitable al patíbulo."
+   },
+   {
+    "title": "De la cárcel al examen",
+    "text": "La expresión se suavizó con el tiempo. Hoy está en capilla quien aguarda un momento decisivo, desde una oposición hasta una operación."
+   }
+  ],
+  "today": "Se dice de quien está a punto de enfrentarse a algo temido o decisivo.",
+  "examples": [
+   "Mañana tengo el examen de conducir: estoy en capilla.",
+   "El proyecto está en capilla, pendiente de la decisión del consejo."
+  ],
+  "quiz": {
+   "question": "¿Quién estaba en capilla en el origen de la frase?",
+   "choices": [
+    "El sacristán",
+    "El novio antes de la boda",
+    "El condenado a muerte"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-ir-de-punta-en-blanco",
+  "expression": "Ir de punta en blanco",
+  "meaning": "Ir vestido con mucho esmero, de gala.",
+  "level": 3,
+  "theme": "war",
+  "era": "Baja Edad Media",
+  "hook": "¿Qué punta y qué blanco lucían los caballeros?",
+  "story": [
+   {
+    "title": "La armadura completa",
+    "text": "En origen, «de punta en blanco» se decía del caballero armado con todas las piezas de la armadura, de la cabeza a los pies, listo para el combate."
+   },
+   {
+    "title": "El arnés blanco",
+    "text": "Se llamaba blanca a la armadura de acero bruñido, sin pintar ni cubrir, que brillaba con un reflejo claro. Mantenerla así era signo de cuidado y de rango."
+   },
+   {
+    "title": "Del combate a la fiesta",
+    "text": "Ir de punta en blanco era presentarse impecable y completo. Con el tiempo, la elegancia del guerrero pasó al vestido de quien se arregla para una ocasión especial."
+   }
+  ],
+  "today": "Se dice de quien va arreglado con esmero, a veces con un punto de exageración.",
+  "examples": [
+   "Llegó a la entrevista de punta en blanco.",
+   "Para la boda de su nieta, el abuelo se puso de punta en blanco."
+  ],
+  "quiz": {
+   "question": "¿A qué se refería «de punta en blanco» en su origen?",
+   "choices": [
+    "A ir armado con todas las piezas de la armadura",
+    "A llevar traje de boda",
+    "A vestir el hábito de una orden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-tomar-las-de-villadiego",
+  "expression": "Tomar las de Villadiego",
+  "meaning": "Huir, marcharse precipitadamente.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Siglo de Oro",
+  "hook": "¿Qué se tomaba en Villadiego antes de salir corriendo?",
+  "story": [
+   {
+    "title": "Un pueblo de Burgos",
+    "text": "Villadiego es una villa de la provincia de Burgos. La forma antigua de la expresión era «tomar las calzas de Villadiego», que ya circulaba en el Siglo de Oro."
+   },
+   {
+    "title": "Unas calzas famosas",
+    "text": "Una de las explicaciones habla de unas calzas o polainas fabricadas allí, propias de quien se ponía en camino. Tomarlas sería prepararse para escapar."
+   },
+   {
+    "title": "Otra hipótesis",
+    "text": "Otra versión la relaciona con un privilegio real que protegía a los judíos refugiados en Villadiego. Ninguna de las dos está probada, y los estudiosos siguen sin ponerse de acuerdo."
+   }
+  ],
+  "today": "Se usa para quien escapa de un compromiso o de un apuro sin dar explicaciones.",
+  "examples": [
+   "Cuando llegó la hora de pagar, tomó las de Villadiego.",
+   "Al ver el lío que se avecinaba, tomamos las de Villadiego."
+  ],
+  "quiz": {
+   "question": "¿Cuál era la forma antigua de la expresión?",
+   "choices": [
+    "Tomar las llaves de Villadiego",
+    "Tomar las calzas de Villadiego",
+    "Tomar el camino de Villadiego"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-irse-por-los-cerros-de-ubeda",
+  "expression": "Irse por los cerros de Úbeda",
+  "meaning": "Divagar, salirse del tema.",
+  "level": 3,
+  "theme": "war",
+  "era": "Siglo XIII, según la tradición",
+  "hook": "¿Quién se perdió por los cerros de Úbeda?",
+  "story": [
+   {
+    "title": "La conquista de Úbeda",
+    "text": "Úbeda, en Jaén, pasó a manos castellanas en el siglo XIII, durante el reinado de Fernando III. Sobre aquella campaña se tejió una leyenda."
+   },
+   {
+    "title": "El caballero rezagado",
+    "text": "Se cuenta que un caballero llegó tarde a la toma de la ciudad y, al pedirle cuentas, se excusó diciendo que se había perdido por los cerros. Su nombre cambia según quién relate la historia."
+   },
+   {
+    "title": "Leyenda, no crónica",
+    "text": "Otros atribuyen la frase simplemente a lo intrincado del terreno. Ninguna versión cuenta con prueba documental; lo seguro es el sentido de desviarse del camino, y luego del asunto."
+   }
+  ],
+  "today": "Se dice de quien divaga o contesta algo que no tiene que ver con lo que se le pregunta.",
+  "examples": [
+   "Le pregunté por el presupuesto y se fue por los cerros de Úbeda.",
+   "No te vayas por los cerros de Úbeda y responde."
+  ],
+  "quiz": {
+   "question": "¿En qué reinado sitúa la leyenda la toma de Úbeda?",
+   "choices": [
+    "El de Felipe II",
+    "El de Fernando III",
+    "El de Carlos III"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-hacer-mutis-por-el-foro",
+  "expression": "Hacer mutis por el foro",
+  "meaning": "Marcharse discretamente, sin llamar la atención.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Lenguaje teatral",
+  "hook": "¿Por dónde se retiraban los actores sin hacer ruido?",
+  "story": [
+   {
+    "title": "Una acotación",
+    "text": "En los textos teatrales, «mutis» es la acotación que indica que un actor abandona la escena. Hacer mutis es, sencillamente, salir."
+   },
+   {
+    "title": "El fondo del escenario",
+    "text": "El foro es el fondo del escenario, frente al público. Salir por el foro significaba retirarse por detrás, a la vista de todos pero sin interrumpir la acción."
+   },
+   {
+    "title": "Del escenario a la vida",
+    "text": "La expresión pasó a la calle para describir a quien se va sin despedirse o se calla para no complicarse."
+   }
+  ],
+  "today": "Se dice de quien se retira discretamente de una reunión o evita intervenir en un asunto.",
+  "examples": [
+   "Cuando empezó la discusión, hizo mutis por el foro.",
+   "Ante las preguntas incómodas, el portavoz hizo mutis por el foro."
+  ],
+  "quiz": {
+   "question": "¿Qué es el foro en un teatro?",
+   "choices": [
+    "El patio de butacas",
+    "El camerino principal",
+    "El fondo del escenario"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-comulgar-con-ruedas-de-molino",
+  "expression": "Comulgar con ruedas de molino",
+  "meaning": "Creerse cosas inverosímiles.",
+  "level": 3,
+  "theme": "church",
+  "era": "Tradición católica",
+  "hook": "¿Cómo se comulga con una piedra de molino?",
+  "story": [
+   {
+    "title": "La forma consagrada",
+    "text": "En la misa católica, la comunión se recibe en forma de hostia: una oblea de pan ácimo, fina, ligera y redonda."
+   },
+   {
+    "title": "La piedra del molino",
+    "text": "La rueda de molino también es redonda, pero es una enorme piedra capaz de triturar el grano. Tragarse algo así es, sencillamente, imposible."
+   },
+   {
+    "title": "La credulidad sin límites",
+    "text": "Comulgar con ruedas de molino es aceptar como verdad lo que nadie podría tragarse. La imagen une lo sagrado y lo absurdo para burlarse del crédulo."
+   }
+  ],
+  "today": "Se suele usar en negativo: «a mí no me hagas comulgar con ruedas de molino».",
+  "examples": [
+   "Pretende que comulguemos con ruedas de molino con esa excusa.",
+   "No voy a comulgar con ruedas de molino: esas cifras no cuadran."
+  ],
+  "quiz": {
+   "question": "¿Con qué se compara la rueda de molino?",
+   "choices": [
+    "Con la hostia",
+    "Con una moneda",
+    "Con una corona"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-no-hay-tu-tia",
+  "expression": "No hay tu tía",
+  "meaning": "No hay remedio; no hay manera.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Edad Moderna",
+  "hook": "¿Qué tía era esa que nunca aparecía?",
+  "story": [
+   {
+    "title": "Un remedio de botica",
+    "text": "La atutía era un compuesto de óxido de cinc que las boticas empleaban para preparar ungüentos, sobre todo para afecciones de los ojos."
+   },
+   {
+    "title": "Sin cura posible",
+    "text": "Cuando un mal no tenía remedio, se decía que para él «no hay atutía»: ni siquiera el ungüento clásico podía aliviarlo."
+   },
+   {
+    "title": "De la botica a la familia",
+    "text": "La palabra atutía cayó en el olvido y el oído popular la convirtió en «tu tía». Así nació una frase que suena familiar y expresa resignación."
+   }
+  ],
+  "today": "Se usa para expresar que algo es imposible de cambiar o de conseguir.",
+  "examples": [
+   "Intenté convencerlo toda la tarde, pero no hay tu tía.",
+   "No hay tu tía: el coche no arranca."
+  ],
+  "quiz": {
+   "question": "¿Qué era la atutía?",
+   "choices": [
+    "Una pariente lejana",
+    "Un impuesto antiguo",
+    "Un ungüento de botica"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "es-andar-de-la-ceca-a-la-meca",
+  "expression": "Andar de la Ceca a la Meca",
+  "meaning": "Ir de un sitio a otro sin parar, a menudo sin provecho.",
+  "level": 3,
+  "theme": "church",
+  "era": "Herencia de al-Ándalus",
+  "hook": "¿Qué lugares unía el ir y venir de la Ceca a la Meca?",
+  "story": [
+   {
+    "title": "Dos nombres árabes",
+    "text": "La Meca es la ciudad santa del islam, meta de peregrinación. «Ceca» procede del árabe y designaba la casa donde se acuñaba moneda."
+   },
+   {
+    "title": "Explicaciones que circulan",
+    "text": "Una explicación tradicional sostiene que la Ceca era un lugar venerado de la mezquita de Córdoba, de modo que la frase uniría dos destinos de peregrinación. Otros creen que las dos palabras se juntaron por la rima."
+   },
+   {
+    "title": "El ir y venir",
+    "text": "Sea cual sea su origen, que sigue discutido, la expresión describe un recorrido incesante entre lugares distantes."
+   }
+  ],
+  "today": "Se dice de quien va de acá para allá, haciendo gestiones o sin rumbo fijo.",
+  "examples": [
+   "Me han tenido toda la mañana de la Ceca a la Meca por un papel.",
+   "Anduvimos de la Ceca a la Meca buscando una farmacia abierta."
+  ],
+  "quiz": {
+   "question": "¿Qué designaba la palabra «ceca»?",
+   "choices": [
+    "La casa donde se acuñaba moneda",
+    "Un puerto del Mediterráneo",
+    "Un tipo de camello"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-hacer-las-americas",
+  "expression": "Hacer las Américas",
+  "meaning": "Emigrar lejos para hacer fortuna.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Siglos XIX-XX",
+  "hook": "¿Quiénes cruzaban el Atlántico para hacer las Américas?",
+  "story": [
+   {
+    "title": "La gran emigración",
+    "text": "Entre el siglo XIX y comienzos del XX, cientos de miles de españoles, sobre todo de Galicia, Asturias, Cantabria y Canarias, emigraron a Cuba, Argentina, México y otros países americanos."
+   },
+   {
+    "title": "Los indianos",
+    "text": "Algunos volvieron ricos y se les llamó indianos. Construyeron casonas llamativas en sus pueblos, financiaron escuelas y dejaron su huella en el paisaje del norte."
+   },
+   {
+    "title": "La fortuna soñada",
+    "text": "Hacer las Américas era marcharse a buscar esa riqueza al otro lado del mar. La mayoría no la encontró, pero la expresión conservó el sueño."
+   }
+  ],
+  "today": "Se usa para quien se marcha lejos, a cualquier país, con la idea de prosperar.",
+  "examples": [
+   "Su bisabuelo hizo las Américas en Buenos Aires y volvió con una fortuna.",
+   "Se fue a Londres a hacer las Américas, aunque de momento friega platos."
+  ],
+  "quiz": {
+   "question": "¿Cómo se llamaba a los emigrantes que volvían ricos?",
+   "choices": [
+    "Hidalgos",
+    "Indianos",
+    "Conquistadores"
+   ],
+   "answer": 1
+  }
+ }
+]

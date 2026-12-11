@@ -1,0 +1,890 @@
+[
+ {
+  "id": "tr-kazan-kaldirmak",
+  "expression": "Kazan kaldırmak",
+  "meaning": "Bir düzene, bir yönetime karşı ayaklanmak, isyan etmek.",
+  "level": 1,
+  "theme": "war",
+  "era": "Osmanlı, 17.–19. yüzyıl",
+  "hook": "Bir yemek kazanı nasıl isyan bayrağına dönüşür?",
+  "story": [
+   {
+    "title": "Ocağın kazanı",
+    "text": "Yeniçeri Ocağı'nda kazan kutsal sayılırdı. Askerin yemeği padişahın nimeti olarak bu büyük kazanlarda pişerdi; bölük komutanına bile “çorbacı” denirdi."
+   },
+   {
+    "title": "Nimeti reddetmek",
+    "text": "Yeniçeriler hoşnutsuz olduklarında padişahın gönderdiği yemeği geri çevirir, kazanlarını devirip meydana çıkarırlardı. Bu, sultanın nimetini reddetmek, yani açıkça baş kaldırmak demekti."
+   },
+   {
+    "title": "Ocağın sonu",
+    "text": "Kazan kaldırma, padişahları tahttan indiren isyanlara kadar vardı. 1826'da II. Mahmud Yeniçeri Ocağı'nı kaldırınca kazanlar sustu, ama deyim yaşamaya devam etti."
+   }
+  ],
+  "today": "Bugün bir kurala, bir yöneticiye ya da bir karara topluca itiraz edildiğinde kullanılır.",
+  "examples": [
+   "Yeni mesai saatlerine bütün bölüm kazan kaldırdı.",
+   "Çocuklar tatilin kısaltılmasına kazan kaldırdı."
+  ],
+  "quiz": {
+   "question": "Yeniçeriler isyan ettiklerinde ne yaparlardı?",
+   "choices": [
+    "Bayraklarını yakarlardı",
+    "Davullarını kırarlardı",
+    "Kazanlarını devirirlerdi"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-pabucu-dama-atilmak",
+  "expression": "Pabucu dama atılmak",
+  "meaning": "Gözden düşmek, yerini başkasına kaptırıp önemini yitirmek.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Osmanlı esnaf geleneği",
+  "hook": "Bir pabuç neden damın üstüne atılır?",
+  "story": [
+   {
+    "title": "Esnafın düzeni",
+    "text": "Osmanlı'da esnaf, Ahilik geleneğinden gelen loncalar hâlinde örgütlenirdi. Lonca ustaların işini denetler, hile yapanı cezalandırırdı."
+   },
+   {
+    "title": "Damda bir çift pabuç",
+    "text": "En yaygın açıklamaya göre bozuk mal yapan ya da müşteriyi aldatan bir ayakkabıcının pabucu, herkesin göreceği biçimde damın üstüne atılırdı. Bu, onun meslekten dışlandığının ilanıydı."
+   },
+   {
+    "title": "Rivayet ve anlam",
+    "text": "Bu açıklama yazılı bir belgeden çok esnaf geleneğinin anlatılarına dayanır. Ama anlam açıktır: pabucu dama atılan, itibarını kaybetmiş, yerini başkasına bırakmıştır."
+   }
+  ],
+  "today": "Bugün yeni bir şey çıkınca eskisinin ya da yeni gelen biri yüzünden birinin gözden düşmesi için söylenir.",
+  "examples": [
+   "Yeni telefon çıkınca eskisinin pabucu dama atıldı.",
+   "Kardeşi doğunca evin şımarık oğlunun pabucu dama atıldı."
+  ],
+  "quiz": {
+   "question": "Deyim en yaygın açıklamaya göre hangi gelenekten gelir?",
+   "choices": [
+    "Düğünde gelinin pabucunu saklamaktan",
+    "Esnaf loncalarının cezalarından",
+    "Camide ayakkabı çalmaktan"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-ipe-un-sermek",
+  "expression": "İpe un sermek",
+  "meaning": "Bir isteği yerine getirmemek için olmayacak bahaneler uydurmak.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Nasreddin Hoca fıkraları",
+  "hook": "İpe un serilir mi? Nasreddin Hoca'ya sorun.",
+  "story": [
+   {
+    "title": "Komşunun ricası",
+    "text": "Bir gün komşusu Nasreddin Hoca'nın kapısını çalar ve çamaşır ipini ödünç ister. Hoca ipini vermek istemez; biraz düşünüp “İpe un serdim” der."
+   },
+   {
+    "title": "Akıl almaz bahane",
+    "text": "Komşu şaşırır: “Hocam, ipe un serilir mi hiç?” Hoca'nın cevabı kısa ve keskindir: “Vermeye gönlüm olmayınca serilir.”"
+   },
+   {
+    "title": "Fıkradan deyime",
+    "text": "Nasreddin Hoca'ya mal edilen bu fıkra, Türkçede deyim olarak yerleşti. Saçma bahanelerle işi savuşturana artık “ipe un seriyor” denir."
+   }
+  ],
+  "today": "Bugün ödünç vermemek, yardım etmemek ya da bir işten kaçmak için uydurulan her bahaneye yakıştırılır.",
+  "examples": [
+   "Ne zaman yardım istesem ipe un seriyor.",
+   "Toplantıya gelmemek için yine ipe un serdi."
+  ],
+  "quiz": {
+   "question": "Fıkrada komşu Hoca'dan ne ister?",
+   "choices": [
+    "Çamaşır ipini",
+    "Bir çuval unu",
+    "Eşeğini"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-ati-alan-uskudari-gecti",
+  "expression": "Atı alan Üsküdar'ı geçti",
+  "meaning": "İş işten geçti, artık yapılacak bir şey kalmadı.",
+  "level": 1,
+  "theme": "war",
+  "era": "Osmanlı İstanbul'u",
+  "hook": "Atı alan neden Üsküdar'ı geçince kurtulur?",
+  "story": [
+   {
+    "title": "Anadolu'nun kapısı",
+    "text": "Osmanlı döneminde Üsküdar, İstanbul'dan Anadolu'ya giden yolların başlangıç noktasıydı. Doğuya sefere çıkan ordular da, hac kervanları da yola buradan koyulurdu."
+   },
+   {
+    "title": "Yetişilmeyen yolcu",
+    "text": "Boğaz'ı geçip Üsküdar'dan Anadolu yollarına karışan birine yetişmek artık çok zordu. Bir atı alıp kaçan buraya varmışsa, peşine düşmenin anlamı kalmazdı."
+   },
+   {
+    "title": "Rivayetler",
+    "text": "Deyimin doğuşu üzerine farklı halk hikâyeleri anlatılır; hiçbiri kesin değildir. Hepsinin ortak noktası, Üsküdar'ın kaçan için güvenli bir eşik olmasıdır."
+   }
+  ],
+  "today": "Bugün kaçırılmış bir fırsat ya da düzeltilemeyecek bir hata için söylenir.",
+  "examples": [
+   "Başvuru dün bitmiş; atı alan Üsküdar'ı geçti.",
+   "Şimdi pişman olmanın faydası yok, atı alan Üsküdar'ı geçti."
+  ],
+  "quiz": {
+   "question": "Üsküdar, Osmanlı döneminde nereye giden yolların başıydı?",
+   "choices": [
+    "Rumeli'ye",
+    "Karadeniz kıyılarına",
+    "Anadolu'ya"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-dut-yemis-bulbul-gibi",
+  "expression": "Dut yemiş bülbül gibi",
+  "meaning": "Normalde konuşkan biri için: birdenbire susmuş, sesi soluğu çıkmaz olmuş.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk inanışı",
+  "hook": "Bülbül dut yiyince neden susar?",
+  "story": [
+   {
+    "title": "Baharın şarkıcısı",
+    "text": "Bülbül, ilkbaharda ve yaz başında öten, sesiyle ünlü bir kuştur. Divan şiirinden türkülere kadar edebiyatımızda gülün âşığı olarak anılır."
+   },
+   {
+    "title": "Dut mevsimi",
+    "text": "Halk, bülbülün dutların olgunlaştığı yaz başında ötmeyi bıraktığını fark etmiş ve bunu dut yemesine bağlamıştır. Oysa bu suskunluk, kuşun üreme döneminin sona ermesiyle ilgilidir."
+   },
+   {
+    "title": "Suskunluğun adı",
+    "text": "Böylece “dut yemiş bülbül gibi” sözü, normalde dilli düdük olup da birden sesi kesilen kişiler için kullanılır oldu."
+   }
+  ],
+  "today": "Bugün sorulan soru karşısında susan öğrenci, mahcup olan çalışkan ya da birden sessizleşen arkadaş için söylenir.",
+  "examples": [
+   "Öğretmen sorunca dut yemiş bülbül gibi kaldı.",
+   "Faturayı görünce dut yemiş bülbüle döndü."
+  ],
+  "quiz": {
+   "question": "Bülbülün yaz başında susmasının asıl nedeni nedir?",
+   "choices": [
+    "Dutun boğazını yakması",
+    "Üreme döneminin bitmesi",
+    "Göç etmeye hazırlanması"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-karun-kadar-zengin",
+  "expression": "Karun kadar zengin",
+  "meaning": "Çok zengin.",
+  "level": 1,
+  "theme": "church",
+  "era": "Kur'an ve Tevrat kıssaları",
+  "hook": "Karun kimdi ve hazineleri ne oldu?",
+  "story": [
+   {
+    "title": "Musa'nın kavminden",
+    "text": "Kur'an'daki Kasas suresine göre Karun, Musa'nın kavminden bir adamdı. Hazineleri o kadar çoktu ki anahtarlarını güçlü bir topluluk bile güçlükle taşırdı."
+   },
+   {
+    "title": "Kibrin sonu",
+    "text": "Karun servetini kendi bilgisiyle kazandığını söyleyerek böbürlendi ve uyarılara kulak asmadı. Sonunda yer onu da sarayını da yuttu."
+   },
+   {
+    "title": "İki kutsal kitapta",
+    "text": "Aynı kişi Tevrat'ta Korah adıyla, Musa'ya baş kaldıran biri olarak geçer. Türkçede adı dillere destan zenginliğin simgesi oldu."
+   }
+  ],
+  "today": "Bugün çok varlıklı biri için, çoğu zaman da şaka yollu, “Karun gibi” ya da “Karun kadar zengin” denir.",
+  "examples": [
+   "Piyango çıkınca Karun kadar zengin olacağını sanıyordu.",
+   "Karun kadar zengin olsam da bu fiyata almam."
+  ],
+  "quiz": {
+   "question": "Kur'an'a göre Karun'un sonu ne oldu?",
+   "choices": [
+    "Yer onu yuttu",
+    "Tufanda boğuldu",
+    "Servetini dağıtıp derviş oldu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-hem-ziyaret-hem-ticaret",
+  "expression": "Hem ziyaret hem ticaret",
+  "meaning": "Bir işi yaparken başka bir yarar da elde etmek.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Hac yolculukları",
+  "hook": "Hacca giden neden yanına mal alırdı?",
+  "story": [
+   {
+    "title": "Uzun yol",
+    "text": "Eskiden Mekke'ye hac yolculuğu aylar sürerdi. Osmanlı döneminde hacılar Şam'dan ya da Kahire'den yola çıkan büyük kervanlara katılırdı."
+   },
+   {
+    "title": "Kervanla gelen mal",
+    "text": "Pek çok hacı yolun masrafını çıkarmak için yanına mal alır, yolda ve kutsal şehirlerde alışveriş yapardı. Hac mevsimi aynı zamanda büyük bir pazar zamanıydı."
+   },
+   {
+    "title": "İki iş birden",
+    "text": "Böylece hem kutsal yerler ziyaret edilmiş hem de kâr edilmiş olurdu. Deyim bugün iki amacı bir arada gerçekleştiren her durum için söylenir."
+   }
+  ],
+  "today": "İş seyahatinde tatil yapan, düğüne giderken alışverişi de halleden herkes “hem ziyaret hem ticaret” der.",
+  "examples": [
+   "İzmir'deki fuara gidip denize de girdik; hem ziyaret hem ticaret.",
+   "Anneme uğrarken pazara da girdim, hem ziyaret hem ticaret."
+  ],
+  "quiz": {
+   "question": "Deyim hangi yolculuğa dayanır?",
+   "choices": [
+    "İpek Yolu'na",
+    "Sefer dönüşlerine",
+    "Hac yolculuğuna"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-volta-atmak",
+  "expression": "Volta atmak",
+  "meaning": "Dar bir yerde bir aşağı bir yukarı gidip gelmek; dolaşmak.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Akdeniz denizciliği",
+  "hook": "Volta atan biri neden yelkenli gemiyi hatırlatır?",
+  "story": [
+   {
+    "title": "Rüzgâra karşı",
+    "text": "Volta, İtalyancadan Akdeniz denizcilik diline geçmiş bir sözcüktür ve “dönüş” demektir. Yelkenli gemiler rüzgâra karşı ilerlerken bir o yana bir bu yana dönerek zikzak çizer; bu manevraya volta denir."
+   },
+   {
+    "title": "Hücrede volta",
+    "text": "Bu ileri geri gidişler, dar bir yerde dolanıp duran insana benzetildi. Özellikle koğuşunda ya da avlusunda bir duvardan ötekine yürüyen mahkûmlar için “volta atıyor” denir oldu."
+   },
+   {
+    "title": "Karadaki volta",
+    "text": "Bugün iskelede, sahilde ya da sınav kapısında gidip gelen herkes volta atar. Kelime denizden çıkıp gündelik dilin rahat bir parçası oldu."
+   }
+  ],
+  "today": "Bugün sahilde yürüyüş yapmak ya da sabırsızlıkla bir koridorda gidip gelmek için kullanılır.",
+  "examples": [
+   "Akşamları Kordon'da volta atmayı severiz.",
+   "Ameliyat bitene kadar koridorda volta attı durdu."
+  ],
+  "quiz": {
+   "question": "Denizcilikte volta neyi ifade eder?",
+   "choices": [
+    "Demir atmayı",
+    "Rüzgâra karşı zikzak dönüşü",
+    "Fırtınada yelken indirmeyi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-hem-nalina-hem-mihina",
+  "expression": "Hem nalına hem mıhına",
+  "meaning": "İki karşıt tarafı birden idare etmek, ikisini de kollamak.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Nalbant atölyeleri",
+  "hook": "Nalbant çekici neden hem nala hem mıha vurur?",
+  "story": [
+   {
+    "title": "Nalbantın işi",
+    "text": "Atlara nal çakan zanaatkâra nalbant denir. Nal, toynağa mıh adı verilen özel çivilerle tutturulur."
+   },
+   {
+    "title": "Çift vuruş",
+    "text": "Nalbant mıhı çakarken çekiçle arada nalın üzerine de vurur; böylece nal yerine oturur, mıh da sağlam girer. Bir vuruş birine, bir vuruş ötekine."
+   },
+   {
+    "title": "İki taraf",
+    "text": "Bu görüntü, iki karşıt kişiyi ya da görüşü aynı anda destekleyen, kimseyi kızdırmamaya çalışan kişiye benzetildi. Deyimde hafif bir kınama vardır."
+   }
+  ],
+  "today": "Bugün tartışmada iki tarafa da hak veren, kimseye cephe almayan kişiler için söylenir.",
+  "examples": [
+   "Toplantıda hem nalına hem mıhına vurdu, kimse ne düşündüğünü anlamadı.",
+   "Siyasetçi her zamanki gibi hem nalına hem mıhına konuştu."
+  ],
+  "quiz": {
+   "question": "Mıh nedir?",
+   "choices": [
+    "Nal çivisi",
+    "Demirci örsü",
+    "At eğeri"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kantarin-topuzunu-kacirmak",
+  "expression": "Kantarın topuzunu kaçırmak",
+  "meaning": "Ölçüyü aşmak, aşırıya kaçmak.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Çarşı ve pazar",
+  "hook": "Kantarın topuzu kaçınca ne olur?",
+  "story": [
+   {
+    "title": "Eski terazi",
+    "text": "Kantar, eskiden pazarlarda kullanılan uzun kollu bir tartı aletidir. Kolun bir ucuna yük asılır, topuz denen ağırlık kol üzerinde kaydırılarak denge sağlanır."
+   },
+   {
+    "title": "Kaçan topuz",
+    "text": "Topuz gereğinden fazla ileri kaydırılırsa denge bozulur ve tartı yanlış sonuç verir. Kantarın topuzunu kaçırmak, ölçünün dışına çıkmak demekti."
+   },
+   {
+    "title": "Ölçüsüz davranış",
+    "text": "Deyim zamanla insan davranışına geçti: şakada, harcamada ya da sözde haddi aşana “kantarın topuzunu kaçırdı” denir."
+   }
+  ],
+  "today": "Bugün şakanın dozunu kaçıran, fazla harcayan ya da sözünü bilmeyen biri için kullanılır.",
+  "examples": [
+   "Şakaların tadındaydı ama sonunda kantarın topuzunu kaçırdın.",
+   "Düğün masraflarında kantarın topuzu kaçtı."
+  ],
+  "quiz": {
+   "question": "Kantarda topuz ne işe yarar?",
+   "choices": [
+    "Yükü asmaya yarar",
+    "Kantarı yere sabitler",
+    "Kol üzerinde kayarak dengeyi sağlar"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-pastirma-yazi",
+  "expression": "Pastırma yazı",
+  "meaning": "Sonbaharın sonlarında, soğuklar başlamadan önce gelen kısa süreli ılık günler.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Anadolu geleneği",
+  "hook": "Bir yaz neden pastırmayla anılır?",
+  "story": [
+   {
+    "title": "Güzün ortasında yaz",
+    "text": "Ekim sonu ile kasım başında, soğuklar başlamışken birkaç gün havalar yeniden ısınır. Anadolu'da bu kısa sıcak döneme pastırma yazı denir."
+   },
+   {
+    "title": "Pastırmanın vakti",
+    "text": "Bu günler kışlık pastırmanın hazırlanması için en uygun zaman sayılırdı. Tuzlanan etler serin, güneşli ve kuru havada kurutulurdu; Kayseri pastırması bu geleneğin en ünlü örneğidir."
+   },
+   {
+    "title": "Mutfaktan takvime",
+    "text": "Böylece bir mutfak işi, takvimde bir mevsimin adı oldu. Pastırma yazı, kıştan önce gelen son güzel günlerin habercisidir."
+   }
+  ],
+  "today": "Bugün kasımda gelen güneşli günler için hem hava raporlarında hem sohbetlerde kullanılır.",
+  "examples": [
+   "Pastırma yazı başladı, montları bir hafta daha kaldırabiliriz.",
+   "Kasımda denize girdik, tam pastırma yazı."
+  ],
+  "quiz": {
+   "question": "Pastırma yazı yılın hangi zamanına denk gelir?",
+   "choices": [
+    "Mart ortası",
+    "Ekim sonu–kasım başı",
+    "Temmuz sonu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-divan-durmak",
+  "expression": "Divan durmak",
+  "meaning": "Büyük birinin karşısında ellerini önde bağlayıp saygıyla ayakta durmak.",
+  "level": 2,
+  "theme": "court",
+  "era": "Osmanlı sarayı",
+  "hook": "Divanda nasıl durulur?",
+  "story": [
+   {
+    "title": "Divan-ı Hümayun",
+    "text": "Osmanlı'da devlet işleri, sadrazam başkanlığında toplanan Divan-ı Hümayun'da görüşülürdü. Toplantılar Topkapı Sarayı'ndaki Kubbealtı'nda yapılırdı."
+   },
+   {
+    "title": "El pençe",
+    "text": "Divana çıkan görevliler ve dilekçe sahipleri, ellerini önde kavuşturup başlarını hafifçe eğerek ayakta beklerdi. Bu saygı duruşuna “divan durmak” denirdi."
+   },
+   {
+    "title": "Saraydan gündelik hayata",
+    "text": "Deyim saray kapandıktan sonra da yaşadı. Bugün çoğu zaman “el pençe divan durmak” biçiminde, aşırı boyun eğişi anlatmak için kullanılır."
+   }
+  ],
+  "today": "Bugün patronunun ya da güçlü birinin karşısında aşırı saygı gösteren, boyun eğen kişiler için söylenir.",
+  "examples": [
+   "Genel müdür gelince herkes el pençe divan durdu.",
+   "Kimsenin karşısında divan durmam."
+  ],
+  "quiz": {
+   "question": "Divan-ı Hümayun toplantıları nerede yapılırdı?",
+   "choices": [
+    "Topkapı Sarayı'ndaki Kubbealtı'nda",
+    "Dolmabahçe Sarayı'nda",
+    "Süleymaniye Camii'nde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-pupa-yelken",
+  "expression": "Pupa yelken",
+  "meaning": "Çok hızlı ve engelsiz biçimde, tam yol.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Yelkenli gemiler çağı",
+  "hook": "Gemi pupa yelken giderken rüzgâr nereden eser?",
+  "story": [
+   {
+    "title": "Kıçtan esen rüzgâr",
+    "text": "Pupa, geminin kıç tarafıdır; sözcük İtalyancadan denizcilik diline geçmiştir. Rüzgâr tam arkadan, yani pupadan esince yelkenler dolar."
+   },
+   {
+    "title": "Tam yol",
+    "text": "Rüzgârı arkasına alan yelkenli, volta atmaya gerek duymadan dosdoğru ve hızla ilerler. Denizciler bu hâle “pupa yelken gitmek” derdi."
+   },
+   {
+    "title": "Karada pupa yelken",
+    "text": "Deyim karaya çıktı: hızla bir yere giden ya da işleri yolunda giden kişi için kullanılır. “Pupa yelken gitti” demek, hiçbir şeye takılmadan gitti demektir."
+   }
+  ],
+  "today": "Bugün hızla yola koyulan biri ya da her şeyin rast gittiği bir iş için söylenir.",
+  "examples": [
+   "Diplomasını alınca pupa yelken İstanbul'a gitti.",
+   "Proje pupa yelken ilerliyor."
+  ],
+  "quiz": {
+   "question": "Pupa, geminin neresidir?",
+   "choices": [
+    "Pruvası",
+    "Ana direği",
+    "Kıç tarafı"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-hizir-gibi-yetismek",
+  "expression": "Hızır gibi yetişmek",
+  "meaning": "Darda kalan birinin yardımına tam zamanında yetişmek.",
+  "level": 2,
+  "theme": "church",
+  "era": "Halk inanışı",
+  "hook": "Hızır kimdir ve neden hep tam zamanında gelir?",
+  "story": [
+   {
+    "title": "Ölümsüz yolcu",
+    "text": "Halk inanışında Hızır, ab-ı hayatı içerek ölümsüzlüğe ulaşmış, darda kalanlara yardım eden kutlu bir kişidir. Kur'an'da Kehf suresinde Musa'nın yol arkadaşı olan bilge kulun o olduğuna inanılır."
+   },
+   {
+    "title": "Hıdırellez",
+    "text": "Hızır'ın, denizlerin koruyucusu sayılan İlyas'la her yıl buluştuğuna inanılır. Bu buluşmanın günü olan Hıdırellez, 6 Mayıs'ta baharın gelişi olarak kutlanır."
+   },
+   {
+    "title": "Tam vaktinde",
+    "text": "Hızır'ın beklenmedik bir anda yolcu kılığında ortaya çıkıp yardım ettiğine dair sayısız hikâye anlatılır. Kara günde yetişen her yardımcıya bu yüzden “Hızır gibi yetişti” denir."
+   }
+  ],
+  "today": "Bugün yolda kalan arabayı çeken, son anda borç veren ya da sınav öncesi not getiren arkadaş için söylenir.",
+  "examples": [
+   "Lastik patlamıştı, komşumuz Hızır gibi yetişti.",
+   "Sen Hızır gibi yetişmesen bu işi bitiremezdik."
+  ],
+  "quiz": {
+   "question": "Hıdırellez hangi gün kutlanır?",
+   "choices": [
+    "21 Mart",
+    "6 Mayıs",
+    "1 Eylül"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-nuh-nebiden-kalma",
+  "expression": "Nuh Nebi'den kalma",
+  "meaning": "Çok eski, köhnemiş.",
+  "level": 2,
+  "theme": "church",
+  "era": "Tufan kıssası",
+  "hook": "Bir eşya Nuh Nebi'den kalma olabilir mi?",
+  "story": [
+   {
+    "title": "Tufanın peygamberi",
+    "text": "Nuh, Kur'an'da ve Tevrat'ta anlatılan büyük tufanın peygamberidir. Gemisine iman edenleri ve her canlıdan birer çifti alarak tufandan kurtulmuştur."
+   },
+   {
+    "title": "İnsanlığın ikinci atası",
+    "text": "Kıssaya göre tufandan sonra insanlık Nuh'un soyundan yeniden çoğaldı. Bu yüzden Nuh, akla gelebilecek en eski zamanların simgesi oldu."
+   },
+   {
+    "title": "Eskinin ölçüsü",
+    "text": "Çok eski bir eşya, alışkanlık ya da fikir için “Nuh Nebi'den kalma” denir. Nebi, peygamber anlamına gelir."
+   }
+  ],
+  "today": "Bugün eski bir telefon, köhne bir araba ya da modası geçmiş bir yöntem için söylenir.",
+  "examples": [
+   "Bu Nuh Nebi'den kalma bilgisayarla nasıl çalışıyorsun?",
+   "Dedemin Nuh Nebi'den kalma bir radyosu var."
+  ],
+  "quiz": {
+   "question": "Deyimdeki “Nebi” ne demektir?",
+   "choices": [
+    "Peygamber",
+    "Kaptan",
+    "Dede"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-pismis-kelle-gibi-sirtmak",
+  "expression": "Pişmiş kelle gibi sırıtmak",
+  "meaning": "Yersiz ve anlamsız biçimde dişlerini göstererek gülmek.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Eski İstanbul çarşısı",
+  "hook": "Pişmiş bir kelle neden sırıtıyor gibi görünür?",
+  "story": [
+   {
+    "title": "Kelle-paça",
+    "text": "Koyun başı, yani kelle, Türk mutfağının eski yemeklerindendir. Fırında ya da kazanda pişirilir, çorbası ve eti için sevilerek yenir."
+   },
+   {
+    "title": "Dişleri açıkta",
+    "text": "Pişen kellenin dudakları büzülüp çekilir, dişleri ortaya çıkar. Kelleci dükkânlarında sıra sıra dizilmiş başlar, sanki sırıtıyormuş gibi görünürdü."
+   },
+   {
+    "title": "Yersiz gülüş",
+    "text": "Bu ürkütücü “gülümseme”, durumu kavramadan sırıtan kişiye benzetildi. Deyim, yersiz gülüşü alaycı bir dille eleştirir."
+   }
+  ],
+  "today": "Bugün ciddi bir anda nedensizce sırıtan biri için, çoğu zaman azarlarken kullanılır.",
+  "examples": [
+   "Ben ciddi konuşuyorum, sen pişmiş kelle gibi sırıtıyorsun.",
+   "Fotoğrafta hepimiz pişmiş kelle gibi sırıtmışız."
+  ],
+  "quiz": {
+   "question": "Kelle pişince neden sırıtıyor gibi görünür?",
+   "choices": [
+    "Ağzına limon konur",
+    "Çene kemiği kırılır",
+    "Dudakları çekilip dişleri açığa çıkar"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-lale-devri",
+  "expression": "Lâle Devri",
+  "meaning": "Eğlencenin, zevkin ve gösterişin öne çıktığı, gamsız bolluk dönemi.",
+  "level": 3,
+  "theme": "court",
+  "era": "1718–1730",
+  "hook": "Bir çiçek, bir döneme nasıl adını verdi?",
+  "story": [
+   {
+    "title": "Sadabad'ın günleri",
+    "text": "III. Ahmed'in saltanatında, 1718'deki Pasarofça Antlaşması'ndan 1730'daki Patrona Halil İsyanı'na kadar İstanbul'da köşkler, bahçeler ve eğlenceler öne çıktı. Kâğıthane'de Sadabad Köşkü yapıldı."
+   },
+   {
+    "title": "Lâle merakı",
+    "text": "Bu dönemde lâle yetiştirmek seçkinler arasında büyük bir tutku hâline geldi. Nadir lâle soğanları yüksek fiyatlarla alınıp satıldı, bahçelerde lâle eğlenceleri düzenlendi."
+   },
+   {
+    "title": "Sonradan konan ad",
+    "text": "“Lâle Devri” adı o dönemde kullanılmıyordu; 20. yüzyıl başında Yahya Kemal'in ve tarihçi Ahmed Refik'in yazılarıyla yaygınlaştı. Dönem, Patrona Halil İsyanı ile kanlı bir sona ulaştı."
+   }
+  ],
+  "today": "Bugün gamsız bir bolluk ve eğlence dönemini, çoğu zaman da sonunun kötü bitebileceğini ima ederek anlatmak için söylenir.",
+  "examples": [
+   "Kredi kartıyla Lâle Devri yaşıyor, ay sonunu düşünmüyor.",
+   "Şirketin Lâle Devri, kriz gelince bitti."
+  ],
+  "quiz": {
+   "question": "Lâle Devri hangi isyanla sona erdi?",
+   "choices": [
+    "Kabakçı Mustafa İsyanı",
+    "Patrona Halil İsyanı",
+    "Celali İsyanları"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-tatli-su-frengi",
+  "expression": "Tatlı su frengi",
+  "meaning": "Avrupalı gibi davranan ama Avrupa'yı hiç görmemiş, özenti kimse.",
+  "level": 3,
+  "theme": "trade",
+  "era": "19. yüzyıl İstanbul'u",
+  "hook": "Tatlı su frengi neden hiç deniz aşmamıştır?",
+  "story": [
+   {
+    "title": "Frenk ve Levanten",
+    "text": "Osmanlılar Batı Avrupalılara “Frenk” derdi. Galata ve Beyoğlu'nda kuşaklardır yaşayan, ticaretle uğraşan Avrupa kökenli ailelere ise Levanten adı verilirdi."
+   },
+   {
+    "title": "Tatlı suda doğmuş",
+    "text": "Bu ailelerin bir kısmı Avrupalı gibi giyinir ve konuşurdu ama Avrupa'yı hiç görmemişti. Halk onlara alayla “tatlı su frengi”, yani tuzlu denizleri aşmamış, buranın Frengi derdi."
+   },
+   {
+    "title": "Özentinin adı",
+    "text": "Zamanla deyim, Batılı görünmeye çalışan herkes için kullanıldı. Tanzimat romanlarındaki alafranga züppe tipleri de bu alayın edebiyattaki yansımalarıdır."
+   }
+  ],
+  "today": "Bugün yabancı kelimelerle konuşan, her şeyi “bizde böyle değil” diye küçümseyen özentiler için söylenir.",
+  "examples": [
+   "Bir yıl kursa gitti, tatlı su frengi kesildi.",
+   "O tatlı su frengi tavırlarını bırak da Türkçe konuş."
+  ],
+  "quiz": {
+   "question": "Osmanlılar Batı Avrupalılara ne derdi?",
+   "choices": [
+    "Frenk",
+    "Acem",
+    "Moskof"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-ocagina-incir-agaci-dikmek",
+  "expression": "Ocağına incir ağacı dikmek",
+  "meaning": "Birinin evini barkını yıkmak, ailesini dağıtmak.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Halk deyişi",
+  "hook": "İncir ağacı bir ocağı nasıl söndürür?",
+  "story": [
+   {
+    "title": "Ocak",
+    "text": "Eski Türk evinde ocak, ateşin yandığı yer olmanın ötesinde ailenin ve soyun simgesiydi. “Ocağı tütmek” ailenin yaşaması, “ocağı sönmek” soyun kesilmesi demekti."
+   },
+   {
+    "title": "İncirin kökleri",
+    "text": "İncir ağacı duvar diplerinde, taş aralarında kendiliğinden biter. Güçlü kökleri temelleri ve duvarları çatlatıp yıkabilir; terk edilmiş evlerin yıkıntılarında incir bitmesi de bu yüzdendir."
+   },
+   {
+    "title": "Ağır bir söz",
+    "text": "Bir evin ocağına incir ağacı dikmek, onu harabeye çevirmek anlamına geldi. Deyim, birine yapılabilecek en büyük kötülüğü anlatır."
+   }
+  ],
+  "today": "Bugün bir aileyi ya da işletmeyi batıran kişiler için, ağır bir suçlama olarak kullanılır.",
+  "examples": [
+   "Kumar, adamın ocağına incir ağacı dikti.",
+   "O ortaklık babamın ocağına incir ağacı dikti."
+  ],
+  "quiz": {
+   "question": "Deyimde incir ağacı neden seçilmiştir?",
+   "choices": [
+    "Meyvesi zehirli olduğu için",
+    "Gölgesi ocağı söndürdüğü için",
+    "Kökleri duvarları çatlatıp yıkabildiği için"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-arpalik",
+  "expression": "Arpalık",
+  "meaning": "Az emekle çok gelir getiren iş ya da görev.",
+  "level": 3,
+  "theme": "court",
+  "era": "Osmanlı devlet düzeni",
+  "hook": "Arpalık neden bir memuriyetin adı oldu?",
+  "story": [
+   {
+    "title": "Atların arpası",
+    "text": "Arpalık sözcüğü, adından da anlaşılacağı gibi, aslında atların arpası için ayrılan gideri anlatırdı. Osmanlı'da bu adla bazı devlet görevlilerine gelir kaynakları bağlanırdı."
+   },
+   {
+    "title": "Çalışmadan gelir",
+    "text": "Zamanla arpalık, görevden alınan ya da açıkta kalan devlet adamlarına ve ulemaya verilen gelir kaynağı oldu. Arpalık sahibi çoğu zaman o yere gitmez, yerine bir vekil gönderip gelirini alırdı."
+   },
+   {
+    "title": "Bugünkü anlamı",
+    "text": "Bu yüzden arpalık, emek istemeyen ama gelir getiren mevki anlamına geldi. Bugün torpille verilen, iş görmeden maaş alınan görevlere “arpalık” denir."
+   }
+  ],
+  "today": "Bugün kayırmayla verilen, sorumluluğu az ama getirisi yüksek makamlar için eleştiri olarak kullanılır.",
+  "examples": [
+   "O yönetim kurulu üyeliği tam bir arpalık.",
+   "Belediyeyi akrabalarına arpalık yapmışlar."
+  ],
+  "quiz": {
+   "question": "Arpalık adını nereden alır?",
+   "choices": [
+    "Bir köyün adından",
+    "Atlara verilen arpadan",
+    "Bir vergi memurunun lakabından"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-kocakari-sogugu",
+  "expression": "Kocakarı soğuğu",
+  "meaning": "Mart ayında, bahar geldi sanılırken bastıran ani soğuk.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Halk takvimi",
+  "hook": "Mart soğuğuna neden kocakarı adı verilmiş?",
+  "story": [
+   {
+    "title": "Halk takvimi",
+    "text": "Anadolu'nun halk takvimi, ekim ve hayvancılık için önemli günlerle bölünürdü. Mart ayında, bahar geldi sanılırken beklenen soğuğa “kocakarı soğuğu” denir."
+   },
+   {
+    "title": "Rivayetler",
+    "text": "Hikâyesi yöreden yöreye değişir. Bilinen anlatılardan birinde yaşlı bir kadın kış bitti sanıp keçilerini dağa çıkarır ve kışla alay eder; ardından bastıran soğuk hem kadını hem keçileri dondurur."
+   },
+   {
+    "title": "Eski bir ad",
+    "text": "Aynı soğuk Osmanlı döneminde Arapçadan gelen “berd-i acûz”, yani yaşlı kadın soğuğu adıyla da anılırdı. Kısacası bu, baharın aldatıcılığına karşı eski bir uyarıdır."
+   }
+  ],
+  "today": "Bugün mart ortasında birden dönen havada, erken ince giyinenlere hatırlatılır.",
+  "examples": [
+   "Montunu kaldırma, daha kocakarı soğuğu var.",
+   "Kocakarı soğuğu bastırdı, çiçek açan erikler dondu."
+  ],
+  "quiz": {
+   "question": "Kocakarı soğuğu hangi ayda beklenir?",
+   "choices": [
+    "Mart",
+    "Kasım",
+    "Ağustos"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-cam-sakizi-coban-armagani",
+  "expression": "Çam sakızı çoban armağanı",
+  "meaning": "Gönülden verilen ama değeri az olan mütevazı hediye.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Halk geleneği",
+  "hook": "Çobanın çam sakızı neden hediye sayılır?",
+  "story": [
+   {
+    "title": "Dağın armağanı",
+    "text": "Çam ağaçlarının gövdesinden sızan reçine kuruyunca çiğnenebilen bir sakıza dönüşür. Dağlarda sürü otlatan çobanlar bu sakızı toplar, köye dönerken yanlarında getirirdi."
+   },
+   {
+    "title": "Çobanın serveti",
+    "text": "Çobanın parası pulu yoktu; sunabileceği en güzel şey dağdan topladığı bu sakızdı. Değeri azdı ama gönülden verilirdi."
+   },
+   {
+    "title": "Alçakgönüllü bir söz",
+    "text": "Bu yüzden bir hediye verirken “çam sakızı çoban armağanı” demek, “naçizane, kusura bakmayın” demektir. Hediyenin değeri değil, niyeti önemlidir."
+   }
+  ],
+  "today": "Bugün küçük bir hediye verirken, alçakgönüllülükle söylenir.",
+  "examples": [
+   "Bir kavanoz reçel getirdim, çam sakızı çoban armağanı.",
+   "Çam sakızı çoban armağanı, ama kendi ellerimle ördüm."
+  ],
+  "quiz": {
+   "question": "Çam sakızı aslında nedir?",
+   "choices": [
+    "Çam kozalağının içi",
+    "Çam iğnelerinden yapılan macun",
+    "Çam ağacının kuruyan reçinesi"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "tr-tuz-ekmek-hakki",
+  "expression": "Tuz ekmek hakkı",
+  "meaning": "Birlikte yemek yemekle doğan vefa borcu.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Eski misafirlik geleneği",
+  "hook": "Bir lokma ekmek nasıl ömürlük bir borç olur?",
+  "story": [
+   {
+    "title": "Sofranın bağı",
+    "text": "Türk ve Orta Doğu geleneğinde birlikte tuz ve ekmek yemek, insanlar arasında güçlü bir bağ kurardı. Ekmeğini yediğin kişiye ihanet etmek en ağır nankörlük sayılırdı."
+   },
+   {
+    "title": "Ekmek ve tuz",
+    "text": "Ekmek hayatın, tuz ise bozulmazlığın simgesiydi. Misafire ekmek ve tuz ikram etmek, dostluk sözü vermek anlamına da gelirdi."
+   },
+   {
+    "title": "Unutulmayan hak",
+    "text": "Bu yüzden Türkçede “tuz ekmek hakkı” denir: birinin sofrasına oturmuş olmak, ona karşı bir vefa borcu doğurur. Bu hakkı unutmak, nankörlüğün en ağırı sayılır."
+   }
+  ],
+  "today": "Bugün eski bir dostluğu, iyiliği ya da birlikte geçen yılları hatırlatırken söylenir.",
+  "examples": [
+   "Aramızda tuz ekmek hakkı var, seni yarı yolda bırakmam.",
+   "Tuz ekmek hakkını unutup bizi mahkemeye verdi."
+  ],
+  "quiz": {
+   "question": "Bu gelenekte tuz neyi simgeler?",
+   "choices": [
+    "Zenginliği",
+    "Bozulmazlığı ve sadakati",
+    "Gözyaşını"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-dimyata-pirince-giderken",
+  "expression": "Dimyat'a pirince giderken evdeki bulgurdan olmak",
+  "meaning": "Daha fazlasını isterken elindekini de kaybetmek.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Osmanlı Akdeniz ticareti",
+  "hook": "Dimyat'ın pirinci neden bu kadar tehlikeliydi?",
+  "story": [
+   {
+    "title": "Pirinç şehri",
+    "text": "Nil deltasındaki Dimyat, Osmanlı döneminde pirinciyle ünlüydü. Mısır'da yetişen pirincin önemli bir kısmı buradan gemilerle İstanbul'a ve başka limanlara taşınırdı."
+   },
+   {
+    "title": "Uzun yol",
+    "text": "Akdeniz'i aşan bu yolculuk uzun ve tehlikeliydi; fırtınalar ve korsanlar tüccarın malını da canını da tehdit ederdi. Daha fazlasını kazanmak için yola çıkan, eldekini de yitirebilirdi."
+   },
+   {
+    "title": "Pirinç ve bulgur",
+    "text": "Deyim bu dengeyi anlatır: pirinç daha değerli bir yiyecekti, bulgur ise Anadolu evinin gündelik azığı. Fazlasına göz diken, elindekinden de olur."
+   }
+  ],
+  "today": "Bugün kazancını büyütmek isterken sermayesini kaybeden ya da daha iyisini ararken iyisinden olan için söylenir.",
+  "examples": [
+   "Borsada hızlı kazanç ararken Dimyat'a pirince giderken evdeki bulgurdan oldu.",
+   "Daha iyi bir teklif beklerken bu işi de kaçırma; Dimyat'a pirince giderken evdeki bulgurdan olursun."
+  ],
+  "quiz": {
+   "question": "Dimyat nerededir?",
+   "choices": [
+    "Mısır'da, Nil deltasında",
+    "Kıbrıs'ta",
+    "Ege kıyısında"
+   ],
+   "answer": 0
+  }
+ }
+]

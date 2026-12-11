@@ -1,0 +1,458 @@
+[
+ {
+  "id": "hu-tobb-is-veszett-mohacsnal",
+  "expression": "Több is veszett Mohácsnál",
+  "meaning": "Nem akkora baj, történt már ennél nagyobb veszteség is (vigasztalásként).",
+  "level": 1,
+  "theme": "war",
+  "era": "1526",
+  "hook": "Miért éppen Mohács lett minden veszteség mértéke?",
+  "story": [
+   {"title": "A csata", "text": "1526. augusztus 29-én a Mohács melletti síkon Szulejmán szultán serege megsemmisítette a magyar hadat. Az ütközet alig néhány óráig tartott."},
+   {"title": "A király halála", "text": "Elesett a nemesség és a főpapság színe-java, köztük két érsek, Tomori Pál és Szalkai László. II. Lajos király menekülés közben a megáradt Csele-patakba fulladt."},
+   {"title": "A mérce", "text": "A vereség után az ország hosszú időre három részre szakadt, Mohács pedig a nemzeti csapás jelképe lett. Ehhez mérve minden más baj kisebbnek tűnik."}
+  ],
+  "today": "Ma tréfás vigasztalás: elveszett kulcsra, rossz jegyre, elbukott meccsre mondjuk.",
+  "examples": ["Ne búsulj a karcolás miatt, több is veszett Mohácsnál.", "Elmaradt a nyaralás? Sebaj, több is veszett Mohácsnál."],
+  "quiz": {"question": "Hol halt meg II. Lajos király?",
+           "choices": ["A Duna árjában", "A Csele-patakban", "A Dráva gázlójánál"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-hatra-van-meg-a-feketeleves",
+  "expression": "Hátra van még a feketeleves",
+  "meaning": "A neheze, a kellemetlen meglepetés még csak most jön.",
+  "level": 1,
+  "theme": "war",
+  "era": "1541",
+  "hook": "Milyen leves volt az, amely után elveszett Buda?",
+  "story": [
+   {"title": "Vendégség a táborban", "text": "1541 augusztusában Szulejmán szultán Buda alatt táborozott. A csecsemő János Zsigmondot és a magyar urakat, köztük Török Bálintot, a táborába hívta."},
+   {"title": "A fekete ital", "text": "A hagyomány szerint a lakoma végén azt mondták nekik, hogy hátra van még a feketeleves, vagyis a kávé, amelyet a magyarok akkor még alig ismertek. Közben a török katonák csellel megszállták Budát."},
+   {"title": "Fogság", "text": "Török Bálintot nem engedték haza: Konstantinápolyba vitték, és a Héttorony börtönében halt meg. A feketeleves így a csapda és a rossz hír jelképe lett."}
+  ],
+  "today": "Ma akkor mondjuk, ha a nehezebb rész, a számla vagy a kínos beszélgetés még csak ezután jön.",
+  "examples": ["Megírtuk a dolgozatot, de hátra van még a feketeleves: a szóbeli.", "Ne örülj korán, hátra van még a feketeleves."],
+  "quiz": {"question": "Mi volt valójában a feketeleves?",
+           "choices": ["Babgulyás", "Vérleves", "Kávé"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-nem-enged-a-negyvennyolcbol",
+  "expression": "Nem enged a negyvennyolcból",
+  "meaning": "Semmilyen engedményt nem tesz, makacsul kitart a magáé mellett.",
+  "level": 1,
+  "theme": "war",
+  "era": "19. század",
+  "hook": "Melyik negyvennyolcból nem enged, aki makacs?",
+  "story": [
+   {"title": "1848 tavasza", "text": "1848. március 15-én Pesten kitört a forradalom, az áprilisi törvények pedig megteremtették a független, felelős magyar kormányt. A szabadságharc 1849-ben elbukott."},
+   {"title": "Negyvenhetesek, negyvennyolcasok", "text": "Az 1867-es kiegyezés után a politika két táborra oszlott. Az egyik elfogadta a megállapodást Ausztriával, a negyvennyolcasok viszont a teljes függetlenséget követelték, és nem engedtek 1848 elveiből."},
+   {"title": "Makacs hűség", "text": "Így lett a kifejezés a megalkuvást nem ismerő kitartás jelképe, eleinte komolyan, később gyakran tréfásan is."}
+  ],
+  "today": "Ma arra mondjuk, aki vitában, alkuban vagy családi ügyben egy jottányit sem hajlandó engedni.",
+  "examples": ["Nagyapa a vasárnapi ebéd időpontjából nem enged a negyvennyolcból.", "A szakszervezet nem enged a negyvennyolcból."],
+  "quiz": {"question": "Mit követeltek a negyvennyolcasok?",
+           "choices": ["A teljes függetlenséget", "A kiegyezést", "A határok lezárását"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-tuzbe-teszi-a-kezet",
+  "expression": "Tűzbe teszi a kezét valakiért",
+  "meaning": "Teljes meggyőződéssel kezeskedik valakiért.",
+  "level": 1,
+  "theme": "court",
+  "era": "Középkor",
+  "hook": "Miért kellett régen a kezet valóban a tűzbe tenni?",
+  "story": [
+   {"title": "Istenítélet", "text": "A középkorban a vitás pereket gyakran istenítélettel döntötték el. Úgy hitték, Isten nem engedi, hogy az ártatlan megsérüljön."},
+   {"title": "A váradi jegyzék", "text": "A Váradi Regestrum 1208 és 1235 között több száz tüzesvas-próbát jegyzett fel. A vádlottnak izzó vasat kellett néhány lépésen át vinnie, majd a kezét bekötötték, és napok múlva megvizsgálták."},
+   {"title": "Kezesség", "text": "A IV. lateráni zsinat 1215-ben megtiltotta a papoknak, hogy közreműködjenek az istenítéletekben. A kép megmaradt: aki tűzbe teszi a kezét valakiért, a saját bőrét kockáztatja érte."}
+  ],
+  "today": "Ma barátainkért, munkatársainkért tesszük tűzbe a kezünket, ha biztosak vagyunk a becsületükben.",
+  "examples": ["Érte tűzbe tenném a kezem, biztosan nem ő volt.", "Senkiért ne tedd tűzbe a kezed, amíg nem ismered."],
+  "quiz": {"question": "Melyik forrás jegyezte fel a váradi tüzesvas-próbákat?",
+           "choices": ["A Képes krónika", "A Halotti beszéd", "A Váradi Regestrum"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-kilog-a-lolab",
+  "expression": "Kilóg a lóláb",
+  "meaning": "Kiderül a rejtett, rossz szándék vagy a csalás.",
+  "level": 1,
+  "theme": "church",
+  "era": "Népi hiedelem",
+  "hook": "Kinek a lába lóg ki a díszes ruha alól?",
+  "story": [
+   {"title": "Az ördög lába", "text": "A népi hiedelem szerint az ördög sokféle alakot ölthet: lehet úriember, vadász vagy vándor. Egyet azonban nem tud eltakarni: a lólábát, a patáját."},
+   {"title": "Árulkodó pata", "text": "Bármilyen ügyesen beszél, bármilyen szép a ruhája, a pata előbb-utóbb kikandikál. Ilyenkor derül ki, kivel van dolgunk. A német hiedelemben is a Pferdefuß, a lóláb leplezi le."},
+   {"title": "Átvitt értelem", "text": "A kifejezés így került a mindennapokba: ha egy kedves ajánlat mögül előbukkan a csalás, azt mondjuk, kilóg a lóláb."}
+  ],
+  "today": "Ma reklámokra, ígéretekre, gyanúsan nagyvonalú ajánlatokra mondjuk, ha előbukkan a valódi szándék.",
+  "examples": ["Ingyenes nyaralást ígértek, de az apró betűs részben kilógott a lóláb.", "Sokáig kedves volt, aztán kilógott a lóláb."],
+  "quiz": {"question": "Kinek a lába a lóláb a hiedelemben?",
+           "choices": ["A tündéré", "Az ördögé", "A sárkányé"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-hosszu-lere-ereszti",
+  "expression": "Hosszú lére ereszti",
+  "meaning": "Szükségtelenül hosszan, terjengősen beszél vagy ír.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Népi konyha",
+  "hook": "Mi köze a terjengős beszédnek a leveshez?",
+  "story": [
+   {"title": "Még egy kanál víz", "text": "A szegény háztartásban, ha váratlan vendég jött, a levest felöntötték vízzel, hogy mindenkinek jusson. A lé hosszabb lett, az íze viszont soványabb."},
+   {"title": "Hosszú lé", "text": "A hosszú lé tehát sok víz és kevés tartalom. A bőség csak látszat, valójában hígítás."},
+   {"title": "Levesből beszéd", "text": "A kifejezés a konyhából a beszédre szállt át. Aki egy egyszerű mondanivalót hosszú lére ereszt, felhígítja, és a hallgató hiába keresi benne a húst."}
+  ],
+  "today": "Hosszú lére eresztett dolgozatra, előadásra, e-mailre mondjuk, amely sokkal rövidebb is lehetne.",
+  "examples": ["Ne ereszd hosszú lére, mondd, mi történt!", "A miniszter két órán át eresztette hosszú lére a választ."],
+  "quiz": {"question": "Mitől lesz hosszú a lé?",
+           "choices": ["A sok hústól", "A sok víztől", "A sok paprikától"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-nagy-dobra-veri",
+  "expression": "Nagy dobra veri",
+  "meaning": "Mindenkinek elmondja, széltében-hosszában híresztel valamit.",
+  "level": 1,
+  "theme": "court",
+  "era": "Falusi élet",
+  "hook": "Miért dobolták ki régen a híreket a falvakban?",
+  "story": [
+   {"title": "A kisbíró", "text": "A magyar falvakban a hirdetményeket a kisbíró tette közzé. Végigjárta az utcákat, a sarkokon megverte a dobot, és amikor összegyűltek az emberek, felolvasta a közleményt."},
+   {"title": "Kidobolás", "text": "Így tudatták az adót, a vásárt, az elveszett jószágot vagy az elöljáróság rendeleteit. Innen ered a kidobol szó is."},
+   {"title": "Minél nagyobb a dob", "text": "Amit nagy dobra vernek, azt az egész falu hallja. Aki tehát a magánügyet nagy dobra veri, mindenkinek tudtára adja, akár akarják, akár nem."}
+  ],
+  "today": "Ma inkább tagadva mondjuk: ne verd nagy dobra, ha valamit jobb lenne csendben tartani.",
+  "examples": ["Ne verd nagy dobra, hogy kapott fizetésemelést.", "Alig döntöttek, a szomszéd már nagy dobra verte."],
+  "quiz": {"question": "Ki dobolta ki a híreket a faluban?",
+           "choices": ["A kisbíró", "A pap", "A tanító"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-felszedi-a-satorfajat",
+  "expression": "Felszedi a sátorfáját",
+  "meaning": "Elköltözik, továbbáll, végleg elmegy valahonnan.",
+  "level": 1,
+  "theme": "war",
+  "era": "Vándorló élet",
+  "hook": "Miért a sátorrudakkal kezdődik a költözés?",
+  "story": [
+   {"title": "A sátor váza", "text": "A sátorfa a sátor rúdja, tartóváza. Aki sátorban élt, legyen pásztor, katona vagy vándor, annak az indulás azzal kezdődött, hogy a rudakat kihúzta a földből."},
+   {"title": "Tábor bontása", "text": "Hadjáratokon is a sátrak lebontása jelezte, hogy a sereg továbbvonul. Amíg a sátorfa állt, a tábor maradt."},
+   {"title": "Kőházban is", "text": "A kifejezés ma már kőházra és bérlakásra is vonatkozik. Aki felszedi a sátorfáját, összecsomagol, és máshol kezd új életet."}
+  ],
+  "today": "Ma arra mondjuk, aki otthagyja a munkahelyét, a városát vagy a társaságot, és továbbáll.",
+  "examples": ["Harminc év után felszedte a sátorfáját, és vidékre költözött.", "A cég felszedte a sátorfáját, és külföldre vitte a gyárat."],
+  "quiz": {"question": "Mi a sátorfa?",
+           "choices": ["A tábortűz fája", "A sátor ponyvája", "A sátor rúdja"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-kiteszi-a-szuret",
+  "expression": "Kiteszi a szűrét",
+  "meaning": "Elküld, kiutasít valakit (házból, munkahelyről, társaságból).",
+  "level": 2,
+  "theme": "farm",
+  "era": "Népi szokás",
+  "hook": "Hogyan mondtak régen nemet egy kérőnek szó nélkül?",
+  "story": [
+   {"title": "A szűr", "text": "A szűr a pásztorok és parasztemberek posztóból varrt, gyakran gazdagon hímzett felöltője volt. Sok vidéken a legény becsületének és rangjának is jelképe lett."},
+   {"title": "Leánynézőben", "text": "A néphagyomány szerint a kérő legény a szűrét a lány házánál hagyta. Ha a családnak tetszett, bevitték a házba; ha nem, kitették az ajtó elé vagy a kerítésre."},
+   {"title": "Néma válasz", "text": "Szó sem kellett: a kint hagyott szűr mindenkinek elárulta, hogy a legény kosarat kapott. Innen terjedt el a kifejezés minden elküldésre."}
+  ],
+  "today": "Ma a munkahelyről, albérletből, társaságból teszik ki valakinek a szűrét.",
+  "examples": ["A főnök egy hét után kitette a szűrét.", "Ha még egyszer későn jössz haza, kiteszem a szűrödet!"],
+  "quiz": {"question": "Mit jelentett, ha a legény szűrét kitették?",
+           "choices": ["Hogy elutasították", "Hogy esküvő lesz", "Hogy vacsorára marad"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-elveti-a-sulykot",
+  "expression": "Elveti a sulykot",
+  "meaning": "Túloz, mértéktelenül nagyot mond vagy tesz.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Népi élet",
+  "hook": "Mi az a sulyok, és miért repült a vízbe?",
+  "story": [
+   {"title": "Mosás a patakban", "text": "Régen a falusi asszonyok a patak vagy a folyó partján mostak. A beáztatott ruhát lapos fadarabbal, a mosósulyokkal verték, hogy kimenjen belőle a piszok."},
+   {"title": "Kirepült sulyok", "text": "Aki túl nagyot csapott, vagy nem fogta elég erősen, annak kirepült a kezéből a sulyok, és elvitte a víz. A túlzott lendületnek kára lett."},
+   {"title": "Szavak lendülete", "text": "Így lett az elvetett sulyok a mértéktelenség képe. Aki elveti a sulykot, túl nagyot mond, és amit kimondott, már nem hozhatja vissza."}
+  ],
+  "today": "Ma arra mondjuk, aki eltúlozza a történeteit, vagy egy vitában túl messzire megy.",
+  "examples": ["Horgászás után a halak mérete körül alaposan elvetette a sulykot.", "A kritikus most kissé elvetette a sulykot."],
+  "quiz": {"question": "Mire használták a sulykot?",
+           "choices": ["Kenyérdagasztásra", "Ruhamosásra", "Halászatra"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-sok-van-a-rovasan",
+  "expression": "Sok van a rovásán",
+  "meaning": "Sok bűne, vétke, tartozása van.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Középkor",
+  "hook": "Mit róttak fel régen egy fapálcára?",
+  "story": [
+   {"title": "A rováspálca", "text": "A rovás vagy rovásfa olyan pálca volt, amelyre bevágásokkal jegyezték fel a tartozást, az adót, a leszállított jószágot. Írás nélkül is pontos számadás volt."},
+   {"title": "Két fél", "text": "A pálcát gyakran hosszában kettéhasították: egyik fele a hitelezőnél, másik az adósnál maradt. Elszámoláskor összeillesztették, így egyik fél sem csalhatott."},
+   {"title": "A vétkek számadása", "text": "Akinek sok rovás volt a pálcáján, sokkal tartozott. A kifejezés aztán a vétkekre is átszállt: akinek sok van a rovásán, sok mindenért felelnie kell."}
+  ],
+  "today": "Ma tréfásan mondjuk csínytevő gyerekre, de komolyan is: politikusra vagy cégre, amelynek sok van a rovásán.",
+  "examples": ["Ennek a kandúrnak sok van a rovásán, nézd a függönyt!", "A volt polgármesternek bizony sok van a rovásán."],
+  "quiz": {"question": "Mit jegyeztek fel a rováspálcán?",
+           "choices": ["Imádságokat", "Dalszövegeket", "Tartozásokat"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-punkosdi-kiralysag",
+  "expression": "Pünkösdi királyság",
+  "meaning": "Rövid ideig tartó hatalom vagy dicsőség.",
+  "level": 2,
+  "theme": "church",
+  "era": "Népszokás",
+  "hook": "Melyik király uralma tartott mindössze egy évig?",
+  "story": [
+   {"title": "Ünnepi verseny", "text": "Sok magyar faluban pünkösdkor a legények versenyre keltek: lóháton, futásban vagy ügyességi próbákban. A győztes lett a pünkösdi király."},
+   {"title": "Egyéves kiváltság", "text": "Egy évig kiváltságok illették: ingyen ihatott a kocsmában, hívták lakodalomba, mulatságba, és tisztelték a faluban. A következő pünkösdkor azonban újra versenyt rendeztek."},
+   {"title": "Közmondás", "text": "A szólás így foglalja össze: pünkösdi királyság, rövid uraság. Az ünnepi tisztség minden hatalom mulandóságának jelképe lett."}
+  ],
+  "today": "Ma rövid ideig tartó sikerre, gyorsan elillanó vezetői pozícióra, futó hírnévre mondjuk.",
+  "examples": ["Az edző sikere pünkösdi királyság volt, ősszel már menesztették.", "A tabella élén töltött hét csak pünkösdi királyság volt."],
+  "quiz": {"question": "Meddig tartott a pünkösdi király uralma?",
+           "choices": ["Egy évig", "Egy hétig", "Egy életen át"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-megy-mint-a-karikacsapas",
+  "expression": "Megy, mint a karikacsapás",
+  "meaning": "Gyorsan, simán, fennakadás nélkül halad.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Pásztorélet",
+  "hook": "Mit pattint a pásztor, amikor minden simán megy?",
+  "story": [
+   {"title": "A karikás ostor", "text": "A karikás a magyar pásztorok, főként a csikósok és gulyások jellegzetes ostora. Rövid nyele karikával kapcsolódik a hosszú, fonott szárhoz."},
+   {"title": "A csattanás", "text": "Ügyes kézben az ostor vége olyan sebesen csapódik, hogy éles csattanást ad. A hang irányítja a jószágot, a karikást pedig a pásztorok gyakran egyetlen könnyed mozdulattal pattintják."},
+   {"title": "Gyors és biztos", "text": "A gyakorlott pásztor csapása gyors, pontos és erőlködés nélküli. Ebből lett a mondás: ami úgy megy, mint a karikacsapás, annak nincs akadálya."}
+  ],
+  "today": "Ma munkára, vizsgára, ügyintézésre mondjuk, ha meglepően könnyen és gyorsan sikerült.",
+  "examples": ["A költözés ment, mint a karikacsapás.", "Az új kolléga keze alatt minden megy, mint a karikacsapás."],
+  "quiz": {"question": "Mi a karikás?",
+           "choices": ["Kerek kenyér", "Népi tánc", "Pásztorostor"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-bekototte-a-fejet",
+  "expression": "Bekötötte a fejét",
+  "meaning": "Férjhez ment (nőről).",
+  "level": 2,
+  "theme": "church",
+  "era": "Népszokás",
+  "hook": "Miért kötötték be a menyasszony fejét a lakodalom végén?",
+  "story": [
+   {"title": "Lány és asszony", "text": "A hagyományos falusi világban a hajadon lány fedetlen fővel, gyakran pántlikás fonatban járt. A férjes asszony haját viszont főkötő vagy kendő takarta."},
+   {"title": "Menyecsketánc", "text": "A lakodalomban éjfél körül a menyasszonyt átöltöztették, haját feltűzték, fejére főkötőt vagy kendőt tettek. Ezután járták a menyecsketáncot."},
+   {"title": "Új rang", "text": "A bekötött fej egész életre jelezte az új állapotot: a lányból asszony lett. Ezért mondják ma is a férjhez menésre, hogy bekötötte a fejét."}
+  ],
+  "today": "Ma tréfásan, kissé régiesen mondjuk egy barátnőre vagy rokonra, aki férjhez ment.",
+  "examples": ["Na, a húgod is bekötötte a fejét?", "Húszévesen bekötötte a fejét, és Szegedre költözött."],
+  "quiz": {"question": "Mi jelezte régen a férjes asszonyt?",
+           "choices": ["A bekötött fej", "A pántlikás fonat", "A piros csizma"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-egy-huron-pendulnek",
+  "expression": "Egy húron pendülnek",
+  "meaning": "Egyetértenek, egyformán gondolkodnak, gyakran össze is játszanak.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Zene",
+  "hook": "Mi történik, ha két ember ugyanazon a húron szól?",
+  "story": [
+   {"title": "A húr hangja", "text": "A pengetős vagy vonós hangszer húrja ugyanazt a hangot adja, akárhányszor pendítik meg egyformán. Ami egy húron szól, abban nincs hamis eltérés."},
+   {"title": "Összhang", "text": "A kép a zenéből jön: ami egy húron pendül, az tökéletes összhangban van. Ebből lett a közös gondolkodás, az egyetértés jelképe."},
+   {"title": "Árnyalat", "text": "A mindennapi beszédben a kifejezés gyakran gyanút is hordoz: ha két ember egy húron pendül, talán összebeszéltek. Az összhang így cinkosság is lehet."}
+  ],
+  "today": "Ma barátokra, szövetségesekre, néha összejátszó üzletfelekre vagy rosszcsont testvérekre mondjuk.",
+  "examples": ["A két szomszéd mindenben egy húron pendül.", "Gyanús, hogy a két ajánlattevő ennyire egy húron pendül."],
+  "quiz": {"question": "Melyik világból jön a kifejezés képe?",
+           "choices": ["A halászatból", "A zenéből", "A szövésből"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-kerulgeti-mint-macska-a-forro-kasat",
+  "expression": "Kerülgeti, mint macska a forró kását",
+  "meaning": "Nem mer a lényegre térni, óvatosan kerülgeti a kényes témát.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Népi élet",
+  "hook": "Miért nem ugrik a macska a kásába, ha annyira kívánja?",
+  "story": [
+   {"title": "Kása a tálban", "text": "A kása, főleg a kölesből főtt, évszázadokig a parasztkonyha mindennapi étele volt. Forrón került a tálba, és lassan hűlt ki."},
+   {"title": "Vágy és félelem", "text": "A macska érzi az illatát, és kívánja, de a kása túl forró. Ezért kerülgeti: közelebb megy, visszahúzódik, újra próbálkozik."},
+   {"title": "Szomszédos képek", "text": "Ugyanezt a képet ismerik a németek, a szlovénok és a horvátok is. A nyelvben a macska az emberré vált, aki nem mer egyenesen a dolog közepébe vágni."}
+  ],
+  "today": "Ma akkor mondjuk, ha valaki fizetésemelés, szakítás vagy rossz hír előtt sokáig kerülgeti a témát.",
+  "examples": ["Ne kerülgesd, mint macska a forró kását, mondd ki, mit akarsz!", "Egész este kerülgette, mint macska a forró kását, aztán megkérte a kezét."],
+  "quiz": {"question": "Miért nem eszi meg a macska azonnal a kását?",
+           "choices": ["Mert nem szereti", "Mert a gazda őrzi", "Mert túl forró"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-szent-mihaly-lova",
+  "expression": "Felült Szent Mihály lovára",
+  "meaning": "Meghalt (régies, népies kifejezés).",
+  "level": 3,
+  "theme": "church",
+  "era": "Népi hagyomány",
+  "hook": "Milyen ló az, amelyre mindenki csak egyszer ül fel?",
+  "story": [
+   {"title": "A halottvivő", "text": "Szent Mihály lovának hívja a népnyelv a halottvivő saroglyát, amelyen a koporsót a temetőbe viszik. A falvakban ezt gyakran a templomnál vagy a temetőben tartották."},
+   {"title": "A lelkek kísérője", "text": "Mihály arkangyal a keresztény hagyományban a lelkek kísérője és mérlegelője: a templomok képein gyakran mérleggel a kezében látjuk, amint a lelkek tetteit méri. Nem véletlen, hogy róla kapta nevét a halottas eszköz."},
+   {"title": "Szelíd körülírás", "text": "A kifejezés kerülő út, hogy ne kelljen kimondani a halált. Aki Szent Mihály lovára ült, arról tudjuk, hogy többé nem száll le róla."}
+  ],
+  "today": "Ma ritkán, inkább irodalmi vagy tréfás hangon mondjuk, olykor egy rég kiszolgált tárgyra is.",
+  "examples": ["Szegény öreg Pista bácsi tavaly felült Szent Mihály lovára.", "A régi mosógép is felült Szent Mihály lovára."],
+  "quiz": {"question": "Mi Szent Mihály lova?",
+           "choices": ["Templomi harang", "Halottvivő saroglya", "Szent Mihály szobra"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-hetszilvafas-nemes",
+  "expression": "Hétszilvafás nemes",
+  "meaning": "Szegény kisnemes; rangjára büszke, de vagyontalan ember.",
+  "level": 3,
+  "theme": "court",
+  "era": "Rendi Magyarország",
+  "hook": "Hány szilvafa kellett a nemességhez?",
+  "story": [
+   {"title": "Sok nemes, kevés föld", "text": "A régi Magyarországon a nemesség aránya európai mércével is magas volt. A nemesek nagy része azonban nem volt gazdag: sokan kis telken, maguk gazdálkodva éltek."},
+   {"title": "Hét szilvafa", "text": "A gúnyos kifejezés szerint egyes kisnemesek birtoka csupán egy telekből és néhány szilvafából állt. A hét szám a keveset jelzi, amivel mégis büszkélkedni lehet."},
+   {"title": "Rang és büszkeség", "text": "Ezek a kisnemesek ugyanúgy mentesek voltak az adó alól, és részt vehettek a vármegye gyűlésein, mint a gazdag birtokosok. Büszkeségük ezért gyakran nagyobb volt a vagyonuknál."}
+  ],
+  "today": "Ma arra mondjuk, aki rangjára, származására büszke, de e mögött kevés tényleges érték áll.",
+  "examples": ["Úgy viselkedik, mint egy hétszilvafás nemes, pedig albérletben lakik.", "Hétszilvafás nemesek unokája volt, és ezt sosem felejtette el."],
+  "quiz": {"question": "Mit nem kellett fizetniük a nemeseknek?",
+           "choices": ["Kocsmai számlát", "Hídvámot", "Adót"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-kutyabor",
+  "expression": "Kutyabőr",
+  "meaning": "Nemesi oklevél; tréfásan bármely rangot, címet igazoló irat.",
+  "level": 3,
+  "theme": "court",
+  "era": "16–19. század",
+  "hook": "Miért nevezték a nemesi oklevelet kutyabőrnek?",
+  "story": [
+   {"title": "Az armális", "text": "A király a nemességet címeres levéllel, armálissal adományozta. Ezeket díszes kivitelben, tartós pergamenre írták, és függőpecséttel látták el."},
+   {"title": "Állati bőr", "text": "A pergamen állatbőrből készült, főleg juh-, borjú- vagy kecskebőrből. A népnyelv gúnyosan kutyabőrnek nevezte, mintha a nemesség csak egy darab bőrön múlna."},
+   {"title": "Féltett irat", "text": "A kisnemesek gondosan őrizték a kutyabőrt, hiszen ez igazolta kiváltságaikat. A szó így lett a rang és a papíron szerzett tekintély tréfás neve."}
+  ],
+  "today": "Ma tréfásan diplomára, bizonyítványra is mondjuk: megvan már a kutyabőre.",
+  "examples": ["Végre megkapta a kutyabőrt, mérnök lett.", "Kutyabőre van, de a szakmához nem sokat ért."],
+  "quiz": {"question": "Miből készült valójában a kutyabőr?",
+           "choices": ["Pergamenből", "Kutyabőrből", "Selyemből"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-megall-mint-balam-szamara",
+  "expression": "Megáll, mint Bálám szamara",
+  "meaning": "Makacsul megáll, semmi áron nem hajlandó továbbmenni.",
+  "level": 3,
+  "theme": "church",
+  "era": "Ószövetség",
+  "hook": "Melyik szamár látott meg egy angyalt, amelyet a gazdája nem?",
+  "story": [
+   {"title": "A próféta útja", "text": "Mózes negyedik könyve szerint Bálák, Moáb királya elhívatta Bálám jóst, hogy átkozza meg Izrael népét. Bálám szamárháton útnak indult."},
+   {"title": "A kardos angyal", "text": "Az úton az Úr angyala állt elé kivont karddal. Bálám nem látta, de a szamár igen: letért az útról, a falhoz szorult, végül lefeküdt, a gazdája pedig háromszor megverte."},
+   {"title": "A beszélő állat", "text": "Ekkor Isten megnyitotta a szamár száját, és az megszólalt. A makacsnak látszó állatnak volt igaza, a mondásban mégis a megmakacsolt szamár maradt meg."}
+  ],
+  "today": "Ma arra mondjuk, aki konokul megáll, és nem lehet sem kérve, sem szidva továbbvinni.",
+  "examples": ["A gyerek megállt a bolt előtt, mint Bálám szamara.", "Hiába érveltünk, megállt, mint Bálám szamara."],
+  "quiz": {"question": "Mit látott meg a szamár, amit a gazdája nem?",
+           "choices": ["Egy farkast", "Az Úr angyalát", "Egy szakadékot"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-kakan-is-csomot-keres",
+  "expression": "Kákán is csomót keres",
+  "meaning": "Ott is hibát keres, ahol nincs; szőrszálhasogató.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Ókor",
+  "hook": "Miért hiába keres csomót, aki a kákát vizsgálja?",
+  "story": [
+   {"title": "A sima káka", "text": "A káka vízparti, sásféle növény, hosszú, sima szárán nincs bütyök, nincs csomó. Aki mégis csomót keres rajta, a semmibe köt bele."},
+   {"title": "Latin előd", "text": "A kép latin eredetű: nodum in scirpo quaerere, azaz csomót keresni a kákán. Már a római vígjátékíró, Plautus is használta."},
+   {"title": "Iskolai örökség", "text": "A latin műveltség évszázadokig a magyar iskolák alapja volt, így a szólás magyarul is meggyökeresedett. Ma már inkább a vízparti kákát idézi, mint a latin órát."}
+  ],
+  "today": "Ma a kicsinyes kritikusra, a mindenbe belekötő főnökre vagy szomszédra mondjuk.",
+  "examples": ["Az ellenőr még a margó szélességében is hibát talált, kákán is csomót keres.", "Ne keress kákán is csomót, jól sikerült a vacsora!"],
+  "quiz": {"question": "Melyik római szerző használta már ezt a képet?",
+           "choices": ["Plautus", "Vergilius", "Cicero"],
+           "answer": 0}
+ },
+ {
+  "id": "hu-porul-jar",
+  "expression": "Pórul jár",
+  "meaning": "Rosszul jár, kudarcot vall, kárt szenved.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Középkor",
+  "hook": "Ki volt a pór, és miért járt mindig rosszul?",
+  "story": [
+   {"title": "A pór", "text": "A pór régi szavunk a parasztra, a földművelő jobbágyra. Ma már csak néhány kifejezésben él, például a pórnép szóban."},
+   {"title": "A jobbágy sorsa", "text": "A jobbágy terheket viselt: dolgozott a földesúrnak, adót fizetett, tizedet adott az egyháznak. Az 1514-es Dózsa-féle parasztháború leverése után helyzete tovább romlott."},
+   {"title": "Ahogy a pór", "text": "Pórul járni annyi, mint úgy járni, ahogy a szegény paraszt szokott: rosszul. A kifejezés túlélte a jobbágyságot, és ma már bárkire illik, aki ráfizet valamire."}
+  ],
+  "today": "Ma arra mondjuk, aki rosszul sül el valamiben, például túl okos akart lenni, és pórul járt.",
+  "examples": ["Aki mindenkit át akar verni, előbb-utóbb pórul jár.", "Olcsó cipőt vett, de pórul járt, egy hét alatt szétesett."],
+  "quiz": {"question": "Kit jelentett a pór szó?",
+           "choices": ["A katonát", "A papot", "A parasztot"],
+           "answer": 2}
+ },
+ {
+  "id": "hu-meghalt-matyas-kiraly",
+  "expression": "Meghalt Mátyás király, oda az igazság",
+  "meaning": "Nincs már, aki igazságot tegyen; az igazságos rend a múlté.",
+  "level": 3,
+  "theme": "court",
+  "era": "15. század",
+  "hook": "Miért vitte magával az igazságot Mátyás király?",
+  "story": [
+   {"title": "Az igazságos", "text": "Hunyadi Mátyás 1458-tól 1490-ig uralkodott. Erős központi hatalmat épített, és a nép emlékezetében az igazságos király képe maradt meg róla."},
+   {"title": "Mondák", "text": "Számos népmonda szól arról, hogy álruhában járta az országot, megbüntette a kapzsi urakat, és megsegítette a szegényeket. Ezek a történetek nemzedékről nemzedékre szálltak."},
+   {"title": "Halála után", "text": "Mátyás 1490-ben Bécsben halt meg. Utódai alatt az ország meggyengült, és a nép úgy érezte, a királlyal együtt az igazság is elment."}
+  ],
+  "today": "Ma keserű tréfaként mondjuk, ha igazságtalanság ér minket, és senki sem áll ki a jó ügy mellett.",
+  "examples": ["A panaszunkat el sem olvasták; meghalt Mátyás király, oda az igazság.", "Megint a protekciós nyert, meghalt Mátyás király, oda az igazság."],
+  "quiz": {"question": "Hol halt meg Mátyás király?",
+           "choices": ["Budán", "Bécsben", "Visegrádon"],
+           "answer": 1}
+ },
+ {
+  "id": "hu-bakot-lo",
+  "expression": "Bakot lő",
+  "meaning": "Nagy, nevetséges hibát követ el.",
+  "level": 3,
+  "theme": "war",
+  "era": "Újkor",
+  "hook": "Miért kap bakot az, aki a legrosszabbul lő?",
+  "story": [
+   {"title": "Lövészünnepek", "text": "A német városokban a lövészegyletek már a késő középkortól céllövő versenyeket rendeztek, ahol a legjobbakat díjazták."},
+   {"title": "Vigaszdíj", "text": "A legelterjedtebb magyarázat szerint a leggyengébb lövő gúnyból egy bakkecskét kapott vigaszdíjul. A nyelvészek más magyarázatokat is említenek, de ez a legismertebb."},
+   {"title": "Német szomszédtól", "text": "A kifejezés a német einen Bock schießen fordulatból került hozzánk. Ugyanígy meggyökeresedett a szlovénben is, ahol kecskebakot lőnek."}
+  ],
+  "today": "Ma vizsgán, munkahelyen vagy társaságban lövünk bakot, amikor valami nagyon ügyetlent mondunk vagy teszünk.",
+  "examples": ["Az interjún nagy bakot lőttem, összekevertem a cég nevét.", "A riporter bakot lőtt, és az előző miniszter nevén szólította az újat."],
+  "quiz": {"question": "Ki kapta a legismertebb magyarázat szerint a bakot?",
+           "choices": ["A győztes", "A leggyengébb lövő", "A bíró"],
+           "answer": 1}
+ }
+]

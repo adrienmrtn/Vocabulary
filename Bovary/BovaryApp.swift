@@ -48,13 +48,13 @@ struct RootView: View {
             }
             if splash {
                 SplashView()
-                    .transition(.opacity)
+                    .transition(.opacity.combined(with: .scale(scale: 1.06)))
                     .zIndex(10)
             }
         }
         .task {
-            try? await Task.sleep(nanoseconds: 1_500_000_000)
-            withAnimation(.easeInOut(duration: 0.5)) { splash = false }
+            try? await Task.sleep(nanoseconds: 1_400_000_000)
+            withAnimation(.easeInOut(duration: 0.45)) { splash = false }
         }
         .tint(Color.brandBlue)
         .preferredColorScheme(.light)
@@ -144,9 +144,26 @@ struct MainTabView: View {
                                     earned: 60, words: Array(Catalog.all.prefix(8)),
                                     onNext: {}, onRetry: {}, onClose: { shot = nil })
                 case "feedquiz":
-                    FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)]),
+                    FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)], kind: .recall),
                                  theme: AppTheme.at(0))
                         .background(Color.cream.ignoresSafeArea())
+                case "feedguess":
+                    FeedQuizPage(quiz: FeedQuiz(slot: 2, word: Catalog.all[min(40, Catalog.all.count - 1)], kind: .guess),
+                                 theme: AppTheme.at(0))
+                        .background(Color.cream.ignoresSafeArea())
+                case "expression":
+                    if let idiom = ExpressionCatalog.all.dropFirst().first {
+                        ExpressionPage(item: idiom, theme: AppTheme.at(0)) {}
+                            .background(Color.cream.ignoresSafeArea())
+                    }
+                case "story":
+                    if let idiom = ExpressionCatalog.all.dropFirst().first {
+                        ExpressionStoryView(item: idiom)
+                    }
+                case "storyend":
+                    if let idiom = ExpressionCatalog.all.dropFirst().first {
+                        ExpressionStoryView(item: idiom, openAll: true)
+                    }
                 default: EmptyView()
                 }
             }

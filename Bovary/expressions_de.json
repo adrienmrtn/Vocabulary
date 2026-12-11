@@ -1,0 +1,890 @@
+[
+ {
+  "id": "de-schwein-haben",
+  "expression": "Schwein haben",
+  "meaning": "Unverdientes Glück haben.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Spätmittelalter",
+  "hook": "Seit wann bringt ausgerechnet ein Schwein Glück?",
+  "story": [
+   {
+    "title": "Ein Trostpreis",
+    "text": "Eine verbreitete Erklärung führt zu den Wettkämpfen und Schützenfesten des späten Mittelalters. Wer am schlechtesten abschnitt, bekam zum Spott ein Ferkel geschenkt – und ging mit einem wertvollen Tier nach Hause, ohne es verdient zu haben."
+   },
+   {
+    "title": "Die Sau im Kartenspiel",
+    "text": "Eine zweite Spur führt zum Kartenspiel: Das Ass heißt in deutschen Karten bis heute „Sau“, weil auf älteren Blättern ein Schwein abgebildet war. Wer die Sau zog, hatte das stärkste Blatt in der Hand."
+   },
+   {
+    "title": "Zwei Wege, ein Sinn",
+    "text": "Welche Erklärung zuerst war, lässt sich nicht sicher sagen. Beide passen dazu, dass das Schwein in Bauernhaushalten für Wohlstand stand: Wer eines besaß, musste im Winter nicht hungern."
+   }
+  ],
+  "today": "Man sagt es, wenn jemand knapp davonkommt oder ohne eigenes Zutun Glück hat.",
+  "examples": [
+   "Der Zug hatte Verspätung, da hab ich echt Schwein gehabt.",
+   "Bei dem Unfall hatte er Schwein: kein Kratzer."
+  ],
+  "quiz": {
+   "question": "Wie heißt das Ass im deutschen Kartenblatt?",
+   "choices": [
+    "Ober",
+    "Sau",
+    "Bauer"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-auf-dem-holzweg-sein",
+  "expression": "Auf dem Holzweg sein",
+  "meaning": "Sich gründlich irren, eine falsche Richtung eingeschlagen haben.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Warum führt ausgerechnet ein Holzweg in die Irre?",
+  "story": [
+   {
+    "title": "Wege für das Holz",
+    "text": "Holzwege waren Pfade, die Waldarbeiter anlegten, um gefällte Stämme aus dem Wald zu schaffen. Sie führten nicht von Dorf zu Dorf, sondern vom Weg hinein zum Schlagplatz."
+   },
+   {
+    "title": "Mitten im Wald zu Ende",
+    "text": "Wer einem solchen Weg folgte, weil er für eine Straße gehalten wurde, stand irgendwann zwischen Baumstümpfen und Reisig. Es ging nicht weiter, man musste umkehren."
+   },
+   {
+    "title": "Ein Philosoph",
+    "text": "Martin Heidegger nannte 1950 eine Aufsatzsammlung „Holzwege“ und spielte bewusst mit beiden Bedeutungen: Wege, die ins Unbegangene führen und plötzlich aufhören."
+   }
+  ],
+  "today": "Heute sagt man es jedem, der mit einer Vermutung oder Methode völlig danebenliegt.",
+  "examples": [
+   "Wenn du glaubst, ich hätte das vergessen, bist du auf dem Holzweg.",
+   "Die Ermittler waren lange auf dem Holzweg."
+  ],
+  "quiz": {
+   "question": "Wozu dienten Holzwege ursprünglich?",
+   "choices": [
+    "Als Handelsstraßen",
+    "Zum Abtransport von Holz",
+    "Als Pilgerpfade"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-das-wasser-nicht-reichen-koennen",
+  "expression": "Jemandem nicht das Wasser reichen können",
+  "meaning": "Einem anderen an Können oder Rang bei Weitem unterlegen sein.",
+  "level": 1,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "Warum war schon das Wasserreichen eine Ehre?",
+  "story": [
+   {
+    "title": "Essen mit den Fingern",
+    "text": "An mittelalterlichen Tafeln aß man ohne Gabel, meist mit den Händen. Zwischen den Gängen trugen Diener Schalen mit Wasser und Tücher herum, damit sich die Gäste die Finger waschen konnten."
+   },
+   {
+    "title": "Ein niederer Dienst",
+    "text": "Diesen Dienst verrichteten Knappen und Pagen. Wer nicht einmal würdig war, einem Herrn das Wasser zu reichen, stand also noch unter dem geringsten Diener."
+   },
+   {
+    "title": "Ein hartes Urteil",
+    "text": "Die Wendung ist seit Jahrhunderten gebräuchlich und hat ihre Schärfe bis heute behalten. Sie vergleicht nicht nur, sie stuft jemanden ganz nach unten."
+   }
+  ],
+  "today": "Gesagt, wenn jemand einem Vorbild oder Rivalen nicht im Entferntesten gleichkommt.",
+  "examples": [
+   "Im Schach kann ihr in der Familie keiner das Wasser reichen.",
+   "Der Nachfolger kann seinem Vorgänger nicht das Wasser reichen."
+  ],
+  "quiz": {
+   "question": "Wozu wurde bei Tisch Wasser gereicht?",
+   "choices": [
+    "Zum Händewaschen",
+    "Zum Verdünnen des Weins",
+    "Zum Löschen der Kerzen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-auf-die-lange-bank-schieben",
+  "expression": "Etwas auf die lange Bank schieben",
+  "meaning": "Eine Sache immer weiter aufschieben.",
+  "level": 1,
+  "theme": "court",
+  "era": "Frühe Neuzeit",
+  "hook": "Welche Bank war so lang, dass alles darauf liegen blieb?",
+  "story": [
+   {
+    "title": "Truhen als Ablage",
+    "text": "In Gerichten und Amtsstuben der frühen Neuzeit gab es keine Aktenschränke. Schriftstücke lagen in langen, truhenartigen Bänken, die zugleich als Sitz dienten."
+   },
+   {
+    "title": "Aus den Augen",
+    "text": "Was nicht sofort erledigt wurde, kam in diese Bänke, und je länger die Bank, desto mehr lag darin. Fälle, die dort verschwanden, konnten lange auf ihre Bearbeitung warten."
+   },
+   {
+    "title": "Die Wendung bleibt",
+    "text": "So jedenfalls erklären es die Sprachforscher seit Langem. Die Truhenbank ist aus den Ämtern verschwunden, die Gewohnheit, Unangenehmes darin zu versenken, nicht."
+   }
+  ],
+  "today": "Für alles, was man vor sich herschiebt: Steuererklärung, Arzttermin, Aussprache.",
+  "examples": [
+   "Die Reform wurde wieder auf die lange Bank geschoben.",
+   "Schieb den Zahnarzt nicht auf die lange Bank."
+  ],
+  "quiz": {
+   "question": "Wo lagen die Akten der Gerichte früher?",
+   "choices": [
+    "In Kirchtürmen",
+    "In Fässern im Keller",
+    "In langen Truhenbänken"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-die-katze-im-sack-kaufen",
+  "expression": "Die Katze im Sack kaufen",
+  "meaning": "Etwas kaufen oder annehmen, ohne es vorher geprüft zu haben.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Spätmittelalter",
+  "hook": "Wer verkaufte Katzen in Säcken – und wem?",
+  "story": [
+   {
+    "title": "Markt ohne Kontrolle",
+    "text": "Auf Märkten wurden kleine Tiere wie Ferkel oder Hasen oft im Sack verkauft. Wer den Sack nicht öffnete, wusste nicht genau, was er heimtrug."
+   },
+   {
+    "title": "Eulenspiegels Streich",
+    "text": "Im Volksbuch von Till Eulenspiegel, gedruckt 1515, näht der Schalk eine lebende Katze in ein Hasenfell und verkauft sie in einem Sack an Leipziger Kürschner. Als die Käufer den „Hasen“ laufen lassen, verrät er sich durch sein Miauen."
+   },
+   {
+    "title": "Älter als der Schwank",
+    "text": "Die Redensart ist wohl älter als diese Geschichte, doch der Schwank hat sie unvergesslich gemacht. Die Warnung bleibt dieselbe: erst hineinschauen, dann bezahlen."
+   }
+  ],
+  "today": "Gesagt bei Online-Käufen, Verträgen oder Bewerbern, die man nie gesehen hat.",
+  "examples": [
+   "Ein Auto ohne Probefahrt? Das hieße, die Katze im Sack zu kaufen.",
+   "Ich unterschreibe nichts, ich kauf doch nicht die Katze im Sack."
+  ],
+  "quiz": {
+   "question": "Wem verkaufte Eulenspiegel die Katze?",
+   "choices": [
+    "Einem Bischof",
+    "Hamburger Fischern",
+    "Leipziger Kürschnern"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-blaumachen",
+  "expression": "Blaumachen",
+  "meaning": "Ohne triftigen Grund der Arbeit oder Schule fernbleiben.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Frühe Neuzeit",
+  "hook": "Was hat Schwänzen mit der Farbe Blau zu tun?",
+  "story": [
+   {
+    "title": "Im Färbebottich",
+    "text": "Die meistzitierte Erklärung stammt aus der Färberei. Mit Färberwaid gefärbte Wolle wurde erst an der Luft blau; nach dem Bad musste sie lange hängen, und die Färber hatten derweil wenig zu tun."
+   },
+   {
+    "title": "Der blaue Montag",
+    "text": "Daneben steht der „blaue Montag“ der Handwerksgesellen, die sich den Montag nach dem Sonntag gern freinahmen. Obrigkeiten versuchten im 18. Jahrhundert vergeblich, diesen Brauch zu verbieten."
+   },
+   {
+    "title": "Offene Fragen",
+    "text": "Woher genau das Blau im blauen Montag kommt, ist umstritten; die Färberei ist nur die beliebteste Deutung. Sicher ist, dass der freie Montag ein zäher Brauch war."
+   }
+  ],
+  "today": "Heute vor allem für Krankfeiern ohne Krankheit und geschwänzte Schulstunden.",
+  "examples": [
+   "Er hat am Brückentag einfach blaugemacht.",
+   "Heute wird nicht blaugemacht, wir haben Mathe."
+  ],
+  "quiz": {
+   "question": "Wie hieß der freie Tag der Handwerksgesellen?",
+   "choices": [
+    "Grüner Donnerstag",
+    "Blauer Montag",
+    "Goldener Samstag"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-den-wind-aus-den-segeln-nehmen",
+  "expression": "Jemandem den Wind aus den Segeln nehmen",
+  "meaning": "Einem Gegner durch geschicktes Handeln die Grundlage für seinen Angriff entziehen.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Zeit der Segelschiffe",
+  "hook": "Wie stiehlt man einem Schiff den Wind?",
+  "story": [
+   {
+    "title": "Luv und Lee",
+    "text": "Bei Segelschiffen hängt alles am Wind. Ein Schiff, das sich auf die Seite schob, von der der Wind kam, ließ dem anderen nur noch verwirbelte, schwache Luft."
+   },
+   {
+    "title": "Im Seegefecht",
+    "text": "In Seeschlachten war diese Stellung begehrt: Das Schiff in Luv konnte manövrieren, das in Lee lag beinahe still und war seinen Kanonen ausgeliefert."
+   },
+   {
+    "title": "An Land",
+    "text": "Die Seemannssprache gab der deutschen Alltagssprache ein klares Bild. Wer einem anderen den Wind aus den Segeln nimmt, lässt dessen Angriff ins Leere laufen."
+   }
+  ],
+  "today": "Etwa, wenn man einen Kritikpunkt selbst anspricht, bevor der andere es tun kann.",
+  "examples": [
+   "Mit ihrer Entschuldigung nahm sie ihm den Wind aus den Segeln.",
+   "Die Regierung nahm der Opposition mit dem Kompromiss den Wind aus den Segeln."
+  ],
+  "quiz": {
+   "question": "Auf welche Seite musste sich ein Schiff setzen, um dem Gegner den Wind zu nehmen?",
+   "choices": [
+    "Auf die Windseite",
+    "Auf die Leeseite",
+    "Hinter das Heck"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-von-der-pike-auf-lernen",
+  "expression": "Etwas von der Pike auf lernen",
+  "meaning": "Einen Beruf von Grund auf, von der untersten Stufe an erlernen.",
+  "level": 1,
+  "theme": "war",
+  "era": "16. Jahrhundert",
+  "hook": "Was war die Pike, und warum fing man dort an?",
+  "story": [
+   {
+    "title": "Die lange Lanze",
+    "text": "Die Pike war ein mehrere Meter langer Spieß, die Hauptwaffe des Fußvolks im 16. Jahrhundert. Die Landsknechte standen damit in dichten Gevierthaufen."
+   },
+   {
+    "title": "Ganz unten",
+    "text": "Der einfache Pikenier stand am untersten Ende der Rangordnung. Wer später Offizier wurde und als Pikenier begonnen hatte, galt als einer, der das Kriegshandwerk wirklich kannte."
+   },
+   {
+    "title": "Vom Heer in die Werkstatt",
+    "text": "Um 1700 verschwand die Pike vom Schlachtfeld, verdrängt durch das Bajonett. Die Wendung wanderte in Büros und Werkstätten, wo man sie bis heute mit Respekt gebraucht."
+   }
+  ],
+  "today": "Lob für alle, die sich hochgearbeitet haben, statt quer einzusteigen.",
+  "examples": [
+   "Der Chefkoch hat sein Handwerk von der Pike auf gelernt.",
+   "Sie kennt den Betrieb, sie hat von der Pike auf angefangen."
+  ],
+  "quiz": {
+   "question": "Was war eine Pike?",
+   "choices": [
+    "Ein Offiziersrang",
+    "Eine Feldküche",
+    "Ein langer Spieß"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-etwas-auf-dem-kerbholz-haben",
+  "expression": "Etwas auf dem Kerbholz haben",
+  "meaning": "Etwas Unrechtes begangen haben, Verfehlungen auf dem Konto haben.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Wie konnte ein Stück Holz Schulden festhalten?",
+  "story": [
+   {
+    "title": "Das Kerbholz",
+    "text": "Lange bevor jeder schreiben konnte, hielt man Schulden auf einem Holzstab fest. Für jeden Betrag schnitt man eine Kerbe quer hinein."
+   },
+   {
+    "title": "Zwei Hälften",
+    "text": "Dann spaltete man den Stab der Länge nach: Gläubiger und Schuldner behielten je eine Hälfte. Legte man sie aneinander, mussten die Kerben passen, Fälschen war so kaum möglich."
+   },
+   {
+    "title": "Von Schulden zu Sünden",
+    "text": "Kerbhölzer waren in Wirtshäusern und beim Handel noch bis in die Neuzeit üblich. Mit der Zeit wurden aus den Schulden auf dem Holz die Untaten auf dem Gewissen."
+   }
+  ],
+  "today": "Meist über Leute mit Vorstrafen oder einer Reihe kleiner Schandtaten.",
+  "examples": [
+   "Der Verdächtige hat schon einiges auf dem Kerbholz.",
+   "Was hast du denn diesmal auf dem Kerbholz?"
+  ],
+  "quiz": {
+   "question": "Warum wurde das Kerbholz gespalten?",
+   "choices": [
+    "Damit es schneller trocknete",
+    "Damit man es verbrennen konnte",
+    "Damit beide Seiten eine Hälfte behielten"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-lunte-riechen",
+  "expression": "Lunte riechen",
+  "meaning": "Eine Gefahr oder einen Hinterhalt frühzeitig bemerken.",
+  "level": 2,
+  "theme": "war",
+  "era": "16.–17. Jahrhundert",
+  "hook": "Wonach roch die Gefahr auf den Schlachtfeldern?",
+  "story": [
+   {
+    "title": "Die Lunte",
+    "text": "Frühe Gewehre und Kanonen wurden mit einer Lunte gezündet: einer Schnur, die mit Salpeter getränkt war und langsam glimmte. Der Schütze hielt sie ständig glühend bereit."
+   },
+   {
+    "title": "Verräterischer Geruch",
+    "text": "Die glimmende Lunte roch stark und weit. Wer sie in der Nase hatte, wusste, dass bewaffnete Männer in der Nähe lauerten, auch wenn er sie noch nicht sah."
+   },
+   {
+    "title": "Ein wacher Instinkt",
+    "text": "Mit dem Steinschloss verschwand die Lunte aus dem Kriegsalltag. Die Wendung blieb für jede Ahnung, dass etwas im Busch ist."
+   }
+  ],
+  "today": "Gesagt, wenn jemand eine Falle, Überraschung oder Täuschung ahnt.",
+  "examples": [
+   "Er hat Lunte gerochen und ist nicht zum Treffen gekommen.",
+   "Die Kinder rochen Lunte, als die Eltern so freundlich waren."
+  ],
+  "quiz": {
+   "question": "Was war eine Lunte?",
+   "choices": [
+    "Eine glimmende Zündschnur",
+    "Ein Pulverfass",
+    "Ein Spähtrupp"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-ein-x-fuer-ein-u-vormachen",
+  "expression": "Jemandem ein X für ein U vormachen",
+  "meaning": "Jemanden plump täuschen.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Wie verwandelt man ein U in ein X – und warum?",
+  "story": [
+   {
+    "title": "Römische Zahlen",
+    "text": "Im Mittelalter rechnete man mit römischen Ziffern. Das Zeichen für fünf, V, wurde in der damaligen Schrift auch als U geschrieben; X stand für zehn."
+   },
+   {
+    "title": "Kreide an der Wand",
+    "text": "Wirte schrieben die Zeche ihrer Gäste mit Kreide auf eine Tafel. Wer die beiden Striche eines V nach unten verlängerte, machte daraus ein X, und aus fünf wurden zehn."
+   },
+   {
+    "title": "Der Betrug lebt fort",
+    "text": "So erklären es die Redensartenbücher übereinstimmend. Wer ein X für ein U vormacht, verdoppelt nicht mehr die Rechnung, aber er hofft weiter, dass keiner genau hinsieht."
+   }
+  ],
+  "today": "Meist verneint: Mir kannst du kein X für ein U vormachen.",
+  "examples": [
+   "Dem alten Händler macht niemand ein X für ein U vor.",
+   "Lass dir von denen kein X für ein U vormachen."
+  ],
+  "quiz": {
+   "question": "Welchen Wert hat das römische V?",
+   "choices": [
+    "Fünf",
+    "Zehn",
+    "Fünfzig"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-die-leviten-lesen",
+  "expression": "Jemandem die Leviten lesen",
+  "meaning": "Jemanden eindringlich zurechtweisen.",
+  "level": 2,
+  "theme": "church",
+  "era": "8. Jahrhundert",
+  "hook": "Wer waren die Leviten, und warum las man sie vor?",
+  "story": [
+   {
+    "title": "Ein Bischof in Metz",
+    "text": "Im 8. Jahrhundert gab Bischof Chrodegang von Metz den Geistlichen seiner Kirche eine Regel für ein gemeinsames Leben. Dazu gehörten regelmäßige Versammlungen mit Lesungen."
+   },
+   {
+    "title": "Das Buch Levitikus",
+    "text": "Gelesen wurde dabei auch aus dem dritten Buch Mose, Levitikus, das Vorschriften für die Priester aus dem Stamm Levi enthält. Auf die Lesung folgten oft Ermahnungen und Rügen für Verfehlungen."
+   },
+   {
+    "title": "Von der Lesung zur Standpauke",
+    "text": "Aus der Lesung der Levitenvorschriften wurde im Volksmund das Lesen der Leviten, und aus der geistlichen Mahnung jede scharfe Strafpredigt."
+   }
+  ],
+  "today": "Gebraucht für jede deutliche Zurechtweisung, vom Chef bis zur Großmutter.",
+  "examples": [
+   "Der Trainer hat der Mannschaft in der Pause die Leviten gelesen.",
+   "Wenn du so spät kommst, liest dir Mutter die Leviten."
+  ],
+  "quiz": {
+   "question": "Aus welchem biblischen Buch wurde gelesen?",
+   "choices": [
+    "Psalmen",
+    "Levitikus",
+    "Offenbarung"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-nach-canossa-gehen",
+  "expression": "Nach Canossa gehen",
+  "meaning": "Sich demütigen und einen Gegner um Verzeihung bitten müssen.",
+  "level": 2,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Warum stand ein König drei Tage im Schnee?",
+  "story": [
+   {
+    "title": "König gegen Papst",
+    "text": "Im Streit um die Einsetzung von Bischöfen hatte Papst Gregor VII. König Heinrich IV. gebannt. Ohne Lösung vom Bann drohten ihm die Fürsten das Reich zu entziehen."
+   },
+   {
+    "title": "Winter 1077",
+    "text": "Heinrich zog im Januar 1077 über die Alpen zur Burg Canossa, wo der Papst zu Gast war. Nach den Quellen stand er drei Tage im Büßergewand vor dem Tor, bis Gregor ihn vom Bann löste."
+   },
+   {
+    "title": "Bismarcks Satz",
+    "text": "Im Kulturkampf sagte Otto von Bismarck 1872 im Reichstag: „Nach Canossa gehen wir nicht – weder körperlich noch geistig.“ Seitdem ist der Gang nach Canossa sprichwörtlich."
+   }
+  ],
+  "today": "Für jede öffentliche Demütigung, etwa einen Politiker, der zurückrudern muss.",
+  "examples": [
+   "Für den Minister war die Entschuldigung ein Gang nach Canossa.",
+   "Ich gehe ihm nicht nach Canossa hinterher."
+  ],
+  "quiz": {
+   "question": "Wer sagte „Nach Canossa gehen wir nicht“?",
+   "choices": [
+    "Martin Luther",
+    "Otto von Bismarck",
+    "Friedrich der Große"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-mit-allen-wassern-gewaschen",
+  "expression": "Mit allen Wassern gewaschen sein",
+  "meaning": "Durchtrieben, gerissen und erfahren sein.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Frühe Neuzeit",
+  "hook": "Welche Wasser wuschen den Gerissenen?",
+  "story": [
+   {
+    "title": "Seeleute aller Meere",
+    "text": "Die Redensart wird auf die Seefahrt zurückgeführt: Ein Matrose, der auf allen Meeren gefahren war, war im wörtlichen Sinne mit allen Wassern gewaschen."
+   },
+   {
+    "title": "Erfahrung macht schlau",
+    "text": "Wer so weit herumgekommen war, kannte die Häfen, die Händler und deren Tricks. Er ließ sich nicht so leicht übers Ohr hauen und wusste selbst einige Kniffe."
+   },
+   {
+    "title": "Lob mit Beigeschmack",
+    "text": "Aus der Bewunderung für den erfahrenen Seemann wurde bald ein zwiespältiges Urteil. Heute klingt in der Wendung immer ein wenig Misstrauen mit."
+   }
+  ],
+  "today": "Gesagt über gewiefte Verhandler, Anwälte und Schlitzohren aller Art.",
+  "examples": [
+   "Ihr Anwalt ist mit allen Wassern gewaschen.",
+   "Pass auf, der Verkäufer ist mit allen Wassern gewaschen."
+  ],
+  "quiz": {
+   "question": "Auf wen wird die Wendung zurückgeführt?",
+   "choices": [
+    "Auf Wäscherinnen",
+    "Auf Seeleute",
+    "Auf Bader"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-wo-der-hase-im-pfeffer-liegt",
+  "expression": "Wissen, wo der Hase im Pfeffer liegt",
+  "meaning": "Wissen, wo die eigentliche Schwierigkeit oder der Kern einer Sache liegt.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Mittelalter",
+  "hook": "Was hat ein Hase im Pfeffer verloren?",
+  "story": [
+   {
+    "title": "Der Hasenpfeffer",
+    "text": "„Pfeffer“ war im älteren Deutsch auch der Name einer scharf gewürzten, dunklen Soße. Der Hasenpfeffer, ein Ragout vom Hasen in dieser Soße, ist bis heute ein bekanntes Gericht."
+   },
+   {
+    "title": "Am Ende der Jagd",
+    "text": "Wenn der Hase im Pfeffer lag, war die Jagd vorbei: Das Tier war gefangen, zubereitet und auf dem Teller. Da lag also das Ergebnis aller Mühen."
+   },
+   {
+    "title": "Der Kern der Sache",
+    "text": "Daraus wurde die Feststellung, wo die Sache eigentlich steckt. Wer weiß, wo der Hase im Pfeffer liegt, kennt den entscheidenden Punkt."
+   }
+  ],
+  "today": "Gesagt, wenn jemand das eigentliche Problem erkennt.",
+  "examples": [
+   "Nach dem Gespräch wusste ich, wo der Hase im Pfeffer liegt.",
+   "Da liegt der Hase im Pfeffer: Das Geld fehlt."
+  ],
+  "quiz": {
+   "question": "Was bedeutete „Pfeffer“ im älteren Deutsch auch?",
+   "choices": [
+    "Eine scharfe Soße",
+    "Ein Jagdhund",
+    "Ein Fallenstrick"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-die-erste-geige-spielen",
+  "expression": "Die erste Geige spielen",
+  "meaning": "Die führende Rolle haben, den Ton angeben.",
+  "level": 2,
+  "theme": "stage",
+  "era": "18. Jahrhundert",
+  "hook": "Warum führte früher ein Geiger das ganze Orchester?",
+  "story": [
+   {
+    "title": "Ohne Taktstock",
+    "text": "Bevor im 19. Jahrhundert der Dirigent mit Taktstock üblich wurde, leiteten oft der Erste Geiger oder der Spieler am Cembalo das Ensemble."
+   },
+   {
+    "title": "Der Konzertmeister",
+    "text": "Der erste Geiger spielte die Melodie, gab Einsätze mit dem Bogen und hielt die Musiker zusammen. Bis heute sitzt der Konzertmeister vorn am ersten Pult."
+   },
+   {
+    "title": "Wer den Ton angibt",
+    "text": "Wer die erste Geige spielt, bestimmt also, wie die Musik klingt. Die zweite Geige begleitet, wichtig, aber im Hintergrund."
+   }
+  ],
+  "today": "Über Menschen, die in Familie, Firma oder Verein das Sagen haben.",
+  "examples": [
+   "In der Familie spielt die Oma die erste Geige.",
+   "Er will immer die erste Geige spielen."
+  ],
+  "quiz": {
+   "question": "Wer leitete Ensembles oft vor dem Taktstock-Dirigenten?",
+   "choices": [
+    "Der Paukist",
+    "Der Notenwart",
+    "Der erste Geiger"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-die-stange-halten",
+  "expression": "Jemandem die Stange halten",
+  "meaning": "Zu jemandem halten, ihn unterstützen.",
+  "level": 3,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "Welche Stange rettete Kämpfern das Leben?",
+  "story": [
+   {
+    "title": "Der gerichtliche Zweikampf",
+    "text": "Im Mittelalter konnten Rechtsstreitigkeiten durch einen Zweikampf entschieden werden. Ein Kampfrichter überwachte den Kampf nach festen Regeln."
+   },
+   {
+    "title": "Die Stange",
+    "text": "Er oder ein Beistand trug eine lange Stange. Lag ein Kämpfer am Boden und war unterlegen, konnte die Stange zwischen die Gegner gehalten werden, um den Wehrlosen zu schützen."
+   },
+   {
+    "title": "Beistand",
+    "text": "Wer jemandem die Stange hielt, stand ihm im entscheidenden Moment bei. So jedenfalls deutet die Redensartenforschung, etwa Lutz Röhrich, die Wendung."
+   }
+  ],
+  "today": "Gesagt von Freunden, Fans oder Kollegen, die in schwierigen Zeiten treu bleiben.",
+  "examples": [
+   "Die Fans haben dem Verein auch in der dritten Liga die Stange gehalten.",
+   "Danke, dass du mir die Stange gehalten hast."
+  ],
+  "quiz": {
+   "question": "Wozu diente die Stange im Zweikampf?",
+   "choices": [
+    "Als Siegespreis",
+    "Zum Markieren des Platzes",
+    "Zum Schutz des Unterlegenen"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-zeter-und-mordio-schreien",
+  "expression": "Zeter und Mordio schreien",
+  "meaning": "Lautstark und empört protestieren oder um Hilfe rufen.",
+  "level": 3,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "War „Zeter“ einst ein Rechtsbegriff?",
+  "story": [
+   {
+    "title": "Das Gerüfte",
+    "text": "Im mittelalterlichen Recht musste, wer ein Verbrechen erlebte, das „Gerüfte“ erheben: einen lauten Hilferuf, der die Nachbarn zur Verfolgung des Täters verpflichtete."
+   },
+   {
+    "title": "Zeter!",
+    "text": "Einer dieser Rufe war „Zeter“. Das Zetergeschrei hatte rechtliches Gewicht: Es machte die Tat öffentlich und rief alle zur Hilfe."
+   },
+   {
+    "title": "Mordio",
+    "text": "„Mordio“ ist der Ruf „Mord!“ mit einer lateinisch klingenden Endung, gebildet wie „Feurio“ für Feueralarm. Zusammen klingen beide Rufe bis heute nach Empörung."
+   }
+  ],
+  "today": "Meist spöttisch für übertriebenes Klagen, etwa über eine Gebührenerhöhung.",
+  "examples": [
+   "Die Nachbarn schrien Zeter und Mordio wegen der Hecke.",
+   "Wegen zehn Minuten Verspätung musst du nicht Zeter und Mordio schreien."
+  ],
+  "quiz": {
+   "question": "Welcher Ruf ist wie „Mordio“ gebildet?",
+   "choices": [
+    "Halali",
+    "Feurio",
+    "Juchhe"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-verballhornen",
+  "expression": "Etwas verballhornen",
+  "meaning": "Etwas durch vermeintliche Verbesserung verschlechtern oder entstellen.",
+  "level": 3,
+  "theme": "trade",
+  "era": "1586",
+  "hook": "Wie wurde ein Lübecker Drucker zum Verb?",
+  "story": [
+   {
+    "title": "Ein Drucker in Lübeck",
+    "text": "Johann Balhorn der Jüngere war im 16. Jahrhundert Buchdrucker in Lübeck. 1586 erschien bei ihm eine Ausgabe des Lübecker Stadtrechts, die als überarbeitet und verbessert angekündigt war."
+   },
+   {
+    "title": "Verschlimmbessert",
+    "text": "Die Ausgabe stieß auf Kritik, und der Name des Druckers stand auf dem Titel. Aus „Balhorn“ wurde das Verb „verballhornen“ für eine Verbesserung, die alles schlimmer macht."
+   },
+   {
+    "title": "Ein ungerechter Ruhm",
+    "text": "Die neuere Forschung sieht die Verantwortung eher bei den Juristen, die den Text bearbeitet hatten. Der Drucker hat nur gedruckt, doch sein Name blieb hängen."
+   }
+  ],
+  "today": "Für entstellte Zitate, verunglückte Übersetzungen und verbalhornte Namen.",
+  "examples": [
+   "Der Liedtext wurde im Bierzelt kräftig verballhornt.",
+   "Er verballhornt jeden Fachbegriff."
+  ],
+  "quiz": {
+   "question": "Was druckte Johann Balhorn 1586?",
+   "choices": [
+    "Das Lübecker Stadtrecht",
+    "Eine Bibel",
+    "Ein Kochbuch"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-rang-ablaufen",
+  "expression": "Jemandem den Rang ablaufen",
+  "meaning": "Jemanden überholen, übertreffen.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Frühe Neuzeit",
+  "hook": "Welchen „Rang“ lief der schnellere Hund ab?",
+  "story": [
+   {
+    "title": "Ein altes Wort",
+    "text": "„Rang“ hat hier nichts mit Stellung zu tun. Es geht auf das mittelhochdeutsche „ranc“ zurück, eine schnelle Wendung oder Krümmung."
+   },
+   {
+    "title": "Auf der Jagd",
+    "text": "Ein gehetzter Hase läuft in Haken und Bögen. Ein kluger Jagdhund folgt nicht jeder Kurve, sondern schneidet den Bogen ab und steht plötzlich vor ihm."
+   },
+   {
+    "title": "Der kürzere Weg",
+    "text": "Wer einem anderen den Rang abläuft, nimmt also die Abkürzung und ist zuerst am Ziel. Heute denkt man dabei an Ranglisten, doch das Bild ist das der Jagd."
+   }
+  ],
+  "today": "Gesagt, wenn ein Konkurrent, ein Produkt oder eine Mode andere überholt.",
+  "examples": [
+   "Das Smartphone hat der Digitalkamera längst den Rang abgelaufen.",
+   "Die junge Kollegin läuft ihm langsam den Rang ab."
+  ],
+  "quiz": {
+   "question": "Was bedeutete „ranc“ im Mittelhochdeutschen?",
+   "choices": [
+    "Ein Adelstitel",
+    "Eine Rennbahn",
+    "Eine Wendung oder Krümmung"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-kohldampf-schieben",
+  "expression": "Kohldampf schieben",
+  "meaning": "Großen Hunger haben.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "19. Jahrhundert",
+  "hook": "Was hat Hunger mit Kohl und Dampf zu tun?",
+  "story": [
+   {
+    "title": "Gaunersprache",
+    "text": "Das Wort stammt aus dem Rotwelschen, der Geheimsprache von Landstreichern und Gaunern. Weder Kohl noch Dampf sind gemeint."
+   },
+   {
+    "title": "Doppelt hungrig",
+    "text": "Im Rotwelschen bedeuteten sowohl „Kohler“ als auch „Dampf“ Hunger. „Kohldampf“ verbindet beide Wörter: ein Hunger, der doppelt zählt."
+   },
+   {
+    "title": "Über die Kasernen",
+    "text": "In der Soldatensprache wurde der Ausdruck weit verbreitet, das „Schieben“ kam als saloppes Verb dazu. So gelangte er in die Umgangssprache."
+   }
+  ],
+  "today": "Umgangssprachlich und gern übertrieben, etwa nach einer langen Wanderung.",
+  "examples": [
+   "Nach dem Training schieben wir alle Kohldampf.",
+   "Ich schieb Kohldampf, gibt’s schon Essen?"
+  ],
+  "quiz": {
+   "question": "Was bedeuten „Kohler“ und „Dampf“ im Rotwelschen?",
+   "choices": [
+    "Feuer",
+    "Polizei",
+    "Hunger"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "de-das-geht-auf-keine-kuhhaut",
+  "expression": "Das geht auf keine Kuhhaut",
+  "meaning": "Das ist unerhört, das übersteigt jedes Maß.",
+  "level": 3,
+  "theme": "church",
+  "era": "Mittelalter",
+  "hook": "Was schrieb der Teufel auf eine Kuhhaut?",
+  "story": [
+   {
+    "title": "Pergament",
+    "text": "Im Mittelalter schrieb man auf Pergament, also auf bearbeitete Tierhaut. Eine ganze Kuhhaut war eine große Schreibfläche."
+   },
+   {
+    "title": "Der Teufel in der Kirche",
+    "text": "In mittelalterlichen Predigtgeschichten sitzt der Teufel in der Kirche und schreibt die Sünden der Gläubigen auf, besonders ihr Geschwätz während der Messe. Bald reicht die Kuhhaut nicht mehr aus."
+   },
+   {
+    "title": "Zu viel für eine Haut",
+    "text": "Das Motiv ist auch auf Wandbildern in Kirchen dargestellt. Wenn etwas auf keine Kuhhaut geht, sind die Verfehlungen so zahlreich, dass selbst der Teufel keinen Platz mehr findet."
+   }
+  ],
+  "today": "Ausruf der Empörung über Frechheiten, Missstände oder Rechnungen.",
+  "examples": [
+   "Was sich die Firma da leistet, geht auf keine Kuhhaut.",
+   "Die Liste seiner Ausreden geht auf keine Kuhhaut."
+  ],
+  "quiz": {
+   "question": "Wer schrieb in den Predigtgeschichten auf die Kuhhaut?",
+   "choices": [
+    "Der Teufel",
+    "Ein Mönch",
+    "Der Küster"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-spiessruten-laufen",
+  "expression": "Spießruten laufen",
+  "meaning": "Sich feindseligen Blicken oder Spott vieler Menschen aussetzen müssen.",
+  "level": 3,
+  "theme": "war",
+  "era": "17.–18. Jahrhundert",
+  "hook": "Was waren Spießruten, und wer musste sie laufen?",
+  "story": [
+   {
+    "title": "Eine Militärstrafe",
+    "text": "In den Heeren des 17. und 18. Jahrhunderts, besonders in Preußen, war das Spießrutenlaufen eine gefürchtete Strafe, etwa für Desertion."
+   },
+   {
+    "title": "Die Gasse",
+    "text": "Der Verurteilte musste mit entblößtem Oberkörper durch eine Gasse aus Soldaten gehen, die mit Ruten auf ihn einschlugen. Oft musste er die Gasse mehrmals durchlaufen."
+   },
+   {
+    "title": "Abgeschafft",
+    "text": "In Preußen wurde die Strafe im Zuge der Heeresreformen zu Beginn des 19. Jahrhunderts abgeschafft. Die Wendung erinnert bis heute an den Weg durch die feindselige Menge."
+   }
+  ],
+  "today": "Gesagt über Menschen, die nach einem Skandal öffentlich auftreten müssen.",
+  "examples": [
+   "Nach dem Fehler musste er im Büro Spießruten laufen.",
+   "Der Weg durch die Presse vor dem Gericht war ein Spießrutenlauf."
+  ],
+  "quiz": {
+   "question": "Womit wurde beim Spießrutenlaufen geschlagen?",
+   "choices": [
+    "Mit Ruten",
+    "Mit Gewehrkolben",
+    "Mit Peitschen aus Leder"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-mein-name-ist-hase",
+  "expression": "Mein Name ist Hase, ich weiß von nichts",
+  "meaning": "Ich habe mit der Sache nichts zu tun und weiß nichts darüber.",
+  "level": 3,
+  "theme": "court",
+  "era": "1854",
+  "hook": "Wer war der Hase, der von nichts wusste?",
+  "story": [
+   {
+    "title": "Ein Duell in Heidelberg",
+    "text": "Im Winter 1854/55 hatte ein Heidelberger Student einen anderen im Duell erschossen. Er floh nach Frankreich, und zwar mit dem Studentenausweis seines Kommilitonen Victor von Hase."
+   },
+   {
+    "title": "Vor dem Universitätsgericht",
+    "text": "Hase wurde vor das Universitätsgericht geladen. Er erklärte dort: „Mein Name ist Hase; ich verneine die Generalfragen; ich weiß von nichts.“ Die Generalfragen waren die Fragen zur Person."
+   },
+   {
+    "title": "Ein geflügelter Satz",
+    "text": "Der Satz machte unter den Studenten die Runde und wurde rasch sprichwörtlich. Von Victor von Hase ist heute kaum mehr bekannt als diese eine Aussage."
+   }
+  ],
+  "today": "Augenzwinkernd gesagt, wenn man sich aus einer Sache heraushalten will.",
+  "examples": [
+   "Wer die Vase zerbrochen hat? Mein Name ist Hase, ich weiß von nichts.",
+   "Bei Fragen zur Abrechnung heißt es nur: Mein Name ist Hase."
+  ],
+  "quiz": {
+   "question": "Was hatte Victor von Hase dem Flüchtigen überlassen?",
+   "choices": [
+    "Sein Pferd",
+    "Seinen Studentenausweis",
+    "Seine Pistole"
+   ],
+   "answer": 1
+  }
+ }
+]

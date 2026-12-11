@@ -1,0 +1,890 @@
+[
+ {
+  "id": "nb-ga-berserk",
+  "expression": "Gå berserk",
+  "meaning": "Miste all selvkontroll og rase vilt, gjerne med ødeleggelse.",
+  "level": 1,
+  "theme": "war",
+  "era": "Vikingtid",
+  "hook": "Hvem var berserkene, og hva hadde de på seg?",
+  "story": [
+   {
+    "title": "Odins villmenn",
+    "text": "I Ynglinga saga forteller Snorre Sturlason om Odins menn som gikk i kamp uten brynje, galne som hunder eller ulver. De bet i skjoldene sine og var sterke som bjørner eller okser."
+   },
+   {
+    "title": "Bjørn eller bar hud?",
+    "text": "Ordet berserk er omstridt. Noen leser det som «bjørneskjorte», en kriger kledd i bjørneskinn. Andre mener det betyr «bar skjorte», en kriger uten rustning. Begge tolkningene har sine forsvarere."
+   },
+   {
+    "title": "Fra saga til hverdag",
+    "text": "I sagaene er berserkene ofte fryktede og lite elskede skikkelser. Ordet levde videre, og i dag kan både fotballsupportere og småbarn «gå berserk»."
+   }
+  ],
+  "today": "Vi bruker det om alle som mister besinnelsen fullstendig, ofte med et snev av humor.",
+  "examples": [
+   "Da dommeren annullerte målet, gikk hele tribunen berserk.",
+   "Treåringen gikk berserk i butikken fordi hun ikke fikk is."
+  ],
+  "quiz": {
+   "question": "Hva kan forleddet «ber-» bety, ifølge de to tolkningene?",
+   "choices": [
+    "Bjørn eller bar",
+    "Berg eller bær",
+    "Bore eller bære"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-kjope-katta-i-sekken",
+  "expression": "Kjøpe katta i sekken",
+  "meaning": "Kjøpe noe uten å ha sett det, og bli lurt.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middelalderen",
+  "hook": "Hvorfor skulle noen kjøpe en katt de ikke kunne se?",
+  "story": [
+   {
+    "title": "Markedet",
+    "text": "På markedene ble små dyr som grisunger ofte solgt i sekk, slik at de var lette å bære hjem. Kjøperen måtte stole på selgerens ord."
+   },
+   {
+    "title": "Byttet",
+    "text": "Den vanligste forklaringen er at uærlige selgere puttet en katt i sekken i stedet for det kjøperen hadde betalt for. Ble lureriet oppdaget først hjemme, var det for sent."
+   },
+   {
+    "title": "Et felles europeisk bilde",
+    "text": "Uttrykket finnes også på dansk, svensk og tysk, og engelsk har «a pig in a poke». Bildet er det samme overalt: Betal aldri for noe du ikke har sett."
+   }
+  ],
+  "today": "Vi sier det om alle kjøp som skuffer, fra bruktbiler til billige nettvarer.",
+  "examples": [
+   "Jeg kjøpte bilen uten prøvetur, og ja, jeg kjøpte katta i sekken.",
+   "Les kontrakten nøye, så du ikke kjøper katta i sekken."
+  ],
+  "quiz": {
+   "question": "Hva trodde kjøperen han fikk, ifølge den vanlige forklaringen?",
+   "choices": [
+    "En sekk mel",
+    "En grisunge",
+    "En høne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-seile-under-falskt-flagg",
+  "expression": "Seile under falskt flagg",
+  "meaning": "Utgi seg for å være noe annet enn man er, for å villede.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Seilskutetiden",
+  "hook": "Var det lov å lyve med flagget til sjøs?",
+  "story": [
+   {
+    "title": "Flagget som identitet",
+    "text": "Til sjøs var flagget skipets pass. På lang avstand var det ofte det eneste man kunne se for å avgjøre om et fartøy var venn eller fiende."
+   },
+   {
+    "title": "En godtatt krigslist",
+    "text": "Krigsskip og kapere heiste ofte et fremmed flagg for å komme nær fienden. Sjøkrigens skikker godtok dette som list, men de rette fargene skulle heises før man åpnet ild."
+   },
+   {
+    "title": "Fra sjøen til språket",
+    "text": "Uttrykket gikk over i hverdagen om alle som skjuler hensikten sin. I dag snakker man også om operasjoner under falskt flagg i politikk og etterretning."
+   }
+  ],
+  "today": "Vi bruker det om personer, firmaer eller kampanjer som gir seg ut for noe annet enn de er.",
+  "examples": [
+   "Den «uavhengige» bloggen seilte under falskt flagg; den var betalt av produsenten.",
+   "Han seilte under falskt flagg som venn, men ville bare ha informasjon."
+  ],
+  "quiz": {
+   "question": "Hva krevde sjøkrigens skikker før man åpnet ild?",
+   "choices": [
+    "At man heiste sitt rette flagg",
+    "At man senket seilene",
+    "At man skjøt et varselskudd"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-kaste-perler-for-svin",
+  "expression": "Kaste perler for svin",
+  "meaning": "Gi noe verdifullt til noen som ikke forstår å sette pris på det.",
+  "level": 1,
+  "theme": "church",
+  "era": "Det nye testamente",
+  "hook": "Hvem advarte mot å gi perler til svin?",
+  "story": [
+   {
+    "title": "Bergprekenen",
+    "text": "Uttrykket stammer fra Matteusevangeliet, kapittel 7. I Bergprekenen sier Jesus at man ikke skal gi det hellige til hundene eller kaste perlene sine for svin."
+   },
+   {
+    "title": "Et skarpt bilde",
+    "text": "For tilhørerne var både hunder og svin urene dyr. Bildet var tydelig: det dyrebareste man eier, tråkket ned i søla av dem som ikke ser verdien."
+   },
+   {
+    "title": "Bibelens arv",
+    "text": "Gjennom bibeloversettelser og prekener ble ordene en del av dagligspråket i store deler av Europa, og i norsk har uttrykket levd i århundrer."
+   }
+  ],
+  "today": "I dag sier vi det, ofte selvironisk, når et godt råd, en gave eller en god vits går rett hus forbi.",
+  "examples": [
+   "Å servere fin vin på den festen var å kaste perler for svin.",
+   "Jeg forklarte poenget tre ganger, men det var å kaste perler for svin."
+  ],
+  "quiz": {
+   "question": "Hvor i Bibelen står ordene?",
+   "choices": [
+    "I Salomos ordspråk",
+    "I Johannes' åpenbaring",
+    "I Bergprekenen i Matteusevangeliet"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-mye-skrik-og-lite-ull",
+  "expression": "Mye skrik og lite ull",
+  "meaning": "Mye bråk og oppstyr, men lite resultat.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Gammelt ordtak",
+  "hook": "Hvilket dyr gir masse skrik, men ingen ull?",
+  "story": [
+   {
+    "title": "Å klippe en gris",
+    "text": "Bildet er en som prøver å klippe en gris som om den var en sau. Grisen hyler av full hals, men det blir ingen ull å spinne."
+   },
+   {
+    "title": "Et ordtak på vandring",
+    "text": "Ordtaket finnes i flere germanske språk. På dansk heter det «meget skrig og lidt uld», og engelsk har det gamle «great cry and little wool»."
+   },
+   {
+    "title": "Bondens vett",
+    "text": "I et samfunn der ull var livsnødvendig, visste alle forskjell på en sau og en gris. Desto morsommere var bildet av den som klipper feil dyr."
+   }
+  ],
+  "today": "Vi bruker det om møter, kampanjer og krangler som lager mye støy, men ikke fører noe sted.",
+  "examples": [
+   "Det store prosjektmøtet ble mye skrik og lite ull.",
+   "Valgkampen var mye skrik og lite ull."
+  ],
+  "quiz": {
+   "question": "Hvilket dyr er det som klippes i ordtaket?",
+   "choices": [
+    "En geit",
+    "En hund",
+    "En gris"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-katta-rundt-den-varme-groten",
+  "expression": "Gå som katta rundt den varme grøten",
+  "meaning": "Unngå å si eller gjøre det som egentlig må sies eller gjøres.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Gammelt ordtak",
+  "hook": "Hvorfor tør ikke katta å smake på grøten?",
+  "story": [
+   {
+    "title": "Fristelsen",
+    "text": "Grøt var hverdagskost i norske hjem i århundrer, kokt i gryte over åpen ild. For en katt luktet den forlokkende."
+   },
+   {
+    "title": "Dilemmaet",
+    "text": "Men varm grøt brenner. Katta sirkler rundt bollen, vil så gjerne, men våger ikke å stikke snuten nedi. Bildet er enkelt og presist."
+   },
+   {
+    "title": "Felles gods",
+    "text": "Det samme bildet finnes på svensk og dansk, og på tysk går man «wie die Katze um den heißen Brei». Ordtaket er felles gods i Nord-Europa."
+   }
+  ],
+  "today": "Vi sier det om den som prater og prater, men aldri kommer til saken.",
+  "examples": [
+   "Slutt å gå som katta rundt den varme grøten, og si hva du mener!",
+   "Statsråden gikk som katta rundt den varme grøten i hele intervjuet."
+  ],
+  "quiz": {
+   "question": "Hvorfor holder katta seg unna grøten?",
+   "choices": [
+    "Den er for salt",
+    "Den er for varm",
+    "Den tilhører bonden"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-vaere-med-pa-notene",
+  "expression": "Være med på notene",
+  "meaning": "Godta noe og spille på lag; henge med.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Fra musikklivet",
+  "hook": "Hvilke noter er det man er med på?",
+  "story": [
+   {
+    "title": "Notearket",
+    "text": "Når kor og orkestre øver, følger alle de samme notene. Den som er med på notene, synger eller spiller på riktig sted og i takt med de andre."
+   },
+   {
+    "title": "Fra øvingslokalet",
+    "text": "Herfra er veien kort til hverdagen. Å være med på notene ble å forstå hva som foregår, og å slutte seg til det de andre gjør."
+   },
+   {
+    "title": "Fra ja til ja vel",
+    "text": "Uttrykket finnes også på dansk og svensk. I dag kan «jeg er med på notene» bety alt fra ivrig tilslutning til et nølende «ok, da»."
+   }
+  ],
+  "today": "Vi sier det når noen henger med i et forslag eller godtar en plan.",
+  "examples": [
+   "Hvis styret er med på notene, starter vi i morgen.",
+   "Jeg var ikke helt med på notene da de begynte å snakke om aksjer."
+  ],
+  "quiz": {
+   "question": "Hvor kommer notene i uttrykket fra?",
+   "choices": [
+    "Fra bankens pengesedler",
+    "Fra skolens karakterbok",
+    "Fra musikk, kor og orkester"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-trekke-det-korteste-straet",
+  "expression": "Trekke det korteste strået",
+  "meaning": "Tape; komme dårligst ut.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Eldgammel skikk",
+  "hook": "Hvorfor avgjorde et halmstrå hvem som tapte?",
+  "story": [
+   {
+    "title": "Loddtrekning",
+    "text": "Å trekke lodd er en eldgammel måte å avgjøre ting rettferdig på. Med strå var det enkelt: Én holdt dem i hånden slik at bare toppene stakk opp."
+   },
+   {
+    "title": "Den korte",
+    "text": "Alle trakk sitt strå, og den som fikk det korteste, måtte ta den tunge oppgaven eller bære tapet. Ingen kunne beskylde noen for å velge med vilje."
+   },
+   {
+    "title": "Halm overalt",
+    "text": "Strå fantes på hver gård og i hver låve. Uttrykket har nær slekt på dansk og tysk, der man også taper når man trekker det korteste."
+   }
+  ],
+  "today": "Vi sier det om den som taper en dragkamp, en forhandling eller en konkurranse.",
+  "examples": [
+   "I lønnsforhandlingene trakk de ansatte det korteste strået.",
+   "Lillebror trakk som vanlig det korteste strået og måtte ta oppvasken."
+  ],
+  "quiz": {
+   "question": "Hvordan ble strå brukt i loddtrekning?",
+   "choices": [
+    "Man brente dem",
+    "Alle trakk ett, og det korteste tapte",
+    "Man telte knutene på dem"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-ha-bukten-og-begge-endene",
+  "expression": "Ha bukten og begge endene",
+  "meaning": "Ha full kontroll over en sak; sitte med all makt.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Sjømannsspråk",
+  "hook": "Hva er en bukt, og hvorfor vil man ha begge endene?",
+  "story": [
+   {
+    "title": "Tauets deler",
+    "text": "I sjømannsspråket er bukten den løse løkka eller midtpartiet på et tau, mens endene er nettopp endene. Et tau består altså av en bukt og to ender."
+   },
+   {
+    "title": "Hele tauet",
+    "text": "Den som holder både bukten og begge endene, holder hele tauet. Ingen andre kan dra i det, og ingen kan ta det fra ham."
+   },
+   {
+    "title": "Makt på land",
+    "text": "Uttrykket gikk fra skipsdekket til styrerom og politikk. Det brukes ofte kritisk om en som har samlet for mye makt hos seg selv."
+   }
+  ],
+  "today": "I dag sier vi det om en person eller part som styrer alt, uten at andre har noe å si.",
+  "examples": [
+   "I det selskapet har grunnleggeren både bukten og begge endene.",
+   "Med rent flertall har partiet bukten og begge endene."
+  ],
+  "quiz": {
+   "question": "Hva betyr «bukt» i sjømannsspråket?",
+   "choices": [
+    "En liten vik i fjorden",
+    "Midtpartiet eller løkka på et tau",
+    "Et mål for fart"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-stryke-flagget",
+  "expression": "Stryke flagget",
+  "meaning": "Gi opp; erkjenne nederlag.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Seilskutetiden",
+  "hook": "Hva gjorde et skip når det ville overgi seg?",
+  "story": [
+   {
+    "title": "Fargene ned",
+    "text": "I sjøkrig var flagget skipets ære. Å stryke betyr i sjømannsspråket å fire ned, og når et skip strøk flagget, var det tegnet på overgivelse."
+   },
+   {
+    "title": "En forstått kode",
+    "text": "Tegnet var kjent blant alle sjøfarende nasjoner. Når flagget gikk ned, skulle kampen opphøre, og fienden kunne ta skipet i besittelse."
+   },
+   {
+    "title": "Kapitulasjon i hverdagen",
+    "text": "Uttrykket ble tatt opp i det sivile språket. Den som stryker flagget, gir seg i en krangel, en konkurranse eller et prosjekt."
+   }
+  ],
+  "today": "Vi bruker det om å gi opp, særlig etter lang og hard motstand.",
+  "examples": [
+   "Etter tre år med underskudd måtte butikken stryke flagget.",
+   "Jeg stryker flagget: Du har rett."
+  ],
+  "quiz": {
+   "question": "Hva betyr «å stryke» i sjømannsspråket?",
+   "choices": [
+    "Å fire ned",
+    "Å male skroget",
+    "Å seile fort"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-sette-i-gapestokken",
+  "expression": "Sette noen i gapestokken",
+  "meaning": "Henge ut noen offentlig og utsette dem for spott.",
+  "level": 2,
+  "theme": "court",
+  "era": "Eldre rettspleie",
+  "hook": "Hvorfor sto lovbrytere fastlåst ved kirken eller på torget?",
+  "story": [
+   {
+    "title": "Straffen",
+    "text": "Gapestokken var en stolpe der den dømte ble låst fast, gjerne med et jern om halsen. Den sto ofte ved kirken eller på torget, der folk gikk forbi."
+   },
+   {
+    "title": "Skam som straff",
+    "text": "Poenget var ikke smerte, men skam. Den dømte ble stilt til skue for hele bygda eller byen, og naboene kunne håne og spotte."
+   },
+   {
+    "title": "Fra torget til avisen",
+    "text": "Straffen er for lengst borte, men ordet lever. I dag er det mediene og sosiale medier som kan sette noen i gapestokken."
+   }
+  ],
+  "today": "Vi sier det når noen blir hengt ut offentlig, ofte med en undertone av at det er urettferdig.",
+  "examples": [
+   "Avisen satte ham i gapestokken før saken var etterforsket.",
+   "Hun følte seg satt i gapestokken på foreldremøtet."
+  ],
+  "quiz": {
+   "question": "Hva var poenget med gapestokken?",
+   "choices": [
+    "Å påføre sterk smerte",
+    "Å holde fanger før rettssaken",
+    "Å vanære den dømte offentlig"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-ga-pa-limpinnen",
+  "expression": "Gå på limpinnen",
+  "meaning": "Bli lurt; la seg narre.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Fuglefangstens tid",
+  "hook": "Hvilken pinne var det fuglene ikke kom løs fra?",
+  "story": [
+   {
+    "title": "Fuglelim",
+    "text": "En limpinne var en kvist smurt inn med et klebrig stoff, fuglelim. Den ble satt opp der småfugl pleide å slå seg ned."
+   },
+   {
+    "title": "Fellen",
+    "text": "Fuglen landet intetanende på pinnen og satt fast. Fangstmåten er kjent fra antikken og ble brukt i store deler av Europa."
+   },
+   {
+    "title": "Fra fugl til menneske",
+    "text": "Mennesker som lar seg lokke av et fristende tilbud, går i samme felle som fuglen. Uttrykket brukes om alle som biter på en lokkende løgn, en spøk eller en aprilsnarr."
+   }
+  ],
+  "today": "Vi sier det særlig om dem som lar seg lure av svindel, reklame eller en aprilspøk.",
+  "examples": [
+   "Mange gikk på limpinnen da de fikk en e-post om en arv fra utlandet.",
+   "Han gikk rett på limpinnen og trodde at skolen var stengt."
+  ],
+  "quiz": {
+   "question": "Hva var en limpinne opprinnelig?",
+   "choices": [
+    "En pinne til å lime bøker",
+    "En kvist smurt med fuglelim",
+    "Et redskap til å fiske ål"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-sla-mynt-pa",
+  "expression": "Slå mynt på",
+  "meaning": "Utnytte noe for å tjene penger eller oppnå en fordel.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Myntpregingens tid",
+  "hook": "Hva har mynt-preging med å utnytte en situasjon å gjøre?",
+  "story": [
+   {
+    "title": "Å slå mynt",
+    "text": "Mynter ble i århundrer laget ved at et metallstykke ble lagt mellom to stempler og slått med hammer. Derfor heter det å slå mynt."
+   },
+   {
+    "title": "Penger blir til",
+    "text": "Den som slo mynt, skapte bokstavelig talt penger av metall. Retten til å prege mynt tilhørte kongen og dem han ga lov."
+   },
+   {
+    "title": "Overført betydning",
+    "text": "I dag slår vi mynt på en idé, en kjendis eller en krise. Uttrykket har ofte en kritisk brodd: man tjener på noe man ikke burde tjene på."
+   }
+  ],
+  "today": "Vi bruker det om å tjene på noe, ofte med en antydning av kynisme.",
+  "examples": [
+   "Flere firmaer prøvde å slå mynt på pandemien.",
+   "Hun slo mynt på sin egen berømmelse og lanserte en parfyme."
+  ],
+  "quiz": {
+   "question": "Hvorfor heter det å «slå» mynt?",
+   "choices": [
+    "Fordi mynter ble preget med hammerslag",
+    "Fordi man slo terninger om dem",
+    "Fordi kongen slo i bordet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-svelge-kameler",
+  "expression": "Svelge en kamel",
+  "meaning": "Godta noe man egentlig er sterkt imot, for å oppnå noe annet.",
+  "level": 2,
+  "theme": "church",
+  "era": "Det nye testamente",
+  "hook": "Hvordan svelger man en kamel?",
+  "story": [
+   {
+    "title": "Mygg og kamel",
+    "text": "I Matteusevangeliet, kapittel 23, refser Jesus de skriftlærde: De siler myggen fra, men sluker kamelen. De er pertentlige i småting og blinde for det store."
+   },
+   {
+    "title": "Et nytt innhold",
+    "text": "I norsk har bildet fått en ny vri. Å svelge en kamel betyr ikke lenger å være hyklersk, men å godta noe tungt for å oppnå noe annet."
+   },
+   {
+    "title": "Politikkens språk",
+    "text": "Uttrykket er særlig vanlig i norsk politikk, der partier i forhandlinger og koalisjoner må svelge kameler for å få gjennomslag i andre saker."
+   }
+  ],
+  "today": "Vi bruker det om kompromisser som gjør vondt, i politikken som i arbeidslivet.",
+  "examples": [
+   "Partiet måtte svelge flere kameler for å komme i regjering.",
+   "Jeg svelget en kamel og gikk med på å jobbe i julen."
+  ],
+  "quiz": {
+   "question": "Hva siler de skriftlærde fra i Bibelens versjon?",
+   "choices": [
+    "Mygg",
+    "Sand",
+    "Vin"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-kaste-hansken",
+  "expression": "Kaste hansken",
+  "meaning": "Utfordre noen til kamp eller konkurranse.",
+  "level": 2,
+  "theme": "war",
+  "era": "Middelalderen",
+  "hook": "Hvorfor kastet ridderen hansken foran motstanderen?",
+  "story": [
+   {
+    "title": "Ridderens hanske",
+    "text": "Blant middelalderens riddere var hansken et personlig symbol. Å kaste den foran en motstander var en åpen utfordring til tvekamp."
+   },
+   {
+    "title": "Å ta den opp",
+    "text": "Den som tok opp hansken, godtok utfordringen. Derfor har vi i dag to uttrykk: å kaste hansken og å ta opp hansken."
+   },
+   {
+    "title": "Fra turnering til TV-debatt",
+    "text": "I dag kastes hansken i valgkamper, i idrett og i næringslivet. Ingen trenger sverd, men utfordringen er den samme."
+   }
+  ],
+  "today": "Vi bruker det om enhver åpen utfordring, gjerne offentlig.",
+  "examples": [
+   "Opposisjonslederen kastet hansken og krevde en debatt.",
+   "Konkurrenten tok opp hansken og senket prisene."
+  ],
+  "quiz": {
+   "question": "Hva betydde det å ta opp hansken?",
+   "choices": [
+    "Å godta utfordringen",
+    "Å be om nåde",
+    "Å trekke seg fra kampen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-sla-pa-stortromma",
+  "expression": "Slå på stortromma",
+  "meaning": "Gjøre mye ut av noe for å skape oppmerksomhet.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Korps og sirkus",
+  "hook": "Hvorfor må man slå på den største trommen?",
+  "story": [
+   {
+    "title": "Den dypeste lyden",
+    "text": "Stortromma er den største trommen i et korps eller orkester. Dens dype slag bærer lenger enn de fleste andre lyder i musikken."
+   },
+   {
+    "title": "Å samle folk",
+    "text": "Tromming har lenge vært en måte å samle folk på, fra militære signaler til omreisende sirkus og gjøglere som trommet sammen publikum."
+   },
+   {
+    "title": "Reklame og politikk",
+    "text": "I dag slår man på stortromma for en ny bok, et produkt eller et valgløfte. Uttrykket kan være nøytralt, men ofte hører vi et hint av overdrivelse."
+   }
+  ],
+  "today": "Vi sier det om kraftig markedsføring eller stort oppstyr rundt noe.",
+  "examples": [
+   "Forlaget slo på stortromma for den nye krimromanen.",
+   "Regjeringen slo på stortromma, men reformen var beskjeden."
+  ],
+  "quiz": {
+   "question": "Hva er stortromma?",
+   "choices": [
+    "En kirkeklokke",
+    "En gammel kanon",
+    "Den største trommen i korps og orkester"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-ta-noen-pa-kornet",
+  "expression": "Ta noen på kornet",
+  "meaning": "Etterligne noen svært treffende.",
+  "level": 3,
+  "theme": "war",
+  "era": "Skytevåpnenes tid",
+  "hook": "Hva slags korn er det man tar noen på?",
+  "story": [
+   {
+    "title": "Ikke fra åkeren",
+    "text": "Kornet i uttrykket har ingenting med åkeren å gjøre. Det er siktekornet, den lille knotten ytterst på løpet av et gevær."
+   },
+   {
+    "title": "Å sikte",
+    "text": "Når skytteren har målet på kornet, sitter skuddet. Å ta noe på kornet ble derfor å treffe det helt presist."
+   },
+   {
+    "title": "Treffende parodi",
+    "text": "Fra skytebanen gikk uttrykket over til kunsten å herme. En komiker som tar en politiker på kornet, treffer stemme, mimikk og manerer."
+   }
+  ],
+  "today": "Vi bruker det mest om parodier og imitasjoner som sitter perfekt.",
+  "examples": [
+   "Imitatoren tok statsministeren helt på kornet.",
+   "Datteren tok bestefaren på kornet, med brummende stemme og alt."
+  ],
+  "quiz": {
+   "question": "Hva er «kornet» i uttrykket?",
+   "choices": [
+    "Siktekornet på et gevær",
+    "Et frø fra åkeren",
+    "En liten bit av en perle"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ga-i-rette-med",
+  "expression": "Gå i rette med",
+  "meaning": "Kritisere noen skarpt; ta et oppgjør med.",
+  "level": 3,
+  "theme": "court",
+  "era": "Eldre rettsspråk",
+  "hook": "Hvilken «rette» er det man går i?",
+  "story": [
+   {
+    "title": "En gammel bøyning",
+    "text": "«Rette» er her en gammel bøyningsform av ordet rett i betydningen domstol. Den samme formen finner vi i uttrykket «å stå til rette for» noe."
+   },
+   {
+    "title": "For retten",
+    "text": "Uttrykket stammer fra rettsspråket. Å gå i rette med noen var opprinnelig å føre en sak mot ham, å anklage ham for dommeren."
+   },
+   {
+    "title": "Fra domstol til debatt",
+    "text": "Med tiden ble uttrykket brukt om enhver skarp kritikk. I dag går anmeldere i rette med bøker og politikere med hverandre, uten dommer til stede."
+   }
+  ],
+  "today": "Vi sier det om et skarpt og grundig oppgjør med en person, et syn eller en praksis.",
+  "examples": [
+   "I kronikken går hun hardt i rette med skolepolitikken.",
+   "Forfatteren gikk i rette med sine egne ungdomsmeninger."
+  ],
+  "quiz": {
+   "question": "Hva betyr «rette» i uttrykket?",
+   "choices": [
+    "Middag",
+    "Domstol",
+    "Linjal"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-bite-i-gresset",
+  "expression": "Bite i gresset",
+  "meaning": "Tape; måtte gi seg.",
+  "level": 3,
+  "theme": "war",
+  "era": "Antikken",
+  "hook": "Hvorfor skulle en taper sette tennene i gresset?",
+  "story": [
+   {
+    "title": "Den falne krigeren",
+    "text": "Bildet er en kriger som faller og blir liggende med ansiktet mot bakken. Allerede i Homers Iliaden heter det om falne krigere at de griper jorden med tennene."
+   },
+   {
+    "title": "Gress og støv",
+    "text": "Bildet lever i mange språk. Engelsk sier «bite the dust», mens norsk og dansk heller biter i gresset."
+   },
+   {
+    "title": "Mildere i dag",
+    "text": "Mens bildet en gang handlet om død på slagmarken, betyr uttrykket i dag oftest bare å tape, i sport, i politikk eller i en diskusjon."
+   }
+  ],
+  "today": "Vi sier det om alt fra fotballag til lovforslag som taper.",
+  "examples": [
+   "Favorittene måtte bite i gresset i semifinalen.",
+   "Forslaget bet i gresset med to stemmers margin."
+  ],
+  "quiz": {
+   "question": "I hvilket gammelt verk griper falne krigere jorden med tennene?",
+   "choices": [
+    "Den eldre Edda",
+    "Kalevala",
+    "Iliaden"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-ga-fra-borde",
+  "expression": "Gå fra borde",
+  "meaning": "Forlate en stilling, et prosjekt eller et fellesskap.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Sjømannsspråk",
+  "hook": "Hva slags bord er det man går fra?",
+  "story": [
+   {
+    "title": "Skipets bord",
+    "text": "I sjømannsspråket er bordet skipets side, og om bord betyr på skipet. «Fra borde» er en gammel bøyningsform og betyr bort fra skipet."
+   },
+   {
+    "title": "Mannskapet",
+    "text": "Sjøfolk gikk om bord når de mønstret på, og fra borde når de mønstret av og forlot fartøyet."
+   },
+   {
+    "title": "Ledere og lagspillere",
+    "text": "I dag går direktører, trenere og politikere fra borde. Uttrykket antyder gjerne at skuta seiler videre uten dem."
+   }
+  ],
+  "today": "Vi bruker det når noen trer ut av en ledende rolle eller et fellesskap.",
+  "examples": [
+   "Konsernsjefen går fra borde etter ti år.",
+   "To av medlemmene gikk fra borde før plata var ferdig."
+  ],
+  "quiz": {
+   "question": "Hva er «bord» i sjømannsspråket?",
+   "choices": [
+    "Skipets side",
+    "Kapteinens spisebord",
+    "Et dekk i lasterommet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-legge-seg-i-selen",
+  "expression": "Legge seg i selen",
+  "meaning": "Arbeide hardt og ta i av alle krefter.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Hestens tid",
+  "hook": "Hvilken sele er det man legger seg i?",
+  "story": [
+   {
+    "title": "Hestens sele",
+    "text": "Selen er seletøyet hesten bærer når den drar plog, slede eller kjerre. Det er gjennom selen kraften overføres til lasset."
+   },
+   {
+    "title": "Å legge seg i",
+    "text": "Når et trekkdyr lener seg fremover i selen, tar det i for fullt. Bonden så forskjell på en hest som subbet av gårde og en som virkelig la seg i selen."
+   },
+   {
+    "title": "Menneskets innsats",
+    "text": "Uttrykket ble overført til mennesker. Den som legger seg i selen, gir alt for en sak, et arbeid eller et lag."
+   }
+  ],
+  "today": "Vi sier det om ekstra innsats, gjerne i en innspurt.",
+  "examples": [
+   "Alle la seg i selen for å bli ferdige før jul.",
+   "Han la seg i selen for kandidaten sin i valgkampen."
+  ],
+  "quiz": {
+   "question": "Hva er selen opprinnelig?",
+   "choices": [
+    "Et seil",
+    "Hestens seletøy",
+    "En båtkjetting"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-spille-annenfiolin",
+  "expression": "Spille annenfiolin",
+  "meaning": "Ha en underordnet rolle.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Orkestrets tid",
+  "hook": "Hvorfor er det mindre ærefullt å spille annenfiolin?",
+  "story": [
+   {
+    "title": "To grupper",
+    "text": "I et symfoniorkester er fiolinene delt i to grupper, førstefioliner og annenfioliner. Førstefiolinene spiller oftest melodien og de høyeste partiene."
+   },
+   {
+    "title": "Den som følger",
+    "text": "Annenfiolinene spiller gjerne harmonier og akkompagnement. Rollen er krevende og viktig, men står sjeldnere i rampelyset."
+   },
+   {
+    "title": "Fra orkestergraven",
+    "text": "Uttrykket ble overført til livet ellers. Den som spiller annenfiolin, står i skyggen av en annen, i et ekteskap, et parti eller et firma."
+   }
+  ],
+  "today": "Vi bruker det om å ha en underordnet plass, ofte med et snev av misnøye.",
+  "examples": [
+   "Han var lei av å spille annenfiolin i brorens firma.",
+   "I den saken spiller departementet bare annenfiolin."
+  ],
+  "quiz": {
+   "question": "Hva spiller førstefiolinene oftest?",
+   "choices": [
+    "Rytmen",
+    "Basslinjen",
+    "Melodien"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-fra-herodes-til-pilatus",
+  "expression": "Fra Herodes til Pilatus",
+  "meaning": "Bli sendt fra den ene instansen til den andre uten å få hjelp.",
+  "level": 3,
+  "theme": "church",
+  "era": "Det nye testamente",
+  "hook": "Hvorfor ble en fange sendt fram og tilbake mellom to herskere?",
+  "story": [
+   {
+    "title": "Langfredagens rettergang",
+    "text": "I Lukasevangeliet, kapittel 23, sender den romerske landshøvdingen Pontius Pilatus Jesus til kong Herodes, fordi han var fra Galilea. Herodes sender ham tilbake igjen."
+   },
+   {
+    "title": "Ingen tar ansvar",
+    "text": "Ingen av de to ville felle dommen alene. Dermed ble fangen en kasteball mellom to makthavere."
+   },
+   {
+    "title": "Byråkratiets bilde",
+    "text": "Uttrykket ble et treffende bilde på alle som blir sendt mellom kontorer og etater. Tyskerne sier det samme: «von Pontius zu Pilatus»."
+   }
+  ],
+  "today": "Vi sier det om alle som blir kasteball i et system der ingen tar ansvar.",
+  "examples": [
+   "Jeg ble sendt fra Herodes til Pilatus før noen kunne svare på søknaden.",
+   "Pasienten ble sendt fra Herodes til Pilatus mellom sykehus og kommune."
+  ],
+  "quiz": {
+   "question": "Hvem sendte Pilatus Jesus til, ifølge Lukas?",
+   "choices": [
+    "Keiser Tiberius",
+    "Øverstepresten Kaifas",
+    "Kong Herodes"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "nb-koke-suppe-pa-en-spiker",
+  "expression": "Koke suppe på en spiker",
+  "meaning": "Lage mye ut av nesten ingenting.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Folkeeventyr",
+  "hook": "Kan man virkelig koke suppe på en spiker?",
+  "story": [
+   {
+    "title": "Landstrykeren",
+    "text": "I et folkeeventyr som er kjent i hele Norden, kommer en landstryker til en gjerrig kone. Han lover å koke suppe på en spiker, bare han får låne en gryte."
+   },
+   {
+    "title": "Litt av hvert",
+    "text": "Mens spikeren koker, nevner han at suppen ville blitt enda bedre med litt mel, litt kjøtt og noen grønnsaker. Til slutt står en god suppe på bordet."
+   },
+   {
+    "title": "Stein og spiker",
+    "text": "I andre deler av Europa fortelles samme historie med en stein i gryta. Folkeminneforskere kjenner eventyret fra mange land, og i norsk lever det videre som uttrykk."
+   }
+  ],
+  "today": "Vi bruker det om en tynn sak som blåses opp, eller om noe som er laget av nesten ingenting.",
+  "examples": [
+   "Artikkelen var ren spikersuppe, kokt på én anonym kilde.",
+   "Med tre poteter og et egg kokte hun suppe på en spiker."
+  ],
+  "quiz": {
+   "question": "Hva gjør egentlig suppen god i eventyret?",
+   "choices": [
+    "Bare spikeren",
+    "Mel, kjøtt og grønnsaker fra kona",
+    "Fisk fra elva"
+   ],
+   "answer": 1
+  }
+ }
+]
