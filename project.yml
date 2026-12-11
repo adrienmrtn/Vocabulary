@@ -15,9 +15,12 @@ packages:
     url: https://github.com/RevenueCat/purchases-ios-spm
     from: "5.0.0"
   # Meta's SDK: installs and events for the Facebook and Instagram ads (MetaAds.swift).
+  # Pinned: Meta ships it compiled, and each release needs a Swift at least as recent as
+  # the one it was built with. 18.0.0 is built with Swift 6.0.3, so Xcode 16 reads it;
+  # 18.0.3 needs Swift 6.2, 18.1 Swift 6.3, 19.0 Swift 6.4.
   Facebook:
     url: https://github.com/facebook/facebook-ios-sdk
-    from: "19.0.0"
+    exactVersion: "18.0.0"
 targets:
   Bovary:
     type: application
