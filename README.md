@@ -363,7 +363,6 @@ optimise for:
 | `account_connected` | `AccountConnected` (custom) |
 | `paywall_viewed` | `fb_mobile_content_view` (content type paywall) |
 | `purchase_started` | `fb_mobile_initiated_checkout`, with the price |
-| `purchase_completed` | `StartTrial` with a trial, `Subscribe` without, with the price and currency |
 | `level_finished` (passed, first time) | `fb_mobile_level_achieved` |
 | `acquisition_source` | `AcquisitionSource` (custom), with `source` |
 
@@ -372,8 +371,12 @@ The SDK stays off until the app's Meta identifiers are set: `META_APP_ID` and
 `android/local.properties`, or the environment) for Android. On iOS, the
 tracking prompt (App Tracking Transparency) is asked once, right after "How did
 you hear about Bovary?"; Meta's SKAdNetwork ids are in `BovaryInfo.plist`.
-If RevenueCat's Meta integration is switched on, set `sendsPurchases`
-(`SENDS_PURCHASES` on Android) to false, or Meta counts each trial twice.
+Trials, subscriptions and purchases are logged by Meta's SDK itself
+("Log in-app events automatically", on in Events Manager), so the app does not
+send them again (`sendsPurchases`, `SENDS_PURCHASES`: false). Switch those on
+only if that automatic logging is off, and do not also turn on RevenueCat's
+Meta integration, or Meta counts each trial twice. The tracking prompt is only
+shown once the Meta identifiers are set.
 
 The App Store privacy answers must cover this: usage data, identifiers (the
 install id and the identifier for vendor), purchases, coarse location (region

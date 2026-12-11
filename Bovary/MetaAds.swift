@@ -20,9 +20,11 @@ enum MetaAds {
         return !id.isEmpty && !token.isEmpty && !id.hasPrefix("$(")
     }
 
-    /// Also sends the trials and the subscriptions bought in the app. Turn this
-    /// off if RevenueCat's Meta integration is switched on, or Meta counts each twice.
-    static let sendsPurchases = true
+    /// Also sends the trials and the subscriptions bought in the app. Off: with
+    /// "Log in-app events automatically" on in Events Manager, Meta's SDK already
+    /// logs them itself (StoreKit 2 included), and Meta would count each twice.
+    /// Turn it on only if that automatic logging is switched off.
+    static let sendsPurchases = false
 
     /// At launch, from the application delegate.
     static func start(_ application: UIApplication, options: [UIApplication.LaunchOptionsKey: Any]?) {
@@ -40,7 +42,8 @@ enum MetaAds {
     /// other apps (App Tracking Transparency). Without it, Meta still counts
     /// installs and events, anonymously, through SKAdNetwork.
     static func requestTracking() {
-        guard ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { return }
+        // Without Meta there is nothing to ask for: Apple refuses a prompt for tracking that does not happen.
+        guard isConfigured, ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { return }
         // A short pause: iOS does not show the prompt while a page is changing.
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
             ATTrackingManager.requestTrackingAuthorization { status in

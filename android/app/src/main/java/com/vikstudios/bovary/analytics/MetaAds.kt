@@ -21,9 +21,11 @@ import com.vikstudios.bovary.R
  * the app already records for Supabase: nothing else in the app talks to Meta.
  */
 object MetaAds {
-    /** Also sends the trials and the subscriptions bought in the app. Turn this
-     *  off if RevenueCat's Meta integration is switched on, or Meta counts each twice. */
-    private const val SENDS_PURCHASES = true
+    /** Also sends the trials and the subscriptions bought in the app. Off: with
+     *  "Log in-app events automatically" on in Events Manager, Meta's SDK already logs
+     *  Google Play purchases, trials and subscriptions itself, and Meta would count each
+     *  twice. Turn it on only if that automatic logging is switched off. */
+    private const val SENDS_PURCHASES = false
 
     private var logger: AppEventsLogger? = null
 
