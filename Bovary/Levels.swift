@@ -1412,7 +1412,7 @@ struct FeedQuizPage: View {
                     } label: {
                         HStack(spacing: 10) {
                             Text(option)
-                                .font(guessing ? .system(size: 16, weight: .medium) : .serif(21))
+                                .font(guessing ? Font.system(size: 16, weight: .medium) : Font.serif(21))
                                 .multilineTextAlignment(.leading)
                                 .lineLimit(guessing ? 3 : 1)
                                 .minimumScaleFactor(0.8)
