@@ -73,6 +73,11 @@ object Subscriptions {
     var discount by mutableStateOf<Offering?>(null)
         private set
 
+    /** When the member's free trial ends and the paid subscription starts (epoch millis), while it is
+     *  running and set to renew: the home page says so the day before (TrialEndingBanner). */
+    var trialEndsAt by mutableStateOf<Long?>(null)
+        private set
+
     /** Whether the plans have been read from the store (a lapsed subscription is only judged then). */
     var plansKnown by mutableStateOf(false)
         private set
@@ -204,6 +209,8 @@ object Subscriptions {
         }
         Prefs.putString(Analytics.PREMIUM_STATUS_KEY, status)
         isPremium = active
+        // Named as on iOS ("trial"); read by name, as the period above.
+        trialEndsAt = entitlement?.takeIf { active && period == "trial" && it.willRenew }?.expirationDate?.time
     }
 }
 

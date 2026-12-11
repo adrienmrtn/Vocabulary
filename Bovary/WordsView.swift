@@ -38,7 +38,12 @@ struct WordsView: View {
                     // A new filter is a new feed, read from its first word.
                     .id(loaded)
             }
-            topBar(theme)
+            VStack(spacing: 10) {
+                topBar(theme)
+                // The day before the free trial ends, and on its last day.
+                TrialEndingBanner()
+                    .padding(.horizontal, 16)
+            }
         }
         .animation(.easeInOut(duration: 0.3), value: themeIndex)
         .onChange(of: current) { _, landed in

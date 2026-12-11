@@ -247,7 +247,10 @@ an app update:
   again, and the crown on the home page counts the time down and opens it.
   After that the crown opens the regular offer, and the 24 hours never start
   again;
-- a trial purchase schedules a local notification for the day before it ends;
+- no notification announces the end of a trial: the day before it ends, and on
+  its last day, a card at the top of the Words page says so ("Your free trial
+  ends tomorrow"), with Manage opening the store's subscriptions; the cross
+  hides it until the next day;
 - every plan unlocks the entitlement `premium`.
 
 RevenueCat's public iOS key is in `Subscriptions.apiKey`. The current offering
@@ -291,6 +294,7 @@ appstore).
 | `feed_filter_changed`, `theme_changed`, `icon_style_changed`, `app_icon_applied`, `widget_color_changed`, `voice_changed`, `widgets_changed` | | the new value (`filter`, `theme`, `character`/`background`, `icon`, `color`, `voice`, `widgets`), and `before` |
 | `game_started`, `game_answer`, `game_finished`, `game_abandoned` | | `mode`, `topic`, `kind`, `lemma`, `correct`, `ms` to answer, `correct_count`, `best`, `new_best`, `seconds` |
 | `paywall_viewed`, `paywall_closed`, `paywall_dismissed` | | `source` (onboarding, home_crown, feed_options, banner, topic_lock, locked_topic), `paywall` (main, or discount: the lower price with its 24-hour countdown), product, price, trial |
+| `trial_banner_viewed`, `trial_banner_manage`, `trial_banner_closed` | the card announcing the end of the free trial, on the Words page | `when` (tomorrow, today) |
 | `premium_crown_tapped` | the crown on the home page | `counting` (the discount countdown is running) |
 | `purchase_started/completed/cancelled/failed`, `restore_started/finished` | | the same, with `trial`, `reason`, `found`; a restore from Settings has `source` settings |
 | `premium_status_changed` | RevenueCat reports another status | `status`, `before`, `product`, `expires_at`, `will_renew` |

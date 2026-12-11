@@ -1863,13 +1863,13 @@ struct GiftPage: View {
 // MARK: - The reminder promise
 
 /// The promise that goes with the trial: Bovary says it, one word at a time,
-/// then the notification itself is shown, and the way out under it.
+/// then the card that will say it in the app is shown, and the way out under it.
 struct ReminderPage: View {
     let next: () -> Void
     @State private var shown = 0
     @State private var finished = false
 
-    private let words = tr("We'll send you a notification 1 day before your free trial ends.")
+    private let words = tr("We'll remind you in the app 1 day before your free trial ends.")
         .split(separator: " ").map(String.init)
 
     var body: some View {
@@ -1892,9 +1892,9 @@ struct ReminderPage: View {
                     }
                 }
                 .rise(0.2)
-                // The notification, as it will arrive.
+                // The card, as it will appear at the top of the home page.
                 HStack(spacing: 12) {
-                    Image(systemName: "bell.fill")
+                    Image(systemName: "hourglass")
                         .font(.system(size: 16, weight: .semibold))
                         .foregroundStyle(.white)
                         .frame(width: 40, height: 40)

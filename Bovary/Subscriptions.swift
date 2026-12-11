@@ -33,6 +33,9 @@ final class Subscriptions: ObservableObject {
     @Published private(set) var discount: Offering?
     /// Whether the member can still get the free trial. Apple grants it once.
     @Published private(set) var trialEligible = true
+    /// When the member's free trial ends and the paid subscription starts, while
+    /// it is running and set to renew: the home page says so the day before.
+    @Published private(set) var trialEndsAt: Date?
 
     var isConfigured: Bool { !Self.apiKey.isEmpty }
 
@@ -184,6 +187,8 @@ final class Subscriptions: ObservableObject {
         }
         UserDefaults.standard.set(status, forKey: "analyticsPremiumStatus")
         isPremium = active
+        trialEndsAt = active && entitlement?.periodType == .trial && entitlement?.willRenew != false
+            ? entitlement?.expirationDate : nil
     }
 }
 

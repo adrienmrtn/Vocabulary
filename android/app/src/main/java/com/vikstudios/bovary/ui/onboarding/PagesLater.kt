@@ -45,6 +45,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.HourglassBottom
 import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.AutoAwesome
@@ -955,10 +956,10 @@ internal fun GiftPage(next: () -> Unit) {
 
 // The reminder promise
 
-/** The promise that goes with the trial: Bovary says it, then the notification itself is shown. */
+/** The promise that goes with the trial: Bovary says it, then the card that will say it in the app is shown. */
 @Composable
 internal fun ReminderPage(next: () -> Unit) {
-    val words = remember { split(tr("We'll send you a notification 1 day before your free trial ends.")) }
+    val words = remember { split(tr("We'll remind you in the app 1 day before your free trial ends.")) }
     var shown by remember { mutableIntStateOf(0) }
     var finished by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) {
@@ -989,7 +990,7 @@ internal fun ReminderPage(next: () -> Unit) {
                     .padding(14.dp).clearAndSetSemantics {}, verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Box(Modifier.size(40.dp).clip(CircleShape).background(Palette.brandBlue), contentAlignment = Alignment.Center) {
-                        Icon(Icons.Filled.Notifications, null, tint = Color.White, modifier = Modifier.size(20.dp))
+                        Icon(Icons.Filled.HourglassBottom, null, tint = Color.White, modifier = Modifier.size(20.dp))
                     }
                     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Text("Bovary", style = sans(13, FontWeight.SemiBold), color = Palette.muted)
