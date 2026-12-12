@@ -149,6 +149,33 @@ section("Builds (latest five)") do
   end
 end
 
+section("Xcode Cloud (latest five runs)") do
+  products = get("/v1/ciProducts?filter[app]=#{app_id}&limit=5") || { "data" => [] }
+  puts "   no Xcode Cloud product" if products["data"].empty?
+  products["data"].each do |product|
+    runs = get("/v1/ciProducts/#{product['id']}/buildRuns?limit=5&sort=-number") || { "data" => [] }
+    runs["data"].each do |run|
+      r = run["attributes"]
+      commit = r.dig("sourceCommit", "commitSha").to_s[0, 7]
+      puts "   ##{r['number']} #{commit} started #{r['startedDate']}: #{r['executionProgress']} #{r['completionStatus']}"
+      next if r["completionStatus"].nil? || r["completionStatus"] == "SUCCEEDED"
+
+      actions = get("/v1/ciBuildRuns/#{run['id']}/actions?limit=20") || { "data" => [] }
+      actions["data"].each do |action|
+        a = action["attributes"]
+        puts "     #{a['name']}: #{a['completionStatus']} #{a['issueCounts']&.to_json}"
+        next if a["completionStatus"] == "SUCCEEDED"
+
+        issues = get("/v1/ciBuildActions/#{action['id']}/issues?limit=10", quiet: true) || { "data" => [] }
+        issues["data"].each do |issue|
+          i = issue["attributes"]
+          puts "       #{i['issueType']}: #{i['message'].to_s[0, 300]} #{i.dig('fileSource', 'path')}"
+        end
+      end
+    end
+  end
+end
+
 section("TestFlight groups") do
   groups = get("/v1/apps/#{app_id}/betaGroups?limit=50") || { "data" => [] }
   puts "   none" if groups["data"].empty?
