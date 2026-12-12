@@ -1,6 +1,7 @@
 import AppTrackingTransparency
 import FacebookCore
 import Foundation
+import RevenueCat
 import UIKit
 
 /// Meta (Facebook and Instagram ads): the SDK that tells Meta which ads bring
@@ -30,6 +31,16 @@ enum MetaAds {
     static func start(_ application: UIApplication, options: [UIApplication.LaunchOptionsKey: Any]?) {
         guard isConfigured else { return }
         ApplicationDelegate.shared.application(application, didFinishLaunchingWithOptions: options)
+        shareIdentifiersWithRevenueCat()
+    }
+
+    /// RevenueCat's Meta integration sends the trials, conversions and renewals
+    /// from its servers; it matches them to the install by Meta's anonymous ID
+    /// and, with permission, the advertising identifier.
+    static func shareIdentifiersWithRevenueCat() {
+        guard isConfigured, Purchases.isConfigured else { return }
+        Purchases.shared.attribution.setFBAnonymousID(AppEvents.shared.anonymousID)
+        Purchases.shared.attribution.collectDeviceIdentifiers()
     }
 
     /// A link opened the app (a Meta ad's deep link, among others).
@@ -55,6 +66,8 @@ enum MetaAds {
                 default: answer = "not_determined"
                 }
                 Analytics.track("tracking_permission", ["status": answer])
+                // The advertising identifier exists only now that the member allowed it.
+                if status == .authorized { shareIdentifiersWithRevenueCat() }
             }
         }
     }
