@@ -149,6 +149,47 @@ section("Builds (latest five)") do
   end
 end
 
+section("Xcode Cloud (latest five runs)") do
+  products = get("/v1/ciProducts?filter[app]=#{app_id}&limit=5") || { "data" => [] }
+  puts "   no Xcode Cloud product" if products["data"].empty?
+  products["data"].each do |product|
+    runs = get("/v1/ciProducts/#{product['id']}/buildRuns?limit=5&sort=-number") || { "data" => [] }
+    runs["data"].each do |run|
+      r = run["attributes"]
+      commit = r.dig("sourceCommit", "commitSha").to_s[0, 7]
+      puts "   ##{r['number']} #{commit} started #{r['startedDate']}: #{r['executionProgress']} #{r['completionStatus']}"
+      next if r["completionStatus"].nil? || r["completionStatus"] == "SUCCEEDED"
+
+      actions = get("/v1/ciBuildRuns/#{run['id']}/actions?limit=20") || { "data" => [] }
+      actions["data"].each do |action|
+        a = action["attributes"]
+        puts "     #{a['name']}: #{a['completionStatus']} #{a['issueCounts']&.to_json}"
+        next if a["completionStatus"] == "SUCCEEDED"
+
+        issues = get("/v1/ciBuildActions/#{action['id']}/issues?limit=200", quiet: true) || { "data" => [] }
+        issues["data"].reject { |issue| issue["attributes"]["issueType"] == "WARNING" }.each do |issue|
+          i = issue["attributes"]
+          puts "       #{i['issueType']}: #{i['message'].to_s[0, 600]} #{i.dig('fileSource', 'path')}"
+        end
+        # The lines of the logs that tell why, from the run's log bundle.
+        artifacts = get("/v1/ciBuildActions/#{action['id']}/artifacts?limit=20", quiet: true) || { "data" => [] }
+        artifacts["data"].each do |artifact|
+          a = artifact["attributes"]
+          next unless a["fileType"].to_s.include?("LOG") && a["downloadUrl"]
+
+          zip = "/tmp/#{artifact['id']}.zip"
+          system("curl", "-sSL", "-o", zip, a["downloadUrl"])
+          dir = "/tmp/#{artifact['id']}"
+          system("unzip", "-qo", zip, "-d", dir)
+          found = `grep -rhiE "error|failed|invalid" #{dir} 2>/dev/null | grep -viE "warning:|0 errors|error_count|errors: 0" | sort -u | head -40`
+          puts "       log #{a['fileName']}:"
+          found.each_line { |line| puts "         #{line.strip[0, 400]}" }
+        end
+      end
+    end
+  end
+end
+
 section("TestFlight groups") do
   groups = get("/v1/apps/#{app_id}/betaGroups?limit=50") || { "data" => [] }
   puts "   none" if groups["data"].empty?
