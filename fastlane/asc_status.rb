@@ -153,6 +153,12 @@ section("Xcode Cloud (latest five runs)") do
   products = get("/v1/ciProducts?filter[app]=#{app_id}&limit=5") || { "data" => [] }
   puts "   no Xcode Cloud product" if products["data"].empty?
   products["data"].each do |product|
+    flows = get("/v1/ciProducts/#{product['id']}/workflows?limit=20") || { "data" => [] }
+    flows["data"].each do |flow|
+      w = flow["attributes"]
+      puts "   workflow \"#{w['name']}\": #{w['isEnabled'] ? 'enabled' : 'DISABLED'}" \
+           "#{w['isLockedForEditing'] ? ', locked' : ''}; start: #{w['branchStartCondition']&.to_json}"
+    end
     runs = get("/v1/ciProducts/#{product['id']}/buildRuns?limit=5&sort=-number") || { "data" => [] }
     runs["data"].each do |run|
       r = run["attributes"]

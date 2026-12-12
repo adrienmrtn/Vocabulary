@@ -1,0 +1,82 @@
+name: iOS TestFlight
+
+# Archives the app, signs it with Apple's cloud-managed signing through the App
+# Store Connect API key, and uploads it to TestFlight. Started by hand: the way
+# around Xcode Cloud when it cannot reach App Store Connect.
+on:
+  workflow_dispatch:
+    inputs:
+      build_number:
+        description: "Build number (higher than every build already in App Store Connect)"
+        required: true
+        default: "52"
+
+jobs:
+  upload:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: API key
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          KEY="$RUNNER_TEMP/AuthKey_$(echo "$ASC_KEY_ID" | tr -d '[:space:]').p8"
+          if [ -n "$ASC_KEY_P8_BASE64" ]; then
+            if echo "$ASC_KEY_P8_BASE64" | grep -q BEGIN; then printf '%s\n' "$ASC_KEY_P8_BASE64" > "$KEY"; else echo "$ASC_KEY_P8_BASE64" | base64 --decode > "$KEY"; fi
+          else
+            printf '%s\n' "$ASC_KEY_P8" | sed 's/\\n/\n/g' > "$KEY"
+          fi
+          echo "KEY_PATH=$KEY" >> "$GITHUB_ENV"
+      - name: Archive
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          set -o pipefail
+          xcodebuild -project Bovary.xcodeproj -scheme Bovary -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Bovary.xcarchive" \
+            -skipPackagePluginValidation -skipMacroValidation \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$KEY_PATH" \
+            -authenticationKeyID "$(echo "$ASC_KEY_ID" | tr -d '[:space:]')" \
+            -authenticationKeyIssuerID "$(echo "$ASC_ISSUER_ID" | tr -d '[:space:]')" \
+            CURRENT_PROJECT_VERSION=${{ inputs.build_number }} \
+            archive 2>&1 | tee archive.log | grep -E "error:|ARCHIVE (SUCCEEDED|FAILED)" || true
+          grep -q "ARCHIVE SUCCEEDED" archive.log
+      - name: Upload to TestFlight
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          cat > "$RUNNER_TEMP/export.plist" <<'PLIST'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>K792T8TQ4X</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          set -o pipefail
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Bovary.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$KEY_PATH" \
+            -authenticationKeyID "$(echo "$ASC_KEY_ID" | tr -d '[:space:]')" \
+            -authenticationKeyIssuerID "$(echo "$ASC_ISSUER_ID" | tr -d '[:space:]')" \
+            2>&1 | tee export.log | tail -40
+          grep -qE "EXPORT SUCCEEDED|Upload succeeded|Uploaded" export.log
+      - name: Errors
+        if: failure()
+        run: |
+          grep -hE "error:|Error Domain|error " archive.log export.log 2>/dev/null | sort -u | head -60 || true
+      - name: Remove the key
+        if: always()
+        run: rm -f "$KEY_PATH"
