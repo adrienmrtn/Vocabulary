@@ -10,6 +10,8 @@ enum OnboardingLayout {
     static let bottom: CGFloat = 12
     /// The space kept under the scrolling part, above the button.
     static let gap: CGFloat = 20
+    /// The illustration that stands in for Bovary on some questions.
+    static let art: CGFloat = 112
 }
 
 /// Bovary herself: the app's icon. It pops in, then floats gently.
@@ -85,10 +87,16 @@ struct Speech: View {
     let title: String
     var subtitle: String? = nil
     var mascot: CGFloat = 72
+    /// An illustration drawn in Bovary's place, for the pages about books and words.
+    var art: String? = nil
 
     var body: some View {
         VStack(spacing: 16) {
-            Mascot(size: mascot)
+            if let art {
+                FloatingArt(name: art, size: OnboardingLayout.art)
+            } else {
+                Mascot(size: mascot)
+            }
             Bubble {
                 VStack(spacing: 6) {
                     Text(title)
@@ -160,6 +168,8 @@ struct OnboardingPage<Content: View>: View {
     var title: String? = nil
     var subtitle: String? = nil
     var mascot: CGFloat = 72
+    /// An illustration drawn in Bovary's place above the title.
+    var art: String? = nil
     var centered: Bool = false
     let cta: String
     var enabled: Bool = true
@@ -173,7 +183,7 @@ struct OnboardingPage<Content: View>: View {
                 ScrollView {
                     VStack(spacing: 20) {
                         if let title {
-                            Speech(title: title, subtitle: subtitle, mascot: mascot)
+                            Speech(title: title, subtitle: subtitle, mascot: mascot, art: art)
                         }
                         content()
                     }

@@ -86,6 +86,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.analytics.AcquisitionSource
 import com.vikstudios.bovary.data.AppLanguage
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.LanguageStore
@@ -100,7 +101,6 @@ import com.vikstudios.bovary.ui.components.CardLabel
 import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.ChoicePill
 import com.vikstudios.bovary.ui.components.FlameView
-import com.vikstudios.bovary.ui.components.IconTile
 import com.vikstudios.bovary.ui.components.Mascot
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.OnboardingPage
@@ -110,7 +110,6 @@ import com.vikstudios.bovary.ui.components.TapToContinue
 import com.vikstudios.bovary.ui.components.WeekDays
 import com.vikstudios.bovary.ui.components.WeekRow
 import com.vikstudios.bovary.ui.components.card
-import com.vikstudios.bovary.ui.components.pop
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reveal
 import com.vikstudios.bovary.ui.components.rise
@@ -156,20 +155,6 @@ object WeeklyGoal {
             val number = answer.takeWhile { it.isDigit() }.toIntOrNull() ?: return STANDARD
             return number.coerceIn(range)
         }
-}
-
-// Launch
-
-/** What the app opens on, the very first time: its icon, then its name. */
-@Composable
-internal fun LaunchSplash() {
-    Box(Modifier.fillMaxSize().background(Palette.cream).clearAndSetSemantics { contentDescription = "Bovary" },
-        contentAlignment = Alignment.Center) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(22.dp)) {
-            IconTile(0, 0, Modifier.size(132.dp).pop(0.15).softShadow(24.dp, RoundedCornerShape(30.dp), 0.3f))
-            Text("Bovary", style = serif(44), color = Palette.ink, modifier = Modifier.rise(0.55))
-        }
-    }
 }
 
 // Welcome
@@ -291,6 +276,8 @@ internal fun LanguagePage(next: () -> Unit) {
 internal fun ChoicePage(
     title: String,
     subtitle: String?,
+    /** An illustration in Bovary's place, or null for Bovary. */
+    art: String?,
     options: List<String>,
     multiple: Boolean,
     exclusiveLast: Boolean,
@@ -299,7 +286,7 @@ internal fun ChoicePage(
     next: () -> Unit,
 ) {
     OnboardingPage(cta = "Continue", next = next, title = tr(title), subtitle = subtitle?.let { tr(it) },
-        mascot = 64.dp, enabled = selection.isNotEmpty()) {
+        mascot = 64.dp, art = art, enabled = selection.isNotEmpty()) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             options.forEachIndexed { index, option ->
                 val on = index in selection
@@ -319,6 +306,7 @@ internal fun ChoicePage(
                         )
                     },
                     hint = OnboardingStep.hints[option]?.let { tr(it) },
+                    emoji = AcquisitionSource.emojis[option],
                     fill = if (on) Palette.blueTint else Color.White,
                     stroke = if (on) Palette.brandBlue else Palette.line,
                     strokeWidth = if (on) 2.dp else 1.5.dp,

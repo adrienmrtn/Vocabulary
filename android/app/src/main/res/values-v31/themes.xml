@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Android 12 and later draw their own splash before the app: kept to the
+        plain cream, with no icon, so it flows into the app's splash (SplashView),
+        Emma and the name, as on iOS.
+    -->
+    <style name="Theme.Bovary.Starting" parent="Theme.Bovary">
+        <item name="android:windowSplashScreenBackground">@color/cream</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

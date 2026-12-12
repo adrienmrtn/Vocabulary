@@ -513,22 +513,6 @@ struct ReminderSettings: View {
 }
 
 enum Notifications {
-    /// The reminder promised with the free trial: one notification the day
-    /// before it ends. Asks for permission first if it was never asked.
-    static func scheduleTrialReminder(trialDays: Int) {
-        guard trialDays > 1 else { return }
-        let center = UNUserNotificationCenter.current()
-        center.requestAuthorization(options: [.alert, .sound]) { granted, _ in
-            guard granted else { return }
-            let content = UNMutableNotificationContent()
-            content.title = tr("Your free trial ends tomorrow")
-            content.body = tr("Your Bovary subscription starts tomorrow. You can cancel anytime in your App Store settings.")
-            content.sound = .default
-            let trigger = UNTimeIntervalNotificationTrigger(timeInterval: Double(trialDays - 1) * 86_400, repeats: false)
-            center.add(UNNotificationRequest(identifier: "trial-reminder", content: content, trigger: trigger))
-        }
-    }
-
     /// Asks iOS for permission, plans the words if it is given, then goes on.
     static func requestPermission(then completion: @escaping () -> Void) {
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
@@ -565,7 +549,11 @@ enum Notifications {
                     // Adding replaces a request of the same name: only those
                     // that are not planned again need to go.
                     let keep = Set(requests.map(\.identifier))
-                    let old = pending.map(\.identifier).filter { $0.hasPrefix("word-") && !keep.contains($0) }
+                    // "trial-reminder": the end of the trial was once a notification; it is now
+                    // a card in the app (TrialEndingBanner), and a reminder still waiting goes.
+                    let old = pending.map(\.identifier).filter {
+                        ($0.hasPrefix("word-") && !keep.contains($0)) || $0 == "trial-reminder"
+                    }
                     center.removePendingNotificationRequests(withIdentifiers: old)
                     for request in requests {
                         center.add(request)

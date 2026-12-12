@@ -158,9 +158,9 @@ struct OfferView: View {
                         title: "You unlock every topic",
                         detail: "All ten, in your feed, your lists and your games.", last: false)
                 .reveal(phase >= 2)
-            TimelineRow(symbol: "bell.fill", when: days - 1 <= 1 ? "Tomorrow" : tr("In %@ days", "\(days - 1)"),
-                        title: "We send you a reminder",
-                        detail: "A notification the day before your trial ends.", last: false)
+            TimelineRow(symbol: "hourglass", when: days - 1 <= 1 ? "Tomorrow" : tr("In %@ days", "\(days - 1)"),
+                        title: "We remind you in the app",
+                        detail: "A message in the app the day before your trial ends.", last: false)
                 .reveal(phase >= 3)
             TimelineRow(symbol: "creditcard.fill", when: tr("In %@ days", "\(days)"),
                         title: "Your subscription starts",
@@ -306,9 +306,6 @@ struct OfferView: View {
                 result["trial"] = trial != nil
                 Analytics.track("purchase_completed", result)
                 Analytics.shared.flush()
-                if let trial {
-                    Notifications.scheduleTrialReminder(trialDays: trial)
-                }
                 Haptics.success()
                 onContinue()
             case .cancelled:

@@ -1,6 +1,7 @@
 package com.vikstudios.bovary
 
 import com.vikstudios.bovary.notify.WordPlan
+import com.vikstudios.bovary.billing.TrialNotice
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -69,9 +70,13 @@ class WordPlanTest {
     }
 
     @Test
-    fun trialReminderIsTheDayBeforeTheEnd() {
-        assertEquals(2 * 86_400_000L, WordPlan.trialReminder(0, 3))
-        assertNull(WordPlan.trialReminder(0, 1))
-        assertNull(WordPlan.trialReminder(0, 0))
+    fun theTrialCardShowsTheDayBeforeAndOnTheLastDay() {
+        val zone = paris
+        val end = at("2026-12-14T10:00")
+        assertNull(TrialNotice.at(end, at("2026-12-12T23:00"), zone))
+        assertEquals(TrialNotice.TOMORROW, TrialNotice.at(end, at("2026-12-13T00:30"), zone))
+        assertEquals(TrialNotice.TODAY, TrialNotice.at(end, at("2026-12-14T08:00"), zone))
+        assertNull(TrialNotice.at(end, at("2026-12-14T10:01"), zone))
+        assertNull(TrialNotice.at(null, at("2026-12-14T08:00"), zone))
     }
 }

@@ -1,6 +1,6 @@
 # Opens the app on a fresh install and keeps a picture of the first screen.
 # A debug build on the CI emulator takes 8 to 25 s to draw its first frame
-# (no baseline profile, software GPU), then the launch splash plays for 1.9 s.
+# (no baseline profile, software GPU), then the launch splash (Emma) plays for 1.5 s.
 appId: com.vikstudios.bovary
 ---
 - launchApp:

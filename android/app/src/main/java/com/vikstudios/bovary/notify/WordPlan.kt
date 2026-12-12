@@ -75,8 +75,4 @@ object WordPlan {
     /** The next notification to set an alarm for, or none. */
     fun next(now: Long, zone: ZoneId, perDay: Int, start: Int, end: Int): Entry? =
         plan(now, zone, perDay, start, end).firstOrNull()
-
-    /** When the trial reminder fires: the day before the trial ends, as on iOS. Null when there is none. */
-    fun trialReminder(purchasedAt: Long, trialDays: Int): Long? =
-        if (trialDays > 1) purchasedAt + (trialDays - 1) * 86_400_000L else null
 }

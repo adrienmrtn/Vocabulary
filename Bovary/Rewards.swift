@@ -190,7 +190,9 @@ struct MedalsGrid: View {
     }
 }
 
-/// Shown at each launch while the app gets ready: Emma reading, the name, a fleuron.
+/// Shown at each launch while the app gets ready: the member's icon, the name,
+/// a blue rule. The system launch screen before it is the same cream, so
+/// nothing flashes.
 struct SplashView: View {
     /// The icon the member chose, so the splash looks like what they tapped.
     @AppStorage("iconCharacter") private var character = 0
