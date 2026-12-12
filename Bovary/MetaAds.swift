@@ -1,6 +1,7 @@
 import AppTrackingTransparency
 import FacebookCore
 import Foundation
+import RevenueCat
 import UIKit
 
 /// Meta (Facebook and Instagram ads): the SDK that tells Meta which ads bring
@@ -55,8 +56,20 @@ enum MetaAds {
                 default: answer = "not_determined"
                 }
                 Analytics.track("tracking_permission", ["status": answer])
+                // With the permission, RevenueCat can now read the advertising identifier.
+                DispatchQueue.main.async { linkRevenueCat() }
             }
         }
+    }
+
+    /// Lets RevenueCat match its subscribers with Meta's ads, for its Meta Ads integration
+    /// (trials, subscriptions and renewals sent to Meta from RevenueCat's servers).
+    /// If that integration is turned on, turn off "Log in-app events automatically" in
+    /// Events Manager, or Meta counts each purchase twice (see `sendsPurchases`).
+    static func linkRevenueCat() {
+        guard isConfigured, Purchases.isConfigured else { return }
+        Purchases.shared.attribution.setFBAnonymousID(AppEvents.shared.anonymousID)
+        Purchases.shared.attribution.collectDeviceIdentifiers()
     }
 
     /// The tracking permission, for the install's row in Supabase.

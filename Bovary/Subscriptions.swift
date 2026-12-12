@@ -56,6 +56,8 @@ final class Subscriptions: ObservableObject {
         setAttributes()
         // RevenueCat resolves the Apple Search Ads campaign of each subscriber.
         Purchases.shared.attribution.enableAdServicesAttributionTokenCollection()
+        // RevenueCat links each subscriber to Meta's ads (its Meta Ads integration).
+        MetaAds.linkRevenueCat()
         Analytics.shared.subscription.appUserID = Purchases.shared.appUserID
         // A member signed in with Apple or Google is known to RevenueCat by that account.
         identify(as: Backend.shared.accountUserID)

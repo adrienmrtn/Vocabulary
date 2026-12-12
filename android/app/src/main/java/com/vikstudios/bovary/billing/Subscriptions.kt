@@ -24,6 +24,7 @@ import com.revenuecat.purchases.interfaces.UpdatedCustomerInfoListener
 import com.revenuecat.purchases.models.Period
 import com.vikstudios.bovary.BuildConfig
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.analytics.MetaAds
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
@@ -102,6 +103,8 @@ object Subscriptions {
         Purchases.configure(PurchasesConfiguration.Builder(context, BuildConfig.REVENUECAT_KEY).build())
         configured = true
         tagInstall()
+        // RevenueCat links each subscriber to Meta's ads (its Meta Ads integration).
+        MetaAds.linkRevenueCat(context)
         Purchases.sharedInstance.updatedCustomerInfoListener = UpdatedCustomerInfoListener { apply(it) }
     }
 

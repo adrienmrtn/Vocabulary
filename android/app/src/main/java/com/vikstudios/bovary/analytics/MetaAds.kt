@@ -1,11 +1,13 @@
 package com.vikstudios.bovary.analytics
 
 import android.app.Application
+import android.content.Context
 import android.os.Bundle
 import android.util.Log
 import com.facebook.FacebookSdk
 import com.facebook.appevents.AppEventsConstants
 import com.facebook.appevents.AppEventsLogger
+import com.revenuecat.purchases.Purchases
 import com.vikstudios.bovary.R
 
 /**
@@ -45,6 +47,20 @@ object MetaAds {
         } catch (error: Exception) {
             Log.w("MetaAds", "Meta's SDK did not start", error)
         }
+    }
+
+    /**
+     * Lets RevenueCat match its subscribers with Meta's ads, for its Meta Ads integration
+     * (trials, subscriptions and renewals sent to Meta from RevenueCat's servers).
+     * If that integration is turned on, turn off "Log in-app events automatically" in
+     * Events Manager, or Meta counts each purchase twice (see [SENDS_PURCHASES]).
+     */
+    fun linkRevenueCat(context: Context) {
+        if (logger == null || !Purchases.isConfigured) return
+        runCatching {
+            Purchases.sharedInstance.setFBAnonymousID(AppEventsLogger.getAnonymousAppDeviceGUID(context))
+            Purchases.sharedInstance.collectDeviceIdentifiers()
+        }.onFailure { Log.w("MetaAds", "RevenueCat did not take Meta's identifiers", it) }
     }
 
     /** The SDK reads the manifest once here; its own start-up was turned off (AutoInitEnabled). */
