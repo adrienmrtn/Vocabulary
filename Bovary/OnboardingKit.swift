@@ -100,13 +100,13 @@ struct Speech: View {
             Bubble {
                 VStack(spacing: 6) {
                     Text(title)
-                        .font(.serif(26))
+                        .font(.figtree(24, .bold))
                         .foregroundStyle(Color.ink)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
                     if let subtitle {
                         Text(subtitle)
-                            .font(.serif(17, weight: .medium))
+                            .font(.figtree(16))
                             .foregroundStyle(Color.muted)
                             .multilineTextAlignment(.center)
                             .fixedSize(horizontal: false, vertical: true)
@@ -117,6 +117,38 @@ struct Speech: View {
             .rise(0.08)
         }
         .frame(maxWidth: .infinity)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
+    }
+}
+
+/// The heading of a question page: a large title on the leading side and a
+/// quieter line under it, with a small illustration above when there is one.
+struct PageHeader: View {
+    let title: String
+    var subtitle: String? = nil
+    var art: String? = nil
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if let art {
+                FloatingArt(name: art, size: 88)
+                    .padding(.bottom, 4)
+            }
+            Text(title)
+                .font(.figtree(28, .bold))
+                .foregroundStyle(Color.ink)
+                .fixedSize(horizontal: false, vertical: true)
+            if let subtitle {
+                Text(subtitle)
+                    .font(.figtree(17))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .multilineTextAlignment(.leading)
+        .rise(0.05)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(.isHeader)
     }
@@ -148,7 +180,7 @@ struct OnboardingFooter: View {
             PrimaryButton(title: cta, enabled: enabled, haptic: false, action: action)
             if let footnote {
                 Text(footnote)
-                    .font(.system(size: 13))
+                    .font(.figtree(13))
                     .foregroundStyle(Color.muted)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
@@ -171,6 +203,9 @@ struct OnboardingPage<Content: View>: View {
     /// An illustration drawn in Bovary's place above the title.
     var art: String? = nil
     var centered: Bool = false
+    /// Bovary says the title, in a bubble under her. Otherwise the title is
+    /// a plain heading on the leading side, as on the question pages.
+    var spoken: Bool = false
     let cta: String
     var enabled: Bool = true
     var footnote: String? = nil
@@ -183,7 +218,11 @@ struct OnboardingPage<Content: View>: View {
                 ScrollView {
                     VStack(spacing: 20) {
                         if let title {
-                            Speech(title: title, subtitle: subtitle, mascot: mascot, art: art)
+                            if spoken {
+                                Speech(title: title, subtitle: subtitle, mascot: mascot, art: art)
+                            } else {
+                                PageHeader(title: title, subtitle: subtitle, art: art)
+                            }
                         }
                         content()
                     }

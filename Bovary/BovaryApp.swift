@@ -168,6 +168,10 @@ struct MainTabView: View {
                     if let idiom = ExpressionCatalog.all.dropFirst().first {
                         ExpressionStoryView(item: idiom, openAll: true)
                     }
+                case "trialgift": TrialFlow(onFinish: {}, start: .gift)
+                case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
+                case "trialtimeline": TrialFlow(onFinish: {}, start: .timeline)
+                case "trialpaywall", "trialexit": TrialFlow(onFinish: {}, start: .paywall)
                 default: EmptyView()
                 }
             }

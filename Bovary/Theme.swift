@@ -27,8 +27,12 @@ enum Fonts {
     static let bold = "Alegreya-Bold"
     static let medium = "Alegreya-Medium"
 
+    /// Figtree, the sans serif of the pages and buttons. Letters it lacks
+    /// (Greek, Cyrillic, Hebrew, Arabic, Japanese) come from the system font.
+    static let sans = ["Figtree_400Regular", "Figtree_500Medium", "Figtree_600SemiBold", "Figtree_700Bold"]
+
     static func register() {
-        for file in [bold, medium] {
+        for file in [bold, medium] + sans {
             guard let url = Bundle.main.url(forResource: file, withExtension: "ttf") else { continue }
             CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
         }
@@ -46,6 +50,18 @@ enum Fonts {
 }
 
 extension Font {
+    /// Figtree, for the interface: titles of pages, explanations, buttons.
+    static func figtree(_ size: CGFloat, _ weight: Font.Weight = .regular) -> Font {
+        let name: String
+        switch weight {
+        case .bold, .heavy, .black: name = "Figtree-Bold"
+        case .semibold: name = "Figtree-SemiBold"
+        case .medium: name = "Figtree-Medium"
+        default: name = "Figtree-Regular"
+        }
+        return .custom(name, size: size)
+    }
+
     /// Alegreya Bold for titles and words, Alegreya Medium for anything lighter.
     static func serif(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
         .custom(weight == .bold ? Fonts.bold : Fonts.medium, size: size)
@@ -130,7 +146,7 @@ struct PrimaryButton: View {
             action()
         } label: {
             Text(tr(title))
-                .font(.system(size: 18, weight: .semibold))
+                .font(.figtree(18, .bold))
                 .foregroundStyle(.white)
                 .frame(maxWidth: .infinity)
                 .frame(height: 60)
@@ -169,14 +185,14 @@ struct ChoicePill<Trailing: View>: View {
             // A button centres the lines of its label unless told otherwise.
             VStack(alignment: .leading, spacing: 2) {
                 Text(text)
-                    .font(.system(size: 16, weight: hint == nil ? .medium : .semibold))
+                    .font(.figtree(17, hint == nil ? .medium : .semibold))
                     .multilineTextAlignment(.leading)
                     .lineLimit(3)
                     .minimumScaleFactor(0.85)
                     .fixedSize(horizontal: false, vertical: true)
                 if let hint {
                     Text(hint)
-                        .font(.system(size: 14))
+                        .font(.figtree(14))
                         .foregroundStyle(Color.muted)
                         .multilineTextAlignment(.leading)
                         .lineLimit(2)
