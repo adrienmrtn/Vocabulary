@@ -35,7 +35,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.CreditCard
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.LockOpen
-import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.HourglassBottom
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.material3.AlertDialog
@@ -72,7 +72,6 @@ import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Links
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
-import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.CardLabel
@@ -195,7 +194,6 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
                     result["trial"] = trial != null
                     Analytics.track("purchase_completed", result)
                     Analytics.flush()
-                    if (trial != null) Notifications.scheduleTrialReminder(context, trial)
                     Haptics.success()
                     onContinue()
                 }
@@ -323,8 +321,8 @@ private fun TrialPage(plan: Package, days: Int, phase: Int) {
     Column(Modifier.fillMaxWidth().card(24.dp).padding(18.dp).reveal(phase >= 1)) {
         TimelineRow(Icons.Filled.LockOpen, tr("Today"), "You unlock every topic",
             "All ten, in your feed, your lists and your games.", false, Modifier.reveal(phase >= 2))
-        TimelineRow(Icons.Filled.Notifications, if (days - 1 <= 1) tr("Tomorrow") else tr("In %@ days", "${days - 1}"),
-            "We send you a reminder", "A notification the day before your trial ends.", false, Modifier.reveal(phase >= 3))
+        TimelineRow(Icons.Filled.HourglassBottom, if (days - 1 <= 1) tr("Tomorrow") else tr("In %@ days", "${days - 1}"),
+            "We remind you in the app", "A message in the app the day before your trial ends.", false, Modifier.reveal(phase >= 3))
         TimelineRow(Icons.Filled.CreditCard, tr("In %@ days", "$days"), "Your subscription starts",
             tr("You're charged %@ for the year, unless you cancel before.", plan.price), true, Modifier.reveal(phase >= 4))
     }

@@ -71,6 +71,14 @@ enum OnboardingStep {
         "Never": "Or I no longer notice them"
     ]
 
+    /// The illustration drawn in Bovary's place on some questions, by question.
+    static let art: [String: String] = [
+        AcquisitionSource.question: "onb_letter",
+        "What drives your curiosity?": "onb_lamp",
+        "What's your vocabulary level?": "onb_bookmark",
+        "How would you describe your vocabulary?": "onb_typewriter"
+    ]
+
     /// The page's name in the analytics: the question for a question, the title for a message.
     var analyticsName: String {
         switch self {
@@ -112,11 +120,13 @@ enum OnboardingStep {
     static let flow: [OnboardingStep] = [
         .welcome,
         .language,
-        .message(image: nil, title: "You've come to the right place.",
+        .message(image: "onb_book", title: "You've come to the right place.",
                  subtitle: "A few questions to choose your words, then we begin.", cta: "Continue"),
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"],
                 subtitle: "So I pick words that speak to you."),
         .single("Which option represents you best?", ["Female", "Male", "Other", "Prefer not to say"]),
+        // Where the member heard of Bovary: the split of the installs by channel (see AcquisitionSource).
+        .single(AcquisitionSource.question, AcquisitionSource.options, subtitle: AcquisitionSource.subtitle),
         .name,
         .hello,
         .weeklyGoal,
@@ -131,6 +141,8 @@ enum OnboardingStep {
         .notifications,
         .icon,
         .theme,
+        .message(image: "onb_library", title: "Let's fill your shelves.",
+                 subtitle: "Tell me what you like, I'll choose your words from there.", cta: "Continue"),
         // The names of real topics: the feed starts with the ones chosen here.
         .multi("Which topics are you interested in?",
                ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"]),
@@ -178,7 +190,8 @@ struct OnboardingView: View {
     @State private var weekly = WeeklyGoal.current
     /// When the page last changed: two taps in a row must not skip a page.
     @State private var lastMove = Date.distantPast
-    /// The app's icon and name, shown for a moment the first time the app opens.
+    /// True while the launch splash (SplashView, drawn by RootView) is on screen:
+    /// the first page waits for it to lift, so it makes its entrance in view.
     @State private var launching = true
     /// When the onboarding and the page on screen began, for the time spent on each.
     @State private var startedAt = Date()
@@ -371,6 +384,12 @@ struct OnboardingView: View {
             if !chosen.isEmpty {
                 UserStore.shared.setOnboarding(key, answers: chosen)
                 logAnswer(key, chosen, extra: ["multiple": multiple, "options": options.count])
+                if key == AcquisitionSource.question, let answer = chosen.first {
+                    AcquisitionSource.record(answer)
+                    // Asked here, once the member has told where they come from: Meta can then
+                    // credit the ad that brought them.
+                    MetaAds.requestTracking()
+                }
             }
         case .name:
             if validName {
@@ -412,7 +431,7 @@ struct OnboardingView: View {
         case .language:
             LanguagePage(next: next)
         case let .choice(_, title, subtitle, options, multiple, noneOption):
-            ChoicePage(title: title, subtitle: subtitle,
+            ChoicePage(title: title, subtitle: subtitle, art: OnboardingStep.art[title],
                        options: options + (noneOption.map { [$0] } ?? []), multiple: multiple,
                        exclusiveLast: noneOption != nil, selection: selection(for: index), next: next)
         case let .message(image, title, subtitle, cta):
@@ -542,6 +561,8 @@ struct OnboardingView: View {
 private struct ChoicePage: View {
     let title: String
     let subtitle: String?
+    /// An illustration in Bovary's place, or nil for Bovary.
+    let art: String?
     let options: [String]
     let multiple: Bool
     /// The last option means "none of the above": choosing it clears the others.
@@ -550,7 +571,7 @@ private struct ChoicePage: View {
     let next: () -> Void
 
     var body: some View {
-        OnboardingPage(title: tr(title), subtitle: subtitle.map { tr($0) }, mascot: 64,
+        OnboardingPage(title: tr(title), subtitle: subtitle.map { tr($0) }, mascot: 64, art: art,
                        cta: "Continue", enabled: !selection.isEmpty, next: next) {
             VStack(spacing: 10) {
                 ForEach(options.indices, id: \.self) { index in
@@ -580,6 +601,7 @@ private struct ChoicePage: View {
             }
         } label: {
             ChoicePill(text: tr(options[index]), hint: OnboardingStep.hints[options[index]].map { tr($0) },
+                       emoji: AcquisitionSource.emojis[options[index]],
                        fill: on ? Color.blueTint : Color.white,
                        stroke: on ? Color.brandBlue : Color.line, strokeWidth: on ? 2 : 1.5) {
                 ChoiceMark(on: on, multiple: multiple)

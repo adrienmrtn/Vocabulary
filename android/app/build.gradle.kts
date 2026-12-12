@@ -40,6 +40,10 @@ android {
         // Public values, meant to ship in the app.
         buildConfigField("String", "REVENUECAT_KEY", "\"${setting("REVENUECAT_ANDROID_KEY", "goog_fWGYUIBstRyMnTeMorKpRfgpdGE")}\"")
         buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"${setting("GOOGLE_WEB_CLIENT_ID")}\"")
+        // Meta (MetaAds.kt): the app's identifiers, from developers.facebook.com (App settings > Basic,
+        // and > Advanced for the client token). Public values; left empty, the SDK stays off.
+        resValue("string", "facebook_app_id", setting("META_APP_ID"))
+        resValue("string", "facebook_client_token", setting("META_CLIENT_TOKEN"))
     }
 
     signingConfigs {
@@ -73,6 +77,8 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+        // The Meta identifiers are string resources (resValue above).
+        resValues = true
     }
 
     testOptions {
@@ -217,6 +223,7 @@ dependencies {
     implementation(libs.credentials.play)
     implementation(libs.googleid)
     implementation(libs.play.review)
+    implementation(libs.facebook.core)
 
     testImplementation(libs.junit)
     testImplementation(libs.coroutines.test)

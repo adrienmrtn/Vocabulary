@@ -157,7 +157,11 @@ fun WordsView() {
             // A new filter is a new feed, read from its first word.
             key(loaded) { Feed(words, theme) }
         }
-        TopBar(theme, filterId)
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            TopBar(theme, filterId)
+            // The day before the free trial ends, and on its last day.
+            TrialEndingBanner(Modifier.padding(horizontal = 16.dp))
+        }
     }
 }
 

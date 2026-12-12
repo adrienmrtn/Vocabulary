@@ -296,6 +296,8 @@ final class Analytics {
     }
 
     private func record(_ name: String, _ props: [String: Any?]) {
+        // The few events that matter to the ads also go to Meta (see MetaAds.forward).
+        MetaAds.forward(name, props)
         var details: [String: Value] = [:]
         for (key, value) in props {
             let converted = Value.from(value)
@@ -468,7 +470,10 @@ final class Analytics {
             "custom_words_count": state.customWords.count,
             "history_count": state.history.count,
             "known_words": ReviewStore.shared.allBoxes.values.filter { $0 >= 5 }.count,
-            "streak": UserStore.shared.streak
+            "streak": UserStore.shared.streak,
+            // Where the member says they heard of Bovary, and whether Meta may follow the install.
+            "acquisition_source": AcquisitionSource.current,
+            "tracking_status": MetaAds.trackingStatus
         ]
         context["device"] = Value.object([
             "platform": .string("ios"),

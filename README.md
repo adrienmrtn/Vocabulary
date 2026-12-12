@@ -247,7 +247,10 @@ an app update:
   again, and the crown on the home page counts the time down and opens it.
   After that the crown opens the regular offer, and the 24 hours never start
   again;
-- a trial purchase schedules a local notification for the day before it ends;
+- no notification announces the end of a trial: the day before it ends, and on
+  its last day, a card at the top of the Words page says so ("Your free trial
+  ends tomorrow"), with Manage opening the store's subscriptions; the cross
+  hides it until the next day;
 - every plan unlocks the entitlement `premium`.
 
 RevenueCat's public iOS key is in `Subscriptions.apiKey`. The current offering
@@ -291,10 +294,13 @@ appstore).
 | `feed_filter_changed`, `theme_changed`, `icon_style_changed`, `app_icon_applied`, `widget_color_changed`, `voice_changed`, `widgets_changed` | | the new value (`filter`, `theme`, `character`/`background`, `icon`, `color`, `voice`, `widgets`), and `before` |
 | `game_started`, `game_answer`, `game_finished`, `game_abandoned` | | `mode`, `topic`, `kind`, `lemma`, `correct`, `ms` to answer, `correct_count`, `best`, `new_best`, `seconds` |
 | `paywall_viewed`, `paywall_closed`, `paywall_dismissed` | | `source` (onboarding, home_crown, feed_options, banner, topic_lock, locked_topic), `paywall` (main, or discount: the lower price with its 24-hour countdown), product, price, trial |
+| `trial_banner_viewed`, `trial_banner_manage`, `trial_banner_closed` | the card announcing the end of the free trial, on the Words page | `when` (tomorrow, today) |
 | `premium_crown_tapped` | the crown on the home page | `counting` (the discount countdown is running) |
 | `purchase_started/completed/cancelled/failed`, `restore_started/finished` | | the same, with `trial`, `reason`, `found`; a restore from Settings has `source` settings |
 | `premium_status_changed` | RevenueCat reports another status | `status`, `before`, `product`, `expires_at`, `will_renew` |
 | `account_sign_in_started`, `account_connected`, `account_failed`, `account_sign_in_cancelled`, `account_skipped`, `account_signed_out`, `account_deleted` | `account_deleted`: Delete account or Delete my data, once the server has erased it | `provider` (apple, google; none for an anonymous member), `error` |
+| `acquisition_source` | the answer to "How did you hear about Bovary?" (onboarding, after the gender) | `source` (instagram, facebook, tiktok, youtube, store, google, word_of_mouth, press, other), `answer` |
+| `tracking_permission` | the answer to Apple's tracking prompt, asked right after that question (iOS) | `status` (authorized, denied, restricted, not_determined) |
 | `rating_prompt_requested`, `rating_prompt_result` | Apple's rating prompt, asked on arriving in the app and once more after a few days | `screen` (main), `stage` (1 or 2), `shown` |
 
 The install description carries `platform` (`ios`), at the top level and in
@@ -331,10 +337,57 @@ Two Edge Functions complete it, both deployed with JWT verification off:
   until Apple answers; the campaign, ad group and keyword land in
   `installs.attribution`.
 
+### Where the members come from
+
+The onboarding asks "How did you hear about Bovary?" (`AcquisitionSource.swift`,
+`AcquisitionSource.kt`), with the same answers on both apps (App Store on iOS,
+Google Play on Android). The answer goes to `onboarding_answers` like the others,
+and `supabase/migrations/20261211120000_acquisition_source.sql` copies it onto
+the install (`installs.acquisition_source`, a short name the same in every
+language). To read the split:
+
+```sql
+select * from acquisition_breakdown;            -- per channel and platform: share, trials, payers, revenue
+select * from acquisition_daily where day > current_date - 30;
+```
+
+The same migration fills `installs.platform` from `device.platform` (it stayed
+`ios` for Android installs before) and `installs.tracking_status`.
+
+### Meta ads
+
+`MetaAds.swift` and `MetaAds.kt` hold Meta's SDK (Facebook and Instagram ads).
+It counts installs and app launches on its own, and `MetaAds.forward` passes on
+a few of the events above under Meta's standard names, which the campaigns can
+optimise for:
+
+| App event | Meta event |
+| --- | --- |
+| `onboarding_completed` | `fb_mobile_complete_registration` |
+| `account_connected` | `AccountConnected` (custom) |
+| `paywall_viewed` | `fb_mobile_content_view` (content type paywall) |
+| `purchase_started` | `fb_mobile_initiated_checkout`, with the price |
+| `level_finished` (passed, first time) | `fb_mobile_level_achieved` |
+| `acquisition_source` | `AcquisitionSource` (custom), with `source` |
+
+The app's Meta identifiers are `META_APP_ID` and `META_CLIENT_TOKEN`: in
+`project.yml` (and the Xcode project) for iOS, and in `android/gradle.properties`
+for Android. Emptied, the SDK stays off. On iOS, the
+tracking prompt (App Tracking Transparency) is asked once, right after "How did
+you hear about Bovary?"; Meta's SKAdNetwork ids are in `BovaryInfo.plist`.
+Trials, subscriptions and purchases are logged by Meta's SDK itself
+("Log in-app events automatically", on in Events Manager), so the app does not
+send them again (`sendsPurchases`, `SENDS_PURCHASES`: false). Switch those on
+only if that automatic logging is off, and do not also turn on RevenueCat's
+Meta integration, or Meta counts each trial twice. The tracking prompt is only
+shown once the Meta identifiers are set.
+
 The App Store privacy answers must cover this: usage data, identifiers (the
 install id and the identifier for vendor), purchases, coarse location (region
 and time zone) and the first name, linked to the member when they have an
-account, and not used to track them across other companies' apps.
+account. With Meta's SDK, the device's advertising identifier and the events
+listed under Meta ads are used for tracking (App Store: "Data used to track
+you"; Play Console: the advertising id in Data safety and App content).
 
 ## App Store screenshots
 

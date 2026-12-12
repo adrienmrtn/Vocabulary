@@ -256,6 +256,8 @@ object Analytics {
 
     /** Records an event. Details are plain values: text, numbers, yes or no, lists of texts, dates. */
     fun track(name: String, props: Map<String, Any?> = emptyMap()) {
+        // The few events that matter to the ads also go to Meta (see MetaAds.forward).
+        MetaAds.forward(name, props)
         val saved = queue ?: return
         if (!AnalyticsJson.NAME.matches(name)) return
         val event = AnalyticsJson.event(
@@ -370,6 +372,8 @@ object Analytics {
             "history_count" to state.history.size,
             "known_words" to ReviewStore.allBoxes.values.count { it >= 5 },
             "streak" to UserStore.streak,
+            // Where the member says they heard of Bovary.
+            "acquisition_source" to AcquisitionSource.current,
         )
         val device = if (context == null) emptyMap() else deviceDetails(context)
         return AnalyticsJson.install(fields, device)

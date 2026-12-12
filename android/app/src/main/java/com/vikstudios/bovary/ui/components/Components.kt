@@ -85,6 +85,8 @@ object OnboardingLayout {
     val bottom = 12.dp
     /** The space kept under the scrolling part, above the button. */
     val gap = 20.dp
+    /** The illustration that stands in for Bovary on some questions. */
+    val art = 112.dp
 }
 
 // Motion (Motion.swift)
@@ -354,10 +356,17 @@ fun Bubble(modifier: Modifier = Modifier, pointer: Boolean = true, content: @Com
 
 /** Bovary and what she says: a title in serif, and a quieter line under it. Both already translated. */
 @Composable
-fun Speech(title: String, subtitle: String? = null, mascot: Dp = 72.dp, modifier: Modifier = Modifier) {
+fun Speech(
+    title: String,
+    subtitle: String? = null,
+    mascot: Dp = 72.dp,
+    modifier: Modifier = Modifier,
+    /** An illustration drawn in Bovary's place, for the pages about books and words. */
+    art: String? = null,
+) {
     Column(modifier.fillMaxWidth().semantics(mergeDescendants = true) { heading() },
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        Mascot(mascot)
+        if (art != null) FloatingArt(art, OnboardingLayout.art) else Mascot(mascot)
         Bubble(Modifier.padding(horizontal = 10.dp).rise(0.08)) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(title, style = serif(26), color = Palette.ink, textAlign = TextAlign.Center)
@@ -415,6 +424,8 @@ fun OnboardingPage(
     mascot: Dp = 72.dp,
     centered: Boolean = false,
     enabled: Boolean = true,
+    /** An illustration drawn in Bovary's place above the title. */
+    art: String? = null,
     footnote: String? = null,
     secondary: String? = null,
     onSecondary: () -> Unit = {},
@@ -434,7 +445,7 @@ fun OnboardingPage(
                 verticalArrangement = if (centered) Arrangement.spacedBy(20.dp, Alignment.CenterVertically)
                 else Arrangement.spacedBy(20.dp),
             ) {
-                if (title != null) Speech(title, subtitle, mascot)
+                if (title != null) Speech(title, subtitle, mascot, art = art)
                 content()
             }
         }
