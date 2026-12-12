@@ -321,7 +321,7 @@ struct HelloPage: View {
     @State private var finished = false
 
     private let name = UserStore.shared.state.displayName
-    private let words = split(tr("Every day, I teach you new words, so that you grow more eloquent and truly understand your language."))
+    private let words = split(tr("Every day, a few new words to speak better and understand your language."))
 
     private var greeting: String {
         name.isEmpty ? tr("Delighted. I'm Bovary.") : tr("Delighted, %@. I'm Bovary.", name)
@@ -390,7 +390,7 @@ struct YearPage: View {
 
     var body: some View {
         OnboardingPage(title: tr("With me, in a year..."), subtitle: tr("At your own pace, never forced."),
-                       mascot: 64, cta: "Continue", next: next) {
+                       mascot: 64, spoken: true, cta: "Continue", next: next) {
             VStack(spacing: 12) {
                 row("This week", weekly)
                     .reveal(phase >= 1)
@@ -838,7 +838,7 @@ struct WidgetPage: View {
         VStack(spacing: 0) {
             Text(tr(lockScreen
                  ? "Your word of the day, right on your Lock Screen"
-                 : "With widgets, you learn words without even opening the app"))
+                 : "Learn new words without even opening the app"))
                 .font(.serif(26))
                 .multilineTextAlignment(.center)
                 .lineLimit(4)
@@ -1125,7 +1125,7 @@ struct RemindersPage: View {
     var body: some View {
         OnboardingPage(title: tr("Get words throughout the day"), subtitle: tr("Only words, never ads."),
                        mascot: 60, cta: "Allow and Save",
-                       footnote: tr("No strings attached: you can change this anytime."),
+                       footnote: tr("You can change this anytime."),
                        next: { Notifications.requestPermission(then: next) }) {
             VStack(spacing: 14) {
                 banner
@@ -1570,7 +1570,7 @@ struct BenefitsPage: View {
     @State private var shown = 0
     @State private var finished = false
 
-    private let title = split(tr("Thanks to Bovary, you will be able to"))
+    private let title = split(tr("With Bovary, you'll"))
     private let benefits: [(symbol: String, words: [String])] = [
         ("sparkles", split(tr("Think more clearly"))),
         ("globe", split(tr("Understand your culture better"))),
@@ -1670,9 +1670,9 @@ struct ManifestoPage: View {
         self.next = next
         lead = part == 0
         let texts = lead
-            ? ["Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought."]
+            ? ["Vocabulary is the most useful thing you can learn, and the simplest. Yet hardly anyone works on it."]
             : ["That's why we built Bovary, named after one of the most iconic novels of all time.",
-               "We want to help you grow closer to your language, as if you were playing a game."]
+               "We want you to fall for your language again, like a game."]
         paragraphs = texts.map { split(tr($0)) }
     }
 
@@ -1736,225 +1736,6 @@ struct ManifestoPage: View {
     }
 }
 
-// MARK: - The gift
-
-/// A present that opens quickly. Once it is open, what it holds is written
-/// out one word at a time, then the page waits for a tap.
-struct GiftPage: View {
-    let next: () -> Void
-    @State private var open = 0.0
-    @State private var wobble = false
-    @State private var opened = false
-    @State private var shown = 0
-    @State private var finished = false
-
-    private let ribbon = Color(hex: 0xFFD84A)
-    private let words = tr("We're giving you full access to Bovary, free for 3 days.")
-        .split(separator: " ").map(String.init)
-
-    private var sentence: Text {
-        words.enumerated().reduce(Text(verbatim: "")) { text, item in
-            text + Text(item.element + " ").foregroundColor(Color.ink.opacity(item.offset < shown ? 1 : 0))
-        }
-    }
-
-    var body: some View {
-        VStack(spacing: 0) {
-            ZStack {
-                Text(tr("We have a gift for you"))
-                    .opacity(opened ? 0 : 1)
-                sentence
-                    .opacity(opened ? 1 : 0)
-                    .accessibilityLabel(words.joined(separator: " "))
-            }
-            .font(.serif(30))
-            .multilineTextAlignment(.center)
-            .minimumScaleFactor(0.8)
-            .padding(.horizontal, 8)
-            .padding(.top, OnboardingLayout.top + 14)
-            .frame(height: 176, alignment: .top)
-            Spacer(minLength: 12)
-            ZStack {
-                Circle()
-                    .fill(RadialGradient(colors: [ribbon.opacity(0.85), ribbon.opacity(0)],
-                                         center: .center, startRadius: 0, endRadius: 160))
-                    .frame(width: 320, height: 320)
-                    .scaleEffect(0.5 + 0.6 * open)
-                    .opacity(open)
-                    .offset(y: -30)
-                ForEach(0..<8, id: \.self) { index in
-                    let angle = Double(index) / 8 * 2 * Double.pi
-                    let across: Double = cos(angle) * 130 * open
-                    let up: Double = -50 + sin(angle) * 110 * open - 30 * open
-                    Image(systemName: "sparkle")
-                        .font(.system(size: CGFloat(14 + (index % 3) * 7)))
-                        .foregroundStyle(ribbon)
-                        .offset(x: across, y: up)
-                        .opacity(open)
-                        .scaleEffect(0.3 + 0.7 * open)
-                }
-                VStack(spacing: 0) {
-                    ZStack(alignment: .top) {
-                        RoundedRectangle(cornerRadius: 10, style: .continuous)
-                            .fill(Color(hex: 0x0848CC))
-                            .frame(width: 196, height: 46)
-                            .overlay(Rectangle().fill(ribbon).frame(width: 30))
-                        HStack(spacing: -6) {
-                            Ellipse().fill(ribbon).frame(width: 46, height: 30).rotationEffect(.degrees(-24))
-                            Ellipse().fill(ribbon).frame(width: 46, height: 30).rotationEffect(.degrees(24))
-                        }
-                        .offset(y: -22)
-                    }
-                    .offset(y: -96 * open)
-                    .rotationEffect(.degrees(-18 * open), anchor: .bottomLeading)
-                    RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .fill(Color.brandBlue)
-                        .frame(width: 172, height: 132)
-                        .overlay(Rectangle().fill(ribbon).frame(width: 30))
-                }
-                .rotationEffect(.degrees(open > 0 ? 0 : (wobble ? 3 : -3)), anchor: .bottom)
-            }
-            .frame(height: 300)
-            .accessibilityHidden(true)
-            Text(tr("We really want you to try Bovary for free."))
-                .font(.serif(20, weight: .medium))
-                .foregroundStyle(Color.muted)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 12)
-                .reveal(finished)
-            Spacer(minLength: 12)
-            TapToContinue(shown: finished, action: next)
-        }
-        .padding(.horizontal, OnboardingLayout.side)
-        .padding(.bottom, OnboardingLayout.bottom)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .contentShape(Rectangle())
-        .onTapGesture {
-            if finished { next() }
-        }
-        .task {
-            withAnimation(.easeInOut(duration: 0.12).repeatCount(5, autoreverses: true)) {
-                wobble = true
-            }
-            guard await pause(0.7) else { return }
-            Haptics.success()
-            withAnimation(.spring(response: 0.7, dampingFraction: 0.62)) {
-                open = 1
-            }
-            guard await pause(0.6) else { return }
-            withAnimation(.easeInOut(duration: 0.3)) {
-                opened = true
-            }
-            for index in words.indices {
-                withAnimation(.easeOut(duration: 0.25)) {
-                    shown = index + 1
-                }
-                guard await pause(0.16) else { return }
-            }
-            guard await pause(0.3) else { return }
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
-                finished = true
-            }
-        }
-    }
-}
-
-// MARK: - The reminder promise
-
-/// The promise that goes with the trial: Bovary says it, one word at a time,
-/// then the card that will say it in the app is shown, and the way out under it.
-struct ReminderPage: View {
-    let next: () -> Void
-    @State private var shown = 0
-    @State private var finished = false
-
-    private let words = tr("We'll remind you in the app 1 day before your free trial ends.")
-        .split(separator: " ").map(String.init)
-
-    var body: some View {
-        OnboardingPage(centered: true, cta: "Continue", next: next) {
-            VStack(spacing: 18) {
-                Mascot(size: 96)
-                Bubble {
-                    VStack(spacing: 8) {
-                        written(words, shown: shown)
-                            .font(.serif(25))
-                            .multilineTextAlignment(.center)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .accessibilityLabel(words.joined(separator: " "))
-                        Text(tr("So you can try the app with complete peace of mind."))
-                            .font(.serif(18, weight: .medium))
-                            .foregroundStyle(Color.muted)
-                            .multilineTextAlignment(.center)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .reveal(finished)
-                    }
-                }
-                .rise(0.2)
-                // The card, as it will appear at the top of the home page.
-                HStack(spacing: 12) {
-                    Image(systemName: "hourglass")
-                        .font(.system(size: 16, weight: .semibold))
-                        .foregroundStyle(.white)
-                        .frame(width: 40, height: 40)
-                        .background(Circle().fill(Color.brandBlue))
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(verbatim: "Bovary")
-                            .font(.system(size: 13, weight: .semibold))
-                            .foregroundStyle(Color.muted)
-                        Text(tr("Your free trial ends tomorrow"))
-                            .font(.system(size: 15, weight: .semibold))
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    Spacer(minLength: 0)
-                }
-                .padding(14)
-                .frame(maxWidth: .infinity)
-                .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white))
-                .shadow(color: Color.ink.opacity(0.1), radius: 12, y: 6)
-                .reveal(finished)
-                .accessibilityHidden(true)
-                HStack(spacing: 8) {
-                    Image(systemName: "checkmark.seal.fill")
-                        .foregroundStyle(Color.brandBlue)
-                    Text(tr("No commitment. Cancel anytime."))
-                        .font(.system(size: 15, weight: .semibold))
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .padding(.horizontal, 16)
-                .padding(.vertical, 10)
-                .background(Capsule().fill(Color.blueTint))
-                .frame(maxWidth: .infinity)
-                .reveal(finished)
-            }
-        }
-        .contentShape(Rectangle())
-        .onTapGesture {
-            guard !finished else { return }
-            withAnimation(.easeOut(duration: 0.3)) {
-                shown = words.count
-                finished = true
-            }
-        }
-        .task {
-            guard await pause(0.8) else { return }
-            for index in words.indices where !finished {
-                withAnimation(.easeOut(duration: 0.25)) {
-                    shown = index + 1
-                }
-                guard await pause(0.14) else { return }
-            }
-            guard await pause(0.3) else { return }
-            if !finished { Haptics.success() }
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
-                finished = true
-            }
-        }
-    }
-}
-
 // MARK: - Other languages
 
 /// Bovary teaches every language of the app: the flags arrive one by one,
@@ -1967,8 +1748,8 @@ struct LanguagesPage: View {
 
     var body: some View {
         OnboardingPage(title: tr("I can teach you the languages you're learning, too."),
-                       subtitle: tr("English, Spanish, Italian, German... Switch language whenever you like, in your settings, and enrich your foreign languages as well."),
-                       mascot: 64, cta: "Continue", next: next) {
+                       subtitle: tr("English, Spanish, Italian, German… Switch anytime in your settings."),
+                       mascot: 64, spoken: true, cta: "Continue", next: next) {
             LazyVGrid(columns: columns, spacing: 12) {
                 ForEach(Array(languages.enumerated()), id: \.element) { item in
                     let current = item.element == Translations.language

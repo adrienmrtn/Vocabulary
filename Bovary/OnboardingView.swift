@@ -24,7 +24,6 @@ enum OnboardingStep {
     case notifications
     case icon
     case theme
-    case offer
     case widgets
     /// The widget's colour, and how to put it on the Home Screen.
     case widgetColor
@@ -36,8 +35,9 @@ enum OnboardingStep {
     case benefits
     /// In two pages: the conviction first, then the name and the promise.
     case manifesto(part: Int)
-    case gift
-    case reminder
+    /// The end: the gift of the free trial, the reminder promised, how the
+    /// trial goes, then the offer (TrialFlow).
+    case trial
     case splash
     case loading
     case profile
@@ -95,15 +95,13 @@ enum OnboardingStep {
         case .notifications: return "notifications"
         case .icon: return "icon"
         case .theme: return "theme"
-        case .offer: return "offer"
         case .widgets: return "widgets"
         case .widgetColor: return "widget_color"
         case .growth: return "growth"
         case .languages: return "languages"
         case .benefits: return "benefits"
         case let .manifesto(part): return "manifesto_\(part + 1)"
-        case .gift: return "gift"
-        case .reminder: return "trial_reminder"
+        case .trial: return "trial"
         case .splash: return "splash"
         case .loading: return "loading"
         case .profile: return "profile"
@@ -121,7 +119,7 @@ enum OnboardingStep {
         .welcome,
         .language,
         .message(image: "onb_book", title: "You've come to the right place.",
-                 subtitle: "A few questions to choose your words, then we begin.", cta: "Continue"),
+                 subtitle: "A few questions, then we start.", cta: "Continue"),
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"],
                 subtitle: "So I pick words that speak to you."),
         .single("Which option represents you best?", ["Female", "Male", "Other", "Prefer not to say"]),
@@ -133,7 +131,7 @@ enum OnboardingStep {
         .yearly,
         .daily,
         .streak,
-        .multi("What would help make learning a daily habit?",
+        .multi("What would help you keep it up?",
                ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
                 "Personalized quizzes and games"]),
         .widgets,
@@ -142,7 +140,7 @@ enum OnboardingStep {
         .icon,
         .theme,
         .message(image: "onb_library", title: "Let's fill your shelves.",
-                 subtitle: "Tell me what you like, I'll choose your words from there.", cta: "Continue"),
+                 subtitle: "Tell me what you like, I'll pick your words.", cta: "Continue"),
         // The names of real topics: the feed starts with the ones chosen here.
         .multi("Which topics are you interested in?",
                ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"]),
@@ -172,9 +170,7 @@ enum OnboardingStep {
         .benefits,
         .manifesto(part: 0),
         .manifesto(part: 1),
-        .gift,
-        .reminder,
-        .offer,
+        .trial,
         .splash
     ]
 }
@@ -190,6 +186,8 @@ struct OnboardingView: View {
     @State private var weekly = WeeklyGoal.current
     /// When the page last changed: two taps in a row must not skip a page.
     @State private var lastMove = Date.distantPast
+    /// Which way the last move went: pages glide in from that side.
+    @State private var forward = true
     /// True while the launch splash (SplashView, drawn by RootView) is on screen:
     /// the first page waits for it to lift, so it makes its entrance in view.
     @State private var launching = true
@@ -216,9 +214,10 @@ struct OnboardingView: View {
                             // The page that leaves is gone before the next one rises, so two
                             // titles are never read through each other.
                             .transition(.asymmetric(
-                                insertion: .opacity.combined(with: .offset(x: 0, y: 14))
-                                    .animation(.easeOut(duration: 0.32).delay(0.12)),
-                                removal: .opacity.animation(.easeIn(duration: 0.14))
+                                insertion: .opacity.combined(with: .offset(x: forward ? 48 : -48))
+                                    .animation(.spring(response: 0.42, dampingFraction: 0.9).delay(0.1)),
+                                removal: .opacity.combined(with: .offset(x: forward ? -32 : 32))
+                                    .animation(.easeIn(duration: 0.18))
                             ))
                     }
                 }
@@ -243,7 +242,7 @@ struct OnboardingView: View {
     }
 
     private var isOffer: Bool {
-        if case .offer = steps[index] { return true }
+        if case .trial = steps[index] { return true }
         return false
     }
 
@@ -295,20 +294,14 @@ struct OnboardingView: View {
         }
     }
 
-    /// The gift and the reminder promise three free days. They are shown
-    /// only when that is exactly what the member is about to be offered.
-    private func skipped(_ step: OnboardingStep) -> Bool {
-        switch step {
-        case .gift, .reminder:
-            return Subscriptions.shared.trialDays != 3
-        default:
-            return false
-        }
-    }
+    /// No page is skipped any more: the trial pages decide for themselves
+    /// what can be promised (TrialFlow).
+    private func skipped(_ step: OnboardingStep) -> Bool { false }
 
     private func advance() {
         // Counted from the moment the page really changes.
         lastMove = Date()
+        forward = true
         var target = index + 1
         while target < steps.count - 1, skipped(steps[target]) {
             target += 1
@@ -367,6 +360,7 @@ struct OnboardingView: View {
         Haptics.page()
         Analytics.track("onboarding_back", ["step": steps[index].analyticsName, "index": index])
         nameFocused = false
+        forward = false
         var target = index - 1
         while target > 0, steps[target].isInterlude || skipped(steps[target]) {
             target -= 1
@@ -506,8 +500,6 @@ struct OnboardingView: View {
             ProfilePage(next: next)
         case .account:
             AccountPage(next: next)
-        case .offer:
-            OfferView(onContinue: next, source: "onboarding")
         case .widgets:
             WidgetPage(next: next)
         case .widgetColor:
@@ -526,10 +518,8 @@ struct OnboardingView: View {
             BenefitsPage(next: next)
         case let .manifesto(part):
             ManifestoPage(part: part, next: next)
-        case .gift:
-            GiftPage(next: next)
-        case .reminder:
-            ReminderPage(next: next)
+        case .trial:
+            TrialFlow(onFinish: next)
         case .splash:
             VStack(spacing: 22) {
                 Mascot(size: 112)
@@ -638,7 +628,7 @@ private struct AccountPage: View {
         VStack(spacing: 0) {
             Spacer(minLength: 12)
             Speech(title: tr("Save your progress"),
-                   subtitle: tr("Keep your words, streak and favorites safe, and find them on all your devices."),
+                   subtitle: tr("Your words, streak and favorites, safe on all your devices."),
                    mascot: 112)
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,

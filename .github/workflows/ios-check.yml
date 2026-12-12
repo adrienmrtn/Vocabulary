@@ -68,6 +68,12 @@ jobs:
           NAME=story_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen story
           NAME=storyend_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen storyend
           NAME=expression_en shoot -screenshotTab 0 -screenshotScreen expression
+          NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
+          NAME=trialopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES
+          NAME=trialreminder_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialreminder
+          NAME=trialtimeline_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialtimeline
+          NAME=trialpaywall_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialpaywall
+          NAME=trialexit_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialexit
           # The splash, caught while it shows, then the first onboarding page.
           xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
           xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage fr
