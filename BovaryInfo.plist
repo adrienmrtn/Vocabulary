@@ -43,7 +43,7 @@
 	<key>FacebookDisplayName</key>
 	<string>Bovary</string>
 	<key>FacebookAutoLogAppEventsEnabled</key>
-	<true/>
+	<false/>
 	<key>FacebookAdvertiserIDCollectionEnabled</key>
 	<true/>
 	<key>CFBundleURLTypes</key>
