@@ -21,10 +21,10 @@ enum MetaAds {
         return !id.isEmpty && !token.isEmpty && !id.hasPrefix("$(")
     }
 
-    /// Also sends the trials and the subscriptions bought in the app. Off: with
-    /// "Log in-app events automatically" on in Events Manager, Meta's SDK already
-    /// logs them itself (StoreKit 2 included), and Meta would count each twice.
-    /// Turn it on only if that automatic logging is switched off.
+    /// Also sends the trials and the subscriptions bought in the app. Off: RevenueCat's
+    /// Meta integration sends them from its servers, so the SDK's automatic logging is off
+    /// too (FacebookAutoLogAppEventsEnabled = NO, and "Log in-app events automatically" = No
+    /// at Meta), or Meta would count each purchase twice.
     static let sendsPurchases = false
 
     /// At launch, from the application delegate.
@@ -32,6 +32,13 @@ enum MetaAds {
         guard isConfigured else { return }
         ApplicationDelegate.shared.application(application, didFinishLaunchingWithOptions: options)
         shareIdentifiersWithRevenueCat()
+    }
+
+    /// Each time the app comes to the front. With automatic logging off, this is what tells
+    /// Meta about the install and each launch (with or without the tracking permission).
+    static func activate() {
+        guard isConfigured else { return }
+        AppEvents.shared.activateApp()
     }
 
     /// RevenueCat's Meta integration sends the trials, conversions and renewals

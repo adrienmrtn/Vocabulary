@@ -75,7 +75,7 @@ struct RootView: View {
         // thirty minutes away, and the time spent is counted when it leaves.
         .onChange(of: scenePhase, initial: true) { _, phase in
             switch phase {
-            case .active: Analytics.shared.didBecomeActive()
+            case .active: Analytics.shared.didBecomeActive(); MetaAds.activate()
             case .background: Analytics.shared.didEnterBackground()
             default: break
             }
