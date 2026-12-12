@@ -166,10 +166,24 @@ section("Xcode Cloud (latest five runs)") do
         puts "     #{a['name']}: #{a['completionStatus']} #{a['issueCounts']&.to_json}"
         next if a["completionStatus"] == "SUCCEEDED"
 
-        issues = get("/v1/ciBuildActions/#{action['id']}/issues?limit=10", quiet: true) || { "data" => [] }
-        issues["data"].each do |issue|
+        issues = get("/v1/ciBuildActions/#{action['id']}/issues?limit=200", quiet: true) || { "data" => [] }
+        issues["data"].reject { |issue| issue["attributes"]["issueType"] == "WARNING" }.each do |issue|
           i = issue["attributes"]
-          puts "       #{i['issueType']}: #{i['message'].to_s[0, 300]} #{i.dig('fileSource', 'path')}"
+          puts "       #{i['issueType']}: #{i['message'].to_s[0, 600]} #{i.dig('fileSource', 'path')}"
+        end
+        # The lines of the logs that tell why, from the run's log bundle.
+        artifacts = get("/v1/ciBuildActions/#{action['id']}/artifacts?limit=20", quiet: true) || { "data" => [] }
+        artifacts["data"].each do |artifact|
+          a = artifact["attributes"]
+          next unless a["fileType"].to_s.include?("LOG") && a["downloadUrl"]
+
+          zip = "/tmp/#{artifact['id']}.zip"
+          system("curl", "-sSL", "-o", zip, a["downloadUrl"])
+          dir = "/tmp/#{artifact['id']}"
+          system("unzip", "-qo", zip, "-d", dir)
+          found = `grep -rhiE "error|failed|invalid" #{dir} 2>/dev/null | grep -viE "warning:|0 errors|error_count|errors: 0" | sort -u | head -40`
+          puts "       log #{a['fileName']}:"
+          found.each_line { |line| puts "         #{line.strip[0, 400]}" }
         end
       end
     end
