@@ -13,12 +13,18 @@ on:
 
 jobs:
   upload:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      # App Store Connect only takes builds made with the iOS 26 SDK or later.
+      - name: Newest Xcode
+        run: |
+          XCODE=$(ls -d /Applications/Xcode_2[6-9]*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$XCODE" ]; then sudo xcode-select -s "$XCODE"; fi
+          xcodebuild -version
       - name: API key
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}

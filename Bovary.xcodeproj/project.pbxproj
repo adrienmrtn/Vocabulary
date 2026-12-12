@@ -292,7 +292,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				CODE_SIGN_ENTITLEMENTS = Bovary.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -324,7 +324,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				CODE_SIGN_ENTITLEMENTS = Bovary.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -348,7 +348,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				CODE_SIGN_ENTITLEMENTS = BovaryWidget.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -373,7 +373,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				CODE_SIGN_ENTITLEMENTS = BovaryWidget.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.vikstudios.bovary.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
