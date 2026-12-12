@@ -1331,7 +1331,7 @@ struct FeedQuiz: Hashable {
     static func fresh(slot: Int, excluding: Set<String>) -> Word? {
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
         let roll = dice("fresh\(day)\(slot)")
-        let level = Int(UserStore.shared.state.onboarding[FeedFilter.levelAnswer]?.first ?? "") ?? 0
+        let level = WordDifficulty.level
         let unseen = Catalog.all.filter { !excluding.contains($0.text) && !$0.meaning.isEmpty }
         let fitting = unseen.filter { level == 0 || $0.level == level }
         let pool = fitting.count >= 10 ? fitting : unseen

@@ -390,7 +390,7 @@ struct YearPage: View {
 
     var body: some View {
         OnboardingPage(title: tr("With me, in a year..."), subtitle: tr("At your own pace, never forced."),
-                       mascot: 64, cta: "Continue", next: next) {
+                       mascot: 64, spoken: true, cta: "Continue", next: next) {
             VStack(spacing: 12) {
                 row("This week", weekly)
                     .reveal(phase >= 1)
@@ -1749,7 +1749,7 @@ struct LanguagesPage: View {
     var body: some View {
         OnboardingPage(title: tr("I can teach you the languages you're learning, too."),
                        subtitle: tr("English, Spanish, Italian, German... Switch language whenever you like, in your settings, and enrich your foreign languages as well."),
-                       mascot: 64, cta: "Continue", next: next) {
+                       mascot: 64, spoken: true, cta: "Continue", next: next) {
             LazyVGrid(columns: columns, spacing: 12) {
                 ForEach(Array(languages.enumerated()), id: \.element) { item in
                     let current = item.element == Translations.language

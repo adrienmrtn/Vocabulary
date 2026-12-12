@@ -25,6 +25,8 @@ struct WordsView: View {
     @AppStorage("theme") private var themeIndex = 0
     @AppStorage(FeedFilter.storageKey) private var filterID = FeedFilter.everything.id
     @AppStorage(DiscountWindow.key) private var discountUntil = 0.0
+    /// 0 follows the level found by the test; 1 to 3 is the member's own choice.
+    @AppStorage(WordDifficulty.key) private var difficulty = 0
     /// The word on screen and since when, for the time spent on each word.
     @State private var viewing: (lemma: String, since: Date)?
 
@@ -66,6 +68,11 @@ struct WordsView: View {
         }
         .onChange(of: filterID) { old, new in
             Analytics.track("feed_filter_changed", ["filter": new, "before": old])
+            load()
+        }
+        .onChange(of: difficulty) { old, new in
+            Analytics.track("word_difficulty_changed", ["difficulty": new, "before": old,
+                                                        "estimated": WordDifficulty.estimated])
             load()
         }
         .onAppear {
@@ -112,13 +119,12 @@ struct WordsView: View {
             filter = FeedFilter.everything
         }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        let key = "\(filter.id)|\(day)"
+        let key = "\(filter.id)|\(day)|\(WordDifficulty.level)"
         // An empty feed is read again: a favorite may have been added meanwhile.
         guard loaded != key || words.isEmpty else { return }
         words = filter.words()
         if case .everything = filter.kind {
-            let level = Int(store.state.onboarding[FeedFilter.levelAnswer]?.first ?? "") ?? 0
-            idioms = ExpressionCatalog.today(count: max(1, words.count / 4), level: level)
+            idioms = ExpressionCatalog.today(count: max(1, words.count / 4), level: WordDifficulty.level)
         } else {
             idioms = []
         }
@@ -158,8 +164,11 @@ struct WordsView: View {
         HStack(spacing: 10) {
             if !subscriptions.isPremium {
                 crown(theme)
+                    .layoutPriority(1)
             }
-            Spacer(minLength: 8)
+            Spacer(minLength: 0)
+            difficultyMenu(theme)
+            Spacer(minLength: 0)
             Button {
                 Haptics.tap()
                 showOptions = true
@@ -186,6 +195,38 @@ struct WordsView: View {
         }
         .padding(.horizontal, 16)
         .padding(.top, 8)
+    }
+
+    /// How hard the words of the feed are. By default the level the test found;
+    /// the member can pick another at any time, and the feed is dealt again.
+    private func difficultyMenu(_ theme: AppTheme) -> some View {
+        Menu {
+            Picker(tr("Difficulty of your words"), selection: $difficulty) {
+                Label(tr("Automatic"), systemImage: "wand.and.stars").tag(0)
+                ForEach(1...3, id: \.self) { level in
+                    Label(tr(WordDifficulty.name(level)), systemImage: "\(level).circle").tag(level)
+                }
+            }
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "dial.medium")
+                    .font(.system(size: 13, weight: .bold))
+                Text(tr(WordDifficulty.name(WordDifficulty.level)))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
+                Image(systemName: "chevron.down")
+                    .font(.system(size: 10, weight: .bold))
+            }
+            .font(.figtree(14, .semibold))
+            .foregroundStyle(theme.text)
+            .padding(.horizontal, 12)
+            .frame(height: 44)
+            .background(Capsule().fill(theme.text.opacity(0.1)))
+            .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+            .contentShape(Capsule())
+        }
+        .accessibilityLabel(tr("Difficulty of your words"))
+        .accessibilityValue(tr(WordDifficulty.name(WordDifficulty.level)))
     }
 
     /// The crown opens the offer. While the lower price has time left, it
@@ -545,31 +586,51 @@ struct FeedFilter: Identifiable, Hashable {
         ([everything] + topics + levels + personal).first { $0.id == id } ?? everything
     }
 
+    /// The unfiltered feed: twenty words of the member's difficulty, those
+    /// never seen first, then those of the topics they chose. The order changes
+    /// each day and stays the same all day.
+    private static func everyday() -> [Word] {
+        let store = UserStore.shared
+        let level = WordDifficulty.level
+        let chosen = Set((store.state.onboarding[topicsAnswer] ?? []).compactMap { name in
+            Topic.all.first { $0.name == name }?.slug
+        })
+        let fitting = Catalog.all.filter { level == 0 || $0.level == level }
+        // A language with too few words at that level borrows from the others.
+        let pool = fitting.count >= 20 ? fitting : Catalog.all
+        guard !pool.isEmpty else { return [] }
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        var step = 37
+        while gcd(step, pool.count) != 1 { step += 1 }
+        let start = (day * 20) % pool.count
+        let dealt = (0..<pool.count).map { pool[(start + $0 * step) % pool.count] }
+        let seen = Set(store.state.history.map(\.lemma))
+        func rank(_ word: Word) -> Int {
+            let fresh = !seen.contains(word.text)
+            let onTopic = word.topics?.contains { chosen.contains($0) } == true
+            return (fresh ? 2 : 0) + (onTopic ? 1 : 0)
+        }
+        let ordered = dealt.enumerated()
+            .sorted { rank($0.element) != rank($1.element) ? rank($0.element) > rank($1.element) : $0.offset < $1.offset }
+            .map(\.element)
+        // Today's word, the one the widget shows, opens the feed when it fits.
+        var result = Array(ordered.prefix(20))
+        if let today = Catalog.feed.first, level == 0 || today.level == level {
+            result.removeAll { $0.text == today.text }
+            result.insert(today, at: 0)
+            result = Array(result.prefix(20))
+        }
+        return result
+    }
+
+    private static func gcd(_ a: Int, _ b: Int) -> Int { b == 0 ? a : gcd(b, a % b) }
+
     /// Up to twenty words for today. Like the unfiltered feed, the selection
     /// changes each day and steps through everything the filter matches.
     func words() -> [Word] {
         let store = UserStore.shared
         if case .everything = kind {
-            // Today's words, starting with those that fit what the member said
-            // in the onboarding: their topics first, then their level.
-            let answers = store.state.onboarding
-            let level = Int(answers[Self.levelAnswer]?.first ?? "") ?? 0
-            let chosen = Set((answers[Self.topicsAnswer] ?? []).compactMap { name in
-                Topic.all.first { $0.name == name }?.slug
-            })
-            func fit(_ word: Word) -> Int {
-                let onTopic = word.topics?.contains { chosen.contains($0) } == true
-                let onLevel = word.level == level
-                return (onTopic ? 2 : 0) + (onLevel ? 1 : 0)
-            }
-            // The first word stays first: it is the word of the day, the one the
-            // widget shows. The others are ordered for the member.
-            let feed = Catalog.feed
-            guard let first = feed.first else { return [] }
-            let ranked = feed.dropFirst().enumerated().map { (offset: $0.offset, word: $0.element, fit: fit($0.element)) }
-            return [first] + ranked
-                .sorted { $0.fit != $1.fit ? $0.fit > $1.fit : $0.offset < $1.offset }
-                .map(\.word)
+            return Self.everyday()
         }
         let seen = Set(store.state.history.map(\.lemma))
         let pool = Catalog.all.filter { word in
@@ -586,6 +647,32 @@ struct FeedFilter: Identifiable, Hashable {
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
         let start = (day * 20) % pool.count
         return (0..<min(20, pool.count)).map { pool[(start + $0) % pool.count] }
+    }
+}
+
+/// How hard the words are: the level the onboarding test found, unless the
+/// member picked another from the home page.
+enum WordDifficulty {
+    static let key = "wordDifficulty"
+
+    /// The level found by the test (1 to 3), or 0 when it was not taken.
+    static var estimated: Int {
+        Int(UserStore.shared.state.onboarding[FeedFilter.levelAnswer]?.first ?? "") ?? 0
+    }
+
+    /// The level the words are dealt at: 1 to 3, or 0 for every level.
+    static var level: Int {
+        let chosen = UserDefaults.standard.integer(forKey: key)
+        return (1...3).contains(chosen) ? chosen : estimated
+    }
+
+    static func name(_ level: Int) -> String {
+        switch level {
+        case 1: return "Everyday words"
+        case 2: return "Refined words"
+        case 3: return "Rare words"
+        default: return "All words"
+        }
     }
 }
 

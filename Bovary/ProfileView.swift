@@ -570,7 +570,7 @@ enum Notifications {
     static func notificationWords() -> [Word] {
         let all = Catalog.all
         let answers = UserStore.shared.state.onboarding
-        let level = Int(answers[FeedFilter.levelAnswer]?.first ?? "") ?? 2
+        let level = WordDifficulty.level == 0 ? 2 : WordDifficulty.level
         let chosen = Set((answers[FeedFilter.topicsAnswer] ?? []).compactMap { name in
             Topic.all.first { $0.name == name }?.slug
         })
