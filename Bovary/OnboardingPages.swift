@@ -321,7 +321,7 @@ struct HelloPage: View {
     @State private var finished = false
 
     private let name = UserStore.shared.state.displayName
-    private let words = split(tr("Every day, I teach you new words, so that you grow more eloquent and truly understand your language."))
+    private let words = split(tr("Every day, a few new words to speak better and understand your language."))
 
     private var greeting: String {
         name.isEmpty ? tr("Delighted. I'm Bovary.") : tr("Delighted, %@. I'm Bovary.", name)
@@ -838,7 +838,7 @@ struct WidgetPage: View {
         VStack(spacing: 0) {
             Text(tr(lockScreen
                  ? "Your word of the day, right on your Lock Screen"
-                 : "With widgets, you learn words without even opening the app"))
+                 : "Learn new words without even opening the app"))
                 .font(.serif(26))
                 .multilineTextAlignment(.center)
                 .lineLimit(4)
@@ -1125,7 +1125,7 @@ struct RemindersPage: View {
     var body: some View {
         OnboardingPage(title: tr("Get words throughout the day"), subtitle: tr("Only words, never ads."),
                        mascot: 60, cta: "Allow and Save",
-                       footnote: tr("No strings attached: you can change this anytime."),
+                       footnote: tr("You can change this anytime."),
                        next: { Notifications.requestPermission(then: next) }) {
             VStack(spacing: 14) {
                 banner
@@ -1570,7 +1570,7 @@ struct BenefitsPage: View {
     @State private var shown = 0
     @State private var finished = false
 
-    private let title = split(tr("Thanks to Bovary, you will be able to"))
+    private let title = split(tr("With Bovary, you'll"))
     private let benefits: [(symbol: String, words: [String])] = [
         ("sparkles", split(tr("Think more clearly"))),
         ("globe", split(tr("Understand your culture better"))),
@@ -1670,9 +1670,9 @@ struct ManifestoPage: View {
         self.next = next
         lead = part == 0
         let texts = lead
-            ? ["Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought."]
+            ? ["Vocabulary is the most useful thing you can learn, and the simplest. Yet hardly anyone works on it."]
             : ["That's why we built Bovary, named after one of the most iconic novels of all time.",
-               "We want to help you grow closer to your language, as if you were playing a game."]
+               "We want you to fall for your language again, like a game."]
         paragraphs = texts.map { split(tr($0)) }
     }
 
@@ -1748,7 +1748,7 @@ struct LanguagesPage: View {
 
     var body: some View {
         OnboardingPage(title: tr("I can teach you the languages you're learning, too."),
-                       subtitle: tr("English, Spanish, Italian, German... Switch language whenever you like, in your settings, and enrich your foreign languages as well."),
+                       subtitle: tr("English, Spanish, Italian, German… Switch anytime in your settings."),
                        mascot: 64, spoken: true, cta: "Continue", next: next) {
             LazyVGrid(columns: columns, spacing: 12) {
                 ForEach(Array(languages.enumerated()), id: \.element) { item in

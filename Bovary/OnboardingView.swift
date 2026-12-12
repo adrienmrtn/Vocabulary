@@ -119,7 +119,7 @@ enum OnboardingStep {
         .welcome,
         .language,
         .message(image: "onb_book", title: "You've come to the right place.",
-                 subtitle: "A few questions to choose your words, then we begin.", cta: "Continue"),
+                 subtitle: "A few questions, then we start.", cta: "Continue"),
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"],
                 subtitle: "So I pick words that speak to you."),
         .single("Which option represents you best?", ["Female", "Male", "Other", "Prefer not to say"]),
@@ -131,7 +131,7 @@ enum OnboardingStep {
         .yearly,
         .daily,
         .streak,
-        .multi("What would help make learning a daily habit?",
+        .multi("What would help you keep it up?",
                ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
                 "Personalized quizzes and games"]),
         .widgets,
@@ -140,7 +140,7 @@ enum OnboardingStep {
         .icon,
         .theme,
         .message(image: "onb_library", title: "Let's fill your shelves.",
-                 subtitle: "Tell me what you like, I'll choose your words from there.", cta: "Continue"),
+                 subtitle: "Tell me what you like, I'll pick your words.", cta: "Continue"),
         // The names of real topics: the feed starts with the ones chosen here.
         .multi("Which topics are you interested in?",
                ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"]),
@@ -628,7 +628,7 @@ private struct AccountPage: View {
         VStack(spacing: 0) {
             Spacer(minLength: 12)
             Speech(title: tr("Save your progress"),
-                   subtitle: tr("Keep your words, streak and favorites safe, and find them on all your devices."),
+                   subtitle: tr("Your words, streak and favorites, safe on all your devices."),
                    mascot: 112)
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,
