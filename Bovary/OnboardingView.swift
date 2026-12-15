@@ -188,7 +188,9 @@ enum OnboardingStep {
 struct OnboardingView: View {
     let onFinish: () -> Void
 
-    @State private var index = 0
+    /// CI screenshots open a given page: -onboardingStep 12.
+    @State private var index = min(max(UserDefaults.standard.integer(forKey: "onboardingStep"), 0),
+                                    OnboardingStep.flow.count - 1)
     @State private var answers: [Int: Set<Int>] = [:]
     @State private var name = UserStore.shared.state.displayName
     @State private var weekly = WeeklyGoal.current
