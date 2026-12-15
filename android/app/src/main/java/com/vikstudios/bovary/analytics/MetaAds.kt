@@ -1,11 +1,13 @@
 package com.vikstudios.bovary.analytics
 
 import android.app.Application
+import android.content.Context
 import android.os.Bundle
 import android.util.Log
 import com.facebook.FacebookSdk
 import com.facebook.appevents.AppEventsConstants
 import com.facebook.appevents.AppEventsLogger
+import com.revenuecat.purchases.Purchases
 import com.vikstudios.bovary.R
 
 /**
@@ -21,10 +23,10 @@ import com.vikstudios.bovary.R
  * the app already records for Supabase: nothing else in the app talks to Meta.
  */
 object MetaAds {
-    /** Also sends the trials and the subscriptions bought in the app. Off: with
-     *  "Log in-app events automatically" on in Events Manager, Meta's SDK already logs
-     *  Google Play purchases, trials and subscriptions itself, and Meta would count each
-     *  twice. Turn it on only if that automatic logging is switched off. */
+    /** Also sends the trials and the subscriptions bought in the app. Off: RevenueCat's
+     *  Meta integration sends them from its servers, so the SDK's automatic logging is off
+     *  too (set in [start], and "Log in-app events automatically" = No at Meta), or Meta
+     *  would count each purchase twice. */
     private const val SENDS_PURCHASES = false
 
     private var logger: AppEventsLogger? = null
@@ -38,12 +40,34 @@ object MetaAds {
             FacebookSdk.setApplicationId(id)
             FacebookSdk.setClientToken(token)
             FacebookSdk.setAutoInitEnabled(true)
+            // Purchases reach Meta only through RevenueCat (see SENDS_PURCHASES): the SDK
+            // must not log Google Play purchases on its own. Set before the SDK starts,
+            // it wins over the manifest's AutoLogAppEventsEnabled.
+            FacebookSdk.setAutoLogAppEventsEnabled(false)
             if (!FacebookSdk.isInitialized()) initialize(app)
             FacebookSdk.fullyInitialize()
+            // With automatic logging off, this is what tells Meta about the install and each
+            // launch: it follows the activities, so every return to the front counts
+            // (`MetaAds.activate()` on iOS, called each time the app becomes active).
             AppEventsLogger.activateApp(app)
             logger = AppEventsLogger.newLogger(app)
         } catch (error: Exception) {
             Log.w("MetaAds", "Meta's SDK did not start", error)
+        }
+    }
+
+    /**
+     * RevenueCat's Meta integration sends the trials, conversions and renewals from
+     * its servers; it matches them to the install by Meta's anonymous ID and the
+     * advertising identifier. Called once RevenueCat is configured.
+     */
+    fun shareIdentifiersWithRevenueCat(context: Context) {
+        if (logger == null || !Purchases.isConfigured) return
+        try {
+            Purchases.sharedInstance.setFBAnonymousID(AppEventsLogger.getAnonymousAppDeviceGUID(context))
+            Purchases.sharedInstance.collectDeviceIdentifiers()
+        } catch (error: Exception) {
+            Log.w("MetaAds", "RevenueCat did not take Meta's identifiers", error)
         }
     }
 

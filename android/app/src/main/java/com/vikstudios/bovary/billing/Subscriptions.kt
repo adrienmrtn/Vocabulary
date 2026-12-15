@@ -24,12 +24,14 @@ import com.revenuecat.purchases.interfaces.UpdatedCustomerInfoListener
 import com.revenuecat.purchases.models.Period
 import com.vikstudios.bovary.BuildConfig
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.analytics.MetaAds
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
 import kotlinx.coroutines.CancellationException
 import java.text.NumberFormat
 import java.util.Currency
+import java.util.Locale
 
 /**
  * The link to RevenueCat: which plans are on sale, whether the member is
@@ -96,12 +98,21 @@ object Subscriptions {
      */
     val trialDays: Int? get() = plan?.trialDays
 
+    /**
+     * Whether the member can still have the free trial (`trialEligible` on iOS).
+     * Google Play only gives a free phase to those still eligible, so this is
+     * whether the yearly plan has one; true while the plans load.
+     */
+    val trialEligible: Boolean get() = plan == null || trialDays != null
+
     fun start(context: Context) {
         if (BuildConfig.REVENUECAT_KEY.isEmpty() || configured) return
         Purchases.logLevel = LogLevel.WARN
         Purchases.configure(PurchasesConfiguration.Builder(context, BuildConfig.REVENUECAT_KEY).build())
         configured = true
         tagInstall()
+        // RevenueCat's Meta integration sends the trials and subscriptions to Meta.
+        MetaAds.shareIdentifiersWithRevenueCat(context)
         Purchases.sharedInstance.updatedCustomerInfoListener = UpdatedCustomerInfoListener { apply(it) }
     }
 
@@ -226,6 +237,29 @@ val Package.periodName: String
         else -> tr("period")
     }
 
+/** "Yearly", "Monthly", "Weekly", or the plan's own name in Google Play. */
+val Package.planName: String
+    get() = when (packageType) {
+        PackageType.ANNUAL -> tr("Yearly")
+        PackageType.MONTHLY -> tr("Monthly")
+        PackageType.WEEKLY -> tr("Weekly")
+        else -> product.title
+    }
+
+/**
+ * The plan's price spread over its months, formatted like the price itself
+ * ("1,67 €" for 19,99 € a year). Null for plans shorter than two months.
+ */
+val Package.monthlyEquivalent: String?
+    get() {
+        val months = Trial.months(packageType) ?: return null
+        return runCatching {
+            NumberFormat.getCurrencyInstance(Locale.getDefault()).apply {
+                currency = Currency.getInstance(product.price.currencyCode)
+            }.format(Trial.perMonth(product.price.amountMicros, months))
+        }.getOrNull()
+    }
+
 /** The price as Google Play formats it for the member's country. */
 val Package.price: String get() = product.price.formatted
 
@@ -251,6 +285,18 @@ object Trial {
         Period.Unit.WEEK -> value * 7
         else -> null
     }
+
+    /** How many months a plan lasts, for its monthly price; null below two months. */
+    fun months(type: PackageType): Int? = when (type) {
+        PackageType.ANNUAL -> 12
+        PackageType.SIX_MONTH -> 6
+        PackageType.THREE_MONTH -> 3
+        PackageType.TWO_MONTH -> 2
+        else -> null
+    }
+
+    /** A price in micros shared over its months, in the currency's units (the formatter rounds it, as on iOS). */
+    fun perMonth(micros: Long, months: Int): java.math.BigDecimal = java.math.BigDecimal.valueOf(micros / months, 6)
 
     /** How much cheaper the offer is than the regular plan, in percent; null when it is not cheaper. */
     fun percentOff(offer: Long, regular: Long?): Int? {
