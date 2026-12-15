@@ -910,6 +910,8 @@ struct ExitOfferSheet: View {
 struct CenteredWordFlow: Layout {
     var spacing: CGFloat = 6
     var lineSpacing: CGFloat = 2
+    /// Lines start on the leading edge instead of being centred.
+    var leading = false
 
     private func lines(_ subviews: Subviews, width: CGFloat) -> [[(index: Int, size: CGSize)]] {
         var result: [[(index: Int, size: CGSize)]] = [[]]
@@ -942,7 +944,7 @@ struct CenteredWordFlow: Layout {
         for row in lines(subviews, width: bounds.width) {
             let rowWidth = row.reduce(0) { $0 + $1.size.width } + spacing * CGFloat(max(0, row.count - 1))
             let rowHeight = row.map(\.size.height).max() ?? 0
-            var x = bounds.minX + (bounds.width - rowWidth) / 2
+            var x = leading ? bounds.minX : bounds.minX + (bounds.width - rowWidth) / 2
             for item in row {
                 subviews[item.index].place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(item.size))
                 x += item.size.width + spacing

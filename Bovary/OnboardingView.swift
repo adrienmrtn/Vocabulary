@@ -188,7 +188,9 @@ enum OnboardingStep {
 struct OnboardingView: View {
     let onFinish: () -> Void
 
-    @State private var index = 0
+    /// CI screenshots open a given page: -onboardingStep 12.
+    @State private var index = min(max(UserDefaults.standard.integer(forKey: "onboardingStep"), 0),
+                                    OnboardingStep.flow.count - 1)
     @State private var answers: [Int: Set<Int>] = [:]
     @State private var name = UserStore.shared.state.displayName
     @State private var weekly = WeeklyGoal.current
@@ -521,8 +523,7 @@ struct OnboardingView: View {
             OnboardingPage(title: tr("Which theme would you like to start with?"),
                            subtitle: tr("It colours your words. You can change it later."),
                            mascot: 60, cta: "Continue", next: next) {
-                ThemeGrid()
-                    .rise(0.15)
+                OnboardingThemeCards()
             }
         case .loading:
             LoadingPage(next: next)
@@ -533,12 +534,10 @@ struct OnboardingView: View {
         case .widgets:
             WidgetPage(next: next)
         case .widgetColor:
-            OnboardingPage(title: tr("Choose your widget's color"), mascot: 60, cta: "Continue", next: next) {
-                VStack(spacing: 28) {
-                    WidgetColorPicker()
-                    WidgetSteps()
-                }
-                .rise(0.15)
+            OnboardingPage(title: tr("Choose your widget's color"), cta: "Continue", next: next) {
+                OnboardingWidgetColor()
+                    .padding(.top, 12)
+                    .rise(0.15)
             }
         case .growth:
             GrowthPage(next: next)
@@ -871,9 +870,9 @@ private struct AccountPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 12)
             VStack(spacing: 0) {
                 MascotDisc(pose: "cheer", size: 200)
+                    .padding(.top, 30)
                 Text(tr("Save your progress"))
                     .font(.slab(27))
                     .multilineTextAlignment(.center)
@@ -890,7 +889,7 @@ private struct AccountPage: View {
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,
             // and each logo sits in a slot of the same width.
-            VStack(spacing: 10) {
+            VStack(spacing: 12) {
                 provider(.apple, title: "Continue with Apple", dark: true) {
                     Image(systemName: "apple.logo")
                         .font(.system(size: 20, weight: .medium))
@@ -910,10 +909,10 @@ private struct AccountPage: View {
                     next()
                 } label: {
                     Text(tr("Continue without an account"))
-                        .font(.system(size: 16, weight: .semibold))
+                        .font(.figtree(16, .bold))
                         .foregroundStyle(Color.muted)
                         .frame(maxWidth: .infinity)
-                        .frame(height: 48)
+                        .frame(height: 44)
                         .contentShape(Rectangle())
                 }
                 .rise(0.34)
@@ -942,13 +941,13 @@ private struct AccountPage: View {
                     .frame(width: 24, height: 24)
                     .accessibilityHidden(true)
                 Text(tr(title))
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(.figtree(18, .bold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
-            .frame(height: 60)
+            .frame(height: 56)
             .background(Capsule().fill(dark ? Color.black : Color.white))
             .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
             .contentShape(Capsule())
@@ -1027,13 +1026,13 @@ private struct LoginSheet: View {
                     .frame(width: 24, height: 24)
                     .accessibilityHidden(true)
                 Text(tr(title))
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(.figtree(18, .bold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
-            .frame(height: 60)
+            .frame(height: 56)
             .background(Capsule().fill(dark ? Color.black : Color.white))
             .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
             .contentShape(Capsule())
