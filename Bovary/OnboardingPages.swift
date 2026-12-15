@@ -42,101 +42,65 @@ enum WeeklyGoal {
 
 // MARK: - Welcome
 
-/// The first page: words of the day dealt one after the other, each with a tap.
+/// The first page: Bovary sets off with her book, the name, the promise, and
+/// two ways in: start the onboarding, or log in to an account made before.
 struct WelcomePage: View {
     let next: () -> Void
-    @State private var step = 0
-
-    private let words = Catalog.showcase
-
-    /// Where a card sits: 0 on top, 1 and 2 behind it, then out of sight at the
-    /// back. The last place is the card that has just left, off to the side.
-    private func place(_ index: Int) -> Int {
-        let count = max(words.count, 1)
-        return ((index - step) % count + count) % count
-    }
+    let login: () -> Void
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 12)
-            ZStack {
-                ForEach(words.indices, id: \.self) { index in
-                    let spot = place(index)
-                    let gone = words.count > 3 && spot == words.count - 1
-                    let depth = min(spot, 3)
-                    DayCard(word: words[index])
-                        .scaleEffect(gone ? 1 : 1 - CGFloat(depth) * 0.07)
-                        .offset(x: gone ? -460 : 0, y: gone ? -70 : CGFloat(depth) * 20)
-                        .rotationEffect(.degrees(gone ? -14 : (depth == 1 ? 2.5 : (depth == 2 ? -2.5 : 0))))
-                        .opacity(gone || spot > 2 ? 0 : 1)
-                        .zIndex(gone ? 10 : Double(4 - depth))
-                }
+            Spacer(minLength: 8)
+            VStack(spacing: 0) {
+                Image("mascot_explore")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 300, height: 288)
+                    .rise(0.05)
+                Ellipse()
+                    .fill(Color.deepTeal.opacity(0.08))
+                    .frame(width: 220, height: 16)
+                    .padding(.top, -10)
+                Text(verbatim: "Bovary")
+                    .font(.slab(56, .heavy))
+                    .padding(.top, 26)
+                    .rise(0.15)
+                (Text(tr("Your path")) + Text(verbatim: "\n") + Text(tr("to a richer vocabulary."))
+                    .foregroundColor(Color.brandBlue))
+                    .font(.figtree(25, .bold))
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 14)
+                    .rise(0.25)
             }
-            .frame(height: 300)
-            .accessibilityHidden(true)
-            Text(tr("One word a day."))
-                .font(.serif(40))
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 34)
-                .rise(0.2)
-            Text(tr("Discover the richness of your language at last"))
-                .font(.serif(20, weight: .medium))
-                .foregroundStyle(Color.muted)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 12)
-                .padding(.top, 10)
-                .rise(0.3)
             Spacer(minLength: 12)
             PrimaryButton(title: "Get started", haptic: false, action: next)
-                .rise(0.45)
+                .rise(0.4)
+            Button {
+                Haptics.tap()
+                login()
+            } label: {
+                Text(tr("Log in"))
+                    .font(.figtree(16, .bold))
+                    .foregroundStyle(Color.ink)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 48)
+                    .contentShape(Rectangle())
+            }
+            .padding(.top, 8)
+            .rise(0.45)
         }
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, OnboardingLayout.bottom)
-        .task {
-            // The cards turn in silence: a tick every two seconds would never end.
-            guard words.count > 1 else { return }
-            while await pause(2.3) {
-                withAnimation(.spring(response: 0.6, dampingFraction: 0.76)) {
-                    step += 1
-                }
-            }
+        // The mint wash reaches the top of the screen, over the empty bar.
+        .background {
+            LinearGradient(stops: [.init(color: Color(hex: 0xBFFFF9), location: 0),
+                                   .init(color: .white, location: 0.78)],
+                           startPoint: .top, endPoint: .bottom)
+                .padding(.top, -120)
+                .ignoresSafeArea()
         }
-    }
-}
-
-private struct DayCard: View {
-    let word: Word
-
-    var body: some View {
-        VStack(spacing: 10) {
-            Text(tr("WORD OF THE DAY"))
-                .font(.system(size: 11, weight: .bold))
-                .tracking(1.5)
-                .foregroundStyle(Color.brandBlue)
-            Text(word.text)
-                .font(.serif(40))
-                .minimumScaleFactor(0.6)
-                .lineLimit(1)
-            if !word.pronunciation.isEmpty {
-                Text(tr("/%@/", "\(word.pronunciation)"))
-                    .font(.system(size: 14))
-                    .foregroundStyle(Color.muted)
-            }
-            Text(word.definition)
-                .font(.serif(19, weight: .medium))
-                .multilineTextAlignment(.center)
-                .lineLimit(3)
-                .padding(.top, 4)
-        }
-        .foregroundStyle(Color.ink)
-        .padding(24)
-        .frame(maxWidth: .infinity)
-        .frame(height: 250)
-        .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color.white))
-        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 1.5))
-        .shadow(color: Color.ink.opacity(0.1), radius: 16, y: 10)
     }
 }
 
@@ -566,18 +530,23 @@ struct DailyPage: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, 30)
             case .story:
-                HandText(text: tr("Where it comes from…"), size: 28)
-                Text(word.text)
-                    .font(.slab(30, .heavy))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.6)
-                    .padding(.top, 8)
+                if let roots = WordRoots.featured(word) {
+                    WordRootsView(roots: roots)
+                        .padding(.top, 6)
+                } else {
+                    HandText(text: tr("Where it comes from…"), size: 28)
+                    Text(word.text)
+                        .font(.slab(30, .heavy))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .padding(.top, 8)
+                }
                 Text(word.origin)
-                    .font(.figtree(18))
+                    .font(.figtree(17))
                     .foregroundStyle(Color(hex: 0x4A5257))
-                    .lineSpacing(8)
+                    .lineSpacing(7)
                     .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 18)
+                    .padding(.top, 26)
             case .quote:
                 Text(verbatim: "“")
                     .font(.hand(120))
@@ -626,6 +595,100 @@ struct DailyPage: View {
             text[range].font = .figtree(22, .bold)
         }
         return text
+    }
+}
+
+/// The featured word taken apart: its roots, each with what it meant, and
+/// what they make together. Written for the word each language features,
+/// from the origin in its catalogue; the others keep the plain story.
+private struct WordRoots {
+    let from: String
+    let parts: [(text: String, gloss: String?)]
+    let result: (text: String, gloss: String?)
+
+    static func featured(_ word: Word) -> WordRoots? {
+        guard let entry = table[Translations.language.rawValue], entry.lemma == word.text else { return nil }
+        return entry.roots
+    }
+
+    private static let table: [String: (lemma: String, roots: WordRoots)] = [
+        "en": ("mercurial", WordRoots(from: "From Latin…",
+                                      parts: [("Mercurius", "the god Mercury"), ("-alis", "of")],
+                                      result: ("mercurialis", "of the god Mercury"))),
+        "fr": ("acariâtre", WordRoots(from: "Du nom d'un saint…",
+                                      parts: [("saint Acaire", "évêque de Noyon")],
+                                      result: ("acariâtre", "on l'invoquait contre la folie"))),
+        "es": ("efímero", WordRoots(from: "Del griego…", parts: [("epí", "sobre"), ("hēméra", "día")],
+                                    result: ("ephḗmeros", "de un solo día"))),
+        "it": ("effimero", WordRoots(from: "Dal greco…", parts: [("epí", "sopra"), ("hēméra", "giorno")],
+                                     result: ("ephḗmeros", "che dura un giorno"))),
+        "pt-BR": ("efêmero", WordRoots(from: "Do grego…", parts: [("epi", "sobre"), ("hêmera", "dia")],
+                                       result: ("ephêmeros", "que dura um dia"))),
+        "el": ("εφήμερος", WordRoots(from: "Από τα αρχαία…", parts: [("ἐπί", "πάνω"), ("ἡμέρα", "μέρα")],
+                                      result: ("ἐφήμερος", "που διαρκεί μία μέρα"))),
+        "da": ("vemod", WordRoots(from: "Fra middelnedertysk…", parts: [("we", "smerte"), ("mod", "sind")],
+                                  result: ("wemod", nil))),
+        "nb": ("vemod", WordRoots(from: "Fra middelnedertysk…", parts: [("wē", "smerte, ve"), ("mōt", "sinn")],
+                                  result: ("wēmōt", nil))),
+        "nl": ("weemoed", WordRoots(from: "Uit twee woorden…", parts: [("wee", "pijn, smart"), ("moed", "gemoed")],
+                                    result: ("weemoed", nil))),
+        "pt-PT": ("desassossego", WordRoots(from: "De…", parts: [("des-", nil), ("sossego", "de sossegar")],
+                                            result: ("desassossego", nil))),
+        "cs": ("pomíjivý", WordRoots(from: "Od slovesa…", parts: [("po-", nil), ("míjet", "minout")],
+                                     result: ("pomíjet", "co přejde a zmizí"))),
+        "ru": ("мимолётный", WordRoots(from: "Из двух слов…", parts: [("мимо", nil), ("лететь", nil)],
+                                       result: ("мимолётный", "пролетающий мимо"))),
+        "ja": ("儚い", WordRoots(from: "語源…", parts: [("はか", "目当て"), ("無い", nil)],
+                                result: ("儚い", nil)))
+    ]
+}
+
+private struct WordRootsView: View {
+    let roots: WordRoots
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            HandText(text: roots.from, size: 26)
+            HStack(alignment: .top, spacing: 8) {
+                ForEach(roots.parts.indices, id: \.self) { index in
+                    if index > 0 {
+                        Text(verbatim: "+")
+                            .font(.slab(28, .heavy))
+                            .padding(.top, 8)
+                    }
+                    piece(roots.parts[index].text, gloss: roots.parts[index].gloss, fill: .brandBlue)
+                }
+            }
+            .padding(.top, 14)
+            HStack(alignment: .top, spacing: 10) {
+                Text(verbatim: "=")
+                    .font(.slab(28, .heavy))
+                    .padding(.top, 8)
+                piece(roots.result.text, gloss: roots.result.gloss, fill: .violet)
+            }
+            .padding(.top, 14)
+        }
+        .environment(\.layoutDirection, .leftToRight)
+    }
+
+    private func piece(_ text: String, gloss: String?, fill: Color) -> some View {
+        VStack(spacing: 6) {
+            Text(text)
+                .font(.slab(20))
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .foregroundStyle(.white)
+                .padding(.vertical, 12)
+                .padding(.horizontal, 14)
+                .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(fill))
+                .background(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .fill(Color.black.opacity(0.15)).offset(y: 4))
+            if let gloss {
+                HandText(text: gloss, size: 22, color: .accentPink)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
     }
 }
 

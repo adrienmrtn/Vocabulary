@@ -200,25 +200,34 @@ struct SplashView: View {
     var body: some View {
         ZStack {
             Color.bTeal.ignoresSafeArea()
-            HandwrittenWords(color: .white.opacity(0.1))
+            HandwrittenWords(color: Color(hex: 0x1A8A7F))
                 .offset(y: drift ? -10 : 10)
                 .ignoresSafeArea()
-            VStack(spacing: 14) {
+            VStack(spacing: 0) {
                 Image("mascot_zen")
                     .resizable()
                     .scaledToFit()
-                    .frame(width: 190, height: 190)
+                    .frame(width: 190, height: 216)
                     .scaleEffect(shown ? 1 : 0.6)
                     .opacity(shown ? 1 : 0)
+                Ellipse()
+                    .fill(Color.black.opacity(0.14))
+                    .frame(width: shown ? 120 : 60, height: 18)
+                    .padding(.top, 6)
                 Text(verbatim: "Bovary")
-                    .font(.slab(46, .heavy))
+                    .font(.slab(52, .bold))
                     .foregroundStyle(.white)
+                    .padding(.top, 26)
                     .opacity(shown ? 1 : 0)
                     .offset(y: shown ? 0 : 12)
-                Capsule()
-                    .fill(Color.white)
-                    .frame(width: shown ? 40 : 0, height: 4)
+                Text(tr("Learn %@ words", Translations.language.name.uppercased()))
+                    .font(.figtree(15))
+                    .tracking(0.4)
+                    .foregroundStyle(.white)
+                    .padding(.top, 4)
+                    .opacity(shown ? 1 : 0)
             }
+            .padding(.top, 40)
             .padding(24)
         }
         .onAppear {

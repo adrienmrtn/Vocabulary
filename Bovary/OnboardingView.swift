@@ -203,6 +203,8 @@ struct OnboardingView: View {
     @State private var startedAt = Date()
     @State private var pageShownAt = Date()
     @FocusState private var nameFocused: Bool
+    /// The log-in sheet, opened from the first page by someone who already has an account.
+    @State private var loggingIn = false
 
     private let steps = OnboardingStep.flow
 
@@ -247,6 +249,22 @@ struct OnboardingView: View {
         }
         .animation(.easeInOut(duration: 0.38), value: index)
         .foregroundStyle(Color.ink)
+        .sheet(isPresented: $loggingIn) {
+            LoginSheet { returning in
+                loggingIn = false
+                // An account that went through the onboarding before goes
+                // straight to the app; a new one carries on from the start.
+                if returning {
+                    Analytics.track("onboarding_skipped_login", ["index": index])
+                    Analytics.shared.flush()
+                    onFinish()
+                } else {
+                    next()
+                }
+            }
+            .presentationDetents([.medium])
+            .presentationDragIndicator(.visible)
+        }
     }
 
     private var isOffer: Bool {
@@ -429,7 +447,7 @@ struct OnboardingView: View {
     private func page(_ step: OnboardingStep) -> some View {
         switch step {
         case .welcome:
-            WelcomePage(next: next)
+            WelcomePage(next: next, login: { loggingIn = true })
         case .language:
             LanguagePage(next: next)
         case let .choice(_, title, subtitle, options, multiple, noneOption):
@@ -916,6 +934,91 @@ private struct AccountPage: View {
 
     private func provider<Logo: View>(_ provider: Backend.Provider, title: String, dark: Bool,
                                       @ViewBuilder logo: () -> Logo) -> some View {
+        Button {
+            signIn(provider)
+        } label: {
+            HStack(spacing: 10) {
+                logo()
+                    .frame(width: 24, height: 24)
+                    .accessibilityHidden(true)
+                Text(tr(title))
+                    .font(.system(size: 17, weight: .semibold))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+            }
+            .foregroundStyle(dark ? Color.white : Color.ink)
+            .frame(maxWidth: .infinity)
+            .frame(height: 60)
+            .background(Capsule().fill(dark ? Color.black : Color.white))
+            .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
+            .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+    }
+}
+
+/// Log in from the first page: Apple or Google. Once signed in, the account's
+/// copy is merged on this device; `done` says whether it had been onboarded.
+private struct LoginSheet: View {
+    let done: (Bool) -> Void
+    @State private var busy = false
+    @State private var failed = false
+
+    private func signIn(_ provider: Backend.Provider) {
+        Haptics.tap()
+        guard !busy else { return }
+        busy = true
+        Task { @MainActor in
+            do {
+                try await Backend.shared.signIn(with: provider)
+                busy = false
+                done(!UserStore.shared.state.onboarding.isEmpty)
+            } catch {
+                busy = false
+                failed = !Backend.isCancellation(error)
+            }
+        }
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Text(tr("Welcome back"))
+                .font(.slab(27))
+                .padding(.top, 34)
+            Text(tr("Sign in to find your progress on all your devices."))
+                .font(.figtree(16))
+                .foregroundStyle(Color(hex: 0x4A5257))
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 8)
+            Spacer(minLength: 20)
+            VStack(spacing: 10) {
+                button(.apple, title: "Continue with Apple", dark: true) {
+                    Image(systemName: "apple.logo")
+                        .font(.system(size: 20, weight: .medium))
+                        .offset(y: -1.5)
+                }
+                button(.google, title: "Continue with Google", dark: false) {
+                    Image("google_g")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 20, height: 20)
+                }
+            }
+        }
+        .padding(.horizontal, 24)
+        .padding(.bottom, 24)
+        .foregroundStyle(Color.ink)
+        .disabled(busy)
+        .opacity(busy ? 0.6 : 1)
+        .overlay { if busy { ProgressView() } }
+        .alert(tr("Sign-in failed. Please try again."), isPresented: $failed) {
+            Button(tr("OK"), role: .cancel) {}
+        }
+    }
+
+    private func button<Logo: View>(_ provider: Backend.Provider, title: String, dark: Bool,
+                                    @ViewBuilder logo: () -> Logo) -> some View {
         Button {
             signIn(provider)
         } label: {
