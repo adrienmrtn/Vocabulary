@@ -115,6 +115,9 @@ object Catalog {
 
     val all: List<Word> get() = words
 
+    /** The application, once `init` ran: other bundled catalogues (the expressions) are read with it. */
+    val appContext: Context? get() = context
+
     fun init(context: Context) {
         this.context = context.applicationContext
         featuredLemmas = runCatching {

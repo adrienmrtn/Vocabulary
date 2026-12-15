@@ -36,12 +36,15 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
         val store = UserStore.state
         if (kind == Kind.Everything) {
             val answers = store.onboarding
-            return rankForMember(
-                Catalog.feed,
-                level = answers[LEVEL_ANSWER]?.firstOrNull()?.toIntOrNull() ?: 0,
+            return everyday(
+                Catalog.all,
+                day = Days.todayOrdinal(),
+                level = WordDifficulty.level,
                 topics = (answers[TOPICS_ANSWER] ?: emptyList()).mapNotNull { name ->
                     Topic.all.firstOrNull { it.name == name }?.slug
                 }.toSet(),
+                seen = store.history.map { it.lemma }.toSet(),
+                today = Catalog.feed.firstOrNull(),
             )
         }
         val seen = store.history.map { it.lemma }.toSet()
@@ -90,6 +93,40 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
             .firstOrNull { it.id == id } ?: everything
 
         /**
+         * The unfiltered feed: twenty words of the member's difficulty, those
+         * never seen first, then those of the topics they chose. The order
+         * changes each day and stays the same all day. Today's word, the one
+         * the widget shows, opens the feed when it fits.
+         */
+        fun everyday(
+            all: List<Word>,
+            day: Long,
+            level: Int,
+            topics: Set<String>,
+            seen: Set<String>,
+            today: Word?,
+        ): List<Word> {
+            val fitting = all.filter { level == 0 || it.level == level }
+            // A language with too few words at that level borrows from the others.
+            val pool = if (fitting.size >= 20) fitting else all
+            if (pool.isEmpty()) return emptyList()
+            val dealt = WordPicker.feed(pool, day, size = pool.size)
+            fun rank(word: Word): Int {
+                val fresh = word.text !in seen
+                val onTopic = word.topics?.any { it in topics } == true
+                return (if (fresh) 2 else 0) + (if (onTopic) 1 else 0)
+            }
+            var result = dealt.withIndex()
+                .sortedWith(compareByDescending<IndexedValue<Word>> { rank(it.value) }.thenBy { it.index })
+                .map { it.value }
+                .take(20)
+            if (today != null && (level == 0 || today.level == level)) {
+                result = (listOf(today) + result.filter { it.text != today.text }).take(20)
+            }
+            return result
+        }
+
+        /**
          * Today's words, starting with those that fit what the member said in
          * the onboarding: their topics first, then their level. Otherwise in
          * the day's order.
@@ -103,5 +140,29 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
                 .sortedWith(compareByDescending<IndexedValue<Word>> { fit(it.value) }.thenBy { it.index })
                 .map { it.value }
         }
+    }
+}
+
+/**
+ * How hard the words are: the level the onboarding test found, unless the
+ * member picked another from the feed's options. As `WordDifficulty` on iOS.
+ */
+object WordDifficulty {
+    /** The level found by the test (1 to 3), or 0 when it was not taken. */
+    val estimated: Int
+        get() = UserStore.state.onboarding[FeedFilter.LEVEL_ANSWER]?.firstOrNull()?.toIntOrNull() ?: 0
+
+    /** The level the words are dealt at: 1 to 3, or 0 for every level. */
+    val level: Int
+        get() {
+            val chosen = Settings.wordDifficulty.value
+            return if (chosen in 1..3) chosen else estimated
+        }
+
+    fun name(level: Int): String = when (level) {
+        1 -> "Everyday words"
+        2 -> "Refined words"
+        3 -> "Rare words"
+        else -> "All words"
     }
 }
