@@ -203,6 +203,7 @@ object Images {
         "ch_rush" to R.drawable.ch_rush,
         "ch_sprint" to R.drawable.ch_sprint,
         "char_austen" to R.drawable.char_austen,
+        "char_bovary" to R.drawable.char_bovary,
         "char_dickinson" to R.drawable.char_dickinson,
         "char_emma" to R.drawable.char_emma,
         "char_flaubert" to R.drawable.char_flaubert,

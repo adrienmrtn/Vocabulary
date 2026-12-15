@@ -46,6 +46,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
@@ -157,7 +158,7 @@ fun FeedQuizPage(quiz: FeedQuiz, theme: AppTheme) {
                     style = if (guessing) sans(16, FontWeight.Medium) else serif(21),
                     radius = if (guessing) 18.dp else 28.dp, minHeight = if (guessing) 54.dp else 56.dp,
                     horizontal = if (guessing) 18.dp else 22.dp, vertical = if (guessing) 12.dp else 0.dp,
-                    maxLines = if (guessing) 3 else 1,
+                    maxLines = if (guessing) 3 else 1, modifier = Modifier.testTag("feed_answer"),
                 ) { choose(option) }
             }
         }
@@ -232,7 +233,7 @@ fun ExpressionPage(item: Idiom, theme: AppTheme, open: () -> Unit) {
                 AnswerRow(
                     option, revealed = picked != null, isAnswer = index == choices.second, isPicked = index == picked,
                     ink = ink, idleFill = ink.copy(alpha = 0.06f), idleStroke = ink.copy(alpha = 0.22f),
-                    style = sans(16, FontWeight.Medium),
+                    style = sans(16, FontWeight.Medium), modifier = Modifier.testTag("expression_answer"),
                 ) {
                     if (picked == null) {
                         val right = index == choices.second

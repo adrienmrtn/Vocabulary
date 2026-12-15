@@ -60,6 +60,7 @@ import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -232,6 +233,7 @@ private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -
                         choice, revealed = picked != null, isAnswer = index == quiz.answer, isPicked = index == picked,
                         ink = Palette.ink, idleFill = Color.White, idleStroke = Palette.line,
                         style = sans(17, FontWeight.SemiBold), minHeight = 56.dp, maxLines = 4,
+                        modifier = Modifier.testTag("story_answer"),
                     ) {
                         if (picked == null) {
                             val right = index == quiz.answer

@@ -1,0 +1,14 @@
+# Taps ${BUTTON} until ${PAGE} is gone: for pages that play themselves, whose
+# button only works once they are over (a first tap may only finish the writing).
+appId: com.vikstudios.bovary
+---
+- repeat:
+    times: 12
+    while:
+      visible: ${PAGE}
+    commands:
+      - runFlow: anr.yaml
+      - tapOn: ${BUTTON}
+      - waitForAnimationToEnd:
+          timeout: 2500
+- assertNotVisible: ${PAGE}

@@ -1,4 +1,5 @@
-# The Words tab: the feed, a word's story, favourite, bookmark, the feed's options, the crown.
+# The Words tab: the feed, a word's story, favourite, bookmark, the feed's
+# options, the crown, then down the feed: a question and an expression with its story.
 appId: com.vikstudios.bovary
 ---
 - launchApp
@@ -9,31 +10,21 @@ appId: com.vikstudios.bovary
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_01_feed
-- swipe:
-    direction: UP
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_02_feed_second
-- swipe:
-    direction: UP
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_03_feed_third
 # The word's story
 - tapOn: "Discover its story"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_04_story
+- takeScreenshot: 02_02_story
 - scroll
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_05_story_bottom
+- takeScreenshot: 02_03_story_bottom
 - back
 - waitForAnimationToEnd
 - assertVisible: "Discover its story"
 # Favourite
 - tapOn: "Favorite"
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_06_favorited
+- takeScreenshot: 02_04_favorited
 # Bookmark: a new collection
 - tapOn: "Add to a collection"
 - runFlow: common/anr.yaml
@@ -41,7 +32,7 @@ appId: com.vikstudios.bovary
     visible: "New collection"
     timeout: 5000
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_07_collection_sheet
+- takeScreenshot: 02_05_collection_sheet
 - tapOn: "New collection"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
@@ -49,15 +40,15 @@ appId: com.vikstudios.bovary
     timeout: 5000
 - inputText: "Weekend"
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_08_new_collection
+- takeScreenshot: 02_06_new_collection
 - tapOn: "Create"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_09_collection_created
+- takeScreenshot: 02_07_collection_created
 - assertVisible: "Weekend.*"
 - tapOn: "Done"
 - waitForAnimationToEnd
-# The three dots: a filter, then History
+# The feed's options: a filter, then History
 - tapOn: "Feed options"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
@@ -65,16 +56,16 @@ appId: com.vikstudios.bovary
     timeout: 5000
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_10_feed_options
+- takeScreenshot: 02_08_feed_options
 - tapOn: "Everyday words"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_11_filtered
+- takeScreenshot: 02_09_filtered
 - runFlow:
     when:
       visible: "Plans are not available right now.|Restore"
     commands:
-      - takeScreenshot: 02_11b_filter_offer
+      - takeScreenshot: 02_09b_filter_offer
       - runFlow: common/close_offer.yaml
 - tapOn: "Feed options"
 - runFlow: common/anr.yaml
@@ -91,21 +82,108 @@ appId: com.vikstudios.bovary
 - scrollUntilVisible:
     element: "History"
     direction: DOWN
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_10_feed_options_bottom
 - tapOn: "History"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_12_history
+- takeScreenshot: 02_11_history
 - back
 - waitForAnimationToEnd
 - back
 - waitForAnimationToEnd
 # The crown opens the offer.
-- tapOn: "Premium|Offer ends in.*"
+- tapOn: "Premium"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_13_crown_offer
+- takeScreenshot: 02_12_crown_offer
 - runFlow: common/close_offer.yaml
 - waitForAnimationToEnd
 - assertVisible: "Discover its story"
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_14_back_home
+- takeScreenshot: 02_13_back_home
+# Down the feed: a second word, then a question after every second word.
+- swipe:
+    direction: UP
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_14_feed_second
+- repeat:
+    times: 6
+    while:
+      notVisible: "Guess what it means:|You saw it a moment ago. Which word means:"
+    commands:
+      - swipe:
+          direction: UP
+      - waitForAnimationToEnd
+      - runFlow: common/anr.yaml
+- assertVisible: "Guess what it means:|You saw it a moment ago. Which word means:"
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_15_quiz
+- tapOn:
+    id: "feed_answer"
+    index: 0
+- extendedWaitUntil:
+    visible: "Exactly!|Almost. Now you know it."
+    timeout: 5000
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_16_quiz_answered
+# An expression: a guess, then its story, chapter by chapter, and its question.
+- repeat:
+    times: 8
+    while:
+      notVisible: "What do you think it means\\?"
+    commands:
+      - swipe:
+          direction: UP
+      - waitForAnimationToEnd
+      - runFlow: common/anr.yaml
+- assertVisible: "What do you think it means\\?"
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_17_expression
+- tapOn:
+    id: "expression_answer"
+    index: 0
+- waitForAnimationToEnd:
+    timeout: 3000
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_18_expression_guessed
+- tapOn: "Read the story"
+- runFlow: common/anr.yaml
+- extendedWaitUntil:
+    visible: "Continue the story|Done"
+    timeout: 10000
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_19_expression_story
+- repeat:
+    times: 8
+    while:
+      visible: "Continue the story"
+    commands:
+      - tapOn: "Continue the story"
+      - waitForAnimationToEnd:
+          timeout: 3000
+      - runFlow: common/anr.yaml
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_20_expression_story_end
+- runFlow:
+    when:
+      visible:
+        id: "story_answer"
+    commands:
+      - tapOn:
+          id: "story_answer"
+          index: 0
+      - waitForAnimationToEnd:
+          timeout: 3000
+      - takeScreenshot: 02_21_expression_quiz
+- scrollUntilVisible:
+    element: "Done"
+    direction: DOWN
+- tapOn: "Done"
+- waitForAnimationToEnd
+- assertVisible: "Already read"
+- runFlow: common/anr.yaml
+- takeScreenshot: 02_22_expression_read
