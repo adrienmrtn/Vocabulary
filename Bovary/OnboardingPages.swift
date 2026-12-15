@@ -1681,12 +1681,19 @@ struct BenefitsPage: View {
     @State private var finished = false
 
     private let title = split(tr("With Bovary, you'll"))
+    /// How many words of the title are written by hand: up to its last comma.
+    /// The rest, "you'll", is set in the title face on its own line.
+    private var handCount: Int {
+        guard let last = title.lastIndex(where: { $0.hasSuffix(",") || $0.hasSuffix("،") || $0.hasSuffix("、") }),
+              last < title.count - 1 else { return title.count }
+        return last + 1
+    }
     private let benefits: [(symbol: String, words: [String])] = [
-        ("sparkles", split(tr("Think more clearly"))),
+        ("star", split(tr("Think more clearly"))),
         ("globe", split(tr("Understand your culture better"))),
-        ("heart.fill", split(tr("Put your emotions into words"))),
-        ("person.2.fill", split(tr("Feel more confident in conversations"))),
-        ("quote.bubble.fill", split(tr("Speak more eloquently")))
+        ("heart", split(tr("Put your emotions into words"))),
+        ("person", split(tr("Feel more confident in conversations"))),
+        ("quote.opening", split(tr("Speak more eloquently")))
     ]
 
     /// How many words come before a given benefit.
@@ -1698,24 +1705,35 @@ struct BenefitsPage: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            Spacer(minLength: 12)
-            // "With Bovary, you'll", in handwriting.
-            title.enumerated().reduce(Text(verbatim: "")) { text, item in
-                text + Text(verbatim: item.element + " ")
-                    .foregroundColor(Color.brandBlue.opacity(item.offset < shown ? 1 : 0))
+            // "With Bovary," in handwriting, then "you'll" under it.
+            VStack(alignment: .leading, spacing: 0) {
+                title.prefix(handCount).enumerated().reduce(Text(verbatim: "")) { text, item in
+                    text + Text(verbatim: item.element + " ")
+                        .foregroundColor(Color.brandBlue.opacity(item.offset < shown ? 1 : 0))
+                }
+                .font(.hand(46))
+                if handCount < title.count {
+                    title.dropFirst(handCount).enumerated().reduce(Text(verbatim: "")) { text, item in
+                        text + Text(verbatim: item.element + " ")
+                            .foregroundColor(Color.ink.opacity(item.offset + handCount < shown ? 1 : 0))
+                    }
+                    .font(.slab(27))
+                }
             }
-            .font(.hand(44))
             .fixedSize(horizontal: false, vertical: true)
+            .padding(.top, 26)
+            .accessibilityElement(children: .ignore)
             .accessibilityLabel(title.joined(separator: " "))
             VStack(spacing: 10) {
                 ForEach(benefits.indices, id: \.self) { index in
                     let tinted = index.isMultiple(of: 2)
                     HStack(spacing: 14) {
                         Image(systemName: benefits[index].symbol)
-                            .font(.system(size: 17, weight: .semibold))
+                            .font(.system(size: 16, weight: .medium))
                             .foregroundStyle(Color.brandBlue)
                             .frame(width: 40, height: 40)
-                            .background(Circle().fill(tinted ? Color.white : Color.blueTint))
+                            .background(Circle().fill(Color.white))
+                            .overlay(Circle().strokeBorder(tinted ? Color.clear : Color.blueTint, lineWidth: 1.5))
                         written(benefits[index].words, shown: shown - start(index))
                             .font(.figtree(17, .medium))
                             .multilineTextAlignment(.leading)
@@ -1810,13 +1828,36 @@ struct ManifestoPage: View {
         return text
     }
 
+    /// The conviction, with "most useful" on pink and "simplest" on mint,
+    /// as each language says them.
+    private var conviction: AttributedString {
+        var text = AttributedString(statement)
+        guard let marks = Self.marks[Translations.language.rawValue] else { return text }
+        if let range = text.range(of: marks.useful) { text[range].backgroundColor = Color(hex: 0xFFC2DF) }
+        if let range = text.range(of: marks.simple) { text[range].backgroundColor = Color(hex: 0xCFF5EF) }
+        return text
+    }
+
+    private static let marks: [String: (useful: String, simple: String)] = [
+        "en": ("most useful", "simplest"), "ar": ("أنفع", "أبسطه"), "cs": ("nejužitečnější", "nejsnazší"),
+        "da": ("mest nyttige", "enkleste"), "de": ("Nützlichste", "Einfachste"), "el": ("πιο χρήσιμο", "πιο απλό"),
+        "es": ("más útil", "más sencillo"), "fi": ("hyödyllisin", "helpoin"), "fr": ("plus utile", "plus simple"),
+        "he": ("הכי שימושי", "הכי פשוט"), "hr": ("najkorisnije", "najjednostavnije"),
+        "hu": ("leghasznosabb", "legegyszerűbb"), "it": ("più utile", "più semplice"), "ja": ("役に立ち", "シンプル"),
+        "nb": ("nyttigste", "enkleste"), "nl": ("nuttigste", "makkelijkste"), "pl": ("najprzydatniejsza", "najprostsza"),
+        "pt-BR": ("mais útil", "mais simples"), "pt-PT": ("mais útil", "mais simples"),
+        "ro": ("cel mai util", "cel mai simplu"), "ru": ("самое полезное", "самое простое"),
+        "sk": ("najužitočnejšie", "najľahšie"), "sl": ("najbolj uporabna", "najpreprostejša"),
+        "sv": ("mest användbara", "enklaste"), "tr": ("en faydalı", "en basit")
+    ]
+
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             Spacer(minLength: 12)
             if lead {
-                Text(statement)
-                    .font(.slab(31, .heavy))
-                    .lineSpacing(6)
+                Text(conviction)
+                    .font(.slab(33, .heavy))
+                    .lineSpacing(8)
                     .fixedSize(horizontal: false, vertical: true)
                     .reveal(phase >= 1)
             } else {
@@ -1831,7 +1872,7 @@ struct ManifestoPage: View {
             }
             if !answer.isEmpty {
                 VStack(alignment: .leading, spacing: 2) {
-                    HandText(text: answer, size: 38)
+                    HandText(text: answer, size: lead ? 40 : 38)
                     if lead {
                         WavyUnderline()
                             .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 4, lineCap: .round))
@@ -1845,7 +1886,7 @@ struct ManifestoPage: View {
             HStack {
                 Spacer()
                 if lead {
-                    Mascot(size: 80, pose: "peek")
+                    Mascot(size: 100, pose: "peek")
                         .padding(.trailing, 4)
                         .padding(.bottom, 6)
                 }

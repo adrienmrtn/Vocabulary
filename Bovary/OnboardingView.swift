@@ -873,9 +873,9 @@ private struct AccountPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 12)
             VStack(spacing: 0) {
                 MascotDisc(pose: "cheer", size: 200)
+                    .padding(.top, 30)
                 Text(tr("Save your progress"))
                     .font(.slab(27))
                     .multilineTextAlignment(.center)
@@ -892,7 +892,7 @@ private struct AccountPage: View {
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,
             // and each logo sits in a slot of the same width.
-            VStack(spacing: 10) {
+            VStack(spacing: 12) {
                 provider(.apple, title: "Continue with Apple", dark: true) {
                     Image(systemName: "apple.logo")
                         .font(.system(size: 20, weight: .medium))
@@ -912,10 +912,10 @@ private struct AccountPage: View {
                     next()
                 } label: {
                     Text(tr("Continue without an account"))
-                        .font(.system(size: 16, weight: .semibold))
+                        .font(.figtree(16, .bold))
                         .foregroundStyle(Color.muted)
                         .frame(maxWidth: .infinity)
-                        .frame(height: 48)
+                        .frame(height: 44)
                         .contentShape(Rectangle())
                 }
                 .rise(0.34)
@@ -944,13 +944,13 @@ private struct AccountPage: View {
                     .frame(width: 24, height: 24)
                     .accessibilityHidden(true)
                 Text(tr(title))
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(.figtree(18, .bold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
-            .frame(height: 60)
+            .frame(height: 56)
             .background(Capsule().fill(dark ? Color.black : Color.white))
             .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
             .contentShape(Capsule())
@@ -1029,13 +1029,13 @@ private struct LoginSheet: View {
                     .frame(width: 24, height: 24)
                     .accessibilityHidden(true)
                 Text(tr(title))
-                    .font(.system(size: 17, weight: .semibold))
+                    .font(.figtree(18, .bold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
-            .frame(height: 60)
+            .frame(height: 56)
             .background(Capsule().fill(dark ? Color.black : Color.white))
             .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
             .contentShape(Capsule())
