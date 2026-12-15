@@ -246,7 +246,7 @@ private struct GlassSlider: View {
                 Capsule().fill(Color.white.opacity(0.35))
                 // The filled part wraps the thumb.
                 Capsule()
-                    .fill(LinearGradient(colors: [Color(hex: 0x7FAAFF), Color.brandBlue],
+                    .fill(LinearGradient(colors: [Color(hex: 0x6FD3C6), Color.brandBlue],
                                          startPoint: .leading, endPoint: .trailing))
                     .frame(width: x + thumb + inset)
                     .shadow(color: Color.brandBlue.opacity(0.35), radius: 10, y: 4)
@@ -924,7 +924,7 @@ private struct HomeScreenArt: View {
 
     var body: some View {
         ZStack {
-            LinearGradient(colors: [Color(hex: 0xCFE0FF), Color(hex: 0xFFE9DC)], startPoint: .top, endPoint: .bottom)
+            LinearGradient(colors: [Color.blueTint, Color(hex: 0xFFE9DC)], startPoint: .top, endPoint: .bottom)
             VStack(spacing: 16) {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(tr("WORD OF THE DAY"))

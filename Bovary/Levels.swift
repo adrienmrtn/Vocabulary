@@ -1277,7 +1277,7 @@ struct LevelHero: View {
         .padding(20)
         .background(
             RoundedRectangle(cornerRadius: 26, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x3D7BFF)],
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
                                      startPoint: .topLeading, endPoint: .bottomTrailing))
         )
         .shadow(color: Color.brandBlue.opacity(0.3), radius: 18, y: 10)

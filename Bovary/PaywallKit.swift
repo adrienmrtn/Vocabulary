@@ -117,15 +117,17 @@ struct OfferHeadline: View {
     var size: CGFloat = 31
 
     private var line: AttributedString {
-        let rest: String
+        var rest: String
         if let monthly {
             rest = tr(" then %@ per year (%@/mo)", price, monthly)
         } else {
             rest = tr(" then %@ per %@", price, periodName)
         }
+        // No line break right after the slash of "1,67 €/mo".
+        rest = rest.replacingOccurrences(of: "/", with: "/\u{2060}")
         guard let days else {
-            return AttributedString(monthly.map { tr("%@ per year (%@/mo)", price, $0) }
-                                    ?? tr("%@ per %@", price, periodName))
+            let plain = monthly.map { tr("%@ per year (%@/mo)", price, $0) } ?? tr("%@ per %@", price, periodName)
+            return AttributedString(plain.replacingOccurrences(of: "/", with: "/\u{2060}"))
         }
         var free = AttributedString(tr(" Try %@ days for free, ", "\(days)"))
         free.backgroundColor = Color.blueTint
