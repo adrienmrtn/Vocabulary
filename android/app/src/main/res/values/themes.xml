@@ -10,5 +10,9 @@
         <item name="android:windowLightStatusBar">true</item>
     </style>
 
-    <style name="Theme.Bovary.Starting" parent="Theme.Bovary" />
+    <!-- The window before the first frame: the teal of the splash (SplashView), so nothing flashes. -->
+    <style name="Theme.Bovary.Starting" parent="Theme.Bovary">
+        <item name="android:windowBackground">@color/brand_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
 </resources>

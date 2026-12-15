@@ -6,6 +6,7 @@ import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleOut
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -26,7 +27,8 @@ private object Launch {
 
 /**
  * Shows the onboarding once, then the tabbed app. The hand-off is a soft cross-fade.
- * The splash (SplashView) covers everything at each launch, then fades out.
+ * The splash (SplashView) covers everything at each launch, then fades out
+ * as the first page of the onboarding rises.
  */
 @Composable
 fun RootView(onboarded: Boolean) {
@@ -41,7 +43,9 @@ fun RootView(onboarded: Boolean) {
             label = "root") { done ->
             if (done) MainTabs() else OnboardingView(onFinish = { Settings.hasOnboarded.value = true })
         }
-        AnimatedVisibility(Launch.splash, enter = EnterTransition.None, exit = fadeOut(tween(500))) {
+        // It lifts as it fades, a little larger, as on iOS.
+        AnimatedVisibility(Launch.splash, enter = EnterTransition.None,
+            exit = fadeOut(tween(SPLASH_FADE_MILLIS)) + scaleOut(tween(SPLASH_FADE_MILLIS), targetScale = 1.06f)) {
             SplashView()
         }
     }
