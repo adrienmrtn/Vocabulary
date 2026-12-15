@@ -4,7 +4,6 @@ import android.Manifest
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
-import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -14,14 +13,13 @@ import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
-import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -45,31 +43,26 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.HourglassBottom
-import androidx.compose.material.icons.automirrored.filled.TrendingUp
-import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.AutoAwesome
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.FormatQuote
-import androidx.compose.material.icons.filled.GpsFixed
-import androidx.compose.material.icons.filled.Groups
-import androidx.compose.material.icons.filled.Language
-import androidx.compose.material.icons.filled.Notifications
-import androidx.compose.material.icons.filled.RadioButtonUnchecked
-import androidx.compose.material.icons.filled.Remove
-import androidx.compose.material.icons.filled.Schedule
-import androidx.compose.material.icons.filled.TrackChanges
-import androidx.compose.material.icons.filled.Verified
 import androidx.compose.material.icons.automirrored.filled.CallMade
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.FormatQuote
+import androidx.compose.material.icons.filled.Remove
+import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material.icons.outlined.Language
+import androidx.compose.material.icons.outlined.Person
+import androidx.compose.material.icons.outlined.StarBorder
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.TimePickerDefaults
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -84,6 +77,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -93,20 +88,27 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.PathMeasure
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import androidx.core.content.ContextCompat
+import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
@@ -120,35 +122,34 @@ import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.Word
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.notify.Notifications
+import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
-import com.vikstudios.bovary.ui.components.Bubble
 import com.vikstudios.bovary.ui.components.FillImage
-import com.vikstudios.bovary.ui.components.FloatingArt
-import com.vikstudios.bovary.ui.components.IconTile
-import com.vikstudios.bovary.ui.components.Mascot
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
-import com.vikstudios.bovary.ui.components.OnboardingPage
 import com.vikstudios.bovary.ui.components.PrimaryButton
-import com.vikstudios.bovary.ui.components.Speech
-import com.vikstudios.bovary.ui.components.TapToContinue
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pop
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reveal
 import com.vikstudios.bovary.ui.components.rise
-import com.vikstudios.bovary.ui.components.softShadow
+import com.vikstudios.bovary.ui.hand
+import com.vikstudios.bovary.ui.onboarding.kit.FitText
+import com.vikstudios.bovary.ui.onboarding.kit.HandText
+import com.vikstudios.bovary.ui.onboarding.kit.Mascot
+import com.vikstudios.bovary.ui.onboarding.kit.MascotDisc
+import com.vikstudios.bovary.ui.onboarding.kit.OnboardingPage
+import com.vikstudios.bovary.ui.onboarding.kit.Slate
+import com.vikstudios.bovary.ui.onboarding.kit.SmallCaps
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
+import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.time.LocalTime
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
-import kotlin.math.PI
-import kotlin.math.cos
-import kotlin.math.sin
 
 /** The activity behind a Compose context, for sign-in and permission requests. */
 internal fun Context.findActivity(): Activity? {
@@ -173,11 +174,11 @@ internal fun uses24Hours(): Boolean =
 // Words through the day
 
 /**
- * Asks for the right to notify, the Android way: what Bovary will send, one
- * button that shows the system's request (Android 13 and later), and "Not now".
- * How many words and when stay in Profile, Reminders, with their defaults.
- * The system is asked once: after a refusal the page only moves on, and
- * Reminders explains how to turn notifications on.
+ * Where the daily words are planned: one notification at a time drops onto a
+ * teal panel, and under it how many words and when. The button shows the
+ * system's request (Android 13 and later); "Not now" goes on without it. The
+ * system is asked once: after a refusal the page only moves on, and Reminders
+ * explains how to turn notifications on.
  */
 @Composable
 internal fun NotificationsPage(next: () -> Unit) {
@@ -202,8 +203,9 @@ internal fun NotificationsPage(next: () -> Unit) {
         Notifications.scheduleWords(context)
         next()
     }
+    val asking = !allowed && canAsk && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
     OnboardingPage(
-        cta = if (allowed || !canAsk) "Continue" else "Turn on notifications",
+        cta = if (asking) "Allow and Save" else "Continue",
         next = {
             when {
                 allowed -> {
@@ -211,8 +213,7 @@ internal fun NotificationsPage(next: () -> Unit) {
                     Notifications.scheduleWords(context)
                     next()
                 }
-                canAsk && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU ->
-                    permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                asking -> permission.launch(Manifest.permission.POST_NOTIFICATIONS)
                 else -> {
                     log(false, asked = false)
                     next()
@@ -220,18 +221,65 @@ internal fun NotificationsPage(next: () -> Unit) {
             }
         },
         title = tr("Get words throughout the day"),
-        subtitle = tr("Bovary sends you a few new words through the day. You choose how many and when, in Reminders."),
-        mascot = 112.dp,
-        centered = true,
-        secondary = if (!allowed && canAsk) "Not now" else null,
+        subtitle = tr("Only words, never ads."),
+        footnote = tr("You can change this anytime."),
+        secondary = if (asking) "Not now" else null,
         onSecondary = {
             log(false, asked = false, skipped = true)
             next()
         },
     ) {
-        Box(Modifier.size(72.dp).rise(0.2).clip(CircleShape).background(Palette.blueTint).clearAndSetSemantics {},
-            contentAlignment = Alignment.Center) {
-            Icon(Icons.Filled.Notifications, null, tint = Palette.brandBlue, modifier = Modifier.size(36.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
+            NotificationBanner()
+            ReminderSettings(Modifier.rise(0.2))
+        }
+    }
+}
+
+/** One notification at a time, on a teal panel with words written behind it. */
+@Composable
+private fun NotificationBanner() {
+    val words = remember { Catalog.showcase }
+    var step by remember { mutableIntStateOf(0) }
+    LaunchedEffect(Unit) {
+        // In silence: there are controls to set on this page.
+        while (true) {
+            delay(1700)
+            step++
+        }
+    }
+    val shape = RoundedCornerShape(24.dp)
+    Box(Modifier.fillMaxWidth().clip(shape).background(Palette.brandBlue).clearAndSetSemantics {}) {
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            listOf(Triple("lucid", Offset(-6f, -4f), -10f), Triple("serene", Offset(230f, 6f), 8f),
+                Triple("novel", Offset(150f, 104f), -6f), Triple("brisk", Offset(-10f, 102f), 6f)).forEach { (text, spot, turn) ->
+                Text(text, style = hand(34), color = Color.White.copy(alpha = 0.12f), softWrap = false,
+                    modifier = Modifier.offset(spot.x.dp, spot.y.dp).graphicsLayer { rotationZ = turn })
+            }
+        }
+        AnimatedContent(step, transitionSpec = {
+            (slideInVertically(spring(dampingRatio = 0.78f, stiffness = 300f)) { -it } + fadeIn(tween(250)))
+                .togetherWith(fadeOut(tween(200)) + scaleOut(tween(200), targetScale = 0.96f))
+        }, label = "banner", modifier = Modifier.fillMaxWidth().height(96.dp + 34.dp)
+            .padding(start = 16.dp, end = 16.dp, top = 18.dp, bottom = 16.dp)) { shown ->
+            val word = words.getOrNull(shown % maxOf(words.size, 1)) ?: Catalog.featured
+            Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.92f))
+                .padding(12.dp), verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Box(Modifier.size(38.dp).clip(RoundedCornerShape(9.dp)).background(Palette.brandBlue),
+                    contentAlignment = Alignment.Center) {
+                    Image(painterResource(R.drawable.mascot_zen), null, contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(32.dp))
+                }
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Row {
+                        Text("Bovary", style = sans(13, FontWeight.Bold), color = Palette.ink)
+                        Spacer(Modifier.weight(1f))
+                        Text(tr("now"), style = sans(13), color = Palette.muted)
+                    }
+                    Text(word.text, style = sans(15, FontWeight.Bold), color = Palette.ink, maxLines = 1)
+                    Text(word.meaning, style = sans(14), color = Color(0xFF3E4549), maxLines = 2, overflow = TextOverflow.Ellipsis)
+                }
+            }
         }
     }
 }
@@ -319,11 +367,66 @@ private fun StepButton(icon: ImageVector, label: String, action: () -> Unit) {
     }
 }
 
+// Theme
+
+/** The themes as six small word cards, three by two, each with its name. */
+@Composable
+internal fun OnboardingThemeCards() {
+    val chosen = Settings.theme.value
+    val word = remember { Catalog.featured }
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+        Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            AppTheme.all.chunked(3).forEachIndexed { row, items ->
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    items.forEachIndexed { column, item ->
+                        val index = row * 3 + column
+                        val on = index == chosen
+                        val label = tr(item.name)
+                        Column(
+                            Modifier.weight(1f).rise(0.06 + index * 0.04)
+                                .semantics(mergeDescendants = true) { contentDescription = label; selected = on }
+                                .pressable {
+                                    Haptics.select()
+                                    Analytics.track("theme_changed", mapOf("theme" to index, "before" to chosen))
+                                    Settings.theme.value = index
+                                    UserStore.settingsChanged()
+                                },
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(6.dp),
+                        ) {
+                            val shape = RoundedCornerShape(18.dp)
+                            val ring by animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = 0.7f), label = "ring")
+                            Column(
+                                Modifier.fillMaxWidth().height(150.dp)
+                                    .border(6.dp * ring, Palette.brandBlue.copy(alpha = ring), RoundedCornerShape(21.dp))
+                                    .padding(3.dp * ring)
+                                    .clip(shape).background(item.ground)
+                                    .border(if (on) 3.dp else 1.dp, if (on) Color.White else Palette.line, shape)
+                                    .padding(12.dp),
+                            ) {
+                                FitText(tr("WORD OF THE DAY"), sans(8, FontWeight.Bold).copy(letterSpacing = 0.6.sp),
+                                    item.text.copy(alpha = 0.7f))
+                                Spacer(Modifier.weight(1f))
+                                FitText(word.text, slab(17, FontWeight.ExtraBold), item.text, smallest = 0.5f)
+                                Text(word.meaning, style = sans(10), color = item.text.copy(alpha = 0.85f), maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 3.dp))
+                            }
+                            Text(label, style = sans(14, if (on) FontWeight.Bold else FontWeight.Medium),
+                                color = if (on) Palette.ink else Palette.muted, maxLines = 1)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
 // Loading
 
 /**
  * A short wait between the questions and the profile. Nothing is computed
- * here: the bar fills on a timer and names three steps, then a button appears.
+ * here: a teal ring fills around Bovary, who meditates on a mint disc, and
+ * names three steps; then a button appears.
  */
 @Composable
 internal fun LoadingPage(next: () -> Unit) {
@@ -332,6 +435,7 @@ internal fun LoadingPage(next: () -> Unit) {
     var done by remember { mutableIntStateOf(0) }
     var ready by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) {
+        // 40 small steps over about four seconds, with a tick as each line completes.
         for (tick in 1..40) {
             delay(100)
             progress = tick / 40f
@@ -346,29 +450,68 @@ internal fun LoadingPage(next: () -> Unit) {
         ready = true
     }
     val shown by animateFloatAsState(progress, tween(200), label = "progress")
+    val percent = (progress * 100).toInt()
     Column(Modifier.fillMaxSize().padding(start = OnboardingLayout.side, end = OnboardingLayout.side,
         bottom = OnboardingLayout.bottom), horizontalAlignment = Alignment.CenterHorizontally) {
-        Spacer(Modifier.weight(1f))
-        FloatingArt("result", 190.dp)
-        Text(tr(if (ready) "Your profile is ready" else "Creating your profile"), style = serif(28), color = Palette.ink,
-            textAlign = TextAlign.Center, modifier = Modifier.padding(top = 34.dp).rise(0.15))
-        Text(tr("%@%%", "${(progress * 100).toInt()}"), style = serif(44), color = Palette.brandBlue,
-            modifier = Modifier.padding(top = 14.dp))
-        LinearProgressIndicator(progress = { shown }, color = Palette.brandBlue, trackColor = Palette.line,
-            drawStopIndicator = {}, modifier = Modifier.padding(horizontal = 40.dp).padding(top = 10.dp).fillMaxWidth()
-                .height(8.dp).clip(CircleShape))
-        Column(Modifier.padding(top = 34.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        AnimatedContent(ready, transitionSpec = { fadeIn(tween(250)) togetherWith fadeOut(tween(250)) },
+            label = "title", modifier = Modifier.padding(top = 30.dp).rise(0.1)) { isReady ->
+            Text(tr(if (isReady) "Your profile is ready" else "Creating your profile"), style = slab(24),
+                color = Palette.ink, textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+        }
+        val label = tr("Progress")
+        Box(Modifier.padding(top = 40.dp).size(250.dp).clearAndSetSemantics { contentDescription = "$label $percent %" },
+            contentAlignment = Alignment.Center) {
+            Canvas(Modifier.fillMaxSize()) {
+                val stroke = 14.dp.toPx()
+                val inset = stroke / 2
+                val arc = Size(size.width - stroke, size.height - stroke)
+                drawCircle(Palette.line, radius = size.minDimension / 2 - inset, style = Stroke(stroke))
+                drawArc(Palette.brandBlue, -90f, 360f * shown, false, Offset(inset, inset), arc,
+                    style = Stroke(stroke, cap = StrokeCap.Round))
+            }
+            Box(Modifier.padding(14.dp).fillMaxSize().clip(CircleShape).background(Palette.blueTint))
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Mascot(104.dp, "zen")
+                Text("$percent%", style = hand(40), color = Palette.brandBlue, modifier = Modifier.offset(y = (-8).dp))
+            }
+        }
+        Column(Modifier.padding(top = 34.dp).padding(horizontal = 14.dp).fillMaxWidth()) {
             steps.forEachIndexed { index, step ->
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Icon(if (index < done) Icons.Filled.CheckCircle else Icons.Filled.RadioButtonUnchecked, null,
-                        tint = if (index < done) Palette.brandBlue else Palette.line, modifier = Modifier.size(24.dp))
-                    Text(tr(step), style = sans(16, if (index < done) FontWeight.SemiBold else FontWeight.Normal),
-                        color = if (index <= done) Palette.ink else Palette.muted)
+                Row(Modifier.height(46.dp), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    StepMark(index, done, progress)
+                    Text(tr(step), style = sans(17), color = if (index < done) Palette.ink else Palette.muted)
                 }
             }
         }
-        Spacer(Modifier.weight(1f))
-        PrimaryButton("See my profile", Modifier.reveal(ready), enabled = ready, haptic = false, onClick = next)
+        Spacer(Modifier.heightIn(min = 12.dp).weight(1f))
+        PrimaryButton("See my profile", enabled = ready, haptic = false, onClick = next)
+    }
+}
+
+/** A step of the loading list: ticked once done, a turning arc while under way, an empty ring before. */
+@Composable
+private fun StepMark(index: Int, done: Int, progress: Float) {
+    val pop by animateFloatAsState(if (index < done) 1f else 0f, spring(dampingRatio = 0.6f), label = "tick")
+    Box(Modifier.size(26.dp), contentAlignment = Alignment.Center) {
+        when {
+            index < done -> Box(Modifier.fillMaxSize().graphicsLayer { scaleX = 0.6f + 0.4f * pop; scaleY = 0.6f + 0.4f * pop }
+                .clip(CircleShape).background(Palette.brandBlue), contentAlignment = Alignment.Center) {
+                Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(15.dp))
+            }
+            index == done -> Canvas(Modifier.fillMaxSize()) {
+                val stroke = 3.dp.toPx()
+                drawCircle(Palette.line, radius = size.minDimension / 2 - stroke / 2, style = Stroke(stroke))
+                rotate((progress * 40).toInt() * 36f) {
+                    drawArc(Palette.brandBlue, -90f, 252f, false, Offset(stroke / 2, stroke / 2),
+                        Size(size.width - stroke, size.height - stroke), style = Stroke(stroke, cap = StrokeCap.Round))
+                }
+            }
+            else -> Canvas(Modifier.fillMaxSize()) {
+                val stroke = 3.dp.toPx()
+                drawCircle(Palette.line, radius = size.minDimension / 2 - stroke / 2, style = Stroke(stroke))
+            }
+        }
     }
 }
 
@@ -393,16 +536,15 @@ data class TestResult(val count: Int, val score: Int) {
     }
 }
 
-/** What the answers add up to: the member's character and a level dial, three figures, topics and first words. */
+/** What the answers add up to: Bovary's bravo, the word profile on a bar, the topics picked and the first words. */
 @Composable
 internal fun ProfilePage(next: () -> Unit) {
     val answers = remember { UserStore.state.onboarding }
     val name = remember { UserStore.state.displayName }
     val known = remember { TestResult.of(answers) }
     val level = known.level
-    val weekly = remember { WeeklyGoal.current }
     val topics = answers[FeedFilter.TOPICS_ANSWER] ?: emptyList()
-    val focus = answers["Where does your vocabulary feel weakest?"] ?: emptyList()
+    // Three words of the member's level, as a taste of what comes first.
     val firstWords = remember {
         val match = Catalog.feed.filter { it.level == level + 1 }
         (match.ifEmpty { Catalog.feed }).take(3)
@@ -411,9 +553,9 @@ internal fun ProfilePage(next: () -> Unit) {
     LaunchedEffect(Unit) {
         // Kept, so the feed can start with words of this level.
         UserStore.setOnboarding(FeedFilter.LEVEL_ANSWER, listOf("${level + 1}"))
-        for (step in 1..5) {
+        for (step in 1..3) {
             // A part that is not shown takes no time.
-            if ((step == 3 && topics.isEmpty()) || (step == 4 && focus.isEmpty())) {
+            if (step == 2 && topics.isEmpty()) {
                 phase = step
                 continue
             }
@@ -429,113 +571,110 @@ internal fun ProfilePage(next: () -> Unit) {
                     bottom = OnboardingLayout.gap),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            Speech(if (name.isEmpty()) tr("Bravo!") else tr("Bravo, %@!", name),
-                tr("You already know %@ of the 18 words. The finest are still to come.", "${known.count}"),
-                mascot = 64.dp, modifier = Modifier.padding(bottom = 6.dp))
-            ProfileHero(name, known, level, phase >= 1, Modifier.reveal(phase >= 1))
-            Row(Modifier.reveal(phase >= 2), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Figure("$weekly", "words\na week", Icons.Filled.TrackChanges, Modifier.weight(1f))
-                Figure(formatted(weekly * 52), "new words\nin a year", Icons.AutoMirrored.Filled.TrendingUp, Modifier.weight(1f))
-                Figure("1 min", "a day\nis enough", Icons.Filled.Schedule, Modifier.weight(1f))
-            }
-            if (topics.isNotEmpty()) {
-                Column(Modifier.reveal(phase >= 3), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text(tr("What you'll read about"), style = sans(13, FontWeight.Medium), color = Palette.muted)
-                    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        topics.forEach { topic ->
-                            val shape = RoundedCornerShape(18.dp)
-                            Box(Modifier.size(132.dp, 92.dp).clip(shape)) {
-                                FillImage(Topic.all.firstOrNull { it.name == topic }?.image ?: "tile_topics", Modifier.fillMaxSize())
-                                Text(tr(topic), style = sans(13, FontWeight.Bold), color = Color.White,
-                                    modifier = Modifier.align(Alignment.BottomStart).padding(8.dp).clip(CircleShape)
-                                        .background(Palette.ink.copy(alpha = 0.75f)).padding(horizontal = 10.dp, vertical = 5.dp))
-                            }
-                        }
-                    }
+            Row(Modifier.padding(bottom = 6.dp).rise(0.05).semantics(mergeDescendants = true) { heading() },
+                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                MascotDisc("cheer", 72.dp)
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    FitText(if (name.isEmpty()) tr("Bravo!") else tr("Bravo, %@!", name), hand(34), Palette.brandBlue)
+                    Text(tr("You already know %@ of the 18 words. The finest are still to come.", "${known.count}"),
+                        style = sans(14), color = Slate)
                 }
             }
-            if (focus.isNotEmpty()) {
-                Row(Modifier.reveal(phase >= 4).fillMaxWidth().card(20.dp).padding(14.dp),
-                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                    Box(Modifier.size(48.dp).clip(CircleShape).background(Palette.blueTint), contentAlignment = Alignment.Center) {
-                        Icon(Icons.Filled.GpsFixed, null, tint = Palette.brandBlue, modifier = Modifier.size(22.dp))
-                    }
-                    Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                        Text(tr("Where we'll help most"), style = sans(13, FontWeight.Medium), color = Palette.muted)
-                        Text(focus.joinToString(", ") { tr(it) }, style = sans(16, FontWeight.SemiBold), color = Palette.ink)
-                    }
-                }
-            }
-            Column(Modifier.reveal(phase >= 5).fillMaxWidth().card(20.dp).padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Text(tr("Your first words"), style = sans(13, FontWeight.Medium), color = Palette.muted)
-                firstWords.forEach { word ->
-                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text(word.text, style = serif(21), color = Palette.ink)
-                        Text(word.meaning, style = sans(14), color = Palette.muted, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                    }
-                }
-            }
+            ProfileHero(name, known, phase >= 1, Modifier.reveal(phase >= 1))
+            if (topics.isNotEmpty()) TopicChips(topics, Modifier.padding(top = 4.dp).reveal(phase >= 2))
+            FirstWords(firstWords, Modifier.padding(top = 4.dp).reveal(phase >= 3))
         }
         OnboardingFooter("Continue", onClick = next)
     }
 }
 
+/**
+ * The word profile: the name, and where the test puts the member on a bar
+ * that runs from mint to deep teal.
+ */
 @Composable
-private fun ProfileHero(name: String, known: TestResult, level: Int, shown: Boolean, modifier: Modifier) {
-    val levels = listOf("Beginner", "Intermediate", "Advanced")
-    val fraction by animateFloatAsState(
-        if (shown) maxOf(0.06f, known.score / 36f) else 0f,
-        spring(dampingRatio = 0.75f, stiffness = 40f), label = "dial",
-    )
-    val shape = RoundedCornerShape(28.dp)
-    Column(
-        modifier.fillMaxWidth().softShadow(16.dp, shape, 0.3f).clip(shape)
-            .background(Brush.linearGradient(listOf(Palette.brandBlue, Palette.deepBlue))).padding(20.dp),
-        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp),
-    ) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-            IconTile(Settings.iconCharacter.value, Settings.iconBackground.value, Modifier.size(64.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text(tr("WORD PROFILE"), style = sans(11, FontWeight.Bold), color = Color.White.copy(alpha = 0.75f))
-                Text(name.ifEmpty { tr("Your profile") }, style = serif(28), color = Color.White, maxLines = 1,
-                    overflow = TextOverflow.Ellipsis)
+private fun ProfileHero(name: String, known: TestResult, shown: Boolean, modifier: Modifier) {
+    val target = if (shown) (known.score / 36f).coerceIn(0.04f, 0.96f) else 0.04f
+    var moved by remember { mutableStateOf(false) }
+    LaunchedEffect(shown) {
+        if (shown) {
+            delay(300)
+            moved = true
+        }
+    }
+    val fraction by animateFloatAsState(if (moved) target else 0.04f, spring(dampingRatio = 0.75f, stiffness = 30f),
+        label = "level")
+    val shape = RoundedCornerShape(22.dp)
+    Column(modifier.fillMaxWidth().border(2.dp, Palette.line, shape).padding(horizontal = 18.dp, vertical = 16.dp)) {
+        SmallCaps("WORD PROFILE", size = 12, color = Palette.brandBlue)
+        FitText(name.ifEmpty { tr("Your profile") }, slab(26), Palette.ink, Modifier.padding(top = 2.dp))
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            BoxWithConstraints(Modifier.padding(top = 16.dp).fillMaxWidth().height(24.dp).clearAndSetSemantics {},
+                contentAlignment = Alignment.CenterStart) {
+                Box(Modifier.fillMaxWidth().height(10.dp).clip(CircleShape)
+                    .background(Brush.horizontalGradient(listOf(Palette.blueTint, Palette.brandBlue, Palette.deepTeal))))
+                Box(Modifier.offset(x = maxWidth * fraction - 12.dp).size(24.dp).clip(CircleShape).background(Color.White)
+                    .border(3.dp, Palette.deepTeal, CircleShape))
             }
         }
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Box(Modifier.size(236.dp, 126.dp), contentAlignment = Alignment.BottomCenter) {
-                Canvas(Modifier.fillMaxSize()) {
-                    val stroke = 14.dp.toPx()
-                    val inset = 8.dp.toPx()
-                    val radius = minOf(size.width / 2, size.height) - inset
-                    val topLeft = Offset(size.width / 2 - radius, size.height - inset - radius)
-                    val arc = Size(radius * 2, radius * 2)
-                    drawArc(Color.White.copy(alpha = 0.22f), 180f, 180f, false, topLeft, arc, style = Stroke(stroke, cap = StrokeCap.Round))
-                    drawArc(Color(0xFFFFD84A), 180f, 180f * fraction.coerceIn(0f, 1f), false, topLeft, arc,
-                        style = Stroke(stroke, cap = StrokeCap.Round))
+        Row(Modifier.padding(top = 8.dp)) {
+            Text(tr("Beginner"), style = sans(13), color = Palette.muted)
+            Spacer(Modifier.weight(1f))
+            Text(tr("Advanced"), style = sans(13), color = Palette.muted)
+        }
+        Text(tr("%@ of 18 test words known", "${known.count}"), style = sans(15, FontWeight.Medium), color = Palette.ink,
+            modifier = Modifier.padding(top = 8.dp))
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun TopicChips(topics: List<String>, modifier: Modifier) {
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        SmallCaps("What you'll read about")
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            topics.forEach { topic ->
+                Row(Modifier.clip(CircleShape).background(Palette.blueTint).padding(start = 4.dp, end = 12.dp, top = 4.dp, bottom = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FillImage(Topic.all.firstOrNull { it.name == topic }?.image ?: "tile_topics",
+                        Modifier.size(28.dp).clip(CircleShape))
+                    Text(tr(topic), style = sans(14, FontWeight.Medium), color = Palette.deepTeal, maxLines = 1)
                 }
-                // Narrower than the inside of the arc at this height, in any language.
-                Text(tr(levels[level]), style = serif(30), color = Color.White, maxLines = 1, textAlign = TextAlign.Center,
-                    overflow = TextOverflow.Ellipsis, modifier = Modifier.width(150.dp).padding(bottom = 6.dp))
-            }
-            Row(Modifier.width(236.dp)) {
-                Text(tr("Beginner"), style = sans(11, FontWeight.SemiBold), color = Color.White.copy(alpha = 0.7f), maxLines = 1)
-                Spacer(Modifier.weight(1f))
-                Text(tr("Advanced"), style = sans(11, FontWeight.SemiBold), color = Color.White.copy(alpha = 0.7f), maxLines = 1)
             }
         }
-        Text(tr("%@ of 18 test words known", "${known.count}"), style = sans(14, FontWeight.Medium),
-            color = Color.White.copy(alpha = 0.85f), textAlign = TextAlign.Center)
     }
 }
 
 @Composable
-private fun Figure(value: String, label: String, icon: ImageVector, modifier: Modifier) {
-    Column(modifier.card(18.dp).padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(18.dp))
-        Text(tr(value), style = serif(24), color = Palette.ink, maxLines = 1)
-        Text(tr(label), style = sans(12), color = Palette.muted)
+private fun FirstWords(words: List<Word>, modifier: Modifier) {
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        SmallCaps("Your first words")
+        Column {
+            words.forEach { word ->
+                Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFFEEF2F1)))
+                Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                        Text(word.text, style = slab(18), color = Palette.ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(word.meaning, style = sans(13), color = Palette.muted, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }
+                    LevelTag(word.level)
+                }
+            }
+        }
     }
+}
+
+/** The word's level on a small tag: mint, violet or pink. */
+@Composable
+private fun LevelTag(value: Int) {
+    val (name, ground, ink) = when {
+        value <= 1 -> Triple("Beginner", Color(0xFFE3FAF7), Color(0xFF015559))
+        value == 2 -> Triple("Intermediate", Color(0xFFEFEBFF), Color(0xFF7761F4))
+        else -> Triple("Advanced", Color(0xFFFFE6F2), Color(0xFFD6247F))
+    }
+    Text(tr(name), style = sans(12, FontWeight.Bold), color = ink, maxLines = 1,
+        modifier = Modifier.clip(CircleShape).background(ground).padding(horizontal = 10.dp, vertical = 4.dp))
 }
 
 // A few minutes a day
@@ -554,9 +693,10 @@ internal fun GrowthPage(next: () -> Unit) {
         Haptics.success()
         listed = true
     }
-    OnboardingPage(cta = "Continue", next = next, title = tr("A few minutes a day change everything."), mascot = 64.dp) {
+    OnboardingPage(cta = "Continue", next = next, title = tr("A few minutes a day change everything.")) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Column(Modifier.rise(0.15).fillMaxWidth().card(24.dp).padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                // Time runs from left to right in every language.
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
                     Canvas(Modifier.fillMaxWidth().height(150.dp).clearAndSetSemantics {}) {
                         for (line in 0 until 3) {
@@ -581,8 +721,9 @@ internal fun GrowthPage(next: () -> Unit) {
                     Legend(orange, "Without a routine", dashed = true)
                 }
             }
-            Column(Modifier.reveal(listed).fillMaxWidth().card(24.dp).padding(start = 18.dp, end = 18.dp, top = 16.dp, bottom = 8.dp)) {
-                Text(tr("With Bovary, you sharpen"), style = serif(21), color = Palette.ink, modifier = Modifier.padding(bottom = 8.dp))
+            Column(Modifier.reveal(listed).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Palette.blueTint)
+                .padding(start = 18.dp, end = 18.dp, top = 16.dp, bottom = 6.dp)) {
+                Text(tr("With Bovary, you sharpen"), style = slab(20), color = Palette.ink, modifier = Modifier.padding(bottom = 8.dp))
                 val gains = listOf("your vocabulary", "the way you write", "your conversations")
                 gains.forEachIndexed { index, gain ->
                     Row(Modifier.padding(vertical = 9.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -628,30 +769,58 @@ private fun Legend(color: Color, text: String, dashed: Boolean) {
                 Box(Modifier.size(if (dashed) 6.dp else 24.dp, 3.5.dp).clip(CircleShape).background(color))
             }
         }
-        Text(tr(text), style = sans(14), color = Palette.ink, maxLines = 1)
+        FitText(tr(text), sans(14), Palette.ink, smallest = 0.8f)
     }
 }
 
 // Other languages
 
-/** Bovary teaches every language of the app: the flags arrive one by one, and the current one wears a ring. */
-@OptIn(ExperimentalLayoutApi::class)
+/** "hello" in each language of the app. */
+private val hello = mapOf(
+    AppLanguage.ENGLISH to "hello", AppLanguage.FRENCH to "bonjour", AppLanguage.SPANISH to "hola",
+    AppLanguage.ITALIAN to "ciao", AppLanguage.GERMAN to "hallo", AppLanguage.PORTUGUESE_BRAZIL to "olá",
+    AppLanguage.PORTUGUESE_PORTUGAL to "olá", AppLanguage.DUTCH to "hallo", AppLanguage.SWEDISH to "hej",
+    AppLanguage.DANISH to "hej", AppLanguage.NORWEGIAN to "hei", AppLanguage.FINNISH to "hei",
+    AppLanguage.POLISH to "cześć", AppLanguage.CZECH to "ahoj", AppLanguage.SLOVAK to "ahoj",
+    AppLanguage.SLOVENIAN to "živjo", AppLanguage.CROATIAN to "bok", AppLanguage.HUNGARIAN to "szia",
+    AppLanguage.ROMANIAN to "salut", AppLanguage.GREEK to "γεια", AppLanguage.RUSSIAN to "привет",
+    AppLanguage.TURKISH to "merhaba", AppLanguage.ARABIC to "مرحبا", AppLanguage.HEBREW to "שלום",
+    AppLanguage.JAPANESE to "こんにちは",
+)
+
+/**
+ * Bovary teaches every language of the app: "hello" in six of them, in
+ * handwriting, on tilted tiles. The language being learned comes first, in teal.
+ */
 @Composable
 internal fun LanguagesPage(next: () -> Unit) {
+    val current = Translations.language
+    val others = listOf(AppLanguage.ENGLISH, AppLanguage.SPANISH, AppLanguage.ITALIAN, AppLanguage.GERMAN,
+        AppLanguage.FRENCH, AppLanguage.PORTUGUESE_BRAZIL)
+    val shown = (listOf(current) + others.filter { it != current }).take(6)
+    val tilts = listOf(-3f, 2f, -2f, 3f, -1f, 2f)
     OnboardingPage(cta = "Continue", next = next, title = tr("I can teach you the languages you're learning, too."),
-        subtitle = tr("English, Spanish, Italian, German... Switch language whenever you like, in your settings, and enrich your foreign languages as well."),
-        mascot = 64.dp) {
-        // The same order of flags in every language.
+        subtitle = tr("English, Spanish, Italian, German… Switch anytime in your settings.")) {
+        // The same order of tiles in every language.
         CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-            FlowRow(Modifier.fillMaxWidth().padding(top = 4.dp), maxItemsInEachRow = 5,
-                horizontalArrangement = Arrangement.SpaceEvenly, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                AppLanguage.entries.forEachIndexed { index, language ->
-                    val current = language == Translations.language
-                    Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                        Box(Modifier.pop(0.25 + index * 0.035).size(54.dp).clip(CircleShape).background(Color.White)
-                            .border(if (current) 2.5.dp else 1.5.dp, if (current) Palette.brandBlue else Palette.line, CircleShape)
-                            .semantics { contentDescription = language.displayName }, contentAlignment = Alignment.Center) {
-                            Text(language.flag, style = sans(28))
+            Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                shown.chunked(2).forEachIndexed { row, pair ->
+                    Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                        pair.forEachIndexed { column, language ->
+                            val index = row * 2 + column
+                            val first = index == 0
+                            val ink = if (first) Color.White else Palette.deepTeal
+                            Column(
+                                Modifier.weight(1f).pop(0.25 + index * 0.06).graphicsLayer { rotationZ = tilts[index % tilts.size] }
+                                    .height(104.dp).clip(RoundedCornerShape(20.dp))
+                                    .background(if (first) Palette.brandBlue else Palette.blueTint)
+                                    .padding(horizontal = 8.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterVertically),
+                            ) {
+                                FitText(hello[language] ?: "hello", hand(36), ink)
+                                FitText(language.displayName, sans(13, FontWeight.Bold), ink, smallest = 0.7f)
+                            }
                         }
                     }
                 }
@@ -689,21 +858,26 @@ internal fun AccountPage(next: () -> Unit) {
     Column(Modifier.fillMaxSize().graphicsLayer { this.alpha = alpha }
         .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
         horizontalAlignment = Alignment.CenterHorizontally) {
-        Spacer(Modifier.weight(1f))
-        Speech(tr("Save your progress"),
-            tr("Keep your words, streak and favorites safe, and find them on all your devices."), mascot = 112.dp)
-        Spacer(Modifier.weight(1f))
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            ProviderButton("Continue with Google", dark = false, enabled = !busy, modifier = Modifier.rise(0.27),
+        Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally) {
+            MascotDisc("cheer", 200.dp, modifier = Modifier.padding(top = 30.dp))
+            Text(tr("Save your progress"), style = slab(27), color = Palette.ink, textAlign = TextAlign.Center,
+                modifier = Modifier.padding(top = 30.dp).rise(0.1).semantics { heading() })
+            Text(tr("Your words, streak and favorites, safe on all your devices."), style = sans(16), color = Slate,
+                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp).rise(0.15))
+        }
+        Spacer(Modifier.heightIn(min = 12.dp).weight(1f))
+        // The choices share one width, one height and one text size.
+        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            ProviderButton("Continue with Google", dark = false, enabled = !busy, modifier = Modifier.rise(0.2),
                 onClick = { signIn(Backend.Provider.GOOGLE) }) {
-                androidx.compose.foundation.Image(painterResource(R.drawable.google_g), null, modifier = Modifier.size(20.dp))
+                Image(painterResource(R.drawable.google_g), null, modifier = Modifier.size(20.dp))
             }
-            Box(Modifier.rise(0.34).fillMaxWidth().height(48.dp).pressable(enabled = !busy) {
+            Box(Modifier.rise(0.34).fillMaxWidth().height(44.dp).clip(CircleShape).pressable(enabled = !busy) {
                 Analytics.track("account_skipped", mapOf("screen" to "onboarding"))
                 next()
-            },
-                contentAlignment = Alignment.Center) {
-                Text(tr("Continue without an account"), style = sans(16, FontWeight.SemiBold), color = Palette.muted)
+            }, contentAlignment = Alignment.Center) {
+                Text(tr("Continue without an account"), style = sans(16, FontWeight.Bold), color = Palette.muted)
             }
         }
     }
@@ -723,6 +897,62 @@ internal fun AccountPage(next: () -> Unit) {
     }
 }
 
+/**
+ * Log in from the first page, with Google. Once signed in, the account's copy
+ * is merged on this device; `done` says whether it had been onboarded.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun LoginSheet(onDismiss: () -> Unit, done: (Boolean) -> Unit) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    // Opened full height: there is no half-way stop.
+    val sheet = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded))
+    var busy by remember { mutableStateOf(false) }
+    var failed by remember { mutableStateOf(false) }
+    fun signIn() {
+        Haptics.tap()
+        if (busy) return
+        val activity = context.findActivity() ?: return
+        busy = true
+        scope.launch {
+            try {
+                Backend.signIn(activity, Backend.Provider.GOOGLE)
+                busy = false
+                sheet.hide()
+                done(UserStore.state.onboarding.isNotEmpty())
+            } catch (error: Exception) {
+                busy = false
+                failed = !Backend.isCancellation(error)
+            }
+        }
+    }
+    ModalBottomSheet(onDismissRequest = { if (!busy) onDismiss() }, sheetState = sheet, containerColor = Color.White) {
+        Box(contentAlignment = Alignment.Center) {
+            Column(Modifier.fillMaxWidth().graphicsLayer { alpha = if (busy) 0.6f else 1f }
+                .padding(start = 24.dp, end = 24.dp, bottom = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(tr("Welcome back"), style = slab(27), color = Palette.ink, modifier = Modifier.padding(top = 10.dp)
+                    .semantics { heading() })
+                Text(tr("Sign in to find your progress on all your devices."), style = sans(16), color = Slate,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp))
+                Spacer(Modifier.height(28.dp))
+                ProviderButton("Continue with Google", dark = false, enabled = !busy, onClick = ::signIn) {
+                    Image(painterResource(R.drawable.google_g), null, modifier = Modifier.size(20.dp))
+                }
+            }
+            if (busy) CircularProgressIndicator(color = Palette.brandBlue)
+        }
+    }
+    if (failed) {
+        AlertDialog(
+            onDismissRequest = { failed = false },
+            containerColor = Palette.cream,
+            title = { Text(tr("Sign-in failed. Please try again."), style = sans(18, FontWeight.SemiBold)) },
+            confirmButton = { TextButton(onClick = { failed = false }) { Text(tr("OK"), color = Palette.brandBlue) } },
+        )
+    }
+}
+
 /** A sign-in button: the same width, height and text size for every provider, each logo in a slot of the same width. */
 @Composable
 fun ProviderButton(
@@ -734,29 +964,38 @@ fun ProviderButton(
     logo: @Composable () -> Unit,
 ) {
     Row(
-        modifier.fillMaxWidth().height(60.dp).clip(CircleShape).background(if (dark) Palette.ink else Color.White)
-            .border(1.5.dp, if (dark) Color.Transparent else Palette.line, CircleShape)
+        modifier.fillMaxWidth().height(56.dp).clip(CircleShape).background(if (dark) Color.Black else Color.White)
+            .border(2.dp, if (dark) Color.Transparent else Palette.line, CircleShape)
             .pressable(enabled = enabled, onClick = onClick),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
     ) {
         Box(Modifier.size(24.dp).clearAndSetSemantics {}, contentAlignment = Alignment.Center) { logo() }
-        Text(tr(title), style = sans(17, FontWeight.SemiBold), color = if (dark) Color.White else Palette.ink, maxLines = 1)
+        FitText(tr(title), sans(18, FontWeight.Bold), if (dark) Color.White else Palette.ink, smallest = 0.8f)
     }
 }
 
 // Why words matter
 
-/** What a richer vocabulary brings: a title, then five benefits, written out one word at a time. */
+/**
+ * What a richer vocabulary brings: "With Bovary," in handwriting, "you'll"
+ * under it, then five benefits, all written out one word at a time. A tap
+ * finishes the writing at once.
+ */
 @Composable
 internal fun BenefitsPage(next: () -> Unit) {
-    val title = remember { split(tr("Thanks to Bovary, you will be able to")) }
+    val title = remember { split(tr("With Bovary, you'll")) }
+    // How many words of the title are written by hand: up to its last comma.
+    val handCount = remember(title) {
+        val last = title.indexOfLast { it.endsWith(",") || it.endsWith("،") || it.endsWith("、") }
+        if (last < 0 || last >= title.size - 1) title.size else last + 1
+    }
     val benefits = remember {
         listOf(
-            Icons.Filled.AutoAwesome to split(tr("Think more clearly")),
-            Icons.Filled.Language to split(tr("Understand your culture better")),
-            Icons.Filled.Favorite to split(tr("Put your emotions into words")),
-            Icons.Filled.Groups to split(tr("Feel more confident in conversations")),
+            Icons.Outlined.StarBorder to split(tr("Think more clearly")),
+            Icons.Outlined.Language to split(tr("Understand your culture better")),
+            Icons.Outlined.FavoriteBorder to split(tr("Put your emotions into words")),
+            Icons.Outlined.Person to split(tr("Feel more confident in conversations")),
             Icons.Filled.FormatQuote to split(tr("Speak more eloquently")),
         )
     }
@@ -780,237 +1019,166 @@ internal fun BenefitsPage(next: () -> Unit) {
     Column(
         Modifier.fillMaxSize().tapAnywhere { if (!finished) { shown = total; finished = true } }
             .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
-        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Spacer(Modifier.weight(1f))
-        Text(written(title, shown), style = serif(28), textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 12.dp).semantics { contentDescription = title.joinToString(" ") })
-        Column(Modifier.padding(top = 30.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(Modifier.padding(top = 26.dp).semantics(mergeDescendants = true) {
+            contentDescription = title.joinToString(" ")
+            heading()
+        }) {
+            Text(written(title.take(handCount), shown, Palette.brandBlue), style = hand(46).copy(lineHeight = 50.sp))
+            if (handCount < title.size) {
+                Text(written(title.drop(handCount), shown - handCount), style = slab(27))
+            }
+        }
+        Column(Modifier.padding(top = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             benefits.forEachIndexed { index, (icon, words) ->
-                val shape = RoundedCornerShape(28.dp)
+                val tinted = index % 2 == 0
+                val shape = RoundedCornerShape(18.dp)
                 Row(
-                    Modifier.reveal(shown > start(index)).fillMaxWidth().heightIn(min = 56.dp).clip(shape)
-                        .background(Color.White).border(1.5.dp, Palette.line, shape)
-                        .padding(start = 10.dp, end = 18.dp, top = 9.dp, bottom = 9.dp),
+                    Modifier.reveal(shown > start(index)).fillMaxWidth().heightIn(min = 62.dp).clip(shape)
+                        .background(if (tinted) Palette.blueTint else Color.White).border(2.dp, Palette.blueTint, shape)
+                        .padding(horizontal = 14.dp, vertical = 8.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
-                    Box(Modifier.size(38.dp).clip(CircleShape).background(Palette.blueTint), contentAlignment = Alignment.Center) {
-                        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(18.dp))
+                    Box(Modifier.size(40.dp).clip(CircleShape).background(Color.White)
+                        .border(1.5.dp, if (tinted) Color.Transparent else Palette.blueTint, CircleShape),
+                        contentAlignment = Alignment.Center) {
+                        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(20.dp))
                     }
-                    Text(written(words, shown - start(index)), style = sans(17, FontWeight.SemiBold),
+                    Text(written(words, shown - start(index)), style = sans(17, FontWeight.Medium),
                         modifier = Modifier.weight(1f).semantics { contentDescription = words.joinToString(" ") })
                 }
             }
         }
-        Spacer(Modifier.weight(1f))
+        Spacer(Modifier.heightIn(min = 12.dp).weight(1f))
         PrimaryButton("Continue", Modifier.reveal(finished), enabled = finished, haptic = false, onClick = next)
     }
 }
 
-/** Why Bovary exists, in short paragraphs written out one word at a time. */
+/** The words that carry the conviction, as each language says them: "most useful" on pink, "simplest" on mint. */
+private val convictionMarks = mapOf(
+    "en" to ("most useful" to "simplest"), "ar" to ("أنفع" to "أبسطه"), "cs" to ("nejužitečnější" to "nejsnazší"),
+    "da" to ("mest nyttige" to "enkleste"), "de" to ("Nützlichste" to "Einfachste"), "el" to ("πιο χρήσιμο" to "πιο απλό"),
+    "es" to ("más útil" to "más sencillo"), "fi" to ("hyödyllisin" to "helpoin"), "fr" to ("plus utile" to "plus simple"),
+    "he" to ("הכי שימושי" to "הכי פשוט"), "hr" to ("najkorisnije" to "najjednostavnije"),
+    "hu" to ("leghasznosabb" to "legegyszerűbb"), "it" to ("più utile" to "più semplice"), "ja" to ("役に立ち" to "シンプル"),
+    "nb" to ("nyttigste" to "enkleste"), "nl" to ("nuttigste" to "makkelijkste"), "pl" to ("najprzydatniejsza" to "najprostsza"),
+    "pt-BR" to ("mais útil" to "mais simples"), "pt-PT" to ("mais útil" to "mais simples"),
+    "ro" to ("cel mai util" to "cel mai simplu"), "ru" to ("самое полезное" to "самое простое"),
+    "sk" to ("najužitočnejšie" to "najľahšie"), "sl" to ("najbolj uporabna" to "najpreprostejša"),
+    "sv" to ("mest användbara" to "enklaste"), "tr" to ("en faydalı" to "en basit"),
+)
+
+/** `text` with each of `marks` (a phrase and its colour) on a highlighter stroke, where it is found. */
+private fun marked(text: String, vararg marks: Pair<String, Color>): AnnotatedString = buildAnnotatedString {
+    append(text)
+    marks.forEach { (phrase, color) ->
+        val start = text.indexOf(phrase)
+        if (start >= 0) addStyle(SpanStyle(background = color), start, start + phrase.length)
+    }
+}
+
+/**
+ * Why Bovary exists, on two white pages: a sentence in Roboto Slab, then an
+ * answer in teal handwriting. The second page shows the novel Bovary is named
+ * after. The first sentence arrives, then the handwriting.
+ */
 @Composable
 internal fun ManifestoPage(part: Int, next: () -> Unit) {
     val lead = part == 0
-    val paragraphs = remember(part) {
-        val texts = if (lead) {
-            listOf("Vocabulary is the most important and the simplest thing you can learn. Yet most people never give it a thought.")
+    val (statement, answer) = remember(part, Translations.language) {
+        if (lead) {
+            // One sentence in the translations: cut after its first full stop.
+            val text = tr("Vocabulary is the most useful thing you can learn, and the simplest. Yet hardly anyone works on it.")
+            val cut = text.indexOf(". ").takeIf { it >= 0 }?.let { it + 2 } ?: text.indexOf("。").takeIf { it >= 0 }?.let { it + 1 }
+            if (cut != null) text.substring(0, cut).trim() to text.substring(cut).trim() else text to ""
         } else {
-            listOf("That's why we built Bovary, named after one of the most iconic novels of all time.",
-                "We want to help you grow closer to your language, as if you were playing a game.")
+            tr("That's why we built Bovary, named after one of the most iconic novels of all time.") to
+                tr("We want you to fall for your language again, like a game.")
         }
-        texts.map { split(tr(it)) }
     }
-    fun start(index: Int) = paragraphs.take(index).sumOf { it.size }
-    val total = start(paragraphs.size)
-    var shown by remember(part) { mutableIntStateOf(0) }
-    var finished by remember(part) { mutableStateOf(false) }
+    var phase by remember(part) { mutableIntStateOf(0) }
     LaunchedEffect(part) {
-        delay(700)
-        for (index in 0 until total) {
-            if (finished) break
-            shown = index + 1
-            if (paragraphs.indices.any { start(it) == index }) Haptics.select()
-            delay(90)
-        }
-        delay(300)
-        if (!finished) Haptics.success()
-        finished = true
+        delay(400)
+        phase = maxOf(phase, 1)
+        Haptics.select()
+        delay(1200)
+        if (phase < 2) Haptics.success()
+        phase = 2
     }
-    Column(
-        Modifier.fillMaxSize().tapAnywhere { if (!finished) { shown = total; finished = true } }
-            .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Spacer(Modifier.weight(1f))
-        Mascot(88.dp)
-        Bubble(Modifier.padding(top = 16.dp)) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                paragraphs.forEachIndexed { index, words ->
-                    Text(written(words, shown - start(index)), style = serif(if (lead) 25 else 21, bold = lead),
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.semantics { contentDescription = words.joinToString(" ") })
+    Box(Modifier.fillMaxSize().tapAnywhere { if (phase < 2) phase = 2 }) {
+        Column(Modifier.fillMaxSize().padding(start = OnboardingLayout.side + 4.dp, end = OnboardingLayout.side + 4.dp,
+            bottom = OnboardingLayout.bottom)) {
+            Spacer(Modifier.heightIn(min = 12.dp).weight(1f))
+            if (lead) {
+                val marks = convictionMarks[Translations.language.code]
+                val text = if (marks == null) AnnotatedString(statement)
+                else marked(statement, marks.first to Highlighter, marks.second to Color(0xFFCFF5EF))
+                Text(text, style = slab(33, FontWeight.ExtraBold).copy(lineHeight = 46.sp), color = Palette.ink,
+                    modifier = Modifier.reveal(phase >= 1))
+            } else {
+                Row(Modifier.reveal(phase >= 1), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(18.dp)) {
+                    NovelCover()
+                    Text(marked(statement, "Bovary" to Highlighter), style = slab(22).copy(lineHeight = 31.sp),
+                        color = Palette.ink, modifier = Modifier.weight(1f))
                 }
             }
+            if (answer.isNotEmpty()) {
+                Column(Modifier.padding(top = if (lead) 30.dp else 40.dp).reveal(phase >= 2),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    HandText(answer, size = if (lead) 40 else 38)
+                    if (lead) WavyUnderline(Modifier.size(250.dp, 14.dp))
+                }
+            }
+            Spacer(Modifier.heightIn(min = 12.dp).weight(1f))
+            PrimaryButton("Continue", Modifier.reveal(phase >= 2), enabled = phase >= 2, haptic = false, onClick = next)
         }
-        Spacer(Modifier.weight(1f))
-        PrimaryButton("Continue", Modifier.reveal(finished), enabled = finished, haptic = false, onClick = next)
+        // Bovary peeks in at the corner, over the space under the text.
+        if (lead) {
+            Mascot(80.dp, "peek", Modifier.align(Alignment.BottomEnd).padding(end = 14.dp + OnboardingLayout.side,
+                bottom = 84.dp + OnboardingLayout.bottom))
+        }
     }
 }
 
-// The gift
-
-/** A present that opens quickly; what it holds is then written out one word at a time. */
+/** The cover of the novel, slightly tilted: deep teal, with a pink rule. */
 @Composable
-internal fun GiftPage(next: () -> Unit) {
-    val ribbon = Color(0xFFFFD84A)
-    val words = remember { split(tr("We're giving you full access to Bovary, free for 3 days.")) }
-    var opening by remember { mutableStateOf(false) }
-    var wobble by remember { mutableStateOf(false) }
-    var opened by remember { mutableStateOf(false) }
-    var shown by remember { mutableIntStateOf(0) }
-    var finished by remember { mutableStateOf(false) }
-    val open by animateFloatAsState(if (opening) 1f else 0f, spring(dampingRatio = 0.62f, stiffness = 80f), label = "open")
-    val tilt by animateFloatAsState(if (wobble) 3f else -3f, tween(120), label = "wobble")
-    LaunchedEffect(Unit) {
-        repeat(5) {
-            wobble = !wobble
-            delay(120)
-        }
-        delay(100)
-        Haptics.success()
-        opening = true
-        delay(600)
-        opened = true
-        for (index in words.indices) {
-            shown = index + 1
-            delay(160)
-        }
-        delay(300)
-        finished = true
-    }
-    Column(
-        Modifier.fillMaxSize().tapAnywhere { if (finished) next() }
-            .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Box(Modifier.fillMaxWidth().height(176.dp).padding(horizontal = 8.dp).padding(top = OnboardingLayout.top + 14.dp),
-            contentAlignment = Alignment.TopCenter) {
-            val titleAlpha by animateFloatAsState(if (opened) 0f else 1f, tween(300), label = "t")
-            Text(tr("We have a gift for you"), style = serif(30), color = Palette.ink, textAlign = TextAlign.Center,
-                modifier = Modifier.graphicsLayer { alpha = titleAlpha })
-            Text(written(words, shown), style = serif(30), textAlign = TextAlign.Center,
-                modifier = Modifier.graphicsLayer { alpha = 1f - titleAlpha }
-                    .semantics { contentDescription = words.joinToString(" ") })
-        }
-        Spacer(Modifier.weight(1f))
-        Box(Modifier.fillMaxWidth().height(300.dp).clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
-            Box(Modifier.offset(y = (-30).dp).size(320.dp).graphicsLayer {
-                val scale = 0.5f + 0.6f * open
-                scaleX = scale
-                scaleY = scale
-                alpha = open.coerceIn(0f, 1f)
-            }.background(Brush.radialGradient(listOf(ribbon.copy(alpha = 0.85f), ribbon.copy(alpha = 0f))), CircleShape))
-            for (index in 0 until 8) {
-                val angle = index / 8.0 * 2 * PI
-                Icon(Icons.Filled.AutoAwesome, null, tint = ribbon, modifier = Modifier
-                    .offset(x = (cos(angle) * 130 * open).dp, y = (-50 + sin(angle) * 110 * open - 30 * open).dp)
-                    .size((14 + (index % 3) * 7).dp)
-                    .graphicsLayer {
-                        alpha = open.coerceIn(0f, 1f)
-                        val scale = 0.3f + 0.7f * open
-                        scaleX = scale
-                        scaleY = scale
-                    })
-            }
-            Column(Modifier.graphicsLayer {
-                rotationZ = if (opening) 0f else tilt
-                transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0.5f, 1f)
-            }, horizontalAlignment = Alignment.CenterHorizontally) {
-                // The lid, with its bow; it lifts and tilts as the present opens.
-                Box(Modifier.graphicsLayer {
-                    translationY = -96.dp.toPx() * open
-                    rotationZ = -18f * open
-                    transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0f, 1f)
-                }, contentAlignment = Alignment.TopCenter) {
-                    Box(Modifier.padding(top = 22.dp).size(196.dp, 46.dp).clip(RoundedCornerShape(10.dp))
-                        .background(Color(0xFF0848CC)), contentAlignment = Alignment.Center) {
-                        Box(Modifier.width(30.dp).fillMaxHeight().background(ribbon))
-                    }
-                    Row(horizontalArrangement = Arrangement.spacedBy((-6).dp)) {
-                        Box(Modifier.size(46.dp, 30.dp).graphicsLayer { rotationZ = -24f }.clip(CircleShape).background(ribbon))
-                        Box(Modifier.size(46.dp, 30.dp).graphicsLayer { rotationZ = 24f }.clip(CircleShape).background(ribbon))
-                    }
-                }
-                Box(Modifier.size(172.dp, 132.dp).clip(RoundedCornerShape(12.dp)).background(Palette.brandBlue),
-                    contentAlignment = Alignment.Center) {
-                    Box(Modifier.width(30.dp).fillMaxHeight().background(ribbon))
-                }
+private fun NovelCover() {
+    val pink = Color(0xFFFFD3EA)
+    val shape = RoundedCornerShape(topStart = 6.dp, bottomStart = 6.dp, topEnd = 14.dp, bottomEnd = 14.dp)
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+        Box(Modifier.rotate(-5f).size(130.dp, 190.dp).shadow(12.dp, shape).clip(shape).background(Palette.deepTeal)
+            .clearAndSetSemantics { contentDescription = "Madame Bovary, Gustave Flaubert, 1857" }) {
+            Box(Modifier.width(6.dp).fillMaxHeight().background(Color(0xFF013F42)))
+            Column(Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally) {
+                Box(Modifier.size(70.dp, 2.dp).background(pink))
+                Text("Madame Bovary", style = slab(19, FontWeight.ExtraBold), color = Color.White, textAlign = TextAlign.Center,
+                    modifier = Modifier.padding(top = 18.dp))
+                Text("Gustave Flaubert", style = sans(11), color = Color.White.copy(alpha = 0.85f),
+                    modifier = Modifier.padding(top = 8.dp))
+                Spacer(Modifier.weight(1f))
+                Text("1857", style = hand(20), color = pink)
             }
         }
-        Text(tr("We really want you to try Bovary for free."), style = serif(20, bold = false), color = Palette.muted,
-            textAlign = TextAlign.Center, modifier = Modifier.padding(horizontal = 12.dp).reveal(finished))
-        Spacer(Modifier.weight(1f))
-        TapToContinue(finished, next)
     }
 }
 
-// The reminder promise
-
-/** The promise that goes with the trial: Bovary says it, then the card that will say it in the app is shown. */
+/** A loose hand-drawn underline. */
 @Composable
-internal fun ReminderPage(next: () -> Unit) {
-    val words = remember { split(tr("We'll remind you in the app 1 day before your free trial ends.")) }
-    var shown by remember { mutableIntStateOf(0) }
-    var finished by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) {
-        delay(800)
-        for (index in words.indices) {
-            if (finished) break
-            shown = index + 1
-            delay(140)
+private fun WavyUnderline(modifier: Modifier) {
+    Canvas(modifier) {
+        val path = Path().apply {
+            moveTo(3.dp.toPx(), size.height * 0.65f)
+            cubicTo(size.width * 0.23f, 0f, size.width * 0.54f, size.height, size.width - 3.dp.toPx(), size.height * 0.35f)
         }
-        delay(300)
-        if (!finished) Haptics.success()
-        finished = true
-    }
-    Box(Modifier.fillMaxSize().tapAnywhere { if (!finished) { shown = words.size; finished = true } }) {
-        OnboardingPage(cta = "Continue", next = next, centered = true) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp)) {
-                Mascot(96.dp)
-                Bubble(Modifier.rise(0.2)) {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Text(written(words, shown), style = serif(25), textAlign = TextAlign.Center,
-                            modifier = Modifier.semantics { contentDescription = words.joinToString(" ") })
-                        Text(tr("So you can try the app with complete peace of mind."), style = serif(18, bold = false),
-                            color = Palette.muted, textAlign = TextAlign.Center, modifier = Modifier.reveal(finished))
-                    }
-                }
-                val shape = RoundedCornerShape(22.dp)
-                Row(Modifier.reveal(finished).fillMaxWidth().softShadow(12.dp, shape, 0.1f).clip(shape).background(Color.White)
-                    .padding(14.dp).clearAndSetSemantics {}, verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Box(Modifier.size(40.dp).clip(CircleShape).background(Palette.brandBlue), contentAlignment = Alignment.Center) {
-                        Icon(Icons.Filled.HourglassBottom, null, tint = Color.White, modifier = Modifier.size(20.dp))
-                    }
-                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text("Bovary", style = sans(13, FontWeight.SemiBold), color = Palette.muted)
-                        Text(tr("Your free trial ends tomorrow"), style = sans(15, FontWeight.SemiBold), color = Palette.ink)
-                    }
-                }
-                Row(Modifier.reveal(finished).clip(CircleShape).background(Palette.blueTint)
-                    .padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Icon(Icons.Filled.Verified, null, tint = Palette.brandBlue, modifier = Modifier.size(20.dp))
-                    Text(tr("No commitment. Cancel anytime."), style = sans(15, FontWeight.SemiBold), color = Palette.ink,
-                        textAlign = TextAlign.Center)
-                }
-            }
-        }
+        drawPath(path, Palette.brandBlue, style = Stroke(4.dp.toPx(), cap = StrokeCap.Round))
     }
 }
 
 // Splash
 
+/** The last page: Bovary and a welcome, for a moment, before the app opens. */
 @Composable
 internal fun SplashPage(next: () -> Unit) {
     LaunchedEffect(Unit) {

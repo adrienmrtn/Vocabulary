@@ -8,30 +8,35 @@ import org.junit.Test
 
 class OnboardingFlowTest {
     private val flow = OnboardingStep.flow
-    private val gift = flow.indexOf(OnboardingStep.Gift)
-    private val reminder = flow.indexOf(OnboardingStep.Reminder)
-    private val offer = flow.indexOf(OnboardingStep.Offer)
+    private val trial = flow.indexOf(OnboardingStep.Trial)
 
     @Test
-    fun giftAndReminderShowOnlyWithAThreeDayTrial() {
-        assertEquals(gift, OnboardingStep.nextIndex(gift - 1, 3))
-        assertEquals(reminder, OnboardingStep.nextIndex(gift, 3))
-        for (days in listOf(null, 0, 7, 14)) {
-            assertEquals(offer, OnboardingStep.nextIndex(gift - 1, days))
-            assertEquals(gift - 1, OnboardingStep.previousIndex(offer, days))
-        }
-        assertEquals(reminder, OnboardingStep.previousIndex(offer, 3))
+    fun theTrialIsOneStepBeforeTheSplash() {
+        // As on iOS: the gift, the reminder, the timeline and the offer all live in TrialFlow.
+        assertTrue(trial > 0)
+        assertEquals(1, flow.count { it == OnboardingStep.Trial })
+        assertEquals(flow.size - 2, trial)
+        assertEquals(trial + 1, OnboardingStep.nextIndex(trial))
+        assertEquals(trial - 1, OnboardingStep.previousIndex(trial))
+        assertEquals("trial", OnboardingStep.Trial.analyticsName)
+    }
+
+    @Test
+    fun theBarShowsOnAllButTheFirstAndLastPages() {
+        assertTrue(!OnboardingStep.showsBar(0))
+        assertTrue(!OnboardingStep.showsBar(flow.size - 1))
+        assertTrue((1 until flow.size - 1).all { OnboardingStep.showsBar(it) })
     }
 
     @Test
     fun backSkipsTheLoadingPage() {
         val loading = flow.indexOf(OnboardingStep.Loading)
-        assertEquals(loading - 1, OnboardingStep.previousIndex(loading + 1, 3))
+        assertEquals(loading - 1, OnboardingStep.previousIndex(loading + 1))
     }
 
     @Test
     fun theFlowEndsAfterTheSplash() {
-        assertEquals(flow.size, OnboardingStep.nextIndex(flow.size - 1, null))
+        assertEquals(flow.size, OnboardingStep.nextIndex(flow.size - 1))
         assertTrue(flow.last() == OnboardingStep.Splash)
     }
 
