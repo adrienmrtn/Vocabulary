@@ -256,6 +256,13 @@ final class TabBarState: ObservableObject {
 /// on a mint ground.
 struct FloatingTabBar: View {
     @Binding var selection: Int
+    @AppStorage("theme") private var themeIndex = 0
+
+    /// On the feed, the bar takes the colours of the feed's theme, so it never
+    /// sits as a white slab on a coloured page. Elsewhere it stays white.
+    private var theme: AppTheme? {
+        selection == 0 && themeIndex != 0 ? AppTheme.at(themeIndex) : nil
+    }
 
     private static let items: [(title: String, symbol: String)] = [
         ("Words", "house"), ("Topics", "square.grid.2x2"), ("Practice", "graduationcap"),
@@ -277,10 +284,12 @@ struct FloatingTabBar: View {
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                     }
-                    .foregroundStyle(on ? Color.deepTeal : Color.muted)
+                    .foregroundStyle(on ? (theme?.text ?? Color.deepTeal)
+                                     : (theme.map { $0.text.opacity(0.65) } ?? Color.muted))
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 7)
-                    .background(Capsule().fill(on ? Color.bMint : Color.clear))
+                    .background(Capsule().fill(on ? (theme.map { $0.text.opacity(0.14) } ?? Color.bMint)
+                                               : Color.clear))
                     .contentShape(Capsule())
                 }
                 .buttonStyle(PressStyle())
@@ -289,9 +298,17 @@ struct FloatingTabBar: View {
             }
         }
         .padding(6)
-        .background(Capsule().fill(Color.white))
-        .overlay(Capsule().strokeBorder(Color.line, lineWidth: 1))
-        .shadow(color: Color.deepTeal.opacity(0.14), radius: 14, y: 6)
+        .background {
+            if let theme {
+                Capsule().fill(theme.ground)
+                    .overlay(Capsule().fill(theme.text.opacity(0.07)))
+            } else {
+                Capsule().fill(Color.white)
+            }
+        }
+        .overlay(Capsule().strokeBorder(theme.map { $0.text.opacity(0.12) } ?? Color.line, lineWidth: 1))
+        .shadow(color: (theme == nil ? Color.deepTeal : Color.black).opacity(0.14), radius: 14, y: 6)
+        .animation(.easeInOut(duration: 0.25), value: themeIndex)
         .padding(.horizontal, 14)
         .padding(.bottom, 2)
         .animation(.spring(response: 0.3, dampingFraction: 0.8), value: selection)
