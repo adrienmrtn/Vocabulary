@@ -214,6 +214,10 @@ struct WordsView: View {
                 Text(verbatim: "\(shown)/\(words.count)")
                     .font(.figtree(14, .bold))
                     .monospacedDigit()
+                    .lineLimit(1)
+                    // Never cut or wrapped: the bar beside it gives way instead.
+                    .fixedSize()
+                    .layoutPriority(1)
                 GeometryReader { proxy in
                     ZStack(alignment: .leading) {
                         Capsule().fill(theme.text.opacity(0.12))
@@ -222,7 +226,8 @@ struct WordsView: View {
                             .frame(width: proxy.size.width * CGFloat(shown) / CGFloat(total))
                     }
                 }
-                .frame(width: 70, height: 5)
+                .frame(minWidth: 36, maxWidth: 70)
+                .frame(height: 5)
             }
             .foregroundStyle(theme.text)
             .padding(.horizontal, 14)

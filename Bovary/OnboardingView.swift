@@ -657,7 +657,8 @@ private struct ChoicePage: View {
             toggle(index)
         } label: {
             ChoicePill(text: tr(options[index]), hint: OnboardingStep.hints[options[index]].map { tr($0) },
-                       emoji: AcquisitionSource.emojis[options[index]],
+                       // Emojis belong to the source chips only, never to a question's rows.
+                       emoji: nil,
                        fill: on ? Color.blueTint : Color.white,
                        stroke: on ? Color.brandBlue : Color.line) {
                 ChoiceMark(on: on, multiple: multiple)

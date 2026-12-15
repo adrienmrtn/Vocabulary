@@ -520,13 +520,14 @@ struct TrialTimelinePage: View {
             return
         }
         for index in 1...3 {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6 + Double(index - 1) * 0.9) {
-                withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) { revealed = index }
+            // Slow enough to read each step before the next one comes.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.9 + Double(index - 1) * 1.8) {
+                withAnimation(.spring(response: 0.9, dampingFraction: 0.85)) { revealed = index }
                 Haptics.page()
             }
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 3.2) {
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { done = true }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 5.9) {
+            withAnimation(.spring(response: 0.8, dampingFraction: 0.85)) { done = true }
         }
     }
 
