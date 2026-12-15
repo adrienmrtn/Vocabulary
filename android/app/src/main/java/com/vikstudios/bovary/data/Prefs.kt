@@ -99,6 +99,8 @@ object Settings {
     val reminderStart = IntSetting("reminderStart", 9 * 60)
     val reminderEnd = IntSetting("reminderEnd", 22 * 60)
     val feedFilter = StringSetting("feedFilter", "all")
+    /** How hard the feed's words are: 0 follows the level found by the test; 1 to 3 is the member's own choice. */
+    val wordDifficulty = IntSetting("wordDifficulty", 0)
     val widgetColor = IntSetting("widgetColor", 0)
     val selectedTab = IntSetting("selectedTab", 0)
     /** 0: never asked for a rating. 1: asked on arriving. 2: asked again after a few days. */

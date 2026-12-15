@@ -111,7 +111,8 @@ abstract class CopyBovaryAssets : DefaultTask() {
         out.mkdirs()
         val files = source.get().asFile.listFiles().orEmpty().filter {
             it.name.endsWith(".json") &&
-                (it.name.startsWith("words") || it.name.startsWith("strings_") || it.name == "featured.json")
+                (it.name.startsWith("words") || it.name.startsWith("strings_") || it.name.startsWith("expressions_") ||
+                    it.name == "featured.json")
         }
         check(files.any { it.name == "words.json" }) { "Bovary/words.json is missing" }
         files.forEach { it.copyTo(out.resolve(it.name), overwrite = true) }

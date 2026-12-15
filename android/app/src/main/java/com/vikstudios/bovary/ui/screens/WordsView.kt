@@ -1,6 +1,10 @@
 package com.vikstudios.bovary.ui.screens
 
 import android.content.Intent
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -8,6 +12,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -25,40 +30,44 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.filled.Label
+import androidx.compose.material.icons.automirrored.filled.LibraryBooks
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.AutoAwesome
+import androidx.compose.material.icons.filled.AutoFixHigh
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
 import androidx.compose.material.icons.filled.BusinessCenter
 import androidx.compose.material.icons.filled.Campaign
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Flight
-import androidx.compose.material.icons.filled.Forum
 import androidx.compose.material.icons.filled.FormatQuote
+import androidx.compose.material.icons.filled.Forum
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Looks3
 import androidx.compose.material.icons.filled.LooksOne
 import androidx.compose.material.icons.filled.LooksTwo
-import androidx.compose.material.icons.filled.Looks3
-import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Science
-import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Spa
+import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.WorkspacePremium
-import androidx.compose.material.icons.automirrored.filled.LibraryBooks
-import androidx.compose.material.icons.automirrored.filled.Label
+import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.Share
+import androidx.compose.material.icons.outlined.WorkspacePremium
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -74,20 +83,29 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.DiscountWindow
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.Days
+import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.FeedFilter
+import com.vikstudios.bovary.data.FeedItem
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.Word
+import com.vikstudios.bovary.data.WordDifficulty
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
@@ -102,26 +120,49 @@ import com.vikstudios.bovary.ui.components.CardLabel
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.feed.Accents
+import com.vikstudios.bovary.ui.feed.ExpressionPage
+import com.vikstudios.bovary.ui.feed.FeedQuizPage
+import com.vikstudios.bovary.ui.feed.FeedSpacer
+import com.vikstudios.bovary.ui.feed.FitText
+import com.vikstudios.bovary.ui.feed.feedBottomRoom
+import com.vikstudios.bovary.ui.feed.feedTopRoom
+import com.vikstudios.bovary.ui.hand
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
+import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.delay
 import kotlin.math.absoluteValue
 
+/** What the feed had on screen, kept while the member visits the other tabs. */
+private object FeedMemory {
+    var words by mutableStateOf<List<Word>>(emptyList())
+    var items by mutableStateOf<List<FeedItem>>(emptyList())
+    /** The language, the filter, the day and the difficulty the pages on screen were chosen with. */
+    var loaded by mutableStateOf<String?>(null)
+    /** Which of today's words is on screen, for the counter at the top. */
+    var position by mutableIntStateOf(0)
+    /** The page on screen, to come back to it. */
+    var page = 0
+    var shownFilter: String? = null
+    var shownDifficulty: Int? = null
+}
+
 /**
  * The home tab: one word per screen, in a vertical feed that pages like a
- * deck of cards. Above the feed: the way to Premium on the leading side, and
- * the feed's options on the trailing side.
+ * deck of cards, with a question or an expression after every second word.
+ * Above the feed: the feed's options, where the member is in today's words,
+ * and the way to Premium.
  */
 @Composable
 fun WordsView() {
     val theme = AppTheme.at(Settings.theme.value)
     val filterId = Settings.feedFilter.value
-    var words by remember { mutableStateOf<List<Word>>(emptyList()) }
-    // The filter and the day the words on screen were chosen with.
-    var loaded by remember { mutableStateOf<String?>(null) }
+    val difficulty = Settings.wordDifficulty.value
+    val memory = FeedMemory
 
-    // Chooses the words for the current filter, once per filter and day:
-    // coming back to the tab keeps the feed where it was.
+    // Lays out the pages for the current filter, once per filter, day and
+    // difficulty: coming back to the tab keeps the feed where it was.
     fun load() {
         var filter = FeedFilter.find(Settings.feedFilter.value)
         // A topic kept for subscribers does not outlive the subscription. Checked
@@ -130,35 +171,51 @@ fun WordsView() {
             Settings.feedFilter.value = FeedFilter.everything.id
             filter = FeedFilter.everything
         }
-        val key = "${filter.id}|${Days.todayOrdinal()}"
+        // The language is part of it: the feed is kept while the member visits the other tabs.
+        val key = "${Translations.language.code}|${filter.id}|${Days.todayOrdinal()}|${WordDifficulty.level}"
         // An empty feed is read again: a favorite may have been added meanwhile.
-        if (loaded == key && words.isNotEmpty()) return
-        words = filter.words()
-        loaded = key
+        if (memory.loaded == key && memory.words.isNotEmpty()) return
+        val words = filter.words()
+        val idioms = if (filter.kind == FeedFilter.Kind.Everything) {
+            ExpressionCatalog.today(maxOf(1, words.size / 4), WordDifficulty.level)
+        } else emptyList()
+        memory.words = words
+        memory.items = FeedItem.layout(words, idioms, UserStore.state.history.map { it.lemma }.toSet())
+        memory.loaded = key
+        memory.position = 0
+        memory.page = 0
         words.firstOrNull()?.let { UserStore.markSeen(it.text) }
     }
 
-    // The filter last seen here, to record each change once.
-    var shownFilter by remember { mutableStateOf(filterId) }
+    // The filter and the difficulty last seen here, to record each change once.
     LaunchedEffect(filterId) {
-        if (filterId != shownFilter) {
-            Analytics.track("feed_filter_changed", mapOf("filter" to filterId, "before" to shownFilter))
-            shownFilter = filterId
+        val before = memory.shownFilter
+        if (before != null && filterId != before) {
+            Analytics.track("feed_filter_changed", mapOf("filter" to filterId, "before" to before))
         }
+        memory.shownFilter = filterId
     }
-    LaunchedEffect(filterId, Subscriptions.isPremium, Subscriptions.plansKnown) { load() }
+    LaunchedEffect(difficulty) {
+        val before = memory.shownDifficulty
+        if (before != null && difficulty != before) {
+            Analytics.track("word_difficulty_changed", mapOf("difficulty" to difficulty, "before" to before,
+                "estimated" to WordDifficulty.estimated))
+        }
+        memory.shownDifficulty = difficulty
+    }
+    LaunchedEffect(filterId, difficulty, Subscriptions.isPremium, Subscriptions.plansKnown) { load() }
     // A new day brings new words, even if the app never left memory.
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { load() }
 
     Box(Modifier.fillMaxSize().background(theme.ground)) {
-        if (words.isEmpty()) {
+        if (memory.words.isEmpty()) {
             EmptyFeed(theme)
         } else {
             // A new filter is a new feed, read from its first word.
-            key(loaded) { Feed(words, theme) }
+            key(memory.loaded) { Feed(memory.items, memory.words, theme) { memory.position = it } }
         }
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            TopBar(theme, filterId)
+            TopBar(theme, filterId, memory.position, memory.words.size)
             // The day before the free trial ends, and on its last day.
             TrialEndingBanner(Modifier.padding(horizontal = 16.dp))
         }
@@ -166,21 +223,28 @@ fun WordsView() {
 }
 
 @Composable
-private fun Feed(words: List<Word>, theme: AppTheme) {
-    val pager = rememberPagerState { words.size }
+private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPosition: (Int) -> Unit) {
+    val pager = rememberPagerState(initialPage = FeedMemory.page.coerceIn(0, maxOf(0, items.size - 1))) { items.size }
     LaunchedEffect(pager) {
         var first = true
         snapshotFlow { pager.settledPage }.collect { page ->
-            val word = words.getOrNull(page)
-            if (word != null) FeedViews.log(word, page)
-            if (first) {
-                first = false
-                return@collect
+            FeedMemory.page = page
+            val item = items.getOrNull(page) ?: return@collect
+            if (!first) Haptics.page()
+            when (item) {
+                is FeedItem.OfQuiz -> if (!first) Analytics.track("feed_quiz_viewed", mapOf("slot" to "${item.quiz.slot}"))
+                is FeedItem.OfIdiom -> if (!first) Analytics.track("expression_viewed", mapOf("id" to item.idiom.id))
+                is FeedItem.OfWord -> {
+                    val index = words.indexOf(item.word).coerceAtLeast(0)
+                    onPosition(index)
+                    FeedViews.log(item.word, index)
+                    if (!first) UserStore.markSeen(item.word.text)
+                }
             }
-            word?.let { UserStore.markSeen(it.text) }
+            first = false
         }
     }
-    VerticalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1) { index ->
+    VerticalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1, key = { items[it].key }) { index ->
         val offset = (pager.currentPage - index + pager.currentPageOffsetFraction).absoluteValue.coerceIn(0f, 1f)
         Box(
             Modifier.fillMaxSize().graphicsLayer {
@@ -191,7 +255,11 @@ private fun Feed(words: List<Word>, theme: AppTheme) {
             },
             contentAlignment = Alignment.Center,
         ) {
-            WordPage(words[index], theme)
+            when (val item = items[index]) {
+                is FeedItem.OfWord -> WordPage(item.word, theme)
+                is FeedItem.OfIdiom -> ExpressionPage(item.idiom, theme) { Nav.present(Sheet.ExpressionStory(item.idiom)) }
+                is FeedItem.OfQuiz -> FeedQuizPage(item.quiz, theme)
+            }
         }
     }
 }
@@ -223,28 +291,59 @@ private object FeedViews {
     }
 }
 
+/** The feed's options on the leading side, where the member is in the middle, the crown on the trailing side. */
 @Composable
-private fun TopBar(theme: AppTheme, filterId: String) {
+private fun TopBar(theme: AppTheme, filterId: String, position: Int, total: Int) {
     Row(
         Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp).padding(top = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        if (!Subscriptions.isPremium) Crown(theme)
-        Spacer(Modifier.weight(1f))
         val label = tr("Feed options")
-        Box(
-            Modifier.size(48.dp).semantics { contentDescription = label }.clip(CircleShape)
-                .pressable { Haptics.tap(); Nav.present(Sheet.FeedOptions) },
-        ) {
-            Box(Modifier.fillMaxSize().clip(CircleShape).background(theme.text.copy(alpha = 0.1f))
-                .border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape), contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.Tune, null, tint = theme.text, modifier = Modifier.size(22.dp))
+        Box(Modifier.size(44.dp).semantics { contentDescription = label }) {
+            Box(
+                Modifier.fillMaxSize().clip(CircleShape).background(theme.text.copy(alpha = 0.07f))
+                    .pressable { Haptics.tap(); Nav.present(Sheet.FeedOptions) },
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(Icons.Filled.Tune, null, tint = theme.text, modifier = Modifier.size(21.dp))
             }
             // A dot says the feed is filtered.
             if (filterId != FeedFilter.everything.id) {
-                Box(Modifier.align(Alignment.TopEnd).size(11.dp).clip(CircleShape).background(Palette.gold)
+                Box(Modifier.align(Alignment.TopEnd).size(11.dp).clip(CircleShape).background(Palette.accentPink)
                     .border(2.dp, theme.ground, CircleShape))
             }
+        }
+        Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
+            if (total > 0) Progress(theme, position, total)
+        }
+        if (!Subscriptions.isPremium) Crown(theme) else Spacer(Modifier.size(44.dp))
+    }
+}
+
+/**
+ * Where the member is in today's words: "3/20" and a bar. Opens the feed's
+ * options. The count is never cut or wrapped: the bar beside it gives way instead.
+ */
+@Composable
+private fun Progress(theme: AppTheme, position: Int, total: Int) {
+    val shown = minOf(position + 1, total)
+    val fraction by animateFloatAsState(shown.toFloat() / maxOf(total, 1), tween(250), label = "progress")
+    val label = tr("Feed options")
+    Row(
+        Modifier.height(36.dp).semantics { contentDescription = label; stateDescription = "$shown / $total" }
+            .clip(CircleShape).background(theme.text.copy(alpha = 0.07f))
+            .pressable { Haptics.tap(); Nav.present(Sheet.FeedOptions) }
+            .padding(horizontal = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Icon(Icons.Filled.BookmarkBorder, null, tint = theme.text, modifier = Modifier.size(16.dp))
+        Text("$shown/$total", style = sans(14, FontWeight.Bold).copy(fontFeatureSettings = "tnum"), color = theme.text,
+            maxLines = 1, softWrap = false)
+        val fill = if (Settings.theme.value == 0) Palette.teal else theme.text
+        Box(Modifier.width(70.dp).height(5.dp).clip(CircleShape).background(theme.text.copy(alpha = 0.12f))) {
+            Box(Modifier.fillMaxWidth(fraction).fillMaxHeight().clip(CircleShape).background(fill))
         }
     }
 }
@@ -260,22 +359,28 @@ private fun Crown(theme: AppTheme) {
             now = System.currentTimeMillis()
         }
     }
-    Row(
-        Modifier.height(48.dp).clip(CircleShape).background(theme.text.copy(alpha = 0.1f))
-            .border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape)
-            .pressable {
-                Haptics.tap()
-                Analytics.track("premium_crown_tapped", mapOf("counting" to counting))
-                Nav.present(Sheet.Offer(discountFirst = true, source = "home_crown"))
-            }
-            .padding(horizontal = 14.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(7.dp),
-    ) {
-        Icon(Icons.Filled.WorkspacePremium, null, tint = Palette.gold, modifier = Modifier.size(18.dp))
+    val label = tr("Premium")
+    val open = Modifier.semantics { contentDescription = label }.clip(CircleShape).pressable {
+        Haptics.tap()
+        Analytics.track("premium_crown_tapped", mapOf("counting" to counting))
+        Nav.present(Sheet.Offer(discountFirst = true, source = "home_crown"))
+    }
+    if (counting) {
         val left = DiscountWindow.remaining(now)
-        Text(if (counting && left > 0) tr("Offer ends in %@", DiscountWindow.clock(left)) else tr("Premium"),
-            style = sans(14, FontWeight.SemiBold), color = theme.text, maxLines = 1)
+        Row(
+            Modifier.height(44.dp).then(open).background(Palette.violet).padding(horizontal = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            Icon(Icons.Filled.WorkspacePremium, null, tint = Color.White, modifier = Modifier.size(16.dp))
+            Text(if (left > 0) DiscountWindow.clock(left) else tr("Premium"),
+                style = sans(13, FontWeight.Bold).copy(fontFeatureSettings = "tnum"), color = Color.White, maxLines = 1)
+        }
+    } else {
+        Box(Modifier.size(44.dp).then(open).background(theme.text.copy(alpha = 0.07f)), contentAlignment = Alignment.Center) {
+            Icon(Icons.Outlined.WorkspacePremium, null, tint = if (Settings.theme.value == 0) Palette.violet else theme.text,
+                modifier = Modifier.size(22.dp))
+        }
     }
 }
 
@@ -284,7 +389,7 @@ private fun Crown(theme: AppTheme) {
 private fun EmptyFeed(theme: AppTheme) {
     Column(Modifier.fillMaxSize().padding(horizontal = 28.dp), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically)) {
-        Text(tr("Nothing here yet"), style = serif(30), color = theme.text)
+        Text(tr("Nothing here yet"), style = serif(30), color = theme.text, textAlign = TextAlign.Center)
         Text(tr("No word matches this filter for now."), style = serif(19, bold = false),
             color = theme.text.copy(alpha = 0.75f), textAlign = TextAlign.Center)
         Text(tr("All words"), style = sans(16, FontWeight.SemiBold), color = theme.ground,
@@ -294,67 +399,83 @@ private fun EmptyFeed(theme: AppTheme) {
     }
 }
 
+/**
+ * A word of the feed, as in 1.0.2: the word large in Roboto Slab, how it
+ * sounds on a pill, its meaning, and four plain icons at the foot of the page.
+ */
 @Composable
 private fun WordPage(word: Word, theme: AppTheme) {
     val context = LocalContext.current
     val liked = UserStore.isFavorite(word.text)
     val saved = UserStore.isSaved(word.text)
-    Column(Modifier.padding(horizontal = 28.dp), horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text(word.text, style = serif(52), color = theme.text, maxLines = 1, overflow = TextOverflow.Ellipsis)
+    val plain = Settings.theme.value == 0
+    Column(Modifier.fillMaxSize().padding(horizontal = 28.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        FeedSpacer(feedTopRoom() + 36.dp)
+        FitText(word.text, slab(48), theme.text, Modifier.fillMaxWidth())
         val listen = tr("Listen to %@", word.text)
         Row(
-            Modifier.heightIn(min = 48.dp).semantics { contentDescription = listen }.clip(CircleShape)
-                .background(theme.text.copy(alpha = 0.08f)).border(1.5.dp, theme.text.copy(alpha = 0.25f), CircleShape)
+            Modifier.padding(top = 12.dp).height(34.dp).semantics { contentDescription = listen }.clip(CircleShape)
+                .background(if (plain) Palette.mint else theme.text.copy(alpha = 0.14f))
                 .pressable {
                     Haptics.tap()
                     Speaker.say(word.text)
                     Analytics.track("pronunciation_played", mapOf("lemma" to word.text, "source" to "feed"))
-                }.padding(horizontal = 16.dp),
-            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp),
+                }.padding(horizontal = 14.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            Text(tr(word.pronunciation.ifEmpty { "Listen" }), style = sans(16, FontWeight.Medium), color = theme.text)
-            Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = theme.text, modifier = Modifier.size(20.dp))
+            val ink = if (plain) Palette.deepTeal else theme.text
+            Text(if (word.pronunciation.isEmpty()) tr("Listen") else "/${word.pronunciation}/", style = sans(16),
+                color = ink, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+            Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = ink, modifier = Modifier.size(17.dp))
         }
-        Text(word.definition, style = serif(22, bold = false), color = theme.text, textAlign = TextAlign.Center)
-        // The way into the word's story: the one thing to tap on the page.
-        Row(
-            Modifier.padding(top = 14.dp).heightIn(min = 52.dp).clip(CircleShape).background(theme.text)
-                .pressable {
-                    Haptics.tap()
-                    Nav.present(Sheet.WordDetail(word))
-                    Analytics.track("word_detail_opened", mapOf("lemma" to word.text, "source" to "feed"))
-                }.padding(horizontal = 24.dp),
-            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(9.dp),
-        ) {
-            Icon(Icons.AutoMirrored.Filled.MenuBook, null, tint = theme.ground, modifier = Modifier.size(18.dp))
-            Text(tr("Discover its story"), style = sans(17, FontWeight.SemiBold), color = theme.ground)
-        }
-        Row(Modifier.graphicsLayer { alpha = 0.85f }, horizontalArrangement = Arrangement.spacedBy(22.dp)) {
-            PageAction(Icons.Filled.Share, "Share", theme) {
+        Text(word.definition, style = sans(21).copy(lineHeight = 28.sp),
+            color = if (plain) Accents.slate else theme.text.copy(alpha = 0.85f), textAlign = TextAlign.Center,
+            modifier = Modifier.padding(top = 18.dp))
+        FeedSpacer(20.dp)
+        // Four plain icons: the word's story, share, favorite, save.
+        Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+            PageAction(Icons.Outlined.Info, "Discover its story", theme.text) {
+                Nav.present(Sheet.WordDetail(word))
+                Analytics.track("word_detail_opened", mapOf("lemma" to word.text, "source" to "feed"))
+            }
+            PageAction(Icons.Outlined.Share, "Share", theme.text) {
                 Analytics.track("word_shared", mapOf("lemma" to word.text, "source" to "feed"))
                 val intent = Intent(Intent.ACTION_SEND).setType("text/plain")
                     .putExtra(Intent.EXTRA_TEXT, "${word.text}: ${word.definition}")
                 context.startActivity(Intent.createChooser(intent, null))
             }
-            PageAction(if (saved) Icons.Filled.Bookmark else Icons.Filled.BookmarkBorder, "Add to a collection", theme) {
-                Haptics.tap()
-                Nav.present(Sheet.SaveToCollection(word.text))
-            }
-            PageAction(if (liked) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, "Favorite", theme) {
-                Haptics.tap()
+            PageAction(if (liked) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, "Favorite",
+                if (liked) Palette.accentPink else theme.text, pop = liked) {
                 UserStore.toggleFavorite(word.text)
             }
+            PageAction(if (saved) Icons.Filled.Bookmark else Icons.Filled.BookmarkBorder, "Add to a collection", theme.text) {
+                Nav.present(Sheet.SaveToCollection(word.text))
+            }
         }
+        Spacer(Modifier.height(feedBottomRoom()))
     }
 }
 
 @Composable
-private fun PageAction(icon: ImageVector, label: String, theme: AppTheme, onClick: () -> Unit) {
+private fun PageAction(icon: ImageVector, label: String, tint: Color, pop: Boolean = false, onClick: () -> Unit) {
     val text = tr(label)
-    Box(Modifier.size(48.dp).semantics { contentDescription = text }.clip(CircleShape).pressable(onClick = onClick),
+    // The heart bounces when it fills.
+    val bounce = remember { Animatable(1f) }
+    var last by remember { mutableStateOf(pop) }
+    LaunchedEffect(pop) {
+        if (pop && !last) {
+            bounce.animateTo(1.25f, tween(120))
+            bounce.animateTo(1f, spring(dampingRatio = 0.4f))
+        }
+        last = pop
+    }
+    Box(Modifier.size(48.dp).semantics { contentDescription = text }.clip(CircleShape)
+        .pressable { Haptics.tap(); onClick() },
         contentAlignment = Alignment.Center) {
-        Icon(icon, null, tint = theme.text, modifier = Modifier.size(26.dp))
+        Icon(icon, null, tint = tint, modifier = Modifier.size(26.dp).graphicsLayer {
+            scaleX = bounce.value
+            scaleY = bounce.value
+        })
     }
 }
 
@@ -395,6 +516,15 @@ fun FeedSheet() {
             FilterSection("By theme", FeedFilter.topics, Modifier.rise(0.1))
             FilterSection("By level", FeedFilter.levels, Modifier.rise(0.15))
             FilterSection("Yours", FeedFilter.personal, Modifier.rise(0.2))
+            // How hard the words are: the level the test found, or the member's choice.
+            Column(Modifier.rise(0.22), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                CardLabel("Difficulty of your words")
+                (0..3).chunked(2).forEach { pair ->
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        pair.forEach { DifficultyChip(it, Modifier.weight(1f)) }
+                    }
+                }
+            }
             Column(Modifier.rise(0.25).card(20.dp)) {
                 LinkRow(Icons.Filled.History, "History") { Nav.push(Screen.History) }
                 Box(Modifier.padding(start = 52.dp).fillMaxWidth().height(1.dp).background(Palette.line))
@@ -447,6 +577,30 @@ private fun FilterChip(filter: FeedFilter, modifier: Modifier) {
     }
 }
 
+/** One level of difficulty, or "Automatic": the level found by the test. */
+@Composable
+private fun DifficultyChip(level: Int, modifier: Modifier) {
+    val on = Settings.wordDifficulty.value == level
+    val shape = RoundedCornerShape(16.dp)
+    Row(
+        modifier.fillMaxWidth().height(52.dp).semantics { selected = on }.clip(shape)
+            .background(if (on) Palette.brandBlue else Color.White)
+            .border(2.dp, if (on) Color.Transparent else Palette.line, shape)
+            .pressable {
+                Haptics.select()
+                Settings.wordDifficulty.value = level
+            }
+            .padding(horizontal = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Icon(if (level == 0) Icons.Filled.AutoFixHigh else filterIcon(listOf("one", "two", "three")[level - 1]), null,
+            tint = if (on) Color.White else Palette.brandBlue, modifier = Modifier.size(20.dp))
+        FitText(if (level == 0) tr("Automatic") else tr(WordDifficulty.name(level)), sans(15, FontWeight.Bold),
+            if (on) Color.White else Palette.ink, Modifier.weight(1f), minScale = 0.7f, textAlign = TextAlign.Start)
+    }
+}
+
 /** A row that opens another screen: an icon, a title, a chevron. */
 @Composable
 fun LinkRow(icon: ImageVector, title: String, trailing: String? = null, onClick: () -> Unit) {
@@ -461,49 +615,84 @@ fun LinkRow(icon: ImageVector, title: String, trailing: String? = null, onClick:
 
 // A word in full
 
-/** Everything about one word. Its story comes first, on a card of its own. */
+/**
+ * Everything about one word, as the "i" of the feed opens it: the word in
+ * the middle, then an example, the synonyms and the word's story.
+ */
 @Composable
 fun WordDetailView(word: Word) {
+    LaunchedEffect(word.text) { Analytics.screen("word_detail") }
     Column(
-        Modifier.fillMaxSize().background(Palette.cream).verticalScroll(rememberScrollState())
-            .padding(horizontal = 20.dp).padding(top = 20.dp, bottom = 20.dp),
-        verticalArrangement = Arrangement.spacedBy(20.dp),
+        Modifier.fillMaxSize().background(Color.White).verticalScroll(rememberScrollState())
+            .padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 28.dp),
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(word.text, style = serif(40), color = Palette.ink)
-            if (word.pronunciation.isNotEmpty()) Text(tr("/%@/", word.pronunciation), style = sans(15), color = Palette.muted)
+        val close = tr("Close")
+        Box(Modifier.size(44.dp).semantics { contentDescription = close }.clip(CircleShape).background(Palette.mist)
+            .pressable { Haptics.tap(); Nav.dismiss(Sheet.WordDetail(word)) }, contentAlignment = Alignment.Center) {
+            Icon(Icons.Filled.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp))
         }
-        Text(word.definition, style = serif(22, bold = false), color = Palette.ink)
-        if (word.origin.isNotEmpty()) {
-            Column(Modifier.fillMaxWidth().card(22.dp).padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                CardLabel("Its story")
-                Text(word.origin, style = serif(19, bold = false), color = Palette.ink)
+        Column(Modifier.fillMaxWidth().offset(y = (-4).dp), horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            FitText(word.text, slab(44), Palette.ink, Modifier.fillMaxWidth())
+            if (word.pronunciation.isNotEmpty()) {
+                val listen = tr("Listen to %@", word.text)
+                Row(
+                    Modifier.height(34.dp).semantics { contentDescription = listen }.clip(CircleShape)
+                        .background(Palette.mint).pressable { Haptics.tap(); Speaker.say(word.text) }
+                        .padding(horizontal = 14.dp),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    Text("/${word.pronunciation}/", style = sans(16), color = Palette.deepTeal, maxLines = 1,
+                        overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+                    Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = Palette.deepTeal, modifier = Modifier.size(17.dp))
+                }
+            }
+            Text(word.definition, style = sans(20).copy(lineHeight = 27.sp), color = Palette.ink,
+                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp))
+        }
+        if (word.example.isNotEmpty()) {
+            DetailLabel("Example")
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("1.", style = sans(18, FontWeight.Bold), color = Palette.teal)
+                Text(highlighted(word.example, word.text), style = sans(18).copy(lineHeight = 25.sp), color = Palette.ink)
             }
         }
-        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            CardLabel("Example")
-            Text(word.example, style = sans(17), color = Palette.ink)
-        }
         if (!word.quote.isNullOrEmpty()) {
+            DetailLabel("In literature")
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                CardLabel("In literature")
-                Text(word.quote, style = serif(18, bold = false), color = Palette.ink)
+                Text("“${word.quote}”", style = hand(23).copy(lineHeight = 28.sp), color = Palette.deepTeal)
                 if (!word.quoteSource.isNullOrEmpty()) Text(tr("— %@", word.quoteSource), style = sans(14), color = Palette.muted)
             }
         }
         if (word.synonyms.isNotEmpty()) {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                CardLabel("Synonyms")
-                androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp),
-                    verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    word.synonyms.forEach { synonym ->
-                        Text(synonym, style = sans(14, FontWeight.Medium), color = Palette.synonymText, maxLines = 1,
-                            modifier = Modifier.clip(CircleShape).background(Palette.blueTint)
-                                .padding(horizontal = 12.dp, vertical = 6.dp))
-                    }
+            DetailLabel("Synonyms")
+            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                word.synonyms.forEach { synonym ->
+                    Text(synonym, style = sans(16, FontWeight.Medium), color = Palette.deepTeal, maxLines = 1,
+                        modifier = Modifier.clip(CircleShape).background(Palette.mint)
+                            .padding(horizontal = 14.dp, vertical = 7.dp))
                 }
             }
+        }
+        if (word.origin.isNotEmpty()) {
+            DetailLabel("Its story")
+            Text(word.origin, style = sans(18).copy(lineHeight = 25.sp), color = Accents.slate)
         }
     }
 }
 
+@Composable
+private fun DetailLabel(text: String) {
+    Text(tr(text).uppercase(Translations.language.locale), style = sans(13, FontWeight.Bold).copy(letterSpacing = 0.8.sp),
+        color = Palette.muted, modifier = Modifier.padding(top = 26.dp, bottom = 8.dp))
+}
+
+/** The example with the word in bold, wherever it appears. */
+private fun highlighted(sentence: String, word: String): AnnotatedString = buildAnnotatedString {
+    append(sentence)
+    val start = sentence.indexOf(word, ignoreCase = true)
+    if (word.isNotEmpty() && start >= 0) {
+        addStyle(SpanStyle(fontWeight = FontWeight.Bold), start, start + word.length)
+    }
+}
