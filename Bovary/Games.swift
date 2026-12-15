@@ -262,7 +262,7 @@ struct GameView: View {
         .animation(.easeInOut(duration: 0.3), value: finished)
         .navigationTitle(tr(title ?? mode.title))
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
+        .hidesFloatingTabBar()
         .onAppear {
             if question == nil && !finished {
                 start()

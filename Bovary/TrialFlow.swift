@@ -207,7 +207,7 @@ struct GiftBox: View {
 
             face([[0, 0, h], [1, 0, h], [1, 1, h], [0, 1, h]], Self.outline)
             face([[0, 1, 0], [1, 1, 0], [1, 1, h], [0, 1, h]], Color.brandBlue)
-            face([[1, 1, 0], [1, 0, 0], [1, 0, h], [1, 1, h]], Color(hex: 0x0842B8))
+            face([[1, 1, 0], [1, 0, 0], [1, 0, h], [1, 1, h]], Color(hex: 0x5541C9))
             face([[0.4, 1, 0], [0.6, 1, 0], [0.6, 1, h], [0.4, 1, h]], Self.ribbon)
             face([[1, 0.6, 0], [1, 0.4, 0], [1, 0.4, h], [1, 0.6, h]], Self.ribbonShade)
 
@@ -229,9 +229,9 @@ struct GiftBox: View {
     private var lid: some View {
         let top = h + t
         return ZStack {
-            face([[-m, 1 + m, h], [1 + m, 1 + m, h], [1 + m, 1 + m, top], [-m, 1 + m, top]], Color(hex: 0x3B7BFF))
-            face([[1 + m, 1 + m, h], [1 + m, -m, h], [1 + m, -m, top], [1 + m, 1 + m, top]], Color(hex: 0x0A4FD9))
-            face([[-m, -m, top], [1 + m, -m, top], [1 + m, 1 + m, top], [-m, 1 + m, top]], Color(hex: 0x5B91FF))
+            face([[-m, 1 + m, h], [1 + m, 1 + m, h], [1 + m, 1 + m, top], [-m, 1 + m, top]], Color(hex: 0x7761F4))
+            face([[1 + m, 1 + m, h], [1 + m, -m, h], [1 + m, -m, top], [1 + m, 1 + m, top]], Color(hex: 0x5F4AD8))
+            face([[-m, -m, top], [1 + m, -m, top], [1 + m, 1 + m, top], [-m, 1 + m, top]], Color(hex: 0x9483F7))
             face([[0.4, 1 + m, h], [0.6, 1 + m, h], [0.6, 1 + m, top], [0.4, 1 + m, top]], Self.ribbon)
             face([[1 + m, 0.6, h], [1 + m, 0.4, h], [1 + m, 0.4, top], [1 + m, 0.6, top]], Self.ribbonShade)
             face([[-m, 0.4, top], [1 + m, 0.4, top], [1 + m, 0.6, top], [-m, 0.6, top]], Self.ribbon)
@@ -302,7 +302,7 @@ struct TrialGiftPage: View {
                     if opened {
                         VStack(spacing: 12) {
                             Text(tr("Before you start, all of Bovary is on us."))
-                                .font(.figtree(31, .bold))
+                                .font(.slab(30, .heavy))
                                 .fixedSize(horizontal: false, vertical: true)
                             Text(tr("%@ days free, everything unlocked.", "\(days)"))
                                 .font(.figtree(17))
@@ -314,11 +314,11 @@ struct TrialGiftPage: View {
                         .transition(.opacity.combined(with: .offset(y: 14)))
                     } else {
                         VStack(spacing: 16) {
-                            Mascot(size: 96)
+                            Mascot(size: 96, pose: "gift")
                             Bubble {
                                 VStack(spacing: 6) {
                                     Text(tr("And the best for last…"))
-                                        .font(.figtree(24, .bold))
+                                        .font(.slab(26, .bold))
                                     Text(tr("I have a surprise for you."))
                                         .font(.figtree(17))
                                         .foregroundStyle(Color.muted)
@@ -601,7 +601,7 @@ struct TrialTimelinePage: View {
         VStack(spacing: 0) {
             VStack(spacing: 10) {
                 Text(tr("How your free trial works"))
-                    .font(.figtree(30, .bold))
+                    .font(.slab(30, .heavy))
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
                 HStack(spacing: 8) {
@@ -785,113 +785,43 @@ struct TrialPaywall: View {
 
     private var days: Int { main?.trialDays ?? 3 }
 
-    /// "Try 3 days for free," on a pale band, then the price in plain words.
-    private var offerLine: AttributedString {
-        var free = AttributedString(tr(" Try %@ days for free, ", "\(days)"))
-        free.foregroundColor = Color.brandBlue
-        free.backgroundColor = Color.blueTint
-        let rest: String
-        if let main, let monthly = main.monthly {
-            rest = tr(" then %@ per month (billed yearly at %@)", monthly, main.price)
-        } else if let main {
-            rest = tr(" then %@ per year", main.price)
-        } else {
-            rest = ""
-        }
-        var tail = AttributedString(rest)
-        tail.foregroundColor = Color.ink
-        return free + tail
-    }
-
     var body: some View {
         VStack(spacing: 0) {
             HStack {
-                Button(action: close) {
-                    Image(systemName: "xmark")
-                        .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(Color.muted.opacity(0.7))
-                        .frame(width: 44, height: 44)
-                        .contentShape(Rectangle())
-                }
-                .accessibilityLabel(tr("Close"))
-                .opacity(canClose ? 1 : 0)
-                .disabled(!canClose)
+                OfferCloseButton(visible: canClose, action: close)
                 Spacer()
             }
-            .padding(.leading, 8)
-
-            Spacer(minLength: 8)
-
-            FloatingArt(name: "premium", size: 200)
-
-            VStack(spacing: 14) {
-                Text(offerLine)
-                    .font(.figtree(24, .medium))
-                    .lineSpacing(6)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-
-                Button {
-                    Haptics.tap()
-                    showPlans = true
-                } label: {
-                    Text(tr("View other plans"))
-                        .font(.figtree(16, .semibold))
-                        .foregroundStyle(Color.muted)
-                        .frame(height: 44)
-                }
-                .buttonStyle(PressStyle())
-            }
-            .padding(.horizontal, 28)
-            .padding(.top, 24)
-            .rise(0.2)
 
             Spacer(minLength: 12)
-            Spacer(minLength: 0)
 
-            HStack(spacing: 6) {
-                Image(systemName: "checkmark.shield")
-                Text(tr("Secured with App Store"))
-            }
-            .font(.figtree(14))
-            .foregroundStyle(Color.muted)
-            .padding(.bottom, 8)
+            OfferHeadline(days: main == nil ? nil : main?.trialDays, price: main?.price ?? "",
+                          monthly: main?.monthly, periodName: main?.periodName ?? tr("year"))
+                .padding(.horizontal, 8)
+                .rise(0.15)
+                .opacity(main == nil ? 0 : 1)
 
-            // The action, on a pale blue band.
+            Spacer(minLength: 12)
+
             Button {
-                if let main { buy(main, paywall: "main") } else { onFinish() }
+                Haptics.tap()
+                showPlans = true
             } label: {
-                VStack(spacing: 2) {
-                    Text(tr("Start my free trial")).font(.figtree(18, .bold))
-                    Text(tr("2 taps to start, easy to cancel"))
-                        .font(.figtree(13))
-                        .foregroundStyle(Color.white.opacity(0.85))
-                }
-                .foregroundStyle(.white)
-                .frame(maxWidth: .infinity)
-                .frame(height: 66)
-                .background(Capsule().fill(Color.brandBlue))
-                .contentShape(Capsule())
+                Text(tr("View other plans"))
+                    .font(.figtree(15, .medium))
+                    .foregroundStyle(Color.muted)
+                    .frame(height: 40)
             }
             .buttonStyle(PressStyle())
-            .padding(.horizontal, 16)
-            .padding(.top, 14)
-            .padding(.bottom, 17)
-            .background(RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.blueTint))
-            .padding(.horizontal, 8)
+            .padding(.bottom, 6)
 
-            HStack(spacing: 0) {
-                Link(tr("Terms"), destination: Links.terms).frame(maxWidth: .infinity)
-                Link(tr("Privacy Policy"), destination: Links.privacy).frame(maxWidth: .infinity)
-                Button(tr("Restore")) { restore() }.frame(maxWidth: .infinity)
+            ChunkyButton(title: main.map { $0.trialDays != nil ? tr("Try for %@", $0.zero) : tr("Subscribe") }
+                                ?? tr("Continue")) {
+                if let main { buy(main, paywall: "main") } else { onFinish() }
             }
-            .font(.figtree(13))
-            .foregroundStyle(Color.muted)
-            .tint(Color.muted)
-            .frame(height: 40)
-            .padding(.horizontal, 16)
+
+            OfferFooter(restore: restore)
         }
-        .padding(.bottom, 4)
+        .padding(.horizontal, 20)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .disabled(busy)
         .overlay {
@@ -931,7 +861,12 @@ struct TrialPaywall: View {
                                    ])
                                    showExit = false
                                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { onFinish() }
-                               })
+                               },
+                               onOther: {
+                                   showExit = false
+                                   DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { showPlans = true }
+                               },
+                               onRestore: restore)
                 .presentationDetents([.large])
                 .presentationDragIndicator(.visible)
                 .presentationCornerRadius(34)
@@ -1032,7 +967,7 @@ private struct TrialPlansSheet: View {
     var body: some View {
         VStack(spacing: 14) {
             Text(tr("Choose your plan"))
-                .font(.figtree(24, .bold))
+                .font(.slab(26, .heavy))
                 .padding(.top, 28)
             ForEach(Array(plans.enumerated()), id: \.offset) { index, plan in
                 Button {
@@ -1083,29 +1018,7 @@ private struct TrialPlansSheet: View {
     }
 }
 
-// MARK: - "Wait…": the lower price, on a ticket
-
-/// A ticket: a rounded rectangle with two notches where the stub tears off.
-private struct TicketShape: Shape {
-    var notch: CGFloat = 0.72
-
-    func path(in rect: CGRect) -> Path {
-        let radius: CGFloat = 11
-        let y = rect.minY + rect.height * notch
-        return Path(roundedRect: rect, cornerRadius: 22, style: .continuous)
-            .subtracting(Path(ellipseIn: CGRect(x: rect.minX - radius, y: y - radius, width: radius * 2, height: radius * 2)))
-            .subtracting(Path(ellipseIn: CGRect(x: rect.maxX - radius, y: y - radius, width: radius * 2, height: radius * 2)))
-    }
-}
-
-private struct DashLine: Shape {
-    func path(in rect: CGRect) -> Path {
-        var path = Path()
-        path.move(to: CGPoint(x: rect.minX, y: rect.midY))
-        path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
-        return path
-    }
-}
+// MARK: - "Welcome discount": the lower price, with Bovary and a gift
 
 struct ExitOfferSheet: View {
     let offer: PlanQuote
@@ -1113,165 +1026,19 @@ struct ExitOfferSheet: View {
     let busy: Bool
     let onAccept: () -> Void
     let onDecline: () -> Void
-
-    @State private var filled = 0
-    @State private var stamped = false
+    /// "Other": the other plans.
+    var onOther: () -> Void = {}
+    var onRestore: () -> Void = {}
 
     private var percent: Int { base.map { offer.discount(against: $0) } ?? 0 }
-    private var days: Int { offer.trialDays ?? 0 }
-
-    private var title: String {
-        let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
-        return name.isEmpty ? tr("Wait…") : tr("Wait, %@…", name)
-    }
 
     var body: some View {
-        VStack(spacing: 0) {
-            VStack(spacing: 16) {
-                Mascot(size: 84)
-                Bubble {
-                    VStack(spacing: 6) {
-                        Text(title)
-                            .font(.figtree(26, .bold))
-                        Text(percent > 0
-                             ? tr("Before you go: Bovary at %@%% off, just for you.", "\(percent)")
-                             : tr("Before you go: a lower price, just for you."))
-                            .font(.figtree(16))
-                            .foregroundStyle(Color.muted)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    .multilineTextAlignment(.center)
-                }
-                .padding(.horizontal, 10)
-            }
-            .padding(.top, 22)
-            .rise(0.05)
-
-            Spacer(minLength: 10)
-
-            ticket
-                .rise(0.2)
-
-            Spacer(minLength: 10)
-
-            VStack(spacing: 4) {
-                PrimaryButton(title: days > 0 ? tr("Claim my %@ free days", "\(days)") : tr("Get my offer"),
-                              enabled: !busy, action: onAccept)
-
-                Button {
-                    Haptics.tap()
-                    onDecline()
-                } label: {
-                    Text(tr("No thanks"))
-                        .font(.figtree(15, .medium))
-                        .foregroundStyle(Color.muted)
-                        .underline()
-                        .frame(height: 44)
-                }
-
-                Text(days > 0
-                     ? tr("%@ today, then %@ per year after %@ days.", offer.zero, offer.price, "\(days)")
-                     : tr("%@ per year. Cancel anytime.", offer.price))
-                    .font(.figtree(12))
-                    .foregroundStyle(Color.muted)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
+        WelcomeDiscount(price: offer.price, regular: base?.price, monthly: offer.monthly,
+                        percent: percent, periodName: offer.periodName, busy: busy,
+                        onAccept: onAccept, onClose: onDecline, restore: onRestore) {
+            Button(tr("Other"), action: onOther)
         }
-        .padding(.horizontal, 24)
-        .padding(.bottom, 12)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.cream.ignoresSafeArea())
-        .foregroundStyle(Color.ink)
-        .overlay {
-            if busy { ProgressView().controlSize(.large) }
-        }
-        .onAppear {
-            Haptics.page()
-            for index in 0...max(0, days) where index > 0 {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.8 + Double(index) * 0.16) {
-                    withAnimation(.easeOut(duration: 0.25)) { filled = index }
-                    Haptics.select()
-                }
-            }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0 + Double(days) * 0.16) {
-                withAnimation(.spring(response: 0.45, dampingFraction: 0.6)) { stamped = true }
-                UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
-            }
-        }
-    }
-
-    private var ticket: some View {
-        VStack(spacing: 0) {
-            VStack(alignment: .leading, spacing: 12) {
-                Text(tr("BOVARY PREMIUM · SPECIAL OFFER"))
-                    .font(.figtree(11, .bold))
-                    .tracking(2)
-                    .foregroundStyle(Color.muted)
-                HStack(alignment: .firstTextBaseline, spacing: 10) {
-                    Text(tr("%@ / year", offer.price))
-                        .font(.figtree(30, .bold))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                    if let base, percent > 0 {
-                        Text(base.price)
-                            .font(.figtree(17, .medium))
-                            .foregroundStyle(Color.muted)
-                            .strikethrough()
-                    }
-                }
-                if days > 0 {
-                    HStack(spacing: 5) {
-                        ForEach(0..<days, id: \.self) { index in
-                            RoundedRectangle(cornerRadius: 7)
-                                .fill(index < filled ? Color.brandBlue : Color.line)
-                                .frame(height: 20)
-                        }
-                    }
-                    Text(tr("%@ days free first", "\(days)"))
-                        .font(.figtree(13, .semibold))
-                        .foregroundStyle(Color.brandBlue)
-                }
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal, 18)
-            .padding(.top, 16)
-            .padding(.bottom, 14)
-
-            DashLine()
-                .stroke(Color.line, style: StrokeStyle(lineWidth: 1.5, dash: [6, 5]))
-                .frame(height: 1.5)
-                .padding(.horizontal, 18)
-
-            HStack {
-                VStack(alignment: .leading, spacing: 1) {
-                    Text(tr("Everything in Bovary"))
-                        .font(.figtree(15, .bold))
-                    Text(tr("Every topic, every game, every word."))
-                        .font(.figtree(13))
-                        .foregroundStyle(Color.muted)
-                }
-                Spacer(minLength: 8)
-                if percent > 0 {
-                    Text(verbatim: "−\(percent)%")
-                        .font(.figtree(15, .bold))
-                        .lineLimit(1)
-                        .fixedSize()
-                        .foregroundStyle(Color.lagoon)
-                        .padding(.horizontal, 10)
-                        .frame(height: 30)
-                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(Color.lagoon, lineWidth: 2))
-                        .rotationEffect(.degrees(-6))
-                        .scaleEffect(stamped ? 1 : 1.6)
-                        .opacity(stamped ? 1 : 0)
-                }
-            }
-            .padding(.horizontal, 18)
-            .padding(.vertical, 12)
-        }
-        .background(TicketShape().fill(Color.white).shadow(color: Color.ink.opacity(0.1), radius: 16, y: 8))
-        .overlay(TicketShape().stroke(Color.brandBlue, lineWidth: 1.5))
-        .accessibilityElement(children: .combine)
+        .onAppear { Haptics.page() }
     }
 }
 

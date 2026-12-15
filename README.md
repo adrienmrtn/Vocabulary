@@ -1,7 +1,7 @@
 # Bovary
 
 A vocabulary app for iOS, written in SwiftUI. One word at a time, a daily habit,
-and a cream-and-serif look.
+and a white page with teal accents, Roboto Slab titles and a hand-drawn mascot.
 
 ## Run it
 
@@ -37,10 +37,11 @@ then `xcodegen generate`).
   Bovary exists (both written word by word), a gift that opens onto the free
   trial, and the trial reminder written word by word. Every list of choices
   uses the same row, `ChoicePill` in `Theme.swift`.
-- **Tabs**: a native tab bar with Words, Topics, Practice, Stats and Profile.
-  Topics, Practice, Stats and Profile use native navigation bars with large
-  Alegreya titles; Topics has native search. Alegreya (SIL Open Font License) is
-  bundled in `Bovary/Fonts` and registered at launch.
+- **Tabs**: a floating tab bar (a white pill) with Words, Topics, Practice,
+  Stats and Profile; full-screen games hide it. Topics, Practice, Stats and
+  Profile use native navigation bars with large Roboto Slab titles; Topics has
+  native search. Roboto, Roboto Slab and Caveat Brush (SIL Open Font License)
+  are bundled in `Bovary/Fonts` and registered at launch.
 - **Words**: one word per screen in a vertical paging feed. The page follows
   the finger, snaps into place and gives a soft tap on landing. Tap the
   pronunciation to hear it, and "Discover its story" for the word's detail,

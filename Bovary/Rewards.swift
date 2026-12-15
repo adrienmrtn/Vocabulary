@@ -18,7 +18,7 @@ final class Rewards: ObservableObject {
         Medal(id: "streak_7", title: "Steady flame", detail: "Seven days in a row", symbol: "flame.fill", color: Color(hex: 0xF04E37)),
         Medal(id: "streak_30", title: "Bright sun", detail: "Thirty days in a row", symbol: "sun.max.fill", color: Color(hex: 0xF5A623)),
         Medal(id: "words_100", title: "Library", detail: "A hundred words read", symbol: "books.vertical.fill", color: Color(hex: 0x4FA3D9)),
-        Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", symbol: "arrow.up.forward", color: Color(hex: 0x0A5CFF)),
+        Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", symbol: "arrow.up.forward", color: Color.brandBlue),
         Medal(id: "night", title: "Night owl", detail: "Read a word after ten at night", symbol: "moon.stars.fill", color: Color(hex: 0x7B3F98))
     ]
 
@@ -190,52 +190,74 @@ struct MedalsGrid: View {
     }
 }
 
-/// Shown at each launch while the app gets ready: the member's icon, the name,
-/// a blue rule. The system launch screen before it is the same cream, so
-/// nothing flashes.
+/// Shown at each launch while the app gets ready: Bovary on the teal ground,
+/// with handwritten words drifting behind her, and the name. The system launch
+/// screen before it is the same teal, so nothing flashes.
 struct SplashView: View {
-    /// The icon the member chose, so the splash looks like what they tapped.
-    @AppStorage("iconCharacter") private var character = 0
-    @AppStorage("iconBackground") private var background = 0
     @State private var shown = false
-    @State private var glow = false
+    @State private var drift = false
 
     var body: some View {
         ZStack {
-            // The same cream as the launch screen: the hand-off is seamless.
-            Color.cream.ignoresSafeArea()
-            VStack(spacing: 20) {
-                ZStack {
-                    Circle()
-                        .fill(Color.brandBlue.opacity(0.12))
-                        .frame(width: 210, height: 210)
-                        .scaleEffect(glow ? 1.08 : 0.7)
-                        .opacity(glow ? 1 : 0)
-                    IconTile(character: min(max(character, 0), IconOptions.characters.count - 1),
-                             background: min(max(background, 0), IconOptions.backgrounds.count - 1))
-                        .frame(width: 124, height: 124)
-                        .shadow(color: Color.brandBlue.opacity(0.28), radius: 22, y: 12)
-                        .scaleEffect(shown ? 1 : 0.6)
-                        .rotationEffect(.degrees(shown ? 0 : -8))
-                        .opacity(shown ? 1 : 0)
-                }
+            Color.bTeal.ignoresSafeArea()
+            HandwrittenWords(color: .white.opacity(0.1))
+                .offset(y: drift ? -10 : 10)
+                .ignoresSafeArea()
+            VStack(spacing: 14) {
+                Image("mascot_zen")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 190, height: 190)
+                    .scaleEffect(shown ? 1 : 0.6)
+                    .opacity(shown ? 1 : 0)
                 Text(verbatim: "Bovary")
-                    .font(.serif(44))
-                    .foregroundStyle(Color.ink)
+                    .font(.slab(46, .heavy))
+                    .foregroundStyle(.white)
                     .opacity(shown ? 1 : 0)
                     .offset(y: shown ? 0 : 12)
                 Capsule()
-                    .fill(Color.brandBlue)
+                    .fill(Color.white)
                     .frame(width: shown ? 40 : 0, height: 4)
             }
             .padding(24)
         }
         .onAppear {
             withAnimation(.spring(response: 0.6, dampingFraction: 0.62)) { shown = true }
-            withAnimation(.easeOut(duration: 1.1).delay(0.15)) { glow = true }
+            withAnimation(.easeInOut(duration: 2.4)) { drift = true }
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(verbatim: "Bovary"))
+    }
+}
+
+/// Words written by hand, scattered and tilted, behind a coloured page.
+struct HandwrittenWords: View {
+    var color: Color = .white.opacity(0.1)
+    var size: CGFloat = 40
+
+    private static let words = ["serene", "candid", "vivid", "ponder", "zeal", "lucid",
+                                "witty", "bold", "subtle", "yearn", "quaint", "brisk",
+                                "novel", "humble", "frugal", "swift", "naive", "elusive"]
+
+    var body: some View {
+        GeometryReader { proxy in
+            let columns = 3
+            let rows = Int(proxy.size.height / 120) + 1
+            ForEach(0..<(columns * rows), id: \.self) { index in
+                let column = index % columns
+                let row = index / columns
+                let jitter = CGFloat((index * 37) % 40) - 20
+                Text(verbatim: Self.words[index % Self.words.count])
+                    .font(.hand(size + CGFloat((index * 7) % 14)))
+                    .foregroundStyle(color)
+                    .rotationEffect(.degrees(Double((index * 53) % 24) - 12))
+                    .fixedSize()
+                    .position(x: proxy.size.width * (CGFloat(column) + 0.5) / CGFloat(columns) + jitter,
+                              y: CGFloat(row) * 120 + 40 + jitter)
+            }
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 }
 

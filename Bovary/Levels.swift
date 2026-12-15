@@ -1082,7 +1082,7 @@ struct LevelPathView: View {
         .background(Color.cream.ignoresSafeArea())
         .navigationTitle(tr("Levels"))
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
+        .hidesFloatingTabBar()
         .fullScreenCover(item: $playing) { launch in
             LevelPlayView(level: launch.level) { playing = nil }
         }

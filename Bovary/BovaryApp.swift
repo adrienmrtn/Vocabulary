@@ -99,6 +99,7 @@ struct MainTabView: View {
     /// prompt took the app out of the foreground meanwhile (it does while it is up).
     @ObservedObject private var rewards = Rewards.shared
     @ObservedObject private var league = League.shared
+    @ObservedObject private var tabBar = TabBarState.shared
     @State private var shot: String?
     @State private var reviewPending = false
     @State private var reviewPromptUp = false
@@ -107,23 +108,32 @@ struct MainTabView: View {
     static let names = [0: "words", 1: "topics", 2: "practice", 3: "stats", 4: "profile"]
 
     var body: some View {
+        // Since 1.0.2 the tabs are switched by a floating bar of Bovary's own;
+        // the system's bar stays hidden on every tab.
         TabView(selection: $tab) {
             WordsView()
-                .tabItem { Label(tr("Words"), systemImage: "house") }
+                .floatingTab()
                 .tag(0)
             TopicsView()
-                .tabItem { Label(tr("Topics"), systemImage: "square.grid.2x2") }
+                .floatingTab()
                 .tag(1)
             PracticeView()
-                .tabItem { Label(tr("Practice"), systemImage: "graduationcap") }
+                .floatingTab()
                 .tag(2)
             StatsView()
-                .tabItem { Label(tr("Stats"), systemImage: "chart.bar") }
+                .floatingTab()
                 .tag(3)
             ProfileView()
-                .tabItem { Label(tr("Profile"), systemImage: "person") }
+                .floatingTab()
                 .tag(4)
         }
+        .overlay(alignment: .bottom) {
+            if tabBar.visible {
+                FloatingTabBar(selection: $tab)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
+        }
+        .animation(.easeInOut(duration: 0.25), value: tabBar.visible)
         .overlay(alignment: .top) {
             if let medal = rewards.announcing {
                 MedalBanner(medal: medal)
@@ -225,4 +235,94 @@ struct MainTabView: View {
 /// A screen opened directly for a screenshot.
 struct ScreenshotScreen: Identifiable {
     let id: String
+}
+
+
+// MARK: - The floating tab bar
+
+/// Whether the floating tab bar shows. A screen that needs the whole height,
+/// such as a game, hides it while it is on screen.
+final class TabBarState: ObservableObject {
+    static let shared = TabBarState()
+    @Published private var hiders = 0
+
+    var visible: Bool { hiders == 0 }
+
+    func hide() { hiders += 1 }
+    func show() { hiders = max(0, hiders - 1) }
+}
+
+/// The five tabs on a white pill that floats above the page, the current one
+/// on a mint ground.
+struct FloatingTabBar: View {
+    @Binding var selection: Int
+
+    private static let items: [(title: String, symbol: String)] = [
+        ("Words", "house"), ("Topics", "square.grid.2x2"), ("Practice", "graduationcap"),
+        ("Stats", "chart.bar"), ("Profile", "person")
+    ]
+
+    var body: some View {
+        HStack(spacing: 2) {
+            ForEach(Self.items.indices, id: \.self) { index in
+                let on = selection == index
+                Button {
+                    selection = index
+                } label: {
+                    VStack(spacing: 3) {
+                        Image(systemName: Self.items[index].symbol)
+                            .font(.system(size: 19, weight: on ? .semibold : .regular))
+                        Text(tr(Self.items[index].title))
+                            .font(.figtree(11, on ? .bold : .medium))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                    }
+                    .foregroundStyle(on ? Color.deepTeal : Color.muted)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 7)
+                    .background(Capsule().fill(on ? Color.bMint : Color.clear))
+                    .contentShape(Capsule())
+                }
+                .buttonStyle(PressStyle())
+                .accessibilityLabel(tr(Self.items[index].title))
+                .accessibilityAddTraits(on ? [.isSelected, .isButton] : .isButton)
+            }
+        }
+        .padding(6)
+        .background(Capsule().fill(Color.white))
+        .overlay(Capsule().strokeBorder(Color.line, lineWidth: 1))
+        .shadow(color: Color.deepTeal.opacity(0.14), radius: 14, y: 6)
+        .padding(.horizontal, 14)
+        .padding(.bottom, 2)
+        .animation(.spring(response: 0.3, dampingFraction: 0.8), value: selection)
+    }
+}
+
+/// Hides the system's tab bar and keeps the room of the floating one free at
+/// the bottom, so nothing scrolls out of reach under it.
+private struct FloatingTab: ViewModifier {
+    @ObservedObject private var tabBar = TabBarState.shared
+
+    func body(content: Content) -> some View {
+        content
+            .toolbar(.hidden, for: .tabBar)
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                Color.clear.frame(height: tabBar.visible ? 66 : 0)
+            }
+    }
+}
+
+/// While on screen, the floating tab bar steps aside.
+private struct HidesFloatingTabBar: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .toolbar(.hidden, for: .tabBar)
+            .onAppear { TabBarState.shared.hide() }
+            .onDisappear { TabBarState.shared.show() }
+    }
+}
+
+extension View {
+    func floatingTab() -> some View { modifier(FloatingTab()) }
+    func hidesFloatingTabBar() -> some View { modifier(HidesFloatingTabBar()) }
 }

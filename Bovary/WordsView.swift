@@ -29,8 +29,8 @@ struct WordsView: View {
     @AppStorage(WordDifficulty.key) private var difficulty = 0
     /// The word on screen and since when, for the time spent on each word.
     @State private var viewing: (lemma: String, since: Date)?
-
-    private let gold = Color(hex: 0xF2B01E)
+    /// Which of today's words is on screen, for the counter at the top.
+    @State private var position = 0
 
     var body: some View {
         let theme = AppTheme.at(themeIndex)
@@ -61,6 +61,9 @@ struct WordsView: View {
             if landed.hasPrefix(FeedItem.idiomPrefix) {
                 Analytics.track("expression_viewed", ["id": String(landed.dropFirst(FeedItem.idiomPrefix.count))])
                 return
+            }
+            if let index = words.firstIndex(where: { $0.text == landed }) {
+                position = index
             }
             store.markSeen(landed)
             logView(landed)
@@ -97,7 +100,7 @@ struct WordsView: View {
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
-                .presentationDetents([.medium, .large])
+                .presentationDetents([.large])
         }
         .sheet(isPresented: $showOptions) {
             FeedSheet(filterID: $filterID)
@@ -162,28 +165,20 @@ struct WordsView: View {
 
     private func topBar(_ theme: AppTheme) -> some View {
         HStack(spacing: 10) {
-            if !subscriptions.isPremium {
-                crown(theme)
-                    .layoutPriority(1)
-            }
-            Spacer(minLength: 0)
-            difficultyMenu(theme)
-            Spacer(minLength: 0)
             Button {
                 Haptics.tap()
                 showOptions = true
             } label: {
-                Image(systemName: "ellipsis")
-                    .font(.system(size: 18, weight: .bold))
+                Image(systemName: "slider.horizontal.3")
+                    .font(.system(size: 17, weight: .semibold))
                     .foregroundStyle(theme.text)
                     .frame(width: 44, height: 44)
-                    .background(Circle().fill(theme.text.opacity(0.1)))
-                    .overlay(Circle().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+                    .background(Circle().fill(theme.text.opacity(0.07)))
                     .overlay(alignment: .topTrailing) {
                         // A dot says the feed is filtered.
                         if filterID != FeedFilter.everything.id {
                             Circle()
-                                .fill(gold)
+                                .fill(Color.accentPink)
                                 .frame(width: 11, height: 11)
                                 .overlay(Circle().stroke(theme.ground, lineWidth: 2))
                         }
@@ -192,41 +187,53 @@ struct WordsView: View {
             }
             .buttonStyle(PressStyle())
             .accessibilityLabel(tr("Feed options"))
+            Spacer(minLength: 0)
+            progress(theme)
+            Spacer(minLength: 0)
+            if !subscriptions.isPremium {
+                crown(theme)
+            } else {
+                Color.clear.frame(width: 44, height: 44)
+            }
         }
         .padding(.horizontal, 16)
         .padding(.top, 8)
     }
 
-    /// How hard the words of the feed are. By default the level the test found;
-    /// the member can pick another at any time, and the feed is dealt again.
-    private func difficultyMenu(_ theme: AppTheme) -> some View {
-        Menu {
-            Picker(tr("Difficulty of your words"), selection: $difficulty) {
-                Label(tr("Automatic"), systemImage: "wand.and.stars").tag(0)
-                ForEach(1...3, id: \.self) { level in
-                    Label(tr(WordDifficulty.name(level)), systemImage: "\(level).circle").tag(level)
-                }
-            }
+    /// Where the member is in today's words: "3/20" and a bar. Opens the feed's options.
+    private func progress(_ theme: AppTheme) -> some View {
+        let total = max(words.count, 1)
+        let shown = min(position + 1, total)
+        return Button {
+            Haptics.tap()
+            showOptions = true
         } label: {
-            HStack(spacing: 6) {
-                Image(systemName: "dial.medium")
-                    .font(.system(size: 13, weight: .bold))
-                Text(tr(WordDifficulty.name(WordDifficulty.level)))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.75)
-                Image(systemName: "chevron.down")
-                    .font(.system(size: 10, weight: .bold))
+            HStack(spacing: 10) {
+                Image(systemName: "bookmark")
+                    .font(.system(size: 13, weight: .semibold))
+                Text(verbatim: "\(shown)/\(words.count)")
+                    .font(.figtree(14, .bold))
+                    .monospacedDigit()
+                GeometryReader { proxy in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(theme.text.opacity(0.12))
+                        Capsule()
+                            .fill(themeIndex == 0 ? Color.bTeal : theme.text)
+                            .frame(width: proxy.size.width * CGFloat(shown) / CGFloat(total))
+                    }
+                }
+                .frame(width: 70, height: 5)
             }
-            .font(.figtree(14, .semibold))
             .foregroundStyle(theme.text)
-            .padding(.horizontal, 12)
-            .frame(height: 44)
-            .background(Capsule().fill(theme.text.opacity(0.1)))
-            .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
+            .padding(.horizontal, 14)
+            .frame(height: 36)
+            .background(Capsule().fill(theme.text.opacity(0.07)))
             .contentShape(Capsule())
+            .animation(.easeOut(duration: 0.25), value: shown)
         }
-        .accessibilityLabel(tr("Difficulty of your words"))
-        .accessibilityValue(tr(WordDifficulty.name(WordDifficulty.level)))
+        .buttonStyle(PressStyle())
+        .accessibilityLabel(tr("Feed options"))
+        .accessibilityValue("\(shown) / \(words.count)")
     }
 
     /// The crown opens the offer. While the lower price has time left, it
@@ -238,30 +245,35 @@ struct WordsView: View {
             Analytics.track("premium_crown_tapped", ["counting": counting])
             showOffer = true
         } label: {
-            HStack(spacing: 7) {
-                Image(systemName: "crown.fill")
-                    .font(.system(size: 14, weight: .bold))
-                    .foregroundStyle(gold)
+            Group {
                 if counting {
-                    TimelineView(.periodic(from: .now, by: 1)) { context in
-                        let left = DiscountWindow.remaining(at: context.date)
-                        Text(left > 0 ? tr("Offer ends in %@", DiscountWindow.clock(left)) : tr("Premium"))
-                            .monospacedDigit()
+                    HStack(spacing: 6) {
+                        Image(systemName: "crown.fill")
+                            .font(.system(size: 13, weight: .bold))
+                        TimelineView(.periodic(from: .now, by: 1)) { context in
+                            let left = DiscountWindow.remaining(at: context.date)
+                            Text(left > 0 ? DiscountWindow.clock(left) : tr("Premium"))
+                                .monospacedDigit()
+                        }
                     }
+                    .font(.figtree(13, .bold))
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 12)
+                    .frame(height: 44)
+                    .background(Capsule().fill(Color.violet))
                 } else {
-                    Text(tr("Premium"))
+                    Image(systemName: "crown")
+                        .font(.system(size: 18, weight: .semibold))
+                        .foregroundStyle(themeIndex == 0 ? Color.violet : theme.text)
+                        .frame(width: 44, height: 44)
+                        .background(Circle().fill(theme.text.opacity(0.07)))
                 }
             }
-            .font(.system(size: 14, weight: .semibold))
-            .foregroundStyle(theme.text)
             .lineLimit(1)
-            .padding(.horizontal, 14)
-            .frame(height: 44)
-            .background(Capsule().fill(theme.text.opacity(0.1)))
-            .overlay(Capsule().stroke(theme.text.opacity(0.25), lineWidth: 1.5))
             .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
+        .accessibilityLabel(tr("Premium"))
     }
 
     // MARK: Feed
@@ -364,35 +376,17 @@ struct WordsView: View {
         .background(theme.ground.ignoresSafeArea())
     }
 
-    /// What the small line above the word says: the word of the day first,
-    /// then how rare the word is.
-    private func eyebrow(_ word: Word, index: Int) -> String {
-        if index == 0, case .everything = FeedFilter.find(filterID).kind {
-            return tr("Word of the day")
-        }
-        switch word.level {
-        case 1: return tr("Everyday words")
-        case 3: return tr("Rare words")
-        default: return tr("Refined words")
-        }
-    }
-
     private func page(_ word: Word, theme: AppTheme, index: Int) -> some View {
         let liked = store.isFavorite(word.text)
+        let plain = themeIndex == 0
 
         return VStack(spacing: 0) {
-            Spacer(minLength: 90)
-
-            Text(eyebrow(word, index: index).uppercased())
-                .font(.system(size: 12, weight: .bold))
-                .tracking(2)
-                .opacity(0.6)
+            Spacer(minLength: 100)
 
             Text(word.text)
-                .font(.serif(58))
+                .font(.slab(48))
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
-                .padding(.top, 10)
 
             Button {
                 Haptics.tap()
@@ -400,117 +394,84 @@ struct WordsView: View {
                 Analytics.track("pronunciation_played", ["lemma": word.text, "source": "feed"])
             } label: {
                 HStack(spacing: 8) {
-                    Image(systemName: "speaker.wave.2.fill")
-                        .font(.system(size: 13, weight: .semibold))
-                    Text(tr(word.pronunciation.isEmpty ? "Listen" : word.pronunciation))
-                        .font(.system(size: 15, weight: .medium))
+                    Text(word.pronunciation.isEmpty ? tr("Listen") : "/\(word.pronunciation)/")
+                        .font(.figtree(16))
+                    Image(systemName: "speaker.wave.2")
+                        .font(.system(size: 14, weight: .semibold))
                 }
-                .foregroundStyle(theme.text)
+                .foregroundStyle(plain ? Color.deepTeal : theme.text)
                 .padding(.horizontal, 14)
-                .frame(height: 36)
-                .background(Capsule().fill(theme.text.opacity(0.08)))
+                .frame(height: 34)
+                .background(Capsule().fill(plain ? Color.bMint : theme.text.opacity(0.14)))
                 .contentShape(Capsule())
             }
             .buttonStyle(PressStyle())
-            .padding(.top, 10)
+            .padding(.top, 12)
             .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
 
-            Capsule()
-                .fill(theme.text.opacity(0.22))
-                .frame(width: 36, height: 3)
-                .padding(.vertical, 24)
-
             Text(word.definition)
-                .font(.serif(23, weight: .medium))
+                .font(.figtree(21))
+                .foregroundStyle(plain ? Color(hex: 0x4A5257) : theme.text.opacity(0.85))
                 .multilineTextAlignment(.center)
-                .lineSpacing(2)
+                .lineSpacing(3)
                 .fixedSize(horizontal: false, vertical: true)
-
-            if !word.example.isEmpty {
-                Text("“\(word.example)”")
-                    .font(.serif(17, weight: .medium))
-                    .multilineTextAlignment(.center)
-                    .lineSpacing(2)
-                    .lineLimit(3)
-                    .opacity(0.62)
-                    .padding(.top, 14)
-            }
-
-            // The way into the word's story: the one thing to tap on the page.
-            Button {
-                Haptics.tap()
-                detail = word
-                Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
-            } label: {
-                HStack(spacing: 9) {
-                    Image(systemName: "text.book.closed.fill")
-                        .font(.system(size: 15, weight: .semibold))
-                    Text(tr("Discover its story"))
-                        .font(.system(size: 17, weight: .semibold))
-                }
-                .foregroundStyle(theme.ground)
-                .padding(.horizontal, 26)
-                .frame(height: 54)
-                .background(Capsule().fill(theme.text))
-                .shadow(color: Color.black.opacity(0.12), radius: 12, y: 6)
-                .contentShape(Capsule())
-            }
-            .buttonStyle(PressStyle())
-            .padding(.top, 30)
+                .padding(.top, 18)
 
             Spacer(minLength: 20)
 
-            HStack(spacing: 26) {
+            // Four plain icons: the word's story, share, favorite, save.
+            HStack {
+                action("info.circle", label: tr("Discover its story")) {
+                    detail = word
+                    Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
+                }
+                Spacer()
                 ShareLink(item: "\(word.text): \(word.definition)") {
-                    Image(systemName: "square.and.arrow.up")
-                        .font(.system(size: 21))
-                        .foregroundStyle(theme.text)
-                        .frame(width: 48, height: 48)
-                        .contentShape(Rectangle())
+                    icon("square.and.arrow.up")
                 }
                 .simultaneousGesture(TapGesture().onEnded {
                     Analytics.track("word_shared", ["lemma": word.text, "source": "feed"])
                 })
                 .accessibilityLabel(tr("Share"))
-                Button {
-                    Haptics.tap()
-                    saving = word
-                } label: {
-                    Image(systemName: store.isSaved(word.text) ? "bookmark.fill" : "bookmark")
-                        .font(.system(size: 21))
-                        .foregroundStyle(theme.text)
-                        .frame(width: 48, height: 48)
-                        .contentShape(Rectangle())
-                        .contentTransition(.symbolEffect(.replace))
-                }
-                .accessibilityLabel(tr("Add to a collection"))
+                Spacer()
                 Button {
                     Haptics.tap()
                     store.toggleFavorite(word.text)
                 } label: {
-                    Image(systemName: liked ? "heart.fill" : "heart")
-                        .font(.system(size: 21))
-                        .foregroundStyle(theme.text)
-                        .frame(width: 48, height: 48)
-                        .contentShape(Rectangle())
+                    icon(liked ? "heart.fill" : "heart")
+                        .foregroundStyle(liked ? Color.accentPink : theme.text)
                         .contentTransition(.symbolEffect(.replace))
                         .symbolEffect(.bounce, value: liked)
                 }
                 .accessibilityLabel(tr("Favorite"))
+                Spacer()
+                action(store.isSaved(word.text) ? "bookmark.fill" : "bookmark", label: tr("Add to a collection")) {
+                    saving = word
+                }
             }
-            .opacity(0.9)
-
-            // Where the member is in today's words.
-            Text("\(index + 1) / \(words.count)")
-                .font(.system(size: 12, weight: .semibold))
-                .monospacedDigit()
-                .opacity(0.45)
-                .padding(.top, 6)
-                .padding(.bottom, 96)
-                .accessibilityHidden(true)
+            .padding(.horizontal, 12)
+            .padding(.bottom, 104)
         }
         .foregroundStyle(theme.text)
         .padding(.horizontal, 28)
+    }
+
+    private func icon(_ symbol: String) -> some View {
+        Image(systemName: symbol)
+            .font(.system(size: 24))
+            .frame(width: 48, height: 48)
+            .contentShape(Rectangle())
+    }
+
+    private func action(_ symbol: String, label: String, _ run: @escaping () -> Void) -> some View {
+        Button {
+            Haptics.tap()
+            run()
+        } label: {
+            icon(symbol)
+                .contentTransition(.symbolEffect(.replace))
+        }
+        .accessibilityLabel(label)
     }
 }
 
@@ -679,6 +640,8 @@ enum WordDifficulty {
 /// What the three dots open: the filters, then the history and the themes.
 struct FeedSheet: View {
     @Binding var filterID: String
+    /// 0 follows the level found by the test; 1 to 3 is the member's own choice.
+    @AppStorage(WordDifficulty.key) private var difficulty = 0
     @Environment(\.dismiss) private var dismiss
     @ObservedObject private var subscriptions = Subscriptions.shared
     @State private var showOffer = false
@@ -697,6 +660,16 @@ struct FeedSheet: View {
                         .rise(0.15)
                     section("Yours", FeedFilter.personal)
                         .rise(0.2)
+                    // How hard the words are: the level the test found, or the member's choice.
+                    VStack(alignment: .leading, spacing: 10) {
+                        CardLabel(text: "Difficulty of your words")
+                        LazyVGrid(columns: columns, spacing: 10) {
+                            ForEach(0...3, id: \.self) { level in
+                                difficultyChip(level)
+                            }
+                        }
+                    }
+                    .rise(0.22)
                     VStack(spacing: 0) {
                         NavigationLink {
                             HistoryScreen()
@@ -792,6 +765,38 @@ struct FeedSheet: View {
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 
+    private func difficultyChip(_ level: Int) -> some View {
+        let on = difficulty == level
+        return Button {
+            Haptics.select()
+            difficulty = level
+        } label: {
+            HStack(spacing: 10) {
+                Image(systemName: level == 0 ? "wand.and.stars" : "\(level).circle")
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundStyle(on ? Color.white : Color.brandBlue)
+                    .frame(width: 24)
+                Text(level == 0 ? tr("Automatic") : tr(WordDifficulty.name(level)))
+                    .font(.figtree(15, .bold))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                Spacer(minLength: 0)
+            }
+            .foregroundStyle(on ? Color.white : Color.ink)
+            .padding(.horizontal, 14)
+            .frame(maxWidth: .infinity)
+            .frame(height: 52)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.brandBlue : Color.white))
+            .overlay(
+                RoundedRectangle(cornerRadius: 16, style: .continuous)
+                    .strokeBorder(on ? Color.clear : Color.line, lineWidth: 2)
+            )
+            .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
     private func link(_ symbol: String, _ title: String) -> some View {
         HStack(spacing: 12) {
             Image(systemName: symbol)
@@ -812,84 +817,134 @@ struct FeedSheet: View {
     }
 }
 
-/// Everything about one word. Its story comes first, on a card of its own.
+/// Everything about one word, as the "i" of the feed opens it: the word in
+/// the middle, then an example, the synonyms and the word's story.
 struct WordDetailView: View {
     let word: Word
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 20) {
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(word.text)
-                        .font(.serif(40))
-                    if !word.pronunciation.isEmpty {
-                        Text(tr("/%@/", "\(word.pronunciation)"))
-                            .font(.system(size: 15))
-                            .foregroundStyle(Color.muted)
-                    }
+            VStack(alignment: .leading, spacing: 0) {
+                Button {
+                    Haptics.tap()
+                    dismiss()
+                } label: {
+                    Image(systemName: "xmark")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundStyle(Color.ink)
+                        .frame(width: 44, height: 44)
+                        .background(Circle().fill(Color.mist))
                 }
-                Text(word.definition)
-                    .font(.serif(22, weight: .medium))
-                    .fixedSize(horizontal: false, vertical: true)
-                if !word.origin.isEmpty {
-                    VStack(alignment: .leading, spacing: 8) {
-                        CardLabel(text: "Its story")
-                        Text(word.origin)
-                            .font(.serif(19, weight: .medium))
+                .buttonStyle(PressStyle())
+                .accessibilityLabel(tr("Close"))
+
+                VStack(spacing: 10) {
+                    Text(word.text)
+                        .font(.slab(44))
+                        .minimumScaleFactor(0.5)
+                        .lineLimit(1)
+                    if !word.pronunciation.isEmpty {
+                        Button {
+                            Haptics.tap()
+                            Speaker.shared.say(word.text)
+                        } label: {
+                            HStack(spacing: 8) {
+                                Text(verbatim: "/\(word.pronunciation)/").font(.figtree(16))
+                                Image(systemName: "speaker.wave.2").font(.system(size: 14, weight: .semibold))
+                            }
+                            .foregroundStyle(Color.deepTeal)
+                            .padding(.horizontal, 14)
+                            .frame(height: 34)
+                            .background(Capsule().fill(Color.bMint))
+                        }
+                        .buttonStyle(PressStyle())
+                        .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
+                    }
+                    Text(word.definition)
+                        .font(.figtree(20))
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 4)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.top, -4)
+
+                if !word.example.isEmpty {
+                    label("Example")
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Text(verbatim: "1.")
+                            .font(.figtree(18, .bold))
+                            .foregroundStyle(Color.bTeal)
+                        Text(highlighted(word.example))
+                            .font(.figtree(18))
                             .lineSpacing(3)
                             .fixedSize(horizontal: false, vertical: true)
                     }
-                    .padding(18)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .card(radius: 22)
                 }
-                detail("Example", word.example)
                 if let quote = word.quote, !quote.isEmpty {
+                    label("In literature")
                     VStack(alignment: .leading, spacing: 6) {
-                        CardLabel(text: "In literature")
-                        Text(quote)
-                            .font(.serif(18, weight: .medium))
-                            .lineSpacing(2)
+                        Text(verbatim: "“\(quote)”")
+                            .font(.hand(23))
+                            .foregroundStyle(Color.deepTeal)
+                            .lineSpacing(1)
                             .fixedSize(horizontal: false, vertical: true)
                         if let source = word.quoteSource, !source.isEmpty {
-                            Text(tr("— %@", "\(source)")).font(.system(size: 14)).foregroundStyle(Color.muted)
+                            Text(tr("— %@", "\(source)")).font(.figtree(14)).foregroundStyle(Color.muted)
                         }
                     }
                 }
                 if !word.synonyms.isEmpty {
-                    VStack(alignment: .leading, spacing: 8) {
-                        CardLabel(text: "Synonyms")
-                        HStack(spacing: 6) {
-                            ForEach(word.synonyms, id: \.self) { synonym in
-                                Text(synonym)
-                                    .font(.system(size: 14, weight: .medium))
-                                    .foregroundStyle(Color(hex: 0x0A3FB3))
-                                    .lineLimit(1)
-                                    .padding(.horizontal, 12)
-                                    .padding(.vertical, 6)
-                                    .background(Capsule().fill(Color.blueTint))
-                            }
+                    label("Synonyms")
+                    HStack(spacing: 8) {
+                        ForEach(word.synonyms, id: \.self) { synonym in
+                            Text(synonym)
+                                .font(.figtree(16, .medium))
+                                .foregroundStyle(Color.deepTeal)
+                                .lineLimit(1)
+                                .padding(.horizontal, 14)
+                                .padding(.vertical, 7)
+                                .background(Capsule().fill(Color.bMint))
                         }
                     }
+                }
+                if !word.origin.isEmpty {
+                    label("Its story")
+                    Text(word.origin)
+                        .font(.figtree(18))
+                        .foregroundStyle(Color(hex: 0x4A5257))
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             }
             .foregroundStyle(Color.ink)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal, 20)
-            .padding(.top, 28)
-            .padding(.bottom, 20)
+            .padding(.horizontal, 24)
+            .padding(.top, 20)
+            .padding(.bottom, 28)
         }
-        .background(Color.cream)
+        .background(Color.white)
+        .trackScreen("word_detail")
     }
 
-    private func detail(_ label: String, _ text: String) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
-            CardLabel(text: label)
-            Text(text)
-                .font(.system(size: 17))
-                .lineSpacing(2)
-                .fixedSize(horizontal: false, vertical: true)
+    private func label(_ text: String) -> some View {
+        Text(tr(text).uppercased())
+            .font(.figtree(13, .bold))
+            .tracking(0.8)
+            .foregroundStyle(Color.muted)
+            .padding(.top, 26)
+            .padding(.bottom, 8)
+    }
+
+    /// The example with the word in bold, wherever it appears.
+    private func highlighted(_ sentence: String) -> AttributedString {
+        var text = AttributedString(sentence)
+        if let range = text.range(of: word.text, options: .caseInsensitive) {
+            text[range].font = .figtree(18, .bold)
         }
+        return text
     }
 }
 

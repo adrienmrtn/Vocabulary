@@ -14,25 +14,42 @@ extension Color {
         )
     }
 
-    static let cream = Color(hex: 0xFFF8F4)
-    static let ink = Color(hex: 0x1B1A2E)
-    static let brandBlue = Color(hex: 0x0A5CFF)
-    static let blueTint = Color(hex: 0xE3ECFF)
-    static let line = Color(hex: 0xEADFD8)
-    static let muted = Color(hex: 0x5F5868)
+    // The 1.0.2 palette: white pages, teal for what can be done, a deep teal
+    // for the main buttons, mint for soft fills, pink and violet as accents.
+    // The older names are kept so every screen takes the new colours.
+    /// The ground of the pages (white since 1.0.2; it was a cream).
+    static let cream = Color.white
+    static let ink = Color(hex: 0x212121)
+    /// The brand colour: Bovary's teal.
+    static let brandBlue = Color(hex: 0x209D90)
+    /// The soft fill that goes with the teal: mint.
+    static let blueTint = Color(hex: 0xE3FAF7)
+    static let line = Color(hex: 0xE6ECEB)
+    static let muted = Color(hex: 0x6B737A)
+    static let bTeal = Color(hex: 0x209D90)
+    static let deepTeal = Color(hex: 0x015559)
+    static let bMint = Color(hex: 0xE3FAF7)
+    static let accentPink = Color(hex: 0xFF5BAC)
+    static let violet = Color(hex: 0x7761F4)
+    /// A quiet grey ground for round buttons and capsules.
+    static let mist = Color(hex: 0xF1F5F4)
 }
 
-/// Alegreya, bundled in `Fonts/`. Registered at launch so no Info.plist entry is needed.
+/// The fonts bundled in `Fonts/`, registered at launch so no Info.plist entry
+/// is needed. Since 1.0.2: Roboto Slab for titles and words, Roboto for the
+/// interface, Caveat Brush for the handwritten notes. Letters a font lacks
+/// (Hebrew, Arabic, Japanese) come from the system font.
 enum Fonts {
-    static let bold = "Alegreya-Bold"
-    static let medium = "Alegreya-Medium"
+    static let bold = "RobotoSlab-Bold"
+    static let extraBold = "RobotoSlab-ExtraBold"
+    static let medium = "RobotoSlab-Medium"
+    static let hand = "CaveatBrush-Regular"
 
-    /// Figtree, the sans serif of the pages and buttons. Letters it lacks
-    /// (Greek, Cyrillic, Hebrew, Arabic, Japanese) come from the system font.
-    static let sans = ["Figtree_400Regular", "Figtree_500Medium", "Figtree_600SemiBold", "Figtree_700Bold"]
+    static let files = ["RobotoSlab-Medium", "RobotoSlab-Bold", "RobotoSlab-ExtraBold",
+                        "Roboto-Regular", "Roboto-Medium", "Roboto-Bold", "CaveatBrush-Regular"]
 
     static func register() {
-        for file in [bold, medium] + sans {
+        for file in files {
             guard let url = Bundle.main.url(forResource: file, withExtension: "ttf") else { continue }
             CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
         }
@@ -50,21 +67,40 @@ enum Fonts {
 }
 
 extension Font {
-    /// Figtree, for the interface: titles of pages, explanations, buttons.
+    /// The interface font (Roboto since 1.0.2): explanations, labels, buttons.
+    /// The name stays from the Figtree days, so every screen follows.
     static func figtree(_ size: CGFloat, _ weight: Font.Weight = .regular) -> Font {
         let name: String
         switch weight {
-        case .bold, .heavy, .black: name = "Figtree-Bold"
-        case .semibold: name = "Figtree-SemiBold"
-        case .medium: name = "Figtree-Medium"
-        default: name = "Figtree-Regular"
+        case .bold, .heavy, .black, .semibold: name = "Roboto-Bold"
+        case .medium: name = "Roboto-Medium"
+        default: name = "Roboto-Regular"
         }
         return .custom(name, size: size)
     }
 
-    /// Alegreya Bold for titles and words, Alegreya Medium for anything lighter.
+    /// Roboto Slab for titles and words. A lighter weight is text to read,
+    /// set in Roboto as on the 1.0.2 designs.
     static func serif(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
-        .custom(weight == .bold ? Fonts.bold : Fonts.medium, size: size)
+        switch weight {
+        case .heavy, .black: return .custom(Fonts.extraBold, size: size)
+        case .bold, .semibold: return .custom(Fonts.bold, size: size)
+        default: return .custom("Roboto-Regular", size: size)
+        }
+    }
+
+    /// Roboto Slab at a weight of its own, for the titles of the 1.0.2 pages.
+    static func slab(_ size: CGFloat, _ weight: Font.Weight = .bold) -> Font {
+        switch weight {
+        case .heavy, .black: return .custom(Fonts.extraBold, size: size)
+        case .medium, .regular: return .custom(Fonts.medium, size: size)
+        default: return .custom(Fonts.bold, size: size)
+        }
+    }
+
+    /// Caveat Brush: the handwritten notes in the margins of the pages.
+    static func hand(_ size: CGFloat) -> Font {
+        .custom(Fonts.hand, size: size)
     }
 }
 
@@ -149,8 +185,9 @@ struct PrimaryButton: View {
                 .font(.figtree(18, .bold))
                 .foregroundStyle(.white)
                 .frame(maxWidth: .infinity)
-                .frame(height: 60)
-                .background(Capsule().fill(Color.brandBlue))
+                .frame(height: 58)
+                .background(Capsule().fill(Color.deepTeal))
+                .shadow(color: Color.deepTeal.opacity(0.28), radius: 10, y: 6)
                 .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
@@ -223,7 +260,7 @@ struct ChoiceMark: View {
     var body: some View {
         Image(systemName: on ? (multiple ? "checkmark.circle.fill" : "largecircle.fill.circle") : "circle")
             .font(.system(size: 22))
-            .foregroundStyle(on ? Color.brandBlue : Color(hex: 0x8A8390))
+            .foregroundStyle(on ? Color.brandBlue : Color(hex: 0xA3ABAF))
             .frame(width: 26, height: 26)
     }
 }
@@ -238,8 +275,8 @@ struct PressStyle: ButtonStyle {
     }
 }
 
-/// The white card every screen is built from: a hairline edge and a soft,
-/// low shadow, so cards sit on the cream rather than being drawn on it.
+/// The white card every screen is built from: since 1.0.2 a flat card with a
+/// light grey edge, on the white pages.
 struct CardStyle: ViewModifier {
     var radius: CGFloat = 18
 
@@ -249,9 +286,8 @@ struct CardStyle: ViewModifier {
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
             .overlay(
                 RoundedRectangle(cornerRadius: radius, style: .continuous)
-                    .strokeBorder(Color.line.opacity(0.8), lineWidth: 1)
+                    .strokeBorder(Color.line, lineWidth: 2)
             )
-            .shadow(color: Color.ink.opacity(0.05), radius: 14, x: 0, y: 6)
     }
 }
 
@@ -325,7 +361,7 @@ struct PremiumBanner: View {
     private var banner: some View {
         HStack(spacing: 14) {
             VStack(alignment: .leading, spacing: 6) {
-                Text(tr(title)).font(.serif(22))
+                Text(tr(title)).font(.slab(21))
                 Text(tr(subtitle)).font(.system(size: 14))
             }
             .foregroundStyle(.white)
@@ -337,8 +373,8 @@ struct PremiumBanner: View {
                 .clipShape(Circle())
         }
         .padding(16)
-        .background(Color.brandBlue)
-        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .background(Color.violet)
+        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
     }
 }
 

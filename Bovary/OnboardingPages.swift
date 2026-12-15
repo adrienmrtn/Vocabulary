@@ -259,7 +259,7 @@ private struct GlassSlider: View {
                 Circle()
                     .fill(Color.white)
                     .overlay(
-                        Circle().fill(LinearGradient(colors: [Color.white, Color(hex: 0xE3ECFF)],
+                        Circle().fill(LinearGradient(colors: [Color.white, Color.blueTint],
                                                      startPoint: .top, endPoint: .bottom))
                     )
                     .overlay(
@@ -477,7 +477,7 @@ struct YearPage: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(
             RoundedRectangle(cornerRadius: 26, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x0738B8)],
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
                                      startPoint: .topLeading, endPoint: .bottomTrailing))
         )
         .shadow(color: Color.brandBlue.opacity(0.28), radius: 14, y: 8)
@@ -1440,7 +1440,7 @@ struct ProfilePage: View {
         .frame(maxWidth: .infinity)
         .background(
             RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x0738B8)],
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
                                      startPoint: .topLeading, endPoint: .bottomTrailing))
         )
         .shadow(color: Color.brandBlue.opacity(0.3), radius: 16, y: 10)

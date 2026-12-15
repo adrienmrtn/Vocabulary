@@ -36,7 +36,7 @@ final class League: ObservableObject {
         Tier(name: "Lamp", symbol: "lamp.desk.fill", color: Color(hex: 0xF5A623)),
         Tier(name: "Laurel", symbol: "laurel.leading", color: Color(hex: 0xF04E37)),
         Tier(name: "Silver Laurel", symbol: "rosette", color: Color(hex: 0x7B3F98)),
-        Tier(name: "Pantheon", symbol: "crown.fill", color: Color(hex: 0x0A5CFF))
+        Tier(name: "Pantheon", symbol: "crown.fill", color: Color.brandBlue)
     ]
 
     static let size = 20
