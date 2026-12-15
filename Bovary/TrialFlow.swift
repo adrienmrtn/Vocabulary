@@ -133,386 +133,271 @@ struct TrialFlow: View {
     }
 }
 
-// MARK: - Drawing: the gift box
+// MARK: - 1 · The surprise
 
-/// Projects a point (x, y, z) of a unit cube onto the screen, in isometric view.
-/// The corner nearest the viewer, (1, 1, 0), lands at the bottom centre of the frame.
-private struct Iso {
-    let rect: CGRect
-    var unit: CGFloat { rect.width / 1.732 }
+/// Confetti that falls once, behind the ticket.
+private struct Confetti: View {
+    @State private var fallen = false
 
-    func point(_ x: CGFloat, _ y: CGFloat, _ z: CGFloat) -> CGPoint {
-        CGPoint(x: rect.midX + (x - y) * 0.866 * unit,
-                y: rect.maxY - unit + (x + y) * 0.5 * unit - z * unit)
+    private struct Piece {
+        let x: CGFloat, y: CGFloat, w: CGFloat, h: CGFloat, angle: Double, color: Color
     }
-}
 
-/// A flat face, given by its corners in cube space.
-private struct IsoFace: Shape {
-    let corners: [[CGFloat]]
-
-    func path(in rect: CGRect) -> Path {
-        let iso = Iso(rect: rect)
-        var path = Path()
-        for (index, corner) in corners.enumerated() {
-            let point = iso.point(corner[0], corner[1], corner[2])
-            if index == 0 { path.move(to: point) } else { path.addLine(to: point) }
+    private let pieces: [Piece] = {
+        var generator = SystemRandomNumberGenerator()
+        let colors: [Color] = [.brandBlue, .accentPink, .violet, Color(hex: 0xF5B700), Color(hex: 0x7FD3C8)]
+        return (0..<46).map { _ in
+            Piece(x: CGFloat.random(in: 0...1, using: &generator),
+                  y: CGFloat.random(in: 0...0.75, using: &generator),
+                  w: ([8, 10, 14] as [CGFloat]).randomElement(using: &generator) ?? 10,
+                  h: ([14, 18, 8] as [CGFloat]).randomElement(using: &generator) ?? 14,
+                  angle: Double.random(in: 0...90, using: &generator),
+                  color: colors.randomElement(using: &generator) ?? .brandBlue)
         }
-        path.closeSubpath()
-        return path
-    }
-}
-
-/// The bow, at the centre of the lid.
-private struct IsoBow: Shape {
-    let height: CGFloat
-
-    func path(in rect: CGRect) -> Path {
-        let c = Iso(rect: rect).point(0.5, 0.5, height)
-        var path = Path()
-        path.move(to: c)
-        path.addCurve(to: c, control1: CGPoint(x: c.x - 58, y: c.y - 44), control2: CGPoint(x: c.x - 64, y: c.y + 4))
-        path.move(to: c)
-        path.addCurve(to: c, control1: CGPoint(x: c.x + 58, y: c.y - 44), control2: CGPoint(x: c.x + 64, y: c.y + 4))
-        path.move(to: c)
-        path.addLine(to: CGPoint(x: c.x - 20, y: c.y + 26))
-        path.addLine(to: CGPoint(x: c.x - 6, y: c.y + 20))
-        path.closeSubpath()
-        path.move(to: c)
-        path.addLine(to: CGPoint(x: c.x + 20, y: c.y + 26))
-        path.addLine(to: CGPoint(x: c.x + 6, y: c.y + 20))
-        path.closeSubpath()
-        path.addEllipse(in: CGRect(x: c.x - 9, y: c.y - 8, width: 18, height: 16))
-        return path
-    }
-}
-
-/// A present in Bovary's blue. Closed, it waits; open, the lid lifts and light pours out.
-struct GiftBox: View {
-    let opened: Bool
-
-    private let h: CGFloat = 0.82
-    private let t: CGFloat = 0.2
-    private let m: CGFloat = 0.07
-
-    private static let outline = Color.ink
-    private static let ribbon = Color.amber
-    private static let ribbonShade = Color(hex: 0xD98A0B)
+    }()
 
     var body: some View {
-        ZStack {
-            IsoFace(corners: [[-0.14, -0.14, 0], [1.14, -0.14, 0], [1.14, 1.14, 0], [-0.14, 1.14, 0]])
-                .fill(Color.ink.opacity(0.14))
-                .blur(radius: 10)
-
-            face([[0, 0, h], [1, 0, h], [1, 1, h], [0, 1, h]], Self.outline)
-            face([[0, 1, 0], [1, 1, 0], [1, 1, h], [0, 1, h]], Color.brandBlue)
-            face([[1, 1, 0], [1, 0, 0], [1, 0, h], [1, 1, h]], Color(hex: 0x5541C9))
-            face([[0.4, 1, 0], [0.6, 1, 0], [0.6, 1, h], [0.4, 1, h]], Self.ribbon)
-            face([[1, 0.6, 0], [1, 0.4, 0], [1, 0.4, h], [1, 0.6, h]], Self.ribbonShade)
-
-            Ellipse()
-                .fill(RadialGradient(colors: [Color(hex: 0xFFEBB8), Color.amber.opacity(0.55), Color.amber.opacity(0)],
-                                     center: .center, startRadius: 2, endRadius: 78))
-                .frame(width: 160, height: 120)
-                .offset(y: -48)
-                .opacity(opened ? 1 : 0)
-
-            lid
-                .offset(x: opened ? 8 : 0, y: opened ? -86 : 0)
-                .rotationEffect(.degrees(opened ? -11 : 0))
-        }
-        .frame(width: 190, height: 200)
-        .accessibilityHidden(true)
-    }
-
-    private var lid: some View {
-        let top = h + t
-        return ZStack {
-            face([[-m, 1 + m, h], [1 + m, 1 + m, h], [1 + m, 1 + m, top], [-m, 1 + m, top]], Color(hex: 0x7761F4))
-            face([[1 + m, 1 + m, h], [1 + m, -m, h], [1 + m, -m, top], [1 + m, 1 + m, top]], Color(hex: 0x5F4AD8))
-            face([[-m, -m, top], [1 + m, -m, top], [1 + m, 1 + m, top], [-m, 1 + m, top]], Color(hex: 0x9483F7))
-            face([[0.4, 1 + m, h], [0.6, 1 + m, h], [0.6, 1 + m, top], [0.4, 1 + m, top]], Self.ribbon)
-            face([[1 + m, 0.6, h], [1 + m, 0.4, h], [1 + m, 0.4, top], [1 + m, 0.6, top]], Self.ribbonShade)
-            face([[-m, 0.4, top], [1 + m, 0.4, top], [1 + m, 0.6, top], [-m, 0.6, top]], Self.ribbon)
-            face([[0.4, -m, top], [0.6, -m, top], [0.6, 1 + m, top], [0.4, 1 + m, top]], Self.ribbon)
-            IsoBow(height: top)
-                .fill(Color(hex: 0xFFC34D))
-                .overlay(IsoBow(height: top).stroke(Self.outline, style: StrokeStyle(lineWidth: 2, lineJoin: .round)))
-        }
-    }
-
-    private func face(_ corners: [[CGFloat]], _ color: Color) -> some View {
-        IsoFace(corners: corners)
-            .fill(color)
-            .overlay(IsoFace(corners: corners).stroke(Self.outline, style: StrokeStyle(lineWidth: 2, lineJoin: .round)))
-    }
-}
-
-/// Soft rays turning slowly behind the open present.
-private struct Rays: View {
-    @State private var turn = false
-
-    var body: some View {
-        ZStack {
-            ForEach(0..<12, id: \.self) { index in
-                RayShape()
-                    .fill(Color.amber.opacity(0.13))
-                    .rotationEffect(.degrees(Double(index) * 30))
+        GeometryReader { proxy in
+            ForEach(pieces.indices, id: \.self) { index in
+                let piece = pieces[index]
+                RoundedRectangle(cornerRadius: 3)
+                    .fill(piece.color.opacity(0.85))
+                    .frame(width: piece.w, height: piece.h)
+                    .rotationEffect(.degrees(piece.angle + (fallen ? 120 : 0)))
+                    .position(x: piece.x * proxy.size.width,
+                              y: fallen ? piece.y * proxy.size.height : -30)
+                    .animation(.easeOut(duration: 1.4).delay(Double(index % 12) * 0.05), value: fallen)
             }
         }
-        .frame(width: 720, height: 720)
-        .rotationEffect(.degrees(turn ? 30 : 0))
-        .mask(RadialGradient(colors: [.black, .black.opacity(0)], center: .center, startRadius: 40, endRadius: 340))
-        .onAppear {
-            withAnimation(.linear(duration: 14).repeatForever(autoreverses: false)) { turn = true }
-        }
+        .onAppear { fallen = true }
         .allowsHitTesting(false)
         .accessibilityHidden(true)
     }
 }
 
-private struct RayShape: Shape {
+/// A ticket's outline: a rounded rectangle with a round notch on each side.
+private struct NotchedTicket: Shape {
     func path(in rect: CGRect) -> Path {
-        let c = CGPoint(x: rect.midX, y: rect.midY)
-        let r = rect.width / 2
-        var path = Path()
-        path.move(to: c)
-        path.addLine(to: CGPoint(x: c.x + r * cos(-.pi / 2 - 0.13), y: c.y + r * sin(-.pi / 2 - 0.13)))
-        path.addLine(to: CGPoint(x: c.x + r * cos(-.pi / 2 + 0.13), y: c.y + r * sin(-.pi / 2 + 0.13)))
-        path.closeSubpath()
-        return path
+        let radius: CGFloat = 14
+        let y = rect.midY
+        return Path(roundedRect: rect, cornerRadius: 26, style: .continuous)
+            .subtracting(Path(ellipseIn: CGRect(x: rect.minX - radius, y: y - radius, width: radius * 2, height: radius * 2)))
+            .subtracting(Path(ellipseIn: CGRect(x: rect.maxX - radius, y: y - radius, width: radius * 2, height: radius * 2)))
     }
 }
 
-// MARK: - 1 · The surprise
-
+/// The free trial as a violet ticket, with Bovary jumping out of it and
+/// confetti all around.
 struct TrialGiftPage: View {
     let days: Int
     let next: () -> Void
 
-    @State private var opened = false
-    @State private var wobble = false
-    @State private var twinkle = false
+    @State private var shown = false
+
+    private let items: [(symbol: String, title: String)] = [
+        ("text.book.closed", "Every word"), ("square.grid.2x2", "Every topic"), ("graduationcap", "Every game")
+    ]
 
     var body: some View {
-        ZStack {
-            VStack(spacing: 0) {
-                ZStack {
-                    if opened {
-                        VStack(spacing: 12) {
-                            Text(tr("Before you start, all of Bovary is on us."))
-                                .font(.slab(30, .heavy))
-                                .fixedSize(horizontal: false, vertical: true)
-                            Text(tr("%@ days free, everything unlocked.", "\(days)"))
-                                .font(.figtree(17))
-                                .foregroundStyle(Color.muted)
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 36)
-                        .transition(.opacity.combined(with: .offset(y: 14)))
-                    } else {
-                        VStack(spacing: 16) {
-                            Mascot(size: 96, pose: "gift")
-                            Bubble {
-                                VStack(spacing: 6) {
-                                    Text(tr("And the best for last…"))
-                                        .font(.slab(26, .bold))
-                                    Text(tr("I have a surprise for you."))
-                                        .font(.figtree(17))
-                                        .foregroundStyle(Color.muted)
-                                }
-                                .multilineTextAlignment(.center)
-                            }
-                            .padding(.horizontal, 10)
-                        }
-                        .padding(.top, 8)
-                        .transition(.opacity.combined(with: .offset(y: -14)))
-                    }
-                }
+        VStack(spacing: 0) {
+            HandText(text: tr("I have a surprise for you."), size: 30)
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity)
+                .padding(.top, 20)
                 .rise(0.05)
 
-                Spacer(minLength: 20)
+            Spacer(minLength: 20)
 
-                ZStack {
-                    GiftBox(opened: opened)
-                        .rotationEffect(.degrees(opened ? 0 : (wobble ? 2.2 : -2.2)), anchor: .bottom)
-                    sparkle(size: 22, x: -112, y: -70, delay: 0.25)
-                    sparkle(size: 16, x: 104, y: -96, delay: 0.4)
-                    sparkle(size: 14, x: 118, y: 6, delay: 0.55)
-                    sparkle(size: 12, x: -96, y: 30, delay: 0.7)
-                }
-                .padding(.top, 60)
-                .rise(0.2)
-                .onTapGesture { if !opened { open() } }
+            ticket
+                .scaleEffect(shown ? 1 : 0.6)
+                .opacity(shown ? 1 : 0)
+                .rotationEffect(.degrees(shown ? 0 : -8))
 
-                Spacer(minLength: 20)
+            Spacer(minLength: 20)
 
-                PrimaryButton(title: opened ? "Claim my gift" : "Open my surprise", haptic: false) {
-                    if opened { next() } else { open() }
-                }
-
-                Text(tr("No commitment. Cancel anytime."))
-                    .font(.figtree(13))
-                    .foregroundStyle(Color.muted)
-                    .frame(height: 36)
-                    .opacity(opened ? 1 : 0)
-            }
-            .padding(.horizontal, OnboardingLayout.side)
-            .padding(.top, 12)
-            .padding(.bottom, 4)
+            PrimaryButton(title: "Continue", haptic: false, action: next)
+            Text(tr("No commitment. Cancel anytime."))
+                .font(.figtree(14))
+                .foregroundStyle(Color.muted)
+                .frame(height: 40)
         }
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.bottom, 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        // Behind the page, so the rays never widen it.
-        .background {
-            Rays()
-                .offset(y: 60)
-                .opacity(opened ? 1 : 0)
-        }
+        .background { Confetti().ignoresSafeArea() }
         .onAppear {
-            withAnimation(.easeInOut(duration: 0.55).repeatForever(autoreverses: true)) { wobble = true }
-            withAnimation(.easeInOut(duration: 1.3).repeatForever(autoreverses: true)) { twinkle = true }
-            if UserDefaults.standard.bool(forKey: "screenshotGiftOpen") { opened = true }
+            withAnimation(.spring(response: 0.6, dampingFraction: 0.62).delay(0.25)) { shown = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+                UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { Haptics.success() }
+            Analytics.track("trial_gift_opened", [:])
         }
     }
 
-    private func sparkle(size: CGFloat, x: CGFloat, y: CGFloat, delay: Double) -> some View {
-        Image(systemName: "sparkle")
-            .font(.system(size: size, weight: .bold))
-            .foregroundStyle(Color.amber)
-            .scaleEffect(opened ? (twinkle ? 1.15 : 0.8) : 0.1)
-            .opacity(opened ? 1 : 0)
-            .offset(x: x, y: y)
-            .animation(.spring(response: 0.55, dampingFraction: 0.7).delay(delay), value: opened)
-    }
-
-    private func open() {
-        UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
-        withAnimation(.spring(response: 0.55, dampingFraction: 0.7)) { opened = true }
-        for step in 1...3 {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.14 * Double(step)) {
-                UIImpactFeedbackGenerator(style: .rigid).impactOccurred()
+    private var ticket: some View {
+        VStack(spacing: 0) {
+            Text(tr("BOVARY PREMIUM"))
+                .font(.figtree(12, .bold))
+                .tracking(1)
+                .opacity(0.85)
+            Text(tr("%@ days free", "\(days)"))
+                .font(.hand(62))
+                .lineLimit(1)
+                .minimumScaleFactor(0.5)
+            Text(tr("Before you start, all of Bovary is on us."))
+                .font(.figtree(16))
+                .opacity(0.9)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 4)
+            Line()
+                .stroke(Color.white.opacity(0.5), style: StrokeStyle(lineWidth: 2, dash: [8, 6]))
+                .frame(height: 2)
+                .padding(.vertical, 18)
+            HStack {
+                ForEach(items.indices, id: \.self) { index in
+                    VStack(spacing: 6) {
+                        Image(systemName: items[index].symbol)
+                            .font(.system(size: 20, weight: .semibold))
+                            .frame(width: 44, height: 44)
+                            .background(Circle().fill(Color.white.opacity(0.18)))
+                        Text(tr(items[index].title))
+                            .font(.figtree(14, .bold))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                    }
+                    .frame(maxWidth: .infinity)
+                }
             }
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.65) { Haptics.success() }
-        Analytics.track("trial_gift_opened", [:])
+        .foregroundStyle(.white)
+        .padding(.horizontal, 24)
+        .padding(.top, 70)
+        .padding(.bottom, 22)
+        .background(NotchedTicket().fill(Color.violet).shadow(color: Color.violet.opacity(0.35), radius: 15, y: 14))
+        .overlay(alignment: .top) {
+            Mascot(size: 112, pose: "cheer")
+                .offset(y: -76)
+        }
+        .padding(.top, 70)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// A straight line across its frame, for dashed rules.
+private struct Line: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX, y: rect.midY))
+        path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
+        return path
     }
 }
 
 // MARK: - 2 · A reminder the day before the trial ends
 
-/// The notification, as it will show the day before the trial ends.
+/// The notification, as it will show the day before the trial ends: Bovary on
+/// a teal tile, the app's name and "now", then the message.
 struct TrialNotificationPreview: View {
     var large: Bool = false
 
     var body: some View {
-        HStack(spacing: large ? 12 : 10) {
-            IconTile(character: 0, background: 0)
-                .frame(width: large ? 44 : 30, height: large ? 44 : 30)
-                .clipShape(RoundedRectangle(cornerRadius: large ? 10 : 7, style: .continuous))
-            VStack(alignment: .leading, spacing: large ? 2 : 0) {
+        HStack(alignment: .top, spacing: 12) {
+            Image("mascot_zen")
+                .resizable()
+                .scaledToFit()
+                .padding(3)
+                .frame(width: large ? 40 : 30, height: large ? 40 : 30)
+                .background(RoundedRectangle(cornerRadius: large ? 10 : 7, style: .continuous).fill(Color.brandBlue))
+            VStack(alignment: .leading, spacing: 2) {
+                HStack {
+                    Text(verbatim: "Bovary").font(.figtree(13, .bold))
+                    Spacer(minLength: 8)
+                    Text(tr("now")).font(.figtree(13)).foregroundStyle(Color.muted)
+                }
                 Text(tr("Your free trial ends tomorrow"))
-                    .font(.figtree(large ? 16 : 13, .bold))
+                    .font(.figtree(large ? 15 : 13, .bold))
                     .fixedSize(horizontal: false, vertical: true)
                 Text(tr("Your words are waiting for you."))
                     .font(.figtree(large ? 14 : 12))
-                    .foregroundStyle(Color.muted)
-            }
-            Spacer(minLength: 0)
-            if large {
-                Text(tr("now")).font(.figtree(12)).foregroundStyle(Color.muted)
+                    .foregroundStyle(Color(hex: 0x4A5257))
             }
         }
-        .padding(large ? 14 : 8)
-        .background(RoundedRectangle(cornerRadius: large ? 22 : 14, style: .continuous)
-            .fill(large ? Color.white : Color.blueTint.opacity(0.6)))
+        .padding(large ? 14 : 10)
+        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
+        .shadow(color: Color.black.opacity(0.12), radius: 12, y: 10)
         .accessibilityHidden(true)
     }
 }
 
+/// A pink bell that rings, with a teal "1" on it, then the promise, the
+/// notification itself and Bovary, calm: no bad surprises.
 struct TrialReminderPage: View {
     let next: () -> Void
 
-    /// 0: nothing, 1: the bell, 2: the notification, 3: the texts, 4: the button.
+    /// 0: nothing, 1: the bell, 2: the title, 3: the notification, 4: the button.
     @State private var stage = 0
     @State private var ring = false
-    @State private var bold = 0
     @State private var asking = false
-
-    private static var words: [String] {
-        tr("We'll remind you 1 day before your free trial ends").split(separator: " ").map(String.init)
-    }
-
-    /// Each word holds the room of its bold version from the start, so nothing
-    /// moves: the bold version fades in over the regular one, word after word.
-    private var boldingTitle: some View {
-        CenteredWordFlow(spacing: 7, lineSpacing: 2) {
-            ForEach(Array(Self.words.enumerated()), id: \.offset) { index, word in
-                let on = index < bold
-                ZStack {
-                    Text(word).font(.figtree(28, .regular)).opacity(on ? 0 : 1)
-                    Text(word).font(.figtree(28, .bold)).opacity(on ? 1 : 0)
-                }
-                .fixedSize()
-                .scaleEffect(on ? 1 : 0.97)
-            }
-        }
-    }
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 12)
-
-            ZStack {
-                Circle().fill(Color.blueTint).frame(width: 190, height: 190)
-                Image(systemName: "bell.fill")
-                    .font(.system(size: 84, weight: .semibold))
-                    .foregroundStyle(Color.brandBlue)
-                    .rotationEffect(.degrees(ring ? 14 : -14), anchor: .top)
-                    .overlay(alignment: .topTrailing) {
+            ScrollView {
+                VStack(spacing: 0) {
+                    ZStack {
+                        Circle().fill(Color(hex: 0xFFE6F2))
+                        Image(systemName: "bell.fill")
+                            .font(.system(size: 104))
+                            .foregroundStyle(Color.accentPink)
+                            .rotationEffect(.degrees(-12 + (ring ? 14 : -6)), anchor: .top)
                         Text(verbatim: "1")
-                            .font(.figtree(18, .bold))
+                            .font(.slab(22, .heavy))
                             .foregroundStyle(.white)
-                            .frame(width: 34, height: 34)
-                            .background(Circle().fill(Color.coral))
-                            .offset(x: 8, y: -4)
+                            .frame(width: 46, height: 46)
+                            .background(Circle().fill(Color.brandBlue))
+                            .overlay(Circle().strokeBorder(Color.white, lineWidth: 4))
+                            .offset(x: 62, y: -62)
                             .scaleEffect(stage >= 2 ? 1 : 0.2)
                             .opacity(stage >= 2 ? 1 : 0)
                     }
+                    .frame(width: 220, height: 220)
+                    .scaleEffect(stage >= 1 ? 1 : 0.7)
+                    .opacity(stage >= 1 ? 1 : 0)
+                    .padding(.top, 22)
+                    .accessibilityHidden(true)
+
+                    Text(tr("We'll remind you 1 day before your free trial ends"))
+                        .font(.slab(27))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 28)
+                        .opacity(stage >= 2 ? 1 : 0)
+                        .offset(y: stage >= 2 ? 0 : 12)
+
+                    TrialNotificationPreview(large: true)
+                        .padding(.top, 22)
+                        .opacity(stage >= 3 ? 1 : 0)
+                        .offset(y: stage >= 3 ? 0 : -18)
+
+                    HStack(spacing: 8) {
+                        Mascot(size: 40, pose: "zen")
+                        HandText(text: tr("No bad surprises."), size: 30)
+                    }
+                    .padding(.top, 18)
+                    .opacity(stage >= 3 ? 1 : 0)
+                }
+                .padding(.horizontal, OnboardingLayout.side)
             }
-            .scaleEffect(stage >= 1 ? 1 : 0.7)
-            .opacity(stage >= 1 ? 1 : 0)
-            .accessibilityHidden(true)
-
-            TrialNotificationPreview(large: true)
-                .shadow(color: Color.ink.opacity(0.12), radius: 18, y: 8)
-                .padding(.top, -26)
-                .opacity(stage >= 2 ? 1 : 0)
-                .offset(y: stage >= 2 ? 0 : -24)
-
-            VStack(spacing: 12) {
-                boldingTitle
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityElement(children: .ignore)
-                    .accessibilityLabel(Self.words.joined(separator: " "))
-                Text(tr("No bad surprises."))
-                    .font(.figtree(18))
-                    .foregroundStyle(Color.muted)
-            }
-            .multilineTextAlignment(.center)
-            .padding(.top, 32)
-            .opacity(stage >= 3 ? 1 : 0)
-            .offset(y: stage >= 3 ? 0 : 14)
-
-            Spacer(minLength: 16)
-            Spacer(minLength: 0)
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
 
             // The button comes once the animation is over.
             PrimaryButton(title: "Continue", enabled: stage >= 4 && !asking, haptic: false, action: allow)
                 .opacity(stage >= 4 ? 1 : 0)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, 8)
         }
-        .padding(.horizontal, OnboardingLayout.side)
         .padding(.top, 12)
         .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -522,29 +407,22 @@ struct TrialReminderPage: View {
     private func play() {
         if previewing {
             stage = 4
-            bold = Self.words.count
             return
         }
-        withAnimation(.spring(response: 0.55, dampingFraction: 0.75).delay(0.3)) { stage = 1 }
+        withAnimation(.spring(response: 0.55, dampingFraction: 0.7).delay(0.3)) { stage = 1 }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
             withAnimation(.easeInOut(duration: 0.16).repeatCount(7, autoreverses: true)) { ring = true }
             UIImpactFeedbackGenerator(style: .rigid).impactOccurred()
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.9) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.8) {
             withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { stage = 2 }
             Haptics.page()
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2.7) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.6) {
             withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { stage = 3 }
+            Haptics.page()
         }
-        let step = 0.16
-        for index in 1...Self.words.count {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 3.3 + Double(index) * step) {
-                withAnimation(.easeInOut(duration: 0.32)) { bold = index }
-                Haptics.page()
-            }
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 3.3 + Double(Self.words.count) * step + 0.6) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3.4) {
             withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { stage = 4 }
         }
     }
@@ -588,121 +466,104 @@ enum TrialReminder {
 
 // MARK: - 3 · How the trial works
 
+/// Three steps on a line: today everything unlocks, the reminder comes the day
+/// before the end, then the subscription starts. They appear one by one.
 struct TrialTimelinePage: View {
     let days: Int
     let main: PlanQuote?
     let next: () -> Void
 
     @State private var revealed = 0
-    @State private var grow = false
     @State private var done = false
 
     var body: some View {
-        VStack(spacing: 0) {
-            VStack(spacing: 10) {
-                Text(tr("How your free trial works"))
-                    .font(.slab(30, .heavy))
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-                HStack(spacing: 8) {
-                    Image(systemName: "checkmark.circle.fill")
-                        .font(.system(size: 20))
-                        .foregroundStyle(Color.lagoon)
-                    Text(tr("%@ today", main?.zero ?? "0"))
-                        .font(.figtree(17, .bold))
-                }
+        VStack(alignment: .leading, spacing: 0) {
+            Text(tr("How your free trial works"))
+                .font(.slab(27))
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 22)
+                .rise(0.05)
+            HandText(text: tr("%@ today", main?.zero ?? "0"), size: 34, color: .accentPink)
+                .padding(.top, 6)
+                .rise(0.15)
+
+            VStack(alignment: .leading, spacing: 0) {
+                row(1, icon: "lock.open.fill", fill: Color.brandBlue, tint: .white, line: Color.brandBlue,
+                    title: tr("Today"),
+                    text: tr("All of Bovary unlocks: every topic, every game."))
+                row(2, icon: "bell.fill", fill: Color.blueTint, tint: Color.deepTeal, line: Color.line,
+                    title: tr("Day %@ · your reminder", "\(max(1, days - 1))"),
+                    text: tr("The day before it ends, we let you know."))
+                row(3, icon: "star.fill", fill: Color.violet, tint: .white, line: nil,
+                    title: tr("Day %@ · Bovary Premium", "\(days)"),
+                    text: main.map { tr("%@ per year. Cancel before then, in two taps.", $0.price) }
+                        ?? tr("Cancel before then, in two taps."))
             }
-            .padding(.top, 44)
-            .rise(0.05)
+            .padding(.top, 26)
 
             Spacer(minLength: 20)
-
-            timeline
-
-            Spacer(minLength: 20)
-            Spacer(minLength: 0)
 
             PrimaryButton(title: "Continue", enabled: done, haptic: false, action: next)
                 .opacity(done ? 1 : 0)
         }
-        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.horizontal, OnboardingLayout.side + 4)
         .padding(.top, 12)
         .padding(.bottom, OnboardingLayout.bottom)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .onAppear(perform: play)
     }
 
     private func play() {
         if previewing {
             revealed = 3
-            grow = true
             done = true
             return
         }
-        withAnimation(.easeInOut(duration: 3.0).delay(0.7)) { grow = true }
         for index in 1...3 {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.7 + Double(index - 1) * 1.2) {
-                withAnimation(.easeOut(duration: 0.8)) { revealed = index }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6 + Double(index - 1) * 0.9) {
+                withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) { revealed = index }
                 Haptics.page()
             }
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 4.3) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3.2) {
             withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { done = true }
         }
     }
 
-    private var timeline: some View {
-        VStack(alignment: .leading, spacing: 22) {
-            row(1, icon: "lock.open.fill", fill: Color.brandBlue, tint: .white,
-                title: tr("Today"),
-                text: tr("All of Bovary unlocks: every topic, every game."))
-            VStack(alignment: .leading, spacing: 8) {
-                row(2, icon: "bell.fill", fill: Color.blueTint, tint: Color.brandBlue,
-                    title: tr("Day %@ · your reminder", "\(max(1, days - 1))"),
-                    text: tr("The day before it ends, we let you know."))
-                TrialNotificationPreview()
-                    .padding(.leading, 48)
-                    .opacity(revealed >= 2 ? 1 : 0)
-            }
-            row(3, icon: "crown.fill", fill: Color.cream, tint: Color.amber,
-                title: tr("Day %@ · Bovary Premium", "\(days)"),
-                text: main.map { tr("%@ per year. Cancel before then, in two taps.", $0.price) }
-                    ?? tr("Cancel before then, in two taps."))
-        }
-        .padding(18)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(alignment: .topLeading) {
-            GeometryReader { geo in
-                Capsule()
-                    .fill(LinearGradient(colors: [Color.brandBlue, Color.amber, Color.coral],
-                                         startPoint: .top, endPoint: .bottom))
-                    .frame(width: 3, height: grow ? max(0, geo.size.height - 80) : 0)
-                    .offset(x: 18 + 16.5, y: 18 + 18)
-            }
-        }
-        .background(RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.white))
-        .shadow(color: Color.ink.opacity(0.06), radius: 14, y: 6)
-    }
-
-    private func row(_ step: Int, icon: String, fill: Color, tint: Color, title: String, text: String) -> some View {
-        HStack(alignment: .top, spacing: 12) {
+    private func row(_ step: Int, icon: String, fill: Color, tint: Color, line: Color?,
+                     title: String, text: String) -> some View {
+        HStack(alignment: .top, spacing: 16) {
             Image(systemName: icon)
-                .font(.system(size: 14, weight: .semibold))
+                .font(.system(size: 19, weight: .semibold))
                 .foregroundStyle(tint)
-                .frame(width: 36, height: 36)
+                .frame(width: 46, height: 46)
                 .background(Circle().fill(fill))
-                .overlay(Circle().stroke(Color.brandBlue, lineWidth: 1.5))
-            VStack(alignment: .leading, spacing: 1) {
+                .frame(maxHeight: .infinity, alignment: .top)
+                .background(alignment: .top) {
+                    if let line {
+                        Capsule()
+                            .fill(line)
+                            .frame(width: 4)
+                            .padding(.top, 50)
+                            .padding(.bottom, 4)
+                    }
+                }
+            VStack(alignment: .leading, spacing: 4) {
                 Text(title)
-                    .font(.figtree(16, .bold))
+                    .font(.slab(18))
+                    .fixedSize(horizontal: false, vertical: true)
                 Text(text)
-                    .font(.figtree(14))
-                    .foregroundStyle(Color.muted)
+                    .font(.figtree(15))
+                    .foregroundStyle(Color(hex: 0x4A5257))
+                    .lineSpacing(3)
                     .fixedSize(horizontal: false, vertical: true)
             }
+            .padding(.top, 2)
+            .padding(.bottom, line == nil ? 0 : 26)
         }
+        .fixedSize(horizontal: false, vertical: true)
         .opacity(revealed >= step ? 1 : 0)
-        .offset(y: revealed >= step ? 0 : 8)
+        .offset(y: revealed >= step ? 0 : 10)
     }
 }
 

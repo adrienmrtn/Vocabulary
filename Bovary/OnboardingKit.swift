@@ -126,34 +126,126 @@ struct Speech: View {
 }
 
 /// The heading of a question page: a large title on the leading side and a
-/// quieter line under it, with a small illustration above when there is one.
+/// quieter line under it. Since 1.0.2 a handwritten word can sit above the
+/// title, and Bovary can peek in from the trailing side.
 struct PageHeader: View {
     let title: String
     var subtitle: String? = nil
     var art: String? = nil
+    /// A few handwritten words above the title, already translated.
+    var accent: String? = nil
+    /// Bovary peeks in, on the trailing side of the title.
+    var peek: Bool = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            if let art {
-                FloatingArt(name: art, size: 88)
-                    .padding(.bottom, 4)
-            }
-            Text(title)
-                .font(.slab(28))
-                .foregroundStyle(Color.ink)
-                .fixedSize(horizontal: false, vertical: true)
-            if let subtitle {
-                Text(subtitle)
-                    .font(.figtree(16))
-                    .foregroundStyle(Color.muted)
+        HStack(alignment: .top, spacing: 8) {
+            VStack(alignment: .leading, spacing: 8) {
+                if let art {
+                    FloatingArt(name: art, size: 88)
+                        .padding(.bottom, 4)
+                }
+                if let accent {
+                    Text(accent)
+                        .font(.hand(30))
+                        .foregroundStyle(Color.brandBlue)
+                        .padding(.bottom, -4)
+                }
+                Text(title)
+                    .font(.slab(27))
+                    .foregroundStyle(Color.ink)
+                    .lineSpacing(2)
                     .fixedSize(horizontal: false, vertical: true)
+                if let subtitle {
+                    Text(subtitle)
+                        .font(.figtree(16))
+                        .foregroundStyle(Color(hex: 0x4A5257))
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            if peek {
+                Mascot(size: 72, pose: "peek")
+                    .padding(.top, -6)
             }
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
         .multilineTextAlignment(.leading)
         .rise(0.05)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(.isHeader)
+    }
+}
+
+/// Bovary in a round disc, mint unless told otherwise.
+struct MascotDisc: View {
+    var pose: String = "cheer"
+    var size: CGFloat = 230
+    var fill: Color = .blueTint
+
+    var body: some View {
+        ZStack {
+            Circle().fill(fill)
+            Mascot(size: size * 0.9 / 1.25, pose: pose)
+        }
+        .frame(width: size, height: size)
+        .accessibilityHidden(true)
+    }
+}
+
+/// A handwritten line, in Caveat Brush.
+struct HandText: View {
+    let text: String
+    var size: CGFloat = 30
+    var color: Color = .brandBlue
+
+    var body: some View {
+        Text(text)
+            .font(.hand(size))
+            .foregroundStyle(color)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+}
+
+/// A page where Bovary only talks: her name on top, Bovary in a mint disc, a
+/// handwritten word, then the title and a quieter line.
+struct MessagePage: View {
+    var pose: String = "zen"
+    /// Already translated.
+    let accent: String
+    let title: String
+    let subtitle: String
+    let cta: String
+    let next: () -> Void
+
+    var body: some View {
+        OnboardingPage(cta: cta, next: next) {
+            VStack(spacing: 0) {
+                Text(verbatim: "Bovary")
+                    .font(.slab(24))
+                MascotDisc(pose: pose, size: 230)
+                    .padding(.top, 40)
+                HandText(text: accent, size: 50)
+                    .multilineTextAlignment(.center)
+                    .padding(.top, 30)
+                    .rise(0.1)
+                Text(title)
+                    .font(.slab(24))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 6)
+                    .rise(0.15)
+                Text(subtitle)
+                    .font(.figtree(16))
+                    .foregroundStyle(Color(hex: 0x4A5257))
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(3)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: 300)
+                    .padding(.top, 12)
+                    .rise(0.2)
+            }
+            .frame(maxWidth: .infinity)
+        }
     }
 }
 
@@ -205,6 +297,9 @@ struct OnboardingPage<Content: View>: View {
     var mascot: CGFloat = 72
     /// An illustration drawn in Bovary's place above the title.
     var art: String? = nil
+    /// Handwritten words above the title, and Bovary peeking in (PageHeader).
+    var accent: String? = nil
+    var peek: Bool = false
     var centered: Bool = false
     /// Bovary says the title, in a bubble under her. Otherwise the title is
     /// a plain heading on the leading side, as on the question pages.
@@ -219,12 +314,12 @@ struct OnboardingPage<Content: View>: View {
         VStack(spacing: 0) {
             GeometryReader { proxy in
                 ScrollView {
-                    VStack(spacing: 20) {
+                    VStack(spacing: 22) {
                         if let title {
                             if spoken {
                                 Speech(title: title, subtitle: subtitle, mascot: mascot, art: art)
                             } else {
-                                PageHeader(title: title, subtitle: subtitle, art: art)
+                                PageHeader(title: title, subtitle: subtitle, art: art, accent: accent, peek: peek)
                             }
                         }
                         content()
@@ -258,7 +353,7 @@ struct OnboardingProgress: View {
                     .frame(width: max(6, proxy.size.width * min(max(fraction, 0), 1)))
             }
         }
-        .frame(height: 6)
+        .frame(height: 8)
         .accessibilityElement()
         .accessibilityLabel(tr("Progress"))
         .accessibilityValue("\(Int(fraction * 100)) %")
