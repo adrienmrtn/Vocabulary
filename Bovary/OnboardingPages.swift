@@ -142,145 +142,110 @@ private struct DayCard: View {
 
 // MARK: - Weekly goal
 
-/// How many words a week. The number follows the slider as it moves.
+/// How many words a week: a big handwritten number in a mint disc, with a
+/// button on each side and a slider under it.
 struct WeeklyGoalPage: View {
     @Binding var weekly: Int
     let next: () -> Void
 
+    private func change(_ step: Int) {
+        let number = min(max(weekly + step, WeeklyGoal.range.lowerBound), WeeklyGoal.range.upperBound)
+        guard number != weekly else { return }
+        Haptics.select()
+        weekly = number
+    }
+
     var body: some View {
         OnboardingPage(title: tr(WeeklyGoal.question), subtitle: tr("Even ten words a week add up."),
-                       mascot: 64, cta: "Continue", next: next) {
+                       cta: "Continue", next: next) {
             VStack(spacing: 0) {
-                Text(verbatim: "\(weekly)")
-                    .font(.serif(76))
-                    .foregroundStyle(Color.brandBlue)
-                    .monospacedDigit()
-                    .contentTransition(.numericText(value: Double(weekly)))
-                    .animation(.snappy(duration: 0.18), value: weekly)
-                Text(tr("words\na week").replacingOccurrences(of: "\n", with: " "))
-                    .font(.system(size: 16, weight: .medium))
-                    .foregroundStyle(Color.muted)
-                GlassSlider(value: $weekly, range: WeeklyGoal.range)
-                    .padding(.top, 22)
-                HStack {
-                    Text(verbatim: "\(WeeklyGoal.range.lowerBound)")
-                    Spacer()
-                    Text(verbatim: "\(WeeklyGoal.range.upperBound)")
+                HStack(spacing: 22) {
+                    stepper("minus", label: "Fewer words") { change(-5) }
+                    VStack(spacing: 0) {
+                        Text(verbatim: "\(weekly)")
+                            .font(.hand(92))
+                            .foregroundStyle(Color.brandBlue)
+                            .monospacedDigit()
+                            .contentTransition(.numericText(value: Double(weekly)))
+                            .animation(.snappy(duration: 0.18), value: weekly)
+                        Text(tr("words\na week").replacingOccurrences(of: "\n", with: " "))
+                            .font(.figtree(16, .bold))
+                            .foregroundStyle(Color.deepTeal)
+                            .multilineTextAlignment(.center)
+                            .padding(.top, -10)
+                    }
+                    .frame(width: 190, height: 190)
+                    .background(Circle().fill(Color.blueTint))
+                    stepper("plus", label: "More words") { change(5) }
                 }
-                .font(.system(size: 13, weight: .semibold))
+                .padding(.top, 18)
+                GoalSlider(value: $weekly, range: WeeklyGoal.range)
+                    .padding(.horizontal, 14)
+                    .padding(.top, 44)
+                HStack {
+                    Text(verbatim: "\(WeeklyGoal.range.lowerBound) · \(tr("relaxed"))")
+                    Spacer()
+                    Text(verbatim: "\(WeeklyGoal.range.upperBound) · \(tr("intense"))")
+                }
+                .font(.figtree(14))
                 .foregroundStyle(Color.muted)
-                .padding(.horizontal, 10)
-                .padding(.top, 8)
+                .padding(.horizontal, 4)
+                .padding(.top, 14)
                 .accessibilityHidden(true)
             }
-            .padding(.horizontal, 18)
-            .padding(.top, 14)
-            .padding(.bottom, 16)
-            .background(GlassPanel())
-            .padding(.top, 8)
             .rise(0.15)
         }
     }
-}
 
-/// Frosted glass over two soft lights, so there is something for it to blur.
-private struct GlassPanel: View {
-    private let shape = RoundedRectangle(cornerRadius: 32, style: .continuous)
-
-    var body: some View {
-        ZStack {
-            Circle()
-                .fill(Color.brandBlue.opacity(0.42))
-                .frame(width: 190, height: 190)
-                .blur(radius: 46)
-                .offset(x: -96, y: -34)
-            Circle()
-                .fill(Color(hex: 0xFF9E6B).opacity(0.5))
-                .frame(width: 170, height: 170)
-                .blur(radius: 46)
-                .offset(x: 104, y: 44)
-            shape.fill(.ultraThinMaterial)
-            shape.fill(Color.white.opacity(0.28))
-            shape.strokeBorder(
-                LinearGradient(colors: [Color.white, Color.white.opacity(0.25)],
-                               startPoint: .topLeading, endPoint: .bottomTrailing),
-                lineWidth: 1.5
-            )
+    private func stepper(_ symbol: String, label: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol)
+                .font(.system(size: 20, weight: .bold))
+                .foregroundStyle(Color.deepTeal)
+                .frame(width: 52, height: 52)
+                .background(Circle().fill(Color.white))
+                .overlay(Circle().strokeBorder(Color.line, lineWidth: 2))
+                .contentShape(Circle())
         }
-        .shadow(color: Color.ink.opacity(0.08), radius: 20, y: 12)
-        .accessibilityHidden(true)
+        .buttonStyle(PressStyle())
+        .accessibilityLabel(tr(label))
     }
 }
 
-/// A glass slider for whole numbers. The thumb follows the finger exactly, from
-/// left to right in every language; the value is the nearest number, with a
+/// A slider for whole numbers: a teal bar and a white knob ringed in deep
+/// teal. The knob follows the finger; the value is the nearest number, with a
 /// tick each time it changes.
-private struct GlassSlider: View {
+private struct GoalSlider: View {
     @Binding var value: Int
     let range: ClosedRange<Int>
 
-    /// Where the thumb is, from 0 at the left to 1 at the right.
-    @State private var position: CGFloat
     @State private var dragging = false
+    private let knob: CGFloat = 28
 
-    private let height: CGFloat = 64
-    private let thumb: CGFloat = 52
-    private let inset: CGFloat = 6
-
-    init(value: Binding<Int>, range: ClosedRange<Int>) {
-        _value = value
-        self.range = range
-        _position = State(initialValue: Self.place(of: value.wrappedValue, in: range))
-    }
-
-    private static func place(of value: Int, in range: ClosedRange<Int>) -> CGFloat {
+    private var fraction: CGFloat {
         CGFloat(value - range.lowerBound) / CGFloat(max(range.upperBound - range.lowerBound, 1))
     }
 
     var body: some View {
         GeometryReader { proxy in
-            let travel = max(proxy.size.width - thumb - inset * 2, 1)
-            let x = inset + travel * position
+            let width = max(proxy.size.width, 1)
             ZStack(alignment: .leading) {
-                Capsule().fill(.ultraThinMaterial)
-                Capsule().fill(Color.white.opacity(0.35))
-                // The filled part wraps the thumb.
-                Capsule()
-                    .fill(LinearGradient(colors: [Color(hex: 0x6FD3C6), Color.brandBlue],
-                                         startPoint: .leading, endPoint: .trailing))
-                    .frame(width: x + thumb + inset)
-                    .shadow(color: Color.brandBlue.opacity(0.35), radius: 10, y: 4)
-                Capsule()
-                    .strokeBorder(
-                        LinearGradient(colors: [Color.white, Color.white.opacity(0.3)],
-                                       startPoint: .top, endPoint: .bottom),
-                        lineWidth: 1.5
-                    )
+                Capsule().fill(Color.line).frame(height: 10)
+                Capsule().fill(Color.brandBlue).frame(width: max(10, width * fraction), height: 10)
                 Circle()
                     .fill(Color.white)
-                    .overlay(
-                        Circle().fill(LinearGradient(colors: [Color.white, Color.blueTint],
-                                                     startPoint: .top, endPoint: .bottom))
-                    )
-                    .overlay(
-                        Image(systemName: "arrow.left.and.right")
-                            .font(.system(size: 15, weight: .bold))
-                            .foregroundStyle(Color.brandBlue)
-                    )
-                    .frame(width: thumb, height: thumb)
-                    .shadow(color: Color.ink.opacity(0.22), radius: dragging ? 10 : 6, y: 3)
-                    .scaleEffect(dragging ? 1.08 : 1)
-                    .offset(x: x)
+                    .overlay(Circle().strokeBorder(Color.deepTeal, lineWidth: 3))
+                    .frame(width: knob, height: knob)
+                    .scaleEffect(dragging ? 1.15 : 1)
+                    .offset(x: width * fraction - knob / 2)
             }
-            .contentShape(Capsule())
+            .frame(height: knob)
+            .contentShape(Rectangle())
             .gesture(
                 DragGesture(minimumDistance: 0)
                     .onChanged { drag in
-                        let spot = min(max((drag.location.x - inset - thumb / 2) / travel, 0), 1)
-                        withAnimation(.interactiveSpring(response: 0.18, dampingFraction: 0.86)) {
-                            position = spot
-                            dragging = true
-                        }
+                        dragging = true
+                        let spot = min(max(drag.location.x / width, 0), 1)
                         let span = CGFloat(range.upperBound - range.lowerBound)
                         let number = range.lowerBound + Int((spot * span).rounded())
                         if number != value {
@@ -288,65 +253,65 @@ private struct GlassSlider: View {
                             Haptics.select()
                         }
                     }
-                    .onEnded { _ in
-                        // Settle on the exact place of the number that was chosen.
-                        withAnimation(.spring(response: 0.3, dampingFraction: 0.75)) {
-                            position = Self.place(of: value, in: range)
-                            dragging = false
-                        }
-                    }
+                    .onEnded { _ in dragging = false }
             )
+            .animation(.interactiveSpring(response: 0.2, dampingFraction: 0.85), value: value)
+            .animation(.spring(response: 0.25, dampingFraction: 0.7), value: dragging)
         }
-        .frame(height: height)
+        .frame(height: 28)
         .environment(\.layoutDirection, .leftToRight)
         .accessibilityElement()
         .accessibilityLabel(tr(WeeklyGoal.question))
         .accessibilityValue("\(value)")
         .accessibilityAdjustableAction { direction in
             let step = direction == .increment ? 5 : -5
-            let number = min(max(value + step, range.lowerBound), range.upperBound)
-            value = number
-            position = Self.place(of: number, in: range)
+            value = min(max(value + step, range.lowerBound), range.upperBound)
         }
     }
 }
 
 // MARK: - Bovary says hello
 
-/// Right after the name: Bovary greets the member by it and says, one word at
-/// a time, what she is here for. A tap finishes the writing at once.
+/// Right after the name: Bovary, in a mint disc, greets the member by it in
+/// handwriting, then says, one word at a time, what she is here for. A tap
+/// finishes the writing at once.
 struct HelloPage: View {
     let next: () -> Void
     @State private var shown = 0
     @State private var finished = false
 
-    private let name = UserStore.shared.state.displayName
+    private let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
     private let words = split(tr("Every day, a few new words to speak better and understand your language."))
 
     private var greeting: String {
-        name.isEmpty ? tr("Delighted. I'm Bovary.") : tr("Delighted, %@. I'm Bovary.", name)
+        name.isEmpty ? tr("Delighted!") : tr("Delighted, %@.", name)
     }
 
     var body: some View {
-        OnboardingPage(centered: true, cta: "Let's get acquainted", next: next) {
-            VStack(spacing: 20) {
-                Mascot(size: 148)
-                Bubble {
-                    VStack(spacing: 10) {
-                        Text(greeting)
-                            .font(.serif(28))
-                            .multilineTextAlignment(.center)
-                            .fixedSize(horizontal: false, vertical: true)
-                        written(words, shown: shown)
-                            .font(.serif(20, weight: .medium))
-                            .lineSpacing(2)
-                            .multilineTextAlignment(.center)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .accessibilityLabel(words.joined(separator: " "))
-                    }
-                }
-                .rise(0.3)
+        OnboardingPage(cta: "Let's get acquainted", next: next) {
+            VStack(spacing: 0) {
+                MascotDisc(pose: "cheer", size: 240)
+                    .padding(.top, 26)
+                HandText(text: greeting, size: 50)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.6)
+                    .padding(.top, 34)
+                    .rise(0.2)
+                Text(tr("I'm Bovary."))
+                    .font(.slab(26))
+                    .padding(.top, 8)
+                    .rise(0.3)
+                written(words, shown: shown)
+                    .font(.figtree(16))
+                    .lineSpacing(4)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: 300)
+                    .padding(.top, 14)
+                    .accessibilityLabel(words.joined(separator: " "))
             }
+            .frame(maxWidth: .infinity)
         }
         .contentShape(Rectangle())
         .onTapGesture {
@@ -372,12 +337,12 @@ struct HelloPage: View {
 
 // MARK: - A year of words
 
-/// Turns the weekly goal into a week, a month and a year. The three lines
-/// arrive one after the other, then the year counts up.
+/// Turns the weekly goal into a line through time: today, a week, a month,
+/// six months, then the year in pink handwriting. The stops light up one
+/// after the other, and Bovary looks on.
 struct YearPage: View {
     let next: () -> Void
     @State private var phase = 0
-    @State private var counted = 0
 
     private let weekly = WeeklyGoal.current
 
@@ -388,109 +353,102 @@ struct YearPage: View {
         return daily < 2 ? tr("more than one new word") : tr("about %@ new words", "\(Int(daily.rounded()))")
     }
 
+    private var stops: [(label: String, value: Int)] {
+        [("Today", 0), ("This week", weekly), ("In a month", month), ("In six months", weekly * 26), ("In a year", total)]
+    }
+
     var body: some View {
         OnboardingPage(title: tr("With me, in a year..."), subtitle: tr("At your own pace, never forced."),
-                       mascot: 64, spoken: true, cta: "Continue", next: next) {
-            VStack(spacing: 12) {
-                row("This week", weekly)
-                    .reveal(phase >= 1)
-                row("In a month", month)
-                    .reveal(phase >= 2)
-                yearCard
-                    .reveal(phase >= 3)
+                       cta: "Continue", next: next) {
+            VStack(spacing: 10) {
+                ZStack(alignment: .topTrailing) {
+                    VStack(alignment: .leading, spacing: 0) {
+                        ForEach(stops.indices, id: \.self) { index in
+                            stop(index)
+                                .reveal(phase > index)
+                        }
+                    }
+                    .padding(.leading, 6)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    Mascot(size: 96, pose: "explore")
+                        .padding(.top, 70)
+                        .padding(.trailing, -4)
+                }
                 Text(tr("That's %@ every day, with your goal of %@ words a week.", "\(perDay)", "\(weekly)"))
-                    .font(.system(size: 15))
+                    .font(.figtree(15))
                     .foregroundStyle(Color.muted)
                     .multilineTextAlignment(.center)
+                    .lineSpacing(2)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.horizontal, 8)
-                    .padding(.top, 6)
-                    .reveal(phase >= 4)
+                    .reveal(phase > stops.count)
             }
         }
         .task {
-            for step in 1...3 {
-                guard await pause(step == 1 ? 0.5 : 0.45) else { return }
+            for step in 1...(stops.count + 1) {
+                guard await pause(step == 1 ? 0.4 : 0.35) else { return }
                 withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
                     phase = step
                 }
-                Haptics.tap()
+                if step == stops.count { Haptics.success() } else { Haptics.tap() }
             }
-            // The year counts up to the exact total in a little over a second.
-            for tick in 1...24 {
-                guard await pause(0.045) else { return }
-                withAnimation(.snappy(duration: 0.12)) {
-                    counted = total * tick / 24
+        }
+    }
+
+    private func stop(_ index: Int) -> some View {
+        let last = index == stops.count - 1
+        let item = stops[index]
+        return HStack(spacing: 16) {
+            ZStack {
+                Circle()
+                    .fill(last ? Color.accentPink : (index == 0 ? Color.blueTint : Color.brandBlue))
+                    .frame(width: last ? 56 : 46, height: last ? 56 : 46)
+                    .overlay {
+                        if last {
+                            Circle().strokeBorder(Color(hex: 0xFFE6F2), lineWidth: 6)
+                                .frame(width: 68, height: 68)
+                        }
+                    }
+                Image(systemName: last ? "star.fill" : "checkmark")
+                    .font(.system(size: last ? 22 : 17, weight: .heavy))
+                    .foregroundStyle(index == 0 ? Color.deepTeal : .white)
+            }
+            .frame(width: 46)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(tr(item.label))
+                    .font(.figtree(14, .bold))
+                    .foregroundStyle(Color.muted)
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text(item.value.formatted())
+                        .font(last ? Font.hand(52) : Font.slab(24, .heavy))
+                        .foregroundStyle(last ? Color.accentPink : Color.ink)
+                        .monospacedDigit()
+                    Text(tr("words"))
+                        .font(.figtree(15, .medium))
+                        .foregroundStyle(Color.muted)
                 }
-                if tick.isMultiple(of: 6) { Haptics.select() }
             }
-            guard await pause(0.25) else { return }
-            Haptics.success()
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
-                phase = 4
+            Spacer(minLength: 0)
+        }
+        .frame(height: last ? 96 : 74)
+        .background(alignment: .leading) {
+            if !last {
+                // The line down to the next stop.
+                Rectangle()
+                    .fill(Color.brandBlue)
+                    .frame(width: 4)
+                    .offset(x: 21, y: 37)
             }
         }
-    }
-
-    private func row(_ label: String, _ value: Int) -> some View {
-        HStack(alignment: .firstTextBaseline, spacing: 8) {
-            Text(tr(label))
-                .font(.system(size: 17, weight: .medium))
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
-            Spacer(minLength: 8)
-            Text(value.formatted())
-                .font(.serif(34))
-                .monospacedDigit()
-            Text(tr("words"))
-                .font(.system(size: 15))
-                .foregroundStyle(Color.muted)
-        }
-        .padding(.horizontal, 20)
-        .frame(maxWidth: .infinity)
-        .frame(height: 72)
-        .card(radius: 22)
         .accessibilityElement(children: .combine)
-    }
-
-    private var yearCard: some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(tr("In a year"))
-                .font(.system(size: 17, weight: .semibold))
-                .opacity(0.85)
-            HStack(alignment: .firstTextBaseline, spacing: 10) {
-                Text(counted.formatted())
-                    .font(.serif(64))
-                    .monospacedDigit()
-                    .contentTransition(.numericText(value: Double(counted)))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.6)
-                Text(tr("more words"))
-                    .font(.system(size: 17, weight: .medium))
-                    .opacity(0.85)
-                    .lineLimit(2)
-            }
-        }
-        .foregroundStyle(.white)
-        .padding(.horizontal, 20)
-        .padding(.vertical, 18)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(
-            RoundedRectangle(cornerRadius: 26, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
-                                     startPoint: .topLeading, endPoint: .bottomTrailing))
-        )
-        .shadow(color: Color.brandBlue.opacity(0.28), radius: 14, y: 8)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(tr("In a year")), \(total.formatted()) \(tr("more words"))")
     }
 }
 
-// MARK: - The word of the day, card by card
+// MARK: - The word of the day, page by page
 
-/// What a day with Bovary holds, shown on today's featured word: the word, its
-/// story, a quotation from a book when there is one, and how it is used. The
-/// button deals the next card; the last one moves on.
+/// What a day with Bovary holds, shown on today's featured word, as pages of a
+/// ruled notebook: the word, its story, a quotation from a book when there is
+/// one, and how it is used. Tabs at the top say where the member is.
 struct DailyPage: View {
     let next: () -> Void
     @State private var index = 0
@@ -509,17 +467,21 @@ struct DailyPage: View {
         return list
     }
 
-    /// The word with a capital, as on a dictionary entry.
-    private var headword: String {
-        word.text.prefix(1).uppercased() + word.text.dropFirst()
-    }
-
     private func title(_ card: Card) -> String {
         switch card {
         case .word: return "Here is your word of the day."
         case .story: return "And the story it tells."
         case .quote: return "In the words of great authors."
         case .use: return "And how to make it yours."
+        }
+    }
+
+    private func tab(_ card: Card) -> String {
+        switch card {
+        case .word: return "Word"
+        case .story: return "Story"
+        case .quote: return "Quote"
+        case .use: return "Use"
         }
     }
 
@@ -530,37 +492,32 @@ struct DailyPage: View {
 
     var body: some View {
         let cards = self.cards
-        return OnboardingPage(title: tr(title(cards[index])), mascot: 64, cta: cta, next: advance) {
-            VStack(spacing: 6) {
-                ZStack(alignment: .top) {
+        return OnboardingPage(title: tr(title(cards[index])), cta: cta, next: advance) {
+            VStack(alignment: .leading, spacing: 0) {
+                HStack(spacing: 6) {
                     ForEach(cards.indices, id: \.self) { item in
-                        let gone = item < index
-                        let depth = min(max(item - index, 0), 2)
-                        face(cards[item])
-                            // The cards underneath are blank until their turn comes.
-                            .opacity(item <= index ? 1 : 0)
-                            .padding(22)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .frame(height: 300, alignment: .top)
-                            .background(RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.white))
-                            .overlay(
-                                RoundedRectangle(cornerRadius: 26, style: .continuous)
-                                    .strokeBorder(Color.line, lineWidth: 1.5)
-                            )
-                            .shadow(color: Color.ink.opacity(0.07), radius: 12, y: 8)
-                            .scaleEffect(gone ? 1 : 1 - CGFloat(depth) * 0.05, anchor: .bottom)
-                            .offset(x: gone ? -460 : 0, y: gone ? -40 : CGFloat(depth) * 12)
-                            .rotationEffect(.degrees(gone ? -12 : 0))
-                            .opacity(gone || item - index > 2 ? 0 : 1)
-                            .zIndex(Double(cards.count - item))
-                            .accessibilityHidden(item != index)
+                        Text(tr(tab(cards[item])))
+                            .font(.figtree(14, .bold))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                            .foregroundStyle(item == index ? Color.white : (item < index ? Color.deepTeal : Color.muted))
+                            .frame(maxWidth: .infinity)
+                            .frame(height: 34)
+                            .background(Capsule().fill(item == index ? Color.brandBlue
+                                                       : (item < index ? Color.blueTint : Color(hex: 0xF1F4F3))))
                     }
                 }
-                .frame(height: 324, alignment: .top)
-                .rise(0.15)
-                PageDots(count: cards.count, index: index)
+                .accessibilityHidden(true)
+                face(cards[index])
+                    .id(index)
+                    .transition(.asymmetric(insertion: .opacity.combined(with: .offset(x: 30)),
+                                            removal: .opacity.combined(with: .offset(x: -30))))
+                    .padding(.leading, 30)
+                    .padding(.top, 34)
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
         }
+        .background(alignment: .topLeading) { NotebookPaper().ignoresSafeArea(edges: .bottom) }
     }
 
     private func advance() {
@@ -569,7 +526,7 @@ struct DailyPage: View {
             return
         }
         Haptics.page()
-        withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
+        withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) {
             index += 1
         }
     }
@@ -579,98 +536,151 @@ struct DailyPage: View {
         VStack(alignment: .leading, spacing: 0) {
             switch card {
             case .word:
-                CardLabel(text: "Word of the day")
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(headword)
-                        .font(.serif(40))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.6)
-                    Text(word.partOfSpeech)
-                        .font(.serif(17, weight: .medium))
-                        .foregroundStyle(Color.muted)
-                        .lineLimit(1)
+                HStack {
+                    Spacer()
+                    HandText(text: tr("new!"), size: 26, color: .accentPink)
+                        .rotationEffect(.degrees(-6))
+                        .padding(.trailing, 20)
                 }
-                .padding(.top, 10)
-                if !word.pronunciation.isEmpty {
-                    Text(verbatim: "/\(word.pronunciation)/")
-                        .font(.system(size: 14))
-                        .foregroundStyle(Color.muted)
-                        .padding(.top, 2)
+                .padding(.bottom, -6)
+                Text(word.text)
+                    .font(.slab(52, .heavy))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                WavyLine()
+                    .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 3, lineCap: .round))
+                    .frame(width: 230, height: 12)
+                HStack(spacing: 6) {
+                    Text(word.pronunciation.isEmpty ? word.partOfSpeech : "\(word.partOfSpeech) · /\(word.pronunciation)/")
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                    Image(systemName: "speaker.wave.2")
+                        .foregroundStyle(Color.brandBlue)
                 }
-                Rectangle()
-                    .fill(Color.line)
-                    .frame(height: 1)
-                    .padding(.vertical, 14)
+                .font(.figtree(17))
+                .foregroundStyle(Color.muted)
+                .padding(.top, 6)
                 Text(word.meaning)
-                    .font(.system(size: 18))
-                    .lineSpacing(3)
-                    .minimumScaleFactor(0.75)
+                    .font(.figtree(24))
+                    .lineSpacing(6)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 30)
             case .story:
-                CardLabel(text: "Its story")
-                Text(headword)
-                    .font(.serif(26))
+                HandText(text: tr("Where it comes from…"), size: 28)
+                Text(word.text)
+                    .font(.slab(30, .heavy))
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
-                    .padding(.top, 10)
-                Rectangle()
-                    .fill(Color.line)
-                    .frame(height: 1)
-                    .padding(.vertical, 14)
-                Text(word.origin)
-                    .font(.serif(21, weight: .medium))
-                    .lineSpacing(4)
-                    .minimumScaleFactor(0.65)
-            case .quote:
-                CardLabel(text: "In literature")
-                Image(systemName: "quote.opening")
-                    .font(.system(size: 20, weight: .bold))
-                    .foregroundStyle(Color.brandBlue.opacity(0.35))
-                    .padding(.top, 12)
-                Text(word.quote ?? "")
-                    .font(.serif(20, weight: .medium))
-                    .lineSpacing(3)
-                    .minimumScaleFactor(0.65)
                     .padding(.top, 8)
+                Text(word.origin)
+                    .font(.figtree(18))
+                    .foregroundStyle(Color(hex: 0x4A5257))
+                    .lineSpacing(8)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 18)
+            case .quote:
+                Text(verbatim: "“")
+                    .font(.hand(120))
+                    .foregroundStyle(Color.accentPink)
+                    .frame(height: 60, alignment: .top)
+                    .padding(.top, 10)
+                Text(word.quote ?? "")
+                    .font(.hand(31))
+                    .lineSpacing(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 6)
                 if let source = word.quoteSource, !source.isEmpty {
-                    Text(source)
-                        .font(.system(size: 14))
-                        .foregroundStyle(Color.muted)
-                        .lineLimit(2)
-                        .padding(.top, 10)
+                    HStack(spacing: 10) {
+                        Image(systemName: "book.closed")
+                            .font(.system(size: 18, weight: .semibold))
+                            .foregroundStyle(Color.deepTeal)
+                            .frame(width: 40, height: 40)
+                            .background(Circle().fill(Color.blueTint))
+                        Text(source)
+                            .font(.figtree(15, .bold))
+                            .lineLimit(2)
+                    }
+                    .padding(.top, 22)
                 }
             case .use:
-                CardLabel(text: "In a sentence")
-                Text(word.example)
-                    .font(.serif(20, weight: .medium))
-                    .lineSpacing(3)
-                    .minimumScaleFactor(0.7)
-                    .padding(.top, 10)
+                Text(highlighted(word.example))
+                    .font(.figtree(22))
+                    .lineSpacing(6)
+                    .fixedSize(horizontal: false, vertical: true)
                 if !word.synonyms.isEmpty {
-                    Rectangle()
-                        .fill(Color.line)
-                        .frame(height: 1)
-                        .padding(.vertical, 14)
-                    Text(tr("Synonyms"))
-                        .font(.system(size: 13, weight: .medium))
-                        .foregroundStyle(Color.muted)
-                    HStack(spacing: 6) {
-                        ForEach(Array(word.synonyms.prefix(3)), id: \.self) { synonym in
-                            Text(synonym)
-                                .font(.system(size: 13, weight: .medium))
-                                .foregroundStyle(Color(hex: 0x0A3FB3))
-                                .lineLimit(1)
-                                .minimumScaleFactor(0.7)
-                                .padding(.horizontal, 12)
-                                .padding(.vertical, 6)
-                                .background(Capsule().fill(Color.blueTint))
-                        }
-                    }
-                    .padding(.top, 8)
+                    HandText(text: tr("Same idea, other words:"), size: 26)
+                        .padding(.top, 30)
+                    SynonymChips(items: Array(word.synonyms.prefix(4)))
+                        .padding(.top, 10)
                 }
             }
-            Spacer(minLength: 0)
         }
         .foregroundStyle(Color.ink)
+    }
+
+    /// The example, with the word itself on a pink highlighter stroke.
+    private func highlighted(_ sentence: String) -> AttributedString {
+        var text = AttributedString(sentence)
+        if let range = text.range(of: word.text, options: .caseInsensitive) {
+            text[range].backgroundColor = Color(hex: 0xFFC2DF)
+            text[range].font = .figtree(22, .bold)
+        }
+        return text
+    }
+}
+
+/// Synonyms as outlined chips, wrapping onto new lines.
+private struct SynonymChips: View {
+    let items: [String]
+
+    var body: some View {
+        CenteredWordFlow(spacing: 10, lineSpacing: 10) {
+            ForEach(items, id: \.self) { item in
+                Text(item)
+                    .font(.slab(17))
+                    .foregroundStyle(Color.deepTeal)
+                    .lineLimit(1)
+                    .padding(.horizontal, 14)
+                    .frame(height: 44)
+                    .background(RoundedRectangle(cornerRadius: 14).fill(Color.white))
+                    .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Color.brandBlue, lineWidth: 2))
+            }
+        }
+    }
+}
+
+/// A ruled page: pale teal lines and a pink margin.
+private struct NotebookPaper: View {
+    var body: some View {
+        Canvas { context, size in
+            var y: CGFloat = 150
+            while y < size.height {
+                context.fill(Path(CGRect(x: 0, y: y, width: size.width, height: 2)), with: .color(Color(hex: 0xDDF1EE)))
+                y += 35
+            }
+            context.fill(Path(CGRect(x: 40, y: 0, width: 2, height: size.height)), with: .color(Color(hex: 0xFFC2DF)))
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
+}
+
+/// A wavy underline, drawn under the word of the day.
+private struct WavyLine: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let step: CGFloat = 20
+        path.move(to: CGPoint(x: rect.minX, y: rect.midY + 3))
+        var x = rect.minX
+        var up = true
+        while x < rect.maxX {
+            let end = min(x + step, rect.maxX)
+            path.addQuadCurve(to: CGPoint(x: end, y: rect.midY + 3),
+                              control: CGPoint(x: (x + end) / 2, y: up ? rect.minY : rect.maxY))
+            up.toggle()
+            x = end
+        }
+        return path
     }
 }
 
@@ -773,7 +783,7 @@ struct GrowthPage: View {
     private var gainsCard: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text(tr("With Bovary, you sharpen"))
-                .font(.serif(21))
+                .font(.slab(20))
                 .padding(.bottom, 8)
             ForEach(gains.indices, id: \.self) { index in
                 HStack {
@@ -792,9 +802,9 @@ struct GrowthPage: View {
         }
         .padding(.horizontal, 18)
         .padding(.top, 16)
-        .padding(.bottom, 8)
+        .padding(.bottom, 6)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .card(radius: 24)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.blueTint))
     }
 }
 
@@ -1027,42 +1037,68 @@ struct LoadingPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 12)
-            FloatingArt(name: "result", size: 190)
             Text(tr(ready ? "Your profile is ready" : "Creating your profile"))
-                .font(.serif(28))
+                .font(.slab(24))
                 .multilineTextAlignment(.center)
                 .contentTransition(.opacity)
-                .padding(.top, 34)
-                .rise(0.15)
-            Text(tr("%@%%", "\(Int(progress * 100))"))
-                .font(.serif(44))
-                .foregroundStyle(Color.brandBlue)
-                .contentTransition(.numericText())
-                .monospacedDigit()
-                .padding(.top, 14)
-            ProgressView(value: progress)
-                .tint(Color.brandBlue)
-                .scaleEffect(y: 2.2)
-                .padding(.horizontal, 40)
-                .padding(.top, 10)
-            VStack(alignment: .leading, spacing: 14) {
+                .padding(.top, 30)
+                .rise(0.1)
+            // A teal ring fills around Bovary, who meditates on a mint disc.
+            ZStack {
+                Circle().stroke(Color.line, lineWidth: 14)
+                Circle()
+                    .trim(from: 0, to: progress)
+                    .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 14, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                Circle()
+                    .fill(Color.blueTint)
+                    .padding(14)
+                VStack(spacing: 0) {
+                    Mascot(size: 104, pose: "zen")
+                    Text(verbatim: "\(Int(progress * 100))%")
+                        .font(.hand(40))
+                        .foregroundStyle(Color.brandBlue)
+                        .monospacedDigit()
+                        .contentTransition(.numericText())
+                        .padding(.top, -8)
+                }
+            }
+            .frame(width: 250, height: 250)
+            .padding(.top, 40)
+            .accessibilityElement()
+            .accessibilityLabel(tr("Progress"))
+            .accessibilityValue("\(Int(progress * 100)) %")
+            VStack(alignment: .leading, spacing: 0) {
                 ForEach(steps.indices, id: \.self) { index in
                     HStack(spacing: 12) {
-                        Image(systemName: index < done ? "checkmark.circle.fill" : "circle")
-                            .font(.system(size: 22))
-                            .foregroundStyle(index < done ? Color.brandBlue : Color.line)
-                            .contentTransition(.symbolEffect(.replace))
+                        ZStack {
+                            if index < done {
+                                Circle().fill(Color.brandBlue)
+                                Image(systemName: "checkmark")
+                                    .font(.system(size: 12, weight: .heavy))
+                                    .foregroundStyle(.white)
+                            } else if index == done {
+                                Circle().stroke(Color.line, lineWidth: 3)
+                                Circle()
+                                    .trim(from: 0, to: 0.7)
+                                    .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 3, lineCap: .round))
+                                    .rotationEffect(.degrees(Double(Int(progress * 40)) * 36))
+                            } else {
+                                Circle().stroke(Color.line, lineWidth: 3)
+                            }
+                        }
+                        .frame(width: 26, height: 26)
                         Text(tr(steps[index]))
-                            .font(.system(size: 16, weight: index < done ? .semibold : .regular))
-                            .foregroundStyle(index <= done ? Color.ink : Color.muted)
+                            .font(.figtree(17))
+                            .foregroundStyle(index < done ? Color.ink : Color.muted)
                     }
+                    .frame(height: 46)
                 }
             }
             .padding(.top, 34)
+            .padding(.horizontal, 14)
             Spacer(minLength: 12)
             PrimaryButton(title: "See my profile", enabled: ready, haptic: false, action: next)
-                .reveal(ready)
         }
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, OnboardingLayout.bottom)
@@ -1345,11 +1381,22 @@ struct ProfilePage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 14) {
-                    Speech(title: name.isEmpty ? tr("Bravo!") : tr("Bravo, %@!", name),
-                           subtitle: tr("You already know %@ of the 18 words. The finest are still to come.",
-                                        "\(known.count)"),
-                           mascot: 64)
-                        .padding(.bottom, 6)
+                    HStack(spacing: 14) {
+                        MascotDisc(pose: "cheer", size: 72)
+                        VStack(alignment: .leading, spacing: 4) {
+                            HandText(text: name.isEmpty ? tr("Bravo!") : tr("Bravo, %@!", name), size: 34)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.6)
+                            Text(tr("You already know %@ of the 18 words. The finest are still to come.",
+                                    "\(known.count)"))
+                                .font(.figtree(14))
+                                .foregroundStyle(Color(hex: 0x4A5257))
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .padding(.bottom, 6)
+                    .rise(0.05)
                     hero.reveal(phase >= 1)
                     figures.reveal(phase >= 2)
                     if !topics.isEmpty {
@@ -1386,64 +1433,64 @@ struct ProfilePage: View {
         }
     }
 
+    /// The word profile: the name, and where the test puts the member on a
+    /// bar that runs from mint to deep teal.
     private var hero: some View {
-        VStack(spacing: 18) {
-            HStack(spacing: 14) {
-                IconTile(character: character, background: background)
-                    .frame(width: 64, height: 64)
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(tr("WORD PROFILE"))
-                        .font(.system(size: 11, weight: .bold))
-                        .tracking(1.5)
-                        .opacity(0.75)
-                    Text(name.isEmpty ? tr("Your profile") : name)
-                        .font(.serif(28))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.6)
-                }
-                Spacer(minLength: 0)
+        let fraction = phase >= 1 ? min(max(Double(known.score) / 36, 0.04), 0.96) : 0.04
+        return VStack(alignment: .leading, spacing: 0) {
+            Text(tr("WORD PROFILE"))
+                .font(.figtree(12, .bold))
+                .tracking(0.8)
+                .foregroundStyle(Color.brandBlue)
+            HStack(alignment: .firstTextBaseline) {
+                Text(name.isEmpty ? tr("Your profile") : name)
+                    .font(.slab(26))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Spacer(minLength: 8)
+                Text(tr(Self.levels[level]))
+                    .font(.figtree(12, .bold))
+                    .foregroundStyle(Color.deepTeal)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 4)
+                    .background(Capsule().fill(Color.blueTint))
             }
-            VStack(spacing: 6) {
-                ZStack(alignment: .bottom) {
-                    DialArc(fraction: 1)
-                        .stroke(Color.white.opacity(0.22), style: StrokeStyle(lineWidth: 14, lineCap: .round))
-                    DialArc(fraction: phase >= 1 ? max(0.06, Double(known.score) / 36) : 0)
-                        .stroke(Color(hex: 0xFFD84A), style: StrokeStyle(lineWidth: 14, lineCap: .round))
-                        .animation(.spring(response: 1.2, dampingFraction: 0.75).delay(0.3), value: phase)
-                    // Narrower than the inside of the arc at this height, in any language.
-                    Text(tr(Self.levels[level]))
-                        .font(.serif(30))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.5)
-                        .frame(width: 150)
-                        .padding(.bottom, 6)
+            .padding(.top, 2)
+            GeometryReader { proxy in
+                ZStack(alignment: .leading) {
+                    Capsule()
+                        .fill(LinearGradient(colors: [Color.blueTint, Color.brandBlue, Color.deepTeal],
+                                             startPoint: .leading, endPoint: .trailing))
+                        .frame(height: 10)
+                    Circle()
+                        .fill(Color.white)
+                        .overlay(Circle().strokeBorder(Color.deepTeal, lineWidth: 3))
+                        .frame(width: 24, height: 24)
+                        .offset(x: proxy.size.width * fraction - 12)
+                        .animation(.spring(response: 1.1, dampingFraction: 0.75).delay(0.3), value: phase)
                 }
-                .frame(width: 236, height: 126)
-                HStack {
-                    Text(tr("Beginner"))
-                    Spacer(minLength: 8)
-                    Text(tr("Advanced"))
-                }
-                .font(.system(size: 11, weight: .semibold))
-                .lineLimit(1)
-                .opacity(0.7)
-                .frame(width: 236)
+                .frame(height: 24)
             }
+            .frame(height: 24)
+            .environment(\.layoutDirection, .leftToRight)
+            .padding(.top, 16)
+            HStack {
+                Text(tr("Beginner"))
+                Spacer(minLength: 8)
+                Text(tr("Advanced"))
+            }
+            .font(.figtree(13))
+            .foregroundStyle(Color.muted)
+            .padding(.top, 8)
             Text(tr("%@ of 18 test words known", "\(known.count)"))
-                .font(.system(size: 14, weight: .medium))
-                .multilineTextAlignment(.center)
+                .font(.figtree(15, .medium))
                 .fixedSize(horizontal: false, vertical: true)
-                .opacity(0.85)
+                .padding(.top, 8)
         }
-        .foregroundStyle(.white)
-        .padding(20)
-        .frame(maxWidth: .infinity)
-        .background(
-            RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
-                                     startPoint: .topLeading, endPoint: .bottomTrailing))
-        )
-        .shadow(color: Color.brandBlue.opacity(0.3), radius: 16, y: 10)
+        .padding(.horizontal, 18)
+        .padding(.vertical, 16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(Color.line, lineWidth: 2))
     }
 
     private var figures: some View {
@@ -1587,38 +1634,43 @@ struct BenefitsPage: View {
     private var total: Int { start(benefits.count) }
 
     var body: some View {
-        VStack(spacing: 0) {
+        VStack(alignment: .leading, spacing: 0) {
             Spacer(minLength: 12)
-            written(title, shown: shown)
-                .font(.serif(28))
-                .multilineTextAlignment(.center)
-                .padding(.horizontal, 12)
-                .accessibilityLabel(title.joined(separator: " "))
+            // "With Bovary, you'll", in handwriting.
+            title.enumerated().reduce(Text(verbatim: "")) { text, item in
+                text + Text(verbatim: item.element + " ")
+                    .foregroundColor(Color.brandBlue.opacity(item.offset < shown ? 1 : 0))
+            }
+            .font(.hand(44))
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityLabel(title.joined(separator: " "))
             VStack(spacing: 10) {
                 ForEach(benefits.indices, id: \.self) { index in
+                    let tinted = index.isMultiple(of: 2)
                     HStack(spacing: 14) {
                         Image(systemName: benefits[index].symbol)
-                            .font(.system(size: 16, weight: .semibold))
-                            .foregroundStyle(Color.brandBlue)
-                            .frame(width: 38, height: 38)
-                            .background(Circle().fill(Color.blueTint))
-                        written(benefits[index].words, shown: shown - start(index))
                             .font(.system(size: 17, weight: .semibold))
+                            .foregroundStyle(Color.brandBlue)
+                            .frame(width: 40, height: 40)
+                            .background(Circle().fill(tinted ? Color.white : Color.blueTint))
+                        written(benefits[index].words, shown: shown - start(index))
+                            .font(.figtree(17, .medium))
                             .multilineTextAlignment(.leading)
                             .fixedSize(horizontal: false, vertical: true)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .accessibilityLabel(benefits[index].words.joined(separator: " "))
                     }
-                    .padding(.leading, 10)
-                    .padding(.trailing, 18)
-                    .padding(.vertical, 9)
-                    .frame(minHeight: 56)
-                    .background(RoundedRectangle(cornerRadius: 28).fill(Color.white))
-                    .overlay(RoundedRectangle(cornerRadius: 28).strokeBorder(Color.line, lineWidth: 1.5))
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 8)
+                    .frame(minHeight: 62)
+                    .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .fill(tinted ? Color.blueTint : Color.white))
+                    .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .strokeBorder(Color.blueTint, lineWidth: 2))
                     .reveal(shown > start(index))
                 }
             }
-            .padding(.top, 30)
+            .padding(.top, 24)
             Spacer(minLength: 12)
             PrimaryButton(title: "Continue", enabled: finished, haptic: false, action: next)
                 .reveal(finished)
@@ -1655,118 +1707,214 @@ struct BenefitsPage: View {
     }
 }
 
-/// Why Bovary exists, in three short paragraphs written out one word at a
-/// time. A tap finishes the writing at once.
+/// Why Bovary exists, on two white pages: a sentence in Roboto Slab, then an
+/// answer in teal handwriting, underlined. The second page shows the novel
+/// Bovary is named after. The first sentence arrives, then the handwriting.
 struct ManifestoPage: View {
     let next: () -> Void
-    @State private var shown = 0
-    @State private var finished = false
+    @State private var phase = 0
 
-    private let paragraphs: [[String]]
-    /// The first page carries the conviction, set larger.
     private let lead: Bool
+    private let statement: String
+    private let answer: String
 
     init(part: Int, next: @escaping () -> Void) {
         self.next = next
         lead = part == 0
-        let texts = lead
-            ? ["Vocabulary is the most useful thing you can learn, and the simplest. Yet hardly anyone works on it."]
-            : ["That's why we built Bovary, named after one of the most iconic novels of all time.",
-               "We want you to fall for your language again, like a game."]
-        paragraphs = texts.map { split(tr($0)) }
+        if lead {
+            // One sentence in the translations: cut after its first full stop.
+            let text = tr("Vocabulary is the most useful thing you can learn, and the simplest. Yet hardly anyone works on it.")
+            let cut = text.range(of: ". ") ?? text.range(of: "。")
+            if let cut {
+                statement = String(text[..<cut.upperBound]).trimmingCharacters(in: .whitespaces)
+                answer = String(text[cut.upperBound...]).trimmingCharacters(in: .whitespaces)
+            } else {
+                statement = text
+                answer = ""
+            }
+        } else {
+            statement = tr("That's why we built Bovary, named after one of the most iconic novels of all time.")
+            answer = tr("We want you to fall for your language again, like a game.")
+        }
     }
 
-    /// How many words come before a given paragraph.
-    private func start(_ index: Int) -> Int {
-        paragraphs.prefix(index).reduce(0) { $0 + $1.count }
+    /// "Bovary" on a pink highlighter stroke.
+    private var marked: AttributedString {
+        var text = AttributedString(statement)
+        if let range = text.range(of: "Bovary") {
+            text[range].backgroundColor = Color(hex: 0xFFC2DF)
+        }
+        return text
     }
-
-    private var total: Int { start(paragraphs.count) }
 
     var body: some View {
-        VStack(spacing: 0) {
+        VStack(alignment: .leading, spacing: 0) {
             Spacer(minLength: 12)
-            Mascot(size: 88)
-            Bubble {
-                VStack(spacing: 14) {
-                    ForEach(paragraphs.indices, id: \.self) { index in
-                        written(paragraphs[index], shown: shown - start(index))
-                            .font(.serif(lead ? 25 : 21, weight: lead ? .bold : .medium))
-                            .lineSpacing(2)
-                            .multilineTextAlignment(.center)
-                            .minimumScaleFactor(0.8)
-                            .accessibilityLabel(paragraphs[index].joined(separator: " "))
+            if lead {
+                Text(statement)
+                    .font(.slab(31, .heavy))
+                    .lineSpacing(6)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .reveal(phase >= 1)
+            } else {
+                HStack(alignment: .center, spacing: 18) {
+                    NovelCover()
+                    Text(marked)
+                        .font(.slab(22))
+                        .lineSpacing(5)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .reveal(phase >= 1)
+            }
+            if !answer.isEmpty {
+                VStack(alignment: .leading, spacing: 2) {
+                    HandText(text: answer, size: 38)
+                    if lead {
+                        WavyUnderline()
+                            .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 4, lineCap: .round))
+                            .frame(width: 250, height: 14)
                     }
                 }
+                .padding(.top, lead ? 30 : 40)
+                .reveal(phase >= 2)
             }
-            .padding(.top, 16)
             Spacer(minLength: 12)
-            PrimaryButton(title: "Continue", enabled: finished, haptic: false, action: next)
-                .reveal(finished)
+            HStack {
+                Spacer()
+                if lead {
+                    Mascot(size: 80, pose: "peek")
+                        .padding(.trailing, 4)
+                        .padding(.bottom, 6)
+                }
+            }
+            PrimaryButton(title: "Continue", enabled: phase >= 2, haptic: false, action: next)
+                .reveal(phase >= 2)
         }
-        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.horizontal, OnboardingLayout.side + 4)
         .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .contentShape(Rectangle())
         .onTapGesture {
-            guard !finished else { return }
-            withAnimation(.easeOut(duration: 0.3)) {
-                shown = total
-                finished = true
-            }
+            guard phase < 2 else { return }
+            withAnimation(.easeOut(duration: 0.3)) { phase = 2 }
         }
         .task {
-            guard await pause(0.7) else { return }
-            for index in 0..<total where !finished {
-                withAnimation(.easeOut(duration: 0.25)) {
-                    shown = index + 1
-                }
-                // One tick as each paragraph begins, not one per word.
-                if paragraphs.indices.contains(where: { start($0) == index }) {
-                    Haptics.select()
-                }
-                guard await pause(0.09) else { return }
-            }
-            guard await pause(0.3) else { return }
-            if !finished { Haptics.success() }
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.8)) {
-                finished = true
-            }
+            guard await pause(0.4) else { return }
+            withAnimation(.spring(response: 0.55, dampingFraction: 0.85)) { phase = max(phase, 1) }
+            Haptics.select()
+            guard await pause(1.2) else { return }
+            if phase < 2 { Haptics.success() }
+            withAnimation(.spring(response: 0.55, dampingFraction: 0.85)) { phase = 2 }
         }
+    }
+}
+
+/// The cover of the novel, slightly tilted: deep teal, with a pink rule.
+private struct NovelCover: View {
+    var body: some View {
+        VStack(spacing: 0) {
+            Rectangle().fill(Color(hex: 0xFFD3EA)).frame(width: 70, height: 2)
+            Text(verbatim: "Madame Bovary")
+                .font(.slab(19, .heavy))
+                .multilineTextAlignment(.center)
+                .padding(.top, 18)
+            Text(verbatim: "Gustave Flaubert")
+                .font(.figtree(11))
+                .opacity(0.85)
+                .padding(.top, 8)
+            Spacer(minLength: 0)
+            Text(verbatim: "1857")
+                .font(.hand(20))
+                .foregroundStyle(Color(hex: 0xFFD3EA))
+        }
+        .foregroundStyle(.white)
+        .padding(.horizontal, 12)
+        .padding(.vertical, 16)
+        .frame(width: 130, height: 190)
+        .background(
+            UnevenRoundedRectangle(topLeadingRadius: 6, bottomLeadingRadius: 6,
+                                   bottomTrailingRadius: 14, topTrailingRadius: 14)
+                .fill(Color.deepTeal)
+                .overlay(alignment: .leading) {
+                    Rectangle().fill(Color(hex: 0x013F42)).frame(width: 6)
+                }
+                .clipShape(UnevenRoundedRectangle(topLeadingRadius: 6, bottomLeadingRadius: 6,
+                                                  bottomTrailingRadius: 14, topTrailingRadius: 14))
+        )
+        .shadow(color: .black.opacity(0.25), radius: 12, y: 12)
+        .rotationEffect(.degrees(-5))
+        .environment(\.layoutDirection, .leftToRight)
+        .accessibilityLabel(Text(verbatim: "Madame Bovary, Gustave Flaubert, 1857"))
+    }
+}
+
+/// A loose hand-drawn underline.
+private struct WavyUnderline: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX + 3, y: rect.minY + rect.height * 0.65))
+        path.addCurve(to: CGPoint(x: rect.maxX - 3, y: rect.minY + rect.height * 0.35),
+                      control1: CGPoint(x: rect.minX + rect.width * 0.23, y: rect.minY),
+                      control2: CGPoint(x: rect.minX + rect.width * 0.54, y: rect.maxY))
+        return path
     }
 }
 
 // MARK: - Other languages
 
-/// Bovary teaches every language of the app: the flags arrive one by one,
-/// and the language being learned now wears a ring.
+/// Bovary teaches every language of the app: "hello" in six of them, in
+/// handwriting, on tilted tiles. The language being learned comes first, in teal.
 struct LanguagesPage: View {
     let next: () -> Void
 
-    private let languages = AppLanguage.allCases
-    private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 5)
+    private static let hello: [AppLanguage: String] = [
+        .english: "hello", .french: "bonjour", .spanish: "hola", .italian: "ciao", .german: "hallo",
+        .portugueseBrazil: "olá", .portuguesePortugal: "olá", .dutch: "hallo", .swedish: "hej",
+        .danish: "hej", .norwegian: "hei", .finnish: "hei", .polish: "cześć", .czech: "ahoj",
+        .slovak: "ahoj", .slovenian: "živjo", .croatian: "bok", .hungarian: "szia", .romanian: "salut",
+        .greek: "γεια", .russian: "привет", .turkish: "merhaba", .arabic: "مرحبا", .hebrew: "שלום",
+        .japanese: "こんにちは"
+    ]
+
+    /// The language being learned, then five others.
+    private var shown: [AppLanguage] {
+        let current = Translations.language
+        let others: [AppLanguage] = [.english, .spanish, .italian, .german, .french, .portugueseBrazil]
+        return Array(([current] + others.filter { $0 != current }).prefix(6))
+    }
+
+    private let tilts: [Double] = [-3, 2, -2, 3, -1, 2]
+    private let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
 
     var body: some View {
         OnboardingPage(title: tr("I can teach you the languages you're learning, too."),
                        subtitle: tr("English, Spanish, Italian, German… Switch anytime in your settings."),
-                       mascot: 64, spoken: true, cta: "Continue", next: next) {
-            LazyVGrid(columns: columns, spacing: 12) {
-                ForEach(Array(languages.enumerated()), id: \.element) { item in
-                    let current = item.element == Translations.language
-                    Text(item.element.flag)
-                        .font(.system(size: 28))
-                        .frame(width: 54, height: 54)
-                        .background(Circle().fill(Color.white))
-                        .overlay(
-                            Circle().strokeBorder(current ? Color.brandBlue : Color.line,
-                                                  lineWidth: current ? 2.5 : 1.5)
-                        )
-                        .modifier(Pop(delay: 0.25 + Double(item.offset) * 0.035))
-                        .accessibilityLabel(item.element.name)
+                       cta: "Continue", next: next) {
+            LazyVGrid(columns: columns, spacing: 14) {
+                ForEach(Array(shown.enumerated()), id: \.element) { item in
+                    let first = item.offset == 0
+                    VStack(spacing: 2) {
+                        Text(verbatim: Self.hello[item.element] ?? "hello")
+                            .font(.hand(36))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.6)
+                        Text(verbatim: item.element.name)
+                            .font(.figtree(13, .bold))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                    }
+                    .foregroundStyle(first ? Color.white : Color.deepTeal)
+                    .padding(.horizontal, 8)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 104)
+                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous)
+                        .fill(first ? Color.brandBlue : Color.blueTint))
+                    .rotationEffect(.degrees(tilts[item.offset % tilts.count]))
+                    .modifier(Pop(delay: 0.25 + Double(item.offset) * 0.06))
                 }
             }
-            .padding(.top, 4)
-            // The same order of flags in every language.
+            .padding(.top, 6)
+            // The same order of tiles in every language.
             .environment(\.layoutDirection, .leftToRight)
         }
     }

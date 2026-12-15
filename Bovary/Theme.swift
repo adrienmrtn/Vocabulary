@@ -208,11 +208,11 @@ struct ChoicePill<Trailing: View>: View {
     var emoji: String? = nil
     var fill: Color = .white
     var stroke: Color = .line
-    var strokeWidth: CGFloat = 1.5
+    var strokeWidth: CGFloat = 2
     @ViewBuilder let trailing: () -> Trailing
 
-    // The corners of a 56-point capsule, kept when the row grows taller.
-    private let shape = RoundedRectangle(cornerRadius: 28)
+    // Since 1.0.2 a rounded card rather than a capsule, as on the new pages.
+    private let shape = RoundedRectangle(cornerRadius: 16, style: .continuous)
 
     var body: some View {
         HStack(spacing: 12) {
@@ -240,9 +240,9 @@ struct ChoicePill<Trailing: View>: View {
             trailing()
         }
         .foregroundStyle(Color.ink)
-        .padding(.leading, 22)
+        .padding(.leading, 16)
         .padding(.trailing, 16)
-        .padding(.vertical, 10)
+        .padding(.vertical, 9)
         .frame(minHeight: 56)
         .background(shape.fill(fill))
         // Drawn inside the edge: a stroke centred on it is cut off by a scroll view.
@@ -258,10 +258,32 @@ struct ChoiceMark: View {
     var multiple: Bool = false
 
     var body: some View {
-        Image(systemName: on ? (multiple ? "checkmark.circle.fill" : "largecircle.fill.circle") : "circle")
-            .font(.system(size: 22))
-            .foregroundStyle(on ? Color.brandBlue : Color(hex: 0xA3ABAF))
-            .frame(width: 26, height: 26)
+        Group {
+            if multiple {
+                // A rounded square, filled teal with a white tick once chosen.
+                RoundedRectangle(cornerRadius: 7, style: .continuous)
+                    .fill(on ? Color.brandBlue : Color.clear)
+                    .overlay {
+                        if on {
+                            Image(systemName: "checkmark")
+                                .font(.system(size: 13, weight: .heavy))
+                                .foregroundStyle(.white)
+                        } else {
+                            RoundedRectangle(cornerRadius: 7, style: .continuous)
+                                .strokeBorder(Color(hex: 0xC9CFCE), lineWidth: 2)
+                        }
+                    }
+                    .frame(width: 24, height: 24)
+            } else {
+                // A ring: thick and teal around a white centre once chosen.
+                Circle()
+                    .strokeBorder(on ? Color.brandBlue : Color(hex: 0xC9CFCE), lineWidth: on ? 7 : 2)
+                    .background(Circle().fill(Color.white))
+                    .frame(width: 22, height: 22)
+            }
+        }
+        .frame(width: 26, height: 26)
+        .animation(.spring(response: 0.25, dampingFraction: 0.75), value: on)
     }
 }
 

@@ -71,7 +71,15 @@ enum OnboardingStep {
         "Never": "Or I no longer notice them"
     ]
 
-    /// The illustration drawn in Bovary's place on some questions, by question.
+    /// The drawing of Bovary and the handwritten word on each page where she only talks.
+    static let messageLook: [String: (pose: String, accent: String)] = [
+        "You've come to the right place.": ("zen", "Welcome!"),
+        "Let's fill your shelves.": ("explore", "Next up"),
+        "Let's see where you stand.": ("cheer", "Quick test")
+    ]
+
+    /// The illustration once drawn in Bovary's place on some questions.
+    /// Unused since 1.0.2: Bovary peeks in instead.
     static let art: [String: String] = [
         AcquisitionSource.question: "onb_letter",
         "What drives your curiosity?": "onb_lamp",
@@ -425,25 +433,24 @@ struct OnboardingView: View {
         case .language:
             LanguagePage(next: next)
         case let .choice(_, title, subtitle, options, multiple, noneOption):
-            ChoicePage(title: title, subtitle: subtitle, art: OnboardingStep.art[title],
+            ChoicePage(title: title, subtitle: subtitle, art: nil,
                        options: options + (noneOption.map { [$0] } ?? []), multiple: multiple,
                        exclusiveLast: noneOption != nil, selection: selection(for: index), next: next)
-        case let .message(image, title, subtitle, cta):
-            OnboardingPage(centered: true, cta: cta, next: next) {
-                VStack(spacing: 30) {
-                    if let image {
-                        FloatingArt(name: image, size: 210)
-                    }
-                    Speech(title: tr(title), subtitle: tr(subtitle), mascot: image == nil ? 132 : 84)
-                }
-            }
+        case let .message(_, title, subtitle, cta):
+            let look = OnboardingStep.messageLook[title] ?? (pose: "zen", accent: "Welcome!")
+            MessagePage(pose: look.pose, accent: tr(look.accent), title: tr(title), subtitle: tr(subtitle),
+                        cta: cta, next: next)
         case .name:
             OnboardingPage(title: tr("What do you want to be called?"),
                            subtitle: tr("Your first name is all I need."),
                            cta: "Continue", enabled: validName, next: next) {
+                VStack(alignment: .leading, spacing: 8) {
+                Text(tr("Your name"))
+                    .font(.figtree(14, .bold))
+                    .foregroundStyle(Color.deepTeal)
                 TextField(tr("Your name"), text: $name)
-                    .font(.serif(22, weight: .medium))
-                    .multilineTextAlignment(.center)
+                    .font(.figtree(20, .medium))
+                    .multilineTextAlignment(.leading)
                     .textContentType(.givenName)
                     .textInputAutocapitalization(.words)
                     .autocorrectionDisabled()
@@ -452,16 +459,21 @@ struct OnboardingView: View {
                     .onSubmit {
                         if validName { next() }
                     }
-                    .padding(.horizontal, 20)
-                    .frame(height: 60)
-                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.white))
+                    .padding(.horizontal, 18)
+                    .frame(height: 58)
+                    .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                        .fill(nameFocused ? Color.blueTint : Color.white))
                     .overlay(
-                        RoundedRectangle(cornerRadius: 20, style: .continuous)
-                            .strokeBorder(nameFocused ? Color.brandBlue : Color.line,
-                                          lineWidth: nameFocused ? 2 : 1.5)
+                        RoundedRectangle(cornerRadius: 16, style: .continuous)
+                            .strokeBorder(nameFocused ? Color.brandBlue : Color.line, lineWidth: 2)
                     )
                     .animation(.easeOut(duration: 0.2), value: nameFocused)
-                    .rise(0.15)
+                MascotDisc(pose: "peek", size: 170)
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 40)
+                }
+                .padding(.top, 6)
+                .rise(0.15)
                     .task {
                         // Once the page has settled, so the keyboard does not fight the transition.
                         try? await Task.sleep(nanoseconds: 550_000_000)
@@ -547,7 +559,9 @@ struct OnboardingView: View {
 // MARK: - Pages
 
 /// A question and its answers. An answer is always needed, and it is always
-/// confirmed with the button.
+/// confirmed with the button. Since 1.0.2 some questions take a layout of
+/// their own: a grid of chips for where the member heard of Bovary, picture
+/// tiles for the topics, and word cards for the test.
 private struct ChoicePage: View {
     let title: String
     let subtitle: String?
@@ -560,13 +574,61 @@ private struct ChoicePage: View {
     @Binding var selection: Set<Int>
     let next: () -> Void
 
+    /// Bovary peeks in on these questions.
+    private static let peeking: Set<String> = [
+        "How old are you?", "Which option represents you best?", "What's your vocabulary level?"
+    ]
+
+    /// The picture of each topic offered.
+    private static let topicImages: [String: String] = [
+        "Emotions": "topic_emotions", "Literature": "topic_literature", "Nature": "topic_nature",
+        "Science": "topic_science", "Travel": "topic_travel", "Business": "topic_business",
+        "Society": "topic_debate"
+    ]
+
+    private var isTest: Bool { exclusiveLast }
+    private var isSource: Bool { title == AcquisitionSource.question }
+    private var isTopics: Bool { options.allSatisfy { Self.topicImages[$0] != nil } }
+
+    private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
+
     var body: some View {
-        OnboardingPage(title: tr(title), subtitle: subtitle.map { tr($0) }, mascot: 64, art: art,
-                       cta: "Continue", enabled: !selection.isEmpty, next: next) {
-            VStack(spacing: 10) {
-                ForEach(options.indices, id: \.self) { index in
-                    row(index)
-                        .rise(0.14 + Double(index) * 0.05)
+        if isTest {
+            testPage
+        } else {
+            OnboardingPage(title: tr(title), subtitle: subtitle.map { tr($0) }, mascot: 64, art: art,
+                           accent: isTopics ? tr("Let's fill your shelves") : nil,
+                           peek: Self.peeking.contains(title),
+                           cta: "Continue", enabled: !selection.isEmpty, next: next) {
+                if isSource {
+                    sourceGrid
+                } else if isTopics {
+                    topicGrid
+                } else {
+                    VStack(spacing: 10) {
+                        ForEach(options.indices, id: \.self) { index in
+                            row(index)
+                                .rise(0.14 + Double(index) * 0.05)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private func toggle(_ index: Int) {
+        Haptics.select()
+        let on = selection.contains(index)
+        let none = exclusiveLast ? options.count - 1 : -1
+        withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
+            if !multiple || index == none {
+                selection = on && multiple ? [] : [index]
+            } else {
+                selection.remove(none)
+                if on {
+                    selection.remove(index)
+                } else {
+                    selection.insert(index)
                 }
             }
         }
@@ -575,27 +637,192 @@ private struct ChoicePage: View {
     private func row(_ index: Int) -> some View {
         let on = selection.contains(index)
         return Button {
-            Haptics.select()
-            let none = exclusiveLast ? options.count - 1 : -1
-            withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) {
-                if !multiple || index == none {
-                    selection = on && multiple ? [] : [index]
-                } else {
-                    selection.remove(none)
-                    if on {
-                        selection.remove(index)
-                    } else {
-                        selection.insert(index)
-                    }
-                }
-            }
+            toggle(index)
         } label: {
             ChoicePill(text: tr(options[index]), hint: OnboardingStep.hints[options[index]].map { tr($0) },
                        emoji: AcquisitionSource.emojis[options[index]],
                        fill: on ? Color.blueTint : Color.white,
-                       stroke: on ? Color.brandBlue : Color.line, strokeWidth: on ? 2 : 1.5) {
+                       stroke: on ? Color.brandBlue : Color.line) {
                 ChoiceMark(on: on, multiple: multiple)
             }
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    /// Where the member heard of Bovary: two columns of chips, the last one alone.
+    private var sourceGrid: some View {
+        let last = options.count - 1
+        return VStack(spacing: 10) {
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)],
+                      spacing: 10) {
+                ForEach(0..<last, id: \.self) { index in
+                    chip(index)
+                }
+            }
+            chip(last)
+        }
+        .rise(0.14)
+    }
+
+    private func chip(_ index: Int) -> some View {
+        let on = selection.contains(index)
+        return Button {
+            toggle(index)
+        } label: {
+            HStack(spacing: 6) {
+                if let emoji = AcquisitionSource.emojis[options[index]] {
+                    Text(emoji).font(.system(size: 17))
+                }
+                Text(tr(options[index]))
+                    .font(.figtree(15, .medium))
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.85)
+            }
+            .foregroundStyle(on ? Color.deepTeal : Color.ink)
+            .padding(.horizontal, 10)
+            .frame(maxWidth: .infinity, minHeight: 52)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.white))
+            .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    /// The topics: a picture and a name, two by two, with a tick in the corner once chosen.
+    private var topicGrid: some View {
+        LazyVGrid(columns: columns, spacing: 12) {
+            ForEach(options.indices, id: \.self) { index in
+                topicTile(index)
+                    .rise(0.14 + Double(index) * 0.04)
+            }
+        }
+        .padding(.top, 2)
+    }
+
+    private func topicTile(_ index: Int) -> some View {
+        let on = selection.contains(index)
+        return Button {
+            toggle(index)
+        } label: {
+            HStack(spacing: 10) {
+                Image(Self.topicImages[options[index]] ?? "topic_emotions")
+                    .resizable()
+                    .scaledToFill()
+                    .frame(width: 54, height: 54)
+                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                Text(tr(options[index]))
+                    .font(.figtree(15, .bold))
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                Spacer(minLength: 0)
+            }
+            .foregroundStyle(Color.ink)
+            .padding(.leading, 8)
+            .padding(.trailing, 6)
+            .frame(height: 72)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.white))
+            .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+            .overlay(alignment: .topTrailing) {
+                if on {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: 11, weight: .heavy))
+                        .foregroundStyle(.white)
+                        .frame(width: 22, height: 22)
+                        .background(Circle().fill(Color.brandBlue))
+                        .overlay(Circle().strokeBorder(Color.white, lineWidth: 2))
+                        .offset(x: 7, y: -7)
+                        .transition(.scale.combined(with: .opacity))
+                }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    /// One round of the word test: the words as cards that sink in teal when known.
+    private var testPage: some View {
+        let none = options.count - 1
+        let round = subtitle.map { tr($0) } ?? ""
+        return OnboardingPage(cta: "Continue", enabled: !selection.isEmpty, next: next) {
+            VStack(alignment: .leading, spacing: 0) {
+                Text(round.uppercased())
+                    .font(.figtree(14, .bold))
+                    .tracking(0.4)
+                    .foregroundStyle(Color.brandBlue)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(tr(title))
+                    .font(.slab(27))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 10)
+                HandText(text: tr("no dictionary!"), size: 24, color: .accentPink)
+                    .padding(.top, 2)
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)],
+                          spacing: 14) {
+                    ForEach(0..<none, id: \.self) { index in
+                        wordCard(index)
+                            .rise(0.12 + Double(index) * 0.04)
+                    }
+                }
+                .padding(.top, 22)
+                noneButton(none)
+                    .padding(.top, 20)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+    }
+
+    private func noneButton(_ index: Int) -> some View {
+        let on = selection.contains(index)
+        return Button {
+            toggle(index)
+        } label: {
+            Text(tr(options[index]))
+                .font(.figtree(16, .medium))
+                .foregroundStyle(on ? Color.deepTeal : Color.muted)
+                .frame(maxWidth: .infinity)
+                .frame(height: 52)
+                .background(Capsule().fill(on ? Color.blueTint : Color.white))
+                .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    private func wordCard(_ index: Int) -> some View {
+        let on = selection.contains(index)
+        return Button {
+            toggle(index)
+        } label: {
+            Text(tr(options[index]))
+                .font(.slab(19))
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .padding(.horizontal, 8)
+                .foregroundStyle(on ? Color.white : Color.ink)
+                .frame(maxWidth: .infinity)
+                .frame(height: 82)
+                .background(
+                    ZStack {
+                        RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .fill(on ? Color.deepTeal : Color.line)
+                            .offset(y: 5)
+                        RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .fill(on ? Color.brandBlue : Color.white)
+                        if !on {
+                            RoundedRectangle(cornerRadius: 18, style: .continuous)
+                                .strokeBorder(Color.line, lineWidth: 2)
+                        }
+                    }
+                )
+                .padding(.bottom, 5)
+                .contentShape(Rectangle())
         }
         .buttonStyle(PressStyle())
         .accessibilityAddTraits(on ? .isSelected : [])
@@ -627,9 +854,21 @@ private struct AccountPage: View {
     var body: some View {
         VStack(spacing: 0) {
             Spacer(minLength: 12)
-            Speech(title: tr("Save your progress"),
-                   subtitle: tr("Your words, streak and favorites, safe on all your devices."),
-                   mascot: 112)
+            VStack(spacing: 0) {
+                MascotDisc(pose: "cheer", size: 200)
+                Text(tr("Save your progress"))
+                    .font(.slab(27))
+                    .multilineTextAlignment(.center)
+                    .padding(.top, 30)
+                    .rise(0.1)
+                Text(tr("Your words, streak and favorites, safe on all your devices."))
+                    .font(.figtree(16))
+                    .foregroundStyle(Color(hex: 0x4A5257))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 8)
+                    .rise(0.15)
+            }
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,
             // and each logo sits in a slot of the same width.
@@ -692,51 +931,84 @@ private struct AccountPage: View {
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
             .frame(height: 60)
-            .background(Capsule().fill(dark ? Color.ink : Color.white))
-            .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 1.5))
+            .background(Capsule().fill(dark ? Color.black : Color.white))
+            .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
             .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
     }
 }
 
-/// The streak page plays itself: the flame, the title and the week arrive one
-/// after the other, then the first day unlocks and the flame catches. Only then
-/// does "Tap to continue" appear; there is no button.
+/// The streak page plays itself: a pink flame in a pink disc, the title, then
+/// the week, whose first day catches fire. Only then does the button appear.
 private struct StreakPage: View {
     let next: () -> Void
     @State private var phase = 0
 
     private var finished: Bool { phase >= 5 }
+    private let days = WeekRow.firstDay.map(\.label)
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 12)
-            VStack(spacing: 28) {
-                FlameView(day: 1, lit: phase >= 4)
+            ScrollView {
+                VStack(spacing: 0) {
+                    ZStack {
+                        Circle().fill(Color(hex: 0xFFE6F2))
+                        Image(systemName: "flame.fill")
+                            .font(.system(size: 116))
+                            .foregroundStyle(phase >= 4 ? Color.accentPink : Color(hex: 0xF5B5D5))
+                            .scaleEffect(phase >= 4 ? 1 : 0.9)
+                        Text(verbatim: "1")
+                            .font(.slab(40, .heavy))
+                            .foregroundStyle(.white)
+                            .offset(y: 26)
+                            .opacity(phase >= 4 ? 1 : 0)
+                    }
                     .frame(width: 200, height: 200)
+                    .padding(.top, 34)
                     .reveal(phase >= 1)
-                Text(tr("Create a consistent daily learning routine"))
-                    .font(.serif(28))
-                    .multilineTextAlignment(.center)
-                    .reveal(phase >= 2)
-                VStack(spacing: 12) {
-                    WeekRow(items: phase >= 4 ? WeekRow.firstDay : WeekRow.notStarted)
-                    Text(tr("Build a streak, one day at a time")).font(.system(size: 14))
+                    Text(tr("Create a consistent daily learning routine"))
+                        .font(.slab(26))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 30)
+                        .reveal(phase >= 2)
+                    VStack(spacing: 12) {
+                        HStack(spacing: 0) {
+                            ForEach(days.indices, id: \.self) { index in
+                                let lit = index == 0 && phase >= 4
+                                VStack(spacing: 6) {
+                                    Image(systemName: "flame.fill")
+                                        .font(.system(size: 17))
+                                        .foregroundStyle(lit ? Color.white : Color(hex: 0xC9CFCE))
+                                        .frame(width: 38, height: 38)
+                                        .background(Circle().fill(lit ? Color.accentPink : Color(hex: 0xF1F4F3)))
+                                        .scaleEffect(lit ? 1.08 : 1)
+                                        .animation(.spring(response: 0.4, dampingFraction: 0.45), value: lit)
+                                    Text(tr(days[index]))
+                                        .font(.figtree(13, .bold))
+                                        .foregroundStyle(index == 0 ? Color.ink : Color.muted)
+                                }
+                                .frame(maxWidth: .infinity)
+                            }
+                        }
+                        HandText(text: tr("Build a streak, one day at a time"), size: 24)
+                            .multilineTextAlignment(.center)
+                    }
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 16)
+                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.line, lineWidth: 2))
+                    .padding(.top, 26)
+                    .reveal(phase >= 3)
                 }
-                .padding(14)
-                .card()
-                .reveal(phase >= 3)
+                .padding(.horizontal, OnboardingLayout.side)
             }
-            Spacer(minLength: 12)
-            TapToContinue(shown: finished, action: next)
-        }
-        .padding(.horizontal, OnboardingLayout.side)
-        .padding(.bottom, OnboardingLayout.bottom)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .contentShape(Rectangle())
-        .onTapGesture {
-            if finished { next() }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: "Continue", action: next)
+                .opacity(finished ? 1 : 0)
+                .disabled(!finished)
+                .animation(.easeOut(duration: 0.3), value: finished)
         }
         .task {
             for (step, delay) in [0.2, 0.6, 0.6, 0.9, 1.1].enumerated() {
