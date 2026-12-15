@@ -610,7 +610,7 @@ struct DailyPage: View {
                 if !word.synonyms.isEmpty {
                     HandText(text: tr("Same idea, other words:"), size: 26)
                         .padding(.top, 30)
-                    FlowChips(items: Array(word.synonyms.prefix(4)))
+                    SynonymChips(items: Array(word.synonyms.prefix(4)))
                         .padding(.top, 10)
                 }
             }
@@ -630,7 +630,7 @@ struct DailyPage: View {
 }
 
 /// Synonyms as outlined chips, wrapping onto new lines.
-private struct FlowChips: View {
+private struct SynonymChips: View {
     let items: [String]
 
     var body: some View {
