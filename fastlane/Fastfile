@@ -17,15 +17,24 @@ platform :ios do
       it ja nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr
     ]
 
+    # The version to put them on: APP_VERSION, else the app's MARKETING_VERSION
+    # in project.yml. App Store Connect makes that version if it is not there yet.
+    project = ["../project.yml", "project.yml"].find { |path| File.exist?(path) }
+    version = ENV["APP_VERSION"].to_s.strip
+    version = File.read(project)[/MARKETING_VERSION: "?([\d.]+)/, 1] if version.empty?
+    UI.user_error!("No app version: set APP_VERSION") if version.to_s.empty?
+    UI.message("Screenshots for version #{version}")
+
     # Screenshots only: no binary, no texts, and nothing is sent for review.
     deliver(
       api_key: api_key,
+      app_version: version,
       screenshots_path: "./fastlane/screenshots",
       languages: languages,
       overwrite_screenshots: true,
       skip_binary_upload: true,
       skip_metadata: true,
-      skip_app_version_update: true,
+      skip_app_version_update: false,
       submit_for_review: false,
       run_precheck_before_submit: false,
       force: true

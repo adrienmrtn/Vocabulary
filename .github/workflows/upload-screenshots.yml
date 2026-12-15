@@ -1,9 +1,10 @@
 name: App Store screenshots
 
-# Started by hand from the Actions tab. It draws the screenshots for every
+# Started by hand from the Actions tab. It draws the nine screenshots of every
 # language the app teaches, keeps them as a downloadable artifact and, unless
-# "upload" is unticked, replaces the screenshots of the version being prepared
-# in App Store Connect. Nothing is submitted for review.
+# "upload" is unticked, replaces the screenshots of the chosen version in App
+# Store Connect, making that version if it is not there yet. Nothing is
+# submitted for review.
 on:
   workflow_dispatch:
     inputs:
@@ -11,6 +12,10 @@ on:
         description: Send the screenshots to App Store Connect
         type: boolean
         default: true
+      version:
+        description: App Store version to put them on (empty for the app's MARKETING_VERSION in project.yml)
+        type: string
+        default: ""
 
 concurrency: app-store-screenshots
 
@@ -29,7 +34,7 @@ jobs:
           npx playwright install chromium
       - name: Draw the screenshots
         run: |
-          python3 marketing/screenshots/build_data.py
+          python3 marketing/screenshots/build.py
           node marketing/screenshots/render.js
       - uses: actions/upload-artifact@v4
         with:
@@ -47,3 +52,4 @@ jobs:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          APP_VERSION: ${{ inputs.version }}

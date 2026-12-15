@@ -37,7 +37,8 @@ def background(image):
 
 missing = []
 for store, play in LOCALES.items():
-    shots = sorted((SOURCE / store).glob("*.png"))
+    # Google Play takes at most eight: the league one stays on the App Store only.
+    shots = [s for s in sorted((SOURCE / store).glob("*.png")) if "league" not in s.name][:8]
     if not shots:
         missing.append(store)
         continue

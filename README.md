@@ -392,29 +392,33 @@ you"; Play Console: the advertising id in Data safety and App content).
 
 ## App Store screenshots
 
-Seven screenshots for each of the twenty-five languages, drawn in HTML from
-the app's own screens. `marketing/screenshots/build_data.py` gathers, for each
-language, the interface texts, the words shown on each screen and the headlines
-(`headlines.json`); `shots.html` draws them; `render.js` saves them at
-1290 × 2796 in `fastlane/screenshots`, one folder per App Store locale. That
-folder is not kept in the repository.
+Nine screenshots for each of the twenty-five languages: a headline, a phone
+showing one of the app's screens, and Bovary, the ink drop, beside it.
+`marketing/screenshots/build.py` writes them as HTML pages in
+`marketing/screenshots/out`; `render.js` saves them at 1290 × 2796 in
+`fastlane/screenshots`, one folder per App Store locale. Neither folder is
+kept in the repository.
 
 ```bash
-python3 marketing/screenshots/build_data.py
+python3 marketing/screenshots/build.py
 ```
 
 ```bash
 node marketing/screenshots/render.js
 ```
 
+The phone screens (`screens/*.html`) are filled with the app's own interface
+texts, words and expressions in each language; the headlines and handwritten
+lines are in `texts.json`; the drawings of Bovary are in `art/`.
+
 Rendering needs Playwright and the network, for the fonts. The phone screens
-are mock-ups, not simulator captures. Languages whose catalogue has few
-quotations show a word's origin on the third screenshot instead of a quotation.
+are mock-ups, not simulator captures.
 
 The "App Store screenshots" workflow, started by hand from the Actions tab,
 draws them, keeps them as an artifact and sends them to App Store Connect with
-fastlane. It replaces the screenshots of the version being prepared and submits
-nothing for review; untick "upload" to only draw them. Uploading needs three
-repository secrets from an App Store Connect API key with the App Manager
-role: `ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_P8_BASE64` (the `.p8` file,
-base64-encoded).
+fastlane. It replaces the screenshots of the version it is given (by default
+the app's `MARKETING_VERSION` in `project.yml`), makes that version if App
+Store Connect does not have it yet, and submits nothing for review; untick
+"upload" to only draw them. Uploading needs three repository secrets from an
+App Store Connect API key with the App Manager role: `ASC_KEY_ID`,
+`ASC_ISSUER_ID` and `ASC_KEY_P8_BASE64` (the `.p8` file, base64-encoded).
