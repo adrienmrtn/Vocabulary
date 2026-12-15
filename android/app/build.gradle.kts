@@ -120,9 +120,8 @@ abstract class CopyBovaryAssets : DefaultTask() {
 
 /**
  * Turns the iOS asset catalogue and fonts into Android resources: every
- * picture of `Assets.xcassets` as a drawable of the same name, the two
- * Alegreya fonts, and the adaptive launcher icon (Emma on blue, the iOS
- * default icon). Android keeps a single icon: switching launcher icons means
+ * picture of `Assets.xcassets` as a drawable of the same name, the 1.0.2
+ * fonts, and the adaptive launcher icon (the iOS app icon). Android keeps a single icon: switching launcher icons means
  * disabling activity aliases, which restarts the app and removes the member's
  * shortcuts on many launchers.
  */
@@ -140,9 +139,15 @@ abstract class CopyBovaryResources : DefaultTask() {
         val out = outputDir.get().asFile
         out.deleteRecursively()
 
+        // The 1.0.2 fonts: Roboto Slab for titles and words, Roboto for the
+        // interface, Caveat Brush for the handwritten notes.
         val font = out.resolve("font").apply { mkdirs() }
-        root.resolve("Fonts/Alegreya-Bold.ttf").copyTo(font.resolve("alegreya_bold.ttf"))
-        root.resolve("Fonts/Alegreya-Medium.ttf").copyTo(font.resolve("alegreya_medium.ttf"))
+        mapOf(
+            "RobotoSlab-Medium" to "roboto_slab_medium", "RobotoSlab-Bold" to "roboto_slab_bold",
+            "RobotoSlab-ExtraBold" to "roboto_slab_extrabold", "Roboto-Regular" to "roboto_regular",
+            "Roboto-Medium" to "roboto_medium", "Roboto-Bold" to "roboto_bold",
+            "CaveatBrush-Regular" to "caveat_brush",
+        ).forEach { (file, name) -> root.resolve("Fonts/$file.ttf").copyTo(font.resolve("$name.ttf")) }
 
         val drawable = out.resolve("drawable-nodpi").apply { mkdirs() }
         root.resolve("Assets.xcassets").listFiles().orEmpty()
@@ -156,15 +161,17 @@ abstract class CopyBovaryResources : DefaultTask() {
                 picture.copyTo(drawable.resolve("$name.$extension"))
             }
 
-        // The launcher icon: Emma on the brand blue, as IconTile(0, 0) draws it in the app.
+        // The launcher icon: the iOS app icon (Bovary, the ink drop, on mint), whole
+        // within the part of the adaptive icon a launcher always shows.
+        root.resolve("Assets.xcassets/AppIcon.appiconset/AppIcon.png").copyTo(drawable.resolve("app_icon.png"))
         out.resolve("values").apply { mkdirs() }.resolve("icon_colors.xml").writeText(
-            "<resources>\n    <color name=\"icon_background\">#0A5CFF</color>\n</resources>\n"
+            "<resources>\n    <color name=\"icon_background\">#E3FAF7</color>\n</resources>\n"
         )
         out.resolve("drawable").apply { mkdirs() }.resolve("icon_foreground.xml").writeText(
             """
             <inset xmlns:android="http://schemas.android.com/apk/res/android"
-                android:drawable="@drawable/char_emma"
-                android:inset="18dp" />
+                android:drawable="@drawable/app_icon"
+                android:inset="16.7%" />
             """.trimIndent() + "\n"
         )
         out.resolve("mipmap-anydpi-v26").apply { mkdirs() }.resolve("ic_launcher.xml").writeText(
@@ -172,7 +179,6 @@ abstract class CopyBovaryResources : DefaultTask() {
             <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
                 <background android:drawable="@color/icon_background" />
                 <foreground android:drawable="@drawable/icon_foreground" />
-                <monochrome android:drawable="@drawable/icon_foreground" />
             </adaptive-icon>
             """.trimIndent() + "\n"
         )

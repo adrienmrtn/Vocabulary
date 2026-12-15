@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="cream">#FFF8F4</color>
-    <color name="brand_blue">#0A5CFF</color>
+    <color name="cream">#FFFFFF</color>
+    <color name="brand_blue">#209D90</color>
 
     <style name="Theme.Bovary" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/cream</item>

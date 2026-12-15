@@ -178,16 +178,18 @@ fun PrimaryButton(
     Box(
         modifier
             .fillMaxWidth()
-            .heightIn(min = 60.dp)
+            .heightIn(min = 58.dp)
             .graphicsLayer { this.alpha = alpha }
+            .shadow(10.dp, CircleShape, ambientColor = Palette.deepTeal.copy(alpha = 0.28f),
+                spotColor = Palette.deepTeal.copy(alpha = 0.28f))
             .clip(CircleShape)
-            .background(Palette.brandBlue)
+            .background(Palette.deepTeal)
             .semantics { role = Role.Button }
             .pressable(enabled = enabled, haptic = haptic, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
         // Two lines at most, for long translations or large text.
-        Text(tr(title), style = sans(18, FontWeight.SemiBold), color = Color.White, maxLines = 2,
+        Text(tr(title), style = sans(18, FontWeight.Bold), color = Color.White, maxLines = 2,
             textAlign = TextAlign.Center, overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
     }
@@ -207,10 +209,11 @@ fun ChoicePill(
     emoji: String? = null,
     fill: Color = Color.White,
     stroke: Color = Palette.line,
-    strokeWidth: Dp = 1.5.dp,
+    strokeWidth: Dp = 2.dp,
     trailing: @Composable () -> Unit = {},
 ) {
-    val shape = RoundedCornerShape(28.dp)
+    // Since 1.0.2 a rounded card rather than a capsule, as on the new pages.
+    val shape = RoundedCornerShape(16.dp)
     // Clipped first, so the ripple of a tap keeps the pill's rounded shape.
     Row(
         Modifier.clip(shape).then(modifier)
@@ -219,13 +222,13 @@ fun ChoicePill(
             .clip(shape)
             .background(fill, shape)
             .border(strokeWidth, stroke, shape)
-            .padding(start = 22.dp, end = 16.dp, top = 10.dp, bottom = 10.dp),
+            .padding(start = 16.dp, end = 16.dp, top = 9.dp, bottom = 9.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         if (emoji != null) Text(emoji, fontSize = 24.sp)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Text(text, style = sans(16, if (hint == null) FontWeight.Medium else FontWeight.SemiBold),
+            Text(text, style = sans(17, if (hint == null) FontWeight.Medium else FontWeight.SemiBold),
                 color = Palette.ink, maxLines = 3)
             if (hint != null) {
                 Text(hint, style = sans(14), color = Palette.muted, maxLines = 2)
