@@ -523,8 +523,7 @@ struct OnboardingView: View {
             OnboardingPage(title: tr("Which theme would you like to start with?"),
                            subtitle: tr("It colours your words. You can change it later."),
                            mascot: 60, cta: "Continue", next: next) {
-                ThemeGrid()
-                    .rise(0.15)
+                OnboardingThemeCards()
             }
         case .loading:
             LoadingPage(next: next)
@@ -535,12 +534,10 @@ struct OnboardingView: View {
         case .widgets:
             WidgetPage(next: next)
         case .widgetColor:
-            OnboardingPage(title: tr("Choose your widget's color"), mascot: 60, cta: "Continue", next: next) {
-                VStack(spacing: 28) {
-                    WidgetColorPicker()
-                    WidgetSteps()
-                }
-                .rise(0.15)
+            OnboardingPage(title: tr("Choose your widget's color"), cta: "Continue", next: next) {
+                OnboardingWidgetColor()
+                    .padding(.top, 12)
+                    .rise(0.15)
             }
         case .growth:
             GrowthPage(next: next)
