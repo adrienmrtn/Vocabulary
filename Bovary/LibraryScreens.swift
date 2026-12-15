@@ -8,12 +8,13 @@ struct AppTheme {
     let text: Color
 
     static let all: [AppTheme] = [
-        AppTheme(name: "Cream", ground: Color(hex: 0xFFF8F4), text: Color(hex: 0x1B1A2E)),
-        AppTheme(name: "Night", ground: Color(hex: 0x1B1A2E), text: Color(hex: 0xFFF8F4)),
-        AppTheme(name: "Blue", ground: Color(hex: 0x0A5CFF), text: .white),
-        AppTheme(name: "Coral", ground: Color(hex: 0xF54B40), text: .white),
-        AppTheme(name: "Teal", ground: Color(hex: 0x145E61), text: Color(hex: 0xE4F06A)),
-        AppTheme(name: "Purple", ground: Color(hex: 0x762C89), text: Color(hex: 0xFFD84A))
+        // The 1.0.2 palette. The first, white, is the default of the feed.
+        AppTheme(name: "White", ground: .white, text: Color(hex: 0x212121)),
+        AppTheme(name: "Night", ground: Color(hex: 0x013F42), text: Color(hex: 0xE3FAF7)),
+        AppTheme(name: "Teal", ground: Color(hex: 0x209D90), text: .white),
+        AppTheme(name: "Pink", ground: Color(hex: 0xFF5BAC), text: .white),
+        AppTheme(name: "Purple", ground: Color(hex: 0x7761F4), text: .white),
+        AppTheme(name: "Mustard", ground: Color(hex: 0xFAB128), text: Color(hex: 0x212121))
     ]
 
     static func at(_ index: Int) -> AppTheme {

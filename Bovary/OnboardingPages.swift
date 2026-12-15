@@ -246,7 +246,7 @@ private struct GlassSlider: View {
                 Capsule().fill(Color.white.opacity(0.35))
                 // The filled part wraps the thumb.
                 Capsule()
-                    .fill(LinearGradient(colors: [Color(hex: 0x7FAAFF), Color.brandBlue],
+                    .fill(LinearGradient(colors: [Color(hex: 0x6FD3C6), Color.brandBlue],
                                          startPoint: .leading, endPoint: .trailing))
                     .frame(width: x + thumb + inset)
                     .shadow(color: Color.brandBlue.opacity(0.35), radius: 10, y: 4)
@@ -259,7 +259,7 @@ private struct GlassSlider: View {
                 Circle()
                     .fill(Color.white)
                     .overlay(
-                        Circle().fill(LinearGradient(colors: [Color.white, Color(hex: 0xE3ECFF)],
+                        Circle().fill(LinearGradient(colors: [Color.white, Color.blueTint],
                                                      startPoint: .top, endPoint: .bottom))
                     )
                     .overlay(
@@ -477,7 +477,7 @@ struct YearPage: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(
             RoundedRectangle(cornerRadius: 26, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x0738B8)],
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
                                      startPoint: .topLeading, endPoint: .bottomTrailing))
         )
         .shadow(color: Color.brandBlue.opacity(0.28), radius: 14, y: 8)
@@ -924,7 +924,7 @@ private struct HomeScreenArt: View {
 
     var body: some View {
         ZStack {
-            LinearGradient(colors: [Color(hex: 0xCFE0FF), Color(hex: 0xFFE9DC)], startPoint: .top, endPoint: .bottom)
+            LinearGradient(colors: [Color.blueTint, Color(hex: 0xFFE9DC)], startPoint: .top, endPoint: .bottom)
             VStack(spacing: 16) {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(tr("WORD OF THE DAY"))
@@ -1440,7 +1440,7 @@ struct ProfilePage: View {
         .frame(maxWidth: .infinity)
         .background(
             RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color(hex: 0x0738B8)],
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
                                      startPoint: .topLeading, endPoint: .bottomTrailing))
         )
         .shadow(color: Color.brandBlue.opacity(0.3), radius: 16, y: 10)

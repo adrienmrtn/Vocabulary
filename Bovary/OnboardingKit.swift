@@ -17,15 +17,18 @@ enum OnboardingLayout {
 /// Bovary herself: the app's icon. It pops in, then floats gently.
 struct Mascot: View {
     var size: CGFloat = 72
+    /// Which drawing of Bovary: "cheer", "zen", "explore", "peek", "gift".
+    var pose: String = "cheer"
 
     @State private var shown = false
     @State private var lifted = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
-        IconTile(character: 0, background: 0)
-            .frame(width: size, height: size)
-            .shadow(color: Color.ink.opacity(0.14), radius: size * 0.12, y: size * 0.08)
+        Image("mascot_\(pose)")
+            .resizable()
+            .scaledToFit()
+            .frame(width: size * 1.25, height: size * 1.25)
             .rotationEffect(.degrees(lifted ? 2 : -2))
             .offset(y: lifted ? -3 : 3)
             .scaleEffect(shown ? 1 : 0.6)
@@ -97,23 +100,23 @@ struct Speech: View {
             } else {
                 Mascot(size: mascot)
             }
-            Bubble {
-                VStack(spacing: 6) {
-                    Text(title)
-                        .font(.figtree(24, .bold))
-                        .foregroundStyle(Color.ink)
+            // Since 1.0.2 Bovary speaks without a bubble: a title in Roboto Slab
+            // under her, and a quieter line.
+            VStack(spacing: 8) {
+                Text(title)
+                    .font(.slab(26))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                if let subtitle {
+                    Text(subtitle)
+                        .font(.figtree(16))
+                        .foregroundStyle(Color.muted)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
-                    if let subtitle {
-                        Text(subtitle)
-                            .font(.figtree(16))
-                            .foregroundStyle(Color.muted)
-                            .multilineTextAlignment(.center)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
                 }
             }
-            .padding(.horizontal, 10)
+            .padding(.horizontal, 6)
             .rise(0.08)
         }
         .frame(maxWidth: .infinity)
@@ -136,12 +139,12 @@ struct PageHeader: View {
                     .padding(.bottom, 4)
             }
             Text(title)
-                .font(.figtree(28, .bold))
+                .font(.slab(28))
                 .foregroundStyle(Color.ink)
                 .fixedSize(horizontal: false, vertical: true)
             if let subtitle {
                 Text(subtitle)
-                    .font(.figtree(17))
+                    .font(.figtree(16))
                     .foregroundStyle(Color.muted)
                     .fixedSize(horizontal: false, vertical: true)
             }
