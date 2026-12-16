@@ -65,13 +65,21 @@ Deno.serve(async (req) => {
   const key = secret.trim();
   const token = /^bearer\s+/i.test(auth) ? auth.replace(/^bearer\s+/i, "") : auth;
   if (!timingSafeEqual(token, key)) {
-    // Lengths only, never a value: enough to see what is wrong.
+    // Never a value: lengths, where the two first differ, which kinds of
+    // characters each holds and a short digest of each, enough to see what is wrong.
+    let firstDiff = 0;
+    while (firstDiff < Math.min(token.length, key.length) && token[firstDiff] === key[firstDiff]) firstDiff++;
     console.warn(JSON.stringify({
       unauthorised: true,
       header_present: auth.length > 0,
       bearer_prefix: /^bearer\s+/i.test(auth),
       token_length: token.length,
       secret_length: key.length,
+      first_difference_at: firstDiff,
+      token_kinds: kinds(token),
+      secret_kinds: kinds(key),
+      token_digest: await digest(token),
+      secret_digest: await digest(key),
     }));
     return json({ error: "unauthorised" }, 401);
   }
@@ -144,6 +152,23 @@ Deno.serve(async (req) => {
   }
   return json({ ok: true }, 200);
 });
+
+/** Which kinds of characters a text holds, without the text. */
+function kinds(text: string): string {
+  const found = [
+    /[a-z]/.test(text) && "lower",
+    /[A-Z]/.test(text) && "upper",
+    /[0-9]/.test(text) && "digit",
+    /[^A-Za-z0-9]/.test(text) && `other(${[...new Set(text.replace(/[A-Za-z0-9]/g, ""))].map((c) => c.codePointAt(0)!.toString(16)).join(",")})`,
+  ];
+  return found.filter(Boolean).join("+");
+}
+
+/** The first 8 hex digits of the text's SHA-256: tells two texts apart, gives nothing away. */
+async function digest(text: string): Promise<string> {
+  const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(hash)].slice(0, 4).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
 
 function msToIso(ms: number | null | undefined): string | null {
   if (typeof ms !== "number" || !Number.isFinite(ms)) return null;
