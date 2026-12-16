@@ -103,8 +103,12 @@ appId: com.vikstudios.bovary
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_13_back_home
 # Down the feed: a second word, then a question after every second word.
+# The swipes cover more than half the page, so the feed turns whatever speed
+# the emulator gives them (a short directional swipe left it on the first word).
 - swipe:
-    direction: UP
+    start: "50%, 82%"
+    end: "50%, 12%"
+    duration: 300
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_14_feed_second
@@ -114,7 +118,9 @@ appId: com.vikstudios.bovary
       notVisible: "Guess what it means:|You saw it a moment ago. Which word means:"
     commands:
       - swipe:
-          direction: UP
+          start: "50%, 82%"
+          end: "50%, 12%"
+          duration: 300
       - waitForAnimationToEnd
       - runFlow: common/anr.yaml
 - assertVisible: "Guess what it means:|You saw it a moment ago. Which word means:"
@@ -136,7 +142,9 @@ appId: com.vikstudios.bovary
       notVisible: "What do you think it means\\?"
     commands:
       - swipe:
-          direction: UP
+          start: "50%, 82%"
+          end: "50%, 12%"
+          duration: 300
       - waitForAnimationToEnd
       - runFlow: common/anr.yaml
 - assertVisible: "What do you think it means\\?"
