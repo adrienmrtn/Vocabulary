@@ -1433,6 +1433,23 @@ struct ProfilePage: View {
         known.score < 10 ? 0 : (known.score < 22 ? 1 : 2)
     }
 
+    /// Where a score puts the member on the bar, from 0.04 to 0.96: about the
+    /// share of readers who score less. The steps come from the answers of the
+    /// first 106 members (Supabase, December 2026): median 14, 90th percentile
+    /// 21. Dividing by 36 left everyone in the left half, as the rare words of
+    /// the third round are rarely known. The same steps as TestResult on Android.
+    static func barPosition(score: Int) -> Double {
+        let steps: [(score: Int, fraction: Double)] = [(0, 0.04), (6, 0.12), (8, 0.25), (14, 0.5), (18, 0.75),
+                                                       (21, 0.88), (30, 0.96)]
+        guard score > steps[0].score else { return steps[0].fraction }
+        for i in 1..<steps.count where score <= steps[i].score {
+            let low = steps[i - 1], high = steps[i]
+            return low.fraction + (high.fraction - low.fraction) * Double(score - low.score)
+                / Double(high.score - low.score)
+        }
+        return steps[steps.count - 1].fraction
+    }
+
     private let weekly = WeeklyGoal.current
 
     private var topics: [String] { answers["Which topics are you interested in?"] ?? [] }
@@ -1501,7 +1518,7 @@ struct ProfilePage: View {
     /// The word profile: the name, and where the test puts the member on a
     /// bar that runs from mint to deep teal.
     private var hero: some View {
-        let fraction = phase >= 1 ? min(max(Double(known.score) / 36, 0.04), 0.96) : 0.04
+        let fraction = phase >= 1 ? Self.barPosition(score: known.score) : 0.04
         return VStack(alignment: .leading, spacing: 0) {
             Text(tr("WORD PROFILE"))
                 .font(.figtree(12, .bold))
@@ -1526,7 +1543,7 @@ struct ProfilePage: View {
                         .overlay(Circle().strokeBorder(Color.deepTeal, lineWidth: 3))
                         .frame(width: 24, height: 24)
                         .offset(x: proxy.size.width * fraction - 12)
-                        .animation(.spring(response: 1.1, dampingFraction: 0.75).delay(0.3), value: phase)
+                        .animation(.spring(response: 1.1, dampingFraction: 0.85).delay(0.3), value: phase)
                 }
                 .frame(height: 24)
             }
