@@ -115,6 +115,9 @@ object Catalog {
 
     val all: List<Word> get() = words
 
+    /** The application, once `init` ran: other bundled catalogues (the expressions) are read with it. */
+    val appContext: Context? get() = context
+
     fun init(context: Context) {
         this.context = context.applicationContext
         featuredLemmas = runCatching {
@@ -261,7 +264,7 @@ object IconOptions {
     data class Background(val name: String, val color: Long)
 
     val characters = listOf(
-        Character("Emma Bovary", "char_emma"),
+        Character("Bovary", "char_bovary"),
         Character("Gustave Flaubert", "char_flaubert"),
         Character("George Sand", "char_sand"),
         Character("Jane Austen", "char_austen"),
@@ -271,7 +274,7 @@ object IconOptions {
     )
 
     val backgrounds = listOf(
-        Background("Blue", 0xFF0A5CFF),
+        Background("Mint", 0xFFE3FAF7),
         Background("Cream", 0xFFFFF8F4),
         Background("Coral", 0xFFF54B40),
         Background("Mustard", 0xFFFAB128),

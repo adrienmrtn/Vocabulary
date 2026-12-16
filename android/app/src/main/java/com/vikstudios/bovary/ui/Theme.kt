@@ -18,41 +18,92 @@ import com.vikstudios.bovary.data.Translations
 import java.lang.ref.WeakReference
 import java.util.Locale
 
-/** The colours of `Theme.swift`. */
+/**
+ * The colours of `Theme.swift`, the 1.0.2 palette: white pages, teal for what
+ * can be done, a deep teal for the main buttons, mint for soft fills, pink and
+ * violet as accents. The older names are kept, as on iOS, so every screen
+ * takes the new colours.
+ */
 object Palette {
-    val cream = Color(0xFFFFF8F4)
-    val ink = Color(0xFF1B1A2E)
-    val brandBlue = Color(0xFF0A5CFF)
-    val blueTint = Color(0xFFE3ECFF)
-    val line = Color(0xFFEADFD8)
-    val muted = Color(0xFF5F5868)
+    /** The ground of the pages: white since 1.0.2 (it was a cream). */
+    val cream = Color.White
+    val ink = Color(0xFF212121)
+    /** The brand colour: Bovary's teal. */
+    val brandBlue = Color(0xFF209D90)
+    /** The soft fill that goes with the teal: mint. */
+    val blueTint = Color(0xFFE3FAF7)
+    val line = Color(0xFFE6ECEB)
+    val muted = Color(0xFF6B737A)
+    val teal = Color(0xFF209D90)
+    val deepTeal = Color(0xFF015559)
+    val mint = Color(0xFFE3FAF7)
+    val accentPink = Color(0xFFFF5BAC)
+    val violet = Color(0xFF7761F4)
+    /** A quiet grey ground for round buttons and capsules. */
+    val mist = Color(0xFFF1F5F4)
     val gold = Color(0xFFF2B01E)
-    val deepBlue = Color(0xFF0738B8)
-    val synonymText = Color(0xFF0A3FB3)
+    val deepBlue = Color(0xFF015559)
+    val synonymText = Color(0xFF015559)
     val good = Color(0xFF1F8A5B)
     val bad = Color(0xFFD93A30)
     val markOff = Color(0xFF8A8390)
 }
 
-/** Alegreya, bundled from `Bovary/Fonts`: bold for titles and words, medium for anything lighter. */
+/**
+ * The fonts bundled from `Bovary/Fonts` since 1.0.2: Roboto Slab for titles and
+ * words, Roboto for the interface, Caveat Brush for the handwritten notes.
+ * Letters a font lacks (Hebrew, Arabic, Japanese) come from the system font.
+ */
 object Fonts {
-    val alegreya = FontFamily(
-        Font(R.font.alegreya_bold, FontWeight.Bold),
-        Font(R.font.alegreya_medium, FontWeight.Medium),
+    val slab = FontFamily(
+        Font(R.font.roboto_slab_medium, FontWeight.Medium),
+        Font(R.font.roboto_slab_bold, FontWeight.Bold),
+        Font(R.font.roboto_slab_extrabold, FontWeight.ExtraBold),
     )
+    val roboto = FontFamily(
+        Font(R.font.roboto_regular, FontWeight.Normal),
+        Font(R.font.roboto_medium, FontWeight.Medium),
+        Font(R.font.roboto_bold, FontWeight.Bold),
+    )
+    val hand = FontFamily(Font(R.font.caveat_brush, FontWeight.Normal))
+
+    /** The name of the bold title font before 1.0.2, kept so every screen follows. */
+    val alegreya = slab
 }
 
-/** `Font.serif(size, weight:)` on iOS. */
-fun serif(size: Int, bold: Boolean = true) = TextStyle(
-    fontFamily = Fonts.alegreya,
-    fontWeight = if (bold) FontWeight.Bold else FontWeight.Medium,
-    fontSize = size.sp,
+/**
+ * `Font.serif(size, weight:)` on iOS: Roboto Slab for titles and words. A
+ * lighter weight is text to read, set in Roboto as on the 1.0.2 designs.
+ */
+fun serif(size: Number, bold: Boolean = true) = TextStyle(
+    fontFamily = if (bold) Fonts.slab else Fonts.roboto,
+    fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal,
+    fontSize = size.toFloat().sp,
 )
 
-/** The system font, as `.system(size:weight:)` on iOS. */
-fun sans(size: Number, weight: FontWeight = FontWeight.Normal) = TextStyle(
+/** `Font.slab(size, weight)` on iOS: Roboto Slab at a weight of its own (Medium, Bold or ExtraBold). */
+fun slab(size: Number, weight: FontWeight = FontWeight.Bold) = TextStyle(
+    fontFamily = Fonts.slab,
+    fontWeight = when {
+        weight >= FontWeight.ExtraBold -> FontWeight.ExtraBold
+        weight >= FontWeight.SemiBold -> FontWeight.Bold
+        else -> FontWeight.Medium
+    },
     fontSize = size.toFloat().sp,
-    fontWeight = weight,
+)
+
+/** `Font.hand(size)` on iOS: Caveat Brush, the handwritten notes in the margins. */
+fun hand(size: Number) = TextStyle(fontFamily = Fonts.hand, fontSize = size.toFloat().sp)
+
+/** The interface font, Roboto (`Font.figtree` and `.system(size:weight:)` on iOS). */
+fun sans(size: Number, weight: FontWeight = FontWeight.Normal) = TextStyle(
+    fontFamily = Fonts.roboto,
+    fontSize = size.toFloat().sp,
+    fontWeight = when {
+        weight >= FontWeight.SemiBold -> FontWeight.Bold
+        weight >= FontWeight.Medium -> FontWeight.Medium
+        else -> FontWeight.Normal
+    },
 )
 
 val TextUnitZero: TextUnit = 0.sp
@@ -61,12 +112,12 @@ val TextUnitZero: TextUnit = 0.sp
 data class AppTheme(val name: String, val ground: Color, val text: Color) {
     companion object {
         val all = listOf(
-            AppTheme("Cream", Color(0xFFFFF8F4), Color(0xFF1B1A2E)),
-            AppTheme("Night", Color(0xFF1B1A2E), Color(0xFFFFF8F4)),
-            AppTheme("Blue", Color(0xFF0A5CFF), Color.White),
-            AppTheme("Coral", Color(0xFFF54B40), Color.White),
-            AppTheme("Teal", Color(0xFF145E61), Color(0xFFE4F06A)),
-            AppTheme("Purple", Color(0xFF762C89), Color(0xFFFFD84A)),
+            AppTheme("White", Color.White, Color(0xFF212121)),
+            AppTheme("Night", Color(0xFF013F42), Color(0xFFE3FAF7)),
+            AppTheme("Teal", Color(0xFF209D90), Color.White),
+            AppTheme("Pink", Color(0xFFFF5BAC), Color.White),
+            AppTheme("Purple", Color(0xFF7761F4), Color.White),
+            AppTheme("Mustard", Color(0xFFFAB128), Color(0xFF212121)),
         )
 
         fun at(index: Int) = all[index.coerceIn(0, all.size - 1)]
@@ -152,6 +203,7 @@ object Images {
         "ch_rush" to R.drawable.ch_rush,
         "ch_sprint" to R.drawable.ch_sprint,
         "char_austen" to R.drawable.char_austen,
+        "char_bovary" to R.drawable.char_bovary,
         "char_dickinson" to R.drawable.char_dickinson,
         "char_emma" to R.drawable.char_emma,
         "char_flaubert" to R.drawable.char_flaubert,

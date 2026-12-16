@@ -235,7 +235,7 @@ fun PracticeView() {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(tr("Quick quiz"), style = serif(20), color = Palette.ink)
                 Text(tr("Ten questions, a mix of all games"), style = sans(14), color = Palette.muted)
-                Text(tr("Start"), style = sans(14, FontWeight.SemiBold), color = Color(0xFF0A4FDB), maxLines = 1,
+                Text(tr("Start"), style = sans(14, FontWeight.SemiBold), color = Palette.deepTeal, maxLines = 1,
                     modifier = Modifier.padding(top = 8.dp).heightIn(min = 48.dp).clip(CircleShape).background(Palette.blueTint)
                         .pressable { Nav.push(Screen.Game(GameMode.SHUFFLE.id, GameMode.SHUFFLE.title)) }
                         .padding(horizontal = 16.dp, vertical = 12.dp))

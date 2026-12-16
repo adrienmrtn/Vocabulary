@@ -2,6 +2,7 @@ package com.vikstudios.bovary.ui
 
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.snapshots.SnapshotStateList
+import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Word
 
 /** A screen pushed above a tab's first screen, as a NavigationLink does on iOS. */
@@ -32,6 +33,11 @@ sealed interface Sheet {
     data class Offer(val discountFirst: Boolean = false, val source: String = "unknown") : Sheet
     data object FeedOptions : Sheet
     data object AddWord : Sheet
+    /** The story of an expression of the feed, told one chapter at a time. */
+    data class ExpressionStory(val idiom: Idiom) : Sheet
+
+    /** Covers the whole screen, as a `.fullScreenCover` on iOS, rather than sliding up as a card. */
+    val fullScreen: Boolean get() = this is ExpressionStory
 }
 
 /**
