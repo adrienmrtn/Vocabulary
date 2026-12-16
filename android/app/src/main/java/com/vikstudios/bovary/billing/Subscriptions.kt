@@ -8,6 +8,7 @@ import androidx.compose.runtime.setValue
 import com.revenuecat.purchases.CustomerInfo
 import com.revenuecat.purchases.LogLevel
 import com.revenuecat.purchases.Offering
+import com.revenuecat.purchases.Offerings
 import com.revenuecat.purchases.Package
 import com.revenuecat.purchases.PackageType
 import com.revenuecat.purchases.PurchaseParams
@@ -37,9 +38,11 @@ import java.util.Locale
  * The link to RevenueCat: which plans are on sale, whether the member is
  * subscribed, and the purchase itself, as `Subscriptions` on iOS.
  *
- * What is sold is decided in the RevenueCat dashboard, not here. The paywall
- * shows the yearly package of the current offering ("default"), and the
- * discount screen the offering named "discount".
+ * What is sold is decided outside the app. Each install gets a version of the
+ * paywall from Supabase (PaywallVariant, table `paywall_variants`, drawn by
+ * weight): a RevenueCat offering for the paywall and one for the lower price.
+ * Without a version, the paywall shows the yearly package of the current
+ * offering ("default"), and the discount screen the offering named "discount".
  */
 object Subscriptions {
     /** Identifier of the entitlement that every plan unlocks. */
@@ -142,13 +145,37 @@ object Subscriptions {
             // The member's status first: screens that wait for the plans to decide
             // what is locked must already know who subscribes.
             runCatching { apply(Purchases.sharedInstance.awaitCustomerInfo()) }
-            main = offerings.current
+            val (chosen, lower) = choosePlans(offerings)
+            main = chosen
             // An offering with nothing to sell is no offer at all.
-            discount = offerings[DISCOUNT_OFFERING]?.takeIf { it.availablePackages.isNotEmpty() }
+            discount = lower?.takeIf { it.availablePackages.isNotEmpty() }
             plansKnown = true
         } catch (error: Exception) {
             if (error is CancellationException) throw error
         }
+    }
+
+    /**
+     * The offerings of this install's version of the paywall (PaywallVariant,
+     * set from Supabase). A version with nothing to sell here (a Google Play
+     * plan not created yet) falls back to the current offering and the
+     * offering "discount", as before the versions.
+     */
+    private suspend fun choosePlans(offerings: Offerings): Pair<Offering?, Offering?> {
+        val row = PaywallVariant.resolve()
+        val chosen = row?.let { offerings[it.offering] }?.takeIf { it.availablePackages.isNotEmpty() }
+        if (row != null && chosen != null) {
+            showVariant(row.id, row)
+            return chosen to row.discountOffering?.let { offerings[it] }
+        }
+        showVariant(PaywallVariant.DEFAULT_ID, row)
+        return offerings.current to offerings[DISCOUNT_OFFERING]
+    }
+
+    private fun showVariant(id: String, row: PaywallVariant.Row?) {
+        PaywallVariant.showing(id, row)
+        // RevenueCat keeps the version on the customer, for its own charts.
+        runCatching { Purchases.sharedInstance.setAttributes(mapOf("paywall_variant" to id)) }
     }
 
     suspend fun buy(activity: Activity, item: Package): Outcome {

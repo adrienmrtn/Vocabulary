@@ -4,10 +4,12 @@ import RevenueCat
 /// The link to RevenueCat: which plans are on sale, whether the member is
 /// subscribed, and the purchase itself.
 ///
-/// What is sold is decided in the RevenueCat dashboard, not here. The paywall
-/// shows every package of the current offering, and the discount screen shows
-/// the offering named `discountOffering`. Changing a price means pointing an
-/// offering at another product there; no app update is needed.
+/// What is sold is decided outside the app. Each install gets a version of the
+/// paywall from Supabase (PaywallVariant, table `paywall_variants`, drawn by
+/// weight): a RevenueCat offering for the paywall and one for the lower price.
+/// Without a version, the paywall shows every package of the current offering,
+/// and the discount screen the offering named `discountOffering`. No app update
+/// is needed to change prices or their shares.
 final class Subscriptions: ObservableObject {
     static let shared = Subscriptions()
 
@@ -72,8 +74,9 @@ final class Subscriptions: ObservableObject {
     func refresh() async {
         guard isConfigured else { return }
         guard let offerings = try? await Purchases.shared.offerings() else { return }
+        let plans = await choosePlans(in: offerings)
         var eligible = true
-        if let product = offerings.current?.annual?.storeProduct {
+        if let product = (plans.main?.annual ?? plans.main?.availablePackages.first)?.storeProduct {
             let status = await Purchases.shared.checkTrialOrIntroDiscountEligibility(product: product)
             eligible = status != .ineligible
         }
@@ -82,9 +85,28 @@ final class Subscriptions: ObservableObject {
         if let info = try? await Purchases.shared.customerInfo() {
             await apply(info)
         }
-        await show(main: offerings.current,
-                   discount: offerings.offering(identifier: Self.discountOffering),
-                   trialEligible: eligible)
+        await show(main: plans.main, discount: plans.discount, trialEligible: eligible)
+    }
+
+    /// The offerings of this install's version of the paywall (PaywallVariant,
+    /// set from Supabase). A version with nothing to sell here falls back to the
+    /// current offering and the offering "discount", as before the versions.
+    @MainActor
+    private func choosePlans(in offerings: Offerings) async -> (main: Offering?, discount: Offering?) {
+        let row = await PaywallVariant.resolve()
+        if let row, let main = offerings.offering(identifier: row.offering), !main.availablePackages.isEmpty {
+            PaywallVariant.showing(row.id, assigned: row)
+            setAttribute(variant: row.id)
+            return (main, row.discountOffering.flatMap { offerings.offering(identifier: $0) })
+        }
+        PaywallVariant.showing(PaywallVariant.defaultID, assigned: row)
+        setAttribute(variant: PaywallVariant.defaultID)
+        return (offerings.current, offerings.offering(identifier: Self.discountOffering))
+    }
+
+    /// RevenueCat keeps the version on the customer, for its own charts.
+    private func setAttribute(variant: String) {
+        Purchases.shared.attribution.setAttributes(["paywall_variant": variant])
     }
 
     /// Ties the purchases to the member's account. RevenueCat merges what an
