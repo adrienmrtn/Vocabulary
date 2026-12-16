@@ -118,6 +118,11 @@ object Analytics {
 
     private fun newId() = UUID.randomUUID().toString().lowercase()
 
+    /** The Android emulator, whatever its image. */
+    private val isEmulator: Boolean
+        get() = Build.HARDWARE in setOf("ranchu", "goldfish") || Build.FINGERPRINT.startsWith("generic") ||
+            Build.MODEL.contains("sdk_gphone") || Build.PRODUCT.startsWith("sdk")
+
     // Starting and sessions
 
     /**
@@ -130,9 +135,12 @@ object Analytics {
         val appContext = context.applicationContext
         app = appContext
         identify(appContext, fresh = false)
-        val saved = EventQueue(File(appContext.filesDir, QUEUE_FILE))
-        queue = saved
-        sender = EventSender(saved) { batch -> Backend.logEvents(installContext(), batch) }
+        // An emulator (the smoke test, a developer) sends nothing: only real phones count.
+        if (!isEmulator) {
+            val saved = EventQueue(File(appContext.filesDir, QUEUE_FILE))
+            queue = saved
+            sender = EventSender(saved) { batch -> Backend.logEvents(installContext(), batch) }
+        }
         ProcessLifecycleOwner.get().lifecycle.addObserver(object : DefaultLifecycleObserver {
             override fun onStart(owner: LifecycleOwner) = didBecomeActive()
             override fun onStop(owner: LifecycleOwner) = didEnterBackground()
