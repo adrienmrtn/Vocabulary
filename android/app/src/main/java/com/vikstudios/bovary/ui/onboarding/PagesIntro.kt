@@ -63,6 +63,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -280,21 +281,26 @@ internal fun ChoicePage(
     onSelection: (Set<Int>) -> Unit,
     next: () -> Unit,
 ) {
+    // Read through states: a tap handled by a card drawn before the last
+    // change must still add to what is ticked now, not to what was ticked then.
+    val ticked by rememberUpdatedState(selection)
+    val select by rememberUpdatedState(onSelection)
     fun toggle(index: Int) {
         Haptics.select()
-        val on = index in selection
+        val current = ticked
+        val on = index in current
         val none = if (exclusiveLast) options.size - 1 else -1
-        onSelection(
+        select(
             if (!multiple || index == none) {
                 if (on && multiple) emptySet() else setOf(index)
             } else {
-                val set = selection - none
+                val set = current - none
                 if (on) set - index else set + index
             }
         )
     }
     if (exclusiveLast) {
-        TestPage(title, subtitle, options, selection, ::toggle, next)
+        TestPage(title, subtitle, options, selection, { toggle(it) }, next)
         return
     }
     val isSource = title == AcquisitionSource.QUESTION
@@ -303,8 +309,8 @@ internal fun ChoicePage(
         accent = if (isTopics) tr("Let's fill your shelves") else null, peek = title in peeking,
         enabled = selection.isNotEmpty()) {
         when {
-            isSource -> SourceGrid(options, selection, ::toggle)
-            isTopics -> TopicGrid(options, selection, ::toggle)
+            isSource -> SourceGrid(options, selection) { toggle(it) }
+            isTopics -> TopicGrid(options, selection) { toggle(it) }
             else -> Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 options.forEachIndexed { index, option ->
                     val on = index in selection

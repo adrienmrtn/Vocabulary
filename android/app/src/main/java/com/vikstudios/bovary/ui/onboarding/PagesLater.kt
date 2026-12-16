@@ -858,7 +858,8 @@ internal fun AccountPage(next: () -> Unit) {
     Column(Modifier.fillMaxSize().graphicsLayer { this.alpha = alpha }
         .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
         horizontalAlignment = Alignment.CenterHorizontally) {
-        Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()),
+        // Takes all the room above the buttons, so the text is never cut short.
+        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally) {
             MascotDisc("cheer", 200.dp, modifier = Modifier.padding(top = 30.dp))
             Text(tr("Save your progress"), style = slab(27), color = Palette.ink, textAlign = TextAlign.Center,
@@ -866,7 +867,7 @@ internal fun AccountPage(next: () -> Unit) {
             Text(tr("Your words, streak and favorites, safe on all your devices."), style = sans(16), color = Slate,
                 textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp).rise(0.15))
         }
-        Spacer(Modifier.heightIn(min = 12.dp).weight(1f))
+        Spacer(Modifier.height(12.dp))
         // The choices share one width, one height and one text size.
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             ProviderButton("Continue with Google", dark = false, enabled = !busy, modifier = Modifier.rise(0.2),
