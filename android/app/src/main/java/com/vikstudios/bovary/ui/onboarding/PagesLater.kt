@@ -522,7 +522,31 @@ data class TestResult(val count: Int, val score: Int) {
     /** 0 beginner, 1 intermediate, 2 advanced. */
     val level: Int get() = if (score < 10) 0 else if (score < 22) 1 else 2
 
+    /**
+     * Where the score puts the member on the profile's bar, from 0.04 to 0.96:
+     * about the share of readers who score less. The steps come from the
+     * answers of the first 106 members (Supabase, December 2026): median 14,
+     * 90th percentile 21. Dividing by 36 left everyone in the left half, as
+     * the rare words of the third round are rarely known.
+     */
+    val position: Float get() = positionOf(score)
+
     companion object {
+        private val steps = listOf(0 to 0.04f, 6 to 0.12f, 8 to 0.25f, 14 to 0.5f, 18 to 0.75f, 21 to 0.88f,
+            30 to 0.96f)
+
+        fun positionOf(score: Int): Float {
+            if (score <= steps.first().first) return steps.first().second
+            for (i in 1 until steps.size) {
+                val (s1, f1) = steps[i]
+                if (score <= s1) {
+                    val (s0, f0) = steps[i - 1]
+                    return f0 + (f1 - f0) * (score - s0) / (s1 - s0)
+                }
+            }
+            return steps.last().second
+        }
+
         fun of(answers: Map<String, List<String>>): TestResult {
             var count = 0
             var score = 0
@@ -594,7 +618,7 @@ internal fun ProfilePage(next: () -> Unit) {
  */
 @Composable
 private fun ProfileHero(name: String, known: TestResult, shown: Boolean, modifier: Modifier) {
-    val target = if (shown) (known.score / 36f).coerceIn(0.04f, 0.96f) else 0.04f
+    val target = if (shown) known.position else 0.04f
     var moved by remember { mutableStateOf(false) }
     LaunchedEffect(shown) {
         if (shown) {
@@ -602,7 +626,7 @@ private fun ProfileHero(name: String, known: TestResult, shown: Boolean, modifie
             moved = true
         }
     }
-    val fraction by animateFloatAsState(if (moved) target else 0.04f, spring(dampingRatio = 0.75f, stiffness = 30f),
+    val fraction by animateFloatAsState(if (moved) target else 0.04f, spring(dampingRatio = 0.85f, stiffness = 30f),
         label = "level")
     val shape = RoundedCornerShape(22.dp)
     Column(modifier.fillMaxWidth().border(2.dp, Palette.line, shape).padding(horizontal = 18.dp, vertical = 16.dp)) {
