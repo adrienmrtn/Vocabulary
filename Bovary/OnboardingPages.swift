@@ -313,7 +313,7 @@ struct YearPage: View {
     /// first 106 members (Supabase, December 2026): median 14, 90th percentile
     /// 21. Dividing by 36 left everyone in the left half, as the rare words of
     /// the third round are rarely known. The same steps as TestResult on Android.
-    static func position(score: Int) -> Double {
+    static func barPosition(score: Int) -> Double {
         let steps: [(score: Int, fraction: Double)] = [(0, 0.04), (6, 0.12), (8, 0.25), (14, 0.5), (18, 0.75),
                                                        (21, 0.88), (30, 0.96)]
         guard score > steps[0].score else { return steps[0].fraction }
@@ -1518,7 +1518,7 @@ struct ProfilePage: View {
     /// The word profile: the name, and where the test puts the member on a
     /// bar that runs from mint to deep teal.
     private var hero: some View {
-        let fraction = phase >= 1 ? Self.position(score: known.score) : 0.04
+        let fraction = phase >= 1 ? Self.barPosition(score: known.score) : 0.04
         return VStack(alignment: .leading, spacing: 0) {
             Text(tr("WORD PROFILE"))
                 .font(.figtree(12, .bold))
