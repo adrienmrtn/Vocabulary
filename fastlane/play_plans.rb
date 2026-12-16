@@ -25,7 +25,9 @@ require "google/apis/androidpublisher_v3"
 PACKAGE = "com.vikstudios.bovary".freeze
 PRODUCT = "bovary_premium".freeze
 MODEL = "annual".freeze
-REGIONS_VERSION = "2022/02".freeze
+# The version of Google's list of countries and currencies the prices follow:
+# the one of the price conversion, as Google requires the newest.
+regions_version = nil
 DRY_RUN = ENV["DRY_RUN"] == "1"
 BASE_CURRENCY = ENV.fetch("BASE_CURRENCY", "USD")
 
@@ -92,6 +94,7 @@ PLANS.each do |spec|
   converted = service.convert_monetization_region_prices(
     PACKAGE, AP::ConvertRegionPricesRequest.new(price: money(spec[:price], BASE_CURRENCY))
   )
+  regions_version ||= converted.region_version&.version
   prices = converted.converted_region_prices || {}
   configs = regions.filter_map do |region|
     price = prices[region]&.price
@@ -128,7 +131,7 @@ if created.any? && !DRY_RUN
   subscription.base_plans = plans + created
   begin
     service.patch_monetization_subscription(PACKAGE, PRODUCT, subscription,
-                                            update_mask: "basePlans", regions_version_version: REGIONS_VERSION)
+                                            update_mask: "basePlans", regions_version_version: regions_version || "2025/03")
     puts "Plans created: #{created.map(&:base_plan_id).join(', ')}"
   rescue Google::Apis::Error => e
     abort "Google Play refused the plans: #{refused(e)}"
@@ -183,7 +186,7 @@ PLANS.each do |spec|
     end
     begin
       offer = service.create_monetization_subscription_base_plan_offer(
-        PACKAGE, PRODUCT, spec[:id], offer, offer_id: offer.offer_id, regions_version_version: REGIONS_VERSION
+        PACKAGE, PRODUCT, spec[:id], offer, offer_id: offer.offer_id, regions_version_version: regions_version || "2025/03"
       )
       puts "   #{spec[:id]}: offer #{offer.offer_id} created (#{phase.duration} free)"
     rescue Google::Apis::Error => e
