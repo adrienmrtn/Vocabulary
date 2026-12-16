@@ -147,6 +147,11 @@ final class Analytics {
     private static let sessionsKey = "analyticsSessions"
     private static let attributionKey = "analyticsAttribution"
     private static let maxQueue = 3000
+    #if targetEnvironment(simulator)
+    private static let isSimulator = true
+    #else
+    private static let isSimulator = false
+    #endif
     private static let batchSize = 200
 
     private static let formatter: ISO8601DateFormatter = {
@@ -298,6 +303,8 @@ final class Analytics {
     private func record(_ name: String, _ props: [String: Any?]) {
         // The few events that matter to the ads also go to Meta (see MetaAds.forward).
         MetaAds.forward(name, props)
+        // The simulator (the screenshots of the iOS check, a developer) sends nothing: only real devices count.
+        if Analytics.isSimulator { return }
         var details: [String: Value] = [:]
         // The paywall and purchase events say which version of the paywall they come from.
         if PaywallVariant.concerns(name) {
