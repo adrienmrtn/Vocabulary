@@ -256,9 +256,51 @@ an app update:
 
 RevenueCat's public iOS key is in `Subscriptions.apiKey`. The current offering
 sells the yearly plan with a 3-day trial and the monthly plan; `discount` sells
-the cheaper yearly plan. Five more products exist in App Store Connect and
-RevenueCat, attached to `premium` but in no offering. After adding or updating a package, regenerate
+the cheaper yearly plan. After adding or updating a package, regenerate
 `Package.resolved` with the Swift version Xcode Cloud uses.
+
+### Versions of the paywall, weighted from Supabase
+
+Which offerings the paywall uses is set in the Supabase table
+`paywall_variants`, without an app update (`PaywallVariant.swift`,
+`PaywallVariant.kt`). Each row is one version:
+
+| Column | What it does |
+|---|---|
+| `id` | the version's name, recorded on the install and the events |
+| `weight` | its share of the new installs, relative to the other weights above 0 |
+| `offering` | the RevenueCat offering of the paywall: its yearly plan is the main offer, its other plans are under "other plans" |
+| `discount_offering` | the RevenueCat offering of the lower price after closing; empty for none |
+
+Each install draws its version once, by weight, and keeps it: a new weight only
+changes what the next installs draw, and a deleted row sends its installs to a
+new draw. With no weight above 0, or before Supabase has ever answered, the
+paywall shows the current offering and `discount`, as before. A version whose
+offering has nothing to sell on a platform (a Google Play plan that doesn't
+exist yet) shows the current offering there and is recorded as `default`.
+
+The offerings ready in RevenueCat:
+
+| Offering | Yearly plan (main offer) | Other plan |
+|---|---|---|
+| `default` (current) | 19.99 with 3-day trial | monthly 9.99 |
+| `annual_1999` | 19.99, no trial | monthly 9.99 |
+| `annual_2999_trial` | 29.99 with 3-day trial | monthly 9.99 |
+| `annual_3999_trial` | 39.99 with 3-day trial | monthly 9.99 |
+| `annual_1999_trial_weekly` | 19.99 with 3-day trial | weekly 6.99 |
+| `discount` | 14.99 (lower price) | |
+| `discount_1999` | 19.99, no trial (lower price) | |
+
+On Google Play they use the base plans of the subscription `bovary_premium`:
+`annual` (19.99, 3-day free trial offer), `annual-offer` (14.99), `annual-1999`,
+`annual-2999` and `annual-3999` (the last two with a 3-day free trial offer),
+`monthly` and `weekly`. RevenueCat already knows them under those names.
+
+The app sends the event `paywall_variant` when its version changes; Supabase
+keeps it in `installs.paywall_variant`, every paywall and purchase event carries
+`props.paywall_variant`, and RevenueCat gets the attribute `paywall_variant`.
+The view `paywall_variant_breakdown` gives, per version and platform, the
+installs, trials, payers, rates and revenue.
 
 ## Analytics
 
@@ -299,6 +341,7 @@ appstore).
 | `premium_crown_tapped` | the crown on the home page | `counting` (the discount countdown is running) |
 | `purchase_started/completed/cancelled/failed`, `restore_started/finished` | | the same, with `trial`, `reason`, `found`; a restore from Settings has `source` settings |
 | `premium_status_changed` | RevenueCat reports another status | `status`, `before`, `product`, `expires_at`, `will_renew` |
+| `paywall_variant` | the version of the paywall changes (see Subscriptions) | `variant`, `assigned`, `offering`, `discount_offering` |
 | `account_sign_in_started`, `account_connected`, `account_failed`, `account_sign_in_cancelled`, `account_skipped`, `account_signed_out`, `account_deleted` | `account_deleted`: Delete account or Delete my data, once the server has erased it | `provider` (apple, google; none for an anonymous member), `error` |
 | `acquisition_source` | the answer to "How did you hear about Bovary?" (onboarding, after the gender) | `source` (instagram, facebook, tiktok, youtube, store, google, word_of_mouth, press, other), `answer` |
 | `tracking_permission` | the answer to Apple's tracking prompt, asked right after that question (iOS) | `status` (authorized, denied, restricted, not_determined) |

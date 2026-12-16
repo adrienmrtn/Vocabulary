@@ -10,6 +10,7 @@ import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
 import com.vikstudios.bovary.BuildConfig
+import com.vikstudios.bovary.billing.PaywallVariant
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.ReviewStore
@@ -269,7 +270,10 @@ object Analytics {
             language = Translations.language.code,
             appVersion = BuildConfig.VERSION_NAME,
             isPremium = subscription.isPremium,
-            props = AnalyticsJson.props(props),
+            // The paywall and purchase events say which version of the paywall they come from.
+            props = AnalyticsJson.props(
+                if (PaywallVariant.concerns(name)) mapOf("paywall_variant" to PaywallVariant.current) + props else props
+            ),
         )
         dirty = true
         if (saved.add(event) >= EventSender.FLUSH_AT) flush()

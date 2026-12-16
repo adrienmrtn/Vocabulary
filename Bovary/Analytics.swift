@@ -299,6 +299,10 @@ final class Analytics {
         // The few events that matter to the ads also go to Meta (see MetaAds.forward).
         MetaAds.forward(name, props)
         var details: [String: Value] = [:]
+        // The paywall and purchase events say which version of the paywall they come from.
+        if PaywallVariant.concerns(name) {
+            details["paywall_variant"] = .string(PaywallVariant.current)
+        }
         for (key, value) in props {
             let converted = Value.from(value)
             if case .null = converted { continue }
