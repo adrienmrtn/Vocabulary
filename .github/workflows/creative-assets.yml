@@ -21,7 +21,7 @@ concurrency: app-store-creative-assets
 
 jobs:
   creative:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +31,7 @@ jobs:
       - name: Install the browser
         run: |
           npm install --no-save playwright@1.63.0
-          npx playwright install chromium
+          npx playwright install --with-deps chromium
       - name: Draw the pictures
         run: |
           python3 marketing/creative/build.py
