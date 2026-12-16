@@ -1,0 +1,56 @@
+name: App Store creative assets
+
+# Started by hand from the Actions tab. Draws the product page header and the
+# search results picture of every language (marketing/creative), keeps them as
+# a downloadable artifact and, unless "upload" is unticked, puts them on the
+# chosen version in App Store Connect, replacing the ones it had. Nothing is
+# submitted for review.
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: Send them to App Store Connect
+        type: boolean
+        default: true
+      version:
+        description: App Store version to put them on (empty for the app's MARKETING_VERSION in project.yml)
+        type: string
+        default: ""
+
+concurrency: app-store-creative-assets
+
+jobs:
+  creative:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the browser
+        run: |
+          npm install --no-save playwright@1.63.0
+          npx playwright install chromium
+      - name: Draw the pictures
+        run: |
+          python3 marketing/creative/build.py
+          node marketing/creative/render.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-store-creative-assets
+          path: marketing/creative/out/**/*.png
+      - uses: ruby/setup-ruby@v1
+        if: inputs.upload
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Upload to App Store Connect
+        if: inputs.upload
+        run: bundle exec ruby fastlane/asc_creative.rb
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          APP_VERSION: ${{ inputs.version }}

@@ -9,7 +9,7 @@ Connect wants. Apple's art safe areas (key artwork only inside them):
   search results  2168 x 1030 at x 836, y 765
 Everything outside is atmosphere: it may be cropped on some devices.
 
-    python3 marketing/creative/build.py          English
+    python3 marketing/creative/build.py          every language
     python3 marketing/creative/build.py fr ja    these languages
 """
 import html
@@ -94,7 +94,7 @@ def headline(t, color, accent, hand_color, size, align="start"):
 
 
 def assets(lang, v):
-    t = lang.texts
+    t, rtl = lang.texts, lang.code in shots.RTL
     if lang.code == "fr":
         t = {k: shots.nobreak(x) for k, x in t.items()}
     pages = {}
@@ -133,7 +133,7 @@ def assets(lang, v):
     ground = sy + sh - 8
     pages["search_a"] = f"""<div style="position: absolute; inset: 0; background: radial-gradient(ellipse at 62% 50%, #2DB3A4 0%, {TEAL} 50%, {DEEP} 100%)"></div>
 {sky(W, H, "rgba(255, 255, 255, 0.12)", seed=5)}
-<div style="position: absolute; left: {sx + 26}px; top: {sy + 40}px; width: 500px">
+<div dir="{"rtl" if rtl else "ltr"}" style="position: absolute; left: {sx + 26}px; top: {sy + 40}px; width: 500px">
 <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 34px">
 <img src="{ICON}" alt="" style="width: 92px; height: 92px; border-radius: 22px; box-shadow: 0 10px 24px rgba(1, 50, 52, 0.35)">
 <span style="font-family: 'Roboto Slab', serif; font-weight: 700; font-size: 42px; color: #FFFFFF" dir="ltr">Bovary</span>
@@ -143,8 +143,8 @@ def assets(lang, v):
 {phone(shots.screen("quiz", v), sx + 600, sy + 18, 478, 4, DEEP)}
 {shadow(sx + 930, ground, 160, "rgba(0, 45, 47, 0.45)")}
 {art("hero", 300, sx + 935, ground)}
-{chip("serendipity", sx + 925, sy + 62, 6)}
-{chip("laconic", sx + 960, sy + 150, -5)}"""
+{chip(v["chips"][0], sx + 925, sy + 62, 6)}
+{chip(v["chips"][1], sx + 960, sy + 150, -5)}"""
 
     # Search B: white, the headline over three screens of the app, Bovary pointing at them.
     ph = 400
@@ -188,12 +188,16 @@ body {{ margin: 0 }}
 
 
 def main():
-    for code in sys.argv[1:] or ["en"]:
+    for code in sys.argv[1:] or list(shots.LOCALES):
         lang = shots.Language(code)
         v = shots.collect(lang)
         folder = OUT / code
         folder.mkdir(parents=True, exist_ok=True)
         for name, (kind, body) in assets(lang, v).items():
+            # The header has no words to translate: drawn once, in English, for every language.
+            # The B proposals are kept in English only.
+            if code != "en" and name != "search_a":
+                continue
             (folder / f"{name}.html").write_text(page(code, kind, body))
         print(code, "->", folder)
 
