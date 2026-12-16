@@ -269,7 +269,7 @@ Which offerings the paywall uses is set in the Supabase table
 |---|---|
 | `id` | the version's name, recorded on the install and the events |
 | `weight` | its share of the new installs, relative to the other weights above 0 |
-| `offering` | the RevenueCat offering of the paywall: the paywall sells its yearly plan only (its first plan when it has no yearly one) |
+| `offering` | the RevenueCat offering of the paywall: the paywall sells its yearly plan only (its first plan when it has no yearly one); `current` lets RevenueCat choose (below) |
 | `discount_offering` | the RevenueCat offering of the lower price after closing; empty for none |
 
 Each install draws its version once, by weight, and keeps it: a new weight only
@@ -279,20 +279,47 @@ paywall shows the current offering and `discount`, as before. A version whose
 offering has nothing to sell on a platform (a Google Play plan that doesn't
 exist yet) shows the current offering there and is recorded as `default`.
 
-The offerings ready in RevenueCat:
+### A/B/C tests of the price from RevenueCat (Experiments, Targeting)
+
+A version whose `offering` is `current` hands the choice to RevenueCat: the
+paywall shows the customer's *current offering*, which RevenueCat changes per
+customer when an **Experiment** (Dashboard, Experiments) or a **Targeting**
+rule (country, platform, app version...) is running. The version `default`
+(weight 100) does this, so a test needs no app update and no Supabase change:
+
+1. In RevenueCat, Experiments, New experiment: choose the offerings to compare,
+   for example `default` (19.99 with trial) against `annual_1999` (19.99, no
+   trial) and `annual_2999_trial` (29.99 with trial), up to 4 variants, and the
+   share of new customers.
+2. Start it. New customers get their variant's offering as their current
+   offering; RevenueCat keeps it for them and shows the results (trials,
+   conversions, revenue, LTV) in the experiment's page.
+3. For another price, create its product in the stores, an offering with its
+   packages (the yearly one is sold), then add it to an experiment.
+
+The lower price shown after closing the paywall is the offering named in the
+metadata of the offering shown: `{"discount_offering": "discount_1999"}`, or
+`"none"` for no lower price (without that key: the version's
+`discount_offering`). Each install is recorded with `rc_` and the offering's
+identifier (`rc_annual_2999_trial`), in `installs.paywall_variant` and in the
+paywall and purchase events, so `paywall_variant_breakdown` compares the
+variants in Supabase too. With or without trial is the product's: the paywall
+and the onboarding follow it (no trial: no trial pages, "Subscribe" button).
+
+The offerings ready in RevenueCat (with their `discount_offering` metadata):
 
 The paywall sells the yearly plan alone; the other plan is in the offering but
 not shown since the plan list was taken out of the paywall.
 
-| Offering | Yearly plan (sold) | Other plan (not shown) |
-|---|---|---|
-| `default` (current) | 19.99 with 3-day trial | monthly 9.99 |
-| `annual_1999` | 19.99, no trial | monthly 9.99 |
-| `annual_2999_trial` | 29.99 with 3-day trial | monthly 9.99 |
-| `annual_3999_trial` | 39.99 with 3-day trial | monthly 9.99 |
-| `annual_1999_trial_weekly` | 19.99 with 3-day trial | weekly 6.99 |
-| `discount` | 14.99 (lower price) | |
-| `discount_1999` | 19.99, no trial (lower price) | |
+| Offering | Yearly plan (sold) | Other plan (not shown) | Lower price |
+|---|---|---|---|
+| `default` (current) | 19.99 with 3-day trial | monthly 9.99 | `discount` |
+| `annual_1999` | 19.99, no trial | monthly 9.99 | `discount` |
+| `annual_2999_trial` | 29.99 with 3-day trial | monthly 9.99 | `discount` |
+| `annual_3999_trial` | 39.99 with 3-day trial | monthly 9.99 | `discount_1999` |
+| `annual_1999_trial_weekly` | 19.99 with 3-day trial | weekly 6.99 | `discount` |
+| `discount` | 14.99 (lower price) | | |
+| `discount_1999` | 19.99, no trial (lower price) | | |
 
 On Google Play they use the base plans of the subscription `bovary_premium`:
 `annual` (19.99, 3-day free trial offer), `annual-offer` (14.99), `annual-1999`,

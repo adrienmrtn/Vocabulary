@@ -163,13 +163,31 @@ object Subscriptions {
      */
     private suspend fun choosePlans(offerings: Offerings): Pair<Offering?, Offering?> {
         val row = PaywallVariant.resolve()
+        // `current`: RevenueCat chooses (an Experiment or a Targeting rule of the dashboard).
+        val current = offerings.current?.takeIf { it.availablePackages.isNotEmpty() }
+        if (row != null && row.offering == PaywallVariant.CURRENT_OFFERING && current != null) {
+            showVariant(PaywallVariant.revenueCatId(current.identifier), row)
+            return current to discount(current, offerings, row.discountOffering)
+        }
         val chosen = row?.let { offerings[it.offering] }?.takeIf { it.availablePackages.isNotEmpty() }
         if (row != null && chosen != null) {
             showVariant(row.id, row)
-            return chosen to row.discountOffering?.let { offerings[it] }
+            return chosen to discount(chosen, offerings, row.discountOffering)
         }
         showVariant(PaywallVariant.DEFAULT_ID, row)
-        return offerings.current to offerings[DISCOUNT_OFFERING]
+        return offerings.current to (offerings.current?.let { discount(it, offerings, DISCOUNT_OFFERING) }
+            ?: offerings[DISCOUNT_OFFERING])
+    }
+
+    /**
+     * The lower price that goes with an offering: the one its metadata names in
+     * RevenueCat (`"discount_offering": "discount_1999"`, or `"none"` for no
+     * lower price), else [fallback].
+     */
+    private fun discount(main: Offering, offerings: Offerings, fallback: String?): Offering? {
+        val named = (main.metadata[PaywallVariant.DISCOUNT_KEY] as? String) ?: fallback
+        if (named.isNullOrEmpty() || named == PaywallVariant.NO_DISCOUNT) return null
+        return offerings[named]
     }
 
     private fun showVariant(id: String, row: PaywallVariant.Row?) {

@@ -71,4 +71,13 @@ class PaywallVariantTest {
         }
         assertTrue(!PaywallVariant.concerns("word_viewed"))
     }
+
+    @Test
+    fun anOfferingChosenByRevenueCatIsRecordedInTheLettersTheDatabaseKeeps() {
+        assertEquals("rc_annual_2999_trial", PaywallVariant.revenueCatId("annual_2999_trial"))
+        assertEquals("rc_promo_2027", PaywallVariant.revenueCatId("Promo-2027"))
+        val long = PaywallVariant.revenueCatId("a".repeat(60))
+        assertEquals(40, long.length)
+        assertTrue(Regex("^[a-z0-9_]{1,40}$").matches(long))
+    }
 }

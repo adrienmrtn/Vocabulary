@@ -25,6 +25,12 @@ import kotlin.random.Random
  * 0, and keeps it: a new weight only changes what the next installs draw. A
  * version deleted from the table sends its installs to a new draw.
  *
+ * A version whose offering is `current` hands the choice to RevenueCat: the
+ * paywall shows the customer's current offering, so an Experiment (A/B/C test
+ * of prices, with or without trial) or a Targeting rule set in the RevenueCat
+ * dashboard decides, with no app update. The lower price is then the offering
+ * named by the metadata `discount_offering` of that offering.
+ *
  * Without any version (no weight above 0, or Supabase never reached), the
  * paywall shows RevenueCat's current offering and the offering "discount".
  */
@@ -39,6 +45,18 @@ object PaywallVariant {
 
     /** The name recorded when the paywall shows the current offering. */
     const val DEFAULT_ID = "default"
+
+    /** The offering of a version that lets RevenueCat choose (Experiments, Targeting): the customer's current offering. */
+    const val CURRENT_OFFERING = "current"
+    /** The key of an offering's metadata, in RevenueCat, that names its lower price. */
+    const val DISCOUNT_KEY = "discount_offering"
+    /** That metadata's value for no lower price. */
+    const val NO_DISCOUNT = "none"
+
+    /** The name recorded for an offering RevenueCat chose: `rc_` and its identifier, in the letters the database keeps. */
+    fun revenueCatId(offering: String): String =
+        ("rc_" + offering.lowercase().map { if (it in 'a'..'z' || it in '0'..'9' || it == '_') it else '_' }.joinToString(""))
+            .take(40)
 
     private const val ASSIGNED_KEY = "paywallVariant"
     private const val REPORTED_KEY = "paywallVariantReported"
