@@ -22,7 +22,7 @@ concurrency: play-listing
 
 jobs:
   screenshots:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +35,7 @@ jobs:
       - name: Install the browser and Pillow
         run: |
           npm install --no-save playwright@1.63.0
-          npx playwright install chromium
+          npx playwright install --with-deps chromium
           python -m pip install pillow
       - name: Draw the screenshots
         run: |
