@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="test" tests="8" failures="1" time="1809.911" timestamp="2026-12-16T01:47:28">
+    <testcase id="00_launch" name="00_launch" classname="00_launch" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/00_launch.yaml" time="26.938" timestamp="2026-12-16T01:47:28" status="ERROR">
+      <failure>Assertion is false: "Get started" is visible</failure>
+    </testcase>
+    <testcase id="01_onboarding" name="01_onboarding" classname="01_onboarding" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/01_onboarding.yaml" time="879.128" timestamp="2026-12-16T01:47:55" status="SUCCESS"/>
+    <testcase id="02_home" name="02_home" classname="02_home" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/02_home.yaml" time="330.156" timestamp="2026-12-16T02:02:34" status="SUCCESS"/>
+    <testcase id="03_topics" name="03_topics" classname="03_topics" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/03_topics.yaml" time="110.531" timestamp="2026-12-16T02:08:05" status="SUCCESS"/>
+    <testcase id="04_practice_stats" name="04_practice_stats" classname="04_practice_stats" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/04_practice_stats.yaml" time="124.044" timestamp="2026-12-16T02:09:55" status="SUCCESS"/>
+    <testcase id="05_profile_settings" name="05_profile_settings" classname="05_profile_settings" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/05_profile_settings.yaml" time="195.261" timestamp="2026-12-16T02:11:59" status="SUCCESS"/>
+    <testcase id="06_delete_data" name="06_delete_data" classname="06_delete_data" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/06_delete_data.yaml" time="96.527" timestamp="2026-12-16T02:15:14" status="SUCCESS"/>
+    <testcase id="07_relaunch" name="07_relaunch" classname="07_relaunch" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/07_relaunch.yaml" time="46.915" timestamp="2026-12-16T02:16:51" status="SUCCESS"/>
+  </testsuite>
+</testsuites>
