@@ -3,11 +3,15 @@
 # the front between flows, so every flow launches the app itself.
 appId: com.vikstudios.bovary
 ---
-- launchApp:
-    clearState: true
-    # No permission granted ahead: the notifications page asks for it.
-    permissions:
-      all: unset
+# Once more if the emulator drops the connection while the app's data is cleared.
+- retry:
+    maxRetries: 2
+    commands:
+      - launchApp:
+          clearState: true
+          # No permission granted ahead: the notifications page asks for it.
+          permissions:
+            all: unset
 - runFlow:
     file: common/wait_for.yaml
     env:
