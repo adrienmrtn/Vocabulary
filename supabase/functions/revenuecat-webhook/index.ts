@@ -8,7 +8,7 @@
 // columns.
 //
 // Authentication: RevenueCat sends the Authorization header set in its
-// dashboard; it must be exactly "Bearer <REVENUECAT_WEBHOOK_SECRET>". Deployed
+// dashboard: "Bearer <REVENUECAT_WEBHOOK_SECRET>" (or the secret alone). Deployed
 // with verify_jwt = false (RevenueCat has no Supabase JWT).
 //
 // Idempotent: an event already received (same event.id) is ignored. Always 200
@@ -59,8 +59,29 @@ Deno.serve(async (req) => {
   if (!secret) {
     return json({ error: "webhook_secret_not_configured" }, 503);
   }
-  const auth = req.headers.get("authorization") ?? "";
-  if (!timingSafeEqual(auth, `Bearer ${secret}`)) {
+  // "Bearer <secret>", with any case for "Bearer", or the secret alone. Every
+  // space and line break inside is ignored: a secret pasted over several
+  // lines keeps its line breaks in Supabase but has spaces in RevenueCat.
+  const auth = (req.headers.get("authorization") ?? "").trim();
+  const key = secret.replace(/\s+/g, "");
+  const token = (/^bearer\s+/i.test(auth) ? auth.replace(/^bearer\s+/i, "") : auth).replace(/\s+/g, "");
+  if (!timingSafeEqual(token, key)) {
+    // Never a value: lengths, where the two first differ, which kinds of
+    // characters each holds and a short digest of each, enough to see what is wrong.
+    let firstDiff = 0;
+    while (firstDiff < Math.min(token.length, key.length) && token[firstDiff] === key[firstDiff]) firstDiff++;
+    console.warn(JSON.stringify({
+      unauthorised: true,
+      header_present: auth.length > 0,
+      bearer_prefix: /^bearer\s+/i.test(auth),
+      token_length: token.length,
+      secret_length: key.length,
+      first_difference_at: firstDiff,
+      token_kinds: kinds(token),
+      secret_kinds: kinds(key),
+      token_digest: await digest(token),
+      secret_digest: await digest(key),
+    }));
     return json({ error: "unauthorised" }, 401);
   }
 
@@ -132,6 +153,23 @@ Deno.serve(async (req) => {
   }
   return json({ ok: true }, 200);
 });
+
+/** Which kinds of characters a text holds, without the text. */
+function kinds(text: string): string {
+  const found = [
+    /[a-z]/.test(text) && "lower",
+    /[A-Z]/.test(text) && "upper",
+    /[0-9]/.test(text) && "digit",
+    /[^A-Za-z0-9]/.test(text) && `other(${[...new Set(text.replace(/[A-Za-z0-9]/g, ""))].map((c) => c.codePointAt(0)!.toString(16)).join(",")})`,
+  ];
+  return found.filter(Boolean).join("+");
+}
+
+/** The first 8 hex digits of the text's SHA-256: tells two texts apart, gives nothing away. */
+async function digest(text: string): Promise<string> {
+  const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(hash)].slice(0, 4).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
 
 function msToIso(ms: number | null | undefined): string | null {
   if (typeof ms !== "number" || !Number.isFinite(ms)) return null;
