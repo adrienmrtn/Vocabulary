@@ -613,6 +613,8 @@ struct TrialPaywall: View {
     @State private var exitSeen = false
     @State private var shownAt = Date()
     @State private var purchased = false
+    /// No plan after a short wait: Bovary says so rather than leaving the page empty.
+    @State private var gaveUp = false
 
     /// The lower price, shown once when leaving.
     private var discount: PlanQuote? {
@@ -633,11 +635,17 @@ struct TrialPaywall: View {
 
             Spacer(minLength: 12)
 
-            OfferHeadline(days: main == nil ? nil : main?.trialDays, price: main?.price ?? "",
-                          monthly: main?.monthly, periodName: main?.periodName ?? tr("year"))
-                .padding(.horizontal, 8)
-                .rise(0.15)
-                .opacity(main == nil ? 0 : 1)
+            if let main {
+                OfferHeadline(days: main.trialDays, price: main.price,
+                              monthly: main.monthly, periodName: main.periodName)
+                    .padding(.horizontal, 8)
+                    .rise(0.15)
+            } else if gaveUp {
+                Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
+                       mascot: 96)
+            } else {
+                ProgressView().controlSize(.large).tint(Color.brandBlue)
+            }
 
             Spacer(minLength: 12)
 
@@ -664,6 +672,15 @@ struct TrialPaywall: View {
             shownAt = Date()
             Checkout.viewed(main, paywall: "main")
             if UserDefaults.standard.string(forKey: "screenshotScreen") == "trialexit" { showExit = true }
+        }
+        .task(id: main == nil) {
+            // No plan yet: asks the store again a few times.
+            guard main == nil else { return }
+            for attempt in 0..<3 {
+                guard (try? await Task.sleep(nanoseconds: 2_500_000_000)) != nil, main == nil else { return }
+                if attempt == 0 { withAnimation { gaveUp = true } }
+                await subscriptions.refresh()
+            }
         }
         .task {
             // The way out stays hidden for eight seconds.

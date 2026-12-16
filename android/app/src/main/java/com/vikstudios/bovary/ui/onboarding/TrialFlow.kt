@@ -56,6 +56,7 @@ import androidx.compose.material.icons.filled.LockOpen
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.filled.Star
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
@@ -126,6 +127,7 @@ import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.hand
@@ -666,6 +668,18 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
     fun seconds() = ((System.currentTimeMillis() - shownAt) / 1000).toInt()
 
     LaunchedEffect(Unit) { TrialCheckout.viewed(main, "main") }
+    // No plan yet: asks the store again a few times, and after a short wait says
+    // so, with Bovary, rather than leaving the page empty.
+    var gaveUp by remember { mutableStateOf(false) }
+    LaunchedEffect(main == null) {
+        if (main != null) return@LaunchedEffect
+        repeat(3) {
+            delay(2_500)
+            if (PlanQuote.main != null) return@LaunchedEffect
+            if (it == 0) gaveUp = true
+            Subscriptions.refresh()
+        }
+    }
     // The way out stays hidden for eight seconds.
     LaunchedEffect(Unit) {
         delay(8_000)
@@ -753,9 +767,14 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
             Row { OfferCloseButton(canClose, onClick = ::close) }
             Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
                 Column(Modifier.verticalScroll(rememberScrollState())) {
-                    OfferHeadline(main?.trialDays, main?.price ?: "", main?.monthly,
-                        Modifier.padding(horizontal = 8.dp).rise(0.15).graphicsLayer { alpha = if (main == null) 0f else 1f },
-                        periodName = main?.periodName ?: tr("year"))
+                    if (main != null) {
+                        OfferHeadline(main.trialDays, main.price, main.monthly,
+                            Modifier.padding(horizontal = 8.dp).rise(0.15), periodName = main.periodName)
+                    } else if (gaveUp) {
+                        Speech(tr("Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
+                    } else {
+                        CircularProgressIndicator(Modifier.align(Alignment.CenterHorizontally), color = Palette.brandBlue)
+                    }
                 }
             }
             // One plan only: the button buys the yearly plan of the offer, with its free days.
