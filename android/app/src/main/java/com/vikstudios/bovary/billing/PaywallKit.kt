@@ -163,14 +163,19 @@ fun RowScope.OfferLink(title: String, onClick: () -> Unit) {
 @Composable
 fun OfferFooter(onRestore: () -> Unit, modifier: Modifier = Modifier, last: (@Composable RowScope.() -> Unit)? = null) {
     val context = LocalContext.current
-    Row(
-        modifier.fillMaxWidth().padding(horizontal = 6.dp).padding(top = 10.dp).heightIn(min = 48.dp),
-        horizontalArrangement = Arrangement.SpaceBetween,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        OfferLink("Restore", onRestore)
-        OfferLink("Terms & Conditions") { context.openLink(Links.TERMS) }
-        if (last != null) last() else OfferLink("Privacy Policy") { context.openLink(Links.PRIVACY) }
+    Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+        // Google Play wants the renewal said plainly next to the purchase.
+        Text(tr("Renews automatically. Cancel anytime in Google Play."), style = sans(12), color = Palette.muted,
+            textAlign = TextAlign.Center, modifier = Modifier.padding(horizontal = 12.dp).padding(top = 10.dp))
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 6.dp).padding(top = 2.dp).heightIn(min = 48.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            OfferLink("Restore", onRestore)
+            OfferLink("Terms & Conditions") { context.openLink(Links.TERMS) }
+            if (last != null) last() else OfferLink("Privacy Policy") { context.openLink(Links.PRIVACY) }
+        }
     }
 }
 

@@ -549,10 +549,12 @@ enum Notifications {
                     // Adding replaces a request of the same name: only those
                     // that are not planned again need to go.
                     let keep = Set(requests.map(\.identifier))
-                    // "trial-reminder": the end of the trial was once a notification; it is now
-                    // a card in the app (TrialEndingBanner), and a reminder still waiting goes.
+                    // "trial-reminder", "trial-ends-tomorrow": the end of the trial was once a
+                    // notification; it is now only a card in the app (TrialEndingBanner), and a
+                    // reminder still waiting goes.
                     let old = pending.map(\.identifier).filter {
-                        ($0.hasPrefix("word-") && !keep.contains($0)) || $0 == "trial-reminder"
+                        ($0.hasPrefix("word-") && !keep.contains($0))
+                            || $0 == "trial-reminder" || $0 == "trial-ends-tomorrow"
                     }
                     center.removePendingNotificationRequests(withIdentifiers: old)
                     for request in requests {
