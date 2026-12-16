@@ -609,7 +609,6 @@ struct TrialPaywall: View {
     @State private var canClose = false
     @State private var busy = false
     @State private var message: String?
-    @State private var showPlans = false
     @State private var showExit = false
     @State private var exitSeen = false
     @State private var shownAt = Date()
@@ -642,18 +641,7 @@ struct TrialPaywall: View {
 
             Spacer(minLength: 12)
 
-            Button {
-                Haptics.tap()
-                showPlans = true
-            } label: {
-                Text(tr("View other plans"))
-                    .font(.figtree(15, .medium))
-                    .foregroundStyle(Color.muted)
-                    .frame(height: 40)
-            }
-            .buttonStyle(PressStyle())
-            .padding(.bottom, 6)
-
+            // One plan only: the button buys the yearly plan of the offer, with its free days.
             ChunkyButton(title: main.map { $0.trialDays != nil ? tr("Try for %@", $0.zero) : tr("Subscribe") }
                                 ?? tr("Continue")) {
                 if let main { buy(main, paywall: "main") } else { onFinish() }
@@ -682,14 +670,6 @@ struct TrialPaywall: View {
             guard (try? await Task.sleep(nanoseconds: 8_000_000_000)) != nil else { return }
             withAnimation(.easeInOut(duration: 0.9)) { canClose = true }
         }
-        .sheet(isPresented: $showPlans) {
-            TrialPlansSheet(main: main) { quote in
-                showPlans = false
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { buy(quote, paywall: "plans") }
-            }
-            .presentationDetents([.medium, .large])
-            .presentationDragIndicator(.visible)
-        }
         .sheet(isPresented: $showExit) {
             if let discount {
                 ExitOfferSheet(offer: discount, base: main, busy: busy,
@@ -701,10 +681,6 @@ struct TrialPaywall: View {
                                    ])
                                    showExit = false
                                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { onFinish() }
-                               },
-                               onOther: {
-                                   showExit = false
-                                   DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { showPlans = true }
                                },
                                onRestore: restore)
                 .presentationDetents([.large])
@@ -786,78 +762,6 @@ struct TrialPaywall: View {
     }
 }
 
-// MARK: - The other plans
-
-private struct TrialPlansSheet: View {
-    let main: PlanQuote?
-    let choose: (PlanQuote) -> Void
-
-    @ObservedObject private var subscriptions = Subscriptions.shared
-    @State private var selected = 0
-
-    private var plans: [PlanQuote] {
-        let packages = subscriptions.main?.availablePackages ?? []
-        if packages.isEmpty { return main.map { [$0] } ?? [] }
-        // The yearly plan first.
-        return packages
-            .sorted { ($0.packageType == .annual ? 0 : 1) < ($1.packageType == .annual ? 0 : 1) }
-            .map { PlanQuote($0, trialEligible: subscriptions.trialEligible) }
-    }
-
-    var body: some View {
-        VStack(spacing: 14) {
-            Text(tr("Choose your plan"))
-                .font(.slab(26, .heavy))
-                .padding(.top, 28)
-            ForEach(Array(plans.enumerated()), id: \.offset) { index, plan in
-                Button {
-                    Haptics.select()
-                    withAnimation(.snappy) { selected = index }
-                } label: {
-                    HStack(spacing: 12) {
-                        VStack(alignment: .leading, spacing: 4) {
-                            if let days = plan.trialDays {
-                                Text(tr("%@ days free", "\(days)"))
-                                    .font(.figtree(12, .bold))
-                                    .foregroundStyle(Color.brandBlue)
-                                    .padding(.horizontal, 8)
-                                    .padding(.vertical, 3)
-                                    .background(Capsule().fill(Color.blueTint))
-                            }
-                            Text(plan.package?.planName ?? tr("Yearly"))
-                                .font(.figtree(17, .bold))
-                        }
-                        Spacer(minLength: 8)
-                        Text(tr("%@ per %@", plan.price, plan.periodName))
-                            .font(.figtree(15, .semibold))
-                        ChoiceMark(on: selected == index)
-                    }
-                    .foregroundStyle(Color.ink)
-                    .padding(.horizontal, 18)
-                    .frame(maxWidth: .infinity, minHeight: plan.trialDays == nil ? 62 : 76)
-                    .background(RoundedRectangle(cornerRadius: 18).fill(selected == index ? Color.blueTint.opacity(0.5) : Color.white))
-                    .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(selected == index ? Color.brandBlue : Color.line, lineWidth: 2))
-                }
-                .buttonStyle(PressStyle())
-            }
-            Spacer(minLength: 8)
-            let plan = plans.indices.contains(selected) ? plans[selected] : nil
-            PrimaryButton(title: plan?.trialDays == nil ? "Subscribe" : "Start my free trial",
-                          enabled: plan != nil) {
-                if let plan { choose(plan) }
-            }
-            Text(tr("No commitment. Cancel anytime."))
-                .font(.figtree(13))
-                .foregroundStyle(Color.muted)
-                .padding(.bottom, 8)
-        }
-        .padding(.horizontal, OnboardingLayout.side)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.cream.ignoresSafeArea())
-        .onAppear { Analytics.track("paywall_viewed", ["source": "onboarding", "paywall": "plans"]) }
-    }
-}
-
 // MARK: - "Welcome discount": the lower price, with Bovary and a gift
 
 struct ExitOfferSheet: View {
@@ -866,8 +770,6 @@ struct ExitOfferSheet: View {
     let busy: Bool
     let onAccept: () -> Void
     let onDecline: () -> Void
-    /// "Other": the other plans.
-    var onOther: () -> Void = {}
     var onRestore: () -> Void = {}
 
     private var percent: Int { base.map { offer.discount(against: $0) } ?? 0 }
@@ -876,7 +778,7 @@ struct ExitOfferSheet: View {
         WelcomeDiscount(price: offer.price, regular: base?.price, monthly: offer.monthly,
                         percent: percent, periodName: offer.periodName, busy: busy,
                         onAccept: onAccept, onClose: onDecline, restore: onRestore) {
-            Button(tr("Other"), action: onOther)
+            Link(tr("Privacy Policy"), destination: Links.privacy)
         }
         .onAppear { Haptics.page() }
     }

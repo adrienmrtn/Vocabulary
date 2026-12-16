@@ -64,15 +64,15 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.SheetValue
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -96,10 +96,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.semantics.role
-import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -118,7 +115,6 @@ import com.vikstudios.bovary.billing.OfferBusy
 import com.vikstudios.bovary.billing.OfferCloseButton
 import com.vikstudios.bovary.billing.OfferFooter
 import com.vikstudios.bovary.billing.OfferHeadline
-import com.vikstudios.bovary.billing.OfferLink
 import com.vikstudios.bovary.billing.OfferView
 import com.vikstudios.bovary.billing.PlanQuote
 import com.vikstudios.bovary.billing.Subscriptions
@@ -128,10 +124,8 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
-import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.PrimaryButton
-import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.hand
@@ -660,13 +654,11 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
     var canClose by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
-    var showPlans by remember { mutableStateOf(false) }
     var showExit by remember { mutableStateOf(false) }
     var exitSeen by remember { mutableStateOf(false) }
     var purchased by remember { mutableStateOf(false) }
     val shownAt = remember { System.currentTimeMillis() }
-    // Both sheets open at their full height, as the iOS ones do.
-    val plansSheet = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded))
+    // The sheet opens at its full height, as the iOS one does.
     val exitSheet = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded))
     // The lower price, shown once when leaving.
     val discount = PlanQuote.discount
@@ -766,13 +758,7 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
                         periodName = main?.periodName ?: tr("year"))
                 }
             }
-            Box(Modifier.fillMaxWidth().padding(bottom = 6.dp), contentAlignment = Alignment.Center) {
-                Box(Modifier.heightIn(min = 40.dp).clip(CircleShape).semantics { role = Role.Button }
-                    .pressable(haptic = true) { showPlans = true }.padding(horizontal = 14.dp),
-                    contentAlignment = Alignment.Center) {
-                    Text(tr("View other plans"), style = sans(15, FontWeight.Medium), color = Palette.muted)
-                }
-            }
+            // One plan only: the button buys the yearly plan of the offer, with its free days.
             ChunkyButton(main?.let { if (it.trialDays != null) tr("Try for %@", it.zero) else tr("Subscribe") }
                 ?: tr("Continue")) {
                 if (main != null) buy(main, "main") else onFinish()
@@ -783,16 +769,6 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
     }
     OfferAlert(message) { message = null }
 
-    if (showPlans) {
-        ModalBottomSheet(onDismissRequest = { showPlans = false }, sheetState = plansSheet, containerColor = Color.White) {
-            TrialPlansSheet(main) { quote ->
-                hide(plansSheet) {
-                    showPlans = false
-                    buy(quote, "plans")
-                }
-            }
-        }
-    }
     if (showExit && discount != null) {
         ModalBottomSheet(onDismissRequest = { showExit = false }, sheetState = exitSheet, containerColor = Color.White,
             shape = RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp)) {
@@ -806,73 +782,8 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
                         onFinish()
                     }
                 },
-                onOther = {
-                    hide(exitSheet) {
-                        showExit = false
-                        showPlans = true
-                    }
-                },
                 onRestore = ::restore)
         }
-    }
-}
-
-// The other plans
-
-@Composable
-private fun TrialPlansSheet(main: PlanQuote?, choose: (PlanQuote) -> Unit) {
-    val plans = PlanQuote.plans.ifEmpty { listOfNotNull(main) }
-    var selected by remember { mutableIntStateOf(0) }
-    LaunchedEffect(Unit) { Analytics.track("paywall_viewed", mapOf("source" to "onboarding", "paywall" to "plans")) }
-    Column(Modifier.fillMaxWidth().padding(horizontal = OnboardingLayout.side).navigationBarsPadding(),
-        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text(tr("Choose your plan"), style = slab(26, FontWeight.ExtraBold), color = Palette.ink, textAlign = TextAlign.Center,
-            modifier = Modifier.padding(top = 8.dp))
-        plans.forEachIndexed { index, plan ->
-            TrialPlanRow(plan, selected == index) {
-                Haptics.select()
-                selected = index
-            }
-        }
-        Spacer(Modifier.height(8.dp))
-        val plan = plans.getOrNull(selected)
-        PrimaryButton(if (plan?.trialDays == null) "Subscribe" else "Start my free trial", enabled = plan != null) {
-            if (plan != null) choose(plan)
-        }
-        Text(tr("No commitment. Cancel anytime."), style = sans(13), color = Palette.muted, textAlign = TextAlign.Center,
-            modifier = Modifier.padding(bottom = 8.dp))
-    }
-}
-
-@Composable
-private fun TrialPlanRow(plan: PlanQuote, on: Boolean, onClick: () -> Unit) {
-    val shape = RoundedCornerShape(18.dp)
-    val days = plan.trialDays
-    Row(
-        Modifier
-            .clip(shape)
-            .semantics(mergeDescendants = true) {
-                selected = on
-                role = Role.RadioButton
-            }
-            .fillMaxWidth()
-            .heightIn(min = if (days == null) 62.dp else 76.dp)
-            .background(if (on) Palette.blueTint.copy(alpha = 0.5f) else Color.White, shape)
-            .border(2.dp, if (on) Palette.brandBlue else Palette.line, shape)
-            .pressable(onClick = onClick)
-            .padding(horizontal = 18.dp, vertical = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            if (days != null) {
-                Text(tr("%@ days free", "$days"), style = sans(12, FontWeight.Bold), color = Palette.brandBlue,
-                    modifier = Modifier.clip(CircleShape).background(Palette.blueTint).padding(horizontal = 8.dp, vertical = 3.dp))
-            }
-            Text(plan.planName, style = sans(17, FontWeight.Bold), color = Palette.ink)
-        }
-        Text(tr("%@ per %@", plan.price, plan.periodName), style = sans(15, FontWeight.SemiBold), color = Palette.ink)
-        ChoiceMark(on)
     }
 }
 
@@ -885,15 +796,12 @@ private fun TrialExitSheet(
     busy: Boolean,
     onAccept: () -> Unit,
     onDecline: () -> Unit,
-    /** "Other": the other plans. */
-    onOther: () -> Unit,
     onRestore: () -> Unit,
 ) {
     LaunchedEffect(Unit) { Haptics.page() }
     WelcomeDiscount(price = offer.price, regular = base?.price, monthly = offer.monthly,
         percent = base?.let { offer.discount(it) } ?: 0, onAccept = onAccept, onClose = onDecline, onRestore = onRestore,
-        modifier = Modifier.navigationBarsPadding(), periodName = offer.periodName, busy = busy,
-        last = { OfferLink("Other", onOther) })
+        modifier = Modifier.navigationBarsPadding(), periodName = offer.periodName, busy = busy)
 }
 
 // Previews
@@ -914,5 +822,5 @@ private fun TrialTimelinePreview() {
 @Composable
 private fun TrialExitPreview() {
     TrialExitSheet(PlanQuote.previewDiscount, PlanQuote.previewMain, busy = false, onAccept = {}, onDecline = {},
-        onOther = {}, onRestore = {})
+        onRestore = {})
 }

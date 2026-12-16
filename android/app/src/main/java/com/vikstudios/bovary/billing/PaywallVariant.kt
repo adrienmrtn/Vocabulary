@@ -18,8 +18,8 @@ import kotlin.random.Random
  * Which version of the paywall this install sees, set from Supabase (table
  * `paywall_variants`) without an app update, as `PaywallVariant` on iOS.
  *
- * Each version names a RevenueCat offering for the paywall (its yearly plan is
- * the main offer, its other plans are under "other plans") and, maybe, the
+ * Each version names a RevenueCat offering for the paywall (the paywall sells
+ * its yearly plan only) and, maybe, the
  * offering of the lower price shown once the paywall is closed. Each install
  * draws its version once, by weight, among the versions whose weight is above
  * 0, and keeps it: a new weight only changes what the next installs draw. A

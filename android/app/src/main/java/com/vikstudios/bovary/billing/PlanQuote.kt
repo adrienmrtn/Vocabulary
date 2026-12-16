@@ -1,7 +1,6 @@
 package com.vikstudios.bovary.billing
 
 import com.revenuecat.purchases.Package
-import com.revenuecat.purchases.PackageType
 import com.vikstudios.bovary.data.tr
 
 /**
@@ -52,13 +51,5 @@ class PlanQuote private constructor(
         /** The lower price, offered once the main offer is closed. */
         val discount: PlanQuote?
             get() = Subscriptions.discount?.let { it.annual ?: it.availablePackages.firstOrNull() }?.let(::PlanQuote)
-
-        /** Every plan of the current offering, the yearly one first. */
-        val plans: List<PlanQuote>
-            get() {
-                val packages = Subscriptions.main?.availablePackages.orEmpty()
-                if (packages.isEmpty()) return listOfNotNull(main)
-                return packages.sortedBy { if (it.packageType == PackageType.ANNUAL) 0 else 1 }.map(::PlanQuote)
-            }
     }
 }
