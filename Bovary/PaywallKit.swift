@@ -154,26 +154,9 @@ struct OfferHeadline: View {
 }
 
 /// A line with a mint check disc, for the list of what Premium opens.
-struct OfferCheck: View {
-    let text: String
-
-    var body: some View {
-        HStack(spacing: 12) {
-            Image(systemName: "checkmark")
-                .font(.system(size: 13, weight: .heavy))
-                .foregroundStyle(Color.deepTeal)
-                .frame(width: 28, height: 28)
-                .background(Circle().fill(Color.blueTint))
-            Text(text)
-                .font(.figtree(17))
-                .foregroundStyle(Color.ink)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-    }
-}
-
-/// The lower price: Bovary with an open gift, the discount, what it opens,
-/// then "Only ~~19,99 €~~ 14,99 €/year" and the button.
+/// The lower price, as a gift ticket on mint: Bovary in her open box above a
+/// ticket that says "-25 %", then, past the perforation, "~~19,99 €~~
+/// 14,99 €/year", the price per month and how long the offer lasts.
 struct WelcomeDiscount<Last: View>: View {
     let price: String
     let regular: String?
@@ -188,17 +171,19 @@ struct WelcomeDiscount<Last: View>: View {
     let restore: () -> Void
     @ViewBuilder let last: () -> Last
 
-    private var title: String {
-        percent > 0 ? tr("Welcome discount: -%@%%!", "\(percent)") : tr("Welcome discount!")
+    /// "-25 %"; the price itself when there is nothing to compare it with.
+    private var headline: String {
+        percent > 0 ? tr("-%@%%", "\(percent)") : tr("%@/%@", price, periodName)
+    }
+
+    private var plan: String {
+        periodName == tr("year") ? tr("on the yearly plan") : tr("on your subscription")
     }
 
     private var priceLine: Text {
-        let only = Text(tr("Only") + " ")
-        let paid = Text(tr("%@/%@", price, periodName)).bold()
-        if let regular, percent > 0 {
-            return only + Text(regular).strikethrough().foregroundColor(Color.muted) + Text(" ") + paid
-        }
-        return only + paid
+        let paid = Text(price).font(.slab(26, .heavy)) + Text("/" + periodName).font(.figtree(17, .bold))
+        guard let regular else { return paid }
+        return Text(regular).font(.figtree(17)).strikethrough().foregroundColor(Color.muted) + Text(" ") + paid
     }
 
     var body: some View {
@@ -210,27 +195,15 @@ struct WelcomeDiscount<Last: View>: View {
             .padding(.top, 8)
 
             ScrollView {
-                VStack(spacing: 0) {
-                    Image("mascot_gift2")
+                VStack(spacing: -26) {
+                    Image("mascot_gift")
                         .resizable()
                         .scaledToFit()
-                        .frame(width: 190, height: 183)
+                        .frame(width: 200, height: 198)
                         .modifier(Pop(delay: 0.1))
                         .accessibilityHidden(true)
-                    Text(title)
-                        .font(.slab(29, .heavy))
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 14)
-                    VStack(alignment: .leading, spacing: 12) {
-                        OfferCheck(text: tr("Unlimited access to everything"))
-                        OfferCheck(text: tr("Reminders to help you learn"))
-                        if let monthly {
-                            OfferCheck(text: tr("Only %@/month, billed annually", monthly))
-                        }
-                    }
-                    .padding(.top, 20)
-                    .rise(0.2)
+                    ticket
+                        .rise(0.2)
                 }
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 8)
@@ -239,21 +212,91 @@ struct WelcomeDiscount<Last: View>: View {
             .scrollIndicators(.hidden)
             .frame(maxHeight: .infinity)
 
-            priceLine
-                .font(.figtree(17))
-                .foregroundColor(Color.ink)
-                .multilineTextAlignment(.center)
-                .padding(.bottom, 12)
-            ChunkyButton(title: tr("Continue"), enabled: !busy, action: onAccept)
+            ChunkyButton(title: tr("Use my gift"), fill: .deepTeal, shadow: Color(hex: 0x0A3436),
+                         enabled: !busy, action: onAccept)
             OfferFooter(restore: restore, last: last)
         }
         .padding(.horizontal, 20)
         .padding(.bottom, 8)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.white.ignoresSafeArea())
+        .background(Color.bMint.ignoresSafeArea())
         .foregroundStyle(Color.ink)
         .overlay {
             if busy { ProgressView().controlSize(.large) }
         }
+    }
+
+    private var ticket: some View {
+        VStack(spacing: 0) {
+            VStack(spacing: 4) {
+                Text(tr("Your welcome gift"))
+                    .font(.hand(24))
+                    .foregroundStyle(Color(hex: 0x187C72))
+                Text(headline)
+                    .font(.slab(percent > 0 ? 72 : 40, .heavy))
+                    .foregroundStyle(Color.deepTeal)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                Text(plan)
+                    .font(.figtree(16, .semibold))
+            }
+            .padding(.top, 34)
+            .padding(.horizontal, 20)
+            .padding(.bottom, 20)
+
+            TicketPerforation()
+
+            VStack(spacing: 6) {
+                if percent > 0 { priceLine }
+                if let monthly {
+                    Text(tr("That's %@ per month", monthly))
+                        .font(.figtree(14))
+                        .foregroundStyle(Color.muted)
+                }
+                Text(tr("Valid for 24 hours, one time only."))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+            }
+            .padding(.top, 14)
+            .padding(.horizontal, 20)
+            .padding(.bottom, 22)
+        }
+        .multilineTextAlignment(.center)
+        .fixedSize(horizontal: false, vertical: true)
+        .frame(maxWidth: .infinity)
+        .background(
+            RoundedRectangle(cornerRadius: 22)
+                .fill(Color.white)
+                .shadow(color: Color.deepTeal.opacity(0.12), radius: 12, y: 10)
+        )
+    }
+}
+
+/// The dashed line across the ticket, with a half circle bitten out of each side.
+private struct TicketPerforation: View {
+    private struct Dash: Shape {
+        func path(in rect: CGRect) -> Path {
+            var path = Path()
+            path.move(to: CGPoint(x: rect.minX, y: rect.midY))
+            path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
+            return path
+        }
+    }
+
+    var body: some View {
+        ZStack {
+            Dash()
+                .stroke(Color(hex: 0xB9DDD8), style: StrokeStyle(lineWidth: 2, dash: [6, 5]))
+                .frame(height: 2)
+                .padding(.horizontal, 22)
+            HStack {
+                Circle().fill(Color.bMint).frame(width: 24, height: 24)
+                Spacer()
+                Circle().fill(Color.bMint).frame(width: 24, height: 24)
+            }
+            .padding(.horizontal, -12)
+        }
+        .frame(height: 24)
+        .accessibilityHidden(true)
     }
 }
