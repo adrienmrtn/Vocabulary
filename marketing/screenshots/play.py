@@ -1,5 +1,5 @@
-"""Turns the App Store screenshots that render.js draws in fastlane/screenshots
-into Google Play phone screenshots, in fastlane/metadata/android/<locale>/
+"""Turns the screenshots that render.js draws in fastlane/screenshots, from
+`build.py --play`, into Google Play phone screenshots, in fastlane/metadata/android/<locale>/
 images/phoneScreenshots, where fastlane's upload_to_play_store looks for them.
 
 Google Play refuses an image more than twice as tall as it is wide. Each
@@ -10,8 +10,12 @@ The feature graphic, marketing/screenshots/featureGraphic.png (1024 x 500), is
 copied to images/featureGraphic.png of every language."""
 import pathlib
 import shutil
+import sys
 
 from PIL import Image
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from build import NOT_ON_ANDROID  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "fastlane" / "screenshots"
@@ -37,8 +41,9 @@ def background(image):
 
 missing = []
 for store, play in LOCALES.items():
-    # Google Play takes at most eight: the league one stays on the App Store only.
-    shots = [s for s in sorted((SOURCE / store).glob("*.png")) if "league" not in s.name][:8]
+    # Only what the Android app has (no levels, widget or league); Google Play takes at most eight.
+    shots = [s for s in sorted((SOURCE / store).glob("*.png"))
+             if s.stem.split("_", 1)[-1] not in NOT_ON_ANDROID][:8]
     if not shots:
         missing.append(store)
         continue

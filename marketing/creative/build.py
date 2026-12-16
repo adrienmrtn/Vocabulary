@@ -9,6 +9,10 @@ Connect wants. Apple's art safe areas (key artwork only inside them):
   search results  2168 x 1030 at x 836, y 765
 Everything outside is atmosphere: it may be cropped on some devices.
 
+Also the Google Play feature graphic (1024 x 500, drawn at full size), in no
+language: render.js saves it, and it is kept as
+marketing/screenshots/featureGraphic.png, which play.py sends to Google Play.
+
     python3 marketing/creative/build.py          every language
     python3 marketing/creative/build.py fr ja    these languages
 """
@@ -26,7 +30,7 @@ SERIF, SANS, HAND = shots.SERIF, shots.SANS, shots.HAND
 ICON = (shots.ASSETS / "AppIcon.appiconset" / "AppIcon.png").as_uri()
 
 # The canvases in CSS pixels (half the PNG), and their safe areas.
-SIZES = {"header": (1920, 823), "search": (1920, 1280)}
+SIZES = {"header": (1920, 823), "search": (1920, 1280), "feature": (1024, 500)}
 SAFE = {"header": (548.5, 246.5, 823, 330.5), "search": (418, 382.5, 1084, 515)}
 
 # One word from each of a dozen languages: the sky behind the mascot.
@@ -160,6 +164,22 @@ def assets(lang, v):
 {phone(shots.screen("expression", v), sx + 470, sy + 72, ph, -5)}
 {phone(shots.screen("quiz", v), sx + 662, sy + 38, ph + 30, 0)}
 {phone(shots.screen("topics", v), sx + 860, sy + 72, ph, 5)}"""
+    # Google Play feature graphic: the icon and the name on teal, Bovary among words of every language.
+    W, H = SIZES["feature"]
+    cx, ground = 760, H - 34
+    pages["feature_a"] = f"""<div style="position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 55%, #2DB3A4 0%, {TEAL} 48%, {DEEP} 100%)"></div>
+{sky(W, H, "rgba(255, 255, 255, 0.12)", seed=2, size=(22, 40))}
+<div dir="ltr" style="position: absolute; left: 86px; top: 0; bottom: 0; display: flex; align-items: center; gap: 26px">
+<img src="{ICON}" alt="" style="width: 148px; height: 148px; border-radius: 34px; box-shadow: 0 14px 30px rgba(1, 50, 52, 0.38)">
+<span style="font-family: 'Roboto Slab', serif; font-weight: 700; font-size: 82px; color: #FFFFFF">Bovary</span>
+</div>
+{shadow(cx, ground, 150, "rgba(0, 45, 47, 0.45)")}
+{art("hero", 330, cx, ground)}
+{chip("serendipity", cx - 160, 92, -6, 22)}
+{chip("éphémère", cx + 150, 70, 5, 22)}
+{chip("儚い", cx + 172, 250, -5, 22)}
+{chip("saudade", cx - 168, 382, 4, 20, "#FFFFFF", PINK)}
+{chip("Fernweh", cx + 176, 410, 3, 20, "#FFFFFF", "#7761F4")}"""
     return {k: (k.split("_")[0], body) for k, body in pages.items()}
 
 
