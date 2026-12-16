@@ -8,7 +8,7 @@
 // columns.
 //
 // Authentication: RevenueCat sends the Authorization header set in its
-// dashboard; it must be exactly "Bearer <REVENUECAT_WEBHOOK_SECRET>". Deployed
+// dashboard: "Bearer <REVENUECAT_WEBHOOK_SECRET>" (or the secret alone). Deployed
 // with verify_jwt = false (RevenueCat has no Supabase JWT).
 //
 // Idempotent: an event already received (same event.id) is ignored. Always 200
@@ -59,8 +59,20 @@ Deno.serve(async (req) => {
   if (!secret) {
     return json({ error: "webhook_secret_not_configured" }, 503);
   }
-  const auth = req.headers.get("authorization") ?? "";
-  if (!timingSafeEqual(auth, `Bearer ${secret}`)) {
+  // "Bearer <secret>", with any case for "Bearer", or the secret alone; the
+  // spaces around either are ignored (a copy and paste often adds some).
+  const auth = (req.headers.get("authorization") ?? "").trim();
+  const key = secret.trim();
+  const token = /^bearer\s+/i.test(auth) ? auth.replace(/^bearer\s+/i, "") : auth;
+  if (!timingSafeEqual(token, key)) {
+    // Lengths only, never a value: enough to see what is wrong.
+    console.warn(JSON.stringify({
+      unauthorised: true,
+      header_present: auth.length > 0,
+      bearer_prefix: /^bearer\s+/i.test(auth),
+      token_length: token.length,
+      secret_length: key.length,
+    }));
     return json({ error: "unauthorised" }, 401);
   }
 
