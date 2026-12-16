@@ -7,6 +7,11 @@ import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
+import com.vikstudios.bovary.ui.hand
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.draw.shadow
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -221,17 +226,6 @@ fun OfferHeadline(
     }
 }
 
-/** A line with a mint check disc, for the list of what Premium opens. [text] is already translated. */
-@Composable
-fun OfferCheck(text: String) {
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(28.dp).clip(CircleShape).background(Palette.blueTint), contentAlignment = Alignment.Center) {
-            Icon(Icons.Filled.Check, null, tint = Palette.deepTeal, modifier = Modifier.size(17.dp))
-        }
-        Text(text, style = sans(17), color = Palette.ink)
-    }
-}
-
 /** The spinner over an offer while a purchase or a restore is under way; it also takes every tap. */
 @Composable
 fun OfferBusy() {
@@ -251,9 +245,11 @@ fun OfferAlert(message: String?, onDismiss: () -> Unit) {
 }
 
 /**
- * The lower price: Bovary with an open gift, the discount, what it opens,
- * then "Only ~~19,99 €~~ 14,99 €/year" and the button. Prices are already
- * formatted; [last] replaces the privacy link of the footer.
+ * The lower price, as a gift ticket on mint (`WelcomeDiscount` on iOS): Bovary
+ * in her open box above a ticket that says "-25 %", then, past the
+ * perforation, "~~19,99 €~~ 14,99 €/year", the price per month and how long
+ * the offer lasts. Prices are already formatted; [last] replaces the privacy
+ * link of the footer.
  */
 @Composable
 fun WelcomeDiscount(
@@ -271,37 +267,68 @@ fun WelcomeDiscount(
     canClose: Boolean = true,
     last: (@Composable RowScope.() -> Unit)? = null,
 ) {
-    val title = if (percent > 0) tr("Welcome discount: -%@%%!", "$percent") else tr("Welcome discount!")
+    // "-25 %"; the price itself when there is nothing to compare it with.
+    val headline = if (percent > 0) tr("-%@%%", "$percent") else tr("%@/%@", price, periodName)
+    val plan = if (periodName == tr("year")) tr("on the yearly plan") else tr("on your subscription")
     val priceLine = buildAnnotatedString {
-        append(tr("Only") + " ")
-        if (regular != null && percent > 0) {
+        if (regular != null) {
             withStyle(SpanStyle(color = Palette.muted, textDecoration = TextDecoration.LineThrough)) { append(regular) }
             append(" ")
         }
-        withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(tr("%@/%@", price, periodName)) }
+        withStyle(slab(26, FontWeight.ExtraBold).toSpanStyle()) { append(price) }
+        withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append("/$periodName") }
     }
-    Box(modifier.fillMaxSize().background(Color.White)) {
+    Box(modifier.fillMaxSize().background(Palette.mint)) {
         Column(Modifier.fillMaxSize().padding(horizontal = 20.dp).padding(bottom = 8.dp)) {
             Row(Modifier.padding(top = 8.dp)) { OfferCloseButton(canClose, onClick = onClose) }
             Column(
                 Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 8.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy((-26).dp),
             ) {
-                Image(painterResource(R.drawable.mascot_gift2), contentDescription = null, contentScale = ContentScale.Fit,
-                    modifier = Modifier.size(190.dp, 183.dp).pop(0.1))
-                Text(title, style = slab(29, FontWeight.ExtraBold), color = Palette.ink, textAlign = TextAlign.Center,
-                    modifier = Modifier.padding(top = 14.dp))
-                Column(Modifier.padding(top = 20.dp).rise(0.2), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    OfferCheck(tr("Unlimited access to everything"))
-                    OfferCheck(tr("Reminders to help you learn"))
-                    if (monthly != null) OfferCheck(tr("Only %@/month, billed annually", monthly))
+                Image(painterResource(R.drawable.mascot_gift), contentDescription = null, contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(200.dp, 198.dp).pop(0.1))
+                Column(
+                    Modifier.fillMaxWidth().rise(0.2)
+                        .shadow(12.dp, RoundedCornerShape(22.dp), ambientColor = Palette.deepTeal, spotColor = Palette.deepTeal)
+                        .background(Color.White, RoundedCornerShape(22.dp)),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
+                    Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 34.dp, bottom = 20.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(tr("Your welcome gift"), style = hand(24), color = Color(0xFF187C72), textAlign = TextAlign.Center)
+                        BasicText(headline, maxLines = 1,
+                            style = slab(if (percent > 0) 72 else 40, FontWeight.ExtraBold).copy(color = Palette.deepTeal),
+                            autoSize = TextAutoSize.StepBased(minFontSize = 24.sp, maxFontSize = (if (percent > 0) 72 else 40).sp))
+                        Text(plan, style = sans(16, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)
+                    }
+                    TicketPerforation()
+                    Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 14.dp, bottom = 22.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        if (percent > 0) Text(priceLine, style = sans(17), color = Palette.ink, textAlign = TextAlign.Center)
+                        if (monthly != null) Text(tr("That's %@ per month", monthly), style = sans(14), color = Palette.muted,
+                            textAlign = TextAlign.Center)
+                        Text(tr("Valid for 24 hours, one time only."), style = sans(14), color = Palette.muted,
+                            textAlign = TextAlign.Center)
+                    }
                 }
             }
-            Text(priceLine, style = sans(17), color = Palette.ink, textAlign = TextAlign.Center,
-                modifier = Modifier.fillMaxWidth().padding(bottom = 12.dp))
-            ChunkyButton(tr("Continue"), enabled = !busy, onClick = onAccept)
+            ChunkyButton(tr("Use my gift"), fill = Palette.deepTeal, shadow = Color(0xFF0A3436), enabled = !busy,
+                onClick = onAccept)
             OfferFooter(onRestore, last = last)
         }
         if (busy) OfferBusy()
+    }
+}
+
+/** The dashed line across the ticket, with a half circle bitten out of each side. */
+@Composable
+private fun TicketPerforation() {
+    Canvas(Modifier.fillMaxWidth().height(24.dp).clearAndSetSemantics {}) {
+        val r = 12.dp.toPx()
+        drawCircle(Palette.mint, r, Offset(0f, size.height / 2))
+        drawCircle(Palette.mint, r, Offset(size.width, size.height / 2))
+        drawLine(Color(0xFFB9DDD8), Offset(22.dp.toPx(), size.height / 2), Offset(size.width - 22.dp.toPx(), size.height / 2),
+            strokeWidth = 2.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx())))
     }
 }
