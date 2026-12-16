@@ -308,23 +308,6 @@ struct YearPage: View {
     let next: () -> Void
     @State private var phase = 0
 
-    /// Where a score puts the member on the bar, from 0.04 to 0.96: about the
-    /// share of readers who score less. The steps come from the answers of the
-    /// first 106 members (Supabase, December 2026): median 14, 90th percentile
-    /// 21. Dividing by 36 left everyone in the left half, as the rare words of
-    /// the third round are rarely known. The same steps as TestResult on Android.
-    static func barPosition(score: Int) -> Double {
-        let steps: [(score: Int, fraction: Double)] = [(0, 0.04), (6, 0.12), (8, 0.25), (14, 0.5), (18, 0.75),
-                                                       (21, 0.88), (30, 0.96)]
-        guard score > steps[0].score else { return steps[0].fraction }
-        for i in 1..<steps.count where score <= steps[i].score {
-            let low = steps[i - 1], high = steps[i]
-            return low.fraction + (high.fraction - low.fraction) * Double(score - low.score)
-                / Double(high.score - low.score)
-        }
-        return steps[steps.count - 1].fraction
-    }
-
     private let weekly = WeeklyGoal.current
 
     private var total: Int { weekly * 52 }
@@ -1448,6 +1431,23 @@ struct ProfilePage: View {
     /// 0 beginner, 1 intermediate, 2 advanced. The score runs from 0 to 36.
     private var level: Int {
         known.score < 10 ? 0 : (known.score < 22 ? 1 : 2)
+    }
+
+    /// Where a score puts the member on the bar, from 0.04 to 0.96: about the
+    /// share of readers who score less. The steps come from the answers of the
+    /// first 106 members (Supabase, December 2026): median 14, 90th percentile
+    /// 21. Dividing by 36 left everyone in the left half, as the rare words of
+    /// the third round are rarely known. The same steps as TestResult on Android.
+    static func barPosition(score: Int) -> Double {
+        let steps: [(score: Int, fraction: Double)] = [(0, 0.04), (6, 0.12), (8, 0.25), (14, 0.5), (18, 0.75),
+                                                       (21, 0.88), (30, 0.96)]
+        guard score > steps[0].score else { return steps[0].fraction }
+        for i in 1..<steps.count where score <= steps[i].score {
+            let low = steps[i - 1], high = steps[i]
+            return low.fraction + (high.fraction - low.fraction) * Double(score - low.score)
+                / Double(high.score - low.score)
+        }
+        return steps[steps.count - 1].fraction
     }
 
     private let weekly = WeeklyGoal.current
