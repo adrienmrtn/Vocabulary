@@ -138,7 +138,10 @@ if created.any? && !DRY_RUN
   end
 end
 
-# Activation, and the free trials.
+# Activation, and the free trials. The regions version, when no plan was converted above.
+regions_version ||= service.convert_monetization_region_prices(
+  PACKAGE, AP::ConvertRegionPricesRequest.new(price: money("1.00", BASE_CURRENCY))
+).region_version&.version
 failures = []
 current = DRY_RUN ? plans : (service.get_monetization_subscription(PACKAGE, PRODUCT).base_plans || [])
 PLANS.each do |spec|
@@ -169,16 +172,17 @@ PLANS.each do |spec|
   plan_regions = (plan.regional_configs || []).map(&:region_code)
   unless offer
     phase = trial_model.phases.first
+    # A list left empty must be an empty list: nil breaks the request's JSON.
     offer = AP::SubscriptionOffer.new(
       package_name: PACKAGE, product_id: PRODUCT, base_plan_id: spec[:id], offer_id: trial_model.offer_id,
-      offer_tags: trial_model.offer_tags, targeting: trial_model.targeting,
+      targeting: trial_model.targeting, offer_tags: trial_model.offer_tags || [],
       phases: [AP::SubscriptionOfferPhase.new(
         recurrence_count: phase.recurrence_count, duration: phase.duration,
         regional_configs: (phase.regional_configs || []).select { |c| plan_regions.include?(c.region_code) },
-        other_regions_config: plan.other_regions_config ? phase.other_regions_config : nil
+        **(plan.other_regions_config && phase.other_regions_config ? { other_regions_config: phase.other_regions_config } : {})
       )],
       regional_configs: (trial_model.regional_configs || []).select { |c| plan_regions.include?(c.region_code) },
-      other_regions_config: plan.other_regions_config ? trial_model.other_regions_config : nil
+      **(plan.other_regions_config && trial_model.other_regions_config ? { other_regions_config: trial_model.other_regions_config } : {})
     )
     if DRY_RUN
       puts "   #{spec[:id]}: would get the offer #{offer.offer_id} (#{phase.duration} free)"
