@@ -2,14 +2,16 @@
 # the paywall versions (Supabase table paywall_variants) can sell on Android,
 # and activates them. RevenueCat already knows them as bovary_premium:<plan>.
 #
-#   annual-1999  19.99 EUR a year, no trial
-#   annual-2999  29.99 EUR a year, 3 days free for new subscribers
-#   annual-3999  39.99 EUR a year, 3 days free for new subscribers
-#   monthly       9.99 EUR a month
-#   weekly        6.99 EUR a week
+#   annual-1999  19.99 a year, no trial
+#   annual-2999  29.99 a year, 3 days free for new subscribers
+#   annual-3999  39.99 a year, 3 days free for new subscribers
+#   monthly       9.99 a month
+#   weekly        6.99 a week
 #
-# The prices of the other countries are Google's own conversion of the euro
-# price (the same one the Play Console proposes). The countries, the renewal
+# Like the plan "annual" (19.99 USD in the United States) and the App Store,
+# the price is the US one; the other countries get Google's own conversion of
+# it, the one the Play Console proposes (with each country's taxes). With
+# BASE_CURRENCY=EUR the amounts are taken as euros before tax instead. The countries, the renewal
 # settings and the free trial copy the existing plan "annual" and its offer.
 # A plan or offer that already exists is left as it is, only activated if it
 # is still a draft. With DRY_RUN=1 it only prints what it would create.
@@ -25,6 +27,7 @@ PRODUCT = "bovary_premium".freeze
 MODEL = "annual".freeze
 REGIONS_VERSION = "2022/02".freeze
 DRY_RUN = ENV["DRY_RUN"] == "1"
+BASE_CURRENCY = ENV.fetch("BASE_CURRENCY", "USD")
 
 PLANS = [
   { id: "annual-1999", period: "P1Y", price: "19.99", trial: false },
@@ -69,6 +72,10 @@ model = plans.find { |p| p.base_plan_id == MODEL } or abort "No plan #{MODEL} to
 regions = (model.regional_configs || []).map(&:region_code)
 puts "#{PRODUCT}: plans #{plans.map { |p| "#{p.base_plan_id} (#{p.state})" }.join(', ')}"
 puts "#{MODEL} is sold in #{regions.size} countries; renewal #{model.auto_renewing_base_plan_type.to_h.to_json}"
+%w[US FR DE GB].each do |region|
+  price = (model.regional_configs || []).find { |c| c.region_code == region }&.price
+  puts "   #{MODEL} in #{region}: #{show(price)}"
+end
 
 model_offers = service.list_monetization_subscription_base_plan_offers(PACKAGE, PRODUCT, MODEL).subscription_offers || []
 trial_model = model_offers.find do |offer|
@@ -83,7 +90,7 @@ PLANS.each do |spec|
   next if plans.any? { |p| p.base_plan_id == spec[:id] }
 
   converted = service.convert_monetization_region_prices(
-    PACKAGE, AP::ConvertRegionPricesRequest.new(price: money(spec[:price], "EUR"))
+    PACKAGE, AP::ConvertRegionPricesRequest.new(price: money(spec[:price], BASE_CURRENCY))
   )
   prices = converted.converted_region_prices || {}
   configs = regions.filter_map do |region|
@@ -111,9 +118,9 @@ PLANS.each do |spec|
       eur_price: other.eur_price, usd_price: other.usd_price, new_subscriber_availability: true
     )
   end
-  fr = configs.find { |c| c.region_code == "FR" }&.price
-  us = configs.find { |c| c.region_code == "US" }&.price
-  puts "   new plan #{spec[:id]}: #{spec[:period]}, #{configs.size} countries, FR #{show(fr)}, US #{show(us)}"
+  at = ->(region) { show(configs.find { |c| c.region_code == region }&.price) }
+  puts "   new plan #{spec[:id]}: #{spec[:period]}, #{configs.size} countries, " \
+       "US #{at['US']}, FR #{at['FR']}, DE #{at['DE']}, GB #{at['GB']}"
   created << plan
 end
 
