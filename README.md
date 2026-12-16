@@ -269,7 +269,7 @@ Which offerings the paywall uses is set in the Supabase table
 |---|---|
 | `id` | the version's name, recorded on the install and the events |
 | `weight` | its share of the new installs, relative to the other weights above 0 |
-| `offering` | the RevenueCat offering of the paywall: its yearly plan is the main offer, its other plans are under "other plans" |
+| `offering` | the RevenueCat offering of the paywall: the paywall sells its yearly plan only (its first plan when it has no yearly one) |
 | `discount_offering` | the RevenueCat offering of the lower price after closing; empty for none |
 
 Each install draws its version once, by weight, and keeps it: a new weight only
@@ -281,7 +281,10 @@ exist yet) shows the current offering there and is recorded as `default`.
 
 The offerings ready in RevenueCat:
 
-| Offering | Yearly plan (main offer) | Other plan |
+The paywall sells the yearly plan alone; the other plan is in the offering but
+not shown since the plan list was taken out of the paywall.
+
+| Offering | Yearly plan (sold) | Other plan (not shown) |
 |---|---|---|
 | `default` (current) | 19.99 with 3-day trial | monthly 9.99 |
 | `annual_1999` | 19.99, no trial | monthly 9.99 |
