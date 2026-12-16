@@ -59,11 +59,12 @@ Deno.serve(async (req) => {
   if (!secret) {
     return json({ error: "webhook_secret_not_configured" }, 503);
   }
-  // "Bearer <secret>", with any case for "Bearer", or the secret alone; the
-  // spaces around either are ignored (a copy and paste often adds some).
+  // "Bearer <secret>", with any case for "Bearer", or the secret alone. Every
+  // space and line break inside is ignored: a secret pasted over several
+  // lines keeps its line breaks in Supabase but has spaces in RevenueCat.
   const auth = (req.headers.get("authorization") ?? "").trim();
-  const key = secret.trim();
-  const token = /^bearer\s+/i.test(auth) ? auth.replace(/^bearer\s+/i, "") : auth;
+  const key = secret.replace(/\s+/g, "");
+  const token = (/^bearer\s+/i.test(auth) ? auth.replace(/^bearer\s+/i, "") : auth).replace(/\s+/g, "");
   if (!timingSafeEqual(token, key)) {
     // Never a value: lengths, where the two first differ, which kinds of
     // characters each holds and a short digest of each, enough to see what is wrong.
