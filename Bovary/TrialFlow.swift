@@ -443,27 +443,6 @@ struct TrialReminderPage: View {
     }
 }
 
-/// The notification the day before the trial ends, planned when the trial starts.
-enum TrialReminder {
-    static let identifier = "trial-ends-tomorrow"
-
-    static func schedule(days: Int) {
-        guard days > 1 else { return }
-        let center = UNUserNotificationCenter.current()
-        center.getNotificationSettings { settings in
-            guard settings.authorizationStatus == .authorized
-                    || settings.authorizationStatus == .provisional else { return }
-            let content = UNMutableNotificationContent()
-            content.title = tr("Your free trial ends tomorrow")
-            content.body = tr("Your Bovary subscription starts tomorrow. You can cancel anytime in your App Store settings.")
-            content.sound = .default
-            let seconds = TimeInterval(days - 1) * 24 * 3600
-            let trigger = UNTimeIntervalNotificationTrigger(timeInterval: seconds, repeats: false)
-            center.add(UNNotificationRequest(identifier: identifier, content: content, trigger: trigger))
-        }
-    }
-}
-
 // MARK: - 3 · How the trial works
 
 /// Three steps on a line: today everything unlocks, the reminder comes the day
@@ -609,7 +588,6 @@ private enum Checkout {
             Analytics.track("purchase_completed", result)
             Analytics.shared.flush()
             Haptics.success()
-            if let days = quote.trialDays { TrialReminder.schedule(days: days) }
         case .cancelled:
             Analytics.track("purchase_cancelled", result)
         case let .failed(reason):
