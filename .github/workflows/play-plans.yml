@@ -1,0 +1,40 @@
+name: Play subscription plans
+
+# Started by hand. Creates in Google Play the base plans of bovary_premium that
+# the paywall versions (Supabase table paywall_variants) can sell on Android:
+# annual-1999, annual-2999 and annual-3999 (the last two with a 3-day free
+# trial), monthly and weekly, then activates them (fastlane/play_plans.rb).
+# What already exists is kept. Untick "apply" to only see what it would do.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Create and activate the plans (unticked, only prints them)
+        type: boolean
+        default: true
+
+concurrency: play-plans
+
+jobs:
+  plans:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Create the plans
+        run: bundle exec ruby fastlane/play_plans.rb
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          DRY_RUN: ${{ inputs.apply && '0' || '1' }}
+      - name: What Google Play holds now
+        if: always()
+        continue-on-error: true
+        run: bundle exec ruby fastlane/play_status.rb
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
