@@ -91,17 +91,39 @@ final class Subscriptions: ObservableObject {
     /// The offerings of this install's version of the paywall (PaywallVariant,
     /// set from Supabase). A version with nothing to sell here falls back to the
     /// current offering and the offering "discount", as before the versions.
+    ///
+    /// A version whose offering is `current` lets RevenueCat choose: the
+    /// customer's current offering, which an Experiment or a Targeting rule of
+    /// the dashboard can change. It is recorded as `rc_` and the offering's
+    /// identifier.
     @MainActor
     private func choosePlans(in offerings: Offerings) async -> (main: Offering?, discount: Offering?) {
         let row = await PaywallVariant.resolve()
+        if let row, row.offering == PaywallVariant.currentOffering, let main = offerings.current,
+           !main.availablePackages.isEmpty {
+            let id = PaywallVariant.revenueCatID(main.identifier)
+            PaywallVariant.showing(id, assigned: row)
+            setAttribute(variant: id)
+            return (main, discount(for: main, in: offerings, otherwise: row.discountOffering))
+        }
         if let row, let main = offerings.offering(identifier: row.offering), !main.availablePackages.isEmpty {
             PaywallVariant.showing(row.id, assigned: row)
             setAttribute(variant: row.id)
-            return (main, row.discountOffering.flatMap { offerings.offering(identifier: $0) })
+            return (main, discount(for: main, in: offerings, otherwise: row.discountOffering))
         }
         PaywallVariant.showing(PaywallVariant.defaultID, assigned: row)
         setAttribute(variant: PaywallVariant.defaultID)
-        return (offerings.current, offerings.offering(identifier: Self.discountOffering))
+        return (offerings.current, offerings.current.flatMap { discount(for: $0, in: offerings, otherwise: Self.discountOffering) }
+            ?? offerings.offering(identifier: Self.discountOffering))
+    }
+
+    /// The lower price that goes with an offering: the one its metadata names
+    /// in RevenueCat (`"discount_offering": "discount_1999"`, or `"none"` for
+    /// no lower price), else `fallback`.
+    private func discount(for main: Offering, in offerings: Offerings, otherwise fallback: String?) -> Offering? {
+        let named = (main.metadata[PaywallVariant.discountKey] as? String) ?? fallback
+        guard let named, !named.isEmpty, named != PaywallVariant.noDiscount else { return nil }
+        return offerings.offering(identifier: named)
     }
 
     /// RevenueCat keeps the version on the customer, for its own charts.

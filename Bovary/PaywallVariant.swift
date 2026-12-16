@@ -10,6 +10,12 @@ import Foundation
 /// 0, and keeps it: a new weight only changes what the next installs draw. A
 /// version deleted from the table sends its installs to a new draw.
 ///
+/// A version whose offering is `current` hands the choice to RevenueCat: the
+/// paywall shows the customer's current offering, so an Experiment (A/B/C
+/// test of prices, with or without trial) or a Targeting rule set in the
+/// RevenueCat dashboard decides, with no app update. The lower price is then
+/// the offering named by the metadata `discount_offering` of that offering.
+///
 /// Without any version (no weight above 0, or Supabase never reached), the
 /// paywall shows RevenueCat's current offering and the offering "discount".
 ///
@@ -29,6 +35,21 @@ enum PaywallVariant {
 
     /// The name recorded when the paywall shows the current offering.
     static let defaultID = "default"
+
+    /// The offering of a version that lets RevenueCat choose (Experiments,
+    /// Targeting): the customer's current offering.
+    static let currentOffering = "current"
+    /// The key of an offering's metadata, in RevenueCat, that names its lower price.
+    static let discountKey = "discount_offering"
+    /// That metadata's value for no lower price.
+    static let noDiscount = "none"
+
+    /// The name recorded for an offering RevenueCat chose: `rc_` and its
+    /// identifier, in the letters the database keeps.
+    static func revenueCatID(_ offering: String) -> String {
+        let letters = offering.lowercased().map { ($0.isASCII && ($0.isLetter || $0.isNumber)) || $0 == "_" ? $0 : "_" }
+        return String(("rc_" + String(letters)).prefix(40))
+    }
 
     private static let assignedKey = "paywallVariant"
     private static let reportedKey = "paywallVariantReported"
