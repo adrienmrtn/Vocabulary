@@ -13,6 +13,11 @@ Where the texts come from:
 
     python3 marketing/screenshots/build.py          every language
     python3 marketing/screenshots/build.py fr ja    only these
+    python3 marketing/screenshots/build.py --play   the Google Play set
+
+The Google Play set (play.py turns it into the Play screenshots) leaves out
+what the Android app does not have: the levels, the widget, the league, and
+the league and medals of the statistics screen.
 """
 import html
 import json
@@ -40,6 +45,9 @@ RTL = {"ar", "he"}
 
 # The screenshots, in their App Store order.
 SHOTS = ["brand", "guess", "stories", "games", "levels", "widget", "streak", "league", "topics"]
+# Not in the Android app: never on Google Play.
+NOT_ON_ANDROID = {"levels", "widget", "league"}
+PLAY_SHOTS = [s for s in SHOTS if s not in NOT_ON_ANDROID]
 
 # The people of the weekly league; the fourth is the reader.
 NAMES = {
@@ -363,8 +371,13 @@ def scene(inner, rtl, side, key, h, ring="#10302F", shadow="rgba(1, 85, 89, 0.20
 {mascot(key, h, mx, flip)}"""
 
 
-def screen(name, values):
-    return fill((HERE / "screens" / f"{name}.html").read_text(), values)
+def screen(name, values, android=False):
+    text = (HERE / "screens" / f"{name}.html").read_text()
+    if android:
+        # The statistics of the Android app have no league and no medals.
+        text = "\n".join(line for line in text.splitlines()
+                         if not any(key in line for key in ("{{league}}", "{{tier_name}}", "{{medals}}", "{{m1}}")))
+    return fill(text, values)
 
 
 def field(words, color):
@@ -419,7 +432,7 @@ def home_screen(v):
 </div>"""
 
 
-def boards(lang, v):
+def boards(lang, v, play=False):
     t, rtl = lang.texts, lang.code in RTL
     if lang.code == "fr":
         t = {k: nobreak(x) for k, x in t.items()}
@@ -459,12 +472,14 @@ def boards(lang, v):
                        + header(t["widget"], t["widget_hand"], "#FFFFFF", "#7FE0D3", MINT)
                        + scene(home_screen(v), rtl, "R", "point", 236, ring="#0B2424", shadow="rgba(0, 0, 0, 0.35)"))
     pages["streak"] = (plain("#FFFFFF") + header(t["streak"], t["streak_hand"], DEEP, TEAL, PINK)
-                       + scene(screen("stats", v), rtl, "L", "flame", 238))
+                       + scene(screen("stats", v, android=play), rtl, "L", "flame", 238))
     pages["league"] = (plain(MINT) + header(t["league"], v["league_hand"], DEEP, TEAL, PINK)
                        + scene(screen("league", v), rtl, "R", "trophy", 250))
     pages["topics"] = (plain(TEAL) + field(v["field"], "rgba(255, 255, 255, 0.12)")
                        + header(t["topics"], v["topics_hand"], "#FFFFFF", "#FFFFFF", MINT)
                        + scene(screen("topics", v), rtl, "L", "globe", 176, ring=DEEP, shadow="rgba(0, 50, 52, 0.35)"))
+    if play:
+        pages = {name: pages[name] for name in PLAY_SHOTS}
     return pages
 
 
@@ -513,14 +528,15 @@ body {{ margin: 0 }}
 
 
 def main():
-    wanted = sys.argv[1:] or list(LOCALES)
+    play = "--play" in sys.argv
+    wanted = [a for a in sys.argv[1:] if a != "--play"] or list(LOCALES)
     for code in wanted:
         lang = Language(code)
         values = collect(lang)
         folder = OUT / code
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
-        for index, (name, body) in enumerate(boards(lang, values).items(), 1):
+        for index, (name, body) in enumerate(boards(lang, values, play).items(), 1):
             (folder / f"{index:02}_{name}.html").write_text(page(code, body))
         print(code, "->", LOCALES[code], "|", values["quiz_lemma"], "|", values["expr"], "|", values["game_lemma"],
               "|", values["gap_o2"])

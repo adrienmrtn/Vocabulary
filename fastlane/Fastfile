@@ -106,13 +106,19 @@ platform :android do
 
   desc "Send the Play listing of every language: screenshots from play.py and, unless SEND_METADATA is false, the texts"
   lane :play_listing do
+    # supply needs a release on the track it reads, even with no bundle: the
+    # newest one of the internal track (it may hold several drafts).
+    newest = google_play_track_version_codes(
+      package_name: "com.vikstudios.bovary",
+      json_key_data: ENV.fetch("PLAY_SERVICE_ACCOUNT_JSON"),
+      track: "internal"
+    ).max
     upload_to_play_store(
       package_name: "com.vikstudios.bovary",
       json_key_data: ENV.fetch("PLAY_SERVICE_ACCOUNT_JSON"),
       metadata_path: "./fastlane/metadata/android",
-      # supply needs a release on the track it reads, even with no bundle: the
-      # internal track, which must hold exactly one release.
       track: "internal",
+      version_code: newest,
       # The listing only: no bundle, no changelogs; the feature graphic is sent.
       skip_upload_apk: true,
       skip_upload_aab: true,
