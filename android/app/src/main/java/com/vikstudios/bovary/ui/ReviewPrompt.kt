@@ -10,15 +10,18 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlin.coroutines.resume
 
 /**
- * Google Play's own rating prompt, twice at most, as on iOS, and never on first
- * launch or during onboarding: once after three days of use, once more after a
- * week of use and at least a week later. Play decides whether it is shown at all.
+ * Google Play's own rating prompt, as on iOS: once in the onboarding, on the
+ * page that says why Bovary was made, then twice at most from the tabs, once
+ * after three days of use and once more after a week of use and at least a
+ * week later. Play decides whether it is shown at all.
  */
 object ReviewPrompt {
     /** 0: never asked. 1: asked after three days of use. 2: asked again after a week. */
     private const val STAGE_KEY = "reviewStage"
     /** When the first request was made, in milliseconds since 1970. */
     private const val FIRST_KEY = "reviewFirstAsk"
+    /** Whether the onboarding already asked. */
+    private const val ONBOARDING_KEY = "reviewOnboardingAsked"
 
     /** Whether to ask now. Pure, for the tests. */
     fun shouldAsk(stage: Int, activeDays: Int, now: Long, firstAsk: Long): Boolean =
@@ -33,6 +36,18 @@ object ReviewPrompt {
         if (stage == 0) Prefs.putLong(FIRST_KEY, now)
         Prefs.putInt(STAGE_KEY, stage + 1)
         Analytics.track("rating_prompt_requested", mapOf("screen" to Analytics.currentScreen, "stage" to stage + 1))
+        launch(activity)
+    }
+
+    /** Once, on the onboarding page that says why Bovary was made. */
+    suspend fun askInOnboarding(activity: Activity) {
+        if (Prefs.bool(ONBOARDING_KEY, false)) return
+        Prefs.putBool(ONBOARDING_KEY, true)
+        Analytics.track("rating_prompt_requested", mapOf("screen" to Analytics.currentScreen, "stage" to 0))
+        launch(activity)
+    }
+
+    private suspend fun launch(activity: Activity) {
         val manager = ReviewManagerFactory.create(activity)
         val info = suspendCancellableCoroutine<com.google.android.play.core.review.ReviewInfo?> { continuation ->
             manager.requestReviewFlow().addOnCompleteListener { task ->

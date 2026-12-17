@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 
 // The onboarding pages that play an animation of their own. `OnboardingView`
@@ -1785,6 +1786,9 @@ struct BenefitsPage: View {
 struct ManifestoPage: View {
     let next: () -> Void
     @State private var phase = 0
+    @Environment(\.requestReview) private var requestReview
+    /// Whether the onboarding already asked for a rating.
+    @AppStorage("reviewOnboardingAsked") private var reviewAsked = false
 
     private let lead: Bool
     private let statement: String
@@ -1900,6 +1904,13 @@ struct ManifestoPage: View {
             guard await pause(1.2) else { return }
             if phase < 2 { Haptics.success() }
             withAnimation(.spring(response: 0.55, dampingFraction: 0.85)) { phase = 2 }
+            // The page that says why Bovary was made: the moment to ask for a rating, once.
+            // Never in the screenshots CI takes.
+            guard !lead, !reviewAsked, UserDefaults.standard.string(forKey: "screenshotScreen") == nil,
+                  await pause(0.8) else { return }
+            reviewAsked = true
+            Analytics.track("rating_prompt_requested", ["screen": "onboarding", "stage": 0])
+            requestReview()
         }
     }
 }
