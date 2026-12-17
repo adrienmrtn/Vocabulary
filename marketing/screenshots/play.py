@@ -7,7 +7,9 @@ Google Play refuses an image more than twice as tall as it is wide. Each
 is and both sides are filled with its own background colour.
 
 The feature graphic, marketing/screenshots/featureGraphic.png (1024 x 500), is
-copied to images/featureGraphic.png of every language."""
+copied to images/featureGraphic.png of every language, and the app icon
+(Bovary/Assets.xcassets/AppIcon.appiconset/AppIcon.png, the launcher icon
+too), at 512 x 512, to images/icon.png: the listing's icon."""
 import pathlib
 import shutil
 import sys
@@ -21,6 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "fastlane" / "screenshots"
 TARGET = ROOT / "fastlane" / "metadata" / "android"
 FEATURE = pathlib.Path(__file__).resolve().parent / "featureGraphic.png"
+ICON = ROOT / "Bovary" / "Assets.xcassets" / "AppIcon.appiconset" / "AppIcon.png"
 
 # App Store Connect locale -> Google Play locale (the folders of fastlane/metadata/android)
 LOCALES = {
@@ -39,6 +42,8 @@ def background(image):
     return tuple(sorted(pixel[k] for pixel in edge)[len(edge) // 2] for k in range(3))
 
 
+icon = Image.open(ICON).convert("RGB").resize((512, 512), Image.LANCZOS)
+
 missing = []
 for store, play in LOCALES.items():
     # Only what the Android app has (no levels, widget or league); Google Play takes at most eight.
@@ -51,6 +56,7 @@ for store, play in LOCALES.items():
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
     shutil.copyfile(FEATURE, out.parent / "featureGraphic.png")
+    icon.save(out.parent / "icon.png", optimize=True)
     for number, shot in enumerate(shots, 1):
         image = Image.open(shot).convert("RGB")
         width, height = image.size
