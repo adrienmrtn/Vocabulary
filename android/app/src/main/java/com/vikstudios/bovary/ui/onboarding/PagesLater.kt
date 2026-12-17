@@ -125,6 +125,7 @@ import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.ReviewPrompt
 import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
@@ -1122,6 +1123,7 @@ internal fun ManifestoPage(part: Int, next: () -> Unit) {
         }
     }
     var phase by remember(part) { mutableIntStateOf(0) }
+    val activity = LocalContext.current.findActivity()
     LaunchedEffect(part) {
         delay(400)
         phase = maxOf(phase, 1)
@@ -1129,6 +1131,11 @@ internal fun ManifestoPage(part: Int, next: () -> Unit) {
         delay(1200)
         if (phase < 2) Haptics.success()
         phase = 2
+        // The page that says why Bovary was made: the moment to ask for a rating, once.
+        if (!lead) {
+            delay(800)
+            activity?.let { ReviewPrompt.askInOnboarding(it) }
+        }
     }
     Box(Modifier.fillMaxSize().tapAnywhere { if (phase < 2) phase = 2 }) {
         Column(Modifier.fillMaxSize().padding(start = OnboardingLayout.side + 4.dp, end = OnboardingLayout.side + 4.dp,

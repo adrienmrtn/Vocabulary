@@ -375,7 +375,7 @@ appstore).
 | `account_sign_in_started`, `account_connected`, `account_failed`, `account_sign_in_cancelled`, `account_skipped`, `account_signed_out`, `account_deleted` | `account_deleted`: Delete account or Delete my data, once the server has erased it | `provider` (apple, google; none for an anonymous member), `error` |
 | `acquisition_source` | the answer to "How did you hear about Bovary?" (onboarding, after the gender) | `source` (instagram, facebook, tiktok, youtube, store, google, word_of_mouth, press, other), `answer` |
 | `tracking_permission` | the answer to Apple's tracking prompt, asked right after that question (iOS) | `status` (authorized, denied, restricted, not_determined) |
-| `rating_prompt_requested`, `rating_prompt_result` | Apple's rating prompt, asked on arriving in the app and once more after a few days | `screen` (main), `stage` (1 or 2), `shown` |
+| `rating_prompt_requested`, `rating_prompt_result` | Apple's rating prompt: once in the onboarding (the page on why Bovary was made, `stage` 0, no result recorded), then after three days of use and once more after a week | `screen` (onboarding or main), `stage` (0, 1 or 2), `shown` |
 
 The install description carries `platform` (`ios`), at the top level and in
 `device`. The Android app sends the same events, with the same names and

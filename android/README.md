@@ -81,9 +81,9 @@ never counted twice. Differences with iOS:
   only here. `restore_started/finished` are also sent from Settings
   (`source: settings`); the offer's other sources are `topic` and
   `locked_topic` (no `banner`).
-- The rating prompt is Google Play's, asked from the tabs, not in the
-  onboarding: `rating_prompt_result` carries `available` and `completed`, since
-  Play never says whether it was shown. The onboarding has no rating page.
+- The rating prompt is Google Play's, asked once in the onboarding (the page on
+  why Bovary was made, `stage` 0) and then from the tabs: `rating_prompt_result`
+  carries `available` and `completed`, since Play never says whether it was shown.
 - No `widgets`, `widget_color`, `icon_character` or `icon_background`, and no
   `widget_color_changed`, `widgets_changed`, `icon_style_changed` or
   `app_icon_applied`: the Android app has no widget and keeps a single app icon.
