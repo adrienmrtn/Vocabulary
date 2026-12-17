@@ -105,7 +105,8 @@ differs:
   `bovary://login-callback` when Play services cannot show the account sheet).
 - No Home Screen widget and no alternate app icons: switching launcher icons
   needs activity aliases, which restarts the app and removes the member's
-  shortcuts on many launchers. The launcher icon is Emma on blue.
+  shortcuts on many launchers. The launcher icon is the iOS app icon (Bovary,
+  the ink drop, on mint); play.py also sends it as the Play listing icon.
 - The notifications page of the onboarding only asks for the permission
   (Android 13 and later) with "Not now"; the system is asked once, and
   Profile → Reminders explains how to turn notifications on afterwards. Word
