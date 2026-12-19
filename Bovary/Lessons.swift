@@ -29,7 +29,7 @@ struct Lesson: Identifiable, Decodable, Hashable {
 
 /// One passage of a lesson: what one tap on the button brings.
 /// `type` says which fields are read: image, question, text, title, word,
-/// split, quote, quiz or mould.
+/// split, rows, quote, quiz or mould.
 struct LessonStep: Decodable {
     let type: String
     var text: String?
@@ -43,12 +43,19 @@ struct LessonStep: Decodable {
     var meta: String?
     var quote: String?
     var parts: [String]?
+    var rows: [LessonRow]?
     var heading: String?
     var options: [String]?
     var answer: Int?
     var right: String?
     var wrong: String?
     var topics: [LessonTopic]?
+}
+
+/// One line of a "rows" passage: a term and, facing it, what it means.
+struct LessonRow: Decodable {
+    let left: String
+    let right: String
 }
 
 /// A subject to try a figure of speech on, and the sentences it gives.
@@ -116,11 +123,18 @@ enum LessonProgress {
     }
 }
 
-/// The lessons' texts carry **bold** and *italics*: set here in the app's fonts.
+/// The lessons' texts carry **bold**, *italics* and ==highlighted== words: set
+/// here in the app's fonts, the highlight as a stroke of yellow marker.
 enum LessonText {
     static func styled(_ source: String, size: CGFloat, strong: Color? = nil) -> AttributedString {
         let options = AttributedString.MarkdownParsingOptions(interpretedSyntax: .inlineOnlyPreservingWhitespace)
-        var text = (try? AttributedString(markdown: source, options: options)) ?? AttributedString(source)
+        // The parser knows no highlight: it travels through it as a link of our own.
+        let marked = source.replacingOccurrences(of: "==(.+?)==", with: "[$1](hl://mark)", options: .regularExpression)
+        var text = (try? AttributedString(markdown: marked, options: options)) ?? AttributedString(source)
+        var highlighted: [Range<AttributedString.Index>] = []
+        for run in text.runs where run.link?.scheme == "hl" {
+            highlighted.append(run.range)
+        }
         var bold: [Range<AttributedString.Index>] = []
         var italic: [Range<AttributedString.Index>] = []
         for run in text.runs {
@@ -138,6 +152,10 @@ enum LessonText {
         }
         for range in italic {
             text[range].font = Font.figtree(size).italic()
+        }
+        for range in highlighted {
+            text[range].link = nil
+            text[range].backgroundColor = Color(hex: 0xFFE08A)
         }
         return text
     }
@@ -341,6 +359,13 @@ struct LessonView: View {
                     }
                     .scrollIndicators(.hidden)
                     .overlay(alignment: .bottom) { footer(reader) }
+                    .onAppear {
+                        // CI screenshots can open the lesson further down: -screenshotLessonStep 9
+                        guard openAll, let step = UserDefaults.standard.string(forKey: "screenshotLessonStep") else { return }
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                            reader.scrollTo("step\(step)", anchor: .top)
+                        }
+                    }
                 }
             }
         }
@@ -451,6 +476,7 @@ struct LessonView: View {
         case "title": titleBlock(step)
         case "word": wordBlock(step)
         case "split": splitBlock(step)
+        case "rows": rowsBlock(step)
         case "quote": quoteBlock(step)
         case "quiz": quizBlock(step, index: index)
         case "mould": mouldBlock(step, index: index)
@@ -514,6 +540,12 @@ struct LessonView: View {
 
     private func wordBlock(_ step: LessonStep) -> some View {
         VStack(alignment: .leading, spacing: 8) {
+            if let kicker = step.kicker {
+                Text(kicker)
+                    .font(.figtree(12, .bold))
+                    .kerning(0.8)
+                    .foregroundStyle(Color.deepTeal)
+            }
             if let text = step.text { prose(text) }
             Text(step.word ?? "")
                 .font(.slab(46))
@@ -533,6 +565,35 @@ struct LessonView: View {
     private func splitBlock(_ step: LessonStep) -> some View {
         VStack(alignment: .leading, spacing: 14) {
             LessonSplit(parts: step.parts ?? [], still: reduceMotion || openAll)
+            if let text = step.text { prose(text) }
+        }
+    }
+
+    /// Stacked lines, a term on the left and its gloss on the right: the stages
+    /// of a word's journey, or the pieces it is made of.
+    private func rowsBlock(_ step: LessonStep) -> some View {
+        let rows = step.rows ?? []
+        let grounds: [Color] = [.bMint, Color(hex: 0xFFE3F1)]
+        let inks: [Color] = [.deepTeal, Color(hex: 0x8A1552)]
+        return VStack(alignment: .leading, spacing: 14) {
+            VStack(spacing: 8) {
+                ForEach(rows.indices, id: \.self) { index in
+                    HStack(alignment: .firstTextBaseline, spacing: 12) {
+                        Text(rows[index].left)
+                            .font(.slab(19))
+                            .foregroundStyle(inks[index % 2])
+                        Spacer(minLength: 8)
+                        Text(rows[index].right)
+                            .font(.figtree(13, .medium))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.trailing)
+                    }
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 12)
+                    .background(grounds[index % 2], in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .accessibilityElement(children: .combine)
+                }
+            }
             if let text = step.text { prose(text) }
         }
     }

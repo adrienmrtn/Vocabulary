@@ -1,0 +1,661 @@
+[
+  {
+    "id": "lincoln-gettysburg",
+    "format": "THE SENTENCE",
+    "format_note": "one sentence, taken apart piece by piece",
+    "title": "Of the people, by the people, for the people",
+    "who": "Abraham Lincoln",
+    "when": "19 November 1863",
+    "where": "Gettysburg, Pennsylvania",
+    "original": "English",
+    "rights": "Public domain",
+    "angle": "The star speaker talked for two hours and is forgotten. Lincoln talked for two minutes. What stayed is three words that change inside one phrase.",
+    "device": "Tricolon: three parallel members of the same length. Here only the preposition moves (of / by / for).",
+    "facts": [
+      [
+        "Battle of Gettysburg, 1 to 3 July 1863; about 50,000 killed, wounded and missing on both sides.",
+        "US National Park Service"
+      ],
+      [
+        "The speech was given at the dedication of the Soldiers' National Cemetery, 19 November 1863.",
+        "Library of Congress"
+      ],
+      [
+        "Edward Everett, the main orator of the day, spoke first, for about two hours.",
+        "Library of Congress"
+      ],
+      [
+        "Lincoln spoke for about two minutes: ten sentences, around 270 words (the count varies between the five manuscript copies).",
+        "Library of Congress"
+      ],
+      [
+        "The next day Everett wrote to him that he wished he had come as near the central idea in two hours as Lincoln did in two minutes.",
+        "Everett to Lincoln, 20 Nov. 1863"
+      ],
+      [
+        "The photograph of the crowd is one of the very few that show Lincoln at Gettysburg; he was identified in it in 1952.",
+        "US National Archives"
+      ]
+    ],
+    "quote": "…that government of the people, by the people, for the people, shall not perish from the earth.",
+    "beats": [
+      "Photograph of the crowd. Where is the president?",
+      "The place: a cemetery, four months after the battle.",
+      "The star is Everett: two hours. Lincoln is asked for 'a few remarks'.",
+      "Portrait of Lincoln, taken eleven days earlier.",
+      "Two minutes, ten sentences. The last one ends like this:",
+      "The quote, original then translation.",
+      "The three members stacked, one per line; the word that changes is marked.",
+      "Name the device. Why three and not two or four.",
+      "Everett's letter: two hours against two minutes.",
+      "LOCAL: an echo of the formula, or a famous triple, in the reader's own culture.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Crowd at Gettysburg, 19 Nov. 1863",
+        "Library of Congress / Wikimedia Commons, public domain"
+      ],
+      [
+        "Lincoln by Alexander Gardner, 8 Nov. 1863",
+        "Wikimedia Commons, public domain"
+      ]
+    ],
+    "local": [
+      "The translation of the quote (use the established one if the language has it).",
+      "The name of the device in that language's school tradition.",
+      "The echo: French has it in its 1958 Constitution; Spanish has no such echo and uses a popular triple instead."
+    ],
+    "avoid": [
+      "The legend that it was written on an envelope on the train.",
+      "Quoting the whole address: one sentence only."
+    ]
+  },
+  {
+    "id": "truth-akron",
+    "format": "THE CLAIM",
+    "format_note": "a surprising claim first, the story proves it",
+    "title": "Ain't I a woman?",
+    "who": "Sojourner Truth",
+    "when": "29 May 1851",
+    "where": "Akron, Ohio",
+    "original": "English",
+    "rights": "Public domain",
+    "angle": "Her most famous sentence was very probably never spoken. It appears twelve years later, under someone else's pen, and that version is the one the world kept.",
+    "device": "Rhetorical question used as a refrain: asked after each argument, it makes the room answer yes in silence.",
+    "facts": [
+      [
+        "Women's Rights Convention, Akron, Ohio, 28 and 29 May 1851.",
+        "US National Park Service"
+      ],
+      [
+        "Born enslaved around 1797 in Ulster County, New York, as Isabella Baumfree; first language Dutch; left her owner in 1826; took the name Sojourner Truth in 1843.",
+        "US National Park Service"
+      ],
+      [
+        "She could neither read nor write; the speech was improvised.",
+        "Sojourner Truth Project"
+      ],
+      [
+        "First account: Marius Robinson, who was present, in the Anti-Slavery Bugle, 21 June 1851. The famous question is not in it.",
+        "Library of Congress, Chronicling America"
+      ],
+      [
+        "Second account: Frances Dana Gage, in the Independent, 23 April 1863. It adds the refrain, four times, and a Southern dialect Truth did not have.",
+        "Sojourner Truth Project"
+      ]
+    ],
+    "quote": "I have as much muscle as any man, and can do as much work as any man. (Robinson, 1851)\nAnd ar'n't I a woman? (Gage, 1863)",
+    "beats": [
+      "Portrait. The title, in English.",
+      "The claim, stated flat: her most famous sentence, she very probably never said.",
+      "The room: ministers explain that women are too weak to vote.",
+      "Who she is: born enslaved in the North, cannot read, improvises.",
+      "1851: what the journalist in the room printed. Quote.",
+      "1863: twelve years later, another version, with a refrain.",
+      "The dialect that gives the rewrite away.",
+      "Name the device and say what it does to a room.",
+      "Which version won, and why a refrain travels further than an argument."
+    ],
+    "images": [
+      [
+        "Sojourner Truth, studio portrait, about 1870",
+        "Wikimedia Commons, public domain"
+      ]
+    ],
+    "local": [
+      "The translation of both quotes; the English refrain stays visible.",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Presenting the 1863 text as her words.",
+      "Imitating the dialect in translation."
+    ]
+  },
+  {
+    "id": "cicero-catiline",
+    "format": "THE PAINTING",
+    "format_note": "one picture, a closer look at each tap",
+    "title": "Quo usque tandem, Catilina…",
+    "who": "Cicero",
+    "when": "8 November 63 BC",
+    "where": "Temple of Jupiter Stator, Rome",
+    "original": "Latin",
+    "rights": "Public domain",
+    "angle": "A man sits alone on a bench while the whole Senate leans away from him. The speech is made to the senators, yet every sentence is thrown at that one man.",
+    "device": "Apostrophe: turning away from the audience to address one person directly, by name.",
+    "facts": [
+      [
+        "Cicero was consul in 63 BC; Catiline, a senator, was plotting to seize power.",
+        "Sallust, The War with Catiline"
+      ],
+      [
+        "The day before, two conspirators had come to Cicero's house at dawn to kill him and were turned away.",
+        "Cicero, In Catilinam I, 9-10"
+      ],
+      [
+        "The Senate met in the temple of Jupiter Stator, not in the Senate house; Catiline came and sat down.",
+        "Cicero, In Catilinam I, 11"
+      ],
+      [
+        "The senators left the benches around him empty.",
+        "Cicero, In Catilinam I, 16"
+      ],
+      [
+        "Catiline left Rome that night; he died in battle near Pistoria in January 62 BC.",
+        "Sallust, The War with Catiline"
+      ],
+      [
+        "The fresco is by Cesare Maccari, finished in 1888, in Palazzo Madama, seat of the Italian Senate. It shows Cicero as an old man; he was 43.",
+        "Senato della Repubblica"
+      ]
+    ],
+    "quote": "Quo usque tandem abutere, Catilina, patientia nostra?",
+    "beats": [
+      "The whole fresco. Who is being spoken about?",
+      "ZOOM: the man alone on the right, head down.",
+      "ZOOM: the empty benches around him.",
+      "ZOOM: the orator's open hand. He is not looking at the Senate.",
+      "The first sentence, in Latin, then translated.",
+      "Name the device: the name 'Catilina' sits in the middle of the sentence.",
+      "What happened that night.",
+      "What the painter changed: the age, the room.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Cesare Maccari, Cicero Denounces Catiline, 1888",
+        "Palazzo Madama, Rome / Wikimedia Commons, public domain"
+      ]
+    ],
+    "local": [
+      "The translation of the Latin (each language has a classic one).",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Saying the scene took place in the Senate house."
+    ]
+  },
+  {
+    "id": "hugo-misere",
+    "format": "THE HINGE",
+    "format_note": "everything turns on one small word: 'but'",
+    "title": "Détruire la misère",
+    "who": "Victor Hugo",
+    "when": "9 July 1849",
+    "where": "Legislative Assembly, Paris",
+    "original": "French",
+    "rights": "Public domain",
+    "angle": "Hugo sits with the conservatives. He starts by agreeing with them, and one 'but' later he has asked for something none of them wants to vote.",
+    "device": "Concession, then antithesis: grant the opponent a point (suffering cannot be abolished), then set a near-synonym against it (misery can be destroyed).",
+    "facts": [
+      [
+        "Hugo was elected to the Assembly in 1848 and re-elected in May 1849 on the conservative list.",
+        "Assemblée nationale, biography of Hugo"
+      ],
+      [
+        "The debate was on Armand de Melun's proposal to prepare laws on public assistance.",
+        "Assemblée nationale, session of 9 July 1849"
+      ],
+      [
+        "Paris had been through a cholera epidemic in the spring of 1849.",
+        "Assemblée nationale / historical record"
+      ],
+      [
+        "In the speech he describes families in the Paris slums sleeping in heaps of rags, and a man of letters who died of hunger.",
+        "Text of the speech, Le Moniteur universel"
+      ],
+      [
+        "The speech was interrupted by protests from his own side of the chamber.",
+        "Le Moniteur universel, 10 July 1849"
+      ],
+      [
+        "Les Misérables was published thirteen years later, in 1862.",
+        "Bibliothèque nationale de France"
+      ]
+    ],
+    "quote": "Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ; mais je suis de ceux qui pensent et qui affirment qu'on peut détruire la misère.",
+    "beats": [
+      "Portrait of Hugo around 1849: a deputy, not yet the exile.",
+      "The room: who he sits with, what is being debated.",
+      "First half of the sentence: he agrees. Suffering is a law of this world.",
+      "The hinge: 'mais'.",
+      "Second half: misery can be destroyed. Show the two halves side by side.",
+      "The two pairs: suffering / misery, abolish / destroy. Why near-synonyms hit harder than opposites.",
+      "What he had seen: the slums, the man of letters dead of hunger.",
+      "The room's reaction.",
+      "Thirteen years later: the novel with the same word in its title.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Victor Hugo, portrait from around 1849-1853",
+        "Maison de Victor Hugo, Paris Musées, open access"
+      ],
+      [
+        "The chamber of the Assembly at the Palais Bourbon, 19th-century print",
+        "Bibliothèque nationale de France, Gallica, public domain"
+      ]
+    ],
+    "local": [
+      "French keeps the original; other languages translate the sentence and keep 'misère' visible.",
+      "The name of the two devices (concession, antithesis).",
+      "The title of Les Misérables as it is known in that language."
+    ],
+    "avoid": [
+      "Presenting Hugo as already a man of the left in 1849.",
+      "Quoting long passages: one sentence carries the lesson."
+    ]
+  },
+  {
+    "id": "danton-audace",
+    "format": "THE DAY",
+    "format_note": "one day, told in order; the sentence comes at the end",
+    "title": "De l'audace, encore de l'audace, toujours de l'audace",
+    "who": "Georges Danton",
+    "when": "2 September 1792",
+    "where": "Legislative Assembly, Paris",
+    "original": "French",
+    "rights": "Public domain",
+    "angle": "The enemy is a few days' march from Paris and the alarm bell is about to ring. Danton says the same noun three times, and only the little word in front of it grows.",
+    "device": "Gradation by repetition: the noun stays, the adverb climbs (some, more, always).",
+    "facts": [
+      [
+        "Prussian and Austrian armies had crossed the border; Longwy fell on 23 August 1792 and Verdun surrendered on 2 September.",
+        "Standard histories of the Revolution; Archives parlementaires"
+      ],
+      [
+        "Danton had been Minister of Justice since 10 August 1792.",
+        "Assemblée nationale, biography of Danton"
+      ],
+      [
+        "The sentence closes a short speech asking the Assembly to back the mobilisation of Paris.",
+        "Le Moniteur universel, September 1792"
+      ],
+      [
+        "French troops stopped the Prussian advance at Valmy on 20 September 1792.",
+        "Standard histories of the Revolution"
+      ],
+      [
+        "The September massacres in the Paris prisons began the same day, 2 September.",
+        "Standard histories of the Revolution"
+      ],
+      [
+        "Danton was guillotined on 5 April 1794.",
+        "Assemblée nationale, biography of Danton"
+      ],
+      [
+        "His statue at the carrefour de l'Odéon in Paris (1891) carries the sentence on its base.",
+        "Ville de Paris"
+      ]
+    ],
+    "quote": "Le tocsin qu'on va sonner n'est point un signal d'alarme, c'est la charge sur les ennemis de la patrie. Pour les vaincre, messieurs, il nous faut de l'audace, encore de l'audace, toujours de l'audace, et la France est sauvée.",
+    "beats": [
+      "Portrait of Danton. The date.",
+      "The news of the morning: Verdun is about to fall, the road to Paris is open.",
+      "The city: volunteers enrolling, the alarm bell ready.",
+      "Danton at the tribune. He renames the bell: not an alarm, a charge.",
+      "The sentence.",
+      "The three members stacked. The noun does not move; mark the word in front.",
+      "Name the device. Read it without 'encore' and 'toujours' to hear what is lost.",
+      "Eighteen days later: Valmy.",
+      "The dark side of the same day, in one sober passage.",
+      "The statue and its inscription. One closing line."
+    ],
+    "images": [
+      [
+        "Portrait of Danton, about 1790",
+        "Musée Carnavalet, Paris Musées, open access"
+      ],
+      [
+        "Statue of Danton, carrefour de l'Odéon, Paris",
+        "Wikimedia Commons, check the licence of the photograph"
+      ]
+    ],
+    "local": [
+      "The translation of the sentence, keeping one noun repeated three times.",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Leaving out the massacres that began that day.",
+      "Inventing hours of the day: the sources give the order of events, not a timetable."
+    ]
+  },
+  {
+    "id": "elizabeth-tilbury",
+    "format": "THE OBJECTION",
+    "format_note": "the speaker says aloud what the audience is thinking, then answers it",
+    "title": "The heart and stomach of a king",
+    "who": "Elizabeth I",
+    "when": "9 August 1588 (old calendar)",
+    "where": "Tilbury, Essex",
+    "original": "English",
+    "rights": "Public domain",
+    "angle": "Every soldier in front of her is thinking the same thing: she is a woman. She says it before they can, and builds her strongest sentence on it.",
+    "device": "Prolepsis: raising the objection yourself, in your own words, so that you choose how it is answered.",
+    "facts": [
+      [
+        "The Spanish Armada entered the Channel at the end of July 1588 and was scattered off Gravelines; an invasion by the Duke of Parma's army from Flanders was still feared.",
+        "Royal Museums Greenwich"
+      ],
+      [
+        "The English land army was camped at Tilbury, on the Thames, under the Earl of Leicester.",
+        "Royal Museums Greenwich"
+      ],
+      [
+        "The queen was 54 and had reigned for almost thirty years.",
+        "Royal Museums Greenwich"
+      ],
+      [
+        "The text we read comes from a letter by Leonel Sharp, a chaplain who was at Tilbury, written about 1623 and printed in 1654.",
+        "British Library"
+      ],
+      [
+        "That she wore armour that day is a later tradition; no account from 1588 says so.",
+        "British Library"
+      ]
+    ],
+    "quote": "I know I have the body but of a weak and feeble woman; but I have the heart and stomach of a king, and of a king of England too.",
+    "beats": [
+      "The Armada Portrait: a hand on the globe, ships in the windows behind.",
+      "The threat: a fleet scattered, an army still waiting across the water.",
+      "The camp at Tilbury. She comes in person, among the soldiers.",
+      "What every man there is thinking.",
+      "She says it first: 'the body but of a weak and feeble woman'.",
+      "The answer, built on the same sentence: body against heart, woman against king.",
+      "Name the device. What would have happened had she not mentioned it.",
+      "How the text reached us: a letter, thirty-five years later.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "The Armada Portrait of Elizabeth I, about 1588",
+        "Royal Museums Greenwich / Wikimedia Commons, public domain"
+      ]
+    ],
+    "local": [
+      "The translation; explain that 'stomach' meant courage.",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Stating the armour as fact.",
+      "Saying the Armada had not yet been fought: it had, eleven days earlier."
+    ]
+  },
+  {
+    "id": "douglass-fourth",
+    "format": "THE SMALL WORD",
+    "format_note": "follow one pronoun through the speech",
+    "title": "What to the slave is the Fourth of July?",
+    "who": "Frederick Douglass",
+    "when": "5 July 1852",
+    "where": "Corinthian Hall, Rochester, New York",
+    "original": "English",
+    "rights": "Public domain",
+    "angle": "He is invited to celebrate the national holiday. He accepts, speaks a day late, and never once says 'our'. The whole speech sits in the distance between 'your' and 'mine'.",
+    "device": "Antithesis carried by pronouns: you / I, yours / mine. The grammar draws the line the speech is about.",
+    "facts": [
+      [
+        "Douglass was born enslaved in Maryland around 1818 and escaped in 1838.",
+        "US National Park Service"
+      ],
+      [
+        "He was invited by the Rochester Ladies' Anti-Slavery Society and spoke on 5 July, not on the 4th.",
+        "University of Rochester, Frederick Douglass Project"
+      ],
+      [
+        "About five to six hundred people were in the hall.",
+        "University of Rochester, Frederick Douglass Project"
+      ],
+      [
+        "He opens by praising the men who signed the Declaration of Independence.",
+        "Text of the speech, 1852 pamphlet"
+      ],
+      [
+        "The speech was printed as a pamphlet the same year.",
+        "Library of Congress"
+      ],
+      [
+        "Slavery was abolished in the United States in 1865, thirteen years later.",
+        "US National Archives"
+      ]
+    ],
+    "quote": "This Fourth of July is yours, not mine. You may rejoice, I must mourn.",
+    "beats": [
+      "Portrait of Douglass at about the age he was that day.",
+      "The invitation: a holiday speech, the kind everyone knows.",
+      "Who he is: enslaved until twenty, free for fourteen years.",
+      "The opening goes as expected: praise for the founders. But listen to the pronoun: 'your fathers'.",
+      "The turn: the question of the title.",
+      "The quote. Two short sentences, each cut in two by a comma.",
+      "Stack the pairs: yours / mine, rejoice / mourn, may / must.",
+      "Name the device. He never says 'our'.",
+      "One day late: why the 5th.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Frederick Douglass, daguerreotype by Samuel J. Miller, 1847-1852",
+        "Art Institute of Chicago, public domain"
+      ]
+    ],
+    "local": [
+      "The translation; languages that drop subject pronouns must find another way to keep 'you / I' audible.",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Saying the audience was hostile: it was an abolitionist society.",
+      "Long quotations: the speech is very long, two sentences are enough."
+    ]
+  },
+  {
+    "id": "jaures-jeunesse",
+    "format": "THE DEFINITION",
+    "format_note": "one word defined again and again, each line adding a side",
+    "title": "Le courage, c'est…",
+    "who": "Jean Jaurès",
+    "when": "30 July 1903",
+    "where": "Lycée of Albi, France",
+    "original": "French",
+    "rights": "Public domain",
+    "angle": "A prize-giving in a provincial school, the dullest genre there is. The former teacher of the house uses it to define one word, starting every sentence the same way.",
+    "device": "Anaphora: the same words open each sentence. Here it turns a speech into a definition that keeps growing.",
+    "facts": [
+      [
+        "Jaurès taught philosophy at the lycée of Albi from 1881 to 1883.",
+        "Assemblée nationale, biography of Jaurès"
+      ],
+      [
+        "In 1903 he was a deputy for the Tarn and vice-president of the Chamber.",
+        "Assemblée nationale, biography of Jaurès"
+      ],
+      [
+        "The speech was given at the school's prize-giving on 30 July 1903.",
+        "Fondation Jean-Jaurès"
+      ],
+      [
+        "The passage on courage comes at the end; most of its sentences begin with 'Le courage, c'est'.",
+        "Text of the speech"
+      ],
+      [
+        "He was shot dead in Paris on 31 July 1914, eleven years and a day later, three days before France entered the war.",
+        "Assemblée nationale, biography of Jaurès"
+      ]
+    ],
+    "quote": "Le courage, c'est de chercher la vérité et de la dire ; c'est de ne pas subir la loi du mensonge triomphant qui passe.\nLe courage, c'est d'aller à l'idéal et de comprendre le réel.",
+    "beats": [
+      "Photograph of Jaurès. The setting: a school hall in July.",
+      "The genre: prizes, parents, a speech nobody expects to remember.",
+      "He was a teacher here twenty years before.",
+      "The last minutes. One word, and the sentence that will open every line.",
+      "Three or four of the definitions, one per line, the opening words aligned.",
+      "Name the device. What repetition does: the listener starts the sentence with him.",
+      "The line that is quoted most (ideal / real).",
+      "Eleven years later, to the day but one.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Jean Jaurès photographed by Nadar, 1904",
+        "Wikimedia Commons / Gallica, public domain"
+      ]
+    ],
+    "local": [
+      "The translation of the chosen lines, keeping the same opening words on each.",
+      "The name of the device.",
+      "Optional: a well-known anaphora from that language's own orators."
+    ],
+    "avoid": [
+      "Turning the end into a prophecy of his death.",
+      "Quoting more than four of the definitions."
+    ]
+  },
+  {
+    "id": "joseph-surrender",
+    "format": "THE MAP",
+    "format_note": "a route followed on a map; the words come where the line stops",
+    "title": "I will fight no more forever",
+    "who": "Chief Joseph (Hinmatóowyalahtq̓it)",
+    "when": "5 October 1877",
+    "where": "Bear Paw Mountains, Montana Territory",
+    "original": "Nez Perce, known only in English",
+    "rights": "Public domain",
+    "angle": "After a retreat of more than a thousand miles, stopped a short ride from the border, a man speaks in sentences of five or six words. Nothing links them. That is the whole art of it.",
+    "device": "Parataxis: short sentences set side by side with no 'because', no 'and so'. The listener makes the links.",
+    "facts": [
+      [
+        "In 1877 the US Army ordered the Nez Perce bands of the Wallowa valley, in Oregon, onto a reservation in Idaho.",
+        "US National Park Service, Nez Perce National Historical Park"
+      ],
+      [
+        "About 750 people, most of them not warriors, retreated for nearly four months over roughly 1,170 miles (1,900 km).",
+        "US National Park Service"
+      ],
+      [
+        "They were stopped in the Bear Paw Mountains, about 40 miles (65 km) from the Canadian border.",
+        "US National Park Service"
+      ],
+      [
+        "Joseph surrendered to Colonel Nelson Miles and General Oliver Howard on 5 October 1877.",
+        "US National Park Service"
+      ],
+      [
+        "The words were taken down in English by Lieutenant Charles Erskine Scott Wood, through an interpreter; how close they are to what was said is debated.",
+        "US National Park Service; historians of the Nez Perce War"
+      ]
+    ],
+    "quote": "It is cold, and we have no blankets. The little children are freezing to death.\nHear me, my chiefs! I am tired; my heart is sick and sad. From where the sun now stands, I will fight no more forever.",
+    "beats": [
+      "A map: the starting valley, a dotted line beginning to move.",
+      "Why they left.",
+      "The line grows: mountains, four months, a thousand miles.",
+      "The line stops. The border is just above it on the map.",
+      "Photograph of Joseph.",
+      "The first sentences: cold, blankets, children. Count the words in each.",
+      "Name the device. Try adding 'because' between two of them and hear it weaken.",
+      "The last sentence.",
+      "How the words reached us: an interpreter, an officer's notebook.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Chief Joseph, photograph by Edward S. Curtis, 1903",
+        "Library of Congress, public domain"
+      ],
+      [
+        "Map of the 1877 retreat",
+        "to be drawn for the app, from the US National Park Service map"
+      ]
+    ],
+    "local": [
+      "The translation, keeping the sentences as short as in English.",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Presenting the English text as a word-for-word record.",
+      "The word 'tribe' used loosely: name the Nez Perce (Nimiipuu)."
+    ]
+  },
+  {
+    "id": "antony-caesar",
+    "format": "THE REPLAY",
+    "format_note": "the same sentence heard several times, its meaning sliding each time",
+    "title": "Brutus is an honourable man",
+    "who": "Mark Antony, written by William Shakespeare",
+    "when": "First performed 1599",
+    "where": "Julius Caesar, act 3, scene 2",
+    "original": "English",
+    "rights": "Public domain",
+    "angle": "Antony has promised not to say a word against the murderers. He keeps his promise to the letter: he only praises them, with the same sentence, until the crowd wants their blood.",
+    "device": "Antiphrasis: saying the opposite of what you mean. Here repetition does the work, since the sentence never changes and the evidence around it does.",
+    "facts": [
+      [
+        "This is theatre: the words are Shakespeare's, written about 1599 and first printed in 1623.",
+        "Folger Shakespeare Library"
+      ],
+      [
+        "The real Antony did give Caesar's funeral speech in March 44 BC; its text is lost.",
+        "Plutarch, Life of Antony; Appian, Civil Wars"
+      ],
+      [
+        "Shakespeare's source was Plutarch, in Thomas North's English translation of 1579.",
+        "Folger Shakespeare Library"
+      ],
+      [
+        "In the play, Brutus lets Antony speak on condition that he does not blame the conspirators.",
+        "Julius Caesar, act 3, scene 1"
+      ],
+      [
+        "Brutus speaks first, in prose, and wins the crowd; Antony follows, in verse, and turns it.",
+        "Julius Caesar, act 3, scene 2"
+      ]
+    ],
+    "quote": "Friends, Romans, countrymen, lend me your ears;\nI come to bury Caesar, not to praise him.\n[…]\nBut Brutus says he was ambitious;\nAnd Brutus is an honourable man.",
+    "beats": [
+      "A painting of the murder. Say at once that this lesson is about a play.",
+      "The rule Antony has been given: not a word against Brutus.",
+      "The first line. He lowers expectations: 'not to praise him'.",
+      "First time: 'Brutus is an honourable man'. It sounds sincere.",
+      "A fact about Caesar that does not fit. Then the sentence again.",
+      "Another fact. The sentence again. Show the same line each time, the marking a little heavier.",
+      "By the last time the crowd hears the opposite.",
+      "Name the device. He has kept his promise word for word.",
+      "What is history and what is Shakespeare.",
+      "One closing line."
+    ],
+    "images": [
+      [
+        "Vincenzo Camuccini, The Death of Julius Caesar, 1804-1805",
+        "Galleria Nazionale d'Arte Moderna, Rome / Wikimedia Commons, public domain"
+      ]
+    ],
+    "local": [
+      "The translation: use the classic one of that language when it is in the public domain.",
+      "The name of the device."
+    ],
+    "avoid": [
+      "Presenting the lines as the historical speech.",
+      "Counting how many times the sentence returns: editions differ on the wording of each return."
+    ]
+  }
+]
