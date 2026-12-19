@@ -73,7 +73,7 @@ jobs:
           NAME=lessonread_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonread
           NAME=lessonend_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend
           NAME=lessonmark_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonStep 5
-          NAME=lessonvideo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonStep 9
+          NAME=lessonquiz_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonStep 9
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
           NAME=trialopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES
           NAME=trialreminder_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialreminder
