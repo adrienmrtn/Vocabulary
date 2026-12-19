@@ -6,7 +6,7 @@
   each language writes on its own and what to avoid. Each language then writes
   its lesson natively from the plan.
 - `words_fr.json`: word lessons written directly in French, one per word, as a
-  list of passages (image, word, text, quote, rows). `==text==` is highlighted,
+  list of passages (image, word, text, quote). `==text==` is highlighted,
   `**text**` is bold, `*text*` is italic. Words are not shared between languages.
 
 Lessons read straight through: no questions or exercises in the flow.
