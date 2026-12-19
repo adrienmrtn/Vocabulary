@@ -68,6 +68,7 @@ jobs:
           NAME=story_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen story
           NAME=storyend_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen storyend
           NAME=expression_en shoot -screenshotTab 0 -screenshotScreen expression
+          NAME=words_fr shoot -screenshotTab 0 -appLanguage fr
           NAME=lesson_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lesson
           NAME=lessonread_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonread
           NAME=lessonend_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend
