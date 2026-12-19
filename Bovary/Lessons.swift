@@ -1,4 +1,5 @@
 import SwiftUI
+import WebKit
 
 // The lessons, new in 1.0.4: a word or a great speech told with pictures.
 // In the feed a lesson is a picture from edge to edge, its title written on
@@ -29,7 +30,7 @@ struct Lesson: Identifiable, Decodable, Hashable {
 
 /// One passage of a lesson: what one tap on the button brings.
 /// `type` says which fields are read: image, question, text, title, word,
-/// split, quote, quiz or mould.
+/// split, quote, quiz, mould or video.
 struct LessonStep: Decodable {
     let type: String
     var text: String?
@@ -49,6 +50,9 @@ struct LessonStep: Decodable {
     var right: String?
     var wrong: String?
     var topics: [LessonTopic]?
+    /// A YouTube video's identifier, and the second to start from.
+    var video: String?
+    var start: Int?
 }
 
 /// A subject to try a figure of speech on, and the sentences it gives.
@@ -116,11 +120,18 @@ enum LessonProgress {
     }
 }
 
-/// The lessons' texts carry **bold** and *italics*: set here in the app's fonts.
+/// The lessons' texts carry **bold**, *italics* and ==highlighted== words: set
+/// here in the app's fonts, the highlight as a stroke of yellow marker.
 enum LessonText {
     static func styled(_ source: String, size: CGFloat, strong: Color? = nil) -> AttributedString {
         let options = AttributedString.MarkdownParsingOptions(interpretedSyntax: .inlineOnlyPreservingWhitespace)
-        var text = (try? AttributedString(markdown: source, options: options)) ?? AttributedString(source)
+        // The parser knows no highlight: it travels through it as a link of our own.
+        let marked = source.replacingOccurrences(of: "==(.+?)==", with: "[$1](hl://mark)", options: .regularExpression)
+        var text = (try? AttributedString(markdown: marked, options: options)) ?? AttributedString(source)
+        var highlighted: [Range<AttributedString.Index>] = []
+        for run in text.runs where run.link?.scheme == "hl" {
+            highlighted.append(run.range)
+        }
         var bold: [Range<AttributedString.Index>] = []
         var italic: [Range<AttributedString.Index>] = []
         for run in text.runs {
@@ -138,6 +149,10 @@ enum LessonText {
         }
         for range in italic {
             text[range].font = Font.figtree(size).italic()
+        }
+        for range in highlighted {
+            text[range].link = nil
+            text[range].backgroundColor = Color(hex: 0xFFE08A)
         }
         return text
     }
@@ -341,6 +356,13 @@ struct LessonView: View {
                     }
                     .scrollIndicators(.hidden)
                     .overlay(alignment: .bottom) { footer(reader) }
+                    .onAppear {
+                        // CI screenshots can open the lesson further down: -screenshotLessonStep 9
+                        guard openAll, let step = UserDefaults.standard.string(forKey: "screenshotLessonStep") else { return }
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                            reader.scrollTo("step\(step)", anchor: .top)
+                        }
+                    }
                 }
             }
         }
@@ -454,6 +476,7 @@ struct LessonView: View {
         case "quote": quoteBlock(step)
         case "quiz": quizBlock(step, index: index)
         case "mould": mouldBlock(step, index: index)
+        case "video": LessonVideo(id: step.video ?? "", start: step.start ?? 0, caption: step.caption, lesson: lesson.id)
         default: paragraph(step)
         }
     }
@@ -694,4 +717,85 @@ private struct LessonSplit: View {
             }
         }
     }
+}
+
+/// A passage on film, for the speeches that were filmed. It is an extra: the
+/// lesson reads whole without it. Until it is tapped it is only a still with
+/// a play button; then YouTube's own player takes its place and plays in the
+/// page.
+private struct LessonVideo: View {
+    let id: String
+    let start: Int
+    let caption: String?
+    let lesson: String
+    @State private var playing = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ZStack {
+                Color.ink
+                if playing {
+                    YouTubePlayer(id: id, start: start)
+                } else {
+                    AsyncImage(url: URL(string: "https://i.ytimg.com/vi/\(id)/hqdefault.jpg")) { image in
+                        image.resizable().scaledToFill()
+                    } placeholder: {
+                        Color.ink
+                    }
+                    .opacity(0.75)
+                    Image(systemName: "play.fill")
+                        .font(.system(size: 22, weight: .bold))
+                        .foregroundStyle(.white)
+                        .frame(width: 68, height: 48)
+                        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Color(hex: 0xFF0000)))
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .aspectRatio(16.0 / 9.0, contentMode: .fit)
+            .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .contentShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .onTapGesture {
+                guard !playing else { return }
+                Haptics.tap()
+                Analytics.track("lesson_video_played", ["id": lesson, "video": id])
+                playing = true
+            }
+            .accessibilityElement(children: playing ? .contain : .ignore)
+            .accessibilityLabel(caption ?? "YouTube")
+            .accessibilityAddTraits(playing ? [] : .isButton)
+            if let caption {
+                Text(LessonText.styled(caption, size: 13))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+    }
+}
+
+/// YouTube's embedded player in a web view. YouTube asks embedders to say who
+/// they are: the page is given the app's identifier as its address.
+private struct YouTubePlayer: UIViewRepresentable {
+    let id: String
+    let start: Int
+
+    func makeUIView(context: Context) -> WKWebView {
+        let configuration = WKWebViewConfiguration()
+        configuration.allowsInlineMediaPlayback = true
+        configuration.mediaTypesRequiringUserActionForPlayback = []
+        let view = WKWebView(frame: .zero, configuration: configuration)
+        view.isOpaque = false
+        view.backgroundColor = .black
+        view.scrollView.isScrollEnabled = false
+        let source = "https://www.youtube.com/embed/\(id)?playsinline=1&autoplay=1&rel=0&modestbranding=1&start=\(start)"
+        let page = """
+        <!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>html,body{margin:0;height:100%;background:#000}iframe{border:0;width:100%;height:100%}</style></head>
+        <body><iframe src="\(source)" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></body></html>
+        """
+        let origin = (Bundle.main.bundleIdentifier ?? "com.vikstudios.bovary").lowercased()
+        view.loadHTMLString(page, baseURL: URL(string: "https://\(origin)"))
+        return view
+    }
+
+    func updateUIView(_ view: WKWebView, context: Context) {}
 }

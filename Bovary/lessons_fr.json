@@ -1,106 +1,446 @@
 [
-  {
-    "id": "sibyllin",
-    "kind": "word",
-    "title": "sibyllin",
-    "pronunciation": "/si.bi.lɛ̃/",
-    "hand": "le mot du jour",
-    "hook": "Une prophétesse écrit ses oracles sur des feuilles. Le vent les disperse, et elle ne les remet jamais en ordre. **De cette femme, le français a tiré un adjectif.**",
-    "cover": "lesson_sibylle",
-    "steps": [
-      { "type": "image", "asset": "lesson_sibylle", "alt": "Fresque : une vieille femme musclée, en robe orange, penchée sur un grand livre", "caption": "Michel-Ange, *La Sibylle de Cumes*, chapelle Sixtine, vers 1510 · Wikimedia Commons" },
-      { "type": "question", "text": "Qui est cette vieille femme penchée sur son livre ?" },
-      { "type": "text", "text": "C'est une **Sibylle**. Dans l'Antiquité, on appelle ainsi les prophétesses qui parlent au nom d'Apollon. Celle-ci vit à Cumes, près de Naples, au fond d'une grotte." },
-      { "type": "text", "text": "Michel-Ange la peint très âgée, et ce n'est pas un hasard. Selon Ovide, Apollon lui avait accordé autant d'années qu'elle tenait de grains de sable dans sa main. Elle avait oublié de demander la jeunesse avec." },
-      { "type": "text", "text": "Virgile raconte comment elle rend ses oracles. Elle les écrit sur des feuilles, qu'elle range en ordre dans sa grotte. Mais qu'une porte s'ouvre, et le vent disperse tout. Elle ne remet jamais les feuilles en place." },
-      { "type": "text", "text": "Ceux qui venaient la consulter repartaient donc avec des fragments : des phrases sans suite, qu'il fallait déchiffrer seul.", "note": "Ovide, *Métamorphoses*, livre XIV · Virgile, *Énéide*, chant III." },
-      { "type": "word", "text": "De cette femme, le français a tiré un adjectif.", "word": "sibyllin", "meta": "/si.bi.lɛ̃/ · adjectif · féminin : sibylline" },
-      { "type": "text", "text": "Est sibyllin ce dont le sens est obscur, difficile à percer : une parole qui semble dire quelque chose d'important, sans qu'on sache quoi." },
-      { "type": "split", "parts": ["sibyll", "in"], "text": "Le mot se lit en deux morceaux. **Sibyll-**, c'est la Sibylle. **-in**, c'est le suffixe qui veut dire « à la manière de », comme dans *enfantin* ou *cristallin*. Mot à mot : qui parle à la manière de la Sibylle." },
-      { "type": "text", "text": "Il nous vient du latin *sibyllinus*. À Rome, on gardait au Capitole les *livres sibyllins*, un recueil d'oracles que le Sénat faisait consulter en cas de crise." },
-      { "type": "text", "text": "Le mot appartient au registre soutenu. Il se pose sur une parole ou un signe, jamais sur une chose : on parle d'une **réponse sibylline**, de **propos sibyllins**, d'un **sourire sibyllin**." },
-      { "type": "quote", "quote": "Interrogée sur son départ, la ministre s'en est tenue à une réponse sibylline : « Chaque chose en son temps. »" },
-      { "type": "text", "text": "Ses voisins sont *énigmatique*, *hermétique* et *abscons*. Mais sibyllin garde quelque chose de l'oracle : on soupçonne celui qui parle de le faire exprès." },
-      { "type": "quiz", "heading": "À toi : quelle phrase emploie bien le mot ?", "options": ["« Il a couru un marathon sibyllin sous la pluie. »", "« Son message était sibyllin : \"On verra.\" »", "« Cette soupe est sibylline, j'en reprends. »"], "answer": 1, "right": "**Exact.** Deux mots qui ne disent rien de précis : un message à déchiffrer, comme une feuille de la Sibylle.", "wrong": "**Pas tout à fait.** Le mot qualifie une parole difficile à interpréter. Essaie une autre phrase." },
-      { "type": "text", "text": "Tu connais maintenant le mot, et la femme derrière lui. La prochaine fois qu'on te répondra « on verra », tu sauras comment appeler ça." }
-    ]
-  },
-  {
-    "id": "king-dream",
-    "kind": "speech",
-    "title": "I have a dream",
-    "hand": "Martin Luther King, 1963",
-    "hook": "250 000 personnes l'écoutent devant le Lincoln Memorial. **Le passage le plus célèbre n'était pas dans ses notes** : une chanteuse, derrière lui, le lui a soufflé.",
-    "cover": "lesson_king",
-    "steps": [
-      { "type": "image", "asset": "lesson_king", "alt": "Martin Luther King parle devant une rangée de micros", "caption": "Martin Luther King à la tribune, Washington, 28 août 1963 · Wikimedia Commons" },
-      { "type": "title", "kicker": "GRAND DISCOURS · 28 AOÛT 1963", "title": "I have a dream" },
-      { "type": "text", "text": "Washington, fin d'été. Martin Luther King a trente-quatre ans. Il est pasteur, et mène depuis huit ans un combat non violent contre la ségrégation." },
-      { "type": "image", "asset": "lesson_aerial", "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin", "caption": "La foule, du Lincoln Memorial à l'obélisque de Washington · Wikimedia Commons" },
-      { "type": "text", "text": "Ce jour-là, environ 250 000 personnes ont marché jusqu'au Lincoln Memorial pour réclamer des emplois et l'égalité des droits. King est l'un des derniers à prendre la parole." },
-      { "type": "text", "text": "Il commence par un texte écrit, presque juridique. L'Amérique, dit-il, a signé une promesse d'égalité. Pour les Noirs, cette promesse est revenue comme un **chèque sans provision**." },
-      { "type": "image", "asset": "lesson_mahalia", "alt": "Portrait de la chanteuse Mahalia Jackson, le regard levé", "caption": "Mahalia Jackson, photographiée par Carl Van Vechten, 1962 · Wikimedia Commons" },
-      { "type": "text", "text": "Puis quelque chose se passe. Derrière lui, la chanteuse Mahalia Jackson lui aurait lancé : « Parle-leur du rêve, Martin ! » King écarte ses notes et improvise." },
-      { "type": "quote", "quote": "« I have a dream. »", "text": "« J'ai un rêve. » Il le redit huit fois de suite, toujours en tête de phrase." },
-      { "type": "quote", "quote": "« Je rêve que mes quatre jeunes enfants vivront un jour dans une nation où ils ne seront pas jugés sur la couleur de leur peau, mais sur la valeur de leur caractère. »" },
-      { "type": "split", "parts": ["ana", "phore"], "text": "Cette figure s'appelle une **anaphore** : répéter les mêmes mots au début de phrases qui se suivent. Du grec **ana-**, « de nouveau », et **pherein**, « porter »." },
-      { "type": "text", "text": "À l'oreille, l'anaphore fait le travail d'un refrain. La foule sait ce qui revient, l'attend, et finit par le porter avec l'orateur. Chaque reprise ajoute une image au rêve sans qu'on perde le fil." },
-      { "type": "image", "asset": "lesson_banner", "alt": "Une jeune manifestante tient un fanion de la Marche sur Washington", "caption": "Une manifestante et son fanion, 28 août 1963 · Wikimedia Commons" },
-      { "type": "text", "text": "Le chèque sans provision était un argument : il parlait à la raison. Le rêve est une image : il parle à tous ceux qui écoutent. King a eu besoin des deux, dans cet ordre." },
-      { "type": "mould", "heading": "À ton tour : trois phrases, un même début", "topics": [
-        { "name": "Je rêve", "lines": ["**Je rêve** d'une ville où l'on marche sans se presser.", "**Je rêve** d'une ville où l'on se parle sans écran.", "**Je rêve** d'une ville où l'on lit dans le métro."] },
-        { "name": "Il est temps", "lines": ["**Il est temps** de dire ce que l'on pense.", "**Il est temps** d'écouter ceux qui se taisent.", "**Il est temps** de finir ce que l'on a commencé."] },
-        { "name": "Je crois", "lines": ["**Je crois** aux phrases courtes.", "**Je crois** aux mots justes.", "**Je crois** aux silences bien placés."] }
-      ] }
-    ]
-  },
-  {
-    "id": "anaphore",
-    "kind": "word",
-    "title": "anaphore",
-    "pronunciation": "/a.na.fɔʁ/",
-    "hand": "le mot du jour",
-    "hook": "Répéter le même début, phrase après phrase. **À l'oreille, cela fait le travail d'un refrain** : la foule l'attend, puis le porte avec l'orateur.",
-    "cover": "lesson_aerial",
-    "steps": [
-      { "type": "image", "asset": "lesson_aerial", "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin", "caption": "La Marche sur Washington, 28 août 1963 · Wikimedia Commons" },
-      { "type": "question", "text": "Comment tenir une foule pareille avec sa seule voix ?" },
-      { "type": "text", "text": "Les orateurs ont un outil très ancien pour cela. Ils reprennent les mêmes mots au début de chaque phrase, jusqu'à ce que la salle les attende." },
-      { "type": "quote", "quote": "« Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré ! »", "text": "Charles de Gaulle, à l'Hôtel de Ville, le 25 août 1944. Un seul mot martelé cinq fois, et la dernière reprise renverse les quatre premières." },
-      { "type": "word", "text": "Ce procédé porte un nom.", "word": "anaphore", "meta": "/a.na.fɔʁ/ · nom féminin" },
-      { "type": "split", "parts": ["ana", "phore"], "text": "Le mot vient du grec : **ana-**, « de nouveau », et **pherein**, « porter ». Mot à mot : ce que l'on porte de nouveau, ce que l'on ramène." },
-      { "type": "text", "text": "L'anaphore se place toujours **en tête** de phrase ou de vers. La même reprise placée à la fin s'appelle une *épiphore*." },
-      { "type": "quote", "quote": "« Rome, l'unique objet de mon ressentiment !\nRome, à qui vient ton bras d'immoler mon amant ! »", "text": "Corneille, *Horace*, 1640. Camille maudit sa ville, et chaque vers repart du même nom." },
-      { "type": "text", "text": "À l'oreille, elle fait le travail d'un refrain. On sait ce qui revient, on l'attend, et chaque reprise ajoute une idée sans qu'on perde le fil." },
-      { "type": "quiz", "heading": "À toi : où est l'anaphore ?", "options": ["« Le cœur a ses raisons que la raison ne connaît point. »", "« Il est temps d'écouter. Il est temps de répondre. Il est temps d'agir. »", "« Va, je ne te hais point. »"], "answer": 1, "right": "**Exact.** Trois phrases, un même début : « Il est temps ».", "wrong": "**Pas tout à fait.** Cherche les phrases qui commencent toutes par les mêmes mots." },
-      { "type": "text", "text": "La prochaine fois que tu dois convaincre, choisis trois mots et ramène-les trois fois. Tu sauras que tu fais une anaphore." }
-    ]
-  },
-  {
-    "id": "hugo-misere",
-    "kind": "speech",
-    "title": "Détruire la misère",
-    "hand": "Victor Hugo, 1849",
-    "hook": "À la tribune, Hugo commence par donner raison à ses adversaires. **C'est ce qui rend la suite imparable**, et tout tient dans le choix d'un verbe.",
-    "cover": "lesson_hugo",
-    "steps": [
-      { "type": "image", "asset": "lesson_hugo", "alt": "Portrait photographique de Victor Hugo âgé, barbe blanche, la main contre la tempe", "caption": "Victor Hugo, portrait photographique · Wikimedia Commons" },
-      { "type": "title", "kicker": "GRAND DISCOURS · 9 JUILLET 1849", "title": "Détruire la misère" },
-      { "type": "text", "text": "Nous sommes en 1849. Victor Hugo a quarante-sept ans, il est député. L'Assemblée législative discute d'une proposition sur l'assistance publique, et une partie des élus juge qu'on ne peut rien contre la pauvreté." },
-      { "type": "text", "text": "Hugo monte à la tribune." },
-      { "type": "quote", "quote": "« Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ;" },
-      { "type": "quote", "quote": "mais je suis de ceux qui pensent et qui affirment qu'on peut **détruire la misère**. »" },
-      { "type": "text", "text": "Relis la phrase à voix haute. Tout le poids tombe sur les trois derniers mots." },
-      { "type": "text", "text": "La phrase est bâtie en deux temps. D'abord Hugo concède : « je **ne suis pas de ceux qui**… ». Il donne raison à ses adversaires sur ce que personne ne peut promettre. Puis il retourne la même tournure : « mais je **suis de ceux qui**… »." },
-      { "type": "text", "text": "Cette figure s'appelle une **antithèse** : deux idées opposées, coulées dans une construction identique. Ce qu'il affirme paraît d'autant plus solide qu'il a commencé par céder." },
-      { "type": "text", "text": "Regarde aussi les verbes. La souffrance, on voudrait la *supprimer*, et on ne peut pas. La misère, on peut la *détruire*." },
-      { "type": "split", "parts": ["dé", "truire"], "text": "Le mot vient du latin *destruere* : **de-**, « défaire », et **struere**, « bâtir ». Détruire, c'est démolir ce qui a été construit." },
-      { "type": "text", "text": "Voilà l'argument caché dans le verbe : si la misère se détruit, c'est qu'elle a été bâtie par les hommes. Une loi peut donc la défaire." },
-      { "type": "mould", "heading": "À ton tour : emprunte le moule de Hugo", "topics": [
-        { "name": "La lecture", "lines": ["Je ne suis pas de ceux qui **croient qu'on peut tout lire** ; mais je suis de ceux qui **affirment qu'on peut lire chaque jour**."] },
-        { "name": "Le sport", "lines": ["Je ne suis pas de ceux qui **rêvent de battre des records** ; mais je suis de ceux qui **tiennent à ne jamais manquer une séance**."] },
-        { "name": "Le travail", "lines": ["Je ne suis pas de ceux qui **pensent qu'une réunion règle tout** ; mais je suis de ceux qui **savent qu'une phrase claire en évite dix**."] }
-      ] }
-    ]
-  }
+ {
+  "id": "sibyllin",
+  "kind": "word",
+  "title": "sibyllin",
+  "pronunciation": "/si.bi.lɛ̃/",
+  "hand": "le mot du jour",
+  "hook": "Une prophétesse écrit ses oracles sur des feuilles. Le vent les disperse, et elle ne les remet jamais en ordre. **De cette femme, le français a tiré un adjectif.**",
+  "cover": "lesson_sibylle",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sibylle",
+    "alt": "Fresque : une vieille femme musclée, en robe orange, penchée sur un grand livre",
+    "caption": "Michel-Ange, *La Sibylle de Cumes*, chapelle Sixtine, vers 1510 · Wikimedia Commons"
+   },
+   {
+    "type": "quiz",
+    "heading": "Qui est cette vieille femme penchée sur son livre ?",
+    "options": [
+     "Une sainte",
+     "Une prophétesse",
+     "La mère de Michel-Ange"
+    ],
+    "answer": 1,
+    "right": "**Oui.** Et pas n'importe laquelle.",
+    "wrong": "**Pas tout à fait.** Regarde le livre : elle y lit l'avenir."
+   },
+   {
+    "type": "text",
+    "text": "C'est une **Sibylle**. Dans l'Antiquité, on appelle ainsi les prophétesses qui parlent au nom d'Apollon. Celle-ci vit à Cumes, près de Naples, au fond d'une grotte."
+   },
+   {
+    "type": "text",
+    "text": "Michel-Ange la peint très âgée, et ce n'est pas un hasard. Selon Ovide, Apollon lui avait accordé autant d'années qu'elle tenait de grains de sable dans sa main."
+   },
+   {
+    "type": "quiz",
+    "heading": "Elle a pourtant oublié de demander une chose. Laquelle ?",
+    "options": [
+     "La richesse",
+     "La jeunesse",
+     "Le silence"
+    ],
+    "answer": 1,
+    "right": "**La jeunesse.** Elle vit donc des siècles, en vieillissant sans fin.",
+    "wrong": "**Non.** Regarde encore la fresque : que lui manque-t-il ?"
+   },
+   {
+    "type": "text",
+    "text": "Virgile raconte comment elle rend ses oracles. Elle les écrit sur des feuilles, qu'elle range en ordre dans sa grotte. Mais qu'une porte s'ouvre, et le vent disperse tout. Elle ne remet jamais les feuilles en place."
+   },
+   {
+    "type": "text",
+    "text": "Ceux qui venaient la consulter repartaient donc avec des fragments : ==des phrases sans suite, qu'il fallait déchiffrer seul==.",
+    "note": "Ovide, *Métamorphoses*, livre XIV · Virgile, *Énéide*, chant III."
+   },
+   {
+    "type": "word",
+    "text": "De cette femme, le français a tiré un adjectif.",
+    "word": "sibyllin",
+    "meta": "/si.bi.lɛ̃/ · adjectif · féminin : sibylline"
+   },
+   {
+    "type": "quiz",
+    "heading": "À ton avis, que veut dire « sibyllin » ?",
+    "options": [
+     "Très vieux",
+     "Obscur, difficile à comprendre",
+     "Prophétique, et toujours vrai"
+    ],
+    "answer": 1,
+    "right": "**C'est ça.** Comme une feuille de la Sibylle : on la lit, on ne la comprend pas.",
+    "wrong": "**Pas tout à fait.** Pense aux feuilles dispersées par le vent."
+   },
+   {
+    "type": "text",
+    "text": "Est sibyllin ce dont le sens est obscur, difficile à percer : une parole qui semble dire quelque chose d'important, sans qu'on sache quoi."
+   },
+   {
+    "type": "split",
+    "parts": [
+     "sibyll",
+     "in"
+    ],
+    "text": "Le mot se lit en deux morceaux. **Sibyll-**, c'est la Sibylle. **-in**, c'est le suffixe qui veut dire « à la manière de », comme dans *enfantin* ou *cristallin*. Mot à mot : qui parle à la manière de la Sibylle."
+   },
+   {
+    "type": "text",
+    "text": "Il nous vient du latin *sibyllinus*. À Rome, on gardait au Capitole les *livres sibyllins*, un recueil d'oracles que le Sénat faisait consulter en cas de crise."
+   },
+   {
+    "type": "text",
+    "text": "Le mot appartient au registre soutenu. Il se pose sur une parole ou un signe, jamais sur une chose : on parle d'une **réponse sibylline**, de **propos sibyllins**, d'un **sourire sibyllin**."
+   },
+   {
+    "type": "quote",
+    "quote": "Interrogée sur son départ, la ministre s'en est tenue à une réponse sibylline : « Chaque chose en son temps. »"
+   },
+   {
+    "type": "text",
+    "text": "Ses voisins sont *énigmatique*, *hermétique* et *abscons*. Mais sibyllin garde quelque chose de l'oracle : on soupçonne celui qui parle de le faire exprès."
+   },
+   {
+    "type": "quiz",
+    "heading": "Quelle phrase emploie bien le mot ?",
+    "options": [
+     "« Il a couru un marathon sibyllin sous la pluie. »",
+     "« Son message était sibyllin : \"On verra.\" »",
+     "« Cette soupe est sibylline, j'en reprends. »"
+    ],
+    "answer": 1,
+    "right": "**Exact.** Deux mots qui ne disent rien de précis : un message à déchiffrer, comme une feuille de la Sibylle.",
+    "wrong": "**Pas tout à fait.** Le mot qualifie une parole difficile à interpréter. Essaie une autre phrase."
+   },
+   {
+    "type": "text",
+    "text": "Tu connais maintenant le mot, et la femme derrière lui. La prochaine fois qu'on te répondra « on verra », tu sauras comment appeler ça."
+   }
+  ]
+ },
+ {
+  "id": "king-dream",
+  "kind": "speech",
+  "title": "I have a dream",
+  "hand": "Martin Luther King, 1963",
+  "hook": "250 000 personnes l'écoutent devant le Lincoln Memorial. **Le passage le plus célèbre n'était pas dans ses notes** : une chanteuse, derrière lui, le lui a soufflé.",
+  "cover": "lesson_king",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_king",
+    "alt": "Martin Luther King parle devant une rangée de micros",
+    "caption": "Martin Luther King à la tribune, Washington, 28 août 1963 · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "GRAND DISCOURS · 28 AOÛT 1963",
+    "title": "I have a dream"
+   },
+   {
+    "type": "text",
+    "text": "Washington, fin d'été. Martin Luther King a trente-quatre ans. Il est pasteur, et mène depuis huit ans un combat non violent contre la ségrégation."
+   },
+   {
+    "type": "quiz",
+    "heading": "Combien de personnes sont venues l'écouter ?",
+    "options": [
+     "25 000",
+     "250 000",
+     "2 millions"
+    ],
+    "answer": 1,
+    "right": "**Environ 250 000.** Regarde.",
+    "wrong": "**Pas tout à fait.** C'est l'une des plus grandes manifestations de l'histoire américaine, sans atteindre le million."
+   },
+   {
+    "type": "image",
+    "asset": "lesson_aerial",
+    "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
+    "caption": "La foule, du Lincoln Memorial à l'obélisque de Washington · Wikimedia Commons"
+   },
+   {
+    "type": "text",
+    "text": "Ce jour-là, environ 250 000 personnes ont marché jusqu'au Lincoln Memorial pour réclamer des emplois et l'égalité des droits. King est l'un des derniers à prendre la parole."
+   },
+   {
+    "type": "text",
+    "text": "Il commence par un texte écrit, presque juridique. L'Amérique, dit-il, a signé une promesse d'égalité. Pour les Noirs, cette promesse est revenue comme un ==chèque sans provision==."
+   },
+   {
+    "type": "image",
+    "asset": "lesson_mahalia",
+    "alt": "Portrait de la chanteuse Mahalia Jackson, le regard levé",
+    "caption": "Mahalia Jackson, photographiée par Carl Van Vechten, 1962 · Wikimedia Commons"
+   },
+   {
+    "type": "text",
+    "text": "Puis quelque chose se passe. Derrière lui, la chanteuse Mahalia Jackson lui lance une phrase."
+   },
+   {
+    "type": "quiz",
+    "heading": "Que lui aurait-elle crié ?",
+    "options": [
+     "« Parle-leur du rêve, Martin ! »",
+     "« Plus fort, Martin ! »",
+     "« Il est temps de conclure, Martin ! »"
+    ],
+    "answer": 0,
+    "right": "**Oui.** King écarte ses notes et improvise.",
+    "wrong": "**Non.** Elle l'avait déjà entendu parler d'un rêve, dans d'autres discours."
+   },
+   {
+    "type": "quote",
+    "quote": "« I have a dream. »",
+    "text": "« J'ai un rêve. » Il le redit huit fois de suite, toujours en tête de phrase."
+   },
+   {
+    "type": "video",
+    "video": "smEqnnklfYs",
+    "start": 735,
+    "caption": "Le passage du rêve, filmé le 28 août 1963 · YouTube"
+   },
+   {
+    "type": "quote",
+    "quote": "« Je rêve que mes quatre jeunes enfants vivront un jour dans une nation où ils ne seront pas jugés sur la couleur de leur peau, mais sur la valeur de leur caractère. »"
+   },
+   {
+    "type": "split",
+    "parts": [
+     "ana",
+     "phore"
+    ],
+    "text": "Cette figure s'appelle une **anaphore** : répéter les mêmes mots au début de phrases qui se suivent. Du grec **ana-**, « de nouveau », et **pherein**, « porter »."
+   },
+   {
+    "type": "text",
+    "text": "À l'oreille, ==l'anaphore fait le travail d'un refrain==. La foule sait ce qui revient, l'attend, et finit par le porter avec l'orateur. Chaque reprise ajoute une image au rêve sans qu'on perde le fil."
+   },
+   {
+    "type": "image",
+    "asset": "lesson_banner",
+    "alt": "Une jeune manifestante tient un fanion de la Marche sur Washington",
+    "caption": "Une manifestante et son fanion, 28 août 1963 · Wikimedia Commons"
+   },
+   {
+    "type": "text",
+    "text": "Le chèque sans provision était un argument : il parlait à la raison. Le rêve est une image : il parle à tous ceux qui écoutent. King a eu besoin des deux, dans cet ordre."
+   },
+   {
+    "type": "quiz",
+    "heading": "« Je rêve d'une ville calme. Je rêve d'une ville verte. » Quelle phrase continue l'anaphore ?",
+    "options": [
+     "« Et j'aimerais aussi moins de bruit. »",
+     "« Je rêve d'une ville lente. »",
+     "« Une ville lente, voilà mon rêve. »"
+    ],
+    "answer": 1,
+    "right": "**Exact.** Même début, une image de plus.",
+    "wrong": "**Pas tout à fait.** L'anaphore reprend les mêmes mots en tête de phrase."
+   },
+   {
+    "type": "text",
+    "text": "Un argument pour la raison, puis un refrain pour la mémoire. C'est le refrain que le monde a retenu."
+   }
+  ]
+ },
+ {
+  "id": "anaphore",
+  "kind": "word",
+  "title": "anaphore",
+  "pronunciation": "/a.na.fɔʁ/",
+  "hand": "le mot du jour",
+  "hook": "Répéter le même début, phrase après phrase. **À l'oreille, cela fait le travail d'un refrain** : la foule l'attend, puis le porte avec l'orateur.",
+  "cover": "lesson_aerial",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_aerial",
+    "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
+    "caption": "La Marche sur Washington, 28 août 1963 · Wikimedia Commons"
+   },
+   {
+    "type": "quiz",
+    "heading": "Comment tenir une foule pareille avec sa seule voix ?",
+    "options": [
+     "En parlant plus fort",
+     "En reprenant le même début de phrase",
+     "En parlant plus longtemps"
+    ],
+    "answer": 1,
+    "right": "**Oui.** C'est un des plus vieux outils des orateurs.",
+    "wrong": "**Pas vraiment.** Pense à ce qui fait qu'on retient une chanson."
+   },
+   {
+    "type": "text",
+    "text": "Les orateurs ont un outil très ancien pour cela. Ils reprennent les mêmes mots au début de chaque phrase, jusqu'à ce que la salle les attende."
+   },
+   {
+    "type": "quote",
+    "quote": "« Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré ! »",
+    "text": "Charles de Gaulle, à l'Hôtel de Ville, le 25 août 1944."
+   },
+   {
+    "type": "quiz",
+    "heading": "Combien de fois dit-il « Paris » ?",
+    "options": [
+     "Trois fois",
+     "Cinq fois",
+     "Sept fois"
+    ],
+    "answer": 1,
+    "right": "**Cinq.** Et la dernière reprise renverse les quatre premières.",
+    "wrong": "**Recompte.** Relis la phrase à voix haute."
+   },
+   {
+    "type": "word",
+    "text": "Ce procédé porte un nom.",
+    "word": "anaphore",
+    "meta": "/a.na.fɔʁ/ · nom féminin"
+   },
+   {
+    "type": "split",
+    "parts": [
+     "ana",
+     "phore"
+    ],
+    "text": "Le mot vient du grec : **ana-**, « de nouveau », et **pherein**, « porter ». Mot à mot : ce que l'on porte de nouveau, ce que l'on ramène."
+   },
+   {
+    "type": "text",
+    "text": "L'anaphore se place toujours ==en tête de phrase ou de vers==. La même reprise placée à la fin s'appelle une *épiphore*."
+   },
+   {
+    "type": "quote",
+    "quote": "« Rome, l'unique objet de mon ressentiment !\nRome, à qui vient ton bras d'immoler mon amant ! »",
+    "text": "Corneille, *Horace*, 1640. Camille maudit sa ville, et chaque vers repart du même nom."
+   },
+   {
+    "type": "text",
+    "text": "À l'oreille, elle fait le travail d'un refrain. On sait ce qui revient, on l'attend, et chaque reprise ajoute une idée sans qu'on perde le fil."
+   },
+   {
+    "type": "quiz",
+    "heading": "Où est l'anaphore ?",
+    "options": [
+     "« Le cœur a ses raisons que la raison ne connaît point. »",
+     "« Il est temps d'écouter. Il est temps de répondre. Il est temps d'agir. »",
+     "« Va, je ne te hais point. »"
+    ],
+    "answer": 1,
+    "right": "**Exact.** Trois phrases, un même début : « Il est temps ».",
+    "wrong": "**Pas tout à fait.** Cherche les phrases qui commencent toutes par les mêmes mots."
+   },
+   {
+    "type": "text",
+    "text": "La prochaine fois que tu dois convaincre, choisis trois mots et ramène-les trois fois. Tu sauras que tu fais une anaphore."
+   }
+  ]
+ },
+ {
+  "id": "hugo-misere",
+  "kind": "speech",
+  "title": "Détruire la misère",
+  "hand": "Victor Hugo, 1849",
+  "hook": "À la tribune, Hugo commence par donner raison à ses adversaires. **C'est ce qui rend la suite imparable**, et tout tient dans le choix d'un verbe.",
+  "cover": "lesson_hugo",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hugo",
+    "alt": "Portrait photographique de Victor Hugo âgé, barbe blanche, la main contre la tempe",
+    "caption": "Victor Hugo, portrait photographique · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "GRAND DISCOURS · 9 JUILLET 1849",
+    "title": "Détruire la misère"
+   },
+   {
+    "type": "text",
+    "text": "Nous sommes en 1849. Victor Hugo a quarante-sept ans, il est député. L'Assemblée législative discute d'une proposition sur l'assistance publique, et une partie des élus juge qu'on ne peut rien contre la pauvreté."
+   },
+   {
+    "type": "text",
+    "text": "Hugo monte à la tribune."
+   },
+   {
+    "type": "quote",
+    "quote": "« Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ;"
+   },
+   {
+    "type": "quiz",
+    "heading": "Il vient de donner raison à ses adversaires. Comment va-t-il finir sa phrase ?",
+    "options": [
+     "« …et il faut donc s'y résigner. »",
+     "« …mais je suis de ceux qui affirment qu'on peut détruire la misère. »",
+     "« …et je demande qu'on passe au vote. »"
+    ],
+    "answer": 1,
+    "right": "**Oui.** Écoute la suite.",
+    "wrong": "**Non.** Hugo ne cède que pour mieux frapper ensuite."
+   },
+   {
+    "type": "quote",
+    "quote": "mais je suis de ceux qui pensent et qui affirment qu'on peut **détruire la misère**. »"
+   },
+   {
+    "type": "text",
+    "text": "Relis la phrase à voix haute. Tout le poids tombe sur les trois derniers mots."
+   },
+   {
+    "type": "text",
+    "text": "La phrase est bâtie en deux temps. D'abord Hugo concède : « je **ne suis pas de ceux qui**… ». Il donne raison à ses adversaires sur ce que personne ne peut promettre. Puis il retourne la même tournure : « mais je **suis de ceux qui**… »."
+   },
+   {
+    "type": "text",
+    "text": "Cette figure s'appelle une **antithèse** : ==deux idées opposées, coulées dans une construction identique==. Ce qu'il affirme paraît d'autant plus solide qu'il a commencé par céder."
+   },
+   {
+    "type": "quiz",
+    "heading": "Laquelle de ces phrases est une antithèse ?",
+    "options": [
+     "« Il pleut, il vente, il neige. »",
+     "« Je ne promets pas le repos, je promets le travail. »",
+     "« Paris, ô Paris ! »"
+    ],
+    "answer": 1,
+    "right": "**Exact.** Deux idées opposées, dans le même moule.",
+    "wrong": "**Pas tout à fait.** Cherche deux idées qui s'opposent."
+   },
+   {
+    "type": "text",
+    "text": "Regarde aussi les verbes. La souffrance, on voudrait la *supprimer*, et on ne peut pas. La misère, on peut la *détruire*."
+   },
+   {
+    "type": "quiz",
+    "heading": "« Détruire » est le contraire de quel verbe ?",
+    "options": [
+     "Construire",
+     "Instruire",
+     "Réduire"
+    ],
+    "answer": 0,
+    "right": "**Construire.** Les deux viennent du même verbe latin.",
+    "wrong": "**Non.** Cherche ce qu'on fait avant de pouvoir détruire."
+   },
+   {
+    "type": "split",
+    "parts": [
+     "dé",
+     "truire"
+    ],
+    "text": "Le mot vient du latin *destruere* : **de-**, « défaire », et **struere**, « bâtir ». Détruire, c'est démolir ce qui a été construit."
+   },
+   {
+    "type": "text",
+    "text": "Voilà l'argument caché dans le verbe : si la misère se détruit, c'est qu'elle a été bâtie par les hommes. Une loi peut donc la défaire."
+   },
+   {
+    "type": "text",
+    "text": "Une concession, un « mais », et un verbe bien choisi. ==Hugo n'a eu besoin que d'une phrase.=="
+   }
+  ]
+ }
 ]
