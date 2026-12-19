@@ -41,22 +41,8 @@
         "text": "Il entre en Europe par l'Espagne, où l'on a parlé arabe pendant des siècles. Les Espagnols en font **mezquino**, les Italiens **meschino**. Il veut encore dire « pauvre », « misérable »."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "miskîn",
-            "right": "arabe · pauvre"
-          },
-          {
-            "left": "mezquino, meschino",
-            "right": "espagnol, italien · misérable"
-          },
-          {
-            "left": "mesquin",
-            "right": "français · sans générosité"
-          }
-        ],
-        "text": "Le français l'emprunte à son tour. Et là, le sens bascule."
+        "type": "text",
+        "text": "De l'arabe *miskîn* à l'espagnol *mezquino*, puis au français **mesquin** : le mot a fait trois étapes. À la dernière, le sens bascule."
       },
       {
         "type": "text",
@@ -297,22 +283,8 @@
         "text": "En grec, *khimaira* veut dire « chèvre ». C'est aussi le nom d'un monstre qu'Homère décrit en trois morceaux."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "lion",
-            "right": "devant"
-          },
-          {
-            "left": "chèvre",
-            "right": "au milieu"
-          },
-          {
-            "left": "serpent",
-            "right": "derrière"
-          }
-        ],
-        "text": "Et l'ensemble crache du feu. La Chimère ravage la Lycie, au sud de l'actuelle Turquie."
+        "type": "text",
+        "text": "Un lion devant, une chèvre au milieu, un serpent derrière, et l'ensemble crache du feu. La Chimère ravage la Lycie, au sud de l'actuelle Turquie."
       },
       {
         "type": "image",
@@ -375,18 +347,8 @@
         "text": "Alors on recycle. On prend un vieux livre qu'on ne lit plus, on lave l'encre, on gratte la peau, et on écrit autre chose par-dessus."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "palin",
-            "right": "de nouveau"
-          },
-          {
-            "left": "psân",
-            "right": "gratter"
-          }
-        ],
-        "text": "En grec, *palimpsêstos* : « gratté de nouveau ». Un palimpseste est un manuscrit écrit sur un autre."
+        "type": "text",
+        "text": "En grec, *palin* veut dire « de nouveau » et *psân*, « gratter ». *Palimpsêstos* : « gratté de nouveau ». Un palimpseste est un manuscrit écrit sur un autre."
       },
       {
         "type": "text",
@@ -461,22 +423,8 @@
         "text": "Le livre est traduit en français en 1532. Le héros y devient bientôt Ulespiègle. Et là, l'oreille française se trompe."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "Eulenspiegel",
-            "right": "le nom allemand"
-          },
-          {
-            "left": "Ulespiègle",
-            "right": "le nom traduit"
-          },
-          {
-            "left": "l'espiègle",
-            "right": "ce qu'on a cru entendre"
-          }
-        ],
-        "text": "On a pris le début du nom pour un article. Le personnage est devenu un nom commun : *un espiègle*."
+        "type": "text",
+        "text": "Eulenspiegel est devenu Ulespiègle, et dans Ulespiègle on a cru entendre « l'espiègle ». Le début du nom a été pris pour un article. Le personnage est devenu un nom commun : *un espiègle*."
       },
       {
         "type": "text",
@@ -579,18 +527,8 @@
         "text": "Elle a des ailes et ne vole pas. Un compas à la main, et elle ne trace rien. Autour d'elle, des outils abandonnés. Dürer a écrit le titre dans le ciel, sur la banderole que porte une chauve-souris."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "mélas",
-            "right": "noir"
-          },
-          {
-            "left": "kholê",
-            "right": "bile"
-          }
-        ],
-        "text": "En grec, *melankholia* : la bile noire."
+        "type": "text",
+        "text": "En grec, *mélas* veut dire « noir » et *kholê*, « bile ». *Melankholia* : la bile noire."
       },
       {
         "type": "text",
@@ -661,22 +599,8 @@
         "text": "À Rome, celui qui brigue une élection se promène dans une toge blanchie à la craie, pour qu'on le remarque et qu'on le croie sans tache. Cette toge s'appelle la *toga candida*."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "candidus",
-            "right": "blanc éclatant"
-          },
-          {
-            "left": "candidatus",
-            "right": "vêtu de blanc"
-          },
-          {
-            "left": "candidat, candide",
-            "right": "deux mots français"
-          }
-        ],
-        "text": "==Le candidat et le candide portent le même blanc.=="
+        "type": "text",
+        "text": "De *candidus*, « blanc éclatant », le latin a tiré *candidatus*, « vêtu de blanc ». Le français en a fait deux mots : candidat et candide. ==Le candidat et le candide portent le même blanc.=="
       },
       {
         "type": "text",
@@ -709,6 +633,1540 @@
       {
         "type": "text",
         "text": "Le candidat se blanchit pour qu'on lui fasse confiance. Le candide n'a pas besoin de craie. Deux mille ans plus tard, on se méfie un peu des deux."
+      }
+    ]
+  },
+  {
+    "id": "sardonique",
+    "kind": "word",
+    "title": "sardonique",
+    "pronunciation": "/saʁ.dɔ.nik/",
+    "hand": "le mot du jour",
+    "hook": "Chez Homère, Ulysse esquive un pied de bœuf et sourit sans rien dire. **Les Grecs ont cherché l'origine de ce sourire dans une herbe de Sardaigne.**",
+    "cover": "lesson_pretendants",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_pretendants",
+        "alt": "Dessin au trait : à gauche, un archer bande un grand arc ; à droite, des hommes reculent serrés derrière leurs boucliers ; des corps gisent au sol",
+        "caption": "John Flaxman (1755-1826), *Ulysse tuant les prétendants*, dessin pour l'*Odyssée*. C'est la vengeance que le sourire annonçait · Art Institute of Chicago",
+        "source": "https://www.artic.edu/iiif/2/e7cf3623-d0ba-d945-ee18-57d48c89aafd/full/843,/0/default.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE PLANTE",
+        "word": "sardonique",
+        "meta": "/saʁ.dɔ.nik/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Ulysse est rentré à Ithaque déguisé en mendiant. Dans sa propre salle, les prétendants de sa femme mangent ses bêtes et boivent son vin. L'un d'eux, Ctésippe, lui lance à la tête un pied de bœuf."
+      },
+      {
+        "type": "text",
+        "text": "Ulysse penche la tête et le projectile frappe le mur. Homère écrit alors qu'il sourit « en son cœur », d'un sourire que le grec nomme *sardanios*."
+      },
+      {
+        "type": "text",
+        "text": "==C'est le sourire de quelqu'un qui encaisse, et qui sait déjà comment tout cela va finir.== Deux chants plus loin, il tend son arc."
+      },
+      {
+        "type": "text",
+        "text": "Le mot est rare, et les Grecs eux-mêmes ne savaient plus l'expliquer. Ils lui ont trouvé une patrie : *Sardô*, la Sardaigne. *Sardanios* est devenu *sardonios*."
+      },
+      {
+        "type": "text",
+        "text": "Sur cette île, disaient-ils, pousse une herbe qui ressemble au céleri. Celui qui en mange meurt le visage tordu, les lèvres tirées, comme s'il riait. Pausanias le raconte, et les Latins parlent de l'*herba Sardonia*."
+      },
+      {
+        "type": "text",
+        "text": "L'histoire est restée, mais rien ne prouve que le mot d'Homère vienne de là. Il est probable que la plante a été appelée après coup, pour expliquer un adjectif que plus personne ne comprenait."
+      },
+      {
+        "type": "text",
+        "text": "Le français reprend le mot à la Renaissance, d'abord sous la forme *ris sardonien*. *Sardonique* s'impose plus tard."
+      },
+      {
+        "type": "text",
+        "text": "Le rire sardonique se moque avec froideur, et avec un fond de méchanceté. **Un rire sardonique** ne se partage pas : il se tient au-dessus de celui dont il rit. On dit aussi **un sourire sardonique**, **un ton sardonique**, et l'adverbe *sardoniquement*."
+      },
+      {
+        "type": "text",
+        "text": "La différence avec *ironique* tient à la cruauté. L'ironie peut être tendre. Le rire sardonique ne l'est jamais."
+      },
+      {
+        "type": "text",
+        "text": "La plante, elle, a laissé une trace chez les médecins. Ils appellent encore **rictus sardonique** la grimace que le tétanos fige sur un visage : les muscles tirent les lèvres, et le malade semble rire."
+      }
+    ]
+  },
+  {
+    "id": "acariâtre",
+    "kind": "word",
+    "title": "acariâtre",
+    "pronunciation": "/a.ka.ʁjɑtʁ/",
+    "hand": "le mot du jour",
+    "hook": "Au Moyen Âge, on menait les fous devant les reliques d'un évêque. **Son nom est resté collé aux gens qui grognent du matin au soir.**",
+    "cover": "lesson_acaire",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_acaire",
+        "alt": "Dans une église, le buste en bois peint d'un évêque mitré, crosse en main, la main droite levée pour bénir, posé sur un haut socle de chêne où l'on lit « St Achaire »",
+        "caption": "Buste de saint Achaire, église d'Haspres (Nord), où l'on amenait autrefois les malades de l'esprit. Le socle en fait un abbé de Jumièges : la tradition a mêlé deux saints du même nom · Photo Havang(nl), Wikimedia Commons (CC0)",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Haspres_%28Nord%2C_Fr%29_%C3%A9glise%2C_buste_Saint_Achaire.JPG/960px-Haspres_%28Nord%2C_Fr%29_%C3%A9glise%2C_buste_Saint_Achaire.JPG"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN SAINT",
+        "word": "acariâtre",
+        "meta": "/a.ka.ʁjɑtʁ/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Une personne acariâtre n'est pas en colère. Elle est de mauvaise humeur en permanence : elle grogne, critique, cherche la dispute pour un rien. C'est un caractère, pas un accès."
+      },
+      {
+        "type": "text",
+        "text": "Au XVe siècle, le mot ne décrit pas encore un caractère. Un *acariastre* est un fou, un possédé, quelqu'un qu'il faut soigner."
+      },
+      {
+        "type": "text",
+        "text": "Et pour soigner, on a un saint. Acaire, évêque de Noyon au VIIe siècle, passe pour guérir les esprits dérangés. La folie s'appelle alors **le mal saint Acaire**."
+      },
+      {
+        "type": "text",
+        "text": "On conduit les malades en pèlerinage à Haspres, dans le Nord, où l'on vénère ses reliques. La tradition y a mêlé deux saints presque homonymes, l'évêque de Noyon et un abbé de Jumièges."
+      },
+      {
+        "type": "text",
+        "text": "==Le malade de saint Acaire devient l'acariâtre.== La finale est celle de *folâtre* et d'*opiniâtre*."
+      },
+      {
+        "type": "text",
+        "text": "Le choix de ce saint tient sans doute à son nom. En latin, il s'appelle *Acharius*, tout près d'*acer*, « aigre, piquant »."
+      },
+      {
+        "type": "text",
+        "text": "La même ressemblance fait glisser le sens. Au XVIe siècle, on entend « aigre » dans *acariâtre*, et le fou furieux devient simplement quelqu'un d'aigri et de querelleur."
+      },
+      {
+        "type": "text",
+        "text": "Le mot se dit des personnes et de ce qui vient d'elles : **une voisine acariâtre**, **un vieillard acariâtre**, **une humeur acariâtre**. Il a un nom, *acariâtreté*, que presque personne n'ose prononcer."
+      },
+      {
+        "type": "text",
+        "text": "Il est plus dur que *grincheux* ou *bougon*, qui gardent quelque chose d'attendrissant. L'acariâtre est pénible à vivre, et on ne lui trouve pas d'excuse."
+      },
+      {
+        "type": "text",
+        "text": "Saint Acaire n'est pas un cas isolé. On priait saint Clair pour les yeux, et saint Cloud pour les furoncles, que l'on appelait des clous."
+      }
+    ]
+  },
+  {
+    "id": "sycophante",
+    "kind": "word",
+    "title": "sycophante",
+    "pronunciation": "/si.kɔ.fɑ̃t/",
+    "hand": "le mot du jour",
+    "hook": "À Athènes, on pouvait gagner sa vie en traînant ses voisins au tribunal. **Le nom de ce métier parle de figues**, et personne ne sait vraiment pourquoi.",
+    "cover": "lesson_figues",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_figues",
+        "alt": "Peinture : un plat rempli de grosses figues brunes, posées sur des feuilles de figuier jaunies, avec des fleurs blanches et trois petites poires au premier plan",
+        "caption": "Giovanna Garzoni, *Plat de figues*, vers 1651-1662. Des figues italiennes, peintes deux mille ans après l'affaire · Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Giovanna_Garzoni_-_Figs_-_WGA8492.jpg/960px-Giovanna_Garzoni_-_Figs_-_WGA8492.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE DÉNONCIATION",
+        "word": "sycophante",
+        "meta": "/si.kɔ.fɑ̃t/ · nom"
+      },
+      {
+        "type": "text",
+        "text": "L'Athènes classique n'a ni police judiciaire ni procureur. Pour beaucoup de délits, c'est à n'importe quel citoyen de porter l'accusation devant le tribunal."
+      },
+      {
+        "type": "text",
+        "text": "Dans certaines procédures, l'accusateur qui gagne touche une part de l'amende. Quelques-uns en font un métier. D'autres vont plus vite : ils menacent un homme riche d'un procès, et se font payer pour y renoncer."
+      },
+      {
+        "type": "text",
+        "text": "Ces accusateurs de profession, on les appelle des *sukophantai*. Le mot se découpe sans peine : *sukon*, la figue, et *phainein*, faire voir, dénoncer. ==Mot à mot, le sycophante est un « dénonciateur de figues ».=="
+      },
+      {
+        "type": "text",
+        "text": "Reste à savoir de quelles figues il s'agit. Plutarque rapporte qu'une vieille loi interdisait d'exporter les figues de l'Attique, et qu'on appelait ainsi ceux qui dénonçaient les fraudeurs. D'autres ont parlé de figues volées sur des arbres sacrés, mais aucune explication n'est prouvée."
+      },
+      {
+        "type": "text",
+        "text": "Ce qui est sûr, c'est la réputation du personnage. Aristophane le met en scène dans ses comédies, toujours pour le faire chasser à coups de bâton. La cité finit par punir d'une lourde amende l'accusateur qui ne convainc presque aucun juré."
+      },
+      {
+        "type": "text",
+        "text": "Le français reprend le mot au latin *sycophanta*, avec son sens grec. Un sycophante est un **délateur**, quelqu'un qui dénonce par intérêt, et par extension un calomniateur ou un fourbe. C'est un mot de livre, qu'on écrit plus qu'on ne le dit."
+      },
+      {
+        "type": "text",
+        "text": "L'anglais a fait un autre choix. Chez lui, *sycophant* a quitté le tribunal pour la cour : c'est le flatteur servile, celui qui dit au puissant ce qu'il veut entendre. Le point commun tient en peu de chose, parler pour en tirer profit."
+      },
+      {
+        "type": "text",
+        "text": "Ce sens anglais revient aujourd'hui en français, par les traductions et la presse. On lit **les sycophantes du pouvoir** ou **une cour de sycophantes** pour dire des courtisans. Beaucoup de dictionnaires ne connaissent encore que le délateur."
+      },
+      {
+        "type": "text",
+        "text": "Le mot n'a pas donné de verbe ni d'adjectif courants. Dans un texte français d'avant le XXe siècle, lis toujours *dénonciateur*. Dans un article récent, regarde la phrase autour : s'il y a un chef à qui plaire, c'est le sens anglais."
+      }
+    ]
+  },
+  {
+    "id": "thuriféraire",
+    "kind": "word",
+    "title": "thuriféraire",
+    "pronunciation": "/ty.ʁi.fe.ʁɛʁ/",
+    "hand": "le mot du jour",
+    "hook": "À la messe, il porte l'encensoir et fait monter la fumée. **Hors de l'église, c'est celui qui encense les puissants.**",
+    "cover": "lesson_encensoir",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_encensoir",
+        "alt": "Gravure : un encensoir d'orfèvrerie gothique, ajouré comme une petite chapelle, posé au milieu de ses longues chaînes enroulées",
+        "caption": "Martin Schongauer, *L'Encensoir*, gravure, vers 1480-1490 · Cleveland Museum of Art",
+        "source": "https://openaccess-cdn.clevelandart.org/1951.429/1951.429_web.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN ENCENSOIR",
+        "word": "thuriféraire",
+        "meta": "/ty.ʁi.fe.ʁɛʁ/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Le mot se démonte en deux pièces latines. *Thus*, *thuris* : l'encens. *Ferre* : porter. Le thuriféraire est le porteur d'encens."
+      },
+      {
+        "type": "text",
+        "text": "C'est un rôle précis de la liturgie catholique. Pendant la messe ou la procession, un clerc ou un servant tient l'encensoir par ses chaînes et le présente au prêtre."
+      },
+      {
+        "type": "text",
+        "text": "L'encensoir est une cassolette de métal où l'encens brûle sur des charbons. On le balance pour raviver la braise, et la fumée monte vers ce qu'on veut honorer : l'autel, le livre, l'officiant."
+      },
+      {
+        "type": "text",
+        "text": "==Honorer quelqu'un, c'était donc lui envoyer de la fumée.== Le français en a tiré une image. *Encenser* une personne, c'est la couvrir de louanges, et un compliment trop appuyé s'appelle *un coup d'encensoir*."
+      },
+      {
+        "type": "text",
+        "text": "Le thuriféraire a suivi le même chemin, plus tard. Au XIXe siècle, le mot sort de l'église et désigne le flatteur, celui qui chante les louanges d'un homme en vue."
+      },
+      {
+        "type": "text",
+        "text": "Il a sa nuance. Le thuriféraire ne flatte pas à l'oreille, en privé. Il loue à voix haute, devant tout le monde, comme on balance l'encensoir devant l'assemblée."
+      },
+      {
+        "type": "text",
+        "text": "Le mot est littéraire et toujours péjoratif. On le lit surtout au pluriel, dans la presse et les essais : **les thuriféraires du régime**, **les thuriféraires du pouvoir**, **ses thuriféraires habituels**."
+      },
+      {
+        "type": "text",
+        "text": "L'orthographe garde la trace du latin : un **h** après le premier **t**, comme dans *thus*."
+      },
+      {
+        "type": "text",
+        "text": "Personne ne se dit thuriféraire. C'est un nom qu'on donne aux admirateurs des autres."
+      }
+    ]
+  },
+  {
+    "id": "flegme",
+    "kind": "word",
+    "title": "flegme",
+    "pronunciation": "/flɛgm/",
+    "hand": "le mot du jour",
+    "hook": "Le mot vient d'un verbe grec qui veut dire « brûler ». **Il désigne pourtant ce qu'il y a de plus froid dans un caractère.**",
+    "cover": "lesson_phlegme",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_phlegme",
+        "alt": "Gravure : sur un rivage battu par la pluie, un vieil homme barbu vide une nasse d'osier pleine d'anguilles dans un baquet ; un panier de poissons à ses pieds, un bateau au loin",
+        "caption": "Atelier de Jacques de Gheyn II, *L'Eau (Phlegmaticus)*, 1596-1597 · Metropolitan Museum of Art",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Water_%28Phlegmaticus%29_Met_DP889908.jpg/960px-Water_%28Phlegmaticus%29_Met_DP889908.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE HUMEUR",
+        "word": "flegme",
+        "meta": "/flɛgm/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "En grec, *phlegein* signifie « brûler ». *Phlegma*, c'est d'abord l'inflammation, puis le liquide épais qui l'accompagne : la morve du rhume, les glaires de la toux."
+      },
+      {
+        "type": "text",
+        "text": "Les médecins grecs en font l'une des quatre humeurs du corps et la rangent du côté de l'eau, de l'hiver et de la vieillesse. Le mot du feu nomme alors un liquide froid et humide."
+      },
+      {
+        "type": "text",
+        "text": "Le graveur hollandais a tout mis dans son image : la pluie, la mer, un vieil homme, des anguilles. La légende latine conclut que cet homme-là est un poisson."
+      },
+      {
+        "type": "text",
+        "text": "Car chaque humeur donne un tempérament. Celui qui a trop de flegme est lent, pâle, endormi, difficile à émouvoir. Pendant des siècles, un *flegmatique* est un mou."
+      },
+      {
+        "type": "text",
+        "text": "Le français a d'abord écrit *fleume*, comme on l'entendait. Les savants ont ensuite recousu le *g* du grec, et l'on a fini par le prononcer."
+      },
+      {
+        "type": "text",
+        "text": "Puis le défaut change de camp. ==Ne pas s'émouvoir, c'est aussi ne pas s'affoler.== La lenteur du flegmatique devient du sang-froid, une façon de rester maître de soi quand tout le monde crie."
+      },
+      {
+        "type": "text",
+        "text": "Les Français en ont fait une spécialité d'outre-Manche : **le flegme britannique**, celui du gentleman qui commente la catastrophe sur le ton de la météo. On dit aussi **garder son flegme**, **perdre son flegme**, **répondre avec flegme**."
+      },
+      {
+        "type": "text",
+        "text": "Le flegme n'est pas l'indifférence. L'indifférent ne ressent rien. Le flegmatique ne montre rien, ce qui le rend tantôt admirable, tantôt exaspérant."
+      },
+      {
+        "type": "text",
+        "text": "La médecine a conservé le sens premier dans *phlegmon*, une inflammation sous la peau, que l'on écrit toujours à la grecque."
+      },
+      {
+        "type": "text",
+        "text": "Le mot est entré une seconde fois en français, par l'Italie. *Flemma* y désignait la même humeur lente : nous en avons tiré *la flemme*, qui n'a rien d'admirable."
+      }
+    ]
+  },
+  {
+    "id": "iconoclaste",
+    "kind": "word",
+    "title": "iconoclaste",
+    "pronunciation": "/i.kɔ.nɔ.klast/",
+    "hand": "le mot du jour",
+    "hook": "Pendant plus d'un siècle, des empereurs chrétiens ont fait détruire les images du Christ. **Leurs adversaires leur ont donné un nom : les briseurs d'images.**",
+    "cover": "lesson_chludov",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_chludov",
+        "alt": "Page de manuscrit grec : dans la marge, le Christ en croix entouré de deux soldats ; en bas, un homme aux cheveux hérissés tend une longue perche vers un portrait rond du Christ, près d'un grand vase",
+        "caption": "Psautier Chludov, folio 67, vers 850-875 : sous la Crucifixion, un iconoclaste efface une image du Christ · Musée historique d'État, Moscou, via Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Crucifixion_with_iconoclasts%2C_Chludov_Psalter%2C_folio_67r.jpg/960px-Crucifixion_with_iconoclasts%2C_Chludov_Psalter%2C_folio_67r.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN GESTE",
+        "word": "iconoclaste",
+        "meta": "/i.kɔ.nɔ.klast/ · nom et adjectif"
+      },
+      {
+        "type": "text",
+        "text": "En bas de la page, un homme aux cheveux en bataille tient une longue perche. Au bout, une éponge, qu'il trempe dans un vase de chaux pour recouvrir un portrait du Christ. C'est un **iconoclaste** : en grec, *eikôn*, l'image, et *klân*, briser."
+      },
+      {
+        "type": "text",
+        "text": "Le moine qui a peint cette marge ne l'aime pas. Juste au-dessus, il a placé le soldat qui tend au Christ en croix une éponge de vinaigre. Même perche, même geste : effacer l'image, dit le dessin, c'est recommencer la Passion."
+      },
+      {
+        "type": "text",
+        "text": "La querelle a déchiré l'Empire byzantin. Vers 730, l'empereur Léon III se déclare contre les images saintes, et son fils Constantin V les fait condamner par un concile en 754. On gratte des mosaïques, on brûle des panneaux, on poursuit les moines qui résistent."
+      },
+      {
+        "type": "text",
+        "text": "L'argument des empereurs vient de la Bible, qui interdit de fabriquer des images pour les adorer. Leurs adversaires répondent qu'on ne prie pas le bois ni la peinture, mais celui qui est représenté."
+      },
+      {
+        "type": "text",
+        "text": "Les images sont rétablies une première fois en 787, interdites de nouveau en 815, puis rétablies pour de bon en 843. Le psautier est peint peu après, dans le camp des vainqueurs. ==Le mot « iconoclaste » est donc né comme une insulte, lancée par ceux qui ont gagné.=="
+      },
+      {
+        "type": "text",
+        "text": "Il entre en français au XVIe siècle. L'époque lui donne du travail : dans les guerres de Religion, des protestants vident les églises de leurs statues, et on les appelle à leur tour iconoclastes."
+      },
+      {
+        "type": "text",
+        "text": "Au XIXe siècle, le mot quitte les églises. L'image que l'on brise devient une idée, une réputation, une tradition que personne n'osait toucher. Est iconoclaste celui qui s'attaque à ce que tout le monde respecte."
+      },
+      {
+        "type": "text",
+        "text": "On parle d'**un humour iconoclaste**, d'**un cinéaste iconoclaste**, d'**une thèse iconoclaste** sur un grand homme. Le mot suppose une cible admirée : on n'est pas iconoclaste en critiquant ce que chacun critique déjà."
+      },
+      {
+        "type": "text",
+        "text": "Le nom de la doctrine et du geste est *iconoclasme*. Et le ton a changé de camp : à Byzance, c'était une accusation ; dans un journal d'aujourd'hui, c'est presque toujours un éloge."
+      }
+    ]
+  },
+  {
+    "id": "zizanie",
+    "kind": "word",
+    "title": "zizanie",
+    "pronunciation": "/zi.za.ni/",
+    "hand": "le mot du jour",
+    "hook": "Avant d'être une brouille, la zizanie est une plante qui ressemble au blé. **Dans l'Évangile, un ennemi vient la semer de nuit dans le champ d'un autre.**",
+    "cover": "lesson_ivraie",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_ivraie",
+        "alt": "Gravure entourée d'une bordure de fleurs et d'animaux : des paysans dorment au bord d'un champ labouré pendant qu'un homme y jette des graines à la volée",
+        "caption": "Adriaen Collaert d'après Hans Bol, *L'Ennemi semant l'ivraie parmi le blé*, 1584 · Art Institute of Chicago",
+        "source": "https://www.artic.edu/iiif/2/0824c14e-7506-edef-cb33-921bcf33f067/full/843,/0/default.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE MAUVAISE HERBE",
+        "word": "zizanie",
+        "meta": "/zi.za.ni/ · nom féminin"
+      },
+      {
+        "type": "text",
+        "text": "**Semer la zizanie** : l'expression est si courante qu'on n'entend plus le verbe. Or on ne sème que des graines."
+      },
+      {
+        "type": "text",
+        "text": "La zizanie est une plante. Le mot vient du grec *zizanion*, passé par le latin d'Église *zizania*, et il désigne l'ivraie, une herbe qui pousse dans les champs de céréales."
+      },
+      {
+        "type": "text",
+        "text": "L'ivraie a deux défauts. Jeune, elle ressemble au blé à s'y tromper. Mûre, elle donne des grains qui rendent malade et font tourner la tête, d'où son nom français, parent d'*ivre*."
+      },
+      {
+        "type": "text",
+        "text": "L'Évangile de Matthieu en fait une parabole. Un homme sème du bon grain dans son champ."
+      },
+      {
+        "type": "quote",
+        "quote": "« Mais, pendant que les gens dormaient, son ennemi vint, sema de l'ivraie parmi le blé, et s'en alla. »",
+        "text": "Évangile selon Matthieu, 13, 25, traduction Louis Segond. Le texte grec dit *zizania*."
+      },
+      {
+        "type": "text",
+        "text": "Quand l'herbe lève, les serviteurs veulent l'arracher. Le maître refuse : ils arracheraient le blé avec. On triera à la moisson."
+      },
+      {
+        "type": "text",
+        "text": "==Ce que l'ennemi a semé, c'est un mal qu'on ne peut plus ôter sans abîmer le reste.== Dès la fin du Moyen Âge, *zizanie* désigne en français la discorde introduite dans un groupe."
+      },
+      {
+        "type": "text",
+        "text": "Le sens de plante est sorti de l'usage. Il reste la brouille, les petites querelles, la méfiance entre gens qui s'entendaient : **semer la zizanie**, **mettre la zizanie** dans une famille, une équipe, un parti."
+      },
+      {
+        "type": "text",
+        "text": "Le mot retient quelque chose de la parabole. La zizanie ne naît pas toute seule : quelqu'un l'a semée, et il est souvent déjà parti."
+      },
+      {
+        "type": "text",
+        "text": "La même histoire a laissé une seconde expression, côté moisson : **séparer le bon grain de l'ivraie**."
+      },
+      {
+        "type": "text",
+        "text": "Les botanistes, eux, ont repris le mot latin pour une tout autre herbe. *Zizania* est le nom savant du riz sauvage, celui qu'on récolte dans les lacs d'Amérique du Nord."
+      }
+    ]
+  },
+  {
+    "id": "callipyge",
+    "kind": "word",
+    "title": "callipyge",
+    "pronunciation": "/ka.li.piʒ/",
+    "hand": "le mot du jour",
+    "hook": "Les Grecs avaient un mot pour dire « qui a de belles fesses ». **Le français l'a repris tel quel, pour pouvoir le dire en restant poli.**",
+    "cover": "lesson_venus",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_venus",
+        "alt": "Photographie ancienne d'une statue de marbre vue de dos : une jeune femme relève son vêtement et tourne la tête par-dessus son épaule pour regarder ses fesses nues",
+        "caption": "La *Vénus callipyge* du Musée archéologique de Naples, photographie anonyme, vers 1875-1900 · Rijksmuseum, via Wikimedia Commons (CC0)",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Venus_Callipyge_in_het_Museo_Nazionale_te_Napels%2C_op_de_rug_gezien_Venere_galipide_Museo_di_Napoli_%28titel_op_object%29%2C_RP-F-00-4474.jpg/960px-Venus_Callipyge_in_het_Museo_Nazionale_te_Napels%2C_op_de_rug_gezien_Venere_galipide_Museo_di_Napoli_%28titel_op_object%29%2C_RP-F-00-4474.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE STATUE",
+        "word": "callipyge",
+        "meta": "/ka.li.piʒ/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "À Naples, au Musée archéologique, une jeune femme de marbre relève sa tunique et se retourne. Elle regarde par-dessus son épaule ce que le sculpteur voulait qu'on regarde."
+      },
+      {
+        "type": "text",
+        "text": "C'est une copie romaine d'une œuvre grecque perdue, passée par la collection des Farnèse. On l'appelle la Vénus callipyge."
+      },
+      {
+        "type": "text",
+        "text": "Le mot est grec d'un bout à l'autre : *kallos*, « beauté », et *pugê*, « fesse ». ==*Kallipugos* : aux belles fesses.=="
+      },
+      {
+        "type": "text",
+        "text": "L'écrivain grec Athénée raconte une histoire à ce sujet. Près de Syracuse, deux sœurs se disputaient pour savoir laquelle était la mieux faite de ce côté-là, et prirent un passant pour juge."
+      },
+      {
+        "type": "text",
+        "text": "L'affaire finit par deux mariages. Devenues riches, les sœurs auraient fondé un temple à Aphrodite Callipyge."
+      },
+      {
+        "type": "text",
+        "text": "Le français adopte le mot à la fin du XVIIIe siècle, par les amateurs d'antiques. Il sert d'abord à nommer la statue, puis toute personne bâtie comme elle."
+      },
+      {
+        "type": "text",
+        "text": "Son intérêt est d'être savant. Dire de quelqu'un qu'il est callipyge, c'est faire un compliment très direct avec un mot que la moitié de la tablée ne comprend pas."
+      },
+      {
+        "type": "text",
+        "text": "On le rencontre dans **une Vénus callipyge**, **une beauté callipyge**, **des formes callipyges**. Le ton est toujours un peu amusé : c'est un mot de lettré qui sourit."
+      },
+      {
+        "type": "text",
+        "text": "*Kallos* se retrouve dans *calligraphie*, la belle écriture. *Pugê* est plus rare : il se cache dans *pygargue*, un aigle dont le nom veut dire « croupion blanc »."
+      },
+      {
+        "type": "text",
+        "text": "Georges Brassens a intitulé une chanson *Vénus callipyge*, en 1964. Il y défend les rondeurs contre l'art abstrait."
+      }
+    ]
+  },
+  {
+    "id": "byzantin",
+    "kind": "word",
+    "title": "byzantin",
+    "pronunciation": "/bi.zɑ̃.tɛ̃/",
+    "hand": "le mot du jour",
+    "hook": "On raconte que des théologiens débattaient du sexe des anges pendant que l'ennemi entrait dans la ville. **C'est une légende, mais l'adjectif en vit encore.**",
+    "cover": "lesson_siege1453",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_siege1453",
+        "alt": "Miniature très colorée : une ville fortifiée aux toits bleus entourée d'eau et de navires ; au premier plan, un camp de tentes rayées, des canons et des soldats",
+        "caption": "*Le Siège de Constantinople*, miniature attribuée à Jean Le Tavernier, après 1455. Peinte en Occident, la ville y ressemble à une cité gothique · Bibliothèque nationale de France, via Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg/960px-Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE VILLE",
+        "word": "byzantin",
+        "meta": "/bi.zɑ̃.tɛ̃/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Une discussion **byzantine** est une discussion où l'on coupe les cheveux en quatre. Elle est subtile, interminable, et elle porte sur un point sans importance pendant que l'essentiel attend."
+      },
+      {
+        "type": "text",
+        "text": "L'adjectif a aussi un sens neutre, celui des historiens : l'art byzantin, l'Empire byzantin. C'est le sens moqueur qui demande une explication, et elle passe par une ville."
+      },
+      {
+        "type": "text",
+        "text": "Byzance est une colonie grecque fondée sur le Bosphore au VIIe siècle avant notre ère. En 330, l'empereur Constantin en fait sa capitale et lui donne son nom : Constantinople. L'Empire romain d'Orient y durera plus de mille ans."
+      },
+      {
+        "type": "text",
+        "text": "Ses habitants se disaient Romains. « Byzantin » est une étiquette d'érudits occidentaux, collée bien après coup sur cet empire, à partir du vieux nom de la ville."
+      },
+      {
+        "type": "text",
+        "text": "Dans cette capitale, la théologie est une affaire publique. On s'y dispute sur la nature du Christ, sur les rapports du Père et du Fils, sur le droit de peindre des images saintes. Au IVe siècle, l'évêque Grégoire de Nysse raconte qu'on ne peut pas y acheter du pain sans que le boulanger donne son avis sur la Trinité."
+      },
+      {
+        "type": "text",
+        "text": "Des conciles tranchent, des empereurs exilent les perdants, des émeutes éclatent pour une formule. Vu d'Occident, des siècles plus tard, cela ressemble à une passion pour les nuances."
+      },
+      {
+        "type": "text",
+        "text": "D'où la légende. En mai 1453, l'armée du sultan Mehmed II assiège Constantinople. Les théologiens de la ville, dit-on, auraient continué à débattre du sexe des anges pendant que les canons battaient les murailles."
+      },
+      {
+        "type": "text",
+        "text": "==Aucun témoin du siège ne rapporte ce débat.== L'histoire apparaît bien plus tard, et elle sert surtout de morale : voilà ce qui arrive quand on discute au lieu d'agir."
+      },
+      {
+        "type": "text",
+        "text": "Le sens moqueur s'installe en français au XIXe siècle. On dit **des querelles byzantines**, **une distinction byzantine**, et l'expression **discuter du sexe des anges** vient de la même légende. Le goût de ces discussions s'appelle le *byzantinisme*."
+      },
+      {
+        "type": "text",
+        "text": "La ville est tombée le 29 mai 1453. Les récits des survivants parlent de processions et de prières dans les églises, pas d'un débat sur les anges."
+      }
+    ]
+  },
+  {
+    "id": "apanage",
+    "kind": "word",
+    "title": "apanage",
+    "pronunciation": "/a.pa.naʒ/",
+    "hand": "le mot du jour",
+    "hook": "Un roi a plusieurs fils et une seule couronne. **Aux cadets, il donne « de quoi avoir du pain » : une province entière.**",
+    "cover": "lesson_painrond",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_painrond",
+        "alt": "Nature morte sur fond sombre : un gros pain rond à la croûte dorée, un poisson dressé contre un plat de cuivre, de l'ail, une orange et un citron",
+        "caption": "Luis Meléndez, *Nature morte au poisson, au pain et à la bouilloire*, vers 1772. Un pain d'Espagne, loin des rois de France : c'est lui que le mot cache · Cleveland Museum of Art",
+        "source": "https://openaccess-cdn.clevelandart.org/1983.97/1983.97_web.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN MORCEAU DE PAIN",
+        "word": "apanage",
+        "meta": "/a.pa.naʒ/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Le problème est simple. Le roi de France a plusieurs fils, et la couronne ne se partage pas : elle va à l'aîné, tout entière."
+      },
+      {
+        "type": "text",
+        "text": "Restent les cadets. Un prince sans terres est un prince sans revenus, donc un danger. Il faut lui donner de quoi vivre selon son rang."
+      },
+      {
+        "type": "text",
+        "text": "Le droit médiéval a un verbe pour cela : *apaner*, « pourvoir en pain ». Il vient du latin *ad panem*, « pour le pain ». L'apanage est ce qu'on donne à un fils pour sa subsistance."
+      },
+      {
+        "type": "text",
+        "text": "Pour un fils de roi, le pain est copieux : un duché ou un comté, avec ses villes et ses revenus. L'Anjou, le Berry, l'Orléanais ont été des apanages."
+      },
+      {
+        "type": "text",
+        "text": "Une condition s'est imposée peu à peu. Si la lignée du prince s'éteint sans héritier mâle, la terre revient à la couronne."
+      },
+      {
+        "type": "text",
+        "text": "Le système a pourtant failli coûter cher. En 1363, Jean le Bon donne la Bourgogne à son fils Philippe le Hardi. Un siècle plus tard, les ducs de Bourgogne tiennent tête au roi."
+      },
+      {
+        "type": "text",
+        "text": "La Révolution supprime les apanages. Le mot, lui, était déjà sorti des palais."
+      },
+      {
+        "type": "text",
+        "text": "==Un apanage, c'était un bien réservé à un seul.== Au figuré, le mot désigne ce qui appartient en propre à une personne, à un groupe, à un âge : un privilège, une qualité, parfois un défaut."
+      },
+      {
+        "type": "text",
+        "text": "On l'emploie presque toujours dans le même tour, **être l'apanage de**. La prudence n'est pas **l'apanage des vieux**. Longtemps, les voyages lointains ont été **l'apanage des riches**."
+      },
+      {
+        "type": "text",
+        "text": "On lit parfois *apanage exclusif*. L'adjectif est de trop : un apanage qui se partagerait n'en serait plus un."
+      }
+    ]
+  },
+  {
+    "id": "abracadabrantesque",
+    "kind": "word",
+    "title": "abracadabrantesque",
+    "pronunciation": "/a.bʁa.ka.da.bʁɑ̃.tɛsk/",
+    "hand": "le mot du jour",
+    "hook": "Un poète de seize ans l'écrit dans une lettre en 1871. **Cent vingt-neuf ans plus tard, un président de la République le prononce à la télévision.**",
+    "cover": "lesson_rimbaud",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_rimbaud",
+        "alt": "Photographie en noir et blanc, dans un ovale : un adolescent aux cheveux en bataille, veste sombre et cravate nouée de travers, le regard clair tourné un peu de côté",
+        "caption": "Étienne Carjat, *Arthur Rimbaud*, octobre 1871, d'après une reproduction de 1926 · Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Rimbaud-Carjat-02.jpg/960px-Rimbaud-Carjat-02.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN POÈME",
+        "word": "abracadabrantesque",
+        "meta": "/a.bʁa.ka.da.bʁɑ̃.tɛsk/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Le 21 septembre 2000, Jacques Chirac répond aux questions d'une journaliste à la télévision. On l'interroge sur une cassette posthume qui l'accuse dans une affaire de financement politique."
+      },
+      {
+        "type": "text",
+        "text": "Il écarte le tout d'un mot de six syllabes : une histoire « abracadabrantesque ». Le lendemain, les journaux expliquent le mot à leurs lecteurs."
+      },
+      {
+        "type": "text",
+        "text": "Il n'est pas de lui. On l'attribue à son conseiller Dominique de Villepin, grand lecteur de poésie, qui le lui aurait soufflé avant l'émission."
+      },
+      {
+        "type": "text",
+        "text": "Et ce lecteur le tenait de Rimbaud. En mai 1871, Arthur Rimbaud a seize ans et envoie à son ancien professeur, Georges Izambard, un poème intitulé *Le Cœur supplicié*."
+      },
+      {
+        "type": "text",
+        "text": "Le poème parle de dégoût, de soldats qui ricanent, d'un cœur qui bave à la poupe d'un bateau. Au milieu, une prière adressée aux vagues, avec cet adjectif énorme."
+      },
+      {
+        "type": "text",
+        "text": "On a longtemps dit que Rimbaud l'avait inventé. On l'a retrouvé depuis dans quelques textes un peu antérieurs : il l'a ramassé et rendu célèbre."
+      },
+      {
+        "type": "text",
+        "text": "Sa fabrication se lit à l'œil nu. Au départ, *abracadabra*, la formule magique, que des Romains portaient déjà en amulette contre la fièvre."
+      },
+      {
+        "type": "text",
+        "text": "Le XIXe siècle en tire *abracadabrant*, « invraisemblable ». On y ajoute *-esque*, la finale de *gigantesque* et de *grotesque*, et le mot s'allonge encore."
+      },
+      {
+        "type": "text",
+        "text": "==Une histoire abracadabrantesque est si extravagante qu'on ne peut pas y croire.== Le mot dit la même chose qu'*abracadabrant*, en plus long, donc en plus fort : sa longueur fait partie du sens."
+      },
+      {
+        "type": "text",
+        "text": "Il s'applique presque toujours à un récit : **une histoire abracadabrantesque**, **une excuse abracadabrantesque**, **un scénario abracadabrantesque**. Celui qui l'emploie ne discute pas les faits, il hausse les épaules."
+      },
+      {
+        "type": "quote",
+        "quote": "« Ô flots abracadabrantesques, / Prenez mon cœur, qu'il soit sauvé ! »",
+        "text": "Arthur Rimbaud, *Le Cœur supplicié*, lettre à Georges Izambard, 13 mai 1871."
+      }
+    ]
+  },
+  {
+    "id": "ubuesque",
+    "kind": "word",
+    "title": "ubuesque",
+    "pronunciation": "/y.by.ɛsk/",
+    "hand": "le mot du jour",
+    "hook": "Paris, décembre 1896 : un acteur entre en scène et lance un seul mot, que la salle ne lui pardonne pas. **Le personnage s'appelle Ubu, et il a laissé un adjectif.**",
+    "cover": "lesson_ubuprog",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_ubuprog",
+        "alt": "Lithographie en noir sur papier rosé : à droite, un personnage énorme au ventre rond, coiffé d'une cagoule pointue, tient une bourse ; au centre, une maison en flammes ; à gauche, la liste des personnages écrite à la main",
+        "caption": "Alfred Jarry, programme d'*Ubu roi* pour le Théâtre de l'Œuvre, lithographie, 1896 · Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Programme_for_the_premi%C3%A8re_of_Ubu_Roi.jpg/960px-Programme_for_the_premi%C3%A8re_of_Ubu_Roi.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE PREMIÈRE",
+        "word": "ubuesque",
+        "meta": "/y.by.ɛsk/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Le 10 décembre 1896, le Théâtre de l'Œuvre donne à Paris la première d'*Ubu roi*. L'auteur, Alfred Jarry, a vingt-trois ans. Le rideau se lève, l'acteur Firmin Gémier s'avance en Père Ubu et dit le premier mot de la pièce."
+      },
+      {
+        "type": "quote",
+        "quote": "« Merdre ! »",
+        "text": "Jarry, *Ubu roi*, acte I, scène 1. Un gros mot, avec une lettre en trop."
+      },
+      {
+        "type": "text",
+        "text": "La salle explose. On siffle, on crie, on applaudit pour couvrir les sifflets, et il faut de longues minutes pour que la pièce reprenne. Le tumulte recommence à chaque fois que le mot revient, et il revient souvent."
+      },
+      {
+        "type": "text",
+        "text": "Ubu est né dans une salle de classe : au lycée de Rennes, les élèves avaient fait d'un professeur de physique chahuté, M. Hébert, le héros d'une farce de potaches. Jarry, arrivé au lycée en 1888, reprend le texte de ses camarades et le retravaille pendant des années."
+      },
+      {
+        "type": "text",
+        "text": "Dans la pièce, le Père Ubu est un officier poussé par sa femme à tuer le roi de Pologne. Une fois sur le trône, il fait passer les nobles « à la trappe » pour prendre leurs biens, puis les juges, puis les financiers. Il va lever lui-même les impôts, et prend la fuite devant l'armée du tsar."
+      },
+      {
+        "type": "text",
+        "text": "Il est lâche, goinfre, cruel et content de lui. Il a tous les pouvoirs et aucune raison d'en avoir un seul. Le dessin de Jarry le montre tel quel : un ventre, une bourse, une maison qui brûle."
+      },
+      {
+        "type": "text",
+        "text": "Au XXe siècle, le personnage devient un adjectif. ==Est ubuesque ce qui est à la fois absurde et grotesque, surtout quand cela vient de quelqu'un qui commande.=="
+      },
+      {
+        "type": "text",
+        "text": "On parle d'**une situation ubuesque** quand une règle se contredit elle-même, d'**une décision ubuesque** quand elle défie le bon sens, d'**un procès ubuesque** quand la justice tourne à la farce. Le mot vise presque toujours un pouvoir : un État, une administration, un chef."
+      },
+      {
+        "type": "text",
+        "text": "Son voisin *kafkaïen* décrit lui aussi une machine absurde, mais vue par celui qu'elle écrase, et l'on n'y rit pas. Devant l'ubuesque, on rit d'abord, parce que le tyran est ridicule. L'inquiétude vient ensuite."
+      }
+    ]
+  },
+  {
+    "id": "dithyrambique",
+    "kind": "word",
+    "title": "dithyrambique",
+    "pronunciation": "/di.ti.ʁɑ̃.bik/",
+    "hand": "le mot du jour",
+    "hook": "À Athènes, cinquante hommes chantaient et dansaient en rond pour Dionysos. **Leur chant a donné son nom aux éloges qui en font trop.**",
+    "cover": "lesson_coupedouris",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_coupedouris",
+        "alt": "Coupe grecque à pied, noire à figures rouges : sur le pourtour, des satyres et des ménades s'agitent et dansent",
+        "caption": "Douris, coupe à boire : satyres et ménades, la suite de Dionysos, vers 480 av. J.-C. · Cleveland Museum of Art",
+        "source": "https://openaccess-cdn.clevelandart.org/1915.718/1915.718_web.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN CHANT",
+        "word": "dithyrambique",
+        "meta": "/di.ti.ʁɑ̃.bik/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Personne ne sait d'où vient le mot *dithyrambos*. Il n'a pas l'allure d'un mot grec, et il a sans doute été emprunté à une langue plus ancienne."
+      },
+      {
+        "type": "text",
+        "text": "Ce qu'il désigne, en revanche, est bien connu. Le dithyrambe est un chant en l'honneur de Dionysos, le dieu du vin et de l'ivresse."
+      },
+      {
+        "type": "text",
+        "text": "À Athènes, au Ve siècle avant notre ère, on le chante en concours aux grandes fêtes du dieu. Chaque tribu présente un chœur de cinquante hommes ou de cinquante garçons, qui chantent et dansent en cercle au son de l'aulos, une flûte double."
+      },
+      {
+        "type": "text",
+        "text": "Ce n'est pas un chant paisible. Le dithyrambe est fait pour l'exaltation : rythme emporté, longs mots composés, images qui s'entassent. Les Anciens se moquaient déjà de son enflure."
+      },
+      {
+        "type": "text",
+        "text": "Aristote lui donne pourtant une belle descendance. Selon sa *Poétique*, la tragédie est née de ceux qui conduisaient le dithyrambe."
+      },
+      {
+        "type": "text",
+        "text": "Le français emprunte *dithyrambe* à la Renaissance, pour parler du chant grec. Puis le mot s'élargit : un dithyrambe devient un éloge enthousiaste, lyrique, qui ne mesure plus rien."
+      },
+      {
+        "type": "text",
+        "text": "L'adjectif a fini par prendre le dessus sur le nom. ==Un éloge dithyrambique loue sans réserve, au point d'en faire trop.=="
+      },
+      {
+        "type": "text",
+        "text": "Il vit surtout dans le monde des comptes rendus : **une critique dithyrambique**, **des éloges dithyrambiques**, **un article dithyrambique**. On le dit rarement d'une personne, presque toujours d'un texte ou d'un discours."
+      },
+      {
+        "type": "text",
+        "text": "L'orthographe suit le grec : **th**, puis **y**. Et le nom est masculin, *un dithyrambe*."
+      },
+      {
+        "type": "text",
+        "text": "Ce n'est pas tout à fait un compliment. Celui qui parle d'éloges dithyrambiques laisse entendre qu'il n'a pas chanté avec le chœur."
+      }
+    ]
+  },
+  {
+    "id": "truchement",
+    "kind": "word",
+    "title": "truchement",
+    "pronunciation": "/tʁyʃ.mɑ̃/",
+    "hand": "le mot du jour",
+    "hook": "Dans les ports du Levant, aucun marchand ne traitait sans lui. **L'interprète arabe est sorti de la phrase, mais son nom y sert toujours d'intermédiaire.**",
+    "cover": "lesson_drogmans",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_drogmans",
+        "alt": "Photographie sépia : deux hommes moustachus en turban et longs manteaux, assis par terre de part et d'autre d'une table basse chargée de pains et de plats ; l'un rompt le pain, l'autre boit à la cruche",
+        "caption": "Tancrède Dumas, deux drogmans à Beyrouth, 1889 · Library of Congress, via Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Beyrouth._Drogmans_arabs_-_Dumas_Ph._LCCN2004670418.jpg/960px-Beyrouth._Drogmans_arabs_-_Dumas_Ph._LCCN2004670418.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN INTERPRÈTE",
+        "word": "truchement",
+        "meta": "/tʁyʃ.mɑ̃/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Le mot ne sort presque plus que dans une formule : **par le truchement de**. « Elle a obtenu le poste par le truchement d'un ami » : grâce à lui, en passant par lui."
+      },
+      {
+        "type": "text",
+        "text": "On devine un nom derrière la formule, sans bien savoir ce qu'il désigne. Pendant des siècles, il a désigné quelqu'un."
+      },
+      {
+        "type": "text",
+        "text": "En arabe, *tarjumân* signifie « interprète ». Les croisés et les marchands, qui ne peuvent rien négocier en Orient sans cet homme, rapportent le mot dès le Moyen Âge."
+      },
+      {
+        "type": "text",
+        "text": "Le français le déforme à l'oreille : *drugement*, *trucheman*, puis *truchement*. La finale arabe a été entendue comme le *-ment* de *jugement*, alors qu'aucun verbe ne se cache derrière."
+      },
+      {
+        "type": "text",
+        "text": "Un truchement est donc d'abord une personne. ==Il se tient entre deux hommes qui ne se comprennent pas et parle pour chacun.=="
+      },
+      {
+        "type": "text",
+        "text": "Molière en met un sur scène dans *Le Bourgeois gentilhomme* : un valet déguisé y traduit à sa façon un turc de fantaisie."
+      },
+      {
+        "type": "text",
+        "text": "Le même mot arabe est revenu par une autre route, celle de Byzance et de l'Italie, sous la forme *drogman*. C'est le nom que l'on donnait aux interprètes dans l'Empire ottoman, auprès des consulats comme des voyageurs."
+      },
+      {
+        "type": "text",
+        "text": "De la personne, on passe à l'idée. À l'époque classique, le truchement est aussi le porte-parole, puis tout ce qui exprime une chose à la place d'une autre : le regard, truchement de la pensée."
+      },
+      {
+        "type": "text",
+        "text": "Le sens d'interprète est sorti de l'usage. Restent **servir de truchement** et surtout **par le truchement de**, que l'on emploie pour une personne, un journal, une association, un traité."
+      },
+      {
+        "type": "text",
+        "text": "La formule dit la même chose que *par l'intermédiaire de*, un ton au-dessus. On la rencontre dans les journaux, les discours, les lettres officielles."
+      },
+      {
+        "type": "text",
+        "text": "La racine est très ancienne dans les langues sémitiques. Elle a aussi donné *targoum*, nom des traductions de la Bible hébraïque en araméen."
+      }
+    ]
+  },
+  {
+    "id": "rocambolesque",
+    "kind": "word",
+    "title": "rocambolesque",
+    "pronunciation": "/ʁɔ.kɑ̃.bɔ.lɛsk/",
+    "hand": "le mot du jour",
+    "hook": "Un romancier payé à la ligne devait tenir ses lecteurs en haleine tous les matins. **Son héros a survécu à tant de coups de théâtre que son nom en est devenu l'adjectif.**",
+    "cover": "lesson_rocambole",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_rocambole",
+        "alt": "Couverture de livre populaire à fond vert : sous le titre « Les Exploits de Rocambole », un homme barbu en manteau lève un poignard sur un valet en livrée verte, près d'un lit où gît une femme",
+        "caption": "Gino Starace, couverture des *Exploits de Rocambole*, réédition Fayard, 1924. L'image est bien postérieure au feuilleton, que l'on rééditait encore · Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Gino_Starace_-_Rocambole_%28Ponson_du_Terrail%29_-_Les_Exploits_de_Rocambole.jpg/500px-Gino_Starace_-_Rocambole_%28Ponson_du_Terrail%29_-_Les_Exploits_de_Rocambole.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN FEUILLETON",
+        "word": "rocambolesque",
+        "meta": "/ʁɔ.kɑ̃.bɔ.lɛsk/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Au XIXe siècle, les journaux français vendent du roman par tranches. Chaque jour, au bas de la page, un épisode. Il doit finir sur une porte qui s'ouvre ou un coup de feu, pour que le lecteur achète le numéro du lendemain."
+      },
+      {
+        "type": "text",
+        "text": "Pierre Alexis Ponson du Terrail est l'un des plus rapides à ce jeu. Il mène plusieurs feuilletons à la fois dans plusieurs journaux. En 1857, il en commence un nouveau, *Les Drames de Paris*."
+      },
+      {
+        "type": "text",
+        "text": "Rocambole n'y est d'abord qu'un second rôle : un gamin des faubourgs, voyou débrouillard au service du méchant de l'histoire. Les lecteurs s'attachent à lui. Peu à peu, il prend toute la place."
+      },
+      {
+        "type": "text",
+        "text": "Il vole, il tue, il usurpe l'identité d'un marquis. Il est démasqué, défiguré, envoyé au bagne. L'auteur passe à autre chose, puis y revient : quelques années plus tard, un nouveau titre annonce *La Résurrection de Rocambole*."
+      },
+      {
+        "type": "text",
+        "text": "Le bandit en revient repenti et se fait justicier. Les épisodes continuent, de journal en journal, avec leurs enlèvements, leurs faux morts, leurs déguisements et leurs héritages détournés. Ponson du Terrail meurt en 1871 sans avoir fini."
+      },
+      {
+        "type": "text",
+        "text": "L'adjectif apparaît à la fin du XIXe siècle, quand tout le monde connaît le personnage, même sans l'avoir lu. ==Est rocambolesque une histoire pleine de rebondissements si extraordinaires qu'on a du mal à y croire.=="
+      },
+      {
+        "type": "text",
+        "text": "La nuance compte. Une histoire rocambolesque n'est pas forcément fausse : c'est une histoire vraie qui a l'air d'un mauvais roman. Il y entre de l'admiration pour l'audace, et un sourire devant l'invraisemblance."
+      },
+      {
+        "type": "text",
+        "text": "Le nom du héros n'était pas tout à fait neuf. *Rocambole* désignait déjà en français une sorte d'ail, et rien n'indique pourquoi le romancier l'a choisi."
+      },
+      {
+        "type": "text",
+        "text": "C'est aujourd'hui un mot de journal, comme le feuilleton d'où il sort. On le trouve à la page des faits divers : **une évasion rocambolesque**, **un cambriolage rocambolesque**, **les aventures rocambolesques** d'un escroc en fuite."
+      }
+    ]
+  },
+  {
+    "id": "lapidaire",
+    "kind": "word",
+    "title": "lapidaire",
+    "pronunciation": "/la.pi.dɛʁ/",
+    "hand": "le mot du jour",
+    "hook": "Graver une lettre dans le marbre demande du temps et de la place. **Alors on ne garde que les mots indispensables.**",
+    "cover": "lesson_epitaphe",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_epitaphe",
+        "alt": "Plaque de marbre rectangulaire gravée de sept lignes en capitales latines, des points séparant les mots",
+        "caption": "Plaque funéraire romaine, marbre, Ier-IIe siècle · Metropolitan Museum of Art",
+        "source": "https://images.metmuseum.org/CRDImages/gr/web-large/LC-X_248_1-20200226-06.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE PIERRE",
+        "word": "lapidaire",
+        "meta": "/la.pi.dɛʁ/ · adjectif et nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Sept lignes de capitales dans le marbre. En haut, deux lettres seules, D et M : *Dis Manibus*, « aux dieux Mânes », la formule qui ouvre les tombes romaines. Tout le monde la connaît, deux lettres suffisent."
+      },
+      {
+        "type": "text",
+        "text": "La suite dit ceci : « À Caius Porcius Dionysius, qui vécut huit ans, dix mois, treize jours. Caius Porcius Dionysius l'a fait pour son fils très doux. »"
+      },
+      {
+        "type": "text",
+        "text": "==Un père, un enfant, un âge compté au jour près, un seul adjectif.== Chaque lettre demande des coups de ciseau et la plaque n'est pas grande. Ce qui reste est ce qui compte."
+      },
+      {
+        "type": "text",
+        "text": "*Pierre* se dit en latin *lapis*, *lapidis*. L'adjectif *lapidarius* qualifie ce qui touche à la pierre, et le style des inscriptions gravées s'appelle le style lapidaire."
+      },
+      {
+        "type": "text",
+        "text": "En français, le mot a d'abord été un nom. Un lapidaire est l'artisan qui taille les pierres précieuses. Au Moyen Âge, c'est aussi un livre qui décrit les pierres et les pouvoirs qu'on leur prête."
+      },
+      {
+        "type": "text",
+        "text": "L'adjectif vient ensuite, par les inscriptions. Puis il quitte la pierre : est lapidaire toute phrase qui a la brièveté et la netteté d'une inscription."
+      },
+      {
+        "type": "text",
+        "text": "On dit **une formule lapidaire**, **une réponse lapidaire**, **un style lapidaire**. Selon le cas, c'est un éloge ou un reproche. La formule lapidaire frappe juste. La réponse lapidaire peut être simplement sèche."
+      },
+      {
+        "type": "text",
+        "text": "*Lapis* a d'autres descendants. *Lapider*, c'est tuer à coups de pierres. *Dilapider*, à l'origine, c'est disperser un bien comme on éparpille des cailloux."
+      },
+      {
+        "type": "text",
+        "text": "Les Romains savaient faire court ailleurs que sur les tombes. Après une campagne éclair en Asie Mineure, César résume sa victoire en trois mots."
+      },
+      {
+        "type": "quote",
+        "quote": "« Veni, vidi, vici. »",
+        "text": "« Je suis venu, j'ai vu, j'ai vaincu. » Selon Suétone, les trois mots furent portés sur un écriteau dans le cortège du triomphe."
+      }
+    ]
+  },
+  {
+    "id": "parangon",
+    "kind": "word",
+    "title": "parangon",
+    "pronunciation": "/pa.ʁɑ̃.gɔ̃/",
+    "hand": "le mot du jour",
+    "hook": "Pour savoir ce que valait un bijou en or, on le frottait sur une pierre noire. **Cette pierre a donné son nom à ce qui sert de modèle.**",
+    "cover": "lesson_orfevre",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_orfevre",
+        "alt": "Peinture flamande : un orfèvre en robe rouge, assis à son comptoir, tient une petite balance ; derrière lui, un couple richement vêtu ; sur les étagères, bagues, perles, corail et aiguières",
+        "caption": "Petrus Christus, *Un orfèvre dans son atelier*, 1449 · Metropolitan Museum of Art. C'est dans une boutique comme celle-ci que l'on éprouvait l'or à la pierre de touche.",
+        "source": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-42353-001.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE PIERRE DE TOUCHE",
+        "word": "parangon",
+        "meta": "/pa.ʁɑ̃.gɔ̃/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Le geste est simple. L'orfèvre prend l'objet en or et le frotte sur une petite pierre noire, très dure, au grain fin. L'or y laisse un trait jaune."
+      },
+      {
+        "type": "text",
+        "text": "À côté, il trace un second trait avec une aiguille d'or dont il connaît exactement la pureté, puis il compare les deux couleurs. Si elles diffèrent, le métal a été allongé de cuivre ou d'argent."
+      },
+      {
+        "type": "text",
+        "text": "Cette pierre s'appelle en français la pierre de touche. En italien, c'est le *paragone*."
+      },
+      {
+        "type": "text",
+        "text": "Le mot italien vient du verbe *paragonare*, « éprouver à la pierre de touche », que l'on rattache, sans certitude, à un verbe grec signifiant « aiguiser, frotter contre »."
+      },
+      {
+        "type": "text",
+        "text": "==De la pierre, l'italien passe à ce qu'elle permet de faire : comparer.== *Paragone* veut encore dire « comparaison » aujourd'hui. Puis il désigne le terme de la comparaison, celui auquel on mesure tous les autres."
+      },
+      {
+        "type": "text",
+        "text": "Le mot traverse l'Espagne, où il devient *parangón*, et arrive en français vers la Renaissance. On dit alors *mettre en parangon* pour « comparer », et l'on a même un verbe, *parangonner*."
+      },
+      {
+        "type": "text",
+        "text": "Les joailliers s'en emparent. Un diamant ou une perle *parangon* est une pierre sans défaut."
+      },
+      {
+        "type": "text",
+        "text": "Il ne reste dans l'usage courant que le sens de modèle parfait. Un parangon est une personne qui incarne une qualité au point de servir de référence : **un parangon de vertu**, **un parangon d'élégance**, **un parangon de courage**."
+      },
+      {
+        "type": "text",
+        "text": "Le mot est littéraire, et il a tourné à l'ironie. Dire de quelqu'un qu'il se pose en parangon de vertu, c'est le plus souvent annoncer qu'on va le prendre en défaut."
+      },
+      {
+        "type": "text",
+        "text": "Quant à *pierre de touche*, l'expression vit toujours au figuré : c'est l'épreuve qui révèle ce qu'une chose vaut vraiment."
+      }
+    ]
+  },
+  {
+    "id": "sérendipité",
+    "kind": "word",
+    "title": "sérendipité",
+    "pronunciation": "/se.ʁɑ̃.di.pi.te/",
+    "hand": "le mot du jour",
+    "hook": "Trois princes décrivent un chameau qu'ils n'ont jamais vu. **Un Anglais a tiré de leur histoire un mot pour les trouvailles que l'on fait sans les chercher.**",
+    "cover": "lesson_serendippo",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_serendippo",
+        "alt": "Page de titre d'un livre ancien imprimé en italien : le titre en capitales, puis une gravure ovale montrant une femme assise qui écrit, avec le mot « Sibylla » en dessous",
+        "caption": "Page de titre du *Peregrinaggio di tre giovani figliuoli del re di Serendippo*, Venise, 1557 : la première version imprimée du conte en Europe · Wikimedia Commons",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Frontespizio_-_Peregrinaggio_di_tre_giovani_figliuoli_del_re_di_Serendippo.jpeg/960px-Frontespizio_-_Peregrinaggio_di_tre_giovani_figliuoli_del_re_di_Serendippo.jpeg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN CONTE",
+        "word": "sérendipité",
+        "meta": "/se.ʁɑ̃.di.pi.te/ · nom féminin"
+      },
+      {
+        "type": "text",
+        "text": "Le 28 janvier 1754, l'écrivain anglais Horace Walpole écrit à un ami installé à Florence. Il vient de faire une petite découverte par hasard et, pour la raconter, il invente un mot : *serendipity*."
+      },
+      {
+        "type": "text",
+        "text": "Il explique d'où il le tire. Il a lu autrefois un conte, *Les Trois Princes de Serendip*, dont les héros trouvaient sans cesse, par accident et par sagacité, des choses qu'ils ne cherchaient pas."
+      },
+      {
+        "type": "text",
+        "text": "Dans le conte, les trois frères voyagent loin de chez eux. Sur une route, ils remarquent que l'herbe n'est broutée que d'un côté, que des bouchées mal mâchées sont tombées à terre, que des traces montrent une patte traînante."
+      },
+      {
+        "type": "text",
+        "text": "Ils croisent un chamelier qui a perdu sa bête et la lui décrivent : borgne, édentée, boiteuse. Ils ne l'ont jamais vue. On les prend pour des voleurs, puis le chameau est retrouvé et leur finesse reconnue."
+      },
+      {
+        "type": "text",
+        "text": "Le conte vient d'Orient. Il est imprimé à Venise en 1557, présenté comme traduit du persan, puis adapté en français au début du XVIIIe siècle. Serendip est un ancien nom de Ceylan, l'actuel Sri Lanka."
+      },
+      {
+        "type": "text",
+        "text": "Le mot de Walpole dort longtemps dans sa correspondance. Ce sont les scientifiques du XXe siècle qui le réveillent, parce qu'il nomme une chose qu'ils connaissent bien. En 1928, Alexander Fleming retrouve une culture de bactéries gâtée par une moisissure, et il y voit la pénicilline."
+      },
+      {
+        "type": "text",
+        "text": "Le français l'adopte tard, sous la forme **sérendipité**, et les dictionnaires courants ne l'accueillent qu'au XXIe siècle. On dit **une découverte faite par sérendipité**, ou **la sérendipité** d'une librairie, où l'on tombe sur le livre voisin de celui qu'on venait chercher."
+      },
+      {
+        "type": "text",
+        "text": "Ce n'est pas un autre nom de la chance. ==Il faut deux choses : un accident, et quelqu'un qui sait le lire.== Mille personnes avaient vu l'herbe broutée d'un seul côté."
+      },
+      {
+        "type": "quote",
+        "quote": "« Dans les champs de l'observation, le hasard ne favorise que les esprits préparés. »",
+        "text": "Louis Pasteur, discours prononcé à Douai en 1854 pour l'installation de la faculté des sciences de Lille. Il ne connaissait pas le mot, et il en donne la meilleure définition."
+      }
+    ]
+  },
+  {
+    "id": "histrion",
+    "kind": "word",
+    "title": "histrion",
+    "pronunciation": "/is.tʁi.jɔ̃/",
+    "hand": "le mot du jour",
+    "hook": "En pleine épidémie, Rome fait venir des danseurs d'Étrurie pour apaiser les dieux. **Leur nom étrusque sert encore à désigner les cabotins.**",
+    "cover": "lesson_danseuretrusque",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_danseuretrusque",
+        "alt": "Petite statuette de bronze verdi par le temps : un personnage danse, un genou plié, les deux bras levés de part et d'autre de la tête",
+        "caption": "Statuette de danseur, bronze étrusque, vers le IVe siècle av. J.-C. · Metropolitan Museum of Art",
+        "source": "https://images.metmuseum.org/CRDImages/gr/web-large/kn252.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN MÉTIER",
+        "word": "histrion",
+        "meta": "/is.tʁi.jɔ̃/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "En 364 avant notre ère, une épidémie ravage Rome depuis des mois. Ni les remèdes ni les prières n'y changent rien. On tente autre chose pour calmer les dieux : des jeux scéniques."
+      },
+      {
+        "type": "text",
+        "text": "Rome n'a encore jamais vu de théâtre, seulement les courses du cirque. Tite-Live raconte qu'on fait venir des artistes d'Étrurie, le pays voisin, au nord du Tibre."
+      },
+      {
+        "type": "text",
+        "text": "Ils ne disent pas un mot. Ils dansent au son de la flûte, à la manière étrusque, avec des mouvements que l'historien juge plutôt gracieux."
+      },
+      {
+        "type": "text",
+        "text": "Les jeunes Romains les imitent, puis ajoutent des vers moqueurs et des gestes. Un métier naît. Comme le danseur se disait *ister* en étrusque, explique Tite-Live, on appelle *histriones* les professionnels de la scène."
+      },
+      {
+        "type": "text",
+        "text": "==Le mot nomme donc un métier, acteur, et c'est l'un des rares que le latin doive aux Étrusques.== En latin, *histrio* n'a rien d'une insulte."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_acteurcomique",
+        "alt": "Statuette de bronze sur un socle : un acteur barbu au masque grimaçant, emmitouflé dans son manteau",
+        "caption": "Statuette d'acteur comique, bronze romain, Ier-IIe siècle · Metropolitan Museum of Art",
+        "source": "https://images.metmuseum.org/CRDImages/gr/web-large/DP20985.jpg"
+      },
+      {
+        "type": "text",
+        "text": "Le métier, lui, est mal vu. À Rome, monter sur scène pour de l'argent fait perdre une partie de ses droits de citoyen. On applaudit l'histrion et on le méprise."
+      },
+      {
+        "type": "text",
+        "text": "C'est ce mépris que le français retient quand il emprunte le mot, à la Renaissance. Un histrion est un mauvais comédien, un bouffon qui force ses effets."
+      },
+      {
+        "type": "text",
+        "text": "Puis la scène s'élargit. On traite d'histrion celui qui se donne en spectacle là où l'on attend du sérieux : **un histrion de la politique**, **faire l'histrion** à la tribune ou sur un plateau de télévision."
+      },
+      {
+        "type": "text",
+        "text": "Le **h** est muet : on écrit *l'histrion* et on fait la liaison dans *les histrions*."
+      },
+      {
+        "type": "text",
+        "text": "La psychiatrie a repris la famille. Elle parle de personnalité *histrionique* pour décrire un besoin constant d'attirer l'attention, là où l'on disait autrefois *hystérique*, un mot avec lequel *histrion* n'a aucun lien d'origine."
+      }
+    ]
+  },
+  {
+    "id": "palinodie",
+    "kind": "word",
+    "title": "palinodie",
+    "pronunciation": "/pa.li.nɔ.di/",
+    "hand": "le mot du jour",
+    "hook": "Un poète grec perd la vue pour avoir dit du mal d'Hélène. **Il la retrouve en chantant exactement le contraire.**",
+    "cover": "lesson_helene",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_helene",
+        "alt": "Dessin léger à la pierre noire : un jeune homme assis, une lyre à la main, retient par le bras une jeune femme debout, drapée, appuyée contre un meuble",
+        "caption": "Jacques-Louis David, *Pâris et Hélène*, dessin, vers 1782-1786 · Metropolitan Museum of Art",
+        "source": "https://images.metmuseum.org/CRDImages/dp/web-large/Fig-2-19_Paris%20and%20Helen_IA-JDavid_Paris_Helen_unframed_IsoC.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN CHANT REPRIS",
+        "word": "palinodie",
+        "meta": "/pa.li.nɔ.di/ · nom féminin"
+      },
+      {
+        "type": "text",
+        "text": "Stésichore vit en Sicile, à Himère, au VIe siècle avant notre ère. C'est un poète que l'on chante dans tout le monde grec."
+      },
+      {
+        "type": "text",
+        "text": "Dans l'un de ses poèmes, il reprend l'histoire que chacun connaît : Hélène, épouse de Ménélas, a suivi Pâris à Troie, et dix ans de guerre en sont sortis. Il la traite en femme infidèle."
+      },
+      {
+        "type": "text",
+        "text": "Peu après, il devient aveugle. La légende, que rapporte Platon, dit qu'il comprend d'où vient le coup : Hélène est fille de Zeus, et on ne l'insulte pas sans risque."
+      },
+      {
+        "type": "text",
+        "text": "Il compose alors un second poème qui défait le premier. Non, dit-il, cette histoire n'est pas vraie : Hélène n'est jamais montée sur les navires, elle n'est jamais allée à Troie. Seul son fantôme y était."
+      },
+      {
+        "type": "text",
+        "text": "Il recouvre aussitôt la vue. Le poème s'appelle la *Palinodie*."
+      },
+      {
+        "type": "text",
+        "text": "*Palin* veut dire « en sens inverse, de nouveau », et *ôidê*, « chant ». ==Une palinodie est un chant repris à rebours.== Le premier élément se retrouve dans *palindrome*, le second dans *ode* et *mélodie*."
+      },
+      {
+        "type": "text",
+        "text": "Le français prend le mot au XVIe siècle, d'abord pour un poème où l'auteur retire ce qu'il a écrit. **Chanter la palinodie** a longtemps voulu dire se rétracter publiquement."
+      },
+      {
+        "type": "text",
+        "text": "Le sens courant est plus large : un revirement complet, le fait de soutenir le contraire de ce que l'on défendait la veille. Il s'emploie surtout au pluriel et en politique : **les palinodies d'un ministre**, **les palinodies du gouvernement**."
+      },
+      {
+        "type": "text",
+        "text": "Le mot juge celui qu'il vise. Changer d'avis peut être honnête. Une palinodie laisse entendre que l'on a tourné avec le vent, par intérêt ou par peur."
+      },
+      {
+        "type": "text",
+        "text": "Platon, lui, s'en sert sans reproche. Dans le *Phèdre*, après avoir parlé contre l'amour, Socrate annonce sa propre palinodie et refait son discours à l'envers."
+      }
+    ]
+  },
+  {
+    "id": "sinécure",
+    "kind": "word",
+    "title": "sinécure",
+    "pronunciation": "/si.ne.kyʁ/",
+    "hand": "le mot du jour",
+    "hook": "Être payé sans avoir rien à faire : l'Église avait prévu le cas, et lui avait donné un nom latin. **Tu connais surtout ce mot à l'envers, quand on dit que ce n'en est pas une.**",
+    "cover": "lesson_chanoine",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_chanoine",
+        "alt": "Dessin à la plume : le profil caricaturé d'un homme à grand chapeau plat, les yeux mi-clos, moustache et barbiche, avec deux lignes manuscrites en italien au bas de la feuille",
+        "caption": "Angelo de Rossi, *Caricature du chanoine Sorri*, dessin à la plume, non daté (l'artiste meurt en 1715). Rien ne dit que ce chanoine-là vivait d'une sinécure · Art Institute of Chicago",
+        "source": "https://www.artic.edu/iiif/2/5709895d-dbc1-575a-f5c0-5213434450a1/full/632,/0/default.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN EMPLOI",
+        "word": "sinécure",
+        "meta": "/si.ne.kyʁ/ · nom féminin"
+      },
+      {
+        "type": "text",
+        "text": "Deux mots latins, collés : *sine*, sans, et *cura*, le soin, la charge. Le français a soudé l'ensemble et posé un accent dessus."
+      },
+      {
+        "type": "text",
+        "text": "*Cura* a laissé d'autres traces. Le **curé** est le prêtre qui a la *cure* des âmes, c'est-à-dire la charge d'une paroisse : baptiser, confesser, enterrer, être là. Et *n'avoir cure* de quelque chose, c'est ne pas s'en soucier."
+      },
+      {
+        "type": "text",
+        "text": "Dans l'Église d'autrefois, une fonction s'accompagne d'un revenu, le bénéfice. Certains bénéfices viennent avec une paroisse à tenir. D'autres non : le droit de l'Église les dit *sine cura*, sans charge d'âmes."
+      },
+      {
+        "type": "text",
+        "text": "Une place de chanoine dans un chapitre, une chapelle dotée par un riche défunt entrent dans cette catégorie. Le titulaire touche la rente. Les fidèles, s'il y en a, sont confiés à un autre, souvent bien moins payé."
+      },
+      {
+        "type": "text",
+        "text": "==Le revenu sans le travail : c'est tout le sens du mot, dès le début.== On comprend que de tels bénéfices aient été recherchés, et distribués aux protégés des puissants."
+      },
+      {
+        "type": "text",
+        "text": "C'est en Angleterre que l'expression latine devient un nom commun, *sinecure*, et qu'elle passe de l'Église à l'État. On y dénonce les charges publiques bien payées dont le titulaire ne met jamais les pieds au bureau. Le français emprunte le mot à l'anglais au XVIIIe siècle."
+      },
+      {
+        "type": "text",
+        "text": "Une sinécure est donc un emploi rémunéré qui ne demande presque aucun travail. On dit **décrocher une sinécure**, **un poste qui est une sinécure**, avec une pointe d'envie ou de reproche. Le mot n'a donné ni verbe ni adjectif d'usage."
+      },
+      {
+        "type": "text",
+        "text": "Mais on l'emploie surtout à la forme négative. **Ce n'est pas une sinécure** se dit d'une tâche pénible, qui demande du temps et des soins : élever des jumeaux, tenir un restaurant, corriger deux cents copies."
+      },
+      {
+        "type": "text",
+        "text": "Dans cette tournure, le sens d'origine est intact, il suffit de déplier la phrase. Ce n'est pas une place de tout repos, donc c'est du travail."
+      }
+    ]
+  },
+  {
+    "id": "cuistre",
+    "kind": "word",
+    "title": "cuistre",
+    "pronunciation": "/kɥistʁ/",
+    "hand": "le mot du jour",
+    "hook": "Dans les collèges d'autrefois, le cuistre servait les maîtres et vivait au milieu d'un savoir qui n'était pas le sien. **Molière en a fait une injure pour pédants.**",
+    "cover": "lesson_savantes",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_savantes",
+        "alt": "Lithographie en noir : un homme en perruque et habit sombre, assis dans un grand fauteuil, lit une feuille à voix haute ; derrière lui, une jeune femme de profil",
+        "caption": "Henri de Toulouse-Lautrec, *Truffier et Moreno dans « Les Femmes savantes »*, lithographie, 1893. Deux comédiens dans la pièce de Molière · Metropolitan Museum of Art",
+        "source": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835685.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN VALET",
+        "word": "cuistre",
+        "meta": "/kɥistʁ/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Deux poètes de salon lisent leurs vers devant leurs admiratrices. Ils commencent par se couvrir de compliments. Quelques répliques plus tard, ils en sont aux injures."
+      },
+      {
+        "type": "quote",
+        "quote": "« Allez, cuistre… »",
+        "text": "Molière, *Les Femmes savantes*, acte III, 1672. Vadius n'a pas le temps de finir sa phrase : la maîtresse de maison s'interpose."
+      },
+      {
+        "type": "text",
+        "text": "L'injure est choisie. Au XVIIe siècle, un cuistre est d'abord un domestique : le valet d'un collège, au service des maîtres et des prêtres qui y enseignent."
+      },
+      {
+        "type": "text",
+        "text": "Le mot vient de plus bas encore. L'ancien français disait *quistre* pour le marmiton, et on le rattache à un bas latin *coquistro*, de la famille de *coquere*, « cuire ». Le cuistre sort de la cuisine."
+      },
+      {
+        "type": "text",
+        "text": "Ce valet a une particularité : il passe ses journées chez les savants. Il entend du latin du matin au soir, en attrape des bribes, et les ressert avec assurance."
+      },
+      {
+        "type": "text",
+        "text": "==Le cuistre est celui qui a fréquenté le savoir sans l'avoir digéré.== De là le sens qui a survécu : un pédant, fier de ses connaissances, qui les étale à tout propos et sans finesse."
+      },
+      {
+        "type": "text",
+        "text": "Traiter un poète de cuistre, c'est donc lui dire deux choses d'un coup : tu es prétentieux, et tu n'es qu'un valet déguisé en savant."
+      },
+      {
+        "type": "text",
+        "text": "Le mot est resté littéraire, et il est sévère. On le rencontre dans des tours comme **quel cuistre**, **un ton de cuistre**, **parler en cuistre**. Le défaut s'appelle la *cuistrerie*."
+      },
+      {
+        "type": "text",
+        "text": "Un second sens s'est ajouté : l'homme grossier, sans savoir-vivre. Les deux se touchent, car le pédant manque d'abord de tact."
+      },
+      {
+        "type": "text",
+        "text": "On le reconnaît vite. Il corrige une faute de français devant toute la tablée, puis cite du latin pour expliquer pourquoi."
+      }
+    ]
+  },
+  {
+    "id": "galimatias",
+    "kind": "word",
+    "title": "galimatias",
+    "pronunciation": "/ga.li.ma.tja/",
+    "hand": "le mot du jour",
+    "hook": "Personne ne sait d'où vient ce mot. **La meilleure histoire que l'on raconte à son sujet est sans doute fausse, et elle lui va très bien.**",
+    "cover": "lesson_peroraison",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_peroraison",
+        "alt": "Lithographie : dans un tribunal, un avocat en robe se renverse en arrière, le bras levé, en pleine envolée ; trois confrères en toque le regardent, les juges au fond",
+        "caption": "Honoré Daumier, *Une péroraison à la Démosthène*, série *Les Gens de justice*, 1847 · Metropolitan Museum of Art. Un avocat du XIXe siècle, pas celui de la légende.",
+        "source": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833795.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE ÉNIGME",
+        "word": "galimatias",
+        "meta": "/ga.li.ma.tja/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Le mot apparaît en 1580 sous la plume de Montaigne, déjà tout formé et sans parents connus. Les dictionnaires notent à son sujet : origine incertaine."
+      },
+      {
+        "type": "text",
+        "text": "Dans les *Essais*, Montaigne raconte qu'un de ses amis s'amusait à tenir devant un pédant « un jargon de galimathias », des phrases sans suite cousues de grands mots. Le pédant, très sérieux, passa la journée à lui répondre."
+      },
+      {
+        "type": "text",
+        "text": "Le sens n'a pas bougé depuis. ==Un galimatias est un discours ou un texte embrouillé, auquel on ne comprend rien==, le plus souvent parce qu'il veut avoir l'air savant."
+      },
+      {
+        "type": "text",
+        "text": "Reste à expliquer le mot, et c'est là qu'arrive le coq. Au XVIIe siècle, on se met à raconter l'histoire d'un procès où il était question du coq d'un certain Mathias."
+      },
+      {
+        "type": "text",
+        "text": "On plaide alors en latin. L'avocat répète si souvent *gallus Mathiae*, « le coq de Mathias », qu'il s'emmêle et lâche *galli Mathias*, « le Mathias du coq ». La salle rit, et l'expression reste."
+      },
+      {
+        "type": "text",
+        "text": "C'est une légende. Aucun document ne l'appuie, et elle a tout d'une explication fabriquée après coup pour un mot que l'on ne comprenait plus."
+      },
+      {
+        "type": "text",
+        "text": "Les autres pistes ne sont pas plus sûres. On a proposé un mot de bas latin désignant des chansons, ou une plaisanterie d'étudiants bâtie sur *gallus*, le coq, surnom de ceux qui disputaient en public, et le grec *mathia*, « savoir »."
+      },
+      {
+        "type": "text",
+        "text": "Le mot s'écrit avec un *s* même au singulier, et ce *s* ne se prononce pas. On dit **un galimatias juridique**, **un galimatias administratif**, **c'est du galimatias**."
+      },
+      {
+        "type": "text",
+        "text": "Son voisin *charabia* vise plutôt une langue mal parlée, incorrecte. Le galimatias peut être d'une grammaire parfaite : c'est la pensée qui s'y perd."
+      },
+      {
+        "type": "text",
+        "text": "On prête à Boileau une distinction restée célèbre. Dans le galimatias simple, l'auteur se comprend et le lecteur non. Dans le galimatias double, ni l'un ni l'autre."
+      }
+    ]
+  },
+  {
+    "id": "panacée",
+    "kind": "word",
+    "title": "panacée",
+    "pronunciation": "/pa.na.se/",
+    "hand": "le mot du jour",
+    "hook": "« Panacée universelle » dit deux fois la même chose. **Pour l'entendre, il faut connaître une déesse grecque qui avait « tout » dans son nom.**",
+    "cover": "lesson_asclepios",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_asclepios",
+        "alt": "Petite tête de marbre blanc sur fond gris : un visage d'homme barbu aux cheveux épais et bouclés, avec des yeux incrustés d'un bleu vif",
+        "caption": "*Tête d'une statuette d'Asclépios*, marbre, IIIe-IIe siècle av. J.-C. Le père est partout dans les musées, sa fille Panacée presque nulle part · Metropolitan Museum of Art",
+        "source": "https://images.metmuseum.org/CRDImages/gr/web-large/LC-17_194_836.jpg"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE DÉESSE",
+        "word": "panacée",
+        "meta": "/pa.na.se/ · nom féminin"
+      },
+      {
+        "type": "text",
+        "text": "Les correcteurs la barrent dans les copies : **panacée universelle** est un pléonasme, comme « monter en haut ». La faute est si répandue qu'on la trouve chez de bons auteurs."
+      },
+      {
+        "type": "text",
+        "text": "La raison est dans le grec. *Pan* veut dire « tout », comme dans *panorama* ou *pandémie*, et *akos* « remède ». ==Une panacée est déjà un remède à tout ; « universelle » n'ajoute rien.=="
+      },
+      {
+        "type": "text",
+        "text": "Avant d'être un nom commun, c'est un nom propre. *Panakeia*, Panacée, est une déesse, fille d'Asclépios, le dieu de la médecine que les Romains appellent Esculape."
+      },
+      {
+        "type": "text",
+        "text": "Asclépios a plusieurs filles, et chacune porte une part du métier. Hygie veille sur la santé que l'on garde, Iaso sur la guérison. Panacée, elle, détient les remèdes, et son nom promet qu'ils soignent tout."
+      },
+      {
+        "type": "quote",
+        "quote": "« Je jure par Apollon médecin, par Asclépios, par Hygie et Panacée… »",
+        "text": "Premiers mots du serment d'Hippocrate, dans ses traductions courantes. Les médecins grecs prenaient la déesse à témoin."
+      },
+      {
+        "type": "text",
+        "text": "Les Anciens donnent aussi son nom à des plantes. Chez les naturalistes latins, plusieurs herbes réputées tout guérir s'appellent *panacea* ou *panaces*."
+      },
+      {
+        "type": "text",
+        "text": "Le mot passe en français au XVIe siècle. Les alchimistes en font l'un de leurs grands buts : à côté de la pierre qui change le plomb en or, ils cherchent la médecine qui guérirait toutes les maladies."
+      },
+      {
+        "type": "text",
+        "text": "Personne ne l'a trouvée, et le mot en porte la marque. Il a quitté la pharmacie pour désigner toute solution censée régler tous les problèmes, et on l'emploie presque toujours pour en douter."
+      },
+      {
+        "type": "text",
+        "text": "On dit que le télétravail **n'est pas la panacée**, qu'**il n'existe pas de panacée** contre le chômage, qu'un ministre présente sa réforme **comme une panacée**. Dans les trois cas, celui qui parle n'y croit pas."
+      },
+      {
+        "type": "text",
+        "text": "Le mot n'a pas de famille en français. Sa sœur Hygie a eu plus de chance : elle a laissé *hygiène*, que l'on prend au sérieux."
       }
     ]
   }

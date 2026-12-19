@@ -42,22 +42,8 @@
         "text": "« …que le gouvernement du peuple, par le peuple, pour le peuple, ne disparaîtra pas de la terre. »"
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "du peuple",
-            "right": "à qui il appartient"
-          },
-          {
-            "left": "par le peuple",
-            "right": "qui l'exerce"
-          },
-          {
-            "left": "pour le peuple",
-            "right": "à qui il sert"
-          }
-        ],
-        "text": "Trois groupes de même longueur. Un seul mot change à chaque fois : **du**, **par**, **pour**."
+        "type": "text",
+        "text": "**Du** peuple : à qui il appartient. **Par** le peuple : qui l'exerce. **Pour** le peuple : à qui il sert. Trois groupes de même longueur, et un seul mot change à chaque fois."
       },
       {
         "type": "text",
@@ -252,22 +238,8 @@
         "quote": "« Pour les vaincre, messieurs, il nous faut **de l'audace, encore de l'audace, toujours de l'audace**, et la France est sauvée. »"
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "de l'audace",
-            "right": "il en faut"
-          },
-          {
-            "left": "encore de l'audace",
-            "right": "il en faut davantage"
-          },
-          {
-            "left": "toujours de l'audace",
-            "right": "il en faut sans fin"
-          }
-        ],
-        "text": "Le nom ne bouge pas. C'est le petit mot devant lui qui monte."
+        "type": "text",
+        "text": "Regarde ce qui change. Le nom ne bouge pas : audace, audace, audace. C'est le petit mot devant lui qui monte : rien, puis « encore », puis « toujours »."
       },
       {
         "type": "text",
@@ -347,18 +319,8 @@
         "text": "mais j'ai le cœur et l'estomac d'un roi, et d'un roi d'Angleterre. » *Stomach*, à l'époque, veut dire le courage."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "le corps",
-            "right": "le cœur"
-          },
-          {
-            "left": "d'une femme",
-            "right": "d'un roi"
-          }
-        ],
-        "text": "La phrase oppose deux à deux : ce qu'ils voient, et ce qu'elle affirme."
+        "type": "text",
+        "text": "La phrase oppose deux à deux ce qu'ils voient et ce qu'elle affirme : le corps et le cœur, la femme et le roi."
       },
       {
         "type": "text",
@@ -428,22 +390,8 @@
         "text": "« Ce 4 Juillet est le vôtre, pas le mien. Vous pouvez vous réjouir ; moi, je dois porter le deuil. »"
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "le vôtre",
-            "right": "pas le mien"
-          },
-          {
-            "left": "vous réjouir",
-            "right": "porter le deuil"
-          },
-          {
-            "left": "vous pouvez",
-            "right": "je dois"
-          }
-        ],
-        "text": "Deux phrases courtes, chacune coupée en deux par une virgule. De chaque côté, un mot répond à l'autre."
+        "type": "text",
+        "text": "Deux phrases courtes, chacune coupée en deux par une virgule. De chaque côté, un mot répond à l'autre : le vôtre et le mien, se réjouir et porter le deuil, pouvoir et devoir."
       },
       {
         "type": "text",
