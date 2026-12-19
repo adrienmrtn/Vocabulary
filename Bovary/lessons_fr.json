@@ -380,6 +380,84 @@
     ]
   },
   {
+    "id": "lincoln-gettysburg",
+    "kind": "speech",
+    "title": "Du peuple, par le peuple, pour le peuple",
+    "hand": "Abraham Lincoln, 1863",
+    "hook": "L'orateur vedette parle deux heures, et on l'a oublié. Lincoln parle deux minutes. **Il en reste trois mots qui changent dans une seule phrase.**",
+    "cover": "lesson_gettysburg",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_gettysburg",
+        "alt": "Une foule dense d'hommes en chapeau ; au centre, un homme tête nue",
+        "caption": "Gettysburg, 19 novembre 1863. Lincoln est au milieu de la foule, tête nue · Bibliothèque du Congrès"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 19 NOVEMBRE 1863",
+        "title": "Du peuple, par le peuple, pour le peuple"
+      },
+      {
+        "type": "text",
+        "text": "Nous sommes dans un cimetière. Quatre mois plus tôt, trois jours de bataille ont fait ici environ 50 000 morts, blessés et disparus. On vient inaugurer les tombes des soldats."
+      },
+      {
+        "type": "text",
+        "text": "La vedette du jour s'appelle Edward Everett, le plus grand orateur du pays. Il parle deux heures. Au président Lincoln, on a seulement demandé « quelques mots »."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_lincoln",
+        "alt": "Portrait photographique d'Abraham Lincoln assis, barbe courte, regard direct",
+        "caption": "Lincoln photographié par Alexander Gardner, onze jours avant le discours"
+      },
+      {
+        "type": "text",
+        "text": "Lincoln se lève. Il parle ==deux minutes : dix phrases==. La dernière se termine ainsi."
+      },
+      {
+        "type": "quote",
+        "quote": "“…that government of the people, by the people, for the people, shall not perish from the earth.”",
+        "text": "« …que le gouvernement du peuple, par le peuple, pour le peuple, ne disparaîtra pas de la terre. »"
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "du peuple",
+            "right": "à qui il appartient"
+          },
+          {
+            "left": "par le peuple",
+            "right": "qui l'exerce"
+          },
+          {
+            "left": "pour le peuple",
+            "right": "à qui il sert"
+          }
+        ],
+        "text": "Trois groupes de même longueur. Un seul mot change à chaque fois : **du**, **par**, **pour**."
+      },
+      {
+        "type": "text",
+        "text": "Cette construction s'appelle un **rythme ternaire**. Deux éléments font une opposition, quatre font une liste. ==Trois, c'est le plus petit nombre qui donne l'impression d'avoir tout dit.=="
+      },
+      {
+        "type": "text",
+        "text": "Everett l'a compris dès le lendemain. Il écrit à Lincoln qu'il aimerait avoir approché l'idée centrale de la journée en deux heures d'aussi près que lui en deux minutes."
+      },
+      {
+        "type": "text",
+        "text": "La formule a traversé l'Atlantique. Ouvre la Constitution française de 1958, article 2 : le principe de la République est le « gouvernement du peuple, par le peuple et pour le peuple »."
+      },
+      {
+        "type": "text",
+        "text": "Deux minutes, dix phrases, trois mots qui changent. La prochaine fois que tu veux qu'on retienne une idée, donne-lui trois temps."
+      }
+    ]
+  },
+  {
     "id": "laconique",
     "kind": "word",
     "title": "laconique",
@@ -451,6 +529,69 @@
     ]
   },
   {
+    "id": "truth-akron",
+    "kind": "speech",
+    "title": "Ain't I a woman?",
+    "hand": "Sojourner Truth, 1851",
+    "hook": "« Ne suis-je pas une femme ? » C'est sa phrase la plus célèbre. **Elle ne l'a très probablement jamais prononcée.**",
+    "cover": "lesson_truth",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_truth",
+        "alt": "Portrait en studio d'une femme noire âgée, coiffe et châle blancs, assise dans un fauteuil",
+        "caption": "Sojourner Truth, vers 1870"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 29 MAI 1851",
+        "title": "Ain't I a woman?"
+      },
+      {
+        "type": "text",
+        "text": "« Ne suis-je pas une femme ? » C'est la phrase la plus célèbre de Sojourner Truth. ==Elle ne l'a très probablement jamais prononcée.=="
+      },
+      {
+        "type": "text",
+        "text": "Akron, dans l'Ohio. Une convention se tient pour les droits des femmes. À la tribune, des pasteurs expliquent qu'elles sont trop faibles pour voter. Une femme noire de haute taille demande la parole."
+      },
+      {
+        "type": "text",
+        "text": "Elle s'appelle Sojourner Truth. Née esclave vers 1797 dans l'État de New York, elle a quitté son maître en 1826. Elle ne sait ni lire ni écrire : tout ce qu'elle dit ce jour-là est improvisé."
+      },
+      {
+        "type": "text",
+        "text": "Un mois plus tard, un journaliste qui était dans la salle, Marius Robinson, publie ce qu'il a entendu."
+      },
+      {
+        "type": "quote",
+        "quote": "« J'ai autant de muscles que n'importe quel homme, et je peux abattre autant de travail que n'importe quel homme. »",
+        "text": "*Anti-Slavery Bugle*, 21 juin 1851. Des arguments, de l'humour. ==Aucune trace de la phrase célèbre.=="
+      },
+      {
+        "type": "text",
+        "text": "Douze ans passent. En 1863, une militante, Frances Gage, publie sa propre version du discours. Elle y ajoute une question, qui revient quatre fois."
+      },
+      {
+        "type": "quote",
+        "quote": "“And ar'n't I a woman?”",
+        "text": "« Et ne suis-je pas une femme ? » La postérité en a fait *Ain't I a woman?*"
+      },
+      {
+        "type": "text",
+        "text": "Un détail trahit la réécriture. Gage prête à Truth le parler des esclaves du Sud. Or Truth a grandi dans le Nord, et sa langue maternelle était le néerlandais."
+      },
+      {
+        "type": "text",
+        "text": "Le procédé, lui, est redoutable. C'est une **question rhétorique** : on la pose sans attendre de réponse, parce que la réponse est évidente. Placée après chaque argument, elle oblige la salle à répondre oui, en silence, quatre fois."
+      },
+      {
+        "type": "text",
+        "text": "C'est la version de Gage que le monde a gardée. Robinson avait noté des arguments. Gage a trouvé le refrain, et ==un refrain voyage plus loin qu'un raisonnement==."
+      }
+    ]
+  },
+  {
     "id": "ostracisme",
     "kind": "word",
     "title": "ostracisme",
@@ -517,6 +658,68 @@
     ]
   },
   {
+    "id": "cicero-catiline",
+    "kind": "speech",
+    "title": "Jusques à quand, Catilina…",
+    "hand": "Cicéron, 63 av. J.-C.",
+    "hook": "Il parle devant tout le Sénat, mais ne s'adresse qu'à un seul homme, assis seul sur son banc. **Chaque phrase lui est jetée au visage, par son nom.**",
+    "cover": "lesson_cicero",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_cicero",
+        "alt": "Buste en pierre sombre d'un homme au visage sévère, drapé dans une toge",
+        "caption": "Buste de Cicéron, d'après un portrait antique · Cleveland Museum of Art"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 8 NOVEMBRE 63 AV. J.-C.",
+        "title": "Jusques à quand, Catilina…"
+      },
+      {
+        "type": "text",
+        "text": "Rome, en 63 avant notre ère. Cicéron est consul, la plus haute charge de la République. Un sénateur ruiné, Catilina, prépare un coup de force pour prendre le pouvoir."
+      },
+      {
+        "type": "text",
+        "text": "La veille, à l'aube, deux conjurés se sont présentés chez Cicéron pour l'assassiner. Prévenu, il a fait fermer sa porte."
+      },
+      {
+        "type": "text",
+        "text": "Il convoque le Sénat, non pas dans sa salle habituelle, mais dans un temple gardé. Catilina a l'audace de venir, et s'assoit. Autour de lui, les sénateurs se lèvent et changent de banc. ==Il reste seul.=="
+      },
+      {
+        "type": "text",
+        "text": "Cicéron pourrait s'adresser à l'assemblée. Il se tourne vers l'homme seul."
+      },
+      {
+        "type": "quote",
+        "quote": "« Quo usque tandem abutere, Catilina, patientia nostra? »",
+        "text": "« Jusques à quand, Catilina, abuseras-tu de notre patience ? »"
+      },
+      {
+        "type": "text",
+        "text": "Regarde où tombe le nom. En latin comme en français, ==« Catilina » est planté au milieu de la phrase==. On ne peut pas la dire sans le regarder."
+      },
+      {
+        "type": "text",
+        "text": "Ce procédé s'appelle une **apostrophe** : l'orateur se détourne de son public pour interpeller directement quelqu'un. Les sénateurs ne sont plus des juges. Ils deviennent les témoins d'un face-à-face."
+      },
+      {
+        "type": "text",
+        "text": "L'effet est physique. Un discours *sur* Catilina, il aurait pu l'écouter en haussant les épaules. Un discours adressé *à* Catilina, devant tous, il doit le subir phrase après phrase."
+      },
+      {
+        "type": "text",
+        "text": "La nuit même, Catilina quitte Rome. Il mourra quelques semaines plus tard, les armes à la main."
+      },
+      {
+        "type": "text",
+        "text": "Deux mille ans après, on cite encore la première phrase. Pour accuser, Cicéron n'a pas décrit son adversaire : il l'a appelé par son nom."
+      }
+    ]
+  },
+  {
     "id": "pantagruélique",
     "kind": "word",
     "title": "pantagruélique",
@@ -569,6 +772,95 @@
       {
         "type": "text",
         "text": "Car le géant ne fait pas que manger. Il rit, il doute, il apprend. Le mot n'a retenu que l'assiette. Rabelais, lui, y mettait une façon de vivre : bien manger, et ne pas se laisser abattre par ce qu'on ne peut pas changer."
+      }
+    ]
+  },
+  {
+    "id": "danton-audace",
+    "kind": "speech",
+    "title": "De l'audace, encore de l'audace",
+    "hand": "Danton, 1792",
+    "hook": "L'ennemi est à quelques jours de marche de Paris. Danton répète trois fois le même nom. **Seul le petit mot placé devant grandit.**",
+    "cover": "lesson_danton",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_danton",
+        "alt": "Gravure : portrait de Danton dans un médaillon ovale, cheveux en bataille, col ouvert",
+        "caption": "Georges Jacques Danton, gravure d'époque · Bibliothèque du Congrès"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 2 SEPTEMBRE 1792",
+        "title": "De l'audace, encore de l'audace, toujours de l'audace"
+      },
+      {
+        "type": "text",
+        "text": "Fin de l'été 1792. Les armées de Prusse et d'Autriche ont passé la frontière. Longwy est tombée. Ce 2 septembre, on apprend que Verdun, dernière place forte avant Paris, est sur le point de céder."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_patrie",
+        "alt": "Gravure : une place de Paris, de la fumée de canon, une foule et des cavaliers",
+        "caption": "*Proclamation de la patrie en danger*, juillet 1792 · Bibliothèque du Congrès"
+      },
+      {
+        "type": "text",
+        "text": "Dans Paris, on enrôle les volontaires. On s'apprête à sonner le tocsin, la cloche d'alarme. La ville hésite entre la panique et la colère."
+      },
+      {
+        "type": "text",
+        "text": "Danton est ministre de la Justice depuis trois semaines. Il monte à la tribune de l'Assemblée et commence par changer le sens de la cloche."
+      },
+      {
+        "type": "quote",
+        "quote": "« Le tocsin qu'on va sonner n'est point un signal d'alarme, c'est la charge sur les ennemis de la patrie. »"
+      },
+      {
+        "type": "text",
+        "text": "Puis vient la phrase."
+      },
+      {
+        "type": "quote",
+        "quote": "« Pour les vaincre, messieurs, il nous faut **de l'audace, encore de l'audace, toujours de l'audace**, et la France est sauvée. »"
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "de l'audace",
+            "right": "il en faut"
+          },
+          {
+            "left": "encore de l'audace",
+            "right": "il en faut davantage"
+          },
+          {
+            "left": "toujours de l'audace",
+            "right": "il en faut sans fin"
+          }
+        ],
+        "text": "Le nom ne bouge pas. C'est le petit mot devant lui qui monte."
+      },
+      {
+        "type": "text",
+        "text": "Cette figure est une **gradation** : une suite qui grimpe, marche après marche. D'ordinaire on change de mot à chaque marche. ==Danton garde le même, et fait monter l'adverbe.=="
+      },
+      {
+        "type": "text",
+        "text": "Essaie sans eux : « il nous faut de l'audace, de l'audace, de l'audace ». La phrase piétine. Avec « encore » et « toujours », elle avance."
+      },
+      {
+        "type": "text",
+        "text": "Dix-huit jours plus tard, à Valmy, l'armée française arrête l'avance prussienne."
+      },
+      {
+        "type": "text",
+        "text": "Ce même 2 septembre a aussi son versant noir : dans les prisons de Paris commencent des massacres qui dureront plusieurs jours. La journée a les deux visages."
+      },
+      {
+        "type": "text",
+        "text": "À Paris, au carrefour de l'Odéon, la statue de Danton porte la phrase sur son socle. Un nom dit trois fois, deux adverbes : il n'en fallait pas plus pour qu'elle tienne dans la pierre."
       }
     ]
   },
@@ -649,6 +941,93 @@
     ]
   },
   {
+    "id": "elizabeth-tilbury",
+    "kind": "speech",
+    "title": "Le cœur et l'estomac d'un roi",
+    "hand": "Élisabeth Ire, 1588",
+    "hook": "Tous les soldats devant elle pensent la même chose : c'est une femme. **Elle le dit avant eux, et bâtit là-dessus sa phrase la plus forte.**",
+    "cover": "lesson_elizabeth",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_elizabeth",
+        "alt": "Gravure : la reine Élisabeth en pied, robe immense brodée, collerette, sceptre et globe",
+        "caption": "Crispijn de Passe d'après Isaac Oliver, *Élisabeth Ire*, 1603 · Art Institute of Chicago"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · AOÛT 1588",
+        "title": "Le cœur et l'estomac d'un roi"
+      },
+      {
+        "type": "text",
+        "text": "Été 1588. L'Espagne a lancé contre l'Angleterre une flotte immense, l'Invincible Armada. Les navires anglais viennent de la disperser au large de Gravelines."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_ryal",
+        "alt": "Deux faces d'une pièce d'or : la reine debout dans un navire, une rose sur un soleil",
+        "caption": "Pièce d'or d'Élisabeth : la reine à bord d'un navire, vers 1584 · Cleveland Museum of Art"
+      },
+      {
+        "type": "text",
+        "text": "Mais le danger n'est pas passé. De l'autre côté de la mer, en Flandre, une armée espagnole attend toujours de débarquer. Les troupes anglaises campent à Tilbury, sur la Tamise."
+      },
+      {
+        "type": "text",
+        "text": "La reine vient en personne, au milieu des soldats. Elle a cinquante-quatre ans et règne depuis près de trente ans."
+      },
+      {
+        "type": "text",
+        "text": "Chaque homme, dans le camp, pense la même chose sans oser le dire : celle qui doit nous mener à la guerre est une femme."
+      },
+      {
+        "type": "text",
+        "text": "Elle le dit à leur place."
+      },
+      {
+        "type": "quote",
+        "quote": "“I know I have the body but of a weak and feeble woman;",
+        "text": "« Je sais que je n'ai que le corps d'une faible femme ;"
+      },
+      {
+        "type": "quote",
+        "quote": "but I have **the heart and stomach of a king**, and of a king of England too.”",
+        "text": "mais j'ai le cœur et l'estomac d'un roi, et d'un roi d'Angleterre. » *Stomach*, à l'époque, veut dire le courage."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "le corps",
+            "right": "le cœur"
+          },
+          {
+            "left": "d'une femme",
+            "right": "d'un roi"
+          }
+        ],
+        "text": "La phrase oppose deux à deux : ce qu'ils voient, et ce qu'elle affirme."
+      },
+      {
+        "type": "text",
+        "text": "Ce procédé s'appelle une **prolepse** : ==formuler soi-même l'objection de l'auditoire, pour choisir la façon d'y répondre.== Une objection que l'orateur a dite tout haut ne peut plus lui être opposée."
+      },
+      {
+        "type": "text",
+        "text": "Si elle n'en avait pas parlé, le doute serait resté dans chaque tête. En le nommant, elle en fait le socle de la phrase suivante."
+      },
+      {
+        "type": "text",
+        "text": "Le texte nous est parvenu par la lettre d'un chapelain présent à Tilbury, écrite trente-cinq ans plus tard. Quant à l'armure qu'elle aurait portée ce jour-là, aucun témoin de 1588 n'en parle."
+      },
+      {
+        "type": "text",
+        "text": "L'armée espagnole n'a jamais débarqué. La phrase, elle, est restée : la meilleure réponse à une objection, c'est de la faire soi-même."
+      }
+    ]
+  },
+  {
     "id": "palimpseste",
     "kind": "word",
     "title": "palimpseste",
@@ -719,6 +1098,91 @@
       {
         "type": "text",
         "text": "Le feuillet du début n'est pas un palimpseste. Mais il a failli l'être mille fois : il aurait suffi qu'un jour quelqu'un manque de peau."
+      }
+    ]
+  },
+  {
+    "id": "douglass-fourth",
+    "kind": "speech",
+    "title": "Ce 4 Juillet est le vôtre",
+    "hand": "Frederick Douglass, 1852",
+    "hook": "On l'invite à célébrer la fête nationale. Il accepte, et ne dit pas une seule fois « notre ». **Tout le discours tient dans la distance entre « vous » et « moi ».**",
+    "cover": "lesson_douglass",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_douglass",
+        "alt": "Daguerréotype dans son écrin : portrait d'un jeune homme noir en costume, regard grave",
+        "caption": "Frederick Douglass, daguerréotype de Samuel J. Miller, 1847-1852 · Art Institute of Chicago"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 5 JUILLET 1852",
+        "title": "Ce 4 Juillet est le vôtre, pas le mien"
+      },
+      {
+        "type": "text",
+        "text": "Rochester, dans l'État de New York. Une société de dames antiesclavagistes invite Frederick Douglass à prononcer le discours de la fête nationale, celle de l'Indépendance américaine."
+      },
+      {
+        "type": "text",
+        "text": "Douglass est né esclave dans le Maryland, vers 1818. Il s'est enfui à vingt ans. Devenu orateur et journaliste, il est l'un des hommes les plus écoutés du pays."
+      },
+      {
+        "type": "text",
+        "text": "Il accepte, à une condition : parler le 5 juillet, pas le 4. Environ six cents personnes viennent l'écouter."
+      },
+      {
+        "type": "text",
+        "text": "Le début est celui qu'on attend : un éloge des hommes qui ont signé la Déclaration d'indépendance. Mais écoute le pronom. Il dit ==« vos pères »==, « votre nation », « votre indépendance »."
+      },
+      {
+        "type": "text",
+        "text": "Puis il pose la question qui retourne la salle."
+      },
+      {
+        "type": "quote",
+        "quote": "“What, to the American slave, is your Fourth of July?”",
+        "text": "« Qu'est-ce, pour l'esclave américain, que votre 4 Juillet ? »"
+      },
+      {
+        "type": "quote",
+        "quote": "“This Fourth of July is **yours, not mine**. You may rejoice, I must mourn.”",
+        "text": "« Ce 4 Juillet est le vôtre, pas le mien. Vous pouvez vous réjouir ; moi, je dois porter le deuil. »"
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "le vôtre",
+            "right": "pas le mien"
+          },
+          {
+            "left": "vous réjouir",
+            "right": "porter le deuil"
+          },
+          {
+            "left": "vous pouvez",
+            "right": "je dois"
+          }
+        ],
+        "text": "Deux phrases courtes, chacune coupée en deux par une virgule. De chaque côté, un mot répond à l'autre."
+      },
+      {
+        "type": "text",
+        "text": "C'est une **antithèse**, mais portée par les mots les plus petits de la langue : les pronoms. ==La grammaire trace la frontière dont parle le discours.=="
+      },
+      {
+        "type": "text",
+        "text": "Douglass ne dit jamais « notre fête ». Il n'a pas besoin d'expliquer qu'il en est exclu : chaque « vous » le rappelle."
+      },
+      {
+        "type": "text",
+        "text": "Son public, pourtant, lui est acquis : ce sont des abolitionnistes. C'est à eux qu'il refuse le confort du « nous »."
+      },
+      {
+        "type": "text",
+        "text": "L'esclavage sera aboli treize ans plus tard. Le discours, lui, se relit chaque été. Il tient dans un pronom."
       }
     ]
   },
@@ -798,6 +1262,75 @@
     ]
   },
   {
+    "id": "jaures-jeunesse",
+    "kind": "speech",
+    "title": "Le courage, c'est…",
+    "hand": "Jean Jaurès, 1903",
+    "hook": "Une remise des prix dans un lycée de province : le genre le plus ennuyeux qui soit. **Jaurès s'en sert pour définir un seul mot, en recommençant chaque phrase de la même façon.**",
+    "cover": "lesson_jaures",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_jaures",
+        "alt": "Photographie : Jean Jaurès de trois quarts, barbe fournie, costume sombre",
+        "caption": "Jean Jaurès, député, photographié par Henri Manuel · Bibliothèque du Congrès"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 30 JUILLET 1903",
+        "title": "Le courage, c'est…"
+      },
+      {
+        "type": "text",
+        "text": "Albi, fin juillet. C'est la distribution des prix au lycée : des parents, des élèves endimanchés, la chaleur. On attend un discours que personne ne retiendra."
+      },
+      {
+        "type": "text",
+        "text": "L'orateur du jour est député du Tarn et vice-président de la Chambre. Mais il est surtout chez lui : vingt ans plus tôt, Jean Jaurès enseignait la philosophie dans ce même lycée."
+      },
+      {
+        "type": "text",
+        "text": "Il parle longuement de la République et de la paix. Puis, dans les dernières minutes, il s'arrête sur un mot. Et il recommence sa phrase, encore et encore."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Le courage, c'est** de chercher la vérité et de la dire ; c'est de ne pas subir la loi du mensonge triomphant qui passe. »"
+      },
+      {
+        "type": "quote",
+        "quote": "« **Le courage, c'est** d'aimer la vie et de regarder la mort d'un regard tranquille. »"
+      },
+      {
+        "type": "quote",
+        "quote": "« **Le courage, c'est** d'aller à l'idéal et de comprendre le réel. »"
+      },
+      {
+        "type": "text",
+        "text": "Cette figure s'appelle une **anaphore** : les mêmes mots ouvrent chaque phrase. Ici, elle transforme le discours en une définition qui n'en finit pas de grandir."
+      },
+      {
+        "type": "text",
+        "text": "L'effet est simple. À la troisième reprise, ==l'auditeur commence la phrase en même temps que l'orateur==. Il ne lui reste qu'à attendre la fin, et c'est la fin qu'il retient."
+      },
+      {
+        "type": "text",
+        "text": "Remarque aussi que Jaurès ne donne jamais *la* définition. Chaque phrase montre une face du mot. Le courage n'est plus une idée, c'est une liste de gestes."
+      },
+      {
+        "type": "text",
+        "text": "La dernière formule est la plus citée : aller à l'idéal, comprendre le réel. Deux verbes, deux mots opposés, et aucun des deux n'est sacrifié."
+      },
+      {
+        "type": "text",
+        "text": "Onze ans plus tard, le 31 juillet 1914, Jaurès est assassiné à Paris, à la veille de la guerre qu'il essayait d'empêcher."
+      },
+      {
+        "type": "text",
+        "text": "Des élèves d'Albi, ce jour de 1903, attendaient un prix. Ils sont repartis avec une définition."
+      }
+    ]
+  },
+  {
     "id": "capharnaüm",
     "kind": "word",
     "title": "capharnaüm",
@@ -860,6 +1393,71 @@
       {
         "type": "text",
         "text": "Le village, lui, est aujourd'hui un champ de ruines très bien rangé, que l'on visite au bord du lac."
+      }
+    ]
+  },
+  {
+    "id": "joseph-surrender",
+    "kind": "speech",
+    "title": "Je ne combattrai plus jamais",
+    "hand": "Chef Joseph, 1877",
+    "hook": "Après une retraite de près de deux mille kilomètres, un homme parle en phrases de cinq ou six mots. **Rien ne les relie, et c'est tout leur art.**",
+    "cover": "lesson_joseph",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_joseph",
+        "alt": "Portrait photographique : un homme âgé au visage grave, grands disques de coquillage aux oreilles, colliers de perles",
+        "caption": "Chef Joseph, photographié par Edward S. Curtis, 1903 · Cleveland Museum of Art"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 5 OCTOBRE 1877",
+        "title": "Je ne combattrai plus jamais"
+      },
+      {
+        "type": "text",
+        "text": "En 1877, l'armée des États-Unis ordonne aux Nez-Percés de la vallée de la Wallowa, dans l'Oregon, de quitter leurs terres pour une réserve."
+      },
+      {
+        "type": "text",
+        "text": "Plusieurs bandes refusent et partent. Environ 750 personnes, dont une majorité de femmes, d'enfants et de vieillards, avec l'armée à leurs trousses."
+      },
+      {
+        "type": "text",
+        "text": "La retraite dure près de quatre mois, sur 1 900 kilomètres de montagnes. Leur but : le Canada."
+      },
+      {
+        "type": "text",
+        "text": "Ils sont rattrapés dans les monts Bear Paw, au Montana. ==La frontière est à soixante-cinq kilomètres.== Il neige. Après cinq jours de siège, l'un des chefs, Joseph, fait porter sa réponse aux officiers."
+      },
+      {
+        "type": "quote",
+        "quote": "« Il fait froid, et nous n'avons pas de couvertures. Les petits enfants meurent de froid. »"
+      },
+      {
+        "type": "text",
+        "text": "Compte les mots. Aucune phrase n'explique la précédente. Il n'y a ni « parce que », ni « donc », ni « alors »."
+      },
+      {
+        "type": "text",
+        "text": "Ce procédé s'appelle la **parataxe** : poser les phrases côte à côte, sans mot de liaison. ==C'est celui qui écoute qui fait les liens==, et ce qu'on a compris seul, on ne peut plus le discuter."
+      },
+      {
+        "type": "text",
+        "text": "Essaie d'ajouter la logique : « Comme il fait froid et que nous n'avons pas de couvertures, les enfants meurent. » Tout y est, et tout est plus faible."
+      },
+      {
+        "type": "quote",
+        "quote": "« Écoutez-moi, mes chefs ! Je suis fatigué ; mon cœur est malade et triste. À partir du point où se tient maintenant le soleil, **je ne combattrai plus jamais**. »"
+      },
+      {
+        "type": "text",
+        "text": "Il faut être honnête sur le texte. Joseph parlait nez-percé. Ses mots ont été traduits par un interprète et notés en anglais par un lieutenant. Jusqu'où le texte lui est fidèle, les historiens en discutent encore."
+      },
+      {
+        "type": "text",
+        "text": "Mais la leçon de style demeure. Quand ce qu'on a à dire est assez lourd, les phrases courtes suffisent. Les relier, ce serait déjà plaider."
       }
     ]
   },
@@ -930,6 +1528,72 @@
       {
         "type": "text",
         "text": "Les médecins, eux, ont gardé le sens grave : pour un psychiatre, la mélancolie est une forme sévère de dépression. Le même mot nomme donc une maladie et un plaisir."
+      }
+    ]
+  },
+  {
+    "id": "antony-caesar",
+    "kind": "speech",
+    "title": "Brutus est un homme honorable",
+    "hand": "Shakespeare, 1599",
+    "hook": "Antoine a promis de ne pas dire un mot contre les assassins de César. Il tient parole : **il ne fait que les louer, avec la même phrase, jusqu'à ce que la foule réclame leur tête.**",
+    "cover": "lesson_caesar",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_caesar",
+        "alt": "Dessin à la plume : dans une salle à colonnes, des hommes en toge se jettent sur un homme qui tombe",
+        "caption": "Vincenzo Camuccini, *L'Assassinat de Jules César*, 1793-1796 · Metropolitan Museum of Art"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · THÉÂTRE, 1599",
+        "title": "Brutus est un homme honorable"
+      },
+      {
+        "type": "text",
+        "text": "Disons-le d'emblée : ce discours est du théâtre. Marc Antoine a bien prononcé l'éloge funèbre de César, en 44 avant notre ère, mais le texte en est perdu. Celui-ci est de Shakespeare, dans sa pièce *Jules César*."
+      },
+      {
+        "type": "text",
+        "text": "César vient d'être assassiné par des sénateurs. Leur chef, Brutus, explique à la foule qu'il a tué par amour de Rome, et la foule l'acclame."
+      },
+      {
+        "type": "text",
+        "text": "Brutus laisse alors Antoine, l'ami de César, parler à son tour. À une condition : ==pas un mot contre les conjurés.=="
+      },
+      {
+        "type": "quote",
+        "quote": "« Amis, Romains, compatriotes, prêtez-moi l'oreille. Je viens ensevelir César, non le louer. »",
+        "text": "*Friends, Romans, countrymen, lend me your ears; I come to bury Caesar, not to praise him.*"
+      },
+      {
+        "type": "text",
+        "text": "Antoine commence par rassurer. Puis il cite Brutus, avec respect."
+      },
+      {
+        "type": "quote",
+        "quote": "« Brutus dit qu'il était ambitieux ; et **Brutus est un homme honorable**. »"
+      },
+      {
+        "type": "text",
+        "text": "La première fois, la phrase sonne juste. Mais Antoine enchaîne. César a rempli les caisses de Rome avec les rançons de ses prisonniers : était-ce de l'ambition ? Et la phrase revient."
+      },
+      {
+        "type": "text",
+        "text": "Quand les pauvres pleuraient, César pleurait avec eux. Par trois fois on lui a offert la couronne, par trois fois il l'a refusée. Et la phrase revient, identique."
+      },
+      {
+        "type": "text",
+        "text": "Ce procédé s'appelle l'**antiphrase** : dire le contraire de ce qu'on pense. D'ordinaire, c'est le ton qui la signale. ==Ici, la phrase ne change pas : ce sont les preuves, autour d'elle, qui la font mentir.=="
+      },
+      {
+        "type": "text",
+        "text": "À la dernière reprise, la foule n'entend plus « honorable ». Elle entend « traître ». Et c'est elle qui le dit, pas Antoine."
+      },
+      {
+        "type": "text",
+        "text": "Il a tenu sa promesse à la lettre : il n'a fait que louer Brutus. Quand on répète un éloge devant des faits qui le contredisent, on n'a plus besoin d'accuser."
       }
     ]
   },
