@@ -178,6 +178,19 @@ struct MainTabView: View {
                     if let idiom = ExpressionCatalog.all.dropFirst().first {
                         ExpressionStoryView(item: idiom, openAll: true)
                     }
+                case "lesson":
+                    if let lesson = LessonCatalog.all.first {
+                        LessonPage(lesson: lesson) {}
+                            .ignoresSafeArea()
+                    }
+                case "lessonread":
+                    if let lesson = LessonCatalog.all.first {
+                        LessonView(lesson: lesson)
+                    }
+                case "lessonend":
+                    if let lesson = LessonCatalog.all.dropFirst().first {
+                        LessonView(lesson: lesson, openAll: true)
+                    }
                 case "trialgift": TrialFlow(onFinish: {}, start: .gift)
                 case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
                 case "trialtimeline": TrialFlow(onFinish: {}, start: .timeline)
@@ -248,6 +261,10 @@ final class TabBarState: ObservableObject {
 
     var visible: Bool { hiders == 0 }
 
+    /// The feed shows a page that is a picture from edge to edge (a lesson):
+    /// the bar turns dark and translucent over it, flush with the bottom.
+    @Published var overImage = false
+
     func hide() { hiders += 1 }
     func show() { hiders = max(0, hiders - 1) }
 }
@@ -257,6 +274,9 @@ final class TabBarState: ObservableObject {
 struct FloatingTabBar: View {
     @Binding var selection: Int
     @AppStorage("theme") private var themeIndex = 0
+    @ObservedObject private var tabBar = TabBarState.shared
+
+    private var overImage: Bool { selection == 0 && tabBar.overImage }
 
     /// On the feed, the bar takes the colours of the feed's theme, so it never
     /// sits as a white slab on a coloured page. Elsewhere it stays white.
@@ -270,6 +290,60 @@ struct FloatingTabBar: View {
     ]
 
     var body: some View {
+        Group {
+            if overImage {
+                flush
+            } else {
+                pill
+            }
+        }
+        .animation(.easeInOut(duration: 0.25), value: overImage)
+    }
+
+    /// Over a picture: no pill, white labels on a dark veil that lets the
+    /// picture show through, down to the bottom edge of the screen.
+    private var flush: some View {
+        HStack(spacing: 0) {
+            ForEach(Self.items.indices, id: \.self) { index in
+                let on = selection == index
+                Button {
+                    selection = index
+                } label: {
+                    VStack(spacing: 3) {
+                        Image(systemName: Self.items[index].symbol + (on ? ".fill" : ""))
+                            .font(.system(size: 20, weight: on ? .semibold : .regular))
+                            .frame(height: 24)
+                        Text(tr(Self.items[index].title))
+                            .font(.figtree(11, on ? .bold : .medium))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                    }
+                    .foregroundStyle(Color.white.opacity(on ? 1 : 0.78))
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 9)
+                    .padding(.bottom, 4)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(PressStyle())
+                .accessibilityLabel(tr(Self.items[index].title))
+                .accessibilityAddTraits(on ? [.isSelected, .isButton] : .isButton)
+            }
+        }
+        .padding(.horizontal, 6)
+        .background(alignment: .top) {
+            Rectangle()
+                .fill(.ultraThinMaterial)
+                .environment(\.colorScheme, .dark)
+                .overlay(Color.black.opacity(0.38))
+                .overlay(alignment: .top) {
+                    Rectangle().fill(Color.white.opacity(0.16)).frame(height: 0.5)
+                }
+                .ignoresSafeArea(edges: .bottom)
+        }
+        .transition(.opacity)
+    }
+
+    private var pill: some View {
         HStack(spacing: 2) {
             ForEach(Self.items.indices, id: \.self) { index in
                 let on = selection == index
