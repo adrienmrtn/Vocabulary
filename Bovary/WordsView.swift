@@ -17,6 +17,10 @@ struct WordsView: View {
     /// word and its choices while the member scrolls.
     @State private var items: [FeedItem] = []
     @State private var story: Idiom?
+    /// The lessons of the day (a word or a great speech, told with pictures),
+    /// and the one being read.
+    @State private var lessons: [Lesson] = []
+    @State private var lesson: Lesson?
     /// The filter and the day the words on screen were chosen with.
     @State private var loaded: String?
     @Environment(\.scenePhase) private var scenePhase
@@ -44,16 +48,28 @@ struct WordsView: View {
                     .id(loaded)
             }
             VStack(spacing: 10) {
-                topBar(theme)
+                if onLesson {
+                    lessonTopBar
+                } else {
+                    topBar(theme)
+                }
                 // The day before the free trial ends, and on its last day.
                 TrialEndingBanner()
                     .padding(.horizontal, 16)
             }
         }
         .animation(.easeInOut(duration: 0.3), value: themeIndex)
+        .animation(.easeInOut(duration: 0.25), value: onLesson)
+        .onChange(of: onLesson, initial: true) { _, over in
+            TabBarState.shared.overImage = over
+        }
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
+            if landed.hasPrefix(FeedItem.lessonPrefix) {
+                Analytics.track("lesson_viewed", ["id": String(landed.dropFirst(FeedItem.lessonPrefix.count))])
+                return
+            }
             if landed.hasPrefix(FeedItem.quizPrefix) {
                 Analytics.track("feed_quiz_viewed", ["slot": String(landed.dropFirst(FeedItem.quizPrefix.count))])
                 return
@@ -98,6 +114,9 @@ struct WordsView: View {
         .fullScreenCover(item: $story) { idiom in
             ExpressionStoryView(item: idiom)
         }
+        .fullScreenCover(item: $lesson) { lesson in
+            LessonView(lesson: lesson)
+        }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
                 .presentationDetents([.large])
@@ -128,8 +147,10 @@ struct WordsView: View {
         words = filter.words()
         if case .everything = filter.kind {
             idioms = ExpressionCatalog.today(count: max(1, words.count / 4), level: WordDifficulty.level)
+            lessons = LessonCatalog.today()
         } else {
             idioms = []
+            lessons = []
         }
         items = layout()
         loaded = key
@@ -162,6 +183,59 @@ struct WordsView: View {
     }
 
     // MARK: Top bar
+
+    /// The page on screen is a lesson: a picture from edge to edge.
+    private var onLesson: Bool {
+        guard !words.isEmpty, let shown = current ?? items.first?.id else { return false }
+        return shown.hasPrefix(FeedItem.lessonPrefix)
+    }
+
+    /// Over a lesson's picture: Bovary's mark, then the filter and the crown in white.
+    private var lessonTopBar: some View {
+        HStack(spacing: 10) {
+            Image("lesson_logo")
+                .resizable()
+                .frame(width: 36, height: 36)
+                .clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
+                .accessibilityHidden(true)
+            Text(verbatim: "Bovary")
+                .font(.slab(20))
+                .foregroundStyle(.white)
+                .shadow(color: .black.opacity(0.35), radius: 6, y: 1)
+            Spacer(minLength: 0)
+            Button {
+                Haptics.tap()
+                showOptions = true
+            } label: {
+                Image(systemName: "slider.horizontal.3")
+                    .font(.system(size: 17, weight: .semibold))
+                    .foregroundStyle(.white)
+                    .frame(width: 44, height: 44)
+                    .background(Circle().fill(Color.black.opacity(0.45)))
+                    .contentShape(Circle())
+            }
+            .buttonStyle(PressStyle())
+            .accessibilityLabel(tr("Feed options"))
+            if !subscriptions.isPremium {
+                Button {
+                    Haptics.tap()
+                    Analytics.track("premium_crown_tapped", ["counting": false])
+                    showOffer = true
+                } label: {
+                    Image(systemName: "crown")
+                        .font(.system(size: 18, weight: .semibold))
+                        .foregroundStyle(.white)
+                        .frame(width: 44, height: 44)
+                        .background(Circle().fill(Color.black.opacity(0.45)))
+                        .contentShape(Circle())
+                }
+                .buttonStyle(PressStyle())
+                .accessibilityLabel(tr("Premium"))
+            }
+        }
+        .padding(.horizontal, 16)
+        .padding(.top, 8)
+    }
 
     private func topBar(_ theme: AppTheme) -> some View {
         HStack(spacing: 10) {
@@ -289,11 +363,20 @@ struct WordsView: View {
     private func layout() -> [FeedItem] {
         var result: [FeedItem] = []
         var pending = idioms[...]
+        // The feed opens on a lesson; the next ones come after the third word,
+        // the ninth, the fifteenth, never where a quiz or an expression falls.
+        var stories = lessons[...]
+        if !words.isEmpty, let first = stories.popFirst() {
+            result.append(.lesson(first))
+        }
         var excluded = Set(words.map(\.text))
         excluded.formUnion(store.state.history.map(\.lemma))
         for (index, word) in words.enumerated() {
             result.append(.word(word))
             let shown = index + 1
+            if shown % 6 == 3, shown < words.count, let next = stories.popFirst() {
+                result.append(.lesson(next))
+            }
             guard shown % 2 == 0, shown < words.count else { continue }
             switch (shown / 2 - 1) % 4 {
             case 0:
@@ -319,8 +402,14 @@ struct WordsView: View {
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
                     ForEach(items) { item in
+                        // A lesson is a picture: it slides whole, as a video would.
+                        let flat = item.isLesson
                         Group {
                             switch item {
+                            case let .lesson(entry):
+                                LessonPage(lesson: entry) {
+                                    lesson = entry
+                                }
                             case let .word(word):
                                 page(word, theme: theme, index: words.firstIndex(of: word) ?? 0)
                             case let .idiom(idiom):
@@ -334,9 +423,9 @@ struct WordsView: View {
                             .frame(width: proxy.size.width, height: proxy.size.height)
                             .scrollTransition(.interactive, axis: .vertical) { content, phase in
                                 content
-                                    .opacity(phase.isIdentity ? 1 : 0.25)
-                                    .scaleEffect(phase.isIdentity ? 1 : 0.9)
-                                    .blur(radius: phase.isIdentity ? 0 : 3)
+                                    .opacity(phase.isIdentity || flat ? 1 : 0.25)
+                                    .scaleEffect(phase.isIdentity || flat ? 1 : 0.9)
+                                    .blur(radius: phase.isIdentity || flat ? 0 : 3)
                             }
                             .id(item.id)
                     }
@@ -958,8 +1047,16 @@ enum FeedItem: Identifiable {
     case word(Word)
     case idiom(Idiom)
     case quiz(FeedQuiz)
+    case lesson(Lesson)
 
     static let idiomPrefix = "idiom:"
+    static let lessonPrefix = "lesson:"
+
+    var isLesson: Bool {
+        if case .lesson = self { return true }
+        return false
+    }
+
     static let quizPrefix = "quiz:"
 
     var id: String {
@@ -967,6 +1064,7 @@ enum FeedItem: Identifiable {
         case let .word(word): return word.text
         case let .idiom(idiom): return Self.idiomPrefix + idiom.id
         case let .quiz(quiz): return Self.quizPrefix + "\(quiz.slot)"
+        case let .lesson(lesson): return Self.lessonPrefix + lesson.id
         }
     }
 }
