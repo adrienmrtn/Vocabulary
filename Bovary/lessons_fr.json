@@ -1,292 +1,1020 @@
 [
- {
-  "id": "sibyllin",
-  "kind": "word",
-  "title": "sibyllin",
-  "pronunciation": "/si.bi.lɛ̃/",
-  "hand": "le mot du jour",
-  "hook": "Une prophétesse écrit ses oracles sur des feuilles. Le vent les disperse, et elle ne les remet jamais en ordre. **De cette femme, le français a tiré un adjectif.**",
-  "cover": "lesson_sibylle",
-  "steps": [
-   {
-    "type": "image",
-    "asset": "lesson_sibylle",
-    "alt": "Fresque : une vieille femme musclée, en robe orange, penchée sur un grand livre",
-    "caption": "Michel-Ange, *La Sibylle de Cumes*, chapelle Sixtine, vers 1510 · Wikimedia Commons"
-   },
-   {
-    "type": "question",
-    "text": "Qui est cette vieille femme penchée sur son livre ?"
-   },
-   {
-    "type": "text",
-    "text": "C'est une **Sibylle**. Dans l'Antiquité, on appelle ainsi les prophétesses qui parlent au nom d'Apollon. Celle-ci vit à Cumes, près de Naples, au fond d'une grotte."
-   },
-   {
-    "type": "text",
-    "text": "Michel-Ange la peint très âgée, et ce n'est pas un hasard. Selon Ovide, Apollon lui avait accordé autant d'années qu'elle tenait de grains de sable dans sa main. Elle avait oublié de demander la jeunesse avec."
-   },
-   {
-    "type": "text",
-    "text": "Virgile raconte comment elle rend ses oracles. Elle les écrit sur des feuilles, qu'elle range en ordre dans sa grotte. Mais qu'une porte s'ouvre, et le vent disperse tout. Elle ne remet jamais les feuilles en place."
-   },
-   {
-    "type": "text",
-    "text": "Ceux qui venaient la consulter repartaient donc avec des fragments : ==des phrases sans suite, qu'il fallait déchiffrer seul==.",
-    "note": "Ovide, *Métamorphoses*, livre XIV · Virgile, *Énéide*, chant III."
-   },
-   {
-    "type": "word",
-    "text": "De cette femme, le français a tiré un adjectif.",
-    "word": "sibyllin",
-    "meta": "/si.bi.lɛ̃/ · adjectif · féminin : sibylline"
-   },
-   {
-    "type": "text",
-    "text": "Est sibyllin ce dont le sens est obscur, difficile à percer : une parole qui semble dire quelque chose d'important, sans qu'on sache quoi."
-   },
-   {
-    "type": "split",
-    "parts": [
-     "sibyll",
-     "in"
-    ],
-    "text": "Le mot se lit en deux morceaux. **Sibyll-**, c'est la Sibylle. **-in**, c'est le suffixe qui veut dire « à la manière de », comme dans *enfantin* ou *cristallin*. Mot à mot : qui parle à la manière de la Sibylle."
-   },
-   {
-    "type": "text",
-    "text": "Il nous vient du latin *sibyllinus*. À Rome, on gardait au Capitole les *livres sibyllins*, un recueil d'oracles que le Sénat faisait consulter en cas de crise."
-   },
-   {
-    "type": "text",
-    "text": "Le mot appartient au registre soutenu. Il se pose sur une parole ou un signe, jamais sur une chose : on parle d'une **réponse sibylline**, de **propos sibyllins**, d'un **sourire sibyllin**."
-   },
-   {
-    "type": "quote",
-    "quote": "Interrogée sur son départ, la ministre s'en est tenue à une réponse sibylline : « Chaque chose en son temps. »"
-   },
-   {
-    "type": "text",
-    "text": "Ses voisins sont *énigmatique*, *hermétique* et *abscons*. Mais sibyllin garde quelque chose de l'oracle : on soupçonne celui qui parle de le faire exprès."
-   },
-   {
-    "type": "text",
-    "text": "Tu connais maintenant le mot, et la femme derrière lui. La prochaine fois qu'on te répondra « on verra », tu sauras comment appeler ça."
-   }
-  ]
- },
- {
-  "id": "king-dream",
-  "kind": "speech",
-  "title": "I have a dream",
-  "hand": "Martin Luther King, 1963",
-  "hook": "250 000 personnes l'écoutent devant le Lincoln Memorial. **Le passage le plus célèbre n'était pas dans ses notes** : une chanteuse, derrière lui, le lui a soufflé.",
-  "cover": "lesson_king",
-  "steps": [
-   {
-    "type": "image",
-    "asset": "lesson_king",
-    "alt": "Martin Luther King parle devant une rangée de micros",
-    "caption": "Martin Luther King à la tribune, Washington, 28 août 1963 · Wikimedia Commons"
-   },
-   {
-    "type": "title",
-    "kicker": "GRAND DISCOURS · 28 AOÛT 1963",
-    "title": "I have a dream"
-   },
-   {
-    "type": "text",
-    "text": "Washington, fin d'été. Martin Luther King a trente-quatre ans. Il est pasteur, et mène depuis huit ans un combat non violent contre la ségrégation."
-   },
-   {
-    "type": "image",
-    "asset": "lesson_aerial",
-    "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
-    "caption": "La foule, du Lincoln Memorial à l'obélisque de Washington · Wikimedia Commons"
-   },
-   {
-    "type": "text",
-    "text": "Ce jour-là, environ 250 000 personnes ont marché jusqu'au Lincoln Memorial pour réclamer des emplois et l'égalité des droits. King est l'un des derniers à prendre la parole."
-   },
-   {
-    "type": "text",
-    "text": "Il commence par un texte écrit, presque juridique. L'Amérique, dit-il, a signé une promesse d'égalité. Pour les Noirs, cette promesse est revenue comme un ==chèque sans provision==."
-   },
-   {
-    "type": "image",
-    "asset": "lesson_mahalia",
-    "alt": "Portrait de la chanteuse Mahalia Jackson, le regard levé",
-    "caption": "Mahalia Jackson, photographiée par Carl Van Vechten, 1962 · Wikimedia Commons"
-   },
-   {
-    "type": "text",
-    "text": "Puis quelque chose se passe. Derrière lui, la chanteuse Mahalia Jackson lui aurait lancé : « Parle-leur du rêve, Martin ! » King écarte ses notes et improvise."
-   },
-   {
-    "type": "quote",
-    "quote": "« I have a dream. »",
-    "text": "« J'ai un rêve. » Il le redit huit fois de suite, toujours en tête de phrase."
-   },
-   {
-    "type": "quote",
-    "quote": "« Je rêve que mes quatre jeunes enfants vivront un jour dans une nation où ils ne seront pas jugés sur la couleur de leur peau, mais sur la valeur de leur caractère. »"
-   },
-   {
-    "type": "split",
-    "parts": [
-     "ana",
-     "phore"
-    ],
-    "text": "Cette figure s'appelle une **anaphore** : répéter les mêmes mots au début de phrases qui se suivent. Du grec **ana-**, « de nouveau », et **pherein**, « porter »."
-   },
-   {
-    "type": "text",
-    "text": "À l'oreille, ==l'anaphore fait le travail d'un refrain==. La foule sait ce qui revient, l'attend, et finit par le porter avec l'orateur. Chaque reprise ajoute une image au rêve sans qu'on perde le fil."
-   },
-   {
-    "type": "image",
-    "asset": "lesson_banner",
-    "alt": "Une jeune manifestante tient un fanion de la Marche sur Washington",
-    "caption": "Une manifestante et son fanion, 28 août 1963 · Wikimedia Commons"
-   },
-   {
-    "type": "text",
-    "text": "Le chèque sans provision était un argument : il parlait à la raison. Le rêve est une image : il parle à tous ceux qui écoutent. King a eu besoin des deux, dans cet ordre."
-   },
-   {
-    "type": "text",
-    "text": "Un argument pour la raison, puis un refrain pour la mémoire. C'est le refrain que le monde a retenu."
-   }
-  ]
- },
- {
-  "id": "anaphore",
-  "kind": "word",
-  "title": "anaphore",
-  "pronunciation": "/a.na.fɔʁ/",
-  "hand": "le mot du jour",
-  "hook": "Répéter le même début, phrase après phrase. **À l'oreille, cela fait le travail d'un refrain** : la foule l'attend, puis le porte avec l'orateur.",
-  "cover": "lesson_aerial",
-  "steps": [
-   {
-    "type": "image",
-    "asset": "lesson_aerial",
-    "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
-    "caption": "La Marche sur Washington, 28 août 1963 · Wikimedia Commons"
-   },
-   {
-    "type": "question",
-    "text": "Comment tenir une foule pareille avec sa seule voix ?"
-   },
-   {
-    "type": "text",
-    "text": "Les orateurs ont un outil très ancien pour cela. Ils reprennent les mêmes mots au début de chaque phrase, jusqu'à ce que la salle les attende."
-   },
-   {
-    "type": "quote",
-    "quote": "« Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré ! »",
-    "text": "Charles de Gaulle, à l'Hôtel de Ville, le 25 août 1944. Un seul mot martelé cinq fois, et la dernière reprise renverse les quatre premières."
-   },
-   {
-    "type": "word",
-    "text": "Ce procédé porte un nom.",
-    "word": "anaphore",
-    "meta": "/a.na.fɔʁ/ · nom féminin"
-   },
-   {
-    "type": "split",
-    "parts": [
-     "ana",
-     "phore"
-    ],
-    "text": "Le mot vient du grec : **ana-**, « de nouveau », et **pherein**, « porter ». Mot à mot : ce que l'on porte de nouveau, ce que l'on ramène."
-   },
-   {
-    "type": "text",
-    "text": "L'anaphore se place toujours ==en tête de phrase ou de vers==. La même reprise placée à la fin s'appelle une *épiphore*."
-   },
-   {
-    "type": "quote",
-    "quote": "« Rome, l'unique objet de mon ressentiment !\nRome, à qui vient ton bras d'immoler mon amant ! »",
-    "text": "Corneille, *Horace*, 1640. Camille maudit sa ville, et chaque vers repart du même nom."
-   },
-   {
-    "type": "text",
-    "text": "À l'oreille, elle fait le travail d'un refrain. On sait ce qui revient, on l'attend, et chaque reprise ajoute une idée sans qu'on perde le fil."
-   },
-   {
-    "type": "text",
-    "text": "La prochaine fois que tu dois convaincre, choisis trois mots et ramène-les trois fois. Tu sauras que tu fais une anaphore."
-   }
-  ]
- },
- {
-  "id": "hugo-misere",
-  "kind": "speech",
-  "title": "Détruire la misère",
-  "hand": "Victor Hugo, 1849",
-  "hook": "À la tribune, Hugo commence par donner raison à ses adversaires. **C'est ce qui rend la suite imparable**, et tout tient dans le choix d'un verbe.",
-  "cover": "lesson_hugo",
-  "steps": [
-   {
-    "type": "image",
-    "asset": "lesson_hugo",
-    "alt": "Portrait photographique de Victor Hugo âgé, barbe blanche, la main contre la tempe",
-    "caption": "Victor Hugo, portrait photographique · Wikimedia Commons"
-   },
-   {
-    "type": "title",
-    "kicker": "GRAND DISCOURS · 9 JUILLET 1849",
-    "title": "Détruire la misère"
-   },
-   {
-    "type": "text",
-    "text": "Nous sommes en 1849. Victor Hugo a quarante-sept ans, il est député. L'Assemblée législative discute d'une proposition sur l'assistance publique, et une partie des élus juge qu'on ne peut rien contre la pauvreté."
-   },
-   {
-    "type": "text",
-    "text": "Hugo monte à la tribune."
-   },
-   {
-    "type": "quote",
-    "quote": "« Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ;"
-   },
-   {
-    "type": "quote",
-    "quote": "mais je suis de ceux qui pensent et qui affirment qu'on peut **détruire la misère**. »"
-   },
-   {
-    "type": "text",
-    "text": "Relis la phrase à voix haute. Tout le poids tombe sur les trois derniers mots."
-   },
-   {
-    "type": "text",
-    "text": "La phrase est bâtie en deux temps. D'abord Hugo concède : « je **ne suis pas de ceux qui**… ». Il donne raison à ses adversaires sur ce que personne ne peut promettre. Puis il retourne la même tournure : « mais je **suis de ceux qui**… »."
-   },
-   {
-    "type": "text",
-    "text": "Cette figure s'appelle une **antithèse** : ==deux idées opposées, coulées dans une construction identique==. Ce qu'il affirme paraît d'autant plus solide qu'il a commencé par céder."
-   },
-   {
-    "type": "text",
-    "text": "Regarde aussi les verbes. La souffrance, on voudrait la *supprimer*, et on ne peut pas. La misère, on peut la *détruire*."
-   },
-   {
-    "type": "split",
-    "parts": [
-     "dé",
-     "truire"
-    ],
-    "text": "Le mot vient du latin *destruere* : **de-**, « défaire », et **struere**, « bâtir ». Détruire, c'est démolir ce qui a été construit."
-   },
-   {
-    "type": "text",
-    "text": "Voilà l'argument caché dans le verbe : si la misère se détruit, c'est qu'elle a été bâtie par les hommes. Une loi peut donc la défaire."
-   },
-   {
-    "type": "text",
-    "text": "Une concession, un « mais », et un verbe bien choisi. ==Hugo n'a eu besoin que d'une phrase.=="
-   }
-  ]
- }
+  {
+    "id": "sibyllin",
+    "kind": "word",
+    "title": "sibyllin",
+    "pronunciation": "/si.bi.lɛ̃/",
+    "hand": "le mot du jour",
+    "hook": "Une prophétesse écrit ses oracles sur des feuilles. Le vent les disperse, et elle ne les remet jamais en ordre. **De cette femme, le français a tiré un adjectif.**",
+    "cover": "lesson_sibylle",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_sibylle",
+        "alt": "Fresque : une vieille femme musclée, en robe orange, penchée sur un grand livre",
+        "caption": "Michel-Ange, *La Sibylle de Cumes*, chapelle Sixtine, vers 1510 · Wikimedia Commons"
+      },
+      {
+        "type": "question",
+        "text": "Qui est cette vieille femme penchée sur son livre ?"
+      },
+      {
+        "type": "text",
+        "text": "C'est une **Sibylle**. Dans l'Antiquité, on appelle ainsi les prophétesses qui parlent au nom d'Apollon. Celle-ci vit à Cumes, près de Naples, au fond d'une grotte."
+      },
+      {
+        "type": "text",
+        "text": "Michel-Ange la peint très âgée, et ce n'est pas un hasard. Selon Ovide, Apollon lui avait accordé autant d'années qu'elle tenait de grains de sable dans sa main. Elle avait oublié de demander la jeunesse avec."
+      },
+      {
+        "type": "text",
+        "text": "Virgile raconte comment elle rend ses oracles. Elle les écrit sur des feuilles, qu'elle range en ordre dans sa grotte. Mais qu'une porte s'ouvre, et le vent disperse tout. Elle ne remet jamais les feuilles en place."
+      },
+      {
+        "type": "text",
+        "text": "Ceux qui venaient la consulter repartaient donc avec des fragments : ==des phrases sans suite, qu'il fallait déchiffrer seul==.",
+        "note": "Ovide, *Métamorphoses*, livre XIV · Virgile, *Énéide*, chant III."
+      },
+      {
+        "type": "word",
+        "text": "De cette femme, le français a tiré un adjectif.",
+        "word": "sibyllin",
+        "meta": "/si.bi.lɛ̃/ · adjectif · féminin : sibylline"
+      },
+      {
+        "type": "text",
+        "text": "Est sibyllin ce dont le sens est obscur, difficile à percer : une parole qui semble dire quelque chose d'important, sans qu'on sache quoi."
+      },
+      {
+        "type": "split",
+        "parts": [
+          "sibyll",
+          "in"
+        ],
+        "text": "Le mot se lit en deux morceaux. **Sibyll-**, c'est la Sibylle. **-in**, c'est le suffixe qui veut dire « à la manière de », comme dans *enfantin* ou *cristallin*. Mot à mot : qui parle à la manière de la Sibylle."
+      },
+      {
+        "type": "text",
+        "text": "Il nous vient du latin *sibyllinus*. À Rome, on gardait au Capitole les *livres sibyllins*, un recueil d'oracles que le Sénat faisait consulter en cas de crise."
+      },
+      {
+        "type": "text",
+        "text": "Le mot appartient au registre soutenu. Il se pose sur une parole ou un signe, jamais sur une chose : on parle d'une **réponse sibylline**, de **propos sibyllins**, d'un **sourire sibyllin**."
+      },
+      {
+        "type": "quote",
+        "quote": "Interrogée sur son départ, la ministre s'en est tenue à une réponse sibylline : « Chaque chose en son temps. »"
+      },
+      {
+        "type": "text",
+        "text": "Ses voisins sont *énigmatique*, *hermétique* et *abscons*. Mais sibyllin garde quelque chose de l'oracle : on soupçonne celui qui parle de le faire exprès."
+      },
+      {
+        "type": "text",
+        "text": "Tu connais maintenant le mot, et la femme derrière lui. La prochaine fois qu'on te répondra « on verra », tu sauras comment appeler ça."
+      }
+    ]
+  },
+  {
+    "id": "king-dream",
+    "kind": "speech",
+    "title": "I have a dream",
+    "hand": "Martin Luther King, 1963",
+    "hook": "250 000 personnes l'écoutent devant le Lincoln Memorial. **Le passage le plus célèbre n'était pas dans ses notes** : une chanteuse, derrière lui, le lui a soufflé.",
+    "cover": "lesson_king",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_king",
+        "alt": "Martin Luther King parle devant une rangée de micros",
+        "caption": "Martin Luther King à la tribune, Washington, 28 août 1963 · Wikimedia Commons"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 28 AOÛT 1963",
+        "title": "I have a dream"
+      },
+      {
+        "type": "text",
+        "text": "Washington, fin d'été. Martin Luther King a trente-quatre ans. Il est pasteur, et mène depuis huit ans un combat non violent contre la ségrégation."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_aerial",
+        "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
+        "caption": "La foule, du Lincoln Memorial à l'obélisque de Washington · Wikimedia Commons"
+      },
+      {
+        "type": "text",
+        "text": "Ce jour-là, environ 250 000 personnes ont marché jusqu'au Lincoln Memorial pour réclamer des emplois et l'égalité des droits. King est l'un des derniers à prendre la parole."
+      },
+      {
+        "type": "text",
+        "text": "Il commence par un texte écrit, presque juridique. L'Amérique, dit-il, a signé une promesse d'égalité. Pour les Noirs, cette promesse est revenue comme un ==chèque sans provision==."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_mahalia",
+        "alt": "Portrait de la chanteuse Mahalia Jackson, le regard levé",
+        "caption": "Mahalia Jackson, photographiée par Carl Van Vechten, 1962 · Wikimedia Commons"
+      },
+      {
+        "type": "text",
+        "text": "Puis quelque chose se passe. Derrière lui, la chanteuse Mahalia Jackson lui aurait lancé : « Parle-leur du rêve, Martin ! » King écarte ses notes et improvise."
+      },
+      {
+        "type": "quote",
+        "quote": "« I have a dream. »",
+        "text": "« J'ai un rêve. » Il le redit huit fois de suite, toujours en tête de phrase."
+      },
+      {
+        "type": "quote",
+        "quote": "« Je rêve que mes quatre jeunes enfants vivront un jour dans une nation où ils ne seront pas jugés sur la couleur de leur peau, mais sur la valeur de leur caractère. »"
+      },
+      {
+        "type": "split",
+        "parts": [
+          "ana",
+          "phore"
+        ],
+        "text": "Cette figure s'appelle une **anaphore** : répéter les mêmes mots au début de phrases qui se suivent. Du grec **ana-**, « de nouveau », et **pherein**, « porter »."
+      },
+      {
+        "type": "text",
+        "text": "À l'oreille, ==l'anaphore fait le travail d'un refrain==. La foule sait ce qui revient, l'attend, et finit par le porter avec l'orateur. Chaque reprise ajoute une image au rêve sans qu'on perde le fil."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_banner",
+        "alt": "Une jeune manifestante tient un fanion de la Marche sur Washington",
+        "caption": "Une manifestante et son fanion, 28 août 1963 · Wikimedia Commons"
+      },
+      {
+        "type": "text",
+        "text": "Le chèque sans provision était un argument : il parlait à la raison. Le rêve est une image : il parle à tous ceux qui écoutent. King a eu besoin des deux, dans cet ordre."
+      },
+      {
+        "type": "text",
+        "text": "Un argument pour la raison, puis un refrain pour la mémoire. C'est le refrain que le monde a retenu."
+      }
+    ]
+  },
+  {
+    "id": "anaphore",
+    "kind": "word",
+    "title": "anaphore",
+    "pronunciation": "/a.na.fɔʁ/",
+    "hand": "le mot du jour",
+    "hook": "Répéter le même début, phrase après phrase. **À l'oreille, cela fait le travail d'un refrain** : la foule l'attend, puis le porte avec l'orateur.",
+    "cover": "lesson_aerial",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_aerial",
+        "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
+        "caption": "La Marche sur Washington, 28 août 1963 · Wikimedia Commons"
+      },
+      {
+        "type": "question",
+        "text": "Comment tenir une foule pareille avec sa seule voix ?"
+      },
+      {
+        "type": "text",
+        "text": "Les orateurs ont un outil très ancien pour cela. Ils reprennent les mêmes mots au début de chaque phrase, jusqu'à ce que la salle les attende."
+      },
+      {
+        "type": "quote",
+        "quote": "« Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré ! »",
+        "text": "Charles de Gaulle, à l'Hôtel de Ville, le 25 août 1944. Un seul mot martelé cinq fois, et la dernière reprise renverse les quatre premières."
+      },
+      {
+        "type": "word",
+        "text": "Ce procédé porte un nom.",
+        "word": "anaphore",
+        "meta": "/a.na.fɔʁ/ · nom féminin"
+      },
+      {
+        "type": "split",
+        "parts": [
+          "ana",
+          "phore"
+        ],
+        "text": "Le mot vient du grec : **ana-**, « de nouveau », et **pherein**, « porter ». Mot à mot : ce que l'on porte de nouveau, ce que l'on ramène."
+      },
+      {
+        "type": "text",
+        "text": "L'anaphore se place toujours ==en tête de phrase ou de vers==. La même reprise placée à la fin s'appelle une *épiphore*."
+      },
+      {
+        "type": "quote",
+        "quote": "« Rome, l'unique objet de mon ressentiment !\nRome, à qui vient ton bras d'immoler mon amant ! »",
+        "text": "Corneille, *Horace*, 1640. Camille maudit sa ville, et chaque vers repart du même nom."
+      },
+      {
+        "type": "text",
+        "text": "À l'oreille, elle fait le travail d'un refrain. On sait ce qui revient, on l'attend, et chaque reprise ajoute une idée sans qu'on perde le fil."
+      },
+      {
+        "type": "text",
+        "text": "La prochaine fois que tu dois convaincre, choisis trois mots et ramène-les trois fois. Tu sauras que tu fais une anaphore."
+      }
+    ]
+  },
+  {
+    "id": "hugo-misere",
+    "kind": "speech",
+    "title": "Détruire la misère",
+    "hand": "Victor Hugo, 1849",
+    "hook": "À la tribune, Hugo commence par donner raison à ses adversaires. **C'est ce qui rend la suite imparable**, et tout tient dans le choix d'un verbe.",
+    "cover": "lesson_hugo",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_hugo",
+        "alt": "Portrait photographique de Victor Hugo âgé, barbe blanche, la main contre la tempe",
+        "caption": "Victor Hugo, portrait photographique · Wikimedia Commons"
+      },
+      {
+        "type": "title",
+        "kicker": "GRAND DISCOURS · 9 JUILLET 1849",
+        "title": "Détruire la misère"
+      },
+      {
+        "type": "text",
+        "text": "Nous sommes en 1849. Victor Hugo a quarante-sept ans, il est député. L'Assemblée législative discute d'une proposition sur l'assistance publique, et une partie des élus juge qu'on ne peut rien contre la pauvreté."
+      },
+      {
+        "type": "text",
+        "text": "Hugo monte à la tribune."
+      },
+      {
+        "type": "quote",
+        "quote": "« Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ;"
+      },
+      {
+        "type": "quote",
+        "quote": "mais je suis de ceux qui pensent et qui affirment qu'on peut **détruire la misère**. »"
+      },
+      {
+        "type": "text",
+        "text": "Relis la phrase à voix haute. Tout le poids tombe sur les trois derniers mots."
+      },
+      {
+        "type": "text",
+        "text": "La phrase est bâtie en deux temps. D'abord Hugo concède : « je **ne suis pas de ceux qui**… ». Il donne raison à ses adversaires sur ce que personne ne peut promettre. Puis il retourne la même tournure : « mais je **suis de ceux qui**… »."
+      },
+      {
+        "type": "text",
+        "text": "Cette figure s'appelle une **antithèse** : ==deux idées opposées, coulées dans une construction identique==. Ce qu'il affirme paraît d'autant plus solide qu'il a commencé par céder."
+      },
+      {
+        "type": "text",
+        "text": "Regarde aussi les verbes. La souffrance, on voudrait la *supprimer*, et on ne peut pas. La misère, on peut la *détruire*."
+      },
+      {
+        "type": "split",
+        "parts": [
+          "dé",
+          "truire"
+        ],
+        "text": "Le mot vient du latin *destruere* : **de-**, « défaire », et **struere**, « bâtir ». Détruire, c'est démolir ce qui a été construit."
+      },
+      {
+        "type": "text",
+        "text": "Voilà l'argument caché dans le verbe : si la misère se détruit, c'est qu'elle a été bâtie par les hommes. Une loi peut donc la défaire."
+      },
+      {
+        "type": "text",
+        "text": "Une concession, un « mais », et un verbe bien choisi. ==Hugo n'a eu besoin que d'une phrase.=="
+      }
+    ]
+  },
+  {
+    "id": "mesquin",
+    "kind": "word",
+    "title": "mesquin",
+    "pronunciation": "/mɛs.kɛ̃/",
+    "hand": "le mot du jour",
+    "hook": "En arabe, le mot désignait le pauvre que l'on plaint. **En français, il désigne celui qui donne peu.** Entre les deux, un très long voyage.",
+    "cover": "lesson_lazarus",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_lazarus",
+        "alt": "Tableau : à droite une table servie et des convives richement vêtus, à gauche un homme à demi nu allongé par terre, des chiens près de lui",
+        "caption": "Jacopo Bassano, *Lazare et le mauvais riche*, vers 1550 · Cleveland Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · SON VOYAGE",
+        "word": "mesquin",
+        "meta": "/mɛs.kɛ̃/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Regarde le tableau. À droite, une table servie, des habits de velours. À gauche, par terre, un homme à demi nu que personne ne regarde. Seuls les chiens s'approchent de lui."
+      },
+      {
+        "type": "text",
+        "text": "C'est la parabole de Lazare et du mauvais riche, dans l'Évangile de Luc. Garde l'image en tête : ==le mot « mesquin » a commencé d'un côté de ce tableau et a fini de l'autre.=="
+      },
+      {
+        "type": "text",
+        "text": "Tout part de l'arabe **miskîn**, qui veut dire « pauvre », « malheureux ». Le mot est très ancien : on le lit déjà, sous la forme *muškēnu*, sur les tablettes de Babylone, il y a près de quatre mille ans."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_alhambra",
+        "alt": "Photographie ancienne : une cour à fines colonnes et arcs sculptés, un homme assis au pied d'un pilier",
+        "caption": "Charles Clifford, une cour de l'Alhambra, Grenade, 1857-1858 · Cleveland Museum of Art"
+      },
+      {
+        "type": "text",
+        "text": "Il entre en Europe par l'Espagne, où l'on a parlé arabe pendant des siècles. Les Espagnols en font **mezquino**, les Italiens **meschino**. Il veut encore dire « pauvre », « misérable »."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "miskîn",
+            "right": "arabe · pauvre"
+          },
+          {
+            "left": "mezquino, meschino",
+            "right": "espagnol, italien · misérable"
+          },
+          {
+            "left": "mesquin",
+            "right": "français · sans générosité"
+          }
+        ],
+        "text": "Le français l'emprunte à son tour. Et là, le sens bascule."
+      },
+      {
+        "type": "text",
+        "text": "On cesse de plaindre celui qui n'a rien. ==On juge celui qui donne peu.== Le mot est passé du pauvre à l'avare, de celui qui manque à celui qui compte."
+      },
+      {
+        "type": "text",
+        "text": "Aujourd'hui, est mesquin ce qui manque de générosité et de grandeur : un geste, un calcul, une remarque. Le mot vise rarement l'argent seul. Il dit surtout la petitesse."
+      },
+      {
+        "type": "quote",
+        "quote": "« Comme tout est pauvre, mesquin, misérable ! »",
+        "text": "Maupassant, *Le Horla*, 1887. Regarde les voisins du mot : il est encore rangé entre « pauvre » et « misérable », comme si la phrase se souvenait du voyage."
+      },
+      {
+        "type": "text",
+        "text": "On parle d'un **esprit mesquin**, d'une **vengeance mesquine**, de **calculs mesquins**. Le nom qui va avec : *mesquinerie*."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_lazarus",
+        "alt": "Le même tableau de Bassano",
+        "caption": "Reviens au tableau."
+      },
+      {
+        "type": "text",
+        "text": "L'homme par terre, c'est le *miskîn*. Celui qui garde sa table pour lui, c'est le mesquin. En quelques siècles, le mot a traversé la pièce."
+      }
+    ]
+  },
+  {
+    "id": "laconique",
+    "kind": "word",
+    "title": "laconique",
+    "pronunciation": "/la.kɔ.nik/",
+    "hand": "le mot du jour",
+    "hook": "Un roi menace Sparte dans une longue phrase. **Les Spartiates lui répondent par un seul mot**, et leur région a donné un adjectif.",
+    "cover": "lesson_spartans",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_spartans",
+        "alt": "Tableau : à gauche un groupe de jeunes filles s'avance, à droite des garçons nus s'échauffent, une ville au loin",
+        "caption": "Edgar Degas, *Petites filles spartiates provoquant des garçons*, vers 1860 · Art Institute of Chicago"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE RÉPLIQUE",
+        "word": "laconique",
+        "meta": "/la.kɔ.nik/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Vers 338 avant notre ère, Philippe de Macédoine, le père d'Alexandre, a soumis presque toute la Grèce. Il reste Sparte. Il lui envoie un message."
+      },
+      {
+        "type": "quote",
+        "quote": "« Si j'entre en Laconie, je vous chasserai de vos terres. »",
+        "text": "La Laconie, c'est la région de Sparte."
+      },
+      {
+        "type": "text",
+        "text": "Les Spartiates lui renvoient leur réponse. Elle tient en un mot."
+      },
+      {
+        "type": "quote",
+        "quote": "« Si. »",
+        "text": "L'échange est rapporté par Plutarque, quelques siècles plus tard."
+      },
+      {
+        "type": "text",
+        "text": "Philippe n'a jamais pris Sparte. Et les Grecs avaient déjà un adjectif pour cette façon de répondre : *lakônikos*, « à la manière de Laconie »."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_chilon",
+        "alt": "Gravure : visage d'un vieil homme aux cheveux en bataille, qui tient un disque poli",
+        "caption": "Jan Muller, *Chilon de Sparte*, 1596 · Art Institute of Chicago"
+      },
+      {
+        "type": "text",
+        "text": "À Sparte, on apprenait aux enfants à se taire, puis à répondre court. Chilon, l'un des Sept Sages de la Grèce, était spartiate : on ne lui prête que des maximes de quelques mots."
+      },
+      {
+        "type": "text",
+        "text": "Autre exemple, aux Thermopyles. Le roi de Perse exige que les Spartiates rendent leurs armes. Léonidas répond : « Viens les prendre. »"
+      },
+      {
+        "type": "text",
+        "text": "Ce n'était pas de la timidité. ==Celui qui répond en un mot montre qu'il n'a pas besoin de se justifier.== La brièveté était une démonstration de force."
+      },
+      {
+        "type": "text",
+        "text": "Le mot a gardé cette nuance. Une réponse laconique est brève, et souvent un peu sèche. On dit aussi **un communiqué laconique**, **un style laconique**. Le nom : *laconisme*."
+      },
+      {
+        "type": "text",
+        "text": "Un seul mot a suffi aux Spartiates pour répondre à un roi. La langue leur en a rendu un."
+      }
+    ]
+  },
+  {
+    "id": "ostracisme",
+    "kind": "word",
+    "title": "ostracisme",
+    "pronunciation": "/ɔs.tʁa.sism/",
+    "hand": "le mot du jour",
+    "hook": "À Athènes, on votait sur des morceaux de pots cassés. **Celui dont le nom revenait le plus partait dix ans**, sans procès ni accusation.",
+    "cover": "lesson_ostrakon",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_ostrakon",
+        "alt": "Un tesson de poterie brun-rouge portant deux lignes d'écriture à l'encre noire",
+        "caption": "Un ostrakon, tesson de poterie qui a servi de support d'écriture. Celui-ci vient d'Égypte, vers l'an 600 · Metropolitan Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN OBJET",
+        "word": "ostracisme",
+        "meta": "/ɔs.tʁa.sism/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Ceci est un **ostrakon** : un morceau de pot cassé sur lequel on a écrit. Dans l'Antiquité, le papyrus coûte cher. Les tessons, eux, traînent partout. C'est le papier brouillon du monde grec."
+      },
+      {
+        "type": "text",
+        "text": "À Athènes, au Ve siècle avant notre ère, ce brouillon sert à voter. Une fois par an, les citoyens peuvent décider d'éloigner un homme jugé trop puissant."
+      },
+      {
+        "type": "text",
+        "text": "Chacun grave un nom sur un tesson. Si six mille votes sont réunis, celui dont le nom revient le plus souvent a dix jours pour quitter la cité. Il part pour dix ans."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_owlcoin",
+        "alt": "Deux faces d'une pièce d'argent : un profil casqué d'Athéna, une chouette",
+        "caption": "Tétradrachme d'Athènes, vers 449-440 av. J.-C. : Athéna et sa chouette · Cleveland Museum of Art"
+      },
+      {
+        "type": "text",
+        "text": "==Ce n'est pas une condamnation.== Il n'y a ni procès ni accusation. L'exilé garde ses biens et sa citoyenneté. On ne lui reproche rien de précis : on le trouve simplement trop grand pour la cité."
+      },
+      {
+        "type": "text",
+        "text": "Plutarque raconte le vote de 482. Un paysan qui ne sait pas écrire tend son tesson à un inconnu et lui demande d'y graver « Aristide ». L'inconnu est Aristide lui-même, surnommé le Juste."
+      },
+      {
+        "type": "quote",
+        "quote": "« Je ne le connais même pas. Mais j'en ai assez de l'entendre partout appeler le Juste. »",
+        "text": "Aristide écrit son propre nom sur le tesson, le rend au paysan, et part en exil."
+      },
+      {
+        "type": "text",
+        "text": "Les archéologues ont retrouvé à Athènes plus de dix mille de ces tessons, avec les noms encore lisibles."
+      },
+      {
+        "type": "text",
+        "text": "Aujourd'hui, on ne vote plus. **Frapper quelqu'un d'ostracisme**, c'est le tenir à l'écart d'un groupe, sans procès non plus. Le verbe : *ostraciser*."
+      },
+      {
+        "type": "text",
+        "text": "Le mot a perdu le vote et les tessons. Il a gardé l'essentiel : ==une mise à l'écart décidée par les autres, sans qu'on ait rien à répondre.=="
+      }
+    ]
+  },
+  {
+    "id": "pantagruélique",
+    "kind": "word",
+    "title": "pantagruélique",
+    "pronunciation": "/pɑ̃.ta.gʁy.e.lik/",
+    "hand": "le mot du jour",
+    "hook": "Bébé, il buvait à chaque repas le lait de quatre mille six cents vaches. **Rabelais a donné un géant à la langue, et un adjectif à la table.**",
+    "cover": "lesson_gargantua",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_gargantua",
+        "alt": "Image populaire en couleurs : un géant barbu attablé, de minuscules serviteurs lui apportent des plats entiers",
+        "caption": "*Le Célèbre Gargantua*, image populaire imprimée par Pellerin à Épinal, vers 1800 · Art Institute of Chicago"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN PERSONNAGE",
+        "word": "pantagruélique",
+        "meta": "/pɑ̃.ta.gʁy.e.lik/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Le géant attablé s'appelle Gargantua. Le mot qui nous occupe vient de son fils, Pantagruel. Chez eux, l'appétit est une affaire de famille."
+      },
+      {
+        "type": "text",
+        "text": "En 1532, à Lyon, paraît un livre signé Alcofribas Nasier. C'est l'anagramme de François Rabelais, médecin de son état. Son héros : un géant nommé Pantagruel."
+      },
+      {
+        "type": "text",
+        "text": "Rabelais n'a pas inventé le nom. Dans le théâtre religieux de l'époque, Pantagruel est un petit diable qui jette du sel dans la bouche des ivrognes endormis, pour leur donner soif."
+      },
+      {
+        "type": "text",
+        "text": "Il en fait un géant, né un jour de grande sécheresse. Bébé, ==il boit à chaque repas le lait de quatre mille six cents vaches.== Le reste du livre est à l'avenant."
+      },
+      {
+        "type": "text",
+        "text": "Le succès est tel que le nom devient adjectif. Est pantagruélique ce qui est digne de Pantagruel : démesuré, et surtout à table."
+      },
+      {
+        "type": "text",
+        "text": "On dit **un repas pantagruélique**, **un appétit pantagruélique**, **un festin pantagruélique**. Hors de la table, le mot est rare. Pour le reste, le père a donné le sien : *gargantuesque*."
+      },
+      {
+        "type": "quote",
+        "quote": "« Certaine gaieté d'esprit confite en mépris des choses fortuites. »",
+        "text": "C'est ainsi que Rabelais définit le *pantagruélisme*, dans le *Quart Livre*, en 1552."
+      },
+      {
+        "type": "text",
+        "text": "Car le géant ne fait pas que manger. Il rit, il doute, il apprend. Le mot n'a retenu que l'assiette. Rabelais, lui, y mettait une façon de vivre : bien manger, et ne pas se laisser abattre par ce qu'on ne peut pas changer."
+      }
+    ]
+  },
+  {
+    "id": "chimérique",
+    "kind": "word",
+    "title": "chimérique",
+    "pronunciation": "/ʃi.me.ʁik/",
+    "hand": "le mot du jour",
+    "hook": "Un lion devant, une chèvre au milieu, un serpent derrière. **Un animal fait de morceaux qui ne vont pas ensemble** : c'est devenu le nom de nos illusions.",
+    "cover": "lesson_redon",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_redon",
+        "alt": "Lithographie en noir : une créature ailée à tête ronde et grands yeux, enroulée sur elle-même dans l'obscurité",
+        "caption": "Odilon Redon, *La Chimère regarda avec effroi toutes choses*, 1886 · Art Institute of Chicago"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN MONSTRE",
+        "word": "chimérique",
+        "meta": "/ʃi.me.ʁik/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "En grec, *khimaira* veut dire « chèvre ». C'est aussi le nom d'un monstre qu'Homère décrit en trois morceaux."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "lion",
+            "right": "devant"
+          },
+          {
+            "left": "chèvre",
+            "right": "au milieu"
+          },
+          {
+            "left": "serpent",
+            "right": "derrière"
+          }
+        ],
+        "text": "Et l'ensemble crache du feu. La Chimère ravage la Lycie, au sud de l'actuelle Turquie."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_chimera",
+        "alt": "Deux faces d'une pièce d'argent antique ; sur l'une, un lion d'où sort une tête de chèvre",
+        "caption": "La Chimère sur une monnaie de Sicyone, vers 431-400 av. J.-C. · Art Institute of Chicago"
+      },
+      {
+        "type": "text",
+        "text": "Un héros, Bellérophon, finit par la tuer, monté sur le cheval ailé Pégase. Regarde la pièce : une tête de chèvre pousse sur le dos du lion."
+      },
+      {
+        "type": "text",
+        "text": "Ce qui frappe les Anciens, ce n'est pas tant sa force que sa composition. ==La Chimère est faite de morceaux qui ne vont pas ensemble.== Un tel animal ne peut pas exister."
+      },
+      {
+        "type": "text",
+        "text": "Le mot quitte donc le mythe. Une **chimère**, c'est une idée assemblée comme le monstre : séduisante, et impossible. Est **chimérique** ce qui n'a aucune chance de se réaliser."
+      },
+      {
+        "type": "quote",
+        "quote": "« Quelle chimère est-ce donc que l'homme ? Quelle nouveauté, quel monstre, quel chaos… »",
+        "text": "Pascal, *Pensées*. Il prend le mot au sens premier : un être fait de pièces contraires."
+      },
+      {
+        "type": "text",
+        "text": "On parle d'**un projet chimérique**, d'**espoirs chimériques**. On le dit aussi d'une personne : **un esprit chimérique** se nourrit d'illusions."
+      },
+      {
+        "type": "text",
+        "text": "Les biologistes ont repris le mot. Pour eux, une chimère est un organisme dont les cellules viennent de deux individus différents. Celle-là existe bel et bien."
+      }
+    ]
+  },
+  {
+    "id": "palimpseste",
+    "kind": "word",
+    "title": "palimpseste",
+    "pronunciation": "/pa.lɛ̃p.sɛst/",
+    "hand": "le mot du jour",
+    "hook": "Au Moyen Âge, on grattait les vieux livres pour écrire par-dessus. **Mais le premier texte finit par remonter.**",
+    "cover": "lesson_leaf",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_leaf",
+        "alt": "Un feuillet de parchemin jauni couvert de deux colonnes d'écriture gothique noire, avec des initiales rouges et bleues",
+        "caption": "Feuillet de missel sur parchemin, vers 1330-1340 · Cleveland Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN MANUSCRIT",
+        "word": "palimpseste",
+        "meta": "/pa.lɛ̃p.sɛst/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Ce feuillet est en parchemin : une peau de veau, de mouton ou de chèvre, tendue, raclée, poncée. Pour un seul livre, il faut un troupeau. Au Moyen Âge, la page blanche est un luxe."
+      },
+      {
+        "type": "text",
+        "text": "Alors on recycle. On prend un vieux livre qu'on ne lit plus, on lave l'encre, on gratte la peau, et on écrit autre chose par-dessus."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "palin",
+            "right": "de nouveau"
+          },
+          {
+            "left": "psân",
+            "right": "gratter"
+          }
+        ],
+        "text": "En grec, *palimpsêstos* : « gratté de nouveau ». Un palimpseste est un manuscrit écrit sur un autre."
+      },
+      {
+        "type": "text",
+        "text": "Seulement, l'encre ancienne a mordu dans la peau. ==Avec le temps, le premier texte remonte.== On voit des lignes pâles sous les lignes noires."
+      },
+      {
+        "type": "text",
+        "text": "En 1229, un copiste a besoin de parchemin pour un livre de prières. Il gratte un vieux volume de mathématiques, plie les feuilles en deux et écrit en travers."
+      },
+      {
+        "type": "text",
+        "text": "En 1906, un savant danois, Johan Heiberg, examine ce livre de prières à Constantinople. Sous les psaumes, il reconnaît des traités d'Archimède, dont un que l'on croyait perdu : *La Méthode*."
+      },
+      {
+        "type": "text",
+        "text": "Vendu aux enchères en 1998, le manuscrit a été photographié sous toutes les lumières possibles, jusqu'aux rayons X, pour faire reparaître le texte effacé."
+      },
+      {
+        "type": "quote",
+        "quote": "« Qu'est-ce que le cerveau humain, sinon un palimpseste immense et naturel ? »",
+        "text": "Baudelaire, *Les Paradis artificiels*, 1860, d'après Thomas De Quincey."
+      },
+      {
+        "type": "text",
+        "text": "C'est ce sens que le mot a pris. On dit d'une ville, d'un visage, d'une mémoire qu'ils sont **un palimpseste** quand on y devine les couches plus anciennes sous la dernière."
+      },
+      {
+        "type": "text",
+        "text": "Le feuillet du début n'est pas un palimpseste. Mais il a failli l'être mille fois : il aurait suffi qu'un jour quelqu'un manque de peau."
+      }
+    ]
+  },
+  {
+    "id": "espiègle",
+    "kind": "word",
+    "title": "espiègle",
+    "pronunciation": "/ɛs.pjɛgl/",
+    "hand": "le mot du jour",
+    "hook": "Un farceur allemand nommé Eulenspiegel. **Le français a mal entendu son nom**, et en a fait un adjectif.",
+    "cover": "lesson_eulenspiegel",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_eulenspiegel",
+        "alt": "Gravure : une famille de mendiants en marche, l'homme joue de la cornemuse, des enfants dans une hotte, une chouette sur l'épaule d'un enfant",
+        "caption": "Lucas de Leyde, *Les Mendiants*, dit aussi *L'Espiègle*, 1520 · Metropolitan Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN NOM MAL ENTENDU",
+        "word": "espiègle",
+        "meta": "/ɛs.pjɛgl/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Vers 1510, on imprime à Strasbourg un petit livre en allemand. Il raconte les tours d'un vagabond nommé Till Eulenspiegel, qui se moque des artisans, des curés et des princes."
+      },
+      {
+        "type": "text",
+        "text": "Sa méthode : prendre les ordres au pied de la lettre. Un boulanger lui dit, agacé, de cuire « des chouettes et des singes ». Till façonne toute la pâte en chouettes et en singes, puis va les vendre à son compte."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_owlbirds",
+        "alt": "Gravure ornementale : des rinceaux de feuillage, et dans le bas une chouette entourée de petits oiseaux",
+        "caption": "Martin Schongauer, *Ornement à la chouette houspillée par les oiseaux*, vers 1474 · Art Institute of Chicago"
+      },
+      {
+        "type": "text",
+        "text": "Son nom est un rébus. *Eule*, la chouette. *Spiegel*, le miroir. Sur les gravures, Till tient l'une et l'autre."
+      },
+      {
+        "type": "text",
+        "text": "Le livre est traduit en français en 1532. Le héros y devient bientôt Ulespiègle. Et là, l'oreille française se trompe."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "Eulenspiegel",
+            "right": "le nom allemand"
+          },
+          {
+            "left": "Ulespiègle",
+            "right": "le nom traduit"
+          },
+          {
+            "left": "l'espiègle",
+            "right": "ce qu'on a cru entendre"
+          }
+        ],
+        "text": "On a pris le début du nom pour un article. Le personnage est devenu un nom commun : *un espiègle*."
+      },
+      {
+        "type": "text",
+        "text": "Au début, le mot est rude : un espiègle est un fourbe, un mauvais plaisant. Puis il s'adoucit. ==Il ne reste que la malice, sans la méchanceté.=="
+      },
+      {
+        "type": "text",
+        "text": "Aujourd'hui, on le dit surtout d'un enfant, ou de ce qui en garde l'air : **un regard espiègle**, **un sourire espiègle**. Le nom : *espièglerie*."
+      },
+      {
+        "type": "text",
+        "text": "Till prenait les mots au pied de la lettre. Le français lui a rendu la pareille : il a pris son nom de travers, et l'a gardé."
+      }
+    ]
+  },
+  {
+    "id": "capharnaüm",
+    "kind": "word",
+    "title": "capharnaüm",
+    "pronunciation": "/ka.faʁ.na.ɔm/",
+    "hand": "le mot du jour",
+    "hook": "Un village de Galilée, et une maison si pleine qu'on y entre par le toit. **Le désordre de ton grenier porte son nom.**",
+    "cover": "lesson_capernaum",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_capernaum",
+        "alt": "Miniature moghole : dans une maison à étages, un homme alité entouré de personnages ; texte calligraphié en haut",
+        "caption": "*Jésus guérit le fils de l'officier à Capharnaüm*, manuscrit moghol, 1602-1604 · Cleveland Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN LIEU",
+        "word": "capharnaüm",
+        "meta": "/ka.faʁ.na.ɔm/ · nom masculin"
+      },
+      {
+        "type": "text",
+        "text": "Capharnaüm existe. C'est un village de pêcheurs au bord du lac de Tibériade, en Galilée. En hébreu, *Kfar Nahum* : le village de Nahum."
+      },
+      {
+        "type": "text",
+        "text": "Les Évangiles y placent plusieurs épisodes. L'un d'eux, chez Marc, a fait la fortune du mot."
+      },
+      {
+        "type": "text",
+        "text": "Jésus est dans une maison. La nouvelle se répand, et il vient tant de monde qu'on ne peut plus approcher de la porte."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_paralytic",
+        "alt": "Gravure : un paysage de village avec des maisons de bois, des personnages portent un homme sur un brancard",
+        "caption": "Simon Frisius d'après Hendrick Hondius, *La Guérison du paralytique*, vers 1600-1620 · Art Institute of Chicago"
+      },
+      {
+        "type": "text",
+        "text": "Quatre hommes arrivent avec un paralysé sur un brancard. Impossible d'entrer. Ils montent sur le toit, y font un trou et descendent le brancard par l'ouverture."
+      },
+      {
+        "type": "text",
+        "text": "==Une maison bondée, où l'on entre par le toit.== Pendant des siècles, les fidèles entendent cette scène à l'église. Le nom du village finit par désigner tout endroit où l'on ne peut plus mettre un pied."
+      },
+      {
+        "type": "text",
+        "text": "Le sens d'aujourd'hui s'installe au XIXe siècle : un lieu encombré d'objets en désordre. Un vieux mot régional qui lui ressemble, *cafourniau*, « débarras », l'a sans doute aidé."
+      },
+      {
+        "type": "quote",
+        "quote": "« …un cabinet, sous les toits, plein des ustensiles et des marchandises de sa profession. »",
+        "text": "Flaubert, *Madame Bovary*, 1857. C'est le réduit du pharmacien Homais, qui l'appelle fièrement son capharnaüm."
+      },
+      {
+        "type": "text",
+        "text": "On dit **quel capharnaüm !** devant une chambre, un grenier, un bureau. Attention au tréma sur le **ü** : on prononce « na-om »."
+      },
+      {
+        "type": "text",
+        "text": "Le village, lui, est aujourd'hui un champ de ruines très bien rangé, que l'on visite au bord du lac."
+      }
+    ]
+  },
+  {
+    "id": "mélancolie",
+    "kind": "word",
+    "title": "mélancolie",
+    "pronunciation": "/me.lɑ̃.kɔ.li/",
+    "hand": "le mot du jour",
+    "hook": "Pendant deux mille ans, les médecins ont cru à un liquide qui n'existe pas. **Il a laissé son nom à une tristesse.**",
+    "cover": "lesson_melencolia",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_melencolia",
+        "alt": "Gravure : une figure ailée assise, la tête appuyée sur le poing, entourée d'outils, d'une sphère, d'un polyèdre, d'un chien endormi",
+        "caption": "Albrecht Dürer, *Melencolia I*, 1514 · Cleveland Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UN TABLEAU",
+        "word": "mélancolie",
+        "meta": "/me.lɑ̃.kɔ.li/ · nom féminin"
+      },
+      {
+        "type": "text",
+        "text": "Elle a des ailes et ne vole pas. Un compas à la main, et elle ne trace rien. Autour d'elle, des outils abandonnés. Dürer a écrit le titre dans le ciel, sur la banderole que porte une chauve-souris."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "mélas",
+            "right": "noir"
+          },
+          {
+            "left": "kholê",
+            "right": "bile"
+          }
+        ],
+        "text": "En grec, *melankholia* : la bile noire."
+      },
+      {
+        "type": "text",
+        "text": "Pour les médecins grecs, le corps contient quatre liquides : le sang, le flegme, la bile jaune et la bile noire. La santé, c'est leur équilibre. Trop de bile noire, et l'on devient triste et craintif sans raison."
+      },
+      {
+        "type": "text",
+        "text": "La bile noire n'existe pas. Mais la théorie a tenu deux mille ans, et elle a laissé ses mots : la *colère* vient de la bile, le *flegme* a donné « flegmatique », l'*humeur* désignait ces liquides."
+      },
+      {
+        "type": "text",
+        "text": "Un texte attribué à Aristote pose une question qui change tout : pourquoi les hommes d'exception, philosophes, poètes, artistes, sont-ils tous mélancoliques ?"
+      },
+      {
+        "type": "text",
+        "text": "==La maladie devient la marque du génie.== C'est cette mélancolie-là que Dürer grave en 1514 : une intelligence qui a tous les instruments sous la main et reste arrêtée."
+      },
+      {
+        "type": "quote",
+        "quote": "« La mélancolie, c'est le bonheur d'être triste. »",
+        "text": "Victor Hugo, *Les Travailleurs de la mer*, 1866."
+      },
+      {
+        "type": "text",
+        "text": "Avec les romantiques, le mot s'adoucit encore. Il désigne une tristesse vague, presque agréable, sans cause précise : **une douce mélancolie**, **un air mélancolique**."
+      },
+      {
+        "type": "text",
+        "text": "Les médecins, eux, ont gardé le sens grave : pour un psychiatre, la mélancolie est une forme sévère de dépression. Le même mot nomme donc une maladie et un plaisir."
+      }
+    ]
+  },
+  {
+    "id": "candide",
+    "kind": "word",
+    "title": "candide",
+    "pronunciation": "/kɑ̃.did/",
+    "hand": "le mot du jour",
+    "hook": "À Rome, celui qui voulait être élu blanchissait sa toge à la craie. **Le candidat et le candide portent le même blanc.**",
+    "cover": "lesson_togatus",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_togatus",
+        "alt": "Statue de marbre blanc sans tête : un homme drapé dans une toge aux plis profonds, sur fond noir",
+        "caption": "Statue d'un homme en toge, marbre, Ier siècle · Metropolitan Museum of Art"
+      },
+      {
+        "type": "word",
+        "kicker": "UN MOT · UNE COULEUR",
+        "word": "candide",
+        "meta": "/kɑ̃.did/ · adjectif"
+      },
+      {
+        "type": "text",
+        "text": "Le latin a deux mots pour le blanc. *Albus*, c'est le blanc mat. *Candidus*, c'est le blanc qui brille, celui de la neige au soleil."
+      },
+      {
+        "type": "text",
+        "text": "Il vient du verbe *candere*, « être chauffé à blanc ». La famille est restée : *chandelle*, *incandescent*, *candeur*."
+      },
+      {
+        "type": "text",
+        "text": "À Rome, celui qui brigue une élection se promène dans une toge blanchie à la craie, pour qu'on le remarque et qu'on le croie sans tache. Cette toge s'appelle la *toga candida*."
+      },
+      {
+        "type": "rows",
+        "rows": [
+          {
+            "left": "candidus",
+            "right": "blanc éclatant"
+          },
+          {
+            "left": "candidatus",
+            "right": "vêtu de blanc"
+          },
+          {
+            "left": "candidat, candide",
+            "right": "deux mots français"
+          }
+        ],
+        "text": "==Le candidat et le candide portent le même blanc.=="
+      },
+      {
+        "type": "text",
+        "text": "Déjà en latin, le mot passe de la couleur au caractère. Une âme *candida* est une âme franche, sans arrière-pensée. Le français reprend ce sens : est candide celui qui ne cache rien."
+      },
+      {
+        "type": "image",
+        "asset": "lesson_voltaire",
+        "alt": "Gravure : portrait de Voltaire souriant, en perruque, dans un médaillon ovale orné",
+        "caption": "Étienne Ficquet d'après Maurice-Quentin de La Tour, *Voltaire*, 1762 · Art Institute of Chicago"
+      },
+      {
+        "type": "text",
+        "text": "En 1759 paraît, sans nom d'auteur, un petit roman : *Candide ou l'Optimisme*. Tout le monde reconnaît Voltaire."
+      },
+      {
+        "type": "quote",
+        "quote": "« Il avait le jugement assez droit, avec l'esprit le plus simple ; c'est, je crois, pour cette raison qu'on le nommait Candide. »",
+        "text": "Voltaire, *Candide*, chapitre premier."
+      },
+      {
+        "type": "text",
+        "text": "Le héros croit tout ce qu'on lui dit et traverse toutes les catastrophes du siècle. Après lui, le mot penche. ==La franchise devient de la naïveté.=="
+      },
+      {
+        "type": "text",
+        "text": "Aujourd'hui, **une question candide** est posée sans malice, et parfois sans prudence. Et l'on dit de quelqu'un qu'il est **faussement candide** quand il joue l'innocent."
+      },
+      {
+        "type": "text",
+        "text": "Le candidat se blanchit pour qu'on lui fasse confiance. Le candide n'a pas besoin de craie. Deux mille ans plus tard, on se méfie un peu des deux."
+      }
+    ]
+  }
 ]
