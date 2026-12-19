@@ -41,22 +41,8 @@
         "quote": "“…that government **of the people, by the people, for the people**, shall not perish from the earth.”"
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "of the people",
-            "right": "whose it is"
-          },
-          {
-            "left": "by the people",
-            "right": "who runs it"
-          },
-          {
-            "left": "for the people",
-            "right": "whom it serves"
-          }
-        ],
-        "text": "Three groups of the same length. Only one word changes each time: **of**, **by**, **for**."
+        "type": "text",
+        "text": "**Of** the people: whose it is. **By** the people: who runs it. **For** the people: whom it serves. Three groups of the same length, and only one word changes each time."
       },
       {
         "type": "text",
@@ -243,22 +229,8 @@
         "text": "The sentence is built in two movements. First Hugo concedes: “I am **not one of those who**…”. He grants his opponents what no one can promise. Then he turns the same phrase around: “but I **am one of those who**…”."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "suffering",
-            "right": "misery"
-          },
-          {
-            "left": "abolish",
-            "right": "destroy"
-          },
-          {
-            "left": "cannot",
-            "right": "can"
-          }
-        ],
-        "text": "Everything hinges on one word: **but**."
+        "type": "text",
+        "text": "Everything hinges on one word: **but**. Before it, suffering, which cannot be abolished. After it, misery, which can be destroyed."
       },
       {
         "type": "text",
@@ -333,22 +305,8 @@
         "text": "*De l'audace, encore de l'audace, toujours de l'audace.*"
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "audacity",
-            "right": "we need some"
-          },
-          {
-            "left": "more audacity",
-            "right": "we need more"
-          },
-          {
-            "left": "always audacity",
-            "right": "we need it without end"
-          }
-        ],
-        "text": "The noun does not move. The small word in front of it climbs."
+        "type": "text",
+        "text": "Look at what changes. The noun does not move: audacity, audacity, audacity. The small word in front of it climbs: nothing, then “more”, then “always”."
       },
       {
         "type": "text",
@@ -427,18 +385,8 @@
         "text": "*Stomach*, at the time, meant courage."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "the body",
-            "right": "the heart"
-          },
-          {
-            "left": "of a woman",
-            "right": "of a king"
-          }
-        ],
-        "text": "The sentence sets them in pairs: what they see, and what she claims."
+        "type": "text",
+        "text": "The sentence sets what they see against what she claims, in pairs: the body and the heart, the woman and the king."
       },
       {
         "type": "text",
@@ -506,22 +454,8 @@
         "quote": "“This Fourth of July is **yours, not mine**. You may rejoice, I must mourn.”"
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "yours",
-            "right": "not mine"
-          },
-          {
-            "left": "rejoice",
-            "right": "mourn"
-          },
-          {
-            "left": "you may",
-            "right": "I must"
-          }
-        ],
-        "text": "Two short sentences, each cut in two by a comma. On either side, one word answers another."
+        "type": "text",
+        "text": "Two short sentences, each cut in two by a comma. On either side, one word answers another: yours and mine, rejoice and mourn, may and must."
       },
       {
         "type": "text",

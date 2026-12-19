@@ -29,7 +29,7 @@ struct Lesson: Identifiable, Decodable, Hashable {
 
 /// One passage of a lesson: what one tap on the button brings.
 /// `type` says which fields are read: image, question, text, title, word,
-/// split, rows, quote, quiz or mould.
+/// split, quote, quiz or mould.
 struct LessonStep: Decodable {
     let type: String
     var text: String?
@@ -43,19 +43,12 @@ struct LessonStep: Decodable {
     var meta: String?
     var quote: String?
     var parts: [String]?
-    var rows: [LessonRow]?
     var heading: String?
     var options: [String]?
     var answer: Int?
     var right: String?
     var wrong: String?
     var topics: [LessonTopic]?
-}
-
-/// One line of a "rows" passage: a term and, facing it, what it means.
-struct LessonRow: Decodable {
-    let left: String
-    let right: String
 }
 
 /// A subject to try a figure of speech on, and the sentences it gives.
@@ -319,6 +312,7 @@ struct LessonView: View {
     @State private var picked: [Int: Int] = [:]
     @State private var topic: [Int: Int] = [:]
     @State private var opened = Date()
+    @State private var cheering = false
 
     private var count: Int { lesson.steps.count }
     private var finished: Bool { revealed >= count }
@@ -371,9 +365,17 @@ struct LessonView: View {
         }
         .background(Color.white.ignoresSafeArea())
         .foregroundStyle(Color.ink)
+        .overlay {
+            if cheering {
+                LessonBravo(title: lesson.title, still: reduceMotion) { dismiss() }
+                    .transition(.opacity)
+            }
+        }
         .onAppear {
             opened = Date()
             if openAll { revealed = count }
+            // CI screenshots can show the end of a lesson: -screenshotLessonBravo 1
+            if openAll, UserDefaults.standard.string(forKey: "screenshotLessonBravo") != nil { cheering = true }
         }
         .onDisappear {
             Analytics.track("lesson_closed", [
@@ -397,7 +399,8 @@ struct LessonView: View {
         guard !locked else { return }
         Haptics.page()
         if finished {
-            dismiss()
+            Haptics.success()
+            withAnimation(.easeOut(duration: 0.25)) { cheering = true }
             return
         }
         let target = revealed
@@ -476,7 +479,6 @@ struct LessonView: View {
         case "title": titleBlock(step)
         case "word": wordBlock(step)
         case "split": splitBlock(step)
-        case "rows": rowsBlock(step)
         case "quote": quoteBlock(step)
         case "quiz": quizBlock(step, index: index)
         case "mould": mouldBlock(step, index: index)
@@ -565,35 +567,6 @@ struct LessonView: View {
     private func splitBlock(_ step: LessonStep) -> some View {
         VStack(alignment: .leading, spacing: 14) {
             LessonSplit(parts: step.parts ?? [], still: reduceMotion || openAll)
-            if let text = step.text { prose(text) }
-        }
-    }
-
-    /// Stacked lines, a term on the left and its gloss on the right: the stages
-    /// of a word's journey, or the pieces it is made of.
-    private func rowsBlock(_ step: LessonStep) -> some View {
-        let rows = step.rows ?? []
-        let grounds: [Color] = [.bMint, Color(hex: 0xFFE3F1)]
-        let inks: [Color] = [.deepTeal, Color(hex: 0x8A1552)]
-        return VStack(alignment: .leading, spacing: 14) {
-            VStack(spacing: 8) {
-                ForEach(rows.indices, id: \.self) { index in
-                    HStack(alignment: .firstTextBaseline, spacing: 12) {
-                        Text(rows[index].left)
-                            .font(.slab(19))
-                            .foregroundStyle(inks[index % 2])
-                        Spacer(minLength: 8)
-                        Text(rows[index].right)
-                            .font(.figtree(13, .medium))
-                            .foregroundStyle(Color.muted)
-                            .multilineTextAlignment(.trailing)
-                    }
-                    .padding(.horizontal, 16)
-                    .padding(.vertical, 12)
-                    .background(grounds[index % 2], in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-                    .accessibilityElement(children: .combine)
-                }
-            }
             if let text = step.text { prose(text) }
         }
     }
@@ -753,6 +726,90 @@ private struct LessonSplit: View {
             } else {
                 withAnimation(.spring(response: 0.6, dampingFraction: 0.72).delay(0.45)) { apart = true }
             }
+        }
+    }
+}
+
+/// The end of a lesson: confetti, a word of praise, then back to the feed. It
+/// closes by itself after a moment, or at a tap.
+private struct LessonBravo: View {
+    let title: String
+    let still: Bool
+    let done: () -> Void
+    @State private var shown = false
+    @State private var fallen = false
+
+    private struct Piece {
+        let x: CGFloat, y: CGFloat, w: CGFloat, h: CGFloat, angle: Double, color: Color
+    }
+
+    private let pieces: [Piece] = {
+        var generator = SystemRandomNumberGenerator()
+        let colors: [Color] = [.bTeal, .deepTeal, Color(hex: 0xFFE08A), Color(hex: 0xF27BB1), Color(hex: 0x7FD3C8)]
+        return (0..<54).map { _ in
+            Piece(x: CGFloat.random(in: 0...1, using: &generator),
+                  y: CGFloat.random(in: 0.05...1, using: &generator),
+                  w: ([8, 10, 14] as [CGFloat]).randomElement(using: &generator) ?? 10,
+                  h: ([14, 18, 8] as [CGFloat]).randomElement(using: &generator) ?? 14,
+                  angle: Double.random(in: 0...90, using: &generator),
+                  color: colors.randomElement(using: &generator) ?? .bTeal)
+        }
+    }()
+
+    var body: some View {
+        ZStack {
+            Color.white.ignoresSafeArea()
+            if !still {
+                GeometryReader { proxy in
+                    ForEach(pieces.indices, id: \.self) { index in
+                        let piece = pieces[index]
+                        RoundedRectangle(cornerRadius: 3)
+                            .fill(piece.color.opacity(0.9))
+                            .frame(width: piece.w, height: piece.h)
+                            .rotationEffect(.degrees(piece.angle + (fallen ? 160 : 0)))
+                            .position(x: piece.x * proxy.size.width,
+                                      y: fallen ? piece.y * proxy.size.height : -30)
+                            .animation(.easeOut(duration: 1.5).delay(Double(index % 14) * 0.05), value: fallen)
+                    }
+                }
+                .ignoresSafeArea()
+                .accessibilityHidden(true)
+            }
+            VStack(spacing: 14) {
+                Image(systemName: "checkmark")
+                    .font(.system(size: 34, weight: .bold))
+                    .foregroundStyle(.white)
+                    .frame(width: 84, height: 84)
+                    .background(Circle().fill(Color.bTeal))
+                    .scaleEffect(shown ? 1 : 0.4)
+                Text(tr("Bravo!"))
+                    .font(.hand(54))
+                    .foregroundStyle(Color.deepTeal)
+                Text(tr("Lesson complete"))
+                    .font(.figtree(13, .bold))
+                    .kerning(1)
+                    .textCase(.uppercase)
+                    .foregroundStyle(Color.muted)
+                Text(title)
+                    .font(.slab(24))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(.horizontal, 32)
+            .opacity(shown ? 1 : 0)
+            .offset(y: shown ? 0 : 16)
+        }
+        .contentShape(Rectangle())
+        .onTapGesture { done() }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
+        .onAppear {
+            fallen = true
+            withAnimation(still ? .easeInOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.6)) { shown = true }
+            // A CI screenshot keeps the page up.
+            guard UserDefaults.standard.string(forKey: "screenshotLessonBravo") == nil else { return }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.4) { done() }
         }
     }
 }

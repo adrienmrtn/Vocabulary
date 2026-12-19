@@ -41,22 +41,8 @@
         "text": "Il entre en Europe par l'Espagne, où l'on a parlé arabe pendant des siècles. Les Espagnols en font **mezquino**, les Italiens **meschino**. Il veut encore dire « pauvre », « misérable »."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "miskîn",
-            "right": "arabe · pauvre"
-          },
-          {
-            "left": "mezquino, meschino",
-            "right": "espagnol, italien · misérable"
-          },
-          {
-            "left": "mesquin",
-            "right": "français · sans générosité"
-          }
-        ],
-        "text": "Le français l'emprunte à son tour. Et là, le sens bascule."
+        "type": "text",
+        "text": "De l'arabe *miskîn* à l'espagnol *mezquino*, puis au français **mesquin** : le mot a fait trois étapes. À la dernière, le sens bascule."
       },
       {
         "type": "text",
@@ -297,22 +283,8 @@
         "text": "En grec, *khimaira* veut dire « chèvre ». C'est aussi le nom d'un monstre qu'Homère décrit en trois morceaux."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "lion",
-            "right": "devant"
-          },
-          {
-            "left": "chèvre",
-            "right": "au milieu"
-          },
-          {
-            "left": "serpent",
-            "right": "derrière"
-          }
-        ],
-        "text": "Et l'ensemble crache du feu. La Chimère ravage la Lycie, au sud de l'actuelle Turquie."
+        "type": "text",
+        "text": "Un lion devant, une chèvre au milieu, un serpent derrière, et l'ensemble crache du feu. La Chimère ravage la Lycie, au sud de l'actuelle Turquie."
       },
       {
         "type": "image",
@@ -375,18 +347,8 @@
         "text": "Alors on recycle. On prend un vieux livre qu'on ne lit plus, on lave l'encre, on gratte la peau, et on écrit autre chose par-dessus."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "palin",
-            "right": "de nouveau"
-          },
-          {
-            "left": "psân",
-            "right": "gratter"
-          }
-        ],
-        "text": "En grec, *palimpsêstos* : « gratté de nouveau ». Un palimpseste est un manuscrit écrit sur un autre."
+        "type": "text",
+        "text": "En grec, *palin* veut dire « de nouveau » et *psân*, « gratter ». *Palimpsêstos* : « gratté de nouveau ». Un palimpseste est un manuscrit écrit sur un autre."
       },
       {
         "type": "text",
@@ -461,22 +423,8 @@
         "text": "Le livre est traduit en français en 1532. Le héros y devient bientôt Ulespiègle. Et là, l'oreille française se trompe."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "Eulenspiegel",
-            "right": "le nom allemand"
-          },
-          {
-            "left": "Ulespiègle",
-            "right": "le nom traduit"
-          },
-          {
-            "left": "l'espiègle",
-            "right": "ce qu'on a cru entendre"
-          }
-        ],
-        "text": "On a pris le début du nom pour un article. Le personnage est devenu un nom commun : *un espiègle*."
+        "type": "text",
+        "text": "Eulenspiegel est devenu Ulespiègle, et dans Ulespiègle on a cru entendre « l'espiègle ». Le début du nom a été pris pour un article. Le personnage est devenu un nom commun : *un espiègle*."
       },
       {
         "type": "text",
@@ -579,18 +527,8 @@
         "text": "Elle a des ailes et ne vole pas. Un compas à la main, et elle ne trace rien. Autour d'elle, des outils abandonnés. Dürer a écrit le titre dans le ciel, sur la banderole que porte une chauve-souris."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "mélas",
-            "right": "noir"
-          },
-          {
-            "left": "kholê",
-            "right": "bile"
-          }
-        ],
-        "text": "En grec, *melankholia* : la bile noire."
+        "type": "text",
+        "text": "En grec, *mélas* veut dire « noir » et *kholê*, « bile ». *Melankholia* : la bile noire."
       },
       {
         "type": "text",
@@ -661,22 +599,8 @@
         "text": "À Rome, celui qui brigue une élection se promène dans une toge blanchie à la craie, pour qu'on le remarque et qu'on le croie sans tache. Cette toge s'appelle la *toga candida*."
       },
       {
-        "type": "rows",
-        "rows": [
-          {
-            "left": "candidus",
-            "right": "blanc éclatant"
-          },
-          {
-            "left": "candidatus",
-            "right": "vêtu de blanc"
-          },
-          {
-            "left": "candidat, candide",
-            "right": "deux mots français"
-          }
-        ],
-        "text": "==Le candidat et le candide portent le même blanc.=="
+        "type": "text",
+        "text": "De *candidus*, « blanc éclatant », le latin a tiré *candidatus*, « vêtu de blanc ». Le français en a fait deux mots : candidat et candide. ==Le candidat et le candide portent le même blanc.=="
       },
       {
         "type": "text",
