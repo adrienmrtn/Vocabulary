@@ -15,16 +15,8 @@
     "caption": "Michel-Ange, *La Sibylle de Cumes*, chapelle Sixtine, vers 1510 · Wikimedia Commons"
    },
    {
-    "type": "quiz",
-    "heading": "Qui est cette vieille femme penchée sur son livre ?",
-    "options": [
-     "Une sainte",
-     "Une prophétesse",
-     "La mère de Michel-Ange"
-    ],
-    "answer": 1,
-    "right": "**Oui.** Et pas n'importe laquelle.",
-    "wrong": "**Pas tout à fait.** Regarde le livre : elle y lit l'avenir."
+    "type": "question",
+    "text": "Qui est cette vieille femme penchée sur son livre ?"
    },
    {
     "type": "text",
@@ -32,19 +24,7 @@
    },
    {
     "type": "text",
-    "text": "Michel-Ange la peint très âgée, et ce n'est pas un hasard. Selon Ovide, Apollon lui avait accordé autant d'années qu'elle tenait de grains de sable dans sa main."
-   },
-   {
-    "type": "quiz",
-    "heading": "Elle a pourtant oublié de demander une chose. Laquelle ?",
-    "options": [
-     "La richesse",
-     "La jeunesse",
-     "Le silence"
-    ],
-    "answer": 1,
-    "right": "**La jeunesse.** Elle vit donc des siècles, en vieillissant sans fin.",
-    "wrong": "**Non.** Regarde encore la fresque : que lui manque-t-il ?"
+    "text": "Michel-Ange la peint très âgée, et ce n'est pas un hasard. Selon Ovide, Apollon lui avait accordé autant d'années qu'elle tenait de grains de sable dans sa main. Elle avait oublié de demander la jeunesse avec."
    },
    {
     "type": "text",
@@ -60,18 +40,6 @@
     "text": "De cette femme, le français a tiré un adjectif.",
     "word": "sibyllin",
     "meta": "/si.bi.lɛ̃/ · adjectif · féminin : sibylline"
-   },
-   {
-    "type": "quiz",
-    "heading": "À ton avis, que veut dire « sibyllin » ?",
-    "options": [
-     "Très vieux",
-     "Obscur, difficile à comprendre",
-     "Prophétique, et toujours vrai"
-    ],
-    "answer": 1,
-    "right": "**C'est ça.** Comme une feuille de la Sibylle : on la lit, on ne la comprend pas.",
-    "wrong": "**Pas tout à fait.** Pense aux feuilles dispersées par le vent."
    },
    {
     "type": "text",
@@ -100,18 +68,6 @@
    {
     "type": "text",
     "text": "Ses voisins sont *énigmatique*, *hermétique* et *abscons*. Mais sibyllin garde quelque chose de l'oracle : on soupçonne celui qui parle de le faire exprès."
-   },
-   {
-    "type": "quiz",
-    "heading": "Quelle phrase emploie bien le mot ?",
-    "options": [
-     "« Il a couru un marathon sibyllin sous la pluie. »",
-     "« Son message était sibyllin : \"On verra.\" »",
-     "« Cette soupe est sibylline, j'en reprends. »"
-    ],
-    "answer": 1,
-    "right": "**Exact.** Deux mots qui ne disent rien de précis : un message à déchiffrer, comme une feuille de la Sibylle.",
-    "wrong": "**Pas tout à fait.** Le mot qualifie une parole difficile à interpréter. Essaie une autre phrase."
    },
    {
     "type": "text",
@@ -143,18 +99,6 @@
     "text": "Washington, fin d'été. Martin Luther King a trente-quatre ans. Il est pasteur, et mène depuis huit ans un combat non violent contre la ségrégation."
    },
    {
-    "type": "quiz",
-    "heading": "Combien de personnes sont venues l'écouter ?",
-    "options": [
-     "25 000",
-     "250 000",
-     "2 millions"
-    ],
-    "answer": 1,
-    "right": "**Environ 250 000.** Regarde.",
-    "wrong": "**Pas tout à fait.** C'est l'une des plus grandes manifestations de l'histoire américaine, sans atteindre le million."
-   },
-   {
     "type": "image",
     "asset": "lesson_aerial",
     "alt": "Vue aérienne : une foule immense autour du Lincoln Memorial et du grand bassin",
@@ -176,19 +120,7 @@
    },
    {
     "type": "text",
-    "text": "Puis quelque chose se passe. Derrière lui, la chanteuse Mahalia Jackson lui lance une phrase."
-   },
-   {
-    "type": "quiz",
-    "heading": "Que lui aurait-elle crié ?",
-    "options": [
-     "« Parle-leur du rêve, Martin ! »",
-     "« Plus fort, Martin ! »",
-     "« Il est temps de conclure, Martin ! »"
-    ],
-    "answer": 0,
-    "right": "**Oui.** King écarte ses notes et improvise.",
-    "wrong": "**Non.** Elle l'avait déjà entendu parler d'un rêve, dans d'autres discours."
+    "text": "Puis quelque chose se passe. Derrière lui, la chanteuse Mahalia Jackson lui aurait lancé : « Parle-leur du rêve, Martin ! » King écarte ses notes et improvise."
    },
    {
     "type": "quote",
@@ -222,18 +154,6 @@
     "text": "Le chèque sans provision était un argument : il parlait à la raison. Le rêve est une image : il parle à tous ceux qui écoutent. King a eu besoin des deux, dans cet ordre."
    },
    {
-    "type": "quiz",
-    "heading": "« Je rêve d'une ville calme. Je rêve d'une ville verte. » Quelle phrase continue l'anaphore ?",
-    "options": [
-     "« Et j'aimerais aussi moins de bruit. »",
-     "« Je rêve d'une ville lente. »",
-     "« Une ville lente, voilà mon rêve. »"
-    ],
-    "answer": 1,
-    "right": "**Exact.** Même début, une image de plus.",
-    "wrong": "**Pas tout à fait.** L'anaphore reprend les mêmes mots en tête de phrase."
-   },
-   {
     "type": "text",
     "text": "Un argument pour la raison, puis un refrain pour la mémoire. C'est le refrain que le monde a retenu."
    }
@@ -255,16 +175,8 @@
     "caption": "La Marche sur Washington, 28 août 1963 · Wikimedia Commons"
    },
    {
-    "type": "quiz",
-    "heading": "Comment tenir une foule pareille avec sa seule voix ?",
-    "options": [
-     "En parlant plus fort",
-     "En reprenant le même début de phrase",
-     "En parlant plus longtemps"
-    ],
-    "answer": 1,
-    "right": "**Oui.** C'est un des plus vieux outils des orateurs.",
-    "wrong": "**Pas vraiment.** Pense à ce qui fait qu'on retient une chanson."
+    "type": "question",
+    "text": "Comment tenir une foule pareille avec sa seule voix ?"
    },
    {
     "type": "text",
@@ -273,19 +185,7 @@
    {
     "type": "quote",
     "quote": "« Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré ! »",
-    "text": "Charles de Gaulle, à l'Hôtel de Ville, le 25 août 1944."
-   },
-   {
-    "type": "quiz",
-    "heading": "Combien de fois dit-il « Paris » ?",
-    "options": [
-     "Trois fois",
-     "Cinq fois",
-     "Sept fois"
-    ],
-    "answer": 1,
-    "right": "**Cinq.** Et la dernière reprise renverse les quatre premières.",
-    "wrong": "**Recompte.** Relis la phrase à voix haute."
+    "text": "Charles de Gaulle, à l'Hôtel de Ville, le 25 août 1944. Un seul mot martelé cinq fois, et la dernière reprise renverse les quatre premières."
    },
    {
     "type": "word",
@@ -313,18 +213,6 @@
    {
     "type": "text",
     "text": "À l'oreille, elle fait le travail d'un refrain. On sait ce qui revient, on l'attend, et chaque reprise ajoute une idée sans qu'on perde le fil."
-   },
-   {
-    "type": "quiz",
-    "heading": "Où est l'anaphore ?",
-    "options": [
-     "« Le cœur a ses raisons que la raison ne connaît point. »",
-     "« Il est temps d'écouter. Il est temps de répondre. Il est temps d'agir. »",
-     "« Va, je ne te hais point. »"
-    ],
-    "answer": 1,
-    "right": "**Exact.** Trois phrases, un même début : « Il est temps ».",
-    "wrong": "**Pas tout à fait.** Cherche les phrases qui commencent toutes par les mêmes mots."
    },
    {
     "type": "text",
@@ -364,18 +252,6 @@
     "quote": "« Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ;"
    },
    {
-    "type": "quiz",
-    "heading": "Il vient de donner raison à ses adversaires. Comment va-t-il finir sa phrase ?",
-    "options": [
-     "« …et il faut donc s'y résigner. »",
-     "« …mais je suis de ceux qui affirment qu'on peut détruire la misère. »",
-     "« …et je demande qu'on passe au vote. »"
-    ],
-    "answer": 1,
-    "right": "**Oui.** Écoute la suite.",
-    "wrong": "**Non.** Hugo ne cède que pour mieux frapper ensuite."
-   },
-   {
     "type": "quote",
     "quote": "mais je suis de ceux qui pensent et qui affirment qu'on peut **détruire la misère**. »"
    },
@@ -392,32 +268,8 @@
     "text": "Cette figure s'appelle une **antithèse** : ==deux idées opposées, coulées dans une construction identique==. Ce qu'il affirme paraît d'autant plus solide qu'il a commencé par céder."
    },
    {
-    "type": "quiz",
-    "heading": "Laquelle de ces phrases est une antithèse ?",
-    "options": [
-     "« Il pleut, il vente, il neige. »",
-     "« Je ne promets pas le repos, je promets le travail. »",
-     "« Paris, ô Paris ! »"
-    ],
-    "answer": 1,
-    "right": "**Exact.** Deux idées opposées, dans le même moule.",
-    "wrong": "**Pas tout à fait.** Cherche deux idées qui s'opposent."
-   },
-   {
     "type": "text",
     "text": "Regarde aussi les verbes. La souffrance, on voudrait la *supprimer*, et on ne peut pas. La misère, on peut la *détruire*."
-   },
-   {
-    "type": "quiz",
-    "heading": "« Détruire » est le contraire de quel verbe ?",
-    "options": [
-     "Construire",
-     "Instruire",
-     "Réduire"
-    ],
-    "answer": 0,
-    "right": "**Construire.** Les deux viennent du même verbe latin.",
-    "wrong": "**Non.** Cherche ce qu'on fait avant de pouvoir détruire."
    },
    {
     "type": "split",
