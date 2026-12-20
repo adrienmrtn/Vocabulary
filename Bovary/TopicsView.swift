@@ -4,11 +4,11 @@ struct TopicsView: View {
     @State private var query = ""
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
-    private let shortcuts: [(title: String, symbol: String, color: Color)] = [
-        ("Favorites", "heart.fill", .coral),
-        ("Collections", "bookmark.fill", .lagoon),
-        ("Your own words", "pencil.line", .plum),
-        ("History", "clock.fill", .brandBlue)
+    private let shortcuts: [(title: String, image: String)] = [
+        ("Favorites", "iso_favorites"),
+        ("Collections", "iso_collections"),
+        ("Your own words", "iso_words"),
+        ("History", "iso_history")
     ]
 
     private var topics: [Topic] {
@@ -44,7 +44,8 @@ struct TopicsView: View {
                                 destination(for: shortcut.title)
                             } label: {
                                 HStack(spacing: 10) {
-                                    IconDisc(symbol: shortcut.symbol, color: shortcut.color, size: 38)
+                                    FitImage(name: shortcut.image)
+                                        .frame(width: 46, height: 46)
                                     Text(tr(shortcut.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
@@ -53,7 +54,8 @@ struct TopicsView: View {
                                         .minimumScaleFactor(0.85)
                                     Spacer(minLength: 0)
                                 }
-                                .padding(.horizontal, 12)
+                                .padding(.leading, 8)
+                                .padding(.trailing, 10)
                                 .frame(height: 64)
                                 .card()
                                 .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
@@ -184,24 +186,27 @@ struct TopicTile: View {
     @ObservedObject private var subscriptions = Subscriptions.shared
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            FillImage(name: topic.image)
-                .frame(height: 132)
-                .overlay(alignment: .topTrailing) {
-                    if topic.isLocked {
-                        LockBadge()
-                            .padding(8)
-                    }
-                }
+        VStack(alignment: .leading, spacing: 4) {
+            FitImage(name: topic.art)
+                .frame(maxWidth: .infinity)
+                .frame(height: 104)
             Text(tr(topic.name))
                 .font(.serif(18))
                 .foregroundStyle(Color.ink)
                 .multilineTextAlignment(.leading)
                 .lineLimit(2, reservesSpace: true)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(12)
         }
+        .padding(.horizontal, 12)
+        .padding(.top, 10)
+        .padding(.bottom, 12)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(alignment: .topTrailing) {
+            if topic.isLocked {
+                LockBadge()
+                    .padding(8)
+            }
+        }
         .card()
         .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }

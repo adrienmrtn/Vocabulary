@@ -257,6 +257,13 @@ fun FillImage(name: String, modifier: Modifier = Modifier) {
         modifier = modifier)
 }
 
+/** A drawing shown whole inside its frame, never cropped: the isometric drawings, which sit on white. */
+@Composable
+fun FitImage(name: String, modifier: Modifier = Modifier) {
+    Image(painterResource(Images.res(name)), contentDescription = null, contentScale = ContentScale.Fit,
+        modifier = modifier)
+}
+
 /** A character on a background: the app icon, as drawn in the app. */
 @Composable
 fun IconTile(character: Int, background: Int, modifier: Modifier = Modifier) {

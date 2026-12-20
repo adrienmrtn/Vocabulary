@@ -2,9 +2,9 @@ import SwiftUI
 
 struct PracticeView: View {
     private let challenges: [(mode: GameMode, image: String)] = [
-        (.sprint, "ch_sprint"),
-        (.rush, "ch_rush"),
-        (.perfection, "ch_perfection")
+        (.sprint, "iso_sprint"),
+        (.rush, "iso_rush"),
+        (.perfection, "iso_perfection")
     ]
     private let categories = Array(Topic.all.prefix(4))
     @State private var playing: LevelLaunch?
@@ -23,7 +23,7 @@ struct PracticeView: View {
                     NavigationLink {
                         HistoryScreen()
                     } label: {
-                        ImageRow(title: "Your history", image: "history")
+                        ImageRow(title: "Your history", image: "iso_history")
                     }
                     .buttonStyle(PressStyle())
                     .rise(0.08)
@@ -36,9 +36,9 @@ struct PracticeView: View {
                                 GameView(mode: challenge.mode)
                             } label: {
                                 VStack(alignment: .leading, spacing: 10) {
-                                    FillImage(name: challenge.image)
+                                    FitImage(name: challenge.image)
+                                        .frame(maxWidth: .infinity)
                                         .frame(height: 76)
-                                        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                                     Text(tr(challenge.mode.title))
                                         .font(.serif(17))
                                         .foregroundStyle(Color.ink)
@@ -72,7 +72,8 @@ struct PracticeView: View {
                             }
                             .foregroundStyle(Color.ink)
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            IconDisc(symbol: "shuffle", color: .brandBlue, size: 46)
+                            FitImage(name: "iso_shuffle")
+                                .frame(width: 84, height: 64)
                         }
                         .padding(16)
                         .card()
@@ -91,7 +92,7 @@ struct PracticeView: View {
                                 TopicLink(topic: topic) {
                                     GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
                                 } label: {
-                                    ImageRow(title: topic.name, image: topic.image, locked: topic.isLocked)
+                                    ImageRow(title: topic.name, image: topic.art, locked: topic.isLocked)
                                 }
                             }
                         }
@@ -127,16 +128,18 @@ struct ImageRow: View {
                 .padding(.leading, 16)
                 .padding(.trailing, 10)
             Spacer(minLength: 0)
-            FillImage(name: image)
-                .frame(width: 110, height: 78)
-                .overlay(alignment: .topTrailing) {
-                    if locked {
-                        LockBadge()
-                            .padding(6)
-                    }
-                }
+            FitImage(name: image)
+                .frame(width: 96, height: 70)
+                .padding(.trailing, 10)
         }
+        .frame(maxWidth: .infinity)
         .frame(height: 78)
+        .overlay(alignment: .topTrailing) {
+            if locked {
+                LockBadge()
+                    .padding(6)
+            }
+        }
         .card()
         .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }

@@ -225,6 +225,9 @@ data class Topic(
     /** Kept for subscribers. */
     val locked: Boolean,
 ) {
+    /** The topic's isometric drawing, on the Topics and Practice tabs. `image` stays the older picture, still drawn in the onboarding. */
+    val art: String get() = "iso_$slug"
+
     /**
      * Kept for subscribers, and the member is not one. The one rule every
      * screen follows: the feed's filters, the Topics tab and the games.

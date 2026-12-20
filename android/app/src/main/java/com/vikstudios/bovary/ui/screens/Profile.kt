@@ -28,7 +28,6 @@ import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
@@ -91,7 +90,7 @@ import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.ChoicePill
-import com.vikstudios.bovary.ui.components.FillImage
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.ScreenHeader
 import com.vikstudios.bovary.ui.components.SectionTitle
@@ -108,15 +107,15 @@ import kotlinx.coroutines.launch
 @Composable
 fun ProfileView() {
     val tiles = listOf(
-        Triple("Reminders", "tile_reminders", Screen.Reminders),
-        Triple("Voices", "tile_voices", Screen.Voices),
-        Triple("Themes", "tile_themes", Screen.Themes),
+        Triple("Reminders", "iso_reminders", Screen.Reminders),
+        Triple("Voices", "iso_voices", Screen.Voices),
+        Triple("Themes", "iso_themes", Screen.Themes),
     )
     val shortcuts = listOf(
-        Triple("Favorites", "topic_emotions", Screen.Favorites),
-        Triple("Your words", "topic_literature", Screen.OwnWords),
-        Triple("Collections", "tile_topics", Screen.Collections),
-        Triple("History", "history", Screen.History),
+        Triple("Favorites", "iso_favorites", Screen.Favorites),
+        Triple("Your words", "iso_words", Screen.OwnWords),
+        Triple("Collections", "iso_collections", Screen.Collections),
+        Triple("History", "iso_history", Screen.History),
     )
     TabColumn {
         ScreenHeader("Profile") {
@@ -134,7 +133,7 @@ fun ProfileView() {
                     // A tile alone on its row takes the whole row, rather than leaving a hole.
                     pair.forEach { (title, image, screen) ->
                         Column(Modifier.weight(1f).card().pressable { Nav.push(screen) }) {
-                            FillImage(image, Modifier.fillMaxWidth().height(124.dp))
+                            FitImage(image, Modifier.fillMaxWidth().padding(top = 10.dp).height(104.dp))
                             Text(tr(title), style = serif(18), color = Palette.ink, maxLines = 2,
                                 minLines = if (pair.size == 1) 1 else 2,
                                 overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(12.dp))
@@ -151,7 +150,7 @@ fun ProfileView() {
                         Row(Modifier.weight(1f).height(64.dp).card().pressable { Nav.push(screen) }
                             .padding(start = 8.dp, end = 10.dp), verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                            FillImage(image, Modifier.size(48.dp).clip(RoundedCornerShape(10.dp)))
+                            FitImage(image, Modifier.size(48.dp))
                             Text(tr(title), style = sans(16, FontWeight.Medium), color = Palette.ink, maxLines = 2)
                         }
                     }

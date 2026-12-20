@@ -355,6 +355,19 @@ struct FillImage: View {
     }
 }
 
+/// A drawing shown whole inside its frame, never cropped: the isometric
+/// drawings, which sit on white.
+struct FitImage: View {
+    let name: String
+
+    var body: some View {
+        Image(name)
+            .resizable()
+            .scaledToFit()
+            .accessibilityHidden(true)
+    }
+}
+
 /// The invitation to subscribe. Tapping it opens the offer; it disappears
 /// for members who already subscribe.
 struct PremiumBanner: View {
