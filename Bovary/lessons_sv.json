@@ -10397,5 +10397,414 @@
     "text": "Du hör det i en text där någon vill säga att något är möjligt utan att lova det: *måhända hade han rätt*."
    }
   ]
+ },
+ {
+  "id": "dyster",
+  "kind": "word",
+  "title": "dyster",
+  "pronunciation": "ˈdʏstɛr",
+  "hand": "ordet för dagen",
+  "hook": "Det finns mörker som bara är brist på ljus. **Och så finns det dyster, som också är ett sinnestillstånd.**",
+  "cover": "lesson_sv_163",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_163",
+    "alt": "Ett vinterlandskap i blekt blått och vitt: en öppen bäck mellan snötäckta stränder, med några rödaktiga löv kvar på träden.",
+    "caption": "John Henry Twachtman, *Icebound*, omkring 1889 · Art Institute of Chicago. Bilden är ljus och visar ordets motsats."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · ETT VÄDER",
+    "word": "dyster",
+    "meta": "ˈdʏstɛr · adjektiv"
+   },
+   {
+    "type": "text",
+    "text": "Den här bilden är ljus och kall, och ändå ligger stillheten tung över den. Ordet vi söker är dess mörka syskon."
+   },
+   {
+    "type": "text",
+    "text": "Dyster kom till svenskan från lågtyskan, där düster betydde ’mörk’. Det hör alltså först till himlen och rummet."
+   },
+   {
+    "type": "text",
+    "text": "Sedan flyttade ordet in i människan. ==Ett dystert ansikte är ett ansikte där det inte lyser.=="
+   },
+   {
+    "type": "text",
+    "text": "Idag säger man **dyster stämning**, **dystra utsikter** och **en dyster blick**. Ordet säger mer än ledsen: det är tungt och utan glimt."
+   },
+   {
+    "type": "text",
+    "text": "Det kan också höra till vädret. En dyster novemberdag är grå hela vägen från morgon till kväll."
+   },
+   {
+    "type": "text",
+    "text": "Mörk, trist och betryckt ligger nära, men dyster har något allvarligt över sig. Man kan vara dyster utan att gråta."
+   },
+   {
+    "type": "quote",
+    "quote": "« Blotta tanken på att slippa ut från detta dystra chouanslott kom hennes unga hjärta att klappa. »",
+    "text": "Mathilda Malling, *En roman om förste konsuln*."
+   }
+  ]
+ },
+ {
+  "id": "saklig",
+  "kind": "word",
+  "title": "saklig",
+  "pronunciation": "ˈsɑːklɪɡ",
+  "hand": "ordet för dagen",
+  "hook": "Ibland är det största du kan ge någon att lämna känslorna utanför dörren. **Då är du saklig.**",
+  "cover": "lesson_sv_164",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_164",
+    "alt": "En kvinna i randig klänning och spetsmössa stöder pannan mot handen och bläddrar i en bok. Fler böcker ligger på bordet.",
+    "caption": "Jacques-Louis David, *Madame François Buron*, 1769 · Art Institute of Chicago. Bilden illustrerar bara tanken på lugn läsning."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · EN KÄLLA",
+    "word": "saklig",
+    "meta": "ˈsɑːklɪɡ · adjektiv"
+   },
+   {
+    "type": "text",
+    "text": "Tänk dig ett möte där alla har upprörda röster utom en person. Hon lägger fram siffrorna och säger vad som hände, i tur och ordning."
+   },
+   {
+    "type": "text",
+    "text": "Hon är saklig. Ordet bygger på **sak**, och en sak är det som själva frågan handlar om."
+   },
+   {
+    "type": "text",
+    "text": "Sak har en gammal juridisk betydelse. I fornnordiskan var en sök en tvist eller en rättssak, och därifrån kommer vår sak."
+   },
+   {
+    "type": "text",
+    "text": "Det mer moderna ordet saklig bildades efter tyska sachlich. ==Att vara saklig är att hålla sig till saken och släppa det som inte hör hit.=="
+   },
+   {
+    "type": "text",
+    "text": "Man hör **en saklig diskussion**, **saklig kritik** och **en saklig ton**. Det är oftast ett beröm, men inte alltid."
+   },
+   {
+    "type": "text",
+    "text": "Sakligt kan ibland låta lite kallt. Då säger man att någon är torrt saklig, och menar att värmen saknas."
+   },
+   {
+    "type": "text",
+    "text": "Motsatsen är osaklig, och substantivet är saklighet."
+   }
+  ]
+ },
+ {
+  "id": "egensinnig",
+  "kind": "word",
+  "title": "egensinnig",
+  "pronunciation": "ˈeːɡɛnˌsɪnːɪɡ",
+  "hand": "ordet för dagen",
+  "hook": "Du kan skälla på ett åsnespann hela dagen. **En egensinnig människa rör sig lika lite.**",
+  "cover": "lesson_sv_165",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_165",
+    "alt": "Två mulåsnor står spända framför en vagn på en kullerstensgård. Den ena vänder huvudet bort, den andra står stilla.",
+    "caption": "Victor Adam, *Attelage de mulets*, litografi, odaterad · Art Institute of Chicago. Bilden illustrerar bara tanken på envishet."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · ETT DJUR",
+    "word": "egensinnig",
+    "meta": "ˈeːɡɛnˌsɪnːɪɡ · adjektiv"
+   },
+   {
+    "type": "text",
+    "text": "Mulåsnan har ett rykte, och det är lite orättvist. Den stannar när den inte litar på vägen, och det ser ut som envishet."
+   },
+   {
+    "type": "text",
+    "text": "Ordet egensinnig är byggt av **egen** och **sinne**. Man har alltså ett eget sinne, och det vill inte ge sig."
+   },
+   {
+    "type": "text",
+    "text": "Svenskan hämtade det från tyska eigensinnig, som är sammansatt på samma sätt."
+   },
+   {
+    "type": "text",
+    "text": "==Den egensinniga följer sin vilja, även när alla andra rekommenderar något annat.== Det är inte alltid ont."
+   },
+   {
+    "type": "text",
+    "text": "Man säger **ett egensinnigt barn**, **en egensinnig konstnär** och **en egensinnig stil**. Om en person kallas egensinnig kan det vara både kritik och kärleksfull beundran."
+   },
+   {
+    "type": "text",
+    "text": "Envis är mer hårdnackat, och halsstarrig är nästan ett skällsord. Egensinnig har en egen färg: någon som går sin väg för att den är hennes."
+   },
+   {
+    "type": "text",
+    "text": "Substantivet är egensinne."
+   }
+  ]
+ },
+ {
+  "id": "uppriktig",
+  "kind": "word",
+  "title": "uppriktig",
+  "pronunciation": "ˈɵpːˌrɪktɪɡ",
+  "hand": "ordet för dagen",
+  "hook": "Ordet säger ingenting om mod eller ton. **Det säger bara att något står rakt upp.**",
+  "cover": "lesson_sv_166",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_166",
+    "alt": "Ett skulpterat huvud av kalksten sett från sidan: en skäggig man med en snäv mössa, öppna ögon och ett lätt leende.",
+    "caption": "Okänd skulptör, *Huvud av en skäggig man*, Cypern, 400-talet f.Kr. · Art Institute of Chicago. Bilden illustrerar bara tanken på ett öppet ansikte."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · EN HÅLLNING",
+    "word": "uppriktig",
+    "meta": "ˈɵpːˌrɪktɪɡ · adjektiv"
+   },
+   {
+    "type": "text",
+    "text": "Uppriktig består av två delar, **upp** och **rikt**. Verbet rikta betyder att göra rak eller att peka ut en väg."
+   },
+   {
+    "type": "text",
+    "text": "Det mönstret kommer från tyska aufrichtig. Ordet menade först ’upprätt’, som en stav som står plant mot golvet."
+   },
+   {
+    "type": "text",
+    "text": "Så blev det en människa som inte lutar, krumbuktar eller böjer sig. ==Den uppriktige säger det som är sant, rakt upp och ner.=="
+   },
+   {
+    "type": "text",
+    "text": "Vi har i dag **ett uppriktigt svar**, **uppriktig sorg** och **uppriktiga ursäkter**. Du hör ofta ordet i brev: ”Med uppriktig hälsning”."
+   },
+   {
+    "type": "text",
+    "text": "Ärlig handlar om att inte ljuga. Uppriktig handlar mer om att inte gömma sig, och det hör man på tonfallet."
+   },
+   {
+    "type": "text",
+    "text": "Till ordet hör uppriktighet, och kusinen riktig har samma rot."
+   },
+   {
+    "type": "quote",
+    "quote": "« Varje ord hon sade kom helt förtjusande, uppriktigt och allvarligt, med en liten, svagt läspande röst. »",
+    "text": "Selma Lagerlöf, *Bannlyst*."
+   }
+  ]
+ },
+ {
+  "id": "yrvaken",
+  "kind": "word",
+  "title": "yrvaken",
+  "pronunciation": "ˈyːrˌvɑːkɛn",
+  "hand": "ordet för dagen",
+  "hook": "Dörrklockan ringer, och du vet inte vilken dag det är. **Då är du yrvaken.**",
+  "cover": "lesson_sv_167",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_167",
+    "alt": "En pastell av en kvinna som håller ett nästan sovande barn tätt intill sig. Färgerna är mjuka i blått och beige.",
+    "caption": "Mary Cassatt, *Sleepy Nicolle*, omkring 1900 · Art Institute of Chicago. Bilden visar sömnig närhet."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · EN MORGON",
+    "word": "yrvaken",
+    "meta": "ˈyːrˌvɑːkɛn · adjektiv"
+   },
+   {
+    "type": "text",
+    "text": "Det är mitt i natten, eller kanske tidigt på morgonen. Telefonen lyser, och du hittar inte vänster tofflan."
+   },
+   {
+    "type": "text",
+    "text": "Yrvaken består av **yr** och **vaken**. Yr betyder ungefär ’virrig, svimmelkantig’."
+   },
+   {
+    "type": "text",
+    "text": "Samma yr finns i yrsel och i yrväder, den snö som yr runt i alla riktningar. Allt det snurrar."
+   },
+   {
+    "type": "text",
+    "text": "==Den som är yrvaken har vaknat med kroppen men inte med huvudet.== Tankarna vet ännu inte var de är."
+   },
+   {
+    "type": "text",
+    "text": "Man säger **yrvaken blick**, **yrvaken röst** och **gå yrvaken till dörren**. Ordet beskriver ett kort tillstånd, bara några minuter."
+   },
+   {
+    "type": "text",
+    "text": "Sömndrucken och omtöcknad ligger nära. Yrvaken är trevligare, nästan ömt, och nästan alltid litet roligt."
+   },
+   {
+    "type": "quote",
+    "quote": "« Vid halvåttatiden vaknade han, såg sig yrvaken och orolig omkring och vacklade bort till dörren. »",
+    "text": "Hjalmar Bergman, *Vi Bookar, Krokar och Rothar*."
+   }
+  ]
+ },
+ {
+  "id": "eftertanke",
+  "kind": "word",
+  "title": "eftertanke",
+  "pronunciation": "ˈɛftɛrˌtaŋːkɛ",
+  "hand": "ordet för dagen",
+  "hook": "Det är inget fel på snabba beslut. **Men ibland väntar du tills tanken hunnit ifatt.**",
+  "cover": "lesson_sv_168",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_168",
+    "alt": "En gammal skäggig man med lagerkrans sitter med en uppslagen bok. Bredvid honom står ett barn och ser upp på honom.",
+    "caption": "Pier Francesco Mola, *Homer dikterar*, 1660–65 · Art Institute of Chicago. Bilden visar en man som tänker innan han talar."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · EN PAUS",
+    "word": "eftertanke",
+    "meta": "ˈɛftɛrˌtaŋːkɛ · substantiv"
+   },
+   {
+    "type": "text",
+    "text": "Ordet består av **efter** och **tanke**, och det säger vad det gör. Tanken kommer efter, när det första intrycket har lagt sig."
+   },
+   {
+    "type": "text",
+    "text": "Tyskan har en nära släkting, Nachdenken, med samma bygge. Det är en gammal idé att tänka två gånger."
+   },
+   {
+    "type": "text",
+    "text": "==Eftertanke är den lugna tanken som kommer när det värsta tumultet är över.== Den är ingen snabbhet, den är grundlighet."
+   },
+   {
+    "type": "text",
+    "text": "Du hör det i fasta vändningar: **vid närmare eftertanke**, **efter moget övervägande** och **göra något med eftertanke**."
+   },
+   {
+    "type": "text",
+    "text": "”Eftertankens kranka blekhet” är ett känt uttryck som brukar knytas till Hamlet. Det syftar på att för mycket grubbel kan ta kraften ur handlingen."
+   },
+   {
+    "type": "text",
+    "text": "Reflektion låter modernare, och begrundan är mer högtidlig. Eftertanke är det vardagliga ordet för båda."
+   }
+  ]
+ },
+ {
+  "id": "skimmer",
+  "kind": "word",
+  "title": "skimmer",
+  "pronunciation": "ˈɧɪmːɛr",
+  "hand": "ordet för dagen",
+  "hook": "Det lyser inte riktigt. **Det skimrar, och skimmer är den svaga glansen.**",
+  "cover": "lesson_sv_169",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_169",
+    "alt": "En svartvit grafik av ett rum på natten: månljus faller genom ett fönster mellan två gardiner och ligger som en blek yta på golvet.",
+    "caption": "Edvard Munch, *Månsken. Natt i Saint-Cloud*, 1895 · Art Institute of Chicago."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · ETT LJUS",
+    "word": "skimmer",
+    "meta": "ˈɧɪmːɛr · substantiv"
+   },
+   {
+    "type": "text",
+    "text": "Skimmer kom från lågtyskans schimmer. Det hör ihop med verbet skina och med **skimra**."
+   },
+   {
+    "type": "text",
+    "text": "Ordet beskriver ljus som inte är starkt. ==Ett skimmer är en glans som växlar och nästan försvinner när du ser rakt på den.=="
+   },
+   {
+    "type": "text",
+    "text": "Månen kan lägga ett skimmer över en sjö. Silke har ett skimmer, och det har pärlor och fiskfjäll också."
+   },
+   {
+    "type": "text",
+    "text": "Vi säger **ett vackert skimmer**, **ett svagt skimmer** och **skimmer av guld**. Ordet har svårt för starka färger."
+   },
+   {
+    "type": "text",
+    "text": "Det kan också vara bildligt. Ett skimmer av hopp betyder bara att något svagt syns i fjärran."
+   },
+   {
+    "type": "text",
+    "text": "Glans är starkare, och sken är rakare. Skimmer är det som darrar."
+   },
+   {
+    "type": "quote",
+    "quote": "« Det var sagans doft och äventyrets skimmer över bilden, över henne själv och allt omkring henne. »",
+    "text": "Hjalmar Söderberg, *Förvillelser*."
+   }
+  ]
+ },
+ {
+  "id": "mildra",
+  "kind": "word",
+  "title": "mildra",
+  "pronunciation": "ˈmɪldra",
+  "hand": "ordet för dagen",
+  "hook": "Du kan inte alltid ta bort det svåra. **Men du kan ibland göra det mildare.**",
+  "cover": "lesson_sv_170",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sv_170",
+    "alt": "En liten skulptur av en sittande kvinna med slöja och krona. Hon håller ett barn i knät, och barnet höjer ena handen.",
+    "caption": "Okänd skulptör, *Jungfrun med barnet*, norra Frankrike, omkring 1245 · Art Institute of Chicago. Bilden illustrerar bara tanken på ömhet."
+   },
+   {
+    "type": "word",
+    "kicker": "ETT ORD · EN LINDRING",
+    "word": "mildra",
+    "meta": "ˈmɪldra · verb"
+   },
+   {
+    "type": "text",
+    "text": "Mildra är bildat av **mildare**, alltså komparativen av mild. Verbet betyder att göra något mildare."
+   },
+   {
+    "type": "text",
+    "text": "Tyskan har mildern på samma sätt. Mild var först en egenskap hos människor och sedan hos väder, smaker och straff."
+   },
+   {
+    "type": "text",
+    "text": "==Att mildra är att ta udden av något utan att ta bort det.== Smärtan finns kvar, men den biter mindre."
+   },
+   {
+    "type": "text",
+    "text": "Du hör **mildra smärtan**, **mildra effekten** och **mildra ett straff**. Domstolar talar om mildrande omständigheter."
+   },
+   {
+    "type": "text",
+    "text": "Lindra är närmast för kroppen, och dämpa är mest för ljud. Mildra passar bäst när något är hårt och behöver rundas av."
+   },
+   {
+    "type": "text",
+    "text": "Substantivet är mildring, och adjektivet mild är själva roten."
+   },
+   {
+    "type": "quote",
+    "quote": "« En outsäglig ömhet låg i hennes blick, mulen, skrämmande, plågsam, ty den mildrades ej af glädje nu. »",
+    "text": "Johan Ludvig Runeberg, *Samlade arbeten*."
+   }
+  ]
  }
 ]
