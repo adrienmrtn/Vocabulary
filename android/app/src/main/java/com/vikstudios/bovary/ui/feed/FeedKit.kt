@@ -54,7 +54,7 @@ object Accents {
     val amber = Color(0xFFF5A623)
     val plum = Color(0xFF7B3F98)
     /** The grey of the definitions on the white pages. */
-    val slate = Color(0xFF4A5257)
+    val slate = Color(0xFF5C5753)
 }
 
 /**

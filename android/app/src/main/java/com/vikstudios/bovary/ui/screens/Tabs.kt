@@ -73,7 +73,8 @@ import java.text.Normalizer
 @Composable
 fun TabColumn(content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit) {
     Column(
-        Modifier.fillMaxSize().background(Palette.cream).statusBarsPadding().imePadding().verticalScroll(rememberScrollState())
+        // No status bar inset here: the header's sky runs under it.
+        Modifier.fillMaxSize().background(Palette.cream).imePadding().verticalScroll(rememberScrollState())
             .padding(horizontal = 20.dp).padding(bottom = 24.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
         content = content,

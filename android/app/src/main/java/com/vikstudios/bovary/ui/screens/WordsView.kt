@@ -5,6 +5,7 @@ import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -77,6 +78,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
@@ -94,6 +98,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
+import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.DiscountWindow
 import com.vikstudios.bovary.billing.Subscriptions
@@ -128,6 +133,9 @@ import com.vikstudios.bovary.ui.feed.FitText
 import com.vikstudios.bovary.ui.feed.feedBottomRoom
 import com.vikstudios.bovary.ui.feed.feedTopRoom
 import com.vikstudios.bovary.ui.hand
+import com.vikstudios.bovary.ui.lessons.LessonCatalog
+import com.vikstudios.bovary.ui.lessons.LessonPage
+import com.vikstudios.bovary.ui.lessons.LessonPictures
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
@@ -144,6 +152,8 @@ private object FeedMemory {
     var position by mutableIntStateOf(0)
     /** The page on screen, to come back to it. */
     var page = 0
+    /** The page on screen is a lesson: its picture runs under the top bar. */
+    var onLesson by mutableStateOf(false)
     var shownFilter: String? = null
     var shownDifficulty: Int? = null
 }
@@ -180,7 +190,17 @@ fun WordsView() {
             ExpressionCatalog.today(maxOf(1, words.size / 4), WordDifficulty.level)
         } else emptyList()
         memory.words = words
-        memory.items = FeedItem.layout(words, idioms, UserStore.state.history.map { it.lemma }.toSet())
+        // A language with lessons has a feed made of them, as on iOS: each word as its
+        // illustrated lesson, and a great speech now and then. No question, no expression.
+        memory.items = if (LessonCatalog.all.isNotEmpty()) {
+            val stories = if (filter.kind == FeedFilter.Kind.Everything) LessonCatalog.today() else emptyList()
+            FeedItem.lessons(words, stories) { LessonCatalog.word(it) }
+        } else {
+            FeedItem.layout(words, idioms, UserStore.state.history.map { it.lemma }.toSet())
+        }
+        memory.onLesson = memory.items.firstOrNull() is FeedItem.OfLesson
+        // The first pictures are fetched before the feed is looked at.
+        LessonPictures.prefetch(covers(memory.items, 0).take(6))
         memory.loaded = key
         memory.position = 0
         memory.page = 0
@@ -215,7 +235,11 @@ fun WordsView() {
             key(memory.loaded) { Feed(memory.items, memory.words, theme) { memory.position = it } }
         }
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            TopBar(theme, filterId, memory.position, memory.words.size)
+            if (memory.onLesson && memory.words.isNotEmpty()) {
+                LessonTopBar(theme)
+            } else {
+                TopBar(theme, filterId, memory.position, memory.words.size)
+            }
             // The day before the free trial ends, and on its last day.
             TrialEndingBanner(Modifier.padding(horizontal = 16.dp))
         }
@@ -231,7 +255,20 @@ private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPo
             FeedMemory.page = page
             val item = items.getOrNull(page) ?: return@collect
             if (!first) Haptics.page()
+            FeedMemory.onLesson = item is FeedItem.OfLesson
+            // The pictures of the pages that follow are fetched while this one is read.
+            LessonPictures.prefetch(covers(items, page + 1).take(5))
             when (item) {
+                is FeedItem.OfLesson -> {
+                    if (!first) Analytics.track("lesson_viewed", mapOf("id" to item.lesson.id))
+                    // A word shown as its lesson is still a word of the day.
+                    val index = words.indexOfFirst { it.text == item.lesson.id }
+                    if (index >= 0) {
+                        onPosition(index)
+                        FeedViews.log(words[index], index)
+                        if (!first) UserStore.markSeen(words[index].text)
+                    }
+                }
                 is FeedItem.OfQuiz -> if (!first) Analytics.track("feed_quiz_viewed", mapOf("slot" to "${item.quiz.slot}"))
                 is FeedItem.OfIdiom -> if (!first) Analytics.track("expression_viewed", mapOf("id" to item.idiom.id))
                 is FeedItem.OfWord -> {
@@ -245,7 +282,10 @@ private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPo
         }
     }
     VerticalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1, key = { items[it].key }) { index ->
-        val offset = (pager.currentPage - index + pager.currentPageOffsetFraction).absoluteValue.coerceIn(0f, 1f)
+        // A lesson is a picture: it slides whole, as a video would.
+        val flat = items[index] is FeedItem.OfLesson
+        val offset = if (flat) 0f
+        else (pager.currentPage - index + pager.currentPageOffsetFraction).absoluteValue.coerceIn(0f, 1f)
         Box(
             Modifier.fillMaxSize().graphicsLayer {
                 alpha = 1f - 0.75f * offset
@@ -259,10 +299,18 @@ private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPo
                 is FeedItem.OfWord -> WordPage(item.word, theme)
                 is FeedItem.OfIdiom -> ExpressionPage(item.idiom, theme) { Nav.present(Sheet.ExpressionStory(item.idiom)) }
                 is FeedItem.OfQuiz -> FeedQuizPage(item.quiz, theme)
+                is FeedItem.OfLesson -> LessonPage(item.lesson,
+                    lemma = item.lesson.id.takeIf { id -> words.any { it.text == id } }) {
+                    Nav.present(Sheet.LessonReader(item.lesson))
+                }
             }
         }
     }
 }
+
+/** The pictures of the lessons from a place of the feed on. */
+private fun covers(items: List<FeedItem>, from: Int): List<String> =
+    items.drop(from).mapNotNull { (it as? FeedItem.OfLesson)?.lesson?.cover }
 
 /** The word on screen and since when, for the time spent on each word (`word_viewed`). */
 private object FeedViews {
@@ -321,6 +369,32 @@ private fun TopBar(theme: AppTheme, filterId: String, position: Int, total: Int)
     }
 }
 
+/** Over a lesson's picture: Bovary's mark, then the filter and the crown in white. */
+@Composable
+private fun LessonTopBar(theme: AppTheme) {
+    Row(
+        Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp).padding(top = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Image(painterResource(R.drawable.lesson_logo), contentDescription = null,
+            modifier = Modifier.size(36.dp).clip(RoundedCornerShape(9.dp)))
+        Text("Bovary", style = slab(20).copy(shadow = Shadow(Color.Black.copy(alpha = 0.35f), Offset(0f, 2f), 12f)),
+            color = Color.White, maxLines = 1)
+        Spacer(Modifier.weight(1f))
+        val label = tr("Feed options")
+        Box(
+            Modifier.size(44.dp).semantics { contentDescription = label }.clip(CircleShape)
+                .background(Color.Black.copy(alpha = 0.45f))
+                .pressable { Haptics.tap(); Nav.present(Sheet.FeedOptions) },
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(Icons.Filled.Tune, null, tint = Color.White, modifier = Modifier.size(21.dp))
+        }
+        if (!Subscriptions.isPremium) Crown(theme, onPicture = true)
+    }
+}
+
 /**
  * Where the member is in today's words: "3/20" and a bar. Opens the feed's
  * options. The count is never cut or wrapped: the bar beside it gives way instead.
@@ -350,7 +424,7 @@ private fun Progress(theme: AppTheme, position: Int, total: Int) {
 
 /** The crown opens the offer. While the lower price has time left, it counts that time down, second by second. */
 @Composable
-private fun Crown(theme: AppTheme) {
+private fun Crown(theme: AppTheme, onPicture: Boolean = false) {
     var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
     val counting = Subscriptions.hasDiscount && DiscountWindow.remaining(now) > 0
     LaunchedEffect(counting) {
@@ -377,8 +451,11 @@ private fun Crown(theme: AppTheme) {
                 style = sans(13, FontWeight.Bold).copy(fontFeatureSettings = "tnum"), color = Color.White, maxLines = 1)
         }
     } else {
-        Box(Modifier.size(44.dp).then(open).background(theme.text.copy(alpha = 0.07f)), contentAlignment = Alignment.Center) {
-            Icon(Icons.Outlined.WorkspacePremium, null, tint = if (Settings.theme.value == 0) Palette.violet else theme.text,
+        Box(Modifier.size(44.dp).then(open)
+            .background(if (onPicture) Color.Black.copy(alpha = 0.45f) else theme.text.copy(alpha = 0.07f)),
+            contentAlignment = Alignment.Center) {
+            Icon(Icons.Outlined.WorkspacePremium, null,
+                tint = if (onPicture) Color.White else if (Settings.theme.value == 0) Palette.violet else theme.text,
                 modifier = Modifier.size(22.dp))
         }
     }

@@ -4,6 +4,7 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.snapshots.SnapshotStateList
 import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Word
+import com.vikstudios.bovary.ui.lessons.Lesson
 
 /** A screen pushed above a tab's first screen, as a NavigationLink does on iOS. */
 sealed interface Screen {
@@ -36,8 +37,11 @@ sealed interface Sheet {
     /** The story of an expression of the feed, told one chapter at a time. */
     data class ExpressionStory(val idiom: Idiom) : Sheet
 
+    /** A lesson of the feed, read from top to bottom. */
+    data class LessonReader(val lesson: Lesson) : Sheet
+
     /** Covers the whole screen, as a `.fullScreenCover` on iOS, rather than sliding up as a card. */
-    val fullScreen: Boolean get() = this is ExpressionStory
+    val fullScreen: Boolean get() = this is ExpressionStory || this is LessonReader
 }
 
 /**

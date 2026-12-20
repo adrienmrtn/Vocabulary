@@ -39,7 +39,7 @@ jobs:
           python -m pip install pillow
       - name: Draw the screenshots
         run: |
-          python marketing/screenshots/build.py --play
+          python marketing/screenshots/store.py --play
           node marketing/screenshots/render.js
           python marketing/screenshots/play.py
       - uses: actions/upload-artifact@v4

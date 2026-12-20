@@ -120,6 +120,7 @@ import com.vikstudios.bovary.ui.Images
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.ChoicePill
+import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.PrimaryButton
@@ -134,6 +135,7 @@ import com.vikstudios.bovary.ui.onboarding.kit.Mascot
 import com.vikstudios.bovary.ui.onboarding.kit.MascotDisc
 import com.vikstudios.bovary.ui.onboarding.kit.OnboardingPage
 import com.vikstudios.bovary.ui.onboarding.kit.Slate
+import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
@@ -243,8 +245,8 @@ internal fun LanguagePage(next: () -> Unit) {
                     ChoicePill(language.displayName, Modifier.semantics { selected = on }.pressable {
                         Haptics.select()
                         LanguageStore.choose(language)
-                    }, emoji = language.flag, fill = if (on) Palette.blueTint else Color.White,
-                        stroke = if (on) Palette.brandBlue else Palette.line,
+                    }, emoji = language.flag, fill = if (on) Palette.blueTint else Palette.mist,
+                        stroke = if (on) Palette.brandBlue else Color.Transparent,
                         strokeWidth = if (on) 2.dp else 1.5.dp) { ChoiceMark(on) }
                 }
             }
@@ -324,8 +326,8 @@ internal fun ChoicePage(
                             hint = OnboardingStep.hints[option]?.let { tr(it) },
                             // Emojis belong to the source chips only, never to a question's rows.
                             emoji = null,
-                            fill = if (on) Palette.blueTint else Color.White,
-                            stroke = if (on) Palette.brandBlue else Palette.line,
+                            fill = if (on) Palette.blueTint else Palette.mist,
+                            stroke = if (on) Palette.brandBlue else Color.Transparent,
                         ) { ChoiceMark(on, multiple) }
                     }
                 }
@@ -353,8 +355,8 @@ private fun SourceGrid(options: List<String>, selection: Set<Int>, toggle: (Int)
 private fun SourceChip(option: String, on: Boolean, modifier: Modifier, onClick: () -> Unit) {
     val shape = RoundedCornerShape(16.dp)
     Row(
-        modifier.heightIn(min = 52.dp).clip(shape).background(if (on) Palette.blueTint else Color.White)
-            .border(2.dp, if (on) Palette.brandBlue else Palette.line, shape)
+        modifier.heightIn(min = 52.dp).clip(shape).background(if (on) Palette.blueTint else Palette.mist)
+            .border(2.dp, if (on) Palette.brandBlue else Color.Transparent, shape)
             .semantics { selected = on }.pressable(onClick = onClick).padding(horizontal = 10.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
@@ -377,8 +379,8 @@ private fun TopicGrid(options: List<String>, selection: Set<Int>, toggle: (Int) 
                         val shape = RoundedCornerShape(16.dp)
                         Row(
                             Modifier.fillMaxWidth().height(72.dp).clip(shape)
-                                .background(if (on) Palette.blueTint else Color.White)
-                                .border(2.dp, if (on) Palette.brandBlue else Palette.line, shape)
+                                .background(if (on) Palette.blueTint else Palette.mist)
+                                .border(2.dp, if (on) Palette.brandBlue else Color.Transparent, shape)
                                 .semantics { selected = on }.pressable { toggle(index) }
                                 .padding(start = 8.dp, end = 6.dp),
                             verticalAlignment = Alignment.CenterVertically,
@@ -387,7 +389,7 @@ private fun TopicGrid(options: List<String>, selection: Set<Int>, toggle: (Int) 
                             // The drawings sit on white: on the tint of a chosen tile they take its colour.
                             Image(painterResource(Images.res(topicImages[options[index]] ?: "iso_emotions")), null,
                                 contentScale = ContentScale.Fit, modifier = Modifier.size(54.dp),
-                                colorFilter = if (on) ColorFilter.tint(Palette.blueTint, BlendMode.Multiply) else null)
+                                colorFilter = ColorFilter.tint(if (on) Palette.blueTint else Palette.mist, BlendMode.Multiply))
                             FitText(tr(options[index]), sans(15, FontWeight.Bold), Palette.ink, smallest = 0.8f, maxLines = 2)
                         }
                         val tick by animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = 0.7f), label = "tick")
@@ -436,8 +438,8 @@ private fun TestPage(
             }
             val on = none in selection
             Box(Modifier.padding(top = 20.dp).fillMaxWidth().height(52.dp).clip(CircleShape)
-                .background(if (on) Palette.blueTint else Color.White)
-                .border(2.dp, if (on) Palette.brandBlue else Palette.line, CircleShape)
+                .background(if (on) Palette.blueTint else Palette.mist)
+                .border(2.dp, if (on) Palette.brandBlue else Color.Transparent, CircleShape)
                 .semantics { selected = on }.pressable { toggle(none) }, contentAlignment = Alignment.Center) {
                 Text(tr(options[none]), style = sans(16, FontWeight.Medium), color = if (on) Palette.deepTeal else Palette.muted)
             }
@@ -491,8 +493,8 @@ internal fun NamePage(name: String, setName: (String) -> Unit, valid: Boolean, n
                     .focusRequester(focus)
                     .onFocusChanged { focused = it.isFocused },
                 decorationBox = { field ->
-                    Box(Modifier.fillMaxSize().clip(shape).background(if (focused) Palette.blueTint else Color.White)
-                        .border(2.dp, if (focused) Palette.brandBlue else Palette.line, shape)
+                    Box(Modifier.fillMaxSize().clip(shape).background(if (focused) Palette.blueTint else Palette.mist)
+                        .border(2.dp, if (focused) Palette.brandBlue else Color.Transparent, shape)
                         .padding(horizontal = 18.dp), contentAlignment = Alignment.CenterStart) {
                         if (name.isEmpty()) {
                             Text(tr("Your name"), style = sans(20, FontWeight.Medium), color = Palette.muted.copy(alpha = 0.6f))
@@ -511,43 +513,22 @@ internal fun NamePage(name: String, setName: (String) -> Unit, valid: Boolean, n
 // Hello
 
 /**
- * Right after the name: Bovary, in a mint disc, greets the member by it in
- * handwriting, then says, one word at a time, what she is here for. A tap
- * finishes the writing at once.
+ * Right after the name: Bovary, in a soft blue disc, greets the member by it
+ * on a yellow pill, then says what she is here for. Everything is there at
+ * once, as on iOS: nothing is written out word by word any more.
  */
 @Composable
 internal fun HelloPage(next: () -> Unit) {
     val name = remember { UserStore.state.displayName.trim() }
-    val words = remember { split(tr("Every day, a few new words to speak better and understand your language.")) }
-    var shown by remember { mutableIntStateOf(0) }
-    var finished by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) {
-        delay(1000)
-        for (index in words.indices) {
-            if (finished) break
-            shown = index + 1
-            if (index % 3 == 0) Haptics.select()
-            delay(100)
-        }
-        finished = true
-    }
-    Box(Modifier.fillMaxSize().tapAnywhere {
-        if (!finished) {
-            finished = true
-            shown = words.size
-        }
-    }) {
-        OnboardingPage(cta = "Let's get acquainted", next = next) {
-            Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-                MascotDisc("cheer", 240.dp, modifier = Modifier.padding(top = 26.dp))
-                FitText(if (name.isEmpty()) tr("Delighted!") else tr("Delighted, %@.", name),
-                    hand(50).copy(lineHeight = 56.sp), Palette.brandBlue, Modifier.padding(top = 34.dp).rise(0.2),
-                    maxLines = 2, textAlign = TextAlign.Center)
-                Text(tr("I'm Bovary."), style = slab(26), color = Palette.ink, modifier = Modifier.padding(top = 8.dp).rise(0.3))
-                Text(written(words, shown), style = sans(16).copy(lineHeight = 24.sp), textAlign = TextAlign.Center,
-                    modifier = Modifier.widthIn(max = 300.dp).padding(top = 14.dp)
-                        .semantics { contentDescription = words.joinToString(" ") })
-            }
+    OnboardingPage(cta = "Let's get acquainted", next = next) {
+        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+            MascotDisc("cheer", 240.dp, modifier = Modifier.padding(top = 26.dp))
+            TagPill(if (name.isEmpty()) tr("Delighted!") else tr("Delighted, %@.", name),
+                Modifier.padding(top = 34.dp).rise(0.2))
+            Text(tr("I'm Bovary."), style = slab(26), color = Palette.ink, modifier = Modifier.padding(top = 8.dp).rise(0.3))
+            Text(tr("Every day, a few new words to speak better and understand your language."),
+                style = sans(16).copy(lineHeight = 24.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                modifier = Modifier.widthIn(max = 300.dp).padding(top = 14.dp).rise(0.35))
         }
     }
 }
@@ -793,7 +774,7 @@ internal fun DailyPage(next: () -> Unit) {
                     Box(Modifier.weight(1f).height(34.dp).clip(CircleShape).background(when {
                         item == index -> Palette.brandBlue
                         item < index -> Palette.blueTint
-                        else -> Color(0xFFF1F4F3)
+                        else -> Color(0xFFF9F4F2)
                     }), contentAlignment = Alignment.Center) {
                         FitText(tr(tab(card)), sans(14, FontWeight.Bold), when {
                             item == index -> Color.White
@@ -976,7 +957,7 @@ private fun NotebookPaper() {
         val step = 35.dp.toPx()
         val rule = 2.dp.toPx()
         while (y < size.height) {
-            drawRect(Color(0xFFDDF1EE), Offset(0f, y), Size(size.width, rule))
+            drawRect(Color(0xFFDCEBFF), Offset(0f, y), Size(size.width, rule))
             y += step
         }
         drawRect(Highlighter, Offset(40.dp.toPx(), 0f), Size(rule, size.height))
@@ -1022,23 +1003,17 @@ internal fun StreakPage(next: () -> Unit) {
         }
     }
     val lit = phase >= 4
-    val flame by animateFloatAsState(if (lit) 1f else 0.9f, spring(dampingRatio = 0.8f), label = "flame")
     val footer by animateFloatAsState(if (finished) 1f else 0f, tween(300), label = "footer")
     Column(Modifier.fillMaxSize()) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
             .padding(horizontal = OnboardingLayout.side), horizontalAlignment = Alignment.CenterHorizontally) {
-            Box(Modifier.padding(top = 34.dp).reveal(phase >= 1).size(200.dp).clip(CircleShape).background(Color(0xFFFFE6F2))
-                .clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.LocalFireDepartment, null, tint = if (lit) Palette.accentPink else Color(0xFFF5B5D5),
-                    modifier = Modifier.size(140.dp).graphicsLayer { scaleX = flame; scaleY = flame })
-                val one by animateFloatAsState(if (lit) 1f else 0f, tween(300), label = "one")
-                Text("1", style = slab(40, FontWeight.ExtraBold), color = Color.White,
-                    modifier = Modifier.offset(y = 22.dp).graphicsLayer { alpha = one })
-            }
-            Text(tr("Create a consistent daily learning routine"), style = slab(26), color = Palette.ink,
-                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 30.dp).reveal(phase >= 2))
-            val shape = RoundedCornerShape(20.dp)
-            Column(Modifier.padding(top = 26.dp).reveal(phase >= 3).fillMaxWidth().border(2.dp, Palette.line, shape)
+            // The flame, as a picture in a rounded frame.
+            FillImage("iso_flame", Modifier.padding(top = OnboardingLayout.top).reveal(phase >= 1).fillMaxWidth()
+                .height(260.dp).clip(RoundedCornerShape(28.dp)).clearAndSetSemantics {})
+            Text(tr("Create a consistent daily learning routine"), style = slab(30).copy(lineHeight = 37.sp),
+                color = Palette.ink, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 22.dp).reveal(phase >= 2))
+            Column(Modifier.padding(top = 22.dp).reveal(phase >= 3).fillMaxWidth()
+                .background(Palette.mist, RoundedCornerShape(20.dp))
                 .padding(horizontal = 10.dp, vertical = 16.dp), horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(Modifier.fillMaxWidth()) {
@@ -1048,8 +1023,8 @@ internal fun StreakPage(next: () -> Unit) {
                         Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.spacedBy(6.dp)) {
                             Box(Modifier.size(38.dp).graphicsLayer { scaleX = scale; scaleY = scale }.clip(CircleShape)
-                                .background(if (on) Palette.accentPink else Color(0xFFF1F4F3)), contentAlignment = Alignment.Center) {
-                                Icon(Icons.Filled.LocalFireDepartment, null, tint = if (on) Color.White else Color(0xFFC9CFCE),
+                                .background(if (on) Palette.brandBlue else Color.White), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Filled.LocalFireDepartment, null, tint = if (on) Color.White else Palette.lip,
                                     modifier = Modifier.size(20.dp))
                             }
                             Text(label, style = sans(13, FontWeight.Bold), color = if (index == 0) Palette.ink else Palette.muted,
@@ -1057,8 +1032,10 @@ internal fun StreakPage(next: () -> Unit) {
                         }
                     }
                 }
-                HandText(tr("Build a streak, one day at a time"), size = 24, textAlign = TextAlign.Center)
+                Text(tr("Build a streak, one day at a time"), style = sans(15, FontWeight.SemiBold), color = Palette.blueDark,
+                    textAlign = TextAlign.Center)
             }
+            Spacer(Modifier.height(OnboardingLayout.gap))
         }
         Box(Modifier.graphicsLayer { alpha = footer }) {
             OnboardingFooter("Continue", enabled = finished, onClick = { if (finished) next() })

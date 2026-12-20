@@ -1,5 +1,7 @@
 package com.vikstudios.bovary.data
 
+import com.vikstudios.bovary.ui.lessons.LessonCatalog
+
 /**
  * One way to narrow the feed. Every filter reads what the catalogue already
  * knows about a word (its topics, its level, its quotation) or what the
@@ -36,20 +38,21 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
         val store = UserStore.state
         if (kind == Kind.Everything) {
             val answers = store.onboarding
+            val pool = taught
             return everyday(
-                Catalog.all,
+                pool,
                 day = Days.todayOrdinal(),
                 level = WordDifficulty.level,
                 topics = (answers[TOPICS_ANSWER] ?: emptyList()).mapNotNull { name ->
                     Topic.all.firstOrNull { it.name == name }?.slug
                 }.toSet(),
                 seen = store.history.map { it.lemma }.toSet(),
-                today = Catalog.feed.firstOrNull(),
+                today = Catalog.feed.firstOrNull()?.takeIf { today -> pool.any { it.text == today.text } },
             )
         }
         val seen = store.history.map { it.lemma }.toSet()
         val favorites = store.favorites.toSet()
-        val pool = Catalog.all.filter { word ->
+        val pool = taught.filter { word ->
             when (kind) {
                 Kind.Everything -> true
                 is Kind.OfTopic -> word.topics?.contains(kind.slug) == true
@@ -68,6 +71,16 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
         const val TOPICS_ANSWER = "Which topics are you interested in?"
 
         val everything = FeedFilter(Kind.Everything, "All words", "sparkles")
+
+        /**
+         * The words the feed can show: those told as an illustrated lesson. The
+         * feed is made of lessons; a language without any keeps every word.
+         */
+        val taught: List<Word>
+            get() {
+                val told = Catalog.all.filter { LessonCatalog.word(it.text) != null }
+                return told.ifEmpty { Catalog.all }
+            }
 
         private val topicIcons = mapOf(
             "emotions" to "heart", "character" to "person", "persuasion" to "megaphone",

@@ -106,6 +106,7 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -126,6 +127,8 @@ import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.ReviewPrompt
+import com.vikstudios.bovary.ui.components.Bubble
+import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
@@ -135,7 +138,9 @@ import com.vikstudios.bovary.ui.components.pop
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reveal
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.hand
+import com.vikstudios.bovary.ui.onboarding.kit.ArcBottom
 import com.vikstudios.bovary.ui.onboarding.kit.FitText
 import com.vikstudios.bovary.ui.onboarding.kit.HandText
 import com.vikstudios.bovary.ui.onboarding.kit.Mascot
@@ -143,6 +148,7 @@ import com.vikstudios.bovary.ui.onboarding.kit.MascotDisc
 import com.vikstudios.bovary.ui.onboarding.kit.OnboardingPage
 import com.vikstudios.bovary.ui.onboarding.kit.Slate
 import com.vikstudios.bovary.ui.onboarding.kit.SmallCaps
+import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
@@ -561,9 +567,13 @@ data class TestResult(val count: Int, val score: Int) {
     }
 }
 
-/** What the answers add up to: Bovary's bravo, the word profile on a bar, the topics picked and the first words. */
+/**
+ * What the answers add up to: a picture that runs up behind the progress bar
+ * (`bars` is the room the bars take), Bovary's bravo, the word profile on a
+ * bar, the topics picked and the first words.
+ */
 @Composable
-internal fun ProfilePage(next: () -> Unit) {
+internal fun ProfilePage(bars: Dp, next: () -> Unit) {
     val answers = remember { UserStore.state.onboarding }
     val name = remember { UserStore.state.displayName }
     val known = remember { TestResult.of(answers) }
@@ -590,24 +600,24 @@ internal fun ProfilePage(next: () -> Unit) {
         }
     }
     Column(Modifier.fillMaxSize()) {
-        Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState())
-                .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, top = OnboardingLayout.top,
+        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())) {
+            // The picture starts behind the progress bar, at the top of the screen.
+            FillImage("art_exam", Modifier.fillMaxWidth().height(bars + 216.dp).clip(ArcBottom()).clearAndSetSemantics {})
+            Column(
+                Modifier.fillMaxWidth().padding(start = OnboardingLayout.side, end = OnboardingLayout.side, top = 14.dp,
                     bottom = OnboardingLayout.gap),
-            verticalArrangement = Arrangement.spacedBy(14.dp),
-        ) {
-            Row(Modifier.padding(bottom = 6.dp).rise(0.05).semantics(mergeDescendants = true) { heading() },
-                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                MascotDisc("cheer", 72.dp)
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    FitText(if (name.isEmpty()) tr("Bravo!") else tr("Bravo, %@!", name), hand(34), Palette.brandBlue)
+                verticalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                Column(Modifier.fillMaxWidth().padding(bottom = 6.dp).rise(0.05)
+                    .semantics(mergeDescendants = true) { heading() }, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    TagPill(if (name.isEmpty()) tr("Bravo!") else tr("Bravo, %@!", name))
                     Text(tr("You already know %@ of the 18 words. The finest are still to come.", "${known.count}"),
                         style = sans(14), color = Slate)
                 }
+                ProfileHero(name, known, Modifier.reveal(phase >= 1))
+                if (topics.isNotEmpty()) TopicChips(topics, Modifier.padding(top = 4.dp).reveal(phase >= 2))
+                FirstWords(firstWords, Modifier.padding(top = 4.dp).reveal(phase >= 3))
             }
-            ProfileHero(name, known, phase >= 1, Modifier.reveal(phase >= 1))
-            if (topics.isNotEmpty()) TopicChips(topics, Modifier.padding(top = 4.dp).reveal(phase >= 2))
-            FirstWords(firstWords, Modifier.padding(top = 4.dp).reveal(phase >= 3))
         }
         OnboardingFooter("Continue", onClick = next)
     }
@@ -618,19 +628,12 @@ internal fun ProfilePage(next: () -> Unit) {
  * that runs from mint to deep teal.
  */
 @Composable
-private fun ProfileHero(name: String, known: TestResult, shown: Boolean, modifier: Modifier) {
-    val target = if (shown) known.position else 0.04f
-    var moved by remember { mutableStateOf(false) }
-    LaunchedEffect(shown) {
-        if (shown) {
-            delay(300)
-            moved = true
-        }
-    }
-    val fraction by animateFloatAsState(if (moved) target else 0.04f, spring(dampingRatio = 0.85f, stiffness = 30f),
-        label = "level")
-    val shape = RoundedCornerShape(22.dp)
-    Column(modifier.fillMaxWidth().border(2.dp, Palette.line, shape).padding(horizontal = 18.dp, vertical = 16.dp)) {
+private fun ProfileHero(name: String, known: TestResult, modifier: Modifier) {
+    // In place from the start: the knob does not travel as the page arrives.
+    val fraction = known.position
+    val shape = RoundedCornerShape(24.dp)
+    Column(modifier.fillMaxWidth().softShadow(18.dp, shape, 0.12f).background(Color.White, shape)
+        .padding(horizontal = 18.dp, vertical = 16.dp)) {
         SmallCaps("WORD PROFILE", size = 12, color = Palette.brandBlue)
         FitText(name.ifEmpty { tr("Your profile") }, slab(26), Palette.ink, Modifier.padding(top = 2.dp))
         CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
@@ -676,7 +679,7 @@ private fun FirstWords(words: List<Word>, modifier: Modifier) {
         SmallCaps("Your first words")
         Column {
             words.forEach { word ->
-                Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFFEEF2F1)))
+                Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.mist))
                 Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
@@ -694,8 +697,8 @@ private fun FirstWords(words: List<Word>, modifier: Modifier) {
 @Composable
 private fun LevelTag(value: Int) {
     val (name, ground, ink) = when {
-        value <= 1 -> Triple("Beginner", Color(0xFFE3FAF7), Color(0xFF015559))
-        value == 2 -> Triple("Intermediate", Color(0xFFEFEBFF), Color(0xFF7761F4))
+        value <= 1 -> Triple("Beginner", Color(0xFFEAF2FF), Color(0xFF0045B5))
+        value == 2 -> Triple("Intermediate", Color(0xFFFFE9B8), Color(0xFF7A5200))
         else -> Triple("Advanced", Color(0xFFFFE6F2), Color(0xFFD6247F))
     }
     Text(tr(name), style = sans(12, FontWeight.Bold), color = ink, maxLines = 1,
@@ -883,14 +886,23 @@ internal fun AccountPage(next: () -> Unit) {
     Column(Modifier.fillMaxSize().graphicsLayer { this.alpha = alpha }
         .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, bottom = OnboardingLayout.bottom),
         horizontalAlignment = Alignment.CenterHorizontally) {
-        // Takes all the room above the buttons, so the text is never cut short.
-        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally) {
-            MascotDisc("cheer", 200.dp, modifier = Modifier.padding(top = 30.dp))
-            Text(tr("Save your progress"), style = slab(27), color = Palette.ink, textAlign = TextAlign.Center,
-                modifier = Modifier.padding(top = 30.dp).rise(0.1).semantics { heading() })
-            Text(tr("Your words, streak and favorites, safe on all your devices."), style = sans(16), color = Slate,
-                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp).rise(0.15))
+        // Takes all the room above the buttons, so the text is never cut short: Bovary,
+        // and under her a bubble with the title and a quieter line, in the middle of that room.
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+            Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = maxHeight)
+                .padding(vertical = 12.dp), horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center) {
+                Mascot(150.dp, "cheer")
+                Bubble(Modifier.rise(0.1)) {
+                    Column(Modifier.padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Text(tr("Save your progress"), style = slab(25), color = Palette.ink, textAlign = TextAlign.Center,
+                            modifier = Modifier.semantics { heading() })
+                        Text(tr("Your words, streak and favorites, safe on all your devices."), style = sans(16),
+                            color = Slate, textAlign = TextAlign.Center)
+                    }
+                }
+            }
         }
         Spacer(Modifier.height(12.dp))
         // The choices share one width, one height and one text size.
@@ -903,7 +915,7 @@ internal fun AccountPage(next: () -> Unit) {
                 Analytics.track("account_skipped", mapOf("screen" to "onboarding"))
                 next()
             }, contentAlignment = Alignment.Center) {
-                Text(tr("Continue without an account"), style = sans(16, FontWeight.Bold), color = Palette.muted)
+                Text(tr("Continue without an account"), style = sans(15, FontWeight.SemiBold), color = Palette.muted)
             }
         }
     }
@@ -989,15 +1001,16 @@ fun ProviderButton(
     onClick: () -> Unit,
     logo: @Composable () -> Unit,
 ) {
+    // A pill on a darker lip, three points lower, as the main button.
     Row(
-        modifier.fillMaxWidth().height(56.dp).clip(CircleShape).background(if (dark) Color.Black else Color.White)
-            .border(2.dp, if (dark) Color.Transparent else Palette.line, CircleShape)
+        modifier.fillMaxWidth().height(59.dp).background(if (dark) Color.Black else Palette.lip, CircleShape)
+            .padding(bottom = 3.dp).clip(CircleShape).background(if (dark) Palette.ink else Palette.mist)
             .pressable(enabled = enabled, onClick = onClick),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
     ) {
         Box(Modifier.size(24.dp).clearAndSetSemantics {}, contentAlignment = Alignment.Center) { logo() }
-        FitText(tr(title), sans(18, FontWeight.Bold), if (dark) Color.White else Palette.ink, smallest = 0.8f)
+        FitText(tr(title), sans(17, FontWeight.SemiBold), if (dark) Color.White else Palette.ink, smallest = 0.8f)
     }
 }
 
@@ -1061,7 +1074,7 @@ internal fun BenefitsPage(next: () -> Unit) {
                 val shape = RoundedCornerShape(18.dp)
                 Row(
                     Modifier.reveal(shown > start(index)).fillMaxWidth().heightIn(min = 62.dp).clip(shape)
-                        .background(if (tinted) Palette.blueTint else Color.White).border(2.dp, Palette.blueTint, shape)
+                        .background(if (tinted) Palette.blueTint else Palette.mist).border(2.dp, Palette.blueTint, shape)
                         .padding(horizontal = 14.dp, vertical = 8.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
@@ -1144,7 +1157,7 @@ internal fun ManifestoPage(part: Int, next: () -> Unit) {
             if (lead) {
                 val marks = convictionMarks[Translations.language.code]
                 val text = if (marks == null) AnnotatedString(statement)
-                else marked(statement, marks.first to Highlighter, marks.second to Color(0xFFCFF5EF))
+                else marked(statement, marks.first to Highlighter, marks.second to Color(0xFFDCEBFF))
                 Text(text, style = slab(33, FontWeight.ExtraBold).copy(lineHeight = 46.sp), color = Palette.ink,
                     modifier = Modifier.reveal(phase >= 1))
             } else {
@@ -1181,7 +1194,7 @@ private fun NovelCover() {
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
         Box(Modifier.rotate(-5f).size(130.dp, 190.dp).shadow(12.dp, shape).clip(shape).background(Palette.deepTeal)
             .clearAndSetSemantics { contentDescription = "Madame Bovary, Gustave Flaubert, 1857" }) {
-            Box(Modifier.width(6.dp).fillMaxHeight().background(Color(0xFF013F42)))
+            Box(Modifier.width(6.dp).fillMaxHeight().background(Color(0xFF0045B5)))
             Column(Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally) {
                 Box(Modifier.size(70.dp, 2.dp).background(pink))

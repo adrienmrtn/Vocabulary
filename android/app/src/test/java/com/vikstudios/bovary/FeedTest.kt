@@ -10,6 +10,7 @@ import com.vikstudios.bovary.data.FeedQuiz
 import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.Word
+import com.vikstudios.bovary.ui.lessons.Lesson
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -49,6 +50,19 @@ class FeedTest {
         assertEquals(20, feed.size)
     }
 
+    @Test fun aLessonStandsForItsWordAndAGreatSpeechComesAfterTheThird() {
+        val words = catalogue(8)
+        val told = mapOf("word1" to Lesson("word1"), "word5" to Lesson("word5"))
+        val stories = listOf(Lesson("speech-a", kind = "speech"), Lesson("speech-b", kind = "speech"))
+        val items = FeedItem.lessons(words, stories) { told[it] }
+        val keys = items.map { it.key }
+        assertEquals(listOf("word0", "lesson:word1", "word2", "lesson:speech-a", "word3", "word4", "lesson:word5",
+            "word6", "word7"), keys)
+        // Never after the last word.
+        assertEquals("lesson:speech-a", FeedItem.lessons(words.take(4), stories) { null }[3].key)
+        assertEquals(3, FeedItem.lessons(words.take(3), stories) { null }.size)
+    }
+
     @Test fun somethingToPlayWithComesAfterEverySecondWord() {
         Catalog.use(catalogue(60))
         val words = Catalog.all.take(8)
@@ -59,6 +73,7 @@ class FeedTest {
                 is FeedItem.OfWord -> "w"
                 is FeedItem.OfIdiom -> "e"
                 is FeedItem.OfQuiz -> if (it.quiz.kind == FeedQuiz.Kind.GUESS) "g" else "r"
+                is FeedItem.OfLesson -> "l"
             }
         }
         assertEquals(listOf("w", "w", "g", "w", "w", "e", "w", "w", "r", "w", "w"), kinds)
