@@ -368,51 +368,6 @@ struct FitImage: View {
     }
 }
 
-/// The invitation to subscribe. Tapping it opens the offer; it disappears
-/// for members who already subscribe.
-struct PremiumBanner: View {
-    let title: String
-    let subtitle: String
-
-    @ObservedObject private var subscriptions = Subscriptions.shared
-    @State private var showOffer = false
-
-    var body: some View {
-        if !subscriptions.isPremium {
-            Button {
-                Haptics.tap()
-                showOffer = true
-            } label: {
-                banner
-            }
-            .buttonStyle(.plain)
-            .sheet(isPresented: $showOffer) {
-                OfferView(onContinue: { showOffer = false }, source: "banner")
-                    .presentationDetents([.large])
-            }
-        }
-    }
-
-    private var banner: some View {
-        HStack(spacing: 14) {
-            VStack(alignment: .leading, spacing: 6) {
-                Text(tr(title)).font(.slab(21))
-                Text(tr(subtitle)).font(.system(size: 14))
-            }
-            .foregroundStyle(.white)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            Image("premium")
-                .resizable()
-                .scaledToFill()
-                .frame(width: 72, height: 72)
-                .clipShape(Circle())
-        }
-        .padding(16)
-        .background(Color.violet)
-        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
-    }
-}
-
 struct SectionLabel: View {
     let text: String
 
