@@ -142,7 +142,9 @@ localizations.each_value do |id|
   end
 end
 
-header = upload(library, File.join(OUT, "en", "header_a.png"), "Header · Bovary in a sky of words")
+# A reference name can be used once in the library, and earlier pictures stay there: each run stamps its own.
+stamp = Time.now.utc.strftime("%Y-%m-%d %H%M")
+header = upload(library, File.join(OUT, "en", "header_a.png"), "Header · Bovary in a sky of words · #{stamp}")
 placed = []
 LOCALES.each do |folder, locales|
   present = locales.select { |locale| localizations.key?(locale) }
@@ -150,7 +152,7 @@ LOCALES.each do |folder, locales|
 
   file = File.join(OUT, folder, "search_a.png")
   abort "#{file} is missing: run build.py and render.js first." unless File.exist?(file)
-  search = upload(library, file, "Search results · #{folder}")
+  search = upload(library, file, "Search results · #{folder} · #{stamp}")
   present.each do |locale|
     place(header, localizations[locale], HEADER)
     place(search, localizations[locale], SEARCH)
