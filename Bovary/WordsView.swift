@@ -60,9 +60,6 @@ struct WordsView: View {
         }
         .animation(.easeInOut(duration: 0.3), value: themeIndex)
         .animation(.easeInOut(duration: 0.25), value: onLesson)
-        .onChange(of: onLesson, initial: true) { _, over in
-            TabBarState.shared.overImage = over
-        }
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
@@ -149,11 +146,11 @@ struct WordsView: View {
         // An empty feed is read again: a favorite may have been added meanwhile.
         guard loaded != key || words.isEmpty else { return }
         words = filter.words()
+        // The feed is made of illustrated lessons only: no expression pages.
+        idioms = []
         if case .everything = filter.kind {
-            idioms = ExpressionCatalog.today(count: max(1, words.count / 4), level: WordDifficulty.level)
             lessons = LessonCatalog.today()
         } else {
-            idioms = []
             lessons = []
         }
         items = layout()
@@ -629,6 +626,13 @@ struct FeedFilter: Identifiable, Hashable {
         ([everything] + topics + levels + personal).first { $0.id == id } ?? everything
     }
 
+    /// The words the feed can show: those told as an illustrated lesson. The
+    /// feed is made of lessons only; a language without any keeps every word.
+    static var taught: [Word] {
+        let told = Catalog.all.filter { LessonCatalog.word($0.text) != nil }
+        return told.isEmpty ? Catalog.all : told
+    }
+
     /// The unfiltered feed: twenty words of the member's difficulty, those
     /// never seen first, then those of the topics they chose. The order changes
     /// each day and stays the same all day.
@@ -638,9 +642,10 @@ struct FeedFilter: Identifiable, Hashable {
         let chosen = Set((store.state.onboarding[topicsAnswer] ?? []).compactMap { name in
             Topic.all.first { $0.name == name }?.slug
         })
-        let fitting = Catalog.all.filter { level == 0 || $0.level == level }
+        let taught = Self.taught
+        let fitting = taught.filter { level == 0 || $0.level == level }
         // A language with too few words at that level borrows from the others.
-        let pool = fitting.count >= 20 ? fitting : Catalog.all
+        let pool = fitting.count >= 20 ? fitting : taught
         guard !pool.isEmpty else { return [] }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
         var step = 37
@@ -658,7 +663,8 @@ struct FeedFilter: Identifiable, Hashable {
             .map(\.element)
         // Today's word, the one the widget shows, opens the feed when it fits.
         var result = Array(ordered.prefix(20))
-        if let today = Catalog.feed.first, level == 0 || today.level == level {
+        if let today = Catalog.feed.first, level == 0 || today.level == level,
+           taught.contains(where: { $0.text == today.text }) {
             result.removeAll { $0.text == today.text }
             result.insert(today, at: 0)
             result = Array(result.prefix(20))
@@ -676,7 +682,7 @@ struct FeedFilter: Identifiable, Hashable {
             return Self.everyday()
         }
         let seen = Set(store.state.history.map(\.lemma))
-        let pool = Catalog.all.filter { word in
+        let pool = Self.taught.filter { word in
             switch kind {
             case .everything: return true
             case let .topic(slug): return word.topics?.contains(slug) == true

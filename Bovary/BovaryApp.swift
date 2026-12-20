@@ -264,28 +264,14 @@ final class TabBarState: ObservableObject {
 
     var visible: Bool { hiders == 0 }
 
-    /// The feed shows a page that is a picture from edge to edge (a lesson):
-    /// the bar turns dark and translucent over it, flush with the bottom.
-    @Published var overImage = false
-
     func hide() { hiders += 1 }
     func show() { hiders = max(0, hiders - 1) }
 }
 
-/// The five tabs on a white pill that floats above the page, the current one
-/// on a mint ground.
+/// The five tabs, the same on every tab: white labels on a dark veil that
+/// lets the page show through, flush with the bottom edge of the screen.
 struct FloatingTabBar: View {
     @Binding var selection: Int
-    @AppStorage("theme") private var themeIndex = 0
-    @ObservedObject private var tabBar = TabBarState.shared
-
-    private var overImage: Bool { selection == 0 && tabBar.overImage }
-
-    /// On the feed, the bar takes the colours of the feed's theme, so it never
-    /// sits as a white slab on a coloured page. Elsewhere it stays white.
-    private var theme: AppTheme? {
-        selection == 0 && themeIndex != 0 ? AppTheme.at(themeIndex) : nil
-    }
 
     private static let items: [(title: String, symbol: String)] = [
         ("Words", "house"), ("Topics", "square.grid.2x2"), ("Practice", "graduationcap"),
@@ -293,19 +279,6 @@ struct FloatingTabBar: View {
     ]
 
     var body: some View {
-        Group {
-            if overImage {
-                flush
-            } else {
-                pill
-            }
-        }
-        .animation(.easeInOut(duration: 0.25), value: overImage)
-    }
-
-    /// Over a picture: no pill, white labels on a dark veil that lets the
-    /// picture show through, down to the bottom edge of the screen.
-    private var flush: some View {
         HStack(spacing: 0) {
             ForEach(Self.items.indices, id: \.self) { index in
                 let on = selection == index
@@ -344,51 +317,6 @@ struct FloatingTabBar: View {
                 .ignoresSafeArea(edges: .bottom)
         }
         .transition(.opacity)
-    }
-
-    private var pill: some View {
-        HStack(spacing: 2) {
-            ForEach(Self.items.indices, id: \.self) { index in
-                let on = selection == index
-                Button {
-                    selection = index
-                } label: {
-                    VStack(spacing: 3) {
-                        Image(systemName: Self.items[index].symbol)
-                            .font(.system(size: 19, weight: on ? .semibold : .regular))
-                        Text(tr(Self.items[index].title))
-                            .font(.figtree(11, on ? .bold : .medium))
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.7)
-                    }
-                    .foregroundStyle(on ? (theme?.text ?? Color.deepTeal)
-                                     : (theme.map { $0.text.opacity(0.65) } ?? Color.muted))
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 7)
-                    .background(Capsule().fill(on ? (theme.map { $0.text.opacity(0.14) } ?? Color.bMint)
-                                               : Color.clear))
-                    .contentShape(Capsule())
-                }
-                .buttonStyle(PressStyle())
-                .accessibilityLabel(tr(Self.items[index].title))
-                .accessibilityAddTraits(on ? [.isSelected, .isButton] : .isButton)
-            }
-        }
-        .padding(6)
-        .background {
-            if let theme {
-                Capsule().fill(theme.ground)
-                    .overlay(Capsule().fill(theme.text.opacity(0.07)))
-            } else {
-                Capsule().fill(Color.white)
-            }
-        }
-        .overlay(Capsule().strokeBorder(theme.map { $0.text.opacity(0.12) } ?? Color.line, lineWidth: 1))
-        .shadow(color: (theme == nil ? Color.deepTeal : Color.black).opacity(0.14), radius: 14, y: 6)
-        .animation(.easeInOut(duration: 0.25), value: themeIndex)
-        .padding(.horizontal, 14)
-        .padding(.bottom, 2)
-        .animation(.spring(response: 0.3, dampingFraction: 0.8), value: selection)
     }
 }
 
