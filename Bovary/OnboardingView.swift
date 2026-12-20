@@ -598,9 +598,9 @@ private struct ChoicePage: View {
 
     /// The picture of each topic offered.
     private static let topicImages: [String: String] = [
-        "Emotions": "topic_emotions", "Literature": "topic_literature", "Nature": "topic_nature",
-        "Science": "topic_science", "Travel": "topic_travel", "Business": "topic_business",
-        "Society": "topic_debate"
+        "Emotions": "iso_emotions", "Literature": "iso_literature", "Nature": "iso_nature",
+        "Science": "iso_science", "Travel": "iso_travel", "Business": "iso_business",
+        "Society": "iso_society"
     ]
 
     private var isTest: Bool { exclusiveLast }
@@ -727,11 +727,10 @@ private struct ChoicePage: View {
             toggle(index)
         } label: {
             HStack(spacing: 10) {
-                Image(Self.topicImages[options[index]] ?? "topic_emotions")
-                    .resizable()
-                    .scaledToFill()
+                // The drawings sit on white: on the tint of a chosen tile they take its colour.
+                FitImage(name: Self.topicImages[options[index]] ?? "iso_emotions")
+                    .colorMultiply(on ? Color.blueTint : .white)
                     .frame(width: 54, height: 54)
-                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 Text(tr(options[index]))
                     .font(.figtree(15, .bold))
                     .lineLimit(2)
