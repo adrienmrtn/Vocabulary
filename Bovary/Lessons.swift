@@ -184,56 +184,53 @@ struct LessonPage: View {
 
     var body: some View {
         GeometryReader { proxy in
-            ZStack(alignment: .bottom) {
+            VStack(alignment: .leading, spacing: 0) {
+                // The picture runs edge to edge under the status bar and ends
+                // on a curve; like and share sit on its lower corner.
                 LessonPicture(name: lesson.cover, fill: true)
-                    .frame(width: proxy.size.width, height: proxy.size.height)
+                    .frame(width: proxy.size.width, height: proxy.size.height * 0.44)
                     .clipped()
+                    .clipShape(ArcBottom())
                     .accessibilityHidden(true)
-                // Dark on top for the bar, darker below for the text.
-                LinearGradient(stops: [
-                    .init(color: .black.opacity(0.35), location: 0),
-                    .init(color: .black.opacity(0), location: 0.2),
-                    .init(color: .black.opacity(0), location: 0.3),
-                    .init(color: .black.opacity(0.88), location: 0.7),
-                    .init(color: .black.opacity(0.9), location: 1)
-                ], startPoint: .top, endPoint: .bottom)
-                VStack(alignment: .leading, spacing: 14) {
-                    HStack {
-                        Spacer(minLength: 0)
+                    .overlay(alignment: .bottomTrailing) {
                         rail
+                            .padding(.trailing, 16)
+                            .padding(.bottom, 26)
                     }
-                    texts
-                        .contentShape(Rectangle())
-                        .onTapGesture {
-                            Haptics.tap()
-                            begin("card")
-                        }
-                    Button {
+                texts
+                    .contentShape(Rectangle())
+                    .onTapGesture {
                         Haptics.tap()
-                        begin("button")
-                    } label: {
-                        HStack(spacing: 8) {
-                            Text(tr("Start"))
-                                .font(.figtree(17, .bold))
-                            Image(systemName: "play.fill")
-                                .font(.system(size: 12, weight: .bold))
-                        }
-                        .foregroundStyle(Color.deepTeal)
-                        .padding(.horizontal, 28)
-                        .frame(height: 54)
-                        .background(Capsule().fill(Color.white))
-                        .contentShape(Capsule())
+                        begin("card")
                     }
-                    .buttonStyle(PressStyle())
-                    .padding(.top, 4)
+                    .padding(.horizontal, 24)
+                    .padding(.top, 2)
+                Spacer(minLength: 8)
+                Button {
+                    Haptics.tap()
+                    begin("button")
+                } label: {
+                    HStack(spacing: 8) {
+                        Text(tr("Start"))
+                            .font(.figtree(17, .semibold))
+                        Image(systemName: "play.fill")
+                            .font(.system(size: 11, weight: .bold))
+                    }
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 56)
+                    .background(PillGround())
+                    .padding(.bottom, 3)
+                    .contentShape(Capsule())
                 }
-                .padding(.horizontal, 20)
+                .buttonStyle(PressStyle())
+                .padding(.horizontal, 24)
                 // The tab bar sits below.
-                .padding(.bottom, 106)
-                .frame(width: proxy.size.width, alignment: .leading)
+                .padding(.bottom, 84)
             }
+            .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
         }
-        .background(Color.black)
+        .background(Color.white)
         .onAppear {
             LessonPictures.prepare(lesson)
             if let lemma {
@@ -255,30 +252,29 @@ struct LessonPage: View {
             Text(tr(isWord ? "Word" : "Great speech").uppercased())
                 .font(.figtree(12, .bold))
                 .kerning(0.8)
-                .foregroundStyle(isWord ? Color.white : Color(hex: 0x8A1552))
+                .foregroundStyle(Color.ink)
                 .padding(.horizontal, 12)
                 .frame(height: 26)
-                .background(Capsule().fill(isWord ? Color.deepTeal : Color(hex: 0xFFE3F1)))
+                .background(Capsule().fill(isWord ? Color.sunYellow : Color.cloud))
             VStack(alignment: .leading, spacing: 0) {
                 Text(lesson.hand)
-                    .font(.hand(22))
-                    .foregroundStyle(Color.white.opacity(0.92))
+                    .font(.figtree(15))
+                    .foregroundStyle(Color.muted)
                 Text(lesson.title)
-                    .font(.slab(isWord ? 64 : 44))
-                    .foregroundStyle(.white)
+                    .font(.slab(isWord ? 46 : 36))
+                    .foregroundStyle(Color.ink)
                     .lineLimit(isWord ? 1 : 2)
                     .minimumScaleFactor(0.5)
-                    .shadow(color: .black.opacity(0.45), radius: 10, y: 2)
                     .accessibilityAddTraits(.isHeader)
                 if let pronunciation = lesson.pronunciation {
                     Text(pronunciation)
                         .font(.figtree(16, .medium))
-                        .foregroundStyle(Color.white.opacity(0.85))
+                        .foregroundStyle(Color.muted)
                         .padding(.top, 2)
                 }
             }
-            Text(LessonText.styled(lesson.hook, size: 16, strong: .white))
-                .foregroundStyle(Color.white.opacity(0.88))
+            Text(LessonText.styled(lesson.hook, size: 16, strong: .ink))
+                .foregroundStyle(Color.ink)
                 .lineSpacing(4)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -300,9 +296,9 @@ struct LessonPage: View {
             } label: {
                 Image(systemName: liked ? "heart.fill" : "heart")
                     .font(.system(size: 20, weight: .semibold))
-                    .foregroundStyle(liked ? Color.accentPink : Color.white)
-                    .frame(width: 48, height: 48)
-                    .background(Circle().fill(Color.black.opacity(0.45)))
+                    .foregroundStyle(liked ? Color.accentPink : Color.ink)
+                    .frame(width: 46, height: 46)
+                    .background(Circle().fill(Color.white).shadow(color: .black.opacity(0.2), radius: 7, y: 4))
                     .contentShape(Circle())
                     .scaleEffect(liked ? 1.08 : 1)
                     .animation(.spring(response: 0.3, dampingFraction: 0.55), value: liked)
@@ -313,9 +309,9 @@ struct LessonPage: View {
             ShareLink(item: "\(lesson.title) — \(String(LessonText.styled(lesson.hook, size: 16).characters))") {
                 Image(systemName: "square.and.arrow.up")
                     .font(.system(size: 19, weight: .semibold))
-                    .foregroundStyle(.white)
-                    .frame(width: 48, height: 48)
-                    .background(Circle().fill(Color.black.opacity(0.45)))
+                    .foregroundStyle(Color.ink)
+                    .frame(width: 46, height: 46)
+                    .background(Circle().fill(Color.white).shadow(color: .black.opacity(0.2), radius: 7, y: 4))
                     .contentShape(Circle())
             }
             .accessibilityLabel(tr("Share"))
@@ -771,7 +767,7 @@ private struct LessonBravo: View {
 
     private let pieces: [Piece] = {
         var generator = SystemRandomNumberGenerator()
-        let colors: [Color] = [.bTeal, .deepTeal, Color(hex: 0xFFE08A), Color(hex: 0xF27BB1), Color(hex: 0x7FD3C8)]
+        let colors: [Color] = [.bTeal, .deepTeal, Color(hex: 0xFFE08A), Color(hex: 0xF27BB1), Color(hex: 0x4D9DF2)]
         return (0..<54).map { _ in
             Piece(x: CGFloat.random(in: 0...1, using: &generator),
                   y: CGFloat.random(in: 0.05...1, using: &generator),

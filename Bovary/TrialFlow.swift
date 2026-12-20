@@ -145,7 +145,7 @@ private struct Confetti: View {
 
     private let pieces: [Piece] = {
         var generator = SystemRandomNumberGenerator()
-        let colors: [Color] = [.brandBlue, .accentPink, .violet, Color(hex: 0xF5B700), Color(hex: 0x7FD3C8)]
+        let colors: [Color] = [.brandBlue, .accentPink, .violet, Color(hex: 0xF5B700), Color(hex: 0x4D9DF2)]
         return (0..<46).map { _ in
             Piece(x: CGFloat.random(in: 0...1, using: &generator),
                   y: CGFloat.random(in: 0...0.75, using: &generator),
@@ -647,10 +647,12 @@ struct TrialPaywall: View {
             Spacer(minLength: 12)
 
             // One plan only: the button buys the yearly plan of the offer, with its free days.
+            SecuredLine()
             ChunkyButton(title: main.map { $0.trialDays != nil ? tr("Try for %@", $0.zero) : tr("Subscribe") }
                                 ?? tr("Continue")) {
                 if let main { buy(main, paywall: "main") } else { onFinish() }
             }
+            .modifier(OfferBand())
 
             OfferFooter(restore: restore)
         }

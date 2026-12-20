@@ -9,7 +9,7 @@ import SwiftUI
 struct ChunkyButton: View {
     let title: String
     var fill: Color = .brandBlue
-    var shadow: Color = .deepTeal
+    var shadow: Color = .blueDark
     var text: Color = .white
     var enabled: Bool = true
     let action: () -> Void
@@ -51,6 +51,33 @@ struct ChunkyStyle: ButtonStyle {
         .padding(.bottom, 5)
         .contentShape(Capsule())
         .animation(.easeOut(duration: 0.08), value: down)
+    }
+}
+
+/// "Secured by the App Store", with its shield, above the button of an offer.
+struct SecuredLine: View {
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: "checkmark.shield")
+                .font(.system(size: 14, weight: .medium))
+            Text(tr("Secured by the App Store"))
+                .font(.figtree(14))
+        }
+        .foregroundStyle(Color.muted)
+        .frame(maxWidth: .infinity)
+        .padding(.bottom, 10)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// The mist band the button of an offer sits on.
+struct OfferBand: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .padding(.horizontal, 16)
+            .padding(.vertical, 14)
+            .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.bMint))
+            .padding(.horizontal, -12)
     }
 }
 

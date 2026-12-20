@@ -15,6 +15,11 @@ enum OnboardingStep {
     case name
     /// Bovary introduces herself, by the member's name.
     case hello
+    /// What the member will learn: words, then great speeches.
+    case learnWords
+    case learnSpeeches
+    /// "We'll help you", after the question on where words are missing.
+    case help
     /// How many words a week, from 10 to 50, on a slider.
     case weeklyGoal
     case yearly
@@ -87,6 +92,9 @@ enum OnboardingStep {
         case let .message(title, _, _): return title
         case .name: return "name"
         case .hello: return "hello"
+        case .learnWords: return "learn_words"
+        case .learnSpeeches: return "learn_speeches"
+        case .help: return "help"
         case .weeklyGoal: return "weekly_goal"
         case .yearly: return "yearly"
         case .daily: return "daily"
@@ -126,9 +134,10 @@ enum OnboardingStep {
         .single(AcquisitionSource.question, AcquisitionSource.options, subtitle: AcquisitionSource.subtitle),
         .name,
         .hello,
+        .learnWords,
+        .learnSpeeches,
         .weeklyGoal,
         .yearly,
-        .daily,
         .streak,
         .multi("What would help you keep it up?",
                ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
@@ -136,8 +145,6 @@ enum OnboardingStep {
         .widgets,
         .widgetColor,
         .notifications,
-        .icon,
-        .theme,
         .message(title: "Let's fill your shelves.",
                  subtitle: "Tell me what you like, I'll pick your words.", cta: "Continue"),
         // The names of real topics: the feed starts with the ones chosen here.
@@ -153,6 +160,7 @@ enum OnboardingStep {
                  "Comfortable in most situations"]),
         .multi("Where does your vocabulary feel weakest?",
                ["At work", "In social conversations", "I always feel confident", "When reading", "When writing"]),
+        .help,
         .message(title: "Let's see where you stand.",
                  subtitle: "Three rounds of six words. Thirty seconds, no more.", cta: "Let's go"),
         .test("Beginner words", round: "Round 1 of 3 · everyday words",
@@ -473,10 +481,10 @@ struct OnboardingView: View {
                     .padding(.horizontal, 18)
                     .frame(height: 58)
                     .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                        .fill(nameFocused ? Color.blueTint : Color.white))
+                        .fill(nameFocused ? Color.blueTint : Color.mist))
                     .overlay(
                         RoundedRectangle(cornerRadius: 16, style: .continuous)
-                            .strokeBorder(nameFocused ? Color.brandBlue : Color.line, lineWidth: 2)
+                            .strokeBorder(nameFocused ? Color.brandBlue : Color.clear, lineWidth: 2)
                     )
                     .animation(.easeOut(duration: 0.2), value: nameFocused)
                 MascotDisc(pose: "peek", size: 170)
@@ -493,6 +501,13 @@ struct OnboardingView: View {
             }
         case .hello:
             HelloPage(next: next)
+        case .learnWords:
+            LearnWordsPage(next: next)
+        case .learnSpeeches:
+            LearnSpeechesPage(next: next)
+        case .help:
+            StoryPage(art: "art_lectern", tag: tr("We'll help you"), title: tr("The right word, at the right time."),
+                      subtitle: tr("At work, in conversation, in writing: you'll stop searching for it."), next: next)
         case .weeklyGoal:
             WeeklyGoalPage(weekly: $weekly, next: next)
         case .yearly:
@@ -650,8 +665,8 @@ private struct ChoicePage: View {
             ChoicePill(text: tr(options[index]), hint: OnboardingStep.hints[options[index]].map { tr($0) },
                        // Emojis belong to the source chips only, never to a question's rows.
                        emoji: nil,
-                       fill: on ? Color.blueTint : Color.white,
-                       stroke: on ? Color.brandBlue : Color.line) {
+                       fill: on ? Color.blueTint : Color.mist,
+                       stroke: on ? Color.brandBlue : Color.clear) {
                 ChoiceMark(on: on, multiple: multiple)
             }
         }
@@ -692,9 +707,9 @@ private struct ChoicePage: View {
             .foregroundStyle(on ? Color.deepTeal : Color.ink)
             .padding(.horizontal, 10)
             .frame(maxWidth: .infinity, minHeight: 52)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.white))
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.mist))
             .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
             .contentShape(Rectangle())
         }
         .buttonStyle(PressStyle())
@@ -732,9 +747,9 @@ private struct ChoicePage: View {
             .padding(.leading, 8)
             .padding(.trailing, 6)
             .frame(height: 72)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.white))
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.mist))
             .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
             .overlay(alignment: .topTrailing) {
                 if on {
                     Image(systemName: "checkmark")
@@ -795,8 +810,8 @@ private struct ChoicePage: View {
                 .foregroundStyle(on ? Color.deepTeal : Color.muted)
                 .frame(maxWidth: .infinity)
                 .frame(height: 52)
-                .background(Capsule().fill(on ? Color.blueTint : Color.white))
-                .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .background(Capsule().fill(on ? Color.blueTint : Color.mist))
+                .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
                 .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
@@ -1075,7 +1090,7 @@ private struct StreakPage: View {
                                         .font(.system(size: 17))
                                         .foregroundStyle(lit ? Color.white : Color(hex: 0xC9CFCE))
                                         .frame(width: 38, height: 38)
-                                        .background(Circle().fill(lit ? Color.accentPink : Color(hex: 0xF1F4F3)))
+                                        .background(Circle().fill(lit ? Color.accentPink : Color(hex: 0xF9F4F2)))
                                         .scaleEffect(lit ? 1.08 : 1)
                                         .animation(.spring(response: 0.4, dampingFraction: 0.45), value: lit)
                                     Text(tr(days[index]))
