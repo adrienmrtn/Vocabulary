@@ -24,9 +24,6 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.automirrored.filled.FormatAlignLeft
-import androidx.compose.material.icons.filled.Bookmark
-import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Icon
@@ -59,9 +56,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.Sheet
-import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.FitImage
-import com.vikstudios.bovary.ui.components.FlameView
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.ScreenHeader
 import com.vikstudios.bovary.ui.components.SectionTitle
@@ -293,9 +288,9 @@ fun StatsView() {
     val state = UserStore.state
     val saved = state.collections.flatMap { it.words }.toSet().size
     val counters = listOf(
-        Triple("${state.history.size}", "Read", Icons.AutoMirrored.Filled.FormatAlignLeft),
-        Triple("${state.favorites.size}", "Favorited", Icons.Filled.Favorite),
-        Triple("$saved", "Saved", Icons.Filled.Bookmark),
+        Triple("${state.history.size}", "Read", "iso_literature"),
+        Triple("${state.favorites.size}", "Favorited", "iso_favorites"),
+        Triple("$saved", "Saved", "iso_collections"),
     )
     TabColumn {
         ScreenHeader("Word stats")
@@ -305,7 +300,7 @@ fun StatsView() {
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            FillImage("level", Modifier.size(52.dp).clip(RoundedCornerShape(12.dp)))
+            FitImage("iso_perfection", Modifier.size(56.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(tr("Take a test"), style = serif(20), color = Palette.ink)
                 Text(tr(GameMode.SHUFFLE.rule), style = sans(14), color = Palette.muted)
@@ -314,18 +309,18 @@ fun StatsView() {
         }
         Row(Modifier.rise(0.08).fillMaxWidth().card().padding(16.dp), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            FlameView(UserStore.streak, modifier = Modifier.size(72.dp))
+            FitImage("iso_flame", Modifier.size(72.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(tr("Your streak"), style = serif(20), color = Palette.ink)
                 WeekRow(UserStore.week.map { WeekDay(it.first, it.second) }, Modifier.fillMaxWidth())
             }
         }
         Row(Modifier.rise(0.12), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            counters.forEach { (value, label, icon) ->
+            counters.forEach { (value, label, art) ->
                 Column(Modifier.weight(1f).card().padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(value, style = serif(24), color = Palette.ink, maxLines = 1, modifier = Modifier.weight(1f))
-                        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(20.dp))
+                        FitImage(art, Modifier.size(34.dp))
                     }
                     // Two lines for the long languages; every card keeps the same height.
                     Text(tr(label), style = sans(14), color = Palette.muted, maxLines = 2, minLines = 2)

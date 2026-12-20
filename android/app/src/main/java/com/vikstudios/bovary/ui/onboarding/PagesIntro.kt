@@ -74,7 +74,9 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.StrokeCap
@@ -258,9 +260,9 @@ private val peeking = setOf("How old are you?", "Which option represents you bes
 
 /** The picture of each topic offered. */
 private val topicImages = mapOf(
-    "Emotions" to "topic_emotions", "Literature" to "topic_literature", "Nature" to "topic_nature",
-    "Science" to "topic_science", "Travel" to "topic_travel", "Business" to "topic_business",
-    "Society" to "topic_debate",
+    "Emotions" to "iso_emotions", "Literature" to "iso_literature", "Nature" to "iso_nature",
+    "Science" to "iso_science", "Travel" to "iso_travel", "Business" to "iso_business",
+    "Society" to "iso_society",
 )
 
 /**
@@ -382,8 +384,10 @@ private fun TopicGrid(options: List<String>, selection: Set<Int>, toggle: (Int) 
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp),
                         ) {
-                            Image(painterResource(Images.res(topicImages[options[index]] ?: "topic_emotions")), null,
-                                contentScale = ContentScale.Crop, modifier = Modifier.size(54.dp).clip(RoundedCornerShape(12.dp)))
+                            // The drawings sit on white: on the tint of a chosen tile they take its colour.
+                            Image(painterResource(Images.res(topicImages[options[index]] ?: "iso_emotions")), null,
+                                contentScale = ContentScale.Fit, modifier = Modifier.size(54.dp),
+                                colorFilter = if (on) ColorFilter.tint(Palette.blueTint, BlendMode.Multiply) else null)
                             FitText(tr(options[index]), sans(15, FontWeight.Bold), Palette.ink, smallest = 0.8f, maxLines = 2)
                         }
                         val tick by animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = 0.7f), label = "tick")
