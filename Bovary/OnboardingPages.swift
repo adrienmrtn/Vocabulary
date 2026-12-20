@@ -242,8 +242,6 @@ private struct GoalSlider: View {
 /// finishes the writing at once.
 struct HelloPage: View {
     let next: () -> Void
-    @State private var shown = 0
-    @State private var finished = false
 
     private let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
     private let words = split(tr("Every day, a few new words to speak better and understand your language."))
@@ -267,35 +265,16 @@ struct HelloPage: View {
                     .font(.slab(26))
                     .padding(.top, 8)
                     .rise(0.3)
-                written(words, shown: shown)
+                Text(words.joined(separator: " "))
                     .font(.figtree(16))
                     .lineSpacing(4)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 300)
                     .padding(.top, 14)
-                    .accessibilityLabel(words.joined(separator: " "))
+                    .rise(0.35)
             }
             .frame(maxWidth: .infinity)
-        }
-        .contentShape(Rectangle())
-        .onTapGesture {
-            guard !finished else { return }
-            finished = true
-            withAnimation(.easeOut(duration: 0.3)) {
-                shown = words.count
-            }
-        }
-        .task {
-            guard await pause(1.0) else { return }
-            for index in words.indices where !finished {
-                withAnimation(.easeOut(duration: 0.25)) {
-                    shown = index + 1
-                }
-                if index.isMultiple(of: 3) { Haptics.select() }
-                guard await pause(0.1) else { return }
-            }
-            finished = true
         }
     }
 }
@@ -1466,12 +1445,13 @@ struct ProfilePage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 14) {
+                    // The picture starts behind the progress bar, at the top of the screen.
                     FillImage(name: "art_exam")
                         .frame(maxWidth: .infinity)
-                        .frame(height: 230)
+                        .frame(height: 350)
                         .clipShape(ArcBottom())
                         .padding(.horizontal, -OnboardingLayout.side)
-                        .padding(.top, -OnboardingLayout.top)
+                        .padding(.top, -OnboardingLayout.top - 120)
                         .accessibilityHidden(true)
                     HStack(spacing: 14) {
                         VStack(alignment: .leading, spacing: 4) {
@@ -1502,7 +1482,9 @@ struct ProfilePage: View {
             }
             .scrollBounceBehavior(.basedOnSize)
             .scrollIndicators(.hidden)
+            .scrollClipDisabled()
             OnboardingFooter(cta: "Continue", action: next)
+                .background(Color.white)
         }
         .task {
             // Kept, so the feed can start with words of this level.
@@ -1912,7 +1894,7 @@ struct ManifestoPage: View {
             withAnimation(.spring(response: 0.55, dampingFraction: 0.85)) { phase = 2 }
             // The page that says why Bovary was made: the moment to ask for a rating, once.
             // Never in the screenshots CI takes.
-            guard !lead, !reviewAsked, UserDefaults.standard.string(forKey: "screenshotScreen") == nil,
+            guard lead, !reviewAsked, UserDefaults.standard.string(forKey: "screenshotScreen") == nil,
                   await pause(0.8) else { return }
             reviewAsked = true
             Analytics.track("rating_prompt_requested", ["screen": "onboarding", "stage": 0])
@@ -2111,9 +2093,16 @@ struct LearnWordsPage: View {
     let next: () -> Void
 
     /// The word lessons whose picture ships with the app.
-    private let lessons: [Lesson] = Array(LessonCatalog.all
-        .filter { $0.kind == .word && UIImage(named: $0.cover) != nil }
-        .prefix(9))
+    private let lessons: [Lesson] = LearnWordsPage.picks
+
+    /// Nine word lessons, those whose picture is already at hand first.
+    /// Fetched when the onboarding opens, so the wall is there on arrival.
+    static var picks: [Lesson] {
+        let words = LessonCatalog.all.filter { $0.kind == .word }
+        let ready = words.filter { LessonPictures.ready($0.cover) != nil }
+        let rest = words.filter { LessonPictures.ready($0.cover) == nil }
+        return Array((ready + rest).prefix(9))
+    }
 
     var body: some View {
         OnboardingPage(cta: "Continue", next: next) {
@@ -2168,7 +2157,9 @@ struct LearnWordsPage: View {
     }
 
     private func tile(_ lesson: Lesson, height: CGFloat) -> some View {
-        FillImage(name: lesson.cover)
+        Color.mist
+            .overlay(LessonPicture(name: lesson.cover, fill: true))
+            .clipped()
             .frame(maxWidth: .infinity)
             .frame(height: height)
             .overlay(alignment: .bottomLeading) {
@@ -2191,7 +2182,7 @@ struct LearnSpeechesPage: View {
     let next: () -> Void
 
     var body: some View {
-        OnboardingPage(cta: "Continue", next: next) {
+        OnboardingPage(bleed: true, cta: "Continue", next: next) {
             VStack(spacing: 12) {
                 sky
                     .frame(height: 330)
@@ -2207,8 +2198,7 @@ struct LearnSpeechesPage: View {
                 quote("cut_lincoln", tr("Government of the people, by the people, for the people."),
                       "Abraham Lincoln · 1863")
                     .rise(0.15)
-                quote("cut_flaubert", tr("Human speech is like a cracked kettle… when we long to move the stars."),
-                      "Gustave Flaubert · Madame Bovary, 1857")
+                quote("cut_truth", "Ain't I a woman?", "Sojourner Truth · 1851")
                     .rise(0.2)
             }
             .frame(maxWidth: .infinity)
@@ -2249,6 +2239,10 @@ struct LearnSpeechesPage: View {
             }
         }
         .clipShape(ArcBottom())
+        // The sky goes on behind the progress bar, up to the top of the screen.
+        .background(alignment: .top) {
+            Color.skyBlue.frame(height: 400).offset(y: -398)
+        }
     }
 
     private func quote(_ portrait: String, _ text: String, _ caption: String) -> some View {
