@@ -3,13 +3,25 @@ import UIKit
 import UserNotifications
 
 struct ProfileView: View {
+    @ObservedObject private var store = UserStore.shared
+
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
-        ("Favorites", "topic_emotions"),
-        ("Your words", "topic_literature"),
-        ("Collections", "tile_topics"),
-        ("History", "history")
+        ("Favorites", "iso_favorites"),
+        ("Your words", "iso_words"),
+        ("Collections", "iso_collections"),
+        ("History", "iso_history")
     ]
+
+    /// How many the member has, drawn at the end of a shortcut's row.
+    private func count(for title: String) -> Int {
+        switch title {
+        case "Favorites": return store.state.favorites.count
+        case "Your words": return store.state.customWords.count
+        case "Collections": return store.state.collections.count
+        default: return store.state.history.count
+        }
+    }
 
     var body: some View {
         NavigationStack {
@@ -36,21 +48,25 @@ struct ProfileView: View {
                     SectionTitle(text: "Customize the app")
                         .rise(0.04)
 
+                    // Themes first, across the page; the four others in a square.
+                    NavigationLink { ThemesScreen() } label: {
+                        ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "iso_themes")
+                    }
+                    .buttonStyle(PressStyle())
+                    .rise(0.06)
+
                     LazyVGrid(columns: columns, spacing: 10) {
                         NavigationLink { RemindersScreen() } label: {
-                            ProfileTile(title: "Reminders", image: "tile_reminders")
+                            ProfileTile(title: "Reminders", image: "iso_reminders")
                         }
                         NavigationLink { VoiceScreen() } label: {
-                            ProfileTile(title: "Voices", image: "tile_voices")
+                            ProfileTile(title: "Voices", image: "iso_voices")
                         }
                         NavigationLink { WidgetScreen() } label: {
-                            ProfileTile(title: "Home Screen widgets", image: "tile_widgets")
-                        }
-                        NavigationLink { ThemesScreen() } label: {
-                            ProfileTile(title: "Themes", image: "tile_themes")
+                            ProfileTile(title: "Home Screen widgets", image: "iso_widgets")
                         }
                         NavigationLink { IconScreen() } label: {
-                            ProfileTile(title: "App icon", image: "tile_appicon")
+                            ProfileTile(title: "App icon", image: "iso_appicon")
                         }
                     }
                     .buttonStyle(PressStyle())
@@ -59,32 +75,40 @@ struct ProfileView: View {
                     SectionTitle(text: "Your Vocabulary")
                         .rise(0.12)
 
-                    LazyVGrid(columns: columns, spacing: 10) {
-                        ForEach(shortcuts, id: \.title) { shortcut in
+                    // One card, a row for each list, with how many it holds.
+                    VStack(spacing: 0) {
+                        ForEach(Array(shortcuts.enumerated()), id: \.offset) { item in
                             NavigationLink {
-                                destination(for: shortcut.title)
+                                destination(for: item.element.title)
                             } label: {
                                 HStack(spacing: 12) {
-                                    FillImage(name: shortcut.image)
+                                    FitImage(name: item.element.image)
                                         .frame(width: 48, height: 48)
-                                        .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
-                                    Text(tr(shortcut.title))
+                                    Text(tr(item.element.title))
                                         .font(.system(size: 16, weight: .medium))
                                         .foregroundStyle(Color.ink)
-                                        .multilineTextAlignment(.leading)
-                                        .lineLimit(2)
+                                        .lineLimit(1)
                                         .minimumScaleFactor(0.8)
-                                    Spacer(minLength: 0)
+                                    Spacer(minLength: 8)
+                                    Text("\(count(for: item.element.title))")
+                                        .font(.serif(17))
+                                        .foregroundStyle(Color.deepTeal)
+                                    Image(systemName: "chevron.forward")
+                                        .font(.system(size: 13, weight: .semibold))
+                                        .foregroundStyle(Color.muted)
                                 }
-                                .padding(.leading, 8)
-                                .padding(.trailing, 10)
+                                .padding(.leading, 10)
+                                .padding(.trailing, 14)
                                 .frame(height: 64)
-                                .card()
-                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                                .contentShape(Rectangle())
                             }
                             .buttonStyle(PressStyle())
+                            if item.offset < shortcuts.count - 1 {
+                                Rectangle().fill(Color.line).frame(height: 1)
+                            }
                         }
                     }
+                    .card()
                     .rise(0.16)
 
                     // Easy to find, as App Review asks: the way to delete the account.
@@ -226,85 +250,111 @@ extension ProfileView {
     }
 }
 
-/// The top of Profile: Emma, the member's name and their three numbers.
+/// The top of Profile: the member's initial and name, and their three numbers.
 struct ProfileHeaderCard: View {
     @ObservedObject private var store = UserStore.shared
 
+    private var name: String {
+        store.state.displayName.isEmpty ? "Bovary" : store.state.displayName
+    }
+
     var body: some View {
-        VStack(spacing: 16) {
+        VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 14) {
-                Image("char_emma")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 64, height: 64)
-                    .clipShape(Circle())
-                    .overlay(Circle().strokeBorder(Color.white, lineWidth: 3))
-                    .shadow(color: Color.ink.opacity(0.12), radius: 8, y: 4)
+                Text(String(name.prefix(1)).uppercased())
+                    .font(.serif(26))
+                    .foregroundStyle(.white)
+                    .frame(width: 56, height: 56)
+                    .background(Circle().fill(Color.deepTeal))
+                    .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(store.state.displayName.isEmpty ? "Bovary" : store.state.displayName)
+                    Text(name)
                         .font(.serif(26))
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
                     Text(tr(League.tiers[League.shared.tier].name))
                         .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(League.tiers[League.shared.tier].color)
+                        .foregroundStyle(Color.deepTeal)
                 }
                 Spacer(minLength: 0)
             }
             HStack(spacing: 0) {
-                number("\(store.streak)", "Your streak", "flame.fill", .coral)
-                divider
-                number("\(store.state.history.count)", "Read", "text.book.closed.fill", .brandBlue)
-                divider
-                number("\(store.state.favorites.count)", "Favorited", "heart.fill", .plum)
+                number("\(store.streak)", "Your streak")
+                number("\(store.state.history.count)", "Read")
+                number("\(store.state.favorites.count)", "Favorited")
             }
         }
         .foregroundStyle(Color.ink)
         .padding(18)
-        .card(radius: 22)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.bMint))
     }
 
-    private var divider: some View {
-        Rectangle().fill(Color.line).frame(width: 1, height: 34)
-    }
-
-    private func number(_ value: String, _ label: String, _ symbol: String, _ color: Color) -> some View {
-        VStack(spacing: 2) {
-            HStack(spacing: 5) {
-                Image(systemName: symbol)
-                    .font(.system(size: 13, weight: .semibold))
-                    .foregroundStyle(color)
-                Text(value)
-                    .font(.serif(22))
-            }
+    private func number(_ value: String, _ label: String) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(value)
+                .font(.serif(24))
             Text(tr(label))
                 .font(.system(size: 12, weight: .medium))
-                .foregroundStyle(Color.muted)
+                .foregroundStyle(Color(hex: 0x3D5754))
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
         }
-        .frame(maxWidth: .infinity)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
+/// A square tile of Profile: the drawing, whole, over its title.
 struct ProfileTile: View {
     let title: String
     let image: String
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            FillImage(name: image)
-                .frame(height: 124)
+        VStack(alignment: .leading, spacing: 4) {
+            FitImage(name: image)
+                .frame(maxWidth: .infinity)
+                .frame(height: 92)
             Text(tr(title))
-                .font(.serif(18))
+                .font(.serif(17))
                 .foregroundStyle(Color.ink)
                 .multilineTextAlignment(.leading)
                 .lineLimit(2, reservesSpace: true)
                 .minimumScaleFactor(0.85)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(12)
         }
+        .padding(.horizontal, 12)
+        .padding(.top, 10)
+        .padding(.bottom, 12)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+    }
+}
+
+/// The wide tile of Profile: a title and a line on the left, the drawing on the right.
+struct ProfileFeature: View {
+    let title: String
+    let detail: String
+    let image: String
+
+    var body: some View {
+        HStack(spacing: 8) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(tr(title))
+                    .font(.serif(22))
+                    .foregroundStyle(Color.ink)
+                Text(tr(detail))
+                    .font(.system(size: 14))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            FitImage(name: image)
+                .frame(width: 132, height: 112)
+        }
+        .padding(.leading, 18)
+        .padding(.trailing, 12)
+        .padding(.vertical, 10)
         .card()
         .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
