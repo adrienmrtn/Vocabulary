@@ -676,7 +676,7 @@ private fun FirstWords(words: List<Word>, modifier: Modifier) {
         SmallCaps("Your first words")
         Column {
             words.forEach { word ->
-                Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFFEEF2F1)))
+                Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFFEFE8E3)))
                 Row(Modifier.fillMaxWidth().padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
@@ -694,8 +694,8 @@ private fun FirstWords(words: List<Word>, modifier: Modifier) {
 @Composable
 private fun LevelTag(value: Int) {
     val (name, ground, ink) = when {
-        value <= 1 -> Triple("Beginner", Color(0xFFE3FAF7), Color(0xFF015559))
-        value == 2 -> Triple("Intermediate", Color(0xFFEFEBFF), Color(0xFF7761F4))
+        value <= 1 -> Triple("Beginner", Color(0xFFEAF2FF), Color(0xFF0045B5))
+        value == 2 -> Triple("Intermediate", Color(0xFFFFE9B8), Color(0xFF7A5200))
         else -> Triple("Advanced", Color(0xFFFFE6F2), Color(0xFFD6247F))
     }
     Text(tr(name), style = sans(12, FontWeight.Bold), color = ink, maxLines = 1,
@@ -1144,7 +1144,7 @@ internal fun ManifestoPage(part: Int, next: () -> Unit) {
             if (lead) {
                 val marks = convictionMarks[Translations.language.code]
                 val text = if (marks == null) AnnotatedString(statement)
-                else marked(statement, marks.first to Highlighter, marks.second to Color(0xFFCFF5EF))
+                else marked(statement, marks.first to Highlighter, marks.second to Color(0xFFDCEBFF))
                 Text(text, style = slab(33, FontWeight.ExtraBold).copy(lineHeight = 46.sp), color = Palette.ink,
                     modifier = Modifier.reveal(phase >= 1))
             } else {
@@ -1181,7 +1181,7 @@ private fun NovelCover() {
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
         Box(Modifier.rotate(-5f).size(130.dp, 190.dp).shadow(12.dp, shape).clip(shape).background(Palette.deepTeal)
             .clearAndSetSemantics { contentDescription = "Madame Bovary, Gustave Flaubert, 1857" }) {
-            Box(Modifier.width(6.dp).fillMaxHeight().background(Color(0xFF013F42)))
+            Box(Modifier.width(6.dp).fillMaxHeight().background(Color(0xFF0045B5)))
             Column(Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally) {
                 Box(Modifier.size(70.dp, 2.dp).background(pink))

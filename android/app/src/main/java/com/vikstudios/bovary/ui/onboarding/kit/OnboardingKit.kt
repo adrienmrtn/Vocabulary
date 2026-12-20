@@ -57,6 +57,7 @@ import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.Bubble
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.rise
@@ -69,7 +70,7 @@ import com.vikstudios.bovary.ui.slab
 // the leading side, and the frame that pins the button at the bottom.
 
 /** The grey of the quieter lines under the titles (0x4A5257 on iOS). */
-val Slate = Color(0xFF4A5257)
+val Slate = Color(0xFF5C5753)
 
 /** The drawing of Bovary for a pose: "cheer", "zen", "explore", "peek", "gift", "gift2". */
 fun mascotDrawable(pose: String): Int = when (pose) {
@@ -117,8 +118,16 @@ fun MascotDisc(pose: String = "cheer", size: Dp = 230.dp, fill: Color = Palette.
     }
 }
 
-/** A handwritten line, in Caveat Brush. */
+/** A few words on a yellow pill: what a page or a card is about. */
 @Composable
+fun TagPill(text: String, modifier: Modifier = Modifier, fill: Color = Palette.sunYellow, size: Int = 13) {
+    Text(text, style = sans(size, FontWeight.SemiBold), color = Palette.ink, maxLines = 2, textAlign = TextAlign.Center,
+        modifier = modifier.clip(CircleShape).background(fill).padding(horizontal = 10.dp, vertical = 4.dp))
+}
+
+/** Once a handwritten line: now the same words on a yellow pill. The size and colour asked are not used. */
+@Composable
+@Suppress("UNUSED_PARAMETER")
 fun HandText(
     text: String,
     modifier: Modifier = Modifier,
@@ -127,8 +136,7 @@ fun HandText(
     textAlign: TextAlign? = null,
     maxLines: Int = Int.MAX_VALUE,
 ) {
-    Text(text, style = hand(size).copy(lineHeight = (size * 1.15f).sp), color = color, textAlign = textAlign,
-        maxLines = maxLines, modifier = modifier)
+    TagPill(text, modifier)
 }
 
 /**
@@ -219,13 +227,15 @@ fun OnboardingPage(
 fun MessagePage(pose: String, accent: String, title: String, subtitle: String, cta: String, next: () -> Unit) {
     OnboardingPage(cta = cta, next = next) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("Bovary", style = slab(24), color = Palette.ink)
-            MascotDisc(pose, 230.dp, modifier = Modifier.padding(top = 40.dp))
-            HandText(accent, Modifier.padding(top = 30.dp).rise(0.1), size = 50, textAlign = TextAlign.Center)
-            Text(title, style = slab(24), color = Palette.ink, textAlign = TextAlign.Center,
-                modifier = Modifier.padding(top = 6.dp).rise(0.15).semantics { heading() })
-            Text(subtitle, style = sans(16).copy(lineHeight = 22.sp), color = Slate, textAlign = TextAlign.Center,
-                modifier = Modifier.widthIn(max = 300.dp).padding(top = 12.dp).rise(0.2))
+            Mascot(150.dp, pose, Modifier.padding(top = 40.dp))
+            Bubble(Modifier.padding(top = 4.dp).rise(0.08)) {
+                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TagPill(accent)
+                    Text(title, style = slab(23).copy(lineHeight = 28.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                        modifier = Modifier.semantics { heading() })
+                    Text(subtitle, style = sans(15).copy(lineHeight = 21.sp), color = Slate, textAlign = TextAlign.Center)
+                }
+            }
         }
     }
 }

@@ -34,8 +34,8 @@ android {
         applicationId = "com.vikstudios.bovary"
         minSdk = 26
         targetSdk = 36
-        versionCode = setting("BOVARY_VERSION_CODE", "1").toInt()
-        versionName = "1.0"
+        versionCode = setting("BOVARY_VERSION_CODE", "10").toInt()
+        versionName = "1.1"
 
         // Public values, meant to ship in the app.
         buildConfigField("String", "REVENUECAT_KEY", "\"${setting("REVENUECAT_ANDROID_KEY", "goog_fWGYUIBstRyMnTeMorKpRfgpdGE")}\"")
@@ -121,7 +121,7 @@ abstract class CopyBovaryAssets : DefaultTask() {
 
 /**
  * Turns the iOS asset catalogue and fonts into Android resources: every
- * picture of `Assets.xcassets` as a drawable of the same name, the 1.0.2
+ * picture of `Assets.xcassets` as a drawable of the same name, the Figtree
  * fonts, and the adaptive launcher icon (the iOS app icon). Android keeps a single icon: switching launcher icons means
  * disabling activity aliases, which restarts the app and removes the member's
  * shortcuts on many launchers.
@@ -140,14 +140,11 @@ abstract class CopyBovaryResources : DefaultTask() {
         val out = outputDir.get().asFile
         out.deleteRecursively()
 
-        // The 1.0.2 fonts: Roboto Slab for titles and words, Roboto for the
-        // interface, Caveat Brush for the handwritten notes.
+        // Figtree, the app's one typeface, in its four weights.
         val font = out.resolve("font").apply { mkdirs() }
         mapOf(
-            "RobotoSlab-Medium" to "roboto_slab_medium", "RobotoSlab-Bold" to "roboto_slab_bold",
-            "RobotoSlab-ExtraBold" to "roboto_slab_extrabold", "Roboto-Regular" to "roboto_regular",
-            "Roboto-Medium" to "roboto_medium", "Roboto-Bold" to "roboto_bold",
-            "CaveatBrush-Regular" to "caveat_brush",
+            "Figtree_400Regular" to "figtree_regular", "Figtree_500Medium" to "figtree_medium",
+            "Figtree_600SemiBold" to "figtree_semibold", "Figtree_700Bold" to "figtree_bold",
         ).forEach { (file, name) -> root.resolve("Fonts/$file.ttf").copyTo(font.resolve("$name.ttf")) }
 
         val drawable = out.resolve("drawable-nodpi").apply { mkdirs() }

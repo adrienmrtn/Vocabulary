@@ -169,7 +169,7 @@ private fun <T> trialSpring(response: Float, damping: Float) =
 /** SwiftUI's `.easeOut`. */
 private val TrialEaseOut = CubicBezierEasing(0f, 0f, 0.58f, 1f)
 
-private val TrialSoftInk = Color(0xFF4A5257)
+private val TrialSoftInk = Color(0xFF5C5753)
 
 /**
  * Runs the four pages, from [start] ("gift", "reminder", "timeline" or
@@ -267,7 +267,7 @@ private class TrialPiece(val x: Float, val y: Float, val w: Dp, val h: Dp, val a
 @Composable
 private fun TrialConfetti(modifier: Modifier = Modifier) {
     val pieces = remember {
-        val colors = listOf(Palette.brandBlue, Palette.accentPink, Palette.violet, Color(0xFFF5B700), Color(0xFF7FD3C8))
+        val colors = listOf(Palette.brandBlue, Palette.accentPink, Palette.violet, Color(0xFFF5B700), Color(0xFF4D9DF2))
         List(46) {
             TrialPiece(Random.nextFloat(), Random.nextFloat() * 0.75f, listOf(8, 10, 14).random().dp,
                 listOf(14, 18, 8).random().dp, Random.nextFloat() * 90f, colors.random())

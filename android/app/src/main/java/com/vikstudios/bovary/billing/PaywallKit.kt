@@ -296,7 +296,7 @@ fun WelcomeDiscount(
                 ) {
                     Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 34.dp, bottom = 20.dp),
                         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Text(tr("Your welcome gift"), style = hand(24), color = Color(0xFF187C72), textAlign = TextAlign.Center)
+                        Text(tr("Your welcome gift"), style = hand(24), color = Color(0xFF0045B5), textAlign = TextAlign.Center)
                         BasicText(headline, maxLines = 1,
                             style = slab(if (percent > 0) 72 else 40, FontWeight.ExtraBold).copy(color = Palette.deepTeal),
                             autoSize = TextAutoSize.StepBased(minFontSize = 24.sp, maxFontSize = (if (percent > 0) 72 else 40).sp))
@@ -313,7 +313,7 @@ fun WelcomeDiscount(
                     }
                 }
             }
-            ChunkyButton(tr("Use my gift"), fill = Palette.deepTeal, shadow = Color(0xFF0A3436), enabled = !busy,
+            ChunkyButton(tr("Use my gift"), fill = Palette.deepTeal, shadow = Color(0xFF0045B5), enabled = !busy,
                 onClick = onAccept)
             OfferFooter(onRestore, last = last)
         }
@@ -328,7 +328,7 @@ private fun TicketPerforation() {
         val r = 12.dp.toPx()
         drawCircle(Palette.mint, r, Offset(0f, size.height / 2))
         drawCircle(Palette.mint, r, Offset(size.width, size.height / 2))
-        drawLine(Color(0xFFB9DDD8), Offset(22.dp.toPx(), size.height / 2), Offset(size.width - 22.dp.toPx(), size.height / 2),
+        drawLine(Color(0xFFB9D6FF), Offset(22.dp.toPx(), size.height / 2), Offset(size.width - 22.dp.toPx(), size.height / 2),
             strokeWidth = 2.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx())))
     }
 }

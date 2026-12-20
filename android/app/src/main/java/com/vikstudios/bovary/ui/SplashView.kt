@@ -62,7 +62,7 @@ fun SplashView() {
     val drift by animateFloatAsState(if (shown) 1f else 0f, tween(2400), label = "drift")
     Box(Modifier.fillMaxSize().background(Palette.teal).clearAndSetSemantics { contentDescription = "Bovary" },
         contentAlignment = Alignment.Center) {
-        HandwrittenWords(Color(0xFF1A8A7F), modifier = Modifier.fillMaxSize().graphicsLayer {
+        HandwrittenWords(Color(0xFF0045B5), modifier = Modifier.fillMaxSize().graphicsLayer {
             translationY = (10f - 20f * drift) * density
         })
         Column(Modifier.padding(top = 40.dp).padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {

@@ -793,7 +793,7 @@ internal fun DailyPage(next: () -> Unit) {
                     Box(Modifier.weight(1f).height(34.dp).clip(CircleShape).background(when {
                         item == index -> Palette.brandBlue
                         item < index -> Palette.blueTint
-                        else -> Color(0xFFF1F4F3)
+                        else -> Color(0xFFF9F4F2)
                     }), contentAlignment = Alignment.Center) {
                         FitText(tr(tab(card)), sans(14, FontWeight.Bold), when {
                             item == index -> Color.White
@@ -976,7 +976,7 @@ private fun NotebookPaper() {
         val step = 35.dp.toPx()
         val rule = 2.dp.toPx()
         while (y < size.height) {
-            drawRect(Color(0xFFDDF1EE), Offset(0f, y), Size(size.width, rule))
+            drawRect(Color(0xFFDCEBFF), Offset(0f, y), Size(size.width, rule))
             y += step
         }
         drawRect(Highlighter, Offset(40.dp.toPx(), 0f), Size(rule, size.height))
@@ -1048,7 +1048,7 @@ internal fun StreakPage(next: () -> Unit) {
                         Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.spacedBy(6.dp)) {
                             Box(Modifier.size(38.dp).graphicsLayer { scaleX = scale; scaleY = scale }.clip(CircleShape)
-                                .background(if (on) Palette.accentPink else Color(0xFFF1F4F3)), contentAlignment = Alignment.Center) {
+                                .background(if (on) Palette.accentPink else Color(0xFFF9F4F2)), contentAlignment = Alignment.Center) {
                                 Icon(Icons.Filled.LocalFireDepartment, null, tint = if (on) Color.White else Color(0xFFC9CFCE),
                                     modifier = Modifier.size(20.dp))
                             }

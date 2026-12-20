@@ -487,7 +487,7 @@ fun OnboardingView(onFinish: () -> Unit) {
 
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         Box(Modifier.fillMaxSize().graphicsLayer { alpha = wash }
-            .background(Brush.verticalGradient(0f to Color(0xFFBFFFF9), 0.78f to Color.White)))
+            .background(Brush.verticalGradient(0f to Color(0xFFDCEBFF), 0.78f to Color.White)))
         Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().imePadding()) {
             // The trial fills the whole screen, so it has no bar above it.
             if (!isTrial) {

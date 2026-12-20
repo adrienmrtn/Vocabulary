@@ -180,17 +180,17 @@ fun MainTabs() {
 }
 
 /**
- * The five tabs, the same on every tab: white labels on a dark veil, flush
- * with the bottom edge of the screen.
+ * The five tabs, the same on every tab: a white bar with a thin line above
+ * it, flush with the bottom edge of the screen.
  */
 @Composable
 private fun FloatingTabBar(selection: Int, onSelect: (Int) -> Unit) {
-    Column(Modifier.fillMaxWidth().background(Color(0xFF14181C).copy(alpha = 0.94f))) {
-        Box(Modifier.fillMaxWidth().height(0.5.dp).background(Color.White.copy(alpha = 0.16f)))
+    Column(Modifier.fillMaxWidth().background(Color.White)) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
         Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 6.dp)) {
             tabs.forEachIndexed { index, item ->
                 val on = index == selection
-                val tint by animateColorAsState(Color.White.copy(alpha = if (on) 1f else 0.78f), tween(250), label = "tint")
+                val tint by animateColorAsState(if (on) Palette.ink else Color(0xFF6B6661), tween(250), label = "tint")
                 Column(
                     Modifier
                         .weight(1f)
