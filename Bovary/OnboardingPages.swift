@@ -1507,7 +1507,8 @@ struct ProfilePage: View {
     /// The word profile: the name, and where the test puts the member on a
     /// bar that runs from mint to deep teal.
     private var hero: some View {
-        let fraction = phase >= 1 ? Self.barPosition(score: known.score) : 0.04
+        // In place from the start: the knob does not travel as the page arrives.
+        let fraction = Self.barPosition(score: known.score)
         return VStack(alignment: .leading, spacing: 0) {
             Text(tr("WORD PROFILE"))
                 .font(.figtree(12, .bold))
@@ -1532,7 +1533,7 @@ struct ProfilePage: View {
                         .overlay(Circle().strokeBorder(Color.deepTeal, lineWidth: 3))
                         .frame(width: 24, height: 24)
                         .offset(x: proxy.size.width * fraction - 12)
-                        .animation(.spring(response: 1.1, dampingFraction: 0.85).delay(0.3), value: phase)
+                        .transaction { $0.animation = nil }
                 }
                 .frame(height: 24)
             }
@@ -1555,7 +1556,8 @@ struct ProfilePage: View {
         .padding(.horizontal, 18)
         .padding(.vertical, 16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(Color.line, lineWidth: 2))
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.white)
+            .shadow(color: Color.blueDark.opacity(0.12), radius: 18, y: 8))
     }
 
     private var topicRow: some View {

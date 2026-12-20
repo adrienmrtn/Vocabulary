@@ -195,23 +195,29 @@ struct TrialGiftPage: View {
     @State private var shown = false
 
     private let items: [(art: String, title: String)] = [
-        ("iso_literature", "Every word"), ("iso_themes", "Every topic"), ("iso_level", "Every game")
+        ("iso_literature", "Every word"), ("iso_collections", "Every topic"), ("iso_shuffle", "Every game")
     ]
 
     var body: some View {
         VStack(spacing: 0) {
-            HandText(text: tr("I have a surprise for you."), size: 30)
-                .multilineTextAlignment(.center)
+            TagPill(text: tr("I have a surprise for you."))
                 .frame(maxWidth: .infinity)
                 .padding(.top, 20)
                 .rise(0.05)
 
-            Spacer(minLength: 20)
+            Spacer(minLength: 8)
 
-            ticket
+            Image("art_gift")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 210, height: 210)
                 .scaleEffect(shown ? 1 : 0.6)
                 .opacity(shown ? 1 : 0)
-                .rotationEffect(.degrees(shown ? 0 : -8))
+                .accessibilityHidden(true)
+            ticket
+                .padding(.top, -10)
+                .opacity(shown ? 1 : 0)
+                .offset(y: shown ? 0 : 14)
 
             Spacer(minLength: 20)
 
@@ -224,7 +230,6 @@ struct TrialGiftPage: View {
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background { Confetti().ignoresSafeArea() }
         .onAppear {
             withAnimation(.spring(response: 0.6, dampingFraction: 0.62).delay(0.25)) { shown = true }
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
@@ -235,35 +240,35 @@ struct TrialGiftPage: View {
         }
     }
 
+    /// The offer on a mist card: the days, a line, then what opens.
     private var ticket: some View {
-        VStack(spacing: 0) {
+        VStack(spacing: 8) {
             Text(tr("BOVARY PREMIUM"))
-                .font(.figtree(12, .bold))
+                .font(.figtree(13, .semibold))
                 .tracking(1)
-                .opacity(0.85)
+                .foregroundStyle(Color.blueDark)
             Text(tr("%@ days free", "\(days)"))
-                .font(.hand(62))
+                .font(.figtree(40, .bold))
+                .foregroundStyle(Color.brandBlue)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
             Text(tr("Before you start, all of Bovary is on us."))
                 .font(.figtree(16))
-                .opacity(0.9)
+                .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 4)
             Line()
-                .stroke(Color.white.opacity(0.5), style: StrokeStyle(lineWidth: 2, dash: [8, 6]))
+                .stroke(Color(hex: 0xA9CBF7), style: StrokeStyle(lineWidth: 2, dash: [6, 5]))
                 .frame(height: 2)
-                .padding(.vertical, 18)
-            HStack {
+                .padding(.vertical, 8)
+            HStack(alignment: .top) {
                 ForEach(items.indices, id: \.self) { index in
                     VStack(spacing: 6) {
                         FitImage(name: items[index].art)
-                            .frame(width: 40, height: 40)
                             .frame(width: 52, height: 52)
-                            .background(Circle().fill(Color.white))
                         Text(tr(items[index].title))
-                            .font(.figtree(14, .bold))
+                            .font(.figtree(13, .semibold))
+                            .foregroundStyle(Color.ink)
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                     }
@@ -271,16 +276,10 @@ struct TrialGiftPage: View {
                 }
             }
         }
-        .foregroundStyle(.white)
-        .padding(.horizontal, 24)
-        .padding(.top, 70)
-        .padding(.bottom, 22)
-        .background(NotchedTicket().fill(Color.violet).shadow(color: Color.violet.opacity(0.35), radius: 15, y: 14))
-        .overlay(alignment: .top) {
-            Mascot(size: 112, pose: "cheer")
-                .offset(y: -76)
-        }
-        .padding(.top, 70)
+        .padding(.horizontal, 18)
+        .padding(.vertical, 22)
+        .frame(maxWidth: .infinity)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.bMint))
         .accessibilityElement(children: .combine)
     }
 }
@@ -326,7 +325,7 @@ struct TrialNotificationPreview: View {
         }
         .padding(large ? 14 : 10)
         .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
-        .shadow(color: Color.black.opacity(0.12), radius: 12, y: 10)
+        .shadow(color: Color.blueDark.opacity(0.10), radius: 16, y: 6)
         .accessibilityHidden(true)
     }
 }
@@ -345,43 +344,32 @@ struct TrialReminderPage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 0) {
-                    ZStack {
-                        FitImage(name: "iso_bell")
-                            .rotationEffect(.degrees(ring ? 8 : -4), anchor: .top)
-                        Text(verbatim: "1")
-                            .font(.slab(22, .heavy))
-                            .foregroundStyle(.white)
-                            .frame(width: 46, height: 46)
-                            .background(Circle().fill(Color.brandBlue))
-                            .overlay(Circle().strokeBorder(Color.white, lineWidth: 4))
-                            .offset(x: 66, y: -70)
-                            .scaleEffect(stage >= 2 ? 1 : 0.2)
-                            .opacity(stage >= 2 ? 1 : 0)
-                    }
-                    .frame(width: 220, height: 220)
-                    .scaleEffect(stage >= 1 ? 1 : 0.7)
-                    .opacity(stage >= 1 ? 1 : 0)
-                    .padding(.top, 22)
-                    .accessibilityHidden(true)
+                    FillImage(name: "iso_reminders")
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 250)
+                        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+                        .scaleEffect(stage >= 1 ? 1 : 0.9)
+                        .opacity(stage >= 1 ? 1 : 0)
+                        .padding(.top, 10)
+                        .accessibilityHidden(true)
 
                     Text(tr("We'll remind you 1 day before your free trial ends"))
-                        .font(.slab(27))
+                        .font(.slab(28))
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 28)
+                        .padding(.top, 20)
                         .opacity(stage >= 2 ? 1 : 0)
                         .offset(y: stage >= 2 ? 0 : 12)
 
                     TrialNotificationPreview(large: true)
-                        .padding(.top, 22)
+                        .padding(12)
+                        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
+                        .padding(.top, 18)
                         .opacity(stage >= 3 ? 1 : 0)
                         .offset(y: stage >= 3 ? 0 : -18)
 
-                    HStack(spacing: 8) {
-                        Mascot(size: 40, pose: "zen")
-                        HandText(text: tr("No bad surprises."), size: 30)
-                    }
-                    .padding(.top, 18)
+                    TagPill(text: tr("No bad surprises."))
+                        .padding(.top, 16)
                     .opacity(stage >= 3 ? 1 : 0)
                 }
                 .padding(.horizontal, OnboardingLayout.side)
@@ -455,19 +443,24 @@ struct TrialTimelinePage: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text(tr("How your free trial works"))
-                .font(.slab(27))
+                .font(.slab(30))
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 22)
                 .rise(0.05)
-            HandText(text: tr("%@ today", main?.zero ?? "0"), size: 34, color: .accentPink)
-                .padding(.top, 6)
+            Text(tr("%@ today", main?.zero ?? "0"))
+                .font(.figtree(22, .bold))
+                .foregroundStyle(Color.brandBlue)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 4)
+                .background(RoundedRectangle(cornerRadius: 8, style: .continuous).fill(Color.bMint))
+                .padding(.top, 14)
                 .rise(0.15)
 
             VStack(alignment: .leading, spacing: 0) {
-                row(1, art: "iso_unlock", line: true,
+                row(1, art: "art_premium", line: true,
                     title: tr("Today"),
                     text: tr("All of Bovary unlocks: every topic, every game."))
-                row(2, art: "iso_bell", line: true,
+                row(2, art: "iso_reminders", line: true,
                     title: tr("Day %@ · your reminder", "\(max(1, days - 1))"),
                     text: tr("The day before it ends, we let you know."))
                 row(3, art: "iso_star", line: false,
@@ -482,7 +475,7 @@ struct TrialTimelinePage: View {
             PrimaryButton(title: "Continue", enabled: done, haptic: false, action: next)
                 .opacity(done ? 1 : 0)
         }
-        .padding(.horizontal, OnboardingLayout.side + 4)
+        .padding(.horizontal, OnboardingLayout.side)
         .padding(.top, 12)
         .padding(.bottom, OnboardingLayout.bottom)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
@@ -510,29 +503,29 @@ struct TrialTimelinePage: View {
     private func row(_ step: Int, art: String, line: Bool, title: String, text: String) -> some View {
         HStack(alignment: .top, spacing: 16) {
             FitImage(name: art)
-                .frame(width: 58, height: 58)
+                .frame(width: 52, height: 52)
                 .frame(maxHeight: .infinity, alignment: .top)
                 .background(alignment: .top) {
                     if line {
                         Capsule()
-                            .fill(Color.line)
-                            .frame(width: 4)
-                            .padding(.top, 62)
+                            .fill(Color.bMint)
+                            .frame(width: 3)
+                            .padding(.top, 56)
                             .padding(.bottom, 4)
                     }
                 }
             VStack(alignment: .leading, spacing: 4) {
                 Text(title)
-                    .font(.slab(18))
+                    .font(.figtree(18, .bold))
                     .fixedSize(horizontal: false, vertical: true)
                 Text(text)
                     .font(.figtree(15))
-                    .foregroundStyle(Color(hex: 0x4A5257))
+                    .foregroundStyle(Color.muted)
                     .lineSpacing(3)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            .padding(.top, 8)
-            .padding(.bottom, line ? 26 : 0)
+            .padding(.top, 2)
+            .padding(.bottom, line ? 22 : 0)
         }
         .fixedSize(horizontal: false, vertical: true)
         .opacity(revealed >= step ? 1 : 0)

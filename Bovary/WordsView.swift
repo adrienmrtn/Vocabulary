@@ -63,6 +63,10 @@ struct WordsView: View {
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
+            // The pictures of the pages that follow are fetched while this one is read.
+            if let index = items.firstIndex(where: { $0.id == landed }) {
+                LessonPictures.warm(Array(covers(from: index + 1).prefix(5)))
+            }
             if landed.hasPrefix(FeedItem.lessonPrefix) {
                 let id = String(landed.dropFirst(FeedItem.lessonPrefix.count))
                 Analytics.track("lesson_viewed", ["id": id])
@@ -154,6 +158,8 @@ struct WordsView: View {
             lessons = []
         }
         items = layout()
+        // The first pictures are fetched before the feed is looked at.
+        LessonPictures.warm(Array(covers(from: 0).prefix(6)))
         loaded = key
         current = nil
         if let first = words.first {
@@ -381,6 +387,15 @@ struct WordsView: View {
             }
         }
         return result
+    }
+
+    /// The pictures of the lessons from a place of the feed on.
+    private func covers(from index: Int) -> [String] {
+        guard index < items.count else { return [] }
+        return items[index...].compactMap { item in
+            if case let .lesson(entry) = item { return entry.cover }
+            return nil
+        }
     }
 
     private func feed(_ theme: AppTheme) -> some View {
