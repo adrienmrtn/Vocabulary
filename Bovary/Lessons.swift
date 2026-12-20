@@ -75,9 +75,23 @@ enum LessonCatalog {
         return lessons
     }
 
-    /// Today's order: the lessons turn by one each day, those not read yet first.
+    /// The lesson that tells this word of the dictionary, if it has one.
+    static func word(_ lemma: String) -> Lesson? {
+        if index?.language != Translations.language.rawValue {
+            var byWord: [String: Lesson] = [:]
+            for lesson in all where lesson.kind == .word { byWord[lesson.id] = lesson }
+            index = (Translations.language.rawValue, byWord)
+        }
+        return index?.lessons[lemma]
+    }
+
+    private static var index: (language: String, lessons: [String: Lesson])?
+
+    /// Today's order: the lessons that are not a word of the dictionary (the
+    /// great speeches) turn by one each day, those not read yet first.
     static func today() -> [Lesson] {
-        let lessons = all
+        let known = Set(Catalog.all.map(\.text))
+        let lessons = all.filter { $0.kind != .word || !known.contains($0.id) }
         guard lessons.count > 1 else { return lessons }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
         let shift = day % lessons.count
@@ -160,6 +174,9 @@ enum LessonText {
 /// speech's title written on it in white, and a button to begin.
 struct LessonPage: View {
     let lesson: Lesson
+    /// The word of the dictionary this lesson tells: its heart is then the
+    /// word's own favorite.
+    var lemma: String? = nil
     let open: () -> Void
     @State private var liked = false
 
@@ -219,7 +236,13 @@ struct LessonPage: View {
             }
         }
         .background(Color.black)
-        .onAppear { liked = LessonProgress.isLiked(lesson.id) }
+        .onAppear {
+            if let lemma {
+                liked = UserStore.shared.isFavorite(lemma)
+            } else {
+                liked = LessonProgress.isLiked(lesson.id)
+            }
+        }
     }
 
     private func begin(_ source: String) {
@@ -268,7 +291,11 @@ struct LessonPage: View {
             Button {
                 liked.toggle()
                 if liked { Haptics.success() } else { Haptics.tap() }
-                LessonProgress.setLiked(lesson.id, liked)
+                if let lemma {
+                    if UserStore.shared.isFavorite(lemma) != liked { UserStore.shared.toggleFavorite(lemma) }
+                } else {
+                    LessonProgress.setLiked(lesson.id, liked)
+                }
                 Analytics.track("lesson_liked", ["id": lesson.id, "liked": liked])
             } label: {
                 Image(systemName: liked ? "heart.fill" : "heart")

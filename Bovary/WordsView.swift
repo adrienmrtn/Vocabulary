@@ -67,11 +67,15 @@ struct WordsView: View {
             guard let landed else { return }
             Haptics.page()
             if landed.hasPrefix(FeedItem.lessonPrefix) {
-                Analytics.track("lesson_viewed", ["id": String(landed.dropFirst(FeedItem.lessonPrefix.count))])
-                return
-            }
-            if landed.hasPrefix(FeedItem.quizPrefix) {
-                Analytics.track("feed_quiz_viewed", ["slot": String(landed.dropFirst(FeedItem.quizPrefix.count))])
+                let id = String(landed.dropFirst(FeedItem.lessonPrefix.count))
+                Analytics.track("lesson_viewed", ["id": id])
+                // A word shown as its lesson is still a word of the day.
+                if let index = words.firstIndex(where: { $0.text == id }) {
+                    position = index
+                    store.markSeen(id)
+                    logView(id)
+                    Rewards.shared.check()
+                }
                 return
             }
             if landed.hasPrefix(FeedItem.idiomPrefix) {
@@ -357,41 +361,26 @@ struct WordsView: View {
 
     // MARK: Feed
 
-    /// The words, and after every second one something to play with, in
-    /// turn: a new word to guess, an expression and its story, a question on
-    /// a word seen a moment ago, another expression. Never after the last word.
+    /// The words, each as its illustrated lesson when it has one. A great
+    /// speech comes after the third word, the ninth, the fifteenth, and an
+    /// expression after every fourth. Never after the last word.
     private func layout() -> [FeedItem] {
         var result: [FeedItem] = []
         var pending = idioms[...]
-        // The feed opens on a lesson; the next ones come after the third word,
-        // the ninth, the fifteenth, never where a quiz or an expression falls.
         var stories = lessons[...]
-        if !words.isEmpty, let first = stories.popFirst() {
-            result.append(.lesson(first))
-        }
-        var excluded = Set(words.map(\.text))
-        excluded.formUnion(store.state.history.map(\.lemma))
         for (index, word) in words.enumerated() {
-            result.append(.word(word))
+            if let told = LessonCatalog.word(word.text) {
+                result.append(.lesson(told))
+            } else {
+                result.append(.word(word))
+            }
             let shown = index + 1
-            if shown % 6 == 3, shown < words.count, let next = stories.popFirst() {
+            guard shown < words.count else { continue }
+            if shown % 6 == 3, let next = stories.popFirst() {
                 result.append(.lesson(next))
             }
-            guard shown % 2 == 0, shown < words.count else { continue }
-            switch (shown / 2 - 1) % 4 {
-            case 0:
-                if let fresh = FeedQuiz.fresh(slot: index, excluding: excluded) {
-                    excluded.insert(fresh.text)
-                    result.append(.quiz(FeedQuiz(slot: index, word: fresh, kind: .guess)))
-                }
-            case 2:
-                if index >= 1 {
-                    result.append(.quiz(FeedQuiz(slot: index, word: words[index - 1], kind: .recall)))
-                }
-            default:
-                if let next = pending.popFirst() {
-                    result.append(.idiom(next))
-                }
+            if shown % 4 == 0, let next = pending.popFirst() {
+                result.append(.idiom(next))
             }
         }
         return result
@@ -407,7 +396,8 @@ struct WordsView: View {
                         Group {
                             switch item {
                             case let .lesson(entry):
-                                LessonPage(lesson: entry) {
+                                LessonPage(lesson: entry,
+                                           lemma: words.contains { $0.text == entry.id } ? entry.id : nil) {
                                     lesson = entry
                                 }
                             case let .word(word):
@@ -416,8 +406,6 @@ struct WordsView: View {
                                 ExpressionPage(item: idiom, theme: theme) {
                                     story = idiom
                                 }
-                            case let .quiz(quiz):
-                                FeedQuizPage(quiz: quiz, theme: theme)
                             }
                         }
                             .frame(width: proxy.size.width, height: proxy.size.height)
@@ -1046,7 +1034,6 @@ struct WordDetailView: View {
 enum FeedItem: Identifiable {
     case word(Word)
     case idiom(Idiom)
-    case quiz(FeedQuiz)
     case lesson(Lesson)
 
     static let idiomPrefix = "idiom:"
@@ -1057,13 +1044,10 @@ enum FeedItem: Identifiable {
         return false
     }
 
-    static let quizPrefix = "quiz:"
-
     var id: String {
         switch self {
         case let .word(word): return word.text
         case let .idiom(idiom): return Self.idiomPrefix + idiom.id
-        case let .quiz(quiz): return Self.quizPrefix + "\(quiz.slot)"
         case let .lesson(lesson): return Self.lessonPrefix + lesson.id
         }
     }
