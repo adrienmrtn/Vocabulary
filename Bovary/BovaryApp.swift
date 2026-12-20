@@ -179,7 +179,9 @@ struct MainTabView: View {
                         ExpressionStoryView(item: idiom, openAll: true)
                     }
                 case "lesson":
-                    if let lesson = LessonCatalog.all.first {
+                    // "-screenshotLessonID effroi" shows that lesson instead of the first.
+                    let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
+                    if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.first {
                         LessonPage(lesson: lesson) {}
                             .ignoresSafeArea()
                     }
@@ -188,7 +190,8 @@ struct MainTabView: View {
                         LessonView(lesson: lesson)
                     }
                 case "lessonend":
-                    if let lesson = LessonCatalog.all.dropFirst().first {
+                    let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
+                    if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.dropFirst().first {
                         LessonView(lesson: lesson, openAll: true)
                     }
                 case "trialgift": TrialFlow(onFinish: {}, start: .gift)

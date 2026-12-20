@@ -185,9 +185,7 @@ struct LessonPage: View {
     var body: some View {
         GeometryReader { proxy in
             ZStack(alignment: .bottom) {
-                Image(lesson.cover)
-                    .resizable()
-                    .scaledToFill()
+                LessonPicture(name: lesson.cover, fill: true)
                     .frame(width: proxy.size.width, height: proxy.size.height)
                     .clipped()
                     .accessibilityHidden(true)
@@ -237,12 +235,14 @@ struct LessonPage: View {
         }
         .background(Color.black)
         .onAppear {
+            LessonPictures.prepare(lesson)
             if let lemma {
                 liked = UserStore.shared.isFavorite(lemma)
             } else {
                 liked = LessonProgress.isLiked(lesson.id)
             }
         }
+        .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
     private func begin(_ source: String) {
@@ -412,6 +412,7 @@ struct LessonView: View {
                 "seconds": Int(Date().timeIntervalSince(opened))
             ])
         }
+        .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
     private func entrance(_ step: LessonStep) -> AnyTransition {
@@ -540,9 +541,7 @@ struct LessonView: View {
 
     private func picture(_ step: LessonStep) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Image(step.asset ?? "")
-                .resizable()
-                .scaledToFit()
+            LessonPicture(name: step.asset ?? "")
                 .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                 .frame(maxHeight: 440)
                 .frame(maxWidth: .infinity)
