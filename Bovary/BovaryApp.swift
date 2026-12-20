@@ -310,7 +310,7 @@ struct FloatingTabBar: View {
             Rectangle()
                 .fill(.ultraThinMaterial)
                 .environment(\.colorScheme, .dark)
-                .overlay(Color.black.opacity(0.38))
+                .overlay(Color.black.opacity(0.62))
                 .overlay(alignment: .top) {
                     Rectangle().fill(Color.white.opacity(0.16)).frame(height: 0.5)
                 }
