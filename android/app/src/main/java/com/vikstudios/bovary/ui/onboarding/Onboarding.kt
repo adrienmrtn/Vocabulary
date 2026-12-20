@@ -84,7 +84,7 @@ sealed interface OnboardingStep {
         val multiple: Boolean, val noneOption: String?,
     ) : OnboardingStep
     /** Bovary says something, on her own. */
-    data class Message(val image: String?, val title: String, val subtitle: String, val cta: String) : OnboardingStep
+    data class Message(val title: String, val subtitle: String, val cta: String) : OnboardingStep
     data object Name : OnboardingStep
     /** Bovary introduces herself, by the member's name. */
     data object Hello : OnboardingStep
@@ -183,7 +183,7 @@ sealed interface OnboardingStep {
         val flow: List<OnboardingStep> = listOf(
             Welcome,
             Language,
-            Message("onb_book", "You've come to the right place.",
+            Message("You've come to the right place.",
                 "A few questions, then we start.", "Continue"),
             single("How old are you?", listOf("13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"),
                 subtitle = "So I pick words that speak to you."),
@@ -200,7 +200,7 @@ sealed interface OnboardingStep {
                 listOf("Getting regular reminders", "Tracking my progress", "Personalized quizzes and games")),
             Notifications,
             Theme,
-            Message("onb_library", "Let's fill your shelves.",
+            Message("Let's fill your shelves.",
                 "Tell me what you like, I'll pick your words.", "Continue"),
             // The names of real topics: the feed starts with the ones chosen here.
             multi("Which topics are you interested in?",
@@ -215,7 +215,7 @@ sealed interface OnboardingStep {
                     "Comfortable in most situations")),
             multi("Where does your vocabulary feel weakest?",
                 listOf("At work", "In social conversations", "I always feel confident", "When reading", "When writing")),
-            Message("onb_test", "Let's see where you stand.",
+            Message("Let's see where you stand.",
                 "Three rounds of six words. Thirty seconds, no more.", "Let's go"),
             test("Beginner words", "Round 1 of 3 · everyday words",
                 listOf("Genuine", "Metal", "Squint", "Whisper", "Jumble", "Borrow")),

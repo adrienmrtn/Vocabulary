@@ -11,7 +11,7 @@ enum OnboardingStep {
     case choice(key: String, title: String, subtitle: String?, options: [String], multiple: Bool,
                 noneOption: String?)
     /// Bovary says something, with an illustration or on her own.
-    case message(image: String?, title: String, subtitle: String, cta: String)
+    case message(title: String, subtitle: String, cta: String)
     case name
     /// Bovary introduces herself, by the member's name.
     case hello
@@ -78,22 +78,13 @@ enum OnboardingStep {
         "Let's see where you stand.": ("cheer", "Quick test")
     ]
 
-    /// The illustration once drawn in Bovary's place on some questions.
-    /// Unused since 1.0.2: Bovary peeks in instead.
-    static let art: [String: String] = [
-        AcquisitionSource.question: "onb_letter",
-        "What drives your curiosity?": "onb_lamp",
-        "What's your vocabulary level?": "onb_bookmark",
-        "How would you describe your vocabulary?": "onb_typewriter"
-    ]
-
     /// The page's name in the analytics: the question for a question, the title for a message.
     var analyticsName: String {
         switch self {
         case .welcome: return "welcome"
         case .language: return "language"
         case let .choice(key, _, _, _, _, _): return key
-        case let .message(_, title, _, _): return title
+        case let .message(title, _, _): return title
         case .name: return "name"
         case .hello: return "hello"
         case .weeklyGoal: return "weekly_goal"
@@ -126,7 +117,7 @@ enum OnboardingStep {
     static let flow: [OnboardingStep] = [
         .welcome,
         .language,
-        .message(image: "onb_book", title: "You've come to the right place.",
+        .message(title: "You've come to the right place.",
                  subtitle: "A few questions, then we start.", cta: "Continue"),
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"],
                 subtitle: "So I pick words that speak to you."),
@@ -147,7 +138,7 @@ enum OnboardingStep {
         .notifications,
         .icon,
         .theme,
-        .message(image: "onb_library", title: "Let's fill your shelves.",
+        .message(title: "Let's fill your shelves.",
                  subtitle: "Tell me what you like, I'll pick your words.", cta: "Continue"),
         // The names of real topics: the feed starts with the ones chosen here.
         .multi("Which topics are you interested in?",
@@ -162,7 +153,7 @@ enum OnboardingStep {
                  "Comfortable in most situations"]),
         .multi("Where does your vocabulary feel weakest?",
                ["At work", "In social conversations", "I always feel confident", "When reading", "When writing"]),
-        .message(image: "onb_test", title: "Let's see where you stand.",
+        .message(title: "Let's see where you stand.",
                  subtitle: "Three rounds of six words. Thirty seconds, no more.", cta: "Let's go"),
         .test("Beginner words", round: "Round 1 of 3 · everyday words",
               ["Genuine", "Metal", "Squint", "Whisper", "Jumble", "Borrow"]),
@@ -456,7 +447,7 @@ struct OnboardingView: View {
             ChoicePage(title: title, subtitle: subtitle, art: nil,
                        options: options + (noneOption.map { [$0] } ?? []), multiple: multiple,
                        exclusiveLast: noneOption != nil, selection: selection(for: index), next: next)
-        case let .message(_, title, subtitle, cta):
+        case let .message(title, subtitle, cta):
             let look = OnboardingStep.messageLook[title] ?? (pose: "zen", accent: "Welcome!")
             MessagePage(pose: look.pose, accent: tr(look.accent), title: tr(title), subtitle: tr(subtitle),
                         cta: cta, next: next)

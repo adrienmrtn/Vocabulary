@@ -208,8 +208,6 @@ object Images {
         "char_shelley" to R.drawable.char_shelley,
         "char_woolf" to R.drawable.char_woolf,
         "google_g" to R.drawable.google_g,
-        "hero" to R.drawable.hero,
-        "history" to R.drawable.history,
         "iso_appicon" to R.drawable.iso_appicon,
         "iso_business" to R.drawable.iso_business,
         "iso_character" to R.drawable.iso_character,
@@ -239,25 +237,7 @@ object Images {
         "iso_voices" to R.drawable.iso_voices,
         "iso_widgets" to R.drawable.iso_widgets,
         "iso_words" to R.drawable.iso_words,
-        "onb_book" to R.drawable.onb_book,
-        "onb_bookmark" to R.drawable.onb_bookmark,
-        "onb_lamp" to R.drawable.onb_lamp,
-        "onb_letter" to R.drawable.onb_letter,
-        "onb_library" to R.drawable.onb_library,
-        "onb_test" to R.drawable.onb_test,
-        "onb_typewriter" to R.drawable.onb_typewriter,
-        "premium" to R.drawable.premium,
-        "result" to R.drawable.result,
-        "tile_topics" to R.drawable.tile_topics,
-        "topic_business" to R.drawable.topic_business,
-        "topic_debate" to R.drawable.topic_debate,
-        "topic_emotions" to R.drawable.topic_emotions,
-        "topic_literature" to R.drawable.topic_literature,
-        "topic_nature" to R.drawable.topic_nature,
-        "topic_persuasion" to R.drawable.topic_persuasion,
-        "topic_science" to R.drawable.topic_science,
-        "topic_travel" to R.drawable.topic_travel,
     )
 
-    fun res(name: String): Int = byName[name] ?: R.drawable.tile_topics
+    fun res(name: String): Int = byName[name] ?: R.drawable.iso_themes
 }
