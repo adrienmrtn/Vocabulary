@@ -6761,6 +6761,151 @@
   ]
  },
  {
+  "id": "arisco",
+  "kind": "word",
+  "title": "arisco",
+  "pronunciation": "aˈɾisko",
+  "hand": "palabra del día",
+  "hook": "Un gato en una barandilla, con los ojos entornados y la cola colgando. **Parece tranquilo, pero ni se te ocurra acercar la mano.**",
+  "cover": "lesson_es_100",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_100",
+    "alt": "Litografía en tonos rojizos: un gato atigrado tumbado sobre una barandilla de madera, con los ojos entornados y la cola colgando.",
+    "caption": "Théophile-Alexandre Steinlen, *Verano: gato en una balaustrada*, 1909 · Art Institute of Chicago (ilustra la actitud, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · GATO",
+    "word": "arisco",
+    "meta": "aˈɾisko · adjetivo"
+   },
+   {
+    "type": "text",
+    "text": "Mira ese gato de Steinlen. Está tendido, medio dormido, y aun así lo vemos vigilando. Eso es *arisco*."
+   },
+   {
+    "type": "text",
+    "text": "La palabra se dice sobre todo de los animales que no se dejan tocar: el gato del vecino, el potro sin domar, el perro callejero."
+   },
+   {
+    "type": "text",
+    "text": "Su origen es incierto. Los diccionarios no se ponen de acuerdo, y conviene no inventar una historia que nadie ha podido probar."
+   },
+   {
+    "type": "text",
+    "text": "De los animales saltó pronto a las personas. ==Un hombre arisco es el que rehúye el trato, contesta seco y se queda en un rincón de la fiesta.=="
+   },
+   {
+    "type": "text",
+    "text": "Se usa en frases como **un carácter arisco**, **se mostró arisco al principio** o **una gata arisca**."
+   },
+   {
+    "type": "text",
+    "text": "No es lo mismo que *antipático*. El arisco no necesariamente te desprecia: tiene miedo, o desconfía, y a veces se ablanda con el tiempo."
+   },
+   {
+    "type": "text",
+    "text": "Su contrario natural es *manso*. Y sus vecinos son *huraño*, *esquivo* y *bravío*."
+   }
+  ]
+ },
+ {
+  "id": "inquina",
+  "kind": "word",
+  "title": "inquina",
+  "pronunciation": "iŋˈkina",
+  "hand": "palabra del día",
+  "hook": "Hay rencores que no explotan, sino que se quedan viviendo en casa. **Para ellos el español tiene una palabra corta y sombría.**",
+  "cover": "lesson_es_101",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_101",
+    "alt": "Estampa japonesa en tinta negra sobre papel claro: varios niños con trajes chinos y tártaros se pelean y gritan alrededor de un tablero de go, con las fichas desparramadas por el suelo.",
+    "caption": "Katsushika Hokusai (firmado Shunrō), *Niños chinos y tártaros discutiendo en una partida de go*, h. 1790 · Art Institute of Chicago (ilustra la pelea, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · RENCOR",
+    "word": "inquina",
+    "meta": "iŋˈkina · sustantivo femenino"
+   },
+   {
+    "type": "text",
+    "text": "*Inquina* casi nunca anda sola. Se la ve en verbos concretos: **tener inquina**, **tomar inquina**, **cogerle inquina a alguien**."
+   },
+   {
+    "type": "text",
+    "text": "Fíjate en *cogerle*. La inquina no se siente de golpe, se coge, como se coge una costumbre o un resfriado."
+   },
+   {
+    "type": "text",
+    "text": "Es una antipatía que echa raíces. ==Quien tiene inquina a un compañero encuentra siempre otro motivo para seguir teniéndosela.=="
+   },
+   {
+    "type": "text",
+    "text": "El origen no está claro. Se suele relacionar con el latín *inquinare*, «manchar», pero es solo una hipótesis."
+   },
+   {
+    "type": "text",
+    "text": "Hoy se dice **con inquina**, **sin inquina** y **la inquina de toda una vida**. Nunca se usa en plural y suena algo literaria."
+   },
+   {
+    "type": "text",
+    "text": "Sus parientes son *ojeriza*, *tirria* y *manía*. La inquina es la más persistente: la manía se pasa, la inquina se cultiva."
+   }
+  ]
+ },
+ {
+  "id": "saña",
+  "kind": "word",
+  "title": "saña",
+  "pronunciation": "ˈsaɲa",
+  "hand": "palabra del día",
+  "hook": "La ira se apaga. La rabia se gasta. **Pero hay una furia que no se detiene ni cuando ya ha ganado.**",
+  "cover": "lesson_es_102",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_102",
+    "alt": "Aguafuerte oscuro de Goya: cuerpos de mujeres amontonados y caídos entre vigas rotas y una silla volcada, en un interior en ruinas.",
+    "caption": "Francisco de Goya, *Los desastres de la guerra: Estragos de la guerra*, 1810-1820 · Cleveland Museum of Art"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · CRUELDAD",
+    "word": "saña",
+    "meta": "ˈsaɲa · sustantivo femenino"
+   },
+   {
+    "type": "text",
+    "text": "*Ira*, *rabia* y *saña* parecen hermanas, pero cada una tiene su carácter."
+   },
+   {
+    "type": "text",
+    "text": "La ira estalla y baja. La rabia quema por dentro. ==La saña es la furia que sigue golpeando cuando el otro ya no se puede defender.=="
+   },
+   {
+    "type": "text",
+    "text": "Por eso casi siempre aparece con *con*: **con saña**, **con especial saña**, **atacar con saña**. No se dice «tiene saña» como se dice «tiene rabia»."
+   },
+   {
+    "type": "text",
+    "text": "Hay además un verbo que lleva su sombra, *ensañarse*: seguir cebándose en la víctima. Goya lo sabía bien al grabar estos estragos."
+   },
+   {
+    "type": "text",
+    "text": "El origen es incierto. Se ha propuesto el latín *insania*, «locura», y la idea de una furia que ha perdido la cabeza encaja, aunque no está probada."
+   },
+   {
+    "type": "text",
+    "text": "Existe también el adjetivo *sañudo*, para quien actúa con esa dureza. Se oye poco hoy, pero conviene reconocerlo cuando aparece en una novela."
+   }
+  ]
+ },
+ {
   "id": "zola-jury",
   "kind": "speech",
   "title": "Juro que Dreyfus es inocente",
@@ -6833,6 +6978,194 @@
   ]
  },
  {
+  "id": "arrebato",
+  "kind": "word",
+  "title": "arrebato",
+  "pronunciation": "areˈβato",
+  "hand": "palabra del día",
+  "hook": "En una fortaleza de frontera, un centinela vio venir al enemigo y tiró de la cuerda. **De ese campanazo viene tu próximo ataque de celos.**",
+  "cover": "lesson_es_103",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_103",
+    "alt": "Estampa japonesa: una ola gigantesca y azul, con la cresta en forma de garras de espuma, a punto de romper sobre tres barcas, y el monte Fuji pequeño al fondo.",
+    "caption": "Katsushika Hokusai, *Bajo la ola de Kanagawa*, h. 1830-1833 · Art Institute of Chicago (ilustra el impulso, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · CAMPANA",
+    "word": "arrebato",
+    "meta": "areˈβato · sustantivo masculino"
+   },
+   {
+    "type": "text",
+    "text": "La palabra viene del árabe *ribāṭ*, un puesto fortificado de frontera. De ahí salió *rebato*, el aviso que se daba cuando llegaba el enemigo."
+   },
+   {
+    "type": "text",
+    "text": "Tocar a rebato era hacer sonar las campanas para que todos acudieran. Y aún se dice así: **tocar a rebato** significa dar la alarma."
+   },
+   {
+    "type": "text",
+    "text": "De *rebato* se formó *arrebatar*, que era quitar algo de golpe, como en un asalto. Y del verbo nació *arrebato*."
+   },
+   {
+    "type": "text",
+    "text": "==Un arrebato es un asalto, pero por dentro: un sentimiento que te toma de golpe y te quita el mando.=="
+   },
+   {
+    "type": "text",
+    "text": "Hoy se usa con complemento: **un arrebato de ira**, **un arrebato de celos**, **un arrebato de generosidad**. Puede ser bueno, no solo malo."
+   },
+   {
+    "type": "text",
+    "text": "Lo contrario es lo meditado. Quien actúa **en un arrebato** hace algo sin pensar. Por eso al arrebatado lo llamamos impulsivo."
+   }
+  ]
+ },
+ {
+  "id": "enardecer",
+  "kind": "word",
+  "title": "enardecer",
+  "pronunciation": "enaɾðeˈθeɾ",
+  "hand": "palabra del día",
+  "hook": "Se enciende por dentro y se contagia por fuera. **Esta palabra lleva el fuego escondido en su primera sílaba.**",
+  "cover": "lesson_es_104",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_104",
+    "alt": "Óleo de una plaza de toros llena de público en los tendidos, con un toro negro, varios toreros con capote y un caballo muerto sobre la arena.",
+    "caption": "Édouard Manet, *Corrida de toros*, 1865-1866 · Art Institute of Chicago (ilustra el entusiasmo del público, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · FUEGO",
+    "word": "enardecer",
+    "meta": "enaɾðeˈθeɾ · verbo"
+   },
+   {
+    "type": "text",
+    "text": "Desmontemos *enardecer*. Tiene tres piezas: *en-*, *ard-* y *-ecer*."
+   },
+   {
+    "type": "text",
+    "text": "La raíz es *ard-*, la misma de *arder*, *ardiente* y *ardor*. Viene del latín *ardere*, «arder»."
+   },
+   {
+    "type": "text",
+    "text": "El prefijo *en-* indica «meter dentro». El final *-ecer* dice que algo empieza a cambiar: *amanecer*, *oscurecer*, *enrojecer*. Del latín *inardescere* sale así un fuego que prende."
+   },
+   {
+    "type": "text",
+    "text": "==Enardecer es meter fuego en el ánimo de alguien.== Se enardece a una multitud, a un equipo, a un público que ya estaba predispuesto."
+   },
+   {
+    "type": "text",
+    "text": "Se oye en frases como **enardecer a la multitud**, **enardecer los ánimos** o **un discurso enardecedor**."
+   },
+   {
+    "type": "text",
+    "text": "Su pariente *inflamar* es casi idéntico. *Enardecer* suena más a pasión compartida, a plaza llena."
+   }
+  ]
+ },
+ {
+  "id": "pusilánime",
+  "kind": "word",
+  "title": "pusilánime",
+  "pronunciation": "pusiˈlanime",
+  "hand": "palabra del día",
+  "hook": "El cobarde huye. El valiente se queda. **El pusilánime ni siquiera llega a decidir si se queda o no.**",
+  "cover": "lesson_es_105",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_105",
+    "alt": "Estampa japonesa de un conejo blanco muy redondo con ojos rojos, sobre fondo rosa, con un poema escrito sobre su cuerpo.",
+    "caption": "Yabu Chosui, *Retrato de un conejo*, 1867 · Art Institute of Chicago (ilustra la timidez, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · ÁNIMO",
+    "word": "pusilánime",
+    "meta": "pusiˈlanime · adjetivo"
+   },
+   {
+    "type": "text",
+    "text": "Para entender *pusilánime* conviene mirar su contrario, *magnánimo*. Los dos vienen del latín y los dos hablan del *animus*, el ánimo, el alma."
+   },
+   {
+    "type": "text",
+    "text": "*Magnánimo* es *magnus* más *animus*: «de ánimo grande», el que perdona y da sin miedo."
+   },
+   {
+    "type": "text",
+    "text": "*Pusilánime* es *pusillus* más *animus*: «de ánimo pequeñito». *Pusillus* era un diminutivo de «muy pequeño», y el resultado es un alma que no da para más."
+   },
+   {
+    "type": "text",
+    "text": "==No se llama pusilánime al que tiene miedo, sino al que se encoge y no se atreve a decidir.== Es una falta de aguante moral más que de coraje físico."
+   },
+   {
+    "type": "text",
+    "text": "Se aplica a personas y a actitudes: **un jefe pusilánime**, **una respuesta pusilánime**, **un gobierno pusilánime**."
+   },
+   {
+    "type": "text",
+    "text": "Con el acento en la *á*, *pusilánime* es esdrújula. Su sustantivo es *pusilanimidad*, aún más largo y más solemne."
+   }
+  ]
+ },
+ {
+  "id": "embelesar",
+  "kind": "word",
+  "title": "embelesar",
+  "pronunciation": "embeleˈsaɾ",
+  "hand": "palabra del día",
+  "hook": "Cuando la soprano abrió la boca, la sala dejó de toser. **Nadie recordó después ni un solo programa de mano.**",
+  "cover": "lesson_es_106",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_106",
+    "alt": "Litografía de color: una mujer rubia con sombrero de plumas negras y estola de piel de color melocotón, y a su lado un hombre mayor con chistera y gafas, los dos sentados en un palco y mirando al frente.",
+    "caption": "Henri de Toulouse-Lautrec, *En el concierto*, 1896 · Art Institute of Chicago (cartel publicitario; ilustra el público, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · CONCIERTO",
+    "word": "embelesar",
+    "meta": "embeleˈsaɾ · verbo"
+   },
+   {
+    "type": "text",
+    "text": "Suena la primera aria de la noche y en el patio de butacas nadie se mueve. Los abanicos paran, los programas se quedan abiertos en las rodillas."
+   },
+   {
+    "type": "text",
+    "text": "Eso es *embelesar*: dejar a alguien tan atrapado por lo que ve o escucha que se olvida de todo lo demás."
+   },
+   {
+    "type": "text",
+    "text": "==Quien está embelesado no solo disfruta: queda suspendido, con la mente quieta.== El verbo suele ir con *quedarse* o *mirar*: **se quedó embelesado**, **lo miraba embelesada**."
+   },
+   {
+    "type": "text",
+    "text": "La explicación más repetida del origen es curiosa. Viene de *belesa*, una planta de efecto narcótico que se echaba al agua para aturdir a los peces."
+   },
+   {
+    "type": "text",
+    "text": "Así que embelesar sería, al principio, dormir a alguien con una droga. El sentido violento se perdió y quedó la parte dulce."
+   },
+   {
+    "type": "text",
+    "text": "El sustantivo es *embeleso*: **mirar con embeleso**. Y sus sinónimos más cercanos son *arrobar*, *cautivar* y *hechizar*."
+   }
+  ]
+ },
+ {
   "id": "roosevelt-arena",
   "kind": "speech",
   "title": "El hombre en la arena",
@@ -6900,6 +7233,100 @@
    {
     "type": "text",
     "text": "Tampoco conviene tomarlo como un cartel motivacional. Es una frase de más de cien palabras, y su fuerza viene de que no se sale del ruedo ni un momento."
+   }
+  ]
+ },
+ {
+  "id": "desidia",
+  "kind": "word",
+  "title": "desidia",
+  "pronunciation": "deˈsiðja",
+  "hand": "palabra del día",
+  "hook": "Si las palabras tuvieran postura, esta estaría sentada con los brazos caídos. **Y no es una metáfora: lleva la silla escondida.**",
+  "cover": "lesson_es_107",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_107",
+    "alt": "Grabado antiguo: una mujer con un estandarte medio caído se desploma sobre un asno que se arrodilla, mientras un mono se ríe en lo alto; debajo, versos en latín.",
+    "caption": "Heinrich Aldegrever, *La pereza*, de la serie *Los vicios*, 1552 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · PEREZA",
+    "word": "desidia",
+    "meta": "deˈsiðja · sustantivo femenino"
+   },
+   {
+    "type": "text",
+    "text": "*Desidia* viene del latín *desidia*, «pereza», que a su vez sale de *desidere*, «estar sentado sin hacer nada»."
+   },
+   {
+    "type": "text",
+    "text": "Dentro de *desidere* está *sedere*, «sentarse». Es la misma familia que *sedentario*, *sede*, *residir*, *presidir*, *sedimento* y hasta *asedio*."
+   },
+   {
+    "type": "text",
+    "text": "Así que la desidia es, al pie de la letra, quedarse sentado cuando hay algo por hacer. Aldegrever la dibuja como una mujer que se hunde sobre su asno, sin fuerza ni para sostener el estandarte."
+   },
+   {
+    "type": "text",
+    "text": "==La desidia no es la pereza de un día, sino la dejadez que se instala y deja que las cosas se estropeen.=="
+   },
+   {
+    "type": "text",
+    "text": "Se dice **por pura desidia**, **caer en la desidia**, **la desidia de las autoridades**. Casi siempre aparece cuando algo se ha echado a perder."
+   },
+   {
+    "type": "text",
+    "text": "Quien la practica es *desidioso*, un adjetivo raro hoy. Y la palabra va muy bien con *abandono*, *dejadez* y *negligencia*."
+   }
+  ]
+ },
+ {
+  "id": "menoscabo",
+  "kind": "word",
+  "title": "menoscabo",
+  "pronunciation": "menosˈkaβo",
+  "hand": "palabra del día",
+  "hook": "Tiene aire de insulto, pero no insulta a nadie. **Se limita a restar, y por eso suele esconderse detrás de un «sin».**",
+  "cover": "lesson_es_108",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_108",
+    "alt": "Paisaje al óleo con un viejo acueducto romano en ruinas cubierto de vegetación; en primer plano, vacas, un caballo blanco, una oveja y una mujer sentada junto a un pastor.",
+    "caption": "Adriaen van de Velde, *Paisaje pastoril con ruinas*, 1664 · Art Institute of Chicago (ilustra el deterioro, no la palabra)"
+   },
+   {
+    "type": "word",
+    "kicker": "UNA PALABRA · DAÑO",
+    "word": "menoscabo",
+    "meta": "menosˈkaβo · sustantivo masculino"
+   },
+   {
+    "type": "text",
+    "text": "Se confunde a menudo con *menosprecio*, porque ambos empiezan por *menos*. Pero no tienen nada que ver."
+   },
+   {
+    "type": "text",
+    "text": "*Menosprecio* es despreciar, juzgar que algo vale poco. *Menoscabo* es otra cosa: que algo valga de verdad menos que antes."
+   },
+   {
+    "type": "text",
+    "text": "La palabra viene de *menoscabar*, formada con *menos* y un derivado de *cabo*, que a su vez viene del latín *caput*, «cabeza» y «extremo». Menoscabar es dejar algo en menos de lo que era."
+   },
+   {
+    "type": "text",
+    "text": "==Un menoscabo es una pérdida: de valor, de prestigio, de salud, de autoridad.== Como las ruinas de Van de Velde, queda lo que había, pero mermado."
+   },
+   {
+    "type": "text",
+    "text": "Casi siempre se usa en dos fórmulas jurídicas o formales: **sin menoscabo de** y **en menoscabo de**. La primera dice «sin perder nada»; la segunda, «a costa de»."
+   },
+   {
+    "type": "text",
+    "text": "El verbo es *menoscabar*: **menoscabar la reputación**, **menoscabar la autoridad**. Sus vecinos son *perjuicio*, *detrimento* y *deterioro*."
    }
   ]
  },

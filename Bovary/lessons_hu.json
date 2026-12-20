@@ -6789,6 +6789,167 @@
   ]
  },
  {
+  "id": "mámor",
+  "kind": "word",
+  "title": "mámor",
+  "pronunciation": "ˈmaːmor",
+  "hand": "a nap szava",
+  "hook": "Hajnalig tart az ünneplés, és senki sem akar hazamenni. **Ez a mámor.**",
+  "cover": "lesson_hu_100",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_100",
+    "alt": "Két nő virágfüzért akaszt egy létrán, fehér és olajzöld ruhában, vörös falak előtt.",
+    "caption": "Edward John Poynter, *The Festival*, 1875 · Art Institute of Chicago (a kép csak az ünnepi hangulatot illusztrálja)"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · HANGULAT",
+    "word": "mámor",
+    "meta": "ˈmaːmor · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A meccs véget ért, a hazai csapat nyert. Az utcán idegenek ölelik egymást, valaki dobot hozott."
+   },
+   {
+    "type": "text",
+    "text": "Senki nem ivott többet a szokottnál, mégis úgy mozognak, mintha részegek lennének."
+   },
+   {
+    "type": "text",
+    "text": "==A mámor olyan boldogság, amely elveszi az ember józan mértékét.=="
+   },
+   {
+    "type": "text",
+    "text": "A szó régebben a bortól vagy más italtól kapott bódulatot jelentette. Ma már inkább a lélek állapota."
+   },
+   {
+    "type": "text",
+    "text": "Eredete nem tisztázott, a nyelvészek nem tudnak biztos forrást mondani."
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **a győzelem mámora**, **a szerelem mámora**, **a sebesség mámora**."
+   },
+   {
+    "type": "text",
+    "text": "A kifejezés mindig egy kicsit túlzó. A mámor nem tart sokáig, és másnap rendszerint kijózanít."
+   },
+   {
+    "type": "text",
+    "text": "Rokon szava a *mámoros*, amely arra mondjuk, hogy valaki félig az italtól, félig az örömtől szédül."
+   }
+  ]
+ },
+ {
+  "id": "bú",
+  "kind": "word",
+  "title": "bú",
+  "pronunciation": "ˈbuː",
+  "hand": "a nap szava",
+  "hook": "Egyetlen hang, és mégis egy egész hangulat. **A régi versek tele vannak vele.**",
+  "cover": "lesson_hu_101",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_101",
+    "alt": "Fátyolos, könnyező nő imára kulcsolt kézzel, arany háttér előtt.",
+    "caption": "Dieric Bouts műhelye, *Mater Dolorosa (Fájdalmas Szűz)*, 1490 körül · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · ÉRZELEM",
+    "word": "bú",
+    "meta": "ˈbuː · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A *bú* ma már ritkán hangzik el a hétköznapi beszédben. Versben és dalban viszont mindig előkerül."
+   },
+   {
+    "type": "text",
+    "text": "Olyan szomorúságot jelent, amely mély, csendes, és nem kiabál."
+   },
+   {
+    "type": "text",
+    "text": "A szó valószínűleg ótörök eredetű, de ez nem teljesen biztos."
+   },
+   {
+    "type": "text",
+    "text": "==A bú nem hangos fájdalom, hanem lassú, belső nehézség.=="
+   },
+   {
+    "type": "text",
+    "text": "A legismertebb párja a *bánat*, így lett belőle az **a bú és bánat** ikerszó."
+   },
+   {
+    "type": "text",
+    "text": "Használatos még: **búsul**, **búfelejtő**, **búval bélelt** és az öreg **bú nélkül** is."
+   },
+   {
+    "type": "text",
+    "text": "A *búsong* ige azt írja le, hogy valaki egyedül ül, és hagyja, hogy a szomorúság átmenjen rajta."
+   },
+   {
+    "type": "text",
+    "text": "A *búbánat* szó mai fülnek már kissé ódivatú, de éppen ezért szép."
+   }
+  ]
+ },
+ {
+  "id": "csalárd",
+  "kind": "word",
+  "title": "csalárd",
+  "pronunciation": "ˈt͡ʃɒlaːrd",
+  "hand": "a nap szava",
+  "hook": "Két darabból áll, és a második ráadásul gyanús hangzású. **Nézzük szét.**",
+  "cover": "lesson_hu_102",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_102",
+    "alt": "Indiai miniatúra: egy pár fekszik egy pavilonban, mellettük egy nő áll, fent és lent perzsa írássor.",
+    "caption": "Indiai kézirat illusztrációja a *Tutinameból*, 1560 körül · Cleveland Museum of Art (a kép a megtévesztés témáját illusztrálja)"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · JELLEM",
+    "word": "csalárd",
+    "meta": "ˈt͡ʃɒlaːrd · melléknév"
+   },
+   {
+    "type": "text",
+    "text": "A *csalárd* szó a *csal* igéből született. Ehhez járul az *-árd* képző."
+   },
+   {
+    "type": "text",
+    "text": "A *csal* mindenki számára ismert: csalni annyi, mint megtéveszteni valakit a saját javunkra."
+   },
+   {
+    "type": "text",
+    "text": "A képző a szónak hűvös, kissé régies hangot ad, mint a *kapzsi* vagy az *álnok* mellett."
+   },
+   {
+    "type": "text",
+    "text": "==A csalárd ember nem véletlenül téved, hanem szándékosan vezet félre.=="
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **csalárd ígéret**, **csalárd üzlet**, **csalárd szándék**."
+   },
+   {
+    "type": "text",
+    "text": "A *csalfa* hasonló, de azt inkább hűtlen szerelemre mondjuk. A *csalárd* inkább pénzről, szerződésről, hírről szól."
+   },
+   {
+    "type": "text",
+    "text": "Rokonai a *csalás*, a *csaló* és a *csalódik*, vagyis az is, aki csak becsapva érzi magát."
+   }
+  ]
+ },
+ {
   "id": "zola-jury",
   "kind": "speech",
   "title": "Esküszöm, hogy Dreyfus ártatlan",
@@ -6861,6 +7022,210 @@
   ]
  },
  {
+  "id": "kedély",
+  "kind": "word",
+  "title": "kedély",
+  "pronunciation": "ˈkɛdeːj",
+  "hand": "a nap szava",
+  "hook": "Az 1800-as évek elején kellett egy szó, amit addig nem ismert a magyar. **Ezt alkották meg.**",
+  "cover": "lesson_hu_103",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_103",
+    "alt": "Mosolygó, hosszú hajú férfi néz a nézőre, és egy földgömbre mutat.",
+    "caption": "*Demokritosz, a nevető filozófus*, 1630 körül, spanyol festő · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · LELKÜLET",
+    "word": "kedély",
+    "meta": "ˈkɛdeːj · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A nyelvújítók a német *Gemüt* szó magyar megfelelőjét keresték."
+   },
+   {
+    "type": "text",
+    "text": "Kézenfekvő volt a *kedv* főnév, amelyhez az *-ély* képzőt tették, és kész lett a *kedély*."
+   },
+   {
+    "type": "text",
+    "text": "Először ez a szó leginkább a lélek alkatát jelentette, tehát a tartós hangulati beállítottságot."
+   },
+   {
+    "type": "text",
+    "text": "==A kedély nem a mai kedv, hanem az, ahogy valaki általában érez.=="
+   },
+   {
+    "type": "text",
+    "text": "Ezért mondjuk: **vidám kedély**, **nyugodt kedély**, **a kedélyek felhevülnek**."
+   },
+   {
+    "type": "text",
+    "text": "A *kedélyes* ember barátságos és derűs. A *kedélybeteg* kifejezés régi, ma már inkább pontosabb szavakkal helyettesítjük."
+   },
+   {
+    "type": "text",
+    "text": "A *kedélyállapot* mai, hivatalos hangzású rokona."
+   }
+  ]
+ },
+ {
+  "id": "közöny",
+  "kind": "word",
+  "title": "közöny",
+  "pronunciation": "ˈkøzøɲ",
+  "hand": "a nap szava",
+  "hook": "Kezdjük azzal, hogy mi nem. **Nem harag, nem gyűlölet, nem sértődés.**",
+  "cover": "lesson_hu_104",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_104",
+    "alt": "Régi holland templombelső, fehér oszlopokkal; a mellvéd mellett egy asszony és gyerekek, a bal sarokban két fiú.",
+    "caption": "Cornelis de Man, *Az Oude Kerk, Delft*, 1665 körül · Art Institute of Chicago (a kép csak a csendes közönyös hangulatot illusztrálja)"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · VISELKEDÉS",
+    "word": "közöny",
+    "meta": "ˈkøzøɲ · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A *közöny* éppen azok közös hiánya: nincs indulat, nincs ellenszenv, de nincs rokonszenv sem."
+   },
+   {
+    "type": "text",
+    "text": "A szót a nyelvújítás korában alkották a *köz* szóból az *-öny* képzővel."
+   },
+   {
+    "type": "text",
+    "text": "Célja a latin eredetű *indifferens* magyarítása volt."
+   },
+   {
+    "type": "text",
+    "text": "==A közöny annak a hűvös csendje, akinek valami egyszerűen mindegy.=="
+   },
+   {
+    "type": "text",
+    "text": "Ezért fáj jobban, mint a nyílt elutasítás: **a hivatal közönye**, **a tömeg közönye**, **hideg közöny**."
+   },
+   {
+    "type": "text",
+    "text": "Nem azonos az *unalommal*, mert az unatkozó vágyik valamire. A közönyös ember nem is vágyik."
+   },
+   {
+    "type": "text",
+    "text": "A *közönyös* melléknév ugyanezt mondja emberről vagy tekintetről."
+   }
+  ]
+ },
+ {
+  "id": "igéző",
+  "kind": "word",
+  "title": "igéző",
+  "pronunciation": "ˈiɡeːzøː",
+  "hand": "a nap szava",
+  "hook": "Az *ige* szó régen nem azt jelentette, amit ma. **Innen indul az igéző is.**",
+  "cover": "lesson_hu_105",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_105",
+    "alt": "Fehér porcelánfigura: kabátos, parókás kisfiú előrenyújtott karral, hóna alatt kalappal.",
+    "caption": "Sèvres-i porcelángyár, *Madárbűvölő* figura, 1764–66 · Cleveland Museum of Art (a kép csak a bűvölés témáját illusztrálja)"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · VARÁZS",
+    "word": "igéző",
+    "meta": "ˈiɡeːzøː · melléknév"
+   },
+   {
+    "type": "text",
+    "text": "Az *ige* ősi jelentése szó vagy varázsszó volt. Ezt őrzi az *igézet* és az *igéz* is."
+   },
+   {
+    "type": "text",
+    "text": "Az *igéz* ige azt jelenti, hogy valakit szóval megbabonáz."
+   },
+   {
+    "type": "text",
+    "text": "A *-ő* képzős alak, az *igéző*, olyan valaki vagy valami, ami ezt teszi."
+   },
+   {
+    "type": "text",
+    "text": "==Igéző az, amitől nem lehet elfordítani a tekintetet.=="
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **igéző hang**, **igéző tekintet**, **igéző táj**."
+   },
+   {
+    "type": "text",
+    "text": "Rokon az *elbűvölő* és a *megkapó*, de az *igéző* mindig kissé varázslatosabb, régiesebb."
+   },
+   {
+    "type": "text",
+    "text": "Az *igézés* a népi hitben rontást is jelenthetett, ma már inkább csak a szépség ereje maradt meg."
+   }
+  ]
+ },
+ {
+  "id": "ínyenc",
+  "kind": "word",
+  "title": "ínyenc",
+  "pronunciation": "ˈiːɲɛnt͡s",
+  "hand": "a nap szava",
+  "hook": "Két tipikus hiba van, és mindkettő a magánhangzót érinti. **Az első betű hosszú, a második rövid.**",
+  "cover": "lesson_hu_106",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_106",
+    "alt": "Egy hosszú asztal körül tizennégy férfi ül színes ruhában, középen Krisztus.",
+    "caption": "El Greco, *Lakoma Simon házában*, 1608–14 körül · Art Institute of Chicago (a kép csak a lakoma témáját illusztrálja)"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · GYÖNYÖR",
+    "word": "ínyenc",
+    "meta": "ˈiːɲɛnt͡s · főnév"
+   },
+   {
+    "type": "text",
+    "text": "Az *ínyenc* szó első betűje *í*, hosszú, mint az *íny* szóban. A *c*-nél a végén nincs ly vagy y."
+   },
+   {
+    "type": "text",
+    "text": "Az *íny* a szájpadlás és a fogak körüli puha rész, amellyel az ember ízlel."
+   },
+   {
+    "type": "text",
+    "text": "A nyelvújítók ebből alkották az *-enc* képzővel az *ínyenc* szót, azt, aki az ínyének él."
+   },
+   {
+    "type": "text",
+    "text": "==Az ínyenc nem falánk, hanem értő: felismeri a jó falatot.=="
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **ínyenc falat**, **ínyencfalatok**, **ínyencnek való**."
+   },
+   {
+    "type": "text",
+    "text": "Az *ínyenckedik* ige azt írja le, hogy valaki válogat és kényezteti magát."
+   },
+   {
+    "type": "text",
+    "text": "A *gourmet* idegen szó ugyanezt mondja, az *ínyenc* viszont magyar és régebbi."
+   }
+  ]
+ },
+ {
   "id": "roosevelt-arena",
   "kind": "speech",
   "title": "Az ember az arénában",
@@ -6920,6 +7285,206 @@
    {
     "type": "text",
     "text": "Az előadás később elvesztette a címét, a bekezdés pedig kapott egyet. 1974. augusztus 8-án Richard Nixon lemondó beszédében idézte."
+   }
+  ]
+ },
+ {
+  "id": "fortély",
+  "kind": "word",
+  "title": "fortély",
+  "pronunciation": "ˈforteːj",
+  "hand": "a nap szava",
+  "hook": "A *csel* durvább, a *trükk* modernebb. **A fortély a kettő közt áll.**",
+  "cover": "lesson_hu_107",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_107",
+    "alt": "Fekete-fehér rézkarc: egy férfi köpenybe burkolózva kitér egy rohanó bika elől az arénában.",
+    "caption": "Francisco de Goya, *A falcesi diák, köpenyébe burkolózva, becsapja a bikát*, 1816 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · FOGÁS",
+    "word": "fortély",
+    "meta": "ˈforteːj · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A fortély ügyes fogás, amellyel valaki kevés erővel nagy dolgot ér el."
+   },
+   {
+    "type": "text",
+    "text": "A szó a német *Vorteil* átvétele, ami eredetileg *előny*. A magyarban a jelentése az ügyes módszer felé tolódott."
+   },
+   {
+    "type": "text",
+    "text": "==A fortély nem erő és nem hazugság, hanem ravasz tudás.=="
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **ismeri a fortélyát**, **régi fortély**, **fortélyos megoldás**."
+   },
+   {
+    "type": "text",
+    "text": "A *csel* inkább cselvetést, ellenfél becsapását jelent. A *trükk* modern, és gyakran semmi mesterségbeli tudás nem áll mögötte."
+   },
+   {
+    "type": "text",
+    "text": "A *fortélyos* melléknév azt jelenti, hogy valami ügyesen van kitalálva."
+   }
+  ]
+ },
+ {
+  "id": "zarándok",
+  "kind": "word",
+  "title": "zarándok",
+  "pronunciation": "ˈzɒraːndok",
+  "hand": "a nap szava",
+  "hook": "Egy hosszú sor lovas halad egy dombos tájon, mind ugyanarra indult. **Így néz ki egy zarándoktábor.**",
+  "cover": "lesson_hu_108",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_108",
+    "alt": "Fekete-fehér metszet: sok lovas menetel egy tájban, a bal szélén gótikus kapuval, felirata *Chaucer's Canterbury Pilgrims*.",
+    "caption": "William Blake, *Chaucer's Canterbury Pilgrims*, 1810 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · ÚTITÁRS",
+    "word": "zarándok",
+    "meta": "ˈzɒraːndok · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A kép Blake nagy metszete Chaucer *Canterbury mesék* című művéhez. A lovasok mind Canterburybe tartanak."
+   },
+   {
+    "type": "text",
+    "text": "A magyar *zarándok* szláv eredetű, és eredetileg idegent vagy vándort jelentett."
+   },
+   {
+    "type": "text",
+    "text": "Az idők során a szó szűkült: ma szent helyre vallási okból utazót jelent."
+   },
+   {
+    "type": "text",
+    "text": "==A zarándok nem látogató, hanem úton van valami miatt, amit hisz.=="
+   },
+   {
+    "type": "text",
+    "text": "A magyarban ilyen például a csíksomlyói pünkösdi búcsú, ahová ma is sokan gyalog mennek."
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **zarándokút**, **zarándokhely**, **zarándokol**."
+   },
+   {
+    "type": "text",
+    "text": "A *búcsújáró* rokon szó, de inkább katolikus búcsúhoz kötődik. A *zarándok* tágabb."
+   }
+  ]
+ },
+ {
+  "id": "remete",
+  "kind": "word",
+  "title": "remete",
+  "pronunciation": "ˈrɛmɛtɛ",
+  "hand": "a nap szava",
+  "hook": "Van egy rák, amely a nevét a magányos emberről kapta. **Így került a remete a tengerbe.**",
+  "cover": "lesson_hu_109",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_109",
+    "alt": "Sötét háttér előtt szakállas, öreg férfi fonott köpenyben felfelé néz, botra támaszkodik és kenyeret tart.",
+    "caption": "Mattia Preti, *Remete Szent Pál*, 1662–64 körül · Cleveland Museum of Art"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · MAGÁNY",
+    "word": "remete",
+    "meta": "ˈrɛmɛtɛ · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A *remeterák* azért kapta a nevét, mert üres csigaházba bújik, és ott él egyedül."
+   },
+   {
+    "type": "text",
+    "text": "A szó a latin *eremita* átvétele. Ez a görög *erémosz* szóból ered, ami puszta vagy magányos helyet jelent."
+   },
+   {
+    "type": "text",
+    "text": "Eredetileg vallási hívők neveztek így embereket, akik a pusztába vonultak imádkozni."
+   },
+   {
+    "type": "text",
+    "text": "==A remete a világtól szándékosan elvonuló ember, nem a világ elől menekülő.=="
+   },
+   {
+    "type": "text",
+    "text": "Mondjuk: **remeteéletet él**, **remetebarlang**, **remeteként él**."
+   },
+   {
+    "type": "text",
+    "text": "Átvitt értelemben a *remete* olyan ember is, aki ritkán mutatkozik, és kerüli a társaságot."
+   },
+   {
+    "type": "text",
+    "text": "Rokona a *pusztai szent* és az *anakoréta* is."
+   }
+  ]
+ },
+ {
+  "id": "bálvány",
+  "kind": "word",
+  "title": "bálvány",
+  "pronunciation": "ˈbaːlvaːɲ",
+  "hand": "a nap szava",
+  "hook": "Egy király térdel, és imádkozik egy kis szobor előtt. **A szobor a szó, nem a király.**",
+  "cover": "lesson_hu_110",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_110",
+    "alt": "Metszet: egy koronás férfi térdel és összekulcsolja a kezét, balra egy oszlopon kis szobor ül, jobbra nők állnak.",
+    "caption": "Georg Pencz, *Salamon a Moloch bálványát imádja*, 1531 körül · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · EGY SZOBOR",
+    "word": "bálvány",
+    "meta": "ˈbaːlvaːɲ · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A képen Salamon király térdel egy szobor előtt, a bibliai történet szerint a felesége kedvéért. A szobor kicsi, az oszlopon ül, de a király mégis neki hajol meg."
+   },
+   {
+    "type": "text",
+    "text": "Ilyen szobrot hívunk **bálványnak**: istenként tisztelt kép, amelyet a hívő szemében valami nagyobb lakik."
+   },
+   {
+    "type": "text",
+    "text": "A szó szláv jövevényszó, és eredetileg nem is szentséget jelentett, hanem faragott oszlopot, kőtömböt."
+   },
+   {
+    "type": "text",
+    "text": "A régi magyarban ezért lett ==a pogány hit szobra== a bálvány, és a keresztény nyelvhasználatban ez a jelentés maradt meg sokáig."
+   },
+   {
+    "type": "text",
+    "text": "Ma már többnyire átvitt értelemben él: **a zenekar bálványa**, **a tömeg bálványa**, **bálványként tisztel valakit**."
+   },
+   {
+    "type": "text",
+    "text": "Ilyenkor a szó mindig tartalmaz egy kis szemrehányást is, mert a bálvány olyasmi, amit vakon, kritika nélkül imádunk."
+   },
+   {
+    "type": "text",
+    "text": "Rokona a **bálványoz** ige és a **bálványimádás**, vagyis az, amikor valaki nem Istent, hanem egy dolgot vagy személyt állít az első helyre."
    }
   ]
  },
@@ -6987,6 +7552,104 @@
    {
     "type": "text",
     "text": "Magyarországon a nők az első korlátozott szavazati jogot az 1910-es évek végén, a teljeset 1945-ben kapták meg."
+   }
+  ]
+ },
+ {
+  "id": "szenvedély",
+  "kind": "word",
+  "title": "szenvedély",
+  "pronunciation": "ˈsɛnvɛdeːj",
+  "hand": "a nap szava",
+  "hook": "Elég egy ige és egy toldalék, és kész az érzelem, amely felforgatja az életet. **A szenvedély szó régen még csak szenvedést jelentett volna.**",
+  "cover": "lesson_hu_111",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_111",
+    "alt": "Fametszet: kócos hajú férfi dühösen, tátott szájjal ugrál, körülötte kártyalapok repülnek.",
+    "caption": "José Guadalupe Posada, *Játékos*, évszám nélkül · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · EGY INDULAT",
+    "word": "szenvedély",
+    "meta": "ˈsɛnvɛdeːj · főnév"
+   },
+   {
+    "type": "text",
+    "text": "A szenved igéből és az *-ély* képzőből áll össze, vagyis szó szerint olyasmi, amit az ember elszenved."
+   },
+   {
+    "type": "text",
+    "text": "Ez nem véletlen: a nyelvújítás korában, a 19. század elején alkották, a német *Leidenschaft* mintájára, ami ugyancsak a *leiden*, szenvedni igéből jön."
+   },
+   {
+    "type": "text",
+    "text": "A mögötte álló gondolat régi: a szenvedély nem az, amit választunk, hanem ami **ránk tör**."
+   },
+   {
+    "type": "text",
+    "text": "Ezért van benne mindig valami zabolátlan. A képen a kártyás szinte maga is repül a lapokkal együtt."
+   },
+   {
+    "type": "text",
+    "text": "==Szenvedély lehet a szerelem, a játék, a gyűjtés, a hegymászás==, de a szó akkor jó, ha nehezen fékezhető vonzalomról van szó."
+   },
+   {
+    "type": "text",
+    "text": "Használjuk így: **szenvedélyes tekintet**, **szenvedélye a zene**, **szenvedéllyel vitatkozik**."
+   },
+   {
+    "type": "text",
+    "text": "A szenvedélyes jelzőnek van egy szelídebb rokona is, a **szenvedélytelen**, ami hűvös, nyugodt embert jelent."
+   }
+  ]
+ },
+ {
+  "id": "ormótlan",
+  "kind": "word",
+  "title": "ormótlan",
+  "pronunciation": "ˈormoːtlɒn",
+  "hand": "a nap szava",
+  "hook": "Négy ember is alig bír vele a lépcsőn. **Az ormótlan szó mindig valami tömeget jelent, amelynek nincs alakja.**",
+  "cover": "lesson_hu_112",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_hu_112",
+    "alt": "Metszet: óriások testei és hatalmas sziklatömbök omlanak egymásra egy hegyoldalon.",
+    "caption": "Salvator Rosa, *Az óriások bukása*, 1663 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "EGY SZÓ · EGY KŐTÖMEG",
+    "word": "ormótlan",
+    "meta": "ˈormoːtlɒn · melléknév"
+   },
+   {
+    "type": "text",
+    "text": "Képzeld el, hogy három szomszéd egy hatalmas, öreg szekrényt cipel felfelé. Mind azt mondja: ormótlan."
+   },
+   {
+    "type": "text",
+    "text": "Nem azt mondja, hogy csúnya, hanem azt, hogy **esetlenül nagy**, olyan, amelyiknek se foga, se füle, hogy megfoghassák."
+   },
+   {
+    "type": "text",
+    "text": "A szó az *orom* főnévből és a fosztó *-atlan, -etlen* képzőből áll, tehát az orom, vagyis a csúcs, a szép forma hiányát jelenti."
+   },
+   {
+    "type": "text",
+    "text": "Az etimológusok ebben nem mind egyformán biztosak, de a jelentés mégis világos."
+   },
+   {
+    "type": "text",
+    "text": "==Az ormótlan olyasmi, aminek a nagysága zavaró==: **ormótlan csizma**, **ormótlan épület**, **ormótlan alak**."
+   },
+   {
+    "type": "text",
+    "text": "Közeli rokonai az *otromba*, az *idomtalan* és az *esetlen*, de az ormótlan inkább a méretre mutat, az otromba pedig a modorra."
    }
   ]
  },

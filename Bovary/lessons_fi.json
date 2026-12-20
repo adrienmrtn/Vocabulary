@@ -6748,6 +6748,139 @@
   ]
  },
  {
+  "id": "jäyhä",
+  "kind": "word",
+  "title": "jäyhä",
+  "pronunciation": "ˈjæy̯hæ",
+  "hand": "päivän sana",
+  "hook": "Rembrandt maalasi vanhan miehen, joka ei näytä aikovan hymyillä. **Suomessa sellaista miestä sanotaan jäyhäksi.**",
+  "cover": "lesson_fi_100",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_100",
+    "alt": "Vanha parrakas mies tummassa viitassa ja sulkahatussa katsoo hieman sivuun, kultaketju rinnallaan.",
+    "caption": "Rembrandt van Rijn, *Old Man with a Gold Chain*, 1631 · Art Institute of Chicago (kuva vain havainnollistaa sanaa)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · LUONNE",
+    "word": "jäyhä",
+    "meta": "ˈjæy̯hæ · adjektiivi"
+   },
+   {
+    "type": "text",
+    "text": "Katso miestä Rembrandtin maalauksessa: suu on kiinni, katse tarkka, ilme ei anna periksi. Maalaus ei kerro, onko hän ankara vai vain varovainen."
+   },
+   {
+    "type": "text",
+    "text": "Juuri sitä jäyhä tarkoittaa. ==Jäyhä ihminen on vakava, harvapuheinen ja lämpenee hitaasti.== Hän ei ole ilkeä, hän ei vain jaa tunteitaan ensimmäisenä päivänä."
+   },
+   {
+    "type": "text",
+    "text": "Sana on luultavasti sukua sanalle jäykkä, ja merkitys sopii: jäyhän mielen niveliä pitää avata pitkään."
+   },
+   {
+    "type": "text",
+    "text": "Tavallisimmat yhteydet ovat **jäyhä mies**, **jäyhä isoisä** ja **jäyhä suomalainen**. Jälkimmäinen on vanha kansallinen kuvaus, jota käytetään sekä ylpeänä että hymyillen."
+   },
+   {
+    "type": "text",
+    "text": "Sana ei ole moite. Jäyhään luottaa, koska hänen harvoihin sanoihinsa voi nojata."
+   },
+   {
+    "type": "text",
+    "text": "Jos jäyhä ihminen vihdoin hymyilee, hymy tuntuu ansaitulta."
+   }
+  ]
+ },
+ {
+  "id": "kuulas",
+  "kind": "word",
+  "title": "kuulas",
+  "pronunciation": "ˈkuːlɑs",
+  "hand": "päivän sana",
+  "hook": "Aamulla ikkunasta näkyy kaikki aivan terävänä. **Se on kuulasta.**",
+  "cover": "lesson_fi_101",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_101",
+    "alt": "Matala kivitalo ja pieni polku rannan heinikossa vaalean vaaleanpunertavan taivaan alla.",
+    "caption": "Jean Charles Cazin, *October Day*, 1890–93 · Art Institute of Chicago (kuva vain havainnollistaa kuulasta ilmaa)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · ILMA",
+    "word": "kuulas",
+    "meta": "ˈkuːlɑs · adjektiivi"
+   },
+   {
+    "type": "text",
+    "text": "Lauri nousee mökin portaille, ja ilma on kuin lasia. Vastarannan puut erottaa yksitellen, ja kaukainen kirkontorni näyttää olevan käden ulottuvilla."
+   },
+   {
+    "type": "text",
+    "text": "==Kuulas tarkoittaa läpinäkyvän kirkasta ja raikasta.== Se kuuluu usein syksyyn, pakkasaamuun ja järven rannalle, joskus myös ääneen tai taivaaseen."
+   },
+   {
+    "type": "text",
+    "text": "Sanan arvellaan liittyvän sanaan kuu, ja ajatus on kaunis: kuutamoyö on juuri tällainen kirkas ja kylmä. Varmaa sukulaisuutta on kuitenkin vaikea osoittaa."
+   },
+   {
+    "type": "text",
+    "text": "Yleisiä yhdistelmiä ovat **kuulas ilma**, **kuulas aamu** ja **kuulas taivas**. Sanalla on tuttu sukulainen kuulakas, joka sanoo melkein saman."
+   },
+   {
+    "type": "text",
+    "text": "Kuulas ei ole pelkkää selkeyttä. Siihen kuuluu raikkaus, joka melkein kirvelee poskilla."
+   }
+  ]
+ },
+ {
+  "id": "rehti",
+  "kind": "word",
+  "title": "rehti",
+  "pronunciation": "ˈrehti",
+  "hand": "päivän sana",
+  "hook": "Sana kulki Pohjois-Saksasta Suomeen ja jäi tänne sanomaan, millainen ihminen on. **Se kertoo, kuka pelaa puhtaasti.**",
+  "cover": "lesson_fi_102",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_102",
+    "alt": "Parrakas vanha mies kantaa lyhtyä ja kulkee eläinten ja kivipatsaan ohi.",
+    "caption": "Giovanni Benedetto Castiglione, *Diogenes Seeking an Honest Man*, 1645–47 · Art Institute of Chicago (kuva vain havainnollistaa rehellisen etsintää)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · KILPAILIJA",
+    "word": "rehti",
+    "meta": "ˈrehti · adjektiivi"
+   },
+   {
+    "type": "text",
+    "text": "Rehti on laina alasaksasta, jossa recht tarkoitti oikeaa. Keskiajalla Itämeren kauppakaupungeissa alasaksa oli kauppiaiden yhteinen kieli, ja siitä tuli suomeen monta sanaa."
+   },
+   {
+    "type": "text",
+    "text": "Alkuperäinen merkitys oikea on siis sama kuin saksan Recht ja englannin right. ==Suomessa sana siirtyi kuitenkin ihmisen luonteeseen: rehti on rehellinen ja suoraselkäinen.=="
+   },
+   {
+    "type": "text",
+    "text": "Rehti ihminen ei kiertele eikä huijaa. Hän onnittelee voittajaa ensimmäisenä, vaikka itse hävisi."
+   },
+   {
+    "type": "text",
+    "text": "Tyypillisiä ovat **rehti kilpailija**, **rehti mies** ja **rehti peli**. Sanan vierellä kulkee nimisana rehtiys."
+   },
+   {
+    "type": "text",
+    "text": "Sana on lämmin mutta ei imarteleva. Rehtiä ei kehuta älykkääksi vaan luotettavaksi."
+   }
+  ]
+ },
+ {
   "id": "zola-jury",
   "kind": "speech",
   "title": "Vannon, että Dreyfus on syytön",
@@ -6816,6 +6949,190 @@
   ]
  },
  {
+  "id": "kajo",
+  "kind": "word",
+  "title": "kajo",
+  "pronunciation": "ˈkɑjo",
+  "hand": "päivän sana",
+  "hook": "Horisontissa ei vielä näy mitään, mutta taivas on jo vaalennut. **Valo on tulossa, vaikka lähdettä ei näe.**",
+  "cover": "lesson_fi_103",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_103",
+    "alt": "Hämärä harmaanvihreä satamamaisema, jossa oranssi aurinko painuu matalalle horisonttiin.",
+    "caption": "James McNeill Whistler, *Nocturne: Blue and Gold: Southampton Water*, 1872 · Art Institute of Chicago (kuva vain havainnollistaa kajoa)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · HEIJASTUS",
+    "word": "kajo",
+    "meta": "ˈkɑjo · substantiivi"
+   },
+   {
+    "type": "text",
+    "text": "Kajo on sanoista hienovaraisin. Se ei ole itse valo vaan sen heikko heijastus, joka näkyy kaukaa."
+   },
+   {
+    "type": "text",
+    "text": "Siksi kaupungin valojen kajo näkyy taivaanrannassa, vaikka kaupunki on kymmenien kilometrien takana. ==Kajo kertoo, että jossain on valoa, mutta ei näytä sitä.=="
+   },
+   {
+    "type": "text",
+    "text": "Kajo on sukua verbille kajastaa, ja samaa perhettä on kajastus. Nimisana on sama kuin verbin vartalo."
+   },
+   {
+    "type": "text",
+    "text": "Verbi kajastaa sopii myös toiveisiin ja muistoihin: tulevaisuus kajastaa vielä kaukana, tai lapsuus kajastaa mielen perukoilta."
+   },
+   {
+    "type": "text",
+    "text": "Kajoa käytetään nykyisin lähinnä kirjallisessa kielessä. Siksi **aamun kajo**, **iltaruskon kajo** tai **tulipalon kajo** kuulostavat arkikieltä runollisemmilta."
+   },
+   {
+    "type": "text",
+    "text": "Läheisiä sanoja ovat hohde ja loiste. Ne ovat kuitenkin lähempänä valon lähdettä, kajo kaukana siitä."
+   }
+  ]
+ },
+ {
+  "id": "vitkastella",
+  "kind": "word",
+  "title": "vitkastella",
+  "pronunciation": "ˈʋitkɑstelːɑ",
+  "hand": "päivän sana",
+  "hook": "Hidas ihminen ei vielä vitkastele. **Vitkastelija pitää kiirettä tahallaan poissa.**",
+  "cover": "lesson_fi_104",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_104",
+    "alt": "Kaksi ruskeaa kotilokonetta liukuu tummalla kankaalla, ja niiden perään jää vaalea limajälki.",
+    "caption": "Nagasawa Rosetsu, *Snails*, noin 1788–89 · Cleveland Museum of Art"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · TOIMINTA",
+    "word": "vitkastella",
+    "meta": "ˈʋitkɑstelːɑ · verbi"
+   },
+   {
+    "type": "text",
+    "text": "Kaikki hitaus ei ole vitkastelua. Ihminen voi olla luonnostaan verkkainen, ja se on vain hänen tapansa liikkua."
+   },
+   {
+    "type": "text",
+    "text": "==Vitkastella tarkoittaa viivytellä ja toimia tahallisen hitaasti.== Siihen kuuluu aikomus: joku odottaa, ja vitkastelija tietää sen."
+   },
+   {
+    "type": "text",
+    "text": "Sana on johdettu vanhasta adverbista vitkaan, joka tarkoittaa hitaasti. Kotilot kuvassa ovat siis hitaita, mutta eivät vitkastele."
+   },
+   {
+    "type": "text",
+    "text": "Vitkastelu voi olla ujoutta, pelkoa tai uhmaa. Joku vitkastelee lähdön kanssa niin kauan, että juna ehtii mennä."
+   },
+   {
+    "type": "text",
+    "text": "Lähellä ovat viivytellä, aikailla ja kuhnailla. Vitkastella on näistä ehkä tarkoitushakuisin, ja se kuulostaa jo vähän moitteelta."
+   },
+   {
+    "type": "text",
+    "text": "Verbistä kuuluu usein **vitkastella vastauksen kanssa** tai **vitkastella päätöksessä**."
+   }
+  ]
+ },
+ {
+  "id": "havitella",
+  "kind": "word",
+  "title": "havitella",
+  "pronunciation": "ˈhɑʋitelːɑ",
+  "hand": "päivän sana",
+  "hook": "Moni asia kelpaisi, mutta vain osaa havitellaan. **Havitteleminen on halua, joka on jo lähtenyt liikkeelle.**",
+  "cover": "lesson_fi_105",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_105",
+    "alt": "Pitkätukkainen nainen kantaa sylissään lasta, joka pitelee kädessään omenaa.",
+    "caption": "Martin Schongauer, *The Madonna and Child with an Apple*, noin 1475 · Art Institute of Chicago (omena on halun vanha vertauskuva, kuva vain havainnollistaa aihetta)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · HALU",
+    "word": "havitella",
+    "meta": "ˈhɑʋitelːɑ · verbi"
+   },
+   {
+    "type": "text",
+    "text": "Havitella on verbi, joka tulee harvoin yksin. Sen perässä on aina jokin tavoite, ja se on yleensä iso: valtaa, mainetta, virkaa tai kunniaa."
+   },
+   {
+    "type": "text",
+    "text": "==Havitella tarkoittaa tavoitella jotakin haluten sitä itselleen.== Pelkkä toive ei riitä, siinä on jo ote ja päämäärä."
+   },
+   {
+    "type": "text",
+    "text": "Sanaan kuuluu usein pieni sivumaku. Joku, joka havittelee johtajan paikkaa, näyttää ottavan sen vähän liian tosissaan."
+   },
+   {
+    "type": "text",
+    "text": "Siksi se sopii myös torjuntaan: **on turha havitella paikkaa**, jota ei ole edes julistettu haettavaksi."
+   },
+   {
+    "type": "text",
+    "text": "Sanan alkuperä on epäselvä. Se on johdos harvinaisista murreverbeistä havia ja havita."
+   },
+   {
+    "type": "text",
+    "text": "Vierellä kulkevat tavoitella, himoita ja mieliä, mutta havitella on niistä vanhahtavin ja juhlallisin."
+   }
+  ]
+ },
+ {
+  "id": "hiipua",
+  "kind": "word",
+  "title": "hiipua",
+  "pronunciation": "ˈhiːpuɑ",
+  "hand": "päivän sana",
+  "hook": "Valo ja ääni eivät aina sammu äkkiä. **Joskus ne hiipuvat, niin ettei kukaan huomaa hetkeä.**",
+  "cover": "lesson_fi_106",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_106",
+    "alt": "Lumisen lahden ja kallioiden maisema vaalean illan valossa, etualalla pieniä hahmoja.",
+    "caption": "Katsushika Hokusai, *Snow at Dusk at Hira*, 1804/16 · Art Institute of Chicago (kuva vain havainnollistaa hiipuvaa iltaa)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · LOPPU",
+    "word": "hiipua",
+    "meta": "ˈhiːpuɑ · verbi"
+   },
+   {
+    "type": "text",
+    "text": "Sammua on tarkka sana. Kynttilä sammuu, ja se on tapahtunut, kun valo on poissa."
+   },
+   {
+    "type": "text",
+    "text": "==Hiipua kuvaa matkaa sammumiseen: heiketä vähitellen, kunnes ei ole enää mitään.== Siinä on hitautta ja hiljaisuutta."
+   },
+   {
+    "type": "text",
+    "text": "Nuotio hiipuu hiljalleen, ja tähdet syttyvät yksi kerrallaan. Samoin hiipuvat ääni, innostus, kiinnostus ja ystävyys."
+   },
+   {
+    "type": "text",
+    "text": "Alkuperää ei varmasti tunneta. Sana on luultavasti kuvaileva ja kuulostaa hiipimiseltä sekä haipumiselta, mutta sukulaisuutta ei voi vahvistaa."
+   },
+   {
+    "type": "text",
+    "text": "Laantua on lähin vastine, kun puhutaan myrskystä tai riidasta. Hiipua taas sopii mihin tahansa, jonka voima vähenee ääneti."
+   }
+  ]
+ },
+ {
   "id": "roosevelt-arena",
   "kind": "speech",
   "title": "Mies areenalla",
@@ -6880,6 +7197,194 @@
   ]
  },
  {
+  "id": "karttaa",
+  "kind": "word",
+  "title": "karttaa",
+  "pronunciation": "ˈkɑrtːɑː",
+  "hand": "päivän sana",
+  "hook": "Kartta ja karttaa näyttävät sisaruksilta. **Ne eivät ole, ja toinen on paljon vanhempi.**",
+  "cover": "lesson_fi_107",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_107",
+    "alt": "Hiekkatie kaartuu puiden alle, ja kärryn takana kulkee kaksi ihmistä kohti talon nurkkaa.",
+    "caption": "Alfred Sisley, *A Turn in the Road*, 1873 · Art Institute of Chicago (kuva vain havainnollistaa kiertotietä)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · VÄLTTELY",
+    "word": "karttaa",
+    "meta": "ˈkɑrtːɑː · verbi"
+   },
+   {
+    "type": "text",
+    "text": "Kartta on lainasana, joka on tullut ruotsista. Karttaa taas on vanha itämerensuomalainen verbi, joten sen ei tarvitse kantaa maapallon karttoja mukanaan."
+   },
+   {
+    "type": "text",
+    "text": "==Karttaa tarkoittaa välttää tietoisesti jotakin tai jotakuta.== Joku voi karttaa ihmisiä, tiettyä paikkaa tai tiettyä puheenaihetta."
+   },
+   {
+    "type": "text",
+    "text": "Riidan jälkeen kaksi ihmistä karttaa toisiaan koko kevään. He eivät ole poissa, vaan kulkevat eri puolilla katua."
+   },
+   {
+    "type": "text",
+    "text": "Sanalle on esitetty vastinetta mordvasta, mutta tarkka alkuperä on silti epävarma."
+   },
+   {
+    "type": "text",
+    "text": "Lähellä ovat välttää, kaihtaa ja vieroa. Karttaa on niistä melko voimakas, koska siinä on päätös: ihminen ei vain satu välttämään, hän tekee sen aikomuksella."
+   },
+   {
+    "type": "text",
+    "text": "Tavallisia ovat **karttaa seuraa**, **karttaa vastuuta** ja **karttaa katsetta**."
+   }
+  ]
+ },
+ {
+  "id": "tyrehtyä",
+  "kind": "word",
+  "title": "tyrehtyä",
+  "pronunciation": "ˈtyrehtyæ",
+  "hand": "päivän sana",
+  "hook": "Joki voi tyrehtyä, ja niin voi puhekin. **Sana alkoi vedestä ja jatkoi ihmisten pariin.**",
+  "cover": "lesson_fi_108",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_108",
+    "alt": "Lumisateinen kanavamaisema, jonka rannalla kulkee ihmisiä sateenvarjojen alla ja sillan takana näkyy pagodi.",
+    "caption": "Utagawa Hiroshige, *Snow at Akabane Bridge in Shiba*, noin 1843/47 · Art Institute of Chicago (kuva vain havainnollistaa pysähtynyttä hiljaisuutta)"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · VIRTA",
+    "word": "tyrehtyä",
+    "meta": "ˈtyrehtyæ · verbi"
+   },
+   {
+    "type": "text",
+    "text": "Alkuun tyrehtyä kuvasi virtaavaa nestettä. Lähde tyrehtyy, kun vesi ei enää nouse, ja haavasta vuotava veri tyrehtyy, kun vuoto pysähtyy."
+   },
+   {
+    "type": "text",
+    "text": "Ajan myötä sana lähti liikkeelle vertauskuvana. ==Nykyisin tyrehtyä tarkoittaa yleisemmin lakata virtaamasta tai edistymästä.=="
+   },
+   {
+    "type": "text",
+    "text": "Neuvottelut tyrehtyvät, kun kumpikaan ei suostu joustamaan. Samalla tavalla voivat tyrehtyä keskustelu, kirjeenvaihto tai rahavirta."
+   },
+   {
+    "type": "text",
+    "text": "Alkuperä on epävarma. Sama juuri on mahdollisesti karjalan verbissä, joka tarkoittaa hidasta kasvamista, mutta yhteys on arvelu."
+   },
+   {
+    "type": "text",
+    "text": "Verbi on sukua sanalle tyrehdyttää, jolla pysäytetään vuoto. Tyrehtymisessä on aina jotain loppuun asti ajettua, ja sana kuulostaa lopulliselta."
+   },
+   {
+    "type": "text",
+    "text": "Lähellä ovat ehtyä, pysähtyä ja loppua, mutta tyrehtyä muistuttaa aina virrasta."
+   }
+  ]
+ },
+ {
+  "id": "ammentaa",
+  "kind": "word",
+  "title": "ammentaa",
+  "pronunciation": "ˈɑmːentɑː",
+  "hand": "päivän sana",
+  "hook": "Kaivon reunalla ihminen ottaa vettä. **Sama sana sopii kirjailijaan, joka ottaa aiheensa lapsuudestaan.**",
+  "cover": "lesson_fi_109",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_109",
+    "alt": "Nainen nojaa kaivon kivireunaan kastelukannu vieressään, ja pieni lapsi seisoo hänen edessään viheriöivässä pihassa.",
+    "caption": "Camille Pissarro, *Woman and Child at the Well*, 1882 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "YKSI SANA · KAUHA",
+    "word": "ammentaa",
+    "meta": "ˈɑmːentɑː · verbi"
+   },
+   {
+    "type": "text",
+    "text": "Maalauksessa kaivon vieressä seisova nainen on pysähtynyt hetkeksi. Pian hän nostaa vettä ylös, kannu kerrallaan."
+   },
+   {
+    "type": "text",
+    "text": "Siihen ammentaa alun perin tarkoittaa: ==nostaa nestettä astialla, kauhalla tai ämpärillä.== Kaivosta ammennetaan, padasta ammennetaan, järvestä ammennetaan."
+   },
+   {
+    "type": "text",
+    "text": "Siitä on tullut kuvaannollinen verbi. Kirjailija ammentaa aiheensa lapsuutensa saaristokylästä, ja runoilija ammentaa kuvansa kansanperinteestä."
+   },
+   {
+    "type": "text",
+    "text": "Kuvassa on tärkeä ajatus: lähde ei lopu, kun siitä ottaa, mutta siitä pitää tietää, mistä ottaa."
+   },
+   {
+    "type": "text",
+    "text": "Yleisiä ovat **ammentaa voimaa**, **ammentaa ideoita** ja **ammentaa kokemuksesta**. Sana kuuluu hyvään kirjalliseen kieleen."
+   },
+   {
+    "type": "text",
+    "text": "Alkuperä on vanha, perinteinen suomen sana, ja tarkempi tausta on epäselvä."
+   }
+  ]
+ },
+ {
+  "id": "vaivihkaa",
+  "kind": "word",
+  "title": "vaivihkaa",
+  "pronunciation": "ˈʋɑi̯ʋihkɑː",
+  "hand": "päivän sana",
+  "hook": "Jotkut asiat tehdään niin, ettei kukaan huomaa. **Suomessa niille on oma sanansa.**",
+  "cover": "lesson_fi_110",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_110",
+    "alt": "Mustavalkoinen kuva nuoresta naisesta istumassa kivipenkillä. Siivekäs lapsi kumartuu hänen taakseen ja kuiskaa hänen korvaansa.",
+    "caption": "John Douglas Miller, *Whisperings of Love*, noin 1889 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "PÄIVÄN SANA · ELE",
+    "word": "vaivihkaa",
+    "meta": "ˈʋɑi̯ʋihkɑː · adverbi"
+   },
+   {
+    "type": "text",
+    "text": "Kuvassa lapsi kuiskaa nuorelle naiselle jotain, mitä muut eivät kuule. Nainen ei käännä päätään, hän vain kuuntelee."
+   },
+   {
+    "type": "text",
+    "text": "Tällainen hiljainen, kenenkään huomaamaton toiminta on **vaivihkaa** tehtyä. ==Vaivihkaa tekevä ei halua herättää huomiota.=="
+   },
+   {
+    "type": "text",
+    "text": "Sanan alkuosa liittyy luultavasti sanoihin vaieta ja vaiti. Loppuosan arvellaan tulevan ääntä jäljittelevästä verbistä vihkata, mutta tarkka alkuperä on epävarma."
+   },
+   {
+    "type": "text",
+    "text": "Sanaa käytetään pienistä, arkisista teoista: **vaivihkaa vilkaista kelloa**, **vaivihkaa pyyhkiä kyynel**, **vaivihkaa livahtaa ulos**."
+   },
+   {
+    "type": "text",
+    "text": "Se ei ole ihan sama kuin salaa. Salaa tehdään jotain kiellettyä tai kätkettyä, vaivihkaa vain niin, ettei kukaan ehdi huomata."
+   },
+   {
+    "type": "text",
+    "text": "Tuttu sanapari on myös vaivihkainen, esimerkiksi vaivihkainen katse tai vaivihkainen hymy."
+   }
+  ]
+ },
+ {
   "id": "pankhurst-freedom",
   "kind": "speech",
   "title": "Vapaus tai kuolema",
@@ -6939,6 +7444,53 @@
    {
     "type": "text",
     "text": "Sota katkaisi taistelun 1914. Britannian naiset saivat osittaisen äänioikeuden 1918 ja tasa-arvoisen heinäkuussa 1928, kahdeksantoista päivää hänen kuolemansa jälkeen. Suomessa naiset äänestivät jo 1907, ==ensimmäisinä Euroopassa==."
+   }
+  ]
+ },
+ {
+  "id": "auliisti",
+  "kind": "word",
+  "title": "auliisti",
+  "pronunciation": "ˈɑu̯liːsti",
+  "hand": "päivän sana",
+  "hook": "Toiset antavat vasta, kun heiltä pyydetään. **Toiset antavat jo ennen sitä.**",
+  "cover": "lesson_fi_111",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_fi_111",
+    "alt": "Piirros, jossa parvekkeelta ojennetaan kangasta alhaalla ahtautuvalle väkijoukolle, joka nostaa käsiään ottamaan vastaan.",
+    "caption": "Domenichinon mukaan, *Pyhä Cecilia jakaa almuja köyhille*, 1615 jälkeen · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "PÄIVÄN SANA · LAHJA",
+    "word": "auliisti",
+    "meta": "ˈɑu̯liːsti · adverbi"
+   },
+   {
+    "type": "text",
+    "text": "Piirroksessa nainen antaa parvekkeelta almuja, ja alhaalla käsiä kurottuu häntä kohti. Antaja ei näytä epäröivän hetkeäkään."
+   },
+   {
+    "type": "text",
+    "text": "Juuri sitä sana **auliisti** tarkoittaa: antamista runsaasti ja mielellään, usein ennen kuin kukaan ehtii pyytää."
+   },
+   {
+    "type": "text",
+    "text": "Sana on johdos adjektiivista aulis, joka tarkoittaa anteliasta. Aulis on luultavasti muodostettu sanasta apu, mutta sitä ei voi pitää täysin varmana."
+   },
+   {
+    "type": "text",
+    "text": "Auliisti annetaan ennen kaikkea sellaista, mikä ei maksa mitään: **auliisti neuvoja**, **auliisti kiitosta**, **auliisti aikaa**."
+   },
+   {
+    "type": "text",
+    "text": "==Auliisti ei ole sama kuin vain runsaasti, sillä siinä on mukana halu antaa.== Siksi sana kuulostaa lämpimältä."
+   },
+   {
+    "type": "text",
+    "text": "Samaa sukua on aulis ja nimi Aulis, joka on tavallinen suomalainen miehen nimi."
    }
   ]
  },

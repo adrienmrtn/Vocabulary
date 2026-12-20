@@ -6666,6 +6666,159 @@
   ]
  },
  {
+  "id": "nadide",
+  "kind": "word",
+  "title": "nadide",
+  "pronunciation": "naːdiːˈde",
+  "hand": "günün sözcüğü",
+  "hook": "Nadir ile nadide yan yana durur, ama kardeş değildir. **Biri Arapçadan, öbürü Farsçadan gelir.**",
+  "cover": "lesson_tr_100",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_100",
+    "alt": "Krem renkli eski bir sayfa: sık, siyah el yazısıyla Latince satırlar, satır başlarında mavi, kırmızı ve altın renkli süslü büyük harfler.",
+    "caption": "İtalyan usta, *Süslemeli El Yazması Yaprağı*, yaklaşık 1450 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · EL YAZMASI",
+    "word": "nadide",
+    "meta": "naːdiːˈde · sıfat"
+   },
+   {
+    "type": "text",
+    "text": "**Nadir** ve **nadide** sık karıştırılır. İkisi de az bulunan şeyi anlatır, ama kökleri ayrı dillere gider."
+   },
+   {
+    "type": "text",
+    "text": "Nadir Arapçadır ve \"seyrek, ender\" demektir. Nadide ise Farsça **nādīde** sözünden gelir."
+   },
+   {
+    "type": "text",
+    "text": "Farsçada *nā-* olumsuzluk önekidir, *dīde* ise \"görülmüş\" demektir. Yani nadide, tam karşılığıyla **görülmemiş** şeydir."
+   },
+   {
+    "type": "text",
+    "text": "Görülmemiş olan, ister istemez az bulunandır. Zamanla söz, \"az bulunan ve üstelik değerli\" anlamına yerleşti."
+   },
+   {
+    "type": "text",
+    "text": "==Nadir yalnızca azlığı söyler, nadide ise azlığa değeri ve güzelliği de ekler.== Nadir bir hastalık denir, ama nadide bir hastalık denmez."
+   },
+   {
+    "type": "text",
+    "text": "Nadide en çok eşyada ve sanat eserinde yaşar: **nadide bir el yazması**, **nadide bir çiçek**, **nadide bir koleksiyon**."
+   },
+   {
+    "type": "text",
+    "text": "Yukarıdaki gibi elle yazılıp bezenmiş eski bir yaprak, bu sözün en iyi örneklerinden biridir."
+   }
+  ]
+ },
+ {
+  "id": "mahir",
+  "kind": "word",
+  "title": "mahir",
+  "pronunciation": "maːˈhiɾ",
+  "hand": "günün sözcüğü",
+  "hook": "Bir adam kızgın demiri örsün üstüne koyuyor ve çekici üç vuruşta oturtuyor. **Bakanın ağzından çıkan söz mahir olur.**",
+  "cover": "lesson_tr_101",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_101",
+    "alt": "Karanlık bir atölyede, yırtık gömlekli güçlü bir demirci; bir elinde maşa, örsün üstünde parlak bir demir parçası tutuyor. Arkasında bir başka figürün gölgesi görünüyor.",
+    "caption": "Eugène Delacroix, *Demirci*, 1833 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · DEMİRCİ",
+    "word": "mahir",
+    "meta": "maːˈhiɾ · sıfat"
+   },
+   {
+    "type": "text",
+    "text": "Atölyede demir közde kızarıyor. Demirci onu örse alıyor, maşayla çeviriyor ve her vuruşu yerine oturtuyor."
+   },
+   {
+    "type": "text",
+    "text": "Böyle bir işçiye **mahir** denir. Söz Arapça **māhir** sözünden gelir ve \"işinde usta, becerikli\" demektir."
+   },
+   {
+    "type": "text",
+    "text": "Kökü Arapçada **m-h-r** harfleridir ve bir işi hünerle yapma fikrini taşır. Aynı kökten **maharet** de gelir. Maharet, mahir kişinin sahip olduğu ustalıktır."
+   },
+   {
+    "type": "text",
+    "text": "==Mahir, işini bilen ve eli ona alışmış kişidir.== Övgü olarak kullanılır, ama gösterişten çok sağlam bir bilgiyi anlatır."
+   },
+   {
+    "type": "text",
+    "text": "**Mahir bir terzi**, **mahir bir hekim** ve **mahir bir satranç oyuncusu** sık duyulan kalıplardır. Sözün ardından çoğunlukla bir meslek gelir."
+   },
+   {
+    "type": "text",
+    "text": "**Usta** gündelik dilde daha yaygındır. Mahir biraz daha yazılı ve ağırbaşlı durur. Ayrıca bir erkek adı olarak da kullanılır."
+   },
+   {
+    "type": "text",
+    "text": "**Becerikli** ise işi çabuk çıkaran kişidir. Mahirde ise işin inceliğini bilmek öne çıkar."
+   }
+  ]
+ },
+ {
+  "id": "hazan",
+  "kind": "word",
+  "title": "hazan",
+  "pronunciation": "haˈzan",
+  "hand": "günün sözcüğü",
+  "hook": "Gökyüzü pembeye çalıyor, çatılar kızıla, otlar solgun yeşile. **Bu manzaraya tek bir mevsim sözü yeter.**",
+  "cover": "lesson_tr_102",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_102",
+    "alt": "Kumullu ve otlu bir arazide, pembemsi bir gökyüzünün altında turuncu kiremit çatılı iki taş ev; ön planda ince bir patika.",
+    "caption": "Jean Charles Cazin, *Ekim Günü*, 1890-93 · Art Institute of Chicago (hazanın havasını gösteren bir manzara)"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · YAPRAK",
+    "word": "hazan",
+    "meta": "haˈzan · ad"
+   },
+   {
+    "type": "text",
+    "text": "Tabloda ıssız bir kumul var. Taş evlerin turuncu çatıları kısa otların arasında duruyor, gökyüzü ise bulutlu ve pembemsi."
+   },
+   {
+    "type": "text",
+    "text": "Ressam bir ekim gününü anlatmış. Türkçede böyle bir günün şiirli adı **hazan** olabilir."
+   },
+   {
+    "type": "text",
+    "text": "Hazan, Farsça **ḫazān** sözünden gelir ve \"sonbahar\" demektir. Farsçada söz yaprak dökümünü de anlatır."
+   },
+   {
+    "type": "text",
+    "text": "Türkçede sonbahar için üç söz var: **güz**, **sonbahar** ve hazan. Güz Türkçe kökenlidir. Sonbahar, Farsça **bahar** sözüyle kurulmuş bir bileşiktir. Hazan ise bunların en şiirli olanıdır."
+   },
+   {
+    "type": "text",
+    "text": "==Hazan daha çok şiirde ve edebî yazıda geçer, gündelik konuşmada az duyulur.=="
+   },
+   {
+    "type": "text",
+    "text": "**Hazan mevsimi**, **hazan yaprakları** ve **hazan rüzgârı** en çok görülen birleşimlerdir."
+   },
+   {
+    "type": "text",
+    "text": "Mecazda da kullanılır. Bir devrin ya da bir sevginin hazanı, onun solma ve bitiş çağıdır."
+   }
+  ]
+ },
+ {
   "id": "zola-jury",
   "kind": "speech",
   "title": "Dreyfus'ün masum olduğuna yemin ederim",
@@ -6734,6 +6887,210 @@
   ]
  },
  {
+  "id": "lakayt",
+  "kind": "word",
+  "title": "lakayt",
+  "pronunciation": "laːˈkajt",
+  "hand": "günün sözcüğü",
+  "hook": "Üç söz var ve üçü de \"umurumda değil\" diyor. **Lakayt, bunların arasında en kısa olanıdır.**",
+  "cover": "lesson_tr_103",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_103",
+    "alt": "Gri-kahverengi kâğıt üzerine kara kalem ve beyaz tebeşirle çizilmiş bir dansçı: bir kolu havada, tüllü eteği savruluyor, tek ayağının ucunda dönüyor.",
+    "caption": "Edgar Degas, *Dönen Dansçı*, yaklaşık 1876 · Art Institute of Chicago (sözcüğü değil, dalgın bir duruşu gösterir)"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · KAYIT",
+    "word": "lakayt",
+    "meta": "laːˈkajt · sıfat"
+   },
+   {
+    "type": "text",
+    "text": "**İlgisiz**, **kayıtsız** ve **umursamaz** aynı alanda dolaşan sözlerdir. Lakayt da onlara katılır."
+   },
+   {
+    "type": "text",
+    "text": "Lakayt, Arapça **lā ḳayd** sözünden gelir. *Lā* \"yok\", *ḳayd* ise \"kayıt, bağ\" demektir. Yani söz, \"hiçbir bağı olmayan\" demeye gelir."
+   },
+   {
+    "type": "text",
+    "text": "Kayıt burada yazıya geçirmek değil, bir şeye bağlı olmak, onu önemsemek anlamındadır. Aynı kök **kayıtsız** sözünde de durur."
+   },
+   {
+    "type": "text",
+    "text": "Bu yüzden lakayt ile kayıtsız yakın akrabadır. İkisi de bir şeye bağlanmamış kişiyi anlatır. Biri Arapça bir tamlamadan, öbürü Türkçe ekle kurulmuştur."
+   },
+   {
+    "type": "text",
+    "text": "==Lakayt kalmak, bir olay ya da uyarı karşısında hiç harekete geçmemek, onu önemsememektir.=="
+   },
+   {
+    "type": "text",
+    "text": "**Lakayt kalmak**, **lakayt davranmak** ve **lakaytlık** en sık görülen kullanımlardır. Söz çoğunlukla bir kusur olarak anılır."
+   },
+   {
+    "type": "text",
+    "text": "Resimdeki dansçı kendi hareketine dalmış görünüyor. Bu bir dalgınlıktır, lakaytlık değil."
+   }
+  ]
+ },
+ {
+  "id": "istihza",
+  "kind": "word",
+  "title": "istihza",
+  "pronunciation": "istihˈzaː",
+  "hand": "günün sözcüğü",
+  "hook": "Biri size bağırmadı, hakaret de etmedi. **Ama içinden güldüğünü biliyorsunuz.**",
+  "cover": "lesson_tr_104",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_104",
+    "alt": "Kurşun kalemle çizilmiş bir karikatür: silindir şapkalı, kocaman burunlu, ince bacaklı bir adam yandan görünüyor, elleri ceplerinde.",
+    "caption": "Claude Monet, *Koca Burunlu Bir Adamın Karikatürü*, 1855/56 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · KARİKATÜR",
+    "word": "istihza",
+    "meta": "istihˈzaː · ad"
+   },
+   {
+    "type": "text",
+    "text": "İstihza, **açık alay** değildir. Biri bağırıp küçümserse bu hakarettir. İstihzada ise ses yumuşaktır, kelimeler kibardır."
+   },
+   {
+    "type": "text",
+    "text": "Sözcük Arapça **istihzāʾ** biçiminden gelir ve \"alay etme\" anlamındadır. Kökü, alay etmeyi anlatan bir Arapça fiildir."
+   },
+   {
+    "type": "text",
+    "text": "==İstihza, alayı kibar bir kılıf içinde, çoğu zaman gülümseyerek yapmaktır.== Karşıdaki kişi ancak biraz düşününce incindiğini fark eder."
+   },
+   {
+    "type": "text",
+    "text": "**İroni** çoğu zaman söylenenin tersini kastetmektir ve alay etmek zorunda değildir. İstihzada ise hep bir alay vardır."
+   },
+   {
+    "type": "text",
+    "text": "**İstihza ile gülmek**, **istihzalı bir bakış** ve **istihza dolu bir ses** en çok duyulan kalıplardır. Fiil olarak **istihza etmek** denir."
+   },
+   {
+    "type": "text",
+    "text": "Karikatür de bir istihza türüdür. Büyütür, gülünç yapar, ama çoğu zaman sessiz kalır."
+   },
+   {
+    "type": "text",
+    "text": "Yakın komşusu **alay** kaba olabilir. **Mizah** gülmeyi paylaşır, istihza ise gülmeyi karşıdakinin üstüne yöneltir."
+   }
+  ]
+ },
+ {
+  "id": "buruk",
+  "kind": "word",
+  "title": "buruk",
+  "pronunciation": "buˈɾuk",
+  "hand": "günün sözcüğü",
+  "hook": "Mezuniyet günü hem gülünür hem gözler dolar. **Bu duygu, ağızda başlayan bir sözle anlatılır.**",
+  "cover": "lesson_tr_105",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_105",
+    "alt": "Açık renk saçlı genç bir kadın başı öne eğik, elleri önünde kenetli, elinde kırmızı yapraklı bir dal tutuyor. Arkada tepeler, uzakta bir çan kulesi ve alacakaranlık gökyüzü var.",
+    "caption": "Constant Mayer, *Aşkın Hüznü*, 1866 · Art Institute of Chicago (burukluğa yakın bir hüzün)"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · HURMA",
+    "word": "buruk",
+    "meta": "buˈɾuk · sıfat"
+   },
+   {
+    "type": "text",
+    "text": "Buruk, **burmak** fiilinden gelir. Burmak, bir şeyi kıvırmak, bükmek, sıkıp çevirmek demektir. Çamaşır buruluyor, kulak buruluyor."
+   },
+   {
+    "type": "text",
+    "text": "Fiile **-uk** eki gelince \"burulmuş\" anlamı çıkar. Buruk, yani bükülmüş, büzülmüş."
+   },
+   {
+    "type": "text",
+    "text": "İlk anlamı bir tattır. Ham hurma ya da ayva yenince ağız birden büzülür ve dil kurur. O ağız hâline buruk denir."
+   },
+   {
+    "type": "text",
+    "text": "Sonra bu bedensel hâl, duygunun adı oldu. ==Sevincin içine biraz üzüntü karışınca, yürek de ağız gibi hafifçe büzülür.=="
+   },
+   {
+    "type": "text",
+    "text": "**Buruk bir sevinç**, **buruk bir gülümseme** ve **buruk bir tat** birleşimleri hem duyguyu hem tadı anlatır."
+   },
+   {
+    "type": "text",
+    "text": "Resimdeki genç kadının başı öne eğik, elleri kenetli. Tam burukluk sayılmaz belki, ama o gölgeyi hatırlatır."
+   },
+   {
+    "type": "text",
+    "text": "**Kekremsi** ile buruk bazen aynı tat için söylenir. Buruk, duyguya da geçebildiği için daha yaygındır."
+   }
+  ]
+ },
+ {
+  "id": "olgu",
+  "kind": "word",
+  "title": "olgu",
+  "pronunciation": "olˈɡu",
+  "hand": "günün sözcüğü",
+  "hook": "Eskiden bilim yazarları \"vakıa\" derdi. **Bugün aynı şeye Türkçe bir söz yetiyor.**",
+  "cover": "lesson_tr_106",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_106",
+    "alt": "Karanlık bir odada mumun ışığında toplanmış bir grup insan. Ortada saçları dağınık bir adam, cam fanusun içindeki kuşu gösteriyor. Çocuklar ve yetişkinler gergin ve meraklı izliyor, pencerede ay görünüyor.",
+    "caption": "Valentine Green, Joseph Wright'ın resminden, *Hava Pompası Deneyini Gösteren Bir Filozof*, 1769 · Art Institute of Chicago (gözlenen bir olgunun sahnesi)"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · DENEY",
+    "word": "olgu",
+    "meta": "olˈɡu · ad"
+   },
+   {
+    "type": "text",
+    "text": "Vakıa, Arapça kökenli bir sözdü ve \"gerçekleşmiş olay\" anlamına gelirdi. Bilim ve felsefe yazılarında uzun süre bu söz kullanıldı."
+   },
+   {
+    "type": "text",
+    "text": "20. yüzyılda Türkçeyi sadeleştirme çalışmaları sırasında birçok Arapça ve Farsça söze Türkçe karşılık türetildi. Vakıanın karşılığı olarak **olgu** önerildi."
+   },
+   {
+    "type": "text",
+    "text": "Olgu, **olmak** fiilinden **-gu** ekiyle yapıldı. Yani \"olmuş, ortada duran şey\" demektir. **Duygu** gibi sözlerle aynı kalıba benzer."
+   },
+   {
+    "type": "text",
+    "text": "Bu yeni sözün tuttuğu söylenebilir. Bugün haberlerde, derslerde ve makalelerde olgu rahatça geçer."
+   },
+   {
+    "type": "text",
+    "text": "==Bir yorum tartışılabilir, olgu ise gözlemlenip sınanabilen şeydir.== Resimdeki herkes aynı şeye bakıyor ve aynı şeyi görüyor."
+   },
+   {
+    "type": "text",
+    "text": "**Bilimsel olgu**, **tarihsel olgu**, **toplumsal olgu** ve **tartışılmaz bir olgu** sık duyulan birleşimlerdir."
+   },
+   {
+    "type": "text",
+    "text": "**Olay** yakın komşusudur. **Olgun** da aynı kökten gelir, ama anlamı yetişmiş, pişmiş demektir."
+   }
+  ]
+ },
+ {
   "id": "roosevelt-arena",
   "kind": "speech",
   "title": "Arenadaki adam",
@@ -6793,6 +7150,57 @@
    {
     "type": "text",
     "text": "Konferans adını yitirdi, pasaj kendi adını kazandı. Richard Nixon 8 Ağustos 1974'teki istifa konuşmasında bu pasajı andı."
+   }
+  ]
+ },
+ {
+  "id": "varsayım",
+  "kind": "word",
+  "title": "varsayım",
+  "pronunciation": "vaɾsaˈjɯm",
+  "hand": "günün sözcüğü",
+  "hook": "\"Varsayalım ki\" diye başlayan cümle, bir araştırmacının en sevdiği cümlelerden biridir. **Çünkü çoğu araştırma böyle başlar.**",
+  "cover": "lesson_tr_107",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_tr_107",
+    "alt": "Kahverengi mürekkep lavisiyle çizilmiş bir sahne: ağaçlı bir kırda tüylü şapkalı bir adam büyük bir gökbilim aletinin kolunu gösteriyor; yanında ağaca yaslanmış biri ve yerde oturup yazan bir üçüncü kişi var.",
+    "caption": "Donato Creti'nin izleyicisi, *Gökbilimciler*, 1711 · Art Institute of Chicago"
+   },
+   {
+    "type": "word",
+    "kicker": "BİR SÖZCÜK · HARİTA",
+    "word": "varsayım",
+    "meta": "vaɾsaˈjɯm · ad"
+   },
+   {
+    "type": "text",
+    "text": "Bir tartışmada ya da ders kitabında **varsayalım ki** dediğimizde, henüz kanıtlanmamış bir şeyi geçici olarak doğru kabul ederiz."
+   },
+   {
+    "type": "text",
+    "text": "Bu kalıptaki fiil **varsaymak**tır. İki parçası var: **var**, yani mevcut, ve **saymak**. Birleşince \"var diye kabul etmek\" anlamı çıkar."
+   },
+   {
+    "type": "text",
+    "text": "Varsayım, bu fiile **-ım** eki gelerek türedi. 20. yüzyılda, Arapça **faraziye** gibi sözlere Türkçe karşılık aranırken kullanılmaya başlandı."
+   },
+   {
+    "type": "text",
+    "text": "==Varsayım, doğruluğu sınanmak üzere ileri sürülen düşüncedir.== Sınanana kadar ne doğrudur ne yanlış."
+   },
+   {
+    "type": "text",
+    "text": "**Varsayımdan yola çıkmak**, **bir varsayıma dayanmak** ve **varsayımı doğrulamak** en sık geçen kullanımlardır."
+   },
+   {
+    "type": "text",
+    "text": "**Hipotez** bilim dilinde varsayımla neredeyse aynı yerdedir. Gündelik dilde ise varsayım daha geniştir. Bir yolculuğun süresi ya da bir fiyat üzerine de kurulabilir."
+   },
+   {
+    "type": "text",
+    "text": "Resimdeki gökbilimci kolunu bir aletin yönüne uzatmış, yanındaki biri not alıyor. Bir varsayımın sınanması böyle başlar."
    }
   ]
  },
