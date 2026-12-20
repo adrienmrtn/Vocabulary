@@ -126,7 +126,7 @@ import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.ReviewPrompt
-import com.vikstudios.bovary.ui.components.FillImage
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.PrimaryButton
@@ -661,8 +661,8 @@ private fun TopicChips(topics: List<String>, modifier: Modifier) {
             topics.forEach { topic ->
                 Row(Modifier.clip(CircleShape).background(Palette.blueTint).padding(start = 4.dp, end = 12.dp, top = 4.dp, bottom = 4.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FillImage(Topic.all.firstOrNull { it.name == topic }?.image ?: "tile_topics",
-                        Modifier.size(28.dp).clip(CircleShape))
+                    FitImage(Topic.all.firstOrNull { it.name == topic }?.art ?: "iso_society",
+                        Modifier.size(28.dp), ground = Palette.blueTint)
                     Text(tr(topic), style = sans(14, FontWeight.Medium), color = Palette.deepTeal, maxLines = 1)
                 }
             }

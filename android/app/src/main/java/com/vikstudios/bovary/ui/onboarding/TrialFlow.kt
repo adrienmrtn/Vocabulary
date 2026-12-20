@@ -125,6 +125,7 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.Speech
@@ -347,10 +348,10 @@ private fun TrialGiftPage(days: Int, next: () -> Unit) {
 
 @Composable
 private fun TrialTicket(days: Int, modifier: Modifier = Modifier) {
-    val items: List<Pair<ImageVector, String>> = listOf(
-        Icons.AutoMirrored.Filled.MenuBook to "Every word",
-        Icons.Filled.GridView to "Every topic",
-        Icons.Filled.School to "Every game",
+    val items: List<Pair<String, String>> = listOf(
+        "iso_literature" to "Every word",
+        "iso_themes" to "Every topic",
+        "iso_level" to "Every game",
     )
     val violet = Palette.violet
     Box(modifier.padding(top = 70.dp).fillMaxWidth().semantics(mergeDescendants = true) {},
@@ -376,12 +377,12 @@ private fun TrialTicket(days: Int, modifier: Modifier = Modifier) {
                     pathEffect = PathEffect.dashPathEffect(floatArrayOf(8.dp.toPx(), 6.dp.toPx())))
             }
             Row(Modifier.fillMaxWidth()) {
-                items.forEach { (icon, title) ->
+                items.forEach { (art, title) ->
                     Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Box(Modifier.size(44.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.18f)),
+                        Box(Modifier.size(52.dp).clip(CircleShape).background(Color.White),
                             contentAlignment = Alignment.Center) {
-                            Icon(icon, null, tint = Color.White, modifier = Modifier.size(22.dp))
+                            FitImage(art, Modifier.size(40.dp))
                         }
                         BasicText(tr(title), style = sans(14, FontWeight.Bold).copy(color = Color.White, textAlign = TextAlign.Center),
                             maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 10.sp, maxFontSize = 14.sp))
@@ -482,12 +483,11 @@ private fun TrialReminderPage(next: () -> Unit) {
                 scaleY = scale
                 alpha = bell.coerceIn(0f, 1f)
             }, contentAlignment = Alignment.Center) {
-                Box(Modifier.matchParentSize().clip(CircleShape).background(Color(0xFFFFE6F2)))
-                Icon(Icons.Filled.Notifications, null, tint = Palette.accentPink, modifier = Modifier.size(124.dp).graphicsLayer {
-                    rotationZ = -12f + (-6f + 20f * ring.value)
+                FitImage("iso_bell", Modifier.matchParentSize().graphicsLayer {
+                    rotationZ = -4f + 12f * ring.value
                     transformOrigin = TransformOrigin(0.5f, 0f)
                 })
-                Box(Modifier.offset(62.dp, (-62).dp).size(46.dp).graphicsLayer {
+                Box(Modifier.offset(66.dp, (-70).dp).size(46.dp).graphicsLayer {
                     val scale = 0.2f + 0.8f * title
                     scaleX = scale
                     scaleY = scale
@@ -550,11 +550,11 @@ private fun TrialTimelinePage(days: Int, main: PlanQuote?, next: () -> Unit) {
                 modifier = Modifier.padding(top = 22.dp).rise(0.05))
             TrialHand(tr("%@ today", main?.zero ?: "0"), 34, Modifier.padding(top = 6.dp).rise(0.15), color = Palette.accentPink)
             Column(Modifier.padding(top = 26.dp)) {
-                TrialStep(1, revealed, Icons.Filled.LockOpen, Palette.brandBlue, Color.White, Palette.brandBlue,
+                TrialStep(1, revealed, "iso_unlock", true,
                     tr("Today"), tr("All of Bovary unlocks: every topic, every game."))
-                TrialStep(2, revealed, Icons.Filled.Notifications, Palette.blueTint, Palette.deepTeal, Palette.line,
+                TrialStep(2, revealed, "iso_bell", true,
                     tr("Day %@ · your reminder", "${maxOf(1, days - 1)}"), tr("The day before it ends, we let you know."))
-                TrialStep(3, revealed, Icons.Filled.Star, Palette.violet, Color.White, null,
+                TrialStep(3, revealed, "iso_star", false,
                     tr("Day %@ · Bovary Premium", "$days"),
                     main?.let { tr("%@ per year. Cancel before then, in two taps.", it.price) }
                         ?: tr("Cancel before then, in two taps."))
@@ -568,22 +568,19 @@ private fun TrialTimelinePage(days: Int, main: PlanQuote?, next: () -> Unit) {
 
 /** One step: a round icon, the line down to the next step, what happens and when. */
 @Composable
-private fun TrialStep(step: Int, revealed: Int, icon: ImageVector, fill: Color, tint: Color, line: Color?,
-                      title: String, text: String) {
+private fun TrialStep(step: Int, revealed: Int, art: String, line: Boolean, title: String, text: String) {
     val shown by animateFloatAsState(if (revealed >= step) 1f else 0f, trialSpring(0.45f, 0.85f), label = "step")
     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).semantics(mergeDescendants = true) {}.graphicsLayer {
         alpha = shown.coerceIn(0f, 1f)
         translationY = 10.dp.toPx() * (1f - shown)
     }, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
         Column(Modifier.fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
-            Box(Modifier.size(46.dp).clip(CircleShape).background(fill), contentAlignment = Alignment.Center) {
-                Icon(icon, null, tint = tint, modifier = Modifier.size(21.dp))
-            }
-            if (line != null) {
-                Box(Modifier.padding(top = 4.dp, bottom = 4.dp).width(4.dp).weight(1f).clip(CircleShape).background(line))
+            FitImage(art, Modifier.size(58.dp))
+            if (line) {
+                Box(Modifier.padding(top = 4.dp, bottom = 4.dp).width(4.dp).weight(1f).clip(CircleShape).background(Palette.line))
             }
         }
-        Column(Modifier.weight(1f).padding(top = 2.dp, bottom = if (line == null) 0.dp else 26.dp),
+        Column(Modifier.weight(1f).padding(top = 8.dp, bottom = if (line) 26.dp else 0.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(title, style = slab(18), color = Palette.ink)
             Text(text, style = sans(15), color = TrialSoftInk, lineHeight = 21.sp)
@@ -768,6 +765,8 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
             Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
                 Column(Modifier.verticalScroll(rememberScrollState())) {
                     if (main != null) {
+                        FitImage("iso_premium", Modifier.align(Alignment.CenterHorizontally).padding(bottom = 14.dp)
+                            .size(200.dp).rise(0.08))
                         OfferHeadline(main.trialDays, main.price, main.monthly,
                             Modifier.padding(horizontal = 8.dp).rise(0.15), periodName = main.periodName)
                     } else if (gaveUp) {

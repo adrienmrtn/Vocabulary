@@ -52,7 +52,9 @@ import androidx.compose.ui.composed
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
@@ -259,9 +261,10 @@ fun FillImage(name: String, modifier: Modifier = Modifier) {
 
 /** A drawing shown whole inside its frame, never cropped: the isometric drawings, which sit on white. */
 @Composable
-fun FitImage(name: String, modifier: Modifier = Modifier) {
+fun FitImage(name: String, modifier: Modifier = Modifier, ground: Color? = null) {
+    // On a tinted ground the white of the drawing takes the ground's colour.
     Image(painterResource(Images.res(name)), contentDescription = null, contentScale = ContentScale.Fit,
-        modifier = modifier)
+        modifier = modifier, colorFilter = ground?.let { ColorFilter.tint(it, BlendMode.Multiply) })
 }
 
 /** A character on a background: the app icon, as drawn in the app. */

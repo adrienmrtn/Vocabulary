@@ -177,8 +177,7 @@ struct Topic: Identifiable, Hashable {
 
     var id: String { slug }
 
-    /// The topic's isometric drawing, on the Topics and Practice tabs. `image`
-    /// stays the older picture, still drawn in the onboarding.
+    /// The topic's isometric drawing, shown everywhere. `image` is the older picture.
     var art: String { "iso_\(slug)" }
 
     /// Kept for subscribers, and the member is not one. The one rule every
