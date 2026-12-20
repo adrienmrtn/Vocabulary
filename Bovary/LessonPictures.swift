@@ -54,6 +54,17 @@ enum LessonPictures {
     }
 
     /// Fetches the pictures of a lesson ahead, so they are there when it is read.
+    /// Fetches pictures ahead of the moment they are shown, so none is waited for.
+    static func warm(_ names: [String]) {
+        let missing = names.filter { ready($0) == nil }
+        guard !missing.isEmpty else { return }
+        Task.detached(priority: .userInitiated) {
+            await withTaskGroup(of: Void.self) { group in
+                for name in missing { group.addTask { _ = await load(name) } }
+            }
+        }
+    }
+
     static func prepare(_ lesson: Lesson) {
         let names = lesson.steps.compactMap(\.asset).filter { ready($0) == nil }
         guard !names.isEmpty else { return }

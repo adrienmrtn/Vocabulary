@@ -289,20 +289,10 @@ struct OnboardingView: View {
     /// The way back and how far along the member is. The bar keeps its place
     /// on every page, so the pages under it never jump.
     private var topBar: some View {
-        HStack(spacing: 8) {
-            Button(action: back) {
-                Image(systemName: "chevron.backward")
-                    .font(.system(size: 18, weight: .semibold))
-                    .foregroundStyle(Color.ink)
-                    .frame(width: 44, height: 44)
-                    .contentShape(Rectangle())
-            }
-            .accessibilityLabel(tr("Back"))
-            OnboardingProgress(fraction: Double(index) / Double(max(steps.count - 1, 1)))
-            // As wide as the chevron, so the bar is centred.
-            Color.clear.frame(width: 44, height: 44)
-        }
-        .padding(.horizontal, 6)
+        // No way back: the onboarding only moves forward.
+        OnboardingProgress(fraction: Double(index) / Double(max(steps.count - 1, 1)))
+            .frame(height: 44)
+            .padding(.horizontal, OnboardingLayout.side)
         .opacity(showsBar ? 1 : 0)
         .disabled(!showsBar)
         .accessibilityHidden(!showsBar)
@@ -884,21 +874,24 @@ private struct AccountPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            Spacer(minLength: 12)
             VStack(spacing: 0) {
-                MascotDisc(pose: "cheer", size: 200)
-                    .padding(.top, 30)
-                Text(tr("Save your progress"))
-                    .font(.slab(27))
-                    .multilineTextAlignment(.center)
-                    .padding(.top, 30)
-                    .rise(0.1)
-                Text(tr("Your words, streak and favorites, safe on all your devices."))
-                    .font(.figtree(16))
-                    .foregroundStyle(Color(hex: 0x4A5257))
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 8)
-                    .rise(0.15)
+                Mascot(size: 150, pose: "cheer")
+                Bubble {
+                    VStack(spacing: 6) {
+                        Text(tr("Save your progress"))
+                            .font(.slab(25))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(tr("Your words, streak and favorites, safe on all your devices."))
+                            .font(.figtree(16))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(.vertical, 6)
+                }
+                .rise(0.1)
             }
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,
@@ -923,7 +916,7 @@ private struct AccountPage: View {
                     next()
                 } label: {
                     Text(tr("Continue without an account"))
-                        .font(.figtree(16, .bold))
+                        .font(.figtree(15, .semibold))
                         .foregroundStyle(Color.muted)
                         .frame(maxWidth: .infinity)
                         .frame(height: 44)
@@ -955,15 +948,15 @@ private struct AccountPage: View {
                     .frame(width: 24, height: 24)
                     .accessibilityHidden(true)
                 Text(tr(title))
-                    .font(.figtree(18, .bold))
+                    .font(.figtree(17, .semibold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
             .frame(height: 56)
-            .background(Capsule().fill(dark ? Color.black : Color.white))
-            .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
+            .background(PillGround(fill: dark ? Color.ink : Color.mist, lip: dark ? Color.black : Color.lip))
+            .padding(.bottom, 3)
             .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
