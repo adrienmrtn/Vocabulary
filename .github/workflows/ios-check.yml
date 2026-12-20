@@ -75,6 +75,8 @@ jobs:
           NAME=lessonmark_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonStep 5
           NAME=lessonbravo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonBravo 1
           NAME=lesson_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen lessonend
+          NAME=lessonremote_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lesson -screenshotLessonID effroi
+          NAME=lessonremoteread_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonID effroi
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
           NAME=trialopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES
           NAME=trialreminder_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialreminder
