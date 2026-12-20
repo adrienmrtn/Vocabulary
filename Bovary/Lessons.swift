@@ -242,6 +242,7 @@ struct LessonPage: View {
                 liked = LessonProgress.isLiked(lesson.id)
             }
         }
+        .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
     private func begin(_ source: String) {
@@ -411,6 +412,7 @@ struct LessonView: View {
                 "seconds": Int(Date().timeIntervalSince(opened))
             ])
         }
+        .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
     private func entrance(_ step: LessonStep) -> AnyTransition {
