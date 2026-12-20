@@ -571,18 +571,24 @@ struct LessonView: View {
                     .foregroundStyle(Color.deepTeal)
             }
             if let text = step.text { prose(text) }
-            Text(step.word ?? "")
-                .font(.slab(46))
-                .foregroundStyle(Color.deepTeal)
-                .lineLimit(1)
-                .minimumScaleFactor(0.5)
-                .padding(.top, 4)
-                .accessibilityAddTraits(.isHeader)
-            if let meta = step.meta {
-                Text(meta)
-                    .font(.figtree(15, .medium))
-                    .foregroundStyle(Color.muted)
+            // The word on a card of its own, in the mist of the blue.
+            VStack(alignment: .leading, spacing: 6) {
+                Text(step.word ?? "")
+                    .font(.slab(42))
+                    .foregroundStyle(Color.blueDark)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                    .accessibilityAddTraits(.isHeader)
+                if let meta = step.meta {
+                    Text(meta)
+                        .font(.figtree(14))
+                        .foregroundStyle(Color.muted)
+                }
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(20)
+            .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.blueTint))
+            .padding(.top, 6)
         }
     }
 
@@ -595,30 +601,28 @@ struct LessonView: View {
 
     private func quoteBlock(_ step: LessonStep) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack(alignment: .top, spacing: 14) {
-                RoundedRectangle(cornerRadius: 2)
-                    .fill(Color.bTeal)
-                    .frame(width: 4)
-                Text(quoteText(step.quote ?? ""))
-                    .lineSpacing(6)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .fixedSize(horizontal: false, vertical: true)
+            Text(quoteText(step.quote ?? ""))
+                .lineSpacing(5)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 20)
+                .padding(.vertical, 18)
+                .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
             if let text = step.text { prose(text) }
         }
     }
 
-    /// A quotation in Roboto Slab; what the lesson is about stands out in deep teal.
+    /// A quotation in a serif italic; what the lesson is about stands out in blue.
     private func quoteText(_ source: String) -> AttributedString {
         var text = LessonText.styled(source, size: 21)
         var marked: [Range<AttributedString.Index>] = []
         for run in text.runs where run.inlinePresentationIntent?.contains(.stronglyEmphasized) == true {
             marked.append(run.range)
         }
-        text.font = Font.slab(21, .medium)
+        text.font = Font.system(size: 22, design: .serif).italic()
         for range in marked {
-            text[range].font = Font.slab(21)
-            text[range].foregroundColor = Color.deepTeal
+            text[range].font = Font.system(size: 22, weight: .semibold, design: .serif).italic()
+            text[range].foregroundColor = Color.blueDark
             text[range].backgroundColor = Color.bMint
         }
         return text
@@ -717,7 +721,7 @@ private struct LessonSplit: View {
     let still: Bool
     @State private var apart = false
 
-    private static let grounds: [Color] = [.bMint, Color(hex: 0xFFE3F1)]
+    private static let grounds: [Color] = [.sunYellow, .cloud]
     private static let inks: [Color] = [.deepTeal, Color(hex: 0x8A1552)]
 
     var body: some View {
