@@ -373,6 +373,8 @@ struct OnboardingPage<Content: View>: View {
     /// Bovary says the title, in a bubble under her. Otherwise the title is
     /// a plain heading on the leading side, as on the question pages.
     var spoken: Bool = false
+    /// The top of the content runs up behind the progress bar (a sky, a picture).
+    var bleed: Bool = false
     let cta: String
     var enabled: Bool = true
     var footnote: String? = nil
@@ -402,8 +404,10 @@ struct OnboardingPage<Content: View>: View {
                 .scrollBounceBehavior(.basedOnSize)
                 .scrollIndicators(.hidden)
                 .scrollDismissesKeyboard(.interactively)
+                .scrollClipDisabled(bleed)
             }
             OnboardingFooter(cta: cta, enabled: enabled, footnote: footnote, action: next)
+                .background(Color.white)
         }
     }
 }

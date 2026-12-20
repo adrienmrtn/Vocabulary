@@ -215,7 +215,9 @@ struct OnboardingView: View {
             VStack(spacing: 0) {
                 // The offer fills the whole screen, so it has no bar above it.
                 if !isOffer {
+                    // Above the page: a sky or a picture may run up behind it.
                     topBar
+                        .zIndex(1)
                 }
                 ZStack {
                     // Built once the launch screen lifts, so the first page makes its entrance in view.
@@ -244,6 +246,12 @@ struct OnboardingView: View {
             }
             startedAt = Date()
             logPage(previous: nil)
+            // The pictures of the wall of words and of the first lessons of the
+            // feed are fetched now, so none is waited for later.
+            for lesson in LearnWordsPage.picks + LessonCatalog.today().prefix(4) {
+                LessonPictures.prepare(lesson)
+                Task { _ = await LessonPictures.load(lesson.cover) }
+            }
         }
         .onChange(of: index) { old, _ in
             logPage(previous: old)
@@ -1060,26 +1068,18 @@ private struct StreakPage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 0) {
-                    ZStack {
-                        Circle().fill(Color(hex: 0xFFE6F2))
-                        Image(systemName: "flame.fill")
-                            .font(.system(size: 116))
-                            .foregroundStyle(phase >= 4 ? Color.accentPink : Color(hex: 0xF5B5D5))
-                            .scaleEffect(phase >= 4 ? 1 : 0.9)
-                        Text(verbatim: "1")
-                            .font(.slab(40, .heavy))
-                            .foregroundStyle(.white)
-                            .offset(y: 26)
-                            .opacity(phase >= 4 ? 1 : 0)
-                    }
-                    .frame(width: 200, height: 200)
-                    .padding(.top, 34)
-                    .reveal(phase >= 1)
+                    FillImage(name: "iso_flame")
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 260)
+                        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+                        .accessibilityHidden(true)
+                        .padding(.top, OnboardingLayout.top)
+                        .reveal(phase >= 1)
                     Text(tr("Create a consistent daily learning routine"))
-                        .font(.slab(26))
+                        .font(.slab(30))
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 30)
+                        .padding(.top, 22)
                         .reveal(phase >= 2)
                     VStack(spacing: 12) {
                         HStack(spacing: 0) {
@@ -1088,9 +1088,9 @@ private struct StreakPage: View {
                                 VStack(spacing: 6) {
                                     Image(systemName: "flame.fill")
                                         .font(.system(size: 17))
-                                        .foregroundStyle(lit ? Color.white : Color(hex: 0xC9CFCE))
+                                        .foregroundStyle(lit ? Color.white : Color.lip)
                                         .frame(width: 38, height: 38)
-                                        .background(Circle().fill(lit ? Color.accentPink : Color(hex: 0xF9F4F2)))
+                                        .background(Circle().fill(lit ? Color.brandBlue : Color.white))
                                         .scaleEffect(lit ? 1.08 : 1)
                                         .animation(.spring(response: 0.4, dampingFraction: 0.45), value: lit)
                                     Text(tr(days[index]))
@@ -1100,13 +1100,15 @@ private struct StreakPage: View {
                                 .frame(maxWidth: .infinity)
                             }
                         }
-                        HandText(text: tr("Build a streak, one day at a time"), size: 24)
+                        Text(tr("Build a streak, one day at a time"))
+                            .font(.figtree(15, .semibold))
+                            .foregroundStyle(Color.blueDark)
                             .multilineTextAlignment(.center)
                     }
                     .padding(.horizontal, 10)
                     .padding(.vertical, 16)
-                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.line, lineWidth: 2))
-                    .padding(.top, 26)
+                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
+                    .padding(.top, 22)
                     .reveal(phase >= 3)
                 }
                 .padding(.horizontal, OnboardingLayout.side)

@@ -188,7 +188,7 @@ struct LessonPage: View {
                 // The picture runs edge to edge under the status bar and ends
                 // on a curve; like and share sit on its lower corner.
                 LessonPicture(name: lesson.cover, fill: true)
-                    .frame(width: proxy.size.width, height: proxy.size.height * 0.44)
+                    .frame(width: proxy.size.width, height: proxy.size.height * 0.5)
                     .clipped()
                     .clipShape(ArcBottom())
                     .accessibilityHidden(true)
@@ -226,7 +226,7 @@ struct LessonPage: View {
                 .buttonStyle(PressStyle())
                 .padding(.horizontal, 24)
                 // The tab bar sits below.
-                .padding(.bottom, 84)
+                .padding(.bottom, 112)
             }
             .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
         }
