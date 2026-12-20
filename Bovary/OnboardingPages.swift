@@ -469,7 +469,7 @@ struct DailyPage: View {
                             .frame(maxWidth: .infinity)
                             .frame(height: 34)
                             .background(Capsule().fill(item == index ? Color.brandBlue
-                                                       : (item < index ? Color.blueTint : Color(hex: 0xF1F4F3))))
+                                                       : (item < index ? Color.blueTint : Color(hex: 0xF9F4F2))))
                     }
                 }
                 .accessibilityHidden(true)
@@ -719,7 +719,7 @@ private struct NotebookPaper: View {
         Canvas { context, size in
             var y: CGFloat = 150
             while y < size.height {
-                context.fill(Path(CGRect(x: 0, y: y, width: size.width, height: 2)), with: .color(Color(hex: 0xDDF1EE)))
+                context.fill(Path(CGRect(x: 0, y: y, width: size.width, height: 2)), with: .color(Color(hex: 0xDCEBFF)))
                 y += 35
             }
             context.fill(Path(CGRect(x: 40, y: 0, width: 2, height: size.height)), with: .color(Color(hex: 0xFFC2DF)))
@@ -998,7 +998,7 @@ private struct HomeScreenArt: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 18)
         .frame(width: 264, height: 364, alignment: .top)
-        .background(LinearGradient(colors: [Color(hex: 0xCFFFF9), Color(hex: 0x8FD9CF)],
+        .background(LinearGradient(colors: [Color(hex: 0xDCEBFF), Color(hex: 0x8FD9CF)],
                                    startPoint: .top, endPoint: .bottom))
         .clipShape(RoundedRectangle(cornerRadius: 34, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 40, style: .continuous)
@@ -1357,10 +1357,10 @@ struct RemindersPage: View {
                 }
             }
             .frame(height: 60)
-            Rectangle().fill(Color(hex: 0xEEF2F1)).frame(height: 1)
+            Rectangle().fill(Color(hex: 0xF9F4F2)).frame(height: 1)
             DatePicker(tr("Start at"), selection: time($startMinutes), displayedComponents: .hourAndMinute)
                 .frame(height: 52)
-            Rectangle().fill(Color(hex: 0xEEF2F1)).frame(height: 1)
+            Rectangle().fill(Color(hex: 0xF9F4F2)).frame(height: 1)
             DatePicker(tr("End at"), selection: time($endMinutes), displayedComponents: .hourAndMinute)
                 .frame(height: 52)
         }
@@ -1466,8 +1466,14 @@ struct ProfilePage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 14) {
+                    FillImage(name: "art_exam")
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 230)
+                        .clipShape(ArcBottom())
+                        .padding(.horizontal, -OnboardingLayout.side)
+                        .padding(.top, -OnboardingLayout.top)
+                        .accessibilityHidden(true)
                     HStack(spacing: 14) {
-                        MascotDisc(pose: "cheer", size: 72)
                         VStack(alignment: .leading, spacing: 4) {
                             HandText(text: name.isEmpty ? tr("Bravo!") : tr("Bravo, %@!", name), size: 34)
                                 .lineLimit(1)
@@ -1613,7 +1619,7 @@ struct ProfilePage: View {
                         levelTag(word.level)
                     }
                     .padding(.vertical, 10)
-                    .overlay(alignment: .top) { Rectangle().fill(Color(hex: 0xEEF2F1)).frame(height: 1) }
+                    .overlay(alignment: .top) { Rectangle().fill(Color(hex: 0xF9F4F2)).frame(height: 1) }
                 }
             }
         }
@@ -1623,7 +1629,7 @@ struct ProfilePage: View {
     /// The word's level on a small tag: mint, violet or pink.
     private func levelTag(_ value: Int) -> some View {
         let look: (name: String, ground: UInt32, ink: UInt32) = switch value {
-        case ...1: ("Beginner", 0xE3FAF7, 0x015559)
+        case ...1: ("Beginner", 0xEAF2FF, 0x015559)
         case 2: ("Intermediate", 0xEFEBFF, 0x7761F4)
         default: ("Advanced", 0xFFE6F2, 0xD6247F)
         }
@@ -1737,7 +1743,7 @@ struct BenefitsPage: View {
                     .padding(.vertical, 8)
                     .frame(minHeight: 62)
                     .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                        .fill(tinted ? Color.blueTint : Color.white))
+                        .fill(tinted ? Color.blueTint : Color.mist))
                     .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
                         .strokeBorder(Color.blueTint, lineWidth: 2))
                     .reveal(shown > start(index))
@@ -1942,7 +1948,7 @@ private struct NovelCover: View {
                                    bottomTrailingRadius: 14, topTrailingRadius: 14)
                 .fill(Color.deepTeal)
                 .overlay(alignment: .leading) {
-                    Rectangle().fill(Color(hex: 0x013F42)).frame(width: 6)
+                    Rectangle().fill(Color(hex: 0x0045B5)).frame(width: 6)
                 }
                 .clipShape(UnevenRoundedRectangle(topLeadingRadius: 6, bottomLeadingRadius: 6,
                                                   bottomTrailingRadius: 14, topTrailingRadius: 14))
@@ -2089,10 +2095,184 @@ struct LanguagePage: View {
             Haptics.select()
             store.choose(language)
         } label: {
-            ChoicePill(text: language.name, emoji: language.flag, fill: on ? Color.blueTint : Color.white,
-                       stroke: on ? Color.brandBlue : Color.line, strokeWidth: on ? 2 : 1.5) {
+            ChoicePill(text: language.name, emoji: language.flag, fill: on ? Color.blueTint : Color.mist,
+                       stroke: on ? Color.brandBlue : Color.clear, strokeWidth: on ? 2 : 1.5) {
                 ChoiceMark(on: on)
             }
         }
+    }
+}
+
+// MARK: - What the member will learn
+
+/// "You'll learn words": a tilted wall of the pictures the lessons open
+/// with, each with its word, fading into the page.
+struct LearnWordsPage: View {
+    let next: () -> Void
+
+    /// The word lessons whose picture ships with the app.
+    private let lessons: [Lesson] = Array(LessonCatalog.all
+        .filter { $0.kind == .word && UIImage(named: $0.cover) != nil }
+        .prefix(9))
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 10) {
+                wall
+                    .frame(height: 400)
+                    .padding(.horizontal, -OnboardingLayout.side)
+                    .padding(.top, -OnboardingLayout.top)
+                    .accessibilityHidden(true)
+                Text(tr("You'll learn words that widen your vocabulary"))
+                    .font(.slab(28))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.1)
+                Text(tr("Every word has its story, told in pictures."))
+                    .font(.figtree(16))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.15)
+            }
+            .frame(maxWidth: .infinity)
+        }
+    }
+
+    private var wall: some View {
+        let heights: [CGFloat] = [170, 150, 190]
+        let shifts: [CGFloat] = [0, -50, 20]
+        return GeometryReader { proxy in
+            HStack(alignment: .top, spacing: 10) {
+                ForEach(0..<3, id: \.self) { column in
+                    VStack(spacing: 10) {
+                        ForEach(0..<3, id: \.self) { row in
+                            let index = column * 3 + row
+                            if index < lessons.count {
+                                tile(lessons[index], height: heights[(index + column) % 3])
+                            }
+                        }
+                    }
+                    .offset(y: shifts[column])
+                }
+            }
+            .frame(width: proxy.size.width + 80)
+            .rotationEffect(.degrees(-8))
+            .offset(x: -40, y: -40)
+        }
+        .overlay(alignment: .bottom) {
+            LinearGradient(colors: [.white.opacity(0), .white], startPoint: .top, endPoint: .bottom)
+                .frame(height: 130)
+        }
+        .clipped()
+    }
+
+    private func tile(_ lesson: Lesson, height: CGFloat) -> some View {
+        FillImage(name: lesson.cover)
+            .frame(maxWidth: .infinity)
+            .frame(height: height)
+            .overlay(alignment: .bottomLeading) {
+                Text(lesson.title)
+                    .font(.figtree(13, .semibold))
+                    .foregroundStyle(Color.ink)
+                    .lineLimit(1)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 4)
+                    .background(Capsule().fill(Color.white))
+                    .padding(8)
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+    }
+}
+
+/// "You'll learn speeches": Martin Luther King in front of a yellow sun on
+/// the blue sky, then two sentences that stayed.
+struct LearnSpeechesPage: View {
+    let next: () -> Void
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 12) {
+                sky
+                    .frame(height: 330)
+                    .padding(.horizontal, -OnboardingLayout.side)
+                    .padding(.top, -OnboardingLayout.top)
+                    .accessibilityHidden(true)
+                TagPill(text: tr("Washington, 28 August 1963"))
+                Text(tr("You'll learn speeches that changed history"))
+                    .font(.slab(26))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.1)
+                quote("cut_lincoln", tr("Government of the people, by the people, for the people."),
+                      "Abraham Lincoln · 1863")
+                    .rise(0.15)
+                quote("cut_flaubert", tr("Human speech is like a cracked kettle… when we long to move the stars."),
+                      "Gustave Flaubert · Madame Bovary, 1857")
+                    .rise(0.2)
+            }
+            .frame(maxWidth: .infinity)
+        }
+    }
+
+    private var sky: some View {
+        GeometryReader { proxy in
+            let width = proxy.size.width
+            ZStack(alignment: .bottom) {
+                Color.skyBlue
+                Capsule().fill(Color.skyLight)
+                    .frame(width: 70, height: 26)
+                    .position(x: 60, y: 44)
+                Circle().fill(Color.sunYellow)
+                    .frame(width: 210, height: 210)
+                    .position(x: width / 2, y: 190)
+                Circle().fill(Color.cloud)
+                    .frame(width: 150, height: 150)
+                    .position(x: 24, y: 330)
+                Circle().fill(Color.cloud)
+                    .frame(width: 130, height: 130)
+                    .position(x: width - 26, y: 336)
+                Image("cut_king")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 290)
+                    .offset(y: 8)
+                Text(verbatim: "« I have a dream. »")
+                    .font(.system(size: 19, design: .serif).italic())
+                    .foregroundStyle(Color.ink)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 10)
+                    .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
+                    .shadow(color: Color.blueDark.opacity(0.25), radius: 9, y: 6)
+                    .rotationEffect(.degrees(4))
+                    .position(x: width - 104, y: 52)
+            }
+        }
+        .clipShape(ArcBottom())
+    }
+
+    private func quote(_ portrait: String, _ text: String, _ caption: String) -> some View {
+        HStack(alignment: .top, spacing: 14) {
+            Image(portrait)
+                .resizable()
+                .scaledToFill()
+                .frame(width: 52, height: 52, alignment: .top)
+                .background(Color.bMint)
+                .clipShape(Circle())
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(verbatim: "« \(text) »")
+                    .font(.system(size: 17, design: .serif).italic())
+                    .foregroundStyle(Color.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(verbatim: caption)
+                    .font(.figtree(13))
+                    .foregroundStyle(Color.muted)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 12)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
     }
 }

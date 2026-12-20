@@ -227,13 +227,13 @@ enum IconOptions {
     ]
 
     static let backgrounds: [(name: String, color: Color)] = [
-        ("Mint", Color(hex: 0xE3FAF7)),
+        ("Mint", Color(hex: 0xEAF2FF)),
         ("Cream", Color(hex: 0xFFF8F4)),
         ("Coral", Color(hex: 0xF54B40)),
         ("Mustard", Color(hex: 0xFAB128)),
         ("Lime", Color(hex: 0xE4F06A)),
         ("Purple", Color(hex: 0x762C89)),
-        ("Teal", Color(hex: 0x1F8A8C)),
+        ("Teal", Color(hex: 0x0061EF)),
         ("Pink", Color(hex: 0xF9A8D4))
     ]
 }

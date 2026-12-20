@@ -21,7 +21,7 @@ enum WidgetSettings {
         ("Mustard", Color(hex: 0xFAB128), Color(hex: 0x1B1A2E)),
         ("Lime", Color(hex: 0xE4F06A), Color(hex: 0x1B1A2E)),
         ("Purple", Color(hex: 0x762C89), .white),
-        ("Teal", Color(hex: 0x1F8A8C), .white),
+        ("Teal", Color(hex: 0x0061EF), .white),
         ("Pink", Color(hex: 0xF9A8D4), Color(hex: 0x1B1A2E))
     ]
 

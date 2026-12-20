@@ -105,9 +105,11 @@ struct OfferView: View {
                     .font(.figtree(14))
                     .foregroundStyle(Color.muted)
                     .padding(.bottom, 14)
+                SecuredLine()
                 ChunkyButton(title: trialDays == nil ? tr("Subscribe") : tr("Try for %@", plan.zeroPrice)) {
                     buy(plan)
                 }
+                .modifier(OfferBand())
             } else {
                 Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
                        mascot: 96)

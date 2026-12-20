@@ -129,22 +129,62 @@ struct ScreenHeader<Trailing: View>: View {
             VStack(alignment: .leading, spacing: 2) {
                 if let eyebrow {
                     Text(eyebrow.uppercased())
-                        .font(.system(size: 12, weight: .bold))
-                        .tracking(1.4)
-                        .foregroundStyle(Color.muted)
+                        .font(.figtree(12, .semibold))
+                        .tracking(1.2)
+                        .foregroundStyle(Color.white.opacity(0.8))
                 }
                 Text(tr(title))
-                    .font(.serif(36))
-                    .foregroundStyle(Color.ink)
+                    .font(.serif(32))
+                    .foregroundStyle(Color.white)
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
             }
             Spacer(minLength: 8)
             trailing()
         }
-        .padding(.top, 8)
-        .padding(.bottom, 4)
+        .padding(.horizontal, ScreenHeader.side)
+        .padding(.top, 14)
+        .padding(.bottom, 62)
+        .frame(maxWidth: .infinity)
+        .background(SkyBackdrop())
+        // The sky runs to the edges of the screen, whatever margins the page has.
+        .padding(.horizontal, -ScreenHeader.side)
+        .padding(.bottom, -8)
         .accessibilityElement(children: .contain)
+    }
+
+    /// The side margin of the tab pages the header sits in.
+    static var side: CGFloat { 20 }
+}
+
+/// The blue sky of a tab header: a paler streak, pink clouds on the lower
+/// corners, and a curve where it meets the page.
+struct SkyBackdrop: View {
+    var body: some View {
+        GeometryReader { proxy in
+            let size = proxy.size
+            ZStack {
+                Color.skyBlue
+                Capsule().fill(Color.skyLight)
+                    .frame(width: 70, height: 26)
+                    .position(x: size.width - 100, y: 26)
+                Circle().fill(Color.cloud)
+                    .frame(width: 120, height: 120)
+                    .position(x: 30, y: size.height + 6)
+                Circle().fill(Color.cloud)
+                    .frame(width: 110, height: 110)
+                    .position(x: size.width - 45, y: size.height + 8)
+                Circle().fill(Color.cloud)
+                    .frame(width: 90, height: 90)
+                    .position(x: size.width + 5, y: size.height - 16)
+            }
+            .clipShape(ArcBottom(rise: 30))
+            // Blue above too, for when the page is pulled down.
+            .background(alignment: .top) {
+                Color.skyBlue.frame(height: 600).offset(y: -598)
+            }
+        }
+        .accessibilityHidden(true)
     }
 }
 
@@ -164,7 +204,7 @@ extension View {
             .safeAreaInset(edge: .top, spacing: 0) {
                 Color.clear
                     .frame(height: 0)
-                    .background(Color.cream)
+                    .background(Color.skyBlue)
             }
     }
 }

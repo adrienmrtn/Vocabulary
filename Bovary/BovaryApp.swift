@@ -294,7 +294,7 @@ struct FloatingTabBar: View {
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                     }
-                    .foregroundStyle(Color.white.opacity(on ? 1 : 0.78))
+                    .foregroundStyle(on ? Color.ink : Color(hex: 0x6B6661))
                     .frame(maxWidth: .infinity)
                     .padding(.top, 9)
                     .padding(.bottom, 4)
@@ -308,11 +308,9 @@ struct FloatingTabBar: View {
         .padding(.horizontal, 6)
         .background(alignment: .top) {
             Rectangle()
-                .fill(.ultraThinMaterial)
-                .environment(\.colorScheme, .dark)
-                .overlay(Color.black.opacity(0.62))
+                .fill(Color.white)
                 .overlay(alignment: .top) {
-                    Rectangle().fill(Color.white.opacity(0.16)).frame(height: 0.5)
+                    Rectangle().fill(Color.line).frame(height: 1)
                 }
                 .ignoresSafeArea(edges: .bottom)
         }

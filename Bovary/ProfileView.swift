@@ -415,7 +415,7 @@ struct IconPicker: View {
                                 .frame(height: 44)
                                 .overlay(
                                     RoundedRectangle(cornerRadius: 12, style: .continuous)
-                                        .stroke(index == safeBackground ? Color.brandBlue : Color.line,
+                                        .stroke(index == safeBackground ? Color.brandBlue : Color.clear,
                                                 lineWidth: index == safeBackground ? 3 : 1.5)
                                 )
                                 .contentShape(Rectangle())
@@ -485,8 +485,8 @@ struct VoiceList: View {
                     voice = option.id
                     Speaker.shared.say(tr("Flaubert searched for the right word."), language: option.id)
                 } label: {
-                    ChoicePill(text: tr(option.name), fill: voice == option.id ? Color.blueTint : Color.white,
-                               stroke: voice == option.id ? Color.brandBlue : Color.line,
+                    ChoicePill(text: tr(option.name), fill: voice == option.id ? Color.blueTint : Color.mist,
+                               stroke: voice == option.id ? Color.brandBlue : Color.clear,
                                strokeWidth: voice == option.id ? 2 : 1.5) {
                         ChoiceMark(on: voice == option.id)
                     }

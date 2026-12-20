@@ -14,39 +14,45 @@ extension Color {
         )
     }
 
-    // The 1.0.2 palette: white pages, teal for what can be done, a deep teal
-    // for the main buttons, mint for soft fills, pink and violet as accents.
-    // The older names are kept so every screen takes the new colours.
-    /// The ground of the pages (white since 1.0.2; it was a cream).
+    // The palette shared with Artura: white pages, a warm ink, one blue for
+    // what can be done, a mist of that blue for soft fills, yellow and pink
+    // as accents. The older names are kept so every screen takes the colours.
     static let cream = Color.white
-    static let ink = Color(hex: 0x212121)
-    /// The brand colour: Bovary's teal.
-    static let brandBlue = Color(hex: 0x209D90)
-    /// The soft fill that goes with the teal: mint.
-    static let blueTint = Color(hex: 0xE3FAF7)
-    static let line = Color(hex: 0xE6ECEB)
-    static let muted = Color(hex: 0x6B737A)
-    static let bTeal = Color(hex: 0x209D90)
-    static let deepTeal = Color(hex: 0x015559)
-    static let bMint = Color(hex: 0xE3FAF7)
+    static let ink = Color(hex: 0x2D2C2B)
+    /// The colour of what can be done.
+    static let brandBlue = Color(hex: 0x0061EF)
+    /// The under-lip of a blue button, and blue text on a mist ground.
+    static let blueDark = Color(hex: 0x0045B5)
+    /// The soft fill that goes with the blue.
+    static let blueTint = Color(hex: 0xEAF2FF)
+    static let line = Color(hex: 0xEFE8E3)
+    /// The under-lip of a card button.
+    static let lip = Color(hex: 0xE4DAD4)
+    static let muted = Color(hex: 0x5C5753)
+    static let bTeal = Color(hex: 0x0061EF)
+    static let deepTeal = Color(hex: 0x0061EF)
+    static let bMint = Color(hex: 0xDCEBFF)
     static let accentPink = Color(hex: 0xFF5BAC)
-    static let violet = Color(hex: 0x7761F4)
-    /// A quiet grey ground for round buttons and capsules.
-    static let mist = Color(hex: 0xF1F5F4)
+    static let violet = Color(hex: 0x0045B5)
+    /// The warm ground of cards, round buttons and capsules.
+    static let mist = Color(hex: 0xF9F4F2)
+    /// The sky of the headers and its clouds.
+    static let skyBlue = Color(hex: 0x0B74E5)
+    static let skyLight = Color(hex: 0x4D9DF2)
+    static let cloud = Color(hex: 0xFFD3E4)
+    static let sunYellow = Color(hex: 0xFFB000)
 }
 
 /// The fonts bundled in `Fonts/`, registered at launch so no Info.plist entry
-/// is needed. Since 1.0.2: Roboto Slab for titles and words, Roboto for the
-/// interface, Caveat Brush for the handwritten notes. Letters a font lacks
-/// (Hebrew, Arabic, Japanese) come from the system font.
+/// is needed. Figtree everywhere, as in Artura; letters it lacks (Cyrillic,
+/// Greek, Hebrew, Arabic, Japanese) come from the system font.
 enum Fonts {
-    static let bold = "RobotoSlab-Bold"
-    static let extraBold = "RobotoSlab-ExtraBold"
-    static let medium = "RobotoSlab-Medium"
-    static let hand = "CaveatBrush-Regular"
+    static let bold = "Figtree-Bold"
+    static let semibold = "Figtree-SemiBold"
+    static let medium = "Figtree-Medium"
+    static let regular = "Figtree-Regular"
 
-    static let files = ["RobotoSlab-Medium", "RobotoSlab-Bold", "RobotoSlab-ExtraBold",
-                        "Roboto-Regular", "Roboto-Medium", "Roboto-Bold", "CaveatBrush-Regular"]
+    static let files = ["Figtree_400Regular", "Figtree_500Medium", "Figtree_600SemiBold", "Figtree_700Bold"]
 
     static func register() {
         for file in files {
@@ -55,52 +61,48 @@ enum Fonts {
         }
     }
 
-    /// The UIKit font for navigation bars, with a system serif fallback.
+    /// The UIKit font for navigation bars.
     static func uiFont(_ size: CGFloat) -> UIFont {
-        if let font = UIFont(name: bold, size: size) {
-            return font
-        }
-        let base = UIFont.systemFont(ofSize: size, weight: .bold)
-        let descriptor = base.fontDescriptor.withDesign(.serif) ?? base.fontDescriptor
-        return UIFont(descriptor: descriptor, size: size)
+        UIFont(name: semibold, size: size) ?? UIFont.systemFont(ofSize: size, weight: .semibold)
     }
 }
 
 extension Font {
-    /// The interface font (Roboto since 1.0.2): explanations, labels, buttons.
-    /// The name stays from the Figtree days, so every screen follows.
+    /// The interface font: explanations, labels, buttons.
     static func figtree(_ size: CGFloat, _ weight: Font.Weight = .regular) -> Font {
         let name: String
         switch weight {
-        case .bold, .heavy, .black, .semibold: name = "Roboto-Bold"
-        case .medium: name = "Roboto-Medium"
-        default: name = "Roboto-Regular"
+        case .bold, .heavy, .black: name = Fonts.bold
+        case .semibold: name = Fonts.semibold
+        case .medium: name = Fonts.medium
+        default: name = Fonts.regular
         }
         return .custom(name, size: size)
     }
 
-    /// Roboto Slab for titles and words. A lighter weight is text to read,
-    /// set in Roboto as on the 1.0.2 designs.
+    /// Titles and words: Figtree semibold. The name stays from the serif
+    /// days, so every screen follows. A lighter weight is text to read.
     static func serif(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
         switch weight {
-        case .heavy, .black: return .custom(Fonts.extraBold, size: size)
-        case .bold, .semibold: return .custom(Fonts.bold, size: size)
-        default: return .custom("Roboto-Regular", size: size)
+        case .heavy, .black: return .custom(Fonts.bold, size: size)
+        case .bold, .semibold: return .custom(Fonts.semibold, size: size)
+        default: return .custom(Fonts.regular, size: size)
         }
     }
 
-    /// Roboto Slab at a weight of its own, for the titles of the 1.0.2 pages.
+    /// The titles of the pages, a little tighter than the slab they replace.
     static func slab(_ size: CGFloat, _ weight: Font.Weight = .bold) -> Font {
         switch weight {
-        case .heavy, .black: return .custom(Fonts.extraBold, size: size)
+        case .heavy, .black: return .custom(Fonts.bold, size: size)
         case .medium, .regular: return .custom(Fonts.medium, size: size)
-        default: return .custom(Fonts.bold, size: size)
+        default: return .custom(Fonts.semibold, size: size)
         }
     }
 
-    /// Caveat Brush: the handwritten notes in the margins of the pages.
+    /// The notes that were handwritten: now quiet Figtree, a little smaller
+    /// so they take the room the brush took.
     static func hand(_ size: CGFloat) -> Font {
-        .custom(Fonts.hand, size: size)
+        .custom(size >= 34 ? Fonts.semibold : Fonts.medium, size: size * 0.78)
     }
 }
 
@@ -182,18 +184,31 @@ struct PrimaryButton: View {
             action()
         } label: {
             Text(tr(title))
-                .font(.figtree(18, .bold))
+                .font(.figtree(17, .semibold))
                 .foregroundStyle(.white)
                 .frame(maxWidth: .infinity)
-                .frame(height: 58)
-                .background(Capsule().fill(Color.deepTeal))
-                .shadow(color: Color.deepTeal.opacity(0.28), radius: 10, y: 6)
+                .frame(height: 56)
+                .background(PillGround())
+                .padding(.bottom, 3)
                 .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
         .opacity(enabled ? 1 : 0.45)
         .animation(.easeOut(duration: 0.2), value: enabled)
         .disabled(!enabled)
+    }
+}
+
+/// The ground of a main button: a pill with a darker lip under it.
+struct PillGround: View {
+    var fill: Color = .brandBlue
+    var lip: Color = .blueDark
+
+    var body: some View {
+        ZStack {
+            Capsule().fill(lip).offset(y: 3)
+            Capsule().fill(fill)
+        }
     }
 }
 
@@ -206,8 +221,8 @@ struct ChoicePill<Trailing: View>: View {
     var hint: String? = nil
     /// An emoji drawn before the text, such as a flag.
     var emoji: String? = nil
-    var fill: Color = .white
-    var stroke: Color = .line
+    var fill: Color = .mist
+    var stroke: Color = .clear
     var strokeWidth: CGFloat = 2
     @ViewBuilder let trailing: () -> Trailing
 
@@ -258,30 +273,19 @@ struct ChoiceMark: View {
     var multiple: Bool = false
 
     var body: some View {
-        Group {
-            if multiple {
-                // A rounded square, filled teal with a white tick once chosen.
-                RoundedRectangle(cornerRadius: 7, style: .continuous)
-                    .fill(on ? Color.brandBlue : Color.clear)
-                    .overlay {
-                        if on {
-                            Image(systemName: "checkmark")
-                                .font(.system(size: 13, weight: .heavy))
-                                .foregroundStyle(.white)
-                        } else {
-                            RoundedRectangle(cornerRadius: 7, style: .continuous)
-                                .strokeBorder(Color(hex: 0xC9CFCE), lineWidth: 2)
-                        }
-                    }
-                    .frame(width: 24, height: 24)
-            } else {
-                // A ring: thick and teal around a white centre once chosen.
-                Circle()
-                    .strokeBorder(on ? Color.brandBlue : Color(hex: 0xC9CFCE), lineWidth: on ? 7 : 2)
-                    .background(Circle().fill(Color.white))
-                    .frame(width: 22, height: 22)
+        // A disc (a rounded square for several answers), filled blue with a
+        // white tick once chosen.
+        let shape = RoundedRectangle(cornerRadius: multiple ? 8 : 13, style: .continuous)
+        return shape
+            .fill(on ? Color.brandBlue : Color.white)
+            .overlay(shape.strokeBorder(on ? Color.brandBlue : Color.lip, lineWidth: 2))
+            .overlay {
+                if on {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: 12, weight: .heavy))
+                        .foregroundStyle(.white)
+                }
             }
-        }
         .frame(width: 26, height: 26)
         .animation(.spring(response: 0.25, dampingFraction: 0.75), value: on)
     }
@@ -304,12 +308,8 @@ struct CardStyle: ViewModifier {
 
     func body(content: Content) -> some View {
         content
-            .background(Color.white)
+            .background(Color.mist)
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
-            .overlay(
-                RoundedRectangle(cornerRadius: radius, style: .continuous)
-                    .strokeBorder(Color.line, lineWidth: 2)
-            )
     }
 }
 
@@ -331,10 +331,10 @@ struct IconDisc: View {
 
 /// The app's accents, shared by counters, tiers and medals.
 extension Color {
-    static let coral = Color(hex: 0xF04E37)
+    static let coral = Color(hex: 0xFF6800)
     static let lagoon = Color(hex: 0x2BB3A3)
     static let sky = Color(hex: 0x4FA3D9)
-    static let amber = Color(hex: 0xF5A623)
+    static let amber = Color(hex: 0xFFB000)
     static let plum = Color(hex: 0x7B3F98)
 }
 
@@ -364,7 +364,19 @@ struct FitImage: View {
         Image(name)
             .resizable()
             .scaledToFit()
+            .clipShape(SoftSquare())
             .accessibilityHidden(true)
+    }
+}
+
+/// A rounded rectangle whose corners follow its size: the frame of the
+/// grainy illustrations, whatever size they are drawn at.
+struct SoftSquare: Shape {
+    var fraction: CGFloat = 0.22
+
+    func path(in rect: CGRect) -> Path {
+        let radius = min(rect.width, rect.height) * fraction
+        return RoundedRectangle(cornerRadius: radius, style: .continuous).path(in: rect)
     }
 }
 
