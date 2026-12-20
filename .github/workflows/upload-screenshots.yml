@@ -1,6 +1,6 @@
 name: App Store screenshots
 
-# Started by hand from the Actions tab. It draws the nine screenshots of every
+# Started by hand from the Actions tab. It draws the seven screenshots of every
 # language the app teaches, keeps them as a downloadable artifact and, unless
 # "upload" is unticked, replaces the screenshots of the chosen version in App
 # Store Connect, making that version if it is not there yet. Nothing is
@@ -34,7 +34,7 @@ jobs:
           npx playwright install chromium
       - name: Draw the screenshots
         run: |
-          python3 marketing/screenshots/build.py
+          python3 marketing/screenshots/store.py
           node marketing/screenshots/render.js
       - uses: actions/upload-artifact@v4
         with:

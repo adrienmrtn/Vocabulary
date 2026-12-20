@@ -34,7 +34,7 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Draw the pictures
         run: |
-          python3 marketing/creative/build.py
+          python3 marketing/creative/store.py
           node marketing/creative/render.js
       - uses: actions/upload-artifact@v4
         with:
