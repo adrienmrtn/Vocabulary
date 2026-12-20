@@ -503,11 +503,8 @@ struct LeagueView: View {
 struct LeagueRules: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Image("league_hero")
-                .resizable()
-                .scaledToFill()
-                .frame(width: 72, height: 72)
-                .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+            FitImage(name: "iso_podium")
+                .frame(width: 96, height: 96)
             Text(tr("How to climb"))
                 .font(.serif(28))
             rule("text.book.closed.fill", tr("Each word you read: 10 points"))
@@ -543,12 +540,8 @@ struct LeagueOutcomeView: View {
     var body: some View {
         VStack(spacing: 18) {
             Spacer()
-            Image(promoted ? "result" : (demoted ? "onb_habit" : "league_hero"))
-                .resizable()
-                .scaledToFill()
-                .frame(width: 200, height: 200)
-                .clipShape(RoundedRectangle(cornerRadius: 36, style: .continuous))
-                .shadow(color: Color.ink.opacity(0.12), radius: 18, y: 10)
+            FitImage(name: promoted ? "iso_trophy" : (demoted ? "iso_history" : "iso_podium"))
+                .frame(width: 210, height: 210)
                 .scaleEffect(shown ? 1 : 0.7)
                 .opacity(shown ? 1 : 0)
             Text(promoted ? tr("You climbed!") : (demoted ? tr("A quieter week") : tr("You held your place")))

@@ -194,8 +194,8 @@ struct TrialGiftPage: View {
 
     @State private var shown = false
 
-    private let items: [(symbol: String, title: String)] = [
-        ("text.book.closed", "Every word"), ("square.grid.2x2", "Every topic"), ("graduationcap", "Every game")
+    private let items: [(art: String, title: String)] = [
+        ("iso_literature", "Every word"), ("iso_themes", "Every topic"), ("iso_level", "Every game")
     ]
 
     var body: some View {
@@ -258,10 +258,10 @@ struct TrialGiftPage: View {
             HStack {
                 ForEach(items.indices, id: \.self) { index in
                     VStack(spacing: 6) {
-                        Image(systemName: items[index].symbol)
-                            .font(.system(size: 20, weight: .semibold))
-                            .frame(width: 44, height: 44)
-                            .background(Circle().fill(Color.white.opacity(0.18)))
+                        FitImage(name: items[index].art)
+                            .frame(width: 40, height: 40)
+                            .frame(width: 52, height: 52)
+                            .background(Circle().fill(Color.white))
                         Text(tr(items[index].title))
                             .font(.figtree(14, .bold))
                             .lineLimit(1)
@@ -346,18 +346,15 @@ struct TrialReminderPage: View {
             ScrollView {
                 VStack(spacing: 0) {
                     ZStack {
-                        Circle().fill(Color(hex: 0xFFE6F2))
-                        Image(systemName: "bell.fill")
-                            .font(.system(size: 104))
-                            .foregroundStyle(Color.accentPink)
-                            .rotationEffect(.degrees(-12 + (ring ? 14 : -6)), anchor: .top)
+                        FitImage(name: "iso_bell")
+                            .rotationEffect(.degrees(ring ? 8 : -4), anchor: .top)
                         Text(verbatim: "1")
                             .font(.slab(22, .heavy))
                             .foregroundStyle(.white)
                             .frame(width: 46, height: 46)
                             .background(Circle().fill(Color.brandBlue))
                             .overlay(Circle().strokeBorder(Color.white, lineWidth: 4))
-                            .offset(x: 62, y: -62)
+                            .offset(x: 66, y: -70)
                             .scaleEffect(stage >= 2 ? 1 : 0.2)
                             .opacity(stage >= 2 ? 1 : 0)
                     }
@@ -467,13 +464,13 @@ struct TrialTimelinePage: View {
                 .rise(0.15)
 
             VStack(alignment: .leading, spacing: 0) {
-                row(1, icon: "lock.open.fill", fill: Color.brandBlue, tint: .white, line: Color.brandBlue,
+                row(1, art: "iso_unlock", line: true,
                     title: tr("Today"),
                     text: tr("All of Bovary unlocks: every topic, every game."))
-                row(2, icon: "bell.fill", fill: Color.blueTint, tint: Color.deepTeal, line: Color.line,
+                row(2, art: "iso_bell", line: true,
                     title: tr("Day %@ · your reminder", "\(max(1, days - 1))"),
                     text: tr("The day before it ends, we let you know."))
-                row(3, icon: "star.fill", fill: Color.violet, tint: .white, line: nil,
+                row(3, art: "iso_star", line: false,
                     title: tr("Day %@ · Bovary Premium", "\(days)"),
                     text: main.map { tr("%@ per year. Cancel before then, in two taps.", $0.price) }
                         ?? tr("Cancel before then, in two taps."))
@@ -510,21 +507,17 @@ struct TrialTimelinePage: View {
         }
     }
 
-    private func row(_ step: Int, icon: String, fill: Color, tint: Color, line: Color?,
-                     title: String, text: String) -> some View {
+    private func row(_ step: Int, art: String, line: Bool, title: String, text: String) -> some View {
         HStack(alignment: .top, spacing: 16) {
-            Image(systemName: icon)
-                .font(.system(size: 19, weight: .semibold))
-                .foregroundStyle(tint)
-                .frame(width: 46, height: 46)
-                .background(Circle().fill(fill))
+            FitImage(name: art)
+                .frame(width: 58, height: 58)
                 .frame(maxHeight: .infinity, alignment: .top)
                 .background(alignment: .top) {
-                    if let line {
+                    if line {
                         Capsule()
-                            .fill(line)
+                            .fill(Color.line)
                             .frame(width: 4)
-                            .padding(.top, 50)
+                            .padding(.top, 62)
                             .padding(.bottom, 4)
                     }
                 }
@@ -538,8 +531,8 @@ struct TrialTimelinePage: View {
                     .lineSpacing(3)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            .padding(.top, 2)
-            .padding(.bottom, line == nil ? 0 : 26)
+            .padding(.top, 8)
+            .padding(.bottom, line ? 26 : 0)
         }
         .fixedSize(horizontal: false, vertical: true)
         .opacity(revealed >= step ? 1 : 0)
@@ -636,6 +629,10 @@ struct TrialPaywall: View {
             Spacer(minLength: 12)
 
             if let main {
+                FitImage(name: "iso_premium")
+                    .frame(maxWidth: 210, maxHeight: 210)
+                    .padding(.bottom, 14)
+                    .rise(0.08)
                 OfferHeadline(days: main.trialDays, price: main.price,
                               monthly: main.monthly, periodName: main.periodName)
                     .padding(.horizontal, 8)

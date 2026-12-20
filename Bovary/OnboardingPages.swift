@@ -1576,9 +1576,9 @@ struct ProfilePage: View {
             CenteredWordFlow(spacing: 8, lineSpacing: 8, leading: true) {
                 ForEach(topics, id: \.self) { topic in
                     HStack(spacing: 8) {
-                        FillImage(name: Topic.all.first { $0.name == topic }?.image ?? "tile_topics")
+                        FitImage(name: Topic.all.first { $0.name == topic }?.art ?? "iso_society")
+                            .colorMultiply(Color.blueTint)
                             .frame(width: 28, height: 28)
-                            .clipShape(Circle())
                         Text(tr(topic))
                             .font(.figtree(14, .medium))
                             .foregroundStyle(Color.deepTeal)
