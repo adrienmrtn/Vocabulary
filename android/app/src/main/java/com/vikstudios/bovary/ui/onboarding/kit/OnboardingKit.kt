@@ -29,6 +29,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -38,7 +39,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Outline
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
@@ -51,13 +56,16 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.Bubble
+import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.rise
@@ -158,9 +166,9 @@ fun PageHeader(
         verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             if (accent != null) {
-                HandText(accent, Modifier.offset(y = 4.dp), size = 30)
+                TagPill(accent)
             }
-            Text(title, style = slab(27).copy(lineHeight = 34.sp), color = Palette.ink)
+            Text(title, style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink)
             if (subtitle != null) {
                 Text(subtitle, style = sans(16).copy(lineHeight = 22.sp), color = Slate)
             }
@@ -220,23 +228,62 @@ fun OnboardingPage(
 }
 
 /**
- * A page where Bovary only talks: her name on top, Bovary in a mint disc, a
- * handwritten word, then the title and a quieter line. Texts already translated.
+ * A page where Bovary only talks: Bovary, and under her a bubble with a
+ * yellow pill, the title and a quieter line. Texts already translated.
  */
 @Composable
 fun MessagePage(pose: String, accent: String, title: String, subtitle: String, cta: String, next: () -> Unit) {
-    OnboardingPage(cta = cta, next = next) {
-        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            Mascot(150.dp, pose, Modifier.padding(top = 40.dp))
-            Bubble(Modifier.padding(top = 4.dp).rise(0.08)) {
-                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    OnboardingPage(cta = cta, next = next, centered = true) {
+        Column(Modifier.fillMaxWidth().padding(bottom = 40.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Mascot(150.dp, pose)
+            Bubble(Modifier.rise(0.1)) {
+                Column(Modifier.padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     TagPill(accent)
-                    Text(title, style = slab(23).copy(lineHeight = 28.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                    Text(title, style = slab(24).copy(lineHeight = 30.sp), color = Palette.ink, textAlign = TextAlign.Center,
                         modifier = Modifier.semantics { heading() })
-                    Text(subtitle, style = sans(15).copy(lineHeight = 21.sp), color = Slate, textAlign = TextAlign.Center)
+                    Text(subtitle, style = sans(16).copy(lineHeight = 23.sp), color = Slate, textAlign = TextAlign.Center)
                 }
             }
         }
+    }
+}
+
+/**
+ * A page that tells one thing with a picture: the illustration in a rounded
+ * frame, a yellow pill, the title and a quieter line. Texts already translated.
+ */
+@Composable
+fun StoryPage(art: String, title: String, next: () -> Unit, tag: String? = null, subtitle: String? = null,
+    cta: String = "Continue") {
+    OnboardingPage(cta = cta, next = next) {
+        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            FillImage(art, Modifier.padding(bottom = 8.dp).fillMaxWidth().height(320.dp)
+                .clip(RoundedCornerShape(28.dp)).clearAndSetSemantics {})
+            if (tag != null) TagPill(tag)
+            Text(title, style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                modifier = Modifier.rise(0.08).semantics { heading() })
+            if (subtitle != null) {
+                Text(subtitle, style = sans(17).copy(lineHeight = 24.sp), color = Slate, textAlign = TextAlign.Center,
+                    modifier = Modifier.rise(0.12))
+            }
+        }
+    }
+}
+
+/** The curve under a picture that runs edge to edge at the top of a page (`ArcBottom` on iOS). */
+class ArcBottom(private val rise: Dp = 44.dp) : Shape {
+    override fun createOutline(size: Size, layoutDirection: LayoutDirection, density: Density): Outline {
+        val path = Path()
+        with(density) {
+            path.moveTo(0f, 0f)
+            path.lineTo(size.width, 0f)
+            path.lineTo(size.width, size.height - 10.dp.toPx())
+            path.quadraticTo(size.width / 2f, size.height - rise.toPx() * 1.6f, 0f, size.height)
+            path.close()
+        }
+        return Outline.Generic(path)
     }
 }
 

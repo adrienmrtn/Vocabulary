@@ -93,6 +93,7 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.feed.ExpressionStoryView
 import com.vikstudios.bovary.ui.feed.FitText
+import com.vikstudios.bovary.ui.lessons.LessonView
 import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.ui.screens.AddWordSheet
 import com.vikstudios.bovary.ui.screens.FeedSheet
@@ -304,6 +305,7 @@ private fun SheetContent(sheet: Sheet) {
         Sheet.FeedOptions -> FeedSheet()
         Sheet.AddWord -> AddWordSheet()
         is Sheet.ExpressionStory -> ExpressionStoryView(sheet.idiom) { Nav.dismiss(sheet) }
+        is Sheet.LessonReader -> LessonView(sheet.lesson) { Nav.dismiss(sheet) }
     }
 }
 

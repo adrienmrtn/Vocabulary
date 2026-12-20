@@ -261,9 +261,12 @@ private fun MainPage(
         if (plan != null) {
             Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center,
                 modifier = Modifier.fillMaxWidth().padding(bottom = 14.dp))
-            ChunkyButton(if (trialDays == null) tr("Subscribe") else tr("Try for %@", plan.zeroPrice)) { onBuy(plan) }
+            SecuredLine()
+            OfferBand {
+                ChunkyButton(if (trialDays == null) tr("Subscribe") else tr("Try for %@", plan.zeroPrice)) { onBuy(plan) }
+            }
         } else {
-            ChunkyButton(tr("Continue"), onClick = onContinue)
+            OfferBand { ChunkyButton(tr("Continue"), onClick = onContinue) }
         }
         OfferFooter(onRestore)
     }

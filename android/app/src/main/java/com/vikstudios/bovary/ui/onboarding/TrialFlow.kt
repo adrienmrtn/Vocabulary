@@ -117,7 +117,9 @@ import com.vikstudios.bovary.billing.OfferCloseButton
 import com.vikstudios.bovary.billing.OfferFooter
 import com.vikstudios.bovary.billing.OfferHeadline
 import com.vikstudios.bovary.billing.OfferView
+import com.vikstudios.bovary.billing.OfferBand
 import com.vikstudios.bovary.billing.PlanQuote
+import com.vikstudios.bovary.billing.SecuredLine
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.billing.WelcomeDiscount
 import com.vikstudios.bovary.data.Settings
@@ -125,6 +127,7 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.PrimaryButton
@@ -132,6 +135,7 @@ import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.hand
+import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.delay
@@ -307,11 +311,11 @@ private val TrialNotchedTicket = object : Shape {
     }
 }
 
-/** The free trial as a violet ticket, with Bovary jumping out of it and confetti all around. */
+/** The free trial: the gift, then the offer on a mist card. */
 @Composable
 private fun TrialGiftPage(days: Int, next: () -> Unit) {
     var shown by remember { mutableStateOf(false) }
-    val level by animateFloatAsState(if (shown) 1f else 0f, trialSpring(0.6f, 0.62f), label = "ticket")
+    val level by animateFloatAsState(if (shown) 1f else 0f, trialSpring(0.6f, 0.62f), label = "gift")
     LaunchedEffect(Unit) {
         Analytics.track("trial_gift_opened")
         launch {
@@ -323,74 +327,65 @@ private fun TrialGiftPage(days: Int, next: () -> Unit) {
         delay(450)
         Haptics.success()
     }
-    Box(Modifier.fillMaxSize()) {
-        TrialConfetti(Modifier.matchParentSize())
-        Column(Modifier.fillMaxSize().padding(horizontal = OnboardingLayout.side).padding(bottom = 4.dp),
-            horizontalAlignment = Alignment.CenterHorizontally) {
-            TrialHand(tr("I have a surprise for you."), 30, Modifier.fillMaxWidth().padding(top = 20.dp).rise(0.05),
-                align = TextAlign.Center)
-            Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
-            TrialTicket(days, Modifier.graphicsLayer {
-                val scale = 0.6f + 0.4f * level
-                scaleX = scale
-                scaleY = scale
-                alpha = level.coerceIn(0f, 1f)
-                rotationZ = -8f * (1f - level)
-            })
-            Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
-            PrimaryButton("Continue", haptic = false, onClick = next)
-            Box(Modifier.height(40.dp), contentAlignment = Alignment.Center) {
-                Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center)
-            }
+    Column(Modifier.fillMaxSize().padding(horizontal = OnboardingLayout.side).padding(bottom = 4.dp),
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        TagPill(tr("I have a surprise for you."), Modifier.padding(top = 20.dp).rise(0.05))
+        Spacer(Modifier.weight(1f).heightIn(min = 8.dp))
+        FitImage("art_gift", Modifier.size(210.dp).clearAndSetSemantics {}.graphicsLayer {
+            val scale = 0.6f + 0.4f * level
+            scaleX = scale
+            scaleY = scale
+            alpha = level.coerceIn(0f, 1f)
+        })
+        TrialTicket(days, Modifier.offset(y = (-10).dp).graphicsLayer {
+            alpha = level.coerceIn(0f, 1f)
+            translationY = 14.dp.toPx() * (1f - level)
+        })
+        Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
+        PrimaryButton("Continue", haptic = false, onClick = next)
+        Box(Modifier.height(40.dp), contentAlignment = Alignment.Center) {
+            Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center)
         }
     }
 }
 
+/** The offer on a mist card: the days, a line, then what opens. */
 @Composable
 private fun TrialTicket(days: Int, modifier: Modifier = Modifier) {
     val items: List<Pair<String, String>> = listOf(
         "iso_literature" to "Every word",
-        "iso_themes" to "Every topic",
-        "iso_level" to "Every game",
+        "iso_collections" to "Every topic",
+        "iso_shuffle" to "Every game",
     )
-    val violet = Palette.violet
-    Box(modifier.padding(top = 70.dp).fillMaxWidth().semantics(mergeDescendants = true) {},
-        contentAlignment = Alignment.TopCenter) {
-        Column(
-            Modifier
-                .fillMaxWidth()
-                .shadow(15.dp, TrialNotchedTicket, ambientColor = violet.copy(alpha = 0.35f), spotColor = violet.copy(alpha = 0.35f))
-                .background(violet, TrialNotchedTicket)
-                .padding(start = 24.dp, end = 24.dp, top = 70.dp, bottom = 22.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Text(tr("BOVARY PREMIUM"), style = sans(12, FontWeight.Bold).copy(letterSpacing = 1.sp),
-                color = Color.White.copy(alpha = 0.85f))
-            BasicText(tr("%@ days free", "$days"), style = hand(62).copy(color = Color.White, textAlign = TextAlign.Center),
-                maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 31.sp, maxFontSize = 62.sp),
-                modifier = Modifier.fillMaxWidth())
-            Text(tr("Before you start, all of Bovary is on us."), style = sans(16), color = Color.White.copy(alpha = 0.9f),
-                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp))
-            Canvas(Modifier.fillMaxWidth().padding(vertical = 18.dp).height(2.dp)) {
-                drawLine(Color.White.copy(alpha = 0.5f), Offset(0f, size.height / 2), Offset(size.width, size.height / 2),
-                    strokeWidth = 2.dp.toPx(),
-                    pathEffect = PathEffect.dashPathEffect(floatArrayOf(8.dp.toPx(), 6.dp.toPx())))
-            }
-            Row(Modifier.fillMaxWidth()) {
-                items.forEach { (art, title) ->
-                    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Box(Modifier.size(52.dp).clip(CircleShape).background(Color.White),
-                            contentAlignment = Alignment.Center) {
-                            FitImage(art, Modifier.size(40.dp))
-                        }
-                        BasicText(tr(title), style = sans(14, FontWeight.Bold).copy(color = Color.White, textAlign = TextAlign.Center),
-                            maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 10.sp, maxFontSize = 14.sp))
-                    }
+    Column(
+        modifier.fillMaxWidth().semantics(mergeDescendants = true) {}
+            .background(Palette.mist, RoundedCornerShape(24.dp))
+            .padding(horizontal = 18.dp, vertical = 22.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Text(tr("BOVARY PREMIUM"), style = sans(13, FontWeight.SemiBold).copy(letterSpacing = 1.sp), color = Palette.blueDark)
+        BasicText(tr("%@ days free", "$days"),
+            style = sans(40, FontWeight.Bold).copy(color = Palette.brandBlue, textAlign = TextAlign.Center),
+            maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 20.sp, maxFontSize = 40.sp),
+            modifier = Modifier.fillMaxWidth())
+        Text(tr("Before you start, all of Bovary is on us."), style = sans(16), color = Palette.muted,
+            textAlign = TextAlign.Center)
+        Canvas(Modifier.fillMaxWidth().padding(vertical = 8.dp).height(2.dp)) {
+            drawLine(Color(0xFFA9CBF7), Offset(0f, size.height / 2), Offset(size.width, size.height / 2),
+                strokeWidth = 2.dp.toPx(),
+                pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx())))
+        }
+        Row(Modifier.fillMaxWidth()) {
+            items.forEach { (art, title) ->
+                Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    FitImage(art, Modifier.size(52.dp))
+                    BasicText(tr(title), style = sans(13, FontWeight.SemiBold).copy(color = Palette.ink, textAlign = TextAlign.Center),
+                        maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 13.sp))
                 }
             }
         }
-        TrialMascot(112.dp, "cheer", Modifier.offset(y = (-76).dp))
     }
 }
 
@@ -431,7 +426,6 @@ private fun TrialReminderPage(next: () -> Unit) {
     // 0: nothing, 1: the bell, 2: the title, 3: the notification, 4: the button.
     var stage by remember { mutableIntStateOf(0) }
     var asking by remember { mutableStateOf(false) }
-    val ring = remember { Animatable(0f) }
     val bell by animateFloatAsState(if (stage >= 1) 1f else 0f, trialSpring(0.55f, 0.7f), label = "bell")
     val title by animateFloatAsState(if (stage >= 2) 1f else 0f, trialSpring(0.55f, 0.75f), label = "title")
     val note by animateFloatAsState(if (stage >= 3) 1f else 0f, trialSpring(0.55f, 0.75f), label = "note")
@@ -441,8 +435,6 @@ private fun TrialReminderPage(next: () -> Unit) {
         stage = 1
         delay(500)
         Haptics.tap()
-        // Seven swings of the bell, ending tilted the other way.
-        launch { repeat(7) { swing -> ring.animateTo(if (swing % 2 == 0) 1f else 0f, tween(160)) } }
         delay(1_000)
         stage = 2
         Haptics.page()
@@ -477,40 +469,25 @@ private fun TrialReminderPage(next: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(top = 12.dp, bottom = OnboardingLayout.bottom)) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
             .padding(horizontal = OnboardingLayout.side), horizontalAlignment = Alignment.CenterHorizontally) {
-            Box(Modifier.padding(top = 22.dp).size(220.dp).clearAndSetSemantics {}.graphicsLayer {
-                val scale = 0.7f + 0.3f * bell
-                scaleX = scale
-                scaleY = scale
-                alpha = bell.coerceIn(0f, 1f)
-            }, contentAlignment = Alignment.Center) {
-                FitImage("iso_bell", Modifier.matchParentSize().graphicsLayer {
-                    rotationZ = -4f + 12f * ring.value
-                    transformOrigin = TransformOrigin(0.5f, 0f)
-                })
-                Box(Modifier.offset(66.dp, (-70).dp).size(46.dp).graphicsLayer {
-                    val scale = 0.2f + 0.8f * title
+            FillImage("iso_reminders", Modifier.padding(top = 10.dp).fillMaxWidth().height(250.dp)
+                .clearAndSetSemantics {}.graphicsLayer {
+                    val scale = 0.9f + 0.1f * bell
                     scaleX = scale
                     scaleY = scale
-                    alpha = title.coerceIn(0f, 1f)
-                }.clip(CircleShape).background(Palette.brandBlue).border(4.dp, Color.White, CircleShape),
-                    contentAlignment = Alignment.Center) {
-                    Text("1", style = slab(22, FontWeight.ExtraBold), color = Color.White)
-                }
-            }
-            Text(tr("We'll remind you 1 day before your free trial ends"), style = slab(27), color = Palette.ink,
-                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 28.dp).graphicsLayer {
+                    alpha = bell.coerceIn(0f, 1f)
+                }.clip(RoundedCornerShape(28.dp)))
+            Text(tr("We'll remind you 1 day before your free trial ends"), style = slab(28), color = Palette.ink,
+                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 20.dp).graphicsLayer {
                     alpha = title.coerceIn(0f, 1f)
                     translationY = 12.dp.toPx() * (1f - title)
                 })
-            TrialNotificationPreview(large = true, Modifier.padding(top = 22.dp).graphicsLayer {
+            Box(Modifier.padding(top = 18.dp).graphicsLayer {
                 alpha = note.coerceIn(0f, 1f)
                 translationY = -18.dp.toPx() * (1f - note)
-            })
-            Row(Modifier.padding(top = 18.dp).graphicsLayer { alpha = note.coerceIn(0f, 1f) },
-                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                TrialMascot(40.dp, "zen")
-                TrialHand(tr("No bad surprises."), 30)
+            }.background(Palette.mist, RoundedCornerShape(20.dp)).padding(12.dp)) {
+                TrialNotificationPreview(large = true)
             }
+            TagPill(tr("No bad surprises."), Modifier.padding(top = 16.dp).graphicsLayer { alpha = note.coerceIn(0f, 1f) })
         }
         // The button comes once the animation is over.
         PrimaryButton("Continue", Modifier.padding(horizontal = OnboardingLayout.side).padding(top = 8.dp)
@@ -543,16 +520,18 @@ private fun TrialTimelinePage(days: Int, main: PlanQuote?, next: () -> Unit) {
         delay(1_400)
         done = true
     }
-    Column(Modifier.fillMaxSize().padding(horizontal = OnboardingLayout.side + 4.dp)
+    Column(Modifier.fillMaxSize().padding(horizontal = OnboardingLayout.side)
         .padding(top = 12.dp, bottom = OnboardingLayout.bottom)) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())) {
-            Text(tr("How your free trial works"), style = slab(27), color = Palette.ink,
+            Text(tr("How your free trial works"), style = slab(30), color = Palette.ink,
                 modifier = Modifier.padding(top = 22.dp).rise(0.05))
-            TrialHand(tr("%@ today", main?.zero ?: "0"), 34, Modifier.padding(top = 6.dp).rise(0.15), color = Palette.accentPink)
+            Text(tr("%@ today", main?.zero ?: "0"), style = sans(22, FontWeight.Bold), color = Palette.brandBlue,
+                modifier = Modifier.padding(top = 14.dp).rise(0.15).background(Palette.mist, RoundedCornerShape(8.dp))
+                    .padding(horizontal = 10.dp, vertical = 4.dp))
             Column(Modifier.padding(top = 26.dp)) {
-                TrialStep(1, revealed, "iso_unlock", true,
+                TrialStep(1, revealed, "art_premium", true,
                     tr("Today"), tr("All of Bovary unlocks: every topic, every game."))
-                TrialStep(2, revealed, "iso_bell", true,
+                TrialStep(2, revealed, "iso_reminders", true,
                     tr("Day %@ · your reminder", "${maxOf(1, days - 1)}"), tr("The day before it ends, we let you know."))
                 TrialStep(3, revealed, "iso_star", false,
                     tr("Day %@ · Bovary Premium", "$days"),
@@ -575,15 +554,15 @@ private fun TrialStep(step: Int, revealed: Int, art: String, line: Boolean, titl
         translationY = 10.dp.toPx() * (1f - shown)
     }, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
         Column(Modifier.fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
-            FitImage(art, Modifier.size(58.dp))
+            FitImage(art, Modifier.size(52.dp))
             if (line) {
-                Box(Modifier.padding(top = 4.dp, bottom = 4.dp).width(4.dp).weight(1f).clip(CircleShape).background(Palette.line))
+                Box(Modifier.padding(top = 4.dp, bottom = 4.dp).width(3.dp).weight(1f).clip(CircleShape).background(Palette.mist))
             }
         }
-        Column(Modifier.weight(1f).padding(top = 8.dp, bottom = if (line) 26.dp else 0.dp),
+        Column(Modifier.weight(1f).padding(top = 2.dp, bottom = if (line) 22.dp else 0.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(title, style = slab(18), color = Palette.ink)
-            Text(text, style = sans(15), color = TrialSoftInk, lineHeight = 21.sp)
+            Text(title, style = sans(18, FontWeight.Bold), color = Palette.ink)
+            Text(text, style = sans(15), color = Palette.muted, lineHeight = 21.sp)
         }
     }
 }
@@ -777,9 +756,12 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
                 }
             }
             // One plan only: the button buys the yearly plan of the offer, with its free days.
-            ChunkyButton(main?.let { if (it.trialDays != null) tr("Try for %@", it.zero) else tr("Subscribe") }
-                ?: tr("Continue")) {
-                if (main != null) buy(main, "main") else onFinish()
+            SecuredLine()
+            OfferBand {
+                ChunkyButton(main?.let { if (it.trialDays != null) tr("Try for %@", it.zero) else tr("Subscribe") }
+                    ?: tr("Continue")) {
+                    if (main != null) buy(main, "main") else onFinish()
+                }
             }
             OfferFooter(onRestore = ::restore)
         }

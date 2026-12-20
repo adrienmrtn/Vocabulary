@@ -202,6 +202,14 @@ object Speaker {
 /** The pictures of the iOS asset catalogue, by their iOS name. */
 object Images {
     private val byName = mapOf(
+        "art_exam" to R.drawable.art_exam,
+        "art_gift" to R.drawable.art_gift,
+        "art_hero" to R.drawable.art_hero,
+        "art_lectern" to R.drawable.art_lectern,
+        "art_premium" to R.drawable.art_premium,
+        "cut_king" to R.drawable.cut_king,
+        "cut_lincoln" to R.drawable.cut_lincoln,
+        "cut_truth" to R.drawable.cut_truth,
         "char_austen" to R.drawable.char_austen,
         "char_bovary" to R.drawable.char_bovary,
         "char_dickinson" to R.drawable.char_dickinson,

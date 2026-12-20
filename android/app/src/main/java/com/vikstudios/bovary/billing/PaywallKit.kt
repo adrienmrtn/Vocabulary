@@ -37,6 +37,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.outlined.VerifiedUser
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -51,6 +52,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
@@ -88,7 +90,7 @@ fun ChunkyButton(
     title: String,
     modifier: Modifier = Modifier,
     fill: Color = Palette.brandBlue,
-    shadow: Color = Palette.deepTeal,
+    shadow: Color = Palette.blueDark,
     text: Color = Color.White,
     enabled: Boolean = true,
     onClick: () -> Unit,
@@ -115,6 +117,30 @@ fun ChunkyButton(
                 maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 13.sp, maxFontSize = 19.sp),
                 modifier = Modifier.padding(horizontal = 18.dp))
         }
+    }
+}
+
+/** "Secured by Google Play", above the button of an offer. */
+@Composable
+fun SecuredLine(modifier: Modifier = Modifier) {
+    Row(modifier.fillMaxWidth().padding(bottom = 10.dp).semantics(mergeDescendants = true) {},
+        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+        verticalAlignment = Alignment.CenterVertically) {
+        Icon(Icons.Outlined.VerifiedUser, contentDescription = null, tint = Palette.muted, modifier = Modifier.size(16.dp))
+        Text(tr("Secured by Google Play"), style = sans(14), color = Palette.muted)
+    }
+}
+
+/** The mist band the button of an offer sits on: it reaches 12 dp past the page's margins. */
+@Composable
+fun OfferBand(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Box(modifier.layout { measurable, constraints ->
+        val extra = 12.dp.roundToPx()
+        val placeable = measurable.measure(constraints.copy(maxWidth = constraints.maxWidth + extra * 2,
+            minWidth = constraints.minWidth + extra * 2))
+        layout(placeable.width - extra * 2, placeable.height) { placeable.place(-extra, 0) }
+    }.background(Palette.mist, RoundedCornerShape(24.dp)).padding(horizontal = 16.dp, vertical = 14.dp)) {
+        content()
     }
 }
 

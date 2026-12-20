@@ -21,8 +21,11 @@ Where the texts come from:
     python3 marketing/screenshots/store.py          every language
     python3 marketing/screenshots/store.py fr ja    only these
 
-build.py still draws the older set, which play.py turns into the Google Play
-screenshots.
+    python3 marketing/screenshots/store.py --play   the Google Play set
+
+The Google Play set (play.py widens it to what Google Play accepts) leaves out
+what the Android app does not have: the widget page, and the level and the
+medals on the statistics.
 """
 import html
 import json
@@ -224,7 +227,7 @@ def quiz_screen(v, tr):
 </div><div class="foot"><div class="btn">{e(v["exactly"])}</div></div></div>"""
 
 
-def stats_screen(v, tr):
+def stats_screen(v, tr, android=False):
     days = "".join(
         f'<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px">'
         f'<span style="width: 30px; height: 30px; border-radius: 15px; display: flex; align-items: center; justify-content: center; '
@@ -239,6 +242,16 @@ def stats_screen(v, tr):
         f'<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">'
         f'<img src="{old.asset(name)}" alt="" style="width: 58px; height: 58px; border-radius: 16px; object-fit: cover">'
         f'<span style="font-size: 11px; font-weight: 500">{e(label)}</span></div>')
+    test = (f'''<div class="card" style="display: flex; align-items: center; gap: 14px; flex: none">
+<img src="{old.asset("iso_perfection")}" alt="" style="width: 64px; height: 64px; border-radius: 18px; object-fit: cover">
+<div style="flex: 1"><div style="font-size: 20px; font-weight: 600; line-height: 1.2">{e(tr("Take a test"))}</div>
+<div style="font-size: 14px; color: {MUTED}; padding-top: 2px">{e(tr("Ten questions, a mix of all games"))}</div></div></div>''')
+    # Levels and medals are not in the Android app: its statistics offer a test.
+    extra = test if android else f"""<div class="card" style="display: flex; align-items: center; gap: 14px; flex: none"><div style="flex: 1"><span class="cap" style="font-size: 11px; color: #0050C8">{e(v["tier_line"])}</span>
+<div style="font-size: 26px; font-weight: 600; line-height: 1.2">{e(v["tier_name"])}</div></div>
+<img src="{old.asset("iso_tier_lamp")}" alt="" style="width: 76px; height: 76px; border-radius: 20px; object-fit: cover"></div>
+<div class="card" style="flex: none"><div style="font-size: 18px; font-weight: 600; padding-bottom: 12px">{e(v["medals"])}</div>
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px">{medal(v["m1"], "iso_medal_first_word")}{medal(v["m2"], "iso_medal_streak_7")}{medal(v["m4"], "iso_medal_words_100")}</div></div>"""
     return f"""<div class="scr">
 <div class="sky"><i style="width: 70px; height: 26px; border-radius: 13px; background: {SKY_LIGHT}; left: 250px; top: 62px"></i>
 <i style="width: 120px; height: 120px; left: -30px; top: 132px"></i><i style="width: 110px; height: 110px; left: 290px; top: 138px"></i>
@@ -249,12 +262,7 @@ def stats_screen(v, tr):
 <div><span class="cap" style="color: #C24E00">{e(v["streak_tag"])}</span><div style="font-size: 34px; font-weight: 700; line-height: 1.1">{e(v["streak_days"])}</div></div></div>
 <div style="display: flex">{days}</div></div>
 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; flex: none">{count(248, v["read"], "iso_literature")}{count(31, v["favorited"], "iso_favorites")}{count(17, v["saved"], "iso_collections")}</div>
-<div class="card" style="display: flex; align-items: center; gap: 14px; flex: none"><div style="flex: 1"><span class="cap" style="font-size: 11px; color: #0050C8">{e(v["tier_line"])}</span>
-<div style="font-size: 26px; font-weight: 600; line-height: 1.2">{e(v["tier_name"])}</div></div>
-<img src="{old.asset("iso_tier_lamp")}" alt="" style="width: 76px; height: 76px; border-radius: 20px; object-fit: cover"></div>
-<div class="card" style="flex: none"><div style="font-size: 18px; font-weight: 600; padding-bottom: 12px">{e(v["medals"])}</div>
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px">{medal(v["m1"], "iso_medal_first_word")}{medal(v["m2"], "iso_medal_streak_7")}{medal(v["m4"], "iso_medal_words_100")}</div></div>
-</div>{tabbar(v, 3)}</div>"""
+{extra}</div>{tabbar(v, 3)}</div>"""
 
 
 def home_screen(v):
@@ -334,12 +342,12 @@ def screens(code):
             "quiz": quiz_screen(v, lang.tr), "stats": stats_screen(v, lang.tr), "home": home_screen(v)}
 
 
-def boards(code):
+def boards(code, play=False):
     lang, v, lessons, words = collect(code)
     t, rtl, tr = lang.texts, code in RTL, lang.tr
     drop = lambda name, x, y, size, rot=0: (f'<img src="{old.asset(name)}" alt="" style="position: absolute; z-index: 4; left: {x}px; top: {y}px; '
                                             f'width: {size}px; height: {size}px; object-fit: contain; transform: rotate({rot}deg)">')
-    return {
+    made = {
         "word": board(SKY, f"""<i style="position: absolute; width: 86px; height: 30px; border-radius: 15px; background: {SKY_LIGHT}; left: 318px; top: 34px"></i>
 <i style="position: absolute; width: 60px; height: 24px; border-radius: 12px; background: {SKY_LIGHT}; left: -14px; top: 150px"></i>
 {circle(SKY_LIGHT, 190, -90, 560)}{circle(SKY_LIGHT, 170, 350, 640)}{headline(t["s_word"], code, "#fff", YELLOW)}{phone(feed_screen(words[0], v, tr), rtl=rtl)}"""),
@@ -348,9 +356,13 @@ def boards(code):
         "lesson": board(MIST, f"""{circle("#fff", 220, 300, 170)}{circle("#fff", 160, -70, 120)}{headline(t["s_lesson"], code)}{phone(lesson_screen(words[0], v, tr), rtl=rtl)}"""),
         "practice": board(CREAM, f"""{circle(MIST, 260, 280, 120)}{circle(MIST, 180, -80, 200)}{headline(t["s_practice"], code, limit=120)}
 {drop("mascot_cheer", 300, 176, 110, 8)}{phone(quiz_screen(v, tr), top=262, rtl=rtl)}"""),
-        "streak": board(MIST, f"""{circle("#fff", 200, -80, 140)}{circle("#fff", 150, 340, 60)}{headline(t["s_streak"], code)}{phone(stats_screen(v, tr), rtl=rtl)}"""),
+        "streak": board(MIST, f"""{circle("#fff", 200, -80, 140)}{circle("#fff", 150, 340, 60)}{headline(t["s_streak"], code)}{phone(stats_screen(v, tr, android=play), rtl=rtl)}"""),
         "widget": board(CREAM, f"""{circle(MIST, 240, 280, 130)}{circle(MIST, 170, -70, 190)}{headline(t["s_widget"], code)}{phone(home_screen(v), rtl=rtl)}"""),
     }
+    if play:
+        # The Android app has no Home Screen widget.
+        del made["widget"]
+    return made
 
 
 def page(code, body, width=W, height=H):
@@ -372,11 +384,12 @@ def page(code, body, width=W, height=H):
 
 
 def main():
-    for code in sys.argv[1:] or list(LOCALES):
+    play = "--play" in sys.argv
+    for code in [a for a in sys.argv[1:] if a != "--play"] or list(LOCALES):
         folder = OUT / code
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)
-        made = boards(code)
+        made = boards(code, play)
         for index, (name, body) in enumerate(made.items(), 1):
             (folder / f"{index:02}_{name}.html").write_text(page(code, body))
         print(code, "->", LOCALES[code], "|", len(made), "pages")
