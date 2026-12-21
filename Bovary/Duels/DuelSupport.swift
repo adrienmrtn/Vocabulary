@@ -586,6 +586,13 @@ enum Avatars {
         parts(id) != nil
     }
 
+    /// Every avatar there is, for the shuffle while an opponent is searched.
+    static var all: [String] {
+        IconOptions.characters.indices.flatMap { character in
+            IconOptions.backgrounds.indices.map { background in "c\(character)-b\(background)" }
+        }
+    }
+
     /// The member's own avatar: the icon they chose for the app.
     static var mine: String {
         let character = UserDefaults.standard.integer(forKey: "iconCharacter")
