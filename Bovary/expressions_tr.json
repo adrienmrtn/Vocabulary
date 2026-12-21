@@ -886,5 +886,1193 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "tr-abdala-malum-olmak",
+  "expression": "Abdala malum olmak",
+  "meaning": "Bir şeyin olacağını önceden sezmek.",
+  "level": 2,
+  "theme": "church",
+  "era": "Tasavvuf geleneği",
+  "hook": "Abdal kimdir ve neyi önceden bilir?",
+  "story": [
+   {
+    "title": "Gezgin dervişler",
+    "text": "Abdal, Anadolu'da dünyadan el etek çekmiş gezgin dervişlere verilen addı. Halk, bu kişilerin gönül gözüyle olacakları sezdiğine inanırdı."
+   },
+   {
+    "title": "İçe doğan bilgi",
+    "text": "Bir şey olmadan önce içine doğan kişi için \"abdala malum olur\" denmeye başlandı. Bugün çoğunlukla şakayla söylenir."
+   }
+  ],
+  "today": "Bugün bir şeyi önceden hissettiğini söyleyen kişiye takılmak için kullanılır.",
+  "examples": [
+   "Sabah şemsiyemi aldım, öğlen yağmur başladı; abdala malum olur.",
+   "Bir terslik olacak gibiydi, abdala malum olmuş demek."
+  ],
+  "quiz": {
+   "question": "Abdal kimlere denirdi?",
+   "choices": [
+    "Gezgin dervişlere",
+    "Saray muhafızlarına",
+    "Kervan başlarına"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kervan-yolda-duzulur",
+  "expression": "Kervan yolda düzülür",
+  "meaning": "İşler başladıktan sonra yolda yoluna girer.",
+  "level": 1,
+  "theme": "trade",
+  "era": "İpek Yolu kervanları",
+  "hook": "Bir kervan neden yola çıkmadan düzene girmez?",
+  "story": [
+   {
+    "title": "Kervan katarı",
+    "text": "Uzun ticaret yollarında develer ve yükler, yola çıkarken karmakarışık olurdu. Katar ancak yürürken sıraya girerdi."
+   },
+   {
+    "title": "Önce başlamak",
+    "text": "Bu yüzden her şeyin önceden mükemmel olmasını beklemeden yola çıkılırdı. Düzen, yolculukla birlikte kurulurdu."
+   }
+  ],
+  "today": "Bugün hazırlığı fazla uzatanlara cesaret vermek için söylenir.",
+  "examples": [
+   "Her şeyi bilmeden işe başlamaktan korkma, kervan yolda düzülür.",
+   "Proje eksik ama kervan yolda düzülür."
+  ],
+  "quiz": {
+   "question": "Kervan ne zaman düzene girer?",
+   "choices": [
+    "Yola çıkmadan önce",
+    "Yolda giderken",
+    "Hana varınca"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-pireyi-deve-yapmak",
+  "expression": "Pireyi deve yapmak",
+  "meaning": "Küçük bir şeyi çok büyütmek.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Bir pire nasıl deveye dönüşür?",
+  "story": [
+   {
+    "title": "En küçük ve en büyük",
+    "text": "Pire köyde bilinen en küçük haşere, deve ise en büyük yük hayvanıydı. Aradaki fark abartının ölçüsüdür."
+   },
+   {
+    "title": "Avrupa'daki kuzeni",
+    "text": "Aynı düşünce Avrupa dillerinde \"sinekten fil yapmak\" olarak geçer. Türkçe ise kendi hayvanlarını seçmiştir."
+   }
+  ],
+  "today": "Ufak bir meseleyi büyük bir olaya dönüştüren kişi için kullanılır.",
+  "examples": [
+   "Bir bardak kırıldı diye pireyi deve yapma.",
+   "Gazeteler küçük bir tartışmayı pireyi deve yaparak manşete taşıdı."
+  ],
+  "quiz": {
+   "question": "Bu deyimin Avrupa dillerindeki karşılığında hangi hayvanlar geçer?",
+   "choices": [
+    "Kedi ve aslan",
+    "Sinek ve fil",
+    "Fare ve at"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-etekleri-zil-calmak",
+  "expression": "Etekleri zil çalmak",
+  "meaning": "Çok sevinmek, içi içine sığmamak.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Osmanlı eğlence kültürü",
+  "hook": "Eteklerde zil ne arar?",
+  "story": [
+   {
+    "title": "Köçekler ve çengiler",
+    "text": "Osmanlı eğlencelerinde dans eden köçek ve çengilerin kıyafetlerinde ve parmaklarında ziller bulunurdu."
+   },
+   {
+    "title": "Coşkulu dans",
+    "text": "Dansçı hızla dönüp sıçradıkça etekleri ve zilleri şıngırdardı. Büyük sevinç bu coşkulu dansa benzetildi."
+   }
+  ],
+  "today": "Bugün beklenmedik bir müjde alan kişinin sevinci için kullanılır.",
+  "examples": [
+   "Bursu kazandığını duyunca etekleri zil çaldı.",
+   "Tatil haberiyle çocukların etekleri zil çalıyor."
+  ],
+  "quiz": {
+   "question": "Deyim hangi geleneğe dayanır?",
+   "choices": [
+    "Köçek ve çengi danslarına",
+    "Kilise çanlarına",
+    "Mehter marşına"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-bir-fincan-kahvenin",
+  "expression": "Bir fincan kahvenin kırk yıl hatırı vardır",
+  "meaning": "Küçük bir iyilik bile uzun süre unutulmaz.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "16. yüzyıldan beri",
+  "hook": "Bir fincan kahve neden kırk yıl hatırlanır?",
+  "story": [
+   {
+    "title": "Kahvenin gelişi",
+    "text": "Kahve İstanbul'a 16. yüzyılda geldi ve kısa sürede misafirliğin simgesi oldu. Gelen konuğa ilk ikram edilen şey kahveydi."
+   },
+   {
+    "title": "Vefa",
+    "text": "Bir fincan kahve ikram etmek, dostluk kurmak demekti. Atasözü, bu küçük ikramın bile vefayla karşılanması gerektiğini söyler."
+   }
+  ],
+  "today": "Bugün küçük bir iyiliği unutmamak gerektiğini hatırlatmak için söylenir.",
+  "examples": [
+   "O beni zor günümde ağırladı; bir fincan kahvenin kırk yıl hatırı vardır.",
+   "Komşuna yardım et, bir fincan kahvenin kırk yıl hatırı vardır."
+  ],
+  "quiz": {
+   "question": "Kahve İstanbul'a hangi yüzyılda geldi?",
+   "choices": [
+    "14. yüzyıl",
+    "16. yüzyıl",
+    "19. yüzyıl"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-davul-zurnayla",
+  "expression": "Davul zurnayla",
+  "meaning": "Herkesin duyacağı şekilde, gösterişle.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Anadolu düğün geleneği",
+  "hook": "Davul ve zurna neden haber verir?",
+  "story": [
+   {
+    "title": "Köy düğünleri",
+    "text": "Anadolu'da düğünler, bayramlar ve sünnetler davul zurnayla duyurulurdu. Sesi köyün her yerinden duyulurdu."
+   },
+   {
+    "title": "Gizli kalmaz",
+    "text": "Davul zurnayla yapılan bir iş gizli kalamazdı. Deyim, bir şeyi herkese ilan ederek yapmayı anlatır."
+   }
+  ],
+  "today": "Bugün bir şeyin abartılı biçimde herkese duyurulması için kullanılır.",
+  "examples": [
+   "Ayrılıklarını davul zurnayla ilan ettiler.",
+   "Yeni ürünü davul zurnayla tanıttılar ama satış olmadı."
+  ],
+  "quiz": {
+   "question": "Davul zurna geleneksel olarak ne zaman çalınırdı?",
+   "choices": [
+    "Düğün ve bayramlarda",
+    "Cenazelerde",
+    "Mahkemelerde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-bal-tutan-parmagini-yalar",
+  "expression": "Bal tutan parmağını yalar",
+  "meaning": "Değerli bir işle uğraşan ondan kendine pay çıkarır.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Halk atasözü",
+  "hook": "Balı tutan neden parmağını yalar?",
+  "story": [
+   {
+    "title": "Arıcı",
+    "text": "Kovandan bal alan ya da balı kavanoza dolduran kişinin parmaklarına mutlaka bal bulaşır."
+   },
+   {
+    "title": "Kaçınılmaz pay",
+    "text": "Atasözü, değerli bir işin başındaki kişinin ondan bir miktar faydalanmasının neredeyse doğal sayıldığını anlatır. Çoğu zaman eleştiri tonuyla söylenir."
+   }
+  ],
+  "today": "Bugün yetkisini kendi çıkarına kullananlar için söylenir.",
+  "examples": [
+   "Belediyedeki ihale işinde bal tutan parmağını yalamış.",
+   "Kasada çalışan biraz harcar; bal tutan parmağını yalar."
+  ],
+  "quiz": {
+   "question": "Atasözü genellikle hangi tonda söylenir?",
+   "choices": [
+    "Övgü",
+    "Eleştiri",
+    "Teselli"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-ali-cengiz-oyunu",
+  "expression": "Ali Cengiz oyunu",
+  "meaning": "Hileli, kurnazca düzenlenmiş oyun.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Halk masalı",
+  "hook": "Ali Cengiz kimdi?",
+  "story": [
+   {
+    "title": "Masal",
+    "text": "Bir halk masalına göre bir çocuk, Ali Cengiz adlı bir büyücüden sihirli oyunlar öğrenir ve sonunda ustasını kendi oyunlarıyla yener."
+   },
+   {
+    "title": "Hile",
+    "text": "Masaldaki dönüşümler ve tuzaklar yüzünden \"Ali Cengiz oyunu\", hile ve dolaplarla dolu işleri anlatmaya başladı."
+   }
+  ],
+  "today": "Bugün kurnazca çevrilen dolaplar için kullanılır.",
+  "examples": [
+   "Bu ihalede bir Ali Cengiz oyunu dönüyor.",
+   "Bana Ali Cengiz oyunu oynama, gerçeği söyle."
+  ],
+  "quiz": {
+   "question": "Ali Cengiz oyunu ne anlatır?",
+   "choices": [
+    "Hileli bir düzeni",
+    "Bir satranç türünü",
+    "Bir köy oyununu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kazan-dogurdu",
+  "expression": "Kazan doğurdu",
+  "meaning": "Akıl almaz bir yalanı ya da kurnazlığı anlatır; inanılmazı inandırmak.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Nasreddin Hoca fıkrası",
+  "hook": "Bir kazan nasıl doğurur?",
+  "story": [
+   {
+    "title": "Ödünç kazan",
+    "text": "Nasreddin Hoca komşusundan bir kazan ödünç alır, geri verirken içine küçük bir tencere koyar: \"Kazanın doğurdu\" der. Komşu sevinçle kabul eder."
+   },
+   {
+    "title": "Kazan öldü",
+    "text": "Bir süre sonra Hoca kazanı yine alır ve vermez: \"Kazan öldü\" der. Komşu itiraz edince Hoca cevap verir: \"Doğurduğuna inandın da öldüğüne neden inanmıyorsun?\""
+   }
+  ],
+  "today": "Bugün işine gelince saçmaya inanıp işine gelmeyince itiraz eden kişiye söylenir.",
+  "examples": [
+   "Kâr payını alırken itiraz etmedin; kazan doğurdu, şimdi de öldü!",
+   "Bu hikâye kazan doğurdu masalına döndü."
+  ],
+  "quiz": {
+   "question": "Hoca kazanı geri vermeyince ne der?",
+   "choices": [
+    "Kazan kayboldu",
+    "Kazan öldü",
+    "Kazan kırıldı"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-yorgan-gitti-kavga-bitti",
+  "expression": "Yorgan gitti, kavga bitti",
+  "meaning": "Asıl hedef ele geçirilince tartışma sona erdi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Nasreddin Hoca fıkrası",
+  "hook": "Hoca neden yorganını kaybetti?",
+  "story": [
+   {
+    "title": "Gece gürültüsü",
+    "text": "Bir gece Nasreddin Hoca sokakta kavga sesi duyar, yorganına sarınıp dışarı çıkar. Kalabalıkta biri yorganı kapıp kaçar."
+   },
+   {
+    "title": "Hocanın cevabı",
+    "text": "Eve dönünce karısı sorar: \"Kavga ne üzerineymiş?\" Hoca cevap verir: \"Bizim yorgan üzerineymiş. Yorgan gitti, kavga bitti.\""
+   }
+  ],
+  "today": "Bugün asıl amacın bir çıkar olduğu anlaşılan tartışmalar için söylenir.",
+  "examples": [
+   "Miras paylaşılınca akrabalar küstü; yorgan gitti, kavga bitti.",
+   "Ödül verilince tartışma da kesildi, yorgan gitti kavga bitti."
+  ],
+  "quiz": {
+   "question": "Hoca dışarı çıkarken neye sarınmıştı?",
+   "choices": [
+    "Kürküne",
+    "Yorganına",
+    "Seccadesine"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-ye-kurkum-ye",
+  "expression": "Ye kürküm ye",
+  "meaning": "İnsanlara kılık kıyafete göre değer verilmesini eleştirir.",
+  "level": 1,
+  "theme": "court",
+  "era": "Nasreddin Hoca fıkrası",
+  "hook": "Hoca neden kürkünün yenine yemek döktü?",
+  "story": [
+   {
+    "title": "Eski kıyafetle",
+    "text": "Nasreddin Hoca bir düğüne eski giysilerle gider; kimse onunla ilgilenmez, köşede kalır."
+   },
+   {
+    "title": "Kürkle dönüş",
+    "text": "Eve gidip kürkünü giyer ve geri döner. Bu kez başköşeye oturtulur. Hoca kürkünün yenini çorbaya batırıp \"Ye kürküm ye\" der: değer gören kendisi değil, kürküdür."
+   }
+  ],
+  "today": "Bugün görünüşe göre davranan kişilere karşı eleştiri olarak söylenir.",
+  "examples": [
+   "Takım elbiseyle gidince hemen masa buldular; ye kürküm ye.",
+   "Bu otelde ye kürküm ye hesabı, pahalı saat takana herkes koşuyor."
+  ],
+  "quiz": {
+   "question": "Hoca neden kürkünü 'yedirmek' ister?",
+   "choices": [
+    "Kürk aç olduğu için",
+    "Saygı kürke gösterildiği için",
+    "Kürk kirlendiği için"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-gole-maya-calmak",
+  "expression": "Göle maya çalmak",
+  "meaning": "Olmayacak bir işe girişmek.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Nasreddin Hoca fıkrası",
+  "hook": "Göl yoğurt olabilir mi?",
+  "story": [
+   {
+    "title": "Hoca gölün kıyısında",
+    "text": "Nasreddin Hoca'yı göle bir kap yoğurt dökerken görürler. Ne yaptığını sorduklarında \"Göle maya çalıyorum\" der."
+   },
+   {
+    "title": "Ya tutarsa",
+    "text": "\"Hiç göl maya tutar mı?\" diye gülerler. Hoca cevap verir: \"Ya tutarsa!\" Bu cevap da ayrı bir deyim olmuştur."
+   }
+  ],
+  "today": "Bugün başarı şansı çok az olan girişimler için kullanılır, bazen umudu da anlatır.",
+  "examples": [
+   "Bu kadar az parayla fabrika kurmak göle maya çalmak gibi.",
+   "Herkes güldü ama o \"ya tutarsa\" deyip göle maya çaldı."
+  ],
+  "quiz": {
+   "question": "Hoca'nın meşhur cevabı nedir?",
+   "choices": [
+    "Ya tutarsa!",
+    "Kim bilir?",
+    "Allah kerim"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-esegini-saglam-kaziga-baglamak",
+  "expression": "Eşeğini sağlam kazığa bağlamak",
+  "meaning": "İşini sağlama almak, tedbirli davranmak.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Köy hayatı",
+  "hook": "Eşek neden sağlam kazığa bağlanır?",
+  "story": [
+   {
+    "title": "Kaçan eşek",
+    "text": "Köyde eşek en değerli yük hayvanlarındandı. Çürük kazığa bağlanan eşek kazığı söküp kaçabilirdi."
+   },
+   {
+    "title": "Tedbir",
+    "text": "Akıllı köylü eşeğini sağlam kazığa bağlar, sonra işine giderdi. Deyim tedbirli olmayı öğütler."
+   }
+  ],
+  "today": "Bugün geleceğini garanti altına alan kişi için kullanılır.",
+  "examples": [
+   "Emekliliğe kadar ev aldı, eşeğini sağlam kazığa bağladı.",
+   "Sözleşmeyi imzalatmadan başlama, eşeğini sağlam kazığa bağla."
+  ],
+  "quiz": {
+   "question": "Deyim ne öğütler?",
+   "choices": [
+    "Tedbirli olmayı",
+    "Hızlı olmayı",
+    "Cömert olmayı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-fincanci-katirlarini-urkutmek",
+  "expression": "Fincancı katırlarını ürkütmek",
+  "meaning": "Güçlü kişilerin çıkarlarına dokunup onları kızdırmak.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Osmanlı esnafı",
+  "hook": "Katırlar neden ürkmemeliydi?",
+  "story": [
+   {
+    "title": "Porselen yükü",
+    "text": "Fincancılar porselen fincan ve tabakları katırlarla taşırdı. Katır ürküp sıçrarsa bütün yük kırılırdı."
+   },
+   {
+    "title": "Hatırı sayılır",
+    "text": "Bu yüzden fincancıların katırlarına herkes dikkat ederdi. Deyim, bozulursa büyük zarar verecek nüfuzlu çevreleri kızdırmayı anlatır."
+   }
+  ],
+  "today": "Bugün güç sahiplerini rahatsız eden eleştiriler için kullanılır.",
+  "examples": [
+   "Gazeteci yolsuzluğu yazarak fincancı katırlarını ürküttü.",
+   "Fincancı katırlarını ürkütmemek için sustular."
+  ],
+  "quiz": {
+   "question": "Fincancıların katırları ne taşırdı?",
+   "choices": [
+    "Porselen fincanlar",
+    "Kahve çuvalları",
+    "Halı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-sinek-avlamak",
+  "expression": "Sinek avlamak",
+  "meaning": "İşsiz kalmak, müşteri beklemek.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Çarşı hayatı",
+  "hook": "Esnaf neden sinek avlar?",
+  "story": [
+   {
+    "title": "Boş dükkân",
+    "text": "Müşteri gelmeyen dükkânda esnafın yapacak işi kalmaz. Yaz sıcağında tezgâha konan sinekleri kovalamaktan başka uğraşı olmaz."
+   },
+   {
+    "title": "Durgunluk",
+    "text": "Böylece \"sinek avlamak\", iş olmadığı için boş oturmak anlamına geldi."
+   }
+  ],
+  "today": "Bugün işlerin durgun olduğu durumlar için kullanılır.",
+  "examples": [
+   "Kriz yüzünden dükkânda sinek avlıyoruz.",
+   "Tatil sezonu bitince oteller sinek avlamaya başladı."
+  ],
+  "quiz": {
+   "question": "Deyim hangi ortamdan doğmuştur?",
+   "choices": [
+    "Çarşı esnafından",
+    "Avcılardan",
+    "Askerlerden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kirk-katir-mi-kirk-satir-mi",
+  "expression": "Kırk katır mı, kırk satır mı?",
+  "meaning": "İki kötü seçenek arasında kalmak.",
+  "level": 3,
+  "theme": "war",
+  "era": "Halk anlatısı",
+  "hook": "Katır ile satır arasında nasıl bir seçim olur?",
+  "story": [
+   {
+    "title": "Anlatılan hikâye",
+    "text": "Halk arasında anlatılan bir hikâyeye göre suç işleyen birine iki ceza seçeneği sunulur: kırk katıra bağlanıp parçalanmak ya da kırk satır darbesi yemek."
+   },
+   {
+    "title": "Çıkışsız seçim",
+    "text": "Her iki ceza da ölüm demektir. Hikâyenin ayrıntıları ve kahramanı anlatana göre değişir, ama söz iki kötüden birini seçmek zorunda kalmayı anlatır. Ses benzerliği de sözü akılda tutar."
+   }
+  ],
+  "today": "Bugün iki tatsız seçenekten birini seçmek zorunda kalanlar için söylenir.",
+  "examples": [
+   "Ya hafta sonu çalışacağım ya da işi kaybedeceğim; kırk katır mı, kırk satır mı?",
+   "Vergi mi artsın, hizmet mi azalsın? Kırk katır mı, kırk satır mı."
+  ],
+  "quiz": {
+   "question": "Bu söz neyi anlatır?",
+   "choices": [
+    "İki kötü seçenek arasında kalmayı",
+    "Zengin olmayı",
+    "Ticaret yapmayı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-gemileri-yakmak",
+  "expression": "Gemileri yakmak",
+  "meaning": "Geri dönüş yolunu kapatarak kesin karar vermek.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antik çağ – 16. yüzyıl",
+  "hook": "Bir komutan neden kendi gemilerini yakar?",
+  "story": [
+   {
+    "title": "Geri dönüş yok",
+    "text": "Rivayete göre bazı komutanlar askerleri kaçmasın diye gemileri yakmıştır. Endülüs'e geçen Tarık bin Ziyad'a da bu hikâye atfedilir."
+   },
+   {
+    "title": "Rivayet",
+    "text": "Tarık'ın gemileri yaktığı ilk kaynaklarda geçmez; sonraki yüzyıllarda eklenmiştir. Hernán Cortés ise 1519'da gemilerini yakmamış, batırmıştır."
+   }
+  ],
+  "today": "Bugün kesin ve geri dönülmez bir karar alındığını anlatır.",
+  "examples": [
+   "İşinden istifa edip kendi şirketini kurarak gemileri yaktı.",
+   "Bu mektubu gönderirsen gemileri yakmış olursun."
+  ],
+  "quiz": {
+   "question": "Tarık bin Ziyad'ın gemileri yakması hakkında ne söylenebilir?",
+   "choices": [
+    "İlk kaynaklarda geçer",
+    "Sonradan eklenmiş bir rivayettir",
+    "Bir şiirden alınmıştır"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-yas-tahtaya-basmak",
+  "expression": "Yaş tahtaya basmak",
+  "meaning": "Aldanmak, kandırılmak.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Halk dili",
+  "hook": "Yaş tahta neden tehlikelidir?",
+  "story": [
+   {
+    "title": "Kaygan tahta",
+    "text": "Yeni kesilmiş, kurumamış tahta hem kaygandır hem de ağırlık altında eğilir. Üzerine basan dengesini kaybeder."
+   },
+   {
+    "title": "Kurulan tuzak",
+    "text": "Deyim, sağlam sanılan bir yere basıp düşmeyi, yani güvendiği şeyde aldanmayı anlatır. Kökenine dair başka açıklamalar da vardır."
+   }
+  ],
+  "today": "Bugün kandırılan, dolandırılan kişi için kullanılır.",
+  "examples": [
+   "İnternetten ucuz telefon alayım derken yaş tahtaya bastım.",
+   "Dikkat et, bu teklifle yaş tahtaya basmayasın."
+  ],
+  "quiz": {
+   "question": "Yaş tahta ne demektir?",
+   "choices": [
+    "Kurumamış tahta",
+    "Boyalı tahta",
+    "Kırık tahta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-cizmeden-yukari-cikmak",
+  "expression": "Çizmeden yukarı çıkmak",
+  "meaning": "Bilgisi olmayan konulara karışmak.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Antik çağ",
+  "hook": "Ressamı eleştiren ayakkabıcı neden sustu?",
+  "story": [
+   {
+    "title": "Apelles ve ayakkabıcı",
+    "text": "Romalı yazar Plinius'un anlattığına göre, ünlü ressam Apelles bir ayakkabıcının uyarısıyla tablosundaki sandaleti düzeltti."
+   },
+   {
+    "title": "Fazlası değil",
+    "text": "Ertesi gün aynı adam bacağı da eleştirmeye kalkınca Apelles ona ayakkabıdan yukarısına karışmamasını söyledi. Türkçede sandalet çizmeye dönüştü."
+   }
+  ],
+  "today": "Bugün haddini aşıp uzman olmadığı konuda fikir beyan edene söylenir.",
+  "examples": [
+   "Muhasebeci olarak mimara akıl vermek çizmeden yukarı çıkmak olur.",
+   "Çizmeden yukarı çıkma, tıp senin işin değil."
+  ],
+  "quiz": {
+   "question": "Bu hikâyeyi anlatan yazar kimdir?",
+   "choices": [
+    "Plinius",
+    "Homeros",
+    "Ezop"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kabak-tadi-vermek",
+  "expression": "Kabak tadı vermek",
+  "meaning": "Çok tekrarlanan şeyin bıkkınlık vermesi.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Halk dili",
+  "hook": "Kabak neden bıkkınlığın tadı oldu?",
+  "story": [
+   {
+    "title": "Bol ve ucuz",
+    "text": "Kabak yazın bahçelerde bol yetişen, ucuz bir sebzedir. Mevsiminde neredeyse her gün sofraya gelirdi."
+   },
+   {
+    "title": "Yavan lezzet",
+    "text": "Hafif ve yavan tadı tekrar edildikçe bıkkınlık verirdi. Deyim, artık zevk vermeyen her şey için kullanıldı."
+   }
+  ],
+  "today": "Bugün çok tekrarlanan söz, dizi ya da şaka için kullanılır.",
+  "examples": [
+   "Bu reklam artık kabak tadı verdi.",
+   "Her toplantıda aynı konuşma, kabak tadı vermeye başladı."
+  ],
+  "quiz": {
+   "question": "Kabak neden sıkıcı bulundu?",
+   "choices": [
+    "Mevsiminde çok sık yendiği için",
+    "Çok pahalı olduğu için",
+    "Acı olduğu için"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-baltayi-tasa-vurmak",
+  "expression": "Baltayı taşa vurmak",
+  "meaning": "Bilmeden kırıcı bir söz söylemek, gaf yapmak.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Halk dili",
+  "hook": "Balta taşa vurunca ne olur?",
+  "story": [
+   {
+    "title": "Odun keserken",
+    "text": "Odun kesen kişi baltayı kazara taşa vurursa baltanın ağzı körelir ya da kırılır."
+   },
+   {
+    "title": "Yersiz söz",
+    "text": "Bu kaza, sohbet sırasında karşısındakini incitecek bir sözü farkında olmadan söylemeye benzetildi."
+   }
+  ],
+  "today": "Bugün yanlış yerde yanlış sözü söyleyenler için kullanılır.",
+  "examples": [
+   "Ayrılığından haberim yoktu, eşini sorarak baltayı taşa vurdum.",
+   "Toplantıda bütçeyi eleştirince baltayı taşa vurduğunu anladı."
+  ],
+  "quiz": {
+   "question": "Deyim neyi anlatır?",
+   "choices": [
+    "Gaf yapmayı",
+    "Çok çalışmayı",
+    "Kavga etmeyi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kadi-kizinda-da-kusur-olur",
+  "expression": "Kadı kızında da kusur olur",
+  "meaning": "Kimse kusursuz değildir.",
+  "level": 2,
+  "theme": "court",
+  "era": "Osmanlı dönemi",
+  "hook": "Kadı kızının kusuru olur mu?",
+  "story": [
+   {
+    "title": "Kadı",
+    "text": "Kadı, Osmanlı'da hem yargıç hem de şehrin önde gelen yöneticisiydi. Ailesi saygın ve örnek sayılırdı."
+   },
+   {
+    "title": "Herkes yanılır",
+    "text": "Atasözü, en saygın ailenin kızında bile bir kusur bulunabileceğini söyleyerek kimsenin kusursuz olmadığını hatırlatır."
+   }
+  ],
+  "today": "Bugün iyi bilinen birinin hatası ortaya çıkınca söylenir.",
+  "examples": [
+   "En iyi öğrenci de yanlış yaptı; kadı kızında da kusur olur.",
+   "Ünlü şefin yemeği yanmış, kadı kızında da kusur olur."
+  ],
+  "quiz": {
+   "question": "Kadı ne iş yapardı?",
+   "choices": [
+    "Yargıçlık",
+    "Askerlik",
+    "Tüccarlık"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kili-kirk-yarmak",
+  "expression": "Kılı kırk yarmak",
+  "meaning": "Çok titiz ve ayrıntıcı olmak.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Halk dili",
+  "hook": "Bir kıl kırka yarılabilir mi?",
+  "story": [
+   {
+    "title": "İmkânsız incelik",
+    "text": "Bir saç telini ikiye bölmek bile zordur. Kırka yarmak, insanın yapabileceği en ince işin abartılı bir anlatımıdır."
+   },
+   {
+    "title": "Titizlik",
+    "text": "Deyim bazen övgü, bazen de gereksiz ayrıntıya takılma eleştirisi olarak kullanılır."
+   }
+  ],
+  "today": "Bugün ayrıntılara çok önem veren kişiler için söylenir.",
+  "examples": [
+   "Editörümüz kılı kırk yarar, tek virgül kaçmaz.",
+   "Bu kadar kılı kırk yarma, genel fikir yeterli."
+  ],
+  "quiz": {
+   "question": "Deyim hangi anlamlarda kullanılabilir?",
+   "choices": [
+    "Hem övgü hem eleştiri",
+    "Sadece hakaret",
+    "Sadece dua"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-okkanin-altina-gitmek",
+  "expression": "Okkanın altına gitmek",
+  "meaning": "Başkasının yüzünden zarara uğramak, sorumlu tutulmak.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Osmanlı ölçü sistemi",
+  "hook": "Okka nedir ve altına nasıl gidilir?",
+  "story": [
+   {
+    "title": "Eski ölçü",
+    "text": "Okka, Osmanlı'da kullanılan, yaklaşık 1,28 kilogramlık bir ağırlık ölçüsüdür. Ağır yükler okkayla tartılırdı."
+   },
+   {
+    "title": "Yükün altında",
+    "text": "\"Okkanın altına gitmek\", ağır yükün altında ezilmek gibi, başkalarının hatasının cezasını çekmek demektir. Türkiye 1934'te okkayı bırakıp kilograma geçti."
+   }
+  ],
+  "today": "Bugün başkasının suçu yüzünden ceza alan kişi için söylenir.",
+  "examples": [
+   "Müdür hata yaptı, okkanın altına stajyer gitti.",
+   "Dikkat et, bu işte okkanın altına sen gidersin."
+  ],
+  "quiz": {
+   "question": "Okka yaklaşık kaç kilogramdır?",
+   "choices": [
+    "0,5",
+    "1,28",
+    "10"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-tasi-taragi-toplamak",
+  "expression": "Tası tarağı toplamak",
+  "meaning": "Bir yerden tamamen ayrılmak için eşyalarını toplamak.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Hamam kültürü",
+  "hook": "Hangi tas ve hangi tarak?",
+  "story": [
+   {
+    "title": "Hamam takımı",
+    "text": "Hamama giden kişi yanında su dökmek için hamam tasını ve tarağını götürürdü. Bunlar kişinin en temel eşyalarıydı."
+   },
+   {
+    "title": "Göç",
+    "text": "Tası tarağı toplamak, hamamdan çıkar gibi bütün eşyasını alıp bir yerden göçmek anlamını kazandı."
+   }
+  ],
+  "today": "Bugün bir şehirden ya da işten tamamen ayrılmak için kullanılır.",
+  "examples": [
+   "Kira artınca tası tarağı toplayıp köye döndüler.",
+   "Takım teknik direktörü tası tarağını toplayıp gitti."
+  ],
+  "quiz": {
+   "question": "Tas ve tarak nerede kullanılırdı?",
+   "choices": [
+    "Hamamda",
+    "Mutfakta",
+    "Tarlada"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-dereyi-gormeden-pacalari-sivamak",
+  "expression": "Dereyi görmeden paçaları sıvamak",
+  "meaning": "Henüz zamanı gelmeden harekete geçmek.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Köy hayatı",
+  "hook": "Paçalar ne zaman sıvanır?",
+  "story": [
+   {
+    "title": "Dereden geçmek",
+    "text": "Köprüsü olmayan dereyi yürüyerek geçecek kişi, ıslanmamak için pantolonunun paçalarını sıvardı."
+   },
+   {
+    "title": "Erken telaş",
+    "text": "Ama dere daha görünmeden paçaları sıvamak gereksiz bir telaştır. Deyim acele davrananları uyarır."
+   }
+  ],
+  "today": "Bugün olmadan önce sevinen ya da hazırlanan kişiye söylenir.",
+  "examples": [
+   "Daha mülakata çağrılmadan maaşını hesaplıyorsun; dereyi görmeden paçaları sıvama.",
+   "Satış olmadan parayı harcamak, dereyi görmeden paçaları sıvamaktır."
+  ],
+  "quiz": {
+   "question": "Deyim kimleri uyarır?",
+   "choices": [
+    "Acele edenleri",
+    "Tembelleri",
+    "Cimrileri"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-ince-eleyip-sik-dokumak",
+  "expression": "İnce eleyip sık dokumak",
+  "meaning": "Bir işi çok dikkatle, titizlikle yapmak.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Halk zanaatleri",
+  "hook": "Elemek ve dokumak nasıl birleşti?",
+  "story": [
+   {
+    "title": "Elek",
+    "text": "Un ince elekten geçirildikçe kepekten ve taştan arınır. İnce elemek, temiz ve kaliteli ürün demektir."
+   },
+   {
+    "title": "Dokuma",
+    "text": "Dokumacı ipliği sık dokudukça kumaş sağlam ve dayanıklı olur. İki zanaatın titizliği tek deyimde birleşti."
+   }
+  ],
+  "today": "Bugün aşırı titiz ve her şeyi uzun uzun düşünen kişiler için de söylenir.",
+  "examples": [
+   "Sözleşmeyi ince eleyip sık dokuduk.",
+   "Bu kadar ince eleyip sık dokursan proje hiç bitmez."
+  ],
+  "quiz": {
+   "question": "Un neden ince elekten geçirilir?",
+   "choices": [
+    "Kepek ve taştan arınması için",
+    "Rengi değişsin diye",
+    "Daha ağır olsun diye"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-leb-demeden-leblebiyi-anlamak",
+  "expression": "Leb demeden leblebiyi anlamak",
+  "meaning": "Söylenecek şeyi daha söylenmeden anlamak.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Halk dili",
+  "hook": "Leb ile leblebi arasında ne var?",
+  "story": [
+   {
+    "title": "Bir hece",
+    "text": "\"Leb\" kelimesi Farsçada dudak demektir ve \"leblebi\" kelimesinin ilk hecesiyle aynıdır."
+   },
+   {
+    "title": "Çabuk kavrayış",
+    "text": "Karşısındaki daha ilk heceyi söylerken kelimenin tamamını anlayan kişi çok zekidir. Deyim bu hızlı kavrayışı över."
+   }
+  ],
+  "today": "Bugün çok çabuk anlayan, ince sezgili kişiler için kullanılır.",
+  "examples": [
+   "Asistanım leb demeden leblebiyi anlar.",
+   "Daha cümleni bitirmeden anladım; leb demeden leblebi!"
+  ],
+  "quiz": {
+   "question": "Farsçada \"leb\" ne demektir?",
+   "choices": [
+    "Dudak",
+    "Nohut",
+    "Söz"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-mangalda-kul-birakmamak",
+  "expression": "Mangalda kül bırakmamak",
+  "meaning": "Çok büyük laflar etmek, yüksekten atmak.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Ev hayatı",
+  "hook": "Mangaldaki kül neden önemli?",
+  "story": [
+   {
+    "title": "Mangal",
+    "text": "Eski evlerde ısınmak için kömürlü mangal kullanılırdı. Kömür yandıkça geriye kül kalırdı."
+   },
+   {
+    "title": "Abartılı sözler",
+    "text": "Mangalda kül bırakmayan kişi, kömürü bile kül etmeden üfleyip savuran kadar yüksek sesli ve iddialı konuşur. Ama sözünün arkası çoğu zaman gelmez."
+   }
+  ],
+  "today": "Bugün böbürlenen, büyük konuşan kişiler için söylenir.",
+  "examples": [
+   "Maç öncesi mangalda kül bırakmadılar, sonra üç gol yediler.",
+   "Mangalda kül bırakmıyor ama hiçbir işi bitirmiyor."
+  ],
+  "quiz": {
+   "question": "Eski evlerde mangal ne için kullanılırdı?",
+   "choices": [
+    "Isınmak için",
+    "Su taşımak için",
+    "Ekmek saklamak için"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-yagmurdan-kacarken-doluya-tutulmak",
+  "expression": "Yağmurdan kaçarken doluya tutulmak",
+  "meaning": "Küçük bir beladan kaçarken daha büyüğüne yakalanmak.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Yağmurdan kaçan neden doluya yakalanır?",
+  "story": [
+   {
+    "title": "Tarladaki köylü",
+    "text": "Yağmura yakalanan köylü sığınmak için koşarken bazen dolunun ortasında kalırdı. Dolu ise ürünü de insanı da yaralardı."
+   },
+   {
+    "title": "Daha kötüsü",
+    "text": "Deyim, bir sıkıntıdan kurtulmaya çalışırken daha büyüğüne düşmeyi anlatır."
+   }
+  ],
+  "today": "Bugün kötü bir durumdan daha kötüsüne düşenler için kullanılır.",
+  "examples": [
+   "Trafikten kaçayım dedim, yolda lastik patladı; yağmurdan kaçarken doluya tutuldum.",
+   "Eski şirketten kaçtı, yeni yerde daha kötü bir müdür buldu."
+  ],
+  "quiz": {
+   "question": "Dolu neden yağmurdan kötüdür?",
+   "choices": [
+    "Ürüne ve insana zarar verir",
+    "Daha soğuktur",
+    "Daha uzun sürer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-deveye-hendek-atlatmak",
+  "expression": "Deveye hendek atlatmak",
+  "meaning": "Çok zor, neredeyse imkânsız bir iş.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kervan hayatı",
+  "hook": "Deve neden hendek atlamaz?",
+  "story": [
+   {
+    "title": "Ağır hayvan",
+    "text": "Deve uzun yolda sabırlı ve güçlüdür ama sıçramayı sevmez. Yüklü bir deveyi hendeğin üzerinden atlatmak neredeyse imkânsızdır."
+   },
+   {
+    "title": "Zorlu iş",
+    "text": "Deyim, birini istemediği bir şeye ikna etmenin ya da çok zor bir işi başarmanın güçlüğünü anlatır."
+   }
+  ],
+  "today": "Bugün bir işin ne kadar zahmetli olduğunu anlatmak için kullanılır.",
+  "examples": [
+   "Babamı tatile ikna etmek deveye hendek atlatmak gibiydi.",
+   "Bu evrakı onaylatmak deveye hendek atlatmak oldu."
+  ],
+  "quiz": {
+   "question": "Deyim neyi anlatır?",
+   "choices": [
+    "Çok zor bir işi",
+    "Hızlı bir yolculuğu",
+    "Bir hayvan yarışını"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-murekkep-yalamis",
+  "expression": "Mürekkep yalamış",
+  "meaning": "Okumuş, eğitimli kişi.",
+  "level": 3,
+  "theme": "court",
+  "era": "Medrese geleneği",
+  "hook": "Mürekkebi neden yalarlar?",
+  "story": [
+   {
+    "title": "Kalem ve hokka",
+    "text": "Eski yazıcılar kamış kalemi hokkadaki mürekkebe batırır, bazen ucunu ağızlarıyla düzeltirlerdi. Dudakları mürekkepten kararırdı."
+   },
+   {
+    "title": "Okumuşluk",
+    "text": "Bu yüzden \"mürekkep yalamış\" çok yazıp okumuş, tahsil görmüş kişiyi anlatmaya başladı. Bazen \"okumuş ama işe yaramaz\" diye iğneleme tonuyla da söylenir."
+   }
+  ],
+  "today": "Bugün eğitimli kişiler için hem övgüyle hem de alayla kullanılır.",
+  "examples": [
+   "Mürekkep yalamış adamsın, bu hesabı sen yap.",
+   "Mürekkep yalamış ama basit bir dilekçe yazamıyor."
+  ],
+  "quiz": {
+   "question": "Yazıcılar neyle yazardı?",
+   "choices": [
+    "Kamış kalemle",
+    "Tebeşirle",
+    "Kurşun kalemle"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kirk-yillik-kani",
+  "expression": "Kırk yıllık Kâni olur mu Yani?",
+  "meaning": "Köklü alışkanlıklar kolay değişmez.",
+  "level": 3,
+  "theme": "court",
+  "era": "Osmanlı dönemi",
+  "hook": "Kâni ile Yani kimdir?",
+  "story": [
+   {
+    "title": "İsim değişikliği",
+    "text": "Söz, Yani adlı bir Rumun Müslüman olup Kâni adını almasına dair anlatılan bir hikâyeye dayanır. Kırk yıl Yani olarak yaşamış kişi, adını değiştirse de eski alışkanlıklarını sürdürür."
+   },
+   {
+    "title": "Tersi de doğru",
+    "text": "Söz çoğu zaman tersine söylenir: \"Kırk yıllık Yani, olur mu Kâni?\" Her iki biçim de yaygındır ve hikâyenin ayrıntıları kaynağa göre değişir."
+   }
+  ],
+  "today": "Bugün yaşı ilerlemiş birinin kökten değişemeyeceğini anlatır.",
+  "examples": [
+   "Babam sigarayı bırakır mı? Kırk yıllık Kâni olur mu Yani!",
+   "Kırk yıllık Yani olur mu Kâni, eski huyları sürüyor."
+  ],
+  "quiz": {
+   "question": "Sözün ana fikri nedir?",
+   "choices": [
+    "Köklü alışkanlıklar değişmez",
+    "İsim önemlidir",
+    "Yaşlılar akıllıdır"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-hamamin-namusunu-kurtarmak",
+  "expression": "Hamamın namusunu kurtarmak",
+  "meaning": "Kötü bir durumda bile asıl önemli şeyi değil, görünüşü kurtarmak.",
+  "level": 3,
+  "theme": "court",
+  "era": "Halk fıkrası",
+  "hook": "Yangında hamamdan kaçanlar neyi kurtardı?",
+  "story": [
+   {
+    "title": "Hamam yangını",
+    "text": "Anlatılan fıkraya göre bir kadınlar hamamında yangın çıkar. Kadınların bir kısmı utandıkları için içeride kalır, bir kısmı çıplak dışarı kaçar."
+   },
+   {
+    "title": "Yüzünü kapatan",
+    "text": "Dışarı kaçanlardan biri yüzünü bir tasla kapatarak kimliğini gizler. Böylece \"hamamın namusunu kurtarmak\", asıl sorunu bırakıp yalnızca görünüşü düzeltmek anlamına gelir. Fıkranın birçok değişik anlatımı vardır."
+   }
+  ],
+  "today": "Bugün ciddi bir sorunda göstermelik çözümler için alaylı biçimde söylenir.",
+  "examples": [
+   "Bütçe açığı büyük ama bir afişle hamamın namusunu kurtarmaya çalışıyorlar.",
+   "Bir özür mektubuyla hamamın namusunu kurtaracaklarını sandılar."
+  ],
+  "quiz": {
+   "question": "Fıkrada kadın neyi gizler?",
+   "choices": [
+    "Yüzünü",
+    "Takılarını",
+    "Kıyafetlerini"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-nalinci-keseri-gibi",
+  "expression": "Nalıncı keseri gibi kendine yontmak",
+  "meaning": "Her şeyi kendi çıkarına göre yorumlamak.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Osmanlı esnafı",
+  "hook": "Nalıncı keseri neden hep kendine yontar?",
+  "story": [
+   {
+    "title": "Nalın ustası",
+    "text": "Nalın, hamamlarda giyilen yüksek tabanlı tahta terliktir. Nalıncı, tahtayı yontarken keseri kendine doğru çekerdi."
+   },
+   {
+    "title": "Çıkarcı tavır",
+    "text": "Bu çalışma biçimi, her şeyi kendi tarafına çeken kişiye benzetildi."
+   }
+  ],
+  "today": "Bugün her durumda kendini kayıran, bencil kişiler için kullanılır.",
+  "examples": [
+   "Her kuralı nalıncı keseri gibi kendine yontuyor.",
+   "Nalıncı keseri gibi kendine yontma, bu ortak bir karar."
+  ],
+  "quiz": {
+   "question": "Nalın nerede giyilirdi?",
+   "choices": [
+    "Hamamda",
+    "Savaşta",
+    "Düğünde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-ates-olsa-cirmu-kadar",
+  "expression": "Ateş olsa cürmü kadar yer yakar",
+  "meaning": "Etkisiz kişi büyük zarar veremez.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Cürüm burada ne anlama gelir?",
+  "story": [
+   {
+    "title": "Cürüm: hacim",
+    "text": "Bu sözde \"cürüm\" suç değil, eski anlamıyla hacim, büyüklük demektir. Küçük bir kıvılcım ancak kendi büyüklüğü kadar yer yakar."
+   },
+   {
+    "title": "Önemsiz tehdit",
+    "text": "Böylece söz, gücü az olan birinin tehditlerinin ciddiye alınmaması gerektiğini anlatır."
+   }
+  ],
+  "today": "Bugün etkisiz bir kişinin tehditlerini küçümsemek için söylenir.",
+  "examples": [
+   "Bırak kızsın; ateş olsa cürmü kadar yer yakar.",
+   "O küçük blog ne yazsa umurumda değil, cürmü kadar yer yakar."
+  ],
+  "quiz": {
+   "question": "Bu sözde \"cürüm\" ne demektir?",
+   "choices": [
+    "Suç",
+    "Hacim, büyüklük",
+    "Kömür"
+   ],
+   "answer": 1
+  }
  }
 ]
