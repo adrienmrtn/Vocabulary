@@ -2074,5 +2074,1226 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "cs-od-annase-ke-kaifasovi",
+  "expression": "Chodit od Annáše ke Kaifášovi",
+  "meaning": "Být bezvýsledně posílán z úřadu do úřadu.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. století",
+  "hook": "Proč nás úředníci posílají jako Ježíše ve Velký pátek?",
+  "story": [
+   {
+    "title": "Noc zatčení",
+    "text": "Podle Janova evangelia byl Ježíš po zatčení předveden nejprve k Annášovi, tchánovi velekněze."
+   },
+   {
+    "title": "Další dveře",
+    "text": "Annáš ho poslal spoutaného ke Kaifášovi, pak šel k Pilátovi i k Herodovi."
+   },
+   {
+    "title": "Úřady",
+    "text": "Čeština z toho udělala obraz byrokracie, kde nikdo za nic neodpovídá."
+   }
+  ],
+  "today": "Říkáme tak, když nás posílají z jedné kanceláře do druhé.",
+  "examples": [
+   "Chodil jsem s tou žádostí od Annáše ke Kaifášovi.",
+   "Na úřadě nás posílali od Annáše ke Kaifášovi."
+  ],
+  "quiz": {
+   "question": "Ke komu poslal Annáš Ježíše?",
+   "choices": [
+    "Ke Kaifášovi",
+    "K Herodovi",
+    "K císaři"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-umyt-si-ruce",
+  "expression": "Umýt si nad něčím ruce",
+  "meaning": "Zříct se odpovědnosti.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. století",
+  "hook": "Jaké gesto římského místodržitele přešlo do jazyka?",
+  "story": [
+   {
+    "title": "Soud",
+    "text": "Podle Matoušova evangelia Pilát vidí, že dav se bouří a chce rozsudek."
+   },
+   {
+    "title": "Mísa s vodou",
+    "text": "Umyje si ruce před lidmi a prohlásí, že je nevinen krví toho člověka."
+   },
+   {
+    "title": "Prázdné gesto",
+    "text": "Rozsudek ale vydá. Od té doby znamená umýt si ruce dělat, že s věcí nemáme nic společného."
+   }
+  ],
+  "today": "Říkáme tak o někom, kdo se vyhýbá odpovědnosti.",
+  "examples": [
+   "Šéf si nad tím umyl ruce.",
+   "Nemůžeš si nad tím umýt ruce, byl to tvůj nápad."
+  ],
+  "quiz": {
+   "question": "Kdo si podle evangelia umyl ruce?",
+   "choices": [
+    "Pilát",
+    "Kaifáš",
+    "Petr"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-neverici-tomas",
+  "expression": "Nevěřící Tomáš",
+  "meaning": "Člověk, který neuvěří, dokud sám neuvidí.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. století",
+  "hook": "Kterého apoštola si pamatujeme kvůli jediné pochybnosti?",
+  "story": [
+   {
+    "title": "Nepřítomen",
+    "text": "Podle Janova evangelia nebyl apoštol Tomáš s ostatními, když se jim zjevil vzkříšený Ježíš."
+   },
+   {
+    "title": "Podmínka",
+    "text": "Řekl, že neuvěří, dokud nevloží prst do jeho ran."
+   },
+   {
+    "title": "Důkaz",
+    "text": "O osm dní později mu Ježíš rány ukázal. Caravaggio tu scénu namaloval s nezvyklým realismem."
+   }
+  ],
+  "today": "Tak říkáme skeptikovi, který chce důkazy.",
+  "examples": [
+   "Nebuď nevěřící Tomáš a podívej se sám.",
+   "Jako nevěřící Tomáš chtěl vidět čísla."
+  ],
+  "quiz": {
+   "question": "Co chtěl Tomáš udělat?",
+   "choices": [
+    "Dotknout se ran",
+    "Vidět hrob",
+    "Slyšet anděla"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-marnotratny-syn",
+  "expression": "Marnotratný syn",
+  "meaning": "Člověk, který promrhal majetek nebo odešel a vrací se zkroušený.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. století",
+  "hook": "Proč otec vystrojil hostinu synovi, který všechno prohýřil?",
+  "story": [
+   {
+    "title": "Podobenství",
+    "text": "V Lukášově evangeliu si mladší syn vyžádá podíl na dědictví a promarní ho v cizí zemi."
+   },
+   {
+    "title": "U vepřů",
+    "text": "Za hladu pase vepře a závidí jim krmení. Rozhodne se vrátit."
+   },
+   {
+    "title": "Hostina",
+    "text": "Otec mu běží naproti a nechá zabít vykrmené tele. Rembrandt namaloval ten návrat na sklonku života."
+   }
+  ],
+  "today": "Dnes tak žertem říkáme tomu, kdo se po dlouhé době vrací.",
+  "examples": [
+   "Marnotratný syn je zpátky!",
+   "Vrátil se do firmy jako marnotratný syn."
+  ],
+  "quiz": {
+   "question": "Co udělal otec?",
+   "choices": [
+    "Uspořádal hostinu",
+    "Vyhnal ho",
+    "Poslal ho pracovat"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-zaslibena-zeme",
+  "expression": "Zaslíbená země",
+  "meaning": "Místo, které má splnit všechny sny.",
+  "level": 2,
+  "theme": "church",
+  "era": "Starověk",
+  "hook": "Jak se biblická krajina stala cílem všech snílků?",
+  "story": [
+   {
+    "title": "Mojžíš",
+    "text": "Podle Bible slíbil Bůh Izraelitům zemi „oplývající mlékem a strdím“. Mojžíš je k ní vedl pouští."
+   },
+   {
+    "title": "Pohled z hory",
+    "text": "Sám do ní nevstoupil: viděl ji jen z hory Nebo před svou smrtí."
+   },
+   {
+    "title": "Dnes",
+    "text": "Zaslíbenou zemí se pak nazývalo každé místo naděje, například Amerika pro vystěhovalce."
+   }
+  ],
+  "today": "Říkáme tak o místě, které láká slibem lepšího života.",
+  "examples": [
+   "Pro programátory je Silicon Valley zaslíbená země.",
+   "Hledali svou zaslíbenou zemi za oceánem."
+  ],
+  "quiz": {
+   "question": "Odkud viděl Mojžíš zaslíbenou zemi?",
+   "choices": [
+    "Z hory Nebo",
+    "Z Jeruzaléma",
+    "Z Egypta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-jidasuv-polibek",
+  "expression": "Jidášův polibek",
+  "meaning": "Zrada skrytá za projevem přátelství.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. století",
+  "hook": "Proč je nejznámější polibek dějin znamením zrady?",
+  "story": [
+   {
+    "title": "Znamení",
+    "text": "Podle evangelií se Jidáš domluvil s vojáky: koho políbím, ten to je."
+   },
+   {
+    "title": "Getsemany",
+    "text": "V zahradě přistoupil k Ježíši, pozdravil ho a políbil. Vojáci ho hned zatkli."
+   },
+   {
+    "title": "Cena",
+    "text": "Za zradu dostal třicet stříbrných. Odtud také jidášský groš."
+   }
+  ],
+  "today": "Tak mluvíme o falešné přízni, za kterou se skrývá zrada.",
+  "examples": [
+   "Jeho pochvala byla Jidášův polibek.",
+   "Dostal od kolegy Jidášův polibek."
+  ],
+  "quiz": {
+   "question": "Kolik stříbrných dostal Jidáš?",
+   "choices": [
+    "Třicet",
+    "Deset",
+    "Sto"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-babylonske-zmateni",
+  "expression": "Babylonské zmatení jazyků",
+  "meaning": "Situace, kdy si nikdo nerozumí.",
+  "level": 2,
+  "theme": "church",
+  "era": "Starověk",
+  "hook": "Proč lidé přestali dostavět věž až do nebe?",
+  "story": [
+   {
+    "title": "Věž",
+    "text": "Podle knihy Genesis chtěli lidé postavit věž, jejíž vrchol by sahal do nebe."
+   },
+   {
+    "title": "Trest",
+    "text": "Bůh jim zmátl jazyky, takže si přestali rozumět a stavbu opustili."
+   },
+   {
+    "title": "Babylon",
+    "text": "Město dostalo jméno Bábel a příběh se spojuje s babylonskými stupňovitými chrámy."
+   }
+  ],
+  "today": "Říkáme tak, když se lidé nemohou domluvit.",
+  "examples": [
+   "Na mezinárodní poradě bylo babylonské zmatení jazyků.",
+   "V té diskusi je babylonské zmatení pojmů."
+  ],
+  "quiz": {
+   "question": "Co chtěli lidé postavit?",
+   "choices": [
+    "Věž do nebe",
+    "Archu",
+    "Chrám"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-jako-mana-z-nebe",
+  "expression": "Jako mana z nebe",
+  "meaning": "Nečekaná a velmi vítaná pomoc.",
+  "level": 1,
+  "theme": "church",
+  "era": "Starověk",
+  "hook": "Co jedli Izraelité čtyřicet let na poušti?",
+  "story": [
+   {
+    "title": "Hlad",
+    "text": "Podle knihy Exodus Izraelité na poušti reptali hladem."
+   },
+   {
+    "title": "Ranní zázrak",
+    "text": "Každé ráno ležel na zemi bílý pokrm, sladký jako med. Nazvali ho mana."
+   },
+   {
+    "title": "Pomoc shůry",
+    "text": "Od té doby přichází jako mana z nebe vše, co pomůže v nouzi."
+   }
+  ],
+  "today": "Říkáme tak o pomoci, která přijde právě včas.",
+  "examples": [
+   "Ta zakázka přišla jako mana z nebe.",
+   "Výplata mi přišla jako mana z nebe."
+  ],
+  "quiz": {
+   "question": "Jakou chuť měla mana?",
+   "choices": [
+    "Sladkou jako med",
+    "Slanou",
+    "Kyselou"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-na-svateho-dyndy",
+  "expression": "Na svatého Dyndy",
+  "meaning": "Nikdy.",
+  "level": 2,
+  "theme": "church",
+  "era": "Lidová tradice",
+  "hook": "Kdy slaví svátek světec, který neexistuje?",
+  "story": [
+   {
+    "title": "Kalendář svatých",
+    "text": "Dřív se termíny počítaly podle svátků svatých: o svatém Martinu, o svatém Jiří."
+   },
+   {
+    "title": "Vymyšlený světec",
+    "text": "Svatý Dyndy v kalendáři není. Termín na jeho svátek proto nikdy nenastane."
+   },
+   {
+    "title": "Příbuzní",
+    "text": "Podobně se říká „až naprší a uschne“ nebo „až kozy budou prdět“."
+   }
+  ],
+  "today": "Říkáme tak o slibu, který se nesplní.",
+  "examples": [
+   "Peníze ti vrátí na svatého Dyndy.",
+   "Opravu slíbili na svatého Dyndy."
+  ],
+  "quiz": {
+   "question": "Kdy je svátek svatého Dyndy?",
+   "choices": [
+    "Nikdy",
+    "V listopadu",
+    "O Vánocích"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-doba-temna",
+  "expression": "Doba temna",
+  "meaning": "Období úpadku, útlaku a zákazu svobodného myšlení.",
+  "level": 2,
+  "theme": "church",
+  "era": "1620–1780",
+  "hook": "Proč se jedné době českých dějin říká temno?",
+  "story": [
+   {
+    "title": "Bílá hora",
+    "text": "Po prohrané bitvě na Bílé hoře v roce 1620 následovaly popravy a rekatolizace. Protestanti museli konvertovat, nebo odejít."
+   },
+   {
+    "title": "Exil",
+    "text": "Do exilu odešel i Jan Amos Komenský a s ním velká část vzdělanců."
+   },
+   {
+    "title": "Jirásek",
+    "text": "Alois Jirásek nazval toto období v románu *Temno* z roku 1915. Dnes historici upozorňují i na barokní umění té doby."
+   }
+  ],
+  "today": "Dnes tak mluvíme o každém období úpadku.",
+  "examples": [
+   "Pro kulturu to byla doba temna.",
+   "Firma prožívá svou dobu temna."
+  ],
+  "quiz": {
+   "question": "Kdo napsal román Temno?",
+   "choices": [
+    "Alois Jirásek",
+    "Božena Němcová",
+    "Karel Čapek"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-achillova-pata",
+  "expression": "Achillova pata",
+  "meaning": "Nejslabší místo.",
+  "level": 1,
+  "theme": "war",
+  "era": "Starověk",
+  "hook": "Proč měl nezranitelný hrdina jedno slabé místo?",
+  "story": [
+   {
+    "title": "Řeka Styx",
+    "text": "Podle pozdější verze mýtu ho matka Thetis ponořila do řeky Styx, aby byl nesmrtelný."
+   },
+   {
+    "title": "Prsty matky",
+    "text": "Držela ho však za patu, kam voda nedosáhla."
+   },
+   {
+    "title": "Paridův šíp",
+    "text": "U Tróje ho šíp prince Parida zasáhl právě do paty. Šlacha nad ní nese jeho jméno."
+   }
+  ],
+  "today": "Tak říkáme slabině, která může všechno zničit.",
+  "examples": [
+   "Obrana je Achillova pata týmu.",
+   "Jeho Achillovou patou je netrpělivost."
+  ],
+  "quiz": {
+   "question": "Kdo zabil Achilla?",
+   "choices": [
+    "Paris",
+    "Hektor",
+    "Odysseus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-gordicky-uzel",
+  "expression": "Rozetnout gordický uzel",
+  "meaning": "Vyřešit složitý problém jediným rázným činem.",
+  "level": 2,
+  "theme": "court",
+  "era": "333 př. n. l.",
+  "hook": "Jak Alexandr Veliký vyřešil hádanku, kterou nikdo nerozluštil?",
+  "story": [
+   {
+    "title": "Vůz",
+    "text": "Ve městě Gordion stál starý královský vůz přivázaný neobyčejně spleteným uzlem."
+   },
+   {
+    "title": "Věštba",
+    "text": "Kdo uzel rozváže, bude vládnout Asii. Nikdo to nedokázal."
+   },
+   {
+    "title": "Meč",
+    "text": "Roku 333 př. n. l. ho Alexandr podle známé verze prostě rozťal mečem."
+   }
+  ],
+  "today": "Říkáme tak o odvážném, jednoduchém řešení.",
+  "examples": [
+   "Nová ředitelka rozťala gordický uzel.",
+   "Místo dlouhých jednání rozťali gordický uzel."
+  ],
+  "quiz": {
+   "question": "Co měl získat ten, kdo uzel rozváže?",
+   "choices": [
+    "Vládu nad Asií",
+    "Ruku princezny",
+    "Zlaté rouno"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-lvi-podil",
+  "expression": "Lví podíl",
+  "meaning": "Největší část.",
+  "level": 1,
+  "theme": "court",
+  "era": "Starověk",
+  "hook": "Jak lev rozdělil kořist s ostatními zvířaty?",
+  "story": [
+   {
+    "title": "Bajka",
+    "text": "Ve Faidrově bajce loví lev společně s krávou, kozou a ovcí."
+   },
+   {
+    "title": "Dělení",
+    "text": "Rozdělí kořist na čtyři díly. První si vezme jako král, druhý jako společník, třetí jako nejsilnější."
+   },
+   {
+    "title": "Výhrůžka",
+    "text": "Kdo sáhne na čtvrtý, ať se má na pozoru. Lví podíl je tak všechno."
+   }
+  ],
+  "today": "Dnes tak mluvíme prostě o největší části.",
+  "examples": [
+   "Lví podíl rozpočtu spolkla reklama.",
+   "Lví podíl práce udělala Jana."
+  ],
+  "quiz": {
+   "question": "Kdo napsal bajku o lvím dělení?",
+   "choices": [
+    "Faidros",
+    "Ezop z Prahy",
+    "Homér"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-zlata-stredni-cesta",
+  "expression": "Zlatá střední cesta",
+  "meaning": "Rozumné řešení uprostřed, bez extrémů.",
+  "level": 1,
+  "theme": "court",
+  "era": "1. století př. n. l.",
+  "hook": "Kdo nazval umírněnost zlatem?",
+  "story": [
+   {
+    "title": "Horatius",
+    "text": "Římský básník Horatius chválí v jedné ódě „zlatou střednost“, aurea mediocritas."
+   },
+   {
+    "title": "Bouře",
+    "text": "Píše, že vysoké borovice láme vítr častěji a vysoké věže padají s větším rachotem."
+   },
+   {
+    "title": "Aristotelés",
+    "text": "Už dřív Aristotelés učil, že ctnost leží mezi dvěma krajnostmi."
+   }
+  ],
+  "today": "Říkáme tak kompromisu bez přehánění.",
+  "examples": [
+   "Mezi prací a odpočinkem hledám zlatou střední cestu.",
+   "Zvolili zlatou střední cestu."
+  ],
+  "quiz": {
+   "question": "Jak zní latinsky?",
+   "choices": [
+    "Aurea mediocritas",
+    "Carpe diem",
+    "Festina lente"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-ariadnina-nit",
+  "expression": "Ariadnina nit",
+  "meaning": "Vodítko, které pomůže z bludiště nebo složité situace.",
+  "level": 2,
+  "theme": "court",
+  "era": "Starověk",
+  "hook": "Jak se Théseus dostal z labyrintu?",
+  "story": [
+   {
+    "title": "Labyrint",
+    "text": "Na Krétě žil v bludišti Mínotauros, napůl člověk, napůl býk."
+   },
+   {
+    "title": "Klubko",
+    "text": "Královská dcera Ariadna dala hrdinovi Théseovi klubko nitě. Odvíjel ji za sebou."
+   },
+   {
+    "title": "Cesta zpět",
+    "text": "Po zabití netvora se podle nitě vrátil ven."
+   }
+  ],
+  "today": "Říkáme tak o vodítku, které pomůže najít řešení.",
+  "examples": [
+   "Ten dopis byl Ariadninou nití celého vyšetřování.",
+   "Potřebuju nějakou Ariadninu nit v těch předpisech."
+  ],
+  "quiz": {
+   "question": "Kdo dal Théseovi nit?",
+   "choices": [
+    "Ariadna",
+    "Médeia",
+    "Athéna"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-prokrustovo-loze",
+  "expression": "Prokrustovo lože",
+  "meaning": "Násilné přizpůsobování všeho jedné šabloně.",
+  "level": 3,
+  "theme": "court",
+  "era": "Starověk",
+  "hook": "Jak loupežník Prokrustés hostil pocestné?",
+  "story": [
+   {
+    "title": "Lůžko",
+    "text": "Podle řeckého mýtu nabízel Prokrustés pocestným nocleh na svém loži."
+   },
+   {
+    "title": "Krutá míra",
+    "text": "Kdo byl kratší, tomu natahoval údy. Kdo delší, tomu je usekl."
+   },
+   {
+    "title": "Konec",
+    "text": "Hrdina Théseus ho nakonec potrestal stejným způsobem."
+   }
+  ],
+  "today": "Říkáme tak o pravidlech, která nutí realitu do předem dané formy.",
+  "examples": [
+   "Školní osnovy jsou pro talentované děti Prokrustovo lože.",
+   "Tabulky jsou Prokrustovo lože pro složitou realitu."
+  ],
+  "quiz": {
+   "question": "Kdo potrestal Prokrusta?",
+   "choices": [
+    "Théseus",
+    "Hérakles",
+    "Perseus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-defenestrace",
+  "expression": "Defenestrovat někoho",
+  "meaning": "Náhle a ponižujícím způsobem někoho zbavit funkce.",
+  "level": 2,
+  "theme": "court",
+  "era": "1419, 1618",
+  "hook": "Proč je vyhazování z oken pražská specialita?",
+  "story": [
+   {
+    "title": "První defenestrace",
+    "text": "Roku 1419 vtrhli husité do Novoměstské radnice a vyhodili konšely z oken. Začaly husitské války."
+   },
+   {
+    "title": "Druhá",
+    "text": "Roku 1618 vyhodili čeští stavové z okna Pražského hradu dva místodržící a písaře. Přežili pád."
+   },
+   {
+    "title": "Válka",
+    "text": "Druhá defenestrace stála na počátku třicetileté války. Slovo pochází z latinského fenestra, okno."
+   }
+  ],
+  "today": "Dnes tak žertem říkáme o náhlém sesazení.",
+  "examples": [
+   "Ředitele defenestrovali na valné hromadě.",
+   "Byla to politická defenestrace."
+  ],
+  "quiz": {
+   "question": "Co znamená latinsky fenestra?",
+   "choices": [
+    "Okno",
+    "Věž",
+    "Hrad"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-za-cisare-pana",
+  "expression": "Za císaře pána",
+  "meaning": "Kdysi dávno, za starých časů.",
+  "level": 1,
+  "theme": "court",
+  "era": "1848–1916",
+  "hook": "Kdo byl ten císař, o kterém se mluví dodnes?",
+  "story": [
+   {
+    "title": "Dlouhá vláda",
+    "text": "František Josef I. vládl Rakousku od roku 1848 do roku 1916, celých šedesát osm let."
+   },
+   {
+    "title": "Celý život",
+    "text": "Pro několik generací byl císař prostě vždycky. Jeho portrét visel v každé škole i hospodě."
+   },
+   {
+    "title": "Švejk",
+    "text": "Haškův Švejk o něm mluví s nekonečnou loajalitou, kterou nikdo nebere vážně."
+   }
+  ],
+  "today": "Říkáme tak o něčem velmi starém nebo zastaralém.",
+  "examples": [
+   "Tyhle předpisy jsou ještě za císaře pána.",
+   "To auto pamatuje časy za císaře pána."
+  ],
+  "quiz": {
+   "question": "Jak dlouho vládl František Josef I.?",
+   "choices": [
+    "68 let",
+    "20 let",
+    "40 let"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-augiasuv-chlev",
+  "expression": "Augiášův chlév",
+  "meaning": "Strašný nepořádek, zanedbaný stav.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Starověk",
+  "hook": "Jak Hérakles vyčistil chlév, kde se třicet let neuklízelo?",
+  "story": [
+   {
+    "title": "Úkol",
+    "text": "Jedním z dvanácti úkolů Héraklových bylo vyčistit chlévy krále Augiáše za jediný den."
+   },
+   {
+    "title": "Tisíce kusů",
+    "text": "Byly v nich tisíce kusů dobytka a hnůj se nevyklízel celé roky."
+   },
+   {
+    "title": "Řeky",
+    "text": "Hérakles odklonil dvě řeky a nechal je proudit chlévy. Voda je vypláchla."
+   }
+  ],
+  "today": "Říkáme tak o místě nebo úřadu, kde vládne nepořádek.",
+  "examples": [
+   "Jeho pokoj je Augiášův chlév.",
+   "Nový ministr zdědil Augiášův chlév."
+  ],
+  "quiz": {
+   "question": "Jak Hérakles vyčistil chlévy?",
+   "choices": [
+    "Odklonil řeky",
+    "Spálil je",
+    "Nechal je vyklidit otroky"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-sisyfovska-prace",
+  "expression": "Sisyfovská práce",
+  "meaning": "Nekonečná, marná námaha.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Starověk",
+  "hook": "Proč valí Sisyfos kámen dodnes?",
+  "story": [
+   {
+    "title": "Trest",
+    "text": "Král Sisyfos podle řeckého mýtu oklamal bohy, dokonce i smrt."
+   },
+   {
+    "title": "Kámen",
+    "text": "V podsvětí musí valit obrovský kámen do kopce. Těsně pod vrcholem mu vždy sklouzne dolů."
+   },
+   {
+    "title": "Camus",
+    "text": "Filosof Albert Camus napsal, že si musíme představit Sisyfa šťastného."
+   }
+  ],
+  "today": "Říkáme tak o práci, která nikdy neskončí.",
+  "examples": [
+   "Uklízet s malými dětmi je sisyfovská práce.",
+   "Boj s byrokracií je sisyfovská práce."
+  ],
+  "quiz": {
+   "question": "Co musí Sisyfos dělat?",
+   "choices": [
+    "Valit kámen do kopce",
+    "Nosit vodu v sítu",
+    "Hlídat stádo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-tantalova-muka",
+  "expression": "Tantalova muka",
+  "meaning": "Utrpení člověka, který má touhu na dosah, ale nemůže ji uspokojit.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Starověk",
+  "hook": "Co zakusil král, který stál ve vodě a umíral žízní?",
+  "story": [
+   {
+    "title": "Zločin",
+    "text": "Král Tantalos podle mýtu zkoušel vševědoucnost bohů a nabídl jim hrozný pokrm."
+   },
+   {
+    "title": "Trest",
+    "text": "V podsvětí stojí po krk ve vodě pod stromem s ovocem."
+   },
+   {
+    "title": "Nedosažitelné",
+    "text": "Když se skloní pít, voda ustoupí. Když natáhne ruku, větve se zvednou."
+   }
+  ],
+  "today": "Říkáme tak o mučivé blízkosti něčeho nedosažitelného.",
+  "examples": [
+   "Držet dietu vedle cukrárny jsou Tantalova muka.",
+   "Čekat na výsledky byla Tantalova muka."
+  ],
+  "quiz": {
+   "question": "Kde stojí Tantalos?",
+   "choices": [
+    "Ve vodě pod ovocným stromem",
+    "Na hoře",
+    "V labyrintu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-je-mi-to-burt",
+  "expression": "Je mi to buřt",
+  "meaning": "Je mi to jedno.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "19. století",
+  "hook": "Proč je lhostejnost v češtině klobása?",
+  "story": [
+   {
+    "title": "Buřt",
+    "text": "Slovo buřt pochází z němčiny, z Wurst, klobása."
+   },
+   {
+    "title": "Německý vzor",
+    "text": "Němci říkají „Das ist mir Wurst“: je mi to klobása, tedy jedno. Klobása má dva konce, oba stejné."
+   },
+   {
+    "title": "Čeština",
+    "text": "Česká hovorová řeč převzala obrat i se slovem."
+   }
+  ],
+  "today": "Říkáme tak hovorově, když nám na něčem nezáleží.",
+  "examples": [
+   "Kam půjdeme? Mně je to buřt.",
+   "Je mu buřt, co si ostatní myslí."
+  ],
+  "quiz": {
+   "question": "Z jakého jazyka pochází buřt?",
+   "choices": [
+    "Z němčiny",
+    "Z maďarštiny",
+    "Z latiny"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-kde-se-pivo-vari",
+  "expression": "Kde se pivo vaří, tam se dobře daří",
+  "meaning": "Kde je pivovar, tam je blahobyt.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Lidová tradice",
+  "hook": "Proč je pivo v Čechách víc než nápoj?",
+  "story": [
+   {
+    "title": "Pivovary",
+    "text": "Česká města měla už ve středověku várečné právo. Pivovar znamenal peníze a práci."
+   },
+   {
+    "title": "Plzeň",
+    "text": "Roku 1842 uvařil sládek Josef Groll v Plzni první světlý ležák. Plzeňský typ dobyl svět."
+   },
+   {
+    "title": "Dnes",
+    "text": "Češi patří ke světovým rekordmanům ve spotřebě piva na hlavu."
+   }
+  ],
+  "today": "Říkáme tak s úsměvem o pivovarnických městech nebo hospodách.",
+  "examples": [
+   "Žatec, Plzeň, Budějovice: kde se pivo vaří, tam se dobře daří.",
+   "Kde se pivo vaří, tam se dobře daří, řekl starosta u nového pivovaru."
+  ],
+  "quiz": {
+   "question": "Kdo uvařil první plzeňský ležák?",
+   "choices": [
+    "Josef Groll",
+    "Bedřich Smetana",
+    "Tomáš Baťa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-xantipa",
+  "expression": "Být Xantipa",
+  "meaning": "Být hašteřivou, hubatou ženou.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "5. století př. n. l.",
+  "hook": "Jak se jméno manželky filosofa stalo nadávkou?",
+  "story": [
+   {
+    "title": "Sókratova žena",
+    "text": "Xanthippé byla manželkou filosofa Sókrata. Pozdější autoři ji líčí jako hádavou."
+   },
+   {
+    "title": "Anekdota",
+    "text": "Podle jedné historky na Sókrata křičela a pak ho polila vodou. Filosof prý řekl: po hromech přichází déšť."
+   },
+   {
+    "title": "Jméno",
+    "text": "Tak se Xantipa stala jménem pro hašteřivou ženu."
+   }
+  ],
+  "today": "Dnes je to dost hrubé označení, používá se spíš žertem.",
+  "examples": [
+   "Nebuď xantipa a pojď s námi.",
+   "V té hře hrála xantipu."
+  ],
+  "quiz": {
+   "question": "Čí manželkou byla Xanthippé?",
+   "choices": [
+    "Sókratovou",
+    "Platónovou",
+    "Homérovou"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-krokodyli-slzy",
+  "expression": "Krokodýlí slzy",
+  "meaning": "Předstíraný, falešný soucit.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Středověk",
+  "hook": "Pláče krokodýl nad svou obětí?",
+  "story": [
+   {
+    "title": "Bestiáře",
+    "text": "Středověké knihy o dalekých zemích tvrdily, že krokodýl pláče, když požírá člověka."
+   },
+   {
+    "title": "Falešný žal",
+    "text": "Pláč dravce nad kořistí se stal obrazem pokrytectví."
+   },
+   {
+    "title": "Biologie",
+    "text": "Krokodýlům opravdu při jídle slzí oči, ale ne ze smutku."
+   }
+  ],
+  "today": "Tak mluvíme o někom, kdo předstírá soucit.",
+  "examples": [
+   "Neplač krokodýlí slzy, sám jsi to udělal.",
+   "Ronil krokodýlí slzy nad zavřenou továrnou."
+  ],
+  "quiz": {
+   "question": "Co znamenají krokodýlí slzy?",
+   "choices": [
+    "Falešný žal",
+    "Velkou radost",
+    "Upřímný smutek"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-labuti-pisen",
+  "expression": "Labutí píseň",
+  "meaning": "Poslední dílo nebo výkon před koncem.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Starověk",
+  "hook": "Proč měla labuť zpívat před smrtí?",
+  "story": [
+   {
+    "title": "Víra",
+    "text": "Staří Řekové věřili, že labuť, pták Apollónův, zpívá nejkrásněji těsně před smrtí."
+   },
+   {
+    "title": "Sókratés",
+    "text": "V Platónově *Faidónu* říká Sókratés, že labutě zpívají radostí, protože jdou k bohu."
+   },
+   {
+    "title": "Poslední dílo",
+    "text": "Tak se labutí písní začalo říkat poslednímu dílu umělce."
+   }
+  ],
+  "today": "Říkáme tak o posledním koncertu či knize.",
+  "examples": [
+   "Ten koncert byl jeho labutí písní.",
+   "Poslední román byl labutí písní autora."
+  ],
+  "quiz": {
+   "question": "Kterému bohu patřila labuť?",
+   "choices": [
+    "Apollónovi",
+    "Áreovi",
+    "Poseidónovi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-chleba-a-her",
+  "expression": "Chléb a hry",
+  "meaning": "Lid chce jen jídlo a zábavu, ne politiku.",
+  "level": 2,
+  "theme": "stage",
+  "era": "2. století",
+  "hook": "Čím si římští císaři kupovali klid?",
+  "story": [
+   {
+    "title": "Satira",
+    "text": "Juvenalis se vysmíval, že římský lid, který kdysi rozdával moc, chce už jen dvě věci: chléb a hry."
+   },
+   {
+    "title": "Rozdávání",
+    "text": "Císaři rozdávali obilí a pořádali závody v Circu Maximu a zápasy gladiátorů."
+   },
+   {
+    "title": "Politika",
+    "text": "Tak odváděli pozornost od státních věcí."
+   }
+  ],
+  "today": "Říkáme tak o zábavě, která má lidi odvést od důležitých věcí.",
+  "examples": [
+   "Před volbami samé slavnosti? Chléb a hry.",
+   "Televize nám dává chléb a hry."
+  ],
+  "quiz": {
+   "question": "Kde se v Římě konaly závody vozů?",
+   "choices": [
+    "V Circu Maximu",
+    "V Pantheonu",
+    "Na Kapitolu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-pandorina-skrinka",
+  "expression": "Otevřít Pandořinu skříňku",
+  "meaning": "Spustit řadu nečekaných potíží.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Starověk",
+  "hook": "Co bylo v nádobě, kterou žena nesměla otevřít?",
+  "story": [
+   {
+    "title": "Dar bohů",
+    "text": "Podle Hésioda poslal Zeus na zem Pandoru, první ženu, s nádobou, kterou nesměla otevřít."
+   },
+   {
+    "title": "Zvědavost",
+    "text": "Pandora ji otevřela a ven vylétla všechna zla světa: nemoci, dřina, smrt."
+   },
+   {
+    "title": "Naděje",
+    "text": "Na dně zůstala jen naděje. Ze džbánu se v pozdější tradici stala skříňka."
+   }
+  ],
+  "today": "Říkáme tak o rozhodnutí, které spustí řetěz problémů.",
+  "examples": [
+   "Tím zákonem otevřeli Pandořinu skříňku.",
+   "Ten dotaz otevřel Pandořinu skříňku."
+  ],
+  "quiz": {
+   "question": "Co zůstalo na dně?",
+   "choices": [
+    "Naděje",
+    "Láska",
+    "Moudrost"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-co-cech-to-muzikant",
+  "expression": "Co Čech, to muzikant",
+  "meaning": "Češi jsou národ hudebníků.",
+  "level": 1,
+  "theme": "stage",
+  "era": "18. století",
+  "hook": "Jak se malá země stala „konzervatoří Evropy“?",
+  "story": [
+   {
+    "title": "Venkovské školy",
+    "text": "V 18. století učili v Čechách venkovští kantoři děti zpívat a hrát na nástroje. Hudba patřila k výuce."
+   },
+   {
+    "title": "Konzervatoř Evropy",
+    "text": "Anglický historik hudby Charles Burney, který zemí cestoval, nazval Čechy „konzervatoří Evropy“."
+   },
+   {
+    "title": "Slavní",
+    "text": "Čeští hudebníci působili po celé Evropě, od Myslivečka po Dvořáka."
+   }
+  ],
+  "today": "Říkáme tak, když se někdo projeví hudebním talentem.",
+  "examples": [
+   "Hned vzal kytaru a hrál. Co Čech, to muzikant.",
+   "Na svatbě hrála celá rodina: co Čech, to muzikant."
+  ],
+  "quiz": {
+   "question": "Kdo nazval Čechy konzervatoří Evropy?",
+   "choices": [
+    "Charles Burney",
+    "Mozart",
+    "Napoleon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-mirek-dusin",
+  "expression": "Být jako Mirek Dušín",
+  "meaning": "Být až příliš vzorný, bezchybný.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1938",
+  "hook": "Kdo je nejvzornější chlapec české literatury?",
+  "story": [
+   {
+    "title": "Rychlé šípy",
+    "text": "Jaroslav Foglar vydával od roku 1938 komiks o klubu chlapců Rychlé šípy."
+   },
+   {
+    "title": "Vůdce",
+    "text": "Vede ho Mirek Dušín: vždy čestný, statečný a ochotný pomoci."
+   },
+   {
+    "title": "Ironie",
+    "text": "Pro dospělé se z něj stal symbol až nesnesitelné ctnosti."
+   }
+  ],
+  "today": "Říkáme tak, někdy s ironií, o vzorném člověku.",
+  "examples": [
+   "Nedělej Mirka Dušína a pojď se bavit.",
+   "Ten nový kolega je hotový Mirek Dušín."
+  ],
+  "quiz": {
+   "question": "Kdo vymyslel Rychlé šípy?",
+   "choices": [
+    "Jaroslav Foglar",
+    "Karel Čapek",
+    "Josef Lada"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-mezi-skyllou-a-charybdou",
+  "expression": "Mezi Skyllou a Charybdou",
+  "meaning": "Mezi dvěma stejně velkými nebezpečími.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Starověk",
+  "hook": "Kudy proplul Odysseus mezi dvěma netvory?",
+  "story": [
+   {
+    "title": "Úžina",
+    "text": "V Homérově *Odysseji* musí Odysseus proplout úžinou, kde na jedné straně číhá šestihlavá Skylla."
+   },
+   {
+    "title": "Vír",
+    "text": "Na druhé straně je Charybda, vír, který polyká lodě."
+   },
+   {
+    "title": "Volba",
+    "text": "Odysseus volí menší zlo: pluje blíž ke Skylle a ztratí šest mužů."
+   }
+  ],
+  "today": "Říkáme tak o volbě mezi dvěma zly.",
+  "examples": [
+   "Firma je mezi Skyllou a Charybdou: propouštět, nebo zkrachovat.",
+   "Ocitl se mezi Skyllou a Charybdou."
+  ],
+  "quiz": {
+   "question": "Co je Charybda?",
+   "choices": [
+    "Vír",
+    "Drak",
+    "Útes"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-spanelska-vesnice",
+  "expression": "Je to pro mě španělská vesnice",
+  "meaning": "Je to pro mě úplně nesrozumitelné.",
+  "level": 2,
+  "theme": "trade",
+  "era": "16. století",
+  "hook": "Proč Češi říkají „španělské vesnice“ a Němci „české vesnice“?",
+  "story": [
+   {
+    "title": "Neznámá jména",
+    "text": "Ve střední Evropě zněla jména španělských míst cize a nesrozumitelně."
+   },
+   {
+    "title": "Zrcadlo",
+    "text": "Němci naopak říkají böhmische Dörfer, české vesnice: česká místní jména jim zněla jako hádanka."
+   },
+   {
+    "title": "Obrat",
+    "text": "Čeština převzala španělskou variantu. Každý národ si tak vybral za nesrozumitelné své sousedy."
+   }
+  ],
+  "today": "Říkáme tak o něčem, čemu vůbec nerozumíme.",
+  "examples": [
+   "Kvantová fyzika je pro mě španělská vesnice.",
+   "Daňové přiznání je pro něj španělská vesnice."
+  ],
+  "quiz": {
+   "question": "Jak říkají totéž Němci?",
+   "choices": [
+    "České vesnice",
+    "Polské vesnice",
+    "Ruské vesnice"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-mit-fortel",
+  "expression": "Mít fortel",
+  "meaning": "Mít zručnost a praktický důvtip.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Řemeslná tradice",
+  "hook": "Jak se z německé „výhody“ stal český řemeslný um?",
+  "story": [
+   {
+    "title": "Řemeslníci",
+    "text": "V cechovních dílnách se tovaryši učili od mistrů nejen řemeslo, ale i triky."
+   },
+   {
+    "title": "Slovo",
+    "text": "Fortel přišel z němčiny, z Vorteil, výhoda. Kdo měl fortel, znal výhodný způsob, jak věc udělat."
+   },
+   {
+    "title": "Dnes",
+    "text": "Fortel je to, co se nenaučíte z knihy: šikovnost a cit."
+   }
+  ],
+  "today": "Říkáme tak o někom šikovném.",
+  "examples": [
+   "Děda měl fortel, opravil všechno.",
+   "Na tuhle práci je potřeba fortel."
+  ],
+  "quiz": {
+   "question": "Z jakého slova pochází fortel?",
+   "choices": [
+    "Z německého Vorteil",
+    "Z latinského fortis",
+    "Z francouzského fort"
+   ],
+   "answer": 0
+  }
  }
 ]

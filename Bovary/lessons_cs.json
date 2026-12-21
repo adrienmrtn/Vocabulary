@@ -7792,6 +7792,364 @@
   ]
  },
  {
+  "id": "cs-narodni-vybor-1918",
+  "kind": "speech",
+  "title": "Tvůj odvěký sen se stal skutkem",
+  "hand": "Národní výbor, 1918",
+  "hook": "Praha, říjnové poledne, z domů mizí rakouské orlice. **Jedna věta ohlašuje vznik nového státu.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 28. ŘÍJNA 1918",
+    "title": "Tvůj odvěký sen se stal skutkem"
+   },
+   {
+    "type": "text",
+    "text": "Podzim 1918. Rakousko-Uhersko prohrává válku a rozpadá se."
+   },
+   {
+    "type": "text",
+    "text": "28. října převezmou muži Národního výboru, mezi nimi Alois Rašín, Antonín Švehla a Vavro Šrobár, správu v Praze. Masaryk je v té chvíli ještě v Americe."
+   },
+   {
+    "type": "text",
+    "text": "Lidé čtou na ulicích provolání, které začíná slovy:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Lide československý! Tvůj odvěký sen se stal skutkem.”"
+   },
+   {
+    "type": "text",
+    "text": "Davy na Václavském náměstí strhávají císařské orlice a zpívají."
+   },
+   {
+    "type": "text",
+    "text": "Zákon o zřízení samostatného státu má jen několik článků, ale jeho první věta je ==oslovení celého národa==, ne úřední formule."
+   },
+   {
+    "type": "text",
+    "text": "28. říjen je dodnes státním svátkem."
+   }
+  ]
+ },
+ {
+  "id": "cs-masaryk-poselstvi-1918",
+  "kind": "speech",
+  "title": "První poselství",
+  "hand": "T. G. Masaryk, 1918",
+  "hook": "Profesor filosofie se vrací z exilu jako prezident. **V prvním projevu mluví o lidech, kteří o nový stát nestáli.**",
+  "cover": "lesson_p_masaryk",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_masaryk",
+    "alt": "Portrét: T. G. Masaryk",
+    "caption": "T. G. Masaryk · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 22. PROSINCE 1918",
+    "title": "První poselství"
+   },
+   {
+    "type": "text",
+    "text": "21. prosince 1918 se Tomáš Garrigue Masaryk vrací po čtyřech letech exilu do Prahy. Lidé ho vítají jako otce národa."
+   },
+   {
+    "type": "text",
+    "text": "Druhý den čte v Národním shromáždění své první poselství. Mluví i o Němcích v pohraničí, kteří chtěli zůstat v Rakousku:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Území obývané Němci je území naše a zůstane naše. My jsme stát svůj vybudovali, my jsme jej uhájili, my jej budujeme znova; přáli bychom si, aby naši Němci s námi na tom pracovali.”"
+   },
+   {
+    "type": "text",
+    "text": "Věta má dvě poloviny: ==tvrdou hranici a nabídnutou ruku==."
+   },
+   {
+    "type": "text",
+    "text": "Trojí „my jsme“ je **anafora**, která zní jako přísaha."
+   },
+   {
+    "type": "text",
+    "text": "Vztah Čechů a Němců pak určí osud republiky na dalších třicet let."
+   }
+  ]
+ },
+ {
+  "id": "cs-povstani-1945",
+  "kind": "speech",
+  "title": "Voláme všechny Čechy",
+  "hand": "Pražské povstání, 1945",
+  "hook": "Poslední dny války, Praha se zvedá proti okupantům. **Z rozhlasu zní volání, které slyší celé město.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 5. KVĚTNA 1945",
+    "title": "Voláme všechny Čechy"
+   },
+   {
+    "type": "text",
+    "text": "Květen 1945. Hitler je mrtvý, ale v Praze jsou stále německé jednotky."
+   },
+   {
+    "type": "text",
+    "text": "5. května ráno začne rozhlas vysílat česky. Kolem budovy rozhlasu na Vinohradech se rozhoří boje."
+   },
+   {
+    "type": "text",
+    "text": "Hlasatelé opakují výzvu:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Voláme všechny Čechy! Pojďte na pomoc!”"
+   },
+   {
+    "type": "text",
+    "text": "Lidé staví barikády z dlažebních kostek, tramvají i nábytku."
+   },
+   {
+    "type": "text",
+    "text": "Povstání trvá čtyři dny. 9. května přijíždí do Prahy Rudá armáda."
+   },
+   {
+    "type": "text",
+    "text": "Obyčejná slova, opakovaná znovu a znovu, ==se stala hlasem celého města==."
+   }
+  ]
+ },
+ {
+  "id": "cs-gottwald-1948",
+  "kind": "speech",
+  "title": "Právě se vracím z Hradu",
+  "hand": "Klement Gottwald, 1948",
+  "hook": "Václavské náměstí, zima, statisíce lidí. **Jedna věta oznamuje, že demokracie skončila.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 25. ÚNORA 1948",
+    "title": "Právě se vracím z Hradu"
+   },
+   {
+    "type": "text",
+    "text": "Únor 1948. Nekomunističtí ministři podali demisi, protože doufali, že vyvolají předčasné volby."
+   },
+   {
+    "type": "text",
+    "text": "Komunisté však zaplní ulice a prezident Edvard Beneš je pod tlakem."
+   },
+   {
+    "type": "text",
+    "text": "Odpoledne 25. února přichází předseda vlády Klement Gottwald na Václavské náměstí:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Právě se vracím z Hradu od prezidenta republiky.”"
+   },
+   {
+    "type": "text",
+    "text": "Gottwald oznamuje, že prezident přijal demisi ministrů a všechny jeho návrhy. Začíná čtyřicet let vlády jedné strany."
+   },
+   {
+    "type": "text",
+    "text": "O několik dní dřív stál Gottwald na balkoně paláce Kinských. Vladimír Clementis mu půjčil svou čepici. Když byl Clementis později popraven, zmizel z fotografie, ale ==čepice zůstala na Gottwaldově hlavě==."
+   },
+   {
+    "type": "text",
+    "text": "Tím příběhem otevírá Milan Kundera *Knihu smíchu a zapomnění*."
+   }
+  ]
+ },
+ {
+  "id": "cs-srpen-1968",
+  "kind": "speech",
+  "title": "Všemu lidu",
+  "hand": "Rozhlasové provolání, 1968",
+  "hook": "Noc, kdy do země vjedou cizí tanky. **Rozhlas mluví klidným hlasem, který si lidé pamatují dodnes.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 21. SRPNA 1968",
+    "title": "Všemu lidu"
+   },
+   {
+    "type": "text",
+    "text": "Jaro 1968. Alexander Dubček slibuje „socialismus s lidskou tváří“: méně cenzury, více svobody."
+   },
+   {
+    "type": "text",
+    "text": "V noci z 20. na 21. srpna vjedou do Československa vojska pěti států Varšavské smlouvy."
+   },
+   {
+    "type": "text",
+    "text": "Rozhlas čte prohlášení předsednictva strany:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Všemu lidu Československé socialistické republiky! Včera, dne 20. srpna 1968, kolem 23. hodiny večer překročila vojska Svazu sovětských socialistických republik, Polské lidové republiky, Německé demokratické republiky, Maďarské lidové republiky a Bulharské lidové republiky státní hranice Československé socialistické republiky.”"
+   },
+   {
+    "type": "text",
+    "text": "Prohlášení říká, že se to stalo bez vědomí vedení státu. ==Strohá fakta jsou silnější než výkřik.=="
+   },
+   {
+    "type": "text",
+    "text": "Rozhlasoví redaktoři vysílají dál z tajných míst. Lidé přepisují ukazatele cest, aby okupanti bloudili."
+   },
+   {
+    "type": "text",
+    "text": "Pražské jaro končí. Za půl roku se na protest upálí Jan Palach."
+   }
+  ]
+ },
+ {
+  "id": "cs-charta-77",
+  "kind": "speech",
+  "title": "Charta 77",
+  "hand": "Charta 77, 1977",
+  "hook": "Pár stránek textu, pár stovek podpisů. **Režim proti nim zahájí obrovskou kampaň.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 1. LEDNA 1977",
+    "title": "Charta 77"
+   },
+   {
+    "type": "text",
+    "text": "Sedmdesátá léta, normalizace. Cenzura, strach a mlčení."
+   },
+   {
+    "type": "text",
+    "text": "Skupina lidí sepíše prohlášení a vyzve stát, aby dodržoval lidská práva, k nimž se sám zavázal."
+   },
+   {
+    "type": "text",
+    "text": "Text definuje, čím Charta je:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Charta 77 je volné, neformální a otevřené společenství lidí různých přesvědčení, různé víry a různých profesí, které spojuje vůle jednotlivě i společně se zasazovat o respektování občanských a lidských práv v naší zemi i ve světě.”"
+   },
+   {
+    "type": "text",
+    "text": "Prvními mluvčími jsou filosof Jan Patočka, dramatik Václav Havel a bývalý ministr Jiří Hájek."
+   },
+   {
+    "type": "text",
+    "text": "Režim pořádá v divadlech podpisy „Anticharty“. Patočka po dlouhých výsleších v březnu umírá."
+   },
+   {
+    "type": "text",
+    "text": "Klíčové je slovo ==společenství==: ne strana, ne organizace, ale lidé spojení svědomím."
+   }
+  ]
+ },
+ {
+  "id": "cs-havel-novorocni-1990",
+  "kind": "speech",
+  "title": "Žijeme ve zkaženém mravním prostředí",
+  "hand": "Václav Havel, 1990",
+  "hook": "Nový prezident mluví k národu o Novém roce. **Nechválí zemi, ale říká jí do očí, co ji bolí.**",
+  "cover": "lesson_p_havel",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_havel",
+    "alt": "Portrét: Václav Havel",
+    "caption": "Václav Havel · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 1. LEDNA 1990",
+    "title": "Žijeme ve zkaženém mravním prostředí"
+   },
+   {
+    "type": "text",
+    "text": "29. prosince 1989 je disident a dramatik Václav Havel zvolen prezidentem."
+   },
+   {
+    "type": "text",
+    "text": "O tři dny později pronáší novoroční projev. Čtyřicet let slyšeli lidé v ten den, jak země vzkvétá. Havel říká opak."
+   },
+   {
+    "type": "text",
+    "text": "A nevyčítá jen režimu, ale všem:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Žijeme ve zkaženém mravním prostředí. Morálně jsme onemocněli, protože jsme si zvykli něco jiného říkat a něco jiného si myslet.”"
+   },
+   {
+    "type": "text",
+    "text": "Havel nemluví o „nich“, ale o „nás“. ==Vinu nese i ten, kdo mlčel.=="
+   },
+   {
+    "type": "text",
+    "text": "Projev končí slovy o vládě, která se navrací k lidu. Jde o ozvěnu Komenského a Masaryka."
+   },
+   {
+    "type": "text",
+    "text": "Mnozí lidé si ho pamatují jako nejupřímnější projev, jaký kdy slyšeli."
+   }
+  ]
+ },
+ {
+  "id": "cs-havel-kongres-1990",
+  "kind": "speech",
+  "title": "Vědomí předchází bytí",
+  "hand": "Václav Havel, 1990",
+  "hook": "Bývalý vězeň mluví k americkému Kongresu česky. **Obrátí naruby nejslavnější větu marxismu.**",
+  "cover": "lesson_p_havel",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_havel",
+    "alt": "Portrét: Václav Havel",
+    "caption": "Václav Havel · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "VELKÁ ŘEČ · 21. ÚNORA 1990",
+    "title": "Vědomí předchází bytí"
+   },
+   {
+    "type": "text",
+    "text": "Únor 1990. Václav Havel je prezidentem necelé dva měsíce. Ještě před rokem seděl ve vězení."
+   },
+   {
+    "type": "text",
+    "text": "Ve Washingtonu mluví k oběma komorám Kongresu. Mluví česky, s tlumočníkem."
+   },
+   {
+    "type": "text",
+    "text": "Uprostřed projevu řekne:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Vědomí předchází bytí, a ne naopak, jak tvrdí marxisté.”"
+   },
+   {
+    "type": "text",
+    "text": "Marx tvrdil, že společenské bytí určuje vědomí. Havel větu ==převrací==: nejdřív se mění myšlení lidí, pak svět."
+   },
+   {
+    "type": "text",
+    "text": "Kongres mu tleská vestoje několikrát."
+   },
+   {
+    "type": "text",
+    "text": "Je to lekce rétoriky: vzít protivníkovu formuli a obrátit ji."
+   }
+  ]
+ },
+ {
   "id": "malebný",
   "kind": "word",
   "title": "malebný",
@@ -11266,6 +11624,722 @@
    {
     "type": "text",
     "text": "Až půjdeš přes Václavské náměstí, zastav se u pomníku v dlažbě."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-nemcova-babicka",
+  "kind": "quote",
+  "title": "Šťastná to žena!",
+  "hand": "Božena Němcová, 1855",
+  "hook": "Román o babičce, která nic zvláštního nedokázala. **Poslední věta knihy je chvála obyčejného života.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1855",
+    "title": "Šťastná to žena!"
+   },
+   {
+    "type": "text",
+    "text": "Božena Němcová píše *Babičku* v těžkém období, po smrti syna. Vzpomíná na své dětství v Ratibořicích."
+   },
+   {
+    "type": "text",
+    "text": "Babička je prostá žena, moudrá a laskavá. Když umírá, kněžna, která ji znala, pronese:",
+    "note": "Božena Němcová, *Babička*, 1855, poslední věta."
+   },
+   {
+    "type": "quote",
+    "quote": "« Šťastná to žena! »"
+   },
+   {
+    "type": "text",
+    "text": "Kněžna má vše, babička skoro nic. A přece je to ==babička, kdo byl šťastný==."
+   },
+   {
+    "type": "text",
+    "text": "*Babička* patří k nejčtenějším českým knihám všech dob."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-erben-kytice",
+  "kind": "quote",
+  "title": "Zemřela matka",
+  "hand": "Karel Jaromír Erben, 1853",
+  "hook": "Sbírka balad, ze které mají děti strach už sto sedmdesát let. **Začíná dojemným obrazem sirotků u hrobu.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1853",
+    "title": "Zemřela matka"
+   },
+   {
+    "type": "text",
+    "text": "Karel Jaromír Erben sbíral lidové písně a pohádky. Z motivů lidové slovesnosti složil sbírku balad *Kytice*."
+   },
+   {
+    "type": "text",
+    "text": "Úvodní báseň vysvětluje název celé knihy:",
+    "note": "Karel Jaromír Erben, *Kytice*, úvodní báseň, 1853."
+   },
+   {
+    "type": "quote",
+    "quote": "« Zemřela matka – a do hrobu dána, / siroty po ní zůstaly »"
+   },
+   {
+    "type": "text",
+    "text": "Z hrobu matky vyroste kvítek mateřídouška. ==Matka je vlast a kytice jsou lidové příběhy.=="
+   },
+   {
+    "type": "text",
+    "text": "Balady jako *Vodník* nebo *Polednice* se dodnes učí ve škole."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-tyl-kde-domov-muj",
+  "kind": "quote",
+  "title": "Kde domov můj",
+  "hand": "Josef Kajetán Tyl, 1834",
+  "hook": "Píseň z frašky o ševcovské slavnosti. **Stala se hymnou celé země.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1834",
+    "title": "Kde domov můj"
+   },
+   {
+    "type": "text",
+    "text": "V prosinci 1834 se ve Stavovském divadle hraje Tylova hra *Fidlovačka*. Hudbu složil František Škroup."
+   },
+   {
+    "type": "text",
+    "text": "Slepý houslista Mareš v ní zpívá píseň:",
+    "note": "Josef Kajetán Tyl, *Fidlovačka*, 1834."
+   },
+   {
+    "type": "quote",
+    "quote": "« Kde domov můj, kde domov můj, / voda hučí po lučinách »"
+   },
+   {
+    "type": "text",
+    "text": "Píseň je ==otázka==, ne odpověď. Domov se hledá v krajině, ne na mapě."
+   },
+   {
+    "type": "text",
+    "text": "Od roku 1918 je její první sloka českou státní hymnou."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-palacky-rakousko",
+  "kind": "quote",
+  "title": "Byli jsme před Rakouskem",
+  "hand": "František Palacký, 1865",
+  "hook": "Historik, který kdysi chtěl Rakousko zachránit, ztrácí trpělivost. **Jedna věta zní jako proroctví.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1865",
+    "title": "Byli jsme před Rakouskem"
+   },
+   {
+    "type": "text",
+    "text": "František Palacký, „otec národa“, dlouho věřil, že malé národy potřebují ochranu silné federativní monarchie."
+   },
+   {
+    "type": "text",
+    "text": "Vídeň však slovanským národům rovná práva nedala. Ve spisu *Idea státu rakouského* Palacký píše:",
+    "note": "František Palacký, *Idea státu rakouského*, 1865."
+   },
+   {
+    "type": "quote",
+    "quote": "« Byli jsme před Rakouskem, budeme i po něm. »"
+   },
+   {
+    "type": "text",
+    "text": "Věta je **antiteze** v čase: ==před a po==."
+   },
+   {
+    "type": "text",
+    "text": "O padesát let později se Rakousko-Uhersko skutečně rozpadlo."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-bozi-bojovnici",
+  "kind": "quote",
+  "title": "Ktož jsú boží bojovníci",
+  "hand": "Husitský chorál, 15. století",
+  "hook": "Píseň, při které prý křižácká vojska prchala dřív, než bitva začala. **Husitský válečný chorál zní dodnes v Smetanově Mé vlasti.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 15. STOLETÍ",
+    "title": "Ktož jsú boží bojovníci"
+   },
+   {
+    "type": "text",
+    "text": "Po upálení Jana Husa v roce 1415 se Čechy bouří. Husité pod vedením Jana Žižky porážejí křížové výpravy."
+   },
+   {
+    "type": "text",
+    "text": "Do boje táhnou se zpěvem. Chorál se zachoval v Jistebnickém kancionálu:",
+    "note": "Husitský chorál, Jistebnický kancionál, 15. století."
+   },
+   {
+    "type": "quote",
+    "quote": "« Ktož jsú boží bojovníci / a zákona jeho »"
+   },
+   {
+    "type": "text",
+    "text": "Jde o staročeštinu: ==ktož znamená „kdo“==."
+   },
+   {
+    "type": "text",
+    "text": "Bedřich Smetana použil melodii v symfonických básních *Tábor* a *Blaník* z cyklu *Má vlast*."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-smetana-libuse",
+  "kind": "quote",
+  "title": "Můj drahý národ český neskoná",
+  "hand": "Bedřich Smetana, 1881",
+  "hook": "Kněžna Libuše hledí do budoucnosti. **Opera končí slibem, že národ přežije všechno.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1881",
+    "title": "Můj drahý národ český neskoná"
+   },
+   {
+    "type": "text",
+    "text": "Opera *Libuše* zahájila v roce 1881 provoz Národního divadla. Libreto napsal Josef Wenzig."
+   },
+   {
+    "type": "text",
+    "text": "Na konci má Libuše vidění budoucnosti českých dějin a zvolá:",
+    "note": "Bedřich Smetana, *Libuše*, libreto Josef Wenzig, 1881."
+   },
+   {
+    "type": "quote",
+    "quote": "« Můj drahý národ český neskoná, / on pekel hrůzy slavně překoná! »"
+   },
+   {
+    "type": "text",
+    "text": "==Neskoná== je knižní slovo pro „nezemře“."
+   },
+   {
+    "type": "text",
+    "text": "*Libuše* se dodnes hraje při slavnostních příležitostech národa."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-jirasek-libuse",
+  "kind": "quote",
+  "title": "Vidím město veliké",
+  "hand": "Alois Jirásek, 1894",
+  "hook": "Kněžna stojí nad Vltavou a věští. **Takhle podle pověsti vznikla Praha.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1894",
+    "title": "Vidím město veliké"
+   },
+   {
+    "type": "text",
+    "text": "Alois Jirásek ve *Starých pověstech českých* převyprávěl legendy o počátcích národa."
+   },
+   {
+    "type": "text",
+    "text": "Kněžna Libuše stojí na skále nad Vltavou a prorokuje:",
+    "note": "Alois Jirásek, *Staré pověsti české*, 1894."
+   },
+   {
+    "type": "quote",
+    "quote": "« Vidím město veliké, jehož sláva hvězd se bude dotýkati. »"
+   },
+   {
+    "type": "text",
+    "text": "Libuše posílá muže do lesa, kde najdou člověka tesajícího práh domu. Proto prý ==Praha od slova práh==."
+   },
+   {
+    "type": "text",
+    "text": "Jde o pověst, ne historii, ale každé české dítě ji zná."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-neruda-kam-s-nim",
+  "kind": "quote",
+  "title": "Kam s ním?",
+  "hand": "Jan Neruda, 1876",
+  "hook": "Muž se snaží zbavit staré slamníky. **Celá Praha mu v tom brání.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1876",
+    "title": "Kam s ním?"
+   },
+   {
+    "type": "text",
+    "text": "Jan Neruda byl mistrem fejetonu, krátkého vtipného textu do novin."
+   },
+   {
+    "type": "text",
+    "text": "V jednom z nejslavnějších se vypravěč pokouší zbavit starého slamníku. Pokaždé narazí a ptá se:",
+    "note": "Jan Neruda, fejeton *Kam s ním?*"
+   },
+   {
+    "type": "quote",
+    "quote": "« Kam s ním? »"
+   },
+   {
+    "type": "text",
+    "text": "Slamník se mu vrací jako bumerang: ==z obyčejné starosti vzniká groteska==."
+   },
+   {
+    "type": "text",
+    "text": "Otázka „kam s ním?“ zůstala v češtině jako povzdech nad každou zbytečnou věcí."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-dyk-zeme-mluvi",
+  "kind": "quote",
+  "title": "Opustíš-li mne",
+  "hand": "Viktor Dyk, 1918",
+  "hook": "Mluví sama země. **Dva verše, které se liší jediným slovem.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1918",
+    "title": "Opustíš-li mne"
+   },
+   {
+    "type": "text",
+    "text": "Básník Viktor Dyk byl za války vězněn ve Vídni. Ve sbírce o válce dává hlas samotné vlasti."
+   },
+   {
+    "type": "text",
+    "text": "Země mluví k člověku, který ji chce opustit:",
+    "note": "Viktor Dyk, *Země mluví*, 1918."
+   },
+   {
+    "type": "quote",
+    "quote": "« Opustíš-li mne, nezahynu. / Opustíš-li mne, zahyneš! »"
+   },
+   {
+    "type": "text",
+    "text": "Krása je v ==jediné změněné slabice==: nezahynu / zahyneš."
+   },
+   {
+    "type": "text",
+    "text": "Verše se často citují v dobách, kdy lidé uvažují o emigraci."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-capek-matka",
+  "kind": "quote",
+  "title": "Jdi!",
+  "hand": "Karel Čapek, 1938",
+  "hook": "Matka, která ztratila muže a čtyři syny, drží v ruce pušku. **Celá hra končí jediným slovem.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1938",
+    "title": "Jdi!"
+   },
+   {
+    "type": "text",
+    "text": "Rok 1938. Hitler hrozí Československu. Karel Čapek píše drama *Matka*."
+   },
+   {
+    "type": "text",
+    "text": "Matka nechce dát válce ani posledního syna. Pak slyší v rádiu o dětech zabitých nepřítelem. Podá synovi pušku a řekne:",
+    "note": "Karel Čapek, *Matka*, 1938, závěr."
+   },
+   {
+    "type": "quote",
+    "quote": "« Jdi! »"
+   },
+   {
+    "type": "text",
+    "text": "Jediné slovo nese ==celou tíhu rozhodnutí==."
+   },
+   {
+    "type": "text",
+    "text": "Čapek umírá na konci téhož roku, krátce po Mnichovské dohodě."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-hrabal-kral",
+  "kind": "quote",
+  "title": "Neuvěřitelné se stalo skutečností",
+  "hand": "Bohumil Hrabal, 1971",
+  "hook": "Malý číšník chce být milionářem. **Jeho život je tak divný, že ho shrnuje jediný refrén.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1971",
+    "title": "Neuvěřitelné se stalo skutečností"
+   },
+   {
+    "type": "text",
+    "text": "V románu *Obsluhoval jsem anglického krále* vypráví číšník Jan Dítě svůj život od první republiky po komunismus."
+   },
+   {
+    "type": "text",
+    "text": "Kdykoli se stane něco zázračného, opakuje:",
+    "note": "Bohumil Hrabal, *Obsluhoval jsem anglického krále*, 1971."
+   },
+   {
+    "type": "quote",
+    "quote": "« A neuvěřitelné se stalo skutečností. »"
+   },
+   {
+    "type": "text",
+    "text": "Refrén funguje jako ==zaklínadlo== a vtip zároveň."
+   },
+   {
+    "type": "text",
+    "text": "Román dlouho vycházel jen v samizdatu, oficiálně až v roce 1989."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-pravda-vitezi",
+  "kind": "quote",
+  "title": "Pravda vítězí",
+  "hand": "Heslo republiky",
+  "hook": "Dvě slova na prezidentské standartě. **Jejich kořeny vedou až k Janu Husovi.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · OD ROKU 1920",
+    "title": "Pravda vítězí"
+   },
+   {
+    "type": "text",
+    "text": "Mladá republika hledala heslo. Vybrala si dvě slova, která navazují na husitskou tradici: „Pravda Páně vítězí“."
+   },
+   {
+    "type": "text",
+    "text": "Heslo je na vlajce prezidenta republiky:",
+    "note": "Heslo na standartě prezidenta republiky."
+   },
+   {
+    "type": "quote",
+    "quote": "« Pravda vítězí »"
+   },
+   {
+    "type": "text",
+    "text": "Je to ==přítomný čas==: pravda nevyhraje jednou, ale vítězí stále."
+   },
+   {
+    "type": "text",
+    "text": "Václav Havel ho rozšířil o lásku: „Pravda a láska musí zvítězit“."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-kryl-bratricku",
+  "kind": "quote",
+  "title": "Bratříčku, zavírej vrátka",
+  "hand": "Karel Kryl, 1968",
+  "hook": "Písničkář slyší o tancích ve městě. **Za jednu noc napíše píseň, kterou zpívá celá generace.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1968",
+    "title": "Bratříčku, zavírej vrátka"
+   },
+   {
+    "type": "text",
+    "text": "Karel Kryl prý napsal píseň v noci po vpádu vojsk Varšavské smlouvy v srpnu 1968."
+   },
+   {
+    "type": "text",
+    "text": "Píseň je ukolébavka i varování zároveň:",
+    "note": "Karel Kryl, *Bratříčku, zavírej vrátka*, 1968."
+   },
+   {
+    "type": "quote",
+    "quote": "« Bratříčku, zavírej vrátka, / neboť už táhnou kati »"
+   },
+   {
+    "type": "text",
+    "text": "Něžné ==bratříčku== stojí proti krutému slovu kati."
+   },
+   {
+    "type": "text",
+    "text": "Kryl emigroval v roce 1969 a jeho písně se šířily tajně."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-modlitba-pro-martu",
+  "kind": "quote",
+  "title": "Modlitba pro Martu",
+  "hand": "Marta Kubišová, 1968",
+  "hook": "Zpěvačka zpívá píseň, za kterou dostane na dvacet let zákaz. **Její verše vedou zpět ke Komenskému.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1968",
+    "title": "Modlitba pro Martu"
+   },
+   {
+    "type": "text",
+    "text": "V srpnu 1968 nahraje Marta Kubišová píseň *Modlitba pro Martu*, s textem Petra Rady."
+   },
+   {
+    "type": "text",
+    "text": "Píseň začíná přáním pro zemi:",
+    "note": "Petr Rada, *Modlitba pro Martu*, zpívá Marta Kubišová, 1968."
+   },
+   {
+    "type": "quote",
+    "quote": "« Ať mír dál zůstává s touto krajinou »"
+   },
+   {
+    "type": "text",
+    "text": "Dále zpívá, že se lidu ==navrátí vláda tvých věcí==: to je citát z Komenského."
+   },
+   {
+    "type": "text",
+    "text": "V listopadu 1989 ji Kubišová zpívala z balkonu na Václavském náměstí."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-kundera-pamet",
+  "kind": "quote",
+  "title": "Boj paměti proti zapomnění",
+  "hand": "Milan Kundera, 1978",
+  "hook": "Román, který začíná čepicí na Gottwaldově hlavě. **Jedna věta vysvětluje, proč je paměť politická.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1978",
+    "title": "Boj paměti proti zapomnění"
+   },
+   {
+    "type": "text",
+    "text": "Milan Kundera v emigraci píše *Knihu smíchu a zapomnění*. Popisuje, jak režim maže lidi z fotografií i z dějin."
+   },
+   {
+    "type": "text",
+    "text": "Postava Mirka to shrnuje:",
+    "note": "Milan Kundera, *Kniha smíchu a zapomnění*, 1978."
+   },
+   {
+    "type": "quote",
+    "quote": "« Boj člověka proti moci je bojem paměti proti zapomnění. »"
+   },
+   {
+    "type": "text",
+    "text": "==Pamatovat si znamená odporovat.=="
+   },
+   {
+    "type": "text",
+    "text": "Věta se cituje v debatách o historii po celém světě."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-kundera-zert",
+  "kind": "quote",
+  "title": "Optimismus je opium lidstva",
+  "hand": "Milan Kundera, 1967",
+  "hook": "Student pošle dívce vtipný pohled. **Tři věty ho stojí kariéru.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1967",
+    "title": "Optimismus je opium lidstva"
+   },
+   {
+    "type": "text",
+    "text": "V Kunderově románu *Žert* chce student Ludvík poškádlit příliš vážnou spolužačku. Napíše jí na pohlednici:",
+    "note": "Milan Kundera, *Žert*, 1967."
+   },
+   {
+    "type": "quote",
+    "quote": "« Optimismus je opium lidstva! Zdravý duch páchne blbostí. Ať žije Trockij! »"
+   },
+   {
+    "type": "text",
+    "text": "První věta převrací Marxovo „náboženství je opium lidstva“."
+   },
+   {
+    "type": "text",
+    "text": "Ludvík je vyloučen ze strany i ze školy. ==Režim nerozumí žertu.=="
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-patocka-trpet",
+  "kind": "quote",
+  "title": "Věci, pro které stojí za to trpět",
+  "hand": "Jan Patočka, 1977",
+  "hook": "Sedmdesátiletý filosof se postaví režimu. **Za dva měsíce je mrtvý.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1977",
+    "title": "Věci, pro které stojí za to trpět"
+   },
+   {
+    "type": "text",
+    "text": "Jan Patočka, žák Edmunda Husserla, se stal jedním z prvních mluvčích Charty 77."
+   },
+   {
+    "type": "text",
+    "text": "V textu o tom, co lze od Charty čekat, píše:",
+    "note": "Jan Patočka, *Co můžeme očekávat od Charty 77?*, 1977."
+   },
+   {
+    "type": "quote",
+    "quote": "« Jsou věci, pro které stojí za to i trpět. »"
+   },
+   {
+    "type": "text",
+    "text": "Patočka umírá v březnu 1977 po dlouhých výsleších."
+   },
+   {
+    "type": "text",
+    "text": "Jeho věta je ==filosofie převedená do činu==."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-bata-zakaznik",
+  "kind": "quote",
+  "title": "Náš zákazník – náš pán",
+  "hand": "Tomáš Baťa",
+  "hook": "Ševcovský synek ze Zlína postaví světové impérium. **Jeho heslo visí v obchodech dodnes.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 20. LÉTA",
+    "title": "Náš zákazník – náš pán"
+   },
+   {
+    "type": "text",
+    "text": "Tomáš Baťa začínal v roce 1894 s malou dílnou. O třicet let později vyrábí jeho firma boty pro celý svět."
+   },
+   {
+    "type": "text",
+    "text": "Všem prodavačům vštěpuje jednu zásadu:",
+    "note": "Heslo firmy Baťa."
+   },
+   {
+    "type": "quote",
+    "quote": "« Náš zákazník – náš pán. »"
+   },
+   {
+    "type": "text",
+    "text": "Baťa je také otcem ceny končící devítkou, například 99 korun."
+   },
+   {
+    "type": "text",
+    "text": "Heslo je ==zkratka celé obchodní filosofie==."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-werich-vyvrbi",
+  "kind": "quote",
+  "title": "Ono se to vyvrbí",
+  "hand": "Jan Werich",
+  "hook": "Herec, klaun, mudrc. **Tři slova útěchy pro každou situaci.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 20. STOLETÍ",
+    "title": "Ono se to vyvrbí"
+   },
+   {
+    "type": "text",
+    "text": "Jan Werich s Jiřím Voskovcem založili Osvobozené divadlo. Jejich humor byl laskavý i ostrý."
+   },
+   {
+    "type": "text",
+    "text": "Werichovi se připisuje věta, kterou Češi říkají, když neví, jak to dopadne:",
+    "note": "Připisováno Janu Werichovi."
+   },
+   {
+    "type": "quote",
+    "quote": "« Ono se to vyvrbí. »"
+   },
+   {
+    "type": "text",
+    "text": "Sloveso ==vyvrbit se== Werich zřejmě vymyslel: věci se vyvinou samy, jako vrba vyraší."
+   },
+   {
+    "type": "text",
+    "text": "Je to česká verze klidného optimismu."
+   }
+  ]
+ },
+ {
+  "id": "quote-cs-sverak-marecku",
+  "kind": "quote",
+  "title": "Marečku, podejte mi pero!",
+  "hand": "Kulový blesk, 1978",
+  "hook": "Komedie o stěhování, při kterém se celá Praha snaží vyměnit byty. **Učitel diktuje a jeden žák stále nemá pero.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLAVNÝ CITÁT · 1978",
+    "title": "Marečku, podejte mi pero!"
+   },
+   {
+    "type": "text",
+    "text": "Ve filmu *Kulový blesk* Zdeňka Svěráka a Ladislava Smoljaka hraje Svěrák učitele, který zároveň řeší stěhování."
+   },
+   {
+    "type": "text",
+    "text": "Při diktátu se obrací na žáka:",
+    "note": "Zdeněk Svěrák a Ladislav Smoljak, *Kulový blesk*, 1978."
+   },
+   {
+    "type": "quote",
+    "quote": "« Marečku, podejte mi pero! »"
+   },
+   {
+    "type": "text",
+    "text": "Věta se stala ==kultovní hláškou== a říká se, když něco nefunguje."
+   },
+   {
+    "type": "text",
+    "text": "Svěrák je i autorem Járy Cimrmana a scénáře k oscarovému filmu *Kolja*."
    }
   ]
  }

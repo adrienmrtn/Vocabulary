@@ -78,5 +78,85 @@
    "en": "Ladies and gentlemen, on 4 June 1989 communism ended in Poland.",
    "fr": "Mesdames et messieurs, le 4 juin 1989, le communisme a pris fin en Pologne."
   }
+ },
+ "cs-narodni-vybor-1918": {
+  "lang": "cs",
+  "place": "Praha, 28. října 1918",
+  "full": false,
+  "text": "Lide československý! Tvůj odvěký sen se stal skutkem.",
+  "translations": {
+   "en": "Czechoslovak people! Your age-old dream has come true.",
+   "fr": "Peuple tchécoslovaque ! Ton rêve séculaire est devenu réalité."
+  }
+ },
+ "cs-masaryk-poselstvi-1918": {
+  "lang": "cs",
+  "place": "Praha, Národní shromáždění, 22. prosince 1918",
+  "full": false,
+  "text": "Území obývané Němci je území naše a zůstane naše. My jsme stát svůj vybudovali, my jsme jej uhájili, my jej budujeme znova; přáli bychom si, aby naši Němci s námi na tom pracovali.",
+  "translations": {
+   "en": "The territory inhabited by Germans is our territory and will remain ours. We built our state, we defended it, we are building it anew; we would wish our Germans to work on it with us.",
+   "fr": "Le territoire habité par des Allemands est notre territoire et le restera. Nous avons bâti notre État, nous l'avons défendu, nous le reconstruisons ; nous souhaiterions que nos Allemands y travaillent avec nous."
+  }
+ },
+ "cs-povstani-1945": {
+  "lang": "cs",
+  "place": "Praha, Český rozhlas, 5. května 1945",
+  "full": false,
+  "text": "Voláme všechny Čechy! Pojďte na pomoc!",
+  "translations": {
+   "en": "Calling all Czechs! Come and help!",
+   "fr": "Appel à tous les Tchèques ! Venez nous aider !"
+  }
+ },
+ "cs-gottwald-1948": {
+  "lang": "cs",
+  "place": "Praha, Václavské náměstí, 25. února 1948",
+  "full": false,
+  "text": "Právě se vracím z Hradu od prezidenta republiky.",
+  "translations": {
+   "en": "I have just returned from the Castle, from the President of the Republic.",
+   "fr": "Je reviens à l'instant du Château, de chez le président de la République."
+  }
+ },
+ "cs-srpen-1968": {
+  "lang": "cs",
+  "place": "Československý rozhlas, 21. srpna 1968",
+  "full": false,
+  "text": "Všemu lidu Československé socialistické republiky! Včera, dne 20. srpna 1968, kolem 23. hodiny večer překročila vojska Svazu sovětských socialistických republik, Polské lidové republiky, Německé demokratické republiky, Maďarské lidové republiky a Bulharské lidové republiky státní hranice Československé socialistické republiky.",
+  "translations": {
+   "en": "To all the people of the Czechoslovak Socialist Republic! Yesterday, 20 August 1968, at around 11 p.m., troops of the Union of Soviet Socialist Republics, the Polish People's Republic, the German Democratic Republic, the Hungarian People's Republic and the Bulgarian People's Republic crossed the state borders of the Czechoslovak Socialist Republic.",
+   "fr": "À tout le peuple de la République socialiste tchécoslovaque ! Hier, le 20 août 1968, vers 23 heures, les troupes de l'Union des républiques socialistes soviétiques, de la République populaire de Pologne, de la République démocratique allemande, de la République populaire de Hongrie et de la République populaire de Bulgarie ont franchi les frontières de la République socialiste tchécoslovaque."
+  }
+ },
+ "cs-charta-77": {
+  "lang": "cs",
+  "place": "Praha, 1. ledna 1977",
+  "full": false,
+  "text": "Charta 77 je volné, neformální a otevřené společenství lidí různých přesvědčení, různé víry a různých profesí, které spojuje vůle jednotlivě i společně se zasazovat o respektování občanských a lidských práv v naší zemi i ve světě.",
+  "translations": {
+   "en": "Charter 77 is a free, informal and open community of people of different convictions, different faiths and different professions, united by the will to work, individually and collectively, for respect for civil and human rights in our country and throughout the world.",
+   "fr": "La Charte 77 est une communauté libre, informelle et ouverte de personnes de convictions, de confessions et de professions différentes, unies par la volonté d'œuvrer, individuellement et ensemble, au respect des droits civiques et des droits de l'homme dans notre pays et dans le monde."
+  }
+ },
+ "cs-havel-novorocni-1990": {
+  "lang": "cs",
+  "place": "Praha, 1. ledna 1990",
+  "full": false,
+  "text": "Žijeme ve zkaženém mravním prostředí. Morálně jsme onemocněli, protože jsme si zvykli něco jiného říkat a něco jiného si myslet.",
+  "translations": {
+   "en": "We live in a contaminated moral environment. We fell morally ill because we became used to saying one thing and thinking another.",
+   "fr": "Nous vivons dans un environnement moral corrompu. Nous sommes tombés moralement malades parce que nous nous sommes habitués à dire une chose et à en penser une autre."
+  }
+ },
+ "cs-havel-kongres-1990": {
+  "lang": "cs",
+  "place": "Washington, Kongres USA, 21. února 1990",
+  "full": false,
+  "text": "Vědomí předchází bytí, a ne naopak, jak tvrdí marxisté.",
+  "translations": {
+   "en": "Consciousness precedes Being, and not the other way around, as the Marxists claim.",
+   "fr": "La conscience précède l'être, et non l'inverse, comme le prétendent les marxistes."
+  }
  }
 }
