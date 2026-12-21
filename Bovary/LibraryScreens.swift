@@ -359,7 +359,7 @@ struct TopicScreen: View {
                     GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
                 } label: {
                     // "these 1 words" reads wrong: a single word gets the plain verb.
-                    Text(words.count == 1 ? tr("Practice this word") : tr("Practice these %@ words", "\(words.count)"))
+                    Text(words.count == 1 ? tr("Practice this word") : tr("Practice these words"))
                         .font(.system(size: 18, weight: .semibold))
                         .foregroundStyle(.white)
                         .lineLimit(1)
