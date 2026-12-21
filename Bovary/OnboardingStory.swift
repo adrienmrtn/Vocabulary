@@ -367,32 +367,93 @@ struct ScenePage: View {
 
 // MARK: - Why Bovary: the quotations on black
 
+/// The onboarding's quotations in the member's language, read from
+/// "obquotes_<code>.json": the manifesto on black, and the three famous quotes.
+/// Every text in it is already in that language, never a key to translate.
+struct OnboardingQuotes: Decodable {
+    struct Manifesto: Decodable {
+        let id: String
+        let author: String
+        let text: String
+        let source: String
+        /// A photograph in the assets, when there is one.
+        let portrait: String?
+    }
+
+    struct Famous: Decodable {
+        let text: String
+        /// Who, and when: "René Descartes · 1637".
+        let author: String
+        /// What it really meant, told under the first card.
+        let explain: String?
+    }
+
+    let manifesto: [Manifesto]
+    let quotations: [Famous]
+
+    private static var cache: (language: String, quotes: OnboardingQuotes?)?
+
+    /// The quotations of the member's language, or nil when it has none.
+    static var current: OnboardingQuotes? {
+        let language = Translations.language.rawValue
+        if let cache, cache.language == language { return cache.quotes }
+        var quotes: OnboardingQuotes?
+        if let url = Bundle.main.url(forResource: "obquotes_\(language)", withExtension: "json"),
+           let data = try? Data(contentsOf: url) {
+            quotes = try? JSONDecoder().decode(OnboardingQuotes.self, from: data)
+        }
+        cache = (language, quotes)
+        return quotes
+    }
+}
+
 /// A quotation of the manifesto: a photograph, the words, who and when.
+/// The texts are already in the member's language.
 struct ManifestoQuote: Identifiable {
     let id: String
-    let portrait: String
-    /// Keys of the translations.
+    /// A photograph in the assets; without one, the author's initials stand in a medallion.
+    let portrait: String?
     let text: String
     let source: String
     let author: String
 
-    static let all: [ManifestoQuote] = [
-        ManifestoQuote(id: "wittgenstein", portrait: "portrait_wittgenstein",
-                       text: "The limits of my language mean the limits of my world.",
-                       source: "Tractatus, 1921", author: "Ludwig Wittgenstein"),
-        ManifestoQuote(id: "twain", portrait: "portrait_twain",
-                       text: "The difference between the almost right word and the right word is the difference between the lightning bug and the lightning.",
-                       source: "Letter, 1888", author: "Mark Twain"),
-        ManifestoQuote(id: "camus", portrait: "portrait_camus",
-                       text: "To misname things is to add to the world's misfortune.",
-                       source: "1944", author: "Albert Camus"),
-        ManifestoQuote(id: "flaubert", portrait: "portrait_flaubert",
-                       text: "Human speech is like a cracked kettle on which we tap crude rhythms for bears to dance to, while we long to make music that will melt the stars.",
-                       source: "Madame Bovary, 1857", author: "Gustave Flaubert"),
-        ManifestoQuote(id: "kipling", portrait: "portrait_kipling",
-                       text: "Words are, of course, the most powerful drug used by mankind.",
-                       source: "Speech, 1923", author: "Rudyard Kipling")
-    ]
+    /// The author's initials, for the medallion: "Victor Hugo" gives "VH".
+    var initials: String {
+        let words = author.split(separator: " ").filter { $0.first?.isLetter == true }
+        let picked = words.count > 1 ? [words.first!, words.last!] : Array(words.prefix(1))
+        return picked.compactMap { $0.first.map { String($0).uppercased() } }.joined()
+    }
+
+    /// Those of the member's language, chosen among authors their country knows well.
+    static var all: [ManifestoQuote] {
+        if let quotes = OnboardingQuotes.current?.manifesto, !quotes.isEmpty {
+            return quotes.map {
+                ManifestoQuote(id: $0.id, portrait: $0.portrait, text: $0.text, source: $0.source, author: $0.author)
+            }
+        }
+        return fallback
+    }
+
+    /// The English five, through the translations, should a language have no file.
+    private static var fallback: [ManifestoQuote] {
+        [
+            ManifestoQuote(id: "wittgenstein", portrait: "portrait_wittgenstein",
+                           text: tr("The limits of my language mean the limits of my world."),
+                           source: tr("Tractatus, 1921"), author: "Ludwig Wittgenstein"),
+            ManifestoQuote(id: "twain", portrait: "portrait_twain",
+                           text: tr("The difference between the almost right word and the right word is the difference between the lightning bug and the lightning."),
+                           source: tr("Letter, 1888"), author: "Mark Twain"),
+            ManifestoQuote(id: "camus", portrait: "portrait_camus",
+                           text: tr("To misname things is to add to the world's misfortune."),
+                           source: tr("1944"), author: "Albert Camus"),
+            ManifestoQuote(id: "flaubert", portrait: "portrait_flaubert",
+                           text: tr("Human speech is like a cracked kettle on which we tap crude rhythms for bears to dance to, while we long to make music that will melt the stars."),
+                           source: tr("Madame Bovary, 1857"), author: "Gustave Flaubert"),
+            ManifestoQuote(id: "kipling", portrait: "portrait_kipling",
+                           text: tr("Words are, of course, the most powerful drug used by mankind."),
+                           source: tr("Speech, 1923"), author: "Rudyard Kipling")
+        ]
+    }
 }
 
 /// "Here's why we created Bovary": on black, the quotations come one per tap,
@@ -455,24 +516,43 @@ struct WhyBovaryPage: View {
 
     private func row(_ quote: ManifestoQuote) -> some View {
         HStack(alignment: .top, spacing: 14) {
-            Image(quote.portrait)
-                .resizable()
-                .scaledToFill()
-                .saturation(0)
+            portrait(quote)
                 .frame(width: 56, height: 56)
                 .clipShape(Circle())
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
-                Text(verbatim: "« \(tr(quote.text)) »")
+                Text(verbatim: "« \(quote.text) »")
                     .font(.system(size: 19, design: .serif).italic())
                     .foregroundStyle(.white)
                     .lineSpacing(2)
                     .fixedSize(horizontal: false, vertical: true)
-                Text(verbatim: "\(quote.author) · \(tr(quote.source))")
+                Text(verbatim: "\(quote.author) · \(quote.source)")
                     .font(.figtree(13))
                     .foregroundStyle(Color.white.opacity(0.6))
             }
             Spacer(minLength: 0)
+        }
+    }
+
+    /// The photograph in black and white, or the initials in a blue medallion.
+    @ViewBuilder
+    private func portrait(_ quote: ManifestoQuote) -> some View {
+        if let name = quote.portrait {
+            Image(name)
+                .resizable()
+                .scaledToFill()
+                .saturation(0)
+        } else {
+            Circle()
+                .fill(LinearGradient(colors: [Color.blueDark, Color.brandBlue],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+                .overlay(Circle().strokeBorder(Color.white.opacity(0.35), lineWidth: 1.5))
+                .overlay {
+                    Text(verbatim: quote.initials)
+                        .font(.system(size: 20, weight: .semibold, design: .serif))
+                        .foregroundStyle(.white)
+                        .minimumScaleFactor(0.6)
+                }
         }
     }
 
@@ -619,15 +699,29 @@ struct QuotationsPage: View {
     @State private var opened = false
 
     private struct Item {
+        /// Already in the member's language.
         let text: String
         let author: String
     }
 
-    private let items: [Item] = [
-        Item(text: "I think, therefore I am.", author: "René Descartes · 1637"),
-        Item(text: "To be, or not to be, that is the question.", author: "William Shakespeare · 1603"),
-        Item(text: "I came, I saw, I conquered.", author: "Julius Caesar · 47 BC")
-    ]
+    /// The three quotes of the member's language, with what the first one meant.
+    private let items: [Item]
+    private let explanation: String
+
+    init(next: @escaping () -> Void) {
+        self.next = next
+        if let famous = OnboardingQuotes.current?.quotations, !famous.isEmpty {
+            items = famous.prefix(3).map { Item(text: $0.text, author: $0.author) }
+            explanation = famous.first?.explain ?? ""
+        } else {
+            items = [
+                Item(text: tr("I think, therefore I am."), author: "René Descartes · 1637"),
+                Item(text: tr("To be, or not to be, that is the question."), author: "William Shakespeare · 1603"),
+                Item(text: tr("I came, I saw, I conquered."), author: "Julius Caesar · 47 BC")
+            ]
+            explanation = tr("Descartes doubts everything, even his own body. One thing resists: the doubt itself proves that someone is thinking.")
+        }
+    }
 
     var body: some View {
         OnboardingPage(cta: "Continue", next: next) {
@@ -676,15 +770,15 @@ struct QuotationsPage: View {
 
     private func card(_ item: Item, first: Bool) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(verbatim: "« \(tr(item.text)) »")
+            Text(verbatim: "« \(item.text) »")
                 .font(.system(size: 18, design: .serif).italic())
                 .foregroundStyle(Color.ink)
                 .fixedSize(horizontal: false, vertical: true)
             Text(verbatim: item.author)
                 .font(.figtree(13))
                 .foregroundStyle(Color.muted)
-            if first && opened {
-                Text(tr("Descartes doubts everything, even his own body. One thing resists: the doubt itself proves that someone is thinking."))
+            if first && opened && !explanation.isEmpty {
+                Text(explanation)
                     .font(.figtree(14))
                     .foregroundStyle(Color.blueDark)
                     .fixedSize(horizontal: false, vertical: true)
@@ -767,48 +861,121 @@ struct BooksPage: View {
 
 // MARK: - The word test, with cards
 
-/// The fifteen words of the test: five everyday words, five literary words,
-/// and five rare words that each have a lesson. Drawn once per launch, so the
+/// The fifteen words of the test, in the member's language, from
+/// "testwords_<code>.json": five fairly simple, five hard, five that almost
+/// nobody knows but that are worth knowing. Read once per language, so the
 /// result, the lesson to try and the profile all read the same list.
 enum WordTest {
     struct Card: Identifiable {
         let id: String
-        /// What is shown: translated for the first two levels, the lesson's title for the last.
+        /// What is shown, in the member's language.
         let word: String
-        /// 0 everyday, 1 literary, 2 rare.
+        /// How it reads, for a script where that helps (the kana of a Japanese word).
+        let reading: String?
+        /// 0 fairly simple, 1 hard, 2 rare.
         let level: Int
-        /// The lesson that tells it, for the rare words.
+        /// The lesson that tells it, when the catalogue has one.
         let lesson: Lesson?
+        /// What it means, in a sentence.
+        let definition: String
+        /// Where it comes from, for the lesson to try.
+        let etymology: String?
+        /// A short story told around it, for the lesson to try.
+        let story: String?
+
+        /// Whether the lesson to try can be told on this word.
+        var hasDemo: Bool { !definition.isEmpty && etymology != nil && story != nil }
+    }
+
+    /// One entry of "testwords_<code>.json".
+    private struct Entry: Decodable {
+        let word: String
+        let reading: String?
+        let level: Int
+        let definition: String
+        let etymology: String?
+        let story: String?
     }
 
     /// The keys the answers are saved under, one per level (read by the profile page).
     static let keys = ["Beginner words", "Intermediate words", "Advanced words"]
 
-    static let cards: [Card] = {
+    private static var cache: (language: String, cards: [Card])?
+
+    static var cards: [Card] {
+        let language = Translations.language.rawValue
+        if let cache, cache.language == language { return cache.cards }
+        var result: [Card] = []
+        if let url = Bundle.main.url(forResource: "testwords_\(language)", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let entries = try? JSONDecoder().decode([Entry].self, from: data) {
+            result = entries.map { entry in
+                Card(id: entry.word, word: entry.word, reading: entry.reading,
+                     level: min(max(entry.level, 0), 2), lesson: lesson(for: entry.word),
+                     definition: entry.definition, etymology: entry.etymology, story: entry.story)
+            }
+        }
+        if result.isEmpty { result = fallback }
+        cache = (language, result)
+        return result
+    }
+
+    /// The lesson of the catalogue on this word, if there is one.
+    private static func lesson(for word: String) -> Lesson? {
+        let key = word.lowercased()
+        return LessonCatalog.word(key)
+            ?? LessonCatalog.all.first { $0.kind == .word && $0.title.lowercased() == key }
+    }
+
+    /// Should a language have no file: the English words through the
+    /// translations, and five rare words that each have a lesson.
+    private static var fallback: [Card] {
         let everyday = ["Genuine", "Squint", "Whisper", "Jumble", "Borrow"]
         let literary = ["Morose", "Impeccable", "Squander", "Pervasive", "Deportment"]
         var result: [Card] = []
-        for word in everyday { result.append(Card(id: word, word: tr(word), level: 0, lesson: nil)) }
-        for word in literary { result.append(Card(id: word, word: tr(word), level: 1, lesson: nil)) }
+        for word in everyday {
+            result.append(Card(id: word, word: tr(word), reading: nil, level: 0, lesson: nil,
+                               definition: "", etymology: nil, story: nil))
+        }
+        for word in literary {
+            result.append(Card(id: word, word: tr(word), reading: nil, level: 1, lesson: nil,
+                               definition: "", etymology: nil, story: nil))
+        }
         for lesson in LearnWordsPage.picks.prefix(5) {
-            result.append(Card(id: lesson.id, word: lesson.title, level: 2, lesson: lesson))
+            result.append(Card(id: lesson.id, word: lesson.title, reading: nil, level: 2, lesson: lesson,
+                               definition: "", etymology: nil, story: nil))
         }
         return result
-    }()
+    }
 
     /// The ids of the words the member knows, filled in as the cards go.
     static var known: Set<String> = []
     /// Whether the test was played in this launch.
     static var played = false
 
-    /// The rare word to try a lesson on: the first one the member did not know,
-    /// or the first rare word when they knew them all.
+    /// The word the lesson to try is told on: the first rare word the member
+    /// did not know, else the first hard one, else a simple one; when they
+    /// knew them all, the last rare word. Only words with a definition, an
+    /// etymology and a story are picked.
+    static var demoWord: (card: Card, unknown: Bool)? {
+        let told = cards.filter(\.hasDemo)
+        for level in [2, 1, 0] {
+            if let card = told.first(where: { $0.level == level && !known.contains($0.id) }) {
+                return (card, true)
+            }
+        }
+        if let card = told.last { return (card, false) }
+        return nil
+    }
+
+    /// A lesson of the catalogue to try: that of the demo word when it has
+    /// one, else that of a word the member did not know, else any.
     static var lessonToTry: (lesson: Lesson, unknown: Bool)? {
-        let rare = cards.filter { $0.level == 2 }
-        if let card = rare.first(where: { !known.contains($0.id) }), let lesson = card.lesson {
+        if let pick = demoWord, let lesson = pick.card.lesson { return (lesson, pick.unknown) }
+        if let card = cards.first(where: { $0.lesson != nil && !known.contains($0.id) }), let lesson = card.lesson {
             return (lesson, true)
         }
-        if let lesson = rare.first?.lesson { return (lesson, false) }
+        if let lesson = cards.compactMap(\.lesson).first { return (lesson, false) }
         if let lesson = LessonCatalog.all.first(where: { $0.kind == .word }) { return (lesson, false) }
         return nil
     }
@@ -894,12 +1061,19 @@ struct WordTestPage: View {
                 .scaledToFit()
                 .frame(height: 70)
                 .accessibilityHidden(true)
-            Text(card.word)
-                .font(.slab(36))
-                .foregroundStyle(Color.ink)
-                .multilineTextAlignment(.center)
-                .lineLimit(2)
-                .minimumScaleFactor(0.6)
+            VStack(spacing: 4) {
+                Text(card.word)
+                    .font(.slab(36))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.5)
+                if let reading = card.reading {
+                    Text(reading)
+                        .font(.figtree(16))
+                        .foregroundStyle(Color.muted)
+                }
+            }
             TagPill(text: tr(Self.levelNames[card.level]),
                     fill: card.level == 2 ? Color.sunYellow : Color.blueTint)
         }

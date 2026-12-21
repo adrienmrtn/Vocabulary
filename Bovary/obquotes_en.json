@@ -1,0 +1,54 @@
+{
+ "manifesto": [
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "The limits of my language mean the limits of my world.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "The difference between the almost right word and the right word is the difference between the lightning bug and the lightning.",
+   "source": "Letter, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "To misname things is to add to the world's misfortune.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "flaubert",
+   "author": "Gustave Flaubert",
+   "text": "Human speech is like a cracked kettle on which we tap crude rhythms for bears to dance to, while we long to make music that will melt the stars.",
+   "source": "Madame Bovary, 1857",
+   "portrait": "portrait_flaubert"
+  },
+  {
+   "id": "kipling",
+   "author": "Rudyard Kipling",
+   "text": "Words are, of course, the most powerful drug used by mankind.",
+   "source": "Speech, 1923",
+   "portrait": "portrait_kipling"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "I think, therefore I am.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes doubts everything, even his own body. One thing resists: the doubt itself proves that someone is thinking."
+  },
+  {
+   "text": "To be, or not to be, that is the question.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "I came, I saw, I conquered.",
+   "author": "Julius Caesar · 47 BC"
+  }
+ ]
+}

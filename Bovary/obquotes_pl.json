@@ -1,0 +1,51 @@
+{
+ "manifesto": [
+  {
+   "id": "rej",
+   "author": "Mikołaj Rej",
+   "text": "A niechaj narodowie wżdy postronni znają, iż Polacy nie gęsi, iż swój język mają.",
+   "source": "1562"
+  },
+  {
+   "id": "milosz",
+   "author": "Czesław Miłosz",
+   "text": "Moja wierna mowo, służyłem tobie.",
+   "source": "Moja wierna mowo, 1968"
+  },
+  {
+   "id": "szymborska",
+   "author": "Wisława Szymborska",
+   "text": "Tyle wiemy o sobie, ile nas sprawdzono.",
+   "source": "Minuta ciszy po Ludmile Kowalskiej, 1972"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Granice mojego języka oznaczają granice mojego świata.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Różnica między niemal właściwym słowem a właściwym słowem to różnica między świetlikiem a błyskawicą.",
+   "source": "List, 1888",
+   "portrait": "portrait_twain"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Myślę, więc jestem.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes wątpi we wszystko, nawet we własne ciało. Jedno się ostaje: samo wątpienie dowodzi, że ktoś myśli."
+  },
+  {
+   "text": "Litwo! Ojczyzno moja!",
+   "author": "Adam Mickiewicz · 1834"
+  },
+  {
+   "text": "Przybyłem, zobaczyłem, zwyciężyłem.",
+   "author": "Juliusz Cezar · 47 p.n.e."
+  }
+ ]
+}

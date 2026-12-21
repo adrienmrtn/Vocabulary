@@ -1,0 +1,50 @@
+{
+ "manifesto": [
+  {
+   "id": "stanescu",
+   "author": "Nichita Stănescu",
+   "text": "Limba română este patria mea.",
+   "source": "1933–1983"
+  },
+  {
+   "id": "mateevici",
+   "author": "Alexei Mateevici",
+   "text": "Limba noastră-i o comoară.",
+   "source": "Limba noastră, 1917"
+  },
+  {
+   "id": "blaga",
+   "author": "Lucian Blaga",
+   "text": "Eu nu strivesc corola de minuni a lumii.",
+   "source": "Poemele luminii, 1919"
+  },
+  {
+   "id": "cioran",
+   "author": "Emil Cioran",
+   "text": "Nu locuim într-o țară, locuim într-o limbă.",
+   "source": "Mărturisiri și anateme, 1987"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Limitele limbajului meu înseamnă limitele lumii mele.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Cuget, deci exist.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes se îndoiește de tot, chiar și de propriul trup. Un singur lucru rezistă: îndoiala însăși dovedește că cineva gândește."
+  },
+  {
+   "text": "Curat murdar, coane Fănică!",
+   "author": "I. L. Caragiale · 1884"
+  },
+  {
+   "text": "Veni, vidi, vici.",
+   "author": "Iulius Cezar · 47 î.Hr."
+  }
+ ]
+}

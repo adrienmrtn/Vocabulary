@@ -1,0 +1,51 @@
+{
+ "manifesto": [
+  {
+   "id": "pessoa",
+   "author": "Fernando Pessoa",
+   "text": "Minha pátria é a língua portuguesa.",
+   "source": "Livro do Desassossego"
+  },
+  {
+   "id": "camoes",
+   "author": "Luís de Camões",
+   "text": "Cesse tudo o que a Musa antiga canta, que outro valor mais alto se alevanta.",
+   "source": "Os Lusíadas, 1572"
+  },
+  {
+   "id": "bilac",
+   "author": "Olavo Bilac",
+   "text": "Última flor do Lácio, inculta e bela.",
+   "source": "Língua Portuguesa, 1919"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Os limites da minha linguagem significam os limites do meu mundo.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "A diferença entre a palavra quase certa e a palavra certa é a diferença entre o pirilampo e o relâmpago.",
+   "source": "Carta, 1888",
+   "portrait": "portrait_twain"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Penso, logo existo.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes duvida de tudo, até do próprio corpo. Uma só coisa resiste: a própria dúvida prova que alguém está a pensar."
+  },
+  {
+   "text": "Amor é fogo que arde sem se ver.",
+   "author": "Luís de Camões · 1595"
+  },
+  {
+   "text": "Vim, vi, venci.",
+   "author": "Júlio César · 47 a.C."
+  }
+ ]
+}

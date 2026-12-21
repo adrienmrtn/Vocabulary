@@ -1,0 +1,51 @@
+{
+ "manifesto": [
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Kniha musí být sekerou na zamrzlé moře v nás.",
+   "source": "Dopis, 1904"
+  },
+  {
+   "id": "hus",
+   "author": "Jan Hus",
+   "text": "Hledej pravdu, slyš pravdu, uč se pravdě, miluj pravdu.",
+   "source": "Výklad víry, 1412"
+  },
+  {
+   "id": "havel",
+   "author": "Václav Havel",
+   "text": "Pravda a láska musí zvítězit nad lží a nenávistí.",
+   "source": "1989"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Hranice mého jazyka znamenají hranice mého světa.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Rozdíl mezi téměř správným slovem a správným slovem je jako rozdíl mezi světluškou a bleskem.",
+   "source": "Dopis, 1888",
+   "portrait": "portrait_twain"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Myslím, tedy jsem.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes pochybuje o všem, i o vlastním těle. Jedno obstojí: samotná pochybnost dokazuje, že někdo myslí."
+  },
+  {
+   "text": "Být, či nebýt, to je, oč tu běží.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Přišel jsem, viděl jsem, zvítězil jsem.",
+   "author": "Julius Caesar · 47 př. n. l."
+  }
+ ]
+}

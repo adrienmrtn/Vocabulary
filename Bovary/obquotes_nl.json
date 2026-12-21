@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "multatuli",
+   "author": "Multatuli",
+   "text": "Het is de roeping van de mens om mens te zijn.",
+   "source": "Ideën"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "De grenzen van mijn taal betekenen de grenzen van mijn wereld.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Het verschil tussen het bijna juiste woord en het juiste woord is het verschil tussen een glimworm en de bliksem.",
+   "source": "Brief, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "De dingen verkeerd benoemen, is bijdragen aan het ongeluk van de wereld.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Een boek moet de bijl zijn voor de bevroren zee in ons.",
+   "source": "Brief, 1904"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Ik denk, dus ik ben.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes twijfelt aan alles, zelfs aan zijn eigen lichaam. Eén ding blijft overeind: de twijfel zelf bewijst dat er iemand denkt."
+  },
+  {
+   "text": "Zijn of niet zijn, dat is de vraag.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Ik kwam, ik zag, ik overwon.",
+   "author": "Julius Caesar · 47 v.Chr."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "manifesto": [
+  {
+   "id": "yunus",
+   "author": "Yunus Emre",
+   "text": "Söz ola kese savaşı, söz ola kestire başı.",
+   "source": "13. yüzyıl"
+  },
+  {
+   "id": "ataturk",
+   "author": "Mustafa Kemal Atatürk",
+   "text": "Millî his ile dil arasındaki bağ çok kuvvetlidir.",
+   "source": "1930"
+  },
+  {
+   "id": "nazim",
+   "author": "Nâzım Hikmet",
+   "text": "Yaşamak bir ağaç gibi tek ve hür ve bir orman gibi kardeşçesine.",
+   "source": "Davet, 1947"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Dilimin sınırları dünyamın sınırları demektir.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Neredeyse doğru sözcükle doğru sözcük arasındaki fark, ateş böceği ile yıldırım arasındaki farktır.",
+   "source": "Mektup, 1888",
+   "portrait": "portrait_twain"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Düşünüyorum, öyleyse varım.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes her şeyden, kendi bedeninden bile şüphe eder. Bir tek şey ayakta kalır: şüphenin kendisi birinin düşündüğünü kanıtlar."
+  },
+  {
+   "text": "Yurtta sulh, cihanda sulh.",
+   "author": "Mustafa Kemal Atatürk · 1931"
+  },
+  {
+   "text": "Geldim, gördüm, yendim.",
+   "author": "Jül Sezar · MÖ 47"
+  }
+ ]
+}

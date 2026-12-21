@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Kniha musí byť sekerou na zamrznuté more v nás.",
+   "source": "List, 1904"
+  },
+  {
+   "id": "havel",
+   "author": "Václav Havel",
+   "text": "Pravda a láska musia zvíťaziť nad lžou a nenávisťou.",
+   "source": "1989"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Hranice môjho jazyka znamenajú hranice môjho sveta.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Rozdiel medzi takmer správnym slovom a správnym slovom je ako rozdiel medzi svätojánskou mušličkou a bleskom.",
+   "source": "List, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Nesprávne pomenúvať veci znamená pridávať k nešťastiu sveta.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Myslím, teda som.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes pochybuje o všetkom, aj o vlastnom tele. Jedno obstojí: samotná pochybnosť dokazuje, že niekto myslí."
+  },
+  {
+   "text": "Byť či nebyť, to je otázka.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Prišiel som, videl som, zvíťazil som.",
+   "author": "Július Caesar · 47 pred n. l."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "tegner",
+   "author": "Esaias Tegnér",
+   "text": "Det dunkelt sagda är det dunkelt tänkta.",
+   "source": "Epilog, 1820"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Mitt språks gränser betyder min världs gränser.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Skillnaden mellan det nästan rätta ordet och det rätta ordet är skillnaden mellan en lysmask och blixten.",
+   "source": "Brev, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Att benämna saker fel är att öka världens olycka.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "En bok måste vara yxan för det frusna havet inom oss.",
+   "source": "Brev, 1904"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Jag tänker, alltså finns jag.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes tvivlar på allt, till och med på sin egen kropp. En sak står kvar: tvivlet självt bevisar att någon tänker."
+  },
+  {
+   "text": "Att vara eller inte vara, det är frågan.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Jag kom, jag såg, jag segrade.",
+   "author": "Julius Caesar · 47 f.Kr."
+  }
+ ]
+}

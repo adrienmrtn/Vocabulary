@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "grundtvig",
+   "author": "N.F.S. Grundtvig",
+   "text": "Modersmålet er vort hjertesprog.",
+   "source": "Modersmaalet"
+  },
+  {
+   "id": "kierkegaard",
+   "author": "Søren Kierkegaard",
+   "text": "Livet forstås baglæns, men må leves forlæns.",
+   "source": "Journaler, 1843"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Mit sprogs grænser betyder min verdens grænser.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Forskellen mellem det næsten rigtige ord og det rigtige ord er forskellen mellem en sankthansorm og lynet.",
+   "source": "Brev, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "At benævne tingene forkert er at føje til verdens ulykke.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Jeg tænker, altså er jeg.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes tvivler på alt, selv på sin egen krop. Kun én ting står tilbage: tvivlen selv beviser, at nogen tænker."
+  },
+  {
+   "text": "At være eller ikke at være, det er spørgsmålet.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Jeg kom, jeg så, jeg sejrede.",
+   "author": "Julius Cæsar · 47 f.Kr."
+  }
+ ]
+}

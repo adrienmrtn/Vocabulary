@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "preseren",
+   "author": "France Prešeren",
+   "text": "Žive naj vsi narodi, ki hrepene dočakat dan.",
+   "source": "Zdravljica, 1844"
+  },
+  {
+   "id": "trubar",
+   "author": "Primož Trubar",
+   "text": "Stati inu obstati.",
+   "source": "Katekizem, 1550"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Meje mojega jezika pomenijo meje mojega sveta.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Razlika med skoraj pravo besedo in pravo besedo je kot razlika med kresnico in strelo.",
+   "source": "Pismo, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Napačno poimenovati stvari pomeni dodajati k nesreči sveta.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Mislim, torej sem.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes dvomi o vsem, celo o lastnem telesu. Ena stvar vzdrži: sam dvom dokazuje, da nekdo misli."
+  },
+  {
+   "text": "Biti ali ne biti, to je vprašanje.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Prišel sem, videl sem, zmagal sem.",
+   "author": "Julij Cezar · 47 pr. n. št."
+  }
+ ]
+}

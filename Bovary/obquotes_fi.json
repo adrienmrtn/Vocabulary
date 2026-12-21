@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "kalevala",
+   "author": "Kalevala",
+   "text": "Mieleni minun tekevi, aivoni ajattelevi lähteäni laulamahan.",
+   "source": "Elias Lönnrot, 1849"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Kieleni rajat merkitsevät maailmani rajoja.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Melkein oikean sanan ja oikean sanan ero on kuin kiiltomadon ja salaman ero.",
+   "source": "Kirje, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Asioiden väärin nimeäminen lisää maailman onnettomuutta.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Kirjan täytyy olla kirves sisällämme olevalle jäätyneelle merelle.",
+   "source": "Kirje, 1904"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Ajattelen, siis olen.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes epäilee kaikkea, jopa omaa ruumistaan. Yksi asia kestää: epäily itse todistaa, että joku ajattelee."
+  },
+  {
+   "text": "Ollako vai eikö olla, siinä pulma.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Tulin, näin, voitin.",
+   "author": "Julius Caesar · 47 eaa."
+  }
+ ]
+}
