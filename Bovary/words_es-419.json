@@ -4170,5 +4170,767 @@
    "nature",
    "society"
   ]
+ },
+ {
+  "lemma": "quijotesco",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "kixoˈtesko",
+  "definition": "Que actúa con idealismo generoso pero poco práctico, como don Quijote",
+  "example": "Su proyecto de salvar el cine del pueblo era quijotesco.",
+  "synonyms": [
+   "idealista",
+   "soñador",
+   "utópico"
+  ],
+  "origin": "De don Quijote, el hidalgo de Cervantes que se lanza a deshacer agravios contra molinos y rebaños.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "celestina",
+  "level": 2,
+  "part_of_speech": "s. f.",
+  "ipa": "θelesˈtina",
+  "definition": "Persona que facilita o encubre amores ajenos",
+  "example": "Su tía hizo de celestina en la boda.",
+  "synonyms": [
+   "alcahueta",
+   "casamentera"
+  ],
+  "origin": "De Celestina, la vieja alcahueta de la tragicomedia de Fernando de Rojas (1499).",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "lazarillo",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "laθaˈɾiʎo",
+  "definition": "Persona o perro que guía a un ciego",
+  "example": "El perro lazarillo lo acompaña al trabajo.",
+  "synonyms": [
+   "guía"
+  ],
+  "origin": "Del *Lazarillo de Tormes* (1554), novela anónima cuyo protagonista guía a un ciego.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "donjuán",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "doŋˈxwan",
+  "definition": "Seductor de mujeres, conquistador",
+  "example": "Presume de donjuán, pero nadie le hace caso.",
+  "synonyms": [
+   "seductor",
+   "conquistador",
+   "mujeriego"
+  ],
+  "origin": "De don Juan Tenorio, personaje de Tirso de Molina (*El burlador de Sevilla*, hacia 1630) y de José Zorrilla (1844).",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "sibarita",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "siβaˈɾita",
+  "definition": "Aficionado a los placeres refinados y al lujo",
+  "example": "Es un sibarita del café: solo bebe el de una finca.",
+  "synonyms": [
+   "refinado",
+   "epicúreo",
+   "gourmet"
+  ],
+  "origin": "De Síbaris, colonia griega del sur de Italia famosa por el lujo de sus habitantes.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "mecenas",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "meˈθenas",
+  "definition": "Persona que protege y financia a artistas o científicos",
+  "example": "Un mecenas pagó la restauración del retablo.",
+  "synonyms": [
+   "protector",
+   "benefactor"
+  ],
+  "origin": "De Mecenas (Maecenas), consejero del emperador Augusto y protector de Virgilio y Horacio.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "business"
+  ]
+ },
+ {
+  "lemma": "maquiavélico",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "makjaˈβeliko",
+  "definition": "Astuto y sin escrúpulos para conseguir sus fines",
+  "example": "Urdió un plan maquiavélico para quedarse con la empresa.",
+  "synonyms": [
+   "astuto",
+   "retorcido",
+   "pérfido"
+  ],
+  "origin": "De Nicolás Maquiavelo, autor de *El príncipe* (1532), que analizó el poder sin moralinas.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "dantesco",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "danˈtesko",
+  "definition": "Que causa espanto, como las escenas del infierno de Dante",
+  "example": "El incendio dejó un paisaje dantesco.",
+  "synonyms": [
+   "espantoso",
+   "infernal",
+   "terrible"
+  ],
+  "origin": "De Dante Alighieri, cuyo *Infierno* describe los tormentos de los condenados.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "galimatías",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "ɡaliˈmatias",
+  "definition": "Lenguaje confuso e incomprensible",
+  "example": "Las instrucciones del mueble eran un galimatías.",
+  "synonyms": [
+   "embrollo",
+   "jerigonza",
+   "lío"
+  ],
+  "origin": "Del francés galimatias, de origen incierto; se ha relacionado con las disputas en latín de los estudiantes.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "batiburrillo",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "batiβuˈriʎo",
+  "definition": "Mezcla desordenada de cosas sin relación",
+  "example": "Su discurso fue un batiburrillo de ideas.",
+  "synonyms": [
+   "revoltijo",
+   "mezcolanza",
+   "popurrí"
+  ],
+  "origin": "De batir, mezclar, con terminación expresiva.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "zascandil",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "θaskanˈdil",
+  "definition": "Persona inquieta, enredadora y poco seria",
+  "example": "Ese zascandil se pasa el día de bar en bar.",
+  "synonyms": [
+   "tarambana",
+   "enredador",
+   "botarate"
+  ],
+  "origin": "Origen discutido; quizá de la interjección zas y candil.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "mequetrefe",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "mekeˈtɾefe",
+  "definition": "Persona entrometida y de poco provecho",
+  "example": "No pienso aguantar a ese mequetrefe.",
+  "synonyms": [
+   "chisgarabís",
+   "pelele"
+  ],
+  "origin": "Origen incierto; se ha propuesto un árabe hispánico «mugatrif», presumido.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "pelagatos",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "pelaˈɣatos",
+  "definition": "Persona pobre y sin importancia",
+  "example": "Lo trataban como a un pelagatos.",
+  "synonyms": [
+   "don nadie",
+   "pobretón"
+  ],
+  "origin": "Compuesto de pelar y gatos: el que se gana la vida con oficios miserables, como despellejar gatos.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "tiquismiquis",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "tikisˈmikis",
+  "definition": "Que da importancia excesiva a pequeños detalles o escrúpulos",
+  "example": "No seas tiquismiquis con la comida.",
+  "synonyms": [
+   "quisquilloso",
+   "melindroso",
+   "remilgado"
+  ],
+  "origin": "Del latín macarrónico «tichi michi», por mihi y tibi, «a ti, a mí»: las cortesías excesivas.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "adefesio",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "aðeˈfesjo",
+  "definition": "Persona o cosa extravagante y ridícula",
+  "example": "Iba hecho un adefesio con ese sombrero.",
+  "synonyms": [
+   "esperpento",
+   "mamarracho"
+  ],
+  "origin": "Del latín ad Ephesios, la epístola de san Pablo a los Efesios; se dijo de las palabras inútiles, de lo que «no viene a cuento».",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "esperpento",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "espeɾˈpento",
+  "definition": "Persona o cosa grotesca; género literario que deforma la realidad",
+  "example": "La sesión del pleno fue un esperpento.",
+  "synonyms": [
+   "adefesio",
+   "farsa",
+   "mamarracho"
+  ],
+  "origin": "Término popular que Ramón del Valle-Inclán convirtió en estética en *Luces de bohemia* (1920).",
+  "quote": "Los héroes clásicos reflejados en los espejos cóncavos dan el Esperpento.",
+  "quote_source": "Ramón del Valle-Inclán, Luces de bohemia",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "kafkiano",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "kafˈkjano",
+  "definition": "Absurdo y angustioso, sobre todo por la burocracia",
+  "example": "Renovar el pasaporte fue una experiencia kafkiana.",
+  "synonyms": [
+   "absurdo",
+   "laberíntico"
+  ],
+  "origin": "De Franz Kafka, cuyos personajes se enfrentan a procesos y administraciones incomprensibles.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "bizantino",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "biθanˈtino",
+  "definition": "Dicho de una discusión: inútil, demasiado sutil",
+  "example": "Perdieron la tarde en una discusión bizantina.",
+  "synonyms": [
+   "ocioso",
+   "estéril",
+   "rebuscado"
+  ],
+  "origin": "De Bizancio; se cuenta que sus teólogos discutían el sexo de los ángeles mientras los turcos asediaban la ciudad.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "espartano",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "espaɾˈtano",
+  "definition": "Austero, sobrio, firme",
+  "example": "Vive en un piso espartano, sin muebles.",
+  "synonyms": [
+   "austero",
+   "sobrio",
+   "severo"
+  ],
+  "origin": "De Esparta, la ciudad griega famosa por su disciplina y su vida dura.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "estoico",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "esˈtojko",
+  "definition": "Que soporta el dolor o la adversidad con entereza",
+  "example": "Aguantó la noticia con gesto estoico.",
+  "synonyms": [
+   "impasible",
+   "sereno",
+   "entero"
+  ],
+  "origin": "De los estoicos, filósofos griegos que enseñaban en el Pórtico (stoa) de Atenas.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "nefelibata",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "nefeliˈβata",
+  "definition": "Soñador que vive en las nubes, ajeno a la realidad",
+  "example": "Es un nefelibata incapaz de pagar una factura.",
+  "synonyms": [
+   "soñador",
+   "distraído",
+   "iluso"
+  ],
+  "origin": "Del griego nephélē, nube, y batēs, que anda: «que camina por las nubes». Lo popularizó Rubén Darío y el modernismo.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "ojalá",
+  "level": 1,
+  "part_of_speech": "interj.",
+  "ipa": "oxaˈla",
+  "definition": "Expresa el deseo de que algo suceda",
+  "example": "¡Ojalá llueva mañana!",
+  "synonyms": [
+   "así sea",
+   "quiera Dios"
+  ],
+  "origin": "Del árabe hispánico law šá lláh, «si Dios quiere».",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "azahar",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "aθaˈaɾ",
+  "definition": "Flor blanca del naranjo, del limonero y del cidro",
+  "example": "En primavera Sevilla huele a azahar.",
+  "synonyms": [
+   "flor de naranjo"
+  ],
+  "origin": "Del árabe hispánico azzahár, las flores.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "almibarado",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "almiβaˈɾaðo",
+  "definition": "Excesivamente dulce o empalagoso, en el trato o en el estilo",
+  "example": "Me escribió una carta almibarada.",
+  "synonyms": [
+   "meloso",
+   "empalagoso",
+   "dulzón"
+  ],
+  "origin": "De almíbar, del árabe hispánico almíba, una bebida de membrillo endulzada.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "jolgorio",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "xolˈɣoɾjo",
+  "definition": "Fiesta bulliciosa y alegre",
+  "example": "El jolgorio duró hasta el amanecer.",
+  "synonyms": [
+   "juerga",
+   "jarana",
+   "parranda"
+  ],
+  "origin": "Variante de holgorio, de holgar, descansar, divertirse.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "bribón",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "bɾiˈβon",
+  "definition": "Pícaro, granuja, que engaña con astucia",
+  "example": "Ese bribón me ha vendido un reloj falso.",
+  "synonyms": [
+   "pícaro",
+   "granuja",
+   "bellaco"
+  ],
+  "origin": "De briba, vida de vagabundo, de origen incierto.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "truhán",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "tɾuˈan",
+  "definition": "Persona sin vergüenza que vive de engaños",
+  "example": "Lo engañó un truhán con buenas palabras.",
+  "synonyms": [
+   "sinvergüenza",
+   "pícaro",
+   "bribón"
+  ],
+  "origin": "Del francés truand, mendigo, de origen celta.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "gandul",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ɡanˈdul",
+  "definition": "Holgazán, que no quiere trabajar",
+  "example": "No seas gandul y ayuda a recoger.",
+  "synonyms": [
+   "vago",
+   "holgazán",
+   "haragán"
+  ],
+  "origin": "Del árabe hispánico gandúr, joven presumido y ocioso.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "zafarrancho",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "θafaˈrantʃo",
+  "definition": "Preparación general de un barco; limpieza a fondo o riña",
+  "example": "Hicimos zafarrancho en el trastero.",
+  "synonyms": [
+   "limpieza",
+   "trifulca",
+   "preparativos"
+  ],
+  "origin": "Término naval: desembarazar los ranchos de la tripulación para preparar el barco para el combate.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "aquelarre",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "akeˈlare",
+  "definition": "Reunión nocturna de brujas; reunión ruidosa y desordenada",
+  "example": "La fiesta acabó en un aquelarre.",
+  "synonyms": [
+   "sabbat",
+   "jaleo"
+  ],
+  "origin": "Del vasco akelarre, «prado del macho cabrío», lugar donde se creía que las brujas adoraban al diablo en forma de cabrón.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "chabacano",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "tʃaβaˈkano",
+  "definition": "Grosero, de mal gusto",
+  "example": "Hizo un chiste chabacano en la cena.",
+  "synonyms": [
+   "vulgar",
+   "ordinario",
+   "basto"
+  ],
+  "origin": "Origen incierto.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "cachivache",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "katʃiˈβatʃe",
+  "definition": "Objeto viejo o inútil",
+  "example": "El desván está lleno de cachivaches.",
+  "synonyms": [
+   "trasto",
+   "chisme",
+   "cacharro"
+  ],
+  "origin": "De cacho, pedazo, con terminación burlesca.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "mamarracho",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "mamaˈratʃo",
+  "definition": "Persona o cosa ridícula, defectuosa o grotesca",
+  "example": "Ese cuadro es un mamarracho.",
+  "synonyms": [
+   "adefesio",
+   "esperpento",
+   "birria"
+  ],
+  "origin": "Origen incierto; quizá del árabe muharrig, bufón.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "sobremesa",
+  "level": 1,
+  "part_of_speech": "s. f.",
+  "ipa": "soβɾeˈmesa",
+  "definition": "Tiempo que se pasa charlando en la mesa después de comer",
+  "example": "La sobremesa duró más que la comida.",
+  "synonyms": [
+   "tertulia",
+   "charla"
+  ],
+  "origin": "De sobre y mesa. Es una costumbre tan española que muchas lenguas no tienen palabra para ella.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "duende",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "ˈdwende",
+  "definition": "Encanto misterioso e inexplicable, sobre todo en el flamenco y el arte",
+  "example": "Esa cantaora tiene duende.",
+  "synonyms": [
+   "embrujo",
+   "gracia",
+   "magia"
+  ],
+  "origin": "Del antiguo «duen de casa», dueño de la casa, espíritu doméstico; Lorca lo teorizó en su conferencia «Juego y teoría del duende» (1933).",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "morriña",
+  "level": 2,
+  "part_of_speech": "s. f.",
+  "ipa": "moˈriɲa",
+  "definition": "Tristeza por estar lejos de la tierra natal",
+  "example": "Siente morriña de Galicia cada invierno.",
+  "synonyms": [
+   "nostalgia",
+   "añoranza",
+   "saudade"
+  ],
+  "origin": "Del gallego morriña, de origen incierto, emparentado con la saudade portuguesa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "retruécano",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "reˈtɾwekano",
+  "definition": "Juego de palabras que invierte los términos de una frase",
+  "example": "«Comer para vivir y no vivir para comer» es un retruécano.",
+  "synonyms": [
+   "quiasmo",
+   "juego de palabras"
+  ],
+  "origin": "De trocar, cambiar, con el prefijo re-.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "soliloquio",
+  "level": 3,
+  "part_of_speech": "s. m.",
+  "ipa": "soliˈlokjo",
+  "definition": "Discurso de una persona que habla sola",
+  "example": "El soliloquio de Segismundo es el más famoso del teatro español.",
+  "synonyms": [
+   "monólogo"
+  ],
+  "origin": "Del latín soliloquium, de solus, solo, y loqui, hablar; palabra acuñada por san Agustín.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "desvelo",
+  "level": 2,
+  "part_of_speech": "s. m.",
+  "ipa": "desˈβelo",
+  "definition": "Falta de sueño; cuidado y esfuerzo dedicados a algo",
+  "example": "Cuidó al enfermo con desvelo.",
+  "synonyms": [
+   "insomnio",
+   "solicitud",
+   "esmero"
+  ],
+  "origin": "De desvelar, quitar el sueño, de velar.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "baladí",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "balaˈði",
+  "definition": "De poca importancia, insignificante",
+  "example": "No es un asunto baladí.",
+  "synonyms": [
+   "trivial",
+   "nimio",
+   "insignificante"
+  ],
+  "origin": "Del árabe hispánico baladí, del país, local: los productos locales valían menos que los importados.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
  }
 ]
