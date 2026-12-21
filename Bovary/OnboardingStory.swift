@@ -1290,7 +1290,8 @@ extension WordTest {
         let total = max(cards.count, 1)
         let score = cards.filter { known.contains($0.id) }.count
         let raw = 62 - Int((Double(score) / Double(total) * 24).rounded())
-        return min(max(raw, 38), 62)
+        // Never 10% or better at the start: the top 10% is the goal to reach.
+        return min(max(raw, 38, 11), 62)
     }
 }
 
@@ -1314,6 +1315,22 @@ struct WordTestRankingPage: View {
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
                     .opacity(shown ? 1 : 0)
+                HStack(spacing: 10) {
+                    FitImage(name: "iso_trophy")
+                        .frame(width: 40, height: 40)
+                        .accessibilityHidden(true)
+                    Text(tr("Learn new words every day to join the top 10%!"))
+                        .font(.figtree(17, .bold))
+                        .foregroundStyle(Color.brandBlue)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Spacer(minLength: 0)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity)
+                .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.blueTint))
+                .opacity(shown ? 1 : 0)
+                .offset(y: shown ? 0 : 12)
             }
             .frame(maxWidth: .infinity)
         }

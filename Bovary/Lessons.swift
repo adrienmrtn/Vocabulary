@@ -212,6 +212,20 @@ enum LessonProgress {
         if liked { ids.insert(id) } else { ids.remove(id) }
         UserDefaults.standard.set(Array(ids), forKey: likedKey)
     }
+
+    /// The lessons the member gave a thumbs up to at their end: what they enjoyed,
+    /// apart from what they keep in their favorites.
+    private static let thumbsKey = "lessonThumbsUp"
+
+    static func isThumbsUp(_ id: String) -> Bool {
+        (UserDefaults.standard.stringArray(forKey: thumbsKey) ?? []).contains(id)
+    }
+
+    static func setThumbsUp(_ id: String, _ on: Bool) {
+        var ids = Set(UserDefaults.standard.stringArray(forKey: thumbsKey) ?? [])
+        if on { ids.insert(id) } else { ids.remove(id) }
+        UserDefaults.standard.set(Array(ids), forKey: thumbsKey)
+    }
 }
 
 /// The lessons' texts carry **bold**, *italics* and ==highlighted== words: set
@@ -1107,6 +1121,58 @@ private struct LessonBravo: View {
     let done: () -> Void
     @State private var shown = false
     @State private var fallen = false
+    @State private var favorite = false
+    @State private var thumbsUp = false
+
+    /// The word of the dictionary the lesson tells, when there is one: its
+    /// favorite is then the word's own, the one listed in Favorites.
+    private var lemma: String? {
+        lesson.kind == .word && Catalog.word(for: lesson.id) != nil ? lesson.id : nil
+    }
+
+    private func toggleFavorite() {
+        favorite.toggle()
+        if favorite { Haptics.success() } else { Haptics.tap() }
+        if let lemma {
+            if UserStore.shared.isFavorite(lemma) != favorite { UserStore.shared.toggleFavorite(lemma) }
+        } else {
+            LessonProgress.setLiked(lesson.id, favorite)
+        }
+        Analytics.track("lesson_favorite", ["id": lesson.id, "kind": lesson.kind.rawValue,
+                                            "on": favorite, "source": "bravo"])
+    }
+
+    private func toggleThumbs() {
+        thumbsUp.toggle()
+        if thumbsUp { Haptics.success() } else { Haptics.tap() }
+        LessonProgress.setThumbsUp(lesson.id, thumbsUp)
+        Analytics.track("lesson_thumbs_up", ["id": lesson.id, "kind": lesson.kind.rawValue, "on": thumbsUp])
+    }
+
+    /// A round action with its icon and its name, filled once chosen.
+    private func action(_ title: String, icon: String, on: Bool, tint: Color,
+                        perform: @escaping () -> Void) -> some View {
+        Button(action: perform) {
+            HStack(spacing: 8) {
+                Image(systemName: on ? icon + ".fill" : icon)
+                    .font(.system(size: 17, weight: .semibold))
+                    .foregroundStyle(on ? Color.white : tint)
+                    .symbolEffect(.bounce, value: on)
+                Text(tr(title))
+                    .font(.figtree(15, .semibold))
+                    .foregroundStyle(on ? Color.white : Color.ink)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
+            }
+            .frame(maxWidth: .infinity)
+            .frame(height: 50)
+            .background(Capsule().fill(on ? tint : Color.white))
+            .overlay(Capsule().stroke(on ? tint : Color.line, lineWidth: 2))
+            .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
 
     private struct Piece {
         let x: CGFloat, y: CGFloat, w: CGFloat, h: CGFloat, angle: Double, color: Color
@@ -1184,6 +1250,12 @@ private struct LessonBravo: View {
                 .offset(y: shown ? 0 : 16)
                 Spacer(minLength: 12)
                 VStack(spacing: 10) {
+                    HStack(spacing: 10) {
+                        action("Add to favorites", icon: "heart", on: favorite, tint: .accentPink,
+                               perform: toggleFavorite)
+                        action("I like it", icon: "hand.thumbsup", on: thumbsUp, tint: .brandBlue,
+                               perform: toggleThumbs)
+                    }
                     ShareLink(item: lesson.shareText) {
                         HStack(spacing: 8) {
                             Image(systemName: "square.and.arrow.up")
@@ -1210,6 +1282,8 @@ private struct LessonBravo: View {
             .padding(.bottom, 10)
         }
         .onAppear {
+            favorite = lemma.map { UserStore.shared.isFavorite($0) } ?? LessonProgress.isLiked(lesson.id)
+            thumbsUp = LessonProgress.isThumbsUp(lesson.id)
             fallen = true
             withAnimation(still ? .easeInOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.6)) { shown = true }
         }

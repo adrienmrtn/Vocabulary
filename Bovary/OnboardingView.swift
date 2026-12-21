@@ -45,6 +45,10 @@ enum OnboardingStep {
     case learnSpeeches
     /// "We'll help you", after the question on where words are missing.
     case help
+    /// Reading books without the dictionary, after "We'll help you".
+    case dictionary
+    /// Duels: challenge friends to see who masters the language best.
+    case friends
     /// How many words a week, from 10 to 50, on a slider.
     case weeklyGoal
     case yearly
@@ -140,6 +144,8 @@ enum OnboardingStep {
         case .learnWords: return "learn_words"
         case .learnSpeeches: return "learn_speeches"
         case .help: return "help"
+        case .dictionary: return "dictionary"
+        case .friends: return "friends"
         case .weeklyGoal: return "weekly_goal"
         case .yearly: return "yearly"
         case .daily: return "daily"
@@ -172,7 +178,8 @@ enum OnboardingStep {
         .language,
         .talk(key: "hello",
               lines: ["Hi, I'm Bovary!",
-                      "Every day, I'll help you discover words, speeches and the history of your language."],
+                      "I'm the heroine of one of the great novels of French literature.",
+                      "And every day, I'll help you discover words, speeches and the history of your language."],
               cta: "Hi Bovary!", pose: "wave"),
         .secrets,
         .pocket,
@@ -199,6 +206,7 @@ enum OnboardingStep {
              ["At work", "In social conversations", "I always feel confident", "When reading", "When writing"],
              subtitle: "Several answers are fine.", multiple: true),
         .help,
+        .dictionary,
         // The names of real topics: the feed starts with the ones chosen here.
         .ask("Which topics are you interested in?", "What would you like to explore?",
              ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"],
@@ -220,6 +228,7 @@ enum OnboardingStep {
                       "Ones you've surely heard, without always knowing where they come from."],
               cta: "Show me", pose: "explore"),
         .expressionDemo,
+        .friends,
         .talk(key: "program",
               lines: ["That's how you'll learn from now on.", "Before we finish, let's build your program."],
               cta: "Build my program", pose: "cheer"),
@@ -623,8 +632,13 @@ struct OnboardingView: View {
         case .learnSpeeches:
             LearnSpeechesPage(next: next)
         case .help:
-            StoryPage(art: "art_lectern", tag: tr("We'll help you"), title: tr("The right word, at the right time."),
-                      subtitle: tr("At work, in conversation, in writing: you'll stop searching for it."), next: next)
+            StoryPage(art: "art_lectern", tag: tr("We'll help you"),
+                      title: tr("Bovary will help you never search for your words again, and impress the people you talk to."),
+                      next: next)
+        case .dictionary:
+            DictionaryPage(next: next)
+        case .friends:
+            FriendsDuelPage(next: next)
         case .weeklyGoal:
             WeeklyGoalPage(weekly: $weekly, next: next)
         case .yearly:

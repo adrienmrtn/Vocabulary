@@ -2407,3 +2407,114 @@ struct LearnSpeechesPage: View {
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
     }
 }
+
+// MARK: - Reading without the dictionary
+
+/// "With Bovary, you can also read books without ever reaching for the
+/// dictionary": an open book, and the words that no longer stop the reading.
+struct DictionaryPage: View {
+    let next: () -> Void
+
+    private let words = ["Ineffable", "Laconic", "Petrichor"]
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 18) {
+                ZStack(alignment: .bottomTrailing) {
+                    FitImage(name: "obj_openbook")
+                        .frame(maxWidth: 230, maxHeight: 230)
+                        .modifier(Pop(delay: 0.05))
+                    Mascot(size: 92, pose: "zen")
+                        .offset(x: 28, y: 12)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.top, 10)
+                .accessibilityHidden(true)
+                HStack(spacing: 8) {
+                    ForEach(Array(words.enumerated()), id: \.offset) { index, word in
+                        Text(tr(word))
+                            .font(.figtree(14, .semibold))
+                            .foregroundStyle(Color.brandBlue)
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                            .padding(.horizontal, 12)
+                            .frame(height: 32)
+                            .background(Capsule().fill(Color.blueTint))
+                            .modifier(Pop(delay: 0.3 + Double(index) * 0.15))
+                    }
+                }
+                .accessibilityHidden(true)
+                Text(tr("With Bovary, you can also read books without ever reaching for the dictionary."))
+                    .font(.slab(28))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.2)
+                Text(tr("The rare words of the great books become yours, one a day."))
+                    .font(.figtree(17))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.3)
+            }
+            .frame(maxWidth: .infinity)
+        }
+    }
+}
+
+// MARK: - Challenge your friends
+
+/// Duels in the onboarding: two players, a podium, and Bovary as referee.
+struct FriendsDuelPage: View {
+    let next: () -> Void
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 18) {
+                ZStack {
+                    FitImage(name: "iso_podium")
+                        .frame(maxWidth: 220, maxHeight: 220)
+                        .modifier(Pop(delay: 0.05))
+                    HStack {
+                        FitImage(name: "iso_medal_promotion")
+                            .frame(width: 70, height: 70)
+                            .rotationEffect(.degrees(-10))
+                            .modifier(Pop(delay: 0.35))
+                        Spacer()
+                        FitImage(name: "iso_flame")
+                            .frame(width: 64, height: 64)
+                            .rotationEffect(.degrees(8))
+                            .modifier(Pop(delay: 0.5))
+                    }
+                    .frame(maxWidth: 300)
+                    .offset(y: -40)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.top, 10)
+                .accessibilityHidden(true)
+                HStack(spacing: 10) {
+                    Mascot(size: 64, pose: "cheer")
+                    Text(tr("Duels"))
+                        .font(.figtree(13, .bold))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 12)
+                        .frame(height: 28)
+                        .background(Capsule().fill(Color.brandBlue))
+                }
+                .accessibilityHidden(true)
+                .rise(0.15)
+                Text(tr("You can also challenge your friends to see who masters the language best."))
+                    .font(.slab(28))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.2)
+                Text(tr("Quick duels on words, expressions and quotes. The best one wins the trophies."))
+                    .font(.figtree(17))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.3)
+            }
+            .frame(maxWidth: .infinity)
+        }
+    }
+}
