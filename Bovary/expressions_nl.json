@@ -2218,5 +2218,1115 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "nl-iemand-de-les-lezen",
+  "expression": "Iemand de les lezen",
+  "meaning": "Iemand streng terechtwijzen.",
+  "level": 1,
+  "theme": "church",
+  "era": "Middeleeuwen",
+  "hook": "Welke les werd er gelezen?",
+  "story": [
+   {
+    "title": "Lezingen in de kerk",
+    "text": "In kloosters en kerken werden dagelijks “lessen” voorgelezen: stukken uit de Bijbel of de kerkvaders, vaak met een vermaning."
+   },
+   {
+    "title": "De kloosterregel",
+    "text": "In het klooster las de abt soms een stuk uit de regel voor aan een monnik die zich had misdragen."
+   },
+   {
+    "title": "Op school",
+    "text": "Later werd het woord “les” vooral met school verbonden, en de vermanende toon bleef."
+   }
+  ],
+  "today": "Je leest iemand de les als hij iets verkeerd heeft gedaan.",
+  "examples": [
+   "Mijn moeder heeft me flink de les gelezen.",
+   "De trainer las de spelers in de rust de les."
+  ],
+  "quiz": {
+   "question": "Waar werden oorspronkelijk lessen gelezen?",
+   "choices": [
+    "In de kerk",
+    "Op de markt",
+    "Aan het hof"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-oogje-in-het-zeil-houden",
+  "expression": "Een oogje in het zeil houden",
+  "meaning": "Ergens een beetje op letten.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Zeiltijd",
+  "hook": "Waarom kijk je naar een zeil?",
+  "story": [
+   {
+    "title": "De wind in de gaten",
+    "text": "Aan boord moest iemand voortdurend letten op de stand van het zeil, om te zien of de wind draaide."
+   },
+   {
+    "title": "Het oog in het zeil",
+    "text": "Volgens een andere uitleg gaat het om de ogen of gaten in het zeil waardoor touwen liepen, die je moest controleren."
+   },
+   {
+    "title": "Aan wal",
+    "text": "Nu houd je een oogje in het zeil bij kinderen, huizen of pannen op het vuur."
+   }
+  ],
+  "today": "Vriendelijk en dagelijks.",
+  "examples": [
+   "Wil jij een oogje in het zeil houden bij de soep?",
+   "De buren houden een oogje in het zeil als we op vakantie zijn."
+  ],
+  "quiz": {
+   "question": "Waarop moest de zeeman letten?",
+   "choices": [
+    "Het zeil",
+    "De vlag",
+    "Het anker"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-kat-de-bel-aanbinden",
+  "expression": "De kat de bel aanbinden",
+  "meaning": "Als eerste iets gevaarlijks of onaangenaams durven doen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Middeleeuwen",
+  "hook": "Wie bindt de kat een bel aan?",
+  "story": [
+   {
+    "title": "De fabel",
+    "text": "In een middeleeuwse fabel besluiten de muizen dat de kat een bel om moet krijgen, zodat ze haar horen aankomen."
+   },
+   {
+    "title": "Wie durft?",
+    "text": "Het plan is goed, maar geen enkele muis durft het te doen."
+   },
+   {
+    "title": "Het schilderij",
+    "text": "Pieter Bruegel beeldde de uitdrukking af op zijn schilderij *De Nederlandse spreekwoorden* uit 1559."
+   }
+  ],
+  "today": "Je zegt het over wie de moed heeft iets lastigs als eerste te doen.",
+  "examples": [
+   "Wie bindt de kat de bel aan en zegt het tegen de baas?",
+   "Zij durfde de kat de bel aan te binden."
+  ],
+  "quiz": {
+   "question": "Wie wilden de kat een bel aanbinden?",
+   "choices": [
+    "De muizen",
+    "De honden",
+    "De vogels"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-hazenpad-kiezen",
+  "expression": "Het hazenpad kiezen",
+  "meaning": "Er snel vandoor gaan.",
+  "level": 1,
+  "theme": "farm",
+  "era": "17de eeuw",
+  "hook": "Welk pad kiest een haas?",
+  "story": [
+   {
+    "title": "Snel en schichtig",
+    "text": "Een haas vlucht bij het minste gevaar en zigzagt weg."
+   },
+   {
+    "title": "Lafheid",
+    "text": "Daarom staat de haas in veel talen voor angst en vluchtgedrag."
+   },
+   {
+    "title": "Niet echt een pad",
+    "text": "Het hazenpad is geen echte weg, maar de weg van wie wegrent."
+   }
+  ],
+  "today": "Licht spottend over wie ervandoor gaat.",
+  "examples": [
+   "Toen de politie kwam, kozen de jongens het hazenpad.",
+   "Bij de eerste vraag koos hij het hazenpad."
+  ],
+  "quiz": {
+   "question": "Waar staat de haas voor?",
+   "choices": [
+    "Moed",
+    "Vlucht en angst",
+    "Wijsheid"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nl-iets-op-de-lange-baan-schuiven",
+  "expression": "Iets op de lange baan schuiven",
+  "meaning": "Iets uitstellen.",
+  "level": 2,
+  "theme": "court",
+  "era": "Middeleeuwen",
+  "hook": "Wat is de lange baan?",
+  "story": [
+   {
+    "title": "Een lange bank",
+    "text": "Oorspronkelijk zei men “op de lange bank schuiven”: een lange bank of kist waarin stukken werden gelegd die niet meteen behandeld werden."
+   },
+   {
+    "title": "De rechtbank",
+    "text": "In rechtbanken en kanselarijen lagen zaken soms jaren te wachten."
+   },
+   {
+    "title": "Van bank naar baan",
+    "text": "Later werd “bank” vervangen door “baan”, misschien omdat het beeld van een lange weg ook paste."
+   }
+  ],
+  "today": "Je zegt het over uitstelgedrag.",
+  "examples": [
+   "De gemeente heeft het plan op de lange baan geschoven.",
+   "Schuif die afspraak niet op de lange baan."
+  ],
+  "quiz": {
+   "question": "Wat was de “lange bank” waarschijnlijk?",
+   "choices": [
+    "Een bank voor wachtende zaken",
+    "Een geldbank",
+    "Een kerkbank"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-bakzeil-halen",
+  "expression": "Bakzeil halen",
+  "meaning": "Toegeven, terugkrabbelen.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Zeiltijd",
+  "hook": "Wat doet een schip dat bakzeil haalt?",
+  "story": [
+   {
+    "title": "Het zeil tegen de wind",
+    "text": "Bij bakzeil halen zet je een zeil zo dat de wind er van voren op blaast."
+   },
+   {
+    "title": "Snelheid eruit",
+    "text": "Daardoor remt het schip af of komt het stil te liggen."
+   },
+   {
+    "title": "Figuurlijk",
+    "text": "Wie bakzeil haalt, stopt met zijn aanval of zijn standpunt en geeft toe."
+   }
+  ],
+  "today": "Je gebruikt het als iemand zijn eerdere houding opgeeft.",
+  "examples": [
+   "Na de kritiek moest de minister bakzeil halen.",
+   "Toen ze de bewijzen zag, haalde ze bakzeil."
+  ],
+  "quiz": {
+   "question": "Wat gebeurt er met het schip?",
+   "choices": [
+    "Het remt af",
+    "Het versnelt",
+    "Het zinkt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-roer-omgooien",
+  "expression": "Het roer omgooien",
+  "meaning": "Een totaal andere koers kiezen.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Zeiltijd",
+  "hook": "Wat gebeurt er als je het roer omgooit?",
+  "story": [
+   {
+    "title": "Het roer",
+    "text": "Met het roer stuur je het schip. Gooi je het om, dan maakt het schip een scherpe bocht."
+   },
+   {
+    "title": "Plotselinge wending",
+    "text": "Dat doe je niet zomaar: het is een bewuste, grote koerswijziging."
+   },
+   {
+    "title": "In het leven",
+    "text": "Nu gooi je het roer om als je van baan, woonplaats of levenswijze verandert."
+   }
+  ],
+  "today": "Positief of neutraal over grote veranderingen.",
+  "examples": [
+   "Na veertig jaar heeft hij het roer omgegooid en is boer geworden.",
+   "Het bedrijf gooit het roer om en stopt met plastic."
+  ],
+  "quiz": {
+   "question": "Waarmee stuur je een schip?",
+   "choices": [
+    "Het roer",
+    "Het zeil",
+    "Het kompas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-over-de-brug-komen",
+  "expression": "Over de brug komen",
+  "meaning": "Betalen, vaak met tegenzin.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middeleeuwen",
+  "hook": "Waarom moest je over een brug betalen?",
+  "story": [
+   {
+    "title": "Tol",
+    "text": "Op veel bruggen moest men vroeger tol betalen om erover te mogen."
+   },
+   {
+    "title": "Pas dan verder",
+    "text": "Wie niet betaalde, kwam er niet over."
+   },
+   {
+    "title": "Andere uitleg",
+    "text": "Er bestaat ook een uitleg die verwijst naar de brug van een schip of loopplank. Zeker is het niet."
+   }
+  ],
+  "today": "Je zegt het als iemand eindelijk betaalt of iets geeft.",
+  "examples": [
+   "Na lang aandringen kwam hij met het geld over de brug.",
+   "Kom maar over de brug met je verhaal."
+  ],
+  "quiz": {
+   "question": "Wat moest je op veel bruggen betalen?",
+   "choices": [
+    "Tol",
+    "Belasting op brood",
+    "Kerkgeld"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-blauwtje-lopen",
+  "expression": "Een blauwtje lopen",
+  "meaning": "Afgewezen worden in de liefde.",
+  "level": 2,
+  "theme": "court",
+  "era": "17de eeuw",
+  "hook": "Waarom blauw?",
+  "story": [
+   {
+    "title": "Bedrieglijke kleur",
+    "text": "In de zeventiende eeuw stond blauw voor bedrog en teleurstelling, zoals in “blauwe huik” voor ontrouw."
+   },
+   {
+    "title": "Een blauwe brief",
+    "text": "Een andere uitleg denkt aan een blauwe bloem of mantel die de afgewezen minnaar zou krijgen."
+   },
+   {
+    "title": "Onzeker",
+    "text": "De precieze oorsprong is niet zeker, maar de betekenis is eeuwenoud."
+   }
+  ],
+  "today": "Je loopt een blauwtje als je liefde niet beantwoord wordt.",
+  "examples": [
+   "Hij liep een blauwtje bij het meisje van de bakkerij.",
+   "Na dat blauwtje durfde ze niemand meer te vragen."
+  ],
+  "quiz": {
+   "question": "Waar stond blauw vroeger voor?",
+   "choices": [
+    "Bedrog en teleurstelling",
+    "Rijkdom",
+    "Moed"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-aan-de-schandpaal-nagelen",
+  "expression": "Iemand aan de schandpaal nagelen",
+  "meaning": "Iemand publiekelijk te schande maken.",
+  "level": 2,
+  "theme": "court",
+  "era": "Middeleeuwen",
+  "hook": "Wat was een schandpaal?",
+  "story": [
+   {
+    "title": "De kaak",
+    "text": "Veroordeelden werden op het marktplein aan een paal of op een schavot tentoongesteld, de kaak."
+   },
+   {
+    "title": "Openbare spot",
+    "text": "Voorbijgangers mochten hen bespotten, soms met afval bekogelen."
+   },
+   {
+    "title": "Nu",
+    "text": "Tegenwoordig doen kranten en sociale media dat werk."
+   }
+  ],
+  "today": "Je gebruikt het voor publieke beschuldiging en schande.",
+  "examples": [
+   "De krant nagelde de wethouder aan de schandpaal.",
+   "Je moet iemand niet aan de schandpaal nagelen voor één fout."
+  ],
+  "quiz": {
+   "question": "Waar stond de schandpaal meestal?",
+   "choices": [
+    "Op het marktplein",
+    "In de kerk",
+    "In de haven"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-met-zijn-neus-in-de-boter-vallen",
+  "expression": "Met zijn neus in de boter vallen",
+  "meaning": "Toevallig op een gunstig moment ergens komen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "17de eeuw",
+  "hook": "Waarom is boter geluk?",
+  "story": [
+   {
+    "title": "Boter was luxe",
+    "text": "Boter was vroeger kostbaar. Wie erin viel, viel letterlijk in de rijkdom."
+   },
+   {
+    "title": "Op het juiste moment",
+    "text": "De uitdrukking gaat over toeval: je komt binnen precies als er iets lekkers is."
+   },
+   {
+    "title": "Hollands",
+    "text": "Het is typisch Nederlands, een land van boter en kaas."
+   }
+  ],
+  "today": "Je zegt het als iemand onverwacht geluk heeft.",
+  "examples": [
+   "We kwamen binnen toen de taart werd aangesneden: met onze neus in de boter!",
+   "Met die nieuwe baan valt ze met haar neus in de boter."
+  ],
+  "quiz": {
+   "question": "Wat was boter vroeger?",
+   "choices": [
+    "Kostbaar",
+    "Verboden",
+    "Gratis"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-wassen-neus",
+  "expression": "Een wassen neus",
+  "meaning": "Iets wat alleen voor de vorm is.",
+  "level": 2,
+  "theme": "church",
+  "era": "Middeleeuwen",
+  "hook": "Wat is een neus van was?",
+  "story": [
+   {
+    "title": "Wassen beelden",
+    "text": "Volgens een gangbare verklaring werden neuzen van beelden of maskers soms van was gemaakt, zodat ze naar elke kant gebogen konden worden."
+   },
+   {
+    "title": "Buigzaam",
+    "text": "Een wassen neus kun je vervormen: hij heeft geen eigen vorm en geen echte betekenis."
+   },
+   {
+    "title": "Formaliteit",
+    "text": "Nu is een wassen neus iets wat er is, maar niets betekent: een overleg dat niets beslist."
+   }
+  ],
+  "today": "Kritisch, voor schijnvertoningen.",
+  "examples": [
+   "Die inspraakavond was een wassen neus: alles was al besloten.",
+   "De controle is een wassen neus."
+  ],
+  "quiz": {
+   "question": "Waarom is een wassen neus nutteloos?",
+   "choices": [
+    "Hij is buigzaam en betekenisloos",
+    "Hij is te duur",
+    "Hij smelt nooit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-in-de-maling-nemen",
+  "expression": "Iemand in de maling nemen",
+  "meaning": "Iemand voor de gek houden.",
+  "level": 1,
+  "theme": "sea",
+  "era": "17de eeuw",
+  "hook": "Wat is de maling?",
+  "story": [
+   {
+    "title": "De maalstroom",
+    "text": "Een maling is een draaikolk. Wie erin terechtkomt, wordt rondgedraaid."
+   },
+   {
+    "title": "Rondmalen",
+    "text": "Iemand in de maling nemen is hem laten ronddraaien, in de war brengen."
+   },
+   {
+    "title": "Andere uitleg",
+    "text": "Er is ook een verband gelegd met molens en malen. Zeker is de oorsprong niet."
+   }
+  ],
+  "today": "Speels, voor plagen en grappen.",
+  "examples": [
+   "Je neemt me in de maling, toch?",
+   "Op 1 april nam de krant iedereen in de maling."
+  ],
+  "quiz": {
+   "question": "Wat is een maling?",
+   "choices": [
+    "Een draaikolk",
+    "Een vis",
+    "Een feest"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-stok-achter-de-deur",
+  "expression": "Een stok achter de deur",
+  "meaning": "Een dreigmiddel om iemand tot iets te dwingen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Volkstaal",
+  "hook": "Waarom staat er een stok achter de deur?",
+  "story": [
+   {
+    "title": "Bescherming",
+    "text": "Vroeger stond achter de deur vaak een stok, klaar om ongewenste bezoekers of dieren te verjagen."
+   },
+   {
+    "title": "Zichtbaar dreigen",
+    "text": "Je hoefde hem niet te gebruiken: de wetenschap dat hij er stond was genoeg."
+   },
+   {
+    "title": "Moderne stokken",
+    "text": "Een boete, een deadline of een contractclausule werkt nu als stok achter de deur."
+   }
+  ],
+  "today": "Je gebruikt het voor een stimulans die op dwang lijkt.",
+  "examples": [
+   "Een examen is een goede stok achter de deur om te leren.",
+   "Die boete is een stok achter de deur."
+  ],
+  "quiz": {
+   "question": "Wat doet de stok achter de deur?",
+   "choices": [
+    "Hij dreigt",
+    "Hij versiert",
+    "Hij steunt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-van-de-os-op-de-ezel-springen",
+  "expression": "Van de os op de ezel springen",
+  "meaning": "Van het ene onderwerp op het andere overspringen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "16de eeuw",
+  "hook": "Waarom een os en een ezel?",
+  "story": [
+   {
+    "title": "Uit het Frans",
+    "text": "De uitdrukking komt van het Franse *sauter du coq à l'âne*, van de haan op de ezel springen."
+   },
+   {
+    "title": "Geen verband",
+    "text": "Een haan en een ezel, of een os en een ezel, hebben niets met elkaar te maken."
+   },
+   {
+    "title": "Warrig",
+    "text": "Wie zo praat, maakt geen logische verbinding."
+   }
+  ],
+  "today": "Je zegt het over een warrig gesprek.",
+  "examples": [
+   "Hij springt in zijn speech van de os op de ezel.",
+   "Sorry, ik spring van de os op de ezel."
+  ],
+  "quiz": {
+   "question": "Uit welke taal komt de uitdrukking?",
+   "choices": [
+    "Frans",
+    "Duits",
+    "Latijn"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-aan-de-weg-timmeren",
+  "expression": "Aan de weg timmeren",
+  "meaning": "Zich laten zien en kritiek riskeren.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Spreekwoord",
+  "hook": "Waarom timmer je aan de weg?",
+  "story": [
+   {
+    "title": "Het spreekwoord",
+    "text": "Het oude spreekwoord luidt: “Wie aan de weg timmert, heeft veel bekijks.”"
+   },
+   {
+    "title": "Iedereen kijkt",
+    "text": "Een timmerman die langs de weg werkt, krijgt van elke voorbijganger commentaar."
+   },
+   {
+    "title": "Openbaarheid",
+    "text": "Nu zegt men het van mensen die publiek iets ondernemen."
+   }
+  ],
+  "today": "Je gebruikt het voor wie zichtbaar en actief is.",
+  "examples": [
+   "Die jonge ondernemer timmert flink aan de weg.",
+   "Wie aan de weg timmert, moet tegen kritiek kunnen."
+  ],
+  "quiz": {
+   "question": "Wat krijgt de timmerman langs de weg?",
+   "choices": [
+    "Veel bekijks",
+    "Veel geld",
+    "Veel hout"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-zout-op-slakken-leggen",
+  "expression": "Zout op slakken leggen",
+  "meaning": "Muggenziften, op kleinigheden letten.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "19de eeuw",
+  "hook": "Waarom zout op slakken?",
+  "story": [
+   {
+    "title": "Zout en slakken",
+    "text": "Strooi je zout op een slak, dan krimpt die ineen. Dat is een klein, nutteloos en gemeen gedoe."
+   },
+   {
+    "title": "Andere uitleg",
+    "text": "Er wordt ook gezegd dat het gaat om lettertekens: “slakken” zijn dan kleine krulletjes in het schrift."
+   },
+   {
+    "title": "Pietluttig",
+    "text": "In ieder geval betekent het: overdreven precies zijn over details."
+   }
+  ],
+  "today": "Je zegt het tegen iemand die overdreven kritisch is.",
+  "examples": [
+   "Ga nou geen zout op slakken leggen, het is een prima tekst.",
+   "De recensent legt zout op elke slak."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Muggenziften",
+    "Koken",
+    "Tuinieren"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-van-een-mug-een-olifant-maken",
+  "expression": "Van een mug een olifant maken",
+  "meaning": "Iets kleins enorm overdrijven.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Oudheid",
+  "hook": "Wie maakte als eerste van een mug een olifant?",
+  "story": [
+   {
+    "title": "Lucianus",
+    "text": "De Griekse schrijver Lucianus gebruikte het beeld in de tweede eeuw na Christus."
+   },
+   {
+    "title": "Erasmus",
+    "text": "Erasmus nam de uitdrukking op in zijn verzameling *Adagia*, en zo verspreidde ze zich door Europa."
+   },
+   {
+    "title": "Groot verschil",
+    "text": "Een mug en een olifant zijn het kleinste en het grootste dier dat iedereen kent."
+   }
+  ],
+  "today": "Je zegt het tegen wie overdrijft.",
+  "examples": [
+   "Maak er nou geen olifant van een mug.",
+   "De pers maakte van een mug een olifant."
+  ],
+  "quiz": {
+   "question": "Wie verspreidde de uitdrukking in Europa?",
+   "choices": [
+    "Erasmus",
+    "Vondel",
+    "Rembrandt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-in-de-bres-springen",
+  "expression": "In de bres springen",
+  "meaning": "Zich voor iemand of iets inzetten.",
+  "level": 2,
+  "theme": "war",
+  "era": "Belegeringen",
+  "hook": "Wat is een bres?",
+  "story": [
+   {
+    "title": "Een gat in de muur",
+    "text": "Bij een belegering schoten de aanvallers een gat in de vestingmuur: de bres."
+   },
+   {
+    "title": "De verdedigers",
+    "text": "Wie in de bres sprong, stelde zich met zijn lichaam in het gat om de vijand tegen te houden."
+   },
+   {
+    "title": "Moed",
+    "text": "Nu spring je in de bres voor een vriend die wordt aangevallen."
+   }
+  ],
+  "today": "Altijd positief, over steun in moeilijke tijden.",
+  "examples": [
+   "Toen hij werd uitgelachen, sprong zijn zus voor hem in de bres.",
+   "De vrijwilligers sprongen in de bres."
+  ],
+  "quiz": {
+   "question": "Wat is een bres?",
+   "choices": [
+    "Een gat in de muur",
+    "Een vlag",
+    "Een loopgraaf"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-spaanse-benauwdheid-krijgen",
+  "expression": "De Spaanse benauwdheid krijgen",
+  "meaning": "Erg bang of benauwd worden.",
+  "level": 2,
+  "theme": "war",
+  "era": "Tachtigjarige Oorlog",
+  "hook": "Waarom Spaans?",
+  "story": [
+   {
+    "title": "De Tachtigjarige Oorlog",
+    "text": "Tijdens de Opstand tegen Spanje waren Spaanse troepen gevreesd om hun plunderingen, zoals de Spaanse Furie in Antwerpen in 1576."
+   },
+   {
+    "title": "Angst",
+    "text": "De Spaanse benauwdheid was de angst voor hen."
+   },
+   {
+    "title": "Herinnering",
+    "text": "Zo bewaart een uitdrukking een stuk geschiedenis."
+   }
+  ],
+  "today": "Je zegt het als je plotseling in paniek raakt.",
+  "examples": [
+   "Toen ik mijn sleutels niet vond, kreeg ik de Spaanse benauwdheid.",
+   "Hij kreeg de Spaanse benauwdheid toen de lift bleef steken."
+  ],
+  "quiz": {
+   "question": "Welke gebeurtenis maakte Spaanse soldaten gevreesd?",
+   "choices": [
+    "De Spaanse Furie",
+    "De Gouden Eeuw",
+    "De Armada"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-pyrrusoverwinning",
+  "expression": "Een Pyrrusoverwinning",
+  "meaning": "Een overwinning die zoveel kost dat ze op een nederlaag lijkt.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oudheid",
+  "hook": "Wie was Pyrrus?",
+  "story": [
+   {
+    "title": "Een koning",
+    "text": "Pyrrus van Epirus versloeg de Romeinen in 279 voor Christus bij Asculum."
+   },
+   {
+    "title": "Grote verliezen",
+    "text": "Hij verloor daarbij zoveel soldaten dat hij gezegd zou hebben: nog zo'n overwinning en we zijn verloren."
+   },
+   {
+    "title": "Plutarchus",
+    "text": "De anekdote staat bij Plutarchus en werd spreekwoordelijk."
+   }
+  ],
+  "today": "Je gebruikt het voor een dure winst.",
+  "examples": [
+   "De rechtszaak was een Pyrrusoverwinning: gewonnen, maar failliet.",
+   "De overname bleek een Pyrrusoverwinning."
+  ],
+  "quiz": {
+   "question": "Wie versloeg Pyrrus?",
+   "choices": [
+    "De Romeinen",
+    "De Grieken",
+    "De Perzen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-paard-van-troje",
+  "expression": "Een paard van Troje",
+  "meaning": "Iets onschuldigs dat een gevaar verbergt.",
+  "level": 1,
+  "theme": "war",
+  "era": "Oudheid",
+  "hook": "Wat zat er in het paard?",
+  "story": [
+   {
+    "title": "De list",
+    "text": "Na tien jaar belegering bouwden de Grieken een houten paard en lieten het voor Troje staan."
+   },
+   {
+    "title": "De soldaten",
+    "text": "De Trojanen haalden het binnen. 's Nachts kwamen de soldaten eruit en openden de poorten."
+   },
+   {
+    "title": "Computers",
+    "text": "Een trojaans paard is nu ook een virus dat zich als nuttig programma voordoet."
+   }
+  ],
+  "today": "Je gebruikt het voor verborgen gevaar.",
+  "examples": [
+   "Dat cadeau is een paard van Troje.",
+   "De subsidie bleek een paard van Troje."
+  ],
+  "quiz": {
+   "question": "Waar zaten de soldaten?",
+   "choices": [
+    "In het houten paard",
+    "In de put",
+    "In de tempel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-zwaard-van-damocles",
+  "expression": "Het zwaard van Damocles",
+  "meaning": "Een voortdurend dreigend gevaar.",
+  "level": 2,
+  "theme": "court",
+  "era": "Oudheid",
+  "hook": "Waarom hing er een zwaard?",
+  "story": [
+   {
+    "title": "De vleier",
+    "text": "Damocles benijdde de tiran Dionysius van Syracuse om zijn macht."
+   },
+   {
+    "title": "Het feestmaal",
+    "text": "Dionysius liet hem op zijn troon zitten, met boven zijn hoofd een zwaard aan één paardenhaar."
+   },
+   {
+    "title": "De les",
+    "text": "Macht is nooit zonder gevaar. Cicero vertelde het verhaal."
+   }
+  ],
+  "today": "Je gebruikt het voor een dreiging die boven iemand hangt.",
+  "examples": [
+   "Het ontslag hangt als het zwaard van Damocles boven zijn hoofd.",
+   "De schuld is een zwaard van Damocles."
+  ],
+  "quiz": {
+   "question": "Waaraan hing het zwaard?",
+   "choices": [
+    "Een paardenhaar",
+    "Een ketting",
+    "Een touw"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-rubicon-oversteken",
+  "expression": "De Rubicon oversteken",
+  "meaning": "Een beslissing nemen waarvan je niet terug kunt.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oudheid",
+  "hook": "Wat is de Rubicon?",
+  "story": [
+   {
+    "title": "Een riviertje",
+    "text": "De Rubicon was de grens tussen Gallië en Italië."
+   },
+   {
+    "title": "Caesar",
+    "text": "In 49 voor Christus stak Julius Caesar hem over met zijn leger, wat verboden was."
+   },
+   {
+    "title": "Geen weg terug",
+    "text": "Dat betekende burgeroorlog. Hij zou gezegd hebben: de teerling is geworpen."
+   }
+  ],
+  "today": "Je gebruikt het voor een definitieve keuze.",
+  "examples": [
+   "Met haar ontslag is ze de Rubicon overgestoken.",
+   "De partij heeft de Rubicon overgestoken."
+  ],
+  "quiz": {
+   "question": "Wie stak de Rubicon over?",
+   "choices": [
+    "Julius Caesar",
+    "Hannibal",
+    "Nero"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-er-is-iets-rot-in-de-staat-denemarken",
+  "expression": "Er is iets rot in de staat Denemarken",
+  "meaning": "Er klopt iets niet, er is iets mis.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1600",
+  "hook": "Waarom Denemarken?",
+  "story": [
+   {
+    "title": "Hamlet",
+    "text": "In *Hamlet* van Shakespeare zegt de wachter Marcellus deze zin na het verschijnen van de geest."
+   },
+   {
+    "title": "Het koningshuis",
+    "text": "Hamlets vader is vermoord door zijn broer, die nu koning is."
+   },
+   {
+    "title": "Overal",
+    "text": "Nu zeg je het over elke organisatie waar iets niet deugt."
+   }
+  ],
+  "today": "Je zegt het als je argwaan hebt.",
+  "examples": [
+   "Iedereen zwijgt plotseling: er is iets rot in de staat Denemarken.",
+   "Bij die club is iets rot in de staat Denemarken."
+  ],
+  "quiz": {
+   "question": "Uit welk stuk komt de zin?",
+   "choices": [
+    "Hamlet",
+    "Macbeth",
+    "Romeo en Julia"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-een-poets-bakken",
+  "expression": "Iemand een poets bakken",
+  "meaning": "Iemand een streek leveren.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "17de eeuw",
+  "hook": "Wat is een poets?",
+  "story": [
+   {
+    "title": "Een streek",
+    "text": "Een poets is een grap of streek."
+   },
+   {
+    "title": "Bakken",
+    "text": "“Bakken” betekent hier gewoon maken, net als bij “een mop bakken”."
+   },
+   {
+    "title": "Oud woord",
+    "text": "Het woord poets is in deze betekenis verder bijna verdwenen."
+   }
+  ],
+  "today": "Speels, over grappen.",
+  "examples": [
+   "De kinderen hebben de meester een poets gebakken.",
+   "Hij wilde zijn broer een poets bakken."
+  ],
+  "quiz": {
+   "question": "Wat is een poets?",
+   "choices": [
+    "Een streek",
+    "Een taart",
+    "Een schoen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iets-uit-de-doeken-doen",
+  "expression": "Iets uit de doeken doen",
+  "meaning": "Iets uitvoerig uitleggen.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middeleeuwen",
+  "hook": "Welke doeken?",
+  "story": [
+   {
+    "title": "Verpakt",
+    "text": "Kostbare dingen werden vroeger in doeken gewikkeld."
+   },
+   {
+    "title": "Uitpakken",
+    "text": "Iets uit de doeken doen was het tonen van wat verborgen zat."
+   },
+   {
+    "title": "Uitleggen",
+    "text": "Nu doe je een plan of een geheim uit de doeken."
+   }
+  ],
+  "today": "Neutraal, voor uitleggen.",
+  "examples": [
+   "De minister deed het plan uit de doeken.",
+   "Ze deed uitgebreid uit de doeken hoe het zat."
+  ],
+  "quiz": {
+   "question": "Waarom werden dingen in doeken gewikkeld?",
+   "choices": [
+    "Om ze te beschermen",
+    "Om ze te verkopen",
+    "Om ze te verbergen voor de belasting"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-ten-voeten-uit",
+  "expression": "Ten voeten uit",
+  "meaning": "Precies zoals iemand werkelijk is.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Gouden Eeuw",
+  "hook": "Waarom tot de voeten?",
+  "story": [
+   {
+    "title": "Portretten",
+    "text": "Een portret ten voeten uit toonde iemand van top tot teen, niet alleen het hoofd."
+   },
+   {
+    "title": "Kostbaar",
+    "text": "Dat was duurder en indrukwekkender dan een borstbeeld."
+   },
+   {
+    "title": "Karakter",
+    "text": "Nu is iets ten voeten uit typerend: “dat is hem ten voeten uit”."
+   }
+  ],
+  "today": "Je gebruikt het voor typerend gedrag.",
+  "examples": [
+   "Te laat komen en toch lachen: dat is hem ten voeten uit.",
+   "Dat antwoord is haar ten voeten uit."
+  ],
+  "quiz": {
+   "question": "Wat toonde een portret ten voeten uit?",
+   "choices": [
+    "De hele persoon",
+    "Alleen het hoofd",
+    "Alleen de handen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-mes-snijdt-aan-twee-kanten",
+  "expression": "Het mes snijdt aan twee kanten",
+  "meaning": "Iets heeft twee voordelen tegelijk.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Volkstaal",
+  "hook": "Waarom aan twee kanten?",
+  "story": [
+   {
+    "title": "Een tweesnijdend mes",
+    "text": "Een mes dat aan twee kanten snijdt, werkt in beide richtingen."
+   },
+   {
+    "title": "Dubbel voordeel",
+    "text": "Je bereikt twee doelen met één handeling."
+   },
+   {
+    "title": "Let op",
+    "text": "In het Engels en Frans betekent een tweesnijdend zwaard juist een risico. In het Nederlands is het vooral positief."
+   }
+  ],
+  "today": "Je zegt het over een slimme oplossing.",
+  "examples": [
+   "Ik fiets naar mijn werk: het mes snijdt aan twee kanten.",
+   "Met deze cursus snijdt het mes aan twee kanten."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking in het Nederlands meestal?",
+   "choices": [
+    "Dubbel voordeel",
+    "Dubbel gevaar",
+    "Dubbele kosten"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-kind-met-het-badwater-weggooien",
+  "expression": "Het kind met het badwater weggooien",
+  "meaning": "Met het slechte ook het goede wegdoen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "16de eeuw",
+  "hook": "Waar komt het badwater vandaan?",
+  "story": [
+   {
+    "title": "Duitse oorsprong",
+    "text": "De uitdrukking komt uit het Duits, waar ze in 1512 bij Thomas Murner voorkomt."
+   },
+   {
+    "title": "De teil",
+    "text": "Een kind werd in een teil gewassen. Wie onoplettend het water weggooide, gooide het kind mee."
+   },
+   {
+    "title": "Hervormingen",
+    "text": "Het werd een waarschuwing tegen te radicale veranderingen."
+   }
+  ],
+  "today": "Je waarschuwt ermee tegen overhaaste beslissingen.",
+  "examples": [
+   "Laten we niet het kind met het badwater weggooien.",
+   "Met die bezuiniging gooien ze het kind met het badwater weg."
+  ],
+  "quiz": {
+   "question": "Waarin werd het kind gewassen?",
+   "choices": [
+    "In een teil",
+    "In de rivier",
+    "In de regen"
+   ],
+   "answer": 0
+  }
  }
 ]
