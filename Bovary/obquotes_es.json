@@ -1,0 +1,50 @@
+{
+ "manifesto": [
+  {
+   "id": "cervantes",
+   "author": "Miguel de Cervantes",
+   "text": "La pluma es lengua del alma.",
+   "source": "Don Quijote, 1615"
+  },
+  {
+   "id": "nebrija",
+   "author": "Antonio de Nebrija",
+   "text": "Siempre la lengua fue compañera del imperio.",
+   "source": "Gramática castellana, 1492"
+  },
+  {
+   "id": "borges",
+   "author": "Jorge Luis Borges",
+   "text": "Que otros se jacten de las páginas que han escrito; a mí me enorgullecen las que he leído.",
+   "source": "Un lector, 1969"
+  },
+  {
+   "id": "garciamarquez",
+   "author": "Gabriel García Márquez",
+   "text": "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
+   "source": "Vivir para contarla, 2002"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Los límites de mi lenguaje significan los límites de mi mundo.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Pienso, luego existo.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes duda de todo, hasta de su propio cuerpo. Solo una cosa resiste: la duda misma prueba que alguien está pensando."
+  },
+  {
+   "text": "Y los sueños, sueños son.",
+   "author": "Pedro Calderón de la Barca · 1635"
+  },
+  {
+   "text": "Caminante, no hay camino, se hace camino al andar.",
+   "author": "Antonio Machado · 1912"
+  }
+ ]
+}

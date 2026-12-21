@@ -1,0 +1,51 @@
+{
+ "manifesto": [
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Mal nommer les choses, c'est ajouter au malheur du monde.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "flaubert",
+   "author": "Gustave Flaubert",
+   "text": "La parole humaine est comme un chaudron fêlé où nous battons des mélodies à faire danser les ours, quand on voudrait attendrir les étoiles.",
+   "source": "Madame Bovary, 1857",
+   "portrait": "portrait_flaubert"
+  },
+  {
+   "id": "boileau",
+   "author": "Nicolas Boileau",
+   "text": "Ce que l'on conçoit bien s'énonce clairement, et les mots pour le dire arrivent aisément.",
+   "source": "L'Art poétique, 1674"
+  },
+  {
+   "id": "hugo",
+   "author": "Victor Hugo",
+   "text": "Car le mot, qu'on le sache, est un être vivant.",
+   "source": "Les Contemplations, 1856"
+  },
+  {
+   "id": "rivarol",
+   "author": "Antoine de Rivarol",
+   "text": "Ce qui n'est pas clair n'est pas français.",
+   "source": "Discours sur l'universalité de la langue française, 1784"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Je pense, donc je suis.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes doute de tout, même de son propre corps. Une seule chose résiste : le doute lui-même prouve que quelqu'un pense."
+  },
+  {
+   "text": "Le cœur a ses raisons que la raison ne connaît point.",
+   "author": "Blaise Pascal · 1670"
+  },
+  {
+   "text": "La raison du plus fort est toujours la meilleure.",
+   "author": "Jean de La Fontaine · 1668"
+  }
+ ]
+}

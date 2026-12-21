@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "ibsen",
+   "author": "Henrik Ibsen",
+   "text": "Den sterkeste mann i verden, det er han som står mest alene.",
+   "source": "En folkefiende, 1882"
+  },
+  {
+   "id": "kierkegaard",
+   "author": "Søren Kierkegaard",
+   "text": "Livet forstås baklengs, men må leves forlengs.",
+   "source": "Journaler, 1843"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Mitt språks grenser betyr min verdens grenser.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Forskjellen mellom det nesten riktige ordet og det riktige ordet er forskjellen mellom en sankthansorm og lynet.",
+   "source": "Brev, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Å benevne tingene feil er å legge til verdens ulykke.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Jeg tenker, altså er jeg.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes tviler på alt, selv på sin egen kropp. Bare én ting står igjen: tvilen selv beviser at noen tenker."
+  },
+  {
+   "text": "Å være eller ikke være, det er spørsmålet.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Jeg kom, jeg så, jeg seiret.",
+   "author": "Julius Cæsar · 47 f.Kr."
+  }
+ ]
+}

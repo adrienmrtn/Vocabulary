@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "petofi",
+   "author": "Petőfi Sándor",
+   "text": "Szabadság, szerelem! E kettő kell nekem.",
+   "source": "1847"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Nyelvem határai világom határait jelentik.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "A majdnem helyes szó és a helyes szó között akkora a különbség, mint a szentjánosbogár és a villám között.",
+   "source": "Levél, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "A dolgokat rosszul megnevezni annyi, mint növelni a világ szerencsétlenségét.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "A könyvnek fejszének kell lennie a bennünk befagyott tengerhez.",
+   "source": "Levél, 1904"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Gondolkodom, tehát vagyok.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes mindenben kételkedik, még a saját testében is. Egy dolog marad meg: maga a kétely bizonyítja, hogy valaki gondolkodik."
+  },
+  {
+   "text": "Lenni vagy nem lenni: az itt a kérdés.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Jöttem, láttam, győztem.",
+   "author": "Julius Caesar · i. e. 47"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "manifesto": [
+  {
+   "id": "dante",
+   "author": "Dante Alighieri",
+   "text": "Fatti non foste a viver come bruti, ma per seguir virtute e canoscenza.",
+   "source": "Inferno, XXVI"
+  },
+  {
+   "id": "calvino",
+   "author": "Italo Calvino",
+   "text": "Un classico è un libro che non ha mai finito di dire quel che ha da dire.",
+   "source": "Perché leggere i classici, 1981"
+  },
+  {
+   "id": "rodari",
+   "author": "Gianni Rodari",
+   "text": "Tutti gli usi della parola a tutti: mi sembra un buon motto, dal bel suono democratico.",
+   "source": "Grammatica della fantasia, 1973"
+  },
+  {
+   "id": "eco",
+   "author": "Umberto Eco",
+   "text": "La lingua dell'Europa è la traduzione.",
+   "source": "1993"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "I limiti del mio linguaggio significano i limiti del mio mondo.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Penso, dunque sono.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes dubita di tutto, persino del proprio corpo. Una sola cosa resiste: il dubbio stesso prova che qualcuno sta pensando."
+  },
+  {
+   "text": "Lasciate ogne speranza, voi ch'intrate.",
+   "author": "Dante Alighieri · Inferno, III"
+  },
+  {
+   "text": "Il dado è tratto.",
+   "author": "Giulio Cesare · 49 a.C."
+  }
+ ]
+}

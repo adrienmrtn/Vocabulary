@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "gundulic",
+   "author": "Ivan Gundulić",
+   "text": "O lijepa, o draga, o slatka slobodo.",
+   "source": "Dubravka, 1628"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Granice mog jezika znače granice mog svijeta.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Razlika između gotovo prave riječi i prave riječi razlika je između krijesnice i munje.",
+   "source": "Pismo, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Pogrešno imenovati stvari znači dodavati nesreći svijeta.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Knjiga mora biti sjekira za zaleđeno more u nama.",
+   "source": "Pismo, 1904"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Mislim, dakle jesam.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes sumnja u sve, čak i u vlastito tijelo. Jedno ostaje: sama sumnja dokazuje da netko misli."
+  },
+  {
+   "text": "Biti ili ne biti, pitanje je sad.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Dođoh, vidjeh, pobijedih.",
+   "author": "Julije Cezar · 47. pr. Kr."
+  }
+ ]
+}

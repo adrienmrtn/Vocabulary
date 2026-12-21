@@ -1,0 +1,50 @@
+{
+ "manifesto": [
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "goethe",
+   "author": "Johann Wolfgang von Goethe",
+   "text": "Wer fremde Sprachen nicht kennt, weiß nichts von seiner eigenen.",
+   "source": "Maximen und Reflexionen"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Ein Buch muss die Axt sein für das gefrorene Meer in uns.",
+   "source": "Brief, 1904"
+  },
+  {
+   "id": "kraus",
+   "author": "Karl Kraus",
+   "text": "Je näher man ein Wort ansieht, desto ferner sieht es zurück.",
+   "source": "Pro domo et mundo, 1912"
+  },
+  {
+   "id": "heidegger",
+   "author": "Martin Heidegger",
+   "text": "Die Sprache ist das Haus des Seins.",
+   "source": "Brief über den Humanismus, 1947"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Ich denke, also bin ich.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes zweifelt an allem, sogar an seinem eigenen Körper. Nur eines bleibt: Der Zweifel selbst beweist, dass jemand denkt."
+  },
+  {
+   "text": "Habe Mut, dich deines eigenen Verstandes zu bedienen!",
+   "author": "Immanuel Kant · 1784"
+  },
+  {
+   "text": "Ich kam, sah und siegte.",
+   "author": "Julius Caesar · 47 v. Chr."
+  }
+ ]
+}
