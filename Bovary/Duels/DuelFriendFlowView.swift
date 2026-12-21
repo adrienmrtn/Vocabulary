@@ -378,7 +378,7 @@ struct DuelOnlineDot: View {
 
     var body: some View {
         Circle()
-            .fill(Color(red: 0.25, green: 0.78, blue: 0.47))
+            .fill(DS.success)
             .frame(width: size, height: size)
             .overlay(Circle().strokeBorder(DS.surface, lineWidth: max(size * 0.16, 1.5)))
             .accessibilityHidden(true)

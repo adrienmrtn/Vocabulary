@@ -11,29 +11,30 @@ import UIKit
 /// des ligues et des trophées restent dans `DuelPalette`. Les gris posés sur le fond de page
 /// ont une valeur nuit ; les teintes de verdict et celles posées sur une illustration, non.
 enum DuelTheme {
+    // Bovary's warm greys and verdict colours (the app's cards, lines and lips).
     /// Fond gris très clair du bloc de score.
-    static let scoreBlock = Color(uiColor: DSAdaptive.color(light: (0.957, 0.965, 0.980), dark: (0.118, 0.145, 0.192)))
+    static let scoreBlock = Color.mist
     /// Filet à l'intérieur du bloc de score.
-    static let scoreRule = Color(uiColor: DSAdaptive.color(light: (0.882, 0.898, 0.922), dark: (0.212, 0.247, 0.310)))
+    static let scoreRule = Color.line
     /// Piste de l'anneau du minuteur.
-    static let timerTrack = Color(uiColor: DSAdaptive.color(light: (0.835, 0.863, 0.910), dark: (0.212, 0.247, 0.310)))
+    static let timerTrack = Color.lip
     /// Case d'une question à venir.
-    static let stripIdle = Color(uiColor: DSAdaptive.color(light: (0.867, 0.886, 0.918), dark: (0.212, 0.247, 0.310)))
+    static let stripIdle = Color.line
     /// Case d'une question réussie.
-    static let stripRight = Color(red: 0.247, green: 0.749, blue: 0.561)
+    static let stripRight = DS.success
     /// Case d'une question ratée, et minuteur dans les dernières secondes.
-    static let stripWrong = Color(red: 0.878, green: 0.337, blue: 0.290)
+    static let stripWrong = DS.danger
     /// Étiquette d'une manche qui n'est pas en cours.
-    static let faint = Color(uiColor: DSAdaptive.color(light: (0.639, 0.671, 0.722), dark: (0.475, 0.522, 0.588)))
+    static let faint = Color(hex: 0xB0A8A2)
     /// Voile posé sur l'illustration d'une ligue pour y lire du texte blanc.
-    static let scrim = Color(red: 0.051, green: 0.094, blue: 0.176)
+    static let scrim = Color.ink
     /// Texte secondaire sur l'illustration d'une ligue.
-    static let onArtSecondary = Color(red: 0.835, green: 0.863, blue: 0.961)
+    static let onArtSecondary = Color.white.opacity(0.86)
 
     /// Confettis lisibles sur le fond de l'écran : le bleu marine devient crème en mode nuit.
     static let confetti: [Color] = [
         DuelPalette.saffron, DuelPalette.coral, DS.accent, stripRight,
-        Color(uiColor: DSAdaptive.color(light: (0.102, 0.227, 0.420), dark: (0.984, 0.969, 0.937))),
+        Color.plum,
     ]
 }
 

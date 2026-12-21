@@ -192,10 +192,27 @@ final class DuelService {
                 let p_can_forfeit: Bool
                 let p_lang: String
             }
-            let match: DuelMatch = try await client
-                .rpc("duel_start_match_v2", params: Params(p_can_forfeit: false, p_lang: Translations.language.rawValue))
-                .execute()
-                .value
+            // The subject picked before the search (`duel_start_match_v3`); a server without
+            // v3 yet plays a mixed duel with v2.
+            struct ThemedParams: Encodable {
+                let p_can_forfeit: Bool
+                let p_lang: String
+                let p_subject: String
+            }
+            let lang = Translations.language.rawValue
+            let match: DuelMatch
+            do {
+                match = try await client
+                    .rpc("duel_start_match_v3", params: ThemedParams(p_can_forfeit: false, p_lang: lang,
+                                                                      p_subject: DuelTopic.current.rawValue))
+                    .execute()
+                    .value
+            } catch let error where Self.isUnknownFunction(error) {
+                match = try await client
+                    .rpc("duel_start_match_v2", params: Params(p_can_forfeit: false, p_lang: lang))
+                    .execute()
+                    .value
+            }
             storePending(PendingFinish(userId: userId, matchId: match.matchId, answers: [], abandoned: true, pick: nil))
             return match
         } catch {

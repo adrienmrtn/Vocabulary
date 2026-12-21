@@ -10,6 +10,19 @@ enum DuelSubjects {
         case "speeches": return tr("Speeches")
         case "quotes": return tr("Quotes")
         case "expressions": return tr("Expressions")
+        case "w_odd": return tr("Odd one out")
+        case "w_better": return tr("Say it better")
+        case "w_used": return tr("Well used?")
+        case "w_pairs": return tr("Pairs")
+        case "e_gap": return tr("Complete the expression")
+        case "e_era": return tr("Expressions through time")
+        case "e_origin": return tr("Where they come from")
+        case "q_gap": return tr("The missing word")
+        case "q_lit": return tr("Words in literature")
+        case "q_tf": return tr("Who wrote it?")
+        case "s_gap": return tr("Complete the speech")
+        case "s_title": return tr("Which speech?")
+        case "s_tf": return tr("Who said it?")
         default: return tr(key)
         }
     }
@@ -22,6 +35,16 @@ enum DuelSubjects {
         case "speeches": return "mic.fill"
         case "quotes": return "quote.opening"
         case "expressions": return "bubble.left.fill"
+        case "w_odd": return "circle.grid.2x2.fill"
+        case "w_better": return "pencil.and.scribble"
+        case "w_used": return "text.badge.checkmark"
+        case "w_pairs": return "rectangle.2.swap"
+        case "e_gap", "q_gap", "s_gap": return "text.insert"
+        case "e_era": return "hourglass"
+        case "e_origin": return "book.fill"
+        case "q_lit": return "books.vertical.fill"
+        case "q_tf", "s_tf": return "checkmark.seal.fill"
+        case "s_title": return "mic.fill"
         default: return "questionmark"
         }
     }
@@ -34,7 +57,13 @@ enum DuelSubjects {
         case "speeches": return Color(hex: 0x7B3F98)
         case "quotes": return .accentPink
         case "expressions": return Color(hex: 0xFF6800)
-        default: return DuelPalette.saffron
+        default:
+            // The exercises take their theme's colour.
+            if key.hasPrefix("w_") { return .brandBlue }
+            if key.hasPrefix("e_") { return Color(hex: 0xFF6800) }
+            if key.hasPrefix("q_") { return .accentPink }
+            if key.hasPrefix("s_") { return Color(hex: 0x7B3F98) }
+            return DuelPalette.saffron
         }
     }
 }

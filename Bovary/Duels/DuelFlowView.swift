@@ -10,12 +10,14 @@ struct DuelFlowView: View {
     let service: DuelService
 
     private enum Stage: Equatable {
+        /// What the duel is about: words, expressions, quotes, speeches or a bit of everything.
+        case subject
         case matchmaking
         case playing
         case result
     }
 
-    @State private var stage: Stage = .matchmaking
+    @State private var stage: Stage = .subject
     @State private var game: DuelGameModel?
     @State private var summary: DuelSummary?
     @State private var result: DuelResult?
@@ -41,6 +43,15 @@ struct DuelFlowView: View {
             DS.canvas.ignoresSafeArea()
 
             switch stage {
+            case .subject:
+                DuelSubjectPickView(
+                    onPlay: { _ in
+                        DuelHaptics.countdown(final: true)
+                        stage = .matchmaking
+                    },
+                    onCancel: { dismiss() }
+                )
+                .transition(.opacity)
             case .matchmaking:
                 DuelMatchmakingView(
                     player: player,
