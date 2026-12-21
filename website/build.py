@@ -7,7 +7,8 @@ from the texts in website/i18n/<code>.json.
 Every download button goes through https://taap.it/bovary, which sends iPhone
 visitors to the App Store and Android visitors to Google Play. The pictures in
 website/img come from the app: the phones are the App Store screenshots'
-screens (marketing/screenshots), the mascot and the topics are the app's art.
+screens (marketing/screenshots), and Emma (the mascot), the objects, the scenes and
+the topic drawings are the app's art (Bovary/Assets.xcassets).
 """
 import html
 import json
@@ -71,9 +72,20 @@ def phone(lang, name, alt, cls="", lazy=True):
     return f'<img class="phone {cls}" src="/img/{lang}-{name}.webp" width="580" height="1214" alt="{e(alt)}"{loading} decoding="async">'
 
 
-def art(name, cls, alt="", lazy=True):
-    loading = ' loading="lazy"' if lazy else ""
-    return f'<img class="art {cls}" src="/img/art-{name}.webp" alt="{e(alt)}"{loading} decoding="async">'
+def emma(pose, cls, alt="", lazy=True):
+    """Emma in a round cameo: the bust is cut by the circle, her head rises above it."""
+    loading = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+    return (f'<div class="cameo {cls}"><div class="cameo-clip"><img src="/img/emma-{pose}.webp" alt="{e(alt)}"'
+            f'{loading} decoding="async"></div></div>')
+
+
+def obj(name, cls=""):
+    return f'<img class="obj {cls}" src="/img/obj-{name}.webp" alt="" loading="lazy" decoding="async">'
+
+
+# The kit's objects that decorate the steps and the feature cards.
+STEP_OBJS = ["magnifier", "openbook", "idea"]
+FEAT_OBJS = {"levels": "quill", "widget": "letter", "league": "trophy"}
 
 
 def topic_tile(key):
@@ -98,14 +110,15 @@ def page(lang):
     facts = "".join(f"<li>{e(f)}</li>" for f in t["facts"])
     phones = "".join(f'<figure class="p{k}"><figcaption>{e(c)}</figcaption>{phone(lang, n, t["alt_phone"].format(c))}</figure>'
                      for k, (n, c) in enumerate(t["phones"]))
-    steps = "".join(f'<li><span class="num">0{k + 1}</span><div><h3>{e(h)}</h3><p>{e(p)}</p></div></li>'
+    steps = "".join(f'<li><span class="step-ic">{obj(STEP_OBJS[k % 3])}<span class="num">0{k + 1}</span></span>'
+                    f'<div><h3>{e(h)}</h3><p>{e(p)}</p></div></li>'
                     for k, (h, p) in enumerate(t["steps"]))
     topics = "".join(f'<li class="topic t-{k}">{topic_tile(k)}<div><strong>{e(t["topic_names"][k])}</strong>'
                      f'<span>{n} {e(t["words"])}</span></div>{"" if k == "emotions" else "<em>Premium</em>"}</li>'
                      for k, n in TOPICS)
     feats = "".join(f'<article class="feat f-{n}"><div class="feat-pic">{phone(lang, n, t["alt_phone"].format(h))}'
-                    f'{art(m, "feat-mascot")}</div><h3>{e(h)}</h3><p>{e(p)}</p></article>'
-                    for n, m, h, p in t["feats"])
+                    f'{obj(FEAT_OBJS.get(n, "book"), "feat-obj")}</div><h3>{e(h)}</h3><p>{e(p)}</p></article>'
+                    for n, _m, h, p in t["feats"])
     faq = "".join(f'<details{" open" if k == 0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>'
                   for k, (q, a) in enumerate(t["faq"]))
     ld = [
@@ -138,7 +151,7 @@ def page(lang):
 <link rel="canonical" href="{url}">
 {hreflang}
 <link rel="alternate" hreflang="x-default" href="{SITE}/">
-<meta name="theme-color" content="#209D90">
+<meta name="theme-color" content="#3259AE">
 <meta name="apple-itunes-app" content="app-id={APP_STORE_ID}, app-argument={url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bovary">
@@ -151,6 +164,7 @@ def page(lang):
 <meta property="og:locale" content="{t['og_locale']}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/icon-32.png" sizes="32x32">
+<link rel="icon" href="/img/icon-64.png" sizes="64x64">
 <link rel="icon" href="/img/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,7 +177,7 @@ def page(lang):
 <body class="l-{lang.split('-')[0]}">
 <header class="top">
 <div class="wrap bar">
-<a class="logo" href="{t['path']}"><img src="/img/icon-64.png" width="32" height="32" alt="">Bovary</a>
+<a class="logo" href="{t['path']}"><img src="/img/icon-64.png" width="34" height="34" alt="">Bovary</a>
 <nav class="menu">{nav}</nav>
 <div class="right">
 <details class="langs"><summary aria-label="{e(t['foot_lang'])}">{lang.split('-')[0].upper()}</summary><div class="langs-menu">{menu}</div></details>
@@ -186,7 +200,8 @@ def page(lang):
 <div class="hero-visual">
 <div class="blob"></div>
 {phone(lang, 'guess', t['alt_phone'].format(t['phones'][0][1]), 'hero-phone', lazy=False)}
-{art('hero', 'hero-mascot', t['alt_mascot'], lazy=False)}
+{emma('explore', 'hero-mascot', t['alt_mascot'], lazy=False)}
+{obj('rose', 'hero-rose')}
 {chips}
 </div>
 </div>
@@ -195,6 +210,7 @@ def page(lang):
 <section class="band" id="how">
 <div class="wrap">
 <h2 class="center">{e(t['phones_title'])}</h2>
+{obj('openbook', 'band-book')}
 <div class="trio">{phones}</div>
 </div>
 </section>
@@ -203,7 +219,7 @@ def page(lang):
 <div class="wrap steps-grid">
 <div class="steps-pic">
 {phone(lang, 'games', t['alt_phone'].format(t['hand_games']))}
-{art('detective', 'steps-mascot')}
+{emma('think', 'steps-mascot')}
 </div>
 <div>
 <h2>{e(t['steps_title'])}</h2>
@@ -231,7 +247,8 @@ def page(lang):
 </div>
 <div class="games-pic">
 <div class="blob"></div>
-{art('run', 'games-mascot', t['alt_mascot'])}
+{emma('cheer', 'games-mascot', t['alt_mascot'])}
+{obj('books', 'games-books')}
 {''.join(f'<span class="chip g{k}">{e(g)}</span>' for k, g in enumerate(t['hand_games'].split(' · ')))}
 </div>
 </div>
@@ -243,6 +260,7 @@ def page(lang):
 <div>
 <h2>{e(t['faq_title'][0])}<br>{e(t['faq_title'][1])}</h2>
 <p class="sub">{e(t['faq_more'])} <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+<img class="faq-scene" src="/img/scene-armchair.webp" alt="" loading="lazy" decoding="async">
 </div>
 <div class="faq">{faq}</div>
 </div>
@@ -255,7 +273,7 @@ def page(lang):
 {stores(t, 'on-light')}
 <div class="qr"><img src="/img/qr.svg" width="88" height="88" alt="QR code taap.it/bovary" loading="lazy"><div><strong>{e(t['qr_title'])}</strong><p>{e(t['qr_text'])}</p></div></div>
 </div>
-{art('hearts', 'cta-mascot', t['alt_mascot'])}
+<div class="cta-pic">{obj('quill', 'cta-quill')}{obj('lorgnette', 'cta-lorgnette')}<img class="cta-mascot" src="/img/emma-wave.webp" alt="{e(t['alt_mascot'])}" loading="lazy" decoding="async"></div>
 </div>
 </section>
 </main>
@@ -263,7 +281,7 @@ def page(lang):
 <footer class="foot">
 <div class="wrap foot-grid">
 <div>
-<a class="logo" href="{t['path']}"><img src="/img/icon-64.png" width="32" height="32" alt="">Bovary</a>
+<a class="logo" href="{t['path']}"><img src="/img/icon-64.png" width="34" height="34" alt="">Bovary</a>
 <p>{e(t['foot_tag'])}</p>
 </div>
 <div><h4>{e(t['foot_app'])}</h4><a href="{GET}" rel="noopener">{e(t['get'])}</a><a href="#how">{e(t['nav'][0])}</a><a href="#topics">{e(t['nav'][1])}</a><a href="#faq">FAQ</a></div>
