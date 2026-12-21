@@ -888,6 +888,16 @@ enum WordTest {
         let etymology: String?
         /// A short story told around it, for the lesson to try.
         let story: String?
+        /// A sentence that uses the word, for the lesson to try.
+        var example: String? = nil
+        /// Words close in meaning, and one that says the opposite.
+        var synonyms: [String] = []
+        var antonym: String? = nil
+        /// How to use it well: a nuance, a trap, a register.
+        var tip: String? = nil
+
+        /// Whether the lesson to try has a page on how to use the word.
+        var hasUsage: Bool { example != nil || !synonyms.isEmpty || tip != nil }
 
         /// Whether the lesson to try can be told on this word.
         var hasDemo: Bool { !definition.isEmpty && etymology != nil && story != nil }
@@ -901,6 +911,10 @@ enum WordTest {
         let definition: String
         let etymology: String?
         let story: String?
+        let example: String?
+        let synonyms: [String]?
+        let antonym: String?
+        let tip: String?
     }
 
     /// The keys the answers are saved under, one per level (read by the profile page).
@@ -918,7 +932,8 @@ enum WordTest {
             result = entries.map { entry in
                 Card(id: entry.word, word: entry.word, reading: entry.reading,
                      level: min(max(entry.level, 0), 2), lesson: lesson(for: entry.word),
-                     definition: entry.definition, etymology: entry.etymology, story: entry.story)
+                     definition: entry.definition, etymology: entry.etymology, story: entry.story,
+                     example: entry.example, synonyms: entry.synonyms ?? [], antonym: entry.antonym, tip: entry.tip)
             }
         }
         if result.isEmpty { result = fallback }
@@ -1481,7 +1496,16 @@ struct LessonDemoPage: View {
         return texts.count > 1 ? ([], texts[1]) : nil
     }
 
-    private let stages = 4
+    /// The page on how to use the word, when the test word comes with one.
+    private var usage: WordTest.Card? { card?.hasUsage == true ? card : nil }
+
+    /// What each step shows, in order.
+    private enum Stage { case meaning, origin, story, usage, praise }
+    private var order: [Stage] {
+        usage == nil ? [.meaning, .origin, .story, .praise] : [.meaning, .origin, .story, .usage, .praise]
+    }
+    private var stages: Int { order.count }
+    private var current: Stage { order[min(stage, order.count - 1)] }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -1500,11 +1524,12 @@ struct LessonDemoPage: View {
                 VStack(alignment: .leading, spacing: 16) {
                     if card != nil || lesson != nil {
                         TagPill(text: tr("Your first lesson"))
-                        switch stage {
-                        case 0: definitionView
-                        case 1: etymologyView
-                        case 2: story
-                        default: praise
+                        switch current {
+                        case .meaning: definitionView
+                        case .origin: etymologyView
+                        case .story: story
+                        case .usage: usageView
+                        case .praise: praise
                         }
                     }
                 }
@@ -1528,11 +1553,12 @@ struct LessonDemoPage: View {
     }
 
     private var footer: String {
-        switch stage {
-        case 0: return "Where does it come from?"
-        case 1: return "And its story?"
-        case 2: return "Got it"
-        default: return "Continue"
+        switch current {
+        case .meaning: return "Where does it come from?"
+        case .origin: return "And its story?"
+        case .story: return usage == nil ? "Got it" : "How do I use it?"
+        case .usage: return "Got it"
+        case .praise: return "Continue"
         }
     }
 
@@ -1562,6 +1588,64 @@ struct LessonDemoPage: View {
                 .modifier(Pop(delay: 0.05))
             section(tr("What it means"), icon: "obj_openbook", text: definition ?? storyText, tint: Color.blueTint)
                 .rise(0.25)
+            if let example = card?.example {
+                quote(example)
+                    .rise(0.4)
+            }
+        }
+    }
+
+    /// A sentence that uses the word, set like a quotation.
+    private func quote(_ text: String) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(tr("In a sentence").uppercased(with: Translations.locale))
+                .font(.system(size: 12, weight: .bold))
+                .scriptTracking(1.2)
+                .foregroundStyle(Color.brandBlue)
+            Text(text)
+                .font(.figtree(18).italic())
+                .foregroundStyle(Color.ink)
+                .lineSpacing(5)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.vertical, 6)
+        .padding(.leading, 14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(alignment: .leading) {
+            Capsule().fill(Color.brandBlue).frame(width: 4)
+        }
+    }
+
+    /// How to use the word: its neighbours, its opposite, and a tip.
+    private var usageView: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text(tr("How to use it"))
+                .font(.slab(26))
+                .rise(0.02)
+            if let synonyms = usage?.synonyms, !synonyms.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(tr("Close in meaning").uppercased(with: Translations.locale))
+                        .font(.system(size: 12, weight: .bold))
+                        .scriptTracking(1.2)
+                        .foregroundStyle(Color.brandBlue)
+                    FlowChips(items: synonyms)
+                }
+                .rise(0.12)
+            }
+            if let antonym = usage?.antonym {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(tr("The opposite").uppercased(with: Translations.locale))
+                        .font(.system(size: 12, weight: .bold))
+                        .scriptTracking(1.2)
+                        .foregroundStyle(Color.brandBlue)
+                    FlowChips(items: [antonym])
+                }
+                .rise(0.22)
+            }
+            if let tip = usage?.tip {
+                section(tr("Good to know"), icon: "obj_quill", text: tip, tint: Color.mist)
+                    .rise(0.32)
+            }
         }
     }
 

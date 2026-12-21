@@ -29,69 +29,134 @@
   "level": 1,
   "definition": "Personne qui flatte à l'excès un puissant.",
   "etymology": "Du latin thus, thuris, « l'encens », et ferre, « porter ».",
-  "story": "À la messe, le thuriféraire balance l'encensoir. Par moquerie, on a donné ce nom à ceux qui encensent les puissants."
+  "story": "À la messe, le thuriféraire balance l'encensoir. Par moquerie, on a donné ce nom à ceux qui encensent les puissants.",
+  "example": "Entouré de ses thuriféraires, le ministre n'entendait plus aucune critique.",
+  "synonyms": [
+   "flatteur",
+   "courtisan",
+   "laudateur"
+  ],
+  "tip": "Toujours péjoratif : on ne se dit jamais soi-même thuriféraire.",
+  "antonym": "détracteur"
  },
  {
   "word": "Pusillanime",
   "level": 1,
   "definition": "Qui manque de courage, d'audace.",
   "etymology": "Du latin pusillus, « tout petit », et animus, « l'âme ».",
-  "story": "Littéralement « à la petite âme » : le contraire exact de magnanime, « à la grande âme »."
+  "story": "Littéralement « à la petite âme » : le contraire exact de magnanime, « à la grande âme ».",
+  "example": "Trop pusillanime pour démissionner, il a supporté ce chef pendant dix ans.",
+  "synonyms": [
+   "timoré",
+   "craintif",
+   "lâche"
+  ],
+  "tip": "Plus élégant que « lâche » : il vise le manque d'audace plus que la peur.",
+  "antonym": "magnanime"
  },
  {
   "word": "Laconique",
   "level": 1,
   "definition": "Qui s'exprime en très peu de mots.",
   "etymology": "De Laconie, la région de Sparte.",
-  "story": "Philippe de Macédoine menace Sparte : « Si j'envahis la Laconie, je raserai votre ville. » Les Spartiates répondent d'un seul mot : « Si. »"
+  "story": "Philippe de Macédoine menace Sparte : « Si j'envahis la Laconie, je raserai votre ville. » Les Spartiates répondent d'un seul mot : « Si. »",
+  "example": "À ma longue lettre, elle a fait une réponse laconique : « Non. »",
+  "synonyms": [
+   "bref",
+   "concis",
+   "lapidaire"
+  ],
+  "tip": "Une réponse laconique n'est pas forcément sèche : elle dit tout en peu de mots.",
+  "antonym": "prolixe"
  },
  {
   "word": "Atrabilaire",
   "level": 1,
   "definition": "D'humeur sombre et irritable.",
   "etymology": "Du latin atra bilis, « la bile noire ».",
-  "story": "La médecine antique croyait qu'un excès de bile noire rendait triste et coléreux. Molière sous-titre Le Misanthrope « l'Atrabilaire amoureux »."
+  "story": "La médecine antique croyait qu'un excès de bile noire rendait triste et coléreux. Molière sous-titre Le Misanthrope « l'Atrabilaire amoureux ».",
+  "example": "Le voisin atrabilaire se plaint dès qu'un enfant rit dans la cour.",
+  "synonyms": [
+   "bilieux",
+   "grincheux",
+   "acariâtre"
+  ],
+  "tip": "Un mot savant pour un grincheux : parfait pour un portrait de roman.",
+  "antonym": "jovial"
  },
  {
   "word": "Sycophante",
   "level": 1,
   "definition": "Délateur, calomniateur.",
   "etymology": "Du grec sukophantês, « celui qui montre la figue ».",
-  "story": "À Athènes, c'était un dénonciateur professionnel. Pourquoi la figue ? Les Grecs eux-mêmes en débattaient déjà."
+  "story": "À Athènes, c'était un dénonciateur professionnel. Pourquoi la figue ? Les Grecs eux-mêmes en débattaient déjà.",
+  "example": "Le régime récompensait les sycophantes qui dénonçaient leurs voisins.",
+  "synonyms": [
+   "délateur",
+   "mouchard",
+   "calomniateur"
+  ],
+  "tip": "En anglais, sycophant veut dire « flatteur » : un faux ami parfait."
  },
  {
   "word": "Callipyge",
   "level": 2,
   "definition": "Qui a de belles fesses.",
   "etymology": "Du grec kallos, « beauté », et pugê, « fesses ».",
-  "story": "Une statue antique du musée de Naples s'appelle la Vénus callipyge : elle soulève sa robe pour admirer son reflet."
+  "story": "Une statue antique du musée de Naples s'appelle la Vénus callipyge : elle soulève sa robe pour admirer son reflet.",
+  "example": "Au musée de Naples, les visiteurs s'attardent devant la Vénus callipyge.",
+  "synonyms": [
+   "fessu (familier)"
+  ],
+  "tip": "Un mot savant pour dire une chose triviale : c'est tout son charme."
  },
  {
   "word": "Nycthémère",
   "level": 2,
   "definition": "Durée de vingt-quatre heures, un jour et une nuit.",
   "etymology": "Du grec nux, « la nuit », et hêmera, « le jour ».",
-  "story": "Les biologistes l'emploient pour parler de nos rythmes : notre corps vit au tempo du nycthémère."
+  "story": "Les biologistes l'emploient pour parler de nos rythmes : notre corps vit au tempo du nycthémère.",
+  "example": "Les infirmiers de nuit vivent souvent à contretemps du nycthémère.",
+  "synonyms": [
+   "vingt-quatre heures",
+   "journée complète"
+  ],
+  "tip": "L'adjectif est nycthéméral : on parle du rythme nycthéméral de l'organisme."
  },
  {
   "word": "Pétrichor",
   "level": 2,
   "definition": "L'odeur de la terre sèche sous la pluie.",
   "etymology": "Du grec petra, « la pierre », et ichôr, le sang des dieux.",
-  "story": "Deux chimistes australiens l'inventent en 1964, en découvrant l'huile que les pierres retiennent et que la pluie libère."
+  "story": "Deux chimistes australiens l'inventent en 1964, en découvrant l'huile que les pierres retiennent et que la pluie libère.",
+  "example": "Après l'orage, tout le jardin sentait le pétrichor.",
+  "synonyms": [
+   "odeur de pluie"
+  ],
+  "tip": "Un mot récent et rare : il fait toujours son petit effet."
  },
  {
   "word": "Hapax",
   "level": 2,
   "definition": "Mot qui n'apparaît qu'une seule fois dans un texte ou une langue.",
   "etymology": "Du grec hapax legomenon, « dit une seule fois ».",
-  "story": "Dans l'Iliade et l'Odyssée, des centaines de mots sont des hapax : on ne devine leur sens qu'au contexte."
+  "story": "Dans l'Iliade et l'Odyssée, des centaines de mots sont des hapax : on ne devine leur sens qu'au contexte.",
+  "example": "« Ptyx », chez Mallarmé, est presque un hapax : on ne le trouve nulle part ailleurs.",
+  "synonyms": [
+   "mot unique"
+  ],
+  "tip": "On dit « un hapax » ; le pluriel est « des hapax » ou « des hapax legomena »."
  },
  {
   "word": "Philtrum",
   "level": 2,
   "definition": "Le petit sillon entre le nez et la lèvre supérieure.",
   "etymology": "Du grec philtron, « le philtre d'amour ».",
-  "story": "Les Grecs trouvaient ce creux si séduisant qu'ils lui ont donné le nom d'un philtre d'amour."
+  "story": "Les Grecs trouvaient ce creux si séduisant qu'ils lui ont donné le nom d'un philtre d'amour.",
+  "example": "Une légende dit qu'un ange appuie son doigt sur le philtrum du nouveau-né.",
+  "synonyms": [
+   "sillon nasolabial (en médecine)"
+  ],
+  "tip": "Chacun en a un, presque personne ne connaît son nom : de quoi briller à table."
  }
 ]
