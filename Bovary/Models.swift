@@ -190,7 +190,11 @@ enum Catalog {
             for (position, word) in bundled.enumerated() where rank[word.text] == nil {
                 rank[word.text] = position
             }
-            return words.sorted { first, second in
+            // Words the app ships that the download does not have yet stay: an
+            // update can bring words before they are published online.
+            let downloaded = Set(words.map(\.text))
+            let merged = words + bundled.filter { !downloaded.contains($0.text) }
+            return merged.sorted { first, second in
                 switch (rank[first.text], rank[second.text]) {
                 case let (a?, b?): return a < b
                 case (_?, nil): return true
