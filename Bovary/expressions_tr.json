@@ -2074,5 +2074,1115 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "tr-kirk-dereden-su",
+  "expression": "Kırk dereden su getirmek",
+  "meaning": "Bir işi yapmamak için türlü bahaneler uydurmak.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Neden kırk dere?",
+  "story": [
+   {
+    "title": "Kırk sayısı",
+    "text": "Türk kültüründe kırk, «çok» anlamına gelen bir sayıdır: kırk yıl, kırk gün, kırk kapı."
+   },
+   {
+    "title": "Uzak sular",
+    "text": "Kırk ayrı dereden su getirmek, olabilecek en uzun ve dolambaçlı yolu seçmektir."
+   },
+   {
+    "title": "Bahaneler",
+    "text": "Bu yüzden deyim, yapılmak istenmeyen işin etrafında dolaşıp durmayı anlatır."
+   }
+  ],
+  "today": "Bir işi yapmamak için uzun uzun gerekçe sıralayan kişi için kullanılır.",
+  "examples": [
+   "Ödevini yapmamak için kırk dereden su getirdi.",
+   "Kırk dereden su getirme, borcunu öde."
+  ],
+  "quiz": {
+   "question": "Türk kültüründe kırk sayısı neyi anlatır?",
+   "choices": [
+    "Azlığı",
+    "Çokluğu",
+    "Kötü şansı"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-ates-pahasi",
+  "expression": "Ateş pahası",
+  "meaning": "Çok pahalı.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Halk dili",
+  "hook": "Ateş neden pahalı?",
+  "story": [
+   {
+    "title": "Değerli ateş",
+    "text": "Kibritten önce ateşi yakmak zahmetliydi. Ocak sönmesin diye korlar saklanır, komşudan ateş istenirdi."
+   },
+   {
+    "title": "Yakıcı fiyat",
+    "text": "Bir şeyin ateş pahası olması, hem çok değerli hem de eli yakacak kadar pahalı olması demektir."
+   },
+   {
+    "title": "Çarşıda",
+    "text": "Deyim bugün özellikle pazar ve çarşı konuşmalarında sık kullanılır."
+   }
+  ],
+  "today": "Fiyatı çok yüksek mallar için kullanılır.",
+  "examples": [
+   "Bu mevsimde domates ateş pahası.",
+   "Kiralar ateş pahası oldu."
+  ],
+  "quiz": {
+   "question": "Deyim neyi anlatır?",
+   "choices": [
+    "Ucuzluğu",
+    "Çok yüksek fiyatı",
+    "Sıcaklığı"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-abayi-yakmak",
+  "expression": "Abayı yakmak",
+  "meaning": "Birine derinden âşık olmak.",
+  "level": 2,
+  "theme": "church",
+  "era": "Halk dili",
+  "hook": "Aba nedir, neden yanar?",
+  "story": [
+   {
+    "title": "Aba",
+    "text": "Aba, kaba yünden yapılmış kalın bir giysidir; özellikle dervişler ve yoksullar giyerdi."
+   },
+   {
+    "title": "Kendinden geçmek",
+    "text": "Bir yoruma göre, aşk ya da vecd ile kendinden geçen kişi ateşe yaklaşır da abasını tutuşturur."
+   },
+   {
+    "title": "Aşk ateşi",
+    "text": "Divan ve halk şiirinde aşk hep ateşle anlatılır. Abayı yakan, aşkın ateşine bütünüyle düşmüştür."
+   }
+  ],
+  "today": "Birine çok âşık olan kişi için, çoğunlukla şakayla kullanılır.",
+  "examples": [
+   "Yeni komşunun kızına abayı yakmış.",
+   "Abayı yaktım, ondan başkasını düşünemiyorum."
+  ],
+  "quiz": {
+   "question": "Aba nedir?",
+   "choices": [
+    "Kalın yün giysi",
+    "Bir yemek",
+    "Bir çalgı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-armut-pis",
+  "expression": "Armut piş ağzıma düş",
+  "meaning": "Hiç çaba göstermeden her şeyi hazır beklemek.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk hikâyesi",
+  "hook": "Armut kendiliğinden ağza düşer mi?",
+  "story": [
+   {
+    "title": "Tembel adam",
+    "text": "Halk hikâyesine göre tembel bir adam armut ağacının altına yatar ve armudun pişip ağzına düşmesini bekler."
+   },
+   {
+    "title": "Bekleyiş",
+    "text": "Armut ağzına düşmez; adam aç kalır ya da yanından geçenden yardım ister."
+   },
+   {
+    "title": "Ders",
+    "text": "Deyim, emek vermeden sonuç bekleyenleri eleştirir."
+   }
+  ],
+  "today": "Çalışmadan başarı bekleyen kişiler için kullanılır.",
+  "examples": [
+   "Armut piş ağzıma düş diye beklersen iş bulamazsın.",
+   "Onun işi hep armut piş ağzıma düş."
+  ],
+  "quiz": {
+   "question": "Deyim kimleri eleştirir?",
+   "choices": [
+    "Çalışkanları",
+    "Emek vermeden bekleyenleri",
+    "Aşçıları"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-kulagina-kupe",
+  "expression": "Kulağına küpe olmak",
+  "meaning": "Bir olaydan ders çıkarıp onu hiç unutmamak.",
+  "level": 1,
+  "theme": "court",
+  "era": "Halk dili",
+  "hook": "Küpe neden ders olur?",
+  "story": [
+   {
+    "title": "Kalıcı süs",
+    "text": "Küpe, kulağa bir kez takıldı mı uzun süre orada kalır."
+   },
+   {
+    "title": "Hatırlatıcı",
+    "text": "Bir yaşantının «kulağa küpe olması», onu her an kulağın dibinde taşımak gibidir."
+   },
+   {
+    "title": "Eski gelenek",
+    "text": "Bazı yorumlara göre eskiden sadakat ya da bağlılık göstergesi olarak kulağa küpe takılırdı. Ders de insana öyle bağlanır."
+   }
+  ],
+  "today": "Acı bir tecrübeden sonra alınan ders için kullanılır.",
+  "examples": [
+   "Bu kaza bana kulağıma küpe oldu.",
+   "Babamın öğüdü kulağıma küpe olmuştur."
+  ],
+  "quiz": {
+   "question": "Deyim ne anlatır?",
+   "choices": [
+    "Süslenmeyi",
+    "Unutulmayacak bir dersi",
+    "Kulak ağrısını"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-lafla-peynir-gemisi",
+  "expression": "Lafla peynir gemisi yürümez",
+  "meaning": "Yalnızca konuşmakla iş olmaz, çalışmak gerekir.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Osmanlı ticareti",
+  "hook": "Peynir gemisini ne yürütür?",
+  "story": [
+   {
+    "title": "Yük gemileri",
+    "text": "Osmanlı döneminde İstanbul'a Karadeniz'den, Trakya'dan ve adalardan peynir, tereyağı ve tahıl taşıyan gemiler gelirdi."
+   },
+   {
+    "title": "Kürek ve rüzgâr",
+    "text": "Bir gemi ancak kürekle ya da yelkenle yürür. Tüccar ne kadar konuşursa konuşsun, gemi kıpırdamaz."
+   },
+   {
+    "title": "Söz ve iş",
+    "text": "Deyim, büyük konuşup küçük iş yapanları uyarır."
+   }
+  ],
+  "today": "Plan yapıp harekete geçmeyenlere söylenir.",
+  "examples": [
+   "Toplantıda çok konuştuk ama lafla peynir gemisi yürümez.",
+   "Hadi işe başlayalım, lafla peynir gemisi yürümez."
+  ],
+  "quiz": {
+   "question": "Gemiyi ne yürütür?",
+   "choices": [
+    "Laf",
+    "Kürek ve rüzgâr",
+    "Peynir"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-nabza-gore-serbet",
+  "expression": "Nabza göre şerbet vermek",
+  "meaning": "Karşısındakinin hoşuna gidecek şekilde davranmak.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Osmanlı tıbbı",
+  "hook": "Hekim neden nabız ölçerdi?",
+  "story": [
+   {
+    "title": "Eski hekimler",
+    "text": "Osmanlı hekimleri hastanın nabzını ölçerek mizacını ve hastalığını anlamaya çalışırdı."
+   },
+   {
+    "title": "Şerbet",
+    "text": "Tedavi için çoğu zaman bitkilerden yapılmış tatlı şuruplar, yani şerbetler verilirdi."
+   },
+   {
+    "title": "Kişiye göre",
+    "text": "Her hastaya nabzına göre şerbet verilirdi. Deyim, zamanla kişiye göre konuşmayı, onu idare etmeyi anlatır oldu."
+   }
+  ],
+  "today": "Herkese hoşuna gidecek şeyleri söyleyen kişiler için kullanılır.",
+  "examples": [
+   "Patronuna nabzına göre şerbet veriyor.",
+   "Siyasetçiler seçmenlerine nabza göre şerbet verir."
+  ],
+  "quiz": {
+   "question": "Şerbet ne için verilirdi?",
+   "choices": [
+    "Tedavi için",
+    "Düğün için",
+    "Para yerine"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-sapa-oturmak",
+  "expression": "Şapa oturmak",
+  "meaning": "Çaresiz kalmak, bir işin içinden çıkamamak.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Denizcilik",
+  "hook": "Şap nedir?",
+  "story": [
+   {
+    "title": "Sığ yer",
+    "text": "Denizcilikte «şap», suyun altında kalan sığlık ya da kayalık anlamına gelir."
+   },
+   {
+    "title": "Karaya oturan gemi",
+    "text": "Gemi şapa oturursa ne ileri ne geri gidebilir; kurtarılmayı beklemek zorundadır."
+   },
+   {
+    "title": "Mecaz",
+    "text": "Deyim, bir sorunun ortasında hareketsiz kalan insanları anlatır."
+   }
+  ],
+  "today": "Ne yapacağını bilemeyen, çaresiz kalan kişi için kullanılır.",
+  "examples": [
+   "Sınav sorusunu görünce şapa oturdum.",
+   "Şirket borçlar yüzünden şapa oturdu."
+  ],
+  "quiz": {
+   "question": "Şap nedir?",
+   "choices": [
+    "Sığlık",
+    "Fırtına",
+    "Liman"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-takke-dustu",
+  "expression": "Takke düştü kel göründü",
+  "meaning": "Gizlenen gerçek ortaya çıktı.",
+  "level": 2,
+  "theme": "court",
+  "era": "Osmanlı giyimi",
+  "hook": "Takke neyi saklar?",
+  "story": [
+   {
+    "title": "Takke",
+    "text": "Takke, başa giyilen küçük bir başlıktır. Eskiden sarığın ya da kavuğun altına da giyilirdi."
+   },
+   {
+    "title": "Kel",
+    "text": "Kel bir kişi başını takkeyle örterek kelliğini gizleyebilirdi."
+   },
+   {
+    "title": "Ortaya çıkan",
+    "text": "Takke düşünce kellik görünür. Deyim, maskenin düştüğü ve gerçeğin anlaşıldığı anı anlatır."
+   }
+  ],
+  "today": "Saklanan bir durumun açığa çıkması için kullanılır.",
+  "examples": [
+   "Sahte doktorun diplomasını sorunca takke düştü kel göründü.",
+   "Takke düştü, kel göründü: borçları ortaya çıktı."
+  ],
+  "quiz": {
+   "question": "Takke neyi gizliyordu?",
+   "choices": [
+    "Kelliği",
+    "Parayı",
+    "Yarayı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-mehter-adimi",
+  "expression": "Mehter adımı",
+  "meaning": "İki ileri bir geri giderek yavaş ilerlemek.",
+  "level": 2,
+  "theme": "war",
+  "era": "Osmanlı ordusu",
+  "hook": "Mehter neden geri adım atar?",
+  "story": [
+   {
+    "title": "Mehter takımı",
+    "text": "Mehter, Osmanlı ordusunun askerî bandosudur. Davul, zurna, kös ve zillerle sefer müziği çalardı."
+   },
+   {
+    "title": "Yürüyüş",
+    "text": "Mehterin yürüyüşünde belirli vuruşlarda durulur, sağa sola dönülür. Bu, izleyene geri adım gibi görünür."
+   },
+   {
+    "title": "Mecaz",
+    "text": "Halk bunu «iki ileri bir geri» diye yorumladı. Deyim, yavaş ve dolambaçlı ilerlemeyi anlatır."
+   }
+  ],
+  "today": "İlerleyen ama sık sık geriye dönen işler için kullanılır.",
+  "examples": [
+   "Proje mehter adımıyla ilerliyor.",
+   "Reformlar mehter adımıyla gidiyor."
+  ],
+  "quiz": {
+   "question": "Mehter nedir?",
+   "choices": [
+    "Askerî bando",
+    "Bir gemi",
+    "Bir yemek"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-corbada-tuzu",
+  "expression": "Çorbada tuzu bulunmak",
+  "meaning": "Bir işe küçük de olsa katkıda bulunmak.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Mutfak",
+  "hook": "Tuz neden önemli?",
+  "story": [
+   {
+    "title": "Az ama gerekli",
+    "text": "Bir tencere çorbaya bir tutam tuz konur. Miktarı azdır ama tuzsuz çorba olmaz."
+   },
+   {
+    "title": "Katkı",
+    "text": "Çorbada tuzu bulunan kişi, büyük bir işin küçük ama gerekli parçasını yapmıştır."
+   },
+   {
+    "title": "Alçakgönüllülük",
+    "text": "Deyim, kendi katkısını küçümseyerek anlatanların ağzında sık geçer."
+   }
+  ],
+  "today": "Ortak bir başarıya katkıda bulunan kişi için kullanılır.",
+  "examples": [
+   "Bu kitapta benim de çorbada tuzum var.",
+   "Herkesin çorbada tuzu bulunsun."
+  ],
+  "quiz": {
+   "question": "Tuz çorbada nasıldır?",
+   "choices": [
+    "Az ama gerekli",
+    "Çok ve gereksiz",
+    "Tatlı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-imam-kayigi",
+  "expression": "İmam kayığına binmek",
+  "meaning": "Ölmek.",
+  "level": 3,
+  "theme": "church",
+  "era": "Halk dili",
+  "hook": "İmamın kayığı nedir?",
+  "story": [
+   {
+    "title": "Tabut",
+    "text": "Halk dilinde tabuta «imam kayığı» denir."
+   },
+   {
+    "title": "Cenaze",
+    "text": "Cenaze namazını imam kıldırır ve tabut omuzlarda, bir kayık gibi sallanarak mezarlığa taşınır."
+   },
+   {
+    "title": "Örtmece",
+    "text": "Ölümden doğrudan söz etmemek için kullanılan bir **örtmece**dir."
+   }
+  ],
+  "today": "Ölümden dolaylı ve biraz şakayla söz etmek için kullanılır.",
+  "examples": [
+   "Bu gidişle imam kayığına bineceksin.",
+   "Dedem imam kayığına binmeden torunlarını gördü."
+  ],
+  "quiz": {
+   "question": "«İmam kayığı» nedir?",
+   "choices": [
+    "Tabut",
+    "Balıkçı teknesi",
+    "Cami"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-yalancinin-mumu",
+  "expression": "Yalancının mumu yatsıya kadar yanar",
+  "meaning": "Yalan kısa sürede ortaya çıkar.",
+  "level": 1,
+  "theme": "church",
+  "era": "Halk dili",
+  "hook": "Yatsı ne zaman?",
+  "story": [
+   {
+    "title": "Mum",
+    "text": "Elektrikten önce akşamları mum yakılırdı. Kısa bir mum ancak birkaç saat yanardı."
+   },
+   {
+    "title": "Yatsı",
+    "text": "Yatsı, günün son namazıdır; gece başlarken kılınır."
+   },
+   {
+    "title": "Kısa ömür",
+    "text": "Yalancının mumu ancak yatsıya kadar yanar: yalan geceyi bile çıkaramaz."
+   }
+  ],
+  "today": "Yalan söyleyenlere uyarı olarak söylenir.",
+  "examples": [
+   "Yalancının mumu yatsıya kadar yanar, bak gördün mü?",
+   "Yalan söyleme, yalancının mumu yatsıya kadar yanar."
+  ],
+  "quiz": {
+   "question": "Yatsı nedir?",
+   "choices": [
+    "Günün son namazı",
+    "Sabah kahvaltısı",
+    "Bayram"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-minareyi-calan",
+  "expression": "Minareyi çalan kılıfını hazırlar",
+  "meaning": "Büyük bir iş yapan, onu gizlemenin yolunu da önceden bulur.",
+  "level": 2,
+  "theme": "church",
+  "era": "Halk dili",
+  "hook": "Minare nasıl çalınır?",
+  "story": [
+   {
+    "title": "İmkânsız hırsızlık",
+    "text": "Minare, caminin yüksek kulesidir. Onu çalmak düşünülemeyecek kadar büyük bir iştir."
+   },
+   {
+    "title": "Kılıf",
+    "text": "Kılıf, bir şeyi saklamak için geçirilen örtüdür. Minareye kılıf bulmak da imkânsız görünür."
+   },
+   {
+    "title": "Hazırlık",
+    "text": "Atasözü, büyük işlere girişenlerin bahanelerini de önceden hazırladığını söyler."
+   }
+  ],
+  "today": "Büyük bir yolsuzluğu ya da işi kılıf uydurarak yapanlar için kullanılır.",
+  "examples": [
+   "Minareyi çalan kılıfını hazırlar; her şeyi kanuna uydurmuş.",
+   "Onun bahanesi hazır, minareyi çalan kılıfını hazırlar."
+  ],
+  "quiz": {
+   "question": "Kılıf ne işe yarar?",
+   "choices": [
+    "Gizlemeye",
+    "Süslemeye",
+    "Satmaya"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-davul-dengi",
+  "expression": "Davul bile dengi dengine",
+  "meaning": "Evlilikte ve ortaklıkta denk insanlar bir araya gelmeli.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Halk dili",
+  "hook": "Davul neden denk ister?",
+  "story": [
+   {
+    "title": "Davul ve tokmak",
+    "text": "Davulun iki yüzü vardır ve iki farklı tokmakla çalınır: kalın sesi için tokmak, ince sesi için çubuk."
+   },
+   {
+    "title": "Ahenk",
+    "text": "İki yüz ve iki tokmak birbirine uyduğunda müzik olur."
+   },
+   {
+    "title": "Evlilik",
+    "text": "Atasözü özellikle evlilikte ailelerin, kişilerin birbirine denk olmasını öğütler."
+   }
+  ],
+  "today": "Uyumlu çiftler ya da ortaklıklar için söylenir.",
+  "examples": [
+   "Davul bile dengi dengine, ikisi çok iyi anlaşıyor.",
+   "Babam, davul bile dengi dengine, derdi."
+  ],
+  "quiz": {
+   "question": "Atasözü ne öğütler?",
+   "choices": [
+    "Denkliği",
+    "Gürültüyü",
+    "Yalnızlığı"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-canak-tutmak",
+  "expression": "Çanak tutmak",
+  "meaning": "Bir kötülüğe ya da eleştiriye kendi davranışıyla yol açmak.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Halk dili",
+  "hook": "Çanak neden tutulur?",
+  "story": [
+   {
+    "title": "Çanak",
+    "text": "Çanak, toprak ya da ağaçtan yapılmış bir kaptır."
+   },
+   {
+    "title": "Uzatılan kap",
+    "text": "Çanağı uzatan, içine bir şey konmasını bekler. Kendi eliyle gelecek olanı çağırır."
+   },
+   {
+    "title": "Mecaz",
+    "text": "Deyim, başına gelecek kötülüğe davetiye çıkaran kişiler için kullanılır."
+   }
+  ],
+  "today": "Kendi hatasıyla eleştiri ya da saldırı çağıran kişiler için kullanılır.",
+  "examples": [
+   "Bu açıklamayla eleştirilere çanak tuttu.",
+   "Çanak tutma, sonra şikâyet etme."
+  ],
+  "quiz": {
+   "question": "Çanak nedir?",
+   "choices": [
+    "Bir kap",
+    "Bir silah",
+    "Bir şapka"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-agzi-sut-kokmak",
+  "expression": "Ağzı süt kokmak",
+  "meaning": "Çok genç ve tecrübesiz olmak.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Halk dili",
+  "hook": "Kimin ağzı süt kokar?",
+  "story": [
+   {
+    "title": "Bebek",
+    "text": "Anne sütüyle beslenen bebeğin ağzı süt kokar."
+   },
+   {
+    "title": "Tecrübesizlik",
+    "text": "Ağzı hâlâ süt kokan biri, büyükler gibi konuşmaya kalkarsa bu deyimle uyarılır."
+   },
+   {
+    "title": "Küçümseme",
+    "text": "Deyim çoğu zaman gençlere karşı biraz küçümseyici bir tonda kullanılır."
+   }
+  ],
+  "today": "Kendisinden büyük işlere kalkışan genç biri için söylenir.",
+  "examples": [
+   "Ağzı süt kokan çocuk bana akıl veriyor.",
+   "Ağzı süt kokarken patron olmuş."
+  ],
+  "quiz": {
+   "question": "Deyim neyi anlatır?",
+   "choices": [
+    "Yaşlılığı",
+    "Gençliği ve tecrübesizliği",
+    "Açlığı"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-avucunu-yalamak",
+  "expression": "Avucunu yalamak",
+  "meaning": "Umduğunu bulamayıp eli boş kalmak.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Halk dili",
+  "hook": "Neden avuç yalanır?",
+  "story": [
+   {
+    "title": "Boş el",
+    "text": "Yiyecek bitince elde kalan kırıntılar ya da tat için avuç yalanır."
+   },
+   {
+    "title": "Hayal kırıklığı",
+    "text": "Avucunu yalayan kişi büyük bir pay beklemiş ama elinde hiçbir şey kalmamıştır."
+   },
+   {
+    "title": "Kullanım",
+    "text": "Deyim, fırsatı kaçıranlar ya da kandırılanlar için söylenir."
+   }
+  ],
+  "today": "Beklediğini alamayan kişi için kullanılır.",
+  "examples": [
+   "Mirastan pay bekledi ama avucunu yaladı.",
+   "Geç kalırsan avucunu yalarsın."
+  ],
+  "quiz": {
+   "question": "Deyim kimin için kullanılır?",
+   "choices": [
+    "Beklediğini alamayan",
+    "Tok olan",
+    "Zengin olan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-kel-basa-simsir-tarak",
+  "expression": "Kel başa şimşir tarak",
+  "meaning": "İhtiyaç olmayan ya da duruma uymayan lüks.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Halk dili",
+  "hook": "Şimşir tarak neden değerli?",
+  "story": [
+   {
+    "title": "Şimşir",
+    "text": "Şimşir, sert ve dayanıklı bir ağaçtır. Ondan yapılan taraklar değerli ve pahalıydı."
+   },
+   {
+    "title": "Kel baş",
+    "text": "Saçı olmayan birinin tarağa ihtiyacı yoktur, hele pahalı bir şimşir tarağa hiç."
+   },
+   {
+    "title": "Yersiz lüks",
+    "text": "Atasözü, ihtiyaca değil gösterişe yapılan harcamaları alaya alır."
+   }
+  ],
+  "today": "Gereksiz gösteriş ve harcama için kullanılır.",
+  "examples": [
+   "Hiç araba kullanmayana spor araba: kel başa şimşir tarak.",
+   "Bu süslü telefon ona kel başa şimşir tarak."
+  ],
+  "quiz": {
+   "question": "Şimşir tarak neden gereksiz?",
+   "choices": [
+    "Kelin saçı yok",
+    "Tarak kırık",
+    "Çok ucuz"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-hik-demis",
+  "expression": "Hık demiş burnundan düşmüş",
+  "meaning": "Ana ya da babasına çok benzemek.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Hık ne demek?",
+  "story": [
+   {
+    "title": "Hık",
+    "text": "«Hık», hapşırık ya da hıçkırık sesini taklit eden bir yansımadır."
+   },
+   {
+    "title": "Burundan düşmek",
+    "text": "Çocuk, sanki anne ya da babası bir «hık» demiş de burnundan düşmüş gibi ona benzer."
+   },
+   {
+    "title": "Şaka",
+    "text": "Deyim sevimli bir abartıdır; benzerliği bir kopya gibi anlatır."
+   }
+  ],
+  "today": "Ebeveynine çok benzeyen çocuklar için kullanılır.",
+  "examples": [
+   "Kızı annesinin hık demiş burnundan düşmüş.",
+   "Oğlan babasının hık demiş burnundan düşmüş."
+  ],
+  "quiz": {
+   "question": "Deyim neyi anlatır?",
+   "choices": [
+    "Hastalığı",
+    "Benzerliği",
+    "Kavgayı"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-agac-yas-iken",
+  "expression": "Ağaç yaş iken eğilir",
+  "meaning": "Terbiye ve eğitim küçük yaşta verilmeli.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Kuru ağaç eğilir mi?",
+  "story": [
+   {
+    "title": "Fidan",
+    "text": "Genç fidanın gövdesi yumuşaktır; bahçıvan ona istediği şekli verebilir."
+   },
+   {
+    "title": "Kuru ağaç",
+    "text": "Ağaç yaşlanıp kuruyunca eğilmez, zorlanırsa kırılır."
+   },
+   {
+    "title": "Eğitim",
+    "text": "Atasözü, alışkanlıkların çocuklukta kazanılması gerektiğini söyler."
+   }
+  ],
+  "today": "Çocukların eğitimi konuşulurken söylenir.",
+  "examples": [
+   "Ağaç yaş iken eğilir, kitap okumayı şimdi öğret.",
+   "Ağaç yaş iken eğilir derler."
+  ],
+  "quiz": {
+   "question": "Kuru ağaç zorlanırsa ne olur?",
+   "choices": [
+    "Eğilir",
+    "Kırılır",
+    "Çiçek açar"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-igneyle-kuyu",
+  "expression": "İğneyle kuyu kazmak",
+  "meaning": "Çok yavaş, büyük sabır isteyen bir işi yapmak.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "İğneyle kuyu kazılır mı?",
+  "story": [
+   {
+    "title": "Kuyu",
+    "text": "Köylerde kuyu kazmak kürek ve kazma ister, günlerce sürer."
+   },
+   {
+    "title": "İğne",
+    "text": "İğneyle kazmak, işi imkânsız denecek kadar yavaş yapmaktır."
+   },
+   {
+    "title": "Sabır",
+    "text": "Deyim, uzun emek gerektiren işleri anlatır; bilim, sanat ve dil öğrenmek gibi."
+   }
+  ],
+  "today": "Uzun ve sabır isteyen çalışmalar için kullanılır.",
+  "examples": [
+   "Tez yazmak iğneyle kuyu kazmak gibi.",
+   "Dil öğrenmek iğneyle kuyu kazmaktır."
+  ],
+  "quiz": {
+   "question": "Deyim neyi anlatır?",
+   "choices": [
+    "Hızı",
+    "Sabırlı ve yavaş emeği",
+    "Tembelliği"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "tr-pasa-gonlu",
+  "expression": "Paşa gönlü",
+  "meaning": "Kimseye bağlı olmayan, keyfine göre değişen istek.",
+  "level": 2,
+  "theme": "court",
+  "era": "Osmanlı",
+  "hook": "Paşaların gönlü neden önemli?",
+  "story": [
+   {
+    "title": "Paşa",
+    "text": "Osmanlı'da paşa, yüksek rütbeli asker ya da devlet adamıdır."
+   },
+   {
+    "title": "Keyif",
+    "text": "Bir paşanın kararı çoğu zaman keyfine bağlıydı; isterse yapar, istemezse yapmazdı."
+   },
+   {
+    "title": "Bugün",
+    "text": "«Paşa gönlün bilir» sözü, «sen bilirsin» anlamında, biraz da şakayla kullanılır."
+   }
+  ],
+  "today": "Birinin isteğine bırakılan seçimler için kullanılır.",
+  "examples": [
+   "Gelir misin? Paşa gönlün bilir.",
+   "Paşa gönlü bu, bugün çalışmak istemiyor."
+  ],
+  "quiz": {
+   "question": "Paşa kimdir?",
+   "choices": [
+    "Yüksek rütbeli devlet adamı",
+    "Bir esnaf",
+    "Bir çiftçi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-dalkavukluk",
+  "expression": "Dalkavukluk etmek",
+  "meaning": "Çıkar için birine aşırı yaranmaya çalışmak.",
+  "level": 2,
+  "theme": "court",
+  "era": "Osmanlı",
+  "hook": "Dalkavuk kimdir?",
+  "story": [
+   {
+    "title": "Dal ve kavuk",
+    "text": "Bir açıklamaya göre «dal» çıplak, «kavuk» sarık demektir. Dalkavuk, başı açık eğlendirici demektir."
+   },
+   {
+    "title": "Konaklarda",
+    "text": "Osmanlı konaklarında zenginleri eğlendiren, her sözlerine güldüklerini gösteren kişiler bulunurdu."
+   },
+   {
+    "title": "Bugün",
+    "text": "Kelime, çıkar için yaranan her kişiyi anlatır oldu."
+   }
+  ],
+  "today": "Amirine ya da güçlüye yaranmaya çalışanlar için kullanılır.",
+  "examples": [
+   "Müdüre dalkavukluk ederek terfi aldı.",
+   "Dalkavukluk etme, açık konuş."
+  ],
+  "quiz": {
+   "question": "«Kavuk» ne demektir?",
+   "choices": [
+    "Sarık",
+    "Ayakkabı",
+    "Kemer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-yuz-karasi",
+  "expression": "Yüz karası",
+  "meaning": "Utanç kaynağı olan kişi ya da davranış.",
+  "level": 2,
+  "theme": "court",
+  "era": "Osmanlı cezaları",
+  "hook": "Yüz neden kararır?",
+  "story": [
+   {
+    "title": "Teşhir cezası",
+    "text": "Eskiden bazı suçlular, yüzlerine is sürülüp eşeğe ters bindirilerek sokaklarda dolaştırılırdı."
+   },
+   {
+    "title": "Kara yüz",
+    "text": "Yüzün karası, herkesin göreceği bir utanç işaretiydi."
+   },
+   {
+    "title": "Mecaz",
+    "text": "Bugün «yüz karası» ailenin ya da toplumun utancı olan davranışlar için kullanılır."
+   }
+  ],
+  "today": "Utanç verici olaylar ve kişiler için kullanılır.",
+  "examples": [
+   "Bu skandal şehrin yüz karası oldu.",
+   "Yüz karası bir davranış."
+  ],
+  "quiz": {
+   "question": "Teşhir cezasında yüze ne sürülürdü?",
+   "choices": [
+    "Is",
+    "Bal",
+    "Un"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-agziyla-kus-tutsa",
+  "expression": "Ağzıyla kuş tutsa yaranamaz",
+  "meaning": "Ne yaparsa yapsın beğendiremez.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Halk dili",
+  "hook": "Kuş ağızla tutulur mu?",
+  "story": [
+   {
+    "title": "İmkânsız beceri",
+    "text": "Uçan bir kuşu ağızla yakalamak, insanın yapamayacağı bir şeydir."
+   },
+   {
+    "title": "Abartı",
+    "text": "Deyim, olmayacak bir başarıyı bile gösterse karşısındakini memnun edemeyeceğini anlatır."
+   },
+   {
+    "title": "Kullanım",
+    "text": "Çoğu zaman titiz amirler ya da huysuz kayınvalideler için söylenir."
+   }
+  ],
+  "today": "Hiçbir şeyi beğenmeyen biri karşısındaki çaresizliği anlatır.",
+  "examples": [
+   "Ağzımla kuş tutsam patrona yaranamam.",
+   "Ona ağzıyla kuş tutsan yaranamazsın."
+  ],
+  "quiz": {
+   "question": "Deyimdeki abartı nedir?",
+   "choices": [
+    "Ağızla kuş tutmak",
+    "Uçmak",
+    "Yüzmek"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-gemisini-yurutmek",
+  "expression": "Gemisini yürütmek",
+  "meaning": "Başkalarını düşünmeden kendi çıkarını sağlamak.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Denizcilik",
+  "hook": "Kimin gemisi?",
+  "story": [
+   {
+    "title": "Kaptan",
+    "text": "Fırtınada her kaptan önce kendi gemisini kurtarmaya çalışır."
+   },
+   {
+    "title": "Çıkar",
+    "text": "Deyim, bencilce kendi işini yoluna koyan kişiyi anlatır."
+   },
+   {
+    "title": "Kullanım",
+    "text": "Çoğu zaman kurnazlıkla birlikte, biraz da eleştiriyle söylenir."
+   }
+  ],
+  "today": "Durumu kendi lehine çeviren kişiler için kullanılır.",
+  "examples": [
+   "Herkes zarar etti ama o gemisini yürüttü.",
+   "Ortaklığı bozup gemisini yürüttü."
+  ],
+  "quiz": {
+   "question": "Deyim kimi anlatır?",
+   "choices": [
+    "Kendi çıkarını gözeteni",
+    "Denizciyi",
+    "Cömerdi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-pismis-asa-su",
+  "expression": "Pişmiş aşa su katmak",
+  "meaning": "Yoluna girmiş bir işi bozmak.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Mutfak",
+  "hook": "Pişmiş yemeğe su katılır mı?",
+  "story": [
+   {
+    "title": "Aş",
+    "text": "«Aş» yemek demektir; aşçı, aşevi gibi kelimeler buradan gelir."
+   },
+   {
+    "title": "Bozulan tat",
+    "text": "Kıvamına gelmiş bir yemeğe su katılırsa tadı kaçar, sulanır."
+   },
+   {
+    "title": "İş",
+    "text": "Deyim, tamamlanmak üzere olan bir işi bozan kişileri anlatır."
+   }
+  ],
+  "today": "Hazır olan bir işi gereksiz müdahaleyle bozanlar için kullanılır.",
+  "examples": [
+   "Anlaşma tamamdı, o gelip pişmiş aşa su kattı.",
+   "Pişmiş aşa su katma."
+  ],
+  "quiz": {
+   "question": "«Aş» ne demektir?",
+   "choices": [
+    "Yemek",
+    "Su",
+    "Ateş"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-ok-yaydan-cikti",
+  "expression": "Ok yaydan çıktı",
+  "meaning": "Geri dönüşü olmayan bir adım atıldı.",
+  "level": 1,
+  "theme": "war",
+  "era": "Okçuluk geleneği",
+  "hook": "Ok geri döner mi?",
+  "story": [
+   {
+    "title": "Okçuluk",
+    "text": "Türk ve Osmanlı kültüründe okçuluk çok önemliydi. İstanbul'daki Okmeydanı, okçuların talim yeriydi."
+   },
+   {
+    "title": "Bırakılan ok",
+    "text": "Yaydan çıkan ok artık hedefe doğru gider; okçu onu geri çağıramaz."
+   },
+   {
+    "title": "Karar",
+    "text": "Deyim, verilmiş ve geri alınamayacak kararları anlatır."
+   }
+  ],
+  "today": "Söylenmiş bir söz ya da başlatılmış bir iş için kullanılır.",
+  "examples": [
+   "Mektubu gönderdim, ok yaydan çıktı.",
+   "Ok yaydan çıktı, artık sonuçlarına katlanacağız."
+  ],
+  "quiz": {
+   "question": "Okmeydanı neresidir?",
+   "choices": [
+    "Okçuların talim yeri",
+    "Bir pazar",
+    "Bir liman"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tr-eli-kulaginda",
+  "expression": "Eli kulağında",
+  "meaning": "Çok yakında olacak, olmak üzere.",
+  "level": 2,
+  "theme": "church",
+  "era": "Ezan geleneği",
+  "hook": "Kimin eli kulağındadır?",
+  "story": [
+   {
+    "title": "Müezzin",
+    "text": "Müezzin ezan okurken ellerini kulaklarına götürür. Bu hem sesini iyi duymak hem de ezanın başlamak üzere olduğunu göstermek içindir."
+   },
+   {
+    "title": "Başlamak üzere",
+    "text": "Müezzinin eli kulağındaysa, ezan her an okunacak demektir."
+   },
+   {
+    "title": "Mecaz",
+    "text": "Deyim, gerçekleşmek üzere olan her şey için kullanılır."
+   }
+  ],
+  "today": "Yakında olacak olaylar için kullanılır.",
+  "examples": [
+   "Bayram eli kulağında.",
+   "Yağmurun eli kulağında, şemsiyeni al."
+  ],
+  "quiz": {
+   "question": "Müezzin ellerini nereye götürür?",
+   "choices": [
+    "Kulaklarına",
+    "Gözlerine",
+    "Dizlerine"
+   ],
+   "answer": 0
+  }
  }
 ]
