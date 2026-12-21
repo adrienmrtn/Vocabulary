@@ -2074,5 +2074,995 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "da-ga-agurk",
+  "expression": "Gå agurk",
+  "meaning": "Gå amok, miste besindelsen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1900-tallet",
+  "hook": "Hvad har en agurk med vrede at gøre?",
+  "story": [
+   {
+    "title": "Uklar oprindelse",
+    "text": "Ingen ved med sikkerhed, hvorfor det er en agurk. Det kan være ordets lyd, der morede."
+   },
+   {
+    "title": "Slang",
+    "text": "Udtrykket opstod som slang og bruges især om pludselige udbrud."
+   }
+  ],
+  "today": "Bruges om både vrede og vild begejstring.",
+  "examples": [
+   "Træneren gik helt agurk over dommeren.",
+   "Publikum gik agurk ved koncerten."
+  ],
+  "quiz": {
+   "question": "Hvordan opstod udtrykket?",
+   "choices": [
+    "Som slang",
+    "I Bibelen",
+    "I et eventyr"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ga-over-gevind",
+  "expression": "Gå over gevind",
+  "meaning": "Miste selvbeherskelsen.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1900-tallet",
+  "hook": "Hvilket gevind?",
+  "story": [
+   {
+    "title": "Skruen",
+    "text": "Et gevind er rillerne på en skrue. Drejer man for hårdt, går skruen over gevind og sidder ikke fast."
+   },
+   {
+    "title": "Fra værksted til følelser",
+    "text": "Billedet blev overført til mennesker, der ikke kan holde sig i skindet."
+   }
+  ],
+  "today": "Om at overreagere.",
+  "examples": [
+   "Han gik helt over gevind, da han tabte.",
+   "Gå nu ikke over gevind."
+  ],
+  "quiz": {
+   "question": "Hvad er et gevind?",
+   "choices": [
+    "Rillerne på en skrue",
+    "En slags vind",
+    "Et reb"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-vaere-pa-herrens-mark",
+  "expression": "Være på Herrens mark",
+  "meaning": "Være fortabt og uden hjælp.",
+  "level": 2,
+  "theme": "church",
+  "era": "1800-tallet",
+  "hook": "Hvorfor Herrens mark?",
+  "story": [
+   {
+    "title": "Den ubeboede mark",
+    "text": "Herrens mark var jord, der ikke tilhørte nogen. Den, der stod der, havde intet ly."
+   },
+   {
+    "title": "Begravelsespladsen",
+    "text": "Nogle forbinder udtrykket med kirkegården, Guds ager. Forklaringen er usikker."
+   }
+  ],
+  "today": "Om at være rådvild.",
+  "examples": [
+   "Uden kort var vi helt på Herrens mark.",
+   "Regeringen er på Herrens mark i sagen."
+  ],
+  "quiz": {
+   "question": "Hvad betød Herrens mark?",
+   "choices": [
+    "Jord uden ejer",
+    "En kongelig park",
+    "En kirke"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ga-i-hundene",
+  "expression": "Gå i hundene",
+  "meaning": "Forfalde og gå til grunde.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1700-tallet",
+  "hook": "Hvad gjorde hundene?",
+  "story": [
+   {
+    "title": "Resterne",
+    "text": "Det, der var ubrugeligt, blev givet til hundene."
+   },
+   {
+    "title": "Tysk parallel",
+    "text": "Tysk har auf den Hund kommen, og engelsk go to the dogs."
+   }
+  ],
+  "today": "Om personer og steder i forfald.",
+  "examples": [
+   "Kvarteret er gået i hundene.",
+   "Han gik i hundene efter skilsmissen."
+  ],
+  "quiz": {
+   "question": "Hvem fik det ubrugelige?",
+   "choices": [
+    "Hundene",
+    "Grisene",
+    "Præsten"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-stikke-en-finger-i-jorden",
+  "expression": "Stikke en finger i jorden",
+  "meaning": "Standse op og vurdere situationen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Bondesamfundet",
+  "hook": "Hvorfor en finger i jorden?",
+  "story": [
+   {
+    "title": "Landmandens test",
+    "text": "En landmand stak fingeren i jorden for at mærke fugt og varme, før han såede."
+   },
+   {
+    "title": "Eftertanke",
+    "text": "Udtrykket bruges om at tænke sig om, før man handler."
+   }
+  ],
+  "today": "Om pause og eftertanke.",
+  "examples": [
+   "Lad os stikke en finger i jorden, før vi beslutter.",
+   "Partiet må stikke en finger i jorden."
+  ],
+  "quiz": {
+   "question": "Hvem stak fingeren i jorden?",
+   "choices": [
+    "Landmanden",
+    "Sømanden",
+    "Præsten"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-kaste-med-sten-i-glashus",
+  "expression": "Kaste med sten, når man selv sidder i glashus",
+  "meaning": "Kritisere andre for det, man selv gør.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middelalderen",
+  "hook": "Hvor gammelt er ordsproget?",
+  "story": [
+   {
+    "title": "Chaucer",
+    "text": "En tidlig form findes hos den engelske digter Chaucer i 1300-tallet."
+   },
+   {
+    "title": "Det skrøbelige glas",
+    "text": "Glas var dyrt og skrøbeligt. Den, der bor bag glas, er let at ramme."
+   }
+  ],
+  "today": "Om dobbeltmoral.",
+  "examples": [
+   "Han skal ikke kaste med sten, når han selv sidder i glashus.",
+   "Pas på med at kaste med sten."
+  ],
+  "quiz": {
+   "question": "Hvad er pointen?",
+   "choices": [
+    "Dobbeltmoral",
+    "Byggeri",
+    "Sport"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-dansen-om-guldkalven",
+  "expression": "Dansen om guldkalven",
+  "meaning": "At tilbede penge og materiel rigdom.",
+  "level": 2,
+  "theme": "church",
+  "era": "Oldtiden",
+  "hook": "Hvem dansede?",
+  "story": [
+   {
+    "title": "Anden Mosebog",
+    "text": "Mens Moses var på Sinaj, lavede israelitterne en kalv af guld og dansede om den."
+   },
+   {
+    "title": "Moses' vrede",
+    "text": "Moses knuste lovtavlerne, da han så det."
+   }
+  ],
+  "today": "Om grådighed i finans og samfund.",
+  "examples": [
+   "Børsen er en dans om guldkalven.",
+   "Filmen kritiserer dansen om guldkalven."
+  ],
+  "quiz": {
+   "question": "Hvor står historien?",
+   "choices": [
+    "Anden Mosebog",
+    "Edda",
+    "Iliaden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-en-bjornetjeneste",
+  "expression": "En bjørnetjeneste",
+  "meaning": "En velment hjælp, der gør skade.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1600-tallet",
+  "hook": "Hvad gjorde bjørnen?",
+  "story": [
+   {
+    "title": "La Fontaines fabel",
+    "text": "I fablen vil en bjørn jage en flue fra sin sovende vens ansigt. Den kaster en sten og knuser hans hoved."
+   },
+   {
+    "title": "Velment",
+    "text": "Bjørnen ville kun hjælpe, men resultatet blev katastrofalt."
+   }
+  ],
+  "today": "Om hjælp, der skader.",
+  "examples": [
+   "Du gjorde ham en bjørnetjeneste.",
+   "Lovforslaget er en bjørnetjeneste for de unge."
+  ],
+  "quiz": {
+   "question": "Hvem skrev fablen?",
+   "choices": [
+    "La Fontaine",
+    "H.C. Andersen",
+    "Aisopos alene"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-det-rene-volapyk",
+  "expression": "Det rene volapyk",
+  "meaning": "Uforståeligt sprog.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1880'erne",
+  "hook": "Hvad er volapyk?",
+  "story": [
+   {
+    "title": "Et kunstsprog",
+    "text": "Volapük blev skabt 1879 af den tyske præst Johann Martin Schleyer som et verdenssprog."
+   },
+   {
+    "title": "Fiaskoen",
+    "text": "Sproget var så svært, at det hurtigt gik af mode. Navnet blev et ord for vrøvl."
+   }
+  ],
+  "today": "Om fagsprog og uforståelige tekster.",
+  "examples": [
+   "Kontrakten var det rene volapyk.",
+   "Det er volapyk for mig."
+  ],
+  "quiz": {
+   "question": "Hvem skabte volapük?",
+   "choices": [
+    "Johann Martin Schleyer",
+    "Zamenhof",
+    "Rasmus Rask"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-vaere-pa-spanden",
+  "expression": "Være på spanden",
+  "meaning": "Være i knibe.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1900-tallet",
+  "hook": "Hvilken spand?",
+  "story": [
+   {
+    "title": "Usikker forklaring",
+    "text": "Oprindelsen er usikker. Nogle peger på en spand, man sidder fast i, andre på slang fra skolen."
+   },
+   {
+    "title": "Hverdagssprog",
+    "text": "Udtrykket er i dag helt almindeligt."
+   }
+  ],
+  "today": "Om at være i problemer.",
+  "examples": [
+   "Nu er vi på spanden.",
+   "Han er på spanden, hvis chefen opdager det."
+  ],
+  "quiz": {
+   "question": "Hvad betyder det?",
+   "choices": [
+    "At være i knibe",
+    "At gøre rent",
+    "At fiske"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-tage-skeen-i-den-anden-hand",
+  "expression": "Tage skeen i den anden hånd",
+  "meaning": "Ændre metode og tage fat på en ny måde.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1900-tallet",
+  "hook": "Hvorfor skifte hånd?",
+  "story": [
+   {
+    "title": "Ved bordet",
+    "text": "Den, der skifter skeen over i den anden hånd, gør noget nyt og besværligt."
+   },
+   {
+    "title": "Ny tilgang",
+    "text": "Udtrykket bruges, når det gamle ikke virker."
+   }
+  ],
+  "today": "Om at ændre strategi.",
+  "examples": [
+   "Nu må vi tage skeen i den anden hånd.",
+   "Klubben tog skeen i den anden hånd."
+  ],
+  "quiz": {
+   "question": "Hvad betyder det?",
+   "choices": [
+    "At ændre metode",
+    "At blive sulten",
+    "At give op"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-sidde-med-skaegget-i-postkassen",
+  "expression": "Sidde med skægget i postkassen",
+  "meaning": "Være i en pinlig situation.",
+  "level": 1,
+  "theme": "trade",
+  "era": "1900-tallet",
+  "hook": "Hvordan kommer skægget i postkassen?",
+  "story": [
+   {
+    "title": "Billedet",
+    "text": "En mand kigger ind gennem brevsprækken, og klappen smækker i om skægget."
+   },
+   {
+    "title": "Fanget",
+    "text": "Han kan hverken komme frem eller tilbage."
+   }
+  ],
+  "today": "Om at blive taget med bukserne nede.",
+  "examples": [
+   "Ministeren sad med skægget i postkassen.",
+   "Nu sidder vi med skægget i postkassen."
+  ],
+  "quiz": {
+   "question": "Hvad smækker i?",
+   "choices": [
+    "Brevklappen",
+    "Døren",
+    "Vinduet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-feje-for-egen-dor",
+  "expression": "Feje for egen dør",
+  "meaning": "Se på sine egne fejl, før man kritiserer andre.",
+  "level": 1,
+  "theme": "church",
+  "era": "1700-tallet",
+  "hook": "Hvilken dør?",
+  "story": [
+   {
+    "title": "Gaden",
+    "text": "Hver husejer skulle feje gaden ud for sit eget hus."
+   },
+   {
+    "title": "Goethe",
+    "text": "Goethe skrev, at hvis hver fejer foran sin dør, bliver hele byen ren."
+   }
+  ],
+  "today": "Om selvkritik.",
+  "examples": [
+   "Partiet burde feje for egen dør.",
+   "Fej for egen dør først."
+  ],
+  "quiz": {
+   "question": "Hvem skrev om at feje?",
+   "choices": [
+    "Goethe",
+    "Holberg",
+    "Kierkegaard"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ga-planken-ud",
+  "expression": "Gå planken ud",
+  "meaning": "Gå hele vejen, tage den fulde konsekvens.",
+  "level": 2,
+  "theme": "sea",
+  "era": "1700-tallet",
+  "hook": "Hvilken planke?",
+  "story": [
+   {
+    "title": "Pirater",
+    "text": "Ifølge legenden tvang pirater fanger til at gå ud ad en planke og falde i havet."
+   },
+   {
+    "title": "Myte",
+    "text": "Historikere har kun få beviser for, at det skete. Det er mest litteratur."
+   }
+  ],
+  "today": "Om at satse alt.",
+  "examples": [
+   "Vi går planken ud og satser.",
+   "Hun gik planken ud for sin sag."
+  ],
+  "quiz": {
+   "question": "Hvem forbindes med planken?",
+   "choices": [
+    "Pirater",
+    "Munke",
+    "Bønder"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-fra-herodes-til-pilatus",
+  "expression": "Fra Herodes til Pilatus",
+  "meaning": "Sendes fra den ene myndighed til den anden.",
+  "level": 2,
+  "theme": "church",
+  "era": "Oldtiden",
+  "hook": "Hvad har Herodes med det at gøre?",
+  "story": [
+   {
+    "title": "Lukasevangeliet",
+    "text": "Ifølge Lukas sendte Pilatus Jesus til Herodes, som sendte ham tilbage."
+   },
+   {
+    "title": "Bureaukrati",
+    "text": "I dag bruges udtrykket om at blive kastebold mellem kontorer."
+   }
+  ],
+  "today": "Om bureaukrati.",
+  "examples": [
+   "Jeg blev sendt fra Herodes til Pilatus i kommunen.",
+   "Sagen gik fra Herodes til Pilatus."
+  ],
+  "quiz": {
+   "question": "Hvilket evangelium fortæller det?",
+   "choices": [
+    "Lukas",
+    "Johannes",
+    "Markus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-sisyfosarbejde",
+  "expression": "Et sisyfosarbejde",
+  "meaning": "Et arbejde, der aldrig bliver færdigt.",
+  "level": 2,
+  "theme": "court",
+  "era": "Oldtiden",
+  "hook": "Hvem var Sisyfos?",
+  "story": [
+   {
+    "title": "Straffen",
+    "text": "Kong Sisyfos blev dømt til at rulle en sten op ad et bjerg, og den rullede altid ned igen."
+   },
+   {
+    "title": "Camus",
+    "text": "Albert Camus skrev, at man må forestille sig Sisyfos lykkelig."
+   }
+  ],
+  "today": "Om endeløst arbejde.",
+  "examples": [
+   "At rydde op med børn er et sisyfosarbejde.",
+   "Det blev et sisyfosarbejde."
+  ],
+  "quiz": {
+   "question": "Hvad rullede Sisyfos?",
+   "choices": [
+    "En sten",
+    "En tønde",
+    "Et hjul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-krokodilletarer",
+  "expression": "Krokodilletårer",
+  "meaning": "Falske tårer.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Middelalderen",
+  "hook": "Græder krokodiller?",
+  "story": [
+   {
+    "title": "Middelalderens tro",
+    "text": "Rejsebeskrivelser fortalte, at krokodiller græd, mens de åd deres bytte."
+   },
+   {
+    "title": "Biologien",
+    "text": "Krokodiller kan få tårer, når de spiser, men det skyldes ikke sorg."
+   }
+  ],
+  "today": "Om hykleri.",
+  "examples": [
+   "Han græd krokodilletårer.",
+   "Det er bare krokodilletårer."
+  ],
+  "quiz": {
+   "question": "Hvor kom troen fra?",
+   "choices": [
+    "Rejsebeskrivelser",
+    "Bibelen",
+    "Grundloven"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-akilleshael",
+  "expression": "En akilleshæl",
+  "meaning": "Et svagt punkt.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oldtiden",
+  "hook": "Hvorfor hælen?",
+  "story": [
+   {
+    "title": "Moderen Thetis",
+    "text": "Ifølge myten dyppede Thetis sønnen Akilleus i floden Styx for at gøre ham usårlig. Hun holdt ham i hælen."
+   },
+   {
+    "title": "Pilen",
+    "text": "Akilleus blev dræbt af en pil i hælen, det eneste sted vandet ikke havde rørt."
+   }
+  ],
+  "today": "Om svagheder.",
+  "examples": [
+   "Forsvaret er holdets akilleshæl.",
+   "Hans akilleshæl er utålmodighed."
+  ],
+  "quiz": {
+   "question": "Hvor blev Akilleus ramt?",
+   "choices": [
+    "I hælen",
+    "I hjertet",
+    "I øjet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-gordisk-knude",
+  "expression": "At hugge den gordiske knude over",
+  "meaning": "Løse et svært problem med en dristig handling.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oldtiden",
+  "hook": "Hvad var knuden?",
+  "story": [
+   {
+    "title": "Gordion",
+    "text": "I byen Gordion var en vogn bundet med en knude, ingen kunne løse. Den, der løste den, skulle herske over Asien."
+   },
+   {
+    "title": "Alexander",
+    "text": "Alexander den Store huggede den over med sit sværd."
+   }
+  ],
+  "today": "Om radikale løsninger.",
+  "examples": [
+   "Regeringen huggede den gordiske knude over.",
+   "Vi må hugge knuden over."
+  ],
+  "quiz": {
+   "question": "Hvem huggede knuden over?",
+   "choices": [
+    "Alexander den Store",
+    "Cæsar",
+    "Napoleon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-baere-ugler-til-athen",
+  "expression": "Bære ugler til Athen",
+  "meaning": "Gøre noget overflødigt.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Oldtiden",
+  "hook": "Hvorfor ugler?",
+  "story": [
+   {
+    "title": "Athenes fugl",
+    "text": "Uglen var gudinden Athenes symbol og fandtes overalt i Athen, også på mønterne."
+   },
+   {
+    "title": "Aristofanes",
+    "text": "Udtrykket findes allerede hos komedieforfatteren Aristofanes."
+   }
+  ],
+  "today": "Om overflødige handlinger.",
+  "examples": [
+   "At give ham en bog om fodbold er at bære ugler til Athen.",
+   "Det er at bære ugler til Athen."
+  ],
+  "quiz": {
+   "question": "Hvem var uglen symbol for?",
+   "choices": [
+    "Athene",
+    "Zeus",
+    "Poseidon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-aeblet-falder-ikke-langt-fra-stammen",
+  "expression": "Æblet falder ikke langt fra stammen",
+  "meaning": "Børn ligner deres forældre.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1500-tallet",
+  "hook": "Hvor langt falder æblet?",
+  "story": [
+   {
+    "title": "Træet",
+    "text": "Et æble falder lige under træet, det voksede på."
+   },
+   {
+    "title": "Europæisk ordsprog",
+    "text": "Ordsproget findes på mange europæiske sprog fra 1500-tallet."
+   }
+  ],
+  "today": "Om arv og lighed.",
+  "examples": [
+   "Hun er også læge; æblet falder ikke langt fra stammen.",
+   "Æblet falder ikke langt fra stammen."
+  ],
+  "quiz": {
+   "question": "Hvad betyder ordsproget?",
+   "choices": [
+    "Børn ligner forældrene",
+    "Æbler er tunge",
+    "Træer er gamle"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-en-lus-mellem-to-negle",
+  "expression": "Være som en lus mellem to negle",
+  "meaning": "Være klemt mellem to stærkere parter.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1700-tallet",
+  "hook": "Hvorfor en lus?",
+  "story": [
+   {
+    "title": "Lusejagt",
+    "text": "Lus blev knust mellem to negle, da folk plukkede dem af hinanden."
+   },
+   {
+    "title": "Ingen vej ud",
+    "text": "Den lille lus har ingen chance mellem neglene."
+   }
+  ],
+  "today": "Om at være fanget.",
+  "examples": [
+   "Mellemlederen er en lus mellem to negle.",
+   "Det lille land var som en lus mellem to negle."
+  ],
+  "quiz": {
+   "question": "Hvad blev knust mellem neglene?",
+   "choices": [
+    "En lus",
+    "En nød",
+    "En ært"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ga-i-vandet",
+  "expression": "Gå i vandet",
+  "meaning": "Lade sig narre.",
+  "level": 1,
+  "theme": "sea",
+  "era": "1900-tallet",
+  "hook": "Hvem går i vandet?",
+  "story": [
+   {
+    "title": "Fisken",
+    "text": "En fisk, der bider på krogen, går i vandet efter maddingen og bliver fanget."
+   },
+   {
+    "title": "Narret",
+    "text": "Udtrykket bruges om at hoppe på et trick."
+   }
+  ],
+  "today": "Om at blive narret.",
+  "examples": [
+   "Han gik lige i vandet.",
+   "Gå ikke i vandet på den."
+  ],
+  "quiz": {
+   "question": "Hvilket dyr er billedet?",
+   "choices": [
+    "En fisk",
+    "En hund",
+    "En and"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-saette-taering-efter-naering",
+  "expression": "Sætte tæring efter næring",
+  "meaning": "Tilpasse sit forbrug til sin indkomst.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1700-tallet",
+  "hook": "Hvad er tæring og næring?",
+  "story": [
+   {
+    "title": "Tæring",
+    "text": "Tæring er det, man bruger. Næring er det, man tjener."
+   },
+   {
+    "title": "Husholdning",
+    "text": "Rådet kom fra gamle husholdningsbøger."
+   }
+  ],
+  "today": "Om økonomisk ansvar.",
+  "examples": [
+   "Man må sætte tæring efter næring.",
+   "Kommunen satte ikke tæring efter næring."
+  ],
+  "quiz": {
+   "question": "Hvad er næring?",
+   "choices": [
+    "Indtægten",
+    "Maden",
+    "Sygdommen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-der-er-ingen-ko-pa-isen",
+  "expression": "Der er ingen ko på isen",
+  "meaning": "Der er ingen fare.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Bondesamfundet",
+  "hook": "Hvorfor var en ko på isen farlig?",
+  "story": [
+   {
+    "title": "Koen",
+    "text": "En ko på isen kunne glide, brække benene eller gå gennem isen."
+   },
+   {
+    "title": "Den lange form",
+    "text": "Udtrykket findes også på svensk, med samme mening."
+   }
+  ],
+  "today": "Om at berolige.",
+  "examples": [
+   "Rolig, der er ingen ko på isen.",
+   "Der er ingen ko på isen endnu."
+  ],
+  "quiz": {
+   "question": "Hvorfor var koen i fare?",
+   "choices": [
+    "Den kunne gå gennem isen",
+    "Den var sulten",
+    "Den var gammel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-saette-sit-lys-under-en-skaeppe",
+  "expression": "Sætte sit lys under en skæppe",
+  "meaning": "Skjule sine evner.",
+  "level": 2,
+  "theme": "church",
+  "era": "Oldtiden",
+  "hook": "Hvad er en skæppe?",
+  "story": [
+   {
+    "title": "Bjergprædikenen",
+    "text": "Jesus siger, at man ikke tænder et lys for at sætte det under en skæppe, et kornmål."
+   },
+   {
+    "title": "Beskedenhed",
+    "text": "Udtrykket bruges om den, der er for beskeden."
+   }
+  ],
+  "today": "Om falsk beskedenhed.",
+  "examples": [
+   "Du skal ikke sætte dit lys under en skæppe.",
+   "Han satte sit lys under en skæppe."
+  ],
+  "quiz": {
+   "question": "Hvad er en skæppe?",
+   "choices": [
+    "Et kornmål",
+    "En lampe",
+    "En kurv med æg"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ugler-i-mosen",
+  "expression": "Der er ugler i mosen",
+  "meaning": "Der er noget mistænkeligt i gære.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1800-tallet",
+  "hook": "Hvad laver uglerne?",
+  "story": [
+   {
+    "title": "Uglen som varsel",
+    "text": "Ugler blev set som tegn på ulykke."
+   },
+   {
+    "title": "Mosen",
+    "text": "Mosen var et uhyggeligt sted, hvor man let gik vild."
+   }
+  ],
+  "today": "Om mistanke.",
+  "examples": [
+   "Der er ugler i mosen her.",
+   "Jeg aner ugler i mosen."
+  ],
+  "quiz": {
+   "question": "Hvad var uglen et tegn på?",
+   "choices": [
+    "Ulykke",
+    "Rigdom",
+    "Forår"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-fa-kolde-fodder",
+  "expression": "Få kolde fødder",
+  "meaning": "Blive nervøs og trække sig.",
+  "level": 1,
+  "theme": "war",
+  "era": "1900-tallet",
+  "hook": "Hvorfor kolde fødder?",
+  "story": [
+   {
+    "title": "Engelsk",
+    "text": "Fra engelsk cold feet, kendt fra slutningen af 1800-tallet."
+   },
+   {
+    "title": "Soldaten",
+    "text": "En forklaring er, at soldater med frosne fødder ikke kunne angribe."
+   }
+  ],
+  "today": "Om at fortryde.",
+  "examples": [
+   "Brudgommen fik kolde fødder.",
+   "Investorerne fik kolde fødder."
+  ],
+  "quiz": {
+   "question": "Hvilket sprog kommer det fra?",
+   "choices": [
+    "Engelsk",
+    "Latin",
+    "Fransk"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-bide-i-det-sure-aeble",
+  "expression": "Bide i det sure æble",
+  "meaning": "Gøre noget ubehageligt, som man ikke kan undgå.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1500-tallet",
+  "hook": "Hvorfor et surt æble?",
+  "story": [
+   {
+    "title": "Tysk forbillede",
+    "text": "Udtrykket findes på tysk og er kendt fra 1500-tallet."
+   },
+   {
+    "title": "Når der ikke er andet",
+    "text": "Den sultne må spise det sure æble."
+   }
+  ],
+  "today": "Om nødvendige beslutninger.",
+  "examples": [
+   "Vi må bide i det sure æble.",
+   "Han bed i det sure æble og betalte."
+  ],
+  "quiz": {
+   "question": "Hvilket sprog har udtrykket også?",
+   "choices": [
+    "Tysk",
+    "Spansk",
+    "Finsk"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-smore-tykt-pa",
+  "expression": "Smøre tykt på",
+  "meaning": "Overdrive, især med ros.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1900-tallet",
+  "hook": "Hvad smører man?",
+  "story": [
+   {
+    "title": "Smørrebrødet",
+    "text": "Den, der smører tykt på, bruger for meget smør."
+   },
+   {
+    "title": "Smiger",
+    "text": "I overført betydning: for meget ros eller for store ord."
+   }
+  ],
+  "today": "Om overdrivelse.",
+  "examples": [
+   "Nu smører du lidt tykt på.",
+   "Annoncen smørede tykt på."
+  ],
+  "quiz": {
+   "question": "Hvad bruger man for meget af?",
+   "choices": [
+    "Smør",
+    "Salt",
+    "Vand"
+   ],
+   "answer": 0
+  }
  }
 ]
