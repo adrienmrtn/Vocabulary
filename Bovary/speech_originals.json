@@ -158,5 +158,86 @@
   "translations": {
    "en": "Dreyfus is innocent, I swear it. I stake my life on it, I stake my honour on it. At this solemn hour, before this court which represents human justice, before you, gentlemen of the jury, who are the very voice of the nation, before all of France, before the whole world, I swear that Dreyfus is innocent. And by my forty years of work, by the authority that this labour may have given me, I swear that Dreyfus is innocent. And by all I have won, by the name I have made, by my works which have helped French letters to spread, I swear that Dreyfus is innocent. May all of it crumble, may my works perish, if Dreyfus is not innocent! He is innocent."
   }
+ },
+ "cicero-catiline": {
+  "lang": "la",
+  "full": false,
+  "text": "Quo usque tandem abutere, Catilina, patientia nostra? quam diu etiam furor iste tuus nos eludet? quem ad finem sese effrenata iactabit audacia? Nihilne te nocturnum praesidium Palati, nihil urbis vigiliae, nihil timor populi, nihil concursus bonorum omnium, nihil hic munitissimus habendi senatus locus, nihil horum ora voltusque moverunt? Patere tua consilia non sentis, constrictam iam horum omnium scientia teneri coniurationem tuam non vides? Quid proxima, quid superiore nocte egeris, ubi fueris, quos convocaveris, quid consilii ceperis, quem nostrum ignorare arbitraris? O tempora, o mores!",
+  "translations": {
+   "en": "How long, Catiline, will you abuse our patience? How long will that madness of yours mock us? To what end will your unbridled audacity hurl itself? Has nothing moved you: not the night guard on the Palatine, not the watches of the city, not the fear of the people, not the gathering of all good men, not this most strongly guarded place for holding the Senate, not the faces and looks of these men? Do you not feel that your plans are laid bare? Do you not see that your conspiracy is already held fast by the knowledge of everyone here? What you did last night and the night before, where you were, whom you called together, what plan you made: which of us do you think does not know? Oh, the times! Oh, the customs!",
+   "fr": "Jusqu'à quand enfin, Catilina, abuseras-tu de notre patience ? Combien de temps encore ta folie se jouera-t-elle de nous ? Jusqu'où s'emportera ton audace sans frein ? Quoi, rien ne t'a ébranlé : ni la garde de nuit du Palatin, ni les patrouilles de la ville, ni la peur du peuple, ni le rassemblement de tous les honnêtes gens, ni ce lieu si bien protégé où se tient le Sénat, ni les visages et les regards de ceux qui sont ici ? Ne sens-tu pas que tes projets sont découverts ? Ne vois-tu pas que ta conjuration, connue de tous ceux-ci, est déjà tenue en échec ? Ce que tu as fait la nuit dernière et la nuit d'avant, où tu étais, qui tu as réuni, quelle décision tu as prise : lequel d'entre nous crois-tu l'ignorer ? Ô temps, ô mœurs !"
+  }
+ },
+ "pericles-funeral": {
+  "lang": "grc",
+  "full": false,
+  "text": "Χρώμεθα γὰρ πολιτείᾳ οὐ ζηλούσῃ τοὺς τῶν πέλας νόμους, παράδειγμα δὲ μᾶλλον αὐτοὶ ὄντες τισὶν ἢ μιμούμενοι ἑτέρους. καὶ ὄνομα μὲν διὰ τὸ μὴ ἐς ὀλίγους ἀλλ᾽ ἐς πλείονας οἰκεῖν δημοκρατία κέκληται.\n\n[…]\n\nἀνδρῶν γὰρ ἐπιφανῶν πᾶσα γῆ τάφος.",
+  "translations": {
+   "en": "We live under a constitution that does not copy the laws of our neighbours; we are rather a model to others than imitators of them. Its name is democracy, because it is run not for the few but for the many.\n\n[…]\n\nFor famous men have the whole earth as their tomb.",
+   "fr": "Nous vivons sous un régime qui n'imite pas les lois de nos voisins ; nous sommes plutôt un modèle pour d'autres que des imitateurs. Son nom est démocratie, parce qu'il est conduit non dans l'intérêt du petit nombre, mais du plus grand nombre.\n\n[…]\n\nCar les hommes illustres ont pour tombeau la terre entière."
+  }
+ },
+ "socrates-apology": {
+  "lang": "grc",
+  "full": false,
+  "text": "ἔοικα γοῦν τούτου γε σμικρῷ τινι αὐτῷ τούτῳ σοφώτερος εἶναι, ὅτι ἃ μὴ οἶδα οὐδὲ οἴομαι εἰδέναι.\n\n[…]\n\nὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ.",
+  "translations": {
+   "en": "I am likely to be a little wiser than this man in just this: what I do not know, I do not think I know either.\n\n[…]\n\nThe unexamined life is not worth living for a human being.",
+   "fr": "Il semble bien que je sois un peu plus sage que cet homme, en ceci du moins : ce que je ne sais pas, je ne crois pas non plus le savoir.\n\n[…]\n\nUne vie sans examen ne vaut pas la peine d'être vécue."
+  }
+ },
+ "tariq-sea": {
+  "lang": "ar",
+  "full": false,
+  "text": "أيها الناس، أين المفر؟ البحر من ورائكم، والعدو أمامكم، وليس لكم والله إلا الصدق والصبر.",
+  "translations": {
+   "en": "O people, where is there to flee? The sea is behind you and the enemy is before you; by God, nothing is left to you but steadfastness and endurance.",
+   "fr": "Ô gens, où fuir ? La mer est derrière vous, et l'ennemi devant vous ; par Dieu, il ne vous reste que la constance et l'endurance."
+  }
+ },
+ "luther-worms": {
+  "lang": "de",
+  "full": false,
+  "text": "Wenn ich nicht durch Zeugnisse der Schrift und klare Vernunftgründe überzeugt werde – denn weder dem Papst noch den Konzilien allein glaube ich, da es feststeht, dass sie öfter geirrt und sich selbst widersprochen haben –, so bin ich durch die Stellen der heiligen Schrift, die ich angeführt habe, überwunden in meinem Gewissen und gefangen in dem Worte Gottes. Daher kann und will ich nichts widerrufen, weil wider das Gewissen etwas zu tun weder sicher noch heilsam ist. Gott helfe mir, Amen.",
+  "translations": {
+   "en": "Unless I am convinced by the testimony of the Scriptures or by clear reason (for I trust neither the Pope nor councils alone, since it is well known that they have often erred and contradicted themselves), I am bound by the Scriptures I have quoted, and my conscience is captive to the Word of God. I cannot and will not retract anything, since it is neither safe nor right to go against conscience. God help me. Amen.",
+   "fr": "À moins d'être convaincu par le témoignage des Écritures ou par des raisons évidentes (car je ne crois ni au pape ni aux conciles seuls, puisqu'il est établi qu'ils se sont souvent trompés et contredits), je suis lié par les textes de l'Écriture que j'ai cités, et ma conscience est captive de la Parole de Dieu. Je ne peux ni ne veux rien rétracter, car il n'est ni sûr ni honnête d'agir contre sa conscience. Que Dieu me vienne en aide. Amen."
+  }
+ },
+ "vieira-fish": {
+  "lang": "pt",
+  "full": false,
+  "text": "Vós, diz Cristo Senhor nosso, falando com os pregadores, sois o sal da terra: e chama-lhes sal da terra, porque quer que façam na terra o que faz o sal.\n\n[…]\n\nA primeira coisa que me desedifica, peixes, de vós, é que vos comeis uns aos outros. Grande escândalo é este, mas a circunstância o faz ainda maior. Não só vos comeis uns aos outros, senão que os grandes comem os pequenos.",
+  "translations": {
+   "en": "“You are the salt of the earth,” says Christ our Lord, speaking to preachers; and he calls them the salt of the earth because he wants them to do on earth what salt does.\n\n[…]\n\nThe first thing about you, fish, that scandalises me is that you eat one another. A great scandal it is, but the circumstance makes it greater still. Not only do you eat one another: the big ones eat the small.",
+   "fr": "« Vous êtes le sel de la terre », dit le Christ notre Seigneur en s'adressant aux prédicateurs ; et il les appelle sel de la terre parce qu'il veut qu'ils fassent sur la terre ce que fait le sel.\n\n[…]\n\nLa première chose qui me scandalise en vous, poissons, c'est que vous vous mangez les uns les autres. Grand scandale que celui-ci, mais la circonstance le rend plus grand encore. Non seulement vous vous mangez les uns les autres, mais les grands mangent les petits."
+  }
+ },
+ "bolivar-angostura": {
+  "lang": "es",
+  "full": false,
+  "text": "Un pueblo ignorante es un instrumento ciego de su propia destrucción.\n\n[…]\n\nMoral y luces son los polos de una República; moral y luces son nuestras primeras necesidades.",
+  "translations": {
+   "en": "An ignorant people is a blind instrument of its own destruction.\n\n[…]\n\nMorals and enlightenment are the poles of a Republic; morals and enlightenment are our first needs.",
+   "fr": "Un peuple ignorant est l'instrument aveugle de sa propre destruction.\n\n[…]\n\nLa morale et les lumières sont les pôles d'une République ; la morale et les lumières sont nos premiers besoins."
+  }
+ },
+ "garibaldi-rome": {
+  "lang": "it",
+  "full": false,
+  "text": "Soldati, io esco da Roma. Chi vuole continuare la guerra contro lo straniero venga con me. Non offro né paga, né quartiere, né provvigioni; offro fame, sete, marce forzate, battaglie e morte. Chi ama la patria mi segua.",
+  "translations": {
+   "en": "Soldiers, I am leaving Rome. Whoever wishes to continue the war against the foreigner, come with me. I offer neither pay, nor quarters, nor provisions; I offer hunger, thirst, forced marches, battles and death. Whoever loves the homeland, follow me.",
+   "fr": "Soldats, je quitte Rome. Que celui qui veut continuer la guerre contre l'étranger vienne avec moi. Je n'offre ni solde, ni quartier, ni vivres ; j'offre la faim, la soif, les marches forcées, les batailles et la mort. Que celui qui aime la patrie me suive."
+  }
+ },
+ "unamuno-salamanca": {
+  "lang": "es",
+  "full": false,
+  "text": "Venceréis, porque tenéis sobrada fuerza bruta. Pero no convenceréis.",
+  "translations": {
+   "en": "You will win, because you have more than enough brute force. But you will not convince.",
+   "fr": "Vous vaincrez, parce que vous avez de la force brute à revendre. Mais vous ne convaincrez pas."
+  }
  }
 }
