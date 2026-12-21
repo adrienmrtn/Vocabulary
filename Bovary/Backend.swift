@@ -36,6 +36,7 @@ final class Backend {
     /// Counts the local changes, to tell whether one arrived during a push.
     private var changes = 0
     private var appleSignIn: AppleSignIn?
+    private var signingIn: Task<Void, Never>?
 
     /// Goes up each time the account changes (sign-in, sign-out, deletion), so
     /// that a request started for the previous account is not used for the next.
@@ -96,6 +97,23 @@ final class Backend {
     /// An anonymous account, so data can be backed up before the member signs in
     /// with Apple or Google. Needs "Anonymous sign-ins" enabled in the project.
     private func signIn() async {
+        // One sign-in at a time: the duels may ask while the launch's is on its way.
+        if let running = signingIn {
+            await running.value
+            return
+        }
+        let task = Task { await self.signInNow() }
+        signingIn = task
+        await task.value
+        signingIn = nil
+    }
+
+    /// The duels and friends need the account: the same silent sign-in, never a second one.
+    func ensureSignedIn() async {
+        await signIn()
+    }
+
+    private func signInNow() async {
         if let id = client.auth.currentSession?.user.id {
             signedIn = true
             // RevenueCat's webhook links its events to this Supabase user.

@@ -25,9 +25,7 @@ struct BovaryApp: App {
             RootView()
                 .onOpenURL { url in
                     // bovary-app.com/duel/… and /friend/… open the Duels tab.
-                    if let target = DuelLinks.parse(url) {
-                        DuelService.shared.pendingLink = target
-                    } else {
+                    if !DuelLinkInbox.shared.take(url) {
                         MetaAds.open(url)
                     }
                 }
@@ -107,7 +105,7 @@ struct MainTabView: View {
     @ObservedObject private var rewards = Rewards.shared
     @ObservedObject private var league = League.shared
     @ObservedObject private var tabBar = TabBarState.shared
-    @ObservedObject private var duels = DuelService.shared
+    @ObservedObject private var links = DuelLinkInbox.shared
     @State private var shot: String?
     @State private var reviewPending = false
     @State private var reviewPromptUp = false
@@ -185,7 +183,9 @@ struct MainTabView: View {
             PracticeView()
                 .floatingTab()
                 .tag(2)
-            DuelsView()
+            DuelsHomeView(isActive: tab == 3)
+                .environment(LanguageManager.shared)
+                .environment(AuthService.shared)
                 .floatingTab()
                 .tag(3)
             ProfileView()
@@ -200,11 +200,16 @@ struct MainTabView: View {
         }
         .animation(.easeInOut(duration: 0.25), value: tabBar.visible)
         // A duel or friend link opened from outside: the Duels tab takes it.
-        .onChange(of: duels.pendingLink) { _, link in
+        .onChange(of: links.pending) { _, link in
             if link != nil { tab = 3 }
         }
         .onAppear {
-            if duels.pendingLink != nil { tab = 3 }
+            if links.pending != nil { tab = 3 }
+        }
+        // Duels: the green "online" dot for friends while the app is in front.
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            if phase == .active { DuelLiveService.shared.start() }
+            else if phase == .background { DuelLiveService.shared.stop() }
         }
         .overlay(alignment: .top) {
             if let medal = rewards.announcing {
