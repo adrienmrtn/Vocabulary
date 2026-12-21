@@ -47,7 +47,7 @@ CONTENT = ROOT / "Bovary"
 MIGRATIONS = ROOT / "supabase" / "migrations"
 
 LANGS = ["en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv",
-         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "ko"]
+         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "ko", "es-419"]
 
 SEED_FILE = "20261221130100_duel_seed.sql"
 POOL_PREFIX = "202612211302"  # + two digits per language

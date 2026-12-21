@@ -55,6 +55,13 @@ enum WidgetCatalog {
             code = "he"
         } else if code == "zh" {
             code = "zh-Hans"
+        } else if code == "es" {
+            // Latin America's Spanish: "es-MX", "es-419"… or plain "es" in a Latin American region.
+            let latin: Set<String> = ["419", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO",
+                                      "HN", "PY", "SV", "NI", "CR", "PA", "UY", "PR", "US"]
+            let parts = preferred.split(separator: "-").map(String.init)
+            let region = parts.count > 1 ? parts.last! : (Locale.current.region?.identifier ?? "")
+            if latin.contains(region) { code = "es-419" }
         }
         return texts[code] == nil ? "en" : code
     }

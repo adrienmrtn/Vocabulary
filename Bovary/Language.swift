@@ -7,6 +7,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case english = "en"
     case french = "fr"
     case spanish = "es"
+    case spanishLatAm = "es-419"
     case italian = "it"
     case german = "de"
     case portugueseBrazil = "pt-BR"
@@ -41,6 +42,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .english: return ("English", "🇬🇧", "en-US")
         case .french: return ("Français", "🇫🇷", "fr-FR")
         case .spanish: return ("Español", "🇪🇸", "es-ES")
+        case .spanishLatAm: return ("Español (Latinoamérica)", "🇲🇽", "es-MX")
         case .italian: return ("Italiano", "🇮🇹", "it-IT")
         case .german: return ("Deutsch", "🇩🇪", "de-DE")
         case .portugueseBrazil: return ("Português (Brasil)", "🇧🇷", "pt-BR")
@@ -78,6 +80,17 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     /// italics or letter spacing.
     var isCJK: Bool { self == .japanese || self == .chinese || self == .korean }
 
+    /// The language a variant borrows from where it has nothing of its own
+    /// (names of the leagues, duel texts, small tables): Spain's Spanish for
+    /// Latin America's.
+    var base: String { self == .spanishLatAm ? "es" : rawValue }
+
+    /// The countries whose Spanish is Latin America's (and the United States').
+    static let latinAmericanRegions: Set<String> = [
+        "419", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI",
+        "CR", "PA", "UY", "PR", "US"
+    ]
+
     /// Arabic and Hebrew are laid out from right to left.
     var isRightToLeft: Bool { self == .arabic || self == .hebrew }
 
@@ -95,6 +108,12 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         }
         if preferred.hasPrefix("zh") {
             return .chinese
+        }
+        if preferred.hasPrefix("es") {
+            // "es-MX", "es-419"… or plain "es" on a device set to a Latin American region.
+            let parts = preferred.split(separator: "-").map(String.init)
+            let region = parts.count > 1 ? parts.last! : (Locale.current.region?.identifier ?? "")
+            return latinAmericanRegions.contains(region) ? .spanishLatAm : .spanish
         }
         return AppLanguage(rawValue: String(preferred.prefix(2))) ?? .english
     }

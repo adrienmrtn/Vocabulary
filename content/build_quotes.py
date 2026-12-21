@@ -111,6 +111,7 @@ LANGUAGE_NAMES = {
     "he": "Hebrew", "hu": "Hungarian", "ja": "Japanese", "nb": "Norwegian", "pl": "Polish",
     "pt-BR": "Portuguese", "pt-PT": "Portuguese", "ro": "Romanian", "ru": "Russian", "sk": "Slovak",
     "sl": "Slovenian", "sv": "Swedish", "tr": "Turkish", "zh-Hans": "Chinese", "ko": "Korean",
+    "es-419": "Spanish",
 }
 # The other languages describe themselves in content/<code>/books.json:
 # {"books": [ebook numbers], "abbreviations": [...], "openers": [...],
