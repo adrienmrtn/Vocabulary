@@ -10535,8 +10535,14 @@
   "title": "Yurtta sulh, cihanda sulh",
   "hand": "Mustafa Kemal Atatürk, 1931",
   "hook": "Bir savaştan çıkmış, yeni bir devlet kurmuş bir lider. **Dış politikasını dört kelimeye sığdırıyor.**",
-  "cover": "",
+  "cover": "lesson_p_ataturk",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ataturk",
+    "alt": "Portre: Mustafa Kemal Atatürk",
+    "caption": "Mustafa Kemal Atatürk · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ÜNLÜ SÖZ · 1931",
@@ -10580,8 +10586,14 @@
   "title": "Hayatta en hakiki mürşit ilimdir",
   "hand": "Mustafa Kemal Atatürk, 1924",
   "hook": "Bir öğretmen toplantısında söylenen cümle. **Bugün Türkiye'nin pek çok okulunun kapısında yazılı.**",
-  "cover": "",
+  "cover": "lesson_p_ataturk",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ataturk",
+    "alt": "Portre: Mustafa Kemal Atatürk",
+    "caption": "Mustafa Kemal Atatürk · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ÜNLÜ SÖZ · 1924",
@@ -10624,8 +10636,14 @@
   "title": "Ey Türk gençliği!",
   "hand": "Mustafa Kemal Atatürk, 1927",
   "hook": "36 saat süren bir konuşmanın son sayfası. **Atatürk, ülkesini gelecek kuşağa emanet ediyor.**",
-  "cover": "",
+  "cover": "lesson_p_ataturk",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ataturk",
+    "alt": "Portre: Mustafa Kemal Atatürk",
+    "caption": "Mustafa Kemal Atatürk · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ÜNLÜ SÖZ · 1927",
@@ -10844,8 +10862,14 @@
   "title": "Ya olduğun gibi görün",
   "hand": "Mevlânâ'ya atfedilir",
   "hook": "Mevlânâ'nın “yedi öğüdü” diye bilinen sözlerden biri. **Ama Mevlânâ'nın eserlerinde bu cümle geçmiyor.**",
-  "cover": "",
+  "cover": "lesson_p_rumi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_rumi",
+    "alt": "Portre: Mevlânâ",
+    "caption": "Mevlânâ · Hossein Behzad · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ÜNLÜ SÖZ · KAYNAĞI TARTIŞMALI",
@@ -10888,8 +10912,14 @@
   "title": "İstanbul'u dinliyorum",
   "hand": "Orhan Veli Kanık, 1947",
   "hook": "Bir şair gözlerini kapatıyor. **Ve İstanbul'u görmek yerine dinliyor.**",
-  "cover": "",
+  "cover": "lesson_p_orhan_veli",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_orhan_veli",
+    "alt": "Portre: Orhan Veli Kanık",
+    "caption": "Orhan Veli Kanık · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ÜNLÜ SÖZ · 1947",
@@ -11203,8 +11233,14 @@
   "title": "Ya tutarsa!",
   "hand": "Nasreddin Hoca fıkrası",
   "hook": "Nasreddin Hoca göle maya çalıyor. **Neden mi? İki kelimelik cevabı herkes bilir.**",
-  "cover": "",
+  "cover": "lesson_p_nasreddin",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_nasreddin",
+    "alt": "Portre: Nasreddin Hoca",
+    "caption": "Nasreddin Hoca · CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ÜNLÜ SÖZ · HALK FIKRASI",

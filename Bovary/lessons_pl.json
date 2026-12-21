@@ -10666,8 +10666,14 @@
   "title": "Litwo! Ojczyzno moja!",
   "hand": "Adam Mickiewicz, 1834",
   "hook": "Poeta na emigracji w Paryżu tęskni za domem. **Pierwsze słowa epopei zna każdy polski uczeń.**",
-  "cover": "",
+  "cover": "lesson_p_mickiewicz",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_mickiewicz",
+    "alt": "Portret: Adam Mickiewicz",
+    "caption": "Adam Mickiewicz · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1834",
@@ -10798,8 +10804,14 @@
   "title": "Moja droga Orszulo",
   "hand": "Jan Kochanowski, 1580",
   "hook": "Ojciec po śmierci dwuletniej córki. **Pisze cykl, który zmienił polską poezję.**",
-  "cover": "",
+  "cover": "lesson_p_kochanowski",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kochanowski",
+    "alt": "Portret: Jan Kochanowski",
+    "caption": "Jan Kochanowski · Józef Buchbinder / Aleksander Regulski · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1580",
@@ -10886,8 +10898,14 @@
   "title": "Polacy nie gęsi",
   "hand": "Mikołaj Rej, 1568",
   "hook": "Szlachcic broni języka polskiego przed łaciną. **Jego wers stał się przysłowiem.**",
-  "cover": "",
+  "cover": "lesson_p_rej",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_rej",
+    "alt": "Portret: Mikołaj Rej",
+    "caption": "Mikołaj Rej · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1568",
@@ -10974,8 +10992,14 @@
   "title": "Odnowi oblicze ziemi. Tej ziemi.",
   "hand": "Jan Paweł II, 1979",
   "hook": "Papież z Polski na placu Zwycięstwa w Warszawie. **Dwa ostatnie słowa zmieniły wszystko.**",
-  "cover": "",
+  "cover": "lesson_p_john_paul_ii",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_john_paul_ii",
+    "alt": "Portret: Jan Paweł II",
+    "caption": "Jan Paweł II · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1979",
@@ -11018,8 +11042,14 @@
   "title": "Nie chcę, ale muszę",
   "hand": "Lech Wałęsa, 1990",
   "hook": "Elektryk ze Stoczni Gdańskiej kandyduje na prezydenta. **Jego hasło stało się kultowe.**",
-  "cover": "",
+  "cover": "lesson_p_walesa",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_walesa",
+    "alt": "Portret: Lech Wałęsa",
+    "caption": "Lech Wałęsa · Pixelek23 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1990",
@@ -11062,8 +11092,14 @@
   "title": "Bądź wierny Idź",
   "hand": "Zbigniew Herbert, 1974",
   "hook": "Poeta pisze przesłanie dla pokolenia. **Kończy się trzema słowami bez przecinka.**",
-  "cover": "",
+  "cover": "lesson_p_herbert",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_herbert",
+    "alt": "Portret: Zbigniew Herbert",
+    "caption": "Zbigniew Herbert · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1974",
@@ -11106,8 +11142,14 @@
   "title": "Poeta pamięta",
   "hand": "Czesław Miłosz, 1950",
   "hook": "Wiersz do tych, którzy krzywdzą prostych ludzi. **Jego słowa wyryto na pomniku w Gdańsku.**",
-  "cover": "",
+  "cover": "lesson_p_milosz",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_milosz",
+    "alt": "Portret: Czesław Miłosz",
+    "caption": "Czesław Miłosz · Mariusz Kubik, http://www.mariuszkubik.pl, CC BY 2.5 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1950",
@@ -11150,8 +11192,14 @@
   "title": "Dla pokrzepienia serc",
   "hand": "Henryk Sienkiewicz, 1888",
   "hook": "Pisarz kończy trzy tomy przygód rycerzy. **Ostatnie słowa wyjaśniają, po co pisał.**",
-  "cover": "",
+  "cover": "lesson_p_sienkiewicz",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_sienkiewicz",
+    "alt": "Portret: Henryk Sienkiewicz",
+    "caption": "Henryk Sienkiewicz · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1888",
@@ -11282,8 +11330,14 @@
   "title": "Niech się dzieje wola nieba",
   "hand": "Aleksander Fredro, 1834",
   "hook": "Dwaj sąsiedzi kłócą się o mur. **Komedia kończy się zdaniem, które zna każdy.**",
-  "cover": "",
+  "cover": "lesson_p_fredro",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_fredro",
+    "alt": "Portret: Aleksander Fredro",
+    "caption": "Aleksander Fredro · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1834",
@@ -11326,8 +11380,14 @@
   "title": "Stoi na stacji lokomotywa",
   "hand": "Julian Tuwim, 1938",
   "hook": "Wiersz dla dzieci, który brzmi jak pociąg. **Polacy znają go na pamięć od pierwszej klasy.**",
-  "cover": "",
+  "cover": "lesson_p_tuwim",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_tuwim",
+    "alt": "Portret: Julian Tuwim",
+    "caption": "Julian Tuwim · photographer J. Pirotte · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · 1938",
@@ -11370,8 +11430,14 @@
   "title": "Należy to tylko zrozumieć",
   "hand": "Przypisywane Marii Skłodowskiej-Curie",
   "hook": "Dwukrotna noblistka bała się mniej niż inni. **Wierzyła, że wiedza pokonuje strach.**",
-  "cover": "",
+  "cover": "lesson_p_curie",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_curie",
+    "alt": "Portret: Maria Skłodowska-Curie",
+    "caption": "Maria Skłodowska-Curie · Press Illustrating Service, New York City · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · PRZYPISYWANE",

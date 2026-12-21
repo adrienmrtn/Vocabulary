@@ -13941,12 +13941,13 @@
     "title": "Carpe diem",
     "hand": "Horace, 23 av. J.-C.",
     "hook": "Deux mots imprimés sur des tasses et tatoués sur des bras, lus d'ordinaire comme « faisons la fête ». **Horace voulait dire quelque chose de plus calme, et son verbe est celui d'un jardinier.**",
-    "cover": "obj_rose",
+    "cover": "lesson_p_horace",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_rose",
-        "alt": "Dessin d'une rose"
+        "asset": "lesson_p_horace",
+        "alt": "Portrait de Horace",
+        "caption": "Horace · Anton von Werner · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14091,12 +14092,13 @@
     "title": "Le cœur a ses raisons",
     "hand": "Blaise Pascal, 1670",
     "hook": "On la lit sur les faire-part et dans les lettres d'amour. **Pascal ne parlait pas d'amour, et tout le secret de la phrase tient dans un mot employé deux fois.**",
-    "cover": "obj_letter",
+    "cover": "lesson_p_pascal",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_letter",
-        "alt": "Dessin d'une lettre cachetée"
+        "asset": "lesson_p_pascal",
+        "alt": "Portrait de Blaise Pascal",
+        "caption": "Blaise Pascal · CC BY-SA 4.0 · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14623,12 +14625,13 @@
     "title": "La raison du plus fort",
     "hand": "Jean de La Fontaine, 1668",
     "hook": "Une fable pour enfants qui commence par sa morale, et quelle morale. **La Fontaine annonce la fin dès le premier vers, et c'est ce qui la rend glaçante.**",
-    "cover": "obj_openbook",
+    "cover": "lesson_p_la_fontaine",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_openbook",
-        "alt": "Dessin d'un livre ouvert"
+        "asset": "lesson_p_la_fontaine",
+        "alt": "Portrait de Jean de La Fontaine",
+        "caption": "Jean de La Fontaine · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14676,12 +14679,13 @@
     "title": "Va, je ne te hais point",
     "hand": "Pierre Corneille, 1637",
     "hook": "Chimène doit haïr l'homme qui a tué son père. **Elle lui fait la plus belle déclaration d'amour du théâtre français, avec une négation.**",
-    "cover": "obj_rose",
+    "cover": "lesson_p_corneille",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_rose",
-        "alt": "Dessin d'une rose"
+        "asset": "lesson_p_corneille",
+        "alt": "Portrait de Pierre Corneille",
+        "caption": "Pierre Corneille · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14729,12 +14733,13 @@
     "title": "Ce que l'on conçoit bien",
     "hand": "Nicolas Boileau, 1674",
     "hook": "Le conseil d'écriture le plus cité de France tient en deux vers. **Et Boileau l'applique en l'énonçant.**",
-    "cover": "obj_quill",
+    "cover": "lesson_p_boileau",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_quill",
-        "alt": "Dessin d'une plume et d'un encrier"
+        "asset": "lesson_p_boileau",
+        "alt": "Portrait de Nicolas Boileau",
+        "caption": "Nicolas Boileau · Workshop of Hyacinthe Rigaud · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14782,12 +14787,13 @@
     "title": "Manger pour vivre",
     "hand": "Molière, 1668",
     "hook": "Un sage proverbe dans la bouche d'un avare. **Molière fait rire avec une phrase qui se retourne comme un gant.**",
-    "cover": "obj_lorgnette",
+    "cover": "lesson_p_moliere",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_lorgnette",
-        "alt": "Dessin d'une lorgnette"
+        "asset": "lesson_p_moliere",
+        "alt": "Portrait de Molière",
+        "caption": "Molière · loki11 · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14888,12 +14894,13 @@
     "title": "Rien ne se perd",
     "hand": "Antoine Lavoisier, 1789",
     "hook": "Tout le monde la connaît, mais pas sous cette forme. **Lavoisier ne l'a jamais écrite ainsi.**",
-    "cover": "obj_idea",
+    "cover": "lesson_p_lavoisier",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_idea",
-        "alt": "Dessin d'une ampoule"
+        "asset": "lesson_p_lavoisier",
+        "alt": "Portrait de Antoine Lavoisier",
+        "caption": "Antoine Lavoisier · University of Dundee Museum Services, CC BY-SA 4.0 · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14995,12 +15002,13 @@
     "title": "Perdu une bataille",
     "hand": "Charles de Gaulle, 1940",
     "hook": "On croit souvent l'entendre dans l'appel du 18 juin. **Elle n'y est pas : elle a été écrite pour une affiche.**",
-    "cover": "obj_letter",
+    "cover": "lesson_p_de_gaulle",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_letter",
-        "alt": "Dessin d'une lettre cachetée"
+        "asset": "lesson_p_de_gaulle",
+        "alt": "Portrait de Charles de Gaulle",
+        "caption": "Charles de Gaulle · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15102,12 +15110,13 @@
     "title": "L'essentiel est invisible",
     "hand": "Antoine de Saint-Exupéry, 1943",
     "hook": "Un renard donne un secret à un petit garçon venu d'une autre planète. **Le livre français le plus traduit tient en deux phrases.**",
-    "cover": "obj_rose",
+    "cover": "lesson_p_saint_exupery",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_rose",
-        "alt": "Dessin d'une rose"
+        "asset": "lesson_p_saint_exupery",
+        "alt": "Portrait de Antoine de Saint-Exupéry",
+        "caption": "Antoine de Saint-Exupéry · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15155,12 +15164,13 @@
     "title": "Un seul être vous manque",
     "hand": "Alphonse de Lamartine, 1820",
     "hook": "Un vers sur un chagrin d'amour devenu la phrase de tous les deuils. **Lamartine fait tenir le vide du monde en huit mots.**",
-    "cover": "obj_rose",
+    "cover": "lesson_p_lamartine",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_rose",
-        "alt": "Dessin d'une rose"
+        "asset": "lesson_p_lamartine",
+        "alt": "Portrait de Alphonse de Lamartine",
+        "caption": "Alphonse de Lamartine · Henri Decaisne · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15208,12 +15218,13 @@
     "title": "Ces serpents qui sifflent",
     "hand": "Jean Racine, 1667",
     "hook": "Oreste devient fou sur scène. **Racine fait siffler les serpents avec la seule musique des mots.**",
-    "cover": "obj_quill",
+    "cover": "lesson_p_racine",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_quill",
-        "alt": "Dessin d'une plume et d'un encrier"
+        "asset": "lesson_p_racine",
+        "alt": "Portrait de Jean Racine",
+        "caption": "Jean Racine · After Jean-Baptiste Santerre · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15315,12 +15326,13 @@
     "title": "Qu'ils mangent de la brioche",
     "hand": "Attribué à Marie-Antoinette",
     "hook": "La phrase la plus odieuse de la monarchie. **Marie-Antoinette ne l'a très probablement jamais dite.**",
-    "cover": "obj_magnifier",
+    "cover": "lesson_p_marie_antoinette",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_magnifier",
-        "alt": "Dessin d'une loupe"
+        "asset": "lesson_p_marie_antoinette",
+        "alt": "Portrait de Marie-Antoinette",
+        "caption": "Marie-Antoinette · After Élisabeth Louise Vigée Le Brun · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15368,12 +15380,13 @@
     "title": "La liberté de blâmer",
     "hand": "Beaumarchais, 1778",
     "hook": "La devise du *Figaro* vient d'une comédie qui a fait trembler la monarchie. **Un valet y donne une leçon de presse libre.**",
-    "cover": "obj_quill",
+    "cover": "lesson_p_beaumarchais",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_quill",
-        "alt": "Dessin d'une plume et d'un encrier"
+        "asset": "lesson_p_beaumarchais",
+        "alt": "Portrait de Beaumarchais",
+        "caption": "Beaumarchais · JackyM59 · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15421,12 +15434,13 @@
     "title": "Hypocrite lecteur",
     "hand": "Charles Baudelaire, 1857",
     "hook": "Le premier poème d'un recueil interdit attaque celui qui le lit. **Baudelaire finit en vous serrant la main.**",
-    "cover": "obj_book",
+    "cover": "lesson_p_baudelaire",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_book",
-        "alt": "Dessin d'un livre fermé"
+        "asset": "lesson_p_baudelaire",
+        "alt": "Portrait de Charles Baudelaire",
+        "caption": "Charles Baudelaire · Nadar · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15474,12 +15488,13 @@
     "title": "L'État, c'est moi",
     "hand": "Attribué à Louis XIV",
     "hook": "Elle résume si bien la monarchie absolue qu'on l'apprend à l'école. **Aucun texte de l'époque ne la rapporte.**",
-    "cover": "obj_magnifier",
+    "cover": "lesson_p_louis_xiv",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_magnifier",
-        "alt": "Dessin d'une loupe"
+        "asset": "lesson_p_louis_xiv",
+        "alt": "Portrait de Louis XIV",
+        "caption": "Louis XIV · Calvin Kramer, CC BY-SA 3.0 · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15527,12 +15542,13 @@
     "title": "La Garde meurt",
     "hand": "Attribué à Cambronne, 1815",
     "hook": "Le soir de Waterloo, un général aurait répondu par une phrase héroïque. **Ou par un seul mot, beaucoup moins noble.**",
-    "cover": "obj_trophy",
+    "cover": "lesson_p_cambronne",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_trophy",
-        "alt": "Dessin d'une coupe"
+        "asset": "lesson_p_cambronne",
+        "alt": "Portrait de Cambronne",
+        "caption": "Cambronne · Creator:Carrière · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -15580,12 +15596,13 @@
     "title": "Science sans conscience",
     "hand": "François Rabelais, 1532",
     "hook": "Un géant écrit à son fils parti étudier. **Au milieu des blagues de Rabelais, une phrase d'une gravité absolue.**",
-    "cover": "obj_openbook",
+    "cover": "lesson_p_rabelais",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_openbook",
-        "alt": "Dessin d'un livre ouvert"
+        "asset": "lesson_p_rabelais",
+        "alt": "Portrait de François Rabelais",
+        "caption": "François Rabelais · Wikimedia Commons"
       },
       {
         "type": "title",

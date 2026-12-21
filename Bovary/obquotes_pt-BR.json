@@ -4,25 +4,29 @@
    "id": "pessoa",
    "author": "Fernando Pessoa",
    "text": "Minha pátria é a língua portuguesa.",
-   "source": "Livro do Desassossego"
+   "source": "Livro do Desassossego",
+   "portrait": "portrait_pessoa"
   },
   {
    "id": "bilac",
    "author": "Olavo Bilac",
    "text": "Última flor do Lácio, inculta e bela.",
-   "source": "Língua Portuguesa, 1919"
+   "source": "Língua Portuguesa, 1919",
+   "portrait": "portrait_bilac"
   },
   {
    "id": "clarice",
    "author": "Clarice Lispector",
    "text": "Enquanto eu tiver perguntas e não houver resposta continuarei a escrever.",
-   "source": "A Hora da Estrela, 1977"
+   "source": "A Hora da Estrela, 1977",
+   "portrait": "portrait_clarice"
   },
   {
    "id": "caetano",
    "author": "Caetano Veloso",
    "text": "Gosto de sentir a minha língua roçar a língua de Luís de Camões.",
-   "source": "Língua, 1984"
+   "source": "Língua, 1984",
+   "portrait": "portrait_caetano"
   },
   {
    "id": "wittgenstein",

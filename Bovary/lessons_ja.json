@@ -11291,8 +11291,14 @@
   "title": "ゆく河の流れは絶えずして",
   "hand": "鴨長明、1212年",
   "hook": "都を離れ、小さな庵に住んだ男が書いた随筆。**冒頭の一文で、世の無常を言い切ります。**",
-  "cover": "",
+  "cover": "lesson_p_chomei",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_chomei",
+    "alt": "鴨長明の肖像",
+    "caption": "鴨長明 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1212年",
@@ -11379,8 +11385,14 @@
   "title": "春はあけぼの",
   "hand": "清少納言、1000年頃",
   "hook": "宮廷に仕えた女性が書いた随筆の最初の一行。**四季のいちばん美しい時間を、たった五文字で示します。**",
-  "cover": "",
+  "cover": "lesson_p_sei_shonagon",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_sei_shonagon",
+    "alt": "清少納言の肖像",
+    "caption": "清少納言 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1000年頃",
@@ -11423,8 +11435,14 @@
   "title": "和を以て貴しと為す",
   "hand": "聖徳太子、604年",
   "hook": "日本最古の成文法とされる憲法の第一条。**最初に掲げたのは、権力ではなく調和でした。**",
-  "cover": "",
+  "cover": "lesson_p_shotoku",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shotoku",
+    "alt": "聖徳太子の肖像",
+    "caption": "聖徳太子 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 604年",
@@ -11467,8 +11485,14 @@
   "title": "天は人の上に人を造らず",
   "hand": "福沢諭吉、1872年",
   "hook": "明治でいちばん売れた本の書き出し。**ただし、この言葉には続きがあります。**",
-  "cover": "",
+  "cover": "lesson_p_fukuzawa",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_fukuzawa",
+    "alt": "福沢諭吉の肖像",
+    "caption": "福沢諭吉 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1872年",
@@ -11511,8 +11535,14 @@
   "title": "吾輩は猫である",
   "hand": "夏目漱石、1905年",
   "hook": "語り手は、名前のない一匹の猫。**日本の近代小説で、いちばん有名な書き出しです。**",
-  "cover": "",
+  "cover": "lesson_p_soseki",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_soseki",
+    "alt": "夏目漱石の肖像",
+    "caption": "夏目漱石 · Kinnosuke, CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1905年",
@@ -11555,8 +11585,14 @@
   "title": "月が綺麗ですね",
   "hand": "夏目漱石とされる",
   "hook": "「I love you」を漱石はこう訳した、という話。**とても有名ですが、確かな出典は見つかっていません。**",
-  "cover": "",
+  "cover": "lesson_p_soseki",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_soseki",
+    "alt": "夏目漱石の肖像",
+    "caption": "夏目漱石 · Kinnosuke, CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 出典不明",
@@ -11687,8 +11723,14 @@
   "title": "日本を今一度せんたくいたし申候",
   "hand": "坂本龍馬、1863年",
   "hook": "幕末の志士が姉に宛てた手紙。**国の改革を「洗濯」にたとえました。**",
-  "cover": "",
+  "cover": "lesson_p_ryoma",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ryoma",
+    "alt": "坂本龍馬の肖像",
+    "caption": "坂本龍馬 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1863年",
@@ -11732,8 +11774,14 @@
   "title": "人の一生は重荷を負うて遠き道を行くが如し",
   "hand": "徳川家康の遺訓とされる",
   "hook": "江戸幕府を開いた家康の言葉として知られる教え。**ただし、家康自身が書いたものではないと考えられています。**",
-  "cover": "",
+  "cover": "lesson_p_ieyasu",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ieyasu",
+    "alt": "徳川家康の肖像",
+    "caption": "徳川家康 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 出典に疑問",
@@ -11776,8 +11824,14 @@
   "title": "一期一会",
   "hand": "井伊直弼、1858年頃",
   "hook": "茶の湯の心得から生まれた四字熟語。**今日の出会いは、二度と同じ形では訪れない。**",
-  "cover": "",
+  "cover": "lesson_p_ii_naosuke",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ii_naosuke",
+    "alt": "井伊直弼の肖像",
+    "caption": "井伊直弼 · 京狩野家第9代 狩野永岳 (Kanō Eigaku (1790～1867)) · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1858年頃",
@@ -11821,8 +11875,14 @@
   "title": "人は城、人は石垣、人は堀",
   "hand": "武田信玄とされる",
   "hook": "戦国最強と呼ばれた武将の言葉として伝わる歌。**城よりも大切なものは、人だと言います。**",
-  "cover": "",
+  "cover": "lesson_p_shingen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shingen",
+    "alt": "武田信玄の肖像",
+    "caption": "武田信玄 · Utagawa Kuniyoshi · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 伝承",
@@ -11865,8 +11925,14 @@
   "title": "つれづれなるままに",
   "hand": "吉田兼好、1330年頃",
   "hook": "暇を持て余した男が、思いつくままに書いた。**それが日本三大随筆のひとつになりました。**",
-  "cover": "",
+  "cover": "lesson_p_kenko",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kenko",
+    "alt": "吉田兼好の肖像",
+    "caption": "吉田兼好 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1330年頃",
@@ -11909,8 +11975,14 @@
   "title": "恥の多い生涯を送って来ました",
   "hand": "太宰治、1948年",
   "hook": "主人公の手記の、最初の一文。**ここまで率直な告白で始まる小説はめったにありません。**",
-  "cover": "",
+  "cover": "lesson_p_dazai",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_dazai",
+    "alt": "太宰治の肖像",
+    "caption": "太宰治 · Shigeru Tamura · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "名言 · 1948年",

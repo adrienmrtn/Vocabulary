@@ -4,25 +4,29 @@
    "id": "cervantes",
    "author": "Miguel de Cervantes",
    "text": "La pluma es lengua del alma.",
-   "source": "Don Quijote, 1615"
+   "source": "Don Quijote, 1615",
+   "portrait": "portrait_cervantes"
   },
   {
    "id": "nebrija",
    "author": "Antonio de Nebrija",
    "text": "Siempre la lengua fue compañera del imperio.",
-   "source": "Gramática castellana, 1492"
+   "source": "Gramática castellana, 1492",
+   "portrait": "portrait_nebrija"
   },
   {
    "id": "borges",
    "author": "Jorge Luis Borges",
    "text": "Que otros se jacten de las páginas que han escrito; a mí me enorgullecen las que he leído.",
-   "source": "Un lector, 1969"
+   "source": "Un lector, 1969",
+   "portrait": "portrait_borges"
   },
   {
    "id": "garciamarquez",
    "author": "Gabriel García Márquez",
    "text": "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
-   "source": "Vivir para contarla, 2002"
+   "source": "Vivir para contarla, 2002",
+   "portrait": "portrait_garciamarquez"
   },
   {
    "id": "wittgenstein",

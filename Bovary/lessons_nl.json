@@ -10567,12 +10567,13 @@
   "title": "De innerlijke goedheid van de mens",
   "hand": "Anne Frank, 1944",
   "hook": "Een meisje van vijftien zit al twee jaar ondergedoken. **Drie weken voor haar arrestatie schrijft ze dat ze nog in de mens gelooft.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_anne_frank",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "Tekening van een verzegelde brief"
+    "asset": "lesson_p_anne_frank",
+    "alt": "Portret van Anne Frank",
+    "caption": "Anne Frank · Photo Collection Anne Frank House · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10779,12 +10780,13 @@
   "title": "In het land der blinden",
   "hand": "Desiderius Erasmus, 16de eeuw",
   "hook": "Een Rotterdamse geleerde verzamelt duizenden spreekwoorden uit de oudheid. **Eén ervan zeggen we nog elke dag.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_erasmus",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Tekening van een lorgnet"
+    "asset": "lesson_p_erasmus",
+    "alt": "Portret van Desiderius Erasmus",
+    "caption": "Desiderius Erasmus · Hans Holbein the Younger · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10832,12 +10834,13 @@
   "title": "O Kerstnacht, schooner dan de daegen",
   "hand": "Joost van den Vondel, 1637",
   "hook": "Een toneelstuk over de val van Amsterdam werd elk jaar op nieuwjaar gespeeld. **Driehonderd jaar lang.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_vondel",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Tekening van een vlam"
+    "asset": "lesson_p_vondel",
+    "alt": "Portret van Joost van den Vondel",
+    "caption": "Joost van den Vondel · Philips Koninck · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10991,12 +10994,13 @@
   "title": "Niet lachen, niet huilen, maar begrijpen",
   "hand": "Baruch Spinoza, 1677",
   "hook": "Een lenzenslijper uit Den Haag beschrijft hoe hij naar mensen kijkt. **Zonder oordeel, als een wiskundige.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_spinoza",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Tekening van een veer en inktpot"
+    "asset": "lesson_p_spinoza",
+    "alt": "Portret van Baruch Spinoza",
+    "caption": "Baruch Spinoza · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11097,12 +11101,13 @@
   "title": "Een nieuwe lente en een nieuw geluid",
   "hand": "Herman Gorter, 1889",
   "hook": "Een jonge dichter begint een lang gedicht met een manifest. **De Nederlandse poëzie klinkt daarna anders.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_gorter",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Tekening van een roos"
+    "asset": "lesson_p_gorter",
+    "alt": "Portret van Herman Gorter",
+    "caption": "Herman Gorter · Rijksmuseum · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11150,12 +11155,13 @@
   "title": "Ik ben een God in 't diepst van mijn gedachten",
   "hand": "Willem Kloos, jaren 1880",
   "hook": "Een dichter noemt zichzelf een God. **Het werd de leuze van een hele generatie, en een beetje haar karikatuur.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_kloos",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Tekening van een vlam"
+    "asset": "lesson_p_kloos",
+    "alt": "Portret van Willem Kloos",
+    "caption": "Willem Kloos · Willem Witsen · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11203,12 +11209,13 @@
   "title": "Die voelt diep, die voelt teeder",
   "hand": "Vincent van Gogh, 1882",
   "hook": "Een schilder die nog bijna niets verkocht heeft, schrijft zijn broer wat hij wil bereiken. **Niet roem: gevoel.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_van_gogh",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "Tekening van een verzegelde brief"
+    "asset": "lesson_p_van_gogh",
+    "alt": "Portret van Vincent van Gogh",
+    "caption": "Vincent van Gogh · Vincent van Gogh · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11310,12 +11317,13 @@
   "title": "Ik denk, dus ik ben",
   "hand": "René Descartes, 1637",
   "hook": "De beroemdste zin van de Franse filosofie verscheen in Leiden. **Descartes woonde twintig jaar in de Republiek.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_descartes",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Tekening van een gloeilamp"
+    "asset": "lesson_p_descartes",
+    "alt": "Portret van René Descartes",
+    "caption": "René Descartes · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11417,12 +11425,13 @@
   "title": "O krinklende winklende waterding",
   "hand": "Guido Gezelle, 1857",
   "hook": "Een Vlaamse priester ziet een waterkever over een vijver schrijven. **Zijn gedicht klinkt zoals het beestje beweegt.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_gezelle",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Tekening van een veer en inktpot"
+    "asset": "lesson_p_gezelle",
+    "alt": "Portret van Guido Gezelle",
+    "caption": "Guido Gezelle · Wikimedia Commons"
    },
    {
     "type": "title",

@@ -10775,12 +10775,13 @@
   "title": "En un lugar de la Mancha",
   "hand": "Miguel de Cervantes, 1605",
   "hook": "La primera frase de la novela más famosa en español empieza negándose a decir algo. **Cervantes se burla de los libros de caballerías desde la primera línea.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_cervantes",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "Dibujo de un libro abierto"
+    "asset": "lesson_p_cervantes",
+    "alt": "Retrato de Miguel de Cervantes",
+    "caption": "Miguel de Cervantes · Attributed to Juan de Jáuregui · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10828,12 +10829,13 @@
   "title": "La vida es sueño",
   "hand": "Pedro Calderón de la Barca, 1635",
   "hook": "Un príncipe encerrado desde su nacimiento despierta un día en un palacio. **Calderón convierte su desconcierto en la pregunta de todo el Barroco.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_calderon",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Dibujo de una bombilla"
+    "asset": "lesson_p_calderon",
+    "alt": "Retrato de Pedro Calderón de la Barca",
+    "caption": "Pedro Calderón de la Barca · CarlosVdeHabsburgo, CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10881,12 +10883,13 @@
   "title": "Caminante, no hay camino",
   "hand": "Antonio Machado, 1912",
   "hook": "Un poema breve en medio de un libro sobre Castilla. **Machado dice que el camino no existe antes de andarlo.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_machado",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "Dibujo de un libro abierto"
+    "asset": "lesson_p_machado",
+    "alt": "Retrato de Antonio Machado",
+    "caption": "Antonio Machado · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10934,12 +10937,13 @@
   "title": "Los versos más tristes",
   "hand": "Pablo Neruda, 1924",
   "hook": "Un chileno de diecinueve años publica un libro de amor que venderá millones. **Su verso más citado anuncia lo que va a hacer, y lo hace.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_neruda",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Dibujo de una rosa"
+    "asset": "lesson_p_neruda",
+    "alt": "Retrato de Pablo Neruda",
+    "caption": "Pablo Neruda · Revista argentina Siete días ilustrados · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11041,12 +11045,13 @@
   "title": "Conocer el hielo",
   "hand": "Gabriel García Márquez, 1967",
   "hook": "Una sola frase contiene el futuro, el presente y el pasado de una familia. **García Márquez empieza su novela con un fusilamiento y un bloque de hielo.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_garcia_marquez",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "Dibujo de un libro cerrado"
+    "asset": "lesson_p_garcia_marquez",
+    "alt": "Retrato de Gabriel García Márquez",
+    "caption": "Gabriel García Márquez · Gorup de Besanez, CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11094,12 +11099,13 @@
   "title": "Érase un hombre a una nariz pegado",
   "hand": "Francisco de Quevedo, siglo XVII",
   "hook": "El soneto más cruel del Siglo de Oro. **Quevedo no describe a un hombre con nariz, sino a una nariz con hombre.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_quevedo",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Dibujo de unos impertinentes"
+    "asset": "lesson_p_quevedo",
+    "alt": "Retrato de Francisco de Quevedo",
+    "caption": "Francisco de Quevedo · Juan van der Hamen · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11147,12 +11153,13 @@
   "title": "Poesía eres tú",
   "hand": "Gustavo Adolfo Bécquer, 1871",
   "hook": "Una pregunta difícil, una respuesta de tres palabras. **La rima más breve de Bécquer es también la más recitada.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_becquer",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Dibujo de una rosa"
+    "asset": "lesson_p_becquer",
+    "alt": "Retrato de Gustavo Adolfo Bécquer",
+    "caption": "Gustavo Adolfo Bécquer · Valeriano Bécquer · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11200,12 +11207,13 @@
   "title": "Yo soy yo y mi circunstancia",
   "hand": "José Ortega y Gasset, 1914",
   "hook": "Un filósofo de treinta años escribe una frase que todo estudiante español ha oído. **Casi siempre se cita solo la mitad.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_ortega",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Dibujo de una bombilla"
+    "asset": "lesson_p_ortega",
+    "alt": "Retrato de José Ortega y Gasset",
+    "caption": "José Ortega y Gasset · SAS Scandinavian Airlines · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11306,12 +11314,13 @@
   "title": "Ladran, Sancho",
   "hand": "Atribuida a Cervantes",
   "hook": "Todo el mundo la pone en boca de don Quijote. **No aparece en ninguna página del Quijote.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_cervantes",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Dibujo de una lupa"
+    "asset": "lesson_p_cervantes",
+    "alt": "Retrato de Miguel de Cervantes",
+    "caption": "Miguel de Cervantes · Attributed to Juan de Jáuregui · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11359,12 +11368,13 @@
   "title": "¡No pasarán!",
   "hand": "Dolores Ibárruri, 1936",
   "hook": "Dos palabras que se convirtieron en el grito de Madrid. **Vinieron de una batalla francesa veinte años antes.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_ibarruri",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "Dibujo de un bocadillo de diálogo"
+    "asset": "lesson_p_ibarruri",
+    "alt": "Retrato de Dolores Ibárruri",
+    "caption": "Dolores Ibárruri · Agence de presse Meurisse · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11466,12 +11476,13 @@
   "title": "El Paraíso, una biblioteca",
   "hand": "Jorge Luis Borges, 1960",
   "hook": "Un hombre que amaba los libros es nombrado director de la Biblioteca Nacional justo cuando se queda ciego. **Borges lo cuenta en un poema sin una queja.**",
-  "cover": "obj_books",
+  "cover": "lesson_p_borges",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_books",
-    "alt": "Dibujo de una pila de libros"
+    "asset": "lesson_p_borges",
+    "alt": "Retrato de Jorge Luis Borges",
+    "caption": "Jorge Luis Borges · Annemarie Heinrich (1912-2005) · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11519,12 +11530,13 @@
   "title": "Verde que te quiero verde",
   "hand": "Federico García Lorca, 1928",
   "hook": "Un color repetido hasta convertirse en hechizo. **Nadie sabe del todo qué significa, y por eso no se olvida.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_lorca",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Dibujo de una rosa"
+    "asset": "lesson_p_lorca",
+    "alt": "Retrato de Federico García Lorca",
+    "caption": "Federico García Lorca · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11572,12 +11584,13 @@
   "title": "Hombres necios",
   "hand": "Sor Juana Inés de la Cruz, hacia 1689",
   "hook": "Una monja mexicana del siglo XVII acusa a los hombres de hipocresía. **Lo hace en redondillas que hoy recitan los escolares.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_sor_juana",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Dibujo de una pluma y un tintero"
+    "asset": "lesson_p_sor_juana",
+    "alt": "Retrato de Sor Juana Inés de la Cruz",
+    "caption": "Sor Juana Inés de la Cruz · OliAzor, CC BY 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11625,12 +11638,13 @@
   "title": "Juventud, divino tesoro",
   "hand": "Rubén Darío, 1905",
   "hook": "Un poeta nicaragüense mira atrás a los treinta y ocho años. **Su verso sobre la juventud es una despedida.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_dario",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Dibujo de una llama"
+    "asset": "lesson_p_dario",
+    "alt": "Retrato de Rubén Darío",
+    "caption": "Rubén Darío · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11678,12 +11692,13 @@
   "title": "Muero porque no muero",
   "hand": "Santa Teresa de Jesús, siglo XVI",
   "hook": "Una monja de Ávila describe su amor por Dios con una contradicción imposible. **Y la contradicción es exacta.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_teresa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Dibujo de una llama"
+    "asset": "lesson_p_teresa",
+    "alt": "Retrato de Santa Teresa de Jesús",
+    "caption": "Santa Teresa de Jesús · François Gérard · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11731,12 +11746,13 @@
   "title": "Lo bueno, si breve",
   "hand": "Baltasar Gracián, 1647",
   "hook": "Un jesuita escribe un manual para sobrevivir en la corte. **Su consejo más citado se aplica a sí mismo.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_gracian",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Dibujo de una pluma y un tintero"
+    "asset": "lesson_p_gracian",
+    "alt": "Retrato de Baltasar Gracián",
+    "caption": "Baltasar Gracián · Wikimedia Commons"
    },
    {
     "type": "title",

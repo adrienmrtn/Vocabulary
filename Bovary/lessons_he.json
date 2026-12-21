@@ -10861,8 +10861,14 @@
   "title": "אם תרצו, אין זו אגדה",
   "hand": "בנימין זאב הרצל, 1902",
   "hook": "עיתונאי וינאי כותב רומן אוטופי על מדינה שעדיין לא קיימת. **המוטו שלו הפך לסיסמה של תנועה שלמה.**",
-  "cover": "",
+  "cover": "lesson_p_herzl",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_herzl",
+    "alt": "דיוקן: בנימין זאב הרצל",
+    "caption": "בנימין זאב הרצל · Carl Pietzner · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1902",
@@ -11038,8 +11044,14 @@
   "title": "הכניסיני תחת כנפך",
   "hand": "חיים נחמן ביאליק, 1905",
   "hook": "משורר לאומי כותב שיר אהבה שקט. **השיר הפך לאחד השירים האהובים ביותר בעברית.**",
-  "cover": "",
+  "cover": "lesson_p_bialik",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_bialik",
+    "alt": "דיוקן: חיים נחמן ביאליק",
+    "caption": "חיים נחמן ביאליק · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1905",
@@ -11082,8 +11094,14 @@
   "title": "ואולי לא היו הדברים מעולם",
   "hand": "רחל המשוררת, 1927",
   "hook": "משוררת חולה, רחוקה מהכנרת, נזכרת בימי הנעורים. **ושואלת אם הם היו באמת.**",
-  "cover": "",
+  "cover": "lesson_p_rachel_poet",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_rachel_poet",
+    "alt": "דיוקן: רחל המשוררת",
+    "caption": "רחל המשוררת · deror_avi · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1927",
@@ -11126,8 +11144,14 @@
   "title": "ירושלים של זהב",
   "hand": "נעמי שמר, 1967",
   "hook": "שיר שנכתב לפסטיבל, שלושה שבועות לפני מלחמה. **ואחריה הפך להמנון בלתי רשמי.**",
-  "cover": "",
+  "cover": "lesson_p_naomi_shemer",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_naomi_shemer",
+    "alt": "דיוקן: נעמי שמר",
+    "caption": "נעמי שמר · Yaakov Saar, CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1967",
@@ -11214,8 +11238,14 @@
   "title": "טוב למות בעד ארצנו",
   "hand": "יוסף טרומפלדור, 1920",
   "hook": "משפט שכל ילד בישראל לומד. **אבל ההיסטוריונים לא בטוחים שהוא נאמר כך.**",
-  "cover": "",
+  "cover": "lesson_p_trumpeldor",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_trumpeldor",
+    "alt": "דיוקן: יוסף טרומפלדור",
+    "caption": "יוסף טרומפלדור · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1920",
@@ -11258,8 +11288,14 @@
   "title": "מי שאינו מאמין בניסים",
   "hand": "דוד בן־גוריון",
   "hook": "ראש הממשלה הראשון של ישראל. **משפט אחד, אירוני וחכם, שמיוחס לו.**",
-  "cover": "",
+  "cover": "lesson_p_ben_gurion",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ben_gurion",
+    "alt": "דיוקן: דוד בן־גוריון",
+    "caption": "דוד בן־גוריון · Fritz Cohen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · מיוחס",
@@ -11523,8 +11559,14 @@
   "title": "מגש הכסף",
   "hand": "נתן אלתרמן, 1947",
   "hook": "שיר שנכתב בימי מלחמה, על נער ונערה. **הם המגש שעליו הוגשה המדינה.**",
-  "cover": "",
+  "cover": "lesson_p_alterman",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_alterman",
+    "alt": "דיוקן: נתן אלתרמן",
+    "caption": "נתן אלתרמן · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1947",
@@ -11567,8 +11609,14 @@
   "title": "אין לי ארץ אחרת",
   "hand": "אהוד מנור, 1982",
   "hook": "שיר שנכתב אחרי מות אח במלחמה. **שלוש מילים שכל ישראלי מכיר.**",
-  "cover": "",
+  "cover": "lesson_p_manor",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_manor",
+    "alt": "דיוקן: אהוד מנור",
+    "caption": "אהוד מנור · Nachoom Assis, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ציטוט מפורסם · 1982",

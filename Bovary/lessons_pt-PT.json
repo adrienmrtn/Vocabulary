@@ -10793,12 +10793,13 @@
   "title": "Navegar é preciso",
   "hand": "Fernando Pessoa, a partir de Pompeu",
   "hook": "Muitos julgam que é de Pessoa. **A frase tem mais de dois mil anos e foi dita por um general romano.**",
-  "cover": "obj_trophy",
+  "cover": "lesson_p_pessoa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_trophy",
-    "alt": "Desenho de uma taça"
+    "asset": "lesson_p_pessoa",
+    "alt": "Retrato de Fernando Pessoa",
+    "caption": "Fernando Pessoa · S.A. e Maria José de Lencastre · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10846,12 +10847,13 @@
   "title": "Não sou nada",
   "hand": "Álvaro de Campos (Fernando Pessoa), 1928",
   "hook": "Um homem à janela olha para a tabacaria do outro lado da rua. **Começa por dizer que não é nada, e acaba por conter o mundo.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_pessoa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Desenho de uma luneta"
+    "asset": "lesson_p_pessoa",
+    "alt": "Retrato de Fernando Pessoa",
+    "caption": "Fernando Pessoa · S.A. e Maria José de Lencastre · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10899,12 +10901,13 @@
   "title": "Ó mar salgado",
   "hand": "Fernando Pessoa, 1934",
   "hook": "O único livro de poesia que Pessoa publicou em português em vida. **O mar português é feito de lágrimas.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_pessoa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Desenho de uma chama"
+    "asset": "lesson_p_pessoa",
+    "alt": "Retrato de Fernando Pessoa",
+    "caption": "Fernando Pessoa · S.A. e Maria José de Lencastre · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10952,12 +10955,13 @@
   "title": "O poeta é um fingidor",
   "hand": "Fernando Pessoa, 1932",
   "hook": "Um poeta com dezenas de nomes explica o seu ofício. **Finge até a dor que sente de verdade.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_pessoa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Desenho de uma pena e um tinteiro"
+    "asset": "lesson_p_pessoa",
+    "alt": "Retrato de Fernando Pessoa",
+    "caption": "Fernando Pessoa · S.A. e Maria José de Lencastre · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11058,12 +11062,13 @@
   "title": "O manto diáfano da fantasia",
   "hand": "Eça de Queirós, 1887",
   "hook": "Um romance cheio de hipocrisia abre com uma frase sobre a verdade. **Eça avisa o leitor de que vai mentir lindamente.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_eca",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "Desenho de um livro fechado"
+    "asset": "lesson_p_eca",
+    "alt": "Retrato de Eça de Queirós",
+    "caption": "Eça de Queirós · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11377,12 +11382,13 @@
   "title": "Morra o Dantas, morra! Pim!",
   "hand": "José de Almada Negreiros, 1915",
   "hook": "Um jovem de vinte e dois anos ataca o escritor mais respeitado de Lisboa. **Com um manifesto cheio de insultos e onomatopeias.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_almada",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Desenho de uma chama"
+    "asset": "lesson_p_almada",
+    "alt": "Retrato de José de Almada Negreiros",
+    "caption": "José de Almada Negreiros · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11430,12 +11436,13 @@
   "title": "Os políticos e as fraldas",
   "hand": "Atribuída a Eça de Queirós",
   "hook": "Circula nas redes sociais com a assinatura de Eça. **Não aparece em nenhuma das suas obras.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_eca",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Desenho de uma lupa"
+    "asset": "lesson_p_eca",
+    "alt": "Retrato de Eça de Queirós",
+    "caption": "Eça de Queirós · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11483,12 +11490,13 @@
   "title": "O essencial é invisível aos olhos",
   "hand": "Antoine de Saint-Exupéry, 1943",
   "hook": "Uma raposa dá um segredo a um principezinho vindo de outro planeta. **O livro francês mais traduzido cabe nestas duas frases.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_saint_exupery",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Desenho de uma rosa"
+    "asset": "lesson_p_saint_exupery",
+    "alt": "Retrato de Antoine de Saint-Exupéry",
+    "caption": "Antoine de Saint-Exupéry · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11589,12 +11597,13 @@
   "title": "Magro, de olhos azuis",
   "hand": "Manuel Maria Barbosa du Bocage, século XVIII",
   "hook": "O poeta mais boémio de Lisboa faz o seu próprio retrato. **E não se poupa nada.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_bocage",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Desenho de uma luneta"
+    "asset": "lesson_p_bocage",
+    "alt": "Retrato de Manuel Maria Barbosa du Bocage",
+    "caption": "Manuel Maria Barbosa du Bocage · Joseolgon, CC BY-SA 3.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11642,12 +11651,13 @@
   "title": "Não vou por aí!",
   "hand": "José Régio, 1926",
   "hook": "Todos lhe dizem para onde ir. **O poeta responde com uma recusa que se tornou um hino da teimosia.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_regio",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "Desenho de um livro aberto"
+    "asset": "lesson_p_regio",
+    "alt": "Retrato de José Régio",
+    "caption": "José Régio · Wikimedia Commons"
    },
    {
     "type": "title",

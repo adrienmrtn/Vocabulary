@@ -11008,12 +11008,13 @@
   "title": "Nel mezzo del cammin",
   "hand": "Dante Alighieri, inizio Trecento",
   "hook": "Il primo verso del poema più importante della lingua italiana parla di un'età precisa. **E dice «nostra», non «mia».**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_dante",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "Disegno di un libro aperto"
+    "asset": "lesson_p_dante",
+    "alt": "Ritratto di Dante Alighieri",
+    "caption": "Dante Alighieri · After Sandro Botticelli · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11061,12 +11062,13 @@
   "title": "Lasciate ogne speranza",
   "hand": "Dante Alighieri, inizio Trecento",
   "hook": "Una scritta incisa sopra una porta. **È la porta a parlare, in prima persona.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_dante",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Disegno di una fiamma"
+    "asset": "lesson_p_dante",
+    "alt": "Ritratto di Dante Alighieri",
+    "caption": "Dante Alighieri · After Sandro Botticelli · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11114,12 +11116,13 @@
   "title": "Fatti non foste a viver come bruti",
   "hand": "Dante Alighieri, inizio Trecento",
   "hook": "Ulisse convince i compagni a varcare i confini del mondo. **Bastano tre versi, e Dante lo mette all'Inferno per questo.**",
-  "cover": "obj_trophy",
+  "cover": "lesson_p_dante",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_trophy",
-    "alt": "Disegno di una coppa"
+    "asset": "lesson_p_dante",
+    "alt": "Ritratto di Dante Alighieri",
+    "caption": "Dante Alighieri · After Sandro Botticelli · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11167,12 +11170,13 @@
   "title": "Il fine giustifica i mezzi",
   "hand": "Attribuita a Niccolò Machiavelli",
   "hook": "È la frase più «machiavellica» che esista. **Machiavelli non l'ha mai scritta.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_machiavelli",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Disegno di una lente d'ingrandimento"
+    "asset": "lesson_p_machiavelli",
+    "alt": "Ritratto di Niccolò Machiavelli",
+    "caption": "Niccolò Machiavelli · Santi di Tito · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11220,12 +11224,13 @@
   "title": "Quel ramo del lago di Como",
   "hand": "Alessandro Manzoni, 1840",
   "hook": "L'incipit che ogni studente italiano conosce è una lunga carrellata di montagne. **Manzoni lo riscrisse per farlo suonare fiorentino.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_manzoni",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "Disegno di un libro aperto"
+    "asset": "lesson_p_manzoni",
+    "alt": "Ritratto di Alessandro Manzoni",
+    "caption": "Alessandro Manzoni · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11273,12 +11278,13 @@
   "title": "Carneade! Chi era costui?",
   "hand": "Alessandro Manzoni, 1840",
   "hook": "Un curato pauroso legge un libro e si imbatte in un nome sconosciuto. **Da allora, in italiano, uno sconosciuto si chiama così.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_manzoni",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Disegno di un occhialino"
+    "asset": "lesson_p_manzoni",
+    "alt": "Ritratto di Alessandro Manzoni",
+    "caption": "Alessandro Manzoni · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11326,12 +11332,13 @@
   "title": "Il naufragar m'è dolce",
   "hand": "Giacomo Leopardi, 1819",
   "hook": "Una siepe blocca la vista a un ragazzo di ventun anni. **E proprio per questo lui vede l'infinito.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_leopardi",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Disegno di una lampadina"
+    "asset": "lesson_p_leopardi",
+    "alt": "Ritratto di Giacomo Leopardi",
+    "caption": "Giacomo Leopardi · it:User:Twice25. · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11432,12 +11439,13 @@
   "title": "Eppur si muove",
   "hand": "Attribuita a Galileo Galilei",
   "hook": "Galileo si alza dopo aver abiurato e mormora la verità. **Bellissimo, ma nessuno l'ha sentito.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_galileo",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Disegno di una lente d'ingrandimento"
+    "asset": "lesson_p_galileo",
+    "alt": "Ritratto di Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11539,12 +11547,13 @@
   "title": "M'illumino d'immenso",
   "hand": "Giuseppe Ungaretti, 1917",
   "hook": "Una poesia di due versi e quattro parole. **Scritta da un soldato in trincea.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_ungaretti",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Disegno di una lampadina"
+    "asset": "lesson_p_ungaretti",
+    "alt": "Ritratto di Giuseppe Ungaretti",
+    "caption": "Giuseppe Ungaretti · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11645,12 +11654,13 @@
   "title": "Quant'è bella giovinezza",
   "hand": "Lorenzo de' Medici, 1490 circa",
   "hook": "Il signore di Firenze scrive una canzone per il carnevale. **Dietro la festa, la paura del domani.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_lorenzo_medici",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Disegno di una rosa"
+    "asset": "lesson_p_lorenzo_medici",
+    "alt": "Ritratto di Lorenzo de' Medici",
+    "caption": "Lorenzo de' Medici · Giorgio Vasari · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11698,12 +11708,13 @@
   "title": "Fatta l'Italia, bisogna fare gli italiani",
   "hand": "Attribuita a Massimo d'Azeglio",
   "hook": "La frase più citata sull'unità d'Italia. **Nella forma che conosciamo, nessuno l'ha scritta.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_azeglio",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Disegno di una lente d'ingrandimento"
+    "asset": "lesson_p_azeglio",
+    "alt": "Ritratto di Massimo d'Azeglio",
+    "caption": "Massimo d'Azeglio · Francesco Gonin · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11805,12 +11816,13 @@
   "title": "Pessimismo dell'intelligenza",
   "hand": "Antonio Gramsci, 1929",
   "hook": "Un uomo in carcere scrive a suo fratello come restare in piedi. **La formula non era sua, e lui lo sapeva.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_gramsci",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "Disegno di una lettera sigillata"
+    "asset": "lesson_p_gramsci",
+    "alt": "Ritratto di Antonio Gramsci",
+    "caption": "Antonio Gramsci · CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11858,12 +11870,13 @@
   "title": "L'inferno dei viventi",
   "hand": "Italo Calvino, 1972",
   "hook": "Marco Polo racconta città immaginarie all'imperatore dei Tartari. **Alla fine del libro, gli dà un consiglio per vivere in quella vera.**",
-  "cover": "obj_books",
+  "cover": "lesson_p_calvino",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_books",
-    "alt": "Disegno di una pila di libri"
+    "asset": "lesson_p_calvino",
+    "alt": "Ritratto di Italo Calvino",
+    "caption": "Italo Calvino · Johan Brun, CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11911,12 +11924,13 @@
   "title": "Considerate se questo è un uomo",
   "hand": "Primo Levi, 1947",
   "hook": "Un sopravvissuto di Auschwitz apre il suo libro con una poesia. **Non chiede di piangere, ordina di ricordare.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_primo_levi",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "Disegno di un libro chiuso"
+    "asset": "lesson_p_primo_levi",
+    "alt": "Ritratto di Primo Levi",
+    "caption": "Primo Levi · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12018,12 +12032,13 @@
   "title": "Non chiederci la parola",
   "hand": "Eugenio Montale, 1925",
   "hook": "Il fascismo è al potere e i poeti dovrebbero cantare certezze. **Montale risponde che può dire solo ciò che non è.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_montale",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Disegno di una penna d'oca e un calamaio"
+    "asset": "lesson_p_montale",
+    "alt": "Ritratto di Eugenio Montale",
+    "caption": "Eugenio Montale · Kaj Hagman. · Wikimedia Commons"
    },
    {
     "type": "title",

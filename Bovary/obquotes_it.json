@@ -4,13 +4,15 @@
    "id": "dante",
    "author": "Dante Alighieri",
    "text": "Fatti non foste a viver come bruti, ma per seguir virtute e canoscenza.",
-   "source": "Inferno, XXVI"
+   "source": "Inferno, XXVI",
+   "portrait": "portrait_dante"
   },
   {
    "id": "calvino",
    "author": "Italo Calvino",
    "text": "Un classico è un libro che non ha mai finito di dire quel che ha da dire.",
-   "source": "Perché leggere i classici, 1981"
+   "source": "Perché leggere i classici, 1981",
+   "portrait": "portrait_calvino"
   },
   {
    "id": "rodari",

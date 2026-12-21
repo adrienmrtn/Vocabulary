@@ -10409,8 +10409,14 @@
   "title": "O lijepa, o draga, o slatka slobodo",
   "hand": "Ivan Gundulić, 1628",
   "hook": "Pastirska igra za dubrovačku pozornicu. **Njezina himna slobodi postala je geslo grada.**",
-  "cover": "",
+  "cover": "lesson_p_gundulic",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_gundulic",
+    "alt": "Portret: Ivan Gundulić",
+    "caption": "Ivan Gundulić · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1628",
@@ -10497,8 +10503,14 @@
   "title": "Još Hrvatska ni propala",
   "hand": "Ljudevit Gaj, 1833",
   "hook": "Pjesma koja je probudila narod. **Napisao ju je reformator pravopisa.**",
-  "cover": "",
+  "cover": "lesson_p_gaj",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_gaj",
+    "alt": "Portret: Ljudevit Gaj",
+    "caption": "Ljudevit Gaj · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1833",
@@ -10541,8 +10553,14 @@
   "title": "Budućnost je moja",
   "hand": "Pripisano Nikoli Tesli",
   "hook": "Izumitelj izmjenične struje umro je siromašan. **Navodno je znao da će ga povijest opravdati.**",
-  "cover": "",
+  "cover": "lesson_p_tesla",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_tesla",
+    "alt": "Portret: Nikola Tesla",
+    "caption": "Nikola Tesla · After Napoleon Sarony · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · PRIPISANO",
@@ -10586,8 +10604,14 @@
   "title": "Ne srljajte kao guske u maglu",
   "hand": "Stjepan Radić, 1918",
   "hook": "Seljački vođa upozorava zastupnike. **Njegova slika postala je dio hrvatskog jezika.**",
-  "cover": "",
+  "cover": "lesson_p_radic",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_radic",
+    "alt": "Portret: Stjepan Radić",
+    "caption": "Stjepan Radić · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1918",
@@ -10674,8 +10698,14 @@
   "title": "Sloboda se ne prodaje za sve zlato",
   "hand": "Dubrovnik, tvrđava Lovrijenac",
   "hook": "Natpis iznad ulaza u tvrđavu. **Dubrovačka Republika u jednoj latinskoj rečenici.**",
-  "cover": "",
+  "cover": "lesson_p_dubrovnik",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_dubrovnik",
+    "alt": "Dubrovnik",
+    "caption": "Dubrovnik · Anna Kovalchuk, CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · DUBROVNIK",
@@ -10820,8 +10850,14 @@
   "title": "Mislim, dakle jesam",
   "hand": "René Descartes, 1637.",
   "hook": "Francuski filozof sumnja u sve. **Na kraju nađe jedno u što ne može sumnjati.**",
-  "cover": "",
+  "cover": "lesson_p_descartes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_descartes",
+    "alt": "Portret: René Descartes",
+    "caption": "René Descartes · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1637.",
@@ -10916,8 +10952,14 @@
   "title": "Heureka!",
   "hand": "Arhimed, 3. st. pr. Kr.",
   "hook": "Matematičar u kadi istrči gol na ulicu. **Nešto je otkrio.**",
-  "cover": "",
+  "cover": "lesson_p_archimedes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_archimedes",
+    "alt": "Portret: Arhimed",
+    "caption": "Arhimed · Domenico Fetti · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 3. ST. PR. KR.",
@@ -11012,8 +11054,14 @@
   "title": "A ipak se okreće",
   "hand": "Pripisano Galileu Galileiju, 1633.",
   "hook": "Astronom mora zanijekati da Zemlja kruži oko Sunca. **Zatim navodno promrmlja četiri riječi.**",
-  "cover": "",
+  "cover": "lesson_p_galileo",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_galileo",
+    "alt": "Portret: Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · PRIPISANO",
@@ -11159,8 +11207,14 @@
   "title": "Sve teče",
   "hand": "Heraklit, oko 500. pr. Kr.",
   "hook": "Filozof iz Efeza pisao je tako mračno da su ga zvali „Mračni“. **Ostale su dvije riječi.**",
-  "cover": "",
+  "cover": "lesson_p_heraclitus",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_heraclitus",
+    "alt": "Portret: Heraklit",
+    "caption": "Heraklit · Johannes Moreelse · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · OKO 500. PR. KR.",
@@ -11204,8 +11258,14 @@
   "title": "Ne za školu, nego za život",
   "hand": "Seneka, 1. st.",
   "hook": "Slavno školsko geslo. **Seneka je zapravo napisao upravo suprotno.**",
-  "cover": "",
+  "cover": "lesson_p_seneca",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_seneca",
+    "alt": "Portret: Seneka",
+    "caption": "Seneka · Massimo Finizio, CC BY-SA 2.0 it · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1. STOLJEĆE",
@@ -11300,8 +11360,14 @@
   "title": "Ich bin ein Berliner",
   "hand": "John F. Kennedy, 1963.",
   "hook": "Američki predsjednik ispred zida. **Četiri njemačke riječi koje je vježbao u autu.**",
-  "cover": "",
+  "cover": "lesson_p_kennedy",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kennedy",
+    "alt": "Portret: John F. Kennedy",
+    "caption": "John F. Kennedy · Aaron Shikler · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1963.",

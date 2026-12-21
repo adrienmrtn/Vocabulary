@@ -18,19 +18,22 @@
    "id": "boileau",
    "author": "Nicolas Boileau",
    "text": "Ce que l'on conçoit bien s'énonce clairement, et les mots pour le dire arrivent aisément.",
-   "source": "L'Art poétique, 1674"
+   "source": "L'Art poétique, 1674",
+   "portrait": "portrait_boileau"
   },
   {
    "id": "hugo",
    "author": "Victor Hugo",
    "text": "Car le mot, qu'on le sache, est un être vivant.",
-   "source": "Les Contemplations, 1856"
+   "source": "Les Contemplations, 1856",
+   "portrait": "portrait_hugo"
   },
   {
    "id": "rivarol",
    "author": "Antoine de Rivarol",
    "text": "Ce qui n'est pas clair n'est pas français.",
-   "source": "Discours sur l'universalité de la langue française, 1784"
+   "source": "Discours sur l'universalité de la langue française, 1784",
+   "portrait": "portrait_rivarol"
   }
  ],
  "quotations": [

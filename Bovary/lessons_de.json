@@ -11417,12 +11417,13 @@
   "title": "Ich bin ein Berliner",
   "hand": "John F. Kennedy, 1963",
   "hook": "Vier deutsche Wörter eines amerikanischen Präsidenten. **Und ein Mythos über einen Pfannkuchen, der einfach nicht sterben will.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_kennedy",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "Zeichnung einer Sprechblase"
+    "asset": "lesson_p_kennedy",
+    "alt": "Porträt: John F. Kennedy",
+    "caption": "John F. Kennedy · Aaron Shikler · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11632,12 +11633,13 @@
   "title": "Erst kommt das Fressen",
   "hand": "Bertolt Brecht, 1928",
   "hook": "Ein Song in einer Oper für Bettler. **Brecht sagt den Bürgern im Theater ins Gesicht, was ihre Moral wert ist.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_brecht",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Zeichnung einer Lorgnette"
+    "asset": "lesson_p_brecht",
+    "alt": "Porträt: Bertolt Brecht",
+    "caption": "Bertolt Brecht · Kolbe, Jörg, CC BY-SA 3.0 de · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11685,12 +11687,13 @@
   "title": "Wo aber Gefahr ist",
   "hand": "Friedrich Hölderlin, 1803",
   "hook": "Ein Dichter am Rand des Wahnsinns schreibt einen Hymnus. **Zwei Zeilen daraus trösten seit zweihundert Jahren.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_holderlin",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Zeichnung einer Flamme"
+    "asset": "lesson_p_holderlin",
+    "alt": "Porträt: Friedrich Hölderlin",
+    "caption": "Friedrich Hölderlin · Franz Carl Hiemer · Wikimedia Commons"
    },
    {
     "type": "title",

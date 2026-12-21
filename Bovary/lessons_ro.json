@@ -10796,12 +10796,13 @@
   "title": "Să se revizuiască, primesc!",
   "hand": "Ion Luca Caragiale, 1884",
   "hook": "Un politician de provincie ține un discurs care se contrazice la fiecare frază. **Caragiale l-a scris acum 140 de ani, și pare scris azi.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_caragiale",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Desen cu o lornietă"
+    "asset": "lesson_p_caragiale",
+    "alt": "Portret: Ion Luca Caragiale",
+    "caption": "Ion Luca Caragiale · DUMITRU DRAGAN, CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10902,12 +10903,13 @@
   "title": "Eu nu strivesc corola de minuni a lumii",
   "hand": "Lucian Blaga, 1919",
   "hook": "Un tânăr filozof își deschide primul volum cu o promisiune. **Nu va distruge misterul lumii încercând să-l explice.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_blaga",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Desen cu un trandafir"
+    "asset": "lesson_p_blaga",
+    "alt": "Portret: Lucian Blaga",
+    "caption": "Lucian Blaga · Radu-Anton Maier, CC BY-SA 3.0 de · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10955,12 +10957,13 @@
   "title": "Veșnicia s-a născut la sat",
   "hand": "Lucian Blaga, 1924",
   "hook": "Un poet îi vorbește unui copil despre satul lui. **Un singur vers a devenit motto-ul satului românesc.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_blaga",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Desen cu o flacără"
+    "asset": "lesson_p_blaga",
+    "alt": "Portret: Lucian Blaga",
+    "caption": "Lucian Blaga · Radu-Anton Maier, CC BY-SA 3.0 de · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11008,12 +11011,13 @@
   "title": "Din bube, mucegaiuri și noroi",
   "hand": "Tudor Arghezi, 1927",
   "hook": "Un poet lasă moștenire fiului său o singură carte. **Și explică din ce a făcut-o: din tot ce era urât.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_arghezi",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Desen cu o pană și o călimară"
+    "asset": "lesson_p_arghezi",
+    "alt": "Portret: Tudor Arghezi",
+    "caption": "Tudor Arghezi · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11273,12 +11277,13 @@
   "title": "Timpul nu mai avea răbdare",
   "hand": "Marin Preda, 1955",
   "hook": "Un roman începe spunând că timpul era răbdător cu oamenii. **Și se termină spunând contrariul.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_preda",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "Desen cu o carte închisă"
+    "asset": "lesson_p_preda",
+    "alt": "Portret: Marin Preda",
+    "caption": "Marin Preda · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11592,12 +11597,13 @@
   "title": "Și totuși se mișcă",
   "hand": "Atribuit lui Galileo Galilei",
   "hook": "Galilei se ridică după ce a abjurat și șoptește adevărul. **Frumos, dar nimeni nu l-a auzit.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_galileo",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Desen cu o lupă"
+    "asset": "lesson_p_galileo",
+    "alt": "Portret: Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11699,12 +11705,13 @@
   "title": "Cuget, deci exist",
   "hand": "René Descartes, 1637",
   "hook": "Un filozof decide să se îndoiască de tot. **Și găsește un singur lucru de care nu se poate îndoi.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_descartes",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Desen cu un bec"
+    "asset": "lesson_p_descartes",
+    "alt": "Portret: René Descartes",
+    "caption": "René Descartes · Wikimedia Commons"
    },
    {
     "type": "title",

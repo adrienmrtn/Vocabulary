@@ -12127,8 +12127,14 @@
   "title": "Nad Tatrou sa blýska",
   "hand": "Janko Matúška, 1844",
   "hook": "Študenti odchádzajú z Bratislavy na protest. **Cestou spievajú pieseň, ktorá sa stane hymnou.**",
-  "cover": "",
+  "cover": "lesson_p_matuska",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_matuska",
+    "alt": "Portrét: Janko Matúška",
+    "caption": "Janko Matúška · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1844",
@@ -12171,8 +12177,14 @@
   "title": "Veriť, milovať, pracovať",
   "hand": "Milan Rastislav Štefánik",
   "hook": "Astronóm, letec, generál a diplomat. **Jeho heslo má tri slovesá.**",
-  "cover": "",
+  "cover": "lesson_p_stefanik",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_stefanik",
+    "alt": "Portrét: Milan Rastislav Štefánik",
+    "caption": "Milan Rastislav Štefánik · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · ŠTEFÁNIK",
@@ -12259,8 +12271,14 @@
   "title": "Mor ho!",
   "hand": "Samo Chalupka, 1864",
   "hook": "Rímsky cisár ponúka Slovanom mier výmenou za poddanstvo. **Odpoveď má dve slová.**",
-  "cover": "",
+  "cover": "lesson_p_chalupka",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_chalupka",
+    "alt": "Portrét: Samo Chalupka",
+    "caption": "Samo Chalupka · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1864",
@@ -12391,8 +12409,14 @@
   "title": "Nahé sú bez kníh národy",
   "hand": "Proglas, 9. storočie",
   "hook": "Prvý verš v slovanskom jazyku. **Obhajoba práva čítať vlastnou rečou.**",
-  "cover": "",
+  "cover": "lesson_p_cyril_methodius",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_cyril_methodius",
+    "alt": "Konštantín a Metod",
+    "caption": "Konštantín a Metod · Jan Matejko · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 9. STOROČIE",
@@ -12479,8 +12503,14 @@
   "title": "Nárečja slovenskuo",
   "hand": "Ľudovít Štúr, 1846",
   "hook": "Mladý vedec napíše knihu o jazyku. **Vďaka nej Slováci píšu tak, ako dnes píšu.**",
-  "cover": "",
+  "cover": "lesson_p_stur",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_stur",
+    "alt": "Portrét: Ľudovít Štúr",
+    "caption": "Ľudovít Štúr · Gejza Kieselbach · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1846",
@@ -12726,8 +12756,14 @@
   "title": "Myslím, teda som",
   "hand": "René Descartes, 1637",
   "hook": "Francúzsky filozof pochybuje o všetkom. **Nakoniec nájde jedinú vec, o ktorej pochybovať nemôže.**",
-  "cover": "",
+  "cover": "lesson_p_descartes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_descartes",
+    "alt": "Portrét: René Descartes",
+    "caption": "René Descartes · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1637",
@@ -12822,8 +12858,14 @@
   "title": "Heuréka!",
   "hand": "Archimedes, 3. storočie pred n. l.",
   "hook": "Matematik v kúpeli vybehne nahý na ulicu. **Niečo objavil.**",
-  "cover": "",
+  "cover": "lesson_p_archimedes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_archimedes",
+    "alt": "Portrét: Archimedes",
+    "caption": "Archimedes · Domenico Fetti · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 3. STOROČIE PRED N. L.",
@@ -12918,8 +12960,14 @@
   "title": "A predsa sa točí",
   "hand": "Pripisované Galileovi Galileimu, 1633",
   "hook": "Astronóm musí zaprieť, že Zem obieha Slnko. **Potom vraj zamrmle tri slová.**",
-  "cover": "",
+  "cover": "lesson_p_galileo",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_galileo",
+    "alt": "Portrét: Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · PRIPISOVANÉ",
@@ -12963,8 +13011,14 @@
   "title": "Nie pre školu, ale pre život",
   "hand": "Seneca, 1. storočie",
   "hook": "Slávne školské heslo. **Seneca v skutočnosti napísal presný opak.**",
-  "cover": "",
+  "cover": "lesson_p_seneca",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_seneca",
+    "alt": "Portrét: Seneca",
+    "caption": "Seneca · Massimo Finizio, CC BY-SA 2.0 it · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1. STOROČIE",

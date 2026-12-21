@@ -10327,8 +10327,14 @@
   "title": "Škola hrou",
   "hand": "Jan Amos Komenský, 1654",
   "hook": "Učitel národů chtěl, aby se děti učily rády. **Napsal o tom knihu se jménem, které zná každý.**",
-  "cover": "",
+  "cover": "lesson_p_comenius",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_comenius",
+    "alt": "Portrét: Jan Amos Komenský",
+    "caption": "Jan Amos Komenský · Rijksmuseum · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1654",
@@ -10923,8 +10929,14 @@
   "title": "Ó lide český",
   "hand": "Jan Amos Komenský, 1650",
   "hook": "Biskup ve vyhnanství píše závěť svého rozpadajícího se společenství. **Jeho slova si vypůjčili prezidenti.**",
-  "cover": "",
+  "cover": "lesson_p_comenius",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_comenius",
+    "alt": "Portrét: Jan Amos Komenský",
+    "caption": "Jan Amos Komenský · Rijksmuseum · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1650",
@@ -10967,8 +10979,14 @@
   "title": "Ryba plave, pták létá",
   "hand": "Emil Zátopek, 1950. léta",
   "hook": "Nejslavnější český běžec měl jednoduchou filozofii. **Člověk je stvořen k běhu.**",
-  "cover": "",
+  "cover": "lesson_p_zatopek",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_zatopek",
+    "alt": "Portrét: Emil Zátopek",
+    "caption": "Emil Zátopek · Roger Rössing / Renate Rössing, CC BY-SA 3.0 de · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · ZÁTOPEK",

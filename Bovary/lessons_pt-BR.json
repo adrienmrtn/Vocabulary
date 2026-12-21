@@ -10593,12 +10593,13 @@
   "title": "Ao vencedor, as batatas!",
   "hand": "Machado de Assis, 1891",
   "hook": "Uma filosofia inteira resumida num grito sobre tubérculos. **Machado ri da crueldade do mundo, e o leitor ri junto, sem graça.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_machado_assis",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "Desenho de um livro fechado"
+    "asset": "lesson_p_machado_assis",
+    "alt": "Retrato de Machado de Assis",
+    "caption": "Machado de Assis · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10646,12 +10647,13 @@
   "title": "Não tive filhos",
   "hand": "Machado de Assis, 1881",
   "hook": "Um defunto escreve suas memórias e faz o balanço da vida. **No fim, só encontra um saldo positivo, e é amargo.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_machado_assis",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "Desenho de uma pena e um tinteiro"
+    "asset": "lesson_p_machado_assis",
+    "alt": "Retrato de Machado de Assis",
+    "caption": "Machado de Assis · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10752,12 +10754,13 @@
   "title": "Minha terra tem palmeiras",
   "hand": "Gonçalves Dias, 1843",
   "hook": "Um estudante maranhense em Portugal sente saudade de casa. **Seu poema entrou até no Hino Nacional.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_goncalves_dias",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Desenho de uma rosa"
+    "asset": "lesson_p_goncalves_dias",
+    "alt": "Retrato de Gonçalves Dias",
+    "caption": "Gonçalves Dias · Édouard Viénot · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10805,12 +10808,13 @@
   "title": "Navegar é preciso",
   "hand": "Fernando Pessoa, a partir de Pompeu",
   "hook": "Muitos acham que é de Fernando Pessoa. **A frase tem mais de dois mil anos, e foi dita por um general romano.**",
-  "cover": "obj_trophy",
+  "cover": "lesson_p_pessoa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_trophy",
-    "alt": "Desenho de uma taça"
+    "asset": "lesson_p_pessoa",
+    "alt": "Retrato de Fernando Pessoa",
+    "caption": "Fernando Pessoa · S.A. e Maria José de Lencastre · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10858,12 +10862,13 @@
   "title": "O poeta é um fingidor",
   "hand": "Fernando Pessoa, 1932",
   "hook": "Um poeta com dezenas de outros nomes explica o que é ser poeta. **Ele finge até a dor que sente de verdade.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_pessoa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Desenho de um lornhão"
+    "asset": "lesson_p_pessoa",
+    "alt": "Retrato de Fernando Pessoa",
+    "caption": "Fernando Pessoa · S.A. e Maria José de Lencastre · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10911,12 +10916,13 @@
   "title": "Liberdade é pouco",
   "hand": "Clarice Lispector, 1943",
   "hook": "Uma jovem de vinte e três anos estreia na literatura. **E escreve que a liberdade não é suficiente.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_lispector",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Desenho de uma lâmpada"
+    "asset": "lesson_p_lispector",
+    "alt": "Retrato de Clarice Lispector",
+    "caption": "Clarice Lispector · Bisilliat, Maureen, CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10964,12 +10970,13 @@
   "title": "Viver é muito perigoso",
   "hand": "João Guimarães Rosa, 1956",
   "hook": "Um velho jagunço conta sua vida a um visitante da cidade. **Ele repete uma frase como quem repete uma oração.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_guimaraes_rosa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "Desenho de um livro aberto"
+    "asset": "lesson_p_guimaraes_rosa",
+    "alt": "Retrato de João Guimarães Rosa",
+    "caption": "João Guimarães Rosa · Unknowbad · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11070,12 +11077,13 @@
   "title": "Saio da vida para entrar na História",
   "hand": "Getúlio Vargas, 1954",
   "hook": "Um presidente encurralado escreve uma carta antes de se matar. **A última frase transforma a derrota em monumento.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_vargas",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "Desenho de uma carta lacrada"
+    "asset": "lesson_p_vargas",
+    "alt": "Retrato de Getúlio Vargas",
+    "caption": "Getúlio Vargas · Presidência da República, CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11388,12 +11396,13 @@
   "title": "Tu te tornas eternamente responsável",
   "hand": "Antoine de Saint-Exupéry, 1943",
   "hook": "Uma raposa explica ao Pequeno Príncipe o que significa cativar. **O Brasil fez desta frase uma das mais citadas do país.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_saint_exupery",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Desenho de uma rosa"
+    "asset": "lesson_p_saint_exupery",
+    "alt": "Retrato de Antoine de Saint-Exupéry",
+    "caption": "Antoine de Saint-Exupéry · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11441,12 +11450,13 @@
   "title": "O Brasil não é para principiantes",
   "hand": "Atribuída a Tom Jobim",
   "hook": "A frase que resume o país em seis palavras. **Ninguém sabe exatamente quando Tom Jobim a disse.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_jobim",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Desenho de uma lupa"
+    "asset": "lesson_p_jobim",
+    "alt": "Retrato de Tom Jobim",
+    "caption": "Tom Jobim · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11494,12 +11504,13 @@
   "title": "De tanto ver triunfar as nulidades",
   "hand": "Rui Barbosa, 1914",
   "hook": "Um senador baiano descreve o desânimo do homem honesto. **Mais de um século depois, a frase circula como se fosse de ontem.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_rui_barbosa",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "Desenho de um balão de fala"
+    "asset": "lesson_p_rui_barbosa",
+    "alt": "Retrato de Rui Barbosa",
+    "caption": "Rui Barbosa · F. Diaz · Wikimedia Commons"
    },
    {
     "type": "title",

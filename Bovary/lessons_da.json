@@ -10740,8 +10740,14 @@
   "title": "Livet forstås baglæns",
   "hand": "Søren Kierkegaard, 1843",
   "hook": "En ung filosof skriver i sin dagbog. **Han finder den sætning, som danskerne stadig citerer, når de ser tilbage på deres liv.**",
-  "cover": "",
+  "cover": "lesson_p_kierkegaard",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kierkegaard",
+    "alt": "Portræt af Søren Kierkegaard",
+    "caption": "Søren Kierkegaard · La Biblioteca Real de Dinamarca · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1843",
@@ -11136,8 +11142,14 @@
   "title": "At vove",
   "hand": "Søren Kierkegaard, 1849",
   "hook": "Hvad er værst: at falde eller aldrig at prøve? **Kierkegaard svarer i to sætninger.**",
-  "cover": "",
+  "cover": "lesson_p_kierkegaard",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kierkegaard",
+    "alt": "Portræt af Søren Kierkegaard",
+    "caption": "Søren Kierkegaard · La Biblioteca Real de Dinamarca · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1849",
@@ -11627,8 +11639,14 @@
   "title": "Angst er frihedens svimmelhed",
   "hand": "Søren Kierkegaard, 1844",
   "hook": "Hvorfor bliver man svimmel ved en afgrund? **Kierkegaard så det samme i den frie vilje.**",
-  "cover": "",
+  "cover": "lesson_p_kierkegaard",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kierkegaard",
+    "alt": "Portræt af Søren Kierkegaard",
+    "caption": "Søren Kierkegaard · La Biblioteca Real de Dinamarca · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1844",

@@ -12176,12 +12176,13 @@
   "title": "Carpe diem",
   "hand": "Horace, 23 BC",
   "hook": "Two words printed on mugs and tattoos, usually read as “party tonight”. **Horace meant something quieter, and his verb is a gardener's.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_horace",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "A drawing of a rose"
+    "asset": "lesson_p_horace",
+    "alt": "Portrait of Horace",
+    "caption": "Horace · Anton von Werner · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12325,12 +12326,13 @@
   "title": "The heart has its reasons",
   "hand": "Blaise Pascal, 1670",
   "hook": "Quoted on wedding cards and in love letters. **Pascal was not talking about romance, and the trick of the sentence is one word used twice.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_pascal",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "A drawing of a sealed letter"
+    "asset": "lesson_p_pascal",
+    "alt": "Portrait of Blaise Pascal",
+    "caption": "Blaise Pascal · CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12969,12 +12971,13 @@
   "title": "Ask not",
   "hand": "John F. Kennedy, 1961",
   "hook": "The coldest inauguration day in years, and a sentence that turns itself inside out. **Kennedy's most famous line is built like a mirror.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_kennedy",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "A drawing of a speech bubble"
+    "asset": "lesson_p_kennedy",
+    "alt": "Portrait of John F. Kennedy",
+    "caption": "John F. Kennedy · Aaron Shikler · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13244,7 +13247,7 @@
     "type": "image",
     "asset": "lesson_p_keats",
     "alt": "Portrait of John Keats",
-    "caption": "John Keats · Remi Jouan, CC BY-SA 3.0 · Wikimedia Commons"
+    "caption": "John Keats · John Keats · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13514,7 +13517,7 @@
     "type": "image",
     "asset": "lesson_p_orwell",
     "alt": "Portrait of George Orwell",
-    "caption": "George Orwell · Bernd Pohlenz, CC BY-SA 3.0 · Wikimedia Commons"
+    "caption": "George Orwell · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13562,12 +13565,13 @@
   "title": "No man is an island",
   "hand": "John Donne, 1624",
   "hook": "A priest, sick with fever, hears a funeral bell. **He realises it is ringing for him too.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_donne",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "A drawing of a quill and inkwell"
+    "asset": "lesson_p_donne",
+    "alt": "Portrait of John Donne",
+    "caption": "John Donne · Wikimedia Commons"
    },
    {
     "type": "title",

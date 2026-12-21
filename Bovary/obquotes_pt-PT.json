@@ -4,7 +4,8 @@
    "id": "pessoa",
    "author": "Fernando Pessoa",
    "text": "Minha pátria é a língua portuguesa.",
-   "source": "Livro do Desassossego"
+   "source": "Livro do Desassossego",
+   "portrait": "portrait_pessoa"
   },
   {
    "id": "camoes",
@@ -16,7 +17,8 @@
    "id": "bilac",
    "author": "Olavo Bilac",
    "text": "Última flor do Lácio, inculta e bela.",
-   "source": "Língua Portuguesa, 1919"
+   "source": "Língua Portuguesa, 1919",
+   "portrait": "portrait_bilac"
   },
   {
    "id": "wittgenstein",

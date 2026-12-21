@@ -11048,8 +11048,14 @@
   "title": "Žive naj vsi narodi",
   "hand": "France Prešeren, 1844",
   "hook": "Pesem v obliki čaše vina. **Njena sedma kitica je danes slovenska himna.**",
-  "cover": "",
+  "cover": "lesson_p_preseren",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_preseren",
+    "alt": "Portret: France Prešeren",
+    "caption": "France Prešeren · Franz von Kurz zum Thurn und Goldenstein · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1844",
@@ -11092,8 +11098,14 @@
   "title": "Le čevlje sodi naj Kopitar",
   "hand": "France Prešeren, 1830. leta",
   "hook": "Kritik se vtika v pesnikovo delo. **Prešeren mu odgovori z antično zgodbo in dvojnim pomenom.**",
-  "cover": "",
+  "cover": "lesson_p_preseren",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_preseren",
+    "alt": "Portret: France Prešeren",
+    "caption": "France Prešeren · Franz von Kurz zum Thurn und Goldenstein · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · PREŠEREN",
@@ -11224,8 +11236,14 @@
   "title": "O Vrba!",
   "hand": "France Prešeren, 1834",
   "hook": "Pesnik gleda nazaj na rojstno vas. **Domotožje v enem samem vzkliku.**",
-  "cover": "",
+  "cover": "lesson_p_preseren",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_preseren",
+    "alt": "Portret: France Prešeren",
+    "caption": "France Prešeren · Franz von Kurz zum Thurn und Goldenstein · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1834",
@@ -11312,8 +11330,14 @@
   "title": "Naprej zastava slave",
   "hand": "Simon Jenko, 1860",
   "hook": "Študent napiše budnico. **Postala je prva slovenska himna.**",
-  "cover": "",
+  "cover": "lesson_p_jenko",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_jenko",
+    "alt": "Portret: Simon Jenko",
+    "caption": "Simon Jenko · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1860",
@@ -11457,8 +11481,14 @@
   "title": "Mislim, torej sem",
   "hand": "René Descartes, 1637",
   "hook": "Francoski filozof dvomi o vsem. **Na koncu najde eno stvar, o kateri ne more dvomiti.**",
-  "cover": "",
+  "cover": "lesson_p_descartes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_descartes",
+    "alt": "Portret: René Descartes",
+    "caption": "René Descartes · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1637",
@@ -11553,8 +11583,14 @@
   "title": "Heureka!",
   "hand": "Arhimed, 3. stoletje pr. n. št.",
   "hook": "Matematik v kopeli steče nag na ulico. **Nekaj je odkril.**",
-  "cover": "",
+  "cover": "lesson_p_archimedes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_archimedes",
+    "alt": "Portret: Arhimed",
+    "caption": "Arhimed · Domenico Fetti · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 3. STOLETJE PR. N. ŠT.",
@@ -11649,8 +11685,14 @@
   "title": "In vendar se vrti",
   "hand": "Pripisano Galileu Galileiju, 1633",
   "hook": "Astronom mora zanikati, da Zemlja kroži okoli Sonca. **Potem baje zamrmra tri besede.**",
-  "cover": "",
+  "cover": "lesson_p_galileo",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_galileo",
+    "alt": "Portret: Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · PRIPISANO",
@@ -11694,8 +11736,14 @@
   "title": "Ich bin ein Berliner",
   "hand": "John F. Kennedy, 1963",
   "hook": "Ameriški predsednik pred zidom. **Štiri nemške besede, ki jih je vadil v avtu.**",
-  "cover": "",
+  "cover": "lesson_p_kennedy",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kennedy",
+    "alt": "Portret: John F. Kennedy",
+    "caption": "John F. Kennedy · Aaron Shikler · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1963",
@@ -11841,8 +11889,14 @@
   "title": "Vse teče",
   "hand": "Heraklit, okoli 500 pr. n. št.",
   "hook": "Filozof iz Efeza je pisal tako temno, da so ga imenovali »temni«. **Dve besedi sta ostali.**",
-  "cover": "",
+  "cover": "lesson_p_heraclitus",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_heraclitus",
+    "alt": "Portret: Heraklit",
+    "caption": "Heraklit · Johannes Moreelse · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · OKOLI 500 PR. N. ŠT.",
@@ -11886,8 +11940,14 @@
   "title": "Ne za šolo, za življenje",
   "hand": "Seneka, 1. stoletje",
   "hook": "Slavno šolsko geslo. **Seneka je v resnici zapisal ravno nasprotno.**",
-  "cover": "",
+  "cover": "lesson_p_seneca",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_seneca",
+    "alt": "Portret: Seneka",
+    "caption": "Seneka · Massimo Finizio, CC BY-SA 2.0 it · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1. STOLETJE",

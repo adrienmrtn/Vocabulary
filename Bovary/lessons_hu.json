@@ -10634,8 +10634,14 @@
   "title": "Talpra magyar, hí a haza!",
   "hand": "Petőfi Sándor, 1848",
   "hook": "Egy esős márciusi nap Pesten. **Egy huszonöt éves költő verse elindít egy forradalmat.**",
-  "cover": "",
+  "cover": "lesson_p_petofi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Gábor Egressy · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1848",
@@ -10678,8 +10684,14 @@
   "title": "Szabadság, szerelem!",
   "hand": "Petőfi Sándor, 1847",
   "hook": "Hat sor, amelyet minden magyar kívülről tud. **Petőfi rangsort állít fel: mi ér többet, az élet, a szerelem vagy a szabadság?**",
-  "cover": "",
+  "cover": "lesson_p_petofi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Gábor Egressy · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1847",
@@ -10722,8 +10734,14 @@
   "title": "Magyarország nem volt, hanem lesz",
   "hand": "Széchenyi István, 1830",
   "hook": "Mindenki a dicső múltról beszél. **Széchenyi a jövőre mutat.**",
-  "cover": "",
+  "cover": "lesson_p_szechenyi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_szechenyi",
+    "alt": "Széchenyi István portréja",
+    "caption": "Széchenyi István · Miklós Barabás · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1830",
@@ -10766,8 +10784,14 @@
   "title": "Isten, áldd meg a magyart",
   "hand": "Kölcsey Ferenc, 1823",
   "hook": "Egy imádság, amely nemzeti himnusz lett. **És amely nem dicsőséget, hanem áldást kér.**",
-  "cover": "",
+  "cover": "lesson_p_kolcsey",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kolcsey",
+    "alt": "Kölcsey Ferenc portréja",
+    "caption": "Kölcsey Ferenc · Anton Einsle · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1823",
@@ -10810,8 +10834,14 @@
   "title": "Hazádnak rendületlenül",
   "hand": "Vörösmarty Mihály, 1836",
   "hook": "A második nemzeti énekünk. **A Himnusz kérését parancs követi.**",
-  "cover": "",
+  "cover": "lesson_p_vorosmarty",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_vorosmarty",
+    "alt": "Vörösmarty Mihály portréja",
+    "caption": "Vörösmarty Mihály · Barabás Miklós, Rohn · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1836",
@@ -10854,8 +10884,14 @@
   "title": "Ember, küzdj és bízva bízzál!",
   "hand": "Madách Imre, 1861",
   "hook": "Ádám végigjárja az emberi történelmet, és mindenhol kudarcot vall. **A darab utolsó mondata mégis reményt ad.**",
-  "cover": "",
+  "cover": "lesson_p_madach",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_madach",
+    "alt": "Madách Imre portréja",
+    "caption": "Madách Imre · Original uploader was Pilgab at hu.wikipedia · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1861",
@@ -10898,8 +10934,14 @@
   "title": "A Dunánál",
   "hand": "József Attila, 1936",
   "hook": "Egy költő ül a rakparton és nézi a folyót. **Az egész magyar történelmet benne látja.**",
-  "cover": "",
+  "cover": "lesson_p_jozsef_attila",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_jozsef_attila",
+    "alt": "József Attila portréja",
+    "caption": "József Attila · Nándor Homonnai · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1936",
@@ -10942,8 +10984,14 @@
   "title": "Góg és Magóg fia vagyok én",
   "hand": "Ady Endre, 1905",
   "hook": "Egy fiatal költő, aki Párizsból jött haza. **Első verse egy kihívás.**",
-  "cover": "",
+  "cover": "lesson_p_ady",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ady",
+    "alt": "Ady Endre portréja",
+    "caption": "Ady Endre · Lukács Hugó (1875–1939) · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1905",
@@ -10986,8 +11034,14 @@
   "title": "A walesi bárdok",
   "hand": "Arany János, 1857",
   "hook": "A császár Magyarországra látogat, és a költőket megkérik, hogy köszöntsék. **Arany egy angol királyról ír balladát.**",
-  "cover": "",
+  "cover": "lesson_p_arany",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_arany",
+    "alt": "Arany János portréja",
+    "caption": "Arany János · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1857",
@@ -11030,8 +11084,14 @@
   "title": "Humorban nem ismerek tréfát",
   "hand": "Karinthy Frigyes",
   "hook": "A legnagyobb magyar humorista komolyan veszi a nevetést. **Egy paradoxonnal fogalmazza meg.**",
-  "cover": "",
+  "cover": "lesson_p_karinthy",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_karinthy",
+    "alt": "Karinthy Frigyes portréja",
+    "caption": "Karinthy Frigyes · sculpture &amp; photo: László Szlávics, Jr., CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 20. SZÁZAD",
@@ -11162,8 +11222,14 @@
   "title": "Amit erő és hatalom elvesz",
   "hand": "Deák Ferenc, 1861",
   "hook": "A haza bölcse a kiegyezés előtt. **Egy mondatban megfogalmazza a türelmes ellenállás programját.**",
-  "cover": "",
+  "cover": "lesson_p_deak",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_deak",
+    "alt": "Deák Ferenc portréja",
+    "caption": "Deák Ferenc · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1861",
@@ -11206,8 +11272,14 @@
   "title": "Cum Deo pro Patria et Libertate",
   "hand": "II. Rákóczi Ferenc, 1703",
   "hook": "Egy fejedelem zászlójára hímzett jelmondat. **Három szó, amelyért nyolc évig harcoltak.**",
-  "cover": "",
+  "cover": "lesson_p_rakoczi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_rakoczi",
+    "alt": "II. Rákóczi Ferenc portréja",
+    "caption": "II. Rákóczi Ferenc · László Fülöp · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1703",
@@ -11251,8 +11323,14 @@
   "title": "A Reményhez",
   "hand": "Csokonai Vitéz Mihály, 1803",
   "hook": "Egy költő, akit szerelme egy gazdagabb kérőhöz ment. **Megszólítja a reményt, mint egy hűtlen barátot.**",
-  "cover": "",
+  "cover": "lesson_p_csokonai",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_csokonai",
+    "alt": "Csokonai Vitéz Mihály portréja",
+    "caption": "Csokonai Vitéz Mihály · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1803",
@@ -11295,8 +11373,14 @@
   "title": "Az egy nyelvű országot",
   "hand": "Szent István, 11. század",
   "hook": "Az első magyar király tanácsokat ír fiának. **Az egyik meglepően modern: a sokféleség erő.**",
-  "cover": "",
+  "cover": "lesson_p_saint_stephen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_saint_stephen",
+    "alt": "Szent István portréja",
+    "caption": "Szent István · Pieter Jozef Verhaghen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 11. SZÁZAD",
@@ -11339,8 +11423,14 @@
   "title": "Vétkesek közt cinkos, aki néma",
   "hand": "Babits Mihály, 1938",
   "hook": "Egy beteg költő, aki már alig tud beszélni. **Jónás próféta történetén keresztül a hallgatásról ír.**",
-  "cover": "",
+  "cover": "lesson_p_babits",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_babits",
+    "alt": "Babits Mihály portréja",
+    "caption": "Babits Mihály · Strelisky fotóműhely · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1938",
@@ -11383,8 +11473,14 @@
   "title": "Egy mondat a zsarnokságról",
   "hand": "Illyés Gyula, 1950",
   "hook": "Egy hosszú vers, egyetlen mondatban. **A zsarnokság mindenhol ott van — és ezt a vers formája is megmutatja.**",
-  "cover": "",
+  "cover": "lesson_p_illyes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_illyes",
+    "alt": "Illyés Gyula portréja",
+    "caption": "Illyés Gyula · Bahget Iskander http://iskander.hu/, CC BY 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "HÍRES IDÉZET · 1950",

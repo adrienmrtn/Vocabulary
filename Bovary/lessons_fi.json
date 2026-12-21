@@ -10500,8 +10500,14 @@
   "title": "Ei auta itku markkinoilla",
   "hand": "Aleksis Kivi, 1870",
   "hook": "Seitsemän veljestä pakenee aapiskukkoa metsään. **Yksi heistä keksii lauseen, joka on yhä suomalaisten suussa.**",
-  "cover": "",
+  "cover": "lesson_p_kivi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kivi",
+    "alt": "Muotokuva: Aleksis Kivi",
+    "caption": "Aleksis Kivi · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1870",
@@ -10544,8 +10550,14 @@
   "title": "Minä elän",
   "hand": "Aleksis Kivi, 1872",
   "hook": "Kansalliskirjailija kuoli köyhänä ja sairaana. **Perimätiedon mukaan hänen viimeiset sanansa olivat kaksi.**",
-  "cover": "",
+  "cover": "lesson_p_kivi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kivi",
+    "alt": "Muotokuva: Aleksis Kivi",
+    "caption": "Aleksis Kivi · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1872",
@@ -10588,8 +10600,14 @@
   "title": "Olkaamme siis suomalaisia",
   "hand": "Tilitetty A. I. Arwidssonille, 1800-luku",
   "hook": "Lause, joka loi kansallisen identiteetin. **Mutta kuka sen oikeastaan sanoi?**",
-  "cover": "",
+  "cover": "lesson_p_arwidsson",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_arwidsson",
+    "alt": "Muotokuva: A. I. Arwidsson",
+    "caption": "A. I. Arwidsson · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1800-LUKU",
@@ -10632,8 +10650,14 @@
   "title": "Tosiasioiden tunnustaminen",
   "hand": "J. K. Paasikivi, 1944",
   "hook": "Sodan jälkeen pääministeri puhuu kansalle. **Hänen lauseensa on ohjannut Suomen ulkopolitiikkaa vuosikymmeniä.**",
-  "cover": "",
+  "cover": "lesson_p_paasikivi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_paasikivi",
+    "alt": "Muotokuva: J. K. Paasikivi",
+    "caption": "J. K. Paasikivi · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1944",
@@ -10676,8 +10700,14 @@
   "title": "Alussa oli suo, kuokka – ja Jussi",
   "hand": "Väinö Linna, 1959",
   "hook": "Raamatun ensimmäinen lause, suomalaisittain. **Linna aloittaa kansallisen eepoksensa yhdellä lauseella.**",
-  "cover": "",
+  "cover": "lesson_p_linna",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_linna",
+    "alt": "Muotokuva: Väinö Linna",
+    "caption": "Väinö Linna · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1959",
@@ -10720,8 +10750,14 @@
   "title": "Ruislinnun laulu",
   "hand": "Eino Leino, 1905",
   "hook": "Kesäyö, ruisrääkkä ja täysikuu. **Leino kirjoitti runon, jota pidetään suomen kauneimpana.**",
-  "cover": "",
+  "cover": "lesson_p_leino",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_leino",
+    "alt": "Muotokuva: Eino Leino",
+    "caption": "Eino Leino · Elsa Roschier · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1905",
@@ -10764,8 +10800,14 @@
   "title": "Kaikki on hyvin epävarmaa",
   "hand": "Tove Jansson, 1957",
   "hook": "Muumipeikko herää keskellä talvea. **Tuu-tikki kertoo hänelle, miksi epävarmuus rauhoittaa.**",
-  "cover": "",
+  "cover": "lesson_p_jansson",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_jansson",
+    "alt": "Muotokuva: Tove Jansson",
+    "caption": "Tove Jansson · Reino Loppinen / Lehtikuva · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1957",
@@ -10808,8 +10850,14 @@
   "title": "Mieleni minun tekevi",
   "hand": "Kalevala, 1849",
   "hook": "Laulaja aloittaa. **Suomalaisen kansalliseepoksen ensimmäiset säkeet.**",
-  "cover": "",
+  "cover": "lesson_p_kalevala",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kalevala",
+    "alt": "Kalevala",
+    "caption": "Kalevala · Akseli Gallen-Kallela · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1849",
@@ -10852,8 +10900,14 @@
   "title": "Patsas kriitikolle",
   "hand": "Tilitetty Jean Sibeliukselle",
   "hook": "Säveltäjä sai elinaikanaan paljon arvostelua. **Hänen kerrotaan lohduttaneen nuorta kollegaa.**",
-  "cover": "",
+  "cover": "lesson_p_sibelius",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_sibelius",
+    "alt": "Muotokuva: Jean Sibelius",
+    "caption": "Jean Sibelius · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · TILITETTY",
@@ -10896,8 +10950,14 @@
   "title": "Oi maamme, Suomi",
   "hand": "J. L. Runeberg, 1848",
   "hook": "Laulu, joka kirjoitettiin ruotsiksi. **Siitä tuli suomalaisten kansallislaulu.**",
-  "cover": "",
+  "cover": "lesson_p_runeberg",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_runeberg",
+    "alt": "Muotokuva: J. L. Runeberg",
+    "caption": "J. L. Runeberg · Albert Edelfelt · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1848",
@@ -11085,8 +11145,14 @@
   "title": "Ajattelen, siis olen",
   "hand": "René Descartes, 1637",
   "hook": "Ranskalainen filosofi epäilee kaikkea. **Lopulta hän löytää yhden asian, jota ei voi epäillä.**",
-  "cover": "",
+  "cover": "lesson_p_descartes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_descartes",
+    "alt": "Muotokuva: René Descartes",
+    "caption": "René Descartes · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1637",
@@ -11174,8 +11240,14 @@
   "title": "Maa, jota ei ole",
   "hand": "Edith Södergran, 1925",
   "hook": "Nuori runoilija kuolee tuberkuloosiin Raivolassa. **Hänen viimeinen runonsa on kaipuu paikkaan, jota ei ole.**",
-  "cover": "",
+  "cover": "lesson_p_sodergran",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_sodergran",
+    "alt": "Muotokuva: Edith Södergran",
+    "caption": "Edith Södergran · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1925",
@@ -11269,8 +11341,14 @@
   "title": "Heureka!",
   "hand": "Arkhimedes, 200-luku eaa.",
   "hook": "Kylpyammeessa istuva matemaatikko juoksee kadulle alasti. **Hän on keksinyt jotain.**",
-  "cover": "",
+  "cover": "lesson_p_archimedes",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_archimedes",
+    "alt": "Muotokuva: Arkhimedes",
+    "caption": "Arkhimedes · Domenico Fetti · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 200-LUKU EAA.",
@@ -11365,8 +11443,14 @@
   "title": "Ja kuitenkin se liikkuu",
   "hand": "Tilitetty Galileo Galileille, 1633",
   "hook": "Tähtitieteilijä joutuu kieltämään, että Maa kiertää Aurinkoa. **Sitten hän muka mutisee neljä sanaa.**",
-  "cover": "",
+  "cover": "lesson_p_galileo",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_galileo",
+    "alt": "Muotokuva: Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · TILITETTY",
