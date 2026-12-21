@@ -27,8 +27,6 @@ struct StatisticsSection: View {
     @ObservedObject private var store = UserStore.shared
     @ObservedObject private var progression = Progression.shared
 
-    private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
-
     private struct Figure: Identifiable {
         var id: String { label }
         let value: String
@@ -54,9 +52,15 @@ struct StatisticsSection: View {
     var body: some View {
         VStack(spacing: 14) {
             streakCard
-            LazyVGrid(columns: columns, spacing: 10) {
-                ForEach(figures) { figure in
-                    StatTile(value: figure.value, label: figure.label, art: figure.art)
+            // A plain grid: a lazy one inside the scroll view could misjudge its height.
+            let figures = self.figures
+            Grid(horizontalSpacing: 10, verticalSpacing: 10) {
+                ForEach(Array(stride(from: 0, to: figures.count, by: 2)), id: \.self) { start in
+                    GridRow {
+                        ForEach(start..<min(start + 2, figures.count), id: \.self) { index in
+                            StatTile(value: figures[index].value, label: figures[index].label, art: figures[index].art)
+                        }
+                    }
                 }
             }
             WeekPointsChart()
