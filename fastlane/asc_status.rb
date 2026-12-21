@@ -149,6 +149,19 @@ section("Builds (latest five)") do
   end
 end
 
+section("Build uploads (latest five, with Apple's processing errors)") do
+  uploads = get("/v1/apps/#{app_id}/buildUploads?limit=5&sort=-uploadedDate") ||
+            get("/v1/buildUploads?filter[app]=#{app_id}&limit=5")
+  (uploads || { "data" => [] })["data"].each do |u|
+    a = u["attributes"] || {}
+    state = a["state"].is_a?(Hash) ? a["state"] : { "state" => a["state"] }
+    puts "   #{a['cfBundleShortVersionString']} (#{a['cfBundleVersion']}) #{a['uploadedDate'] || a['createdDate']}: #{state['state']}"
+    %w[errors warnings infos].each do |kind|
+      (state[kind] || []).each { |e| puts "     #{kind}: #{e['code']} #{e['description'] || e['message'] || e}" }
+    end
+  end
+end
+
 section("Xcode Cloud (latest five runs)") do
   products = get("/v1/ciProducts?filter[app]=#{app_id}&limit=5") || { "data" => [] }
   puts "   no Xcode Cloud product" if products["data"].empty?
