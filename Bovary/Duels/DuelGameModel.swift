@@ -512,6 +512,9 @@ final class DuelGameModel {
                 opponentMarks[i] = round.opponent
             }
         }
+        if current.kind != .slider {
+            MissedWords.shared.note(duel: current, correct: answer.c != nil && answer.c == current.correctIndex)
+        }
         if round.player {
             DuelHaptics.correct()
         } else {
@@ -797,6 +800,9 @@ final class DuelGameModel {
                     if k < state.opponentPoints.count { opponentMarks[k] = state.opponentPoints[k] }
                 }
             }
+        }
+        if current.kind != .slider {
+            MissedWords.shared.note(duel: current, correct: mine.c != nil && mine.c == current.correctIndex)
         }
         if round.player {
             DuelHaptics.correct()

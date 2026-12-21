@@ -4,12 +4,14 @@ import SwiftUI
 /// path of levels, the words to review, the games and the themes. Everything
 /// on it adds to the daily goal.
 struct PracticeView: View {
-    private let games: [GameMode] = [.sprint, .rush, .perfection, .shuffle]
+    /// Against the clock. The warm-up took the place of Perfection, its near twin.
+    private let games: [GameMode] = [.warmup, .sprint, .rush, .shuffle]
     @ObservedObject private var progression = Progression.shared
     @ObservedObject private var levels = LevelStore.shared
     @State private var playing: LevelLaunch?
     @State private var due = 0
     @State private var challengeDone = DailyChallenge.doneToday
+    @ObservedObject private var missedWords = MissedWords.shared
 
     var body: some View {
         NavigationStack {
@@ -43,7 +45,15 @@ struct PracticeView: View {
                     reviewCard
                         .rise(0.14)
 
-                    SectionTitle(text: "Games")
+                    SectionTitle(text: "Exercises")
+                        .rise(0.16)
+                    exercises
+                        .rise(0.16)
+
+                    missedCard
+                        .rise(0.17)
+
+                    SectionTitle(text: "Against the clock")
                         .rise(0.18)
                     Grid(horizontalSpacing: 10, verticalSpacing: 10) {
                         GridRow {
@@ -136,6 +146,51 @@ struct PracticeView: View {
                     art: "obj_magnifier",
                     cta: tr("See your words"),
                     tint: .plum, ground: Color.plum.opacity(0.08), done: true)
+            }
+            .buttonStyle(PressStyle())
+        }
+    }
+
+    /// The exercises, three by three: one kind of question, ten times.
+    private var exercises: some View {
+        let rows = stride(from: 0, to: GameMode.exercises.count, by: 3).map {
+            Array(GameMode.exercises[$0..<min($0 + 3, GameMode.exercises.count)])
+        }
+        return Grid(horizontalSpacing: 10, verticalSpacing: 12) {
+            ForEach(rows, id: \.first) { row in
+                GridRow {
+                    ForEach(row) { mode in
+                        exerciseLink(mode)
+                    }
+                }
+            }
+        }
+    }
+
+    private func exerciseLink(_ mode: GameMode) -> some View {
+        NavigationLink {
+            GameView(mode: mode)
+        } label: {
+            ExerciseTile(mode: mode)
+        }
+        .buttonStyle(PressStyle())
+    }
+
+    /// The words missed lately, in games, levels and duels.
+    @ViewBuilder
+    private var missedCard: some View {
+        let count = missedWords.count
+        if count > 0 {
+            NavigationLink {
+                GameView(mode: .missed)
+            } label: {
+                PracticeFeatureCard(
+                    kicker: tr("Games, levels and duels"),
+                    title: tr("Your missed words: %@", "\(count)"),
+                    detail: tr("Each one leaves the list the day you get it right."),
+                    art: "obj_lorgnette",
+                    cta: tr("Try them again"),
+                    tint: .coral, ground: Color.coral.opacity(0.08))
             }
             .buttonStyle(PressStyle())
         }

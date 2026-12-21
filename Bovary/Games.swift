@@ -11,6 +11,19 @@ enum GameMode: String, Identifiable {
     case daily
     /// The words due for review, by spaced repetition.
     case review
+    /// The exercises of Practice: one kind of question, ten times.
+    case define, rightWord, oddOne, fillGap, sayBetter, wellUsed, trueOrFalse, wellSaid, pair
+    /// Three minutes against the clock; the third slip ends it.
+    case warmup
+    /// The words missed lately, in games, levels and duels.
+    case missed
+
+    /// The exercises, in the order of their grid.
+    static let exercises: [GameMode] = [.define, .rightWord, .oddOne, .fillGap, .sayBetter,
+                                        .wellUsed, .trueOrFalse, .wellSaid, .pair]
+
+    /// The slips a warm-up forgives before it ends.
+    static let warmupSlips = 3
 
     var id: String { rawValue }
 
@@ -22,6 +35,17 @@ enum GameMode: String, Identifiable {
         case .shuffle: return "Game shuffle"
         case .daily: return "Challenge of the day"
         case .review: return "Review"
+        case .define: return "Define"
+        case .rightWord: return "The right word"
+        case .oddOne: return "Odd one out"
+        case .fillGap: return "Fill the gap"
+        case .sayBetter: return "Say it better"
+        case .wellUsed: return "Well used?"
+        case .trueOrFalse: return "True or false?"
+        case .wellSaid: return "Well said?"
+        case .pair: return "Pairs"
+        case .warmup: return "Warm-up"
+        case .missed: return "Your missed words"
         }
     }
 
@@ -33,7 +57,11 @@ enum GameMode: String, Identifiable {
         case .perfection: return "obj_trophy"
         case .shuffle: return "obj_books"
         case .daily: return "obj_letter"
-        case .review: return "obj_magnifier"
+        case .review, .missed: return "obj_magnifier"
+        case .warmup: return "obj_flame"
+        case .define, .rightWord, .oddOne, .fillGap, .sayBetter: return "obj_openbook"
+        case .wellUsed, .trueOrFalse, .pair: return "obj_idea"
+        case .wellSaid: return "obj_bubble"
         }
     }
 
@@ -45,7 +73,9 @@ enum GameMode: String, Identifiable {
         case .perfection: return Color.amber.opacity(0.14)
         case .shuffle: return Color.lagoon.opacity(0.12)
         case .daily: return Color.blueTint
-        case .review: return Color.plum.opacity(0.1)
+        case .review, .missed: return Color.plum.opacity(0.1)
+        case .warmup: return Color.coral.opacity(0.1)
+        default: return Color.blueTint
         }
     }
 
@@ -57,6 +87,17 @@ enum GameMode: String, Identifiable {
         case .shuffle: return "Ten questions, a mix of all games"
         case .daily: return "Five rare words, one try a day"
         case .review: return "The words you're about to forget"
+        case .define: return "Pick the right meaning"
+        case .rightWord: return "Find the word behind the meaning"
+        case .oddOne: return "Three words agree, one doesn't"
+        case .fillGap: return "Complete the sentence"
+        case .sayBetter: return "Swap a plain word for a finer one"
+        case .wellUsed: return "Is the word in its right place?"
+        case .trueOrFalse: return "Quick verdicts on meanings"
+        case .wellSaid: return "Quotations and expressions"
+        case .pair: return "Match each word to its meaning"
+        case .warmup: return "Three minutes. The third slip ends it."
+        case .missed: return "The words that tripped you up, in games and duels"
         }
     }
 
@@ -70,22 +111,47 @@ enum GameMode: String, Identifiable {
         case .shuffle: return [.riddle, .gap, .synonym, .trueFalse, .guess, .match]
             + (quotes ? [.quoteGap, .quoteAuthor, .quoteTrue] : [])
         case .daily: return [.guess, .gap, .synonym, .trueFalse, .riddle]
-        case .review: return [.riddle, .gap, .synonym, .guess, .trueFalse]
+        case .review, .missed, .warmup: return [.riddle, .gap, .synonym, .guess, .trueFalse]
+        case .define: return [.guess]
+        case .rightWord: return [.riddle]
+        case .oddOne: return [.oddOne]
+        case .fillGap: return [.gap, .gap] + (quotes ? [.quoteGap] : [])
+        case .sayBetter: return [.sayBetter]
+        case .wellUsed: return [.wellUsed]
+        case .trueOrFalse: return [.trueFalse, .trueFalse] + (quotes ? [.quoteTrue] : [])
+        case .wellSaid: return (quotes ? [.quoteAuthor, .quoteTrue, .quoteGap] : []) + [.idiom, .idiom]
+        case .pair: return [.match]
         }
     }
 
     /// The number of questions, for modes that end after a fixed count.
     var questionLimit: Int? {
         switch self {
-        case .sprint, .shuffle, .review: return 10
+        case .sprint, .shuffle, .review, .missed: return 10
+        case .define, .rightWord, .oddOne, .fillGap, .sayBetter, .wellUsed, .trueOrFalse, .wellSaid: return 10
+        case .pair: return 5
         case .daily: return DailyChallenge.questions
-        case .rush, .perfection: return nil
+        case .rush, .perfection, .warmup: return nil
         }
     }
 
     /// The length in seconds, for modes played against the clock.
     var timeLimit: Double? {
-        self == .rush ? 60 : nil
+        switch self {
+        case .rush: return 60
+        case .warmup: return 180
+        default: return nil
+        }
+    }
+
+    /// Modes that go straight on to the next question, the clock running.
+    var isFast: Bool {
+        self == .rush || self == .warmup
+    }
+
+    /// Modes that ask their own list of words, in order, once each.
+    var keepsOrder: Bool {
+        self == .daily || self == .review || self == .missed
     }
 
     /// The points a finished game earns: a little for taking part, more for each right answer.
@@ -122,6 +188,7 @@ final class ReviewStore {
         reviewDates[lemma] = UserStore.dayString(Date())
         UserDefaults.standard.set(boxes, forKey: ReviewStore.key)
         UserDefaults.standard.set(reviewDates, forKey: ReviewStore.datesKey)
+        MissedWords.shared.note(lemma, correct: correct)
         UserStore.shared.reviewChanged()
     }
 
@@ -177,6 +244,7 @@ struct GameView: View {
     @State private var question: LevelQuestion?
     @State private var queue: [Word] = []
     @State private var quotes: [QuoteItem] = []
+    @State private var idioms: [Idiom] = []
     @State private var asked = 0
     @State private var correct = 0
     @State private var picked: String?
@@ -224,6 +292,7 @@ struct GameView: View {
         switch mode {
         case .daily: return DailyChallenge.words
         case .review: return pool ?? ReviewStore.shared.due()
+        case .missed: return pool ?? MissedWords.shared.words
         default: return pool
         }
     }
@@ -335,10 +404,16 @@ struct GameView: View {
                 .padding(.horizontal, 16)
             Spacer()
             Image("mascot_zen").resizable().scaledToFit().frame(height: 170)
-            Text(tr(mode == .review ? "Nothing to review" : "Nothing here yet"))
+            Text(tr(mode == .review ? "Nothing to review" : (mode == .missed ? "No missed words" : "Nothing here yet")))
                 .font(.slab(26))
                 .multilineTextAlignment(.center)
-            if mode == .review {
+            if mode == .missed {
+                Text(tr("Every word you miss in a game, a level or a duel waits for you here, until you get it right."))
+                    .font(.figtree(16))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else if mode == .review {
                 Text(tr("Read a few words and play a game: the ones you might forget will wait for you here."))
                     .font(.figtree(16))
                     .foregroundStyle(Color.muted)
@@ -385,6 +460,11 @@ struct GameView: View {
     }
 
     private var statusText: String {
+        if mode == .warmup, let limit = mode.timeLimit {
+            let left = Int(max(limit - elapsed, 0).rounded(.up))
+            let slips = max(GameMode.warmupSlips - (asked - correct), 0)
+            return String(format: "%d:%02d", left / 60, left % 60) + " · " + String(repeating: "♥", count: slips)
+        }
         if let limit = mode.timeLimit {
             return "\(Int(max(limit - elapsed, 0).rounded(.up))) s"
         }
@@ -489,7 +569,7 @@ struct GameView: View {
 
                     HStack(spacing: 10) {
                         stat("+\(earned)", "XP", "bolt.fill", .brandBlue)
-                        if mode != .daily && mode != .review {
+                        if !mode.keepsOrder {
                             stat("\(best)", tr("Best"), "trophy.fill", .amber)
                         }
                         stat("\(UserStore.shared.streak)", tr("Day streak"), "flame.fill", .coral)
@@ -578,7 +658,8 @@ struct GameView: View {
         case .sprint: return tr("right out of %@, in %@ seconds", "\(asked)", elapsed.formatted(.number.precision(.fractionLength(1)).locale(Translations.locale)))
         case .rush: return "right answers in 60 seconds"
         case .perfection: return "in a row before your first mistake"
-        case .shuffle, .daily, .review: return tr("right out of %@", "\(asked)")
+        case .warmup: return tr("right answers, %@ slips", "\(asked - correct)")
+        default: return tr("right out of %@", "\(asked)")
         }
     }
 
@@ -587,7 +668,7 @@ struct GameView: View {
     private func start() {
         // Nothing starts on a locked topic, or without a question to ask.
         guard !locked else { return }
-        cached = mode == .daily || mode == .review ? freshSource() : pool
+        cached = mode.keepsOrder ? freshSource() : pool
         guard GameView.canPlay(pool: source) else { return }
         asked = 0
         correct = 0
@@ -603,6 +684,7 @@ struct GameView: View {
         queue = firstQueue()
         // A topic's game stays on its words; the others also ask about quotations.
         quotes = pool == nil ? QuoteBank.all.shuffled() : []
+        idioms = pool == nil ? ExpressionCatalog.all.shuffled() : []
         Analytics.track("game_started", [
             "mode": mode.rawValue, "topic": title, "pool": source?.count, "best": best
         ])
@@ -612,7 +694,7 @@ struct GameView: View {
     /// The words in the order they are asked: the challenge and the review keep their own order.
     private func firstQueue() -> [Word] {
         switch mode {
-        case .daily, .review: return source ?? []
+        case .daily, .review, .missed: return source ?? []
         default: return ReviewStore.shared.pick(count: 40, from: source)
         }
     }
@@ -623,7 +705,7 @@ struct GameView: View {
             return
         }
         if queue.isEmpty {
-            queue = mode == .daily || mode == .review ? [] : ReviewStore.shared.pick(count: 40, from: source)
+            queue = mode.keepsOrder ? [] : ReviewStore.shared.pick(count: 40, from: source)
         }
         guard !queue.isEmpty else {
             finish()
@@ -634,6 +716,11 @@ struct GameView: View {
         if kind.isQuote {
             if let quote = quotes.popLast() {
                 made = LevelQuestions.quote(kind, for: quote, choices: 4)
+            }
+            if made == nil { kind = .riddle }
+        } else if kind == .idiom {
+            if let idiom = idioms.popLast() {
+                made = DrillQuestions.idiom(idiom)
             }
             if made == nil { kind = .riddle }
         }
@@ -686,7 +773,9 @@ struct GameView: View {
         }
         // A moment to see the answer, then the answer in full; in Rush, only the
         // answer marked, so the minute goes on.
-        if mode == .rush {
+        if mode == .warmup, asked - correct >= GameMode.warmupSlips {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { finish() }
+        } else if mode.isFast {
             DispatchQueue.main.asyncAfter(deadline: .now() + (right ? 0.45 : 1.1)) {
                 guard !finished else { return }
                 next()
@@ -705,7 +794,7 @@ struct GameView: View {
             "mode": mode.rawValue, "topic": title, "asked": asked, "correct_count": correct,
             "seconds": Int(elapsed), "best": best, "new_best": correct > best
         ])
-        newBest = correct > best && best > 0 && mode != .daily && mode != .review
+        newBest = correct > best && best > 0 && !mode.keepsOrder
         ReviewStore.shared.saveBest(correct, for: mode)
         // The challenge pays once a day; a second go is only for fun.
         let pays = mode != .daily || !DailyChallenge.doneToday

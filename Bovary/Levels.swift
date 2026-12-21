@@ -190,6 +190,14 @@ enum LevelKind: String {
     case quoteAuthor
     /// A quotation and a name: true or false?
     case quoteTrue
+    /// Three close words and one that doesn't belong.
+    case oddOne
+    /// A sentence with a plain word: which finer word could take its place?
+    case sayBetter
+    /// A word in a sentence: well used or misused?
+    case wellUsed
+    /// An expression of the language: what does it mean?
+    case idiom
 
     var isQuote: Bool {
         self == .quoteGap || self == .quoteAuthor || self == .quoteTrue
@@ -211,6 +219,8 @@ struct LevelQuestion: Identifiable {
     var quote: QuoteItem? = nil
     /// The words of a matching board.
     var pairs: [Word] = []
+    /// The expression asked about.
+    var idiom: Idiom? = nil
 
     /// A single word on the card is drawn large.
     var promptIsWord: Bool {
@@ -226,12 +236,16 @@ struct LevelQuestion: Identifiable {
         case .trueFalse, .quoteTrue: return "True or false?"
         case .match: return "Match"
         case .quoteAuthor: return "Who said it?"
+        case .oddOne: return "Odd one out"
+        case .sayBetter: return "Say it better"
+        case .wellUsed: return "Well used?"
+        case .idiom: return "Expression"
         }
     }
 
     /// What is recorded and shown for it: the word, or the quotation's author.
     var subject: String {
-        word?.text ?? quote?.author ?? ""
+        word?.text ?? quote?.author ?? idiom?.expression ?? ""
     }
 }
 
@@ -297,7 +311,13 @@ enum LevelQuestions {
         case .listen:
             return LevelQuestion(kind: .listen, word: word, bubble: tr("Listen. Which word did you hear?"),
                                  prompt: "", options: wordOptions(word, choices: choices), answer: word.text)
-        case .riddle, .quoteGap, .quoteAuthor, .quoteTrue:
+        case .oddOne:
+            if let question = DrillQuestions.oddOne(word) { return question }
+        case .sayBetter:
+            if let question = DrillQuestions.sayBetter(word, choices: choices) { return question }
+        case .wellUsed:
+            if let question = DrillQuestions.wellUsed(word) { return question }
+        case .riddle, .quoteGap, .quoteAuthor, .quoteTrue, .idiom:
             break
         }
         return LevelQuestion(kind: .riddle, word: word, bubble: tr("Which word hides behind this?"),

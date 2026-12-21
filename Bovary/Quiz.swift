@@ -611,6 +611,8 @@ struct QuizRevealCard: View {
     var body: some View {
         if let quote = question.quote {
             QuoteRevealCard(quote: quote, right: right)
+        } else if let idiom = question.idiom {
+            IdiomRevealCard(idiom: idiom, right: right)
         } else if question.kind == .match, !question.pairs.isEmpty {
             MatchRevealCard(words: question.pairs, right: right)
         } else if let word = question.word {
@@ -636,7 +638,7 @@ struct QuizQuestionView: View {
                 MatchBoard(words: question.pairs, onDone: onMatched)
             } else {
                 promptCard
-                if question.kind == .trueFalse || question.kind == .quoteTrue {
+                if question.kind == .trueFalse || question.kind == .quoteTrue || question.kind == .wellUsed {
                     HStack(spacing: 10) {
                         ForEach(question.options, id: \.self) { option in
                             trueFalseButton(option)
