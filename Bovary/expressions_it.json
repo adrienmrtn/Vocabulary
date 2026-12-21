@@ -886,5 +886,1337 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "it-rimanere-di-stucco",
+  "expression": "Rimanere di stucco",
+  "meaning": "Restare immobili per lo stupore.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Seicento",
+  "hook": "Una statua non può che restare a bocca aperta.",
+  "story": [
+   {
+    "title": "Lo stucco",
+    "text": "Lo stucco è un impasto di gesso, calce e polvere di marmo con cui gli artigiani modellavano decorazioni e statue nei palazzi e nelle chiese."
+   },
+   {
+    "title": "Le figure immobili",
+    "text": "Nelle sale barocche, angeli e figure di stucco restano fermi per sempre, con la stessa espressione."
+   },
+   {
+    "title": "Lo stupore",
+    "text": "Chi rimane di stucco è così sbalordito da sembrare una di quelle statue: incapace di muoversi o di parlare."
+   }
+  ],
+  "today": "Si rimane di stucco davanti a una notizia o a un gesto del tutto inatteso.",
+  "examples": [
+   "Quando mi ha detto che si sposava, sono rimasto di stucco.",
+   "Il pubblico è rimasto di stucco davanti al finale."
+  ],
+  "quiz": {
+   "question": "Che cos'è lo stucco?",
+   "choices": [
+    "Un impasto per decorazioni e statue",
+    "Un tipo di legno",
+    "Un dolce"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-fare-il-portoghese",
+  "expression": "Fare il portoghese",
+  "meaning": "Entrare a uno spettacolo o salire su un mezzo senza pagare.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Settecento",
+  "hook": "Che c'entrano i portoghesi con il biglietto?",
+  "story": [
+   {
+    "title": "Un privilegio a Roma",
+    "text": "Secondo la tradizione romana, in occasione di uno spettacolo offerto dall'ambasciata del Portogallo, i cittadini portoghesi potevano entrare gratis."
+   },
+   {
+    "title": "I finti stranieri",
+    "text": "Molti romani approfittarono dichiarandosi portoghesi alla porta, pur non sapendo una parola di portoghese."
+   },
+   {
+    "title": "Una storia popolare",
+    "text": "La vicenda è raccontata in varie versioni e non è documentata con precisione, ma il nome è rimasto a chi non paga il biglietto."
+   }
+  ],
+  "today": "Fa il portoghese chi si intrufola senza pagare a teatro, al cinema o sul tram.",
+  "examples": [
+   "Sul bus i controllori hanno beccato tre ragazzi che facevano i portoghesi.",
+   "Allo stadio c'era chi faceva il portoghese scavalcando il cancello."
+  ],
+  "quiz": {
+   "question": "Chi poteva entrare gratis secondo la tradizione?",
+   "choices": [
+    "I cittadini portoghesi",
+    "I bambini",
+    "I soldati"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-essere-al-settimo-cielo",
+  "expression": "Essere al settimo cielo",
+  "meaning": "Essere felicissimi.",
+  "level": 1,
+  "theme": "church",
+  "era": "Medioevo",
+  "hook": "Quanti cieli c'erano sopra la Terra?",
+  "story": [
+   {
+    "title": "Il cosmo antico",
+    "text": "Secondo l'astronomia di Tolomeo, la Terra era circondata da cieli concentrici, uno per ciascun pianeta, e oltre questi si trovava la sede di Dio."
+   },
+   {
+    "title": "I cieli di Dante",
+    "text": "Nel Paradiso di Dante, il settimo cielo è quello di Saturno, dove si trovano gli spiriti contemplativi, ormai vicinissimi a Dio."
+   },
+   {
+    "title": "La beatitudine",
+    "text": "Nella tradizione ebraica e islamica, il settimo cielo è il più alto. Esservi è il massimo della felicità."
+   }
+  ],
+  "today": "Si è al settimo cielo quando si prova una gioia enorme.",
+  "examples": [
+   "Da quando ha avuto la borsa di studio è al settimo cielo.",
+   "Il nonno era al settimo cielo con tutti i nipoti a pranzo."
+  ],
+  "quiz": {
+   "question": "Nel Paradiso di Dante, a quale pianeta corrisponde il settimo cielo?",
+   "choices": [
+    "Marte",
+    "Saturno",
+    "Giove"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-prendere-un-granchio",
+  "expression": "Prendere un granchio",
+  "meaning": "Commettere un errore, sbagliarsi grossolanamente.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Cinquecento",
+  "hook": "Si cercava un pesce, si trova un granchio.",
+  "story": [
+   {
+    "title": "La pesca",
+    "text": "Il pescatore che tira su la lenza sentendo un peso spera in un bel pesce."
+   },
+   {
+    "title": "La delusione",
+    "text": "Invece, a volte, trova attaccato un granchio, che ha poco valore e magari gli pizzica le dita."
+   },
+   {
+    "title": "L'abbaglio",
+    "text": "Prendere un granchio è dunque scambiare una cosa per un'altra, prendere un abbaglio."
+   }
+  ],
+  "today": "Prende un granchio chi si sbaglia clamorosamente.",
+  "examples": [
+   "Ho preso un granchio: la riunione era domani, non oggi.",
+   "Il giornalista ha preso un granchio con quella notizia."
+  ],
+  "quiz": {
+   "question": "Cosa trova il pescatore al posto del pesce?",
+   "choices": [
+    "Un granchio",
+    "Una scarpa",
+    "Una conchiglia"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-andare-a-monte",
+  "expression": "Andare a monte",
+  "meaning": "Fallire, non realizzarsi.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Cinquecento",
+  "hook": "Il monte è quello delle carte da gioco.",
+  "story": [
+   {
+    "title": "Il mazzo",
+    "text": "Nei giochi di carte, il «monte» è il mucchio delle carte non ancora distribuite o già giocate."
+   },
+   {
+    "title": "La mano annullata",
+    "text": "Quando una mano veniva annullata, per un errore nella distribuzione o perché nessuno poteva vincere, le carte tornavano al monte e si ricominciava."
+   },
+   {
+    "title": "I progetti",
+    "text": "Così un affare, un matrimonio o un viaggio che va a monte è annullato, come una mano da rifare."
+   }
+  ],
+  "today": "Un progetto va a monte quando salta all'ultimo.",
+  "examples": [
+   "Il viaggio è andato a monte per lo sciopero.",
+   "Le nozze sono andate a monte una settimana prima."
+  ],
+  "quiz": {
+   "question": "Che cos'era il «monte» nei giochi di carte?",
+   "choices": [
+    "Il mucchio delle carte",
+    "La posta in gioco",
+    "Il tavolo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-avere-la-coda-di-paglia",
+  "expression": "Avere la coda di paglia",
+  "meaning": "Sentirsi in colpa e reagire troppo a ogni allusione.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Seicento",
+  "hook": "Una volpe con un problema.",
+  "story": [
+   {
+    "title": "La favola",
+    "text": "Si racconta di una volpe che aveva perso la coda in una trappola. Per non essere derisa, se ne fece fare una di paglia."
+   },
+   {
+    "title": "La paura del fuoco",
+    "text": "Da quel giorno, la volpe viveva nel terrore di avvicinarsi a un focolare: bastava una scintilla per tradirla."
+   },
+   {
+    "title": "Il colpevole",
+    "text": "Chi ha la coda di paglia teme sempre che qualcuno scopra la sua colpa, e si mette sulla difensiva al minimo accenno."
+   }
+  ],
+  "today": "Ha la coda di paglia chi si sente chiamato in causa anche quando non si parla di lui.",
+  "examples": [
+   "Perché ti arrabbi? Hai forse la coda di paglia?",
+   "Chi ha la coda di paglia reagisce subito alle critiche."
+  ],
+  "quiz": {
+   "question": "Di che cosa aveva paura la volpe con la coda di paglia?",
+   "choices": [
+    "Dell'acqua",
+    "Del fuoco",
+    "Dei cani"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-lavarsene-le-mani",
+  "expression": "Lavarsene le mani",
+  "meaning": "Rifiutare ogni responsabilità.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antichità",
+  "hook": "Un gesto davanti alla folla di Gerusalemme.",
+  "story": [
+   {
+    "title": "Il processo",
+    "text": "Secondo il Vangelo di Matteo, Ponzio Pilato, governatore romano della Giudea, non trova colpe in Gesù, ma la folla ne chiede la condanna."
+   },
+   {
+    "title": "L'acqua",
+    "text": "Pilato si fa portare dell'acqua e si lava le mani davanti a tutti, dicendo: «Non sono responsabile di questo sangue»."
+   },
+   {
+    "title": "Un gesto celebre",
+    "text": "Lavarsene le mani significa da allora disinteressarsi di una faccenda, scaricando la colpa su altri."
+   }
+  ],
+  "today": "Se ne lava le mani chi si tira fuori da una questione scomoda.",
+  "examples": [
+   "Il direttore se n'è lavato le mani e ci ha lasciato il problema.",
+   "Io me ne lavo le mani: fate come volete."
+  ],
+  "quiz": {
+   "question": "Chi si lavò le mani davanti alla folla?",
+   "choices": [
+    "Erode",
+    "Ponzio Pilato",
+    "Pietro"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-la-figura-del-cioccolataio",
+  "expression": "Fare la figura del cioccolataio",
+  "meaning": "Fare una pessima figura.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Ottocento",
+  "hook": "A Torino, un re non voleva sembrare un cioccolataio.",
+  "story": [
+   {
+    "title": "La Torino del cioccolato",
+    "text": "Nell'Ottocento Torino era la capitale del cioccolato, e alcuni cioccolatieri erano diventati ricchissimi."
+   },
+   {
+    "title": "La carrozza",
+    "text": "Si racconta che uno di loro girasse per la città con una carrozza più sfarzosa di quella del re Carlo Felice. Il sovrano, per non sfigurare, rinunciò a uscire con la sua o la fece rinnovare."
+   },
+   {
+    "title": "Il confronto",
+    "text": "Così, per i torinesi, fare la figura del cioccolataio divenne sinonimo di sfigurare, di rimediare una brutta figura. La storia ha varie versioni."
+   }
+  ],
+  "today": "Si fa la figura del cioccolataio quando ci si rende ridicoli in pubblico.",
+  "examples": [
+   "Senza regalo alla festa ho fatto la figura del cioccolataio.",
+   "Studia, se no all'esame fai la figura del cioccolataio."
+  ],
+  "quiz": {
+   "question": "In quale città nasce l'espressione?",
+   "choices": [
+    "Napoli",
+    "Torino",
+    "Milano"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-essere-alla-frutta",
+  "expression": "Essere alla frutta",
+  "meaning": "Essere alla fine, sfiniti, senza più risorse.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Novecento",
+  "hook": "Il pranzo italiano ha un ordine preciso.",
+  "story": [
+   {
+    "title": "Le portate",
+    "text": "Nel pranzo tradizionale si comincia con l'antipasto, si prosegue con primo e secondo, e la frutta arriva per ultima."
+   },
+   {
+    "title": "La fine del pasto",
+    "text": "Quando si è alla frutta, il pranzo è quasi finito: non resta molto altro da mangiare."
+   },
+   {
+    "title": "Agli sgoccioli",
+    "text": "Essere alla frutta significa essere arrivati al limite, non avere più energie o idee."
+   }
+  ],
+  "today": "Si è alla frutta quando si è esausti o quando una situazione è arrivata al capolinea.",
+  "examples": [
+   "Dopo tre notti in bianco sono alla frutta.",
+   "Se il governo propone questo, siamo alla frutta."
+  ],
+  "quiz": {
+   "question": "In che momento del pranzo arriva la frutta?",
+   "choices": [
+    "All'inizio",
+    "Alla fine",
+    "Tra primo e secondo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-orecchie-da-mercante",
+  "expression": "Fare orecchie da mercante",
+  "meaning": "Fingere di non sentire.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Trecento",
+  "hook": "Il mercante sente solo quello che gli conviene.",
+  "story": [
+   {
+    "title": "Al mercato",
+    "text": "Al mercato i clienti chiedono sconti, dilazioni, favori. Il mercante astuto finge di non sentire le richieste che non gli convengono."
+   },
+   {
+    "title": "Udito selettivo",
+    "text": "Ma basta che qualcuno parli di comprare perché le sue orecchie si rizzino subito."
+   },
+   {
+    "title": "Un vecchio modo di dire",
+    "text": "L'espressione è antichissima e descrive chi ignora volutamente ciò che non vuole ascoltare."
+   }
+  ],
+  "today": "Fa orecchie da mercante chi finge di non capire una richiesta scomoda.",
+  "examples": [
+   "Gli ho chiesto di restituirmi i soldi, ma fa orecchie da mercante.",
+   "Il comune fa orecchie da mercante alle proteste."
+  ],
+  "quiz": {
+   "question": "Perché il mercante finge di non sentire?",
+   "choices": [
+    "Perché è sordo",
+    "Per evitare richieste che non gli convengono",
+    "Perché parla un'altra lingua"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-il-mea-culpa",
+  "expression": "Fare il mea culpa",
+  "meaning": "Ammettere i propri errori.",
+  "level": 1,
+  "theme": "church",
+  "era": "Medioevo",
+  "hook": "Tre colpi sul petto durante la messa.",
+  "story": [
+   {
+    "title": "Il Confiteor",
+    "text": "Nella preghiera latina del Confiteor, recitata all'inizio della messa, il fedele confessa i propri peccati."
+   },
+   {
+    "title": "Mea culpa",
+    "text": "Ripete: «mea culpa, mea culpa, mea maxima culpa», per mia colpa, battendosi il petto tre volte."
+   },
+   {
+    "title": "Fuori dalla chiesa",
+    "text": "Fare il mea culpa significa oggi riconoscere pubblicamente di aver sbagliato."
+   }
+  ],
+  "today": "Si fa il mea culpa quando si ammette un errore senza scuse.",
+  "examples": [
+   "L'allenatore ha fatto il mea culpa dopo la sconfitta.",
+   "Faccio il mea culpa: avrei dovuto avvisarvi."
+  ],
+  "quiz": {
+   "question": "In quale preghiera si dice «mea culpa»?",
+   "choices": [
+    "Padre nostro",
+    "Confiteor",
+    "Ave Maria"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-il-diavolo-a-quattro",
+  "expression": "Fare il diavolo a quattro",
+  "meaning": "Fare un gran baccano; darsi da fare in ogni modo.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Medioevo",
+  "hook": "Il teatro medievale amava i diavoli.",
+  "story": [
+   {
+    "title": "Le sacre rappresentazioni",
+    "text": "Nel Medioevo, nelle piazze si recitavano drammi religiosi. Le scene con i diavoli erano le più amate dal pubblico."
+   },
+   {
+    "title": "La grande diavoleria",
+    "text": "In Francia si distinguevano le piccole diavolerie, con meno di quattro diavoli, e le grandi, con quattro diavoli che saltavano, urlavano e facevano esplodere petardi."
+   },
+   {
+    "title": "Il chiasso",
+    "text": "Dal francese «faire le diable à quatre» è nato il nostro modo di dire: fare un fracasso infernale, o agitarsi per ottenere qualcosa."
+   }
+  ],
+  "today": "Fa il diavolo a quattro chi strepita o si agita moltissimo.",
+  "examples": [
+   "I bambini hanno fatto il diavolo a quattro tutto il pomeriggio.",
+   "Ha fatto il diavolo a quattro per avere quel posto."
+  ],
+  "quiz": {
+   "question": "Quanti diavoli c'erano nelle «grandi diavolerie»?",
+   "choices": [
+    "Due",
+    "Quattro",
+    "Sette"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-essere-nato-con-la-camicia",
+  "expression": "Essere nato con la camicia",
+  "meaning": "Essere molto fortunati.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antichità",
+  "hook": "Una camicia che si porta alla nascita.",
+  "story": [
+   {
+    "title": "Il velo del neonato",
+    "text": "Raramente un bambino nasce ancora avvolto da una parte delle membrane del sacco amniotico, come da un velo."
+   },
+   {
+    "title": "Un segno di fortuna",
+    "text": "Fin dall'antichità questo velo, la «camicia», era considerato un presagio di buona sorte. Lo si conservava come un amuleto."
+   },
+   {
+    "title": "I marinai",
+    "text": "Si credeva perfino che proteggesse dall'annegamento, e alcuni marinai lo compravano. Chi nasce con la camicia ha la fortuna dalla sua."
+   }
+  ],
+  "today": "È nato con la camicia chi ha sempre la fortuna dalla sua parte.",
+  "examples": [
+   "Ha vinto di nuovo alla lotteria: è proprio nato con la camicia.",
+   "È uscito illeso dall'incidente, è nato con la camicia."
+  ],
+  "quiz": {
+   "question": "Che cos'è la «camicia» del neonato?",
+   "choices": [
+    "Una parte delle membrane amniotiche",
+    "Il primo vestito",
+    "Una coperta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-avere-voce-in-capitolo",
+  "expression": "Avere voce in capitolo",
+  "meaning": "Avere autorità per dire la propria.",
+  "level": 2,
+  "theme": "church",
+  "era": "Medioevo",
+  "hook": "Il capitolo era un'assemblea di religiosi.",
+  "story": [
+   {
+    "title": "Il capitolo",
+    "text": "Nei monasteri e nelle cattedrali, il capitolo è l'assemblea dei monaci o dei canonici, che si riunisce nella sala capitolare."
+   },
+   {
+    "title": "Il nome",
+    "text": "Prende il nome dall'uso di leggere, all'inizio della riunione, un capitolo della regola, come quella di san Benedetto."
+   },
+   {
+    "title": "Chi poteva votare",
+    "text": "Solo i membri effettivi potevano parlare e votare. Novizi e ospiti non avevano voce in capitolo."
+   }
+  ],
+  "today": "Ha voce in capitolo chi può influire su una decisione.",
+  "examples": [
+   "Su questi temi gli studenti hanno voce in capitolo.",
+   "In cucina, la nonna è l'unica ad avere voce in capitolo."
+  ],
+  "quiz": {
+   "question": "Che cos'era il capitolo?",
+   "choices": [
+    "L'assemblea dei monaci o dei canonici",
+    "Un libro della Bibbia",
+    "Un tribunale"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-il-gioco-non-vale-la-candela",
+  "expression": "Il gioco non vale la candela",
+  "meaning": "Lo sforzo non vale il risultato.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Cinquecento",
+  "hook": "Si giocava a lume di candela.",
+  "story": [
+   {
+    "title": "Le serate al tavolo",
+    "text": "Prima dell'elettricità, le partite a carte serali si giocavano alla luce delle candele, che costavano care."
+   },
+   {
+    "title": "Il conto",
+    "text": "Se la posta in gioco era bassa, il guadagno poteva non bastare nemmeno a pagare la candela consumata."
+   },
+   {
+    "title": "Un calcolo di convenienza",
+    "text": "L'espressione, arrivata dal francese, indica un'impresa che costa più di quanto renda."
+   }
+  ],
+  "today": "Si dice che il gioco non vale la candela quando non conviene impegnarsi.",
+  "examples": [
+   "Tre ore di coda per uno sconto di cinque euro? Il gioco non vale la candela.",
+   "Ho rinunciato al ricorso: il gioco non valeva la candela."
+  ],
+  "quiz": {
+   "question": "Perché la candela contava tanto?",
+   "choices": [
+    "Era cara e serviva a giocare la sera",
+    "Era un premio",
+    "Era un portafortuna"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-rendere-pan-per-focaccia",
+  "expression": "Rendere pan per focaccia",
+  "meaning": "Ricambiare un torto con un altro torto.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Trecento",
+  "hook": "La focaccia era più preziosa del pane?",
+  "story": [
+   {
+    "title": "Pane e focaccia",
+    "text": "Pane e focaccia sono fatti con la stessa pasta. Restituire pane a chi ti ha dato focaccia è rispondere con qualcosa di simile."
+   },
+   {
+    "title": "Boccaccio",
+    "text": "Il modo di dire è antichissimo: Boccaccio lo usa già nel Decameron, nel Trecento, in una novella di vendette tra amici."
+   },
+   {
+    "title": "La vendetta",
+    "text": "Rendere pan per focaccia significa rispondere a un'offesa con un'offesa equivalente."
+   }
+  ],
+  "today": "Si rende pan per focaccia quando ci si vendica di uno sgarbo ricevuto.",
+  "examples": [
+   "Mi ha preso in giro davanti a tutti, ma gli ho reso pan per focaccia.",
+   "Non rendere pan per focaccia, lascia perdere."
+  ],
+  "quiz": {
+   "question": "Quale scrittore usa già l'espressione nel Trecento?",
+   "choices": [
+    "Boccaccio",
+    "Manzoni",
+    "Leopardi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-il-dado-e-tratto",
+  "expression": "Il dado è tratto",
+  "meaning": "La decisione è presa, non si torna indietro.",
+  "level": 1,
+  "theme": "war",
+  "era": "49 a.C.",
+  "hook": "Un fiume, un generale e una frase in latino.",
+  "story": [
+   {
+    "title": "Il Rubicone",
+    "text": "Nel gennaio del 49 a.C., Giulio Cesare si trova con una legione sul Rubicone, il fiume che segna il confine tra la Gallia Cisalpina e l'Italia."
+   },
+   {
+    "title": "La legge",
+    "text": "Un generale non poteva varcarlo in armi senza dichiarare guerra al Senato."
+   },
+   {
+    "title": "Alea iacta est",
+    "text": "Secondo Svetonio, Cesare passa il fiume dicendo «alea iacta est»: il dado è tratto. Da quel momento, la guerra civile è inevitabile."
+   }
+  ],
+  "today": "Si dice «il dado è tratto» quando si è presa una decisione irrevocabile.",
+  "examples": [
+   "Ho firmato le dimissioni: il dado è tratto.",
+   "Il dado è tratto, domani partiamo per l'Australia."
+  ],
+  "quiz": {
+   "question": "Quale fiume varcò Cesare?",
+   "choices": [
+    "Il Tevere",
+    "Il Rubicone",
+    "Il Po"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-una-vittoria-di-pirro",
+  "expression": "Una vittoria di Pirro",
+  "meaning": "Una vittoria che costa troppo.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 a.C.",
+  "hook": "Un re che vinceva le battaglie e perdeva la guerra.",
+  "story": [
+   {
+    "title": "Pirro in Italia",
+    "text": "Pirro, re dell'Epiro, sbarca in Italia per aiutare Taranto contro Roma. Nel 280 e nel 279 a.C. sconfigge i Romani a Eraclea e ad Ascoli."
+   },
+   {
+    "title": "Perdite enormi",
+    "text": "Ma perde tanti soldati e ufficiali che non può sostituirli, mentre Roma arruola sempre nuove legioni."
+   },
+   {
+    "title": "Un'altra così",
+    "text": "Secondo Plutarco, Pirro commenta che un'altra vittoria del genere lo avrebbe rovinato."
+   }
+  ],
+  "today": "È una vittoria di Pirro un successo pagato a un prezzo troppo alto.",
+  "examples": [
+   "Abbiamo vinto la causa, ma con quelle spese è una vittoria di Pirro.",
+   "Ha avuto ragione nella discussione, ma ha perso l'amico: vittoria di Pirro."
+  ],
+  "quiz": {
+   "question": "Contro chi combatteva Pirro?",
+   "choices": [
+    "Cartagine",
+    "Roma",
+    "Atene"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-andare-in-visibilio",
+  "expression": "Andare in visibilio",
+  "meaning": "Entusiasmarsi, andare in estasi.",
+  "level": 3,
+  "theme": "church",
+  "era": "Medioevo",
+  "hook": "Una parola latina del Credo diventata italiana.",
+  "story": [
+   {
+    "title": "Il Credo",
+    "text": "Nella messa in latino si recitava il Credo: Dio creatore «visibilium omnium et invisibilium», di tutte le cose visibili e invisibili."
+   },
+   {
+    "title": "Un latino misterioso",
+    "text": "Per i fedeli che non capivano il latino, «visibilium» sembrava una parola solenne, legata a cose meravigliose."
+   },
+   {
+    "title": "Il popolo",
+    "text": "Ne è nato «visibilio», che indica una grande quantità o uno stato di estasi. Andare in visibilio è entusiasmarsi fino a perdere la testa."
+   }
+  ],
+  "today": "Si va in visibilio davanti a qualcosa che ci entusiasma moltissimo.",
+  "examples": [
+   "Il pubblico è andato in visibilio per il concerto.",
+   "Davanti alla torta i bambini sono andati in visibilio."
+  ],
+  "quiz": {
+   "question": "Da quale testo latino viene «visibilio»?",
+   "choices": [
+    "Dal Credo",
+    "Dall'Eneide",
+    "Dalle leggi romane"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-salvare-capra-e-cavoli",
+  "expression": "Salvare capra e cavoli",
+  "meaning": "Risolvere una situazione senza sacrificare nulla.",
+  "level": 2,
+  "theme": "farm",
+  "era": "VIII secolo",
+  "hook": "Un indovinello di oltre mille anni fa.",
+  "story": [
+   {
+    "title": "Il problema",
+    "text": "Un uomo deve attraversare un fiume con un lupo, una capra e dei cavoli. La barca porta solo lui e una cosa alla volta."
+   },
+   {
+    "title": "Il pericolo",
+    "text": "Se lascia soli lupo e capra, il lupo mangia la capra; se lascia capra e cavoli, la capra mangia i cavoli."
+   },
+   {
+    "title": "Alcuino",
+    "text": "L'enigma compare già nelle Propositiones ad acuendos iuvenes attribuite ad Alcuino di York, maestro alla corte di Carlo Magno. Risolverlo significa salvare capra e cavoli."
+   }
+  ],
+  "today": "Si salvano capra e cavoli quando si trova una soluzione che accontenta tutti.",
+  "examples": [
+   "Con quel compromesso ha salvato capra e cavoli.",
+   "Non si possono sempre salvare capra e cavoli."
+  ],
+  "quiz": {
+   "question": "A chi è attribuito l'antico indovinello?",
+   "choices": [
+    "Ad Alcuino di York",
+    "A Esopo",
+    "A Dante"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-non-c-e-trippa-per-gatti",
+  "expression": "Non c'è trippa per gatti",
+  "meaning": "Non c'è niente da guadagnare, non c'è spazio per altre richieste.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "1907",
+  "hook": "Un sindaco di Roma e il bilancio dei gatti.",
+  "story": [
+   {
+    "title": "Ernesto Nathan",
+    "text": "Ernesto Nathan fu sindaco di Roma dal 1907 al 1913, noto per il rigore con cui riorganizzò i conti del Comune."
+   },
+   {
+    "title": "La voce di bilancio",
+    "text": "Si racconta che, esaminando il bilancio, trovasse una spesa per comprare trippa destinata ai gatti che tenevano lontani i topi dagli archivi comunali."
+   },
+   {
+    "title": "Il taglio",
+    "text": "Nathan l'avrebbe cancellata dicendo: «Non c'è trippa per gatti». La storia è forse abbellita, ma l'espressione è rimasta per dire che non ci sono soldi da spendere."
+   }
+  ],
+  "today": "Si dice «non c'è trippa per gatti» per chiudere ogni speranza di guadagno o di concessione.",
+  "examples": [
+   "Chiedete un aumento? Quest'anno non c'è trippa per gatti.",
+   "Con quel portiere in porta, per gli attaccanti non c'è trippa per gatti."
+  ],
+  "quiz": {
+   "question": "A chi era destinata la trippa nel bilancio?",
+   "choices": [
+    "Ai dipendenti",
+    "Ai gatti degli archivi",
+    "Ai poveri"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-tagliare-la-testa-al-toro",
+  "expression": "Tagliare la testa al toro",
+  "meaning": "Risolvere una questione in modo netto e definitivo.",
+  "level": 2,
+  "theme": "court",
+  "era": "Medioevo",
+  "hook": "Un toro decapitato in Piazza San Marco.",
+  "story": [
+   {
+    "title": "La vittoria su Aquileia",
+    "text": "Nel 1162 Venezia sconfisse il patriarca di Aquileia. Come tributo, ogni anno il patriarcato doveva inviare un toro e dodici maiali."
+   },
+   {
+    "title": "Il Giovedì Grasso",
+    "text": "Durante il Giovedì Grasso, in Piazza San Marco, il toro veniva decapitato davanti alla folla con un colpo solo di spada."
+   },
+   {
+    "title": "La decisione netta",
+    "text": "Si spiega spesso così il modo di dire, anche se il legame non è certo. Tagliare la testa al toro è chiudere una questione senza più discussioni."
+   }
+  ],
+  "today": "Si taglia la testa al toro quando si prende una decisione drastica per chiudere un dilemma.",
+  "examples": [
+   "Per tagliare la testa al toro, ho prenotato io il ristorante.",
+   "Tagliamo la testa al toro: votiamo subito."
+  ],
+  "quiz": {
+   "question": "Chi doveva mandare il toro a Venezia?",
+   "choices": [
+    "Il patriarca di Aquileia",
+    "Il papa",
+    "Il doge"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-essere-un-carneade",
+  "expression": "Essere un Carneade",
+  "meaning": "Essere un perfetto sconosciuto.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1827",
+  "hook": "«Carneade! Chi era costui?»",
+  "story": [
+   {
+    "title": "Don Abbondio",
+    "text": "Nel capitolo VIII dei Promessi sposi di Alessandro Manzoni, Don Abbondio legge un libro e incontra un nome che non conosce."
+   },
+   {
+    "title": "La frase celebre",
+    "text": "Si domanda: «Carneade! Chi era costui?». La battuta è diventata una delle più famose della letteratura italiana."
+   },
+   {
+    "title": "Il filosofo",
+    "text": "Carneade era in realtà un filosofo greco del II secolo a.C., molto celebre ai suoi tempi. Manzoni lo ha reso, per sempre, il simbolo dello sconosciuto."
+   }
+  ],
+  "today": "È un Carneade chi nessuno conosce, nonostante magari si dia arie.",
+  "examples": [
+   "Il nuovo ministro è un Carneade per la maggior parte degli italiani.",
+   "Quel candidato era un Carneade fino a ieri."
+  ],
+  "quiz": {
+   "question": "Chi pronuncia la frase «Carneade! Chi era costui?»",
+   "choices": [
+    "Renzo",
+    "Don Abbondio",
+    "Lucia"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-mettere-alla-berlina",
+  "expression": "Mettere alla berlina",
+  "meaning": "Esporre qualcuno al ridicolo pubblico.",
+  "level": 2,
+  "theme": "court",
+  "era": "Medioevo",
+  "hook": "La berlina era una pena vera.",
+  "story": [
+   {
+    "title": "La gogna",
+    "text": "La berlina era una pena infamante: il condannato veniva esposto in piazza, legato a un palo o con un cartello che indicava il suo reato."
+   },
+   {
+    "title": "Lo scherno",
+    "text": "I passanti potevano deriderlo e insultarlo. La vergogna pubblica era la vera punizione."
+   },
+   {
+    "title": "Oggi",
+    "text": "La pena è scomparsa, ma si mette ancora alla berlina chi viene ridicolizzato davanti a tutti, sui giornali o sui social."
+   }
+  ],
+  "today": "Si mette qualcuno alla berlina quando lo si espone allo scherno di tutti.",
+  "examples": [
+   "Il professore lo ha messo alla berlina davanti alla classe.",
+   "I social hanno messo alla berlina il politico per la gaffe."
+  ],
+  "quiz": {
+   "question": "In che cosa consisteva la berlina?",
+   "choices": [
+    "In un'esposizione pubblica infamante",
+    "In una multa",
+    "In un esilio"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-fare-un-buco-nell-acqua",
+  "expression": "Fare un buco nell'acqua",
+  "meaning": "Fallire, ottenere niente.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Cinquecento",
+  "hook": "Provate a scavare nell'acqua.",
+  "story": [
+   {
+    "title": "Un'impresa impossibile",
+    "text": "Chi prova a fare un buco nell'acqua vede il buco richiudersi subito: nessuna traccia del suo lavoro."
+   },
+   {
+    "title": "La fatica sprecata",
+    "text": "L'immagine descrive uno sforzo che non lascia risultati."
+   },
+   {
+    "title": "Fallimenti",
+    "text": "Si fa un buco nell'acqua quando un tentativo non porta a nulla."
+   }
+  ],
+  "today": "Si fa un buco nell'acqua quando un tentativo fallisce del tutto.",
+  "examples": [
+   "Abbiamo cercato le chiavi ovunque, ma abbiamo fatto un buco nell'acqua.",
+   "La polizia ha fatto un buco nell'acqua con quella pista."
+  ],
+  "quiz": {
+   "question": "Che cosa succede al buco fatto nell'acqua?",
+   "choices": [
+    "Resta per sempre",
+    "Si richiude subito",
+    "Si allarga"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-essere-sulla-cresta-dell-onda",
+  "expression": "Essere sulla cresta dell'onda",
+  "meaning": "Essere in un momento di grande successo.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Novecento",
+  "hook": "Il punto più alto del mare.",
+  "story": [
+   {
+    "title": "La cresta",
+    "text": "La cresta è il punto più alto dell'onda, dove si forma la schiuma prima che l'onda si rompa."
+   },
+   {
+    "title": "In alto",
+    "text": "Chi sta sulla cresta è sollevato sopra tutto il resto, visibile da lontano."
+   },
+   {
+    "title": "Il successo",
+    "text": "Essere sulla cresta dell'onda è trovarsi al culmine della popolarità, sapendo però che ogni onda prima o poi si abbassa."
+   }
+  ],
+  "today": "È sulla cresta dell'onda chi vive un momento di grande fama o fortuna.",
+  "examples": [
+   "Quella band è sulla cresta dell'onda da due anni.",
+   "Approfitta finché sei sulla cresta dell'onda."
+  ],
+  "quiz": {
+   "question": "Che cos'è la cresta dell'onda?",
+   "choices": [
+    "Il punto più alto dell'onda",
+    "La spiaggia",
+    "Il fondo del mare"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-essere-una-cassandra",
+  "expression": "Essere una Cassandra",
+  "meaning": "Prevedere sventure senza essere creduti.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antichità",
+  "hook": "Una profetessa condannata a non essere ascoltata.",
+  "story": [
+   {
+    "title": "Il dono di Apollo",
+    "text": "Cassandra, figlia di Priamo re di Troia, ricevette da Apollo il dono della profezia."
+   },
+   {
+    "title": "La maledizione",
+    "text": "Ma quando rifiutò il dio, Apollo la punì: le sue profezie sarebbero state sempre vere, e nessuno le avrebbe mai credute."
+   },
+   {
+    "title": "Troia",
+    "text": "Cassandra avvertì i Troiani del pericolo del cavallo di legno. Non le diedero ascolto, e la città cadde."
+   }
+  ],
+  "today": "Si dà della Cassandra a chi annuncia disgrazie che gli altri non vogliono sentire.",
+  "examples": [
+   "Non fare la Cassandra, vedrai che andrà tutto bene.",
+   "Gli economisti che avevano previsto la crisi erano trattati da Cassandre."
+  ],
+  "quiz": {
+   "question": "Chi diede a Cassandra il dono della profezia?",
+   "choices": [
+    "Zeus",
+    "Apollo",
+    "Atena"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-piove-governo-ladro",
+  "expression": "Piove, governo ladro",
+  "meaning": "Si dà la colpa al governo di qualsiasi cosa.",
+  "level": 2,
+  "theme": "court",
+  "era": "Ottocento",
+  "hook": "Una protesta guastata dalla pioggia.",
+  "story": [
+   {
+    "title": "Il Risorgimento",
+    "text": "Nell'Italia appena unita, i rapporti tra cittadini e governo erano spesso tesi, e la satira politica fioriva."
+   },
+   {
+    "title": "La manifestazione annullata",
+    "text": "Si racconta che a Torino un gruppo di mazziniani avesse organizzato una protesta, guastata da un acquazzone. Un giornale satirico ne fece una vignetta: «Governo ladro, piove!»."
+   },
+   {
+    "title": "L'ironia",
+    "text": "La storia è riferita in modi diversi, ma la frase è rimasta come caricatura di chi incolpa le autorità di tutto, persino del tempo."
+   }
+  ],
+  "today": "Si dice ironicamente «piove, governo ladro» quando qualcuno se la prende con il governo per ogni cosa.",
+  "examples": [
+   "Il treno è in ritardo per la neve? Piove, governo ladro!",
+   "Per lui è sempre colpa dei politici: piove, governo ladro."
+  ],
+  "quiz": {
+   "question": "Che cosa rovinò, secondo la storia, la manifestazione?",
+   "choices": [
+    "La neve",
+    "La pioggia",
+    "La polizia"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-avere-un-asso-nella-manica",
+  "expression": "Avere un asso nella manica",
+  "meaning": "Avere una risorsa nascosta da usare al momento giusto.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Ottocento",
+  "hook": "I bari conoscono bene questo trucco.",
+  "story": [
+   {
+    "title": "Il baro",
+    "text": "Nei giochi di carte, l'asso è spesso la carta più forte."
+   },
+   {
+    "title": "La manica",
+    "text": "I bari nascondevano un asso nella manica per tirarlo fuori nel momento decisivo e vincere la partita."
+   },
+   {
+    "title": "Una carta segreta",
+    "text": "Oggi chi ha un asso nella manica dispone di un argomento o di una risorsa che gli altri non si aspettano."
+   }
+  ],
+  "today": "Ha un asso nella manica chi tiene in serbo una mossa vincente.",
+  "examples": [
+   "Non preoccuparti, ho ancora un asso nella manica.",
+   "L'avvocato aveva un asso nella manica: un testimone a sorpresa."
+  ],
+  "quiz": {
+   "question": "Chi nascondeva l'asso nella manica?",
+   "choices": [
+    "Il baro",
+    "Il mago",
+    "Il mercante"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-dare-il-benservito",
+  "expression": "Dare il benservito",
+  "meaning": "Licenziare, mandare via.",
+  "level": 2,
+  "theme": "court",
+  "era": "Seicento",
+  "hook": "Un certificato diventato congedo.",
+  "story": [
+   {
+    "title": "Il certificato del servo",
+    "text": "Un tempo, il servitore che lasciava una casa riceveva dal padrone un documento che attestava che aveva «ben servito»."
+   },
+   {
+    "title": "Una raccomandazione",
+    "text": "Questo benservito era indispensabile per trovare un nuovo impiego: era una lettera di referenze."
+   },
+   {
+    "title": "L'ironia",
+    "text": "Col tempo, dare il benservito è diventato un modo ironico per dire licenziare o liquidare qualcuno."
+   }
+  ],
+  "today": "Si dà il benservito a qualcuno quando lo si allontana o lo si licenzia.",
+  "examples": [
+   "Dopo l'ennesimo ritardo, l'azienda gli ha dato il benservito.",
+   "Ha dato il benservito al fidanzato."
+  ],
+  "quiz": {
+   "question": "Che cosa attestava il benservito?",
+   "choices": [
+    "Che il servitore aveva lavorato bene",
+    "Un debito",
+    "Un'eredità"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-rompere-il-ghiaccio",
+  "expression": "Rompere il ghiaccio",
+  "meaning": "Superare l'imbarazzo iniziale.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Seicento",
+  "hook": "Una nave che apre la strada alle altre.",
+  "story": [
+   {
+    "title": "I porti gelati",
+    "text": "D'inverno, nei mari del nord, i porti e i fiumi gelavano, bloccando il commercio."
+   },
+   {
+    "title": "La prima nave",
+    "text": "Bisognava che una nave robusta rompesse il ghiaccio per aprire la via alle altre."
+   },
+   {
+    "title": "Le persone",
+    "text": "Rompere il ghiaccio è fare il primo passo per avviare una conversazione o un rapporto."
+   }
+  ],
+  "today": "Si rompe il ghiaccio quando si fa il primo passo per sciogliere un'atmosfera tesa.",
+  "examples": [
+   "Per rompere il ghiaccio ha raccontato una barzelletta.",
+   "Il primo giorno di scuola un gioco aiuta a rompere il ghiaccio."
+  ],
+  "quiz": {
+   "question": "Perché si rompeva il ghiaccio nei porti?",
+   "choices": [
+    "Per aprire la strada alle navi",
+    "Per pescare",
+    "Per fare il bagno"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-essere-una-mosca-bianca",
+  "expression": "Essere una mosca bianca",
+  "meaning": "Essere una persona o una cosa rarissima.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antichità",
+  "hook": "Avete mai visto una mosca bianca?",
+  "story": [
+   {
+    "title": "Una rarità",
+    "text": "Le mosche sono scure: una mosca bianca sarebbe un'eccezione quasi impossibile."
+   },
+   {
+    "title": "Il precedente latino",
+    "text": "Già il poeta Giovenale parlava di «rara avis», un uccello raro, e di un corvo bianco per indicare qualcosa che non si vede mai."
+   },
+   {
+    "title": "L'eccezione",
+    "text": "In italiano si è imposta la mosca bianca: chi è diverso da tutti gli altri, in bene."
+   }
+  ],
+  "today": "È una mosca bianca chi si distingue per una qualità rarissima.",
+  "examples": [
+   "Un politico che mantiene le promesse è una mosca bianca.",
+   "In questa classe, uno studente che legge per piacere è una mosca bianca."
+  ],
+  "quiz": {
+   "question": "Quale animale raro citava già Giovenale?",
+   "choices": [
+    "Un corvo bianco",
+    "Un leone nero",
+    "Un pesce volante"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-tornare-all-ovile",
+  "expression": "Tornare all'ovile",
+  "meaning": "Tornare a casa, alla propria famiglia o al proprio gruppo, dopo essersene allontanati.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antichità",
+  "hook": "Una pecora smarrita e un pastore paziente.",
+  "story": [
+   {
+    "title": "La parabola",
+    "text": "Nei Vangeli, Gesù racconta di un pastore che lascia le novantanove pecore per cercare quella che si è smarrita."
+   },
+   {
+    "title": "La festa",
+    "text": "Quando la ritrova, se la mette sulle spalle e la riporta all'ovile, pieno di gioia."
+   },
+   {
+    "title": "Il ritorno",
+    "text": "Tornare all'ovile significa rientrare tra i propri dopo un periodo di lontananza o di ribellione."
+   }
+  ],
+  "today": "Torna all'ovile chi rientra in famiglia o nel proprio partito dopo un allontanamento.",
+  "examples": [
+   "Dopo due anni all'estero è tornato all'ovile.",
+   "Il deputato è tornato all'ovile dopo la lite col partito."
+  ],
+  "quiz": {
+   "question": "Quante pecore lascia il pastore per cercare quella smarrita?",
+   "choices": [
+    "Dieci",
+    "Novantanove",
+    "Mille"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-mettere-i-bastoni-tra-le-ruote",
+  "expression": "Mettere i bastoni tra le ruote",
+  "meaning": "Ostacolare qualcuno.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Seicento",
+  "hook": "Un vecchio modo di frenare un carro.",
+  "story": [
+   {
+    "title": "Il carro",
+    "text": "I carri non avevano freni come oggi. In discesa, per rallentarli, si infilava un bastone tra i raggi della ruota."
+   },
+   {
+    "title": "Il blocco",
+    "text": "Il bastone impediva alla ruota di girare e il carro si fermava di colpo."
+   },
+   {
+    "title": "Il sabotaggio",
+    "text": "Mettere i bastoni tra le ruote a qualcuno significa bloccarne i progetti, intralciarlo di proposito."
+   }
+  ],
+  "today": "Si mettono i bastoni tra le ruote quando si ostacola volontariamente un'iniziativa.",
+  "examples": [
+   "La burocrazia mette i bastoni tra le ruote alle piccole imprese.",
+   "Smettila di mettermi i bastoni tra le ruote!"
+  ],
+  "quiz": {
+   "question": "A che cosa serviva il bastone nella ruota?",
+   "choices": [
+    "A frenare il carro",
+    "A decorarlo",
+    "A spingerlo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-fare-il-pesce-in-barile",
+  "expression": "Fare il pesce in barile",
+  "meaning": "Fingere indifferenza per non esporsi.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Ottocento",
+  "hook": "Pesci immobili, schiacciati nel barile.",
+  "story": [
+   {
+    "title": "Il pesce conservato",
+    "text": "Acciughe e aringhe si conservavano sotto sale, pigiate in barili di legno, una sull'altra."
+   },
+   {
+    "title": "Immobili",
+    "text": "Nel barile il pesce sta fermo, zitto, senza reagire a ciò che succede fuori."
+   },
+   {
+    "title": "La furbizia",
+    "text": "Fa il pesce in barile chi resta immobile e in silenzio per non compromettersi."
+   }
+  ],
+  "today": "Fa il pesce in barile chi finge di non sapere nulla per non assumersi responsabilità.",
+  "examples": [
+   "Quando il capo ha chiesto chi fosse stato, tutti hanno fatto il pesce in barile.",
+   "Non fare il pesce in barile: dicci cosa pensi."
+  ],
+  "quiz": {
+   "question": "Come si conservava il pesce nel barile?",
+   "choices": [
+    "Sotto sale",
+    "Nel ghiaccio",
+    "Affumicato"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-avere-il-pollice-verde",
+  "expression": "Avere il pollice verde",
+  "meaning": "Essere bravi a coltivare le piante.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Novecento",
+  "hook": "Le mani del giardiniere si colorano.",
+  "story": [
+   {
+    "title": "Il lavoro della terra",
+    "text": "Chi passa ore a curare piante, potare e rinvasare finisce con le dita sporche di terra e di verde."
+   },
+   {
+    "title": "Dall'inglese",
+    "text": "L'espressione si è diffusa nel Novecento, sul modello dell'inglese «green thumb»."
+   },
+   {
+    "title": "Il talento",
+    "text": "Avere il pollice verde significa saper far crescere qualunque pianta, quasi per magia."
+   }
+  ],
+  "today": "Ha il pollice verde chi riesce a far prosperare piante e fiori.",
+  "examples": [
+   "Mia zia ha il pollice verde: il suo balcone è una giungla.",
+   "Io non ho il pollice verde, mi muore anche il cactus."
+  ],
+  "quiz": {
+   "question": "Da quale lingua si è diffusa l'espressione?",
+   "choices": [
+    "Dal francese",
+    "Dall'inglese",
+    "Dal tedesco"
+   ],
+   "answer": 1
+  }
  }
 ]

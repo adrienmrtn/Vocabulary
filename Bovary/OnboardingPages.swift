@@ -363,7 +363,7 @@ struct YearPage: View {
                     .font(.figtree(14, .bold))
                     .foregroundStyle(Color.muted)
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
-                    Text(item.value.formatted())
+                    Text(item.value.formatted(.number.locale(Translations.locale)))
                         .font(last ? Font.hand(52) : Font.slab(24, .heavy))
                         .foregroundStyle(last ? Color.accentPink : Color.ink)
                         .monospacedDigit()
@@ -495,7 +495,7 @@ struct DailyPage: View {
                     .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 3, lineCap: .round))
                     .frame(width: 230, height: 12)
                 HStack(spacing: 6) {
-                    Text(word.pronunciation.isEmpty ? word.partOfSpeech : "\(word.partOfSpeech) · /\(word.pronunciation)/")
+                    Text(word.pronunciation.isEmpty ? word.partOfSpeech : "\(word.partOfSpeech) · \(ipaText(word.pronunciation))")
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
                     Image(systemName: "speaker.wave.2")
@@ -936,7 +936,7 @@ private struct HomeScreenArt: View {
                 VStack(alignment: .leading, spacing: 0) {
                     Text(tr("WORD OF THE DAY"))
                         .font(.figtree(9, .bold))
-                        .tracking(0.8)
+                        .scriptTracking(0.8)
                         .opacity(0.8)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
@@ -1001,7 +1001,7 @@ struct OnboardingWidgetColor: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(tr("WORD OF THE DAY"))
                     .font(.figtree(10, .bold))
-                    .tracking(0.8)
+                    .scriptTracking(0.8)
                     .opacity(0.8)
                 Text(word.text)
                     .font(.slab(28, .heavy))
@@ -1078,7 +1078,7 @@ struct OnboardingThemeCards: View {
                         VStack(alignment: .leading, spacing: 0) {
                             Text(tr("WORD OF THE DAY"))
                                 .font(.figtree(8, .bold))
-                                .tracking(0.6)
+                                .scriptTracking(0.6)
                                 .opacity(0.7)
                                 .lineLimit(1)
                                 .minimumScaleFactor(0.6)
@@ -1650,7 +1650,7 @@ struct ProfilePage: View {
         return VStack(alignment: .leading, spacing: 0) {
             Text(tr("YOUR LEVEL"))
                 .font(.figtree(12, .bold))
-                .tracking(0.8)
+                .scriptTracking(0.8)
                 .foregroundStyle(Color.brandBlue)
             HStack(alignment: .firstTextBaseline) {
                 Text(name.isEmpty ? tr("Your profile") : name)
@@ -1765,9 +1765,9 @@ struct ProfilePage: View {
     }
 
     private func sectionTitle(_ text: String) -> some View {
-        Text(tr(text).uppercased())
+        Text(tr(text).uppercased(with: Translations.locale))
             .font(.figtree(13, .bold))
-            .tracking(0.6)
+            .scriptTracking(0.6)
             .foregroundStyle(Color.muted)
     }
 }
@@ -2367,8 +2367,8 @@ struct LearnSpeechesPage: View {
                     .scaledToFit()
                     .frame(height: 290)
                     .offset(y: 8)
-                Text(verbatim: "« I have a dream. »")
-                    .font(.system(size: 19, design: .serif).italic())
+                Text(verbatim: Quotes.wrap("I have a dream."))
+                    .font(.system(size: 19, design: .serif).readingItalic())
                     .foregroundStyle(Color.ink)
                     .padding(.horizontal, 14)
                     .padding(.vertical, 10)
@@ -2395,8 +2395,8 @@ struct LearnSpeechesPage: View {
                 .clipShape(Circle())
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 4) {
-                Text(verbatim: "« \(text) »")
-                    .font(.system(size: 17, design: .serif).italic())
+                Text(verbatim: Quotes.wrap(text))
+                    .font(.system(size: 17, design: .serif).readingItalic())
                     .foregroundStyle(Color.ink)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(verbatim: caption)

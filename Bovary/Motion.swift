@@ -128,9 +128,9 @@ struct ScreenHeader<Trailing: View>: View {
         HStack(alignment: .bottom) {
             VStack(alignment: .leading, spacing: 2) {
                 if let eyebrow {
-                    Text(eyebrow.uppercased())
+                    Text(eyebrow.uppercased(with: Translations.locale))
                         .font(.figtree(12, .semibold))
-                        .tracking(1.2)
+                        .scriptTracking(1.2)
                         .foregroundStyle(Color.white.opacity(0.8))
                 }
                 Text(tr(title))

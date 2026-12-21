@@ -302,7 +302,7 @@ struct HistoryFlashcards: View {
                     .lineLimit(1)
                     .minimumScaleFactor(0.5)
                 if !word.pronunciation.isEmpty {
-                    Text(verbatim: "/\(word.pronunciation)/")
+                    Text(verbatim: ipaText(word.pronunciation))
                         .font(.figtree(15))
                         .foregroundStyle(Color.muted)
                 }

@@ -886,5 +886,1193 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "pl-pokazac-gdzie-raki-zimuja",
+  "expression": "Pokazać, gdzie raki zimują",
+  "meaning": "Dać komuś surową nauczkę, przestraszyć go karą.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna wieś",
+  "hook": "Dlaczego szukanie raków zimą miało być karą?",
+  "story": [
+   {
+    "title": "Zimowa kryjówka",
+    "text": "Raki na zimę zakopują się w mule i norach pod brzegiem. Znaleźć je w mroźnej wodzie jest bardzo trudno."
+   },
+   {
+    "title": "Pańska kara",
+    "text": "Według popularnego wyjaśnienia dziedzic za karę kazał chłopu szukać raków w lodowatej rzece. Kto to przeżył, długo pamiętał lekcję."
+   }
+  ],
+  "today": "Dziś to groźba: ktoś ostrzega, że da drugiemu porządną nauczkę.",
+  "examples": [
+   "Jeszcze raz się spóźnisz, a pokażę ci, gdzie raki zimują!",
+   "Trener obiecał, że pokaże leniom, gdzie raki zimują."
+  ],
+  "quiz": {
+   "question": "Gdzie zimą chowają się raki?",
+   "choices": [
+    "W mule i norach pod brzegiem",
+    "Na drzewach nad rzeką",
+    "W stogach siana"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-nabic-kogos-w-butelke",
+  "expression": "Nabić kogoś w butelkę",
+  "meaning": "Oszukać kogoś, zakpić z jego łatwowierności.",
+  "level": 2,
+  "theme": "stage",
+  "era": "XVIII wiek",
+  "hook": "Czy da się wejść do butelki?",
+  "story": [
+   {
+    "title": "Ogłoszenie w Londynie",
+    "text": "W 1749 roku londyńskie gazety zapowiedziały występ człowieka, który miał wejść do zwykłej butelki po winie. Teatr Haymarket wypełnił się widzami."
+   },
+   {
+    "title": "Pusta scena",
+    "text": "Sztukmistrz się nie pojawił, a widzowie, którzy zapłacili za bilety, zostali z niczym. Tę historię najczęściej wiąże się z polskim powiedzeniem, choć drogi jego przejścia do polszczyzny nie są pewne."
+   }
+  ],
+  "today": "Mówimy tak, gdy ktoś dał się naiwnie oszukać.",
+  "examples": [
+   "Sprzedawca nabił mnie w butelkę z tą gwarancją.",
+   "Nie daj się nabić w butelkę takim promocjom."
+  ],
+  "quiz": {
+   "question": "Co obiecywał oszust z Londynu w 1749 roku?",
+   "choices": [
+    "Że połknie miecz",
+    "Że wejdzie do butelki",
+    "Że przeleci nad Tamizą"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-obiecywac-gruszki-na-wierzbie",
+  "expression": "Obiecywać gruszki na wierzbie",
+  "meaning": "Składać obietnice, których nie da się spełnić.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna polszczyzna",
+  "hook": "Kto widział gruszę na wierzbie?",
+  "story": [
+   {
+    "title": "Niemożliwe drzewo",
+    "text": "Wierzba nigdy nie rodzi gruszek. Obraz jest prosty: obiecuje się owoc, który nie ma prawa urosnąć."
+   },
+   {
+    "title": "Stare przysłowie",
+    "text": "Powiedzenie notowano w polszczyźnie już w dawnych zbiorach przysłów. Chorwaci mają podobny obraz: fujarkę na wierzbie."
+   }
+  ],
+  "today": "Tak mówimy o pustych obietnicach polityków, szefów czy sprzedawców.",
+  "examples": [
+   "Przed wyborami wszyscy obiecują gruszki na wierzbie.",
+   "Nie obiecuj mi gruszek na wierzbie, tylko zrób, co mówisz."
+  ],
+  "quiz": {
+   "question": "Czego według przysłowia nie urodzi wierzba?",
+   "choices": [
+    "Jabłek",
+    "Gruszek",
+    "Śliwek"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-robic-z-igly-widly",
+  "expression": "Robić z igły widły",
+  "meaning": "Przesadzać, robić z drobnostki wielką sprawę.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna polszczyzna",
+  "hook": "Jak z igły zrobić widły?",
+  "story": [
+   {
+    "title": "Gra słów",
+    "text": "Igła i widły różnią się wielkością jak drobiazg i ogromna sprawa. Do tego oba słowa się rymują, więc zwrot łatwo zapada w pamięć."
+   },
+   {
+    "title": "Przesadnicy",
+    "text": "Wieś dobrze znała plotkarzy, u których byle drobiazg rósł z każdym opowiedzeniem. Przysłowie śmieje się właśnie z nich."
+   }
+  ],
+  "today": "Mówimy tak do kogoś, kto dramatyzuje bez powodu.",
+  "examples": [
+   "Nie rób z igły wideł, to tylko mała rysa.",
+   "Media znowu zrobiły z igły widły."
+  ],
+  "quiz": {
+   "question": "Co znaczy „robić z igły widły”?",
+   "choices": [
+    "Naprawiać narzędzia",
+    "Przesadzać",
+    "Ciężko pracować"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-wywiesc-kogos-w-pole",
+  "expression": "Wywieść kogoś w pole",
+  "meaning": "Zmylić, oszukać kogoś podstępem.",
+  "level": 2,
+  "theme": "war",
+  "era": "Dawna sztuka wojenna",
+  "hook": "Dlaczego otwarte pole było pułapką?",
+  "story": [
+   {
+    "title": "Podstęp wodza",
+    "text": "Dawni wodzowie udawali odwrót, by wyciągnąć przeciwnika z umocnień na otwarte pole. Tam czekała zasadzka albo przeważająca jazda."
+   },
+   {
+    "title": "Od wojny do codzienności",
+    "text": "Z języka wojny zwrot przeszedł do mowy potocznej. Kto dał się wywieść w pole, uwierzył w fałszywy trop."
+   }
+  ],
+  "today": "Dziś mówimy tak o każdym, kto dał się zręcznie zmylić.",
+  "examples": [
+   "Złodziej wywiódł policję w pole fałszywym śladem.",
+   "Ten test wywiódł w pole połowę klasy."
+  ],
+  "quiz": {
+   "question": "Skąd pochodzi to wyrażenie?",
+   "choices": [
+    "Z rolnictwa",
+    "Z wojny",
+    "Z teatru"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-miec-olej-w-glowie",
+  "expression": "Mieć olej w głowie",
+  "meaning": "Być rozsądnym, mądrym.",
+  "level": 1,
+  "theme": "church",
+  "era": "Tradycja biblijna",
+  "hook": "Co ma olej do rozumu?",
+  "story": [
+   {
+    "title": "Lampy panien",
+    "text": "W przypowieści z Ewangelii Mateusza mądre panny zabrały olej do lamp, a głupie nie. Gdy przyszedł oblubieniec, tylko mądre mogły wejść na ucztę."
+   },
+   {
+    "title": "Światło rozumu",
+    "text": "Olej dawał światło, a światło od dawna oznaczało rozum. Przypowieść to najczęściej podawane źródło zwrotu, choć niektórzy łączą go po prostu z dobrze naoliwioną lampą."
+   }
+  ],
+  "today": "Chwalimy tak kogoś rozsądnego, zwłaszcza młodego.",
+  "examples": [
+   "Ten chłopak ma olej w głowie, nie wyda wszystkiego naraz.",
+   "Miej trochę oleju w głowie i nie jedź po pijanemu."
+  ],
+  "quiz": {
+   "question": "Kto w przypowieści miał olej?",
+   "choices": [
+    "Mądre panny",
+    "Pasterze",
+    "Rybacy"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-wylac-dziecko-z-kapiela",
+  "expression": "Wylać dziecko z kąpielą",
+  "meaning": "Pozbyć się czegoś cennego razem z tym, co złe.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "XVI wiek",
+  "hook": "Kto wylewa dziecko razem z wodą?",
+  "story": [
+   {
+    "title": "Niemiecki satyryk",
+    "text": "Obraz pojawia się w 1512 roku u niemieckiego franciszkanina Thomasa Murnera w satyrze Narrenbeschwörung. Śmiał się z ludzi, którzy wraz z brudną wodą wyrzucają dziecko."
+   },
+   {
+    "title": "Wędrówka po Europie",
+    "text": "Z niemieckiego zwrot przeszedł do wielu języków, także do polskiego. Wszędzie znaczy to samo: przesadna reforma niszczy to, co dobre."
+   }
+  ],
+  "today": "Ostrzegamy tak przed zbyt radykalnymi zmianami.",
+  "examples": [
+   "Zmieniając cały program, wylali dziecko z kąpielą.",
+   "Popraw błędy, ale nie wylewaj dziecka z kąpielą."
+  ],
+  "quiz": {
+   "question": "U kogo pojawia się ten obraz w 1512 roku?",
+   "choices": [
+    "U Kochanowskiego",
+    "U Thomasa Murnera",
+    "U Szekspira"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-gdzie-kucharek-szesc-tam-nie-ma-co-jesc",
+  "expression": "Gdzie kucharek sześć, tam nie ma co jeść",
+  "meaning": "Gdy wiele osób rządzi jedną sprawą, nic z tego nie wychodzi.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Dawna polszczyzna",
+  "hook": "Dlaczego sześć kucharek to za dużo?",
+  "story": [
+   {
+    "title": "Ciasna kuchnia",
+    "text": "Każda kucharka chce dosolić, dosłodzić i poprawić po swojemu. Potrawa w końcu nie nadaje się do jedzenia."
+   },
+   {
+    "title": "Europejskie siostry",
+    "text": "Anglicy mówią, że zbyt wielu kucharzy psuje zupę, Niemcy podobnie. Polska wersja dodała rym, dzięki któremu łatwo ją zapamiętać."
+   }
+  ],
+  "today": "Mówimy tak o projektach, w których za dużo osób decyduje.",
+  "examples": [
+   "Pięciu szefów jednego działu? Gdzie kucharek sześć, tam nie ma co jeść.",
+   "Niech jedna osoba to prowadzi, bo gdzie kucharek sześć…"
+  ],
+  "quiz": {
+   "question": "Co psują zbyt liczne kucharki według Anglików?",
+   "choices": [
+    "Chleb",
+    "Zupę",
+    "Ciasto"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-na-bakier",
+  "expression": "Na bakier",
+  "meaning": "Krzywo, na ukos; także: w niezgodzie z czymś.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Epoka żagli",
+  "hook": "Co ma czapka do lewej burty statku?",
+  "story": [
+   {
+    "title": "Język marynarzy",
+    "text": "Słowo bakier pochodzi z niderlandzkiego i niemieckiego słownictwa morskiego, gdzie bakboord to lewa burta statku."
+   },
+   {
+    "title": "Przechylona czapka",
+    "text": "Czapka noszona na bakier jest przekrzywiona na bok, jak statek przechylony na jedną burtę. Z czasem mówiono też, że ktoś jest na bakier z prawem czy matematyką."
+   }
+  ],
+  "today": "Mówimy o czapce noszonej krzywo albo o kimś skłóconym z czymś.",
+  "examples": [
+   "Nosił beret zawadiacko na bakier.",
+   "Od zawsze jestem na bakier z ortografią."
+  ],
+  "quiz": {
+   "question": "Co oznaczało w żeglarstwie słowo bakbord?",
+   "choices": [
+    "Maszt",
+    "Lewą burtę",
+    "Kotwicę"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-grac-pierwsze-skrzypce",
+  "expression": "Grać pierwsze skrzypce",
+  "meaning": "Odgrywać najważniejszą rolę, przewodzić.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Muzyka orkiestrowa",
+  "hook": "Kto w orkiestrze gra pierwsze skrzypce?",
+  "story": [
+   {
+    "title": "Koncertmistrz",
+    "text": "Pierwszy skrzypek orkiestry, koncertmistrz, prowadzi smyczki, stroi zespół i gra solowe partie."
+   },
+   {
+    "title": "Poza salą koncertową",
+    "text": "Dlatego o liderze każdej grupy mówimy, że gra pierwsze skrzypce. Kto gra drugie, ma rolę pomocniczą."
+   }
+  ],
+  "today": "Mówimy tak o kimś, kto dominuje w zespole lub rozmowie.",
+  "examples": [
+   "W tej firmie pierwsze skrzypce gra dział sprzedaży.",
+   "Na spotkaniu jak zwykle pierwsze skrzypce grała babcia."
+  ],
+  "quiz": {
+   "question": "Jak nazywa się pierwszy skrzypek orkiestry?",
+   "choices": [
+    "Dyrygent",
+    "Koncertmistrz",
+    "Kapelmistrz chóru"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-robic-dobra-mine-do-zlej-gry",
+  "expression": "Robić dobrą minę do złej gry",
+  "meaning": "Udawać zadowolenie, gdy sprawy idą źle.",
+  "level": 2,
+  "theme": "stage",
+  "era": "XVII wiek",
+  "hook": "Skąd się wzięła ta kamienna twarz?",
+  "story": [
+   {
+    "title": "Przy stoliku karcianym",
+    "text": "Zwrot pochodzi z francuskiego faire bonne mine à mauvais jeu. Gracz ze słabymi kartami nie może pokazać po sobie, że przegrywa."
+   },
+   {
+    "title": "Dworska sztuka",
+    "text": "Na dworach i w salonach umiejętność ukrywania uczuć była cnotą. Polszczyzna przejęła francuskie powiedzenie w dosłownym przekładzie."
+   }
+  ],
+  "today": "Mówimy tak o kimś, kto ukrywa porażkę pod uśmiechem.",
+  "examples": [
+   "Przegrał wybory, ale robił dobrą minę do złej gry.",
+   "Zespół robił dobrą minę do złej gry aż do ostatniego gwizdka."
+  ],
+  "quiz": {
+   "question": "Z jakiego języka pochodzi ten zwrot?",
+   "choices": [
+    "Z niemieckiego",
+    "Z francuskiego",
+    "Z łaciny"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-trafila-kosa-na-kamien",
+  "expression": "Trafiła kosa na kamień",
+  "meaning": "Spotkało się dwóch równie upartych przeciwników.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna wieś",
+  "hook": "Co się dzieje, gdy kosa uderzy w kamień?",
+  "story": [
+   {
+    "title": "Na łące",
+    "text": "Kosiarz, który z rozmachu trafi kosą w kamień ukryty w trawie, słyszy zgrzyt i widzi iskry. Ostrze się tępi, a kamień leży dalej."
+   },
+   {
+    "title": "Dwa twarde charaktery",
+    "text": "Na wsi każdy znał ten zgrzyt. Dlatego tak mówiono o sporze dwóch ludzi, z których żaden nie chce ustąpić."
+   }
+  ],
+  "today": "Mówimy tak o starciu dwóch upartych osób.",
+  "examples": [
+   "Szef i nowy dyrektor? Trafiła kosa na kamień.",
+   "Mama i babcia w jednej kuchni: trafiła kosa na kamień."
+  ],
+  "quiz": {
+   "question": "Co według przysłowia zatrzymuje kosę?",
+   "choices": [
+    "Drzewo",
+    "Kamień",
+    "Płot"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-wiedziec-skad-wiatr-wieje",
+  "expression": "Wiedzieć, skąd wiatr wieje",
+  "meaning": "Rozumieć, o co naprawdę chodzi, znać ukryte przyczyny.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Żegluga i rolnictwo",
+  "hook": "Dlaczego kierunek wiatru był tak ważny?",
+  "story": [
+   {
+    "title": "Żeglarz i rolnik",
+    "text": "Od kierunku wiatru zależało, czy statek popłynie, i czy przyjdzie deszcz. Kto go odczytał, wiedział, co go czeka."
+   },
+   {
+    "title": "Ukryte przyczyny",
+    "text": "Z czasem wiatr stał się obrazem ukrytych wpływów. Kto wie, skąd wieje, rozumie, kto i dlaczego naprawdę coś robi."
+   }
+  ],
+  "today": "Mówimy tak, gdy ktoś odgadł prawdziwe motywy.",
+  "examples": [
+   "Już wiem, skąd wiatr wieje: to pomysł prezesa.",
+   "Gdy zobaczył nowego wspólnika, wiedział, skąd wiatr wieje."
+  ],
+  "quiz": {
+   "question": "Czego dotyczy to wyrażenie?",
+   "choices": [
+    "Prognozy pogody",
+    "Ukrytych przyczyn",
+    "Podróży statkiem"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-kuc-zelazo-poki-gorace",
+  "expression": "Kuć żelazo, póki gorące",
+  "meaning": "Działać od razu, gdy nadarza się okazja.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Dawne rzemiosło",
+  "hook": "Dlaczego kowal się spieszy?",
+  "story": [
+   {
+    "title": "W kuźni",
+    "text": "Żelazo da się kształtować tylko, gdy jest rozgrzane do czerwoności. Gdy ostygnie, młot nic już nie zdziała."
+   },
+   {
+    "title": "Rada kowala",
+    "text": "Przysłowie znają niemal wszystkie języki Europy, a łacina miała swoją wersję. Polska wersja jest jedną z najczęściej używanych."
+   }
+  ],
+  "today": "Doradzamy tak, by nie zwlekać z dobrą okazją.",
+  "examples": [
+   "Klient jest zainteresowany, kuj żelazo, póki gorące.",
+   "Wykorzystaj zwycięstwo i kuj żelazo, póki gorące."
+  ],
+  "quiz": {
+   "question": "Kiedy kowal kształtuje żelazo?",
+   "choices": [
+    "Gdy jest zimne",
+    "Gdy jest gorące",
+    "Gdy jest mokre"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-wilk-syty-i-owca-cala",
+  "expression": "Wilk syty i owca cała",
+  "meaning": "Rozwiązanie, które zadowala obie strony.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna wieś",
+  "hook": "Czy wilk i owca mogą być zadowoleni naraz?",
+  "story": [
+   {
+    "title": "Odwieczny konflikt",
+    "text": "Pasterz wiedział, że wilk najedzony nie rusza owiec. Ale wilk syty zwykle znaczy owca zjedzona."
+   },
+   {
+    "title": "Rzadki cud",
+    "text": "Przysłowie opisuje sytuację niemal niemożliwą: obie strony wychodzą bez straty. Rosjanie i Ukraińcy mają taki sam obraz."
+   }
+  ],
+  "today": "Mówimy tak o kompromisie, na którym nikt nie traci.",
+  "examples": [
+   "Podzielili zysk po połowie: wilk syty i owca cała.",
+   "Szukamy rozwiązania, by wilk był syty i owca cała."
+  ],
+  "quiz": {
+   "question": "Co opisuje to przysłowie?",
+   "choices": [
+    "Polowanie",
+    "Kompromis",
+    "Kradzież"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-uderz-w-stol-a-nozyce-sie-odezwa",
+  "expression": "Uderz w stół, a nożyce się odezwą",
+  "meaning": "Gdy mówi się ogólnie o czyjejś winie, winny sam się zdradza.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Dawna polszczyzna",
+  "hook": "Dlaczego nożyce dzwonią?",
+  "story": [
+   {
+    "title": "Stół krawca",
+    "text": "Gdy uderzy się w stół, leżące na nim metalowe nożyce brzęczą. Nikt ich nie dotknął, a jednak się odzywają."
+   },
+   {
+    "title": "Winny się zdradza",
+    "text": "Tak samo człowiek, który poczuwa się do winy, reaguje na ogólną uwagę, choć nikt go nie wymienił z nazwiska."
+   }
+  ],
+  "today": "Mówimy tak, gdy ktoś za mocno reaguje na ogólną krytykę.",
+  "examples": [
+   "Powiedziałem tylko, że ktoś zjadł ciasto, a ty już się tłumaczysz. Uderz w stół…",
+   "Wystarczyła ogólna uwaga, a nożyce się odezwały."
+  ],
+  "quiz": {
+   "question": "Co według przysłowia odzywa się po uderzeniu w stół?",
+   "choices": [
+    "Talerze",
+    "Nożyce",
+    "Dzwonek"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-czuc-miete-do-kogos",
+  "expression": "Czuć miętę do kogoś",
+  "meaning": "Być w kimś skrycie zakochanym.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Wierzenia ludowe",
+  "hook": "Co ma mięta do miłości?",
+  "story": [
+   {
+    "title": "Ziele miłosne",
+    "text": "W ludowej tradycji miętę uważano za zioło miłosne. Dodawano ją do napojów i wianków, by rozbudzić uczucie."
+   },
+   {
+    "title": "Skryte uczucie",
+    "text": "Stąd czuć miętę do kogoś to mieć do niego słabość. Wyjaśnienie z ziołem miłosnym jest najczęściej podawane, choć nie jedyne."
+   }
+  ],
+  "today": "Mówimy tak o zauroczeniu, zwłaszcza ukrywanym.",
+  "examples": [
+   "Od dawna widać, że czuje miętę do sąsiadki.",
+   "Przyznaj się, czujesz do niego miętę!"
+  ],
+  "quiz": {
+   "question": "Jaką rolę miała mięta w tradycji ludowej?",
+   "choices": [
+    "Lekarstwa na ból zęba",
+    "Ziela miłosnego",
+    "Przyprawy do mięsa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-zakuty-leb",
+  "expression": "Zakuty łeb",
+  "meaning": "Ktoś bardzo tępy, który nic nie rozumie.",
+  "level": 2,
+  "theme": "war",
+  "era": "Średniowiecze",
+  "hook": "Dlaczego rycerz w hełmie nie słyszał?",
+  "story": [
+   {
+    "title": "Głowa w żelazie",
+    "text": "Średniowieczny rycerz nosił hełm, który zakrywał całą głowę. W takim garnku słabo się słyszało i widziało."
+   },
+   {
+    "title": "Do nikogo nie trafia",
+    "text": "Kto miał zakuty łeb, do tego nie docierały ani słowa, ani argumenty. Dziś to obraźliwe określenie upartego głupca."
+   }
+  ],
+  "today": "To dosadne określenie kogoś, kto nie chce zrozumieć.",
+  "examples": [
+   "Tłumaczę mu trzeci raz, ale to zakuty łeb.",
+   "Nie bądź takim zakutym łbem i posłuchaj."
+  ],
+  "quiz": {
+   "question": "Co dosłownie było „zakute”?",
+   "choices": [
+    "Ręce więźnia",
+    "Głowa w hełmie",
+    "Koło wozu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-syzyfowa-praca",
+  "expression": "Syzyfowa praca",
+  "meaning": "Praca ciężka, bezowocna, bez końca.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Starożytna Grecja",
+  "hook": "Kto toczył głaz bez końca?",
+  "story": [
+   {
+    "title": "Kara w Hadesie",
+    "text": "W micie greckim Syzyf, król Koryntu, oszukał bogów. Za karę musiał wtaczać pod górę głaz, który zawsze staczał się na dół."
+   },
+   {
+    "title": "Prus i szkoła",
+    "text": "W 1897 roku Bolesław Prus wydał powieść Syzyfowe prace o polskich uczniach w rusyfikowanym gimnazjum. Tytuł utrwalił zwrot w polskiej szkole."
+   }
+  ],
+  "today": "Mówimy tak o wysiłku, który nigdy nie przynosi efektu.",
+  "examples": [
+   "Sprzątanie z trójką dzieci to syzyfowa praca.",
+   "Walka z biurokracją to syzyfowa praca."
+  ],
+  "quiz": {
+   "question": "Kto napisał powieść Syzyfowe prace?",
+   "choices": [
+    "Sienkiewicz",
+    "Prus",
+    "Żeromski"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-koziol-ofiarny",
+  "expression": "Kozioł ofiarny",
+  "meaning": "Ktoś obwiniany za winy innych.",
+  "level": 1,
+  "theme": "church",
+  "era": "Tradycja biblijna",
+  "hook": "Dlaczego koza szła na pustynię?",
+  "story": [
+   {
+    "title": "Dzień Pojednania",
+    "text": "Księga Kapłańska opisuje obrzęd, w którym arcykapłan wkładał ręce na kozła i wyznawał nad nim grzechy ludu. Potem zwierzę wypędzano na pustynię."
+   },
+   {
+    "title": "Wina przerzucona",
+    "text": "Kozioł niósł cudze winy, choć sam nic nie zrobił. Dlatego tak nazywamy każdego, na kogo zrzuca się odpowiedzialność."
+   }
+  ],
+  "today": "Mówimy tak o kimś, kogo niesłusznie obwiniono.",
+  "examples": [
+   "Trener został kozłem ofiarnym po przegranym sezonie.",
+   "Nie zrobicie ze mnie kozła ofiarnego!"
+  ],
+  "quiz": {
+   "question": "Gdzie wypędzano kozła?",
+   "choices": [
+    "Na pustynię",
+    "Do morza",
+    "W góry"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-glos-wolajacego-na-puszczy",
+  "expression": "Głos wołającego na puszczy",
+  "meaning": "Apel, którego nikt nie słucha.",
+  "level": 2,
+  "theme": "church",
+  "era": "Tradycja biblijna",
+  "hook": "Kto wołał na pustkowiu?",
+  "story": [
+   {
+    "title": "Prorok",
+    "text": "Słowa o głosie wołającym na pustyni zapisał prorok Izajasz. Ewangelie odniosły je do Jana Chrzciciela, który nawoływał do nawrócenia."
+   },
+   {
+    "title": "Polska puszcza",
+    "text": "W polskim przekładzie pustynia stała się puszczą. Z czasem zwrot zaczął oznaczać wołanie, którego nikt nie słyszy."
+   }
+  ],
+  "today": "Mówimy tak o ostrzeżeniach, które wszyscy ignorują.",
+  "examples": [
+   "Jego apele o oszczędzanie wody to głos wołającego na puszczy.",
+   "Czuję się jak głos wołającego na puszczy."
+  ],
+  "quiz": {
+   "question": "Do kogo Ewangelie odniosły te słowa?",
+   "choices": [
+    "Do Mojżesza",
+    "Do Jana Chrzciciela",
+    "Do Piotra"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-reka-reke-myje",
+  "expression": "Ręka rękę myje",
+  "meaning": "Ludzie wzajemnie sobie pomagają, często nieuczciwie.",
+  "level": 1,
+  "theme": "court",
+  "era": "Starożytny Rzym",
+  "hook": "Co ma mycie rąk do układów?",
+  "story": [
+   {
+    "title": "Łacińskie przysłowie",
+    "text": "Rzymianie mówili manus manum lavat. Zwrot pojawia się u Seneki i w Satyrykonie Petroniusza."
+   },
+   {
+    "title": "Od przyjaźni do układu",
+    "text": "Pierwotnie chodziło o zwykłą wzajemność. Dziś Polacy mówią tak częściej o układach i przysługach w polityce i biznesie."
+   }
+  ],
+  "today": "Mówimy tak o wzajemnych przysługach, nierzadko podejrzanych.",
+  "examples": [
+   "Radny załatwił przetarg szwagrowi, ręka rękę myje.",
+   "W tym środowisku ręka rękę myje."
+  ],
+  "quiz": {
+   "question": "Jak brzmi przysłowie po łacinie?",
+   "choices": [
+    "Manus manum lavat",
+    "Do ut des",
+    "Carpe diem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-na-swietego-nigdy",
+  "expression": "Na świętego Nigdy",
+  "meaning": "Nigdy.",
+  "level": 1,
+  "theme": "church",
+  "era": "Dawna polszczyzna",
+  "hook": "Kiedy wypada dzień świętego Nigdy?",
+  "story": [
+   {
+    "title": "Kalendarz świętych",
+    "text": "Dawniej terminy liczono od dni świętych: płacono na świętego Marcina, wypłacano na świętego Jana."
+   },
+   {
+    "title": "Święty, którego nie ma",
+    "text": "Świętego Nigdy w kalendarzu nie ma. Kto obiecuje coś na jego dzień, nie zamierza dotrzymać słowa."
+   }
+  ],
+  "today": "Mówimy tak o terminie, który nie nadejdzie.",
+  "examples": [
+   "Odda ci pieniądze na świętego Nigdy.",
+   "Remont skończy się chyba na świętego Nigdy."
+  ],
+  "quiz": {
+   "question": "Od czego dawniej liczono terminy?",
+   "choices": [
+    "Od faz księżyca",
+    "Od dni świętych",
+    "Od jarmarków"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-miec-z-kims-na-pienku",
+  "expression": "Mieć z kimś na pieńku",
+  "meaning": "Być z kimś w konflikcie.",
+  "level": 2,
+  "theme": "court",
+  "era": "Dawna polszczyzna",
+  "hook": "Co leżało na pieńku?",
+  "story": [
+   {
+    "title": "Pień i topór",
+    "text": "Pieniek to klocek do rąbania drewna, a dawniej także pień, na którym wykonywano egzekucje toporem."
+   },
+   {
+    "title": "Niepewne źródło",
+    "text": "Pochodzenie zwrotu jest sporne. Jedni łączą go z katowskim pniem, inni ze sporami o miedzę i wycięte drzewa. Pewne jest tylko znaczenie: stały zatarg."
+   }
+  ],
+  "today": "Mówimy tak o długotrwałym konflikcie dwóch osób.",
+  "examples": [
+   "Sąsiad ma ze mną na pieńku od czasu płotu.",
+   "Od lat mają na pieńku i nie podają sobie ręki."
+  ],
+  "quiz": {
+   "question": "Co wiadomo o pochodzeniu tego zwrotu?",
+   "choices": [
+    "Jest pewne i biblijne",
+    "Jest sporne",
+    "Pochodzi z angielskiego"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-mierz-sily-na-zamiary",
+  "expression": "Mierz siły na zamiary",
+  "meaning": "Stawiaj sobie wielkie cele i sięgaj po nie.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1820",
+  "hook": "Kto kazał mierzyć siły na zamiary?",
+  "story": [
+   {
+    "title": "Oda młodego poety",
+    "text": "W 1820 roku Adam Mickiewicz napisał Odę do młodości: „Mierz siłę na zamiary, nie zamiar podług sił”. To wezwanie romantyka do odwagi."
+   },
+   {
+    "title": "Odwrócony sens",
+    "text": "Dziś zwrot bywa używany ironicznie, w znaczeniu: dobieraj zamiary do swoich możliwości. To dokładnie odwrotność myśli Mickiewicza."
+   }
+  ],
+  "today": "Cytujemy to, zachęcając do śmiałych celów, choć często z przekąsem.",
+  "examples": [
+   "Mierz siły na zamiary, jak pisał Mickiewicz.",
+   "Chcesz biec maraton po tygodniu? Mierz siły na zamiary."
+  ],
+  "quiz": {
+   "question": "W jakim utworze pojawia się ten zwrot?",
+   "choices": [
+    "Pan Tadeusz",
+    "Oda do młodości",
+    "Dziady"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-ni-z-gruszki-ni-z-pietruszki",
+  "expression": "Ni z gruszki, ni z pietruszki",
+  "meaning": "Nagle, bez powodu, bez związku.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna polszczyzna",
+  "hook": "Co łączy gruszkę z pietruszką?",
+  "story": [
+   {
+    "title": "Rym zamiast sensu",
+    "text": "Gruszka i pietruszka nie mają ze sobą nic wspólnego poza rymem. Właśnie o to chodzi: coś pojawia się bez związku z czymkolwiek."
+   },
+   {
+    "title": "Ogród i sad",
+    "text": "Obie rośliny rosły w każdym wiejskim gospodarstwie. Z ich połączenia powstało żartobliwe określenie absurdu."
+   }
+  ],
+  "today": "Mówimy tak, gdy coś dzieje się nagle i bez powodu.",
+  "examples": [
+   "Ni z gruszki, ni z pietruszki zaczął na mnie krzyczeć.",
+   "Ni z gruszki, ni z pietruszki postanowił rzucić pracę."
+  ],
+  "quiz": {
+   "question": "Co łączy w zwrocie gruszkę z pietruszką?",
+   "choices": [
+    "Smak",
+    "Rym",
+    "Kolor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-cicha-woda-brzegi-rwie",
+  "expression": "Cicha woda brzegi rwie",
+  "meaning": "Spokojni ludzie bywają zaskakująco gwałtowni lub przebiegli.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Dawna polszczyzna",
+  "hook": "Dlaczego cicha rzeka jest groźna?",
+  "story": [
+   {
+    "title": "Podmyte brzegi",
+    "text": "Spokojny nurt wygląda niewinnie, ale latami podmywa brzegi, aż te się osuwają. Rwący potok przynajmniej widać i słychać."
+   },
+   {
+    "title": "Ostrzeżenie przed pozorami",
+    "text": "Przysłowie ostrzega, by nie lekceważyć ludzi cichych. Rosjanie mówią o diabłach w cichym stawie."
+   }
+  ],
+  "today": "Mówimy tak o kimś cichym, kto nagle zaskoczył.",
+  "examples": [
+   "Najcichsza w klasie, a wygrała debatę: cicha woda brzegi rwie.",
+   "Uważaj na niego, cicha woda brzegi rwie."
+  ],
+  "quiz": {
+   "question": "Co robi cicha woda według przysłowia?",
+   "choices": [
+    "Gasi pożar",
+    "Rwie brzegi",
+    "Usypia ryby"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-rzucic-rekawice",
+  "expression": "Rzucić rękawicę",
+  "meaning": "Wyzwać kogoś do walki lub rywalizacji.",
+  "level": 1,
+  "theme": "war",
+  "era": "Średniowiecze",
+  "hook": "Po co rycerz rzucał rękawicę?",
+  "story": [
+   {
+    "title": "Wyzwanie",
+    "text": "Średniowieczny rycerz rzucał rękawicę pod nogi przeciwnika na znak wyzwania na pojedynek. Kto ją podniósł, przyjmował walkę."
+   },
+   {
+    "title": "Dzisiejsze pojedynki",
+    "text": "Dziś rękawicę rzucają sobie firmy, politycy i drużyny. Gest przetrwał w języku znacznie dłużej niż rycerskie pojedynki."
+   }
+  ],
+  "today": "Mówimy tak o otwartym wyzwaniu rywala.",
+  "examples": [
+   "Nowa firma rzuciła rękawicę gigantom rynku.",
+   "Mistrz przyjął rzuconą rękawicę."
+  ],
+  "quiz": {
+   "question": "Co oznaczało podniesienie rękawicy?",
+   "choices": [
+    "Odmowę walki",
+    "Przyjęcie wyzwania",
+    "Poddanie się"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-przekroczyc-rubikon",
+  "expression": "Przekroczyć Rubikon",
+  "meaning": "Podjąć nieodwracalną decyzję.",
+  "level": 2,
+  "theme": "war",
+  "era": "49 p.n.e.",
+  "hook": "Czym był Rubikon?",
+  "story": [
+   {
+    "title": "Mała rzeka",
+    "text": "Rubikon był niewielką rzeką na granicy prowincji Juliusza Cezara. Wódz nie miał prawa przekroczyć jej z wojskiem."
+   },
+   {
+    "title": "Kości zostały rzucone",
+    "text": "W styczniu 49 roku p.n.e. Cezar ją przekroczył i rozpoczął wojnę domową. Według Swetoniusza powiedział wtedy: „kości zostały rzucone”."
+   }
+  ],
+  "today": "Mówimy tak o decyzji, po której nie ma odwrotu.",
+  "examples": [
+   "Składając wypowiedzenie, przekroczyła Rubikon.",
+   "Po tym przemówieniu Rubikon został przekroczony."
+  ],
+  "quiz": {
+   "question": "Kto przekroczył Rubikon z wojskiem?",
+   "choices": [
+    "Hannibal",
+    "Juliusz Cezar",
+    "Neron"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-jak-kuba-bogu-tak-bog-kubie",
+  "expression": "Jak Kuba Bogu, tak Bóg Kubie",
+  "meaning": "Jak ty traktujesz innych, tak oni potraktują ciebie.",
+  "level": 1,
+  "theme": "church",
+  "era": "Dawna polszczyzna",
+  "hook": "Kim był Kuba?",
+  "story": [
+   {
+    "title": "Zwykły Jakub",
+    "text": "Kuba to zdrobnienie od Jakuba, jednego z najpopularniejszych imion na dawnej wsi. W przysłowiu to po prostu każdy człowiek."
+   },
+   {
+    "title": "Sprawiedliwa wymiana",
+    "text": "Przysłowie mówi, że Bóg oddaje człowiekowi to, co ten daje Bogu. Z czasem zaczęło dotyczyć wszystkich relacji między ludźmi."
+   }
+  ],
+  "today": "Mówimy tak, gdy ktoś dostał to, na co zasłużył.",
+  "examples": [
+   "Nie pomagał nikomu, teraz nikt nie pomaga jemu. Jak Kuba Bogu, tak Bóg Kubie.",
+   "Szanuj klientów, bo jak Kuba Bogu, tak Bóg Kubie."
+  ],
+  "quiz": {
+   "question": "Od jakiego imienia pochodzi Kuba?",
+   "choices": [
+    "Od Jakuba",
+    "Od Kacpra",
+    "Od Kunegundy"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-wyszlo-szydlo-z-worka",
+  "expression": "Wyszło szydło z worka",
+  "meaning": "Ukrywana prawda wyszła na jaw.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Dawne rzemiosło",
+  "hook": "Czy da się ukryć szydło w worku?",
+  "story": [
+   {
+    "title": "Ostre narzędzie",
+    "text": "Szydło to szewskie narzędzie z ostrym szpikulcem do przebijania skóry. Włożone do worka prędzej czy później go przekłuje."
+   },
+   {
+    "title": "Prawdy nie ukryjesz",
+    "text": "Tak samo jest z ukrywaną prawdą: w końcu wychodzi na wierzch. Podobne przysłowie znają Rosjanie i Ukraińcy."
+   }
+  ],
+  "today": "Mówimy tak, gdy wyjdą na jaw czyjeś prawdziwe zamiary.",
+  "examples": [
+   "Najpierw był miły, ale szydło wyszło z worka: chciał pożyczki.",
+   "Po audycie szydło wyszło z worka."
+  ],
+  "quiz": {
+   "question": "Kto używał szydła?",
+   "choices": [
+    "Szewc",
+    "Kowal",
+    "Piekarz"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-zamienil-stryjek-siekierke-na-kijek",
+  "expression": "Zamienił stryjek siekierkę na kijek",
+  "meaning": "Zrobić zamianę na gorsze.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Dawna polszczyzna",
+  "hook": "Kto oddaje siekierę za patyk?",
+  "story": [
+   {
+    "title": "Wiejski handel",
+    "text": "Na dawnym jarmarku zamieniano się towarami. Siekiera była cenna, kijek nic niewart. Stryjek, który dokonał takiej wymiany, stał się symbolem głupiego interesu."
+   },
+   {
+    "title": "Rym, który zapada",
+    "text": "Rym siekierka i kijek sprawił, że przysłowie przetrwało stulecia. Używa się go do dziś w polityce i ekonomii."
+   }
+  ],
+  "today": "Mówimy tak o złej zamianie lub decyzji.",
+  "examples": [
+   "Sprzedał dom, by kupić drogi samochód? Zamienił stryjek siekierkę na kijek.",
+   "Ta reforma to zamiana siekierki na kijek."
+  ],
+  "quiz": {
+   "question": "Co stryjek oddał w zamian za kijek?",
+   "choices": [
+    "Konia",
+    "Siekierkę",
+    "Krowę"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-dzielic-skore-na-niedzwiedziu",
+  "expression": "Dzielić skórę na niedźwiedziu",
+  "meaning": "Cieszyć się z zysku, którego jeszcze nie ma.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Bajka ezopowa",
+  "hook": "Kto sprzedaje skórę niezłowionego niedźwiedzia?",
+  "story": [
+   {
+    "title": "Bajka",
+    "text": "Ezop i La Fontaine opowiadali o myśliwych, którzy sprzedali skórę niedźwiedzia, zanim go upolowali. Niedźwiedź uciekł, a oni zostali z długiem."
+   },
+   {
+    "title": "Przestroga",
+    "text": "Polskie przysłowie zachowało ten obraz. Kto dzieli skórę na niedźwiedziu, planuje łup, który wciąż chodzi po lesie."
+   }
+  ],
+  "today": "Ostrzegamy tak przed przedwczesną radością.",
+  "examples": [
+   "Nie dziel skóry na niedźwiedziu, mecz jeszcze trwa.",
+   "Już wydają premię, dzieląc skórę na niedźwiedziu."
+  ],
+  "quiz": {
+   "question": "Kto opowiadał tę bajkę?",
+   "choices": [
+    "Krasicki i Mickiewicz",
+    "Ezop i La Fontaine",
+    "Grimmowie"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-wkladac-kij-w-mrowisko",
+  "expression": "Wkładać kij w mrowisko",
+  "meaning": "Wywołać zamieszanie, poruszyć drażliwą sprawę.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dawna wieś",
+  "hook": "Co się dzieje po włożeniu kija do mrowiska?",
+  "story": [
+   {
+    "title": "Wzburzone mrówki",
+    "text": "Kto włoży kij w mrowisko, w jednej chwili poruszy tysiące mrówek. Wszystkie wybiegają i zaczynają gryźć."
+   },
+   {
+    "title": "Drażliwe tematy",
+    "text": "Tak samo jest z niewygodną sprawą. Wystarczy jedno pytanie, a całe środowisko zaczyna się burzyć."
+   }
+  ],
+  "today": "Mówimy tak, gdy ktoś poruszył temat, który budzi emocje.",
+  "examples": [
+   "Pytając o pensje, włożył kij w mrowisko.",
+   "Ten artykuł to kij włożony w mrowisko."
+  ],
+  "quiz": {
+   "question": "Co robią mrówki po włożeniu kija?",
+   "choices": [
+    "Śpią",
+    "Wybiegają i gryzą",
+    "Uciekają z lasu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pl-wpasc-jak-sliwka-w-kompot",
+  "expression": "Wpaść jak śliwka w kompot",
+  "meaning": "Znaleźć się w kłopotliwej sytuacji bez wyjścia.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Dawna polszczyzna",
+  "hook": "Dlaczego śliwka nie wyjdzie z kompotu?",
+  "story": [
+   {
+    "title": "W garnku",
+    "text": "Śliwka, która wpadnie do gotującego się kompotu, nie ma już ucieczki. Rozgotuje się razem z resztą."
+   },
+   {
+    "title": "Domowa przenośnia",
+    "text": "Polska kuchnia dała językowi wiele obrazów. Ten opisuje kogoś, kto niespodziewanie utknął w tarapatach."
+   }
+  ],
+  "today": "Mówimy tak, gdy ktoś wpadł w poważne kłopoty.",
+  "examples": [
+   "Zgubił paszport na lotnisku i wpadł jak śliwka w kompot.",
+   "Wpadłam jak śliwka w kompot z tym projektem."
+  ],
+  "quiz": {
+   "question": "Gdzie wpada śliwka w przysłowiu?",
+   "choices": [
+    "Do kompotu",
+    "Do ciasta",
+    "Do miodu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pl-klamac-jak-z-nut",
+  "expression": "Kłamać jak z nut",
+  "meaning": "Kłamać płynnie, bez zająknięcia.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Dawna polszczyzna",
+  "hook": "Co mają nuty do kłamstwa?",
+  "story": [
+   {
+    "title": "Czytanie z nut",
+    "text": "Muzyk, który gra z nut, wykonuje utwór gładko, bez wahania, bo wszystko ma zapisane przed oczami."
+   },
+   {
+    "title": "Wprawny kłamca",
+    "text": "Tak samo kłamie ktoś, kto zmyśla bez mrugnięcia okiem. Jego opowieść brzmi, jakby była wcześniej rozpisana."
+   }
+  ],
+  "today": "Mówimy tak o kimś, kto zmyśla wyjątkowo sprawnie.",
+  "examples": [
+   "Kłamał jak z nut, a my wszyscy uwierzyliśmy.",
+   "Ten polityk kłamie jak z nut."
+  ],
+  "quiz": {
+   "question": "Kto „gra z nut”?",
+   "choices": [
+    "Muzyk",
+    "Aktor",
+    "Malarz"
+   ],
+   "answer": 0
+  }
  }
 ]

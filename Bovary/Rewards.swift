@@ -128,7 +128,7 @@ struct MedalBanner: View {
             }
             .frame(width: 64, height: 64)
             VStack(alignment: .leading, spacing: 2) {
-                Text(tr("New medal").uppercased())
+                Text(tr("New medal").uppercased(with: Translations.locale))
                     .font(.system(size: 11, weight: .bold))
                     .kerning(1.5)
                     .foregroundStyle(medal.color)
@@ -244,9 +244,9 @@ struct SplashView: View {
                     .padding(.top, 26)
                     .opacity(shown ? 1 : 0)
                     .offset(y: shown ? 0 : 12)
-                Text(tr("Learn %@ words", Translations.language.name.uppercased()))
+                Text(tr("Learn %@ words", Translations.language.name.uppercased(with: Translations.locale)))
                     .font(.figtree(15))
-                    .tracking(0.4)
+                    .scriptTracking(0.4)
                     .foregroundStyle(.white)
                     .padding(.top, 4)
                     .opacity(shown ? 1 : 0)

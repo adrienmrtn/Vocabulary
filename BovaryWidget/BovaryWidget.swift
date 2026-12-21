@@ -71,7 +71,9 @@ enum WidgetCatalog {
     }
 
     static func heading(for language: String) -> String {
-        (texts[language]?["name"] ?? "Word of the day").uppercased()
+        let name = texts[language]?["name"] ?? "Word of the day"
+        // Scripts without capitals (Arabic, Hebrew, Japanese) are left as they are.
+        return ["ar", "he", "ja"].contains(language) ? name : name.uppercased(with: Locale(identifier: language))
     }
 
     // The widget gallery is shown in the device's language.
@@ -103,7 +105,7 @@ enum WidgetCatalog {
         let title = heading(for: code)
         let chosen = color
         return dates.map {
-            WordEntry(date: $0, word: word(on: $0, among: catalogue), heading: title, color: chosen)
+            WordEntry(date: $0, word: word(on: $0, among: catalogue), heading: title, color: chosen, language: code)
         }
     }
 }
@@ -128,11 +130,16 @@ struct WordEntry: TimelineEntry {
     let word: DayWord
     let heading: String
     let color: Int
+    var language: String = "en"
+
+    /// Arabic and Hebrew read from right to left.
+    var isRightToLeft: Bool { language == "ar" || language == "he" }
 }
 
 struct WordProvider: TimelineProvider {
     func placeholder(in context: Context) -> WordEntry {
-        WordEntry(date: Date(), word: WidgetCatalog.fallback, heading: "WORD OF THE DAY", color: 0)
+        // The placeholder is drawn redacted; it still takes the chosen language's word and heading.
+        WidgetCatalog.entries(on: [Date()])[0]
     }
 
     func getSnapshot(in context: Context, completion: @escaping (WordEntry) -> Void) {
@@ -156,6 +163,8 @@ struct WordWidgetView: View {
 
     var body: some View {
         content
+            .environment(\.layoutDirection, entry.isRightToLeft ? .rightToLeft : .leftToRight)
+            .environment(\.locale, Locale(identifier: entry.language))
             .containerBackground(for: .widget) {
                 if family == .systemSmall || family == .systemMedium {
                     style.background
@@ -184,7 +193,7 @@ struct WordWidgetView: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text(entry.heading)
                     .font(.system(size: 10, weight: .bold))
-                    .tracking(1)
+                    .tracking(entry.language == "ar" ? 0 : 1)
                     .opacity(0.8)
                 Text(entry.word.lemma)
                     .font(.system(size: family == .systemMedium ? 30 : 24, weight: .bold, design: .serif))

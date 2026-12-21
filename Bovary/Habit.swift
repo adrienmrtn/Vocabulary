@@ -383,9 +383,9 @@ struct TodayCard: View {
                 .accessibilityLabel(tr("%@ of %@ points today", "\(points)", "\(progression.goal)"))
 
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(tr("Daily goal").uppercased())
+                    Text(tr("Daily goal").uppercased(with: Translations.locale))
                         .font(.figtree(12, .bold))
-                        .tracking(1.2)
+                        .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                     Text(tr(done ? "Goal reached, bravo!" : (points == 0 ? "Let's start the day" : "Keep going!")))
                         .font(.slab(21))
@@ -504,9 +504,9 @@ struct PracticeFeatureCard: View {
     var body: some View {
         HStack(alignment: .center, spacing: 12) {
             VStack(alignment: .leading, spacing: 6) {
-                Text(kicker.uppercased())
+                Text(kicker.uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .tracking(1.2)
+                    .scriptTracking(1.2)
                     .foregroundStyle(tint)
                 Text(title)
                     .font(.slab(22))

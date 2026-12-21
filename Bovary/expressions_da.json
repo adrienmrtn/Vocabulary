@@ -886,5 +886,1193 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "da-have-en-finger-med-i-spillet",
+  "expression": "Have en finger med i spillet",
+  "meaning": "Være indblandet i noget, ofte i det skjulte.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Kortspil",
+  "hook": "Hvem har fingrene i spillet?",
+  "story": [
+   {
+    "title": "Ved spillebordet",
+    "text": "Udtrykket kommer fra spil, hvor en ekstra hånd ved bordet kunne påvirke udfaldet."
+   },
+   {
+    "title": "Skjult indflydelse",
+    "text": "I dag bruger vi det om alle, der i det stille trækker i trådene."
+   }
+  ],
+  "today": "Vi siger det, når nogen har haft indflydelse bag kulisserne.",
+  "examples": [
+   "Jeg tror, chefen har en finger med i spillet.",
+   "Konkurrenten havde en finger med i spillet."
+  ],
+  "quiz": {
+   "question": "Hvad betyder udtrykket?",
+   "choices": [
+    "At spille klaver",
+    "At være indblandet",
+    "At tabe et spil"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-sla-to-fluer-med-et-smaek",
+  "expression": "Slå to fluer med ét smæk",
+  "meaning": "Klare to ting på én gang.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvordan rammer man to fluer på én gang?",
+  "story": [
+   {
+    "title": "Et heldigt slag",
+    "text": "Den, der slår to fluer ihjel med ét smæk, sparer sig selv for besvær."
+   },
+   {
+    "title": "Andre sprog",
+    "text": "Englænderne slår to fugle med én sten, tyskerne to fluer med én klap."
+   }
+  ],
+  "today": "Vi siger det om en smart løsning på to opgaver.",
+  "examples": [
+   "Jeg handler og besøger mormor, to fluer med ét smæk.",
+   "Med mødet slog vi to fluer med ét smæk."
+  ],
+  "quiz": {
+   "question": "Hvad slår englænderne med én sten?",
+   "choices": [
+    "To fugle",
+    "To fluer",
+    "To mus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ga-til-canossa",
+  "expression": "Gå til Canossa",
+  "meaning": "Ydmyge sig og bede om tilgivelse.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Hvad skete der i Canossa?",
+  "story": [
+   {
+    "title": "Kongen i sneen",
+    "text": "I januar 1077 kom kong Henrik 4. til borgen Canossa for at bede pave Gregor 7. om at ophæve hans bandlysning. Ifølge krønikerne stod han tre dage foran porten som botsmand."
+   },
+   {
+    "title": "Bismarck",
+    "text": "I 1872 erklærede Bismarck: »Nach Canossa gehen wir nicht.« Siden er Canossa et symbol på ydmygelse."
+   }
+  ],
+  "today": "Vi siger det om en ydmygende indrømmelse.",
+  "examples": [
+   "Ministeren måtte gå til Canossa og undskylde.",
+   "Jeg går ikke til Canossa for ham."
+  ],
+  "quiz": {
+   "question": "Hvem bad Henrik 4.?",
+   "choices": [
+    "Paven",
+    "Kejseren",
+    "Den danske konge"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-vaere-i-den-syvende-himmel",
+  "expression": "Være i den syvende himmel",
+  "meaning": "Være overlykkelig.",
+  "level": 1,
+  "theme": "church",
+  "era": "Religiøs tradition",
+  "hook": "Hvorfor netop den syvende?",
+  "story": [
+   {
+    "title": "Himmelsfærer",
+    "text": "Jødisk og islamisk tradition kender syv himle. Den øverste er nærmest Gud."
+   },
+   {
+    "title": "Lykkens top",
+    "text": "Den, der er i den syvende himmel, kan ikke blive lykkeligere. Englænderne er på sky nummer ni."
+   }
+  ],
+  "today": "Vi siger det om forelskede og lykkelige.",
+  "examples": [
+   "Siden de blev forlovet, har hun været i den syvende himmel.",
+   "Efter sejren var han i den syvende himmel."
+  ],
+  "quiz": {
+   "question": "Hvor mange himle kender jødisk tradition?",
+   "choices": [
+    "Tre",
+    "Syv",
+    "Ti"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-en-ulv-i-fareklaeder",
+  "expression": "En ulv i fåreklæder",
+  "meaning": "Et ondt menneske, der lader som om, det er uskyldigt.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hvem gemmer sig i fårets pels?",
+  "story": [
+   {
+    "title": "Bjergprædikenen",
+    "text": "Jesus advarer i Matthæusevangeliet mod falske profeter, som kommer i fåreklæder, men indeni er glubske ulve."
+   },
+   {
+    "title": "Hyrdens billede",
+    "text": "Hyrder kendte ulven godt. Den farligste er den, man ikke opdager."
+   }
+  ],
+  "today": "Vi siger det om en hykler med onde hensigter.",
+  "examples": [
+   "Den flinke rådgiver var en ulv i fåreklæder.",
+   "Pas på ulve i fåreklæder."
+  ],
+  "quiz": {
+   "question": "Hvem advarede Jesus imod?",
+   "choices": [
+    "Falske profeter",
+    "Toldere",
+    "Soldater"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-man-skal-ikke-skue-given-hest-i-munden",
+  "expression": "Man skal ikke skue given hest i munden",
+  "meaning": "Man skal ikke kritisere en gave.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Senantikken",
+  "hook": "Hvorfor kigger man en hest i munden?",
+  "story": [
+   {
+    "title": "Hestens alder",
+    "text": "På tænderne kan man se, hvor gammel en hest er. Køberen undersøgte dem derfor altid."
+   },
+   {
+    "title": "Hieronymus",
+    "text": "Ordsproget blev allerede i 300-tallet nedskrevet af kirkefaderen Hieronymus."
+   }
+  ],
+  "today": "Vi siger det, når nogen brokker sig over en gave.",
+  "examples": [
+   "Telefonen er gammel, men man skal ikke skue given hest i munden.",
+   "Lad være at brokke dig, man skal ikke skue given hest i munden."
+  ],
+  "quiz": {
+   "question": "Hvad kan man se på en hests tænder?",
+   "choices": [
+    "Farven",
+    "Alderen",
+    "Farten"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-trojansk-hest",
+  "expression": "Trojansk hest",
+  "meaning": "En fare skjult i en uskyldig gave.",
+  "level": 1,
+  "theme": "war",
+  "era": "Græske myter",
+  "hook": "Hvad var der inde i træhesten?",
+  "story": [
+   {
+    "title": "Odysseus' list",
+    "text": "Efter ti års belejring af Troja efterlod grækerne en kæmpe træhest foran portene og lod som om, de sejlede væk."
+   },
+   {
+    "title": "Byens fald",
+    "text": "Trojanerne trak hesten ind. Om natten kravlede soldater ud og åbnede portene."
+   }
+  ],
+  "today": "Vi siger det om en forræderisk gave eller skjult angriber.",
+  "examples": [
+   "Appen var en trojansk hest.",
+   "Den nye partner viste sig at være en trojansk hest."
+  ],
+  "quiz": {
+   "question": "Hvem fandt på listen med hesten?",
+   "choices": [
+    "Akilles",
+    "Odysseus",
+    "Hektor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-damoklessvaerd",
+  "expression": "Damoklessværd",
+  "meaning": "En trussel, der hele tiden hænger over én.",
+  "level": 2,
+  "theme": "court",
+  "era": "Oldtidens Syrakus",
+  "hook": "Hvorfor hang der et sværd over Damokles?",
+  "story": [
+   {
+    "title": "Den misundelige hofmand",
+    "text": "Damokles misundte tyrannen Dionysios i Syrakus hans lykke. Dionysios satte ham derfor på sin trone."
+   },
+   {
+    "title": "Et hestehår",
+    "text": "Over hans hoved lod han et sværd hænge i et enkelt hestehår. Sådan viste han, i hvilken frygt en hersker lever. Historien fortælles af Cicero."
+   }
+  ],
+  "today": "Vi siger det om en konstant trussel.",
+  "examples": [
+   "Konkursen hænger som et damoklessværd over firmaet.",
+   "Retssagen hænger over ham som et damoklessværd."
+  ],
+  "quiz": {
+   "question": "Hvad hang sværdet i?",
+   "choices": [
+    "Et hestehår",
+    "En kæde",
+    "Et reb"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-smede-mens-jernet-er-varmt",
+  "expression": "Smede, mens jernet er varmt",
+  "meaning": "Udnytte en chance, mens den er der.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Håndværk",
+  "hook": "Hvorfor skynder smeden sig?",
+  "story": [
+   {
+    "title": "I smedjen",
+    "text": "Jern kan kun smedes, når det er glødende. Når det køler af, kan hammeren intet stille op."
+   },
+   {
+    "title": "Et råd til alle",
+    "text": "Ordsproget findes i næsten alle europæiske sprog og advarer mod tøven."
+   }
+  ],
+  "today": "Vi siger det for at opfordre til at gribe chancen.",
+  "examples": [
+   "Chefen er i godt humør, smed mens jernet er varmt.",
+   "Efter sejren smedede de, mens jernet var varmt."
+  ],
+  "quiz": {
+   "question": "Hvornår smedes jern?",
+   "choices": [
+    "Når det er koldt",
+    "Når det er glødende",
+    "Når det er vådt"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-den-der-graver-en-grav-for-andre-falder-selv-der",
+  "expression": "Den, der graver en grav for andre, falder selv deri",
+  "meaning": "Den, der vil andre ondt, rammes selv.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hvem falder i graven?",
+  "story": [
+   {
+    "title": "Ordsprogenes Bog",
+    "text": "Bibelen siger i Ordsprogenes Bog, at den, der graver en grav, falder selv i den."
+   },
+   {
+    "title": "Folkevisdom",
+    "text": "Ordsproget lever i alle nordiske og slaviske sprog."
+   }
+  ],
+  "today": "Vi siger det, når et rænkespil vender sig mod ophavsmanden.",
+  "examples": [
+   "Han ville sværte kollegaen, men blev selv fyret.",
+   "Lad være med rænker, den der graver en grav for andre, falder selv deri."
+  ],
+  "quiz": {
+   "question": "Hvorfra stammer ordsproget?",
+   "choices": [
+    "Bibelen",
+    "Æsop",
+    "Holberg"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-den-gyldne-middelvej",
+  "expression": "Den gyldne middelvej",
+  "meaning": "Et fornuftigt kompromis mellem yderpunkter.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Oldtiden",
+  "hook": "Hvorfor er midten gylden?",
+  "story": [
+   {
+    "title": "Horats",
+    "text": "Den romerske digter Horats beskrev aurea mediocritas, den gyldne middelvej: den kloge undgår yderpunkter."
+   },
+   {
+    "title": "Aristoteles",
+    "text": "Allerede Aristoteles lærte, at dyden ligger mellem to laster, fx mod mellem fejhed og dumdristighed."
+   }
+  ],
+  "today": "Vi siger det, når vi søger et kompromis.",
+  "examples": [
+   "Hverken forbud eller frit slag, lad os vælge den gyldne middelvej.",
+   "Den gyldne middelvej er ofte klogest."
+  ],
+  "quiz": {
+   "question": "Hvem beskrev aurea mediocritas?",
+   "choices": [
+    "Horats",
+    "Seneca",
+    "Cæsar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-nar-katten-er-ude-spiller-musene-pa-bordet",
+  "expression": "Når katten er ude, spiller musene på bordet",
+  "meaning": "Når der ikke er opsyn, gør alle, hvad de vil.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkevisdom",
+  "hook": "Hvad gør musene uden katten?",
+  "story": [
+   {
+    "title": "Spisekammeret",
+    "text": "Katten holdt vagt i køkkenet. Når den var væk, kravlede musene frem og festede."
+   },
+   {
+    "title": "Dansk version",
+    "text": "Den danske udgave er særlig billedlig: musene spiller ligefrem på bordet, midt i familiens køkken."
+   }
+  ],
+  "today": "Vi siger det, når folk slår sig løs uden opsyn.",
+  "examples": [
+   "Læreren gik ud, og klassen gik amok. Når katten er ude…",
+   "Chefen er på ferie, musene spiller på bordet."
+  ],
+  "quiz": {
+   "question": "Hvor spiller musene i den danske version?",
+   "choices": [
+    "På bordet",
+    "I kælderen",
+    "I haven"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-bedre-en-fugl-i-handen-end-ti-pa-taget",
+  "expression": "Bedre én fugl i hånden end ti på taget",
+  "meaning": "Noget sikkert lidt er bedre end meget usikkert.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvorfor vinder én fugl over ti?",
+  "story": [
+   {
+    "title": "Sikkerhed",
+    "text": "De ti fugle på taget kan flyve når som helst. Den ene i hånden har du allerede."
+   },
+   {
+    "title": "Danske tal",
+    "text": "Englænderne nøjes med to fugle i busken, danskerne sætter ti på taget."
+   }
+  ],
+  "today": "Vi råder til ikke at satse det sikre.",
+  "examples": [
+   "Tag jobbet, bedre én fugl i hånden end ti på taget.",
+   "Sælg nu, bedre én fugl i hånden."
+  ],
+  "quiz": {
+   "question": "Hvor mange fugle sidder på taget i den danske version?",
+   "choices": [
+    "To",
+    "Ti",
+    "Hundrede"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-krydse-rubicon",
+  "expression": "Krydse Rubicon",
+  "meaning": "Træffe en uigenkaldelig beslutning.",
+  "level": 2,
+  "theme": "war",
+  "era": "49 f.Kr.",
+  "hook": "Hvad var Rubicon?",
+  "story": [
+   {
+    "title": "En lille flod",
+    "text": "Rubicon var en å på grænsen til Cæsars provins. En hærfører måtte ikke krydse den med sine tropper."
+   },
+   {
+    "title": "Terningen er kastet",
+    "text": "I januar 49 f.Kr. gjorde Cæsar det og startede en borgerkrig. Ifølge Sueton sagde han: »Terningen er kastet.«"
+   }
+  ],
+  "today": "Vi siger det om en beslutning uden vej tilbage.",
+  "examples": [
+   "Med sin opsigelse krydsede hun Rubicon.",
+   "Efter den tale var Rubicon krydset."
+  ],
+  "quiz": {
+   "question": "Hvem krydsede Rubicon?",
+   "choices": [
+    "Hannibal",
+    "Julius Cæsar",
+    "Nero"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-pyrrhussejr",
+  "expression": "Pyrrhussejr",
+  "meaning": "En sejr, der koster så meget, at den svarer til et nederlag.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 f.Kr.",
+  "hook": "Hvem vandt og tabte alligevel?",
+  "story": [
+   {
+    "title": "Kongen af Epirus",
+    "text": "Kong Pyrrhus besejrede romerne ved Heraclea og Asculum, men mistede sine bedste soldater."
+   },
+   {
+    "title": "Én sejr til",
+    "text": "Plutark tilskriver ham ordene: »Endnu en sådan sejr, og vi er fortabte.«"
+   }
+  ],
+  "today": "Vi siger det om en sejr, der kostede mere, end den gav.",
+  "examples": [
+   "Han vandt sagen, men advokaterne kostede mere. En pyrrhussejr.",
+   "For partiet var det en pyrrhussejr."
+  ],
+  "quiz": {
+   "question": "Hvem var Pyrrhus?",
+   "choices": [
+    "Konge af Epirus",
+    "Romersk kejser",
+    "Græsk digter"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-det-er-ikke-guld-alt-der-glimrer",
+  "expression": "Det er ikke guld alt, der glimrer",
+  "meaning": "Et flot ydre garanterer ikke værdi.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middelalderen",
+  "hook": "Hvad glimrer uden at være guld?",
+  "story": [
+   {
+    "title": "Guldsmedens forsigtighed",
+    "text": "Messing og svovlkis skinner som guld. Handelsfolk måtte prøve metallet, før de betalte."
+   },
+   {
+    "title": "Shakespeare",
+    "text": "Tanken er gammel, og Shakespeare gjorde den berømt i Købmanden i Venedig: »All that glisters is not gold.«"
+   }
+  ],
+  "today": "Vi advarer mod et bedragerisk ydre.",
+  "examples": [
+   "Tilbuddet er fristende, men det er ikke guld alt, der glimrer.",
+   "Berømmelse er ikke alt, det er ikke guld alt, der glimrer."
+  ],
+  "quiz": {
+   "question": "I hvilket af Shakespeares stykker optræder tanken?",
+   "choices": [
+    "Hamlet",
+    "Købmanden i Venedig",
+    "Macbeth"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-babelsk-forvirring",
+  "expression": "Babelsk forvirring",
+  "meaning": "Stor forvirring, især sproglig.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hvad skete der i Babel?",
+  "story": [
+   {
+    "title": "Tårnet til himlen",
+    "text": "Ifølge Første Mosebog byggede menneskene et tårn, der skulle nå himlen. Gud forvirrede deres sprog, så de ikke forstod hinanden."
+   },
+   {
+    "title": "Forvirring",
+    "text": "Byggeriet gik i stå. Siden betyder babelsk forvirring kaos og misforståelser."
+   }
+  ],
+  "today": "Vi siger det om forvirring, hvor ingen forstår hinanden.",
+  "examples": [
+   "Til mødet var der babelsk forvirring.",
+   "I lufthavnen herskede babelsk forvirring."
+  ],
+  "quiz": {
+   "question": "Hvad forvirrede Gud?",
+   "choices": [
+    "Murstenene",
+    "Sprogene",
+    "Tegningerne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-kaste-perler-for-svin",
+  "expression": "Kaste perler for svin",
+  "meaning": "Give noget værdifuldt til nogen, der ikke værdsætter det.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hvem sagde det?",
+  "story": [
+   {
+    "title": "Bjergprædikenen",
+    "text": "Jesus siger i Matthæusevangeliet: »Kast ikke jeres perler for svin, så de ikke træder dem ned.«"
+   },
+   {
+    "title": "De utaknemmelige",
+    "text": "I dag betyder det at spilde gode ord eller gaver på nogen, der ikke forstår dem."
+   }
+  ],
+  "today": "Vi siger det, når anstrengelser er spildt på uinteresserede.",
+  "examples": [
+   "At forklare ham kunst er at kaste perler for svin.",
+   "Kast ikke perler for svin."
+  ],
+  "quiz": {
+   "question": "I hvilket evangelium står det?",
+   "choices": [
+    "Matthæus",
+    "Johannes",
+    "Lukas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-der-er-noget-raddent-i-staten-danmark",
+  "expression": "Der er noget råddent i staten Danmark",
+  "meaning": "Noget er galt, der foregår noget mistænkeligt.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1600",
+  "hook": "Hvem sagde det første gang?",
+  "story": [
+   {
+    "title": "Hamlet på Kronborg",
+    "text": "I Shakespeares Hamlet, der foregår på Kronborg i Helsingør, siger vagten Marcellus: »Something is rotten in the state of Denmark.«"
+   },
+   {
+    "title": "Danmarks berømteste replik",
+    "text": "Replikken er blevet verdenskendt. Danskerne bruger den selv, ofte med et glimt i øjet, om alt fra politik til fodbold."
+   }
+  ],
+  "today": "Vi siger det, når noget virker mistænkeligt.",
+  "examples": [
+   "Regnskabet passer ikke. Der er noget råddent i staten Danmark.",
+   "Tre trænere på et år? Der er noget råddent i staten Danmark."
+  ],
+  "quiz": {
+   "question": "Hvor foregår Hamlet?",
+   "choices": [
+    "På Kronborg",
+    "På Amalienborg",
+    "I Roskilde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-tage-tyren-ved-hornene",
+  "expression": "Tage tyren ved hornene",
+  "meaning": "Gå direkte løs på et vanskeligt problem.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Landbrug",
+  "hook": "Hvorfor gribe tyren ved hornene?",
+  "story": [
+   {
+    "title": "På marken",
+    "text": "En vred tyr er farlig. Den, der griber den ved hornene, tager kampen direkte i stedet for at flygte."
+   },
+   {
+    "title": "Mod",
+    "text": "Udtrykket findes i mange sprog og handler om at møde problemet ansigt til ansigt."
+   }
+  ],
+  "today": "Vi siger det, når nogen handler modigt og direkte.",
+  "examples": [
+   "Hun tog tyren ved hornene og ringede til banken.",
+   "Vi må tage tyren ved hornene."
+  ],
+  "quiz": {
+   "question": "Hvad betyder udtrykket?",
+   "choices": [
+    "At flygte",
+    "At gå direkte løs på problemet",
+    "At købe kvæg"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-vaere-oppe-pa-maerkerne",
+  "expression": "Være oppe på mærkerne",
+  "meaning": "Være parat og opmærksom.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Sport",
+  "hook": "Hvilke mærker?",
+  "story": [
+   {
+    "title": "Startstregen",
+    "text": "I løb og kapløb stiller deltagerne sig ved mærket, klar til start. Den, der er oppe på mærkerne, er klar."
+   },
+   {
+    "title": "Hverdagen",
+    "text": "Udtrykket bruges i dag om alle, der er skarpe og klar til at handle."
+   }
+  ],
+  "today": "Vi siger det om en, der er klar og vågen.",
+  "examples": [
+   "Han var virkelig oppe på mærkerne til eksamen.",
+   "Kom så, vær oppe på mærkerne!"
+  ],
+  "quiz": {
+   "question": "Hvorfra kommer udtrykket?",
+   "choices": [
+    "Fra løbesporten",
+    "Fra skibsfart",
+    "Fra kirken"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-ga-over-aen-efter-vand",
+  "expression": "Gå over åen efter vand",
+  "meaning": "Gøre noget unødvendigt besværligt.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvorfor krydse åen efter vand?",
+  "story": [
+   {
+    "title": "Vand på begge sider",
+    "text": "Den, der går over åen for at hente vand, har jo vand lige ved fødderne. Turen er spildt."
+   },
+   {
+    "title": "Dansk særpræg",
+    "text": "Udtrykket er typisk dansk og bruges om omveje i alt fra indkøb til bureaukrati."
+   }
+  ],
+  "today": "Vi siger det, når nogen gør tingene unødigt besværlige.",
+  "examples": [
+   "Hvorfor bestille fra Tyskland? Du går over åen efter vand.",
+   "Lad os ikke gå over åen efter vand."
+  ],
+  "quiz": {
+   "question": "Hvad er pointen med udtrykket?",
+   "choices": [
+    "At vand er sundt",
+    "At omvejen er unødvendig",
+    "At åen er farlig"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-skaere-alle-over-en-kam",
+  "expression": "Skære alle over én kam",
+  "meaning": "Behandle alle ens uden at skelne.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Håndværk",
+  "hook": "Hvilken kam?",
+  "story": [
+   {
+    "title": "Barberen",
+    "text": "Udtrykket kommer fra tysk über einen Kamm scheren. Barberen klippede alle kunder ens over den samme kam."
+   },
+   {
+    "title": "Fordomme",
+    "text": "I dag bruges det om at dømme en hel gruppe ud fra nogle få."
+   }
+  ],
+  "today": "Vi siger det, når nogen generaliserer.",
+  "examples": [
+   "Du kan ikke skære alle unge over én kam.",
+   "Lad være at skære alle politikere over én kam."
+  ],
+  "quiz": {
+   "question": "Hvem klippede alle over én kam?",
+   "choices": [
+    "Barberen",
+    "Skrædderen",
+    "Bageren"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-have-en-hone-at-plukke-med-nogen",
+  "expression": "Have en høne at plukke med nogen",
+  "meaning": "Have et uopgjort mellemværende.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Landbrug",
+  "hook": "Hvorfor en høne?",
+  "story": [
+   {
+    "title": "Besværligt arbejde",
+    "text": "At plukke en høne tager tid og er beskidt arbejde. Den, der har en høne at plukke med én, har noget at gøre op."
+   },
+   {
+    "title": "Europæisk billede",
+    "text": "Tyskerne og hollænderne har samme billede. Hvordan det opstod, er ikke helt sikkert."
+   }
+  ],
+  "today": "Vi siger det, når vi vil konfrontere nogen.",
+  "examples": [
+   "Jeg har en høne at plukke med naboen.",
+   "Hun havde en høne at plukke med chefen."
+  ],
+  "quiz": {
+   "question": "Hvad betyder udtrykket?",
+   "choices": [
+    "At lave mad",
+    "At have noget at gøre op",
+    "At holde høns"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-tage-noget-med-et-gran-salt",
+  "expression": "Tage noget med et gran salt",
+  "meaning": "Tage noget med forbehold.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Oldtidens Rom",
+  "hook": "Hvad har salt med tvivl at gøre?",
+  "story": [
+   {
+    "title": "Plinius",
+    "text": "Romeren Plinius den Ældre beskrev en modgift, som skulle tages med et gran salt."
+   },
+   {
+    "title": "Forbehold",
+    "text": "Senere blev saltet et billede på det lille forbehold, der gør tvivlsomme påstande lettere at sluge."
+   }
+  ],
+  "today": "Vi siger det om oplysninger, man ikke skal tro blindt.",
+  "examples": [
+   "Tag hans historier med et gran salt.",
+   "Rygtet skal tages med et gran salt."
+  ],
+  "quiz": {
+   "question": "Hvem beskrev modgiften med salt?",
+   "choices": [
+    "Plinius den Ældre",
+    "Platon",
+    "Homer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-det-er-holland-i-nod",
+  "expression": "Det er Holland i nød",
+  "meaning": "Situationen er alvorlig.",
+  "level": 2,
+  "theme": "sea",
+  "era": "1600-tallet",
+  "hook": "Hvorfor netop Holland?",
+  "story": [
+   {
+    "title": "Dæmninger",
+    "text": "Holland ligger lavt og lever med havet. Når digerne brast, var landet i stor fare."
+   },
+   {
+    "title": "Udtrykkets ophav",
+    "text": "Udtrykket kommer fra hollandsk Holland in nood. Nogle knytter det til katastrofeåret 1672, andre til stormfloder. Ophavet er ikke helt sikkert."
+   }
+  ],
+  "today": "Vi siger det, når noget er kritisk.",
+  "examples": [
+   "Der er ingen mælk til morgenmad, så er det Holland i nød!",
+   "Det er ikke Holland i nød, vi finder en løsning."
+  ],
+  "quiz": {
+   "question": "Hvad truede Holland især?",
+   "choices": [
+    "Havet",
+    "Ørkenen",
+    "Vulkaner"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-kaste-handklaedet-i-ringen",
+  "expression": "Kaste håndklædet i ringen",
+  "meaning": "Give op.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Boksning",
+  "hook": "Hvem kaster håndklædet?",
+  "story": [
+   {
+    "title": "I ringen",
+    "text": "Når en bokser ikke kan mere, kaster hans træner håndklædet ind i ringen. Kampen stoppes."
+   },
+   {
+    "title": "Overgivelse",
+    "text": "Udtrykket bruges i dag om alle, der opgiver."
+   }
+  ],
+  "today": "Vi siger det, når nogen giver op.",
+  "examples": [
+   "Efter tredje forsøg kastede han håndklædet i ringen.",
+   "Kast ikke håndklædet i ringen endnu."
+  ],
+  "quiz": {
+   "question": "Hvem kaster håndklædet?",
+   "choices": [
+    "Dommeren",
+    "Træneren",
+    "Publikum"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-sidde-i-saksen",
+  "expression": "Sidde i saksen",
+  "meaning": "Være fanget i en vanskelig situation.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Jagt",
+  "hook": "Hvilken saks?",
+  "story": [
+   {
+    "title": "Rævesaksen",
+    "text": "En saks var en fælde af jern, som klappede sammen om dyrets ben, fx en rævesaks."
+   },
+   {
+    "title": "Fanget",
+    "text": "Den, der sidder i saksen, kan hverken komme frem eller tilbage."
+   }
+  ],
+  "today": "Vi siger det, når nogen er fanget i en knibe.",
+  "examples": [
+   "Med to deadlines på én dag sidder jeg i saksen.",
+   "Regeringen sidder i saksen."
+  ],
+  "quiz": {
+   "question": "Hvad var en saks i jagt?",
+   "choices": [
+    "En kniv",
+    "En fælde",
+    "En bue"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-have-rent-mel-i-posen",
+  "expression": "Have rent mel i posen",
+  "meaning": "Have en god samvittighed, være ærlig.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Møllere",
+  "hook": "Hvorfor rent mel?",
+  "story": [
+   {
+    "title": "Møllerens snyd",
+    "text": "Møllere havde ry for at blande sand, kridt eller dårligt mel i kundernes mel."
+   },
+   {
+    "title": "Ærlighed",
+    "text": "Den, der har rent mel i posen, har intet at skjule."
+   }
+  ],
+  "today": "Vi siger det om en, der er uskyldig.",
+  "examples": [
+   "Bare tjek mig, jeg har rent mel i posen.",
+   "Har han nu også rent mel i posen?"
+  ],
+  "quiz": {
+   "question": "Hvem havde ry for at snyde med mel?",
+   "choices": [
+    "Bagere",
+    "Møllere",
+    "Fiskere"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-ikke-kunne-se-skoven-for-bare-traeer",
+  "expression": "Ikke kunne se skoven for bare træer",
+  "meaning": "Fare vild i detaljer og miste overblikket.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1700-tallet",
+  "hook": "Hvorfor ser man ikke skoven?",
+  "story": [
+   {
+    "title": "Wieland",
+    "text": "Den tyske forfatter Christoph Martin Wieland brugte billedet i 1768. Det bredte sig hurtigt."
+   },
+   {
+    "title": "Overblik",
+    "text": "Den, der stirrer på hvert træ, ser ikke, at han står i en skov."
+   }
+  ],
+  "today": "Vi siger det om en, der mister overblikket.",
+  "examples": [
+   "Du kan ikke se skoven for bare træer.",
+   "Rapporten drukner i detaljer, man ser ikke skoven for bare træer."
+  ],
+  "quiz": {
+   "question": "Hvem brugte billedet i 1768?",
+   "choices": [
+    "Wieland",
+    "Goethe",
+    "Kierkegaard"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-saelge-skindet-for-bjornen-er-skudt",
+  "expression": "Sælge skindet, før bjørnen er skudt",
+  "meaning": "Regne med en gevinst, man endnu ikke har.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Fabel",
+  "hook": "Hvem sælger skindet for tidligt?",
+  "story": [
+   {
+    "title": "Fablen",
+    "text": "Æsop og La Fontaine fortalte om jægere, der solgte skindet af en bjørn, før de havde fanget den."
+   },
+   {
+    "title": "Advarsel",
+    "text": "Bjørnen slap væk, og jægerne stod tilbage med en gæld."
+   }
+  ],
+  "today": "Vi advarer mod at glæde sig for tidligt.",
+  "examples": [
+   "Sælg ikke skindet, før bjørnen er skudt.",
+   "De bruger allerede bonussen. De sælger skindet, før bjørnen er skudt."
+  ],
+  "quiz": {
+   "question": "Hvem fortalte fablen?",
+   "choices": [
+    "Æsop og La Fontaine",
+    "H.C. Andersen",
+    "Grimm"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "da-skyde-graspurve-med-kanoner",
+  "expression": "Skyde gråspurve med kanoner",
+  "meaning": "Bruge alt for store midler på en lille sag.",
+  "level": 2,
+  "theme": "war",
+  "era": "Militærsprog",
+  "hook": "Hvorfor kanoner mod spurve?",
+  "story": [
+   {
+    "title": "Overkill",
+    "text": "En kanon er bygget til at ramme mure og skibe. Mod en lille gråspurv er den latterligt overdimensioneret."
+   },
+   {
+    "title": "Proportioner",
+    "text": "Udtrykket kritiserer reaktioner, der står i misforhold til problemet."
+   }
+  ],
+  "today": "Vi siger det om overdrevne tiltag.",
+  "examples": [
+   "En ny lov for det? Det er at skyde gråspurve med kanoner.",
+   "Lad være at skyde gråspurve med kanoner."
+  ],
+  "quiz": {
+   "question": "Hvad kritiserer udtrykket?",
+   "choices": [
+    "For små midler",
+    "Overdrevne midler",
+    "Dårlige skytter"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-traede-i-spinaten",
+  "expression": "Træde i spinaten",
+  "meaning": "Begå en pinlig fejl.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Dansk hverdagssprog",
+  "hook": "Hvorfor spinat?",
+  "story": [
+   {
+    "title": "Grøn plamage",
+    "text": "Den, der træder i spinaten, får det grønne over det hele. Det er pinligt og svært at skjule."
+   },
+   {
+    "title": "Ophav",
+    "text": "Udtrykkets præcise ophav kendes ikke, men det er typisk dansk og meget brugt."
+   }
+  ],
+  "today": "Vi siger det, når nogen kvajer sig.",
+  "examples": [
+   "Jeg trådte i spinaten og nævnte hans eks.",
+   "Ministeren trådte i spinaten igen."
+  ],
+  "quiz": {
+   "question": "Hvad betyder udtrykket?",
+   "choices": [
+    "At lave mad",
+    "At begå en pinlig fejl",
+    "At gå i haven"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-tage-sig-vand-over-hovedet",
+  "expression": "Tage sig vand over hovedet",
+  "meaning": "Påtage sig mere, end man kan klare.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Søfart og svømning",
+  "hook": "Hvorfor vand over hovedet?",
+  "story": [
+   {
+    "title": "Dybt vand",
+    "text": "Den, der vader ud, hvor vandet når over hovedet, kan ikke længere bunde og risikerer at drukne."
+   },
+   {
+    "title": "For meget",
+    "text": "Billedet bruges om opgaver, der er for store."
+   }
+  ],
+  "today": "Vi siger det om en, der har påtaget sig for meget.",
+  "examples": [
+   "Med tre jobs har han taget sig vand over hovedet.",
+   "Tag dig ikke vand over hovedet."
+  ],
+  "quiz": {
+   "question": "Hvad betyder udtrykket?",
+   "choices": [
+    "At bade",
+    "At påtage sig for meget",
+    "At regne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-sejle-sin-egen-so",
+  "expression": "Sejle sin egen sø",
+  "meaning": "Klare sig selv, uden hjælp.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Dansk sprogbrug",
+  "hook": "Hvem sejler sin egen sø?",
+  "story": [
+   {
+    "title": "Alene på søen",
+    "text": "Den, der sejler sin egen sø, er overladt til sig selv. Ingen kommer og hjælper."
+   },
+   {
+    "title": "Ofte bittert",
+    "text": "Udtrykket bruges tit med en kold tone: så kan du sejle din egen sø."
+   }
+  ],
+  "today": "Vi siger det, når nogen må klare sig selv.",
+  "examples": [
+   "Vil han ikke lytte, må han sejle sin egen sø.",
+   "Efter skilsmissen sejlede hun sin egen sø."
+  ],
+  "quiz": {
+   "question": "Hvad betyder udtrykket?",
+   "choices": [
+    "At være sømand",
+    "At klare sig selv",
+    "At bygge en båd"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "da-kaste-vrag-pa",
+  "expression": "Kaste vrag på",
+  "meaning": "Forkaste, afvise som dårligt.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Handelssprog",
+  "hook": "Hvad er vrag?",
+  "story": [
+   {
+    "title": "Vrageren",
+    "text": "I gammel handel var en vrager en mand, der kontrollerede varer og sorterede det dårlige fra. Det frasorterede kaldtes vrag."
+   },
+   {
+    "title": "Afvisning",
+    "text": "At kaste vrag på noget er altså at erklære det ubrugeligt."
+   }
+  ],
+  "today": "Vi siger det om at afvise noget.",
+  "examples": [
+   "Hun kastede vrag på alle forslagene.",
+   "Kritikerne kastede vrag på filmen."
+  ],
+  "quiz": {
+   "question": "Hvad lavede en vrager?",
+   "choices": [
+    "Sejlede skibe",
+    "Kontrollerede varer",
+    "Byggede huse"
+   ],
+   "answer": 1
+  }
  }
 ]

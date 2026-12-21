@@ -323,9 +323,9 @@ struct CardLabel: View {
     let text: String
 
     var body: some View {
-        Text(tr(text).uppercased())
+        Text(tr(text).uppercased(with: Translations.locale))
             .font(.system(size: 12, weight: .bold))
-            .tracking(1.6)
+            .scriptTracking(1.6)
             .foregroundStyle(Color.brandBlue)
     }
 }

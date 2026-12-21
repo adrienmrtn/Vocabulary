@@ -886,5 +886,1411 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "fr-faire-chou-blanc",
+  "expression": "Faire chou blanc",
+  "meaning": "Échouer complètement, n'obtenir aucun résultat.",
+  "level": 1,
+  "theme": "farm",
+  "era": "XVIe siècle",
+  "hook": "Quel chou a jamais fait rater quoi que ce soit ?",
+  "story": [
+   {
+    "title": "Un jeu de quilles",
+    "text": "L'explication la plus répandue nous emmène au jeu de quilles. Le joueur qui lançait sa boule sans renverser une seule quille faisait un « coup blanc », un coup pour rien."
+   },
+   {
+    "title": "L'accent du Berry",
+    "text": "Dans le parler du Berry, « coup » se prononçait volontiers « choup » ou « chou ». Le coup blanc serait ainsi devenu un chou blanc, que George Sand emploie dans ses romans champêtres."
+   },
+   {
+    "title": "Une piste discutée",
+    "text": "Les lexicographes restent prudents : l'histoire est vraisemblable, mais les preuves anciennes sont rares. Ce qui est sûr, c'est que le légume n'y est pour rien."
+   }
+  ],
+  "today": "On fait chou blanc quand une démarche, une recherche ou une tentative ne rapporte strictement rien.",
+  "examples": [
+   "J'ai fouillé tout le grenier pour retrouver ses lettres : chou blanc.",
+   "Les enquêteurs ont fait chou blanc après trois semaines de recherches."
+  ],
+  "quiz": {
+   "question": "D'après l'explication la plus courante, que désignait le « chou » ?",
+   "choices": [
+    "Un légume du potager",
+    "Un coup au jeu de quilles",
+    "Une pièce de monnaie"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-tenir-la-chandelle",
+  "expression": "Tenir la chandelle",
+  "meaning": "Assister, gêné et inutile, au tête-à-tête amoureux de deux autres personnes.",
+  "level": 2,
+  "theme": "court",
+  "era": "XVIIe siècle",
+  "hook": "Pourquoi faudrait-il éclairer les amoureux ?",
+  "story": [
+   {
+    "title": "Avant l'électricité",
+    "text": "Pendant des siècles, la nuit tombée, on ne voyait rien sans flamme. Dans les maisons aisées, un domestique tenait la chandelle pour éclairer ses maîtres, sans prendre part à rien."
+   },
+   {
+    "title": "Témoin muet",
+    "text": "L'expression a d'abord désigné celui qui se tient à l'écart pendant que d'autres agissent. On la trouve dès le XVIIe siècle pour un complice qui fait le guet ou aide sans profiter."
+   },
+   {
+    "title": "Une image amoureuse",
+    "text": "Peu à peu, elle s'est spécialisée dans les affaires de cœur : le valet qui éclaire le lit des amants est devenu l'ami qui accompagne un couple. L'histoire précise du valet reste toutefois une reconstitution."
+   }
+  ],
+  "today": "On l'emploie pour la personne de trop, celle qui se retrouve seule avec un couple tout occupé de lui-même.",
+  "examples": [
+   "Ils se tenaient la main toute la soirée, et moi je tenais la chandelle.",
+   "Je ne viens pas au cinéma avec vous, je n'ai pas envie de tenir la chandelle."
+  ],
+  "quiz": {
+   "question": "Qui, à l'origine, tenait la chandelle ?",
+   "choices": [
+    "Un domestique ou un témoin à l'écart",
+    "Le prêtre du mariage",
+    "Le marié lui-même"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-mettre-les-petits-plats-dans-les-grands",
+  "expression": "Mettre les petits plats dans les grands",
+  "meaning": "Recevoir ses invités avec beaucoup de soin et de faste.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "XIXe siècle",
+  "hook": "Pourquoi poser un plat dans un autre ?",
+  "story": [
+   {
+    "title": "Le service à la française",
+    "text": "Jusqu'au XIXe siècle, les grands repas se servent « à la française » : tous les plats d'un même service sont posés en même temps sur la table, en un décor savant."
+   },
+   {
+    "title": "Une table qui déborde",
+    "text": "Pour impressionner, on multiplie les mets et on dispose de petits plats sur ou à côté des grands, comme des pièces d'orfèvrerie. Plus la table est chargée, plus l'hôte est généreux."
+   },
+   {
+    "title": "Le faste ordinaire",
+    "text": "Le service à la russe, un plat après l'autre, a fini par l'emporter. L'expression, elle, est restée pour dire qu'on a sorti la belle vaisselle et fait les choses en grand."
+   }
+  ],
+  "today": "On met les petits plats dans les grands quand on veut honorer quelqu'un et soigner chaque détail de l'accueil.",
+  "examples": [
+   "Pour les quatre-vingts ans de sa mère, il a mis les petits plats dans les grands.",
+   "Ne mets pas les petits plats dans les grands pour moi, un bol de soupe me suffit."
+  ],
+  "quiz": {
+   "question": "Comment se servaient les grands repas avant le XIXe siècle ?",
+   "choices": [
+    "Un plat après l'autre",
+    "Tous les plats posés en même temps",
+    "Chacun se servait en cuisine"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-faire-bonne-chere",
+  "expression": "Faire bonne chère",
+  "meaning": "Bien manger, faire un bon repas.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Moyen Âge",
+  "hook": "Et si la « chère » n'avait d'abord rien à voir avec la nourriture ?",
+  "story": [
+   {
+    "title": "Un visage",
+    "text": "« Chère » vient du latin tardif cara, le visage. Au Moyen Âge, faire bonne chère, c'est faire bon visage, accueillir quelqu'un avec un air aimable."
+   },
+   {
+    "title": "L'accueil à table",
+    "text": "Or la meilleure façon d'accueillir un hôte, c'était de le nourrir. Le bon visage s'est donc mêlé au bon repas, et le sens a glissé vers la table."
+   },
+   {
+    "title": "Attention à l'orthographe",
+    "text": "On écrit souvent « bonne chair », par confusion avec la viande. C'est une faute : le mot est bien « chère », le cousin oublié de notre visage."
+   }
+  ],
+  "today": "On dit faire bonne chère pour un repas copieux et savoureux, pris dans la bonne humeur.",
+  "examples": [
+   "Dans cette auberge, on fait bonne chère pour un prix raisonnable.",
+   "Après la randonnée, nous avons fait bonne chère jusque tard dans la nuit."
+  ],
+  "quiz": {
+   "question": "Que signifiait « chère » au Moyen Âge ?",
+   "choices": [
+    "La viande",
+    "Le visage",
+    "Le vin"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-a-la-queue-leu-leu",
+  "expression": "À la queue leu leu",
+  "meaning": "L'un derrière l'autre, en file indienne.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Moyen Âge",
+  "hook": "Qui est ce « leu » que l'on suit à la queue ?",
+  "story": [
+   {
+    "title": "Un loup en ancien français",
+    "text": "En ancien français, le loup se disait « leu ». On le retrouve dans des noms de lieux comme Saint-Leu ou Chanteloup."
+   },
+   {
+    "title": "Les loups en file",
+    "text": "On disait que les loups se déplacent l'un derrière l'autre, chacun marchant dans les traces du précédent. « À la queue le leu », c'est à la queue du loup."
+   },
+   {
+    "title": "Une formule figée",
+    "text": "Quand « leu » a disparu de la langue, la formule est restée, et le « le » s'est transformé en un second « leu » qui ne veut plus rien dire seul."
+   }
+  ],
+  "today": "On marche à la queue leu leu quand on avance en file, chacun suivant le dos de celui qui le précède.",
+  "examples": [
+   "Les écoliers traversaient la rue à la queue leu leu.",
+   "Sur ce sentier étroit, il faut avancer à la queue leu leu."
+  ],
+  "quiz": {
+   "question": "Que désignait le mot « leu » ?",
+   "choices": [
+    "Le loup",
+    "Le lieu",
+    "Le lièvre"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-se-mettre-sur-son-trente-et-un",
+  "expression": "Se mettre sur son trente-et-un",
+  "meaning": "S'habiller avec ses plus beaux vêtements.",
+  "level": 2,
+  "theme": "trade",
+  "era": "XIXe siècle",
+  "hook": "Pourquoi trente-et-un, et pas trente ou trente-deux ?",
+  "story": [
+   {
+    "title": "Une énigme",
+    "text": "L'expression apparaît au XIXe siècle, et personne n'a trouvé d'explication certaine. C'est l'une des plus célèbres énigmes du français."
+   },
+   {
+    "title": "Le drap trentain",
+    "text": "Une hypothèse évoque le « trentain », un drap de luxe tissé avec trente centaines de fils. Le « trente-et-un » en serait une déformation. Mais aucun texte ne prouve ce passage."
+   },
+   {
+    "title": "D'autres pistes",
+    "text": "D'autres y voient un jeu de cartes où trente et un est le meilleur score, ou le jour de paie en fin de mois. Faute de preuves, on garde l'expression et le mystère."
+   }
+  ],
+  "today": "On se met sur son trente-et-un pour une occasion où il faut être particulièrement élégant.",
+  "examples": [
+   "Il s'était mis sur son trente-et-un pour rencontrer ses beaux-parents.",
+   "Pas la peine de te mettre sur ton trente-et-un, c'est un pique-nique."
+  ],
+  "quiz": {
+   "question": "Que sait-on de l'origine du « trente-et-un » ?",
+   "choices": [
+    "Elle vient d'un décret royal",
+    "Elle reste incertaine",
+    "Elle vient du calendrier républicain"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-prendre-la-poudre-d-escampette",
+  "expression": "Prendre la poudre d'escampette",
+  "meaning": "S'enfuir, détaler sans demander son reste.",
+  "level": 1,
+  "theme": "war",
+  "era": "XVIIe siècle",
+  "hook": "De quelle poudre parle-t-on : à canon, à priser ?",
+  "story": [
+   {
+    "title": "Escamper",
+    "text": "Au XVIe siècle, le français emprunte à l'italien scampare, « s'échapper ». Il en tire le verbe « escamper », filer, puis le nom « escampette »."
+   },
+   {
+    "title": "La poudre",
+    "text": "La poudre, ici, est sans doute la poussière soulevée par celui qui s'enfuit à toutes jambes, ou un clin d'œil aux remèdes en poudre des charlatans."
+   },
+   {
+    "title": "Un remède de fuyard",
+    "text": "« Prendre la poudre d'escampette », c'est donc avaler la potion de la fuite. La formule plaisante a survécu, alors qu'« escamper » a disparu."
+   }
+  ],
+  "today": "On prend la poudre d'escampette quand on s'éclipse vite, souvent pour échapper à une corvée ou à une punition.",
+  "examples": [
+   "Dès qu'on a parlé de ranger, les enfants ont pris la poudre d'escampette.",
+   "Le voleur a pris la poudre d'escampette avant l'arrivée de la police."
+  ],
+  "quiz": {
+   "question": "De quelle langue vient « escamper » ?",
+   "choices": [
+    "De l'italien",
+    "De l'allemand",
+    "De l'arabe"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-mettre-la-puce-a-l-oreille",
+  "expression": "Mettre la puce à l'oreille",
+  "meaning": "Éveiller un soupçon, une inquiétude chez quelqu'un.",
+  "level": 2,
+  "theme": "court",
+  "era": "Moyen Âge",
+  "hook": "Avant d'éveiller les soupçons, cette puce éveillait autre chose.",
+  "story": [
+   {
+    "title": "Un désir amoureux",
+    "text": "Au Moyen Âge, « avoir la puce à l'oreille » désigne une démangeaison bien particulière : le désir amoureux qui empêche de dormir. La Fontaine l'emploie encore avec ce sens grivois."
+   },
+   {
+    "title": "La démangeaison",
+    "text": "Une puce qui pique ne laisse pas en repos. L'image est celle d'une agitation que l'on ne peut ignorer."
+   },
+   {
+    "title": "Vers le soupçon",
+    "text": "À partir du XVIIe siècle, l'agitation devient inquiétude. Mettre la puce à l'oreille, c'est désormais glisser dans l'esprit de quelqu'un un doute qui le travaille."
+   }
+  ],
+  "today": "Un détail vous met la puce à l'oreille quand il vous fait soupçonner que quelque chose cloche.",
+  "examples": [
+   "Son retard inhabituel m'a mis la puce à l'oreille.",
+   "C'est une facture oubliée qui a mis la puce à l'oreille des enquêteurs."
+  ],
+  "quiz": {
+   "question": "Que désignait d'abord « avoir la puce à l'oreille » ?",
+   "choices": [
+    "Une maladie",
+    "Le désir amoureux",
+    "Un soupçon de vol"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-avoir-voix-au-chapitre",
+  "expression": "Avoir voix au chapitre",
+  "meaning": "Avoir le droit de donner son avis, d'être consulté.",
+  "level": 2,
+  "theme": "church",
+  "era": "Moyen Âge",
+  "hook": "Le chapitre n'est pas ici celui d'un livre.",
+  "story": [
+   {
+    "title": "L'assemblée des chanoines",
+    "text": "Dans les cathédrales et les monastères, le chapitre est l'assemblée des chanoines ou des moines. Elle se réunit dans une salle appelée salle capitulaire."
+   },
+   {
+    "title": "On y lisait un chapitre",
+    "text": "Le nom vient de l'habitude de commencer la séance par la lecture d'un chapitre de la règle, celle de saint Benoît par exemple."
+   },
+   {
+    "title": "Voter ou se taire",
+    "text": "Seuls les membres de plein droit pouvaient s'y exprimer et voter. Les novices et les visiteurs, eux, n'avaient pas voix au chapitre."
+   }
+  ],
+  "today": "On a voix au chapitre quand on peut peser dans une décision ; on ne l'a pas quand on doit se contenter d'obéir.",
+  "examples": [
+   "Dans cette famille, les enfants ont voix au chapitre pour choisir les vacances.",
+   "Les salariés n'ont pas eu voix au chapitre sur le déménagement."
+  ],
+  "quiz": {
+   "question": "Qu'était le chapitre ?",
+   "choices": [
+    "Une partie d'un roman",
+    "L'assemblée des chanoines ou des moines",
+    "Un tribunal royal"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-mettre-a-l-index",
+  "expression": "Mettre à l'index",
+  "meaning": "Exclure, condamner quelqu'un ou quelque chose.",
+  "level": 2,
+  "theme": "church",
+  "era": "1559",
+  "hook": "De quel index parle-t-on, et qui pointait-il ?",
+  "story": [
+   {
+    "title": "La liste de l'Église",
+    "text": "En 1559, le pape Paul IV publie l'Index librorum prohibitorum, la liste des livres que les catholiques n'ont pas le droit de lire."
+   },
+   {
+    "title": "Des noms illustres",
+    "text": "Au fil des siècles, on y inscrit Montaigne, Descartes, Pascal, Voltaire, Hugo, Flaubert pour Madame Bovary… La liste est régulièrement mise à jour."
+   },
+   {
+    "title": "Une fin récente",
+    "text": "L'Index n'a été supprimé qu'en 1966, après le concile Vatican II. Mais l'expression avait depuis longtemps quitté les sacristies pour désigner toute mise au ban."
+   }
+  ],
+  "today": "Mettre quelqu'un à l'index, c'est le désigner comme indésirable et le tenir à l'écart.",
+  "examples": [
+   "Après sa trahison, il a été mis à l'index par tout le village.",
+   "Certains produits chimiques ont été mis à l'index par les autorités sanitaires."
+  ],
+  "quiz": {
+   "question": "Quand l'Index des livres interdits a-t-il été supprimé ?",
+   "choices": [
+    "En 1789",
+    "En 1905",
+    "En 1966"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "fr-etre-cousu-de-fil-blanc",
+  "expression": "Être cousu de fil blanc",
+  "meaning": "Être si grossier qu'on le voit tout de suite, en parlant d'une ruse ou d'un mensonge.",
+  "level": 1,
+  "theme": "trade",
+  "era": "XVIIe siècle",
+  "hook": "Pourquoi le fil blanc trahit-il le menteur ?",
+  "story": [
+   {
+    "title": "Le bâti du tailleur",
+    "text": "Avant la couture définitive, le tailleur assemble provisoirement les pièces d'un vêtement à grands points : c'est le bâti. Il utilise un fil d'une couleur bien visible, souvent blanc."
+   },
+   {
+    "title": "Des coutures apparentes",
+    "text": "Sur une étoffe sombre, ce fil saute aux yeux. On voit exactement comment le vêtement tient, et qu'il n'est pas terminé."
+   },
+   {
+    "title": "Une ficelle trop grosse",
+    "text": "Une ruse cousue de fil blanc, c'est une ruse dont on voit les coutures : un mensonge mal fini, que personne ne prend au sérieux."
+   }
+  ],
+  "today": "On dit qu'une excuse est cousue de fil blanc quand elle est si visible que personne n'y croit.",
+  "examples": [
+   "Son histoire de panne de réveil était cousue de fil blanc.",
+   "Le scénario de ce film est cousu de fil blanc : on devine la fin au bout de dix minutes."
+  ],
+  "quiz": {
+   "question": "À quoi servait le fil blanc du tailleur ?",
+   "choices": [
+    "À la couture définitive",
+    "Au bâti provisoire",
+    "Aux broderies"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-bruler-ses-vaisseaux",
+  "expression": "Brûler ses vaisseaux",
+  "meaning": "Se mettre dans l'impossibilité de reculer.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antiquité",
+  "hook": "Quel chef est assez fou pour détruire sa propre flotte ?",
+  "story": [
+   {
+    "title": "Agathocle en Afrique",
+    "text": "En 310 avant J.-C., Agathocle, tyran de Syracuse, débarque en Afrique pour attaquer Carthage. Selon l'historien Diodore, il fait aussitôt incendier ses navires."
+   },
+   {
+    "title": "Vaincre ou mourir",
+    "text": "Sans bateaux, ses soldats ne peuvent plus rentrer chez eux. Il ne leur reste qu'une issue : se battre et gagner."
+   },
+   {
+    "title": "Cortès, le cas célèbre",
+    "text": "En 1519, au Mexique, Hernán Cortès prive lui aussi ses hommes de retour. Il fait en réalité saborder, et non brûler, ses navires, mais la légende a retenu les flammes."
+   }
+  ],
+  "today": "On brûle ses vaisseaux quand on prend une décision définitive, en renonçant volontairement à toute marche arrière.",
+  "examples": [
+   "En démissionnant pour ouvrir son restaurant, elle a brûlé ses vaisseaux.",
+   "Il a vendu sa maison et brûlé ses vaisseaux pour partir vivre au Canada."
+  ],
+  "quiz": {
+   "question": "Qu'a réellement fait Cortès de ses navires ?",
+   "choices": [
+    "Il les a brûlés",
+    "Il les a sabordés",
+    "Il les a vendus"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-franchir-le-rubicon",
+  "expression": "Franchir le Rubicon",
+  "meaning": "Prendre une décision grave et irréversible.",
+  "level": 2,
+  "theme": "war",
+  "era": "49 av. J.-C.",
+  "hook": "Une petite rivière d'Italie a changé l'histoire de Rome.",
+  "story": [
+   {
+    "title": "Une frontière",
+    "text": "Le Rubicon est un modeste fleuve côtier du nord de l'Italie. Il marque la limite entre la Gaule cisalpine, que gouverne César, et l'Italie, où un général n'a pas le droit d'entrer en armes."
+   },
+   {
+    "title": "Janvier 49 av. J.-C.",
+    "text": "En janvier 49 avant J.-C., César le franchit avec une légion. C'est un acte de guerre civile contre le Sénat et Pompée."
+   },
+   {
+    "title": "Le sort est jeté",
+    "text": "Selon Suétone, il prononce alors « Alea jacta est », le sort en est jeté. Plus moyen de revenir en arrière : franchir le Rubicon, c'est s'engager pour de bon."
+   }
+  ],
+  "today": "On franchit le Rubicon quand on passe le point de non-retour d'une décision.",
+  "examples": [
+   "En signant ce contrat, l'entreprise a franchi le Rubicon.",
+   "Il hésitait depuis des années ; il a enfin franchi le Rubicon et s'est marié."
+  ],
+  "quiz": {
+   "question": "Pourquoi franchir le Rubicon était-il interdit à César ?",
+   "choices": [
+    "C'était une rivière sacrée",
+    "Un général ne pouvait entrer en Italie avec son armée",
+    "Le fleuve était infesté de pirates"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-c-est-la-berezina",
+  "expression": "C'est la Bérézina",
+  "meaning": "C'est une catastrophe, une déroute complète.",
+  "level": 1,
+  "theme": "war",
+  "era": "1812",
+  "hook": "Une rivière de Biélorussie devenue synonyme de désastre.",
+  "story": [
+   {
+    "title": "La retraite de Russie",
+    "text": "Novembre 1812 : la Grande Armée de Napoléon recule à travers la Russie glacée. Elle doit franchir la Bérézina, une rivière dont les ponts ont été détruits."
+   },
+   {
+    "title": "Les pontonniers d'Éblé",
+    "text": "Les pontonniers du général Éblé construisent deux ponts dans l'eau gelée, au prix de leur vie. Une partie de l'armée passe, ce qui est un succès militaire."
+   },
+   {
+    "title": "Le désastre",
+    "text": "Mais des milliers de traînards et de civils restent bloqués et périssent quand les ponts sont brûlés. C'est ce carnage que la langue a retenu."
+   }
+  ],
+  "today": "On dit « c'est la Bérézina » quand une situation tourne à la débâcle.",
+  "examples": [
+   "Avec la grève et la neige, le départ en vacances a été une vraie Bérézina.",
+   "Les résultats du parti aux élections : c'est la Bérézina."
+  ],
+  "quiz": {
+   "question": "Qui a construit les ponts sur la Bérézina ?",
+   "choices": [
+    "Les cosaques",
+    "Les pontonniers du général Éblé",
+    "Les paysans russes"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-amuser-la-galerie",
+  "expression": "Amuser la galerie",
+  "meaning": "Divertir l'assistance, faire le pitre pour être remarqué.",
+  "level": 2,
+  "theme": "court",
+  "era": "XVIIe siècle",
+  "hook": "Quelle galerie faut-il amuser, et pourquoi ?",
+  "story": [
+   {
+    "title": "Le jeu de paume",
+    "text": "Le jeu de paume, ancêtre du tennis, se joue dans des salles fermées. Le long d'un des murs court une galerie couverte, d'où les spectateurs regardent les parties."
+   },
+   {
+    "title": "Jouer pour le public",
+    "text": "Certains joueurs, plutôt que de chercher à gagner, multiplient les coups spectaculaires pour plaire aux spectateurs de la galerie."
+   },
+   {
+    "title": "Du sport au salon",
+    "text": "L'expression a quitté les salles de paume : amuser la galerie, c'est chercher l'effet sur l'auditoire plutôt que l'efficacité."
+   }
+  ],
+  "today": "On amuse la galerie quand on fait le spectacle, souvent au détriment du sérieux.",
+  "examples": [
+   "Arrête d'amuser la galerie et réponds à la question.",
+   "Ce député amuse la galerie, mais il ne propose rien de concret."
+  ],
+  "quiz": {
+   "question": "Où se trouvait la galerie à l'origine ?",
+   "choices": [
+    "Dans un musée",
+    "Dans une salle de jeu de paume",
+    "Dans une mine"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-mettre-de-l-eau-dans-son-vin",
+  "expression": "Mettre de l'eau dans son vin",
+  "meaning": "Modérer ses exigences, se montrer plus conciliant.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Antiquité",
+  "hook": "Couper son vin : une vieille habitude bien plus sage qu'il n'y paraît.",
+  "story": [
+   {
+    "title": "Le vin des Anciens",
+    "text": "Les Grecs et les Romains buvaient leur vin coupé d'eau. Boire du vin pur passait pour une manière de barbare."
+   },
+   {
+    "title": "Une affaire de mesure",
+    "text": "Au banquet grec, le symposiarque décidait de la proportion d'eau et de vin dans le cratère. On réglait ainsi l'ivresse de toute l'assemblée."
+   },
+   {
+    "title": "Adoucir ses positions",
+    "text": "Ajouter de l'eau, c'est rendre le vin moins fort. Mettre de l'eau dans son vin, c'est adoucir ses idées ou ses demandes pour trouver un accord."
+   }
+  ],
+  "today": "On met de l'eau dans son vin quand on renonce à une part de ses exigences pour éviter le conflit.",
+  "examples": [
+   "Les deux syndicats ont dû mettre de l'eau dans leur vin pour signer l'accord.",
+   "Avec l'âge, il a mis de l'eau dans son vin."
+  ],
+  "quiz": {
+   "question": "Que pensaient les Grecs de ceux qui buvaient le vin pur ?",
+   "choices": [
+    "Qu'ils étaient des dieux",
+    "Qu'ils étaient des barbares",
+    "Qu'ils étaient des sages"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-ne-pas-etre-dans-son-assiette",
+  "expression": "Ne pas être dans son assiette",
+  "meaning": "Ne pas se sentir bien, être mal à l'aise.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "XVIe siècle",
+  "hook": "Aucune assiette de porcelaine dans cette histoire.",
+  "story": [
+   {
+    "title": "De « asseoir »",
+    "text": "« Assiette » vient du verbe asseoir. Au XVIe siècle, l'assiette désigne la manière d'être assis, la position, l'équilibre."
+   },
+   {
+    "title": "Le cavalier",
+    "text": "On parle encore de l'assiette d'un cavalier : sa façon d'être posé en selle. Un cavalier qui a une bonne assiette tient bien sur son cheval."
+   },
+   {
+    "title": "L'assiette de l'esprit",
+    "text": "Ne pas être dans son assiette, c'est donc être mal posé, déséquilibré, au physique comme au moral. L'assiette de table, elle, vient de la place assise de chaque convive."
+   }
+  ],
+  "today": "On n'est pas dans son assiette quand on se sent un peu malade, fatigué ou contrarié.",
+  "examples": [
+   "Je ne suis pas dans mon assiette ce matin, je vais rentrer plus tôt.",
+   "Depuis son déménagement, elle n'est pas vraiment dans son assiette."
+  ],
+  "quiz": {
+   "question": "D'où vient le mot « assiette » ?",
+   "choices": [
+    "Du verbe asseoir",
+    "Du latin assis, la planche",
+    "De l'italien assetto, la vaisselle"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-faire-ripaille",
+  "expression": "Faire ripaille",
+  "meaning": "Faire un festin, manger et boire avec excès.",
+  "level": 3,
+  "theme": "court",
+  "era": "XVIe siècle",
+  "hook": "Un duc de Savoie, un château et une légende tenace.",
+  "story": [
+   {
+    "title": "Le château de Ripaille",
+    "text": "Au bord du lac Léman, près de Thonon, se dresse le château de Ripaille. En 1434, le duc Amédée VIII de Savoie s'y retire, avant de devenir antipape sous le nom de Félix V."
+   },
+   {
+    "title": "La légende du duc",
+    "text": "On a raconté qu'il y menait une vie de plaisirs et de banquets. Voltaire s'en moque dans ses vers, et la légende fait naître l'expression de ce château."
+   },
+   {
+    "title": "L'avis des lexicographes",
+    "text": "Les spécialistes en doutent : le mot pourrait venir du verbe « riper », gratter, racler les plats. L'origine reste discutée, mais la légende du duc a assuré le succès de l'expression."
+   }
+  ],
+  "today": "On fait ripaille quand on festoie sans retenue.",
+  "examples": [
+   "Après la vendange, tout le village a fait ripaille.",
+   "Ils ont fait ripaille jusqu'à l'aube pour fêter leur victoire."
+  ],
+  "quiz": {
+   "question": "Qui s'est retiré au château de Ripaille ?",
+   "choices": [
+    "François Ier",
+    "Le duc Amédée VIII de Savoie",
+    "Voltaire"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-payer-en-especes-sonnantes-et-trebuchantes",
+  "expression": "Payer en espèces sonnantes et trébuchantes",
+  "meaning": "Payer en argent comptant, en vraie monnaie.",
+  "level": 3,
+  "theme": "trade",
+  "era": "XVIIe siècle",
+  "hook": "Pourquoi les pièces devaient-elles trébucher ?",
+  "story": [
+   {
+    "title": "Le son",
+    "text": "Les pièces d'or et d'argent devaient sonner juste. Une pièce fausse ou fêlée rendait un son mat quand on la laissait tomber."
+   },
+   {
+    "title": "Le trébuchet",
+    "text": "On les pesait aussi sur un trébuchet, une petite balance très précise. Une pièce trébuchante est une pièce qui a le poids voulu et fait pencher la balance."
+   },
+   {
+    "title": "La chasse aux rogneurs",
+    "text": "Car certains rognaient le bord des pièces pour en récupérer le métal. Sonnantes et trébuchantes, elles prouvaient leur bon aloi."
+   }
+  ],
+  "today": "On paie en espèces sonnantes et trébuchantes quand on règle en argent bien réel, et non en promesses.",
+  "examples": [
+   "Le collectionneur a payé le tableau en espèces sonnantes et trébuchantes.",
+   "Je veux être payé en espèces sonnantes et trébuchantes, pas en bons d'achat."
+  ],
+  "quiz": {
+   "question": "À quoi servait le trébuchet ?",
+   "choices": [
+    "À peser les pièces",
+    "À frapper la monnaie",
+    "À compter les billets"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-c-est-au-pied-du-mur-qu-on-voit-le-macon",
+  "expression": "C'est au pied du mur qu'on voit le maçon",
+  "meaning": "C'est à l'œuvre, face à la difficulté, qu'on juge quelqu'un.",
+  "level": 1,
+  "theme": "trade",
+  "era": "XVIIe siècle",
+  "hook": "Un proverbe de chantier devenu leçon de vie.",
+  "story": [
+   {
+    "title": "Le chantier",
+    "text": "Un maçon peut vanter son savoir-faire autant qu'il veut. Ce n'est qu'au pied du mur, la truelle à la main, qu'on découvre s'il sait vraiment bâtir."
+   },
+   {
+    "title": "La parole et le travail",
+    "text": "Le proverbe oppose les discours aux actes : la qualité d'un artisan se lit dans le mur qu'il élève, pas dans ses promesses."
+   },
+   {
+    "title": "Être au pied du mur",
+    "text": "De là vient aussi « être au pied du mur » : se trouver devant l'obstacle, contraint d'agir sans pouvoir se dérober."
+   }
+  ],
+  "today": "On cite ce proverbe pour dire qu'on attend de voir quelqu'un à l'épreuve avant de le juger.",
+  "examples": [
+   "Il promet monts et merveilles, mais c'est au pied du mur qu'on voit le maçon.",
+   "Nouvelle directrice, nouvelles idées : c'est au pied du mur qu'on verra le maçon."
+  ],
+  "quiz": {
+   "question": "Que veut dire « être au pied du mur » ?",
+   "choices": [
+    "Être en vacances",
+    "Être contraint d'agir",
+    "Être en prison"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-battre-en-breche",
+  "expression": "Battre en brèche",
+  "meaning": "Attaquer violemment quelque chose pour le détruire, le réfuter.",
+  "level": 2,
+  "theme": "war",
+  "era": "XVe siècle",
+  "hook": "Comment fait-on tomber les murailles d'une ville ?",
+  "story": [
+   {
+    "title": "L'artillerie de siège",
+    "text": "À partir du XVe siècle, les canons changent la guerre de siège. On concentre les tirs sur un même point d'une muraille pour y ouvrir une brèche."
+   },
+   {
+    "title": "La brèche",
+    "text": "Une fois la brèche ouverte, l'infanterie peut donner l'assaut et entrer dans la place. Battre en brèche, c'est frapper un mur jusqu'à l'ouvrir."
+   },
+   {
+    "title": "Les idées assiégées",
+    "text": "Au figuré, on bat en brèche une théorie, un argument, une réputation : on les attaque pied à pied jusqu'à les faire tomber."
+   }
+  ],
+  "today": "On bat en brèche une idée quand on la combat méthodiquement pour la ruiner.",
+  "examples": [
+   "Cette découverte bat en brèche tout ce que l'on croyait savoir.",
+   "L'avocat a battu en brèche le témoignage principal."
+  ],
+  "quiz": {
+   "question": "Que fait-on quand on bat une muraille en brèche ?",
+   "choices": [
+    "On la répare",
+    "On y ouvre une brèche à coups de canon",
+    "On la contourne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-monter-sur-ses-grands-chevaux",
+  "expression": "Monter sur ses grands chevaux",
+  "meaning": "S'emporter, prendre un ton hautain et indigné.",
+  "level": 2,
+  "theme": "war",
+  "era": "Moyen Âge",
+  "hook": "Tous les chevaux du chevalier n'étaient pas de la même taille.",
+  "story": [
+   {
+    "title": "Destrier et palefroi",
+    "text": "Le chevalier médiéval possède plusieurs chevaux. Pour voyager, il monte un palefroi, docile et confortable. Pour combattre, il enfourche le destrier, grand et puissant."
+   },
+   {
+    "title": "Le cheval de combat",
+    "text": "Monter sur son grand cheval, c'est donc se préparer au combat, prendre une position dominante et menaçante."
+   },
+   {
+    "title": "La colère",
+    "text": "Aujourd'hui, celui qui monte sur ses grands chevaux part en guerre verbale : il s'indigne, hausse le ton et regarde les autres de haut."
+   }
+  ],
+  "today": "On monte sur ses grands chevaux quand on s'emporte avec véhémence, souvent pour peu de chose.",
+  "examples": [
+   "Dès qu'on critique son projet, il monte sur ses grands chevaux.",
+   "Ne monte pas sur tes grands chevaux, je plaisantais."
+  ],
+  "quiz": {
+   "question": "Quel cheval le chevalier montait-il pour combattre ?",
+   "choices": [
+    "Le palefroi",
+    "Le destrier",
+    "Le roussin"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-faire-une-coupe-sombre",
+  "expression": "Faire une coupe sombre",
+  "meaning": "Supprimer une grande partie de quelque chose.",
+  "level": 3,
+  "theme": "farm",
+  "era": "XIXe siècle",
+  "hook": "Une expression forestière qu'on emploie… à l'envers.",
+  "story": [
+   {
+    "title": "Le vocabulaire des forestiers",
+    "text": "En sylviculture, on éclaircit les forêts par étapes. La coupe sombre est la première : on n'abat que quelques arbres, si bien que le sous-bois reste sombre."
+   },
+   {
+    "title": "La coupe claire",
+    "text": "Ensuite viennent des coupes plus fortes, jusqu'à la coupe claire, où l'on abat beaucoup d'arbres et où la lumière entre largement."
+   },
+   {
+    "title": "Un contresens général",
+    "text": "Au sens propre, une coupe sombre est donc légère. Mais l'adjectif « sombre » a fait croire à quelque chose de grave, et l'usage courant lui donne aujourd'hui le sens de coupe massive."
+   }
+  ],
+  "today": "On parle de coupes sombres pour des suppressions importantes, dans un budget ou des effectifs, même si les forestiers diraient coupes claires.",
+  "examples": [
+   "Le gouvernement a fait des coupes sombres dans le budget de la culture.",
+   "Le monteur a fait une coupe sombre : le film a perdu quarante minutes."
+  ],
+  "quiz": {
+   "question": "Pour un forestier, une coupe sombre est…",
+   "choices": [
+    "Une coupe légère",
+    "Une coupe totale",
+    "Une coupe nocturne"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-etre-le-dindon-de-la-farce",
+  "expression": "Être le dindon de la farce",
+  "meaning": "Être la dupe, la victime d'une tromperie.",
+  "level": 2,
+  "theme": "stage",
+  "era": "XVIIe siècle",
+  "hook": "Que vient faire une volaille sur une scène de théâtre ?",
+  "story": [
+   {
+    "title": "La farce",
+    "text": "La farce est un genre comique médiéval, plein de tromperies : un personnage naïf y est toujours berné par plus malin que lui."
+   },
+   {
+    "title": "Le dindon, un sot",
+    "text": "Arrivé d'Amérique au XVIe siècle, le dindon passe vite pour un animal stupide. On appelle « dindon » un homme sot et facile à tromper."
+   },
+   {
+    "title": "Une légende de foire",
+    "text": "On raconte aussi qu'à la foire, des montreurs faisaient « danser » des dindons sur des plaques chauffées. Cette histoire est souvent répétée, mais mal attestée."
+   }
+  ],
+  "today": "On est le dindon de la farce quand on se retrouve seul à payer les conséquences d'une affaire où les autres ont gagné.",
+  "examples": [
+   "Les actionnaires se sont enrichis ; les petits épargnants ont été les dindons de la farce.",
+   "Tout le monde était au courant de la blague sauf moi : j'étais le dindon de la farce."
+  ],
+  "quiz": {
+   "question": "D'où le dindon est-il arrivé en Europe ?",
+   "choices": [
+    "D'Inde",
+    "D'Amérique",
+    "D'Afrique"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-faire-le-pied-de-grue",
+  "expression": "Faire le pied de grue",
+  "meaning": "Attendre longtemps debout au même endroit.",
+  "level": 1,
+  "theme": "farm",
+  "era": "XVIe siècle",
+  "hook": "Pourquoi la grue serait-elle la reine de l'attente ?",
+  "story": [
+   {
+    "title": "L'oiseau sur une patte",
+    "text": "La grue, comme le héron, peut rester de longues minutes immobile sur une seule patte, au bord de l'eau, à guetter."
+   },
+   {
+    "title": "Une image ancienne",
+    "text": "Dès le XVIe siècle, on dit « faire le pied de grue » pour qui attend en piétinant, passant d'un pied sur l'autre."
+   },
+   {
+    "title": "L'attente sur le trottoir",
+    "text": "L'expression peint celui qui patiente debout, longtemps, souvent pour quelqu'un qui tarde à venir."
+   }
+  ],
+  "today": "On fait le pied de grue quand on attend debout, longtemps, souvent avec agacement.",
+  "examples": [
+   "J'ai fait le pied de grue une heure devant la gare.",
+   "Les fans faisaient le pied de grue devant l'hôtel de la chanteuse."
+  ],
+  "quiz": {
+   "question": "Que fait la grue qui a inspiré l'expression ?",
+   "choices": [
+    "Elle vole en cercle",
+    "Elle se tient sur une patte",
+    "Elle creuse le sol"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-clouer-au-pilori",
+  "expression": "Clouer au pilori",
+  "meaning": "Dénoncer publiquement quelqu'un, l'exposer au mépris de tous.",
+  "level": 2,
+  "theme": "court",
+  "era": "Moyen Âge",
+  "hook": "Le pilori était un lieu bien réel, en plein Paris.",
+  "story": [
+   {
+    "title": "La tour des Halles",
+    "text": "Le plus célèbre pilori de Paris se dressait aux Halles : une tour octogonale munie d'une roue percée de trous, où l'on passait la tête et les mains du condamné."
+   },
+   {
+    "title": "L'exposition",
+    "text": "Pendant des heures, le condamné était exposé aux regards, aux insultes et aux projectiles de la foule. La honte publique faisait partie de la peine."
+   },
+   {
+    "title": "Une peine abolie",
+    "text": "Le pilori des Halles a été démoli à la fin du XVIIIe siècle. Mais on continue de clouer au pilori ceux que l'on accable dans les journaux ou sur les réseaux."
+   }
+  ],
+  "today": "On cloue quelqu'un au pilori quand on le livre à l'indignation générale.",
+  "examples": [
+   "La presse a cloué au pilori le ministre après le scandale.",
+   "Pas la peine de la clouer au pilori pour une simple erreur."
+  ],
+  "quiz": {
+   "question": "Où se trouvait le plus célèbre pilori de Paris ?",
+   "choices": [
+    "À la Bastille",
+    "Aux Halles",
+    "À Notre-Dame"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-se-faire-l-avocat-du-diable",
+  "expression": "Se faire l'avocat du diable",
+  "meaning": "Défendre volontairement la position adverse, pour éprouver un raisonnement.",
+  "level": 2,
+  "theme": "church",
+  "era": "1587",
+  "hook": "Le Vatican a vraiment employé un avocat du diable.",
+  "story": [
+   {
+    "title": "Les procès en canonisation",
+    "text": "Avant de proclamer quelqu'un saint, l'Église examine sa vie lors d'un véritable procès. Il faut des preuves de vertus et de miracles."
+   },
+   {
+    "title": "Le promoteur de la foi",
+    "text": "En 1587, le pape Sixte V organise la fonction de « promoteur de la foi ». Son rôle : chercher toutes les objections contre la sainteté du candidat. On le surnomme l'avocat du diable."
+   },
+   {
+    "title": "Un contradicteur utile",
+    "text": "Jean-Paul II a réduit ce rôle en 1983. L'expression, elle, désigne toujours celui qui conteste exprès, pour s'assurer qu'une idée tient debout."
+   }
+  ],
+  "today": "On se fait l'avocat du diable quand on soutient la thèse inverse, non par conviction, mais pour tester les arguments.",
+  "examples": [
+   "Je vais me faire l'avocat du diable : et si ce projet échouait ?",
+   "Elle aime se faire l'avocat du diable dans les réunions."
+  ],
+  "quiz": {
+   "question": "Comment s'appelait officiellement l'avocat du diable ?",
+   "choices": [
+    "Le promoteur de la foi",
+    "Le grand inquisiteur",
+    "Le camerlingue"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-etre-sur-le-qui-vive",
+  "expression": "Être sur le qui-vive",
+  "meaning": "Être sur ses gardes, prêt à réagir.",
+  "level": 2,
+  "theme": "war",
+  "era": "XVe siècle",
+  "hook": "Que criait la sentinelle dans la nuit ?",
+  "story": [
+   {
+    "title": "Le cri des sentinelles",
+    "text": "Autrefois, la sentinelle qui entendait quelqu'un approcher criait : « Qui vive ? » La question signifiait : pour qui es-tu, au nom de qui vis-tu ?"
+   },
+   {
+    "title": "La bonne réponse",
+    "text": "Il fallait répondre par un cri de ralliement, par exemple « Vive le roi ! ». Une réponse hésitante pouvait valoir un coup de feu."
+   },
+   {
+    "title": "Une vigilance permanente",
+    "text": "Être sur le qui-vive, c'est être comme la sentinelle : aux aguets, prêt à interpeller le moindre bruit."
+   }
+  ],
+  "today": "On est sur le qui-vive quand on s'attend à un danger ou à un événement et qu'on reste en alerte.",
+  "examples": [
+   "Avant les résultats, tous les candidats étaient sur le qui-vive.",
+   "Depuis le cambriolage, elle est sans cesse sur le qui-vive."
+  ],
+  "quiz": {
+   "question": "Que signifiait le cri « Qui vive ? »",
+   "choices": [
+    "Qui est vivant ?",
+    "Pour qui es-tu ?",
+    "Qui veut boire ?"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-faire-le-zouave",
+  "expression": "Faire le zouave",
+  "meaning": "Faire le malin, le pitre.",
+  "level": 1,
+  "theme": "war",
+  "era": "XIXe siècle",
+  "hook": "Ces soldats étaient aussi célèbres pour leur bravoure que pour leur allure.",
+  "story": [
+   {
+    "title": "Les zouaves",
+    "text": "Les zouaves sont des unités d'infanterie créées en 1830 en Algérie. Leur nom vient d'une tribu kabyle, les Zouaoua."
+   },
+   {
+    "title": "Un uniforme spectaculaire",
+    "text": "Avec leur chéchia, leur veste courte et leur large pantalon bouffant, ils ne passent pas inaperçus, et ils ont la réputation de soldats audacieux et fanfarons."
+   },
+   {
+    "title": "Le zouave du pont de l'Alma",
+    "text": "Une statue de zouave orne le pont de l'Alma à Paris : on mesure les crues de la Seine à la hauteur de l'eau sur ses jambes. Faire le zouave, c'est se donner en spectacle."
+   }
+  ],
+  "today": "On fait le zouave quand on fait l'intéressant ou le clown, souvent mal à propos.",
+  "examples": [
+   "Arrête de faire le zouave, on prend la photo !",
+   "Il a fait le zouave toute la soirée pour amuser les enfants."
+  ],
+  "quiz": {
+   "question": "Où se trouve la statue de zouave célèbre de Paris ?",
+   "choices": [
+    "Sur le pont de l'Alma",
+    "Sur la place de la Concorde",
+    "Aux Invalides"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-manger-son-pain-blanc-le-premier",
+  "expression": "Manger son pain blanc le premier",
+  "meaning": "Profiter d'abord des bons moments, avant les difficultés.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "XVIIe siècle",
+  "hook": "Le pain blanc était autrefois un luxe.",
+  "story": [
+   {
+    "title": "Deux pains, deux mondes",
+    "text": "Pendant des siècles, le pain blanc, fait de farine de froment bien tamisée, était réservé aux riches. Le peuple mangeait du pain bis ou noir, de seigle ou d'orge."
+   },
+   {
+    "title": "Le meilleur d'abord",
+    "text": "Celui qui avait les deux mangeait souvent d'abord le bon, puis le moins bon. Manger son pain blanc le premier, c'est commencer par le plaisir."
+   },
+   {
+    "title": "La suite moins drôle",
+    "text": "L'expression sous-entend toujours que la suite sera plus rude : on a profité du meilleur, il faut maintenant affronter le reste."
+   }
+  ],
+  "today": "On dit qu'on a mangé son pain blanc le premier quand les débuts faciles laissent place aux ennuis.",
+  "examples": [
+   "Les premiers mois du projet étaient faciles ; nous avons mangé notre pain blanc le premier.",
+   "Profite de ces vacances, tu manges ton pain blanc le premier."
+  ],
+  "quiz": {
+   "question": "Qui mangeait autrefois du pain blanc ?",
+   "choices": [
+    "Les paysans",
+    "Les riches",
+    "Les soldats"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-remplacer-au-pied-leve",
+  "expression": "Remplacer au pied levé",
+  "meaning": "Remplacer quelqu'un sans préparation, à l'improviste.",
+  "level": 2,
+  "theme": "stage",
+  "era": "XVIIe siècle",
+  "hook": "Le pied levé n'a pas encore eu le temps de se reposer.",
+  "story": [
+   {
+    "title": "Avant de poser le pied",
+    "text": "Au sens propre, faire quelque chose au pied levé, c'est le faire avant même d'avoir reposé le pied par terre : sur-le-champ."
+   },
+   {
+    "title": "Le théâtre",
+    "text": "L'expression a fait fortune au théâtre. Quand un comédien tombe malade, sa doublure doit jouer le rôle le soir même, au pied levé."
+   },
+   {
+    "title": "Des débuts célèbres",
+    "text": "Bien des carrières sont nées ainsi, un soir de remplacement imprévu. L'expression s'applique aujourd'hui à toute improvisation forcée."
+   }
+  ],
+  "today": "On remplace quelqu'un au pied levé quand on prend sa place à la dernière minute.",
+  "examples": [
+   "Elle a remplacé au pied levé le professeur malade.",
+   "Le chef d'orchestre, appelé au pied levé, a dirigé sans répétition."
+  ],
+  "quiz": {
+   "question": "Que signifie faire quelque chose au pied levé ?",
+   "choices": [
+    "Lentement",
+    "Sur-le-champ",
+    "En dansant"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-etre-soupe-au-lait",
+  "expression": "Être soupe au lait",
+  "meaning": "S'emporter facilement, se mettre vite en colère.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "XIXe siècle",
+  "hook": "Quiconque a fait chauffer du lait comprend l'image.",
+  "story": [
+   {
+    "title": "Le lait qui monte",
+    "text": "Quand on fait chauffer du lait, il reste calme longtemps, puis, d'un coup, il monte et déborde de la casserole."
+   },
+   {
+    "title": "La soupe au lait",
+    "text": "La soupe au lait, autrefois courante, se surveillait de près pour la même raison : une seconde d'inattention et tout débordait."
+   },
+   {
+    "title": "Le caractère",
+    "text": "Être soupe au lait, c'est avoir ce tempérament : paisible en apparence, mais capable de s'emporter brusquement, puis de redescendre aussi vite."
+   }
+  ],
+  "today": "On dit de quelqu'un qu'il est soupe au lait quand il se fâche vite, mais sans rancune.",
+  "examples": [
+   "Mon grand-père était soupe au lait, mais il oubliait tout en cinq minutes.",
+   "Ne fais pas attention, il est un peu soupe au lait."
+  ],
+  "quiz": {
+   "question": "Que fait le lait qui a inspiré l'expression ?",
+   "choices": [
+    "Il caille",
+    "Il monte d'un coup et déborde",
+    "Il change de couleur"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-passer-un-savon",
+  "expression": "Passer un savon",
+  "meaning": "Réprimander vivement quelqu'un.",
+  "level": 1,
+  "theme": "trade",
+  "era": "XVIIIe siècle",
+  "hook": "Le lavoir était un lieu de lessive… et de coups.",
+  "story": [
+   {
+    "title": "La lessive d'autrefois",
+    "text": "Pour laver le linge, les lavandières le savonnaient puis le battaient vigoureusement avec un battoir de bois, au bord du lavoir ou de la rivière."
+   },
+   {
+    "title": "Laver à grands coups",
+    "text": "Savonner le linge, c'était donc aussi le frapper. Passer un savon à quelqu'un, c'est le « laver » de ses fautes à grands coups de mots."
+   },
+   {
+    "title": "Laver la tête",
+    "text": "On disait aussi « laver la tête » à quelqu'un pour le gronder. Le savon a fini par prendre toute la place."
+   }
+  ],
+  "today": "On passe un savon à quelqu'un quand on le gronde sévèrement.",
+  "examples": [
+   "Mon chef m'a passé un savon pour ce retard.",
+   "Elle a passé un savon à ses enfants après la bêtise."
+  ],
+  "quiz": {
+   "question": "Avec quoi les lavandières battaient-elles le linge ?",
+   "choices": [
+    "Un battoir",
+    "Un fouet",
+    "Une planche à repasser"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-avoir-la-science-infuse",
+  "expression": "Avoir la science infuse",
+  "meaning": "Croire tout savoir sans avoir rien appris.",
+  "level": 3,
+  "theme": "church",
+  "era": "Moyen Âge",
+  "hook": "Pour les théologiens, certains savaient tout sans étudier.",
+  "story": [
+   {
+    "title": "Un savoir venu de Dieu",
+    "text": "Les théologiens du Moyen Âge distinguent la science acquise, gagnée par l'étude, et la science infuse, versée directement dans l'esprit par Dieu."
+   },
+   {
+    "title": "Adam et Salomon",
+    "text": "On l'attribuait à Adam, qui avait nommé tous les animaux, ou au roi Salomon, à qui Dieu avait donné la sagesse. Elle était le privilège de rares élus."
+   },
+   {
+    "title": "L'ironie",
+    "text": "Aujourd'hui, l'expression est presque toujours ironique : celui qui croit avoir la science infuse prétend tout savoir sans jamais avoir étudié."
+   }
+  ],
+  "today": "On reproche à quelqu'un de croire avoir la science infuse quand il tranche sur tout sans connaître le sujet.",
+  "examples": [
+   "Il croit avoir la science infuse, mais il n'a jamais ouvert un livre d'histoire.",
+   "Personne n'a la science infuse : il faut travailler."
+  ],
+  "quiz": {
+   "question": "Qu'est-ce que la science infuse pour les théologiens ?",
+   "choices": [
+    "Un savoir donné directement par Dieu",
+    "Une tisane de savants",
+    "Un savoir appris à l'université"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-tirer-son-epingle-du-jeu",
+  "expression": "Tirer son épingle du jeu",
+  "meaning": "Se dégager habilement d'une situation difficile, sans dommage.",
+  "level": 2,
+  "theme": "stage",
+  "era": "XVIe siècle",
+  "hook": "Le jeu en question n'avait pour enjeu que des épingles.",
+  "story": [
+   {
+    "title": "Un jeu d'enfants",
+    "text": "Au XVIe siècle, les fillettes jouaient au « jeu de l'épingle ». Chacune posait une épingle dans un cercle, et il fallait la faire sortir à l'aide d'une balle."
+   },
+   {
+    "title": "Récupérer sa mise",
+    "text": "Celle qui réussissait à retirer son épingle du cercle récupérait sa mise sans rien perdre."
+   },
+   {
+    "title": "L'habileté",
+    "text": "Tirer son épingle du jeu, c'est donc sortir d'une affaire sans y laisser de plumes. Le détail du jeu varie selon les sources, mais l'idée est constante."
+   }
+  ],
+  "today": "On tire son épingle du jeu quand on s'en sort bien là où d'autres échouent ou perdent.",
+  "examples": [
+   "Malgré la crise, cette petite entreprise a su tirer son épingle du jeu.",
+   "Dans ce débat houleux, elle a habilement tiré son épingle du jeu."
+  ],
+  "quiz": {
+   "question": "Que fallait-il faire sortir du cercle dans le jeu d'enfants ?",
+   "choices": [
+    "Une bille",
+    "Une épingle",
+    "Une pièce"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-mettre-la-charrue-avant-les-b-ufs",
+  "expression": "Mettre la charrue avant les bœufs",
+  "meaning": "Faire les choses dans le mauvais ordre.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Moyen Âge",
+  "hook": "Une image que tout laboureur comprenait aussitôt.",
+  "story": [
+   {
+    "title": "Le labour",
+    "text": "Pendant des siècles, on laboure avec une charrue tirée par des bœufs. Les bêtes marchent devant et tirent, la charrue suit et ouvre le sillon."
+   },
+   {
+    "title": "L'absurde",
+    "text": "Placer la charrue devant les bœufs, c'est rendre tout travail impossible : les bœufs ne peuvent pas pousser l'outil."
+   },
+   {
+    "title": "Une image ancienne",
+    "text": "L'image existe déjà en latin médiéval et dans bien des langues d'Europe. Elle dénonce celui qui commence par la fin."
+   }
+  ],
+  "today": "On met la charrue avant les bœufs quand on veut aller trop vite et qu'on oublie les étapes nécessaires.",
+  "examples": [
+   "Choisir la décoration avant d'avoir acheté la maison, c'est mettre la charrue avant les bœufs.",
+   "Ne mettons pas la charrue avant les bœufs : d'abord le budget."
+  ],
+  "quiz": {
+   "question": "Qui tirait la charrue ?",
+   "choices": [
+    "Les bœufs",
+    "Les paysans",
+    "Les chiens"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fr-mener-quelqu-un-en-bateau",
+  "expression": "Mener quelqu'un en bateau",
+  "meaning": "Tromper quelqu'un en lui racontant des histoires.",
+  "level": 1,
+  "theme": "sea",
+  "era": "XIXe siècle",
+  "hook": "Une promenade en barque qui n'a rien de bucolique.",
+  "story": [
+   {
+    "title": "Une expression récente",
+    "text": "L'expression apparaît au XIXe siècle. Son origine exacte n'est pas établie."
+   },
+   {
+    "title": "La promenade",
+    "text": "L'image la plus souvent avancée est celle de la promenade en barque : on emmène quelqu'un où l'on veut, il n'a pas les rames et ne peut pas descendre."
+   },
+   {
+    "title": "Monter un bateau",
+    "text": "On disait aussi « monter un bateau » pour une histoire inventée de toutes pièces. Les deux formules se sont épaulées pour désigner la duperie."
+   }
+  ],
+  "today": "On mène quelqu'un en bateau quand on l'abuse avec des mensonges ou de fausses promesses.",
+  "examples": [
+   "Ce vendeur nous a menés en bateau avec sa garantie à vie.",
+   "Tu me mènes en bateau, je ne te crois pas une seconde."
+  ],
+  "quiz": {
+   "question": "Que sait-on de l'origine de l'expression ?",
+   "choices": [
+    "Elle vient de la marine royale",
+    "Elle n'est pas établie avec certitude",
+    "Elle vient de Jules Verne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fr-naviguer-a-vue",
+  "expression": "Naviguer à vue",
+  "meaning": "Agir au jour le jour, sans plan précis.",
+  "level": 1,
+  "theme": "sea",
+  "era": "XXe siècle",
+  "hook": "Avant les instruments, les marins se fiaient à leurs yeux.",
+  "story": [
+   {
+    "title": "La navigation côtière",
+    "text": "Naviguer à vue, c'est se guider en observant la côte, les phares et les amers, ces repères visibles depuis la mer."
+   },
+   {
+    "title": "Sans carte ni compas",
+    "text": "Le marin qui navigue ainsi ne suit pas de route calculée : il corrige sa trajectoire à mesure qu'il voit le danger ou le but."
+   },
+   {
+    "title": "La politique",
+    "text": "Au XXe siècle, l'expression est passée dans la langue politique et économique : naviguer à vue, c'est décider au fil des événements."
+   }
+  ],
+  "today": "On navigue à vue quand on avance sans stratégie, en réagissant au fur et à mesure.",
+  "examples": [
+   "Face à la crise, le gouvernement navigue à vue.",
+   "Pour ce déménagement, on navigue un peu à vue."
+  ],
+  "quiz": {
+   "question": "Sur quoi se guide le marin qui navigue à vue ?",
+   "choices": [
+    "Sur le GPS",
+    "Sur les repères visibles de la côte",
+    "Sur les étoiles uniquement"
+   ],
+   "answer": 1
+  }
  }
 ]

@@ -8,15 +8,33 @@
   "era": "Pučka izreka",
   "hook": "Zašto trbuh ide ispred čovjeka kad on odlazi od kuće?",
   "story": [
-   {"title": "Gladan trbuh vodi", "text": "Izreka kaže ono što su mnogi proživjeli: kad kod kuće nema kruha, čovjeka ne vode ni glava ni srce, nego gladan trbuh. Ide onamo gdje ima posla, ma koliko daleko bilo."},
-   {"title": "Preko oceana", "text": "Krajem 19. i početkom 20. stoljeća deseci tisuća Hrvata otišli su u Sjevernu i Južnu Ameriku. Mnogi Dalmatinci otisnuli su se sve do Novog Zelanda, gdje su kopali smolu kauri."},
-   {"title": "Udarac vinogradima", "text": "Dalmaciju je teško pogodila takozvana vinska klauzula iz 1891., koja je olakšala uvoz jeftinoga talijanskog vina, a zatim i filoksera koja je uništila vinograde. Ljudi su krenuli trbuhom za kruhom."}
+   {
+    "title": "Gladan trbuh vodi",
+    "text": "Izreka kaže ono što su mnogi proživjeli: kad kod kuće nema kruha, čovjeka ne vode ni glava ni srce, nego gladan trbuh. Ide onamo gdje ima posla, ma koliko daleko bilo."
+   },
+   {
+    "title": "Preko oceana",
+    "text": "Krajem 19. i početkom 20. stoljeća deseci tisuća Hrvata otišli su u Sjevernu i Južnu Ameriku. Mnogi Dalmatinci otisnuli su se sve do Novog Zelanda, gdje su kopali smolu kauri."
+   },
+   {
+    "title": "Udarac vinogradima",
+    "text": "Dalmaciju je teško pogodila takozvana vinska klauzula iz 1891., koja je olakšala uvoz jeftinoga talijanskog vina, a zatim i filoksera koja je uništila vinograde. Ljudi su krenuli trbuhom za kruhom."
+   }
   ],
   "today": "Danas se tako kaže za svakoga tko zbog posla ode u svijet, bio on zidar u Njemačkoj ili liječnica u Irskoj.",
-  "examples": ["Pola sela otišlo je trbuhom za kruhom u Irsku.", "Djed je mlad otišao trbuhom za kruhom u Argentinu i nikad se nije vratio."],
-  "quiz": {"question": "Gdje su dalmatinski iseljenici kopali smolu kauri?",
-           "choices": ["U Australiji", "Na Novom Zelandu", "U Čileu"],
-           "answer": 1}
+  "examples": [
+   "Pola sela otišlo je trbuhom za kruhom u Irsku.",
+   "Djed je mlad otišao trbuhom za kruhom u Argentinu i nikad se nije vratio."
+  ],
+  "quiz": {
+   "question": "Gdje su dalmatinski iseljenici kopali smolu kauri?",
+   "choices": [
+    "U Australiji",
+    "Na Novom Zelandu",
+    "U Čileu"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-kupiti-macka-u-vreci",
@@ -27,15 +45,33 @@
   "era": "Stari sajmovi",
   "hook": "Što je kupac mislio da nosi kući u vreći?",
   "story": [
-   {"title": "Prase u vreći", "text": "Na starim sajmovima seljaci su odojke i zečeve često donosili u vrećama. Kupac je morao vjerovati da se u vreći migolji upravo ono što je platio."},
-   {"title": "Prijevara", "text": "Objašnjenje koje se sačuvalo u više europskih jezika kaže da su varalice u vreću umjesto praseta gurnule mačku. Tko vreću nije otvorio na sajmu, kod kuće je doživio gorko iznenađenje."},
-   {"title": "Zajednička slika", "text": "Isto kažu i Nijemci i Slovenci, što pokazuje koliko je ta sajamska podvala bila poznata. Pouka je ostala ista: prije plaćanja zaviri u vreću."}
+   {
+    "title": "Prase u vreći",
+    "text": "Na starim sajmovima seljaci su odojke i zečeve često donosili u vrećama. Kupac je morao vjerovati da se u vreći migolji upravo ono što je platio."
+   },
+   {
+    "title": "Prijevara",
+    "text": "Objašnjenje koje se sačuvalo u više europskih jezika kaže da su varalice u vreću umjesto praseta gurnule mačku. Tko vreću nije otvorio na sajmu, kod kuće je doživio gorko iznenađenje."
+   },
+   {
+    "title": "Zajednička slika",
+    "text": "Isto kažu i Nijemci i Slovenci, što pokazuje koliko je ta sajamska podvala bila poznata. Pouka je ostala ista: prije plaćanja zaviri u vreću."
+   }
   ],
   "today": "Mačka u vreći kupujemo pri svakoj kupnji naslijepo, od rabljenog automobila do stana koji nismo ni pogledali.",
-  "examples": ["Preko oglasa je kupio auto bez pregleda i kupio mačka u vreći.", "Ne potpisuj ugovor dok ga ne pročitaš, da ne kupiš mačka u vreći."],
-  "quiz": {"question": "Što je kupac mislio da kupuje?",
-           "choices": ["Odojka", "Psa", "Kokoš"],
-           "answer": 0}
+  "examples": [
+   "Preko oglasa je kupio auto bez pregleda i kupio mačka u vreći.",
+   "Ne potpisuj ugovor dok ga ne pročitaš, da ne kupiš mačka u vreći."
+  ],
+  "quiz": {
+   "question": "Što je kupac mislio da kupuje?",
+   "choices": [
+    "Odojka",
+    "Psa",
+    "Kokoš"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-prati-ruke",
@@ -46,15 +82,33 @@
   "era": "1. stoljeće",
   "hook": "Tko je prvi oprao ruke pred razjarenim mnoštvom?",
   "story": [
-   {"title": "Pred namjesnikom", "text": "Matejevo evanđelje pripovijeda da je rimski namjesnik Poncije Pilat vidio kako mnoštvo traži Isusovu smrt i kako nastaje metež."},
-   {"title": "Voda i riječi", "text": "Uzeo je vodu, oprao ruke pred narodom i rekao da je nedužan od krvi ovoga pravednika. Ipak je potom Isusa predao da ga razapnu."},
-   {"title": "Kretnja koja osuđuje", "text": "Pranje ruku bilo je poznat znak čišćenja, ali je u tom prizoru postalo slika kukavičluka. Tko pere ruke, dopušta da se nepravda dogodi bez njega."}
+   {
+    "title": "Pred namjesnikom",
+    "text": "Matejevo evanđelje pripovijeda da je rimski namjesnik Poncije Pilat vidio kako mnoštvo traži Isusovu smrt i kako nastaje metež."
+   },
+   {
+    "title": "Voda i riječi",
+    "text": "Uzeo je vodu, oprao ruke pred narodom i rekao da je nedužan od krvi ovoga pravednika. Ipak je potom Isusa predao da ga razapnu."
+   },
+   {
+    "title": "Kretnja koja osuđuje",
+    "text": "Pranje ruku bilo je poznat znak čišćenja, ali je u tom prizoru postalo slika kukavičluka. Tko pere ruke, dopušta da se nepravda dogodi bez njega."
+   }
   ],
   "today": "Danas ruke pere političar, šef ili susjed koji ne želi preuzeti odgovornost za posljedice.",
-  "examples": ["Kad je projekt propao, ravnatelj je oprao ruke od svega.", "Ne možeš sad prati ruke, i ti si potpisao."],
-  "quiz": {"question": "Tko je u evanđelju oprao ruke?",
-           "choices": ["Kralj Herod", "Poncije Pilat", "Veliki svećenik Kajfa"],
-           "answer": 1}
+  "examples": [
+   "Kad je projekt propao, ravnatelj je oprao ruke od svega.",
+   "Ne možeš sad prati ruke, i ti si potpisao."
+  ],
+  "quiz": {
+   "question": "Tko je u evanđelju oprao ruke?",
+   "choices": [
+    "Kralj Herod",
+    "Poncije Pilat",
+    "Veliki svećenik Kajfa"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-nevjerni-toma",
@@ -65,15 +119,33 @@
   "era": "1. stoljeće",
   "hook": "Zašto je apostol htio staviti prst u rane?",
   "story": [
-   {"title": "Odsutni apostol", "text": "Ivanovo evanđelje pripovijeda da Tome nije bilo s ostalim učenicima kad im se uskrsli Isus prvi put ukazao. Kad su mu to ispričali, nije im povjerovao."},
-   {"title": "Uvjet", "text": "Rekao je da neće vjerovati dok ne vidi rane od čavala i ne stavi prst u njih i ruku u Isusov bok. Nakon osam dana Isus se ponovno ukazao i pozvao ga da to učini."},
-   {"title": "Blago onima", "text": "Toma je tada uskliknuo: „Gospodin moj i Bog moj!“ Isus mu je odgovorio da su blaženi oni koji nisu vidjeli, a vjeruju. Tomin nadimak ostao je za sve sumnjičave."}
+   {
+    "title": "Odsutni apostol",
+    "text": "Ivanovo evanđelje pripovijeda da Tome nije bilo s ostalim učenicima kad im se uskrsli Isus prvi put ukazao. Kad su mu to ispričali, nije im povjerovao."
+   },
+   {
+    "title": "Uvjet",
+    "text": "Rekao je da neće vjerovati dok ne vidi rane od čavala i ne stavi prst u njih i ruku u Isusov bok. Nakon osam dana Isus se ponovno ukazao i pozvao ga da to učini."
+   },
+   {
+    "title": "Blago onima",
+    "text": "Toma je tada uskliknuo: „Gospodin moj i Bog moj!“ Isus mu je odgovorio da su blaženi oni koji nisu vidjeli, a vjeruju. Tomin nadimak ostao je za sve sumnjičave."
+   }
   ],
   "today": "Nevjernim Tomom danas zovemo svakoga tko traži dokaz crno na bijelo prije nego što povjeruje.",
-  "examples": ["Ne budi nevjerni Toma, evo ti račun pa se uvjeri.", "Kao pravi nevjerni Toma, htio je sam vidjeti novi stan."],
-  "quiz": {"question": "U kojem se evanđelju pripovijeda o Tominoj sumnji?",
-           "choices": ["U Markovu", "U Lukinu", "U Ivanovu"],
-           "answer": 2}
+  "examples": [
+   "Ne budi nevjerni Toma, evo ti račun pa se uvjeri.",
+   "Kao pravi nevjerni Toma, htio je sam vidjeti novi stan."
+  ],
+  "quiz": {
+   "question": "U kojem se evanđelju pripovijeda o Tominoj sumnji?",
+   "choices": [
+    "U Markovu",
+    "U Lukinu",
+    "U Ivanovu"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-od-poncija-do-pilata",
@@ -84,15 +156,33 @@
   "era": "Novi zavjet",
   "hook": "Koliko je ljudi zapravo skriveno u Ponciju i Pilatu?",
   "story": [
-   {"title": "Amo-tamo", "text": "Lukino evanđelje pripovijeda da je Pilat, kad je čuo da je Isus Galilejac, poslao ga kralju Herodu. Herod ga je izrugivao i vratio Pilatu."},
-   {"title": "Šala u imenu", "text": "Poncije Pilat jedna je osoba: Poncije je rodovsko ime, a Pilat nadimak. Izraz ga cijepa na dvojicu, kao da je riječ o dva šaltera između kojih netko beznadno luta."},
-   {"title": "Ime iz Vjerovanja", "text": "Pilatovo su ime vjernici slušali u Vjerovanju i u muci Gospodnjoj, pa je svima bilo poznato. Tako se rodila slika čovjeka kojega šalju amo-tamo."}
+   {
+    "title": "Amo-tamo",
+    "text": "Lukino evanđelje pripovijeda da je Pilat, kad je čuo da je Isus Galilejac, poslao ga kralju Herodu. Herod ga je izrugivao i vratio Pilatu."
+   },
+   {
+    "title": "Šala u imenu",
+    "text": "Poncije Pilat jedna je osoba: Poncije je rodovsko ime, a Pilat nadimak. Izraz ga cijepa na dvojicu, kao da je riječ o dva šaltera između kojih netko beznadno luta."
+   },
+   {
+    "title": "Ime iz Vjerovanja",
+    "text": "Pilatovo su ime vjernici slušali u Vjerovanju i u muci Gospodnjoj, pa je svima bilo poznato. Tako se rodila slika čovjeka kojega šalju amo-tamo."
+   }
   ],
   "today": "Od Poncija do Pilata danas idemo uglavnom po uredima, kad nas svaki šalter pošalje na drugi.",
-  "examples": ["Tri tjedna sam išao od Poncija do Pilata zbog jedne potvrde.", "U bolnici su ga slali od Poncija do Pilata."],
-  "quiz": {"question": "Koliko je osoba zapravo skriveno u izrazu?",
-           "choices": ["Jedna", "Dvije", "Tri"],
-           "answer": 0}
+  "examples": [
+   "Tri tjedna sam išao od Poncija do Pilata zbog jedne potvrde.",
+   "U bolnici su ga slali od Poncija do Pilata."
+  ],
+  "quiz": {
+   "question": "Koliko je osoba zapravo skriveno u izrazu?",
+   "choices": [
+    "Jedna",
+    "Dvije",
+    "Tri"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-mlatiti-praznu-slamu",
@@ -103,15 +193,33 @@
   "era": "Seoski život",
   "hook": "Zašto je mlaćenje slame bez zrna čist gubitak vremena?",
   "story": [
-   {"title": "Mlatilo na gumnu", "text": "Prije vršalica seljaci su žito mlatili ručno, mlatilima na gumnu. Ravnomjerni udarci izbijali su zrno iz klasja."},
-   {"title": "Što ostane", "text": "Kad je zrno izbijeno, ostane prazna slama. Tko bi je i dalje mlatio, znojio bi se i lupao kao i prije, ali zrna ne bi bilo."},
-   {"title": "S gumna u govor", "text": "Slika je lako prešla na riječi. Govornik koji puno udara, a ništa ne kaže, mlati praznu slamu."}
+   {
+    "title": "Mlatilo na gumnu",
+    "text": "Prije vršalica seljaci su žito mlatili ručno, mlatilima na gumnu. Ravnomjerni udarci izbijali su zrno iz klasja."
+   },
+   {
+    "title": "Što ostane",
+    "text": "Kad je zrno izbijeno, ostane prazna slama. Tko bi je i dalje mlatio, znojio bi se i lupao kao i prije, ali zrna ne bi bilo."
+   },
+   {
+    "title": "S gumna u govor",
+    "text": "Slika je lako prešla na riječi. Govornik koji puno udara, a ništa ne kaže, mlati praznu slamu."
+   }
   ],
   "today": "Tako danas kažemo dugim sastancima, praznim govorima i svađama koje se vrte u krug.",
-  "examples": ["Na sjednici su dva sata mlatili praznu slamu.", "Prestani mlatiti praznu slamu i reci što predlažeš."],
-  "quiz": {"question": "Što ostane u praznoj slami nakon mlaćenja?",
-           "choices": ["Puno zrna", "Brašno", "Nimalo zrna"],
-           "answer": 2}
+  "examples": [
+   "Na sjednici su dva sata mlatili praznu slamu.",
+   "Prestani mlatiti praznu slamu i reci što predlažeš."
+  ],
+  "quiz": {
+   "question": "Što ostane u praznoj slami nakon mlaćenja?",
+   "choices": [
+    "Puno zrna",
+    "Brašno",
+    "Nimalo zrna"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-tele-u-sarena-vrata",
@@ -122,15 +230,33 @@
   "era": "Seoski život",
   "hook": "Zašto se tele zbuni pred obojenim vratima?",
   "story": [
-   {"title": "Poznati put", "text": "Domaće životinje pamte put do staje i ulaz kroz koji svakodnevno prolaze. Tele se uči tom redu otkad je stalo na noge."},
-   {"title": "Nova boja", "text": "Kad gazda vrata obnovi i oboji ih jarkim bojama, tele zastane. Ne prepoznaje ulaz, stoji, bulji i ne zna kamo bi."},
-   {"title": "Kod susjeda isto", "text": "Nijemci imaju gotovo istu sliku, kravu pred novim vratima. Seoski prizor postao je slika čovjeka koji pred nečim novim stoji bez riječi."}
+   {
+    "title": "Poznati put",
+    "text": "Domaće životinje pamte put do staje i ulaz kroz koji svakodnevno prolaze. Tele se uči tom redu otkad je stalo na noge."
+   },
+   {
+    "title": "Nova boja",
+    "text": "Kad gazda vrata obnovi i oboji ih jarkim bojama, tele zastane. Ne prepoznaje ulaz, stoji, bulji i ne zna kamo bi."
+   },
+   {
+    "title": "Kod susjeda isto",
+    "text": "Nijemci imaju gotovo istu sliku, kravu pred novim vratima. Seoski prizor postao je slika čovjeka koji pred nečim novim stoji bez riječi."
+   }
   ],
   "today": "Kao tele u šarena vrata gledamo nove propise, složene upute i aplikacije koje ne razumijemo.",
-  "examples": ["Gledao je obrazac kao tele u šarena vrata.", "Kad je profesor počeo s formulama, gledali smo kao tele u šarena vrata."],
-  "quiz": {"question": "Što zbunjuje tele u izrazu?",
-           "choices": ["Novi pastir", "Obojena vrata", "Grmljavina"],
-           "answer": 1}
+  "examples": [
+   "Gledao je obrazac kao tele u šarena vrata.",
+   "Kad je profesor počeo s formulama, gledali smo kao tele u šarena vrata."
+  ],
+  "quiz": {
+   "question": "Što zbunjuje tele u izrazu?",
+   "choices": [
+    "Novi pastir",
+    "Obojena vrata",
+    "Grmljavina"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-ni-prebijene-pare",
@@ -141,15 +267,33 @@
   "era": "Osmansko doba",
   "hook": "Kakav je novac bila para i zašto baš prebijena?",
   "story": [
-   {"title": "Osmanska para", "text": "Para je bila sitni srebrni novac Osmanskog Carstva i stoljećima je kolala Balkanom. Ime potječe iz perzijske riječi za komad."},
-   {"title": "Sve sitnija", "text": "S vremenom je para gubila srebro i vrijednost. Kasnije je postala i najmanja jedinica dinara, stoti dio, pa je i dalje značila sitniš."},
-   {"title": "Prebijena", "text": "Prebijena para slika je novčića prelomljenog napola, dakle još manjega od najmanjega. Tko nema ni toga, nema baš ništa."}
+   {
+    "title": "Osmanska para",
+    "text": "Para je bila sitni srebrni novac Osmanskog Carstva i stoljećima je kolala Balkanom. Ime potječe iz perzijske riječi za komad."
+   },
+   {
+    "title": "Sve sitnija",
+    "text": "S vremenom je para gubila srebro i vrijednost. Kasnije je postala i najmanja jedinica dinara, stoti dio, pa je i dalje značila sitniš."
+   },
+   {
+    "title": "Prebijena",
+    "text": "Prebijena para slika je novčića prelomljenog napola, dakle još manjega od najmanjega. Tko nema ni toga, nema baš ništa."
+   }
   ],
   "today": "Tako kažemo kad je novčanik prazan krajem mjeseca ili kad netko ostane bez ikakve ušteđevine.",
-  "examples": ["Došao je u grad bez prebijene pare u džepu.", "Do plaće nemam ni prebijene pare."],
-  "quiz": {"question": "Kojem je carstvu pripadao novac para?",
-           "choices": ["Osmanskom", "Bizantskom", "Rimskom"],
-           "answer": 0}
+  "examples": [
+   "Došao je u grad bez prebijene pare u džepu.",
+   "Do plaće nemam ni prebijene pare."
+  ],
+  "quiz": {
+   "question": "Kojem je carstvu pripadao novac para?",
+   "choices": [
+    "Osmanskom",
+    "Bizantskom",
+    "Rimskom"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-imati-maslaca-na-glavi",
@@ -160,15 +304,33 @@
   "era": "Pučka poslovica",
   "hook": "Zašto se čovjek s maslacem na glavi kloni sunca?",
   "story": [
-   {"title": "Cijela poslovica", "text": "Izraz je skraćena poslovica: tko ima maslaca na glavi, neka ne ide na sunce. Na suncu bi se maslac rastopio i potekao niz lice, pa bi svi vidjeli što skriva."},
-   {"title": "Srednjoeuropska slika", "text": "Isto kažu Nijemci, Česi, Slovenci i Mađari. Slika je zajednička srednjoj Europi i stoljećima je putovala među susjednim jezicima."},
-   {"title": "Tko neka šuti", "text": "Pouka je moralna: tko ima nešto na savjesti, neka se ne izlaže pogledima i neka ne upire prstom u druge, inače će mu krivnja izaći na vidjelo."}
+   {
+    "title": "Cijela poslovica",
+    "text": "Izraz je skraćena poslovica: tko ima maslaca na glavi, neka ne ide na sunce. Na suncu bi se maslac rastopio i potekao niz lice, pa bi svi vidjeli što skriva."
+   },
+   {
+    "title": "Srednjoeuropska slika",
+    "text": "Isto kažu Nijemci, Česi, Slovenci i Mađari. Slika je zajednička srednjoj Europi i stoljećima je putovala među susjednim jezicima."
+   },
+   {
+    "title": "Tko neka šuti",
+    "text": "Pouka je moralna: tko ima nešto na savjesti, neka se ne izlaže pogledima i neka ne upire prstom u druge, inače će mu krivnja izaći na vidjelo."
+   }
   ],
   "today": "Danas tako kažemo za onoga tko kritizira druge, a i sam je skrivio slično ili još gore.",
-  "examples": ["Najglasnije osuđuje korupciju, a sam ima maslaca na glavi.", "Šuti malo, i ti imaš maslaca na glavi."],
-  "quiz": {"question": "Kamo prema poslovici ne smije čovjek s maslacem na glavi?",
-           "choices": ["U crkvu", "Na sajam", "Na sunce"],
-           "answer": 2}
+  "examples": [
+   "Najglasnije osuđuje korupciju, a sam ima maslaca na glavi.",
+   "Šuti malo, i ti imaš maslaca na glavi."
+  ],
+  "quiz": {
+   "question": "Kamo prema poslovici ne smije čovjek s maslacem na glavi?",
+   "choices": [
+    "U crkvu",
+    "Na sajam",
+    "Na sunce"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-biti-pod-papucom",
@@ -179,15 +341,33 @@
   "era": "Novi vijek",
   "hook": "Kako papuča može biti znak vlasti u kući?",
   "story": [
-   {"title": "Cipela i vlast", "text": "Cipela je u starim pravnim običajima bila znak posjeda i vlasti. Već Knjiga o Ruti pripovijeda da je u Izraelu pri prijenosu prava jedan izuo sandalu i dao je drugome."},
-   {"title": "Svadbeni običaj", "text": "Pripovijeda se o srednjoeuropskom običaju prema kojem će u braku gospodariti onaj tko na vjenčanju prvi stane drugome na nogu. Brža nevjesta imala je muža pod nogom."},
-   {"title": "Kućna papuča", "text": "Kad su papuče postale dio građanskoga doma, slika je dobila šaljiv oblik: muž kojega žena drži pod papučom. Isto kažu i Nijemci i Slovenci."}
+   {
+    "title": "Cipela i vlast",
+    "text": "Cipela je u starim pravnim običajima bila znak posjeda i vlasti. Već Knjiga o Ruti pripovijeda da je u Izraelu pri prijenosu prava jedan izuo sandalu i dao je drugome."
+   },
+   {
+    "title": "Svadbeni običaj",
+    "text": "Pripovijeda se o srednjoeuropskom običaju prema kojem će u braku gospodariti onaj tko na vjenčanju prvi stane drugome na nogu. Brža nevjesta imala je muža pod nogom."
+   },
+   {
+    "title": "Kućna papuča",
+    "text": "Kad su papuče postale dio građanskoga doma, slika je dobila šaljiv oblik: muž kojega žena drži pod papučom. Isto kažu i Nijemci i Slovenci."
+   }
   ],
   "today": "Danas to kažemo napola u šali, napola ozbiljno, kad se čini da o svemu u kući odlučuje žena.",
-  "examples": ["Bez ženina dopuštenja ne ide ni na kavu, pravi je pod papučom.", "Prijatelji ga zadirkuju da je pod papučom."],
-  "quiz": {"question": "Što je cipela bila u starim pravnim običajima?",
-           "choices": ["Znak posjeda i vlasti", "Dar za imendan", "Znak žalosti"],
-           "answer": 0}
+  "examples": [
+   "Bez ženina dopuštenja ne ide ni na kavu, pravi je pod papučom.",
+   "Prijatelji ga zadirkuju da je pod papučom."
+  ],
+  "quiz": {
+   "question": "Što je cipela bila u starim pravnim običajima?",
+   "choices": [
+    "Znak posjeda i vlasti",
+    "Dar za imendan",
+    "Znak žalosti"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-dobiti-kosaricu",
@@ -198,15 +378,33 @@
   "era": "Srednji vijek",
   "hook": "Kako pletena košara može odbiti zaljubljenoga?",
   "story": [
-   {"title": "Prosac pod prozorom", "text": "Izraz je k nama stigao iz njemačkoga. Objašnjenja se vežu uz srednjovjekovne priče o proscima koje su djevojke u košari dizale do svojeg prozora."},
-   {"title": "Vergilije u košari", "text": "Najpoznatija je srednjovjekovna legenda o pjesniku Vergiliju: gospa koju je prosio podigla ga je u košari do pola zida i ostavila da visi, na podsmijeh cijelom gradu."},
-   {"title": "Košara bez dna", "text": "Prema drugom objašnjenju, djevojka je neželjenom proscu davala košaru bez dna. Koje je objašnjenje točno, nije sigurno, ali značenje je stoljećima jasno."}
+   {
+    "title": "Prosac pod prozorom",
+    "text": "Izraz je k nama stigao iz njemačkoga. Objašnjenja se vežu uz srednjovjekovne priče o proscima koje su djevojke u košari dizale do svojeg prozora."
+   },
+   {
+    "title": "Vergilije u košari",
+    "text": "Najpoznatija je srednjovjekovna legenda o pjesniku Vergiliju: gospa koju je prosio podigla ga je u košari do pola zida i ostavila da visi, na podsmijeh cijelom gradu."
+   },
+   {
+    "title": "Košara bez dna",
+    "text": "Prema drugom objašnjenju, djevojka je neželjenom proscu davala košaru bez dna. Koje je objašnjenje točno, nije sigurno, ali značenje je stoljećima jasno."
+   }
   ],
   "today": "Košaricu danas dobije svatko koga netko odbije, bilo za ples, spoj ili poslovnu ponudu.",
-  "examples": ["Pozvao ju je na ples, ali je dobio košaricu.", "Tvrtka je od najvećeg kupca dobila košaricu."],
-  "quiz": {"question": "Kojega je pjesnika legenda ostavila da visi u košari?",
-           "choices": ["Dantea", "Vergilija", "Petrarku"],
-           "answer": 1}
+  "examples": [
+   "Pozvao ju je na ples, ali je dobio košaricu.",
+   "Tvrtka je od najvećeg kupca dobila košaricu."
+  ],
+  "quiz": {
+   "question": "Kojega je pjesnika legenda ostavila da visi u košari?",
+   "choices": [
+    "Dantea",
+    "Vergilija",
+    "Petrarku"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-pasti-na-lijepak",
@@ -217,15 +415,33 @@
   "era": "Lov na ptice",
   "hook": "Kakvim su ljepilom nekad hvatali ptice?",
   "story": [
-   {"title": "Ljepljive šibe", "text": "Ptičari su šibe i grančice premazivali ljepljivom tvari, ptičjim lijepkom, i postavljali ih u grmlje i na drveće, gdje su ptice voljele slijetati."},
-   {"title": "Od imele", "text": "Lijepak su pravili od biljaka, među ostalim od bobica bijele imele. Ptica koja bi sjela na takvu šibu zalijepila bi se i više ne bi mogla odletjeti."},
-   {"title": "Stara zamka", "text": "Lov lijepkom bio je poznat već u antici i dugo se održao. Izraz je odavno prešao na ljude koji nasjedaju na lijepe riječi."}
+   {
+    "title": "Ljepljive šibe",
+    "text": "Ptičari su šibe i grančice premazivali ljepljivom tvari, ptičjim lijepkom, i postavljali ih u grmlje i na drveće, gdje su ptice voljele slijetati."
+   },
+   {
+    "title": "Od imele",
+    "text": "Lijepak su pravili od biljaka, među ostalim od bobica bijele imele. Ptica koja bi sjela na takvu šibu zalijepila bi se i više ne bi mogla odletjeti."
+   },
+   {
+    "title": "Stara zamka",
+    "text": "Lov lijepkom bio je poznat već u antici i dugo se održao. Izraz je odavno prešao na ljude koji nasjedaju na lijepe riječi."
+   }
   ],
   "today": "Na lijepak padamo telefonskim prevarantima, lažnim nagradnim igrama i obećanjima koja su predobra da bi bila istinita.",
-  "examples": ["Baka je pala na lijepak lažnom unuku na telefonu.", "Ne padaj na lijepak svakom oglasu za brzu zaradu."],
-  "quiz": {"question": "Od čega se, među ostalim, pravio ptičji lijepak?",
-           "choices": ["Od borove smole", "Od meda", "Od bobica bijele imele"],
-           "answer": 2}
+  "examples": [
+   "Baka je pala na lijepak lažnom unuku na telefonu.",
+   "Ne padaj na lijepak svakom oglasu za brzu zaradu."
+  ],
+  "quiz": {
+   "question": "Od čega se, među ostalim, pravio ptičji lijepak?",
+   "choices": [
+    "Od borove smole",
+    "Od meda",
+    "Od bobica bijele imele"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-zrtveni-jarac",
@@ -236,15 +452,33 @@
   "era": "Stari zavjet",
   "hook": "Zašto su u pustinju potjerali jarca natovarenog grijesima?",
   "story": [
-   {"title": "Dan pomirenja", "text": "Treća knjiga Mojsijeva opisuje obred velikoga Dana pomirenja. Veliki svećenik uzimao je dva jarca i ždrijebom određivao koji će biti žrtvovan, a koji pušten."},
-   {"title": "Grijesi na glavi", "text": "Na glavu drugoga jarca polagao je ruke i ispovijedao nad njim grijehe cijeloga naroda. Potom su ga otjerali u pustinju da ih odnese sa sobom."},
-   {"title": "Od obreda do nepravde", "text": "Obred je trebao očistiti narod. U govoru se značenje okrenulo: žrtveni jarac danas je netko koga nepravedno okrive da bi se drugi oprali."}
+   {
+    "title": "Dan pomirenja",
+    "text": "Treća knjiga Mojsijeva opisuje obred velikoga Dana pomirenja. Veliki svećenik uzimao je dva jarca i ždrijebom određivao koji će biti žrtvovan, a koji pušten."
+   },
+   {
+    "title": "Grijesi na glavi",
+    "text": "Na glavu drugoga jarca polagao je ruke i ispovijedao nad njim grijehe cijeloga naroda. Potom su ga otjerali u pustinju da ih odnese sa sobom."
+   },
+   {
+    "title": "Od obreda do nepravde",
+    "text": "Obred je trebao očistiti narod. U govoru se značenje okrenulo: žrtveni jarac danas je netko koga nepravedno okrive da bi se drugi oprali."
+   }
   ],
   "today": "Žrtvenog jarca traže treneri nakon poraza, vlade u krizi i kolege kad nešto pođe po zlu.",
-  "examples": ["Za gubitke su napravili žrtvenog jarca od najmlađeg zaposlenika.", "Vratar je postao žrtveni jarac, iako je loše igrala cijela momčad."],
-  "quiz": {"question": "Kamo su otjerali jarca s grijesima naroda?",
-           "choices": ["U rijeku", "U pustinju", "Na goru"],
-           "answer": 1}
+  "examples": [
+   "Za gubitke su napravili žrtvenog jarca od najmlađeg zaposlenika.",
+   "Vratar je postao žrtveni jarac, iako je loše igrala cijela momčad."
+  ],
+  "quiz": {
+   "question": "Kamo su otjerali jarca s grijesima naroda?",
+   "choices": [
+    "U rijeku",
+    "U pustinju",
+    "Na goru"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-platiti-ceh",
@@ -255,15 +489,33 @@
   "era": "Doba cehova",
   "hook": "Kakav je račun ceh i zašto ga uvijek plaća netko drugi?",
   "story": [
-   {"title": "Riječ sa sjevera", "text": "Riječ ceh došla je preko mađarskoga céh iz njemačke riječi Zeche. U njemačkom je ona značila udrugu obrtnika, ali i zajednički račun za jelo i piće u krčmi."},
-   {"title": "Cehovi u gradovima", "text": "U hrvatskim gradovima stoljećima su djelovali cehovi, udruge postolara, kovača, krojača i drugih majstora. Imali su svoja pravila, blagajne i zajedničke gozbe."},
-   {"title": "Račun na kraju", "text": "Nakon gozbe netko je morao podmiriti trošak. Tako je platiti ceh postalo platiti račun, a zatim i snositi posljedice onoga što su drugi zakuhali."}
+   {
+    "title": "Riječ sa sjevera",
+    "text": "Riječ ceh došla je preko mađarskoga céh iz njemačke riječi Zeche. U njemačkom je ona značila udrugu obrtnika, ali i zajednički račun za jelo i piće u krčmi."
+   },
+   {
+    "title": "Cehovi u gradovima",
+    "text": "U hrvatskim gradovima stoljećima su djelovali cehovi, udruge postolara, kovača, krojača i drugih majstora. Imali su svoja pravila, blagajne i zajedničke gozbe."
+   },
+   {
+    "title": "Račun na kraju",
+    "text": "Nakon gozbe netko je morao podmiriti trošak. Tako je platiti ceh postalo platiti račun, a zatim i snositi posljedice onoga što su drugi zakuhali."
+   }
   ],
   "today": "Ceh danas plaćaju građani za loše odluke, djeca za svađe roditelja ili momčad za pogrešku jednoga igrača.",
-  "examples": ["Uprava je griješila, a ceh plaćaju radnici.", "Opet ćemo mi platiti ceh za tuđe gluposti."],
-  "quiz": {"question": "Iz kojega je jezika izvorno riječ ceh?",
-           "choices": ["Iz njemačkoga", "Iz turskoga", "Iz talijanskoga"],
-           "answer": 0}
+  "examples": [
+   "Uprava je griješila, a ceh plaćaju radnici.",
+   "Opet ćemo mi platiti ceh za tuđe gluposti."
+  ],
+  "quiz": {
+   "question": "Iz kojega je jezika izvorno riječ ceh?",
+   "choices": [
+    "Iz njemačkoga",
+    "Iz turskoga",
+    "Iz talijanskoga"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-na-vrbi-svirala",
@@ -274,15 +526,33 @@
   "era": "Seoski život",
   "hook": "Zašto je glupo čekati da svirala izraste na vrbi?",
   "story": [
-   {"title": "Proljetna igračka", "text": "Na selu su djeca u proljeće, kad krene sok, od mlade vrbove kore pravila svirale i zviždaljke. Trebalo je vješto zarezati, zakucati koru i skinuti je u komadu."},
-   {"title": "Ne raste sama", "text": "Vrba daje grane i koru, ali svirala na njoj ne raste gotova. Do nje se dolazi samo radom i spretnošću, nikako čekanjem pod stablom."},
-   {"title": "Rugalica", "text": "Zato je uzvik na vrbi svirala postao podrugljiv odgovor na nemoguća obećanja i maštanja. Slično se kaže i kad na vrbi rodi grožđe."}
+   {
+    "title": "Proljetna igračka",
+    "text": "Na selu su djeca u proljeće, kad krene sok, od mlade vrbove kore pravila svirale i zviždaljke. Trebalo je vješto zarezati, zakucati koru i skinuti je u komadu."
+   },
+   {
+    "title": "Ne raste sama",
+    "text": "Vrba daje grane i koru, ali svirala na njoj ne raste gotova. Do nje se dolazi samo radom i spretnošću, nikako čekanjem pod stablom."
+   },
+   {
+    "title": "Rugalica",
+    "text": "Zato je uzvik na vrbi svirala postao podrugljiv odgovor na nemoguća obećanja i maštanja. Slično se kaže i kad na vrbi rodi grožđe."
+   }
   ],
   "today": "Tako odgovaramo na prazna obećanja, nerealne planove i snove o lakoj zaradi.",
-  "examples": ["Nova cesta do sela? Na vrbi svirala!", "Obećao je da će vratiti dug do petka, na vrbi svirala."],
-  "quiz": {"question": "Od čega su djeca pravila svirale?",
-           "choices": ["Od trske", "Od vrbove kore", "Od kosti"],
-           "answer": 1}
+  "examples": [
+   "Nova cesta do sela? Na vrbi svirala!",
+   "Obećao je da će vratiti dug do petka, na vrbi svirala."
+  ],
+  "quiz": {
+   "question": "Od čega su djeca pravila svirale?",
+   "choices": [
+    "Od trske",
+    "Od vrbove kore",
+    "Od kosti"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-svirati-prvu-violinu",
@@ -293,15 +563,33 @@
   "era": "Doba orkestara",
   "hook": "Zašto u orkestru nisu sve violine jednake?",
   "story": [
-   {"title": "Dvije skupine", "text": "U orkestru i gudačkom kvartetu violine su podijeljene u prve i druge. Prve u pravilu sviraju glavnu melodiju, a druge ih prate i popunjavaju sklad."},
-   {"title": "Koncertni majstor", "text": "Vođa prvih violina, koncertni majstor, prvi je među glazbenicima. On ugađa orkestar, izvodi solističke dionice i dirigentu je desna ruka."},
-   {"title": "Iz dvorane u život", "text": "Slika je lako prešla iz koncertne dvorane u svakodnevicu. Prvu violinu svira onaj tko vodi, a drugu onaj tko ostaje u sjeni."}
+   {
+    "title": "Dvije skupine",
+    "text": "U orkestru i gudačkom kvartetu violine su podijeljene u prve i druge. Prve u pravilu sviraju glavnu melodiju, a druge ih prate i popunjavaju sklad."
+   },
+   {
+    "title": "Koncertni majstor",
+    "text": "Vođa prvih violina, koncertni majstor, prvi je među glazbenicima. On ugađa orkestar, izvodi solističke dionice i dirigentu je desna ruka."
+   },
+   {
+    "title": "Iz dvorane u život",
+    "text": "Slika je lako prešla iz koncertne dvorane u svakodnevicu. Prvu violinu svira onaj tko vodi, a drugu onaj tko ostaje u sjeni."
+   }
   ],
   "today": "Prvu violinu svira glavni igrač u momčadi, vodeći čovjek tvrtke ili najglasniji u društvu.",
-  "examples": ["U tom projektu on svira prvu violinu.", "Dosta mi je svirati drugu violinu, sad želim voditi tim."],
-  "quiz": {"question": "Kako se zove vođa prvih violina?",
-           "choices": ["Koncertni majstor", "Korepetitor", "Kapelnik"],
-           "answer": 0}
+  "examples": [
+   "U tom projektu on svira prvu violinu.",
+   "Dosta mi je svirati drugu violinu, sad želim voditi tim."
+  ],
+  "quiz": {
+   "question": "Kako se zove vođa prvih violina?",
+   "choices": [
+    "Koncertni majstor",
+    "Korepetitor",
+    "Kapelnik"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-od-kulina-bana",
@@ -312,15 +600,33 @@
   "era": "12. stoljeće",
   "hook": "Tko je bio Kulin ban i zašto se pamte njegovi dobri dani?",
   "story": [
-   {"title": "Bosanski ban", "text": "Kulin je bio bosanski ban krajem 12. i početkom 13. stoljeća. Njegova vladavina u predaji se pamti kao doba mira i blagostanja."},
-   {"title": "Povelja", "text": "Godine 1189. Kulin je izdao povelju Dubrovniku kojom dubrovačkim trgovcima jamči slobodno trgovanje u Bosni. To je jedan od najstarijih sačuvanih državnih spisa na južnoslavenskom jeziku."},
-   {"title": "Dobri dani", "text": "Narod je izrekao: od Kulina bana i dobrih dana. Izraz je ostao kao mjera nečega vrlo davnoga, a ponekad i čežnja za vremenima koja se više ne vraćaju."}
+   {
+    "title": "Bosanski ban",
+    "text": "Kulin je bio bosanski ban krajem 12. i početkom 13. stoljeća. Njegova vladavina u predaji se pamti kao doba mira i blagostanja."
+   },
+   {
+    "title": "Povelja",
+    "text": "Godine 1189. Kulin je izdao povelju Dubrovniku kojom dubrovačkim trgovcima jamči slobodno trgovanje u Bosni. To je jedan od najstarijih sačuvanih državnih spisa na južnoslavenskom jeziku."
+   },
+   {
+    "title": "Dobri dani",
+    "text": "Narod je izrekao: od Kulina bana i dobrih dana. Izraz je ostao kao mjera nečega vrlo davnoga, a ponekad i čežnja za vremenima koja se više ne vraćaju."
+   }
   ],
   "today": "Kažemo ga za nešto staro i dugotrajno, kao i u šali za davna vremena kojih se nitko ne sjeća.",
-  "examples": ["Taj ormar stoji u kuhinji od Kulina bana.", "Tako se kod nas radi od Kulina bana i dobrih dana."],
-  "quiz": {"question": "Kojem je gradu Kulin ban izdao poznatu povelju?",
-           "choices": ["Splitu", "Zadru", "Dubrovniku"],
-           "answer": 2}
+  "examples": [
+   "Taj ormar stoji u kuhinji od Kulina bana.",
+   "Tako se kod nas radi od Kulina bana i dobrih dana."
+  ],
+  "quiz": {
+   "question": "Kojem je gradu Kulin ban izdao poznatu povelju?",
+   "choices": [
+    "Splitu",
+    "Zadru",
+    "Dubrovniku"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-proci-kao-janko-na-kosovu",
@@ -331,15 +637,33 @@
   "era": "1448.",
   "hook": "Tko je bio Janko i što mu se dogodilo na Kosovu?",
   "story": [
-   {"title": "Sibinjanin Janko", "text": "Ivan Hunjadi, ugarski vojskovođa i namjesnik, u narodnoj je pjesmi Sibinjanin Janko. Bio je jedan od najslavnijih boraca protiv Osmanlija u 15. stoljeću."},
-   {"title": "Druga kosovska bitka", "text": "U listopadu 1448. sukobio se na Kosovu polju sa sultanom Muratom II. Nakon višednevne bitke njegova je vojska teško poražena, a on se jedva spasio bijegom."},
-   {"title": "Poraz u poslovici", "text": "Na povratku ga je zadržao srpski despot Đurađ Branković. Junakov neuspjeh ostao je u govoru kao mjera teškog poraza."}
+   {
+    "title": "Sibinjanin Janko",
+    "text": "Ivan Hunjadi, ugarski vojskovođa i namjesnik, u narodnoj je pjesmi Sibinjanin Janko. Bio je jedan od najslavnijih boraca protiv Osmanlija u 15. stoljeću."
+   },
+   {
+    "title": "Druga kosovska bitka",
+    "text": "U listopadu 1448. sukobio se na Kosovu polju sa sultanom Muratom II. Nakon višednevne bitke njegova je vojska teško poražena, a on se jedva spasio bijegom."
+   },
+   {
+    "title": "Poraz u poslovici",
+    "text": "Na povratku ga je zadržao srpski despot Đurađ Branković. Junakov neuspjeh ostao je u govoru kao mjera teškog poraza."
+   }
   ],
   "today": "Kao Janko na Kosovu prođe momčad potučena do nogu ili kandidat koji izgubi s golemom razlikom.",
-  "examples": ["Na ispitu sam prošao kao Janko na Kosovu.", "Naši su u finalu prošli kao Janko na Kosovu."],
-  "quiz": {"question": "S kojim se sultanom Janko sukobio 1448.?",
-           "choices": ["S Mehmedom II.", "S Muratom II.", "Sa Sulejmanom"],
-           "answer": 1}
+  "examples": [
+   "Na ispitu sam prošao kao Janko na Kosovu.",
+   "Naši su u finalu prošli kao Janko na Kosovu."
+  ],
+  "quiz": {
+   "question": "S kojim se sultanom Janko sukobio 1448.?",
+   "choices": [
+    "S Mehmedom II.",
+    "S Muratom II.",
+    "Sa Sulejmanom"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-bosna-saptom-pade",
@@ -350,15 +674,33 @@
   "era": "1463.",
   "hook": "Kako je jedno kraljevstvo moglo pasti šapatom?",
   "story": [
-   {"title": "Pohod 1463.", "text": "U proljeće 1463. sultan Mehmed II. krenuo je na Bosansko Kraljevstvo. Utvrde su se predavale jedna za drugom, mnoge gotovo bez borbe."},
-   {"title": "Posljednji kralj", "text": "Kralj Stjepan Tomašević predao se kod Ključa uz obećanje da će mu život biti pošteđen. Ipak je ubrzo pogubljen, a kraljevstvo je za nekoliko tjedana prestalo postojati."},
-   {"title": "Izreka", "text": "Brzina i tišina tog pada ostale su u izreci Bosna šaptom pade. Njome se opisuje svaki gubitak koji se dogodi bez otpora, a gotovo neprimjetno."}
+   {
+    "title": "Pohod 1463.",
+    "text": "U proljeće 1463. sultan Mehmed II. krenuo je na Bosansko Kraljevstvo. Utvrde su se predavale jedna za drugom, mnoge gotovo bez borbe."
+   },
+   {
+    "title": "Posljednji kralj",
+    "text": "Kralj Stjepan Tomašević predao se kod Ključa uz obećanje da će mu život biti pošteđen. Ipak je ubrzo pogubljen, a kraljevstvo je za nekoliko tjedana prestalo postojati."
+   },
+   {
+    "title": "Izreka",
+    "text": "Brzina i tišina tog pada ostale su u izreci Bosna šaptom pade. Njome se opisuje svaki gubitak koji se dogodi bez otpora, a gotovo neprimjetno."
+   }
   ],
   "today": "Kažemo je kad se tvrtka, stranka ili tradicija uruši brzo i tiho, a da se nitko nije ni pobunio.",
-  "examples": ["Mala knjižara zatvorena je preko noći, Bosna šaptom pade.", "Nitko nije prosvjedovao kad su ukinuli vlak, Bosna šaptom pade."],
-  "quiz": {"question": "Gdje se predao posljednji bosanski kralj?",
-           "choices": ["Kod Ključa", "U Jajcu", "U Sarajevu"],
-           "answer": 0}
+  "examples": [
+   "Mala knjižara zatvorena je preko noći, Bosna šaptom pade.",
+   "Nitko nije prosvjedovao kad su ukinuli vlak, Bosna šaptom pade."
+  ],
+  "quiz": {
+   "question": "Gdje se predao posljednji bosanski kralj?",
+   "choices": [
+    "Kod Ključa",
+    "U Jajcu",
+    "U Sarajevu"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-ostaci-ostataka",
@@ -369,15 +711,33 @@
   "era": "16. stoljeće",
   "hook": "Koje je kraljevstvo samo sebe nazvalo ostacima ostataka?",
   "story": [
-   {"title": "Osmanska osvajanja", "text": "U 16. stoljeću osmanske su vojske osvojile velik dio hrvatskih zemalja. Od nekadašnjega kraljevstva ostao je tek uzak pojas pod vlašću Habsburgovaca."},
-   {"title": "Latinska formula", "text": "Hrvatski staleži u to su doba svoju zemlju na latinskome nazivali reliquiae reliquiarum olim magni et inclyti regni Croatiae: ostaci ostataka nekoć velikoga i slavnoga Kraljevstva Hrvatske."},
-   {"title": "Gorka slika", "text": "Formula je istodobno bila tužaljka i tvrdnja da kraljevstvo još postoji. Iz povijesnih spisa prešla je u svakodnevni govor."}
+   {
+    "title": "Osmanska osvajanja",
+    "text": "U 16. stoljeću osmanske su vojske osvojile velik dio hrvatskih zemalja. Od nekadašnjega kraljevstva ostao je tek uzak pojas pod vlašću Habsburgovaca."
+   },
+   {
+    "title": "Latinska formula",
+    "text": "Hrvatski staleži u to su doba svoju zemlju na latinskome nazivali reliquiae reliquiarum olim magni et inclyti regni Croatiae: ostaci ostataka nekoć velikoga i slavnoga Kraljevstva Hrvatske."
+   },
+   {
+    "title": "Gorka slika",
+    "text": "Formula je istodobno bila tužaljka i tvrdnja da kraljevstvo još postoji. Iz povijesnih spisa prešla je u svakodnevni govor."
+   }
   ],
   "today": "Danas se izraz rabi za ostatke nekoć velike tvrtke, šume, flote ili bilo čega što je spalo na malo.",
-  "examples": ["Od nekadašnje tvornice ostali su ostaci ostataka.", "Od moje ušteđevine ostali su samo ostaci ostataka."],
-  "quiz": {"question": "Na kojem je jeziku izvorno zapisana ta formula?",
-           "choices": ["Na njemačkom", "Na mađarskom", "Na latinskom"],
-           "answer": 2}
+  "examples": [
+   "Od nekadašnje tvornice ostali su ostaci ostataka.",
+   "Od moje ušteđevine ostali su samo ostaci ostataka."
+  ],
+  "quiz": {
+   "question": "Na kojem je jeziku izvorno zapisana ta formula?",
+   "choices": [
+    "Na njemačkom",
+    "Na mađarskom",
+    "Na latinskom"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-loviti-u-mutnom",
@@ -388,15 +748,33 @@
   "era": "5. stoljeće pr. Kr.",
   "hook": "Zašto ribar zamućuje vodu prije lova?",
   "story": [
-   {"title": "Lov na jegulje", "text": "Ribari znaju da riba u bistroj i mirnoj vodi lako uoči opasnost. Kad se mulj podigne s dna, gubi snalaženje i lakše upada u mrežu ili ruku."},
-   {"title": "Aristofan", "text": "Grčki komediograf Aristofan u komediji Vitezovi, prikazanoj 424. pr. Kr., uspoređuje atenskog političara Kleona s lovcima na jegulje: u mirnoj vodi ne ulove ništa, a kad uzmute mulj, ulov je dobar."},
-   {"title": "Politička slika", "text": "Aristofanova poruka bila je jasna: neki političari žive od nemira u gradu. Slika je preživjela stoljeća i ušla u mnoge europske jezike."}
+   {
+    "title": "Lov na jegulje",
+    "text": "Ribari znaju da riba u bistroj i mirnoj vodi lako uoči opasnost. Kad se mulj podigne s dna, gubi snalaženje i lakše upada u mrežu ili ruku."
+   },
+   {
+    "title": "Aristofan",
+    "text": "Grčki komediograf Aristofan u komediji Vitezovi, prikazanoj 424. pr. Kr., uspoređuje atenskog političara Kleona s lovcima na jegulje: u mirnoj vodi ne ulove ništa, a kad uzmute mulj, ulov je dobar."
+   },
+   {
+    "title": "Politička slika",
+    "text": "Aristofanova poruka bila je jasna: neki političari žive od nemira u gradu. Slika je preživjela stoljeća i ušla u mnoge europske jezike."
+   }
   ],
   "today": "U mutnom love špekulanti u krizi, posrednici u neredu i svi kojima kaos ide u korist.",
-  "examples": ["U ratnoj zbrci mnogi su lovili u mutnom.", "Pazi se onih koji vole loviti u mutnom."],
-  "quiz": {"question": "S kojim lovcima Aristofan uspoređuje političara Kleona?",
-           "choices": ["S lovcima na jegulje", "S lovcima na tune", "S lovcima na spužve"],
-           "answer": 0}
+  "examples": [
+   "U ratnoj zbrci mnogi su lovili u mutnom.",
+   "Pazi se onih koji vole loviti u mutnom."
+  ],
+  "quiz": {
+   "question": "S kojim lovcima Aristofan uspoređuje političara Kleona?",
+   "choices": [
+    "S lovcima na jegulje",
+    "S lovcima na tune",
+    "S lovcima na spužve"
+   ],
+   "answer": 0
+  }
  },
  {
   "id": "hr-kruh-sa-sedam-kora",
@@ -407,15 +785,33 @@
   "era": "Pučki izraz",
   "hook": "Kakav je to kruh koji ima sedam kora?",
   "story": [
-   {"title": "Kora i sredina", "text": "Svjež kruh ima jednu koru i meku sredinu. Kora je tvrda, a sredina je ono što hrani i veseli."},
-   {"title": "Sedam puta tvrđe", "text": "Kruh sa sedam kora sav je od kore: tvrd, suh i težak za žvakanje. Broj sedam u pučkom govoru često znači puno, više nego što se može podnijeti."},
-   {"title": "Tuđi kruh", "text": "Izraz se najčešće rabi za život u tuđini ili u službi kod drugih. Kruh se ondje zarađuje, ali gorko i s mukom."}
+   {
+    "title": "Kora i sredina",
+    "text": "Svjež kruh ima jednu koru i meku sredinu. Kora je tvrda, a sredina je ono što hrani i veseli."
+   },
+   {
+    "title": "Sedam puta tvrđe",
+    "text": "Kruh sa sedam kora sav je od kore: tvrd, suh i težak za žvakanje. Broj sedam u pučkom govoru često znači puno, više nego što se može podnijeti."
+   },
+   {
+    "title": "Tuđi kruh",
+    "text": "Izraz se najčešće rabi za život u tuđini ili u službi kod drugih. Kruh se ondje zarađuje, ali gorko i s mukom."
+   }
   ],
   "today": "Kruh sa sedam kora jedu radnici na teškim poslovima, iseljenici i svi koji svaku kunu zarađuju znojem.",
-  "examples": ["Dvadeset godina jeo je kruh sa sedam kora po gradilištima.", "Tko nije jeo kruh sa sedam kora, ne zna cijeniti dom."],
-  "quiz": {"question": "Što u pučkom govoru često znači broj sedam?",
-           "choices": ["Sreću", "Mnogo, više od podnošljivoga", "Tajnu"],
-           "answer": 1}
+  "examples": [
+   "Dvadeset godina jeo je kruh sa sedam kora po gradilištima.",
+   "Tko nije jeo kruh sa sedam kora, ne zna cijeniti dom."
+  ],
+  "quiz": {
+   "question": "Što u pučkom govoru često znači broj sedam?",
+   "choices": [
+    "Sreću",
+    "Mnogo, više od podnošljivoga",
+    "Tajnu"
+   ],
+   "answer": 1
+  }
  },
  {
   "id": "hr-damoklov-mac",
@@ -426,15 +822,33 @@
   "era": "4. stoljeće pr. Kr.",
   "hook": "Zašto se Damoklo nije mogao radovati gozbi?",
   "story": [
-   {"title": "Laskavac", "text": "Rimski govornik Ciceron pripovijeda da je Damoklo, dvoranin sirakuškog tiranina Dionizija, hvalio vladarevu sreću, bogatstvo i moć."},
-   {"title": "Gozba pod mačem", "text": "Dionizije mu je ponudio da jedan dan bude na njegovu mjestu. Damoklo je sjeo na raskošan ležaj, a iznad njegove glave visio je mač o jednoj konjskoj dlaci."},
-   {"title": "Pouka", "text": "Damoklo više nije mogao uživati ni u jelu ni u ljepoti, pa je zamolio da ga puste. Tiranin mu je tako pokazao kako izgleda sreća onoga tko vlada strahom."}
+   {
+    "title": "Laskavac",
+    "text": "Rimski govornik Ciceron pripovijeda da je Damoklo, dvoranin sirakuškog tiranina Dionizija, hvalio vladarevu sreću, bogatstvo i moć."
+   },
+   {
+    "title": "Gozba pod mačem",
+    "text": "Dionizije mu je ponudio da jedan dan bude na njegovu mjestu. Damoklo je sjeo na raskošan ležaj, a iznad njegove glave visio je mač o jednoj konjskoj dlaci."
+   },
+   {
+    "title": "Pouka",
+    "text": "Damoklo više nije mogao uživati ni u jelu ni u ljepoti, pa je zamolio da ga puste. Tiranin mu je tako pokazao kako izgleda sreća onoga tko vlada strahom."
+   }
   ],
   "today": "Damoklov mač danas su prijeteći otkazi, neplaćeni dugovi ili presuda koja tek treba pasti.",
-  "examples": ["Nad tvrtkom visi Damoklov mač stečaja.", "Ispitni rok visi mi nad glavom kao Damoklov mač."],
-  "quiz": {"question": "O čemu je visio mač nad Damoklovom glavom?",
-           "choices": ["O lancu", "O konopu", "O konjskoj dlaci"],
-           "answer": 2}
+  "examples": [
+   "Nad tvrtkom visi Damoklov mač stečaja.",
+   "Ispitni rok visi mi nad glavom kao Damoklov mač."
+  ],
+  "quiz": {
+   "question": "O čemu je visio mač nad Damoklovom glavom?",
+   "choices": [
+    "O lancu",
+    "O konopu",
+    "O konjskoj dlaci"
+   ],
+   "answer": 2
+  }
  },
  {
   "id": "hr-judin-poljubac",
@@ -445,14 +859,1220 @@
   "era": "1. stoljeće",
   "hook": "Kako je poljubac postao znak izdaje?",
   "story": [
-   {"title": "Trideset srebrnjaka", "text": "Prema Matejevu evanđelju, Juda Iskariotski, jedan od dvanaestorice, pristao je glavarima svećeničkim predati Isusa za trideset srebrnjaka."},
-   {"title": "Dogovoreni znak", "text": "U Getsemanskom vrtu stražarima je dao znak: koga poljubim, taj je, njega uhvatite. Prišao je Isusu, pozdravio ga i poljubio."},
-   {"title": "Pitanje", "text": "Lukino evanđelje bilježi Isusovo pitanje: „Juda, poljupcem predaješ Sina Čovječjega?“ Od tada je Judin poljubac slika najpodmuklije izdaje."}
+   {
+    "title": "Trideset srebrnjaka",
+    "text": "Prema Matejevu evanđelju, Juda Iskariotski, jedan od dvanaestorice, pristao je glavarima svećeničkim predati Isusa za trideset srebrnjaka."
+   },
+   {
+    "title": "Dogovoreni znak",
+    "text": "U Getsemanskom vrtu stražarima je dao znak: koga poljubim, taj je, njega uhvatite. Prišao je Isusu, pozdravio ga i poljubio."
+   },
+   {
+    "title": "Pitanje",
+    "text": "Lukino evanđelje bilježi Isusovo pitanje: „Juda, poljupcem predaješ Sina Čovječjega?“ Od tada je Judin poljubac slika najpodmuklije izdaje."
+   }
   ],
   "today": "Judin poljubac danas je lažna podrška kolege, prijateljska gesta prije udarca u leđa ili srdačna čestitka suparnika.",
-  "examples": ["Njegova javna pohvala bila je Judin poljubac.", "Zagrlio me pred svima, a onda me prijavio; pravi Judin poljubac."],
-  "quiz": {"question": "Za koliko je srebrnjaka Juda izdao Isusa?",
-           "choices": ["Za trideset", "Za deset", "Za sto"],
-           "answer": 0}
+  "examples": [
+   "Njegova javna pohvala bila je Judin poljubac.",
+   "Zagrlio me pred svima, a onda me prijavio; pravi Judin poljubac."
+  ],
+  "quiz": {
+   "question": "Za koliko je srebrnjaka Juda izdao Isusa?",
+   "choices": [
+    "Za trideset",
+    "Za deset",
+    "Za sto"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-praviti-od-muhe-slona",
+  "expression": "Praviti od muhe slona",
+  "meaning": "Pretjerivati, od sitnice praviti veliku stvar.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Kako od muhe nastaje slon?",
+  "story": [
+   {
+    "title": "Star obraz",
+    "text": "Već je grčki pisac Lukijan u šaljivoj pohvali muhi napisao da od muhe pravi slona."
+   },
+   {
+    "title": "Po Europi",
+    "text": "Sličan izraz znaju Nijemci i Rusi, a Česi od komarca prave devu."
+   }
+  ],
+  "today": "Kažemo onome tko bez razloga dramatizira.",
+  "examples": [
+   "Ne pravi od muhe slona, samo je ogrebotina.",
+   "Mediji su opet od muhe napravili slona."
+  ],
+  "quiz": {
+   "question": "Koji je antički pisac hvalio muhu?",
+   "choices": [
+    "Lukijan",
+    "Homer",
+    "Ciceron"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-ubiti-dvije-muhe-jednim-udarcem",
+  "expression": "Ubiti dvije muhe jednim udarcem",
+  "meaning": "Jednim potezom riješiti dvije stvari.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodna mudrost",
+  "hook": "Kako ubiti dvije muhe odjednom?",
+  "story": [
+   {
+    "title": "Spretan udarac",
+    "text": "Tko jednim zamahom ubije dvije muhe, štedi trud."
+   },
+   {
+    "title": "Drugdje",
+    "text": "Englezi jednim kamenom ubijaju dvije ptice, Nijemci dvije muhe jednim pljeskom."
+   }
+  ],
+  "today": "Kažemo o spretnom rješenju dvaju zadataka odjednom.",
+  "examples": [
+   "Idem u dućan i posjetit ću baku, dvije muhe jednim udarcem.",
+   "Sastankom smo ubili dvije muhe jednim udarcem."
+  ],
+  "quiz": {
+   "question": "Što Englezi ubijaju jednim kamenom?",
+   "choices": [
+    "Dvije ptice",
+    "Dvije muhe",
+    "Dva miša"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-ici-u-canossu",
+  "expression": "Ići u Canossu",
+  "meaning": "Ponizno moliti za oprost.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077.",
+  "hook": "Što se dogodilo u Canossi?",
+  "story": [
+   {
+    "title": "Kralj u snijegu",
+    "text": "U siječnju 1077. kralj Henrik IV. došao je u utvrdu Canossu moliti papu Grgura VII. da ukine izopćenje. Prema kronikama tri je dana čekao pred vratima kao pokajnik."
+   },
+   {
+    "title": "Bismarck",
+    "text": "Godine 1872. Bismarck je izjavio: »U Canossu nećemo ići.« Otada je odlazak u Canossu simbol poniženja."
+   }
+  ],
+  "today": "Kažemo o ponižavajućem priznanju pogreške.",
+  "examples": [
+   "Ministar je morao ići u Canossu i ispričati se.",
+   "Neću k njemu ići u Canossu."
+  ],
+  "quiz": {
+   "question": "Koga je molio Henrik IV.?",
+   "choices": [
+    "Papu",
+    "Cara",
+    "Dužda"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-biti-na-sedmom-nebu",
+  "expression": "Biti na sedmom nebu",
+  "meaning": "Biti neizmjerno sretan.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vjerska predaja",
+  "hook": "Zašto baš sedmo nebo?",
+  "story": [
+   {
+    "title": "Nebeske sfere",
+    "text": "Židovska i islamska predaja poznaju sedam nebesa. Najviše je najbliže Bogu."
+   },
+   {
+    "title": "Vrh sreće",
+    "text": "Tko je na sedmom nebu, sretniji ne može biti. Englezi su na devetom oblaku."
+   }
+  ],
+  "today": "Kažemo o zaljubljenima i sretnima.",
+  "examples": [
+   "Otkad su zaručeni, na sedmom je nebu.",
+   "Nakon pobjede bio je na sedmom nebu."
+  ],
+  "quiz": {
+   "question": "Koliko nebesa poznaju židovska i islamska predaja?",
+   "choices": [
+    "Tri",
+    "Sedam",
+    "Deset"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-vuk-u-janjecoj-kozi",
+  "expression": "Vuk u janjećoj koži",
+  "meaning": "Zao čovjek koji se pravi nevin.",
+  "level": 1,
+  "theme": "church",
+  "era": "Biblija",
+  "hook": "Tko se krije u ovčjoj koži?",
+  "story": [
+   {
+    "title": "Govor na gori",
+    "text": "Isus u Matejevu evanđelju upozorava na lažne proroke koji dolaze u ovčjem runu, a iznutra su grabežljivi vukovi."
+   },
+   {
+    "title": "Pastirska slika",
+    "text": "Pastiri su dobro poznavali vuka. Najopasniji je onaj kojeg ne primijetiš."
+   }
+  ],
+  "today": "Kažemo o licemjeru zlih namjera.",
+  "examples": [
+   "Ljubazni savjetnik bio je vuk u janjećoj koži.",
+   "Čuvaj se vukova u janjećoj koži."
+  ],
+  "quiz": {
+   "question": "Na koga je Isus upozoravao?",
+   "choices": [
+    "Na lažne proroke",
+    "Na carinike",
+    "Na vojnike"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-darovanom-konju-se-ne-gleda-u-zube",
+  "expression": "Darovanom konju se ne gleda u zube",
+  "meaning": "Dar se ne kritizira.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kasna antika",
+  "hook": "Zašto se konju gleda u zube?",
+  "story": [
+   {
+    "title": "Starost konja",
+    "text": "Po zubima se određuje starost konja. Kupac ih je zato uvijek pregledavao."
+   },
+   {
+    "title": "Sveti Jeronim",
+    "text": "Poslovicu je već u 4. stoljeću zapisao sveti Jeronim, rođen na granici Dalmacije i Panonije."
+   }
+  ],
+  "today": "Kažemo kad netko kritizira dar.",
+  "examples": [
+   "Mobitel je star, ali darovanom konju se ne gleda u zube.",
+   "Ne gunđaj, darovanom konju se ne gleda u zube."
+  ],
+  "quiz": {
+   "question": "Što se određuje po konjskim zubima?",
+   "choices": [
+    "Brzina",
+    "Starost",
+    "Boja"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-trojanski-konj",
+  "expression": "Trojanski konj",
+  "meaning": "Opasnost skrivena u nevinom daru.",
+  "level": 1,
+  "theme": "war",
+  "era": "Grčki mitovi",
+  "hook": "Što je bilo u drvenom konju?",
+  "story": [
+   {
+    "title": "Odisejevo lukavstvo",
+    "text": "Nakon deset godina opsade Troje Grci su pred vratima ostavili golemog drvenog konja i pretvarali se da odlaze."
+   },
+   {
+    "title": "Pad grada",
+    "text": "Trojanci su konja uvukli u grad. Noću su iz njega izašli vojnici i otvorili vrata."
+   }
+  ],
+  "today": "Kažemo o izdajničkom daru ili skrivenom napadaču.",
+  "examples": [
+   "Ta aplikacija bila je trojanski konj.",
+   "Novi partner pokazao se kao trojanski konj."
+  ],
+  "quiz": {
+   "question": "Tko je smislio lukavstvo s konjem?",
+   "choices": [
+    "Ahilej",
+    "Odisej",
+    "Hektor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-tiha-voda-brege-dere",
+  "expression": "Tiha voda brege dere",
+  "meaning": "Tihi ljudi znaju iznenaditi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodna mudrost",
+  "hook": "Zašto je tiha voda opasna?",
+  "story": [
+   {
+    "title": "Potkopane obale",
+    "text": "Spor tok izgleda bezazleno, ali godinama potkopava obale dok se ne uruše."
+   },
+   {
+    "title": "Čuvaj se tihih",
+    "text": "Poslovica upozorava da ne podcjenjujemo neupadljive ljude."
+   }
+  ],
+  "today": "Kažemo o tihoj osobi koja je neočekivano iznenadila.",
+  "examples": [
+   "Najtiša u razredu pobijedila je na natjecanju. Tiha voda brege dere.",
+   "Pazi na njega, tiha voda brege dere."
+  ],
+  "quiz": {
+   "question": "Što radi tiha voda?",
+   "choices": [
+    "Dere brege",
+    "Gasi vatru",
+    "Smrzava se"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-traziti-iglu-u-plastu-sijena",
+  "expression": "Tražiti iglu u plastu sijena",
+  "meaning": "Tražiti nešto gotovo nenađivo.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Selo",
+  "hook": "Hoćeš li naći iglu u sijenu?",
+  "story": [
+   {
+    "title": "Na livadi",
+    "text": "Plast sijena golem je, a igla tanka kao vlat. Tko je izgubi, gotovo je ne nađe."
+   },
+   {
+    "title": "Europska slika",
+    "text": "Istu izreku poznaju Englezi, Nijemci i Francuzi."
+   }
+  ],
+  "today": "Kažemo o beznadnoj potrazi.",
+  "examples": [
+   "Naći tu datoteku kao da tražiš iglu u plastu sijena.",
+   "Parking u centru? Igla u plastu sijena."
+  ],
+  "quiz": {
+   "question": "Zašto se igla u sijenu teško nađe?",
+   "choices": [
+    "Teška je",
+    "Stapa se s vlatima",
+    "Pod zemljom je"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-bijela-vrana",
+  "expression": "Bijela vrana",
+  "meaning": "Vrlo rijetka, iznimna osoba.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antički Rim",
+  "hook": "Postoje li bijele vrane?",
+  "story": [
+   {
+    "title": "Rijetkost",
+    "text": "Vrane su crne, bijela se pojavi samo iznimno. Rimski satiričar Juvenal pisao je o nečemu rjeđem od bijele vrane."
+   },
+   {
+    "title": "Iznimka",
+    "text": "Danas tako zovemo osobu koja se upadljivo razlikuje od drugih."
+   }
+  ],
+  "today": "Kažemo o iznimnom pojedincu.",
+  "examples": [
+   "Pošten političar je bijela vrana.",
+   "U obitelji je bio bijela vrana, jedini je studirao."
+  ],
+  "quiz": {
+   "question": "Koji je rimski pisac pisao o bijeloj vrani?",
+   "choices": [
+    "Juvenal",
+    "Vergilije",
+    "Ovidije"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-kuj-zeljezo-dok-je-vruce",
+  "expression": "Kuj željezo dok je vruće",
+  "meaning": "Iskoristi priliku dok traje.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Obrt",
+  "hook": "Zašto se kovač žuri?",
+  "story": [
+   {
+    "title": "U kovačnici",
+    "text": "Željezo se može kovati samo usijano. Kad se ohladi, čekić ništa ne može."
+   },
+   {
+    "title": "Savjet za sve",
+    "text": "Izreku znaju gotovo svi europski jezici. Upozorava na oklijevanje."
+   }
+  ],
+  "today": "Savjetujemo tako da netko ne propusti priliku.",
+  "examples": [
+   "Šef je dobre volje, kuj željezo dok je vruće.",
+   "Nakon pobjede kovali su željezo dok je bilo vruće."
+  ],
+  "quiz": {
+   "question": "Kada se kuje željezo?",
+   "choices": [
+    "Kad je hladno",
+    "Kad je usijano",
+    "Kad je mokro"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-tko-drugome-jamu-kopa-sam-u-nju-pada",
+  "expression": "Tko drugome jamu kopa, sam u nju pada",
+  "meaning": "Tko sprema zlo drugima, sam ga osjeti.",
+  "level": 1,
+  "theme": "church",
+  "era": "Biblija",
+  "hook": "Tko padne u iskopanu jamu?",
+  "story": [
+   {
+    "title": "Knjiga mudrih izreka",
+    "text": "Biblija u Knjizi mudrih izreka kaže da tko kopa jamu, u nju pada."
+   },
+   {
+    "title": "Slavenska mudrost",
+    "text": "Poslovica je udomaćena u svim slavenskim jezicima."
+   }
+  ],
+  "today": "Kažemo kad se spletka okrene protiv autora.",
+  "examples": [
+   "Htio je ocrniti kolegu, a otpustili su njega.",
+   "Ne kuj spletke, tko drugome jamu kopa, sam u nju pada."
+  ],
+  "quiz": {
+   "question": "Iz koje knjige potječe poslovica?",
+   "choices": [
+    "Iz Biblije",
+    "Iz Ezopa",
+    "Iz Judite"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-zlatna-sredina",
+  "expression": "Zlatna sredina",
+  "meaning": "Razuman kompromis između krajnosti.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antika",
+  "hook": "Zašto je sredina zlatna?",
+  "story": [
+   {
+    "title": "Horacije",
+    "text": "Rimski pjesnik Horacije opisao je aurea mediocritas, zlatnu sredinu: razuman čovjek izbjegava krajnosti."
+   },
+   {
+    "title": "Aristotel",
+    "text": "Već je Aristotel učio da je vrlina između dviju mana, hrabrost primjerice između kukavičluka i drskosti."
+   }
+  ],
+  "today": "Kažemo kad tražimo kompromis.",
+  "examples": [
+   "Ni zabrana ni sloboda, izaberimo zlatnu sredinu.",
+   "Zlatna sredina često je najmudrija."
+  ],
+  "quiz": {
+   "question": "Tko je opisao aurea mediocritas?",
+   "choices": [
+    "Horacije",
+    "Seneka",
+    "Cezar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-egipatska-tama",
+  "expression": "Egipatska tama",
+  "meaning": "Potpuna, gusta tama.",
+  "level": 2,
+  "theme": "church",
+  "era": "Biblija",
+  "hook": "Zašto baš Egipat?",
+  "story": [
+   {
+    "title": "Deveto zlo",
+    "text": "Knjiga Izlaska opisuje deset zala koja je Bog poslao na Egipat. Deveto je bila tama tako gusta da se mogla opipati, a trajala je tri dana."
+   },
+   {
+    "title": "U svakodnevni govor",
+    "text": "Biblijska nevolja postala je uobičajen izraz za potpunu tamu."
+   }
+  ],
+  "today": "Kažemo o tami u kojoj se ne vidi ni korak.",
+  "examples": [
+   "Nestalo je struje i u kući je bila egipatska tama.",
+   "U podrumu je egipatska tama."
+  ],
+  "quiz": {
+   "question": "Koje je zlo po redu bila tama?",
+   "choices": [
+    "Prvo",
+    "Deveto",
+    "Deseto"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-kad-macke-nema-misevi-kolo-vode",
+  "expression": "Kad mačke nema, miševi kolo vode",
+  "meaning": "Kad nema nadzora, svatko radi što hoće.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Narodna mudrost",
+  "hook": "Zašto miševi plešu kolo?",
+  "story": [
+   {
+    "title": "Smočnica",
+    "text": "Mačka je čuvala smočnicu. Kad bi otišla, miševi bi izašli i gostili se."
+   },
+   {
+    "title": "Hrvatsko kolo",
+    "text": "Hrvatska inačica ima posebnu sliku: miševi ne samo da plešu, nego vode kolo, kao na seoskoj zabavi."
+   }
+  ],
+  "today": "Kažemo kad se ljudi bez nadzora razmašu.",
+  "examples": [
+   "Učiteljica je izašla i razred je podivljao. Kad mačke nema, miševi kolo vode.",
+   "Šef je na godišnjem, miševi kolo vode."
+  ],
+  "quiz": {
+   "question": "Što miševi vode u hrvatskoj inačici?",
+   "choices": [
+    "Kolo",
+    "Rat",
+    "Brod"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-doliti-ulje-na-vatru",
+  "expression": "Doliti ulje na vatru",
+  "meaning": "Još pogoršati svađu ili stanje.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Antički Rim",
+  "hook": "Što ulje čini vatri?",
+  "story": [
+   {
+    "title": "Plamen",
+    "text": "Ulje gori snažno. Tko ga dolije na vatru, plamen odmah bukne."
+   },
+   {
+    "title": "Horacije",
+    "text": "Već je Horacije pisao o dolijevanju ulja na vatru."
+   }
+  ],
+  "today": "Kažemo o nekome tko svađu još više raspiri.",
+  "examples": [
+   "Ne dolijevaj ulje na vatru, već je ljut.",
+   "Njegov komentar samo je dolio ulje na vatru."
+  ],
+  "quiz": {
+   "question": "Što ulje čini vatri?",
+   "choices": [
+    "Gasi je",
+    "Raspiruje je",
+    "Boji je"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-bolje-vrabac-u-ruci-nego-golub-na-grani",
+  "expression": "Bolje vrabac u ruci nego golub na grani",
+  "meaning": "Malo sigurno bolje je od velikog nesigurnog.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodna mudrost",
+  "hook": "Zašto vrabac pobjeđuje goluba?",
+  "story": [
+   {
+    "title": "Sigurnost",
+    "text": "Golub je veći, ali sjedi na grani i može odletjeti. Vrapca već držiš."
+   },
+   {
+    "title": "Europske inačice",
+    "text": "Englezi govore o ptici u ruci i dvjema u grmu."
+   }
+  ],
+  "today": "Savjetujemo da netko ne riskira sigurno.",
+  "examples": [
+   "Prihvati posao, bolje vrabac u ruci nego golub na grani.",
+   "Prodaj sad, bolje vrabac u ruci."
+  ],
+  "quiz": {
+   "question": "Gdje sjedi golub?",
+   "choices": [
+    "Na grani",
+    "U ruci",
+    "U kavezu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-prijeci-rubikon",
+  "expression": "Prijeći Rubikon",
+  "meaning": "Donijeti neopozivu odluku.",
+  "level": 2,
+  "theme": "war",
+  "era": "49. pr. Kr.",
+  "hook": "Što je bio Rubikon?",
+  "story": [
+   {
+    "title": "Mala rijeka",
+    "text": "Rubikon je bila rječica na granici Cezarove provincije. Vojskovođa je nije smio prijeći s vojskom."
+   },
+   {
+    "title": "Kocka je bačena",
+    "text": "U siječnju 49. pr. Kr. Cezar ju je prešao i započeo građanski rat. Prema Svetoniju rekao je: »Kocka je bačena.«"
+   }
+  ],
+  "today": "Kažemo o odluci nakon koje nema povratka.",
+  "examples": [
+   "Otkazom je prešla Rubikon.",
+   "Nakon tog govora Rubikon je prijeđen."
+  ],
+  "quiz": {
+   "question": "Tko je prešao Rubikon?",
+   "choices": [
+    "Hanibal",
+    "Julije Cezar",
+    "Neron"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-pirova-pobjeda",
+  "expression": "Pirova pobjeda",
+  "meaning": "Pobjeda plaćena tolikim gubicima da je jednaka porazu.",
+  "level": 2,
+  "theme": "war",
+  "era": "279. pr. Kr.",
+  "hook": "Tko je pobijedio, a ipak izgubio?",
+  "story": [
+   {
+    "title": "Kralj Epira",
+    "text": "Kralj Pir porazio je Rimljane kod Herakleje i Askula, ali je izgubio najbolje vojnike."
+   },
+   {
+    "title": "Još jedna takva",
+    "text": "Plutarh mu pripisuje rečenicu: »Još jedna takva pobjeda i propali smo.«"
+   }
+  ],
+  "today": "Kažemo o pobjedi koja je stajala više nego što je donijela.",
+  "examples": [
+   "Dobio je spor, ali je više platio odvjetnicima. Pirova pobjeda.",
+   "Za stranku je to bila Pirova pobjeda."
+  ],
+  "quiz": {
+   "question": "Tko je bio Pir?",
+   "choices": [
+    "Kralj Epira",
+    "Rimski car",
+    "Grčki pjesnik"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-ide-kao-po-loju",
+  "expression": "Ide kao po loju",
+  "meaning": "Teče glatko, bez zapreka.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Brodogradnja",
+  "hook": "Što ima loj s uspjehom?",
+  "story": [
+   {
+    "title": "Porinuće",
+    "text": "Pri porinuću broda kliznice su se mazale lojem da brod glatko sklizne u more. Po jednom tumačenju izraz potječe odande."
+   },
+   {
+    "title": "Masno i glatko",
+    "text": "Bilo kako bilo, sve što je namazano lojem klizi bez otpora. Tako ide i dobro obavljen posao."
+   }
+  ],
+  "today": "Kažemo kad sve teče glatko.",
+  "examples": [
+   "Ispit je išao kao po loju.",
+   "Selidba je išla kao po loju."
+  ],
+  "quiz": {
+   "question": "Čime su se mazale kliznice pri porinuću?",
+   "choices": [
+    "Uljem od maslina",
+    "Lojem",
+    "Medom"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-biti-u-istom-camcu",
+  "expression": "Biti u istom čamcu",
+  "meaning": "Dijeliti istu sudbinu ili nevolju.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Pomorski govor",
+  "hook": "Zašto čamac?",
+  "story": [
+   {
+    "title": "Na moru",
+    "text": "U malom čamcu na otvorenom moru svi dijele istu sudbinu. Ako tone, tonu svi."
+   },
+   {
+    "title": "Zajednička nevolja",
+    "text": "Zato izraz kaže da moramo surađivati: ako se svađamo, nitko ne stiže do obale."
+   }
+  ],
+  "today": "Kažemo kad smo svi u istoj nevolji.",
+  "examples": [
+   "Ne svađajte se, svi smo u istom čamcu.",
+   "Krizom su svi poduzetnici u istom čamcu."
+  ],
+  "quiz": {
+   "question": "Što izraz poručuje?",
+   "choices": [
+    "Svatko za sebe",
+    "Svi dijelimo istu sudbinu",
+    "More je opasno"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-pasti-u-vodu",
+  "expression": "Pasti u vodu",
+  "meaning": "Propasti, ne ostvariti se.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodni govor",
+  "hook": "Što padne u vodu?",
+  "story": [
+   {
+    "title": "Izgubljeno",
+    "text": "Što padne u rijeku ili bunar, izgubljeno je. Ne možeš više posegnuti za tim."
+   },
+   {
+    "title": "Planovi",
+    "text": "Tako je s propalim planovima: izleti, poslovi i obećanja padnu u vodu."
+   }
+  ],
+  "today": "Kažemo o planu koji se nije ostvario.",
+  "examples": [
+   "Zbog kiše izlet je pao u vodu.",
+   "Dogovor je pao u vodu."
+  ],
+  "quiz": {
+   "question": "Što znači da je plan pao u vodu?",
+   "choices": [
+    "Uspio je",
+    "Propao je",
+    "Odgođen je"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-staviti-ruku-u-vatru-za-nekoga",
+  "expression": "Staviti ruku u vatru za nekoga",
+  "meaning": "Potpuno jamčiti za nekoga.",
+  "level": 2,
+  "theme": "court",
+  "era": "Srednji vijek",
+  "hook": "Zašto bi tko stavio ruku u vatru?",
+  "story": [
+   {
+    "title": "Božji sud",
+    "text": "U srednjovjekovnom pravu nevinost se ponekad dokazivala vatrom: optuženi je morao uhvatiti usijano željezo ili posegnuti u vatru."
+   },
+   {
+    "title": "Prisega",
+    "text": "Tko je spreman staviti ruku u vatru za drugoga, jamči njegovim poštenjem vlastitim tijelom."
+   }
+  ],
+  "today": "Kažemo kad potpuno jamčimo za nekoga.",
+  "examples": [
+   "Za brata stavljam ruku u vatru.",
+   "Za njegova obećanja ne bih stavio ruku u vatru."
+  ],
+  "quiz": {
+   "question": "Čime se u srednjem vijeku dokazivala nevinost?",
+   "choices": [
+    "Vatrom",
+    "Kockama",
+    "Pjesmom"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-nije-zlato-sve-sto-sja",
+  "expression": "Nije zlato sve što sja",
+  "meaning": "Lijep izgled ne jamči vrijednost.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Srednji vijek",
+  "hook": "Što sja, a nije zlato?",
+  "story": [
+   {
+    "title": "Zlatarski oprez",
+    "text": "Mjed i pirit sjaje se kao zlato. Trgovci su morali provjeriti kovinu prije plaćanja."
+   },
+   {
+    "title": "Shakespeare",
+    "text": "Misao je stara, a u engleskom ju je proslavio Shakespeare u Mletačkom trgovcu: »All that glisters is not gold.«"
+   }
+  ],
+  "today": "Upozoravamo na varljiv izgled.",
+  "examples": [
+   "Ponuda je primamljiva, ali nije zlato sve što sja.",
+   "Slava nije sve, nije zlato sve što sja."
+  ],
+  "quiz": {
+   "question": "U kojoj se Shakespeareovoj drami javlja ta misao?",
+   "choices": [
+    "Hamlet",
+    "Mletački trgovac",
+    "Macbeth"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-babilonska-zbrka",
+  "expression": "Babilonska zbrka",
+  "meaning": "Velika zbrka, osobito jezika.",
+  "level": 2,
+  "theme": "church",
+  "era": "Biblija",
+  "hook": "Što se dogodilo u Babilonu?",
+  "story": [
+   {
+    "title": "Kula do neba",
+    "text": "Prema Knjizi Postanka ljudi su gradili kulu do neba. Bog im je pomiješao jezike pa se više nisu razumjeli."
+   },
+   {
+    "title": "Zbrka",
+    "text": "Gradnja je propala. Otada babilonska zbrka znači nered i nesporazum."
+   }
+  ],
+  "today": "Kažemo o zbrci u kojoj se nitko ne razumije.",
+  "examples": [
+   "Na sastanku je vladala babilonska zbrka.",
+   "Na aerodromu je bila babilonska zbrka."
+  ],
+  "quiz": {
+   "question": "Što je Bog pomiješao graditeljima?",
+   "choices": [
+    "Cigle",
+    "Jezike",
+    "Nacrte"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-imati-duge-prste",
+  "expression": "Imati duge prste",
+  "meaning": "Krasti.",
+  "level": 1,
+  "theme": "court",
+  "era": "Narodni govor",
+  "hook": "Zašto baš dugi prsti?",
+  "story": [
+   {
+    "title": "Lopovska ruka",
+    "text": "Dugi prsti dosegnu ono što nije njihovo: tuđu torbu, tuđi džep, tuđu blagajnu."
+   },
+   {
+    "title": "Opća slika",
+    "text": "Slično govore Nijemci i Poljaci."
+   }
+  ],
+  "today": "Kažemo o lopovu ili nepoštenu čovjeku.",
+  "examples": [
+   "Pazi na novčanik, ima duge prste.",
+   "Blagajnik je imao duge prste."
+  ],
+  "quiz": {
+   "question": "Što znači imati duge prste?",
+   "choices": [
+    "Svirati klavir",
+    "Krasti",
+    "Biti visok"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-sjediti-kao-na-iglama",
+  "expression": "Sjediti kao na iglama",
+  "meaning": "Biti nemiran, nestrpljivo čekati.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodni govor",
+  "hook": "Tko bi sjedio na iglama?",
+  "story": [
+   {
+    "title": "Bodljikavo",
+    "text": "Na iglama se ne može mirno sjediti. Čovjek se vrpolji i čeka da ustane."
+   },
+   {
+    "title": "Čekanje",
+    "text": "Tako se osjećamo pred važnu vijest."
+   }
+  ],
+  "today": "Kažemo o nestrpljivom čekanju.",
+  "examples": [
+   "Čekao je rezultate kao na iglama.",
+   "Reci već, sjedim kao na iglama!"
+  ],
+  "quiz": {
+   "question": "Što opisuje izraz?",
+   "choices": [
+    "Nestrpljenje",
+    "Lijenost",
+    "Glad"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-tko-rano-rani-dvije-srece-grabi",
+  "expression": "Tko rano rani, dvije sreće grabi",
+  "meaning": "Tko rano ustaje i radi, uspijeva.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodna mudrost",
+  "hook": "Zašto dvije sreće?",
+  "story": [
+   {
+    "title": "Ritam sela",
+    "text": "Na selu se ustajalo sa suncem. Tko je ustao ranije, stigao je više pokositi, nahraniti i zaraditi."
+   },
+   {
+    "title": "Rima",
+    "text": "Hrvatska poslovica ima lijepu igru riječi: rano rani. Englezi pak imaju pticu koja rano uhvati crva."
+   }
+  ],
+  "today": "Kažemo kad nekoga budimo ili hvalimo rano ustajanje.",
+  "examples": [
+   "Ustaj, tko rano rani, dvije sreće grabi.",
+   "Bio je prvi na tržnici: tko rano rani…"
+  ],
+  "quiz": {
+   "question": "Što po Englezima ulovi rana ptica?",
+   "choices": [
+    "Crva",
+    "Ribu",
+    "Mušicu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-bez-muke-nema-nauke",
+  "expression": "Bez muke nema nauke",
+  "meaning": "Bez truda nema znanja ni uspjeha.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Narodna mudrost",
+  "hook": "Zašto se učenje veže uz muku?",
+  "story": [
+   {
+    "title": "Šegrti",
+    "text": "Stari obrtnici učili su šegrte godinama i strogo. Zanat se nije mogao naučiti bez napora."
+   },
+   {
+    "title": "Rima",
+    "text": "Muka i nauka rimuju se, pa je poslovicu lako zapamtiti. Ponavljaju je učitelji i roditelji."
+   }
+  ],
+  "today": "Kažemo kao poticaj na trud.",
+  "examples": [
+   "Želiš svirati gitaru? Bez muke nema nauke.",
+   "Ispit je težak, ali bez muke nema nauke."
+  ],
+  "quiz": {
+   "question": "Što se rimuje u poslovici?",
+   "choices": [
+    "Muka i nauka",
+    "Rad i grad",
+    "Sol i bol"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-gdje-ima-dima-ima-i-vatre",
+  "expression": "Gdje ima dima, ima i vatre",
+  "meaning": "Glasine obično imaju neki temelj.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Narodna mudrost",
+  "hook": "Može li biti dima bez vatre?",
+  "story": [
+   {
+    "title": "Ognjište",
+    "text": "Dim iz dimnjaka uvijek znači da negdje gori. Seljaci su po dimu znali tko je kod kuće."
+   },
+   {
+    "title": "Glasine",
+    "text": "Izreka se primjenjuje na tračeve: ako svi govore, vjerojatno nešto ima."
+   }
+  ],
+  "today": "Kažemo kad glasine vjerojatno imaju temelja.",
+  "examples": [
+   "Svi pričaju o otkazima. Gdje ima dima, ima i vatre.",
+   "Nije dokazano, ali gdje ima dima…"
+  ],
+  "quiz": {
+   "question": "Što izreka kaže o glasinama?",
+   "choices": [
+    "Uvijek su laž",
+    "Obično imaju temelja",
+    "Treba ih zabraniti"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-mirno-more",
+  "expression": "Mirno more!",
+  "meaning": "Želja za sretnim putovanjem, osobito pomorcima.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Pomorska tradicija",
+  "hook": "Što se poželi pomorcu?",
+  "story": [
+   {
+    "title": "Pozdrav s obale",
+    "text": "Na Jadranu se pomorcima i ribarima tradicionalno želi mirno more. Za ljude na moru oluja je najveća opasnost."
+   },
+   {
+    "title": "I na kopnu",
+    "text": "Danas se pozdrav koristi i za umirovljenike, nove početke i oproštaje. Mirno more poželi se i onima koji nas napuštaju zauvijek."
+   }
+  ],
+  "today": "Kažemo na rastanku, kao želju za sretan put i miran život.",
+  "examples": [
+   "Kapetane, mirno more!",
+   "Sretno u mirovini i mirno more!"
+  ],
+  "quiz": {
+   "question": "Kome se tradicionalno želi mirno more?",
+   "choices": [
+    "Pomorcima",
+    "Rudarima",
+    "Pekarima"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-osjecati-se-kao-riba-u-vodi",
+  "expression": "Osjećati se kao riba u vodi",
+  "meaning": "Osjećati se potpuno ugodno i sigurno.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Narodni govor",
+  "hook": "Gdje je riba sretna?",
+  "story": [
+   {
+    "title": "U svom elementu",
+    "text": "Riba je u vodi spretna i brza, a na suhom bespomoćna."
+   },
+   {
+    "title": "Ljudi",
+    "text": "Tako i čovjek ponekad pronađe okruženje u kojem sve ide lako."
+   }
+  ],
+  "today": "Kažemo o nekome tko je u svom elementu.",
+  "examples": [
+   "Na pozornici se osjeća kao riba u vodi.",
+   "U Splitu se odmah osjećala kao riba u vodi."
+  ],
+  "quiz": {
+   "question": "Što izraz opisuje?",
+   "choices": [
+    "Strah",
+    "Ugodnost",
+    "Žeđ"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-bacati-biser-pred-svinje",
+  "expression": "Bacati biser pred svinje",
+  "meaning": "Nuditi vrijedno onima koji to ne cijene.",
+  "level": 2,
+  "theme": "church",
+  "era": "Biblija",
+  "hook": "Tko je to rekao?",
+  "story": [
+   {
+    "title": "Govor na gori",
+    "text": "Isus u Matejevu evanđelju kaže: »Ne bacajte svojih bisera pred svinje, da ih ne pogaze.«"
+   },
+   {
+    "title": "Nezahvalni",
+    "text": "Izraz danas znači trošiti dobre riječi, savjete ili darove na nekoga tko ih ne zna cijeniti."
+   }
+  ],
+  "today": "Kažemo kad je trud uzaludan zbog nezainteresiranih.",
+  "examples": [
+   "Objašnjavati mu umjetnost znači bacati biser pred svinje.",
+   "Ne bacaj biser pred svinje."
+  ],
+  "quiz": {
+   "question": "U kojem se evanđelju nalazi izreka?",
+   "choices": [
+    "Matejevu",
+    "Ivanovu",
+    "Lukinu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-gledati-kroz-prste",
+  "expression": "Gledati kroz prste",
+  "meaning": "Namjerno ne primjećivati tuđe pogreške.",
+  "level": 2,
+  "theme": "court",
+  "era": "Srednji vijek",
+  "hook": "Kako se gleda kroz prste?",
+  "story": [
+   {
+    "title": "Sudac",
+    "text": "Tko pokrije oči rukom, a ipak gleda kroz prste, vidi samo dio. Tako sudac koji štedi krivca."
+   },
+   {
+    "title": "Popustljivost",
+    "text": "Izraz poznaju i Nijemci. Znači prešutnu toleranciju prema prijestupu."
+   }
+  ],
+  "today": "Kažemo o nekome tko tolerira nešto loše.",
+  "examples": [
+   "Profesor gleda kroz prste kad prepisujemo.",
+   "Vlast gleda kroz prste divljoj gradnji."
+  ],
+  "quiz": {
+   "question": "Što znači gledati kroz prste?",
+   "choices": [
+    "Strogo kažnjavati",
+    "Tolerirati prijestup",
+    "Biti kratkovidan"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hr-navoditi-vodu-na-svoj-mlin",
+  "expression": "Navoditi vodu na svoj mlin",
+  "meaning": "Raditi u vlastitu korist.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Narodni govor",
+  "hook": "Zašto voda i mlin?",
+  "story": [
+   {
+    "title": "Vodenice",
+    "text": "Mlinari su se svađali oko vode iz potoka. Tko bi je skrenuo na svoj mlin, mljeo je dok susjed stoji."
+   },
+   {
+    "title": "Korist",
+    "text": "Danas izraz znači okretanje svake rasprave sebi u korist."
+   }
+  ],
+  "today": "Kažemo o nekome tko sve okreće u svoju korist.",
+  "examples": [
+   "U svakoj raspravi navodi vodu na svoj mlin.",
+   "Ta analiza samo navodi vodu na mlin uprave."
+  ],
+  "quiz": {
+   "question": "Oko čega su se svađali mlinari?",
+   "choices": [
+    "Oko vode",
+    "Oko brašna",
+    "Oko kruha"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-ni-luk-jeo-ni-luk-mirisao",
+  "expression": "Ni luk jeo, ni luk mirisao",
+  "meaning": "Praviti se nevin, kao da nema veze s nečim.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Narodni govor",
+  "hook": "Zašto baš luk?",
+  "story": [
+   {
+    "title": "Miris izdaje",
+    "text": "Luk se jako osjeti. Tko ga je jeo, ne može to sakriti: miris ga oda."
+   },
+   {
+    "title": "Lažna nevinost",
+    "text": "Izraz opisuje nekoga tko tvrdi da nije ni jeo ni mirisao luk, iako je sve očito."
+   }
+  ],
+  "today": "Kažemo o nekome tko glumi nevinost.",
+  "examples": [
+   "Razbio je vazu, a sad ni luk jeo, ni luk mirisao.",
+   "Pravi se da ni luk jeo, ni luk mirisao."
+  ],
+  "quiz": {
+   "question": "Što izdaje onoga tko je jeo luk?",
+   "choices": [
+    "Miris",
+    "Boja",
+    "Glas"
+   ],
+   "answer": 0
+  }
  }
 ]

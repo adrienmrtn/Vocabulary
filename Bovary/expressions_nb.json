@@ -886,5 +886,1193 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "nb-sla-to-fluer-i-en-smekk",
+  "expression": "Slå to fluer i én smekk",
+  "meaning": "Ordne to ting på én gang.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvordan treffer man to fluer samtidig?",
+  "story": [
+   {
+    "title": "Et heldig slag",
+    "text": "Den som slår i hjel to fluer med én smekk, sparer seg for bry."
+   },
+   {
+    "title": "Andre språk",
+    "text": "Engelskmenn slår to fugler med én stein, tyskere to fluer med én klapp."
+   }
+  ],
+  "today": "Vi sier det om en smart løsning på to oppgaver.",
+  "examples": [
+   "Jeg handler og besøker bestemor, to fluer i én smekk.",
+   "Med møtet slo vi to fluer i én smekk."
+  ],
+  "quiz": {
+   "question": "Hva slår engelskmenn med én stein?",
+   "choices": [
+    "To fugler",
+    "To fluer",
+    "To mus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ga-til-canossa",
+  "expression": "Gå til Canossa",
+  "meaning": "Ydmyke seg og be om tilgivelse.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Hva skjedde i Canossa?",
+  "story": [
+   {
+    "title": "Kongen i snøen",
+    "text": "I januar 1077 kom kong Henrik IV til borgen Canossa for å be pave Gregor VII oppheve bannlysningen. Ifølge krønikene sto han tre dager foran porten som botferdig."
+   },
+   {
+    "title": "Bismarck",
+    "text": "I 1872 erklærte Bismarck: «Nach Canossa gehen wir nicht.» Siden har Canossa vært et symbol på ydmykelse."
+   }
+  ],
+  "today": "Vi sier det om en ydmykende innrømmelse.",
+  "examples": [
+   "Statsråden måtte gå til Canossa og be om unnskyldning.",
+   "Jeg går ikke til Canossa for ham."
+  ],
+  "quiz": {
+   "question": "Hvem ba Henrik IV?",
+   "choices": [
+    "Paven",
+    "Keiseren",
+    "Norges konge"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-vaere-i-den-sjuende-himmel",
+  "expression": "Være i den sjuende himmel",
+  "meaning": "Være overlykkelig.",
+  "level": 1,
+  "theme": "church",
+  "era": "Religiøs tradisjon",
+  "hook": "Hvorfor akkurat den sjuende?",
+  "story": [
+   {
+    "title": "Himmelsfærer",
+    "text": "Jødisk og islamsk tradisjon kjenner sju himler. Den øverste er nærmest Gud."
+   },
+   {
+    "title": "Lykkens topp",
+    "text": "Den som er i den sjuende himmel, kan ikke bli lykkeligere. Engelskmennene er på sky nummer ni."
+   }
+  ],
+  "today": "Vi sier det om forelskede og lykkelige.",
+  "examples": [
+   "Siden de ble forlovet, har hun vært i den sjuende himmel.",
+   "Etter seieren var han i den sjuende himmel."
+  ],
+  "quiz": {
+   "question": "Hvor mange himler kjenner jødisk tradisjon?",
+   "choices": [
+    "Tre",
+    "Sju",
+    "Ti"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-en-ulv-i-fareklaer",
+  "expression": "En ulv i fåreklær",
+  "meaning": "Et ondt menneske som later som det er uskyldig.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hvem skjuler seg i saueskinnet?",
+  "story": [
+   {
+    "title": "Bergprekenen",
+    "text": "Jesus advarer i Matteusevangeliet mot falske profeter som kommer i fåreklær, men innvendig er glupske ulver."
+   },
+   {
+    "title": "Gjeterens bilde",
+    "text": "Gjetere kjente ulven godt. Den farligste er den man ikke oppdager."
+   }
+  ],
+  "today": "Vi sier det om en hykler med onde hensikter.",
+  "examples": [
+   "Den hyggelige rådgiveren var en ulv i fåreklær.",
+   "Pass deg for ulver i fåreklær."
+  ],
+  "quiz": {
+   "question": "Hvem advarte Jesus mot?",
+   "choices": [
+    "Falske profeter",
+    "Tollere",
+    "Soldater"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-man-skal-ikke-skue-given-hest-i-munnen",
+  "expression": "Man skal ikke skue given hest i munnen",
+  "meaning": "Man skal ikke kritisere en gave.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Senantikken",
+  "hook": "Hvorfor ser man en hest i munnen?",
+  "story": [
+   {
+    "title": "Hestens alder",
+    "text": "På tennene kan man se hvor gammel en hest er. Kjøperen undersøkte dem derfor alltid."
+   },
+   {
+    "title": "Hieronymus",
+    "text": "Ordtaket ble skrevet ned allerede på 300-tallet av kirkefaren Hieronymus."
+   }
+  ],
+  "today": "Vi sier det når noen klager over en gave.",
+  "examples": [
+   "Telefonen er gammel, men man skal ikke skue given hest i munnen.",
+   "Ikke klag, man skal ikke skue given hest i munnen."
+  ],
+  "quiz": {
+   "question": "Hva kan man se på en hests tenner?",
+   "choices": [
+    "Fargen",
+    "Alderen",
+    "Farten"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-trojansk-hest",
+  "expression": "Trojansk hest",
+  "meaning": "En fare skjult i en uskyldig gave.",
+  "level": 1,
+  "theme": "war",
+  "era": "Greske myter",
+  "hook": "Hva var inni trehesten?",
+  "story": [
+   {
+    "title": "Odyssevs' list",
+    "text": "Etter ti års beleiring av Troja etterlot grekerne en kjempemessig trehest foran portene og lot som de seilte bort."
+   },
+   {
+    "title": "Byens fall",
+    "text": "Trojanerne trakk hesten inn. Om natten krøp soldater ut og åpnet portene."
+   }
+  ],
+  "today": "Vi sier det om en forrædersk gave eller skjult angriper.",
+  "examples": [
+   "Appen var en trojansk hest.",
+   "Den nye partneren viste seg å være en trojansk hest."
+  ],
+  "quiz": {
+   "question": "Hvem fant på listen med hesten?",
+   "choices": [
+    "Akilles",
+    "Odyssevs",
+    "Hektor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-det-gar-pa-skinner",
+  "expression": "Det går på skinner",
+  "meaning": "Alt går glatt.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Jernbanen",
+  "hook": "Hvorfor skinner?",
+  "story": [
+   {
+    "title": "Toget",
+    "text": "Et tog på skinner kan ikke kjøre seg vill. Det glir trygt fremover uten humper."
+   },
+   {
+    "title": "Moderne bilde",
+    "text": "Uttrykket kom med jernbanen på 1800-tallet. Det brukes om alt som går etter planen."
+   }
+  ],
+  "today": "Vi sier det når alt går etter planen.",
+  "examples": [
+   "Prosjektet går på skinner.",
+   "Etter en treg start gikk alt på skinner."
+  ],
+  "quiz": {
+   "question": "Hvilken oppfinnelse ga uttrykket?",
+   "choices": [
+    "Jernbanen",
+    "Seilskuta",
+    "Telegrafen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-smi-mens-jernet-er-varmt",
+  "expression": "Smi mens jernet er varmt",
+  "meaning": "Utnytte en sjanse mens den er der.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Håndverk",
+  "hook": "Hvorfor skynder smeden seg?",
+  "story": [
+   {
+    "title": "I smia",
+    "text": "Jern kan bare smis når det er glødende. Når det kjøles, kan hammeren ikke gjøre noe."
+   },
+   {
+    "title": "Et råd til alle",
+    "text": "Ordtaket finnes i nesten alle europeiske språk og advarer mot nøling."
+   }
+  ],
+  "today": "Vi sier det for å oppfordre til å gripe sjansen.",
+  "examples": [
+   "Sjefen er i godt humør, smi mens jernet er varmt.",
+   "Etter seieren smidde de mens jernet var varmt."
+  ],
+  "quiz": {
+   "question": "Når smis jern?",
+   "choices": [
+    "Når det er kaldt",
+    "Når det er glødende",
+    "Når det er vått"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-den-gylne-middelvei",
+  "expression": "Den gylne middelvei",
+  "meaning": "Et fornuftig kompromiss mellom ytterpunkter.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antikken",
+  "hook": "Hvorfor er midten gyllen?",
+  "story": [
+   {
+    "title": "Horats",
+    "text": "Den romerske dikteren Horats beskrev aurea mediocritas: den kloke unngår ytterpunkter."
+   },
+   {
+    "title": "Aristoteles",
+    "text": "Allerede Aristoteles lærte at dyden ligger mellom to laster, for eksempel mot mellom feighet og dumdristighet."
+   }
+  ],
+  "today": "Vi sier det når vi søker et kompromiss.",
+  "examples": [
+   "Verken forbud eller frislipp, la oss velge den gylne middelvei.",
+   "Den gylne middelvei er ofte klokest."
+  ],
+  "quiz": {
+   "question": "Hvem beskrev aurea mediocritas?",
+   "choices": [
+    "Horats",
+    "Seneca",
+    "Cæsar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-nar-katten-er-borte-danser-musene-pa-bordet",
+  "expression": "Når katten er borte, danser musene på bordet",
+  "meaning": "Når ingen passer på, gjør alle som de vil.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkevisdom",
+  "hook": "Hva gjør musene uten katten?",
+  "story": [
+   {
+    "title": "Matbua",
+    "text": "Katten holdt vakt over maten. Når den var borte, kom musene frem og festet."
+   },
+   {
+    "title": "På bordet",
+    "text": "I den norske versjonen danser musene rett på kjøkkenbordet."
+   }
+  ],
+  "today": "Vi sier det når folk slår seg løs uten tilsyn.",
+  "examples": [
+   "Læreren gikk ut, og klassen tok helt av. Når katten er borte…",
+   "Sjefen er på ferie, musene danser på bordet."
+  ],
+  "quiz": {
+   "question": "Hvor danser musene?",
+   "choices": [
+    "På bordet",
+    "I kjelleren",
+    "I hagen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-bedre-med-en-fugl-i-handen-enn-ti-pa-taket",
+  "expression": "Bedre med én fugl i hånden enn ti på taket",
+  "meaning": "Lite og sikkert er bedre enn mye og usikkert.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvorfor vinner én fugl over ti?",
+  "story": [
+   {
+    "title": "Sikkerhet",
+    "text": "De ti fuglene på taket kan fly når som helst. Den ene i hånden har du allerede."
+   },
+   {
+    "title": "Tallene",
+    "text": "Engelskmennene nøyer seg med to fugler i busken, nordmenn og dansker setter ti på taket."
+   }
+  ],
+  "today": "Vi råder til ikke å satse det sikre.",
+  "examples": [
+   "Ta jobben, bedre med én fugl i hånden enn ti på taket.",
+   "Selg nå, bedre med én fugl i hånden."
+  ],
+  "quiz": {
+   "question": "Hvor mange fugler sitter på taket?",
+   "choices": [
+    "To",
+    "Ti",
+    "Hundre"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-krysse-rubicon",
+  "expression": "Krysse Rubicon",
+  "meaning": "Ta en ugjenkallelig beslutning.",
+  "level": 2,
+  "theme": "war",
+  "era": "49 f.Kr.",
+  "hook": "Hva var Rubicon?",
+  "story": [
+   {
+    "title": "En liten elv",
+    "text": "Rubicon var en elv på grensen til Cæsars provins. En hærfører fikk ikke krysse den med troppene sine."
+   },
+   {
+    "title": "Terningen er kastet",
+    "text": "I januar 49 f.Kr. gjorde Cæsar det og startet en borgerkrig. Ifølge Sveton sa han: «Terningen er kastet.»"
+   }
+  ],
+  "today": "Vi sier det om en beslutning uten vei tilbake.",
+  "examples": [
+   "Med oppsigelsen krysset hun Rubicon.",
+   "Etter den talen var Rubicon krysset."
+  ],
+  "quiz": {
+   "question": "Hvem krysset Rubicon?",
+   "choices": [
+    "Hannibal",
+    "Julius Cæsar",
+    "Nero"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-inn-med-teskje",
+  "expression": "Inn med teskje",
+  "meaning": "Forklare noe svært langsomt og grundig.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Hverdagsspråk",
+  "hook": "Hvorfor teskje?",
+  "story": [
+   {
+    "title": "Små porsjoner",
+    "text": "Små barn og syke mates med teskje, litt om gangen."
+   },
+   {
+    "title": "Forståelse",
+    "text": "Den som må få noe inn med teskje, trenger ekstra tålmodig forklaring."
+   }
+  ],
+  "today": "Vi sier det når noe må forklares veldig nøye.",
+  "examples": [
+   "Han måtte få reglene inn med teskje.",
+   "Jeg skal ikke gi deg det inn med teskje."
+  ],
+  "quiz": {
+   "question": "Hvem mates vanligvis med teskje?",
+   "choices": [
+    "Små barn",
+    "Soldater",
+    "Fiskere"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-det-er-ikke-gull-alt-som-glimrer",
+  "expression": "Det er ikke gull alt som glimrer",
+  "meaning": "Et flott ytre garanterer ikke verdi.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middelalderen",
+  "hook": "Hva glimrer uten å være gull?",
+  "story": [
+   {
+    "title": "Gullsmedens forsiktighet",
+    "text": "Messing og svovelkis skinner som gull. Handelsfolk måtte prøve metallet før de betalte."
+   },
+   {
+    "title": "Shakespeare",
+    "text": "Tanken er gammel, og Shakespeare gjorde den berømt i Kjøpmannen i Venedig: «All that glisters is not gold.»"
+   }
+  ],
+  "today": "Vi advarer mot et villedende ytre.",
+  "examples": [
+   "Tilbudet er fristende, men det er ikke gull alt som glimrer.",
+   "Berømmelse er ikke alt, det er ikke gull alt som glimrer."
+  ],
+  "quiz": {
+   "question": "I hvilket stykke av Shakespeare står tanken?",
+   "choices": [
+    "Hamlet",
+    "Kjøpmannen i Venedig",
+    "Macbeth"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-babelsk-forvirring",
+  "expression": "Babelsk forvirring",
+  "meaning": "Stor forvirring, særlig språklig.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hva skjedde i Babel?",
+  "story": [
+   {
+    "title": "Tårnet til himmelen",
+    "text": "Ifølge Første Mosebok bygde menneskene et tårn som skulle nå himmelen. Gud forvirret språket deres, så de ikke forsto hverandre."
+   },
+   {
+    "title": "Forvirring",
+    "text": "Byggingen stanset. Siden betyr babelsk forvirring kaos og misforståelser."
+   }
+  ],
+  "today": "Vi sier det om forvirring der ingen forstår hverandre.",
+  "examples": [
+   "På møtet var det babelsk forvirring.",
+   "På flyplassen var det babelsk forvirring."
+  ],
+  "quiz": {
+   "question": "Hva forvirret Gud?",
+   "choices": [
+    "Mursteinene",
+    "Språkene",
+    "Tegningene"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-ta-tyren-ved-hornene",
+  "expression": "Ta tyren ved hornene",
+  "meaning": "Gå rett løs på et vanskelig problem.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Landbruk",
+  "hook": "Hvorfor gripe tyren ved hornene?",
+  "story": [
+   {
+    "title": "På jordet",
+    "text": "En sint okse er farlig. Den som griper den ved hornene, tar kampen direkte i stedet for å flykte."
+   },
+   {
+    "title": "Mot",
+    "text": "Uttrykket finnes i mange språk og handler om å møte problemet ansikt til ansikt."
+   }
+  ],
+  "today": "Vi sier det når noen handler modig og direkte.",
+  "examples": [
+   "Hun tok tyren ved hornene og ringte banken.",
+   "Vi må ta tyren ved hornene."
+  ],
+  "quiz": {
+   "question": "Hva betyr uttrykket?",
+   "choices": [
+    "Å flykte",
+    "Å gå rett løs på problemet",
+    "Å kjøpe kveg"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-ta-noe-med-en-klype-salt",
+  "expression": "Ta noe med en klype salt",
+  "meaning": "Ta noe med forbehold.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Antikkens Roma",
+  "hook": "Hva har salt med tvil å gjøre?",
+  "story": [
+   {
+    "title": "Plinius",
+    "text": "Romeren Plinius den eldre beskrev en motgift som skulle tas med et saltkorn."
+   },
+   {
+    "title": "Forbehold",
+    "text": "Senere ble saltet et bilde på det lille forbeholdet som gjør tvilsomme påstander lettere å svelge."
+   }
+  ],
+  "today": "Vi sier det om opplysninger man ikke skal tro blindt.",
+  "examples": [
+   "Ta historiene hans med en klype salt.",
+   "Ryktet må tas med en klype salt."
+  ],
+  "quiz": {
+   "question": "Hvem beskrev motgiften med salt?",
+   "choices": [
+    "Plinius den eldre",
+    "Platon",
+    "Homer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ikke-se-skogen-for-bare-traer",
+  "expression": "Ikke se skogen for bare trær",
+  "meaning": "Gå seg vill i detaljer og miste oversikten.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1700-tallet",
+  "hook": "Hvorfor ser man ikke skogen?",
+  "story": [
+   {
+    "title": "Wieland",
+    "text": "Den tyske forfatteren Christoph Martin Wieland brukte bildet i 1768. Det spredte seg raskt."
+   },
+   {
+    "title": "Oversikt",
+    "text": "Den som stirrer på hvert tre, ser ikke at han står i en skog."
+   }
+  ],
+  "today": "Vi sier det om noen som mister oversikten.",
+  "examples": [
+   "Du ser ikke skogen for bare trær.",
+   "Rapporten drukner i detaljer."
+  ],
+  "quiz": {
+   "question": "Hvem brukte bildet i 1768?",
+   "choices": [
+    "Wieland",
+    "Ibsen",
+    "Goethe"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-selge-skinnet-for-bjornen-er-skutt",
+  "expression": "Selge skinnet før bjørnen er skutt",
+  "meaning": "Regne med en gevinst man ennå ikke har.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Fabel",
+  "hook": "Hvem selger skinnet for tidlig?",
+  "story": [
+   {
+    "title": "Fabelen",
+    "text": "Æsop og La Fontaine fortalte om jegere som solgte skinnet av en bjørn før de hadde fanget den."
+   },
+   {
+    "title": "Advarsel",
+    "text": "Bjørnen slapp unna, og jegerne satt igjen med gjeld."
+   }
+  ],
+  "today": "Vi advarer mot å glede seg for tidlig.",
+  "examples": [
+   "Ikke selg skinnet før bjørnen er skutt.",
+   "De bruker allerede bonusen, de selger skinnet før bjørnen er skutt."
+  ],
+  "quiz": {
+   "question": "Hvem fortalte fabelen?",
+   "choices": [
+    "Æsop og La Fontaine",
+    "Asbjørnsen og Moe",
+    "Grimm"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-skyte-spurv-med-kanoner",
+  "expression": "Skyte spurv med kanoner",
+  "meaning": "Bruke altfor store midler på en liten sak.",
+  "level": 2,
+  "theme": "war",
+  "era": "Militærspråk",
+  "hook": "Hvorfor kanoner mot spurver?",
+  "story": [
+   {
+    "title": "Overdrevent",
+    "text": "En kanon er laget for murer og skip. Mot en liten spurv er den latterlig overdimensjonert."
+   },
+   {
+    "title": "Proporsjoner",
+    "text": "Uttrykket kritiserer reaksjoner som står i misforhold til problemet."
+   }
+  ],
+  "today": "Vi sier det om overdrevne tiltak.",
+  "examples": [
+   "En ny lov for det? Det er å skyte spurv med kanoner.",
+   "Ikke skyt spurv med kanoner."
+  ],
+  "quiz": {
+   "question": "Hva kritiserer uttrykket?",
+   "choices": [
+    "For små midler",
+    "Overdrevne midler",
+    "Dårlige skyttere"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-kaste-inn-handkleet",
+  "expression": "Kaste inn håndkleet",
+  "meaning": "Gi opp.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Boksing",
+  "hook": "Hvem kaster håndkleet?",
+  "story": [
+   {
+    "title": "I ringen",
+    "text": "Når en bokser ikke klarer mer, kaster treneren håndkleet inn i ringen. Kampen stoppes."
+   },
+   {
+    "title": "Overgivelse",
+    "text": "Uttrykket brukes i dag om alle som gir opp."
+   }
+  ],
+  "today": "Vi sier det når noen gir opp.",
+  "examples": [
+   "Etter tredje forsøk kastet han inn håndkleet.",
+   "Ikke kast inn håndkleet ennå."
+  ],
+  "quiz": {
+   "question": "Hvem kaster håndkleet?",
+   "choices": [
+    "Dommeren",
+    "Treneren",
+    "Publikum"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-ta-seg-vann-over-hodet",
+  "expression": "Ta seg vann over hodet",
+  "meaning": "Påta seg mer enn man klarer.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Bading og sjøfart",
+  "hook": "Hvorfor vann over hodet?",
+  "story": [
+   {
+    "title": "Dypt vann",
+    "text": "Den som vasser ut der vannet når over hodet, bunner ikke lenger og kan drukne."
+   },
+   {
+    "title": "For mye",
+    "text": "Bildet brukes om oppgaver som er for store."
+   }
+  ],
+  "today": "Vi sier det om noen som har tatt på seg for mye.",
+  "examples": [
+   "Med tre jobber har han tatt seg vann over hodet.",
+   "Ikke ta deg vann over hodet."
+  ],
+  "quiz": {
+   "question": "Hva betyr uttrykket?",
+   "choices": [
+    "Å bade",
+    "Å påta seg for mye",
+    "Å regne"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-det-finnes-ikke-darlig-vaer-bare-darlige-klaer",
+  "expression": "Det finnes ikke dårlig vær, bare dårlige klær",
+  "meaning": "Det er ingen unnskyldning å holde seg inne.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Skandinavisk friluftsliv",
+  "hook": "Hvem sa det først?",
+  "story": [
+   {
+    "title": "Friluftsliv",
+    "text": "Ordtaket uttrykker den norske og skandinaviske friluftsånden: ut på tur, uansett vær."
+   },
+   {
+    "title": "Usikker opphavsmann",
+    "text": "Det tilskrives ofte polfareren Fridtjof Nansen eller den britiske forfatteren Alfred Wainwright, men ingen kilde er sikker. Det har trolig vokst frem som et folkelig ordtak."
+   }
+  ],
+  "today": "Vi sier det for å få folk ut, uansett vær.",
+  "examples": [
+   "Regn? Det finnes ikke dårlig vær, bare dårlige klær.",
+   "Barnehagen går tur hver dag. Det finnes ikke dårlig vær…"
+  ],
+  "quiz": {
+   "question": "Hva vet vi om opphavet?",
+   "choices": [
+    "Det er Ibsen",
+    "Det er usikkert",
+    "Det er Bibelen"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-ga-over-bekken-etter-vann",
+  "expression": "Gå over bekken etter vann",
+  "meaning": "Gjøre noe unødvendig tungvint.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvorfor krysse bekken etter vann?",
+  "story": [
+   {
+    "title": "Vann på begge sider",
+    "text": "Den som går over bekken for å hente vann, har jo vann rett ved føttene. Turen er bortkastet."
+   },
+   {
+    "title": "Omveier",
+    "text": "Uttrykket brukes om omveier i alt fra innkjøp til byråkrati."
+   }
+  ],
+  "today": "Vi sier det når noen gjør ting unødvendig tungvint.",
+  "examples": [
+   "Hvorfor bestille fra utlandet? Du går over bekken etter vann.",
+   "La oss ikke gå over bekken etter vann."
+  ],
+  "quiz": {
+   "question": "Hva er poenget?",
+   "choices": [
+    "At vann er sunt",
+    "At omveien er unødvendig",
+    "At bekken er farlig"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-vaere-pa-baertur",
+  "expression": "Være på bærtur",
+  "meaning": "Være helt på feil spor.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Norsk hverdagsspråk",
+  "hook": "Hva har bærturer med feil å gjøre?",
+  "story": [
+   {
+    "title": "I skogen",
+    "text": "På bærtur går man fra tue til tue, langt fra stien, og mister lett retningen."
+   },
+   {
+    "title": "Feil spor",
+    "text": "Den som er på bærtur i en samtale eller oppgave, har kommet langt bort fra det som er riktig."
+   }
+  ],
+  "today": "Vi sier det om noen som tar helt feil.",
+  "examples": [
+   "Svaret ditt er helt på bærtur.",
+   "Dommeren var på bærtur i hele andre omgang."
+  ],
+  "quiz": {
+   "question": "Hva betyr uttrykket?",
+   "choices": [
+    "Å plukke tyttebær",
+    "Å være på feil spor",
+    "Å ha fri"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-smore-seg-med-talmodighet",
+  "expression": "Smøre seg med tålmodighet",
+  "meaning": "Være tålmodig og vente.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Norsk hverdagsspråk",
+  "hook": "Kan man smøre på tålmodighet?",
+  "story": [
+   {
+    "title": "Som smør",
+    "text": "Bildet er hentet fra kjøkkenet: man smører et tynt lag over seg, som smør på brødskiva."
+   },
+   {
+    "title": "Lang venting",
+    "text": "Uttrykket brukes når noe vil ta tid, enten det er kø, svar eller vår."
+   }
+  ],
+  "today": "Vi sier det når noen må belage seg på å vente.",
+  "examples": [
+   "Du får smøre deg med tålmodighet, svaret kommer neste uke.",
+   "Smør deg med tålmodighet, våren kommer."
+  ],
+  "quiz": {
+   "question": "Hvorfra er bildet hentet?",
+   "choices": [
+    "Kjøkkenet",
+    "Fjøset",
+    "Kirken"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ha-en-hone-a-plukke-med-noen",
+  "expression": "Ha en høne å plukke med noen",
+  "meaning": "Ha et uoppgjort mellomværende.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Landbruk",
+  "hook": "Hvorfor ei høne?",
+  "story": [
+   {
+    "title": "Tungvint arbeid",
+    "text": "Å plukke ei høne tar tid og er skittent arbeid. Den som har ei høne å plukke med noen, har noe å gjøre opp."
+   },
+   {
+    "title": "Europeisk bilde",
+    "text": "Tyskere og nederlendere har samme bilde. Hvordan det oppsto, er ikke helt sikkert."
+   }
+  ],
+  "today": "Vi sier det når vi vil konfrontere noen.",
+  "examples": [
+   "Jeg har en høne å plukke med naboen.",
+   "Hun hadde en høne å plukke med sjefen."
+  ],
+  "quiz": {
+   "question": "Hva betyr uttrykket?",
+   "choices": [
+    "Å lage mat",
+    "Å ha noe å gjøre opp",
+    "Å holde høns"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-hoppe-over-der-gjerdet-er-lavest",
+  "expression": "Hoppe over der gjerdet er lavest",
+  "meaning": "Velge den letteste løsningen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkevisdom",
+  "hook": "Hvor hopper man over gjerdet?",
+  "story": [
+   {
+    "title": "Gjerdet i beitet",
+    "text": "Den som skal over et gjerde, velger det laveste stedet. Det er lettest."
+   },
+   {
+    "title": "Lettvint",
+    "text": "Uttrykket brukes ofte kritisk om noen som ikke gjør mer enn akkurat nødvendig."
+   }
+  ],
+  "today": "Vi sier det om noen som tar letteste vei.",
+  "examples": [
+   "Han hopper alltid over der gjerdet er lavest.",
+   "Ikke hopp over der gjerdet er lavest på eksamen."
+  ],
+  "quiz": {
+   "question": "Hva sier uttrykket om personen?",
+   "choices": [
+    "At han er flittig",
+    "At han velger det letteste",
+    "At han er sterk"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-skjaere-alle-over-en-kam",
+  "expression": "Skjære alle over én kam",
+  "meaning": "Behandle alle likt uten å skille.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Håndverk",
+  "hook": "Hvilken kam?",
+  "story": [
+   {
+    "title": "Frisøren",
+    "text": "Uttrykket kommer fra tysk über einen Kamm scheren. Barbereren klippet alle kunder likt over den samme kammen."
+   },
+   {
+    "title": "Fordommer",
+    "text": "I dag brukes det om å dømme en hel gruppe ut fra noen få."
+   }
+  ],
+  "today": "Vi sier det når noen generaliserer.",
+  "examples": [
+   "Du kan ikke skjære alle unge over én kam.",
+   "Ikke skjær alle politikere over én kam."
+  ],
+  "quiz": {
+   "question": "Hvem klippet alle over én kam?",
+   "choices": [
+    "Barbereren",
+    "Skredderen",
+    "Bakeren"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-vaere-ute-pa-viddene",
+  "expression": "Være ute på viddene",
+  "meaning": "Snakke om noe helt annet, komme bort fra saken.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Norsk landskap",
+  "hook": "Hvilke vidder?",
+  "story": [
+   {
+    "title": "Fjellvidda",
+    "text": "Vidda er det store, åpne høyfjellet, som Hardangervidda. Der er det lett å gå seg bort."
+   },
+   {
+    "title": "Avsporing",
+    "text": "Den som er ute på viddene i en samtale, har vandret langt bort fra temaet."
+   }
+  ],
+  "today": "Vi sier det når noen svever ut fra temaet.",
+  "examples": [
+   "Nå er du helt ute på viddene.",
+   "Foredraget kom ut på viddene etter ti minutter."
+  ],
+  "quiz": {
+   "question": "Hva er vidda?",
+   "choices": [
+    "Et stort høyfjellsplatå",
+    "En fjord",
+    "En by"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-sitte-med-skjegget-i-postkassa",
+  "expression": "Sitte med skjegget i postkassa",
+  "meaning": "Bli tatt på fersken, havne i en flau situasjon.",
+  "level": 2,
+  "theme": "court",
+  "era": "Norsk hverdagsspråk",
+  "hook": "Hvem satt fast med skjegget?",
+  "story": [
+   {
+    "title": "Komisk bilde",
+    "text": "Bildet viser en mann som har stukket hodet for nært en postkasse og fått skjegget klemt fast. Han står der, fanget og flau."
+   },
+   {
+    "title": "Usikker opprinnelse",
+    "text": "Det fortelles ulike anekdoter om opphavet, men ingen er sikre. Uttrykket er typisk norsk."
+   }
+  ],
+  "today": "Vi sier det når noen blir avslørt eller sitter i klisteret.",
+  "examples": [
+   "Han ble sittende med skjegget i postkassa da løgnen ble avslørt.",
+   "Regjeringen sitter med skjegget i postkassa."
+  ],
+  "quiz": {
+   "question": "Hva betyr uttrykket?",
+   "choices": [
+    "Å vente på brev",
+    "Å bli tatt i en flau situasjon",
+    "Å ha langt skjegg"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-kjerringa-mot-strommen",
+  "expression": "Kjerringa mot strømmen",
+  "meaning": "En som alltid gjør det motsatte av alle andre.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Norske folkeeventyr",
+  "hook": "Hvem er kjerringa?",
+  "story": [
+   {
+    "title": "Eventyret",
+    "text": "I folkeeventyret samlet av Asbjørnsen og Moe krangler en kone med mannen sin: han sier enga er slått, hun påstår den er klipt. Hun gir seg aldri."
+   },
+   {
+    "title": "Mot strømmen",
+    "text": "Hun ender i elva, og når mannen leter etter henne, finner han henne oppover, mot strømmen. Hun var jo aldri enig."
+   }
+  ],
+  "today": "Vi sier det om en sta person som alltid går mot flertallet.",
+  "examples": [
+   "Han er en ekte kjerringa mot strømmen.",
+   "Hun var kjerringa mot strømmen på møtet."
+  ],
+  "quiz": {
+   "question": "Hvem samlet eventyret?",
+   "choices": [
+    "Ibsen",
+    "Asbjørnsen og Moe",
+    "Hamsun"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-ha-det-som-plommen-i-egget",
+  "expression": "Ha det som plommen i egget",
+  "meaning": "Ha det veldig godt og trygt.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Norsk hverdagsspråk",
+  "hook": "Hvordan har plommen det?",
+  "story": [
+   {
+    "title": "Godt beskyttet",
+    "text": "Plommen ligger trygt midt i egget, omgitt av hvite og skall."
+   },
+   {
+    "title": "Lunt og godt",
+    "text": "Den som har det som plommen i egget, har det komfortabelt og mangler ingenting."
+   }
+  ],
+  "today": "Vi sier det om noen som har det godt.",
+  "examples": [
+   "Katten har det som plommen i egget hos bestemor.",
+   "På hytta har vi det som plommen i egget."
+  ],
+  "quiz": {
+   "question": "Hvorfor har plommen det godt?",
+   "choices": [
+    "Den er varm",
+    "Den er godt beskyttet",
+    "Den er gul"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nb-male-fanden-pa-veggen",
+  "expression": "Male fanden på veggen",
+  "meaning": "Forestille seg det verste.",
+  "level": 1,
+  "theme": "church",
+  "era": "Folketro",
+  "hook": "Hvorfor ikke male djevelen?",
+  "story": [
+   {
+    "title": "Folketro",
+    "text": "Etter gammel folketro kunne man påkalle djevelen ved å nevne ham eller tegne ham. Bildet kunne få ham til å dukke opp."
+   },
+   {
+    "title": "Svartsyn",
+    "text": "Den som maler fanden på veggen, forestiller seg ulykker før de har skjedd."
+   }
+  ],
+  "today": "Vi sier det om unødig svartsyn.",
+  "examples": [
+   "Ikke mal fanden på veggen, det går nok bra.",
+   "Han maler alltid fanden på veggen."
+  ],
+  "quiz": {
+   "question": "Hva fryktet man ved å male djevelen?",
+   "choices": [
+    "At han skulle dukke opp",
+    "At malingen var dyr",
+    "At presten ble sint"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-den-som-graver-en-grav-for-andre-faller-selv-i-d",
+  "expression": "Den som graver en grav for andre, faller selv i den",
+  "meaning": "Den som vil andre vondt, rammes selv.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bibelen",
+  "hook": "Hvem faller i graven?",
+  "story": [
+   {
+    "title": "Salomos ordspråk",
+    "text": "Bibelen sier i Salomos ordspråk at den som graver en grav, faller selv i den."
+   },
+   {
+    "title": "Folkevisdom",
+    "text": "Ordtaket lever i alle nordiske og slaviske språk."
+   }
+  ],
+  "today": "Vi sier det når et lureri slår tilbake.",
+  "examples": [
+   "Han ville sverte kollegaen, men ble selv sparket.",
+   "Ikke lur andre, den som graver en grav…"
+  ],
+  "quiz": {
+   "question": "Hvor står ordtaket?",
+   "choices": [
+    "I Bibelen",
+    "Hos Æsop",
+    "Hos Holberg"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ha-flere-jern-i-ilden",
+  "expression": "Ha flere jern i ilden",
+  "meaning": "Ha flere muligheter på gang samtidig.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Smia",
+  "hook": "Hvorfor flere jern?",
+  "story": [
+   {
+    "title": "Smeden",
+    "text": "En smed varmet flere jernstykker samtidig i essa, så han alltid hadde ett glødende klart."
+   },
+   {
+    "title": "Sikkerhet",
+    "text": "Den som har flere jern i ilden, er ikke avhengig av én mulighet."
+   }
+  ],
+  "today": "Vi sier det om noen med flere planer samtidig.",
+  "examples": [
+   "Hun søker flere jobber, hun har mange jern i ilden.",
+   "Ha flere jern i ilden, for sikkerhets skyld."
+  ],
+  "quiz": {
+   "question": "Hvem hadde jern i ilden?",
+   "choices": [
+    "Smeden",
+    "Fiskeren",
+    "Presten"
+   ],
+   "answer": 0
+  }
  }
 ]

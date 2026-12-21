@@ -264,7 +264,7 @@ struct ReaderBadge: View {
     var body: some View {
         ZStack {
             Circle().fill(reader.isMe ? Color.brandBlue : Self.hues[reader.hue % Self.hues.count])
-            Text(String(reader.name.prefix(1)).uppercased())
+            Text(String(reader.name.prefix(1)).uppercased(with: Translations.locale))
                 .font(.serif(size * 0.45))
                 .foregroundStyle(.white)
         }
@@ -289,7 +289,7 @@ struct LeagueCard: View {
             VStack(alignment: .leading, spacing: 14) {
                 HStack(alignment: .center, spacing: 14) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(tr("Tier %@ of %@", "\(league.tier + 1)", "\(League.tiers.count)").uppercased())
+                        Text(tr("Tier %@ of %@", "\(league.tier + 1)", "\(League.tiers.count)").uppercased(with: Translations.locale))
                             .font(.system(size: 12, weight: .bold))
                             .kerning(1.4)
                             .foregroundStyle(tier.color)
@@ -559,7 +559,7 @@ struct LeagueOutcomeView: View {
                 TierEmblem(tier: League.tiers[outcome.fromTier], size: 64)
                     .opacity(promoted || demoted ? 0.5 : 1)
                 if promoted || demoted {
-                    Image(systemName: promoted ? "arrow.right" : "arrow.right")
+                    Image(systemName: "arrow.forward")
                         .font(.system(size: 20, weight: .bold))
                         .foregroundStyle(promoted ? Color(hex: 0x3C8D5A) : Color(hex: 0xF04E37))
                     TierEmblem(tier: League.tiers[outcome.toTier], size: 84)

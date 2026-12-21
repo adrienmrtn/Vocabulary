@@ -191,9 +191,9 @@ struct RankCard: View {
                 .background(Circle().fill(Color.blueTint))
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
-                Text(tr("Your rank").uppercased())
+                Text(tr("Your rank").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .tracking(1.2)
+                    .scriptTracking(1.2)
                     .foregroundStyle(Color.brandBlue)
                 Text(tr(rank.name))
                     .font(.slab(22))

@@ -375,9 +375,9 @@ struct GameView: View {
             }
             HStack(spacing: 6) {
                 Image(mode.art).resizable().scaledToFit().frame(width: 18, height: 18)
-                Text(tr(title ?? mode.title).uppercased())
+                Text(tr(title ?? mode.title).uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .tracking(1.4)
+                    .scriptTracking(1.4)
                     .lineLimit(1)
             }
             .foregroundStyle(Color.brandBlue)
@@ -457,9 +457,9 @@ struct GameView: View {
                     .modifier(Pop(delay: 0.05))
 
                     VStack(spacing: 6) {
-                        Text(tr(title ?? mode.title).uppercased())
+                        Text(tr(title ?? mode.title).uppercased(with: Translations.locale))
                             .font(.figtree(13, .bold))
-                            .tracking(1.6)
+                            .scriptTracking(1.6)
                             .foregroundStyle(Color.brandBlue)
                         Text("\(correct)")
                             .font(.slab(72))
@@ -498,9 +498,9 @@ struct GameView: View {
 
                     if !missed.isEmpty {
                         VStack(alignment: .leading, spacing: 10) {
-                            Text(tr("To review").uppercased())
+                            Text(tr("To review").uppercased(with: Translations.locale))
                                 .font(.figtree(12, .bold))
-                                .tracking(1.4)
+                                .scriptTracking(1.4)
                                 .foregroundStyle(Color.muted)
                             ForEach(missed, id: \.self) { word in
                                 VStack(alignment: .leading, spacing: 1) {
@@ -575,7 +575,7 @@ struct GameView: View {
 
     private var resultLine: String {
         switch mode {
-        case .sprint: return tr("right out of %@, in %@ seconds", "\(asked)", String(format: "%.1f", elapsed))
+        case .sprint: return tr("right out of %@, in %@ seconds", "\(asked)", elapsed.formatted(.number.precision(.fractionLength(1)).locale(Translations.locale)))
         case .rush: return "right answers in 60 seconds"
         case .perfection: return "in a row before your first mistake"
         case .shuffle, .daily, .review: return tr("right out of %@", "\(asked)")

@@ -886,5 +886,1193 @@
    ],
    "answer": 2
   }
+ },
+ {
+  "id": "fi-heittaa-kirves-kaivoon",
+  "expression": "Heittää kirves kaivoon",
+  "meaning": "Luovuttaa, antaa periksi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Talonpoikaiskulttuuri",
+  "hook": "Miksi kirves heitetään juuri kaivoon?",
+  "story": [
+   {
+    "title": "Arvokas työkalu",
+    "text": "Kirves oli talon tärkein työkalu. Kaivoon heitetty kirves oli mennyttä, sitä ei enää saanut takaisin."
+   },
+   {
+    "title": "Lopullinen päätös",
+    "text": "Kun joku heittää kirveen kaivoon, hän lopettaa yrittämisen kokonaan. Usein sanotaan kieltävästi: älä heitä kirvestä kaivoon!"
+   }
+  ],
+  "today": "Sanomme sitä rohkaistaksemme jotakuta jatkamaan.",
+  "examples": [
+   "Älä heitä kirvestä kaivoon, vielä on toivoa.",
+   "Kolmannen tappion jälkeen joukkue heitti kirveen kaivoon."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus tarkoittaa?",
+   "choices": [
+    "Rakentaa kaivoa",
+    "Luovuttaa",
+    "Kaataa puita"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-oma-maa-mansikka-muu-maa-mustikka",
+  "expression": "Oma maa mansikka, muu maa mustikka",
+  "meaning": "Koti ja oma maa tuntuvat parhailta.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansansanonta",
+  "hook": "Miksi mansikka voittaa mustikan?",
+  "story": [
+   {
+    "title": "Marjojen arvo",
+    "text": "Metsissä mustikkaa on kaikkialla, mansikka on harvinaisempi ja makeampi herkku."
+   },
+   {
+    "title": "Kotiinpaluu",
+    "text": "Sananlasku kuvaa suomalaista kotiseuturakkautta: matkoilla on mukavaa, mutta kotona on parasta."
+   }
+  ],
+  "today": "Sanomme sitä palatessamme matkalta.",
+  "examples": [
+   "Ihana olla taas kotona, oma maa mansikka.",
+   "Hän muutti takaisin Suomeen: oma maa mansikka, muu maa mustikka."
+  ],
+  "quiz": {
+   "question": "Kumpi marja kuvaa omaa maata?",
+   "choices": [
+    "Mustikka",
+    "Mansikka",
+    "Puolukka"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-joka-kuuseen-kurkottaa-se-katajaan-kapsahtaa",
+  "expression": "Joka kuuseen kurkottaa, se katajaan kapsahtaa",
+  "meaning": "Liian kunnianhimoinen voi pudota alas.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kansansanonta",
+  "hook": "Miksi kuusi ja kataja?",
+  "story": [
+   {
+    "title": "Korkea ja matala",
+    "text": "Kuusi on korkea puu, kataja matala ja piikikäs pensas. Kuuseen kurottava putoaa katajaan."
+   },
+   {
+    "title": "Alkusointu",
+    "text": "Sananlasku on kaunis esimerkki suomen alkusoinnusta: kuuseen–kurkottaa, katajaan–kapsahtaa."
+   }
+  ],
+  "today": "Sanomme sitä varoittaaksemme liiasta kunnianhimosta.",
+  "examples": [
+   "Hän tavoitteli johtajan paikkaa ja sai potkut. Joka kuuseen kurkottaa…",
+   "Pidä jalat maassa: joka kuuseen kurkottaa, se katajaan kapsahtaa."
+  ],
+  "quiz": {
+   "question": "Mihin kurkottaja putoaa?",
+   "choices": [
+    "Katajaan",
+    "Kuuseen",
+    "Järveen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-ei-lammin-luita-riko",
+  "expression": "Ei lämmin luita riko",
+  "meaning": "Lämmin vaatetus ei ole koskaan haitaksi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansansanonta",
+  "hook": "Mitä lämmin ei riko?",
+  "story": [
+   {
+    "title": "Kylmä maa",
+    "text": "Suomen talvessa pukeutumisella on ollut elämän ja kuoleman merkitys. Lämpö ei vahingoita."
+   },
+   {
+    "title": "Äidin neuvo",
+    "text": "Sanonta kuuluu klassisiin neuvoihin, joita äidit ja isoäidit antavat lapsille ennen ulos menoa."
+   }
+  ],
+  "today": "Sanomme sitä kehottaessamme pukeutumaan lämpimästi.",
+  "examples": [
+   "Ota villasukat mukaan, ei lämmin luita riko.",
+   "Pipo päähän, ei lämmin luita riko."
+  ],
+  "quiz": {
+   "question": "Mitä sanonnalla neuvotaan?",
+   "choices": [
+    "Syömään hyvin",
+    "Pukeutumaan lämpimästi",
+    "Nukkumaan paljon"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-ei-pida-nuolaista-ennen-kuin-tipahtaa",
+  "expression": "Ei pidä nuolaista ennen kuin tipahtaa",
+  "meaning": "Ei pidä iloita etukäteen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kansansanonta",
+  "hook": "Mikä tipahtaa?",
+  "story": [
+   {
+    "title": "Herkkupala",
+    "text": "Kuva on yksinkertainen: älä nuolaise suutasi ennen kuin herkku on oikeasti tipahtanut eteesi."
+   },
+   {
+    "title": "Varovaisuus",
+    "text": "Sananlasku muistuttaa, että asiat voivat vielä mennä pieleen."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku juhlii liian aikaisin.",
+  "examples": [
+   "Peli ei ole vielä ohi, ei pidä nuolaista ennen kuin tipahtaa.",
+   "Kauppaa ei ole vielä allekirjoitettu."
+  ],
+  "quiz": {
+   "question": "Mitä sanonta tarkoittaa?",
+   "choices": [
+    "Syö hitaasti",
+    "Älä iloitse etukäteen",
+    "Älä tiputa ruokaa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-hyvaa-paivaa-kirvesvartta",
+  "expression": "Hyvää päivää – kirvesvartta",
+  "meaning": "Puhua ohi aiheen, vastata eri asiaan.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kansansatu",
+  "hook": "Mistä kirvesvarsi tulee?",
+  "story": [
+   {
+    "title": "Kuuro ukko",
+    "text": "Kansansadussa kuulovammainen ukko veistää kirvesvartta, kun ohikulkija tervehtii häntä. Ukko luulee, että kysytään mitä hän tekee, ja vastaa: kirvesvartta!"
+   },
+   {
+    "title": "Väärinkäsitysten ketju",
+    "text": "Tarina jatkuu yhä hullunkurisempina väärinkäsityksinä. Siitä tuli kuva keskustelusta, jossa puhutaan toistensa ohi."
+   }
+  ],
+  "today": "Sanomme sitä keskustelusta, jossa vastaukset eivät liity kysymyksiin.",
+  "examples": [
+   "Kysyin aikataulusta ja hän puhui budjetista. Hyvää päivää – kirvesvartta.",
+   "Koko väittely oli hyvää päivää – kirvesvartta."
+  ],
+  "quiz": {
+   "question": "Mitä ukko veisti?",
+   "choices": [
+    "Kirvesvartta",
+    "Lusikkaa",
+    "Venettä"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-olla-pihalla-kuin-lumiukko",
+  "expression": "Olla pihalla kuin lumiukko",
+  "meaning": "Olla täysin tietämätön, ei ymmärrä mitään.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Nykypuhekieli",
+  "hook": "Miksi juuri lumiukko?",
+  "story": [
+   {
+    "title": "Ulkona seisoja",
+    "text": "Olla pihalla tarkoittaa puhekielessä olla ulkona asioista. Lumiukko seisoo aina pihalla, eikä tiedä mitään."
+   },
+   {
+    "title": "Leikkisä vahvistus",
+    "text": "Lumiukko tuli sanontaan vahvistukseksi 1900-luvun lopun puhekielessä."
+   }
+  ],
+  "today": "Sanomme sitä, kun emme ymmärrä yhtään mitään.",
+  "examples": [
+   "Olin matematiikan tunnilla pihalla kuin lumiukko.",
+   "Uuden järjestelmän kanssa olen pihalla kuin lumiukko."
+  ],
+  "quiz": {
+   "question": "Mitä 'olla pihalla' tarkoittaa?",
+   "choices": [
+    "Olla ulkona leikkimässä",
+    "Olla tietämätön",
+    "Olla iloinen"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-puhua-palturia",
+  "expression": "Puhua palturia",
+  "meaning": "Puhua roskaa, valehdella.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Kielen historia",
+  "hook": "Mitä on palturi?",
+  "story": [
+   {
+    "title": "Lainasana",
+    "text": "Palturi on vanha kansankielen sana, jonka alkuperä on epäselvä. Sitä on yritetty selittää lainasanaksi, mutta mikään selitys ei ole varma."
+   },
+   {
+    "title": "Hölynpöly",
+    "text": "Merkitys on joka tapauksessa selvä: puhua palturia on puhua tyhjänpäiväisiä tai valheita."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku puhuu pötyä.",
+  "examples": [
+   "Älä puhu palturia, tiedät itse ettei se ole totta.",
+   "Mainos puhui pelkkää palturia."
+  ],
+  "quiz": {
+   "question": "Mitä palturi tarkoittaa?",
+   "choices": [
+    "Totuutta",
+    "Roskaa tai valhetta",
+    "Laulua"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-kaksi-karpasta-yhdella-iskulla",
+  "expression": "Kaksi kärpästä yhdellä iskulla",
+  "meaning": "Hoitaa kaksi asiaa kerralla.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansansanonta",
+  "hook": "Miten osua kahteen kärpäseen?",
+  "story": [
+   {
+    "title": "Onnekas isku",
+    "text": "Kärpäsläpsyllä kahden kärpäsen tappaminen kerralla säästää vaivaa."
+   },
+   {
+    "title": "Muissa kielissä",
+    "text": "Englanniksi tapetaan kaksi lintua yhdellä kivellä, saksaksi kaksi kärpästä yhdellä läimäyksellä."
+   }
+  ],
+  "today": "Sanomme sitä fiksusta ratkaisusta.",
+  "examples": [
+   "Käyn kaupassa ja mummolla, kaksi kärpästä yhdellä iskulla.",
+   "Kokous hoiti kaksi kärpästä yhdellä iskulla."
+  ],
+  "quiz": {
+   "question": "Mitä englantilaiset tappavat kivellä?",
+   "choices": [
+    "Kaksi lintua",
+    "Kaksi kärpästä",
+    "Kaksi hiirtä"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-menna-canossaan",
+  "expression": "Mennä Canossaan",
+  "meaning": "Nöyrtyä pyytämään anteeksi.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Mitä Canossassa tapahtui?",
+  "story": [
+   {
+    "title": "Keisari lumessa",
+    "text": "Tammikuussa 1077 kuningas Henrik IV saapui Canossan linnaan pyytämään paavi Gregorius VII:ltä kirkonkirouksen purkamista. Kronikoiden mukaan hän seisoi katuvaisena portilla kolme päivää."
+   },
+   {
+    "title": "Bismarck",
+    "text": "Vuonna 1872 Bismarck julisti: ”Nach Canossa gehen wir nicht.” Siitä lähtien Canossa on nöyryytyksen symboli."
+   }
+  ],
+  "today": "Sanomme sitä nöyryyttävästä myönnytyksestä.",
+  "examples": [
+   "Ministeri joutui menemään Canossaan.",
+   "En mene Canossaan hänen takiaan."
+  ],
+  "quiz": {
+   "question": "Keneltä Henrik IV pyysi anteeksi?",
+   "choices": [
+    "Paavilta",
+    "Keisarilta",
+    "Ruotsin kuninkaalta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-troijan-hevonen",
+  "expression": "Troijan hevonen",
+  "meaning": "Vaarallinen asia, joka on naamioitu viattomaksi lahjaksi.",
+  "level": 1,
+  "theme": "war",
+  "era": "Kreikan tarusto",
+  "hook": "Mitä puuhevosessa oli?",
+  "story": [
+   {
+    "title": "Odysseuksen juoni",
+    "text": "Kymmenen vuoden piirityksen jälkeen kreikkalaiset jättivät jättimäisen puuhevosen Troijan porteille ja teeskentelivät purjehtivansa pois."
+   },
+   {
+    "title": "Kaupungin tuho",
+    "text": "Troijalaiset vetivät hevosen sisään. Yöllä sotilaat ryömivät ulos ja avasivat portit."
+   }
+  ],
+  "today": "Sanomme sitä petollisesta lahjasta ja tietokoneviruksesta.",
+  "examples": [
+   "Sovellus oli Troijan hevonen.",
+   "Uusi kumppani osoittautui Troijan hevoseksi."
+  ],
+  "quiz": {
+   "question": "Kuka keksi hevosjuonen?",
+   "choices": [
+    "Akhilleus",
+    "Odysseus",
+    "Hektor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-damokleen-miekka",
+  "expression": "Damokleen miekka",
+  "meaning": "Jatkuvasti uhkaava vaara.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antiikin Syrakusa",
+  "hook": "Miksi miekka roikkui hiuskarvassa?",
+  "story": [
+   {
+    "title": "Hovimiehen kateus",
+    "text": "Damokles kadehti Syrakusan tyranni Dionysiosta. Tyranni antoi hänen istua valtaistuimella päivän."
+   },
+   {
+    "title": "Hiuskarva",
+    "text": "Damokleen pään yläpuolelle oli ripustettu miekka yhden jouhen varaan. Hän ymmärsi, että vallan mukana tulee jatkuva pelko. Tarinan kertoi Cicero."
+   }
+  ],
+  "today": "Sanomme sitä alati läsnä olevasta uhasta.",
+  "examples": [
+   "Irtisanomiset roikkuvat kuin Damokleen miekka.",
+   "Velka oli Damokleen miekka perheen yllä."
+  ],
+  "quiz": {
+   "question": "Kuka kertoi tarinan?",
+   "choices": [
+    "Cicero",
+    "Homeros",
+    "Platon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-pyrrhoksen-voitto",
+  "expression": "Pyrrhoksen voitto",
+  "meaning": "Voitto, joka maksaa liian paljon.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 eaa.",
+  "hook": "Kuka voitti ja hävisi samalla?",
+  "story": [
+   {
+    "title": "Epeiroksen kuningas",
+    "text": "Kuningas Pyrrhos voitti roomalaiset Ausculumissa 279 eaa., mutta menetti suuren osan joukoistaan."
+   },
+   {
+    "title": "Kuuluisa huokaus",
+    "text": "Plutarkhoksen mukaan hän sanoi: vielä yksi tällainen voitto, ja olemme tuhon omia."
+   }
+  ],
+  "today": "Sanomme sitä liian kalliista voitosta.",
+  "examples": [
+   "Oikeudenkäynti oli Pyrrhoksen voitto.",
+   "Vaalivoitto osoittautui Pyrrhoksen voitoksi."
+  ],
+  "quiz": {
+   "question": "Ketä vastaan Pyrrhos taisteli?",
+   "choices": [
+    "Roomalaisia",
+    "Persialaisia",
+    "Spartalaisia"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-takoa-kun-rauta-on-kuumaa",
+  "expression": "Takoa kun rauta on kuumaa",
+  "meaning": "Tarttua tilaisuuteen ajoissa.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Sepän työ",
+  "hook": "Miksi seppä kiirehtii?",
+  "story": [
+   {
+    "title": "Pajassa",
+    "text": "Rautaa voi takoa vain hehkuvana. Jäähtynyt rauta ei taivu vasaran alla."
+   },
+   {
+    "title": "Neuvo kaikille",
+    "text": "Sananlasku tunnetaan lähes kaikissa Euroopan kielissä ja varoittaa vitkastelusta."
+   }
+  ],
+  "today": "Sanomme sitä kehottaessamme toimimaan heti.",
+  "examples": [
+   "Pomo on hyvällä tuulella, nyt takoa kun rauta on kuumaa.",
+   "He takoivat kun rauta oli kuumaa."
+  ],
+  "quiz": {
+   "question": "Milloin rautaa taotaan?",
+   "choices": [
+    "Kylmänä",
+    "Hehkuvana",
+    "Märkänä"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-kultainen-keskitie",
+  "expression": "Kultainen keskitie",
+  "meaning": "Järkevä kompromissi ääripäiden välillä.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antiikki",
+  "hook": "Miksi keskitie on kultainen?",
+  "story": [
+   {
+    "title": "Horatius",
+    "text": "Roomalainen runoilija Horatius kirjoitti aurea mediocritas -käsitteestä: viisas välttää ääripäitä."
+   },
+   {
+    "title": "Aristoteles",
+    "text": "Jo Aristoteles opetti, että hyve on kahden paheen välissä, esimerkiksi rohkeus pelkuruuden ja uhkarohkeuden välissä."
+   }
+  ],
+  "today": "Sanomme sitä etsiessämme kompromissia.",
+  "examples": [
+   "Ei kieltoa eikä vapaata, valitaan kultainen keskitie.",
+   "Kultainen keskitie on usein viisain."
+  ],
+  "quiz": {
+   "question": "Kuka kirjoitti aurea mediocritasista?",
+   "choices": [
+    "Horatius",
+    "Seneca",
+    "Caesar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kun-kissa-on-poissa-hiiret-hyppivat-poydalla",
+  "expression": "Kun kissa on poissa, hiiret hyppivät pöydällä",
+  "meaning": "Kun valvoja on poissa, kaikki tekevät mitä haluavat.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kansansanonta",
+  "hook": "Mitä hiiret tekevät ilman kissaa?",
+  "story": [
+   {
+    "title": "Ruokakomero",
+    "text": "Kissa vartioi ruokaa. Kun se oli poissa, hiiret tulivat esiin juhlimaan."
+   },
+   {
+    "title": "Pöydällä",
+    "text": "Suomalaisessa versiossa hiiret hyppivät suoraan keittiön pöydällä."
+   }
+  ],
+  "today": "Sanomme sitä, kun valvonnan puute houkuttelee riehumaan.",
+  "examples": [
+   "Opettaja lähti ja luokka riehui. Kun kissa on poissa…",
+   "Pomo on lomalla, hiiret hyppivät pöydällä."
+  ],
+  "quiz": {
+   "question": "Missä hiiret hyppivät?",
+   "choices": [
+    "Pöydällä",
+    "Kellarissa",
+    "Pihalla"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-parempi-pyy-pivossa-kuin-kymmenen-oksalla",
+  "expression": "Parempi pyy pivossa kuin kymmenen oksalla",
+  "meaning": "Vähän ja varmaa on parempi kuin paljon ja epävarmaa.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Metsästys",
+  "hook": "Mikä on pyy?",
+  "story": [
+   {
+    "title": "Metsälintu",
+    "text": "Pyy on pieni metsäkanalintu, jota suomalaiset ovat metsästäneet vuosisatoja. Pivo tarkoittaa kämmentä."
+   },
+   {
+    "title": "Varmuus",
+    "text": "Oksalla istuvat kymmenen pyytä voivat lentää pois milloin tahansa. Kämmenessä oleva on jo sinun."
+   }
+  ],
+  "today": "Neuvomme olemaan riskeeraamatta varmaa.",
+  "examples": [
+   "Ota se työ, parempi pyy pivossa.",
+   "Myy nyt, parempi pyy pivossa kuin kymmenen oksalla."
+  ],
+  "quiz": {
+   "question": "Mitä pivo tarkoittaa?",
+   "choices": [
+    "Pesää",
+    "Kämmentä",
+    "Puuta"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-tarttua-harkaa-sarvista",
+  "expression": "Tarttua härkää sarvista",
+  "meaning": "Käydä rohkeasti vaikean asian kimppuun.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Maatalous",
+  "hook": "Miksi tarttua sarviin?",
+  "story": [
+   {
+    "title": "Laitumella",
+    "text": "Vihainen härkä on vaarallinen. Sarvista tarttuva käy taisteluun suoraan pakenemisen sijaan."
+   },
+   {
+    "title": "Rohkeus",
+    "text": "Ilmaus tunnetaan monissa kielissä ja kuvaa ongelman kohtaamista silmästä silmään."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku toimii rohkeasti ja suoraan.",
+  "examples": [
+   "Hän tarttui härkää sarvista ja soitti pankkiin.",
+   "Meidän on tartuttava härkää sarvista."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus tarkoittaa?",
+   "choices": [
+    "Paeta",
+    "Käydä ongelman kimppuun",
+    "Ostaa karjaa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-ottaa-jotain-suolan-kanssa",
+  "expression": "Ottaa jotain suolan kanssa",
+  "meaning": "Suhtautua johonkin varauksella.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Antiikin Rooma",
+  "hook": "Mitä tekemistä suolalla on epäilyn kanssa?",
+  "story": [
+   {
+    "title": "Plinius",
+    "text": "Roomalainen Plinius vanhempi kuvasi vastamyrkyn, joka piti ottaa suolanjyvän kanssa."
+   },
+   {
+    "title": "Varaus",
+    "text": "Myöhemmin suolasta tuli kuva pienelle varaukselle, joka tekee epäilyttävät väitteet helpommin nieltäviksi."
+   }
+  ],
+  "today": "Sanomme sitä tiedoista, joihin ei pidä uskoa sokeasti.",
+  "examples": [
+   "Ota hänen juttunsa suolan kanssa.",
+   "Huhuun kannattaa suhtautua suolan kanssa."
+  ],
+  "quiz": {
+   "question": "Kuka kuvasi vastamyrkyn suolan kanssa?",
+   "choices": [
+    "Plinius vanhempi",
+    "Platon",
+    "Homeros"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-ei-nahda-metsaa-puilta",
+  "expression": "Ei nähdä metsää puilta",
+  "meaning": "Hukkua yksityiskohtiin ja menettää kokonaiskuva.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1700-luku",
+  "hook": "Miksi metsää ei näe?",
+  "story": [
+   {
+    "title": "Wieland",
+    "text": "Saksalainen kirjailija Christoph Martin Wieland käytti kuvaa vuonna 1768. Se levisi nopeasti."
+   },
+   {
+    "title": "Kokonaiskuva",
+    "text": "Joka tuijottaa jokaista puuta, ei huomaa seisovansa metsässä. Suomessa, metsien maassa, kuva osuu erityisen hyvin."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku kadottaa kokonaiskuvan.",
+  "examples": [
+   "Et näe metsää puilta.",
+   "Raportti hukkuu yksityiskohtiin, metsää ei näe puilta."
+  ],
+  "quiz": {
+   "question": "Kuka käytti kuvaa 1768?",
+   "choices": [
+    "Wieland",
+    "Runeberg",
+    "Goethe"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-myyda-nahka-ennen-kuin-karhu-on-kaadettu",
+  "expression": "Myydä nahka ennen kuin karhu on kaadettu",
+  "meaning": "Laskea voiton varaan ennen kuin sitä on.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Faabeli",
+  "hook": "Kuka myy nahan liian aikaisin?",
+  "story": [
+   {
+    "title": "Faabeli",
+    "text": "Aisopos ja La Fontaine kertoivat metsästäjistä, jotka myivät karhun taljan ennen kuin olivat saaneet karhua kiinni."
+   },
+   {
+    "title": "Varoitus",
+    "text": "Karhu pääsi karkuun, ja metsästäjät jäivät velkaa. Suomessa, karhun maassa, kuva on erityisen eloisa."
+   }
+  ],
+  "today": "Varoitamme iloitsemasta liian aikaisin.",
+  "examples": [
+   "Älä myy nahkaa ennen kuin karhu on kaadettu.",
+   "He kuluttavat jo bonuksen."
+  ],
+  "quiz": {
+   "question": "Kuka kertoi faabelin?",
+   "choices": [
+    "Aisopos ja La Fontaine",
+    "Aleksis Kivi",
+    "Grimmin veljekset"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-heittaa-pyyhe-kehaan",
+  "expression": "Heittää pyyhe kehään",
+  "meaning": "Luovuttaa.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Nyrkkeily",
+  "hook": "Kuka heittää pyyhkeen?",
+  "story": [
+   {
+    "title": "Kehässä",
+    "text": "Kun nyrkkeilijä ei enää jaksa, valmentaja heittää pyyhkeen kehään. Ottelu keskeytetään."
+   },
+   {
+    "title": "Antautuminen",
+    "text": "Nykyään ilmausta käytetään kaikista luovuttajista."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku luovuttaa.",
+  "examples": [
+   "Kolmannen yrityksen jälkeen hän heitti pyyhkeen kehään.",
+   "Älä heitä pyyhettä kehään vielä."
+  ],
+  "quiz": {
+   "question": "Kuka heittää pyyhkeen kehään?",
+   "choices": [
+    "Tuomari",
+    "Valmentaja",
+    "Yleisö"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-ei-kaikki-ole-kultaa-mika-kiiltaa",
+  "expression": "Ei kaikki ole kultaa, mikä kiiltää",
+  "meaning": "Kaunis pinta ei takaa arvoa.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Keskiaika",
+  "hook": "Mikä kiiltää olematta kultaa?",
+  "story": [
+   {
+    "title": "Kultasepän varovaisuus",
+    "text": "Messinki ja rikkikiisu kiiltävät kuin kulta. Kauppiaiden piti testata metalli ennen maksua."
+   },
+   {
+    "title": "Shakespeare",
+    "text": "Ajatus on vanha, ja Shakespeare teki sen kuuluisaksi Venetsian kauppiaassa: ”All that glisters is not gold.”"
+   }
+  ],
+  "today": "Varoitamme petollisesta pinnasta.",
+  "examples": [
+   "Tarjous houkuttaa, mutta ei kaikki ole kultaa, mikä kiiltää.",
+   "Kuuluisuus ei ole kaikki."
+  ],
+  "quiz": {
+   "question": "Missä Shakespearen näytelmässä ajatus on?",
+   "choices": [
+    "Hamlet",
+    "Venetsian kauppias",
+    "Macbeth"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-baabelin-sekamelska",
+  "expression": "Baabelin sekamelska",
+  "meaning": "Suuri sekasotku, erityisesti kielten.",
+  "level": 2,
+  "theme": "church",
+  "era": "Raamattu",
+  "hook": "Mitä Baabelissa tapahtui?",
+  "story": [
+   {
+    "title": "Torni taivaaseen",
+    "text": "Ensimmäisen Mooseksen kirjan mukaan ihmiset rakensivat tornin, jonka piti ulottua taivaaseen. Jumala sekoitti heidän kielensä, niin etteivät he ymmärtäneet toisiaan."
+   },
+   {
+    "title": "Sekasotku",
+    "text": "Rakentaminen pysähtyi. Siitä lähtien Baabel tarkoittaa kaaosta ja väärinkäsityksiä."
+   }
+  ],
+  "today": "Sanomme sitä sekasotkusta, jossa kukaan ei ymmärrä ketään.",
+  "examples": [
+   "Kokouksessa vallitsi Baabelin sekamelska.",
+   "Lentokentällä oli Baabelin sekamelska."
+  ],
+  "quiz": {
+   "question": "Mitä Jumala sekoitti?",
+   "choices": [
+    "Tiilet",
+    "Kielet",
+    "Piirustukset"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-heittaa-helmia-sioille",
+  "expression": "Heittää helmiä sioille",
+  "meaning": "Antaa arvokasta jollekulle, joka ei sitä arvosta.",
+  "level": 2,
+  "theme": "church",
+  "era": "Raamattu",
+  "hook": "Kuka sen sanoi?",
+  "story": [
+   {
+    "title": "Vuorisaarna",
+    "text": "Jeesus sanoo Matteuksen evankeliumissa: ”Älkää heittäkö helmiänne sioille, etteivät ne tallaisi niitä jalkoihinsa.”"
+   },
+   {
+    "title": "Kiittämättömät",
+    "text": "Nykyään se tarkoittaa hyvien sanojen tai lahjojen tuhlaamista ymmärtämättömälle."
+   }
+  ],
+  "today": "Sanomme sitä, kun vaiva valuu hukkaan.",
+  "examples": [
+   "Taiteen selittäminen hänelle on helmien heittämistä sioille.",
+   "Älä heitä helmiä sioille."
+  ],
+  "quiz": {
+   "question": "Missä evankeliumissa se on?",
+   "choices": [
+    "Matteus",
+    "Johannes",
+    "Luukas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-olla-seitsemannessa-taivaassa",
+  "expression": "Olla seitsemännessä taivaassa",
+  "meaning": "Olla äärimmäisen onnellinen.",
+  "level": 1,
+  "theme": "church",
+  "era": "Uskonnollinen perinne",
+  "hook": "Miksi juuri seitsemäs?",
+  "story": [
+   {
+    "title": "Taivaan kerrokset",
+    "text": "Juutalainen ja islamilainen perinne tuntee seitsemän taivasta. Ylin on lähimpänä Jumalaa."
+   },
+   {
+    "title": "Onnen huippu",
+    "text": "Seitsemännessä taivaassa oleva ei voi olla onnellisempi."
+   }
+  ],
+  "today": "Sanomme sitä rakastuneista ja onnellisista.",
+  "examples": [
+   "Kihlauksen jälkeen hän on seitsemännessä taivaassa.",
+   "Voiton jälkeen hän oli seitsemännessä taivaassa."
+  ],
+  "quiz": {
+   "question": "Montako taivasta juutalainen perinne tuntee?",
+   "choices": [
+    "Kolme",
+    "Seitsemän",
+    "Kymmenen"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-susi-lammasten-vaatteissa",
+  "expression": "Susi lammasten vaatteissa",
+  "meaning": "Paha ihminen, joka teeskentelee viatonta.",
+  "level": 1,
+  "theme": "church",
+  "era": "Raamattu",
+  "hook": "Kuka piiloutuu lampaan taljaan?",
+  "story": [
+   {
+    "title": "Vuorisaarna",
+    "text": "Jeesus varoittaa Matteuksen evankeliumissa vääristä profeetoista, jotka tulevat lammasten vaatteissa mutta ovat sisältä raatelevia susia."
+   },
+   {
+    "title": "Paimenen kuva",
+    "text": "Paimenet tunsivat suden. Vaarallisin on se, jota ei huomaa."
+   }
+  ],
+  "today": "Sanomme sitä tekopyhästä, jolla on pahat aikeet.",
+  "examples": [
+   "Ystävällinen neuvonantaja oli susi lammasten vaatteissa.",
+   "Varo susia lammasten vaatteissa."
+  ],
+  "quiz": {
+   "question": "Keistä Jeesus varoitti?",
+   "choices": [
+    "Vääristä profeetoista",
+    "Publikaaneista",
+    "Sotilaista"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-lahjahevosen-suuhun-ei-katsota",
+  "expression": "Lahjahevosen suuhun ei katsota",
+  "meaning": "Lahjaa ei pidä arvostella.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Myöhäisantiikki",
+  "hook": "Miksi hevosen suuhun katsotaan?",
+  "story": [
+   {
+    "title": "Hevosen ikä",
+    "text": "Hampaista näkee hevosen iän. Ostaja tarkisti ne siksi aina."
+   },
+   {
+    "title": "Hieronymus",
+    "text": "Sananlasku kirjattiin jo 300-luvulla kirkkoisä Hieronymuksen teksteihin."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku valittaa lahjasta.",
+  "examples": [
+   "Puhelin on vanha, mutta lahjahevosen suuhun ei katsota.",
+   "Älä valita, lahjahevosen suuhun ei katsota."
+  ],
+  "quiz": {
+   "question": "Mitä hevosen hampaista näkee?",
+   "choices": [
+    "Värin",
+    "Iän",
+    "Nopeuden"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-maalata-piru-seinalle",
+  "expression": "Maalata piru seinälle",
+  "meaning": "Kuvitella pahinta.",
+  "level": 1,
+  "theme": "church",
+  "era": "Kansanusko",
+  "hook": "Miksi pirua ei saa maalata?",
+  "story": [
+   {
+    "title": "Kansanusko",
+    "text": "Vanhan uskomuksen mukaan pirun saattoi kutsua paikalle mainitsemalla tai kuvaamalla hänet."
+   },
+   {
+    "title": "Synkkyys",
+    "text": "Joka maalaa pirun seinälle, kuvittelee onnettomuuksia ennen kuin ne tapahtuvat."
+   }
+  ],
+  "today": "Sanomme sitä turhasta synkkyydestä.",
+  "examples": [
+   "Älä maalaa pirua seinälle, kyllä se onnistuu.",
+   "Hän maalaa aina pirun seinälle."
+  ],
+  "quiz": {
+   "question": "Mitä pirun maalaamisesta pelättiin?",
+   "choices": [
+    "Että hän ilmestyy",
+    "Että maali on kallis",
+    "Että pappi suuttuu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-joka-kuoppaa-kaivaa-se-itse-siihen-lankeaa",
+  "expression": "Joka kuoppaa kaivaa, se itse siihen lankeaa",
+  "meaning": "Toiselle pahaa suunnitteleva kärsii itse.",
+  "level": 1,
+  "theme": "church",
+  "era": "Raamattu",
+  "hook": "Mistä kuoppa tulee?",
+  "story": [
+   {
+    "title": "Sananlaskujen kirja",
+    "text": "Ajatus on Raamatun Sananlaskujen kirjasta ja Saarnaajasta: joka kaivaa kuopan, putoaa siihen."
+   },
+   {
+    "title": "Metsästäjän ansa",
+    "text": "Kuva tulee eläinansoista: piilotettuun kuoppaan voi pudota myös kaivaja itse."
+   }
+  ],
+  "today": "Sanomme sitä, kun juonittelija joutuu omaan ansaansa.",
+  "examples": [
+   "Hän levitti juoruja ja menetti itse työnsä. Joka kuoppaa kaivaa…",
+   "Joka kuoppaa kaivaa, se itse siihen lankeaa."
+  ],
+  "quiz": {
+   "question": "Mistä ajatus on peräisin?",
+   "choices": [
+    "Kalevalasta",
+    "Raamatusta",
+    "Shakespearelta"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-kuin-kaksi-marjaa",
+  "expression": "Kuin kaksi marjaa",
+  "meaning": "Hyvin samannäköiset.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansankieli",
+  "hook": "Miksi juuri marjat?",
+  "story": [
+   {
+    "title": "Mustikat ja puolukat",
+    "text": "Saman varvun marjat ovat lähes identtisiä. Suomen metsissä marjoja on ollut aina kaikkialla."
+   },
+   {
+    "title": "Kaksoset",
+    "text": "Ilmausta käytetään erityisesti sisaruksista ja kaksosista."
+   }
+  ],
+  "today": "Sanomme sitä hyvin samannäköisistä ihmisistä.",
+  "examples": [
+   "Kaksoset ovat kuin kaksi marjaa.",
+   "Isä ja poika ovat kuin kaksi marjaa."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus tarkoittaa?",
+   "choices": [
+    "Makeita",
+    "Samannäköisiä",
+    "Pieniä"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-vetaa-lonkkaa",
+  "expression": "Vetää lonkkaa",
+  "meaning": "Laiskotella, ottaa rennosti.",
+  "level": 1,
+  "theme": "war",
+  "era": "Sotilasslangi",
+  "hook": "Mitä lonkalla on tekemistä laiskuuden kanssa?",
+  "story": [
+   {
+    "title": "Armeijan kieli",
+    "text": "Ilmaus liitetään usein armeijaslangiin: lonkkaa vedetään, kun maataan kyljellään eikä tehdä mitään."
+   },
+   {
+    "title": "Epävarma tausta",
+    "text": "Tarkka alkuperä on kuitenkin epäselvä. Ilmaus on nykyään kaikkien suomalaisten puhekieltä."
+   }
+  ],
+  "today": "Sanomme sitä löhöilystä ja lepäämisestä.",
+  "examples": [
+   "Lomalla vedin vain lonkkaa.",
+   "Älä vedä lonkkaa, töitä riittää."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus tarkoittaa?",
+   "choices": [
+    "Tanssia",
+    "Laiskotella",
+    "Juosta"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-sisu",
+  "expression": "Sisu",
+  "meaning": "Sitkeys, joka saa jatkamaan toivottomassakin tilanteessa.",
+  "level": 2,
+  "theme": "war",
+  "era": "Talvisota 1939–1940",
+  "hook": "Voiko sisua kääntää?",
+  "story": [
+   {
+    "title": "Vanha sana",
+    "text": "Sisu on vanha suomen sana, joka on alun perin tarkoittanut ihmisen sisintä. Siitä tuli luonteen voiman nimitys."
+   },
+   {
+    "title": "Talvisota",
+    "text": "Talvisodassa 1939–1940 kansainvälinen lehdistö teki sanan tunnetuksi: Time-lehti kirjoitti suomalaisten sisusta vuonna 1940."
+   }
+  ],
+  "today": "Sanomme sitä sitkeästä yrittämisestä.",
+  "examples": [
+   "Hän voitti sairauden sisulla.",
+   "Tarvitaan vähän sisua."
+  ],
+  "quiz": {
+   "question": "Mitä sisu alun perin tarkoitti?",
+   "choices": [
+    "Lunta",
+    "Ihmisen sisintä",
+    "Sotaa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-juosta-paa-kolmantena-jalkana",
+  "expression": "Juosta pää kolmantena jalkana",
+  "meaning": "Kiirehtiä hirveästi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansankieli",
+  "hook": "Miten pää voi olla jalka?",
+  "story": [
+   {
+    "title": "Kiireen kuva",
+    "text": "Joka juoksee niin kovaa, että pää kurkottaa eteen, näyttää siltä, että pää olisi kolmas jalka."
+   },
+   {
+    "title": "Arjen kiire",
+    "text": "Ilmaus kuvaa hyvin nykyistä elämänrytmiä."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku on hirveässä kiireessä.",
+  "examples": [
+   "Juoksin koko aamun pää kolmantena jalkana.",
+   "Ennen joulua kaikki juoksevat pää kolmantena jalkana."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus tarkoittaa?",
+   "choices": [
+    "Kompastua",
+    "Kiirehtiä",
+    "Kävellä hitaasti"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-ei-tikkua-ristiin",
+  "expression": "Ei tikkua ristiin",
+  "meaning": "Ei tehdä mitään.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansankieli",
+  "hook": "Mikä tikku ristiin?",
+  "story": [
+   {
+    "title": "Pienin mahdollinen työ",
+    "text": "Kahden tikun asettaminen ristiin on pienin mahdollinen teko. Joka ei pane edes tikkua ristiin, ei tee mitään."
+   },
+   {
+    "title": "Laiskuus",
+    "text": "Ilmausta käytetään moitteena: hän ei pannut tikkua ristiin."
+   }
+  ],
+  "today": "Sanomme sitä täydestä laiskuudesta.",
+  "examples": [
+   "Hän ei pannut tikkua ristiin koko viikolla.",
+   "Muut tekivät työt, hän ei tikkua ristiin."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus kuvaa?",
+   "choices": [
+    "Uskoa",
+    "Laiskuutta",
+    "Rakentamista"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "fi-olla-kuin-kala-vedessa",
+  "expression": "Olla kuin kala vedessä",
+  "meaning": "Viihtyä täydellisesti.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Kansankieli",
+  "hook": "Missä kala viihtyy?",
+  "story": [
+   {
+    "title": "Oma elementti",
+    "text": "Kala on vedessä kotonaan, se liikkuu vaivatta. Rannalla se sätkii avuttomana."
+   },
+   {
+    "title": "Järvien maa",
+    "text": "Tuhansien järvien maassa kuva on luonteva: jokainen on joskus nähnyt kalan uivan."
+   }
+  ],
+  "today": "Sanomme sitä, kun joku on omassa elementissään.",
+  "examples": [
+   "Lavalla hän on kuin kala vedessä.",
+   "Uudessa työssä olin kuin kala vedessä."
+  ],
+  "quiz": {
+   "question": "Mitä ilmaus tarkoittaa?",
+   "choices": [
+    "Kastua",
+    "Viihtyä täysin",
+    "Uida huonosti"
+   ],
+   "answer": 1
+  }
  }
 ]

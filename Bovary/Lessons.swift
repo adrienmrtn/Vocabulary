@@ -242,7 +242,7 @@ enum LessonText {
             if let strong { text[range].foregroundColor = strong }
         }
         for range in italic {
-            text[range].font = Font.figtree(size).italic()
+            text[range].font = Font.figtree(size).readingItalic()
         }
         for range in highlighted {
             text[range].link = nil
@@ -357,7 +357,7 @@ struct LessonPage: View {
                 .scaledToFit()
                 .frame(width: 20, height: 20)
                 .accessibilityHidden(true)
-            Text(tr(label).uppercased())
+            Text(tr(label).uppercased(with: Translations.locale))
                 .font(.figtree(12, .bold))
                 .kerning(0.8)
                 .foregroundStyle(Color.ink)
@@ -385,7 +385,7 @@ struct LessonPage: View {
                     .lineLimit(isWord ? 1 : 2)
                     .minimumScaleFactor(0.5)
                     .accessibilityAddTraits(.isHeader)
-                if let pronunciation = lesson.pronunciation {
+                if let pronunciation = lesson.pronunciation, !pronunciation.isEmpty {
                     Text(pronunciation)
                         .font(.figtree(16, .medium))
                         .foregroundStyle(Color.muted)
@@ -554,7 +554,7 @@ struct TypeCover: View {
                 VStack(alignment: .leading, spacing: 12) {
                     Spacer(minLength: 0)
                     Text(lesson.kind == .quote ? lesson.quotation : lesson.title)
-                        .font(.system(size: 30, weight: .semibold, design: .serif).italic())
+                        .font(.system(size: 30, weight: .semibold, design: .serif).readingItalic())
                         .foregroundStyle(.white)
                         .lineSpacing(3)
                         .lineLimit(5)
@@ -883,7 +883,7 @@ struct LessonView: View {
                     .scaledToFit()
                     .frame(width: 20, height: 20)
                     .accessibilityHidden(true)
-                Text(tr("Definition").uppercased())
+                Text(tr("Definition").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
                     .kerning(0.8)
                     .foregroundStyle(Color.brandBlue)
@@ -910,12 +910,12 @@ struct LessonView: View {
             }
             if let example = step.quote, !example.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(tr("In a sentence").uppercased())
+                    Text(tr("In a sentence").uppercased(with: Translations.locale))
                         .font(.figtree(11, .bold))
                         .kerning(0.8)
                         .foregroundStyle(Color.muted)
-                    Text(verbatim: "« \(example) »")
-                        .font(.system(size: 18, design: .serif).italic())
+                    Text(verbatim: Quotes.wrap(example))
+                        .font(.system(size: 18, design: .serif).readingItalic())
                         .foregroundStyle(Color.ink)
                         .lineSpacing(3)
                         .fixedSize(horizontal: false, vertical: true)
@@ -960,9 +960,9 @@ struct LessonView: View {
         for run in text.runs where run.inlinePresentationIntent?.contains(.stronglyEmphasized) == true {
             marked.append(run.range)
         }
-        text.font = Font.system(size: 22, design: .serif).italic()
+        text.font = Font.system(size: 22, design: .serif).readingItalic()
         for range in marked {
-            text[range].font = Font.system(size: 22, weight: .semibold, design: .serif).italic()
+            text[range].font = Font.system(size: 22, weight: .semibold, design: .serif).readingItalic()
             text[range].foregroundColor = Color.blueDark
             text[range].backgroundColor = Color.bMint
         }
