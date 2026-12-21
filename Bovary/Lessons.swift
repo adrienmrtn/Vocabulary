@@ -45,6 +45,34 @@ struct Lesson: Identifiable, Decodable, Hashable {
     static func == (a: Lesson, b: Lesson) -> Bool { a.id == b.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
 
+    private enum CodingKeys: String, CodingKey {
+        case id, kind, title, pronunciation, hand, hook, cover, steps
+    }
+
+    /// Tolerant: a lesson with no picture (a quotation by a writer of whom we
+    /// have none) gets a typographic cover; a missing line is left empty.
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        id = try container.decode(String.self, forKey: .id)
+        kind = (try? container.decodeIfPresent(Kind.self, forKey: .kind)) ?? .word
+        title = try container.decode(String.self, forKey: .title)
+        pronunciation = try container.decodeIfPresent(String.self, forKey: .pronunciation)
+        hand = (try container.decodeIfPresent(String.self, forKey: .hand)) ?? ""
+        hook = (try container.decodeIfPresent(String.self, forKey: .hook)) ?? ""
+        cover = (try container.decodeIfPresent(String.self, forKey: .cover)) ?? ""
+        steps = (try container.decodeIfPresent([LessonStep].self, forKey: .steps)) ?? []
+    }
+
+    /// No picture to show: the cover is set in type instead.
+    var hasPicture: Bool { !cover.isEmpty }
+
+    /// For a quotation: the words themselves, without their marks, for its cover.
+    var quotation: String {
+        let raw = steps.first(where: { $0.type == "quote" })?.quote ?? title
+        return String(LessonText.styled(raw, size: 16).characters)
+            .trimmingCharacters(in: CharacterSet(charactersIn: "«»“”\" \u{00A0}"))
+    }
+
     /// For a word: its short meaning, as the catalogue gives it.
     var definition: String? {
         guard kind == .word, let word = Catalog.word(for: id) else { return nil }
@@ -237,6 +265,8 @@ struct LessonPage: View {
     /// Says that more pages wait below: on the first pages of the feed, until
     /// the member has scrolled a few times.
     var hint: Bool = false
+    /// The room kept free at the bottom for the floating tab bar.
+    var bottomRoom: CGFloat = 110
     let open: () -> Void
     @State private var liked = false
 
@@ -250,7 +280,7 @@ struct LessonPage: View {
             VStack(alignment: .leading, spacing: 0) {
                 // The picture runs edge to edge under the status bar and ends
                 // on a curve; like and share sit on its lower corner.
-                LessonCover(name: lesson.cover)
+                LessonCover(name: lesson.cover, lesson: lesson)
                     .frame(width: proxy.size.width, height: proxy.size.height * 0.5)
                     .clipped()
                     .clipShape(ArcBottom())
@@ -291,7 +321,7 @@ struct LessonPage: View {
                 ScrollHint(text: hint ? tr("Swipe up for more words") : nil)
                     .padding(.top, 10)
                     // The tab bar sits below.
-                    .padding(.bottom, 74)
+                    .padding(.bottom, bottomRoom)
             }
             .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
         }
@@ -447,21 +477,18 @@ struct ScrollHint: View {
                     .minimumScaleFactor(0.8)
             }
             Image(systemName: "chevron.down")
-                .font(.system(size: 13, weight: .bold))
-                .offset(y: bob ? 3 : -2)
+                .font(.system(size: 15, weight: .heavy))
+                .offset(y: bob ? 3 : -3)
                 // Scoped to the chevron, so the endless bob never moves the feed.
                 .animation(reduceMotion ? nil : Animation.easeInOut(duration: 0.9).repeatForever(autoreverses: true), value: bob)
         }
-        .foregroundStyle(text == nil ? Color.muted.opacity(0.6) : Color.brandBlue)
-        .padding(.horizontal, text == nil ? 0 : 14)
-        .frame(height: 28)
-        .background {
-            if text != nil {
-                Capsule().fill(Color.blueTint)
-            }
-        }
+        .foregroundStyle(Color.brandBlue)
+        .padding(.horizontal, text == nil ? 12 : 14)
+        .frame(height: 30)
+        .background(Capsule().fill(Color.blueTint))
+        .overlay(Capsule().strokeBorder(Color.brandBlue.opacity(0.18), lineWidth: 1))
         .frame(maxWidth: .infinity)
-        .accessibilityHidden(text == nil)
+        .accessibilityLabel(text ?? tr("Swipe up for more words"))
         .onAppear {
             guard !reduceMotion else { return }
             bob = true
@@ -476,13 +503,17 @@ struct LessonCover: View {
     let name: String
     /// A thumbnail in a list: the drawing gets a thinner margin.
     var compact = false
+    /// The lesson itself, for a cover set in type when it has no picture.
+    var lesson: Lesson? = nil
 
     static func isKitArt(_ name: String) -> Bool {
         name.hasPrefix("scene_") || name.hasPrefix("obj_") || name.hasPrefix("mascot_")
     }
 
     var body: some View {
-        if Self.isKitArt(name) {
+        if name.isEmpty, let lesson {
+            TypeCover(lesson: lesson, compact: compact)
+        } else if Self.isKitArt(name) {
             ZStack {
                 LinearGradient(colors: [Color.blueTint, Color.bMint], startPoint: .top, endPoint: .bottom)
                 Image(name)
@@ -494,6 +525,52 @@ struct LessonCover: View {
             }
         } else {
             LessonPicture(name: name, fill: true)
+        }
+    }
+}
+
+/// The cover of a lesson that has no picture, a quotation most often: the
+/// words set large in white on the brand's blue, under a great quotation
+/// mark, and who said them.
+struct TypeCover: View {
+    let lesson: Lesson
+    var compact = false
+
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            LinearGradient(colors: [Color.brandBlue, Color.blueDark], startPoint: .topLeading, endPoint: .bottomTrailing)
+            Text(verbatim: "\u{201C}")
+                .font(.system(size: compact ? 70 : 220, weight: .bold, design: .serif))
+                .foregroundStyle(Color.white.opacity(0.16))
+                .offset(x: compact ? 4 : 14, y: compact ? -14 : -40)
+                .accessibilityHidden(true)
+            if compact {
+                Image(lesson.kind.art)
+                    .resizable()
+                    .scaledToFit()
+                    .padding(14)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else {
+                VStack(alignment: .leading, spacing: 12) {
+                    Spacer(minLength: 0)
+                    Text(lesson.kind == .quote ? lesson.quotation : lesson.title)
+                        .font(.system(size: 30, weight: .semibold, design: .serif).italic())
+                        .foregroundStyle(.white)
+                        .lineSpacing(3)
+                        .lineLimit(5)
+                        .minimumScaleFactor(0.6)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if !lesson.hand.isEmpty {
+                        Text(verbatim: "— \(lesson.hand)")
+                            .font(.figtree(15, .semibold))
+                            .foregroundStyle(Color.white.opacity(0.75))
+                    }
+                }
+                .padding(.horizontal, 28)
+                .padding(.top, 70)
+                .padding(.bottom, 44)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
+            }
         }
     }
 }
@@ -519,14 +596,18 @@ struct LessonView: View {
     @State private var opened = Date()
     @State private var cheering = false
 
-    private var count: Int { lesson.steps.count }
+    /// The passages: for a word, its meaning and the word at work first, then
+    /// the story the lesson tells.
+    private var steps: [LessonStep] { LessonIntro.steps(of: lesson) }
+
+    private var count: Int { steps.count }
     private var finished: Bool { revealed >= count }
 
     /// The passage just shown is a question with no right answer yet.
     private var locked: Bool {
         let index = revealed - 1
-        guard lesson.steps.indices.contains(index) else { return false }
-        let step = lesson.steps[index]
+        guard steps.indices.contains(index) else { return false }
+        let step = steps[index]
         return step.type == "quiz" && picked[index] != step.answer
     }
 
@@ -548,7 +629,7 @@ struct LessonView: View {
                                     passage(index)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading)
-                                .transition(entrance(lesson.steps[index]))
+                                .transition(entrance(steps[index]))
                             }
                         }
                         .padding(.horizontal, 24)
@@ -681,8 +762,9 @@ struct LessonView: View {
 
     @ViewBuilder
     private func passage(_ index: Int) -> some View {
-        let step = lesson.steps[index]
+        let step = steps[index]
         switch step.type {
+        case "intro": introBlock(step)
         case "image": picture(step)
         case "question": headline(step.text ?? "", size: 24)
         case "title": titleBlock(step)
@@ -788,6 +870,66 @@ struct LessonView: View {
             .padding(20)
             .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.blueTint))
             .padding(.top, 6)
+        }
+    }
+
+    /// The word's card, before its story: the word, how it sounds, what it
+    /// means, and a sentence that uses it.
+    private func introBlock(_ step: LessonStep) -> some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(spacing: 6) {
+                Image("obj_openbook")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 20, height: 20)
+                    .accessibilityHidden(true)
+                Text(tr("Definition").uppercased())
+                    .font(.figtree(12, .bold))
+                    .kerning(0.8)
+                    .foregroundStyle(Color.brandBlue)
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                Text(step.word ?? "")
+                    .font(.slab(42))
+                    .foregroundStyle(Color.blueDark)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                    .accessibilityAddTraits(.isHeader)
+                if let meta = step.meta, !meta.isEmpty {
+                    Text(meta)
+                        .font(.figtree(15))
+                        .foregroundStyle(Color.muted)
+                }
+            }
+            if let text = step.text {
+                Text(text)
+                    .font(.figtree(20, .medium))
+                    .foregroundStyle(Color.ink)
+                    .lineSpacing(4)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if let example = step.quote, !example.isEmpty {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(tr("In a sentence").uppercased())
+                        .font(.figtree(11, .bold))
+                        .kerning(0.8)
+                        .foregroundStyle(Color.muted)
+                    Text(verbatim: "« \(example) »")
+                        .font(.system(size: 18, design: .serif).italic())
+                        .foregroundStyle(Color.ink)
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(16)
+                .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(20)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.blueTint))
+        .overlay(alignment: .leading) {
+            Capsule().fill(Color.brandBlue).frame(width: 4).padding(.vertical, 18)
         }
     }
 
@@ -1068,5 +1210,39 @@ private struct LessonBravo: View {
             fallen = true
             withAnimation(still ? .easeInOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.6)) { shown = true }
         }
+    }
+}
+
+/// What a word's lesson opens with: its meaning and a sentence that uses it,
+/// before the story. Taken from the catalogue of the language; failing that,
+/// from the lesson itself (the passage that follows the word's card).
+enum LessonIntro {
+    private static var cache: [String: [LessonStep]] = [:]
+
+    static func steps(of lesson: Lesson) -> [LessonStep] {
+        guard lesson.kind == .word else { return lesson.steps }
+        let key = Translations.language.rawValue + "|" + lesson.id
+        if let kept = cache[key] { return kept }
+        var result = lesson.steps
+        if let intro = intro(of: lesson) { result.insert(intro, at: 0) }
+        cache[key] = result
+        return result
+    }
+
+    private static func intro(of lesson: Lesson) -> LessonStep? {
+        if let word = Catalog.word(for: lesson.id) {
+            var meta: [String] = []
+            if !word.pronunciation.isEmpty { meta.append("/\(word.pronunciation)/") }
+            if !word.partOfSpeech.isEmpty { meta.append(word.partOfSpeech) }
+            return LessonStep(type: "intro", text: word.meaning, word: lesson.title,
+                              meta: meta.joined(separator: " · "), quote: word.example)
+        }
+        // No entry in the catalogue: the meaning the lesson gives after the word's card.
+        guard let at = lesson.steps.firstIndex(where: { $0.type == "word" }),
+              let next = lesson.steps[(at + 1)...].first(where: { $0.type == "text" }),
+              let text = next.text else { return nil }
+        let plain = String(LessonText.styled(text, size: 16).characters)
+        return LessonStep(type: "intro", text: plain, word: lesson.title,
+                          meta: lesson.pronunciation ?? lesson.steps[at].meta, quote: nil)
     }
 }
