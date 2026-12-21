@@ -11,6 +11,10 @@ on:
         description: "Also write the missing fields (App Store: privacy and support URLs, copyright, reviewer notes; Google Play: contact e-mail and website)"
         type: boolean
         default: false
+      testflight_build:
+        description: "Build number to hand to the internal TestFlight testers (empty: none)"
+        type: string
+        default: ""
       start_build:
         description: "Also start an Xcode Cloud build of main (the one a push to main starts)"
         type: boolean
@@ -53,6 +57,15 @@ jobs:
         run: bundle exec ruby fastlane/play_status.rb
         env:
           PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+      - name: Hand the build to the TestFlight testers
+        if: inputs.testflight_build != ''
+        run: bundle exec ruby fastlane/asc_testflight.rb
+        env:
+          BUILD_NUMBER: ${{ inputs.testflight_build }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       - name: Start an Xcode Cloud build
         if: inputs.start_build
         continue-on-error: true
