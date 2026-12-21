@@ -2074,5 +2074,995 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "nb-ga-over-styr",
+  "expression": "Gå over styr",
+  "meaning": "Mislykkes, ende i kaos.",
+  "level": 1,
+  "theme": "sea",
+  "era": "1700-tallet",
+  "hook": "Hva er et styr?",
+  "story": [
+   {
+    "title": "Roret",
+    "text": "Styr betyr ror. Et skip som går over styr, kan ikke lenger styres."
+   },
+   {
+    "title": "Planer som havarerer",
+    "text": "Uttrykket brukes om alt som går ut av kontroll."
+   }
+  ],
+  "today": "Om planer som mislykkes.",
+  "examples": [
+   "Festen gikk helt over styr.",
+   "Planene gikk over styr."
+  ],
+  "quiz": {
+   "question": "Hva betyr styr?",
+   "choices": [
+    "Ror",
+    "Stjerne",
+    "Stormast"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-sette-kjepper-i-hjulene",
+  "expression": "Sette kjepper i hjulene",
+  "meaning": "Hindre noen med vilje.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1700-tallet",
+  "hook": "Hva skjer med hjulet?",
+  "story": [
+   {
+    "title": "Vognen",
+    "text": "En kjepp mellom eikene stopper et vognhjul brått."
+   },
+   {
+    "title": "Sabotasje",
+    "text": "Uttrykket brukes om å legge hindringer i veien for andre."
+   }
+  ],
+  "today": "Om sabotasje.",
+  "examples": [
+   "Opposisjonen setter kjepper i hjulene.",
+   "Ikke sett kjepper i hjulene for meg."
+  ],
+  "quiz": {
+   "question": "Hva stopper hjulet?",
+   "choices": [
+    "En kjepp",
+    "En stein",
+    "En hund"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-snakke-rett-fra-levra",
+  "expression": "Snakke rett fra levra",
+  "meaning": "Si det man mener, ærlig og direkte.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkelig",
+  "hook": "Hvorfor levra?",
+  "story": [
+   {
+    "title": "Følelsenes sete",
+    "text": "I gammel folketro var leveren et sete for følelser og liv."
+   },
+   {
+    "title": "Ærlighet",
+    "text": "Det som kom fra levra, var uten pynt."
+   }
+  ],
+  "today": "Om ærlig tale.",
+  "examples": [
+   "Hun snakket rett fra levra.",
+   "Nå skal jeg snakke rett fra levra."
+  ],
+  "quiz": {
+   "question": "Hva ble leveren sett som?",
+   "choices": [
+    "Følelsenes sete",
+    "Mot",
+    "Hukommelse"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ta-deg-en-bolle",
+  "expression": "Ta deg en bolle",
+  "meaning": "Slapp av, ikke overreager.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1990-tallet",
+  "hook": "Hvorfor en bolle?",
+  "story": [
+   {
+    "title": "Moderne slang",
+    "text": "Uttrykket ble vanlig i norsk ungdomsspråk mot slutten av 1900-tallet."
+   },
+   {
+    "title": "Bakverk som trøst",
+    "text": "En bolle er hverdagstrøst. Den som tar en bolle, roer seg ned."
+   }
+  ],
+  "today": "Sies til noen som blir for opphisset.",
+  "examples": [
+   "Ta deg en bolle, det er bare et spill.",
+   "Han burde ta seg en bolle."
+  ],
+  "quiz": {
+   "question": "Hva betyr uttrykket?",
+   "choices": [
+    "Slapp av",
+    "Spis frokost",
+    "Kom hit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-skyte-gullfuglen",
+  "expression": "Skyte gullfuglen",
+  "meaning": "Ha stor flaks, gjøre et kupp.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1800-tallet",
+  "hook": "Hvilken fugl?",
+  "story": [
+   {
+    "title": "Eventyrfuglen",
+    "text": "Gullfuglen er kjent fra eventyr, der en sjelden fugl av gull bringer lykke."
+   },
+   {
+    "title": "Usikker kilde",
+    "text": "Nøyaktig hvor uttrykket stammer fra, er usikkert."
+   }
+  ],
+  "today": "Om store gevinster.",
+  "examples": [
+   "Han skjøt gullfuglen med aksjene.",
+   "Vi har ikke akkurat skutt gullfuglen."
+  ],
+  "quiz": {
+   "question": "Hvor kjenner vi gullfuglen fra?",
+   "choices": [
+    "Eventyr",
+    "Bibelen",
+    "Sagaene"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-snu-kappen-etter-vinden",
+  "expression": "Snu kappen etter vinden",
+  "meaning": "Skifte mening etter hva som lønner seg.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Middelalderen",
+  "hook": "Hvorfor kappen?",
+  "story": [
+   {
+    "title": "Vandreren",
+    "text": "En vandrer snur kappen slik at den beskytter mot vinden der den kommer fra."
+   },
+   {
+    "title": "Opportunisme",
+    "text": "Uttrykket brukes om den som alltid følger flertallet."
+   }
+  ],
+  "today": "Om opportunister.",
+  "examples": [
+   "Politikeren snur kappen etter vinden.",
+   "Han snudde kappen etter vinden."
+  ],
+  "quiz": {
+   "question": "Hva gjør vandreren?",
+   "choices": [
+    "Beskytter seg mot vinden",
+    "Danser",
+    "Flyr"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-holde-sto-kurs",
+  "expression": "Holde stø kurs",
+  "meaning": "Holde fast ved sin retning.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Seilskutetiden",
+  "hook": "Hvorfor stø?",
+  "story": [
+   {
+    "title": "Rorsmannen",
+    "text": "En god rorsmann holder skipet rett på kursen, selv i grov sjø."
+   },
+   {
+    "title": "Lederskap",
+    "text": "Uttrykket brukes om ledere som ikke lar seg rive med."
+   }
+  ],
+  "today": "Om fasthet.",
+  "examples": [
+   "Vi må holde stø kurs.",
+   "Regjeringen holdt stø kurs."
+  ],
+  "quiz": {
+   "question": "Hvem holder kursen?",
+   "choices": [
+    "Rorsmannen",
+    "Kokken",
+    "Passasjeren"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ha-vind-i-seilene",
+  "expression": "Ha vind i seilene",
+  "meaning": "Ha medgang.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Seilskutetiden",
+  "hook": "Hvorfor vind?",
+  "story": [
+   {
+    "title": "Seilskuten",
+    "text": "Uten vind lå seilskuten stille."
+   },
+   {
+    "title": "Medgang",
+    "text": "Med vind i seilene går det fort og lett."
+   }
+  ],
+  "today": "Om suksess.",
+  "examples": [
+   "Partiet har vind i seilene.",
+   "Bedriften har vind i seilene."
+  ],
+  "quiz": {
+   "question": "Hva trenger seilskuten?",
+   "choices": [
+    "Vind",
+    "Motor",
+    "Årer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-like-barn-leker-best",
+  "expression": "Like barn leker best",
+  "meaning": "Folk som ligner, trives sammen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkelig",
+  "hook": "Er det sant?",
+  "story": [
+   {
+    "title": "Gammelt ordtak",
+    "text": "Ordtaket finnes i mange varianter i norsk folketradisjon."
+   },
+   {
+    "title": "Sosiologi",
+    "text": "Forskere kaller det homofili: vi søker likesinnede."
+   }
+  ],
+  "today": "Om vennskap og grupper.",
+  "examples": [
+   "De to er alltid sammen; like barn leker best.",
+   "Like barn leker best."
+  ],
+  "quiz": {
+   "question": "Hva betyr ordtaket?",
+   "choices": [
+    "Like folk trives sammen",
+    "Barn er like",
+    "Lek er viktig"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-borte-bra-hjemme-best",
+  "expression": "Borte bra, men hjemme best",
+  "meaning": "Det er fint å reise, men best å komme hjem.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkelig",
+  "hook": "Hvor kommer det fra?",
+  "story": [
+   {
+    "title": "Folkevisdom",
+    "text": "Ordtaket finnes i mange land."
+   },
+   {
+    "title": "Hjemlengsel",
+    "text": "Det sies gjerne når man kommer hjem fra ferie."
+   }
+  ],
+  "today": "Om hjemkomst.",
+  "examples": [
+   "Borte bra, men hjemme best.",
+   "Etter tre uker i Spania: borte bra, men hjemme best."
+  ],
+  "quiz": {
+   "question": "Når sier man det?",
+   "choices": [
+    "Når man kommer hjem",
+    "Når man drar",
+    "Når man flytter"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-sette-taering-etter-naering",
+  "expression": "Sette tæring etter næring",
+  "meaning": "Bruke ikke mer enn man tjener.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1700-tallet",
+  "hook": "Hva er tæring?",
+  "story": [
+   {
+    "title": "Forbruk og inntekt",
+    "text": "Tæring er det man bruker. Næring er det man tjener."
+   },
+   {
+    "title": "Husholdning",
+    "text": "Rådet stammer fra gamle husholdningsbøker."
+   }
+  ],
+  "today": "Om ansvarlig økonomi.",
+  "examples": [
+   "Kommunen må sette tæring etter næring.",
+   "Vi setter tæring etter næring."
+  ],
+  "quiz": {
+   "question": "Hva er næring?",
+   "choices": [
+    "Inntekt",
+    "Mat",
+    "Sykdom"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-feie-for-egen-dor",
+  "expression": "Feie for egen dør",
+  "meaning": "Se på egne feil før man kritiserer andre.",
+  "level": 1,
+  "theme": "church",
+  "era": "1700-tallet",
+  "hook": "Hvilken dør?",
+  "story": [
+   {
+    "title": "Gaten",
+    "text": "Hver huseier skulle feie gaten foran sitt hus."
+   },
+   {
+    "title": "Goethe",
+    "text": "Goethe skrev at hvis alle feier foran sin dør, blir hele byen ren."
+   }
+  ],
+  "today": "Om selvkritikk.",
+  "examples": [
+   "Partiet bør feie for egen dør.",
+   "Fei for egen dør først."
+  ],
+  "quiz": {
+   "question": "Hvem skrev om å feie?",
+   "choices": [
+    "Goethe",
+    "Ibsen",
+    "Holberg"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-kaste-stein-i-glasshus",
+  "expression": "Kaste stein når man sitter i glasshus",
+  "meaning": "Kritisere andre for det man selv gjør.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Middelalderen",
+  "hook": "Hvor gammelt er ordtaket?",
+  "story": [
+   {
+    "title": "Chaucer",
+    "text": "En tidlig form finnes hos Chaucer på 1300-tallet."
+   },
+   {
+    "title": "Det skjøre glasset",
+    "text": "Den som bor bak glass, er lett å ramme."
+   }
+  ],
+  "today": "Om dobbeltmoral.",
+  "examples": [
+   "Den som sitter i glasshus, bør ikke kaste stein.",
+   "Han kaster stein i glasshus."
+  ],
+  "quiz": {
+   "question": "Hva handler det om?",
+   "choices": [
+    "Dobbeltmoral",
+    "Arkitektur",
+    "Sport"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-dansen-rundt-gullkalven",
+  "expression": "Dansen rundt gullkalven",
+  "meaning": "Å dyrke penger og rikdom.",
+  "level": 2,
+  "theme": "church",
+  "era": "Oldtiden",
+  "hook": "Hvem danset?",
+  "story": [
+   {
+    "title": "Andre Mosebok",
+    "text": "Mens Moses var på Sinai, laget israelittene en kalv av gull og danset rundt den."
+   },
+   {
+    "title": "Moses' vrede",
+    "text": "Moses knuste lovtavlene da han så det."
+   }
+  ],
+  "today": "Om grådighet.",
+  "examples": [
+   "Finanskrisen var en dans rundt gullkalven.",
+   "De danset rundt gullkalven."
+  ],
+  "quiz": {
+   "question": "Hvor står historien?",
+   "choices": [
+    "Andre Mosebok",
+    "Edda",
+    "Iliaden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-legge-kortene-pa-bordet",
+  "expression": "Legge kortene på bordet",
+  "meaning": "Være åpen om hva man har og vil.",
+  "level": 1,
+  "theme": "trade",
+  "era": "1800-tallet",
+  "hook": "Hvilket spill?",
+  "story": [
+   {
+    "title": "Kortspill",
+    "text": "I kortspill legger man til slutt kortene opp."
+   },
+   {
+    "title": "Forhandling",
+    "text": "I forhandlinger betyr det å slutte å bløffe."
+   }
+  ],
+  "today": "Om åpenhet.",
+  "examples": [
+   "Nå legger vi kortene på bordet.",
+   "Han la kortene på bordet."
+  ],
+  "quiz": {
+   "question": "Hvor kommer bildet fra?",
+   "choices": [
+    "Kortspill",
+    "Sjakk",
+    "Fotball"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-kaste-ut-barnet-med-badevannet",
+  "expression": "Kaste ut barnet med badevannet",
+  "meaning": "Fjerne noe verdifullt sammen med det dårlige.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "1500-tallet",
+  "hook": "Hvem kastet ut et barn?",
+  "story": [
+   {
+    "title": "Thomas Murner",
+    "text": "Den tyske munken Thomas Murner brukte bildet i 1512."
+   },
+   {
+    "title": "Felles bad",
+    "text": "Hele familien badet i samme vann. Til slutt var vannet så grumsete at et barn kunne forsvinne."
+   }
+  ],
+  "today": "Om overdrevne reformer.",
+  "examples": [
+   "Ikke kast ut barnet med badevannet.",
+   "Reformen kastet ut barnet med badevannet."
+  ],
+  "quiz": {
+   "question": "Hvem brukte bildet i 1512?",
+   "choices": [
+    "Thomas Murner",
+    "Martin Luther",
+    "Erasmus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-krokodilletarer",
+  "expression": "Krokodilletårer",
+  "meaning": "Falske tårer.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Middelalderen",
+  "hook": "Gråter krokodiller?",
+  "story": [
+   {
+    "title": "Middelalderens tro",
+    "text": "Reiseskildringer fortalte at krokodiller gråt mens de spiste byttet."
+   },
+   {
+    "title": "Biologien",
+    "text": "Krokodiller kan få tårer når de spiser, men ikke av sorg."
+   }
+  ],
+  "today": "Om hykleri.",
+  "examples": [
+   "Han gråt krokodilletårer.",
+   "Det er bare krokodilletårer."
+  ],
+  "quiz": {
+   "question": "Hvor kom troen fra?",
+   "choices": [
+    "Reiseskildringer",
+    "Bibelen",
+    "Grunnloven"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-akilleshael",
+  "expression": "En akilleshæl",
+  "meaning": "Et svakt punkt.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oldtiden",
+  "hook": "Hvorfor hælen?",
+  "story": [
+   {
+    "title": "Thetis",
+    "text": "Akilles' mor dyppet ham i elven Styx for å gjøre ham usårlig, men holdt ham i hælen."
+   },
+   {
+    "title": "Pilen",
+    "text": "Han ble drept av en pil i hælen."
+   }
+  ],
+  "today": "Om svakheter.",
+  "examples": [
+   "Forsvaret er lagets akilleshæl.",
+   "Hans akilleshæl er stolthet."
+  ],
+  "quiz": {
+   "question": "Hvor ble Akilles truffet?",
+   "choices": [
+    "I hælen",
+    "I hjertet",
+    "I øyet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-gordisk-knute",
+  "expression": "Hogge over den gordiske knuten",
+  "meaning": "Løse et vanskelig problem med en dristig handling.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oldtiden",
+  "hook": "Hva var knuten?",
+  "story": [
+   {
+    "title": "Gordion",
+    "text": "I byen Gordion var en vogn bundet med en knute ingen kunne løse."
+   },
+   {
+    "title": "Alexander",
+    "text": "Alexander den store hogg den over med sverdet."
+   }
+  ],
+  "today": "Om radikale løsninger.",
+  "examples": [
+   "Regjeringen hogg over den gordiske knuten.",
+   "Vi må hogge over knuten."
+  ],
+  "quiz": {
+   "question": "Hvem hogg knuten over?",
+   "choices": [
+    "Alexander den store",
+    "Cæsar",
+    "Olav Tryggvason"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-sisyfosarbeid",
+  "expression": "Et sisyfosarbeid",
+  "meaning": "Et arbeid som aldri blir ferdig.",
+  "level": 2,
+  "theme": "court",
+  "era": "Oldtiden",
+  "hook": "Hvem var Sisyfos?",
+  "story": [
+   {
+    "title": "Straffen",
+    "text": "Kong Sisyfos ble dømt til å rulle en stein opp et fjell, men den rullet alltid ned igjen."
+   },
+   {
+    "title": "Camus",
+    "text": "Albert Camus skrev at man må forestille seg Sisyfos lykkelig."
+   }
+  ],
+  "today": "Om endeløst arbeid.",
+  "examples": [
+   "Å rydde etter barna er et sisyfosarbeid.",
+   "Byråkratiet er et sisyfosarbeid."
+  ],
+  "quiz": {
+   "question": "Hva rullet Sisyfos?",
+   "choices": [
+    "En stein",
+    "En tønne",
+    "Et hjul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-pyrrhusseier",
+  "expression": "En pyrrhusseier",
+  "meaning": "En seier som koster for mye.",
+  "level": 2,
+  "theme": "war",
+  "era": "Oldtiden",
+  "hook": "Hvem var Pyrrhus?",
+  "story": [
+   {
+    "title": "Asculum",
+    "text": "Kong Pyrrhos av Epirus slo romerne i 279 f.Kr., men mistet så mange soldater at han ikke kunne fortsette."
+   },
+   {
+    "title": "Plutark",
+    "text": "Ifølge Plutark sa han at én seier til ville ødelegge ham."
+   }
+  ],
+  "today": "Om dyre seire.",
+  "examples": [
+   "Rettssaken ble en pyrrhusseier.",
+   "Det var en pyrrhusseier."
+  ],
+  "quiz": {
+   "question": "Hvem slo Pyrrhus?",
+   "choices": [
+    "Romerne",
+    "Perserne",
+    "Vikingene"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-damoklessverd",
+  "expression": "Et damoklessverd",
+  "meaning": "En trussel som henger over en.",
+  "level": 2,
+  "theme": "court",
+  "era": "Oldtiden",
+  "hook": "Hva skjedde med Damokles?",
+  "story": [
+   {
+    "title": "Tyrannens fest",
+    "text": "Damokles fikk sitte på tronen til Dionysios, med et sverd hengende i et hestehår over hodet."
+   },
+   {
+    "title": "Cicero",
+    "text": "Cicero forteller historien for å vise at makt følges av fare."
+   }
+  ],
+  "today": "Om truende risikoer.",
+  "examples": [
+   "Gjelden henger som et damoklessverd.",
+   "Nedleggelsen er et damoklessverd."
+  ],
+  "quiz": {
+   "question": "Hva holdt sverdet oppe?",
+   "choices": [
+    "Et hestehår",
+    "En kjede",
+    "Et tau"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-bjornetjeneste",
+  "expression": "En bjørnetjeneste",
+  "meaning": "En velment hjelp som gjør skade.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1600-tallet",
+  "hook": "Hva gjorde bjørnen?",
+  "story": [
+   {
+    "title": "La Fontaine",
+    "text": "I fabelen vil en bjørn jage en flue fra vennens ansikt. Den slipper en stein og knuser hodet hans."
+   },
+   {
+    "title": "Velment",
+    "text": "Bjørnen ville bare hjelpe."
+   }
+  ],
+  "today": "Om skadelig hjelp.",
+  "examples": [
+   "Du gjorde ham en bjørnetjeneste.",
+   "Loven er en bjørnetjeneste."
+  ],
+  "quiz": {
+   "question": "Hvem skrev fabelen?",
+   "choices": [
+    "La Fontaine",
+    "Asbjørnsen",
+    "Ibsen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-baere-ugler-til-athen",
+  "expression": "Bære ugler til Athen",
+  "meaning": "Gjøre noe overflødig.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Oldtiden",
+  "hook": "Hvorfor ugler?",
+  "story": [
+   {
+    "title": "Athenes fugl",
+    "text": "Uglen var gudinnen Athenes symbol og fantes overalt i Athen, også på myntene."
+   },
+   {
+    "title": "Aristofanes",
+    "text": "Uttrykket finnes allerede hos Aristofanes."
+   }
+  ],
+  "today": "Om overflødige handlinger.",
+  "examples": [
+   "Å gi ham en kokebok er å bære ugler til Athen.",
+   "Det er å bære ugler til Athen."
+  ],
+  "quiz": {
+   "question": "Hvem var uglen symbol for?",
+   "choices": [
+    "Athene",
+    "Zevs",
+    "Poseidon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-eplet-faller-ikke-langt-fra-stammen",
+  "expression": "Eplet faller ikke langt fra stammen",
+  "meaning": "Barn ligner foreldrene sine.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1500-tallet",
+  "hook": "Hvor faller eplet?",
+  "story": [
+   {
+    "title": "Treet",
+    "text": "Et eple faller rett under treet det vokste på."
+   },
+   {
+    "title": "Europeisk ordtak",
+    "text": "Ordtaket finnes på mange språk."
+   }
+  ],
+  "today": "Om arv.",
+  "examples": [
+   "Hun ble også lege; eplet faller ikke langt fra stammen.",
+   "Eplet faller ikke langt fra stammen."
+  ],
+  "quiz": {
+   "question": "Hva betyr ordtaket?",
+   "choices": [
+    "Barn ligner foreldrene",
+    "Epler er tunge",
+    "Trær er gamle"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-bite-i-det-sure-eplet",
+  "expression": "Bite i det sure eplet",
+  "meaning": "Gjøre noe ubehagelig man ikke kan unngå.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1500-tallet",
+  "hook": "Hvorfor surt?",
+  "story": [
+   {
+    "title": "Tysk forbilde",
+    "text": "Uttrykket finnes på tysk og er kjent fra 1500-tallet."
+   },
+   {
+    "title": "Når man ikke har annet",
+    "text": "Den sultne må spise det sure eplet."
+   }
+  ],
+  "today": "Om nødvendige valg.",
+  "examples": [
+   "Vi må bite i det sure eplet.",
+   "Han bet i det sure eplet."
+  ],
+  "quiz": {
+   "question": "Hvilket språk har uttrykket også?",
+   "choices": [
+    "Tysk",
+    "Spansk",
+    "Finsk"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ha-is-i-magen",
+  "expression": "Ha is i magen",
+  "meaning": "Være rolig under press.",
+  "level": 1,
+  "theme": "war",
+  "era": "1900-tallet",
+  "hook": "Hvorfor is?",
+  "story": [
+   {
+    "title": "Kulde som ro",
+    "text": "Is står for kulde, motsatt av panikk."
+   },
+   {
+    "title": "Idrett",
+    "text": "Uttrykket er vanlig i idrett, for eksempel om straffesparkskyttere."
+   }
+  ],
+  "today": "Om ro.",
+  "examples": [
+   "Ha is i magen og vent.",
+   "Keeperen hadde is i magen."
+  ],
+  "quiz": {
+   "question": "Hva er motsatsen?",
+   "choices": [
+    "Panikk",
+    "Sult",
+    "Glede"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ugler-i-mosen",
+  "expression": "Det er ugler i mosen",
+  "meaning": "Noe mistenkelig er på gang.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1800-tallet",
+  "hook": "Hva gjør uglene?",
+  "story": [
+   {
+    "title": "Varsel",
+    "text": "Ugler ble sett som et varsel om ulykke."
+   },
+   {
+    "title": "Mosen",
+    "text": "Myra og mosen var skumle steder der man gikk seg vill."
+   }
+  ],
+  "today": "Om mistanke.",
+  "examples": [
+   "Jeg aner ugler i mosen.",
+   "Det er ugler i mosen her."
+  ],
+  "quiz": {
+   "question": "Hva var uglen et tegn på?",
+   "choices": [
+    "Ulykke",
+    "Rikdom",
+    "Vår"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ingen-roser-uten-torner",
+  "expression": "Ingen roser uten torner",
+  "meaning": "Alt godt har en bakside.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antikken",
+  "hook": "Hvor gammelt er det?",
+  "story": [
+   {
+    "title": "Antikken",
+    "text": "Tanken finnes hos latinske forfattere og i middelalderens tekster."
+   },
+   {
+    "title": "Rosen",
+    "text": "Rosen er vakker, men den som plukker, stikker seg."
+   }
+  ],
+  "today": "Om gleder med en pris.",
+  "examples": [
+   "Ingen roser uten torner.",
+   "Kjærlighet: ingen roser uten torner."
+  ],
+  "quiz": {
+   "question": "Hva betyr det?",
+   "choices": [
+    "Alt godt har en bakside",
+    "Roser er farlige",
+    "Torner er vakre"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nb-ga-i-baklas",
+  "expression": "Gå i baklås",
+  "meaning": "Stoppe helt opp, låse seg.",
+  "level": 1,
+  "theme": "war",
+  "era": "1900-tallet",
+  "hook": "Hva er baklås?",
+  "story": [
+   {
+    "title": "Geværet",
+    "text": "Baklåsen er mekanismen bak i et gevær. Hvis den setter seg fast, kan man ikke skyte."
+   },
+   {
+    "title": "Hodet",
+    "text": "I dag brukes det om forhandlinger og mennesker som låser seg."
+   }
+  ],
+  "today": "Om stillstand.",
+  "examples": [
+   "Forhandlingene gikk i baklås.",
+   "Jeg gikk helt i baklås på eksamen."
+  ],
+  "quiz": {
+   "question": "Hvor sitter baklåsen?",
+   "choices": [
+    "I et gevær",
+    "I en dør",
+    "I en bil"
+   ],
+   "answer": 0
+  }
  }
 ]
