@@ -158,25 +158,15 @@ struct MedalsGrid: View {
                     .font(.system(size: 14, weight: .semibold))
                     .foregroundStyle(Color.muted)
             }
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 3), spacing: 16) {
-                ForEach(Array(Rewards.medals.enumerated()), id: \.element.id) { index, medal in
-                    let has = rewards.earned.contains(medal.id)
-                    Button {
-                        Haptics.tap()
-                        picked = medal
-                    } label: {
-                        VStack(spacing: 6) {
-                            MedalBadge(medal: medal, size: 64, locked: !has)
-                            Text(tr(medal.title))
-                                .font(.system(size: 11, weight: .medium))
-                                .foregroundStyle(has ? Color.ink : Color.muted)
-                                .lineLimit(2)
-                                .multilineTextAlignment(.center)
-                                .minimumScaleFactor(0.8)
+            // A plain grid, not a lazy one: inside the Stats scroll view a lazy
+            // grid could misjudge its height and leave the end of the page out of reach.
+            Grid(horizontalSpacing: 10, verticalSpacing: 16) {
+                ForEach(Array(stride(from: 0, to: Rewards.medals.count, by: 3)), id: \.self) { start in
+                    GridRow(alignment: .top) {
+                        ForEach(start..<min(start + 3, Rewards.medals.count), id: \.self) { index in
+                            medalButton(index)
                         }
                     }
-                    .buttonStyle(PressStyle())
-                    .rise(Double(index) * 0.03)
                 }
             }
         }
@@ -188,11 +178,33 @@ struct MedalsGrid: View {
             Text(tr(picked?.detail ?? ""))
         }
     }
+
+    private func medalButton(_ index: Int) -> some View {
+        let medal = Rewards.medals[index]
+        let has = rewards.earned.contains(medal.id)
+        return Button {
+            Haptics.tap()
+            picked = medal
+        } label: {
+            VStack(spacing: 6) {
+                MedalBadge(medal: medal, size: 64, locked: !has)
+                Text(tr(medal.title))
+                    .font(.system(size: 11, weight: .medium))
+                    .foregroundStyle(has ? Color.ink : Color.muted)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.center)
+                    .minimumScaleFactor(0.8)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(PressStyle())
+        .rise(Double(index) * 0.03)
+    }
 }
 
-/// Shown at each launch while the app gets ready: Bovary on the teal ground,
-/// with handwritten words drifting behind her, and the name. The system launch
-/// screen before it is the same teal, so nothing flashes.
+/// Shown at each launch while the app gets ready: Emma on the blue of the
+/// icon, with handwritten words drifting behind her, and the name. The system
+/// launch screen before it is the same blue, so nothing flashes.
 struct SplashView: View {
     @State private var shown = false
     @State private var drift = false
@@ -200,7 +212,7 @@ struct SplashView: View {
     var body: some View {
         ZStack {
             Color.bTeal.ignoresSafeArea()
-            HandwrittenWords(color: Color(hex: 0x1A8A7F))
+            HandwrittenWords(color: Color(hex: 0x4169BD))
                 .offset(y: drift ? -10 : 10)
                 .ignoresSafeArea()
             VStack(spacing: 0) {

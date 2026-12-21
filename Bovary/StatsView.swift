@@ -108,7 +108,9 @@ struct StatsView: View {
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                .padding(.bottom, 24)
+                // The floating tab bar covers the bottom of the page: the end of
+                // the page stays reachable above it.
+                .padding(.bottom, 110)
             }
             .tabRoot()
         }

@@ -13879,5 +13879,740 @@
         "text": "Le terrain où il a parlé a changé de nom. Il s'appelle aujourd'hui *August Kranti Maidan*, l'esplanade de la Révolution d'août."
       }
     ]
+  },
+  {
+    "id": "quote-caesar-veni",
+    "kind": "quote",
+    "title": "Veni, vidi, vici",
+    "hand": "Jules César, 47 av. J.-C.",
+    "hook": "Trois mots, trois verbes, une victoire. **César annonce une guerre avec le compte rendu le plus court de l'histoire**, et ce n'est pas de la modestie.",
+    "cover": "lesson_togatus",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_togatus",
+        "alt": "Statue de marbre d'un Romain drapé dans sa toge",
+        "caption": "Statue d'un homme en toge, marbre, Ier siècle · Metropolitan Museum of Art"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 47 AV. J.-C.",
+        "title": "Veni, vidi, vici"
+      },
+      {
+        "type": "text",
+        "text": "Été 47 av. J.-C., dans le nord de l'actuelle Turquie. Pharnace, roi du Bosphore, a repris les terres de son père pendant que Rome se déchire dans sa guerre civile."
+      },
+      {
+        "type": "text",
+        "text": "César arrive avec une petite armée. Près de la ville de Zéla, la bataille est réglée en quelques heures. Pharnace s'enfuit."
+      },
+      {
+        "type": "text",
+        "text": "César envoie la nouvelle à un ami, à Rome. D'après Plutarque, la lettre entière tient en trois mots."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Veni, vidi, vici.** »",
+        "text": "« Je suis venu, j'ai vu, j'ai vaincu. »"
+      },
+      {
+        "type": "text",
+        "text": "Trois verbes au même temps, à la même personne, presque de la même longueur. En latin, ils finissent même tous les trois sur le même son, **-i**. Rien ne les relie : ni « et », ni « puis »."
+      },
+      {
+        "type": "text",
+        "text": "Supprimer les liaisons a un nom : l'**asyndète**. ==Sans « et », chaque action semble suivre la précédente aussitôt==, comme si voir et vaincre n'avaient pas pris plus de temps qu'arriver."
+      },
+      {
+        "type": "text",
+        "text": "C'était bien le but. Suétone raconte qu'au triomphe de César, à Rome, les trois mots étaient portés sur un écriteau : aucune image de la bataille, seulement sa vitesse.",
+        "note": "Plutarque, *Vie de César*, 50 · Suétone, *Vie de César*, 37."
+      },
+      {
+        "type": "text",
+        "text": "La prochaine fois que vous annoncez une réussite, essayez trois verbes courts et pas de « et ». Votre auditoire fera le reste."
+      }
+    ]
+  },
+  {
+    "id": "quote-horace-carpe",
+    "kind": "quote",
+    "title": "Carpe diem",
+    "hand": "Horace, 23 av. J.-C.",
+    "hook": "Deux mots imprimés sur des tasses et tatoués sur des bras, lus d'ordinaire comme « faisons la fête ». **Horace voulait dire quelque chose de plus calme, et son verbe est celui d'un jardinier.**",
+    "cover": "obj_rose",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "obj_rose",
+        "alt": "Dessin d'une rose"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 23 AV. J.-C.",
+        "title": "Carpe diem"
+      },
+      {
+        "type": "text",
+        "text": "Rome, vers 23 av. J.-C. Le poète Horace publie ses *Odes*. L'une d'elles, longue de huit vers, s'adresse à une jeune femme, Leuconoé."
+      },
+      {
+        "type": "text",
+        "text": "Leuconoé veut savoir combien de temps il leur reste à vivre, au poète et à elle. Elle consulte les « calculs babyloniens » : les tables des astrologues, à la mode à Rome."
+      },
+      {
+        "type": "text",
+        "text": "Horace lui dit d'arrêter. Filtre ton vin, dit-il, et taille court tes longs espoirs : pendant que nous parlons, le temps jaloux a déjà fui. Vient alors le dernier vers."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Carpe diem**, quam minimum credula postero. »",
+        "text": "« Cueille le jour, et fie-toi le moins possible au lendemain. »"
+      },
+      {
+        "type": "text",
+        "text": "**Carpe** ne veut pas vraiment dire « saisis ». C'est le verbe qu'on emploie pour ==cueillir un fruit ou une fleur==. Le jour est une chose mûre, à ramasser avant qu'elle ne tombe."
+      },
+      {
+        "type": "text",
+        "text": "C'est une **métaphore** : on parle d'une chose avec les mots d'une autre. Un jour ne se cueille pas, mais le dire le rend aussi bref qu'un fruit sur la branche.",
+        "note": "Horace, *Odes*, I, 11."
+      },
+      {
+        "type": "text",
+        "text": "Carpe diem n'est donc pas un appel à se précipiter. C'est le conseil de cesser de lire l'avenir, et de voir ce qui est devant soi, tant que c'est la saison."
+      }
+    ]
+  },
+  {
+    "id": "quote-descartes-cogito",
+    "kind": "quote",
+    "title": "Je pense, donc je suis",
+    "hand": "René Descartes, 1637",
+    "hook": "Un philosophe décide de douter de tout ce qu'il sait, même d'avoir un corps. **Une seule phrase résiste au doute, et la philosophie moderne part d'elle.**",
+    "cover": "scene_desk",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "scene_desk",
+        "alt": "Dessin d'un bureau avec un livre ouvert, une plume, une bougie et un encrier"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1637",
+        "title": "Je pense, donc je suis"
+      },
+      {
+        "type": "text",
+        "text": "1637, aux Pays-Bas. René Descartes, un Français de quarante et un ans, publie un petit livre, le *Discours de la méthode*. Il l'écrit en français et non en latin, pour que quiconque a du bon sens puisse le lire."
+      },
+      {
+        "type": "text",
+        "text": "Son projet est radical. Pour trouver une certitude, il tiendra pour faux tout ce dont il peut douter le moins du monde. Les sens trompent. Les rêves semblent vrais. Même le calcul pourrait être une illusion."
+      },
+      {
+        "type": "text",
+        "text": "Puis il remarque une chose. Douter, c'est encore penser. Et pour penser, il faut exister."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Je pense, donc je suis.** »",
+        "text": "La version latine, *cogito, ergo sum*, n'apparaît que dans ses livres suivants."
+      },
+      {
+        "type": "text",
+        "text": "La phrase est un raisonnement en miniature : une prémisse, le mot ==« donc »==, une conclusion. Toute la preuve tient en quatre mots."
+      },
+      {
+        "type": "text",
+        "text": "Ce qui la rend inébranlable, c'est que ==douter d'elle la prouve== : celui qui se demande « mais est-ce que j'existe vraiment ? » pense, et il est donc là pour se le demander."
+      },
+      {
+        "type": "text",
+        "text": "Descartes tente ensuite de rebâtir tout le savoir sur cette seule certitude. Beaucoup jugent que la reconstruction échoue. Le point de départ, lui, n'a jamais été oublié."
+      }
+    ]
+  },
+  {
+    "id": "quote-hamlet-be",
+    "kind": "quote",
+    "title": "Être, ou ne pas être",
+    "hand": "William Shakespeare, vers 1600",
+    "hook": "La réplique la plus célèbre du théâtre anglais est une question. **Hamlet la pose seul en scène, et personne ne répond.**",
+    "cover": "lesson_melencolia",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_melencolia",
+        "alt": "Gravure : une figure ailée, songeuse, la joue dans la main, parmi des outils épars",
+        "caption": "Albrecht Dürer, *Melencolia I*, 1514 · Cleveland Museum of Art"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · VERS 1600",
+        "title": "Être, ou ne pas être"
+      },
+      {
+        "type": "text",
+        "text": "Danemark, château d'Elseneur. Le prince Hamlet a appris du spectre de son père que son oncle a assassiné le roi, puis épousé la reine et pris le trône."
+      },
+      {
+        "type": "text",
+        "text": "Hamlet a juré de le venger, et n'a encore rien fait. Au troisième acte, il entre seul en scène et pense à voix haute."
+      },
+      {
+        "type": "quote",
+        "quote": "« **To be, or not to be**, that is the question. »",
+        "text": "« Être, ou ne pas être, telle est la question : est-il plus noble pour l'esprit de souffrir les coups et les flèches de la fortune outrageante, ou de prendre les armes contre une mer de tourments… »"
+      },
+      {
+        "type": "text",
+        "text": "« Être », ici, c'est continuer de vivre, et endurer ce que la vie vous jette. « Ne pas être », c'est cesser : se battre et périr, ou simplement mourir."
+      },
+      {
+        "type": "text",
+        "text": "La phrase repose sur une **antithèse** : deux contraires posés face à face dans le même moule. ==Être / ne pas être, souffrir / prendre les armes== : la phrase balance comme un esprit qui ne sait pas trancher."
+      },
+      {
+        "type": "text",
+        "text": "Un discours tenu seul en scène, pour soi-même, s'appelle un **monologue**. On entend Hamlet hésiter en direct : c'est pourquoi les acteurs se disputent encore sur la façon de dire chaque mot.",
+        "note": "Shakespeare, *Hamlet*, acte III, scène 1."
+      },
+      {
+        "type": "text",
+        "text": "Quatre siècles plus tard, « être ou ne pas être » sert pour tout choix difficile. Dans la pièce, c'est le plus difficile de tous."
+      }
+    ]
+  },
+  {
+    "id": "quote-pascal-heart",
+    "kind": "quote",
+    "title": "Le cœur a ses raisons",
+    "hand": "Blaise Pascal, 1670",
+    "hook": "On la lit sur les faire-part et dans les lettres d'amour. **Pascal ne parlait pas d'amour, et tout le secret de la phrase tient dans un mot employé deux fois.**",
+    "cover": "obj_letter",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "obj_letter",
+        "alt": "Dessin d'une lettre cachetée"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1670",
+        "title": "Le cœur a ses raisons"
+      },
+      {
+        "type": "text",
+        "text": "Paris, 1662. Blaise Pascal meurt à trente-neuf ans. C'était un prodige : une machine à calculer construite dans sa jeunesse, des expériences sur le vide, les débuts du calcul des probabilités."
+      },
+      {
+        "type": "text",
+        "text": "Dans sa chambre, sa famille trouve des centaines de notes sur des bouts de papier, certaines cousues en liasses. Ce sont les brouillons d'un livre pour défendre la foi chrétienne. Il ne l'a jamais achevé."
+      },
+      {
+        "type": "text",
+        "text": "Les notes paraissent en 1670 sous le titre de *Pensées*. L'une d'elles tient en une ligne."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Le cœur a ses raisons que la raison ne connaît point.** »"
+      },
+      {
+        "type": "text",
+        "text": "Regardez le mot **raison**. La première fois, « ses raisons », ce sont des motifs. La seconde, « la raison », c'est la faculté de raisonner. ==Le même mot, deux sens, à quelques mots d'écart.=="
+      },
+      {
+        "type": "text",
+        "text": "Reprendre un mot en changeant son sens s'appelle une **antanaclase**. La phrase fait ce qu'elle dit : le cœur joue avec le mot même qui prétend le gouverner."
+      },
+      {
+        "type": "text",
+        "text": "Pour Pascal, le cœur saisit ce que les preuves n'atteignent pas : les premiers principes, et Dieu. Les lettres d'amour ont emprunté la phrase plus tard. Elle leur va bien, mais elle parlait de la foi."
+      }
+    ]
+  },
+  {
+    "id": "quote-voltaire-garden",
+    "kind": "quote",
+    "title": "Il faut cultiver notre jardin",
+    "hand": "Voltaire, 1759",
+    "hook": "La dernière phrase de *Candide* sonne comme un conseil de jardinage. **C'est la réponse de Voltaire à une philosophie, et à un tremblement de terre.**",
+    "cover": "lesson_voltaire",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "lesson_voltaire",
+        "alt": "Portrait gravé de Voltaire en perruque, un léger sourire aux lèvres",
+        "caption": "Étienne Ficquet d'après Maurice-Quentin de La Tour, *Voltaire*, 1762 · Art Institute of Chicago"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1759",
+        "title": "Il faut cultiver notre jardin"
+      },
+      {
+        "type": "text",
+        "text": "1er novembre 1755. Un séisme, puis un raz-de-marée et des incendies détruisent Lisbonne. Des dizaines de milliers de morts, beaucoup pendant la messe de la Toussaint."
+      },
+      {
+        "type": "text",
+        "text": "Certains penseurs du temps, à la suite de Leibniz, enseignent que nous vivons dans « le meilleur des mondes possibles », où chaque mal sert un plus grand bien. Après Lisbonne, Voltaire ne supporte plus de l'entendre."
+      },
+      {
+        "type": "text",
+        "text": "En 1759, il répond par un court roman, *Candide*. Son héros a pour précepteur Pangloss, qui répète que tout est au mieux pendant que le monde bat, vole et réduit en esclavage tous ceux qui l'entourent."
+      },
+      {
+        "type": "text",
+        "text": "À la fin, Candide et ses amis s'installent dans une petite métairie près de Constantinople. Pangloss recommence à prouver que tout est arrivé pour le mieux. Candide l'interrompt."
+      },
+      {
+        "type": "quote",
+        "quote": "« Cela est bien dit, mais **il faut cultiver notre jardin**. »"
+      },
+      {
+        "type": "text",
+        "text": "La phrase est une **maxime** : une règle courte, générale, facile à retenir. Sa force est dans le « mais » : ==Candide ne réfute pas Pangloss, il cesse de l'écouter=="
+      },
+      {
+        "type": "text",
+        "text": "Le jardin, c'est tout ce qui est à portée de main : son travail, son petit monde, rendu un peu meilleur chaque jour. Après tout un livre de grandes théories, Voltaire finit sur une bêche."
+      }
+    ]
+  },
+  {
+    "id": "quote-rousseau-chains",
+    "kind": "quote",
+    "title": "L'homme est né libre",
+    "hand": "Jean-Jacques Rousseau, 1762",
+    "hook": "Un livre de politique qui s'ouvre sur un choc. **Sa première phrase était si forte que le livre fut brûlé dans la ville natale de l'auteur.**",
+    "cover": "scene_shelf",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "scene_shelf",
+        "alt": "Dessin d'une étagère de livres"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1762",
+        "title": "L'homme est né libre"
+      },
+      {
+        "type": "text",
+        "text": "1762. Jean-Jacques Rousseau, né à Genève, a cinquante ans. Il publie *Du contrat social*, un livre qui se demande ce qui rend un pouvoir légitime."
+      },
+      {
+        "type": "text",
+        "text": "Il aurait pu commencer par des définitions. Il commence par un cri."
+      },
+      {
+        "type": "quote",
+        "quote": "« **L'homme est né libre, et partout il est dans les fers.** »"
+      },
+      {
+        "type": "text",
+        "text": "La phrase est bâtie sur une **antithèse** : ==né libre / dans les fers==. Entre les deux moitiés, le mot « partout » ferme toutes les issues : aucun pays n'est épargné."
+      },
+      {
+        "type": "text",
+        "text": "Les fers ne sont pas ceux d'une prison. Rousseau parle des lois, des coutumes et des inégalités sous lesquelles on vit sans les avoir choisies."
+      },
+      {
+        "type": "text",
+        "text": "Il ne promet pas de les briser. Il cherche comment elles pourraient devenir légitimes : par un contrat où chacun, en obéissant à la loi, obéit à une volonté qu'il partage."
+      },
+      {
+        "type": "text",
+        "text": "La même année, Genève fait brûler le livre, et Paris l'interdit. Une génération plus tard, les révolutionnaires de 1789 le citent sans relâche."
+      }
+    ]
+  },
+  {
+    "id": "quote-flaubert-bovary",
+    "kind": "quote",
+    "title": "Madame Bovary, c'est moi",
+    "hand": "Attribué à Gustave Flaubert",
+    "hook": "La phrase la plus célèbre sur notre héroïne n'a peut-être jamais été prononcée. **Flaubert ne l'a jamais écrite, et ses lettres disent le contraire.**",
+    "cover": "portrait_flaubert",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "portrait_flaubert",
+        "alt": "Portrait photographique de Gustave Flaubert, à l'épaisse moustache",
+        "caption": "Gustave Flaubert"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · XIXe SIÈCLE",
+        "title": "Madame Bovary, c'est moi"
+      },
+      {
+        "type": "text",
+        "text": "1857. *Madame Bovary* paraît en volume après un procès pour outrage à la morale publique. Flaubert est acquitté, et le roman devient un succès de scandale."
+      },
+      {
+        "type": "text",
+        "text": "Les lecteurs veulent savoir qui était vraiment Emma Bovary. La question poursuit l'auteur partout."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Madame Bovary, c'est moi.** »"
+      },
+      {
+        "type": "text",
+        "text": "Pourtant, aucune lettre ni aucun manuscrit de Flaubert ne la contient. La phrase apparaît pour la première fois en 1909, dans un livre de René Descharmes, qui la tenait d'Amélie Bosquet, une femme de lettres qui avait correspondu avec Flaubert. ==De seconde main, des décennies plus tard.=="
+      },
+      {
+        "type": "text",
+        "text": "Dans ses lettres, Flaubert dit l'inverse : l'auteur doit être dans son œuvre comme Dieu dans l'univers, ==présent partout et visible nulle part==."
+      },
+      {
+        "type": "text",
+        "text": "Et pourtant, il confie aussi au critique Hippolyte Taine qu'en écrivant l'empoisonnement d'Emma, il avait le goût de l'arsenic dans la bouche. Dite ou non, la phrase dit une vérité de l'écriture : on devient ceux qu'on invente."
+      },
+      {
+        "type": "text",
+        "text": "Une citation célèbre dont on ne retrouve pas la source chez son auteur est dite **apocryphe**. À retenir : les mots les plus répétés ne sont pas toujours les plus sûrs."
+      }
+    ]
+  },
+  {
+    "id": "quote-twain-death",
+    "kind": "quote",
+    "title": "La nouvelle de ma mort était exagérée",
+    "hand": "Mark Twain, 1897",
+    "hook": "Un journal croyait Mark Twain mourant. **Sa réponse est l'un des démentis les plus drôles jamais imprimés, et on la cite encore de travers.**",
+    "cover": "portrait_twain",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "portrait_twain",
+        "alt": "Portrait photographique de Mark Twain, cheveux blancs et moustache fournie",
+        "caption": "Mark Twain"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1897",
+        "title": "La nouvelle de ma mort était exagérée"
+      },
+      {
+        "type": "text",
+        "text": "Londres, 1897. Mark Twain, l'écrivain le plus célèbre d'Amérique, vit à l'étranger. Un de ses cousins tombe gravement malade dans la même ville."
+      },
+      {
+        "type": "text",
+        "text": "La rumeur traverse l'Atlantique : c'est Twain lui-même qui est malade, peut-être mourant, peut-être mort. Un journal de New York envoie un reporter à sa porte."
+      },
+      {
+        "type": "text",
+        "text": "Twain lui remet un petit mot. Il se termine ainsi."
+      },
+      {
+        "type": "quote",
+        "quote": "« **The report of my death was an exaggeration.** »",
+        "text": "« La nouvelle de ma mort était une exagération. »"
+      },
+      {
+        "type": "text",
+        "text": "Tout le comique est dans la taille du mot. Être vivant et être annoncé mort, ce n'est pas une « exagération » : c'est toute la différence. ==Twain répond à une énorme erreur par un tout petit mot.=="
+      },
+      {
+        "type": "text",
+        "text": "Dire beaucoup moins que ce que la situation appelle, pour la faire sentir davantage, s'appelle une **litote**. C'est le ton calme qui nous fait rire."
+      },
+      {
+        "type": "text",
+        "text": "Répétée depuis plus d'un siècle, la phrase a enflé : on dit aujourd'hui « grandement exagérée ». Ce mot de trop gâche un peu la blague. Plus le mot est petit, plus on rit."
+      }
+    ]
+  },
+  {
+    "id": "quote-kipling-if",
+    "kind": "quote",
+    "title": "Triomphe et Désastre",
+    "hand": "Rudyard Kipling, 1910",
+    "hook": "Deux vers écrits au-dessus de l'entrée des joueurs sur le court central de Wimbledon. **Ils viennent d'un poème qui ne fait qu'une seule phrase.**",
+    "cover": "portrait_kipling",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "portrait_kipling",
+        "alt": "Portrait photographique de Rudyard Kipling, à lunettes et moustache",
+        "caption": "Rudyard Kipling"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1910",
+        "title": "Triomphe et Désastre"
+      },
+      {
+        "type": "text",
+        "text": "1910. Rudyard Kipling, l'auteur du *Livre de la jungle*, publie un poème en forme de conseils d'un père à son fils. Son titre tient en un mot : « If— », « Si… »."
+      },
+      {
+        "type": "text",
+        "text": "Vers après vers, il pose des conditions : si tu peux garder la tête froide quand autour de toi tous la perdent, si tu peux attendre sans te lasser d'attendre…"
+      },
+      {
+        "type": "quote",
+        "quote": "« If you can meet with **Triumph and Disaster** / And treat those two impostors just the same… »",
+        "text": "En français, dans la célèbre adaptation d'André Maurois : « Si tu peux rencontrer Triomphe après Défaite / Et recevoir ces deux menteurs d'un même front… »"
+      },
+      {
+        "type": "text",
+        "text": "Regardez les majuscules. Triomphe et Désastre deviennent deux personnes qui entrent, et Kipling les traite d'==imposteurs== : tous deux se font passer pour plus importants qu'ils ne sont."
+      },
+      {
+        "type": "text",
+        "text": "Prêter des traits humains à une idée s'appelle une **personnification**. Le conseil devient visible : on imagine deux visiteurs, et quelqu'un qui les accueille avec le même calme."
+      },
+      {
+        "type": "text",
+        "text": "Tout le poème est une seule longue phrase. La principale n'arrive qu'aux deux derniers vers, que Maurois rend par : « Tu seras un homme, mon fils. »"
+      },
+      {
+        "type": "text",
+        "text": "Voilà pourquoi ces vers sont accrochés là où les joueurs entrent pour gagner ou perdre : le même calme, quel que soit celui des deux qui les attend sur le court."
+      }
+    ]
+  },
+  {
+    "id": "quote-wittgenstein-silence",
+    "kind": "quote",
+    "title": "Ce dont on ne peut parler",
+    "hand": "Ludwig Wittgenstein, 1921",
+    "hook": "Un livre de philosophie qui finit en demandant au lecteur de se taire. **Son auteur l'a écrit soldat, et l'avait dans son sac quand il fut fait prisonnier.**",
+    "cover": "portrait_wittgenstein",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "portrait_wittgenstein",
+        "alt": "Portrait en noir et blanc de Ludwig Wittgenstein, le regard de côté",
+        "caption": "Ludwig Wittgenstein"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1921",
+        "title": "Ce dont on ne peut parler"
+      },
+      {
+        "type": "text",
+        "text": "1914. Ludwig Wittgenstein, un jeune Autrichien qui a étudié la logique à Cambridge, s'engage dans la guerre. Dans son sac, il emporte des carnets."
+      },
+      {
+        "type": "text",
+        "text": "Il écrit au front, entre deux combats. À la fin de la guerre, en 1918, l'armée italienne le fait prisonnier, avec un manuscrit achevé : le *Tractatus logico-philosophicus*. Il paraît en 1921."
+      },
+      {
+        "type": "text",
+        "text": "Le livre est une suite de propositions numérotées, 1, 1.1, 1.11… Il cherche à tracer les limites de ce que le langage peut dire. La proposition 7, la dernière, est seule."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Sur ce dont on ne peut parler, il faut garder le silence.** »",
+        "text": "En allemand : « Wovon man nicht sprechen kann, darüber muss man schweigen. »"
+      },
+      {
+        "type": "text",
+        "text": "Le livre obéit à sa propre règle : après cette phrase, il n'y a plus rien. ==La forme rejoint le sens : la dernière proposition est suivie de silence.=="
+      },
+      {
+        "type": "text",
+        "text": "Wittgenstein ne veut pas dire que la morale, la beauté ou le sens de la vie sont sans importance. Au contraire : pour lui, ils comptent trop pour tenir dans des propositions. Ils ne peuvent que se montrer."
+      },
+      {
+        "type": "text",
+        "text": "Des années plus tard, il rejettera une grande partie du livre. La dernière phrase a survécu aux doutes : on la cite chaque fois que les mots ne suffisent plus."
+      }
+    ]
+  },
+  {
+    "id": "quote-camus-sisyphus",
+    "kind": "quote",
+    "title": "Il faut imaginer Sisyphe heureux",
+    "hand": "Albert Camus, 1942",
+    "hook": "Un homme condamné à pousser un rocher vers un sommet, pour l'éternité. **Camus l'a regardé, et en a conclu qu'il était heureux.**",
+    "cover": "portrait_camus",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "portrait_camus",
+        "alt": "Photographie en noir et blanc d'Albert Camus, cigarette aux lèvres, col du manteau relevé",
+        "caption": "Albert Camus"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1942",
+        "title": "Il faut imaginer Sisyphe heureux"
+      },
+      {
+        "type": "text",
+        "text": "Dans la mythologie grecque, Sisyphe a trompé les dieux, et même la mort. Son châtiment : rouler un énorme rocher jusqu'au sommet d'une colline. Chaque fois, juste avant le sommet, le rocher redescend. Pour toujours."
+      },
+      {
+        "type": "text",
+        "text": "1942, en France occupée. Albert Camus, vingt-huit ans, publie *Le Mythe de Sisyphe*, un essai sur ce qu'il appelle ==l'absurde== : notre besoin de sens, face à un monde qui n'en donne aucun."
+      },
+      {
+        "type": "text",
+        "text": "Pour Camus, Sisyphe, c'est chacun de nous : le métro, le bureau, la même journée qui recommence. La question est de savoir si une telle vie vaut d'être vécue."
+      },
+      {
+        "type": "text",
+        "text": "Il regarde Sisyphe à la descente, quand il retourne vers son rocher. C'est le moment où il est libre de penser, et où il sait exactement ce qui l'attend. L'essai se termine sur cette phrase."
+      },
+      {
+        "type": "quote",
+        "quote": "« La lutte elle-même vers les sommets suffit à remplir un cœur d'homme. **Il faut imaginer Sisyphe heureux.** »"
+      },
+      {
+        "type": "text",
+        "text": "La phrase est un **paradoxe** : elle réunit ce qui semble impossible à réunir, un châtiment sans fin et le bonheur. ==Le choc oblige à réfléchir.=="
+      },
+      {
+        "type": "text",
+        "text": "Camus ne dit pas que le rocher est léger. Il dit que le sens n'est pas au sommet : il est dans l'effort. Quinze ans plus tard, il reçoit le prix Nobel de littérature."
+      }
+    ]
+  },
+  {
+    "id": "quote-sartre-hell",
+    "kind": "quote",
+    "title": "L'enfer, c'est les autres",
+    "hand": "Jean-Paul Sartre, 1944",
+    "hook": "Trois morts enfermés dans un salon. Ni flammes, ni diables. **La dernière réplique de la pièce est devenue l'une des plus mal comprises de la langue française.**",
+    "cover": "scene_armchair",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "scene_armchair",
+        "alt": "Dessin d'un fauteuil"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1944",
+        "title": "L'enfer, c'est les autres"
+      },
+      {
+        "type": "text",
+        "text": "Paris, mai 1944, quelques semaines avant la Libération. On joue pour la première fois *Huis clos*, de Jean-Paul Sartre."
+      },
+      {
+        "type": "text",
+        "text": "Trois personnes qui viennent de mourir sont introduites dans un salon meublé de canapés. Elles attendent la torture. Personne ne vient. Peu à peu, elles comprennent : les bourreaux, ce sont elles."
+      },
+      {
+        "type": "text",
+        "text": "Chacun a besoin du regard des autres pour se voir, et chacun est jugé par eux pour toujours. Il n'y a pas de miroir, et la porte reste fermée. Vers la fin, Garcin parle."
+      },
+      {
+        "type": "quote",
+        "quote": "« Pas besoin de gril : **l'enfer, c'est les Autres.** »"
+      },
+      {
+        "type": "text",
+        "text": "La réplique retourne une définition : on attend que l'enfer soit un lieu, et ce sont des personnes. ==La surprise est dans les derniers mots.=="
+      },
+      {
+        "type": "text",
+        "text": "On la cite d'habitude pour dire que les autres sont insupportables. Sartre a expliqué plus tard qu'il voulait dire autre chose : quand nos rapports avec autrui sont viciés, son jugement devient notre prison."
+      },
+      {
+        "type": "text",
+        "text": "Autrement dit, l'enfer, ce ne sont pas les autres eux-mêmes. C'est de dépendre entièrement de leur regard."
+      }
+    ]
+  },
+  {
+    "id": "quote-beauvoir-woman",
+    "kind": "quote",
+    "title": "On ne naît pas femme",
+    "hand": "Simone de Beauvoir, 1949",
+    "hook": "Quelques mots qui ouvrent le second tome d'un long livre. **Le Vatican mit l'ouvrage entier à l'index des livres interdits.**",
+    "cover": "obj_openbook",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "obj_openbook",
+        "alt": "Dessin d'un livre ouvert"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · 1949",
+        "title": "On ne naît pas femme"
+      },
+      {
+        "type": "text",
+        "text": "1949. Simone de Beauvoir, philosophe de quarante et un ans, publie *Le Deuxième Sexe*, en deux tomes. Le premier étudie ce que la biologie, l'histoire et les mythes ont dit des femmes."
+      },
+      {
+        "type": "text",
+        "text": "Le second tome s'ouvre sur une phrase qui résume tout le projet."
+      },
+      {
+        "type": "quote",
+        "quote": "« **On ne naît pas femme : on le devient.** »"
+      },
+      {
+        "type": "text",
+        "text": "La phrase oppose deux verbes : ==naître / devenir==. Ce qu'on est à la naissance est donné. Ce qu'on devient se fabrique : par l'éducation, par les attentes des autres, par les rôles proposés."
+      },
+      {
+        "type": "text",
+        "text": "C'est une **antithèse** avec une charnière au milieu, les deux-points. D'un côté, ce qu'on croit être la nature ; de l'autre, ce qui s'apprend."
+      },
+      {
+        "type": "text",
+        "text": "Le livre se vend vite, fait scandale, et est mis à l'index par le Vatican. Il devient l'un des textes fondateurs du féminisme moderne."
+      }
+    ]
+  },
+  {
+    "id": "quote-delphi-know",
+    "kind": "quote",
+    "title": "Connais-toi toi-même",
+    "hand": "Le temple d'Apollon à Delphes",
+    "hook": "Gravée à l'entrée du plus célèbre temple de Grèce. **Ce n'était pas une invitation au développement personnel : c'était un avertissement.**",
+    "cover": "obj_lorgnette",
+    "steps": [
+      {
+        "type": "image",
+        "asset": "obj_lorgnette",
+        "alt": "Dessin d'un face-à-main"
+      },
+      {
+        "type": "title",
+        "kicker": "CITATION CÉLÈBRE · GRÈCE ANTIQUE",
+        "title": "Connais-toi toi-même"
+      },
+      {
+        "type": "text",
+        "text": "Delphes, dans les montagnes de Grèce. Pendant des siècles, on vient au temple d'Apollon interroger son oracle, la Pythie, avant une guerre, un mariage, un voyage."
+      },
+      {
+        "type": "text",
+        "text": "Avant d'entrer, on lit de courtes maximes gravées à l'entrée. Les Grecs les attribuaient aux Sept Sages, des hommes du VIe siècle av. J.-C. L'une d'elles tient en deux mots."
+      },
+      {
+        "type": "quote",
+        "quote": "« **Gnôthi seauton.** »",
+        "text": "« Connais-toi toi-même. »"
+      },
+      {
+        "type": "text",
+        "text": "À Delphes, le conseil voulait sans doute dire ==sache ce que tu es : un mortel, pas un dieu==. Connais tes limites avant de demander quoi que ce soit au dieu."
+      },
+      {
+        "type": "text",
+        "text": "Socrate en fit sa devise et lui donna un sens nouveau : examine ta propre vie, tes croyances, ton ignorance. Avec lui, l'avertissement devint un programme."
+      },
+      {
+        "type": "text",
+        "text": "Deux mots, un verbe et son complément : une **maxime** réduite à l'essentiel. Plus la phrase est courte, plus on s'est disputé sur ce qu'elle veut dire."
+      }
+    ]
   }
 ]

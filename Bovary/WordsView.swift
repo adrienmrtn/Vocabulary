@@ -35,6 +35,11 @@ struct WordsView: View {
     @State private var viewing: (lemma: String, since: Date)?
     /// Which of today's words is on screen, for the counter at the top.
     @State private var position = 0
+    /// How many times the member has moved through the feed: until a few,
+    /// the pages say that more words wait below.
+    @AppStorage("feedSwipes") private var swipes = 0
+    /// The page of the lesson just read to its end: the feed moves on from it.
+    @State private var completed: String?
 
     var body: some View {
         let theme = AppTheme.at(themeIndex)
@@ -63,6 +68,7 @@ struct WordsView: View {
         .onChange(of: current) { _, landed in
             guard let landed else { return }
             Haptics.page()
+            if swipes < 3 { swipes += 1 }
             // The pictures of the pages that follow are fetched while this one is read.
             if let index = items.firstIndex(where: { $0.id == landed }) {
                 LessonPictures.warm(Array(covers(from: index + 1).prefix(5)))
@@ -119,8 +125,10 @@ struct WordsView: View {
         .fullScreenCover(item: $story) { idiom in
             ExpressionStoryView(item: idiom)
         }
-        .fullScreenCover(item: $lesson) { lesson in
-            LessonView(lesson: lesson)
+        .fullScreenCover(item: $lesson, onDismiss: moveOn) { lesson in
+            LessonView(lesson: lesson) {
+                completed = FeedItem.lessonPrefix + lesson.id
+            }
         }
         .sheet(item: $detail) { word in
             WordDetailView(word: word)
@@ -166,6 +174,21 @@ struct WordsView: View {
             store.markSeen(first.text)
             viewing = nil
             logView(first.text)
+        }
+    }
+
+    /// Back from a lesson read to its end: the feed slides on to the next page
+    /// by itself, so the member lands on something new.
+    private func moveOn() {
+        guard let done = completed else { return }
+        completed = nil
+        guard let index = items.firstIndex(where: { $0.id == done }), index + 1 < items.count else { return }
+        let next = items[index + 1].id
+        Analytics.track("feed_moved_on", ["from": done, "to": next])
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+            withAnimation(.spring(response: 0.6, dampingFraction: 0.86)) {
+                current = next
+            }
         }
     }
 
@@ -409,7 +432,8 @@ struct WordsView: View {
                             switch item {
                             case let .lesson(entry):
                                 LessonPage(lesson: entry,
-                                           lemma: words.contains { $0.text == entry.id } ? entry.id : nil) {
+                                           lemma: words.contains { $0.text == entry.id } ? entry.id : nil,
+                                           hint: swipes < 3) {
                                     lesson = entry
                                 }
                             case let .word(word):
@@ -444,6 +468,11 @@ struct WordsView: View {
     /// The filter has no word to show: say so, and offer the way back.
     private func empty(_ theme: AppTheme) -> some View {
         VStack(spacing: 12) {
+            Image("mascot_think")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 170)
+                .accessibilityHidden(true)
             Text(tr("Nothing here yet"))
                 .font(.serif(30))
             Text(tr("No word matches this filter for now."))
@@ -474,8 +503,28 @@ struct WordsView: View {
         let liked = store.isFavorite(word.text)
         let plain = themeIndex == 0
 
+        let today = Catalog.isWordOfTheDay(word.text)
+
         return VStack(spacing: 0) {
             Spacer(minLength: 100)
+
+            // A drawing of the kit above the word, and the badge of the day's word.
+            Image(today ? "obj_idea" : "obj_openbook")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 92)
+                .accessibilityHidden(true)
+                .padding(.bottom, 14)
+            if today {
+                Text(tr("Word of the day").uppercased())
+                    .font(.figtree(12, .bold))
+                    .kerning(0.8)
+                    .foregroundStyle(Color.ink)
+                    .padding(.horizontal, 12)
+                    .frame(height: 26)
+                    .background(Capsule().fill(Color.sunYellow))
+                    .padding(.bottom, 10)
+            }
 
             Text(word.text)
                 .font(.slab(48))
@@ -520,7 +569,7 @@ struct WordsView: View {
                     Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
                 }
                 Spacer()
-                ShareLink(item: "\(word.text): \(word.definition)") {
+                ShareLink(item: "\(word.text): \(word.definition)\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)") {
                     icon("square.and.arrow.up")
                 }
                 .simultaneousGesture(TapGesture().onEnded {
@@ -544,7 +593,10 @@ struct WordsView: View {
                 }
             }
             .padding(.horizontal, 12)
-            .padding(.bottom, 104)
+            ScrollHint(text: swipes < 3 ? tr("Swipe up for more words") : nil)
+                .padding(.top, 8)
+                // The tab bar sits below.
+                .padding(.bottom, 70)
         }
         .foregroundStyle(theme.text)
         .padding(.horizontal, 28)
@@ -676,15 +728,13 @@ struct FeedFilter: Identifiable, Hashable {
         let ordered = dealt.enumerated()
             .sorted { rank($0.element) != rank($1.element) ? rank($0.element) > rank($1.element) : $0.offset < $1.offset }
             .map(\.element)
-        // Today's word, the one the widget shows, opens the feed when it fits.
+        // The word of the day, the one the widget shows, always opens the feed,
+        // whatever its level: it is the same for everyone today.
         var result = Array(ordered.prefix(20))
-        if let today = Catalog.feed.first, level == 0 || today.level == level,
-           taught.contains(where: { $0.text == today.text }) {
-            result.removeAll { $0.text == today.text }
-            result.insert(today, at: 0)
-            result = Array(result.prefix(20))
-        }
-        return result
+        let today = Catalog.wordOfTheDay()
+        result.removeAll { $0.text == today.text }
+        result.insert(today, at: 0)
+        return Array(result.prefix(20))
     }
 
     private static func gcd(_ a: Int, _ b: Int) -> Int { b == 0 ? a : gcd(b, a % b) }

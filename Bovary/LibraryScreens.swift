@@ -10,7 +10,7 @@ struct AppTheme {
     static let all: [AppTheme] = [
         // The 1.0.2 palette. The first, white, is the default of the feed.
         AppTheme(name: "White", ground: .white, text: Color(hex: 0x2D2C2B)),
-        AppTheme(name: "Night", ground: Color(hex: 0x0045B5), text: Color(hex: 0xEAF2FF)),
+        AppTheme(name: "Night", ground: Color(hex: 0x22408A), text: Color(hex: 0xEAF2FF)),
         AppTheme(name: "Teal", ground: Color(hex: 0x209D90), text: .white),
         AppTheme(name: "Pink", ground: Color(hex: 0xFF5BAC), text: .white),
         AppTheme(name: "Purple", ground: Color(hex: 0x7761F4), text: .white),
@@ -29,7 +29,8 @@ struct ThemeGrid: View {
     @AppStorage("theme") private var theme = 0
 
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 3)
-    private let word = Catalog.featured
+    /// Today's word, the one the widget and the feed show.
+    private let word = Catalog.wordOfTheDay()
 
     var body: some View {
         VStack(spacing: 18) {
@@ -270,15 +271,46 @@ struct HistoryScreen: View {
         return formatter
     }()
 
+    /// The list of the words seen, or "Test me": each word alone, its meaning
+    /// shown on a tap.
+    private enum Mode: String, CaseIterable, Hashable {
+        case list, test
+
+        var title: String { self == .list ? "All words" : "Test me" }
+        var art: String { self == .list ? "obj_books" : "obj_lorgnette" }
+    }
+
+    @State private var mode: Mode = .list
+
     var body: some View {
         let entries = store.state.history.filter { Catalog.word(for: $0.lemma) != nil }
-        ListScreen(title: "History", isEmpty: entries.isEmpty,
-                   emptyMessage: "The words you see will be listed here.") {
-            ForEach(entries, id: \.lemma) { entry in
-                if let word = Catalog.word(for: entry.lemma) {
-                    WordRow(word: word, caption: when(entry.seenAt))
+        VStack(spacing: 0) {
+            if !entries.isEmpty {
+                FilterChips(options: Mode.allCases, selection: $mode,
+                            title: { $0.title }, art: { $0.art })
+                    .padding(.horizontal, 20)
+                    .padding(.top, 10)
+                    .padding(.bottom, 4)
+            }
+            if mode == .test, !entries.isEmpty {
+                HistoryFlashcards(words: entries.compactMap { Catalog.word(for: $0.lemma) })
+                    .trackScreen("history_test")
+            } else {
+                ListScreen(title: "History", isEmpty: entries.isEmpty,
+                           emptyMessage: "The words you see will be listed here.") {
+                    ForEach(entries, id: \.lemma) { entry in
+                        if let word = Catalog.word(for: entry.lemma) {
+                            WordRow(word: word, caption: when(entry.seenAt))
+                        }
+                    }
                 }
             }
+        }
+        .background(Color.cream)
+        .navigationTitle(tr("History"))
+        .navigationBarTitleDisplayMode(.inline)
+        .onChange(of: mode) { _, new in
+            Analytics.track("history_mode_changed", ["mode": new.rawValue])
         }
     }
 
@@ -704,11 +736,29 @@ struct SettingsScreen: View {
                 SettingsGroup(title: "Help") {
                     linkRow("questionmark.circle.fill", "Support", Links.support)
                     SettingsDivider()
+                    linkRow("lightbulb.fill", "Suggest a feature", Links.suggest)
+                    SettingsDivider()
+                    NavigationLink { RateScreen() } label: {
+                        SettingsRow(symbol: "star.fill", title: "Rate Bovary") { SettingsChevron() }
+                    }
+                    .buttonStyle(PressStyle())
+                    SettingsDivider()
                     linkRow("doc.text.fill", "Terms & Conditions", Links.terms)
                     SettingsDivider()
                     linkRow("hand.raised.fill", "Privacy Policy", Links.privacy)
                 }
                 .rise(0.18)
+                SettingsGroup(title: "Community") {
+                    linkRow("megaphone.fill", "Become an ambassador", Links.ambassador)
+                }
+                .rise(0.2)
+                // The studio's other apps, each with what it teaches.
+                SettingsGroup(title: "Our other apps") {
+                    linkRow("globe.europe.africa.fill", "Sophia – General knowledge", Links.sophia)
+                    SettingsDivider()
+                    linkRow("paintpalette.fill", "Artura – Learn art", Links.artura)
+                }
+                .rise(0.22)
                 // A tool for testing: it is not in the App Store build.
                 #if DEBUG
                 SettingsGroup(title: nil) {
@@ -828,6 +878,9 @@ struct SettingsScreen: View {
             }
         }
         .buttonStyle(PressStyle())
+        .simultaneousGesture(TapGesture().onEnded {
+            Analytics.track("settings_link_opened", ["link": title])
+        })
     }
 }
 

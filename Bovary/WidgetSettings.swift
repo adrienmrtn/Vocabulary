@@ -15,13 +15,13 @@ enum WidgetSettings {
     /// Background and text colours, in the order the widget knows them.
     /// Keep in step with `WidgetPalette` in `BovaryWidget.swift`.
     static let colors: [(name: String, background: Color, text: Color)] = [
-        ("Blue", Color(hex: 0x0A5CFF), .white),
+        ("Blue", Color(hex: 0x3259AE), .white),
         ("Cream", Color(hex: 0xFFF8F4), Color(hex: 0x1B1A2E)),
         ("Coral", Color(hex: 0xF54B40), .white),
         ("Mustard", Color(hex: 0xFAB128), Color(hex: 0x1B1A2E)),
         ("Lime", Color(hex: 0xE4F06A), Color(hex: 0x1B1A2E)),
         ("Purple", Color(hex: 0x762C89), .white),
-        ("Teal", Color(hex: 0x0061EF), .white),
+        ("Teal", Color(hex: 0x1F8A8C), .white),
         ("Pink", Color(hex: 0xF9A8D4), Color(hex: 0x1B1A2E))
     ]
 
@@ -40,7 +40,8 @@ enum WidgetSettings {
 struct WidgetPreview: View {
     let color: Int
 
-    private let word = Catalog.featured
+    /// Today's word: the one the widget shows.
+    private let word = Catalog.wordOfTheDay()
 
     var body: some View {
         let style = WidgetSettings.colors[min(max(color, 0), WidgetSettings.colors.count - 1)]

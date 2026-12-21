@@ -1,7 +1,13 @@
 import SwiftUI
 
+/// The Explore tab: the member's lists, the topics, and since 1.1 every
+/// lesson by kind (words, great speeches, famous quotations), narrowed by a
+/// row of filters and by the search field.
 struct TopicsView: View {
     @State private var query = ""
+    @State private var filter: ExploreFilter = .all
+    /// The lesson opened from a list.
+    @State private var reading: Lesson?
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
@@ -17,6 +23,26 @@ struct TopicsView: View {
         // The name as the member reads it, whatever its case and accents.
         return Topic.all.filter {
             tr($0.name).localizedStandardContains(trimmed) || $0.name.localizedStandardContains(trimmed)
+        }
+    }
+
+    /// The filters with something behind them: a language whose lessons have
+    /// no quotation yet shows no "Quotes".
+    private var filters: [ExploreFilter] {
+        ExploreFilter.allCases.filter { option in
+            guard let kind = option.kind else { return true }
+            return !LessonCatalog.of(kind).isEmpty
+        }
+    }
+
+    /// The lessons of a kind that match the search, by title, author or meaning.
+    private func lessons(_ kind: Lesson.Kind) -> [Lesson] {
+        let all = LessonCatalog.of(kind)
+        let trimmed = query.trimmingCharacters(in: .whitespaces)
+        guard !trimmed.isEmpty else { return all }
+        return all.filter {
+            $0.title.localizedStandardContains(trimmed) || $0.hand.localizedStandardContains(trimmed)
+                || ($0.definition ?? "").localizedStandardContains(trimmed)
         }
     }
 
@@ -38,53 +64,166 @@ struct TopicsView: View {
                     .overlay(Capsule().strokeBorder(Color.line.opacity(0.8), lineWidth: 1))
                     .shadow(color: Color.ink.opacity(0.05), radius: 12, y: 5)
                     .rise(0.04)
-                    LazyVGrid(columns: columns, spacing: 10) {
-                        ForEach(shortcuts, id: \.title) { shortcut in
-                            NavigationLink {
-                                destination(for: shortcut.title)
-                            } label: {
-                                HStack(spacing: 10) {
-                                    FitImage(name: shortcut.image)
-                                        .frame(width: 46, height: 46)
-                                    Text(tr(shortcut.title))
-                                        .font(.system(size: 16, weight: .medium))
-                                        .foregroundStyle(Color.ink)
-                                        .multilineTextAlignment(.leading)
-                                        .lineLimit(2)
-                                        .minimumScaleFactor(0.85)
-                                    Spacer(minLength: 0)
-                                }
-                                .padding(.leading, 8)
-                                .padding(.trailing, 10)
-                                .frame(height: 64)
-                                .card()
-                                .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-                            }
-                            .buttonStyle(PressStyle())
-                        }
-                    }
-                    .rise(0.08)
-
-                    SectionTitle(text: "About ourselves")
-                        .rise(0.12)
-
-                    LazyVGrid(columns: columns, spacing: 10) {
-                        ForEach(topics) { topic in
-                            TopicLink(topic: topic) {
-                                TopicScreen(topic: topic)
-                            } label: {
-                                TopicTile(topic: topic)
-                            }
-                        }
-                    }
-                    .rise(0.16)
+                    FilterChips(options: filters, selection: $filter,
+                                title: { $0.title }, art: { $0.art })
+                        .rise(0.06)
+                    content
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .tabRoot()
+            .fullScreenCover(item: $reading) { lesson in
+                LessonView(lesson: lesson)
+            }
+            .onChange(of: filter) { old, new in
+                Analytics.track("explore_filter_changed", ["filter": new.rawValue, "before": old.rawValue])
+            }
         }
+    }
+
+    /// What the chosen filter shows.
+    @ViewBuilder
+    private var content: some View {
+        if let kind = filter.kind {
+            lessonList(kind)
+        } else if filter == .topics {
+            topicGrid
+        } else {
+            everything
+        }
+    }
+
+    /// Everything: the member's lists, the topics, then a row of each kind of lesson.
+    private var everything: some View {
+        VStack(spacing: 16) {
+            LazyVGrid(columns: columns, spacing: 10) {
+                ForEach(shortcuts, id: \.title) { shortcut in
+                    NavigationLink {
+                        destination(for: shortcut.title)
+                    } label: {
+                        HStack(spacing: 10) {
+                            FitImage(name: shortcut.image)
+                                .frame(width: 46, height: 46)
+                            Text(tr(shortcut.title))
+                                .font(.system(size: 16, weight: .medium))
+                                .foregroundStyle(Color.ink)
+                                .multilineTextAlignment(.leading)
+                                .lineLimit(2)
+                                .minimumScaleFactor(0.85)
+                            Spacer(minLength: 0)
+                        }
+                        .padding(.leading, 8)
+                        .padding(.trailing, 10)
+                        .frame(height: 64)
+                        .card()
+                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                    }
+                    .buttonStyle(PressStyle())
+                }
+            }
+            .rise(0.08)
+
+            SectionTitle(text: "About ourselves")
+                .rise(0.12)
+
+            topicGrid
+
+            carousel("Great speeches", kind: .speech, more: .speeches)
+                .rise(0.2)
+            carousel("Famous quotes", kind: .quote, more: .quotes)
+                .rise(0.24)
+        }
+    }
+
+    private var topicGrid: some View {
+        LazyVGrid(columns: columns, spacing: 10) {
+            ForEach(topics) { topic in
+                TopicLink(topic: topic) {
+                    TopicScreen(topic: topic)
+                } label: {
+                    TopicTile(topic: topic)
+                }
+            }
+        }
+        .rise(0.16)
+    }
+
+    /// A row of lessons of one kind that scrolls sideways, and the way to all of them.
+    @ViewBuilder
+    private func carousel(_ title: String, kind: Lesson.Kind, more: ExploreFilter) -> some View {
+        let items = lessons(kind)
+        if !items.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(alignment: .lastTextBaseline) {
+                    SectionTitle(text: title)
+                    Button {
+                        Haptics.select()
+                        withAnimation(.easeInOut(duration: 0.2)) { filter = more }
+                    } label: {
+                        Text(tr("See all"))
+                            .font(.figtree(15, .semibold))
+                            .foregroundStyle(Color.brandBlue)
+                            .fixedSize()
+                    }
+                    .buttonStyle(PressStyle())
+                }
+                ScrollView(.horizontal) {
+                    LazyHStack(spacing: 10) {
+                        ForEach(items) { lesson in
+                            Button {
+                                open(lesson, source: "explore_row")
+                            } label: {
+                                LessonCard(lesson: lesson)
+                            }
+                            .buttonStyle(PressStyle())
+                        }
+                    }
+                    .padding(.horizontal, 20)
+                }
+                .scrollIndicators(.hidden)
+                .padding(.horizontal, -20)
+            }
+        }
+    }
+
+    /// Every lesson of one kind, one under the other.
+    @ViewBuilder
+    private func lessonList(_ kind: Lesson.Kind) -> some View {
+        let items = lessons(kind)
+        if items.isEmpty {
+            VStack(spacing: 12) {
+                Image("mascot_think")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 150)
+                    .accessibilityHidden(true)
+                Text(tr("Nothing here yet"))
+                    .font(.serif(20, weight: .medium))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+            }
+            .padding(.top, 30)
+            .frame(maxWidth: .infinity)
+        } else {
+            LazyVStack(spacing: 10) {
+                ForEach(items) { lesson in
+                    Button {
+                        open(lesson, source: "explore_list")
+                    } label: {
+                        LessonRow(lesson: lesson)
+                    }
+                    .buttonStyle(PressStyle())
+                }
+            }
+        }
+    }
+
+    private func open(_ lesson: Lesson, source: String) {
+        Haptics.tap()
+        Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": source])
+        reading = lesson
     }
 }
 

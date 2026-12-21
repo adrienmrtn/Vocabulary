@@ -1,14 +1,33 @@
 import SwiftUI
 
-// The lessons, new in 1.0.4: a word or a great speech told with pictures.
+// The lessons, new in 1.0.4: a word, a great speech or a famous quotation
+// told with pictures.
 // In the feed a lesson is a picture from edge to edge, its title written on
 // it. Opened, it is read from top to bottom, one passage per tap on the
 // button at the bottom.
 
-/// A word or a great speech, and the passages that tell it.
+/// A word, a great speech or a famous quotation, and the passages that tell it.
 struct Lesson: Identifiable, Decodable, Hashable {
-    enum Kind: String, Decodable {
-        case word, speech
+    enum Kind: String, Decodable, CaseIterable {
+        case word, speech, quote
+
+        /// The label of the kind, a key of the strings files.
+        var label: String {
+            switch self {
+            case .word: return "Word"
+            case .speech: return "Great speech"
+            case .quote: return "Quote"
+            }
+        }
+
+        /// The kit drawing that stands for the kind on a badge.
+        var art: String {
+            switch self {
+            case .word: return "obj_book"
+            case .speech: return "obj_bubble"
+            case .quote: return "obj_quill"
+            }
+        }
     }
 
     let id: String
@@ -25,6 +44,29 @@ struct Lesson: Identifiable, Decodable, Hashable {
 
     static func == (a: Lesson, b: Lesson) -> Bool { a.id == b.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
+
+    /// For a word: its short meaning, as the catalogue gives it.
+    var definition: String? {
+        guard kind == .word, let word = Catalog.word(for: id) else { return nil }
+        return word.definition
+    }
+
+    /// The hook without its marks, for a plain text.
+    var plainHook: String {
+        String(LessonText.styled(hook, size: 16).characters)
+    }
+
+    /// What is shared from a lesson: the word and its meaning, or the
+    /// speech or quotation and who said it, then the way to the app.
+    var shareText: String {
+        let lead: String
+        if let definition {
+            lead = "\(title): \(definition)"
+        } else {
+            lead = "\(title) (\(hand))\n\(plainHook)"
+        }
+        return "\(lead)\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)"
+    }
 }
 
 /// One passage of a lesson: what one tap on the button brings.
@@ -87,11 +129,25 @@ enum LessonCatalog {
 
     private static var index: (language: String, lessons: [String: Lesson])?
 
+    /// The lessons of one kind, in the order of the file.
+    static func of(_ kind: Lesson.Kind) -> [Lesson] {
+        all.filter { $0.kind == kind }
+    }
+
     /// Today's order: the lessons that are not a word of the dictionary (the
-    /// great speeches) turn by one each day, those not read yet first.
+    /// great speeches and the quotations) turn by one each day, those not read
+    /// yet first.
     static func today() -> [Lesson] {
         let known = Set(Catalog.all.map(\.text))
-        let lessons = all.filter { $0.kind != .word || !known.contains($0.id) }
+        let stories = all.filter { $0.kind != .word || !known.contains($0.id) }
+        // A quotation after every second speech, so a day brings both.
+        var quotes = ArraySlice(stories.filter { $0.kind == .quote })
+        var lessons: [Lesson] = []
+        for (index, story) in stories.filter({ $0.kind != .quote }).enumerated() {
+            lessons.append(story)
+            if index % 2 == 1, let quote = quotes.popFirst() { lessons.append(quote) }
+        }
+        lessons.append(contentsOf: quotes)
         guard lessons.count > 1 else { return lessons }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
         let shift = day % lessons.count
@@ -171,23 +227,30 @@ enum LessonText {
 // MARK: The page in the feed
 
 /// A lesson in the feed: its picture from edge to edge, the word or the
-/// speech's title written on it in white, and a button to begin.
+/// speech's title under it, and a button to begin. A word shows its short
+/// meaning at once; the story is kept for the lesson itself.
 struct LessonPage: View {
     let lesson: Lesson
     /// The word of the dictionary this lesson tells: its heart is then the
     /// word's own favorite.
     var lemma: String? = nil
+    /// Says that more pages wait below: on the first pages of the feed, until
+    /// the member has scrolled a few times.
+    var hint: Bool = false
     let open: () -> Void
     @State private var liked = false
 
     private var isWord: Bool { lesson.kind == .word }
+
+    /// Only one word a day is the word of the day: the one the widget shows.
+    private var isWordOfTheDay: Bool { isWord && Catalog.isWordOfTheDay(lesson.id) }
 
     var body: some View {
         GeometryReader { proxy in
             VStack(alignment: .leading, spacing: 0) {
                 // The picture runs edge to edge under the status bar and ends
                 // on a curve; like and share sit on its lower corner.
-                LessonPicture(name: lesson.cover, fill: true)
+                LessonCover(name: lesson.cover)
                     .frame(width: proxy.size.width, height: proxy.size.height * 0.5)
                     .clipped()
                     .clipShape(ArcBottom())
@@ -225,8 +288,10 @@ struct LessonPage: View {
                 }
                 .buttonStyle(PressStyle())
                 .padding(.horizontal, 24)
-                // The tab bar sits below.
-                .padding(.bottom, 112)
+                ScrollHint(text: hint ? tr("Swipe up for more words") : nil)
+                    .padding(.top, 10)
+                    // The tab bar sits below.
+                    .padding(.bottom, 74)
             }
             .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
         }
@@ -247,19 +312,43 @@ struct LessonPage: View {
         open()
     }
 
-    private var texts: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text(tr(isWord ? "Word" : "Great speech").uppercased())
+    /// The badge over the title: the kind of lesson, with its kit drawing.
+    private var badge: some View {
+        let label = isWordOfTheDay ? "Word of the day" : lesson.kind.label
+        let ground: Color
+        switch lesson.kind {
+        case .word: ground = isWordOfTheDay ? Color.sunYellow : Color.blueTint
+        case .speech: ground = Color.cloud
+        case .quote: ground = Color.bMint
+        }
+        return HStack(spacing: 6) {
+            Image(isWordOfTheDay ? "obj_idea" : lesson.kind.art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 20, height: 20)
+                .accessibilityHidden(true)
+            Text(tr(label).uppercased())
                 .font(.figtree(12, .bold))
                 .kerning(0.8)
                 .foregroundStyle(Color.ink)
-                .padding(.horizontal, 12)
-                .frame(height: 26)
-                .background(Capsule().fill(isWord ? Color.sunYellow : Color.cloud))
+                .lineLimit(1)
+        }
+        .padding(.leading, 8)
+        .padding(.trailing, 12)
+        .frame(height: 28)
+        .background(Capsule().fill(ground))
+    }
+
+    private var texts: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            badge
             VStack(alignment: .leading, spacing: 0) {
-                Text(lesson.hand)
-                    .font(.figtree(15))
-                    .foregroundStyle(Color.muted)
+                // A word needs no line above it: the badge says what it is.
+                if !isWord {
+                    Text(lesson.hand)
+                        .font(.figtree(15))
+                        .foregroundStyle(Color.muted)
+                }
                 Text(lesson.title)
                     .font(.slab(isWord ? 46 : 36))
                     .foregroundStyle(Color.ink)
@@ -273,10 +362,31 @@ struct LessonPage: View {
                         .padding(.top, 2)
                 }
             }
-            Text(LessonText.styled(lesson.hook, size: 16, strong: .ink))
-                .foregroundStyle(Color.ink)
-                .lineSpacing(4)
-                .fixedSize(horizontal: false, vertical: true)
+            if let definition = lesson.definition {
+                // The meaning first, in a word or two: the story waits in the lesson.
+                Text(definition)
+                    .font(.figtree(19, .medium))
+                    .foregroundStyle(Color.ink)
+                    .lineSpacing(3)
+                    .lineLimit(4)
+                    .minimumScaleFactor(0.8)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 12)
+                    .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.blueTint))
+                    .overlay(alignment: .leading) {
+                        Capsule().fill(Color.brandBlue).frame(width: 4).padding(.vertical, 10)
+                    }
+                Text(tr("Tap Start to discover its story"))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+            } else {
+                Text(LessonText.styled(lesson.hook, size: 16, strong: .ink))
+                    .foregroundStyle(Color.ink)
+                    .lineSpacing(4)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -306,7 +416,7 @@ struct LessonPage: View {
             .buttonStyle(PressStyle())
             .accessibilityLabel(tr("Like"))
             .accessibilityAddTraits(liked ? [.isSelected, .isButton] : .isButton)
-            ShareLink(item: "\(lesson.title) — \(String(LessonText.styled(lesson.hook, size: 16).characters))") {
+            ShareLink(item: lesson.shareText) {
                 Image(systemName: "square.and.arrow.up")
                     .font(.system(size: 19, weight: .semibold))
                     .foregroundStyle(Color.ink)
@@ -315,6 +425,75 @@ struct LessonPage: View {
                     .contentShape(Circle())
             }
             .accessibilityLabel(tr("Share"))
+        }
+    }
+}
+
+/// The sign that more waits below: a chevron that bobs, and while the
+/// member is new to the feed, a line that says so. Always the same height,
+/// so the page does not move when the line goes.
+struct ScrollHint: View {
+    /// Already translated; nil shows the chevron alone.
+    let text: String?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var bob = false
+
+    var body: some View {
+        HStack(spacing: 6) {
+            if let text {
+                Text(text)
+                    .font(.figtree(13, .semibold))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+            }
+            Image(systemName: "chevron.down")
+                .font(.system(size: 13, weight: .bold))
+                .offset(y: bob ? 3 : -2)
+                // Scoped to the chevron, so the endless bob never moves the feed.
+                .animation(reduceMotion ? nil : Animation.easeInOut(duration: 0.9).repeatForever(autoreverses: true), value: bob)
+        }
+        .foregroundStyle(text == nil ? Color.muted.opacity(0.6) : Color.brandBlue)
+        .padding(.horizontal, text == nil ? 0 : 14)
+        .frame(height: 28)
+        .background {
+            if text != nil {
+                Capsule().fill(Color.blueTint)
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .accessibilityHidden(text == nil)
+        .onAppear {
+            guard !reduceMotion else { return }
+            bob = true
+        }
+    }
+}
+
+/// The picture of a lesson in the feed and in the lists. A photograph or a
+/// painting covers the frame; a drawing of Bovary's kit (a scene, an object,
+/// Emma) is shown whole on the mist of the blue.
+struct LessonCover: View {
+    let name: String
+    /// A thumbnail in a list: the drawing gets a thinner margin.
+    var compact = false
+
+    static func isKitArt(_ name: String) -> Bool {
+        name.hasPrefix("scene_") || name.hasPrefix("obj_") || name.hasPrefix("mascot_")
+    }
+
+    var body: some View {
+        if Self.isKitArt(name) {
+            ZStack {
+                LinearGradient(colors: [Color.blueTint, Color.bMint], startPoint: .top, endPoint: .bottom)
+                Image(name)
+                    .resizable()
+                    .scaledToFit()
+                    .padding(.horizontal, compact ? 8 : 36)
+                    .padding(.top, compact ? 8 : 54)
+                    .padding(.bottom, compact ? 8 : 30)
+            }
+        } else {
+            LessonPicture(name: name, fill: true)
         }
     }
 }
@@ -328,6 +507,9 @@ struct LessonView: View {
     let lesson: Lesson
     /// Every passage at once: for the screenshots taken by CI.
     var openAll = false
+    /// Called once the lesson is read to its end, just before it closes: the
+    /// feed then moves on to the next page by itself.
+    var onComplete: () -> Void = {}
     @Environment(\.dismiss) private var dismiss
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var revealed = 1
@@ -390,7 +572,10 @@ struct LessonView: View {
         .foregroundStyle(Color.ink)
         .overlay {
             if cheering {
-                LessonBravo(title: lesson.title, still: reduceMotion) { dismiss() }
+                LessonBravo(lesson: lesson, still: reduceMotion) {
+                    onComplete()
+                    dismiss()
+                }
                     .transition(.opacity)
             }
         }
@@ -536,12 +721,26 @@ struct LessonView: View {
     }
 
     private func picture(_ step: LessonStep) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            LessonPicture(name: step.asset ?? "")
-                .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
-                .frame(maxHeight: 440)
-                .frame(maxWidth: .infinity)
-                .accessibilityLabel(step.alt ?? "")
+        let name = step.asset ?? ""
+        return VStack(alignment: .leading, spacing: 8) {
+            Group {
+                if LessonCover.isKitArt(name) {
+                    // A drawing of the kit, whole, on the mist of the blue.
+                    Image(name)
+                        .resizable()
+                        .scaledToFit()
+                        .frame(maxHeight: 240)
+                        .padding(24)
+                        .frame(maxWidth: .infinity)
+                        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.blueTint))
+                } else {
+                    LessonPicture(name: name)
+                        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                        .frame(maxHeight: 440)
+                        .frame(maxWidth: .infinity)
+                }
+            }
+            .accessibilityLabel(step.alt ?? "")
             if let caption = step.caption {
                 Text(LessonText.styled(caption, size: 13))
                     .foregroundStyle(Color.muted)
@@ -756,10 +955,10 @@ private struct LessonSplit: View {
     }
 }
 
-/// The end of a lesson: confetti, a word of praise, then back to the feed. It
-/// closes by itself after a moment, or at a tap.
+/// The end of a lesson: confetti, Emma cheering, the word and its meaning
+/// once more, and the way to share it before going back to the feed.
 private struct LessonBravo: View {
-    let title: String
+    let lesson: Lesson
     let still: Bool
     let done: () -> Void
     @State private var shown = false
@@ -771,14 +970,14 @@ private struct LessonBravo: View {
 
     private let pieces: [Piece] = {
         var generator = SystemRandomNumberGenerator()
-        let colors: [Color] = [.bTeal, .deepTeal, Color(hex: 0xFFE08A), Color(hex: 0xF27BB1), Color(hex: 0x4D9DF2)]
+        let colors: [Color] = [.brandBlue, .blueDark, Color(hex: 0xFFE08A), Color(hex: 0xF27BB1), .skyLight]
         return (0..<54).map { _ in
             Piece(x: CGFloat.random(in: 0...1, using: &generator),
                   y: CGFloat.random(in: 0.05...1, using: &generator),
                   w: ([8, 10, 14] as [CGFloat]).randomElement(using: &generator) ?? 10,
                   h: ([14, 18, 8] as [CGFloat]).randomElement(using: &generator) ?? 14,
                   angle: Double.random(in: 0...90, using: &generator),
-                  color: colors.randomElement(using: &generator) ?? .bTeal)
+                  color: colors.randomElement(using: &generator) ?? .brandBlue)
         }
     }()
 
@@ -801,41 +1000,73 @@ private struct LessonBravo: View {
                 .ignoresSafeArea()
                 .accessibilityHidden(true)
             }
-            VStack(spacing: 14) {
-                Image(systemName: "checkmark")
-                    .font(.system(size: 34, weight: .bold))
-                    .foregroundStyle(.white)
-                    .frame(width: 84, height: 84)
-                    .background(Circle().fill(Color.bTeal))
-                    .scaleEffect(shown ? 1 : 0.4)
-                Text(tr("Bravo!"))
-                    .font(.hand(54))
-                    .foregroundStyle(Color.deepTeal)
-                Text(tr("Lesson complete"))
-                    .font(.figtree(13, .bold))
-                    .kerning(1)
-                    .textCase(.uppercase)
-                    .foregroundStyle(Color.muted)
-                Text(title)
-                    .font(.slab(24))
-                    .foregroundStyle(Color.ink)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
+            VStack(spacing: 0) {
+                Spacer(minLength: 12)
+                VStack(spacing: 12) {
+                    Image("mascot_cheer")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(height: 170)
+                        .scaleEffect(shown ? 1 : 0.6)
+                        .accessibilityHidden(true)
+                    Text(tr("Bravo!"))
+                        .font(.hand(54))
+                        .foregroundStyle(Color.brandBlue)
+                    Text(tr("Lesson complete"))
+                        .font(.figtree(13, .bold))
+                        .kerning(1)
+                        .textCase(.uppercase)
+                        .foregroundStyle(Color.muted)
+                    VStack(spacing: 6) {
+                        Text(lesson.title)
+                            .font(.slab(26))
+                            .foregroundStyle(Color.ink)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(lesson.definition ?? lesson.hand)
+                            .font(.figtree(16))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .lineLimit(3)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(.horizontal, 18)
+                    .padding(.vertical, 14)
+                    .frame(maxWidth: .infinity)
+                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.blueTint))
+                    .padding(.top, 6)
+                }
+                .opacity(shown ? 1 : 0)
+                .offset(y: shown ? 0 : 16)
+                Spacer(minLength: 12)
+                VStack(spacing: 10) {
+                    ShareLink(item: lesson.shareText) {
+                        HStack(spacing: 8) {
+                            Image(systemName: "square.and.arrow.up")
+                                .font(.system(size: 15, weight: .semibold))
+                            Text(tr(lesson.kind == .word ? "Share this word" : "Share this lesson"))
+                                .font(.figtree(17, .semibold))
+                        }
+                        .foregroundStyle(Color.brandBlue)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 56)
+                        .background(Capsule().fill(Color.blueTint))
+                        .contentShape(Capsule())
+                    }
+                    .buttonStyle(PressStyle())
+                    .simultaneousGesture(TapGesture().onEnded {
+                        Analytics.track("lesson_shared", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": "bravo"])
+                    })
+                    PrimaryButton(title: "Continue") { done() }
+                }
+                .opacity(shown ? 1 : 0)
             }
-            .padding(.horizontal, 32)
-            .opacity(shown ? 1 : 0)
-            .offset(y: shown ? 0 : 16)
+            .padding(.horizontal, 24)
+            .padding(.bottom, 10)
         }
-        .contentShape(Rectangle())
-        .onTapGesture { done() }
-        .accessibilityElement(children: .combine)
-        .accessibilityAddTraits(.isButton)
         .onAppear {
             fallen = true
             withAnimation(still ? .easeInOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.6)) { shown = true }
-            // A CI screenshot keeps the page up.
-            guard UserDefaults.standard.string(forKey: "screenshotLessonBravo") == nil else { return }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.4) { done() }
         }
     }
 }

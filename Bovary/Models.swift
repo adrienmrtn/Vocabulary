@@ -81,6 +81,50 @@ enum Catalog {
         return chosen
     }
 
+    /// The word of the day: one word for everyone, the same all day, which
+    /// changes at local midnight. It is the word the widget shows: the widget
+    /// picks `words[(day * 20) % count]` from its copy of the bundled file
+    /// (`WidgetCatalog.word(on:among:)`), so the pick is made here in the same
+    /// list, the bundled one, and not in a downloaded catalogue whose length
+    /// may differ. Keep both rules in step.
+    static func wordOfTheDay(on date: Date = Date()) -> Word {
+        let lemmas = bundledLemmas()
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        if !lemmas.isEmpty, let found = Self.word(for: lemmas[(day * 20) % lemmas.count]) {
+            return found
+        }
+        let catalogue = all
+        return catalogue.isEmpty ? fallback : catalogue[(day * 20) % catalogue.count]
+    }
+
+    /// Whether this is today's word of the day.
+    static func isWordOfTheDay(_ lemma: String) -> Bool {
+        wordOfTheDay().text == lemma
+    }
+
+    /// The lemmas of the bundled file, in its order, read once per language.
+    private static var bundledOrder: (language: String, lemmas: [String])?
+
+    private struct Lemma: Decodable {
+        let lemma: String
+    }
+
+    private static func bundledLemmas() -> [String] {
+        let language = Translations.language
+        if let bundledOrder, bundledOrder.language == language.rawValue {
+            return bundledOrder.lemmas
+        }
+        let file = language == .english ? "words" : "words_\(language.rawValue)"
+        var lemmas: [String] = []
+        if let url = Bundle.main.url(forResource: file, withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let decoded = try? JSONDecoder().decode([Lemma].self, from: data) {
+            lemmas = decoded.map(\.lemma)
+        }
+        bundledOrder = (language.rawValue, lemmas)
+        return lemmas
+    }
+
     private static func greatestCommonDivisor(_ a: Int, _ b: Int) -> Int {
         b == 0 ? a : greatestCommonDivisor(b, a % b)
     }
@@ -210,6 +254,15 @@ enum Links {
     static let terms = URL(string: "https://vikstudios.com/bovary/terms")!
     static let privacy = URL(string: "https://vikstudios.com/bovary")!
     static let support = URL(string: "https://vikstudios.com/bovary/support")!
+    /// A new idea for the app, written to the team.
+    static let suggest = URL(string: "mailto:support@vikstudios.com?subject=Bovary%20-%20Feature%20suggestion")!
+    /// The ambassadors' programme of the studio.
+    static let ambassador = URL(string: "https://join.vikstudios.com")!
+    /// The link shared with a word: it leads to the App Store.
+    static let share = URL(string: "https://taap.it/bovary")!
+    /// The studio's other apps.
+    static let sophia = URL(string: "https://taap.it/sophia.culture")!
+    static let artura = URL(string: "https://taap.it/artura")!
 }
 
 /// The characters and backgrounds a member can combine into an app icon.

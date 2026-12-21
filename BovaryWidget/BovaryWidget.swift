@@ -5,7 +5,8 @@ import SwiftUI
 ///
 /// The widget carries its own copy of the catalogue (`words.json`, written by
 /// `content/build_catalog.py`) and picks the day's word with the same rule as
-/// the first word of the app's daily feed, so it needs nothing from the app.
+/// the app's word of the day (`Catalog.wordOfTheDay` in the app), so it needs
+/// nothing from the app and both show the same word.
 ///
 /// The language learned and the widget's colour are chosen in the app, which
 /// shares them through the App Group's defaults. Until the member has opened
@@ -87,6 +88,8 @@ enum WidgetCatalog {
 
     static let fallback = DayWord(lemma: "ephemeral", partOfSpeech: "adj.", definition: "Lasting for a very short time")
 
+    /// The word of the day: it changes at local midnight. Keep in step with
+    /// `Catalog.wordOfTheDay` in the app, which reads the same bundled list.
     static func word(on date: Date, among words: [DayWord]) -> DayWord {
         guard !words.isEmpty else { return fallback }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
@@ -115,7 +118,7 @@ enum WidgetPalette {
     private static let ink = rgb(0x1B1A2E)
 
     static let colors: [(background: Color, text: Color)] = [
-        (rgb(0x0A5CFF), .white), (rgb(0xFFF8F4), ink), (rgb(0xF54B40), .white), (rgb(0xFAB128), ink),
+        (rgb(0x3259AE), .white), (rgb(0xFFF8F4), ink), (rgb(0xF54B40), .white), (rgb(0xFAB128), ink),
         (rgb(0xE4F06A), ink), (rgb(0x762C89), .white), (rgb(0x1F8A8C), .white), (rgb(0xF9A8D4), ink)
     ]
 }

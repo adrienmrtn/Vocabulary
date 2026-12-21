@@ -304,6 +304,9 @@ struct LeagueCard: View {
                     Spacer(minLength: 8)
                     TierEmblem(tier: tier, size: 84)
                         .offset(y: float ? -4 : 4)
+                        // Scoped to the emblem: an endless animation started with
+                        // withAnimation would carry the scroll view's own layout with it.
+                        .animation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true), value: float)
                         .accessibilityHidden(true)
                 }
                 HStack(spacing: 0) {
@@ -321,7 +324,7 @@ struct LeagueCard: View {
         .buttonStyle(PressStyle())
         .onAppear {
             league.refresh()
-            withAnimation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true)) { float = true }
+            float = true
         }
     }
 
