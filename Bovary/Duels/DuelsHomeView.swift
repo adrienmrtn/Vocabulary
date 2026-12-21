@@ -7,12 +7,13 @@ struct DuelsHomeView: View {
     @Environment(LanguageManager.self) private var languageManager
     @Environment(AuthService.self) private var auth
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    let progressManager: ProgressManager
     /// L'onglet est celui affiché. Il reste en vie quand on en change (une partie en cours ne
     /// doit pas se fermer) : c'est donc ce signal, et non `onAppear`, qui rafraîchit la page.
     var isActive: Bool = true
 
     @State private var service = DuelService.shared
+    @State private var social = SocialService.shared
+    @ObservedObject private var links = DuelLinkInbox.shared
     @State private var showFlow = false
     @State private var showLeagues = false
     /// L'ami dont le profil est ouvert depuis le classement.
@@ -53,7 +54,7 @@ struct DuelsHomeView: View {
                     ProgressView()
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else if !auth.isSignedIn {
-                    signedOut
+                    failed
                 } else if let home = service.home {
                     content(home)
                 } else if service.homeFailed {
@@ -103,12 +104,23 @@ struct DuelsHomeView: View {
             }
         }
         .fullScreenCover(isPresented: $showFlow) {
-            DuelFlowView(handle: handle, avatarId: progressManager.avatarId, service: service)
+            DuelFlowView(handle: handle, avatarId: Avatars.mine, service: service)
                 .bovaryColorScheme()
+        }
+        // bovary-app.com/friend/<handle> opened from outside: the request, ready to send.
+        .sheet(item: $links.pending) { target in
+            FriendLinkSheet(handle: target.handle) {
+                Task { await refresh() }
+            }
+            .presentationDetents([.medium])
+            .bovarySheetChrome()
         }
     }
 
     private func refresh() async {
+        if !auth.isSignedIn {
+            await AuthService.shared.ensureSignedIn()
+        }
         guard auth.isSignedIn else {
             // Au lancement, la session n'est pas encore relue : la page gardée reste en place.
             if !auth.isBootstrapping {
@@ -118,6 +130,7 @@ struct DuelsHomeView: View {
         }
         await service.refreshHome()
         await service.refreshLeaderboard()
+        await social.refreshAll()
     }
 
     // MARK: - Page
@@ -141,6 +154,11 @@ struct DuelsHomeView: View {
                     leaderboardSection
                         .padding(.top, 24)
                         .dsStagger(3)
+                    FriendsSection(social: social) {
+                        Task { await service.refreshLeaderboard() }
+                    }
+                    .padding(.top, 12)
+                    .dsStagger(3)
                     if !home.recent.isEmpty {
                         recentSection(home.recent)
                             .padding(.top, 24)
@@ -149,7 +167,7 @@ struct DuelsHomeView: View {
                 }
                 .padding(.horizontal, 24)
                 .padding(.top, 12)
-                .padding(.bottom, 28)
+                .padding(.bottom, 120)
             }
             .refreshable { await refresh() }
             .onChange(of: scrollTopToken) { _, _ in
@@ -383,6 +401,13 @@ struct DuelsHomeView: View {
                 .font(DS.sans(.footnote, .regular))
                 .foregroundStyle(DS.inkSecondary)
                 .frame(maxWidth: .infinity)
+            // Honest about the opponents: when no reader is free, the app plays.
+            Text(tr("When no reader is free, you play a practice opponent run by Bovary."))
+                .font(DS.sans(.caption, .regular))
+                .foregroundStyle(DS.inkTertiary)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity)
         }
     }
 
@@ -559,7 +584,7 @@ struct DuelsHomeView: View {
             sectionTitle("duel.friends.title")
             VStack(spacing: 4) {
                 if service.leaderboard.filter({ !$0.isMe }).isEmpty {
-                    Text(languageManager.text("duel.friends.empty"))
+                    Text(tr("Add a friend below to compare your trophies and challenge them."))
                         .font(DS.sans(.footnote, .regular))
                         .foregroundStyle(DS.inkSecondary)
                         .fixedSize(horizontal: false, vertical: true)
@@ -708,37 +733,6 @@ struct DuelsHomeView: View {
     }
 
     // MARK: - Sans compte, sans réseau
-
-    private var signedOut: some View {
-        ScrollView {
-            VStack(spacing: 22) {
-                Image("duel_trophy")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 168, height: 168)
-                    .clipShape(RoundedRectangle(cornerRadius: 40, style: .continuous))
-                    .padding(.top, 36)
-                    .dsPopIn()
-                VStack(spacing: 10) {
-                    Text(languageManager.text("duel.signedOut.title"))
-                        .font(DS.title(.title, .semibold))
-                        .foregroundStyle(DS.ink)
-                        .multilineTextAlignment(.center)
-                    Text(languageManager.text("duel.signedOut.body"))
-                        .font(DS.sans(.body, .regular))
-                        .foregroundStyle(DS.inkSecondary)
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .dsStagger(1)
-                AuthProvidersView(onSignedIn: {})
-                    .padding(.top, 6)
-                    .dsStagger(2)
-            }
-            .padding(.horizontal, 28)
-            .padding(.bottom, 28)
-        }
-    }
 
     private var failed: some View {
         VStack(spacing: 14) {

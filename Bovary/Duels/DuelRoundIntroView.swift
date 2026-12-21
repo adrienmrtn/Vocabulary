@@ -1,30 +1,41 @@
 import SwiftUI
 
-/// Les matières des questions de duel (clés du serveur), rattachées aux matières de l'app pour
-/// leur nom, leur pictogramme et leur couleur.
+/// Bovary's duel subjects (the server's keys): their name, symbol and colour.
 enum DuelSubjects {
-    static func subject(_ key: String) -> Subject? {
+    static func name(_ key: String, language: AppLanguage) -> String {
         switch key {
-        case "history": .histoire
-        case "science": .sciences
-        case "literature": .litterature
-        case "art": .art
-        case "mythology": .mythologie
-        case "world": .comprendreLeMonde
-        default: nil
+        case "meanings": return tr("Meanings")
+        case "synonyms": return tr("Synonyms")
+        case "origins": return tr("Word origins")
+        case "speeches": return tr("Speeches")
+        case "quotes": return tr("Quotes")
+        case "expressions": return tr("Expressions")
+        default: return tr(key)
         }
     }
 
-    static func name(_ key: String, language: AppLanguage) -> String {
-        subject(key)?.localizedName(language: language) ?? key.capitalized
-    }
-
     static func icon(_ key: String) -> String {
-        subject(key)?.icon ?? "questionmark"
+        switch key {
+        case "meanings": return "character.book.closed.fill"
+        case "synonyms": return "arrow.left.arrow.right"
+        case "origins": return "leaf.fill"
+        case "speeches": return "mic.fill"
+        case "quotes": return "quote.opening"
+        case "expressions": return "bubble.left.fill"
+        default: return "questionmark"
+        }
     }
 
     static func color(_ key: String) -> Color {
-        subject(key)?.color ?? DuelPalette.saffron
+        switch key {
+        case "meanings": return .brandBlue
+        case "synonyms": return Color(hex: 0x2BB3A3)
+        case "origins": return Color(hex: 0x1F9D5C)
+        case "speeches": return Color(hex: 0x7B3F98)
+        case "quotes": return .accentPink
+        case "expressions": return Color(hex: 0xFF6800)
+        default: return DuelPalette.saffron
+        }
     }
 }
 

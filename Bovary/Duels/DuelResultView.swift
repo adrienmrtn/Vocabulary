@@ -88,10 +88,6 @@ struct DuelResultView: View {
                 .zIndex(3)
             }
         }
-        .onAppear {
-            // Les exploits de la partie (score, écart, question décisive) comptent pour les badges.
-            BadgeCounters.record(summary)
-        }
         .task { await playOpening() }
         // Les trophées défilent une fois l'issue dévoilée, dès que le serveur a répondu.
         .task(id: trophiesKey) {
@@ -170,6 +166,14 @@ struct DuelResultView: View {
 
     private var headline: some View {
         VStack(spacing: 6) {
+            // Emma takes the news with the player.
+            Image(won ? "mascot_cheer" : (summary.draw ? "mascot_wave" : "mascot_think"))
+                .resizable()
+                .scaledToFit()
+                .frame(height: 96)
+                .scaleEffect(revealed ? 1 : 0.6)
+                .opacity(revealed ? 1 : 0)
+                .accessibilityHidden(true)
             Text(languageManager.text(headlineKey))
                 .font(DS.title(.largeTitle, .heavy))
                 .foregroundStyle(DS.ink)
@@ -328,9 +332,9 @@ struct DuelResultView: View {
     /// L'illustration du trophée, le total qui défile et le gain (ou la perte) de la partie.
     private func trophyCount(_ result: DuelResult) -> some View {
         HStack(spacing: 12) {
-            Image("duel_trophy")
+            Image("obj_trophy")
                 .resizable()
-                .scaledToFill()
+                .scaledToFit()
                 .frame(width: 56, height: 56)
                 .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                 .rotationEffect(.degrees(showDelta && won ? -4 : 0))

@@ -199,11 +199,33 @@ struct DuelLeagueBackdrop: View {
         // en hauteur dans un bandeau bas déborde, invisible, de plusieurs centaines de points
         // au-dessus et en dessous, et avalait les touches des boutons voisins (« Défier en
         // duel », juste au-dessus de la carte de ligue du profil d'un ami).
-        Color(duelHex: league?.accentHex ?? "")
-            .overlay { RemoteImage(url: thumb ? league?.thumbURL : league?.backgroundURL).allowsHitTesting(false) }
+        // Bovary's leagues: the league's colour in a gradient, and an object of the kit
+        // (book, quill, rose, trophy…) on the trailing side, one per league.
+        LinearGradient(
+            colors: [Color(duelHex: league?.accentHex ?? ""), Color(duelHex: league?.accentHex ?? "").opacity(0.72)],
+            startPoint: .topLeading,
+            endPoint: .bottomTrailing
+        )
+        .overlay(alignment: .topTrailing) {
+            Image(Self.object(for: league?.position ?? 1))
+                .resizable()
+                .scaledToFit()
+                .frame(width: thumb ? 70 : 120, height: thumb ? 70 : 120)
+                .opacity(0.9)
+                .padding(.top, thumb ? 12 : 30)
+                .padding(.trailing, thumb ? 60 : 18)
+                .allowsHitTesting(false)
+        }
             .clipped()
             .contentShape(Rectangle())
             .accessibilityHidden(true)
+    }
+
+    private static let objects = ["obj_book", "obj_quill", "obj_letter", "obj_rose", "obj_idea", "obj_openbook",
+                                  "obj_lorgnette", "obj_bubble", "obj_magnifier", "obj_books", "obj_flame"]
+
+    static func object(for position: Int) -> String {
+        position >= 30 ? "obj_trophy" : objects[(max(position, 1) - 1) % objects.count]
     }
 }
 
@@ -232,7 +254,8 @@ struct DuelProgressBar: View {
 enum DuelFormat {
     static func leagueName(_ league: DuelLeague?, language: AppLanguage) -> String {
         guard let league else { return "" }
-        return String(format: AppLocalizable.string("duel.league.name", language: language), league.name)
+        let name = DuelLeagueNames.name(slug: league.slug, fallback: league.name, language: language)
+        return String(format: LanguageManager.shared.text("duel.league.name"), name)
     }
 
     /// La valeur d'un curseur avec son unité : « 1492 », « 71 % », « 206 bones ».

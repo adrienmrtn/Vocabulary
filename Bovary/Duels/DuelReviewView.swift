@@ -76,7 +76,7 @@ struct DuelReviewView: View {
                         .frame(width: 64, height: 80)
                         .allowsHitTesting(false)
                 }
-                Text(entry.question.question)
+                Text(entry.question.fullText)
                     .font(DS.sans(.callout, .bold))
                     .foregroundStyle(DS.ink)
                     .multilineTextAlignment(.leading)
@@ -99,6 +99,14 @@ struct DuelReviewView: View {
                 .padding(.vertical, 9)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(DS.successTint))
+            }
+
+            if let explanation = entry.question.explanation, !explanation.isEmpty {
+                Text(explanation)
+                    .font(DS.sans(.footnote))
+                    .foregroundStyle(DS.inkSecondary)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
             }
 
             VStack(spacing: 8) {
@@ -187,7 +195,8 @@ struct DuelReviewView: View {
     }
 
     private func optionText(_ question: DuelQuestion, index: Int?) -> String? {
-        guard let index, let options = question.options, options.indices.contains(index) else { return nil }
+        let options = question.shownOptions
+        guard let index, options.indices.contains(index) else { return nil }
         return options[index]
     }
 

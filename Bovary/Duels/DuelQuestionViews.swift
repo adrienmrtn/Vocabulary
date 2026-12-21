@@ -209,7 +209,7 @@ struct DuelChoiceAnswers: View {
     }
 
     var body: some View {
-        let options: [String] = question.options ?? []
+        let options: [String] = question.shownOptions
         Group {
             switch question.kind {
             case .trueFalse:

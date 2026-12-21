@@ -221,7 +221,7 @@ struct DuelGameView: View {
 
     private var questionArea: some View {
         let question = model.question
-        let long: Bool = question.question.count > 90
+        let long: Bool = question.shownQuestion.count > 90
         let questionStyle: Font.TextStyle = (question.kind == .portrait || long) ? .title2 : .title
         return VStack(spacing: 12) {
             questionEyebrow
@@ -235,14 +235,37 @@ struct DuelGameView: View {
                     .allowsHitTesting(false)
             }
 
-            Text(question.question)
-                .font(DS.title(questionStyle, .bold))
-                .foregroundStyle(DS.ink)
-                .multilineTextAlignment(.center)
-                .lineSpacing(1)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity)
-                .padding(.bottom, 10)
+            if !question.instruction.isEmpty {
+                Text(question.instruction)
+                    .font(DS.sans(.subheadline, .semibold))
+                    .foregroundStyle(DS.inkSecondary)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity)
+            }
+
+            if !question.shownQuestion.isEmpty {
+                Text(question.shownQuestion)
+                    .font(DS.title(questionStyle, .bold))
+                    .foregroundStyle(DS.ink)
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(1)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity)
+            }
+
+            if let detail = question.detail, !detail.isEmpty {
+                Text(detail)
+                    .font(DS.sans(.callout, .semibold))
+                    .foregroundStyle(DS.accent)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 8)
+                    .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(DS.accentTint))
+            }
+
+            Color.clear.frame(height: 4)
 
             if question.kind == .slider {
                 DuelSliderAnswer(model: model, question: question)

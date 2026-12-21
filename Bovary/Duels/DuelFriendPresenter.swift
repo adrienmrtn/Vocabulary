@@ -43,7 +43,6 @@ enum DuelFriendPresenter {
         }
         .bovaryColorScheme()
         .environment(LanguageManager.shared)
-        .environment(AppearanceManager.shared)
         .environment(AuthService.shared)
         .environment(\.locale, LanguageManager.shared.locale)
         .environment(\.layoutDirection, LanguageManager.shared.layoutDirection)
@@ -51,9 +50,7 @@ enum DuelFriendPresenter {
         host.modalPresentationStyle = .fullScreen
         // Présenté par UIKit : le thème choisi est posé tout de suite, pour que le fond ne
         // soit pas résolu en clair le temps que `sophiaColorScheme` prenne la main.
-        host.overrideUserInterfaceStyle = AppearanceManager.shared.preference.presentedUserInterfaceStyle(
-            systemScheme: AppearanceManager.shared.systemColorScheme
-        )
+        host.overrideUserInterfaceStyle = .light
         host.view.backgroundColor = DS.uiCanvas
         current = host
         top.present(host, animated: true)
@@ -79,7 +76,6 @@ final class DuelInviteBanner {
 
         let banner = DuelInviteBannerView()
             .environment(LanguageManager.shared)
-            .environment(AppearanceManager.shared)
             .environment(\.locale, LanguageManager.shared.locale)
             .environment(\.layoutDirection, LanguageManager.shared.layoutDirection)
         let host = UIHostingController(rootView: banner)
@@ -92,11 +88,7 @@ final class DuelInviteBanner {
         window.backgroundColor = .clear
         // Une fenêtre à part ne reçoit pas le thème épinglé sur celle de l'app : sans cela le
         // bandeau suivrait le téléphone, pas le choix Clair / Nuit des réglages.
-        switch AppearanceManager.shared.preference {
-        case .light: window.overrideUserInterfaceStyle = .light
-        case .dark: window.overrideUserInterfaceStyle = .dark
-        case .system: window.overrideUserInterfaceStyle = .unspecified
-        }
+        window.overrideUserInterfaceStyle = .light
         window.rootViewController = host
         window.isHidden = false
         self.window = window

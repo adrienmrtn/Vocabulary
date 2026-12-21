@@ -11,8 +11,9 @@ struct DuelLeague: Codable, Sendable, Identifiable, Equatable, Hashable {
     let slug: String
     let name: String
     let minTrophies: Int
-    let backgroundURL: String
-    let thumbURL: String
+    /// Bovary's leagues have no pictures: nil, and the backdrop is drawn (`DuelLeagueBackdrop`).
+    let backgroundURL: String?
+    let thumbURL: String?
     let accentHex: String
 
     var id: Int { position }
@@ -153,7 +154,14 @@ enum DuelQuestionKind: String, Codable, Sendable {
 struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
     let id: String
     let kind: DuelQuestionKind
+    /// Bovary's subject: meanings, synonyms, origins, speeches, quotes, expressions.
+    let subject: String?
+    /// What is asked, as a key of the app's texts ("word_meaning", "speech_year"…).
+    let prompt: String?
+    /// The word, line, definition or title the question is about, in the duel's language.
     let question: String
+    /// A second text: the definition or synonym a true/false proposes, the speaker of a line.
+    let detail: String?
     let options: [String]?
     let correctIndex: Int?
     let imageURL: String?
@@ -163,12 +171,14 @@ struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
     let sliderStep: Double?
     let correctValue: Double?
     let unit: String?
+    /// Shown after the answer, in the review.
+    let explanation: String?
     let timeLimitMs: Int
 
     var timeLimit: TimeInterval { Double(timeLimitMs) / 1000 }
 
     enum CodingKeys: String, CodingKey {
-        case id, kind, question, options, unit
+        case id, kind, subject, prompt, question, detail, options, unit, explanation
         case correctIndex = "correct_index"
         case imageURL = "image_url"
         case imageCredit = "image_credit"
@@ -177,6 +187,68 @@ struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
         case sliderStep = "slider_step"
         case correctValue = "correct_value"
         case timeLimitMs = "time_limit_ms"
+    }
+
+    /// The options as shown: "#true" and "#false" in the app's language.
+    var shownOptions: [String] {
+        (options ?? []).map { option in
+            switch option {
+            case "#true": return tr("True")
+            case "#false": return tr("False")
+            default: return option
+            }
+        }
+    }
+
+    /// The instruction above the question, in the app's language.
+    var instruction: String {
+        switch prompt {
+        case "word_meaning": return tr("What does this word mean?")
+        case "word_from_definition": return tr("Which word has this meaning?")
+        case "word_meaning_tf": return tr("Does this word have this meaning?")
+        case "word_synonym": return tr("Which word is closest in meaning?")
+        case "word_synonym_tf": return tr("Are these two words close in meaning?")
+        case "word_blank": return tr("Which word fills the blank?")
+        case "word_origin": return tr("Whose origin is this?")
+        case "word_picture": return tr("Which word does this picture tell the story of?")
+        case "speech_year": return tr("In which year was this speech given?")
+        case "speech_line_year": return tr("In which year was this said?")
+        case "speech_speaker": return tr("Who gave this speech?")
+        case "speech_line_speaker": return tr("Who said this in a speech?")
+        case "speech_picture": return tr("Which speech is this?")
+        case "speech_year_tf": return tr("Was this speech given by them, that year?")
+        case "quote_author": return tr("Who said it?")
+        case "quote_author_tf": return tr("Did they say it?")
+        case "quote_year": return tr("In which year?")
+        case "quote_complete": return tr("Complete the quote")
+        case "expression_meaning": return tr("What does this expression mean?")
+        case "expression_from_meaning": return tr("Which expression means this?")
+        case "expression_meaning_tf": return tr("Does this expression mean this?")
+        case "expression_story": return tr("Which expression does this story tell?")
+        default: return ""
+        }
+    }
+
+    /// The question's text, with the quotation marks of the language for lines and quotes.
+    var shownQuestion: String {
+        guard !question.isEmpty else { return "" }
+        switch prompt {
+        case "speech_line_year", "speech_line_speaker", "quote_author", "quote_author_tf", "quote_year",
+             "quote_complete":
+            let bare = question.trimmingCharacters(in: CharacterSet(charactersIn: "«»“”„\"「」 \u{00A0}"))
+            return Quotes.wrap(bare)
+        default:
+            return question
+        }
+    }
+
+    /// The question and its instruction, as one text for the review.
+    var fullText: String {
+        var parts: [String] = []
+        if !instruction.isEmpty { parts.append(instruction) }
+        if !shownQuestion.isEmpty { parts.append(shownQuestion) }
+        if let detail, !detail.isEmpty { parts.append(detail) }
+        return parts.joined(separator: "\n")
     }
 }
 
