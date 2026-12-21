@@ -21,7 +21,7 @@ struct DuelsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 22) {
                     header
-                    LeagueCard(trophies: record.stats.trophies)
+                    DuelLeagueCard(trophies: record.stats.trophies)
                     playButtons
                     if !service.myTurn.isEmpty {
                         section(tr("Your turn")) {
@@ -393,7 +393,7 @@ enum DuelSheet: Identifiable {
 
 // MARK: - League card
 
-struct LeagueCard: View {
+struct DuelLeagueCard: View {
     let trophies: Int
 
     var body: some View {
