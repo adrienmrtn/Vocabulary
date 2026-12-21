@@ -489,9 +489,9 @@ struct QuoteRevealCard: View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 8) {
                 Image("obj_quill").resizable().scaledToFit().frame(width: 28, height: 28)
-                Text(tr("Quote").uppercased())
+                Text(tr("Quote").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .tracking(1.4)
+                    .scriptTracking(1.4)
                     .foregroundStyle(Color.brandBlue)
             }
             Text("“\(quote.text)”")
@@ -500,7 +500,7 @@ struct QuoteRevealCard: View {
                 .fixedSize(horizontal: false, vertical: true)
             if let translation = quote.translation {
                 Text(translation)
-                    .font(.figtree(15).italic())
+                    .font(.figtree(15).readingItalic())
                     .foregroundStyle(Color.muted)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -512,9 +512,9 @@ struct QuoteRevealCard: View {
                     Divider().overlay(Color.line)
                     HStack(spacing: 6) {
                         Image(systemName: "book.fill").font(.system(size: 11, weight: .bold))
-                        Text(tr("The story").uppercased())
+                        Text(tr("The story").uppercased(with: Translations.locale))
                             .font(.figtree(12, .bold))
-                            .tracking(1.4)
+                            .scriptTracking(1.4)
                     }
                     .foregroundStyle(Color.amber)
                     .padding(.top, 4)
@@ -709,9 +709,9 @@ struct QuizQuestionView: View {
         .frame(maxWidth: .infinity, minHeight: 170)
         .background(RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.blueTint))
         .overlay(alignment: .topLeading) {
-            Text(tr(question.kindLabel).uppercased())
+            Text(tr(question.kindLabel).uppercased(with: Translations.locale))
                 .font(.figtree(11, .bold))
-                .tracking(1.2)
+                .scriptTracking(1.2)
                 .foregroundStyle(Color.brandBlue)
                 .padding(.horizontal, 10)
                 .frame(height: 24)

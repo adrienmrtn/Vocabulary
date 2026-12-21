@@ -628,9 +628,9 @@ struct LevelPlayView: View {
                 .animation(.spring(response: 0.4, dampingFraction: 0.7), value: fraction)
                 LivesPill(bump: lostLife)
             }
-            Text(tr("Level %@", "\(level)").uppercased() + " · " + tr(stage.name).uppercased())
+            Text(tr("Level %@", "\(level)").uppercased(with: Translations.locale) + " · " + tr(stage.name).uppercased(with: Translations.locale))
                 .font(.figtree(12, .bold))
-                .tracking(1.4)
+                .scriptTracking(1.4)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
                 .foregroundStyle(stage.color)
@@ -844,9 +844,9 @@ struct RevealCard: View {
             HStack(spacing: 6) {
                 Image(systemName: symbol)
                     .font(.system(size: 11, weight: .bold))
-                Text(tr(title).uppercased())
+                Text(tr(title).uppercased(with: Translations.locale))
                     .font(.system(size: 12, weight: .bold))
-                    .tracking(1.4)
+                    .scriptTracking(1.4)
             }
             .foregroundStyle(color)
             .padding(.top, 4)
@@ -932,9 +932,9 @@ struct LevelResultView: View {
                     .modifier(Pop(delay: 0.05))
 
                     VStack(spacing: 8) {
-                        Text(tr("Level %@", "\(level)").uppercased())
+                        Text(tr("Level %@", "\(level)").uppercased(with: Translations.locale))
                             .font(.system(size: 13, weight: .bold))
-                            .tracking(1.8)
+                            .scriptTracking(1.8)
                             .foregroundStyle(LevelStore.stage(for: level).color)
                         Text(tr(passed ? "Level complete!" : "Out of hearts"))
                             .font(.serif(36))
@@ -974,9 +974,9 @@ struct LevelResultView: View {
 
                     if !words.isEmpty {
                         VStack(alignment: .leading, spacing: 10) {
-                            Text(tr("Words of this level").uppercased())
+                            Text(tr("Words of this level").uppercased(with: Translations.locale))
                                 .font(.system(size: 12, weight: .bold))
-                                .tracking(1.4)
+                                .scriptTracking(1.4)
                                 .foregroundStyle(Color.muted)
                             ForEach(Array(words.enumerated()), id: \.offset) { item in
                                 HStack(spacing: 10) {
@@ -1140,9 +1140,9 @@ struct LevelPathView: View {
         let done = max(0, min(progress.current - stage.first, total ?? Int.max))
         return HStack(spacing: 14) {
             VStack(alignment: .leading, spacing: 6) {
-                Text(tr("Chapter %@", "\(chapterNumber(stage))").uppercased())
+                Text(tr("Chapter %@", "\(chapterNumber(stage))").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .tracking(1.4)
+                    .scriptTracking(1.4)
                     .foregroundStyle(.white.opacity(0.85))
                 Text(tr(stage.name))
                     .font(.slab(24))
@@ -1355,9 +1355,9 @@ struct LevelHero: View {
             HStack(alignment: .top, spacing: 0) {
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(spacing: 8) {
-                        Text(tr("Level %@", "\(level)").uppercased())
+                        Text(tr("Level %@", "\(level)").uppercased(with: Translations.locale))
                             .font(.system(size: 13, weight: .heavy))
-                            .tracking(1.6)
+                            .scriptTracking(1.6)
                         if progress.totalStars > 0 {
                             HStack(spacing: 3) {
                                 Image(systemName: "star.fill")
@@ -1548,9 +1548,9 @@ struct FeedQuizPage: View {
     var body: some View {
         VStack(spacing: 0) {
             Spacer(minLength: 90)
-            Text(tr(guessing ? "New word" : "Quick question").uppercased())
+            Text(tr(guessing ? "New word" : "Quick question").uppercased(with: Translations.locale))
                 .font(.system(size: 12, weight: .bold))
-                .tracking(2)
+                .scriptTracking(2)
                 .opacity(0.6)
             Text(tr(guessing ? "Guess what it means:" : "You saw it a moment ago. Which word means:"))
                 .font(.system(size: 16, weight: .semibold))
@@ -1631,7 +1631,7 @@ struct FeedQuizPage: View {
                                 .opacity(0.7)
                             Text(quiz.word.example)
                                 .font(.serif(18, weight: .medium))
-                                .italic()
+                                .readingItalic()
                                 .multilineTextAlignment(.center)
                                 .lineLimit(3)
                                 .minimumScaleFactor(0.8)

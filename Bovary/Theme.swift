@@ -63,13 +63,91 @@ enum Fonts {
 
     /// The UIKit font for navigation bars.
     static func uiFont(_ size: CGFloat) -> UIFont {
-        UIFont(name: semibold, size: size) ?? UIFont.systemFont(ofSize: size, weight: .semibold)
+        if useSystem { return UIFont.systemFont(ofSize: size, weight: .semibold) }
+        return UIFont(name: semibold, size: size) ?? UIFont.systemFont(ofSize: size, weight: .semibold)
+    }
+
+    /// Figtree only draws Latin letters. For a language written in another
+    /// script, the system font is used whole, so weights and sizes stay
+    /// even instead of each letter falling back on its own.
+    static var useSystem: Bool {
+        switch Translations.language {
+        case .greek, .russian, .hebrew, .arabic, .japanese: return true
+        default: return false
+        }
+    }
+
+    /// Arabic letters join: spacing them out breaks the words.
+    static var allowsTracking: Bool { Translations.language != .arabic }
+
+    /// Hebrew, Arabic and Japanese have no italics: a slanted copy of the
+    /// letters reads badly, so the emphasis stays upright.
+    static var allowsItalic: Bool {
+        switch Translations.language {
+        case .hebrew, .arabic, .japanese: return false
+        default: return true
+        }
+    }
+}
+
+extension Font {
+    /// Upright where the script has no italics.
+    func readingItalic() -> Font { Fonts.allowsItalic ? italic() : self }
+}
+
+extension Text {
+    /// Letter spacing, except in a script whose letters join.
+    func scriptTracking(_ value: CGFloat) -> Text { Fonts.allowsTracking ? tracking(value) : self }
+    /// Italics, except in a script that has none.
+    func readingItalic() -> Text { Fonts.allowsItalic ? italic() : self }
+}
+
+extension View {
+    /// Letter spacing, except in a script whose letters join.
+    @ViewBuilder func scriptTracking(_ value: CGFloat) -> some View {
+        if Fonts.allowsTracking { tracking(value) } else { self }
+    }
+
+    /// Italics, except in a script that has none.
+    @ViewBuilder func readingItalic() -> some View {
+        if Fonts.allowsItalic { italic() } else { self }
+    }
+}
+
+/// A pronunciation between slashes, kept left to right inside Arabic or
+/// Hebrew text so the slashes stay around it.
+func ipaText(_ pronunciation: String) -> String {
+    "\u{2066}/\(pronunciation)/\u{2069}"
+}
+
+/// Quotation marks as each language writes them.
+enum Quotes {
+    static var marks: (open: String, close: String) {
+        switch Translations.language {
+        case .french: return ("\u{AB}\u{00A0}", "\u{00A0}\u{BB}")
+        case .english, .portugueseBrazil, .turkish: return ("\u{201C}", "\u{201D}")
+        case .german, .czech, .slovak, .slovenian, .croatian: return ("\u{201E}", "\u{201C}")
+        case .danish: return ("\u{BB}", "\u{AB}")
+        case .polish, .romanian, .hungarian, .dutch: return ("\u{201E}", "\u{201D}")
+        case .swedish, .finnish: return ("\u{201D}", "\u{201D}")
+        case .spanish, .italian, .portuguesePortugal, .norwegian, .russian, .greek, .arabic:
+            return ("\u{AB}", "\u{BB}")
+        case .hebrew: return ("\"", "\"")
+        case .japanese: return ("\u{300C}", "\u{300D}")
+        }
+    }
+
+    /// The text between the marks of the member's language.
+    static func wrap(_ text: String) -> String {
+        let m = Self.marks
+        return m.open + text + m.close
     }
 }
 
 extension Font {
     /// The interface font: explanations, labels, buttons.
     static func figtree(_ size: CGFloat, _ weight: Font.Weight = .regular) -> Font {
+        if Fonts.useSystem { return .system(size: size, weight: weight) }
         let name: String
         switch weight {
         case .bold, .heavy, .black: name = Fonts.bold
@@ -83,6 +161,13 @@ extension Font {
     /// Titles and words: Figtree semibold. The name stays from the serif
     /// days, so every screen follows. A lighter weight is text to read.
     static func serif(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
+        if Fonts.useSystem {
+            switch weight {
+            case .heavy, .black: return .system(size: size, weight: .bold)
+            case .bold, .semibold: return .system(size: size, weight: .semibold)
+            default: return .system(size: size, weight: .regular)
+            }
+        }
         switch weight {
         case .heavy, .black: return .custom(Fonts.bold, size: size)
         case .bold, .semibold: return .custom(Fonts.semibold, size: size)
@@ -92,6 +177,13 @@ extension Font {
 
     /// The titles of the pages, a little tighter than the slab they replace.
     static func slab(_ size: CGFloat, _ weight: Font.Weight = .bold) -> Font {
+        if Fonts.useSystem {
+            switch weight {
+            case .heavy, .black: return .system(size: size, weight: .bold)
+            case .medium, .regular: return .system(size: size, weight: .medium)
+            default: return .system(size: size, weight: .semibold)
+            }
+        }
         switch weight {
         case .heavy, .black: return .custom(Fonts.bold, size: size)
         case .medium, .regular: return .custom(Fonts.medium, size: size)
@@ -102,7 +194,8 @@ extension Font {
     /// The notes that were handwritten: now quiet Figtree, a little smaller
     /// so they take the room the brush took.
     static func hand(_ size: CGFloat) -> Font {
-        .custom(size >= 34 ? Fonts.semibold : Fonts.medium, size: size * 0.78)
+        if Fonts.useSystem { return .system(size: size * 0.78, weight: size >= 34 ? .semibold : .medium) }
+        return .custom(size >= 34 ? Fonts.semibold : Fonts.medium, size: size * 0.78)
     }
 }
 
@@ -384,7 +477,7 @@ struct SectionLabel: View {
     let text: String
 
     var body: some View {
-        Text(tr(text).uppercased())
+        Text(tr(text).uppercased(with: Translations.locale))
             .font(.system(size: 12, weight: .semibold))
             .kerning(1)
             .foregroundStyle(Color.muted)

@@ -99,6 +99,10 @@ enum Translations {
 
     private static var table: [String: String] = read(language)
 
+    /// The locale of the app's language: capitals (Turkish İ, Greek
+    /// without accents), numbers and dates follow it, not the device.
+    static var locale: Locale { Locale(identifier: language.rawValue) }
+
     static func load(_ new: AppLanguage) {
         language = new
         table = read(new)

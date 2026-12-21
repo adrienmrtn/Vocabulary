@@ -427,7 +427,7 @@ struct ManifestoQuote: Identifiable {
     var initials: String {
         let words = author.split(separator: " ").filter { $0.first?.isLetter == true }
         let picked = words.count > 1 ? [words.first!, words.last!] : Array(words.prefix(1))
-        return picked.compactMap { $0.first.map { String($0).uppercased() } }.joined()
+        return picked.compactMap { $0.first.map { String($0).uppercased(with: Translations.locale) } }.joined()
     }
 
     /// Those of the member's language, chosen among authors their country knows well.
@@ -527,8 +527,8 @@ struct WhyBovaryPage: View {
                 .clipShape(Circle())
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
-                Text(verbatim: "« \(quote.text) »")
-                    .font(.system(size: 19, design: .serif).italic())
+                Text(verbatim: Quotes.wrap(quote.text))
+                    .font(.system(size: 19, design: .serif).readingItalic())
                     .foregroundStyle(.white)
                     .lineSpacing(2)
                     .fixedSize(horizontal: false, vertical: true)
@@ -623,8 +623,8 @@ struct SpeechesPage: View {
                             .zIndex(spread == 0 ? 2 : 1)
                     }
                     if quoted {
-                        Text(verbatim: "« I have a dream. »")
-                            .font(.system(size: 19, design: .serif).italic())
+                        Text(verbatim: Quotes.wrap("I have a dream."))
+                            .font(.system(size: 19, design: .serif).readingItalic())
                             .foregroundStyle(Color.ink)
                             .padding(.horizontal, 16)
                             .padding(.vertical, 11)
@@ -776,8 +776,8 @@ struct QuotationsPage: View {
 
     private func card(_ item: Item, first: Bool) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(verbatim: "« \(item.text) »")
-                .font(.system(size: 18, design: .serif).italic())
+            Text(verbatim: Quotes.wrap(item.text))
+                .font(.system(size: 18, design: .serif).readingItalic())
                 .foregroundStyle(Color.ink)
                 .fixedSize(horizontal: false, vertical: true)
             Text(verbatim: item.author)
@@ -1012,6 +1012,8 @@ struct WordTestPage: View {
     @State private var gone: [String: CGFloat] = [:]
 
     private let cards = WordTest.cards
+    // In Arabic and Hebrew the whole page is mirrored, drag and offsets
+    // included: a swipe toward "I know it" (the trailing side) still says so.
     private static let levelNames = ["Everyday word", "Literary word", "Rare word"]
     private static let levelArt = ["obj_bubble", "obj_quill", "obj_lorgnette"]
 
@@ -1400,9 +1402,9 @@ struct LessonDemoPage: View {
             } label: {
                 VStack(spacing: 8) {
                     if let kicker = wordStep?.kicker {
-                        Text(kicker.uppercased())
+                        Text(kicker.uppercased(with: Translations.locale))
                             .font(.system(size: 12, weight: .bold))
-                            .tracking(1.4)
+                            .scriptTracking(1.4)
                             .foregroundStyle(Color.brandBlue)
                     }
                     Text(word)
@@ -1509,9 +1511,9 @@ struct LessonDemoPage: View {
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
                 if let title {
-                    Text(title.uppercased())
+                    Text(title.uppercased(with: Translations.locale))
                         .font(.system(size: 12, weight: .bold))
-                        .tracking(1.2)
+                        .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                 }
                 Text(LessonText.styled(text, size: 18))

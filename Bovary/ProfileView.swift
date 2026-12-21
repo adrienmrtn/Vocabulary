@@ -346,7 +346,7 @@ struct ProfileHeaderCard: View {
         let rank = progression.rank
         VStack(alignment: .leading, spacing: 16) {
             HStack(spacing: 14) {
-                Text(String(name.prefix(1)).uppercased())
+                Text(String(name.prefix(1)).uppercased(with: Translations.locale))
                     .font(.slab(28))
                     .foregroundStyle(Color.brandBlue)
                     .frame(width: 62, height: 62)
@@ -838,7 +838,7 @@ enum Notifications {
                 // A different word for each notification, changing from day to day.
                 let word = words[((dayNumber + day) * perDay + slot) * 37 % words.count]
                 let content = UNMutableNotificationContent()
-                content.title = word.text.prefix(1).uppercased() + word.text.dropFirst()
+                content.title = word.text.prefix(1).uppercased(with: Translations.locale) + word.text.dropFirst()
                 content.body = word.definition
                 content.userInfo = ["lemma": word.text, "language": Translations.language.rawValue]
                 // Only the first word of the day makes a sound.

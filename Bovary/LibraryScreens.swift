@@ -46,9 +46,9 @@ struct ThemeGrid: View {
 
     private func preview(_ chosen: AppTheme) -> some View {
         VStack(spacing: 8) {
-            Text(tr("Word of the day").uppercased())
+            Text(tr("Word of the day").uppercased(with: Translations.locale))
                 .font(.system(size: 11, weight: .bold))
-                .tracking(1.6)
+                .scriptTracking(1.6)
                 .opacity(0.7)
             Text(word.text)
                 .font(.serif(42))

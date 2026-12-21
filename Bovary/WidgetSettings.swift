@@ -48,7 +48,7 @@ struct WidgetPreview: View {
         VStack(alignment: .leading, spacing: 6) {
             Text(tr("WORD OF THE DAY"))
                 .font(.system(size: 10, weight: .bold))
-                .tracking(1)
+                .scriptTracking(1)
                 .opacity(0.8)
             Text(word.text)
                 .font(.serif(24))

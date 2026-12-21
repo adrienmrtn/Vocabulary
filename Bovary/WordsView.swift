@@ -584,7 +584,7 @@ struct WordsView: View {
                 .accessibilityHidden(true)
                 .padding(.bottom, 14)
             if today {
-                Text(tr("Word of the day").uppercased())
+                Text(tr("Word of the day").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
                     .kerning(0.8)
                     .foregroundStyle(Color.ink)
@@ -605,7 +605,7 @@ struct WordsView: View {
                 Analytics.track("pronunciation_played", ["lemma": word.text, "source": "feed"])
             } label: {
                 HStack(spacing: 8) {
-                    Text(word.pronunciation.isEmpty ? tr("Listen") : "/\(word.pronunciation)/")
+                    Text(word.pronunciation.isEmpty ? tr("Listen") : ipaText(word.pronunciation))
                         .font(.figtree(16))
                     Image(systemName: "speaker.wave.2")
                         .font(.system(size: 14, weight: .semibold))
@@ -632,8 +632,8 @@ struct WordsView: View {
 
             // The word at work, in a sentence: how it is used.
             if !word.example.isEmpty {
-                Text(verbatim: "« \(word.example) »")
-                    .font(.figtree(16).italic())
+                Text(verbatim: Quotes.wrap(word.example))
+                    .font(.figtree(16).readingItalic())
                     .foregroundStyle(plain ? Color.muted : theme.text.opacity(0.7))
                     .multilineTextAlignment(.center)
                     .lineSpacing(2)
@@ -1112,7 +1112,7 @@ struct WordDetailView: View {
                             Speaker.shared.say(word.text)
                         } label: {
                             HStack(spacing: 8) {
-                                Text(verbatim: "/\(word.pronunciation)/").font(.figtree(16))
+                                Text(verbatim: ipaText(word.pronunciation)).font(.figtree(16))
                                 Image(systemName: "speaker.wave.2").font(.system(size: 14, weight: .semibold))
                             }
                             .foregroundStyle(Color.deepTeal)
@@ -1192,9 +1192,9 @@ struct WordDetailView: View {
     }
 
     private func label(_ text: String) -> some View {
-        Text(tr(text).uppercased())
+        Text(tr(text).uppercased(with: Translations.locale))
             .font(.figtree(13, .bold))
-            .tracking(0.8)
+            .scriptTracking(0.8)
             .foregroundStyle(Color.muted)
             .padding(.top, 26)
             .padding(.bottom, 8)

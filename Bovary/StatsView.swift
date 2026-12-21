@@ -78,9 +78,9 @@ struct StatisticsSection: View {
                     .frame(width: 64, height: 64)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 0) {
-                    Text(tr("Your streak").uppercased())
+                    Text(tr("Your streak").uppercased(with: Translations.locale))
                         .font(.figtree(12, .bold))
-                        .tracking(1.4)
+                        .scriptTracking(1.4)
                         .foregroundStyle(Color.coral)
                     HStack(alignment: .firstTextBaseline, spacing: 6) {
                         Text("\(store.streak)")
@@ -114,7 +114,7 @@ struct StatisticsSection: View {
     static func short(_ value: Int) -> String {
         guard value >= 10_000 else { return "\(value)" }
         let thousands = Double(value) / 1000
-        return String(format: "%.1fk", thousands)
+        return thousands.formatted(.number.precision(.fractionLength(1)).locale(Translations.locale)) + "k"
     }
 
     /// Minutes, or hours past two of them.
@@ -200,9 +200,9 @@ struct WeekPointsChart: View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .firstTextBaseline) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(tr("This week").uppercased())
+                    Text(tr("This week").uppercased(with: Translations.locale))
                         .font(.figtree(12, .bold))
-                        .tracking(1.4)
+                        .scriptTracking(1.4)
                         .foregroundStyle(Color.brandBlue)
                     Text(tr("%@ XP", "\(total)"))
                         .font(.figtree(24, .bold))

@@ -174,13 +174,13 @@ struct ExpressionPage: View {
                 .padding(.bottom, 10)
                 .accessibilityHidden(true)
             HStack(spacing: 8) {
-                Text(tr("Expression").uppercased())
+                Text(tr("Expression").uppercased(with: Translations.locale))
                     .font(.system(size: 12, weight: .bold))
-                    .tracking(2)
+                    .scriptTracking(2)
                 Text(verbatim: "·")
-                Text(item.era.uppercased())
+                Text(item.era.uppercased(with: Translations.locale))
                     .font(.system(size: 12, weight: .bold))
-                    .tracking(1)
+                    .scriptTracking(1)
                     .lineLimit(1)
             }
             .opacity(0.6)
@@ -192,7 +192,7 @@ struct ExpressionPage: View {
                 .padding(.top, 14)
             Text(item.hook)
                 .font(.serif(19, weight: .medium))
-                .italic()
+                .readingItalic()
                 .multilineTextAlignment(.center)
                 .lineLimit(3)
                 .minimumScaleFactor(0.8)
@@ -411,9 +411,9 @@ struct ExpressionStoryView: View {
                     .background(Circle().fill(Color.blueTint))
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(item.era.uppercased())
+                    Text(item.era.uppercased(with: Translations.locale))
                         .font(.system(size: 12, weight: .bold))
-                        .tracking(1.2)
+                        .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                     Text(levelName)
                         .font(.system(size: 13, weight: .semibold))
@@ -426,7 +426,7 @@ struct ExpressionStoryView: View {
                 .fixedSize(horizontal: false, vertical: true)
             Text(item.hook)
                 .font(.serif(20, weight: .medium))
-                .italic()
+                .readingItalic()
                 .foregroundStyle(Color.ink.opacity(0.75))
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -499,7 +499,7 @@ struct ExpressionStoryView: View {
                             Capsule().fill(Color.brandBlue).frame(width: 3)
                             Text(example)
                                 .font(.serif(18, weight: .medium))
-                                .italic()
+                                .readingItalic()
                                 .fixedSize(horizontal: false, vertical: true)
                         }
                         .padding(.top, 2)
@@ -512,7 +512,7 @@ struct ExpressionStoryView: View {
             if let quiz = item.quiz {
                 quizCard(quiz)
             }
-            ShareLink(item: "« \(item.expression) »\n\(item.meaning)\n\n\(item.story.first?.text ?? "")\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)") {
+            ShareLink(item: "\(Quotes.wrap(item.expression))\n\(item.meaning)\n\n\(item.story.first?.text ?? "")\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)") {
                 HStack(spacing: 8) {
                     Image(systemName: "square.and.arrow.up")
                     Text(tr("Share"))

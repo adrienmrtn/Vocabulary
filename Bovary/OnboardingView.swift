@@ -349,7 +349,7 @@ struct OnboardingView: View {
         HStack(spacing: 10) {
             // The way back, one page at a time.
             Button(action: back) {
-                Image(systemName: "chevron.left")
+                Image(systemName: "chevron.backward")
                     .font(.system(size: 19, weight: .bold))
                     .foregroundStyle(isDark ? Color.white : Color.ink)
                     .frame(width: 44, height: 44)
@@ -970,9 +970,9 @@ private struct ChoicePage: View {
         let round = subtitle.map { tr($0) } ?? ""
         return OnboardingPage(cta: "Continue", enabled: !selection.isEmpty, next: next) {
             VStack(alignment: .leading, spacing: 0) {
-                Text(round.uppercased())
+                Text(round.uppercased(with: Translations.locale))
                     .font(.figtree(14, .bold))
-                    .tracking(0.4)
+                    .scriptTracking(0.4)
                     .foregroundStyle(Color.brandBlue)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(tr(title))

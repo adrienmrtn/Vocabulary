@@ -88,6 +88,17 @@ jobs:
           NAME=lesson_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen lesson
           NAME=lessonend_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen lessonend
           NAME=words_ar shoot -screenshotTab 0 -appLanguage ar
+          # Hebrew and Arabic: right to left, their own fonts and quotation marks.
+          for L in he ar; do
+            NAME=words_$L shoot -screenshotTab 0 -appLanguage $L
+            NAME=explore_$L shoot -screenshotTab 1 -appLanguage $L
+            NAME=practice_$L shoot -screenshotTab 2 -appLanguage $L
+            NAME=levels_$L shoot -screenshotTab 2 -appLanguage $L -screenshotScreen levels
+            NAME=level_$L shoot -screenshotTab 2 -appLanguage $L -screenshotScreen level
+            NAME=duels_$L shoot -screenshotTab 3 -appLanguage $L
+            NAME=profile_$L shoot -screenshotTab 4 -appLanguage $L
+            NAME=expression_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen expression
+          done
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
           NAME=trialopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES
           NAME=trialreminder_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialreminder
@@ -112,6 +123,17 @@ jobs:
             n=$(printf "onb_%02d" $i)
             xcrun simctl io "$DEVICE" screenshot "shots/$n.png"
             sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+          done
+          # A few onboarding pages in Hebrew and Arabic.
+          for L in he ar; do
+            for i in 2 3 6 7 13 21 22 25 27 35; do
+              xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
+              xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage $L -onboardingStep $i
+              sleep 5
+              n=$(printf "onb_%s_%02d" $L $i)
+              xcrun simctl io "$DEVICE" screenshot "shots/$n.png"
+              sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+            done
           done
           for f in shots/*.jpg; do
             echo "SHOT-BEGIN $(basename $f)"; base64 -i "$f" | fold -w 4000; echo "SHOT-END"
