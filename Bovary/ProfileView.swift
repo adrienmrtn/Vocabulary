@@ -7,10 +7,10 @@ struct ProfileView: View {
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
+        ("History", "iso_history"),
         ("Favorites", "iso_favorites"),
         ("Your words", "iso_words"),
-        ("Collections", "iso_collections"),
-        ("History", "iso_history")
+        ("Collections", "iso_collections")
     ]
 
     /// How many the member has, drawn at the end of a shortcut's row.
@@ -42,38 +42,31 @@ struct ProfileView: View {
                         .buttonStyle(PressStyle())
                         .accessibilityLabel(tr("Settings"))
                     }
+
+                    // Who you are: name, title, points and streak.
                     ProfileHeaderCard()
                         .rise(0.02)
 
-                    SectionTitle(text: "Customize the app")
-                        .rise(0.04)
+                    // What you have won.
+                    MedalsGrid()
+                        .rise(0.05)
 
-                    // Themes first, across the page; the four others in a square.
-                    NavigationLink { ThemesScreen() } label: {
-                        ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "iso_themes")
-                    }
-                    .buttonStyle(PressStyle())
-                    .rise(0.06)
+                    // How it goes.
+                    SectionTitle(text: "Statistics")
+                        .rise(0.08)
+                    StatisticsSection()
+                        .rise(0.1)
 
-                    LazyVGrid(columns: columns, spacing: 10) {
-                        NavigationLink { RemindersScreen() } label: {
-                            ProfileTile(title: "Reminders", image: "iso_reminders")
-                        }
-                        NavigationLink { VoiceScreen() } label: {
-                            ProfileTile(title: "Voices", image: "iso_voices")
-                        }
-                        NavigationLink { WidgetScreen() } label: {
-                            ProfileTile(title: "Home Screen widgets", image: "iso_widgets")
-                        }
-                        NavigationLink { IconScreen() } label: {
-                            ProfileTile(title: "App icon", image: "iso_appicon")
-                        }
-                    }
-                    .buttonStyle(PressStyle())
-                    .rise(0.08)
-
+                    // What you have read, and the words to test yourself on.
                     SectionTitle(text: "Your Vocabulary")
                         .rise(0.12)
+                    NavigationLink {
+                        HistoryScreen(startInTest: true)
+                    } label: {
+                        TestMeBanner(count: store.state.history.count)
+                    }
+                    .buttonStyle(PressStyle())
+                    .rise(0.13)
 
                     // One card, a row for each list, with how many it holds.
                     VStack(spacing: 0) {
@@ -85,14 +78,14 @@ struct ProfileView: View {
                                     FitImage(name: item.element.image)
                                         .frame(width: 48, height: 48)
                                     Text(tr(item.element.title))
-                                        .font(.system(size: 16, weight: .medium))
+                                        .font(.figtree(16, .semibold))
                                         .foregroundStyle(Color.ink)
                                         .lineLimit(1)
                                         .minimumScaleFactor(0.8)
                                     Spacer(minLength: 8)
                                     Text("\(count(for: item.element.title))")
-                                        .font(.serif(17))
-                                        .foregroundStyle(Color.deepTeal)
+                                        .font(.figtree(17, .bold))
+                                        .foregroundStyle(Color.brandBlue)
                                     Image(systemName: "chevron.forward")
                                         .font(.system(size: 13, weight: .semibold))
                                         .foregroundStyle(Color.muted)
@@ -109,7 +102,58 @@ struct ProfileView: View {
                         }
                     }
                     .card()
-                    .rise(0.16)
+                    .rise(0.14)
+
+                    SectionTitle(text: "Customize the app")
+                        .rise(0.16)
+
+                    // Themes first, across the page; the four others in a square.
+                    NavigationLink { ThemesScreen() } label: {
+                        ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "iso_themes")
+                    }
+                    .buttonStyle(PressStyle())
+                    .rise(0.17)
+
+                    LazyVGrid(columns: columns, spacing: 10) {
+                        NavigationLink { RemindersScreen() } label: {
+                            ProfileTile(title: "Reminders", image: "iso_reminders")
+                        }
+                        NavigationLink { VoiceScreen() } label: {
+                            ProfileTile(title: "Voices", image: "iso_voices")
+                        }
+                        NavigationLink { WidgetScreen() } label: {
+                            ProfileTile(title: "Home Screen widgets", image: "iso_widgets")
+                        }
+                        NavigationLink { IconScreen() } label: {
+                            ProfileTile(title: "App icon", image: "iso_appicon")
+                        }
+                    }
+                    .buttonStyle(PressStyle())
+                    .rise(0.18)
+
+                    NavigationLink {
+                        SettingsScreen()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "gearshape.fill")
+                                .font(.system(size: 18))
+                                .foregroundStyle(Color.brandBlue)
+                            Text(tr("Settings"))
+                                .font(.figtree(16, .semibold))
+                                .foregroundStyle(Color.ink)
+                            Spacer()
+                            Image(systemName: "chevron.forward")
+                                .font(.system(size: 13, weight: .semibold))
+                                .foregroundStyle(Color.muted)
+                        }
+                        .padding(.horizontal, 16)
+                        .frame(height: 56)
+                        .card()
+                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    }
+                    .buttonStyle(PressStyle())
+                    .padding(.top, 8)
+                    .rise(0.2)
 
                     // Easy to find, as App Review asks: the way to delete the account.
                     NavigationLink {
@@ -119,7 +163,7 @@ struct ProfileView: View {
                             Image(systemName: "person.crop.circle.badge.xmark")
                                 .font(.system(size: 18))
                             Text(tr("Delete account"))
-                                .font(.system(size: 16, weight: .medium))
+                                .font(.figtree(16, .semibold))
                             Spacer()
                             Image(systemName: "chevron.forward")
                                 .font(.system(size: 13, weight: .semibold))
@@ -132,15 +176,54 @@ struct ProfileView: View {
                         .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
                     .buttonStyle(PressStyle())
-                    .padding(.top, 12)
-                    .rise(0.2)
+                    .rise(0.22)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                .padding(.bottom, 24)
+                // The floating tab bar keeps its own room (floatingTab); a margin over it.
+                .padding(.bottom, 32)
             }
             .tabRoot()
         }
+    }
+}
+
+/// "Test me": the words already read come back one by one, a tap shows the meaning.
+struct TestMeBanner: View {
+    let count: Int
+
+    var body: some View {
+        HStack(spacing: 14) {
+            Image("obj_lorgnette")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 54, height: 54)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(tr("Test me"))
+                    .font(.figtree(19, .bold))
+                    .foregroundStyle(.white)
+                Text(count == 0 ? tr("Read a few words first, then test yourself here.")
+                                : tr("%@ words to test yourself on", "\(count)"))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.white.opacity(0.85))
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.forward")
+                .font(.system(size: 14, weight: .bold))
+                .foregroundStyle(.white)
+                .frame(width: 32, height: 32)
+                .background(Circle().fill(Color.white.opacity(0.18)))
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.blueDark], startPoint: .topLeading, endPoint: .bottomTrailing))
+        )
+        .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
     }
 }
 
@@ -253,53 +336,114 @@ extension ProfileView {
 /// The top of Profile: the member's initial and name, and their three numbers.
 struct ProfileHeaderCard: View {
     @ObservedObject private var store = UserStore.shared
+    @ObservedObject private var progression = Progression.shared
 
     private var name: String {
         store.state.displayName.isEmpty ? "Bovary" : store.state.displayName
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        let rank = progression.rank
+        VStack(alignment: .leading, spacing: 16) {
             HStack(spacing: 14) {
                 Text(String(name.prefix(1)).uppercased())
-                    .font(.serif(26))
-                    .foregroundStyle(.white)
-                    .frame(width: 56, height: 56)
-                    .background(Circle().fill(Color.deepTeal))
+                    .font(.slab(28))
+                    .foregroundStyle(Color.brandBlue)
+                    .frame(width: 62, height: 62)
+                    .background(Circle().fill(Color.white))
+                    .overlay(Circle().strokeBorder(Color.white.opacity(0.5), lineWidth: 3).padding(-4))
                     .accessibilityHidden(true)
-                VStack(alignment: .leading, spacing: 2) {
+                VStack(alignment: .leading, spacing: 4) {
                     Text(name)
-                        .font(.serif(26))
+                        .font(.slab(26))
+                        .foregroundStyle(.white)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
-                    Text(tr(League.tiers[League.shared.tier].name))
-                        .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(Color.deepTeal)
+                    HStack(spacing: 6) {
+                        Image(rank.art)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 20, height: 20)
+                            .accessibilityHidden(true)
+                        Text(tr(rank.name))
+                            .font(.figtree(14, .bold))
+                            .foregroundStyle(.white)
+                    }
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 4)
+                    .background(Capsule().fill(Color.white.opacity(0.18)))
                 }
                 Spacer(minLength: 0)
+                Image("mascot_cheer")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 70, height: 80)
+                    .accessibilityHidden(true)
             }
-            HStack(spacing: 0) {
-                number("\(store.streak)", "Your streak")
-                number("\(store.state.history.count)", "Read")
-                number("\(store.state.favorites.count)", "Favorited")
+
+            // The way to the next title.
+            VStack(alignment: .leading, spacing: 6) {
+                HStack {
+                    Text(tr("%@ XP", "\(progression.totalPoints)"))
+                        .font(.figtree(14, .bold))
+                    Spacer()
+                    if let next = progression.nextRank {
+                        Text(tr("Next: %@", tr(next.name)))
+                            .font(.figtree(13, .semibold))
+                            .foregroundStyle(Color.white.opacity(0.8))
+                    }
+                }
+                .foregroundStyle(.white)
+                GeometryReader { proxy in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(Color.white.opacity(0.22))
+                        Capsule().fill(Color.sunYellow)
+                            .frame(width: max(10, proxy.size.width * progression.rankFraction))
+                    }
+                }
+                .frame(height: 10)
+            }
+
+            HStack(spacing: 8) {
+                chip("obj_flame", "\(store.streak)", "Your streak")
+                chip("obj_openbook", "\(store.state.history.count)", "Read")
+                chip("obj_trophy", "\(Rewards.shared.earned.count)", "Medals")
             }
         }
-        .foregroundStyle(Color.ink)
         .padding(18)
-        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.bMint))
+        .background(
+            RoundedRectangle(cornerRadius: 26, style: .continuous)
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.blueDark], startPoint: .topLeading, endPoint: .bottomTrailing))
+        )
+        .shadow(color: Color.blueDark.opacity(0.25), radius: 14, y: 8)
     }
 
-    private func number(_ value: String, _ label: String) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(value)
-                .font(.serif(24))
-            Text(tr(label))
-                .font(.system(size: 12, weight: .medium))
-                .foregroundStyle(Color(hex: 0x3D5754))
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
+    private func chip(_ art: String, _ value: String, _ label: String) -> some View {
+        HStack(spacing: 8) {
+            Image(art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 26, height: 26)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(value)
+                    .font(.figtree(18, .bold))
+                    .foregroundStyle(Color.ink)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Text(tr(label))
+                    .font(.figtree(11, .semibold))
+                    .foregroundStyle(Color.muted)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+            Spacer(minLength: 0)
         }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 8)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Color.white))
+        .accessibilityElement(children: .combine)
     }
 }
 

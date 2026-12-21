@@ -288,7 +288,12 @@ struct HistoryScreen: View {
         var art: String { self == .list ? "obj_books" : "obj_lorgnette" }
     }
 
-    @State private var mode: Mode = .list
+    @State private var mode: Mode
+
+    /// From Profile's "Test me", the screen opens on the cards.
+    init(startInTest: Bool = false) {
+        _mode = State(initialValue: startInTest ? .test : .list)
+    }
 
     var body: some View {
         let entries = store.state.history.filter { Catalog.word(for: $0.lemma) != nil }

@@ -1,132 +1,246 @@
 import SwiftUI
 
+/// The statistics on their own page. The numbers now live in Profile; this
+/// screen keeps the same cards, for any place that still opens it.
 struct StatsView: View {
-    @ObservedObject private var store = UserStore.shared
-
-    private var counters: [(value: String, label: String, art: String)] {
-        let saved = Set(store.state.collections.flatMap(\.words)).count
-        return [
-            ("\(store.state.history.count)", "Read", "iso_literature"),
-            ("\(store.state.favorites.count)", "Favorited", "iso_favorites"),
-            ("\(saved)", "Saved", "iso_collections")
-        ]
-    }
-
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
-                    ScreenHeader(title: "Word stats")
-
-                    // The streak first: the habit is what the page is about.
-                    VStack(alignment: .leading, spacing: 16) {
-                        HStack(spacing: 16) {
-                            Image("obj_flame")
-                                .resizable()
-                                .scaledToFit()
-                                .frame(width: 78, height: 78)
-                                .accessibilityHidden(true)
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(tr("Your streak").uppercased())
-                                    .font(.system(size: 12, weight: .bold))
-                                    .tracking(1.4)
-                                    .foregroundStyle(Color.coral)
-                                Text("\(store.streak)")
-                                    .font(.serif(44))
-                                    .contentTransition(.numericText())
-                            }
-                            Spacer(minLength: 0)
-                            VStack(spacing: 2) {
-                                Image(systemName: "snowflake")
-                                    .font(.system(size: 18, weight: .bold))
-                                    .foregroundStyle(Color.sky)
-                                Text(tr("%@ freezes", "\(StreakFreeze.available)"))
-                                    .font(.figtree(12, .semibold))
-                                    .foregroundStyle(Color.muted)
-                            }
-                            .accessibilityElement(children: .combine)
-                        }
-                        WeekRow(items: store.week)
-                    }
-                    .padding(18)
-                    .card(radius: 22)
-                    .rise(0.02)
-
-                    HStack(spacing: 10) {
-                        ForEach(counters, id: \.label) { counter in
-                            VStack(alignment: .leading, spacing: 10) {
-                                FitImage(name: counter.art)
-                                    .frame(width: 46, height: 46)
-                                VStack(alignment: .leading, spacing: 0) {
-                                    Text(counter.value)
-                                        .font(.serif(28))
-                                        .lineLimit(1)
-                                        .minimumScaleFactor(0.6)
-                                    // Two lines for the long languages; every card keeps the same height.
-                                    Text(tr(counter.label))
-                                        .font(.system(size: 13, weight: .medium))
-                                        .foregroundStyle(Color.muted)
-                                        .multilineTextAlignment(.leading)
-                                        .lineLimit(2, reservesSpace: true)
-                                        .minimumScaleFactor(0.75)
-                                }
-                            }
-                            .padding(14)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .card()
-                        }
-                    }
-                    .rise(0.06)
-
-                    SectionTitle(text: "League")
-                        .rise(0.1)
-                    LeagueCard()
-                        .rise(0.1)
-
+                    ScreenHeader(title: "Statistics")
+                    StatisticsSection()
                     MedalsGrid()
-                        .rise(0.14)
-
-                    NavigationLink {
-                        GameView(mode: .shuffle)
-                    } label: {
-                        HStack(spacing: 14) {
-                            FitImage(name: "iso_perfection")
-                                .frame(width: 60, height: 60)
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(tr("Take a test"))
-                                    .font(.serif(20))
-                                    .multilineTextAlignment(.leading)
-                                    .fixedSize(horizontal: false, vertical: true)
-                                Text(tr(GameMode.shuffle.rule))
-                                    .font(.system(size: 14))
-                                    .foregroundStyle(Color.muted)
-                                    .multilineTextAlignment(.leading)
-                                    .fixedSize(horizontal: false, vertical: true)
-                            }
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            Image(systemName: "chevron.forward")
-                                .font(.system(size: 14, weight: .semibold))
-                                .foregroundStyle(Color.muted)
-                        }
-                        .foregroundStyle(Color.ink)
-                        .padding(.horizontal, 16)
-                        .padding(.vertical, 12)
-                        .frame(minHeight: 80)
-                        .card()
-                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-                    }
-                    .buttonStyle(PressStyle())
-                    .rise(0.18)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                // The floating tab bar covers the bottom of the page: the end of
-                // the page stays reachable above it.
-                .padding(.bottom, 110)
+                .padding(.bottom, 24)
             }
             .tabRoot()
             .onAppear { StreakFreeze.refresh() }
         }
+    }
+}
+
+/// The statistics of Profile, card after card: the streak and its week, the
+/// figures that matter, the last seven days in points, and the league.
+struct StatisticsSection: View {
+    @ObservedObject private var store = UserStore.shared
+    @ObservedObject private var progression = Progression.shared
+
+    private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
+
+    private struct Figure: Identifiable {
+        var id: String { label }
+        let value: String
+        let label: String
+        let art: String
+    }
+
+    private var figures: [Figure] {
+        let lessons = LessonProgress.read.count
+        let words = store.state.history.count
+        // A word read takes about a minute, a lesson about three.
+        let minutes = words + lessons * 3
+        return [
+            Figure(value: Self.short(progression.totalPoints), label: "XP earned", art: "obj_trophy"),
+            Figure(value: "\(words)", label: "Words learned", art: "obj_openbook"),
+            Figure(value: "\(lessons)", label: "Lessons read", art: "obj_book"),
+            Figure(value: "\(ReviewStore.shared.anchored)", label: "Words anchored", art: "obj_idea"),
+            Figure(value: Self.duration(minutes), label: "Time learning", art: "obj_lorgnette"),
+            Figure(value: "\(progression.goalDays.count)", label: "Goals reached", art: "obj_flame")
+        ]
+    }
+
+    var body: some View {
+        VStack(spacing: 14) {
+            streakCard
+            LazyVGrid(columns: columns, spacing: 10) {
+                ForEach(figures) { figure in
+                    StatTile(value: figure.value, label: figure.label, art: figure.art)
+                }
+            }
+            WeekPointsChart()
+            LeagueCard()
+        }
+        .onAppear { StreakFreeze.refresh() }
+    }
+
+    private var streakCard: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            HStack(spacing: 14) {
+                Image("obj_flame")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 64, height: 64)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 0) {
+                    Text(tr("Your streak").uppercased())
+                        .font(.figtree(12, .bold))
+                        .tracking(1.4)
+                        .foregroundStyle(Color.coral)
+                    HStack(alignment: .firstTextBaseline, spacing: 6) {
+                        Text("\(store.streak)")
+                            .font(.figtree(40, .bold))
+                            .contentTransition(.numericText())
+                        Text(tr("days"))
+                            .font(.figtree(16, .semibold))
+                            .foregroundStyle(Color.muted)
+                    }
+                }
+                Spacer(minLength: 0)
+                VStack(spacing: 4) {
+                    Image(systemName: "snowflake")
+                        .font(.system(size: 18, weight: .bold))
+                        .foregroundStyle(Color.sky)
+                        .frame(width: 40, height: 40)
+                        .background(Circle().fill(Color.sky.opacity(0.14)))
+                    Text(tr("%@ freezes", "\(StreakFreeze.available)"))
+                        .font(.figtree(12, .semibold))
+                        .foregroundStyle(Color.muted)
+                }
+                .accessibilityElement(children: .combine)
+            }
+            WeekRow(items: store.week)
+        }
+        .padding(18)
+        .card(radius: 22)
+    }
+
+    /// 12 400 → "12.4k", so the tile never wraps.
+    static func short(_ value: Int) -> String {
+        guard value >= 10_000 else { return "\(value)" }
+        let thousands = Double(value) / 1000
+        return String(format: "%.1fk", thousands)
+    }
+
+    /// Minutes, or hours past two of them.
+    static func duration(_ minutes: Int) -> String {
+        minutes < 120 ? tr("%@ min", "\(minutes)") : tr("%@ h", "\(minutes / 60)")
+    }
+}
+
+/// One figure of the statistics: a kit drawing, the number, what it counts.
+struct StatTile: View {
+    let value: String
+    let label: String
+    let art: String
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 40, height: 40)
+                .padding(6)
+                .background(Circle().fill(Color.blueTint))
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(value)
+                    .font(.figtree(22, .bold))
+                    .foregroundStyle(Color.ink)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Text(tr(label))
+                    .font(.figtree(12, .semibold))
+                    .foregroundStyle(Color.muted)
+                    .lineLimit(2, reservesSpace: true)
+                    .minimumScaleFactor(0.75)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// The last seven days in points: a bar a day, today in blue, the daily goal
+/// as a dashed line.
+struct WeekPointsChart: View {
+    @ObservedObject private var store = UserStore.shared
+    @ObservedObject private var progression = Progression.shared
+
+    private struct Day: Identifiable {
+        let id: String
+        let label: String
+        let points: Int
+        let today: Bool
+    }
+
+    private var days: [Day] {
+        let calendar = Calendar.current
+        let parser = ISO8601DateFormatter()
+        var read: [String: Int] = [:]
+        for entry in store.state.history {
+            if let date = parser.date(from: entry.seenAt) {
+                read[UserStore.dayString(date), default: 0] += 1
+            }
+        }
+        let labels = store.week.map(\.label)
+        return (0..<7).compactMap { item -> Day? in
+            let offset = 6 - item
+            guard let date = calendar.date(byAdding: .day, value: -offset, to: Date()) else { return nil }
+            let key = UserStore.dayString(date)
+            let points = (progression.ledger[key] ?? 0) + (read[key] ?? 0) * Progression.perWordRead
+            let label = labels.indices.contains(item) ? labels[item] : ""
+            return Day(id: key, label: label, points: points, today: offset == 0)
+        }
+    }
+
+    var body: some View {
+        let days = self.days
+        let goal = max(progression.goal, 1)
+        let top = max(days.map(\.points).max() ?? 0, goal, 1)
+        let total = days.reduce(0) { $0 + $1.points }
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .firstTextBaseline) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(tr("This week").uppercased())
+                        .font(.figtree(12, .bold))
+                        .tracking(1.4)
+                        .foregroundStyle(Color.brandBlue)
+                    Text(tr("%@ XP", "\(total)"))
+                        .font(.figtree(24, .bold))
+                }
+                Spacer()
+                Text(tr("Goal: %@ XP a day", "\(goal)"))
+                    .font(.figtree(12, .semibold))
+                    .foregroundStyle(Color.muted)
+            }
+            GeometryReader { proxy in
+                let height = proxy.size.height - 20
+                ZStack(alignment: .bottomLeading) {
+                    // The goal, as a dashed line across the bars.
+                    Path { path in
+                        let y = height - height * CGFloat(goal) / CGFloat(top)
+                        path.move(to: CGPoint(x: 0, y: y))
+                        path.addLine(to: CGPoint(x: proxy.size.width, y: y))
+                    }
+                    .stroke(Color.coral.opacity(0.7), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    HStack(alignment: .bottom, spacing: 8) {
+                        ForEach(days) { day in
+                            VStack(spacing: 6) {
+                                Spacer(minLength: 0)
+                                RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                    .fill(day.today ? Color.brandBlue
+                                          : (day.points >= goal ? Color.brandBlue.opacity(0.55) : Color.blueTint))
+                                    .frame(height: max(6, height * CGFloat(day.points) / CGFloat(top)))
+                                Text(day.label)
+                                    .font(.figtree(11, day.today ? .bold : .medium))
+                                    .foregroundStyle(day.today ? Color.ink : Color.muted)
+                                    .frame(height: 14)
+                            }
+                            .frame(maxWidth: .infinity)
+                        }
+                    }
+                }
+            }
+            .frame(height: 140)
+            .accessibilityHidden(true)
+        }
+        .padding(18)
+        .card(radius: 22)
     }
 }
 
