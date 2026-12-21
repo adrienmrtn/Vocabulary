@@ -1316,20 +1316,25 @@ struct SpeechReading: View {
     /// The translation to show under the original, none when the member
     /// reads the original's own language.
     private var translation: String? {
-        guard let speech else { return nil }
-        if speech.lang == member || speech.lang.hasPrefix(member + "-") || member.hasPrefix(speech.lang + "-") {
-            return nil
-        }
+        guard let speech, !readsOriginal else { return nil }
         if let text = speech.translations?[member] { return text }
         // pt-BR and pt-PT share a translation when only one is written.
         let base = String(member.prefix(2))
         return speech.translations?.first { $0.key.hasPrefix(base) }?.value
     }
 
+    /// The member's language is the original's ("pt" for pt-BR and pt-PT).
+    private var readsOriginal: Bool {
+        guard let speech else { return false }
+        return speech.lang == member || speech.lang.hasPrefix(member + "-") || member.hasPrefix(speech.lang + "-")
+    }
+
     /// The lines the lesson quotes, in the member's language: what is left
     /// when the passage has no translation in it.
     private var quotedLines: [String] {
-        lesson.steps.compactMap { $0.type == "quote" ? $0.quote : nil }.filter { !$0.isEmpty }
+        lesson.steps.compactMap { $0.type == "quote" ? $0.quote : nil }
+            .map { $0.replacingOccurrences(of: "**", with: "") }
+            .filter { !$0.isEmpty }
     }
 
     /// "Abraham Lincoln, 1863".
@@ -1372,7 +1377,7 @@ struct SpeechReading: View {
                 if let translation {
                     card(label: tr("Translation"), text: translation,
                          rightToLeft: Translations.language.isRightToLeft, original: false)
-                } else if speech.lang != member, !quotedLines.isEmpty {
+                } else if !readsOriginal, !quotedLines.isEmpty {
                     lines
                 }
             } else {
