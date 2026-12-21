@@ -368,5 +368,55 @@
    "en": "The Republic of Hungary is an independent, democratic state governed by the rule of law.",
    "fr": "La République de Hongrie est un État de droit indépendant et démocratique."
   }
+ },
+ "ro-mihai-viteazul-1600": {
+  "lang": "ro",
+  "place": "Alba Iulia, 1600 (atribuit)",
+  "full": false,
+  "text": "Pohta ce-am pohtit: Ardealul, Țara Muntenească și Moldova.",
+  "translations": {
+   "en": "The desire I desired: Transylvania, Wallachia and Moldavia.",
+   "fr": "Le désir que j'ai désiré : la Transylvanie, la Valachie et la Moldavie."
+  }
+ },
+ "ro-cuza-1864": {
+  "lang": "ro",
+  "place": "București, 14 august 1864",
+  "full": false,
+  "text": "Boierescul este desființat pentru de-a pururea și de astăzi voi sunteți proprietari liberi pe locurile supuse stăpânirii voastre.",
+  "translations": {
+   "en": "Corvée labour is abolished forever, and from this day you are free owners of the lands in your possession.",
+   "fr": "La corvée est abolie à tout jamais et, à partir d'aujourd'hui, vous êtes propriétaires libres des terres que vous tenez."
+  }
+ },
+ "ro-kogalniceanu-1877": {
+  "lang": "ro",
+  "place": "București, Adunarea Deputaților, 9 mai 1877",
+  "full": false,
+  "text": "Suntem independenți; suntem națiune de sine stătătoare.",
+  "translations": {
+   "en": "We are independent; we are a nation in our own right.",
+   "fr": "Nous sommes indépendants ; nous sommes une nation souveraine."
+  }
+ },
+ "ro-alba-iulia-1918": {
+  "lang": "ro",
+  "place": "Alba Iulia, 1 decembrie 1918",
+  "full": false,
+  "text": "Adunarea Națională a tuturor Românilor din Transilvania, Banat și Țara Ungurească, adunați prin reprezentanții lor îndreptățiți la Alba Iulia în ziua de 18 Noiembrie/1 Decemvrie 1918, decretează unirea acelor Români și a tuturor teritoriilor locuite de dânșii cu România.",
+  "translations": {
+   "en": "The National Assembly of all Romanians of Transylvania, the Banat and the Hungarian Land, gathered through their rightful representatives at Alba Iulia on 18 November/1 December 1918, decrees the union of those Romanians and of all the territories inhabited by them with Romania.",
+   "fr": "L'Assemblée nationale de tous les Roumains de Transylvanie, du Banat et du Pays hongrois, réunis par leurs représentants légitimes à Alba Iulia le 18 novembre/1er décembre 1918, décrète l'union de ces Roumains et de tous les territoires qu'ils habitent avec la Roumanie."
+  }
+ },
+ "ro-ceausescu-1989": {
+  "lang": "ro",
+  "place": "București, Piața Palatului, 21 decembrie 1989",
+  "full": false,
+  "text": "Alo! Alo!",
+  "translations": {
+   "en": "Hello! Hello!",
+   "fr": "Allô ! Allô !"
+  }
  }
 }

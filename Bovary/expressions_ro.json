@@ -1786,5 +1786,1226 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "ro-calcaiul-lui-ahile",
+  "expression": "Călcâiul lui Ahile",
+  "meaning": "Punctul cel mai slab.",
+  "level": 1,
+  "theme": "war",
+  "era": "Antichitate",
+  "hook": "De ce avea eroul invulnerabil un singur loc slab?",
+  "story": [
+   {
+    "title": "Râul Styx",
+    "text": "După o variantă târzie a mitului, mama sa Thetis l-a scufundat în Styx ca să fie nemuritor."
+   },
+   {
+    "title": "Degetele mamei",
+    "text": "L-a ținut de călcâi, unde apa nu a ajuns."
+   },
+   {
+    "title": "Săgeata lui Paris",
+    "text": "La Troia, săgeata lui Paris l-a lovit chiar în călcâi."
+   }
+  ],
+  "today": "Așa numim slăbiciunea care poate distruge totul.",
+  "examples": [
+   "Apărarea e călcâiul lui Ahile al echipei.",
+   "Nerăbdarea e călcâiul lui Ahile."
+  ],
+  "quiz": {
+   "question": "Cine l-a ucis pe Ahile?",
+   "choices": [
+    "Paris",
+    "Hector",
+    "Ulise"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-nodul-gordian",
+  "expression": "A tăia nodul gordian",
+  "meaning": "A rezolva o problemă complicată printr-o decizie fermă.",
+  "level": 2,
+  "theme": "court",
+  "era": "333 î.Hr.",
+  "hook": "Cum a rezolvat Alexandru cel Mare enigma de nerezolvat?",
+  "story": [
+   {
+    "title": "Carul",
+    "text": "În orașul Gordion se afla un car vechi legat cu un nod extrem de complicat."
+   },
+   {
+    "title": "Profeția",
+    "text": "Cine îl dezleagă va stăpâni Asia."
+   },
+   {
+    "title": "Sabia",
+    "text": "În 333 î.Hr., după varianta cunoscută, Alexandru l-a tăiat cu sabia."
+   }
+  ],
+  "today": "Așa spunem despre o soluție curajoasă și simplă.",
+  "examples": [
+   "Noua directoare a tăiat nodul gordian.",
+   "În loc de negocieri, au tăiat nodul gordian."
+  ],
+  "quiz": {
+   "question": "Ce promitea profeția?",
+   "choices": [
+    "Stăpânirea Asiei",
+    "Mâna unei prințese",
+    "Lâna de aur"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-grajdurile-lui-augias",
+  "expression": "Grajdurile lui Augias",
+  "meaning": "Dezordine cumplită, stare de neglijență.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antichitate",
+  "hook": "Cum a curățat Heracle grajduri necurățate de ani?",
+  "story": [
+   {
+    "title": "Munca",
+    "text": "Una dintre cele douăsprezece munci ale lui Heracle a fost să curețe într-o zi grajdurile regelui Augias."
+   },
+   {
+    "title": "Mii de vite",
+    "text": "În ele trăiau mii de vite, iar gunoiul nu fusese scos de ani."
+   },
+   {
+    "title": "Râurile",
+    "text": "Heracle a abătut două râuri prin grajduri."
+   }
+  ],
+  "today": "Așa numim un loc sau o instituție în dezordine.",
+  "examples": [
+   "Camera lui e grajdurile lui Augias.",
+   "Noul ministru a moștenit grajdurile lui Augias."
+  ],
+  "quiz": {
+   "question": "Cum a curățat Heracle grajdurile?",
+   "choices": [
+    "A abătut râuri",
+    "Le-a ars",
+    "Cu sclavi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-munca-lui-sisif",
+  "expression": "Muncă de Sisif",
+  "meaning": "Efort fără sfârșit și fără rost.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antichitate",
+  "hook": "De ce împinge Sisif și azi bolovanul?",
+  "story": [
+   {
+    "title": "Pedeapsa",
+    "text": "Regele Sisif i-a păcălit pe zei, ba chiar și moartea."
+   },
+   {
+    "title": "Bolovanul",
+    "text": "În Infern trebuie să urce un bolovan uriaș pe deal. Aproape de vârf, bolovanul se rostogolește înapoi."
+   },
+   {
+    "title": "Camus",
+    "text": "Albert Camus scria că trebuie să ni-l închipuim pe Sisif fericit."
+   }
+  ],
+  "today": "Așa spunem despre o muncă ce nu se termină.",
+  "examples": [
+   "Ordinea cu copii mici e muncă de Sisif.",
+   "Lupta cu birocrația e muncă de Sisif."
+  ],
+  "quiz": {
+   "question": "Ce trebuie să facă Sisif?",
+   "choices": [
+    "Să urce un bolovan",
+    "Să care apă cu sita",
+    "Să păzească turma"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-chinurile-lui-tantal",
+  "expression": "Chinurile lui Tantal",
+  "meaning": "Suferința de a avea aproape ceva dorit, dar de neatins.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Antichitate",
+  "hook": "Ce a suferit regele care stătea în apă și murea de sete?",
+  "story": [
+   {
+    "title": "Vina",
+    "text": "Regele Tantal a pus la încercare atotștiința zeilor."
+   },
+   {
+    "title": "Pedeapsa",
+    "text": "În Infern stă în apă până la gât, sub un pom cu fructe."
+   },
+   {
+    "title": "De neatins",
+    "text": "Când se apleacă să bea, apa se retrage. Când întinde mâna, ramurile se ridică."
+   }
+  ],
+  "today": "Așa spunem despre apropierea chinuitoare de ceva de neatins.",
+  "examples": [
+   "Dieta lângă cofetărie e un chin al lui Tantal.",
+   "Așteptarea rezultatelor a fost un chin al lui Tantal."
+  ],
+  "quiz": {
+   "question": "Unde stă Tantal?",
+   "choices": [
+    "În apă, sub un pom",
+    "Pe un munte",
+    "Într-un labirint"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-cutia-pandorei",
+  "expression": "A deschide cutia Pandorei",
+  "meaning": "A declanșa un șir de necazuri neprevăzute.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antichitate",
+  "hook": "Ce era în vasul pe care femeia nu avea voie să-l deschidă?",
+  "story": [
+   {
+    "title": "Darul zeilor",
+    "text": "După Hesiod, Zeus a trimis-o pe Pandora pe pământ cu un vas pe care nu avea voie să-l deschidă."
+   },
+   {
+    "title": "Curiozitatea",
+    "text": "Pandora l-a deschis și au ieșit toate relele lumii."
+   },
+   {
+    "title": "Speranța",
+    "text": "Pe fund a rămas doar speranța."
+   }
+  ],
+  "today": "Așa spunem despre o decizie care pornește un lanț de probleme.",
+  "examples": [
+   "Legea aceasta a deschis cutia Pandorei.",
+   "Întrebarea a deschis cutia Pandorei."
+  ],
+  "quiz": {
+   "question": "Ce a rămas pe fund?",
+   "choices": [
+    "Speranța",
+    "Iubirea",
+    "Înțelepciunea"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-firul-ariadnei",
+  "expression": "Firul Ariadnei",
+  "meaning": "Călăuza care ajută să ieși dintr-un labirint sau dintr-o situație încâlcită.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antichitate",
+  "hook": "Cum a ieșit Tezeu din labirint?",
+  "story": [
+   {
+    "title": "Labirintul",
+    "text": "În Creta, într-un labirint, trăia Minotaurul, jumătate om, jumătate taur."
+   },
+   {
+    "title": "Ghemul",
+    "text": "Ariadna, fiica regelui, i-a dat lui Tezeu un ghem de fir, pe care l-a desfășurat în urma lui."
+   },
+   {
+    "title": "Drumul înapoi",
+    "text": "După ce a ucis monstrul, a ieșit urmând firul."
+   }
+  ],
+  "today": "Așa numim călăuza care duce la soluție.",
+  "examples": [
+   "Scrisoarea a fost firul Ariadnei în anchetă.",
+   "Am nevoie de un fir al Ariadnei în aceste regulamente."
+  ],
+  "quiz": {
+   "question": "Cine i-a dat firul lui Tezeu?",
+   "choices": [
+    "Ariadna",
+    "Medeea",
+    "Atena"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-patul-lui-procust",
+  "expression": "Patul lui Procust",
+  "meaning": "Potrivirea forțată a tuturor într-un singur tipar.",
+  "level": 3,
+  "theme": "court",
+  "era": "Antichitate",
+  "hook": "Cum își găzduia tâlharul Procust oaspeții?",
+  "story": [
+   {
+    "title": "Patul",
+    "text": "După mitul grec, Procust oferea călătorilor găzduire."
+   },
+   {
+    "title": "Măsura crudă",
+    "text": "Celor mai scunzi le întindea membrele, celor mai înalți le tăia."
+   },
+   {
+    "title": "Sfârșitul",
+    "text": "Eroul Tezeu l-a pedepsit în același fel."
+   }
+  ],
+  "today": "Așa numim regulile care forțează realitatea într-un tipar dinainte.",
+  "examples": [
+   "Programa e un pat al lui Procust pentru copiii talentați.",
+   "Tabelele sunt patul lui Procust al realității."
+  ],
+  "quiz": {
+   "question": "Cine l-a pedepsit pe Procust?",
+   "choices": [
+    "Tezeu",
+    "Heracle",
+    "Perseu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-intre-scylla-si-charybda",
+  "expression": "Între Scylla și Charybda",
+  "meaning": "Între două pericole la fel de mari.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Antichitate",
+  "hook": "Pe unde a navigat Ulise între doi monștri?",
+  "story": [
+   {
+    "title": "Strâmtoarea",
+    "text": "În *Odiseea* lui Homer, Ulise trebuie să treacă printr-o strâmtoare unde pândește Scylla cu șase capete."
+   },
+   {
+    "title": "Vârtejul",
+    "text": "De partea cealaltă se află Charybda, un vârtej care înghite corăbii."
+   },
+   {
+    "title": "Alegerea",
+    "text": "Ulise alege răul mai mic și trece mai aproape de Scylla."
+   }
+  ],
+  "today": "Așa spunem despre alegerea între două rele.",
+  "examples": [
+   "Firma e între Scylla și Charybda.",
+   "S-a trezit între Scylla și Charybda."
+  ],
+  "quiz": {
+   "question": "Ce este Charybda?",
+   "choices": [
+    "Un vârtej",
+    "Un dragon",
+    "O stâncă"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-lacrimi-de-crocodil",
+  "expression": "Lacrimi de crocodil",
+  "meaning": "Compasiune prefăcută, falsă.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Evul Mediu",
+  "hook": "Plânge crocodilul deasupra prăzii?",
+  "story": [
+   {
+    "title": "Bestiarele",
+    "text": "Cărțile medievale despre țări îndepărtate spuneau că crocodilul plânge în timp ce mănâncă un om."
+   },
+   {
+    "title": "Tristețe falsă",
+    "text": "Plânsul prădătorului peste pradă a devenit simbolul ipocriziei."
+   },
+   {
+    "title": "Biologia",
+    "text": "Crocodilii chiar lăcrimează când mănâncă, dar nu de tristețe."
+   }
+  ],
+  "today": "Așa spunem despre cineva care se preface îndurerat.",
+  "examples": [
+   "Nu mai vărsa lacrimi de crocodil.",
+   "A vărsat lacrimi de crocodil pentru fabrica închisă."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă lacrimile de crocodil?",
+   "choices": [
+    "Tristețe prefăcută",
+    "Bucurie mare",
+    "Tristețe sinceră"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-cantecul-lebedei",
+  "expression": "Cântecul lebedei",
+  "meaning": "Ultima operă sau ultima apariție.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antichitate",
+  "hook": "De ce ar cânta lebăda înainte de moarte?",
+  "story": [
+   {
+    "title": "Credința",
+    "text": "Grecii antici credeau că lebăda, pasărea lui Apollo, cântă cel mai frumos chiar înainte de moarte."
+   },
+   {
+    "title": "Socrate",
+    "text": "În *Phaidon* de Platon, Socrate spune că lebedele cântă de bucurie, pentru că merg la zeul lor."
+   },
+   {
+    "title": "Ultima operă",
+    "text": "Astfel, cântecul lebedei a devenit ultima operă a unui artist."
+   }
+  ],
+  "today": "Așa numim ultimul concert sau ultima carte.",
+  "examples": [
+   "Concertul acela a fost cântecul lui de lebădă.",
+   "Ultimul roman a fost cântecul lebedei scriitorului."
+  ],
+  "quiz": {
+   "question": "A cui pasăre era lebăda?",
+   "choices": [
+    "A lui Apollo",
+    "A lui Ares",
+    "A lui Poseidon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-paine-si-circ",
+  "expression": "Pâine și circ",
+  "meaning": "Poporul vrea doar mâncare și distracție, nu politică.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Secolul al II-lea",
+  "hook": "Cu ce își cumpărau împărații romani liniștea?",
+  "story": [
+   {
+    "title": "Satira",
+    "text": "Juvenal ironiza că poporul roman mai vrea doar două lucruri: pâine și jocuri de circ."
+   },
+   {
+    "title": "Împărțeala",
+    "text": "Împărații împărțeau grâu și organizau curse în Circus Maximus și lupte de gladiatori."
+   },
+   {
+    "title": "Politica",
+    "text": "Așa abăteau atenția de la treburile statului."
+   }
+  ],
+  "today": "Așa numim distracția care abate atenția de la lucrurile importante.",
+  "examples": [
+   "Înainte de alegeri doar festivaluri? Pâine și circ.",
+   "Televizorul ne dă pâine și circ."
+  ],
+  "quiz": {
+   "question": "Unde aveau loc cursele de care la Roma?",
+   "choices": [
+    "În Circus Maximus",
+    "În Panteon",
+    "Pe Capitoliu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-partea-leului",
+  "expression": "Partea leului",
+  "meaning": "Partea cea mai mare.",
+  "level": 1,
+  "theme": "court",
+  "era": "Antichitate",
+  "hook": "Cum a împărțit leul prada cu celelalte animale?",
+  "story": [
+   {
+    "title": "Fabula",
+    "text": "În fabula lui Fedru, leul vânează împreună cu vaca, capra și oaia."
+   },
+   {
+    "title": "Împărțeala",
+    "text": "Împarte prada în patru. Prima parte o ia ca rege, a doua ca tovarăș, a treia ca cel mai puternic."
+   },
+   {
+    "title": "Amenințarea",
+    "text": "Cine se atinge de a patra să se păzească."
+   }
+  ],
+  "today": "Azi spunem așa simplu despre partea cea mai mare.",
+  "examples": [
+   "Publicitatea a luat partea leului din buget.",
+   "Ana a făcut partea leului din muncă."
+  ],
+  "quiz": {
+   "question": "Cine a scris fabula?",
+   "choices": [
+    "Fedru",
+    "Homer",
+    "Vergiliu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-toma-necredinciosul",
+  "expression": "Toma necredinciosul",
+  "meaning": "Cel care nu crede până nu vede cu ochii lui.",
+  "level": 1,
+  "theme": "church",
+  "era": "Secolul I",
+  "hook": "Pe care apostol ni-l amintim pentru o singură îndoială?",
+  "story": [
+   {
+    "title": "Absent",
+    "text": "După Evanghelia lui Ioan, Toma nu era de față când Iisus înviat li s-a arătat ucenicilor."
+   },
+   {
+    "title": "Condiția",
+    "text": "A spus că nu va crede până nu va pune degetul în răni."
+   },
+   {
+    "title": "Dovada",
+    "text": "Opt zile mai târziu, Iisus i-a arătat rănile. Caravaggio a pictat scena cu un realism uimitor."
+   }
+  ],
+  "today": "Așa numim scepticul care cere dovezi.",
+  "examples": [
+   "Nu fi Toma necredinciosul!",
+   "Ca Toma necredinciosul, a vrut să vadă cifrele."
+  ],
+  "quiz": {
+   "question": "Ce voia Toma?",
+   "choices": [
+    "Să atingă rănile",
+    "Să vadă mormântul",
+    "Să audă îngerul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-fiul-risipitor",
+  "expression": "Fiul risipitor",
+  "meaning": "Cel care și-a risipit averea sau a plecat, apoi se întoarce pocăit.",
+  "level": 1,
+  "theme": "church",
+  "era": "Secolul I",
+  "hook": "De ce a dat tatăl un ospăț pentru fiul care risipise totul?",
+  "story": [
+   {
+    "title": "Pilda",
+    "text": "În Evanghelia lui Luca, fiul cel mic își cere partea de moștenire și o risipește în țară străină."
+   },
+   {
+    "title": "La porci",
+    "text": "Când vine foametea, păzește porci și le invidiază hrana. Hotărăște să se întoarcă."
+   },
+   {
+    "title": "Ospățul",
+    "text": "Tatăl îi aleargă înainte și poruncește să se taie vițelul cel îngrășat."
+   }
+  ],
+  "today": "Azi spunem așa în glumă despre cineva care revine după mult timp.",
+  "examples": [
+   "Fiul risipitor s-a întors!",
+   "S-a întors în firmă ca un fiu risipitor."
+  ],
+  "quiz": {
+   "question": "Ce a făcut tatăl?",
+   "choices": [
+    "A dat un ospăț",
+    "L-a alungat",
+    "L-a trimis la muncă"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-tara-fagaduintei",
+  "expression": "Țara făgăduinței",
+  "meaning": "Locul care ar trebui să împlinească toate visele.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antichitate",
+  "hook": "Cum a devenit țara biblică ținta tuturor visătorilor?",
+  "story": [
+   {
+    "title": "Moise",
+    "text": "După Biblie, Dumnezeu le-a promis israeliților o țară unde curge lapte și miere."
+   },
+   {
+    "title": "Privirea de pe munte",
+    "text": "Moise însuși nu a intrat în ea: a văzut-o doar de pe muntele Nebo."
+   },
+   {
+    "title": "Emigranții",
+    "text": "Mai târziu, orice loc al speranței a devenit țara făgăduinței, inclusiv America pentru emigranți."
+   }
+  ],
+  "today": "Așa numim un loc care atrage cu promisiunea unei vieți mai bune.",
+  "examples": [
+   "Pentru programatori, Silicon Valley e țara făgăduinței.",
+   "Și-au căutat țara făgăduinței peste ocean."
+  ],
+  "quiz": {
+   "question": "De unde a văzut Moise țara?",
+   "choices": [
+    "De pe muntele Nebo",
+    "Din Ierusalim",
+    "Din Egipt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-sarutul-lui-iuda",
+  "expression": "Sărutul lui Iuda",
+  "meaning": "Trădare ascunsă sub prietenie.",
+  "level": 1,
+  "theme": "church",
+  "era": "Secolul I",
+  "hook": "De ce cel mai celebru sărut din istorie este un semn de trădare?",
+  "story": [
+   {
+    "title": "Semnalul",
+    "text": "După Evanghelii, Iuda le spusese soldaților: pe cine voi săruta, acela este."
+   },
+   {
+    "title": "Ghetsimani",
+    "text": "În grădină s-a apropiat de Iisus și l-a sărutat. Soldații l-au prins imediat."
+   },
+   {
+    "title": "Prețul",
+    "text": "Pentru trădare a primit treizeci de arginți."
+   }
+  ],
+  "today": "Așa numim bunăvoința falsă care ascunde trădarea.",
+  "examples": [
+   "Lauda lui a fost un sărut al lui Iuda.",
+   "A primit un sărut al lui Iuda de la colegul lui."
+  ],
+  "quiz": {
+   "question": "Câți arginți a primit Iuda?",
+   "choices": [
+    "Treizeci",
+    "Zece",
+    "O sută"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-mana-cereasca",
+  "expression": "Mană cerească",
+  "meaning": "Ajutor neașteptat și foarte binevenit.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antichitate",
+  "hook": "Ce au mâncat israeliții patruzeci de ani în pustiu?",
+  "story": [
+   {
+    "title": "Foametea",
+    "text": "După cartea Ieșirii, israeliții cârteau de foame în pustiu."
+   },
+   {
+    "title": "Minunea dimineții",
+    "text": "În fiecare dimineață pe pământ era o hrană albă, dulce ca mierea. Au numit-o mană."
+   },
+   {
+    "title": "Ajutor de sus",
+    "text": "De atunci, orice ajutor la nevoie vine ca o mană cerească."
+   }
+  ],
+  "today": "Așa spunem despre un ajutor venit exact la timp.",
+  "examples": [
+   "Contractul ăsta a venit ca o mană cerească.",
+   "Ploaia a fost mană cerească pentru recoltă."
+  ],
+  "quiz": {
+   "question": "Ce gust avea mana?",
+   "choices": [
+    "Dulce ca mierea",
+    "Sărat",
+    "Acru"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-vitelul-de-aur",
+  "expression": "A se închina vițelului de aur",
+  "meaning": "A venera banul și bogăția.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antichitate",
+  "hook": "Ce au făcut israeliții cât timp Moise era pe Sinai?",
+  "story": [
+   {
+    "title": "Așteptarea",
+    "text": "Când Moise a întârziat pe muntele Sinai, poporul și-a pierdut răbdarea."
+   },
+   {
+    "title": "Idolul",
+    "text": "Aaron a strâns cerceii de aur și a turnat din ei un vițel. Poporul i s-a închinat."
+   },
+   {
+    "title": "Mânia",
+    "text": "Moise a coborât cu tablele Legii, le-a spart și a ars vițelul."
+   }
+  ],
+  "today": "Așa spunem despre cineva pentru care banul e totul.",
+  "examples": [
+   "Toată firma se închină vițelului de aur.",
+   "Nu te închina vițelului de aur."
+  ],
+  "quiz": {
+   "question": "Din ce a fost turnat vițelul?",
+   "choices": [
+    "Din cercei de aur",
+    "Din monede",
+    "Dintr-un clopot"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-sabia-lui-damocles",
+  "expression": "Sabia lui Damocles",
+  "meaning": "Pericol permanent, care poate lovi oricând.",
+  "level": 2,
+  "theme": "court",
+  "era": "Secolul IV î.Hr.",
+  "hook": "Ce l-a învățat tiranul din Siracuza pe curteanul lui?",
+  "story": [
+   {
+    "title": "Curteanul invidios",
+    "text": "După Cicero, Damocles îl invidia pe Dionysios, stăpânul Siracuzei, pentru bogăția lui."
+   },
+   {
+    "title": "Ospățul",
+    "text": "Dionysios l-a așezat în locul lui la un ospăț strălucit, iar deasupra capului a atârnat o sabie de un singur fir de păr de cal."
+   },
+   {
+    "title": "Lecția",
+    "text": "Damocles și-a pierdut pofta. A înțeles că puterea vine cu frică permanentă."
+   }
+  ],
+  "today": "Așa spunem despre un pericol care atârnă mereu deasupra cuiva.",
+  "examples": [
+   "Amenda atârnă ca sabia lui Damocles deasupra firmei.",
+   "Examenul era sabia lui Damocles."
+  ],
+  "quiz": {
+   "question": "De ce atârna sabia?",
+   "choices": [
+    "De un fir de păr de cal",
+    "De un lanț",
+    "De o funie"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-victorie-a-la-pirus",
+  "expression": "Victorie à la Pirus",
+  "meaning": "Victorie obținută cu pierderi atât de mari încât seamănă cu o înfrângere.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 î.Hr.",
+  "hook": "Ce rege a câștigat o bătălie și a regretat-o imediat?",
+  "story": [
+   {
+    "title": "Regele Epirului",
+    "text": "Pirus, regele Epirului, s-a luptat cu romanii în Italia și a câștigat la Asculum."
+   },
+   {
+    "title": "Pierderile",
+    "text": "Și-a pierdut cei mai buni soldați, iar Roma ridica mereu legiuni noi."
+   },
+   {
+    "title": "Cuvintele regelui",
+    "text": "După Plutarh, a spus: încă o asemenea victorie și suntem pierduți."
+   }
+  ],
+  "today": "Așa spunem când succesul a costat prea mult.",
+  "examples": [
+   "Au câștigat procesul, dar a fost o victorie à la Pirus.",
+   "Achiziția s-a dovedit o victorie à la Pirus."
+  ],
+  "quiz": {
+   "question": "Cine era Pirus?",
+   "choices": [
+    "Regele Epirului",
+    "Un consul roman",
+    "Un faraon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-calul-troian",
+  "expression": "Calul troian",
+  "meaning": "Capcană ascunsă într-un dar aparent nevinovat.",
+  "level": 1,
+  "theme": "war",
+  "era": "Antichitate",
+  "hook": "Cum s-a încheiat un război de zece ani cu un cal de lemn?",
+  "story": [
+   {
+    "title": "Asediul",
+    "text": "Grecii asediau Troia de zece ani. Ulise a născocit un vicleșug: un cal uriaș de lemn cu soldați în el."
+   },
+   {
+    "title": "Avertismentul",
+    "text": "Preotul Laocoon i-a avertizat pe troieni. La Vergiliu spune: mă tem de greci chiar și când aduc daruri."
+   },
+   {
+    "title": "Noaptea",
+    "text": "Troienii au tras calul în cetate. Noaptea grecii au ieșit și au deschis porțile."
+   }
+  ],
+  "today": "Azi este și numele unui program informatic periculos.",
+  "examples": [
+   "Oferta aceasta e un cal troian.",
+   "Antivirusul a găsit un cal troian."
+  ],
+  "quiz": {
+   "question": "Cine i-a avertizat pe troieni?",
+   "choices": [
+    "Laocoon",
+    "Hector",
+    "Paris"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-trece-rubiconul",
+  "expression": "A trece Rubiconul",
+  "meaning": "A lua o decizie irevocabilă.",
+  "level": 2,
+  "theme": "war",
+  "era": "49 î.Hr.",
+  "hook": "De ce era trecerea unui râuleț un act de război?",
+  "story": [
+   {
+    "title": "Granița",
+    "text": "Rubiconul era un râu mic în nordul Italiei, granița dintre Galia Cisalpină și Italia."
+   },
+   {
+    "title": "Interdicția",
+    "text": "Un general roman nu avea voie să-l treacă cu armata. Era rebeliune."
+   },
+   {
+    "title": "Cezar",
+    "text": "În 49 î.Hr., Iulius Cezar l-a trecut totuși, și a început războiul civil."
+   }
+  ],
+  "today": "Așa spunem despre un pas fără întoarcere.",
+  "examples": [
+   "Prin demisie a trecut Rubiconul.",
+   "Semnând, am trecut Rubiconul."
+  ],
+  "quiz": {
+   "question": "Cine a trecut Rubiconul?",
+   "choices": [
+    "Iulius Cezar",
+    "Hannibal",
+    "Alexandru cel Mare"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-merge-la-canossa",
+  "expression": "A merge la Canossa",
+  "meaning": "A se umili, a cere iertare.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "De ce a stat un împărat trei zile în zăpadă?",
+  "story": [
+   {
+    "title": "Conflictul",
+    "text": "Regele german Henric al IV-lea și papa Grigore al VII-lea s-au certat pe numirea episcopilor. Papa l-a excomunicat."
+   },
+   {
+    "title": "În zăpadă",
+    "text": "În ianuarie 1077 Henric a mers la castelul Canossa și, după tradiție, a stat trei zile la poartă, în haine de penitent."
+   },
+   {
+    "title": "Iertarea",
+    "text": "Papa l-a dezlegat în cele din urmă."
+   }
+  ],
+  "today": "Așa spunem când cineva trebuie să se umilească.",
+  "examples": [
+   "Ministrul a mers la Canossa la sindicat.",
+   "Nu mă duc la Canossa pentru el."
+  ],
+  "quiz": {
+   "question": "Unde a așteptat Henric?",
+   "choices": [
+    "La castelul Canossa",
+    "La Roma",
+    "La Aachen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-turnul-babel",
+  "expression": "Turnul Babel",
+  "meaning": "Încurcătură în care nimeni nu se mai înțelege.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antichitate",
+  "hook": "De ce nu au terminat oamenii turnul?",
+  "story": [
+   {
+    "title": "Turnul",
+    "text": "După cartea Facerii, oamenii au vrut să ridice un turn până la cer."
+   },
+   {
+    "title": "Pedeapsa",
+    "text": "Dumnezeu le-a amestecat limbile, așa că nu s-au mai înțeles și au oprit construcția."
+   },
+   {
+    "title": "Babel",
+    "text": "Orașul s-a numit Babel. Povestea e legată de turnurile-templu ale Babilonului."
+   }
+  ],
+  "today": "Așa numim o situație în care nimeni nu-l înțelege pe celălalt.",
+  "examples": [
+   "Ședința internațională a fost un turn Babel.",
+   "Dezbaterea a devenit un turn Babel."
+  ],
+  "quiz": {
+   "question": "Ce voiau să construiască?",
+   "choices": [
+    "Un turn până la cer",
+    "O arcă",
+    "Un templu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-se-spala-pe-maini",
+  "expression": "A se spăla pe mâini",
+  "meaning": "A refuza orice responsabilitate.",
+  "level": 1,
+  "theme": "church",
+  "era": "Secolul I",
+  "hook": "Ce gest al guvernatorului roman a intrat în limbă?",
+  "story": [
+   {
+    "title": "Judecata",
+    "text": "După Evanghelia lui Matei, Pilat vede că mulțimea se agită."
+   },
+   {
+    "title": "Vasul cu apă",
+    "text": "Își spală mâinile în fața poporului și spune că e nevinovat de sângele acestui om."
+   },
+   {
+    "title": "Gestul gol",
+    "text": "Totuși pronunță sentința."
+   }
+  ],
+  "today": "Așa spunem despre cine fuge de responsabilitate.",
+  "examples": [
+   "Șeful s-a spălat pe mâini.",
+   "Nu te poți spăla pe mâini, a fost ideea ta."
+  ],
+  "quiz": {
+   "question": "Cine s-a spălat pe mâini?",
+   "choices": [
+    "Pilat",
+    "Caiafa",
+    "Petru"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-strugurii-sunt-acri",
+  "expression": "Strugurii sunt acri",
+  "meaning": "Disprețul pentru ce nu poți obține.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Antichitate",
+  "hook": "De ce a zis vulpea că strugurii sunt acri?",
+  "story": [
+   {
+    "title": "Fabula",
+    "text": "În fabula lui Esop, vulpea vede struguri copți sus pe vie."
+   },
+   {
+    "title": "Eșecul",
+    "text": "Sare și sare, dar nu-i ajunge."
+   },
+   {
+    "title": "Scuza",
+    "text": "Pleacă și spune: oricum sunt acri."
+   }
+  ],
+  "today": "Așa spunem când cineva disprețuiește ce n-a putut obține.",
+  "examples": [
+   "Zice că nici nu voia postul? Strugurii sunt acri.",
+   "Sunt doar struguri acri."
+  ],
+  "quiz": {
+   "question": "Ce animal apare în fabulă?",
+   "choices": [
+    "Vulpea",
+    "Lupul",
+    "Ursul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-serviciu-de-urs",
+  "expression": "Serviciu de urs",
+  "meaning": "Ajutor bine intenționat care face mai mult rău.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Secolul XVII",
+  "hook": "Cum l-a ajutat ursul pe prietenul lui?",
+  "story": [
+   {
+    "title": "Fabula",
+    "text": "În fabula lui La Fontaine, un urs își păzește prietenul grădinar cât acesta doarme."
+   },
+   {
+    "title": "Musca",
+    "text": "Pe fața celui adormit se așază o muscă. Ursul vrea s-o alunge."
+   },
+   {
+    "title": "Piatra",
+    "text": "Aruncă în ea o piatră mare: omoară musca, dar și prietenul."
+   }
+  ],
+  "today": "Așa numim ajutorul bine intenționat care strică.",
+  "examples": [
+   "Cu sfatul ăsta mi-ai făcut un serviciu de urs.",
+   "Legea e un serviciu de urs pentru angajați."
+  ],
+  "quiz": {
+   "question": "Ce a aruncat ursul?",
+   "choices": [
+    "O piatră",
+    "O creangă",
+    "O oală"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-se-culca-pe-lauri",
+  "expression": "A se culca pe lauri",
+  "meaning": "A nu se mai strădui după un succes.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antichitate",
+  "hook": "De ce a devenit cununa de lauri o răsplată?",
+  "story": [
+   {
+    "title": "Apollo",
+    "text": "Laurul era planta sacră a lui Apollo. La jocurile pitice, învingătorii erau încununați cu lauri."
+   },
+   {
+    "title": "Roma",
+    "text": "Și generalii romani triumfători purtau lauri."
+   },
+   {
+    "title": "Odihna",
+    "text": "Cine se culcă pe lauri se mulțumește cu gloria veche."
+   }
+  ],
+  "today": "Așa spunem despre cine adoarme după succes.",
+  "examples": [
+   "După victorie nu ne putem culca pe lauri.",
+   "Firma s-a culcat prea mult pe lauri."
+  ],
+  "quiz": {
+   "question": "Al cărui zeu era laurul?",
+   "choices": [
+    "Al lui Apollo",
+    "Al lui Zeus",
+    "Al lui Ares"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-munca-herculeana",
+  "expression": "Muncă herculeană",
+  "meaning": "Sarcină extrem de grea.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antichitate",
+  "hook": "Câte munci a avut de făcut Heracle?",
+  "story": [
+   {
+    "title": "Ispășirea",
+    "text": "Heracle, Hercule la romani, a trebuit să facă douăsprezece munci ca ispășire."
+   },
+   {
+    "title": "Muncile",
+    "text": "A ucis leul din Nemeea, hidra, a curățat grajdurile lui Augias și a adus merele Hesperidelor."
+   },
+   {
+    "title": "Azi",
+    "text": "O muncă herculeană cere o forță supraomenească."
+   }
+  ],
+  "today": "Așa spunem despre o sarcină foarte grea.",
+  "examples": [
+   "Renovarea casei a fost o muncă herculeană.",
+   "Inventarul arhivei e o muncă herculeană."
+  ],
+  "quiz": {
+   "question": "Câte munci a făcut Heracle?",
+   "choices": [
+    "Douăsprezece",
+    "Șapte",
+    "Trei"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-o-adevarata-odisee",
+  "expression": "O adevărată odisee",
+  "meaning": "Călătorie lungă, plină de obstacole.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Antichitate",
+  "hook": "Cât a durat întoarcerea lui Ulise acasă?",
+  "story": [
+   {
+    "title": "Războiul",
+    "text": "După războiul Troiei, care a durat zece ani, Ulise a pornit spre Itaca."
+   },
+   {
+    "title": "Obstacolele",
+    "text": "Drumul a mai durat zece ani: ciclopul, sirenele, vrăjitoarea Circe, naufragii."
+   },
+   {
+    "title": "Întoarcerea",
+    "text": "Acasă îl aștepta credincioasa Penelopa."
+   }
+  ],
+  "today": "Așa numim o călătorie lungă și complicată.",
+  "examples": [
+   "Drumul spre casă a fost o adevărată odisee.",
+   "Rezolvarea actelor a fost o odisee."
+  ],
+  "quiz": {
+   "question": "Cine îl aștepta pe Ulise?",
+   "choices": [
+    "Penelopa",
+    "Elena",
+    "Circe"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-sancta-simplicitas",
+  "expression": "Sfântă simplitate!",
+  "meaning": "Exclamație în fața naivității bine intenționate, dar dăunătoare.",
+  "level": 2,
+  "theme": "church",
+  "era": "1415",
+  "hook": "Ce ar fi strigat Jan Hus pe rug?",
+  "story": [
+   {
+    "title": "Konstanz",
+    "text": "Predicatorul ceh Jan Hus a fost condamnat de conciliul de la Konstanz și ars pe rug la 6 iulie 1415."
+   },
+   {
+    "title": "Bătrâna",
+    "text": "După legendă, o bătrână a venit și a aruncat cu râvnă o bucată de lemn în foc."
+   },
+   {
+    "title": "În latină",
+    "text": "Hus ar fi exclamat: O sancta simplicitas! Istoricii consideră scena o legendă, dar zicala a rămas."
+   }
+  ],
+  "today": "Așa spunem când cineva, cu bună credință, face o prostie.",
+  "examples": [
+   "Sfântă simplitate, l-a crezut pe escroc!",
+   "A trimis parola pe e-mail. Sfântă simplitate!"
+  ],
+  "quiz": {
+   "question": "Unde a fost ars Jan Hus?",
+   "choices": [
+    "La Konstanz",
+    "La Praga",
+    "La Roma"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-duce-bufnite-la-atena",
+  "expression": "A duce bufnițe la Atena",
+  "meaning": "A duce ceva acolo unde există din belșug.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Antichitate",
+  "hook": "De ce ar fi prea multe bufnițe la Atena?",
+  "story": [
+   {
+    "title": "Zeița",
+    "text": "Bufnița era pasărea zeiței Atena, protectoarea orașului."
+   },
+   {
+    "title": "Moneda",
+    "text": "Moneda de argint a Atenei avea o bufniță, iar monedele erau numite chiar bufnițe."
+   },
+   {
+    "title": "Comedia",
+    "text": "Aristofan glumește în *Păsările* despre dusul bufnițelor la Atena."
+   }
+  ],
+  "today": "Așa spunem despre un efort inutil.",
+  "examples": [
+   "Să-l înveți pe el să gătească? E ca și cum ai duce bufnițe la Atena.",
+   "Să vinzi nisip în Sahara e ca dusul bufnițelor la Atena."
+  ],
+  "quiz": {
+   "question": "A cui pasăre era bufnița?",
+   "choices": [
+    "A Atenei",
+    "A lui Zeus",
+    "A lui Apollo"
+   ],
+   "answer": 0
+  }
  }
 ]
