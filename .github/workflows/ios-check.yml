@@ -30,7 +30,7 @@ jobs:
           xcodebuild -project Bovary.xcodeproj -scheme Bovary \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
             -skipPackagePluginValidation -skipMacroValidation \
-            CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule -continueBuildingAfterErrors build 2>&1 | tee build.log | grep -E "error:|warning: unre|BUILD (SUCCEEDED|FAILED)" || true
+            CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule build 2>&1 | tee build.log | grep -E "error:|warning: unre|BUILD (SUCCEEDED|FAILED)" || true
           grep -q "BUILD SUCCEEDED" build.log
       - name: Errors
         if: failure()
