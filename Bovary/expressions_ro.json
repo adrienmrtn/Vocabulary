@@ -454,5 +454,1337 @@
   "quiz": {"question": "Ce înseamnă cuvântul grecesc de la care vine ananghia?",
            "choices": ["Nevoie", "Datorie", "Furtună"],
            "answer": 0}
+ },
+ {
+  "id": "ro-a-trage-mata-de-coada",
+  "expression": "A trage mâța de coadă",
+  "meaning": "A trăi în sărăcie, a o duce greu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "De ce ar trage cineva pisica de coadă?",
+  "story": [
+   {
+    "title": "Casa săracă",
+    "text": "Imaginea vine din viața satului: într-o casă săracă, singurul „bun” e pisica."
+   },
+   {
+    "title": "Plictisul foamei",
+    "text": "Omul fără treabă și fără bani n-are altceva de făcut decât să tragă mâța de coadă."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Originea exactă nu e documentată, dar sensul e clar pentru orice român: a trage mâța de coadă înseamnă a avea foarte puțini bani."
+   }
+  ],
+  "today": "Trage mâța de coadă cine abia se descurcă de la o lună la alta.",
+  "examples": [
+   "Studenții trag mâța de coadă la sfârșit de lună.",
+   "După ce a pierdut slujba, a tras mâța de coadă un an întreg."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă „a trage mâța de coadă”?",
+   "choices": [
+    "A fi sărac",
+    "A fi leneș",
+    "A fi crud cu animalele"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-umbla-cu-cioara-vopsita",
+  "expression": "A umbla cu cioara vopsită",
+  "meaning": "A încerca să înșele pe cineva.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Secolul XIX",
+  "hook": "O cioară vândută drept altă pasăre.",
+  "story": [
+   {
+    "title": "Târgul",
+    "text": "În târgurile de altădată, negustorii necinstiți vopseau marfa ca să pară mai bună decât era."
+   },
+   {
+    "title": "Cioara",
+    "text": "Expresia imaginează un șmecher care vopsește o cioară și o vinde drept pasăre rară sau de preț."
+   },
+   {
+    "title": "Ploaia",
+    "text": "Dar vopseaua iese la prima ploaie. Cine umblă cu cioara vopsită încearcă să păcălească, dar minciuna se vede repede."
+   }
+  ],
+  "today": "Umblă cu cioara vopsită cine încearcă să vândă o păcăleală drept adevăr.",
+  "examples": [
+   "Nu umbla cu cioara vopsită, știm că mașina a fost lovită.",
+   "Politicianul a umblat iar cu cioara vopsită."
+  ],
+  "quiz": {
+   "question": "Ce se întâmplă cu cioara vopsită la ploaie?",
+   "choices": [
+    "Zboară",
+    "Iese vopseaua",
+    "Cântă"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "ro-a-i-sufla-cuiva-in-ciorba",
+  "expression": "A-i sufla cuiva în ciorbă",
+  "meaning": "A te amesteca în treburile altuia.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folclor",
+  "hook": "Ciorba fiecăruia e treaba lui.",
+  "story": [
+   {
+    "title": "Ciorba",
+    "text": "Ciorba e regina mesei românești. Fiecare suflă în lingura lui ca să nu se frigă."
+   },
+   {
+    "title": "Lingura altuia",
+    "text": "Să sufli în ciorba altuia e un gest nepoliticos: te bagi unde nu-ți fierbe oala."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Cine îți suflă în ciorbă se amestecă nechemat în viața ta."
+   }
+  ],
+  "today": "Îți suflă în ciorbă cine se amestecă în ce nu-l privește.",
+  "examples": [
+   "Nu-mi mai sufla în ciorbă, știu ce am de făcut.",
+   "Soacra îi suflă mereu în ciorbă."
+  ],
+  "quiz": {
+   "question": "Ce mâncare apare în expresie?",
+   "choices": [
+    "Ciorba",
+    "Mămăliga",
+    "Sarmalele"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-fi-cu-capsa-pusa",
+  "expression": "A fi cu capsa pusă",
+  "meaning": "A fi foarte nervos, gata să explodeze.",
+  "level": 2,
+  "theme": "war",
+  "era": "Secolul XIX",
+  "hook": "O armă gata de tras.",
+  "story": [
+   {
+    "title": "Capsa",
+    "text": "La puștile cu percuție din secolul al XIX-lea, capsa era o mică încărcătură care aprindea praful de pușcă."
+   },
+   {
+    "title": "Gata de foc",
+    "text": "O pușcă cu capsa pusă era încărcată și gata să tragă la cea mai mică atingere."
+   },
+   {
+    "title": "Nervii",
+    "text": "Un om cu capsa pusă e la fel: o vorbă în plus și explodează."
+   }
+  ],
+  "today": "E cu capsa pusă cine abia își stăpânește furia.",
+  "examples": [
+   "Nu-l întreba nimic azi, e cu capsa pusă.",
+   "Profesorul a intrat în clasă cu capsa pusă."
+  ],
+  "quiz": {
+   "question": "La ce armă se pune capsa?",
+   "choices": [
+    "La pușca cu percuție",
+    "La arc",
+    "La sabie"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-si-lua-nasul-la-purtare",
+  "expression": "A-și lua nasul la purtare",
+  "meaning": "A deveni obraznic, insolent.",
+  "level": 2,
+  "theme": "court",
+  "era": "Secolul XIX",
+  "hook": "Nasul care se ridică prea sus.",
+  "story": [
+   {
+    "title": "Nasul sus",
+    "text": "Cel îngâmfat umblă cu nasul pe sus. Nasul devine semnul aroganței."
+   },
+   {
+    "title": "Purtarea",
+    "text": "A-ți lua nasul la purtare înseamnă că nasul tău „se poartă” urât, adică tu te porți obraznic."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Se spune mai ales despre un inferior care uită cine e: un copil, un elev, un angajat."
+   }
+  ],
+  "today": "Își ia nasul la purtare cine devine obraznic față de cei mai mari.",
+  "examples": [
+   "Puștiul și-a luat nasul la purtare cu bunicul.",
+   "Nu-ți lua nasul la purtare că rămâi fără bonus."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă expresia?",
+   "choices": [
+    "A deveni obraznic",
+    "A avea nasul înfundat",
+    "A strănuta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-se-da-de-ceasul-mortii",
+  "expression": "A se da de ceasul morții",
+  "meaning": "A se agita, a se zbate peste măsură.",
+  "level": 2,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Ca și cum ar fi venit ultima clipă.",
+  "story": [
+   {
+    "title": "Ceasul morții",
+    "text": "Ceasul morții este ultima clipă a vieții, când omul se zbate."
+   },
+   {
+    "title": "Zbaterea",
+    "text": "Cine se dă de ceasul morții se agită ca un muribund."
+   },
+   {
+    "title": "Exagerarea",
+    "text": "Astăzi se folosește pentru cineva care face un tărăboi uriaș pentru un lucru mărunt."
+   }
+  ],
+  "today": "Se dă de ceasul morții cine se agită exagerat pentru ceva.",
+  "examples": [
+   "S-a dat de ceasul morții că a pierdut autobuzul.",
+   "Nu te da de ceasul morții, găsim o soluție."
+  ],
+  "quiz": {
+   "question": "Ce este ceasul morții?",
+   "choices": [
+    "Ultima clipă a vieții",
+    "Un ceas de mână",
+    "Un clopot"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-face-din-tantar-armasar",
+  "expression": "A face din țânțar armăsar",
+  "meaning": "A exagera enorm.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "Un țânțar transformat în cal.",
+  "story": [
+   {
+    "title": "Țânțarul",
+    "text": "Țânțarul e una dintre cele mai mici vietăți."
+   },
+   {
+    "title": "Armăsarul",
+    "text": "Armăsarul, calul de prăsilă, e unul dintre cele mai mari animale ale gospodăriei."
+   },
+   {
+    "title": "Exagerarea",
+    "text": "A face din țânțar armăsar înseamnă a umfla o nimica toată până devine o problemă uriașă. Rima dintre cuvinte a ajutat expresia să rămână."
+   }
+  ],
+  "today": "Face din țânțar armăsar cine exagerează un fleac.",
+  "examples": [
+   "N-a fost decât o zgârietură, nu face din țânțar armăsar.",
+   "Presa a făcut din țânțar armăsar."
+  ],
+  "quiz": {
+   "question": "Ce animal mare apare în expresie?",
+   "choices": [
+    "Bivolul",
+    "Armăsarul",
+    "Ursul"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "ro-a-baga-pe-cineva-in-boala",
+  "expression": "A băga pe cineva în boală",
+  "meaning": "A speria rău pe cineva.",
+  "level": 1,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Frica ce te poate îmbolnăvi.",
+  "story": [
+   {
+    "title": "Sperietura",
+    "text": "În credința populară, o sperietură puternică putea aduce boala."
+   },
+   {
+    "title": "Leacurile",
+    "text": "Babele „descântau de sperietură”, ca să scoată frica din trup."
+   },
+   {
+    "title": "Astăzi",
+    "text": "A băga pe cineva în boală e a-l speria sau îngrijora foarte tare."
+   }
+  ],
+  "today": "Te bagă în boală cine te sperie zdravăn.",
+  "examples": [
+   "M-ai băgat în boală când n-ai răspuns la telefon!",
+   "Factura la gaz ne-a băgat în boală."
+  ],
+  "quiz": {
+   "question": "Ce făceau babele pentru sperietură?",
+   "choices": [
+    "Descântau",
+    "Cântau la vioară",
+    "Coceau pâine"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-fi-gica-contra",
+  "expression": "A fi Gică Contra",
+  "meaning": "A contrazice pe toată lumea, din principiu.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Secolul XX",
+  "hook": "Un personaj care spune mereu „ba nu”.",
+  "story": [
+   {
+    "title": "Gică",
+    "text": "Gică e un nume familiar, de om obișnuit."
+   },
+   {
+    "title": "Contra",
+    "text": "Expresia îl transformă în personaj: omul care e contra orice s-ar spune."
+   },
+   {
+    "title": "Origine",
+    "text": "Nu se știe exact cine a lansat porecla. Astăzi, orice român știe un Gică Contra în familie."
+   }
+  ],
+  "today": "E Gică Contra cine contrazice orice, fără motiv.",
+  "examples": [
+   "Nu fi Gică Contra, ți-a plăcut și ție filmul.",
+   "În orice ședință există un Gică Contra."
+  ],
+  "quiz": {
+   "question": "Ce face Gică Contra?",
+   "choices": [
+    "Contrazice",
+    "Cântă",
+    "Fură"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-ca-nuca-in-perete",
+  "expression": "Ca nuca în perete",
+  "meaning": "Total nepotrivit, fără legătură.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "O nucă aruncată în zid.",
+  "story": [
+   {
+    "title": "Nuca",
+    "text": "O nucă aruncată în perete nu se înfige și nu se lipește: sare înapoi."
+   },
+   {
+    "title": "Nepotrivirea",
+    "text": "Între nucă și perete nu există nicio legătură."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Un argument „ca nuca în perete” nu are nicio legătură cu discuția."
+   }
+  ],
+  "today": "E ca nuca în perete ce nu se potrivește deloc cu contextul.",
+  "examples": [
+   "Remarca lui a venit ca nuca în perete.",
+   "Exemplul tău e ca nuca în perete."
+  ],
+  "quiz": {
+   "question": "Ce se aruncă în perete?",
+   "choices": [
+    "O nucă",
+    "O piatră",
+    "Un ou"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-da-cu-oistea-n-gard",
+  "expression": "A da cu oiștea-n gard",
+  "meaning": "A face o gafă.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "Un car care intră în gard.",
+  "story": [
+   {
+    "title": "Oiștea",
+    "text": "Oiștea este bara lungă de lemn a carului, de care se înhamă boii sau caii."
+   },
+   {
+    "title": "Gardul",
+    "text": "Un căruțaș neatent care nu ia bine curba lovește gardul cu oiștea."
+   },
+   {
+    "title": "Gafa",
+    "text": "A da cu oiștea-n gard înseamnă a spune sau a face ceva nepotrivit."
+   }
+  ],
+  "today": "Dă cu oiștea-n gard cine face o gafă.",
+  "examples": [
+   "Am dat cu oiștea-n gard când am întrebat de fosta lui.",
+   "Ministrul a dat din nou cu oiștea-n gard."
+  ],
+  "quiz": {
+   "question": "Ce este oiștea?",
+   "choices": [
+    "Bara carului",
+    "O unealtă de bucătărie",
+    "Un instrument"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-sta-ca-pe-jar",
+  "expression": "A sta ca pe jar",
+  "meaning": "A fi neliniștit, nerăbdător.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folclor",
+  "hook": "Imposibil să stai liniștit pe cărbuni aprinși.",
+  "story": [
+   {
+    "title": "Jarul",
+    "text": "Jarul sunt cărbunii încinși din vatră."
+   },
+   {
+    "title": "Neliniștea",
+    "text": "Cine stă pe jar nu-și găsește locul și se foiește."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Ești pe jar când aștepți ceva important."
+   }
+  ],
+  "today": "Stă ca pe jar cine așteaptă nerăbdător un rezultat.",
+  "examples": [
+   "Am stat ca pe jar până au apărut notele.",
+   "Vestea m-a pus pe jar."
+  ],
+  "quiz": {
+   "question": "Ce este jarul?",
+   "choices": [
+    "Cărbuni încinși",
+    "Un fel de mâncare",
+    "O plantă"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-se-face-de-rasul-curcilor",
+  "expression": "A se face de râsul curcilor",
+  "meaning": "A se face de rușine.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "Până și curcile râd.",
+  "story": [
+   {
+    "title": "Curca",
+    "text": "Curca e considerată în folclor o pasăre proastă."
+   },
+   {
+    "title": "Râsul",
+    "text": "Dacă te faci de râsul curcilor, înseamnă că până și cele mai proaste făpturi râd de tine."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Expresia exprimă o rușine publică."
+   }
+  ],
+  "today": "Se face de râsul curcilor cine se face de rușine în fața tuturor.",
+  "examples": [
+   "M-am făcut de râsul curcilor la petrecere.",
+   "Echipa s-a făcut de râsul curcilor."
+  ],
+  "quiz": {
+   "question": "Ce pasăre apare în expresie?",
+   "choices": [
+    "Gâsca",
+    "Curca",
+    "Rața"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "ro-a-si-lua-lumea-in-cap",
+  "expression": "A-și lua lumea în cap",
+  "meaning": "A pleca în lume, fără țintă.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "Plecarea fără întoarcere.",
+  "story": [
+   {
+    "title": "Satul",
+    "text": "În lumea satului, omul își trăia viața într-un singur loc."
+   },
+   {
+    "title": "Lumea",
+    "text": "Cine pleca fără să știe unde se ducea în necunoscut, „în lume”."
+   },
+   {
+    "title": "Astăzi",
+    "text": "A-ți lua lumea în cap e a pleca departe, de obicei din disperare."
+   }
+  ],
+  "today": "Își ia lumea în cap cine pleacă departe, fără plan.",
+  "examples": [
+   "După despărțire, și-a luat lumea în cap.",
+   "Mi-a venit să-mi iau lumea în cap."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă expresia?",
+   "choices": [
+    "A pleca fără țintă",
+    "A purta pălărie",
+    "A călători cu avionul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-cat-ai-zice-peste",
+  "expression": "Cât ai zice pește",
+  "meaning": "Foarte repede.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folclor",
+  "hook": "Un cuvânt scurt, o clipă scurtă.",
+  "story": [
+   {
+    "title": "Cuvântul",
+    "text": "„Pește” se spune repede: două silabe."
+   },
+   {
+    "title": "Viteza",
+    "text": "Cât ai zice pește e timpul în care pronunți acest cuvânt: o clipă."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Expresia descrie ceva care se întâmplă instantaneu."
+   }
+  ],
+  "today": "Se face cât ai zice pește ce se face pe loc.",
+  "examples": [
+   "Cât ai zice pește, a terminat tema.",
+   "Prăjiturile au dispărut cât ai zice pește."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă expresia?",
+   "choices": [
+    "Foarte repede",
+    "Foarte încet",
+    "Foarte rar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-i-ajunge-cutitul-la-os",
+  "expression": "A-i ajunge cuțitul la os",
+  "meaning": "A nu mai putea suporta.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folclor",
+  "hook": "Când cuțitul trece de carne.",
+  "story": [
+   {
+    "title": "Rana",
+    "text": "Când cuțitul trece de piele și carne și ajunge la os, durerea e maximă."
+   },
+   {
+    "title": "Limita",
+    "text": "Nu mai e nimic de tăiat: s-a ajuns la capăt."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Când îți ajunge cuțitul la os, ești la capătul răbdării și acționezi."
+   }
+  ],
+  "today": "Îi ajunge cuțitul la os celui care nu mai poate îndura.",
+  "examples": [
+   "Când le-a ajuns cuțitul la os, oamenii au ieșit în stradă.",
+   "Mi-a ajuns cuțitul la os cu zgomotul."
+  ],
+  "quiz": {
+   "question": "Unde ajunge cuțitul?",
+   "choices": [
+    "La os",
+    "La inimă",
+    "La deget"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-se-lega-la-cap-fara-sa-l-doara",
+  "expression": "A se lega la cap fără să-l doară",
+  "meaning": "A-și face singur probleme.",
+  "level": 2,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Bandajul pe un cap sănătos.",
+  "story": [
+   {
+    "title": "Leacul",
+    "text": "Legarea capului era un leac popular pentru durere de cap."
+   },
+   {
+    "title": "Fără durere",
+    "text": "Cine se leagă la cap când nu-l doare își ia o grijă de care nu era nevoie."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Expresia descrie pe cel care își creează singur necazuri."
+   }
+  ],
+  "today": "Se leagă la cap fără să-l doară cine își caută singur probleme.",
+  "examples": [
+   "De ce să semnez garanția pentru el? Nu mă leg la cap fără să mă doară.",
+   "S-a legat la cap fără să-l doară cu proiectul ăsta."
+  ],
+  "quiz": {
+   "question": "La ce folosea legarea capului?",
+   "choices": [
+    "Leac pentru durere",
+    "Podoabă de nuntă",
+    "Semn de doliu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-face-pe-niznaiul",
+  "expression": "A face pe niznaiul",
+  "meaning": "A se preface că nu știe nimic.",
+  "level": 3,
+  "theme": "court",
+  "era": "Secolul XIX",
+  "hook": "Un cuvânt rusesc rămas în română.",
+  "story": [
+   {
+    "title": "Rusa",
+    "text": "„Ne znaiu” înseamnă în rusă „nu știu”."
+   },
+   {
+    "title": "Ocupațiile",
+    "text": "Cuvântul a intrat în limbă în secolul al XIX-lea, probabil în timpul ocupațiilor rusești ale Principatelor."
+   },
+   {
+    "title": "Astăzi",
+    "text": "A face pe niznaiul e a te preface că nu știi nimic, ca să scapi de o răspundere."
+   }
+  ],
+  "today": "Face pe niznaiul cine se preface că nu știe nimic.",
+  "examples": [
+   "Nu face pe niznaiul, te-am văzut!",
+   "Când a venit nota de plată, a făcut pe niznaiul."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă „ne znaiu” în rusă?",
+   "choices": [
+    "Nu știu",
+    "Nu pot",
+    "Nu vreau"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-fi-pe-cai-mari",
+  "expression": "A fi pe cai mari",
+  "meaning": "A fi într-o situație bună, sigur pe tine.",
+  "level": 2,
+  "theme": "war",
+  "era": "Secolul XIX",
+  "hook": "Pe cal, mai sus decât ceilalți.",
+  "story": [
+   {
+    "title": "Călărețul",
+    "text": "În vechime, călărețul era deasupra pedestrașului: mai bogat, mai puternic."
+   },
+   {
+    "title": "Caii mari",
+    "text": "Cine călărea cai mari, de luptă sau de paradă, era sus, deasupra tuturor."
+   },
+   {
+    "title": "Astăzi",
+    "text": "A fi pe cai mari înseamnă să ai succes, să fii în avantaj."
+   }
+  ],
+  "today": "E pe cai mari cine e în situație foarte bună.",
+  "examples": [
+   "După promovare, e pe cai mari.",
+   "Cu trei goluri avans, echipa e pe cai mari."
+  ],
+  "quiz": {
+   "question": "Cine era deasupra pedestrașului?",
+   "choices": [
+    "Călărețul",
+    "Preotul",
+    "Țăranul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-da-din-colt-in-colt",
+  "expression": "A da din colț în colț",
+  "meaning": "A se încurca, a nu ști ce să răspundă.",
+  "level": 1,
+  "theme": "court",
+  "era": "Folclor",
+  "hook": "Ca un animal încolțit.",
+  "story": [
+   {
+    "title": "Încolțit",
+    "text": "Un animal prins într-o cameră aleargă dintr-un colț în altul, fără scăpare."
+   },
+   {
+    "title": "Interogatoriul",
+    "text": "La fel face cel prins cu minciuna: răspunsurile lui sar de la una la alta."
+   },
+   {
+    "title": "Astăzi",
+    "text": "A da din colț în colț înseamnă a nu ști ce să mai spui."
+   }
+  ],
+  "today": "Dă din colț în colț cine nu găsește un răspuns.",
+  "examples": [
+   "Întrebat despre bani, a dat din colț în colț.",
+   "Elevul a dat din colț în colț la examen."
+  ],
+  "quiz": {
+   "question": "Ce face cel care dă din colț în colț?",
+   "choices": [
+    "Se încurcă",
+    "Face curat",
+    "Pictează"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-trage-chiulul",
+  "expression": "A trage chiulul",
+  "meaning": "A lipsi de la școală sau de la serviciu.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Secolul XIX",
+  "hook": "Un cuvânt de origine turcească.",
+  "story": [
+   {
+    "title": "Chiulul",
+    "text": "„Chiul” vine, după cele mai multe dicționare, din turcescul „kul”, care înseamnă rob sau slujitor."
+   },
+   {
+    "title": "Sensul",
+    "text": "Cum a ajuns cuvântul să însemne „lipsă de la datorie” nu e clar. Explicațiile diferă."
+   },
+   {
+    "title": "Astăzi",
+    "text": "A trage chiulul e a lipsi pe ascuns de la ore sau de la muncă."
+   }
+  ],
+  "today": "Trage chiulul cine lipsește de la ore fără motiv.",
+  "examples": [
+   "Am tras chiulul de la ora de mate.",
+   "A tras chiulul de la serviciu să vadă meciul."
+  ],
+  "quiz": {
+   "question": "Din ce limbă provine cuvântul „chiul”, după dicționare?",
+   "choices": [
+    "Turcă",
+    "Franceză",
+    "Maghiară"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-si-baga-mintile-in-cap",
+  "expression": "A-și băga mințile în cap",
+  "meaning": "A deveni mai înțelept.",
+  "level": 1,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Mintea care trebuie pusă la loc.",
+  "story": [
+   {
+    "title": "Mintea",
+    "text": "Expresia imaginează mintea ca pe ceva ce poate lipsi."
+   },
+   {
+    "title": "Lecția",
+    "text": "După o greșeală sau o pedeapsă, omul își bagă mințile în cap."
+   },
+   {
+    "title": "Astăzi",
+    "text": "E o expresie de mustrare: „Bagă-ți mințile în cap!”."
+   }
+  ],
+  "today": "Își bagă mințile în cap cine învață din greșeli.",
+  "examples": [
+   "După amendă, și-a băgat mințile în cap.",
+   "Bagă-ți mințile în cap și învață!"
+  ],
+  "quiz": {
+   "question": "Când își bagă omul mințile în cap?",
+   "choices": [
+    "După o lecție",
+    "La naștere",
+    "La nuntă"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-cumpara-mata-in-sac",
+  "expression": "A cumpăra mâța în sac",
+  "meaning": "A cumpăra ceva fără să-l vezi.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Evul Mediu",
+  "hook": "Sacul legat al târgului.",
+  "story": [
+   {
+    "title": "Purcelul",
+    "text": "În târgurile medievale, purceii se vindeau în saci legați."
+   },
+   {
+    "title": "Înșelăciunea",
+    "text": "Unii negustori puneau în sac o pisică în loc de purcel. Cumpărătorul descoperea abia acasă."
+   },
+   {
+    "title": "Europa",
+    "text": "Aceeași imagine există în germană, engleză sau franceză. În română, a cumpăra mâța în sac înseamnă a lua ceva fără să verifici."
+   }
+  ],
+  "today": "Cumpără mâța în sac cine nu verifică ce cumpără.",
+  "examples": [
+   "Nu cumpăra mașina fără test, e mâța în sac.",
+   "Contractul ăsta e mâța în sac."
+  ],
+  "quiz": {
+   "question": "Ce animal se punea în sac în locul purcelului?",
+   "choices": [
+    "O pisică",
+    "Un câine",
+    "Un iepure"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-pica-de-sus",
+  "expression": "A pica de sus",
+  "meaning": "A fi surprins, a nu înțelege.",
+  "level": 2,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Ca venit din cer.",
+  "story": [
+   {
+    "title": "Căderea",
+    "text": "Cine pică de sus nu știe nimic din ce s-a întâmplat înainte."
+   },
+   {
+    "title": "Nedumerirea",
+    "text": "E ca un străin aterizat brusc într-o discuție."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Se spune despre cineva total surprins sau care pare că nu știe nimic."
+   }
+  ],
+  "today": "Pică de sus cine se arată complet surprins.",
+  "examples": [
+   "Când i-am spus, a picat de sus.",
+   "Nu pica de sus, toată lumea știa."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă „a pica de sus”?",
+   "choices": [
+    "A fi surprins",
+    "A cădea de pe scară",
+    "A ploua"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-umbla-cu-fofarlica",
+  "expression": "A umbla cu fofârlica",
+  "meaning": "A umbla cu șmecherii.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Secolul XIX",
+  "hook": "Un cuvânt hazliu pentru o înșelăciune.",
+  "story": [
+   {
+    "title": "Cuvântul",
+    "text": "„Fofârlică” este un cuvânt popular, glumeț, care desemnează o șmecherie mărunță."
+   },
+   {
+    "title": "Origine incertă",
+    "text": "Etimologia lui nu este sigură. Sună jucăuș, ca un truc de bâlci."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Cine umblă cu fofârlica încearcă să te păcălească cu tertipuri."
+   }
+  ],
+  "today": "Umblă cu fofârlica cine încearcă să te tragă pe sfoară.",
+  "examples": [
+   "Cu mine nu umbli cu fofârlica.",
+   "Toată afacerea lui e cu fofârlica."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă „a umbla cu fofârlica”?",
+   "choices": [
+    "A umbla cu șmecherii",
+    "A dansa",
+    "A cânta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-trage-pe-sfoara",
+  "expression": "A trage pe sfoară",
+  "meaning": "A înșela.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Secolul XIX",
+  "hook": "Marionetele trase de sfori.",
+  "story": [
+   {
+    "title": "Marionetele",
+    "text": "La teatrul de marionete, păpușile sunt mișcate cu sfori, fără voia lor."
+   },
+   {
+    "title": "Păcălitul",
+    "text": "Cel păcălit se mișcă după voia altuia, ca o păpușă. Altă explicație vede în imagine animalul dus de funie."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Originea exactă e discutată, dar a trage pe sfoară înseamnă a înșela pe cineva."
+   }
+  ],
+  "today": "Trage pe sfoară cine păcălește.",
+  "examples": [
+   "M-a tras pe sfoară cu telefonul acela.",
+   "Escrocii trag pe sfoară bătrânii."
+  ],
+  "quiz": {
+   "question": "Ce explicație dă imaginea teatrului?",
+   "choices": [
+    "Marionetele trase de sfori",
+    "Rufele întinse",
+    "Pescuitul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-fi-cu-sufletul-la-gura",
+  "expression": "A fi cu sufletul la gură",
+  "meaning": "A fi gâfâit sau foarte emoționat.",
+  "level": 1,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Sufletul gata să iasă.",
+  "story": [
+   {
+    "title": "Sufletul",
+    "text": "În credința populară, sufletul iese din trup pe gură, la moarte."
+   },
+   {
+    "title": "Fuga",
+    "text": "Cine aleargă până la epuizare simte că sufletul îi urcă în gât."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Ești cu sufletul la gură când ești emoționat sau fără suflare."
+   }
+  ],
+  "today": "E cu sufletul la gură cine e gâfâit sau foarte agitat.",
+  "examples": [
+   "A ajuns cu sufletul la gură la gară.",
+   "Am așteptat cu sufletul la gură rezultatul."
+  ],
+  "quiz": {
+   "question": "Pe unde iese sufletul, după credința populară?",
+   "choices": [
+    "Pe gură",
+    "Pe ochi",
+    "Pe urechi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-si-lua-talpasita",
+  "expression": "A-și lua tălpășița",
+  "meaning": "A fugi.",
+  "level": 2,
+  "theme": "war",
+  "era": "Folclor",
+  "hook": "Tălpile sunt cele care fug.",
+  "story": [
+   {
+    "title": "Tălpile",
+    "text": "Tălpășița vine de la „talpă”, partea piciorului cu care fugi."
+   },
+   {
+    "title": "Fuga",
+    "text": "A-ți lua tălpășița e a o lua la fugă, pe propriile tălpi."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Expresia e glumeață și se folosește pentru o plecare grăbită."
+   }
+  ],
+  "today": "Își ia tălpășița cine fuge repede.",
+  "examples": [
+   "Hoțul și-a luat tălpășița.",
+   "Când a venit nota, și-a luat tălpășița."
+  ],
+  "quiz": {
+   "question": "De la ce vine „tălpășița”?",
+   "choices": [
+    "Talpă",
+    "Tavă",
+    "Talie"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-cu-chiu-cu-vai",
+  "expression": "Cu chiu cu vai",
+  "meaning": "Cu mare greutate.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folclor",
+  "hook": "Strigătele de efort.",
+  "story": [
+   {
+    "title": "Interjecțiile",
+    "text": "„Chiu” și „vai” sunt strigăte: de efort sau de durere."
+   },
+   {
+    "title": "Munca",
+    "text": "La muncă grea, oamenii chiuiau și se văicăreau."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Faci ceva cu chiu cu vai când reușești doar cu mult efort."
+   }
+  ],
+  "today": "Se face cu chiu cu vai ce se face cu greu.",
+  "examples": [
+   "Am trecut examenul cu chiu cu vai.",
+   "Cu chiu cu vai, am urcat dulapul."
+  ],
+  "quiz": {
+   "question": "Ce exprimă „chiu” și „vai”?",
+   "choices": [
+    "Strigăte de efort sau durere",
+    "Nume de sate",
+    "Instrumente"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-se-da-in-vant-dupa-ceva",
+  "expression": "A se da în vânt după ceva",
+  "meaning": "A-i plăcea ceva foarte mult.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Folclor",
+  "hook": "Ca o pânză în vânt.",
+  "story": [
+   {
+    "title": "Vântul",
+    "text": "A te da în vânt înseamnă a te lăsa purtat, a te avânta."
+   },
+   {
+    "title": "Pasiunea",
+    "text": "Cine se dă în vânt după ceva se aruncă asupra lui cu entuziasm."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Se dă în vânt după dulciuri cine le iubește peste măsură."
+   }
+  ],
+  "today": "Se dă în vânt după ceva cine îl iubește mult.",
+  "examples": [
+   "Copiii se dau în vânt după clătite.",
+   "Se dă în vânt după muzica veche."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă expresia?",
+   "choices": [
+    "A iubi mult ceva",
+    "A zbura cu avionul",
+    "A naviga"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-ramane-cu-buzele-umflate",
+  "expression": "A rămâne cu buzele umflate",
+  "meaning": "A rămâne dezamăgit, fără nimic.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folclor",
+  "hook": "Buzele copilului bosumflat.",
+  "story": [
+   {
+    "title": "Copilul",
+    "text": "Copilul care nu primește ce vrea își umflă buzele, bosumflat."
+   },
+   {
+    "title": "Dezamăgirea",
+    "text": "Buzele umflate sunt semnul dezamăgirii."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Rămâi cu buzele umflate când ratezi ce așteptai."
+   }
+  ],
+  "today": "Rămâne cu buzele umflate cine nu primește ce spera.",
+  "examples": [
+   "Am ajuns târziu și am rămas cu buzele umflate.",
+   "Fanii au rămas cu buzele umflate."
+  ],
+  "quiz": {
+   "question": "Cine își umflă buzele?",
+   "choices": [
+    "Copilul dezamăgit",
+    "Bucătarul",
+    "Trompetistul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-face-pe-dracu-in-patru",
+  "expression": "A face pe dracu' în patru",
+  "meaning": "A face orice ca să reușești.",
+  "level": 2,
+  "theme": "church",
+  "era": "Folclor",
+  "hook": "Dracul care se împarte în patru.",
+  "story": [
+   {
+    "title": "Dracul",
+    "text": "În folclor, dracul e neobosit și plin de tertipuri."
+   },
+   {
+    "title": "În patru",
+    "text": "A face pe dracu' în patru înseamnă a lucra cât patru draci, a nu lăsa nicio cale neîncercată."
+   },
+   {
+    "title": "Europa",
+    "text": "Expresii asemănătoare există și în alte limbi romanice, de exemplu italiana „fare il diavolo a quattro”."
+   }
+  ],
+  "today": "Face pe dracu' în patru cine face orice ca să obțină ceva.",
+  "examples": [
+   "A făcut pe dracu' în patru să ajungă la concert.",
+   "Fac pe dracu' în patru să-ți găsesc bilet."
+  ],
+  "quiz": {
+   "question": "În ce limbă există o expresie asemănătoare?",
+   "choices": [
+    "Italiana",
+    "Finlandeza",
+    "Japoneza"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-lua-taurul-de-coarne",
+  "expression": "A lua taurul de coarne",
+  "meaning": "A înfrunta o problemă direct.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Secolul XIX",
+  "hook": "Să apuci fiara de partea cea mai periculoasă.",
+  "story": [
+   {
+    "title": "Taurul",
+    "text": "Coarnele sunt arma taurului."
+   },
+   {
+    "title": "Curajul",
+    "text": "A-l apuca de coarne e cel mai riscant, dar și cel mai direct mod de a-l stăpâni."
+   },
+   {
+    "title": "Europa",
+    "text": "Expresia există în multe limbi europene. În română înseamnă a ataca o problemă de front."
+   }
+  ],
+  "today": "Ia taurul de coarne cine înfruntă direct o dificultate.",
+  "examples": [
+   "E timpul să luăm taurul de coarne.",
+   "A luat taurul de coarne și a vorbit cu șeful."
+  ],
+  "quiz": {
+   "question": "Ce parte a taurului apuci?",
+   "choices": [
+    "Coarnele",
+    "Coada",
+    "Urechile"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-fi-intre-ciocan-si-nicovala",
+  "expression": "A fi între ciocan și nicovală",
+  "meaning": "A fi prins între două pericole.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Antichitate",
+  "hook": "Fierul bătut de ambele părți.",
+  "story": [
+   {
+    "title": "Fierăria",
+    "text": "În fierărie, metalul încins e pus pe nicovală și lovit cu ciocanul."
+   },
+   {
+    "title": "Între două lovituri",
+    "text": "Fierul e prins între ciocanul de sus și nicovala de jos."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Ești între ciocan și nicovală când nu ai scăpare din două părți."
+   }
+  ],
+  "today": "E între ciocan și nicovală cine e prins între două forțe.",
+  "examples": [
+   "Managerul e între ciocan și nicovală: patronii și angajații.",
+   "M-am trezit între ciocan și nicovală."
+  ],
+  "quiz": {
+   "question": "Unde e pus fierul în fierărie?",
+   "choices": [
+    "Pe nicovală",
+    "În apă",
+    "În pământ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-pe-nepusa-masa",
+  "expression": "Pe nepusă masă",
+  "meaning": "Pe neașteptate.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Folclor",
+  "hook": "Oaspeții sosesc înainte ca masa să fie pusă.",
+  "story": [
+   {
+    "title": "Masa",
+    "text": "La români, primirea oaspeților începe cu masa pusă."
+   },
+   {
+    "title": "Surpriza",
+    "text": "Dacă vin pe nepusă masă, gazda e luată prin surprindere."
+   },
+   {
+    "title": "Astăzi",
+    "text": "Ceva se întâmplă pe nepusă masă când vine fără niciun avertisment."
+   }
+  ],
+  "today": "Se întâmplă pe nepusă masă ce vine pe neașteptate.",
+  "examples": [
+   "Ne-a anunțat pe nepusă masă că pleacă.",
+   "Furtuna a venit pe nepusă masă."
+  ],
+  "quiz": {
+   "question": "Ce înseamnă „pe nepusă masă”?",
+   "choices": [
+    "Pe neașteptate",
+    "Fără mâncare",
+    "La micul-dejun"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ro-a-spala-putina",
+  "expression": "A spăla putina",
+  "meaning": "A fugi pe ascuns, a o șterge.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Secolul XIX",
+  "hook": "Ce legătură are un butoi cu fuga?",
+  "story": [
+   {
+    "title": "Putina",
+    "text": "Putina este un butoi mic de lemn, în care se țineau brânza, varza murată sau peștele sărat."
+   },
+   {
+    "title": "Spălatul",
+    "text": "O explicație spune că, după ce se golea putina, ea se spăla și se pleca: treaba se terminase. Alta leagă expresia de ciobanii care își spălau putinile la sfârșitul verii, înainte să coboare de la munte."
+   },
+   {
+    "title": "Origine discutată",
+    "text": "Niciuna dintre explicații nu e sigură. Astăzi, a spăla putina înseamnă a pleca repede și pe furiș."
+   }
+  ],
+  "today": "Spală putina cine dispare repede ca să scape de ceva.",
+  "examples": [
+   "Când a venit poliția, hoții au spălat putina.",
+   "A spălat putina înainte de discursuri."
+  ],
+  "quiz": {
+   "question": "Ce este o putină?",
+   "choices": [
+    "Un butoi mic",
+    "O haină",
+    "O barcă"
+   ],
+   "answer": 0
+  }
  }
 ]

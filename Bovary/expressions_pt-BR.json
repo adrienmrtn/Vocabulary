@@ -886,5 +886,1337 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "pt-BR-onde-judas-perdeu-as-botas",
+  "expression": "Onde Judas perdeu as botas",
+  "meaning": "Num lugar muito longe, de difícil acesso.",
+  "level": 1,
+  "theme": "church",
+  "era": "Idade Média",
+  "hook": "Desde quando Judas usava botas?",
+  "story": [
+   {
+    "title": "Uma tradição apócrifa",
+    "text": "Os Evangelhos não falam de botas. Mas uma tradição popular conta que Judas teria escondido nas botas as trinta moedas de prata recebidas pela traição."
+   },
+   {
+    "title": "As botas sumidas",
+    "text": "Depois que Judas se enforcou, muita gente teria saído à procura das botas e do dinheiro. Nunca ninguém as encontrou."
+   },
+   {
+    "title": "O fim do mundo",
+    "text": "O lugar onde Judas perdeu as botas passou a ser um lugar tão remoto que nem se sabe onde fica."
+   }
+  ],
+  "today": "Falamos de onde Judas perdeu as botas para um lugar longe demais.",
+  "examples": [
+   "Ele mora onde Judas perdeu as botas, são duas horas de ônibus.",
+   "O sítio fica onde Judas perdeu as botas."
+  ],
+  "quiz": {
+   "question": "O que, segundo a tradição, Judas teria escondido nas botas?",
+   "choices": [
+    "Um mapa",
+    "As moedas da traição",
+    "Uma carta"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-chorar-as-pitangas",
+  "expression": "Chorar as pitangas",
+  "meaning": "Lamentar-se muito, reclamar da vida.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "Uma fruta brasileira no lugar das lágrimas.",
+  "story": [
+   {
+    "title": "A pitanga",
+    "text": "A pitanga é uma frutinha vermelha, nativa da Mata Atlântica, comum nos quintais brasileiros."
+   },
+   {
+    "title": "Lágrimas de sangue",
+    "text": "Em Portugal se dizia «chorar lágrimas de sangue» para um choro desesperado. No Brasil, as lágrimas vermelhas teriam virado pitangas."
+   },
+   {
+    "title": "O lamento",
+    "text": "Chorar as pitangas é queixar-se longamente, muitas vezes com certo exagero."
+   }
+  ],
+  "today": "Choramos as pitangas quando reclamamos sem parar dos nossos problemas.",
+  "examples": [
+   "Ela passou a tarde chorando as pitangas por causa da demissão.",
+   "Não adianta chorar as pitangas, vamos resolver."
+  ],
+  "quiz": {
+   "question": "De que cor é a pitanga?",
+   "choices": [
+    "Vermelha",
+    "Amarela",
+    "Verde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-jurar-de-pes-juntos",
+  "expression": "Jurar de pés juntos",
+  "meaning": "Jurar com toda a convicção.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XVI",
+  "hook": "Um juramento feito em posição bem desconfortável.",
+  "story": [
+   {
+    "title": "A Inquisição",
+    "text": "Segundo a explicação mais difundida, nos interrogatórios da Inquisição os acusados eram amarrados pelos pés e pelas mãos enquanto juravam dizer a verdade."
+   },
+   {
+    "title": "Sob tortura",
+    "text": "Com os pés presos um ao outro, o acusado jurava inocência, muitas vezes debaixo de tortura."
+   },
+   {
+    "title": "Outra versão",
+    "text": "Há quem prefira ver aqui a postura solene de quem jura de pé, com os pés unidos. Em todo caso, jurar de pés juntos é garantir com absoluta firmeza."
+   }
+  ],
+  "today": "Juramos de pés juntos quando afirmamos algo com total certeza.",
+  "examples": [
+   "Ele jura de pés juntos que não comeu o último pedaço de bolo.",
+   "Juro de pés juntos que fechei a porta."
+  ],
+  "quiz": {
+   "question": "A que instituição se liga a explicação mais difundida?",
+   "choices": [
+    "À Inquisição",
+    "Ao Exército",
+    "À Universidade"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-testa-de-ferro",
+  "expression": "Testa de ferro",
+  "meaning": "Pessoa que empresta o nome para encobrir o verdadeiro responsável.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XVI",
+  "hook": "Um duque com cabeça de ferro.",
+  "story": [
+   {
+    "title": "O duque de Saboia",
+    "text": "Emanuel Filiberto, duque de Saboia no século XVI, ganhou o apelido de «Testa di Ferro», cabeça de ferro, por sua teimosia e pela armadura que nunca tirava."
+   },
+   {
+    "title": "O homem da frente",
+    "text": "Com o tempo, «testa de ferro» passou a designar quem aparece na frente de um negócio, enquanto outro manda nos bastidores."
+   },
+   {
+    "title": "Uma ligação discutida",
+    "text": "A passagem do apelido do duque para o sentido atual não é bem documentada. Mas a imagem de uma cabeça dura que leva os golpes no lugar dos outros funciona bem."
+   }
+  ],
+  "today": "É um testa de ferro quem assina documentos e responde por negócios que pertencem a outra pessoa.",
+  "examples": [
+   "A empresa estava no nome de um testa de ferro.",
+   "A polícia descobriu que o sócio era só um testa de ferro."
+  ],
+  "quiz": {
+   "question": "Quem tinha o apelido de «Testa di Ferro»?",
+   "choices": [
+    "Um duque de Saboia",
+    "Um papa",
+    "Um pirata"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-nhenhenhem",
+  "expression": "Nhenhenhém",
+  "meaning": "Conversa mole, reclamação sem fim.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XVI",
+  "hook": "Uma palavra que vem direto do tupi.",
+  "story": [
+   {
+    "title": "Falar, em tupi",
+    "text": "Em tupi, «nhe'eng» quer dizer falar. Os colonizadores portugueses ouviam os indígenas conversando e não entendiam nada."
+   },
+   {
+    "title": "A repetição",
+    "text": "Para os ouvidos portugueses, aquilo soava como «nhem-nhem-nhem», uma falação interminável."
+   },
+   {
+    "title": "Português do Brasil",
+    "text": "A palavra entrou no português brasileiro para designar resmungos e lenga-lenga."
+   }
+  ],
+  "today": "Chamamos de nhenhenhém uma conversa chata ou uma reclamação repetitiva.",
+  "examples": [
+   "Chega de nhenhenhém e vamos trabalhar.",
+   "Ele ficou de nhenhenhém a reunião inteira."
+  ],
+  "quiz": {
+   "question": "O que significa «nhe'eng» em tupi?",
+   "choices": [
+    "Falar",
+    "Comer",
+    "Dormir"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-conversa-pra-boi-dormir",
+  "expression": "Conversa pra boi dormir",
+  "meaning": "Conversa enrolada, sem fundamento, feita para enganar.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "O canto dos vaqueiros acalmava o gado.",
+  "story": [
+   {
+    "title": "O aboio",
+    "text": "No sertão, os vaqueiros conduziam o gado com o aboio, um canto lento e monótono, sem letra, que acalmava os animais."
+   },
+   {
+    "title": "O boi tranquilo",
+    "text": "Embalado por aquela cantoria repetitiva, o boi ficava sossegado, quase dormindo."
+   },
+   {
+    "title": "A lábia",
+    "text": "Conversa pra boi dormir é aquela falação comprida e vazia que serve para distrair e enganar."
+   }
+  ],
+  "today": "Dizemos que algo é conversa pra boi dormir quando não acreditamos numa desculpa.",
+  "examples": [
+   "Essa história de que o cachorro comeu o dever é conversa pra boi dormir.",
+   "Não me venha com conversa pra boi dormir."
+  ],
+  "quiz": {
+   "question": "Como se chama o canto dos vaqueiros?",
+   "choices": [
+    "Aboio",
+    "Toada",
+    "Repente"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-casa-da-mae-joana",
+  "expression": "Casa da mãe joana",
+  "meaning": "Lugar onde cada um faz o que quer, sem ordem.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XIV",
+  "hook": "Uma rainha de Nápoles e um decreto polêmico.",
+  "story": [
+   {
+    "title": "Joana de Nápoles",
+    "text": "Joana I foi rainha de Nápoles e condessa da Provença no século XIV. Em 1347 refugiou-se em Avinhão, então sede do papado."
+   },
+   {
+    "title": "O decreto",
+    "text": "Atribui-se a ela um regulamento sobre os bordéis da cidade, que deveriam ter uma porta por onde todos pudessem entrar."
+   },
+   {
+    "title": "Um documento contestado",
+    "text": "Os historiadores duvidam da autenticidade desse texto. Mas em Portugal o «paço da mãe Joana» virou sinônimo de bordel, e no Brasil, de lugar bagunçado."
+   }
+  ],
+  "today": "Dizemos que um lugar é a casa da mãe joana quando não há regras nem respeito.",
+  "examples": [
+   "Aqui não é a casa da mãe joana, tire os pés da mesa!",
+   "A reunião virou a casa da mãe joana."
+  ],
+  "quiz": {
+   "question": "Em que cidade Joana de Nápoles se refugiou?",
+   "choices": [
+    "Lisboa",
+    "Avinhão",
+    "Roma"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-dourar-a-pilula",
+  "expression": "Dourar a pílula",
+  "meaning": "Apresentar uma coisa desagradável de forma mais atraente.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Século XVII",
+  "hook": "Remédio amargo, embrulho dourado.",
+  "story": [
+   {
+    "title": "As boticas",
+    "text": "Os remédios das antigas boticas eram muitas vezes amargos e difíceis de engolir."
+   },
+   {
+    "title": "A pílula dourada",
+    "text": "Para disfarçar o gosto e valorizar o produto, os boticários recobriam as pílulas com açúcar ou com uma finíssima folha de ouro ou prata."
+   },
+   {
+    "title": "O disfarce",
+    "text": "Dourar a pílula é suavizar uma notícia ruim com belas palavras."
+   }
+  ],
+  "today": "Douramos a pílula quando enfeitamos uma má notícia para que seja mais fácil de aceitar.",
+  "examples": [
+   "O chefe tentou dourar a pílula, mas era uma demissão.",
+   "Não precisa dourar a pílula, pode falar a verdade."
+  ],
+  "quiz": {
+   "question": "Com o que se cobriam as pílulas?",
+   "choices": [
+    "Com açúcar ou folha de ouro",
+    "Com mel e canela",
+    "Com papel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-santo-de-casa-nao-faz-milagre",
+  "expression": "Santo de casa não faz milagre",
+  "meaning": "Ninguém é valorizado no próprio meio.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antiguidade",
+  "hook": "Nem Jesus foi bem recebido na sua terra.",
+  "story": [
+   {
+    "title": "Em Nazaré",
+    "text": "Segundo os Evangelhos, quando Jesus voltou a Nazaré e pregou na sinagoga, seus conterrâneos desconfiaram dele: não era só o filho do carpinteiro?"
+   },
+   {
+    "title": "O profeta",
+    "text": "Jesus respondeu: «Nenhum profeta é bem recebido na sua própria terra»."
+   },
+   {
+    "title": "O provérbio",
+    "text": "O povo transformou a frase em provérbio: quem está perto de nós raramente é reconhecido."
+   }
+  ],
+  "today": "Dizemos que santo de casa não faz milagre quando o talento de alguém só é reconhecido fora.",
+  "examples": [
+   "Ela fez sucesso no exterior; aqui, santo de casa não faz milagre.",
+   "Contrataram um consultor de fora: santo de casa não faz milagre."
+  ],
+  "quiz": {
+   "question": "Em que cidade Jesus foi mal recebido?",
+   "choices": [
+    "Jerusalém",
+    "Nazaré",
+    "Belém"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-ser-cafe-com-leite",
+  "expression": "Ser café com leite",
+  "meaning": "Participar de algo sem contar de verdade.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XX",
+  "hook": "Uma expressão de criança com nome de política.",
+  "story": [
+   {
+    "title": "As brincadeiras",
+    "text": "Nas brincadeiras de rua, a criança menor que entra no jogo sem poder ser pega ou eliminada é «café com leite»: participa, mas não conta."
+   },
+   {
+    "title": "A República Velha",
+    "text": "O nome lembra também a política do café com leite, na República Velha, quando São Paulo, do café, e Minas Gerais, do leite, se alternavam na Presidência."
+   },
+   {
+    "title": "Origem incerta",
+    "text": "Não se sabe ao certo qual dos dois usos veio primeiro nem como se ligam. Na língua de hoje, ser café com leite é não ser levado a sério."
+   }
+  ],
+  "today": "Alguém é café com leite quando está no grupo, mas sem peso nas decisões.",
+  "examples": [
+   "Meu irmão caçula era sempre café com leite no pega-pega.",
+   "Na reunião eu fui café com leite, ninguém me ouviu."
+  ],
+  "quiz": {
+   "question": "Quais estados alternavam no poder na política do café com leite?",
+   "choices": [
+    "São Paulo e Minas Gerais",
+    "Rio e Bahia",
+    "Pernambuco e Ceará"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-ser-pao-duro",
+  "expression": "Ser pão-duro",
+  "meaning": "Ser avarento, não gostar de gastar.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XX",
+  "hook": "Um mendigo que só queria pão velho.",
+  "story": [
+   {
+    "title": "A história do Rio",
+    "text": "Conta-se que no Rio de Janeiro, no começo do século XX, um homem pedia nas portas apenas pão duro, dizendo que qualquer coisa servia."
+   },
+   {
+    "title": "A fortuna escondida",
+    "text": "Quando morreu, descobriu-se que tinha uma bela fortuna guardada. Passou a vida comendo pão velho para não gastar."
+   },
+   {
+    "title": "Um avarento",
+    "text": "A história talvez seja lenda, mas o apelido ficou: pão-duro é quem economiza em tudo, até no que não deve."
+   }
+  ],
+  "today": "Chamamos de pão-duro quem evita gastar dinheiro a qualquer custo.",
+  "examples": [
+   "Ele é tão pão-duro que divide até a conta do cafezinho.",
+   "Não seja pão-duro, dá uma gorjeta."
+  ],
+  "quiz": {
+   "question": "O que o homem da história pedia?",
+   "choices": [
+    "Dinheiro",
+    "Pão duro",
+    "Roupas velhas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-meter-a-colher",
+  "expression": "Meter a colher",
+  "meaning": "Intrometer-se num assunto alheio.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "Cada panela tem seu cozinheiro.",
+  "story": [
+   {
+    "title": "A panela alheia",
+    "text": "Na cozinha, cada um cuida da sua panela. Meter a colher na comida dos outros é mexer no que não é seu."
+   },
+   {
+    "title": "O provérbio",
+    "text": "O ditado completo é famoso: «Em briga de marido e mulher, ninguém mete a colher»."
+   },
+   {
+    "title": "Hoje",
+    "text": "A expressão continua a designar o intrometido, embora hoje se diga também que, diante de violência doméstica, é preciso meter a colher."
+   }
+  ],
+  "today": "Metemos a colher quando damos palpite onde ninguém pediu.",
+  "examples": [
+   "Não mete a colher na discussão dos dois.",
+   "Ela adora meter a colher na vida dos vizinhos."
+  ],
+  "quiz": {
+   "question": "Qual é o provérbio completo mais famoso?",
+   "choices": [
+    "Em briga de marido e mulher, ninguém mete a colher",
+    "Quem tem colher não passa fome",
+    "Colher de pau não queima"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-pagar-mico",
+  "expression": "Pagar mico",
+  "meaning": "Passar vergonha, fazer papel ridículo.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "Ninguém quer ficar com o mico no final.",
+  "story": [
+   {
+    "title": "O jogo do mico",
+    "text": "No jogo de cartas infantil chamado mico, todas as cartas formam pares de animais, menos uma: o mico, que não tem par."
+   },
+   {
+    "title": "Quem perde",
+    "text": "Os jogadores vão tirando cartas uns dos outros. No fim, quem fica com o mico na mão perde e é alvo da gozação dos outros."
+   },
+   {
+    "title": "A vergonha",
+    "text": "Pagar mico passou a significar passar por uma situação ridícula."
+   }
+  ],
+  "today": "Pagamos mico quando fazemos algo constrangedor em público.",
+  "examples": [
+   "Paguei o maior mico ao cair na frente da turma.",
+   "Ele pagou mico cantando a música errada no karaokê."
+  ],
+  "quiz": {
+   "question": "No jogo do mico, quem perde?",
+   "choices": [
+    "Quem fica com a carta do mico",
+    "Quem tem mais pares",
+    "Quem joga primeiro"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-pendurar-as-chuteiras",
+  "expression": "Pendurar as chuteiras",
+  "meaning": "Aposentar-se.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "O fim da carreira de um jogador de futebol.",
+  "story": [
+   {
+    "title": "As chuteiras",
+    "text": "As chuteiras são os calçados com travas usados pelos jogadores de futebol."
+   },
+   {
+    "title": "O último jogo",
+    "text": "Quando um jogador encerra a carreira, simbolicamente pendura as chuteiras num prego: não vai mais calçá-las."
+   },
+   {
+    "title": "Para todos",
+    "text": "No país do futebol, a expressão passou a valer para qualquer aposentadoria."
+   }
+  ],
+  "today": "Penduramos as chuteiras quando deixamos uma profissão ou atividade.",
+  "examples": [
+   "Depois de quarenta anos de magistério, a professora pendurou as chuteiras.",
+   "Ainda não pretendo pendurar as chuteiras."
+  ],
+  "quiz": {
+   "question": "O que são chuteiras?",
+   "choices": [
+    "Calçados de futebol",
+    "Luvas de goleiro",
+    "Camisas de time"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-pisar-na-bola",
+  "expression": "Pisar na bola",
+  "meaning": "Errar, decepcionar alguém.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "Um tropeço em campo.",
+  "story": [
+   {
+    "title": "O lance",
+    "text": "No futebol, pisar na bola por descuido faz o jogador perder o equilíbrio, cair e entregar a jogada ao adversário."
+   },
+   {
+    "title": "A falha",
+    "text": "É um erro bobo, que todo mundo vê e que pode custar o jogo."
+   },
+   {
+    "title": "Fora de campo",
+    "text": "Pisar na bola passou a significar cometer uma falha, sobretudo com alguém que confiava em nós."
+   }
+  ],
+  "today": "Pisamos na bola quando decepcionamos alguém ou cometemos um erro.",
+  "examples": [
+   "Pisei na bola: esqueci o aniversário dela.",
+   "O governo pisou na bola com esse anúncio."
+  ],
+  "quiz": {
+   "question": "De que esporte vem a expressão?",
+   "choices": [
+    "Vôlei",
+    "Futebol",
+    "Basquete"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-presente-de-grego",
+  "expression": "Presente de grego",
+  "meaning": "Presente que traz prejuízo a quem o recebe.",
+  "level": 1,
+  "theme": "war",
+  "era": "Antiguidade",
+  "hook": "O presente mais traiçoeiro da história.",
+  "story": [
+   {
+    "title": "O cerco de Troia",
+    "text": "Depois de dez anos de cerco, os gregos fingiram partir e deixaram diante de Troia um enorme cavalo de madeira, como oferenda."
+   },
+   {
+    "title": "O cavalo",
+    "text": "Os troianos levaram o cavalo para dentro da cidade. À noite, os soldados escondidos na barriga saíram e abriram as portas ao exército grego."
+   },
+   {
+    "title": "Virgílio",
+    "text": "Na Eneida, o sacerdote Laocoonte avisa: «Temo os gregos, mesmo quando trazem presentes». Ninguém o ouviu."
+   }
+  ],
+  "today": "Um presente de grego parece bom, mas só traz problemas.",
+  "examples": [
+   "Aquele carro velho que ganhei foi um presente de grego.",
+   "Esse cargo é um presente de grego."
+  ],
+  "quiz": {
+   "question": "Onde estavam escondidos os soldados gregos?",
+   "choices": [
+    "Num navio",
+    "Dentro de um cavalo de madeira",
+    "Num túnel"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-agradar-a-gregos-e-troianos",
+  "expression": "Agradar a gregos e troianos",
+  "meaning": "Agradar a todos, mesmo aos que têm opiniões opostas.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antiguidade",
+  "hook": "Dois inimigos irreconciliáveis.",
+  "story": [
+   {
+    "title": "A guerra de Troia",
+    "text": "Na guerra de Troia, gregos e troianos lutaram durante dez anos. Eram os inimigos por excelência."
+   },
+   {
+    "title": "Os deuses divididos",
+    "text": "Até os deuses do Olimpo se dividiram entre os dois lados."
+   },
+   {
+    "title": "A missão impossível",
+    "text": "Agradar a gregos e troianos é conseguir contentar dois lados que nunca concordam."
+   }
+  ],
+  "today": "Agradamos a gregos e troianos quando conseguimos satisfazer todos os lados.",
+  "examples": [
+   "É impossível agradar a gregos e troianos nesse debate.",
+   "O cardápio da festa agradou a gregos e troianos."
+  ],
+  "quiz": {
+   "question": "Quanto tempo durou a guerra de Troia segundo a lenda?",
+   "choices": [
+    "Um ano",
+    "Dez anos",
+    "Cem anos"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-entrar-com-o-pe-direito",
+  "expression": "Entrar com o pé direito",
+  "meaning": "Começar algo com sorte.",
+  "level": 1,
+  "theme": "court",
+  "era": "Antiguidade",
+  "hook": "Os romanos tomavam cuidado com o pé esquerdo.",
+  "story": [
+   {
+    "title": "O lado ruim",
+    "text": "Para os romanos, o lado esquerdo, «sinister», era de mau agouro. Daí vem a palavra sinistro."
+   },
+   {
+    "title": "O escravo da porta",
+    "text": "No Satiricon de Petrônio, um escravo fica à porta da sala de jantar para lembrar aos convidados de entrar com o pé direito."
+   },
+   {
+    "title": "A sorte",
+    "text": "Entrar com o pé direito é começar bem, com boa sorte, um emprego, um ano ou uma casa nova."
+   }
+  ],
+  "today": "Entramos com o pé direito quando começamos algo da melhor maneira.",
+  "examples": [
+   "Começou o ano com o pé direito: foi promovido em janeiro.",
+   "Entre com o pé direito na casa nova!"
+  ],
+  "quiz": {
+   "question": "Que lado era de mau agouro para os romanos?",
+   "choices": [
+    "O direito",
+    "O esquerdo",
+    "Nenhum"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-fazer-boca-de-siri",
+  "expression": "Fazer boca de siri",
+  "meaning": "Guardar segredo, ficar calado.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Século XX",
+  "hook": "Um crustáceo que não abre a boca.",
+  "story": [
+   {
+    "title": "O siri",
+    "text": "O siri é um caranguejo comum nas praias e mangues brasileiros. Costuma ser apanhado e cozido inteiro."
+   },
+   {
+    "title": "Boca fechada",
+    "text": "Diz-se que, depois de cozido, o siri fica com a boca bem fechada. Outra versão lembra que ele foge e se esconde sem fazer barulho."
+   },
+   {
+    "title": "O segredo",
+    "text": "A origem exata não é clara, mas fazer boca de siri é ficar de bico calado."
+   }
+  ],
+  "today": "Fazemos boca de siri quando guardamos um segredo.",
+  "examples": [
+   "Ninguém pode saber da festa surpresa: boca de siri!",
+   "O jogador fez boca de siri sobre a transferência."
+  ],
+  "quiz": {
+   "question": "O que é um siri?",
+   "choices": [
+    "Um caranguejo",
+    "Um peixe",
+    "Um pássaro"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-embarcar-numa-canoa-furada",
+  "expression": "Embarcar numa canoa furada",
+  "meaning": "Entrar num negócio ou projeto que vai dar errado.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Século XX",
+  "hook": "Não é preciso ser pescador para saber o fim.",
+  "story": [
+   {
+    "title": "A canoa",
+    "text": "Nos rios brasileiros, a canoa é o meio de transporte de muita gente."
+   },
+   {
+    "title": "O furo",
+    "text": "Uma canoa furada vai enchendo de água devagar, até afundar com quem está dentro."
+   },
+   {
+    "title": "O mau negócio",
+    "text": "Embarcar numa canoa furada é aceitar participar de algo que já começa condenado."
+   }
+  ],
+  "today": "Embarcamos numa canoa furada quando nos envolvemos num projeto sem futuro.",
+  "examples": [
+   "Investir nessa empresa foi embarcar numa canoa furada.",
+   "Não embarque nessa canoa furada."
+  ],
+  "quiz": {
+   "question": "O que acontece com a canoa furada?",
+   "choices": [
+    "Afunda aos poucos",
+    "Navega mais rápido",
+    "Vira um barco"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-caiu-na-rede-e-peixe",
+  "expression": "Caiu na rede é peixe",
+  "meaning": "Aproveita-se tudo o que aparecer.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Século XIX",
+  "hook": "O pescador não escolhe o que a rede traz.",
+  "story": [
+   {
+    "title": "A pesca de rede",
+    "text": "Na pesca com rede de arrasto, não se escolhe o peixe: vem de tudo, grande e pequeno."
+   },
+   {
+    "title": "Tudo serve",
+    "text": "O pescador aproveita o que conseguir: o que caiu na rede é peixe."
+   },
+   {
+    "title": "A oportunidade",
+    "text": "O ditado se aplica a quem não dispensa nenhuma chance."
+   }
+  ],
+  "today": "Dizemos que caiu na rede é peixe quando aproveitamos qualquer oportunidade.",
+  "examples": [
+   "Ele aceita qualquer trabalho: caiu na rede é peixe.",
+   "Na liquidação, caiu na rede é peixe."
+  ],
+  "quiz": {
+   "question": "O que vem numa rede de arrasto?",
+   "choices": [
+    "Só peixes grandes",
+    "De tudo",
+    "Só camarões"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-engolir-sapo",
+  "expression": "Engolir sapo",
+  "meaning": "Aceitar calado algo desagradável.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XX",
+  "hook": "Uma refeição que ninguém deseja.",
+  "story": [
+   {
+    "title": "O sapo",
+    "text": "Poucas imagens são mais repugnantes do que engolir um sapo inteiro."
+   },
+   {
+    "title": "Sem reclamar",
+    "text": "Engolir sapo é aguentar uma ofensa ou uma situação injusta sem poder reagir, por necessidade ou por prudência."
+   },
+   {
+    "title": "No trabalho",
+    "text": "A expressão é muito usada no ambiente de trabalho, onde muita gente engole sapos para manter o emprego."
+   }
+  ],
+  "today": "Engolimos sapo quando aceitamos uma humilhação sem responder.",
+  "examples": [
+   "Tive que engolir sapo do cliente para não perder o contrato.",
+   "Cansei de engolir sapo nessa empresa."
+  ],
+  "quiz": {
+   "question": "O que significa engolir sapo?",
+   "choices": [
+    "Comer algo exótico",
+    "Aceitar calado uma situação desagradável",
+    "Pegar um resfriado"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-a-vaca-foi-pro-brejo",
+  "expression": "A vaca foi pro brejo",
+  "meaning": "Tudo deu errado.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "Quando a vaca vai para o brejo, é mau sinal.",
+  "story": [
+   {
+    "title": "A seca",
+    "text": "Em tempos de seca, as vacas procuram água onde ainda há umidade: nos brejos, os terrenos alagadiços."
+   },
+   {
+    "title": "O atoleiro",
+    "text": "Lá, muitas vezes atolam na lama e não conseguem sair, morrendo de fome e sede."
+   },
+   {
+    "title": "O fracasso",
+    "text": "Quando a vaca vai pro brejo, a situação está perdida."
+   }
+  ],
+  "today": "Dizemos que a vaca foi pro brejo quando um plano fracassa de vez.",
+  "examples": [
+   "Com a chuva, a festa ao ar livre: a vaca foi pro brejo.",
+   "Se o fornecedor falhar, a vaca vai pro brejo."
+  ],
+  "quiz": {
+   "question": "Por que as vacas iam para o brejo?",
+   "choices": [
+    "Para fugir do frio",
+    "À procura de água na seca",
+    "Para comer flores"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-elefante-branco",
+  "expression": "Elefante branco",
+  "meaning": "Coisa cara e inútil, difícil de manter.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Século XIX",
+  "hook": "Um presente real que arruinava quem o recebia.",
+  "story": [
+   {
+    "title": "O animal sagrado",
+    "text": "No antigo reino do Sião, atual Tailândia, os elefantes brancos eram sagrados e pertenciam ao rei."
+   },
+   {
+    "title": "O presente envenenado",
+    "text": "Conta-se que o rei dava um desses elefantes a um cortesão que queria arruinar: o animal não podia trabalhar e custava uma fortuna para manter."
+   },
+   {
+    "title": "Obras públicas",
+    "text": "A história talvez seja exagerada, mas o elefante branco virou símbolo de obras caras e sem utilidade."
+   }
+  ],
+  "today": "Chamamos de elefante branco uma construção cara que não serve para quase nada.",
+  "examples": [
+   "Aquele estádio virou um elefante branco depois da Copa.",
+   "A casa enorme virou um elefante branco para a família."
+  ],
+  "quiz": {
+   "question": "De que reino vem a história do elefante branco?",
+   "choices": [
+    "Do Sião",
+    "Do Egito",
+    "Da Índia portuguesa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-lagrimas-de-crocodilo",
+  "expression": "Lágrimas de crocodilo",
+  "meaning": "Choro fingido.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Idade Média",
+  "hook": "Um animal que chora enquanto come?",
+  "story": [
+   {
+    "title": "A crença medieval",
+    "text": "Na Idade Média, acreditava-se que o crocodilo chorava enquanto devorava suas vítimas."
+   },
+   {
+    "title": "Os viajantes",
+    "text": "O relato aparece em livros de viagem, como o de Jean de Mandeville, no século XIV."
+   },
+   {
+    "title": "A ciência",
+    "text": "Os crocodilos de fato lacrimejam quando comem, por razões físicas, sem nenhuma tristeza. As lágrimas de crocodilo viraram símbolo de hipocrisia."
+   }
+  ],
+  "today": "Choramos lágrimas de crocodilo quando fingimos uma tristeza que não sentimos.",
+  "examples": [
+   "Ele chorou lágrimas de crocodilo no velório do tio rico.",
+   "Não acredito nessas lágrimas de crocodilo."
+  ],
+  "quiz": {
+   "question": "O que se acreditava sobre o crocodilo?",
+   "choices": [
+    "Que chorava ao devorar suas vítimas",
+    "Que falava",
+    "Que voava"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-salvo-pelo-gongo",
+  "expression": "Salvo pelo gongo",
+  "meaning": "Livrar-se de um aperto no último instante.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XIX",
+  "hook": "O som que salva o boxeador.",
+  "story": [
+   {
+    "title": "O ringue",
+    "text": "No boxe, o lutador derrubado tem alguns segundos para se levantar enquanto o juiz conta."
+   },
+   {
+    "title": "O gongo",
+    "text": "Se o gongo soa para encerrar o assalto antes do fim da contagem, ele é salvo e pode descansar até o próximo."
+   },
+   {
+    "title": "Um mito",
+    "text": "Uma história popular fala de caixões com sinos para quem fosse enterrado vivo. É lenda: a expressão vem do boxe."
+   }
+  ],
+  "today": "Somos salvos pelo gongo quando algo nos livra de uma situação difícil bem na hora.",
+  "examples": [
+   "O professor ia me chamar, mas fui salvo pelo gongo: tocou o sinal.",
+   "Salvo pelo gongo! A visita chegou antes da pergunta."
+  ],
+  "quiz": {
+   "question": "De onde vem realmente a expressão?",
+   "choices": [
+    "Do boxe",
+    "Dos cemitérios",
+    "Das igrejas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-por-a-mao-no-fogo",
+  "expression": "Pôr a mão no fogo",
+  "meaning": "Garantir a honestidade de alguém.",
+  "level": 2,
+  "theme": "court",
+  "era": "Idade Média",
+  "hook": "Um julgamento em que Deus dava a sentença.",
+  "story": [
+   {
+    "title": "Os ordálios",
+    "text": "Na Idade Média, alguns acusados passavam pelo juízo de Deus, ou ordálio: acreditava-se que Deus protegeria o inocente."
+   },
+   {
+    "title": "A prova do fogo",
+    "text": "Numa dessas provas, o acusado segurava um ferro em brasa ou punha a mão no fogo. Se a queimadura cicatrizasse bem, era declarado inocente."
+   },
+   {
+    "title": "A confiança",
+    "text": "Pôr a mão no fogo por alguém é ter tanta certeza da sua honestidade que se aceitaria passar pela prova."
+   }
+  ],
+  "today": "Pomos a mão no fogo por alguém quando garantimos sua honestidade.",
+  "examples": [
+   "Ponho a mão no fogo pela minha irmã.",
+   "Por esse político eu não ponho a mão no fogo."
+  ],
+  "quiz": {
+   "question": "O que era um ordálio?",
+   "choices": [
+    "Um juízo de Deus",
+    "Um torneio",
+    "Uma festa religiosa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-por-as-barbas-de-molho",
+  "expression": "Pôr as barbas de molho",
+  "meaning": "Ficar precavido diante de um perigo.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XVI",
+  "hook": "Quando a barba do vizinho pega fogo.",
+  "story": [
+   {
+    "title": "O provérbio inteiro",
+    "text": "O ditado completo diz: «Quando vires as barbas do teu vizinho arder, põe as tuas de molho»."
+   },
+   {
+    "title": "A barba",
+    "text": "Antigamente, a barba era símbolo de honra e dignidade. Perder a barba era uma humilhação."
+   },
+   {
+    "title": "A prudência",
+    "text": "Se o vizinho está em apuros, convém se proteger antes que aconteça o mesmo conosco."
+   }
+  ],
+  "today": "Pomos as barbas de molho quando nos precavemos ao ver alguém próximo em dificuldade.",
+  "examples": [
+   "Com as demissões no setor, é bom pôr as barbas de molho.",
+   "O time pôs as barbas de molho depois da derrota do rival."
+  ],
+  "quiz": {
+   "question": "O que fazer quando a barba do vizinho arde?",
+   "choices": [
+    "Rir",
+    "Pôr a sua de molho",
+    "Raspar a barba"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-voltar-a-vaca-fria",
+  "expression": "Voltar à vaca fria",
+  "meaning": "Retomar o assunto principal.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Século XVII",
+  "hook": "Um prato frio que abria as refeições.",
+  "story": [
+   {
+    "title": "A entrada",
+    "text": "Segundo uma explicação tradicional, nas refeições portuguesas de outrora servia-se carne de vaca fria como entrada."
+   },
+   {
+    "title": "O retorno",
+    "text": "Depois de outros pratos e muita conversa, voltar à vaca fria era retornar ao começo."
+   },
+   {
+    "title": "Origem discutida",
+    "text": "Há quem relacione a expressão ao francês «revenons à nos moutons». A origem exata é incerta, mas o sentido é claro: voltar ao que interessa."
+   }
+  ],
+  "today": "Voltamos à vaca fria quando retomamos o tema depois de uma digressão.",
+  "examples": [
+   "Bom, chega de fofoca: voltemos à vaca fria.",
+   "Depois do intervalo, voltamos à vaca fria."
+  ],
+  "quiz": {
+   "question": "Segundo a explicação tradicional, o que era a vaca fria?",
+   "choices": [
+    "Uma entrada de carne fria",
+    "Uma sobremesa",
+    "Uma bebida"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-andar-na-linha",
+  "expression": "Andar na linha",
+  "meaning": "Comportar-se direito.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Século XIX",
+  "hook": "Um trem não sai dos trilhos.",
+  "story": [
+   {
+    "title": "A ferrovia",
+    "text": "No século XIX, as ferrovias chegaram ao Brasil. O trem só funciona se andar exatamente sobre os trilhos."
+   },
+   {
+    "title": "Descarrilar",
+    "text": "Quando sai da linha, acontece o desastre."
+   },
+   {
+    "title": "A disciplina",
+    "text": "Andar na linha é seguir as regras e se comportar bem."
+   }
+  ],
+  "today": "Andamos na linha quando respeitamos as regras.",
+  "examples": [
+   "Depois da advertência, ele passou a andar na linha.",
+   "Se não andar na linha, fica de castigo."
+  ],
+  "quiz": {
+   "question": "O que acontece com o trem que sai da linha?",
+   "choices": [
+    "Descarrila",
+    "Acelera",
+    "Vira ônibus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-acabar-em-samba",
+  "expression": "Acabar em samba",
+  "meaning": "Terminar em festa, sem consequências sérias.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "No Brasil, tudo pode virar samba.",
+  "story": [
+   {
+    "title": "O samba",
+    "text": "O samba, nascido no Rio de Janeiro no começo do século XX, virou símbolo da alegria brasileira."
+   },
+   {
+    "title": "A festa",
+    "text": "Qualquer reunião, até um velório, pode terminar em roda de samba."
+   },
+   {
+    "title": "A crítica",
+    "text": "Dizer que algo acabou em samba é dizer que terminou em festa quando devia ter consequência. Lembra o primo «acabar em pizza»."
+   }
+  ],
+  "today": "Algo acaba em samba quando termina em festa, sem seriedade.",
+  "examples": [
+   "A reunião de condomínio acabou em samba.",
+   "Era para ser uma discussão séria, mas acabou em samba."
+  ],
+  "quiz": {
+   "question": "Onde nasceu o samba?",
+   "choices": [
+    "No Rio de Janeiro",
+    "Em Lisboa",
+    "Em Buenos Aires"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-sem-papas-na-lingua",
+  "expression": "Sem papas na língua",
+  "meaning": "Falar com franqueza, sem rodeios.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XVII",
+  "hook": "Quem tem papas na boca fala enrolado.",
+  "story": [
+   {
+    "title": "As papas",
+    "text": "Papas são mingaus, papinhas de farinha. Com a boca cheia de papa, ninguém fala direito."
+   },
+   {
+    "title": "A fala clara",
+    "text": "Quem não tem papas na língua fala alto e claro, sem nada que atrapalhe."
+   },
+   {
+    "title": "A franqueza",
+    "text": "A expressão descreve quem diz o que pensa, sem medo e sem rodeios."
+   }
+  ],
+  "today": "Falamos sem papas na língua quando dizemos tudo com franqueza.",
+  "examples": [
+   "A avó fala sem papas na língua.",
+   "O jornalista criticou o governo sem papas na língua."
+  ],
+  "quiz": {
+   "question": "O que são papas?",
+   "choices": [
+    "Mingaus",
+    "Padres",
+    "Dentes"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-lavar-a-egua",
+  "expression": "Lavar a égua",
+  "meaning": "Ganhar muito, sair-se muito bem.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "Uma comemoração no hipódromo.",
+  "story": [
+   {
+    "title": "As corridas",
+    "text": "Nos hipódromos, um cavalo azarão que vence pode render uma fortuna a quem apostou nele."
+   },
+   {
+    "title": "A comemoração",
+    "text": "Segundo a explicação mais repetida, o dono da égua vencedora a lavava com champanhe para festejar."
+   },
+   {
+    "title": "Uma explicação popular",
+    "text": "Não há registro seguro dessa origem. Mas lavar a égua ficou como sinônimo de se dar muito bem."
+   }
+  ],
+  "today": "Lavamos a égua quando aproveitamos muito ou ganhamos muito.",
+  "examples": [
+   "Na promoção da loja, lavei a égua.",
+   "O time lavou a égua: ganhou de seis a zero."
+  ],
+  "quiz": {
+   "question": "Segundo a explicação popular, com o que se lavava a égua?",
+   "choices": [
+    "Champanhe",
+    "Leite",
+    "Água benta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-lavar-roupa-suja",
+  "expression": "Lavar roupa suja",
+  "meaning": "Discutir em público problemas íntimos.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Século XIX",
+  "hook": "Há coisas que se lavam em casa.",
+  "story": [
+   {
+    "title": "O provérbio",
+    "text": "Diz o ditado: «Roupa suja se lava em casa»."
+   },
+   {
+    "title": "A intimidade",
+    "text": "Assim como ninguém lava sua roupa íntima na praça, problemas de família não deveriam ser expostos aos outros."
+   },
+   {
+    "title": "A briga",
+    "text": "Lavar roupa suja em público é discutir assuntos íntimos na frente de todos."
+   }
+  ],
+  "today": "Lavamos roupa suja quando discutimos questões pessoais diante dos outros.",
+  "examples": [
+   "Os dois lavaram roupa suja no meio da festa.",
+   "Vamos conversar em casa, não quero lavar roupa suja aqui."
+  ],
+  "quiz": {
+   "question": "Onde, segundo o ditado, se lava a roupa suja?",
+   "choices": [
+    "No rio",
+    "Em casa",
+    "Na lavanderia"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-por-o-carro-na-frente-dos-bois",
+  "expression": "Pôr o carro na frente dos bois",
+  "meaning": "Fazer as coisas na ordem errada.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Idade Média",
+  "hook": "Um carro de boi não anda empurrado.",
+  "story": [
+   {
+    "title": "O carro de boi",
+    "text": "No interior do Brasil, o carro de boi foi por séculos o grande meio de transporte. Os bois vão na frente e puxam."
+   },
+   {
+    "title": "O absurdo",
+    "text": "Com o carro na frente, os bois não conseguem empurrá-lo e nada sai do lugar."
+   },
+   {
+    "title": "A pressa",
+    "text": "Pôr o carro na frente dos bois é pular etapas e começar pelo fim."
+   }
+  ],
+  "today": "Pomos o carro na frente dos bois quando nos apressamos e invertemos a ordem.",
+  "examples": [
+   "Escolher o vestido antes de marcar o casamento é pôr o carro na frente dos bois.",
+   "Calma, não ponha o carro na frente dos bois."
+  ],
+  "quiz": {
+   "question": "Quem puxa o carro de boi?",
+   "choices": [
+    "Os cavalos",
+    "Os bois",
+    "As pessoas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-matar-dois-coelhos-com-uma-cajadada-so",
+  "expression": "Matar dois coelhos com uma cajadada só",
+  "meaning": "Resolver duas coisas de uma vez.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XVII",
+  "hook": "Um caçador de sorte.",
+  "story": [
+   {
+    "title": "A caça",
+    "text": "Antigamente, caçava-se coelho até com um cajado, um bastão de pastor."
+   },
+   {
+    "title": "A proeza",
+    "text": "Acertar dois coelhos com um só golpe seria uma sorte rara, dupla vantagem com um único esforço."
+   },
+   {
+    "title": "A eficiência",
+    "text": "A expressão celebra quem consegue atingir dois objetivos com uma só ação."
+   }
+  ],
+  "today": "Matamos dois coelhos com uma cajadada só quando resolvemos duas questões de uma vez.",
+  "examples": [
+   "Fui ao banco e passei no mercado: matei dois coelhos com uma cajadada só.",
+   "Viajar a trabalho e visitar a família é matar dois coelhos com uma cajadada só."
+  ],
+  "quiz": {
+   "question": "O que é um cajado?",
+   "choices": [
+    "Um bastão",
+    "Uma armadilha",
+    "Uma rede"
+   ],
+   "answer": 0
+  }
  }
 ]

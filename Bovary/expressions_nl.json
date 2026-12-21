@@ -886,5 +886,1337 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "nl-aan-de-bak-komen",
+  "expression": "Aan de bak komen",
+  "meaning": "Werk krijgen, aan de beurt komen.",
+  "level": 2,
+  "theme": "sea",
+  "era": "19e eeuw",
+  "hook": "De bak waaruit de bemanning at.",
+  "story": [
+   {
+    "title": "De bak",
+    "text": "Aan boord van schepen at de bemanning in groepjes uit een gezamenlijke etensbak."
+   },
+   {
+    "title": "Erbij horen",
+    "text": "Wie aan de bak kwam, hoorde bij de bemanning en kreeg zijn deel."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie aan de bak komt, krijgt werk of een kans om mee te doen."
+   }
+  ],
+  "today": "Je komt aan de bak als je eindelijk werk of een kans krijgt.",
+  "examples": [
+   "Na zijn studie kwam hij snel aan de bak.",
+   "De invaller kwam pas in de laatste minuut aan de bak."
+  ],
+  "quiz": {
+   "question": "Wat was de bak aan boord?",
+   "choices": [
+    "Een gezamenlijke etensbak",
+    "Een reddingsboot",
+    "Een kist met geld"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-door-de-mand-vallen",
+  "expression": "Door de mand vallen",
+  "meaning": "Ontmaskerd worden.",
+  "level": 2,
+  "theme": "court",
+  "era": "Middeleeuwen",
+  "hook": "Een mand die een minnaar ophijst.",
+  "story": [
+   {
+    "title": "De mand",
+    "text": "Volgens een oud verhaal werd een ongewenste minnaar in een mand naar het raam van zijn geliefde gehesen."
+   },
+   {
+    "title": "De bodem",
+    "text": "Wilde ze niets van hem weten, dan was de bodem van de mand zo gemaakt dat hij er onderweg doorheen viel, voor het oog van iedereen."
+   },
+   {
+    "title": "Herkomst",
+    "text": "Het verhaal is een verklaring, geen bewijs. Wie door de mand valt, wordt betrapt op een leugen."
+   }
+  ],
+  "today": "Je valt door de mand als blijkt dat je hebt gelogen.",
+  "examples": [
+   "De oplichter viel door de mand toen zijn diploma nep bleek.",
+   "Met dat verhaal ga je door de mand vallen."
+  ],
+  "quiz": {
+   "question": "Waarin werd de minnaar opgehesen?",
+   "choices": [
+    "In een mand",
+    "In een ton",
+    "In een kooi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-een-hart-onder-de-riem-steken",
+  "expression": "Iemand een hart onder de riem steken",
+  "meaning": "Iemand moed inspreken.",
+  "level": 2,
+  "theme": "war",
+  "era": "17e eeuw",
+  "hook": "De riem van een soldaat.",
+  "story": [
+   {
+    "title": "De riem",
+    "text": "Een riem is een gordel. Daaronder zit de borst, met het hart."
+   },
+   {
+    "title": "De moed",
+    "text": "Het hart gold als zetel van de moed. Iemand een hart onder de riem steken is hem nieuwe moed geven."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Je steekt iemand een hart onder de riem als je hem bemoedigt."
+   }
+  ],
+  "today": "Je steekt iemand een hart onder de riem als je hem moed inspreekt.",
+  "examples": [
+   "De fans staken de spelers een hart onder de riem.",
+   "Zijn kaartje stak me een hart onder de riem."
+  ],
+  "quiz": {
+   "question": "Wat gold als zetel van de moed?",
+   "choices": [
+    "Het hart",
+    "Het hoofd",
+    "De maag"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iets-onder-de-knie-hebben",
+  "expression": "Iets onder de knie hebben",
+  "meaning": "Iets beheersen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "17e eeuw",
+  "hook": "Een paard of een tegenstander bedwingen.",
+  "story": [
+   {
+    "title": "De ruiter",
+    "text": "Een ruiter houdt zijn paard onder controle met zijn knieën."
+   },
+   {
+    "title": "Het worstelen",
+    "text": "Een andere uitleg: wie een tegenstander onder de knie heeft, heeft hem overwonnen."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Iets onder de knie hebben betekent het goed kunnen."
+   }
+  ],
+  "today": "Je hebt iets onder de knie als je het goed beheerst.",
+  "examples": [
+   "Na een maand had ze de gitaar onder de knie.",
+   "Ik heb dat nieuwe programma nog niet onder de knie."
+  ],
+  "quiz": {
+   "question": "Waarmee houdt een ruiter zijn paard onder controle?",
+   "choices": [
+    "Met zijn knieën",
+    "Met zijn hoed",
+    "Met een fluitje"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-met-de-handen-in-het-haar-zitten",
+  "expression": "Met de handen in het haar zitten",
+  "meaning": "Radeloos zijn.",
+  "level": 1,
+  "theme": "church",
+  "era": "17e eeuw",
+  "hook": "Het gebaar van de wanhoop.",
+  "story": [
+   {
+    "title": "Het gebaar",
+    "text": "Wie wanhopig is, slaat de handen in het haar."
+   },
+   {
+    "title": "De schilderkunst",
+    "text": "Op oude schilderijen zie je rouwende figuren met de handen aan het hoofd."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie met de handen in het haar zit, weet niet meer wat te doen."
+   }
+  ],
+  "today": "Je zit met de handen in het haar als je geen oplossing meer ziet.",
+  "examples": [
+   "Na de overstroming zaten de boeren met de handen in het haar.",
+   "Ik zit met de handen in het haar over mijn belastingaangifte."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Radeloos zijn",
+    "Naar de kapper gaan",
+    "Bidden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-een-loer-draaien",
+  "expression": "Iemand een loer draaien",
+  "meaning": "Iemand bedriegen.",
+  "level": 2,
+  "theme": "trade",
+  "era": "17e eeuw",
+  "hook": "Een oud woord voor een streek.",
+  "story": [
+   {
+    "title": "De loer",
+    "text": "Een loer was vroeger een streek, een list."
+   },
+   {
+    "title": "Draaien",
+    "text": "Een loer draaien betekent: een gemene streek uithalen."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie je een loer draait, bedriegt je. De precieze herkomst van het woord loer is onzeker."
+   }
+  ],
+  "today": "Iemand draait je een loer als hij je oplicht.",
+  "examples": [
+   "De verkoper heeft me een loer gedraaid.",
+   "Pas op dat ze je geen loer draaien."
+  ],
+  "quiz": {
+   "question": "Wat betekende loer vroeger?",
+   "choices": [
+    "Een streek",
+    "Een hond",
+    "Een munt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-over-de-schreef-gaan",
+  "expression": "Over de schreef gaan",
+  "meaning": "Te ver gaan.",
+  "level": 1,
+  "theme": "stage",
+  "era": "17e eeuw",
+  "hook": "Een streep die je niet mag overschrijden.",
+  "story": [
+   {
+    "title": "De schreef",
+    "text": "Een schreef is een streep."
+   },
+   {
+    "title": "Het spel",
+    "text": "Bij spelletjes zoals knikkeren of kegelen mocht je niet over de getrokken streep stappen."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie over de schreef gaat, overschrijdt de grenzen van het fatsoen."
+   }
+  ],
+  "today": "Je gaat over de schreef als je iets doet wat niet hoort.",
+  "examples": [
+   "Met die opmerking ging hij echt over de schreef.",
+   "Als je over de schreef gaat, word je geschorst."
+  ],
+  "quiz": {
+   "question": "Wat is een schreef?",
+   "choices": [
+    "Een streep",
+    "Een schip",
+    "Een schrijver"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-uit-de-school-klappen",
+  "expression": "Uit de school klappen",
+  "meaning": "Geheimen verraden.",
+  "level": 2,
+  "theme": "trade",
+  "era": "16e eeuw",
+  "hook": "De school van de gilde.",
+  "story": [
+   {
+    "title": "De school",
+    "text": "School betekende vroeger ook een gezelschap of gilde, met eigen geheimen."
+   },
+   {
+    "title": "Het klappen",
+    "text": "Klappen is een oud woord voor praten, babbelen."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie uit de school klapt, vertelt geheimen aan buitenstaanders."
+   }
+  ],
+  "today": "Je klapt uit de school als je interne geheimen doorvertelt.",
+  "examples": [
+   "Een oud-medewerker klapte uit de school over het bedrijf.",
+   "Ik zal niet uit de school klappen."
+  ],
+  "quiz": {
+   "question": "Wat betekent klappen hier?",
+   "choices": [
+    "Praten",
+    "Applaudisseren",
+    "Slaan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-kat-in-de-zak-kopen",
+  "expression": "Een kat in de zak kopen",
+  "meaning": "Iets slechts kopen zonder het te bekijken.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Middeleeuwen",
+  "hook": "Een kat in plaats van een big.",
+  "story": [
+   {
+    "title": "De markt",
+    "text": "Op de middeleeuwse markt werden biggen soms in een dichtgebonden zak verkocht."
+   },
+   {
+    "title": "Het bedrog",
+    "text": "Een oneerlijke verkoper stopte er een kat in. De koper ontdekte het pas thuis."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie een kat in de zak koopt, is bij een aankoop bedrogen."
+   }
+  ],
+  "today": "Je koopt een kat in de zak als iets tegenvalt na de aankoop.",
+  "examples": [
+   "Die tweedehandsauto was een kat in de zak.",
+   "Controleer alles, anders koop je een kat in de zak."
+  ],
+  "quiz": {
+   "question": "Wat werd normaal in de zak verkocht?",
+   "choices": [
+    "Een big",
+    "Een kip",
+    "Een konijn"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-kat-uit-de-boom-kijken",
+  "expression": "De kat uit de boom kijken",
+  "meaning": "Afwachten hoe iets afloopt.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Middeleeuwen",
+  "hook": "Een kat bovenin een boom, honden eronder.",
+  "story": [
+   {
+    "title": "De kat",
+    "text": "Een kat die door honden wordt achternagezeten, vlucht de boom in en wacht af."
+   },
+   {
+    "title": "Het kattenknuppelen",
+    "text": "Een andere uitleg verwijst naar het wrede volksvermaak kattenknuppelen: een kat in een ton werd met stokken bekogeld. Voorzichtige deelnemers bleven op afstand."
+   },
+   {
+    "title": "Vandaag",
+    "text": "De herkomst is onzeker. Wie de kat uit de boom kijkt, wacht eerst af."
+   }
+  ],
+  "today": "Je kijkt de kat uit de boom als je afwacht voor je iets doet.",
+  "examples": [
+   "Ik kijk de kat even uit de boom voor ik investeer.",
+   "De nieuwe collega keek eerst de kat uit de boom."
+  ],
+  "quiz": {
+   "question": "Wat doet de kat in de boom?",
+   "choices": [
+    "Afwachten",
+    "Eten",
+    "Slapen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-roet-in-het-eten-gooien",
+  "expression": "Roet in het eten gooien",
+  "meaning": "Iets bederven.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "17e eeuw",
+  "hook": "Roet uit de schoorsteen.",
+  "story": [
+   {
+    "title": "De haard",
+    "text": "Vroeger werd gekookt boven een open vuur, onder een schoorsteen vol roet."
+   },
+   {
+    "title": "Het ongeluk",
+    "text": "Viel er roet in de pot, dan was het eten bedorven."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie roet in het eten gooit, verpest bewust andermans plannen."
+   }
+  ],
+  "today": "Je gooit roet in het eten als je iemands plannen dwarsboomt.",
+  "examples": [
+   "De regen gooide roet in het eten.",
+   "Hij wilde roet in het eten gooien."
+  ],
+  "quiz": {
+   "question": "Waar kwam het roet vandaan?",
+   "choices": [
+    "Uit de schoorsteen",
+    "Uit de kelder",
+    "Van de markt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-er-met-de-pet-naar-gooien",
+  "expression": "Er met de pet naar gooien",
+  "meaning": "Iets slordig, zonder inzet doen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "20e eeuw",
+  "hook": "Een pet gooien in plaats van zorgvuldig werken.",
+  "story": [
+   {
+    "title": "De pet",
+    "text": "De pet was het hoofddeksel van de arbeider."
+   },
+   {
+    "title": "Het gooien",
+    "text": "Wie met zijn pet naar iets gooit, mikt niet zorgvuldig, maar doet maar wat."
+   },
+   {
+    "title": "Herkomst",
+    "text": "De precieze herkomst is onduidelijk. Wie er met de pet naar gooit, doet zijn werk met de Franse slag."
+   }
+  ],
+  "today": "Je gooit er met de pet naar als je slordig werkt.",
+  "examples": [
+   "De aannemer heeft er met de pet naar gegooid.",
+   "Bij dat examen heeft hij er met de pet naar gegooid."
+  ],
+  "quiz": {
+   "question": "Wat is de pet in de uitdrukking?",
+   "choices": [
+    "Een hoofddeksel",
+    "Een dier",
+    "Een vat"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-met-de-franse-slag",
+  "expression": "Met de Franse slag",
+  "meaning": "Slordig, haastig.",
+  "level": 2,
+  "theme": "war",
+  "era": "17e eeuw",
+  "hook": "Het Franse leger had een slechte naam.",
+  "story": [
+   {
+    "title": "De Franse soldaten",
+    "text": "In de 17e eeuw trokken Franse legers herhaaldelijk door de Nederlanden."
+   },
+   {
+    "title": "De haast",
+    "text": "Ze hadden de naam snel en slordig te werk te gaan. Het Rampjaar 1672 maakte de Fransen nog minder geliefd."
+   },
+   {
+    "title": "Vandaag",
+    "text": "De precieze herkomst is onzeker. Iets met de Franse slag doen, is iets haastig afraffelen."
+   }
+  ],
+  "today": "Je doet iets met de Franse slag als je het slordig afwerkt.",
+  "examples": [
+   "Hij heeft zijn huiswerk met de Franse slag gemaakt.",
+   "Dat schilderwerk is met de Franse slag gedaan."
+  ],
+  "quiz": {
+   "question": "In welk jaar vielen de Fransen de Republiek binnen?",
+   "choices": [
+    "1672",
+    "1588",
+    "1815"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-kogel-is-door-de-kerk",
+  "expression": "De kogel is door de kerk",
+  "meaning": "De beslissing is genomen.",
+  "level": 2,
+  "theme": "war",
+  "era": "Onbekend",
+  "hook": "Een kogel door de kerkmuur.",
+  "story": [
+   {
+    "title": "De kerk",
+    "text": "Een veelgehoorde verklaring: als een kogel tijdens een beleg door de kerk ging, was de strijd begonnen en was er geen weg terug."
+   },
+   {
+    "title": "Het geweer",
+    "text": "Een andere verwijst naar de schutterij, die op een doel naast de kerk schoot."
+   },
+   {
+    "title": "Herkomst onzeker",
+    "text": "Geen van de verklaringen is bewezen. De kogel is door de kerk: er is besloten."
+   }
+  ],
+  "today": "De kogel is door de kerk als er definitief is besloten.",
+  "examples": [
+   "De kogel is door de kerk: we gaan verhuizen.",
+   "Na lang overleg is de kogel door de kerk."
+  ],
+  "quiz": {
+   "question": "Hoe zeker is de herkomst?",
+   "choices": [
+    "Onzeker",
+    "Volledig bewezen",
+    "Uit de Bijbel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-voor-het-blok-zetten",
+  "expression": "Iemand voor het blok zetten",
+  "meaning": "Iemand tot een keuze dwingen.",
+  "level": 2,
+  "theme": "court",
+  "era": "Middeleeuwen",
+  "hook": "Het hakblok van de beul.",
+  "story": [
+   {
+    "title": "Het blok",
+    "text": "Bij een onthoofding moest de veroordeelde zijn hoofd op het hakblok leggen."
+   },
+   {
+    "title": "Geen uitweg",
+    "text": "Voor het blok staan betekende: geen uitweg meer."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie je voor het blok zet, dwingt je tot een onmiddellijke beslissing."
+   }
+  ],
+  "today": "Je zet iemand voor het blok als je hem dwingt te kiezen.",
+  "examples": [
+   "Ze zette hem voor het blok: zij of zijn werk.",
+   "De vakbond zet de directie voor het blok."
+  ],
+  "quiz": {
+   "question": "Wat is het blok?",
+   "choices": [
+    "Het hakblok van de beul",
+    "Een stuk speelgoed",
+    "Een gebouw"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-op-zijn-sloffen",
+  "expression": "Op zijn sloffen",
+  "meaning": "Op zijn gemak, zonder moeite.",
+  "level": 1,
+  "theme": "farm",
+  "era": "19e eeuw",
+  "hook": "Sloffen zijn pantoffels.",
+  "story": [
+   {
+    "title": "De sloffen",
+    "text": "Sloffen zijn makkelijke pantoffels die je thuis draagt."
+   },
+   {
+    "title": "Het gemak",
+    "text": "Wie op zijn sloffen loopt, haast zich niet."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Iets op je sloffen doen is het zonder inspanning doen."
+   }
+  ],
+  "today": "Je doet iets op je sloffen als het je makkelijk afgaat.",
+  "examples": [
+   "Ajax won op zijn sloffen.",
+   "Dat examen haal je op je sloffen."
+  ],
+  "quiz": {
+   "question": "Wat zijn sloffen?",
+   "choices": [
+    "Pantoffels",
+    "Schaatsen",
+    "Laarzen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-met-de-noorderzon-vertrekken",
+  "expression": "Met de noorderzon vertrekken",
+  "meaning": "Stilletjes verdwijnen, vaak met schulden.",
+  "level": 3,
+  "theme": "sea",
+  "era": "17e eeuw",
+  "hook": "Een zon die in het noorden niet schijnt.",
+  "story": [
+   {
+    "title": "De zon",
+    "text": "De zon staat nooit in het noorden. Met de noorderzon vertrekken is dus vertrekken in het donker, 's nachts."
+   },
+   {
+    "title": "De schuldenaar",
+    "text": "Wie zijn schulden niet kon betalen, vertrok 's nachts, zonder iemand te groeten."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie met de noorderzon vertrekt, verdwijnt plotseling. Sommigen menen dat het noorderlicht bedoeld is; dat is onzeker."
+   }
+  ],
+  "today": "Je vertrekt met de noorderzon als je stiekem verdwijnt.",
+  "examples": [
+   "De huurder is met de noorderzon vertrokken.",
+   "De penningmeester vertrok met de noorderzon met de kas."
+  ],
+  "quiz": {
+   "question": "Waarom bestaat de noorderzon niet?",
+   "choices": [
+    "De zon staat nooit in het noorden",
+    "Het is altijd bewolkt",
+    "Het noorden heeft geen dag"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iets-aan-de-grote-klok-hangen",
+  "expression": "Iets aan de grote klok hangen",
+  "meaning": "Iets overal rondvertellen.",
+  "level": 2,
+  "theme": "church",
+  "era": "Middeleeuwen",
+  "hook": "De klok van de kerk of het stadhuis.",
+  "story": [
+   {
+    "title": "De klok",
+    "text": "Belangrijk nieuws werd vroeger aangekondigd door de kerk- of stadsklok te luiden."
+   },
+   {
+    "title": "Het publiek",
+    "text": "Iedereen hoorde dan dat er iets te melden was."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie iets aan de grote klok hangt, maakt een privézaak openbaar."
+   }
+  ],
+  "today": "Je hangt iets aan de grote klok als je het overal rondbazuint.",
+  "examples": [
+   "Hang het niet aan de grote klok.",
+   "Hij hing zijn promotie meteen aan de grote klok."
+  ],
+  "quiz": {
+   "question": "Waarmee werd nieuws aangekondigd?",
+   "choices": [
+    "Met de klok",
+    "Met vlaggen",
+    "Met trommels"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-in-de-luren-leggen",
+  "expression": "Iemand in de luren leggen",
+  "meaning": "Iemand bedriegen.",
+  "level": 2,
+  "theme": "court",
+  "era": "17e eeuw",
+  "hook": "Luren zijn luiers.",
+  "story": [
+   {
+    "title": "De luren",
+    "text": "Luren is een oud woord voor luiers of doeken waarin een baby werd gewikkeld."
+   },
+   {
+    "title": "De baby",
+    "text": "Wie in de luren wordt gelegd, is hulpeloos als een baby."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Iemand in de luren leggen is hem bedriegen."
+   }
+  ],
+  "today": "Je legt iemand in de luren als je hem bedriegt.",
+  "examples": [
+   "De oplichter legde de bejaarde in de luren.",
+   "Laat je niet in de luren leggen."
+  ],
+  "quiz": {
+   "question": "Wat zijn luren?",
+   "choices": [
+    "Luiers",
+    "Trompetten",
+    "Schoenen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-appeltje-te-schillen-hebben",
+  "expression": "Een appeltje te schillen hebben",
+  "meaning": "Nog iets uit te praten hebben.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "17e eeuw",
+  "hook": "Een karwei dat nog moet gebeuren.",
+  "story": [
+   {
+    "title": "Het schillen",
+    "text": "Een appel schillen is een klusje dat je met iemand doet."
+   },
+   {
+    "title": "De ruzie",
+    "text": "Een appeltje met iemand te schillen hebben betekent: nog iets met hem te regelen hebben."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Je hebt een appeltje met iemand te schillen als je nog een geschil met hem hebt."
+   }
+  ],
+  "today": "Je hebt een appeltje met iemand te schillen als je hem nog ter verantwoording wilt roepen.",
+  "examples": [
+   "Ik heb nog een appeltje met je te schillen.",
+   "Hij heeft een appeltje te schillen met de scheidsrechter."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Nog iets uit te praten hebben",
+    "Koken",
+    "Fruit eten"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-bloemetjes-buiten-zetten",
+  "expression": "De bloemetjes buiten zetten",
+  "meaning": "Uitbundig feest vieren.",
+  "level": 1,
+  "theme": "farm",
+  "era": "17e eeuw",
+  "hook": "Bloemen naar buiten zetten om te pronken.",
+  "story": [
+   {
+    "title": "De bloemen",
+    "text": "Bij feestelijke gelegenheden zette men bloemen buiten, voor het huis."
+   },
+   {
+    "title": "Het feest",
+    "text": "Daarmee liet men zien dat er gefeest werd."
+   },
+   {
+    "title": "Herkomst",
+    "text": "Een andere uitleg verwijst naar 'blommen', een oud woord voor pret maken. De herkomst is niet zeker."
+   }
+  ],
+  "today": "Je zet de bloemetjes buiten als je groots feestviert.",
+  "examples": [
+   "Na het examen zetten we de bloemetjes buiten.",
+   "De supporters zetten de bloemetjes buiten."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Feestvieren",
+    "Tuinieren",
+    "Verhuizen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-tussen-wal-en-schip-vallen",
+  "expression": "Tussen wal en schip vallen",
+  "meaning": "Nergens bij horen en daardoor niets krijgen.",
+  "level": 1,
+  "theme": "sea",
+  "era": "17e eeuw",
+  "hook": "Tussen de kade en het schip.",
+  "story": [
+   {
+    "title": "De kade",
+    "text": "Wie van het schip naar de kade stapt en misstapt, valt in het water ertussen."
+   },
+   {
+    "title": "Het gevaar",
+    "text": "Daar is het gevaarlijk: je kunt bekneld raken."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie tussen wal en schip valt, valt buiten elke regeling."
+   }
+  ],
+  "today": "Je valt tussen wal en schip als je nergens voor in aanmerking komt.",
+  "examples": [
+   "Zzp'ers vallen vaak tussen wal en schip.",
+   "Door de nieuwe regels viel ze tussen wal en schip."
+  ],
+  "quiz": {
+   "question": "Waar val je precies?",
+   "choices": [
+    "Tussen kade en schip",
+    "Van de mast",
+    "In de kombuis"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-de-wind-van-voren-geven",
+  "expression": "Iemand de wind van voren geven",
+  "meaning": "Iemand een flinke uitbrander geven.",
+  "level": 2,
+  "theme": "sea",
+  "era": "17e eeuw",
+  "hook": "Wind recht tegen de boeg.",
+  "story": [
+   {
+    "title": "De boeg",
+    "text": "Voor een zeilschip is wind van voren de slechtste wind: hij remt het schip af."
+   },
+   {
+    "title": "Het tegenwerken",
+    "text": "Wind van voren betekent dus tegenwerking."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie iemand de wind van voren geeft, wijst hem scherp terecht."
+   }
+  ],
+  "today": "Je geeft iemand de wind van voren als je hem flink uitscheldt.",
+  "examples": [
+   "De trainer gaf de spelers de wind van voren.",
+   "Ze kreeg van haar baas de wind van voren."
+  ],
+  "quiz": {
+   "question": "Wat doet wind van voren met een zeilschip?",
+   "choices": [
+    "Remt het af",
+    "Duwt het vooruit",
+    "Laat het zinken"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iets-op-poten-zetten",
+  "expression": "Iets op poten zetten",
+  "meaning": "Iets opzetten, organiseren.",
+  "level": 1,
+  "theme": "trade",
+  "era": "19e eeuw",
+  "hook": "Een tafel of meubel neerzetten.",
+  "story": [
+   {
+    "title": "Het meubel",
+    "text": "Een tafel staat pas als hij op zijn poten staat."
+   },
+   {
+    "title": "Het bouwen",
+    "text": "Iets op poten zetten is het stevig neerzetten."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Een project op poten zetten is het opstarten en organiseren."
+   }
+  ],
+  "today": "Je zet iets op poten als je het opstart.",
+  "examples": [
+   "Ze heeft een eigen bedrijf op poten gezet.",
+   "We moeten snel een plan op poten zetten."
+  ],
+  "quiz": {
+   "question": "Wanneer staat een tafel echt?",
+   "choices": [
+    "Op zijn poten",
+    "Op zijn kop",
+    "Op zijn zij"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-de-boot-afhouden",
+  "expression": "De boot afhouden",
+  "meaning": "Ergens niet aan willen beginnen.",
+  "level": 2,
+  "theme": "sea",
+  "era": "17e eeuw",
+  "hook": "Een boot die je weg duwt van de kade.",
+  "story": [
+   {
+    "title": "De kade",
+    "text": "Een boot die tegen de kade dreigt te botsen, houd je af met een haak of stok."
+   },
+   {
+    "title": "Het afweren",
+    "text": "Afhouden is dus: op afstand houden."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie de boot afhoudt, ontwijkt een verzoek of verplichting."
+   }
+  ],
+  "today": "Je houdt de boot af als je iets uit de weg gaat.",
+  "examples": [
+   "De minister hield de boot af bij vragen.",
+   "Ze houdt de boot af als het over trouwen gaat."
+  ],
+  "quiz": {
+   "question": "Wat doe je met de boot?",
+   "choices": [
+    "Je houdt hem op afstand",
+    "Je laat hem zinken",
+    "Je schildert hem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-met-de-kippen-op-stok-gaan",
+  "expression": "Met de kippen op stok gaan",
+  "meaning": "Vroeg naar bed gaan.",
+  "level": 1,
+  "theme": "farm",
+  "era": "17e eeuw",
+  "hook": "Kippen slapen vroeg.",
+  "story": [
+   {
+    "title": "De kippen",
+    "text": "Kippen gaan bij zonsondergang op stok, om te slapen."
+   },
+   {
+    "title": "De boer",
+    "text": "Op het platteland, zonder elektrisch licht, ging men vaak even vroeg naar bed."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie met de kippen op stok gaat, gaat vroeg slapen."
+   }
+  ],
+  "today": "Je gaat met de kippen op stok als je vroeg naar bed gaat.",
+  "examples": [
+   "Opa gaat altijd met de kippen op stok.",
+   "Morgen vroeg op, dus vanavond met de kippen op stok."
+  ],
+  "quiz": {
+   "question": "Wanneer gaan kippen op stok?",
+   "choices": [
+    "Bij zonsondergang",
+    "Om middernacht",
+    "'s Ochtends"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-ergens-geen-kaas-van-gegeten-hebben",
+  "expression": "Ergens geen kaas van gegeten hebben",
+  "meaning": "Ergens niets van weten.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "17e eeuw",
+  "hook": "Kaas, het product van de Nederlanden.",
+  "story": [
+   {
+    "title": "De kaas",
+    "text": "Kaas is al eeuwen een van de belangrijkste producten van de Nederlanden."
+   },
+   {
+    "title": "De kennis",
+    "text": "Wie ergens 'kaas van gegeten heeft', heeft er ervaring mee."
+   },
+   {
+    "title": "Herkomst",
+    "text": "De precieze oorsprong is onduidelijk. Wie ergens geen kaas van gegeten heeft, weet er niets van."
+   }
+  ],
+  "today": "Je hebt ergens geen kaas van gegeten als je er niets van weet.",
+  "examples": [
+   "Ik heb geen kaas gegeten van voetbal.",
+   "Hij heeft geen kaas gegeten van computers."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Er niets van weten",
+    "Geen honger hebben",
+    "Lactose-intolerant zijn"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-zijn-hand-overspelen",
+  "expression": "Zijn hand overspelen",
+  "meaning": "Te veel willen en daardoor verliezen.",
+  "level": 2,
+  "theme": "stage",
+  "era": "20e eeuw",
+  "hook": "Een kaartspel dat misloopt.",
+  "story": [
+   {
+    "title": "Het kaartspel",
+    "text": "Bij kaartspellen zoals bridge speel je je hand over als je meer slagen biedt dan je kunt halen."
+   },
+   {
+    "title": "De overmoed",
+    "text": "Overmoed straft zich: je verliest."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie zijn hand overspeelt, vraagt te veel en verliest alles."
+   }
+  ],
+  "today": "Je overspeelt je hand als je te hoog inzet.",
+  "examples": [
+   "De vakbond heeft zijn hand overspeeld.",
+   "Met die eisen speelde hij zijn hand over."
+  ],
+  "quiz": {
+   "question": "Uit welk domein komt de uitdrukking?",
+   "choices": [
+    "Het kaartspel",
+    "De scheepvaart",
+    "De kerk"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-water-bij-de-wijn-doen",
+  "expression": "Water bij de wijn doen",
+  "meaning": "Toegeven, een compromis sluiten.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Oudheid",
+  "hook": "Wijn die je aanlengt, wordt minder sterk.",
+  "story": [
+   {
+    "title": "De Grieken",
+    "text": "In de Oudheid dronken Grieken en Romeinen hun wijn bijna altijd aangelengd met water. Pure wijn drinken gold als onbeschaafd."
+   },
+   {
+    "title": "Het aanlengen",
+    "text": "Water bij de wijn doen maakt hem milder."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie water bij de wijn doet, matigt zijn eisen om tot een akkoord te komen."
+   }
+  ],
+  "today": "Je doet water bij de wijn als je toegeeft om een akkoord te bereiken.",
+  "examples": [
+   "Beide partijen moesten water bij de wijn doen.",
+   "Ik doe wat water bij de wijn: we gaan om tien uur in plaats van negen."
+  ],
+  "quiz": {
+   "question": "Hoe dronken de oude Grieken hun wijn meestal?",
+   "choices": [
+    "Aangelengd met water",
+    "Puur",
+    "Warm met honing"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-slag-om-de-arm-houden",
+  "expression": "Een slag om de arm houden",
+  "meaning": "Voorzichtig zijn, zich niet volledig vastleggen.",
+  "level": 2,
+  "theme": "sea",
+  "era": "17e eeuw",
+  "hook": "Een extra slag van een touw.",
+  "story": [
+   {
+    "title": "Het touw",
+    "text": "Een zeeman legt een extra slag van het touw om zijn arm, zodat hij het nog kan bijsturen."
+   },
+   {
+    "title": "De veiligheid",
+    "text": "Zo houdt hij controle en kan hij inhouden als het misgaat."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie een slag om de arm houdt, legt zich niet helemaal vast. De zeemansuitleg is de gangbare, maar niet bewezen."
+   }
+  ],
+  "today": "Je houdt een slag om de arm als je je een uitweg voorbehoudt.",
+  "examples": [
+   "De weerman houdt een slag om de arm.",
+   "Ik kom morgen, maar ik houd een slag om de arm."
+  ],
+  "quiz": {
+   "question": "Wat legt de zeeman om zijn arm?",
+   "choices": [
+    "Een slag van het touw",
+    "Een verband",
+    "Een armband"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iets-door-de-vingers-zien",
+  "expression": "Iets door de vingers zien",
+  "meaning": "Iets oogluikend toestaan.",
+  "level": 1,
+  "theme": "court",
+  "era": "16e eeuw",
+  "hook": "Kijken door je vingers.",
+  "story": [
+   {
+    "title": "Het gebaar",
+    "text": "Wie zijn handen voor zijn ogen houdt maar door de vingers gluurt, ziet het wel maar doet alsof hij het niet ziet."
+   },
+   {
+    "title": "De rechter",
+    "text": "Een milde rechter kon een vergrijp door de vingers zien."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Iets door de vingers zien is het toestaan zonder te straffen."
+   }
+  ],
+  "today": "Je ziet iets door de vingers als je het niet bestraft.",
+  "examples": [
+   "De leraar zag het spieken door de vingers.",
+   "Eén keer zie ik het door de vingers."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Iets oogluikend toestaan",
+    "Slecht zien",
+    "Breien"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-onderspit-delven",
+  "expression": "Het onderspit delven",
+  "meaning": "Verliezen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "17e eeuw",
+  "hook": "Het zware werk onderin de kuil.",
+  "story": [
+   {
+    "title": "Het spitten",
+    "text": "Bij het graven moest één persoon onderin de kuil spitten: het zwaarste werk."
+   },
+   {
+    "title": "De verliezer",
+    "text": "Wie het onderspit dolf, kreeg het slechtste deel."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Het onderspit delven is het verliezen van een strijd."
+   }
+  ],
+  "today": "Je delft het onderspit als je verliest.",
+  "examples": [
+   "Het kleine bedrijf delfde het onderspit tegen de multinational.",
+   "Na een zware strijd delfden we het onderspit."
+  ],
+  "quiz": {
+   "question": "Wat is spitten?",
+   "choices": [
+    "Graven",
+    "Koken",
+    "Zingen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-een-kool-stoven",
+  "expression": "Iemand een kool stoven",
+  "meaning": "Iemand een poets bakken.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "17e eeuw",
+  "hook": "Een kool die lang moet stoven.",
+  "story": [
+   {
+    "title": "De kool",
+    "text": "Een kool stoven is een werkje dat tijd en zorg vraagt."
+   },
+   {
+    "title": "De streek",
+    "text": "Iemand een kool stoven betekent: zorgvuldig een streek voor hem voorbereiden."
+   },
+   {
+    "title": "Herkomst",
+    "text": "Hoe kool en streek precies verbonden raakten, is niet zeker. Wie je een kool stooft, bakt je een poets."
+   }
+  ],
+  "today": "Je stooft iemand een kool als je hem een streek levert.",
+  "examples": [
+   "Ze hebben de leraar een kool gestoofd.",
+   "Ik zal hem eens een kool stoven."
+  ],
+  "quiz": {
+   "question": "Wat betekent iemand een kool stoven?",
+   "choices": [
+    "Een streek leveren",
+    "Koken voor iemand",
+    "Iemand helpen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-iemand-een-rad-voor-ogen-draaien",
+  "expression": "Iemand een rad voor ogen draaien",
+  "meaning": "Iemand bedriegen.",
+  "level": 2,
+  "theme": "stage",
+  "era": "17e eeuw",
+  "hook": "Het rad van de kermis.",
+  "story": [
+   {
+    "title": "Het rad",
+    "text": "Op kermissen stonden draaiende rad-spellen, waarmee gokkers werden afgeleid en bedrogen."
+   },
+   {
+    "title": "De afleiding",
+    "text": "Terwijl het rad draaide, keek het publiek niet goed."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie je een rad voor ogen draait, misleidt je."
+   }
+  ],
+  "today": "Je draait iemand een rad voor ogen als je hem misleidt.",
+  "examples": [
+   "Hij heeft de kiezers een rad voor ogen gedraaid.",
+   "Laat je geen rad voor ogen draaien."
+  ],
+  "quiz": {
+   "question": "Waar stond het rad?",
+   "choices": [
+    "Op de kermis",
+    "In de kerk",
+    "Op een schip"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-het-hoofd-in-de-schoot-leggen",
+  "expression": "Het hoofd in de schoot leggen",
+  "meaning": "Zich gewonnen geven.",
+  "level": 2,
+  "theme": "court",
+  "era": "Middeleeuwen",
+  "hook": "Een gebaar van onderwerping.",
+  "story": [
+   {
+    "title": "Het gebaar",
+    "text": "Wie het hoofd in de schoot legt, buigt zich diep, als teken van overgave."
+   },
+   {
+    "title": "De onderwerping",
+    "text": "Het gebaar herinnert aan de onderwerping van een overwonnene."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie het hoofd in de schoot legt, geeft het op."
+   }
+  ],
+  "today": "Je legt het hoofd in de schoot als je je overgeeft.",
+  "examples": [
+   "Na lang verzet legde de bond het hoofd in de schoot.",
+   "Ik leg het hoofd niet in de schoot."
+  ],
+  "quiz": {
+   "question": "Wat betekent het gebaar?",
+   "choices": [
+    "Overgave",
+    "Slaap",
+    "Gebed"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nl-een-gat-in-de-lucht-springen",
+  "expression": "Een gat in de lucht springen",
+  "meaning": "Erg blij zijn.",
+  "level": 1,
+  "theme": "stage",
+  "era": "19e eeuw",
+  "hook": "Zo hoog springen dat er een gat komt.",
+  "story": [
+   {
+    "title": "De sprong",
+    "text": "Van blijdschap springen mensen omhoog."
+   },
+   {
+    "title": "De overdrijving",
+    "text": "Zo hoog dat er een gat in de lucht komt: een vrolijke overdrijving."
+   },
+   {
+    "title": "Vandaag",
+    "text": "Wie een gat in de lucht springt, is dolblij."
+   }
+  ],
+  "today": "Je springt een gat in de lucht als je heel blij bent.",
+  "examples": [
+   "Toen ze geslaagd was, sprong ze een gat in de lucht.",
+   "De kinderen sprongen een gat in de lucht bij het nieuws."
+  ],
+  "quiz": {
+   "question": "Wat betekent de uitdrukking?",
+   "choices": [
+    "Dolblij zijn",
+    "Parachutespringen",
+    "Bang zijn"
+   ],
+   "answer": 0
+  }
  }
 ]

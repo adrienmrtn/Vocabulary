@@ -886,5 +886,1374 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "de-jemandem-einen-baren-aufbinden",
+  "expression": "Jemandem einen Bären aufbinden",
+  "meaning": "Jemandem eine Lüge erzählen.",
+  "level": 2,
+  "theme": "trade",
+  "era": "17. Jahrhundert",
+  "hook": "Wie bindet man jemandem einen Bären auf?",
+  "story": [
+   {
+    "title": "Die Last",
+    "text": "Im Frühneuhochdeutschen bedeutete „Bär“ wohl auch eine Last oder Abgabe. Jemandem eine schwere Last aufzubinden war eine Zumutung."
+   },
+   {
+    "title": "Die Lügengeschichte",
+    "text": "Später verband man das Bild mit Jägerlatein: Wer behauptet, einen Bären auf dem Rücken getragen zu haben, flunkert."
+   },
+   {
+    "title": "Unsichere Herkunft",
+    "text": "Die Herkunft ist umstritten. Sicher ist nur: Wer einen Bären aufgebunden bekommt, glaubt eine Lüge."
+   }
+  ],
+  "today": "Man bindet jemandem einen Bären auf, wenn man ihm eine erfundene Geschichte erzählt.",
+  "examples": [
+   "Lass dir keinen Bären aufbinden!",
+   "Er hat uns einen Bären aufgebunden: Er war nie in Australien."
+  ],
+  "quiz": {
+   "question": "Was ist sicher an der Herkunft?",
+   "choices": [
+    "Nichts, sie ist umstritten",
+    "Sie stammt aus dem Zirkus",
+    "Sie kommt aus Russland"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-ins-fettnapfchen-treten",
+  "expression": "Ins Fettnäpfchen treten",
+  "meaning": "Eine peinliche Taktlosigkeit begehen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "19. Jahrhundert",
+  "hook": "Ein kleiner Napf mit Fett hinter der Haustür.",
+  "story": [
+   {
+    "title": "Der Fettnapf",
+    "text": "In Bauernhäusern stand ein Napf mit Fett bereit, um nasse Stiefel einzufetten."
+   },
+   {
+    "title": "Das Malheur",
+    "text": "Wer hineintrat, verteilte Fettflecken auf dem Boden und zog sich den Ärger der Hausfrau zu."
+   },
+   {
+    "title": "Heute",
+    "text": "Ins Fettnäpfchen tritt, wer etwas Unpassendes sagt oder tut."
+   }
+  ],
+  "today": "Ins Fettnäpfchen tritt, wer ungewollt jemanden verärgert.",
+  "examples": [
+   "Mit der Frage nach seiner Ex bin ich voll ins Fettnäpfchen getreten.",
+   "Der Minister tritt gern ins Fettnäpfchen."
+  ],
+  "quiz": {
+   "question": "Wozu diente das Fett?",
+   "choices": [
+    "Zum Einfetten der Stiefel",
+    "Zum Kochen",
+    "Für Lampen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-loffel-abgeben",
+  "expression": "Den Löffel abgeben",
+  "meaning": "Sterben (salopp).",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Mittelalter",
+  "hook": "Ein Löffel, der weitergereicht wird.",
+  "story": [
+   {
+    "title": "Der eigene Löffel",
+    "text": "Im Mittelalter besaß jeder seinen eigenen Löffel, oft das einzige persönliche Besteck."
+   },
+   {
+    "title": "Das Erbe",
+    "text": "Starb jemand, wurde sein Löffel an einen anderen weitergegeben."
+   },
+   {
+    "title": "Heute",
+    "text": "Den Löffel abgeben heißt salopp: sterben. Im Kloster soll der Löffel eines verstorbenen Mönchs an den Nachfolger gegangen sein; belegt ist das nicht im Detail."
+   }
+  ],
+  "today": "Den Löffel abgeben ist eine flapsige Umschreibung für sterben.",
+  "examples": [
+   "Der alte Kühlschrank hat endlich den Löffel abgegeben.",
+   "So schnell gebe ich den Löffel nicht ab!"
+  ],
+  "quiz": {
+   "question": "Was besaß im Mittelalter jeder für sich?",
+   "choices": [
+    "Einen Löffel",
+    "Eine Gabel",
+    "Ein Messer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-ausbaden-mussen",
+  "expression": "Etwas ausbaden müssen",
+  "meaning": "Die Folgen tragen müssen.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Das Badewasser der anderen.",
+  "story": [
+   {
+    "title": "Die Badestube",
+    "text": "In mittelalterlichen Badestuben badeten mehrere Menschen nacheinander im selben Wasser."
+   },
+   {
+    "title": "Der Letzte",
+    "text": "Der Letzte badete im schmutzigsten Wasser und musste den Zuber danach auch noch leeren und säubern."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer etwas ausbaden muss, trägt die Folgen dessen, was andere angerichtet haben."
+   }
+  ],
+  "today": "Man muss etwas ausbaden, wenn man für die Fehler anderer geradesteht.",
+  "examples": [
+   "Die Chefs haben Fehler gemacht, und wir müssen es ausbaden.",
+   "Das musst du jetzt selbst ausbaden."
+  ],
+  "quiz": {
+   "question": "Wer musste den Zuber leeren?",
+   "choices": [
+    "Der Letzte",
+    "Der Erste",
+    "Der Bader"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-auf-den-hund-kommen",
+  "expression": "Auf den Hund kommen",
+  "meaning": "Herunterkommen, verarmen.",
+  "level": 2,
+  "theme": "trade",
+  "era": "16. Jahrhundert",
+  "hook": "Ein Hund am Boden der Truhe.",
+  "story": [
+   {
+    "title": "Die Truhe",
+    "text": "Eine verbreitete Erklärung: Auf den Boden von Geldtruhen war ein Hund gemalt oder geschnitzt, als Wächter."
+   },
+   {
+    "title": "Leere Kasse",
+    "text": "War das Geld aufgebraucht, sah man den Hund. Man war „auf den Hund gekommen“."
+   },
+   {
+    "title": "Umstritten",
+    "text": "Andere Erklärungen gibt es auch; gesichert ist keine. Heute heißt es: in schlechte Verhältnisse geraten."
+   }
+  ],
+  "today": "Auf den Hund kommt, wer gesundheitlich oder finanziell herunterkommt.",
+  "examples": [
+   "Das Viertel ist ziemlich auf den Hund gekommen.",
+   "Nach der Pleite kam er auf den Hund."
+  ],
+  "quiz": {
+   "question": "Wo war der Hund laut einer Erklärung abgebildet?",
+   "choices": [
+    "Auf dem Boden der Geldtruhe",
+    "Auf Münzen",
+    "Auf dem Wirtshausschild"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemanden-uber-den-loffel-balbieren",
+  "expression": "Jemanden über den Löffel balbieren",
+  "meaning": "Jemanden plump betrügen.",
+  "level": 3,
+  "theme": "trade",
+  "era": "17. Jahrhundert",
+  "hook": "Ein Löffel im Mund des Kunden.",
+  "story": [
+   {
+    "title": "Der Bader",
+    "text": "Balbieren ist ein altes Wort für rasieren. Der Bader rasierte die Kunden."
+   },
+   {
+    "title": "Der Löffel",
+    "text": "Bei zahnlosen alten Männern mit eingefallenen Wangen schob er einen Löffel in den Mund, um die Haut zu spannen. Schnell und grob."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer jemanden über den Löffel balbiert, betrügt ihn plump und ohne Rücksicht."
+   }
+  ],
+  "today": "Man wird über den Löffel balbiert, wenn man dreist hereingelegt wird.",
+  "examples": [
+   "Beim Autokauf hat man ihn über den Löffel balbiert.",
+   "Lass dich nicht über den Löffel balbieren."
+  ],
+  "quiz": {
+   "question": "Was bedeutet „balbieren“?",
+   "choices": [
+    "Rasieren",
+    "Kochen",
+    "Waschen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-nagel-auf-den-kopf-treffen",
+  "expression": "Den Nagel auf den Kopf treffen",
+  "meaning": "Genau das Richtige sagen.",
+  "level": 1,
+  "theme": "trade",
+  "era": "16. Jahrhundert",
+  "hook": "Ein guter Hammerschlag.",
+  "story": [
+   {
+    "title": "Das Handwerk",
+    "text": "Ein geübter Zimmermann trifft den Nagel genau auf den Kopf und schlägt ihn sauber ein."
+   },
+   {
+    "title": "Das Schießen",
+    "text": "Eine andere Erklärung verweist auf Schießübungen, bei denen ein Nagel die Mitte der Scheibe markierte."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer den Nagel auf den Kopf trifft, erfasst den Kern einer Sache."
+   }
+  ],
+  "today": "Man trifft den Nagel auf den Kopf, wenn man das Wesentliche genau benennt.",
+  "examples": [
+   "Mit deiner Bemerkung hast du den Nagel auf den Kopf getroffen.",
+   "Die Kritik trifft den Nagel auf den Kopf."
+  ],
+  "quiz": {
+   "question": "Was markierte laut einer Erklärung der Nagel?",
+   "choices": [
+    "Die Mitte der Schießscheibe",
+    "Den Eingang",
+    "Die Grenze"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-durch-die-lappen-gehen",
+  "expression": "Durch die Lappen gehen",
+  "meaning": "Entwischen, verloren gehen.",
+  "level": 2,
+  "theme": "war",
+  "era": "16. Jahrhundert",
+  "hook": "Bunte Tücher bei der Treibjagd.",
+  "story": [
+   {
+    "title": "Die Jagd",
+    "text": "Bei der höfischen Treibjagd spannte man Leinen mit bunten Tüchern, den „Lappen“, um das Wild in eine Richtung zu treiben."
+   },
+   {
+    "title": "Die Flucht",
+    "text": "Das Wild scheute die flatternden Tücher. Brach ein Tier trotzdem hindurch, war es den Jägern entkommen."
+   },
+   {
+    "title": "Heute",
+    "text": "Geht einem etwas durch die Lappen, verpasst man es."
+   }
+  ],
+  "today": "Etwas geht einem durch die Lappen, wenn man eine Gelegenheit verpasst.",
+  "examples": [
+   "Das Schnäppchen ist mir durch die Lappen gegangen.",
+   "Der Dieb ging der Polizei durch die Lappen."
+  ],
+  "quiz": {
+   "question": "Wozu dienten die Lappen bei der Jagd?",
+   "choices": [
+    "Das Wild zu lenken",
+    "Die Hunde zu trocknen",
+    "Die Beute einzuwickeln"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-ins-gras-bei-en",
+  "expression": "Ins Gras beißen",
+  "meaning": "Sterben.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antike",
+  "hook": "Der gefallene Krieger.",
+  "story": [
+   {
+    "title": "Homer",
+    "text": "Schon in der Ilias beschreibt Homer, wie gefallene Krieger im Todeskampf mit den Zähnen in die Erde beißen."
+   },
+   {
+    "title": "Das Schlachtfeld",
+    "text": "Die Formel blieb im Soldatenjargon erhalten: Wer im Gras liegt und hineinbeißt, ist gefallen."
+   },
+   {
+    "title": "Heute",
+    "text": "Ins Gras beißen ist eine saloppe Umschreibung für sterben."
+   }
+  ],
+  "today": "Ins Gras beißt, wer stirbt; meist scherzhaft gesagt.",
+  "examples": [
+   "Im Film beißt der Bösewicht am Ende ins Gras.",
+   "Mein Drucker hat ins Gras gebissen."
+  ],
+  "quiz": {
+   "question": "In welchem Werk findet sich das Bild schon?",
+   "choices": [
+    "In der Ilias",
+    "In der Bibel",
+    "Im Nibelungenlied"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-die-kurve-kratzen",
+  "expression": "Die Kurve kratzen",
+  "meaning": "Sich schnell davonmachen.",
+  "level": 2,
+  "theme": "war",
+  "era": "20. Jahrhundert",
+  "hook": "Eine knappe Kurve.",
+  "story": [
+   {
+    "title": "Das Fahrzeug",
+    "text": "Wer eine Kurve zu eng nimmt, kratzt mit dem Wagen am Bordstein oder an der Mauer."
+   },
+   {
+    "title": "Die Flucht",
+    "text": "Wer schnell flüchtet, nimmt die Kurven knapp, bis es kratzt."
+   },
+   {
+    "title": "Herkunft",
+    "text": "Die Wendung ist im 20. Jahrhundert belegt; die genaue Herkunft ist unsicher."
+   }
+  ],
+  "today": "Man kratzt die Kurve, wenn man rasch verschwindet.",
+  "examples": [
+   "Als es ans Zahlen ging, hat er die Kurve gekratzt.",
+   "Ich kratz mal die Kurve, bis morgen!"
+  ],
+  "quiz": {
+   "question": "Was bedeutet „die Kurve kratzen“?",
+   "choices": [
+    "Schnell verschwinden",
+    "Sauber fahren",
+    "Einen Unfall bauen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-alles-in-butter",
+  "expression": "Alles in Butter",
+  "meaning": "Alles in Ordnung.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Mittelalter",
+  "hook": "Gläser, in Butter verpackt.",
+  "story": [
+   {
+    "title": "Die Gläser",
+    "text": "Eine verbreitete Erklärung: Wertvolle venezianische Gläser wurden über die Alpen transportiert, eingegossen in Butter."
+   },
+   {
+    "title": "Der Schutz",
+    "text": "Erstarrte Butter schützte das zerbrechliche Glas vor Stößen. Kam alles heil an, war alles in Butter."
+   },
+   {
+    "title": "Umstritten",
+    "text": "Belegt ist diese Geschichte nicht. Eine andere Deutung: Wer mit guter Butter statt mit Ersatzfett kocht, dem geht es gut."
+   }
+  ],
+  "today": "Alles in Butter heißt: alles läuft bestens.",
+  "examples": [
+   "Keine Sorge, alles in Butter!",
+   "Nach dem Streit ist zwischen ihnen wieder alles in Butter."
+  ],
+  "quiz": {
+   "question": "Was soll laut einer Erklärung in Butter transportiert worden sein?",
+   "choices": [
+    "Gläser",
+    "Münzen",
+    "Bücher"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemandem-auf-den-leim-gehen",
+  "expression": "Jemandem auf den Leim gehen",
+  "meaning": "Auf jemanden hereinfallen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Eine klebrige Falle für Vögel.",
+  "story": [
+   {
+    "title": "Der Vogelleim",
+    "text": "Vogelfänger bestrichen Zweige mit klebrigem Leim, der Leimrute."
+   },
+   {
+    "title": "Die Falle",
+    "text": "Setzte sich ein Vogel darauf, blieb er kleben."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer jemandem auf den Leim geht, fällt auf einen Trick herein."
+   }
+  ],
+  "today": "Man geht jemandem auf den Leim, wenn man sich täuschen lässt.",
+  "examples": [
+   "Viele sind dem Betrüger auf den Leim gegangen.",
+   "Auf diesen Trick gehe ich nicht mehr auf den Leim."
+  ],
+  "quiz": {
+   "question": "Was war eine Leimrute?",
+   "choices": [
+    "Ein mit Leim bestrichener Zweig",
+    "Ein Werkzeug des Schreiners",
+    "Eine Angel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-aus-dem-stegreif-tun",
+  "expression": "Etwas aus dem Stegreif tun",
+  "meaning": "Etwas ohne Vorbereitung tun.",
+  "level": 2,
+  "theme": "stage",
+  "era": "17. Jahrhundert",
+  "hook": "Ein Reiter, der nicht absteigt.",
+  "story": [
+   {
+    "title": "Der Stegreif",
+    "text": "Der Stegreif ist ein altes Wort für den Steigbügel."
+   },
+   {
+    "title": "Der Bote",
+    "text": "Ein Reiter, der etwas aus dem Stegreif tat, erledigte es, ohne vom Pferd zu steigen: schnell und spontan."
+   },
+   {
+    "title": "Das Theater",
+    "text": "Später sprach man vom Stegreiftheater, in dem Schauspieler ohne Text improvisierten."
+   }
+  ],
+  "today": "Man tut etwas aus dem Stegreif, wenn man improvisiert.",
+  "examples": [
+   "Er hielt die Rede aus dem Stegreif.",
+   "Aus dem Stegreif kann ich das nicht beantworten."
+  ],
+  "quiz": {
+   "question": "Was ist der Stegreif?",
+   "choices": [
+    "Der Steigbügel",
+    "Ein Hut",
+    "Ein Bühnenbild"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-auf-keinen-grunen-zweig-kommen",
+  "expression": "Auf keinen grünen Zweig kommen",
+  "meaning": "Keinen Erfolg haben.",
+  "level": 2,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "Ein Zweig als Zeichen des Besitzes.",
+  "story": [
+   {
+    "title": "Die Übergabe",
+    "text": "Beim Kauf eines Grundstücks überreichte man im Mittelalter symbolisch einen grünen Zweig oder eine Erdscholle mit Zweig."
+   },
+   {
+    "title": "Der Besitz",
+    "text": "Wer den Zweig erhielt, wurde Eigentümer."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer auf keinen grünen Zweig kommt, schafft es nie zu Wohlstand oder Erfolg."
+   }
+  ],
+  "today": "Auf keinen grünen Zweig kommt, wer trotz Mühe erfolglos bleibt.",
+  "examples": [
+   "Mit dem Laden ist er nie auf einen grünen Zweig gekommen.",
+   "So kommen wir auf keinen grünen Zweig."
+  ],
+  "quiz": {
+   "question": "Wofür stand der grüne Zweig?",
+   "choices": [
+    "Für die Übergabe von Grundbesitz",
+    "Für den Frühling",
+    "Für den Frieden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-kurzeren-ziehen",
+  "expression": "Den Kürzeren ziehen",
+  "meaning": "Verlieren, benachteiligt werden.",
+  "level": 1,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "Das Losen mit Halmen.",
+  "story": [
+   {
+    "title": "Das Los",
+    "text": "Streitfälle wurden manchmal durch Losen mit Halmen oder Hölzchen entschieden."
+   },
+   {
+    "title": "Der kurze Halm",
+    "text": "Wer den kürzeren Halm zog, hatte verloren."
+   },
+   {
+    "title": "Heute",
+    "text": "Den Kürzeren ziehen heißt, bei einer Auseinandersetzung zu unterliegen."
+   }
+  ],
+  "today": "Den Kürzeren zieht, wer verliert.",
+  "examples": [
+   "Im Streit mit dem Konzern zog er den Kürzeren.",
+   "Die Kleinen ziehen immer den Kürzeren."
+  ],
+  "quiz": {
+   "question": "Womit wurde gelost?",
+   "choices": [
+    "Mit Halmen",
+    "Mit Karten",
+    "Mit Würfeln"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-an-die-gro-e-glocke-hangen",
+  "expression": "Etwas an die große Glocke hängen",
+  "meaning": "Etwas überall herumerzählen.",
+  "level": 2,
+  "theme": "church",
+  "era": "Mittelalter",
+  "hook": "Die Glocke für alle Neuigkeiten.",
+  "story": [
+   {
+    "title": "Die Glocke",
+    "text": "Wichtige Nachrichten wurden in Dörfern und Städten durch Glockenläuten angekündigt."
+   },
+   {
+    "title": "Der Ausrufer",
+    "text": "Auch der Ausrufer läutete eine Glocke, bevor er Neuigkeiten verkündete."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer etwas an die große Glocke hängt, macht eine private Sache öffentlich."
+   }
+  ],
+  "today": "Man hängt etwas an die große Glocke, wenn man es überall bekannt macht.",
+  "examples": [
+   "Häng das bitte nicht an die große Glocke!",
+   "Sie hat ihre Verlobung nicht an die große Glocke gehängt."
+  ],
+  "quiz": {
+   "question": "Womit wurden Nachrichten angekündigt?",
+   "choices": [
+    "Mit Glockenläuten",
+    "Mit Trommeln",
+    "Mit Fahnen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemandem-den-kopf-waschen",
+  "expression": "Jemandem den Kopf waschen",
+  "meaning": "Jemanden scharf zurechtweisen.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Eine unsanfte Wäsche.",
+  "story": [
+   {
+    "title": "Die Badestube",
+    "text": "Beim Bader wurde einem der Kopf kräftig gewaschen, nicht immer sanft."
+   },
+   {
+    "title": "Die Strafe",
+    "text": "Das Bild der groben Kopfwäsche wurde zum Bild der Strafpredigt."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer jemandem den Kopf wäscht, macht ihm gehörig Vorwürfe."
+   }
+  ],
+  "today": "Man wäscht jemandem den Kopf, wenn man ihn energisch tadelt.",
+  "examples": [
+   "Der Trainer hat der Mannschaft in der Pause den Kopf gewaschen.",
+   "Dem werde ich den Kopf waschen!"
+  ],
+  "quiz": {
+   "question": "Wo wurde im Mittelalter der Kopf gewaschen?",
+   "choices": [
+    "In der Badestube",
+    "In der Kirche",
+    "Auf dem Markt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-braten-riechen",
+  "expression": "Den Braten riechen",
+  "meaning": "Eine Gefahr oder List ahnen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "17. Jahrhundert",
+  "hook": "Der Duft verrät, was gekocht wird.",
+  "story": [
+   {
+    "title": "Der Braten",
+    "text": "Einen Braten riecht man schon, bevor man ihn sieht."
+   },
+   {
+    "title": "Die Fabel",
+    "text": "Eine Erklärung verweist auf eine Fabel: Der Fuchs riecht den Braten, der als Köder in der Falle liegt, und meidet sie."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer den Braten riecht, merkt, dass etwas im Busch ist."
+   }
+  ],
+  "today": "Man riecht den Braten, wenn man eine Absicht durchschaut.",
+  "examples": [
+   "Er hat den Braten gerochen und ist nicht gekommen.",
+   "Die Kinder haben den Braten gerochen: eine Überraschungsparty!"
+  ],
+  "quiz": {
+   "question": "Wer riecht den Braten in der Fabel?",
+   "choices": [
+    "Der Fuchs",
+    "Der Bär",
+    "Der Hase"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemandem-reinen-wein-einschenken",
+  "expression": "Jemandem reinen Wein einschenken",
+  "meaning": "Jemandem die volle Wahrheit sagen.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Mittelalter",
+  "hook": "Wein ohne Wasser.",
+  "story": [
+   {
+    "title": "Der gepanschte Wein",
+    "text": "Wirte streckten den Wein gern mit Wasser oder anderen Zusätzen."
+   },
+   {
+    "title": "Der ehrliche Wirt",
+    "text": "Wer reinen Wein einschenkte, betrog nicht."
+   },
+   {
+    "title": "Heute",
+    "text": "Jemandem reinen Wein einschenken heißt, ihm ungeschönt die Wahrheit zu sagen."
+   }
+  ],
+  "today": "Man schenkt jemandem reinen Wein ein, wenn man ehrlich ist, auch wenn es wehtut.",
+  "examples": [
+   "Ich muss dir reinen Wein einschenken: Das Projekt ist gescheitert.",
+   "Der Arzt hat ihm reinen Wein eingeschenkt."
+  ],
+  "quiz": {
+   "question": "Womit streckten Wirte den Wein?",
+   "choices": [
+    "Mit Wasser",
+    "Mit Milch",
+    "Mit Honig"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-unter-aller-kanone",
+  "expression": "Unter aller Kanone",
+  "meaning": "Sehr schlecht.",
+  "level": 2,
+  "theme": "stage",
+  "era": "19. Jahrhundert",
+  "hook": "Eine Kanone, die gar keine ist.",
+  "story": [
+   {
+    "title": "Das Latein",
+    "text": "Die Wendung geht vermutlich auf lateinisch „sub omni canone“ zurück: unter jedem Maßstab, unter jeder Regel."
+   },
+   {
+    "title": "Die Schule",
+    "text": "Gymnasiasten scherzten damit über besonders schlechte Arbeiten."
+   },
+   {
+    "title": "Das Wortspiel",
+    "text": "Aus „canon“ (Regel) wurde scherzhaft die „Kanone“. Etwas unter aller Kanone ist miserabel."
+   }
+  ],
+  "today": "Etwas ist unter aller Kanone, wenn es unglaublich schlecht ist.",
+  "examples": [
+   "Das Spiel war unter aller Kanone.",
+   "Sein Benehmen war unter aller Kanone."
+  ],
+  "quiz": {
+   "question": "Was bedeutet „canon“ auf Latein?",
+   "choices": [
+    "Regel, Maßstab",
+    "Geschütz",
+    "Gesang"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-ist-nicht-das-gelbe-vom-ei",
+  "expression": "Etwas ist nicht das Gelbe vom Ei",
+  "meaning": "Etwas ist nicht ideal.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "20. Jahrhundert",
+  "hook": "Das Beste am Ei.",
+  "story": [
+   {
+    "title": "Das Eigelb",
+    "text": "Das Eigelb galt lange als der nahrhafteste und wertvollste Teil des Eies."
+   },
+   {
+    "title": "Das Beste",
+    "text": "Das Gelbe vom Ei ist also das Beste an einer Sache."
+   },
+   {
+    "title": "Heute",
+    "text": "Wenn etwas nicht das Gelbe vom Ei ist, ist es nur mittelmäßig."
+   }
+  ],
+  "today": "Etwas ist nicht das Gelbe vom Ei, wenn es nicht optimal ist.",
+  "examples": [
+   "Die Lösung ist nicht das Gelbe vom Ei, aber sie funktioniert.",
+   "Das Hotel war nicht das Gelbe vom Ei."
+  ],
+  "quiz": {
+   "question": "Welcher Teil des Eies galt als der beste?",
+   "choices": [
+    "Das Eigelb",
+    "Das Eiweiß",
+    "Die Schale"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-torschlusspanik-haben",
+  "expression": "Torschlusspanik haben",
+  "meaning": "Angst haben, eine letzte Chance zu verpassen.",
+  "level": 2,
+  "theme": "war",
+  "era": "Mittelalter",
+  "hook": "Wenn die Stadttore schließen.",
+  "story": [
+   {
+    "title": "Die Stadttore",
+    "text": "Mittelalterliche Städte schlossen abends ihre Tore."
+   },
+   {
+    "title": "Die Hast",
+    "text": "Wer draußen war, musste sich beeilen; wer zu spät kam, blieb vor den Mauern, schutzlos in der Nacht."
+   },
+   {
+    "title": "Heute",
+    "text": "Torschlusspanik hat, wer fürchtet, im Leben etwas zu verpassen, etwa Heirat oder Kinder."
+   }
+  ],
+  "today": "Torschlusspanik hat, wer kurz vor einer Frist in Panik gerät.",
+  "examples": [
+   "Mit 39 bekam er Torschlusspanik.",
+   "Kurz vor Weihnachten herrscht in den Läden Torschlusspanik."
+  ],
+  "quiz": {
+   "question": "Was geschah abends mit den Stadttoren?",
+   "choices": [
+    "Sie wurden geschlossen",
+    "Sie wurden geschmückt",
+    "Sie wurden geöffnet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-pech-haben",
+  "expression": "Pech haben",
+  "meaning": "Unglück haben.",
+  "level": 1,
+  "theme": "war",
+  "era": "Mittelalter",
+  "hook": "Heißes Pech von der Burgmauer.",
+  "story": [
+   {
+    "title": "Die Belagerung",
+    "text": "Eine verbreitete Erklärung verweist auf Verteidiger, die heißes Pech auf Angreifer gossen."
+   },
+   {
+    "title": "Die Vogeljagd",
+    "text": "Wahrscheinlicher ist die Vogeljagd: Vögel blieben an mit Pech bestrichenen Ruten kleben. Wer am Pech klebte, hatte Unglück."
+   },
+   {
+    "title": "Heute",
+    "text": "Die Burg-Erklärung ist beliebt, aber unsicher. Pech haben heißt einfach: Unglück haben."
+   }
+  ],
+  "today": "Man hat Pech, wenn etwas unglücklich ausgeht.",
+  "examples": [
+   "So ein Pech, der Zug ist weg!",
+   "Er hat Pech im Spiel, aber Glück in der Liebe."
+  ],
+  "quiz": {
+   "question": "Welche Erklärung gilt als wahrscheinlicher?",
+   "choices": [
+    "Die Vogeljagd",
+    "Die Burgbelagerung",
+    "Der Schiffsbau"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemanden-auf-die-palme-bringen",
+  "expression": "Jemanden auf die Palme bringen",
+  "meaning": "Jemanden wütend machen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "20. Jahrhundert",
+  "hook": "Wutentbrannt auf den Baum.",
+  "story": [
+   {
+    "title": "Das Bild",
+    "text": "Wer wütend ist, geht hoch, wie ein Affe, der kreischend auf eine Palme klettert."
+   },
+   {
+    "title": "Die Herkunft",
+    "text": "Die Wendung ist erst im 20. Jahrhundert belegt. Ihre genaue Herkunft ist unklar."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer jemanden auf die Palme bringt, reizt ihn bis zur Weißglut."
+   }
+  ],
+  "today": "Man bringt jemanden auf die Palme, wenn man ihn stark ärgert.",
+  "examples": [
+   "Sein ewiges Zuspätkommen bringt mich auf die Palme.",
+   "Bring mich nicht auf die Palme!"
+  ],
+  "quiz": {
+   "question": "Seit wann ist die Wendung belegt?",
+   "choices": [
+    "Seit dem 20. Jahrhundert",
+    "Seit der Antike",
+    "Seit dem Mittelalter"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-sein-fett-wegbekommen",
+  "expression": "Sein Fett wegbekommen",
+  "meaning": "Seine verdiente Strafe bekommen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Der Anteil am Schlachtfest.",
+  "story": [
+   {
+    "title": "Das Schlachtfest",
+    "text": "Beim Schlachten auf dem Hof erhielt jeder Helfer seinen Anteil am Fleisch und Fett."
+   },
+   {
+    "title": "Der Anteil",
+    "text": "Sein Fett wegbekommen hieß zunächst: seinen Teil bekommen."
+   },
+   {
+    "title": "Ironie",
+    "text": "Ironisch wurde daraus die verdiente Strafe oder Rüge."
+   }
+  ],
+  "today": "Man bekommt sein Fett weg, wenn man zu Recht getadelt wird.",
+  "examples": [
+   "Der Schiedsrichter hat in der Zeitung sein Fett wegbekommen.",
+   "Keine Sorge, der bekommt noch sein Fett weg."
+  ],
+  "quiz": {
+   "question": "Wann bekam man ursprünglich sein Fett?",
+   "choices": [
+    "Beim Schlachtfest",
+    "Beim Gottesdienst",
+    "Beim Militär"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemandem-nicht-grun-sein",
+  "expression": "Jemandem nicht grün sein",
+  "meaning": "Jemanden nicht mögen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Grün steht für Leben und Zuneigung.",
+  "story": [
+   {
+    "title": "Die Farbe",
+    "text": "Grün war im Mittelalter die Farbe der Hoffnung, des Frühlings und der Liebe."
+   },
+   {
+    "title": "Die Zuneigung",
+    "text": "Wer jemandem grün war, war ihm gewogen."
+   },
+   {
+    "title": "Heute",
+    "text": "Heute ist fast nur die Verneinung geblieben: Wer jemandem nicht grün ist, kann ihn nicht leiden."
+   }
+  ],
+  "today": "Man ist jemandem nicht grün, wenn man ihn nicht mag.",
+  "examples": [
+   "Die beiden Nachbarn sind sich nicht grün.",
+   "Der Chef ist ihm nicht grün."
+  ],
+  "quiz": {
+   "question": "Wofür stand Grün im Mittelalter?",
+   "choices": [
+    "Hoffnung und Liebe",
+    "Neid",
+    "Krankheit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-mit-jemandem-ein-huhnchen-rupfen",
+  "expression": "Mit jemandem ein Hühnchen rupfen",
+  "meaning": "Mit jemandem etwas Unangenehmes klären.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "16. Jahrhundert",
+  "hook": "Ein Huhn rupft man nicht zum Spaß.",
+  "story": [
+   {
+    "title": "Das Rupfen",
+    "text": "Ein Huhn zu rupfen ist mühsam und unangenehm."
+   },
+   {
+    "title": "Die Abrechnung",
+    "text": "Mit jemandem ein Hühnchen zu rupfen heißt, mit ihm einen Streit auszutragen."
+   },
+   {
+    "title": "Herkunft",
+    "text": "Die genaue Herkunft ist unklar. Älter ist die Variante „ein Hühnchen zu pflücken haben“."
+   }
+  ],
+  "today": "Man hat mit jemandem ein Hühnchen zu rupfen, wenn man noch etwas mit ihm zu klären hat.",
+  "examples": [
+   "Mit dir habe ich noch ein Hühnchen zu rupfen!",
+   "Sie hat mit ihrem Bruder ein Hühnchen zu rupfen."
+  ],
+  "quiz": {
+   "question": "Was bedeutet die Wendung?",
+   "choices": [
+    "Einen Streit austragen",
+    "Zusammen kochen",
+    "Jagen gehen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemandem-auf-den-zahn-fuhlen",
+  "expression": "Jemandem auf den Zahn fühlen",
+  "meaning": "Jemanden gründlich prüfen.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Der Pferdehändler schaut ins Maul.",
+  "story": [
+   {
+    "title": "Der Pferdemarkt",
+    "text": "Beim Pferdekauf prüfte man die Zähne, um das Alter und die Gesundheit des Tieres zu erkennen."
+   },
+   {
+    "title": "Der Zahnarzt",
+    "text": "Andere verweisen auf den Bader, der einen schmerzenden Zahn abtastete."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer jemandem auf den Zahn fühlt, prüft ihn genau."
+   }
+  ],
+  "today": "Man fühlt jemandem auf den Zahn, wenn man seine Fähigkeiten oder Absichten prüft.",
+  "examples": [
+   "Der Prüfer hat ihr gründlich auf den Zahn gefühlt.",
+   "Wir sollten dem neuen Lieferanten auf den Zahn fühlen."
+  ],
+  "quiz": {
+   "question": "Was verraten die Zähne eines Pferdes?",
+   "choices": [
+    "Alter und Gesundheit",
+    "Farbe",
+    "Rasse"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-einen-zahn-zulegen",
+  "expression": "Einen Zahn zulegen",
+  "meaning": "Schneller machen.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Mittelalter",
+  "hook": "Ein Zahn am Kesselhaken.",
+  "story": [
+   {
+    "title": "Der Kesselhaken",
+    "text": "Über dem offenen Herdfeuer hing der Kochtopf an einem gezahnten Haken, dem Kesselhaken."
+   },
+   {
+    "title": "Der Zahn",
+    "text": "Hängte man den Topf einen Zahn tiefer, kam er näher ans Feuer und kochte schneller."
+   },
+   {
+    "title": "Heute",
+    "text": "Einen Zahn zulegen heißt, das Tempo zu erhöhen. Die Erklärung ist verbreitet, aber nicht gesichert."
+   }
+  ],
+  "today": "Man legt einen Zahn zu, wenn man sich beeilt.",
+  "examples": [
+   "Leg mal einen Zahn zu, sonst verpassen wir den Bus!",
+   "Die Mannschaft hat in der zweiten Halbzeit einen Zahn zugelegt."
+  ],
+  "quiz": {
+   "question": "Woran hing der Topf über dem Feuer?",
+   "choices": [
+    "Am gezahnten Kesselhaken",
+    "An einer Kette",
+    "An einem Seil"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-hopfen-und-malz-verloren",
+  "expression": "Hopfen und Malz verloren",
+  "meaning": "Alle Mühe ist vergeblich.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Ein misslungenes Bier.",
+  "story": [
+   {
+    "title": "Das Brauen",
+    "text": "Bier wird aus Hopfen und Malz gebraut, damals oft im eigenen Haushalt."
+   },
+   {
+    "title": "Der Fehlsud",
+    "text": "Misslang der Sud, waren die teuren Zutaten verloren und das Bier ungenießbar."
+   },
+   {
+    "title": "Heute",
+    "text": "Bei jemandem ist Hopfen und Malz verloren, wenn alle Bemühungen umsonst sind."
+   }
+  ],
+  "today": "Hopfen und Malz verloren heißt: hoffnungslos.",
+  "examples": [
+   "Bei ihm ist Hopfen und Malz verloren.",
+   "Ich hab's versucht, aber da ist Hopfen und Malz verloren."
+  ],
+  "quiz": {
+   "question": "Was braut man aus Hopfen und Malz?",
+   "choices": [
+    "Bier",
+    "Brot",
+    "Wein"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-ein-brett-vor-dem-kopf-haben",
+  "expression": "Ein Brett vor dem Kopf haben",
+  "meaning": "Begriffsstutzig sein.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Das Brett vor den Augen des Ochsen.",
+  "story": [
+   {
+    "title": "Der Ochse",
+    "text": "Störrischen Ochsen band man ein Brett vor die Stirn, damit sie ruhig blieben und nur nach unten sahen."
+   },
+   {
+    "title": "Der Blick",
+    "text": "Mit dem Brett vor dem Kopf sah das Tier nicht, was vor ihm lag."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer ein Brett vor dem Kopf hat, versteht das Offensichtliche nicht."
+   }
+  ],
+  "today": "Man hat ein Brett vor dem Kopf, wenn man auf der Leitung steht.",
+  "examples": [
+   "Heute habe ich ein Brett vor dem Kopf.",
+   "Hast du ein Brett vor dem Kopf? Die Lösung liegt auf der Hand!"
+  ],
+  "quiz": {
+   "question": "Wem band man ein Brett vor den Kopf?",
+   "choices": [
+    "Dem Ochsen",
+    "Dem Hund",
+    "Dem Huhn"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-jemandem-die-daumen-drucken",
+  "expression": "Jemandem die Daumen drücken",
+  "meaning": "Jemandem Glück wünschen.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Antike",
+  "hook": "Der Daumen im Amphitheater.",
+  "story": [
+   {
+    "title": "Die Arena",
+    "text": "Eine verbreitete, aber umstrittene Erklärung führt die Geste auf die römischen Gladiatorenkämpfe zurück."
+   },
+   {
+    "title": "Der Volksglaube",
+    "text": "Wahrscheinlicher ist der germanische Volksglaube: Der Daumen galt als Glücksfinger, und wer ihn festhielt, bannte böse Geister."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer jemandem die Daumen drückt, wünscht ihm Erfolg."
+   }
+  ],
+  "today": "Man drückt jemandem die Daumen, wenn man ihm Glück wünscht.",
+  "examples": [
+   "Ich drücke dir für die Prüfung die Daumen!",
+   "Alle drücken der Mannschaft die Daumen."
+  ],
+  "quiz": {
+   "question": "Welcher Finger galt im Volksglauben als Glücksfinger?",
+   "choices": [
+    "Der Daumen",
+    "Der kleine Finger",
+    "Der Zeigefinger"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-tomaten-auf-den-augen-haben",
+  "expression": "Tomaten auf den Augen haben",
+  "meaning": "Etwas Offensichtliches nicht sehen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "20. Jahrhundert",
+  "hook": "Rote, verquollene Augen.",
+  "story": [
+   {
+    "title": "Die Augen",
+    "text": "Müde oder verweinte Augen sind rot und geschwollen, fast wie kleine Tomaten."
+   },
+   {
+    "title": "Der Blick",
+    "text": "Mit solchen Augen sieht man nichts."
+   },
+   {
+    "title": "Herkunft",
+    "text": "Die Wendung ist im 20. Jahrhundert entstanden; die genaue Herleitung ist unsicher."
+   }
+  ],
+  "today": "Man hat Tomaten auf den Augen, wenn man etwas Naheliegendes übersieht.",
+  "examples": [
+   "Hast du Tomaten auf den Augen? Das Schild ist doch riesig!",
+   "Ich hatte wohl Tomaten auf den Augen."
+  ],
+  "quiz": {
+   "question": "Was bedeutet die Wendung?",
+   "choices": [
+    "Etwas übersehen",
+    "Gut kochen",
+    "Weinen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-seinen-senf-dazugeben",
+  "expression": "Seinen Senf dazugeben",
+  "meaning": "Ungefragt seine Meinung äußern.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "17. Jahrhundert",
+  "hook": "Senf zu jedem Gericht.",
+  "story": [
+   {
+    "title": "Der Senf",
+    "text": "Im 17. Jahrhundert war Senf eine beliebte Würze, die Wirte zu fast jedem Gericht reichten, ob gewünscht oder nicht."
+   },
+   {
+    "title": "Der Überfluss",
+    "text": "Der ungefragte Senf wurde zum Bild des ungefragten Kommentars."
+   },
+   {
+    "title": "Heute",
+    "text": "Wer seinen Senf dazugibt, mischt sich mit seiner Meinung ein."
+   }
+  ],
+  "today": "Man gibt seinen Senf dazu, wenn man ungefragt mitredet.",
+  "examples": [
+   "Jeder muss seinen Senf dazugeben.",
+   "Darf ich auch meinen Senf dazugeben?"
+  ],
+  "quiz": {
+   "question": "Wann war Senf eine beliebte Würze, die zu allem gereicht wurde?",
+   "choices": [
+    "Im 17. Jahrhundert",
+    "In der Steinzeit",
+    "Im 21. Jahrhundert"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-geht-uber-die-hutschnur",
+  "expression": "Etwas geht über die Hutschnur",
+  "meaning": "Etwas geht zu weit.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Das Wasser bis zur Hutschnur.",
+  "story": [
+   {
+    "title": "Das Wasserrecht",
+    "text": "Eine Erklärung verweist auf das Wasserrecht im Egerland: Ein Bauer durfte Wasser nur so dick wie eine Hutschnur entnehmen."
+   },
+   {
+    "title": "Die Hutschnur",
+    "text": "Andere sagen, das Wasser stehe einem bis zur Hutschnur, also bis zum Kinn, wo die Hutschnur endet."
+   },
+   {
+    "title": "Umstritten",
+    "text": "Keine Deutung ist gesichert. Was über die Hutschnur geht, übersteigt jedes Maß."
+   }
+  ],
+  "today": "Etwas geht über die Hutschnur, wenn es das erträgliche Maß übersteigt.",
+  "examples": [
+   "Die neuen Preise gehen über die Hutschnur.",
+   "Sein Verhalten geht mir über die Hutschnur."
+  ],
+  "quiz": {
+   "question": "Was ist an der Herkunft sicher?",
+   "choices": [
+    "Keine Deutung ist gesichert",
+    "Sie stammt aus Bayern",
+    "Sie ist aus dem Englischen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-fur-einen-appel-und-ein-ei-kaufen",
+  "expression": "Etwas für einen Appel und ein Ei kaufen",
+  "meaning": "Etwas sehr billig kaufen.",
+  "level": 1,
+  "theme": "trade",
+  "era": "19. Jahrhundert",
+  "hook": "Der Preis eines Apfels und eines Eis.",
+  "story": [
+   {
+    "title": "Der Hof",
+    "text": "Auf dem Land waren Äpfel und Eier reichlich vorhanden und fast wertlos."
+   },
+   {
+    "title": "Der Preis",
+    "text": "Etwas für einen Apfel und ein Ei zu bekommen hieß, fast nichts dafür zu zahlen."
+   },
+   {
+    "title": "Die Form",
+    "text": "Das norddeutsche „Appel“ zeigt die niederdeutsche Herkunft der Wendung."
+   }
+  ],
+  "today": "Man kauft etwas für einen Appel und ein Ei, wenn es spottbillig ist.",
+  "examples": [
+   "Das Fahrrad hab ich für einen Appel und ein Ei bekommen.",
+   "Sie haben das Haus für einen Appel und ein Ei verkauft."
+  ],
+  "quiz": {
+   "question": "Woher stammt die Form „Appel“?",
+   "choices": [
+    "Aus dem Niederdeutschen",
+    "Aus dem Englischen",
+    "Aus dem Schweizerdeutschen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-leben-wie-gott-in-frankreich",
+  "expression": "Leben wie Gott in Frankreich",
+  "meaning": "Im Überfluss leben.",
+  "level": 2,
+  "theme": "church",
+  "era": "Unklar",
+  "hook": "Warum ausgerechnet Frankreich?",
+  "story": [
+   {
+    "title": "Frankreich",
+    "text": "Frankreich galt als Land der Genüsse: Wein, gutes Essen, Lebensart."
+   },
+   {
+    "title": "Die Revolution",
+    "text": "Eine Erklärung: Nach der Revolution war Gott in Frankreich „entmachtet“ und hatte nichts mehr zu tun; er konnte sich erholen."
+   },
+   {
+    "title": "Umstritten",
+    "text": "Die Herkunft ist nicht geklärt und die Wendung womöglich älter. Wer wie Gott in Frankreich lebt, genießt sorglos."
+   }
+  ],
+  "today": "Man lebt wie Gott in Frankreich, wenn man sich alles gönnt.",
+  "examples": [
+   "Im Urlaub haben wir gelebt wie Gott in Frankreich.",
+   "Seit der Erbschaft lebt er wie Gott in Frankreich."
+  ],
+  "quiz": {
+   "question": "Wofür galt Frankreich?",
+   "choices": [
+    "Für ein Land der Genüsse",
+    "Für ein armes Land",
+    "Für ein kaltes Land"
+   ],
+   "answer": 0
+  }
  }
 ]
