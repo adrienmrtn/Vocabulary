@@ -494,13 +494,10 @@ struct DailyPage: View {
                 WavyLine()
                     .stroke(Color.brandBlue, style: StrokeStyle(lineWidth: 3, lineCap: .round))
                     .frame(width: 230, height: 12)
-                HStack(spacing: 6) {
-                    Text(word.pronunciation.isEmpty ? word.partOfSpeech : "\(word.partOfSpeech) · \(ipaText(word.pronunciation))")
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                    Image(systemName: "speaker.wave.2")
-                        .foregroundStyle(Color.brandBlue)
-                }
+                // No pronunciation and no speaker in the onboarding demo.
+                Text(word.partOfSpeech)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
                 .font(.figtree(17))
                 .foregroundStyle(Color.muted)
                 .padding(.top, 6)

@@ -1536,13 +1536,10 @@ struct LessonDemoPage: View {
         }
     }
 
-    /// The word, how it sounds, and what it means.
+    /// The word and what it means. No voice and no pronunciation here: the
+    /// demo stays silent and reads at a glance.
     private var definitionView: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Button {
-                Haptics.tap()
-                Speaker.shared.say(word)
-            } label: {
                 VStack(spacing: 8) {
                     if let kicker = wordStep?.kicker {
                         Text(kicker.uppercased(with: Translations.locale))
@@ -1555,17 +1552,6 @@ struct LessonDemoPage: View {
                         .foregroundStyle(Color.ink)
                         .lineLimit(1)
                         .minimumScaleFactor(0.5)
-                    if let meta = card?.reading ?? wordStep?.meta ?? lesson?.pronunciation {
-                        HStack(spacing: 6) {
-                            Text(meta)
-                                .font(.figtree(15))
-                                .foregroundStyle(Color.muted)
-                                .multilineTextAlignment(.center)
-                            Image(systemName: "speaker.wave.2.fill")
-                                .font(.system(size: 14, weight: .semibold))
-                                .foregroundStyle(Color.brandBlue)
-                        }
-                    }
                 }
                 .padding(.vertical, 28)
                 .padding(.horizontal, 20)
@@ -1573,13 +1559,10 @@ struct LessonDemoPage: View {
                 .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color.white))
                 .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 2))
                 .shadow(color: Color.blueDark.opacity(0.12), radius: 14, y: 8)
-            }
-            .buttonStyle(PressStyle())
-            .modifier(Pop(delay: 0.05))
+                .modifier(Pop(delay: 0.05))
             section(tr("What it means"), icon: "obj_openbook", text: definition ?? storyText, tint: Color.blueTint)
                 .rise(0.25)
         }
-        .onAppear { Speaker.shared.say(word) }
     }
 
     /// Where the word comes from, its pieces laid side by side when the lesson cuts it.
