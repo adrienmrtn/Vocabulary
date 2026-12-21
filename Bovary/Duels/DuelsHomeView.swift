@@ -184,7 +184,7 @@ struct DuelsHomeView: View {
     private func pageHeader(_ home: DuelHome) -> some View {
         HStack(alignment: .center, spacing: 12) {
             Text(languageManager.text("tab.duels"))
-                .font(DS.title(.largeTitle, .medium))
+                .font(.slab(32))
                 .foregroundStyle(DS.ink)
             Spacer()
             DuelTrophyCount(value: heroGain?.trophies ?? home.profile.trophies, size: 14)
@@ -383,6 +383,36 @@ struct DuelsHomeView: View {
 
     private var playButton: some View {
         VStack(spacing: 8) {
+            // Bovary invites to the duel, and says what the last one was about.
+            HStack(alignment: .center, spacing: 10) {
+                Mascot(size: 44, pose: "cheer")
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(tr("Who masters the language best? Pick a subject and challenge a reader."))
+                        .font(.figtree(14, .semibold))
+                        .foregroundStyle(Color.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                    let topic = DuelTopic.current
+                    HStack(spacing: 5) {
+                        Image(topic.art)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 14, height: 14)
+                        Text(topic.title)
+                            .font(.figtree(11, .bold))
+                            .foregroundStyle(topic.color)
+                            .lineLimit(1)
+                    }
+                    .padding(.horizontal, 8)
+                    .padding(.vertical, 3)
+                    .background(Capsule().fill(topic.tint))
+                }
+                .padding(12)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.mist))
+            }
+            .padding(.bottom, 6)
+            .accessibilityElement(children: .combine)
+
             Button {
                 DuelHaptics.countdown(final: true)
                 showFlow = true

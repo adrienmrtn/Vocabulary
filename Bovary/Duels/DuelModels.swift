@@ -154,7 +154,9 @@ enum DuelQuestionKind: String, Codable, Sendable {
 struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
     let id: String
     let kind: DuelQuestionKind
-    /// Bovary's subject: meanings, synonyms, origins, speeches, quotes, expressions.
+    /// Bovary's subject: meanings, synonyms, origins, speeches, quotes, expressions, and the
+    /// Practice exercises (w_odd, w_better, w_used, w_pairs, e_gap, e_era, e_origin, q_gap,
+    /// q_lit, q_tf, s_gap, s_title, s_tf).
     let subject: String?
     /// What is asked, as a key of the app's texts ("word_meaning", "speech_year"…).
     let prompt: String?
@@ -195,6 +197,8 @@ struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
             switch option {
             case "#true": return tr("True")
             case "#false": return tr("False")
+            case "#well_used": return tr("Well used")
+            case "#misused": return tr("Misused")
             default: return option
             }
         }
@@ -225,6 +229,19 @@ struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
         case "expression_from_meaning": return tr("Which expression means this?")
         case "expression_meaning_tf": return tr("Does this expression mean this?")
         case "expression_story": return tr("Which expression does this story tell?")
+        // The Practice exercises, as duel questions.
+        case "odd_one": return tr("Which one doesn't belong?")
+        case "say_better": return tr("Say it better: which word could replace the one in quotes?")
+        case "well_used": return tr("Is the word in quotes well used here?")
+        case "word_pair": return tr("Which pair goes together?")
+        case "quote_word": return tr("Which word is missing from this line?")
+        case "quote_gap": return tr("Which word is missing from the quote?")
+        case "speech_complete": return tr("Which word is missing from the speech?")
+        case "speech_line_title": return tr("Which speech is this line from?")
+        case "speech_line_speaker_tf": return tr("Did they say it?")
+        case "expression_complete": return tr("Complete the expression")
+        case "expression_era": return tr("Where does this expression come from?")
+        case "expression_origin": return tr("Which expression was born from this story?")
         default: return ""
         }
     }
@@ -234,7 +251,8 @@ struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
         guard !question.isEmpty else { return "" }
         switch prompt {
         case "speech_line_year", "speech_line_speaker", "quote_author", "quote_author_tf", "quote_year",
-             "quote_complete":
+             "quote_complete", "quote_word", "quote_gap", "speech_complete", "speech_line_title",
+             "speech_line_speaker_tf":
             let bare = question.trimmingCharacters(in: CharacterSet(charactersIn: "«»“”„\"「」 \u{00A0}"))
             return Quotes.wrap(bare)
         default:

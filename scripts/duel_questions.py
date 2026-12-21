@@ -22,6 +22,18 @@ app, `asset:<name>`), slider (a year: the speech or the quote's date).
 Each row stores a `prompt` key (the app words it in the member's language, e.g.
 `word_meaning` → "What does “%@” mean?") and the `question` text in the pool's language;
 true/false rows carry the statement to judge in `detail` and the options `#true`/`#false`.
+
+Themes (the subject a member picks before a duel; `public.duel_subject_theme` on the server):
+  words       meanings, synonyms, origins, w_odd, w_better, w_used, w_pairs
+  expressions expressions, e_gap, e_era, e_origin
+  quotes      quotes, q_gap, q_lit, q_tf
+  speeches    speeches, s_gap, s_title, s_tf
+The w_/e_/q_/s_ subjects are the Practice exercises (odd one out, say it better, well used?,
+pairs, fill the gap, well said?, missing word, who said it…) asked as duel questions.
+
+    python3 scripts/duel_questions.py --upload       # writes supabase/duel_data/*.sql (new subjects
+                                                     # only, 250 rows per file: upsert, no deletes)
+    python3 scripts/duel_questions.py --upload --all # the whole pool, same chunks
 """
 import hashlib
 import json
@@ -447,7 +459,241 @@ def build(lang):
         if hook and not gives_away(name, hook):
             pool.choice(e["id"] + "#hook", "expressions", "expression_story", level + 1, hook, name, names,
                         explanation=f"{name}: {meaning}")
+    return build_exercises(pool, lang, words, lessons, expressions)
+
+
+# MARK: - The Practice exercises as duel questions
+
+QUOTE_PAIRS = {"fr": ("« ", " »"), "de": ("„", "“"), "ja": ("「", "」"), "pl": ("„", "”"), "cs": ("„", "“"),
+               "sk": ("„", "“"), "sl": ("»", "«"), "hr": ("„", "“"), "hu": ("„", "”"), "ro": ("„", "”"),
+               "ru": ("«", "»"), "el": ("«", "»"), "es": ("«", "»"), "pt-PT": ("«", "»"), "it": ("«", "»"),
+               "nb": ("«", "»"), "da": ("»", "«"), "sv": ("”", "”"), "fi": ("”", "”"), "tr": ("“", "”"),
+               "ar": ("«", "»"), "he": ("„", "”")}
+
+BLANK = "＿＿＿"
+
+
+def wrap(lang, text):
+    left, right = QUOTE_PAIRS.get(lang, ("“", "”"))
+    return f"{left}{text}{right}"
+
+
+def find(lang, needle, text):
+    """Where `needle` stands in `text` as a whole word (anywhere in Japanese), or None."""
+    if not needle or not text:
+        return None
+    if lang == "ja":
+        i = text.find(needle)
+        return (i, i + len(needle)) if i >= 0 else None
+    m = re.search(r"(?<!\w)" + re.escape(needle) + r"(?!\w)", text, re.I)
+    return (m.start(), m.end()) if m else None
+
+
+def swap(lang, text, needle, replacement):
+    span = find(lang, needle, text)
+    if not span:
+        return None
+    return text[:span[0]] + replacement + text[span[1]:]
+
+
+def gap_word(lang, text, rng, skip_last=False):
+    """A word worth hiding in a line: one of its longest, never a name, rarely the last."""
+    if lang == "ja":
+        return None
+    tokens = [t.strip(".,;:!?…«»“”„\"'()[]—–-") for t in text.split()]
+    if skip_last and len(tokens) > 3:
+        tokens = tokens[:-1]
+    words = [t for t in tokens if len(t) >= 5 and not t[:1].isupper() and not any(c.isdigit() for c in t)]
+    if not words:
+        return None
+    words.sort(key=len, reverse=True)
+    return rng.choice(words[:3])
+
+
+def build_exercises(pool, lang, words, lessons, expressions):
+    lemmas = [w["lemma"] for w in words]
+
+    def word_level(w, bump=0):
+        return 1 + 2 * (int(w.get("level", 2)) - 1) + 1 + bump
+
+    def same_pos(w):
+        return [x for x in words if x is not w and x.get("part_of_speech") == w.get("part_of_speech")] \
+            or [x for x in words if x is not w]
+
+    for w in words:
+        lemma = w["lemma"]
+        synonyms = [s for s in w.get("synonyms") or [] if s and s.casefold() != lemma.casefold()]
+        others = same_pos(w)
+        other_lemmas = [x["lemma"] for x in others]
+        close = {s.casefold() for s in synonyms} | {lemma.casefold()}
+        example = clean(w.get("example"))
+        explain = f"{lemma}: {clean(w.get('definition'))}" if w.get("definition") else None
+
+        # Odd one out: the word, two of its synonyms and a stranger.
+        if len(synonyms) >= 2:
+            rng = pool.rng(lemma + "|odd")
+            strangers = [x for x in other_lemmas if x.casefold() not in close
+                         and not any(x.casefold() == s.casefold() for o in others if o["lemma"] == lemma
+                                     for s in o.get("synonyms") or [])]
+            if strangers:
+                intruder = rng.choice(strangers)
+                pool.choice(lemma, "w_odd", "odd_one", word_level(w, 1), "", intruder,
+                            [lemma, synonyms[0], synonyms[1]],
+                            explanation=f"{lemma} ≈ {', '.join(synonyms[:2])} · {intruder}")
+
+        # Say it better: the word's sentence with a plainer word in its place.
+        if synonyms and example:
+            plain = synonyms[-1]
+            sentence = swap(lang, example, lemma, wrap(lang, plain))
+            if sentence:
+                pool.choice(lemma, "w_better", "say_better", word_level(w, 1), sentence, lemma,
+                            other_lemmas + lemmas, explanation=example)
+
+        # Well used? The word in its own sentence, or slipped into another word's.
+        if example:
+            rng = pool.rng(lemma + "|used")
+            marked = wrap(lang, lemma)
+            right = swap(lang, example, lemma, marked)
+            wrong = None
+            if rng.random() < 0.5:
+                for o in rng.sample(others, min(len(others), 8)):
+                    wrong = swap(lang, clean(o.get("example")), o["lemma"], marked)
+                    if wrong:
+                        break
+            if wrong:
+                pool.add(lemma, "w_used", "true_false", "well_used", word_level(w), wrong,
+                         options=["#well_used", "#misused"], correct_index=1, explanation=explain)
+            elif right:
+                pool.add(lemma, "w_used", "true_false", "well_used", word_level(w, -1), right,
+                         options=["#well_used", "#misused"], correct_index=0, explanation=explain)
+
+        # Pairs: which two words go together?
+        if synonyms:
+            rng = pool.rng(lemma + "|pair")
+            fakes = []
+            for o in rng.sample(others, min(len(others), 12)):
+                o_syn = [s for s in o.get("synonyms") or [] if s]
+                if not o_syn:
+                    continue
+                partner = rng.choice([x for x in words if x is not o and x is not w and x.get("synonyms")] or [w])
+                fake_syn = (partner.get("synonyms") or [""])[0]
+                if fake_syn and fake_syn.casefold() not in {s.casefold() for s in o_syn} \
+                        and fake_syn.casefold() != o["lemma"].casefold():
+                    fakes.append(f"{o['lemma']} — {fake_syn}")
+            pool.choice(lemma, "w_pairs", "word_pair", word_level(w), "", f"{lemma} — {synonyms[0]}", fakes,
+                        explanation=f"{lemma} ≈ {', '.join(synonyms[:3])}")
+
+        # A line of literature with the word missing (q_lit) and "did they write it?" (q_tf).
+        quote, author = clean(w.get("quote")), source_author(w.get("quote_source"))
+        if quote and author and len(quote) <= 260:
+            blanked = swap(lang, quote, lemma, BLANK)
+            if blanked:
+                pool.choice(lemma, "q_lit", "quote_word", word_level(w, 1), blanked, lemma,
+                            other_lemmas + lemmas, detail=author, explanation=clean(w.get("quote_source")))
+
+    quoted = [(w, clean(w.get("quote")), source_author(w.get("quote_source"))) for w in words]
+    quoted = [(w, q, a) for w, q, a in quoted if q and a and len(q) <= 220]
+    authors = sorted({a for _, _, a in quoted})
+    for w, quote, author in quoted:
+        rng = pool.rng(w["lemma"] + "|qtf")
+        shown = author if rng.random() < 0.5 else rng.choice([a for a in authors if a != author] or [author])
+        pool.true_false(w["lemma"], "q_tf", "quote_author_tf", 3 + int(w.get("level", 2)), quote, shown,
+                        shown == author, clean(w.get("quote_source")))
+
+    # Quote lessons: a word missing inside the line.
+    quote_lessons = [(l, first_quote(l) or clean(l["title"]), split_hand(l.get("hand", ""))[0])
+                     for l in lessons if l.get("kind") == "quote"]
+    fillers = [t.strip(".,;:!?…«»“”„\"'") for _, q, _ in quote_lessons for t in q.split()]
+    fillers = [f for f in fillers if len(f) >= 5] + [x for x in lemmas if " " not in x]
+    for l, text, who in quote_lessons:
+        rng = pool.rng(l["id"] + "|gap")
+        word = gap_word(lang, text, rng, skip_last=True)
+        blanked = swap(lang, text, word, BLANK) if word else None
+        if blanked:
+            pool.choice(l["id"], "q_gap", "quote_gap", 4, blanked, word, fillers, detail=who,
+                        explanation=clean(l.get("hand")))
+
+    # Speeches: the missing word, which speech a line belongs to, true or false on the speaker.
+    speeches = []
+    for l in lessons:
+        if l.get("kind") == "speech":
+            who, year = split_hand(l.get("hand", ""))
+            speeches.append((l, clean(l["title"]), who, first_quote(l)))
+    titles = [t for _, t, _, _ in speeches]
+    speakers = sorted({who for _, _, who, _ in speeches if who})
+    words_in_lines = [t.strip(".,;:!?…«»“”„\"'") for *_, line in speeches if line for t in line.split()]
+    words_in_lines = [x for x in words_in_lines if len(x) >= 5] + [x for x in lemmas if " " not in x]
+    for l, title, who, line in speeches:
+        hand = clean(l.get("hand"))
+        if not line or len(line) > 220:
+            continue
+        rng = pool.rng(l["id"] + "|sgap")
+        word = gap_word(lang, line, rng, skip_last=True)
+        blanked = swap(lang, line, word, BLANK) if word else None
+        if blanked:
+            pool.choice(l["id"], "s_gap", "speech_complete", 4, blanked, word, words_in_lines, detail=who,
+                        explanation=hand)
+        bare_line, bare_title = clean(line).casefold().rstrip(".!?…"), title.casefold().rstrip(".!?…")
+        if bare_title not in bare_line and bare_line not in bare_title:
+            pool.choice(l["id"], "s_title", "speech_line_title", 4, line, title, titles, explanation=hand)
+        if who:
+            shown = who if rng.random() < 0.5 else rng.choice([s for s in speakers if s != who] or [who])
+            pool.true_false(l["id"], "s_tf", "speech_line_speaker_tf", 3, line, shown, shown == who, hand)
+
+    # Expressions: the missing word, their era, the story they come from.
+    names = [clean(e["expression"]) for e in expressions]
+    eras = sorted({clean(e.get("era")) for e in expressions if e.get("era")})
+    expr_words = [t.strip(".,;:!?…«»“”„\"'") for n in names for t in n.split()]
+    expr_words = [x for x in expr_words if len(x) >= 4]
+    for e in expressions:
+        name, meaning = clean(e["expression"]), clean(e.get("meaning"))
+        level = 2 + 2 * (int(e.get("level", 2)) - 1)
+        explain = f"{name}: {meaning}" if meaning else name
+        rng = pool.rng(e["id"] + "|egap")
+        tokens = [t.strip(".,;:!?…«»“”„\"'") for t in name.split()]
+        candidates = [t for t in tokens if len(t) >= 4]
+        if lang != "ja" and len(tokens) >= 3 and candidates:
+            word = rng.choice(sorted(candidates, key=len, reverse=True)[:2])
+            blanked = swap(lang, name, word, BLANK)
+            if blanked:
+                pool.choice(e["id"], "e_gap", "expression_complete", level + 1, blanked, word,
+                            [x for x in expr_words if x.casefold() != word.casefold()], explanation=explain)
+        era = clean(e.get("era"))
+        if era and len(eras) >= 4:
+            pool.choice(e["id"], "e_era", "expression_era", level + 2, name, era, eras, explanation=explain)
+        story = e.get("story") or []
+        if story:
+            text = clean(story[0].get("text"))
+            if text and len(text) <= 240 and not gives_away(name, text):
+                pool.choice(e["id"], "e_origin", "expression_origin", level + 2, text, name, names,
+                            explanation=explain)
     return pool
+
+
+EXERCISE_SUBJECTS = ("w_", "e_", "q_", "s_")
+DATA = ROOT / "supabase" / "duel_data"
+
+
+def upload_files(pools, everything):
+    """Upsert-only chunks of 250 rows, one language after the other (nothing is deleted)."""
+    DATA.mkdir(parents=True, exist_ok=True)
+    for old in DATA.glob("*.sql"):
+        old.unlink()
+    written = []
+    for _, pool in pools:
+        rows = [r for r in pool.rows if everything or r["subject"].startswith(EXERCISE_SUBJECTS)]
+        code = pool.lang.replace("-", "_").lower()
+        for n, start in enumerate(range(0, len(rows), 250)):
+            chunk = Pool(pool.lang)
+            chunk.rows = rows[start:start + 250]
+            body = pool_sql(chunk).split("\n")
+            # pool_sql opens with a reset of the language: not for an upsert-only upload.
+            body = [b if not b.startswith("-- Rows that left") else "-- Upsert only: nothing is switched off."
+                    for b in body if not b.startswith("UPDATE public.duel_questions SET active = false")]
+            name = f"{code}_{n:02d}.sql"
+            (DATA / name).write_text("\n".join(body) + "\n")
+            written.append((name, len(chunk.rows)))
+    return written
 
 
 def pool_sql(pool):
@@ -484,7 +730,8 @@ def check(pool):
     from collections import Counter
     subjects = Counter(r["subject"] for r in pool.rows)
     kinds = Counter(r["kind"] for r in pool.rows)
-    problems = [f"subject {s}: {n}" for s, n in subjects.items() if n < 15]
+    problems = [f"subject {s}: {n}" for s, n in subjects.items()
+                if n < 15 and not s.startswith(EXERCISE_SUBJECTS)]
     if len(subjects) < 6:
         problems.append(f"only {len(subjects)} subjects")
     for kind, need in (("mcq", 5), ("true_false", 3), ("portrait", 1), ("slider", 2)):
@@ -493,8 +740,36 @@ def check(pool):
     return subjects, kinds, problems
 
 
+THEMES = {"words": ("meanings", "synonyms", "origins", "w_"), "expressions": ("expressions", "e_"),
+          "quotes": ("quotes", "q_"), "speeches": ("speeches", "s_")}
+
+
+def theme_of(subject):
+    for theme, keys in THEMES.items():
+        if subject in keys or any(k.endswith("_") and subject.startswith(k) for k in keys):
+            return theme
+    return None
+
+
+def theme_check(pool):
+    """A themed duel needs, per theme: 20+ questions and 3+ subjects of 5+ (the server pads)."""
+    from collections import Counter, defaultdict
+    by_theme = defaultdict(Counter)
+    for r in pool.rows:
+        by_theme[theme_of(r["subject"])][r["subject"]] += 1
+    out, problems = [], []
+    for theme in THEMES:
+        subjects = by_theme[theme]
+        full = [s for s, n in subjects.items() if n >= 5]
+        out.append(f"{theme}={sum(subjects.values())}/{len(full)}")
+        if sum(subjects.values()) < 20 or len(full) < 3:
+            problems.append(theme)
+    return " ".join(out), problems
+
+
 def main():
     stats_only = "--stats" in sys.argv
+    upload = "--upload" in sys.argv
     failed = False
     pools = []
     for index, lang in enumerate(LANGS):
@@ -503,9 +778,15 @@ def main():
         print(f"{lang:6} {len(pool.rows):5}  " + " ".join(f"{k}={v}" for k, v in sorted(subjects.items()))
               + "  | " + " ".join(f"{k}={v}" for k, v in sorted(kinds.items()))
               + (f"  !! {problems}" if problems else ""))
+        themes, weak = theme_check(pool)
+        print(f"       themes {themes}" + (f"  (thin: {weak})" if weak else ""))
         failed |= bool(problems)
         pools.append((index, pool))
     if stats_only:
+        return
+    if upload:
+        written = upload_files(pools, "--all" in sys.argv)
+        print(f"Wrote {len(written)} files, {sum(n for _, n in written)} rows, in supabase/duel_data/.")
         return
     if failed:
         sys.exit("Some languages lack questions: nothing written.")

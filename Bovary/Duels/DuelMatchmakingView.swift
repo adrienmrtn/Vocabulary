@@ -41,15 +41,33 @@ struct DuelMatchmakingView: View {
                 .frame(height: 44)
                 .overlay {
                     // La ligue dans laquelle la partie se joue.
-                    if league != nil {
-                        Text(DuelFormat.leagueName(league, language: languageManager.current).uppercased(with: Translations.locale))
-                            .font(.jakarta(size: 12, weight: .heavy))
-                            .scriptTracking(1)
-                            .foregroundStyle(DS.accent)
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.7)
-                            .padding(.horizontal, 56)
+                    VStack(spacing: 4) {
+                        if league != nil {
+                            Text(DuelFormat.leagueName(league, language: languageManager.current).uppercased(with: Translations.locale))
+                                .font(.jakarta(size: 12, weight: .heavy))
+                                .scriptTracking(1)
+                                .foregroundStyle(DS.accent)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.7)
+                        }
+                        // The subject picked for this duel.
+                        let topic = DuelTopic.current
+                        HStack(spacing: 5) {
+                            Image(topic.art)
+                                .resizable()
+                                .scaledToFit()
+                                .frame(width: 16, height: 16)
+                            Text(topic.title)
+                                .font(.figtree(12, .bold))
+                                .foregroundStyle(topic.color)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.7)
+                        }
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 4)
+                        .background(Capsule().fill(topic.tint))
                     }
+                    .padding(.horizontal, 56)
                 }
                 .padding(.horizontal, 24)
                 .padding(.top, 8)

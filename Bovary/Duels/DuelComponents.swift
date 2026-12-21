@@ -6,11 +6,12 @@ import UIKit
 /// Les couleurs des illustrations (direction affiche du site) : celles des ligues, des trophées
 /// et des médailles. Le reste de l'interface des duels passe par les jetons `DS`.
 enum DuelPalette {
-    static let saffron = Color(red: 0.949, green: 0.694, blue: 0.204)
-    static let coral = Color(red: 0.878, green: 0.353, blue: 0.227)
-    static let navy = Color(red: 0.102, green: 0.227, blue: 0.420)
-    static let cream = Color(red: 0.984, green: 0.969, blue: 0.937)
-    static let night = Color(red: 0.055, green: 0.098, blue: 0.180)
+    // Sophia's names, Bovary's colours: the duels wear the app's accents.
+    static let saffron = Color.sunYellow
+    static let coral = Color.coral
+    static let navy = Color.brandBlue
+    static let cream = Color.mist
+    static let night = Color.ink
 
     static let confetti: [Color] = [saffron, coral, navy, cream, Color(red: 0.36, green: 0.62, blue: 0.86)]
 }
