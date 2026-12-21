@@ -2074,5 +2074,1115 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "sk-od-annasa-ku-kajfasovi",
+  "expression": "Od Annáša ku Kajfášovi",
+  "meaning": "Byť bezvýsledne posielaný z úradu na úrad.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. storočie",
+  "hook": "Prečo nás úradníci posielajú ako Ježiša vo Veľký piatok?",
+  "story": [
+   {
+    "title": "Noc zatknutia",
+    "text": "Podľa Jánovho evanjelia priviedli Ježiša najprv k Annášovi, svokrovi veľkňaza."
+   },
+   {
+    "title": "Ďalšie dvere",
+    "text": "Annáš ho poslal ku Kajfášovi, potom šiel k Pilátovi i Herodesovi."
+   },
+   {
+    "title": "Úrady",
+    "text": "Slovenčina z toho urobila obraz byrokracie, kde nikto za nič nezodpovedá."
+   }
+  ],
+  "today": "Hovoríme tak, keď nás posielajú z kancelárie do kancelárie.",
+  "examples": [
+   "Chodil som so žiadosťou od Annáša ku Kajfášovi.",
+   "Na úrade nás posielali od Annáša ku Kajfášovi."
+  ],
+  "quiz": {
+   "question": "Ku komu poslal Annáš Ježiša?",
+   "choices": [
+    "Ku Kajfášovi",
+    "K Herodesovi",
+    "K cisárovi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-umyt-si-ruky",
+  "expression": "Umyť si ruky",
+  "meaning": "Zrieknuť sa zodpovednosti.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. storočie",
+  "hook": "Aké gesto rímskeho miestodržiteľa prešlo do jazyka?",
+  "story": [
+   {
+    "title": "Súd",
+    "text": "Podľa Matúšovho evanjelia Pilát vidí, že dav sa búri."
+   },
+   {
+    "title": "Misa s vodou",
+    "text": "Umyje si ruky pred ľuďmi a vyhlási, že je nevinný na krvi toho človeka."
+   },
+   {
+    "title": "Prázdne gesto",
+    "text": "Rozsudok však vynesie. Odvtedy umyť si ruky znamená tváriť sa, že s vecou nemáme nič spoločné."
+   }
+  ],
+  "today": "Hovoríme tak o niekom, kto sa vyhýba zodpovednosti.",
+  "examples": [
+   "Šéf si nad tým umyl ruky.",
+   "Nemôžeš si umyť ruky, bol to tvoj nápad."
+  ],
+  "quiz": {
+   "question": "Kto si podľa evanjelia umyl ruky?",
+   "choices": [
+    "Pilát",
+    "Kajfáš",
+    "Peter"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-neveriaci-tomas",
+  "expression": "Neveriaci Tomáš",
+  "meaning": "Človek, ktorý neuverí, kým sám neuvidí.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. storočie",
+  "hook": "Ktorého apoštola si pamätáme pre jedinú pochybnosť?",
+  "story": [
+   {
+    "title": "Neprítomný",
+    "text": "Podľa Jánovho evanjelia nebol Tomáš s ostatnými, keď sa im zjavil vzkriesený Ježiš."
+   },
+   {
+    "title": "Podmienka",
+    "text": "Povedal, že neuverí, kým nevloží prst do jeho rán."
+   },
+   {
+    "title": "Dôkaz",
+    "text": "O osem dní mu Ježiš rany ukázal. Caravaggio túto scénu namaľoval s nezvyčajným realizmom."
+   }
+  ],
+  "today": "Tak hovoríme skeptikovi, ktorý chce dôkazy.",
+  "examples": [
+   "Nebuď neveriaci Tomáš.",
+   "Ako neveriaci Tomáš chcel vidieť čísla."
+  ],
+  "quiz": {
+   "question": "Čo chcel Tomáš urobiť?",
+   "choices": [
+    "Dotknúť sa rán",
+    "Vidieť hrob",
+    "Počuť anjela"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-marnotratny-syn",
+  "expression": "Márnotratný syn",
+  "meaning": "Človek, ktorý premárnil majetok alebo odišiel a vracia sa skrúšený.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. storočie",
+  "hook": "Prečo otec vystrojil hostinu synovi, ktorý všetko premárnil?",
+  "story": [
+   {
+    "title": "Podobenstvo",
+    "text": "V Lukášovom evanjeliu si mladší syn vypýta dedičstvo a premárni ho v cudzine."
+   },
+   {
+    "title": "Pri svine",
+    "text": "Keď príde hlad, pasie svine a závidí im. Rozhodne sa vrátiť."
+   },
+   {
+    "title": "Hostina",
+    "text": "Otec mu beží naproti a dá zabiť vykŕmené teľa. Rembrandt namaľoval ten návrat na sklonku života."
+   }
+  ],
+  "today": "Dnes tak žartom hovoríme tomu, kto sa po dlhom čase vracia.",
+  "examples": [
+   "Márnotratný syn je späť!",
+   "Vrátil sa do firmy ako márnotratný syn."
+  ],
+  "quiz": {
+   "question": "Čo urobil otec?",
+   "choices": [
+    "Vystrojil hostinu",
+    "Vyhnal ho",
+    "Poslal ho pracovať"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-zaslubena-zem",
+  "expression": "Zasľúbená zem",
+  "meaning": "Miesto, ktoré má splniť všetky sny.",
+  "level": 2,
+  "theme": "church",
+  "era": "Starovek",
+  "hook": "Ako sa biblická krajina stala cieľom všetkých snílkov?",
+  "story": [
+   {
+    "title": "Mojžiš",
+    "text": "Podľa Biblie sľúbil Boh Izraelitom zem „oplývajúcu mliekom a medom“. Mojžiš ich k nej viedol púšťou."
+   },
+   {
+    "title": "Pohľad z hory",
+    "text": "Sám do nej nevstúpil: videl ju len z hory Nebo."
+   },
+   {
+    "title": "Vysťahovalci",
+    "text": "Zasľúbenou zemou sa potom nazývalo každé miesto nádeje, napríklad Amerika pre slovenských vysťahovalcov."
+   }
+  ],
+  "today": "Hovoríme tak o mieste, ktoré láka sľubom lepšieho života.",
+  "examples": [
+   "Pre programátorov je Silicon Valley zasľúbená zem.",
+   "Hľadali svoju zasľúbenú zem za oceánom."
+  ],
+  "quiz": {
+   "question": "Odkiaľ videl Mojžiš zasľúbenú zem?",
+   "choices": [
+    "Z hory Nebo",
+    "Z Jeruzalema",
+    "Z Egypta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-judasov-bozk",
+  "expression": "Judášov bozk",
+  "meaning": "Zrada skrytá za prejavom priateľstva.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. storočie",
+  "hook": "Prečo je najznámejší bozk dejín znamením zrady?",
+  "story": [
+   {
+    "title": "Znamenie",
+    "text": "Podľa evanjelií sa Judáš dohodol s vojakmi: koho pobozkám, ten to je."
+   },
+   {
+    "title": "Getsemani",
+    "text": "V záhrade pristúpil k Ježišovi a pobozkal ho. Vojaci ho hneď zatkli."
+   },
+   {
+    "title": "Cena",
+    "text": "Za zradu dostal tridsať strieborných."
+   }
+  ],
+  "today": "Tak hovoríme o falošnej priazni, za ktorou sa skrýva zrada.",
+  "examples": [
+   "Jeho pochvala bola Judášov bozk.",
+   "Dostal od kolegu Judášov bozk."
+  ],
+  "quiz": {
+   "question": "Koľko strieborných dostal Judáš?",
+   "choices": [
+    "Tridsať",
+    "Desať",
+    "Sto"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-babylonska-veza",
+  "expression": "Babylonské zmätenie jazykov",
+  "meaning": "Situácia, keď si nikto nerozumie.",
+  "level": 2,
+  "theme": "church",
+  "era": "Starovek",
+  "hook": "Prečo ľudia nedostavali vežu až do neba?",
+  "story": [
+   {
+    "title": "Veža",
+    "text": "Podľa knihy Genezis chceli ľudia postaviť vežu, ktorej vrchol by siahal do neba."
+   },
+   {
+    "title": "Trest",
+    "text": "Boh im zmätie jazyky, takže si prestanú rozumieť a stavbu opustia."
+   },
+   {
+    "title": "Bábel",
+    "text": "Mesto dostalo meno Bábel. Príbeh sa spája s babylonskými stupňovitými chrámami."
+   }
+  ],
+  "today": "Hovoríme tak, keď sa ľudia nevedia dohovoriť.",
+  "examples": [
+   "Na porade bolo babylonské zmätenie jazykov.",
+   "V tej diskusii je babylonské zmätenie pojmov."
+  ],
+  "quiz": {
+   "question": "Čo chceli ľudia postaviť?",
+   "choices": [
+    "Vežu do neba",
+    "Archu",
+    "Chrám"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-mana-z-neba",
+  "expression": "Ako mana z neba",
+  "meaning": "Nečakaná a veľmi vítaná pomoc.",
+  "level": 1,
+  "theme": "church",
+  "era": "Starovek",
+  "hook": "Čo jedli Izraeliti štyridsať rokov na púšti?",
+  "story": [
+   {
+    "title": "Hlad",
+    "text": "Podľa knihy Exodus Izraeliti na púšti reptali od hladu."
+   },
+   {
+    "title": "Ranný zázrak",
+    "text": "Každé ráno ležal na zemi biely pokrm, sladký ako med. Nazvali ho mana."
+   },
+   {
+    "title": "Pomoc zhora",
+    "text": "Odvtedy prichádza ako mana z neba všetko, čo pomôže v núdzi."
+   }
+  ],
+  "today": "Hovoríme tak o pomoci, ktorá príde práve včas.",
+  "examples": [
+   "Tá zákazka prišla ako mana z neba.",
+   "Výplata mi prišla ako mana z neba."
+  ],
+  "quiz": {
+   "question": "Akú chuť mala mana?",
+   "choices": [
+    "Sladkú ako med",
+    "Slanú",
+    "Kyslú"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-na-svateho-dindy",
+  "expression": "Na svätého Dindy",
+  "meaning": "Nikdy.",
+  "level": 2,
+  "theme": "church",
+  "era": "Ľudová tradícia",
+  "hook": "Kedy oslavuje sviatok svätec, ktorý neexistuje?",
+  "story": [
+   {
+    "title": "Kalendár svätých",
+    "text": "Kedysi sa termíny počítali podľa sviatkov svätých: na Martina, na Jura."
+   },
+   {
+    "title": "Vymyslený svätec",
+    "text": "Svätý Dindy v kalendári nie je. Termín na jeho sviatok preto nikdy nenastane."
+   },
+   {
+    "title": "Príbuzní",
+    "text": "Podobne sa hovorí „keď na vrbe hrušky zarodia“."
+   }
+  ],
+  "today": "Hovoríme tak o sľube, ktorý sa nesplní.",
+  "examples": [
+   "Peniaze ti vráti na svätého Dindy.",
+   "Opravu sľúbili na svätého Dindy."
+  ],
+  "quiz": {
+   "question": "Kedy je sviatok svätého Dindy?",
+   "choices": [
+    "Nikdy",
+    "V novembri",
+    "Na Vianoce"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-janosikovska-spravodlivost",
+  "expression": "Jánošíkovská spravodlivosť",
+  "meaning": "Brať bohatým a dávať chudobným, často mimo zákona.",
+  "level": 2,
+  "theme": "court",
+  "era": "18. storočie",
+  "hook": "Ako sa zbojník stal symbolom spravodlivosti?",
+  "story": [
+   {
+    "title": "Zbojník",
+    "text": "Juraj Jánošík bol zbojníkom, ktorého v roku 1713 popravili v Liptovskom Mikuláši."
+   },
+   {
+    "title": "Legenda",
+    "text": "Ľudová tradícia z neho urobila hrdinu, ktorý berie bohatým a dáva chudobným."
+   },
+   {
+    "title": "Kult",
+    "text": "Romantici 19. storočia, filmári aj maliari z neho urobili národný symbol."
+   }
+  ],
+  "today": "Hovoríme tak o svojpomocnej spravodlivosti, ktorá obchádza zákon.",
+  "examples": [
+   "Daňové úniky nie sú jánošíkovská spravodlivosť.",
+   "Hral sa na Jánošíka a rozdal zisky zamestnancom."
+  ],
+  "quiz": {
+   "question": "Kde popravili Jánošíka?",
+   "choices": [
+    "V Liptovskom Mikuláši",
+    "V Bratislave",
+    "V Košiciach"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-achillova-pata",
+  "expression": "Achillova päta",
+  "meaning": "Najslabšie miesto.",
+  "level": 1,
+  "theme": "war",
+  "era": "Starovek",
+  "hook": "Prečo mal nezraniteľný hrdina jedno slabé miesto?",
+  "story": [
+   {
+    "title": "Rieka Styx",
+    "text": "Podľa neskoršej verzie mýtu ho matka Thetis ponorila do rieky Styx, aby bol nesmrteľný."
+   },
+   {
+    "title": "Prsty matky",
+    "text": "Držala ho však za pätu, kam voda nedosiahla."
+   },
+   {
+    "title": "Paridov šíp",
+    "text": "Pri Tróji ho šíp princa Parida zasiahol práve do päty."
+   }
+  ],
+  "today": "Tak hovoríme slabine, ktorá môže všetko zničiť.",
+  "examples": [
+   "Obrana je Achillova päta tímu.",
+   "Jeho Achillovou pätou je netrpezlivosť."
+  ],
+  "quiz": {
+   "question": "Kto zabil Achilla?",
+   "choices": [
+    "Paris",
+    "Hektor",
+    "Odyseus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-gordicky-uzol",
+  "expression": "Preťať gordický uzol",
+  "meaning": "Vyriešiť zložitý problém jediným rázným činom.",
+  "level": 2,
+  "theme": "court",
+  "era": "333 pred n. l.",
+  "hook": "Ako Alexander Veľký vyriešil hádanku, ktorú nikto nerozlúštil?",
+  "story": [
+   {
+    "title": "Voz",
+    "text": "V meste Gordion stál starý kráľovský voz priviazaný neobyčajne spleteným uzlom."
+   },
+   {
+    "title": "Veštba",
+    "text": "Kto uzol rozviaže, bude vládnuť Ázii."
+   },
+   {
+    "title": "Meč",
+    "text": "Roku 333 pred n. l. ho Alexander podľa známej verzie jednoducho preťal mečom."
+   }
+  ],
+  "today": "Hovoríme tak o odvážnom, jednoduchom riešení.",
+  "examples": [
+   "Nová riaditeľka preťala gordický uzol.",
+   "Namiesto dlhých rokovaní preťali gordický uzol."
+  ],
+  "quiz": {
+   "question": "Čo mal získať ten, kto uzol rozviaže?",
+   "choices": [
+    "Vládu nad Áziou",
+    "Ruku princeznej",
+    "Zlaté rúno"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-levi-podiel",
+  "expression": "Leví podiel",
+  "meaning": "Najväčšia časť.",
+  "level": 1,
+  "theme": "court",
+  "era": "Starovek",
+  "hook": "Ako lev rozdelil korisť s ostatnými zvieratami?",
+  "story": [
+   {
+    "title": "Bájka",
+    "text": "Vo Faidrovej bájke loví lev spolu s kravou, kozou a ovcou."
+   },
+   {
+    "title": "Delenie",
+    "text": "Korisť rozdelí na štyri diely. Prvý si vezme ako kráľ, druhý ako spoločník, tretí ako najsilnejší."
+   },
+   {
+    "title": "Hrozba",
+    "text": "Kto siahne na štvrtý, nech sa má na pozore."
+   }
+  ],
+  "today": "Dnes tak hovoríme jednoducho o najväčšej časti.",
+  "examples": [
+   "Leví podiel rozpočtu zhltla reklama.",
+   "Leví podiel práce urobila Jana."
+  ],
+  "quiz": {
+   "question": "Kto napísal bájku o levom delení?",
+   "choices": [
+    "Faidros",
+    "Homér",
+    "Vergílius"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-ariadnina-nit",
+  "expression": "Ariadnina niť",
+  "meaning": "Vodidlo, ktoré pomôže z labyrintu alebo zložitej situácie.",
+  "level": 2,
+  "theme": "court",
+  "era": "Starovek",
+  "hook": "Ako sa Théseus dostal z labyrintu?",
+  "story": [
+   {
+    "title": "Labyrint",
+    "text": "Na Kréte žil v bludisku Mínotauros, napoly človek, napoly býk."
+   },
+   {
+    "title": "Klbko",
+    "text": "Kráľovská dcéra Ariadna dala Théseovi klbko nite. Odvíjal ju za sebou."
+   },
+   {
+    "title": "Cesta späť",
+    "text": "Po zabití netvora sa podľa nite vrátil von."
+   }
+  ],
+  "today": "Hovoríme tak o vodidle, ktoré pomôže nájsť riešenie.",
+  "examples": [
+   "Ten list bol Ariadninou niťou vyšetrovania.",
+   "Potrebujem nejakú Ariadninu niť v tých predpisoch."
+  ],
+  "quiz": {
+   "question": "Kto dal Théseovi niť?",
+   "choices": [
+    "Ariadna",
+    "Médeia",
+    "Aténa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-prokrustovo-loze",
+  "expression": "Prokrustovo lôžko",
+  "meaning": "Násilné prispôsobovanie všetkého jednej šablóne.",
+  "level": 3,
+  "theme": "court",
+  "era": "Starovek",
+  "hook": "Ako lupič Prokrustés hostil pocestných?",
+  "story": [
+   {
+    "title": "Lôžko",
+    "text": "Podľa gréckeho mýtu ponúkal Prokrustés pocestným nocľah."
+   },
+   {
+    "title": "Krutá miera",
+    "text": "Kto bol kratší, tomu naťahoval údy. Kto dlhší, tomu ich odsekol."
+   },
+   {
+    "title": "Koniec",
+    "text": "Hrdina Théseus ho napokon potrestal rovnakým spôsobom."
+   }
+  ],
+  "today": "Hovoríme tak o pravidlách, ktoré nútia realitu do vopred danej formy.",
+  "examples": [
+   "Osnovy sú pre talentované deti Prokrustovo lôžko.",
+   "Tabuľky sú Prokrustovo lôžko pre zložitú realitu."
+  ],
+  "quiz": {
+   "question": "Kto potrestal Prokrusta?",
+   "choices": [
+    "Théseus",
+    "Herakles",
+    "Perseus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-za-cisara-pana",
+  "expression": "Za cisára pána",
+  "meaning": "Kedysi dávno, za starých čias.",
+  "level": 1,
+  "theme": "court",
+  "era": "1848–1916",
+  "hook": "Kto bol ten cisár, o ktorom sa hovorí dodnes?",
+  "story": [
+   {
+    "title": "Dlhá vláda",
+    "text": "František Jozef I. vládol od roku 1848 do roku 1916, celých šesťdesiatosem rokov."
+   },
+   {
+    "title": "Celý život",
+    "text": "Pre niekoľko generácií bol cisár jednoducho vždy. Jeho portrét visel v každej škole."
+   },
+   {
+    "title": "Dnes",
+    "text": "Výraz označuje čokoľvek staromódne."
+   }
+  ],
+  "today": "Hovoríme tak o niečom veľmi starom alebo zastaranom.",
+  "examples": [
+   "Tie predpisy sú ešte za cisára pána.",
+   "To auto pamätá časy za cisára pána."
+  ],
+  "quiz": {
+   "question": "Ako dlho vládol František Jozef I.?",
+   "choices": [
+    "68 rokov",
+    "20 rokov",
+    "40 rokov"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-augiasov-chliev",
+  "expression": "Augiášov chliev",
+  "meaning": "Strašný neporiadok, zanedbaný stav.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Starovek",
+  "hook": "Ako Herakles vyčistil chliev, kde sa roky neupratovalo?",
+  "story": [
+   {
+    "title": "Úloha",
+    "text": "Jednou z dvanástich Heraklových úloh bolo vyčistiť chlievy kráľa Augiáša za jediný deň."
+   },
+   {
+    "title": "Tisíce kusov",
+    "text": "Boli v nich tisíce kusov dobytka a hnoj sa nevyvážal celé roky."
+   },
+   {
+    "title": "Rieky",
+    "text": "Herakles odklonil dve rieky a nechal ich pretekať chlievmi."
+   }
+  ],
+  "today": "Hovoríme tak o mieste alebo úrade, kde vládne neporiadok.",
+  "examples": [
+   "Jeho izba je Augiášov chliev.",
+   "Nový minister zdedil Augiášov chliev."
+  ],
+  "quiz": {
+   "question": "Ako Herakles vyčistil chlievy?",
+   "choices": [
+    "Odklonil rieky",
+    "Spálil ich",
+    "Nechal ich vyčistiť otrokmi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-sizyfovska-praca",
+  "expression": "Sizyfovská práca",
+  "meaning": "Nekonečná, márna námaha.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Starovek",
+  "hook": "Prečo valí Sizyfos kameň dodnes?",
+  "story": [
+   {
+    "title": "Trest",
+    "text": "Kráľ Sizyfos podľa mýtu oklamal bohov, dokonca aj smrť."
+   },
+   {
+    "title": "Kameň",
+    "text": "V podsvetí musí valiť obrovský kameň do kopca. Tesne pod vrcholom sa mu vždy zošmykne."
+   },
+   {
+    "title": "Camus",
+    "text": "Filozof Albert Camus napísal, že si Sizyfa musíme predstaviť šťastného."
+   }
+  ],
+  "today": "Hovoríme tak o práci, ktorá nikdy neskončí.",
+  "examples": [
+   "Upratovať s malými deťmi je sizyfovská práca.",
+   "Boj s byrokraciou je sizyfovská práca."
+  ],
+  "quiz": {
+   "question": "Čo musí Sizyfos robiť?",
+   "choices": [
+    "Valiť kameň do kopca",
+    "Nosiť vodu v site",
+    "Strážiť stádo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-tantalove-muky",
+  "expression": "Tantalove muky",
+  "meaning": "Utrpenie človeka, ktorý má túžbu na dosah, ale nemôže ju uspokojiť.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Starovek",
+  "hook": "Čo zažíval kráľ, ktorý stál vo vode a umieral od smädu?",
+  "story": [
+   {
+    "title": "Zločin",
+    "text": "Kráľ Tantalos podľa mýtu skúšal vševedúcnosť bohov."
+   },
+   {
+    "title": "Trest",
+    "text": "V podsvetí stojí po krk vo vode pod stromom s ovocím."
+   },
+   {
+    "title": "Nedosiahnuteľné",
+    "text": "Keď sa zohne piť, voda ustúpi. Keď siahne po ovocí, konáre sa zdvihnú."
+   }
+  ],
+  "today": "Hovoríme tak o mučivej blízkosti niečoho nedosiahnuteľného.",
+  "examples": [
+   "Držať diétu vedľa cukrárne sú Tantalove muky.",
+   "Čakať na výsledky boli Tantalove muky."
+  ],
+  "quiz": {
+   "question": "Kde stojí Tantalos?",
+   "choices": [
+    "Vo vode pod ovocným stromom",
+    "Na hore",
+    "V labyrinte"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-xantipa",
+  "expression": "Xantipa",
+  "meaning": "Hašterivá, uštipačná žena.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "5. storočie pred n. l.",
+  "hook": "Ako sa meno manželky filozofa stalo nadávkou?",
+  "story": [
+   {
+    "title": "Sokratova žena",
+    "text": "Xantipa bola manželkou filozofa Sokrata. Neskorší autori ju opisujú ako hašterivú."
+   },
+   {
+    "title": "Anekdota",
+    "text": "Podľa historky na Sokrata kričala a potom ho poliala vodou. Filozof vraj povedal: po hrmení prichádza dážď."
+   },
+   {
+    "title": "Meno",
+    "text": "Tak sa Xantipa stala menom pre hašterivú ženu."
+   }
+  ],
+  "today": "Dnes je to dosť hrubé označenie, používa sa skôr žartom.",
+  "examples": [
+   "Nebuď xantipa a poď s nami.",
+   "V tej hre hrala xantipu."
+  ],
+  "quiz": {
+   "question": "Čou manželkou bola Xantipa?",
+   "choices": [
+    "Sokratovou",
+    "Platónovou",
+    "Homérovou"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-krokodilie-slzy",
+  "expression": "Krokodílie slzy",
+  "meaning": "Predstieraný, falošný súcit.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Stredovek",
+  "hook": "Plače krokodíl nad svojou obeťou?",
+  "story": [
+   {
+    "title": "Bestiáre",
+    "text": "Stredoveké knihy o ďalekých krajinách tvrdili, že krokodíl plače, keď požiera človeka."
+   },
+   {
+    "title": "Falošný žiaľ",
+    "text": "Plač dravca nad korisťou sa stal obrazom pokrytectva."
+   },
+   {
+    "title": "Biológia",
+    "text": "Krokodílom pri jedle naozaj slzia oči, ale nie od smútku."
+   }
+  ],
+  "today": "Tak hovoríme o niekom, kto predstiera súcit.",
+  "examples": [
+   "Neplač krokodílie slzy.",
+   "Ronil krokodílie slzy nad zatvorenou továrňou."
+  ],
+  "quiz": {
+   "question": "Čo znamenajú krokodílie slzy?",
+   "choices": [
+    "Falošný žiaľ",
+    "Veľkú radosť",
+    "Úprimný smútok"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-labutia-piesen",
+  "expression": "Labutia pieseň",
+  "meaning": "Posledné dielo alebo výkon pred koncom.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Starovek",
+  "hook": "Prečo mala labuť spievať pred smrťou?",
+  "story": [
+   {
+    "title": "Viera",
+    "text": "Starí Gréci verili, že labuť, vták Apolónov, spieva najkrajšie tesne pred smrťou."
+   },
+   {
+    "title": "Sokrates",
+    "text": "V Platónovom *Faidónovi* hovorí Sokrates, že labute spievajú od radosti, lebo idú k bohu."
+   },
+   {
+    "title": "Posledné dielo",
+    "text": "Tak sa labuťou piesňou začalo hovoriť poslednému dielu umelca."
+   }
+  ],
+  "today": "Hovoríme tak o poslednom koncerte či knihe.",
+  "examples": [
+   "Ten koncert bol jeho labuťou piesňou.",
+   "Posledný román bol labuťou piesňou autora."
+  ],
+  "quiz": {
+   "question": "Ktorému bohu patrila labuť?",
+   "choices": [
+    "Apolónovi",
+    "Areovi",
+    "Poseidónovi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-chlieb-a-hry",
+  "expression": "Chlieb a hry",
+  "meaning": "Ľud chce len jedlo a zábavu, nie politiku.",
+  "level": 2,
+  "theme": "stage",
+  "era": "2. storočie",
+  "hook": "Čím si rímski cisári kupovali pokoj?",
+  "story": [
+   {
+    "title": "Satira",
+    "text": "Juvenalis sa vysmieval, že rímsky ľud chce už len dve veci: chlieb a hry."
+   },
+   {
+    "title": "Rozdávanie",
+    "text": "Cisári rozdávali obilie a usporadúvali preteky v Circus Maximus a zápasy gladiátorov."
+   },
+   {
+    "title": "Politika",
+    "text": "Tak odvádzali pozornosť od štátnych vecí."
+   }
+  ],
+  "today": "Hovoríme tak o zábave, ktorá má ľudí odviesť od dôležitých vecí.",
+  "examples": [
+   "Pred voľbami samé slávnosti? Chlieb a hry.",
+   "Televízia nám dáva chlieb a hry."
+  ],
+  "quiz": {
+   "question": "Kde sa v Ríme konali preteky vozov?",
+   "choices": [
+    "V Circus Maximus",
+    "V Panteóne",
+    "Na Kapitole"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-pandorina-skrinka",
+  "expression": "Otvoriť Pandorinu skrinku",
+  "meaning": "Spustiť rad nečakaných problémov.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Starovek",
+  "hook": "Čo bolo v nádobe, ktorú žena nesmela otvoriť?",
+  "story": [
+   {
+    "title": "Dar bohov",
+    "text": "Podľa Hésioda poslal Zeus na zem Pandoru s nádobou, ktorú nesmela otvoriť."
+   },
+   {
+    "title": "Zvedavosť",
+    "text": "Pandora ju otvorila a von vyleteli všetky zlá sveta."
+   },
+   {
+    "title": "Nádej",
+    "text": "Na dne zostala len nádej."
+   }
+  ],
+  "today": "Hovoríme tak o rozhodnutí, ktoré spustí reťaz problémov.",
+  "examples": [
+   "Tým zákonom otvorili Pandorinu skrinku.",
+   "Tá otázka otvorila Pandorinu skrinku."
+  ],
+  "quiz": {
+   "question": "Čo zostalo na dne?",
+   "choices": [
+    "Nádej",
+    "Láska",
+    "Múdrosť"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-medzi-scyllou-a-charybdou",
+  "expression": "Medzi Scyllou a Charybdou",
+  "meaning": "Medzi dvoma rovnako veľkými nebezpečenstvami.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Starovek",
+  "hook": "Kadiaľ preplával Odyseus medzi dvoma netvormi?",
+  "story": [
+   {
+    "title": "Úžina",
+    "text": "V Homérovej *Odysei* musí Odyseus preplávať úžinou, kde na jednej strane čaká šesťhlavá Scylla."
+   },
+   {
+    "title": "Vír",
+    "text": "Na druhej strane je Charybda, vír, ktorý pohlcuje lode."
+   },
+   {
+    "title": "Voľba",
+    "text": "Odyseus volí menšie zlo a pláva bližšie k Scylle."
+   }
+  ],
+  "today": "Hovoríme tak o voľbe medzi dvoma zlami.",
+  "examples": [
+   "Firma je medzi Scyllou a Charybdou.",
+   "Ocitol sa medzi Scyllou a Charybdou."
+  ],
+  "quiz": {
+   "question": "Čo je Charybda?",
+   "choices": [
+    "Vír",
+    "Drak",
+    "Útes"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-mat-fortiel",
+  "expression": "Mať fortieľ",
+  "meaning": "Mať zručnosť a praktický dôvtip.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Remeselná tradícia",
+  "hook": "Ako sa z nemeckej „výhody“ stal slovenský remeselný um?",
+  "story": [
+   {
+    "title": "Remeselníci",
+    "text": "V cechových dielňach sa tovariši učili od majstrov nielen remeslo, ale aj triky."
+   },
+   {
+    "title": "Slovo",
+    "text": "Fortieľ prišiel z nemčiny, z Vorteil, výhoda. Kto mal fortieľ, poznal výhodný spôsob."
+   },
+   {
+    "title": "Drotári",
+    "text": "Slovenskí drotári, ktorí chodili po celej Európe opravovať hrnce, boli známi práve fortieľom."
+   }
+  ],
+  "today": "Hovoríme tak o niekom šikovnom.",
+  "examples": [
+   "Dedo mal fortieľ, opravil všetko.",
+   "Na túto prácu treba fortieľ."
+  ],
+  "quiz": {
+   "question": "Z akého slova pochádza fortieľ?",
+   "choices": [
+    "Z nemeckého Vorteil",
+    "Z latinského fortis",
+    "Z francúzskeho fort"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-drotar",
+  "expression": "Chodiť po svete ako drotár",
+  "meaning": "Putovať ďaleko za prácou.",
+  "level": 2,
+  "theme": "trade",
+  "era": "18.–19. storočie",
+  "hook": "Kto opravoval hrnce od Paríža po Petrohrad?",
+  "story": [
+   {
+    "title": "Kysuce",
+    "text": "Z chudobných dedín na Kysuciach a v Trenčianskom kraji odchádzali muži do sveta ako drotári."
+   },
+   {
+    "title": "Remeslo",
+    "text": "Drôtom opravovali rozbité hrnce a vyrábali drôtené predmety."
+   },
+   {
+    "title": "Svet",
+    "text": "Došli až do Ruska aj Ameriky. Drotár sa stal symbolom slovenskej šikovnosti a chudoby zároveň."
+   }
+  ],
+  "today": "Hovoríme tak o niekom, kto ide ďaleko za prácou.",
+  "examples": [
+   "Strýko chodil po svete ako drotár.",
+   "Dnes chodia mladí za prácou ako kedysi drotári."
+  ],
+  "quiz": {
+   "question": "Z ktorého regiónu pochádzalo veľa drotárov?",
+   "choices": [
+    "Z Kysúc",
+    "Zo Záhoria",
+    "Zo Spiša"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-svata-prostota",
+  "expression": "Svätá prostota!",
+  "meaning": "Povzdych nad dobromyseľnou, no škodlivou naivitou.",
+  "level": 2,
+  "theme": "church",
+  "era": "1415",
+  "hook": "Čo vraj zvolal Ján Hus na hranici?",
+  "story": [
+   {
+    "title": "Kostnica",
+    "text": "Českého kazateľa Jána Husa odsúdil koncil v Kostnici a 6. júla 1415 ho upálili."
+   },
+   {
+    "title": "Starenka",
+    "text": "Podľa legendy prišla k hranici starenka a horlivo prihodila do ohňa polienko."
+   },
+   {
+    "title": "Latinsky",
+    "text": "Hus vraj zvolal: O sancta simplicitas! Svätá prostota! Historici považujú scénu za legendu, ale výrok žije ďalej."
+   }
+  ],
+  "today": "Hovoríme tak, keď niekto v dobrej viere robí niečo hlúpe.",
+  "examples": [
+   "Svätá prostota, on tomu podvodníkovi naozaj veril!",
+   "Poslala heslo e-mailom. Svätá prostota."
+  ],
+  "quiz": {
+   "question": "Kde upálili Jána Husa?",
+   "choices": [
+    "V Kostnici",
+    "V Prahe",
+    "V Ríme"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-zlate-teliatko",
+  "expression": "Klaňať sa zlatému teľaťu",
+  "meaning": "Uctievať peniaze a bohatstvo.",
+  "level": 2,
+  "theme": "church",
+  "era": "Starovek",
+  "hook": "Čo urobili Izraeliti, kým Mojžiš bol na hore Sinaj?",
+  "story": [
+   {
+    "title": "Čakanie",
+    "text": "Keď sa Mojžiš dlho nevracal z hory Sinaj, ľud stratil trpezlivosť."
+   },
+   {
+    "title": "Modla",
+    "text": "Áron zobral zlaté náušnice a odlial z nich teľa. Ľud sa mu klaňal."
+   },
+   {
+    "title": "Hnev",
+    "text": "Mojžiš zostúpil s doskami zákona, rozbil ich a teľa spálil."
+   }
+  ],
+  "today": "Hovoríme tak o niekom, pre koho sú peniaze všetkým.",
+  "examples": [
+   "Celá firma sa klania zlatému teľaťu.",
+   "Nekláňaj sa zlatému teľaťu."
+  ],
+  "quiz": {
+   "question": "Z čoho bolo teľa odliate?",
+   "choices": [
+    "Zo zlatých náušníc",
+    "Z mince",
+    "Zo zvona"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-hrat-sa-na-mrtveho-chrobaka",
+  "expression": "Hrať sa na mŕtveho chrobáka",
+  "meaning": "Predstierať, že sa nič nedeje, alebo že tu nie sme.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ľudová tradícia",
+  "hook": "Čo robí chrobák, keď sa bojí?",
+  "story": [
+   {
+    "title": "Príroda",
+    "text": "Mnohé chrobáky sa pri nebezpečenstve prevrátia na chrbát a znehybnejú."
+   },
+   {
+    "title": "Lesť",
+    "text": "Dravec stratí záujem o korisť, ktorá sa nehýbe."
+   },
+   {
+    "title": "Ľudia",
+    "text": "Tak isto sa správa človek, ktorý sa tvári, že ho problém nezaujíma."
+   }
+  ],
+  "today": "Hovoríme tak o niekom, kto sa vyhýba konfrontácii nečinnosťou.",
+  "examples": [
+   "Keď prišiel exekútor, hral sa na mŕtveho chrobáka.",
+   "Nehraj sa na mŕtveho chrobáka a odpovedz."
+  ],
+  "quiz": {
+   "question": "Čo robí chrobák pri nebezpečenstve?",
+   "choices": [
+    "Znehybnie",
+    "Uteká",
+    "Útočí"
+   ],
+   "answer": 0
+  }
  }
 ]
