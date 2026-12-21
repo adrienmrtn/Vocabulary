@@ -11,6 +11,9 @@ struct OfferView: View {
     var discountFirst: Bool = false
     /// Where the offer was opened from, for the analytics.
     var source: String = "unknown"
+    /// For a gate: the line that says what Premium opens there, above the
+    /// free days and the list. Nil keeps the regular offer.
+    var pitch: String? = nil
 
     @ObservedObject private var subscriptions = Subscriptions.shared
     @State private var showMain = false
@@ -38,6 +41,8 @@ struct OfferView: View {
                 DiscountView(offer: offer, regular: plan, buy: buy, decline: declineDiscount,
                              other: { showDiscount = false; showMain = true }, restore: restore)
                     .transition(.opacity.combined(with: .scale(scale: 1.04)))
+            } else if pitch != nil {
+                pitchPage
             } else {
                 page
             }
@@ -75,8 +80,9 @@ struct OfferView: View {
             }
         }
         .task {
-            // The way out stays hidden for eight seconds.
-            guard (try? await Task.sleep(nanoseconds: 8_000_000_000)) != nil else { return }
+            // The way out stays hidden for eight seconds, seven at a gate.
+            let seconds: UInt64 = pitch == nil ? 8 : 7
+            guard (try? await Task.sleep(nanoseconds: seconds * 1_000_000_000)) != nil else { return }
             withAnimation(.easeIn(duration: 0.4)) {
                 canClose = true
             }
@@ -111,6 +117,74 @@ struct OfferView: View {
                 }
                 .modifier(OfferBand())
             } else {
+                Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
+                       mascot: 96)
+                Spacer(minLength: 12)
+                ChunkyButton(title: tr("Continue"), action: onContinue)
+            }
+            OfferFooter(restore: restore)
+        }
+        .padding(.horizontal, 20)
+        .padding(.bottom, 8)
+    }
+
+    /// The offer at a gate: what is locked, centred, the free days on a
+    /// pill, what Premium opens, then the price and the button.
+    private var pitchPage: some View {
+        VStack(spacing: 0) {
+            HStack {
+                OfferCloseButton(visible: canClose || plan == nil, action: close)
+                Spacer()
+            }
+            if let plan {
+                ScrollView {
+                    VStack(spacing: 16) {
+                        HStack(spacing: -12) {
+                            ForEach(Array(["iso_debate", "obj_bubble", "iso_medal_expression"].enumerated()),
+                                    id: \.offset) { item in
+                                FitImage(name: item.element)
+                                    .frame(width: 48, height: 48)
+                                    .frame(width: 74, height: 74)
+                                    .background(Circle().fill(Color.bMint))
+                                    .overlay(Circle().strokeBorder(Color.white, lineWidth: 4))
+                                    .modifier(Pop(delay: 0.05 + Double(item.offset) * 0.08))
+                            }
+                        }
+                        .accessibilityHidden(true)
+                        Text(tr(pitch ?? ""))
+                            .font(.slab(25))
+                            .multilineTextAlignment(.center)
+                            .frame(maxWidth: .infinity)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .rise(0.1)
+                        if let trialDays {
+                            Label(tr("Free for %@ days", "\(trialDays)"), systemImage: "gift.fill")
+                                .font(.figtree(16, .bold))
+                                .foregroundStyle(.white)
+                                .padding(.horizontal, 16)
+                                .frame(height: 36)
+                                .background(Capsule().fill(Color.brandBlue))
+                                .rise(0.16)
+                        }
+                        PremiumFeatures(items: Array(PremiumFeatures.all.prefix(4)), stagger: 0.2)
+                        OfferHeadline(days: trialDays, price: plan.price, monthly: plan.monthlyEquivalent,
+                                      periodName: plan.periodName, size: 23)
+                            .padding(.horizontal, 8)
+                            .padding(.top, 4)
+                            .rise(0.45)
+                    }
+                    .padding(.vertical, 6)
+                }
+                .scrollBounceBehavior(.basedOnSize)
+                .scrollIndicators(.hidden)
+                Spacer(minLength: 8)
+                SecuredLine()
+                ChunkyButton(title: trialDays == nil ? tr("Subscribe") : tr("Try for %@", plan.zeroPrice)) {
+                    buy(plan)
+                }
+                .modifier(OfferBand())
+            } else {
+                Spacer(minLength: 12)
                 Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
                        mascot: 96)
                 Spacer(minLength: 12)
@@ -311,8 +385,8 @@ private struct DiscountView: View {
         }
         .onAppear { Haptics.success() }
         .task {
-            // The way out stays hidden for five seconds.
-            guard (try? await Task.sleep(nanoseconds: 5_000_000_000)) != nil else { return }
+            // The way out stays hidden for four seconds.
+            guard (try? await Task.sleep(nanoseconds: 4_000_000_000)) != nil else { return }
             withAnimation(.easeIn(duration: 0.4)) { canDecline = true }
         }
     }

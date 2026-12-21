@@ -276,13 +276,18 @@ private struct NotchedTicket: Shape {
     }
 }
 
-/// "But wait, I saved the best for last: I have a gift for you." Bovary keeps
-/// the line a moment, then the box opens on the free trial as a ticket.
+/// "But wait, I saved the best for last: I have a gift for you." The gift
+/// waits closed, light turning around it, and nudges now and then. A tap and
+/// it pops open with confetti on the free trial; the button only comes then.
 struct TrialGiftPage: View {
     let days: Int
     let next: () -> Void
 
+    @State private var opened = false
+    @State private var lidOff = false
     @State private var shown = false
+    @State private var nudge = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private let items: [(art: String, title: String)] = [
         ("iso_literature", "Every word"), ("iso_collections", "Every topic"), ("iso_shuffle", "Every game")
@@ -300,60 +305,125 @@ struct TrialGiftPage: View {
             }
             .padding(.top, 20)
             .rise(0.05)
+            .zIndex(1)
 
             Spacer(minLength: 8)
 
-            Image("art_gift")
-                .resizable()
-                .scaledToFit()
-                .frame(width: 210, height: 210)
-                .scaleEffect(shown ? 1 : 0.6)
-                .opacity(shown ? 1 : 0)
-                .accessibilityHidden(true)
-            ticket
-                .padding(.top, -10)
-                .opacity(shown ? 1 : 0)
-                .offset(y: shown ? 0 : 14)
+            gift
+                .zIndex(0)
+
+            Group {
+                if opened {
+                    ticket
+                        .reveal(shown)
+                } else {
+                    Label(tr("Tap to open your gift"), systemImage: "hand.tap.fill")
+                        .font(.figtree(17, .semibold))
+                        .foregroundStyle(Color.brandBlue)
+                        .scaleEffect(nudge ? 1.05 : 0.97)
+                        .padding(.top, 18)
+                        .transition(.opacity)
+                }
+            }
+            .zIndex(1)
 
             Spacer(minLength: 20)
 
-            PrimaryButton(title: "Continue", enabled: shown, haptic: false, action: next)
-            Text(tr("No commitment. Cancel anytime."))
-                .font(.figtree(14))
-                .foregroundStyle(Color.muted)
-                .frame(height: 40)
+            Group {
+                PrimaryButton(title: "Claim my gift", enabled: shown, haptic: false, action: next)
+                Text(tr("No commitment. Cancel anytime."))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+                    .frame(height: 40)
+            }
+            .reveal(shown)
+            .zIndex(1)
         }
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .onAppear {
-            // The line is read first; then the box opens.
-            withAnimation(.spring(response: 0.6, dampingFraction: 0.62).delay(1.1)) { shown = true }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
-                UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
+        .overlay {
+            if opened {
+                Confetti()
+                    .ignoresSafeArea()
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 1.65) { Haptics.success() }
-            Analytics.track("trial_gift_opened", [:])
+        }
+        .onAppear {
+            Analytics.track("trial_gift_shown", [:])
+            if UserDefaults.standard.bool(forKey: "screenshotGiftOpen") {
+                lidOff = true
+                opened = true
+                shown = true
+                return
+            }
+            guard !reduceMotion else { return }
+            withAnimation(.easeInOut(duration: 0.6).repeatForever(autoreverses: true)) { nudge = true }
         }
     }
 
-    /// The offer on a mist card: the days, a line, then what opens.
+    /// The box on a white disc, rays turning behind it: closed, then open.
+    private var gift: some View {
+        let disc: CGFloat = opened ? 180 : 220
+        return ZStack {
+            GiftRays(color: opened ? Color.sunYellow : Color.brandBlue)
+                .frame(width: disc * 1.75, height: disc * 1.75)
+                .opacity(opened ? 0.5 : 0.32)
+            Circle()
+                .fill(Color.white)
+                .frame(width: disc, height: disc)
+                .shadow(color: Color.blueDark.opacity(0.12), radius: 18, y: 10)
+            if opened {
+                Image("art_gift")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: disc * 0.86, height: disc * 0.86)
+                    .clipShape(Circle())
+                    .transition(.scale(scale: 0.35).combined(with: .opacity))
+            } else {
+                ClosedGift(lidOff: lidOff)
+                    .scaleEffect(disc / 260)
+                    .rotationEffect(.degrees(nudge ? 5 : -5), anchor: .bottom)
+                    .transition(.scale(scale: 1.2).combined(with: .opacity))
+            }
+        }
+        .frame(height: disc + 20)
+        .contentShape(Circle())
+        .onTapGesture(perform: open)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(tr(opened ? "All of Bovary free for %@ days" : "Tap to open your gift", "\(days)"))
+        .accessibilityAddTraits(opened ? [] : .isButton)
+    }
+
+    private func open() {
+        guard !opened else { return }
+        UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
+        Analytics.track("trial_gift_opened", [:])
+        withAnimation(.easeOut(duration: 0.22)) {
+            lidOff = true
+            nudge = false
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.55)) { opened = true }
+            Haptics.success()
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+            withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) { shown = true }
+        }
+    }
+
+    /// The offer on a mist card: what it is, a line, then what opens.
     private var ticket: some View {
         VStack(spacing: 8) {
             Text(tr("BOVARY PREMIUM"))
                 .font(.figtree(13, .semibold))
                 .tracking(1)
                 .foregroundStyle(Color.blueDark)
-            Text(tr("%@ days free", "\(days)"))
-                .font(.figtree(40, .bold))
+            Text(tr("All of Bovary free for %@ days", "\(days)"))
+                .font(.slab(28))
                 .foregroundStyle(Color.brandBlue)
-                .lineLimit(1)
-                .minimumScaleFactor(0.5)
-            Text(tr("We're offering you all of Bovary for %@ days.", "\(days)"))
-                .font(.figtree(16))
-                .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
+                .minimumScaleFactor(0.7)
             Line()
                 .stroke(Color(hex: 0xA9CBF7), style: StrokeStyle(lineWidth: 2, dash: [6, 5]))
                 .frame(height: 2)
@@ -362,7 +432,7 @@ struct TrialGiftPage: View {
                 ForEach(items.indices, id: \.self) { index in
                     VStack(spacing: 6) {
                         FitImage(name: items[index].art)
-                            .frame(width: 52, height: 52)
+                            .frame(width: 46, height: 46)
                         Text(tr(items[index].title))
                             .font(.figtree(13, .semibold))
                             .foregroundStyle(Color.ink)
@@ -374,10 +444,110 @@ struct TrialGiftPage: View {
             }
         }
         .padding(.horizontal, 18)
-        .padding(.vertical, 22)
+        .padding(.vertical, 18)
         .frame(maxWidth: .infinity)
         .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.bMint))
+        .padding(.top, 14)
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// A closed gift drawn in the colours of the open one: a navy box, a red
+/// ribbon and its bow. The lid flies off when it opens.
+private struct ClosedGift: View {
+    var lidOff: Bool
+
+    private let navy = Color(hex: 0x34548C)
+    private let navyDark = Color(hex: 0x27416E)
+    private let ribbon = Color(hex: 0xE2574C)
+
+    var body: some View {
+        VStack(spacing: -2) {
+            VStack(spacing: -8) {
+                bow
+                ZStack {
+                    RoundedRectangle(cornerRadius: 9, style: .continuous)
+                        .fill(navy)
+                        .frame(width: 176, height: 42)
+                    Rectangle()
+                        .fill(ribbon)
+                        .frame(width: 30, height: 42)
+                }
+            }
+            .offset(x: lidOff ? 30 : 0, y: lidOff ? -90 : 0)
+            .rotationEffect(.degrees(lidOff ? 28 : 0))
+            .opacity(lidOff ? 0 : 1)
+            .zIndex(1)
+            ZStack {
+                RoundedRectangle(cornerRadius: 10, style: .continuous)
+                    .fill(navyDark)
+                    .frame(width: 156, height: 128)
+                Rectangle()
+                    .fill(ribbon)
+                    .frame(width: 30, height: 128)
+            }
+        }
+        .accessibilityHidden(true)
+    }
+
+    private var bow: some View {
+        HStack(spacing: -4) {
+            Ellipse()
+                .stroke(ribbon, lineWidth: 10)
+                .frame(width: 50, height: 32)
+                .rotationEffect(.degrees(-18))
+            Circle()
+                .fill(ribbon)
+                .frame(width: 20, height: 20)
+                .zIndex(1)
+            Ellipse()
+                .stroke(ribbon, lineWidth: 10)
+                .frame(width: 50, height: 32)
+                .rotationEffect(.degrees(18))
+        }
+    }
+}
+
+/// Light turning slowly behind the gift: rays fading out from the middle.
+private struct GiftRays: View {
+    var color: Color
+
+    @State private var turning = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        RaysShape(count: 16)
+            .fill(RadialGradient(colors: [color, color.opacity(0)], center: .center,
+                                 startRadius: 60, endRadius: 190))
+            .rotationEffect(.degrees(turning ? 360 : 0))
+            .onAppear {
+                guard !reduceMotion else { return }
+                withAnimation(.linear(duration: 26).repeatForever(autoreverses: false)) { turning = true }
+            }
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
+    }
+}
+
+/// Thin wedges all around the centre.
+private struct RaysShape: Shape {
+    let count: Int
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let centre = CGPoint(x: rect.midX, y: rect.midY)
+        let radius = max(rect.width, rect.height) / 2
+        let half = Double.pi / Double(count) / 2
+        for index in 0..<count {
+            let angle = Double(index) * 2 * Double.pi / Double(count)
+            path.move(to: centre)
+            path.addLine(to: CGPoint(x: centre.x + radius * CGFloat(cos(angle - half)),
+                                     y: centre.y + radius * CGFloat(sin(angle - half))))
+            path.addLine(to: CGPoint(x: centre.x + radius * CGFloat(cos(angle + half)),
+                                     y: centre.y + radius * CGFloat(sin(angle + half))))
+            path.closeSubpath()
+        }
+        return path
     }
 }
 
@@ -465,16 +635,6 @@ struct TrialPaywall: View {
     /// "Wait, I have another offer for you!", for a moment before the lower price.
     @State private var waiting = false
 
-    /// What Premium opens, each with its drawing from the kit.
-    private let features: [(art: String, title: String, detail: String)] = [
-        ("iso_medal_expression", "Expressions", "Where the sayings you use come from"),
-        ("iso_debate", "Speeches", "The great speeches, read and explained"),
-        ("obj_bubble", "Quotes", "Famous quotations, and what they really mean"),
-        ("iso_words", "Words", "Rare, precise words, a new one every day"),
-        ("iso_shuffle", "Games and duels", "Quizzes, practice and duels with friends"),
-        ("iso_widgets", "Widgets", "Your word of the day on your Home and Lock Screen")
-    ]
-
     /// The lower price, shown once when leaving.
     private var discount: PlanQuote? {
         if let package = subscriptions.discount?.annual ?? subscriptions.discount?.availablePackages.first {
@@ -494,22 +654,23 @@ struct TrialPaywall: View {
 
             if let main {
                 ScrollView {
-                    VStack(spacing: 18) {
+                    VStack(spacing: 16) {
+                        // The promise, centred: the crown of the kit and one line.
+                        FitImage(name: "iso_premium")
+                            .frame(width: 104, height: 104)
+                            .modifier(Pop(delay: 0.05))
                         Text(tr("Unlock all of Bovary"))
-                            .font(.slab(28))
+                            .font(.slab(30))
                             .multilineTextAlignment(.center)
+                            .frame(maxWidth: .infinity)
                             .fixedSize(horizontal: false, vertical: true)
-                            .rise(0.05)
-                        VStack(spacing: 8) {
-                            ForEach(features.indices, id: \.self) { index in
-                                featureRow(features[index])
-                                    .rise(0.1 + Double(index) * 0.06)
-                            }
-                        }
+                            .padding(.top, -6)
+                            .rise(0.08)
+                        PremiumFeatures(stagger: 0.14)
                         OfferHeadline(days: main.trialDays, price: main.price,
                                       monthly: main.monthly, periodName: main.periodName)
                             .padding(.horizontal, 8)
-                            .padding(.top, 4)
+                            .padding(.top, 6)
                             .rise(0.5)
                     }
                     .padding(.vertical, 6)
@@ -575,8 +736,8 @@ struct TrialPaywall: View {
             }
         }
         .task {
-            // The way out stays hidden for six seconds.
-            guard (try? await Task.sleep(nanoseconds: 6_000_000_000)) != nil else { return }
+            // The way out stays hidden for seven seconds.
+            guard (try? await Task.sleep(nanoseconds: 7_000_000_000)) != nil else { return }
             withAnimation(.easeInOut(duration: 0.9)) { canClose = true }
         }
         .sheet(isPresented: $showExit) {
@@ -630,31 +791,6 @@ struct TrialPaywall: View {
             withAnimation(.easeIn(duration: 0.3)) { waiting = false }
         }
         return true
-    }
-
-    /// One thing Premium opens: its drawing, its name and a line.
-    private func featureRow(_ feature: (art: String, title: String, detail: String)) -> some View {
-        HStack(spacing: 14) {
-            FitImage(name: feature.art)
-                .frame(width: 42, height: 42)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(tr(feature.title))
-                    .font(.figtree(17, .bold))
-                    .foregroundStyle(Color.ink)
-                Text(tr(feature.detail))
-                    .font(.figtree(14))
-                    .foregroundStyle(Color.muted)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            Spacer(minLength: 0)
-            Image(systemName: "checkmark")
-                .font(.system(size: 15, weight: .bold))
-                .foregroundStyle(Color.brandBlue)
-        }
-        .padding(.horizontal, 14)
-        .padding(.vertical, 8)
-        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.bMint))
-        .accessibilityElement(children: .combine)
     }
 
     /// Bovary stops the member on the way out: another offer is coming.
@@ -728,15 +864,24 @@ struct ExitOfferSheet: View {
     let onDecline: () -> Void
     var onRestore: () -> Void = {}
 
+    /// The way out stays hidden for four seconds.
+    @State private var canClose = UserDefaults.standard.string(forKey: "screenshotScreen") == "trialexit"
+
     private var percent: Int { base.map { offer.discount(against: $0) } ?? 0 }
 
     var body: some View {
         WelcomeDiscount(price: offer.price, regular: base?.price, monthly: offer.monthly,
                         percent: percent, periodName: offer.periodName, trialDays: offer.trialDays, busy: busy,
+                        canClose: canClose,
                         onAccept: onAccept, onClose: onDecline, restore: onRestore) {
             Link(tr("Privacy Policy"), destination: Links.privacy)
         }
+        .interactiveDismissDisabled(!canClose)
         .onAppear { Haptics.page() }
+        .task {
+            guard !canClose, (try? await Task.sleep(nanoseconds: 4_000_000_000)) != nil else { return }
+            withAnimation(.easeInOut(duration: 0.6)) { canClose = true }
+        }
     }
 }
 
