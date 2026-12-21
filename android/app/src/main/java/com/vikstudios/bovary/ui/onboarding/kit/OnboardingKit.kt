@@ -29,6 +29,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -38,7 +39,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Outline
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
@@ -51,12 +56,16 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.Bubble
+import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.rise
@@ -69,7 +78,7 @@ import com.vikstudios.bovary.ui.slab
 // the leading side, and the frame that pins the button at the bottom.
 
 /** The grey of the quieter lines under the titles (0x4A5257 on iOS). */
-val Slate = Color(0xFF4A5257)
+val Slate = Color(0xFF5C5753)
 
 /** The drawing of Bovary for a pose: "cheer", "zen", "explore", "peek", "gift", "gift2". */
 fun mascotDrawable(pose: String): Int = when (pose) {
@@ -117,8 +126,16 @@ fun MascotDisc(pose: String = "cheer", size: Dp = 230.dp, fill: Color = Palette.
     }
 }
 
-/** A handwritten line, in Caveat Brush. */
+/** A few words on a yellow pill: what a page or a card is about. */
 @Composable
+fun TagPill(text: String, modifier: Modifier = Modifier, fill: Color = Palette.sunYellow, size: Int = 13) {
+    Text(text, style = sans(size, FontWeight.SemiBold), color = Palette.ink, maxLines = 2, textAlign = TextAlign.Center,
+        modifier = modifier.clip(CircleShape).background(fill).padding(horizontal = 10.dp, vertical = 4.dp))
+}
+
+/** Once a handwritten line: now the same words on a yellow pill. The size and colour asked are not used. */
+@Composable
+@Suppress("UNUSED_PARAMETER")
 fun HandText(
     text: String,
     modifier: Modifier = Modifier,
@@ -127,8 +144,7 @@ fun HandText(
     textAlign: TextAlign? = null,
     maxLines: Int = Int.MAX_VALUE,
 ) {
-    Text(text, style = hand(size).copy(lineHeight = (size * 1.15f).sp), color = color, textAlign = textAlign,
-        maxLines = maxLines, modifier = modifier)
+    TagPill(text, modifier)
 }
 
 /**
@@ -150,9 +166,9 @@ fun PageHeader(
         verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             if (accent != null) {
-                HandText(accent, Modifier.offset(y = 4.dp), size = 30)
+                TagPill(accent)
             }
-            Text(title, style = slab(27).copy(lineHeight = 34.sp), color = Palette.ink)
+            Text(title, style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink)
             if (subtitle != null) {
                 Text(subtitle, style = sans(16).copy(lineHeight = 22.sp), color = Slate)
             }
@@ -212,21 +228,62 @@ fun OnboardingPage(
 }
 
 /**
- * A page where Bovary only talks: her name on top, Bovary in a mint disc, a
- * handwritten word, then the title and a quieter line. Texts already translated.
+ * A page where Bovary only talks: Bovary, and under her a bubble with a
+ * yellow pill, the title and a quieter line. Texts already translated.
  */
 @Composable
 fun MessagePage(pose: String, accent: String, title: String, subtitle: String, cta: String, next: () -> Unit) {
-    OnboardingPage(cta = cta, next = next) {
-        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("Bovary", style = slab(24), color = Palette.ink)
-            MascotDisc(pose, 230.dp, modifier = Modifier.padding(top = 40.dp))
-            HandText(accent, Modifier.padding(top = 30.dp).rise(0.1), size = 50, textAlign = TextAlign.Center)
-            Text(title, style = slab(24), color = Palette.ink, textAlign = TextAlign.Center,
-                modifier = Modifier.padding(top = 6.dp).rise(0.15).semantics { heading() })
-            Text(subtitle, style = sans(16).copy(lineHeight = 22.sp), color = Slate, textAlign = TextAlign.Center,
-                modifier = Modifier.widthIn(max = 300.dp).padding(top = 12.dp).rise(0.2))
+    OnboardingPage(cta = cta, next = next, centered = true) {
+        Column(Modifier.fillMaxWidth().padding(bottom = 40.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Mascot(150.dp, pose)
+            Bubble(Modifier.rise(0.1)) {
+                Column(Modifier.padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TagPill(accent)
+                    Text(title, style = slab(24).copy(lineHeight = 30.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                        modifier = Modifier.semantics { heading() })
+                    Text(subtitle, style = sans(16).copy(lineHeight = 23.sp), color = Slate, textAlign = TextAlign.Center)
+                }
+            }
         }
+    }
+}
+
+/**
+ * A page that tells one thing with a picture: the illustration in a rounded
+ * frame, a yellow pill, the title and a quieter line. Texts already translated.
+ */
+@Composable
+fun StoryPage(art: String, title: String, next: () -> Unit, tag: String? = null, subtitle: String? = null,
+    cta: String = "Continue") {
+    OnboardingPage(cta = cta, next = next) {
+        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            FillImage(art, Modifier.padding(bottom = 8.dp).fillMaxWidth().height(320.dp)
+                .clip(RoundedCornerShape(28.dp)).clearAndSetSemantics {})
+            if (tag != null) TagPill(tag)
+            Text(title, style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                modifier = Modifier.rise(0.08).semantics { heading() })
+            if (subtitle != null) {
+                Text(subtitle, style = sans(17).copy(lineHeight = 24.sp), color = Slate, textAlign = TextAlign.Center,
+                    modifier = Modifier.rise(0.12))
+            }
+        }
+    }
+}
+
+/** The curve under a picture that runs edge to edge at the top of a page (`ArcBottom` on iOS). */
+class ArcBottom(private val rise: Dp = 44.dp) : Shape {
+    override fun createOutline(size: Size, layoutDirection: LayoutDirection, density: Density): Outline {
+        val path = Path()
+        with(density) {
+            path.moveTo(0f, 0f)
+            path.lineTo(size.width, 0f)
+            path.lineTo(size.width, size.height - 10.dp.toPx())
+            path.quadraticTo(size.width / 2f, size.height - rise.toPx() * 1.6f, 0f, size.height)
+            path.close()
+        }
+        return Outline.Generic(path)
     }
 }
 

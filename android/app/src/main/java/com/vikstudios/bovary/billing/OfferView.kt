@@ -46,6 +46,7 @@ import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.onboarding.findActivity
@@ -249,6 +250,7 @@ private fun MainPage(
         Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
             Column(Modifier.verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
                 if (plan != null) {
+                    FitImage("iso_premium", Modifier.padding(bottom = 14.dp).size(200.dp).rise(0.08))
                     OfferHeadline(trialDays, plan.price, plan.monthlyEquivalent, Modifier.padding(horizontal = 8.dp).rise(0.15),
                         periodName = plan.periodName)
                 } else {
@@ -259,9 +261,12 @@ private fun MainPage(
         if (plan != null) {
             Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center,
                 modifier = Modifier.fillMaxWidth().padding(bottom = 14.dp))
-            ChunkyButton(if (trialDays == null) tr("Subscribe") else tr("Try for %@", plan.zeroPrice)) { onBuy(plan) }
+            SecuredLine()
+            OfferBand {
+                ChunkyButton(if (trialDays == null) tr("Subscribe") else tr("Try for %@", plan.zeroPrice)) { onBuy(plan) }
+            }
         } else {
-            ChunkyButton(tr("Continue"), onClick = onContinue)
+            OfferBand { ChunkyButton(tr("Continue"), onClick = onContinue) }
         }
         OfferFooter(onRestore)
     }

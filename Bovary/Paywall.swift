@@ -92,6 +92,10 @@ struct OfferView: View {
             }
             Spacer(minLength: 12)
             if let plan {
+                FitImage(name: "iso_premium")
+                    .frame(maxWidth: 210, maxHeight: 210)
+                    .padding(.bottom, 14)
+                    .rise(0.08)
                 OfferHeadline(days: trialDays, price: plan.price, monthly: plan.monthlyEquivalent,
                               periodName: plan.periodName)
                     .padding(.horizontal, 8)
@@ -101,9 +105,11 @@ struct OfferView: View {
                     .font(.figtree(14))
                     .foregroundStyle(Color.muted)
                     .padding(.bottom, 14)
+                SecuredLine()
                 ChunkyButton(title: trialDays == nil ? tr("Subscribe") : tr("Try for %@", plan.zeroPrice)) {
                     buy(plan)
                 }
+                .modifier(OfferBand())
             } else {
                 Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
                        mascot: 96)

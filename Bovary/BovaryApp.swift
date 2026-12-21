@@ -178,6 +178,22 @@ struct MainTabView: View {
                     if let idiom = ExpressionCatalog.all.dropFirst().first {
                         ExpressionStoryView(item: idiom, openAll: true)
                     }
+                case "lesson":
+                    // "-screenshotLessonID effroi" shows that lesson instead of the first.
+                    let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
+                    if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.first {
+                        LessonPage(lesson: lesson) {}
+                            .ignoresSafeArea()
+                    }
+                case "lessonread":
+                    if let lesson = LessonCatalog.all.first {
+                        LessonView(lesson: lesson)
+                    }
+                case "lessonend":
+                    let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
+                    if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.dropFirst().first {
+                        LessonView(lesson: lesson, openAll: true)
+                    }
                 case "trialgift": TrialFlow(onFinish: {}, start: .gift)
                 case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
                 case "trialtimeline": TrialFlow(onFinish: {}, start: .timeline)
@@ -252,17 +268,10 @@ final class TabBarState: ObservableObject {
     func show() { hiders = max(0, hiders - 1) }
 }
 
-/// The five tabs on a white pill that floats above the page, the current one
-/// on a mint ground.
+/// The five tabs, the same on every tab: white labels on a dark veil that
+/// lets the page show through, flush with the bottom edge of the screen.
 struct FloatingTabBar: View {
     @Binding var selection: Int
-    @AppStorage("theme") private var themeIndex = 0
-
-    /// On the feed, the bar takes the colours of the feed's theme, so it never
-    /// sits as a white slab on a coloured page. Elsewhere it stays white.
-    private var theme: AppTheme? {
-        selection == 0 && themeIndex != 0 ? AppTheme.at(themeIndex) : nil
-    }
 
     private static let items: [(title: String, symbol: String)] = [
         ("Words", "house"), ("Topics", "square.grid.2x2"), ("Practice", "graduationcap"),
@@ -270,48 +279,42 @@ struct FloatingTabBar: View {
     ]
 
     var body: some View {
-        HStack(spacing: 2) {
+        HStack(spacing: 0) {
             ForEach(Self.items.indices, id: \.self) { index in
                 let on = selection == index
                 Button {
                     selection = index
                 } label: {
                     VStack(spacing: 3) {
-                        Image(systemName: Self.items[index].symbol)
-                            .font(.system(size: 19, weight: on ? .semibold : .regular))
+                        Image(systemName: Self.items[index].symbol + (on ? ".fill" : ""))
+                            .font(.system(size: 20, weight: on ? .semibold : .regular))
+                            .frame(height: 24)
                         Text(tr(Self.items[index].title))
                             .font(.figtree(11, on ? .bold : .medium))
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                     }
-                    .foregroundStyle(on ? (theme?.text ?? Color.deepTeal)
-                                     : (theme.map { $0.text.opacity(0.65) } ?? Color.muted))
+                    .foregroundStyle(on ? Color.ink : Color(hex: 0x6B6661))
                     .frame(maxWidth: .infinity)
-                    .padding(.vertical, 7)
-                    .background(Capsule().fill(on ? (theme.map { $0.text.opacity(0.14) } ?? Color.bMint)
-                                               : Color.clear))
-                    .contentShape(Capsule())
+                    .padding(.top, 9)
+                    .padding(.bottom, 4)
+                    .contentShape(Rectangle())
                 }
                 .buttonStyle(PressStyle())
                 .accessibilityLabel(tr(Self.items[index].title))
                 .accessibilityAddTraits(on ? [.isSelected, .isButton] : .isButton)
             }
         }
-        .padding(6)
-        .background {
-            if let theme {
-                Capsule().fill(theme.ground)
-                    .overlay(Capsule().fill(theme.text.opacity(0.07)))
-            } else {
-                Capsule().fill(Color.white)
-            }
+        .padding(.horizontal, 6)
+        .background(alignment: .top) {
+            Rectangle()
+                .fill(Color.white)
+                .overlay(alignment: .top) {
+                    Rectangle().fill(Color.line).frame(height: 1)
+                }
+                .ignoresSafeArea(edges: .bottom)
         }
-        .overlay(Capsule().strokeBorder(theme.map { $0.text.opacity(0.12) } ?? Color.line, lineWidth: 1))
-        .shadow(color: (theme == nil ? Color.deepTeal : Color.black).opacity(0.14), radius: 14, y: 6)
-        .animation(.easeInOut(duration: 0.25), value: themeIndex)
-        .padding(.horizontal, 14)
-        .padding(.bottom, 2)
-        .animation(.spring(response: 0.3, dampingFraction: 0.8), value: selection)
+        .transition(.opacity)
     }
 }
 

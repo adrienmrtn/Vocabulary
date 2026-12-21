@@ -221,10 +221,12 @@ object Catalog {
 data class Topic(
     val slug: String,
     val name: String,
-    val image: String,
     /** Kept for subscribers. */
     val locked: Boolean,
 ) {
+    /** The topic's isometric drawing. */
+    val art: String get() = "iso_$slug"
+
     /**
      * Kept for subscribers, and the member is not one. The one rule every
      * screen follows: the feed's filters, the Topics tab and the games.
@@ -237,16 +239,16 @@ data class Topic(
     companion object {
         /** Keep in step with TOPICS in `content/push_catalog.py` and `Topic.all` on iOS. */
         val all = listOf(
-            Topic("emotions", "Emotions", "topic_emotions", locked = false),
-            Topic("character", "Character", "hero", locked = true),
-            Topic("persuasion", "Persuasion", "topic_persuasion", locked = true),
-            Topic("debate", "Debate", "topic_debate", locked = true),
-            Topic("business", "Business", "topic_business", locked = true),
-            Topic("literature", "Literature", "topic_literature", locked = true),
-            Topic("science", "Science", "topic_science", locked = true),
-            Topic("nature", "Nature", "topic_nature", locked = true),
-            Topic("travel", "Travel", "topic_travel", locked = true),
-            Topic("society", "Society", "tile_topics", locked = true),
+            Topic("emotions", "Emotions", locked = false),
+            Topic("character", "Character", locked = true),
+            Topic("persuasion", "Persuasion", locked = true),
+            Topic("debate", "Debate", locked = true),
+            Topic("business", "Business", locked = true),
+            Topic("literature", "Literature", locked = true),
+            Topic("science", "Science", locked = true),
+            Topic("nature", "Nature", locked = true),
+            Topic("travel", "Travel", locked = true),
+            Topic("society", "Society", locked = true),
         )
     }
 }

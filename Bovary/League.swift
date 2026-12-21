@@ -12,6 +12,8 @@ final class League: ObservableObject {
         let name: String
         let symbol: String
         let color: Color
+        /// The tier's drawing, shown where there is room for it.
+        let art: String
     }
 
     struct Reader: Identifiable {
@@ -31,12 +33,12 @@ final class League: ObservableObject {
     }
 
     static let tiers: [Tier] = [
-        Tier(name: "Quill", symbol: "pencil", color: Color(hex: 0x4FA3D9)),
-        Tier(name: "Inkwell", symbol: "drop.fill", color: Color(hex: 0x2BB3A3)),
-        Tier(name: "Lamp", symbol: "lamp.desk.fill", color: Color(hex: 0xF5A623)),
-        Tier(name: "Laurel", symbol: "laurel.leading", color: Color(hex: 0xF04E37)),
-        Tier(name: "Silver Laurel", symbol: "rosette", color: Color(hex: 0x7B3F98)),
-        Tier(name: "Pantheon", symbol: "crown.fill", color: Color.brandBlue)
+        Tier(name: "Quill", symbol: "pencil", color: Color(hex: 0x4FA3D9), art: "iso_tier_quill"),
+        Tier(name: "Inkwell", symbol: "drop.fill", color: Color(hex: 0x2BB3A3), art: "iso_tier_inkwell"),
+        Tier(name: "Lamp", symbol: "lamp.desk.fill", color: Color(hex: 0xF5A623), art: "iso_tier_lamp"),
+        Tier(name: "Laurel", symbol: "laurel.leading", color: Color(hex: 0xF04E37), art: "iso_tier_laurel"),
+        Tier(name: "Silver Laurel", symbol: "rosette", color: Color(hex: 0x7B3F98), art: "iso_tier_silverlaurel"),
+        Tier(name: "Pantheon", symbol: "crown.fill", color: Color.brandBlue, art: "iso_tier_pantheon")
     ]
 
     static let size = 20
@@ -501,11 +503,8 @@ struct LeagueView: View {
 struct LeagueRules: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Image("league_hero")
-                .resizable()
-                .scaledToFill()
-                .frame(width: 72, height: 72)
-                .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+            FitImage(name: "iso_podium")
+                .frame(width: 96, height: 96)
             Text(tr("How to climb"))
                 .font(.serif(28))
             rule("text.book.closed.fill", tr("Each word you read: 10 points"))
@@ -541,12 +540,8 @@ struct LeagueOutcomeView: View {
     var body: some View {
         VStack(spacing: 18) {
             Spacer()
-            Image(promoted ? "result" : (demoted ? "onb_habit" : "league_hero"))
-                .resizable()
-                .scaledToFill()
-                .frame(width: 200, height: 200)
-                .clipShape(RoundedRectangle(cornerRadius: 36, style: .continuous))
-                .shadow(color: Color.ink.opacity(0.12), radius: 18, y: 10)
+            FitImage(name: promoted ? "iso_trophy" : (demoted ? "iso_history" : "iso_podium"))
+                .frame(width: 210, height: 210)
                 .scaleEffect(shown ? 1 : 0.7)
                 .opacity(shown ? 1 : 0)
             Text(promoted ? tr("You climbed!") : (demoted ? tr("A quieter week") : tr("You held your place")))
@@ -592,12 +587,22 @@ struct LeagueOutcomeView: View {
     }
 }
 
-/// A tier's emblem: its symbol, white, on a disc of the tier's colour.
+/// A tier's emblem: its drawing where there is room, and in the small sizes
+/// of the ladder its symbol, white, on a disc of the tier's colour.
 struct TierEmblem: View {
     let tier: League.Tier
     var size: CGFloat = 60
 
     var body: some View {
+        if size >= 56 {
+            FitImage(name: tier.art)
+                .frame(width: size, height: size)
+        } else {
+            disc
+        }
+    }
+
+    private var disc: some View {
         ZStack {
             Circle()
                 .fill(tier.color.gradient)

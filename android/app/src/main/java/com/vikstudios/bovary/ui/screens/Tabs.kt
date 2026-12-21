@@ -24,15 +24,8 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.automirrored.filled.FormatAlignLeft
-import androidx.compose.material.icons.filled.Bookmark
-import androidx.compose.material.icons.filled.BookmarkBorder
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.Search
-import androidx.compose.material.icons.filled.Shuffle
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -63,8 +56,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.Sheet
-import com.vikstudios.bovary.ui.components.FillImage
-import com.vikstudios.bovary.ui.components.FlameView
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.ScreenHeader
 import com.vikstudios.bovary.ui.components.SectionTitle
@@ -81,7 +73,8 @@ import java.text.Normalizer
 @Composable
 fun TabColumn(content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit) {
     Column(
-        Modifier.fillMaxSize().background(Palette.cream).statusBarsPadding().imePadding().verticalScroll(rememberScrollState())
+        // No status bar inset here: the header's sky runs under it.
+        Modifier.fillMaxSize().background(Palette.cream).imePadding().verticalScroll(rememberScrollState())
             .padding(horizontal = 20.dp).padding(bottom = 24.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
         content = content,
@@ -98,10 +91,10 @@ private fun folded(text: String): String =
 fun TopicsView() {
     var query by remember { mutableStateOf("") }
     val shortcuts = listOf(
-        Triple("Favorites", Icons.Filled.Favorite, Screen.Favorites),
-        Triple("Collections", Icons.Filled.BookmarkBorder, Screen.Collections),
-        Triple("Your own words", Icons.Filled.Edit, Screen.OwnWords),
-        Triple("History", Icons.Filled.Schedule, Screen.History),
+        Triple("Favorites", "iso_favorites", Screen.Favorites),
+        Triple("Collections", "iso_collections", Screen.Collections),
+        Triple("Your own words", "iso_words", Screen.OwnWords),
+        Triple("History", "iso_history", Screen.History),
     )
     val trimmed = query.trim()
     val topics = if (trimmed.isEmpty()) Topic.all else Topic.all.filter {
@@ -127,12 +120,12 @@ fun TopicsView() {
         Column(Modifier.rise(0.08), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             shortcuts.chunked(2).forEach { pair ->
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    pair.forEach { (title, icon, screen) ->
+                    pair.forEach { (title, image, screen) ->
                         Row(
-                            Modifier.weight(1f).height(64.dp).card().pressable { Nav.push(screen) }.padding(horizontal = 14.dp),
+                            Modifier.weight(1f).height(64.dp).card().pressable { Nav.push(screen) }.padding(start = 8.dp, end = 10.dp),
                             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
                         ) {
-                            Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(22.dp))
+                            FitImage(image, Modifier.size(46.dp))
                             Text(tr(title), style = sans(16, FontWeight.Medium), color = Palette.ink, maxLines = 2)
                         }
                     }
@@ -168,7 +161,7 @@ fun openTopic(topic: Topic, destination: Screen) {
 fun TopicTile(topic: Topic, modifier: Modifier = Modifier) {
     Column(modifier.card().pressable { openTopic(topic, Screen.TopicWords(topic.slug)) }) {
         Box(Modifier.fillMaxWidth().height(124.dp)) {
-            FillImage(topic.image, Modifier.fillMaxSize())
+            FitImage(topic.art, Modifier.fillMaxSize().padding(top = 10.dp, start = 12.dp, end = 12.dp))
             if (topic.isLocked(Subscriptions.isPremium)) LockBadge(Modifier.align(Alignment.TopEnd).padding(8.dp))
         }
         // Two lines kept for every name, so the tiles line up.
@@ -227,7 +220,7 @@ fun TopicScreen(slug: String) {
 
 @Composable
 fun PracticeView() {
-    val challenges = listOf(GameMode.SPRINT to "ch_sprint", GameMode.RUSH to "ch_rush", GameMode.PERFECTION to "ch_perfection")
+    val challenges = listOf(GameMode.SPRINT to "iso_sprint", GameMode.RUSH to "iso_rush", GameMode.PERFECTION to "iso_perfection")
     TabColumn {
         ScreenHeader("Practice")
         Row(Modifier.rise(0.04).fillMaxWidth().card().padding(16.dp), verticalAlignment = Alignment.CenterVertically,
@@ -240,16 +233,16 @@ fun PracticeView() {
                         .pressable { Nav.push(Screen.Game(GameMode.SHUFFLE.id, GameMode.SHUFFLE.title)) }
                         .padding(horizontal = 16.dp, vertical = 12.dp))
             }
-            FillImage("level", Modifier.size(92.dp).clip(RoundedCornerShape(12.dp)))
+            FitImage("iso_level", Modifier.size(92.dp))
         }
         SectionTitle("For you", Modifier.rise(0.08))
-        ImageRow("Your history", "history", Modifier.rise(0.08)) { Nav.push(Screen.History) }
+        ImageRow("Your history", "iso_history", Modifier.rise(0.08)) { Nav.push(Screen.History) }
         SectionTitle("Challenges", Modifier.rise(0.12))
         Row(Modifier.rise(0.12), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             challenges.forEach { (mode, image) ->
                 Column(Modifier.weight(1f).card().pressable { Nav.push(Screen.Game(mode.id, mode.title)) }.padding(12.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    FillImage(image, Modifier.fillMaxWidth().height(76.dp).clip(RoundedCornerShape(10.dp)))
+                    FitImage(image, Modifier.fillMaxWidth().height(76.dp))
                     Text(tr(mode.title), style = serif(17), color = Palette.ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
             }
@@ -260,9 +253,7 @@ fun PracticeView() {
                 Text(tr("Try Game shuffle"), style = serif(20), color = Palette.ink)
                 Text(tr(GameMode.SHUFFLE.rule), style = sans(14), color = Palette.muted)
             }
-            Box(Modifier.size(44.dp).clip(CircleShape).background(Palette.blueTint), contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.Shuffle, null, tint = Palette.brandBlue, modifier = Modifier.size(24.dp))
-            }
+            FitImage("iso_shuffle", Modifier.size(width = 84.dp, height = 64.dp))
         }
         SectionTitle("Categories", Modifier.rise(0.2))
         Column(Modifier.rise(0.2), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -270,7 +261,7 @@ fun PracticeView() {
                 val words = topic.words
                 // A topic with no word in this language has nothing to play.
                 if (Game.canPlay(words)) {
-                    ImageRow(topic.name, topic.image, locked = topic.isLocked(Subscriptions.isPremium)) {
+                    ImageRow(topic.name, topic.art, locked = topic.isLocked(Subscriptions.isPremium)) {
                         openTopic(topic, Screen.Game(GameMode.SHUFFLE.id, topic.name, words.map { it.text }, topic.slug))
                     }
                 }
@@ -285,7 +276,7 @@ fun ImageRow(title: String, image: String, modifier: Modifier = Modifier, locked
         Text(tr(title), style = serif(20), color = Palette.ink, maxLines = 2, overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f).padding(start = 16.dp, end = 10.dp))
         Box(Modifier.width(110.dp).fillMaxSize()) {
-            FillImage(image, Modifier.fillMaxSize())
+            FitImage(image, Modifier.fillMaxSize().padding(vertical = 4.dp).padding(end = 10.dp))
             if (locked) LockBadge(Modifier.align(Alignment.TopEnd).padding(6.dp))
         }
     }
@@ -298,9 +289,9 @@ fun StatsView() {
     val state = UserStore.state
     val saved = state.collections.flatMap { it.words }.toSet().size
     val counters = listOf(
-        Triple("${state.history.size}", "Read", Icons.AutoMirrored.Filled.FormatAlignLeft),
-        Triple("${state.favorites.size}", "Favorited", Icons.Filled.Favorite),
-        Triple("$saved", "Saved", Icons.Filled.Bookmark),
+        Triple("${state.history.size}", "Read", "iso_literature"),
+        Triple("${state.favorites.size}", "Favorited", "iso_favorites"),
+        Triple("$saved", "Saved", "iso_collections"),
     )
     TabColumn {
         ScreenHeader("Word stats")
@@ -310,7 +301,7 @@ fun StatsView() {
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            FillImage("level", Modifier.size(52.dp).clip(RoundedCornerShape(12.dp)))
+            FitImage("iso_perfection", Modifier.size(56.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(tr("Take a test"), style = serif(20), color = Palette.ink)
                 Text(tr(GameMode.SHUFFLE.rule), style = sans(14), color = Palette.muted)
@@ -319,18 +310,18 @@ fun StatsView() {
         }
         Row(Modifier.rise(0.08).fillMaxWidth().card().padding(16.dp), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            FlameView(UserStore.streak, modifier = Modifier.size(72.dp))
+            FitImage("iso_flame", Modifier.size(72.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(tr("Your streak"), style = serif(20), color = Palette.ink)
                 WeekRow(UserStore.week.map { WeekDay(it.first, it.second) }, Modifier.fillMaxWidth())
             }
         }
         Row(Modifier.rise(0.12), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            counters.forEach { (value, label, icon) ->
+            counters.forEach { (value, label, art) ->
                 Column(Modifier.weight(1f).card().padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(value, style = serif(24), color = Palette.ink, maxLines = 1, modifier = Modifier.weight(1f))
-                        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(20.dp))
+                        FitImage(art, Modifier.size(34.dp))
                     }
                     // Two lines for the long languages; every card keeps the same height.
                     Text(tr(label), style = sans(14), color = Palette.muted, maxLines = 2, minLines = 2)

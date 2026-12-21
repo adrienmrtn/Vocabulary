@@ -93,6 +93,7 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.feed.ExpressionStoryView
 import com.vikstudios.bovary.ui.feed.FitText
+import com.vikstudios.bovary.ui.lessons.LessonView
 import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.ui.screens.AddWordSheet
 import com.vikstudios.bovary.ui.screens.FeedSheet
@@ -180,55 +181,30 @@ fun MainTabs() {
 }
 
 /**
- * The five tabs on a white pill that floats above the page, the current one
- * on a mint ground. On the feed, the bar takes the colours of the feed's
- * theme, so it never sits as a white slab on a coloured page.
+ * The five tabs, the same on every tab: a white bar with a thin line above
+ * it, flush with the bottom edge of the screen.
  */
 @Composable
 private fun FloatingTabBar(selection: Int, onSelect: (Int) -> Unit) {
-    val themeIndex = Settings.theme.value
-    val theme = if (selection == 0 && themeIndex != 0) AppTheme.at(themeIndex) else null
-    val motion = tween<Color>(250)
-    val ground by animateColorAsState(theme?.ground ?: Color.White, motion, label = "ground")
-    val wash by animateColorAsState(theme?.text?.copy(alpha = 0.07f) ?: Color.Transparent, motion, label = "wash")
-    val edge by animateColorAsState(theme?.text?.copy(alpha = 0.12f) ?: Palette.line, motion, label = "edge")
-    val shadow = (if (theme == null) Palette.deepTeal else Color.Black).copy(alpha = 0.14f)
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .navigationBarsPadding()
-            .padding(start = 14.dp, end = 14.dp, bottom = 8.dp)
-            .shadow(14.dp, CircleShape, ambientColor = shadow, spotColor = shadow)
-            .clip(CircleShape)
-            .background(ground)
-            .background(wash)
-            .border(1.dp, edge, CircleShape)
-            .padding(6.dp),
-        horizontalArrangement = Arrangement.spacedBy(2.dp),
-    ) {
-        tabs.forEachIndexed { index, item ->
-            val on = index == selection
-            val tint by animateColorAsState(
-                when {
-                    on -> theme?.text ?: Palette.deepTeal
-                    else -> theme?.text?.copy(alpha = 0.65f) ?: Palette.muted
-                }, motion, label = "tint")
-            val fill by animateColorAsState(
-                if (on) theme?.text?.copy(alpha = 0.14f) ?: Palette.mint else Color.Transparent, motion, label = "fill")
-            Column(
-                Modifier
-                    .weight(1f)
-                    .clip(CircleShape)
-                    .background(fill)
-                    .semantics { selected = on }
-                    .pressable { onSelect(index) }
-                    .padding(vertical = 7.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(3.dp),
-            ) {
-                Icon(if (on) item.on else item.off, null, tint = tint, modifier = Modifier.size(22.dp))
-                FitText(tr(item.title), sans(11, if (on) FontWeight.Bold else FontWeight.Medium), tint, minScale = 0.7f,
-                    modifier = Modifier.padding(horizontal = 2.dp))
+    Column(Modifier.fillMaxWidth().background(Color.White)) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
+        Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 6.dp)) {
+            tabs.forEachIndexed { index, item ->
+                val on = index == selection
+                val tint by animateColorAsState(if (on) Palette.ink else Color(0xFF6B6661), tween(250), label = "tint")
+                Column(
+                    Modifier
+                        .weight(1f)
+                        .semantics { selected = on }
+                        .pressable { onSelect(index) }
+                        .padding(top = 9.dp, bottom = 6.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(3.dp),
+                ) {
+                    Icon(if (on) item.on else item.off, null, tint = tint, modifier = Modifier.size(22.dp))
+                    FitText(tr(item.title), sans(11, if (on) FontWeight.Bold else FontWeight.Medium), tint, minScale = 0.7f,
+                        modifier = Modifier.padding(horizontal = 2.dp))
+                }
             }
         }
     }
@@ -329,6 +305,7 @@ private fun SheetContent(sheet: Sheet) {
         Sheet.FeedOptions -> FeedSheet()
         Sheet.AddWord -> AddWordSheet()
         is Sheet.ExpressionStory -> ExpressionStoryView(sheet.idiom) { Nav.dismiss(sheet) }
+        is Sheet.LessonReader -> LessonView(sheet.lesson) { Nav.dismiss(sheet) }
     }
 }
 

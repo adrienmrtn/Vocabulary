@@ -1,6 +1,7 @@
 package com.vikstudios.bovary.data
 
 import androidx.compose.runtime.mutableStateOf
+import com.vikstudios.bovary.ui.lessons.Lesson
 import kotlinx.serialization.Serializable
 
 /**
@@ -191,9 +192,33 @@ sealed interface FeedItem {
         override val key: String get() = QUIZ_PREFIX + quiz.slot
     }
 
+    /** A word or a great speech told with pictures. */
+    data class OfLesson(val lesson: Lesson) : FeedItem {
+        override val key: String get() = LESSON_PREFIX + lesson.id
+    }
+
     companion object {
         const val IDIOM_PREFIX = "idiom:"
         const val QUIZ_PREFIX = "quiz:"
+        const val LESSON_PREFIX = "lesson:"
+
+        /**
+         * The feed of a language that has lessons, as on iOS: the words, each
+         * as its illustrated lesson when it has one, and a great speech after
+         * the third word, the ninth, the fifteenth. Never after the last word.
+         */
+        fun lessons(words: List<Word>, stories: List<Lesson>, told: (String) -> Lesson?): List<FeedItem> {
+            val result = mutableListOf<FeedItem>()
+            val pending = ArrayDeque(stories)
+            words.forEachIndexed { index, word ->
+                val lesson = told(word.text)
+                result.add(if (lesson != null) OfLesson(lesson) else OfWord(word))
+                val shown = index + 1
+                if (shown >= words.size) return@forEachIndexed
+                if (shown % 6 == 3) pending.removeFirstOrNull()?.let { result.add(OfLesson(it)) }
+            }
+            return result
+        }
 
         /**
          * The words, and after every second one something to play with, in

@@ -11,10 +11,15 @@ enum OnboardingStep {
     case choice(key: String, title: String, subtitle: String?, options: [String], multiple: Bool,
                 noneOption: String?)
     /// Bovary says something, with an illustration or on her own.
-    case message(image: String?, title: String, subtitle: String, cta: String)
+    case message(title: String, subtitle: String, cta: String)
     case name
     /// Bovary introduces herself, by the member's name.
     case hello
+    /// What the member will learn: words, then great speeches.
+    case learnWords
+    case learnSpeeches
+    /// "We'll help you", after the question on where words are missing.
+    case help
     /// How many words a week, from 10 to 50, on a slider.
     case weeklyGoal
     case yearly
@@ -78,24 +83,18 @@ enum OnboardingStep {
         "Let's see where you stand.": ("cheer", "Quick test")
     ]
 
-    /// The illustration once drawn in Bovary's place on some questions.
-    /// Unused since 1.0.2: Bovary peeks in instead.
-    static let art: [String: String] = [
-        AcquisitionSource.question: "onb_letter",
-        "What drives your curiosity?": "onb_lamp",
-        "What's your vocabulary level?": "onb_bookmark",
-        "How would you describe your vocabulary?": "onb_typewriter"
-    ]
-
     /// The page's name in the analytics: the question for a question, the title for a message.
     var analyticsName: String {
         switch self {
         case .welcome: return "welcome"
         case .language: return "language"
         case let .choice(key, _, _, _, _, _): return key
-        case let .message(_, title, _, _): return title
+        case let .message(title, _, _): return title
         case .name: return "name"
         case .hello: return "hello"
+        case .learnWords: return "learn_words"
+        case .learnSpeeches: return "learn_speeches"
+        case .help: return "help"
         case .weeklyGoal: return "weekly_goal"
         case .yearly: return "yearly"
         case .daily: return "daily"
@@ -126,7 +125,7 @@ enum OnboardingStep {
     static let flow: [OnboardingStep] = [
         .welcome,
         .language,
-        .message(image: "onb_book", title: "You've come to the right place.",
+        .message(title: "You've come to the right place.",
                  subtitle: "A few questions, then we start.", cta: "Continue"),
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"],
                 subtitle: "So I pick words that speak to you."),
@@ -135,9 +134,10 @@ enum OnboardingStep {
         .single(AcquisitionSource.question, AcquisitionSource.options, subtitle: AcquisitionSource.subtitle),
         .name,
         .hello,
+        .learnWords,
+        .learnSpeeches,
         .weeklyGoal,
         .yearly,
-        .daily,
         .streak,
         .multi("What would help you keep it up?",
                ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
@@ -145,9 +145,7 @@ enum OnboardingStep {
         .widgets,
         .widgetColor,
         .notifications,
-        .icon,
-        .theme,
-        .message(image: "onb_library", title: "Let's fill your shelves.",
+        .message(title: "Let's fill your shelves.",
                  subtitle: "Tell me what you like, I'll pick your words.", cta: "Continue"),
         // The names of real topics: the feed starts with the ones chosen here.
         .multi("Which topics are you interested in?",
@@ -162,7 +160,8 @@ enum OnboardingStep {
                  "Comfortable in most situations"]),
         .multi("Where does your vocabulary feel weakest?",
                ["At work", "In social conversations", "I always feel confident", "When reading", "When writing"]),
-        .message(image: "onb_test", title: "Let's see where you stand.",
+        .help,
+        .message(title: "Let's see where you stand.",
                  subtitle: "Three rounds of six words. Thirty seconds, no more.", cta: "Let's go"),
         .test("Beginner words", round: "Round 1 of 3 · everyday words",
               ["Genuine", "Metal", "Squint", "Whisper", "Jumble", "Borrow"]),
@@ -216,7 +215,9 @@ struct OnboardingView: View {
             VStack(spacing: 0) {
                 // The offer fills the whole screen, so it has no bar above it.
                 if !isOffer {
+                    // Above the page: a sky or a picture may run up behind it.
                     topBar
+                        .zIndex(1)
                 }
                 ZStack {
                     // Built once the launch screen lifts, so the first page makes its entrance in view.
@@ -245,6 +246,12 @@ struct OnboardingView: View {
             }
             startedAt = Date()
             logPage(previous: nil)
+            // The pictures of the wall of words and of the first lessons of the
+            // feed are fetched now, so none is waited for later.
+            for lesson in LearnWordsPage.picks + LessonCatalog.today().prefix(4) {
+                LessonPictures.prepare(lesson)
+                Task { _ = await LessonPictures.load(lesson.cover) }
+            }
         }
         .onChange(of: index) { old, _ in
             logPage(previous: old)
@@ -282,20 +289,10 @@ struct OnboardingView: View {
     /// The way back and how far along the member is. The bar keeps its place
     /// on every page, so the pages under it never jump.
     private var topBar: some View {
-        HStack(spacing: 8) {
-            Button(action: back) {
-                Image(systemName: "chevron.backward")
-                    .font(.system(size: 18, weight: .semibold))
-                    .foregroundStyle(Color.ink)
-                    .frame(width: 44, height: 44)
-                    .contentShape(Rectangle())
-            }
-            .accessibilityLabel(tr("Back"))
-            OnboardingProgress(fraction: Double(index) / Double(max(steps.count - 1, 1)))
-            // As wide as the chevron, so the bar is centred.
-            Color.clear.frame(width: 44, height: 44)
-        }
-        .padding(.horizontal, 6)
+        // No way back: the onboarding only moves forward.
+        OnboardingProgress(fraction: Double(index) / Double(max(steps.count - 1, 1)))
+            .frame(height: 44)
+            .padding(.horizontal, OnboardingLayout.side)
         .opacity(showsBar ? 1 : 0)
         .disabled(!showsBar)
         .accessibilityHidden(!showsBar)
@@ -456,7 +453,7 @@ struct OnboardingView: View {
             ChoicePage(title: title, subtitle: subtitle, art: nil,
                        options: options + (noneOption.map { [$0] } ?? []), multiple: multiple,
                        exclusiveLast: noneOption != nil, selection: selection(for: index), next: next)
-        case let .message(_, title, subtitle, cta):
+        case let .message(title, subtitle, cta):
             let look = OnboardingStep.messageLook[title] ?? (pose: "zen", accent: "Welcome!")
             MessagePage(pose: look.pose, accent: tr(look.accent), title: tr(title), subtitle: tr(subtitle),
                         cta: cta, next: next)
@@ -482,10 +479,10 @@ struct OnboardingView: View {
                     .padding(.horizontal, 18)
                     .frame(height: 58)
                     .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                        .fill(nameFocused ? Color.blueTint : Color.white))
+                        .fill(nameFocused ? Color.blueTint : Color.mist))
                     .overlay(
                         RoundedRectangle(cornerRadius: 16, style: .continuous)
-                            .strokeBorder(nameFocused ? Color.brandBlue : Color.line, lineWidth: 2)
+                            .strokeBorder(nameFocused ? Color.brandBlue : Color.clear, lineWidth: 2)
                     )
                     .animation(.easeOut(duration: 0.2), value: nameFocused)
                 MascotDisc(pose: "peek", size: 170)
@@ -502,6 +499,13 @@ struct OnboardingView: View {
             }
         case .hello:
             HelloPage(next: next)
+        case .learnWords:
+            LearnWordsPage(next: next)
+        case .learnSpeeches:
+            LearnSpeechesPage(next: next)
+        case .help:
+            StoryPage(art: "art_lectern", tag: tr("We'll help you"), title: tr("The right word, at the right time."),
+                      subtitle: tr("At work, in conversation, in writing: you'll stop searching for it."), next: next)
         case .weeklyGoal:
             WeeklyGoalPage(weekly: $weekly, next: next)
         case .yearly:
@@ -598,9 +602,9 @@ private struct ChoicePage: View {
 
     /// The picture of each topic offered.
     private static let topicImages: [String: String] = [
-        "Emotions": "topic_emotions", "Literature": "topic_literature", "Nature": "topic_nature",
-        "Science": "topic_science", "Travel": "topic_travel", "Business": "topic_business",
-        "Society": "topic_debate"
+        "Emotions": "iso_emotions", "Literature": "iso_literature", "Nature": "iso_nature",
+        "Science": "iso_science", "Travel": "iso_travel", "Business": "iso_business",
+        "Society": "iso_society"
     ]
 
     private var isTest: Bool { exclusiveLast }
@@ -659,8 +663,8 @@ private struct ChoicePage: View {
             ChoicePill(text: tr(options[index]), hint: OnboardingStep.hints[options[index]].map { tr($0) },
                        // Emojis belong to the source chips only, never to a question's rows.
                        emoji: nil,
-                       fill: on ? Color.blueTint : Color.white,
-                       stroke: on ? Color.brandBlue : Color.line) {
+                       fill: on ? Color.blueTint : Color.mist,
+                       stroke: on ? Color.brandBlue : Color.clear) {
                 ChoiceMark(on: on, multiple: multiple)
             }
         }
@@ -701,9 +705,9 @@ private struct ChoicePage: View {
             .foregroundStyle(on ? Color.deepTeal : Color.ink)
             .padding(.horizontal, 10)
             .frame(maxWidth: .infinity, minHeight: 52)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.white))
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.mist))
             .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
             .contentShape(Rectangle())
         }
         .buttonStyle(PressStyle())
@@ -727,11 +731,10 @@ private struct ChoicePage: View {
             toggle(index)
         } label: {
             HStack(spacing: 10) {
-                Image(Self.topicImages[options[index]] ?? "topic_emotions")
-                    .resizable()
-                    .scaledToFill()
+                // The drawings sit on white: on the tint of a chosen tile they take its colour.
+                FitImage(name: Self.topicImages[options[index]] ?? "iso_emotions")
+                    .colorMultiply(on ? Color.blueTint : .white)
                     .frame(width: 54, height: 54)
-                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 Text(tr(options[index]))
                     .font(.figtree(15, .bold))
                     .lineLimit(2)
@@ -742,9 +745,9 @@ private struct ChoicePage: View {
             .padding(.leading, 8)
             .padding(.trailing, 6)
             .frame(height: 72)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.white))
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.mist))
             .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
             .overlay(alignment: .topTrailing) {
                 if on {
                     Image(systemName: "checkmark")
@@ -805,8 +808,8 @@ private struct ChoicePage: View {
                 .foregroundStyle(on ? Color.deepTeal : Color.muted)
                 .frame(maxWidth: .infinity)
                 .frame(height: 52)
-                .background(Capsule().fill(on ? Color.blueTint : Color.white))
-                .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.line, lineWidth: 2))
+                .background(Capsule().fill(on ? Color.blueTint : Color.mist))
+                .overlay(Capsule().strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
                 .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
@@ -871,21 +874,24 @@ private struct AccountPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            Spacer(minLength: 12)
             VStack(spacing: 0) {
-                MascotDisc(pose: "cheer", size: 200)
-                    .padding(.top, 30)
-                Text(tr("Save your progress"))
-                    .font(.slab(27))
-                    .multilineTextAlignment(.center)
-                    .padding(.top, 30)
-                    .rise(0.1)
-                Text(tr("Your words, streak and favorites, safe on all your devices."))
-                    .font(.figtree(16))
-                    .foregroundStyle(Color(hex: 0x4A5257))
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 8)
-                    .rise(0.15)
+                Mascot(size: 150, pose: "cheer")
+                Bubble {
+                    VStack(spacing: 6) {
+                        Text(tr("Save your progress"))
+                            .font(.slab(25))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(tr("Your words, streak and favorites, safe on all your devices."))
+                            .font(.figtree(16))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(.vertical, 6)
+                }
+                .rise(0.1)
             }
             Spacer(minLength: 12)
             // The three choices share one width, one height and one text size,
@@ -910,7 +916,7 @@ private struct AccountPage: View {
                     next()
                 } label: {
                     Text(tr("Continue without an account"))
-                        .font(.figtree(16, .bold))
+                        .font(.figtree(15, .semibold))
                         .foregroundStyle(Color.muted)
                         .frame(maxWidth: .infinity)
                         .frame(height: 44)
@@ -942,15 +948,15 @@ private struct AccountPage: View {
                     .frame(width: 24, height: 24)
                     .accessibilityHidden(true)
                 Text(tr(title))
-                    .font(.figtree(18, .bold))
+                    .font(.figtree(17, .semibold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
             .foregroundStyle(dark ? Color.white : Color.ink)
             .frame(maxWidth: .infinity)
             .frame(height: 56)
-            .background(Capsule().fill(dark ? Color.black : Color.white))
-            .overlay(Capsule().strokeBorder(dark ? Color.clear : Color.line, lineWidth: 2))
+            .background(PillGround(fill: dark ? Color.ink : Color.mist, lip: dark ? Color.black : Color.lip))
+            .padding(.bottom, 3)
             .contentShape(Capsule())
         }
         .buttonStyle(PressStyle())
@@ -1055,26 +1061,18 @@ private struct StreakPage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 0) {
-                    ZStack {
-                        Circle().fill(Color(hex: 0xFFE6F2))
-                        Image(systemName: "flame.fill")
-                            .font(.system(size: 116))
-                            .foregroundStyle(phase >= 4 ? Color.accentPink : Color(hex: 0xF5B5D5))
-                            .scaleEffect(phase >= 4 ? 1 : 0.9)
-                        Text(verbatim: "1")
-                            .font(.slab(40, .heavy))
-                            .foregroundStyle(.white)
-                            .offset(y: 26)
-                            .opacity(phase >= 4 ? 1 : 0)
-                    }
-                    .frame(width: 200, height: 200)
-                    .padding(.top, 34)
-                    .reveal(phase >= 1)
+                    FillImage(name: "iso_flame")
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 260)
+                        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+                        .accessibilityHidden(true)
+                        .padding(.top, OnboardingLayout.top)
+                        .reveal(phase >= 1)
                     Text(tr("Create a consistent daily learning routine"))
-                        .font(.slab(26))
+                        .font(.slab(30))
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 30)
+                        .padding(.top, 22)
                         .reveal(phase >= 2)
                     VStack(spacing: 12) {
                         HStack(spacing: 0) {
@@ -1083,9 +1081,9 @@ private struct StreakPage: View {
                                 VStack(spacing: 6) {
                                     Image(systemName: "flame.fill")
                                         .font(.system(size: 17))
-                                        .foregroundStyle(lit ? Color.white : Color(hex: 0xC9CFCE))
+                                        .foregroundStyle(lit ? Color.white : Color.lip)
                                         .frame(width: 38, height: 38)
-                                        .background(Circle().fill(lit ? Color.accentPink : Color(hex: 0xF1F4F3)))
+                                        .background(Circle().fill(lit ? Color.brandBlue : Color.white))
                                         .scaleEffect(lit ? 1.08 : 1)
                                         .animation(.spring(response: 0.4, dampingFraction: 0.45), value: lit)
                                     Text(tr(days[index]))
@@ -1095,13 +1093,15 @@ private struct StreakPage: View {
                                 .frame(maxWidth: .infinity)
                             }
                         }
-                        HandText(text: tr("Build a streak, one day at a time"), size: 24)
+                        Text(tr("Build a streak, one day at a time"))
+                            .font(.figtree(15, .semibold))
+                            .foregroundStyle(Color.blueDark)
                             .multilineTextAlignment(.center)
                     }
                     .padding(.horizontal, 10)
                     .padding(.vertical, 16)
-                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.line, lineWidth: 2))
-                    .padding(.top, 26)
+                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
+                    .padding(.top, 22)
                     .reveal(phase >= 3)
                 }
                 .padding(.horizontal, OnboardingLayout.side)

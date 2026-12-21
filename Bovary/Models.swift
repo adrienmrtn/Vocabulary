@@ -172,10 +172,12 @@ enum Catalog {
 struct Topic: Identifiable, Hashable {
     let slug: String
     let name: String
-    let image: String
     let locked: Bool
 
     var id: String { slug }
+
+    /// The topic's isometric drawing.
+    var art: String { "iso_\(slug)" }
 
     /// Kept for subscribers, and the member is not one. The one rule every
     /// screen follows: the feed's filters, the Topics tab and the games.
@@ -190,16 +192,16 @@ struct Topic: Identifiable, Hashable {
 
     /// Keep in step with TOPICS in `content/push_catalog.py`.
     static let all: [Topic] = [
-        Topic(slug: "emotions", name: "Emotions", image: "topic_emotions", locked: false),
-        Topic(slug: "character", name: "Character", image: "hero", locked: true),
-        Topic(slug: "persuasion", name: "Persuasion", image: "topic_persuasion", locked: true),
-        Topic(slug: "debate", name: "Debate", image: "topic_debate", locked: true),
-        Topic(slug: "business", name: "Business", image: "topic_business", locked: true),
-        Topic(slug: "literature", name: "Literature", image: "topic_literature", locked: true),
-        Topic(slug: "science", name: "Science", image: "topic_science", locked: true),
-        Topic(slug: "nature", name: "Nature", image: "topic_nature", locked: true),
-        Topic(slug: "travel", name: "Travel", image: "topic_travel", locked: true),
-        Topic(slug: "society", name: "Society", image: "tile_topics", locked: true)
+        Topic(slug: "emotions", name: "Emotions", locked: false),
+        Topic(slug: "character", name: "Character", locked: true),
+        Topic(slug: "persuasion", name: "Persuasion", locked: true),
+        Topic(slug: "debate", name: "Debate", locked: true),
+        Topic(slug: "business", name: "Business", locked: true),
+        Topic(slug: "literature", name: "Literature", locked: true),
+        Topic(slug: "science", name: "Science", locked: true),
+        Topic(slug: "nature", name: "Nature", locked: true),
+        Topic(slug: "travel", name: "Travel", locked: true),
+        Topic(slug: "society", name: "Society", locked: true)
     ]
 }
 
@@ -225,13 +227,13 @@ enum IconOptions {
     ]
 
     static let backgrounds: [(name: String, color: Color)] = [
-        ("Mint", Color(hex: 0xE3FAF7)),
+        ("Mint", Color(hex: 0xEAF2FF)),
         ("Cream", Color(hex: 0xFFF8F4)),
         ("Coral", Color(hex: 0xF54B40)),
         ("Mustard", Color(hex: 0xFAB128)),
         ("Lime", Color(hex: 0xE4F06A)),
         ("Purple", Color(hex: 0x762C89)),
-        ("Teal", Color(hex: 0x1F8A8C)),
+        ("Teal", Color(hex: 0x0061EF)),
         ("Pink", Color(hex: 0xF9A8D4))
     ]
 }

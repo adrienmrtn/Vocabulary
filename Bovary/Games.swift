@@ -385,7 +385,7 @@ struct GameView: View {
 
     private func fill(for option: String, in question: Question) -> Color {
         guard picked != nil else { return .white }
-        if option == question.answer { return Color(hex: 0xDDF3EC) }
+        if option == question.answer { return Color(hex: 0xDCEBFF) }
         return picked == option ? Color(hex: 0xFDE3E0) : .white
     }
 

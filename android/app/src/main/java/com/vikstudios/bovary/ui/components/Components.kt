@@ -29,6 +29,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -52,8 +53,16 @@ import androidx.compose.ui.composed
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.drawscope.clipPath
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
@@ -80,7 +89,7 @@ import kotlinx.coroutines.launch
 
 /** The measures shared by all the onboarding pages, so nothing shifts from one to the next. */
 object OnboardingLayout {
-    val side = 20.dp
+    val side = 24.dp
     val top = 14.dp
     val bottom = 12.dp
     /** The space kept under the scrolling part, above the button. */
@@ -153,10 +162,10 @@ fun Modifier.pressable(
     }
 }
 
-/** The white card with a thin line around it (`.card()` on iOS). */
-fun Modifier.card(radius: Dp = 16.dp): Modifier {
+/** The warm grey card, with no line around it (`.card()` on iOS). */
+fun Modifier.card(radius: Dp = 20.dp): Modifier {
     val shape = RoundedCornerShape(radius)
-    return this.clip(shape).background(Color.White, shape).border(1.5.dp, Palette.line, shape)
+    return this.clip(shape).background(Palette.mist, shape)
 }
 
 /** A soft shadow under a shape, as the iOS cards have. */
@@ -178,18 +187,19 @@ fun PrimaryButton(
     Box(
         modifier
             .fillMaxWidth()
-            .heightIn(min = 58.dp)
+            .heightIn(min = 59.dp)
             .graphicsLayer { this.alpha = alpha }
-            .shadow(10.dp, CircleShape, ambientColor = Palette.deepTeal.copy(alpha = 0.28f),
-                spotColor = Palette.deepTeal.copy(alpha = 0.28f))
+            // A pill on a darker lip, three points lower: the button looks pressable.
+            .background(Palette.blueDark, CircleShape)
+            .padding(bottom = 3.dp)
             .clip(CircleShape)
-            .background(Palette.deepTeal)
+            .background(Palette.brandBlue)
             .semantics { role = Role.Button }
             .pressable(enabled = enabled, haptic = haptic, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
         // Two lines at most, for long translations or large text.
-        Text(tr(title), style = sans(18, FontWeight.Bold), color = Color.White, maxLines = 2,
+        Text(tr(title), style = sans(16, FontWeight.SemiBold), color = Color.White, maxLines = 2,
             textAlign = TextAlign.Center, overflow = TextOverflow.Ellipsis,
             modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
     }
@@ -207,12 +217,12 @@ fun ChoicePill(
     hint: String? = null,
     /** An emoji drawn before the text, such as a flag. */
     emoji: String? = null,
-    fill: Color = Color.White,
-    stroke: Color = Palette.line,
+    fill: Color = Palette.mist,
+    stroke: Color = Color.Transparent,
     strokeWidth: Dp = 2.dp,
     trailing: @Composable () -> Unit = {},
 ) {
-    // Since 1.0.2 a rounded card rather than a capsule, as on the new pages.
+    // A warm grey rounded row; the chosen one takes a soft blue and a blue line from its caller.
     val shape = RoundedCornerShape(16.dp)
     // Clipped first, so the ripple of a tap keeps the pill's rounded shape.
     Row(
@@ -257,6 +267,14 @@ fun FillImage(name: String, modifier: Modifier = Modifier) {
         modifier = modifier)
 }
 
+/** A drawing shown whole inside its frame, never cropped: the isometric drawings, which sit on white. */
+@Composable
+fun FitImage(name: String, modifier: Modifier = Modifier, ground: Color? = null) {
+    // On a tinted ground the white of the drawing takes the ground's colour.
+    Image(painterResource(Images.res(name)), contentDescription = null, contentScale = ContentScale.Fit,
+        modifier = modifier, colorFilter = ground?.let { ColorFilter.tint(it, BlendMode.Multiply) })
+}
+
 /** A character on a background: the app icon, as drawn in the app. */
 @Composable
 fun IconTile(character: Int, background: Int, modifier: Modifier = Modifier) {
@@ -298,12 +316,48 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
         modifier = modifier.fillMaxWidth().padding(top = 8.dp).semantics { heading() })
 }
 
-/** The large serif title at the top of a tab, with room for a button on the trailing side. */
+/**
+ * The top of a tab: its title in white on a blue sky with pink clouds, cut by
+ * an arc at the bottom, with room for a button on the trailing side. It runs
+ * from edge to edge and under the status bar, past the column's own margins.
+ */
 @Composable
 fun ScreenHeader(title: String, trailing: @Composable () -> Unit = {}) {
-    Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(tr(title), style = serif(34), color = Palette.ink, modifier = Modifier.weight(1f))
-        trailing()
+    val bleed = 20.dp
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .layout { measurable, constraints ->
+                val extra = bleed.roundToPx() * 2
+                val wide = constraints.maxWidth + extra
+                val placeable = measurable.measure(constraints.copy(minWidth = wide, maxWidth = wide))
+                layout(constraints.maxWidth, placeable.height) { placeable.place(-bleed.roundToPx(), 0) }
+            }
+            .drawBehind {
+                val w = size.width
+                val h = size.height
+                val sky = Path().apply {
+                    moveTo(0f, 0f)
+                    lineTo(w, 0f)
+                    lineTo(w, h - 26.dp.toPx())
+                    quadraticTo(w * 0.49f, h - 74.dp.toPx(), 0f, h - 16.dp.toPx())
+                    close()
+                }
+                clipPath(sky) {
+                    drawRect(Palette.skyBlue)
+                    drawRoundRect(Palette.skyLight, Offset(w * 0.64f, h * 0.30f), Size(70.dp.toPx(), 26.dp.toPx()),
+                        CornerRadius(13.dp.toPx()))
+                    drawCircle(Palette.cloud, 60.dp.toPx(), Offset(30.dp.toPx(), h - 4.dp.toPx()))
+                    drawCircle(Palette.cloud, 55.dp.toPx(), Offset(w - 45.dp.toPx(), h - 3.dp.toPx()))
+                    drawCircle(Palette.cloud, 45.dp.toPx(), Offset(w + 5.dp.toPx(), h - 31.dp.toPx()))
+                }
+            },
+    ) {
+        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 24.dp, end = 20.dp, top = 22.dp, bottom = 58.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            Text(tr(title), style = serif(30), color = Color.White, modifier = Modifier.weight(1f).semantics { heading() })
+            trailing()
+        }
     }
 }
 

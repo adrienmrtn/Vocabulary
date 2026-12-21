@@ -9,12 +9,12 @@ struct AppTheme {
 
     static let all: [AppTheme] = [
         // The 1.0.2 palette. The first, white, is the default of the feed.
-        AppTheme(name: "White", ground: .white, text: Color(hex: 0x212121)),
-        AppTheme(name: "Night", ground: Color(hex: 0x013F42), text: Color(hex: 0xE3FAF7)),
+        AppTheme(name: "White", ground: .white, text: Color(hex: 0x2D2C2B)),
+        AppTheme(name: "Night", ground: Color(hex: 0x0045B5), text: Color(hex: 0xEAF2FF)),
         AppTheme(name: "Teal", ground: Color(hex: 0x209D90), text: .white),
         AppTheme(name: "Pink", ground: Color(hex: 0xFF5BAC), text: .white),
         AppTheme(name: "Purple", ground: Color(hex: 0x7761F4), text: .white),
-        AppTheme(name: "Mustard", ground: Color(hex: 0xFAB128), text: Color(hex: 0x212121))
+        AppTheme(name: "Mustard", ground: Color(hex: 0xFAB128), text: Color(hex: 0x2D2C2B))
     ]
 
     static func at(_ index: Int) -> AppTheme {
@@ -555,8 +555,8 @@ struct SaveToCollectionSheet: View {
         } label: {
             ChoicePill(text: tr(collection.name),
                        hint: count == 1 ? tr("1 word") : tr("%@ words", "\(count)"),
-                       fill: on ? Color.blueTint : Color.white,
-                       stroke: on ? Color.brandBlue : Color.line,
+                       fill: on ? Color.blueTint : Color.mist,
+                       stroke: on ? Color.brandBlue : Color.clear,
                        strokeWidth: on ? 2 : 1.5) {
                 ChoiceMark(on: on, multiple: true)
             }

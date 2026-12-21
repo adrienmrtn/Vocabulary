@@ -5,7 +5,7 @@ import SwiftUI
 
 /// The measures shared by all the pages, so nothing shifts from one to the next.
 enum OnboardingLayout {
-    static let side: CGFloat = 20
+    static let side: CGFloat = 24
     static let top: CGFloat = 14
     static let bottom: CGFloat = 12
     /// The space kept under the scrolling part, above the button.
@@ -79,7 +79,7 @@ struct Bubble<Content: View>: View {
                     }
                 }
                 .compositingGroup()
-                .shadow(color: Color.ink.opacity(0.09), radius: 14, y: 8)
+                .shadow(color: Color.blueDark.opacity(0.10), radius: 18, y: 8)
             )
     }
 }
@@ -94,29 +94,29 @@ struct Speech: View {
     var art: String? = nil
 
     var body: some View {
-        VStack(spacing: 16) {
+        VStack(spacing: 2) {
             if let art {
                 FloatingArt(name: art, size: OnboardingLayout.art)
             } else {
                 Mascot(size: mascot)
             }
-            // Since 1.0.2 Bovary speaks without a bubble: a title in Roboto Slab
-            // under her, and a quieter line.
-            VStack(spacing: 8) {
-                Text(title)
-                    .font(.slab(26))
-                    .foregroundStyle(Color.ink)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-                if let subtitle {
-                    Text(subtitle)
-                        .font(.figtree(16))
-                        .foregroundStyle(Color.muted)
+            // Bovary speaks in a white bubble under her, as in Artura.
+            Bubble {
+                VStack(spacing: 6) {
+                    Text(title)
+                        .font(.slab(23))
+                        .foregroundStyle(Color.ink)
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
+                    if let subtitle {
+                        Text(subtitle)
+                            .font(.figtree(15))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
             }
-            .padding(.horizontal, 6)
             .rise(0.08)
         }
         .frame(maxWidth: .infinity)
@@ -145,20 +145,17 @@ struct PageHeader: View {
                         .padding(.bottom, 4)
                 }
                 if let accent {
-                    Text(accent)
-                        .font(.hand(30))
-                        .foregroundStyle(Color.brandBlue)
-                        .padding(.bottom, -4)
+                    TagPill(text: accent)
                 }
                 Text(title)
-                    .font(.slab(27))
+                    .font(.slab(30))
                     .foregroundStyle(Color.ink)
-                    .lineSpacing(2)
+                    .lineSpacing(1)
                     .fixedSize(horizontal: false, vertical: true)
                 if let subtitle {
                     Text(subtitle)
                         .font(.figtree(16))
-                        .foregroundStyle(Color(hex: 0x4A5257))
+                        .foregroundStyle(Color.muted)
                         .lineSpacing(3)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -192,22 +189,38 @@ struct MascotDisc: View {
     }
 }
 
-/// A handwritten line, in Caveat Brush.
+/// A few words in a yellow pill: what used to be handwritten.
+struct TagPill: View {
+    /// Already translated.
+    let text: String
+    var fill: Color = .sunYellow
+    var ink: Color = .ink
+
+    var body: some View {
+        Text(text)
+            .font(.figtree(13, .semibold))
+            .foregroundStyle(ink)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 4)
+            .background(Capsule().fill(fill))
+            .fixedSize(horizontal: false, vertical: true)
+    }
+}
+
+/// The accent of a page. It was handwritten; it is now a yellow pill, so the
+/// size and colour it is given no longer count.
 struct HandText: View {
     let text: String
     var size: CGFloat = 30
     var color: Color = .brandBlue
 
     var body: some View {
-        Text(text)
-            .font(.hand(size))
-            .foregroundStyle(color)
-            .fixedSize(horizontal: false, vertical: true)
+        TagPill(text: text)
     }
 }
 
-/// A page where Bovary only talks: her name on top, Bovary in a mint disc, a
-/// handwritten word, then the title and a quieter line.
+/// A page where Bovary only talks: Bovary, and under her a bubble with a
+/// yellow pill, the title and a quieter line.
 struct MessagePage: View {
     var pose: String = "zen"
     /// Already translated.
@@ -218,34 +231,90 @@ struct MessagePage: View {
     let next: () -> Void
 
     var body: some View {
-        OnboardingPage(cta: cta, next: next) {
+        OnboardingPage(centered: true, cta: cta, next: next) {
             VStack(spacing: 0) {
-                Text(verbatim: "Bovary")
-                    .font(.slab(24))
-                MascotDisc(pose: pose, size: 230)
-                    .padding(.top, 40)
-                HandText(text: accent, size: 50)
-                    .multilineTextAlignment(.center)
-                    .padding(.top, 30)
-                    .rise(0.1)
+                Mascot(size: 150, pose: pose)
+                Bubble {
+                    VStack(spacing: 8) {
+                        TagPill(text: accent)
+                        Text(title)
+                            .font(.slab(24))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(subtitle)
+                            .font(.figtree(16))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .lineSpacing(3)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .padding(.vertical, 6)
+                }
+                .rise(0.1)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.bottom, 40)
+        }
+    }
+}
+
+/// A page that tells one thing with a picture: the grainy illustration in a
+/// rounded frame, a yellow pill, the title and a quieter line.
+struct StoryPage: View {
+    let art: String
+    /// Already translated.
+    var tag: String? = nil
+    let title: String
+    var subtitle: String? = nil
+    var cta: String = "Continue"
+    let next: () -> Void
+
+    var body: some View {
+        OnboardingPage(cta: cta, next: next) {
+            VStack(spacing: 12) {
+                FillImage(name: art)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 320)
+                    .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+                    .accessibilityHidden(true)
+                    .padding(.bottom, 8)
+                if let tag {
+                    TagPill(text: tag)
+                }
                 Text(title)
-                    .font(.slab(24))
+                    .font(.slab(30))
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
-                    .padding(.top, 6)
-                    .rise(0.15)
-                Text(subtitle)
-                    .font(.figtree(16))
-                    .foregroundStyle(Color(hex: 0x4A5257))
-                    .multilineTextAlignment(.center)
-                    .lineSpacing(3)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: 300)
-                    .padding(.top, 12)
-                    .rise(0.2)
+                    .rise(0.08)
+                if let subtitle {
+                    Text(subtitle)
+                        .font(.figtree(17))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .rise(0.12)
+                }
             }
             .frame(maxWidth: .infinity)
         }
+    }
+}
+
+/// The curve under a picture that runs edge to edge at the top of a page.
+struct ArcBottom: Shape {
+    /// How far the curve rises in the middle.
+    var rise: CGFloat = 44
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX, y: rect.minY))
+        path.addLine(to: CGPoint(x: rect.maxX, y: rect.minY))
+        path.addLine(to: CGPoint(x: rect.maxX, y: rect.maxY - 10))
+        path.addQuadCurve(to: CGPoint(x: rect.minX, y: rect.maxY),
+                          control: CGPoint(x: rect.midX, y: rect.maxY - rise * 1.6))
+        path.closeSubpath()
+        return path
     }
 }
 
@@ -304,6 +373,8 @@ struct OnboardingPage<Content: View>: View {
     /// Bovary says the title, in a bubble under her. Otherwise the title is
     /// a plain heading on the leading side, as on the question pages.
     var spoken: Bool = false
+    /// The top of the content runs up behind the progress bar (a sky, a picture).
+    var bleed: Bool = false
     let cta: String
     var enabled: Bool = true
     var footnote: String? = nil
@@ -333,8 +404,10 @@ struct OnboardingPage<Content: View>: View {
                 .scrollBounceBehavior(.basedOnSize)
                 .scrollIndicators(.hidden)
                 .scrollDismissesKeyboard(.interactively)
+                .scrollClipDisabled(bleed)
             }
             OnboardingFooter(cta: cta, enabled: enabled, footnote: footnote, action: next)
+                .background(Color.white)
         }
     }
 }

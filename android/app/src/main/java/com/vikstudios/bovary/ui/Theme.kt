@@ -19,88 +19,91 @@ import java.lang.ref.WeakReference
 import java.util.Locale
 
 /**
- * The colours of `Theme.swift`, the 1.0.2 palette: white pages, teal for what
- * can be done, a deep teal for the main buttons, mint for soft fills, pink and
- * violet as accents. The older names are kept, as on iOS, so every screen
- * takes the new colours.
+ * The colours of `Theme.swift`: white pages, a bright blue for what can be
+ * done, warm greys for cards, a soft blue for fills, yellow and pink as
+ * accents. The older names are kept, as on iOS, so every screen follows.
  */
 object Palette {
-    /** The ground of the pages: white since 1.0.2 (it was a cream). */
+    /** The ground of the pages. */
     val cream = Color.White
-    val ink = Color(0xFF212121)
-    /** The brand colour: Bovary's teal. */
-    val brandBlue = Color(0xFF209D90)
-    /** The soft fill that goes with the teal: mint. */
-    val blueTint = Color(0xFFE3FAF7)
-    val line = Color(0xFFE6ECEB)
-    val muted = Color(0xFF6B737A)
-    val teal = Color(0xFF209D90)
-    val deepTeal = Color(0xFF015559)
-    val mint = Color(0xFFE3FAF7)
+    val ink = Color(0xFF2D2C2B)
+    /** The brand colour. */
+    val brandBlue = Color(0xFF0061EF)
+    /** The darker blue under a button, and for words set on a soft blue. */
+    val blueDark = Color(0xFF0045B5)
+    /** The lightest fill that goes with the blue. */
+    val blueTint = Color(0xFFEAF2FF)
+    val line = Color(0xFFEFE8E3)
+    /** The edge under a grey button. */
+    val lip = Color(0xFFE4DAD4)
+    val muted = Color(0xFF5C5753)
+    val teal = Color(0xFF0061EF)
+    val deepTeal = Color(0xFF0061EF)
+    val mint = Color(0xFFDCEBFF)
     val accentPink = Color(0xFFFF5BAC)
-    val violet = Color(0xFF7761F4)
-    /** A quiet grey ground for round buttons and capsules. */
-    val mist = Color(0xFFF1F5F4)
-    val gold = Color(0xFFF2B01E)
-    val deepBlue = Color(0xFF015559)
-    val synonymText = Color(0xFF015559)
+    val violet = Color(0xFF0045B5)
+    /** The warm grey of cards, rows and round buttons. */
+    val mist = Color(0xFFF9F4F2)
+    val gold = Color(0xFFFFB000)
+    val deepBlue = Color(0xFF0045B5)
+    val synonymText = Color(0xFF0045B5)
     val good = Color(0xFF1F8A5B)
     val bad = Color(0xFFD93A30)
     val markOff = Color(0xFF8A8390)
+    /** The sky of the tab headers, its lighter clouds, the pink ones and the sun. */
+    val skyBlue = Color(0xFF0B74E5)
+    val skyLight = Color(0xFF4D9DF2)
+    val cloud = Color(0xFFFFD3E4)
+    val sunYellow = Color(0xFFFFB000)
 }
 
 /**
- * The fonts bundled from `Bovary/Fonts` since 1.0.2: Roboto Slab for titles and
- * words, Roboto for the interface, Caveat Brush for the handwritten notes.
- * Letters a font lacks (Hebrew, Arabic, Japanese) come from the system font.
+ * Figtree, bundled from `Bovary/Fonts`, for everything. Letters it lacks
+ * (Greek, Cyrillic, Hebrew, Arabic, Japanese) come from the system font. The
+ * older names are kept so every screen follows.
  */
 object Fonts {
-    val slab = FontFamily(
-        Font(R.font.roboto_slab_medium, FontWeight.Medium),
-        Font(R.font.roboto_slab_bold, FontWeight.Bold),
-        Font(R.font.roboto_slab_extrabold, FontWeight.ExtraBold),
+    val figtree = FontFamily(
+        Font(R.font.figtree_regular, FontWeight.Normal),
+        Font(R.font.figtree_medium, FontWeight.Medium),
+        Font(R.font.figtree_semibold, FontWeight.SemiBold),
+        Font(R.font.figtree_bold, FontWeight.Bold),
     )
-    val roboto = FontFamily(
-        Font(R.font.roboto_regular, FontWeight.Normal),
-        Font(R.font.roboto_medium, FontWeight.Medium),
-        Font(R.font.roboto_bold, FontWeight.Bold),
-    )
-    val hand = FontFamily(Font(R.font.caveat_brush, FontWeight.Normal))
-
-    /** The name of the bold title font before 1.0.2, kept so every screen follows. */
-    val alegreya = slab
+    val slab = figtree
+    val roboto = figtree
+    val hand = figtree
+    val alegreya = figtree
 }
 
-/**
- * `Font.serif(size, weight:)` on iOS: Roboto Slab for titles and words. A
- * lighter weight is text to read, set in Roboto as on the 1.0.2 designs.
- */
+/** `Font.serif(size, weight:)` on iOS: titles and words in semibold; a lighter weight is text to read. */
 fun serif(size: Number, bold: Boolean = true) = TextStyle(
-    fontFamily = if (bold) Fonts.slab else Fonts.roboto,
-    fontWeight = if (bold) FontWeight.Bold else FontWeight.Normal,
+    fontFamily = Fonts.figtree,
+    fontWeight = if (bold) FontWeight.SemiBold else FontWeight.Normal,
     fontSize = size.toFloat().sp,
 )
 
-/** `Font.slab(size, weight)` on iOS: Roboto Slab at a weight of its own (Medium, Bold or ExtraBold). */
+/** `Font.slab(size, weight)` on iOS: a title, one step lighter than asked, as Figtree reads heavier. */
 fun slab(size: Number, weight: FontWeight = FontWeight.Bold) = TextStyle(
-    fontFamily = Fonts.slab,
+    fontFamily = Fonts.figtree,
     fontWeight = when {
-        weight >= FontWeight.ExtraBold -> FontWeight.ExtraBold
-        weight >= FontWeight.SemiBold -> FontWeight.Bold
+        weight >= FontWeight.ExtraBold -> FontWeight.Bold
+        weight >= FontWeight.SemiBold -> FontWeight.SemiBold
         else -> FontWeight.Medium
     },
     fontSize = size.toFloat().sp,
 )
 
-/** `Font.hand(size)` on iOS: Caveat Brush, the handwritten notes in the margins. */
-fun hand(size: Number) = TextStyle(fontFamily = Fonts.hand, fontSize = size.toFloat().sp)
+/** `Font.hand(size)` on iOS: once handwritten, now a smaller semibold line. */
+fun hand(size: Number) = TextStyle(fontFamily = Fonts.figtree, fontWeight = FontWeight.SemiBold,
+    fontSize = (size.toFloat() * 0.78f).sp)
 
-/** The interface font, Roboto (`Font.figtree` and `.system(size:weight:)` on iOS). */
+/** The interface font. */
 fun sans(size: Number, weight: FontWeight = FontWeight.Normal) = TextStyle(
-    fontFamily = Fonts.roboto,
+    fontFamily = Fonts.figtree,
     fontSize = size.toFloat().sp,
     fontWeight = when {
-        weight >= FontWeight.SemiBold -> FontWeight.Bold
+        weight >= FontWeight.Bold -> FontWeight.Bold
+        weight >= FontWeight.SemiBold -> FontWeight.SemiBold
         weight >= FontWeight.Medium -> FontWeight.Medium
         else -> FontWeight.Normal
     },
@@ -112,12 +115,12 @@ val TextUnitZero: TextUnit = 0.sp
 data class AppTheme(val name: String, val ground: Color, val text: Color) {
     companion object {
         val all = listOf(
-            AppTheme("White", Color.White, Color(0xFF212121)),
-            AppTheme("Night", Color(0xFF013F42), Color(0xFFE3FAF7)),
-            AppTheme("Teal", Color(0xFF209D90), Color.White),
+            AppTheme("White", Color.White, Color(0xFF2D2C2B)),
+            AppTheme("Night", Color(0xFF1B2350), Color(0xFFEAF2FF)),
+            AppTheme("Teal", Color(0xFF0061EF), Color.White),
             AppTheme("Pink", Color(0xFFFF5BAC), Color.White),
-            AppTheme("Purple", Color(0xFF7761F4), Color.White),
-            AppTheme("Mustard", Color(0xFFFAB128), Color(0xFF212121)),
+            AppTheme("Purple", Color(0xFF0045B5), Color.White),
+            AppTheme("Mustard", Color(0xFFFFB000), Color(0xFF2D2C2B)),
         )
 
         fun at(index: Int) = all[index.coerceIn(0, all.size - 1)]
@@ -199,9 +202,14 @@ object Speaker {
 /** The pictures of the iOS asset catalogue, by their iOS name. */
 object Images {
     private val byName = mapOf(
-        "ch_perfection" to R.drawable.ch_perfection,
-        "ch_rush" to R.drawable.ch_rush,
-        "ch_sprint" to R.drawable.ch_sprint,
+        "art_exam" to R.drawable.art_exam,
+        "art_gift" to R.drawable.art_gift,
+        "art_hero" to R.drawable.art_hero,
+        "art_lectern" to R.drawable.art_lectern,
+        "art_premium" to R.drawable.art_premium,
+        "cut_king" to R.drawable.cut_king,
+        "cut_lincoln" to R.drawable.cut_lincoln,
+        "cut_truth" to R.drawable.cut_truth,
         "char_austen" to R.drawable.char_austen,
         "char_bovary" to R.drawable.char_bovary,
         "char_dickinson" to R.drawable.char_dickinson,
@@ -211,31 +219,36 @@ object Images {
         "char_shelley" to R.drawable.char_shelley,
         "char_woolf" to R.drawable.char_woolf,
         "google_g" to R.drawable.google_g,
-        "hero" to R.drawable.hero,
-        "history" to R.drawable.history,
-        "level" to R.drawable.level,
-        "onb_book" to R.drawable.onb_book,
-        "onb_bookmark" to R.drawable.onb_bookmark,
-        "onb_lamp" to R.drawable.onb_lamp,
-        "onb_letter" to R.drawable.onb_letter,
-        "onb_library" to R.drawable.onb_library,
-        "onb_test" to R.drawable.onb_test,
-        "onb_typewriter" to R.drawable.onb_typewriter,
-        "premium" to R.drawable.premium,
-        "result" to R.drawable.result,
-        "tile_reminders" to R.drawable.tile_reminders,
-        "tile_themes" to R.drawable.tile_themes,
-        "tile_topics" to R.drawable.tile_topics,
-        "tile_voices" to R.drawable.tile_voices,
-        "topic_business" to R.drawable.topic_business,
-        "topic_debate" to R.drawable.topic_debate,
-        "topic_emotions" to R.drawable.topic_emotions,
-        "topic_literature" to R.drawable.topic_literature,
-        "topic_nature" to R.drawable.topic_nature,
-        "topic_persuasion" to R.drawable.topic_persuasion,
-        "topic_science" to R.drawable.topic_science,
-        "topic_travel" to R.drawable.topic_travel,
+        "iso_appicon" to R.drawable.iso_appicon,
+        "iso_business" to R.drawable.iso_business,
+        "iso_character" to R.drawable.iso_character,
+        "iso_collections" to R.drawable.iso_collections,
+        "iso_debate" to R.drawable.iso_debate,
+        "iso_emotions" to R.drawable.iso_emotions,
+        "iso_favorites" to R.drawable.iso_favorites,
+        "iso_history" to R.drawable.iso_history,
+        "iso_level" to R.drawable.iso_level,
+        "iso_flame" to R.drawable.iso_flame,
+        "iso_premium" to R.drawable.iso_premium,
+        "iso_unlock" to R.drawable.iso_unlock,
+        "iso_star" to R.drawable.iso_star,
+        "iso_bell" to R.drawable.iso_bell,
+        "iso_literature" to R.drawable.iso_literature,
+        "iso_nature" to R.drawable.iso_nature,
+        "iso_perfection" to R.drawable.iso_perfection,
+        "iso_persuasion" to R.drawable.iso_persuasion,
+        "iso_reminders" to R.drawable.iso_reminders,
+        "iso_rush" to R.drawable.iso_rush,
+        "iso_science" to R.drawable.iso_science,
+        "iso_shuffle" to R.drawable.iso_shuffle,
+        "iso_society" to R.drawable.iso_society,
+        "iso_sprint" to R.drawable.iso_sprint,
+        "iso_themes" to R.drawable.iso_themes,
+        "iso_travel" to R.drawable.iso_travel,
+        "iso_voices" to R.drawable.iso_voices,
+        "iso_widgets" to R.drawable.iso_widgets,
+        "iso_words" to R.drawable.iso_words,
     )
 
-    fun res(name: String): Int = byName[name] ?: R.drawable.tile_topics
+    fun res(name: String): Int = byName[name] ?: R.drawable.iso_themes
 }

@@ -166,7 +166,7 @@ struct MedalsGrid: View {
                         picked = medal
                     } label: {
                         VStack(spacing: 6) {
-                            MedalBadge(medal: medal, size: 52, locked: !has)
+                            MedalBadge(medal: medal, size: 64, locked: !has)
                             Text(tr(medal.title))
                                 .font(.system(size: 11, weight: .medium))
                                 .foregroundStyle(has ? Color.ink : Color.muted)
@@ -270,22 +270,27 @@ struct HandwrittenWords: View {
     }
 }
 
-/// A medal: its symbol on a disc of its colour; grey with a lock until earned.
+/// A medal: its drawing; grey and faded, with a lock, until earned.
 struct MedalBadge: View {
     let medal: Rewards.Medal
     var size: CGFloat = 52
     var locked = false
 
     var body: some View {
-        ZStack {
-            Circle()
-                .fill(locked ? AnyShapeStyle(Color.line) : AnyShapeStyle(medal.color.gradient))
-            Image(systemName: locked ? "lock.fill" : medal.symbol)
-                .font(.system(size: size * (locked ? 0.32 : 0.42), weight: .semibold))
-                .foregroundStyle(locked ? Color.muted : .white)
-        }
-        .frame(width: size, height: size)
-        .shadow(color: locked ? .clear : medal.color.opacity(0.3), radius: size * 0.12, y: size * 0.06)
-        .accessibilityHidden(true)
+        FitImage(name: "iso_medal_\(medal.id)")
+            .saturation(locked ? 0 : 1)
+            .opacity(locked ? 0.4 : 1)
+            .frame(width: size, height: size)
+            .overlay(alignment: .bottomTrailing) {
+                if locked {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: size * 0.2, weight: .semibold))
+                        .foregroundStyle(Color.muted)
+                        .frame(width: size * 0.38, height: size * 0.38)
+                        .background(Circle().fill(Color.white))
+                        .overlay(Circle().strokeBorder(Color.line, lineWidth: 1))
+                }
+            }
+            .accessibilityHidden(true)
     }
 }
