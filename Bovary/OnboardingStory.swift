@@ -1270,13 +1270,21 @@ struct LessonIntroPage: View {
     let next: () -> Void
 
     private var lines: [String] {
-        guard let pick = WordTest.lessonToTry else {
+        let pick: (word: String, unknown: Bool)?
+        if let demo = WordTest.demoWord {
+            pick = (demo.card.word, demo.unknown)
+        } else if let lesson = WordTest.lessonToTry {
+            pick = (lesson.lesson.title, lesson.unknown)
+        } else {
+            pick = nil
+        }
+        guard let pick else {
             return [tr("Let's see how one of my lessons works.")]
         }
         return pick.unknown
             ? [tr("Let's see how I can help you with one of my lessons, on « %@ », a word you said you didn't know.",
-                  pick.lesson.title)]
-            : [tr("You knew every word! Let's see how one of my lessons works, on « %@ ».", pick.lesson.title)]
+                  pick.word)]
+            : [tr("You knew every word! Let's see how one of my lessons works, on « %@ ».", pick.word)]
     }
 
     var body: some View {
@@ -1291,11 +1299,16 @@ struct LessonDemoPage: View {
 
     @State private var stage = 0
 
-    private let lesson: Lesson? = WordTest.lessonToTry?.lesson
+    /// The word of the test the demo is told on, with its own definition,
+    /// etymology and story, in the member's language.
+    private let card: WordTest.Card? = WordTest.demoWord?.card
+    /// The catalogue's lesson on that word when there is one (for its picture),
+    /// else, without a demo word, a lesson to try.
+    private let lesson: Lesson? = WordTest.demoWord != nil ? WordTest.demoWord?.card.lesson : WordTest.lessonToTry?.lesson
 
     private var picture: LessonStep? { lesson?.steps.first { $0.type == "image" } }
     private var wordStep: LessonStep? { lesson?.steps.first { $0.type == "word" } }
-    private var word: String { wordStep?.word ?? lesson?.title ?? "" }
+    private var word: String { card?.word ?? wordStep?.word ?? lesson?.title ?? "" }
 
     /// The passages that come after the word, in the lesson's order.
     private var afterWord: [LessonStep] {
@@ -1305,12 +1318,17 @@ struct LessonDemoPage: View {
 
     /// What the word means: the first passage after it.
     private var definition: String? {
-        afterWord.first { $0.type == "text" }?.text
+        if let card, !card.definition.isEmpty { return card.definition }
+        return afterWord.first { $0.type == "text" }?.text
     }
+
+    /// The short story: the demo word's own, else the lesson's hook.
+    private var storyText: String { card?.story ?? lesson?.hook ?? "" }
 
     /// Where it comes from: the word cut in two when the lesson does it,
     /// else the next passage after the meaning.
     private var etymology: (parts: [String], text: String)? {
+        if let text = card?.etymology { return ([], text) }
         if let split = afterWord.first(where: { $0.type == "split" }), let text = split.text {
             return (split.parts ?? [], text)
         }
@@ -1335,13 +1353,13 @@ struct LessonDemoPage: View {
             .animation(.easeOut(duration: 0.3), value: stage)
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    if let lesson {
+                    if card != nil || lesson != nil {
                         TagPill(text: tr("Your first lesson"))
                         switch stage {
-                        case 0: definitionView(lesson)
+                        case 0: definitionView
                         case 1: etymologyView
-                        case 2: story(lesson)
-                        default: praise(lesson)
+                        case 2: story
+                        default: praise
                         }
                     }
                 }
@@ -1360,7 +1378,7 @@ struct LessonDemoPage: View {
         }
         .task {
             // Nothing to try without a lesson: the page steps aside.
-            if lesson == nil { next() }
+            if card == nil && lesson == nil { next() }
         }
     }
 
@@ -1374,7 +1392,7 @@ struct LessonDemoPage: View {
     }
 
     /// The word, how it sounds, and what it means.
-    private func definitionView(_ lesson: Lesson) -> some View {
+    private var definitionView: some View {
         VStack(alignment: .leading, spacing: 16) {
             Button {
                 Haptics.tap()
@@ -1392,7 +1410,7 @@ struct LessonDemoPage: View {
                         .foregroundStyle(Color.ink)
                         .lineLimit(1)
                         .minimumScaleFactor(0.5)
-                    if let meta = wordStep?.meta ?? lesson.pronunciation {
+                    if let meta = card?.reading ?? wordStep?.meta ?? lesson?.pronunciation {
                         HStack(spacing: 6) {
                             Text(meta)
                                 .font(.figtree(15))
@@ -1413,7 +1431,7 @@ struct LessonDemoPage: View {
             }
             .buttonStyle(PressStyle())
             .modifier(Pop(delay: 0.05))
-            section(tr("What it means"), icon: "obj_openbook", text: definition ?? lesson.hook, tint: Color.blueTint)
+            section(tr("What it means"), icon: "obj_openbook", text: definition ?? storyText, tint: Color.blueTint)
                 .rise(0.25)
         }
         .onAppear { Speaker.shared.say(word) }
@@ -1452,20 +1470,30 @@ struct LessonDemoPage: View {
     }
 
     /// The story the word comes from: the picture, then the hook.
-    private func story(_ lesson: Lesson) -> some View {
+    private var story: some View {
         VStack(alignment: .leading, spacing: 14) {
             Text(tr("The story behind it"))
                 .font(.slab(26))
                 .rise(0.02)
-            Color.mist
-                .overlay(LessonPicture(name: picture?.asset ?? lesson.cover, fill: true))
-                .clipped()
-                .frame(maxWidth: .infinity)
-                .frame(height: 250)
-                .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
-                .accessibilityLabel(picture?.alt ?? "")
-                .rise(0.1)
-            Text(LessonText.styled(lesson.hook, size: 19))
+            if let cover = picture?.asset ?? lesson?.cover, !cover.isEmpty {
+                Color.mist
+                    .overlay(LessonPicture(name: cover, fill: true))
+                    .clipped()
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 250)
+                    .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                    .accessibilityLabel(picture?.alt ?? "")
+                    .rise(0.1)
+            } else {
+                Image("obj_book")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 120)
+                    .frame(maxWidth: .infinity)
+                    .accessibilityHidden(true)
+                    .rise(0.1)
+            }
+            Text(LessonText.styled(storyText, size: 19))
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
                 .rise(0.25)
@@ -1497,7 +1525,7 @@ struct LessonDemoPage: View {
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(tint))
     }
 
-    private func praise(_ lesson: Lesson) -> some View {
+    private var praise: some View {
         VStack(spacing: 14) {
             Mascot(size: 130, pose: "cheer")
                 .frame(maxWidth: .infinity)
@@ -1519,7 +1547,7 @@ struct LessonDemoPage: View {
 
     private func advance() {
         if stage >= stages - 1 {
-            Analytics.track("onboarding_lesson_demo_done", ["id": lesson?.id ?? ""])
+            Analytics.track("onboarding_lesson_demo_done", ["id": card?.id ?? lesson?.id ?? ""])
             next()
             return
         }
