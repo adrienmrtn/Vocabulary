@@ -18,13 +18,32 @@ private func pause(_ seconds: Double) async -> Bool {
 /// already hold their place, so nothing moves while it is written out.
 private func written(_ words: [String], shown: Int) -> Text {
     words.enumerated().reduce(Text(verbatim: "")) { text, item in
-        text + Text(verbatim: item.element + " ")
+        text + Text(verbatim: item.element + wordGap)
             .foregroundColor(Color.ink.opacity(item.offset < shown ? 1 : 0))
     }
 }
 
+/// What goes between two written-out pieces: nothing in Chinese and Japanese.
+private var unspaced: Bool { Translations.language == .chinese || Translations.language == .japanese }
+private var wordGap: String { unspaced ? "" : " " }
+
+/// The words of a sentence. Chinese and Japanese put no space between words:
+/// they are written out two characters at a time. Korean spaces its words.
 private func split(_ sentence: String) -> [String] {
-    sentence.split(separator: " ").map(String.init)
+    guard unspaced else { return sentence.split(separator: " ").map(String.init) }
+    // A piece ends after two characters or at a punctuation mark, so a comma
+    // always closes its piece.
+    var pieces: [String] = []
+    var piece = ""
+    for character in sentence where character != " " || !piece.isEmpty {
+        piece.append(character)
+        if piece.count == 2 || "，、。！？：；,".contains(character) {
+            pieces.append(piece)
+            piece = ""
+        }
+    }
+    if !piece.isEmpty { pieces.append(piece) }
+    return pieces
 }
 
 /// The weekly goal: any number of words from 10 to 50, chosen on a slider.
@@ -265,7 +284,7 @@ struct HelloPage: View {
                     .font(.slab(26))
                     .padding(.top, 8)
                     .rise(0.3)
-                Text(words.joined(separator: " "))
+                Text(words.joined(separator: wordGap))
                     .font(.figtree(16))
                     .lineSpacing(4)
                     .multilineTextAlignment(.center)
@@ -1801,7 +1820,7 @@ struct BenefitsPage: View {
     /// How many words of the title are written by hand: up to its last comma.
     /// The rest, "you'll", is set in the title face on its own line.
     private var handCount: Int {
-        guard let last = title.lastIndex(where: { $0.hasSuffix(",") || $0.hasSuffix("،") || $0.hasSuffix("、") }),
+        guard let last = title.lastIndex(where: { $0.hasSuffix(",") || $0.hasSuffix("،") || $0.hasSuffix("、") || $0.hasSuffix("，") }),
               last < title.count - 1 else { return title.count }
         return last + 1
     }
@@ -1825,13 +1844,13 @@ struct BenefitsPage: View {
             // "With Bovary," in handwriting, then "you'll" under it.
             VStack(alignment: .leading, spacing: 0) {
                 title.prefix(handCount).enumerated().reduce(Text(verbatim: "")) { text, item in
-                    text + Text(verbatim: item.element + " ")
+                    text + Text(verbatim: item.element + wordGap)
                         .foregroundColor(Color.brandBlue.opacity(item.offset < shown ? 1 : 0))
                 }
                 .font(.hand(46))
                 if handCount < title.count {
                     title.dropFirst(handCount).enumerated().reduce(Text(verbatim: "")) { text, item in
-                        text + Text(verbatim: item.element + " ")
+                        text + Text(verbatim: item.element + wordGap)
                             .foregroundColor(Color.ink.opacity(item.offset + handCount < shown ? 1 : 0))
                     }
                     .font(.slab(27))
@@ -1840,7 +1859,7 @@ struct BenefitsPage: View {
             .fixedSize(horizontal: false, vertical: true)
             .padding(.top, 26)
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel(title.joined(separator: " "))
+            .accessibilityLabel(title.joined(separator: wordGap))
             VStack(spacing: 10) {
                 ForEach(benefits.indices, id: \.self) { index in
                     let tinted = index.isMultiple(of: 2)
@@ -1856,7 +1875,7 @@ struct BenefitsPage: View {
                             .multilineTextAlignment(.leading)
                             .fixedSize(horizontal: false, vertical: true)
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            .accessibilityLabel(benefits[index].words.joined(separator: " "))
+                            .accessibilityLabel(benefits[index].words.joined(separator: wordGap))
                     }
                     .padding(.horizontal, 14)
                     .padding(.vertical, 8)
@@ -1968,7 +1987,8 @@ struct ManifestoPage: View {
         "pt-BR": ("mais útil", "mais simples"), "pt-PT": ("mais útil", "mais simples"),
         "ro": ("cel mai util", "cel mai simplu"), "ru": ("самое полезное", "самое простое"),
         "sk": ("najužitočnejšie", "najľahšie"), "sl": ("najbolj uporabna", "najpreprostejša"),
-        "sv": ("mest användbara", "enklaste"), "tr": ("en faydalı", "en basit")
+        "sv": ("mest användbara", "enklaste"), "tr": ("en faydalı", "en basit"),
+        "zh-Hans": ("最有用", "最简单"), "ko": ("가장 유용하고", "가장 쉬운")
     ]
 
     var body: some View {
@@ -2104,7 +2124,7 @@ struct LanguagesPage: View {
         .danish: "hej", .norwegian: "hei", .finnish: "hei", .polish: "cześć", .czech: "ahoj",
         .slovak: "ahoj", .slovenian: "živjo", .croatian: "bok", .hungarian: "szia", .romanian: "salut",
         .greek: "γεια", .russian: "привет", .turkish: "merhaba", .arabic: "مرحبا", .hebrew: "שלום",
-        .japanese: "こんにちは"
+        .japanese: "こんにちは", .chinese: "你好", .korean: "안녕하세요"
     ]
 
     /// The language being learned, then five others.

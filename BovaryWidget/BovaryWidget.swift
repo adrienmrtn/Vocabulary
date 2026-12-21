@@ -53,6 +53,8 @@ enum WidgetCatalog {
             code = "nb"
         } else if code == "iw" {
             code = "he"
+        } else if code == "zh" {
+            code = "zh-Hans"
         }
         return texts[code] == nil ? "en" : code
     }
@@ -72,8 +74,8 @@ enum WidgetCatalog {
 
     static func heading(for language: String) -> String {
         let name = texts[language]?["name"] ?? "Word of the day"
-        // Scripts without capitals (Arabic, Hebrew, Japanese) are left as they are.
-        return ["ar", "he", "ja"].contains(language) ? name : name.uppercased(with: Locale(identifier: language))
+        // Scripts without capitals (Arabic, Hebrew, Chinese, Japanese, Korean) are left as they are.
+        return ["ar", "he", "ja", "zh-Hans", "ko"].contains(language) ? name : name.uppercased(with: Locale(identifier: language))
     }
 
     // The widget gallery is shown in the device's language.

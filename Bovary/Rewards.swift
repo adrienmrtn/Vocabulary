@@ -156,7 +156,7 @@ struct MedalBanner: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(tr("New medal").uppercased(with: Translations.locale))
                     .font(.system(size: 11, weight: .bold))
-                    .kerning(1.5)
+                    .scriptTracking(1.5)
                     .foregroundStyle(medal.color)
                 Text(tr(medal.title))
                     .font(.serif(22))

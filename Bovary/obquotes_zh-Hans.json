@@ -1,0 +1,51 @@
+{
+ "manifesto": [
+  {
+   "id": "confucius",
+   "author": "孔子",
+   "text": "言之无文，行而不远。",
+   "source": "《左传·襄公二十五年》"
+  },
+  {
+   "id": "liuxie",
+   "author": "刘勰",
+   "text": "情者文之经，辞者理之纬。",
+   "source": "《文心雕龙·情采》"
+  },
+  {
+   "id": "dufu",
+   "author": "杜甫",
+   "text": "为人性僻耽佳句，语不惊人死不休。",
+   "source": "《江上值水如海势聊短述》"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "维特根斯坦",
+   "text": "我的语言的界限意味着我的世界的界限。",
+   "source": "《逻辑哲学论》，1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "马克·吐温",
+   "text": "几乎恰当的词与恰当的词之间的差别，就是萤火虫与闪电之间的差别。",
+   "source": "书信，1888",
+   "portrait": "portrait_twain"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "我思故我在。",
+   "author": "勒内·笛卡尔 · 1637",
+   "explain": "笛卡尔怀疑一切，甚至怀疑自己的身体。唯有一件事无法怀疑：怀疑本身就证明有人在思考。"
+  },
+  {
+   "text": "学而不思则罔，思而不学则殆。",
+   "author": "孔子 · 《论语·为政》"
+  },
+  {
+   "text": "天生我材必有用，千金散尽还复来。",
+   "author": "李白 · 《将进酒》"
+  }
+ ]
+}

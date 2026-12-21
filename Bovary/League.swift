@@ -291,7 +291,7 @@ struct LeagueCard: View {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(tr("Tier %@ of %@", "\(league.tier + 1)", "\(League.tiers.count)").uppercased(with: Translations.locale))
                             .font(.system(size: 12, weight: .bold))
-                            .kerning(1.4)
+                            .scriptTracking(1.4)
                             .foregroundStyle(tier.color)
                         Text(tr(tier.name))
                             .font(.serif(30))

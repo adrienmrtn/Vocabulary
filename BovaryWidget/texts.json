@@ -55,6 +55,10 @@
   "name": "今日の言葉",
   "summary": "毎日ひとつ、新しい言葉とその意味を。"
  },
+ "ko": {
+  "name": "오늘의 단어",
+  "summary": "매일 새로운 단어 하나, 뜻과 함께."
+ },
  "nb": {
   "name": "Dagens ord",
   "summary": "Et nytt ord hver dag, med betydningen."
@@ -98,5 +102,9 @@
  "tr": {
   "name": "Günün kelimesi",
   "summary": "Her gün yeni bir kelime, anlamıyla birlikte."
+ },
+ "zh-Hans": {
+  "name": "每日一词",
+  "summary": "每天一个新词，附带释义。"
  }
 }

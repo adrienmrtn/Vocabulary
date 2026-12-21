@@ -359,7 +359,7 @@ struct LessonPage: View {
                 .accessibilityHidden(true)
             Text(tr(label).uppercased(with: Translations.locale))
                 .font(.figtree(12, .bold))
-                .kerning(0.8)
+                .scriptTracking(0.8)
                 .foregroundStyle(Color.ink)
                 .lineLimit(1)
         }
@@ -838,7 +838,7 @@ struct LessonView: View {
             if let kicker = step.kicker {
                 Text(kicker)
                     .font(.figtree(12, .bold))
-                    .kerning(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(Color(hex: 0x8A1552))
             }
             headline(step.title ?? "", size: 34)
@@ -850,7 +850,7 @@ struct LessonView: View {
             if let kicker = step.kicker {
                 Text(kicker)
                     .font(.figtree(12, .bold))
-                    .kerning(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(Color.deepTeal)
             }
             if let text = step.text { prose(text) }
@@ -887,7 +887,7 @@ struct LessonView: View {
                     .accessibilityHidden(true)
                 Text(tr("Definition").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .kerning(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(Color.brandBlue)
             }
             VStack(alignment: .leading, spacing: 4) {
@@ -914,7 +914,7 @@ struct LessonView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(tr("In a sentence").uppercased(with: Translations.locale))
                         .font(.figtree(11, .bold))
-                        .kerning(0.8)
+                        .scriptTracking(0.8)
                         .foregroundStyle(Color.muted)
                     Text(verbatim: Quotes.wrap(example))
                         .font(.system(size: 18, design: .serif).readingItalic())
@@ -1158,7 +1158,7 @@ private struct LessonBravo: View {
                         .foregroundStyle(Color.brandBlue)
                     Text(tr("Lesson complete"))
                         .font(.figtree(13, .bold))
-                        .kerning(1)
+                        .scriptTracking(1)
                         .textCase(.uppercase)
                         .foregroundStyle(Color.muted)
                     VStack(spacing: 6) {

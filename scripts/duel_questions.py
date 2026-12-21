@@ -35,7 +35,7 @@ CONTENT = ROOT / "Bovary"
 MIGRATIONS = ROOT / "supabase" / "migrations"
 
 LANGS = ["en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv",
-         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja"]
+         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "ko"]
 
 SEED_FILE = "20261221130100_duel_seed.sql"
 POOL_PREFIX = "202612211302"  # + two digits per language
@@ -184,7 +184,7 @@ def gives_away(name, text):
 # Lessons keep some lines in their original language (Cicero's Latin, Truth's English…);
 # such a line is the same string in the lessons of many languages, so it is left out of
 # every pool. In the non-Latin scripts, any Latin word outside an etymology is left out too.
-NON_LATIN = {"ar", "he", "ja", "el", "ru"}
+NON_LATIN = {"ar", "he", "ja", "el", "ru", "zh-Hans", "ko"}
 _UNTRANSLATED = None
 
 
@@ -334,7 +334,7 @@ def build(lang):
                                 f"{lemma} ≈ {', '.join(synonyms[:3])}")
 
         example = clean(w.get("example"))
-        if example and re.search(re.escape(lemma), example, re.I) and lang != "ja":
+        if example and re.search(re.escape(lemma), example, re.I) and lang not in ("ja", "zh-Hans"):
             blanked = re.sub(re.escape(lemma), "＿＿＿", example, count=1, flags=re.I)
             pool.choice(lemma, "synonyms", "word_blank", word_level(w), blanked, lemma,
                         [x["lemma"] for x in others] + lemmas, explanation=example)
@@ -413,7 +413,7 @@ def build(lang):
         if year:
             pool.slider(l["id"], "quotes", "quote_year", 5, text, year, detail=who, explanation=hand)
         tokens = text.split(" ")
-        if lang not in ("ja",) and len(tokens) >= 3:
+        if lang not in ("ja", "zh-Hans") and len(tokens) >= 3:
             last = tokens[-1].strip(".,;:!?…»”\"'")
             if len(last) >= 3:
                 start = text.rfind(last)

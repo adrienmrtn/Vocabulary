@@ -34,6 +34,8 @@
 		<string>ar</string>
 		<string>he</string>
 		<string>ja</string>
+		<string>zh-Hans</string>
+		<string>ko</string>
 	</array>
 	<!-- Meta (MetaAds.swift). The values are build settings, in project.yml. -->
 	<key>FacebookAppID</key>
