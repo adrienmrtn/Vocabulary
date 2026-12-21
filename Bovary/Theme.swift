@@ -135,7 +135,7 @@ enum Quotes {
             return ("\u{AB}", "\u{BB}")
         case .hebrew: return ("\"", "\"")
         case .japanese: return ("\u{300C}", "\u{300D}")
-        case .chinese, .korean: return ("\u{201C}", "\u{201D}")
+        case .chinese, .korean, .spanishLatAm: return ("\u{201C}", "\u{201D}")
         }
     }
 

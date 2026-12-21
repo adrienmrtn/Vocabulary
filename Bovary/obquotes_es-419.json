@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "sorjuana",
+   "author": "Sor Juana Inés de la Cruz",
+   "text": "Siempre me causa más contento poner riquezas en mi entendimiento que no mi entendimiento en las riquezas.",
+   "source": "Soneto, siglo XVII"
+  },
+  {
+   "id": "borges",
+   "author": "Jorge Luis Borges",
+   "text": "Que otros se jacten de las páginas que han escrito; a mí me enorgullecen las que he leído.",
+   "source": "Un lector, 1969",
+   "portrait": "portrait_borges"
+  },
+  {
+   "id": "garciamarquez",
+   "author": "Gabriel García Márquez",
+   "text": "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
+   "source": "Vivir para contarla, 2002",
+   "portrait": "portrait_garciamarquez"
+  },
+  {
+   "id": "marti",
+   "author": "José Martí",
+   "text": "Ser culto es el único modo de ser libre.",
+   "source": "Maestros ambulantes, 1884"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Los límites de mi lenguaje significan los límites de mi mundo.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Pienso, luego existo.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes duda de todo, hasta de su propio cuerpo. Solo una cosa resiste: la duda misma prueba que alguien está pensando."
+  },
+  {
+   "text": "Es tan corto el amor, y es tan largo el olvido.",
+   "author": "Pablo Neruda · 1924"
+  },
+  {
+   "text": "Con todos, y para el bien de todos.",
+   "author": "José Martí · 1891"
+  }
+ ]
+}

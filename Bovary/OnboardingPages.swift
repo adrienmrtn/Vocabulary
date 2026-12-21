@@ -603,7 +603,7 @@ private struct WordRoots {
     let result: (text: String, gloss: String?)
 
     static func featured(_ word: Word) -> WordRoots? {
-        guard let entry = table[Translations.language.rawValue], entry.lemma == word.text else { return nil }
+        guard let entry = table[Translations.language.base], entry.lemma == word.text else { return nil }
         return entry.roots
     }
 
@@ -1971,7 +1971,7 @@ struct ManifestoPage: View {
     /// as each language says them.
     private var conviction: AttributedString {
         var text = AttributedString(statement)
-        guard let marks = Self.marks[Translations.language.rawValue] else { return text }
+        guard let marks = Self.marks[Translations.language.base] else { return text }
         if let range = text.range(of: marks.useful) { text[range].backgroundColor = Color(hex: 0xFFC2DF) }
         if let range = text.range(of: marks.simple) { text[range].backgroundColor = Color(hex: 0xCFF5EF) }
         return text
@@ -2119,7 +2119,7 @@ struct LanguagesPage: View {
     let next: () -> Void
 
     private static let hello: [AppLanguage: String] = [
-        .english: "hello", .french: "bonjour", .spanish: "hola", .italian: "ciao", .german: "hallo",
+        .english: "hello", .french: "bonjour", .spanish: "hola", .spanishLatAm: "hola", .italian: "ciao", .german: "hallo",
         .portugueseBrazil: "olá", .portuguesePortugal: "olá", .dutch: "hallo", .swedish: "hej",
         .danish: "hej", .norwegian: "hei", .finnish: "hei", .polish: "cześć", .czech: "ahoj",
         .slovak: "ahoj", .slovenian: "živjo", .croatian: "bok", .hungarian: "szia", .romanian: "salut",

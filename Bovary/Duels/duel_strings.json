@@ -3738,7 +3738,8 @@
   "sl": "Dovoli dostop do kamere v Nastavitvah, da skeniraš kodo.",
   "sv": "Tillåt kameraåtkomst i Inställningar för att skanna en kod.",
   "tr": "Kod taramak için Ayarlar'dan kamera erişimine izin ver.",
-  "zh-Hans": "请在“设置”中允许访问相机，以便扫描二维码。"
+  "zh-Hans": "请在“设置”中允许访问相机，以便扫描二维码。",
+  "es-419": "Permite el acceso a la cámara en Configuración para escanear un código."
  },
  "profile.qr.camera.denied.title": {
   "ar": "الوصول إلى الكاميرا متوقف",
@@ -4086,36 +4087,42 @@
   "sl": "Odpri Nastavitve",
   "sv": "Öppna Inställningar",
   "tr": "Ayarları aç",
-  "zh-Hans": "打开设置"
+  "zh-Hans": "打开设置",
+  "es-419": "Abrir Configuración"
  },
  "duel.signin.title": {
   "en": "Sign in to play duels",
   "fr": "Connecte-toi pour jouer en duel",
   "ko": "대결하려면 로그인하세요",
-  "zh-Hans": "登录后即可对决"
+  "zh-Hans": "登录后即可对决",
+  "es-419": "Inicia sesión para jugar duelos"
  },
  "duel.signin.body": {
   "en": "Your trophies, your league and your friends are kept on our server, so duels need an account. It takes one tap.",
   "fr": "Tes trophées, ta ligue et tes amis sont gardés sur notre serveur : les duels ont besoin d’un compte. Il suffit d’un geste.",
   "ko": "트로피, 리그, 친구가 서버에 저장되기 때문에 대결에는 계정이 필요해요. 한 번만 탭하면 돼요.",
-  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。"
+  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。",
+  "es-419": "Tus trofeos, tu liga y tus amigos se guardan en nuestro servidor, así que los duelos necesitan una cuenta. Solo toma un toque."
  },
  "duel.signin.apple": {
   "en": "Continue with Apple",
   "fr": "Continuer avec Apple",
   "ko": "Apple로 계속하기",
-  "zh-Hans": "通过 Apple 继续"
+  "zh-Hans": "通过 Apple 继续",
+  "es-419": "Continuar con Apple"
  },
  "duel.signin.google": {
   "en": "Continue with Google",
   "fr": "Continuer avec Google",
   "ko": "Google로 계속하기",
-  "zh-Hans": "通过 Google 继续"
+  "zh-Hans": "通过 Google 继续",
+  "es-419": "Continuar con Google"
  },
  "duel.signin.failed": {
   "en": "Sign-in failed. Please try again.",
   "fr": "La connexion a échoué. Réessaie.",
   "ko": "로그인에 실패했어요. 다시 시도해 주세요.",
-  "zh-Hans": "登录失败。请重试。"
+  "zh-Hans": "登录失败。请重试。",
+  "es-419": "No se pudo iniciar sesión. Inténtalo de nuevo."
  }
 }

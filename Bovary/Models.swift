@@ -309,6 +309,11 @@ struct VoiceOption: Identifiable {
                 VoiceOption(id: "fr-FR", name: "France"),
                 VoiceOption(id: "fr-CA", name: "Canada")
             ]
+        case .spanishLatAm:
+            return [
+                VoiceOption(id: "es-MX", name: "Mexico"),
+                VoiceOption(id: "es-US", name: "United States")
+            ]
         case .spanish:
             return [
                 VoiceOption(id: "es-ES", name: "Spain"),

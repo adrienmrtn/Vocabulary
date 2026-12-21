@@ -814,7 +814,7 @@ final class LanguageManager {
 
     func text(_ key: String) -> String {
         if let entry = table[key] {
-            if let text = entry[current.rawValue] ?? entry["en"] { return text }
+            if let text = entry[current.rawValue] ?? entry[current.base] ?? entry["en"] { return text }
         }
         return tr(key)
     }
@@ -952,7 +952,7 @@ enum DuelLeagueNames {
         if let index = slugs.firstIndex(of: slug), let names = table[language.rawValue], index < names.count {
             return names[index]
         }
-        if let names = latin[slug], let name = names[language.rawValue] {
+        if let names = latin[slug], let name = names[language.rawValue] ?? names[language.base] {
             return name
         }
         return fallback
