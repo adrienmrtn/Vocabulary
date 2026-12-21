@@ -771,6 +771,7 @@ struct LessonView: View {
         case "word": wordBlock(step)
         case "split": splitBlock(step)
         case "quote": quoteBlock(step)
+        case "speech": SpeechReading(lesson: lesson)
         case "quiz": quizBlock(step, index: index)
         case "mould": mouldBlock(step, index: index)
         default: paragraph(step)
@@ -1221,6 +1222,11 @@ enum LessonIntro {
     private static var cache: [String: [LessonStep]] = [:]
 
     static func steps(of lesson: Lesson) -> [LessonStep] {
+        // A speech ends with the speech itself, to read after its story.
+        if lesson.kind == .speech {
+            guard SpeechText.has(lesson) else { return lesson.steps }
+            return lesson.steps + [LessonStep(type: "speech", text: lesson.id)]
+        }
         guard lesson.kind == .word else { return lesson.steps }
         let key = Translations.language.rawValue + "|" + lesson.id
         if let kept = cache[key] { return kept }
@@ -1245,5 +1251,181 @@ enum LessonIntro {
         let plain = String(LessonText.styled(text, size: 16).characters)
         return LessonStep(type: "intro", text: plain, word: lesson.title,
                           meta: lesson.pronunciation ?? lesson.steps[at].meta, quote: nil)
+    }
+}
+
+
+// MARK: - Reading the speech
+
+/// The text of a great speech, in the language it was given in, with its
+/// translations: "speech_originals.json", one entry per lesson id.
+struct SpeechText: Decodable {
+    /// The language code of the original ("en", "fr", "la", "grc", "ar"…).
+    let lang: String
+    /// Where and when, in the original's own words when it helps (optional).
+    var place: String?
+    /// The speech, or its best-known passage when `full` is false.
+    let text: String
+    /// True when `text` is the whole speech.
+    var full: Bool?
+    /// The same passage in the languages of the app, by code.
+    var translations: [String: String]?
+
+    private static var cache: [String: SpeechText]?
+
+    static var all: [String: SpeechText] {
+        if let cache { return cache }
+        var result: [String: SpeechText] = [:]
+        if let url = Bundle.main.url(forResource: "speech_originals", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let decoded = try? JSONDecoder().decode([String: SpeechText].self, from: data) {
+            result = decoded
+        }
+        cache = result
+        return result
+    }
+
+    static func of(_ lesson: Lesson) -> SpeechText? { all[lesson.id] }
+
+    /// Whether the lesson can end with its speech: an original, or at least
+    /// the lines the lesson quotes.
+    static func has(_ lesson: Lesson) -> Bool {
+        of(lesson) != nil || lesson.steps.contains { $0.type == "quote" && !($0.quote ?? "").isEmpty }
+    }
+
+    /// The original is written right to left.
+    var isRightToLeft: Bool { ["ar", "he", "fa", "ur"].contains(lang) }
+
+    /// "Latin", "English"… in the member's language.
+    var languageName: String {
+        let name = Translations.locale.localizedString(forLanguageCode: lang)
+            ?? (lang == "grc" ? Translations.locale.localizedString(forLanguageCode: "el") : nil)
+            ?? lang
+        return name.prefix(1).uppercased(with: Translations.locale) + name.dropFirst()
+    }
+}
+
+/// The last passage of a speech: the speech itself, original first, then
+/// its translation in the member's language.
+struct SpeechReading: View {
+    let lesson: Lesson
+
+    private var speech: SpeechText? { SpeechText.of(lesson) }
+    private var member: String { Translations.language.rawValue }
+
+    /// The translation to show under the original, none when the member
+    /// reads the original's own language.
+    private var translation: String? {
+        guard let speech else { return nil }
+        if speech.lang == member || speech.lang.hasPrefix(member + "-") || member.hasPrefix(speech.lang + "-") {
+            return nil
+        }
+        if let text = speech.translations?[member] { return text }
+        // pt-BR and pt-PT share a translation when only one is written.
+        let base = String(member.prefix(2))
+        return speech.translations?.first { $0.key.hasPrefix(base) }?.value
+    }
+
+    /// The lines the lesson quotes, in the member's language: what is left
+    /// when the passage has no translation in it.
+    private var quotedLines: [String] {
+        lesson.steps.compactMap { $0.type == "quote" ? $0.quote : nil }.filter { !$0.isEmpty }
+    }
+
+    /// "Abraham Lincoln, 1863".
+    private var byline: String { lesson.hand }
+
+    var body: some View {
+        VStack(alignment: .center, spacing: 18) {
+            VStack(spacing: 8) {
+                Image("obj_letter")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 56, height: 56)
+                    .accessibilityHidden(true)
+                Text(tr("Read the speech").uppercased(with: Translations.locale))
+                    .font(.system(size: 13, weight: .heavy))
+                    .scriptTracking(1.6)
+                    .foregroundStyle(Color.brandBlue)
+                Text(lesson.title)
+                    .font(.slab(26))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityAddTraits(.isHeader)
+                if !byline.isEmpty {
+                    Text(byline)
+                        .font(.figtree(15, .semibold))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.top, 8)
+
+            if let speech {
+                card(label: speech.full == true
+                        ? tr("The original · %@", speech.languageName)
+                        : tr("The original · %@ · excerpt", speech.languageName),
+                     text: speech.text,
+                     rightToLeft: speech.isRightToLeft,
+                     original: true)
+                if let translation {
+                    card(label: tr("Translation"), text: translation,
+                         rightToLeft: Translations.language.isRightToLeft, original: false)
+                } else if speech.lang != member, !quotedLines.isEmpty {
+                    lines
+                }
+            } else {
+                Text(tr("The full original text is not available for this speech yet."))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity)
+                lines
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.top, 10)
+    }
+
+    /// The lines the lesson quoted, in the member's language.
+    private var lines: some View {
+        card(label: tr("Its key lines"), text: quotedLines.joined(separator: "\n\n"),
+             rightToLeft: Translations.language.isRightToLeft, original: false)
+    }
+
+    /// A text on its card: the original on cream with a serif, the
+    /// translation on mist. An original keeps its own writing direction.
+    private func card(label: String, text: String, rightToLeft: Bool, original: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 8) {
+                Capsule()
+                    .fill(original ? Color.brandBlue : Color.bTeal)
+                    .frame(width: 4, height: 16)
+                Text(label.uppercased(with: Translations.locale))
+                    .font(.system(size: 12, weight: .bold))
+                    .scriptTracking(1.2)
+                    .foregroundStyle(original ? Color.brandBlue : Color.blueDark)
+            }
+            Text(text)
+                .font(original ? Font.system(size: 19, design: .serif) : .figtree(17))
+                .lineSpacing(original ? 8 : 6)
+                .foregroundStyle(Color.ink)
+                .multilineTextAlignment(rightToLeft ? .trailing : .leading)
+                .frame(maxWidth: .infinity, alignment: rightToLeft ? .trailing : .leading)
+                .fixedSize(horizontal: false, vertical: true)
+                .textSelection(.enabled)
+                .environment(\.layoutDirection, rightToLeft ? .rightToLeft : .leftToRight)
+        }
+        .padding(20)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .fill(original ? Color(hex: 0xFBF6EC) : Color.mist)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .stroke(original ? Color.line : Color.clear, lineWidth: 1.5)
+        )
     }
 }
