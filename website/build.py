@@ -313,12 +313,16 @@ def main():
     app = f"{TEAM_ID}.{BUNDLE_ID}"
     (OUT / ".well-known" / "apple-app-site-association").write_text(json.dumps({
         "applinks": {"details": [{"appIDs": [app], "components": [
-            {"/": "/open", "comment": "Opens the app"}, {"/": "/open/*", "comment": "Opens the app"}]}]},
+            {"/": "/open", "comment": "Opens the app"}, {"/": "/open/*", "comment": "Opens the app"},
+            {"/": "/duel/*", "comment": "Opens a duel"}, {"/": "/friend/*", "comment": "Adds a friend"}]}]},
         "webcredentials": {"apps": [app]}}, indent=1))
     (OUT / "vercel.json").write_text(json.dumps({"headers": [{"source": "/.well-known/apple-app-site-association",
         "headers": [{"key": "Content-Type", "value": "application/json"}]}],
         "redirects": [{"source": "/open", "destination": GET, "permanent": False},
-                      {"source": "/open/:path*", "destination": GET, "permanent": False}]}, indent=1))
+                      {"source": "/open/:path*", "destination": GET, "permanent": False},
+                      # Without the app, a duel or friend link leads to the store.
+                      {"source": "/duel/:path*", "destination": GET, "permanent": False},
+                      {"source": "/friend/:path*", "destination": GET, "permanent": False}]}, indent=1))
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{T[c]['path']}"/>' for c in T)
     urls = "".join(f"<url><loc>{SITE}{T[c]['path']}</loc>{alts}</url>" for c in T)

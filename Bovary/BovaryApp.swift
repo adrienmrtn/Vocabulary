@@ -23,7 +23,14 @@ struct BovaryApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
-                .onOpenURL { MetaAds.open($0) }
+                .onOpenURL { url in
+                    // bovary-app.com/duel/… and /friend/… open the Duels tab.
+                    if let target = DuelLinks.parse(url) {
+                        DuelService.shared.pendingLink = target
+                    } else {
+                        MetaAds.open(url)
+                    }
+                }
         }
     }
 }
@@ -100,12 +107,13 @@ struct MainTabView: View {
     @ObservedObject private var rewards = Rewards.shared
     @ObservedObject private var league = League.shared
     @ObservedObject private var tabBar = TabBarState.shared
+    @ObservedObject private var duels = DuelService.shared
     @State private var shot: String?
     @State private var reviewPending = false
     @State private var reviewPromptUp = false
 
     /// The tabs' names in the analytics.
-    static let names = [0: "words", 1: "topics", 2: "practice", 3: "stats", 4: "profile"]
+    static let names = [0: "words", 1: "topics", 2: "practice", 3: "duels", 4: "profile"]
 
     var body: some View {
         // Since 1.0.2 the tabs are switched by a floating bar of Bovary's own;
@@ -120,7 +128,7 @@ struct MainTabView: View {
             PracticeView()
                 .floatingTab()
                 .tag(2)
-            StatsView()
+            DuelsView()
                 .floatingTab()
                 .tag(3)
             ProfileView()
@@ -134,6 +142,13 @@ struct MainTabView: View {
             }
         }
         .animation(.easeInOut(duration: 0.25), value: tabBar.visible)
+        // A duel or friend link opened from outside: the Duels tab takes it.
+        .onChange(of: duels.pendingLink) { _, link in
+            if link != nil { tab = 3 }
+        }
+        .onAppear {
+            if duels.pendingLink != nil { tab = 3 }
+        }
         .overlay(alignment: .top) {
             if let medal = rewards.announcing {
                 MedalBanner(medal: medal)
@@ -281,7 +296,7 @@ struct FloatingTabBar: View {
 
     private static let items: [(title: String, symbol: String)] = [
         ("Words", "house"), ("Explore", "square.grid.2x2"), ("Practice", "graduationcap"),
-        ("Stats", "chart.bar"), ("Profile", "person")
+        ("Duels", "flag.2.crossed"), ("Profile", "person")
     ]
 
     var body: some View {
