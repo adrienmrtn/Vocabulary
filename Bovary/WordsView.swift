@@ -40,6 +40,14 @@ struct WordsView: View {
     @AppStorage("feedSwipes") private var swipes = 0
     /// The page of the lesson just read to its end: the feed moves on from it.
     @State private var completed: String?
+    /// The page whose lesson is open, so the feed knows where to move on from.
+    @State private var openedItem: String?
+    /// The pages added below today's words, so the feed never ends: how many
+    /// were added (each has a number of its own), and where the words and the
+    /// stories that follow were taken up to.
+    @State private var serial = 0
+    @State private var wordCursor = 0
+    @State private var storyCursor = 0
 
     var body: some View {
         let theme = AppTheme.at(themeIndex)
@@ -65,14 +73,18 @@ struct WordsView: View {
         }
         .animation(.easeInOut(duration: 0.3), value: themeIndex)
         .animation(.easeInOut(duration: 0.25), value: onLesson)
-        .onChange(of: current) { _, landed in
-            guard let landed else { return }
+        .onChange(of: current) { _, raw in
+            guard let raw else { return }
             Haptics.page()
             if swipes < 3 { swipes += 1 }
             // The pictures of the pages that follow are fetched while this one is read.
-            if let index = items.firstIndex(where: { $0.id == landed }) {
+            if let index = items.firstIndex(where: { $0.id == raw }) {
                 LessonPictures.warm(Array(covers(from: index + 1).prefix(5)))
+                // Near the bottom, more pages come: the feed has no end.
+                if index >= items.count - 4 { extend() }
             }
+            // A page added below today's words stands for its word or its lesson.
+            let landed = items.first(where: { $0.id == raw })?.base.id ?? raw
             if landed.hasPrefix(FeedItem.lessonPrefix) {
                 let id = String(landed.dropFirst(FeedItem.lessonPrefix.count))
                 Analytics.track("lesson_viewed", ["id": id])
@@ -127,7 +139,7 @@ struct WordsView: View {
         }
         .fullScreenCover(item: $lesson, onDismiss: moveOn) { lesson in
             LessonView(lesson: lesson) {
-                completed = FeedItem.lessonPrefix + lesson.id
+                completed = openedItem ?? FeedItem.lessonPrefix + lesson.id
             }
         }
         .sheet(item: $detail) { word in
@@ -165,6 +177,9 @@ struct WordsView: View {
         } else {
             lessons = []
         }
+        serial = 0
+        wordCursor = 0
+        storyCursor = lessons.isEmpty ? 0 : min(3, lessons.count)
         items = layout()
         // The first pictures are fetched before the feed is looked at.
         LessonPictures.warm(Array(covers(from: 0).prefix(6)))
@@ -190,6 +205,34 @@ struct WordsView: View {
                 current = next
             }
         }
+    }
+
+    /// Adds a dozen pages under the last: the words that follow today's, each
+    /// as its lesson when it has one, and a great speech or a quotation every
+    /// third. The unfiltered feed only: a filter has an end of its own.
+    private func extend() {
+        guard case .everything = FeedFilter.find(filterID).kind else { return }
+        let pool = FeedFilter.endless(excluding: Set(words.map(\.text)))
+        guard !pool.isEmpty else { return }
+        let stories = LessonCatalog.today()
+        var added: [FeedItem] = []
+        for step in 0..<10 {
+            let word = pool[(wordCursor + step) % pool.count]
+            serial += 1
+            if let told = LessonCatalog.word(word.text) {
+                added.append(.again(.lesson(told), serial))
+            } else {
+                added.append(.again(.word(word), serial))
+            }
+            if step % 3 == 2, !stories.isEmpty {
+                serial += 1
+                added.append(.again(.lesson(stories[storyCursor % stories.count]), serial))
+                storyCursor += 1
+            }
+        }
+        wordCursor += 10
+        items.append(contentsOf: added)
+        Analytics.track("feed_extended", ["pages": items.count])
     }
 
     /// Records the word now on screen, with how long the previous one stayed.
@@ -223,15 +266,6 @@ struct WordsView: View {
     /// Over a lesson's picture: Bovary's mark, then the filter and the crown in white.
     private var lessonTopBar: some View {
         HStack(spacing: 10) {
-            Image("lesson_logo")
-                .resizable()
-                .frame(width: 36, height: 36)
-                .clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
-                .accessibilityHidden(true)
-            Text(verbatim: "Bovary")
-                .font(.slab(20))
-                .foregroundStyle(.white)
-                .shadow(color: .black.opacity(0.35), radius: 6, y: 1)
             Spacer(minLength: 0)
             Button {
                 Haptics.tap()
@@ -416,32 +450,39 @@ struct WordsView: View {
     private func covers(from index: Int) -> [String] {
         guard index < items.count else { return [] }
         return items[index...].compactMap { item in
-            if case let .lesson(entry) = item { return entry.cover }
+            if case let .lesson(entry) = item.base { return entry.cover }
             return nil
         }
     }
 
     private func feed(_ theme: AppTheme) -> some View {
         GeometryReader { proxy in
+            // The room the floating tab bar and the home indicator take at the
+            // bottom: the pages keep it free, so nothing hides under the bar.
+            let room = max(proxy.safeAreaInsets.bottom, TabBarState.shared.room + 34) + 6
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
                     ForEach(items) { item in
                         // A lesson is a picture: it slides whole, as a video would.
                         let flat = item.isLesson
                         Group {
-                            switch item {
+                            switch item.base {
                             case let .lesson(entry):
                                 LessonPage(lesson: entry,
-                                           lemma: words.contains { $0.text == entry.id } ? entry.id : nil,
-                                           hint: swipes < 3) {
+                                           lemma: Catalog.word(for: entry.id) != nil && entry.kind == .word ? entry.id : nil,
+                                           hint: swipes < 3,
+                                           bottomRoom: room) {
+                                    openedItem = item.id
                                     lesson = entry
                                 }
                             case let .word(word):
-                                page(word, theme: theme, index: words.firstIndex(of: word) ?? 0)
+                                page(word, theme: theme, room: room)
                             case let .idiom(idiom):
                                 ExpressionPage(item: idiom, theme: theme) {
                                     story = idiom
                                 }
+                            case .again:
+                                EmptyView()
                             }
                         }
                             .frame(width: proxy.size.width, height: proxy.size.height)
@@ -499,7 +540,7 @@ struct WordsView: View {
         .background(theme.ground.ignoresSafeArea())
     }
 
-    private func page(_ word: Word, theme: AppTheme, index: Int) -> some View {
+    private func page(_ word: Word, theme: AppTheme, room: CGFloat) -> some View {
         let liked = store.isFavorite(word.text)
         let plain = themeIndex == 0
 
@@ -557,8 +598,27 @@ struct WordsView: View {
                 .foregroundStyle(plain ? Color(hex: 0x4A5257) : theme.text.opacity(0.85))
                 .multilineTextAlignment(.center)
                 .lineSpacing(3)
+                .lineLimit(4)
+                .minimumScaleFactor(0.8)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 18)
+
+            // The word at work, in a sentence: how it is used.
+            if !word.example.isEmpty {
+                Text(verbatim: "« \(word.example) »")
+                    .font(.figtree(16).italic())
+                    .foregroundStyle(plain ? Color.muted : theme.text.opacity(0.7))
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(2)
+                    .lineLimit(3)
+                    .minimumScaleFactor(0.85)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 10)
+                    .frame(maxWidth: .infinity)
+                    .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                        .fill(plain ? Color.blueTint.opacity(0.6) : theme.text.opacity(0.08)))
+                    .padding(.top, 16)
+            }
 
             Spacer(minLength: 20)
 
@@ -596,7 +656,7 @@ struct WordsView: View {
             ScrollHint(text: swipes < 3 ? tr("Swipe up for more words") : nil)
                 .padding(.top, 8)
                 // The tab bar sits below.
-                .padding(.bottom, 70)
+                .padding(.bottom, room)
         }
         .foregroundStyle(theme.text)
         .padding(.horizontal, 28)
@@ -738,6 +798,28 @@ struct FeedFilter: Identifiable, Hashable {
     }
 
     private static func gcd(_ a: Int, _ b: Int) -> Int { b == 0 ? a : gcd(b, a % b) }
+
+    /// What follows today's words, so the feed never ends: the other words
+    /// told as lessons (those never seen first), then every other word of the
+    /// catalogue, each language its own. Dealt in a new order each day, the
+    /// same all day; the feed goes round it again once it is through.
+    static func endless(excluding dealt: Set<String>) -> [Word] {
+        let all = Catalog.all
+        guard !all.isEmpty else { return [] }
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        func shuffled(_ pool: [Word]) -> [Word] {
+            guard pool.count > 1 else { return pool }
+            var step = 31
+            while gcd(step, pool.count) != 1 { step += 1 }
+            let start = (day * 7) % pool.count
+            return (0..<pool.count).map { pool[(start + $0 * step) % pool.count] }
+        }
+        let seen = Set(UserStore.shared.state.history.map(\.lemma))
+        let told = shuffled(all.filter { !dealt.contains($0.text) && LessonCatalog.word($0.text) != nil })
+        let plain = shuffled(all.filter { !dealt.contains($0.text) && LessonCatalog.word($0.text) == nil })
+        let result = told.filter { !seen.contains($0.text) } + told.filter { seen.contains($0.text) } + plain
+        return result.isEmpty ? shuffled(all) : result
+    }
 
     /// Up to twenty words for today. Like the unfiltered feed, the selection
     /// changes each day and steps through everything the filter matches.
@@ -1106,13 +1188,22 @@ enum FeedItem: Identifiable {
     case word(Word)
     case idiom(Idiom)
     case lesson(Lesson)
+    /// A page added below today's words, numbered so that a word met again
+    /// further down is a page of its own.
+    indirect case again(FeedItem, Int)
 
     static let idiomPrefix = "idiom:"
     static let lessonPrefix = "lesson:"
 
     var isLesson: Bool {
-        if case .lesson = self { return true }
+        if case .lesson = base { return true }
         return false
+    }
+
+    /// The word, lesson or expression the page shows.
+    var base: FeedItem {
+        if case let .again(inner, _) = self { return inner.base }
+        return self
     }
 
     var id: String {
@@ -1120,6 +1211,7 @@ enum FeedItem: Identifiable {
         case let .word(word): return word.text
         case let .idiom(idiom): return Self.idiomPrefix + idiom.id
         case let .lesson(lesson): return Self.lessonPrefix + lesson.id
+        case let .again(inner, number): return "\(inner.id)#\(number)"
         }
     }
 }

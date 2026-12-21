@@ -146,6 +146,8 @@ struct ThemesScreen: View {
 struct WordRow: View {
     let word: Word
     var caption: String? = nil
+    /// In a topic: a green tick on the words already met.
+    var showsRead = false
 
     @ObservedObject private var store = UserStore.shared
     @State private var showDetail = false
@@ -159,7 +161,13 @@ struct WordRow: View {
                 Analytics.track("word_detail_opened", ["lemma": word.text, "source": Analytics.shared.screen])
             } label: {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(word.text).font(.serif(22))
+                    HStack(spacing: 8) {
+                        Text(word.text).font(.serif(22))
+                        if showsRead, store.state.history.contains(where: { $0.lemma == word.text })
+                            || LessonProgress.read.contains(word.text) {
+                            ReadTick()
+                        }
+                    }
                     Text(word.definition)
                         .font(.system(size: 15))
                         .multilineTextAlignment(.leading)
@@ -360,7 +368,7 @@ struct TopicScreen: View {
                 .buttonStyle(PressStyle())
             }
             ForEach(words) { word in
-                WordRow(word: word)
+                WordRow(word: word, showsRead: true)
             }
         }
     }

@@ -8,6 +8,8 @@ struct TopicsView: View {
     @State private var filter: ExploreFilter = .all
     /// The lesson opened from a list.
     @State private var reading: Lesson?
+    /// The lessons already read, read again each time a lesson closes.
+    @State private var readIDs: Set<String> = LessonProgress.read
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
@@ -74,9 +76,10 @@ struct TopicsView: View {
                 .padding(.bottom, 24)
             }
             .tabRoot()
-            .fullScreenCover(item: $reading) { lesson in
+            .fullScreenCover(item: $reading, onDismiss: { readIDs = LessonProgress.read }) { lesson in
                 LessonView(lesson: lesson)
             }
+            .onAppear { readIDs = LessonProgress.read }
             .onChange(of: filter) { old, new in
                 Analytics.track("explore_filter_changed", ["filter": new.rawValue, "before": old.rawValue])
             }
@@ -175,7 +178,7 @@ struct TopicsView: View {
                             Button {
                                 open(lesson, source: "explore_row")
                             } label: {
-                                LessonCard(lesson: lesson)
+                                LessonCard(lesson: lesson, read: readIDs.contains(lesson.id))
                             }
                             .buttonStyle(PressStyle())
                         }
@@ -212,7 +215,7 @@ struct TopicsView: View {
                     Button {
                         open(lesson, source: "explore_list")
                     } label: {
-                        LessonRow(lesson: lesson)
+                        LessonRow(lesson: lesson, read: readIDs.contains(lesson.id))
                     }
                     .buttonStyle(PressStyle())
                 }

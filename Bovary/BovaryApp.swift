@@ -261,8 +261,14 @@ struct ScreenshotScreen: Identifiable {
 final class TabBarState: ObservableObject {
     static let shared = TabBarState()
     @Published private var hiders = 0
+    /// The height of the bar above the home indicator, as measured on screen:
+    /// it grows with the text size, and every tab keeps that much room free.
+    @Published var height: CGFloat = 58
 
     var visible: Bool { hiders == 0 }
+
+    /// The room a page keeps free at its bottom edge for the bar, with a margin.
+    var room: CGFloat { visible ? height + 12 : 0 }
 
     func hide() { hiders += 1 }
     func show() { hiders = max(0, hiders - 1) }
@@ -306,6 +312,13 @@ struct FloatingTabBar: View {
             }
         }
         .padding(.horizontal, 6)
+        .background {
+            GeometryReader { proxy in
+                Color.clear
+                    .onAppear { measure(proxy.size.height) }
+                    .onChange(of: proxy.size.height) { _, new in measure(new) }
+            }
+        }
         .background(alignment: .top) {
             Rectangle()
                 .fill(Color.white)
@@ -315,6 +328,12 @@ struct FloatingTabBar: View {
                 .ignoresSafeArea(edges: .bottom)
         }
         .transition(.opacity)
+    }
+
+    private func measure(_ value: CGFloat) {
+        let state = TabBarState.shared
+        guard value > 20, abs(state.height - value) > 0.5 else { return }
+        DispatchQueue.main.async { state.height = value }
     }
 }
 
@@ -327,7 +346,7 @@ private struct FloatingTab: ViewModifier {
         content
             .toolbar(.hidden, for: .tabBar)
             .safeAreaInset(edge: .bottom, spacing: 0) {
-                Color.clear.frame(height: tabBar.visible ? 66 : 0)
+                Color.clear.frame(height: tabBar.room)
             }
     }
 }

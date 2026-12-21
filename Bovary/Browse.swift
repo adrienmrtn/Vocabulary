@@ -105,11 +105,13 @@ enum ExploreFilter: String, CaseIterable, Hashable {
 /// its short meaning. A tick says it was read.
 struct LessonRow: View {
     let lesson: Lesson
+    /// Given by the list, so the tick shows as soon as the lesson is read.
+    var read: Bool? = nil
 
     var body: some View {
-        let read = LessonProgress.read.contains(lesson.id)
+        let read = self.read ?? LessonProgress.read.contains(lesson.id)
         HStack(spacing: 14) {
-            LessonCover(name: lesson.cover, compact: true)
+            LessonCover(name: lesson.cover, compact: true, lesson: lesson)
                 .frame(width: 72, height: 72)
                 .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 .accessibilityHidden(true)
@@ -136,10 +138,13 @@ struct LessonRow: View {
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            Image(systemName: read ? "checkmark.circle.fill" : "chevron.forward")
-                .font(.system(size: read ? 20 : 13, weight: .semibold))
-                .foregroundStyle(read ? Color.brandBlue : Color.muted)
-                .accessibilityLabel(read ? tr("Read") : "")
+            HStack(spacing: 8) {
+                if read { ReadTick() }
+                Image(systemName: "chevron.forward")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(Color.muted)
+                    .accessibilityHidden(true)
+            }
         }
         .padding(10)
         .padding(.trailing, 6)
@@ -152,12 +157,20 @@ struct LessonRow: View {
 /// who said it and the title under it.
 struct LessonCard: View {
     let lesson: Lesson
+    var read: Bool? = nil
 
     var body: some View {
+        let read = self.read ?? LessonProgress.read.contains(lesson.id)
         VStack(alignment: .leading, spacing: 8) {
-            LessonCover(name: lesson.cover, compact: true)
+            LessonCover(name: lesson.cover, compact: true, lesson: lesson)
                 .frame(width: 180, height: 120)
                 .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .overlay(alignment: .topLeading) {
+                    if read {
+                        ReadTick(onPicture: true)
+                            .padding(8)
+                    }
+                }
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text(lesson.hand)
@@ -177,6 +190,33 @@ struct LessonCard: View {
         .card()
         .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
+}
+
+/// The green tick of what was already read: "Read", left of the chevron.
+struct ReadTick: View {
+    /// Over a picture: on a white pill, so it reads on any photograph.
+    var onPicture = false
+
+    var body: some View {
+        HStack(spacing: 4) {
+            Image(systemName: "checkmark.circle.fill")
+                .font(.system(size: 14, weight: .bold))
+            Text(tr("Read"))
+                .font(.figtree(12, .bold))
+                .lineLimit(1)
+        }
+        .foregroundStyle(Color.readGreen)
+        .padding(.horizontal, 8)
+        .frame(height: 24)
+        .background(Capsule().fill(onPicture ? Color.white : Color.readGreen.opacity(0.12)))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(tr("Read"))
+    }
+}
+
+extension Color {
+    /// The green of what is done: a lesson read, a word already met.
+    static let readGreen = Color(hex: 0x1F9D5C)
 }
 
 // MARK: - Test me
@@ -211,6 +251,8 @@ struct HistoryFlashcards: View {
         .padding(.horizontal, 20)
         .padding(.top, 8)
         .padding(.bottom, 16)
+        // A test needs the whole height: the tab bar steps aside meanwhile.
+        .hidesFloatingTabBar()
         .onAppear {
             if deck.isEmpty { start() }
         }
