@@ -2074,5 +2074,995 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "fi-ei-ole-kaikki-kotona",
+  "expression": "Ei ole kaikki kotona",
+  "meaning": "Olla vähän hassu tai sekaisin.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansanomainen",
+  "hook": "Keitä kotona puuttuu?",
+  "story": [
+   {
+    "title": "Talo ja mieli",
+    "text": "Ihmistä verrataan taloon, josta osa asukkaista on lähtenyt pois."
+   },
+   {
+    "title": "Arkikieli",
+    "text": "Sanonta on lempeä tapa sanoa, ettei joku ajattele selvästi."
+   }
+  ],
+  "today": "Leikillinen sanonta.",
+  "examples": [
+   "Hänellä ei ole kaikki kotona.",
+   "Onko sinulla kaikki kotona?"
+  ],
+  "quiz": {
+   "question": "Mihin ihmistä verrataan?",
+   "choices": [
+    "Taloon",
+    "Laivaan",
+    "Puuhun"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-menna-metsaan",
+  "expression": "Mennä metsään",
+  "meaning": "Epäonnistua, mennä pieleen.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1900-luku",
+  "hook": "Miksi metsään?",
+  "story": [
+   {
+    "title": "Tieltä pois",
+    "text": "Metsään joutuu se, joka eksyy tieltä."
+   },
+   {
+    "title": "Arkikieli",
+    "text": "Nykyään sanotaan, että suunnitelma meni metsään."
+   }
+  ],
+  "today": "Epäonnistumisesta.",
+  "examples": [
+   "Koe meni ihan metsään.",
+   "Esitys meni metsään."
+  ],
+  "quiz": {
+   "question": "Kuka joutuu metsään?",
+   "choices": [
+    "Tieltä eksynyt",
+    "Metsästäjä",
+    "Puunhakkaaja"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-painaa-villaisella",
+  "expression": "Painaa villaisella",
+  "meaning": "Antaa asian olla, ei tehdä siitä numeroa.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kansanomainen",
+  "hook": "Miksi villalla?",
+  "story": [
+   {
+    "title": "Pehmeä painaminen",
+    "text": "Villainen on pehmeä. Villaisella painettu kohta ei satu."
+   },
+   {
+    "title": "Rauhoittelu",
+    "text": "Sanonta tarkoittaa, että asia unohdetaan riitelemättä."
+   }
+  ],
+  "today": "Riidan välttämisestä.",
+  "examples": [
+   "Painetaan tämä villaisella.",
+   "Johtaja painoi asian villaisella."
+  ],
+  "quiz": {
+   "question": "Millainen villa on?",
+   "choices": [
+    "Pehmeä",
+    "Kova",
+    "Märkä"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-vetaa-herne-nenaan",
+  "expression": "Vetää herne nenään",
+  "meaning": "Loukkaantua tai suuttua.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1900-luku",
+  "hook": "Miksi herne nenässä?",
+  "story": [
+   {
+    "title": "Kiusallinen olo",
+    "text": "Herne nenässä on epämukava ja ärsyttävä."
+   },
+   {
+    "title": "Lasten leikki",
+    "text": "Sanonta on arkikieltä ja sopii vähäpätöiseen loukkaantumiseen."
+   }
+  ],
+  "today": "Kun joku loukkaantuu turhasta.",
+  "examples": [
+   "Älä nyt vedä hernettä nenään.",
+   "Hän veti herneen nenään vitsistä."
+  ],
+  "quiz": {
+   "question": "Mitä sanonta tarkoittaa?",
+   "choices": [
+    "Loukkaantua",
+    "Nauraa",
+    "Syödä"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kaataa-kuin-saavista",
+  "expression": "Kaataa kuin saavista",
+  "meaning": "Sataa todella rankasti.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansanomainen",
+  "hook": "Mikä on saavi?",
+  "story": [
+   {
+    "title": "Puinen astia",
+    "text": "Saavi on iso puinen astia, jota käytettiin vedelle ja pyykille."
+   },
+   {
+    "title": "Kerralla",
+    "text": "Kun saavi kaadetaan, vettä tulee kaikki kerralla."
+   }
+  ],
+  "today": "Rankkasateesta.",
+  "examples": [
+   "Ulkona kaataa kuin saavista.",
+   "Juhannuksena kaatoi kuin saavista."
+  ],
+  "quiz": {
+   "question": "Mikä saavi on?",
+   "choices": [
+    "Puinen astia",
+    "Vene",
+    "Lintu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-heittaa-lusikka-nurkkaan",
+  "expression": "Heittää lusikka nurkkaan",
+  "meaning": "Kuolla.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kansanomainen",
+  "hook": "Miksi lusikka?",
+  "story": [
+   {
+    "title": "Oma lusikka",
+    "text": "Ennen jokaisella oli oma lusikka. Kun ihminen kuoli, hänen lusikkansa jäi käyttämättä."
+   },
+   {
+    "title": "Leikillinen",
+    "text": "Sanonta on puhekieltä, ja sillä puhutaan kuolemasta kevyesti."
+   }
+  ],
+  "today": "Leikillinen ilmaus kuolemalle.",
+  "examples": [
+   "Vanha moottori heitti lusikan nurkkaan.",
+   "En aio vielä heittää lusikkaa nurkkaan."
+  ],
+  "quiz": {
+   "question": "Mitä ennen oli jokaisella?",
+   "choices": [
+    "Oma lusikka",
+    "Oma lehmä",
+    "Oma vene"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-olla-kuin-ellun-kanat",
+  "expression": "Olla kuin Ellun kanat",
+  "meaning": "Olla huolettomana ja vapaana.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1900-luku",
+  "hook": "Kuka oli Ellu?",
+  "story": [
+   {
+    "title": "Tuntematon Ellu",
+    "text": "Kukaan ei tiedä varmasti, kuka Ellu oli. Selityksiä on monia."
+   },
+   {
+    "title": "Vapaat kanat",
+    "text": "Ellun kanat juoksentelivat vapaina, eikä niistä huolehdittu."
+   }
+  ],
+  "today": "Huolettomuudesta.",
+  "examples": [
+   "Lapset ovat kesällä kuin Ellun kanat.",
+   "Lomalla olimme kuin Ellun kanat."
+  ],
+  "quiz": {
+   "question": "Tiedetäänkö, kuka Ellu oli?",
+   "choices": [
+    "Ei varmasti",
+    "Kyllä, kuningatar",
+    "Kyllä, runoilija"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-puhua-lapia-paahansa",
+  "expression": "Puhua läpiä päähänsä",
+  "meaning": "Puhua pötyä.",
+  "level": 1,
+  "theme": "court",
+  "era": "Kansanomainen",
+  "hook": "Miksi läpiä?",
+  "story": [
+   {
+    "title": "Reikä päässä",
+    "text": "Kuva on liioitteleva: puhe on niin tyhjää, että päähän tulee reikiä."
+   },
+   {
+    "title": "Arkikieli",
+    "text": "Sanonta on yleinen kiistoissa."
+   }
+  ],
+  "today": "Tyhjästä puheesta.",
+  "examples": [
+   "Hän puhuu läpiä päähänsä.",
+   "Älä puhu läpiä päähäsi."
+  ],
+  "quiz": {
+   "question": "Mitä sanonta tarkoittaa?",
+   "choices": [
+    "Puhua pötyä",
+    "Puhua hiljaa",
+    "Puhua viisaasti"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-antaa-kenkaa",
+  "expression": "Antaa kenkää",
+  "meaning": "Erottaa työstä tai jättää.",
+  "level": 1,
+  "theme": "trade",
+  "era": "1900-luku",
+  "hook": "Miksi kenkä?",
+  "story": [
+   {
+    "title": "Potku",
+    "text": "Kenkä viittaa potkuun: ulos ovesta."
+   },
+   {
+    "title": "Arki",
+    "text": "Saada kenkää on sama kuin saada potkut."
+   }
+  ],
+  "today": "Irtisanomisesta ja erosta.",
+  "examples": [
+   "Hän sai kenkää töistä.",
+   "Tyttöystävä antoi hänelle kenkää."
+  ],
+  "quiz": {
+   "question": "Mihin kenkä viittaa?",
+   "choices": [
+    "Potkuun",
+    "Kävelyyn",
+    "Kauppaan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-tehda-karpasesta-harka",
+  "expression": "Tehdä kärpäsestä härkänen",
+  "meaning": "Liioitella pientä asiaa.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1600-luku",
+  "hook": "Mistä sanonta tulee?",
+  "story": [
+   {
+    "title": "Antiikki",
+    "text": "Kreikkalainen Lukianos puhui jo kärpäsestä ja norsusta."
+   },
+   {
+    "title": "Monissa kielissä",
+    "text": "Saksassa tehdään hyttysestä norsu, ruotsissa kanasta höyhen."
+   }
+  ],
+  "today": "Liioittelusta.",
+  "examples": [
+   "Älä tee kärpäsestä härkästä.",
+   "Lehti teki kärpäsestä härkäsen."
+  ],
+  "quiz": {
+   "question": "Kuka puhui kärpäsestä ja norsusta?",
+   "choices": [
+    "Lukianos",
+    "Homeros",
+    "Agricola"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-nostaa-kissa-poydalle",
+  "expression": "Nostaa kissa pöydälle",
+  "meaning": "Ottaa vaikea asia avoimesti puheeksi.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "1900-luku",
+  "hook": "Miksi kissa?",
+  "story": [
+   {
+    "title": "Pöydän alla",
+    "text": "Kissa pöydän alla on asia, josta kaikki tietävät mutta kukaan ei puhu."
+   },
+   {
+    "title": "Esiin",
+    "text": "Kun kissa nostetaan pöydälle, asia käsitellään yhdessä."
+   }
+  ],
+  "today": "Avoimuudesta kokouksissa.",
+  "examples": [
+   "Nostetaan kissa pöydälle.",
+   "Hän nosti kissan pöydälle palaverissa."
+  ],
+  "quiz": {
+   "question": "Mitä kissa kuvaa?",
+   "choices": [
+    "Vaikeaa asiaa",
+    "Lemmikkiä",
+    "Ruokaa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-hyva-kello-kauas-kuuluu",
+  "expression": "Hyvä kello kauas kuuluu",
+  "meaning": "Hyvä maine leviää.",
+  "level": 1,
+  "theme": "church",
+  "era": "Kansanomainen",
+  "hook": "Mikä kello?",
+  "story": [
+   {
+    "title": "Kirkonkello",
+    "text": "Hyvän kirkonkellon ääni kuului kauas yli kylien."
+   },
+   {
+    "title": "Maine",
+    "text": "Samalla tavalla hyvät teot tulevat tunnetuiksi."
+   }
+  ],
+  "today": "Hyvästä maineesta.",
+  "examples": [
+   "Hyvä kello kauas kuuluu.",
+   "Ravintolan maine kiiri: hyvä kello kauas kuuluu."
+  ],
+  "quiz": {
+   "question": "Mikä kello on kuvana?",
+   "choices": [
+    "Kirkonkello",
+    "Herätyskello",
+    "Lehmänkello"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-vanha-suola-janottaa",
+  "expression": "Vanha suola janottaa",
+  "meaning": "Vanha rakkaus ei unohdu.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kansanomainen",
+  "hook": "Miksi suola?",
+  "story": [
+   {
+    "title": "Janon syy",
+    "text": "Suolainen ruoka janottaa vielä pitkään syömisen jälkeen."
+   },
+   {
+    "title": "Rakkaus",
+    "text": "Samoin entinen rakkaus herättää kaipausta vuosienkin jälkeen."
+   }
+  ],
+  "today": "Entisistä suhteista.",
+  "examples": [
+   "He palasivat yhteen: vanha suola janottaa.",
+   "Vanha suola janottaa."
+  ],
+  "quiz": {
+   "question": "Mitä suola aiheuttaa?",
+   "choices": [
+    "Janoa",
+    "Unta",
+    "Naurua"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-ei-oppi-ojaan-kaada",
+  "expression": "Ei oppi ojaan kaada",
+  "meaning": "Oppimisesta on aina hyötyä.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansanomainen",
+  "hook": "Miksi ojaan?",
+  "story": [
+   {
+    "title": "Ojaan kaatuminen",
+    "text": "Ojaan kaatui kärryt tai humalainen."
+   },
+   {
+    "title": "Sivistys",
+    "text": "Sananlasku muistuttaa, ettei oppiminen ole koskaan haitaksi."
+   }
+  ],
+  "today": "Koulutuksen puolesta.",
+  "examples": [
+   "Mene kurssille, ei oppi ojaan kaada.",
+   "Ei oppi ojaan kaada."
+  ],
+  "quiz": {
+   "question": "Mitä sananlasku tarkoittaa?",
+   "choices": [
+    "Oppimisesta on hyötyä",
+    "Ojat ovat vaarallisia",
+    "Koulu on turha"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-hadassa-ystava-tunnetaan",
+  "expression": "Hädässä ystävä tunnetaan",
+  "meaning": "Todellinen ystävä auttaa vaikeina aikoina.",
+  "level": 1,
+  "theme": "court",
+  "era": "Antiikki",
+  "hook": "Mistä se tulee?",
+  "story": [
+   {
+    "title": "Latinaa",
+    "text": "Ennius kirjoitti jo antiikin Roomassa, että varma ystävä tunnetaan epävarmassa tilanteessa."
+   },
+   {
+    "title": "Monissa kielissä",
+    "text": "Sama sananlasku löytyy useimmista Euroopan kielistä."
+   }
+  ],
+  "today": "Ystävyydestä.",
+  "examples": [
+   "Hän tuli heti auttamaan; hädässä ystävä tunnetaan.",
+   "Hädässä ystävä tunnetaan."
+  ],
+  "quiz": {
+   "question": "Kuka kirjoitti sen latinaksi?",
+   "choices": [
+    "Ennius",
+    "Caesar",
+    "Cicero"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-ei-savua-ilman-tulta",
+  "expression": "Ei savua ilman tulta",
+  "meaning": "Huhuissa on usein perää.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antiikki",
+  "hook": "Onko se totta?",
+  "story": [
+   {
+    "title": "Luonnonlaki",
+    "text": "Savu syntyy vain, kun jokin palaa."
+   },
+   {
+    "title": "Huhut",
+    "text": "Siksi sananlaskua käytetään juoruista: jotain on täytynyt tapahtua."
+   }
+  ],
+  "today": "Juoruista.",
+  "examples": [
+   "Ei savua ilman tulta.",
+   "Huhussa on jotain, ei savua ilman tulta."
+  ],
+  "quiz": {
+   "question": "Mistä huhuja verrataan?",
+   "choices": [
+    "Savuun",
+    "Veteen",
+    "Tuuleen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kaikki-tiet-vievat-roomaan",
+  "expression": "Kaikki tiet vievät Roomaan",
+  "meaning": "Monella tavalla pääsee samaan päämäärään.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Keskiaika",
+  "hook": "Miksi Rooma?",
+  "story": [
+   {
+    "title": "Roomalaiset tiet",
+    "text": "Rooman valtakunnan tieverkosto johti pääkaupunkiin."
+   },
+   {
+    "title": "Keskiaika",
+    "text": "Sanonta on kirjattu keskiajan latinassa."
+   }
+  ],
+  "today": "Eri keinoista.",
+  "examples": [
+   "Kaikki tiet vievät Roomaan.",
+   "Valitse oma tapasi: kaikki tiet vievät Roomaan."
+  ],
+  "quiz": {
+   "question": "Mihin tieverkko johti?",
+   "choices": [
+    "Roomaan",
+    "Ateenaan",
+    "Turkuun"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-akilleen-kantapaa",
+  "expression": "Akilleen kantapää",
+  "meaning": "Heikko kohta.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antiikki",
+  "hook": "Miksi kantapää?",
+  "story": [
+   {
+    "title": "Thetis",
+    "text": "Akilleuksen äiti kastoi hänet Styx-virtaan, mutta piti kantapäästä."
+   },
+   {
+    "title": "Nuoli",
+    "text": "Akilleus kuoli nuoleen, joka osui kantapäähän."
+   }
+  ],
+  "today": "Heikkouksista.",
+  "examples": [
+   "Puolustus on joukkueen akilleen kantapää.",
+   "Hänen akilleen kantapäänsä on kärsimättömyys."
+  ],
+  "quiz": {
+   "question": "Mihin Akilleus osui?",
+   "choices": [
+    "Kantapäähän",
+    "Sydämeen",
+    "Silmään"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-gordionin-solmu",
+  "expression": "Gordionin solmu",
+  "meaning": "Vaikea ongelma, joka ratkaistaan rohkealla teolla.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antiikki",
+  "hook": "Mikä solmu?",
+  "story": [
+   {
+    "title": "Gordion",
+    "text": "Gordionin kaupungissa oli vaunu, joka oli sidottu solmuun, jota kukaan ei osannut avata."
+   },
+   {
+    "title": "Aleksanteri",
+    "text": "Aleksanteri Suuri katkaisi solmun miekalla."
+   }
+  ],
+  "today": "Rohkeista ratkaisuista.",
+  "examples": [
+   "Hallitus katkaisi Gordionin solmun.",
+   "Tämä on oikea Gordionin solmu."
+  ],
+  "quiz": {
+   "question": "Kuka katkaisi solmun?",
+   "choices": [
+    "Aleksanteri Suuri",
+    "Caesar",
+    "Napoleon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-sisyfoksen-tyo",
+  "expression": "Sisyfoksen työ",
+  "meaning": "Loputon, turha työ.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antiikki",
+  "hook": "Kuka oli Sisyfos?",
+  "story": [
+   {
+    "title": "Rangaistus",
+    "text": "Sisyfos tuomittiin vierittämään kiveä mäelle, ja kivi vieri aina alas."
+   },
+   {
+    "title": "Camus",
+    "text": "Albert Camus kirjoitti, että Sisyfos on kuviteltava onnelliseksi."
+   }
+  ],
+  "today": "Loputtomasta työstä.",
+  "examples": [
+   "Siivoaminen lasten kanssa on Sisyfoksen työtä.",
+   "Byrokratia on Sisyfoksen työtä."
+  ],
+  "quiz": {
+   "question": "Mitä Sisyfos vieritti?",
+   "choices": [
+    "Kiveä",
+    "Tynnyriä",
+    "Pyörää"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-krokotiilinkyyneleet",
+  "expression": "Krokotiilinkyyneleet",
+  "meaning": "Teeskennelty suru.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Keskiaika",
+  "hook": "Itkevätkö krokotiilit?",
+  "story": [
+   {
+    "title": "Keskiajan usko",
+    "text": "Matkakertomusten mukaan krokotiili itki syödessään saalistaan."
+   },
+   {
+    "title": "Biologia",
+    "text": "Krokotiilin silmät voivat vuotaa syödessä, mutta ei surusta."
+   }
+  ],
+  "today": "Teeskentelystä.",
+  "examples": [
+   "Hän itki krokotiilinkyyneleitä.",
+   "Ne ovat vain krokotiilinkyyneleitä."
+  ],
+  "quiz": {
+   "question": "Mistä usko levisi?",
+   "choices": [
+    "Matkakertomuksista",
+    "Raamatusta",
+    "Kalevalasta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kantaa-vetta-kaivoon",
+  "expression": "Kantaa vettä kaivoon",
+  "meaning": "Tehdä turhaa työtä.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kansanomainen",
+  "hook": "Miksi kaivoon?",
+  "story": [
+   {
+    "title": "Kaivossa on jo vettä",
+    "text": "Kaivoon kannettu vesi ei lisää mitään."
+   },
+   {
+    "title": "Turhuus",
+    "text": "Sanonta kuvaa työtä, jolla ei ole merkitystä."
+   }
+  ],
+  "today": "Turhasta työstä.",
+  "examples": [
+   "Hänen neuvomisensa on veden kantamista kaivoon.",
+   "Se on kuin kantaisi vettä kaivoon."
+  ],
+  "quiz": {
+   "question": "Miksi työ on turhaa?",
+   "choices": [
+    "Kaivossa on jo vettä",
+    "Kaivo on kuiva",
+    "Vesi on likaista"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-karhunpalvelus",
+  "expression": "Karhunpalvelus",
+  "meaning": "Hyvää tarkoittava apu, joka vahingoittaa.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1600-luku",
+  "hook": "Mitä karhu teki?",
+  "story": [
+   {
+    "title": "La Fontaine",
+    "text": "Sadussa karhu yrittää ajaa kärpäsen ystävänsä kasvoilta ja murskaa hänen päänsä kivellä."
+   },
+   {
+    "title": "Hyvä tarkoitus",
+    "text": "Karhu halusi vain auttaa."
+   }
+  ],
+  "today": "Vahingollisesta avusta.",
+  "examples": [
+   "Teit hänelle karhunpalveluksen.",
+   "Laki on karhunpalvelus nuorille."
+  ],
+  "quiz": {
+   "question": "Kuka kirjoitti sadun?",
+   "choices": [
+    "La Fontaine",
+    "Topelius",
+    "Kivi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-tanssia-kultaisen-vasikan-ymparilla",
+  "expression": "Tanssia kultaisen vasikan ympärillä",
+  "meaning": "Palvoa rahaa.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antiikki",
+  "hook": "Kuka tanssi?",
+  "story": [
+   {
+    "title": "Toinen Mooseksen kirja",
+    "text": "Kun Mooses oli Siinailla, israelilaiset tekivät kultaisen vasikan ja tanssivat sen ympärillä."
+   },
+   {
+    "title": "Mooseksen viha",
+    "text": "Mooses rikkoi lain taulut nähdessään sen."
+   }
+  ],
+  "today": "Ahneudesta.",
+  "examples": [
+   "Pörssi tanssii kultaisen vasikan ympärillä.",
+   "He tanssivat kultaisen vasikan ympärillä."
+  ],
+  "quiz": {
+   "question": "Missä kertomus on?",
+   "choices": [
+    "Toisessa Mooseksen kirjassa",
+    "Kalevalassa",
+    "Iliaksessa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-kylvaa-tuulta-niittaa-myrskya",
+  "expression": "Kylvää tuulta ja niittää myrskyä",
+  "meaning": "Pahat teot palaavat moninkertaisina.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antiikki",
+  "hook": "Mistä se tulee?",
+  "story": [
+   {
+    "title": "Hoosean kirja",
+    "text": "Raamatun Hoosean kirjassa sanotaan, että joka kylvää tuulta, se niittää myrskyä."
+   },
+   {
+    "title": "Seuraukset",
+    "text": "Sanonta varoittaa teoista, joiden seuraukset kasvavat."
+   }
+  ],
+  "today": "Seurauksista.",
+  "examples": [
+   "Hän kylvi tuulta ja niitti myrskyä.",
+   "Joka kylvää tuulta, niittää myrskyä."
+  ],
+  "quiz": {
+   "question": "Missä kirjassa se on?",
+   "choices": [
+    "Hoosean kirjassa",
+    "Kalevalassa",
+    "Lukasin evankeliumissa"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-panna-jauhot-suuhun",
+  "expression": "Panna jauhot suuhun",
+  "meaning": "Vaieta, ei osata vastata.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kansanomainen",
+  "hook": "Miksi jauhoja?",
+  "story": [
+   {
+    "title": "Täysi suu",
+    "text": "Jauhoja täynnä olevalla suulla ei voi puhua."
+   },
+   {
+    "title": "Sanattomuus",
+    "text": "Sanonta kuvaa tilannetta, jossa ei keksi mitään sanottavaa."
+   }
+  ],
+  "today": "Hämmentyneestä vaikenemisesta.",
+  "examples": [
+   "Hän pani jauhot suuhun.",
+   "Kysymys pani poliitikon jauhot suuhun."
+  ],
+  "quiz": {
+   "question": "Miksi ei voi puhua?",
+   "choices": [
+    "Suu on täynnä jauhoja",
+    "Ääni on kadonnut",
+    "On liian kylmä"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-pitaa-kynttilaa-vakan-alla",
+  "expression": "Pitää kynttilää vakan alla",
+  "meaning": "Salata omat kykynsä.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antiikki",
+  "hook": "Mikä on vakka?",
+  "story": [
+   {
+    "title": "Vuorisaarna",
+    "text": "Jeesus sanoo, ettei kynttilää sytytetä vakan, eli viljamitan, alle."
+   },
+   {
+    "title": "Vaatimattomuus",
+    "text": "Sanonta kuvaa liiallista vaatimattomuutta."
+   }
+  ],
+  "today": "Kykyjen salaamisesta.",
+  "examples": [
+   "Älä pidä kynttilääsi vakan alla.",
+   "Hän piti kynttiläänsä vakan alla."
+  ],
+  "quiz": {
+   "question": "Mikä vakka on?",
+   "choices": [
+    "Viljamitta",
+    "Lamppu",
+    "Kori"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-rapatessa-roiskuu",
+  "expression": "Rapatessa roiskuu",
+  "meaning": "Isossa työssä syntyy aina sivuvahinkoja.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Kansanomainen",
+  "hook": "Mitä rapataan?",
+  "story": [
+   {
+    "title": "Laastia seinään",
+    "text": "Rappari heittää laastia seinään, ja sitä roiskuu ympärille."
+   },
+   {
+    "title": "Väistämätöntä",
+    "text": "Sanonta hyväksyy, ettei kaikkea voi tehdä siististi."
+   }
+  ],
+  "today": "Sivuvahingoista.",
+  "examples": [
+   "Uudistuksessa rapatessa roiskuu.",
+   "No, rapatessa roiskuu."
+  ],
+  "quiz": {
+   "question": "Mitä seinään heitetään?",
+   "choices": [
+    "Laastia",
+    "Maalia",
+    "Vettä"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-mita-lusikalla-annetaan",
+  "expression": "Mitä lusikalla annetaan, sitä ei kauhalla vaadita",
+  "meaning": "Ei voi odottaa enempää kuin on annettu.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kansanomainen",
+  "hook": "Lusikka vai kauha?",
+  "story": [
+   {
+    "title": "Annoskoko",
+    "text": "Lusikka on pieni, kauha iso."
+   },
+   {
+    "title": "Kohtuus",
+    "text": "Sananlasku muistuttaa, ettei pienistä lahjoista voi odottaa suuria."
+   }
+  ],
+  "today": "Kohtuullisista odotuksista.",
+  "examples": [
+   "Mitä lusikalla annetaan, sitä ei kauhalla vaadita.",
+   "Älä vaadi liikoja: mitä lusikalla annetaan, sitä ei kauhalla vaadita."
+  ],
+  "quiz": {
+   "question": "Kumpi on isompi?",
+   "choices": [
+    "Kauha",
+    "Lusikka",
+    "Ne ovat samankokoisia"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "fi-vieda-polloja-ateenaan",
+  "expression": "Viedä pöllöjä Ateenaan",
+  "meaning": "Tehdä jotain tarpeetonta.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Antiikki",
+  "hook": "Miksi pöllöjä?",
+  "story": [
+   {
+    "title": "Athenen lintu",
+    "text": "Pöllö oli Athene-jumalattaren symboli ja sitä oli kaikkialla Ateenassa, myös rahoissa."
+   },
+   {
+    "title": "Aristofanes",
+    "text": "Sanonta löytyy jo Aristofaneelta."
+   }
+  ],
+  "today": "Turhista teoista.",
+  "examples": [
+   "Kirjan antaminen hänelle on pöllöjen viemistä Ateenaan.",
+   "Se on pöllöjen viemistä Ateenaan."
+  ],
+  "quiz": {
+   "question": "Kenen symboli pöllö oli?",
+   "choices": [
+    "Athenen",
+    "Zeuksen",
+    "Poseidonin"
+   ],
+   "answer": 0
+  }
  }
 ]
