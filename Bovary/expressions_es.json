@@ -2218,5 +2218,1115 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "es-sangre-azul",
+  "expression": "Tener sangre azul",
+  "meaning": "Pertenecer a la nobleza.",
+  "level": 1,
+  "theme": "court",
+  "era": "Edad Media",
+  "hook": "¿Por qué la sangre de los nobles iba a ser azul?",
+  "story": [
+   {
+    "title": "Linajes viejos",
+    "text": "En la Castilla medieval, algunas familias presumían de no tener antepasados moros ni judíos. Hablaban de su sangre como de un tesoro intacto."
+   },
+   {
+    "title": "Las venas visibles",
+    "text": "La explicación habitual es que los nobles, que no trabajaban al sol, tenían la piel muy blanca, y a través de ella se veían las venas azuladas."
+   },
+   {
+    "title": "Un hispanismo europeo",
+    "text": "La expresión pasó al francés (sang bleu) y al inglés (blue blood) en el siglo XIX. La sangre, claro, nunca es azul: es un efecto de la luz a través de la piel."
+   }
+  ],
+  "today": "Se usa, a menudo con ironía, para la aristocracia o para quien presume de linaje.",
+  "examples": [
+   "Se casó con un chico de sangre azul.",
+   "Mucha sangre azul, pero no paga las facturas."
+  ],
+  "quiz": {
+   "question": "¿Qué explicación suele darse para el color azul?",
+   "choices": [
+    "Un tinte de ropa",
+    "Las venas visibles en la piel clara",
+    "Una bebida noble"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-de-tiros-largos",
+  "expression": "Ponerse de tiros largos",
+  "meaning": "Vestirse con mucha elegancia, de gala.",
+  "level": 2,
+  "theme": "court",
+  "era": "siglo XVII",
+  "hook": "¿Qué son los tiros de un carruaje?",
+  "story": [
+   {
+    "title": "Los tiros",
+    "text": "Los tiros son las correas o cuerdas con que se enganchan los caballos a un carruaje."
+   },
+   {
+    "title": "Carruajes de gala",
+    "text": "En las grandes ocasiones, la nobleza y la corte salían en carrozas tiradas por varios pares de caballos, enganchados con tiros largos. Era un signo de lujo y de rango."
+   },
+   {
+    "title": "Del coche al traje",
+    "text": "De la carroza de gala, la expresión pasó a la ropa: ponerse de tiros largos es vestirse para una ocasión importante."
+   }
+  ],
+  "today": "Se usa para alguien que se arregla para una boda, una cena o una gala.",
+  "examples": [
+   "Para la boda nos pusimos de tiros largos.",
+   "¿Vas de tiros largos al cine?"
+  ],
+  "quiz": {
+   "question": "¿Qué eran los tiros largos?",
+   "choices": [
+    "Disparos de cañón",
+    "Correas largas para enganchar caballos",
+    "Capas de terciopelo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-campana-de-huesca",
+  "expression": "Sonar como la campana de Huesca",
+  "meaning": "Tener una enorme resonancia, dar que hablar en todas partes.",
+  "level": 3,
+  "theme": "court",
+  "era": "1136 (leyenda)",
+  "hook": "¿Qué campana se oyó en todo el reino de Aragón?",
+  "story": [
+   {
+    "title": "Un rey monje",
+    "text": "Ramiro II de Aragón, llamado el Monje, era un clérigo que heredó el trono en 1134. Los nobles lo despreciaban y no le obedecían."
+   },
+   {
+    "title": "La campana macabra",
+    "text": "Según una leyenda recogida en crónicas posteriores, el rey convocó a los nobles rebeldes para mostrarles una campana que se oiría en todo el reino. Los hizo decapitar uno a uno y colgó sus cabezas en círculo, como una campana."
+   },
+   {
+    "title": "Leyenda y escarmiento",
+    "text": "Los historiadores dudan de los detalles, pero la historia se hizo célebre. Algo que suena como la campana de Huesca tiene un eco enorme."
+   }
+  ],
+  "today": "Se usa para un escándalo o un acontecimiento del que todo el mundo habla.",
+  "examples": [
+   "Su dimisión sonó como la campana de Huesca.",
+   "Aquel fichaje sonó como la campana de Huesca."
+  ],
+  "quiz": {
+   "question": "¿Qué rey protagoniza la leyenda?",
+   "choices": [
+    "Fernando el Católico",
+    "Ramiro II el Monje",
+    "Alfonso X el Sabio"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-quemar-las-naves",
+  "expression": "Quemar las naves",
+  "meaning": "Tomar una decisión sin vuelta atrás.",
+  "level": 2,
+  "theme": "war",
+  "era": "1519",
+  "hook": "¿Quemó realmente Hernán Cortés sus barcos?",
+  "story": [
+   {
+    "title": "Desembarco en México",
+    "text": "En 1519, Hernán Cortés desembarca en la costa de México con unos quinientos hombres. Parte de ellos quiere volver a Cuba."
+   },
+   {
+    "title": "Barcos hundidos, no quemados",
+    "text": "Para impedirlo, Cortés hace varar y desguazar las naves. Las crónicas de la época, como la de Bernal Díaz del Castillo, hablan de barcos dados al través, no incendiados."
+   },
+   {
+    "title": "Una imagen más antigua",
+    "text": "La idea de quemar las naves para obligar a vencer ya se contaba de otros caudillos antiguos. La versión del incendio se impuso porque era más dramática."
+   }
+  ],
+  "today": "Se usa cuando alguien se compromete por completo y renuncia a cualquier salida.",
+  "examples": [
+   "Dejó su trabajo y quemó las naves para montar su empresa.",
+   "No quemes las naves antes de firmar el contrato."
+  ],
+  "quiz": {
+   "question": "Según las crónicas, ¿qué hizo Cortés con sus barcos?",
+   "choices": [
+    "Los quemó",
+    "Los hizo varar y desguazar",
+    "Los vendió"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-romper-una-lanza",
+  "expression": "Romper una lanza por alguien",
+  "meaning": "Defender a alguien o algo con decisión.",
+  "level": 2,
+  "theme": "war",
+  "era": "Edad Media",
+  "hook": "¿Por qué un caballero rompía su lanza?",
+  "story": [
+   {
+    "title": "Los torneos",
+    "text": "En los torneos medievales, dos caballeros cargaban el uno contra el otro con lanzas de madera. La lanza solía romperse al chocar contra el escudo del adversario."
+   },
+   {
+    "title": "En honor de alguien",
+    "text": "Los caballeros combatían en honor de una dama, de su rey o de una causa. Romper lanzas era la prueba de su entrega."
+   },
+   {
+    "title": "Defensa verbal",
+    "text": "Hoy se rompe una lanza con palabras: se toma partido públicamente por alguien o por una idea."
+   }
+  ],
+  "today": "Se usa al defender a una persona criticada o una causa poco popular.",
+  "examples": [
+   "Quiero romper una lanza por los profesores.",
+   "Nadie rompió una lanza por él en la reunión."
+  ],
+  "quiz": {
+   "question": "¿Dónde se rompían lanzas literalmente?",
+   "choices": [
+    "En los torneos",
+    "En las cocinas",
+    "En los barcos"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-quedarse-en-la-estacada",
+  "expression": "Quedarse en la estacada",
+  "meaning": "Quedar abandonado en una situación difícil.",
+  "level": 2,
+  "theme": "war",
+  "era": "siglo XVI",
+  "hook": "¿Qué era la estacada?",
+  "story": [
+   {
+    "title": "Un recinto de estacas",
+    "text": "La estacada era una valla de estacas que cerraba el campo donde se celebraban duelos y combates."
+   },
+   {
+    "title": "El que no sale",
+    "text": "Del recinto salía el vencedor. El vencido se quedaba en la estacada: muerto, herido o humillado."
+   },
+   {
+    "title": "Abandonado",
+    "text": "La expresión pasó a significar quedar en mala situación, sobre todo cuando los demás se han ido."
+   }
+  ],
+  "today": "Se usa cuando alguien es abandonado por quienes debían ayudarlo.",
+  "examples": [
+   "Sus socios lo dejaron en la estacada.",
+   "No me dejes en la estacada con este informe."
+  ],
+  "quiz": {
+   "question": "¿Quién se quedaba en la estacada?",
+   "choices": [
+    "El vencedor",
+    "El vencido",
+    "El juez"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-tiro-por-la-culata",
+  "expression": "Salir el tiro por la culata",
+  "meaning": "Obtener el resultado contrario al que se buscaba.",
+  "level": 1,
+  "theme": "war",
+  "era": "siglo XVII",
+  "hook": "¿Qué pasa cuando un arma dispara hacia atrás?",
+  "story": [
+   {
+    "title": "Las armas de avancarga",
+    "text": "Los mosquetes y arcabuces antiguos se cargaban por la boca. Si el cañón estaba sucio o la carga era excesiva, la explosión podía salir hacia atrás."
+   },
+   {
+    "title": "La culata",
+    "text": "La culata es la parte trasera del arma, la que se apoya en el hombro. Un tiro que sale por la culata hiere al propio tirador."
+   },
+   {
+    "title": "El plan que falla",
+    "text": "La imagen sirve para cualquier maniobra que se vuelve contra quien la hizo."
+   }
+  ],
+  "today": "Se usa cuando una estrategia perjudica a su autor.",
+  "examples": [
+   "Quiso engañarlos y le salió el tiro por la culata.",
+   "Ojo, que te puede salir el tiro por la culata."
+  ],
+  "quiz": {
+   "question": "¿Qué es la culata de un arma?",
+   "choices": [
+    "El cañón",
+    "La parte trasera",
+    "La bala"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-al-pie-del-canon",
+  "expression": "Estar al pie del cañón",
+  "meaning": "Permanecer en el puesto, trabajando sin descanso.",
+  "level": 1,
+  "theme": "war",
+  "era": "siglo XIX",
+  "hook": "¿Quién no se apartaba de su cañón?",
+  "story": [
+   {
+    "title": "Los artilleros",
+    "text": "En las batallas, los artilleros debían quedarse junto a su pieza aunque llovieran las balas. Abandonar el cañón era una deshonra."
+   },
+   {
+    "title": "Agustina de Aragón",
+    "text": "Durante el sitio de Zaragoza, en 1808, Agustina de Aragón disparó un cañón abandonado contra las tropas francesas. Se convirtió en el símbolo de quien no deja su puesto."
+   },
+   {
+    "title": "Fidelidad al trabajo",
+    "text": "Hoy está al pie del cañón quien sigue trabajando cuando otros descansan."
+   }
+  ],
+  "today": "Se usa para alguien constante y dedicado.",
+  "examples": [
+   "A sus ochenta años sigue al pie del cañón en la tienda.",
+   "Toda la noche estuvimos al pie del cañón."
+  ],
+  "quiz": {
+   "question": "¿Quién disparó un cañón en el sitio de Zaragoza?",
+   "choices": [
+    "Mariana Pineda",
+    "Agustina de Aragón",
+    "Isabel la Católica"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-irse-a-pique",
+  "expression": "Irse a pique",
+  "meaning": "Hundirse, fracasar por completo.",
+  "level": 1,
+  "theme": "sea",
+  "era": "siglo XVI",
+  "hook": "¿Qué significa «a pique» para un marino?",
+  "story": [
+   {
+    "title": "En vertical",
+    "text": "En el lenguaje náutico, «a pique» significa en posición vertical. Un ancla a pique cuelga recta bajo el barco."
+   },
+   {
+    "title": "El naufragio",
+    "text": "Un barco que se va a pique se hunde de forma vertical, rápidamente, sin remedio."
+   },
+   {
+    "title": "Negocios hundidos",
+    "text": "La expresión pasó a todo lo que fracasa: empresas, proyectos, relaciones."
+   }
+  ],
+  "today": "Se usa para un negocio o un plan que se hunde.",
+  "examples": [
+   "La empresa se fue a pique en dos años.",
+   "Con esa decisión, el proyecto se va a pique."
+  ],
+  "quiz": {
+   "question": "¿Qué significa «a pique» en náutica?",
+   "choices": [
+    "En horizontal",
+    "En vertical",
+    "Al revés"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-viento-en-popa",
+  "expression": "Ir viento en popa",
+  "meaning": "Marchar muy bien, con éxito.",
+  "level": 1,
+  "theme": "sea",
+  "era": "siglo XVI",
+  "hook": "¿Por dónde sopla el mejor viento para un velero antiguo?",
+  "story": [
+   {
+    "title": "Popa y proa",
+    "text": "La popa es la parte trasera de un barco; la proa, la delantera."
+   },
+   {
+    "title": "El viento ideal",
+    "text": "Para los barcos de velas cuadradas, el viento que sopla por la popa empuja en la dirección de la marcha. Es el más favorable."
+   },
+   {
+    "title": "El éxito",
+    "text": "Ir viento en popa es avanzar sin esfuerzo, empujado por las circunstancias."
+   }
+  ],
+  "today": "Se usa para un proyecto, un negocio o una relación que funcionan bien.",
+  "examples": [
+   "El negocio va viento en popa.",
+   "Desde que se mudaron, todo les va viento en popa."
+  ],
+  "quiz": {
+   "question": "¿Qué es la popa?",
+   "choices": [
+    "La parte delantera",
+    "La parte trasera",
+    "El mástil"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-hacer-aguas",
+  "expression": "Hacer aguas",
+  "meaning": "Fallar, empezar a hundirse un plan o una institución.",
+  "level": 2,
+  "theme": "sea",
+  "era": "siglo XVIII",
+  "hook": "¿Qué le pasa a un barco que «hace agua»?",
+  "story": [
+   {
+    "title": "Una vía de agua",
+    "text": "Un barco hace agua cuando el casco tiene una grieta y el mar entra en él. Los marinos deben achicar sin parar."
+   },
+   {
+    "title": "El peligro",
+    "text": "Si el agua entra más rápido de lo que se saca, el barco termina hundiéndose."
+   },
+   {
+    "title": "En sentido figurado",
+    "text": "Hoy hace aguas un gobierno, un argumento o una empresa: algo que empieza a fallar por dentro."
+   }
+  ],
+  "today": "Se usa para un sistema o un plan que muestra fallos graves.",
+  "examples": [
+   "El sistema de reservas hace aguas por todas partes.",
+   "Su coartada hacía aguas."
+  ],
+  "quiz": {
+   "question": "¿Qué significa que un barco hace agua?",
+   "choices": [
+    "Que lleva agua potable",
+    "Que le entra agua por una grieta",
+    "Que navega rápido"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-llevar-el-agua-a-su-molino",
+  "expression": "Llevar el agua a su molino",
+  "meaning": "Aprovechar las cosas en beneficio propio.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Edad Media",
+  "hook": "¿Por qué se peleaban los molineros por el agua?",
+  "story": [
+   {
+    "title": "Los molinos de agua",
+    "text": "Los molinos harineros funcionaban con la corriente de un río o de una acequia. Sin agua, la rueda no giraba."
+   },
+   {
+    "title": "Turnos y trampas",
+    "text": "El agua de riego se repartía por turnos entre campos y molinos. Desviarla hacia el propio molino era una tentación constante y una fuente de pleitos."
+   },
+   {
+    "title": "Arrimar el ascua",
+    "text": "La expresión describe a quien orienta cualquier conversación o situación hacia su interés."
+   }
+  ],
+  "today": "Se usa para alguien que siempre saca provecho para sí.",
+  "examples": [
+   "En cada reunión lleva el agua a su molino.",
+   "Ese político siempre lleva el agua a su molino."
+  ],
+  "quiz": {
+   "question": "¿Qué movía la rueda de un molino harinero?",
+   "choices": [
+    "El viento siempre",
+    "La corriente de agua",
+    "Los caballos"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-tres-pies-al-gato",
+  "expression": "Buscarle tres pies al gato",
+  "meaning": "Complicar las cosas sin necesidad, buscar problemas donde no los hay.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Siglo de Oro",
+  "hook": "¿Por qué tres pies si el gato tiene cuatro?",
+  "story": [
+   {
+    "title": "Cinco pies",
+    "text": "Los repertorios de refranes del Siglo de Oro registran la forma «buscar cinco pies al gato»: buscar un quinto pie a un animal que tiene cuatro es buscar lo imposible."
+   },
+   {
+    "title": "La confusión",
+    "text": "Con el tiempo se impuso «tres pies». Quizá se contó la cola como un pie, quizá simplemente se olvidó el sentido original."
+   },
+   {
+    "title": "Complicarse la vida",
+    "text": "Hoy significa empeñarse en ver dificultades o segundas intenciones donde no las hay."
+   }
+  ],
+  "today": "Se usa para alguien que complica algo sencillo.",
+  "examples": [
+   "No le busques tres pies al gato: es una invitación, nada más.",
+   "Siempre le busca tres pies al gato a todo."
+  ],
+  "quiz": {
+   "question": "¿Cuál era la forma antigua de la expresión?",
+   "choices": [
+    "Cinco pies al gato",
+    "Dos pies al gato",
+    "Siete pies al gato"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-oveja-negra",
+  "expression": "Ser la oveja negra",
+  "meaning": "Ser el miembro de una familia o grupo que se aparta de lo esperado.",
+  "level": 1,
+  "theme": "farm",
+  "era": "siglo XVIII",
+  "hook": "¿Por qué una oveja negra valía menos?",
+  "story": [
+   {
+    "title": "La lana blanca",
+    "text": "La lana blanca se puede teñir de cualquier color. La negra no admite tinte, y por eso valía menos en el mercado."
+   },
+   {
+    "title": "La excepción",
+    "text": "En un rebaño blanco, la oveja negra destaca a simple vista. Los pastores la veían como un defecto."
+   },
+   {
+    "title": "La familia",
+    "text": "La imagen pasó a las personas: la oveja negra es quien rompe la norma familiar."
+   }
+  ],
+  "today": "Se usa, a veces con cariño, para el rebelde de la familia.",
+  "examples": [
+   "Soy la oveja negra: el único que no es médico.",
+   "Toda familia tiene su oveja negra."
+  ],
+  "quiz": {
+   "question": "¿Por qué la lana negra valía menos?",
+   "choices": [
+    "Porque no se podía teñir",
+    "Porque era más corta",
+    "Porque olía mal"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-cria-cuervos",
+  "expression": "Cría cuervos y te sacarán los ojos",
+  "meaning": "Quien hace favores a un ingrato acaba recibiendo daño de él.",
+  "level": 2,
+  "theme": "farm",
+  "era": "siglo XV (leyenda)",
+  "hook": "¿Qué tiene que ver un cuervo con la ingratitud?",
+  "story": [
+   {
+    "title": "El ave carroñera",
+    "text": "El cuervo se alimenta de carroña y, según las creencias antiguas, ataca primero los ojos. Era un ave de mal agüero."
+   },
+   {
+    "title": "Una leyenda",
+    "text": "Se cuenta que don Álvaro de Luna, valido del rey Juan II de Castilla, encontró a un mendigo ciego que había criado un cuervo y había perdido los ojos por su culpa. La anécdota es tardía y no está documentada."
+   },
+   {
+    "title": "La moraleja",
+    "text": "El refrán advierte contra la ingratitud: quien educa o ayuda a alguien puede acabar traicionado por él."
+   }
+  ],
+  "today": "Se usa cuando un protegido traiciona a su protector.",
+  "examples": [
+   "Lo formó durante años y ahora le roba los clientes: cría cuervos…",
+   "Cría cuervos y te sacarán los ojos."
+  ],
+  "quiz": {
+   "question": "¿Qué dice el refrán que harán los cuervos?",
+   "choices": [
+    "Robar el pan",
+    "Sacar los ojos",
+    "Cantar de noche"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-dar-las-uvas",
+  "expression": "Darle a uno las uvas",
+  "meaning": "Hacerse muy tarde, tardar muchísimo.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1909",
+  "hook": "¿Por qué se comen uvas a medianoche en España?",
+  "story": [
+   {
+    "title": "Doce campanadas",
+    "text": "En España se comen doce uvas con las doce campanadas de la medianoche del 31 de diciembre, una por campanada, para tener suerte."
+   },
+   {
+    "title": "Una cosecha sobrante",
+    "text": "La costumbre se popularizó en 1909, cuando los viticultores de Alicante tuvieron una cosecha abundante y promovieron la idea. Ya había antecedentes en Madrid en los años 1880."
+   },
+   {
+    "title": "Hasta Nochevieja",
+    "text": "Si algo dura tanto que «nos van a dar las uvas», es que va a llegar el fin de año sin que termine."
+   }
+  ],
+  "today": "Se usa para quejarse de la lentitud de algo o de alguien.",
+  "examples": [
+   "Date prisa, que nos van a dar las uvas.",
+   "Con esta cola nos dan las uvas."
+  ],
+  "quiz": {
+   "question": "¿Cuántas uvas se comen en Nochevieja?",
+   "choices": [
+    "Siete",
+    "Doce",
+    "Veinte"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-manos-en-la-masa",
+  "expression": "Pillar con las manos en la masa",
+  "meaning": "Sorprender a alguien en el momento de hacer algo indebido.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "siglo XVI",
+  "hook": "¿Quién tiene las manos en la masa?",
+  "story": [
+   {
+    "title": "En la panadería",
+    "text": "Quien amasa pan tiene las manos metidas en la masa. No puede esconderlas ni negar lo que está haciendo."
+   },
+   {
+    "title": "Sin excusa",
+    "text": "Pillar a alguien así es sorprenderlo en plena faena, sin tiempo para disimular."
+   },
+   {
+    "title": "El delito",
+    "text": "La expresión se aplicó pronto a robos y fechorías: sorprender al culpable en el acto."
+   }
+  ],
+  "today": "Se usa para alguien sorprendido en pleno acto, sobre todo si es reprobable.",
+  "examples": [
+   "La policía los pilló con las manos en la masa.",
+   "Te he pillado con las manos en la masa: ¡te estabas comiendo la tarta!"
+  ],
+  "quiz": {
+   "question": "¿De qué oficio viene la imagen?",
+   "choices": [
+    "Del panadero",
+    "Del herrero",
+    "Del sastre"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "es-contigo-pan-y-cebolla",
+  "expression": "Contigo, pan y cebolla",
+  "meaning": "Con la persona amada, uno se conforma con lo más humilde.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "siglo XIX",
+  "hook": "¿Qué comida es la más pobre de todas?",
+  "story": [
+   {
+    "title": "La comida del pobre",
+    "text": "Durante siglos, pan y cebolla fueron el alimento de los más pobres en España: baratos, saciantes y fáciles de conservar."
+   },
+   {
+    "title": "La declaración",
+    "text": "Decir «contigo, pan y cebolla» es prometer que el amor basta, aunque falte todo lo demás."
+   },
+   {
+    "title": "Un uso irónico",
+    "text": "La expresión se usa a menudo con ironía, para recordar que el amor romántico no paga el alquiler. Manuel Eduardo de Gorostiza tituló así una comedia en 1833."
+   }
+  ],
+  "today": "Se usa para el amor que desprecia la riqueza, en serio o en broma.",
+  "examples": [
+   "No tenemos ni un duro, pero contigo, pan y cebolla.",
+   "Eso de contigo pan y cebolla dura hasta fin de mes."
+  ],
+  "quiz": {
+   "question": "¿Qué representaban el pan y la cebolla?",
+   "choices": [
+    "Un banquete",
+    "La comida de los pobres",
+    "Un postre"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-peras-al-olmo",
+  "expression": "Pedir peras al olmo",
+  "meaning": "Esperar de alguien lo que no puede dar.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "siglo XVI",
+  "hook": "¿Da peras un olmo?",
+  "story": [
+   {
+    "title": "Un árbol sin fruto",
+    "text": "El olmo es un árbol de sombra, muy común en las plazas y caminos de España. No da frutos comestibles."
+   },
+   {
+    "title": "Lo imposible",
+    "text": "Pedirle peras es esperar de algo lo que su naturaleza no permite. La expresión ya circula en el siglo XVI."
+   },
+   {
+    "title": "Las personas",
+    "text": "Se aplica sobre todo a las personas: no se puede exigir generosidad al avaro ni puntualidad al despistado."
+   }
+  ],
+  "today": "Se usa para expectativas imposibles.",
+  "examples": [
+   "Pedirle que llegue a tiempo es pedir peras al olmo.",
+   "No le pidas peras al olmo."
+  ],
+  "quiz": {
+   "question": "¿Qué da el olmo?",
+   "choices": [
+    "Peras",
+    "Sombra, pero no frutos comestibles",
+    "Manzanas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-cero-a-la-izquierda",
+  "expression": "Ser un cero a la izquierda",
+  "meaning": "No valer nada, no ser tenido en cuenta.",
+  "level": 1,
+  "theme": "trade",
+  "era": "siglo XVII",
+  "hook": "¿Por qué el cero a la izquierda no vale nada?",
+  "story": [
+   {
+    "title": "Los números arábigos",
+    "text": "Con la numeración de origen indio y árabe, el valor de una cifra depende de su posición. Un cero a la derecha multiplica por diez."
+   },
+   {
+    "title": "El cero inútil",
+    "text": "Un cero a la izquierda, en cambio, no cambia nada: 07 vale lo mismo que 7."
+   },
+   {
+    "title": "La persona",
+    "text": "Ser un cero a la izquierda es no pintar nada: estar presente sin contar para nada."
+   }
+  ],
+  "today": "Se usa para quien no tiene influencia ni se le hace caso.",
+  "examples": [
+   "En esa empresa me sentía un cero a la izquierda.",
+   "Para el jefe, sus opiniones son un cero a la izquierda."
+  ],
+  "quiz": {
+   "question": "¿Qué hace un cero a la derecha de una cifra?",
+   "choices": [
+    "No cambia nada",
+    "La multiplica por diez",
+    "La divide"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-el-oro-y-el-moro",
+  "expression": "Prometer el oro y el moro",
+  "meaning": "Prometer cosas exageradas e imposibles.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1410 (tradición)",
+  "hook": "¿Qué tiene que ver un moro con el oro?",
+  "story": [
+   {
+    "title": "La toma de Antequera",
+    "text": "Una explicación tradicional sitúa el origen en 1410, cuando el infante Fernando conquistó Antequera y se tomaron prisioneros musulmanes por los que se pedían rescates."
+   },
+   {
+    "title": "El rescate",
+    "text": "Se cuenta que un caballero cristiano, tras cobrar el rescate de un noble cautivo, pretendió quedarse también con el prisionero. Quería el oro y el moro."
+   },
+   {
+    "title": "La promesa excesiva",
+    "text": "Sea cierta o no la historia, la rima hizo fortuna. Hoy promete el oro y el moro quien ofrece mucho más de lo que puede dar."
+   }
+  ],
+  "today": "Se usa para promesas exageradas, sobre todo políticas o comerciales.",
+  "examples": [
+   "En campaña prometen el oro y el moro.",
+   "Le prometió el oro y el moro y luego desapareció."
+  ],
+  "quiz": {
+   "question": "¿Qué ciudad se menciona en la explicación tradicional?",
+   "choices": [
+    "Granada",
+    "Antequera",
+    "Toledo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-ojo-de-la-cara",
+  "expression": "Costar un ojo de la cara",
+  "meaning": "Ser muy caro.",
+  "level": 1,
+  "theme": "trade",
+  "era": "siglo XVI (leyenda)",
+  "hook": "¿Quién perdió un ojo conquistando América?",
+  "story": [
+   {
+    "title": "Diego de Almagro",
+    "text": "Diego de Almagro, compañero de Pizarro en la conquista del Perú, perdió un ojo en un combate con indígenas hacia 1524."
+   },
+   {
+    "title": "La frase del conquistador",
+    "text": "Según una explicación popular, Almagro habría dicho ante el rey que defender sus intereses le había costado un ojo de la cara. No hay prueba de ello."
+   },
+   {
+    "title": "Lo más valioso",
+    "text": "Más allá de la anécdota, la imagen es clara: los ojos son lo más precioso del cuerpo, y pagar con uno es pagar demasiado."
+   }
+  ],
+  "today": "Se usa para cualquier cosa de precio excesivo.",
+  "examples": [
+   "El piso nos costó un ojo de la cara.",
+   "Esas entradas cuestan un ojo de la cara."
+  ],
+  "quiz": {
+   "question": "¿Qué conquistador se asocia a la expresión?",
+   "choices": [
+    "Hernán Cortés",
+    "Diego de Almagro",
+    "Pedro de Valdivia"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-toca-teja",
+  "expression": "Pagar a toca teja",
+  "meaning": "Pagar al contado, en el momento.",
+  "level": 3,
+  "theme": "trade",
+  "era": "siglo XVII",
+  "hook": "¿Qué teja hay que tocar para pagar?",
+  "story": [
+   {
+    "title": "Una expresión oscura",
+    "text": "El origen de esta expresión es incierto. Se han propuesto varias explicaciones."
+   },
+   {
+    "title": "La moneda",
+    "text": "Una hipótesis relaciona «teja» con una moneda de oro, la onza, por su forma o su color. Pagar a toca teja sería poner el oro en la mano."
+   },
+   {
+    "title": "Al contado",
+    "text": "Otra la vincula al gesto de golpear con la moneda sobre el mostrador. En cualquier caso, significa pagar en el acto, sin fiar."
+   }
+  ],
+  "today": "Se usa para pagos inmediatos y en efectivo.",
+  "examples": [
+   "Pagó el coche a toca teja.",
+   "Aquí se paga a toca teja, no se fía."
+  ],
+  "quiz": {
+   "question": "¿Qué se sabe del origen?",
+   "choices": [
+    "Es seguro",
+    "Es incierto",
+    "Es del siglo XX"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-tener-tablas",
+  "expression": "Tener tablas",
+  "meaning": "Tener experiencia y soltura, sobre todo ante el público.",
+  "level": 2,
+  "theme": "stage",
+  "era": "siglo XIX",
+  "hook": "¿Qué tablas tiene un buen actor?",
+  "story": [
+   {
+    "title": "Las tablas del escenario",
+    "text": "El escenario de los teatros antiguos estaba hecho de tablas de madera. «Pisar las tablas» es salir a escena."
+   },
+   {
+    "title": "Años de escena",
+    "text": "Un actor que tiene tablas ha pasado muchos años en ellas: sabe moverse, improvisar, dominar al público."
+   },
+   {
+    "title": "Fuera del teatro",
+    "text": "La expresión se aplica hoy a profesores, políticos, conferenciantes: a cualquiera que sabe desenvolverse en público."
+   }
+  ],
+  "today": "Se usa para personas con experiencia y aplomo.",
+  "examples": [
+   "Se nota que tiene tablas: no se puso nerviosa ni un segundo.",
+   "Le falta tablas para hablar ante tanta gente."
+  ],
+  "quiz": {
+   "question": "¿De qué estaba hecho el escenario?",
+   "choices": [
+    "De piedra",
+    "De tablas de madera",
+    "De arena"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-do-de-pecho",
+  "expression": "Dar el do de pecho",
+  "meaning": "Hacer el máximo esfuerzo, dar lo mejor de uno mismo.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1837",
+  "hook": "¿Qué nota hizo enloquecer al público de París?",
+  "story": [
+   {
+    "title": "El do agudo",
+    "text": "El do agudo es una de las notas más difíciles para un tenor. Hasta el siglo XIX, se cantaba en falsete, con voz de cabeza."
+   },
+   {
+    "title": "Gilbert Duprez",
+    "text": "En 1837, en la Ópera de París, el tenor francés Gilbert Duprez cantó ese do con voz de pecho, plena y potente, en *Guillermo Tell* de Rossini. El público enloqueció; a Rossini no le gustó."
+   },
+   {
+    "title": "El esfuerzo máximo",
+    "text": "Desde entonces, dar el do de pecho es superarse en el momento decisivo."
+   }
+  ],
+  "today": "Se usa para un esfuerzo extraordinario.",
+  "examples": [
+   "En la final, el equipo dio el do de pecho.",
+   "Hoy tienes que dar el do de pecho en la entrevista."
+  ],
+  "quiz": {
+   "question": "¿Qué tenor se asocia al do de pecho?",
+   "choices": [
+    "Enrico Caruso",
+    "Gilbert Duprez",
+    "Plácido Domingo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-irsele-el-santo-al-cielo",
+  "expression": "Írsele a uno el santo al cielo",
+  "meaning": "Olvidar de repente lo que se iba a decir o hacer.",
+  "level": 1,
+  "theme": "church",
+  "era": "siglo XVII",
+  "hook": "¿Qué santo se escapa al cielo?",
+  "story": [
+   {
+    "title": "El predicador",
+    "text": "En las fiestas patronales, un predicador pronunciaba el sermón dedicado al santo del día, contando su vida y sus milagros."
+   },
+   {
+    "title": "El olvido",
+    "text": "A veces el predicador perdía el hilo y olvidaba lo que iba a decir: se le iba el santo, como si el protagonista del sermón se le escapara al cielo."
+   },
+   {
+    "title": "El despiste",
+    "text": "La expresión describe hoy cualquier olvido repentino."
+   }
+  ],
+  "today": "Se usa para un despiste momentáneo.",
+  "examples": [
+   "Perdona, se me ha ido el santo al cielo, ¿qué decía?",
+   "Se le fue el santo al cielo y no apagó el horno."
+  ],
+  "quiz": {
+   "question": "¿Quién perdía el hilo en el origen de la expresión?",
+   "choices": [
+    "Un juez",
+    "Un predicador",
+    "Un actor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-besar-el-santo",
+  "expression": "Llegar y besar el santo",
+  "meaning": "Conseguir algo a la primera, sin esperar.",
+  "level": 2,
+  "theme": "church",
+  "era": "siglo XVII",
+  "hook": "¿Por qué había que hacer cola para besar el santo?",
+  "story": [
+   {
+    "title": "Las reliquias",
+    "text": "En las fiestas religiosas, los fieles hacían largas colas para besar una imagen o una reliquia del santo."
+   },
+   {
+    "title": "La suerte",
+    "text": "Llegar y besarlo enseguida, sin esperar, era un golpe de suerte poco común."
+   },
+   {
+    "title": "El éxito inmediato",
+    "text": "La expresión se aplica hoy a cualquier logro obtenido al primer intento."
+   }
+  ],
+  "today": "Se usa para un éxito inmediato y sin esfuerzo.",
+  "examples": [
+   "Se presentó al examen y aprobó: llegar y besar el santo.",
+   "Esto no es llegar y besar el santo, hay que trabajar."
+  ],
+  "quiz": {
+   "question": "¿Qué hacían los fieles en las fiestas?",
+   "choices": [
+    "Bailar",
+    "Hacer cola para besar una imagen",
+    "Encender hogueras"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-a-dios-rogando",
+  "expression": "A Dios rogando y con el mazo dando",
+  "meaning": "Hay que pedir ayuda, pero también trabajar por lo que se quiere.",
+  "level": 1,
+  "theme": "church",
+  "era": "siglo XVI",
+  "hook": "¿Qué hace el mazo mientras se reza?",
+  "story": [
+   {
+    "title": "El trabajo manual",
+    "text": "El mazo es un martillo grande de madera, herramienta de canteros, carpinteros y campesinos."
+   },
+   {
+    "title": "Rezar y trabajar",
+    "text": "El refrán pide no esperarlo todo del cielo: mientras se ruega a Dios, hay que seguir golpeando con el mazo."
+   },
+   {
+    "title": "Un refrán antiguo",
+    "text": "El refrán figura en las colecciones de refranes del Siglo de Oro. Recuerda el viejo lema monástico «ora et labora», reza y trabaja."
+   }
+  ],
+  "today": "Se usa para recordar que la fe o la esperanza no sustituyen al esfuerzo.",
+  "examples": [
+   "Pon una vela al santo, pero estudia: a Dios rogando y con el mazo dando.",
+   "A Dios rogando y con el mazo dando, terminó la casa."
+  ],
+  "quiz": {
+   "question": "¿Qué es un mazo?",
+   "choices": [
+    "Un libro de oraciones",
+    "Un martillo grande de madera",
+    "Una vela"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-armar-un-belen",
+  "expression": "Armar un belén",
+  "meaning": "Provocar un lío, un alboroto.",
+  "level": 1,
+  "theme": "church",
+  "era": "siglo XVIII",
+  "hook": "¿Por qué un belén es sinónimo de lío?",
+  "story": [
+   {
+    "title": "Los belenes",
+    "text": "El belén es la representación del nacimiento de Jesús con figuras. En España se popularizó en el siglo XVIII, influido por los belenes napolitanos que trajo el rey Carlos III."
+   },
+   {
+    "title": "Mil figuras",
+    "text": "Los belenes se llenan de personajes: pastores, lavanderas, reyes, animales, mercaderes. Todo un mundo en miniatura, muy concurrido."
+   },
+   {
+    "title": "El desorden",
+    "text": "De esa abundancia y agitación salió el sentido figurado: un belén es una confusión, un barullo."
+   }
+  ],
+  "today": "Se usa para un alboroto o una situación muy enredada.",
+  "examples": [
+   "Se armó un belén en la reunión de vecinos.",
+   "¡Menudo belén has montado con los papeles!"
+  ],
+  "quiz": {
+   "question": "¿Qué rey trajo la moda de los belenes napolitanos?",
+   "choices": [
+    "Felipe II",
+    "Carlos III",
+    "Alfonso XIII"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "es-matusalen",
+  "expression": "Ser más viejo que Matusalén",
+  "meaning": "Ser muy viejo.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antigüedad",
+  "hook": "¿Cuántos años vivió Matusalén?",
+  "story": [
+   {
+    "title": "El Génesis",
+    "text": "En el libro del Génesis aparece una lista de patriarcas anteriores al Diluvio, con edades extraordinarias."
+   },
+   {
+    "title": "El récord",
+    "text": "Matusalén, abuelo de Noé, es el más longevo de todos: según el texto, murió a los 969 años."
+   },
+   {
+    "title": "La vejez proverbial",
+    "text": "Su nombre se convirtió en sinónimo de edad extrema en muchas lenguas."
+   }
+  ],
+  "today": "Se usa, en broma, para personas u objetos muy viejos.",
+  "examples": [
+   "Ese ordenador es más viejo que Matusalén.",
+   "Mi abuelo se siente más viejo que Matusalén."
+  ],
+  "quiz": {
+   "question": "¿A qué edad murió Matusalén según el Génesis?",
+   "choices": [
+    "120 años",
+    "969 años",
+    "500 años"
+   ],
+   "answer": 1
+  }
  }
 ]
