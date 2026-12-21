@@ -171,10 +171,14 @@ struct MainTabView: View {
             if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.dropFirst().first {
                 LessonView(lesson: lesson, openAll: true)
             }
+        case "trialthanks": TrialFlow(onFinish: {}, start: .thanks)
         case "trialgift": TrialFlow(onFinish: {}, start: .gift)
-        case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
-        case "trialtimeline": TrialFlow(onFinish: {}, start: .timeline)
-        case "trialpaywall", "trialexit": TrialFlow(onFinish: {}, start: .paywall)
+        case "trialpaywall", "trialexit", "trialwait": TrialFlow(onFinish: {}, start: .paywall)
+        case "expressiondemo":
+            ZStack {
+                Color.cream.ignoresSafeArea()
+                ExpressionDemoPage(next: {})
+            }
         default: EmptyView()
         }
     }

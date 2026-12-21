@@ -34,6 +34,8 @@ enum OnboardingStep {
     case ranking
     case lessonIntro
     case lessonDemo
+    /// A quick lesson on an expression of the language, after the one on a word.
+    case expressionDemo
     /// Made by language lovers, for language lovers, with the rating prompt.
     case madeBy
     /// Bovary introduces herself, by the member's name.
@@ -63,8 +65,8 @@ enum OnboardingStep {
     case benefits
     /// In two pages: the conviction first, then the name and the promise.
     case manifesto(part: Int)
-    /// The end: the gift of the free trial, the reminder promised, how the
-    /// trial goes, then the offer (TrialFlow).
+    /// The end: thanks and what Bovary teaches, the gift of the free trial,
+    /// then the offer, and the lower price on the way out (TrialFlow).
     case trial
     case splash
     case loading
@@ -132,6 +134,7 @@ enum OnboardingStep {
         case .ranking: return "test_ranking"
         case .lessonIntro: return "lesson_intro"
         case .lessonDemo: return "lesson_demo"
+        case .expressionDemo: return "expression_demo"
         case .madeBy: return "made_by"
         case .hello: return "hello"
         case .learnWords: return "learn_words"
@@ -212,6 +215,11 @@ enum OnboardingStep {
         .ranking,
         .lessonIntro,
         .lessonDemo,
+        .talk(key: "expressions",
+              lines: ["I also teach you the meaning of the expressions of your language.",
+                      "Ones you've surely heard, without always knowing where they come from."],
+              cta: "Show me", pose: "explore"),
+        .expressionDemo,
         .talk(key: "program",
               lines: ["That's how you'll learn from now on.", "Before we finish, let's build your program."],
               cta: "Build my program", pose: "cheer"),
@@ -394,7 +402,15 @@ struct OnboardingView: View {
 
     /// No page is skipped any more: the trial pages decide for themselves
     /// what can be promised (TrialFlow).
-    private func skipped(_ step: OnboardingStep) -> Bool { false }
+    /// Pages with nothing to show in this language: the expression demo, and
+    /// Bovary's line announcing it, when no expression is bundled.
+    private func skipped(_ step: OnboardingStep) -> Bool {
+        switch step {
+        case .expressionDemo: return DemoExpression.current == nil
+        case let .talk(key, _, _, _) where key == "expressions": return DemoExpression.current == nil
+        default: return false
+        }
+    }
 
     private func advance() {
         // Counted from the moment the page really changes.
@@ -596,6 +612,8 @@ struct OnboardingView: View {
             LessonIntroPage(next: next)
         case .lessonDemo:
             LessonDemoPage(next: next)
+        case .expressionDemo:
+            ExpressionDemoPage(next: next)
         case .madeBy:
             MadeByPage(next: next)
         case .hello:

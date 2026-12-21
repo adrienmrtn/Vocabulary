@@ -1768,6 +1768,273 @@ struct LessonDemoPage: View {
     }
 }
 
+// MARK: - An expression to try
+
+/// The expression the onboarding tells, from "demoexpression_<code>.json":
+/// one object, in the member's language, English when there is none.
+struct DemoExpression: Decodable {
+    let expression: String
+    let meaning: String
+    let origin: String?
+    let story: String?
+    let example: String?
+    let tip: String?
+
+    private static var cache: (language: String, value: DemoExpression?)?
+
+    static var current: DemoExpression? {
+        let language = Translations.language.rawValue
+        if let cache, cache.language == language { return cache.value }
+        let value = load(language) ?? load("en")
+        cache = (language, value)
+        return value
+    }
+
+    private static func load(_ code: String) -> DemoExpression? {
+        guard let url = Bundle.main.url(forResource: "demoexpression_\(code)", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let value = try? JSONDecoder().decode(DemoExpression.self, from: data),
+              !value.expression.isEmpty, !value.meaning.isEmpty else { return nil }
+        return value
+    }
+
+    /// The expression between the quotation marks of the member's language.
+    var quoted: String {
+        let locale = Translations.locale
+        let open = locale.quotationBeginDelimiter ?? "\u{201C}"
+        let close = locale.quotationEndDelimiter ?? "\u{201D}"
+        // French sets its guillemets apart with a no-break space.
+        if open == "\u{00AB}" { return "\u{00AB}\u{00A0}\(expression)\u{00A0}\u{00BB}" }
+        return open + expression + close
+    }
+}
+
+/// A quick lesson on an expression, told like the lesson on a word: what it
+/// means, where it comes from, its story, how to use it, then a word of praise.
+/// Silent: no voice reads it.
+struct ExpressionDemoPage: View {
+    let next: () -> Void
+
+    @State private var stage = 0
+
+    private let expression = DemoExpression.current
+
+    private enum Stage { case meaning, origin, story, usage, praise }
+
+    private var order: [Stage] {
+        guard let expression else { return [] }
+        var result: [Stage] = [.meaning]
+        if expression.origin != nil { result.append(.origin) }
+        if expression.story != nil { result.append(.story) }
+        if expression.example != nil || expression.tip != nil { result.append(.usage) }
+        result.append(.praise)
+        return result
+    }
+
+    private var current: Stage { order.isEmpty ? .praise : order[min(stage, order.count - 1)] }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack(spacing: 6) {
+                ForEach(order.indices, id: \.self) { dot in
+                    Capsule()
+                        .fill(dot <= stage ? Color.brandBlue : Color.line)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 5)
+                }
+            }
+            .padding(.horizontal, OnboardingLayout.side)
+            .padding(.top, 6)
+            .animation(.easeOut(duration: 0.3), value: stage)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    if let expression {
+                        TagPill(text: tr("Your first expression"))
+                        switch current {
+                        case .meaning: meaningView(expression)
+                        case .origin: originView(expression)
+                        case .story: storyView(expression)
+                        case .usage: usageView(expression)
+                        case .praise: praise(expression)
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, 18)
+                .padding(.bottom, OnboardingLayout.gap)
+                .id(stage)
+                .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
+                                        removal: .opacity))
+            }
+            .scrollIndicators(.hidden)
+            .contentShape(Rectangle())
+            .onTapGesture(perform: advance)
+            OnboardingFooter(cta: footer, action: advance)
+        }
+        .task {
+            // Nothing to tell in this language: the page steps aside.
+            if expression == nil { next() }
+        }
+    }
+
+    private var footer: String {
+        guard stage < order.count - 1 else { return "Continue" }
+        switch order[stage + 1] {
+        case .origin: return "Where does it come from?"
+        case .story: return "And its story?"
+        case .usage: return "How do I use it?"
+        default: return "Got it"
+        }
+    }
+
+    /// The expression on its card, between quotation marks, then what it means.
+    private func meaningView(_ expression: DemoExpression) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            VStack(spacing: 10) {
+                Image("obj_bubble")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 46, height: 46)
+                    .accessibilityHidden(true)
+                Text(expression.quoted)
+                    .font(.slab(30))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .minimumScaleFactor(0.6)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(.vertical, 26)
+            .padding(.horizontal, 20)
+            .frame(maxWidth: .infinity)
+            .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color.white))
+            .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 2))
+            .shadow(color: Color.blueDark.opacity(0.12), radius: 14, y: 8)
+            .modifier(Pop(delay: 0.05))
+            card(tr("What it means"), icon: "obj_openbook", text: expression.meaning, tint: Color.blueTint)
+                .rise(0.25)
+        }
+    }
+
+    private func originView(_ expression: DemoExpression) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text(tr("Where it comes from"))
+                .font(.slab(26))
+                .rise(0.02)
+            card(nil, icon: "obj_quill", text: expression.origin ?? "", tint: Color.mist)
+                .rise(0.2)
+        }
+    }
+
+    private func storyView(_ expression: DemoExpression) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text(tr("The story behind it"))
+                .font(.slab(26))
+                .rise(0.02)
+            Image("obj_lorgnette")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 110)
+                .frame(maxWidth: .infinity)
+                .accessibilityHidden(true)
+                .rise(0.1)
+            Text(LessonText.styled(expression.story ?? "", size: 19))
+                .lineSpacing(6)
+                .fixedSize(horizontal: false, vertical: true)
+                .rise(0.25)
+        }
+    }
+
+    /// The expression in a sentence, then a tip on how to use it.
+    private func usageView(_ expression: DemoExpression) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text(tr("How to use it"))
+                .font(.slab(26))
+                .rise(0.02)
+            if let example = expression.example {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(tr("In a sentence").uppercased(with: Translations.locale))
+                        .font(.system(size: 12, weight: .bold))
+                        .scriptTracking(1.2)
+                        .foregroundStyle(Color.brandBlue)
+                    Text(example)
+                        .font(.figtree(18).italic())
+                        .foregroundStyle(Color.ink)
+                        .lineSpacing(5)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.vertical, 6)
+                .padding(.leading, 14)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .overlay(alignment: .leading) {
+                    Capsule().fill(Color.brandBlue).frame(width: 4)
+                }
+                .rise(0.12)
+            }
+            if let tip = expression.tip {
+                card(tr("Good to know"), icon: "obj_idea", text: tip, tint: Color.mist)
+                    .rise(0.25)
+            }
+        }
+    }
+
+    private func praise(_ expression: DemoExpression) -> some View {
+        VStack(spacing: 14) {
+            Mascot(size: 130, pose: "cheer")
+                .frame(maxWidth: .infinity)
+            Text(tr("One more expression in your pocket!"))
+                .font(.slab(28))
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity)
+                .fixedSize(horizontal: false, vertical: true)
+                .rise(0.1)
+            Text(tr("%@ is now yours. Every day, Bovary tells you where the expressions you use come from.",
+                    expression.quoted))
+                .font(.figtree(17))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .rise(0.2)
+        }
+        .onAppear { Haptics.success() }
+    }
+
+    private func card(_ title: String?, icon: String, text: String, tint: Color) -> some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(icon)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 34, height: 34)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 6) {
+                if let title {
+                    Text(title.uppercased(with: Translations.locale))
+                        .font(.system(size: 12, weight: .bold))
+                        .scriptTracking(1.2)
+                        .foregroundStyle(Color.brandBlue)
+                }
+                Text(LessonText.styled(text, size: 18))
+                    .lineSpacing(5)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(tint))
+    }
+
+    private func advance() {
+        if stage >= order.count - 1 {
+            Analytics.track("onboarding_expression_demo_done", ["expression": expression?.expression ?? ""])
+            next()
+            return
+        }
+        Haptics.page()
+        withAnimation(.spring(response: 0.45, dampingFraction: 0.88)) { stage += 1 }
+    }
+}
+
 // MARK: - Made by language lovers
 
 /// "Bovary was made by language lovers, for language lovers": two rows of

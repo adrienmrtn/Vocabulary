@@ -101,12 +101,13 @@ jobs:
             NAME=profile_$L shoot -screenshotTab 4 -appLanguage $L
             NAME=expression_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen expression
           done
+          NAME=trialthanks_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialthanks
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
-          NAME=trialopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES
-          NAME=trialreminder_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialreminder
-          NAME=trialtimeline_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialtimeline
           NAME=trialpaywall_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialpaywall
+          NAME=trialwait_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialwait
           NAME=trialexit_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialexit
+          NAME=expressiondemo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo
+          NAME=expressiondemo_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen expressiondemo
           # The splash, caught while it shows, then the first onboarding page.
           xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
           xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage fr
@@ -118,7 +119,7 @@ jobs:
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
           done
           # Every onboarding page, in English, opened directly.
-          for i in $(seq 1 42); do
+          for i in $(seq 1 44); do
             xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
             xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage en -onboardingStep $i
             sleep 5
