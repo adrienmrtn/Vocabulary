@@ -13,6 +13,8 @@ enum GameMode: String, Identifiable {
     case review
     /// The exercises of Practice: one kind of question, ten times.
     case define, rightWord, oddOne, fillGap, sayBetter, wellUsed, trueOrFalse, wellSaid, pair
+    /// Famous quotations: who said it, the missing word, true or false.
+    case quotes
     /// Three minutes against the clock; the third slip ends it.
     case warmup
     /// The words missed lately, in games, levels and duels.
@@ -20,7 +22,19 @@ enum GameMode: String, Identifiable {
 
     /// The exercises, in the order of their grid.
     static let exercises: [GameMode] = [.define, .rightWord, .oddOne, .fillGap, .sayBetter,
-                                        .wellUsed, .trueOrFalse, .wellSaid, .pair]
+                                        .wellUsed, .trueOrFalse, .wellSaid, .quotes, .pair]
+
+    /// The exercises the language has the material for: the quotations need
+    /// enough of them, with enough different authors, and the expressions a few.
+    static var playableExercises: [GameMode] {
+        exercises.filter { mode in
+            switch mode {
+            case .quotes: return QuoteBank.playable
+            case .wellSaid: return ExpressionCatalog.all.count >= 4
+            default: return Catalog.all.count >= 4
+            }
+        }
+    }
 
     /// The slips a warm-up forgives before it ends.
     static let warmupSlips = 3
@@ -44,6 +58,7 @@ enum GameMode: String, Identifiable {
         case .trueOrFalse: return "True or false?"
         case .wellSaid: return "Well said?"
         case .pair: return "Pairs"
+        case .quotes: return "Quotations"
         case .warmup: return "Warm-up"
         case .missed: return "Your missed words"
         }
@@ -62,6 +77,7 @@ enum GameMode: String, Identifiable {
         case .define, .rightWord, .oddOne, .fillGap, .sayBetter: return "obj_openbook"
         case .wellUsed, .trueOrFalse, .pair: return "obj_idea"
         case .wellSaid: return "obj_bubble"
+        case .quotes: return "obj_quill"
         }
     }
 
@@ -94,8 +110,9 @@ enum GameMode: String, Identifiable {
         case .sayBetter: return "Swap a plain word for a finer one"
         case .wellUsed: return "Is the word in its right place?"
         case .trueOrFalse: return "Quick verdicts on meanings"
-        case .wellSaid: return "Quotations and expressions"
+        case .wellSaid: return "What expressions really mean"
         case .pair: return "Match each word to its meaning"
+        case .quotes: return "Who said it, and how does it go?"
         case .warmup: return "Three minutes. The third slip ends it."
         case .missed: return "The words that tripped you up, in games and duels"
         }
@@ -119,8 +136,9 @@ enum GameMode: String, Identifiable {
         case .sayBetter: return [.sayBetter]
         case .wellUsed: return [.wellUsed]
         case .trueOrFalse: return [.trueFalse, .trueFalse] + (quotes ? [.quoteTrue] : [])
-        case .wellSaid: return (quotes ? [.quoteAuthor, .quoteTrue, .quoteGap] : []) + [.idiom, .idiom]
+        case .wellSaid: return [.idiom]
         case .pair: return [.match]
+        case .quotes: return quotes ? [.quoteAuthor, .quoteGap, .quoteTrue] : [.riddle]
         }
     }
 
@@ -128,7 +146,7 @@ enum GameMode: String, Identifiable {
     var questionLimit: Int? {
         switch self {
         case .sprint, .shuffle, .review, .missed: return 10
-        case .define, .rightWord, .oddOne, .fillGap, .sayBetter, .wellUsed, .trueOrFalse, .wellSaid: return 10
+        case .define, .rightWord, .oddOne, .fillGap, .sayBetter, .wellUsed, .trueOrFalse, .wellSaid, .quotes: return 10
         case .pair: return 5
         case .daily: return DailyChallenge.questions
         case .rush, .perfection, .warmup: return nil

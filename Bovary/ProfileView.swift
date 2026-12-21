@@ -5,7 +5,6 @@ import UserNotifications
 struct ProfileView: View {
     @ObservedObject private var store = UserStore.shared
 
-    private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
         ("History", "iso_history"),
         ("Favorites", "iso_favorites"),
@@ -47,26 +46,23 @@ struct ProfileView: View {
                     ProfileHeaderCard()
                         .rise(0.02)
 
-                    // What you have won.
-                    MedalsGrid()
-                        .rise(0.05)
-
-                    // How it goes.
-                    SectionTitle(text: "Statistics")
-                        .rise(0.08)
-                    StatisticsSection()
-                        .rise(0.1)
+                    // What you have won, in one row; every medal one tap away.
+                    NavigationLink { MedalsScreen() } label: {
+                        MedalsStrip()
+                    }
+                    .buttonStyle(PressStyle())
+                    .rise(0.05)
 
                     // What you have read, and the words to test yourself on.
                     SectionTitle(text: "Your Vocabulary")
-                        .rise(0.12)
+                        .rise(0.08)
                     NavigationLink {
                         HistoryScreen(startInTest: true)
                     } label: {
                         TestMeBanner(count: store.state.history.count)
                     }
                     .buttonStyle(PressStyle())
-                    .rise(0.13)
+                    .rise(0.1)
 
                     // One card, a row for each list, with how many it holds.
                     VStack(spacing: 0) {
@@ -74,26 +70,8 @@ struct ProfileView: View {
                             NavigationLink {
                                 destination(for: item.element.title)
                             } label: {
-                                HStack(spacing: 12) {
-                                    FitImage(name: item.element.image)
-                                        .frame(width: 48, height: 48)
-                                    Text(tr(item.element.title))
-                                        .font(.figtree(16, .semibold))
-                                        .foregroundStyle(Color.ink)
-                                        .lineLimit(1)
-                                        .minimumScaleFactor(0.8)
-                                    Spacer(minLength: 8)
-                                    Text("\(count(for: item.element.title))")
-                                        .font(.figtree(17, .bold))
-                                        .foregroundStyle(Color.brandBlue)
-                                    Image(systemName: "chevron.forward")
-                                        .font(.system(size: 13, weight: .semibold))
-                                        .foregroundStyle(Color.muted)
-                                }
-                                .padding(.leading, 10)
-                                .padding(.trailing, 14)
-                                .frame(height: 64)
-                                .contentShape(Rectangle())
+                                ProfileRow(image: item.element.image, title: item.element.title,
+                                           value: "\(count(for: item.element.title))")
                             }
                             .buttonStyle(PressStyle())
                             if item.offset < shortcuts.count - 1 {
@@ -102,34 +80,26 @@ struct ProfileView: View {
                         }
                     }
                     .card()
-                    .rise(0.14)
+                    .rise(0.12)
 
-                    SectionTitle(text: "Customize the app")
-                        .rise(0.16)
-
-                    // Themes first, across the page; the four others in a square.
-                    NavigationLink { ThemesScreen() } label: {
-                        ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "iso_themes")
+                    // The figures and the app's look, each behind a single row.
+                    SectionTitle(text: "More")
+                        .rise(0.14)
+                    VStack(spacing: 0) {
+                        NavigationLink { StatisticsScreen() } label: {
+                            ProfileRow(image: "bonus_trophy", title: "Statistics",
+                                       detail: "XP, lessons, time spent and your week")
+                        }
+                        .buttonStyle(PressStyle())
+                        Rectangle().fill(Color.line).frame(height: 1)
+                        NavigationLink { CustomizeScreen() } label: {
+                            ProfileRow(image: "iso_themes", title: "Customize the app",
+                                       detail: "Themes, reminders, voices, widgets, icon")
+                        }
+                        .buttonStyle(PressStyle())
                     }
-                    .buttonStyle(PressStyle())
-                    .rise(0.17)
-
-                    LazyVGrid(columns: columns, spacing: 10) {
-                        NavigationLink { RemindersScreen() } label: {
-                            ProfileTile(title: "Reminders", image: "iso_reminders")
-                        }
-                        NavigationLink { VoiceScreen() } label: {
-                            ProfileTile(title: "Voices", image: "iso_voices")
-                        }
-                        NavigationLink { WidgetScreen() } label: {
-                            ProfileTile(title: "Home Screen widgets", image: "iso_widgets")
-                        }
-                        NavigationLink { IconScreen() } label: {
-                            ProfileTile(title: "App icon", image: "iso_appicon")
-                        }
-                    }
-                    .buttonStyle(PressStyle())
-                    .rise(0.18)
+                    .card()
+                    .rise(0.16)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
@@ -138,6 +108,159 @@ struct ProfileView: View {
             }
             .tabRoot()
         }
+    }
+}
+
+/// A row of Profile: a drawing, a title (and a line under it), what it holds, a chevron.
+struct ProfileRow: View {
+    let image: String
+    let title: String
+    var detail: String? = nil
+    var value: String? = nil
+
+    var body: some View {
+        HStack(spacing: 12) {
+            FitImage(name: image)
+                .frame(width: 48, height: 48)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(tr(title))
+                    .font(.figtree(16, .semibold))
+                    .foregroundStyle(Color.ink)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                if let detail {
+                    Text(tr(detail))
+                        .font(.figtree(13))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.8)
+                }
+            }
+            Spacer(minLength: 8)
+            if let value {
+                Text(value)
+                    .font(.figtree(17, .bold))
+                    .foregroundStyle(Color.brandBlue)
+            }
+            Image(systemName: "chevron.forward")
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(Color.muted)
+        }
+        .padding(.leading, 10)
+        .padding(.trailing, 14)
+        .frame(minHeight: 64)
+        .contentShape(Rectangle())
+    }
+}
+
+/// The medals in one row: the ones won first, then a few still to win.
+struct MedalsStrip: View {
+    @ObservedObject private var rewards = Rewards.shared
+
+    private var shown: [Rewards.Medal] {
+        let won = Rewards.medals.filter { rewards.earned.contains($0.id) }
+        let waiting = Rewards.medals.filter { !rewards.earned.contains($0.id) }
+        return Array((won + waiting).prefix(5))
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 6) {
+                Text(tr("Medals"))
+                    .font(.serif(22))
+                    .foregroundStyle(Color.ink)
+                Text("\(rewards.earned.count)/\(Rewards.medals.count)")
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(Color.muted)
+                Spacer()
+                Text(tr("See all"))
+                    .font(.figtree(14, .semibold))
+                    .foregroundStyle(Color.brandBlue)
+                Image(systemName: "chevron.forward")
+                    .font(.system(size: 12, weight: .semibold))
+                    .foregroundStyle(Color.brandBlue)
+            }
+            HStack(spacing: 0) {
+                ForEach(shown) { medal in
+                    MedalBadge(medal: medal, size: 50, locked: !rewards.earned.contains(medal.id))
+                        .frame(maxWidth: .infinity)
+                }
+            }
+        }
+        .padding(16)
+        .card()
+        .contentShape(Rectangle())
+    }
+}
+
+/// Every medal, on its own page.
+struct MedalsScreen: View {
+    var body: some View {
+        ScrollView {
+            MedalsGrid()
+                .padding(.horizontal, 20)
+                .padding(.top, 12)
+                .padding(.bottom, 32)
+        }
+        .background(Color.cream)
+        .navigationTitle(tr("Medals"))
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// The figures, on their own page.
+struct StatisticsScreen: View {
+    var body: some View {
+        ScrollView {
+            StatisticsSection()
+                .padding(.horizontal, 20)
+                .padding(.top, 12)
+                .padding(.bottom, 32)
+        }
+        .background(Color.cream)
+        .navigationTitle(tr("Statistics"))
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+/// The app's look and habits: themes, reminders, voices, widgets and the icon.
+/// Reached from Profile and from Settings.
+struct CustomizeScreen: View {
+    private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 12) {
+                // Themes first, across the page; the four others in a square.
+                NavigationLink { ThemesScreen() } label: {
+                    ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "iso_themes")
+                }
+                .buttonStyle(PressStyle())
+                .rise(0.02)
+                LazyVGrid(columns: columns, spacing: 10) {
+                    NavigationLink { RemindersScreen() } label: {
+                        ProfileTile(title: "Reminders", image: "iso_reminders")
+                    }
+                    NavigationLink { VoiceScreen() } label: {
+                        ProfileTile(title: "Voices", image: "iso_voices")
+                    }
+                    NavigationLink { WidgetScreen() } label: {
+                        ProfileTile(title: "Home Screen widgets", image: "iso_widgets")
+                    }
+                    NavigationLink { IconScreen() } label: {
+                        ProfileTile(title: "App icon", image: "iso_appicon")
+                    }
+                }
+                .buttonStyle(PressStyle())
+                .rise(0.06)
+            }
+            .padding(.horizontal, 20)
+            .padding(.top, 12)
+            .padding(.bottom, 32)
+        }
+        .background(Color.cream)
+        .navigationTitle(tr("Customize the app"))
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 

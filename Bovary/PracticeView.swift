@@ -19,8 +19,15 @@ struct PracticeView: View {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Practice")
 
-                    TodayCard()
+                    // The path of levels comes first: it is the heart of the tab.
+                    SectionTitle(text: "Your path")
+                        .padding(.top, -12)
                         .rise(0.02)
+                    LevelHero { playing = LevelLaunch(level: levels.current) }
+                        .rise(0.02)
+
+                    TodayCard()
+                        .rise(0.05)
 
                     NavigationLink {
                         GameView(mode: .daily)
@@ -36,11 +43,6 @@ struct PracticeView: View {
                     }
                     .buttonStyle(PressStyle())
                     .rise(0.06)
-
-                    SectionTitle(text: "Your path")
-                        .rise(0.1)
-                    LevelHero { playing = LevelLaunch(level: levels.current) }
-                        .rise(0.1)
 
                     reviewCard
                         .rise(0.14)
@@ -151,16 +153,21 @@ struct PracticeView: View {
         }
     }
 
-    /// The exercises, three by three: one kind of question, ten times.
+    /// The exercises, two by two: one kind of question, ten times. Only those
+    /// the language has the material for.
     private var exercises: some View {
-        let rows = stride(from: 0, to: GameMode.exercises.count, by: 3).map {
-            Array(GameMode.exercises[$0..<min($0 + 3, GameMode.exercises.count)])
+        let modes = GameMode.playableExercises
+        let rows = stride(from: 0, to: modes.count, by: 2).map {
+            Array(modes[$0..<min($0 + 2, modes.count)])
         }
-        return Grid(horizontalSpacing: 10, verticalSpacing: 12) {
+        return Grid(horizontalSpacing: 10, verticalSpacing: 10) {
             ForEach(rows, id: \.first) { row in
                 GridRow {
                     ForEach(row) { mode in
                         exerciseLink(mode)
+                    }
+                    if row.count < 2 {
+                        Color.clear.gridCellUnsizedAxes([.horizontal, .vertical])
                     }
                 }
             }
