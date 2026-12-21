@@ -2218,5 +2218,1115 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "pt-PT-bota-de-elastico",
+  "expression": "Ser um bota-de-elástico",
+  "meaning": "Ser antiquado, conservador, avesso a novidades.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XIX",
+  "hook": "As botas dos avós.",
+  "story": [
+   {
+    "title": "A moda",
+    "text": "No século XIX, as botas de cano curto com elásticos laterais eram muito usadas: calçavam-se depressa, sem atacadores."
+   },
+   {
+    "title": "Os velhos senhores",
+    "text": "Com o tempo, saíram de moda entre os jovens, mas os senhores de idade continuaram a usá-las."
+   },
+   {
+    "title": "O conservador",
+    "text": "Ser um bota-de-elástico passou a significar ser antiquado, agarrado aos velhos costumes."
+   }
+  ],
+  "today": "Diz-se, com ironia, de quem resiste a qualquer mudança.",
+  "examples": [
+   "O meu tio é um bota-de-elástico: não quer ouvir falar de telemóveis.",
+   "Essa lei é coisa de botas-de-elástico."
+  ],
+  "quiz": {
+   "question": "Quem continuou a usar estas botas?",
+   "choices": [
+    "Os jovens",
+    "Os senhores de idade",
+    "Os soldados"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-lambe-botas",
+  "expression": "Ser um lambe-botas",
+  "meaning": "Ser um bajulador servil.",
+  "level": 1,
+  "theme": "court",
+  "era": "Século XIX",
+  "hook": "Lamber as botas do patrão.",
+  "story": [
+   {
+    "title": "A humilhação",
+    "text": "Lamber as botas de alguém é o gesto extremo de submissão: o servo a rojar-se aos pés do senhor."
+   },
+   {
+    "title": "O cortesão",
+    "text": "Nas cortes e nos escritórios, sempre houve quem conseguisse favores à força de lisonja."
+   },
+   {
+    "title": "O insulto",
+    "text": "Chamar a alguém lambe-botas é acusá-lo de servilismo interesseiro."
+   }
+  ],
+  "today": "Usa-se para quem bajula os superiores.",
+  "examples": [
+   "É um lambe-botas: concorda com tudo o que o chefe diz.",
+   "Não sejas lambe-botas."
+  ],
+  "quiz": {
+   "question": "Que atitude descreve a expressão?",
+   "choices": [
+    "Coragem",
+    "Servilismo",
+    "Generosidade"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-maus-lencois",
+  "expression": "Estar em maus lençóis",
+  "meaning": "Estar numa situação difícil ou embaraçosa.",
+  "level": 1,
+  "theme": "court",
+  "era": "Século XIX",
+  "hook": "Uma cama pouco confortável.",
+  "story": [
+   {
+    "title": "A cama",
+    "text": "Os lençóis são a imagem do repouso e do conforto em casa."
+   },
+   {
+    "title": "O desconforto",
+    "text": "Estar em maus lençóis é estar mal deitado: numa situação incómoda de que não se consegue sair."
+   },
+   {
+    "title": "Origem incerta",
+    "text": "Há várias explicações populares, nenhuma comprovada. A imagem, essa, é clara para todos."
+   }
+  ],
+  "today": "Usa-se para quem se meteu em sarilhos.",
+  "examples": [
+   "Se o chefe descobre, ficas em maus lençóis.",
+   "O governo está em maus lençóis com este escândalo."
+  ],
+  "quiz": {
+   "question": "O que se sabe da origem?",
+   "choices": [
+    "É certa",
+    "É incerta",
+    "É latina"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-tocar-a-rebate",
+  "expression": "Tocar a rebate",
+  "meaning": "Dar o alarme, chamar todos com urgência.",
+  "level": 2,
+  "theme": "war",
+  "era": "Idade Média",
+  "hook": "Os sinos que chamavam às armas.",
+  "story": [
+   {
+    "title": "Os sinos",
+    "text": "Antigamente, quando havia um incêndio, uma inundação ou um ataque, tocavam-se os sinos de forma rápida e repetida: era o toque a rebate."
+   },
+   {
+    "title": "O rebate",
+    "text": "«Rebate» designava um ataque súbito. Ao ouvir o sino, toda a população acorria."
+   },
+   {
+    "title": "O alarme",
+    "text": "Hoje toca a rebate quem dá o alarme e mobiliza todos para um problema urgente."
+   }
+  ],
+  "today": "Usa-se para alertas e mobilizações.",
+  "examples": [
+   "Os médicos tocaram a rebate sobre a falta de camas.",
+   "Ao primeiro sinal de fumo, tocaram a rebate."
+  ],
+  "quiz": {
+   "question": "Quando se tocava a rebate?",
+   "choices": [
+    "Nas festas",
+    "Em caso de perigo",
+    "Ao domingo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-por-se-a-pau",
+  "expression": "Pôr-se a pau",
+  "meaning": "Ficar atento, de sobreaviso.",
+  "level": 2,
+  "theme": "war",
+  "era": "Século XIX",
+  "hook": "De pau em riste.",
+  "story": [
+   {
+    "title": "O alerta",
+    "text": "Pôr-se a pau é ficar em guarda, preparado para o que der e vier."
+   },
+   {
+    "title": "Hipóteses",
+    "text": "Uma explicação fala de quem pega num pau para se defender; outra, de quem fica direito e hirto como um pau, à espreita."
+   },
+   {
+    "title": "Origem incerta",
+    "text": "Nenhuma explicação está comprovada. O sentido, esse, é sempre o de vigilância."
+   }
+  ],
+  "today": "Usa-se como aviso.",
+  "examples": [
+   "Põe-te a pau, que ele não é de confiança.",
+   "Pus-me a pau quando vi o carro parado."
+  ],
+  "quiz": {
+   "question": "O que significa pôr-se a pau?",
+   "choices": [
+    "Descansar",
+    "Ficar atento",
+    "Fugir"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-pe-atras",
+  "expression": "Ficar de pé atrás",
+  "meaning": "Ficar desconfiado, com reservas.",
+  "level": 1,
+  "theme": "war",
+  "era": "Século XIX",
+  "hook": "A posição de quem se defende.",
+  "story": [
+   {
+    "title": "A postura",
+    "text": "Quem desconfia de um ataque recua um pé, pronto a defender-se ou a fugir. É a posição de guarda."
+   },
+   {
+    "title": "A desconfiança",
+    "text": "Ficar de pé atrás é manter essa guarda em relação a uma pessoa ou a uma proposta."
+   },
+   {
+    "title": "Uma imagem do corpo",
+    "text": "A expressão vem da observação do corpo em alerta, como na esgrima ou na luta."
+   }
+  ],
+  "today": "Usa-se para desconfiança prudente.",
+  "examples": [
+   "Fiquei de pé atrás com aquela oferta.",
+   "Desde a última vez, está sempre de pé atrás comigo."
+  ],
+  "quiz": {
+   "question": "O que indica o pé atrás?",
+   "choices": [
+    "Confiança",
+    "Desconfiança",
+    "Pressa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-carapau-de-corrida",
+  "expression": "Armar-se em carapau de corrida",
+  "meaning": "Querer passar por mais esperto ou importante do que se é.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Século XX",
+  "hook": "Um peixe que se julga cavalo.",
+  "story": [
+   {
+    "title": "O carapau",
+    "text": "O carapau é um peixe pequeno e barato, presença habitual nas mesas portuguesas, frito ou grelhado."
+   },
+   {
+    "title": "A corrida",
+    "text": "«De corrida» lembra os cavalos de corrida, nobres e velozes. Um carapau de corrida é uma imagem absurda."
+   },
+   {
+    "title": "A pose",
+    "text": "Armar-se em carapau de corrida é dar-se ares de importância sem ter com quê. A origem exata não é conhecida."
+   }
+  ],
+  "today": "Usa-se, com humor, para quem se faz de esperto.",
+  "examples": [
+   "Não te armes em carapau de corrida: toda a gente sabe que copiaste.",
+   "Armou-se em carapau de corrida e saiu-se mal."
+  ],
+  "quiz": {
+   "question": "Que tipo de peixe é o carapau?",
+   "choices": [
+    "Raro e caro",
+    "Pequeno e barato",
+    "Venenoso"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-estar-a-rasca",
+  "expression": "Estar à rasca",
+  "meaning": "Estar em apuros, em grande aperto.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Século XIX",
+  "hook": "Uma palavra de origem discutida.",
+  "story": [
+   {
+    "title": "O aperto",
+    "text": "Estar à rasca é estar com pressa, sem dinheiro ou numa situação difícil."
+   },
+   {
+    "title": "Hipóteses",
+    "text": "Há quem ligue «rasca» a um pequeno barco ou a uma rede de pesca; outros, ao verbo «rascar», raspar. Nenhuma origem está comprovada."
+   },
+   {
+    "title": "Uma geração",
+    "text": "Em 2011, milhares de jovens manifestaram-se em Portugal sob o nome de «Geração à Rasca», contra a precariedade."
+   }
+  ],
+  "today": "Usa-se para qualquer aperto, financeiro ou outro.",
+  "examples": [
+   "Estou à rasca para pagar a renda.",
+   "Ficou à rasca com o prazo."
+  ],
+  "quiz": {
+   "question": "Como se chamou o protesto de 2011?",
+   "choices": [
+    "Geração à Rasca",
+    "Geração Rasca e Rica",
+    "Geração do Rasca"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-corpo-ao-manifesto",
+  "expression": "Dar o corpo ao manifesto",
+  "meaning": "Expor-se, empenhar-se pessoalmente numa causa ou num risco.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Século XIX",
+  "hook": "O manifesto dos navios.",
+  "story": [
+   {
+    "title": "O manifesto",
+    "text": "O manifesto é a lista da carga de um navio, apresentada às autoridades da alfândega no porto."
+   },
+   {
+    "title": "Uma hipótese",
+    "text": "Segundo uma explicação, dar o corpo ao manifesto seria declarar-se a si mesmo, expor-se por inteiro, sem nada esconder."
+   },
+   {
+    "title": "O empenho",
+    "text": "A origem não é certa. Mas a expressão significa sempre arriscar-se pessoalmente."
+   }
+  ],
+  "today": "Usa-se para quem se expõe ou trabalha duramente.",
+  "examples": [
+   "Na campanha, deu o corpo ao manifesto todos os dias.",
+   "É preciso dar o corpo ao manifesto para mudar isto."
+  ],
+  "quiz": {
+   "question": "O que é o manifesto de um navio?",
+   "choices": [
+    "Um protesto",
+    "A lista da carga",
+    "O diário de bordo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-aqui-ha-gato",
+  "expression": "Aqui há gato",
+  "meaning": "Há qualquer coisa de suspeito.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "O gato escondido no palheiro.",
+  "story": [
+   {
+    "title": "O gato escondido",
+    "text": "Um gato escondido faz-se notar pelos ruídos, pelos movimentos, pelo rasto. Não se vê, mas adivinha-se."
+   },
+   {
+    "title": "A suspeita",
+    "text": "Quando algo não bate certo, diz-se que aqui há gato: há uma coisa escondida."
+   },
+   {
+    "title": "Noutras línguas",
+    "text": "Os franceses dizem que há uma enguia debaixo da rocha; os espanhóis, «aquí hay gato encerrado»."
+   }
+  ],
+  "today": "Usa-se perante algo suspeito.",
+  "examples": [
+   "Tanta simpatia de repente? Aqui há gato.",
+   "Esse negócio é bom demais: aqui há gato."
+  ],
+  "quiz": {
+   "question": "Que animal escondido usam os franceses?",
+   "choices": [
+    "Um gato",
+    "Uma enguia",
+    "Um rato"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-pulga-atras-da-orelha",
+  "expression": "Ficar com a pulga atrás da orelha",
+  "meaning": "Ficar desconfiado, intrigado.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XVI",
+  "hook": "Uma comichão que não passa.",
+  "story": [
+   {
+    "title": "A pulga",
+    "text": "Uma pulga atrás da orelha provoca uma comichão difícil de coçar e impossível de ignorar."
+   },
+   {
+    "title": "A dúvida",
+    "text": "Assim é a suspeita: incomoda, volta sempre, não deixa pensar noutra coisa."
+   },
+   {
+    "title": "Em espanhol",
+    "text": "O espanhol tem uma imagem parecida: «con la mosca detrás de la oreja», com a mosca atrás da orelha."
+   }
+  ],
+  "today": "Usa-se para uma desconfiança persistente.",
+  "examples": [
+   "Aquela resposta deixou-me com a pulga atrás da orelha.",
+   "Ficou com a pulga atrás da orelha e foi verificar."
+  ],
+  "quiz": {
+   "question": "Que inseto usa a versão espanhola?",
+   "choices": [
+    "A pulga",
+    "A mosca",
+    "A abelha"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-foice-em-seara-alheia",
+  "expression": "Meter a foice em seara alheia",
+  "meaning": "Intrometer-se no que não lhe diz respeito.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antiguidade",
+  "hook": "Uma regra da Bíblia.",
+  "story": [
+   {
+    "title": "A seara",
+    "text": "A seara é o campo de trigo pronto para a colheita. A foice é o instrumento para o ceifar."
+   },
+   {
+    "title": "A lei antiga",
+    "text": "No Deuteronómio, a lei permite colher espigas com a mão no campo do vizinho, mas proíbe meter a foice na sua seara."
+   },
+   {
+    "title": "A intromissão",
+    "text": "Meter a foice em seara alheia é invadir o terreno, a competência ou a vida de outra pessoa."
+   }
+  ],
+  "today": "Usa-se para quem se mete onde não é chamado.",
+  "examples": [
+   "Não metas a foice em seara alheia: o projeto é dele.",
+   "O ministro meteu a foice em seara alheia."
+  ],
+  "quiz": {
+   "question": "Em que livro da Bíblia aparece a regra?",
+   "choices": [
+    "Génesis",
+    "Deuteronómio",
+    "Apocalipse"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-muita-parra-pouca-uva",
+  "expression": "Muita parra e pouca uva",
+  "meaning": "Muita aparência e pouca substância.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Século XVIII",
+  "hook": "Uma videira que engana.",
+  "story": [
+   {
+    "title": "A vinha",
+    "text": "A parra é a folha da videira. Uma videira cheia de folhas parece viçosa, mas pode dar poucos cachos."
+   },
+   {
+    "title": "O engano",
+    "text": "O vinhateiro sabe que o que interessa é a uva, não a folhagem."
+   },
+   {
+    "title": "As pessoas",
+    "text": "A expressão aplica-se a promessas, discursos e pessoas que prometem muito e dão pouco."
+   }
+  ],
+  "today": "Usa-se para quem tem mais fachada do que conteúdo.",
+  "examples": [
+   "Aquele programa eleitoral é muita parra e pouca uva.",
+   "O restaurante é bonito, mas muita parra e pouca uva."
+  ],
+  "quiz": {
+   "question": "O que é a parra?",
+   "choices": [
+    "A raiz da videira",
+    "A folha da videira",
+    "O vinho novo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-burros-na-agua",
+  "expression": "Dar com os burros na água",
+  "meaning": "Fracassar, sair-se mal.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Século XVII",
+  "hook": "A carga perdida no rio.",
+  "story": [
+   {
+    "title": "Os almocreves",
+    "text": "Durante séculos, os almocreves transportavam mercadorias no lombo de burros e mulas pelos caminhos do país."
+   },
+   {
+    "title": "A travessia",
+    "text": "Ao atravessar um rio a vau, se o caminho fosse mal escolhido, os burros caíam na água e a carga perdia-se."
+   },
+   {
+    "title": "O fracasso",
+    "text": "Dar com os burros na água é ver um plano falhar por erro de cálculo."
+   }
+  ],
+  "today": "Usa-se para planos que correm mal.",
+  "examples": [
+   "Quis fazer tudo sozinho e deu com os burros na água.",
+   "O negócio deu com os burros na água."
+  ],
+  "quiz": {
+   "question": "Quem transportava cargas em burros?",
+   "choices": [
+    "Os almocreves",
+    "Os marinheiros",
+    "Os padeiros"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-andar-as-aranhas",
+  "expression": "Andar às aranhas",
+  "meaning": "Andar confuso, sem saber o que fazer.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "Perdido como numa teia.",
+  "story": [
+   {
+    "title": "A confusão",
+    "text": "Andar às aranhas é andar desorientado, às voltas, sem encontrar solução."
+   },
+   {
+    "title": "A teia",
+    "text": "Uma explicação popular compara a pessoa a um inseto preso numa teia de aranha, que se debate sem sair do lugar."
+   },
+   {
+    "title": "Origem incerta",
+    "text": "Não se conhece a origem exata."
+   }
+  ],
+  "today": "Usa-se para quem está perdido numa tarefa.",
+  "examples": [
+   "Andei às aranhas com o formulário dos impostos.",
+   "No primeiro dia de trabalho, andou às aranhas."
+  ],
+  "quiz": {
+   "question": "O que significa andar às aranhas?",
+   "choices": [
+    "Estar confuso",
+    "Estar com medo",
+    "Estar a limpar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-pagar-as-favas",
+  "expression": "Pagar as favas",
+  "meaning": "Sofrer as consequências de algo, muitas vezes por culpa alheia.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "A fava escondida no bolo-rei.",
+  "story": [
+   {
+    "title": "O bolo-rei",
+    "text": "Em Portugal, o bolo-rei das festas de Natal e Reis escondia tradicionalmente uma fava seca e um pequeno brinde."
+   },
+   {
+    "title": "O costume",
+    "text": "Quem encontrava a fava na sua fatia tinha de pagar o bolo-rei do ano seguinte."
+   },
+   {
+    "title": "A ligação",
+    "text": "Muitos ligam a expressão a este costume, mas a origem é discutida. Pagar as favas é, em todo o caso, arcar com a conta."
+   }
+  ],
+  "today": "Usa-se para quem paga pelos erros dos outros.",
+  "examples": [
+   "Eles fizeram a asneira e eu é que paguei as favas.",
+   "No fim, são sempre os contribuintes a pagar as favas."
+  ],
+  "quiz": {
+   "question": "Quem encontrava a fava no bolo-rei...",
+   "choices": [
+    "Ganhava um prémio",
+    "Pagava o bolo seguinte",
+    "Cortava o bolo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-mais-olhos-que-barriga",
+  "expression": "Ter mais olhos que barriga",
+  "meaning": "Servir-se de mais do que se consegue comer; querer mais do que se pode.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "Os olhos comem primeiro.",
+  "story": [
+   {
+    "title": "A gula",
+    "text": "Diante de uma mesa farta, os olhos querem tudo. A barriga, essa, tem limites."
+   },
+   {
+    "title": "O prato cheio",
+    "text": "Quem tem mais olhos que barriga enche o prato e deixa metade."
+   },
+   {
+    "title": "A ambição",
+    "text": "A expressão aplica-se também a quem assume mais trabalho ou compromissos do que consegue."
+   }
+  ],
+  "today": "Usa-se à mesa e fora dela.",
+  "examples": [
+   "Tiveste mais olhos que barriga: agora come tudo!",
+   "Aceitou três projetos: teve mais olhos que barriga."
+  ],
+  "quiz": {
+   "question": "O que tem limites, segundo a expressão?",
+   "choices": [
+    "Os olhos",
+    "A barriga",
+    "O prato"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-partir-a-loica",
+  "expression": "Partir a loiça toda",
+  "meaning": "Causar sensação, ter um êxito estrondoso; ou provocar grande confusão.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Século XX",
+  "hook": "Barulho na cozinha.",
+  "story": [
+   {
+    "title": "O estrondo",
+    "text": "Partir a loiça faz barulho: ninguém fica indiferente."
+   },
+   {
+    "title": "Dois sentidos",
+    "text": "A expressão pode significar provocar um escândalo, mas também, de forma elogiosa, deslumbrar toda a gente."
+   },
+   {
+    "title": "O êxito",
+    "text": "Um artista que parte a loiça toda tem um sucesso enorme. A origem exata não é conhecida."
+   }
+  ],
+  "today": "Usa-se sobretudo como elogio.",
+  "examples": [
+   "Na estreia, a fadista partiu a loiça toda.",
+   "Com aquele vestido, vais partir a loiça toda."
+  ],
+  "quiz": {
+   "question": "Qual é o sentido elogioso da expressão?",
+   "choices": [
+    "Fazer asneira",
+    "Ter um grande êxito",
+    "Lavar a loiça"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-batata-quente",
+  "expression": "Ficar com a batata quente",
+  "meaning": "Ficar com um problema que ninguém quer resolver.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XX",
+  "hook": "Ninguém quer segurá-la.",
+  "story": [
+   {
+    "title": "A batata",
+    "text": "Uma batata acabada de sair do lume queima as mãos: quem a recebe passa-a logo a outro."
+   },
+   {
+    "title": "O jogo",
+    "text": "Há uma brincadeira infantil em que se passa um objeto de mão em mão; quem o tem quando a música para, perde."
+   },
+   {
+    "title": "O problema",
+    "text": "Ficar com a batata quente é ser quem fica com o problema no fim."
+   }
+  ],
+  "today": "Usa-se em política, no trabalho, em família.",
+  "examples": [
+   "O novo ministro ficou com a batata quente.",
+   "Ninguém quer a batata quente deste processo."
+  ],
+  "quiz": {
+   "question": "Porque é que se passa a batata depressa?",
+   "choices": [
+    "Porque é pesada",
+    "Porque queima",
+    "Porque é pequena"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-cuspir-no-prato",
+  "expression": "Cuspir no prato em que se comeu",
+  "meaning": "Ser ingrato com quem nos ajudou.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "O gesto do ingrato.",
+  "story": [
+   {
+    "title": "O prato",
+    "text": "O prato onde se comeu representa quem nos alimentou: a família, o patrão, a terra."
+   },
+   {
+    "title": "O insulto",
+    "text": "Cuspir nele é desprezar aquilo que nos sustentou."
+   },
+   {
+    "title": "A ingratidão",
+    "text": "A expressão condena a ingratidão de quem esquece os benefícios recebidos."
+   }
+  ],
+  "today": "Usa-se para quem critica quem o ajudou.",
+  "examples": [
+   "Agora fala mal da empresa? É cuspir no prato em que comeu.",
+   "Não cuspas no prato em que comeste."
+  ],
+  "quiz": {
+   "question": "Que defeito condena a expressão?",
+   "choices": [
+    "A gula",
+    "A ingratidão",
+    "A preguiça"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-pau-mandado",
+  "expression": "Ser um pau-mandado",
+  "meaning": "Obedecer cegamente às ordens de outro.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Século XIX",
+  "hook": "Um instrumento nas mãos de outro.",
+  "story": [
+   {
+    "title": "O pau",
+    "text": "Um pau não tem vontade própria: vai para onde o mandam, bate onde o fazem bater."
+   },
+   {
+    "title": "O executor",
+    "text": "Um pau-mandado é quem executa sem pensar as ordens de outra pessoa."
+   },
+   {
+    "title": "O desprezo",
+    "text": "Chamar a alguém pau-mandado é acusá-lo de falta de personalidade."
+   }
+  ],
+  "today": "Usa-se para quem não tem autonomia.",
+  "examples": [
+   "Ele não decide nada: é um pau-mandado do diretor.",
+   "Não quero ser pau-mandado de ninguém."
+  ],
+  "quiz": {
+   "question": "O que falta ao pau-mandado?",
+   "choices": [
+    "Força",
+    "Vontade própria",
+    "Dinheiro"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-parafuso-a-menos",
+  "expression": "Ter um parafuso a menos",
+  "meaning": "Não estar bom da cabeça, ser um pouco louco.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Século XX",
+  "hook": "Uma máquina que não funciona bem.",
+  "story": [
+   {
+    "title": "A máquina",
+    "text": "Uma máquina a que falta um parafuso funciona mal: abana, range, avaria."
+   },
+   {
+    "title": "A cabeça",
+    "text": "A imagem compara a cabeça humana a um mecanismo."
+   },
+   {
+    "title": "A loucura",
+    "text": "Ter um parafuso a menos é ter atitudes estranhas ou irrefletidas, dito com humor."
+   }
+  ],
+  "today": "Usa-se em tom familiar, quase carinhoso.",
+  "examples": [
+   "Saltar de paraquedas aos oitenta? Tem um parafuso a menos!",
+   "O vizinho tem um parafuso a menos."
+  ],
+  "quiz": {
+   "question": "Com que é comparada a cabeça?",
+   "choices": [
+    "Com uma máquina",
+    "Com uma casa",
+    "Com um barco"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-como-uma-luva",
+  "expression": "Assentar como uma luva",
+  "meaning": "Ajustar-se perfeitamente.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Século XVIII",
+  "hook": "Feita à medida.",
+  "story": [
+   {
+    "title": "O luveiro",
+    "text": "Antigamente as luvas de qualidade eram feitas à medida pelos luveiros, que mediam cada dedo."
+   },
+   {
+    "title": "O ajuste perfeito",
+    "text": "Uma luva bem feita veste a mão sem folgas nem apertos."
+   },
+   {
+    "title": "Para tudo",
+    "text": "Assenta como uma luva uma roupa, mas também uma solução ou uma resposta."
+   }
+  ],
+  "today": "Usa-se para algo perfeitamente adequado.",
+  "examples": [
+   "O casaco assenta-lhe como uma luva.",
+   "Esse emprego assenta-te como uma luva."
+  ],
+  "quiz": {
+   "question": "Quem fazia as luvas à medida?",
+   "choices": [
+    "Os luveiros",
+    "Os ferreiros",
+    "Os padeiros"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-ze-povinho",
+  "expression": "Ser um Zé Povinho",
+  "meaning": "Ser o homem comum, paciente e explorado, que no fim faz um manguito.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1875",
+  "hook": "Uma personagem de caricatura.",
+  "story": [
+   {
+    "title": "Bordalo Pinheiro",
+    "text": "Em 1875, o caricaturista Rafael Bordalo Pinheiro cria, no jornal *A Lanterna Mágica*, a figura do Zé Povinho."
+   },
+   {
+    "title": "O povo",
+    "text": "Zé Povinho é um camponês simples, explorado pelos políticos, pelos impostos e pela Igreja. Aguenta tudo, mas responde com um manguito."
+   },
+   {
+    "title": "Um símbolo",
+    "text": "A personagem tornou-se o símbolo do povo português, reproduzida em cerâmica e em cartazes até hoje."
+   }
+  ],
+  "today": "Usa-se para o cidadão comum, resignado ou desconfiado.",
+  "examples": [
+   "Quem paga a crise é sempre o Zé Povinho.",
+   "Ele é o típico Zé Povinho: resmunga, mas paga."
+  ],
+  "quiz": {
+   "question": "Quem criou o Zé Povinho?",
+   "choices": [
+    "Eça de Queirós",
+    "Rafael Bordalo Pinheiro",
+    "Almada Negreiros"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-figura-de-urso",
+  "expression": "Fazer figura de urso",
+  "meaning": "Fazer figura ridícula.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XIX",
+  "hook": "O urso que dançava nas feiras.",
+  "story": [
+   {
+    "title": "Os ursos dançarinos",
+    "text": "Durante séculos, domadores ambulantes percorriam as feiras com ursos amestrados que «dançavam» ao som de um tambor."
+   },
+   {
+    "title": "O ridículo",
+    "text": "O urso, desajeitado, de pé sobre as patas traseiras, fazia rir o público."
+   },
+   {
+    "title": "A vergonha",
+    "text": "Fazer figura de urso é expor-se ao ridículo diante de todos."
+   }
+  ],
+  "today": "Usa-se para situações embaraçosas.",
+  "examples": [
+   "Esqueci o texto e fiz figura de urso.",
+   "Não quero fazer figura de urso na festa."
+  ],
+  "quiz": {
+   "question": "Onde dançavam os ursos?",
+   "choices": [
+    "Nas igrejas",
+    "Nas feiras",
+    "Nos palácios"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-vira-o-disco",
+  "expression": "Vira o disco e toca o mesmo",
+  "meaning": "Repetir sempre a mesma coisa.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "Um disco com a mesma música dos dois lados.",
+  "story": [
+   {
+    "title": "O gira-discos",
+    "text": "Os discos de vinil tinham dois lados. Depois de ouvir o lado A, virava-se o disco para ouvir o lado B."
+   },
+   {
+    "title": "A repetição",
+    "text": "Virar o disco e ouvir a mesma música seria absurdo."
+   },
+   {
+    "title": "A conversa",
+    "text": "Diz-se de quem repete sempre os mesmos argumentos ou as mesmas queixas."
+   }
+  ],
+  "today": "Usa-se para conversas repetitivas.",
+  "examples": [
+   "Cada reunião é igual: vira o disco e toca o mesmo.",
+   "Lá está ele: vira o disco e toca o mesmo."
+  ],
+  "quiz": {
+   "question": "Quantos lados tinha um disco de vinil?",
+   "choices": [
+    "Um",
+    "Dois",
+    "Quatro"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-deitar-foguetes",
+  "expression": "Deitar foguetes antes da festa",
+  "meaning": "Celebrar antes do tempo.",
+  "level": 1,
+  "theme": "church",
+  "era": "Século XIX",
+  "hook": "Os foguetes das festas de aldeia.",
+  "story": [
+   {
+    "title": "As festas",
+    "text": "Nas festas religiosas das aldeias portuguesas, em honra do santo padroeiro, lançam-se foguetes que estalam no céu."
+   },
+   {
+    "title": "A precipitação",
+    "text": "Deitá-los antes da festa é festejar algo que ainda não aconteceu."
+   },
+   {
+    "title": "O aviso",
+    "text": "A expressão aconselha prudência: nada está ganho antes do fim."
+   }
+  ],
+  "today": "Usa-se para quem celebra cedo demais.",
+  "examples": [
+   "Ainda falta a segunda volta: não deitemos foguetes antes da festa.",
+   "Deitou foguetes antes da festa e perdeu."
+  ],
+  "quiz": {
+   "question": "Em que festas se lançam foguetes?",
+   "choices": [
+    "Nas festas religiosas das aldeias",
+    "Nos casamentos reais",
+    "Nos exames"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-ao-deus-dara",
+  "expression": "Andar ao deus-dará",
+  "meaning": "Andar ao acaso, sem rumo nem cuidado.",
+  "level": 2,
+  "theme": "church",
+  "era": "Século XVIII",
+  "hook": "Deus dará.",
+  "story": [
+   {
+    "title": "A confiança",
+    "text": "«Deus dará» era a resposta de quem não se preocupava com o futuro: Deus proverá."
+   },
+   {
+    "title": "O abandono",
+    "text": "Com o tempo, a expressão passou a designar o que está entregue à sorte, sem cuidado de ninguém."
+   },
+   {
+    "title": "O desleixo",
+    "text": "Uma casa ao deus-dará é uma casa abandonada."
+   }
+  ],
+  "today": "Usa-se para o que está abandonado ou sem direção.",
+  "examples": [
+   "O jardim está ao deus-dará.",
+   "Os miúdos andam ao deus-dará pela rua."
+  ],
+  "quiz": {
+   "question": "Que significa «Deus dará»?",
+   "choices": [
+    "Deus castigará",
+    "Deus proverá",
+    "Deus esquecerá"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-PT-herodes-pilatos",
+  "expression": "Andar de Herodes para Pilatos",
+  "meaning": "Ser enviado de um lado para o outro sem solução.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antiguidade",
+  "hook": "De um juiz para o outro.",
+  "story": [
+   {
+    "title": "O processo de Jesus",
+    "text": "Segundo o Evangelho de Lucas, Jesus foi levado a Pôncio Pilatos, governador romano, que o mandou a Herodes, rei da Galileia."
+   },
+   {
+    "title": "O reenvio",
+    "text": "Herodes, por sua vez, devolveu-o a Pilatos. Ninguém queria decidir."
+   },
+   {
+    "title": "A burocracia",
+    "text": "Andar de Herodes para Pilatos é ser mandado de repartição em repartição."
+   }
+  ],
+  "today": "Usa-se para a burocracia sem fim.",
+  "examples": [
+   "Para renovar o documento, andei de Herodes para Pilatos.",
+   "Mandam-nos de Herodes para Pilatos."
+  ],
+  "quiz": {
+   "question": "Em que Evangelho aparece o episódio?",
+   "choices": [
+    "Lucas",
+    "Marcos",
+    "João"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-PT-desta-para-melhor",
+  "expression": "Ir desta para melhor",
+  "meaning": "Morrer.",
+  "level": 1,
+  "theme": "church",
+  "era": "Século XVIII",
+  "hook": "Uma vida melhor do outro lado.",
+  "story": [
+   {
+    "title": "A crença",
+    "text": "Na tradição cristã, a morte não é o fim: a alma passa para uma vida melhor."
+   },
+   {
+    "title": "O eufemismo",
+    "text": "Dizer que alguém foi desta para melhor evita a palavra «morrer», com uma ponta de consolo ou de ironia."
+   },
+   {
+    "title": "O tom",
+    "text": "A expressão usa-se muitas vezes com humor, para objetos ou animais."
+   }
+  ],
+  "today": "Usa-se com suavidade ou com humor.",
+  "examples": [
+   "O meu velho computador foi desta para melhor.",
+   "O avô foi desta para melhor aos noventa anos."
+  ],
+  "quiz": {
+   "question": "O que é um eufemismo?",
+   "choices": [
+    "Uma forma suave de dizer algo duro",
+    "Um insulto",
+    "Um provérbio latino"
+   ],
+   "answer": 0
+  }
  }
 ]
