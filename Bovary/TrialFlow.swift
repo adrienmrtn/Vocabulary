@@ -245,7 +245,7 @@ struct TrialGiftPage: View {
         VStack(spacing: 8) {
             Text(tr("BOVARY PREMIUM"))
                 .font(.figtree(13, .semibold))
-                .scriptTracking(1)
+                .tracking(1)
                 .foregroundStyle(Color.blueDark)
             Text(tr("%@ days free", "\(days)"))
                 .font(.figtree(40, .bold))
