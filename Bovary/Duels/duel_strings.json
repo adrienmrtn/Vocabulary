@@ -3805,5 +3805,25 @@
   "sl": "Odpri Nastavitve",
   "sv": "Öppna Inställningar",
   "tr": "Ayarları aç"
+ },
+ "duel.signin.title": {
+  "en": "Sign in to play duels",
+  "fr": "Connecte-toi pour jouer en duel"
+ },
+ "duel.signin.body": {
+  "en": "Your trophies, your league and your friends are kept on our server, so duels need an account. It takes one tap.",
+  "fr": "Tes trophées, ta ligue et tes amis sont gardés sur notre serveur : les duels ont besoin d’un compte. Il suffit d’un geste."
+ },
+ "duel.signin.apple": {
+  "en": "Continue with Apple",
+  "fr": "Continuer avec Apple"
+ },
+ "duel.signin.google": {
+  "en": "Continue with Google",
+  "fr": "Continuer avec Google"
+ },
+ "duel.signin.failed": {
+  "en": "Sign-in failed. Please try again.",
+  "fr": "La connexion a échoué. Réessaie."
  }
 }
