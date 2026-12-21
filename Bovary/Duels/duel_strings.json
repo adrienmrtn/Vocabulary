@@ -4092,30 +4092,55 @@
   "en": "Sign in to play duels",
   "fr": "Connecte-toi pour jouer en duel",
   "ko": "대결하려면 로그인하세요",
-  "zh-Hans": "登录后即可对决"
+  "zh-Hans": "登录后即可对决",
+  "ru": "Войди, чтобы играть в дуэли",
+  "tr": "Düello oynamak için giriş yap",
+  "ar": "سجّل الدخول لتلعب المبارزات",
+  "he": "התחברו כדי לשחק בדו־קרבות",
+  "ja": "ログインして対戦しよう"
  },
  "duel.signin.body": {
   "en": "Your trophies, your league and your friends are kept on our server, so duels need an account. It takes one tap.",
   "fr": "Tes trophées, ta ligue et tes amis sont gardés sur notre serveur : les duels ont besoin d’un compte. Il suffit d’un geste.",
   "ko": "트로피, 리그, 친구가 서버에 저장되기 때문에 대결에는 계정이 필요해요. 한 번만 탭하면 돼요.",
-  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。"
+  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。",
+  "ru": "Твои трофеи, лига и друзья хранятся на нашем сервере, поэтому для дуэлей нужен аккаунт. Это одно касание.",
+  "tr": "Kupaların, ligin ve arkadaşların sunucumuzda saklanır; bu yüzden düellolar için hesap gerekir. Tek dokunuş yeter.",
+  "ar": "كؤوسك ودوريك وأصدقاؤك محفوظون على خادمنا، لذا تحتاج المبارزات إلى حساب. يكفي نقرة واحدة.",
+  "he": "הגביעים, הליגה והחברים שלכם נשמרים בשרת שלנו, ולכן דו־קרבות דורשים חשבון. זה לוקח הקשה אחת.",
+  "ja": "トロフィー、リーグ、友だちはサーバーに保存されるので、対戦にはアカウントが必要です。タップひとつで完了。"
  },
  "duel.signin.apple": {
   "en": "Continue with Apple",
   "fr": "Continuer avec Apple",
   "ko": "Apple로 계속하기",
-  "zh-Hans": "通过 Apple 继续"
+  "zh-Hans": "通过 Apple 继续",
+  "ru": "Продолжить с Apple",
+  "tr": "Apple ile devam et",
+  "ar": "المتابعة مع Apple",
+  "he": "המשך עם Apple",
+  "ja": "Appleで続ける"
  },
  "duel.signin.google": {
   "en": "Continue with Google",
   "fr": "Continuer avec Google",
   "ko": "Google로 계속하기",
-  "zh-Hans": "通过 Google 继续"
+  "zh-Hans": "通过 Google 继续",
+  "ru": "Продолжить с Google",
+  "tr": "Google ile devam et",
+  "ar": "المتابعة مع Google",
+  "he": "המשך עם Google",
+  "ja": "Googleで続ける"
  },
  "duel.signin.failed": {
   "en": "Sign-in failed. Please try again.",
   "fr": "La connexion a échoué. Réessaie.",
   "ko": "로그인에 실패했어요. 다시 시도해 주세요.",
-  "zh-Hans": "登录失败。请重试。"
+  "zh-Hans": "登录失败。请重试。",
+  "ru": "Не удалось войти. Попробуй ещё раз.",
+  "tr": "Giriş başarısız oldu. Lütfen tekrar dene.",
+  "ar": "فشل تسجيل الدخول. حاول مرة أخرى.",
+  "he": "ההתחברות נכשלה. נסו שוב.",
+  "ja": "ログインできませんでした。もう一度お試しください。"
  }
 }
