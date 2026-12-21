@@ -692,8 +692,11 @@ private struct ChoicePage: View {
 
     /// Bovary peeks in on these questions.
     private static let peeking: Set<String> = [
-        "How old are you?", "Which of these describes you best?", "How would you rate your vocabulary?"
+        "How old are you?", "How would you rate your vocabulary?"
     ]
+
+    /// The question on gender: two portraits side by side, the other answers under them.
+    static let genderTitle = "Which of these describes you best?"
 
     /// The picture of each topic offered.
     private static let topicImages: [String: String] = [
@@ -704,6 +707,7 @@ private struct ChoicePage: View {
 
     private var isTest: Bool { exclusiveLast }
     private var isSource: Bool { title == AcquisitionSource.question }
+    private var isGender: Bool { title == Self.genderTitle && options.count == 4 }
     private var isTopics: Bool { options.allSatisfy { Self.topicImages[$0] != nil } }
 
     private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
@@ -718,6 +722,8 @@ private struct ChoicePage: View {
                            cta: "Continue", enabled: !selection.isEmpty, next: next) {
                 if isSource {
                     sourceGrid
+                } else if isGender {
+                    genderLayout
                 } else if isTopics {
                     topicGrid
                 } else {
@@ -767,42 +773,139 @@ private struct ChoicePage: View {
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 
-    /// Where the member heard of Bovary: two columns of chips, the last one alone.
+    /// Where the member heard of Bovary: three by three, each answer a coloured
+    /// icon tile centred over its name.
     private var sourceGrid: some View {
-        let last = options.count - 1
-        return VStack(spacing: 10) {
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)],
-                      spacing: 10) {
-                ForEach(0..<last, id: \.self) { index in
-                    chip(index)
-                }
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 3), spacing: 10) {
+            ForEach(options.indices, id: \.self) { index in
+                sourceTile(index)
+                    .rise(0.12 + Double(index) * 0.03)
             }
-            chip(last)
         }
-        .rise(0.14)
+        .padding(.top, 4)
     }
 
-    private func chip(_ index: Int) -> some View {
+    private func sourceTile(_ index: Int) -> some View {
+        let on = selection.contains(index)
+        let look = SourceLook.of(options[index])
+        return Button {
+            toggle(index)
+        } label: {
+            VStack(spacing: 8) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .fill(look.fill)
+                    if let letter = look.letter {
+                        Text(verbatim: letter)
+                            .font(.system(size: 26, weight: .heavy, design: .rounded))
+                            .foregroundStyle(look.ink)
+                    } else {
+                        Image(systemName: look.symbol)
+                            .font(.system(size: 22, weight: .bold))
+                            .foregroundStyle(look.ink)
+                    }
+                }
+                .frame(width: 50, height: 50)
+                .shadow(color: Color.black.opacity(0.08), radius: 4, y: 2)
+                Text(tr(options[index]))
+                    .font(.figtree(13, .semibold))
+                    .foregroundStyle(on ? Color.deepTeal : Color.ink)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                    .frame(height: 34, alignment: .top)
+            }
+            .padding(.top, 14)
+            .padding(.bottom, 6)
+            .padding(.horizontal, 6)
+            .frame(maxWidth: .infinity)
+            .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(on ? Color.blueTint : Color.mist))
+            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
+            .overlay(alignment: .topTrailing) {
+                if on {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: 10, weight: .heavy))
+                        .foregroundStyle(.white)
+                        .frame(width: 20, height: 20)
+                        .background(Circle().fill(Color.brandBlue))
+                        .padding(6)
+                        .transition(.scale.combined(with: .opacity))
+                }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    /// Two portraits side by side for the first two answers, the others as rows under them.
+    private var genderLayout: some View {
+        VStack(spacing: 12) {
+            HStack(spacing: 12) {
+                genderCard(0, art: "char_sand")
+                genderCard(1, art: "char_flaubert")
+            }
+            .rise(0.14)
+            ForEach(2..<options.count, id: \.self) { index in
+                genderRow(index)
+                    .rise(0.22 + Double(index) * 0.05)
+            }
+        }
+    }
+
+    private func genderRow(_ index: Int) -> some View {
         let on = selection.contains(index)
         return Button {
             toggle(index)
         } label: {
-            HStack(spacing: 6) {
-                if let emoji = AcquisitionSource.emojis[options[index]] {
-                    Text(emoji).font(.system(size: 17))
-                }
+            HStack {
                 Text(tr(options[index]))
-                    .font(.figtree(15, .medium))
-                    .multilineTextAlignment(.center)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.85)
+                    .font(.figtree(17, .semibold))
+                Spacer(minLength: 0)
+                ChoiceMark(on: on, multiple: false)
             }
-            .foregroundStyle(on ? Color.deepTeal : Color.ink)
-            .padding(.horizontal, 10)
-            .frame(maxWidth: .infinity, minHeight: 52)
+            .foregroundStyle(Color.ink)
+            .padding(.horizontal, 18)
+            .frame(height: 58)
             .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(on ? Color.blueTint : Color.mist))
             .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
                 .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    private func genderCard(_ index: Int, art: String) -> some View {
+        let on = selection.contains(index)
+        return Button {
+            toggle(index)
+        } label: {
+            VStack(spacing: 0) {
+                Image(art)
+                    .resizable()
+                    .scaledToFit()
+                    .padding(.horizontal, 14)
+                    .padding(.top, 16)
+                    .frame(height: 150)
+                    .accessibilityHidden(true)
+                HStack(spacing: 8) {
+                    Text(tr(options[index]))
+                        .font(.figtree(17, .bold))
+                    ChoiceMark(on: on, multiple: false)
+                }
+                .foregroundStyle(Color.ink)
+                .frame(maxWidth: .infinity)
+                .frame(height: 52)
+                .background(on ? Color.brandBlue.opacity(0.12) : Color.white.opacity(0.6))
+            }
+            .frame(maxWidth: .infinity)
+            .background(on ? Color.blueTint : Color.mist)
+            .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .strokeBorder(on ? Color.brandBlue : Color.clear, lineWidth: 2.5))
+            .scaleEffect(on ? 1.02 : 1)
             .contentShape(Rectangle())
         }
         .buttonStyle(PressStyle())
@@ -1225,6 +1328,44 @@ private struct StreakPage: View {
                     Haptics.tap()
                 }
             }
+        }
+    }
+}
+
+/// The coloured tile of each answer to "How did you hear about Bovary?",
+/// in the colours of the service named, never its logo.
+struct SourceLook {
+    let fill: AnyShapeStyle
+    let ink: Color
+    let symbol: String
+    var letter: String? = nil
+
+    static func of(_ option: String) -> SourceLook {
+        switch option {
+        case "Instagram":
+            return SourceLook(fill: AnyShapeStyle(LinearGradient(colors: [Color(hex: 0xFEDA75), Color(hex: 0xD62976),
+                                                                            Color(hex: 0x4F5BD5)],
+                                                                   startPoint: .bottomLeading, endPoint: .topTrailing)),
+                              ink: .white, symbol: "camera")
+        case "Facebook":
+            return SourceLook(fill: AnyShapeStyle(Color(hex: 0x1877F2)), ink: .white, symbol: "f.circle", letter: "f")
+        case "TikTok":
+            return SourceLook(fill: AnyShapeStyle(Color(hex: 0x111111)), ink: .white, symbol: "music.note")
+        case "YouTube":
+            return SourceLook(fill: AnyShapeStyle(Color(hex: 0xFF0033)), ink: .white, symbol: "play.fill")
+        case "App Store", "Google Play":
+            return SourceLook(fill: AnyShapeStyle(LinearGradient(colors: [Color(hex: 0x1AC8FB), Color(hex: 0x1F6FEF)],
+                                                                   startPoint: .top, endPoint: .bottom)),
+                              ink: .white, symbol: "square.stack.3d.up.fill")
+        case "Google search":
+            return SourceLook(fill: AnyShapeStyle(Color.white), ink: Color(hex: 0x4285F4), symbol: "magnifyingglass",
+                              letter: "G")
+        case "A friend or family member":
+            return SourceLook(fill: AnyShapeStyle(Color(hex: 0x2FB36B)), ink: .white, symbol: "person.2.fill")
+        case "An article or a blog":
+            return SourceLook(fill: AnyShapeStyle(Color(hex: 0xF29A2E)), ink: .white, symbol: "newspaper.fill")
+        default:
+            return SourceLook(fill: AnyShapeStyle(Color.brandBlue), ink: .white, symbol: "sparkles")
         }
     }
 }

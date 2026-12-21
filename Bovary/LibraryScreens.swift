@@ -759,8 +759,8 @@ struct SettingsScreen: View {
                     linkRow("paintpalette.fill", "Artura – Learn art", Links.artura)
                 }
                 .rise(0.22)
-                // A tool for testing: it is not in the App Store build.
-                #if DEBUG
+                // A tool for testing: only in debug and TestFlight builds, never on the App Store.
+                if TestBuild.isActive {
                 SettingsGroup(title: nil) {
                     Button {
                         Haptics.tap()
@@ -773,7 +773,7 @@ struct SettingsScreen: View {
                     }
                     .buttonStyle(PressStyle())
                 }
-                #endif
+                }
                 Text(tr("Bovary %@", "\(version)"))
                     .font(.system(size: 13))
                     .foregroundStyle(Color.muted)

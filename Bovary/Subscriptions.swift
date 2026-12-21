@@ -202,7 +202,8 @@ final class Subscriptions: ObservableObject {
         self.main = main
         // An offering with nothing to sell is no offer at all.
         self.discount = discount?.availablePackages.isEmpty == false ? discount : nil
-        self.trialEligible = trialEligible
+        // On a test build the trial pages always show, even to a tester who used the trial.
+        self.trialEligible = trialEligible || TestBuild.isActive
     }
 
     @MainActor

@@ -1250,6 +1250,11 @@ struct RemindersPage: View {
         OnboardingPage(title: tr("Get words throughout the day"), subtitle: tr("Only words, never ads."),
                        mascot: 60, cta: "Allow and Save",
                        footnote: tr("You can change this anytime."),
+                       secondary: "Don't enable",
+                       secondaryAction: {
+                           Analytics.track("onboarding_notifications_declined", [:])
+                           next()
+                       },
                        next: { Notifications.requestPermission(then: next) }) {
             VStack(spacing: 20) {
                 banner
@@ -1396,8 +1401,8 @@ struct RemindersPage: View {
 
 // MARK: - Profile
 
-/// What the answers add up to: a blue card with the member's character and a
-/// level dial, three figures, the topics they picked and their first words.
+/// What the answers add up to, as a program: the pace, the level, the topics,
+/// the first week day by day, and the first words.
 struct ProfilePage: View {
     let next: () -> Void
     @State private var phase = 0
@@ -1454,40 +1459,30 @@ struct ProfilePage: View {
         return Array((match.isEmpty ? Catalog.feed : match).prefix(3))
     }
 
+    /// The first week, day by day: what each day brings.
+    private static let week: [(icon: String, title: String, detail: String)] = [
+        ("obj_openbook", "Your first word lesson", "A word, its meaning, its story"),
+        ("obj_bubble", "A great speech", "Who spoke, and the words that carried the crowd"),
+        ("obj_quill", "A famous quotation, explained", "Who said it, and why it lasted"),
+        ("obj_idea", "Your first game", "Play with the words you've met"),
+        ("obj_books", "Words from your topics", "Chosen from what you like"),
+        ("obj_magnifier", "Test yourself", "The words of the week, on cards"),
+        ("obj_trophy", "One week in a row", "Your first streak, and your first badge")
+    ]
+
     var body: some View {
         VStack(spacing: 0) {
             ScrollView {
-                VStack(spacing: 14) {
-                    // The picture starts behind the progress bar, at the top of the screen.
-                    FillImage(name: "art_exam")
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 350)
-                        .clipShape(ArcBottom())
-                        .padding(.horizontal, -OnboardingLayout.side)
-                        .padding(.top, -OnboardingLayout.top - 120)
-                        .accessibilityHidden(true)
-                    HStack(spacing: 14) {
-                        VStack(alignment: .leading, spacing: 4) {
-                            HandText(text: name.isEmpty ? tr("Your program is ready!") : tr("Your program is ready, %@!", name), size: 30)
-                                .lineLimit(1)
-                                .minimumScaleFactor(0.6)
-                            Text(tr("You already know %@ of the %@ test words. The finest are still to come.",
-                                    "\(known.count)", "\(WordTest.cards.count)"))
-                                .font(.figtree(14))
-                                .foregroundStyle(Color(hex: 0x4A5257))
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        Spacer(minLength: 0)
-                    }
-                    .padding(.bottom, 6)
-                    .rise(0.05)
+                VStack(spacing: 18) {
+                    header
+                        .rise(0.05)
+                    planCard.reveal(phase >= 1)
                     hero.reveal(phase >= 1)
-                    if !topics.isEmpty {
-                        topicRow.reveal(phase >= 2)
-                            .padding(.top, 4)
+                    if !topics.isEmpty || !focus.isEmpty {
+                        focusCard.reveal(phase >= 2)
                     }
+                    weekCard.reveal(phase >= 3)
                     wordsCard.reveal(phase >= 3)
-                        .padding(.top, 4)
                 }
                 .padding(.horizontal, OnboardingLayout.side)
                 .padding(.top, OnboardingLayout.top)
@@ -1495,7 +1490,6 @@ struct ProfilePage: View {
             }
             .scrollBounceBehavior(.basedOnSize)
             .scrollIndicators(.hidden)
-            .scrollClipDisabled()
             OnboardingFooter(cta: "Continue", action: next)
                 .background(Color.white)
         }
@@ -1503,12 +1497,7 @@ struct ProfilePage: View {
             // Kept, so the feed can start with words of this level.
             UserStore.shared.setOnboarding(FeedFilter.levelAnswer, answers: ["\(level + 1)"])
             for step in 1...3 {
-                // A part that is not shown takes no time.
-                if step == 2 && topics.isEmpty {
-                    phase = step
-                    continue
-                }
-                guard await pause(step == 1 ? 0.5 : 0.45) else { return }
+                guard await pause(step == 1 ? 0.4 : 0.4) else { return }
                 withAnimation(.spring(response: 0.6, dampingFraction: 0.8)) {
                     phase = step
                 }
@@ -1517,13 +1506,149 @@ struct ProfilePage: View {
         }
     }
 
+    /// Bovary, pleased, and the title by the member's name.
+    private var header: some View {
+        VStack(spacing: 10) {
+            Mascot(size: 110, pose: "cheer")
+            Text(name.isEmpty ? tr("Your program is ready!") : tr("Your program is ready, %@!", name))
+                .font(.slab(28))
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(tr("Built from your answers and your test. You can change it anytime."))
+                .font(.figtree(16))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    /// Three figures side by side: the pace, the level, the year.
+    private var planCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            sectionTitle("Your plan")
+            HStack(spacing: 10) {
+                metric(icon: "obj_flame", value: "\(weekly)", label: tr("words a week"))
+                metric(icon: "obj_trophy", value: tr(Self.levels[level]), label: tr("your level"))
+                metric(icon: "obj_books", value: "+\(weekly * 52)", label: tr("words in a year"))
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func metric(icon: String, value: String, label: String) -> some View {
+        VStack(spacing: 6) {
+            Image(icon)
+                .resizable()
+                .scaledToFit()
+                .frame(height: 34)
+                .accessibilityHidden(true)
+            Text(value)
+                .font(.figtree(19, .bold))
+                .foregroundStyle(Color.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Text(label)
+                .font(.figtree(12))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(0.85)
+        }
+        .padding(.vertical, 14)
+        .padding(.horizontal, 6)
+        .frame(maxWidth: .infinity)
+        .frame(minHeight: 124, alignment: .top)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.blueTint))
+        .accessibilityElement(children: .combine)
+    }
+
+    /// What the member will read about, and where they want the right word.
+    private var focusCard: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            if !topics.isEmpty {
+                topicRow
+            }
+            if !focus.isEmpty {
+                VStack(alignment: .leading, spacing: 10) {
+                    sectionTitle("Where you'll improve")
+                    CenteredWordFlow(spacing: 8, lineSpacing: 8, leading: true) {
+                        ForEach(focus, id: \.self) { place in
+                            Text(tr(place))
+                                .font(.figtree(14, .medium))
+                                .foregroundStyle(Color.ink)
+                                .lineLimit(1)
+                                .padding(.horizontal, 12)
+                                .padding(.vertical, 8)
+                                .background(Capsule().fill(Color.mist))
+                        }
+                    }
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    /// The first week as a timeline: a dot and a line, one day per row.
+    private var weekCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            sectionTitle("Your first week")
+            VStack(spacing: 0) {
+                ForEach(Self.week.indices, id: \.self) { day in
+                    let item = Self.week[day]
+                    HStack(alignment: .top, spacing: 12) {
+                        Text(verbatim: "\(day + 1)")
+                            .font(.figtree(13, .bold))
+                            .foregroundStyle(day == 0 ? Color.white : Color.brandBlue)
+                            .frame(width: 28, height: 28)
+                            .background(Circle().fill(day == 0 ? Color.brandBlue : Color.blueTint))
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(day == 0 ? tr("Today") : tr("Day %@", "\(day + 1)"))
+                                .font(.figtree(12, .bold))
+                                .foregroundStyle(Color.brandBlue)
+                            Text(tr(item.title))
+                                .font(.figtree(16, .bold))
+                                .foregroundStyle(Color.ink)
+                                .fixedSize(horizontal: false, vertical: true)
+                            Text(tr(item.detail))
+                                .font(.figtree(13))
+                                .foregroundStyle(Color.muted)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .padding(.bottom, 14)
+                        Spacer(minLength: 0)
+                        Image(item.icon)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 34, height: 34)
+                            .accessibilityHidden(true)
+                    }
+                    .background(alignment: .topLeading) {
+                        // The line down to the next day.
+                        if day < Self.week.count - 1 {
+                            Rectangle()
+                                .fill(Color.blueTint)
+                                .frame(width: 3)
+                                .padding(.top, 28)
+                                .padding(.leading, 12.5)
+                        }
+                    }
+                }
+            }
+            .padding(16)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white)
+                .shadow(color: Color.blueDark.opacity(0.10), radius: 14, y: 6))
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
     /// The word profile: the name, and where the test puts the member on a
     /// bar that runs from mint to deep teal.
     private var hero: some View {
         // In place from the start: the knob does not travel as the page arrives.
         let fraction = Self.barPosition(score: known.score)
         return VStack(alignment: .leading, spacing: 0) {
-            Text(tr("WORD PROFILE"))
+            Text(tr("YOUR LEVEL"))
                 .font(.figtree(12, .bold))
                 .tracking(0.8)
                 .foregroundStyle(Color.brandBlue)

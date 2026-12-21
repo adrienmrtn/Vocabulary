@@ -237,7 +237,7 @@ enum BovaryFacts {
 }
 
 /// "Discover the secrets of your language every day": the wall of words,
-/// the promise, and two facts in cards.
+/// the promise, and the rating between two laurels.
 struct SecretsPage: View {
     let next: () -> Void
 
@@ -263,17 +263,9 @@ struct SecretsPage: View {
                     }
                     .padding(.horizontal, OnboardingLayout.side)
                     .padding(.top, 18)
-                    HStack(spacing: 12) {
-                        fact(BovaryFacts.lessons, tr("stories of words and speeches")) {
-                            Image("obj_openbook").resizable().scaledToFit()
-                        }
-                        fact(tr("1 min"), tr("a day is all it takes")) {
-                            Image("obj_flame").resizable().scaledToFit()
-                        }
-                    }
-                    .padding(.horizontal, OnboardingLayout.side)
-                    .padding(.top, 18)
-                    .rise(0.5)
+                    RatingBadge()
+                        .padding(.top, 22)
+                        .rise(0.5)
                 }
                 .padding(.bottom, OnboardingLayout.gap)
             }
@@ -282,27 +274,41 @@ struct SecretsPage: View {
             OnboardingFooter(cta: "Continue", action: next)
         }
     }
+}
 
-    private func fact<Mark: View>(_ value: String, _ label: String, @ViewBuilder mark: () -> Mark) -> some View {
-        VStack(spacing: 4) {
-            mark().frame(height: 28)
-            Text(value)
-                .font(.figtree(26, .bold))
-                .foregroundStyle(Color.ink)
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
-            Text(label)
-                .font(.figtree(13))
-                .foregroundStyle(Color.muted)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
+/// The rating, alone and centred between two laurels: 4.8 and five stars.
+struct RatingBadge: View {
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "laurel.leading")
+                .font(.system(size: 54, weight: .regular))
+                .foregroundStyle(Color.sunYellow)
+            VStack(spacing: 4) {
+                Text(verbatim: (4.8).formatted(.number.precision(.fractionLength(1))))
+                    .font(.slab(46))
+                    .foregroundStyle(Color.ink)
+                HStack(spacing: 3) {
+                    ForEach(0..<5, id: \.self) { star in
+                        Image(systemName: "star.fill")
+                            .font(.system(size: 17))
+                            .foregroundStyle(Color.sunYellow)
+                            .modifier(Pop(delay: 0.6 + Double(star) * 0.08))
+                    }
+                }
+                Text(tr("average rating"))
+                    .font(.figtree(14, .semibold))
+                    .foregroundStyle(Color.muted)
+                    .padding(.top, 2)
+            }
+            Image(systemName: "laurel.trailing")
+                .font(.system(size: 54, weight: .regular))
+                .foregroundStyle(Color.sunYellow)
         }
-        .padding(.vertical, 14)
-        .padding(.horizontal, 8)
-        .frame(maxWidth: .infinity)
-        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
+        .padding(.vertical, 16)
+        .padding(.horizontal, 22)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.mist))
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(value) \(label)")
+        .accessibilityLabel(tr("Rated %@ out of 5", (4.8).formatted(.number.precision(.fractionLength(1)))))
     }
 }
 
@@ -1104,23 +1110,38 @@ struct LessonIntroPage: View {
     }
 }
 
-/// A short lesson to try, in four taps: the picture and its riddle, the word
-/// revealed like a card turned over, what it means, then a word of praise.
+/// A short lesson to try, in four taps: the word and what it means first,
+/// then where it comes from, then the story behind it, then a word of praise.
 struct LessonDemoPage: View {
     let next: () -> Void
 
     @State private var stage = 0
-    @State private var turned = false
 
     private let lesson: Lesson? = WordTest.lessonToTry?.lesson
 
     private var picture: LessonStep? { lesson?.steps.first { $0.type == "image" } }
     private var wordStep: LessonStep? { lesson?.steps.first { $0.type == "word" } }
+    private var word: String { wordStep?.word ?? lesson?.title ?? "" }
 
-    /// The two passages right after the word: what it means, and where it comes from.
-    private var meaning: [String] {
+    /// The passages that come after the word, in the lesson's order.
+    private var afterWord: [LessonStep] {
         guard let steps = lesson?.steps, let start = steps.firstIndex(where: { $0.type == "word" }) else { return [] }
-        return steps[(start + 1)...].filter { $0.type == "text" }.prefix(2).compactMap(\.text)
+        return Array(steps[(start + 1)...])
+    }
+
+    /// What the word means: the first passage after it.
+    private var definition: String? {
+        afterWord.first { $0.type == "text" }?.text
+    }
+
+    /// Where it comes from: the word cut in two when the lesson does it,
+    /// else the next passage after the meaning.
+    private var etymology: (parts: [String], text: String)? {
+        if let split = afterWord.first(where: { $0.type == "split" }), let text = split.text {
+            return (split.parts ?? [], text)
+        }
+        let texts = afterWord.filter { $0.type == "text" }.compactMap(\.text)
+        return texts.count > 1 ? ([], texts[1]) : nil
     }
 
     private let stages = 4
@@ -1143,9 +1164,9 @@ struct LessonDemoPage: View {
                     if let lesson {
                         TagPill(text: tr("Your first lesson"))
                         switch stage {
-                        case 0: riddle(lesson)
-                        case 1: reveal(lesson)
-                        case 2: meaningView
+                        case 0: definitionView(lesson)
+                        case 1: etymologyView
+                        case 2: story(lesson)
                         default: praise(lesson)
                         }
                     }
@@ -1159,7 +1180,9 @@ struct LessonDemoPage: View {
                                         removal: .opacity))
             }
             .scrollIndicators(.hidden)
-            OnboardingFooter(cta: footer, enabled: stage != 1 || turned, action: advance)
+            .contentShape(Rectangle())
+            .onTapGesture(perform: advance)
+            OnboardingFooter(cta: footer, action: advance)
         }
         .task {
             // Nothing to try without a lesson: the page steps aside.
@@ -1169,111 +1192,135 @@ struct LessonDemoPage: View {
 
     private var footer: String {
         switch stage {
-        case 0: return "Find out"
-        case 1: return turned ? "What does it mean?" : "Tap the card"
+        case 0: return "Where does it come from?"
+        case 1: return "And its story?"
         case 2: return "Got it"
         default: return "Continue"
         }
     }
 
-    private func riddle(_ lesson: Lesson) -> some View {
+    /// The word, how it sounds, and what it means.
+    private func definitionView(_ lesson: Lesson) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Button {
+                Haptics.tap()
+                Speaker.shared.say(word)
+            } label: {
+                VStack(spacing: 8) {
+                    if let kicker = wordStep?.kicker {
+                        Text(kicker.uppercased())
+                            .font(.system(size: 12, weight: .bold))
+                            .tracking(1.4)
+                            .foregroundStyle(Color.brandBlue)
+                    }
+                    Text(word)
+                        .font(.slab(40))
+                        .foregroundStyle(Color.ink)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.5)
+                    if let meta = wordStep?.meta ?? lesson.pronunciation {
+                        HStack(spacing: 6) {
+                            Text(meta)
+                                .font(.figtree(15))
+                                .foregroundStyle(Color.muted)
+                                .multilineTextAlignment(.center)
+                            Image(systemName: "speaker.wave.2.fill")
+                                .font(.system(size: 14, weight: .semibold))
+                                .foregroundStyle(Color.brandBlue)
+                        }
+                    }
+                }
+                .padding(.vertical, 28)
+                .padding(.horizontal, 20)
+                .frame(maxWidth: .infinity)
+                .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color.white))
+                .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 2))
+                .shadow(color: Color.blueDark.opacity(0.12), radius: 14, y: 8)
+            }
+            .buttonStyle(PressStyle())
+            .modifier(Pop(delay: 0.05))
+            section(tr("What it means"), icon: "obj_openbook", text: definition ?? lesson.hook, tint: Color.blueTint)
+                .rise(0.25)
+        }
+        .onAppear { Speaker.shared.say(word) }
+    }
+
+    /// Where the word comes from, its pieces laid side by side when the lesson cuts it.
+    private var etymologyView: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text(tr("Where it comes from"))
+                .font(.slab(26))
+                .rise(0.02)
+            if let parts = etymology?.parts, !parts.isEmpty {
+                HStack(spacing: 8) {
+                    ForEach(Array(parts.enumerated()), id: \.offset) { item, part in
+                        Text(part)
+                            .font(.slab(26))
+                            .foregroundStyle(item == 0 ? Color.white : Color.ink)
+                            .padding(.horizontal, 16)
+                            .padding(.vertical, 12)
+                            .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
+                                .fill(item == 0 ? Color.brandBlue : Color.blueTint))
+                            .modifier(Pop(delay: 0.1 + Double(item) * 0.18))
+                        if item < parts.count - 1 {
+                            Image(systemName: "plus")
+                                .font(.system(size: 15, weight: .bold))
+                                .foregroundStyle(Color.muted)
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 6)
+            }
+            section(nil, icon: "obj_quill", text: etymology?.text ?? definition ?? "", tint: Color.mist)
+                .rise(0.35)
+        }
+    }
+
+    /// The story the word comes from: the picture, then the hook.
+    private func story(_ lesson: Lesson) -> some View {
         VStack(alignment: .leading, spacing: 14) {
+            Text(tr("The story behind it"))
+                .font(.slab(26))
+                .rise(0.02)
             Color.mist
                 .overlay(LessonPicture(name: picture?.asset ?? lesson.cover, fill: true))
                 .clipped()
                 .frame(maxWidth: .infinity)
-                .frame(height: 300)
+                .frame(height: 250)
                 .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
                 .accessibilityLabel(picture?.alt ?? "")
-                .rise(0.05)
+                .rise(0.1)
             Text(LessonText.styled(lesson.hook, size: 19))
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
-                .rise(0.15)
+                .rise(0.25)
         }
     }
 
-    private func reveal(_ lesson: Lesson) -> some View {
-        VStack(spacing: 18) {
-            Text(tr("Which word comes from this story?"))
-                .font(.slab(24))
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .fixedSize(horizontal: false, vertical: true)
-            Button {
-                guard !turned else { return }
-                Haptics.success()
-                withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { turned = true }
-                Speaker.shared.say(wordStep?.word ?? lesson.title)
-            } label: {
-                ZStack {
-                    // The back of the card: a question mark.
-                    RoundedRectangle(cornerRadius: 28, style: .continuous)
-                        .fill(Color.brandBlue)
-                        .overlay(
-                            VStack(spacing: 10) {
-                                Image("obj_magnifier").resizable().scaledToFit().frame(height: 80)
-                                Text(tr("Tap to reveal the word"))
-                                    .font(.figtree(16, .semibold))
-                                    .foregroundStyle(.white)
-                            }
-                        )
-                        .opacity(turned ? 0 : 1)
-                    // The face: the word, how it sounds, what it is.
-                    RoundedRectangle(cornerRadius: 28, style: .continuous)
-                        .fill(Color.white)
-                        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 2))
-                        .overlay(
-                            VStack(spacing: 8) {
-                                if let kicker = wordStep?.kicker {
-                                    Text(kicker.uppercased())
-                                        .font(.system(size: 12, weight: .bold))
-                                        .tracking(1.4)
-                                        .foregroundStyle(Color.brandBlue)
-                                }
-                                Text(wordStep?.word ?? lesson.title)
-                                    .font(.slab(38))
-                                    .foregroundStyle(Color.ink)
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.5)
-                                if let meta = wordStep?.meta ?? lesson.pronunciation {
-                                    Text(meta)
-                                        .font(.figtree(15))
-                                        .foregroundStyle(Color.muted)
-                                        .multilineTextAlignment(.center)
-                                }
-                                Image(systemName: "speaker.wave.2.fill")
-                                    .font(.system(size: 16, weight: .semibold))
-                                    .foregroundStyle(Color.brandBlue)
-                                    .padding(.top, 4)
-                            }
-                            .padding(20)
-                        )
-                        .rotation3DEffect(.degrees(turned ? 0 : -180), axis: (x: 0, y: 1, z: 0))
-                        .opacity(turned ? 1 : 0)
+    private func section(_ title: String?, icon: String, text: String, tint: Color) -> some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(icon)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 34, height: 34)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 6) {
+                if let title {
+                    Text(title.uppercased())
+                        .font(.system(size: 12, weight: .bold))
+                        .tracking(1.2)
+                        .foregroundStyle(Color.brandBlue)
                 }
-                .frame(height: 260)
-                .shadow(color: Color.blueDark.opacity(0.16), radius: 14, y: 8)
-            }
-            .buttonStyle(PressStyle())
-            .rise(0.05)
-        }
-    }
-
-    private var meaningView: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Text(tr("What it means"))
-                .font(.slab(24))
-            ForEach(Array(meaning.enumerated()), id: \.offset) { item, text in
                 Text(LessonText.styled(text, size: 18))
-                    .lineSpacing(6)
+                    .lineSpacing(5)
                     .fixedSize(horizontal: false, vertical: true)
-                    .padding(16)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous)
-                        .fill(item == 0 ? Color.blueTint : Color.mist))
-                    .rise(0.05 + Double(item) * 0.15)
             }
+            Spacer(minLength: 0)
         }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(tint))
     }
 
     private func praise(_ lesson: Lesson) -> some View {
@@ -1286,8 +1333,7 @@ struct LessonDemoPage: View {
                 .frame(maxWidth: .infinity)
                 .fixedSize(horizontal: false, vertical: true)
                 .rise(0.1)
-            Text(tr("« %@ » is now yours. Every lesson goes on with its history, examples and a quick game.",
-                    wordStep?.word ?? lesson.title))
+            Text(tr("« %@ » is now yours. Every lesson goes on with its history, examples and a quick game.", word))
                 .font(.figtree(17))
                 .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)
@@ -1298,7 +1344,6 @@ struct LessonDemoPage: View {
     }
 
     private func advance() {
-        if stage == 1 && !turned { return }
         if stage >= stages - 1 {
             Analytics.track("onboarding_lesson_demo_done", ["id": lesson?.id ?? ""])
             next()

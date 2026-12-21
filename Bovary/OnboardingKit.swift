@@ -337,11 +337,28 @@ struct OnboardingFooter: View {
     var enabled: Bool = true
     /// Already translated.
     var footnote: String? = nil
+    /// A quieter way out under the button ("Don't enable"), a translation key.
+    var secondary: String? = nil
+    var secondaryAction: (() -> Void)? = nil
     let action: () -> Void
 
     var body: some View {
         VStack(spacing: 8) {
             PrimaryButton(title: cta, enabled: enabled, haptic: false, action: action)
+            if let secondary, let secondaryAction {
+                Button {
+                    Haptics.tap()
+                    secondaryAction()
+                } label: {
+                    Text(tr(secondary))
+                        .font(.figtree(16, .semibold))
+                        .foregroundStyle(Color.muted)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 40)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(PressStyle())
+            }
             if let footnote {
                 Text(footnote)
                     .font(.figtree(13))
@@ -378,6 +395,9 @@ struct OnboardingPage<Content: View>: View {
     let cta: String
     var enabled: Bool = true
     var footnote: String? = nil
+    /// A quieter way out under the button, a translation key, and what it does.
+    var secondary: String? = nil
+    var secondaryAction: (() -> Void)? = nil
     let next: () -> Void
     @ViewBuilder let content: () -> Content
 
@@ -406,7 +426,8 @@ struct OnboardingPage<Content: View>: View {
                 .scrollDismissesKeyboard(.interactively)
                 .scrollClipDisabled(bleed)
             }
-            OnboardingFooter(cta: cta, enabled: enabled, footnote: footnote, action: next)
+            OnboardingFooter(cta: cta, enabled: enabled, footnote: footnote, secondary: secondary,
+                             secondaryAction: secondaryAction, action: next)
                 .background(Color.white)
         }
     }
