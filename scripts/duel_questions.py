@@ -180,6 +180,41 @@ def gives_away(name, text):
 
 # MARK: - Questions
 
+# Language consistency: a duel in Hebrew shows Hebrew, a duel in French shows French.
+# Lessons keep some lines in their original language (Cicero's Latin, Truth's English…);
+# such a line is the same string in the lessons of many languages, so it is left out of
+# every pool. In the non-Latin scripts, any Latin word outside an etymology is left out too.
+NON_LATIN = {"ar", "he", "ja", "el", "ru"}
+_UNTRANSLATED = None
+
+
+def untranslated():
+    global _UNTRANSLATED
+    if _UNTRANSLATED is None:
+        seen = {}
+        for code in LANGS:
+            texts = set()
+            for l in load(f"lessons_{code}.json"):
+                texts.add(clean(l.get("title")))
+                line = first_quote(l)
+                if line:
+                    texts.add(line)
+            for t in texts:
+                if t and len(t) > 6:
+                    seen[t] = seen.get(t, 0) + 1
+        _UNTRANSLATED = {t for t, n in seen.items() if n >= 4}
+    return _UNTRANSLATED
+
+
+def foreign(lang, prompt, texts):
+    texts = [t for t in texts if t and not t.startswith("#")]
+    if any(t in untranslated() for t in texts):
+        return True
+    if lang in NON_LATIN and prompt != "word_origin":
+        return any(re.search(r"[A-Za-z]{2,}", t) for t in texts)
+    return False
+
+
 class Pool:
     def __init__(self, lang):
         self.lang = lang
@@ -236,6 +271,8 @@ class Pool:
         qid = f"{self.lang}:{subject}:{prompt}:{key}"
         qid = qid if len(qid) <= 120 else qid[:100] + hashlib.sha1(qid.encode()).hexdigest()[:12]
         if qid in self.ids or question is None:
+            return
+        if foreign(self.lang, prompt, [question, detail] + list(options or [])):
             return
         self.ids.add(qid)
         self.rows.append(dict(id=qid, lang=self.lang, level=max(1, min(8, level)), kind=kind, subject=subject,
