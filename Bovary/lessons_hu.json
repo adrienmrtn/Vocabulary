@@ -8073,6 +8073,301 @@
   ]
  },
  {
+  "id": "hu-petofi-nemzeti-dal-1848",
+  "kind": "speech",
+  "title": "Esküszünk!",
+  "hand": "Petőfi Sándor, 1848",
+  "hook": "Esős márciusi reggel, fiatalok a pesti utcákon. **Egy huszonöt éves költő verse egy nap alatt forradalmat csinál.**",
+  "cover": "lesson_p_petofi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1848. MÁRCIUS 15.",
+    "title": "Esküszünk!"
+   },
+   {
+    "type": "text",
+    "text": "1848 tavasza. Párizsban és Bécsben forradalom tör ki. Pesten a Pilvax kávéházban fiatalok gyűlnek össze."
+   },
+   {
+    "type": "text",
+    "text": "Március 15-én Petőfi Sándor és társai végigjárják a várost. Petőfi a hagyomány szerint a Nemzeti Múzeum lépcsőjén is elszavalja friss versét, a *Nemzeti dalt*."
+   },
+   {
+    "type": "text",
+    "text": "Minden versszak után a tömeg ismétli:"
+   },
+   {
+    "type": "quote",
+    "quote": "„A magyarok istenére / Esküszünk, / Esküszünk, hogy rabok tovább / Nem leszünk!”"
+   },
+   {
+    "type": "text",
+    "text": "A refrén ==közös eskü==: a tömeg nem hallgatja, hanem kimondja a verset."
+   },
+   {
+    "type": "text",
+    "text": "Aznap cenzúra nélkül kinyomtatják a verset és a 12 pontot a Landerer-nyomdában. Ez a sajtószabadság első napja."
+   },
+   {
+    "type": "text",
+    "text": "Március 15. ma nemzeti ünnep. A vers első sorát, a „Talpra magyar”-t mindenki ismeri."
+   }
+  ]
+ },
+ {
+  "id": "hu-12-pont-1848",
+  "kind": "speech",
+  "title": "Mit kíván a magyar nemzet",
+  "hand": "Márciusi ifjak, 1848",
+  "hook": "Tizenkét rövid követelés egyetlen lapon. **A bevezető mondatban benne van az egész forradalom.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1848. MÁRCIUS 15.",
+    "title": "Mit kíván a magyar nemzet"
+   },
+   {
+    "type": "text",
+    "text": "A márciusi ifjak, köztük Irinyi József, megfogalmazzák követeléseiket."
+   },
+   {
+    "type": "text",
+    "text": "Az első pont a sajtószabadság, az utolsó Erdély és Magyarország uniója. Előttük egyetlen mondat áll:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Mit kíván a magyar nemzet. Legyen béke, szabadság és egyetértés.”"
+   },
+   {
+    "type": "text",
+    "text": "Három főnév: ==béke, szabadság, egyetértés==. Rövid, könnyen megjegyezhető."
+   },
+   {
+    "type": "text",
+    "text": "A lapot a tömeg kezéből kézbe adja. Este a Helytartótanács enged a követeléseknek."
+   },
+   {
+    "type": "text",
+    "text": "A 12 pont mintája lett az 1956-os egyetemi pontoknak is."
+   }
+  ]
+ },
+ {
+  "id": "hu-kossuth-megadjuk-1848",
+  "kind": "speech",
+  "title": "Leborulok a nemzet nagysága előtt",
+  "hand": "Kossuth Lajos, 1848",
+  "hook": "A pénzügyminiszter katonát és pénzt kér az országgyűléstől. **A képviselők felállnak, mielőtt befejezné.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1848. JÚLIUS 11.",
+    "title": "Leborulok a nemzet nagysága előtt"
+   },
+   {
+    "type": "text",
+    "text": "1848 nyara. Délen fegyveres harcok kezdődnek, Bécs egyre ellenségesebb."
+   },
+   {
+    "type": "text",
+    "text": "Kossuth Lajos betegen lép a szónoki emelvényre, és kétszázezer katonát meg pénzt kér a haza védelmére."
+   },
+   {
+    "type": "text",
+    "text": "Nyáry Pál felugrik és felkiált: „Megadjuk!” Az egész terem vele kiált. Kossuth meghatottan feleli:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Leborulok a nemzet nagysága előtt!”"
+   },
+   {
+    "type": "text",
+    "text": "A beszéd ereje a ==közös cselekvésben== van: a hallgatók maguk adják meg a választ."
+   },
+   {
+    "type": "text",
+    "text": "Ebből a döntésből születik a honvédsereg."
+   },
+   {
+    "type": "text",
+    "text": "Kossuth később kormányzó lesz, majd emigrációba kényszerül. Torinóban hal meg 1894-ben."
+   }
+  ]
+ },
+ {
+  "id": "hu-batthyany-1849",
+  "kind": "speech",
+  "title": "Éljen a haza!",
+  "hand": "Batthyány Lajos, 1849",
+  "hook": "Az első felelős magyar miniszterelnök a kivégzés előtt. **Utolsó szavai egy ország fájdalmát fogják össze.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1849. OKTÓBER 6.",
+    "title": "Éljen a haza!"
+   },
+   {
+    "type": "text",
+    "text": "1849 augusztusában a szabadságharc elbukik. Az osztrák bosszú kegyetlen."
+   },
+   {
+    "type": "text",
+    "text": "Október 6-án Aradon kivégzik a honvédsereg tizenhárom tábornokát. Ugyanazon a napon Pesten agyonlövik Batthyány Lajost, az első felelős kormány vezetőjét."
+   },
+   {
+    "type": "text",
+    "text": "A hagyomány szerint utolsó szavai:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Éljen a haza!”"
+   },
+   {
+    "type": "text",
+    "text": "Három szó, ==és egy egész élet összegzése==."
+   },
+   {
+    "type": "text",
+    "text": "Október 6. ma nemzeti gyásznap."
+   },
+   {
+    "type": "text",
+    "text": "Kivégzésének helyén Pesten ma örökmécses ég."
+   }
+  ]
+ },
+ {
+  "id": "hu-nagy-imre-elvtarsak-1956",
+  "kind": "speech",
+  "title": "Nem vagyunk elvtársak!",
+  "hand": "Nagy Imre, 1956",
+  "hook": "Este a Parlament előtt tömeg vár. A politikus rossz szóval kezdi. **A közönség azonnal kijavítja.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1956. OKTÓBER 23.",
+    "title": "Nem vagyunk elvtársak!"
+   },
+   {
+    "type": "text",
+    "text": "1956. október 23. Egyetemisták tüntetése forradalommá nő. Este több tízezren várnak a Parlament előtt."
+   },
+   {
+    "type": "text",
+    "text": "A tömeg Nagy Imrét követeli, a reformokért félreállított kommunista politikust."
+   },
+   {
+    "type": "text",
+    "text": "Nagy kilép az erkélyre, és a megszokott párt-megszólítással kezd: „Elvtársak!” A tömeg visszakiált:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Nem vagyunk elvtársak!”"
+   },
+   {
+    "type": "text",
+    "text": "Egy szó elég volt, hogy kiderüljön: ==a régi nyelv már nem működik==."
+   },
+   {
+    "type": "text",
+    "text": "Nagy Imre napok alatt a forradalom miniszterelnöke lesz."
+   },
+   {
+    "type": "text",
+    "text": "Tanulság minden szónoknak: a megszólítás nem formalitás. Az első szóval eldöntöd, kihez beszélsz."
+   }
+  ]
+ },
+ {
+  "id": "hu-nagy-imre-radio-1956",
+  "kind": "speech",
+  "title": "A kormány a helyén van",
+  "hand": "Nagy Imre, 1956",
+  "hook": "Hajnal, szovjet tankok a fővárosban. **A miniszterelnök néhány mondatban szól az országhoz és a világhoz.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1956. NOVEMBER 4.",
+    "title": "A kormány a helyén van"
+   },
+   {
+    "type": "text",
+    "text": "November 4-én hajnalban a szovjet hadsereg megtámadja Budapestet."
+   },
+   {
+    "type": "text",
+    "text": "Reggel a rádióban Nagy Imre hangja szól:"
+   },
+   {
+    "type": "quote",
+    "quote": "„Itt Nagy Imre beszél, a Magyar Népköztársaság Minisztertanácsának elnöke. Ma hajnalban a szovjet csapatok támadást indítottak fővárosunk ellen azzal a nyilvánvaló szándékkal, hogy megdöntsék a törvényes magyar demokratikus kormányt. Csapataink harcban állnak. A kormány a helyén van. Ezt közlöm az ország népével és a világ közvéleményével.”"
+   },
+   {
+    "type": "text",
+    "text": "A mondatok ==rövidek és tényszerűek==. Nincs bennük pátosz, csak a helyzet."
+   },
+   {
+    "type": "text",
+    "text": "A forradalmat leverik. Nagy Imrét 1958-ban titkos perben elítélik és kivégzik."
+   },
+   {
+    "type": "text",
+    "text": "1989. június 16-án százezrek vesznek részt újratemetésén a Hősök terén."
+   }
+  ]
+ },
+ {
+  "id": "hu-koztarsasag-1989",
+  "kind": "speech",
+  "title": "A Magyar Köztársaság",
+  "hand": "Szűrös Mátyás, 1989",
+  "hook": "Pontosan harminchárom évvel a forradalom után. **A Parlament ablakából új államot hirdetnek.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "NAGY BESZÉD · 1989. OKTÓBER 23.",
+    "title": "A Magyar Köztársaság"
+   },
+   {
+    "type": "text",
+    "text": "1989 ősze. A kerekasztal-tárgyalások után az országgyűlés módosítja az alkotmányt."
+   },
+   {
+    "type": "text",
+    "text": "Október 23-án, a forradalom évfordulóján, Szűrös Mátyás ideiglenes köztársasági elnök kikiáltja a köztársaságot. Az új alkotmányszöveg szerint:"
+   },
+   {
+    "type": "quote",
+    "quote": "„A Magyar Köztársaság független, demokratikus jogállam.”"
+   },
+   {
+    "type": "text",
+    "text": "A dátum választása ==üzenet==: az új állam 1956 örököse."
+   },
+   {
+    "type": "text",
+    "text": "Fél évvel később szabad választások következnek."
+   },
+   {
+    "type": "text",
+    "text": "Október 23. ma kettős nemzeti ünnep: a forradalomé és a köztársaságé."
+   }
+  ]
+ },
+ {
   "id": "hűvös",
   "kind": "word",
   "title": "hűvös",
@@ -11616,6 +11911,750 @@
    {
     "type": "text",
     "text": "Egy vitában próbáld ki: „nem tudom, magyarázd el”. Gyakran ez a legokosabb lépés."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-kolcsey-huszt",
+  "kind": "quote",
+  "title": "Hass, alkoss, gyarapíts",
+  "hand": "Kölcsey Ferenc, 1831",
+  "hook": "Romos vár, éjfél, egy szellem szól. **Egyetlen sor, ami cselekvésre szólít.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1831",
+    "title": "Hass, alkoss, gyarapíts"
+   },
+   {
+    "type": "text",
+    "text": "Kölcsey Ferenc, a *Himnusz* szerzője, rövid epigrammát ír Huszt váráról."
+   },
+   {
+    "type": "text",
+    "text": "A romok között egy rémalak szól a vándorhoz, és nem sírni hívja, hanem dolgozni:",
+    "note": "Kölcsey Ferenc, *Huszt*, 1831."
+   },
+   {
+    "type": "quote",
+    "quote": "„Hass, alkoss, gyarapíts: s a haza fényre derül!”"
+   },
+   {
+    "type": "text",
+    "text": "Három ige ==fokozódó sorban==: hatni, alkotni, gyarapítani."
+   },
+   {
+    "type": "text",
+    "text": "A sor a reformkor jelmondata lett."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-arany-toldi",
+  "kind": "quote",
+  "title": "Ég a napmelegtől",
+  "hand": "Arany János, 1846",
+  "hook": "Nyári hőség, magyar puszta, egy erős legény. **A Toldi első sora a magyar irodalom egyik legismertebb képe.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1846",
+    "title": "Ég a napmelegtől"
+   },
+   {
+    "type": "text",
+    "text": "Arany János a *Toldi*val nyerte meg a Kisfaludy Társaság pályázatát. Petőfi lelkes levélben köszöntötte."
+   },
+   {
+    "type": "text",
+    "text": "A mű így kezdődik:",
+    "note": "Arany János, *Toldi*, első ének, 1846."
+   },
+   {
+    "type": "quote",
+    "quote": "„Ég a napmelegtől a kopár szík sarja”"
+   },
+   {
+    "type": "text",
+    "text": "A szík ==szikes, sós talaj== az Alföldön."
+   },
+   {
+    "type": "text",
+    "text": "A hőségben egyedül Toldi Miklós dolgozik: már az első kép elárulja az erejét."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-arany-csaladi-kor",
+  "kind": "quote",
+  "title": "Este van, este van",
+  "hand": "Arany János, 1851",
+  "hook": "Falusi este, család a tűz körül. **Egy egész világ nyugalma két szóban.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1851",
+    "title": "Este van, este van"
+   },
+   {
+    "type": "text",
+    "text": "A *Családi kör* egy paraszti ház estéjét festi le: munkából hazatérő apa, gyerekek, macska, tücsök."
+   },
+   {
+    "type": "text",
+    "text": "A vers refrénje:",
+    "note": "Arany János, *Családi kör*, 1851."
+   },
+   {
+    "type": "quote",
+    "quote": "„Este van, este van: kiki nyugalomba!”"
+   },
+   {
+    "type": "text",
+    "text": "Az ismétlés ==ringató ritmust== ad."
+   },
+   {
+    "type": "text",
+    "text": "A vers 1849 után íródott: a csendes családi kép mögött ott a vereség utáni gyász."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-petofi-szeptember",
+  "kind": "quote",
+  "title": "Szeptember végén",
+  "hand": "Petőfi Sándor, 1847",
+  "hook": "Nászút Koltón, a költő huszonnégy éves. **Mégis a halálról és a feleség hűségéről ír.**",
+  "cover": "lesson_p_petofi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1847",
+    "title": "Szeptember végén"
+   },
+   {
+    "type": "text",
+    "text": "Petőfi 1847 szeptemberében veszi feleségül Szendrey Júliát. A mézesheteket Koltón töltik."
+   },
+   {
+    "type": "text",
+    "text": "Ott írja egyik legszebb versét:",
+    "note": "Petőfi Sándor, *Szeptember végén*, Koltó, 1847."
+   },
+   {
+    "type": "quote",
+    "quote": "„Még nyílnak a völgyben a kerti virágok”"
+   },
+   {
+    "type": "text",
+    "text": "A virágzó völgy és a havas bérc ==a fiatalság és az öregség képe==."
+   },
+   {
+    "type": "text",
+    "text": "Két év múlva Petőfi elesik a segesvári csatában."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-petofi-alfold",
+  "kind": "quote",
+  "title": "Mit nekem te zordon Kárpátoknak",
+  "hand": "Petőfi Sándor, 1844",
+  "hook": "A romantika a hegyeket szereti. **Petőfi a síkságot választja.**",
+  "cover": "lesson_p_petofi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1844",
+    "title": "Mit nekem te zordon Kárpátoknak"
+   },
+   {
+    "type": "text",
+    "text": "A romantikus költők a vad hegyeket és szakadékokat csodálták."
+   },
+   {
+    "type": "text",
+    "text": "Petőfi az Alföld fia. Versét kihívással kezdi:",
+    "note": "Petőfi Sándor, *Az alföld*, 1844."
+   },
+   {
+    "type": "quote",
+    "quote": "„Mit nekem te zordon Kárpátoknak / Fenyvesekkel vadregényes tája!”"
+   },
+   {
+    "type": "text",
+    "text": "Petőfi ==szembefordul a divattal== és a szülőföld egyszerű szépségét énekli."
+   },
+   {
+    "type": "text",
+    "text": "A vers a délibábot, a ménest és a tanyát teszi költészetté."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-petofi-janos-vitez",
+  "kind": "quote",
+  "title": "Tüzesen süt le a nyári nap",
+  "hand": "Petőfi Sándor, 1845",
+  "hook": "Juhászbojtár a patakparton. **Innen indul a magyar mesék legnagyobb utazása.**",
+  "cover": "lesson_p_petofi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1845",
+    "title": "Tüzesen süt le a nyári nap"
+   },
+   {
+    "type": "text",
+    "text": "A *János vitéz* népmesei elbeszélő költemény. Kukorica Jancsi a francia királyságon, Tündérországon át keresi elveszett szerelmét, Iluskát."
+   },
+   {
+    "type": "text",
+    "text": "Így kezdődik:",
+    "note": "Petőfi Sándor, *János vitéz*, 1845."
+   },
+   {
+    "type": "quote",
+    "quote": "„Tüzesen süt le a nyári nap sugára / Az ég tetejéről a juhászbojtárra.”"
+   },
+   {
+    "type": "text",
+    "text": "A páros rímek ==népdal-ritmusa== könnyen megjegyezhető."
+   },
+   {
+    "type": "text",
+    "text": "Kacsóh Pongrác daljátékot írt belőle 1904-ben."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-petofi-egy-gondolat",
+  "kind": "quote",
+  "title": "Egy gondolat bánt engemet",
+  "hand": "Petőfi Sándor, 1846",
+  "hook": "A költő nem akar ágyban meghalni. **Három évvel később a csatatéren hal meg.**",
+  "cover": "lesson_p_petofi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_petofi",
+    "alt": "Petőfi Sándor portréja",
+    "caption": "Petőfi Sándor · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1846",
+    "title": "Egy gondolat bánt engemet"
+   },
+   {
+    "type": "text",
+    "text": "Petőfi a szabadságért vívott háborúban akar meghalni, nem lassú betegségben."
+   },
+   {
+    "type": "text",
+    "text": "A vers első sorai:",
+    "note": "Petőfi Sándor, *Egy gondolat bánt engemet…*, 1846."
+   },
+   {
+    "type": "quote",
+    "quote": "„Egy gondolat bánt engemet: / Ágyban, párnák közt halni meg!”"
+   },
+   {
+    "type": "text",
+    "text": "A vers ==látomás==: a világszabadság csatájában akar elesni."
+   },
+   {
+    "type": "text",
+    "text": "1849 júliusában Segesvárnál tűnik el. Sírját nem ismerjük."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-ady-orizem",
+  "kind": "quote",
+  "title": "Őrizem a szemed",
+  "hand": "Ady Endre, 1916",
+  "hook": "Háború, betegség, öregedő költő. **Egy szerelmes vers a legegyszerűbb mozdulatról: kézfogás.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1916",
+    "title": "Őrizem a szemed"
+   },
+   {
+    "type": "text",
+    "text": "Ady Endre az első világháború idején feleségéhez, Csinszkához ír."
+   },
+   {
+    "type": "text",
+    "text": "A vers kezdete:",
+    "note": "Ady Endre, *Őrizem a szemed*, 1916."
+   },
+   {
+    "type": "quote",
+    "quote": "„Már vénülő kezemmel / Fogom meg a kezedet”"
+   },
+   {
+    "type": "text",
+    "text": "A szerelem itt ==menedék==, nem szenvedély."
+   },
+   {
+    "type": "text",
+    "text": "Ady 1919 januárjában, 41 évesen hal meg."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-jozsef-attila-tiszta-szivvel",
+  "kind": "quote",
+  "title": "Tiszta szívvel",
+  "hand": "József Attila, 1925",
+  "hook": "Húszéves egyetemista verse egy folyóiratban. **Professzora kijelenti, hogy amíg ő ott van, tanár nem lesz belőle.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1925",
+    "title": "Tiszta szívvel"
+   },
+   {
+    "type": "text",
+    "text": "József Attila Szegeden tanul tanárnak. A *Tiszta szívvel* című verse lázadó és szegény."
+   },
+   {
+    "type": "text",
+    "text": "Így kezdődik:",
+    "note": "József Attila, *Tiszta szívvel*, 1925."
+   },
+   {
+    "type": "quote",
+    "quote": "„Nincsen apám, se anyám, / se istenem, se hazám”"
+   },
+   {
+    "type": "text",
+    "text": "A tagadások sora ==fokozás==: egyre többet veszít a beszélő."
+   },
+   {
+    "type": "text",
+    "text": "Horger Antal professzor kizárta a tanári pályáról. Ma a vers a magyar líra klasszikusa."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-jozsef-attila-mama",
+  "kind": "quote",
+  "title": "Mama",
+  "hand": "József Attila, 1934",
+  "hook": "A költő anyja 1919-ben halt meg, amikor fia tizennégy éves volt. **Évtizedekkel később egy verssel tér vissza hozzá.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1934",
+    "title": "Mama"
+   },
+   {
+    "type": "text",
+    "text": "József Attila anyja mosónő volt, aki a fiát egyedül nevelte, és korán meghalt."
+   },
+   {
+    "type": "text",
+    "text": "A *Mama* így kezdődik:",
+    "note": "József Attila, *Mama*, 1934."
+   },
+   {
+    "type": "quote",
+    "quote": "„Már egy hete csak a mamára / gondolok mindig, meg-megállva.”"
+   },
+   {
+    "type": "text",
+    "text": "A ==meg-megállva== mozdulat: a gondolat újra és újra megállítja."
+   },
+   {
+    "type": "text",
+    "text": "A versben a mama ruhát visz fel a padlásra, és egyre nagyobb lesz, végül az égig ér."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-kosztolanyi-vendeg",
+  "kind": "quote",
+  "title": "Vendége voltam",
+  "hand": "Kosztolányi Dezső, 1933",
+  "hook": "Hajnal, álmatlanság, csillagos ég. **Egy vers, amely az életet egy bálhoz hasonlítja.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1933",
+    "title": "Vendége voltam"
+   },
+   {
+    "type": "text",
+    "text": "A *Hajnali részegség*ben a költő éjjel kinéz az ablakon, és meglátja a csillagokat, mint egy bálban vendégeket."
+   },
+   {
+    "type": "text",
+    "text": "A vers vége:",
+    "note": "Kosztolányi Dezső, *Hajnali részegség*, 1933."
+   },
+   {
+    "type": "quote",
+    "quote": "„hogy egy nagy ismeretlen Úrnak / vendége voltam.”"
+   },
+   {
+    "type": "text",
+    "text": "Az élet ==vendégség==: nem a miénk, csak meghívást kaptunk."
+   },
+   {
+    "type": "text",
+    "text": "Kosztolányi a magyar nyelv egyik legnagyobb mestere volt."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-pal-utcai-einstand",
+  "kind": "quote",
+  "title": "Einstand!",
+  "hand": "Molnár Ferenc, 1906",
+  "hook": "Grundon játszó fiúk, erősebb kamaszok. **Egy német szó, ami a gyengék kifosztását jelenti.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1906",
+    "title": "Einstand!"
+   },
+   {
+    "type": "text",
+    "text": "*A Pál utcai fiúk*ban a nagyobb fiúk, a Pásztor testvérek elveszik a kisebbek golyóit."
+   },
+   {
+    "type": "text",
+    "text": "Ezt egyetlen szóval teszik:",
+    "note": "Molnár Ferenc, *A Pál utcai fiúk*, 1906."
+   },
+   {
+    "type": "quote",
+    "quote": "„Einstand!”"
+   },
+   {
+    "type": "text",
+    "text": "Az einstand ==a gyengébb kifosztása erőből==, a pesti diáknyelv szava volt."
+   },
+   {
+    "type": "text",
+    "text": "A regényt több tucat nyelvre fordították, Nemecsek alakja világszerte ismert."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-vorosmarty-konyvtar",
+  "kind": "quote",
+  "title": "Ment-e a könyvek által a világ elébb?",
+  "hand": "Vörösmarty Mihály, 1844",
+  "hook": "A költő a könyvtárban kételkedik. **Kérdés, amit minden olvasó feltesz magának.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1844",
+    "title": "Ment-e a könyvek által a világ elébb?"
+   },
+   {
+    "type": "text",
+    "text": "Vörösmarty a *Szózat* szerzője. A *Gondolatok a könyvtárban* című versében a könyvek értelmét vizsgálja."
+   },
+   {
+    "type": "text",
+    "text": "Nyitó kérdése:",
+    "note": "Vörösmarty Mihály, *Gondolatok a könyvtárban*, 1844."
+   },
+   {
+    "type": "quote",
+    "quote": "„Ment-e a könyvek által a világ elébb?”"
+   },
+   {
+    "type": "text",
+    "text": "Válasza kettős: a nyomor nem tűnt el, de ==dolgozni kell mégis==."
+   },
+   {
+    "type": "text",
+    "text": "A vers végén felel: „Mi dolgunk a világon? küzdeni / Erőnk szerint a legnemesbekért.“"
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-pilinszky-negysoros",
+  "kind": "quote",
+  "title": "Négysoros",
+  "hand": "Pilinszky János",
+  "hook": "Négy sor, ami egy egész világot fest le. **A legrövidebb magyar versek egyike.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 20. SZÁZAD",
+    "title": "Négysoros"
+   },
+   {
+    "type": "text",
+    "text": "Pilinszky János a háború után ír szűkszavú, sűrű verseket."
+   },
+   {
+    "type": "text",
+    "text": "A *Négysoros* első sora:",
+    "note": "Pilinszky János, *Négysoros*."
+   },
+   {
+    "type": "quote",
+    "quote": "„Alvó szegek a jéghideg homokban.”"
+   },
+   {
+    "type": "text",
+    "text": "A kép ==hideg és mozdulatlan==. A szög a keresztre feszítést is idézi."
+   },
+   {
+    "type": "text",
+    "text": "Pilinszky költészete a 20. századi szenvedés tanúja."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-kertesz-sorstalansag",
+  "kind": "quote",
+  "title": "A koncentrációs táborok boldogságáról",
+  "hand": "Kertész Imre, 1975",
+  "hook": "Egy kamasz megjárja Auschwitzot és Buchenwaldot. **A regény utolsó mondata megdöbbenti az olvasót.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1975",
+    "title": "A koncentrációs táborok boldogságáról"
+   },
+   {
+    "type": "text",
+    "text": "Kertész Imre tizennégy évesen került koncentrációs táborba. A *Sorstalanság* hőse, Köves Gyuri, ugyanezt az utat járja be."
+   },
+   {
+    "type": "text",
+    "text": "Hazatérve azt mondja, legközelebb erről kell majd beszélnie:",
+    "note": "Kertész Imre, *Sorstalanság*, 1975, utolsó mondat."
+   },
+   {
+    "type": "quote",
+    "quote": "„a koncentrációs táborok boldogságáról”"
+   },
+   {
+    "type": "text",
+    "text": "A ==paradoxon== felháborító és igaz: a borzalom közepén is voltak pillanatok, amelyeket a túlélő nem tagadhat meg."
+   },
+   {
+    "type": "text",
+    "text": "Kertész Imre 2002-ben irodalmi Nobel-díjat kapott."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-juhasz-anna",
+  "kind": "quote",
+  "title": "Milyen volt szőkesége",
+  "hand": "Juhász Gyula, 1926",
+  "hook": "Egy színésznő, akit a költő évtizedekig szeretett. **És már a hajszínére sem emlékszik.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1926",
+    "title": "Milyen volt szőkesége"
+   },
+   {
+    "type": "text",
+    "text": "Juhász Gyula fiatalon beleszeretett Sárvári Anna színésznőbe. Egész életében írt hozzá verseket."
+   },
+   {
+    "type": "text",
+    "text": "Az egyik így kezdődik:",
+    "note": "Juhász Gyula, *Anna örök*, 1926."
+   },
+   {
+    "type": "quote",
+    "quote": "„Milyen volt szőkesége, nem tudom már”"
+   },
+   {
+    "type": "text",
+    "text": "A felejtés ==a szerelem erejét mutatja==: a részletek elmúlnak, az érzés megmarad."
+   },
+   {
+    "type": "text",
+    "text": "A vers zárósora: „Anna örök“."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-szent-gyorgyi-felfedezes",
+  "kind": "quote",
+  "title": "Látni, amit mindenki látott",
+  "hand": "Szent-Györgyi Albert",
+  "hook": "A C-vitamin felfedezője a tudományról. **Egy mondat, ami minden felfedezésre igaz.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 20. SZÁZAD",
+    "title": "Látni, amit mindenki látott"
+   },
+   {
+    "type": "text",
+    "text": "Szent-Györgyi Albert Szegeden paprikából vonta ki a C-vitamint, és 1937-ben Nobel-díjat kapott."
+   },
+   {
+    "type": "text",
+    "text": "Neki tulajdonítják ezt a mondatot:",
+    "note": "Szent-Györgyi Albertnek tulajdonítva."
+   },
+   {
+    "type": "quote",
+    "quote": "„A felfedezés annyi, mint látni azt, amit mindenki látott, és gondolni azt, amire senki sem gondolt.”"
+   },
+   {
+    "type": "text",
+    "text": "A mondat ==két párhuzamos tagból== áll: látni / gondolni."
+   },
+   {
+    "type": "text",
+    "text": "Szegedi paprika és Nobel-díj: a világ egyik legízletesebb tudományos története."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-balassi-vitezek",
+  "kind": "quote",
+  "title": "Vitézek, mi lehet",
+  "hand": "Balassi Bálint, 16. század",
+  "hook": "Reneszánsz katona-költő a török elleni végvárakban. **Az első magyar vers a katonaélet szépségéről.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 16. SZÁZAD",
+    "title": "Vitézek, mi lehet"
+   },
+   {
+    "type": "text",
+    "text": "Balassi Bálint a végvárakban harcolt a törökök ellen, és 1594-ben Esztergom ostrománál halt meg."
+   },
+   {
+    "type": "text",
+    "text": "Az *Egy katonaének* kezdete:",
+    "note": "Balassi Bálint, *Egy katonaének*."
+   },
+   {
+    "type": "quote",
+    "quote": "„Vitézek, mi lehet / E széles föld felett / Szebb dolog az végeknél?”"
+   },
+   {
+    "type": "text",
+    "text": "A ==végek== a török határ menti várak."
+   },
+   {
+    "type": "text",
+    "text": "Balassi a magyar nyelvű műköltészet megteremtője."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-zrinyi-ne-bantsd",
+  "kind": "quote",
+  "title": "Ne bántsd a magyart!",
+  "hand": "Zrínyi Miklós, 1661",
+  "hook": "Hadvezér és költő, Szigetvár hősének dédunokája. **Röpirata egy jelmondattal végződik.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 1661",
+    "title": "Ne bántsd a magyart!"
+   },
+   {
+    "type": "text",
+    "text": "Zrínyi Miklós, a horvát–magyar főúr, a *Szigeti veszedelem* szerzője, prózai röpiratot ír a török elleni összefogásért."
+   },
+   {
+    "type": "text",
+    "text": "A mű jelmondata:",
+    "note": "Zrínyi Miklós, *Az török áfium ellen való orvosság*, 1661."
+   },
+   {
+    "type": "quote",
+    "quote": "„Ne bántsd a magyart!”"
+   },
+   {
+    "type": "text",
+    "text": "Az ==áfium== ópiumot jelent: a török méreg ellen kell orvosság."
+   },
+   {
+    "type": "text",
+    "text": "Zrínyi 1664-ben vadászbalesetben halt meg."
+   }
+  ]
+ },
+ {
+  "id": "quote-hu-tamasi-otthon",
+  "kind": "quote",
+  "title": "Valahol otthon legyünk benne",
+  "hand": "Tamási Áron",
+  "hook": "Erdélyi székely fiú, aki bejárja a világot. **A trilógia vége egy egyszerű mondat az otthonról.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "HÍRES IDÉZET · 20. SZÁZAD",
+    "title": "Valahol otthon legyünk benne"
+   },
+   {
+    "type": "text",
+    "text": "Tamási Áron Ábel-trilógiájában egy székely fiú az erdőtől Amerikáig jut el."
+   },
+   {
+    "type": "text",
+    "text": "A végén megfogalmazza, miért vagyunk a világon:",
+    "note": "Tamási Áron, *Ábel Amerikában*."
+   },
+   {
+    "type": "quote",
+    "quote": "„Azért vagyunk a világon, hogy valahol otthon legyünk benne.”"
+   },
+   {
+    "type": "text",
+    "text": "A mondat ==egyszerű és filozófiai== egyszerre."
+   },
+   {
+    "type": "text",
+    "text": "Tamási sírja Farkaslakán, szülőfalujában van."
    }
   ]
  }
