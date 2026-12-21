@@ -886,5 +886,1193 @@
    ],
    "answer": 2
   }
+ },
+ {
+  "id": "sk-robit-z-komara-somara",
+  "expression": "Robiť z komára somára",
+  "meaning": "Zveličovať maličkosť.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ľudová reč",
+  "hook": "Ako sa z komára stane somár?",
+  "story": [
+   {
+    "title": "Rým, ktorý sedí",
+    "text": "Slovenčina spojila dve zvieratá, ktoré sa rýmujú: drobného komára a veľkého somára. Rozdiel vo veľkosti je obrovský."
+   },
+   {
+    "title": "Prehnané reči",
+    "text": "Česi robia z komára ťavu, iní z muchy slona. Slovenská verzia má navyše vtip rýmu."
+   }
+  ],
+  "today": "Hovoríme to tomu, kto zbytočne dramatizuje.",
+  "examples": [
+   "Nerob z komára somára, je to len škrabanec.",
+   "Noviny zase robia z komára somára."
+  ],
+  "quiz": {
+   "question": "Čo robia z muchy v iných jazykoch?",
+   "choices": [
+    "Koňa",
+    "Slona",
+    "Leva"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-nosit-drevo-do-hory",
+  "expression": "Nosiť drevo do hory",
+  "meaning": "Robiť niečo zbytočné.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Staroveký obraz",
+  "hook": "Kto by nosil drevo do lesa?",
+  "story": [
+   {
+    "title": "Hora plná dreva",
+    "text": "Na Slovensku hora znamená aj les. Kto doň nesie drevo, márne sa namáha."
+   },
+   {
+    "title": "Starý obraz",
+    "text": "Už rímsky básnik Horatius písal, že nemá zmysel nosiť drevo do lesa."
+   }
+  ],
+  "today": "Hovoríme to o zbytočnej snahe.",
+  "examples": [
+   "Vysvetľovať lekárovi zdravie je nosiť drevo do hory.",
+   "Dať mu ďalšie hodinky je ako nosiť drevo do hory."
+  ],
+  "quiz": {
+   "question": "Čo znamená v slovenčine aj slovo hora?",
+   "choices": [
+    "Les",
+    "Rieka",
+    "Pole"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-hrat-druhe-husle",
+  "expression": "Hrať druhé husle",
+  "meaning": "Mať vedľajšiu, podriadenú úlohu.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Hudba",
+  "hook": "Kto hrá v orchestri druhé husle?",
+  "story": [
+   {
+    "title": "Melódia a sprievod",
+    "text": "Husle v orchestri sa delia na prvé a druhé. Prvé hrajú melódiu, druhé ju sprevádzajú."
+   },
+   {
+    "title": "V tieni iných",
+    "text": "Kto hrá druhé husle, stojí v úzadí. Kto vedie, hrá prím."
+   }
+  ],
+  "today": "Hovoríme to o niekom, kto je vždy až druhý.",
+  "examples": [
+   "Vo firme hrá druhé husle za riaditeľom.",
+   "Nechcem v tom vzťahu hrať druhé husle."
+  ],
+  "quiz": {
+   "question": "Čo hrajú druhé husle?",
+   "choices": [
+    "Sprievod",
+    "Sólo",
+    "Melódiu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-zabit-dve-muchy-jednou-ranou",
+  "expression": "Zabiť dve muchy jednou ranou",
+  "meaning": "Jedným činom vyriešiť dve veci.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ľudová múdrosť",
+  "hook": "Ako sa dajú trafiť dve muchy naraz?",
+  "story": [
+   {
+    "title": "Šikovná rana",
+    "text": "Kto jedným plesnutím zabije dve muchy, ušetrí si námahu. Obraz je jednoduchý a vtipný."
+   },
+   {
+    "title": "Vo svete",
+    "text": "Angličania zabíjajú dva vtáky jedným kameňom, Nemci dve muchy jednou plácačkou."
+   }
+  ],
+  "today": "Hovoríme to o šikovnom riešení dvoch úloh naraz.",
+  "examples": [
+   "Cestou do práce kúpim chlieb, zabijem dve muchy jednou ranou.",
+   "Stretnutím sme zabili dve muchy jednou ranou."
+  ],
+  "quiz": {
+   "question": "Čo zabíjajú Angličania jedným kameňom?",
+   "choices": [
+    "Dve muchy",
+    "Dva vtáky",
+    "Dve myši"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-ist-do-canossy",
+  "expression": "Ísť do Canossy",
+  "meaning": "Pokorne prosiť o odpustenie.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Čo sa stalo v Canosse?",
+  "story": [
+   {
+    "title": "Kráľ v snehu",
+    "text": "V januári 1077 prišiel kráľ Henrich IV. na hrad Canossa prosiť pápeža Gregora VII., aby z neho sňal kliatbu. Podľa kroník tri dni čakal pred bránou ako kajúcnik."
+   },
+   {
+    "title": "Bismarck",
+    "text": "V roku 1872 Bismarck vyhlásil: „Do Canossy nepôjdeme.“ Odvtedy je cesta do Canossy symbolom poníženia."
+   }
+  ],
+  "today": "Hovoríme to o ponižujúcom priznaní chyby.",
+  "examples": [
+   "Premiér musel ísť do Canossy a ospravedlniť sa.",
+   "Nepôjdem k nemu do Canossy."
+  ],
+  "quiz": {
+   "question": "Ku komu šiel Henrich IV.?",
+   "choices": [
+    "K pápežovi",
+    "K cisárovi",
+    "K uhorskému kráľovi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-byt-v-siedmom-nebi",
+  "expression": "Byť v siedmom nebi",
+  "meaning": "Byť nesmierne šťastný.",
+  "level": 1,
+  "theme": "church",
+  "era": "Náboženská tradícia",
+  "hook": "Prečo práve siedme nebo?",
+  "story": [
+   {
+    "title": "Nebeské sféry",
+    "text": "Židovská aj islamská tradícia poznajú sedem nebies. To najvyššie je najbližšie k Bohu."
+   },
+   {
+    "title": "Najvyššie šťastie",
+    "text": "Kto je v siedmom nebi, nemôže byť šťastnejší. Angličania pre zmenu hovoria o deviatom oblaku."
+   }
+  ],
+  "today": "Hovoríme to o zaľúbených a šťastných ľuďoch.",
+  "examples": [
+   "Odkedy sa zasnúbili, je v siedmom nebi.",
+   "Po výhre bol v siedmom nebi."
+  ],
+  "quiz": {
+   "question": "Koľko nebies poznajú židovská a islamská tradícia?",
+   "choices": [
+    "Tri",
+    "Sedem",
+    "Dvanásť"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-vlk-v-ruchu-baranka",
+  "expression": "Vlk v rúchu baránka",
+  "meaning": "Zlý človek, ktorý sa tvári nevinne.",
+  "level": 1,
+  "theme": "church",
+  "era": "Biblia",
+  "hook": "Kto sa skrýva v ovčej koži?",
+  "story": [
+   {
+    "title": "Kázeň na vrchu",
+    "text": "Ježiš v Matúšovom evanjeliu varuje pred falošnými prorokmi, ktorí prichádzajú v ovčom rúchu, no vnútri sú dravými vlkmi."
+   },
+   {
+    "title": "Pastiersky obraz",
+    "text": "Pastier vlka poznal a vedel, že najhorší je ten, ktorého neuvidí. Obraz je zrozumiteľný dodnes."
+   }
+  ],
+  "today": "Hovoríme to o pokrytcovi so zlými úmyslami.",
+  "examples": [
+   "Ten milý predavač bol vlk v rúchu baránka.",
+   "Pozor na vlkov v rúchu baránka."
+  ],
+  "quiz": {
+   "question": "Pred kým Ježiš varoval?",
+   "choices": [
+    "Pred falošnými prorokmi",
+    "Pred Rimanmi",
+    "Pred mýtnikmi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-darovanemu-konovi-na-zuby-nehlad",
+  "expression": "Darovanému koňovi na zuby nehľaď",
+  "meaning": "Dar nekritizuj.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Neskorá antika",
+  "hook": "Prečo sa koňom pozerá na zuby?",
+  "story": [
+   {
+    "title": "Vek koňa",
+    "text": "Podľa zubov sa určuje vek koňa. Kupec ich preto vždy dôkladne prezeral."
+   },
+   {
+    "title": "Svätý Hieronym",
+    "text": "Už v 4. storočí zaznamenal svätý Hieronym toto latinské príslovie. Kto dostane koňa zadarmo, nemá skúmať jeho vek."
+   }
+  ],
+  "today": "Hovoríme to, keď niekto hanobí darček.",
+  "examples": [
+   "Je to starý bicykel, ale darovanému koňovi na zuby nehľaď.",
+   "Nefrfľi, darovanému koňovi na zuby nehľaď."
+  ],
+  "quiz": {
+   "question": "Čo sa pozná podľa zubov koňa?",
+   "choices": [
+    "Farba",
+    "Vek",
+    "Rýchlosť"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-pyrrhovo-vitazstvo",
+  "expression": "Pyrrhovo víťazstvo",
+  "meaning": "Víťazstvo za cenu takých strát, že sa rovná porážke.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 pred n. l.",
+  "hook": "Kto vyhral a predsa prehral?",
+  "story": [
+   {
+    "title": "Kráľ Epiru",
+    "text": "Kráľ Pyrrhos porazil Rimanov pri Herakleii a Ausculu, no stratil najlepších vojakov."
+   },
+   {
+    "title": "Ešte jedno také",
+    "text": "Plutarchos mu pripisuje vetu: „Ešte jedno také víťazstvo a sme stratení.“"
+   }
+  ],
+  "today": "Hovoríme to o výhre, ktorá stála viac, ako priniesla.",
+  "examples": [
+   "Súd vyhral, no zaplatil viac za právnikov. Pyrrhovo víťazstvo.",
+   "Pre vládu to bolo Pyrrhovo víťazstvo."
+  ],
+  "quiz": {
+   "question": "Kto bol Pyrrhos?",
+   "choices": [
+    "Kráľ Epiru",
+    "Rímsky cisár",
+    "Grécky básnik"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-trojsky-kon",
+  "expression": "Trójsky kôň",
+  "meaning": "Nebezpečenstvo skryté v nevinnom dare.",
+  "level": 1,
+  "theme": "war",
+  "era": "Grécke mýty",
+  "hook": "Čo bolo v drevenom koni?",
+  "story": [
+   {
+    "title": "Odyseova lesť",
+    "text": "Po desiatich rokoch obliehania Tróje nechali Gréci pred bránami obrovského dreveného koňa a predstierali odchod."
+   },
+   {
+    "title": "Pád mesta",
+    "text": "Trójania koňa vtiahli do mesta. V noci z neho vyliezli skrytí vojaci a otvorili brány."
+   }
+  ],
+  "today": "Hovoríme to o zradnom dare alebo skrytom útočníkovi.",
+  "examples": [
+   "Tá aplikácia bola trójsky kôň.",
+   "Nový spoločník sa ukázal ako trójsky kôň."
+  ],
+  "quiz": {
+   "question": "Kto vymyslel lesť s koňom?",
+   "choices": [
+    "Achilles",
+    "Odyseus",
+    "Hektor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-damoklov-mec",
+  "expression": "Damoklov meč",
+  "meaning": "Hrozba, ktorá neustále visí nad človekom.",
+  "level": 2,
+  "theme": "court",
+  "era": "Staroveké Syrakúzy",
+  "hook": "Prečo visel meč nad Damoklom?",
+  "story": [
+   {
+    "title": "Závistlivý dvoran",
+    "text": "Damokles závidel syrakúzskemu vládcovi Dionýziovi šťastie. Dionýzios ho teda posadil na svoj trón."
+   },
+   {
+    "title": "Na konskom vlase",
+    "text": "Nad jeho hlavu však dal zavesiť meč na jedinom konskom vlase. Tak mu ukázal, v akom strachu žije vládca. Príbeh rozpráva Cicero."
+   }
+  ],
+  "today": "Hovoríme to o neustálej hrozbe.",
+  "examples": [
+   "Nad podnikom visí Damoklov meč bankrotu.",
+   "Žaloba visí nad ním ako Damoklov meč."
+  ],
+  "quiz": {
+   "question": "Na čom visel meč?",
+   "choices": [
+    "Na konskom vlase",
+    "Na reťazi",
+    "Na lane"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-ticha-voda-brehy-myje",
+  "expression": "Tichá voda brehy myje",
+  "meaning": "Tichí ľudia vedia prekvapiť.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ľudová múdrosť",
+  "hook": "Prečo je tichá voda nebezpečná?",
+  "story": [
+   {
+    "title": "Podmyté brehy",
+    "text": "Pomalý prúd vyzerá nevinne, ale roky podmýva brehy, až sa zosunú."
+   },
+   {
+    "title": "Pozor na tichých",
+    "text": "Príslovie varuje, aby sme nepodceňovali nenápadných ľudí. Poliaci a Česi majú takmer rovnaké."
+   }
+  ],
+  "today": "Hovoríme to o niekom tichom, kto nečakane prekvapil.",
+  "examples": [
+   "Najtichší chalan v triede vyhral súťaž. Tichá voda brehy myje.",
+   "Na ňu si daj pozor, tichá voda brehy myje."
+  ],
+  "quiz": {
+   "question": "Čo robí tichá voda?",
+   "choices": [
+    "Myje brehy",
+    "Zamŕza",
+    "Hasí oheň"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-bez-prace-nie-su-kolace",
+  "expression": "Bez práce nie sú koláče",
+  "meaning": "Bez námahy nič nezískaš.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ľudová múdrosť",
+  "hook": "Prečo práve koláče?",
+  "story": [
+   {
+    "title": "Sviatočné pečivo",
+    "text": "Koláče sa piekli na hody, svadby a sviatky. Boli odmenou po ťažkej práci na poli."
+   },
+   {
+    "title": "Rytmus dediny",
+    "text": "Kto nepracoval, nemal z čoho piecť. Príslovie spojilo prácu so sladkou odmenou."
+   }
+  ],
+  "today": "Hovoríme to ako výzvu do práce.",
+  "examples": [
+   "Chceš dobrú známku? Bez práce nie sú koláče.",
+   "Bez práce nie sú koláče, povedal otec a podal mi hrable."
+  ],
+  "quiz": {
+   "question": "Kedy sa tradične piekli koláče?",
+   "choices": [
+    "Na hody a sviatky",
+    "Každý deň",
+    "Len v pôste"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-hladat-ihlu-v-kope-sena",
+  "expression": "Hľadať ihlu v kope sena",
+  "meaning": "Hľadať niečo takmer nenájditeľné.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vidiek",
+  "hook": "Nájdeš ihlu v sene?",
+  "story": [
+   {
+    "title": "Na lúke",
+    "text": "Kopa sena je obrovská a ihla tenká ako steblo. Kto ju v nej stratí, sotva ju nájde."
+   },
+   {
+    "title": "Celoeurópsky obraz",
+    "text": "Rovnaké príslovie poznajú Angličania, Nemci aj Francúzi."
+   }
+  ],
+  "today": "Hovoríme to o beznádejnom hľadaní.",
+  "examples": [
+   "Nájsť ten súbor je ako hľadať ihlu v kope sena.",
+   "Hľadať tu parkovanie je ihla v kope sena."
+  ],
+  "quiz": {
+   "question": "Prečo ihlu v sene ťažko nájdeš?",
+   "choices": [
+    "Je ťažká",
+    "Splýva so steblami",
+    "Je pod zemou"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-biela-vrana",
+  "expression": "Biela vrana",
+  "meaning": "Veľmi vzácny, výnimočný človek.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Staroveký Rím",
+  "hook": "Existujú biele vrany?",
+  "story": [
+   {
+    "title": "Vzácnosť",
+    "text": "Vrany sú čierne, biela sa objaví len výnimočne. Rímsky satirik Juvenalis písal o niečom vzácnejšom ako biela vrana."
+   },
+   {
+    "title": "Výnimka",
+    "text": "Dnes tak voláme človeka, ktorý sa od ostatných nápadne líši."
+   }
+  ],
+  "today": "Hovoríme to o výnimočnom jedincovi.",
+  "examples": [
+   "Poctivý politik je biela vrana.",
+   "V rodine bol bielou vranou, jediný študoval."
+  ],
+  "quiz": {
+   "question": "Ktorý rímsky autor písal o bielej vrane?",
+   "choices": [
+    "Juvenalis",
+    "Vergílius",
+    "Horatius"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-stat-ako-solny-stlp",
+  "expression": "Stáť ako soľný stĺp",
+  "meaning": "Stáť strnulo, bez pohybu.",
+  "level": 1,
+  "theme": "church",
+  "era": "Biblia",
+  "hook": "Kto sa premenil na soľ?",
+  "story": [
+   {
+    "title": "Útek zo Sodomy",
+    "text": "Podľa Knihy Genezis mali Lót a jeho rodina utiecť zo Sodomy a neobzerať sa. Lótova žena sa obzrela a premenila sa na soľný stĺp."
+   },
+   {
+    "title": "Strnulosť",
+    "text": "Z biblického trestu sa stal obraz šoku. Kto stojí ako soľný stĺp, nedokáže sa pohnúť."
+   }
+  ],
+  "today": "Hovoríme to o niekom, kto stuhol od úžasu.",
+  "examples": [
+   "Keď videl účet, stál ako soľný stĺp.",
+   "Nestoj tu ako soľný stĺp, pomôž mi."
+  ],
+  "quiz": {
+   "question": "Prečo sa Lótova žena premenila?",
+   "choices": [
+    "Klamala",
+    "Obzrela sa",
+    "Kradla"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-egyptska-tma",
+  "expression": "Egyptská tma",
+  "meaning": "Úplná, hustá tma.",
+  "level": 2,
+  "theme": "church",
+  "era": "Biblia",
+  "hook": "Prečo práve Egypt?",
+  "story": [
+   {
+    "title": "Deviata rana",
+    "text": "Kniha Exodus opisuje desať rán, ktoré Boh zoslal na Egypt. Deviata bola tma taká hustá, že sa dala nahmatať, a trvala tri dni."
+   },
+   {
+    "title": "Do dnešnej reči",
+    "text": "Z biblickej pohromy sa stalo bežné spojenie pre úplnú tmu."
+   }
+  ],
+  "today": "Hovoríme to o tme, v ktorej nevidno na krok.",
+  "examples": [
+   "Vypadol prúd a v dome bola egyptská tma.",
+   "V pivnici je egyptská tma."
+  ],
+  "quiz": {
+   "question": "Koľká rana bola tma?",
+   "choices": [
+    "Prvá",
+    "Deviata",
+    "Desiata"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-kto-chce-psa-bit-palicu-si-najde",
+  "expression": "Kto chce psa biť, palicu si nájde",
+  "meaning": "Kto chce niekomu ublížiť, dôvod si vždy nájde.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ľudová múdrosť",
+  "hook": "Je to o psoch?",
+  "story": [
+   {
+    "title": "Zámienka",
+    "text": "Palica leží všade. Kto sa rozhodol psa biť, nemusí čakať, kým pes niečo vyvedie."
+   },
+   {
+    "title": "Nespravodlivosť",
+    "text": "Príslovie odhaľuje vykonštruované obvinenia: najprv je rozhodnutie, až potom dôvod."
+   }
+  ],
+  "today": "Hovoríme to o vymyslených zámienkach na trest alebo útok.",
+  "examples": [
+   "Vyhodili ho za meškanie o minútu. Kto chce psa biť, palicu si nájde.",
+   "Šéf si naňho vždy niečo nájde, kto chce psa biť…"
+  ],
+  "quiz": {
+   "question": "Čo príslovie odhaľuje?",
+   "choices": [
+    "Lásku k zvieratám",
+    "Vymyslené zámienky",
+    "Lenivosť"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-mat-maslo-na-hlave",
+  "expression": "Mať maslo na hlave",
+  "meaning": "Mať svedomie zaťažené vinou.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Ľudová reč",
+  "hook": "Prečo by mal niekto maslo na hlave?",
+  "story": [
+   {
+    "title": "Trhovkyňa",
+    "text": "Podľa známeho výkladu ukryla zlodejka na trhu ukradnuté maslo pod klobúk alebo šatku. Na slnku sa maslo roztopilo a začalo jej stekať po tvári."
+   },
+   {
+    "title": "Vina vyjde najavo",
+    "text": "Kto má maslo na hlave, nemôže sa postaviť na slnko, teda pred pravdu. Česi a Slovinci majú rovnaký obraz."
+   }
+  ],
+  "today": "Hovoríme to o niekom, kto má čo skrývať.",
+  "examples": [
+   "Nekritizuj ich, sám máš maslo na hlave.",
+   "Mlčal, lebo mal maslo na hlave."
+  ],
+  "quiz": {
+   "question": "Čo sa stalo s maslom na slnku?",
+   "choices": [
+    "Stvrdlo",
+    "Roztopilo sa",
+    "Zmizlo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-kupit-macku-vo-vreci",
+  "expression": "Kúpiť mačku vo vreci",
+  "meaning": "Kúpiť niečo bez obzretia a dať sa oklamať.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Stredovek",
+  "hook": "Kto predával mačky vo vreci?",
+  "story": [
+   {
+    "title": "Trh",
+    "text": "Na starých trhoch sa malé zvieratá, napríklad prasiatka, predávali vo vreciach. Kupec musel predavačovi veriť."
+   },
+   {
+    "title": "Podvod",
+    "text": "Podvodník do vreca vložil mačku a kupec to zistil až doma. Česi kupujú vo vreci zajaca."
+   }
+  ],
+  "today": "Hovoríme to o kúpe naslepo.",
+  "examples": [
+   "Kúpil auto cez internet a kúpil mačku vo vreci.",
+   "Bez skúšky nekupuj mačku vo vreci."
+  ],
+  "quiz": {
+   "question": "Čo kupujú vo vreci Česi?",
+   "choices": [
+    "Mačku",
+    "Zajaca",
+    "Psa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-lepsi-vrabec-v-hrsti-ako-holub-na-streche",
+  "expression": "Lepší vrabec v hrsti ako holub na streche",
+  "meaning": "Istá malá vec je lepšia ako veľká neistá.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ľudová múdrosť",
+  "hook": "Prečo vrabec vyhráva nad holubom?",
+  "story": [
+   {
+    "title": "Istota",
+    "text": "Holub je väčší a chutnejší, ale sedí na streche a môže odletieť. Vrabec je malý, ale už ho držíš."
+   },
+   {
+    "title": "Európske varianty",
+    "text": "Angličania hovoria o vtákovi v ruke a dvoch v kríku. Myšlienka je stará ako obchod sám."
+   }
+  ],
+  "today": "Radíme tak, aby niekto nehazardoval s istotou.",
+  "examples": [
+   "Ber tú prácu, lepší vrabec v hrsti ako holub na streche.",
+   "Predaj teraz, lepší vrabec v hrsti."
+  ],
+  "quiz": {
+   "question": "Kde sedí holub?",
+   "choices": [
+    "Na streche",
+    "V hrsti",
+    "Na strome"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-ostat-na-ocot",
+  "expression": "Ostať na ocot",
+  "meaning": "Neoženiť sa, nevydať sa, ostať sama.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Ľudová reč",
+  "hook": "Čo má ocot so svadbou?",
+  "story": [
+   {
+    "title": "Výklady",
+    "text": "Podľa jedného výkladu staré dievky doma dozerali na kvasenie octu, kým sestry chodili na zábavy. Podľa iného šlo o víno, ktoré nikto nevypil a skyslo."
+   },
+   {
+    "title": "Dnes",
+    "text": "Pôvod je neistý, ale význam je jasný. Spojenie je dnes trochu zastarané a žartovné."
+   }
+  ],
+  "today": "Hovoríme to žartom o niekom, kto ostal slobodný.",
+  "examples": [
+   "Babka sa bála, že ostanem na ocot.",
+   "Ak budeš taká prieberčivá, ostaneš na ocot."
+  ],
+  "quiz": {
+   "question": "Aký je pôvod spojenia?",
+   "choices": [
+    "Celkom istý",
+    "Neistý",
+    "Biblický"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-hodit-flintu-do-zita",
+  "expression": "Hodiť flintu do žita",
+  "meaning": "Vzdať sa, prestať sa snažiť.",
+  "level": 1,
+  "theme": "war",
+  "era": "Vojenská reč",
+  "hook": "Prečo vojak hádže pušku do obilia?",
+  "story": [
+   {
+    "title": "Dezertér",
+    "text": "Flinta je stará puška. Vojak, ktorý ju odhodil do žita, utiekol z boja."
+   },
+   {
+    "title": "Výzva",
+    "text": "Dnes rčenie používame najčastejšie v zápore: nehádž flintu do žita!"
+   }
+  ],
+  "today": "Povzbudzujeme tak, aby to niekto nevzdal.",
+  "examples": [
+   "Po neúspechu chcel hodiť flintu do žita.",
+   "Nehádž flintu do žita, ešte máš čas."
+  ],
+  "quiz": {
+   "question": "Čo je flinta?",
+   "choices": [
+    "Kosa",
+    "Puška",
+    "Zástava"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-byt-za-vodou",
+  "expression": "Byť za vodou",
+  "meaning": "Mať najhoršie za sebou.",
+  "level": 1,
+  "theme": "war",
+  "era": "Ľudová reč",
+  "hook": "Prečo je bezpečie za vodou?",
+  "story": [
+   {
+    "title": "Rieka ako hranica",
+    "text": "Kto utekal pred prenasledovateľmi, zachránil sa často cez rieku. Na druhom brehu ho už nedostihli."
+   },
+   {
+    "title": "Koniec starostí",
+    "text": "Tento výklad je najčastejší, hoci nie jediný. Význam je jasný: problém je za nami."
+   }
+  ],
+  "today": "Hovoríme to, keď je najväčší problém vyriešený.",
+  "examples": [
+   "Keď urobím štátnice, budem za vodou.",
+   "Firma podpísala zmluvu a je za vodou."
+  ],
+  "quiz": {
+   "question": "Kde bol utečenec v bezpečí?",
+   "choices": [
+    "Za riekou",
+    "V meste",
+    "V jaskyni"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-ist-s-kozou-na-trh",
+  "expression": "Ísť s kožou na trh",
+  "meaning": "Riskovať vlastné meno či bezpečie.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Stredovek",
+  "hook": "Čiu kožu nesie človek na trh?",
+  "story": [
+   {
+    "title": "Vlastná koža",
+    "text": "Rčenie poznáme aj z nemčiny: seine Haut zu Markte tragen. Kto nesie na trh vlastnú kožu, ponúka samého seba."
+   },
+   {
+    "title": "Riziko",
+    "text": "Pôvodne šlo snáď o žoldnierov, ktorí predávali život za mzdu. Dnes ide o každého, kto sa verejne vystaví riziku."
+   }
+  ],
+  "today": "Hovoríme to o človeku, ktorý riskuje vlastnú povesť.",
+  "examples": [
+   "Novinárka išla s kožou na trh, keď to zverejnila.",
+   "Nechcem ísť s kožou na trh za cudziu chybu."
+  ],
+  "quiz": {
+   "question": "Čo podľa rčenia človek ponúka?",
+   "choices": [
+    "Tovar",
+    "Seba",
+    "Peniaze"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-nosit-sovy-do-aten",
+  "expression": "Nosiť sovy do Atén",
+  "meaning": "Prinášať niečo tam, kde je toho nadbytok.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Staroveké Grécko",
+  "hook": "Prečo bolo v Aténach dosť sov?",
+  "story": [
+   {
+    "title": "Vtáky aj mince",
+    "text": "Sova bola posvätným vtákom bohyne Atény. Aténske strieborné mince, tetradrachmy, niesli sovu."
+   },
+   {
+    "title": "Komédia",
+    "text": "Už Aristofanes vo Vtákoch žartoval o nosení sov do Atén."
+   }
+  ],
+  "today": "Používame to v kultivovanej reči o zbytočnej snahe.",
+  "examples": [
+   "Vysvetľovať profesorovi jeho obor je nosiť sovy do Atén.",
+   "Viezť víno do Tokaja? Nosiť sovy do Atén."
+  ],
+  "quiz": {
+   "question": "Čo bolo na aténskych minciach?",
+   "choices": [
+    "Orol",
+    "Sova",
+    "Lev"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-kde-sa-dvaja-biju-treti-sa-smeje",
+  "expression": "Kde sa dvaja bijú, tretí sa smeje",
+  "meaning": "Zo sporu dvoch profituje tretí.",
+  "level": 1,
+  "theme": "court",
+  "era": "Staroveký Rím",
+  "hook": "Kto má úžitok z cudzej bitky?",
+  "story": [
+   {
+    "title": "Latinská múdrosť",
+    "text": "Rimania hovorili duobus litigantibus tertius gaudet: keď sa dvaja súdia, tretí sa raduje."
+   },
+   {
+    "title": "Politika",
+    "text": "Príslovie sedí na politiku i rodinu. Kým sa dvaja hádajú, tretí si potichu vezme korisť."
+   }
+  ],
+  "today": "Hovoríme to, keď zo sporu vyťaží niekto nezúčastnený.",
+  "examples": [
+   "Kandidáti sa hádali a vyhral tretí. Kde sa dvaja bijú, tretí sa smeje.",
+   "Bratia sa bili o hračku a zobral ju pes."
+  ],
+  "quiz": {
+   "question": "Ako znie príslovie po latinsky?",
+   "choices": [
+    "Duobus litigantibus tertius gaudet",
+    "Divide et impera",
+    "Veni, vidi, vici"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-zlata-stredna-cesta",
+  "expression": "Zlatá stredná cesta",
+  "meaning": "Rozumný kompromis medzi krajnosťami.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Staroveký Rím",
+  "hook": "Prečo je stred zlatý?",
+  "story": [
+   {
+    "title": "Horatius",
+    "text": "Rímsky básnik Horatius opísal aurea mediocritas, zlatú strednosť: rozumný človek sa vyhýba krajnostiam."
+   },
+   {
+    "title": "Aristoteles",
+    "text": "Už Aristoteles učil, že cnosť leží medzi dvoma neresťami, napríklad odvaha medzi zbabelosťou a opovážlivosťou."
+   }
+  ],
+  "today": "Hovoríme to, keď hľadáme kompromis.",
+  "examples": [
+   "Ani zákaz, ani voľnosť, zvolíme zlatú strednú cestu.",
+   "Zlatá stredná cesta býva najmúdrejšia."
+  ],
+  "quiz": {
+   "question": "Kto opísal aurea mediocritas?",
+   "choices": [
+    "Horatius",
+    "Cicero",
+    "Seneca"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-ist-ako-po-masle",
+  "expression": "Ísť ako po masle",
+  "meaning": "Prebiehať hladko, bez problémov.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ľudová reč",
+  "hook": "Prečo maslo?",
+  "story": [
+   {
+    "title": "Nôž v masle",
+    "text": "Nôž prejde maslom bez odporu. Rovnako ľahko ide práca, ktorej nič nestojí v ceste."
+   },
+   {
+    "title": "Hladký deň",
+    "text": "Kuchyňa dala jazyku obraz pre úspech bez námahy. Opakom je ísť ako po tŕní."
+   }
+  ],
+  "today": "Hovoríme to, keď všetko klape.",
+  "examples": [
+   "Skúška išla ako po masle.",
+   "Sťahovanie išlo ako po masle."
+  ],
+  "quiz": {
+   "question": "Čo podľa obrazu prechádza maslom?",
+   "choices": [
+    "Nôž",
+    "Voda",
+    "Vlak"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-kto-skoro-rano-vstava-tomu-pan-boh-pomaha",
+  "expression": "Kto skoro ráno vstáva, tomu Pán Boh pomáha",
+  "meaning": "Kto vstáva skoro a pracuje usilovne, tomu sa darí.",
+  "level": 1,
+  "theme": "church",
+  "era": "Ľudová múdrosť",
+  "hook": "Prečo práve ráno?",
+  "story": [
+   {
+    "title": "Rytmus dediny",
+    "text": "Na dedine sa vstávalo so slnkom. Kto vstal skoro, stihol pokosiť, podojiť a urobiť viac."
+   },
+   {
+    "title": "Božie požehnanie",
+    "text": "Príslovie spája usilovnosť s Božou pomocou. Angličania majú vtáka, ktorý ranný chytí červíka."
+   }
+  ],
+  "today": "Hovoríme to, keď niekoho budíme alebo chválime rannú usilovnosť.",
+  "examples": [
+   "Vstávaj, kto skoro ráno vstáva, tomu Pán Boh pomáha.",
+   "Lístky som kúpil ráno o šiestej, Pán Boh pomohol."
+  ],
+  "quiz": {
+   "question": "Kto podľa Angličanov chytí červíka?",
+   "choices": [
+    "Ranný vták",
+    "Lenivý kocúr",
+    "Mladý rybár"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-byt-na-koni",
+  "expression": "Byť na koni",
+  "meaning": "Mať prevahu, byť úspešný.",
+  "level": 1,
+  "theme": "war",
+  "era": "Rytierska doba",
+  "hook": "Prečo kôň znamená víťazstvo?",
+  "story": [
+   {
+    "title": "Jazdec nad pešiakom",
+    "text": "V bitke mal jazdec obrovskú prevahu nad pešiakom. Videl ďalej, bol rýchlejší a silnejší."
+   },
+   {
+    "title": "Dnes",
+    "text": "Kto je na koni, má situáciu pod kontrolou. Kto spadne z koňa, prišiel o prevahu."
+   }
+  ],
+  "today": "Hovoríme to o niekom, komu sa práve darí.",
+  "examples": [
+   "Po víťazstve vo voľbách je strana na koni.",
+   "S novým projektom je zase na koni."
+  ],
+  "quiz": {
+   "question": "Akú výhodu mal jazdec?",
+   "choices": [
+    "Prevahu nad pešiakom",
+    "Lepšie jedlo",
+    "Ťažší štít"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-je-to-pre-mna-spanielska-dedina",
+  "expression": "Je to pre mňa španielska dedina",
+  "meaning": "Je to pre mňa úplne nezrozumiteľné.",
+  "level": 2,
+  "theme": "court",
+  "era": "16. storočie",
+  "hook": "Prečo práve španielska dedina?",
+  "story": [
+   {
+    "title": "Nemecký pôvod",
+    "text": "Spojenie prevzala slovenčina a čeština z nemčiny: das sind mir böhmische Dörfer či spanische Dörfer."
+   },
+   {
+    "title": "Neznáme mená",
+    "text": "Najčastejšie sa vysvetľuje cudzími názvami dedín, ktoré nikto nevedel vysloviť. Presný pôvod je však neistý."
+   }
+  ],
+  "today": "Hovoríme to o niečom, čomu vôbec nerozumieme.",
+  "examples": [
+   "Kvantová fyzika je pre mňa španielska dedina.",
+   "Tie daňové tlačivá sú pre mňa španielska dedina."
+  ],
+  "quiz": {
+   "question": "Z ktorého jazyka spojenie prišlo?",
+   "choices": [
+    "Zo španielčiny",
+    "Z nemčiny",
+    "Z latinčiny"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-dat-niekomu-kosom",
+  "expression": "Dať niekomu košom",
+  "meaning": "Odmietnuť nápadníka alebo ponuku.",
+  "level": 2,
+  "theme": "court",
+  "era": "Stredovek",
+  "hook": "Prečo nápadník skončil v koši?",
+  "story": [
+   {
+    "title": "Kôš pod oknom",
+    "text": "Podľa výkladu ťahalo dievča nápadníka do okna v koši. Nechceného nechalo visieť alebo mu poslalo kôš s dnom, ktorým prepadol."
+   },
+   {
+    "title": "Odmietnutie",
+    "text": "Z tejto hry vznikla dnešná fráza. Podobné rčenie majú Nemci a Slovinci."
+   }
+  ],
+  "today": "Hovoríme to, keď niekto odmietne pozvanie či návrh.",
+  "examples": [
+   "Pozval ju na rande, ale dala mu košom.",
+   "Investor nám dal košom."
+  ],
+  "quiz": {
+   "question": "Ako podľa výkladu prepadol nápadník?",
+   "choices": [
+    "Dnom koša",
+    "Strechou",
+    "Plotom"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sk-ked-macka-nie-je-doma-mysi-maju-pre",
+  "expression": "Keď mačka nie je doma, myši majú pré",
+  "meaning": "Keď chýba dozor, každý si robí, čo chce.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ľudová múdrosť",
+  "hook": "Čo robia myši bez mačky?",
+  "story": [
+   {
+    "title": "Komora",
+    "text": "Mačka strážila komoru so zásobami. Keď odišla, myši vyliezli a hodovali."
+   },
+   {
+    "title": "Bez šéfa",
+    "text": "Príslovie dnes sedí na školu aj kanceláriu. Nemci aj Angličania ho poznajú takmer rovnako."
+   }
+  ],
+  "today": "Hovoríme to, keď ľudia bez dozoru vyvádzajú.",
+  "examples": [
+   "Učiteľka odišla a trieda sa rozbesnila. Keď mačka nie je doma…",
+   "Šéf je na dovolenke, myši majú pré."
+  ],
+  "quiz": {
+   "question": "Čo strážila mačka?",
+   "choices": [
+    "Dvor",
+    "Komoru",
+    "Pivnicu s vínom"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-hlas-volajuceho-na-pusti",
+  "expression": "Hlas volajúceho na púšti",
+  "meaning": "Výzva, ktorú nikto nepočúva.",
+  "level": 2,
+  "theme": "church",
+  "era": "Biblia",
+  "hook": "Kto volal na púšti?",
+  "story": [
+   {
+    "title": "Prorok",
+    "text": "Slová o hlase volajúceho na púšti zapísal prorok Izaiáš. Evanjeliá ich vzťahujú na Jána Krstiteľa."
+   },
+   {
+    "title": "Márne volanie",
+    "text": "Z výzvy k pokániu sa časom stalo volanie, ktoré nikto nepočuje."
+   }
+  ],
+  "today": "Hovoríme to o varovaniach, ktoré každý ignoruje.",
+  "examples": [
+   "Jeho výzvy šetriť boli hlasom volajúceho na púšti.",
+   "Cítim sa ako hlas volajúceho na púšti."
+  ],
+  "quiz": {
+   "question": "Na koho evanjeliá vzťahujú tieto slová?",
+   "choices": [
+    "Na Mojžiša",
+    "Na Jána Krstiteľa",
+    "Na Petra"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sk-prilievat-olej-do-ohna",
+  "expression": "Prilievať olej do ohňa",
+  "meaning": "Ešte zhoršovať spor alebo situáciu.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Staroveký Rím",
+  "hook": "Čo urobí olej s ohňom?",
+  "story": [
+   {
+    "title": "Plameň",
+    "text": "Olej horí prudko. Kto ho prileje do ohňa, plameň okamžite vyšľahne."
+   },
+   {
+    "title": "Horatius",
+    "text": "Už Horatius písal o pridávaní oleja do ohňa. Rimania vedeli, že niektoré slová spor iba rozdúchajú."
+   }
+  ],
+  "today": "Hovoríme to o niekom, kto hádku ešte rozdúcha.",
+  "examples": [
+   "Nepridávaj olej do ohňa, už aj tak sa hnevá.",
+   "Jeho komentár iba prilial olej do ohňa."
+  ],
+  "quiz": {
+   "question": "Čo urobí olej v ohni?",
+   "choices": [
+    "Uhasí ho",
+    "Rozdúcha ho",
+    "Zmení farbu"
+   ],
+   "answer": 1
+  }
  }
 ]

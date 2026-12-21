@@ -886,5 +886,1193 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "cs-delat-mrtveho-brouka",
+  "expression": "Dělat mrtvého brouka",
+  "meaning": "Předstírat, že o ničem nevím, nereagovat.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Lidová řeč",
+  "hook": "Proč se brouk dělá mrtvým?",
+  "story": [
+   {
+    "title": "Obrana v trávě",
+    "text": "Mnozí brouci se při ohrožení převrátí na záda, stáhnou nožičky a znehybní. Predátor je přehlédne nebo ztratí zájem."
+   },
+   {
+    "title": "Lidská verze",
+    "text": "Lidé to zkoušejí podobně: když se něco řeší, tváří se, že tam nejsou. Doufají, že bouře přejde bez nich."
+   }
+  ],
+  "today": "Říkáme to o někom, kdo se schovává před povinností nebo konfliktem.",
+  "examples": [
+   "Když se rozdělovala práce, dělal mrtvého brouka.",
+   "Nedělej mrtvého brouka a odpověz mi."
+  ],
+  "quiz": {
+   "question": "Co dělají brouci v ohrožení?",
+   "choices": [
+    "Létají pryč",
+    "Znehybní na zádech",
+    "Kousají"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-nosit-drivi-do-lesa",
+  "expression": "Nosit dříví do lesa",
+  "meaning": "Dělat něco zbytečného, dávat tam, kde je toho dost.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Starověk",
+  "hook": "Kdo by nosil dřevo do lesa?",
+  "story": [
+   {
+    "title": "Zbytečná práce",
+    "text": "Les je plný dřeva, takže kdo ho tam nese, plýtvá silami. Obraz je jasný na první pohled."
+   },
+   {
+    "title": "Starý obraz",
+    "text": "Už římský básník Horatius psal o nošení dřeva do lesa. Mnoho jazyků má podobnou větu."
+   }
+  ],
+  "today": "Říkáme to o zbytečném darování nebo vysvětlování.",
+  "examples": [
+   "Dávat mu knihu o fotbale je nosit dříví do lesa.",
+   "Učit kuchaře vařit vejce? To je nosit dříví do lesa."
+  ],
+  "quiz": {
+   "question": "Který římský básník tento obraz použil?",
+   "choices": [
+    "Horatius",
+    "Cicero",
+    "Caesar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-hrat-druhe-housle",
+  "expression": "Hrát druhé housle",
+  "meaning": "Mít podřadnou, pomocnou roli.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Hudba",
+  "hook": "Kdo v orchestru hraje druhé housle?",
+  "story": [
+   {
+    "title": "Dvě skupiny",
+    "text": "V orchestru se housle dělí na první a druhé. První hrají melodii, druhé doprovod."
+   },
+   {
+    "title": "Mimo koncertní sál",
+    "text": "Proto o někom, kdo stojí ve stínu jiného, říkáme, že hraje druhé housle. Kdo vede, hraje prim."
+   }
+  ],
+  "today": "Říkáme to o někom, kdo je ve skupině až druhý.",
+  "examples": [
+   "Vedle slavného bratra vždy hrál druhé housle.",
+   "Nebudu u nás doma hrát druhé housle."
+  ],
+  "quiz": {
+   "question": "Co hrají v orchestru druhé housle?",
+   "choices": [
+    "Melodii",
+    "Doprovod",
+    "Sóla"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-kuj-zelezo-dokud-je-zhave",
+  "expression": "Kuj železo, dokud je žhavé",
+  "meaning": "Využij příležitost, dokud trvá.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Řemeslo",
+  "hook": "Proč kovář spěchá?",
+  "story": [
+   {
+    "title": "V kovárně",
+    "text": "Železo se dá kovat jen rozžhavené. Jakmile vychladne, kladivo s ním nic neudělá."
+   },
+   {
+    "title": "Rada pro všechny",
+    "text": "Toto přísloví znají téměř všechny evropské jazyky. Varuje před váháním ve chvíli, kdy je šance na dosah."
+   }
+  ],
+  "today": "Radíme tak, aby někdo nepromarnil dobrou chvíli.",
+  "examples": [
+   "Šéf má dobrou náladu, kuj železo, dokud je žhavé.",
+   "Po vítězství kuli železo, dokud bylo žhavé."
+  ],
+  "quiz": {
+   "question": "Kdy se železo kuje?",
+   "choices": [
+    "Když je studené",
+    "Když je rozžhavené",
+    "Když je mokré"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-kdo-jinemu-jamu-kopa-sam-do-ni-pada",
+  "expression": "Kdo jinému jámu kopá, sám do ní padá",
+  "meaning": "Kdo chystá zlo druhým, sám na ně doplatí.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bible",
+  "hook": "Kdo spadne do vykopané jámy?",
+  "story": [
+   {
+    "title": "Kniha přísloví",
+    "text": "Bible v Knize přísloví říká, že kdo kope jámu, padne do ní. Stejnou myšlenku opakují Žalmy a Kazatel."
+   },
+   {
+    "title": "Lidová moudrost",
+    "text": "Přísloví zdomácnělo ve všech slovanských jazycích. Slováci a Poláci ho říkají skoro stejně."
+   }
+  ],
+  "today": "Říkáme to, když se úskok obrátí proti svému autorovi.",
+  "examples": [
+   "Chtěl kolegu očernit, a vyhodili jeho. Kdo jinému jámu kopá…",
+   "Nekuj pikle, kdo jinému jámu kopá, sám do ní padá."
+  ],
+  "quiz": {
+   "question": "Z jaké knihy přísloví pochází?",
+   "choices": [
+    "Z Bible",
+    "Z Ezopa",
+    "Z Kosmovy kroniky"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-jit-do-canossy",
+  "expression": "Jít do Canossy",
+  "meaning": "Pokořit se a prosit o odpuštění.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Co se stalo v Canosse?",
+  "story": [
+   {
+    "title": "Král ve sněhu",
+    "text": "V lednu 1077 přišel římskoněmecký král Jindřich IV. na hrad Canossa prosit papeže Řehoře VII., aby zrušil jeho klatbu. Podle kronik stál tři dny před branou jako kajícník."
+   },
+   {
+    "title": "Bismarckova věta",
+    "text": "V roce 1872 prohlásil Bismarck v říšském sněmu: „Do Canossy nepůjdeme.“ Od té doby je cesta do Canossy symbolem ponížení."
+   }
+  ],
+  "today": "Říkáme to o ponižujícím přiznání chyby.",
+  "examples": [
+   "Ministr musel jít do Canossy a omluvit se.",
+   "Nepůjdu k němu do Canossy."
+  ],
+  "quiz": {
+   "question": "Ke komu šel Jindřich IV.?",
+   "choices": [
+    "K papeži",
+    "K císaři",
+    "Ke králi Francie"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-jako-v-kocourkove",
+  "expression": "Jako v Kocourkově",
+  "meaning": "Zmatek a hloupost, kde nic nedává smysl.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Lidové knížky",
+  "hook": "Kde leží Kocourkov?",
+  "story": [
+   {
+    "title": "Město hlupáků",
+    "text": "Kocourkov je smyšlené městečko, jehož obyvatelé dělají samé nesmysly: třeba nosí světlo do radnice bez oken v pytlích."
+   },
+   {
+    "title": "Německý vzor",
+    "text": "Příběhy jsou českou obdobou německých Schildbürgerů z knihy z konce 16. století. U nás se šířily v lidových knížkách a Slováci mají své Kocúrkovo."
+   }
+  ],
+  "today": "Říkáme to o absurdním úředním nebo organizačním zmatku.",
+  "examples": [
+   "Na tom úřadě je to jako v Kocourkově.",
+   "Tři formuláře na jedno razítko? Kocourkov!"
+  ],
+  "quiz": {
+   "question": "Co nosili Kocourkovští do radnice v pytlích?",
+   "choices": [
+    "Vodu",
+    "Světlo",
+    "Sníh"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-opily-pod-obraz",
+  "expression": "Opilý pod obraz",
+  "meaning": "Velmi silně opilý.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Hospodská řeč",
+  "hook": "Pod jaký obraz se opilec dostal?",
+  "story": [
+   {
+    "title": "Svatý obrázek",
+    "text": "Podle jednoho výkladu visel v hospodách v rohu svatý obrázek a pod ním se ukládal ten, kdo už neudržel rovnováhu."
+   },
+   {
+    "title": "Pod obraz boží",
+    "text": "Jiní vysvětlují, že opilec je pod obraz boží, tedy klesl pod důstojnost člověka stvořeného k obrazu Božímu. Původ je sporný."
+   }
+  ],
+  "today": "Říkáme to o někom, kdo se opil do bezvědomí.",
+  "examples": [
+   "Ze svatby se vrátil opilý pod obraz.",
+   "Nechci tě vidět opilého pod obraz."
+  ],
+  "quiz": {
+   "question": "Co platí o původu rčení?",
+   "choices": [
+    "Je jistý",
+    "Je sporný",
+    "Je z angličtiny"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-zlate-ceske-rucicky",
+  "expression": "Zlaté české ručičky",
+  "meaning": "Zručnost a vynalézavost Čechů, kteří si poradí s čímkoli.",
+  "level": 1,
+  "theme": "trade",
+  "era": "19. století",
+  "hook": "Proč jsou české ruce zlaté?",
+  "story": [
+   {
+    "title": "Řemeslná pověst",
+    "text": "Už v rakousko-uherské monarchii platili čeští řemeslníci a dělníci za mimořádně šikovné. Rčení o zlatých ručičkách se traduje odtud."
+   },
+   {
+    "title": "Kutilové",
+    "text": "V době nedostatku za socialismu si lidé museli všechno opravit a vyrobit sami. Rčení tím ještě zesílilo."
+   }
+  ],
+  "today": "Říkáme to s hrdostí i s nadsázkou o šikovných lidech.",
+  "examples": [
+   "Opravil ho drátem a izolepou, zlaté české ručičky.",
+   "Na chatě se ukázaly zlaté české ručičky."
+  ],
+  "quiz": {
+   "question": "Co rčení oceňuje?",
+   "choices": [
+    "Zpěv",
+    "Zručnost",
+    "Rychlost"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-kdo-nekrade-okrada-rodinu",
+  "expression": "Kdo nekrade, okrádá rodinu",
+  "meaning": "Kdo nebere ze společného, škodí vlastním.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Normalizace",
+  "hook": "Odkud se vzalo toto cynické heslo?",
+  "story": [
+   {
+    "title": "Socialistická realita",
+    "text": "V 70. a 80. letech bylo zboží nedostatkové a majetek patřil státu. Lidé si běžně odnášeli materiál z práce."
+   },
+   {
+    "title": "Ironie doby",
+    "text": "Heslo shrnulo tuhle morálku s hořkým humorem. Dodnes se cituje jako připomínka normalizační mentality."
+   }
+  ],
+  "today": "Dnes ho používáme ironicky o drobném rozkrádání nebo korupci.",
+  "examples": [
+   "Odnášel si ze stavby cihly, prý kdo nekrade, okrádá rodinu.",
+   "To heslo „kdo nekrade, okrádá rodinu“ už snad patří minulosti."
+  ],
+  "quiz": {
+   "question": "Ke které době se heslo váže?",
+   "choices": [
+    "K baroku",
+    "K normalizaci",
+    "K Velké Moravě"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-jak-se-do-lesa-vola-tak-se-z-lesa-ozyva",
+  "expression": "Jak se do lesa volá, tak se z lesa ozývá",
+  "meaning": "Jak se chováš k druhým, tak se oni chovají k tobě.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Lidová moudrost",
+  "hook": "Co odpovídá les?",
+  "story": [
+   {
+    "title": "Ozvěna",
+    "text": "Kdo zavolá do lesa, uslyší ozvěnu svého vlastního hlasu. Křik se vrátí jako křik, laskavé slovo jako laskavé."
+   },
+   {
+    "title": "Pravidlo vztahů",
+    "text": "Přísloví přeneslo zvukový jev na lidské vztahy. Podobně říkají Němci a Poláci."
+   }
+  ],
+  "today": "Říkáme to, když někdo sklízí, co zasel.",
+  "examples": [
+   "Byl hrubý, tak mu odpověděli hrubě. Jak se do lesa volá…",
+   "Usmívej se na lidi, jak se do lesa volá, tak se z lesa ozývá."
+  ],
+  "quiz": {
+   "question": "Jaký jev přísloví popisuje?",
+   "choices": [
+    "Bouři",
+    "Ozvěnu",
+    "Vítr"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-dat-nekomu-kosem",
+  "expression": "Dát někomu košem",
+  "meaning": "Odmítnout nápadníka.",
+  "level": 2,
+  "theme": "court",
+  "era": "Středověk",
+  "hook": "Proč nápadník skončil v koši?",
+  "story": [
+   {
+    "title": "Koš pod oknem",
+    "text": "Podle známého výkladu vytahovala dívka nápadníka do okna v koši. Nechtěného nechala ve vzduchu viset, nebo mu poslala koš s prohnilým dnem, kterým propadl."
+   },
+   {
+    "title": "Odmítnutí",
+    "text": "Z této hry na zámku či ve vsi vznikla dnešní fráze. Podobné rčení znají Němci a Slovinci."
+   }
+  ],
+  "today": "Říkáme to, když někdo odmítne návrh na schůzku či sňatek.",
+  "examples": [
+   "Pozval ji na rande, ale dala mu košem.",
+   "Investor nám dal košem."
+  ],
+  "quiz": {
+   "question": "Jak podle výkladu propadl nápadník?",
+   "choices": [
+    "Dírou v podlaze",
+    "Prohnilým dnem koše",
+    "Rozbitým oknem"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-mit-knedlik-v-krku",
+  "expression": "Mít knedlík v krku",
+  "meaning": "Nemoci promluvit dojetím nebo strachem.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Česká kuchyně",
+  "hook": "Proč zrovna knedlík?",
+  "story": [
+   {
+    "title": "Národní jídlo",
+    "text": "Knedlík patří k nejčeštějším jídlům. Velké sousto, které uvízne v krku, nedovolí promluvit ani polknout."
+   },
+   {
+    "title": "Sevřené hrdlo",
+    "text": "Při dojetí se hrdlo sevře, jako by v něm něco uvízlo. Čeština si pro ten pocit vybrala to nejbližší."
+   }
+  ],
+  "today": "Říkáme to, když nás přemůže dojetí.",
+  "examples": [
+   "Na promoci své dcery měl knedlík v krku.",
+   "S knedlíkem v krku jsem jí poděkoval."
+  ],
+  "quiz": {
+   "question": "Co rčení popisuje?",
+   "choices": [
+    "Hlad",
+    "Dojetí",
+    "Přejedení"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-hodit-flintu-do-zita",
+  "expression": "Hodit flintu do žita",
+  "meaning": "Vzdát se, přestat se snažit.",
+  "level": 1,
+  "theme": "war",
+  "era": "Vojenská řeč",
+  "hook": "Proč voják hází pušku do obilí?",
+  "story": [
+   {
+    "title": "Dezertér",
+    "text": "Flinta je stará puška. Voják, který ji odhodil do žita, utekl z boje a vzdal se služby."
+   },
+   {
+    "title": "Odvaha vytrvat",
+    "text": "Dnes rčení používáme, když někdo přestane bojovat s jakoukoli obtíží. Často s výzvou: neházej flintu do žita!"
+   }
+  ],
+  "today": "Povzbuzujeme tak, aby to někdo nevzdával.",
+  "examples": [
+   "Po druhé neúspěšné zkoušce chtěl hodit flintu do žita.",
+   "Neházej flintu do žita, ještě máš šanci."
+  ],
+  "quiz": {
+   "question": "Co je flinta?",
+   "choices": [
+    "Kosa",
+    "Puška",
+    "Prapor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-byt-za-vodou",
+  "expression": "Být za vodou",
+  "meaning": "Mít nejhorší za sebou, být v bezpečí.",
+  "level": 1,
+  "theme": "war",
+  "era": "Lidová řeč",
+  "hook": "Proč je bezpečí za vodou?",
+  "story": [
+   {
+    "title": "Řeka jako hranice",
+    "text": "Kdo prchal před pronásledovateli, zachránil se nejčastěji přes řeku. Na druhém břehu ho už nedostihli."
+   },
+   {
+    "title": "Konec starostí",
+    "text": "Rčení se dnes používá o každém, kdo zdolal velkou překážku. Původní výklad s útěkem přes řeku je nejčastější, ne však jediný."
+   }
+  ],
+  "today": "Říkáme to, když je největší problém vyřešen.",
+  "examples": [
+   "Až udělám státnice, budu za vodou.",
+   "Firma podepsala smlouvu a je za vodou."
+  ],
+  "quiz": {
+   "question": "Kde podle výkladu byl uprchlík v bezpečí?",
+   "choices": [
+    "V horách",
+    "Za řekou",
+    "V kostele"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-byt-v-sedmem-nebi",
+  "expression": "Být v sedmém nebi",
+  "meaning": "Být nesmírně šťastný.",
+  "level": 1,
+  "theme": "church",
+  "era": "Náboženská tradice",
+  "hook": "Proč zrovna sedmé?",
+  "story": [
+   {
+    "title": "Nebeské sféry",
+    "text": "Starověká a středověká představa dělila nebe na několik sfér. Židovská i islámská tradice znají sedm nebes a to nejvyšší je nejblíže Bohu."
+   },
+   {
+    "title": "Nejvyšší blaženost",
+    "text": "Kdo je v sedmém nebi, je na samém vrcholu štěstí. Angličtina má pro změnu nebe číslo devět."
+   }
+  ],
+  "today": "Říkáme to o zamilovaných a šťastných.",
+  "examples": [
+   "Od té doby, co se poznali, je v sedmém nebi.",
+   "Po výhře byl v sedmém nebi."
+  ],
+  "quiz": {
+   "question": "Kolik nebes zná židovská tradice?",
+   "choices": [
+    "Tři",
+    "Sedm",
+    "Devět"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-nosit-sovy-do-athen",
+  "expression": "Nosit sovy do Athén",
+  "meaning": "Přinášet něco tam, kde je toho nadbytek.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Starověké Řecko",
+  "hook": "Proč bylo v Athénách sov dost?",
+  "story": [
+   {
+    "title": "Ptáci i mince",
+    "text": "Sova byla posvátným ptákem bohyně Athény a sídlila na Akropoli. Athénské stříbrné mince, tetradrachmy, nesly také sovu."
+   },
+   {
+    "title": "Komedie",
+    "text": "Už Aristofanés v Ptácích žertoval o nošení sov do Athén. Je to elegantnější sestra nošení dříví do lesa."
+   }
+  ],
+  "today": "Používáme to v kultivované řeči o zbytečném počínání.",
+  "examples": [
+   "Vysvětlovat profesorovi jeho obor je nosit sovy do Athén.",
+   "Vézt víno do Francie? Nosit sovy do Athén."
+  ],
+  "quiz": {
+   "question": "Co bylo na athénských mincích?",
+   "choices": [
+    "Orel",
+    "Sova",
+    "Lev"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-bez-prace-nejsou-kolace",
+  "expression": "Bez práce nejsou koláče",
+  "meaning": "Bez úsilí nic nezískáš.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Lidová moudrost",
+  "hook": "Proč koláče?",
+  "story": [
+   {
+    "title": "Sváteční pečivo",
+    "text": "Koláče se pekly k posvícení, svatbám a svátkům. Byly odměnou po těžké sezóně na poli."
+   },
+   {
+    "title": "Rytmus venkova",
+    "text": "Kdo nepracoval, neměl z čeho péct. Přísloví spojilo práci se sladkou odměnou."
+   }
+  ],
+  "today": "Říkáme to dětem i dospělým jako výzvu k práci.",
+  "examples": [
+   "Chceš dobrou známku? Bez práce nejsou koláče.",
+   "Bez práce nejsou koláče, řekla babička a podala mi motyku."
+  ],
+  "quiz": {
+   "question": "Kdy se tradičně pekly koláče?",
+   "choices": [
+    "Ke svátkům a posvícení",
+    "Každé ráno",
+    "Jen o Vánocích"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-lezt-nekomu-do-zeli",
+  "expression": "Lézt někomu do zelí",
+  "meaning": "Plést se do cizích věcí, pytlačit v cizím revíru.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Venkov",
+  "hook": "Komu patří zelí?",
+  "story": [
+   {
+    "title": "Zahrada sousedů",
+    "text": "Zelí rostlo v každé vesnické zahradě. Kdo do něj vlezl, kradl nebo šlapal po cizí úrodě."
+   },
+   {
+    "title": "Cizí pole působnosti",
+    "text": "Dnes rčení říkáme, když někdo zasahuje do oboru nebo vztahu, který mu nepatří."
+   }
+  ],
+  "today": "Říkáme to tomu, kdo se plete do cizích záležitostí.",
+  "examples": [
+   "Nelez mi do zelí, tohle je můj projekt.",
+   "Konkurence nám začala lézt do zelí."
+  ],
+  "quiz": {
+   "question": "Co dělá ten, kdo leze do zelí?",
+   "choices": [
+    "Pomáhá",
+    "Zasahuje do cizího",
+    "Sklízí úrodu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-bila-vrana",
+  "expression": "Bílá vrána",
+  "meaning": "Velmi vzácný, výjimečný člověk.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Starověký Řím",
+  "hook": "Existují bílé vrány?",
+  "story": [
+   {
+    "title": "Vzácnost",
+    "text": "Vrány jsou černé a bílá se objeví jen výjimečně jako albín. Římský satirik Juvenalis psal o něčem vzácnějším než bílá vrána."
+   },
+   {
+    "title": "Výjimka",
+    "text": "Rčení dnes označuje člověka, který se od ostatních nápadně liší, často v dobrém."
+   }
+  ],
+  "today": "Říkáme to o výjimečném jedinci mezi ostatními.",
+  "examples": [
+   "Poctivý politik je bílá vrána.",
+   "Ve třídě byl bílou vránou, jediný četl knihy."
+  ],
+  "quiz": {
+   "question": "Který římský autor psal o bílé vráně?",
+   "choices": [
+    "Juvenalis",
+    "Vergilius",
+    "Ovidius"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-stat-jako-solny-sloup",
+  "expression": "Stát jako solný sloup",
+  "meaning": "Stát strnule, bez hnutí.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bible",
+  "hook": "Kdo se proměnil v sůl?",
+  "story": [
+   {
+    "title": "Útěk ze Sodomy",
+    "text": "Podle Knihy Genesis měli Lot a jeho rodina utéct ze Sodomy a neohlížet se. Lotova žena se ohlédla a proměnila se v solný sloup."
+   },
+   {
+    "title": "Strnulost",
+    "text": "Z biblického trestu se stal obraz úžasu či šoku. Kdo stojí jako solný sloup, nedokáže se pohnout."
+   }
+  ],
+  "today": "Říkáme to o někom, kdo strnul úžasem.",
+  "examples": [
+   "Když uviděl účet, stál jako solný sloup.",
+   "Nestůj tu jako solný sloup a pomoz mi."
+  ],
+  "quiz": {
+   "question": "Proč se Lotova žena proměnila?",
+   "choices": [
+    "Lhala",
+    "Ohlédla se",
+    "Ukradla"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-egyptska-tma",
+  "expression": "Egyptská tma",
+  "meaning": "Naprostá, hustá tma.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bible",
+  "hook": "Proč zrovna Egypt?",
+  "story": [
+   {
+    "title": "Devátá rána",
+    "text": "Kniha Exodus popisuje deset ran, které Bůh seslal na Egypt. Devátou byla tma tak hustá, že ji bylo možné nahmatat, a trvala tři dny."
+   },
+   {
+    "title": "Do dnešní řeči",
+    "text": "Z biblické pohromy se stalo běžné rčení pro úplnou tmu."
+   }
+  ],
+  "today": "Říkáme to o tmě, ve které není vidět na krok.",
+  "examples": [
+   "Vypadl proud a v domě byla egyptská tma.",
+   "V lese byla egyptská tma."
+  ],
+  "quiz": {
+   "question": "Kolikátou ranou byla tma?",
+   "choices": [
+    "První",
+    "Devátou",
+    "Desátou"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-vlk-v-rouse-berancim",
+  "expression": "Vlk v rouše beránčím",
+  "meaning": "Zlý člověk, který se tváří nevinně.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bible",
+  "hook": "Kdo nosí ovčí kůži?",
+  "story": [
+   {
+    "title": "Kázání na hoře",
+    "text": "Ježíš v Matoušově evangeliu varuje před falešnými proroky, kteří přicházejí v rouše ovčím, ale uvnitř jsou draví vlci."
+   },
+   {
+    "title": "Pastýřský obraz",
+    "text": "Pastýři dobře znali vlka. Představa, že se schová mezi ovce, je dodnes srozumitelná."
+   }
+  ],
+  "today": "Říkáme to o pokrytci, který skrývá zlé úmysly.",
+  "examples": [
+   "Ten milý poradce byl vlk v rouše beránčím.",
+   "Pozor na vlky v rouše beránčím."
+  ],
+  "quiz": {
+   "question": "Před kým Ježíš varoval?",
+   "choices": [
+    "Před falešnými proroky",
+    "Před celníky",
+    "Před vojáky"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-darovanemu-koni-na-zuby-nehled",
+  "expression": "Darovanému koni na zuby nehleď",
+  "meaning": "Dar nekritizuj.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Pozdní antika",
+  "hook": "Proč se koni dívá na zuby?",
+  "story": [
+   {
+    "title": "Věk koně",
+    "text": "Podle zubů se pozná, jak je kůň starý. Kupec je proto vždycky prohlížel."
+   },
+   {
+    "title": "Svatý Jeroným",
+    "text": "Přísloví zaznamenal už ve 4. století svatý Jeroným jako latinské rčení. Kdo dostane koně darem, nemá zkoumat jeho stáří."
+   }
+  ],
+  "today": "Říkáme to, když někdo kritizuje dárek.",
+  "examples": [
+   "Je to starý telefon, ale darovanému koni na zuby nehleď.",
+   "Neremcej, darovanému koni na zuby nehleď."
+  ],
+  "quiz": {
+   "question": "Co se pozná podle koňských zubů?",
+   "choices": [
+    "Rychlost",
+    "Věk",
+    "Barva"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-jit-s-kuzi-na-trh",
+  "expression": "Jít s kůží na trh",
+  "meaning": "Riskovat vlastní pověst či bezpečí.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Středověk",
+  "hook": "Čí kůži nese obchodník na trh?",
+  "story": [
+   {
+    "title": "Vlastní kůže",
+    "text": "Rčení známe i z němčiny: seine Haut zu Markte tragen. Kdo nese na trh vlastní kůži, nabízí sám sebe."
+   },
+   {
+    "title": "Riziko",
+    "text": "Původně šlo snad o žoldnéře, kteří prodávali svůj život za mzdu. Dnes jde o každého, kdo se veřejně vystaví riziku."
+   }
+  ],
+  "today": "Říkáme to o člověku, který riskuje vlastní jméno.",
+  "examples": [
+   "Novinář šel s kůží na trh, když zveřejnil ty dokumenty.",
+   "Nechci jít s kůží na trh kvůli cizí chybě."
+  ],
+  "quiz": {
+   "question": "Co obchodník podle rčení nabízí?",
+   "choices": [
+    "Zboží",
+    "Sám sebe",
+    "Peníze"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-jsem-cisar-a-chci-knedliky",
+  "expression": "Jsem císař a chci knedlíky",
+  "meaning": "Žádám si své, ať to stojí, co to stojí.",
+  "level": 2,
+  "theme": "court",
+  "era": "19. století",
+  "hook": "Který císař chtěl knedlíky?",
+  "story": [
+   {
+    "title": "Ferdinand Dobrotivý",
+    "text": "Rakouský císař Ferdinand I., zvaný Dobrotivý, abdikoval v roce 1848 a dožil na Pražském hradě. Podle anekdoty mu lékař zakázal knedlíky."
+   },
+   {
+    "title": "Císařský rozkaz",
+    "text": "Ferdinand prý odpověděl: „Jsem císař a chci knedlíky!“ Jde nejspíš o legendu, ale věta zlidověla."
+   }
+  ],
+  "today": "Cituje se, když někdo trvá na svém rozmaru.",
+  "examples": [
+   "Je půlnoc a on chce pizzu. Jsem císař a chci knedlíky!",
+   "Šéf trvá na svém, jsem císař a chci knedlíky."
+  ],
+  "quiz": {
+   "question": "Kde dožil císař Ferdinand?",
+   "choices": [
+    "Ve Vídni",
+    "Na Pražském hradě",
+    "V Brně"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-hadat-se-o-kozi-chlup",
+  "expression": "Hádat se o kozí chlup",
+  "meaning": "Přít se o naprostou maličkost.",
+  "level": 3,
+  "theme": "court",
+  "era": "Starověký Řím",
+  "hook": "Má koza vlnu?",
+  "story": [
+   {
+    "title": "Horatius",
+    "text": "Římský básník Horatius psal o hádce de lana caprina, o kozí vlně. Koza přece žádnou pořádnou vlnu nemá."
+   },
+   {
+    "title": "Zbytečný spor",
+    "text": "Kozí chlup je bezcenný, takže kdo se o něj hádá, ztrácí čas."
+   }
+  ],
+  "today": "Říkáme to o malicherných sporech.",
+  "examples": [
+   "Hádají se o kozí chlup, jestli bude schůze v devět nebo v devět deset.",
+   "Nechme toho, hádáme se o kozí chlup."
+  ],
+  "quiz": {
+   "question": "Kdo o kozí vlně psal?",
+   "choices": [
+    "Horatius",
+    "Seneca",
+    "Plinius"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-tady-je-zakopany-pes",
+  "expression": "Tady je zakopaný pes",
+  "meaning": "Tady je jádro problému.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Z němčiny",
+  "hook": "Proč by pes byl pohřben?",
+  "story": [
+   {
+    "title": "Německé rčení",
+    "text": "Čeština převzala rčení z němčiny: Da liegt der Hund begraben."
+   },
+   {
+    "title": "Spletitý původ",
+    "text": "Výkladů je mnoho: od hrobů věrných psů po skrytý poklad hlídaný psem. Žádný není jistý, a právě proto je to zajímavé."
+   }
+  ],
+  "today": "Říkáme to, když objevíme skutečnou příčinu potíží.",
+  "examples": [
+   "Program funguje, ale databáze ne. Tady je zakopaný pes!",
+   "Chybí peníze, v tom je zakopaný pes."
+  ],
+  "quiz": {
+   "question": "Z jakého jazyka rčení pochází?",
+   "choices": [
+    "Z latiny",
+    "Z němčiny",
+    "Z polštiny"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-delat-z-komara-velblouda",
+  "expression": "Dělat z komára velblouda",
+  "meaning": "Přehánět, zveličovat maličkost.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Starý obraz",
+  "hook": "Jak velký je rozdíl mezi komárem a velbloudem?",
+  "story": [
+   {
+    "title": "Nejmenší a největší",
+    "text": "Komár a velbloud se ve starých textech objevují jako protiklad nejmenšího a největšího. Evangelium mluví o těch, kdo cedí komára a polykají velblouda."
+   },
+   {
+    "title": "Přehánění",
+    "text": "Česká fráze obrací pozornost na zveličování: z drobnosti uděláme obra. Jinde dělají z mouchy slona."
+   }
+  ],
+  "today": "Říkáme to tomu, kdo zbytečně dramatizuje.",
+  "examples": [
+   "Nedělej z komára velblouda, je to jen škrábnutí.",
+   "Média z toho udělala velblouda."
+  ],
+  "quiz": {
+   "question": "Co dělají z mouchy v jiných jazycích?",
+   "choices": [
+    "Koně",
+    "Slona",
+    "Vlka"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-pyrrhovo-vitezstvi",
+  "expression": "Pyrrhovo vítězství",
+  "meaning": "Vítězství vykoupené tak drahými ztrátami, že se rovná porážce.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 př. n. l.",
+  "hook": "Kdo vyhrál a přesto prohrál?",
+  "story": [
+   {
+    "title": "Král Epiru",
+    "text": "Král Pyrrhos porazil Římany u Herakleie a Auskula, ale ztratil přitom nejlepší vojáky."
+   },
+   {
+    "title": "Ještě jedno takové",
+    "text": "Plútarchos mu připisuje větu: „Ještě jedno takové vítězství, a jsme ztraceni.“"
+   }
+  ],
+  "today": "Říkáme to o výhře, která stála víc, než přinesla.",
+  "examples": [
+   "Spor vyhrál, ale prodělal na právnících. Pyrrhovo vítězství.",
+   "Pro stranu to bylo Pyrrhovo vítězství."
+  ],
+  "quiz": {
+   "question": "Kdo byl Pyrrhos?",
+   "choices": [
+    "Římský konzul",
+    "Král Epiru",
+    "Řecký filozof"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-trojsky-kun",
+  "expression": "Trojský kůň",
+  "meaning": "Nebezpečí ukryté v nevinně vypadajícím daru.",
+  "level": 1,
+  "theme": "war",
+  "era": "Řecké mýty",
+  "hook": "Co bylo uvnitř dřevěného koně?",
+  "story": [
+   {
+    "title": "Lest Odysseova",
+    "text": "Řekové po deseti letech obléhání Troje zanechali před branami obrovského dřevěného koně a předstírali odchod. Trójané koně vtáhli do města."
+   },
+   {
+    "title": "Noc pádu",
+    "text": "V noci z něj vylezli ukrytí vojáci a otevřeli brány. Dnes se tak jmenuje i druh počítačového viru."
+   }
+  ],
+  "today": "Říkáme to o zrádném daru nebo skrytém útočníkovi.",
+  "examples": [
+   "Ta aplikace byla trojský kůň plný reklam.",
+   "Nový člen vedení byl trojským koněm konkurence."
+  ],
+  "quiz": {
+   "question": "Kdo vymyslel lest s koněm?",
+   "choices": [
+    "Achilleus",
+    "Odysseus",
+    "Agamemnón"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-damokluv-mec",
+  "expression": "Damoklův meč",
+  "meaning": "Hrozba, která neustále visí nad člověkem.",
+  "level": 2,
+  "theme": "court",
+  "era": "Starověké Syrakusy",
+  "hook": "Proč nad Damoklem visel meč?",
+  "story": [
+   {
+    "title": "Závistivý dvořan",
+    "text": "Dvořan Damoklés záviděl syrakuskému tyranovi Dionýsiovi jeho štěstí. Dionýsios ho tedy posadil na svůj trůn k hostině."
+   },
+   {
+    "title": "Na koňské žíni",
+    "text": "Nad jeho hlavou ale nechal zavěsit meč na jediné koňské žíni. Tak mu ukázal, v jakém strachu vládce žije. Příběh vypráví Cicero."
+   }
+  ],
+  "today": "Říkáme to o stálé hrozbě.",
+  "examples": [
+   "Nad firmou visí Damoklův meč bankrotu.",
+   "Žaloba nad ním visí jako Damoklův meč."
+  ],
+  "quiz": {
+   "question": "Na čem meč visel?",
+   "choices": [
+    "Na řetězu",
+    "Na koňské žíni",
+    "Na provaze"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-ticha-voda-brehy-mele",
+  "expression": "Tichá voda břehy mele",
+  "meaning": "Klidní lidé umějí překvapit.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Lidová moudrost",
+  "hook": "Proč je tichá voda nebezpečná?",
+  "story": [
+   {
+    "title": "Podemleté břehy",
+    "text": "Pomalý tok se zdá neškodný, ale roky podemílá břehy, až se zřítí."
+   },
+   {
+    "title": "Pozor na tiché",
+    "text": "Přísloví varuje, abychom nepodceňovali tiché a nenápadné lidi. Poláci mají skoro stejné rčení."
+   }
+  ],
+  "today": "Říkáme to o nenápadném člověku, který nečekaně překvapil.",
+  "examples": [
+   "Ta nejtišší holka vyhrála soutěž. Tichá voda břehy mele.",
+   "Na něj pozor, tichá voda břehy mele."
+  ],
+  "quiz": {
+   "question": "Co tichá voda dělá?",
+   "choices": [
+    "Mele břehy",
+    "Hasí oheň",
+    "Zamrzá"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-ve-zdravem-tele-zdravy-duch",
+  "expression": "Ve zdravém těle zdravý duch",
+  "meaning": "Tělesné zdraví a duševní síla patří k sobě.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Starověký Řím",
+  "hook": "Kdo to opravdu napsal?",
+  "story": [
+   {
+    "title": "Juvenalis",
+    "text": "Římský satirik Juvenalis napsal mens sana in corpore sano. Myslel tím, že bychom se měli modlit za zdravou mysl ve zdravém těle."
+   },
+   {
+    "title": "Sokolové",
+    "text": "V Čechách verš proslavil Sokol, spolek založený roku 1862 Miroslavem Tyršem. Tělocvik a národní uvědomění šly ruku v ruce."
+   }
+  ],
+  "today": "Říkáme to jako výzvu ke sportu a zdravému životu.",
+  "examples": [
+   "Běhám každé ráno, ve zdravém těle zdravý duch.",
+   "Škola si zvolila heslo: ve zdravém těle zdravý duch."
+  ],
+  "quiz": {
+   "question": "Který spolek verš u nás proslavil?",
+   "choices": [
+    "Sokol",
+    "Junák",
+    "Orel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "cs-kde-nic-neni-ani-smrt-nebere",
+  "expression": "Kde nic není, ani smrt nebere",
+  "meaning": "Od toho, kdo nic nemá, nelze nic vymáhat.",
+  "level": 2,
+  "theme": "court",
+  "era": "Lidová moudrost",
+  "hook": "Co si smrt vezme?",
+  "story": [
+   {
+    "title": "Dlužník bez majetku",
+    "text": "Věřitelé ani exekutoři nemohli nic vzít tomu, kdo nic neměl. Ani smrt si nemá co odnést."
+   },
+   {
+    "title": "Hořký humor chudých",
+    "text": "Přísloví vyjadřuje odevzdanost i škodolibost chudáka, kterého nikdo nemůže okrást."
+   }
+  ],
+  "today": "Říkáme to, když je zbytečné něco po někom chtít.",
+  "examples": [
+   "Chtěli po něm dluh, ale kde nic není, ani smrt nebere.",
+   "Klidně mě žalujte, kde nic není, ani smrt nebere."
+  ],
+  "quiz": {
+   "question": "Komu podle přísloví nelze nic vzít?",
+   "choices": [
+    "Bohatým",
+    "Tomu, kdo nic nemá",
+    "Úředníkům"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "cs-hledat-jehlu-v-kupce-sena",
+  "expression": "Hledat jehlu v kupce sena",
+  "meaning": "Hledat něco téměř nenajitelného.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Venkov",
+  "hook": "Najdete jehlu v seně?",
+  "story": [
+   {
+    "title": "Na louce",
+    "text": "Kupka sena je obrovská a jehla drobná a světlá jako stéblo. Kdo ji v ní ztratí, téměř jistě ji nenajde."
+   },
+   {
+    "title": "Celoevropský obraz",
+    "text": "Stejné rčení mají Angličané, Němci i Francouzi. Venkovský svět byl všude podobný."
+   }
+  ],
+  "today": "Říkáme to o beznadějném hledání.",
+  "examples": [
+   "Najít ten soubor v archivu je jako hledat jehlu v kupce sena.",
+   "Hledat mu práci je hledání jehly v kupce sena."
+  ],
+  "quiz": {
+   "question": "Proč je jehla v seně těžko k nalezení?",
+   "choices": [
+    "Je těžká",
+    "Je drobná a splývá se stébly",
+    "Je pod zemí"
+   ],
+   "answer": 1
+  }
  }
 ]

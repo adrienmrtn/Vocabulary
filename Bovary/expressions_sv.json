@@ -886,5 +886,1193 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "sv-sla-tva-flugor-i-en-small",
+  "expression": "Slå två flugor i en smäll",
+  "meaning": "Klara två saker på en gång.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkvisdom",
+  "hook": "Hur träffar man två flugor samtidigt?",
+  "story": [
+   {
+    "title": "Ett lyckat slag",
+    "text": "Den som dödar två flugor med en smäll sparar sig besvär."
+   },
+   {
+    "title": "Andra språk",
+    "text": "Engelsmännen slår två fåglar med en sten, tyskarna två flugor med en klapp."
+   }
+  ],
+  "today": "Vi säger det om en smart lösning på två uppgifter.",
+  "examples": [
+   "Jag handlar och hälsar på mormor, två flugor i en smäll.",
+   "Med mötet slog vi två flugor i en smäll."
+  ],
+  "quiz": {
+   "question": "Vad slår engelsmännen med en sten?",
+   "choices": [
+    "Två fåglar",
+    "Två flugor",
+    "Två möss"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ga-till-canossa",
+  "expression": "Gå till Canossa",
+  "meaning": "Förödmjuka sig och be om förlåtelse.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Vad hände i Canossa?",
+  "story": [
+   {
+    "title": "Kungen i snön",
+    "text": "I januari 1077 kom kung Henrik IV till borgen Canossa för att be påven Gregorius VII häva bannlysningen. Enligt krönikorna stod han tre dagar utanför porten som botgörare."
+   },
+   {
+    "title": "Bismarck",
+    "text": "År 1872 förklarade Bismarck: ”Nach Canossa gehen wir nicht.” Sedan dess är Canossa en symbol för förödmjukelse."
+   }
+  ],
+  "today": "Vi säger det om en förödmjukande eftergift.",
+  "examples": [
+   "Ministern fick gå till Canossa och be om ursäkt.",
+   "Jag går inte till Canossa för honom."
+  ],
+  "quiz": {
+   "question": "Vem bad Henrik IV?",
+   "choices": [
+    "Påven",
+    "Kejsaren",
+    "Sveriges kung"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-vara-i-sjunde-himlen",
+  "expression": "Vara i sjunde himlen",
+  "meaning": "Vara överlycklig.",
+  "level": 1,
+  "theme": "church",
+  "era": "Religiös tradition",
+  "hook": "Varför just den sjunde?",
+  "story": [
+   {
+    "title": "Himmelssfärer",
+    "text": "Judisk och islamisk tradition känner sju himlar. Den översta är närmast Gud."
+   },
+   {
+    "title": "Lyckans topp",
+    "text": "Den som är i sjunde himlen kan inte bli lyckligare. Engelsmännen är på moln nummer nio."
+   }
+  ],
+  "today": "Vi säger det om förälskade och lyckliga.",
+  "examples": [
+   "Sedan de förlovade sig är hon i sjunde himlen.",
+   "Efter segern var han i sjunde himlen."
+  ],
+  "quiz": {
+   "question": "Hur många himlar känner judisk tradition?",
+   "choices": [
+    "Tre",
+    "Sju",
+    "Tio"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-en-ulv-i-faraklader",
+  "expression": "En ulv i fårakläder",
+  "meaning": "En ond människa som låtsas vara oskyldig.",
+  "level": 1,
+  "theme": "church",
+  "era": "Bibeln",
+  "hook": "Vem gömmer sig i fårets päls?",
+  "story": [
+   {
+    "title": "Bergspredikan",
+    "text": "Jesus varnar i Matteusevangeliet för falska profeter som kommer i fårakläder men invärtes är glupska vargar."
+   },
+   {
+    "title": "Herdens bild",
+    "text": "Herdar kände vargen väl. Den farligaste är den man inte upptäcker."
+   }
+  ],
+  "today": "Vi säger det om en hycklare med onda avsikter.",
+  "examples": [
+   "Den trevlige rådgivaren var en ulv i fårakläder.",
+   "Akta dig för ulvar i fårakläder."
+  ],
+  "quiz": {
+   "question": "Vem varnade Jesus för?",
+   "choices": [
+    "Falska profeter",
+    "Tullindrivare",
+    "Soldater"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-man-ska-inte-skada-given-hast-i-munnen",
+  "expression": "Man ska inte skåda given häst i munnen",
+  "meaning": "Man ska inte kritisera en gåva.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Senantiken",
+  "hook": "Varför tittar man en häst i munnen?",
+  "story": [
+   {
+    "title": "Hästens ålder",
+    "text": "På tänderna ser man hur gammal en häst är. Köparen undersökte dem därför alltid."
+   },
+   {
+    "title": "Hieronymus",
+    "text": "Ordspråket skrevs ner redan på 300-talet av kyrkofadern Hieronymus."
+   }
+  ],
+  "today": "Vi säger det när någon klagar på en present.",
+  "examples": [
+   "Telefonen är gammal, men man ska inte skåda given häst i munnen.",
+   "Klaga inte, man ska inte skåda given häst i munnen."
+  ],
+  "quiz": {
+   "question": "Vad ser man på en hästs tänder?",
+   "choices": [
+    "Färgen",
+    "Åldern",
+    "Farten"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-trojansk-hast",
+  "expression": "Trojansk häst",
+  "meaning": "En fara gömd i en oskyldig gåva.",
+  "level": 1,
+  "theme": "war",
+  "era": "Grekiska myter",
+  "hook": "Vad fanns i trähästen?",
+  "story": [
+   {
+    "title": "Odysseus list",
+    "text": "Efter tio års belägring av Troja lämnade grekerna en jättelik trähäst utanför portarna och låtsades segla bort."
+   },
+   {
+    "title": "Stadens fall",
+    "text": "Trojanerna drog in hästen. På natten kröp soldater ut och öppnade portarna."
+   }
+  ],
+  "today": "Vi säger det om en förrädisk gåva eller dold angripare.",
+  "examples": [
+   "Appen var en trojansk häst.",
+   "Den nya partnern visade sig vara en trojansk häst."
+  ],
+  "quiz": {
+   "question": "Vem kom på listen med hästen?",
+   "choices": [
+    "Akilles",
+    "Odysseus",
+    "Hektor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-smida-medan-jarnet-ar-varmt",
+  "expression": "Smida medan järnet är varmt",
+  "meaning": "Ta vara på en chans medan den finns.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Hantverk",
+  "hook": "Varför skyndar sig smeden?",
+  "story": [
+   {
+    "title": "I smedjan",
+    "text": "Järn kan bara smidas när det är glödande. När det svalnar kan hammaren inte göra något."
+   },
+   {
+    "title": "Ett råd till alla",
+    "text": "Ordspråket finns i nästan alla europeiska språk och varnar för tvekan."
+   }
+  ],
+  "today": "Vi säger det för att uppmana någon att gripa chansen.",
+  "examples": [
+   "Chefen är på gott humör, smid medan järnet är varmt.",
+   "Efter segern smidde de medan järnet var varmt."
+  ],
+  "quiz": {
+   "question": "När smids järn?",
+   "choices": [
+    "När det är kallt",
+    "När det är glödande",
+    "När det är blött"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-den-gyllene-medelvagen",
+  "expression": "Den gyllene medelvägen",
+  "meaning": "En förnuftig kompromiss mellan ytterligheter.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antiken",
+  "hook": "Varför är mitten gyllene?",
+  "story": [
+   {
+    "title": "Horatius",
+    "text": "Den romerske poeten Horatius beskrev aurea mediocritas: den kloke undviker ytterligheter."
+   },
+   {
+    "title": "Aristoteles",
+    "text": "Redan Aristoteles lärde att dygden ligger mellan två laster, till exempel mod mellan feghet och dumdristighet."
+   }
+  ],
+  "today": "Vi säger det när vi söker en kompromiss.",
+  "examples": [
+   "Varken förbud eller fritt fram, vi väljer den gyllene medelvägen.",
+   "Den gyllene medelvägen är ofta klokast."
+  ],
+  "quiz": {
+   "question": "Vem beskrev aurea mediocritas?",
+   "choices": [
+    "Horatius",
+    "Seneca",
+    "Caesar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-nar-katten-ar-borta-dansar-rattorna-pa-bordet",
+  "expression": "När katten är borta dansar råttorna på bordet",
+  "meaning": "När ingen ser efter gör alla som de vill.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkvisdom",
+  "hook": "Vad gör råttorna utan katten?",
+  "story": [
+   {
+    "title": "Skafferiet",
+    "text": "Katten vaktade maten. När den var borta kom råttorna fram och festade."
+   },
+   {
+    "title": "På bordet",
+    "text": "I den svenska versionen dansar råttorna mitt på köksbordet."
+   }
+  ],
+  "today": "Vi säger det när folk slår sig lösa utan uppsikt.",
+  "examples": [
+   "Läraren gick ut och klassen tog helt fart. När katten är borta…",
+   "Chefen är på semester, råttorna dansar på bordet."
+  ],
+  "quiz": {
+   "question": "Var dansar råttorna?",
+   "choices": [
+    "På bordet",
+    "I källaren",
+    "I trädgården"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-battre-en-fagel-i-handen-an-tio-i-skogen",
+  "expression": "Bättre en fågel i handen än tio i skogen",
+  "meaning": "Lite och säkert är bättre än mycket och osäkert.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkvisdom",
+  "hook": "Varför vinner en fågel över tio?",
+  "story": [
+   {
+    "title": "Säkerhet",
+    "text": "De tio fåglarna i skogen kan flyga när som helst. Den i handen har du redan."
+   },
+   {
+    "title": "Svenska siffror",
+    "text": "Engelsmännen nöjer sig med två fåglar i busken, svenskarna sätter tio i skogen."
+   }
+  ],
+  "today": "Vi råder någon att inte riskera det säkra.",
+  "examples": [
+   "Ta jobbet, bättre en fågel i handen än tio i skogen.",
+   "Sälj nu, bättre en fågel i handen."
+  ],
+  "quiz": {
+   "question": "Var sitter de tio fåglarna?",
+   "choices": [
+    "På taket",
+    "I skogen",
+    "I busken"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ga-over-an-efter-vatten",
+  "expression": "Gå över ån efter vatten",
+  "meaning": "Göra något onödigt krångligt.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkvisdom",
+  "hook": "Varför korsa ån efter vatten?",
+  "story": [
+   {
+    "title": "Vatten på båda sidor",
+    "text": "Den som går över ån för att hämta vatten har ju vatten vid fötterna. Turen är bortkastad."
+   },
+   {
+    "title": "Omvägar",
+    "text": "Uttrycket används om omvägar i allt från inköp till byråkrati."
+   }
+  ],
+  "today": "Vi säger det när någon krånglar till det i onödan.",
+  "examples": [
+   "Varför beställa från utlandet? Du går över ån efter vatten.",
+   "Låt oss inte gå över ån efter vatten."
+  ],
+  "quiz": {
+   "question": "Vad är poängen?",
+   "choices": [
+    "Att vatten är nyttigt",
+    "Att omvägen är onödig",
+    "Att ån är farlig"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ta-tjuren-vid-hornen",
+  "expression": "Ta tjuren vid hornen",
+  "meaning": "Gå rakt på ett svårt problem.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Jordbruk",
+  "hook": "Varför gripa tjuren vid hornen?",
+  "story": [
+   {
+    "title": "I hagen",
+    "text": "En arg tjur är farlig. Den som griper den vid hornen tar striden direkt i stället för att fly."
+   },
+   {
+    "title": "Mod",
+    "text": "Uttrycket finns i många språk och handlar om att möta problemet öga mot öga."
+   }
+  ],
+  "today": "Vi säger det när någon handlar modigt och direkt.",
+  "examples": [
+   "Hon tog tjuren vid hornen och ringde banken.",
+   "Vi måste ta tjuren vid hornen."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket?",
+   "choices": [
+    "Att fly",
+    "Att gå rakt på problemet",
+    "Att köpa boskap"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ta-nagot-med-en-nypa-salt",
+  "expression": "Ta något med en nypa salt",
+  "meaning": "Ta något med förbehåll.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Antikens Rom",
+  "hook": "Vad har salt med tvivel att göra?",
+  "story": [
+   {
+    "title": "Plinius",
+    "text": "Romaren Plinius den äldre beskrev ett motgift som skulle tas med ett saltkorn."
+   },
+   {
+    "title": "Förbehåll",
+    "text": "Saltet blev senare en bild för det lilla förbehåll som gör tvivelaktiga påståenden lättare att svälja."
+   }
+  ],
+  "today": "Vi säger det om uppgifter man inte ska tro blint.",
+  "examples": [
+   "Ta hans historier med en nypa salt.",
+   "Ryktet ska tas med en nypa salt."
+  ],
+  "quiz": {
+   "question": "Vem beskrev motgiftet med salt?",
+   "choices": [
+    "Plinius den äldre",
+    "Platon",
+    "Homeros"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-inte-se-skogen-for-bara-trad",
+  "expression": "Inte se skogen för bara träd",
+  "meaning": "Gå vilse i detaljer och tappa överblicken.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1700-talet",
+  "hook": "Varför ser man inte skogen?",
+  "story": [
+   {
+    "title": "Wieland",
+    "text": "Den tyske författaren Christoph Martin Wieland använde bilden 1768. Den spreds snabbt."
+   },
+   {
+    "title": "Överblick",
+    "text": "Den som stirrar på varje träd ser inte att han står i en skog."
+   }
+  ],
+  "today": "Vi säger det om någon som tappar överblicken.",
+  "examples": [
+   "Du ser inte skogen för bara träd.",
+   "Rapporten drunknar i detaljer."
+  ],
+  "quiz": {
+   "question": "Vem använde bilden 1768?",
+   "choices": [
+    "Wieland",
+    "Strindberg",
+    "Goethe"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-salja-skinnet-innan-bjornen-ar-skjuten",
+  "expression": "Sälja skinnet innan björnen är skjuten",
+  "meaning": "Räkna med en vinst man ännu inte har.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Fabel",
+  "hook": "Vem säljer skinnet för tidigt?",
+  "story": [
+   {
+    "title": "Fabeln",
+    "text": "Aisopos och La Fontaine berättade om jägare som sålde skinnet av en björn innan de fångat den."
+   },
+   {
+    "title": "Varning",
+    "text": "Björnen kom undan och jägarna satt kvar med en skuld."
+   }
+  ],
+  "today": "Vi varnar för att glädjas för tidigt.",
+  "examples": [
+   "Sälj inte skinnet innan björnen är skjuten.",
+   "De spenderar redan bonusen."
+  ],
+  "quiz": {
+   "question": "Vem berättade fabeln?",
+   "choices": [
+    "Aisopos och La Fontaine",
+    "Astrid Lindgren",
+    "Bröderna Grimm"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-skjuta-mygg-med-kanon",
+  "expression": "Skjuta mygg med kanon",
+  "meaning": "Använda alldeles för stora medel för en liten sak.",
+  "level": 2,
+  "theme": "war",
+  "era": "Militärspråk",
+  "hook": "Varför kanon mot mygg?",
+  "story": [
+   {
+    "title": "Överdrivet",
+    "text": "En kanon är byggd för murar och skepp. Mot en liten mygga är den löjligt överdimensionerad."
+   },
+   {
+    "title": "Svensk insekt",
+    "text": "Danskar och norrmän skjuter sparvar, svenskarna har valt det mest irriterande sommardjuret: myggan."
+   }
+  ],
+  "today": "Vi säger det om överdrivna åtgärder.",
+  "examples": [
+   "En ny lag för det? Det är att skjuta mygg med kanon.",
+   "Skjut inte mygg med kanon."
+  ],
+  "quiz": {
+   "question": "Vad skjuter danskar och norrmän med kanoner?",
+   "choices": [
+    "Mygg",
+    "Sparvar",
+    "Råttor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-kasta-in-handduken",
+  "expression": "Kasta in handduken",
+  "meaning": "Ge upp.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Boxning",
+  "hook": "Vem kastar handduken?",
+  "story": [
+   {
+    "title": "I ringen",
+    "text": "När en boxare inte orkar mer kastar tränaren in handduken i ringen. Matchen bryts."
+   },
+   {
+    "title": "Kapitulation",
+    "text": "I dag används uttrycket om alla som ger upp."
+   }
+  ],
+  "today": "Vi säger det när någon ger upp.",
+  "examples": [
+   "Efter tredje försöket kastade han in handduken.",
+   "Kasta inte in handduken än."
+  ],
+  "quiz": {
+   "question": "Vem kastar in handduken?",
+   "choices": [
+    "Domaren",
+    "Tränaren",
+    "Publiken"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ta-sig-vatten-over-huvudet",
+  "expression": "Ta sig vatten över huvudet",
+  "meaning": "Åta sig mer än man klarar.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Bad och sjöfart",
+  "hook": "Varför vatten över huvudet?",
+  "story": [
+   {
+    "title": "Djupt vatten",
+    "text": "Den som vadar ut där vattnet når över huvudet bottnar inte längre och kan drunkna."
+   },
+   {
+    "title": "För mycket",
+    "text": "Bilden används om uppgifter som är för stora."
+   }
+  ],
+  "today": "Vi säger det om någon som tagit på sig för mycket.",
+  "examples": [
+   "Med tre jobb har han tagit sig vatten över huvudet.",
+   "Ta dig inte vatten över huvudet."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket?",
+   "choices": [
+    "Att bada",
+    "Att åta sig för mycket",
+    "Att regna"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-det-finns-inget-daligt-vader-bara-daliga-klader",
+  "expression": "Det finns inget dåligt väder, bara dåliga kläder",
+  "meaning": "Vädret är ingen ursäkt för att stanna inne.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Skandinaviskt friluftsliv",
+  "hook": "Vem sa det först?",
+  "story": [
+   {
+    "title": "Friluftsliv",
+    "text": "Ordspråket uttrycker den skandinaviska friluftsandan: ut i naturen, oavsett väder."
+   },
+   {
+    "title": "Osäkert ursprung",
+    "text": "Det tillskrivs ibland polarforskaren Fridtjof Nansen eller den brittiske författaren Alfred Wainwright, men ingen källa är säker. Det har troligen vuxit fram som ett folkligt ordspråk."
+   }
+  ],
+  "today": "Vi säger det för att få ut folk, oavsett väder.",
+  "examples": [
+   "Regn? Det finns inget dåligt väder, bara dåliga kläder.",
+   "Förskolan går ut varje dag. Det finns inget dåligt väder…"
+  ],
+  "quiz": {
+   "question": "Vad vet vi om ursprunget?",
+   "choices": [
+    "Det är Strindberg",
+    "Det är osäkert",
+    "Det är Bibeln"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-dar-ligger-en-hund-begraven",
+  "expression": "Där ligger en hund begraven",
+  "meaning": "Där finns den egentliga orsaken eller något skumt.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Från tyskan",
+  "hook": "Varför skulle en hund vara begravd?",
+  "story": [
+   {
+    "title": "Tyskt lån",
+    "text": "Uttrycket kommer från tyskans Da liegt der Hund begraben."
+   },
+   {
+    "title": "Många förklaringar",
+    "text": "Förklaringarna är många: från gravar över trogna hundar till skatter vaktade av en hund. Ingen är säker."
+   }
+  ],
+  "today": "Vi säger det när vi anar att något döljs.",
+  "examples": [
+   "Han vill inte visa bokföringen. Där ligger en hund begraven.",
+   "Priset är för lågt, här ligger en hund begraven."
+  ],
+  "quiz": {
+   "question": "Från vilket språk kommer uttrycket?",
+   "choices": [
+    "Latin",
+    "Tyska",
+    "Engelska"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-glida-in-pa-en-rakmacka",
+  "expression": "Glida in på en räkmacka",
+  "meaning": "Få något utan att anstränga sig.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "1900-talets Sverige",
+  "hook": "Varför just en räkmacka?",
+  "story": [
+   {
+    "title": "Lyxsmörgåsen",
+    "text": "Räkmackan, en smörgås med räkor, ägg och majonnäs, har länge varit en lyxig klassiker i svenska kaféer."
+   },
+   {
+    "title": "Ursprung",
+    "text": "Att glida in på en sådan antyder att allt har serverats på ett fat. Uttrycket blev populärt under 1900-talets senare del, men exakt varifrån det kommer är okänt."
+   }
+  ],
+  "today": "Vi säger det om någon som fått det lätt, ofta med avund.",
+  "examples": [
+   "Han gled in på en räkmacka tack vare pappas kontakter.",
+   "Ingen här har glidit in på en räkmacka."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket?",
+   "choices": [
+    "Att halka",
+    "Att få det lätt",
+    "Att äta lunch"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-lagom-ar-bast",
+  "expression": "Lagom är bäst",
+  "meaning": "Varken för mycket eller för lite är bäst.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Svensk mentalitet",
+  "hook": "Kommer lagom från vikingarna?",
+  "story": [
+   {
+    "title": "En populär myt",
+    "text": "Det sägs ofta att ordet kommer från vikingarnas mjödhorn som skickades laget om, så att alla fick lagom mycket. Det är en myt."
+   },
+   {
+    "title": "Lagen",
+    "text": "Språkforskare härleder lagom från ordet lag, alltså lag i betydelsen regel: ett gammalt lagum betydde enligt lagen, som det ska vara."
+   }
+  ],
+  "today": "Vi säger det som svensk livsfilosofi om måttfullhet.",
+  "examples": [
+   "Inte för varmt, inte för kallt, lagom är bäst.",
+   "Hur mycket socker? Lagom, lagom är bäst."
+  ],
+  "quiz": {
+   "question": "Vad har språkforskare härlett lagom från?",
+   "choices": [
+    "Mjödhorn",
+    "Ordet lag",
+    "Ordet lugn"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-inte-for-allt-smor-i-smaland",
+  "expression": "Inte för allt smör i Småland",
+  "meaning": "Absolut inte, inte för något pris.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Äldre Sverige",
+  "hook": "Varför just smör från Småland?",
+  "story": [
+   {
+    "title": "Smör som värde",
+    "text": "Smör var förr en värdefull vara, som kunde användas som betalning och skatt."
+   },
+   {
+    "title": "Det fattiga Småland",
+    "text": "Att Småland valts beror troligen på allitterationen sm–sm. Ironiskt nog var Småland ett fattigt landskap. Ursprunget är inte helt klarlagt."
+   }
+  ],
+  "today": "Vi säger det när vi vägrar bestämt.",
+  "examples": [
+   "Hoppa fallskärm? Inte för allt smör i Småland!",
+   "Jag säljer inte huset för allt smör i Småland."
+  ],
+  "quiz": {
+   "question": "Vad användes smör förr till?",
+   "choices": [
+    "Bara matlagning",
+    "Betalning och skatt",
+    "Ljus"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ana-ugglor-i-mossen",
+  "expression": "Ana ugglor i mossen",
+  "meaning": "Misstänka att något är fel.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Folkligt språk",
+  "hook": "Vad har ugglor i mossen att göra med misstankar?",
+  "story": [
+   {
+    "title": "Signaler i natten",
+    "text": "Enligt en förklaring härmade rövare och tjuvskyttar ugglans rop för att signalera till varandra i skogen. Den som hörde ugglor i mossen anade fara."
+   },
+   {
+    "title": "Osäkert",
+    "text": "Förklaringen är populär men osäker. Uttrycket är i alla fall typiskt svenskt."
+   }
+  ],
+  "today": "Vi säger det när vi misstänker något skumt.",
+  "examples": [
+   "När han plötsligt var så snäll anade jag ugglor i mossen.",
+   "Revisorn anade ugglor i mossen."
+  ],
+  "quiz": {
+   "question": "Vad gjorde rövarna enligt förklaringen?",
+   "choices": [
+    "Sjöng",
+    "Härmade ugglan",
+    "Tände eld"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-ga-som-katten-kring-het-grot",
+  "expression": "Gå som katten kring het gröt",
+  "meaning": "Undvika att ta upp det viktiga.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkvisdom",
+  "hook": "Varför går katten runt gröten?",
+  "story": [
+   {
+    "title": "Varm gröt",
+    "text": "Katten vill äta gröten men den är för varm. Den går runt, runt, utan att våga."
+   },
+   {
+    "title": "Undvikande",
+    "text": "Så gör människor som inte vågar säga det de vill säga."
+   }
+  ],
+  "today": "Vi säger det när någon inte kommer till saken.",
+  "examples": [
+   "Sluta gå som katten kring het gröt och säg det.",
+   "Han gick som katten kring het gröt hela mötet."
+  ],
+  "quiz": {
+   "question": "Varför äter inte katten gröten?",
+   "choices": [
+    "Den är för varm",
+    "Den är för salt",
+    "Den är för gammal"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-kasta-parlor-at-svin",
+  "expression": "Kasta pärlor åt svin",
+  "meaning": "Ge något värdefullt till någon som inte uppskattar det.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bibeln",
+  "hook": "Vem sa det?",
+  "story": [
+   {
+    "title": "Bergspredikan",
+    "text": "Jesus säger i Matteusevangeliet: ”Kasta inte era pärlor åt svinen, så att de inte trampar på dem.”"
+   },
+   {
+    "title": "De otacksamma",
+    "text": "I dag betyder det att slösa goda ord eller gåvor på någon som inte förstår dem."
+   }
+  ],
+  "today": "Vi säger det när ansträngningar slösas på ointresserade.",
+  "examples": [
+   "Att förklara konst för honom är att kasta pärlor åt svin.",
+   "Kasta inte pärlor åt svin."
+  ],
+  "quiz": {
+   "question": "I vilket evangelium står det?",
+   "choices": [
+    "Matteus",
+    "Johannes",
+    "Lukas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-babylonisk-forbistring",
+  "expression": "Babylonisk förbistring",
+  "meaning": "Stor förvirring, särskilt språklig.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bibeln",
+  "hook": "Vad hände i Babel?",
+  "story": [
+   {
+    "title": "Tornet till himlen",
+    "text": "Enligt Första Moseboken byggde människorna ett torn som skulle nå himlen. Gud förbistrade deras språk så att de inte förstod varandra."
+   },
+   {
+    "title": "Förvirring",
+    "text": "Bygget avstannade. Sedan dess betyder babylonisk förbistring kaos och missförstånd."
+   }
+  ],
+  "today": "Vi säger det om förvirring där ingen förstår någon.",
+  "examples": [
+   "På mötet rådde babylonisk förbistring.",
+   "På flygplatsen var det babylonisk förbistring."
+  ],
+  "quiz": {
+   "question": "Vad förbistrade Gud?",
+   "choices": [
+    "Teglet",
+    "Språken",
+    "Ritningarna"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-allt-som-glimmar-ar-inte-guld",
+  "expression": "Allt som glimmar är inte guld",
+  "meaning": "En fin yta garanterar inte värde.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Medeltiden",
+  "hook": "Vad glimmar utan att vara guld?",
+  "story": [
+   {
+    "title": "Guldsmedens försiktighet",
+    "text": "Mässing och svavelkis glänser som guld. Handelsmän fick pröva metallen innan de betalade."
+   },
+   {
+    "title": "Shakespeare",
+    "text": "Tanken är gammal, och Shakespeare gjorde den berömd i Köpmannen i Venedig: ”All that glisters is not gold.”"
+   }
+  ],
+  "today": "Vi varnar för en bedräglig yta.",
+  "examples": [
+   "Erbjudandet lockar, men allt som glimmar är inte guld.",
+   "Berömmelse är inte allt, allt som glimmar är inte guld."
+  ],
+  "quiz": {
+   "question": "I vilket Shakespearedrama finns tanken?",
+   "choices": [
+    "Hamlet",
+    "Köpmannen i Venedig",
+    "Macbeth"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-sitta-i-klistret",
+  "expression": "Sitta i klistret",
+  "meaning": "Vara fast i en besvärlig situation.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Fågelfångst",
+  "hook": "Vilket klister?",
+  "story": [
+   {
+    "title": "Fågellim",
+    "text": "Förr fångade man småfåglar med lim som ströks på kvistar. Fågeln som landade satt fast."
+   },
+   {
+    "title": "Fast",
+    "text": "Den som sitter i klistret kan inte ta sig loss, hur mycket den än flaxar."
+   }
+  ],
+  "today": "Vi säger det när någon är fast i knipa.",
+  "examples": [
+   "Med två deadlines samma dag sitter jag i klistret.",
+   "Regeringen sitter i klistret."
+  ],
+  "quiz": {
+   "question": "Vad ströks på kvistarna?",
+   "choices": [
+    "Honung",
+    "Lim",
+    "Tjära"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-vara-ute-och-cykla",
+  "expression": "Vara ute och cykla",
+  "meaning": "Ha helt fel, vara på fel spår.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1900-talet",
+  "hook": "Vad har cykling med fel att göra?",
+  "story": [
+   {
+    "title": "Långt från målet",
+    "text": "Den som är ute och cyklar har lämnat ämnet och trampar iväg åt fel håll."
+   },
+   {
+    "title": "Okänt ursprung",
+    "text": "Uttrycket blev vanligt under 1900-talet. Exakt hur det uppstod vet ingen."
+   }
+  ],
+  "today": "Vi säger det om någon som har helt fel.",
+  "examples": [
+   "Om du tror att det är lätt är du ute och cyklar.",
+   "Domaren var ute och cyklade."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket?",
+   "choices": [
+    "Att motionera",
+    "Att ha helt fel",
+    "Att vara ledig"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-droppen-som-fick-bagaren-att-rinna-over",
+  "expression": "Droppen som fick bägaren att rinna över",
+  "meaning": "Det lilla som till sist gör något outhärdligt.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkvisdom",
+  "hook": "Varför just en droppe?",
+  "story": [
+   {
+    "title": "Bägaren",
+    "text": "En full bägare rinner över av en enda extra droppe. Det är inte droppen i sig som är problemet, utan allt som kommit före."
+   },
+   {
+    "title": "Tålamodet",
+    "text": "Bilden används om tålamod som till slut tar slut."
+   }
+  ],
+  "today": "Vi säger det när en liten sak blir för mycket.",
+  "examples": [
+   "Hans sena ankomst var droppen som fick bägaren att rinna över.",
+   "Det var droppen."
+  ],
+  "quiz": {
+   "question": "Vad får bägaren att rinna över?",
+   "choices": [
+    "En droppe",
+    "En sten",
+    "En flaska"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-sla-huvudet-pa-spiken",
+  "expression": "Slå huvudet på spiken",
+  "meaning": "Träffa exakt rätt.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Snickeri",
+  "hook": "Varför spikens huvud?",
+  "story": [
+   {
+    "title": "Snickaren",
+    "text": "Den som träffar spiken rakt på huvudet driver in den perfekt. Ett snett slag böjer den."
+   },
+   {
+    "title": "Exakthet",
+    "text": "Uttrycket finns i många språk och används om träffande ord."
+   }
+  ],
+  "today": "Vi säger det när någon träffar mitt i prick.",
+  "examples": [
+   "Du slog huvudet på spiken med den kommentaren.",
+   "Recensionen slog huvudet på spiken."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket?",
+   "choices": [
+    "Att skada sig",
+    "Att träffa exakt rätt",
+    "Att bygga hus"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-mala-fan-pa-vaggen",
+  "expression": "Måla fan på väggen",
+  "meaning": "Föreställa sig det värsta.",
+  "level": 1,
+  "theme": "church",
+  "era": "Folktro",
+  "hook": "Varför inte måla djävulen?",
+  "story": [
+   {
+    "title": "Folktro",
+    "text": "Enligt gammal folktro kunde man frammana djävulen genom att nämna eller avbilda honom."
+   },
+   {
+    "title": "Svartsyn",
+    "text": "Den som målar fan på väggen föreställer sig olyckor innan de hänt."
+   }
+  ],
+  "today": "Vi säger det om onödig svartsyn.",
+  "examples": [
+   "Måla inte fan på väggen, det går nog bra.",
+   "Han målar alltid fan på väggen."
+  ],
+  "quiz": {
+   "question": "Vad fruktade man när man målade djävulen?",
+   "choices": [
+    "Att han skulle dyka upp",
+    "Att färgen var dyr",
+    "Att prästen blev arg"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-kasta-yxan-i-sjon",
+  "expression": "Kasta yxan i sjön",
+  "meaning": "Ge upp.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Folkligt språk",
+  "hook": "Varför slänga yxan?",
+  "story": [
+   {
+    "title": "Skogsarbetaren",
+    "text": "Yxan var skogsarbetarens viktigaste verktyg. Den som kastar den i sjön har bestämt sig för att sluta för gott."
+   },
+   {
+    "title": "Uppgivenhet",
+    "text": "Uttrycket används nästan alltid i uppmaningen: kasta inte yxan i sjön!"
+   }
+  ],
+  "today": "Vi uppmuntrar någon att inte ge upp.",
+  "examples": [
+   "Kasta inte yxan i sjön, du klarar det.",
+   "Efter tredje förlusten kastade laget yxan i sjön."
+  ],
+  "quiz": {
+   "question": "Vems verktyg var yxan?",
+   "choices": [
+    "Skogsarbetarens",
+    "Fiskarens",
+    "Bagarens"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-kopa-grisen-i-sacken",
+  "expression": "Köpa grisen i säcken",
+  "meaning": "Köpa något osett och bli lurad.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Medeltiden",
+  "hook": "Vem sålde grisar i säck?",
+  "story": [
+   {
+    "title": "Marknaden",
+    "text": "På gamla marknader såldes smågrisar i säckar. Köparen fick lita på säljaren."
+   },
+   {
+    "title": "Bedrägeriet",
+    "text": "Fuskare lade något annat i säcken, som en katt. Polackerna köper katten i säcken."
+   }
+  ],
+  "today": "Vi säger det om köp i blindo.",
+  "examples": [
+   "Han köpte bilen på nätet och köpte grisen i säcken.",
+   "Köp inte grisen i säcken."
+  ],
+  "quiz": {
+   "question": "Vad köper polackerna i säcken?",
+   "choices": [
+    "En gris",
+    "En katt",
+    "En hare"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "sv-lagga-rabarber-pa",
+  "expression": "Lägga rabarber på",
+  "meaning": "Lägga beslag på något, ta något i besittning.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Svenskt vardagsspråk",
+  "hook": "Varför just rabarber?",
+  "story": [
+   {
+    "title": "Den röda stjälken",
+    "text": "Rabarbern växer frodigt i svenska trädgårdar och tar gärna över hela landet."
+   },
+   {
+    "title": "Okänt ursprung",
+    "text": "Ingen vet säkert varför just rabarber. Ordet kan ha valts för sin kraftfulla klang, men det är en gissning."
+   }
+  ],
+  "today": "Vi säger det när någon roffar åt sig något.",
+  "examples": [
+   "Storebror lade rabarber på den bästa sängen.",
+   "Staten lade rabarber på marken."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket?",
+   "choices": [
+    "Att odla grönsaker",
+    "Att lägga beslag på något",
+    "Att baka paj"
+   ],
+   "answer": 1
+  }
  }
 ]
