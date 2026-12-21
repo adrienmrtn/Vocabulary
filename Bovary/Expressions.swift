@@ -141,6 +141,12 @@ enum ExpressionProgress {
         Rewards.shared.check()
     }
 
+    /// Forget it all, with the rest of the member's data.
+    static func reset() {
+        UserDefaults.standard.removeObject(forKey: readKey)
+        UserDefaults.standard.removeObject(forKey: quizKey)
+    }
+
     static func quizAnswered(right: Bool) {
         guard right else { return }
         UserDefaults.standard.set(quizzesRight + 1, forKey: quizKey)

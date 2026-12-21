@@ -131,29 +131,6 @@ struct ProfileView: View {
                     .buttonStyle(PressStyle())
                     .rise(0.18)
 
-                    NavigationLink {
-                        SettingsScreen()
-                    } label: {
-                        HStack(spacing: 12) {
-                            Image(systemName: "gearshape.fill")
-                                .font(.system(size: 18))
-                                .foregroundStyle(Color.brandBlue)
-                            Text(tr("Settings"))
-                                .font(.figtree(16, .semibold))
-                                .foregroundStyle(Color.ink)
-                            Spacer()
-                            Image(systemName: "chevron.forward")
-                                .font(.system(size: 13, weight: .semibold))
-                                .foregroundStyle(Color.muted)
-                        }
-                        .padding(.horizontal, 16)
-                        .frame(height: 56)
-                        .card()
-                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-                    }
-                    .buttonStyle(PressStyle())
-                    .padding(.top, 8)
-                    .rise(0.2)
 
                     // Easy to find, as App Review asks: the way to delete the account.
                     NavigationLink {

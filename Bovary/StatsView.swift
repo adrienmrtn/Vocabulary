@@ -1,26 +1,5 @@
 import SwiftUI
 
-/// The statistics on their own page. The numbers now live in Profile; this
-/// screen keeps the same cards, for any place that still opens it.
-struct StatsView: View {
-    var body: some View {
-        NavigationStack {
-            ScrollView {
-                VStack(spacing: 16) {
-                    ScreenHeader(title: "Statistics")
-                    StatisticsSection()
-                    MedalsGrid()
-                }
-                .foregroundStyle(Color.ink)
-                .padding(.horizontal, 20)
-                .padding(.bottom, 24)
-            }
-            .tabRoot()
-            .onAppear { StreakFreeze.refresh() }
-        }
-    }
-}
-
 /// The statistics of Profile, card after card: the streak and its week, the
 /// figures that matter, the last seven days in points, and the league.
 struct StatisticsSection: View {

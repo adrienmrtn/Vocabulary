@@ -467,6 +467,8 @@ final class UserStore: ObservableObject {
         ReviewStore.shared.replace(with: [:])
         LevelStore.shared.reset()
         Progression.shared.reset()
+        Lives.shared.reset()
+        ExpressionProgress.reset()
         save()
     }
 
