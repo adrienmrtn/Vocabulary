@@ -263,9 +263,9 @@ enum LevelQuestions {
 
 /// Emma's three moods during a level.
 enum EmmaPose: String {
-    case think = "emma_think"
-    case cheer = "emma_cheer"
-    case kind = "emma_kind"
+    case think = "mascot_think"
+    case cheer = "mascot_cheer"
+    case kind = "mascot_zen"
 }
 
 /// Emma standing, with what she says in a bubble beside her. A new pose makes
@@ -725,6 +725,7 @@ struct LevelPlayView: View {
         }
         if earned > 0 {
             League.shared.add(earned)
+            Progression.shared.add(earned, source: "level")
         }
         UserStore.shared.markActive()
         Rewards.shared.check()
@@ -1191,7 +1192,7 @@ struct LevelHero: View {
                     }
                     .opacity(0.9)
                     Text(tr(stage.name))
-                        .font(.serif(30))
+                        .font(.slab(28))
                         .lineLimit(2)
                         .minimumScaleFactor(0.7)
                     Text(tr("Eight questions, three hearts. Endless levels."))
@@ -1203,9 +1204,9 @@ struct LevelHero: View {
                 Image(EmmaPose.think.rawValue)
                     .resizable()
                     .scaledToFit()
-                    .frame(height: 132)
-                    .padding(.top, -6)
-                    .padding(.bottom, -18)
+                    .frame(width: 112, height: 120)
+                    .padding(.top, -4)
+                    .padding(.bottom, -14)
                     .accessibilityHidden(true)
             }
 
@@ -1277,7 +1278,7 @@ struct LevelHero: View {
         .padding(20)
         .background(
             RoundedRectangle(cornerRadius: 26, style: .continuous)
-                .fill(LinearGradient(colors: [Color.brandBlue, Color.deepTeal],
+                .fill(LinearGradient(colors: [Color.brandBlue, Color.blueDark],
                                      startPoint: .topLeading, endPoint: .bottomTrailing))
         )
         .shadow(color: Color.brandBlue.opacity(0.3), radius: 18, y: 10)
