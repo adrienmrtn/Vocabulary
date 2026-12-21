@@ -22,6 +22,10 @@ TERMS = "https://vikstudios.com/bovary/terms"
 PRIVACY = "https://vikstudios.com/bovary"
 SUPPORT = "https://vikstudios.com/bovary/support"
 EMAIL = "support@vikstudios.com"
+APP_STORE_ID = "6839957053"
+APP_STORE = f"https://apps.apple.com/app/id{APP_STORE_ID}"
+TEAM_ID = "K792T8TQ4X"
+BUNDLE_ID = "com.vikstudios.bovary"
 
 TOPICS = [("emotions", 103), ("character", 126), ("persuasion", 37), ("debate", 57), ("business", 72),
           ("literature", 53), ("science", 55), ("nature", 52), ("travel", 30), ("society", 75)]
@@ -111,7 +115,7 @@ def page(lang):
          "inLanguage": t["html_lang"], "publisher": {"@id": SITE + "/#org"}},
         {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Bovary",
          "operatingSystem": "iOS 17, Android 8", "applicationCategory": "EducationalApplication",
-         "description": t["description"], "image": SITE + "/img/icon-512.png", "downloadUrl": GET,
+         "description": t["description"], "image": SITE + "/img/icon-512.png", "downloadUrl": GET, "installUrl": APP_STORE, "sameAs": [APP_STORE],
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": SITE + "/#org"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]},
@@ -135,7 +139,7 @@ def page(lang):
 {hreflang}
 <link rel="alternate" hreflang="x-default" href="{SITE}/">
 <meta name="theme-color" content="#209D90">
-<meta name="apple-itunes-app" content="app-name=Bovary">
+<meta name="apple-itunes-app" content="app-id={APP_STORE_ID}, app-argument={url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bovary">
 <meta property="og:title" content="{e(t['title'])}">
@@ -285,6 +289,18 @@ def main():
         folder = OUT / T[code]["path"].strip("/")
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(page(code))
+    # Universal links: bovary-app.com/open/... opens the app when it is installed,
+    # and Sign in with Apple / passwords can be shared with the site.
+    (OUT / ".well-known").mkdir()
+    app = f"{TEAM_ID}.{BUNDLE_ID}"
+    (OUT / ".well-known" / "apple-app-site-association").write_text(json.dumps({
+        "applinks": {"details": [{"appIDs": [app], "components": [
+            {"/": "/open", "comment": "Opens the app"}, {"/": "/open/*", "comment": "Opens the app"}]}]},
+        "webcredentials": {"apps": [app]}}, indent=1))
+    (OUT / "vercel.json").write_text(json.dumps({"headers": [{"source": "/.well-known/apple-app-site-association",
+        "headers": [{"key": "Content-Type", "value": "application/json"}]}],
+        "redirects": [{"source": "/open", "destination": GET, "permanent": False},
+                      {"source": "/open/:path*", "destination": GET, "permanent": False}]}, indent=1))
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{T[c]['path']}"/>' for c in T)
     urls = "".join(f"<url><loc>{SITE}{T[c]['path']}</loc>{alts}</url>" for c in T)
