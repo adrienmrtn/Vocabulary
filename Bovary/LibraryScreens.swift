@@ -718,10 +718,14 @@ struct SettingsScreen: View {
             VStack(spacing: 24) {
                 nameCard
                     .rise(0.02)
-                // Reminders, voices, themes, widgets and the icon live in Profile,
-                // under "Customize the app": here, only the language.
+                // The language, and the app's look (the same page as in Profile).
                 SettingsGroup(title: "App") {
                     languageRow
+                    SettingsDivider()
+                    NavigationLink { CustomizeScreen() } label: {
+                        SettingsRow(symbol: "paintbrush.fill", title: "Customize the app") { SettingsChevron() }
+                    }
+                    .buttonStyle(PressStyle())
                 }
                 .rise(0.06)
                 SubscriptionSection()

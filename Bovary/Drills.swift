@@ -165,20 +165,28 @@ struct ExerciseTile: View {
     let mode: GameMode
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 6) {
             Image(systemName: mode.symbol)
                 .font(.system(size: 22, weight: .semibold))
                 .foregroundStyle(Color.brandBlue)
-                .frame(height: 26)
+                .frame(width: 40, height: 40)
+                .background(Circle().fill(Color.blueTint))
+                .padding(.bottom, 4)
             Text(tr(mode.title))
                 .font(.slab(17))
                 .foregroundStyle(Color.ink)
                 .multilineTextAlignment(.leading)
-                .lineLimit(2, reservesSpace: true)
+                .lineLimit(1)
                 .minimumScaleFactor(0.75)
+            Text(tr(mode.rule))
+                .font(.figtree(12, .medium))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.leading)
+                .lineLimit(2, reservesSpace: true)
+                .minimumScaleFactor(0.85)
         }
-        .padding(12)
-        .frame(maxWidth: .infinity, minHeight: 104, alignment: .topLeading)
+        .padding(14)
+        .frame(maxWidth: .infinity, minHeight: 128, alignment: .topLeading)
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.white))
         .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.line, lineWidth: 1.5))
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.line).offset(y: 3))
@@ -201,6 +209,7 @@ extension GameMode {
         case .trueOrFalse: return "checkmark.seal"
         case .wellSaid: return "quote.bubble"
         case .pair: return "rectangle.2.swap"
+        case .quotes: return "quote.opening"
         case .warmup: return "timer"
         case .missed: return "arrow.counterclockwise"
         default: return "gamecontroller"
