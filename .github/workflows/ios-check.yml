@@ -105,7 +105,7 @@ jobs:
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
           done
           # Every onboarding page, in English, opened directly.
-          for i in $(seq 1 38); do
+          for i in $(seq 1 41); do
             xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
             xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage en -onboardingStep $i
             sleep 5

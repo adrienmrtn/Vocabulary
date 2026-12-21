@@ -1,0 +1,1406 @@
+import StoreKit
+import SwiftUI
+
+// The pages of the onboarding that tell the story of Bovary before and after
+// the questions: Bovary speaking, the wall of words, the quotations on black,
+// the word test played with cards, and a short lesson to try. `OnboardingView`
+// decides their order; each one calls `next` when it is done.
+
+// MARK: - Bovary speaks
+
+/// Bovary says one line or more, typed letter by letter at a speaking pace:
+/// a breath after each comma, a longer one after each full stop. A tap while
+/// she types shows the whole line; the next one moves on.
+struct TalkPage: View {
+    /// Already translated.
+    let lines: [String]
+    /// The button on the last line, a key of the translations.
+    var cta: String = "Continue"
+    /// Which drawing of Bovary: "wave", "cheer", "think", "peek", "zen", "explore".
+    var pose: String = "wave"
+    let next: () -> Void
+
+    @State private var index = 0
+    /// Seconds since the current line began to appear.
+    @State private var elapsed: Double = 0
+    @State private var typing = true
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// Each letter lands crisply; this very short fade only removes the flicker.
+    private let fade = 0.05
+
+    private var line: String { lines[min(index, lines.count - 1)] }
+    private var isLast: Bool { index >= lines.count - 1 }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Spacer(minLength: 8)
+            VStack(spacing: -12) {
+                Mascot(size: 150, pose: pose)
+                Bubble(pointer: false) {
+                    typed
+                        .id(index)
+                        .transition(.opacity)
+                        .padding(.top, 10)
+                }
+                .rise(0.1)
+            }
+            .padding(.horizontal, OnboardingLayout.side)
+            if lines.count > 1 {
+                HStack(spacing: 6) {
+                    ForEach(lines.indices, id: \.self) { dot in
+                        Capsule()
+                            .fill(dot <= index ? Color.brandBlue : Color.line)
+                            .frame(width: dot == index ? 18 : 6, height: 6)
+                    }
+                }
+                .padding(.top, 18)
+                .animation(.spring(response: 0.35, dampingFraction: 0.8), value: index)
+                .accessibilityHidden(true)
+            }
+            Spacer(minLength: 16)
+            Spacer(minLength: 0)
+            OnboardingFooter(cta: isLast ? cta : "Continue", action: advance)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .contentShape(Rectangle())
+        .onTapGesture { if typing { advance() } }
+        .task(id: index) { await write() }
+    }
+
+    /// When each letter starts to appear, with a breath after punctuation.
+    private func schedule(_ characters: [Character]) -> [Double] {
+        var times: [Double] = []
+        var time = 0.0
+        for character in characters {
+            times.append(time)
+            switch character {
+            case ".", ":", "!", "?", "…": time += 0.2
+            case ",", ";": time += 0.1
+            default: time += 0.03
+            }
+        }
+        return times
+    }
+
+    /// The whole line holds its place from the start: the bubble does not grow while it is typed.
+    private var typed: some View {
+        let characters = Array(line)
+        let times = schedule(characters)
+        var shown = 0
+        while shown < characters.count, elapsed >= times[shown] + fade { shown += 1 }
+        var text = Text(verbatim: String(characters.prefix(shown)))
+        var position = shown
+        while position < characters.count, elapsed > times[position] {
+            let opacity = min(1, (elapsed - times[position]) / fade)
+            text = text + Text(verbatim: String(characters[position])).foregroundColor(Color.ink.opacity(opacity))
+            position += 1
+        }
+        text = text + Text(verbatim: String(characters.dropFirst(position))).foregroundColor(.clear)
+        return text
+            .font(.figtree(23, .semibold))
+            .foregroundStyle(Color.ink)
+            .lineSpacing(3)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity)
+            .accessibilityLabel(line)
+    }
+
+    private func advance() {
+        if typing {
+            // The first tap shows the whole line.
+            typing = false
+            elapsed = .greatestFiniteMagnitude
+            Haptics.tap()
+        } else if !isLast {
+            elapsed = 0
+            typing = true
+            withAnimation(.spring(response: 0.45, dampingFraction: 0.85)) { index += 1 }
+        } else {
+            next()
+        }
+    }
+
+    @MainActor
+    private func write() async {
+        let characters = Array(line)
+        if reduceMotion {
+            elapsed = .greatestFiniteMagnitude
+            typing = false
+            return
+        }
+        let times = schedule(characters)
+        let total = (times.last ?? 0) + fade
+        typing = true
+        elapsed = 0
+        try? await Task.sleep(nanoseconds: 450_000_000)
+        let start = Date()
+        var ticks = 0
+        while typing {
+            if Task.isCancelled { return }
+            let now = Date().timeIntervalSince(start)
+            if now >= total { break }
+            elapsed = now
+            // A light tick every few letters, like a pen on paper.
+            let reached = times.prefix { $0 <= now }.count
+            if reached / 5 > ticks {
+                ticks = reached / 5
+                Haptics.select()
+            }
+            try? await Task.sleep(nanoseconds: 16_000_000)
+        }
+        if Task.isCancelled { return }
+        elapsed = .greatestFiniteMagnitude
+        typing = false
+    }
+}
+
+// MARK: - The wall of words
+
+/// Three rows of the lessons' pictures that drift slowly, each its own way,
+/// every picture swaying a little. The edges fade out.
+struct WordWall: View {
+    var tile: CGFloat = 92
+    var spacing: CGFloat = 12
+
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// Pictures that ship with the app, never the same one in two rows.
+    private static let rows: [[String]] = [
+        ["lesson_sibylle", "lesson_w_ephemere", "lesson_hugo", "lesson_w_onirique", "lesson_venus",
+         "lesson_w_limpide", "lesson_gargantua", "lesson_w_ferveur"],
+        // The pictures of the topics, as in the themes.
+        ["iso_emotions", "iso_literature", "iso_history", "iso_debate", "iso_nature", "iso_science",
+         "iso_travel", "iso_society", "iso_voices"],
+        ["lesson_s_pericles", "lesson_w_felicite", "lesson_rimbaud", "lesson_w_sagace", "lesson_spartans",
+         "lesson_w_truculent", "lesson_helene", "lesson_w_allegresse", "lesson_lincoln"]
+    ]
+    /// Points per second; a negative speed drifts to the right.
+    private static let speeds: [Double] = [15, -19, 12]
+
+    var body: some View {
+        TimelineView(.animation(paused: reduceMotion)) { timeline in
+            let time = timeline.date.timeIntervalSinceReferenceDate
+            VStack(spacing: spacing) {
+                ForEach(Self.rows.indices, id: \.self) { row in
+                    rowView(Self.rows[row], row: row, time: time)
+                }
+            }
+        }
+        .mask(
+            LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black, location: 0.14),
+                                   .init(color: .black, location: 0.86), .init(color: .clear, location: 1)],
+                           startPoint: .leading, endPoint: .trailing)
+        )
+        .accessibilityHidden(true)
+    }
+
+    private func rowView(_ images: [String], row: Int, time: Double) -> some View {
+        let step = Double(tile + spacing)
+        let period = step * Double(images.count)
+        var shift = (time * Self.speeds[row % Self.speeds.count]).truncatingRemainder(dividingBy: period)
+        if shift < 0 { shift += period }
+        // The row is laid twice end to end, so the loop never shows.
+        return Color.clear
+            .frame(height: tile + 14)
+            .overlay(alignment: .leading) {
+                HStack(spacing: spacing) {
+                    ForEach(0..<(images.count * 2), id: \.self) { item in
+                        let wave = Double(item % images.count) * 0.9 + Double(row) * 1.7
+                        Image(images[item % images.count])
+                            .resizable()
+                            .scaledToFill()
+                            .frame(width: tile, height: tile)
+                            .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                                .stroke(Color.white, lineWidth: 3))
+                            .shadow(color: Color.blueDark.opacity(0.12), radius: 6, y: 3)
+                            .rotationEffect(.degrees(sin(time * 0.55 + wave) * 2.4))
+                            .offset(y: CGFloat(sin(time * 0.8 + wave) * 5))
+                    }
+                }
+                .offset(x: -CGFloat(shift))
+            }
+            .clipped()
+    }
+}
+
+/// What can honestly be said of Bovary, under the wall of words. The figures
+/// come from the catalogue itself, never from a guess.
+enum BovaryFacts {
+    /// The lessons of the language being learned, rounded down to a ten.
+    static var lessons: String {
+        let count = LessonCatalog.all.count
+        return count >= 20 ? "\(count / 10 * 10)+" : "\(max(count, 1))"
+    }
+}
+
+/// "Discover the secrets of your language every day": the wall of words,
+/// the promise, and two facts in cards.
+struct SecretsPage: View {
+    let next: () -> Void
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(spacing: 0) {
+                    WordWall()
+                        .padding(.top, 8)
+                        .rise(0.05)
+                    VStack(spacing: 12) {
+                        Text(tr("Discover the secrets of your language every day"))
+                            .font(.slab(31))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .rise(0.25)
+                        Text(tr("Get cultured without even noticing."))
+                            .font(.figtree(17))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .rise(0.35)
+                    }
+                    .padding(.horizontal, OnboardingLayout.side)
+                    .padding(.top, 24)
+                    HStack(spacing: 12) {
+                        fact(BovaryFacts.lessons, tr("stories of words and speeches")) {
+                            Image("obj_openbook").resizable().scaledToFit()
+                        }
+                        fact(tr("1 min"), tr("a day is all it takes")) {
+                            Image("obj_flame").resizable().scaledToFit()
+                        }
+                    }
+                    .padding(.horizontal, OnboardingLayout.side)
+                    .padding(.top, 22)
+                    .rise(0.5)
+                }
+                .padding(.bottom, OnboardingLayout.gap)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: "Continue", action: next)
+        }
+    }
+
+    private func fact<Mark: View>(_ value: String, _ label: String, @ViewBuilder mark: () -> Mark) -> some View {
+        VStack(spacing: 4) {
+            mark().frame(height: 28)
+            Text(value)
+                .font(.figtree(26, .bold))
+                .foregroundStyle(Color.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            Text(label)
+                .font(.figtree(13))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.vertical, 14)
+        .padding(.horizontal, 8)
+        .frame(maxWidth: .infinity)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(value) \(label)")
+    }
+}
+
+// MARK: - A scene that breathes
+
+/// One of the drawings of the kit on a soft blue ground, slowly breathing,
+/// with a title and a quieter line: "all the richness of your language".
+struct ScenePage: View {
+    let scene: String
+    /// Already translated.
+    var tag: String? = nil
+    let title: String
+    var subtitle: String? = nil
+    var cta: String = "Continue"
+    let next: () -> Void
+
+    @State private var breathe = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        OnboardingPage(cta: cta, next: next) {
+            VStack(spacing: 12) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color.blueTint)
+                    Image(scene)
+                        .resizable()
+                        .scaledToFit()
+                        .padding(26)
+                        .scaleEffect(breathe ? 1.05 : 0.98)
+                }
+                .frame(maxWidth: .infinity)
+                .frame(height: 320)
+                .accessibilityHidden(true)
+                .rise(0.05)
+                .padding(.bottom, 10)
+                if let tag {
+                    TagPill(text: tag).rise(0.15)
+                }
+                Text(title)
+                    .font(.slab(30))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.22)
+                if let subtitle {
+                    Text(subtitle)
+                        .font(.figtree(17))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                        .lineSpacing(3)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .rise(0.32)
+                }
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .onAppear {
+            guard !reduceMotion else { return }
+            withAnimation(.easeInOut(duration: 6).repeatForever(autoreverses: true)) { breathe = true }
+        }
+    }
+}
+
+// MARK: - Why Bovary: the quotations on black
+
+/// A quotation of the manifesto: a photograph, the words, who and when.
+struct ManifestoQuote: Identifiable {
+    let id: String
+    let portrait: String
+    /// Keys of the translations.
+    let text: String
+    let source: String
+    let author: String
+
+    static let all: [ManifestoQuote] = [
+        ManifestoQuote(id: "wittgenstein", portrait: "portrait_wittgenstein",
+                       text: "The limits of my language mean the limits of my world.",
+                       source: "Tractatus, 1921", author: "Ludwig Wittgenstein"),
+        ManifestoQuote(id: "twain", portrait: "portrait_twain",
+                       text: "The difference between the almost right word and the right word is the difference between the lightning bug and the lightning.",
+                       source: "Letter, 1888", author: "Mark Twain"),
+        ManifestoQuote(id: "camus", portrait: "portrait_camus",
+                       text: "To misname things is to add to the world's misfortune.",
+                       source: "1944", author: "Albert Camus"),
+        ManifestoQuote(id: "flaubert", portrait: "portrait_flaubert",
+                       text: "Human speech is like a cracked kettle on which we tap crude rhythms for bears to dance to, while we long to make music that will melt the stars.",
+                       source: "Madame Bovary, 1857", author: "Gustave Flaubert"),
+        ManifestoQuote(id: "kipling", portrait: "portrait_kipling",
+                       text: "Words are, of course, the most powerful drug used by mankind.",
+                       source: "Speech, 1923", author: "Rudyard Kipling")
+    ]
+}
+
+/// "Here's why we created Bovary": on black, the quotations come one per tap,
+/// each with its photograph in black and white. The last tap moves on.
+struct WhyBovaryPage: View {
+    let next: () -> Void
+    @State private var shown = 0
+
+    private let quotes = ManifestoQuote.all
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            ScrollViewReader { reader in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 0) {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text(tr("Here's why we created Bovary"))
+                                .font(.slab(30))
+                                .foregroundStyle(.white)
+                                .fixedSize(horizontal: false, vertical: true)
+                            Text(tr("Great minds said it long before us."))
+                                .font(.figtree(17))
+                                .foregroundStyle(Color.white.opacity(0.7))
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .rise(0.05)
+                        VStack(alignment: .leading, spacing: 26) {
+                            ForEach(Array(quotes.enumerated()), id: \.element.id) { item, quote in
+                                row(quote)
+                                    .opacity(item < shown ? 1 : 0)
+                                    .offset(y: item < shown ? 0 : 18)
+                                    .id(quote.id)
+                                    .accessibilityHidden(item >= shown)
+                            }
+                        }
+                        .padding(.top, 30)
+                    }
+                    .padding(.horizontal, OnboardingLayout.side)
+                    .padding(.top, OnboardingLayout.top)
+                    .padding(.bottom, 20)
+                }
+                .scrollIndicators(.hidden)
+                .onChange(of: shown) { _, now in
+                    guard now > 0, now <= quotes.count else { return }
+                    withAnimation(.easeInOut(duration: 0.4)) { reader.scrollTo(quotes[now - 1].id, anchor: .bottom) }
+                }
+            }
+            LightTapHint()
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .contentShape(Rectangle())
+        .onTapGesture(perform: advance)
+        .accessibilityAddTraits(.isButton)
+        .task {
+            // The first one comes by itself, so the page never looks empty.
+            try? await Task.sleep(nanoseconds: 900_000_000)
+            if !Task.isCancelled && shown == 0 { reveal() }
+        }
+    }
+
+    private func row(_ quote: ManifestoQuote) -> some View {
+        HStack(alignment: .top, spacing: 14) {
+            Image(quote.portrait)
+                .resizable()
+                .scaledToFill()
+                .saturation(0)
+                .frame(width: 56, height: 56)
+                .clipShape(Circle())
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 6) {
+                Text(verbatim: "« \(tr(quote.text)) »")
+                    .font(.system(size: 19, design: .serif).italic())
+                    .foregroundStyle(.white)
+                    .lineSpacing(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(verbatim: "\(quote.author) · \(tr(quote.source))")
+                    .font(.figtree(13))
+                    .foregroundStyle(Color.white.opacity(0.6))
+            }
+            Spacer(minLength: 0)
+        }
+    }
+
+    private func advance() {
+        if shown < quotes.count {
+            reveal()
+        } else {
+            Haptics.tap()
+            next()
+        }
+    }
+
+    private func reveal() {
+        withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { shown += 1 }
+        Haptics.page()
+    }
+}
+
+/// "Tap to continue" in white, pulsing, at the bottom of a dark page.
+struct LightTapHint: View {
+    @State private var pulse = false
+
+    var body: some View {
+        Text(tr("Tap to continue"))
+            .font(.figtree(15, .semibold))
+            .foregroundStyle(Color.white.opacity(0.7))
+            .opacity(pulse ? 1 : 0.45)
+            .frame(maxWidth: .infinity)
+            .frame(height: 56)
+            .onAppear {
+                withAnimation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true)) { pulse = true }
+            }
+            .accessibilityHidden(true)
+    }
+}
+
+// MARK: - Speeches
+
+/// "Speeches that changed history": three speech lessons fan out like cards
+/// laid on a table, then one sentence that stayed rises over them.
+struct SpeechesPage: View {
+    let next: () -> Void
+    @State private var fanned = false
+    @State private var quoted = false
+
+    /// Three great speeches of the language being learned, those with a picture at hand first.
+    private let speeches: [Lesson] = {
+        let all = LessonCatalog.all.filter { $0.kind == .speech }
+        let ready = all.filter { LessonPictures.ready($0.cover) != nil }
+        return Array((ready + all.filter { LessonPictures.ready($0.cover) == nil }).prefix(3))
+    }()
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 14) {
+                ZStack {
+                    ForEach(Array(speeches.enumerated()), id: \.element.id) { item, lesson in
+                        let spread = CGFloat(item) - CGFloat(speeches.count - 1) / 2
+                        card(lesson)
+                            .rotationEffect(.degrees(fanned ? Double(spread) * 9 : 0))
+                            .offset(x: fanned ? spread * 86 : 0, y: fanned ? abs(spread) * 18 : 0)
+                            .zIndex(spread == 0 ? 2 : 1)
+                    }
+                    if quoted {
+                        Text(verbatim: "« I have a dream. »")
+                            .font(.system(size: 19, design: .serif).italic())
+                            .foregroundStyle(Color.ink)
+                            .padding(.horizontal, 16)
+                            .padding(.vertical, 11)
+                            .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
+                            .shadow(color: Color.blueDark.opacity(0.22), radius: 10, y: 6)
+                            .rotationEffect(.degrees(-4))
+                            .offset(y: 120)
+                            .zIndex(3)
+                            .transition(.scale(scale: 0.4).combined(with: .opacity))
+                    }
+                }
+                .frame(height: 330)
+                .frame(maxWidth: .infinity)
+                .accessibilityHidden(true)
+                TagPill(text: tr("Great speeches"))
+                    .rise(0.3)
+                Text(tr("Relive the speeches that changed history"))
+                    .font(.slab(29))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.35)
+                Text(tr("Who spoke, what was at stake, and the words that carried the crowd."))
+                    .font(.figtree(17))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.45)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .task {
+            try? await Task.sleep(nanoseconds: 300_000_000)
+            guard !Task.isCancelled else { return }
+            withAnimation(.spring(response: 0.7, dampingFraction: 0.72)) { fanned = true }
+            Haptics.page()
+            try? await Task.sleep(nanoseconds: 700_000_000)
+            guard !Task.isCancelled else { return }
+            withAnimation(.spring(response: 0.45, dampingFraction: 0.6)) { quoted = true }
+            Haptics.tap()
+        }
+    }
+
+    private func card(_ lesson: Lesson) -> some View {
+        Color.mist
+            .overlay(LessonPicture(name: lesson.cover, fill: true))
+            .clipped()
+            .frame(width: 168, height: 236)
+            .overlay(alignment: .bottomLeading) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(lesson.title)
+                        .font(.figtree(14, .bold))
+                        .lineLimit(2)
+                    Text(lesson.hand)
+                        .font(.figtree(11))
+                        .foregroundStyle(Color.muted)
+                        .lineLimit(1)
+                }
+                .foregroundStyle(Color.ink)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 8)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Color.white)
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).stroke(Color.white, lineWidth: 4))
+            .shadow(color: Color.blueDark.opacity(0.18), radius: 12, y: 6)
+    }
+}
+
+// MARK: - Quotations
+
+/// "Quotes everyone uses, finally explained": three quotation cards land one
+/// after the other; the first opens to tell what it really meant.
+struct QuotationsPage: View {
+    let next: () -> Void
+    @State private var shown = 0
+    @State private var opened = false
+
+    private struct Item {
+        let text: String
+        let author: String
+    }
+
+    private let items: [Item] = [
+        Item(text: "I think, therefore I am.", author: "René Descartes · 1637"),
+        Item(text: "To be, or not to be, that is the question.", author: "William Shakespeare · 1603"),
+        Item(text: "I came, I saw, I conquered.", author: "Julius Caesar · 47 BC")
+    ]
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 14) {
+                Image("obj_bubble")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 70)
+                    .modifier(Pop(delay: 0.05))
+                    .accessibilityHidden(true)
+                Text(tr("Famous quotes, finally explained"))
+                    .font(.slab(29))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.1)
+                Text(tr("Who said it, when, and what it really meant."))
+                    .font(.figtree(17))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.15)
+                VStack(spacing: 10) {
+                    ForEach(items.indices, id: \.self) { item in
+                        card(items[item], first: item == 0)
+                            .opacity(item < shown ? 1 : 0)
+                            .offset(x: item < shown ? 0 : (item % 2 == 0 ? -30 : 30))
+                            .rotationEffect(.degrees(item < shown ? 0 : (item % 2 == 0 ? -4 : 4)))
+                    }
+                }
+                .padding(.top, 8)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .task {
+            for item in 1...items.count {
+                try? await Task.sleep(nanoseconds: item == 1 ? 450_000_000 : 380_000_000)
+                guard !Task.isCancelled else { return }
+                withAnimation(.spring(response: 0.5, dampingFraction: 0.78)) { shown = item }
+                Haptics.select()
+            }
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            guard !Task.isCancelled else { return }
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { opened = true }
+        }
+    }
+
+    private func card(_ item: Item, first: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(verbatim: "« \(tr(item.text)) »")
+                .font(.system(size: 18, design: .serif).italic())
+                .foregroundStyle(Color.ink)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(verbatim: item.author)
+                .font(.figtree(13))
+                .foregroundStyle(Color.muted)
+            if first && opened {
+                Text(tr("Descartes doubts everything, even his own body. One thing resists: the doubt itself proves that someone is thinking."))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.blueDark)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 4)
+                    .transition(.opacity.combined(with: .move(edge: .top)))
+            }
+        }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(first ? Color.blueTint : Color.mist))
+    }
+}
+
+// MARK: - Books a year
+
+/// "How many books do you read a year?", on a slider from none to fifty and
+/// more. The pile of books grows with the answer.
+struct BooksPage: View {
+    static let question = "How many books do you read a year?"
+    let next: () -> Void
+    @State private var books: Double = 6
+
+    private var count: Int { Int(books.rounded()) }
+
+    private var verdict: String {
+        switch count {
+        case 0: return tr("No problem, I'll bring the stories to you.")
+        case 1...4: return tr("A few good books, that's a fine start.")
+        case 5...14: return tr("A real reader!")
+        case 15...39: return tr("A great reader. You'll love the rare words.")
+        default: return tr("A devourer of books. Respect.")
+        }
+    }
+
+    var body: some View {
+        OnboardingPage(title: tr("How many books do you read a year?"),
+                       subtitle: tr("Roughly, there's no wrong answer."),
+                       cta: "Continue", next: {
+                           UserStore.shared.setOnboarding(Self.question, answers: ["\(count)"])
+                           Analytics.track("onboarding_answer", ["question": Self.question, "answer": "\(count)"])
+                           next()
+                       }) {
+            VStack(spacing: 18) {
+                Image("obj_books")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 90 + CGFloat(min(count, 50)) * 1.6)
+                    .animation(.spring(response: 0.4, dampingFraction: 0.7), value: count)
+                    .frame(height: 180, alignment: .bottom)
+                    .accessibilityHidden(true)
+                    .rise(0.1)
+                Text(count >= 50 ? "50+" : "\(count)")
+                    .font(.figtree(64, .bold))
+                    .foregroundStyle(Color.brandBlue)
+                    .contentTransition(.numericText())
+                    .animation(.snappy, value: count)
+                Text(verdict)
+                    .font(.figtree(16, .semibold))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .frame(minHeight: 44)
+                    .animation(.easeOut(duration: 0.2), value: verdict)
+                Slider(value: $books, in: 0...50, step: 1)
+                    .tint(Color.brandBlue)
+                    .onChange(of: count) { _, _ in Haptics.select() }
+                    .accessibilityLabel(tr("How many books do you read a year?"))
+                HStack {
+                    Text(verbatim: "0")
+                    Spacer()
+                    Text(verbatim: "50+")
+                }
+                .font(.figtree(13, .semibold))
+                .foregroundStyle(Color.muted)
+            }
+            .padding(.top, 6)
+        }
+    }
+}
+
+// MARK: - The word test, with cards
+
+/// The fifteen words of the test: five everyday words, five literary words,
+/// and five rare words that each have a lesson. Drawn once per launch, so the
+/// result, the lesson to try and the profile all read the same list.
+enum WordTest {
+    struct Card: Identifiable {
+        let id: String
+        /// What is shown: translated for the first two levels, the lesson's title for the last.
+        let word: String
+        /// 0 everyday, 1 literary, 2 rare.
+        let level: Int
+        /// The lesson that tells it, for the rare words.
+        let lesson: Lesson?
+    }
+
+    /// The keys the answers are saved under, one per level (read by the profile page).
+    static let keys = ["Beginner words", "Intermediate words", "Advanced words"]
+
+    static let cards: [Card] = {
+        let everyday = ["Genuine", "Squint", "Whisper", "Jumble", "Borrow"]
+        let literary = ["Morose", "Impeccable", "Squander", "Pervasive", "Deportment"]
+        var result: [Card] = []
+        for word in everyday { result.append(Card(id: word, word: tr(word), level: 0, lesson: nil)) }
+        for word in literary { result.append(Card(id: word, word: tr(word), level: 1, lesson: nil)) }
+        for lesson in LearnWordsPage.picks.prefix(5) {
+            result.append(Card(id: lesson.id, word: lesson.title, level: 2, lesson: lesson))
+        }
+        return result
+    }()
+
+    /// The ids of the words the member knows, filled in as the cards go.
+    static var known: Set<String> = []
+    /// Whether the test was played in this launch.
+    static var played = false
+
+    /// The rare word to try a lesson on: the first one the member did not know,
+    /// or the first rare word when they knew them all.
+    static var lessonToTry: (lesson: Lesson, unknown: Bool)? {
+        let rare = cards.filter { $0.level == 2 }
+        if let card = rare.first(where: { !known.contains($0.id) }), let lesson = card.lesson {
+            return (lesson, true)
+        }
+        if let lesson = rare.first?.lesson { return (lesson, false) }
+        if let lesson = LessonCatalog.all.first(where: { $0.kind == .word }) { return (lesson, false) }
+        return nil
+    }
+
+    static func save() {
+        played = true
+        for (level, key) in keys.enumerated() {
+            let words = cards.filter { $0.level == level && known.contains($0.id) }.map(\.id)
+            UserStore.shared.setOnboarding(key, answers: words.isEmpty ? ["None of these"] : words)
+        }
+        Analytics.track("onboarding_answer", [
+            "question": "Word test",
+            "answer": "\(known.count)",
+            "answers": Array(known)
+        ])
+    }
+}
+
+/// "Let's see where you stand": the words come as a stack of cards. Swipe
+/// right for a word you know, left for one you don't, or use the buttons.
+struct WordTestPage: View {
+    let next: () -> Void
+
+    @State private var index = 0
+    @State private var drag: CGSize = .zero
+    @State private var armed = false
+    /// The cards already answered, and the side they left from.
+    @State private var gone: [String: CGFloat] = [:]
+
+    private let cards = WordTest.cards
+    private static let levelNames = ["Everyday word", "Literary word", "Rare word"]
+    private static let levelArt = ["obj_bubble", "obj_quill", "obj_lorgnette"]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            VStack(alignment: .leading, spacing: 8) {
+                TagPill(text: tr("Word %@ of %@", "\(min(index + 1, cards.count))", "\(cards.count)"))
+                    .contentTransition(.numericText())
+                Text(tr("Do you know this word?"))
+                    .font(.slab(28))
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(tr("Be honest. Swipe the card, or use the buttons."))
+                    .font(.figtree(16))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .rise(0.05)
+            ZStack {
+                ForEach(Array(cards.enumerated()).reversed(), id: \.element.id) { item, card in
+                    if item <= index + 2 {
+                        let depth = max(0, item - index)
+                        let exit = gone[card.id]
+                        let x = exit ?? (item == index ? drag.width : 0)
+                        cardView(card, top: item == index)
+                            .scaleEffect(1 - CGFloat(depth) * 0.05)
+                            .offset(y: CGFloat(depth) * 16)
+                            .rotationEffect(.degrees(depth == 0 ? Double(x) / 22 : (depth == 1 ? 2.5 : -2.5)))
+                            .offset(x: x, y: item == index ? drag.height * 0.15 : 0)
+                            .opacity(exit == nil ? 1 : 0)
+                            .zIndex(Double(cards.count - item))
+                            .allowsHitTesting(item == index)
+                    }
+                }
+            }
+            .padding(.bottom, 30)
+            .frame(maxHeight: .infinity)
+            .rise(0.15)
+            HStack(spacing: 12) {
+                answerButton(tr("I don't know"), filled: false) { answer(false) }
+                answerButton(tr("I know it"), filled: true) { answer(true) }
+            }
+        }
+        .padding(.horizontal, OnboardingLayout.side)
+        .padding(.top, OnboardingLayout.top)
+        .padding(.bottom, OnboardingLayout.bottom)
+        .onAppear { WordTest.known = [] }
+    }
+
+    private func cardView(_ card: WordTest.Card, top: Bool) -> some View {
+        VStack(spacing: 16) {
+            Image(Self.levelArt[card.level])
+                .resizable()
+                .scaledToFit()
+                .frame(height: 70)
+                .accessibilityHidden(true)
+            Text(card.word)
+                .font(.slab(36))
+                .foregroundStyle(Color.ink)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(0.6)
+            TagPill(text: tr(Self.levelNames[card.level]),
+                    fill: card.level == 2 ? Color.sunYellow : Color.blueTint)
+        }
+        .padding(24)
+        .frame(maxWidth: .infinity)
+        .frame(height: 300)
+        .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(Color.white))
+        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 2))
+        .shadow(color: Color.blueDark.opacity(0.12), radius: 14, y: 8)
+        .overlay(alignment: .topLeading) {
+            if top { stamp(tr("I know it"), Color(hex: 0x2E9E5B)).opacity(stampOpacity(true)).padding(16) }
+        }
+        .overlay(alignment: .topTrailing) {
+            if top { stamp(tr("I don't know"), Color.ink).opacity(stampOpacity(false)).padding(16) }
+        }
+        .gesture(
+            DragGesture()
+                .onChanged { value in
+                    guard top else { return }
+                    drag = value.translation
+                    let nowArmed = abs(value.translation.width) > 90
+                    if nowArmed != armed {
+                        armed = nowArmed
+                        Haptics.select()
+                    }
+                }
+                .onEnded { value in
+                    guard top else { return }
+                    if value.translation.width > 90 {
+                        answer(true)
+                    } else if value.translation.width < -90 {
+                        answer(false)
+                    } else {
+                        withAnimation(.snappy) { drag = .zero }
+                    }
+                }
+        )
+        .accessibilityElement(children: .combine)
+    }
+
+    private func stamp(_ text: String, _ color: Color) -> some View {
+        Text(text)
+            .font(.figtree(17, .bold))
+            .foregroundStyle(.white)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 7)
+            .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(color))
+    }
+
+    private func stampOpacity(_ forKnown: Bool) -> Double {
+        let amount = Double(drag.width) / 90
+        return min(1, max(0, forKnown ? amount : -amount))
+    }
+
+    private func answerButton(_ title: String, filled: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title)
+                .font(.figtree(17, .semibold))
+                .foregroundStyle(filled ? Color.white : Color.ink)
+                .frame(maxWidth: .infinity)
+                .frame(height: 56)
+                .background(Capsule().fill(filled ? Color.brandBlue : Color.white))
+                .overlay(Capsule().strokeBorder(filled ? Color.clear : Color.line, lineWidth: 2))
+                .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+        .disabled(index >= cards.count)
+    }
+
+    private func answer(_ knows: Bool) {
+        guard cards.indices.contains(index) else { return }
+        let current = cards[index]
+        armed = false
+        if knows {
+            WordTest.known.insert(current.id)
+            Haptics.success()
+        } else {
+            Haptics.tap()
+        }
+        // The card leaves on the answer's side while the next one comes up.
+        let last = index >= cards.count - 1
+        withAnimation(.easeOut(duration: 0.28)) {
+            gone[current.id] = knows ? 520 : -520
+            drag = .zero
+            index += 1
+        }
+        if last {
+            WordTest.save()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { next() }
+        }
+    }
+}
+
+/// "Bravo, Max! You already have a good vocabulary": the fifteen words fan
+/// out, those known in blue, the others greyed, and the count goes up.
+struct WordTestResultPage: View {
+    let next: () -> Void
+
+    @State private var count = 0
+    @State private var fanned = false
+    @State private var verdictShown = false
+
+    private let cards = WordTest.cards
+    private let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
+    private var score: Int { cards.filter { WordTest.known.contains($0.id) }.count }
+
+    private var headline: String {
+        name.isEmpty ? tr("Bravo!") : tr("Bravo, %@!", name)
+    }
+
+    private var verdict: String {
+        if score >= 10 { return tr("You already have a good vocabulary.") }
+        if score >= 5 { return tr("You already have a solid base to build on.") }
+        return tr("Everyone starts somewhere. That's exactly why I'm here.")
+    }
+
+    var body: some View {
+        OnboardingPage(title: headline, spoken: true, cta: "Continue", next: next) {
+            VStack(spacing: 16) {
+                HStack(spacing: -26) {
+                    ForEach(Array(cards.enumerated()), id: \.element.id) { item, card in
+                        let known = WordTest.known.contains(card.id)
+                        let spread = CGFloat(item) - CGFloat(cards.count - 1) / 2
+                        RoundedRectangle(cornerRadius: 8, style: .continuous)
+                            .fill(known ? Color.brandBlue : Color.mist)
+                            .frame(width: 40, height: 58)
+                            .overlay(RoundedRectangle(cornerRadius: 8, style: .continuous).stroke(Color.white, lineWidth: 2))
+                            .overlay {
+                                Image(systemName: known ? "checkmark" : "questionmark")
+                                    .font(.system(size: 13, weight: .bold))
+                                    .foregroundStyle(known ? Color.white : Color.muted)
+                            }
+                            .rotationEffect(.degrees(fanned ? Double(spread) * 4.5 : 0))
+                            .offset(y: fanned ? abs(spread) * 3 : 0)
+                            .shadow(color: Color.blueDark.opacity(0.14), radius: 4, y: 2)
+                    }
+                }
+                .frame(maxWidth: .infinity)
+                .frame(height: 110)
+                .accessibilityHidden(true)
+                VStack(spacing: 6) {
+                    HStack(alignment: .firstTextBaseline, spacing: 6) {
+                        Text(verbatim: "\(count)")
+                            .font(.figtree(72, .bold))
+                            .foregroundStyle(Color.brandBlue)
+                            .contentTransition(.numericText())
+                        Text(tr("of %@", "\(cards.count)"))
+                            .font(.figtree(28, .semibold))
+                    }
+                    Text(tr("words known"))
+                        .font(.figtree(15, .semibold))
+                        .foregroundStyle(Color.muted)
+                    Text(verdict)
+                        .font(.figtree(17))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.top, 8)
+                        .opacity(verdictShown ? 1 : 0)
+                        .offset(y: verdictShown ? 0 : 10)
+                }
+                .frame(maxWidth: .infinity)
+                .accessibilityElement(children: .combine)
+            }
+        }
+        .onAppear(perform: play)
+    }
+
+    private func play() {
+        withAnimation(.spring(response: 0.6, dampingFraction: 0.8).delay(0.4)) { fanned = true }
+        // The count goes up one notch at a time, with a tick.
+        for step in 0...score where step > 0 {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8 + Double(step) * 0.12) {
+                withAnimation(.easeOut(duration: 0.15)) { count = step }
+                Haptics.select()
+            }
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.1 + Double(score) * 0.12) {
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { verdictShown = true }
+            Haptics.success()
+        }
+    }
+}
+
+// MARK: - A lesson to try
+
+/// Bovary introduces the lesson to try, on a word the member did not know.
+struct LessonIntroPage: View {
+    let next: () -> Void
+
+    private var lines: [String] {
+        guard let pick = WordTest.lessonToTry else {
+            return [tr("Let's see how one of my lessons works.")]
+        }
+        return pick.unknown
+            ? [tr("Let's see how I can help you with one of my lessons, on « %@ », a word you said you didn't know.",
+                  pick.lesson.title)]
+            : [tr("You knew every word! Let's see how one of my lessons works, on « %@ ».", pick.lesson.title)]
+    }
+
+    var body: some View {
+        TalkPage(lines: lines, cta: "Show me", pose: "explore", next: next)
+    }
+}
+
+/// A short lesson to try, in four taps: the picture and its riddle, the word
+/// revealed like a card turned over, what it means, then a word of praise.
+struct LessonDemoPage: View {
+    let next: () -> Void
+
+    @State private var stage = 0
+    @State private var turned = false
+
+    private let lesson: Lesson? = WordTest.lessonToTry?.lesson
+
+    private var picture: LessonStep? { lesson?.steps.first { $0.type == "image" } }
+    private var wordStep: LessonStep? { lesson?.steps.first { $0.type == "word" } }
+
+    /// The two passages right after the word: what it means, and where it comes from.
+    private var meaning: [String] {
+        guard let steps = lesson?.steps, let start = steps.firstIndex(where: { $0.type == "word" }) else { return [] }
+        return steps[(start + 1)...].filter { $0.type == "text" }.prefix(2).compactMap(\.text)
+    }
+
+    private let stages = 4
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack(spacing: 6) {
+                ForEach(0..<stages, id: \.self) { dot in
+                    Capsule()
+                        .fill(dot <= stage ? Color.brandBlue : Color.line)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 5)
+                }
+            }
+            .padding(.horizontal, OnboardingLayout.side)
+            .padding(.top, 6)
+            .animation(.easeOut(duration: 0.3), value: stage)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    if let lesson {
+                        TagPill(text: tr("Your first lesson"))
+                        switch stage {
+                        case 0: riddle(lesson)
+                        case 1: reveal(lesson)
+                        case 2: meaningView
+                        default: praise(lesson)
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, 18)
+                .padding(.bottom, OnboardingLayout.gap)
+                .id(stage)
+                .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
+                                        removal: .opacity))
+            }
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: footer, enabled: stage != 1 || turned, action: advance)
+        }
+        .task {
+            // Nothing to try without a lesson: the page steps aside.
+            if lesson == nil { next() }
+        }
+    }
+
+    private var footer: String {
+        switch stage {
+        case 0: return "Find out"
+        case 1: return turned ? "What does it mean?" : "Tap the card"
+        case 2: return "Got it"
+        default: return "Continue"
+        }
+    }
+
+    private func riddle(_ lesson: Lesson) -> some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Color.mist
+                .overlay(LessonPicture(name: picture?.asset ?? lesson.cover, fill: true))
+                .clipped()
+                .frame(maxWidth: .infinity)
+                .frame(height: 300)
+                .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                .accessibilityLabel(picture?.alt ?? "")
+                .rise(0.05)
+            Text(LessonText.styled(lesson.hook, size: 19))
+                .lineSpacing(6)
+                .fixedSize(horizontal: false, vertical: true)
+                .rise(0.15)
+        }
+    }
+
+    private func reveal(_ lesson: Lesson) -> some View {
+        VStack(spacing: 18) {
+            Text(tr("Which word comes from this story?"))
+                .font(.slab(24))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .fixedSize(horizontal: false, vertical: true)
+            Button {
+                guard !turned else { return }
+                Haptics.success()
+                withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { turned = true }
+                Speaker.shared.say(wordStep?.word ?? lesson.title)
+            } label: {
+                ZStack {
+                    // The back of the card: a question mark.
+                    RoundedRectangle(cornerRadius: 28, style: .continuous)
+                        .fill(Color.brandBlue)
+                        .overlay(
+                            VStack(spacing: 10) {
+                                Image("obj_magnifier").resizable().scaledToFit().frame(height: 80)
+                                Text(tr("Tap to reveal the word"))
+                                    .font(.figtree(16, .semibold))
+                                    .foregroundStyle(.white)
+                            }
+                        )
+                        .opacity(turned ? 0 : 1)
+                    // The face: the word, how it sounds, what it is.
+                    RoundedRectangle(cornerRadius: 28, style: .continuous)
+                        .fill(Color.white)
+                        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).stroke(Color.line, lineWidth: 2))
+                        .overlay(
+                            VStack(spacing: 8) {
+                                if let kicker = wordStep?.kicker {
+                                    Text(kicker.uppercased())
+                                        .font(.system(size: 12, weight: .bold))
+                                        .tracking(1.4)
+                                        .foregroundStyle(Color.brandBlue)
+                                }
+                                Text(wordStep?.word ?? lesson.title)
+                                    .font(.slab(38))
+                                    .foregroundStyle(Color.ink)
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.5)
+                                if let meta = wordStep?.meta ?? lesson.pronunciation {
+                                    Text(meta)
+                                        .font(.figtree(15))
+                                        .foregroundStyle(Color.muted)
+                                        .multilineTextAlignment(.center)
+                                }
+                                Image(systemName: "speaker.wave.2.fill")
+                                    .font(.system(size: 16, weight: .semibold))
+                                    .foregroundStyle(Color.brandBlue)
+                                    .padding(.top, 4)
+                            }
+                            .padding(20)
+                        )
+                        .rotation3DEffect(.degrees(turned ? 0 : -180), axis: (x: 0, y: 1, z: 0))
+                        .opacity(turned ? 1 : 0)
+                }
+                .frame(height: 260)
+                .shadow(color: Color.blueDark.opacity(0.16), radius: 14, y: 8)
+            }
+            .buttonStyle(PressStyle())
+            .rise(0.05)
+        }
+    }
+
+    private var meaningView: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text(tr("What it means"))
+                .font(.slab(24))
+            ForEach(Array(meaning.enumerated()), id: \.offset) { item, text in
+                Text(LessonText.styled(text, size: 18))
+                    .lineSpacing(6)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(16)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous)
+                        .fill(item == 0 ? Color.blueTint : Color.mist))
+                    .rise(0.05 + Double(item) * 0.15)
+            }
+        }
+    }
+
+    private func praise(_ lesson: Lesson) -> some View {
+        VStack(spacing: 14) {
+            Mascot(size: 130, pose: "cheer")
+                .frame(maxWidth: .infinity)
+            Text(tr("One more word in your pocket!"))
+                .font(.slab(28))
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity)
+                .fixedSize(horizontal: false, vertical: true)
+                .rise(0.1)
+            Text(tr("« %@ » is now yours. Every lesson goes on with its history, examples and a quick game.",
+                    wordStep?.word ?? lesson.title))
+                .font(.figtree(17))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+                .rise(0.2)
+        }
+        .onAppear { Haptics.success() }
+    }
+
+    private func advance() {
+        if stage == 1 && !turned { return }
+        if stage >= stages - 1 {
+            Analytics.track("onboarding_lesson_demo_done", ["id": lesson?.id ?? ""])
+            next()
+            return
+        }
+        Haptics.page()
+        withAnimation(.spring(response: 0.45, dampingFraction: 0.88)) { stage += 1 }
+    }
+}
+
+// MARK: - Made by language lovers
+
+/// "Bovary was made by language lovers, for language lovers": two rows of
+/// portraits drift by, the great writers who loved their language, and the
+/// App Store asks for a rating once.
+struct MadeByPage: View {
+    let next: () -> Void
+    @Environment(\.requestReview) private var requestReview
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    /// Asked once per launch, even if the member comes back to this page.
+    private static var asked = false
+
+    private static let rows: [[String]] = [
+        ["char_flaubert", "portrait_twain", "char_sand", "portrait_camus", "char_austen", "portrait_kipling"],
+        ["char_woolf", "portrait_wittgenstein", "char_dickinson", "portrait_flaubert", "char_shelley", "char_emma"]
+    ]
+
+    var body: some View {
+        OnboardingPage(cta: "Continue", next: next) {
+            VStack(spacing: 14) {
+                TimelineView(.animation(paused: reduceMotion)) { timeline in
+                    let time = timeline.date.timeIntervalSinceReferenceDate
+                    VStack(spacing: 14) {
+                        ForEach(Self.rows.indices, id: \.self) { row in
+                            marquee(Self.rows[row], speed: row == 0 ? 18 : -14, time: time)
+                        }
+                    }
+                }
+                .mask(
+                    LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black, location: 0.12),
+                                           .init(color: .black, location: 0.88), .init(color: .clear, location: 1)],
+                                   startPoint: .leading, endPoint: .trailing)
+                )
+                .padding(.horizontal, -OnboardingLayout.side)
+                .accessibilityHidden(true)
+                .rise(0.05)
+                Text(tr("Bovary was made by language lovers, for language lovers."))
+                    .font(.slab(29))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 14)
+                    .rise(0.2)
+                Text(tr("If you like it too, a few stars help other curious minds find us."))
+                    .font(.figtree(17))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.3)
+                HStack(spacing: 4) {
+                    ForEach(0..<5, id: \.self) { star in
+                        Image(systemName: "star.fill")
+                            .font(.system(size: 22))
+                            .foregroundStyle(Color.sunYellow)
+                            .modifier(Pop(delay: 0.5 + Double(star) * 0.1))
+                    }
+                }
+                .accessibilityHidden(true)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .task {
+            guard !Self.asked else { return }
+            try? await Task.sleep(nanoseconds: 1_400_000_000)
+            guard !Task.isCancelled, !Self.asked else { return }
+            Self.asked = true
+            Analytics.track("rating_prompt", ["from": "onboarding"])
+            requestReview()
+        }
+    }
+
+    private func marquee(_ images: [String], speed: Double, time: Double) -> some View {
+        let size: CGFloat = 76
+        let spacing: CGFloat = 14
+        let period = Double(size + spacing) * Double(images.count)
+        var shift = (time * speed).truncatingRemainder(dividingBy: period)
+        if shift < 0 { shift += period }
+        return Color.clear
+            .frame(height: size + 6)
+            .overlay(alignment: .leading) {
+                HStack(spacing: spacing) {
+                    ForEach(0..<(images.count * 2), id: \.self) { item in
+                        Image(images[item % images.count])
+                            .resizable()
+                            .scaledToFill()
+                            .frame(width: size, height: size)
+                            .background(Color.blueTint)
+                            .clipShape(Circle())
+                            .overlay(Circle().stroke(Color.white, lineWidth: 3))
+                            .shadow(color: Color.blueDark.opacity(0.12), radius: 5, y: 3)
+                    }
+                }
+                .offset(x: -CGFloat(shift))
+            }
+            .clipped()
+    }
+}

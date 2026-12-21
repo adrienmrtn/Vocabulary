@@ -13,6 +13,27 @@ enum OnboardingStep {
     /// Bovary says something, with an illustration or on her own.
     case message(title: String, subtitle: String, cta: String)
     case name
+    /// Bovary speaks, line by line, typed as she talks (TalkPage). `key` names
+    /// the page in the analytics; the lines and the button are translation keys.
+    case talk(key: String, lines: [String], cta: String, pose: String)
+    /// The wall of words: the secrets of the language, every day.
+    case secrets
+    /// All the richness of the language, in the pocket.
+    case pocket
+    /// Why Bovary exists, in five quotations on black.
+    case why
+    /// The great speeches, then the famous quotations explained.
+    case speeches
+    case quotations
+    /// How many books a year, on a slider.
+    case books
+    /// The word test played with cards, its result, then a lesson to try on a word not known.
+    case wordTest
+    case testResult
+    case lessonIntro
+    case lessonDemo
+    /// Made by language lovers, for language lovers, with the rating prompt.
+    case madeBy
     /// Bovary introduces herself, by the member's name.
     case hello
     /// What the member will learn: words, then great speeches.
@@ -50,6 +71,12 @@ enum OnboardingStep {
 
     static func single(_ title: String, _ options: [String], subtitle: String? = nil) -> OnboardingStep {
         .choice(key: title, title: title, subtitle: subtitle, options: options, multiple: false, noneOption: nil)
+    }
+
+    /// A question shown under a new title, its answers still saved under the old one.
+    static func ask(_ key: String, _ title: String, _ options: [String], subtitle: String? = nil,
+                    multiple: Bool = false) -> OnboardingStep {
+        .choice(key: key, title: title, subtitle: subtitle, options: options, multiple: multiple, noneOption: nil)
     }
 
     static func multi(_ title: String, _ options: [String],
@@ -91,6 +118,18 @@ enum OnboardingStep {
         case let .choice(key, _, _, _, _, _): return key
         case let .message(title, _, _): return title
         case .name: return "name"
+        case let .talk(key, _, _, _): return "talk_\(key)"
+        case .secrets: return "secrets"
+        case .pocket: return "pocket"
+        case .why: return "why_bovary"
+        case .speeches: return "speeches"
+        case .quotations: return "quotations"
+        case .books: return "books"
+        case .wordTest: return "word_test"
+        case .testResult: return "test_result"
+        case .lessonIntro: return "lesson_intro"
+        case .lessonDemo: return "lesson_demo"
+        case .madeBy: return "made_by"
         case .hello: return "hello"
         case .learnWords: return "learn_words"
         case .learnSpeeches: return "learn_speeches"
@@ -125,58 +164,68 @@ enum OnboardingStep {
     static let flow: [OnboardingStep] = [
         .welcome,
         .language,
-        .message(title: "You've come to the right place.",
-                 subtitle: "A few questions, then we start.", cta: "Continue"),
+        .talk(key: "hello",
+              lines: ["Hi, I'm Bovary!",
+                      "Every day, I'll help you discover words, speeches and the history of your language."],
+              cta: "Hi Bovary!", pose: "wave"),
+        .secrets,
+        .pocket,
+        .why,
+        .speeches,
+        .quotations,
+        .talk(key: "questions",
+              lines: ["I'm going to ask you a few questions, so you get the best possible experience on Bovary."],
+              cta: "Let's go", pose: "think"),
         .single("How old are you?", ["13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"],
                 subtitle: "So I pick words that speak to you."),
-        .single("Which option represents you best?", ["Female", "Male", "Other", "Prefer not to say"]),
+        .ask("Which option represents you best?", "Which of these describes you best?",
+             ["Female", "Male", "Other", "Prefer not to say"]),
         // Where the member heard of Bovary: the split of the installs by channel (see AcquisitionSource).
         .single(AcquisitionSource.question, AcquisitionSource.options, subtitle: AcquisitionSource.subtitle),
         .name,
-        .hello,
-        .learnWords,
-        .learnSpeeches,
+        .ask("What's your vocabulary level?", "How would you rate your vocabulary?",
+             ["Beginner", "Intermediate", "Advanced"], subtitle: "Be honest, it stays between us."),
+        .ask("Do you often encounter words you don't know?", "How often do you meet words you don't know?",
+             ["Daily", "Occasionally", "Never"]),
+        .ask("How would you describe your vocabulary?", "Which sounds most like you?",
+             ["Struggle to find the right words", "Get by but want to improve", "Comfortable in most situations"]),
+        .ask("Where does your vocabulary feel weakest?", "When do you most miss the right word?",
+             ["At work", "In social conversations", "I always feel confident", "When reading", "When writing"],
+             subtitle: "Several answers are fine.", multiple: true),
+        .help,
+        // The names of real topics: the feed starts with the ones chosen here.
+        .ask("Which topics are you interested in?", "What would you like to explore?",
+             ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"],
+             subtitle: "Pick as many as you like.", multiple: true),
+        .multi("What drives your curiosity?",
+               ["Breaking out of my bubble", "Knowing more than others", "I'm a lifelong learner"]),
+        .books,
+        .talk(key: "test",
+              lines: ["Now, let's see where you stand in vocabulary.",
+                      "Fifteen words. Just tell me, honestly, which ones you know."],
+              cta: "Start the test", pose: "peek"),
+        .wordTest,
+        .testResult,
+        .lessonIntro,
+        .lessonDemo,
+        .talk(key: "program",
+              lines: ["That's how you'll learn from now on.", "Before we finish, let's build your program."],
+              cta: "Build my program", pose: "cheer"),
         .weeklyGoal,
         .yearly,
         .streak,
-        .multi("What would help you keep it up?",
-               ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
-                "Personalized quizzes and games"]),
+        .ask("What would help you keep it up?", "What would help you stick with it?",
+             ["Getting regular reminders", "Tracking my progress", "A home/lock screen widget",
+              "Personalized quizzes and games"], subtitle: "Several answers are fine.", multiple: true),
         .widgets,
         .widgetColor,
         .notifications,
-        .message(title: "Let's fill your shelves.",
-                 subtitle: "Tell me what you like, I'll pick your words.", cta: "Continue"),
-        // The names of real topics: the feed starts with the ones chosen here.
-        .multi("Which topics are you interested in?",
-               ["Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society"]),
-        .multi("What drives your curiosity?",
-               ["Breaking out of my bubble", "Knowing more than others", "I'm a lifelong learner"]),
-        .single("What's your vocabulary level?", ["Beginner", "Intermediate", "Advanced"],
-                subtitle: "Be frank, it stays between us."),
-        .single("Do you often encounter words you don't know?", ["Daily", "Occasionally", "Never"]),
-        .single("How would you describe your vocabulary?",
-                ["Struggle to find the right words", "Get by but want to improve",
-                 "Comfortable in most situations"]),
-        .multi("Where does your vocabulary feel weakest?",
-               ["At work", "In social conversations", "I always feel confident", "When reading", "When writing"]),
-        .help,
-        .message(title: "Let's see where you stand.",
-                 subtitle: "Three rounds of six words. Thirty seconds, no more.", cta: "Let's go"),
-        .test("Beginner words", round: "Round 1 of 3 · everyday words",
-              ["Genuine", "Metal", "Squint", "Whisper", "Jumble", "Borrow"]),
-        .test("Intermediate words", round: "Round 2 of 3 · literary words",
-              ["Morose", "Impeccable", "Squander", "Whet", "Pervasive", "Deportment"]),
-        .test("Advanced words", round: "Round 3 of 3 · rare words",
-              ["Lucubration", "Quixotic", "Numinous", "Superincumbent", "Callipygian", "Logophile"]),
+        .madeBy,
         .loading,
         .profile,
         .growth,
         .languages,
         .account,
-        .benefits,
-        .manifesto(part: 0),
-        .manifesto(part: 1),
         .trial,
         .splash
     ]
@@ -211,7 +260,9 @@ struct OnboardingView: View {
 
     var body: some View {
         ZStack {
-            Color.cream.ignoresSafeArea()
+            (isDark ? Color.black : Color.cream)
+                .ignoresSafeArea()
+                .animation(.easeInOut(duration: 0.35), value: isDark)
             VStack(spacing: 0) {
                 // The offer fills the whole screen, so it has no bar above it.
                 if !isOffer {
@@ -276,6 +327,12 @@ struct OnboardingView: View {
         }
     }
 
+    /// The quotations of the manifesto are read on black, the bar in white above them.
+    private var isDark: Bool {
+        if case .why = steps[index] { return true }
+        return false
+    }
+
     private var isOffer: Bool {
         if case .trial = steps[index] { return true }
         return false
@@ -289,10 +346,22 @@ struct OnboardingView: View {
     /// The way back and how far along the member is. The bar keeps its place
     /// on every page, so the pages under it never jump.
     private var topBar: some View {
-        // No way back: the onboarding only moves forward.
-        OnboardingProgress(fraction: Double(index) / Double(max(steps.count - 1, 1)))
-            .frame(height: 44)
-            .padding(.horizontal, OnboardingLayout.side)
+        HStack(spacing: 10) {
+            // The way back, one page at a time.
+            Button(action: back) {
+                Image(systemName: "chevron.left")
+                    .font(.system(size: 19, weight: .bold))
+                    .foregroundStyle(isDark ? Color.white : Color.ink)
+                    .frame(width: 44, height: 44)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(PressStyle())
+            .padding(.leading, -12)
+            .accessibilityLabel(tr("Back"))
+            OnboardingProgress(fraction: Double(index) / Double(max(steps.count - 1, 1)), dark: isDark)
+        }
+        .frame(height: 44)
+        .padding(.horizontal, OnboardingLayout.side)
         .opacity(showsBar ? 1 : 0)
         .disabled(!showsBar)
         .accessibilityHidden(!showsBar)
@@ -497,6 +566,32 @@ struct OnboardingView: View {
                         if !Task.isCancelled { nameFocused = true }
                     }
             }
+        case let .talk(_, lines, cta, pose):
+            TalkPage(lines: lines.map { tr($0) }, cta: cta, pose: pose, next: next)
+        case .secrets:
+            SecretsPage(next: next)
+        case .pocket:
+            ScenePage(scene: "scene_armchair", tag: tr("Made for language lovers"),
+                      title: tr("Bovary is all the richness of your language, in your pocket"),
+                      subtitle: tr("We created it for those who love their language."), next: next)
+        case .why:
+            WhyBovaryPage(next: next)
+        case .speeches:
+            SpeechesPage(next: next)
+        case .quotations:
+            QuotationsPage(next: next)
+        case .books:
+            BooksPage(next: next)
+        case .wordTest:
+            WordTestPage(next: next)
+        case .testResult:
+            WordTestResultPage(next: next)
+        case .lessonIntro:
+            LessonIntroPage(next: next)
+        case .lessonDemo:
+            LessonDemoPage(next: next)
+        case .madeBy:
+            MadeByPage(next: next)
         case .hello:
             HelloPage(next: next)
         case .learnWords:
@@ -597,7 +692,7 @@ private struct ChoicePage: View {
 
     /// Bovary peeks in on these questions.
     private static let peeking: Set<String> = [
-        "How old are you?", "Which option represents you best?", "What's your vocabulary level?"
+        "How old are you?", "Which of these describes you best?", "How would you rate your vocabulary?"
     ]
 
     /// The picture of each topic offered.
@@ -1056,6 +1151,7 @@ private struct StreakPage: View {
 
     private var finished: Bool { phase >= 5 }
     private let days = WeekRow.firstDay.map(\.label)
+    private let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
 
     var body: some View {
         VStack(spacing: 0) {
@@ -1068,7 +1164,7 @@ private struct StreakPage: View {
                         .accessibilityHidden(true)
                         .padding(.top, OnboardingLayout.top)
                         .reveal(phase >= 1)
-                    Text(tr("Create a consistent daily learning routine"))
+                    Text(name.isEmpty ? tr("Your learning starts today") : tr("%@, your learning starts today", name))
                         .font(.slab(30))
                         .multilineTextAlignment(.center)
                         .fixedSize(horizontal: false, vertical: true)
@@ -1093,7 +1189,7 @@ private struct StreakPage: View {
                                 .frame(maxWidth: .infinity)
                             }
                         }
-                        Text(tr("Build a streak, one day at a time"))
+                        Text(tr("One lesson a day, and the flame keeps burning."))
                             .font(.figtree(15, .semibold))
                             .foregroundStyle(Color.blueDark)
                             .multilineTextAlignment(.center)

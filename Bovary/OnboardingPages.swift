@@ -885,7 +885,8 @@ struct WidgetPage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 26) {
-                    PageHeader(title: tr("Learn new words without even opening the app"))
+                    PageHeader(title: tr("Your word of the day, without even opening the app"),
+                               subtitle: tr("A new word on your Home Screen every morning. A glance is enough."))
                     HomeScreenArt(word: Catalog.featured)
                         .modifier(Pop(delay: 0.1))
                         .frame(maxWidth: .infinity)
@@ -1126,11 +1127,14 @@ struct LoadingPage: View {
     @State private var done = 0
     @State private var ready = false
 
-    private let steps = ["Reading your answers", "Estimating your level", "Building your word plan"]
+    private let steps = ["Reading your answers", "Measuring your vocabulary", "Choosing your first words",
+                         "Picking speeches and quotes for you", "Planning your words of the day"]
+    /// The drawing beside each step, from the kit.
+    private let icons = ["obj_letter", "obj_magnifier", "obj_openbook", "obj_bubble", "obj_idea"]
 
     var body: some View {
         VStack(spacing: 0) {
-            Text(tr(ready ? "Your profile is ready" : "Creating your profile"))
+            Text(tr(ready ? "Your program is ready" : "Building your program"))
                 .font(.slab(24))
                 .multilineTextAlignment(.center)
                 .contentTransition(.opacity)
@@ -1147,7 +1151,8 @@ struct LoadingPage: View {
                     .fill(Color.blueTint)
                     .padding(14)
                 VStack(spacing: 0) {
-                    Mascot(size: 104, pose: "zen")
+                    Mascot(size: 104, pose: ready ? "cheer" : "think")
+                        .id(ready)
                     Text(verbatim: "\(Int(progress * 100))%")
                         .font(.hand(40))
                         .foregroundStyle(Color.brandBlue)
@@ -1156,8 +1161,8 @@ struct LoadingPage: View {
                         .padding(.top, -8)
                 }
             }
-            .frame(width: 250, height: 250)
-            .padding(.top, 40)
+            .frame(width: 230, height: 230)
+            .padding(.top, 28)
             .accessibilityElement()
             .accessibilityLabel(tr("Progress"))
             .accessibilityValue("\(Int(progress * 100)) %")
@@ -1181,28 +1186,36 @@ struct LoadingPage: View {
                             }
                         }
                         .frame(width: 26, height: 26)
+                        Image(icons[index])
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 28, height: 28)
+                            .opacity(index <= done ? 1 : 0.35)
+                            .accessibilityHidden(true)
                         Text(tr(steps[index]))
-                            .font(.figtree(17))
+                            .font(.figtree(16))
                             .foregroundStyle(index < done ? Color.ink : Color.muted)
+                            .lineLimit(2)
+                            .minimumScaleFactor(0.85)
                     }
-                    .frame(height: 46)
+                    .frame(height: 42)
                 }
             }
-            .padding(.top, 34)
-            .padding(.horizontal, 14)
+            .padding(.top, 24)
+            .padding(.horizontal, 6)
             Spacer(minLength: 12)
-            PrimaryButton(title: "See my profile", enabled: ready, haptic: false, action: next)
+            PrimaryButton(title: "See my program", enabled: ready, haptic: false, action: next)
         }
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, OnboardingLayout.bottom)
         .task {
-            // 40 small steps over about four seconds, with a tick as each line completes.
-            for tick in 1...40 {
+            // 50 small steps over about five seconds, with a tick as each line completes.
+            for tick in 1...50 {
                 guard await pause(0.1) else { return }
                 withAnimation(.easeOut(duration: 0.2)) {
-                    progress = Double(tick) / 40
+                    progress = Double(tick) / 50
                 }
-                let finished = tick * steps.count / 40
+                let finished = tick * steps.count / 50
                 if finished != done {
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.6)) {
                         done = finished
@@ -1455,11 +1468,11 @@ struct ProfilePage: View {
                         .accessibilityHidden(true)
                     HStack(spacing: 14) {
                         VStack(alignment: .leading, spacing: 4) {
-                            HandText(text: name.isEmpty ? tr("Bravo!") : tr("Bravo, %@!", name), size: 34)
+                            HandText(text: name.isEmpty ? tr("Your program is ready!") : tr("Your program is ready, %@!", name), size: 30)
                                 .lineLimit(1)
                                 .minimumScaleFactor(0.6)
-                            Text(tr("You already know %@ of the 18 words. The finest are still to come.",
-                                    "\(known.count)"))
+                            Text(tr("You already know %@ of the %@ test words. The finest are still to come.",
+                                    "\(known.count)", "\(WordTest.cards.count)"))
                                 .font(.figtree(14))
                                 .foregroundStyle(Color(hex: 0x4A5257))
                                 .fixedSize(horizontal: false, vertical: true)
@@ -1548,7 +1561,7 @@ struct ProfilePage: View {
             .font(.figtree(13))
             .foregroundStyle(Color.muted)
             .padding(.top, 8)
-            Text(tr("%@ of 18 test words known", "\(known.count)"))
+            Text(tr("%@ of %@ test words known", "\(known.count)", "\(WordTest.cards.count)"))
                 .font(.figtree(15, .medium))
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 8)

@@ -416,13 +416,15 @@ struct OnboardingPage<Content: View>: View {
 struct OnboardingProgress: View {
     /// From 0 to 1.
     let fraction: Double
+    /// On a black page: a white bar on a faint track.
+    var dark: Bool = false
 
     var body: some View {
         GeometryReader { proxy in
             ZStack(alignment: .leading) {
-                Capsule().fill(Color.line)
+                Capsule().fill(dark ? Color.white.opacity(0.2) : Color.line)
                 Capsule()
-                    .fill(Color.brandBlue)
+                    .fill(dark ? Color.white : Color.brandBlue)
                     .frame(width: max(6, proxy.size.width * min(max(fraction, 0), 1)))
             }
         }
