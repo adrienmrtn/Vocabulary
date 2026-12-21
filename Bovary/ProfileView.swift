@@ -366,7 +366,7 @@ struct CustomizeScreen: View {
                 .rise(0.02)
                 LazyVGrid(columns: columns, spacing: 10) {
                     NavigationLink { RemindersScreen() } label: {
-                        ProfileTile(title: "Reminders", image: "iso_reminders")
+                        ProfileTile(title: "Notifications", image: "iso_reminders")
                     }
                     NavigationLink { VoiceScreen() } label: {
                         ProfileTile(title: "Voices", image: "iso_voices")
@@ -1113,7 +1113,7 @@ struct RemindersScreen: View {
         }
         .background(Color.cream)
         .tabBarClearance()
-        .navigationTitle(tr("Reminders"))
+        .navigationTitle(tr("Notifications"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
             Haptics.page()

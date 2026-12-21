@@ -240,7 +240,6 @@ enum OnboardingStep {
               "Personalized quizzes and games"], subtitle: "Several answers are fine.", multiple: true),
         .widgets,
         .widgetColor,
-        .notifications,
         .madeBy,
         .loading,
         .profile,
