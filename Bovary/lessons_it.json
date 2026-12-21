@@ -12079,5 +12079,1319 @@
     "text": "Quando non sai cosa vuoi, comincia da ciò che non vuoi. È già una risposta."
    }
   ]
+ },
+ {
+  "id": "foscolo-storie",
+  "kind": "speech",
+  "title": "Io vi esorto alle storie",
+  "hand": "Ugo Foscolo, 1809",
+  "hook": "Un poeta sale in cattedra all'università di Pavia. **Invece di una lezione, rivolge un appello a un popolo che non ha ancora uno Stato.**",
+  "cover": "lesson_togatus",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_togatus",
+    "alt": "Statua di marmo di un uomo avvolto nella toga",
+    "caption": "Statua di un uomo in toga, I secolo · Metropolitan Museum of Art. Un oratore romano, per evocare l'eloquenza civile"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 22 GENNAIO 1809",
+    "title": "Io vi esorto alle storie"
+   },
+   {
+    "type": "text",
+    "text": "1809. L'Italia del nord è un regno satellite della Francia napoleonica. Ugo Foscolo, già celebre per *Dei Sepolcri*, è nominato professore di eloquenza all'università di Pavia."
+   },
+   {
+    "type": "text",
+    "text": "Il 22 gennaio pronuncia la prolusione, il discorso inaugurale del corso: *Dell'origine e dell'ufficio della letteratura*."
+   },
+   {
+    "type": "text",
+    "text": "La sua tesi: la letteratura non è un ornamento. ==Serve a custodire la memoria e il carattere di un popolo.=="
+   },
+   {
+    "type": "text",
+    "text": "Verso la fine, l'oratore si rivolge direttamente al pubblico. Non dice «signori», dice «Italiani», una parola politica in un'Italia divisa."
+   },
+   {
+    "type": "quote",
+    "quote": "«O Italiani, io vi esorto alle storie, perché niun popolo più di voi può mostrare né più calamità da compiangere, né più errori da evitare, né più virtù che vi facciano rispettare, né più grandi anime degne di essere liberate dalla obblivione.»",
+    "text": "Quattro «né più» in fila: l'**anafora** costruisce la frase come una scalinata."
+   },
+   {
+    "type": "text",
+    "text": "Calamità, errori, virtù, grandi anime: la storia d'Italia è insieme una lezione e un patrimonio."
+   },
+   {
+    "type": "text",
+    "text": "Il corso dura poco: pochi mesi dopo, il governo napoleonico sopprime la cattedra di eloquenza."
+   },
+   {
+    "type": "text",
+    "text": "La frase è diventata un motto dell'insegnamento della storia in Italia. ==Il Risorgimento la leggerà come un invito all'unità.==",
+    "note": "Ugo Foscolo morì nel 1827: il testo è di pubblico dominio."
+   }
+  ]
+ },
+ {
+  "id": "vittorioemanuele-grido",
+  "kind": "speech",
+  "title": "Il grido di dolore",
+  "hand": "Vittorio Emanuele II, 1859",
+  "hook": "Un re apre la sessione del Parlamento di Torino. **Una sola frase basta a far capire all'Europa che sta per scoppiare una guerra.**",
+  "cover": "lesson_s_garibaldi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_s_garibaldi",
+    "alt": "Stampa popolare: un cavaliere in camicia rossa alza la sciabola tra volontari",
+    "caption": "Garibaldi a Roma nel 1849, stampa popolare anonima · per evocare il Risorgimento"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 10 GENNAIO 1859",
+    "title": "Il grido di dolore"
+   },
+   {
+    "type": "text",
+    "text": "Gennaio 1859. Il Regno di Sardegna, con capitale Torino, è il solo Stato italiano con una costituzione e un parlamento. L'Austria domina la Lombardia e il Veneto."
+   },
+   {
+    "type": "text",
+    "text": "Il primo ministro, Camillo Benso di Cavour, ha stretto in segreto un'alleanza con Napoleone III di Francia. Serve un pretesto, ma anche un segnale."
+   },
+   {
+    "type": "text",
+    "text": "Il 10 gennaio il re Vittorio Emanuele II pronuncia il discorso della Corona. Il testo è stato preparato da Cavour e, secondo la tradizione, rivisto con lo stesso Napoleone III."
+   },
+   {
+    "type": "quote",
+    "quote": "«Nel mentre che rispettiamo i trattati, non siamo insensibili al grido di dolore che da tante parti d'Italia si leva verso di noi.»",
+    "text": "La frase tiene insieme due cose: il rispetto formale dei trattati e ==la promessa di non lasciare soli gli altri italiani==."
+   },
+   {
+    "type": "text",
+    "text": "I deputati si alzano in piedi e applaudono a lungo. Per Vienna, il messaggio è una provocazione."
+   },
+   {
+    "type": "text",
+    "text": "Tre mesi dopo, l'Austria lancia un ultimatum e scoppia la seconda guerra d'indipendenza. Con le vittorie di Magenta e Solferino, la Lombardia passa al Piemonte."
+   },
+   {
+    "type": "text",
+    "text": "«Il grido di dolore» è rimasta un'espressione comune per indicare un appello disperato.",
+    "note": "Vittorio Emanuele II morì nel 1878: il testo è di pubblico dominio."
+   }
+  ]
+ },
+ {
+  "id": "mazzini-doveri",
+  "kind": "speech",
+  "title": "Senza Patria voi non avete nome",
+  "hand": "Giuseppe Mazzini, 1860",
+  "hook": "Un esule scrive agli operai italiani. **Non parla loro di diritti, ma di doveri, e il primo dovere è la Patria.**",
+  "cover": "lesson_patrie",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_patrie",
+    "alt": "Incisione: una piazza con folla, fumo di cannone e cavalieri",
+    "caption": "*Proclamazione della patria in pericolo*, luglio 1792 · Biblioteca del Congresso. Un popolo in armi, per illustrare l'idea di patria"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 1860",
+    "title": "Senza Patria voi non avete nome"
+   },
+   {
+    "type": "text",
+    "text": "Giuseppe Mazzini ha passato quasi tutta la vita in esilio, a Londra soprattutto. Ha fondato la Giovine Italia nel 1831: un'Italia unita, repubblicana, fatta dal popolo."
+   },
+   {
+    "type": "text",
+    "text": "Nel 1860 pubblica *Dei doveri dell'uomo*, un libretto dedicato «agli operai italiani». È scritto come un lungo discorso, con il «voi»."
+   },
+   {
+    "type": "text",
+    "text": "Mazzini diffida della parola «diritti» da sola: secondo lui ha prodotto egoismo. Propone un'altra base: ==i doveri verso l'Umanità, la Patria, la famiglia, sé stessi==."
+   },
+   {
+    "type": "quote",
+    "quote": "«Senza Patria voi non avete nome, né segno, né voto, né diritti, né battesimo di fratelli tra i popoli. Siete i bastardi dell'Umanità.»",
+    "text": "L'**enumerazione** di ciò che manca è brutale, e la chiusa ancora di più: senza nazione, non si esiste."
+   },
+   {
+    "type": "text",
+    "text": "La Patria, per Mazzini, non è un territorio da conquistare, ma una comunità di uguali: dove esiste un privilegio, dice, la Patria non c'è."
+   },
+   {
+    "type": "text",
+    "text": "Il 1860 è l'anno della spedizione dei Mille. L'Italia si farà, ma come monarchia, non come la repubblica che Mazzini sognava."
+   },
+   {
+    "type": "text",
+    "text": "Mazzini morì a Pisa nel 1872, sotto falso nome, ancora ricercato dalla polizia del regno che aveva contribuito a creare.",
+    "note": "Giuseppe Mazzini morì nel 1872: il testo è di pubblico dominio."
+   }
+  ]
+ },
+ {
+  "id": "cavour-roma",
+  "kind": "speech",
+  "title": "Libera Chiesa in libero Stato",
+  "hand": "Camillo Benso di Cavour, 1861",
+  "hook": "Il Regno d'Italia ha pochi giorni. **Il suo primo ministro dichiara che la capitale deve essere Roma, che è ancora del papa.**",
+  "cover": "lesson_p_azeglio",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_azeglio",
+    "alt": "Ritratto di Massimo d'Azeglio",
+    "caption": "Massimo d'Azeglio, predecessore di Cavour alla guida del governo piemontese · Francesco Gonin · Wikimedia Commons. Per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 25-27 MARZO 1861",
+    "title": "Libera Chiesa in libero Stato"
+   },
+   {
+    "type": "text",
+    "text": "17 marzo 1861: nasce il Regno d'Italia. Ma la capitale è ancora Torino, Venezia è austriaca e Roma appartiene allo Stato pontificio, protetto dalle truppe francesi."
+   },
+   {
+    "type": "text",
+    "text": "Il 25 e il 27 marzo, alla Camera, Camillo Benso di Cavour affronta la «questione romana». È il discorso più atteso del nuovo Parlamento."
+   },
+   {
+    "type": "text",
+    "text": "Cavour sostiene che nessun'altra città può essere la capitale: Roma è la sola che riunisca la storia di tutti gli italiani."
+   },
+   {
+    "type": "text",
+    "text": "Ma pone due condizioni: andare a Roma d'accordo con la Francia, e senza che i cattolici del mondo possano credere che il papa perda la sua indipendenza spirituale."
+   },
+   {
+    "type": "quote",
+    "quote": "«Libera Chiesa in libero Stato.»",
+    "text": "Quattro parole, due libertà simmetriche: è un **chiasmo** imperfetto, ma memorabile. ==La Chiesa rinuncia al potere temporale, lo Stato rinuncia a governare la fede.=="
+   },
+   {
+    "type": "text",
+    "text": "Il 27 marzo la Camera vota un ordine del giorno che proclama Roma capitale d'Italia."
+   },
+   {
+    "type": "text",
+    "text": "Cavour muore improvvisamente il 6 giugno 1861, a cinquant'anni. Roma diventa italiana nel 1870, con la breccia di Porta Pia."
+   },
+   {
+    "type": "text",
+    "text": "La formula «libera Chiesa in libero Stato» aveva precedenti francesi, ma è Cavour che l'ha resa celebre.",
+    "note": "Camillo Benso di Cavour morì nel 1861: il testo è di pubblico dominio."
+   }
+  ]
+ },
+ {
+  "id": "matteotti-1924",
+  "kind": "speech",
+  "title": "Preparate il discorso funebre",
+  "hand": "Giacomo Matteotti, 1924",
+  "hook": "Un deputato socialista parla per ore alla Camera, interrotto di continuo dalle urla. **Denuncia le violenze delle elezioni. Undici giorni dopo viene rapito.**",
+  "cover": "lesson_peroraison",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_peroraison",
+    "alt": "Litografia: in un tribunale, un avvocato in toga alza il braccio in piena arringa",
+    "caption": "Honoré Daumier, *Una perorazione alla Demostene*, 1847 · Metropolitan Museum of Art. Un oratore del XIX secolo, per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 30 MAGGIO 1924",
+    "title": "Preparate il discorso funebre"
+   },
+   {
+    "type": "text",
+    "text": "Aprile 1924. Il Partito fascista di Mussolini vince le elezioni con una legge che dà due terzi dei seggi alla lista più votata. La campagna è stata segnata da intimidazioni e violenze."
+   },
+   {
+    "type": "text",
+    "text": "Il 30 maggio, alla prima seduta della nuova Camera, il segretario del Partito socialista unitario, Giacomo Matteotti, chiede la parola."
+   },
+   {
+    "type": "text",
+    "text": "Contesta la validità delle elezioni. Elenca, provincia per provincia, i candidati impediti di parlare, gli elettori picchiati, i seggi controllati da uomini armati."
+   },
+   {
+    "type": "text",
+    "text": "Viene interrotto decine di volte. I deputati fascisti urlano, minacciano. Lui riprende, ogni volta, dal punto in cui era stato fermato."
+   },
+   {
+    "type": "text",
+    "text": "Chiede che le elezioni siano annullate. ==La maggioranza rifiuta.=="
+   },
+   {
+    "type": "quote",
+    "quote": "«Io, il mio discorso l'ho fatto. Ora voi preparate il discorso funebre per me.»",
+    "text": "La frase è riferita dai compagni di partito: l'avrebbe detta uscendo dall'aula. ==Sapeva quello che rischiava.=="
+   },
+   {
+    "type": "text",
+    "text": "Il 10 giugno 1924, a Roma, Matteotti viene rapito da una squadra fascista e ucciso. Il corpo è ritrovato solo il 16 agosto."
+   },
+   {
+    "type": "text",
+    "text": "L'omicidio provoca una crisi enorme. Ma il 3 gennaio 1925 Mussolini se ne assume la «responsabilità politica» e instaura la dittatura."
+   },
+   {
+    "type": "text",
+    "text": "Oggi a Matteotti sono intitolate strade e piazze in quasi ogni città d'Italia.",
+    "note": "Giacomo Matteotti morì nel 1924. La frase finale è una testimonianza dei compagni, non un passo verbalizzato."
+   }
+  ]
+ },
+ {
+  "id": "calamandrei-costituzione",
+  "kind": "speech",
+  "title": "Dove è nata la nostra Costituzione",
+  "hand": "Piero Calamandrei, 1955",
+  "hook": "Un giurista che ha scritto la Costituzione parla a degli studenti milanesi. **Dice loro che quel testo, da solo, è solo un pezzo di carta.**",
+  "cover": "lesson_epitaphe",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_epitaphe",
+    "alt": "Lapide di marmo con sette righe incise in capitali latine",
+    "caption": "Lapide funeraria romana, marmo, I-II secolo · Metropolitan Museum of Art. Un'iscrizione ai caduti, per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 26 GENNAIO 1955",
+    "title": "Dove è nata la nostra Costituzione"
+   },
+   {
+    "type": "text",
+    "text": "Piero Calamandrei, professore di diritto a Firenze, antifascista, è stato membro dell'Assemblea costituente che ha scritto la Costituzione italiana, entrata in vigore nel 1948."
+   },
+   {
+    "type": "text",
+    "text": "Il 26 gennaio 1955 apre a Milano un ciclo di lezioni sulla Costituzione destinato a studenti universitari e medi."
+   },
+   {
+    "type": "text",
+    "text": "Parla della libertà come dell'aria: ci si accorge di quanto vale solo quando comincia a mancare. Gli studenti sono nati sotto il fascismo, ma erano bambini."
+   },
+   {
+    "type": "quote",
+    "quote": "«La Costituzione non è una macchina che una volta messa in moto va avanti da sé. La Costituzione è un pezzo di carta: la lascio cadere e non si muove.»",
+    "text": "La **metafora** della macchina introduce l'idea centrale: ==perché funzioni bisogna rimetterci dentro, ogni giorno, il combustibile dell'impegno==."
+   },
+   {
+    "type": "text",
+    "text": "Mette in guardia contro l'indifferenza alla politica, che lascia ad altri le decisioni che riguardano tutti."
+   },
+   {
+    "type": "quote",
+    "quote": "«Se voi volete andare in pellegrinaggio nel luogo dove è nata la nostra Costituzione, andate nelle montagne dove caddero i partigiani, nelle carceri dove furono imprigionati, nei campi dove furono impiccati.»",
+    "text": "Il «pellegrinaggio» laico sostituisce i monumenti con i luoghi della Resistenza."
+   },
+   {
+    "type": "text",
+    "text": "Calamandrei morì l'anno seguente, nel 1956. ==Il discorso, registrato, è ancora ascoltato nelle scuole italiane.==",
+    "note": "Piero Calamandrei morì nel 1956: si citano solo brevi estratti."
+   }
+  ]
+ },
+ {
+  "id": "giovanni23-luna",
+  "kind": "speech",
+  "title": "La carezza del Papa",
+  "hand": "Papa Giovanni XXIII, 1962",
+  "hook": "Migliaia di fiaccole riempiono piazza San Pietro. **Il papa si affaccia senza aver preparato nulla, e dice la cosa più semplice del mondo.**",
+  "cover": "lesson_encensoir",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_encensoir",
+    "alt": "Incisione: un incensiere gotico di oreficeria con le sue lunghe catene",
+    "caption": "Martin Schongauer, *L'incensiere*, incisione, 1480-1490 circa · Cleveland Museum of Art. Un oggetto liturgico, per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 11 OTTOBRE 1962",
+    "title": "La carezza del Papa"
+   },
+   {
+    "type": "text",
+    "text": "11 ottobre 1962. A Roma si apre il Concilio Vaticano II, voluto da papa Giovanni XXIII, Angelo Roncalli, figlio di contadini bergamaschi, eletto a settantasei anni."
+   },
+   {
+    "type": "text",
+    "text": "La sera, l'Azione cattolica organizza una fiaccolata in piazza San Pietro. Il papa, stanco, non doveva parlare. Poi decide di affacciarsi alla finestra."
+   },
+   {
+    "type": "quote",
+    "quote": "«Si direbbe che persino la luna si è affrettata stasera.»",
+    "text": "Comincia guardando il cielo: ==il tono non è quello di un sovrano, ma di un nonno==."
+   },
+   {
+    "type": "text",
+    "text": "Parla di sé con modestia: la sua persona non conta niente, dice, è un fratello che parla a dei fratelli."
+   },
+   {
+    "type": "quote",
+    "quote": "«Tornando a casa, troverete i bambini. Date una carezza ai vostri bambini e dite: questa è la carezza del Papa.»",
+    "text": "Il gesto più grande del cristianesimo ridotto a un gesto domestico."
+   },
+   {
+    "type": "text",
+    "text": "Il discorso, trasmesso dalla televisione, colpisce tutta Italia. È ricordato come «il discorso della luna»."
+   },
+   {
+    "type": "text",
+    "text": "Giovanni XXIII morì l'anno seguente, nel 1963. ==È stato proclamato santo nel 2014.==",
+    "note": "Si citano solo brevi estratti."
+   }
+  ]
+ },
+ {
+  "id": "pertini-arsenali",
+  "kind": "speech",
+  "title": "Si svuotino gli arsenali",
+  "hand": "Sandro Pertini, 1978",
+  "hook": "Il nuovo presidente della Repubblica giura davanti al Parlamento. **Ha ottantun anni, ha conosciuto il carcere e il confino, e chiede pane invece di armi.**",
+  "cover": "lesson_painrond",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_painrond",
+    "alt": "Natura morta: una grande pagnotta rotonda, un pesce e una teiera",
+    "caption": "Luis Meléndez, *Natura morta con pesce, pane e teiera*, 1772 circa · Cleveland Museum of Art. Il pane, per evocare i granai"
+   },
+   {
+    "type": "title",
+    "kicker": "GRANDE DISCORSO · 9 LUGLIO 1978",
+    "title": "Si svuotino gli arsenali"
+   },
+   {
+    "type": "text",
+    "text": "1978 è l'anno più cupo della Repubblica: in maggio le Brigate Rosse hanno ucciso Aldo Moro dopo cinquantacinque giorni di prigionia."
+   },
+   {
+    "type": "text",
+    "text": "L'8 luglio, dopo sedici scrutini, il Parlamento elegge presidente Sandro Pertini, socialista, partigiano, condannato dal fascismo al carcere e al confino."
+   },
+   {
+    "type": "text",
+    "text": "Il 9 luglio pronuncia il messaggio di insediamento. Parla dei giovani, del lavoro, del terrorismo. Poi della pace."
+   },
+   {
+    "type": "quote",
+    "quote": "«Si svuotino gli arsenali di guerra, sorgente di morte, si colmino i granai, sorgente di vita per milioni di creature umane che lottano contro la fame.»",
+    "text": "Arsenali e granai, morte e vita: un'**antitesi** perfettamente simmetrica."
+   },
+   {
+    "type": "text",
+    "text": "È la voce di un uomo che ha vissuto due guerre mondiali. ==Il suo stile diretto rompe con il linguaggio paludato della politica.=="
+   },
+   {
+    "type": "text",
+    "text": "Pertini diventerà il presidente più popolare della storia repubblicana. Nel 1982 esulterà in tribuna alla finale dei Mondiali vinta dall'Italia."
+   },
+   {
+    "type": "text",
+    "text": "Sandro Pertini morì nel 1990.",
+    "note": "Si citano solo brevi estratti."
+   }
+  ]
+ },
+ {
+  "id": "quote-dante-amor",
+  "kind": "quote",
+  "title": "Amor, ch'a nullo amato amar perdona",
+  "hand": "Dante Alighieri, inizio Trecento",
+  "hook": "Nel secondo cerchio dell'Inferno, una donna racconta come è morta. **Tre terzine che cominciano tutte con la stessa parola: Amor.**",
+  "cover": "lesson_p_dante",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_dante",
+    "alt": "Ritratto di Dante Alighieri",
+    "caption": "Dante Alighieri · After Sandro Botticelli · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · INIZIO TRECENTO",
+    "title": "Amor, ch'a nullo amato amar perdona"
+   },
+   {
+    "type": "text",
+    "text": "Canto V dell'*Inferno*. Dante incontra i lussuriosi, trascinati per sempre da una bufera. Due anime volano insieme: Francesca da Rimini e Paolo Malatesta."
+   },
+   {
+    "type": "text",
+    "text": "Francesca era sposata con il fratello di Paolo, Gianciotto. Il marito li sorprese e li uccise entrambi, intorno al 1285."
+   },
+   {
+    "type": "text",
+    "text": "Francesca spiega la loro storia in tre terzine. Ognuna comincia con «Amor»."
+   },
+   {
+    "type": "quote",
+    "quote": "«Amor, ch'a nullo amato amar perdona, / mi prese del costui piacer sì forte, / che, come vedi, ancor non m'abbandona.»",
+    "text": "L'amore non «perdona» a chi è amato di non amare a sua volta: ==è una legge, quasi una scusa==."
+   },
+   {
+    "type": "text",
+    "text": "È un'**anafora** famosissima: «Amor… Amor… Amor…». Ma la terza terzina finisce con la morte: «Amor condusse noi ad una morte»."
+   },
+   {
+    "type": "text",
+    "text": "Alla fine del racconto Dante sviene per la pietà, «come corpo morto cade»."
+   }
+  ]
+ },
+ {
+  "id": "quote-dante-serva",
+  "kind": "quote",
+  "title": "Ahi serva Italia",
+  "hand": "Dante Alighieri, inizio Trecento",
+  "hook": "Due poeti di Mantova si abbracciano solo perché sono della stessa città. **Dante, davanti a quella scena, esplode contro l'Italia del suo tempo.**",
+  "cover": "lesson_p_dante",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_dante",
+    "alt": "Ritratto di Dante Alighieri",
+    "caption": "Dante Alighieri · After Sandro Botticelli · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · INIZIO TRECENTO",
+    "title": "Ahi serva Italia"
+   },
+   {
+    "type": "text",
+    "text": "Canto VI del *Purgatorio*. Virgilio, nato a Mantova, incontra l'anima del trovatore Sordello, anche lui mantovano. Appena sentono il nome della città, si abbracciano."
+   },
+   {
+    "type": "text",
+    "text": "Dante interrompe il racconto. Quel gesto d'affetto tra concittadini gli fa pensare alle città italiane, dove invece ci si scanna tra vicini."
+   },
+   {
+    "type": "quote",
+    "quote": "«Ahi serva Italia, di dolore ostello, / nave sanza nocchiere in gran tempesta, / non donna di province, ma bordello!»",
+    "text": "Tre immagini in tre versi: una serva, un albergo del dolore, una nave senza pilota. L'ultima parola è uno schiaffo."
+   },
+   {
+    "type": "text",
+    "text": "La **apostrofe**, rivolgersi direttamente a qualcuno di assente, continua per decine di versi: contro l'imperatore che non governa, contro Firenze, la città natale che lo ha esiliato."
+   },
+   {
+    "type": "text",
+    "text": "==È una delle prime volte che un poeta parla dell'Italia come di un tutto.=="
+   }
+  ]
+ },
+ {
+  "id": "quote-petrarca-pace",
+  "kind": "quote",
+  "title": "Pace non trovo",
+  "hand": "Francesco Petrarca, metà Trecento",
+  "hook": "Un sonetto fatto interamente di contraddizioni. **Così, da settecento anni, si descrive l'innamoramento.**",
+  "cover": "lesson_helene",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_helene",
+    "alt": "Disegno: Paride ed Elena",
+    "caption": "Jacques-Louis David, *Paride ed Elena*, disegno, 1782-1786 circa · Metropolitan Museum of Art. Una coppia di innamorati, per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · METÀ TRECENTO",
+    "title": "Pace non trovo"
+   },
+   {
+    "type": "text",
+    "text": "Francesco Petrarca vede Laura per la prima volta il 6 aprile 1327, nella chiesa di Santa Chiara ad Avignone. Le dedicherà centinaia di poesie, il *Canzoniere*."
+   },
+   {
+    "type": "text",
+    "text": "Nel sonetto 134, ogni verso mette insieme due cose opposte."
+   },
+   {
+    "type": "quote",
+    "quote": "«Pace non trovo, et non ò da far guerra; / e temo, et spero; et ardo, et son un ghiaccio.»",
+    "text": "Temere e sperare, ardere ed essere di ghiaccio: è l'**ossimoro**, l'unione dei contrari, portata a sistema."
+   },
+   {
+    "type": "text",
+    "text": "Il poeta vola sopra il cielo e giace a terra, non stringe nulla e abbraccia il mondo intero. ==L'amore è uno stato di contraddizione permanente.=="
+   },
+   {
+    "type": "text",
+    "text": "L'ultimo verso dà la causa: «in questo stato son, donna, per voi»."
+   },
+   {
+    "type": "text",
+    "text": "Per tre secoli, poeti di tutta Europa hanno imitato questo modello: lo si chiama petrarchismo."
+   }
+  ]
+ },
+ {
+  "id": "quote-machiavelli-temuto",
+  "kind": "quote",
+  "title": "Essere temuto che amato",
+  "hand": "Niccolò Machiavelli, 1513",
+  "hook": "Un consigliere disoccupato scrive un manuale per principi. **Una sua risposta ha fatto di «machiavellico» un insulto.**",
+  "cover": "lesson_p_machiavelli",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_machiavelli",
+    "alt": "Ritratto di Niccolò Machiavelli",
+    "caption": "Niccolò Machiavelli · Santi di Tito · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1513",
+    "title": "Essere temuto che amato"
+   },
+   {
+    "type": "text",
+    "text": "1513. Niccolò Machiavelli, ex segretario della Repubblica fiorentina, è stato licenziato, imprigionato e torturato al ritorno dei Medici. Si ritira in campagna e scrive *Il Principe*."
+   },
+   {
+    "type": "text",
+    "text": "Nel capitolo XVII pone una domanda antica: è meglio, per un principe, essere amato o essere temuto?"
+   },
+   {
+    "type": "quote",
+    "quote": "«È molto più sicuro essere temuto che amato, quando si abbia a mancare dell'uno de' dua.»",
+    "text": "La risposta è condizionale: ==l'ideale sarebbe essere entrambi==. Ma se bisogna scegliere…"
+   },
+   {
+    "type": "text",
+    "text": "La ragione è pessimista: gli uomini, scrive, sono ingrati e volubili. L'amore si rompe quando conviene, la paura di una punizione no."
+   },
+   {
+    "type": "text",
+    "text": "Ma Machiavelli aggiunge subito un limite: il principe deve farsi temere senza farsi odiare, e non toccare i beni e le donne dei sudditi."
+   },
+   {
+    "type": "text",
+    "text": "Il libro, pubblicato nel 1532 dopo la morte dell'autore, fu messo all'Indice dalla Chiesa nel 1559."
+   }
+  ]
+ },
+ {
+  "id": "quote-galileo-libro",
+  "kind": "quote",
+  "title": "Il gran libro dell'universo",
+  "hand": "Galileo Galilei, 1623",
+  "hook": "Un astronomo polemizza con un gesuita. **Nel mezzo della polemica, scrive la frase fondatrice della scienza moderna.**",
+  "cover": "lesson_p_galileo",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_galileo",
+    "alt": "Ritratto di Galileo Galilei",
+    "caption": "Galileo Galilei · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1623",
+    "title": "Il gran libro dell'universo"
+   },
+   {
+    "type": "text",
+    "text": "Nel 1618 compaiono in cielo tre comete. Un gesuita del Collegio Romano, Orazio Grassi, ne propone una teoria. Galileo gli risponde nel 1623 con *Il Saggiatore*."
+   },
+   {
+    "type": "text",
+    "text": "Il saggiatore è la bilancina di precisione degli orafi: il titolo annuncia un metodo esatto contro le approssimazioni."
+   },
+   {
+    "type": "quote",
+    "quote": "«La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l'universo), ma non si può intendere se prima non s'impara a intender la lingua, e conoscer i caratteri, ne' quali è scritto. Egli è scritto in lingua matematica.»",
+    "text": "La **metafora** del libro era antica, ma Galileo ne cambia l'alfabeto: ==non più le parole dei filosofi, ma triangoli e cerchi==."
+   },
+   {
+    "type": "text",
+    "text": "Senza quei caratteri, continua, ci si aggira vanamente per un oscuro laberinto."
+   },
+   {
+    "type": "text",
+    "text": "Dieci anni dopo, nel 1633, Galileo fu condannato dall'Inquisizione per aver sostenuto il moto della Terra."
+   }
+  ]
+ },
+ {
+  "id": "quote-ariosto-donne",
+  "kind": "quote",
+  "title": "Le donne, i cavallier, l'arme, gli amori",
+  "hand": "Ludovico Ariosto, 1516",
+  "hook": "Il primo verso di un poema cavalleresco annuncia tutto il programma. **Prima di tutto vengono le donne.**",
+  "cover": "lesson_pretendants",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_pretendants",
+    "alt": "Disegno a contorno: Ulisse che colpisce i pretendenti",
+    "caption": "John Flaxman, *Ulisse uccide i pretendenti*, disegno per l'*Odissea* · per evocare la poesia epica"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1516",
+    "title": "Le donne, i cavallier, l'arme, gli amori"
+   },
+   {
+    "type": "text",
+    "text": "Ludovico Ariosto lavora alla corte degli Este, a Ferrara. Nel 1516 pubblica la prima edizione dell'*Orlando furioso*, continuazione di un poema di Boiardo."
+   },
+   {
+    "type": "text",
+    "text": "I poemi epici antichi cominciavano annunciando il loro argomento: Virgilio canta «le armi e l'uomo». Ariosto riprende la formula e la moltiplica."
+   },
+   {
+    "type": "quote",
+    "quote": "«Le donne, i cavallier, l'arme, gli amori, / le cortesie, l'audaci imprese io canto.»",
+    "text": "Sei argomenti in due versi, alternati tra guerra e amore. ==Le donne vengono per prime.=="
+   },
+   {
+    "type": "text",
+    "text": "Il poema intreccia decine di storie: Orlando impazzisce per amore di Angelica, Astolfo vola sulla luna a recuperare il senno perduto dell'amico, in un'ampolla."
+   },
+   {
+    "type": "text",
+    "text": "L'ironia è costante: Ariosto ama i suoi cavalieri, ma sorride delle loro follie."
+   }
+  ]
+ },
+ {
+  "id": "quote-alfieri-volli",
+  "kind": "quote",
+  "title": "Volli, sempre volli, fortissimamente volli",
+  "hand": "Vittorio Alfieri, 1783",
+  "hook": "Un nobile piemontese decide da adulto di diventare poeta tragico. **Per riuscirci, si fa legare alla sedia.**",
+  "cover": "lesson_togatus",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_togatus",
+    "alt": "Statua di un uomo in toga",
+    "caption": "Statua di un uomo in toga, I secolo · Metropolitan Museum of Art. Per evocare le tragedie classiche di Alfieri"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1783",
+    "title": "Volli, sempre volli, fortissimamente volli"
+   },
+   {
+    "type": "text",
+    "text": "Vittorio Alfieri nasce ad Asti nel 1749 in una famiglia ricchissima. Viaggia, ama, si annoia. A ventisei anni decide di diventare un grande autore tragico."
+   },
+   {
+    "type": "text",
+    "text": "Ha un problema: parla francese e piemontese, e il suo italiano letterario è incerto. Si mette a studiare i classici con accanimento."
+   },
+   {
+    "type": "text",
+    "text": "Racconta di essersi fatto legare alla sedia dal servitore per non uscire e continuare a lavorare. L'episodio, nella sua autobiografia, è forse ingigantito."
+   },
+   {
+    "type": "quote",
+    "quote": "«Volli, e volli sempre, e fortissimamente volli.»",
+    "text": "Tre volte lo stesso verbo, con un crescendo: è la **climax**. ==La volontà diventa un'arte.=="
+   },
+   {
+    "type": "text",
+    "text": "La frase compare in una lettera del 1783 a Ranieri de' Calzabigi, in cui difende il suo modo di scrivere tragedie."
+   },
+   {
+    "type": "text",
+    "text": "Scrisse una ventina di tragedie. A scuola, la frase si cita ancora come motto della forza di volontà."
+   }
+  ]
+ },
+ {
+  "id": "quote-beccaria-pena",
+  "kind": "quote",
+  "title": "Un assurdo",
+  "hand": "Cesare Beccaria, 1764",
+  "hook": "Un giovane milanese di ventisei anni pubblica un libretto anonimo. **Pochi decenni dopo, alcuni Stati cominciano ad abolire la pena di morte.**",
+  "cover": "lesson_chilon",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_chilon",
+    "alt": "Incisione: ritratto di un saggio antico",
+    "caption": "Jan Muller, *Chilone di Sparta*, 1596 · Art Institute of Chicago. Un legislatore antico, per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1764",
+    "title": "Un assurdo"
+   },
+   {
+    "type": "text",
+    "text": "Milano, anni 1760. Un gruppo di giovani illuministi, intorno ai fratelli Verri, discute di economia e di giustizia. Cesare Beccaria è il più timido."
+   },
+   {
+    "type": "text",
+    "text": "Nel 1764 pubblica, senza nome d'autore, *Dei delitti e delle pene*. Contesta la tortura, i processi segreti, le pene crudeli."
+   },
+   {
+    "type": "quote",
+    "quote": "«Parmi un assurdo che le leggi, che sono l'espressione della pubblica volontà, che detestano e puniscono l'omicidio, ne commettono uno esse medesime.»",
+    "text": "L'argomento è logico prima che morale: ==lo Stato non può fare ciò che vieta==."
+   },
+   {
+    "type": "text",
+    "text": "Beccaria sostiene anche che non conta la durezza della pena, ma la certezza di essere puniti."
+   },
+   {
+    "type": "text",
+    "text": "Il libro è tradotto in francese, letto da Voltaire e da Caterina II di Russia. Nel 1786 il Granducato di Toscana è tra i primi Stati al mondo ad abolire la pena di morte."
+   }
+  ]
+ },
+ {
+  "id": "quote-foscolo-sepolcri",
+  "kind": "quote",
+  "title": "L'urne de' forti",
+  "hand": "Ugo Foscolo, 1807",
+  "hook": "Un decreto napoleonico vieta le tombe in città. **Un poeta risponde con un poema sul valore dei sepolcri.**",
+  "cover": "lesson_epitaphe",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_epitaphe",
+    "alt": "Lapide di marmo con iscrizione in capitali latine",
+    "caption": "Lapide funeraria romana, marmo, I-II secolo · Metropolitan Museum of Art"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1807",
+    "title": "L'urne de' forti"
+   },
+   {
+    "type": "text",
+    "text": "1804: l'editto di Saint-Cloud impone che i cimiteri siano fuori dalle città e che le tombe siano uniformi. Nel 1806 viene esteso al Regno d'Italia."
+   },
+   {
+    "type": "text",
+    "text": "Ugo Foscolo risponde con un carme in endecasillabi sciolti, *Dei Sepolcri*, pubblicato nel 1807."
+   },
+   {
+    "type": "text",
+    "text": "Ammette che ai morti la tomba non serve. Ma serve ai vivi: ==il ricordo dei grandi spinge a imitarli==."
+   },
+   {
+    "type": "quote",
+    "quote": "«A egregie cose il forte animo accendono / l'urne de' forti.»",
+    "text": "L'ordine delle parole è latino: il soggetto, «l'urne de' forti», arriva solo alla fine. È l'**iperbato**."
+   },
+   {
+    "type": "text",
+    "text": "Foscolo pensa alla chiesa di Santa Croce a Firenze, dove sono sepolti Machiavelli, Michelangelo, Galileo. Anche lui vi è sepolto dal 1871."
+   }
+  ]
+ },
+ {
+  "id": "quote-leopardi-silvia",
+  "kind": "quote",
+  "title": "Silvia, rimembri ancora",
+  "hand": "Giacomo Leopardi, 1828",
+  "hook": "Il poeta ricorda una ragazza morta giovane. **Lei e la sua giovinezza sono svanite insieme.**",
+  "cover": "lesson_p_leopardi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_leopardi",
+    "alt": "Ritratto di Giacomo Leopardi",
+    "caption": "Giacomo Leopardi · it:User:Twice25. · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1828",
+    "title": "Silvia, rimembri ancora"
+   },
+   {
+    "type": "text",
+    "text": "Pisa, aprile 1828. Giacomo Leopardi, lontano da Recanati, scrive in pochi giorni *A Silvia*."
+   },
+   {
+    "type": "text",
+    "text": "Silvia è probabilmente Teresa Fattorini, figlia del cocchiere di casa Leopardi, morta di tisi nel 1818. Il poeta la sentiva cantare mentre tesseva."
+   },
+   {
+    "type": "quote",
+    "quote": "«Silvia, rimembri ancora / quel tempo della tua vita mortale, / quando beltà splendea / negli occhi tuoi ridenti e fuggitivi.»",
+    "text": "Gli occhi sono «ridenti e fuggitivi»: ==allegri e già destinati a sparire==."
+   },
+   {
+    "type": "text",
+    "text": "Il poeta parla a una morta. Il verbo «rimembrare», più antico di «ricordare», dà al canto un tono lontano."
+   },
+   {
+    "type": "text",
+    "text": "Alla fine, Silvia e la speranza si confondono: anche la speranza del poeta è morta giovane."
+   },
+   {
+    "type": "text",
+    "text": "È uno dei testi più studiati nelle scuole italiane."
+   }
+  ]
+ },
+ {
+  "id": "quote-manzoni-sventurata",
+  "kind": "quote",
+  "title": "La sventurata rispose",
+  "hand": "Alessandro Manzoni, 1827",
+  "hook": "Tre parole per raccontare una seduzione. **È forse la frase più celebre del romanzo italiano.**",
+  "cover": "lesson_p_manzoni",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_manzoni",
+    "alt": "Ritratto di Alessandro Manzoni",
+    "caption": "Alessandro Manzoni · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1827",
+    "title": "La sventurata rispose"
+   },
+   {
+    "type": "text",
+    "text": "*I promessi sposi*, capitolo X. Manzoni racconta la storia di Gertrude, la monaca di Monza, costretta dal padre a prendere il velo."
+   },
+   {
+    "type": "text",
+    "text": "Nel convento, un giovane scellerato, Egidio, la vede da una finestra e osa rivolgerle la parola."
+   },
+   {
+    "type": "quote",
+    "quote": "«La sventurata rispose.»",
+    "text": "Il narratore non descrive nulla. ==Tutto il dramma sta nel verbo.=="
+   },
+   {
+    "type": "text",
+    "text": "L'aggettivo «sventurata» contiene già il giudizio e la pietà: Gertrude sbaglia, ma è anche una vittima."
+   },
+   {
+    "type": "text",
+    "text": "Il racconto prosegue in fretta, quasi a voler distogliere lo sguardo: seguiranno un delitto e il silenzio."
+   },
+   {
+    "type": "text",
+    "text": "È un esempio celebre di **reticenza**: dire meno per far capire di più."
+   }
+  ]
+ },
+ {
+  "id": "quote-pascoli-aquilone",
+  "kind": "quote",
+  "title": "Qualcosa di nuovo, anzi d'antico",
+  "hand": "Giovanni Pascoli, 1897",
+  "hook": "Un poeta sente nell'aria un'aria di primavera. **E capisce che il nuovo è un ritorno.**",
+  "cover": "lesson_figues",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_figues",
+    "alt": "Dipinto: un piatto di fichi su foglie gialle",
+    "caption": "Giovanna Garzoni, *Piatto di fichi*, 1651-1662 circa · Wikimedia Commons. Una natura morta italiana, per evocare la poesia delle piccole cose"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · FINE OTTOCENTO",
+    "title": "Qualcosa di nuovo, anzi d'antico"
+   },
+   {
+    "type": "text",
+    "text": "Giovanni Pascoli è il poeta delle piccole cose: uccelli, alberi, attrezzi di campagna. Insegna latino e letteratura, ma la sua infanzia è segnata dall'omicidio del padre."
+   },
+   {
+    "type": "text",
+    "text": "Nei *Primi poemetti*, usciti alla fine dell'Ottocento, c'è *L'aquilone*. Il poeta, adulto, ritrova una sensazione dell'infanzia."
+   },
+   {
+    "type": "quote",
+    "quote": "«C'è qualcosa di nuovo oggi nel sole, / anzi d'antico.»",
+    "text": "Il poeta si corregge a metà frase: «nuovo», anzi «antico». ==È la memoria che fa sembrare nuova una cosa già vissuta.=="
+   },
+   {
+    "type": "text",
+    "text": "Il ricordo è quello dei giorni di scuola a Urbino, quando i ragazzi facevano volare gli aquiloni."
+   },
+   {
+    "type": "text",
+    "text": "Il poemetto finisce con la morte di un compagno di scuola, morto bambino."
+   }
+  ]
+ },
+ {
+  "id": "quote-dannunzio-pioggia",
+  "kind": "quote",
+  "title": "Piove su le tamerici",
+  "hand": "Gabriele D'Annunzio, 1903",
+  "hook": "Un temporale in una pineta toscana. **Il poeta lo trasforma in una sinfonia di suoni.**",
+  "cover": "lesson_coupedouris",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_coupedouris",
+    "alt": "Coppa greca: satiri e menadi",
+    "caption": "Douris, coppa: satiri e menadi, il seguito di Dioniso, 480 a.C. circa · Cleveland Museum of Art. Un mondo mitico e sensuale, per evocare il panismo"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1903",
+    "title": "Piove su le tamerici"
+   },
+   {
+    "type": "text",
+    "text": "Estate in Versilia. D'Annunzio passeggia nella pineta con una donna che chiama Ermione. Comincia a piovere."
+   },
+   {
+    "type": "text",
+    "text": "*La pioggia nel pineto*, nella raccolta *Alcyone*, è una poesia da ascoltare prima che da capire."
+   },
+   {
+    "type": "quote",
+    "quote": "«Piove su le tamerici / salmastre ed arse, / piove su i pini / scagliosi ed irti.»",
+    "text": "Il verbo «piove» si ripete come le gocce: è l'**anafora**, che diventa musica."
+   },
+   {
+    "type": "text",
+    "text": "Ogni pianta suona in modo diverso sotto la pioggia, come uno strumento. Le rane, le cicale rispondono."
+   },
+   {
+    "type": "text",
+    "text": "A poco a poco i due umani si confondono con la natura: ==è il «panismo», la fusione dell'uomo con il tutto==."
+   },
+   {
+    "type": "text",
+    "text": "Eugenio Montale scherzerà su questa poesia; generazioni di studenti l'hanno imparata a memoria."
+   }
+  ]
+ },
+ {
+  "id": "quote-pirandello-cosi",
+  "kind": "quote",
+  "title": "Così è (se vi pare)",
+  "hand": "Luigi Pirandello, 1917",
+  "hook": "Un'intera città vuole sapere chi è davvero una donna. **La risposta della commedia è che non si saprà mai.**",
+  "cover": "lesson_acteurcomique",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_acteurcomique",
+    "alt": "Statuetta di bronzo di un attore comico con la maschera",
+    "caption": "Statuetta di attore comico, bronzo romano, I-II secolo · Metropolitan Museum of Art. La maschera, per evocare il teatro di Pirandello"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1917",
+    "title": "Così è (se vi pare)"
+   },
+   {
+    "type": "text",
+    "text": "In una cittadina di provincia arriva il signor Ponza, con la moglie e la suocera, la signora Frola. Ponza tiene la moglie chiusa in casa e impedisce alla suocera di vederla."
+   },
+   {
+    "type": "text",
+    "text": "Lui dice che la suocera è pazza: la figlia è morta, e lui si è risposato. Lei dice che il pazzo è lui: la figlia è viva, è sua moglie."
+   },
+   {
+    "type": "text",
+    "text": "La città intera indaga, ma i documenti sono andati distrutti in un terremoto."
+   },
+   {
+    "type": "text",
+    "text": "Alla fine compare la signora Ponza, velata. Per lui è la seconda moglie, per la madre è la figlia. Lei risponde:"
+   },
+   {
+    "type": "quote",
+    "quote": "«Io sono colei che mi si crede.»",
+    "text": "==Non c'è una verità oggettiva, ma tante verità quanti sono gli sguardi.=="
+   },
+   {
+    "type": "text",
+    "text": "Il titolo stesso è un'**ironia**: «così è» afferma, «se vi pare» ritira l'affermazione. Pirandello ricevette il premio Nobel nel 1934."
+   }
+  ]
+ },
+ {
+  "id": "quote-svevo-originale",
+  "kind": "quote",
+  "title": "La vita è originale",
+  "hand": "Italo Svevo, 1923",
+  "hook": "Un uomo racconta la sua vita al suo psicanalista, e non riesce a smettere di fumare. **Ne esce uno dei romanzi più ironici del Novecento.**",
+  "cover": "lesson_melencolia",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_melencolia",
+    "alt": "Incisione: una figura alata seduta, il mento nella mano",
+    "caption": "Albrecht Dürer, *Melencolia I*, 1514 · Cleveland Museum of Art. Per illustrare l'inquietudine di Zeno"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1923",
+    "title": "La vita è originale"
+   },
+   {
+    "type": "text",
+    "text": "Trieste, 1923. Italo Svevo, commerciante di vernici e scrittore che nessuno legge, pubblica a sue spese *La coscienza di Zeno*."
+   },
+   {
+    "type": "text",
+    "text": "Zeno Cosini scrive le sue memorie su consiglio del medico: il fumo, la morte del padre, il matrimonio, gli affari."
+   },
+   {
+    "type": "text",
+    "text": "Ogni sigaretta è «l'ultima sigaretta». Zeno si analizza senza sosta e si inganna con grande abilità."
+   },
+   {
+    "type": "quote",
+    "quote": "«La vita non è né brutta né bella, ma è originale!»",
+    "text": "Zeno rifiuta i giudizi assoluti. ==La vita non si giudica, si osserva con stupore.=="
+   },
+   {
+    "type": "text",
+    "text": "Il romanzo fu riconosciuto in Francia prima che in Italia, grazie anche all'amico James Joyce, che aveva insegnato inglese a Svevo a Trieste."
+   }
+  ]
+ },
+ {
+  "id": "quote-collodi-legno",
+  "kind": "quote",
+  "title": "C'era una volta un pezzo di legno",
+  "hand": "Carlo Collodi, 1881",
+  "hook": "Una fiaba che comincia smentendo le fiabe. **Il protagonista non è un re, ma un ciocco da camino.**",
+  "cover": "lesson_eulenspiegel",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_eulenspiegel",
+    "alt": "Incisione: mendicanti e un ragazzo birbante",
+    "caption": "Luca di Leida, *I mendicanti*, detto anche *Il birbante*, 1520 · Metropolitan Museum of Art. Un monello, per evocare Pinocchio"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1881",
+    "title": "C'era una volta un pezzo di legno"
+   },
+   {
+    "type": "text",
+    "text": "Nel 1881 un giornale per ragazzi di Roma pubblica a puntate *La storia di un burattino*. L'autore è Carlo Lorenzini, che firma Collodi, dal paese di sua madre."
+   },
+   {
+    "type": "text",
+    "text": "Il libro, *Le avventure di Pinocchio*, esce nel 1883. Comincia con un dialogo con i lettori."
+   },
+   {
+    "type": "quote",
+    "quote": "«C'era una volta… — Un re! — diranno subito i miei piccoli lettori. No, ragazzi, avete sbagliato. C'era una volta un pezzo di legno.»",
+    "text": "L'autore fa parlare i lettori e li contraddice: ==l'attesa della fiaba viene delusa con un sorriso==."
+   },
+   {
+    "type": "text",
+    "text": "Il pezzo di legno parla, piange e ride ancora prima di essere scolpito. Mastro Ciliegia, spaventato, lo regala a Geppetto."
+   },
+   {
+    "type": "text",
+    "text": "*Pinocchio* è uno dei libri più tradotti al mondo."
+   }
+  ]
+ },
+ {
+  "id": "quote-pavese-morte",
+  "kind": "quote",
+  "title": "Verrà la morte e avrà i tuoi occhi",
+  "hand": "Cesare Pavese, 1950",
+  "hook": "Poesie trovate tra le carte di uno scrittore dopo la sua morte. **Il titolo è diventato uno dei versi più citati del Novecento italiano.**",
+  "cover": "lesson_redon",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_redon",
+    "alt": "Litografia: una creatura alata con grandi occhi nell'oscurità",
+    "caption": "Odilon Redon, *La Chimera guardò con spavento ogni cosa*, 1886 · Art Institute of Chicago. Per illustrare"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1950",
+    "title": "Verrà la morte e avrà i tuoi occhi"
+   },
+   {
+    "type": "text",
+    "text": "Cesare Pavese, scrittore e traduttore torinese, vince nel giugno 1950 il premio Strega con *La bella estate*."
+   },
+   {
+    "type": "text",
+    "text": "Nella primavera ha scritto alcune poesie per un'attrice americana, Constance Dowling, che lo ha lasciato."
+   },
+   {
+    "type": "text",
+    "text": "Il 27 agosto 1950 Pavese si toglie la vita in un albergo di Torino. Le poesie vengono pubblicate l'anno dopo."
+   },
+   {
+    "type": "quote",
+    "quote": "«Verrà la morte e avrà i tuoi occhi.»",
+    "text": "La morte prende il volto della donna amata: ==amore e fine diventano una sola presenza==."
+   },
+   {
+    "type": "text",
+    "text": "Il verso ritorna all'inizio della poesia come un ritornello. Il tono è calmo, quasi una constatazione."
+   },
+   {
+    "type": "text",
+    "text": "Sulla prima pagina di una copia dei suoi *Dialoghi con Leucò*, trovata nella stanza, aveva scritto: «Non fate troppi pettegolezzi»."
+   }
+  ]
+ },
+ {
+  "id": "quote-eco-rosa",
+  "kind": "quote",
+  "title": "Stat rosa pristina nomine",
+  "hand": "Umberto Eco, 1980",
+  "hook": "Un romanzo giallo ambientato in un'abbazia medievale finisce con un verso in latino. **Nessun lettore ha mai smesso di interrogarsi sul titolo.**",
+  "cover": "lesson_leaf",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_leaf",
+    "alt": "Foglio di pergamena con scrittura gotica in due colonne",
+    "caption": "Foglio di messale su pergamena, 1330-1340 circa · Cleveland Museum of Art. Un manoscritto medievale, per evocare la biblioteca dell'abbazia"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1980",
+    "title": "Stat rosa pristina nomine"
+   },
+   {
+    "type": "text",
+    "text": "1980. Umberto Eco, professore di semiotica a Bologna, pubblica il suo primo romanzo, *Il nome della rosa*. È un successo mondiale."
+   },
+   {
+    "type": "text",
+    "text": "Nel 1327, in un'abbazia dell'Italia del nord, il frate Guglielmo da Baskerville indaga su una serie di morti legate a un libro proibito."
+   },
+   {
+    "type": "text",
+    "text": "Il romanzo finisce con un verso latino, senza traduzione."
+   },
+   {
+    "type": "quote",
+    "quote": "«Stat rosa pristina nomine, nomina nuda tenemus.»",
+    "text": "«La rosa di un tempo resta nel nome, non possediamo che nudi nomi.» ==Delle cose scomparse restano solo le parole.=="
+   },
+   {
+    "type": "text",
+    "text": "Il verso deriva da un poema del XII secolo attribuito a Bernardo di Cluny, che però parlava di Roma, non di una rosa: le versioni dei manoscritti differiscono."
+   },
+   {
+    "type": "text",
+    "text": "Eco spiegò di aver scelto il titolo proprio perché la rosa ha così tanti significati da non averne più nessuno."
+   }
+  ]
+ },
+ {
+  "id": "quote-francesco-cantico",
+  "kind": "quote",
+  "title": "Laudato si', mi' Signore",
+  "hand": "Francesco d'Assisi, 1225 circa",
+  "hook": "Il primo grande testo della letteratura italiana è una preghiera. **Il sole è un fratello, la morte è una sorella.**",
+  "cover": "lesson_owlbirds",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_owlbirds",
+    "alt": "Incisione: una civetta circondata da uccelli",
+    "caption": "Martin Schongauer, *Ornamento con la civetta assalita dagli uccelli*, 1474 circa · Art Institute of Chicago. Gli uccelli, a cui la leggenda dice che Francesco predicava"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · 1225 CIRCA",
+    "title": "Laudato si', mi' Signore"
+   },
+   {
+    "type": "text",
+    "text": "Francesco d'Assisi, figlio di un ricco mercante, ha rinunciato a tutto per vivere in povertà. Verso la fine della vita è malato e quasi cieco."
+   },
+   {
+    "type": "text",
+    "text": "Secondo la tradizione, compone in volgare umbro il *Cantico delle creature*, o *Cantico di frate Sole*, intorno al 1225."
+   },
+   {
+    "type": "quote",
+    "quote": "«Laudato sie, mi' Signore, cum tucte le tue creature, / spetialmente messor lo frate Sole.»",
+    "text": "Il sole è «messere», un signore, ma anche «frate», un fratello: ==tutta la creazione è una famiglia==."
+   },
+   {
+    "type": "text",
+    "text": "Seguono sora Luna e le stelle, frate Vento, sora Acqua, frate Focu, sora nostra matre Terra."
+   },
+   {
+    "type": "text",
+    "text": "Le ultime strofe lodano anche «sora nostra Morte corporale», da cui nessun vivente può fuggire."
+   },
+   {
+    "type": "text",
+    "text": "Nel 2015 papa Francesco ha intitolato «Laudato si'» la sua enciclica sull'ambiente."
+   }
+  ]
+ },
+ {
+  "id": "quote-michelangelo-angelo",
+  "kind": "quote",
+  "title": "L'angelo nel marmo",
+  "hand": "Attribuita a Michelangelo",
+  "hook": "La frase si legge su poster e in libri di crescita personale. **Michelangelo non l'ha mai scritta, ma ha scritto qualcosa di simile.**",
+  "cover": "lesson_sibylle",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_sibylle",
+    "alt": "Affresco: una vecchia donna muscolosa china su un grande libro",
+    "caption": "Michelangelo, *Sibilla Cumana*, Cappella Sistina, 1510 circa · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "CITAZIONE CELEBRE · APOCRIFA",
+    "title": "L'angelo nel marmo"
+   },
+   {
+    "type": "text",
+    "text": "«Ho visto l'angelo nel marmo e ho scolpito fino a liberarlo.» La frase circola ovunque con il nome di Michelangelo Buonarroti."
+   },
+   {
+    "type": "text",
+    "text": "==Non si trova in nessuna delle sue lettere né delle sue poesie.== È una versione moderna, abbellita."
+   },
+   {
+    "type": "text",
+    "text": "Ma l'idea è davvero sua. In un sonetto scrive che l'artista migliore non ha alcun concetto che un blocco di marmo non contenga già in sé."
+   },
+   {
+    "type": "quote",
+    "quote": "«Non ha l'ottimo artista alcun concetto / c'un marmo solo in sé non circonscriva.»",
+    "text": "Per Michelangelo scolpire è togliere: ==la figura è già dentro la pietra==."
+   },
+   {
+    "type": "text",
+    "text": "È una teoria neoplatonica: la forma esiste prima della materia, l'artista la scopre."
+   },
+   {
+    "type": "text",
+    "text": "Molti dei suoi *Prigioni*, figure che sembrano uscire dal blocco grezzo, sono rimasti incompiuti. Sembrano illustrare proprio quel sonetto."
+   }
+  ]
  }
 ]

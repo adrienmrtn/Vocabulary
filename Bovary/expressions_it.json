@@ -2218,5 +2218,1152 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "it-bastian-contrario",
+  "expression": "Fare il bastian contrario",
+  "meaning": "Contraddire sempre gli altri, per principio.",
+  "level": 1,
+  "theme": "court",
+  "era": "Settecento (tradizione)",
+  "hook": "Chi era Bastian Contrario?",
+  "story": [
+   {
+    "title": "Un nome piemontese",
+    "text": "L'espressione viene dal Piemonte: «bastian cuntrari». In torinese si dice di chi sostiene sempre l'opinione opposta."
+   },
+   {
+    "title": "Un brigante?",
+    "text": "Una tradizione racconta di un certo Sebastiano Contrario, brigante del Settecento nelle campagne torinesi. Non ci sono prove sicure che sia esistito."
+   },
+   {
+    "title": "Un tipo umano",
+    "text": "Qualunque sia l'origine, il nome è diventato un tipo: chi contraddice per il gusto di farlo."
+   }
+  ],
+  "today": "Si usa per chi va sempre controcorrente, anche senza motivo.",
+  "examples": [
+   "Non fare il bastian contrario: per una volta siamo tutti d'accordo.",
+   "Mio zio fa sempre il bastian contrario a tavola."
+  ],
+  "quiz": {
+   "question": "Da quale regione viene l'espressione?",
+   "choices": [
+    "Sicilia",
+    "Piemonte",
+    "Veneto"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-puzza-sotto-il-naso",
+  "expression": "Avere la puzza sotto il naso",
+  "meaning": "Essere altezzoso, guardare gli altri dall'alto in basso.",
+  "level": 1,
+  "theme": "court",
+  "era": "Ottocento",
+  "hook": "Perché il naso dell'altezzoso è sempre storto?",
+  "story": [
+   {
+    "title": "Il gesto",
+    "text": "Chi sente un cattivo odore arriccia il naso e alza il viso. È lo stesso gesto di chi disprezza qualcuno."
+   },
+   {
+    "title": "Il disprezzo",
+    "text": "Avere la puzza sotto il naso è comportarsi come se tutto, intorno, puzzasse: le persone, i luoghi, le abitudini degli altri."
+   },
+   {
+    "title": "Un'immagine",
+    "text": "L'espressione non ha una storia precisa: viene semplicemente dall'osservazione del corpo."
+   }
+  ],
+  "today": "Si usa per chi si crede superiore.",
+  "examples": [
+   "Da quando lavora in banca ha la puzza sotto il naso.",
+   "Non ha la puzza sotto il naso: parla con tutti."
+  ],
+  "quiz": {
+   "question": "Da cosa nasce l'immagine?",
+   "choices": [
+    "Da un profumo di corte",
+    "Dal gesto di chi sente un cattivo odore",
+    "Da una malattia"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-da-cicerone",
+  "expression": "Fare da cicerone",
+  "meaning": "Fare da guida a qualcuno, spiegandogli i luoghi.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Settecento",
+  "hook": "Perché le guide di Roma portavano il nome di Cicerone?",
+  "story": [
+   {
+    "title": "Il Grand Tour",
+    "text": "Nel Settecento giovani aristocratici di tutta Europa viaggiavano in Italia per completare la loro educazione. A Roma assumevano guide per visitare le rovine."
+   },
+   {
+    "title": "Guide loquaci",
+    "text": "Quelle guide parlavano senza sosta, con enfasi e qualche invenzione. Per scherzo le si paragonò al più grande oratore romano, Marco Tullio Cicerone."
+   },
+   {
+    "title": "Una parola europea",
+    "text": "Il nome è passato anche all'inglese e al francese. Oggi chiunque accompagni un amico in città gli fa da cicerone."
+   }
+  ],
+  "today": "Si usa per chi guida e spiega un luogo ad altri.",
+  "examples": [
+   "Mi ha fatto da cicerone per tutta Napoli.",
+   "Se vieni a Bologna, ti faccio io da cicerone."
+  ],
+  "quiz": {
+   "question": "A chi si paragonavano le guide di Roma?",
+   "choices": [
+    "A Cesare",
+    "A Cicerone",
+    "A Virgilio"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-mani-bucate",
+  "expression": "Avere le mani bucate",
+  "meaning": "Spendere troppo, non saper conservare il denaro.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Ottocento",
+  "hook": "Dove finiscono i soldi delle mani bucate?",
+  "story": [
+   {
+    "title": "L'immagine",
+    "text": "Chi ha un buco nelle mani non riesce a trattenere nulla: le monete scivolano tra le dita."
+   },
+   {
+    "title": "Lo spendaccione",
+    "text": "L'espressione descrive chi spende appena riceve, senza pensare al domani."
+   },
+   {
+    "title": "Il contrario",
+    "text": "Al contrario, chi è avaro ha «il braccino corto»: non arriva mai al portafoglio."
+   }
+  ],
+  "today": "Si usa per gli spendaccioni.",
+  "examples": [
+   "Con le mani bucate che ha, a metà mese è già al verde.",
+   "Non darle la carta di credito: ha le mani bucate."
+  ],
+  "quiz": {
+   "question": "Qual è il contrario di chi ha le mani bucate?",
+   "choices": [
+    "Chi ha il braccino corto",
+    "Chi ha il pollice verde",
+    "Chi ha la testa fra le nuvole"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-pagare-alla-romana",
+  "expression": "Pagare alla romana",
+  "meaning": "Dividere il conto in parti uguali, o pagare ognuno il suo.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Novecento",
+  "hook": "Che cosa c'entra Roma con il conto?",
+  "story": [
+   {
+    "title": "Un'origine incerta",
+    "text": "Nessuno sa con certezza da dove venga l'espressione. Alcuni la collegano alle osterie romane, dove gli amici dividevano il conto del vino."
+   },
+   {
+    "title": "Due significati",
+    "text": "In alcune regioni significa dividere il totale in parti uguali; in altre, che ognuno paga quello che ha consumato."
+   },
+   {
+    "title": "Una regola sociale",
+    "text": "In ogni caso, nessuno offre: è il contrario dell'invito."
+   }
+  ],
+  "today": "Si usa al ristorante, tra amici.",
+  "examples": [
+   "Paghiamo alla romana, così facciamo prima.",
+   "Al primo appuntamento hanno pagato alla romana."
+  ],
+  "quiz": {
+   "question": "Che cosa si sa dell'origine?",
+   "choices": [
+    "È certa",
+    "È incerta",
+    "Viene da Cicerone"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-travet",
+  "expression": "Essere un travet",
+  "meaning": "Essere un impiegato modesto, mal pagato e sottomesso.",
+  "level": 3,
+  "theme": "stage",
+  "era": "1863",
+  "hook": "Chi era il signor Travet?",
+  "story": [
+   {
+    "title": "Una commedia piemontese",
+    "text": "Nel 1863 Vittorio Bersezio mette in scena a Torino *Le miserie 'd monssù Travet*, una commedia in dialetto piemontese."
+   },
+   {
+    "title": "Il protagonista",
+    "text": "Monsù Travet è un piccolo impiegato dello Stato: onesto, puntuale, umiliato dai superiori, sempre a corto di soldi. Il nome in piemontese evoca una piccola trave."
+   },
+   {
+    "title": "Un nome comune",
+    "text": "Il successo è tale che «travet» diventa un nome comune: l'impiegato grigio che porta il peso della burocrazia."
+   }
+  ],
+  "today": "Si usa, con ironia o con simpatia, per gli impiegati di basso livello.",
+  "examples": [
+   "Ha fatto il travet per trent'anni al catasto.",
+   "Non sono un travet: voglio un lavoro che mi appassioni."
+  ],
+  "quiz": {
+   "question": "Chi ha creato il personaggio di Travet?",
+   "choices": [
+    "Carlo Goldoni",
+    "Vittorio Bersezio",
+    "Luigi Pirandello"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-come-i-carabinieri",
+  "expression": "Arrivare come i carabinieri",
+  "meaning": "Arrivare troppo tardi, a cose fatte.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1869",
+  "hook": "Perché proprio i carabinieri arrivano in ritardo?",
+  "story": [
+   {
+    "title": "Un'operetta francese",
+    "text": "Nel 1869 Jacques Offenbach mette in scena a Parigi *Les Brigands*, un'operetta comica ambientata tra briganti italiani e spagnoli."
+   },
+   {
+    "title": "Il coro",
+    "text": "Un coro di carabinieri canta con fierezza che arriva sempre troppo tardi, a causa del rumore dei suoi stivali."
+   },
+   {
+    "title": "La battuta",
+    "text": "La battuta ha attraversato le Alpi: in Italia la si ripete da allora, con affetto per la celebre Arma."
+   }
+  ],
+  "today": "Si usa per chi interviene quando tutto è già successo.",
+  "examples": [
+   "Sei arrivato come i carabinieri: abbiamo già finito di traslocare.",
+   "I soccorsi sono arrivati come i carabinieri."
+  ],
+  "quiz": {
+   "question": "Da quale opera viene la battuta?",
+   "choices": [
+    "La Traviata di Verdi",
+    "Les Brigands di Offenbach",
+    "Tosca di Puccini"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-segreto-di-pulcinella",
+  "expression": "Il segreto di Pulcinella",
+  "meaning": "Un segreto che in realtà conoscono tutti.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Seicento",
+  "hook": "Perché i segreti di Pulcinella non sono segreti?",
+  "story": [
+   {
+    "title": "La maschera napoletana",
+    "text": "Pulcinella è la maschera napoletana della commedia dell'arte: vestito bianco, mezza maschera nera, naso a becco. È furbo, pigro, chiacchierone."
+   },
+   {
+    "title": "Le spiegazioni",
+    "text": "Una spiegazione dice che Pulcinella non sa tenere la lingua a freno e racconta tutto a tutti. Un'altra che i suoi «segreti» nelle commedie erano sempre noti al pubblico."
+   },
+   {
+    "title": "Il senso",
+    "text": "In ogni caso, un segreto di Pulcinella è una cosa che si finge di nascondere ma che tutti sanno."
+   }
+  ],
+  "today": "Si usa per una notizia che ufficialmente è segreta ma è nota a tutti.",
+  "examples": [
+   "Il loro fidanzamento è il segreto di Pulcinella.",
+   "Che chiuda il negozio è il segreto di Pulcinella."
+  ],
+  "quiz": {
+   "question": "Di quale città è la maschera di Pulcinella?",
+   "choices": [
+    "Venezia",
+    "Bergamo",
+    "Napoli"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "it-dare-il-la",
+  "expression": "Dare il la",
+  "meaning": "Dare l'avvio a qualcosa, fornire lo spunto.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Ottocento",
+  "hook": "Chi dà il la a un'orchestra?",
+  "story": [
+   {
+    "title": "L'accordatura",
+    "text": "Prima di un concerto, gli strumenti dell'orchestra si accordano su una nota comune: il la."
+   },
+   {
+    "title": "L'oboe",
+    "text": "Di solito è l'oboe a suonarlo per primo, perché il suo suono è chiaro e stabile. Gli altri si regolano su di lui."
+   },
+   {
+    "title": "L'avvio",
+    "text": "Dare il la significa quindi dare il segnale di partenza, l'impulso da cui tutto comincia."
+   }
+  ],
+  "today": "Si usa per chi avvia una discussione, un progetto, una moda.",
+  "examples": [
+   "La sua domanda ha dato il la a un lungo dibattito.",
+   "Quel film ha dato il la a una nuova moda."
+  ],
+  "quiz": {
+   "question": "Quale strumento dà di solito il la?",
+   "choices": [
+    "Il violino",
+    "L'oboe",
+    "La tromba"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-calare-il-sipario",
+  "expression": "Calare il sipario",
+  "meaning": "Mettere fine a qualcosa, chiudere definitivamente.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Ottocento",
+  "hook": "Che cosa succede quando cala il sipario?",
+  "story": [
+   {
+    "title": "Il sipario",
+    "text": "Il sipario è il grande telo che separa la scena dalla sala. Nei teatri all'italiana, alla fine dello spettacolo scende dall'alto."
+   },
+   {
+    "title": "La fine",
+    "text": "Quando il sipario cala, lo spettacolo è finito: gli attori escono di scena, il pubblico applaude e se ne va."
+   },
+   {
+    "title": "Fuori dal teatro",
+    "text": "Si cala il sipario su una carriera, su un'epoca, su una vicenda: non se ne parla più."
+   }
+  ],
+  "today": "Si usa per una conclusione definitiva.",
+  "examples": [
+   "Con quella partita è calato il sipario sulla sua carriera.",
+   "Caliamo il sipario su questa brutta storia."
+  ],
+  "quiz": {
+   "question": "Da dove scende il sipario nei teatri all'italiana?",
+   "choices": [
+    "Dall'alto",
+    "Dal lato",
+    "Dal basso"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-acqua-in-bocca",
+  "expression": "Acqua in bocca!",
+  "meaning": "Non dire niente, mantenere il segreto.",
+  "level": 1,
+  "theme": "church",
+  "era": "tradizione popolare",
+  "hook": "Perché l'acqua in bocca fa tacere?",
+  "story": [
+   {
+    "title": "Una pettegola",
+    "text": "Una storia popolare racconta di una donna che non riusciva a smettere di spettegolare. Andò a confessarsi."
+   },
+   {
+    "title": "Il rimedio",
+    "text": "Il confessore le diede una boccetta d'acqua, dicendo che era miracolosa: quando le veniva voglia di parlare degli altri, doveva tenerla in bocca."
+   },
+   {
+    "title": "Il trucco",
+    "text": "Con la bocca piena d'acqua, naturalmente, non poteva parlare. Il racconto è una leggenda, ma l'espressione è rimasta."
+   }
+  ],
+  "today": "Si usa per chiedere a qualcuno di mantenere un segreto.",
+  "examples": [
+   "Le prepariamo una festa a sorpresa: acqua in bocca!",
+   "Ti dico una cosa, ma acqua in bocca."
+  ],
+  "quiz": {
+   "question": "Chi diede l'acqua alla pettegola, secondo la storia?",
+   "choices": [
+    "Il medico",
+    "Il confessore",
+    "Il sindaco"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-gran-rifiuto",
+  "expression": "Fare il gran rifiuto",
+  "meaning": "Rinunciare a una grande occasione o a un incarico importante.",
+  "level": 3,
+  "theme": "church",
+  "era": "1294",
+  "hook": "Chi è il papa che rinunciò?",
+  "story": [
+   {
+    "title": "Il papa eremita",
+    "text": "Nel 1294 un vecchio eremita, Pietro da Morrone, è eletto papa con il nome di Celestino V. Dopo pochi mesi rinuncia al pontificato."
+   },
+   {
+    "title": "Dante",
+    "text": "Nel canto III dell'*Inferno*, tra gli ignavi, Dante vede «l'ombra di colui / che fece per viltade il gran rifiuto». Molti commentatori l'hanno identificato con Celestino."
+   },
+   {
+    "title": "Il rifiuto",
+    "text": "Da allora fare il gran rifiuto è rinunciare a qualcosa di grande. Celestino V, intanto, è stato proclamato santo."
+   }
+  ],
+  "today": "Si usa per una rinuncia clamorosa.",
+  "examples": [
+   "Ha fatto il gran rifiuto: niente candidatura.",
+   "Le hanno offerto la direzione, ma ha fatto il gran rifiuto."
+  ],
+  "quiz": {
+   "question": "Con quale papa si identifica di solito il «gran rifiuto»?",
+   "choices": [
+    "Bonifacio VIII",
+    "Celestino V",
+    "Gregorio Magno"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-predicare-bene",
+  "expression": "Predicare bene e razzolare male",
+  "meaning": "Dare buoni consigli agli altri e comportarsi male.",
+  "level": 1,
+  "theme": "church",
+  "era": "Medioevo",
+  "hook": "Che cosa fanno le galline quando razzolano?",
+  "story": [
+   {
+    "title": "Il predicatore",
+    "text": "Il predicatore, dal pulpito, insegna la virtù. Ma non sempre la mette in pratica."
+   },
+   {
+    "title": "Le galline",
+    "text": "«Razzolare» è il movimento delle galline che grattano la terra con le zampe per cercare cibo. È un gesto basso, terra terra."
+   },
+   {
+    "title": "Il contrasto",
+    "text": "Il proverbio oppone le belle parole del pulpito al comportamento quotidiano, che resta terra terra."
+   }
+  ],
+  "today": "Si usa per l'ipocrisia di chi non fa quello che dice.",
+  "examples": [
+   "Ci fa la morale sul risparmio e poi compra una macchina nuova: predica bene e razzola male.",
+   "Non predicare bene e razzolare male."
+  ],
+  "quiz": {
+   "question": "Chi razzola?",
+   "choices": [
+    "Le galline",
+    "I pesci",
+    "I cavalli"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-diavolo-e-acquasanta",
+  "expression": "Essere come il diavolo e l'acquasanta",
+  "meaning": "Essere del tutto incompatibili.",
+  "level": 1,
+  "theme": "church",
+  "era": "Medioevo",
+  "hook": "Perché il diavolo fugge l'acquasanta?",
+  "story": [
+   {
+    "title": "L'acqua benedetta",
+    "text": "Nella tradizione cattolica, l'acquasanta è acqua benedetta da un sacerdote. Si usa per segnarsi entrando in chiesa e negli esorcismi."
+   },
+   {
+    "title": "La fuga del diavolo",
+    "text": "Secondo le credenze popolari, il diavolo non sopporta l'acquasanta: brucia al suo contatto e fugge."
+   },
+   {
+    "title": "Due opposti",
+    "text": "Due persone come il diavolo e l'acquasanta non possono stare insieme senza litigare."
+   }
+  ],
+  "today": "Si usa per persone o cose che non si sopportano.",
+  "examples": [
+   "Quei due sono come il diavolo e l'acquasanta.",
+   "Il calcio e mia madre: il diavolo e l'acquasanta."
+  ],
+  "quiz": {
+   "question": "Che cos'è l'acquasanta?",
+   "choices": [
+    "Acqua di mare",
+    "Acqua benedetta",
+    "Acqua minerale"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-perpetua",
+  "expression": "Essere una perpetua",
+  "meaning": "Essere una governante di un prete; per estensione, una donna di casa chiacchierona e invadente.",
+  "level": 2,
+  "theme": "church",
+  "era": "1827",
+  "hook": "Chi era la Perpetua dei Promessi sposi?",
+  "story": [
+   {
+    "title": "La serva di don Abbondio",
+    "text": "Nei *Promessi sposi* di Manzoni, Perpetua è la serva del curato don Abbondio: fedele, brontolona, incapace di tenere un segreto."
+   },
+   {
+    "title": "Un segreto tradito",
+    "text": "Proprio lei racconta a Renzo, senza volerlo, che il curato è stato minacciato dai bravi di don Rodrigo."
+   },
+   {
+    "title": "Un nome comune",
+    "text": "Il personaggio ebbe tanto successo che «perpetua» diventò un nome comune per la governante del parroco."
+   }
+  ],
+  "today": "Si usa per una governante di canonica, o scherzosamente per una donna che si occupa di tutto e di tutti.",
+  "examples": [
+   "La perpetua del parroco ci ha aperto la porta.",
+   "Non fare la perpetua: so badare a me stesso."
+  ],
+  "quiz": {
+   "question": "Di chi è serva Perpetua?",
+   "choices": [
+    "Di don Rodrigo",
+    "Di don Abbondio",
+    "Dell'Innominato"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-rimanere-di-sale",
+  "expression": "Rimanere di sale",
+  "meaning": "Restare immobili per lo stupore.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antichità",
+  "hook": "Chi è rimasta di sale, nella Bibbia?",
+  "story": [
+   {
+    "title": "Sodoma",
+    "text": "Nel libro della Genesi, Dio decide di distruggere Sodoma e Gomorra. Lot e la sua famiglia vengono avvertiti di fuggire senza voltarsi."
+   },
+   {
+    "title": "Lo sguardo",
+    "text": "La moglie di Lot si volta a guardare la città in fiamme. In quell'istante diventa una statua di sale."
+   },
+   {
+    "title": "Lo stupore",
+    "text": "Da lì, rimanere di sale significa restare paralizzati dalla sorpresa."
+   }
+  ],
+  "today": "Si usa per uno stupore che paralizza.",
+  "examples": [
+   "Quando ha visto il conto, è rimasto di sale.",
+   "Alla notizia siamo rimasti di sale."
+  ],
+  "quiz": {
+   "question": "Chi diventa una statua di sale?",
+   "choices": [
+    "La moglie di Noè",
+    "La moglie di Lot",
+    "La moglie di Abramo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-lancia-in-resta",
+  "expression": "Partire lancia in resta",
+  "meaning": "Lanciarsi con foga in un'impresa o in una polemica.",
+  "level": 2,
+  "theme": "war",
+  "era": "Medioevo",
+  "hook": "Che cos'è la resta?",
+  "story": [
+   {
+    "title": "L'armatura",
+    "text": "La resta era un sostegno di ferro fissato sul lato destro della corazza del cavaliere."
+   },
+   {
+    "title": "La carica",
+    "text": "Prima di caricare, il cavaliere appoggiava la lancia sulla resta per tenerla ferma e orizzontale. Era il momento dell'attacco."
+   },
+   {
+    "title": "La foga",
+    "text": "Oggi parte lancia in resta chi si butta con impeto, spesso senza riflettere, in una discussione o in un progetto."
+   }
+  ],
+  "today": "Si usa per chi attacca o agisce con grande impeto.",
+  "examples": [
+   "È partito lancia in resta contro il nuovo regolamento.",
+   "Non partire lancia in resta: ascolta prima le loro ragioni."
+  ],
+  "quiz": {
+   "question": "A cosa serviva la resta?",
+   "choices": [
+    "A sostenere la lancia",
+    "A proteggere il cavallo",
+    "A portare la bandiera"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-bandiera-bianca",
+  "expression": "Alzare bandiera bianca",
+  "meaning": "Arrendersi, rinunciare.",
+  "level": 1,
+  "theme": "war",
+  "era": "Antichità",
+  "hook": "Perché la resa è bianca?",
+  "story": [
+   {
+    "title": "Un segno antico",
+    "text": "Il segno di una stoffa bianca per chiedere una tregua o arrendersi è molto antico; se ne trovano tracce già nella storia romana."
+   },
+   {
+    "title": "Il colore neutro",
+    "text": "Il bianco è il colore che non appartiene a nessuno stemma: non è una bandiera di parte."
+   },
+   {
+    "title": "Il diritto di guerra",
+    "text": "Le Convenzioni dell'Aia del 1899 e del 1907 hanno riconosciuto la bandiera bianca come segno protetto per i negoziatori."
+   }
+  ],
+  "today": "Si usa per qualsiasi resa, anche nella vita quotidiana.",
+  "examples": [
+   "Dopo tre ore di compiti, ho alzato bandiera bianca.",
+   "La squadra non ha alzato bandiera bianca fino all'ultimo."
+  ],
+  "quiz": {
+   "question": "Quali trattati hanno riconosciuto la bandiera bianca?",
+   "choices": [
+    "Le Convenzioni dell'Aia",
+    "Il trattato di Versailles",
+    "La pace di Vestfalia"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-sudare-sette-camicie",
+  "expression": "Sudare sette camicie",
+  "meaning": "Fare una gran fatica.",
+  "level": 1,
+  "theme": "war",
+  "era": "tradizione popolare",
+  "hook": "Perché proprio sette camicie?",
+  "story": [
+   {
+    "title": "Il sudore",
+    "text": "Chi lavora sodo suda tanto da dover cambiare camicia. Sette camicie è una fatica enorme."
+   },
+   {
+    "title": "Il numero sette",
+    "text": "Il sette è un numero simbolico in molte tradizioni: i sette giorni della creazione, i sette peccati capitali. Indica una quantità grande e completa."
+   },
+   {
+    "title": "La fatica",
+    "text": "L'espressione si usa per qualunque impresa difficile, fisica o mentale."
+   }
+  ],
+  "today": "Si usa per un grande sforzo.",
+  "examples": [
+   "Ho sudato sette camicie per finire la tesi.",
+   "Per convincerlo abbiamo sudato sette camicie."
+  ],
+  "quiz": {
+   "question": "Che cosa indica il numero sette?",
+   "choices": [
+    "Una piccola quantità",
+    "Una quantità grande e completa",
+    "Un numero sfortunato"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-mari-e-monti",
+  "expression": "Promettere mari e monti",
+  "meaning": "Fare promesse esagerate che non si manterranno.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Antichità",
+  "hook": "Chi prometteva mari e monti nell'antica Roma?",
+  "story": [
+   {
+    "title": "Sallustio",
+    "text": "Lo storico latino Sallustio, nella *Congiura di Catilina*, racconta di un congiurato, Quinto Curio, che prometteva alla sua amante Fulvia «maria montisque», mari e monti."
+   },
+   {
+    "title": "Le promesse",
+    "text": "Curio, rovinato dai debiti, contava sulla congiura per arricchirsi. Fulvia fu una delle persone che rivelarono il complotto."
+   },
+   {
+    "title": "Il senso",
+    "text": "Da allora promettere mari e monti è promettere l'impossibile."
+   }
+  ],
+  "today": "Si usa per promesse grandiose e vuote.",
+  "examples": [
+   "In campagna elettorale promettono mari e monti.",
+   "Le aveva promesso mari e monti, poi è sparito."
+  ],
+  "quiz": {
+   "question": "In quale opera latina compare l'espressione?",
+   "choices": [
+    "Nell'Eneide",
+    "Nella Congiura di Catilina",
+    "Nelle Metamorfosi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-in-alto-mare",
+  "expression": "Essere in alto mare",
+  "meaning": "Essere ancora lontani dalla conclusione.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Ottocento",
+  "hook": "Perché l'alto mare è lontano da tutto?",
+  "story": [
+   {
+    "title": "Il largo",
+    "text": "L'alto mare è il mare aperto, lontano dalla costa, dove non si vede più terra."
+   },
+   {
+    "title": "La traversata",
+    "text": "Per una nave in alto mare, il porto è ancora lontano: il viaggio è a metà, o meno."
+   },
+   {
+    "title": "Il lavoro",
+    "text": "Un progetto in alto mare è lontano dalla fine, e forse anche dalla direzione giusta."
+   }
+  ],
+  "today": "Si usa per lavori o decisioni ancora lontani dalla conclusione.",
+  "examples": [
+   "Con il trasloco siamo ancora in alto mare.",
+   "Le trattative sono in alto mare."
+  ],
+  "quiz": {
+   "question": "Che cos'è l'alto mare?",
+   "choices": [
+    "La spiaggia",
+    "Il mare aperto, lontano dalla costa",
+    "Un porto"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-gonfie-vele",
+  "expression": "Andare a gonfie vele",
+  "meaning": "Procedere molto bene.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Ottocento",
+  "hook": "Quando le vele sono gonfie?",
+  "story": [
+   {
+    "title": "Il vento",
+    "text": "Le vele di una nave si gonfiano quando il vento soffia forte e nella direzione giusta."
+   },
+   {
+    "title": "La velocità",
+    "text": "Con le vele gonfie, la nave corre veloce, senza bisogno di remi né di manovre."
+   },
+   {
+    "title": "Il successo",
+    "text": "Per estensione, va a gonfie vele tutto ciò che procede senza ostacoli."
+   }
+  ],
+  "today": "Si usa per affari, progetti o relazioni che vanno benissimo.",
+  "examples": [
+   "Il ristorante va a gonfie vele.",
+   "Da quando si sono sposati, va tutto a gonfie vele."
+  ],
+  "quiz": {
+   "question": "Che cosa fa gonfiare le vele?",
+   "choices": [
+    "La pioggia",
+    "Il vento",
+    "Il sole"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-il-punto",
+  "expression": "Fare il punto",
+  "meaning": "Riassumere la situazione per decidere come proseguire.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Cinquecento",
+  "hook": "Che cosa fa il navigatore quando fa il punto?",
+  "story": [
+   {
+    "title": "La posizione",
+    "text": "In mare aperto, senza riferimenti, il navigatore deve sapere dove si trova la nave. Fa il punto: calcola latitudine e longitudine e le segna sulla carta nautica."
+   },
+   {
+    "title": "Gli strumenti",
+    "text": "Per secoli si usarono astrolabio, quadrante, sestante e cronometro, osservando il sole e le stelle."
+   },
+   {
+    "title": "La riunione",
+    "text": "Oggi si fa il punto in una riunione: si verifica dove si è arrivati prima di decidere la rotta."
+   }
+  ],
+  "today": "Si usa per un bilancio della situazione.",
+  "examples": [
+   "Facciamo il punto sul progetto lunedì.",
+   "Dopo un anno, è il momento di fare il punto."
+  ],
+  "quiz": {
+   "question": "Che cosa si segna sulla carta quando si fa il punto?",
+   "choices": [
+    "Il nome del capitano",
+    "La posizione della nave",
+    "La temperatura"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-in-bocca-al-lupo",
+  "expression": "In bocca al lupo!",
+  "meaning": "Augurio di buona fortuna prima di una prova.",
+  "level": 1,
+  "theme": "farm",
+  "era": "tradizione popolare",
+  "hook": "Perché si augura di finire in bocca al lupo?",
+  "story": [
+   {
+    "title": "I cacciatori",
+    "text": "Una spiegazione viene dai cacciatori: augurare apertamente buona caccia portava sfortuna, quindi si augurava il contrario."
+   },
+   {
+    "title": "La risposta",
+    "text": "Si risponde «crepi il lupo!», o più spesso «crepi!»: che muoia il pericolo."
+   },
+   {
+    "title": "Un'altra lettura",
+    "text": "Un'altra interpretazione ricorda che la lupa porta i suoi cuccioli in bocca per proteggerli. Essere in bocca al lupo sarebbe allora essere al sicuro."
+   }
+  ],
+  "today": "Si usa prima di un esame, un colloquio, una gara.",
+  "examples": [
+   "Domani hai l'esame? In bocca al lupo!",
+   "In bocca al lupo per il colloquio. — Crepi!"
+  ],
+  "quiz": {
+   "question": "Che cosa si risponde di solito?",
+   "choices": [
+    "Grazie mille",
+    "Crepi!",
+    "Anche a te"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-lucciole-per-lanterne",
+  "expression": "Prendere lucciole per lanterne",
+  "meaning": "Sbagliarsi grossolanamente, prendere una cosa per un'altra.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Cinquecento",
+  "hook": "Come si può confondere un insetto con una lanterna?",
+  "story": [
+   {
+    "title": "Le notti di campagna",
+    "text": "Nelle notti d'estate le lucciole brillano nei campi. Da lontano, nel buio, le loro luci possono sembrare lanterne portate a mano."
+   },
+   {
+    "title": "L'inganno",
+    "text": "Chi le scambia per lanterne si sbaglia di grosso: crede di vedere qualcuno arrivare, e invece c'è solo un insetto."
+   },
+   {
+    "title": "L'errore",
+    "text": "Oggi l'espressione indica qualsiasi errore grossolano di valutazione."
+   }
+  ],
+  "today": "Si usa per uno sbaglio clamoroso.",
+  "examples": [
+   "Hai preso lucciole per lanterne: quello non è suo fratello.",
+   "Il giornale ha preso lucciole per lanterne."
+  ],
+  "quiz": {
+   "question": "Quando brillano le lucciole?",
+   "choices": [
+    "D'inverno al mattino",
+    "Nelle notti d'estate",
+    "A mezzogiorno"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-fare-san-michele",
+  "expression": "Fare San Michele",
+  "meaning": "Traslocare, fare fagotto.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Ottocento",
+  "hook": "Perché il 29 settembre si traslocava?",
+  "story": [
+   {
+    "title": "I contratti agrari",
+    "text": "Nelle campagne della pianura padana, i contratti dei contadini e dei mezzadri scadevano spesso a San Michele, il 29 settembre, dopo i raccolti."
+   },
+   {
+    "title": "Il trasloco",
+    "text": "Quel giorno le famiglie che dovevano cambiare podere caricavano su un carro mobili, attrezzi e animali e partivano verso la nuova cascina."
+   },
+   {
+    "title": "Il senso",
+    "text": "Fare San Michele, in Lombardia e in Emilia, significa ancora traslocare, andarsene con tutte le proprie cose."
+   }
+  ],
+  "today": "Si usa, soprattutto nel nord, per un trasloco o una partenza.",
+  "examples": [
+   "Il mese prossimo facciamo San Michele: andiamo a Milano.",
+   "Ha fatto San Michele senza avvisare nessuno."
+  ],
+  "quiz": {
+   "question": "In che giorno cade San Michele?",
+   "choices": [
+    "29 settembre",
+    "25 dicembre",
+    "15 agosto"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-mangiare-la-foglia",
+  "expression": "Mangiare la foglia",
+  "meaning": "Capire un inganno o un'intenzione nascosta.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Ottocento",
+  "hook": "Quale foglia bisogna mangiare per capire?",
+  "story": [
+   {
+    "title": "Un'origine discussa",
+    "text": "L'origine dell'espressione non è chiara, e ci sono diverse ipotesi."
+   },
+   {
+    "title": "I bachi da seta",
+    "text": "Una spiegazione la collega ai bachi da seta, nutriti con foglie di gelso, una volta allevati in molte case contadine del nord: il baco che «mangia la foglia» è sveglio e cresce bene."
+   },
+   {
+    "title": "La capra",
+    "text": "Un'altra parla degli animali al pascolo che riconoscono subito la foglia buona. Qualunque sia l'origine, chi mangia la foglia ha capito il trucco."
+   }
+  ],
+  "today": "Si usa per chi intuisce un inganno.",
+  "examples": [
+   "Ha mangiato la foglia e non ha firmato.",
+   "Credevano di fregarlo, ma lui ha mangiato la foglia."
+  ],
+  "quiz": {
+   "question": "Che cosa si sa dell'origine?",
+   "choices": [
+    "È discussa",
+    "Viene da Dante",
+    "È inglese"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "it-parte-del-leone",
+  "expression": "Fare la parte del leone",
+  "meaning": "Prendersi la parte più grande, o la migliore.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antichità",
+  "hook": "Come divise il leone la preda?",
+  "story": [
+   {
+    "title": "La favola",
+    "text": "Il poeta latino Fedro racconta che una mucca, una capra e una pecora andarono a caccia con un leone e catturarono un cervo."
+   },
+   {
+    "title": "La spartizione",
+    "text": "Il leone divise la preda in quattro parti: la prima perché era il re, la seconda perché era il più forte, la terza perché valeva di più. E guai a chi toccava la quarta."
+   },
+   {
+    "title": "Il diritto romano",
+    "text": "I giuristi romani chiamarono «società leonina» un contratto in cui un socio prende tutti i guadagni."
+   }
+  ],
+  "today": "Si usa per chi si accaparra il meglio.",
+  "examples": [
+   "Nel progetto ha fatto la parte del leone.",
+   "Le grandi aziende fanno la parte del leone sul mercato."
+  ],
+  "quiz": {
+   "question": "Quale poeta latino racconta la favola?",
+   "choices": [
+    "Orazio",
+    "Fedro",
+    "Catullo"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-scarpetta",
+  "expression": "Fare la scarpetta",
+  "meaning": "Raccogliere il sugo rimasto nel piatto con un pezzo di pane.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Novecento",
+  "hook": "Perché il pane diventa una scarpetta?",
+  "story": [
+   {
+    "title": "Il gesto",
+    "text": "Finita la pasta, resta il sugo nel piatto. Chi fa la scarpetta lo raccoglie con un pezzetto di pane."
+   },
+   {
+    "title": "Il nome",
+    "text": "L'origine del nome è incerta: forse la forma del pezzo di pane, che scivola nel piatto come una piccola scarpa; forse la parola «scarsetta», povertà."
+   },
+   {
+    "title": "Il galateo",
+    "text": "A tavola in famiglia è un piacere; nelle cene eleganti il galateo la sconsiglia. Molti italiani la considerano comunque un complimento al cuoco."
+   }
+  ],
+  "today": "Si usa per il gesto, e per dire che un piatto era buonissimo.",
+  "examples": [
+   "Il ragù era così buono che ho fatto la scarpetta.",
+   "Al ristorante stellato non si fa la scarpetta?"
+  ],
+  "quiz": {
+   "question": "Con che cosa si fa la scarpetta?",
+   "choices": [
+    "Con il cucchiaio",
+    "Con un pezzo di pane",
+    "Con le dita"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-tutto-fa-brodo",
+  "expression": "Tutto fa brodo",
+  "meaning": "Ogni cosa, anche piccola, può essere utile.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "tradizione popolare",
+  "hook": "Che cosa si mette nel brodo?",
+  "story": [
+   {
+    "title": "La cucina povera",
+    "text": "Nelle famiglie contadine non si buttava niente. Ossa, scarti di verdura, croste di formaggio finivano nella pentola del brodo."
+   },
+   {
+    "title": "Il sapore",
+    "text": "Ogni ingrediente, anche il più umile, dava un po' di sapore."
+   },
+   {
+    "title": "La saggezza",
+    "text": "Il proverbio insegna che anche le piccole cose contano: un po' di guadagno, un piccolo aiuto, un dettaglio in più."
+   }
+  ],
+  "today": "Si usa per accettare un piccolo vantaggio.",
+  "examples": [
+   "Sono solo dieci euro, ma tutto fa brodo.",
+   "Mi aiuti a portare questa scatola? Tutto fa brodo."
+  ],
+  "quiz": {
+   "question": "Che cosa insegna il proverbio?",
+   "choices": [
+    "Che il brodo è sano",
+    "Che anche le piccole cose sono utili",
+    "Che bisogna cucinare di più"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "it-farina-del-tuo-sacco",
+  "expression": "Non è farina del tuo sacco",
+  "meaning": "Non è opera tua, non l'hai fatto da solo.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "tradizione popolare",
+  "hook": "Di chi era la farina al mulino?",
+  "story": [
+   {
+    "title": "Il mulino",
+    "text": "Una volta ogni contadino portava il suo grano al mulino in un sacco e riportava a casa la sua farina."
+   },
+   {
+    "title": "La proprietà",
+    "text": "Dire che una farina non viene dal proprio sacco è dire che appartiene a un altro."
+   },
+   {
+    "title": "A scuola",
+    "text": "Oggi lo dicono gli insegnanti a chi consegna un compito copiato o fatto dai genitori."
+   }
+  ],
+  "today": "Si usa per un lavoro che non sembra davvero personale.",
+  "examples": [
+   "Questo tema non è farina del tuo sacco.",
+   "Quel discorso era bello, ma non era farina del suo sacco."
+  ],
+  "quiz": {
+   "question": "Dove si portava il grano?",
+   "choices": [
+    "Al forno",
+    "Al mulino",
+    "Al mercato del pesce"
+   ],
+   "answer": 1
+  }
  }
 ]
