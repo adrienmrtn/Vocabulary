@@ -1,113 +1,226 @@
 import SwiftUI
 
+/// The Practice tab: the day's goal and streak, the challenge of the day, the
+/// path of levels, the words to review, the games and the themes. Everything
+/// on it adds to the daily goal.
 struct PracticeView: View {
-    private let challenges: [(mode: GameMode, image: String)] = [
-        (.sprint, "iso_sprint"),
-        (.rush, "iso_rush"),
-        (.perfection, "iso_perfection")
-    ]
-    private let categories = Array(Topic.all.prefix(4))
+    private let games: [GameMode] = [.sprint, .rush, .perfection, .shuffle]
+    @ObservedObject private var progression = Progression.shared
+    @ObservedObject private var levels = LevelStore.shared
     @State private var playing: LevelLaunch?
+    @State private var due = 0
+    @State private var challengeDone = DailyChallenge.doneToday
 
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
                     ScreenHeader(title: "Practice")
-                    // The one thing to do here, drawn as the page's hero: the next level.
-                    LevelHero { playing = LevelLaunch(level: LevelStore.shared.current) }
-                        .rise(0.04)
 
-                    SectionTitle(text: "For you")
-                        .rise(0.08)
+                    TodayCard()
+                        .rise(0.02)
+
+                    NavigationLink {
+                        GameView(mode: .daily)
+                    } label: {
+                        PracticeFeatureCard(
+                            kicker: tr("1 minute · +%@ XP", "50"),
+                            title: tr("Challenge of the day"),
+                            detail: tr(challengeDone ? "Done for today. A new one tomorrow, same time."
+                                       : "Five rare words, one try a day. Will you get all five?"),
+                            art: "obj_letter",
+                            cta: tr(challengeDone ? "Done" : "Take the challenge"),
+                            tint: .coral, ground: Color.coral.opacity(0.09), done: challengeDone)
+                    }
+                    .buttonStyle(PressStyle())
+                    .rise(0.06)
+
+                    SectionTitle(text: "Your path")
+                        .rise(0.1)
+                    LevelHero { playing = LevelLaunch(level: levels.current) }
+                        .rise(0.1)
+
+                    reviewCard
+                        .rise(0.14)
+
+                    SectionTitle(text: "Games")
+                        .rise(0.18)
+                    Grid(horizontalSpacing: 10, verticalSpacing: 10) {
+                        GridRow {
+                            gameLink(games[0])
+                            gameLink(games[1])
+                        }
+                        GridRow {
+                            gameLink(games[2])
+                            gameLink(games[3])
+                        }
+                    }
+                    .rise(0.18)
+
+                    SectionTitle(text: "By theme")
+                        .rise(0.22)
+                    ScrollView(.horizontal) {
+                        HStack(spacing: 10) {
+                            ForEach(Topic.all) { topic in
+                                let words = topic.words
+                                if GameView.canPlay(pool: words) {
+                                    TopicLink(topic: topic) {
+                                        GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
+                                    } label: {
+                                        themeCard(topic, count: words.count)
+                                    }
+                                }
+                            }
+                        }
+                        .padding(.horizontal, 20)
+                    }
+                    .scrollIndicators(.hidden)
+                    .padding(.horizontal, -20)
+                    .rise(0.22)
+
+                    RankCard()
+                        .rise(0.26)
+
                     NavigationLink {
                         HistoryScreen()
                     } label: {
                         ImageRow(title: "Your history", image: "iso_history")
                     }
                     .buttonStyle(PressStyle())
-                    .rise(0.08)
-
-                    SectionTitle(text: "Challenges")
-                        .rise(0.12)
-                    HStack(spacing: 10) {
-                        ForEach(challenges, id: \.image) { challenge in
-                            NavigationLink {
-                                GameView(mode: challenge.mode)
-                            } label: {
-                                VStack(alignment: .leading, spacing: 10) {
-                                    FitImage(name: challenge.image)
-                                        .frame(maxWidth: .infinity)
-                                        .frame(height: 76)
-                                    Text(tr(challenge.mode.title))
-                                        .font(.serif(17))
-                                        .foregroundStyle(Color.ink)
-                                        .lineLimit(1)
-                                        .minimumScaleFactor(0.7)
-                                }
-                                .padding(12)
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .card()
-                                .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-                            }
-                            .buttonStyle(PressStyle())
-                        }
-                    }
-                    .rise(0.12)
-
-                    NavigationLink {
-                        GameView(mode: .shuffle)
-                    } label: {
-                        HStack(spacing: 14) {
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(tr("Try Game shuffle"))
-                                    .font(.serif(20))
-                                    .multilineTextAlignment(.leading)
-                                    .fixedSize(horizontal: false, vertical: true)
-                                Text(tr(GameMode.shuffle.rule))
-                                    .font(.system(size: 14))
-                                    .foregroundStyle(Color.muted)
-                                    .multilineTextAlignment(.leading)
-                                    .fixedSize(horizontal: false, vertical: true)
-                            }
-                            .foregroundStyle(Color.ink)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            FitImage(name: "iso_shuffle")
-                                .frame(width: 84, height: 64)
-                        }
-                        .padding(16)
-                        .card()
-                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-                    }
-                    .buttonStyle(PressStyle())
-                    .rise(0.16)
-
-                    SectionTitle(text: "Categories")
-                        .rise(0.2)
-                    VStack(spacing: 10) {
-                        ForEach(categories) { topic in
-                            let words = topic.words
-                            // A topic with no word in this language has nothing to play.
-                            if GameView.canPlay(pool: words) {
-                                TopicLink(topic: topic) {
-                                    GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
-                                } label: {
-                                    ImageRow(title: topic.name, image: topic.art, locked: topic.isLocked)
-                                }
-                            }
-                        }
-                    }
-                    .rise(0.2)
+                    .rise(0.28)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                .padding(.bottom, 24)
+                // The floating tab bar covers the bottom of the page.
+                .padding(.bottom, 120)
             }
             .tabRoot()
-            .fullScreenCover(item: $playing) { launch in
+            .onAppear(perform: refresh)
+            .fullScreenCover(item: $playing, onDismiss: refresh) { launch in
                 LevelPlayView(level: launch.level) { playing = nil }
             }
         }
+    }
+
+    private func refresh() {
+        StreakFreeze.refresh()
+        progression.noteGoal()
+        due = ReviewStore.shared.due().count
+        challengeDone = DailyChallenge.doneToday
+    }
+
+    @ViewBuilder
+    private var reviewCard: some View {
+        if due > 0 {
+            NavigationLink {
+                GameView(mode: .review)
+            } label: {
+                PracticeFeatureCard(
+                    kicker: tr("Spaced review"),
+                    title: tr("%@ words to review", "\(due)"),
+                    detail: tr("Recall them now, just before they slip away: that's what makes them stay."),
+                    art: "obj_magnifier",
+                    cta: tr("Review now"),
+                    tint: .plum, ground: Color.plum.opacity(0.08))
+            }
+            .buttonStyle(PressStyle())
+        } else {
+            NavigationLink {
+                HistoryScreen()
+            } label: {
+                PracticeFeatureCard(
+                    kicker: tr("Spaced review"),
+                    title: tr("All caught up"),
+                    detail: tr("%@ words well anchored. Each word you read comes back here the next day.",
+                               "\(ReviewStore.shared.anchored)"),
+                    art: "obj_magnifier",
+                    cta: tr("See your words"),
+                    tint: .plum, ground: Color.plum.opacity(0.08), done: true)
+            }
+            .buttonStyle(PressStyle())
+        }
+    }
+
+    private func gameLink(_ mode: GameMode) -> some View {
+        NavigationLink {
+            GameView(mode: mode)
+        } label: {
+            GameTile(mode: mode)
+        }
+        .buttonStyle(PressStyle())
+    }
+
+    private func themeCard(_ topic: Topic, count: Int) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            FitImage(name: topic.art)
+                .frame(width: 112, height: 84)
+                .frame(maxWidth: .infinity)
+            Text(tr(topic.name))
+                .font(.figtree(16, .bold))
+                .foregroundStyle(Color.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            Text(tr("%@ words", "\(count)"))
+                .font(.figtree(12, .medium))
+                .foregroundStyle(Color.muted)
+        }
+        .padding(12)
+        .frame(width: 140)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.mist))
+        .overlay(alignment: .topTrailing) {
+            if topic.isLocked {
+                LockBadge().padding(6)
+            }
+        }
+        .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+    }
+}
+
+/// The title the member's points have earned, and the way to the next one.
+struct RankCard: View {
+    @ObservedObject private var progression = Progression.shared
+
+    var body: some View {
+        let rank = progression.rank
+        HStack(spacing: 14) {
+            Image(rank.art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 64, height: 64)
+                .padding(8)
+                .background(Circle().fill(Color.blueTint))
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 6) {
+                Text(tr("Your rank").uppercased())
+                    .font(.figtree(12, .bold))
+                    .tracking(1.2)
+                    .foregroundStyle(Color.brandBlue)
+                Text(tr(rank.name))
+                    .font(.slab(22))
+                GeometryReader { proxy in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(Color.line)
+                        Capsule().fill(Color.brandBlue)
+                            .frame(width: max(proxy.size.width * progression.rankFraction, 8))
+                    }
+                }
+                .frame(height: 8)
+                if let next = progression.nextRank {
+                    Text(tr("%@ XP to become %@", "\(next.floor - progression.totalPoints)", tr(next.name)))
+                        .font(.figtree(13, .medium))
+                        .foregroundStyle(Color.muted)
+                } else {
+                    Text(tr("The highest rank. Chapeau."))
+                        .font(.figtree(13, .medium))
+                        .foregroundStyle(Color.muted)
+                }
+            }
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.white))
+        .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).strokeBorder(Color.line, lineWidth: 1.5))
+        .accessibilityElement(children: .combine)
     }
 }
 

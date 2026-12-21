@@ -21,8 +21,11 @@ struct StatsView: View {
                     // The streak first: the habit is what the page is about.
                     VStack(alignment: .leading, spacing: 16) {
                         HStack(spacing: 16) {
-                            FitImage(name: "iso_flame")
+                            Image("obj_flame")
+                                .resizable()
+                                .scaledToFit()
                                 .frame(width: 78, height: 78)
+                                .accessibilityHidden(true)
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(tr("Your streak").uppercased())
                                     .font(.system(size: 12, weight: .bold))
@@ -33,6 +36,15 @@ struct StatsView: View {
                                     .contentTransition(.numericText())
                             }
                             Spacer(minLength: 0)
+                            VStack(spacing: 2) {
+                                Image(systemName: "snowflake")
+                                    .font(.system(size: 18, weight: .bold))
+                                    .foregroundStyle(Color.sky)
+                                Text(tr("%@ freezes", "\(StreakFreeze.available)"))
+                                    .font(.figtree(12, .semibold))
+                                    .foregroundStyle(Color.muted)
+                            }
+                            .accessibilityElement(children: .combine)
                         }
                         WeekRow(items: store.week)
                     }
@@ -113,6 +125,7 @@ struct StatsView: View {
                 .padding(.bottom, 110)
             }
             .tabRoot()
+            .onAppear { StreakFreeze.refresh() }
         }
     }
 }

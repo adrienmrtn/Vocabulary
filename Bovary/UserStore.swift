@@ -346,13 +346,16 @@ final class UserStore: ObservableObject {
         }
     }
 
+    /// Active that day, or kept in the streak by a freeze.
     func wasActive(on date: Date) -> Bool {
-        state.activityDays.contains(UserStore.dayString(date))
+        let day = UserStore.dayString(date)
+        return state.activityDays.contains(day) || StreakFreeze.isFrozen(day)
     }
 
     /// Consecutive active days, counting back from today (or from yesterday if
     /// today has not started yet).
     var streak: Int {
+        StreakFreeze.cover()
         let calendar = Calendar.current
         var day = Date()
         if !wasActive(on: day) {
@@ -463,6 +466,7 @@ final class UserStore: ObservableObject {
         state = UserState()
         ReviewStore.shared.replace(with: [:])
         LevelStore.shared.reset()
+        Progression.shared.reset()
         save()
     }
 

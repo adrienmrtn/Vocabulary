@@ -19,7 +19,13 @@ final class Rewards: ObservableObject {
         Medal(id: "streak_30", title: "Bright sun", detail: "Thirty days in a row", symbol: "sun.max.fill", color: Color(hex: 0xF5A623)),
         Medal(id: "words_100", title: "Library", detail: "A hundred words read", symbol: "books.vertical.fill", color: Color(hex: 0x4FA3D9)),
         Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", symbol: "arrow.up.forward", color: Color.brandBlue),
-        Medal(id: "night", title: "Night owl", detail: "Read a word after ten at night", symbol: "moon.stars.fill", color: Color(hex: 0x7B3F98))
+        Medal(id: "night", title: "Night owl", detail: "Read a word after ten at night", symbol: "moon.stars.fill", color: Color(hex: 0x7B3F98)),
+        Medal(id: "goal_7", title: "On target", detail: "Reach your daily goal on seven days", symbol: "target", color: Color.brandBlue),
+        Medal(id: "level_10", title: "Climber", detail: "Pass level 10", symbol: "figure.climbing", color: Color(hex: 0x2BB3A3)),
+        Medal(id: "level_30", title: "Summit", detail: "Pass level 30", symbol: "mountain.2.fill", color: Color(hex: 0x22408A)),
+        Medal(id: "daily_7", title: "Challenger", detail: "Take the challenge of the day seven times", symbol: "bolt.fill", color: Color(hex: 0xFF6800)),
+        Medal(id: "anchored_50", title: "Memory", detail: "Anchor fifty words through review", symbol: "brain.head.profile", color: Color(hex: 0x7B3F98)),
+        Medal(id: "rank_scholar", title: "Scholar", detail: "Earn 3,500 XP", symbol: "graduationcap.fill", color: Color(hex: 0xFFB000))
     ]
 
     @Published private(set) var earned: Set<String>
@@ -44,6 +50,12 @@ final class Rewards: ObservableObject {
         case "expression": return !ExpressionProgress.read.isEmpty
         case "promotion": return League.shared.promotedOnce
         case "perfect": return ExpressionProgress.quizzesRight >= 10
+        case "goal_7": return Progression.shared.goalDays.count >= 7
+        case "level_10": return LevelStore.shared.current > 10
+        case "level_30": return LevelStore.shared.current > 30
+        case "daily_7": return DailyChallenge.days >= 7
+        case "anchored_50": return ReviewStore.shared.anchored >= 50
+        case "rank_scholar": return Progression.shared.totalPoints >= 3500
         case "night":
             let hour = Calendar.current.component(.hour, from: Date())
             return (hour >= 22 || hour < 5) && !store.state.history.isEmpty
@@ -289,7 +301,7 @@ struct MedalBadge: View {
     var locked = false
 
     var body: some View {
-        FitImage(name: "iso_medal_\(medal.id)")
+        art
             .saturation(locked ? 0 : 1)
             .opacity(locked ? 0.4 : 1)
             .frame(width: size, height: size)
@@ -304,5 +316,22 @@ struct MedalBadge: View {
                 }
             }
             .accessibilityHidden(true)
+    }
+
+    /// The medal's own drawing when it has one, otherwise its symbol on a coin of its colour.
+    @ViewBuilder
+    private var art: some View {
+        if UIImage(named: "iso_medal_\(medal.id)") != nil {
+            FitImage(name: "iso_medal_\(medal.id)")
+        } else {
+            ZStack {
+                Circle().fill(medal.color.opacity(0.16))
+                Circle().strokeBorder(medal.color.opacity(0.55), lineWidth: size * 0.05)
+                Image(systemName: medal.symbol)
+                    .font(.system(size: size * 0.38, weight: .bold))
+                    .foregroundStyle(medal.color)
+            }
+            .padding(size * 0.06)
+        }
     }
 }

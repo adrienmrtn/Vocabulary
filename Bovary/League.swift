@@ -512,7 +512,9 @@ struct LeagueRules: View {
                 .font(.serif(28))
             rule("text.book.closed.fill", tr("Each word you read: 10 points"))
             rule("calendar", tr("Each day you open Bovary: 20 points"))
+            rule("gamecontroller.fill", tr("Levels, games and the challenge of the day: the XP they earn"))
             rule("arrow.up.circle.fill", tr("On Monday, the top five go up a tier and the last five go down one."))
+            rule("person.2.fill", tr("Your rivals are simulated readers, paced like real learners."))
         }
         .foregroundStyle(Color.ink)
         .padding(24)
