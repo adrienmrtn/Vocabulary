@@ -1,0 +1,3382 @@
+[
+ {
+  "lemma": "惆怅",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "chóuchàng",
+  "definition": "因失意或伤感而心情低落、若有所失。",
+  "example": "看着旧日的同学各奔东西，他心里一阵惆怅。",
+  "synonyms": [
+   "怅惘",
+   "忧伤"
+  ],
+  "origin": "古已有之的双音词，“惆”“怅”都表示失意。宋玉《九辩》有“廓落兮羁旅而无友生，惆怅兮而私自怜”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "缱绻",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "qiǎnquǎn",
+  "definition": "形容感情深厚，难舍难分。",
+  "example": "两人在月下缱绻低语，迟迟不肯分别。",
+  "synonyms": [
+   "缠绵",
+   "依恋"
+  ],
+  "origin": "语出《诗经·大雅·民劳》“以谨缱绻”，本指固结不解，后多用来形容男女情意缠绵。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "踌躇",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "chóuchú",
+  "definition": "犹豫不决，拿不定主意。",
+  "example": "他在门口踌躇了半天，终于还是敲了门。",
+  "synonyms": [
+   "犹豫",
+   "徘徊"
+  ],
+  "origin": "《楚辞》中已见此词，本义是徘徊不前，引申为心中犹豫。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "斟酌",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "zhēnzhuó",
+  "definition": "反复考虑，仔细推敲后再决定。",
+  "example": "这份合同的每个字都要再斟酌一下。",
+  "synonyms": [
+   "推敲",
+   "权衡"
+  ],
+  "origin": "本义是往杯里倒酒，倒得不多不少要掂量，后引申为考虑取舍。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "推敲",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "tuīqiāo",
+  "definition": "反复琢磨、修改文字或思考问题。",
+  "example": "好文章往往要经过多次推敲。",
+  "synonyms": [
+   "斟酌",
+   "琢磨"
+  ],
+  "origin": "相传唐代诗人贾岛骑驴吟诗，在“僧推月下门”与“僧敲月下门”之间拿不定主意，冲撞了韩愈的仪仗，韩愈建议用“敲”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "矛盾",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "máodùn",
+  "definition": "互相抵触、不能并存的情况；也指对立的双方。",
+  "example": "他的说法前后矛盾，让人难以相信。",
+  "synonyms": [
+   "冲突",
+   "抵触"
+  ],
+  "origin": "出自《韩非子》：楚人既夸自己的矛无坚不摧，又夸自己的盾无物能破，有人问“以子之矛陷子之盾，何如？”，他答不上来。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "杞人忧天",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "qǐ rén yōu tiān",
+  "definition": "比喻毫无必要的忧虑。",
+  "example": "你担心明天地球会毁灭，真是杞人忧天。",
+  "synonyms": [
+   "庸人自扰",
+   "多虑"
+  ],
+  "origin": "出自《列子·天瑞》：杞国有人担心天会塌下来，以至于寝食难安。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "lemma": "守株待兔",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "shǒu zhū dài tù",
+  "definition": "比喻死守经验、不知变通，或妄想不劳而获。",
+  "example": "机会不会自己上门，守株待兔是等不来成功的。",
+  "synonyms": [
+   "刻舟求剑",
+   "坐享其成"
+  ],
+  "origin": "出自《韩非子·五蠹》：宋国农夫见兔子撞树而死，便放下农具天天守在树旁，再也没等到兔子。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "刻舟求剑",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "kè zhōu qiú jiàn",
+  "definition": "比喻拘泥成法，不懂得情况已经变化。",
+  "example": "市场早变了，还用十年前的办法，无异于刻舟求剑。",
+  "synonyms": [
+   "守株待兔",
+   "墨守成规"
+  ],
+  "origin": "出自《吕氏春秋·察今》：楚人渡江时剑落水，他在船边刻下记号，船停后从记号处下水找剑。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "画蛇添足",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "huà shé tiān zú",
+  "definition": "比喻做多余的事，反而弄巧成拙。",
+  "example": "这句话已经很清楚了，再加解释就是画蛇添足。",
+  "synonyms": [
+   "多此一举",
+   "弄巧成拙"
+  ],
+  "origin": "出自《战国策·齐策》：几个人比赛画蛇，先画完的人又给蛇添上脚，结果酒被别人喝了，因为蛇本来没有脚。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "叶公好龙",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yè gōng hào lóng",
+  "definition": "比喻口头上说爱好某事物，实际上并不真正爱好甚至害怕。",
+  "example": "他嘴上说喜欢古典音乐，真请他去听又找借口，真是叶公好龙。",
+  "synonyms": [
+   "表里不一",
+   "言行不一"
+  ],
+  "origin": "出自西汉刘向《新序·杂事》：叶公满屋画龙，真龙下来探望，他却吓得逃跑。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "塞翁失马",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "sài wēng shī mǎ",
+  "definition": "比喻一时受损失，反而可能因此得到好处，祸福难以预料。",
+  "example": "没考上那所学校也许是塞翁失马，焉知非福。",
+  "synonyms": [
+   "因祸得福",
+   "祸福相依"
+  ],
+  "origin": "出自《淮南子·人间训》：边塞老人丢了马，后来马带着胡人的骏马回来；儿子骑马摔断腿，却因此免于从军。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "胸有成竹",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xiōng yǒu chéng zhú",
+  "definition": "比喻做事之前已有完整的计划和把握。",
+  "example": "面对考官的提问，她胸有成竹，对答如流。",
+  "synonyms": [
+   "成竹在胸",
+   "稳操胜券"
+  ],
+  "origin": "出自苏轼《文与可画筼筜谷偃竹记》：画家文同画竹，下笔之前心中已有完整的竹子形象。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "破釜沉舟",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "pò fǔ chén zhōu",
+  "definition": "比喻下定决心，不留退路，一拼到底。",
+  "example": "他辞去工作创业，抱着破釜沉舟的决心。",
+  "synonyms": [
+   "背水一战",
+   "义无反顾"
+  ],
+  "origin": "出自《史记·项羽本纪》：项羽渡河救赵，下令砸破饭锅、凿沉渡船，只带三天干粮，表示有进无退。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "卧薪尝胆",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wò xīn cháng dǎn",
+  "definition": "形容刻苦自励，发愤图强。",
+  "example": "他卧薪尝胆三年，终于在比赛中夺冠。",
+  "synonyms": [
+   "发愤图强",
+   "忍辱负重"
+  ],
+  "origin": "春秋时越王勾践被吴国打败后，相传睡在柴草上，每天尝苦胆，提醒自己不忘耻辱，最终灭吴。“卧薪”的说法定型较晚，见于宋代以后的文献。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "望梅止渴",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wàng méi zhǐ kě",
+  "definition": "比喻用空想来安慰自己。",
+  "example": "光靠画饼和望梅止渴，留不住员工。",
+  "synonyms": [
+   "画饼充饥",
+   "自欺欺人"
+  ],
+  "origin": "出自《世说新语·假谲》：曹操行军缺水，谎称前面有梅林，士兵一听流出口水，暂时忘了口渴。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "东施效颦",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "dōng shī xiào pín",
+  "definition": "比喻盲目模仿别人，效果适得其反。",
+  "example": "别人的风格适合别人，生搬硬套只会东施效颦。",
+  "synonyms": [
+   "邯郸学步",
+   "生搬硬套"
+  ],
+  "origin": "出自《庄子·天运》：西施心口痛时皱眉，邻家丑女也学她捧心皱眉，结果邻人见了都躲开。“东施”这个名字是后人附会的。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "邯郸学步",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "hán dān xué bù",
+  "definition": "比喻模仿别人不成，反而把自己原来的本事也丢了。",
+  "example": "学外国的方法要结合实际，不能邯郸学步。",
+  "synonyms": [
+   "东施效颦",
+   "生搬硬套"
+  ],
+  "origin": "出自《庄子·秋水》：燕国少年到赵国都城邯郸学当地人走路的姿态，没学会，连自己原来怎么走都忘了，只好爬回去。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "指鹿为马",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "zhǐ lù wéi mǎ",
+  "definition": "比喻故意颠倒黑白，混淆是非。",
+  "example": "他明明错了，却指鹿为马，硬说别人不对。",
+  "synonyms": [
+   "颠倒黑白",
+   "混淆是非"
+  ],
+  "origin": "出自《史记·秦始皇本纪》：赵高献鹿给秦二世，说是马，借此试探群臣，凡说是鹿的人后来都遭陷害。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "一鸣惊人",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yī míng jīng rén",
+  "definition": "比喻平时没有表现，一下子做出惊人的成绩。",
+  "example": "这位新人作家的处女作一鸣惊人。",
+  "synonyms": [
+   "一举成名",
+   "崭露头角"
+  ],
+  "origin": "出自《史记·滑稽列传》：齐威王三年不理政事，淳于髡以“不飞不鸣之鸟”相问，威王答：“此鸟不飞则已，一飞冲天；不鸣则已，一鸣惊人。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "纸上谈兵",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "zhǐ shàng tán bīng",
+  "definition": "比喻空谈理论，不能解决实际问题。",
+  "example": "没有实践经验，再多的计划也只是纸上谈兵。",
+  "synonyms": [
+   "坐而论道",
+   "空谈"
+  ],
+  "origin": "赵国名将赵奢之子赵括熟读兵书，谈论兵法头头是道，长平之战中却只会照搬书本，导致赵军大败。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "business"
+  ]
+ },
+ {
+  "lemma": "完璧归赵",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wán bì guī zhào",
+  "definition": "比喻把原物完好无损地归还原主。",
+  "example": "借你的书，我一定完璧归赵。",
+  "synonyms": [
+   "物归原主",
+   "原封不动"
+  ],
+  "origin": "出自《史记·廉颇蔺相如列传》：蔺相如带和氏璧出使秦国，识破秦王骗局，设法把玉璧完整地送回赵国。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "负荆请罪",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "fù jīng qǐng zuì",
+  "definition": "表示主动向人认错赔罪。",
+  "example": "他意识到自己错怪了朋友，第二天就负荆请罪去了。",
+  "synonyms": [
+   "登门谢罪",
+   "赔礼道歉"
+  ],
+  "origin": "出自《史记·廉颇蔺相如列传》：大将廉颇不服蔺相如位居其上，后知其以国家为重，便光着上身背着荆条上门请罪。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "三顾茅庐",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "sān gù máo lú",
+  "definition": "比喻诚心诚意一再邀请、拜访有才能的人。",
+  "example": "公司老板三顾茅庐，终于请到了这位专家。",
+  "synonyms": [
+   "礼贤下士",
+   "求贤若渴"
+  ],
+  "origin": "刘备三次到隆中拜访诸葛亮，才得以见面，诸葛亮在《出师表》中自述“先帝……三顾臣于草庐之中”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "草木皆兵",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "cǎo mù jiē bīng",
+  "definition": "形容极度惊慌，疑神疑鬼。",
+  "example": "那次事故之后，他听到一点响声就草木皆兵。",
+  "synonyms": [
+   "风声鹤唳",
+   "杯弓蛇影"
+  ],
+  "origin": "出自《晋书·苻坚载记》：淝水之战前，前秦皇帝苻坚登城远望，把八公山上的草木都看成了晋军。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "society"
+  ]
+ },
+ {
+  "lemma": "杯弓蛇影",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "bēi gōng shé yǐng",
+  "definition": "比喻因疑神疑鬼而自相惊扰。",
+  "example": "那只是风吹窗户的声音，别杯弓蛇影了。",
+  "synonyms": [
+   "草木皆兵",
+   "疑神疑鬼"
+  ],
+  "origin": "出自东汉应劭《风俗通义》：有人在宴席上见杯中似有蛇，喝下后生了病，后来才知道那是墙上弓的倒影，病随即好了。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "井底之蛙",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "jǐng dǐ zhī wā",
+  "definition": "比喻见识狭小的人。",
+  "example": "多出去走走，别做井底之蛙。",
+  "synonyms": [
+   "坐井观天",
+   "孤陋寡闻"
+  ],
+  "origin": "出自《庄子·秋水》：井里的青蛙向东海的大鳖夸耀自己的井，大鳖讲了大海的广阔，青蛙才惊讶自失。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "character"
+  ]
+ },
+ {
+  "lemma": "对牛弹琴",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "duì niú tán qín",
+  "definition": "比喻对不懂道理的人讲道理，或说话不看对象。",
+  "example": "跟他讲艺术简直是对牛弹琴。",
+  "synonyms": [
+   "白费口舌",
+   "鸡同鸭讲"
+  ],
+  "origin": "出自东汉牟融《理惑论》：公明仪对牛弹奏高雅的琴曲，牛照样低头吃草。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "班门弄斧",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bān mén nòng fǔ",
+  "definition": "比喻在行家面前卖弄本领，不自量力。",
+  "example": "在您这位书法家面前写字，我是班门弄斧了。",
+  "synonyms": [
+   "布鼓雷门",
+   "自不量力"
+  ],
+  "origin": "鲁班是古代有名的巧匠，在他门前摆弄斧头，显得可笑。柳宗元有“操斧于班、郢之门”之语，明代梅之涣题李白墓诗又有“鲁班门前弄大斧”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "滥竽充数",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "làn yú chōng shù",
+  "definition": "比喻没有真才实学的人混在行家里充数。",
+  "example": "这个团队里没有一个人是滥竽充数的。",
+  "synonyms": [
+   "鱼目混珠",
+   "名不副实"
+  ],
+  "origin": "出自《韩非子·内储说上》：齐宣王爱听三百人合奏竽，南郭先生不会吹也混在其中；齐湣王改为一个个独奏，他便逃走了。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "亡羊补牢",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "wáng yáng bǔ láo",
+  "definition": "比喻出了问题后及时补救，还不算晚。",
+  "example": "这次失误给了我们教训，亡羊补牢，为时未晚。",
+  "synonyms": [
+   "知错就改",
+   "及时补救"
+  ],
+  "origin": "出自《战国策·楚策》：庄辛劝楚襄王说“见兔而顾犬，未为晚也；亡羊而补牢，未为迟也”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "鹬蚌相争",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "yù bàng xiāng zhēng",
+  "definition": "比喻双方相持不下，让第三方得了利。",
+  "example": "两家公司打价格战，鹬蚌相争，渔翁得利。",
+  "synonyms": [
+   "两败俱伤",
+   "坐收渔利"
+  ],
+  "origin": "出自《战国策·燕策》：河蚌夹住鹬鸟的嘴，双方都不肯放，渔夫路过把它们一起捉走。苏代用这个故事劝阻赵国攻打燕国。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "狐假虎威",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "hú jiǎ hǔ wēi",
+  "definition": "比喻依仗别人的势力欺压人。",
+  "example": "他仗着舅舅是经理，在公司里狐假虎威。",
+  "synonyms": [
+   "仗势欺人",
+   "狗仗人势"
+  ],
+  "origin": "出自《战国策·楚策》：狐狸被老虎抓住，骗老虎说自己是天帝派来的百兽之王，让老虎跟在后面看，百兽见了老虎都逃走。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "character"
+  ]
+ },
+ {
+  "lemma": "愚公移山",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yú gōng yí shān",
+  "definition": "比喻做事有毅力，不怕困难，坚持不懈。",
+  "example": "学外语要有愚公移山的精神。",
+  "synonyms": [
+   "锲而不舍",
+   "持之以恒"
+  ],
+  "origin": "出自《列子·汤问》：九十岁的愚公决心挖平门前两座大山，智叟笑他，他说子子孙孙无穷尽，山却不会再增高。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "精卫填海",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "jīng wèi tián hǎi",
+  "definition": "比喻意志坚决，不畏艰难。",
+  "example": "她以精卫填海的毅力，十年如一日地照顾病人。",
+  "synonyms": [
+   "愚公移山",
+   "坚持不懈"
+  ],
+  "origin": "出自《山海经·北山经》：炎帝的女儿在东海溺亡，化为精卫鸟，每天衔西山的木石想把东海填平。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "夸父逐日",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "kuā fù zhú rì",
+  "definition": "比喻人有大志，也比喻不自量力。",
+  "example": "这项计划有夸父逐日般的气魄。",
+  "synonyms": [
+   "雄心壮志",
+   "不自量力"
+  ],
+  "origin": "出自《山海经·海外北经》：巨人夸父追赶太阳，口渴喝干了黄河、渭水，还没赶到大泽就渴死了，手杖化为桃林。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "庖丁解牛",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "páo dīng jiě niú",
+  "definition": "比喻掌握了事物的规律，做事得心应手。",
+  "example": "老师傅修起车来如庖丁解牛，三下两下就好了。",
+  "synonyms": [
+   "游刃有余",
+   "得心应手"
+  ],
+  "origin": "出自《庄子·养生主》：厨师庖丁为文惠君宰牛，顺着牛的筋骨缝隙下刀，刀用了十九年还像新的一样。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "business"
+  ]
+ },
+ {
+  "lemma": "游刃有余",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yóu rèn yǒu yú",
+  "definition": "比喻工作熟练，解决问题毫不费力。",
+  "example": "她做了十年翻译，处理这种文件游刃有余。",
+  "synonyms": [
+   "得心应手",
+   "驾轻就熟"
+  ],
+  "origin": "同样出自《庄子·养生主》庖丁解牛的故事：刀刃很薄而骨节有缝，刀在其中“恢恢乎其于游刃必有余地矣”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "朝三暮四",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "zhāo sān mù sì",
+  "definition": "原指用诈术欺骗人，后比喻反复无常。",
+  "example": "他的计划朝三暮四，谁也不知道下周又要改成什么样。",
+  "synonyms": [
+   "反复无常",
+   "出尔反尔"
+  ],
+  "origin": "出自《庄子·齐物论》：养猴人说早上给三颗橡子、晚上四颗，猴子都发怒；改成早上四颗、晚上三颗，猴子都高兴了。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "自相矛盾",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "zì xiāng máo dùn",
+  "definition": "比喻自己的言行前后抵触。",
+  "example": "他的证词自相矛盾，引起了法官的怀疑。",
+  "synonyms": [
+   "前后矛盾",
+   "漏洞百出"
+  ],
+  "origin": "出自《韩非子·难一》卖矛又卖盾的楚人的故事。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "南辕北辙",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "nán yuán běi zhé",
+  "definition": "比喻行动和目的正好相反。",
+  "example": "想减肥却天天吃夜宵，简直是南辕北辙。",
+  "synonyms": [
+   "背道而驰",
+   "适得其反"
+  ],
+  "origin": "出自《战国策·魏策》：有人要去南方的楚国，却驾车往北走，还说自己马好、钱多、车夫好，殊不知这些条件越好，离楚国越远。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "掩耳盗铃",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yǎn ěr dào líng",
+  "definition": "比喻自己欺骗自己。",
+  "example": "问题明明存在，不去面对只是掩耳盗铃。",
+  "synonyms": [
+   "自欺欺人",
+   "掩人耳目"
+  ],
+  "origin": "出自《吕氏春秋·自知》：有人偷钟，怕钟响被人听见，就捂住自己的耳朵。后来“钟”演变为“铃”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "揠苗助长",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yà miáo zhù zhǎng",
+  "definition": "比喻违反事物发展规律，急于求成，反而坏事。",
+  "example": "孩子的学习要循序渐进，不能揠苗助长。",
+  "synonyms": [
+   "拔苗助长",
+   "急于求成"
+  ],
+  "origin": "出自《孟子·公孙丑上》：宋国有人嫌禾苗长得慢，把苗一棵棵往上拔，回家还说“今日病矣，予助苗长矣”，苗却全枯了。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "闻鸡起舞",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "wén jī qǐ wǔ",
+  "definition": "比喻有志之士及时奋发。",
+  "example": "他每天闻鸡起舞，坚持晨跑读书。",
+  "synonyms": [
+   "发愤图强",
+   "奋发向上"
+  ],
+  "origin": "出自《晋书·祖逖传》：祖逖和刘琨同寝，半夜听到鸡叫就起床舞剑练武。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "凿壁偷光",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "záo bì tōu guāng",
+  "definition": "形容家贫而刻苦读书。",
+  "example": "他小时候凿壁偷光般地读书，终于考上了大学。",
+  "synonyms": [
+   "囊萤映雪",
+   "悬梁刺股"
+  ],
+  "origin": "出自《西京杂记》：西汉匡衡家贫无烛，在墙上凿个洞，借邻居家的灯光读书。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "蹉跎",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "cuōtuó",
+  "definition": "把时光白白耽误过去。",
+  "example": "年轻时不努力，转眼就蹉跎了岁月。",
+  "synonyms": [
+   "虚度",
+   "荒废"
+  ],
+  "origin": "本义是失足跌倒，引申为失时、虚度光阴。阮籍《咏怀》有“娱乐未终极，白日忽蹉跎”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "lemma": "憧憬",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "chōngjǐng",
+  "definition": "对美好的事物充满向往。",
+  "example": "毕业生们憧憬着走向社会的新生活。",
+  "synonyms": [
+   "向往",
+   "期盼"
+  ],
+  "origin": "本义是心意不定、往来不绝，现代多用于“憧憬未来”，表示满怀期待。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "隽永",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "juànyǒng",
+  "definition": "（言语、文章）意味深长，耐人寻味。",
+  "example": "汪曾祺的散文朴素而隽永。",
+  "synonyms": [
+   "意味深长",
+   "耐人寻味"
+  ],
+  "origin": "“隽”本指鸟肉肥美，“永”指长久；合起来比喻文章滋味悠长。《汉书·蒯通传》记蒯通著书号为《隽永》。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "惬意",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "qièyì",
+  "definition": "称心如意，感到舒服满足。",
+  "example": "周末躺在阳台上晒太阳，真是惬意。",
+  "synonyms": [
+   "舒适",
+   "称心"
+  ],
+  "origin": "“惬”意为满足、快意，“惬意”即心意满足。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "旖旎",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "yǐnǐ",
+  "definition": "形容柔和美好，多指风光或情态。",
+  "example": "江南春日，风光旖旎。",
+  "synonyms": [
+   "秀丽",
+   "柔美"
+  ],
+  "origin": "本形容旌旗随风飘扬的样子，后形容景物柔美、婉约动人。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "阑珊",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "lánshān",
+  "definition": "衰落、将尽；也指零落、稀疏。",
+  "example": "夜深了，街上的灯火渐渐阑珊。",
+  "synonyms": [
+   "衰残",
+   "零落"
+  ],
+  "origin": "辛弃疾《青玉案·元夕》名句“蓦然回首，那人却在，灯火阑珊处”使这个词广为人知。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "婆娑",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "pósuō",
+  "definition": "形容盘旋舞动的样子，也形容枝叶扶疏。",
+  "example": "月光下，竹影婆娑。",
+  "synonyms": [
+   "摇曳",
+   "扶疏"
+  ],
+  "origin": "《诗经·陈风》有“子仲之子，婆娑其下”，本指舞蹈；后用于“泪眼婆娑”“树影婆娑”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "缥缈",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "piāomiǎo",
+  "definition": "形容隐隐约约、若有若无。",
+  "example": "远处的山峰在云雾中虚无缥缈。",
+  "synonyms": [
+   "隐约",
+   "朦胧"
+  ],
+  "origin": "白居易《长恨歌》“忽闻海上有仙山，山在虚无缥缈间”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "潋滟",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "liànyàn",
+  "definition": "形容水波荡漾、波光闪动。",
+  "example": "阳光照在湖面上，波光潋滟。",
+  "synonyms": [
+   "粼粼",
+   "荡漾"
+  ],
+  "origin": "苏轼《饮湖上初晴后雨》“水光潋滟晴方好，山色空蒙雨亦奇”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "静谧",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "jìngmì",
+  "definition": "安静，平静。",
+  "example": "清晨的校园一片静谧。",
+  "synonyms": [
+   "寂静",
+   "幽静"
+  ],
+  "origin": "“谧”本义为安宁，“静谧”多用于书面语。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "皎洁",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "jiǎojié",
+  "definition": "（月亮等）明亮而洁白。",
+  "example": "皎洁的月光洒满了小院。",
+  "synonyms": [
+   "明亮",
+   "洁白"
+  ],
+  "origin": "“皎”本指月光白亮，《诗经·陈风·月出》有“月出皎兮”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "葳蕤",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "wēiruí",
+  "definition": "形容草木茂盛、枝叶下垂的样子。",
+  "example": "雨后的园子里草木葳蕤。",
+  "synonyms": [
+   "茂盛",
+   "繁茂"
+  ],
+  "origin": "张九龄《感遇》“兰叶春葳蕤，桂华秋皎洁”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "朦胧",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "ménglóng",
+  "definition": "模糊，看不清楚。",
+  "example": "晨雾中，远处的村庄朦朦胧胧。",
+  "synonyms": [
+   "模糊",
+   "隐约"
+  ],
+  "origin": "本指月光不明，后泛指模糊不清；二十世纪八十年代的“朦胧诗”也因此得名。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "寂寥",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "jìliáo",
+  "definition": "寂静空旷；也指冷清孤单。",
+  "example": "秋夜寂寥，只听得见虫鸣。",
+  "synonyms": [
+   "冷清",
+   "寂寞"
+  ],
+  "origin": "刘禹锡《秋词》“自古逢秋悲寂寥，我言秋日胜春朝”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "蹒跚",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "pánshān",
+  "definition": "走路缓慢、摇摆不稳的样子。",
+  "example": "刚学走路的孩子步履蹒跚。",
+  "synonyms": [
+   "踉跄",
+   "趔趄"
+  ],
+  "origin": "古作“盘跚”，形容跛行或步态不稳。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "窈窕",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "yǎotiǎo",
+  "definition": "（女子）文静而美好，也指身材苗条。",
+  "example": "她身材窈窕，举止端庄。",
+  "synonyms": [
+   "苗条",
+   "娴静"
+  ],
+  "origin": "《诗经·周南·关雎》开篇“窈窕淑女，君子好逑”。古义偏重娴静美好，今多指身材。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "倜傥",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "tìtǎng",
+  "definition": "洒脱，不拘束。",
+  "example": "他风流倜傥，谈吐不凡。",
+  "synonyms": [
+   "洒脱",
+   "潇洒"
+  ],
+  "origin": "司马迁《报任安书》称“惟倜傥非常之人称焉”，原指卓异不凡。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "桀骜",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "jié'ào",
+  "definition": "性情倔强，不驯顺。",
+  "example": "这匹野马桀骜不驯。",
+  "synonyms": [
+   "倔强",
+   "刚烈"
+  ],
+  "origin": "“桀”指凶暴，“骜”指骏马不驯，常说“桀骜不驯”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "矜持",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "jīnchí",
+  "definition": "拘谨，不随便表现自己；也指庄重自持。",
+  "example": "第一次见面，她显得有些矜持。",
+  "synonyms": [
+   "拘谨",
+   "庄重"
+  ],
+  "origin": "“矜”有慎重、自重之义，“矜持”即自我克制、端庄。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "豁达",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "huòdá",
+  "definition": "性格开朗，度量大，想得开。",
+  "example": "他为人豁达，从不计较小事。",
+  "synonyms": [
+   "开朗",
+   "大度"
+  ],
+  "origin": "《史记·高祖本纪》说刘邦“意豁如也，常有大度”，后来有“豁达大度”的说法。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "恬淡",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "tiándàn",
+  "definition": "不追求名利，心境淡泊安然。",
+  "example": "退休后他过着恬淡的田园生活。",
+  "synonyms": [
+   "淡泊",
+   "安然"
+  ],
+  "origin": "《庄子·刻意》“夫恬淡寂漠，虚无无为，此天地之平而道德之质也”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "耿介",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "gěngjiè",
+  "definition": "正直，不同流合污。",
+  "example": "他一生耿介，从不趋炎附势。",
+  "synonyms": [
+   "正直",
+   "刚直"
+  ],
+  "origin": "《楚辞·九辩》“独耿介而不随兮，愿慕先圣之遗教”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "慷慨",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "kāngkǎi",
+  "definition": "大方，不吝啬；也指情绪激昂。",
+  "example": "他慷慨解囊，资助了十个贫困学生。",
+  "synonyms": [
+   "大方",
+   "豪爽"
+  ],
+  "origin": "本义是情绪激昂，如“慷慨陈词”；后又引申出大方舍得的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "坦荡",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "tǎndàng",
+  "definition": "心地纯洁，胸怀宽广。",
+  "example": "做人要光明坦荡。",
+  "synonyms": [
+   "磊落",
+   "宽广"
+  ],
+  "origin": "《论语·述而》“君子坦荡荡，小人长戚戚”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "圆滑",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "yuánhuá",
+  "definition": "为人处世善于敷衍讨好，不得罪人（多含贬义）。",
+  "example": "他说话圆滑，谁也不得罪。",
+  "synonyms": [
+   "世故",
+   "八面玲珑"
+  ],
+  "origin": "本义是圆而光滑，引申指处世不露棱角。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "敷衍",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "fūyǎn",
+  "definition": "做事不认真，只是表面应付。",
+  "example": "他敷衍了几句就挂了电话。",
+  "synonyms": [
+   "应付",
+   "搪塞"
+  ],
+  "origin": "本义是铺陈、发挥，如“敷衍文义”；后来才转为“应付了事”的贬义。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "搪塞",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "tángsè",
+  "definition": "敷衍了事，用借口应付过去。",
+  "example": "他总拿工作忙来搪塞约会。",
+  "synonyms": [
+   "推托",
+   "敷衍"
+  ],
+  "origin": "本义是堵塞，引申为用话语把事情“堵”过去。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "缄默",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "jiānmò",
+  "definition": "闭口不说话。",
+  "example": "面对记者的追问，他始终保持缄默。",
+  "synonyms": [
+   "沉默",
+   "闭口"
+  ],
+  "origin": "“缄”是封口、捆扎，如“缄口不言”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "喟叹",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "kuìtàn",
+  "definition": "因感慨而叹气。",
+  "example": "读到这里，他不禁喟然长叹。",
+  "synonyms": [
+   "感叹",
+   "叹息"
+  ],
+  "origin": "《论语·子罕》“颜渊喟然叹曰”，“喟然”形容叹息的样子。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "唏嘘",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "xīxū",
+  "definition": "哀叹、抽泣；也指感慨。",
+  "example": "听完老人的经历，大家都不胜唏嘘。",
+  "synonyms": [
+   "感慨",
+   "叹息"
+  ],
+  "origin": "本指哭泣后的抽噎声，现多用于“令人唏嘘”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "恣意",
+  "level": 3,
+  "part_of_speech": "副",
+  "ipa": "zìyì",
+  "definition": "任意，随心所欲，毫无顾忌。",
+  "example": "孩子们在草地上恣意奔跑。",
+  "synonyms": [
+   "肆意",
+   "任意"
+  ],
+  "origin": "“恣”即放纵，常见“恣意妄为”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "酣畅",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "hānchàng",
+  "definition": "畅快，尽情。",
+  "example": "这场比赛踢得酣畅淋漓。",
+  "synonyms": [
+   "痛快",
+   "尽兴"
+  ],
+  "origin": "“酣”本指饮酒尽兴，“酣畅淋漓”形容非常畅快。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "叨扰",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "tāorǎo",
+  "definition": "客套话，表示打扰了对方、受了款待。",
+  "example": "今天叨扰您了，改日我做东。",
+  "synonyms": [
+   "打扰",
+   "麻烦"
+  ],
+  "origin": "“叨”有承受之意，“叨扰”是受人招待后的谦辞。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "瞻仰",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "zhānyǎng",
+  "definition": "恭敬地看。",
+  "example": "游客们排队瞻仰纪念碑。",
+  "synonyms": [
+   "敬仰",
+   "仰望"
+  ],
+  "origin": "“瞻”是向上或向前看，《诗经·小雅》有“瞻仰昊天”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "斑驳",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "bānbó",
+  "definition": "一种颜色中杂有别的颜色，花花搭搭的。",
+  "example": "老墙上的油漆早已斑驳脱落。",
+  "synonyms": [
+   "驳杂",
+   "斑斓"
+  ],
+  "origin": "“驳”本指马毛色不纯，“斑驳”形容色彩错杂。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "氤氲",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "yīnyūn",
+  "definition": "形容烟或云气浓郁弥漫。",
+  "example": "茶香氤氲，满室生香。",
+  "synonyms": [
+   "弥漫",
+   "缭绕"
+  ],
+  "origin": "古作“絪缊”，《周易·系辞下》“天地絪缊，万物化醇”，指天地间阴阳二气交会。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "涟漪",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "liányī",
+  "definition": "细小的波纹。",
+  "example": "微风吹过，湖面泛起层层涟漪。",
+  "synonyms": [
+   "波纹",
+   "漪澜"
+  ],
+  "origin": "《诗经·魏风·伐檀》有“河水清且涟猗”，“猗”是语气词，后人写作“涟漪”，指水面波纹。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "婉约",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "wǎnyuē",
+  "definition": "委婉含蓄。",
+  "example": "李清照的词风婉约细腻。",
+  "synonyms": [
+   "含蓄",
+   "委婉"
+  ],
+  "origin": "宋词常分“婉约派”与“豪放派”，柳永、李清照是婉约派代表。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "沧桑",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "cāngsāng",
+  "definition": "“沧海桑田”的缩略，比喻世事变化很大；也指经历的种种变迁。",
+  "example": "老人脸上写满了岁月的沧桑。",
+  "synonyms": [
+   "变迁",
+   "风霜"
+  ],
+  "origin": "出自葛洪《神仙传》：仙女麻姑说自己已经三次见到东海变为桑田。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "落寞",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "luòmò",
+  "definition": "冷落，寂寞。",
+  "example": "比赛结束后，他落寞地离开了球场。",
+  "synonyms": [
+   "寂寞",
+   "失落"
+  ],
+  "origin": "“寞”即寂静，“落寞”形容冷清失意。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "怅惘",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "chàngwǎng",
+  "definition": "因失意而心事重重，迷惘若失。",
+  "example": "重回故乡，物是人非，他心中一阵怅惘。",
+  "synonyms": [
+   "惆怅",
+   "迷惘"
+  ],
+  "origin": "“怅”是失意，“惘”是迷茫，合起来指失落迷茫。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "峥嵘",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "zhēngróng",
+  "definition": "形容山势高峻；也比喻不平凡。",
+  "example": "回首那段峥嵘岁月，他感慨万千。",
+  "synonyms": [
+   "高峻",
+   "不凡"
+  ],
+  "origin": "本义形容山高峻险，后引申为卓越不凡，常见“峥嵘岁月”“头角峥嵘”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "巍峨",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "wēi'é",
+  "definition": "形容山或建筑物高大雄伟。",
+  "example": "巍峨的长城蜿蜒在群山之间。",
+  "synonyms": [
+   "雄伟",
+   "高耸"
+  ],
+  "origin": "“巍”“峨”都形容高大，叠用加强气势。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "蜿蜒",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "wānyán",
+  "definition": "弯弯曲曲地延伸的样子。",
+  "example": "一条小路蜿蜒通向山顶。",
+  "synonyms": [
+   "曲折",
+   "逶迤"
+  ],
+  "origin": "本形容蛇类爬行的样子，后用来形容道路、河流曲折延伸。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "熙熙攘攘",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xī xī rǎng rǎng",
+  "definition": "形容人来人往，非常热闹拥挤。",
+  "example": "节日的街头熙熙攘攘。",
+  "synonyms": [
+   "人山人海",
+   "车水马龙"
+  ],
+  "origin": "出自《史记·货殖列传》“天下熙熙，皆为利来；天下攘攘，皆为利往”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "鞭辟入里",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "biān pì rù lǐ",
+  "definition": "形容分析透彻，切中要害。",
+  "example": "这篇评论鞭辟入里，说出了问题的根本。",
+  "synonyms": [
+   "一针见血",
+   "入木三分"
+  ],
+  "origin": "语本宋代理学家程颢、程颐论学，说做学问要“鞭辟近里”，即向内用功、切实深入。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "入木三分",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "rù mù sān fēn",
+  "definition": "形容书法笔力强劲，也比喻议论深刻。",
+  "example": "他对人物的刻画入木三分。",
+  "synonyms": [
+   "鞭辟入里",
+   "力透纸背"
+  ],
+  "origin": "传说东晋书法家王羲之在木板上写字，刻工削木时发现墨迹渗入木中三分深。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "一针见血",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yī zhēn jiàn xuè",
+  "definition": "比喻说话简短直接，切中要害。",
+  "example": "老师一针见血地指出了我文章的毛病。",
+  "synonyms": [
+   "切中要害",
+   "鞭辟入里"
+  ],
+  "origin": "以针灸作比：一针扎下去就见血，比喻说话直截了当、击中要害。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "言简意赅",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yán jiǎn yì gāi",
+  "definition": "说话写文章简明扼要，意思完备。",
+  "example": "他的发言言简意赅，大家都听明白了。",
+  "synonyms": [
+   "简明扼要",
+   "要言不烦"
+  ],
+  "origin": "“赅”是完备的意思，强调字少而意足。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "business"
+  ]
+ },
+ {
+  "lemma": "娓娓道来",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wěi wěi dào lái",
+  "definition": "形容说话连续不断、生动动听。",
+  "example": "外婆娓娓道来，讲起了村里的老故事。",
+  "synonyms": [
+   "侃侃而谈",
+   "娓娓动听"
+  ],
+  "origin": "“娓娓”形容谈论不倦、动听。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "侃侃而谈",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "kǎn kǎn ér tán",
+  "definition": "理直气壮、从容不迫地说话。",
+  "example": "面试时他侃侃而谈，毫不紧张。",
+  "synonyms": [
+   "滔滔不绝",
+   "娓娓道来"
+  ],
+  "origin": "《论语·乡党》形容孔子在朝廷上与下大夫说话“侃侃如也”，即刚直从容。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "振聋发聩",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "zhèn lóng fā kuì",
+  "definition": "比喻用语言文字唤醒糊涂麻木的人。",
+  "example": "鲁迅的文章在当时振聋发聩。",
+  "synonyms": [
+   "发人深省",
+   "醍醐灌顶"
+  ],
+  "origin": "“聩”是天生耳聋；声音大到能让聋子听见，比喻言论惊醒人心。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "醍醐灌顶",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "tí hú guàn dǐng",
+  "definition": "比喻听了高明的意见受到很大启发。",
+  "example": "听了您的讲解，我如醍醐灌顶。",
+  "synonyms": [
+   "茅塞顿开",
+   "豁然开朗"
+  ],
+  "origin": "醍醐是从牛奶中提炼的精华，佛教用来比喻最高佛法；灌顶本是佛教仪式。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "茅塞顿开",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "máo sè dùn kāi",
+  "definition": "比喻思想忽然开窍，明白了某个道理。",
+  "example": "经他一点拨，我茅塞顿开。",
+  "synonyms": [
+   "豁然开朗",
+   "恍然大悟"
+  ],
+  "origin": "《孟子·尽心下》：“今茅塞子之心矣。”比喻心被茅草堵住；“顿开”就是一下子打通。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "相得益彰",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xiāng dé yì zhāng",
+  "definition": "两者互相配合，更能显出各自的长处。",
+  "example": "好茶配好水，相得益彰。",
+  "synonyms": [
+   "珠联璧合",
+   "相辅相成"
+  ],
+  "origin": "“彰”是显著；语本王褒《圣主得贤臣颂》“聚精会神，相得益章（彰）”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "事半功倍",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "shì bàn gōng bèi",
+  "definition": "形容费力小而收效大。",
+  "example": "方法对了，学习就会事半功倍。",
+  "synonyms": [
+   "一举两得",
+   "得心应手"
+  ],
+  "origin": "《孟子·公孙丑上》：“故事半古之人，功必倍之。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "未雨绸缪",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wèi yǔ chóu móu",
+  "definition": "比喻事先做好准备。",
+  "example": "我们要未雨绸缪，提前准备应急预案。",
+  "synonyms": [
+   "防患未然",
+   "有备无患"
+  ],
+  "origin": "出自《诗经·豳风·鸱鸮》：“迨天之未阴雨，彻彼桑土，绸缪牖户。”鸟儿趁天未下雨先修好巢穴。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "居安思危",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "jū ān sī wēi",
+  "definition": "处在安定的环境中，要想到可能出现的危险。",
+  "example": "企业发展顺利时更要居安思危。",
+  "synonyms": [
+   "未雨绸缪",
+   "防微杜渐"
+  ],
+  "origin": "《左传·襄公十一年》：“居安思危，思则有备，有备无患。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "防微杜渐",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "fáng wēi dù jiàn",
+  "definition": "在错误或坏事刚冒头时就加以制止。",
+  "example": "小问题不管，就会酿成大祸，必须防微杜渐。",
+  "synonyms": [
+   "防患未然",
+   "居安思危"
+  ],
+  "origin": "出自《后汉书·丁鸿传》：“若敕政责躬，杜渐防萌，则凶妖销灭。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "当务之急",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "dāng wù zhī jí",
+  "definition": "当前急需办理的事情。",
+  "example": "当务之急是先把病人送到医院。",
+  "synonyms": [
+   "燃眉之急",
+   "重中之重"
+  ],
+  "origin": "语出《孟子·尽心上》：“知者无不知也，当务之为急。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "燃眉之急",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "rán méi zhī jí",
+  "definition": "像火烧眉毛那样紧急。",
+  "example": "这笔贷款解了公司的燃眉之急。",
+  "synonyms": [
+   "当务之急",
+   "迫在眉睫"
+  ],
+  "origin": "语本宋代《五灯会元》中“火烧眉毛”的说法，比喻情况极其紧迫。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "运筹帷幄",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "yùn chóu wéi wò",
+  "definition": "在后方制定作战策略，泛指筹划决策。",
+  "example": "他在总部运筹帷幄，指挥全局。",
+  "synonyms": [
+   "深谋远虑",
+   "足智多谋"
+  ],
+  "origin": "《史记·高祖本纪》中刘邦称赞张良：“夫运筹策帷帐之中，决胜于千里之外，吾不如子房。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "集思广益",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "jí sī guǎng yì",
+  "definition": "集中众人的智慧，广泛吸收有益的意见。",
+  "example": "这个方案需要大家集思广益。",
+  "synonyms": [
+   "群策群力",
+   "博采众长"
+  ],
+  "origin": "诸葛亮《教与军师长史参军掾属》：“夫参署者，集众思，广忠益也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "一言九鼎",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "yī yán jiǔ dǐng",
+  "definition": "形容说话分量很重，作用很大。",
+  "example": "他在行业里一言九鼎，大家都听他的。",
+  "synonyms": [
+   "一诺千金",
+   "举足轻重"
+  ],
+  "origin": "九鼎是夏商周三代的传国重器。《史记·平原君列传》称毛遂“使赵重于九鼎大吕”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "一诺千金",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yī nuò qiān jīn",
+  "definition": "许下的诺言价值千金，形容说话算数。",
+  "example": "他向来一诺千金，答应的事一定办到。",
+  "synonyms": [
+   "言而有信",
+   "一言九鼎"
+  ],
+  "origin": "《史记·季布栾布列传》：楚人谚曰“得黄金百斤，不如得季布一诺”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "尔虞我诈",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "ěr yú wǒ zhà",
+  "definition": "彼此猜疑，互相欺骗。",
+  "example": "商场上尔虞我诈，他却始终以诚待人。",
+  "synonyms": [
+   "勾心斗角",
+   "钩心斗角"
+  ],
+  "origin": "《左传·宣公十五年》：“我无尔诈，尔无我虞。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "推心置腹",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "tuī xīn zhì fù",
+  "definition": "比喻真心诚意待人。",
+  "example": "两人推心置腹地谈了一夜。",
+  "synonyms": [
+   "开诚布公",
+   "肝胆相照"
+  ],
+  "origin": "《后汉书·光武帝纪》：刘秀待降兵坦诚，降兵说“萧王推赤心置人腹中，安得不投死乎”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "肝胆相照",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "gān dǎn xiāng zhào",
+  "definition": "比喻以真心相待。",
+  "example": "他们是肝胆相照的老朋友。",
+  "synonyms": [
+   "推心置腹",
+   "披肝沥胆"
+  ],
+  "origin": "古人以肝胆比喻真心，“肝胆相照”就是彼此以真心相见。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "高山流水",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "gāo shān liú shuǐ",
+  "definition": "比喻知己或知音，也比喻乐曲高妙。",
+  "example": "两人志趣相投，堪称高山流水。",
+  "synonyms": [
+   "知音难觅",
+   "伯牙绝弦"
+  ],
+  "origin": "出自《列子·汤问》：伯牙弹琴，志在高山流水，钟子期都能听懂。子期死后，伯牙摔琴绝弦。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "知音",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "zhīyīn",
+  "definition": "了解自己的人，知心朋友。",
+  "example": "人生得一知音足矣。",
+  "synonyms": [
+   "知己",
+   "挚友"
+  ],
+  "origin": "源自伯牙与钟子期的故事：钟子期能听懂伯牙琴中的高山流水。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "society"
+  ]
+ },
+ {
+  "lemma": "莫逆之交",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "mò nì zhī jiāo",
+  "definition": "彼此情投意合、非常要好的朋友。",
+  "example": "他们从小一起长大，是莫逆之交。",
+  "synonyms": [
+   "刎颈之交",
+   "知己"
+  ],
+  "origin": "出自《庄子·大宗师》：几个人“相视而笑，莫逆于心，遂相与为友”。“莫逆”即心意相通、没有抵触。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "刎颈之交",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "wěn jǐng zhī jiāo",
+  "definition": "可以同生死、共患难的朋友。",
+  "example": "廉颇和蔺相如后来结为刎颈之交。",
+  "synonyms": [
+   "生死之交",
+   "莫逆之交"
+  ],
+  "origin": "出自《史记·廉颇蔺相如列传》：廉颇负荆请罪后，两人“卒相与欢，为刎颈之交”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "character"
+  ]
+ },
+ {
+  "lemma": "沆瀣一气",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "hàng xiè yī qì",
+  "definition": "比喻臭味相投的人结合在一起（贬义）。",
+  "example": "他们沆瀣一气，欺压百姓。",
+  "synonyms": [
+   "狼狈为奸",
+   "一丘之貉"
+  ],
+  "origin": "唐代考官崔沆录取了考生崔瀣，时人戏言“座主门生，沆瀣一气”。“沆瀣”原指夜间水气。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "一丘之貉",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yī qiū zhī hé",
+  "definition": "比喻彼此一样，都是坏人。",
+  "example": "这两家骗子公司是一丘之貉。",
+  "synonyms": [
+   "沆瀣一气",
+   "蛇鼠一窝"
+  ],
+  "origin": "出自《汉书·杨恽传》：“古与今，如一丘之貉。”貉是一种似狐的野兽。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "黔驴技穷",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "qián lǘ jì qióng",
+  "definition": "比喻有限的一点本领已经用完了。",
+  "example": "对手黔驴技穷，只好认输。",
+  "synonyms": [
+   "无计可施",
+   "束手无策"
+  ],
+  "origin": "出自柳宗元《三戒·黔之驴》：黔地本无驴，老虎起初害怕驴，后来发现它只会踢，便吃掉了它。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "惊弓之鸟",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "jīng gōng zhī niǎo",
+  "definition": "比喻受过惊吓的人遇到一点动静就很害怕。",
+  "example": "经历过诈骗，他成了惊弓之鸟，陌生电话一律不接。",
+  "synonyms": [
+   "草木皆兵",
+   "心有余悸"
+  ],
+  "origin": "出自《战国策·楚策》：更羸只拉弓不放箭，一只受过箭伤的大雁就掉了下来。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "门可罗雀",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "mén kě luó què",
+  "definition": "形容门庭冷落，来访的人很少。",
+  "example": "这家店以前门庭若市，现在门可罗雀。",
+  "synonyms": [
+   "门庭冷落",
+   "冷冷清清"
+  ],
+  "origin": "出自《史记·汲郑列传》：翟公做官时宾客满门，罢官后门外可以张网捕雀。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "business"
+  ]
+ },
+ {
+  "lemma": "门庭若市",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "mén tíng ruò shì",
+  "definition": "形容来往的人很多，十分热闹。",
+  "example": "新开的书店门庭若市。",
+  "synonyms": [
+   "车水马龙",
+   "络绎不绝"
+  ],
+  "origin": "出自《战国策·齐策》：齐威王下令广纳谏言，群臣进谏，“门庭若市”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "洛阳纸贵",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "luò yáng zhǐ guì",
+  "definition": "比喻著作风行一时，流传很广。",
+  "example": "这部小说一出版便洛阳纸贵。",
+  "synonyms": [
+   "风靡一时",
+   "不胫而走"
+  ],
+  "origin": "出自《晋书·左思传》：左思写成《三都赋》，洛阳人争相传抄，纸价因此上涨。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "business"
+  ]
+ },
+ {
+  "lemma": "不胫而走",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "bù jìng ér zǒu",
+  "definition": "没有腿却能跑，比喻消息传播迅速。",
+  "example": "比赛结果的消息不胫而走。",
+  "synonyms": [
+   "不翼而飞",
+   "传遍"
+  ],
+  "origin": "语出孔融《论盛孝章书》：“珠玉无胫而自至者，以人好之也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "脍炙人口",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "kuài zhì rén kǒu",
+  "definition": "比喻好的诗文受人称赞、传诵。",
+  "example": "李白的诗脍炙人口。",
+  "synonyms": [
+   "家喻户晓",
+   "有口皆碑"
+  ],
+  "origin": "脍是细切的肉，炙是烤肉，都是人人爱吃的美味。语出《孟子·尽心下》中“脍炙与羊枣孰美”的讨论。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "家喻户晓",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "jiā yù hù xiǎo",
+  "definition": "每家每户都知道。",
+  "example": "这个故事在中国家喻户晓。",
+  "synonyms": [
+   "妇孺皆知",
+   "尽人皆知"
+  ],
+  "origin": "“喻”和“晓”都是明白、知道的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "炉火纯青",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "lú huǒ chún qīng",
+  "definition": "比喻学问、技术等达到了纯熟完美的境界。",
+  "example": "他的厨艺已经炉火纯青。",
+  "synonyms": [
+   "登峰造极",
+   "出神入化"
+  ],
+  "origin": "相传道士炼丹，炉中火焰从红变成纯青色，就算成功了。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "business"
+  ]
+ },
+ {
+  "lemma": "出神入化",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "chū shén rù huà",
+  "definition": "形容技艺达到了极其高超的境界。",
+  "example": "她的表演出神入化。",
+  "synonyms": [
+   "炉火纯青",
+   "登峰造极"
+  ],
+  "origin": "“神”“化”都指神妙莫测的境界，原用来称赞文艺和技艺达到极高的水平。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "别出心裁",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bié chū xīn cái",
+  "definition": "独创一格，与众不同。",
+  "example": "这次的展览设计别出心裁。",
+  "synonyms": [
+   "独具匠心",
+   "标新立异"
+  ],
+  "origin": "“心裁”指心中的设计、构思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "独具匠心",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "dú jù jiàng xīn",
+  "definition": "具有与众不同的巧妙构思。",
+  "example": "这座园林的布局独具匠心。",
+  "synonyms": [
+   "别出心裁",
+   "匠心独运"
+  ],
+  "origin": "“匠心”指巧妙的构思，原指工匠的心思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "标新立异",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "biāo xīn lì yì",
+  "definition": "提出新奇的主张，表示与众不同。",
+  "example": "他做设计不是为了标新立异，而是解决问题。",
+  "synonyms": [
+   "别出心裁",
+   "独树一帜"
+  ],
+  "origin": "出自《世说新语·文学》：支道林解释《庄子·逍遥游》，“标新理于二家之表，立异义于众贤之外”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "business"
+  ]
+ },
+ {
+  "lemma": "独树一帜",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "dú shù yī zhì",
+  "definition": "单独树起一面旗帜，比喻自成一家。",
+  "example": "他的绘画风格在画坛独树一帜。",
+  "synonyms": [
+   "自成一家",
+   "标新立异"
+  ],
+  "origin": "像单独竖起一面旗帜，比喻自成一派，常用来评价文艺风格。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "见微知著",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "jiàn wēi zhī zhù",
+  "definition": "看到细微的迹象就能知道发展趋势。",
+  "example": "好的侦探见微知著，从细节中发现真相。",
+  "synonyms": [
+   "一叶知秋",
+   "明察秋毫"
+  ],
+  "origin": "“微”是细小的苗头，“著”是显著的结果；古人常说“见微知著，睹始知终”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "一叶知秋",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yī yè zhī qiū",
+  "definition": "从一片落叶知道秋天的到来，比喻由小见大。",
+  "example": "一叶知秋，从这些小变化可以看出经济的走向。",
+  "synonyms": [
+   "见微知著",
+   "管中窥豹"
+  ],
+  "origin": "《淮南子·说山训》：“见一叶落而知岁之将暮。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "意境",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "yìjìng",
+  "definition": "文艺作品中情景交融而形成的艺术境界。",
+  "example": "这幅山水画意境深远。",
+  "synonyms": [
+   "境界",
+   "韵味"
+  ],
+  "origin": "王国维在《人间词话》中以“境界”论词，说“词以境界为最上”，与“意境”的说法一脉相承。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "风骨",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "fēnggǔ",
+  "definition": "刚正的气概；也指诗文刚健有力的风格。",
+  "example": "他的文章很有风骨，从不曲意逢迎。",
+  "synonyms": [
+   "气节",
+   "骨气"
+  ],
+  "origin": "南朝刘勰《文心雕龙》专设《风骨》一篇；后人用“建安风骨”称赞汉末诗歌的慷慨刚健。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "乡愁",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "xiāngchóu",
+  "definition": "对家乡的思念之情。",
+  "example": "每到中秋，异乡人的乡愁就格外浓。",
+  "synonyms": [
+   "思乡",
+   "怀乡"
+  ],
+  "origin": "古诗中早有“乡愁”之情，现代诗人余光中的诗《乡愁》（1972）让这个词深入人心。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "江湖",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "jiānghú",
+  "definition": "泛指四方各地；也指远离朝廷的民间社会。",
+  "example": "他一个人闯荡江湖多年。",
+  "synonyms": [
+   "四方",
+   "民间"
+  ],
+  "origin": "《庄子·大宗师》有“相濡以沫，不如相忘于江湖”；范仲淹《岳阳楼记》写“处江湖之远则忧其君”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "缘分",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "yuánfèn",
+  "definition": "人与人之间命中注定的相遇或联系。",
+  "example": "千里之外还能重逢，真是缘分。",
+  "synonyms": [
+   "机缘",
+   "因缘"
+  ],
+  "origin": "源于佛教“因缘”的观念：事物的产生都有其原因和条件。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "society"
+  ]
+ },
+ {
+  "lemma": "面子",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "miànzi",
+  "definition": "体面，表面上的光彩和尊严。",
+  "example": "他很爱面子，从不当众认错。",
+  "synonyms": [
+   "体面",
+   "脸面"
+  ],
+  "origin": "本义是物体的表面，引申为人在社会中的名誉和尊严，是理解中国人际关系的关键词之一。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "中庸",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "zhōngyōng",
+  "definition": "儒家主张的待人处事不偏不倚、恰到好处的态度。",
+  "example": "中庸不是和稀泥，而是找到恰当的分寸。",
+  "synonyms": [
+   "适度",
+   "不偏不倚"
+  ],
+  "origin": "《论语·雍也》：“中庸之为德也，其至矣乎！”后有《礼记》中的《中庸》一篇，被朱熹列入“四书”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "君子",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "jūnzǐ",
+  "definition": "品德高尚的人。",
+  "example": "君子成人之美，不成人之恶。",
+  "synonyms": [
+   "贤人",
+   "正人"
+  ],
+  "origin": "本义是“国君之子”，即贵族；孔子把它变成了道德的称号，《论语》中与“小人”对举。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "知己",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "zhījǐ",
+  "definition": "彼此了解、情谊深厚的朋友。",
+  "example": "海内存知己，天涯若比邻。",
+  "synonyms": [
+   "知音",
+   "挚友"
+  ],
+  "origin": "《史记·刺客列传》记豫让之言：“士为知己者死，女为说己者容。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "society"
+  ]
+ },
+ {
+  "lemma": "寒暄",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "hánxuān",
+  "definition": "见面时谈天气冷暖之类的客套话。",
+  "example": "两人寒暄了几句，便进入正题。",
+  "synonyms": [
+   "问候",
+   "客套"
+  ],
+  "origin": "“寒”是冷，“暄”是暖；见面先问冷暖，因此称为寒暄。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "谦逊",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "qiānxùn",
+  "definition": "谦虚恭谨，不自满。",
+  "example": "他取得了很大成就，却一直很谦逊。",
+  "synonyms": [
+   "谦虚",
+   "虚心"
+  ],
+  "origin": "“逊”有退让之义，《论语》中孔子推崇“温、良、恭、俭、让”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "涵养",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "hányǎng",
+  "definition": "控制情绪、宽以待人的修养。",
+  "example": "面对无理指责，他很有涵养地一笑了之。",
+  "synonyms": [
+   "修养",
+   "素养"
+  ],
+  "origin": "本义是滋润养育，宋代理学家程颐说“涵养须用敬，进学则在致知”，指修身养性。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "厚积薄发",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "hòu jī bó fā",
+  "definition": "长时间充分积累，才能慢慢地、有把握地施展出来。",
+  "example": "他十年磨一剑，可谓厚积薄发。",
+  "synonyms": [
+   "积少成多",
+   "水到渠成"
+  ],
+  "origin": "语出苏轼《稼说送张琥》：“博观而约取，厚积而薄发。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "一丝不苟",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yī sī bù gǒu",
+  "definition": "形容办事认真，连最细微的地方都不马虎。",
+  "example": "她做实验一丝不苟。",
+  "synonyms": [
+   "精益求精",
+   "兢兢业业"
+  ],
+  "origin": "见于清代吴敬梓《儒林外史》第四回，形容为人行事极其认真。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "science"
+  ]
+ },
+ {
+  "lemma": "精益求精",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "jīng yì qiú jīng",
+  "definition": "已经很好了，还要求更好。",
+  "example": "工匠精神就是精益求精。",
+  "synonyms": [
+   "一丝不苟",
+   "尽善尽美"
+  ],
+  "origin": "朱熹注《论语·学而》“如切如磋，如琢如磨”时说：“治之已精，而益求其精也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "切磋",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "qiēcuō",
+  "definition": "比喻互相商量研究，取长补短。",
+  "example": "两位棋手经常在一起切磋棋艺。",
+  "synonyms": [
+   "交流",
+   "琢磨"
+  ],
+  "origin": "出自《诗经·卫风·淇奥》“如切如磋，如琢如磨”：加工骨角叫切磋，加工玉石叫琢磨。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "春风化雨",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "chūn fēng huà yǔ",
+  "definition": "比喻良好的教育，润物无声。",
+  "example": "老师春风化雨，影响了一代又一代学生。",
+  "synonyms": [
+   "润物无声",
+   "循循善诱"
+  ],
+  "origin": "语本《孟子·尽心上》：“有如时雨化之者。”好的教育像及时的雨水滋润草木。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "桃李满天下",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "táo lǐ mǎn tiān xià",
+  "definition": "比喻学生很多，遍布各地。",
+  "example": "张教授执教四十年，桃李满天下。",
+  "synonyms": [
+   "门墙桃李",
+   "人才辈出"
+  ],
+  "origin": "《资治通鉴》记载，有人称赞唐代宰相狄仁杰荐举贤才：“天下桃李，悉在公门矣。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "锲而不舍",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "qiè ér bù shě",
+  "definition": "不停地雕刻，比喻有恒心、有毅力。",
+  "example": "只要锲而不舍，金石也能雕刻。",
+  "synonyms": [
+   "持之以恒",
+   "坚持不懈"
+  ],
+  "origin": "出自《荀子·劝学》：“锲而舍之，朽木不折；锲而不舍，金石可镂。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "水滴石穿",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "shuǐ dī shí chuān",
+  "definition": "比喻只要坚持不懈，力量虽小也能成功。",
+  "example": "学语言靠的是水滴石穿的功夫。",
+  "synonyms": [
+   "绳锯木断",
+   "锲而不舍"
+  ],
+  "origin": "宋代罗大经《鹤林玉露》记张乖崖判案语：“一日一钱，千日千钱，绳锯木断，水滴石穿。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "程门立雪",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "chéng mén lì xuě",
+  "definition": "比喻尊敬师长、虔诚求学。",
+  "example": "他程门立雪，终于拜得名师。",
+  "synonyms": [
+   "尊师重道",
+   "虚心求教"
+  ],
+  "origin": "《宋史·杨时传》：杨时去拜见老师程颐，程颐正在闭目养神，他和同伴静立等候，等程颐醒来，门外雪已深一尺。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "character"
+  ]
+ },
+ {
+  "lemma": "呕心沥血",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "ǒu xīn lì xuè",
+  "definition": "形容费尽心思，极度劳苦。",
+  "example": "这部词典是他呕心沥血之作。",
+  "synonyms": [
+   "殚精竭虑",
+   "废寝忘食"
+  ],
+  "origin": "李商隐《李贺小传》记李贺母亲心疼儿子苦吟：“是儿要当呕出心乃已尔。”韩愈诗中又有“刳肝以为纸，沥血以书辞”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "惊心动魄",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "jīng xīn dòng pò",
+  "definition": "形容使人感受很深，震动很大；也形容十分惊险紧张。",
+  "example": "那是一场惊心动魄的比赛。",
+  "synonyms": [
+   "扣人心弦",
+   "动人心魄"
+  ],
+  "origin": "原是南朝钟嵘《诗品》对《古诗》的评语，说它“惊心动魄，可谓几乎一字千金”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "一字千金",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yī zì qiān jīn",
+  "definition": "形容文辞精妙，价值极高。",
+  "example": "这篇短文字字珠玑，一字千金。",
+  "synonyms": [
+   "字字珠玑",
+   "价值连城"
+  ],
+  "origin": "《史记·吕不韦列传》：吕不韦编成《吕氏春秋》，挂在咸阳城门，宣称谁能增删一字就赏千金。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "business"
+  ]
+ },
+ {
+  "lemma": "栩栩如生",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "xǔ xǔ rú shēng",
+  "definition": "形容艺术形象非常逼真，像活的一样。",
+  "example": "画上的鸟栩栩如生，仿佛要飞起来。",
+  "synonyms": [
+   "惟妙惟肖",
+   "活灵活现"
+  ],
+  "origin": "《庄子·齐物论》中庄周梦见自己变成蝴蝶，“栩栩然胡蝶也”，“栩栩”是欢然飞舞的样子。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "物是人非",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wù shì rén fēi",
+  "definition": "景物依旧，人却变了，多用于表达怀念。",
+  "example": "重游母校，物是人非，感慨万千。",
+  "synonyms": [
+   "人事全非",
+   "沧海桑田"
+  ],
+  "origin": "李清照《武陵春》：“物是人非事事休，欲语泪先流。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "白驹过隙",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "bái jū guò xì",
+  "definition": "比喻时间过得极快。",
+  "example": "人生如白驹过隙，要珍惜当下。",
+  "synonyms": [
+   "光阴似箭",
+   "日月如梭"
+  ],
+  "origin": "《庄子·知北游》：“人生天地之间，若白驹之过郤，忽然而已。”“郤”同“隙”，指缝隙。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "刹那",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "chànà",
+  "definition": "极短的时间。",
+  "example": "烟花在刹那间照亮了夜空。",
+  "synonyms": [
+   "瞬间",
+   "顷刻"
+  ],
+  "origin": "梵语 kṣaṇa 的音译，佛经中是最短的时间单位。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "烦恼",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "fánnǎo",
+  "definition": "烦闷苦恼。",
+  "example": "别为这点小事烦恼了。",
+  "synonyms": [
+   "苦恼",
+   "忧愁"
+  ],
+  "origin": "佛经用它翻译梵语 kleśa，指扰乱身心的种种情绪，后成为日常用语。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "觉悟",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "juéwù",
+  "definition": "由迷惑而明白，由模糊而认清。",
+  "example": "他终于觉悟到自己错在哪里。",
+  "synonyms": [
+   "醒悟",
+   "领悟"
+  ],
+  "origin": "佛教用语，指觉醒、开悟；后来泛指认识的提高。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "澎湃",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "péngpài",
+  "definition": "形容波浪互相撞击；也比喻声势浩大、心情激动。",
+  "example": "听到这个消息，他心潮澎湃。",
+  "synonyms": [
+   "汹涌",
+   "激荡"
+  ],
+  "origin": "司马相如《上林赋》写水势“汹涌彭湃”，“彭湃”后写作“澎湃”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "浩瀚",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "hàohàn",
+  "definition": "形容水势或空间广大；也形容繁多。",
+  "example": "仰望浩瀚的星空，人显得多么渺小。",
+  "synonyms": [
+   "广阔",
+   "辽阔"
+  ],
+  "origin": "“浩”“瀚”都从水，本形容水大无边。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "璀璨",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "cuǐcàn",
+  "definition": "形容珠玉等光彩鲜明。",
+  "example": "城市的夜景灯火璀璨。",
+  "synonyms": [
+   "灿烂",
+   "辉煌"
+  ],
+  "origin": "本形容玉石的光泽，后泛指光彩夺目，如“璀璨的文明”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "苍茫",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "cāngmáng",
+  "definition": "空阔辽远，没有边际。",
+  "example": "暮色苍茫，群山连绵。",
+  "synonyms": [
+   "辽阔",
+   "苍莽"
+  ],
+  "origin": "“苍”是青色，“茫”是无边无际；古诗常用它来写原野、大海和暮色。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "料峭",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "liàoqiào",
+  "definition": "形容春天微寒。",
+  "example": "春寒料峭，出门要多穿一件。",
+  "synonyms": [
+   "微寒",
+   "寒冷"
+  ],
+  "origin": "苏轼《定风波》：“料峭春风吹酒醒，微冷。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "熹微",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "xīwēi",
+  "definition": "（阳光）微弱、暗淡。",
+  "example": "晨光熹微，鸟儿开始鸣叫。",
+  "synonyms": [
+   "微弱",
+   "朦胧"
+  ],
+  "origin": "陶渊明《归去来兮辞》：“问征夫以前路，恨晨光之熹微。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "罄竹难书",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "qìng zhú nán shū",
+  "definition": "用尽竹子做竹简也写不完，形容罪行极多。",
+  "example": "侵略者的罪行罄竹难书。",
+  "synonyms": [
+   "擢发难数",
+   "恶贯满盈"
+  ],
+  "origin": "《吕氏春秋·明理》说乱国之事“尽荆越之竹犹不能书”；隋末李密讨伐隋炀帝的檄文有“罄南山之竹，书罪未穷”。注意：只用于罪行，不能用来夸好事。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "莘莘学子",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "shēn shēn xué zǐ",
+  "definition": "众多的学生。",
+  "example": "每年高考，莘莘学子走进考场。",
+  "synonyms": [
+   "芸芸学子",
+   "众多学生"
+  ],
+  "origin": "“莘莘”是众多的样子，读 shēn shēn。既然本身表示“众多”，就不能说“一位莘莘学子”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "差强人意",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "chā qiáng rén yì",
+  "definition": "大体上还能使人满意。",
+  "example": "这次的成绩差强人意，还有提高的空间。",
+  "synonyms": [
+   "尚可",
+   "过得去"
+  ],
+  "origin": "《后汉书·吴汉传》：光武帝称赞吴汉“吴公差强人意”。“差”是稍微，“强”是振奋。常被误用为“不能令人满意”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "空穴来风",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "kōng xué lái fēng",
+  "definition": "原比喻消息和传说不是没有原因的；现多指消息毫无根据。",
+  "example": "这则传闻并非空穴来风。",
+  "synonyms": [
+   "事出有因",
+   "捕风捉影"
+  ],
+  "origin": "宋玉《风赋》：“枳句来巢，空穴来风。”有空洞才有风进来，本义是事出有因，现代用法却常常相反。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "七月流火",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "qī yuè liú huǒ",
+  "definition": "农历七月大火星西移，天气开始转凉。",
+  "example": "七月流火，暑气渐消。",
+  "synonyms": [
+   "秋意渐浓",
+   "暑去秋来"
+  ],
+  "origin": "出自《诗经·豳风·七月》：“七月流火，九月授衣。”“火”指心宿二（大火星）。现在常被误用来形容天气炎热。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "美轮美奂",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "měi lún měi huàn",
+  "definition": "形容建筑物高大华美。",
+  "example": "新落成的歌剧院美轮美奂。",
+  "synonyms": [
+   "富丽堂皇",
+   "金碧辉煌"
+  ],
+  "origin": "出自《礼记·檀弓下》：晋国赵武新居落成，张老称赞“美哉轮焉，美哉奂焉”。“轮”指高大，“奂”指众多。本只用于建筑。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "首鼠两端",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "shǒu shǔ liǎng duān",
+  "definition": "在两者之间犹豫不决、动摇不定。",
+  "example": "在大是大非面前，不能首鼠两端。",
+  "synonyms": [
+   "犹豫不决",
+   "模棱两可"
+  ],
+  "origin": "出自《史记·魏其武安侯列传》。“首鼠”一说即“首施”，是迟疑不决的样子；俗说老鼠出洞时探头探脑，可备一说。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "明日黄花",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "míng rì huáng huā",
+  "definition": "比喻过时的事物。",
+  "example": "这条新闻早已是明日黄花。",
+  "synonyms": [
+   "过眼云烟",
+   "时过境迁"
+  ],
+  "origin": "苏轼《九日次韵王巩》：“相逢不用忙归去，明日黄花蝶也愁。”重阳过后，菊花就不再应景。常被误说成“昨日黄花”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "不刊之论",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "bù kān zhī lùn",
+  "definition": "比喻不能改动或不可磨灭的言论。",
+  "example": "这条原则已成为业界的不刊之论。",
+  "synonyms": [
+   "至理名言",
+   "金科玉律"
+  ],
+  "origin": "古代在竹简上写字，写错就用刀削去，叫“刊”。“不刊”就是一个字也不用削改。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
+ }
+]
