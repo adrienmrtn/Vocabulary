@@ -2074,5 +2074,1115 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "hr-ahilova-peta",
+  "expression": "Ahilova peta",
+  "meaning": "Najslabija točka.",
+  "level": 1,
+  "theme": "war",
+  "era": "Antika",
+  "hook": "Zašto je neranjivi junak imao jedno slabo mjesto?",
+  "story": [
+   {
+    "title": "Rijeka Stiks",
+    "text": "Po kasnijoj inačici mita majka Tetida uronila ga je u rijeku Stiks kako bi bio besmrtan."
+   },
+   {
+    "title": "Majčini prsti",
+    "text": "Držala ga je za petu, koju voda nije dotaknula."
+   },
+   {
+    "title": "Parisova strijela",
+    "text": "Pod Trojom ga je Parisova strijela pogodila upravo u petu."
+   }
+  ],
+  "today": "Tako zovemo slabost koja može sve uništiti.",
+  "examples": [
+   "Obrana je Ahilova peta momčadi.",
+   "Njegova Ahilova peta je nestrpljivost."
+  ],
+  "quiz": {
+   "question": "Tko je ubio Ahila?",
+   "choices": [
+    "Paris",
+    "Hektor",
+    "Odisej"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-gordijski-cvor",
+  "expression": "Presjeći gordijski čvor",
+  "meaning": "Riješiti zamršen problem jednim odlučnim potezom.",
+  "level": 2,
+  "theme": "court",
+  "era": "333. pr. Kr.",
+  "hook": "Kako je Aleksandar Veliki riješio zagonetku koju nitko nije znao riješiti?",
+  "story": [
+   {
+    "title": "Kola",
+    "text": "U gradu Gordiju stajala su stara kraljevska kola vezana neobično zamršenim čvorom."
+   },
+   {
+    "title": "Proročanstvo",
+    "text": "Tko ga razveže, vladat će Azijom."
+   },
+   {
+    "title": "Mač",
+    "text": "Godine 333. pr. Kr. Aleksandar ga je, prema poznatoj inačici, jednostavno presjekao mačem."
+   }
+  ],
+  "today": "Tako kažemo za hrabro, jednostavno rješenje.",
+  "examples": [
+   "Nova direktorica presjekla je gordijski čvor.",
+   "Umjesto dugih pregovora presjekli su gordijski čvor."
+  ],
+  "quiz": {
+   "question": "Što je trebao dobiti onaj tko razveže čvor?",
+   "choices": [
+    "Vlast nad Azijom",
+    "Ruku princeze",
+    "Zlatno runo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-augijeve-stale",
+  "expression": "Augijeve štale",
+  "meaning": "Strašan nered, zapušteno stanje.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Kako je Heraklo očistio štale u kojima se godinama nije čistilo?",
+  "story": [
+   {
+    "title": "Zadatak",
+    "text": "Jedan od dvanaest Heraklovih zadataka bio je u jednom danu očistiti štale kralja Augije."
+   },
+   {
+    "title": "Tisuće grla",
+    "text": "U njima je bilo na tisuće grla stoke, a gnoj se nije iznosio godinama."
+   },
+   {
+    "title": "Rijeke",
+    "text": "Heraklo je skrenuo dvije rijeke i pustio ih kroz štale."
+   }
+  ],
+  "today": "Tako kažemo za mjesto ili ured u kojem vlada nered.",
+  "examples": [
+   "Njegova soba su Augijeve štale.",
+   "Novi ministar naslijedio je Augijeve štale."
+  ],
+  "quiz": {
+   "question": "Kako je Heraklo očistio štale?",
+   "choices": [
+    "Skrenuo je rijeke",
+    "Spalio ih je",
+    "Naredio robovima"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-sizifov-posao",
+  "expression": "Sizifov posao",
+  "meaning": "Beskrajan, uzaludan trud.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Zašto Sizif i danas gura kamen?",
+  "story": [
+   {
+    "title": "Kazna",
+    "text": "Kralj Sizif prema mitu prevario je bogove, pa čak i smrt."
+   },
+   {
+    "title": "Kamen",
+    "text": "U podzemlju mora gurati golem kamen uzbrdo. Tik pod vrhom kamen mu se uvijek otkotrlja."
+   },
+   {
+    "title": "Camus",
+    "text": "Filozof Albert Camus napisao je da Sizifa moramo zamisliti sretnim."
+   }
+  ],
+  "today": "Tako kažemo za posao koji nikad ne završava.",
+  "examples": [
+   "Pospremanje s malom djecom Sizifov je posao.",
+   "Borba s birokracijom Sizifov je posao."
+  ],
+  "quiz": {
+   "question": "Što Sizif mora raditi?",
+   "choices": [
+    "Gurati kamen uzbrdo",
+    "Nositi vodu u situ",
+    "Čuvati stado"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-tantalove-muke",
+  "expression": "Tantalove muke",
+  "meaning": "Patnja zbog nečega željenog što je nadohvat, a nedostižno.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Antika",
+  "hook": "Što je trpio kralj koji je stajao u vodi i umirao od žeđi?",
+  "story": [
+   {
+    "title": "Zločin",
+    "text": "Kralj Tantal prema mitu kušao je sveznanje bogova."
+   },
+   {
+    "title": "Kazna",
+    "text": "U podzemlju stoji do vrata u vodi ispod stabla s plodovima."
+   },
+   {
+    "title": "Nedostižno",
+    "text": "Kad se sagne piti, voda se povuče. Kad posegne za plodom, grane se podignu."
+   }
+  ],
+  "today": "Tako kažemo za mučnu blizinu nečega nedostižnog.",
+  "examples": [
+   "Dijeta pokraj slastičarnice prave su Tantalove muke.",
+   "Čekanje rezultata bile su Tantalove muke."
+  ],
+  "quiz": {
+   "question": "Gdje stoji Tantal?",
+   "choices": [
+    "U vodi ispod voćke",
+    "Na planini",
+    "U labirintu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-pandorina-kutija",
+  "expression": "Otvoriti Pandorinu kutiju",
+  "meaning": "Pokrenuti niz nepredviđenih nevolja.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antika",
+  "hook": "Što je bilo u posudi koju žena nije smjela otvoriti?",
+  "story": [
+   {
+    "title": "Dar bogova",
+    "text": "Prema Heziodu Zeus je na zemlju poslao Pandoru s posudom koju nije smjela otvoriti."
+   },
+   {
+    "title": "Znatiželja",
+    "text": "Pandora ju je otvorila i iz nje su izletjela sva zla svijeta."
+   },
+   {
+    "title": "Nada",
+    "text": "Na dnu je ostala samo nada."
+   }
+  ],
+  "today": "Tako kažemo za odluku koja pokrene lanac problema.",
+  "examples": [
+   "Tim zakonom otvorili su Pandorinu kutiju.",
+   "To pitanje otvorilo je Pandorinu kutiju."
+  ],
+  "quiz": {
+   "question": "Što je ostalo na dnu?",
+   "choices": [
+    "Nada",
+    "Ljubav",
+    "Mudrost"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-arijadnina-nit",
+  "expression": "Arijadnina nit",
+  "meaning": "Vodilja koja pomaže izaći iz labirinta ili zamršene situacije.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Kako je Tezej izašao iz labirinta?",
+  "story": [
+   {
+    "title": "Labirint",
+    "text": "Na Kreti je u labirintu živio Minotaur, pola čovjek, pola bik."
+   },
+   {
+    "title": "Klupko",
+    "text": "Kraljeva kći Arijadna dala je Tezeju klupko konca. Odmotavao ga je za sobom."
+   },
+   {
+    "title": "Put natrag",
+    "text": "Nakon pobjede nad čudovištem vratio se van prateći nit."
+   }
+  ],
+  "today": "Tako kažemo za vodilju koja pomaže pronaći rješenje.",
+  "examples": [
+   "To pismo bilo je Arijadnina nit istrage.",
+   "Treba mi neka Arijadnina nit u tim propisima."
+  ],
+  "quiz": {
+   "question": "Tko je dao Tezeju nit?",
+   "choices": [
+    "Arijadna",
+    "Medeja",
+    "Atena"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-prokrustova-postelja",
+  "expression": "Prokrustova postelja",
+  "meaning": "Nasilno prilagođavanje svega jednom kalupu.",
+  "level": 3,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Kako je razbojnik Prokrust ugošćivao putnike?",
+  "story": [
+   {
+    "title": "Postelja",
+    "text": "Prema grčkom mitu Prokrust je putnicima nudio prenoćište."
+   },
+   {
+    "title": "Okrutna mjera",
+    "text": "Kome je bio kraći, istezao mu je udove. Kome dulji, odsijecao mu ih je."
+   },
+   {
+    "title": "Kraj",
+    "text": "Junak Tezej kaznio ga je na isti način."
+   }
+  ],
+  "today": "Tako kažemo za pravila koja stvarnost guraju u unaprijed zadan oblik.",
+  "examples": [
+   "Nastavni plan Prokrustova je postelja za darovitu djecu.",
+   "Tablice su Prokrustova postelja za složenu stvarnost."
+  ],
+  "quiz": {
+   "question": "Tko je kaznio Prokrusta?",
+   "choices": [
+    "Tezej",
+    "Heraklo",
+    "Perzej"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-izmedu-scile-i-haribde",
+  "expression": "Između Scile i Haribde",
+  "meaning": "Između dviju jednako velikih opasnosti.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Antika",
+  "hook": "Kuda je plovio Odisej između dvaju čudovišta?",
+  "story": [
+   {
+    "title": "Tjesnac",
+    "text": "U Homerovoj *Odiseji* Odisej mora ploviti tjesnacem gdje s jedne strane vreba šesteroglava Scila."
+   },
+   {
+    "title": "Vir",
+    "text": "S druge strane je Haribda, vir koji guta brodove."
+   },
+   {
+    "title": "Izbor",
+    "text": "Odisej bira manje zlo i plovi bliže Scili."
+   }
+  ],
+  "today": "Tako kažemo za izbor između dvaju zala.",
+  "examples": [
+   "Tvrtka je između Scile i Haribde.",
+   "Našao se između Scile i Haribde."
+  ],
+  "quiz": {
+   "question": "Što je Haribda?",
+   "choices": [
+    "Vir",
+    "Zmaj",
+    "Hrid"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-krokodilske-suze",
+  "expression": "Krokodilske suze",
+  "meaning": "Hinjena, lažna sućut.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Srednji vijek",
+  "hook": "Plače li krokodil nad svojom žrtvom?",
+  "story": [
+   {
+    "title": "Bestijariji",
+    "text": "Srednjovjekovne knjige o dalekim zemljama tvrdile su da krokodil plače dok proždire čovjeka."
+   },
+   {
+    "title": "Lažna tuga",
+    "text": "Plač grabežljivca nad plijenom postao je slika licemjerja."
+   },
+   {
+    "title": "Biologija",
+    "text": "Krokodilima tijekom jela doista suze oči, ali ne od tuge."
+   }
+  ],
+  "today": "Tako kažemo za nekoga tko glumi suosjećanje.",
+  "examples": [
+   "Ne roni krokodilske suze.",
+   "Ronio je krokodilske suze nad zatvorenom tvornicom."
+  ],
+  "quiz": {
+   "question": "Što znače krokodilske suze?",
+   "choices": [
+    "Hinjenu tugu",
+    "Veliku radost",
+    "Iskrenu tugu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-labudi-pjev",
+  "expression": "Labuđi pjev",
+  "meaning": "Posljednje djelo ili nastup pred kraj.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antika",
+  "hook": "Zašto bi labud pjevao pred smrt?",
+  "story": [
+   {
+    "title": "Vjerovanje",
+    "text": "Stari Grci vjerovali su da labud, Apolonova ptica, najljepše pjeva neposredno prije smrti."
+   },
+   {
+    "title": "Sokrat",
+    "text": "U Platonovu *Fedonu* Sokrat kaže da labudovi pjevaju od radosti jer odlaze k bogu."
+   },
+   {
+    "title": "Posljednje djelo",
+    "text": "Tako se labuđim pjevom počelo nazivati posljednje umjetnikovo djelo."
+   }
+  ],
+  "today": "Tako kažemo za posljednji koncert ili knjigu.",
+  "examples": [
+   "Taj koncert bio je njegov labuđi pjev.",
+   "Posljednji roman bio je labuđi pjev pisca."
+  ],
+  "quiz": {
+   "question": "Čija je ptica bio labud?",
+   "choices": [
+    "Apolonova",
+    "Aresova",
+    "Posejdonova"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-kruha-i-igara",
+  "expression": "Kruha i igara",
+  "meaning": "Narod želi samo hranu i zabavu, a ne politiku.",
+  "level": 2,
+  "theme": "stage",
+  "era": "2. stoljeće",
+  "hook": "Čime su rimski carevi kupovali mir?",
+  "story": [
+   {
+    "title": "Satira",
+    "text": "Juvenal se rugao da rimski narod želi samo dvije stvari: kruha i igara."
+   },
+   {
+    "title": "Dijeljenje",
+    "text": "Carevi su dijelili žito i priređivali utrke u Circus Maximusu i borbe gladijatora."
+   },
+   {
+    "title": "Politika",
+    "text": "Tako su odvraćali pozornost od državnih poslova."
+   }
+  ],
+  "today": "Tako kažemo za zabavu koja treba odvući ljude od važnih stvari.",
+  "examples": [
+   "Prije izbora samo fešte? Kruha i igara.",
+   "Televizija nam daje kruha i igara."
+  ],
+  "quiz": {
+   "question": "Gdje su se u Rimu održavale utrke kola?",
+   "choices": [
+    "U Circus Maximusu",
+    "U Panteonu",
+    "Na Kapitolu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-lavovski-dio",
+  "expression": "Lavovski dio",
+  "meaning": "Najveći dio.",
+  "level": 1,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Kako je lav podijelio plijen s drugim životinjama?",
+  "story": [
+   {
+    "title": "Basna",
+    "text": "U Fedrovoj basni lav lovi zajedno s kravom, kozom i ovcom."
+   },
+   {
+    "title": "Dioba",
+    "text": "Plijen dijeli na četiri dijela. Prvi uzima kao kralj, drugi kao ortak, treći kao najjači."
+   },
+   {
+    "title": "Prijetnja",
+    "text": "Tko dirne četvrti, neka se čuva."
+   }
+  ],
+  "today": "Danas tako kažemo jednostavno za najveći dio.",
+  "examples": [
+   "Lavovski dio proračuna progutalo je oglašavanje.",
+   "Lavovski dio posla obavila je Ana."
+  ],
+  "quiz": {
+   "question": "Tko je napisao basnu o lavovskoj diobi?",
+   "choices": [
+    "Fedro",
+    "Homer",
+    "Vergilije"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-izgubljeni-sin",
+  "expression": "Izgubljeni sin",
+  "meaning": "Onaj tko je proćerdao imetak ili otišao pa se pokajnički vraća.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. stoljeće",
+  "hook": "Zašto je otac priredio gozbu sinu koji je sve proćerdao?",
+  "story": [
+   {
+    "title": "Prispodoba",
+    "text": "U Lukinu evanđelju mlađi sin traži svoj dio nasljedstva i proćerda ga u tuđini."
+   },
+   {
+    "title": "Kod svinja",
+    "text": "Kad zavlada glad, čuva svinje i zavidi im na hrani. Odluči se vratiti."
+   },
+   {
+    "title": "Gozba",
+    "text": "Otac mu potrči ususret i zapovjedi da se zakolje ugojeno tele."
+   }
+  ],
+  "today": "Danas tako u šali kažemo nekome tko se vraća nakon dugo vremena.",
+  "examples": [
+   "Izgubljeni sin opet je kod kuće!",
+   "U tvrtku se vratio kao izgubljeni sin."
+  ],
+  "quiz": {
+   "question": "Što je učinio otac?",
+   "choices": [
+    "Priredio gozbu",
+    "Otjerao ga",
+    "Poslao ga raditi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-obecana-zemlja",
+  "expression": "Obećana zemlja",
+  "meaning": "Mjesto koje bi trebalo ispuniti sve snove.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antika",
+  "hook": "Kako je biblijska zemlja postala cilj svih sanjara?",
+  "story": [
+   {
+    "title": "Mojsije",
+    "text": "Prema Bibliji Bog je Izraelcima obećao zemlju kojom teče mlijeko i med."
+   },
+   {
+    "title": "Pogled s gore",
+    "text": "Mojsije sam nije ušao u nju: vidio ju je samo s gore Nebo."
+   },
+   {
+    "title": "Iseljenici",
+    "text": "Obećanom zemljom poslije se zvalo svako mjesto nade, i Amerika za hrvatske iseljenike."
+   }
+  ],
+  "today": "Tako kažemo za mjesto koje mami obećanjem boljeg života.",
+  "examples": [
+   "Za programere Silicijska dolina je obećana zemlja.",
+   "Tražili su svoju obećanu zemlju preko oceana."
+  ],
+  "quiz": {
+   "question": "Odakle je Mojsije vidio obećanu zemlju?",
+   "choices": [
+    "S gore Nebo",
+    "Iz Jeruzalema",
+    "Iz Egipta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-mana-s-neba",
+  "expression": "Kao mana s neba",
+  "meaning": "Neočekivana i vrlo dobrodošla pomoć.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antika",
+  "hook": "Što su Izraelci jeli četrdeset godina u pustinji?",
+  "story": [
+   {
+    "title": "Glad",
+    "text": "Prema Knjizi Izlaska Izraelci su u pustinji gunđali od gladi."
+   },
+   {
+    "title": "Jutarnje čudo",
+    "text": "Svako jutro na tlu je ležala bijela hrana, slatka kao med. Nazvali su je mana."
+   },
+   {
+    "title": "Pomoć odozgo",
+    "text": "Od tada kao mana s neba stiže sve što pomogne u nevolji."
+   }
+  ],
+  "today": "Tako kažemo za pomoć koja stigne baš na vrijeme.",
+  "examples": [
+   "Taj posao stigao je kao mana s neba.",
+   "Plaća mi je došla kao mana s neba."
+  ],
+  "quiz": {
+   "question": "Kakva je bila mana?",
+   "choices": [
+    "Slatka kao med",
+    "Slana",
+    "Kisela"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-zlatno-tele",
+  "expression": "Klanjati se zlatnom teletu",
+  "meaning": "Obožavati novac i bogatstvo.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antika",
+  "hook": "Što su Izraelci učinili dok je Mojsije bio na Sinaju?",
+  "story": [
+   {
+    "title": "Čekanje",
+    "text": "Kad se Mojsije dugo nije vraćao s gore Sinaj, narod je izgubio strpljenje."
+   },
+   {
+    "title": "Idol",
+    "text": "Aron je skupio zlatne naušnice i od njih izlio tele. Narod mu se klanjao."
+   },
+   {
+    "title": "Gnjev",
+    "text": "Mojsije je sišao s pločama zakona, razbio ih i spalio tele."
+   }
+  ],
+  "today": "Tako kažemo za nekoga kome je novac sve.",
+  "examples": [
+   "Cijela se tvrtka klanja zlatnom teletu.",
+   "Ne klanjaj se zlatnom teletu."
+  ],
+  "quiz": {
+   "question": "Od čega je tele izliveno?",
+   "choices": [
+    "Od zlatnih naušnica",
+    "Od novčića",
+    "Od zvona"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-nositi-sove-u-atenu",
+  "expression": "Nositi sove u Atenu",
+  "meaning": "Donositi nešto onamo gdje toga ima u izobilju.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Antika",
+  "hook": "Zašto bi u Ateni bilo previše sova?",
+  "story": [
+   {
+    "title": "Božica",
+    "text": "Sova je bila ptica božice Atene, zaštitnice grada."
+   },
+   {
+    "title": "Novac",
+    "text": "Atenski srebrni novčić nosio je sovu, pa su se novčići i zvali sove."
+   },
+   {
+    "title": "Komedija",
+    "text": "Aristofan se u komediji *Ptice* šali s nošenjem sova u Atenu."
+   }
+  ],
+  "today": "Tako kažemo za suvišan trud.",
+  "examples": [
+   "Učiti njega kuhati? To je nositi sove u Atenu.",
+   "Prodavati pijesak u Sahari znači nositi sove u Atenu."
+  ],
+  "quiz": {
+   "question": "Čija je ptica bila sova?",
+   "choices": [
+    "Atenina",
+    "Zeusova",
+    "Apolonova"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-medvjeda-usluga",
+  "expression": "Medvjeđa usluga",
+  "meaning": "Pomoć koja više šteti nego koristi.",
+  "level": 2,
+  "theme": "farm",
+  "era": "17. stoljeće",
+  "hook": "Kako je medvjed pomogao prijatelju?",
+  "story": [
+   {
+    "title": "Basna",
+    "text": "U La Fontaineovoj basni medvjed prati vrtlara i čuva ga dok spava."
+   },
+   {
+    "title": "Muha",
+    "text": "Na lice spavača sleti muha. Medvjed je želi otjerati."
+   },
+   {
+    "title": "Kamen",
+    "text": "Baci na nju velik kamen i ubije muhu, ali i prijatelja."
+   }
+  ],
+  "today": "Tako kažemo za dobronamjernu pomoć koja šteti.",
+  "examples": [
+   "Tim savjetom učinio si mi medvjeđu uslugu.",
+   "Taj zakon radnicima je medvjeđa usluga."
+  ],
+  "quiz": {
+   "question": "Što je medvjed bacio na muhu?",
+   "choices": [
+    "Kamen",
+    "Granu",
+    "Lonac"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-kiselo-grozde",
+  "expression": "Kiselo grožđe",
+  "meaning": "Omalovažavanje onoga što ne možemo dobiti.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Antika",
+  "hook": "Zašto je lisica rekla da je grožđe kiselo?",
+  "story": [
+   {
+    "title": "Basna",
+    "text": "U Ezopovoj basni lisica ugleda zrelo grožđe visoko na lozi."
+   },
+   {
+    "title": "Neuspjeh",
+    "text": "Skače i skače, ali ga ne dohvati."
+   },
+   {
+    "title": "Izgovor",
+    "text": "Ode i kaže: ionako je kiselo."
+   }
+  ],
+  "today": "Tako kažemo kad netko omalovažava ono što nije postigao.",
+  "examples": [
+   "Kaže da posao nije ni htio? Kiselo grožđe.",
+   "To je samo kiselo grožđe."
+  ],
+  "quiz": {
+   "question": "Koja je životinja u basni?",
+   "choices": [
+    "Lisica",
+    "Vuk",
+    "Medvjed"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-ni-riba-ni-meso",
+  "expression": "Ni riba ni meso",
+  "meaning": "Ni jedno ni drugo, neodređeno.",
+  "level": 1,
+  "theme": "church",
+  "era": "Srednji vijek",
+  "hook": "Kakve veze ima post s neodlučnim ljudima?",
+  "story": [
+   {
+    "title": "Post",
+    "text": "Crkva je stoljećima propisivala dane posta kad se nije smjelo jesti meso, ali riba jest."
+   },
+   {
+    "title": "Kalendar",
+    "text": "Svako jelo moralo je pripadati jednoj strani: riba za post, meso za ostale dane."
+   },
+   {
+    "title": "Nesvrstano",
+    "text": "Što nije bilo ni riba ni meso, nije pripadalo nigdje."
+   }
+  ],
+  "today": "Tako kažemo za nešto bez jasnog karaktera.",
+  "examples": [
+   "Taj prijedlog nije ni riba ni meso.",
+   "Film je ni riba ni meso."
+  ],
+  "quiz": {
+   "question": "Što se smjelo jesti u dane posta?",
+   "choices": [
+    "Ribu",
+    "Meso",
+    "Divljač"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-pocivati-na-lovorikama",
+  "expression": "Počivati na lovorikama",
+  "meaning": "Ne truditi se više nakon uspjeha.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Zašto je lovorov vijenac postao nagrada?",
+  "story": [
+   {
+    "title": "Apolon",
+    "text": "Lovor je bio posvećen bogu Apolonu. Na pitijskim igrama pobjednike su krunili lovorovim vijencem."
+   },
+   {
+    "title": "Rim",
+    "text": "I rimski pobjednici nosili su lovor."
+   },
+   {
+    "title": "Odmor",
+    "text": "Tko počiva na lovorikama, zadovoljava se starom slavom."
+   }
+  ],
+  "today": "Tako kažemo za nekoga tko nakon uspjeha zaspe.",
+  "examples": [
+   "Nakon pobjede ne smijemo počivati na lovorikama.",
+   "Tvrtka je predugo počivala na lovorikama."
+  ],
+  "quiz": {
+   "question": "Kojem je bogu bio posvećen lovor?",
+   "choices": [
+    "Apolonu",
+    "Zeusu",
+    "Aresu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-iza-devet-gora",
+  "expression": "Iza devet gora",
+  "meaning": "Jako daleko, u zemlji iz bajke.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Usmena predaja",
+  "hook": "Gdje leži zemlja iz bajki?",
+  "story": [
+   {
+    "title": "Početak bajke",
+    "text": "Hrvatske i druge slavenske bajke često počinju: iza devet gora i devet voda."
+   },
+   {
+    "title": "Broj",
+    "text": "Devet je čarobni broj koji znači jako daleko."
+   },
+   {
+    "title": "Danas",
+    "text": "Izraz koristimo za nešto udaljeno ili nestvarno."
+   }
+  ],
+  "today": "Tako kažemo za nešto jako daleko.",
+  "examples": [
+   "Njezino selo je iza devet gora.",
+   "Rješenje je još iza devet gora."
+  ],
+  "quiz": {
+   "question": "Koji je broj čaroban u ovom izrazu?",
+   "choices": [
+    "Devet",
+    "Tri",
+    "Sedam"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-prava-odiseja",
+  "expression": "Prava odiseja",
+  "meaning": "Dugo putovanje puno prepreka.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Antika",
+  "hook": "Koliko se dugo Odisej vraćao kući?",
+  "story": [
+   {
+    "title": "Rat",
+    "text": "Nakon desetogodišnjeg Trojanskog rata Odisej je krenuo kući na Itaku."
+   },
+   {
+    "title": "Prepreke",
+    "text": "Put je trajao još deset godina: kiklop, sirene, čarobnica Kirka, brodolomi."
+   },
+   {
+    "title": "Povratak",
+    "text": "Kod kuće ga je čekala vjerna Penelopa."
+   }
+  ],
+  "today": "Tako kažemo za dugo i zamršeno putovanje.",
+  "examples": [
+   "Put kući bio je prava odiseja.",
+   "Sređivanje papira bila je prava odiseja."
+  ],
+  "quiz": {
+   "question": "Tko je čekao Odiseja?",
+   "choices": [
+    "Penelopa",
+    "Helena",
+    "Kirka"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-herkulovski-posao",
+  "expression": "Herkulovski posao",
+  "meaning": "Iznimno težak zadatak.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Koliko je zadataka morao obaviti Heraklo?",
+  "story": [
+   {
+    "title": "Pokora",
+    "text": "Heraklo, kod Rimljana Herkul, morao je kao pokoru obaviti dvanaest zadataka."
+   },
+   {
+    "title": "Zadaci",
+    "text": "Ubio je nemejskog lava, hidru, očistio Augijeve štale i donio jabuke Hesperida."
+   },
+   {
+    "title": "Danas",
+    "text": "Herkulovski posao zahtijeva nadljudsku snagu."
+   }
+  ],
+  "today": "Tako kažemo za vrlo težak zadatak.",
+  "examples": [
+   "Obnova kuće bila je herkulovski posao.",
+   "Popis arhiva herkulovski je posao."
+  ],
+  "quiz": {
+   "question": "Koliko je zadataka obavio Heraklo?",
+   "choices": [
+    "Dvanaest",
+    "Sedam",
+    "Tri"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-nositi-drva-u-sumu",
+  "expression": "Nositi drva u šumu",
+  "meaning": "Raditi nešto potpuno suvišno.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1. st. pr. Kr.",
+  "hook": "Tko se prvi narugao nošenju drva u šumu?",
+  "story": [
+   {
+    "title": "Horacije",
+    "text": "U jednoj satiri Horacije piše da je dodavati nešto velikoj grčkoj književnosti isto što i nositi drva u šumu."
+   },
+   {
+    "title": "Slika",
+    "text": "Šuma ima drva i previše. Tko ih onamo nosi, uzalud se trudi."
+   },
+   {
+    "title": "Rođaci",
+    "text": "Engleski kaže ugljen u Newcastle, a Grci sove u Atenu."
+   }
+  ],
+  "today": "Tako kažemo za suvišan trud.",
+  "examples": [
+   "Objašnjavati mu to je nositi drva u šumu.",
+   "Kupovati joj cvijeće? Ona ima cvjećarnicu, to je nositi drva u šumu."
+  ],
+  "quiz": {
+   "question": "Koji rimski pjesnik koristi tu sliku?",
+   "choices": [
+    "Horacije",
+    "Ovidije",
+    "Ciceron"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-izmedu-cekica-i-nakovnja",
+  "expression": "Između čekića i nakovnja",
+  "meaning": "U teškom položaju između dviju sila.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Kovački zanat",
+  "hook": "Što se događa s komadom željeza u kovačnici?",
+  "story": [
+   {
+    "title": "Kovačnica",
+    "text": "Kovač stavlja užareno željezo na nakovanj i udara ga čekićem."
+   },
+   {
+    "title": "Pritisak",
+    "text": "Željezo nema kamo pobjeći: s jedne strane udara čekić, s druge je tvrdi nakovanj."
+   },
+   {
+    "title": "Ljudi",
+    "text": "Tako se osjeća onaj tko je pritisnut s dviju strana."
+   }
+  ],
+  "today": "Tako kažemo za nekoga tko je pod pritiskom s obje strane.",
+  "examples": [
+   "Šef smjene je između čekića i nakovnja.",
+   "Mala zemlja našla se između čekića i nakovnja."
+  ],
+  "quiz": {
+   "question": "Na čemu kovač kuje željezo?",
+   "choices": [
+    "Na nakovnju",
+    "Na stolu",
+    "Na kamenu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-zakopati-ratnu-sjekiru",
+  "expression": "Zakopati ratnu sjekiru",
+  "meaning": "Pomiriti se, okončati sukob.",
+  "level": 1,
+  "theme": "war",
+  "era": "18. stoljeće",
+  "hook": "Zašto bi se mir sklapao s lopatom?",
+  "story": [
+   {
+    "title": "Običaj",
+    "text": "Europski putnici u 18. stoljeću pisali su da neka plemena Sjeverne Amerike pri sklapanju mira simbolično zakopavaju oružje."
+   },
+   {
+    "title": "Simbol",
+    "text": "Zakopana sjekira znači da je rat završen."
+   },
+   {
+    "title": "Danas",
+    "text": "Izraz se proširio u mnoge jezike."
+   }
+  ],
+  "today": "Tako kažemo kad se dvije strane pomire.",
+  "examples": [
+   "Braća su napokon zakopala ratnu sjekiru.",
+   "Vrijeme je da zakopamo ratnu sjekiru."
+  ],
+  "quiz": {
+   "question": "Što se zakopavalo u znak mira?",
+   "choices": [
+    "Ratna sjekira",
+    "Luk i strijele",
+    "Bubanj"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-trun-i-brvno",
+  "expression": "Vidjeti trun u tuđem oku, a ne brvno u svome",
+  "meaning": "Zamjećivati tuđe sitne mane, a ne vidjeti svoje velike.",
+  "level": 2,
+  "theme": "church",
+  "era": "1. stoljeće",
+  "hook": "Kako je Isus opisao licemjerje?",
+  "story": [
+   {
+    "title": "Govor na gori",
+    "text": "U Matejevu evanđelju Isus pita: zašto gledaš trun u oku brata svoga, a brvna u svom oku ne opažaš?"
+   },
+   {
+    "title": "Pretjerivanje",
+    "text": "Slika je namjerno pretjerana: brvno je velika greda."
+   },
+   {
+    "title": "Pouka",
+    "text": "Prvo izvadi brvno iz svoga oka, pa ćeš vidjeti izvaditi trun iz bratova."
+   }
+  ],
+  "today": "Tako kažemo za one koji kritiziraju druge, a ne vide sebe.",
+  "examples": [
+   "Kritizira mene, a ne vidi brvno u svom oku.",
+   "Vidi trun u tuđem oku, a brvno u svome ne vidi."
+  ],
+  "quiz": {
+   "question": "Što je brvno?",
+   "choices": [
+    "Velika greda",
+    "Mala trunka",
+    "Kamenčić"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hr-glas-vapijuceg",
+  "expression": "Glas vapijućeg u pustinji",
+  "meaning": "Poziv ili upozorenje koje nitko ne sluša.",
+  "level": 2,
+  "theme": "church",
+  "era": "Antika",
+  "hook": "Tko je vikao u pustinji?",
+  "story": [
+   {
+    "title": "Izaija",
+    "text": "Prorok Izaija govori o glasu koji viče: pripravite put Gospodinu."
+   },
+   {
+    "title": "Ivan Krstitelj",
+    "text": "Evanđelja te riječi primjenjuju na Ivana Krstitelja, koji propovijeda u pustinji."
+   },
+   {
+    "title": "Pomak",
+    "text": "Danas izraz znači uzaludan poziv koji ostaje bez odjeka."
+   }
+  ],
+  "today": "Tako kažemo za upozorenja koja nitko ne čuje.",
+  "examples": [
+   "Njegova upozorenja bila su glas vapijućeg u pustinji.",
+   "Ekolozi su dugo bili glas vapijućeg u pustinji."
+  ],
+  "quiz": {
+   "question": "Na koga evanđelja primjenjuju te riječi?",
+   "choices": [
+    "Na Ivana Krstitelja",
+    "Na Petra",
+    "Na Pavla"
+   ],
+   "answer": 0
+  }
  }
 ]
