@@ -133,6 +133,7 @@ section("Versions") do
       puts "       #{l['locale'].ljust(7)} description #{present(l['description'])}, keywords #{present(l['keywords'])}" \
            ", support #{present(l['supportUrl'])}, promo #{present(l['promotionalText'])}" \
            ", screenshots #{shots.empty? ? 'NONE' : shots.join(' ')}"
+      puts "         keywords: #{l['keywords']}" unless l['keywords'].to_s.strip.empty?
     end
   end
 end
