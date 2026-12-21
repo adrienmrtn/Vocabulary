@@ -298,5 +298,75 @@
    "en": "The Republic of Croatia is hereby proclaimed a sovereign and independent state.",
    "fr": "La République de Croatie est proclamée État souverain et indépendant."
   }
+ },
+ "hu-petofi-nemzeti-dal-1848": {
+  "lang": "hu",
+  "place": "Pest, 1848. március 15.",
+  "full": false,
+  "text": "Talpra magyar, hí a haza!\nItt az idő, most vagy soha!\nRabok legyünk vagy szabadok?\nEz a kérdés, válasszatok!\nA magyarok istenére\nEsküszünk,\nEsküszünk, hogy rabok tovább\nNem leszünk!",
+  "translations": {
+   "en": "Rise, Magyar, the homeland calls!\nThe time is here, now or never!\nShall we be slaves or free?\nThis is the question, choose!\nBy the God of the Hungarians\nWe swear,\nWe swear that we will be slaves\nNo longer!",
+   "fr": "Debout, Hongrois, la patrie appelle !\nVoici l'heure, maintenant ou jamais !\nSerons-nous esclaves ou libres ?\nVoilà la question, choisissez !\nPar le Dieu des Hongrois,\nNous jurons,\nNous jurons que nous ne serons\nPlus esclaves !"
+  }
+ },
+ "hu-12-pont-1848": {
+  "lang": "hu",
+  "place": "Pest, 1848. március 15.",
+  "full": false,
+  "text": "Mit kíván a magyar nemzet. Legyen béke, szabadság és egyetértés.",
+  "translations": {
+   "en": "What the Hungarian nation wants. Let there be peace, liberty and concord.",
+   "fr": "Ce que veut la nation hongroise. Que règnent la paix, la liberté et la concorde."
+  }
+ },
+ "hu-kossuth-megadjuk-1848": {
+  "lang": "hu",
+  "place": "Pest, országgyűlés, 1848. július 11.",
+  "full": false,
+  "text": "Leborulok a nemzet nagysága előtt!",
+  "translations": {
+   "en": "I bow down before the greatness of the nation!",
+   "fr": "Je m'incline devant la grandeur de la nation !"
+  }
+ },
+ "hu-batthyany-1849": {
+  "lang": "hu",
+  "place": "Pest, 1849. október 6.",
+  "full": false,
+  "text": "Éljen a haza!",
+  "translations": {
+   "en": "Long live the homeland!",
+   "fr": "Vive la patrie !"
+  }
+ },
+ "hu-nagy-imre-elvtarsak-1956": {
+  "lang": "hu",
+  "place": "Budapest, Parlament, 1956. október 23.",
+  "full": false,
+  "text": "– Elvtársak!\n– Nem vagyunk elvtársak!",
+  "translations": {
+   "en": "\"Comrades!\"\n\"We are not comrades!\"",
+   "fr": "« Camarades ! »\n« Nous ne sommes pas des camarades ! »"
+  }
+ },
+ "hu-nagy-imre-radio-1956": {
+  "lang": "hu",
+  "place": "Budapest, Kossuth Rádió, 1956. november 4.",
+  "full": false,
+  "text": "Itt Nagy Imre beszél, a Magyar Népköztársaság Minisztertanácsának elnöke. Ma hajnalban a szovjet csapatok támadást indítottak fővárosunk ellen azzal a nyilvánvaló szándékkal, hogy megdöntsék a törvényes magyar demokratikus kormányt. Csapataink harcban állnak. A kormány a helyén van. Ezt közlöm az ország népével és a világ közvéleményével.",
+  "translations": {
+   "en": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People's Republic. In the early hours of this morning Soviet troops launched an attack against our capital with the obvious intention of overthrowing the lawful democratic Hungarian government. Our troops are in combat. The government is at its post. I notify the people of our country and the entire world of this fact.",
+   "fr": "Ici Imre Nagy, président du Conseil des ministres de la République populaire de Hongrie. À l'aube, les troupes soviétiques ont lancé une attaque contre notre capitale avec l'intention manifeste de renverser le gouvernement démocratique et légal de la Hongrie. Nos troupes combattent. Le gouvernement est à son poste. J'en informe le peuple du pays et l'opinion publique mondiale."
+  }
+ },
+ "hu-koztarsasag-1989": {
+  "lang": "hu",
+  "place": "Budapest, 1989. október 23.",
+  "full": false,
+  "text": "A Magyar Köztársaság független, demokratikus jogállam.",
+  "translations": {
+   "en": "The Republic of Hungary is an independent, democratic state governed by the rule of law.",
+   "fr": "La République de Hongrie est un État de droit indépendant et démocratique."
+  }
  }
 }

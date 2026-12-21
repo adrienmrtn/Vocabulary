@@ -2074,5 +2074,1189 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "hu-pyrrhusi-gyozelem",
+  "expression": "Pürrhoszi győzelem",
+  "meaning": "Olyan nagy áron kivívott győzelem, amely szinte vereség.",
+  "level": 2,
+  "theme": "war",
+  "era": "i. e. 279",
+  "hook": "Melyik király nyert csatát, és bánta meg rögtön?",
+  "story": [
+   {
+    "title": "Épeirosz királya",
+    "text": "Pürrhosz, Épeirosz királya Itáliában harcolt a rómaiakkal. Ausculumnál győzött."
+   },
+   {
+    "title": "Veszteség",
+    "text": "Legjobb katonáit és tisztjeit elvesztette, Róma viszont új légiókat állított."
+   },
+   {
+    "title": "A király szavai",
+    "text": "Plutarkhosz szerint azt mondta: még egy ilyen győzelem, és elveszünk."
+   }
+  ],
+  "today": "Így mondjuk, ha a siker túl sokba került.",
+  "examples": [
+   "Megnyerték a pert, de pürrhoszi győzelem volt.",
+   "A felvásárlás pürrhoszi győzelemnek bizonyult."
+  ],
+  "quiz": {
+   "question": "Ki volt Pürrhosz?",
+   "choices": [
+    "Épeirosz királya",
+    "Római konzul",
+    "Fáraó"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-trojai-falo",
+  "expression": "Trójai faló",
+  "meaning": "Ártatlan ajándékba rejtett csel.",
+  "level": 1,
+  "theme": "war",
+  "era": "Ókor",
+  "hook": "Hogyan ért véget egy fa lóval a tízéves háború?",
+  "story": [
+   {
+    "title": "Ostrom",
+    "text": "A görögök tíz éve ostromolták Tróját. Odüsszeusz cselt eszelt ki: óriási falovat katonákkal a belsejében."
+   },
+   {
+    "title": "Figyelmeztetés",
+    "text": "Laokoón pap óva intette a trójaiakat. Vergiliusnál azt mondja: félek a görögöktől, még ha ajándékot hoznak is."
+   },
+   {
+    "title": "Éjszaka",
+    "text": "A trójaiak behúzták a lovat. Éjjel a görögök kiszálltak és kinyitották a kapukat."
+   }
+  ],
+  "today": "Ma a kártékony számítógépes program neve is.",
+  "examples": [
+   "Ez az ajánlat trójai faló, olvasd el az apró betűt.",
+   "A víruskereső trójai falót talált."
+  ],
+  "quiz": {
+   "question": "Ki figyelmeztette a trójaiakat?",
+   "choices": [
+    "Laokoón",
+    "Hektór",
+    "Parisz"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-damoklesz-kardja",
+  "expression": "Damoklész kardja",
+  "meaning": "Állandóan fenyegető veszély.",
+  "level": 2,
+  "theme": "court",
+  "era": "i. e. 4. század",
+  "hook": "Mire tanította udvaroncát Szürakúza zsarnoka?",
+  "story": [
+   {
+    "title": "Irigy udvaronc",
+    "text": "Cicero szerint Damoklész irigyelte Dionüsziosz, Szürakúza urának gazdagságát."
+   },
+   {
+    "title": "Lakoma",
+    "text": "Dionüsziosz a saját helyére ültette egy fényes lakomán, a feje fölé pedig egyetlen lószőrön kardot függesztett."
+   },
+   {
+    "title": "Lecke",
+    "text": "Damoklész étvágya elment. Megértette, hogy a hatalom állandó félelemmel jár."
+   }
+  ],
+  "today": "Így mondjuk a bármikor lesújtható veszélyre.",
+  "examples": [
+   "A cég feje fölött Damoklész kardjaként lóg a bírság.",
+   "A vizsga Damoklész kardjaként függött felette."
+  ],
+  "quiz": {
+   "question": "Min lógott a kard?",
+   "choices": [
+    "Egyetlen lószőrön",
+    "Láncon",
+    "Selyemzsinóron"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-rubicon",
+  "expression": "Átlépi a Rubicont",
+  "meaning": "Visszavonhatatlan döntést hoz.",
+  "level": 2,
+  "theme": "war",
+  "era": "i. e. 49",
+  "hook": "Miért volt egy kis folyó átlépése háborús tett?",
+  "story": [
+   {
+    "title": "Határ",
+    "text": "A Rubicon kis folyó volt Észak-Itáliában, Gallia provincia és Itália határán."
+   },
+   {
+    "title": "Tilalom",
+    "text": "Római hadvezér nem vezethette át seregét fegyverben, ez lázadásnak számított."
+   },
+   {
+    "title": "Caesar",
+    "text": "Kr. e. 49-ben Julius Caesar mégis átkelt, és polgárháború kezdődött."
+   }
+  ],
+  "today": "Így mondjuk, ha valaki olyan lépést tesz, amelyből nincs visszaút.",
+  "examples": [
+   "A felmondással átlépte a Rubicont.",
+   "Az aláírással átléptük a Rubicont."
+  ],
+  "quiz": {
+   "question": "Ki lépte át a Rubicont?",
+   "choices": [
+    "Julius Caesar",
+    "Hannibál",
+    "Nagy Sándor"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-canossa",
+  "expression": "Canossát jár",
+  "meaning": "Megalázkodva bocsánatot kér.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Miért állt egy császár három napig a hóban?",
+  "story": [
+   {
+    "title": "Viszály",
+    "text": "IV. Henrik német király és VII. Gergely pápa összevesztek a püspökök kinevezésén. A pápa kiközösítette a királyt."
+   },
+   {
+    "title": "Hóban",
+    "text": "1077 januárjában Henrik a canossai várhoz ment, és a hagyomány szerint három napig vezeklőruhában állt a kapu előtt."
+   },
+   {
+    "title": "Feloldozás",
+    "text": "A pápa végül feloldozta."
+   }
+  ],
+  "today": "Így mondjuk, ha valakinek meg kell alázkodnia.",
+  "examples": [
+   "A miniszter Canossát járt a szakszervezetnél.",
+   "Nem fogok Canossát járni miatta."
+  ],
+  "quiz": {
+   "question": "Hol várakozott Henrik?",
+   "choices": [
+    "Canossa várában",
+    "Rómában",
+    "Aachenben"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-achilles-sarok",
+  "expression": "Achilles-sarok",
+  "meaning": "Valakinek a leggyengébb pontja.",
+  "level": 1,
+  "theme": "war",
+  "era": "Ókor",
+  "hook": "Miért volt a sebezhetetlen hősnek egy gyenge pontja?",
+  "story": [
+   {
+    "title": "Sztüx",
+    "text": "A mítosz későbbi változata szerint anyja, Thetisz a Sztüx folyóba mártotta, hogy halhatatlan legyen."
+   },
+   {
+    "title": "Anyai kéz",
+    "text": "A sarkánál fogva tartotta, ahová nem ért a víz."
+   },
+   {
+    "title": "Parisz nyila",
+    "text": "Trójánál Parisz nyila éppen a sarkába fúródott. A sarok fölötti ín ma is a nevét viseli."
+   }
+  ],
+  "today": "Így mondjuk a gyengeségre, amely mindent tönkretehet.",
+  "examples": [
+   "A védelem a csapat Achilles-sarka.",
+   "Achilles-sarka a türelmetlenség."
+  ],
+  "quiz": {
+   "question": "Ki ölte meg Akhilleuszt?",
+   "choices": [
+    "Parisz",
+    "Hektór",
+    "Odüsszeusz"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-gordiuszi-csomo",
+  "expression": "Kettévágja a gordiuszi csomót",
+  "meaning": "Bonyolult problémát egyetlen határozott lépéssel old meg.",
+  "level": 2,
+  "theme": "court",
+  "era": "i. e. 333",
+  "hook": "Hogyan oldotta meg Nagy Sándor a megoldhatatlan rejtvényt?",
+  "story": [
+   {
+    "title": "Szekér",
+    "text": "Gordion városában állt egy régi királyi szekér, rendkívül bonyolult csomóval kötve."
+   },
+   {
+    "title": "Jóslat",
+    "text": "Aki kioldja, Ázsia ura lesz."
+   },
+   {
+    "title": "Kard",
+    "text": "Kr. e. 333-ban Nagy Sándor az ismert változat szerint egyszerűen kettévágta karddal."
+   }
+  ],
+  "today": "Így mondjuk a merész, egyszerű megoldásra.",
+  "examples": [
+   "Az új igazgató kettévágta a gordiuszi csomót.",
+   "Hosszas tárgyalás helyett kettévágták a gordiuszi csomót."
+  ],
+  "quiz": {
+   "question": "Mit ígért a jóslat?",
+   "choices": [
+    "Ázsia uralmát",
+    "Egy hercegnő kezét",
+    "Az aranygyapjút"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-augiasz-istalloja",
+  "expression": "Augiász istállója",
+  "meaning": "Rettenetes rendetlenség, elhanyagolt állapot.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Ókor",
+  "hook": "Hogyan takarította ki Héraklész az évek óta piszkos istállót?",
+  "story": [
+   {
+    "title": "Feladat",
+    "text": "Héraklész tizenkét munkája közül az egyik az volt, hogy egyetlen nap alatt kitakarítsa Augiász király istállóit."
+   },
+   {
+    "title": "Ezernyi jószág",
+    "text": "Ezernyi állat élt bennük, a trágyát évek óta nem hordták ki."
+   },
+   {
+    "title": "Folyók",
+    "text": "Héraklész két folyót terelt az istállókon át, és a víz kimosta őket."
+   }
+  ],
+  "today": "Így mondjuk egy rendetlen helyre vagy hivatalra.",
+  "examples": [
+   "A szobája valóságos Augiász istállója.",
+   "Az új miniszter Augiász istállóját örökölte."
+  ],
+  "quiz": {
+   "question": "Hogyan takarította ki Héraklész az istállót?",
+   "choices": [
+    "Folyókat terelt át rajta",
+    "Felgyújtotta",
+    "Rabszolgákkal"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-sziszifuszi-munka",
+  "expression": "Sziszüphoszi munka",
+  "meaning": "Végtelen, hiábavaló erőfeszítés.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Ókor",
+  "hook": "Miért görgeti Sziszüphosz ma is a sziklát?",
+  "story": [
+   {
+    "title": "Büntetés",
+    "text": "Sziszüphosz király a mítosz szerint becsapta az isteneket, sőt a halált is."
+   },
+   {
+    "title": "Szikla",
+    "text": "Az alvilágban hatalmas sziklát kell felgörgetnie a hegyre. A csúcs előtt mindig visszagurul."
+   },
+   {
+    "title": "Camus",
+    "text": "Albert Camus azt írta: Sziszüphoszt boldognak kell elképzelnünk."
+   }
+  ],
+  "today": "Így mondjuk a soha véget nem érő munkára.",
+  "examples": [
+   "Kisgyerekek mellett rendet tartani sziszüphoszi munka.",
+   "A bürokrácia elleni harc sziszüphoszi munka."
+  ],
+  "quiz": {
+   "question": "Mit kell Sziszüphosznak tennie?",
+   "choices": [
+    "Sziklát görgetni a hegyre",
+    "Szitában vizet hordani",
+    "Nyájat őrizni"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-tantaluszi-kinok",
+  "expression": "Tantaluszi kínok",
+  "meaning": "Szenvedés valami után, ami karnyújtásnyira van, mégis elérhetetlen.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Ókor",
+  "hook": "Mit szenvedett a király, aki vízben állva halt szomjan?",
+  "story": [
+   {
+    "title": "Bűn",
+    "text": "Tantalosz király a mítosz szerint próbára tette az istenek mindentudását."
+   },
+   {
+    "title": "Büntetés",
+    "text": "Az alvilágban nyakig vízben áll, egy gyümölcsfa alatt."
+   },
+   {
+    "title": "Elérhetetlen",
+    "text": "Ha inni hajol, a víz elfolyik. Ha gyümölcsért nyúl, az ágak felemelkednek."
+   }
+  ],
+  "today": "Így mondjuk az elérhetetlen dolog gyötrő közelségére.",
+  "examples": [
+   "Fogyókúrázni egy cukrászda mellett tantaluszi kín.",
+   "Az eredményre várni tantaluszi kín volt."
+  ],
+  "quiz": {
+   "question": "Hol áll Tantalosz?",
+   "choices": [
+    "Vízben, gyümölcsfa alatt",
+    "Hegycsúcson",
+    "Labirintusban"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-pandora-szelenceje",
+  "expression": "Kinyitja Pandóra szelencéjét",
+  "meaning": "Váratlan bajok sorát indítja el.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Ókor",
+  "hook": "Mi volt az edényben, amelyet nem volt szabad kinyitni?",
+  "story": [
+   {
+    "title": "Az istenek ajándéka",
+    "text": "Hésziodosz szerint Zeusz egy edénnyel küldte a földre Pandórát, amelyet tilos volt kinyitnia."
+   },
+   {
+    "title": "Kíváncsiság",
+    "text": "Pandóra kinyitotta, és kirepült belőle a világ minden baja."
+   },
+   {
+    "title": "Remény",
+    "text": "Az alján csak a remény maradt."
+   }
+  ],
+  "today": "Így mondjuk egy döntésre, amely bajok láncolatát indítja el.",
+  "examples": [
+   "Ezzel a törvénnyel kinyitották Pandóra szelencéjét.",
+   "A kérdés kinyitotta Pandóra szelencéjét."
+  ],
+  "quiz": {
+   "question": "Mi maradt az alján?",
+   "choices": [
+    "A remény",
+    "A szerelem",
+    "A bölcsesség"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-ariadne-fonala",
+  "expression": "Ariadné fonala",
+  "meaning": "Vezérfonal, amely kivezet egy útvesztőből.",
+  "level": 2,
+  "theme": "court",
+  "era": "Ókor",
+  "hook": "Hogyan jutott ki Thészeusz a labirintusból?",
+  "story": [
+   {
+    "title": "Labirintus",
+    "text": "Krétán egy útvesztőben élt a Minótaurusz, félig ember, félig bika."
+   },
+   {
+    "title": "Gombolyag",
+    "text": "Ariadné királylány egy gombolyag fonalat adott Thészeusznak, aki maga után tekerte."
+   },
+   {
+    "title": "Út vissza",
+    "text": "A szörny legyőzése után a fonal mentén jutott ki."
+   }
+  ],
+  "today": "Így mondjuk a megoldáshoz vezető fogódzóra.",
+  "examples": [
+   "Ez a levél volt a nyomozás Ariadné-fonala.",
+   "Kellene egy Ariadné-fonal ezekhez a szabályokhoz."
+  ],
+  "quiz": {
+   "question": "Ki adta a fonalat?",
+   "choices": [
+    "Ariadné",
+    "Médeia",
+    "Athéné"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-prokrusztesz-agy",
+  "expression": "Prokrusztész-ágy",
+  "meaning": "Mindent erőszakkal egy sémába kényszerítő eljárás.",
+  "level": 3,
+  "theme": "court",
+  "era": "Ókor",
+  "hook": "Hogyan látta vendégül az utazókat a rabló Prokrusztész?",
+  "story": [
+   {
+    "title": "Ágy",
+    "text": "A görög mítosz szerint Prokrusztész szállást kínált az utasoknak."
+   },
+   {
+    "title": "Kegyetlen mérték",
+    "text": "Aki rövidebb volt, annak kinyújtotta a tagjait, aki hosszabb, annak levágta."
+   },
+   {
+    "title": "Vég",
+    "text": "Thészeusz ugyanígy büntette meg."
+   }
+  ],
+  "today": "Így mondjuk a valóságot előre megadott formába erőltető szabályokra.",
+  "examples": [
+   "A tanterv Prokrusztész-ágy a tehetséges gyerekeknek.",
+   "A táblázat Prokrusztész-ágy a bonyolult valóságnak."
+  ],
+  "quiz": {
+   "question": "Ki büntette meg Prokrusztészt?",
+   "choices": [
+    "Thészeusz",
+    "Héraklész",
+    "Perszeusz"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-szkulla-kharubdisz",
+  "expression": "Szkülla és Kharübdisz között",
+  "meaning": "Két egyformán nagy veszély között.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Ókor",
+  "hook": "Merre hajózott Odüsszeusz két szörny között?",
+  "story": [
+   {
+    "title": "Szoros",
+    "text": "Homérosz *Odüsszeiá*jában Odüsszeusznak egy szoroson kell átkelnie, ahol az egyik oldalon a hatfejű Szkülla les."
+   },
+   {
+    "title": "Örvény",
+    "text": "A másik oldalon Kharübdisz, az örvény, amely hajókat nyel el."
+   },
+   {
+    "title": "Választás",
+    "text": "Odüsszeusz a kisebb rosszat választja, és Szküllához közelebb hajózik."
+   }
+  ],
+  "today": "Így mondjuk két rossz közötti választásra.",
+  "examples": [
+   "A cég Szkülla és Kharübdisz között áll.",
+   "Szkülla és Kharübdisz közé került."
+  ],
+  "quiz": {
+   "question": "Mi Kharübdisz?",
+   "choices": [
+    "Örvény",
+    "Sárkány",
+    "Szikla"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-krokodilkonnyek",
+  "expression": "Krokodilkönnyeket hullat",
+  "meaning": "Színlelt, hamis részvétet mutat.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Középkor",
+  "hook": "Sír-e a krokodil az áldozata fölött?",
+  "story": [
+   {
+    "title": "Bestiáriumok",
+    "text": "Középkori könyvek a távoli földekről azt állították, hogy a krokodil sír, miközben embert fal fel."
+   },
+   {
+    "title": "Hamis bánat",
+    "text": "A ragadozó sírása a zsákmány fölött a képmutatás jelképe lett."
+   },
+   {
+    "title": "Biológia",
+    "text": "A krokodil szeme evés közben valóban könnyezik, de nem bánatból."
+   }
+  ],
+  "today": "Így mondjuk valakire, aki részvétet színlel.",
+  "examples": [
+   "Ne hullass krokodilkönnyeket!",
+   "Krokodilkönnyeket hullatott a bezárt gyár miatt."
+  ],
+  "quiz": {
+   "question": "Mit jelentenek a krokodilkönnyek?",
+   "choices": [
+    "Színlelt bánatot",
+    "Nagy örömöt",
+    "Őszinte szomorúságot"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-hattyudal",
+  "expression": "Hattyúdal",
+  "meaning": "Valakinek utolsó műve vagy fellépése.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Ókor",
+  "hook": "Miért énekelne a hattyú halála előtt?",
+  "story": [
+   {
+    "title": "Hiedelem",
+    "text": "Az ókori görögök úgy hitték, hogy a hattyú, Apollón madara, közvetlenül halála előtt énekel a legszebben."
+   },
+   {
+    "title": "Szókratész",
+    "text": "Platón *Phaidón*jában Szókratész azt mondja, a hattyúk örömükben énekelnek, mert istenükhöz mennek."
+   },
+   {
+    "title": "Utolsó mű",
+    "text": "Így lett hattyúdal a művész utolsó alkotása."
+   }
+  ],
+  "today": "Így mondjuk az utolsó koncertre, könyvre.",
+  "examples": [
+   "Az a koncert volt a hattyúdala.",
+   "Utolsó regénye az író hattyúdala lett."
+  ],
+  "quiz": {
+   "question": "Kinek a madara volt a hattyú?",
+   "choices": [
+    "Apollóné",
+    "Árészé",
+    "Poszeidóné"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-kenyeret-es-cirkuszt",
+  "expression": "Kenyeret és cirkuszt",
+  "meaning": "A nép csak ételt és szórakozást akar, nem politikát.",
+  "level": 2,
+  "theme": "stage",
+  "era": "2. század",
+  "hook": "Mivel vásárolták meg a római császárok a nyugalmat?",
+  "story": [
+   {
+    "title": "Szatíra",
+    "text": "Iuvenalis gúnyolódott, hogy a római nép már csak két dolgot akar: kenyeret és cirkuszi játékokat."
+   },
+   {
+    "title": "Osztogatás",
+    "text": "A császárok gabonát osztottak, kocsiversenyeket rendeztek a Circus Maximusban és gladiátorjátékokat."
+   },
+   {
+    "title": "Politika",
+    "text": "Így terelték el a figyelmet az állam ügyeiről."
+   }
+  ],
+  "today": "Így mondjuk a fontos dolgoktól elterelő szórakozásra.",
+  "examples": [
+   "Választás előtt csak fesztiválok? Kenyeret és cirkuszt.",
+   "A tévé kenyeret és cirkuszt ad."
+  ],
+  "quiz": {
+   "question": "Hol tartották Rómában a kocsiversenyeket?",
+   "choices": [
+    "A Circus Maximusban",
+    "A Pantheonban",
+    "A Capitoliumon"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-oroszlanresz",
+  "expression": "Oroszlánrész",
+  "meaning": "Valaminek a legnagyobb része.",
+  "level": 1,
+  "theme": "court",
+  "era": "Ókor",
+  "hook": "Hogyan osztotta el az oroszlán a zsákmányt?",
+  "story": [
+   {
+    "title": "Mese",
+    "text": "Phaedrus meséjében az oroszlán tehénnel, kecskével és juhval vadászik."
+   },
+   {
+    "title": "Osztozkodás",
+    "text": "A zsákmányt négy részre osztja. Az elsőt királyként, a másodikat társként, a harmadikat a legerősebbként veszi el."
+   },
+   {
+    "title": "Fenyegetés",
+    "text": "Aki a negyedikhez nyúl, vigyázzon."
+   }
+  ],
+  "today": "Ma egyszerűen a legnagyobb részre mondjuk.",
+  "examples": [
+   "A költségvetés oroszlánrészét a reklám vitte el.",
+   "A munka oroszlánrészét Anna végezte."
+  ],
+  "quiz": {
+   "question": "Ki írta a mesét az oroszlán osztozkodásáról?",
+   "choices": [
+    "Phaedrus",
+    "Homérosz",
+    "Vergilius"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-baberjain-ul",
+  "expression": "Babérjain ül",
+  "meaning": "Egy siker után nem erőlködik tovább.",
+  "level": 2,
+  "theme": "court",
+  "era": "Ókor",
+  "hook": "Miért lett jutalom a babérkoszorú?",
+  "story": [
+   {
+    "title": "Apollón",
+    "text": "A babér Apollón szent növénye volt. A püthói játékokon babérkoszorúval koronázták a győzteseket."
+   },
+   {
+    "title": "Róma",
+    "text": "A római győztesek is babért viseltek."
+   },
+   {
+    "title": "Pihenés",
+    "text": "Aki a babérjain ül, beéri a régi dicsőséggel."
+   }
+  ],
+  "today": "Így mondjuk arra, aki a siker után elkényelmesedik.",
+  "examples": [
+   "A győzelem után nem ülhetünk a babérjainkon.",
+   "A cég túl sokáig ült a babérjain."
+  ],
+  "quiz": {
+   "question": "Melyik isten növénye a babér?",
+   "choices": [
+    "Apollóné",
+    "Zeuszé",
+    "Árészé"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-medveszolgalat",
+  "expression": "Medveszolgálat",
+  "meaning": "Jó szándékú, de több kárt okozó segítség.",
+  "level": 2,
+  "theme": "farm",
+  "era": "17. század",
+  "hook": "Hogyan segített a medve a barátján?",
+  "story": [
+   {
+    "title": "Mese",
+    "text": "La Fontaine meséjében egy medve vigyáz alvó kertész barátjára."
+   },
+   {
+    "title": "Légy",
+    "text": "Az alvó arcára légy száll. A medve el akarja hessegetni."
+   },
+   {
+    "title": "Kő",
+    "text": "Nagy követ hajít rá: a legyet megöli, de a barátját is."
+   }
+  ],
+  "today": "Így mondjuk a jó szándékú, de ártalmas segítségre.",
+  "examples": [
+   "Ezzel a tanáccsal medveszolgálatot tettél nekem.",
+   "Ez a törvény medveszolgálat a dolgozóknak."
+  ],
+  "quiz": {
+   "question": "Mit dobott a medve a légyre?",
+   "choices": [
+    "Követ",
+    "Ágat",
+    "Fazekat"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-savanyu-a-szolo",
+  "expression": "Savanyú a szőlő",
+  "meaning": "Lekicsinyli, amit nem tud megszerezni.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ókor",
+  "hook": "Miért mondta a róka, hogy savanyú a szőlő?",
+  "story": [
+   {
+    "title": "Mese",
+    "text": "Aiszóposz meséjében a róka érett szőlőt lát magasan a tőkén."
+   },
+   {
+    "title": "Kudarc",
+    "text": "Ugrik és ugrik, de nem éri el."
+   },
+   {
+    "title": "Kifogás",
+    "text": "Elmegy, és azt mondja: úgyis savanyú."
+   }
+  ],
+  "today": "Így mondjuk, ha valaki lebecsüli, amit nem ért el.",
+  "examples": [
+   "Azt mondja, nem is akarta az állást? Savanyú a szőlő.",
+   "Ez csak savanyú szőlő."
+  ],
+  "quiz": {
+   "question": "Melyik állat szerepel a mesében?",
+   "choices": [
+    "A róka",
+    "A farkas",
+    "A medve"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-sobalvany",
+  "expression": "Sóbálvánnyá mered",
+  "meaning": "Mozdulatlanná dermed a döbbenettől.",
+  "level": 2,
+  "theme": "church",
+  "era": "Ókor",
+  "hook": "Miért változott sóvá egy asszony?",
+  "story": [
+   {
+    "title": "Szodoma",
+    "text": "A Teremtés könyve szerint Isten elpusztítja Szodomát és Gomorát. Lót családja menekülhet, de nem nézhetnek vissza."
+   },
+   {
+    "title": "Visszanézés",
+    "text": "Lót felesége mégis visszanézett."
+   },
+   {
+    "title": "Sóoszlop",
+    "text": "Abban a pillanatban sóoszloppá változott."
+   }
+  ],
+  "today": "Így mondjuk, ha valaki megdermed a meglepetéstől.",
+  "examples": [
+   "A hír hallatán sóbálvánnyá meredt.",
+   "Sóbálvánnyá meredve álltunk az ajtóban."
+  ],
+  "quiz": {
+   "question": "Ki változott sóoszloppá?",
+   "choices": [
+    "Lót felesége",
+    "Éva",
+    "Sára"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-judascsok",
+  "expression": "Júdáscsók",
+  "meaning": "Barátságnak álcázott árulás.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. század",
+  "hook": "Miért a történelem leghíresebb csókja az árulás jele?",
+  "story": [
+   {
+    "title": "Jel",
+    "text": "Az evangéliumok szerint Júdás megbeszélte a katonákkal: akit megcsókolok, az az."
+   },
+   {
+    "title": "Getszemáni",
+    "text": "A kertben odalépett Jézushoz és megcsókolta. A katonák azonnal elfogták."
+   },
+   {
+    "title": "Ár",
+    "text": "Az árulásért harminc ezüstöt kapott, innen a júdáspénz."
+   }
+  ],
+  "today": "Így mondjuk a hamis jóindulatra, amely mögött árulás rejtőzik.",
+  "examples": [
+   "A dicsérete júdáscsók volt.",
+   "Júdáscsókot kapott a kollégájától."
+  ],
+  "quiz": {
+   "question": "Hány ezüstöt kapott Júdás?",
+   "choices": [
+    "Harmincat",
+    "Tízet",
+    "Százat"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-mossa-kezeit",
+  "expression": "Mossa kezeit",
+  "meaning": "Elhárítja magától a felelősséget.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. század",
+  "hook": "Milyen gesztusa került be a nyelvbe a római helytartónak?",
+  "story": [
+   {
+    "title": "Ítélet",
+    "text": "Máté evangéliuma szerint Pilátus látja, hogy a tömeg háborog."
+   },
+   {
+    "title": "Vizes tál",
+    "text": "A nép előtt megmossa kezét, és kijelenti, hogy ártatlan ennek az embernek a vérében."
+   },
+   {
+    "title": "Üres gesztus",
+    "text": "Az ítéletet mégis kimondja."
+   }
+  ],
+  "today": "Így mondjuk arra, aki kibújik a felelősség alól.",
+  "examples": [
+   "A főnök mossa kezeit.",
+   "Nem moshatod kezeidet, a te ötleted volt."
+  ],
+  "quiz": {
+   "question": "Ki mosta meg a kezét?",
+   "choices": [
+    "Pilátus",
+    "Kajafás",
+    "Péter"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-hitetlen-tamas",
+  "expression": "Hitetlen Tamás",
+  "meaning": "Aki csak akkor hisz, ha saját szemével látja.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. század",
+  "hook": "Melyik apostolra emlékszünk egyetlen kétsége miatt?",
+  "story": [
+   {
+    "title": "Távol",
+    "text": "János evangéliuma szerint Tamás nem volt ott, amikor a feltámadt Jézus megjelent a tanítványoknak."
+   },
+   {
+    "title": "Feltétel",
+    "text": "Azt mondta, nem hisz, amíg ujját a sebekbe nem teszi."
+   },
+   {
+    "title": "Bizonyíték",
+    "text": "Nyolc nap múlva Jézus megmutatta neki a sebeit. Caravaggio rendkívüli realizmussal festette meg."
+   }
+  ],
+  "today": "Így nevezzük a bizonyítékot követelő szkeptikust.",
+  "examples": [
+   "Ne légy hitetlen Tamás!",
+   "Hitetlen Tamásként látni akarta a számokat."
+  ],
+  "quiz": {
+   "question": "Mit akart Tamás?",
+   "choices": [
+    "Megérinteni a sebeket",
+    "Látni a sírt",
+    "Hallani az angyalt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-tekozlo-fiu",
+  "expression": "Tékozló fiú",
+  "meaning": "Aki elherdálta vagyonát vagy elment, majd bűnbánóan visszatér.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. század",
+  "hook": "Miért rendezett lakomát az apa a mindent elherdáló fiának?",
+  "story": [
+   {
+    "title": "Példázat",
+    "text": "Lukács evangéliumában a fiatalabb fiú kikéri örökségét, és idegenben eltékozolja."
+   },
+   {
+    "title": "A disznók mellett",
+    "text": "Éhínségkor disznókat őriz és irigyli az eledelüket. Elhatározza, hogy hazatér."
+   },
+   {
+    "title": "Lakoma",
+    "text": "Az apa elébe fut, és levágatja a hízott borjút."
+   }
+  ],
+  "today": "Ma tréfásan arra mondjuk, aki hosszú idő után visszatér.",
+  "examples": [
+   "Hazatért a tékozló fiú!",
+   "Tékozló fiúként tért vissza a céghez."
+  ],
+  "quiz": {
+   "question": "Mit tett az apa?",
+   "choices": [
+    "Lakomát rendezett",
+    "Elkergette",
+    "Dolgozni küldte"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-igeret-foldje",
+  "expression": "Az ígéret földje",
+  "meaning": "Hely, amely minden álmot beteljesít.",
+  "level": 2,
+  "theme": "church",
+  "era": "Ókor",
+  "hook": "Hogyan lett a bibliai föld minden álmodozó célja?",
+  "story": [
+   {
+    "title": "Mózes",
+    "text": "A Biblia szerint Isten tejjel-mézzel folyó földet ígért az izraelitáknak."
+   },
+   {
+    "title": "Kilátás",
+    "text": "Mózes maga nem léphetett be: csak a Nebó hegyéről látta."
+   },
+   {
+    "title": "Kivándorlók",
+    "text": "Később minden reménybeli hely ígéret földje lett, a magyar kivándorlóknak Amerika is."
+   }
+  ],
+  "today": "Így mondjuk a jobb élet ígéretével csábító helyre.",
+  "examples": [
+   "A programozóknak a Szilícium-völgy az ígéret földje.",
+   "Az óceán túloldalán keresték az ígéret földjét."
+  ],
+  "quiz": {
+   "question": "Honnan látta Mózes az ígéret földjét?",
+   "choices": [
+    "A Nebó hegyéről",
+    "Jeruzsálemből",
+    "Egyiptomból"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-aranyborju",
+  "expression": "Az aranyborjú körül táncol",
+  "meaning": "A pénzt és a gazdagságot imádja.",
+  "level": 2,
+  "theme": "church",
+  "era": "Ókor",
+  "hook": "Mit tettek az izraeliták, míg Mózes a Sínai-hegyen volt?",
+  "story": [
+   {
+    "title": "Várakozás",
+    "text": "Amikor Mózes sokáig nem tért vissza, a nép elvesztette türelmét."
+   },
+   {
+    "title": "Bálvány",
+    "text": "Áron összegyűjtötte az arany fülbevalókat, és borjút öntött belőlük. A nép körültáncolta."
+   },
+   {
+    "title": "Harag",
+    "text": "Mózes lejött a kőtáblákkal, összetörte őket, és elégette a borjút."
+   }
+  ],
+  "today": "Így mondjuk arra, akinek a pénz minden.",
+  "examples": [
+   "Az egész cég az aranyborjú körül táncol.",
+   "Ne táncolj az aranyborjú körül!"
+  ],
+  "quiz": {
+   "question": "Miből öntötték a borjút?",
+   "choices": [
+    "Arany fülbevalókból",
+    "Pénzérmékből",
+    "Harangból"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-babeli-zurzavar",
+  "expression": "Bábeli zűrzavar",
+  "meaning": "Helyzet, amikor senki sem érti a másikat.",
+  "level": 2,
+  "theme": "church",
+  "era": "Ókor",
+  "hook": "Miért nem fejezték be a toronyt?",
+  "story": [
+   {
+    "title": "Torony",
+    "text": "A Teremtés könyve szerint az emberek az égig érő tornyot akartak építeni."
+   },
+   {
+    "title": "Büntetés",
+    "text": "Isten összezavarta nyelvüket, így nem értették egymást, és abbahagyták az építést."
+   },
+   {
+    "title": "Bábel",
+    "text": "A város neve Bábel lett, a történet a babiloni toronytemplomokhoz kapcsolódik."
+   }
+  ],
+  "today": "Így mondjuk, ha senki sem érti egymást.",
+  "examples": [
+   "A nemzetközi értekezleten bábeli zűrzavar volt.",
+   "Bábeli zűrzavar uralkodik a vitában."
+  ],
+  "quiz": {
+   "question": "Mit akartak építeni?",
+   "choices": [
+    "Égig érő tornyot",
+    "Bárkát",
+    "Templomot"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-ebek-harmincadjara",
+  "expression": "Ebek harmincadjára jut",
+  "meaning": "Elkallódik, veszendőbe megy.",
+  "level": 3,
+  "theme": "trade",
+  "era": "Középkor",
+  "hook": "Mi köze a kutyáknak a középkori vámhoz?",
+  "story": [
+   {
+    "title": "Harmincad",
+    "text": "A középkori Magyarországon a harmincad az áruk értékének harmincadrészét kitevő vám volt."
+   },
+   {
+    "title": "Elkobzás",
+    "text": "Ha valaki elcsempészte az árut, azt elkobozhatták."
+   },
+   {
+    "title": "Kutyáknak",
+    "text": "Az ebek harmincada a tréfás nyelvben azt jelentette: semmire, a kutyáknak jut. Így lett elveszett, elherdált dolog."
+   }
+  ],
+  "today": "Így mondjuk arra, ami gazdátlanul elpusztul.",
+  "examples": [
+   "Az egész vagyon ebek harmincadjára jutott.",
+   "A gondozatlan kert ebek harmincadjára jutott."
+  ],
+  "quiz": {
+   "question": "Mi volt a harmincad?",
+   "choices": [
+    "Vám",
+    "Adó a templomnak",
+    "Katonai szolgálat"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-verszerzodes",
+  "expression": "Vérszerződést köt",
+  "meaning": "Megbonthatatlan szövetséget köt.",
+  "level": 2,
+  "theme": "court",
+  "era": "9. század",
+  "hook": "Hogyan esküdtek egymásnak a honfoglaló vezérek?",
+  "story": [
+   {
+    "title": "Hét vezér",
+    "text": "Anonymus krónikája szerint a hét magyar vezér Álmost választotta fejedelmükké."
+   },
+   {
+    "title": "Vér",
+    "text": "Ereikből vért csorgattak egy edénybe, és így esküdtek."
+   },
+   {
+    "title": "Szabályok",
+    "text": "A szerződés kimondta, hogy a vezérség Álmos utódaié marad, és a zsákmányt közösen osztják."
+   }
+  ],
+  "today": "Így mondjuk a feltétlen hűségen alapuló szövetségre.",
+  "examples": [
+   "A két barát mintha vérszerződést kötött volna.",
+   "A cégek vérszerződést kötöttek."
+  ],
+  "quiz": {
+   "question": "Kit választottak fejedelemmé?",
+   "choices": [
+    "Álmost",
+    "Árpádot",
+    "Istvánt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hu-koleves",
+  "expression": "Kőleves",
+  "meaning": "Leleménnyel, mások hozzájárulásából összehozott eredmény.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Népmese",
+  "hook": "Hogyan főzött levest a katona egy kőből?",
+  "story": [
+   {
+    "title": "Népmese",
+    "text": "Egy éhes katona betér egy faluba, ahol senki nem ad neki enni. Azt mondja, kőből főz levest."
+   },
+   {
+    "title": "Csak egy kicsit",
+    "text": "A kíváncsi asszony ad egy fazekat, aztán egy kis sót, zöldséget, húst, hogy ízletesebb legyen."
+   },
+   {
+    "title": "Lakoma",
+    "text": "A végén mindenki jóllakik, a kő pedig marad a fazék alján."
+   }
+  ],
+  "today": "Így mondjuk, ha valaki ügyesen sokakat bevon egy közös műbe.",
+  "examples": [
+   "A projekt valóságos kőleves lett: mindenki hozzátett valamit.",
+   "Ez a buli kőleves volt, mindenki hozott valamit."
+  ],
+  "quiz": {
+   "question": "Miből főzött levest a katona?",
+   "choices": [
+    "Kőből",
+    "Fából",
+    "Vízből"
+   ],
+   "answer": 0
+  }
  }
 ]
