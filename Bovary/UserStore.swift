@@ -470,6 +470,8 @@ final class UserStore: ObservableObject {
         Lives.shared.reset()
         ExpressionProgress.reset()
         MissedWords.shared.reset()
+        CuriosityProgress.reset()
+        FreeAllowance.reset()
         save()
     }
 
