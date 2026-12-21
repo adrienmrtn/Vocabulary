@@ -2218,5 +2218,1115 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "pt-BR-sair-a-francesa",
+  "expression": "Sair à francesa",
+  "meaning": "Ir embora sem se despedir de ninguém.",
+  "level": 1,
+  "theme": "court",
+  "era": "Século XVIII",
+  "hook": "Os franceses saem à inglesa.",
+  "story": [
+   {
+    "title": "Sem adeus",
+    "text": "Sair à francesa é deixar uma festa ou uma reunião discretamente, sem cumprimentar ninguém."
+   },
+   {
+    "title": "Culpa dos vizinhos",
+    "text": "Curiosamente, os franceses dizem o contrário: «filer à l'anglaise», sair à inglesa. E os ingleses falam em «French leave». Cada povo atribui o hábito ao vizinho."
+   },
+   {
+    "title": "Uma origem discutida",
+    "text": "Uma explicação liga a expressão a um costume dos salões franceses do século XVIII, onde se saía sem incomodar os anfitriões. Não há certeza."
+   }
+  ],
+  "today": "Usa-se para quem desaparece sem avisar.",
+  "examples": [
+   "Saiu à francesa no meio da festa.",
+   "Não saia à francesa: venha se despedir."
+  ],
+  "quiz": {
+   "question": "Como os franceses chamam o mesmo hábito?",
+   "choices": [
+    "Sair à espanhola",
+    "Sair à inglesa",
+    "Sair à italiana"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-agora-ines-e-morta",
+  "expression": "Agora Inês é morta",
+  "meaning": "Agora é tarde demais, não adianta mais.",
+  "level": 2,
+  "theme": "court",
+  "era": "Século XIV",
+  "hook": "Um rei apaixonado chegou tarde demais.",
+  "story": [
+   {
+    "title": "Inês de Castro",
+    "text": "Inês de Castro era a amante do príncipe Pedro de Portugal. A corte temia a influência da sua família castelhana."
+   },
+   {
+    "title": "O assassinato",
+    "text": "Em 1355, por ordem do rei Afonso IV, pai de Pedro, Inês foi assassinada em Coimbra."
+   },
+   {
+    "title": "A vingança tardia",
+    "text": "Quando se tornou rei, Pedro perseguiu os assassinos. Diz a lenda que fez coroar o cadáver de Inês. Mas nada a traria de volta: Inês era morta."
+   }
+  ],
+  "today": "Usa-se quando uma providência chega tarde demais.",
+  "examples": [
+   "Agora você quer estudar? Agora Inês é morta: a prova foi ontem.",
+   "Pediu desculpas, mas agora Inês é morta."
+  ],
+  "quiz": {
+   "question": "Quem mandou matar Inês?",
+   "choices": [
+    "O príncipe Pedro",
+    "O rei Afonso IV",
+    "O rei de Castela"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-bater-as-botas",
+  "expression": "Bater as botas",
+  "meaning": "Morrer.",
+  "level": 1,
+  "theme": "war",
+  "era": "Século XIX",
+  "hook": "Botas que batem uma última vez.",
+  "story": [
+   {
+    "title": "Uma expressão popular",
+    "text": "Bater as botas é um jeito informal, um pouco irônico, de dizer morrer."
+   },
+   {
+    "title": "Hipóteses",
+    "text": "Uma hipótese fala dos espasmos das pernas de quem morre; outra, dos soldados mortos ainda calçados. Nenhuma é comprovada."
+   },
+   {
+    "title": "Em outras línguas",
+    "text": "Os ingleses dizem «kick the bucket», chutar o balde, para a mesma coisa. Os franceses, «casser sa pipe», quebrar o cachimbo."
+   }
+  ],
+  "today": "Usa-se com humor, nunca num velório.",
+  "examples": [
+   "O velho carro bateu as botas na estrada.",
+   "Ele jura que vai trabalhar até bater as botas."
+  ],
+  "quiz": {
+   "question": "O que se sabe da origem?",
+   "choices": [
+    "É certa",
+    "É incerta",
+    "Vem do futebol"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-jogar-a-toalha",
+  "expression": "Jogar a toalha",
+  "meaning": "Desistir, admitir a derrota.",
+  "level": 1,
+  "theme": "war",
+  "era": "Século XX",
+  "hook": "O gesto vem do ringue.",
+  "story": [
+   {
+    "title": "O boxe",
+    "text": "No boxe, o treinador fica no canto do ringue com uma toalha para enxugar o lutador entre os assaltos."
+   },
+   {
+    "title": "A desistência",
+    "text": "Quando vê que o seu lutador vai se machucar gravemente, o treinador joga a toalha no ringue: é o sinal de que desiste da luta."
+   },
+   {
+    "title": "Fora do ringue",
+    "text": "Hoje joga a toalha quem desiste de qualquer coisa: um projeto, uma discussão, uma dieta."
+   }
+  ],
+  "today": "Usa-se para qualquer desistência.",
+  "examples": [
+   "Depois de três tentativas, ele jogou a toalha.",
+   "Não jogue a toalha agora, falta pouco!"
+  ],
+  "quiz": {
+   "question": "Quem joga a toalha no boxe?",
+   "choices": [
+    "O juiz",
+    "O treinador do lutador",
+    "O público"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-remar-contra-a-mare",
+  "expression": "Remar contra a maré",
+  "meaning": "Lutar contra a corrente, contra a opinião geral.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Século XIX",
+  "hook": "O barco que avança devagar.",
+  "story": [
+   {
+    "title": "A maré",
+    "text": "Quando a maré sobe ou desce, a água se move com força. Remar no sentido oposto exige muito esforço."
+   },
+   {
+    "title": "O esforço inútil",
+    "text": "Muitas vezes o barco mal sai do lugar."
+   },
+   {
+    "title": "A coragem",
+    "text": "A expressão indica tanto um esforço inútil quanto a coragem de ir contra a maioria."
+   }
+  ],
+  "today": "Usa-se para quem age contra a tendência dominante.",
+  "examples": [
+   "Abrir uma livraria hoje é remar contra a maré.",
+   "Ela sempre remou contra a maré."
+  ],
+  "quiz": {
+   "question": "O que exige remar contra a maré?",
+   "choices": [
+    "Pouco esforço",
+    "Muito esforço",
+    "Um motor"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-agua-pelo-pescoco",
+  "expression": "Estar com a água pelo pescoço",
+  "meaning": "Estar em grande dificuldade, sobretudo financeira.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Século XIX",
+  "hook": "Quando a água sobe demais.",
+  "story": [
+   {
+    "title": "O afogamento",
+    "text": "Quem está com a água pelo pescoço ainda respira, mas está a um passo de se afogar."
+   },
+   {
+    "title": "A urgência",
+    "text": "Não há mais margem: qualquer onda pode ser fatal."
+   },
+   {
+    "title": "As dívidas",
+    "text": "A expressão se usa sobretudo para dívidas e prazos que sufocam."
+   }
+  ],
+  "today": "Usa-se para situações de aperto extremo.",
+  "examples": [
+   "Com o aluguel atrasado, estou com a água pelo pescoço.",
+   "A empresa está com a água pelo pescoço."
+  ],
+  "quiz": {
+   "question": "O que a imagem sugere?",
+   "choices": [
+    "Um banho relaxante",
+    "Um risco de afogamento",
+    "Uma pescaria"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-por-agua-abaixo",
+  "expression": "Ir por água abaixo",
+  "meaning": "Fracassar, perder-se completamente.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Século XVIII",
+  "hook": "Levado pela correnteza.",
+  "story": [
+   {
+    "title": "O rio",
+    "text": "O que cai num rio é levado pela correnteza, rio abaixo, e não volta mais."
+   },
+   {
+    "title": "A perda",
+    "text": "Assim vão-se planos, esforços, economias: arrastados sem que se possa fazer nada."
+   },
+   {
+    "title": "O fracasso",
+    "text": "Ir por água abaixo é perder tudo o que se tinha construído."
+   }
+  ],
+  "today": "Usa-se para planos que fracassam.",
+  "examples": [
+   "Com a chuva, o piquenique foi por água abaixo.",
+   "Anos de trabalho foram por água abaixo."
+  ],
+  "quiz": {
+   "question": "Para onde a correnteza leva as coisas?",
+   "choices": [
+    "Rio acima",
+    "Rio abaixo",
+    "Para a margem"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-tirar-onda",
+  "expression": "Tirar onda",
+  "meaning": "Exibir-se, contar vantagem; ou zombar de alguém.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Anos 1970",
+  "hook": "Uma gíria nascida nas praias.",
+  "story": [
+   {
+    "title": "O surfe",
+    "text": "Nos anos 1970, o surfe se torna moda nas praias do Rio de Janeiro. Pegar ou «tirar» uma onda bonita era motivo de orgulho."
+   },
+   {
+    "title": "A exibição",
+    "text": "Segundo a explicação mais comum, de quem se exibia na água a gíria passou a quem se exibe em terra."
+   },
+   {
+    "title": "Dois sentidos",
+    "text": "Hoje tirar onda é tanto se mostrar quanto brincar com alguém. A origem no surfe é provável, mas não documentada."
+   }
+  ],
+  "today": "Usa-se em linguagem informal, entre amigos.",
+  "examples": [
+   "Ele adora tirar onda com o carro novo.",
+   "Para de tirar onda comigo!"
+  ],
+  "quiz": {
+   "question": "Em que esporte nasceu a gíria, segundo a explicação comum?",
+   "choices": [
+    "Futebol",
+    "Surfe",
+    "Vôlei"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-chutar-o-balde",
+  "expression": "Chutar o balde",
+  "meaning": "Desistir de tudo de forma brusca, perder a paciência.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XX",
+  "hook": "A vaca que estraga a ordenha.",
+  "story": [
+   {
+    "title": "A ordenha",
+    "text": "Na ordenha manual, o leite é tirado num balde colocado sob a vaca."
+   },
+   {
+    "title": "O coice",
+    "text": "Às vezes a vaca, irritada, dá um coice e derruba o balde. Todo o leite se perde de uma vez."
+   },
+   {
+    "title": "O desabafo",
+    "text": "Chutar o balde é jogar tudo para o alto num momento de raiva ou de cansaço."
+   }
+  ],
+  "today": "Usa-se para quem abandona tudo de repente.",
+  "examples": [
+   "Cansado do chefe, chutou o balde e pediu demissão.",
+   "Na dieta, chutei o balde no fim de semana."
+  ],
+  "quiz": {
+   "question": "O que se perde quando a vaca chuta o balde?",
+   "choices": [
+    "A água",
+    "O leite",
+    "A ração"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-quem-nao-tem-cao",
+  "expression": "Quem não tem cão caça com gato",
+  "meaning": "Na falta do ideal, usa-se o que se tem.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "Gato não é cão de caça.",
+  "story": [
+   {
+    "title": "A caça",
+    "text": "Para caçar, o cão é o companheiro ideal: fareja, persegue, traz a presa."
+   },
+   {
+    "title": "A adaptação",
+    "text": "Quem não tem cão precisa se virar com o que tem, mesmo que seja um gato."
+   },
+   {
+    "title": "Uma hipótese",
+    "text": "Há quem diga que o original seria «caça como gato», isto é, sozinho e às escondidas. É uma hipótese popular, não comprovada."
+   }
+  ],
+  "today": "Usa-se para soluções improvisadas.",
+  "examples": [
+   "Não tinha martelo e usei um sapato: quem não tem cão caça com gato.",
+   "Faltou o professor, e o aluno deu a aula: quem não tem cão..."
+  ],
+  "quiz": {
+   "question": "O que o provérbio recomenda?",
+   "choices": [
+    "Comprar um cão",
+    "Usar o que se tem",
+    "Desistir da caça"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-cor-de-burro-quando-foge",
+  "expression": "Cor de burro quando foge",
+  "meaning": "Uma cor indefinida, difícil de descrever.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "De que cor é um burro fugindo?",
+  "story": [
+   {
+    "title": "Uma cor impossível",
+    "text": "A expressão descreve uma cor estranha, entre o cinza, o marrom e o bege, que ninguém sabe nomear."
+   },
+   {
+    "title": "O burro em fuga",
+    "text": "Um burro em disparada levanta poeira e se vê mal: a cor dele fica ainda mais confusa."
+   },
+   {
+    "title": "Uma hipótese",
+    "text": "Há quem diga que a forma original seria «corro de burro quando foge». A origem é incerta."
+   }
+  ],
+  "today": "Usa-se, com humor, para cores indefinidas.",
+  "examples": [
+   "Comprou um sofá cor de burro quando foge.",
+   "A parede ficou cor de burro quando foge."
+  ],
+  "quiz": {
+   "question": "Que tipo de cor a expressão descreve?",
+   "choices": [
+    "Uma cor viva",
+    "Uma cor indefinida",
+    "O branco"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-morte-da-bezerra",
+  "expression": "Pensar na morte da bezerra",
+  "meaning": "Ficar distraído, absorto em pensamentos.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "Uma bezerra que deixou saudades.",
+  "story": [
+   {
+    "title": "A distração",
+    "text": "Quem pensa na morte da bezerra está longe, perdido em pensamentos, sem prestar atenção ao que acontece."
+   },
+   {
+    "title": "Uma lenda",
+    "text": "Uma história popular diz que um jovem da Bíblia, Absalão, teria tido uma bezerra de estimação sacrificada, e ficado pensativo até morrer. Não há nada disso na Bíblia."
+   },
+   {
+    "title": "O mistério",
+    "text": "A origem real é desconhecida; a imagem de alguém triste e absorto é o que ficou."
+   }
+  ],
+  "today": "Usa-se para quem está no mundo da lua.",
+  "examples": [
+   "Acorda! Está pensando na morte da bezerra?",
+   "Passou a aula pensando na morte da bezerra."
+  ],
+  "quiz": {
+   "question": "A história de Absalão e da bezerra está na Bíblia?",
+   "choices": [
+    "Sim",
+    "Não",
+    "Só no Novo Testamento"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-chover-no-molhado",
+  "expression": "Chover no molhado",
+  "meaning": "Insistir em algo já sabido, inútil.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Século XIX",
+  "hook": "A chuva que não faz falta.",
+  "story": [
+   {
+    "title": "A terra encharcada",
+    "text": "Para o agricultor, a chuva é preciosa quando a terra está seca. Sobre um campo já encharcado, não serve para nada."
+   },
+   {
+    "title": "A repetição",
+    "text": "Quem chove no molhado repete o que todo mundo já sabe."
+   },
+   {
+    "title": "Um provérbio rural",
+    "text": "A expressão vem da observação do campo, como tantas outras."
+   }
+  ],
+  "today": "Usa-se para comentários redundantes.",
+  "examples": [
+   "Dizer que precisamos economizar é chover no molhado.",
+   "Não vou chover no molhado: vocês já conhecem as regras."
+  ],
+  "quiz": {
+   "question": "Para que serve a chuva no molhado?",
+   "choices": [
+    "Para muito",
+    "Para nada",
+    "Para salvar a colheita"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-ficar-de-molho",
+  "expression": "Ficar de molho",
+  "meaning": "Ficar em repouso, geralmente doente.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "Como o bacalhau na véspera.",
+  "story": [
+   {
+    "title": "O bacalhau",
+    "text": "O bacalhau salgado precisa ficar de molho na água, às vezes por dois dias, para perder o sal antes de ser cozido."
+   },
+   {
+    "title": "A espera",
+    "text": "Enquanto está de molho, não serve para nada: só espera."
+   },
+   {
+    "title": "O doente",
+    "text": "Quem fica de molho fica em casa, de repouso, até se recuperar."
+   }
+  ],
+  "today": "Usa-se para quem está de cama ou afastado.",
+  "examples": [
+   "Peguei gripe e vou ficar de molho uns dias.",
+   "Depois da cirurgia, ficou de molho uma semana."
+  ],
+  "quiz": {
+   "question": "Por que o bacalhau fica de molho?",
+   "choices": [
+    "Para amolecer os ossos",
+    "Para tirar o sal",
+    "Para ganhar sabor de limão"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-caroco-no-angu",
+  "expression": "Ter caroço nesse angu",
+  "meaning": "Haver algo escondido, uma coisa suspeita.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Período colonial (tradição)",
+  "hook": "O que está escondido debaixo do angu?",
+  "story": [
+   {
+    "title": "O angu",
+    "text": "O angu é um mingau grosso de farinha de milho, comida básica no Brasil desde a época colonial."
+   },
+   {
+    "title": "Uma história popular",
+    "text": "Conta-se que cozinheiras escondiam pedaços de carne debaixo do angu servido aos escravizados, para que os senhores não vissem. O «caroço» seria a carne escondida."
+   },
+   {
+    "title": "A desconfiança",
+    "text": "A história não é comprovada, mas a imagem ficou: quando há caroço no angu, há algo escondido."
+   }
+  ],
+  "today": "Usa-se quando algo parece suspeito.",
+  "examples": [
+   "Ele está gentil demais: aí tem caroço nesse angu.",
+   "Esse contrato tem caroço nesse angu."
+  ],
+  "quiz": {
+   "question": "De que é feito o angu?",
+   "choices": [
+    "De mandioca",
+    "De farinha de milho",
+    "De arroz"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-viajar-na-maionese",
+  "expression": "Viajar na maionese",
+  "meaning": "Divagar, dizer coisas sem sentido.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Anos 1970",
+  "hook": "Uma viagem sem sair do lugar.",
+  "story": [
+   {
+    "title": "Viajar",
+    "text": "Nos anos 1970, «viajar» virou gíria para devanear, perder-se em ideias estranhas."
+   },
+   {
+    "title": "A maionese",
+    "text": "Por que maionese? Ninguém sabe ao certo. O absurdo da imagem combina com o sentido."
+   },
+   {
+    "title": "O delírio",
+    "text": "Viaja na maionese quem fala coisas sem pé nem cabeça."
+   }
+  ],
+  "today": "Usa-se com humor, para ideias malucas.",
+  "examples": [
+   "Você está viajando na maionese: isso nunca vai acontecer.",
+   "Na reunião, ele viajou na maionese."
+  ],
+  "quiz": {
+   "question": "Que tipo de linguagem é?",
+   "choices": [
+    "Jurídica",
+    "Gíria informal",
+    "Bíblica"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-pisar-em-ovos",
+  "expression": "Pisar em ovos",
+  "meaning": "Agir com extremo cuidado numa situação delicada.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "Cuidado onde põe os pés.",
+  "story": [
+   {
+    "title": "A fragilidade",
+    "text": "Os ovos se quebram com qualquer pressão. Andar sobre eles seria quase impossível."
+   },
+   {
+    "title": "A delicadeza",
+    "text": "Quem pisa em ovos mede cada palavra e cada gesto para não ferir ninguém."
+   },
+   {
+    "title": "Em outras línguas",
+    "text": "O inglês tem a mesma imagem: «walking on eggshells», andar sobre cascas de ovo."
+   }
+  ],
+  "today": "Usa-se para conversas e situações delicadas.",
+  "examples": [
+   "Com ele, a gente tem que pisar em ovos.",
+   "Na reunião de família, pisei em ovos o tempo todo."
+  ],
+  "quiz": {
+   "question": "Por que é difícil pisar em ovos?",
+   "choices": [
+    "Porque são frágeis",
+    "Porque são escorregadios",
+    "Porque são quentes"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-pao-pao-queijo-queijo",
+  "expression": "Pão, pão, queijo, queijo",
+  "meaning": "De forma clara, sem rodeios.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XIX",
+  "hook": "Cada coisa pelo seu nome.",
+  "story": [
+   {
+    "title": "A clareza",
+    "text": "Pão é pão, queijo é queijo: não se confunde uma coisa com a outra."
+   },
+   {
+    "title": "Sem enrolação",
+    "text": "Quem fala pão, pão, queijo, queijo vai direto ao ponto, sem enfeites."
+   },
+   {
+    "title": "Em espanhol",
+    "text": "O espanhol tem uma fórmula parecida: «al pan, pan, y al vino, vino»."
+   }
+  ],
+  "today": "Usa-se para pedir ou elogiar franqueza.",
+  "examples": [
+   "Vamos falar pão, pão, queijo, queijo: quem vai pagar?",
+   "Ela é assim: pão, pão, queijo, queijo."
+  ],
+  "quiz": {
+   "question": "O que a expressão valoriza?",
+   "choices": [
+    "A clareza",
+    "A gula",
+    "A cozinha"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-dor-de-cotovelo",
+  "expression": "Dor de cotovelo",
+  "meaning": "Ciúme ou tristeza por amor não correspondido.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Século XX",
+  "hook": "Por que o cotovelo dói?",
+  "story": [
+   {
+    "title": "O balcão",
+    "text": "A imagem mais aceita é a do apaixonado rejeitado que passa horas no bar, com os cotovelos apoiados no balcão, lamentando a sua sorte."
+   },
+   {
+    "title": "A dor",
+    "text": "De tanto tempo apoiado, o cotovelo acaba doendo. A dor física representa a dor do coração."
+   },
+   {
+    "title": "A música",
+    "text": "A dor de cotovelo é o tema de muitas canções populares: sambas-canção, boleros, sertanejo."
+   }
+  ],
+  "today": "Usa-se para ciúme e despeito amoroso.",
+  "examples": [
+   "Ele ficou com dor de cotovelo quando ela casou.",
+   "Essa música é pura dor de cotovelo."
+  ],
+  "quiz": {
+   "question": "Onde o apaixonado apoia os cotovelos?",
+   "choices": [
+    "Na janela",
+    "No balcão do bar",
+    "Na mesa de trabalho"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-fazer-nas-coxas",
+  "expression": "Fazer nas coxas",
+  "meaning": "Fazer algo mal feito, às pressas.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Período colonial (lenda)",
+  "hook": "Uma explicação que os historiadores rejeitam.",
+  "story": [
+   {
+    "title": "A lenda das telhas",
+    "text": "Uma explicação muito repetida diz que as telhas coloniais eram moldadas nas coxas de escravizados, e por isso saíam irregulares."
+   },
+   {
+    "title": "O que dizem os historiadores",
+    "text": "Historiadores e arqueólogos rejeitam essa versão: as telhas eram moldadas em fôrmas de madeira. A história é uma lenda."
+   },
+   {
+    "title": "O sentido",
+    "text": "A origem real não é conhecida. O sentido, esse, é claro: um trabalho feito sem cuidado."
+   }
+  ],
+  "today": "Usa-se para trabalho mal acabado.",
+  "examples": [
+   "Esse conserto foi feito nas coxas.",
+   "Não faça o relatório nas coxas."
+  ],
+  "quiz": {
+   "question": "Como eram moldadas as telhas, segundo os historiadores?",
+   "choices": [
+    "Nas coxas",
+    "Em fôrmas de madeira",
+    "Em pedra"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-corda-toda",
+  "expression": "Estar com a corda toda",
+  "meaning": "Estar cheio de energia, muito animado.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Século XIX",
+  "hook": "Como um relógio recém-armado.",
+  "story": [
+   {
+    "title": "Os relógios de corda",
+    "text": "Antes das pilhas, relógios e brinquedos funcionavam com uma mola que se enrolava girando uma chave: dar corda."
+   },
+   {
+    "title": "A energia",
+    "text": "Com a corda toda, o mecanismo funciona a plena velocidade."
+   },
+   {
+    "title": "A animação",
+    "text": "Uma pessoa com a corda toda fala sem parar, corre, não se cansa."
+   }
+  ],
+  "today": "Usa-se para pessoas muito animadas, sobretudo crianças.",
+  "examples": [
+   "As crianças acordaram com a corda toda.",
+   "Hoje o chefe está com a corda toda."
+  ],
+  "quiz": {
+   "question": "O que se enrolava para dar corda?",
+   "choices": [
+    "Uma mola",
+    "Um fio de lã",
+    "Uma corrente"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-dar-zebra",
+  "expression": "Dar zebra",
+  "meaning": "Acontecer um resultado inesperado.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1964",
+  "hook": "Não há zebra no jogo do bicho.",
+  "story": [
+   {
+    "title": "O jogo do bicho",
+    "text": "O jogo do bicho, loteria popular ilegal criada no Rio no fim do século XIX, tem vinte e cinco animais. A zebra não está entre eles."
+   },
+   {
+    "title": "O técnico",
+    "text": "Segundo a história mais contada, em 1964 o técnico Gentil Cardoso, da modesta Portuguesa carioca, disse antes de enfrentar o Vasco que ia «dar zebra». A Portuguesa ganhou."
+   },
+   {
+    "title": "O imprevisível",
+    "text": "Dar zebra passou a significar um resultado que ninguém esperava."
+   }
+  ],
+  "today": "Usa-se em esportes, eleições, concursos.",
+  "examples": [
+   "Deu zebra: o último colocado venceu o líder.",
+   "Se der zebra, vou perder a aposta."
+  ],
+  "quiz": {
+   "question": "Por que zebra é o imprevisível?",
+   "choices": [
+    "Porque é rara no Brasil",
+    "Porque não existe no jogo do bicho",
+    "Porque é listrada"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-pagar-o-pato",
+  "expression": "Pagar o pato",
+  "meaning": "Sofrer as consequências de algo que não fez.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Século XVI",
+  "hook": "Quem paga o pato nunca comeu o pato.",
+  "story": [
+   {
+    "title": "Uma expressão antiga",
+    "text": "A expressão já existia em Portugal e chegou ao Brasil com a colonização."
+   },
+   {
+    "title": "Histórias",
+    "text": "Há várias explicações, todas incertas: um conto popular de um marido enganado que pagou um pato que não comeu, ou um antigo jogo de rua em que o perdedor pagava a ave."
+   },
+   {
+    "title": "A injustiça",
+    "text": "O sentido é sempre o mesmo: arcar com a conta de um erro alheio."
+   }
+  ],
+  "today": "Usa-se quando alguém é punido no lugar do culpado.",
+  "examples": [
+   "Ele quebrou o vaso e eu paguei o pato.",
+   "Os consumidores sempre pagam o pato."
+  ],
+  "quiz": {
+   "question": "O que se sabe da origem?",
+   "choices": [
+    "É certa e documentada",
+    "É incerta",
+    "É de 2010"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-tirar-de-letra",
+  "expression": "Tirar de letra",
+  "meaning": "Resolver algo difícil com facilidade.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Século XX",
+  "hook": "Um lance de craque.",
+  "story": [
+   {
+    "title": "O lance",
+    "text": "No futebol, chutar «de letra» é chutar passando o pé por trás da perna de apoio. É um gesto elegante e difícil."
+   },
+   {
+    "title": "A facilidade",
+    "text": "O jogador que tira de letra faz parecer simples o que exige muita habilidade."
+   },
+   {
+    "title": "Fora do campo",
+    "text": "Tira de letra quem resolve um problema com tranquilidade e estilo."
+   }
+  ],
+  "today": "Usa-se para tarefas difíceis feitas com facilidade.",
+  "examples": [
+   "A prova estava difícil, mas ela tirou de letra.",
+   "Pode deixar: eu tiro isso de letra."
+  ],
+  "quiz": {
+   "question": "De que esporte vem a expressão?",
+   "choices": [
+    "Basquete",
+    "Futebol",
+    "Tênis"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-dar-um-ole",
+  "expression": "Dar um olé",
+  "meaning": "Dominar o adversário com facilidade, humilhando-o.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1958",
+  "hook": "O grito das touradas no campo de futebol.",
+  "story": [
+   {
+    "title": "A tourada",
+    "text": "Nas touradas, o público grita «olé!» a cada passe do toureiro com a capa."
+   },
+   {
+    "title": "No futebol",
+    "text": "Segundo a história mais contada, em 1958, no México, o público gritou «olé!» a cada drible de Garrincha num jogo do Botafogo contra o River Plate."
+   },
+   {
+    "title": "A goleada",
+    "text": "Desde então, dar um olé é envolver o adversário com toques e dribles, como um toureiro com o touro."
+   }
+  ],
+  "today": "Usa-se em esportes e em qualquer vitória fácil.",
+  "examples": [
+   "O time deu um olé no rival.",
+   "No debate, ela deu um olé no adversário."
+  ],
+  "quiz": {
+   "question": "Em que espetáculo nasceu o grito «olé»?",
+   "choices": [
+    "No circo",
+    "Nas touradas",
+    "No teatro"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-diabo-a-quatro",
+  "expression": "Fazer o diabo a quatro",
+  "meaning": "Fazer uma grande confusão; fazer de tudo.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Idade Média",
+  "hook": "Quatro diabos no palco.",
+  "story": [
+   {
+    "title": "O teatro medieval",
+    "text": "Na França medieval, os mistérios religiosos encenavam o Inferno com diabos que pulavam e gritavam. As «grandes diabruras» tinham pelo menos quatro diabos."
+   },
+   {
+    "title": "O alvoroço",
+    "text": "As cenas com quatro diabos eram as mais barulhentas e agitadas."
+   },
+   {
+    "title": "O empenho",
+    "text": "Em português, fazer o diabo a quatro é fazer confusão, mas também fazer de tudo para conseguir algo."
+   }
+  ],
+  "today": "Usa-se para bagunça ou para esforço extremo.",
+  "examples": [
+   "As crianças fizeram o diabo a quatro na sala.",
+   "Fez o diabo a quatro para conseguir o emprego."
+  ],
+  "quiz": {
+   "question": "De onde vem a imagem dos quatro diabos?",
+   "choices": [
+    "Do teatro medieval",
+    "Do carnaval",
+    "Da ópera"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-fezinha",
+  "expression": "Fazer uma fezinha",
+  "meaning": "Fazer uma pequena aposta.",
+  "level": 1,
+  "theme": "church",
+  "era": "Século XX",
+  "hook": "Um pouco de fé no jogo.",
+  "story": [
+   {
+    "title": "A fé",
+    "text": "«Fezinha» é o diminutivo de fé. Quem aposta acredita, um pouco, que pode ganhar."
+   },
+   {
+    "title": "O jogo",
+    "text": "A expressão se aplica ao jogo do bicho, à loteria, às rifas: apostas pequenas, quase sem compromisso."
+   },
+   {
+    "title": "A esperança",
+    "text": "Fazer uma fezinha é apostar sem grandes expectativas, só pelo gosto da esperança."
+   }
+  ],
+  "today": "Usa-se para apostas modestas.",
+  "examples": [
+   "Fiz uma fezinha na loteria de Natal.",
+   "Todo sábado ele faz uma fezinha."
+  ],
+  "quiz": {
+   "question": "«Fezinha» é diminutivo de quê?",
+   "choices": [
+    "Fé",
+    "Festa",
+    "Feira"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "pt-BR-bicho-de-sete-cabecas",
+  "expression": "Bicho de sete cabeças",
+  "meaning": "Algo que parece muito mais difícil do que é.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antiguidade",
+  "hook": "Monstros de muitas cabeças.",
+  "story": [
+   {
+    "title": "A Hidra",
+    "text": "Na mitologia grega, a Hidra de Lerna era um monstro de várias cabeças: quando se cortava uma, nasciam outras. Héracles a venceu."
+   },
+   {
+    "title": "O Apocalipse",
+    "text": "No livro do Apocalipse, uma besta de sete cabeças sai do mar. Era a imagem do mal absoluto."
+   },
+   {
+    "title": "O medo exagerado",
+    "text": "Hoje, dizer que algo não é um bicho de sete cabeças é tranquilizar: o problema é menor do que parece."
+   }
+  ],
+  "today": "Usa-se quase sempre na negativa.",
+  "examples": [
+   "Matemática não é um bicho de sete cabeças.",
+   "Fez da mudança um bicho de sete cabeças."
+  ],
+  "quiz": {
+   "question": "Em que livro bíblico aparece uma besta de sete cabeças?",
+   "choices": [
+    "Gênesis",
+    "Apocalipse",
+    "Salmos"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-queixar-ao-bispo",
+  "expression": "Vá se queixar ao bispo",
+  "meaning": "Não adianta reclamar comigo; reclame com outro.",
+  "level": 2,
+  "theme": "church",
+  "era": "Período colonial",
+  "hook": "O bispo estava longe.",
+  "story": [
+   {
+    "title": "A autoridade",
+    "text": "No Brasil colonial, o bispo era uma das poucas autoridades a quem se podia recorrer contra abusos."
+   },
+   {
+    "title": "A distância",
+    "text": "Mas as dioceses eram enormes e o bispo, distante. Mandar alguém se queixar ao bispo era quase dizer que ninguém o ouviria."
+   },
+   {
+    "title": "Uma origem incerta",
+    "text": "Há outras explicações populares, nenhuma comprovada. O tom é sempre o de quem dispensa uma reclamação."
+   }
+  ],
+  "today": "Usa-se para rejeitar uma queixa, com impaciência.",
+  "examples": [
+   "Não gostou? Vá se queixar ao bispo.",
+   "A loja mandou o cliente se queixar ao bispo."
+  ],
+  "quiz": {
+   "question": "O que a expressão sugere?",
+   "choices": [
+    "Que o bispo resolve tudo",
+    "Que a queixa não será atendida",
+    "Que é preciso rezar"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "pt-BR-quem-tem-boca-vai-a-roma",
+  "expression": "Quem tem boca vai a Roma",
+  "meaning": "Quem pergunta chega aonde quer.",
+  "level": 1,
+  "theme": "church",
+  "era": "Idade Média",
+  "hook": "Os peregrinos perguntavam o caminho.",
+  "story": [
+   {
+    "title": "Os peregrinos",
+    "text": "Na Idade Média, milhares de peregrinos iam a Roma a pé. Sem mapas, perguntavam o caminho de aldeia em aldeia."
+   },
+   {
+    "title": "A língua",
+    "text": "Quem tinha boca, isto é, quem sabia perguntar, acabava chegando."
+   },
+   {
+    "title": "Um mito",
+    "text": "Circula a ideia de que o certo seria «quem tem boca vaia Roma». Os linguistas rejeitam essa versão: a forma antiga é mesmo «vai a Roma»."
+   }
+  ],
+  "today": "Usa-se para incentivar alguém a pedir informação.",
+  "examples": [
+   "Não sabe o caminho? Pergunte: quem tem boca vai a Roma.",
+   "Quem tem boca vai a Roma, e eu cheguei."
+  ],
+  "quiz": {
+   "question": "O que dizem os linguistas sobre «vaia Roma»?",
+   "choices": [
+    "Que é a forma original",
+    "Que é um mito",
+    "Que é latim"
+   ],
+   "answer": 1
+  }
  }
 ]
