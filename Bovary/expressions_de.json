@@ -2255,5 +2255,1115 @@
    ],
    "answer": 0
   }
+ },
+ {
+  "id": "de-jemandem-einen-korb-geben",
+  "expression": "Jemandem einen Korb geben",
+  "meaning": "Einen Heiratsantrag oder eine Einladung ablehnen.",
+  "level": 1,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "Warum lehnt man jemanden mit einem Korb ab?",
+  "story": [
+   {
+    "title": "Der Korb am Fenster",
+    "text": "Eine verbreitete Erklärung erzählt von Burgfräulein, die einen Verehrer in einem Korb zu ihrem Fenster hochzogen."
+   },
+   {
+    "title": "Der lose Boden",
+    "text": "War der Bewerber unwillkommen, hatte der Korb einen schwachen Boden: Er brach durch, und der Mann blieb unten oder stürzte."
+   },
+   {
+    "title": "Der leere Korb",
+    "text": "Später schickte man einem abgewiesenen Freier einfach einen Korb ohne Boden. Das Zeichen verstand jeder."
+   }
+  ],
+  "today": "Man sagt es von jeder Absage, im Liebesleben wie im Beruf.",
+  "examples": [
+   "Sie hat ihm beim Abschlussball einen Korb gegeben.",
+   "Drei Verlage haben mir schon einen Korb gegeben."
+  ],
+  "quiz": {
+   "question": "Was fehlte dem Korb für unwillkommene Freier?",
+   "choices": [
+    "Der Henkel",
+    "Der Boden",
+    "Der Deckel"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-das-ist-mir-wurst",
+  "expression": "Das ist mir Wurst",
+  "meaning": "Das ist mir völlig gleichgültig.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "19. Jahrhundert",
+  "hook": "Was hat eine Wurst mit Gleichgültigkeit zu tun?",
+  "story": [
+   {
+    "title": "Zwei Enden",
+    "text": "Eine Wurst hat zwei gleiche Enden. Eine beliebte Erklärung: Es ist egal, an welchem man anfängt."
+   },
+   {
+    "title": "Resteverwertung",
+    "text": "Eine andere Deutung erinnert daran, dass in die Wurst alles kommt, was übrig bleibt: Sie ist das Gegenteil von wählerisch."
+   },
+   {
+    "title": "Wurst und Käse",
+    "text": "In Berlin sagt man auch „Das ist mir Wurscht“ oder „Wurst wie Käse“. Belegt ist die Wendung seit dem 19. Jahrhundert."
+   }
+  ],
+  "today": "Locker und umgangssprachlich, für Dinge, die einen nicht kümmern.",
+  "examples": [
+   "Ob wir Pizza oder Pasta essen, ist mir Wurst.",
+   "Was die Nachbarn denken, ist ihr völlig Wurst."
+  ],
+  "quiz": {
+   "question": "Welche Eigenschaft der Wurst erklärt die Redensart oft?",
+   "choices": [
+    "Ihre zwei gleichen Enden",
+    "Ihr Preis",
+    "Ihre Farbe"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-faden-verlieren",
+  "expression": "Den Faden verlieren",
+  "meaning": "Beim Reden oder Denken nicht mehr wissen, wo man war.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Antike",
+  "hook": "Welcher Faden geht beim Reden verloren?",
+  "story": [
+   {
+    "title": "Der Faden der Ariadne",
+    "text": "In der griechischen Sage gibt Ariadne dem Theseus einen Faden, damit er aus dem Labyrinth des Minotaurus zurückfindet."
+   },
+   {
+    "title": "Spinnen und Weben",
+    "text": "Auch das Handwerk liefert das Bild: Wer am Spinnrad den Faden verliert, muss das Ende erst wieder suchen."
+   },
+   {
+    "title": "Der rote Faden",
+    "text": "Goethe prägte in den *Wahlverwandtschaften* den „roten Faden“: In Taue der englischen Marine war ein roter Faden eingesponnen."
+   }
+  ],
+  "today": "Man verliert den Faden in Vorträgen, Gesprächen oder Büchern.",
+  "examples": [
+   "Entschuldigung, jetzt habe ich den Faden verloren.",
+   "Bei so vielen Nebenfiguren verliert man schnell den Faden."
+  ],
+  "quiz": {
+   "question": "Wer gab Theseus den Faden?",
+   "choices": [
+    "Medea",
+    "Ariadne",
+    "Penelope"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-jemandem-den-garaus-machen",
+  "expression": "Jemandem den Garaus machen",
+  "meaning": "Jemanden oder etwas endgültig vernichten.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Spätmittelalter",
+  "hook": "Was war das „Gar aus“?",
+  "story": [
+   {
+    "title": "Die Sperrstunde",
+    "text": "In süddeutschen Städten rief der Nachtwächter im 15. Jahrhundert „Gar aus!“: Die Wirtshäuser mussten schließen, das Licht ging aus."
+   },
+   {
+    "title": "Ein Wort wird Hauptwort",
+    "text": "Aus dem Ruf wurde „der Garaus“, das Ende des Abends und schließlich das Ende überhaupt."
+   },
+   {
+    "title": "Härterer Sinn",
+    "text": "Mit der Zeit bekam die Wendung einen tödlichen Klang: jemandem den Garaus machen heißt, ihn erledigen."
+   }
+  ],
+  "today": "Heute oft scherzhaft: Man macht Unkraut, Mücken oder einem Problem den Garaus.",
+  "examples": [
+   "Mit diesem Mittel machst du den Blattläusen den Garaus.",
+   "Die Steuerreform hat dem kleinen Laden den Garaus gemacht."
+  ],
+  "quiz": {
+   "question": "Wer rief ursprünglich „Gar aus!“?",
+   "choices": [
+    "Der Nachtwächter",
+    "Der Pfarrer",
+    "Der Henker"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-aus-dem-aermel-schuetteln",
+  "expression": "Etwas aus dem Ärmel schütteln",
+  "meaning": "Etwas mühelos und ohne Vorbereitung hervorbringen.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Mittelalter",
+  "hook": "Was trug man früher im Ärmel?",
+  "story": [
+   {
+    "title": "Ärmel als Taschen",
+    "text": "Mittelalterliche Gewänder hatten weite Ärmel, in denen man Geld, Briefe oder kleine Dinge aufbewahrte."
+   },
+   {
+    "title": "Ein Griff genügt",
+    "text": "Wer etwas brauchte, schüttelte den Ärmel, und es fiel heraus: schnell und scheinbar mühelos."
+   },
+   {
+    "title": "Zauberer und Falschspieler",
+    "text": "Später verbanden sich damit auch Taschenspieler und Kartenspieler, die etwas im Ärmel versteckt hatten."
+   }
+  ],
+  "today": "Man sagt es bewundernd oder ironisch über schnelle Lösungen.",
+  "examples": [
+   "Ich kann die Rede nicht einfach aus dem Ärmel schütteln.",
+   "Sie schüttelt Reime nur so aus dem Ärmel."
+  ],
+  "quiz": {
+   "question": "Wozu dienten die weiten Ärmel?",
+   "choices": [
+    "Als Waffe",
+    "Als Taschen",
+    "Als Fächer"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-sich-die-sporen-verdienen",
+  "expression": "Sich die Sporen verdienen",
+  "meaning": "Sich durch erste Leistungen bewähren.",
+  "level": 2,
+  "theme": "war",
+  "era": "Mittelalter",
+  "hook": "Welche Sporen muss man sich verdienen?",
+  "story": [
+   {
+    "title": "Der Ritterschlag",
+    "text": "Ein Knappe wurde nach Jahren des Dienens zum Ritter geschlagen. Dabei erhielt er goldene oder silberne Sporen."
+   },
+   {
+    "title": "Zeichen des Standes",
+    "text": "Die Sporen zeigten, dass jemand das Recht hatte, als Ritter zu reiten und zu kämpfen."
+   },
+   {
+    "title": "Vom Pferd ins Büro",
+    "text": "Heute verdient man sich die Sporen im ersten Job, im ersten Projekt, in der ersten Saison."
+   }
+  ],
+  "today": "Man sagt es über die ersten Bewährungsproben einer Laufbahn.",
+  "examples": [
+   "Er hat sich seine Sporen als Lokalreporter verdient.",
+   "Bevor du Chefin wirst, musst du dir erst die Sporen verdienen."
+  ],
+  "quiz": {
+   "question": "Wann erhielt ein Knappe seine Sporen?",
+   "choices": [
+    "Beim Ritterschlag",
+    "Bei der Taufe",
+    "Bei der Hochzeit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-etwas-im-schilde-fuehren",
+  "expression": "Etwas im Schilde führen",
+  "meaning": "Heimlich etwas planen, meist nichts Gutes.",
+  "level": 1,
+  "theme": "war",
+  "era": "Mittelalter",
+  "hook": "Was führte ein Ritter im Schild?",
+  "story": [
+   {
+    "title": "Das Wappen",
+    "text": "Ritter trugen ihr Wappen auf dem Schild. In voller Rüstung war es oft das einzige Erkennungszeichen."
+   },
+   {
+    "title": "Freund oder Feind",
+    "text": "Was einer „im Schilde führte“, zeigte, wer er war und auf welcher Seite er stand."
+   },
+   {
+    "title": "Die Verschiebung",
+    "text": "Mit der Zeit wurde daraus die verborgene Absicht: Man fragt sich, was jemand im Schilde führt, wenn man es nicht sieht."
+   }
+  ],
+  "today": "Heute fast immer misstrauisch gemeint.",
+  "examples": [
+   "Die Kinder sind so still, die führen doch etwas im Schilde.",
+   "Was führt der Konkurrent wohl im Schilde?"
+  ],
+  "quiz": {
+   "question": "Was war auf dem Schild eines Ritters zu sehen?",
+   "choices": [
+    "Sein Wappen",
+    "Sein Name",
+    "Sein Gebet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-die-hand-ins-feuer-legen",
+  "expression": "Für jemanden die Hand ins Feuer legen",
+  "meaning": "Sich vollkommen für jemandes Ehrlichkeit verbürgen.",
+  "level": 2,
+  "theme": "court",
+  "era": "Mittelalter",
+  "hook": "Warum sollte jemand die Hand ins Feuer legen?",
+  "story": [
+   {
+    "title": "Das Gottesurteil",
+    "text": "Im Mittelalter sollten Gottesurteile Schuld klären: Ein Beschuldigter trug glühendes Eisen oder hielt die Hand ins Feuer."
+   },
+   {
+    "title": "Heilung als Beweis",
+    "text": "Heilte die Wunde gut, galt er als unschuldig. Gott, so glaubte man, schütze den Gerechten."
+   },
+   {
+    "title": "Für andere bürgen",
+    "text": "Heute legt man die Hand nicht für sich, sondern für andere ins Feuer, und zum Glück nur im übertragenen Sinn."
+   }
+  ],
+  "today": "Man sagt es, um volles Vertrauen auszudrücken, oft verneint: Dafür lege ich meine Hand nicht ins Feuer.",
+  "examples": [
+   "Für meine Schwester lege ich die Hand ins Feuer.",
+   "Ob die Zahlen stimmen? Dafür würde ich meine Hand nicht ins Feuer legen."
+  ],
+  "quiz": {
+   "question": "Wie hieß das mittelalterliche Verfahren?",
+   "choices": [
+    "Gottesurteil",
+    "Fegefeuer",
+    "Hexenprobe am Pranger"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-auf-herz-und-nieren-pruefen",
+  "expression": "Etwas auf Herz und Nieren prüfen",
+  "meaning": "Etwas sehr gründlich untersuchen.",
+  "level": 1,
+  "theme": "church",
+  "era": "Altes Testament",
+  "hook": "Warum ausgerechnet die Nieren?",
+  "story": [
+   {
+    "title": "Die Bibel",
+    "text": "In den Psalmen heißt es von Gott, er prüfe Herzen und Nieren. Luther übersetzte es wörtlich."
+   },
+   {
+    "title": "Sitz der Gefühle",
+    "text": "Im alten Israel galten die Nieren als Sitz der verborgenen Gefühle, das Herz als Sitz des Denkens."
+   },
+   {
+    "title": "Vom Menschen zur Maschine",
+    "text": "Heute prüft man Gebrauchtwagen, Bewerber und Theorien auf Herz und Nieren."
+   }
+  ],
+  "today": "Eine Wendung für gründliche Kontrolle.",
+  "examples": [
+   "Der Mechaniker hat das Auto auf Herz und Nieren geprüft.",
+   "Wir haben das Angebot auf Herz und Nieren geprüft."
+  ],
+  "quiz": {
+   "question": "Wo findet sich die Wendung ursprünglich?",
+   "choices": [
+    "In den Psalmen",
+    "Bei Homer",
+    "Im Nibelungenlied"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-buch-mit-sieben-siegeln",
+  "expression": "Ein Buch mit sieben Siegeln",
+  "meaning": "Etwas völlig Unverständliches.",
+  "level": 2,
+  "theme": "church",
+  "era": "Neues Testament",
+  "hook": "Welches Buch hatte sieben Siegel?",
+  "story": [
+   {
+    "title": "Die Offenbarung",
+    "text": "In der Offenbarung des Johannes hält Gott ein Buch, das mit sieben Siegeln verschlossen ist."
+   },
+   {
+    "title": "Nur einer darf es öffnen",
+    "text": "Niemand im Himmel und auf Erden kann es öffnen, außer dem Lamm. Mit jedem Siegel bricht eine Katastrophe los."
+   },
+   {
+    "title": "Vom Weltende zur Mathematik",
+    "text": "Heute ist ein Buch mit sieben Siegeln einfach etwas, das man nicht versteht: eine Steuererklärung, Quantenphysik, ein Mensch."
+   }
+  ],
+  "today": "Man sagt es über Unverständliches, oft mit einem Seufzer.",
+  "examples": [
+   "Die neue Software ist für mich ein Buch mit sieben Siegeln.",
+   "Sein Gefühlsleben bleibt ein Buch mit sieben Siegeln."
+  ],
+  "quiz": {
+   "question": "In welchem biblischen Buch steht das versiegelte Buch?",
+   "choices": [
+    "Genesis",
+    "Offenbarung",
+    "Psalmen"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-perlen-vor-die-saeue-werfen",
+  "expression": "Perlen vor die Säue werfen",
+  "meaning": "Etwas Wertvolles jemandem geben, der es nicht zu schätzen weiß.",
+  "level": 1,
+  "theme": "church",
+  "era": "Neues Testament",
+  "hook": "Wer hat zuerst Perlen und Säue zusammengebracht?",
+  "story": [
+   {
+    "title": "Die Bergpredigt",
+    "text": "Jesus sagt in der Bergpredigt: Ihr sollt eure Perlen nicht vor die Säue werfen."
+   },
+   {
+    "title": "Unreine Tiere",
+    "text": "Für die jüdischen Zuhörer waren Schweine unreine Tiere, das Bild war also besonders drastisch."
+   },
+   {
+    "title": "Luthers Wort",
+    "text": "Luthers Übersetzung „Säue“ machte die Wendung im Deutschen sprichwörtlich."
+   }
+  ],
+  "today": "Man sagt es, wenn Mühe oder Qualität nicht gewürdigt werden.",
+  "examples": [
+   "Ihm einen guten Wein zu servieren hieße Perlen vor die Säue werfen.",
+   "Die schöne Rede war Perlen vor die Säue."
+  ],
+  "quiz": {
+   "question": "In welcher Rede steht das Bild?",
+   "choices": [
+    "Bergpredigt",
+    "Abschiedsrede",
+    "Pfingstpredigt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-sein-licht-unter-den-scheffel",
+  "expression": "Sein Licht unter den Scheffel stellen",
+  "meaning": "Seine Fähigkeiten aus Bescheidenheit verbergen.",
+  "level": 2,
+  "theme": "church",
+  "era": "Neues Testament",
+  "hook": "Was ist ein Scheffel?",
+  "story": [
+   {
+    "title": "Ein Hohlmaß",
+    "text": "Ein Scheffel war ein Gefäß zum Messen von Getreide, groß wie ein Eimer."
+   },
+   {
+    "title": "Die Bergpredigt",
+    "text": "Jesus sagt: Man zündet kein Licht an und setzt es unter einen Scheffel, sondern auf einen Leuchter."
+   },
+   {
+    "title": "Meist verneint",
+    "text": "Heute rät man: Stell dein Licht nicht unter den Scheffel. Zeig, was du kannst."
+   }
+  ],
+  "today": "Meist als Ermutigung, sich nicht kleinzumachen.",
+  "examples": [
+   "Stell dein Licht nicht unter den Scheffel, du bist die Beste im Team.",
+   "Er stellt sein Licht gern unter den Scheffel."
+  ],
+  "quiz": {
+   "question": "Wozu diente ein Scheffel?",
+   "choices": [
+    "Getreide messen",
+    "Wasser tragen",
+    "Licht machen"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-wie-sand-am-meer",
+  "expression": "Wie Sand am Meer",
+  "meaning": "In unüberschaubar großer Zahl.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Altes Testament",
+  "hook": "Wer zählte zuerst den Sand am Meer?",
+  "story": [
+   {
+    "title": "Das Versprechen an Abraham",
+    "text": "Gott verspricht Abraham, seine Nachkommen so zahlreich zu machen wie die Sterne am Himmel und den Sand am Ufer des Meeres."
+   },
+   {
+    "title": "Unzählbar",
+    "text": "Der Sand ist das älteste Bild für eine Zahl, die man nicht zählen kann."
+   },
+   {
+    "title": "Archimedes",
+    "text": "Archimedes versuchte trotzdem, die Sandkörner zu berechnen, die das Universum füllen würden. Er kam auf eine Zahl mit über sechzig Nullen."
+   }
+  ],
+  "today": "Man sagt es von allem, was es reichlich gibt.",
+  "examples": [
+   "Ferienwohnungen gibt es hier wie Sand am Meer.",
+   "Ausreden hat er wie Sand am Meer."
+  ],
+  "quiz": {
+   "question": "Wem wird die Nachkommenschaft wie Sand versprochen?",
+   "choices": [
+    "Noah",
+    "Abraham",
+    "Mose"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-klar-schiff-machen",
+  "expression": "Klar Schiff machen",
+  "meaning": "Ordnung schaffen, eine Angelegenheit bereinigen.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Seefahrt",
+  "hook": "Was heißt an Bord „klar“?",
+  "story": [
+   {
+    "title": "Bereit zum Gefecht",
+    "text": "Auf Kriegsschiffen hieß „Klarschiff“, das Deck von allem zu räumen, was im Gefecht stören konnte."
+   },
+   {
+    "title": "Putzen an Bord",
+    "text": "Später bedeutete es auch das gründliche Reinigen und Aufräumen des Schiffs."
+   },
+   {
+    "title": "An Land",
+    "text": "Heute macht man Klar Schiff in der Wohnung, im Büro oder in einer Beziehung: Man räumt auf und spricht aus, was zu sagen ist."
+   }
+  ],
+  "today": "Man sagt es fürs Aufräumen wie fürs Klären von Konflikten.",
+  "examples": [
+   "Vor dem Umzug müssen wir mal klar Schiff machen.",
+   "Der neue Chef hat in der Abteilung klar Schiff gemacht."
+  ],
+  "quiz": {
+   "question": "Wozu räumte man ursprünglich das Deck?",
+   "choices": [
+    "Für das Gefecht",
+    "Für ein Fest",
+    "Für den Zoll"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-auf-den-keks-gehen",
+  "expression": "Jemandem auf den Keks gehen",
+  "meaning": "Jemanden nerven.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "20. Jahrhundert",
+  "hook": "Warum ein Keks?",
+  "story": [
+   {
+    "title": "Der Kopf als Keks",
+    "text": "In der Umgangssprache steht „Keks“ für den Kopf, wie auch „Birne“ oder „Rübe“."
+   },
+   {
+    "title": "Ein Wort aus England",
+    "text": "„Keks“ selbst kam um 1900 aus dem englischen „cakes“ ins Deutsche, als die Firma Bahlsen ihre Butterkekse verkaufte."
+   },
+   {
+    "title": "Junge Redensart",
+    "text": "Die Wendung „auf den Keks gehen“ ist erst im 20. Jahrhundert belegt, ähnlich wie „auf den Wecker gehen“."
+   }
+  ],
+  "today": "Locker und umgangssprachlich.",
+  "examples": [
+   "Dein ständiges Pfeifen geht mir auf den Keks.",
+   "Die Werbung geht allen auf den Keks."
+  ],
+  "quiz": {
+   "question": "Aus welcher Sprache kommt das Wort Keks?",
+   "choices": [
+    "Französisch",
+    "Englisch",
+    "Niederländisch"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-bis-in-die-puppen",
+  "expression": "Bis in die Puppen",
+  "meaning": "Sehr lange, bis spät in die Nacht.",
+  "level": 2,
+  "theme": "court",
+  "era": "18. Jahrhundert",
+  "hook": "Welche Puppen sind gemeint?",
+  "story": [
+   {
+    "title": "Statuen im Tiergarten",
+    "text": "Im Berliner Tiergarten standen am Großen Stern Statuen antiker Götter, die die Berliner „die Puppen“ nannten."
+   },
+   {
+    "title": "Ein weiter Spaziergang",
+    "text": "Wer „bis in die Puppen“ ging, machte einen langen Spaziergang bis weit vor die Stadt."
+   },
+   {
+    "title": "Von der Strecke zur Zeit",
+    "text": "Aus der langen Strecke wurde eine lange Zeit: Man feiert oder schläft bis in die Puppen."
+   }
+  ],
+  "today": "Man sagt es meist vom Feiern oder Ausschlafen.",
+  "examples": [
+   "Am Sonntag schlafe ich bis in die Puppen.",
+   "Die Party ging bis in die Puppen."
+  ],
+  "quiz": {
+   "question": "In welcher Stadt standen die „Puppen“?",
+   "choices": [
+    "Wien",
+    "Berlin",
+    "München"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-ueber-die-buehne-gehen",
+  "expression": "Über die Bühne gehen",
+  "meaning": "Stattfinden, ablaufen.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Theater",
+  "hook": "Was geht über die Bühne?",
+  "story": [
+   {
+    "title": "Ein Stück wird gespielt",
+    "text": "Ursprünglich ging ein Theaterstück über die Bühne, wenn es aufgeführt wurde."
+   },
+   {
+    "title": "Reibungslos",
+    "text": "Oft sagt man: Alles ging glatt über die Bühne, ohne Panne und ohne Pfiffe."
+   },
+   {
+    "title": "Überall",
+    "text": "Heute gehen Verhandlungen, Hochzeiten und Umzüge über die Bühne."
+   }
+  ],
+  "today": "Neutral, meist mit „glatt“ oder „reibungslos“.",
+  "examples": [
+   "Die Hochzeit ist ohne Probleme über die Bühne gegangen.",
+   "Die Wahl muss bis Freitag über die Bühne sein."
+  ],
+  "quiz": {
+   "question": "Wo ging ursprünglich etwas über die Bühne?",
+   "choices": [
+    "Im Theater",
+    "Im Hafen",
+    "In der Kirche"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-aus-dem-effeff",
+  "expression": "Etwas aus dem Effeff können",
+  "meaning": "Etwas perfekt beherrschen.",
+  "level": 2,
+  "theme": "court",
+  "era": "Frühe Neuzeit",
+  "hook": "Was bedeutet das doppelte F?",
+  "story": [
+   {
+    "title": "Die Pandekten",
+    "text": "Die Rechtsgelehrten zitierten die Digesten, eine Sammlung römischen Rechts, mit einem Zeichen, das wie „ff“ aussah."
+   },
+   {
+    "title": "Wer das ff kennt",
+    "text": "Wer etwas „aus dem ff“ wusste, konnte es aus dem Gesetzbuch selbst belegen: ein Zeichen echter Sachkenntnis."
+   },
+   {
+    "title": "Andere Erklärungen",
+    "text": "Manche denken an das kaufmännische „ff“ für „sehr fein“. Die juristische Erklärung gilt als wahrscheinlicher."
+   }
+  ],
+  "today": "Ein Lob für völlige Beherrschung.",
+  "examples": [
+   "Sie kann die Gedichte aus dem Effeff.",
+   "Den Busfahrplan kenne ich aus dem Effeff."
+  ],
+  "quiz": {
+   "question": "Wofür stand das „ff“ wahrscheinlich?",
+   "choices": [
+    "Die Digesten des römischen Rechts",
+    "Fortissimo",
+    "Fertig und fein"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-teufel-an-die-wand-malen",
+  "expression": "Den Teufel an die Wand malen",
+  "meaning": "Ein Unglück herbeireden, indem man darüber spricht.",
+  "level": 1,
+  "theme": "church",
+  "era": "Volksglaube",
+  "hook": "Warum sollte man den Teufel nicht malen?",
+  "story": [
+   {
+    "title": "Der Name ruft",
+    "text": "Im Volksglauben erscheint der Teufel, wenn man von ihm spricht oder ihn abbildet. Wort und Bild hatten Macht."
+   },
+   {
+    "title": "Vorsicht mit Worten",
+    "text": "Darum mied man seinen Namen und sagte lieber „der Gottseibeiuns“ oder „der Leibhaftige“."
+   },
+   {
+    "title": "Vom Aberglauben zur Vorsicht",
+    "text": "Heute sagt man: Mal den Teufel nicht an die Wand, wenn jemand zu schwarzsieht."
+   }
+  ],
+  "today": "Man sagt es zu Schwarzsehern.",
+  "examples": [
+   "Mal nicht den Teufel an die Wand, es wird schon nicht regnen.",
+   "Wer ständig den Teufel an die Wand malt, wird nie froh."
+  ],
+  "quiz": {
+   "question": "Welchen Ersatznamen hatte der Teufel?",
+   "choices": [
+    "Gottseibeiuns",
+    "Hausgeist",
+    "Klabautermann"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-das-wasser-abgraben",
+  "expression": "Jemandem das Wasser abgraben",
+  "meaning": "Jemandem die Lebensgrundlage entziehen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Welches Wasser wird abgegraben?",
+  "story": [
+   {
+    "title": "Mühlen am Bach",
+    "text": "Eine Wassermühle brauchte einen Bach. Wer oberhalb einen Graben zog, leitete das Wasser ab und brachte die Mühle zum Stehen."
+   },
+   {
+    "title": "Belagerungen",
+    "text": "Auch Burgen und Städte wurden belagert, indem man ihre Wasserzufuhr umleitete."
+   },
+   {
+    "title": "Wirtschaftlich",
+    "text": "Heute gräbt ein Konkurrent dem anderen das Wasser ab, wenn er ihm die Kundschaft nimmt."
+   }
+  ],
+  "today": "Man sagt es über Konkurrenz und Existenzbedrohung.",
+  "examples": [
+   "Der Onlinehandel gräbt den kleinen Läden das Wasser ab.",
+   "Mit dem neuen Gesetz gräbt man den Bauern das Wasser ab."
+  ],
+  "quiz": {
+   "question": "Was blieb stehen, wenn man das Wasser abgrub?",
+   "choices": [
+    "Die Mühle",
+    "Die Uhr",
+    "Die Glocke"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-unter-einer-decke-stecken",
+  "expression": "Mit jemandem unter einer Decke stecken",
+  "meaning": "Heimlich mit jemandem zusammenarbeiten.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Mittelalter",
+  "hook": "Wer lag unter derselben Decke?",
+  "story": [
+   {
+    "title": "Enge Häuser",
+    "text": "Früher teilten sich oft mehrere Menschen ein Bett und eine Decke. Wer das tat, war eng vertraut."
+   },
+   {
+    "title": "Das Eheversprechen",
+    "text": "Im alten Recht galt eine Ehe als geschlossen, wenn das Paar vor Zeugen unter eine Decke gelegt wurde."
+   },
+   {
+    "title": "Der Verdacht",
+    "text": "Heute schwingt Misstrauen mit: Wer unter einer Decke steckt, verbirgt etwas vor anderen."
+   }
+  ],
+  "today": "Meist für Komplizenschaft verwendet.",
+  "examples": [
+   "Der Schiedsrichter steckt doch mit denen unter einer Decke!",
+   "Die beiden Firmen stecken unter einer Decke."
+  ],
+  "quiz": {
+   "question": "Was bedeutete das Bild ursprünglich?",
+   "choices": [
+    "Enge Vertrautheit",
+    "Krankheit",
+    "Armut"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-die-flinte-ins-korn-werfen",
+  "expression": "Die Flinte ins Korn werfen",
+  "meaning": "Vorschnell aufgeben.",
+  "level": 1,
+  "theme": "war",
+  "era": "Frühe Neuzeit",
+  "hook": "Warum wirft man eine Flinte ins Korn?",
+  "story": [
+   {
+    "title": "Fliehende Soldaten",
+    "text": "Soldaten, die aus einer Schlacht flohen, warfen ihre Gewehre ins hohe Getreide, um schneller laufen zu können und nicht erkannt zu werden."
+   },
+   {
+    "title": "Ein Zeichen der Niederlage",
+    "text": "Wer die Waffe wegwirft, hat den Kampf aufgegeben."
+   },
+   {
+    "title": "Heute",
+    "text": "Man soll die Flinte nicht ins Korn werfen, wenn es schwierig wird."
+   }
+  ],
+  "today": "Meist verneint, als Ermutigung.",
+  "examples": [
+   "Nach der ersten schlechten Note darfst du nicht gleich die Flinte ins Korn werfen.",
+   "Das Team hat zu früh die Flinte ins Korn geworfen."
+  ],
+  "quiz": {
+   "question": "Wohin warfen die Soldaten ihre Waffen?",
+   "choices": [
+    "Ins Getreide",
+    "In den Fluss",
+    "Ins Feuer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-den-laufpass-geben",
+  "expression": "Jemandem den Laufpass geben",
+  "meaning": "Eine Beziehung beenden, jemanden wegschicken.",
+  "level": 1,
+  "theme": "war",
+  "era": "18. Jahrhundert",
+  "hook": "Was war ein Laufpass?",
+  "story": [
+   {
+    "title": "Ein Entlassungsschein",
+    "text": "Ein entlassener Soldat erhielt einen Pass, der ihm erlaubte, unbehelligt nach Hause zu laufen."
+   },
+   {
+    "title": "Fort mit dir",
+    "text": "Der Laufpass bedeutete also: Du wirst nicht mehr gebraucht."
+   },
+   {
+    "title": "In der Liebe",
+    "text": "Heute gibt man vor allem Partnern den Laufpass."
+   }
+  ],
+  "today": "Meist in Beziehungen, aber auch im Beruf.",
+  "examples": [
+   "Sie hat ihm nach drei Jahren den Laufpass gegeben.",
+   "Der Verein hat dem Trainer den Laufpass gegeben."
+  ],
+  "quiz": {
+   "question": "Wer erhielt ursprünglich einen Laufpass?",
+   "choices": [
+    "Entlassene Soldaten",
+    "Pilger",
+    "Händler"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-im-stich-lassen",
+  "expression": "Jemanden im Stich lassen",
+  "meaning": "Jemanden in einer Notlage allein lassen.",
+  "level": 1,
+  "theme": "war",
+  "era": "Mittelalter",
+  "hook": "Welcher Stich ist gemeint?",
+  "story": [
+   {
+    "title": "Das Turnier",
+    "text": "Beim Ritterturnier kämpfte man mit Lanzen. Ein gefallener Ritter war den Stichen des Gegners ausgeliefert."
+   },
+   {
+    "title": "Die Knappen",
+    "text": "Ließen ihn seine Knappen liegen, statt ihn herauszuholen, ließen sie ihn „im Stich“."
+   },
+   {
+    "title": "Andere Deutung",
+    "text": "Eine zweite Erklärung denkt an Bienen, die beim Stich ihren Stachel verlieren. Die Turnierdeutung gilt als wahrscheinlicher."
+   }
+  ],
+  "today": "Man sagt es über Menschen, aber auch über Dinge: Das Auto hat mich im Stich gelassen.",
+  "examples": [
+   "Du kannst mich jetzt nicht im Stich lassen!",
+   "Mein Gedächtnis lässt mich manchmal im Stich."
+  ],
+  "quiz": {
+   "question": "Wo lag der gefallene Ritter?",
+   "choices": [
+    "Auf dem Turnierplatz",
+    "Im Kerker",
+    "In der Kapelle"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-kein-blatt-vor-den-mund",
+  "expression": "Kein Blatt vor den Mund nehmen",
+  "meaning": "Offen und ohne Rücksicht seine Meinung sagen.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Frühe Neuzeit",
+  "hook": "Welches Blatt hielt man vor den Mund?",
+  "story": [
+   {
+    "title": "Das Theater",
+    "text": "Schauspieler sollen früher Blätter vor das Gesicht gehalten haben, um unerkannt freche Dinge sagen zu können."
+   },
+   {
+    "title": "Höflichkeit",
+    "text": "Eine andere Deutung: Wer ein Blatt vor den Mund hält, dämpft und verhüllt seine Worte."
+   },
+   {
+    "title": "Unverblümt",
+    "text": "Wer kein Blatt vor den Mund nimmt, sagt alles direkt, ungeschützt und ohne Maske."
+   }
+  ],
+  "today": "Meist anerkennend über Direktheit.",
+  "examples": [
+   "Meine Oma nimmt kein Blatt vor den Mund.",
+   "Im Interview nahm der Trainer kein Blatt vor den Mund."
+  ],
+  "quiz": {
+   "question": "Was tut jemand, der kein Blatt vor den Mund nimmt?",
+   "choices": [
+    "Er schweigt",
+    "Er redet offen",
+    "Er lügt"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-honig-ums-maul-schmieren",
+  "expression": "Jemandem Honig ums Maul schmieren",
+  "meaning": "Jemandem schmeicheln, um etwas zu erreichen.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Frühe Neuzeit",
+  "hook": "Warum Honig ums Maul?",
+  "story": [
+   {
+    "title": "Der Tanzbär",
+    "text": "Eine Erklärung: Bärenführer schmierten ihren Tanzbären Honig ums Maul, um sie gefügig zu machen."
+   },
+   {
+    "title": "Süße Worte",
+    "text": "Honig ist seit der Antike das Bild für süße, schmeichelnde Rede. Schon Homer nennt den Redner Nestor süßer als Honig."
+   },
+   {
+    "title": "Nicht Mund, sondern Maul",
+    "text": "Das grobe Wort „Maul“ zeigt die Verachtung für den, der sich schmeicheln lässt."
+   }
+  ],
+  "today": "Leicht abwertend.",
+  "examples": [
+   "Er schmiert dem Chef Honig ums Maul, um befördert zu werden.",
+   "Du musst mir keinen Honig ums Maul schmieren."
+  ],
+  "quiz": {
+   "question": "Welches Tier soll die Redensart erklären?",
+   "choices": [
+    "Der Tanzbär",
+    "Das Pferd",
+    "Der Hund"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-butter-bei-die-fische",
+  "expression": "Butter bei die Fische",
+  "meaning": "Zur Sache kommen, Klartext reden.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Norddeutschland",
+  "hook": "Warum braucht der Fisch Butter?",
+  "story": [
+   {
+    "title": "Die Küche im Norden",
+    "text": "In Norddeutschland gibt man Butter erst ganz zum Schluss an den gebratenen Fisch, kurz bevor er serviert wird."
+   },
+   {
+    "title": "Jetzt wird es ernst",
+    "text": "„Butter bei die Fische“ heißt also: Jetzt ist es so weit, jetzt kommt das Entscheidende."
+   },
+   {
+    "title": "Plattdeutsche Grammatik",
+    "text": "Das „bei die“ ist norddeutsche Umgangssprache, im Hochdeutschen müsste es „bei den“ heißen."
+   }
+  ],
+  "today": "Umgangssprachlich, wenn jemand Klarheit fordert.",
+  "examples": [
+   "Butter bei die Fische: Wie viel kostet das?",
+   "Jetzt mal Butter bei die Fische, was ist passiert?"
+  ],
+  "quiz": {
+   "question": "Wann kommt die Butter an den Fisch?",
+   "choices": [
+    "Ganz am Anfang",
+    "Kurz vor dem Servieren",
+    "Gar nicht"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "de-kind-mit-dem-bade",
+  "expression": "Das Kind mit dem Bade ausschütten",
+  "meaning": "Mit dem Schlechten auch das Gute verwerfen.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1512",
+  "hook": "Wer schüttet ein Kind mit dem Bade aus?",
+  "story": [
+   {
+    "title": "Thomas Murner",
+    "text": "Der Franziskaner Thomas Murner verwendete das Bild 1512 in seiner Satire *Narrenbeschwörung*."
+   },
+   {
+    "title": "Der Waschzuber",
+    "text": "Früher wurden Kinder in einem Zuber gebadet, und das Wasser danach ausgeschüttet. Wer dabei unachtsam war, verlor mehr als das Wasser."
+   },
+   {
+    "title": "Reformen",
+    "text": "Später benutzten es Luther und viele andere gegen Reformer, die zu viel auf einmal abschaffen wollten."
+   }
+  ],
+  "today": "Eine Warnung vor übereilten, radikalen Entscheidungen.",
+  "examples": [
+   "Wir sollten nicht das Kind mit dem Bade ausschütten und das ganze Projekt stoppen.",
+   "Die Reform schüttet das Kind mit dem Bade aus."
+  ],
+  "quiz": {
+   "question": "Wer verwendete das Bild 1512?",
+   "choices": [
+    "Thomas Murner",
+    "Hans Sachs",
+    "Albrecht Dürer"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-hals-und-beinbruch",
+  "expression": "Hals- und Beinbruch!",
+  "meaning": "Viel Glück!",
+  "level": 2,
+  "theme": "trade",
+  "era": "Neuzeit",
+  "hook": "Warum wünscht man jemandem einen Beinbruch?",
+  "story": [
+   {
+    "title": "Ein jiddisches Missverständnis",
+    "text": "Eine verbreitete Erklärung: Jiddische Händler wünschten sich „hazloche un broche“, Erfolg und Segen."
+   },
+   {
+    "title": "Falsch gehört",
+    "text": "Deutsche Ohren hörten daraus „Hals- und Beinbruch“. Die Deutung ist populär, aber nicht sicher belegt."
+   },
+   {
+    "title": "Den Neid täuschen",
+    "text": "Eine andere Erklärung: Man wünscht das Gegenteil, um böse Geister nicht auf das Glück aufmerksam zu machen."
+   }
+  ],
+  "today": "Man wünscht es vor Prüfungen, Auftritten und Abenteuern.",
+  "examples": [
+   "Morgen ist die Prüfung? Hals- und Beinbruch!",
+   "Hals- und Beinbruch für die Premiere!"
+  ],
+  "quiz": {
+   "question": "Was bedeutet der jiddische Wunsch, aus dem es stammen soll?",
+   "choices": [
+    "Erfolg und Segen",
+    "Hals und Bein",
+    "Gute Reise"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-pleite-gehen",
+  "expression": "Pleite gehen",
+  "meaning": "Zahlungsunfähig werden.",
+  "level": 1,
+  "theme": "trade",
+  "era": "19. Jahrhundert",
+  "hook": "Woher kommt das Wort Pleite?",
+  "story": [
+   {
+    "title": "Hebräisch und Jiddisch",
+    "text": "„Pleite“ kommt über das Jiddische vom hebräischen *pleta*, Flucht oder Rettung."
+   },
+   {
+    "title": "Der flüchtige Schuldner",
+    "text": "Wer nicht zahlen konnte, floh vor seinen Gläubigern: Er „ging pleite“, wörtlich: auf die Flucht."
+   },
+   {
+    "title": "Berliner Gaunersprache",
+    "text": "Über das Rotwelsche, die Sprache der Händler und Gauner, kam das Wort im 19. Jahrhundert in die Umgangssprache."
+   }
+  ],
+  "today": "Man sagt es über Firmen und scherzhaft über leere Geldbeutel.",
+  "examples": [
+   "Der Laden ist letztes Jahr pleitegegangen.",
+   "Am Monatsende bin ich immer pleite."
+  ],
+  "quiz": {
+   "question": "Was bedeutete das hebräische Wort ursprünglich?",
+   "choices": [
+    "Flucht",
+    "Schuld",
+    "Gold"
+   ],
+   "answer": 0
+  }
  }
 ]
