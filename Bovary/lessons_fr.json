@@ -14532,12 +14532,13 @@
     "title": "On ne naît pas femme",
     "hand": "Simone de Beauvoir, 1949",
     "hook": "Quelques mots qui ouvrent le second tome d'un long livre. **Le Vatican mit l'ouvrage entier à l'index des livres interdits.**",
-    "cover": "obj_openbook",
+    "cover": "lesson_p_beauvoir",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_openbook",
-        "alt": "Dessin d'un livre ouvert"
+        "asset": "lesson_p_beauvoir",
+        "alt": "Portrait de Simone de Beauvoir",
+        "caption": "Simone de Beauvoir · unknow. uploader Claudio Elias · Wikimedia Commons"
       },
       {
         "type": "title",
@@ -14576,12 +14577,13 @@
     "title": "Connais-toi toi-même",
     "hand": "Le temple d'Apollon à Delphes",
     "hook": "Gravée à l'entrée du plus célèbre temple de Grèce. **Ce n'était pas une invitation au développement personnel : c'était un avertissement.**",
-    "cover": "obj_lorgnette",
+    "cover": "lesson_p_delphi",
     "steps": [
       {
         "type": "image",
-        "asset": "obj_lorgnette",
-        "alt": "Dessin d'un face-à-main"
+        "asset": "lesson_p_delphi",
+        "alt": "Le temple d'Apollon à Delphes",
+        "caption": "Le temple d'Apollon à Delphes · CC BY-SA 3.0 · Wikimedia Commons"
       },
       {
         "type": "title",

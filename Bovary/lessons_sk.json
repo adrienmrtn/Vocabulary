@@ -12523,8 +12523,14 @@
   "title": "Nebáť sa a nekradnúť",
   "hand": "T. G. Masaryk",
   "hook": "Prvý prezident Československa dostal otázku, ako má vyzerať dobrá politika. **Odpovedal štyrmi slovami.**",
-  "cover": "",
+  "cover": "lesson_p_masaryk",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_masaryk",
+    "alt": "Portrét: T. G. Masaryk",
+    "caption": "T. G. Masaryk · Hubertl, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · MASARYK",
@@ -12568,8 +12574,14 @@
   "title": "Pravda a láska",
   "hand": "Václav Havel, 1989",
   "hook": "Na námestiach stoja státisíce ľudí. **Dramatik im dá heslo, ktoré prežilo revolúciu.**",
-  "cover": "",
+  "cover": "lesson_p_havel",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_havel",
+    "alt": "Portrét: Václav Havel",
+    "caption": "Václav Havel · Martin Kozák · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1989",
@@ -12759,8 +12771,14 @@
   "title": "Byť či nebyť",
   "hand": "William Shakespeare, okolo 1600",
   "hook": "Najslávnejšia replika divadelných dejín. **Hovorí ju dánsky princ.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portrét: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · OKOLO 1600",
@@ -12849,8 +12867,14 @@
   "title": "Malý krok pre človeka",
   "hand": "Neil Armstrong, 1969",
   "hook": "Prvý človek vystúpi na Mesiac. **Jeho prvé slová počuje pol sveta.**",
-  "cover": "",
+  "cover": "lesson_p_armstrong",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_armstrong",
+    "alt": "Portrét: Neil Armstrong",
+    "caption": "Neil Armstrong · NASA / Edwin E. Aldrin, Jr. · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLÁVNY CITÁT · 1969",

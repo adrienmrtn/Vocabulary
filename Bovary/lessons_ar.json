@@ -10714,8 +10714,14 @@
   "title": "الخيل والليل والبيداء تعرفني",
   "hand": "المتنبي، القرن العاشر",
   "hook": "أشهر بيت في الفخر في الشعر العربي. **ويُقال إنه كان سبب موت صاحبه.**",
-  "cover": "",
+  "cover": "lesson_p_mutanabbi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_mutanabbi",
+    "alt": "صورة: المتنبي",
+    "caption": "المتنبي · Muntadher Saleh, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · القرن العاشر",
@@ -10758,8 +10764,14 @@
   "title": "تجري الرياح بما لا تشتهي السفن",
   "hand": "المتنبي، القرن العاشر",
   "hook": "شطر بيت صار مثلًا يقوله الناس في كل خيبة. **قليلون يعرفون أنه للمتنبي.**",
-  "cover": "",
+  "cover": "lesson_p_mutanabbi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_mutanabbi",
+    "alt": "صورة: المتنبي",
+    "caption": "المتنبي · Muntadher Saleh, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · القرن العاشر",
@@ -10846,8 +10858,14 @@
   "title": "إذا الشعب يومًا أراد الحياة",
   "hand": "أبو القاسم الشابي، 1933",
   "hook": "شاعر تونسي مات في الخامسة والعشرين. **بيته صار شعار ثورات بعد ثمانين عامًا.**",
-  "cover": "",
+  "cover": "lesson_p_shabbi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shabbi",
+    "alt": "صورة: أبو القاسم الشابي",
+    "caption": "أبو القاسم الشابي · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1933",
@@ -10890,8 +10908,14 @@
   "title": "إنما الأمم الأخلاق ما بقيت",
   "hand": "أحمد شوقي",
   "hook": "أمير الشعراء يعرّف الأمة في بيت واحد. **لا بالجيوش ولا بالأموال.**",
-  "cover": "",
+  "cover": "lesson_p_shawqi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shawqi",
+    "alt": "صورة: أحمد شوقي",
+    "caption": "أحمد شوقي · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · القرن العشرون",
@@ -10934,8 +10958,14 @@
   "title": "قم للمعلم وفّه التبجيلا",
   "hand": "أحمد شوقي",
   "hook": "أشهر بيت عن المعلم في العربية. **ويليه بيت جريء أكثر.**",
-  "cover": "",
+  "cover": "lesson_p_shawqi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shawqi",
+    "alt": "صورة: أحمد شوقي",
+    "caption": "أحمد شوقي · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · القرن العشرون",
@@ -10978,8 +11008,14 @@
   "title": "أنا البحر في أحشائه الدر كامن",
   "hand": "حافظ إبراهيم، 1903",
   "hook": "اللغة العربية تتكلم بنفسها. **وتشكو من أبنائها الذين يتهمونها بالعجز.**",
-  "cover": "",
+  "cover": "lesson_p_hafez_ibrahim",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_hafez_ibrahim",
+    "alt": "صورة: حافظ إبراهيم",
+    "caption": "حافظ إبراهيم · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1903",
@@ -11022,8 +11058,14 @@
   "title": "على هذه الأرض ما يستحق الحياة",
   "hand": "محمود درويش، 1986",
   "hook": "شاعر في المنفى يعدّد أشياء صغيرة. **ويجعل منها سببًا للحياة.**",
-  "cover": "",
+  "cover": "lesson_p_darwish",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_darwish",
+    "alt": "صورة: محمود درويش",
+    "caption": "محمود درويش · Mina.dan80, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1986",
@@ -11066,8 +11108,14 @@
   "title": "أولادكم ليسوا لكم",
   "hand": "جبران خليل جبران، 1923",
   "hook": "كتاب كتبه لبناني في نيويورك بالإنجليزية. **وصار من أكثر الكتب ترجمة في العالم.**",
-  "cover": "",
+  "cover": "lesson_p_gibran",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_gibran",
+    "alt": "صورة: جبران خليل جبران",
+    "caption": "جبران خليل جبران · Benoît Prieur · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1923",
@@ -11161,8 +11209,14 @@
   "title": "الإنسان مدني بالطبع",
   "hand": "ابن خلدون، 1377",
   "hook": "مؤرخ تونسي يعتزل في قلعة ليكتب مقدمة لكتاب تاريخ. **فيكتب علمًا جديدًا.**",
-  "cover": "",
+  "cover": "lesson_p_ibn_khaldun",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ibn_khaldun",
+    "alt": "صورة: ابن خلدون",
+    "caption": "ابن خلدون · Reda Kerbush, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1377",
@@ -11205,8 +11259,14 @@
   "title": "هوامش على دفتر النكسة",
   "hand": "نزار قباني، 1967",
   "hook": "بعد هزيمة 1967، شاعر الحب يكتب قصيدة غضب. **ويتهم الخطابة نفسها.**",
-  "cover": "",
+  "cover": "lesson_p_qabbani",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_qabbani",
+    "alt": "صورة: نزار قباني",
+    "caption": "نزار قباني · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1967",
@@ -11249,8 +11309,14 @@
   "title": "هلّا سألتِ الخيل يا ابنة مالك",
   "hand": "عنترة بن شداد، القرن السادس",
   "hook": "فارس وُلد عبدًا، يحب ابنة عمه. **ويطلب منها أن تسأل الخيل عنه.**",
-  "cover": "",
+  "cover": "lesson_p_antarah",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_antarah",
+    "alt": "صورة: عنترة بن شداد",
+    "caption": "عنترة بن شداد · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · القرن السادس",
@@ -11469,8 +11535,14 @@
   "title": "التعليم كالماء والهواء",
   "hand": "طه حسين، 1950",
   "hook": "عميد الأدب العربي، الكفيف الذي تعلم في الأزهر والسوربون. **يجعل التعليم حقًا للجميع.**",
-  "cover": "",
+  "cover": "lesson_p_taha_hussein",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_taha_hussein",
+    "alt": "صورة: طه حسين",
+    "caption": "طه حسين · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "قول مأثور · 1950",

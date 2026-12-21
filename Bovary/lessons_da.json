@@ -10785,8 +10785,14 @@
   "title": "Der er noget råddent i staten Danmark",
   "hand": "William Shakespeare, ca. 1600",
   "hook": "En vagt på Kronborg ser et spøgelse. **Hans replik er blevet danskernes yndlingscitat om dem selv.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portræt af William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · CA. 1600",
@@ -10830,8 +10836,14 @@
   "title": "Men han har jo ikke noget på!",
   "hand": "H.C. Andersen, 1837",
   "hook": "En hel by beundrer kejserens nye tøj. **Et lille barn siger fem ord, og illusionen falder.**",
-  "cover": "",
+  "cover": "lesson_p_andersen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_andersen",
+    "alt": "Portræt af H.C. Andersen",
+    "caption": "H.C. Andersen · Thora Hallager · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1837",
@@ -10874,8 +10886,14 @@
   "title": "Født i andegården",
   "hand": "H.C. Andersen, 1843",
   "hook": "En grim ælling bliver mobbet af alle. **Andersens sidste sætning er måske hans egen historie.**",
-  "cover": "",
+  "cover": "lesson_p_andersen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_andersen",
+    "alt": "Portræt af H.C. Andersen",
+    "caption": "H.C. Andersen · Thora Hallager · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1843",
@@ -10918,8 +10936,14 @@
   "title": "Frihed for Loke såvel som for Thor",
   "hand": "N.F.S. Grundtvig, 1832",
   "hook": "En præst, der elsker sine egne meninger, kræver frihed for sine modstandere. **Det blev et motto for dansk frisind.**",
-  "cover": "",
+  "cover": "lesson_p_grundtvig",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_grundtvig",
+    "alt": "Portræt af N.F.S. Grundtvig",
+    "caption": "N.F.S. Grundtvig · Christian Albrecht Jensen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1832",
@@ -10962,8 +10986,14 @@
   "title": "Spøg og alvor",
   "hand": "Piet Hein, 1940'erne",
   "hook": "Fire korte linjer, der vender sig selv på hovedet. **Piet Heins gruk er den danske kunst at sige noget dybt med et smil.**",
-  "cover": "",
+  "cover": "lesson_p_piet_hein",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_piet_hein",
+    "alt": "Portræt af Piet Hein",
+    "caption": "Piet Hein · André Savik, CC BY 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · GRUK",
@@ -11006,8 +11036,14 @@
   "title": "Ting tager tid",
   "hand": "Piet Hein, 1940'erne",
   "hook": "Tre bogstaver på et stykke papir. **Piet Hein mente, at de kunne redde ens tålmodighed.**",
-  "cover": "",
+  "cover": "lesson_p_piet_hein",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_piet_hein",
+    "alt": "Portræt af Piet Hein",
+    "caption": "Piet Hein · André Savik, CC BY 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · GRUK",
@@ -11050,8 +11086,14 @@
   "title": "Det er svært at spå",
   "hand": "Tilskrevet Storm P., 1900-tallet",
   "hook": "Alle danskere kender sætningen. **Men ingen ved med sikkerhed, hvem der sagde den først.**",
-  "cover": "",
+  "cover": "lesson_p_storm_p",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_storm_p",
+    "alt": "Portræt af Storm P.",
+    "caption": "Storm P. · Robert Storm Petersen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · TILSKREVET",
@@ -11138,8 +11180,14 @@
   "title": "Saltvand",
   "hand": "Karen Blixen, 1934",
   "hook": "Sved, tårer eller havet. **Karen Blixen havde én kur mod alt.**",
-  "cover": "",
+  "cover": "lesson_p_blixen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_blixen",
+    "alt": "Portræt af Karen Blixen",
+    "caption": "Karen Blixen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1934",
@@ -11183,8 +11231,14 @@
   "title": "To dybe sandheder",
   "hand": "Niels Bohr, 1900-tallet",
   "hook": "Nobelprisvinderen i fysik elskede modsigelser. **Han så dem som et tegn på, at man var nået dybt.**",
-  "cover": "",
+  "cover": "lesson_p_bohr",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_bohr",
+    "alt": "Portræt af Niels Bohr",
+    "caption": "Niels Bohr · Bain News Service, publisher Restored by: Bammesk · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · NIELS BOHR",
@@ -11227,8 +11281,14 @@
   "title": "Mor er en sten",
   "hand": "Ludvig Holberg, 1723",
   "hook": "En student kommer hjem fra København og vil vise, hvor klog han er. **Han beviser, at hans mor er en sten.**",
-  "cover": "",
+  "cover": "lesson_p_holberg",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_holberg",
+    "alt": "Portræt af Ludvig Holberg",
+    "caption": "Ludvig Holberg · Kranxoy · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1723",
@@ -11271,8 +11331,14 @@
   "title": "Barndommen er lang og smal",
   "hand": "Tove Ditlevsen, 1967",
   "hook": "En pige fra Vesterbro vokser op i fattigdom. **Hendes erindringer begynder med et billede, man ikke glemmer.**",
-  "cover": "",
+  "cover": "lesson_p_ditlevsen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_ditlevsen",
+    "alt": "Portræt af Tove Ditlevsen",
+    "caption": "Tove Ditlevsen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1967",
@@ -11315,8 +11381,14 @@
   "title": "Du skal ikke tro, du er noget",
   "hand": "Aksel Sandemose, 1933",
   "hook": "Ti bud for en lille by. **Janteloven blev navnet på noget, alle skandinaver kender.**",
-  "cover": "",
+  "cover": "lesson_p_sandemose",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_sandemose",
+    "alt": "Portræt af Aksel Sandemose",
+    "caption": "Aksel Sandemose · Anders Beer Wilse · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1933",
@@ -11504,8 +11576,14 @@
   "title": "At være eller ikke være",
   "hand": "William Shakespeare, ca. 1600",
   "hook": "Den mest berømte replik i teaterhistorien. **Den siges af en dansk prins.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portræt af William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · CA. 1600",
@@ -11593,8 +11671,14 @@
   "title": "Jeg havde en farm i Afrika",
   "hand": "Karen Blixen, 1937",
   "hook": "En åbningslinje så berømt, at den blev en filmreplik. **Den er skrevet af en dansk baronesse.**",
-  "cover": "",
+  "cover": "lesson_p_blixen",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_blixen",
+    "alt": "Portræt af Karen Blixen",
+    "caption": "Karen Blixen · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KENDT CITAT · 1937",

@@ -11218,8 +11218,14 @@
   "title": "Ollako vai eikö olla",
   "hand": "William Shakespeare, n. 1600",
   "hook": "Näytelmähistorian tunnetuin repliikki. **Sen sanoo tanskalainen prinssi.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Muotokuva: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · N. 1600",
@@ -11308,8 +11314,14 @@
   "title": "Pieni askel ihmiselle",
   "hand": "Neil Armstrong, 1969",
   "hook": "Ensimmäinen ihminen astuu Kuuhun. **Hänen ensimmäiset sanansa kuulee puoli maailmaa.**",
-  "cover": "",
+  "cover": "lesson_p_armstrong",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_armstrong",
+    "alt": "Muotokuva: Neil Armstrong",
+    "caption": "Neil Armstrong · NASA / Edwin E. Aldrin, Jr. · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1969",

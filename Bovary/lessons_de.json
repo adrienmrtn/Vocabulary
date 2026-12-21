@@ -10931,12 +10931,13 @@
   "title": "Zwei Seelen wohnen, ach!",
   "hand": "Johann Wolfgang von Goethe, 1808",
   "hook": "Ein Gelehrter, der alles studiert hat, gesteht seinem Gehilfen seine Zerrissenheit. **Ein einziges „ach“ macht daraus den bekanntesten Seufzer der deutschen Literatur.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_goethe",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "Zeichnung eines geschlossenen Buches"
+    "asset": "lesson_p_goethe",
+    "alt": "Porträt: Johann Wolfgang von Goethe",
+    "caption": "Johann Wolfgang von Goethe · Joseph Karl Stieler · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -10984,12 +10985,13 @@
   "title": "Da steh ich nun, ich armer Tor!",
   "hand": "Johann Wolfgang von Goethe, 1808",
   "hook": "Ein Professor zählt alle Fächer auf, die er studiert hat. **Das Ergebnis: nichts.**",
-  "cover": "obj_books",
+  "cover": "lesson_p_goethe",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_books",
-    "alt": "Zeichnung eines Bücherstapels"
+    "asset": "lesson_p_goethe",
+    "alt": "Porträt: Johann Wolfgang von Goethe",
+    "caption": "Johann Wolfgang von Goethe · Joseph Karl Stieler · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11037,12 +11039,13 @@
   "title": "Mehr Licht!",
   "hand": "Zugeschrieben: Johann Wolfgang von Goethe, 1832",
   "hook": "Die berühmtesten letzten Worte der deutschen Literatur. **Vielleicht wollte Goethe nur, dass man die Fensterläden öffnet.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_goethe",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "Zeichnung einer Lupe"
+    "asset": "lesson_p_goethe",
+    "alt": "Porträt: Johann Wolfgang von Goethe",
+    "caption": "Johann Wolfgang von Goethe · Joseph Karl Stieler · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11090,12 +11093,13 @@
   "title": "Freude, schöner Götterfunken",
   "hand": "Friedrich Schiller, 1785",
   "hook": "Ein Trinklied für Freunde wurde die Hymne Europas. **Schiller selbst hielt es später für ein schwaches Gedicht.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_schiller",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Zeichnung einer Flamme"
+    "asset": "lesson_p_schiller",
+    "alt": "Porträt: Friedrich Schiller",
+    "caption": "Friedrich Schiller · Anton Graff · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11197,12 +11201,13 @@
   "title": "Habe Mut",
   "hand": "Immanuel Kant, 1784",
   "hook": "Eine Zeitschrift fragt: Was ist Aufklärung? **Kant antwortet mit einem Befehl in zwei lateinischen Wörtern.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_kant",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Zeichnung einer Glühbirne"
+    "asset": "lesson_p_kant",
+    "alt": "Porträt: Immanuel Kant",
+    "caption": "Immanuel Kant · Johann Gottlieb Becker (1720-1782) · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11250,12 +11255,13 @@
   "title": "Gott ist tot",
   "hand": "Friedrich Nietzsche, 1882",
   "hook": "Ein Verrückter läuft am hellen Vormittag mit einer Laterne über den Markt. **Er verkündet eine Nachricht, die niemand hören will.**",
-  "cover": "obj_flame",
+  "cover": "lesson_p_nietzsche",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_flame",
-    "alt": "Zeichnung einer Flamme"
+    "asset": "lesson_p_nietzsche",
+    "alt": "Porträt: Friedrich Nietzsche",
+    "caption": "Friedrich Nietzsche · Gustav-Adolf Schultze (d. 1897) · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11303,12 +11309,13 @@
   "title": "Was mich nicht umbringt",
   "hand": "Friedrich Nietzsche, 1889",
   "hook": "Heute steht er auf Kaffeetassen und Fitnessstudio-Wänden. **Nietzsche schrieb ihn im letzten Jahr vor seinem Zusammenbruch.**",
-  "cover": "obj_trophy",
+  "cover": "lesson_p_nietzsche",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_trophy",
-    "alt": "Zeichnung eines Pokals"
+    "asset": "lesson_p_nietzsche",
+    "alt": "Porträt: Friedrich Nietzsche",
+    "caption": "Friedrich Nietzsche · Gustav-Adolf Schultze (d. 1897) · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11356,12 +11363,13 @@
   "title": "Proletarier aller Länder",
   "hand": "Karl Marx und Friedrich Engels, 1848",
   "hook": "Ein dreiundzwanzigseitiges Heft endet mit einem Aufruf. **Er wurde der Schlachtruf eines Jahrhunderts.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_marx",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "Zeichnung einer Sprechblase"
+    "asset": "lesson_p_marx",
+    "alt": "Porträt: Karl Marx",
+    "caption": "Karl Marx · John Jabez Edwin Mayall · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11462,12 +11470,13 @@
   "title": "Jetzt wächst zusammen",
   "hand": "Willy Brandt, 1989",
   "hook": "Am Tag nach dem Mauerfall findet ein alter Mann den Satz für eine ganze Nation. **Das Verb stammt aus der Pflanzenwelt.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_brandt",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "Zeichnung einer Rose"
+    "asset": "lesson_p_brandt",
+    "alt": "Porträt: Willy Brandt",
+    "caption": "Willy Brandt · Marion S. Trikosko · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11515,12 +11524,13 @@
   "title": "Denk ich an Deutschland in der Nacht",
   "hand": "Heinrich Heine, 1844",
   "hook": "Der berühmteste Satz über Deutschland klingt wie eine politische Klage. **Heine schrieb ihn aus Sehnsucht nach seiner Mutter.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_heine",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "Zeichnung eines versiegelten Briefes"
+    "asset": "lesson_p_heine",
+    "alt": "Porträt: Heinrich Heine",
+    "caption": "Heinrich Heine · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11568,12 +11578,13 @@
   "title": "Wo man Bücher verbrennt",
   "hand": "Heinrich Heine, 1821",
   "hook": "Ein Satz aus einem fast vergessenen Theaterstück. **Hundert Jahre später wurde er zur Prophezeiung.**",
-  "cover": "obj_books",
+  "cover": "lesson_p_heine",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_books",
-    "alt": "Zeichnung eines Bücherstapels"
+    "asset": "lesson_p_heine",
+    "alt": "Porträt: Heinrich Heine",
+    "caption": "Heinrich Heine · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11727,12 +11738,13 @@
   "title": "Du mußt dein Leben ändern",
   "hand": "Rainer Maria Rilke, 1908",
   "hook": "Ein Gedicht beschreibt eine kopflose Statue. **Der letzte Satz springt den Leser plötzlich an.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_rilke",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "Zeichnung einer Glühbirne"
+    "asset": "lesson_p_rilke",
+    "alt": "Porträt: Rainer Maria Rilke",
+    "caption": "Rainer Maria Rilke · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11780,12 +11792,13 @@
   "title": "Durch Eisen und Blut",
   "hand": "Otto von Bismarck, 1862",
   "hook": "Ein neuer Ministerpräsident spricht vor einem Haushaltsausschuss. **Zwei Wörter machen ihn für immer zum „Eisernen Kanzler“.**",
-  "cover": "obj_trophy",
+  "cover": "lesson_p_bismarck",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_trophy",
-    "alt": "Zeichnung eines Pokals"
+    "asset": "lesson_p_bismarck",
+    "alt": "Porträt: Otto von Bismarck",
+    "caption": "Otto von Bismarck · Evert Duykinck · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11886,12 +11899,13 @@
   "title": "Sofort, unverzüglich",
   "hand": "Günter Schabowski, 1989",
   "hook": "Ein müder Funktionär liest einen Zettel vor, den er nicht ganz verstanden hat. **Zwei Wörter öffnen die Mauer.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_schabowski",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "Zeichnung einer Sprechblase"
+    "asset": "lesson_p_schabowski",
+    "alt": "Porträt: Günter Schabowski",
+    "caption": "Günter Schabowski · CC BY-SA 3.0 de · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -11939,12 +11953,13 @@
   "title": "Wir schaffen das",
   "hand": "Angela Merkel, 2015",
   "hook": "Drei Wörter in einer Sommerpressekonferenz. **Sie wurden Versprechen, Vorwurf und Symbol zugleich.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_merkel",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "Zeichnung einer Sprechblase"
+    "asset": "lesson_p_merkel",
+    "alt": "Porträt: Angela Merkel",
+    "caption": "Angela Merkel · א (Aleph), CC BY-SA 2.5 · Wikimedia Commons"
    },
    {
     "type": "title",

@@ -12769,12 +12769,13 @@
   "title": "One is not born a woman",
   "hand": "Simone de Beauvoir, 1949",
   "hook": "A few words that open the second volume of a long book. **The Vatican put the whole work on its list of forbidden books.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_beauvoir",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "A drawing of an open book"
+    "asset": "lesson_p_beauvoir",
+    "alt": "Portrait of Simone de Beauvoir",
+    "caption": "Simone de Beauvoir · unknow. uploader Claudio Elias · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12814,12 +12815,13 @@
   "title": "Know thyself",
   "hand": "The temple of Apollo at Delphi",
   "hook": "Carved at the entrance of the most famous temple in Greece. **It was not an invitation to self-help: it was a warning.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_delphi",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "A drawing of a lorgnette"
+    "asset": "lesson_p_delphi",
+    "alt": "The temple of Apollo at Delphi",
+    "caption": "The temple of Apollo at Delphi · CC BY-SA 3.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12859,12 +12861,13 @@
   "title": "We shall fight on the beaches",
   "hand": "Winston Churchill, 1940",
   "hook": "Britain has just lost an army's worth of equipment in France. **Churchill answers with one verb, repeated until it sounds like marching.**",
-  "cover": "obj_bubble",
+  "cover": "lesson_p_churchill",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_bubble",
-    "alt": "A drawing of a speech bubble"
+    "asset": "lesson_p_churchill",
+    "alt": "Portrait of Winston Churchill",
+    "caption": "Winston Churchill · Haeseler · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13073,12 +13076,13 @@
   "title": "Injustice anywhere",
   "hand": "Martin Luther King Jr., 1963",
   "hook": "Written in a jail cell, on the margins of a newspaper. **Nine words that answer the charge of being an outsider.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_mlk",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "A drawing of a quill and inkwell"
+    "asset": "lesson_p_mlk",
+    "alt": "Portrait of Martin Luther King Jr.",
+    "caption": "Martin Luther King Jr. · Marion S. Trikosko · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13126,12 +13130,13 @@
   "title": "A truth universally acknowledged",
   "hand": "Jane Austen, 1813",
   "hook": "The most famous first line in English fiction does not mean what it says. **Austen is laughing, and she wants you to notice.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_austen",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "A drawing of an open book"
+    "asset": "lesson_p_austen",
+    "alt": "Portrait of Jane Austen",
+    "caption": "Jane Austen · Based on one drawn by her sister Cassandra · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13179,12 +13184,13 @@
   "title": "The best of times",
   "hand": "Charles Dickens, 1859",
   "hook": "A novel about the French Revolution opens with a sentence that refuses to choose. **Dickens stacks opposites until they describe every age, including ours.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_dickens",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "A drawing of a closed book"
+    "asset": "lesson_p_dickens",
+    "alt": "Portrait of Charles Dickens",
+    "caption": "Charles Dickens · After Robert Seymour (d. 1836) · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13232,12 +13238,13 @@
   "title": "A thing of beauty",
   "hand": "John Keats, 1818",
   "hook": "Keats was twenty-two and his poem was savaged by the critics. **Its first line has outlived every one of them.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_keats",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "A drawing of a rose"
+    "asset": "lesson_p_keats",
+    "alt": "Portrait of John Keats",
+    "caption": "John Keats · Remi Jouan, CC BY-SA 3.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13285,12 +13292,13 @@
   "title": "All the world's a stage",
   "hand": "William Shakespeare, around 1599",
   "hook": "A gloomy courtier sums up a whole human life in seven scenes. **Shakespeare hides a theatre inside a play.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_shakespeare",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "A drawing of a lorgnette"
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portrait of William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13338,12 +13346,13 @@
   "title": "Looking at the stars",
   "hand": "Oscar Wilde, 1892",
   "hook": "Wilde gave his most hopeful line to a dandy in a comedy of scandals. **It works because it starts at the bottom.**",
-  "cover": "obj_idea",
+  "cover": "lesson_p_wilde",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_idea",
-    "alt": "A drawing of a light bulb"
+    "asset": "lesson_p_wilde",
+    "alt": "Portrait of Oscar Wilde",
+    "caption": "Oscar Wilde · Napoleon Sarony · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13391,12 +13400,13 @@
   "title": "One small step",
   "hand": "Neil Armstrong, 1969",
   "hook": "The most famous sentence ever spoken on another world is missing one little word. **Or maybe it isn't.**",
-  "cover": "obj_trophy",
+  "cover": "lesson_p_armstrong",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_trophy",
-    "alt": "A drawing of a trophy"
+    "asset": "lesson_p_armstrong",
+    "alt": "Portrait of Neil Armstrong",
+    "caption": "Neil Armstrong · NASA / Edwin E. Aldrin, Jr. · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13444,12 +13454,13 @@
   "title": "Self-evident truths",
   "hand": "Thomas Jefferson, 1776",
   "hook": "A young Virginian has seventeen days to write a declaration. **One sentence in it became the promise a whole nation would be judged by.**",
-  "cover": "obj_letter",
+  "cover": "lesson_p_jefferson",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_letter",
-    "alt": "A drawing of a sealed letter"
+    "asset": "lesson_p_jefferson",
+    "alt": "Portrait of Thomas Jefferson",
+    "caption": "Thomas Jefferson · Thomas Sully · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13497,12 +13508,13 @@
   "title": "More equal than others",
   "hand": "George Orwell, 1945",
   "hook": "A rule painted on a barn wall changes overnight. **Orwell needs only four extra words to describe a whole dictatorship.**",
-  "cover": "obj_book",
+  "cover": "lesson_p_orwell",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_book",
-    "alt": "A drawing of a closed book"
+    "asset": "lesson_p_orwell",
+    "alt": "Portrait of George Orwell",
+    "caption": "George Orwell · Bernd Pohlenz, CC BY-SA 3.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13603,12 +13615,13 @@
   "title": "Better to have loved and lost",
   "hand": "Alfred Tennyson, 1850",
   "hook": "Quoted to every broken heart. **Tennyson wrote it about the death of his best friend.**",
-  "cover": "obj_rose",
+  "cover": "lesson_p_tennyson",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_rose",
-    "alt": "A drawing of a rose"
+    "asset": "lesson_p_tennyson",
+    "alt": "Portrait of Alfred Tennyson",
+    "caption": "Alfred Tennyson · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13656,12 +13669,13 @@
   "title": "To err is human",
   "hand": "Alexander Pope, 1711",
   "hook": "A twenty-three-year-old poet writes an essay in verse about bad critics. **One half-line has become everyone's excuse.**",
-  "cover": "obj_quill",
+  "cover": "lesson_p_pope",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_quill",
-    "alt": "A drawing of a quill and inkwell"
+    "asset": "lesson_p_pope",
+    "alt": "Portrait of Alexander Pope",
+    "caption": "Alexander Pope · Jean-Baptiste van Loo · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13817,12 +13831,13 @@
   "title": "The road not taken",
   "hand": "Robert Frost, 1916",
   "hook": "Printed on posters about following your own path. **Frost meant it as a gentle joke.**",
-  "cover": "obj_openbook",
+  "cover": "lesson_p_frost",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_openbook",
-    "alt": "A drawing of an open book"
+    "asset": "lesson_p_frost",
+    "alt": "Portrait of Robert Frost",
+    "caption": "Robert Frost · CC BY-SA 4.0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -13870,12 +13885,13 @@
   "title": "Elementary, my dear Watson",
   "hand": "Attributed to Sherlock Holmes",
   "hook": "The most famous line of the most famous detective. **It never appears in any of Arthur Conan Doyle's sixty stories.**",
-  "cover": "obj_magnifier",
+  "cover": "lesson_p_holmes",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_magnifier",
-    "alt": "A drawing of a magnifying glass"
+    "asset": "lesson_p_holmes",
+    "alt": "Portrait of Sherlock Holmes",
+    "caption": "Sherlock Holmes · Sidney Paget (1860-1908) · Wikimedia Commons"
    },
    {
     "type": "title",

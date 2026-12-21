@@ -10277,8 +10277,14 @@
   "title": "Pravda a láska",
   "hand": "Václav Havel, 1989",
   "hook": "Na Václavském náměstí stojí statisíce lidí. **Dramatik jim dá heslo, které přežilo revoluci.**",
-  "cover": "",
+  "cover": "lesson_p_havel",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_havel",
+    "alt": "Portrét: Václav Havel",
+    "caption": "Václav Havel · Martin Kozák · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1989",
@@ -10366,8 +10372,14 @@
   "title": "Nebát se a nekrást",
   "hand": "T. G. Masaryk, 1920. léta",
   "hook": "První prezident dostal otázku, jak má vypadat dobrá politika. **Odpověděl čtyřmi slovy.**",
-  "cover": "",
+  "cover": "lesson_p_masaryk",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_masaryk",
+    "alt": "Portrét: T. G. Masaryk",
+    "caption": "T. G. Masaryk · Hubertl, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · MASARYK",
@@ -10410,8 +10422,14 @@
   "title": "Hledej pravdu",
   "hand": "Jan Hus, 1412",
   "hook": "Kazatel z Betlémské kaple. **Za pravdu, jak ji chápal, šel na hranici.**",
-  "cover": "",
+  "cover": "lesson_p_hus",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_hus",
+    "alt": "Portrét: Jan Hus",
+    "caption": "Jan Hus · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1412",
@@ -10454,8 +10472,14 @@
   "title": "Roboti",
   "hand": "Karel a Josef Čapkovi, 1920",
   "hook": "Spisovatel nevěděl, jak pojmenovat umělé dělníky. **Jeho bratr malíř mu poradil jedno slovo.**",
-  "cover": "",
+  "cover": "lesson_p_capek",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_capek",
+    "alt": "Portrét: Karel Čapek",
+    "caption": "Karel Čapek · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1920",
@@ -10498,8 +10522,14 @@
   "title": "Tak nám zabili Ferdinanda",
   "hand": "Jaroslav Hašek, 1921",
   "hook": "Nejslavnější první věta české literatury. **Říká ji posluhovačka.**",
-  "cover": "",
+  "cover": "lesson_p_hasek",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_hasek",
+    "alt": "Portrét: Jaroslav Hašek",
+    "caption": "Jaroslav Hašek · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1921",
@@ -10542,8 +10572,14 @@
   "title": "Poslušně hlásím",
   "hand": "Jaroslav Hašek, 1921",
   "hook": "Voják, který je možná idiot a možná génius. **Jeho dvě slova rozložila celou armádu.**",
-  "cover": "",
+  "cover": "lesson_p_hasek",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_hasek",
+    "alt": "Portrét: Jaroslav Hašek",
+    "caption": "Jaroslav Hašek · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1921",
@@ -10586,8 +10622,14 @@
   "title": "Byl pozdní večer",
   "hand": "Karel Hynek Mácha, 1836",
   "hook": "Nejznámější verše české poezie. **Mladý básník je napsal rok před smrtí.**",
-  "cover": "",
+  "cover": "lesson_p_macha",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_macha",
+    "alt": "Portrét: Karel Hynek Mácha",
+    "caption": "Karel Hynek Mácha · Jan Vilímek (1860–1938) · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1836",
@@ -10630,8 +10672,14 @@
   "title": "Nesnesitelná lehkost bytí",
   "hand": "Milan Kundera, 1984",
   "hook": "Název románu jako filozofická hádanka. **Může být lehkost nesnesitelná?**",
-  "cover": "",
+  "cover": "lesson_p_kundera",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kundera",
+    "alt": "Portrét: Milan Kundera",
+    "caption": "Milan Kundera · Elisa Cabot, CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1984",
@@ -10674,8 +10722,14 @@
   "title": "Naše země nevzkvétá",
   "hand": "Václav Havel, 1990",
   "hook": "První novoroční projev nového prezidenta. **Začal pravdou, kterou nikdo nechtěl slyšet.**",
-  "cover": "",
+  "cover": "lesson_p_havel",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_havel",
+    "alt": "Portrét: Václav Havel",
+    "caption": "Václav Havel · Martin Kozák · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1990",
@@ -10718,8 +10772,14 @@
   "title": "Kniha musí být sekerou",
   "hand": "Franz Kafka, 1904",
   "hook": "Mladý Pražan píše kamarádovi o čtení. **Jeho věta změnila, jak mluvíme o literatuře.**",
-  "cover": "",
+  "cover": "lesson_p_kafka",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kafka",
+    "alt": "Portrét: Franz Kafka",
+    "caption": "Franz Kafka · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1904",
@@ -10763,8 +10823,14 @@
   "title": "Proměna",
   "hand": "Franz Kafka, 1915",
   "hook": "Jedna z nejslavnějších prvních vět světové literatury. **Napsal ji Pražan.**",
-  "cover": "",
+  "cover": "lesson_p_kafka",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kafka",
+    "alt": "Portrét: Franz Kafka",
+    "caption": "Franz Kafka · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1915",
@@ -10807,8 +10873,14 @@
   "title": "Demokracie je diskuse",
   "hand": "T. G. Masaryk, 1928",
   "hook": "Spisovatel se ptá prezidenta, co je demokracie. **Odpověď má tři slova.**",
-  "cover": "",
+  "cover": "lesson_p_masaryk",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_masaryk",
+    "alt": "Portrét: T. G. Masaryk",
+    "caption": "T. G. Masaryk · Hubertl, CC BY-SA 4.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1928",
@@ -10939,8 +11011,14 @@
   "title": "Pětatřicet let ve starém papíře",
   "hand": "Bohumil Hrabal, 1976",
   "hook": "Lisař ve sběrně papíru čte knihy, které má zničit. **Jeho úvodní věta je vyznání lásky.**",
-  "cover": "",
+  "cover": "lesson_p_hrabal",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_hrabal",
+    "alt": "Portrét: Bohumil Hrabal",
+    "caption": "Bohumil Hrabal · Hana Hamplova, CC BY-SA 3.0 · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · 1976",
@@ -11084,8 +11162,14 @@
   "title": "Být, či nebýt",
   "hand": "William Shakespeare, kolem 1600",
   "hook": "Nejslavnější replika divadelní historie. **Říká ji dánský princ.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portrét: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SLAVNÝ CITÁT · KOLEM 1600",

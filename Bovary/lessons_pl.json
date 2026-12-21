@@ -11515,8 +11515,14 @@
   "title": "Być albo nie być",
   "hand": "William Shakespeare, ok. 1600",
   "hook": "Najsłynniejsza kwestia w historii teatru. **Wypowiada ją duński książę.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portret: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "SŁYNNY CYTAT · OK. 1600",

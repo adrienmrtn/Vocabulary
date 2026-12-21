@@ -11256,12 +11256,13 @@
   "title": "Te zijn of niet te zijn",
   "hand": "William Shakespeare, rond 1600",
   "hook": "De beroemdste regel van het wereldtoneel is een vraag. **En niemand weet precies hoe je hem vertaalt.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_shakespeare",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Tekening van een lorgnet"
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portret van William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
    },
    {
     "type": "title",

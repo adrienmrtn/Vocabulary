@@ -10816,8 +10816,14 @@
   "title": "Du skal ikke tro at du er noe",
   "hand": "Aksel Sandemose, 1933",
   "hook": "Ti bud for en liten by. **Janteloven ble navnet på noe alle nordmenn kjenner.**",
-  "cover": "",
+  "cover": "lesson_p_sandemose",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_sandemose",
+    "alt": "Portrett av Aksel Sandemose",
+    "caption": "Aksel Sandemose · Anders Beer Wilse · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "KJENT SITAT · 1933",

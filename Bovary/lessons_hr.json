@@ -10865,8 +10865,14 @@
   "title": "Biti ili ne biti",
   "hand": "William Shakespeare, oko 1600.",
   "hook": "Najslavnija replika u povijesti kazališta. **Izgovara je danski princ.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portret: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · OKO 1600.",
@@ -10955,8 +10961,14 @@
   "title": "Mali korak za čovjeka",
   "hand": "Neil Armstrong, 1969.",
   "hook": "Prvi čovjek stupa na Mjesec. **Njegove prve riječi čuje pola svijeta.**",
-  "cover": "",
+  "cover": "lesson_p_armstrong",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_armstrong",
+    "alt": "Portret: Neil Armstrong",
+    "caption": "Neil Armstrong · NASA / Edwin E. Aldrin, Jr. · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1969.",
@@ -11096,8 +11108,14 @@
   "title": "Krv, muka, suze i znoj",
   "hand": "Winston Churchill, 1940.",
   "hook": "Novi britanski premijer nastupa u najgorem trenutku. **Ljudima ne obećava ništa lijepo.**",
-  "cover": "",
+  "cover": "lesson_p_churchill",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_churchill",
+    "alt": "Portret: Winston Churchill",
+    "caption": "Winston Churchill · Haeseler · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "POZNATI CITAT · 1940.",

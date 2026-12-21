@@ -11538,12 +11538,13 @@
   "title": "A fi sau a nu fi",
   "hand": "William Shakespeare, în jurul anului 1600",
   "hook": "Cel mai cunoscut vers din teatrul mondial e o întrebare. **Și nimeni nu știe exact cum să-l traducă.**",
-  "cover": "obj_lorgnette",
+  "cover": "lesson_p_shakespeare",
   "steps": [
    {
     "type": "image",
-    "asset": "obj_lorgnette",
-    "alt": "Desen cu o lornietă"
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portret: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
    },
    {
     "type": "title",

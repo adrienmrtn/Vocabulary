@@ -11502,8 +11502,14 @@
   "title": "Biti ali ne biti",
   "hand": "William Shakespeare, okoli 1600",
   "hook": "Najslavnejša replika v zgodovini gledališča. **Izreče jo danski princ.**",
-  "cover": "",
+  "cover": "lesson_p_shakespeare",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_shakespeare",
+    "alt": "Portret: William Shakespeare",
+    "caption": "William Shakespeare · Attributed to John Taylor · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · OKOLI 1600",
@@ -11592,8 +11598,14 @@
   "title": "Majhen korak za človeka",
   "hand": "Neil Armstrong, 1969",
   "hook": "Prvi človek stopi na Luno. **Njegove prve besede sliši pol sveta.**",
-  "cover": "",
+  "cover": "lesson_p_armstrong",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_armstrong",
+    "alt": "Portret: Neil Armstrong",
+    "caption": "Neil Armstrong · NASA / Edwin E. Aldrin, Jr. · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1969",
@@ -11778,8 +11790,14 @@
   "title": "Kri, trud, solze in znoj",
   "hand": "Winston Churchill, 1940",
   "hook": "Novi britanski premier nastopi v najhujšem trenutku. **Ljudem ne obljubi ničesar lepega.**",
-  "cover": "",
+  "cover": "lesson_p_churchill",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_churchill",
+    "alt": "Portret: Winston Churchill",
+    "caption": "Winston Churchill · Haeseler · Wikimedia Commons"
+   },
    {
     "type": "title",
     "kicker": "ZNAMENIT NAVEDEK · 1940",
