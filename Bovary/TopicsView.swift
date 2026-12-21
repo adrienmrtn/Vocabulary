@@ -16,6 +16,10 @@ struct TopicsView: View {
     @State private var idiomsRead: Set<String> = ExpressionProgress.read
     /// The narrowing inside a section: an era, an author or a theme.
     @State private var facet: String?
+    /// Speeches, quotes and expressions open with Premium: without it, a tap
+    /// brings the offer instead (and, closed, the welcome gift).
+    @ObservedObject private var subscriptions = Subscriptions.shared
+    @State private var gated = false
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
@@ -87,6 +91,10 @@ struct TopicsView: View {
             }
             .fullScreenCover(item: $idiom, onDismiss: { idiomsRead = ExpressionProgress.read }) { item in
                 ExpressionStoryView(item: item)
+            }
+            .fullScreenCover(isPresented: $gated) {
+                OfferView(onContinue: { gated = false }, source: "explore_gate",
+                          pitch: "Unlock every speech, quote and expression to cultivate yourself with Bovary Premium")
             }
             .onAppear {
                 readIDs = LessonProgress.read
@@ -292,6 +300,7 @@ struct TopicsView: View {
                     ForEach(shown) { item in
                         Button {
                             Haptics.tap()
+                            if gate(item.id, kind: "expression", read: idiomsRead) { return }
                             Analytics.track("expression_opened", ["id": item.id, "source": "explore"])
                             idiom = item
                         } label: {
@@ -360,8 +369,18 @@ struct TopicsView: View {
 
     private func open(_ lesson: Lesson, source: String) {
         Haptics.tap()
+        if lesson.kind != .word, gate(lesson.id, kind: lesson.kind.rawValue, read: readIDs) { return }
         Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": source])
         reading = lesson
+    }
+
+    /// True when the story stays locked: no Premium, and not read before.
+    /// The offer opens in its place.
+    private func gate(_ id: String, kind: String, read: Set<String>) -> Bool {
+        guard !subscriptions.isPremium, !read.contains(id) else { return false }
+        Analytics.track("gate_shown", ["gate": "explore", "kind": kind, "id": id])
+        gated = true
+        return true
     }
 }
 

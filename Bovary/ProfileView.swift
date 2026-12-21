@@ -1,9 +1,18 @@
 import SwiftUI
 import UIKit
 import UserNotifications
+import RevenueCat
 
 struct ProfileView: View {
     @ObservedObject private var store = UserStore.shared
+    @ObservedObject private var subscriptions = Subscriptions.shared
+    /// The offer, opened from the Premium card: on the welcome gift while it lasts.
+    @State private var offer: OfferEntry?
+
+    enum OfferEntry: String, Identifiable {
+        case card, gift
+        var id: String { rawValue }
+    }
 
     private let shortcuts: [(title: String, image: String)] = [
         ("History", "iso_history"),
@@ -45,6 +54,12 @@ struct ProfileView: View {
                     // Who you are: name, title, points and streak.
                     ProfileHeaderCard()
                         .rise(0.02)
+
+                    // Without Premium: what is missing, and the way in.
+                    if !subscriptions.isPremium {
+                        PremiumUpsellCard(open: { offer = $0 ? .gift : .card })
+                            .rise(0.04)
+                    }
 
                     // What you have won, in one row; every medal one tap away.
                     NavigationLink { MedalsScreen() } label: {
@@ -107,6 +122,116 @@ struct ProfileView: View {
                 .padding(.bottom, 32)
             }
             .tabRoot()
+            .fullScreenCover(item: $offer) { entry in
+                OfferView(onContinue: { offer = nil }, discountFirst: entry == .gift,
+                          source: entry == .gift ? "profile_gift" : "profile_card")
+            }
+        }
+    }
+}
+
+/// The card of Profile for a member without Premium: what Bovary Premium
+/// opens, the free days, and the welcome gift while its 24 hours last.
+struct PremiumUpsellCard: View {
+    /// True to open on the welcome gift.
+    let open: (Bool) -> Void
+
+    @ObservedObject private var subscriptions = Subscriptions.shared
+
+    private let lines = [
+        "Every speech, read and explained",
+        "Every quote and expression",
+        "Unlimited stories, games and duels"
+    ]
+
+    /// How much lower the welcome gift is than the yearly plan, in percent.
+    private var percent: Int {
+        guard let main = subscriptions.main?.annual ?? subscriptions.main?.availablePackages.first,
+              let gift = subscriptions.discount?.annual ?? subscriptions.discount?.availablePackages.first
+        else { return 0 }
+        return PlanQuote(gift, trialEligible: false).discount(against: PlanQuote(main, trialEligible: false))
+    }
+
+    private func giftOpen(at date: Date) -> Bool {
+        subscriptions.discount != nil && DiscountWindow.remaining(at: date) > 0
+    }
+
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: 1)) { context in
+            let gift = giftOpen(at: context.date)
+            VStack(alignment: .leading, spacing: 14) {
+                HStack(alignment: .top, spacing: 10) {
+                    VStack(alignment: .leading, spacing: 10) {
+                        TagPill(text: tr("BOVARY PREMIUM"))
+                        Text(tr("You're missing the best of Bovary"))
+                            .font(.slab(22))
+                            .foregroundStyle(.white)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                    FitImage(name: "iso_premium")
+                        .frame(width: 78, height: 78)
+                        .accessibilityHidden(true)
+                }
+                VStack(alignment: .leading, spacing: 8) {
+                    ForEach(lines, id: \.self) { line in
+                        HStack(spacing: 10) {
+                            Image(systemName: "checkmark.circle.fill")
+                                .font(.system(size: 17))
+                                .foregroundStyle(Color.sunYellow)
+                            Text(tr(line))
+                                .font(.figtree(15, .semibold))
+                                .foregroundStyle(.white)
+                        }
+                    }
+                }
+                if gift {
+                    HStack(spacing: 10) {
+                        Image(systemName: "gift.fill")
+                            .font(.system(size: 18))
+                            .foregroundStyle(Color.sunYellow)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(percent > 0 ? tr("Your welcome gift: -%@%%", "\(percent)") : tr("Your welcome gift"))
+                                .font(.figtree(15, .bold))
+                            Text(tr("Ends in %@", DiscountWindow.clock(DiscountWindow.remaining(at: context.date))))
+                                .font(.figtree(13, .semibold))
+                                .monospacedDigit()
+                                .opacity(0.8)
+                        }
+                        .foregroundStyle(.white)
+                        Spacer(minLength: 0)
+                    }
+                    .padding(12)
+                    .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.14)))
+                }
+                Button {
+                    Haptics.tap()
+                    Analytics.track("profile_upsell_tapped", ["gift": gift])
+                    open(gift)
+                } label: {
+                    Text(gift ? tr("Use my gift")
+                         : subscriptions.trialDays.map { tr("Try %@ days for free", "\($0)") }
+                            ?? tr("Unlock Bovary Premium"))
+                        .font(.figtree(17, .bold))
+                        .foregroundStyle(Color.blueDark)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 52)
+                        .background(Capsule().fill(Color.white))
+                        .contentShape(Capsule())
+                }
+                .buttonStyle(PressStyle())
+            }
+            .padding(18)
+            .background(
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
+                    .fill(LinearGradient(colors: [Color.brandBlue, Color.blueDark],
+                                         startPoint: .topLeading, endPoint: .bottomTrailing))
+            )
+        }
+        .onAppear {
+            Analytics.track("profile_upsell_shown", ["gift": giftOpen(at: Date())])
         }
     }
 }

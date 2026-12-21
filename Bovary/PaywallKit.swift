@@ -180,7 +180,63 @@ struct OfferHeadline: View {
     }
 }
 
-/// A line with a mint check disc, for the list of what Premium opens.
+/// What Premium opens, on one white card: a drawing of the kit on a mist
+/// tile, the name and a line, a check. Each row rises after the one before.
+struct PremiumFeatures: View {
+    typealias Feature = (art: String, title: String, detail: String)
+
+    static let all: [Feature] = [
+        ("iso_debate", "Speeches", "The great speeches, read and explained"),
+        ("obj_bubble", "Quotes", "Famous quotations, and what they really mean"),
+        ("iso_medal_expression", "Expressions", "Where the sayings you use come from"),
+        ("iso_words", "Words", "Rare, precise words, a new one every day"),
+        ("iso_shuffle", "Games and duels", "Quizzes, practice and duels with friends"),
+        ("iso_widgets", "Widgets", "Your word of the day on your Home and Lock Screen")
+    ]
+
+    var items: [Feature] = PremiumFeatures.all
+    var stagger: Double = 0.1
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ForEach(items.indices, id: \.self) { index in
+                HStack(spacing: 14) {
+                    FitImage(name: items[index].art)
+                        .frame(width: 34, height: 34)
+                        .frame(width: 48, height: 48)
+                        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Color.bMint))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(tr(items[index].title))
+                            .font(.figtree(16, .bold))
+                            .foregroundStyle(Color.ink)
+                        Text(tr(items[index].detail))
+                            .font(.figtree(14))
+                            .foregroundStyle(Color.muted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                    Image(systemName: "checkmark.circle.fill")
+                        .font(.system(size: 20))
+                        .foregroundStyle(Color.brandBlue)
+                }
+                .padding(.vertical, 9)
+                .accessibilityElement(children: .combine)
+                .rise(stagger + Double(index) * 0.06)
+                if index < items.count - 1 {
+                    Rectangle()
+                        .fill(Color.line)
+                        .frame(height: 1)
+                        .padding(.leading, 62)
+                }
+            }
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 6)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.white))
+        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(Color.line, lineWidth: 1.5))
+    }
+}
+
 /// The lower price, as a gift ticket on mint: Bovary in her open box above a
 /// ticket that says "-25 %", then, past the perforation, "~~19,99 €~~
 /// 14,99 €/year", the price per month and how long the offer lasts.
