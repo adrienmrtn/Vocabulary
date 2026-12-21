@@ -4092,30 +4092,75 @@
   "en": "Sign in to play duels",
   "fr": "Connecte-toi pour jouer en duel",
   "ko": "대결하려면 로그인하세요",
-  "zh-Hans": "登录后即可对决"
+  "zh-Hans": "登录后即可对决",
+  "fi": "Kirjaudu sisään pelataksesi kaksintaisteluja",
+  "pl": "Zaloguj się, aby grać w pojedynki",
+  "cs": "Přihlas se a hraj duely",
+  "sk": "Prihlás sa a hraj duely",
+  "sl": "Prijavi se za igranje dvobojev",
+  "hr": "Prijavi se za igranje dvoboja",
+  "hu": "Jelentkezz be a párbajokhoz",
+  "ro": "Conectează-te ca să joci dueluri",
+  "el": "Συνδέσου για να παίξεις μονομαχίες"
  },
  "duel.signin.body": {
   "en": "Your trophies, your league and your friends are kept on our server, so duels need an account. It takes one tap.",
   "fr": "Tes trophées, ta ligue et tes amis sont gardés sur notre serveur : les duels ont besoin d’un compte. Il suffit d’un geste.",
   "ko": "트로피, 리그, 친구가 서버에 저장되기 때문에 대결에는 계정이 필요해요. 한 번만 탭하면 돼요.",
-  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。"
+  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。",
+  "fi": "Pokaalisi, liigasi ja ystäväsi tallennetaan palvelimellemme, joten kaksintaistelut vaativat tilin. Se käy yhdellä napautuksella.",
+  "pl": "Twoje trofea, liga i znajomi są przechowywani na naszym serwerze, więc pojedynki wymagają konta. Wystarczy jedno dotknięcie.",
+  "cs": "Tvoje trofeje, liga a přátelé jsou uloženy na našem serveru, takže duely potřebují účet. Stačí jedno klepnutí.",
+  "sk": "Tvoje trofeje, liga a priatelia sú uložené na našom serveri, takže duely potrebujú účet. Stačí jedno ťuknutie.",
+  "sl": "Tvoji pokali, liga in prijatelji so shranjeni na našem strežniku, zato dvoboji potrebujejo račun. Dovolj je en dotik.",
+  "hr": "Tvoji trofeji, liga i prijatelji čuvaju se na našem poslužitelju, pa dvoboji trebaju račun. Dovoljan je jedan dodir.",
+  "hu": "A trófeáidat, a ligádat és a barátaidat a szerverünkön tároljuk, ezért a párbajokhoz fiók kell. Egyetlen koppintás az egész.",
+  "ro": "Trofeele, liga și prietenii tăi sunt păstrați pe serverul nostru, așa că duelurile au nevoie de un cont. E nevoie de o singură atingere.",
+  "el": "Τα τρόπαια, η κατηγορία και οι φίλοι σου φυλάσσονται στον διακομιστή μας, γι’ αυτό οι μονομαχίες χρειάζονται λογαριασμό. Αρκεί ένα πάτημα."
  },
  "duel.signin.apple": {
   "en": "Continue with Apple",
   "fr": "Continuer avec Apple",
   "ko": "Apple로 계속하기",
-  "zh-Hans": "通过 Apple 继续"
+  "zh-Hans": "通过 Apple 继续",
+  "fi": "Jatka Applella",
+  "pl": "Kontynuuj z Apple",
+  "cs": "Pokračovat s Apple",
+  "sk": "Pokračovať s Apple",
+  "sl": "Nadaljuj z Apple",
+  "hr": "Nastavi s Appleom",
+  "hu": "Folytatás Apple-lel",
+  "ro": "Continuă cu Apple",
+  "el": "Συνέχεια με Apple"
  },
  "duel.signin.google": {
   "en": "Continue with Google",
   "fr": "Continuer avec Google",
   "ko": "Google로 계속하기",
-  "zh-Hans": "通过 Google 继续"
+  "zh-Hans": "通过 Google 继续",
+  "fi": "Jatka Googlella",
+  "pl": "Kontynuuj z Google",
+  "cs": "Pokračovat s Googlem",
+  "sk": "Pokračovať s Google",
+  "sl": "Nadaljuj z Googlom",
+  "hr": "Nastavi s Googleom",
+  "hu": "Folytatás Google-lel",
+  "ro": "Continuă cu Google",
+  "el": "Συνέχεια με Google"
  },
  "duel.signin.failed": {
   "en": "Sign-in failed. Please try again.",
   "fr": "La connexion a échoué. Réessaie.",
   "ko": "로그인에 실패했어요. 다시 시도해 주세요.",
-  "zh-Hans": "登录失败。请重试。"
+  "zh-Hans": "登录失败。请重试。",
+  "fi": "Kirjautuminen epäonnistui. Yritä uudelleen.",
+  "pl": "Logowanie nie powiodło się. Spróbuj ponownie.",
+  "cs": "Přihlášení se nezdařilo. Zkus to znovu.",
+  "sk": "Prihlásenie zlyhalo. Skús to znova.",
+  "sl": "Prijava ni uspela. Poskusi znova.",
+  "hr": "Prijava nije uspjela. Pokušaj ponovno.",
+  "hu": "A bejelentkezés nem sikerült. Próbáld újra.",
+  "ro": "Conectarea a eșuat. Încearcă din nou.",
+  "el": "Η σύνδεση απέτυχε. Δοκίμασε ξανά."
  }
 }
