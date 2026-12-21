@@ -31,6 +31,9 @@ struct DuelsHomeView: View {
     @State private var gainTask: Task<Void, Never>?
     /// Change pour ramener la page en haut, sur la carte de ligue.
     @State private var scrollTopToken = 0
+    /// A sign-in with Apple or Google is on its way from the page's prompt.
+    @State private var signingIn = false
+    @State private var signInFailed = false
 
     private static let recentPage = 5
     private static let topAnchor = "duels.top"
@@ -54,7 +57,7 @@ struct DuelsHomeView: View {
                     ProgressView()
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else if !auth.isSignedIn {
-                    failed
+                    signInPrompt
                 } else if let home = service.home {
                     content(home)
                 } else if service.homeFailed {
@@ -743,6 +746,14 @@ struct DuelsHomeView: View {
                 .font(DS.sans(.body, .medium))
                 .foregroundStyle(DS.inkSecondary)
                 .multilineTextAlignment(.center)
+            if let reason = service.homeError {
+                Text(reason)
+                    .font(DS.sans(.caption))
+                    .foregroundStyle(DS.inkTertiary)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(3)
+                    .textSelection(.enabled)
+            }
             // Le bouton secondaire vibre de lui-même.
             Button(languageManager.text("duel.match.retry")) {
                 Task { await refresh() }
@@ -752,5 +763,75 @@ struct DuelsHomeView: View {
         }
         .padding(32)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    /// No account on the server (the silent anonymous one could not be made): duels keep
+    /// trophies and opponents on the server, so they need one. Apple or Google, right here.
+    private var signInPrompt: some View {
+        VStack(spacing: 14) {
+            Image(systemName: "person.crop.circle.badge.checkmark")
+                .font(.system(size: 34, weight: .semibold))
+                .foregroundStyle(DS.accent)
+            Text(languageManager.text("duel.signin.title"))
+                .font(DS.title(.title3, .bold))
+                .foregroundStyle(DS.ink)
+                .multilineTextAlignment(.center)
+            Text(languageManager.text("duel.signin.body"))
+                .font(DS.sans(.body))
+                .foregroundStyle(DS.inkSecondary)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+            Button {
+                signIn(.apple)
+            } label: {
+                Label(languageManager.text("duel.signin.apple"), systemImage: "apple.logo")
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(DSPrimaryButtonStyle(fill: .black))
+            .padding(.top, 6)
+            Button {
+                signIn(.google)
+            } label: {
+                Text(languageManager.text("duel.signin.google"))
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(DSSecondaryButtonStyle())
+            if signInFailed {
+                Text(languageManager.text("duel.signin.failed"))
+                    .font(DS.sans(.footnote))
+                    .foregroundStyle(DS.inkTertiary)
+                    .multilineTextAlignment(.center)
+            }
+            Button(languageManager.text("duel.match.retry")) {
+                Task { await refresh() }
+            }
+            .font(DS.sans(.footnote, .semibold))
+            .foregroundStyle(DS.inkSecondary)
+            .padding(.top, 4)
+        }
+        .disabled(signingIn)
+        .overlay {
+            if signingIn { ProgressView().controlSize(.large) }
+        }
+        .padding(32)
+        .frame(maxWidth: 420)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    private func signIn(_ provider: Backend.Provider) {
+        guard !signingIn else { return }
+        signingIn = true
+        signInFailed = false
+        Task { @MainActor in
+            do {
+                try await Backend.shared.signIn(with: provider)
+                // The session changed: the page reads it again, then loads.
+                await AuthService.shared.ensureSignedIn()
+                await refresh()
+            } catch {
+                signInFailed = !Backend.isCancellation(error)
+            }
+            signingIn = false
+        }
     }
 }

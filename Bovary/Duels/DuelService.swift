@@ -30,6 +30,8 @@ final class DuelService {
     private(set) var isLoadingHome = false
     /// Le dernier chargement de la page a échoué et rien n'est en mémoire à montrer.
     private(set) var homeFailed = false
+    /// Why the last load failed, shown small under the message (helps a bug report).
+    private(set) var homeError: String?
     /// Une partie est en cours à l'écran : sa fin en attente ne doit pas partir comme un abandon.
     var isPlaying = false
     /// Les trophées gagnés à la dernière partie, tant que la page ne les a pas montrés : au retour
@@ -89,21 +91,45 @@ final class DuelService {
         await flushPendingFinish()
         await sendLanguageIfNeeded()
         do {
-            let fresh: DuelHome = try await client
-                .rpc("duel_home")
-                .execute()
-                .value
+            // Never a spinner forever: a server that does not answer counts as a failure.
+            let fresh: DuelHome = try await Self.withTimeout(seconds: 15) { [client] in
+                try await client
+                    .rpc("duel_home")
+                    .execute()
+                    .value
+            }
             home = fresh
-                homeFailed = false
+            homeFailed = false
+            homeError = nil
             homeUserId = userId
             if let data = try? JSONEncoder().encode(CachedHome(userId: userId, home: fresh)) {
                 defaults.set(data, forKey: Self.homeCacheKey)
             }
         } catch {
             homeFailed = home == nil
+            homeError = String(describing: error)
             #if DEBUG
             print("[Duel] refreshHome failed: \(error)")
             #endif
+        }
+    }
+
+    struct TimeoutError: Error, CustomStringConvertible {
+        var description: String { "timeout" }
+    }
+
+    /// Runs `work`, or throws `TimeoutError` when it takes longer than `seconds`.
+    static func withTimeout<T: Sendable>(seconds: Double,
+                                         _ work: @escaping @Sendable () async throws -> T) async throws -> T {
+        try await withThrowingTaskGroup(of: T.self) { group in
+            group.addTask { try await work() }
+            group.addTask {
+                try await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000))
+                throw TimeoutError()
+            }
+            defer { group.cancelAll() }
+            guard let first = try await group.next() else { throw TimeoutError() }
+            return first
         }
     }
 
@@ -265,6 +291,7 @@ final class DuelService {
     }
 
     func clearLocalState() {
+        homeError = nil
         home = nil
         pendingLeagueGain = nil
         leaderboard = []
