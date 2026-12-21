@@ -597,7 +597,7 @@ struct WordsView: View {
                                     lesson = entry
                                 }
                             case let .word(word):
-                                page(word, theme: theme, room: room)
+                                page(word, theme: theme, room: room, first: item.id == shownItems.first?.id)
                             case let .idiom(idiom):
                                 ExpressionPage(item: idiom, theme: theme, bottomRoom: room) {
                                     openedItem = item.id
@@ -677,21 +677,28 @@ struct WordsView: View {
         .background(theme.ground.ignoresSafeArea())
     }
 
-    private func page(_ word: Word, theme: AppTheme, room: CGFloat) -> some View {
+    private func page(_ word: Word, theme: AppTheme, room: CGFloat, first: Bool = false) -> some View {
         let liked = store.isFavorite(word.text)
         let plain = themeIndex == 0
 
         let today = Catalog.isWordOfTheDay(word.text)
+        // Bovary greets on the first page, then nudges now and then.
+        let note: String? = first ? BovaryLines.greeting(name: store.state.displayName)
+                                  : BovaryLines.nudge(for: word.text)
 
         return VStack(spacing: 0) {
-            Spacer(minLength: 100)
+            Spacer(minLength: note == nil ? 100 : 76)
 
-            // A drawing of the kit above the word, and the badge of the day's word.
-            Image(today ? "obj_idea" : "obj_openbook")
-                .resizable()
-                .scaledToFit()
-                .frame(height: 92)
-                .accessibilityHidden(true)
+            if let note {
+                BovaryNote(text: note, pose: first ? "wave" : "peek", dark: !plain)
+                    .padding(.bottom, 16)
+            }
+
+            // A drawing above the word, from what it is about, and the badge of the day's word.
+            FeedArtTile(art: today ? "obj_idea" : FeedArt.art(for: word),
+                        tint: plain ? (today ? Color.sunYellow.opacity(0.25) : FeedArt.tint(for: word))
+                                    : theme.text.opacity(0.1),
+                        size: 104)
                 .padding(.bottom, 14)
             if today {
                 Text(tr("Word of the day").uppercased(with: Translations.locale))
@@ -705,9 +712,10 @@ struct WordsView: View {
             }
 
             Text(word.text)
-                .font(.slab(48))
+                .font(.slab(38))
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
+                .multilineTextAlignment(.center)
 
             Button {
                 Haptics.tap()
@@ -731,7 +739,7 @@ struct WordsView: View {
             .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
 
             Text(word.definition)
-                .font(.figtree(21))
+                .font(.figtree(19))
                 .foregroundStyle(plain ? Color(hex: 0x4A5257) : theme.text.opacity(0.85))
                 .multilineTextAlignment(.center)
                 .lineSpacing(3)

@@ -143,6 +143,7 @@ struct WidgetScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Home Screen widgets"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }

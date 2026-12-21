@@ -459,6 +459,7 @@ struct FacetChips: View {
             .padding(.vertical, 2)
         }
         .scrollIndicators(.hidden)
+        .noTabBarClearance()
         .padding(.horizontal, -20)
     }
 
@@ -882,6 +883,7 @@ struct ReadArchiveScreen: View {
             .padding(.bottom, 24)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Already read"))
         .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(item: $reading, onDismiss: { readIDs = LessonProgress.read }) { lesson in

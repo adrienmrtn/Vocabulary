@@ -29,6 +29,7 @@ struct FilterChips<Option: Hashable>: View {
             .padding(.vertical, 2)
         }
         .scrollIndicators(.hidden)
+        .noTabBarClearance()
         .padding(.horizontal, -20)
     }
 
@@ -460,6 +461,7 @@ struct RateScreen: View {
             .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Rate Bovary"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }

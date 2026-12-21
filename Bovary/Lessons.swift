@@ -379,8 +379,9 @@ struct LessonPage: View {
                         .font(.figtree(15))
                         .foregroundStyle(Color.muted)
                 }
-                Text(lesson.title)
-                    .font(.slab(isWord ? 46 : 36))
+                // A quotation stands between the language's quotation marks.
+                Text(verbatim: lesson.kind == .quote ? Quotes.ensure(lesson.title) : lesson.title)
+                    .font(.slab(isWord ? 38 : 30))
                     .foregroundStyle(Color.ink)
                     .lineLimit(isWord ? 1 : 2)
                     .minimumScaleFactor(0.5)

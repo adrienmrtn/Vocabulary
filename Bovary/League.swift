@@ -431,6 +431,7 @@ struct LeagueView: View {
             .padding(.bottom, 30)
         }
         .background(Color.cream.ignoresSafeArea())
+        .tabBarClearance()
         .navigationTitle(tr("League"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {

@@ -68,6 +68,7 @@ struct DuelsHomeView: View {
                 }
             }
             .background(DS.canvas.ignoresSafeArea())
+            .tabBarClearance()
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(isPresented: $showLeagues) {
                 if let home = service.home {

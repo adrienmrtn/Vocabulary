@@ -87,6 +87,7 @@ struct PracticeView: View {
                         .padding(.horizontal, 20)
                     }
                     .scrollIndicators(.hidden)
+                    .noTabBarClearance()
                     .padding(.horizontal, -20)
                     .rise(0.22)
 

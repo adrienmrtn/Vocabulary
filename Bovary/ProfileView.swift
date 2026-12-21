@@ -203,6 +203,7 @@ struct MedalsScreen: View {
                 .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Medals"))
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -218,6 +219,7 @@ struct StatisticsScreen: View {
                 .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Statistics"))
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -259,6 +261,7 @@ struct CustomizeScreen: View {
             .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Customize the app"))
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -691,6 +694,7 @@ struct IconScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("App icon"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
@@ -731,6 +735,7 @@ struct VoiceScreen: View {
                 .padding(20)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Voices"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
@@ -982,6 +987,7 @@ struct RemindersScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Reminders"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {

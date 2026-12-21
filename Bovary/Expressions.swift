@@ -173,12 +173,10 @@ struct ExpressionPage: View {
         let choices = ExpressionCatalog.choices(for: item)
         VStack(spacing: 0) {
             Spacer(minLength: 60)
-            Image(IdiomTheme.art(item.theme))
-                .resizable()
-                .scaledToFit()
-                .frame(width: 64, height: 64)
-                .padding(.bottom, 10)
-                .accessibilityHidden(true)
+            FeedArtTile(art: IdiomTheme.art(item.theme),
+                        tint: theme.name == "White" ? FeedArt.tint(theme: item.theme) : theme.text.opacity(0.12),
+                        size: 92)
+                .padding(.bottom, 12)
             HStack(spacing: 8) {
                 Text(tr("Expression").uppercased(with: Translations.locale))
                     .font(.system(size: 12, weight: .bold))
@@ -190,8 +188,9 @@ struct ExpressionPage: View {
                     .lineLimit(1)
             }
             .opacity(0.6)
-            Text(item.expression)
-                .font(.serif(38))
+            // An expression is said, so it stands between the language's quotation marks.
+            Text(verbatim: Quotes.ensure(item.expression))
+                .font(.serif(31))
                 .multilineTextAlignment(.center)
                 .minimumScaleFactor(0.6)
                 .lineLimit(3)
@@ -427,8 +426,8 @@ struct ExpressionStoryView: View {
                 }
             }
             TagPill(text: tr("Expression"), fill: Color.blueTint)
-            Text(item.expression)
-                .font(.slab(36))
+            Text(verbatim: Quotes.ensure(item.expression))
+                .font(.slab(32))
                 .fixedSize(horizontal: false, vertical: true)
             Text(item.hook)
                 .font(.serif(20, weight: .medium))

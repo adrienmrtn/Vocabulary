@@ -133,6 +133,7 @@ struct ThemesScreen: View {
             .padding(20)
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("Themes"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
@@ -248,6 +249,7 @@ struct ListScreen<Content: View>: View {
             }
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr(title))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Haptics.page() }
@@ -320,6 +322,7 @@ struct HistoryScreen: View {
             }
         }
         .background(Color.cream)
+        .tabBarClearance()
         .navigationTitle(tr("History"))
         .navigationBarTitleDisplayMode(.inline)
         .onChange(of: mode) { _, new in
@@ -342,6 +345,7 @@ struct TopicScreen: View {
         if topic.isLocked {
             // However the screen was reached, a topic kept for subscribers stays closed.
             LockedTopicNotice()
+                .tabBarClearance()
                 .navigationTitle(tr(topic.name))
                 .navigationBarTitleDisplayMode(.inline)
         } else {
@@ -786,6 +790,7 @@ struct SettingsScreen: View {
         .scrollDismissesKeyboard(.interactively)
         .background(Color.cream)
         .tint(Color.brandBlue)
+        .tabBarClearance()
         .navigationTitle(tr("Settings"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {

@@ -199,6 +199,7 @@ extension View {
     /// system bar is hidden, and the status bar area stays cream while scrolling.
     func tabRoot() -> some View {
         self
+            .tabBarClearance()
             .background(Color.cream)
             .toolbar(.hidden, for: .navigationBar)
             .safeAreaInset(edge: .top, spacing: 0) {
@@ -206,5 +207,51 @@ extension View {
                     .frame(height: 0)
                     .background(Color.skyBlue)
             }
+    }
+}
+
+
+// MARK: - Room for the floating tab bar
+
+extension View {
+    /// Keeps the end of the scroll views below free of the floating tab bar.
+    /// The room the safe area already gives is measured, and only what is
+    /// missing is added: a page the bar's inset already reaches gets nothing
+    /// more, a pushed page it does not reach gets all of it.
+    func tabBarClearance() -> some View { modifier(TabBarClearance()) }
+
+    /// For a scroll view that runs sideways: no room at its foot.
+    func noTabBarClearance() -> some View { contentMargins(.bottom, 0, for: .scrollContent) }
+}
+
+private struct TabBarClearance: ViewModifier {
+    @ObservedObject private var tabBar = TabBarState.shared
+    @State private var inset: CGFloat = 0
+
+    func body(content: Content) -> some View {
+        content
+            .contentMargins(.bottom, extra, for: .scrollContent)
+            .background {
+                GeometryReader { proxy in
+                    Color.clear
+                        .onAppear { inset = proxy.safeAreaInsets.bottom }
+                        .onChange(of: proxy.safeAreaInsets.bottom) { _, value in inset = value }
+                }
+            }
+    }
+
+    /// What the safe area lacks for the last row to clear the bar, with a margin.
+    private var extra: CGFloat {
+        guard tabBar.visible else { return 0 }
+        let needed = tabBar.height + Self.windowBottom + 16
+        return max(0, needed - inset)
+    }
+
+    /// The home indicator's room at the bottom of the screen.
+    private static var windowBottom: CGFloat {
+        let windows = UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .flatMap(\.windows)
+        return (windows.first { $0.isKeyWindow } ?? windows.first)?.safeAreaInsets.bottom ?? 0
     }
 }
