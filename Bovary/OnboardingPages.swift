@@ -883,7 +883,7 @@ struct WidgetPage: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 26) {
                     PageHeader(title: tr("Your word of the day, without even opening the app"),
-                               subtitle: tr("A new word on your Home Screen every morning. A glance is enough."))
+                               subtitle: tr("You can also add the words on your Lock Screen, so you don't forget to become smarter!"))
                     HomeScreenArt(word: Catalog.featured)
                         .modifier(Pop(delay: 0.1))
                         .frame(maxWidth: .infinity)
