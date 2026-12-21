@@ -2074,5 +2074,995 @@
    ],
    "answer": 1
   }
+ },
+ {
+  "id": "sv-dra-alla-over-en-kam",
+  "expression": "Dra alla över en kam",
+  "meaning": "Behandla alla lika, utan att se skillnader.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Medeltiden",
+  "hook": "Vilken kam talar man om?",
+  "story": [
+   {
+    "title": "Ullen kammas",
+    "text": "Ull och lin kammades eller kardades innan spinning. Allt drogs genom samma redskap, utan hänsyn till kvalitet."
+   },
+   {
+    "title": "Barberaren",
+    "text": "I tyskan heter det att man skär alla över en kam: barberaren klippte alla med samma kam som mall."
+   }
+  ],
+  "today": "Används kritiskt: man ska inte döma en hel grupp efter några.",
+  "examples": [
+   "Man kan inte dra alla politiker över en kam.",
+   "Läraren drog hela klassen över en kam."
+  ],
+  "quiz": {
+   "question": "Vad kammades ursprungligen?",
+   "choices": [
+    "Ull och lin",
+    "Hästars man",
+    "Hår på präster"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ha-en-rav-bakom-orat",
+  "expression": "Ha en räv bakom örat",
+  "meaning": "Vara listig och ha baktankar.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1700-talet",
+  "hook": "Varför just en räv, och varför bakom örat?",
+  "story": [
+   {
+    "title": "Rävens rykte",
+    "text": "Räven är listans symbol i europeisk folktro, från Mikael Räv i medeltida djurfabler."
+   },
+   {
+    "title": "Oklart ursprung",
+    "text": "Varför den sitter bakom örat är oklart. Tyskan har ett liknande uttryck om något som sitter tjockt bakom öronen."
+   }
+  ],
+  "today": "Sägs ofta med ett leende om någon som är smartare än den ser ut.",
+  "examples": [
+   "Lillasyster har en räv bakom örat.",
+   "Akta dig, han har en räv bakom örat."
+  ],
+  "quiz": {
+   "question": "Vad symboliserar räven?",
+   "choices": [
+    "List",
+    "Mod",
+    "Lättja"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-kasta-ut-barnet-med-badvattnet",
+  "expression": "Kasta ut barnet med badvattnet",
+  "meaning": "Göra sig av med något värdefullt när man rensar bort det dåliga.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "1500-talet",
+  "hook": "Vem kastade ut ett barn?",
+  "story": [
+   {
+    "title": "Thomas Murner",
+    "text": "Den tyske munken Thomas Murner använde bilden 1512 i satiren Narrenbeschwörung."
+   },
+   {
+    "title": "Gemensamt bad",
+    "text": "Förr badade hela familjen i samma vatten. Det sista barnet kunde nästan försvinna i det grumliga vattnet."
+   }
+  ],
+  "today": "Används i debatter om reformer som går för långt.",
+  "examples": [
+   "Vi får inte kasta ut barnet med badvattnet när vi gör om skolan.",
+   "Reformen kastade ut barnet med badvattnet."
+  ],
+  "quiz": {
+   "question": "Vem använde bilden 1512?",
+   "choices": [
+    "Thomas Murner",
+    "Martin Luther",
+    "Erasmus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-lova-guld-och-grona-skogar",
+  "expression": "Lova guld och gröna skogar",
+  "meaning": "Lova mycket mer än man kan hålla.",
+  "level": 1,
+  "theme": "trade",
+  "era": "1600-talet",
+  "hook": "Vad var så lockande med gröna skogar?",
+  "story": [
+   {
+    "title": "Rikedomens bilder",
+    "text": "Guld var den självklara rikedomen. Gröna skogar betydde jakt, timmer och bete: ett rikt land."
+   },
+   {
+    "title": "Värvare och köpmän",
+    "text": "Uttrycket användes om värvare och handelsmän som lockade med fantastiska löften."
+   }
+  ],
+  "today": "Sägs om politiker, säljare och friare.",
+  "examples": [
+   "Han lovade guld och gröna skogar men höll ingenting.",
+   "Reklamen lovar guld och gröna skogar."
+  ],
+  "quiz": {
+   "question": "Vad betydde gröna skogar?",
+   "choices": [
+    "Ett rikt land",
+    "Fred",
+    "En trädgård"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-tala-klarsprak",
+  "expression": "Tala klarspråk",
+  "meaning": "Säga något rakt och tydligt.",
+  "level": 1,
+  "theme": "court",
+  "era": "1800-talet",
+  "hook": "Vad är motsatsen till klarspråk?",
+  "story": [
+   {
+    "title": "Chiffer",
+    "text": "I diplomatin skickades känsliga meddelanden i chiffer. Det som inte var krypterat kallades klarspråk eller klartext."
+   },
+   {
+    "title": "Från telegraf till vardag",
+    "text": "Med telegrafen blev skillnaden viktig. Sedan flyttade ordet ut i vardagen."
+   }
+  ],
+  "today": "Används när någon slutar linda in saker.",
+  "examples": [
+   "Nu måste vi tala klarspråk om budgeten.",
+   "Chefen talade äntligen klarspråk."
+  ],
+  "quiz": {
+   "question": "Vad är motsatsen i diplomatin?",
+   "choices": [
+    "Chiffer",
+    "Latin",
+    "Tystnad"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-spotta-i-navarna",
+  "expression": "Spotta i nävarna",
+  "meaning": "Ta i ordentligt och börja arbeta.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Bondesamhället",
+  "hook": "Varför spottade man i händerna?",
+  "story": [
+   {
+    "title": "Bättre grepp",
+    "text": "Den som skulle hugga ved eller slå med lie spottade i händerna för att få bättre grepp om skaftet."
+   },
+   {
+    "title": "En gest",
+    "text": "Gesten blev en signal: nu börjar det tunga arbetet."
+   }
+  ],
+  "today": "Används som uppmuntran inför en svår uppgift.",
+  "examples": [
+   "Nu spottar vi i nävarna och gör klart.",
+   "Laget spottade i nävarna i andra halvlek."
+  ],
+  "quiz": {
+   "question": "Varför spottade man i händerna?",
+   "choices": [
+    "För bättre grepp",
+    "För tur",
+    "För att kyla dem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-vara-pa-tapeten",
+  "expression": "Vara på tapeten",
+  "meaning": "Vara aktuell, diskuteras just nu.",
+  "level": 2,
+  "theme": "court",
+  "era": "1700-talet",
+  "hook": "Vilken tapet menas?",
+  "story": [
+   {
+    "title": "Rådsbordets duk",
+    "text": "Från franskans être sur le tapis: att ligga på duken. Rådsbord var täckta med en duk, tapis, där ärendena lades fram."
+   },
+   {
+    "title": "Missförstånd",
+    "text": "På svenska blev duken en tapet, och många tror att det handlar om väggen."
+   }
+  ],
+  "today": "Om frågor som just nu diskuteras.",
+  "examples": [
+   "Skattefrågan är på tapeten igen.",
+   "Vad är på tapeten i dag?"
+  ],
+  "quiz": {
+   "question": "Från vilket språk kommer uttrycket?",
+   "choices": [
+    "Franska",
+    "Tyska",
+    "Latin"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-gora-en-hona-av-en-fjader",
+  "expression": "Göra en höna av en fjäder",
+  "meaning": "Överdriva något litet tills det blir en stor historia.",
+  "level": 1,
+  "theme": "farm",
+  "era": "1852",
+  "hook": "Hur blev en fjäder till fem hönor?",
+  "story": [
+   {
+    "title": "H.C. Andersen",
+    "text": "I sagan Det är alldeles säkert! tappar en höna en fjäder och skämtar om det."
+   },
+   {
+    "title": "Ryktet växer",
+    "text": "Berättelsen sprids från höna till höna och uggla till duva. Till slut har fem hönor plockat sig döda av kärlek till en tupp."
+   }
+  ],
+  "today": "Om skvaller och överdrifter.",
+  "examples": [
+   "Nu gör du en höna av en fjäder.",
+   "Tidningen gjorde en höna av en fjäder."
+  ],
+  "quiz": {
+   "question": "Vem skrev sagan?",
+   "choices": [
+    "H.C. Andersen",
+    "Selma Lagerlöf",
+    "Bröderna Grimm"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-gora-en-pudel",
+  "expression": "Göra en pudel",
+  "meaning": "Offentligt be om ursäkt och krypa till korset.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Sent 1900-tal",
+  "hook": "Varför just en pudel?",
+  "story": [
+   {
+    "title": "Hundens ställning",
+    "text": "En pudel som sitter och tigger ser undergiven ut. Den som gör en pudel visar sig ödmjuk inför allmänheten."
+   },
+   {
+    "title": "Modern politik",
+    "text": "Uttrycket blev vanligt i svensk politik och media mot slutet av 1900-talet. Exakt vem som myntade det är oklart."
+   }
+  ],
+  "today": "Om offentliga ursäkter, ofta efter skandaler.",
+  "examples": [
+   "Ministern tvingades göra en pudel.",
+   "Han gjorde en pudel i tv i går."
+  ],
+  "quiz": {
+   "question": "Vilket område blev uttrycket vanligt i?",
+   "choices": [
+    "Politik och media",
+    "Sjöfart",
+    "Kyrkan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-dra-sitt-stra-till-stacken",
+  "expression": "Dra sitt strå till stacken",
+  "meaning": "Bidra med sin del till ett gemensamt arbete.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Bondesamhället",
+  "hook": "Vilken stack bygger man?",
+  "story": [
+   {
+    "title": "Myrstacken",
+    "text": "Myrorna bär barr och strån, ett i taget, tills stacken blir stor."
+   },
+   {
+    "title": "Höstacken",
+    "text": "Uttrycket passar också höskörden, där alla bar sina strån till stacken."
+   }
+  ],
+  "today": "Används om lagarbete och ideellt arbete.",
+  "examples": [
+   "Alla drog sitt strå till stacken.",
+   "Jag vill också dra mitt strå till stacken."
+  ],
+  "quiz": {
+   "question": "Vilket djur är förebilden?",
+   "choices": [
+    "Myran",
+    "Bävern",
+    "Biet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-hoppa-i-galen-tunna",
+  "expression": "Hoppa i galen tunna",
+  "meaning": "Välja fel och hamna fel.",
+  "level": 2,
+  "theme": "trade",
+  "era": "1700-talet",
+  "hook": "Vad var det för tunna?",
+  "story": [
+   {
+    "title": "Oklart ursprung",
+    "text": "Ursprunget är omdiskuterat. En förklaring pekar på sillfiske och tunnor för olika sorter."
+   },
+   {
+    "title": "Ordet galen",
+    "text": "Galen betydde förr fel. Att hoppa i galen tunna var att hamna i fel kärl, fel sammanhang."
+   }
+  ],
+  "today": "Om felbeslut.",
+  "examples": [
+   "Där hoppade jag i galen tunna.",
+   "Partiet hoppade i galen tunna med det förslaget."
+  ],
+  "quiz": {
+   "question": "Vad betydde galen förr?",
+   "choices": [
+    "Fel",
+    "Arg",
+    "Glad"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-sla-bla-dunster-i-ogonen",
+  "expression": "Slå blå dunster i ögonen på någon",
+  "meaning": "Lura någon med prat och sken.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1600-talet",
+  "hook": "Vad var den blå dunsten?",
+  "story": [
+   {
+    "title": "Trollkarlens rök",
+    "text": "Gycklare och trollkarlar använde rök för att dölja sina trick."
+   },
+   {
+    "title": "Från tyskan",
+    "text": "Uttrycket kom från tyskans blauen Dunst vormachen, där blå rök var ett tecken på bedrägeri."
+   }
+  ],
+  "today": "Om bluff och propaganda.",
+  "examples": [
+   "Han slog blå dunster i ögonen på väljarna.",
+   "Låt dig inte bländas av blå dunster."
+  ],
+  "quiz": {
+   "question": "Vem använde blå rök?",
+   "choices": [
+    "Gycklare",
+    "Präster",
+    "Bönder"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ha-is-i-magen",
+  "expression": "Ha is i magen",
+  "meaning": "Vara lugn och kallsinnig under press.",
+  "level": 1,
+  "theme": "war",
+  "era": "1900-talet",
+  "hook": "Varför is?",
+  "story": [
+   {
+    "title": "Kylan som lugn",
+    "text": "Is står för kyla, motsatsen till hetsighet och panik."
+   },
+   {
+    "title": "Idrott och militär",
+    "text": "Uttrycket är vanligt i idrott, där en straffskytt behöver is i magen."
+   }
+  ],
+  "today": "Om att inte stressa upp sig.",
+  "examples": [
+   "Ha is i magen och vänta.",
+   "Målvakten hade is i magen."
+  ],
+  "quiz": {
+   "question": "Vad är motsatsen?",
+   "choices": [
+    "Panik",
+    "Hunger",
+    "Kärlek"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ga-pa-i-ullstrumporna",
+  "expression": "Gå på i ullstrumporna",
+  "meaning": "Agera klumpigt och utan hänsyn.",
+  "level": 2,
+  "theme": "farm",
+  "era": "1900-talet",
+  "hook": "Varför ullstrumpor?",
+  "story": [
+   {
+    "title": "Utan skor",
+    "text": "Den som går i ullstrumpor har inte tagit på sig skor: man har inte förberett sig."
+   },
+   {
+    "title": "Klumpig fart",
+    "text": "Bilden blev en bild för den som rusar fram utan finess."
+   }
+  ],
+  "today": "Om taktlöshet.",
+  "examples": [
+   "Han gick på i ullstrumporna på mötet.",
+   "Gå inte på i ullstrumporna nu."
+  ],
+  "quiz": {
+   "question": "Vad saknas i bilden?",
+   "choices": [
+    "Skor",
+    "Händer",
+    "Hatt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ha-tummen-mitt-i-handen",
+  "expression": "Ha tummen mitt i handen",
+  "meaning": "Vara klumpig med händerna.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Folkligt",
+  "hook": "Hur skulle det se ut?",
+  "story": [
+   {
+    "title": "En omöjlig hand",
+    "text": "Tummen gör att vi kan gripa. Satt den mitt i handen skulle man inte kunna hålla något."
+   },
+   {
+    "title": "Vardaglig överdrift",
+    "text": "Uttrycket är en lekfull överdrift om den som tappar och tabbar."
+   }
+  ],
+  "today": "Sägs ofta om sig själv.",
+  "examples": [
+   "Jag har tummen mitt i handen när det gäller att snickra.",
+   "Han har tummen mitt i handen."
+  ],
+  "quiz": {
+   "question": "Vad gör tummen möjlig?",
+   "choices": [
+    "Att gripa",
+    "Att springa",
+    "Att se"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-mitt-i-prick",
+  "expression": "Mitt i prick",
+  "meaning": "Precis rätt.",
+  "level": 1,
+  "theme": "war",
+  "era": "1800-talet",
+  "hook": "Vilken prick?",
+  "story": [
+   {
+    "title": "Måltavlan",
+    "text": "Mitten på en skottavla kallas prick. Den som träffar mitt i prick har träffat perfekt."
+   },
+   {
+    "title": "Från skytte till tal",
+    "text": "Uttrycket gick från skyttebanan till vardagsspråket."
+   }
+  ],
+  "today": "Om rätt svar och bra formuleringar.",
+  "examples": [
+   "Ditt svar var mitt i prick.",
+   "Beskrivningen träffade mitt i prick."
+  ],
+  "quiz": {
+   "question": "Var kommer pricken ifrån?",
+   "choices": [
+    "Skottavlan",
+    "Kortspel",
+    "Brevlådan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-bita-i-det-sura-applet",
+  "expression": "Bita i det sura äpplet",
+  "meaning": "Göra något obehagligt som inte går att undvika.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1500-talet",
+  "hook": "Varför ett surt äpple?",
+  "story": [
+   {
+    "title": "Tysk förebild",
+    "text": "Uttrycket finns på tyska, in den sauren Apfel beißen, och är belagt redan på 1500-talet."
+   },
+   {
+    "title": "Fattigt val",
+    "text": "Den som inte har annat får äta det sura äpplet ändå."
+   }
+  ],
+  "today": "Om tråkiga men nödvändiga beslut.",
+  "examples": [
+   "Vi får bita i det sura äpplet och betala.",
+   "Han bet i det sura äpplet och bad om ursäkt."
+  ],
+  "quiz": {
+   "question": "Vilket språk finns uttrycket också på?",
+   "choices": [
+    "Tyska",
+    "Spanska",
+    "Finska"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-halla-god-min-i-elakt-spel",
+  "expression": "Hålla god min i elakt spel",
+  "meaning": "Låtsas vara nöjd när det går dåligt.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1700-talet",
+  "hook": "Vilket spel?",
+  "story": [
+   {
+    "title": "Kortbordet",
+    "text": "Från franskans faire bonne mine à mauvais jeu: att visa ett nöjt ansikte trots dåliga kort."
+   },
+   {
+    "title": "Pokeransiktet",
+    "text": "Samma idé lever i pokerns krav på ett oläsligt ansikte."
+   }
+  ],
+  "today": "Om att bevara fattningen.",
+  "examples": [
+   "Hon höll god min i elakt spel.",
+   "Förloraren höll god min i elakt spel."
+  ],
+  "quiz": {
+   "question": "Varifrån kommer uttrycket?",
+   "choices": [
+    "Franskan",
+    "Latinet",
+    "Ryskan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-svara-i-kyrkan",
+  "expression": "Svära i kyrkan",
+  "meaning": "Säga något som bryter mot det alla tycker.",
+  "level": 1,
+  "theme": "church",
+  "era": "Folkligt",
+  "hook": "Varför är kyrkan värst?",
+  "story": [
+   {
+    "title": "Det heliga rummet",
+    "text": "Att svära var syndigt, och i kyrkan dubbelt så illa."
+   },
+   {
+    "title": "Politiskt tabu",
+    "text": "Uttrycket används om den som ifrågasätter en självklarhet i sin egen grupp."
+   }
+  ],
+  "today": "Om att bryta tabun.",
+  "examples": [
+   "Det är att svära i kyrkan, men jag gillar inte sommar.",
+   "Hon svor i kyrkan på partimötet."
+  ],
+  "quiz": {
+   "question": "Vad betyder uttrycket i dag?",
+   "choices": [
+    "Att bryta ett tabu",
+    "Att be högt",
+    "Att sjunga falskt"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-den-som-sitter-i-glashus",
+  "expression": "Den som sitter i glashus ska inte kasta sten",
+  "meaning": "Kritisera inte andra för det man själv gör.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Medeltiden",
+  "hook": "Hur gammalt är ordspråket?",
+  "story": [
+   {
+    "title": "Chaucer",
+    "text": "En tidig form finns hos Geoffrey Chaucer på 1300-talet: den som har ett huvud av glas ska akta sig för stenar."
+   },
+   {
+    "title": "Glasets sårbarhet",
+    "text": "Glas var dyrt och skört. Den som bodde bakom glas var lätt att såra."
+   }
+  ],
+  "today": "Om dubbelmoral.",
+  "examples": [
+   "Han borde veta att den som sitter i glashus inte ska kasta sten.",
+   "Sitter du i glashus, kasta inte sten."
+  ],
+  "quiz": {
+   "question": "Hos vilken författare finns en tidig form?",
+   "choices": [
+    "Chaucer",
+    "Homeros",
+    "Shakespeare"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-lagga-korten-pa-bordet",
+  "expression": "Lägga korten på bordet",
+  "meaning": "Visa öppet vad man har och vill.",
+  "level": 1,
+  "theme": "trade",
+  "era": "1800-talet",
+  "hook": "Vilket spel?",
+  "story": [
+   {
+    "title": "Kortspelet",
+    "text": "I kortspel lägger man till sist upp korten för att visa handen."
+   },
+   {
+    "title": "Förhandlingar",
+    "text": "Uttrycket används om förhandlingar där man slutar spela och visar sina avsikter."
+   }
+  ],
+  "today": "Om ärlighet i förhandlingar.",
+  "examples": [
+   "Nu är det dags att lägga korten på bordet.",
+   "Hon lade korten på bordet."
+  ],
+  "quiz": {
+   "question": "Vilket spel kommer bilden från?",
+   "choices": [
+    "Kortspel",
+    "Schack",
+    "Fotboll"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-sitta-pa-tva-stolar",
+  "expression": "Sitta på två stolar",
+  "meaning": "Försöka hålla sig väl med två sidor samtidigt.",
+  "level": 2,
+  "theme": "court",
+  "era": "1700-talet",
+  "hook": "Kan man sitta på två stolar?",
+  "story": [
+   {
+    "title": "Omöjlig balans",
+    "text": "Den som sitter mellan två stolar faller lätt till golvet, säger ett äldre ordspråk."
+   },
+   {
+    "title": "Politiskt",
+    "text": "Används om den som inte vill ta ställning."
+   }
+  ],
+  "today": "Om ovilja att välja sida.",
+  "examples": [
+   "Han försöker sitta på två stolar.",
+   "Partiet satt på två stolar i frågan."
+  ],
+  "quiz": {
+   "question": "Vad händer den som sitter mellan stolarna?",
+   "choices": [
+    "Faller",
+    "Somnar",
+    "Vinner"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-inte-mycket-att-hanga-i-julgranen",
+  "expression": "Inte mycket att hänga i julgranen",
+  "meaning": "Inte särskilt imponerande.",
+  "level": 1,
+  "theme": "church",
+  "era": "1800-talet",
+  "hook": "Vad hänger man i granen?",
+  "story": [
+   {
+    "title": "Julgranen kommer",
+    "text": "Julgranen blev vanlig i svenska hem under 1800-talet, med pynt och ljus."
+   },
+   {
+    "title": "Pyntet",
+    "text": "Det som var fint nog hängdes i granen. Det som inte dög var inget att hänga i julgranen."
+   }
+  ],
+  "today": "Om resultat som inte imponerar.",
+  "examples": [
+   "Resultatet var inte mycket att hänga i julgranen.",
+   "Hans insats var inget att hänga i julgranen."
+  ],
+  "quiz": {
+   "question": "När blev julgranen vanlig i Sverige?",
+   "choices": [
+    "1800-talet",
+    "1500-talet",
+    "1950-talet"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ge-nagon-en-kanga",
+  "expression": "Ge någon en känga",
+  "meaning": "Kritisera någon i förbigående.",
+  "level": 1,
+  "theme": "war",
+  "era": "1900-talet",
+  "hook": "Vad är en känga?",
+  "story": [
+   {
+    "title": "Kängan",
+    "text": "En känga är en kraftig sko eller stövel."
+   },
+   {
+    "title": "En spark",
+    "text": "Att ge någon en känga är en liten spark, alltså en snabb, spydig kritik."
+   }
+  ],
+  "today": "Om spydiga kommentarer.",
+  "examples": [
+   "Talaren gav regeringen en känga.",
+   "Hon passade på att ge konkurrenten en känga."
+  ],
+  "quiz": {
+   "question": "Vad är en känga?",
+   "choices": [
+    "En kraftig sko",
+    "En hatt",
+    "En kniv"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-ta-skeden-i-vacker-hand",
+  "expression": "Ta skeden i vacker hand",
+  "meaning": "Acceptera något man inte gillar.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1800-talet",
+  "hook": "Vad har skeden med saken att göra?",
+  "story": [
+   {
+    "title": "Vid bordet",
+    "text": "Barn som inte ville äta fick rådet att ta skeden i vacker hand: den högra, och äta upp."
+   },
+   {
+    "title": "Fogligt",
+    "text": "Uttrycket betyder att man gör det som krävs utan att protestera."
+   }
+  ],
+  "today": "Om att foga sig.",
+  "examples": [
+   "Han tog skeden i vacker hand och flyttade.",
+   "Vi får ta skeden i vacker hand."
+  ],
+  "quiz": {
+   "question": "Vilken hand var den vackra?",
+   "choices": [
+    "Den högra",
+    "Den vänstra",
+    "Båda"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-rora-om-i-grytan",
+  "expression": "Röra om i grytan",
+  "meaning": "Skapa uppståndelse och förändring.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "1900-talet",
+  "hook": "Varför röra?",
+  "story": [
+   {
+    "title": "Köket",
+    "text": "Den som rör om i grytan får det som ligger på botten att komma upp."
+   },
+   {
+    "title": "Debatten",
+    "text": "Uttrycket används om den som väcker liv i en stillastående fråga."
+   }
+  ],
+  "today": "Om provokationer och nytänkande.",
+  "examples": [
+   "Den nya chefen rör om i grytan.",
+   "Boken rörde om i grytan."
+  ],
+  "quiz": {
+   "question": "Vad kommer upp när man rör?",
+   "choices": [
+    "Det på botten",
+    "Locket",
+    "Elden"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-sisyfosarbete",
+  "expression": "Ett sisyfosarbete",
+  "meaning": "Ett arbete som aldrig tar slut.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antiken",
+  "hook": "Vem var Sisyfos?",
+  "story": [
+   {
+    "title": "Straffet",
+    "text": "I grekisk mytologi dömdes kungen Sisyfos att rulla en sten uppför ett berg. Varje gång rullade den ner igen."
+   },
+   {
+    "title": "Camus",
+    "text": "Albert Camus skrev 1942 att man måste föreställa sig Sisyfos lycklig."
+   }
+  ],
+  "today": "Om meningslöst upprepat arbete.",
+  "examples": [
+   "Att städa med barn hemma är ett sisyfosarbete.",
+   "Byråkratin blev ett sisyfosarbete."
+  ],
+  "quiz": {
+   "question": "Vad rullade Sisyfos?",
+   "choices": [
+    "En sten",
+    "En tunna",
+    "Ett hjul"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-pyrrhusseger",
+  "expression": "En pyrrhusseger",
+  "meaning": "En seger som kostar för mycket.",
+  "level": 2,
+  "theme": "war",
+  "era": "Antiken",
+  "hook": "Vem var Pyrrhus?",
+  "story": [
+   {
+    "title": "Kungen av Epirus",
+    "text": "Pyrrhus besegrade romarna vid Asculum 279 f.Kr. men förlorade så många soldater att han inte kunde fortsätta."
+   },
+   {
+    "title": "Plutarchos",
+    "text": "Enligt Plutarchos sa han att en sådan seger till skulle förstöra honom."
+   }
+  ],
+  "today": "Om framgångar som blir förluster.",
+  "examples": [
+   "Rättegången blev en pyrrhusseger.",
+   "Det var en pyrrhusseger för bolaget."
+  ],
+  "quiz": {
+   "question": "Vem besegrade Pyrrhus?",
+   "choices": [
+    "Romarna",
+    "Perserna",
+    "Kelterna"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-krokodiltarar",
+  "expression": "Krokodiltårar",
+  "meaning": "Falska tårar och låtsad sorg.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Medeltiden",
+  "hook": "Gråter krokodiler?",
+  "story": [
+   {
+    "title": "Medeltida tro",
+    "text": "I medeltida reseskildringar, som Mandevilles resor, sades krokodilen gråta medan den åt sitt byte."
+   },
+   {
+    "title": "Biologin",
+    "text": "Krokodiler kan faktiskt fälla tårar när de äter, men det beror på kroppen, inte på sorg."
+   }
+  ],
+  "today": "Om hyckleri.",
+  "examples": [
+   "Han grät krokodiltårar över konkursen.",
+   "Det där är bara krokodiltårar."
+  ],
+  "quiz": {
+   "question": "Var spreds tron?",
+   "choices": [
+    "I reseskildringar",
+    "I Bibeln",
+    "I Eddan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "sv-damoklessvard",
+  "expression": "Ett damoklessvärd",
+  "meaning": "Ett hot som ständigt hänger över någon.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antiken",
+  "hook": "Vad hände Damokles?",
+  "story": [
+   {
+    "title": "Tyrannens fest",
+    "text": "Damokles avundades tyrannen Dionysios i Syrakusa. Han fick sitta på tronen, med ett svärd hängande i ett tagelhår över huvudet."
+   },
+   {
+    "title": "Cicero",
+    "text": "Historien återberättas av Cicero för att visa att makt följs av fara."
+   }
+  ],
+  "today": "Om hotande risker.",
+  "examples": [
+   "Uppsägningarna hänger som ett damoklessvärd över fabriken.",
+   "Skulden är ett damoklessvärd."
+  ],
+  "quiz": {
+   "question": "Vad höll svärdet uppe?",
+   "choices": [
+    "Ett tagelhår",
+    "En kedja",
+    "Ett rep"
+   ],
+   "answer": 0
+  }
  }
 ]
