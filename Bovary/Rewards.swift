@@ -15,15 +15,24 @@ final class Rewards: ObservableObject {
 
     static let medals: [Medal] = [
         Medal(id: "first_word", title: "First bloom", detail: "Read your first word", symbol: "leaf.fill", color: Color(hex: 0x2BB3A3)),
+        Medal(id: "words_10", title: "First shelf", detail: "Ten words read", symbol: "book.closed.fill", color: Color(hex: 0xC27C4A)),
+        Medal(id: "words_100", title: "Library", detail: "A hundred words read", symbol: "books.vertical.fill", color: Color(hex: 0x4FA3D9)),
+        Medal(id: "streak_3", title: "Spark", detail: "Three days in a row", symbol: "flame.fill", color: Color(hex: 0xC27C4A)),
         Medal(id: "streak_7", title: "Steady flame", detail: "Seven days in a row", symbol: "flame.fill", color: Color(hex: 0xF04E37)),
         Medal(id: "streak_30", title: "Bright sun", detail: "Thirty days in a row", symbol: "sun.max.fill", color: Color(hex: 0xF5A623)),
-        Medal(id: "words_100", title: "Library", detail: "A hundred words read", symbol: "books.vertical.fill", color: Color(hex: 0x4FA3D9)),
-        Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", symbol: "arrow.up.forward", color: Color.brandBlue),
+        Medal(id: "streak_100", title: "Eternal flame", detail: "A hundred days in a row", symbol: "flame.fill", color: Color(hex: 0xF5A623)),
+        Medal(id: "streak_365", title: "A year of words", detail: "A whole year, every day", symbol: "flame.fill", color: Color(hex: 0x3FA672)),
+        Medal(id: "expression", title: "Turn of phrase", detail: "Read the story of an expression", symbol: "text.bubble.fill", color: Color.brandBlue),
+        Medal(id: "favorite", title: "Love at first sight", detail: "Keep your first favorite word", symbol: "heart.fill", color: Color(hex: 0xE58BA0)),
+        Medal(id: "collector", title: "Collector", detail: "Keep twenty favorite words", symbol: "bookmark.fill", color: Color(hex: 0xF5A623)),
+        Medal(id: "share", title: "Ambassador", detail: "Share a word or a story", symbol: "envelope.fill", color: Color(hex: 0xC27C4A)),
+        Medal(id: "early", title: "Early bird", detail: "Read a word before seven in the morning", symbol: "sunrise.fill", color: Color(hex: 0xC27C4A)),
         Medal(id: "night", title: "Night owl", detail: "Read a word after ten at night", symbol: "moon.stars.fill", color: Color(hex: 0x7B3F98)),
+        Medal(id: "promotion", title: "Rising", detail: "Climb a league tier", symbol: "arrow.up.forward", color: Color.brandBlue),
         Medal(id: "goal_7", title: "On target", detail: "Reach your daily goal on seven days", symbol: "target", color: Color.brandBlue),
+        Medal(id: "daily_7", title: "Challenger", detail: "Take the challenge of the day seven times", symbol: "bolt.fill", color: Color(hex: 0xFF6800)),
         Medal(id: "level_10", title: "Climber", detail: "Pass level 10", symbol: "figure.climbing", color: Color(hex: 0x2BB3A3)),
         Medal(id: "level_30", title: "Summit", detail: "Pass level 30", symbol: "mountain.2.fill", color: Color(hex: 0x22408A)),
-        Medal(id: "daily_7", title: "Challenger", detail: "Take the challenge of the day seven times", symbol: "bolt.fill", color: Color(hex: 0xFF6800)),
         Medal(id: "anchored_50", title: "Memory", detail: "Anchor fifty words through review", symbol: "brain.head.profile", color: Color(hex: 0x7B3F98)),
         Medal(id: "rank_scholar", title: "Scholar", detail: "Earn 3,500 XP", symbol: "graduationcap.fill", color: Color(hex: 0xFFB000))
     ]
@@ -35,6 +44,13 @@ final class Rewards: ObservableObject {
 
     private let key = "medalsEarned"
     private let primedKey = "medalsPrimed"
+    private let sharedKey = "medalShared"
+
+    /// Something was shared: a word, a lesson, a story.
+    func noteShare() {
+        UserDefaults.standard.set(true, forKey: sharedKey)
+        check()
+    }
 
     private init() {
         earned = Set(UserDefaults.standard.stringArray(forKey: key) ?? [])
@@ -44,6 +60,16 @@ final class Rewards: ObservableObject {
         let store = UserStore.shared
         switch id {
         case "first_word": return !store.state.history.isEmpty
+        case "words_10": return store.state.history.count >= 10
+        case "streak_3": return store.streak >= 3
+        case "streak_100": return store.streak >= 100
+        case "streak_365": return store.streak >= 365
+        case "favorite": return !store.state.favorites.isEmpty
+        case "collector": return store.state.favorites.count >= 20
+        case "share": return UserDefaults.standard.bool(forKey: sharedKey)
+        case "early":
+            let hour = Calendar.current.component(.hour, from: Date())
+            return hour >= 4 && hour < 7 && !store.state.history.isEmpty
         case "streak_7": return store.streak >= 7
         case "streak_30": return store.streak >= 30
         case "words_100": return store.state.history.count >= 100

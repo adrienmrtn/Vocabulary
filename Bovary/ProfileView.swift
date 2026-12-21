@@ -130,30 +130,6 @@ struct ProfileView: View {
                     }
                     .buttonStyle(PressStyle())
                     .rise(0.18)
-
-
-                    // Easy to find, as App Review asks: the way to delete the account.
-                    NavigationLink {
-                        DeleteAccountScreen()
-                    } label: {
-                        HStack(spacing: 12) {
-                            Image(systemName: "person.crop.circle.badge.xmark")
-                                .font(.system(size: 18))
-                            Text(tr("Delete account"))
-                                .font(.figtree(16, .semibold))
-                            Spacer()
-                            Image(systemName: "chevron.forward")
-                                .font(.system(size: 13, weight: .semibold))
-                                .foregroundStyle(Color.muted)
-                        }
-                        .foregroundStyle(Color(hex: 0xC0392B))
-                        .padding(.horizontal, 16)
-                        .frame(height: 56)
-                        .card()
-                        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-                    }
-                    .buttonStyle(PressStyle())
-                    .rise(0.22)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
@@ -382,9 +358,9 @@ struct ProfileHeaderCard: View {
             }
 
             HStack(spacing: 8) {
-                chip("obj_flame", "\(store.streak)", "Your streak")
+                chip("bonus_flame", "\(store.streak)", "Your streak")
                 chip("obj_openbook", "\(store.state.history.count)", "Read")
-                chip("obj_trophy", "\(Rewards.shared.earned.count)", "Medals")
+                chip("reward_gold", "\(Rewards.shared.earned.count)", "Medals")
             }
         }
         .padding(18)

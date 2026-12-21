@@ -314,6 +314,8 @@ struct ChoicePill<Trailing: View>: View {
     var hint: String? = nil
     /// An emoji drawn before the text, such as a flag.
     var emoji: String? = nil
+    /// A picture drawn before the text, in place of the emoji when it exists.
+    var image: String? = nil
     var fill: Color = .mist
     var stroke: Color = .clear
     var strokeWidth: CGFloat = 2
@@ -324,7 +326,12 @@ struct ChoicePill<Trailing: View>: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            if let emoji {
+            if let image, UIImage(named: image) != nil {
+                Image(image)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 30, height: 30)
+            } else if let emoji {
                 Text(emoji).font(.system(size: 24))
             }
             // A button centres the lines of its label unless told otherwise.

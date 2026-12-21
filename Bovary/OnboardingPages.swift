@@ -2217,7 +2217,7 @@ struct LanguagePage: View {
             Haptics.select()
             store.choose(language)
         } label: {
-            ChoicePill(text: language.name, emoji: language.flag, fill: on ? Color.blueTint : Color.mist,
+            ChoicePill(text: language.name, emoji: language.flag, image: language.flagImage, fill: on ? Color.blueTint : Color.mist,
                        stroke: on ? Color.brandBlue : Color.clear, strokeWidth: on ? 2 : 1.5) {
                 ChoiceMark(on: on)
             }

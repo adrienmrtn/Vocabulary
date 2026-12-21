@@ -555,7 +555,7 @@ struct GameView: View {
                         }
                         if lifeWon {
                             HStack(spacing: 6) {
-                                Image(systemName: "heart.fill").foregroundStyle(Color.coral)
+                                Image("bonus_heart").resizable().scaledToFit().frame(width: 18, height: 18)
                                 Text(tr("+1 life for this review"))
                             }
                             .font(.figtree(15, .bold))

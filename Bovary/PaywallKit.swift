@@ -190,6 +190,9 @@ struct WelcomeDiscount<Last: View>: View {
     let monthly: String?
     let percent: Int
     var periodName: String = tr("year")
+    /// Free days that come with the lower price: the ticket becomes a coupon
+    /// ("7 days free + -25 %"). Nil keeps the plain lower price.
+    var trialDays: Int? = nil
     var busy: Bool = false
     /// The way out can stay hidden for a few seconds.
     var canClose: Bool = true
@@ -239,7 +242,7 @@ struct WelcomeDiscount<Last: View>: View {
             .scrollIndicators(.hidden)
             .frame(maxHeight: .infinity)
 
-            ChunkyButton(title: tr("Use my gift"), fill: .deepTeal, shadow: Color(hex: 0x0A3436),
+            ChunkyButton(title: trialDays.map { tr("Start my %@ free days", "\($0)") } ?? tr("Use my gift"), fill: .deepTeal, shadow: Color(hex: 0x0A3436),
                          enabled: !busy, action: onAccept)
             OfferFooter(restore: restore, last: last)
         }
@@ -256,7 +259,7 @@ struct WelcomeDiscount<Last: View>: View {
     private var ticket: some View {
         VStack(spacing: 0) {
             VStack(spacing: 4) {
-                Text(tr("Your welcome gift"))
+                Text(trialDays == nil ? tr("Your welcome gift") : tr("Coupon unlocked!"))
                     .font(.hand(24))
                     .foregroundStyle(Color(hex: 0x187C72))
                 Text(headline)
@@ -264,6 +267,9 @@ struct WelcomeDiscount<Last: View>: View {
                     .foregroundStyle(Color.deepTeal)
                     .lineLimit(1)
                     .minimumScaleFactor(0.5)
+                if let trialDays {
+                    TrialBadge(days: trialDays)
+                }
                 Text(plan)
                     .font(.figtree(16, .semibold))
             }
@@ -274,6 +280,10 @@ struct WelcomeDiscount<Last: View>: View {
             TicketPerforation()
 
             VStack(spacing: 6) {
+                if let trialDays {
+                    Text(tr("%@ days free, then %@/%@", "\(trialDays)", price, periodName))
+                        .font(.figtree(15, .semibold))
+                }
                 if percent > 0 { priceLine }
                 if let monthly {
                     Text(tr("That's %@ per month", monthly))
@@ -296,6 +306,21 @@ struct WelcomeDiscount<Last: View>: View {
                 .fill(Color.white)
                 .shadow(color: Color.deepTeal.opacity(0.12), radius: 12, y: 10)
         )
+    }
+}
+
+/// "+ 7 days free" on the coupon, a mint capsule under the reduction.
+private struct TrialBadge: View {
+    let days: Int
+
+    var body: some View {
+        Label(tr("+ %@ days free", "\(days)"), systemImage: "gift.fill")
+            .font(.figtree(16, .bold))
+            .foregroundStyle(.white)
+            .padding(.horizontal, 14)
+            .frame(height: 34)
+            .background(Capsule().fill(Color.deepTeal))
+            .padding(.vertical, 4)
     }
 }
 

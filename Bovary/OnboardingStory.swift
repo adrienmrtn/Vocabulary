@@ -1265,6 +1265,149 @@ struct WordTestResultPage: View {
     }
 }
 
+// MARK: - Where the member stands
+
+extension WordTest {
+    /// "Top X %" among Bovary's readers, from the test's score. Kept near the
+    /// middle on purpose (38 to 62): a believable place, with room to climb.
+    /// The same score always gives the same place.
+    static var topPercent: Int {
+        let total = max(cards.count, 1)
+        let score = cards.filter { known.contains($0.id) }.count
+        let raw = 62 - Int((Double(score) / Double(total) * 24).rounded())
+        return min(max(raw, 38), 62)
+    }
+}
+
+/// Social proof after the test: "You're in the top 46% of Bovary readers",
+/// on a bell curve of readers with the member's place marked on it.
+struct WordTestRankingPage: View {
+    let next: () -> Void
+
+    @State private var shown = false
+    private let top = WordTest.topPercent
+
+    var body: some View {
+        OnboardingPage(title: tr("You're in the top %@%% of Bovary readers", "\(top)"), spoken: true,
+                       cta: "Continue", next: next) {
+            VStack(spacing: 18) {
+                ReaderCurve(top: top, shown: shown)
+                    .frame(height: 190)
+                    .padding(.horizontal, 4)
+                Text(tr("Every word you learn moves you further to the right."))
+                    .font(.figtree(17))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .opacity(shown ? 1 : 0)
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .onAppear {
+            Analytics.track("onboarding_ranking", ["top": top])
+            withAnimation(.spring(response: 0.9, dampingFraction: 0.8).delay(0.3)) { shown = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) { Haptics.success() }
+        }
+    }
+}
+
+/// The readers of Bovary as a bell curve: the share ahead of the member in
+/// blue, a pin with "You" where they stand. Drawn left to right whatever the
+/// language: more words is always to the right.
+struct ReaderCurve: View {
+    let top: Int
+    let shown: Bool
+
+    /// Where the member stands, from 0 (left) to 1 (right).
+    private var place: CGFloat { 1 - CGFloat(top) / 100 }
+
+    var body: some View {
+        GeometryReader { proxy in
+            let size = proxy.size
+            let chart = CGSize(width: size.width, height: size.height - 28)
+            ZStack(alignment: .topLeading) {
+                BellShape(from: 0, to: 1)
+                    .fill(Color.mist)
+                BellShape(from: place, to: 1)
+                    .fill(Color.brandBlue.opacity(0.85))
+                    .mask(alignment: .leading) {
+                        Rectangle().frame(width: shown ? chart.width : chart.width * place)
+                    }
+                BellShape(from: 0, to: 1, closed: false)
+                    .stroke(Color.brandBlue, lineWidth: 2.5)
+                pin(in: chart)
+            }
+            .frame(width: chart.width, height: chart.height)
+            HStack {
+                Text(tr("Fewer words"))
+                Spacer()
+                Text(tr("More words"))
+            }
+            .font(.figtree(13, .semibold))
+            .foregroundStyle(Color.muted)
+            .frame(width: size.width)
+            .offset(y: chart.height + 8)
+        }
+        .environment(\.layoutDirection, .leftToRight)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(tr("You're in the top %@%% of Bovary readers", "\(top)")))
+    }
+
+    private func pin(in chart: CGSize) -> some View {
+        let x = chart.width * place
+        let y = chart.height * (1 - BellShape.height(at: place) * 0.92)
+        return VStack(spacing: 4) {
+            Text(tr("You"))
+                .font(.figtree(14, .bold))
+                .foregroundStyle(.white)
+                .padding(.horizontal, 10)
+                .frame(height: 26)
+                .background(Capsule().fill(Color.ink))
+            Circle()
+                .fill(Color.white)
+                .frame(width: 16, height: 16)
+                .overlay(Circle().strokeBorder(Color.ink, lineWidth: 4))
+        }
+        .scaleEffect(shown ? 1 : 0.3)
+        .opacity(shown ? 1 : 0)
+        .position(x: x, y: y - 22)
+    }
+}
+
+/// A bell curve over the rectangle, filled between two places (0 to 1).
+struct BellShape: Shape {
+    var from: CGFloat
+    var to: CGFloat
+    var closed = true
+
+    /// The curve's height at a place, from 0 to 1.
+    static func height(at x: CGFloat) -> CGFloat {
+        let d = (x - 0.5) / 0.18
+        return CGFloat(exp(Double(-d * d / 2)))
+    }
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let steps = 80
+        let start = Int((from * CGFloat(steps)).rounded(.down))
+        let end = Int((to * CGFloat(steps)).rounded(.up))
+        func point(_ i: Int) -> CGPoint {
+            let x = CGFloat(i) / CGFloat(steps)
+            return CGPoint(x: rect.minX + x * rect.width,
+                           y: rect.maxY - Self.height(at: x) * rect.height * 0.92)
+        }
+        if closed {
+            path.move(to: CGPoint(x: rect.minX + CGFloat(start) / CGFloat(steps) * rect.width, y: rect.maxY))
+            for i in start...end { path.addLine(to: point(i)) }
+            path.addLine(to: CGPoint(x: rect.minX + CGFloat(end) / CGFloat(steps) * rect.width, y: rect.maxY))
+            path.closeSubpath()
+        } else {
+            path.move(to: point(start))
+            for i in (start + 1)...end { path.addLine(to: point(i)) }
+        }
+        return path
+    }
+}
+
 // MARK: - A lesson to try
 
 /// Bovary introduces the lesson to try, on a word the member did not know.

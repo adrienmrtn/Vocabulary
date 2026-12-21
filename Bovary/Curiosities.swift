@@ -228,6 +228,7 @@ struct CuriosityPage: View {
             }
             .simultaneousGesture(TapGesture().onEnded {
                 Analytics.track("curiosity_shared", ["id": item.id])
+                Rewards.shared.noteShare()
             })
             .accessibilityLabel(tr("Share"))
             Button {

@@ -1198,6 +1198,7 @@ private struct LessonBravo: View {
                     .buttonStyle(PressStyle())
                     .simultaneousGesture(TapGesture().onEnded {
                         Analytics.track("lesson_shared", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": "bravo"])
+                        Rewards.shared.noteShare()
                     })
                     PrimaryButton(title: "Continue") { done() }
                 }

@@ -152,13 +152,20 @@ struct OfferView: View {
         return inDiscount == true && plan?.storeProduct.productIdentifier != id ? "discount" : "main"
     }
 
+    /// The free days the lower price comes with (A/B test of the coupon), if any.
+    private var discountTrialDays: Int? {
+        guard subscriptions.trialEligible else { return nil }
+        return (subscriptions.discount?.annual ?? subscriptions.discount?.availablePackages.first)?.trialDays
+    }
+
     /// What a plan costs and offers, as sent with each purchase event.
     private func details(_ package: Package?, paywall: String) -> [String: Any?] {
         var details: [String: Any?] = [
             "source": source,
             "paywall": paywall,
             "trial_eligible": subscriptions.trialEligible,
-            "discount_seconds_left": Int(DiscountWindow.remaining())
+            "discount_seconds_left": Int(DiscountWindow.remaining()),
+            "discount_trial_days": discountTrialDays
         ]
         if let package {
             details["product"] = package.storeProduct.productIdentifier
@@ -281,7 +288,9 @@ private struct DiscountView: View {
     var body: some View {
         WelcomeDiscount(price: package?.price ?? "", regular: regular?.price,
                         monthly: package?.monthlyEquivalent, percent: percent,
-                        periodName: package?.periodName ?? tr("year"), canClose: canDecline,
+                        periodName: package?.periodName ?? tr("year"),
+                        trialDays: Subscriptions.shared.trialEligible ? package?.trialDays : nil,
+                        canClose: canDecline,
                         onAccept: { if let package { buy(package) } },
                         onClose: decline, restore: restore) {
             Button(tr("Other"), action: other)

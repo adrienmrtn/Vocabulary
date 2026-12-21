@@ -30,6 +30,8 @@ enum OnboardingStep {
     /// The word test played with cards, its result, then a lesson to try on a word not known.
     case wordTest
     case testResult
+    /// Where the score puts the member among Bovary's readers.
+    case ranking
     case lessonIntro
     case lessonDemo
     /// Made by language lovers, for language lovers, with the rating prompt.
@@ -127,6 +129,7 @@ enum OnboardingStep {
         case .books: return "books"
         case .wordTest: return "word_test"
         case .testResult: return "test_result"
+        case .ranking: return "test_ranking"
         case .lessonIntro: return "lesson_intro"
         case .lessonDemo: return "lesson_demo"
         case .madeBy: return "made_by"
@@ -206,6 +209,7 @@ enum OnboardingStep {
               cta: "Start the test", pose: "peek"),
         .wordTest,
         .testResult,
+        .ranking,
         .lessonIntro,
         .lessonDemo,
         .talk(key: "program",
@@ -586,6 +590,8 @@ struct OnboardingView: View {
             WordTestPage(next: next)
         case .testResult:
             WordTestResultPage(next: next)
+        case .ranking:
+            WordTestRankingPage(next: next)
         case .lessonIntro:
             LessonIntroPage(next: next)
         case .lessonDemo:

@@ -19,12 +19,12 @@ struct StatisticsSection: View {
         // A word read takes about a minute, a lesson about three.
         let minutes = words + lessons * 3
         return [
-            Figure(value: Self.short(progression.totalPoints), label: "XP earned", art: "obj_trophy"),
+            Figure(value: Self.short(progression.totalPoints), label: "XP earned", art: "bonus_boost"),
             Figure(value: "\(words)", label: "Words learned", art: "obj_openbook"),
             Figure(value: "\(lessons)", label: "Lessons read", art: "obj_book"),
             Figure(value: "\(ReviewStore.shared.anchored)", label: "Words anchored", art: "obj_idea"),
             Figure(value: Self.duration(minutes), label: "Time learning", art: "obj_lorgnette"),
-            Figure(value: "\(progression.goalDays.count)", label: "Goals reached", art: "obj_flame")
+            Figure(value: "\(progression.goalDays.count)", label: "Goals reached", art: "bonus_trophy")
         ]
     }
 
@@ -51,10 +51,10 @@ struct StatisticsSection: View {
     private var streakCard: some View {
         VStack(alignment: .leading, spacing: 16) {
             HStack(spacing: 14) {
-                Image("obj_flame")
+                Image("bonus_flame")
                     .resizable()
                     .scaledToFit()
-                    .frame(width: 64, height: 64)
+                    .frame(width: 56, height: 56)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 0) {
                     Text(tr("Your streak").uppercased(with: Translations.locale))
@@ -72,11 +72,10 @@ struct StatisticsSection: View {
                 }
                 Spacer(minLength: 0)
                 VStack(spacing: 4) {
-                    Image(systemName: "snowflake")
-                        .font(.system(size: 18, weight: .bold))
-                        .foregroundStyle(Color.sky)
+                    Image("bonus_freeze")
+                        .resizable()
+                        .scaledToFit()
                         .frame(width: 40, height: 40)
-                        .background(Circle().fill(Color.sky.opacity(0.14)))
                     Text(tr("%@ freezes", "\(StreakFreeze.available)"))
                         .font(.figtree(12, .semibold))
                         .foregroundStyle(Color.muted)

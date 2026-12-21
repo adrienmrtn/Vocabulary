@@ -221,9 +221,10 @@ struct LivesPill: View {
 
     var body: some View {
         HStack(spacing: 5) {
-            Image(systemName: "heart.fill")
-                .font(.system(size: 15, weight: .bold))
-                .foregroundStyle(Color.coral)
+            Image("bonus_heart")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 18, height: 18)
                 .scaleEffect(bump ? 1.45 : 1)
             Text(lives.unlimited ? "∞" : "\(lives.count)")
                 .font(.figtree(16, .bold))

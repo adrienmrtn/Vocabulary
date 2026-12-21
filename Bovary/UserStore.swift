@@ -198,6 +198,7 @@ final class UserStore: ObservableObject {
             Analytics.track("favorite_added", ["lemma": lemma, "count": state.favorites.count])
         }
         commit()
+        Rewards.shared.check()
     }
 
     // MARK: Collections

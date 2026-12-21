@@ -113,15 +113,14 @@ final class Progression: ObservableObject {
         let art: String
     }
 
-    /// What the points mean: a title that grows with what was read and played.
+    /// What the points mean: a title that grows with what was read and
+    /// played, each with its shield, from I to V.
     static let ranks: [Rank] = [
-        Rank(name: "Curious", floor: 0, art: "obj_magnifier"),
-        Rank(name: "Reader", floor: 200, art: "obj_book"),
-        Rank(name: "Word lover", floor: 600, art: "obj_rose"),
-        Rank(name: "Wordsmith", floor: 1500, art: "obj_quill"),
-        Rank(name: "Scholar", floor: 3500, art: "obj_books"),
-        Rank(name: "Lettered", floor: 7000, art: "obj_lorgnette"),
-        Rank(name: "Academician", floor: 15000, art: "obj_trophy")
+        Rank(name: "Novice", floor: 0, art: "rank_1"),
+        Rank(name: "Reader", floor: 200, art: "rank_2"),
+        Rank(name: "Lettered", floor: 1500, art: "rank_3"),
+        Rank(name: "Scholar", floor: 3500, art: "rank_4"),
+        Rank(name: "Academician", floor: 10000, art: "rank_5")
     ]
 
     var rank: Rank {
@@ -400,8 +399,8 @@ struct TodayCard: View {
             }
 
             HStack(spacing: 10) {
-                pill(image: "obj_flame", value: "\(store.streak)", label: tr("Day streak"), tint: Color.coral)
-                pill(symbol: "snowflake", value: "\(StreakFreeze.available)", label: tr("Freezes"), tint: Color.sky)
+                pill(image: "bonus_flame", value: "\(store.streak)", label: tr("Day streak"), tint: Color.coral)
+                pill(image: "bonus_freeze", value: "\(StreakFreeze.available)", label: tr("Freezes"), tint: Color.sky)
                 pill(image: Progression.shared.rank.art, value: tr(progression.rank.name), label: tr("Rank"),
                      tint: Color.brandBlue)
             }

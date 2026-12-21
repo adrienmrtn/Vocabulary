@@ -771,6 +771,7 @@ struct WordsView: View {
                 }
                 .simultaneousGesture(TapGesture().onEnded {
                     Analytics.track("word_shared", ["lemma": word.text, "source": "feed"])
+                    Rewards.shared.noteShare()
                 })
                 .accessibilityLabel(tr("Share"))
                 Spacer()

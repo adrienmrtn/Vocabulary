@@ -39,7 +39,7 @@ struct PlanQuote {
     }
 
     static let previewMain = PlanQuote(price: "19,99 €", monthly: "1,67 €", amount: 19.99, trialDays: 3)
-    static let previewDiscount = PlanQuote(price: "14,99 €", monthly: "1,25 €", amount: 14.99, trialDays: 3)
+    static let previewDiscount = PlanQuote(price: "14,99 €", monthly: "1,25 €", amount: 14.99, trialDays: nil)
 
     /// How much cheaper this plan is than `other`, in percent; 0 when it is not.
     func discount(against other: PlanQuote) -> Int {
@@ -544,6 +544,9 @@ private enum Checkout {
             "trial_eligible": Subscriptions.shared.trialEligible,
             "discount_seconds_left": Int(DiscountWindow.remaining())
         ]
+        if paywall == "discount" {
+            details["discount_trial_days"] = quote?.trialDays
+        }
         if let package = quote?.package {
             details["product"] = package.storeProduct.productIdentifier
             details["package"] = package.identifier
@@ -785,7 +788,7 @@ struct ExitOfferSheet: View {
 
     var body: some View {
         WelcomeDiscount(price: offer.price, regular: base?.price, monthly: offer.monthly,
-                        percent: percent, periodName: offer.periodName, busy: busy,
+                        percent: percent, periodName: offer.periodName, trialDays: offer.trialDays, busy: busy,
                         onAccept: onAccept, onClose: onDecline, restore: onRestore) {
             Link(tr("Privacy Policy"), destination: Links.privacy)
         }

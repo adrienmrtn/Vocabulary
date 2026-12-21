@@ -461,12 +461,12 @@ struct LeagueView: View {
         HStack(spacing: 12) {
             Group {
                 if rank <= 3 {
-                    // Gold, silver and bronze for the first three.
-                    Text("\(rank)")
-                        .font(.system(size: 13, weight: .heavy))
-                        .foregroundStyle(.white)
-                        .frame(width: 26, height: 26)
-                        .background(Circle().fill([Color(hex: 0xF5A623), Color(hex: 0xA4AAB6), Color(hex: 0xC27C4A)][rank - 1].gradient))
+                    // Gold, silver and bronze medals for the first three.
+                    Image(["reward_gold", "reward_silver", "reward_bronze"][rank - 1])
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 26, height: 30)
+                        .accessibilityLabel(Text(verbatim: "\(rank)"))
                 } else {
                     Text("\(rank)")
                         .font(.system(size: 15, weight: .semibold))

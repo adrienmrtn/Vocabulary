@@ -66,6 +66,8 @@ enum AppLanguage: String, CaseIterable, Identifiable {
 
     var name: String { details.name }
     var flag: String { details.flag }
+    /// The round flag drawn for the language, in the style of the badges.
+    var flagImage: String { "flag_" + rawValue.replacingOccurrences(of: "-", with: "_") }
     var defaultVoice: String { details.voice }
 
     /// Arabic and Hebrew are laid out from right to left.

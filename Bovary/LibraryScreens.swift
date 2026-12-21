@@ -718,28 +718,10 @@ struct SettingsScreen: View {
             VStack(spacing: 24) {
                 nameCard
                     .rise(0.02)
+                // Reminders, voices, themes, widgets and the icon live in Profile,
+                // under "Customize the app": here, only the language.
                 SettingsGroup(title: "App") {
                     languageRow
-                    SettingsDivider()
-                    NavigationLink { RemindersScreen() } label: {
-                        SettingsRow(symbol: "bell.fill", title: "Reminders") { SettingsChevron() }
-                    }
-                    .buttonStyle(PressStyle())
-                    SettingsDivider()
-                    NavigationLink { VoiceScreen() } label: {
-                        SettingsRow(symbol: "waveform", title: "Voices") { SettingsChevron() }
-                    }
-                    .buttonStyle(PressStyle())
-                    SettingsDivider()
-                    NavigationLink { ThemesScreen() } label: {
-                        SettingsRow(symbol: "paintpalette.fill", title: "Themes") { SettingsChevron() }
-                    }
-                    .buttonStyle(PressStyle())
-                    SettingsDivider()
-                    NavigationLink { IconScreen() } label: {
-                        SettingsRow(symbol: "app.badge.fill", title: "App icon") { SettingsChevron() }
-                    }
-                    .buttonStyle(PressStyle())
                 }
                 .rise(0.06)
                 SubscriptionSection()
@@ -869,7 +851,11 @@ struct SettingsScreen: View {
         } label: {
             SettingsRow(symbol: "globe", title: "Language") {
                 HStack(spacing: 6) {
-                    Text(verbatim: "\(language.language.flag) \(language.language.name)")
+                    Image(language.language.flagImage)
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 20, height: 20)
+                    Text(verbatim: language.language.name)
                         .font(.system(size: 15))
                         .foregroundStyle(Color.muted)
                         .lineLimit(1)
