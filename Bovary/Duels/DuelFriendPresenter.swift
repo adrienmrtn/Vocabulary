@@ -41,7 +41,7 @@ enum DuelFriendPresenter {
         let flow = DuelFriendFlowView(entry: entry) { [weak host] in
             host?.dismiss(animated: true)
         }
-        .sophiaColorScheme()
+        .bovaryColorScheme()
         .environment(LanguageManager.shared)
         .environment(AppearanceManager.shared)
         .environment(AuthService.shared)

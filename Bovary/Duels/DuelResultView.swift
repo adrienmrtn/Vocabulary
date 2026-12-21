@@ -337,9 +337,9 @@ struct DuelResultView: View {
                 .scaleEffect(showDelta && won ? 1.06 : 1)
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(languageManager.text("duel.trophies.title").uppercased())
+                Text(languageManager.text("duel.trophies.title").uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(DS.inkSecondary)
                 Text(shownTrophies.formatted(language: languageManager.current))
                     .font(.jakarta(size: 26, weight: .heavy))
@@ -521,9 +521,9 @@ struct DuelPromotionView: View {
 
             VStack(spacing: 14) {
                 Spacer()
-                Text(languageManager.text("duel.promotion.title").uppercased())
+                Text(languageManager.text("duel.promotion.title").uppercased(with: Translations.locale))
                     .font(.jakarta(size: 13, weight: .heavy))
-                    .tracking(1.6)
+                    .scriptTracking(1.6)
                     .foregroundStyle(DuelPalette.saffron)
                     .opacity(revealed ? 1 : 0)
                     .offset(y: revealed ? 0 : 16)

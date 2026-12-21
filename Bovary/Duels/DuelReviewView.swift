@@ -65,9 +65,9 @@ struct DuelReviewView: View {
 
     private func card(_ entry: DuelReviewEntry) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(counter(entry).uppercased())
+            Text(counter(entry).uppercased(with: Translations.locale))
                 .font(.jakarta(size: 11, weight: .heavy))
-                .tracking(0.8)
+                .scriptTracking(0.8)
                 .foregroundStyle(entry.isTiebreak ? DS.accent : DS.inkSecondary)
 
             HStack(alignment: .top, spacing: 12) {

@@ -541,7 +541,7 @@ struct DuelScoreBoard: View {
             ForEach(1...roundCount, id: \.self) { number in
                 Text(String(format: languageManager.text("duel.round.short"), number))
                     .font(.jakarta(size: 10, weight: .heavy))
-                    .tracking(0.6)
+                    .scriptTracking(0.6)
                     .foregroundStyle(number == currentRound ? DS.accent : DuelTheme.faint)
                     .lineLimit(1)
                     .frame(maxWidth: .infinity)

@@ -42,9 +42,9 @@ struct DuelMatchmakingView: View {
                 .overlay {
                     // La ligue dans laquelle la partie se joue.
                     if league != nil {
-                        Text(DuelFormat.leagueName(league, language: languageManager.current).uppercased())
+                        Text(DuelFormat.leagueName(league, language: languageManager.current).uppercased(with: Translations.locale))
                             .font(.jakarta(size: 12, weight: .heavy))
-                            .tracking(1)
+                            .scriptTracking(1)
                             .foregroundStyle(DS.accent)
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)

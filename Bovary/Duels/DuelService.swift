@@ -2,7 +2,7 @@ import Foundation
 import Observation
 import Supabase
 
-nonisolated enum DuelError: Error, Sendable, Equatable {
+enum DuelError: Error, Sendable, Equatable {
     case notSignedIn
     /// Pas assez de questions ou d'adversaires côté serveur (contenu pas encore posé).
     case unavailable
@@ -37,15 +37,15 @@ final class DuelService {
     /// Gardé en mémoire seulement : rien ne se rejoue au lancement suivant.
     private(set) var pendingLeagueGain: DuelLeagueGain?
 
-    private let client = SupabaseManager.shared
+    private let client = Backend.shared.client
     private let defaults = UserDefaults.standard
 
-    private static let homeCacheKey = "sophia_duel_home_cache"
-    private static let pendingKey = "sophia_duel_pending_finish"
+    private static let homeCacheKey = "bovary_duel_home_cache"
+    private static let pendingKey = "bovary_duel_pending_finish"
 
     /// Une fin de partie à (ré)envoyer : la partie en cours (abandon si l'app est fermée), ou
     /// un résultat dont l'envoi a échoué.
-    private nonisolated struct PendingFinish: Codable, Sendable {
+    private struct PendingFinish: Codable, Sendable {
         let userId: String
         let matchId: UUID
         var answers: [DuelAnswer]
@@ -62,7 +62,7 @@ final class DuelService {
         }
     }
 
-    private nonisolated struct CachedHome: Codable, Sendable {
+    private struct CachedHome: Codable, Sendable {
         let userId: String
         let home: DuelHome
     }
@@ -94,8 +94,7 @@ final class DuelService {
                 .execute()
                 .value
             home = fresh
-            BadgeCounters.sync(home: fresh)
-            homeFailed = false
+                homeFailed = false
             homeUserId = userId
             if let data = try? JSONEncoder().encode(CachedHome(userId: userId, home: fresh)) {
                 defaults.set(data, forKey: Self.homeCacheKey)
@@ -117,7 +116,7 @@ final class DuelService {
     /// prochain passage.
     private func sendLanguageIfNeeded() async {
         guard let userId else { return }
-        let language = AppLanguage.currentPersisted().rawValue
+        let language = Translations.language.rawValue
         let key = "\(userId)|\(language)"
         guard languageSent != key else { return }
         struct Params: Encodable { let p_lang: String }
@@ -161,20 +160,16 @@ final class DuelService {
         do {
             // `p_can_forfeit` : cette version sait montrer un adversaire qui se déconnecte. Un
             // serveur qui ne connaît pas encore le paramètre refuse l'appel : on le refait sans.
-            struct Params: Encodable { let p_can_forfeit: Bool }
-            let client = self.client
-            let match: DuelMatch
-            do {
-                match = try await client
-                    .rpc("duel_start_match_v2", params: Params(p_can_forfeit: true))
-                    .execute()
-                    .value
-            } catch where Self.isUnknownFunction(error) {
-                match = try await client
-                    .rpc("duel_start_match_v2")
-                    .execute()
-                    .value
+            // Bovary never stages a fake disconnection (`p_can_forfeit` false), and asks for the
+            // questions of the language the member learns.
+            struct Params: Encodable {
+                let p_can_forfeit: Bool
+                let p_lang: String
             }
+            let match: DuelMatch = try await client
+                .rpc("duel_start_match_v2", params: Params(p_can_forfeit: false, p_lang: Translations.language.rawValue))
+                .execute()
+                .value
             storePending(PendingFinish(userId: userId, matchId: match.matchId, answers: [], abandoned: true, pick: nil))
             return match
         } catch {
@@ -217,7 +212,6 @@ final class DuelService {
     }
 
     private func apply(_ result: DuelResult) {
-        BadgeCounters.sync(profile: result.profile)
         // Seule la dernière partie compte : une défaite après une victoire efface l'animation.
         if result.won, result.trophiesAfter > result.trophiesBefore {
             pendingLeagueGain = DuelLeagueGain(before: result.trophiesBefore, after: result.trophiesAfter)

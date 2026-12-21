@@ -89,9 +89,9 @@ struct DuelGameView: View {
             }
             Spacer(minLength: 0)
             VStack(spacing: 1) {
-                Text(roundEyebrow.uppercased())
+                Text(roundEyebrow.uppercased(with: Translations.locale))
                     .font(.jakarta(size: 11, weight: .heavy))
-                    .tracking(1)
+                    .scriptTracking(1)
                     .foregroundStyle(DS.accent)
                 if !model.isSuddenDeath {
                     questionCounter
@@ -202,18 +202,18 @@ struct DuelGameView: View {
                     .foregroundStyle(.white)
                     .frame(width: 20, height: 20)
                     .background(Circle().fill(DuelSubjects.color(subject)))
-                Text(DuelSubjects.name(subject, language: languageManager.current).uppercased())
+                Text(DuelSubjects.name(subject, language: languageManager.current).uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(DS.accent)
             }
         } else if isSprint {
             HStack(spacing: 6) {
                 Image(systemName: "bolt.fill")
                     .font(.system(size: 11, weight: .bold))
-                Text(languageManager.text("duel.round.sprint.title").uppercased())
+                Text(languageManager.text("duel.round.sprint.title").uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(0.8)
+                    .scriptTracking(0.8)
             }
             .foregroundStyle(DS.accent)
         }

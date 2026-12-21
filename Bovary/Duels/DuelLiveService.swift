@@ -4,7 +4,7 @@ import Supabase
 
 /// Borne une requête dans le temps : au-delà, elle est abandonnée et l'appel échoue.
 /// L'opération s'exécute sur l'acteur principal, comme tous les appels Supabase de l'app.
-nonisolated enum DuelTimeout {
+enum DuelTimeout {
     static func run<T: Sendable>(seconds: Double, _ operation: @escaping @MainActor @Sendable () async throws -> T) async throws -> T {
         try await withThrowingTaskGroup(of: T.self) { group in
             group.addTask { try await operation() }
@@ -19,7 +19,7 @@ nonisolated enum DuelTimeout {
     }
 }
 
-nonisolated enum DuelInviteError: Error, Sendable, Equatable {
+enum DuelInviteError: Error, Sendable, Equatable {
     case notSignedIn
     case notFriends
     /// L'ami n'a pas les duels (app dans une autre langue, ou pas à jour).
@@ -56,7 +56,7 @@ final class DuelLiveService {
     /// Une partie entre amis est à l'écran (invitation envoyée comprise).
     var isInFriendDuel = false
 
-    private let client = SupabaseManager.shared
+    private let client = Backend.shared.client
     @ObservationIgnored private var pingTask: Task<Void, Never>?
     /// Une invitation à laquelle on vient de répondre : le prochain signal ne doit pas la rafficher.
     @ObservationIgnored private var answeredInviteId: UUID?
@@ -110,7 +110,7 @@ final class DuelLiveService {
             let client = self.client
             let response: DuelPingResponse = try await DuelTimeout.run(seconds: 6) {
                 try await client
-                    .rpc("duel_ping", params: Params(p_lang: AppLanguage.currentPersisted().rawValue, p_busy: busy))
+                    .rpc("duel_ping", params: Params(p_lang: Translations.language.rawValue, p_busy: busy))
                     .execute()
                     .value
             }
@@ -255,31 +255,7 @@ final class DuelLiveService {
                 .execute()
                 .value
         } catch {
-            let social = SocialError.from(error)
-            if social == .notFriends || social == .userNotFound || social == .notSignedIn {
-                throw social
-            }
-            let stats = try await SocialService.shared.friendStats(userId: userId)
-            return FriendProfile(
-                userId: stats.userId,
-                handle: stats.handle,
-                avatarId: nil,
-                globalXP: stats.globalXP,
-                streak: stats.streak,
-                coursesCompleted: stats.coursesCompleted,
-                quizzesCompleted: stats.quizzesCompleted,
-                trophies: 0,
-                bestTrophies: 0,
-                leaguePosition: 1,
-                duelGames: 0,
-                duelWins: 0,
-                follows: [],
-                online: false,
-                canChallenge: false,
-                friendlyPlayed: 0,
-                friendlyWon: 0,
-                friendlyLost: 0
-            )
+            throw SocialError.from(error)
         }
     }
 }

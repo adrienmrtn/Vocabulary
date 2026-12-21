@@ -44,9 +44,9 @@ struct DuelRoundIntroView: View {
             DS.canvas.opacity(0.98).ignoresSafeArea()
 
             VStack(spacing: 20) {
-                Text(String(format: languageManager.text("duel.round.title"), intro.number).uppercased())
+                Text(String(format: languageManager.text("duel.round.title"), intro.number).uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(1.6)
+                    .scriptTracking(1.6)
                     .foregroundStyle(DS.accent)
 
                 switch intro.kind {

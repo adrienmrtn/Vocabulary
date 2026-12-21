@@ -207,9 +207,9 @@ struct DuelSectionTitle: View {
     let text: String
 
     var body: some View {
-        Text(text.uppercased())
+        Text(text.uppercased(with: Translations.locale))
             .font(.jakarta(size: 12, weight: .heavy))
-            .tracking(0.8)
+            .scriptTracking(0.8)
             .foregroundStyle(DS.inkSecondary)
     }
 }

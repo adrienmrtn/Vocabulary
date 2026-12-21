@@ -114,9 +114,9 @@ struct DuelFriendFlowView: View {
             DS.canvas.ignoresSafeArea()
 
             VStack(spacing: 0) {
-                Text(languageManager.text("duel.friend.title").uppercased())
+                Text(languageManager.text("duel.friend.title").uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(1.2)
+                    .scriptTracking(1.2)
                     .foregroundStyle(DS.accent)
                     .padding(.top, 20)
 
@@ -147,7 +147,7 @@ struct DuelFriendFlowView: View {
         let handle = who?.handle ?? fallbackHandle ?? ""
         return DuelVersusCard(
             avatarId: who?.avatarId ?? fallbackAvatar,
-            initial: String(handle.prefix(1)).uppercased(),
+            initial: String(handle.prefix(1)).uppercased(with: Translations.locale),
             handle: handle,
             trophies: who?.trophies,
             ring: ring,

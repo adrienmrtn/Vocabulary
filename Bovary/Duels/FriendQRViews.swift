@@ -124,7 +124,7 @@ struct MyFriendQRSheet: View {
         .scrollIndicators(.hidden)
         .background(DS.canvas.ignoresSafeArea())
         .task(id: handle) {
-            guard let handle, let url = SophiaDeepLink.friendURL(for: handle) else {
+            guard let handle, let url = DuelLinks.friendURL(for: handle) else {
                 qrImage = nil
                 return
             }
@@ -132,7 +132,7 @@ struct MyFriendQRSheet: View {
         }
         .sheet(isPresented: $showScanner) {
             FriendQRScannerSheet(onAdded: onAdded)
-                .sophiaSheetChrome()
+                .bovarySheetChrome()
         }
     }
 
@@ -171,7 +171,7 @@ struct MyFriendQRSheet: View {
             )
             .animation(DS.Motion.pop, value: qrImage != nil)
 
-            Text("Sophia")
+            Text("Bovary")
                 .font(DS.sans(.footnote, .bold))
                 .foregroundStyle(DS.inkSecondary)
         }
@@ -180,7 +180,7 @@ struct MyFriendQRSheet: View {
         .frame(maxWidth: .infinity)
         .dsCard(padding: 0)
         .overlay(alignment: .top) {
-            AvatarCircle(avatarId: avatarId, initial: String((handle ?? "S").prefix(1)).uppercased(), size: 64)
+            AvatarCircle(avatarId: avatarId, initial: String((handle ?? "S").prefix(1)).uppercased(with: Translations.locale), size: 64)
                 .overlay(Circle().strokeBorder(DS.surface, lineWidth: 3))
                 .background(Circle().fill(DS.hairline).padding(-1.5))
                 .offset(y: -32)
@@ -439,7 +439,7 @@ struct FriendQRScannerSheet: View {
     private func handleCode(_ text: String) {
         guard phase == .scanning else { return }
         guard let url = URL(string: text.trimmingCharacters(in: .whitespacesAndNewlines)),
-              let handle = SophiaDeepLink.friendHandle(from: url) else {
+              let handle = DuelLinks.friendHandle(from: url) else {
             rejectCode(text)
             return
         }
@@ -502,7 +502,7 @@ final class QRScannerController: UIViewController, AVCaptureMetadataOutputObject
 
     private let session = AVCaptureSession()
     /// `startRunning` bloque : la session démarre et s'arrête hors du fil principal.
-    private let sessionQueue = DispatchQueue(label: "sophia.friend-qr.session")
+    private let sessionQueue = DispatchQueue(label: "bovary.friend-qr.session")
     private var previewLayer: AVCaptureVideoPreviewLayer?
     private var isConfigured = false
 
@@ -594,7 +594,7 @@ struct FriendLinkSheet: View {
 
     var body: some View {
         VStack(spacing: 14) {
-            AvatarCircle(avatarId: nil, initial: String(handle.prefix(1)).uppercased(), size: 72)
+            AvatarCircle(avatarId: nil, initial: String(handle.prefix(1)).uppercased(with: Translations.locale), size: 72)
                 .dsPopIn(delay: 0.1)
                 .padding(.top, 30)
             Text(String(format: languageManager.text("profile.friendLink.title"), handle))

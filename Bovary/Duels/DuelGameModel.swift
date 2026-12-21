@@ -3,25 +3,25 @@ import Observation
 import SwiftUI
 
 /// Qui a marqué sur une question.
-nonisolated struct DuelRound: Sendable, Equatable {
+struct DuelRound: Sendable, Equatable {
     let player: Bool
     let opponent: Bool
 }
 
 /// Le joueur tel qu'il s'affiche face à son adversaire.
-nonisolated struct DuelPlayerIdentity: Sendable, Equatable {
+struct DuelPlayerIdentity: Sendable, Equatable {
     let handle: String
     let avatarId: String?
     let trophies: Int
 
-    var initial: String { String(handle.prefix(1)).uppercased() }
+    var initial: String { String(handle.prefix(1)).uppercased(with: Translations.locale) }
 }
 
 /// Une question jouée, pour la relecture en fin de partie : la question, ce que j'ai répondu,
 /// ce que l'adversaire a répondu et qui a marqué. Tout est déjà dans l'app à la fin d'une
 /// partie : le script de l'adversaire en duel classé (`DuelBotAnswer`), l'état de la partie
 /// (`DuelFriendState.opponentAnswers`) en duel entre amis.
-nonisolated struct DuelReviewEntry: Sendable, Equatable, Identifiable {
+struct DuelReviewEntry: Sendable, Equatable, Identifiable {
     /// Le rang de la question dans la partie (à partir de 0 ; 20 : la question décisive).
     let index: Int
     let question: DuelQuestion
@@ -42,7 +42,7 @@ nonisolated struct DuelReviewEntry: Sendable, Equatable, Identifiable {
 }
 
 /// Ce que l'app sait d'une partie dès qu'elle se termine, avant la réponse du serveur.
-nonisolated struct DuelSummary: Sendable, Equatable {
+struct DuelSummary: Sendable, Equatable {
     let match: DuelMatch
     let playerScore: Int
     let opponentScore: Int
@@ -64,7 +64,7 @@ nonisolated struct DuelSummary: Sendable, Equatable {
 
 /// Le lien d'une partie entre amis avec le serveur : la partie, et l'instant (sur l'horloge de
 /// l'appareil) où sa première question démarre pour les deux joueurs.
-nonisolated struct DuelLiveLink: Sendable, Equatable {
+struct DuelLiveLink: Sendable, Equatable {
     let matchId: UUID
     let startsAt: Date
 }

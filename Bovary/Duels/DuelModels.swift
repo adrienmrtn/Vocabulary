@@ -6,7 +6,7 @@ import Foundation
 // trophées. Ces types sont les réponses JSON de ces fonctions.
 
 /// Une ligue : un seuil de trophées, un nom (une figure) et une illustration de fond.
-nonisolated struct DuelLeague: Codable, Sendable, Identifiable, Equatable, Hashable {
+struct DuelLeague: Codable, Sendable, Identifiable, Equatable, Hashable {
     let position: Int
     let slug: String
     let name: String
@@ -27,7 +27,7 @@ nonisolated struct DuelLeague: Codable, Sendable, Identifiable, Equatable, Hasha
 }
 
 /// Les trophées et les statistiques du joueur.
-nonisolated struct DuelProfile: Codable, Sendable, Equatable {
+struct DuelProfile: Codable, Sendable, Equatable {
     let trophies: Int
     let bestTrophies: Int
     let games: Int
@@ -52,7 +52,7 @@ nonisolated struct DuelProfile: Codable, Sendable, Equatable {
     }
 }
 
-nonisolated struct DuelOpponent: Codable, Sendable, Equatable {
+struct DuelOpponent: Codable, Sendable, Equatable {
     /// Le compte de l'adversaire quand c'est un ami (duel amical) ; absent en duel classé.
     var userId: UUID? = nil
     let handle: String
@@ -63,14 +63,14 @@ nonisolated struct DuelOpponent: Codable, Sendable, Equatable {
 
     /// Le drapeau du pays (« 🇧🇷 »), composé depuis son code ISO à deux lettres.
     var flag: String {
-        let scalars = countryCode.uppercased().unicodeScalars.compactMap { scalar -> Character? in
+        let scalars = countryCode.uppercased(with: Translations.locale).unicodeScalars.compactMap { scalar -> Character? in
             guard (65...90).contains(scalar.value), let flagScalar = Unicode.Scalar(127_397 + scalar.value) else { return nil }
             return Character(flagScalar)
         }
         return scalars.count == 2 ? String(scalars) : ""
     }
 
-    var initial: String { String(handle.prefix(1)).uppercased() }
+    var initial: String { String(handle.prefix(1)).uppercased(with: Translations.locale) }
 
     enum CodingKeys: String, CodingKey {
         case handle, trophies
@@ -82,7 +82,7 @@ nonisolated struct DuelOpponent: Codable, Sendable, Equatable {
 }
 
 /// Une partie terminée, dans l'historique de la page Duels.
-nonisolated struct DuelRecentMatch: Codable, Sendable, Identifiable, Equatable {
+struct DuelRecentMatch: Codable, Sendable, Identifiable, Equatable {
     let matchId: UUID
     let opponent: DuelOpponent
     let won: Bool
@@ -103,7 +103,7 @@ nonisolated struct DuelRecentMatch: Codable, Sendable, Identifiable, Equatable {
 }
 
 /// La page Duels : `duel_home()`.
-nonisolated struct DuelHome: Codable, Sendable, Equatable {
+struct DuelHome: Codable, Sendable, Equatable {
     let handle: String?
     let profile: DuelProfile
     let leagues: [DuelLeague]
@@ -141,7 +141,7 @@ nonisolated struct DuelHome: Codable, Sendable, Equatable {
     }
 }
 
-nonisolated enum DuelQuestionKind: String, Codable, Sendable {
+enum DuelQuestionKind: String, Codable, Sendable {
     case mcq
     case trueFalse = "true_false"
     /// « Qui est-ce ? » : un QCM sur un portrait.
@@ -150,7 +150,7 @@ nonisolated enum DuelQuestionKind: String, Codable, Sendable {
     case slider
 }
 
-nonisolated struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
+struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
     let id: String
     let kind: DuelQuestionKind
     let question: String
@@ -181,7 +181,7 @@ nonisolated struct DuelQuestion: Codable, Sendable, Identifiable, Equatable {
 }
 
 /// La réponse de l'adversaire à une question, écrite par le serveur au lancement de la partie.
-nonisolated struct DuelBotAnswer: Codable, Sendable, Equatable {
+struct DuelBotAnswer: Codable, Sendable, Equatable {
     let correct: Bool
     let choice: Int?
     let value: Double?
@@ -193,7 +193,7 @@ nonisolated struct DuelBotAnswer: Codable, Sendable, Equatable {
     }
 }
 
-nonisolated enum DuelRoundKind: String, Codable, Sendable {
+enum DuelRoundKind: String, Codable, Sendable {
     /// Des questions de toutes les matières.
     case mixed
     /// Une matière au choix, parmi trois : le joueur ou son adversaire choisit.
@@ -204,7 +204,7 @@ nonisolated enum DuelRoundKind: String, Codable, Sendable {
 
 /// Une matière proposée pour une manche au choix, avec ses cinq questions (et, en duel classé,
 /// les réponses de l'adversaire à ces questions).
-nonisolated struct DuelRoundOption: Codable, Sendable, Equatable {
+struct DuelRoundOption: Codable, Sendable, Equatable {
     let subject: String
     let questions: [DuelQuestion]
     let bot: [DuelBotAnswer]?
@@ -213,7 +213,7 @@ nonisolated struct DuelRoundOption: Codable, Sendable, Equatable {
 /// Une manche : cinq questions. Pour une manche au choix, `picker` dit qui choisit (« me » ou
 /// « opponent ») ; les questions sont alors dans `options` (une liste par matière proposée),
 /// sauf en duel classé quand l'adversaire choisit : sa matière est déjà fixée (`subject`).
-nonisolated struct DuelRoundPlan: Codable, Sendable, Equatable {
+struct DuelRoundPlan: Codable, Sendable, Equatable {
     let number: Int
     let kind: DuelRoundKind
     let picker: String?
@@ -226,7 +226,7 @@ nonisolated struct DuelRoundPlan: Codable, Sendable, Equatable {
 }
 
 /// Une partie lancée : `duel_start_match_v2()`. Quatre manches de cinq questions.
-nonisolated struct DuelMatch: Codable, Sendable, Equatable {
+struct DuelMatch: Codable, Sendable, Equatable {
     let matchId: UUID
     let opponent: DuelOpponent
     let rounds: [DuelRoundPlan]
@@ -266,7 +266,7 @@ nonisolated struct DuelMatch: Codable, Sendable, Equatable {
 }
 
 /// La réponse du joueur à une question, telle qu'elle est envoyée au serveur.
-nonisolated struct DuelAnswer: Codable, Sendable, Equatable {
+struct DuelAnswer: Codable, Sendable, Equatable {
     /// Index de l'option choisie (QCM, vrai/faux, portrait).
     var c: Int?
     /// Valeur choisie au curseur.
@@ -276,7 +276,7 @@ nonisolated struct DuelAnswer: Codable, Sendable, Equatable {
 }
 
 /// Le résultat d'une partie : `duel_finish_match()`.
-nonisolated struct DuelResult: Codable, Sendable, Equatable {
+struct DuelResult: Codable, Sendable, Equatable {
     let matchId: UUID
     let won: Bool
     let abandoned: Bool
@@ -306,13 +306,13 @@ nonisolated struct DuelResult: Codable, Sendable, Equatable {
 }
 
 /// Les trophées d'une victoire, pour l'animation de la jauge de ligue au retour sur la page.
-nonisolated struct DuelLeagueGain: Sendable, Equatable {
+struct DuelLeagueGain: Sendable, Equatable {
     let before: Int
     let after: Int
 }
 
 /// Une ligne du classement des trophées entre amis : `duel_friends_leaderboard()`.
-nonisolated struct DuelLeaderboardEntry: Codable, Sendable, Identifiable, Equatable, Hashable {
+struct DuelLeaderboardEntry: Codable, Sendable, Identifiable, Equatable, Hashable {
     let userId: UUID
     let handle: String
     let avatarId: String?
@@ -352,7 +352,7 @@ nonisolated struct DuelLeaderboardEntry: Codable, Sendable, Identifiable, Equata
 // MARK: - Duels entre amis
 
 /// Une invitation reçue : `duel_ping()` la rapporte tant qu'elle attend une réponse.
-nonisolated struct DuelIncomingInvite: Codable, Sendable, Equatable, Identifiable {
+struct DuelIncomingInvite: Codable, Sendable, Equatable, Identifiable {
     let inviteId: UUID
     let from: DuelOpponent
     let expiresInMs: Int
@@ -366,12 +366,12 @@ nonisolated struct DuelIncomingInvite: Codable, Sendable, Equatable, Identifiabl
     }
 }
 
-nonisolated struct DuelPingResponse: Codable, Sendable {
+struct DuelPingResponse: Codable, Sendable {
     let invite: DuelIncomingInvite?
 }
 
 /// Une invitation envoyée : `duel_invite_friend()`.
-nonisolated struct DuelSentInvite: Codable, Sendable, Equatable {
+struct DuelSentInvite: Codable, Sendable, Equatable {
     let inviteId: UUID
     let expiresInMs: Int
     let me: DuelOpponent
@@ -386,7 +386,7 @@ nonisolated struct DuelSentInvite: Codable, Sendable, Equatable {
 }
 
 /// Le lancement d'une partie entre amis, reçu par les deux joueurs.
-nonisolated struct DuelFriendStart: Codable, Sendable, Equatable {
+struct DuelFriendStart: Codable, Sendable, Equatable {
     let matchId: UUID
     let me: DuelOpponent
     let opponent: DuelOpponent
@@ -409,14 +409,14 @@ nonisolated struct DuelFriendStart: Codable, Sendable, Equatable {
 
 /// Où en est une invitation envoyée (`duel_invite_status`) ou la réponse donnée à une
 /// invitation reçue (`duel_invite_respond`).
-nonisolated struct DuelInviteOutcome: Codable, Sendable, Equatable {
+struct DuelInviteOutcome: Codable, Sendable, Equatable {
     /// pending, accepted, declined, busy, cancelled, expired.
     let status: String
     let match: DuelFriendStart?
 }
 
 /// L'état d'une partie entre amis, vu par ce joueur : `duel_friend_state()`.
-nonisolated struct DuelFriendState: Codable, Sendable, Equatable {
+struct DuelFriendState: Codable, Sendable, Equatable {
     let matchId: UUID
     let finished: Bool
     /// La question en cours (20 : la question décisive).
@@ -456,42 +456,39 @@ nonisolated struct DuelFriendState: Codable, Sendable, Equatable {
 }
 
 /// Le profil d'un ami : `friend_profile()`.
-nonisolated struct FriendProfile: Codable, Sendable, Equatable {
+struct FriendProfile: Codable, Sendable, Equatable {
     let userId: UUID
     let handle: String
     let avatarId: String?
-    let globalXP: Int
+    /// Points of the Bovary league this week (reported by the friend's app), and that week.
+    let weekPoints: Int
+    let weekKey: String?
+    let wordsRead: Int
     let streak: Int
-    let coursesCompleted: Int
-    let quizzesCompleted: Int
     let trophies: Int
     let bestTrophies: Int
     let leaguePosition: Int
     let duelGames: Int
     let duelWins: Int
-    /// Les créateurs qu'il suit (leurs identifiants), du plus récent au plus ancien.
-    let follows: [String]
+    /// The language the friend plays duels in; a friendly duel needs the same one.
+    let lang: String?
     let online: Bool
     let canChallenge: Bool
-    /// Nos duels amicaux : joués, gagnés par moi, gagnés par lui.
+    /// Our friendly duels: played, won by me, won by them.
     let friendlyPlayed: Int
     let friendlyWon: Int
     let friendlyLost: Int
-    /// Secondes depuis sa dernière présence dans l'app, au moment de la lecture du profil ;
-    /// nil s'il n'a jamais été vu, ou si le serveur ne le donne pas encore.
+    /// Seconds since they were last in the app; nil if never seen.
     var lastSeenSeconds: Int? = nil
-    /// Les badges (trois au plus) qu'il affiche sur son profil ; nil si le serveur ne les donne pas.
-    var featuredBadges: [String]? = nil
 
     enum CodingKeys: String, CodingKey {
-        case handle, streak, trophies, follows, online
+        case handle, streak, trophies, online, lang
         case lastSeenSeconds = "last_seen_seconds"
-        case featuredBadges = "featured_badges"
         case userId = "user_id"
         case avatarId = "avatar_id"
-        case globalXP = "global_xp"
-        case coursesCompleted = "courses_completed"
-        case quizzesCompleted = "quizzes_completed"
+        case weekPoints = "week_points"
+        case weekKey = "week_key"
+        case wordsRead = "words_read"
         case bestTrophies = "best_trophies"
         case leaguePosition = "league_position"
         case duelGames = "duel_games"
@@ -503,8 +500,9 @@ nonisolated struct FriendProfile: Codable, Sendable, Equatable {
     }
 }
 
+
 /// Le score d'une manche, calculé comme le serveur le recompte (`duel_finish_match`).
-nonisolated enum DuelScoring {
+enum DuelScoring {
     /// Qui marque sur une question : le joueur, l'adversaire, ou les deux.
     static func round(question: DuelQuestion, answer: DuelAnswer?, bot: DuelBotAnswer) -> (player: Bool, opponent: Bool) {
         if question.kind == .slider {

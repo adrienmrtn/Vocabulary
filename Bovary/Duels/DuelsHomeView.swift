@@ -104,7 +104,7 @@ struct DuelsHomeView: View {
         }
         .fullScreenCover(isPresented: $showFlow) {
             DuelFlowView(handle: handle, avatarId: progressManager.avatarId, service: service)
-                .sophiaColorScheme()
+                .bovaryColorScheme()
         }
     }
 
@@ -289,7 +289,7 @@ struct DuelsHomeView: View {
             .overlay(alignment: .topTrailing) {
                 HStack(spacing: 4) {
                     Text(languageManager.text("duel.league.all"))
-                    Image(systemName: "chevron.right")
+                    Image(systemName: "chevron.forward")
                         .font(.system(size: 10, weight: .heavy))
                 }
                 .font(.jakarta(size: 12, weight: .bold))
@@ -312,9 +312,9 @@ struct DuelsHomeView: View {
     /// Le texte posé en bas de la carte de ligue.
     private func heroLabels(league: DuelLeague?, next: DuelLeague?, trophies: Int, progress: Double, gained: Int) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(String(format: languageManager.text("duel.league.position"), league?.position ?? 1).uppercased())
+            Text(String(format: languageManager.text("duel.league.position"), league?.position ?? 1).uppercased(with: Translations.locale))
                 .font(.jakarta(size: 12, weight: .heavy))
-                .tracking(0.8)
+                .scriptTracking(0.8)
                 .foregroundStyle(.white)
             Text(DuelFormat.leagueName(league, language: languageManager.current))
                 .font(.jakarta(size: 24, weight: .heavy))
@@ -583,7 +583,7 @@ struct DuelsHomeView: View {
                 .foregroundStyle(rank == 1 ? DuelPalette.saffron : DS.inkSecondary)
                 .monospacedDigit()
                 .frame(width: 18, alignment: .leading)
-            AvatarCircle(avatarId: entry.avatarId, initial: String(entry.handle.prefix(1)).uppercased(), size: 36)
+            AvatarCircle(avatarId: entry.avatarId, initial: String(entry.handle.prefix(1)).uppercased(with: Translations.locale), size: 36)
                 .overlay(alignment: .bottomTrailing) {
                     if entry.online {
                         DuelOnlineDot(size: 12)

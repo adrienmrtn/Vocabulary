@@ -57,13 +57,13 @@ struct DuelLeagueRoadView: View {
                 reached: league.position <= currentPosition,
                 standing: league.position == currentPosition ? standing : nil
             )
-            .sophiaColorScheme()
+            .bovaryColorScheme()
         }
     }
 
     private var topBar: some View {
         HStack(spacing: 10) {
-            RoundIconButton(systemImage: "chevron.left", accessibilityLabel: languageManager.text("common.close")) { dismiss() }
+            RoundIconButton(systemImage: "chevron.backward", accessibilityLabel: languageManager.text("common.close")) { dismiss() }
             Text(languageManager.text("duel.league.road"))
                 .font(.jakarta(size: 16, weight: .heavy))
                 .foregroundStyle(DS.ink)
@@ -149,9 +149,9 @@ struct DuelLeagueRoadView: View {
         .clipShape(RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous))
         .overlay(alignment: .topLeading) {
             if isCurrent {
-                Text(languageManager.text("duel.league.here").uppercased())
+                Text(languageManager.text("duel.league.here").uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(0.6)
+                    .scriptTracking(0.6)
                     .foregroundStyle(DuelPalette.night)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 4)
@@ -222,7 +222,7 @@ struct DuelLeagueRoadView: View {
 }
 
 /// Où en est le joueur dans sa ligue : ce que la ligue en grand montre quand c'est la sienne.
-nonisolated struct DuelLeagueStanding: Sendable, Equatable {
+struct DuelLeagueStanding: Sendable, Equatable {
     let trophies: Int
     let progress: Double
     let next: DuelLeague?
@@ -262,9 +262,9 @@ struct DuelLeaguePreview: View {
                     }
                 }
                 Spacer()
-                Text(String(format: languageManager.text("duel.league.position"), league.position).uppercased())
+                Text(String(format: languageManager.text("duel.league.position"), league.position).uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
-                    .tracking(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(DuelPalette.saffron)
                 Text(DuelFormat.leagueName(league, language: languageManager.current))
                     .font(.jakarta(size: 36, weight: .heavy))
