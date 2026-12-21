@@ -52,17 +52,17 @@ enum DuelSubjects {
     static func color(_ key: String) -> Color {
         switch key {
         case "meanings": return .brandBlue
-        case "synonyms": return Color(hex: 0x2BB3A3)
+        case "synonyms": return Color.lagoon
         case "origins": return Color(hex: 0x1F9D5C)
-        case "speeches": return Color(hex: 0x7B3F98)
+        case "speeches": return Color.plum
         case "quotes": return .accentPink
-        case "expressions": return Color(hex: 0xFF6800)
+        case "expressions": return Color.coral
         default:
             // The exercises take their theme's colour.
             if key.hasPrefix("w_") { return .brandBlue }
-            if key.hasPrefix("e_") { return Color(hex: 0xFF6800) }
+            if key.hasPrefix("e_") { return Color.coral }
             if key.hasPrefix("q_") { return .accentPink }
-            if key.hasPrefix("s_") { return Color(hex: 0x7B3F98) }
+            if key.hasPrefix("s_") { return Color.plum }
             return DuelPalette.saffron
         }
     }

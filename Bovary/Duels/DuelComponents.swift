@@ -13,7 +13,7 @@ enum DuelPalette {
     static let cream = Color.mist
     static let night = Color.ink
 
-    static let confetti: [Color] = [saffron, coral, navy, cream, Color(red: 0.36, green: 0.62, blue: 0.86)]
+    static let confetti: [Color] = [saffron, coral, navy, Color.lagoon, Color.skyLight]
 }
 
 extension Color {

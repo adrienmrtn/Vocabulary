@@ -49,7 +49,7 @@ enum DuelTopic: String, CaseIterable, Identifiable {
         switch self {
         case .mixed: return .brandBlue
         case .words: return .brandBlue
-        case .expressions: return Color(hex: 0xFF6800)
+        case .expressions: return Color.coral
         case .quotes: return .accentPink
         case .speeches: return .plum
         }

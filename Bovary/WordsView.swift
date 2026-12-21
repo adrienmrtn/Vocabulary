@@ -740,7 +740,7 @@ struct WordsView: View {
 
             Text(word.definition)
                 .font(.figtree(19))
-                .foregroundStyle(plain ? Color(hex: 0x4A5257) : theme.text.opacity(0.85))
+                .foregroundStyle(plain ? Color.muted : theme.text.opacity(0.85))
                 .multilineTextAlignment(.center)
                 .lineSpacing(3)
                 .lineLimit(4)
@@ -1295,7 +1295,7 @@ struct WordDetailView: View {
                     label("Its story")
                     Text(word.origin)
                         .font(.figtree(18))
-                        .foregroundStyle(Color(hex: 0x4A5257))
+                        .foregroundStyle(Color.muted)
                         .lineSpacing(3)
                         .fixedSize(horizontal: false, vertical: true)
                 }

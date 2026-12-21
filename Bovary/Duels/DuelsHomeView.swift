@@ -169,9 +169,14 @@ struct DuelsHomeView: View {
                             .dsStagger(4)
                     }
                 }
-                .padding(.horizontal, 24)
-                .padding(.top, 12)
+                .padding(.horizontal, 20)
                 .padding(.bottom, 120)
+            }
+            // The sky of the header runs up under the status bar, as on the other tabs.
+            .safeAreaInset(edge: .top, spacing: 0) {
+                Color.clear
+                    .frame(height: 0)
+                    .background(Color.skyBlue)
             }
             .refreshable { await refresh() }
             .onChange(of: scrollTopToken) { _, _ in
@@ -180,17 +185,15 @@ struct DuelsHomeView: View {
         }
     }
 
-    /// Le titre de l'onglet et, à droite, les trophées du joueur dans leur pastille.
+    /// Le titre de l'onglet sur le ciel bleu des autres onglets et, à droite, les trophées du
+    /// joueur dans leur pastille.
     private func pageHeader(_ home: DuelHome) -> some View {
-        HStack(alignment: .center, spacing: 12) {
-            Text(languageManager.text("tab.duels"))
-                .font(.slab(32))
-                .foregroundStyle(DS.ink)
-            Spacer()
+        ScreenHeader(title: languageManager.text("tab.duels")) {
             DuelTrophyCount(value: heroGain?.trophies ?? home.profile.trophies, size: 14)
                 .padding(.horizontal, 12)
                 .frame(height: 36)
-                .background(Capsule().fill(DS.accentTint))
+                .background(Capsule().fill(Color.white))
+                .overlay(Capsule().strokeBorder(Color.line, lineWidth: 1.5))
         }
     }
 
@@ -770,9 +773,7 @@ struct DuelsHomeView: View {
 
     private var failed: some View {
         VStack(spacing: 14) {
-            Image(systemName: "wifi.slash")
-                .font(.system(size: 30, weight: .semibold))
-                .foregroundStyle(DS.inkTertiary)
+            Mascot(size: 96, pose: "think")
             Text(languageManager.text("duel.load.failed"))
                 .font(DS.sans(.body, .medium))
                 .foregroundStyle(DS.inkSecondary)
@@ -800,9 +801,7 @@ struct DuelsHomeView: View {
     /// trophies and opponents on the server, so they need one. Apple or Google, right here.
     private var signInPrompt: some View {
         VStack(spacing: 14) {
-            Image(systemName: "person.crop.circle.badge.checkmark")
-                .font(.system(size: 34, weight: .semibold))
-                .foregroundStyle(DS.accent)
+            Mascot(size: 104, pose: "wave")
             Text(languageManager.text("duel.signin.title"))
                 .font(DS.title(.title3, .bold))
                 .foregroundStyle(DS.ink)

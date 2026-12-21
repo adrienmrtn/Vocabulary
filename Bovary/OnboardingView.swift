@@ -1228,7 +1228,7 @@ private struct LoginSheet: View {
                 .padding(.top, 34)
             Text(tr("Sign in to find your progress on all your devices."))
                 .font(.figtree(16))
-                .foregroundStyle(Color(hex: 0x4A5257))
+                .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 8)

@@ -467,7 +467,7 @@ struct DailyPage: View {
                             .frame(maxWidth: .infinity)
                             .frame(height: 34)
                             .background(Capsule().fill(item == index ? Color.brandBlue
-                                                       : (item < index ? Color.blueTint : Color(hex: 0xF9F4F2))))
+                                                       : (item < index ? Color.blueTint : Color.mist)))
                     }
                 }
                 .accessibilityHidden(true)
@@ -539,7 +539,7 @@ struct DailyPage: View {
                 }
                 Text(word.origin)
                     .font(.figtree(17))
-                    .foregroundStyle(Color(hex: 0x4A5257))
+                    .foregroundStyle(Color.muted)
                     .lineSpacing(7)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, 26)
@@ -1370,10 +1370,10 @@ struct RemindersPage: View {
                 }
             }
             .frame(height: 60)
-            Rectangle().fill(Color(hex: 0xF9F4F2)).frame(height: 1)
+            Rectangle().fill(Color.mist).frame(height: 1)
             DatePicker(tr("Start at"), selection: time($startMinutes), displayedComponents: .hourAndMinute)
                 .frame(height: 52)
-            Rectangle().fill(Color(hex: 0xF9F4F2)).frame(height: 1)
+            Rectangle().fill(Color.mist).frame(height: 1)
             DatePicker(tr("End at"), selection: time($endMinutes), displayedComponents: .hourAndMinute)
                 .frame(height: 52)
         }
@@ -1757,7 +1757,7 @@ struct ProfilePage: View {
                         levelTag(word.level)
                     }
                     .padding(.vertical, 10)
-                    .overlay(alignment: .top) { Rectangle().fill(Color(hex: 0xF9F4F2)).frame(height: 1) }
+                    .overlay(alignment: .top) { Rectangle().fill(Color.mist).frame(height: 1) }
                 }
             }
         }

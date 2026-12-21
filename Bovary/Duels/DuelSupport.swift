@@ -73,8 +73,9 @@ enum DS {
         }
     }
 
+    /// Duel titles use the app's page-title face, like the other tabs.
     static func title(_ style: Font.TextStyle, _ weight: Font.Weight = .semibold) -> Font {
-        .figtree(baseSize(for: style), weight)
+        .slab(baseSize(for: style), weight)
     }
 
     static func sans(_ style: Font.TextStyle, _ weight: Font.Weight = .regular) -> Font {
