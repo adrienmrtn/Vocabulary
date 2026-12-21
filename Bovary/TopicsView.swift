@@ -69,8 +69,7 @@ struct TopicsView: View {
                             Analytics.track("explore_filter_changed", ["filter": new.rawValue, "before": sectionRaw])
                             sectionRaw = new.rawValue
                             facet = nil
-                        }),
-                                  counts: counts)
+                        }))
                         .rise(0.03)
                     searchField
                         .rise(0.05)
@@ -96,12 +95,44 @@ struct TopicsView: View {
         }
     }
 
-    /// How many of each there are, under the names of the switch.
-    private var counts: [ExploreFilter: Int] {
-        [.words: LessonCatalog.of(.word).count,
-         .speeches: LessonCatalog.of(.speech).count,
-         .quotes: LessonCatalog.of(.quote).count,
-         .expressions: ExpressionCatalog.all.count]
+    /// What is still to read: a story read leaves the list for "Already read".
+    /// A search looks through everything, read or not.
+    private func unread(_ items: [Lesson]) -> [Lesson] {
+        trimmed.isEmpty ? items.filter { !readIDs.contains($0.id) } : items
+    }
+
+    private func unreadIdioms(_ items: [Idiom]) -> [Idiom] {
+        trimmed.isEmpty ? items.filter { !idiomsRead.contains($0.id) } : items
+    }
+
+    /// The title of a list with, at its end, the way to what was already read.
+    private func listHeader(_ title: String, archive: ReadArchive?) -> some View {
+        HStack(alignment: .center) {
+            SectionTitle(text: title)
+            if let archive, trimmed.isEmpty {
+                AlreadyReadLink(archive: archive)
+                    .padding(.top, 12)
+            }
+        }
+    }
+
+    /// The way to what was already read, alone on its line.
+    @ViewBuilder
+    private func archiveLink(_ archive: ReadArchive?) -> some View {
+        if let archive, trimmed.isEmpty {
+            HStack {
+                Spacer()
+                AlreadyReadLink(archive: archive)
+            }
+        }
+    }
+
+    private func lessonArchive(_ kind: Lesson.Kind) -> ReadArchive? {
+        LessonCatalog.of(kind).contains { readIDs.contains($0.id) } ? .lessons(kind) : nil
+    }
+
+    private var idiomArchive: ReadArchive? {
+        ExpressionCatalog.all.contains { idiomsRead.contains($0.id) } ? .expressions : nil
     }
 
     private var searchField: some View {
@@ -186,8 +217,8 @@ struct TopicsView: View {
             }
             let words = lessons(.word)
             if !words.isEmpty {
-                SectionTitle(text: "Word stories")
-                lessonList(words)
+                listHeader("Word stories", archive: lessonArchive(.word))
+                lessonList(unread(words))
             }
         }
     }
@@ -195,12 +226,13 @@ struct TopicsView: View {
     // MARK: Speeches, by era
 
     private var speechesSection: some View {
-        let items = lessons(.speech)
+        let items = unread(lessons(.speech))
         let eras = ExploreEra.allCases.filter { era in items.contains { ExploreEra.of($0) == era } }
         let shown = facet.flatMap(ExploreEra.init(rawValue:)).map { era in items.filter { ExploreEra.of($0) == era } } ?? items
         return VStack(spacing: 14) {
             SectionIntro(art: "obj_letter", title: "Speeches that changed history",
                          line: "Who spoke, what was at stake, and the words that carried the crowd.")
+            archiveLink(lessonArchive(.speech))
             if eras.count > 1 {
                 FacetChips(options: eras.map { (id: $0.rawValue, label: tr($0.title)) }, selection: $facet)
             }
@@ -209,10 +241,11 @@ struct TopicsView: View {
                 ForEach(eras, id: \.self) { era in
                     let group = items.filter { ExploreEra.of($0) == era }
                     VStack(alignment: .leading, spacing: 10) {
-                        GroupTitle(text: tr(era.title), count: group.count)
+                        GroupTitle(text: tr(era.title))
                         lessonList(group)
                     }
                 }
+                if eras.isEmpty { allRead }
             } else {
                 lessonList(shown)
             }
@@ -222,7 +255,7 @@ struct TopicsView: View {
     // MARK: Quotes, by author
 
     private var quotesSection: some View {
-        let items = lessons(.quote)
+        let items = unread(lessons(.quote))
         // The authors, those with the most quotations first.
         var tally: [String: Int] = [:]
         for lesson in items { tally[ExploreAuthor.of(lesson), default: 0] += 1 }
@@ -231,6 +264,7 @@ struct TopicsView: View {
         return VStack(spacing: 14) {
             SectionIntro(art: "obj_quill", title: "Words that stayed",
                          line: "The famous lines of your language: who wrote them, when, and why they work.")
+            archiveLink(lessonArchive(.quote))
             if authors.count > 1 {
                 FacetChips(options: authors.map { (id: $0, label: $0) }, selection: $facet)
             }
@@ -241,17 +275,18 @@ struct TopicsView: View {
     // MARK: Expressions, by theme
 
     private var expressionsSection: some View {
-        let items = idioms
+        let items = unreadIdioms(idioms)
         let themes = IdiomTheme.order.filter { theme in items.contains { $0.theme == theme } }
         let shown = facet.map { theme in items.filter { $0.theme == theme } } ?? items
         return VStack(spacing: 14) {
             SectionIntro(art: "obj_bubble", title: "The expressions of your language",
                          line: "Where they were born, what they meant then, and how to use them today.")
+            archiveLink(idiomArchive)
             if themes.count > 1 {
                 FacetChips(options: themes.map { (id: $0, label: tr(IdiomTheme.title($0))) }, selection: $facet)
             }
             if items.isEmpty {
-                nothing
+                if idiomArchive != nil && trimmed.isEmpty { allRead } else { nothing }
             } else {
                 LazyVStack(spacing: 10) {
                     ForEach(shown) { item in
@@ -274,7 +309,7 @@ struct TopicsView: View {
     @ViewBuilder
     private func lessonList(_ items: [Lesson]) -> some View {
         if items.isEmpty {
-            nothing
+            if trimmed.isEmpty && !readIDs.isEmpty { allRead } else { nothing }
         } else {
             LazyVStack(spacing: 10) {
                 ForEach(items) { lesson in
@@ -287,6 +322,24 @@ struct TopicsView: View {
                 }
             }
         }
+    }
+
+    /// Everything of a list was read: a word of praise, and where the stories went.
+    private var allRead: some View {
+        VStack(spacing: 10) {
+            Mascot(size: 110, pose: "cheer")
+                .accessibilityHidden(true)
+            Text(tr("You've read them all!"))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.ink)
+                .multilineTextAlignment(.center)
+            Text(tr("Find them again in Already read."))
+                .font(.figtree(15))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+        }
+        .padding(.top, 20)
+        .frame(maxWidth: .infinity)
     }
 
     private var nothing: some View {
@@ -314,11 +367,10 @@ struct TopicsView: View {
 
 // MARK: - The pieces of Explore
 
-/// The four sections of Explore, side by side: a drawing of the kit, the
-/// name and how many there are. The open one is filled in blue.
+/// The four sections of Explore, side by side: a drawing of the kit and the
+/// name. The open one is filled in blue.
 struct SectionSwitch: View {
     @Binding var selection: ExploreFilter
-    let counts: [ExploreFilter: Int]
 
     var body: some View {
         HStack(spacing: 6) {
@@ -340,9 +392,6 @@ struct SectionSwitch: View {
                             .font(.figtree(13, .bold))
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
-                        Text(verbatim: "\(counts[option] ?? 0)")
-                            .font(.figtree(11, .semibold))
-                            .opacity(0.7)
                     }
                     .foregroundStyle(on ? Color.white : Color.ink)
                     .frame(maxWidth: .infinity)
@@ -433,11 +482,10 @@ struct FacetChips: View {
     }
 }
 
-/// The title of a group in a list, with how many it holds.
+/// The title of a group in a list.
 struct GroupTitle: View {
     /// Already translated.
     let text: String
-    let count: Int
 
     var body: some View {
         HStack(alignment: .firstTextBaseline) {
@@ -445,12 +493,6 @@ struct GroupTitle: View {
                 .font(.slab(20))
                 .foregroundStyle(Color.ink)
             Spacer()
-            Text(verbatim: "\(count)")
-                .font(.figtree(14, .bold))
-                .foregroundStyle(Color.brandBlue)
-                .padding(.horizontal, 10)
-                .frame(height: 26)
-                .background(Capsule().fill(Color.blueTint))
         }
         .padding(.top, 6)
         .accessibilityAddTraits(.isHeader)
@@ -735,5 +777,118 @@ struct SectionTitle: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.top, 12)
             .accessibilityAddTraits(.isHeader)
+    }
+}
+
+// MARK: - Already read
+
+/// What a list of Explore keeps aside once read.
+enum ReadArchive: Hashable {
+    case lessons(Lesson.Kind)
+    case expressions
+
+    /// A key of the strings files.
+    var title: String {
+        switch self {
+        case .lessons(.word): return "Word stories"
+        case .lessons(.speech): return "Speeches"
+        case .lessons(.quote): return "Quotes"
+        case .lessons: return "Already read"
+        case .expressions: return "Expressions"
+        }
+    }
+}
+
+/// "Already read", at the end of a title: opens the stories read.
+struct AlreadyReadLink: View {
+    let archive: ReadArchive
+
+    var body: some View {
+        NavigationLink {
+            ReadArchiveScreen(archive: archive)
+        } label: {
+            HStack(spacing: 5) {
+                Image(systemName: "checkmark.circle.fill")
+                    .font(.system(size: 13, weight: .bold))
+                Text(tr("Already read"))
+                    .font(.figtree(14, .bold))
+                    .lineLimit(1)
+                Image(systemName: "chevron.forward")
+                    .font(.system(size: 11, weight: .bold))
+            }
+            .foregroundStyle(Color.brandBlue)
+            .padding(.horizontal, 12)
+            .frame(height: 32)
+            .background(Capsule().fill(Color.blueTint))
+            .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+    }
+}
+
+/// The stories of one list already read, to read again.
+struct ReadArchiveScreen: View {
+    let archive: ReadArchive
+
+    @State private var readIDs: Set<String> = LessonProgress.read
+    @State private var idiomsRead: Set<String> = ExpressionProgress.read
+    @State private var reading: Lesson?
+    @State private var idiom: Idiom?
+
+    private var lessons: [Lesson] {
+        guard case let .lessons(kind) = archive else { return [] }
+        return LessonCatalog.of(kind).filter { readIDs.contains($0.id) }
+    }
+
+    private var idioms: [Idiom] {
+        guard case .expressions = archive else { return [] }
+        return ExpressionCatalog.all.filter { idiomsRead.contains($0.id) }
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                Text(tr(archive.title))
+                    .font(.serif(24))
+                    .foregroundStyle(Color.ink)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                LazyVStack(spacing: 10) {
+                    ForEach(lessons) { lesson in
+                        Button {
+                            Haptics.tap()
+                            Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue,
+                                                              "source": "explore_read"])
+                            reading = lesson
+                        } label: {
+                            LessonRow(lesson: lesson, read: true)
+                        }
+                        .buttonStyle(PressStyle())
+                    }
+                    ForEach(idioms) { item in
+                        Button {
+                            Haptics.tap()
+                            Analytics.track("expression_opened", ["id": item.id, "source": "explore_read"])
+                            idiom = item
+                        } label: {
+                            IdiomRow(item: item, read: true)
+                        }
+                        .buttonStyle(PressStyle())
+                    }
+                }
+            }
+            .foregroundStyle(Color.ink)
+            .padding(.horizontal, 20)
+            .padding(.top, 8)
+            .padding(.bottom, 24)
+        }
+        .background(Color.cream)
+        .navigationTitle(tr("Already read"))
+        .navigationBarTitleDisplayMode(.inline)
+        .fullScreenCover(item: $reading, onDismiss: { readIDs = LessonProgress.read }) { lesson in
+            LessonView(lesson: lesson)
+        }
+        .fullScreenCover(item: $idiom, onDismiss: { idiomsRead = ExpressionProgress.read }) { item in
+            ExpressionStoryView(item: item)
+        }
     }
 }
