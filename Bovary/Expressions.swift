@@ -156,6 +156,8 @@ enum ExpressionProgress {
 struct ExpressionPage: View {
     let item: Idiom
     let theme: AppTheme
+    /// The room kept free at the bottom for the tab bar.
+    var bottomRoom: CGFloat = 92
     let open: () -> Void
 
     @State private var picked: Int?
@@ -164,10 +166,14 @@ struct ExpressionPage: View {
     var body: some View {
         let choices = ExpressionCatalog.choices(for: item)
         VStack(spacing: 0) {
-            Spacer(minLength: 70)
+            Spacer(minLength: 60)
+            Image(IdiomTheme.art(item.theme))
+                .resizable()
+                .scaledToFit()
+                .frame(width: 64, height: 64)
+                .padding(.bottom, 10)
+                .accessibilityHidden(true)
             HStack(spacing: 8) {
-                Image(systemName: item.symbol)
-                    .font(.system(size: 13, weight: .bold))
                 Text(tr("Expression").uppercased())
                     .font(.system(size: 12, weight: .bold))
                     .tracking(2)
@@ -259,8 +265,8 @@ struct ExpressionPage: View {
             Spacer(minLength: 16)
             Image(systemName: "chevron.compact.down")
                 .font(.system(size: 26, weight: .semibold))
-                .opacity(0.35)
-                .padding(.bottom, 92)
+                .opacity(0.45)
+                .padding(.bottom, bottomRoom)
                 .accessibilityHidden(true)
         }
         .foregroundStyle(theme.text)
@@ -382,7 +388,7 @@ struct ExpressionStoryView: View {
             HStack(spacing: 5) {
                 ForEach(0..<max(steps, 1), id: \.self) { index in
                     Capsule()
-                        .fill(index < done ? item.color : Color.line)
+                        .fill(index < done ? Color.brandBlue : Color.line)
                         .frame(height: 6)
                 }
             }
@@ -397,23 +403,31 @@ struct ExpressionStoryView: View {
     private var hero: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 10) {
-                IconDisc(symbol: item.symbol, color: item.color, size: 46)
+                Image(IdiomTheme.art(item.theme))
+                    .resizable()
+                    .scaledToFit()
+                    .padding(7)
+                    .frame(width: 50, height: 50)
+                    .background(Circle().fill(Color.blueTint))
+                    .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(item.era.uppercased())
                         .font(.system(size: 12, weight: .bold))
                         .tracking(1.2)
-                        .foregroundStyle(item.color)
+                        .foregroundStyle(Color.brandBlue)
                     Text(levelName)
                         .font(.system(size: 13, weight: .semibold))
                         .foregroundStyle(Color.muted)
                 }
             }
+            TagPill(text: tr("Expression"), fill: Color.blueTint)
             Text(item.expression)
-                .font(.serif(38))
+                .font(.slab(36))
                 .fixedSize(horizontal: false, vertical: true)
-            Text(item.meaning)
-                .font(.serif(19, weight: .medium))
-                .foregroundStyle(Color.ink.opacity(0.72))
+            Text(item.hook)
+                .font(.serif(20, weight: .medium))
+                .italic()
+                .foregroundStyle(Color.ink.opacity(0.75))
                 .fixedSize(horizontal: false, vertical: true)
         }
         .opacity(heroIn ? 1 : 0)
@@ -438,7 +452,7 @@ struct ExpressionStoryView: View {
                             .font(.system(size: 14, weight: .bold))
                             .foregroundStyle(.white)
                             .frame(width: 28, height: 28)
-                            .background(Circle().fill(item.color))
+                            .background(Circle().fill(Color.brandBlue))
                         Text(chapter.title)
                             .font(.serif(22))
                             .fixedSize(horizontal: false, vertical: true)
@@ -461,30 +475,44 @@ struct ExpressionStoryView: View {
     private var after: some View {
         VStack(alignment: .leading, spacing: 18) {
             VStack(alignment: .leading, spacing: 10) {
-                Label(tr("Today"), systemImage: "quote.bubble.fill")
+                Label(tr("What it means"), systemImage: "text.book.closed.fill")
                     .font(.system(size: 13, weight: .bold))
-                    .foregroundStyle(item.color)
-                Text(item.today)
-                    .font(.serif(19, weight: .medium))
+                    .foregroundStyle(Color.brandBlue)
+                Text(item.meaning)
+                    .font(.slab(21))
                     .fixedSize(horizontal: false, vertical: true)
-                ForEach(item.examples, id: \.self) { example in
-                    HStack(alignment: .top, spacing: 10) {
-                        Capsule().fill(item.color).frame(width: 3)
-                        Text(example)
-                            .font(.serif(18, weight: .medium))
-                            .italic()
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    .padding(.top, 2)
-                }
+                Text(item.today)
+                    .font(.serif(18, weight: .medium))
+                    .foregroundStyle(Color.ink.opacity(0.8))
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .padding(18)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .card()
+            .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.blueTint))
+            if !item.examples.isEmpty {
+                VStack(alignment: .leading, spacing: 10) {
+                    Label(tr("In a sentence"), systemImage: "quote.bubble.fill")
+                        .font(.system(size: 13, weight: .bold))
+                        .foregroundStyle(Color.brandBlue)
+                    ForEach(item.examples, id: \.self) { example in
+                        HStack(alignment: .top, spacing: 10) {
+                            Capsule().fill(Color.brandBlue).frame(width: 3)
+                            Text(example)
+                                .font(.serif(18, weight: .medium))
+                                .italic()
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .padding(.top, 2)
+                    }
+                }
+                .padding(18)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .card()
+            }
             if let quiz = item.quiz {
                 quizCard(quiz)
             }
-            ShareLink(item: "\(item.expression) — \(item.meaning)\n\n\(item.story.first?.text ?? "")") {
+            ShareLink(item: "« \(item.expression) »\n\(item.meaning)\n\n\(item.story.first?.text ?? "")\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)") {
                 HStack(spacing: 8) {
                     Image(systemName: "square.and.arrow.up")
                     Text(tr("Share"))

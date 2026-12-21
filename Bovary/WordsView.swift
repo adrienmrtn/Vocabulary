@@ -48,6 +48,8 @@ struct WordsView: View {
     @State private var serial = 0
     @State private var wordCursor = 0
     @State private var storyCursor = 0
+    /// How far the endless part of the feed went in the expressions.
+    @State private var idiomCursor = 0
 
     var body: some View {
         let theme = AppTheme.at(themeIndex)
@@ -134,7 +136,7 @@ struct WordsView: View {
         .sheet(item: $saving) { word in
             SaveToCollectionSheet(lemma: word.text)
         }
-        .fullScreenCover(item: $story) { idiom in
+        .fullScreenCover(item: $story, onDismiss: storyClosed) { idiom in
             ExpressionStoryView(item: idiom)
         }
         .fullScreenCover(item: $lesson, onDismiss: moveOn) { lesson in
@@ -170,13 +172,16 @@ struct WordsView: View {
         // An empty feed is read again: a favorite may have been added meanwhile.
         guard loaded != key || words.isEmpty else { return }
         words = filter.words()
-        // The feed is made of illustrated lessons only: no expression pages.
-        idioms = []
+        // Expressions of the language come in among the lessons, in the
+        // unfiltered feed only.
         if case .everything = filter.kind {
             lessons = LessonCatalog.today()
+            idioms = ExpressionCatalog.today(count: 8, level: WordDifficulty.level)
         } else {
             lessons = []
+            idioms = []
         }
+        idiomCursor = 0
         serial = 0
         wordCursor = 0
         storyCursor = lessons.isEmpty ? 0 : min(3, lessons.count)
@@ -190,6 +195,17 @@ struct WordsView: View {
             viewing = nil
             logView(first.text)
         }
+    }
+
+    /// Back from the story of an expression: read to its end, the feed
+    /// slides on to the next page, as after a lesson.
+    private func storyClosed() {
+        guard let opened = openedItem, opened.hasPrefix(FeedItem.idiomPrefix) else { return }
+        var id = String(opened.dropFirst(FeedItem.idiomPrefix.count))
+        if let mark = id.firstIndex(of: "#") { id = String(id[..<mark]) }
+        guard ExpressionProgress.read.contains(id) else { return }
+        completed = opened
+        moveOn()
     }
 
     /// Back from a lesson read to its end: the feed slides on to the next page
@@ -228,6 +244,16 @@ struct WordsView: View {
                 serial += 1
                 added.append(.again(.lesson(stories[storyCursor % stories.count]), serial))
                 storyCursor += 1
+            }
+            // An expression of the language every five pages or so, unread ones first.
+            if step == 4 || step == 9 {
+                let expressions = ExpressionCatalog.today(count: ExpressionCatalog.all.count,
+                                                          level: WordDifficulty.level)
+                if !expressions.isEmpty {
+                    serial += 1
+                    added.append(.again(.idiom(expressions[(idioms.count + idiomCursor) % expressions.count]), serial))
+                    idiomCursor += 1
+                }
             }
         }
         wordCursor += 10
@@ -439,7 +465,7 @@ struct WordsView: View {
             if shown % 6 == 3, let next = stories.popFirst() {
                 result.append(.lesson(next))
             }
-            if shown % 4 == 0, let next = pending.popFirst() {
+            if shown % 5 == 0, let next = pending.popFirst() {
                 result.append(.idiom(next))
             }
         }
@@ -478,7 +504,8 @@ struct WordsView: View {
                             case let .word(word):
                                 page(word, theme: theme, room: room)
                             case let .idiom(idiom):
-                                ExpressionPage(item: idiom, theme: theme) {
+                                ExpressionPage(item: idiom, theme: theme, bottomRoom: room) {
+                                    openedItem = item.id
                                     story = idiom
                                 }
                             case .again:

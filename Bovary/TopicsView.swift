@@ -1,15 +1,21 @@
 import SwiftUI
 
-/// The Explore tab: the member's lists, the topics, and since 1.1 every
-/// lesson by kind (words, great speeches, famous quotations), narrowed by a
-/// row of filters and by the search field.
+/// The Explore tab, in four: words (the member's lists, the topics and every
+/// word lesson), great speeches by era, famous quotations by author, and the
+/// expressions of the language by the world they were born in. One search
+/// field narrows whichever is open.
 struct TopicsView: View {
     @State private var query = ""
-    @State private var filter: ExploreFilter = .all
+    @AppStorage("exploreSection") private var sectionRaw = ExploreFilter.words.rawValue
     /// The lesson opened from a list.
     @State private var reading: Lesson?
-    /// The lessons already read, read again each time a lesson closes.
+    /// The expression opened from a list.
+    @State private var idiom: Idiom?
+    /// What was already read, read again each time something closes.
     @State private var readIDs: Set<String> = LessonProgress.read
+    @State private var idiomsRead: Set<String> = ExpressionProgress.read
+    /// The narrowing inside a section: an era, an author or a theme.
+    @State private var facet: String?
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
@@ -19,8 +25,13 @@ struct TopicsView: View {
         ("History", "iso_history")
     ]
 
+    private var section: ExploreFilter {
+        ExploreFilter(rawValue: sectionRaw) ?? .words
+    }
+
+    private var trimmed: String { query.trimmingCharacters(in: .whitespaces) }
+
     private var topics: [Topic] {
-        let trimmed = query.trimmingCharacters(in: .whitespaces)
         guard !trimmed.isEmpty else { return Topic.all }
         // The name as the member reads it, whatever its case and accents.
         return Topic.all.filter {
@@ -28,19 +39,9 @@ struct TopicsView: View {
         }
     }
 
-    /// The filters with something behind them: a language whose lessons have
-    /// no quotation yet shows no "Quotes".
-    private var filters: [ExploreFilter] {
-        ExploreFilter.allCases.filter { option in
-            guard let kind = option.kind else { return true }
-            return !LessonCatalog.of(kind).isEmpty
-        }
-    }
-
     /// The lessons of a kind that match the search, by title, author or meaning.
     private func lessons(_ kind: Lesson.Kind) -> [Lesson] {
         let all = LessonCatalog.of(kind)
-        let trimmed = query.trimmingCharacters(in: .whitespaces)
         guard !trimmed.isEmpty else { return all }
         return all.filter {
             $0.title.localizedStandardContains(trimmed) || $0.hand.localizedStandardContains(trimmed)
@@ -48,28 +49,34 @@ struct TopicsView: View {
         }
     }
 
+    /// The expressions that match the search, by the words or their meaning.
+    private var idioms: [Idiom] {
+        let all = ExpressionCatalog.all
+        guard !trimmed.isEmpty else { return all }
+        return all.filter {
+            $0.expression.localizedStandardContains(trimmed) || $0.meaning.localizedStandardContains(trimmed)
+        }
+    }
+
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
-                    ScreenHeader(title: "Explore topics")
-                    HStack(spacing: 10) {
-                        Image(systemName: "magnifyingglass")
-                            .foregroundStyle(Color.muted)
-                        TextField(tr("Search"), text: $query)
-                            .textInputAutocapitalization(.never)
-                            .autocorrectionDisabled()
-                    }
-                    .padding(.horizontal, 16)
-                    .frame(height: 50)
-                    .background(Capsule().fill(Color.white))
-                    .overlay(Capsule().strokeBorder(Color.line.opacity(0.8), lineWidth: 1))
-                    .shadow(color: Color.ink.opacity(0.05), radius: 12, y: 5)
-                    .rise(0.04)
-                    FilterChips(options: filters, selection: $filter,
-                                title: { $0.title }, art: { $0.art })
-                        .rise(0.06)
+                    ScreenHeader(title: "Explore")
+                    SectionSwitch(selection: Binding(
+                        get: { section },
+                        set: { new in
+                            Analytics.track("explore_filter_changed", ["filter": new.rawValue, "before": sectionRaw])
+                            sectionRaw = new.rawValue
+                            facet = nil
+                        }),
+                                  counts: counts)
+                        .rise(0.03)
+                    searchField
+                        .rise(0.05)
                     content
+                        .id(section)
+                        .transition(.opacity)
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
@@ -79,136 +86,195 @@ struct TopicsView: View {
             .fullScreenCover(item: $reading, onDismiss: { readIDs = LessonProgress.read }) { lesson in
                 LessonView(lesson: lesson)
             }
-            .onAppear { readIDs = LessonProgress.read }
-            .onChange(of: filter) { old, new in
-                Analytics.track("explore_filter_changed", ["filter": new.rawValue, "before": old.rawValue])
+            .fullScreenCover(item: $idiom, onDismiss: { idiomsRead = ExpressionProgress.read }) { item in
+                ExpressionStoryView(item: item)
+            }
+            .onAppear {
+                readIDs = LessonProgress.read
+                idiomsRead = ExpressionProgress.read
             }
         }
     }
 
-    /// What the chosen filter shows.
+    /// How many of each there are, under the names of the switch.
+    private var counts: [ExploreFilter: Int] {
+        [.words: LessonCatalog.of(.word).count,
+         .speeches: LessonCatalog.of(.speech).count,
+         .quotes: LessonCatalog.of(.quote).count,
+         .expressions: ExpressionCatalog.all.count]
+    }
+
+    private var searchField: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "magnifyingglass")
+                .foregroundStyle(Color.muted)
+            TextField(tr("Search"), text: $query)
+                .textInputAutocapitalization(.never)
+                .autocorrectionDisabled()
+            if !query.isEmpty {
+                Button {
+                    query = ""
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .foregroundStyle(Color.muted)
+                }
+                .accessibilityLabel(tr("Close"))
+            }
+        }
+        .padding(.horizontal, 16)
+        .frame(height: 50)
+        .background(Capsule().fill(Color.white))
+        .overlay(Capsule().strokeBorder(Color.line.opacity(0.8), lineWidth: 1))
+        .shadow(color: Color.ink.opacity(0.05), radius: 12, y: 5)
+    }
+
+    /// What the open section shows.
     @ViewBuilder
     private var content: some View {
-        if let kind = filter.kind {
-            lessonList(kind)
-        } else if filter == .topics {
-            topicGrid
-        } else {
-            everything
+        switch section {
+        case .words: wordsSection
+        case .speeches: speechesSection
+        case .quotes: quotesSection
+        case .expressions: expressionsSection
         }
     }
 
-    /// Everything: the member's lists, the topics, then a row of each kind of lesson.
-    private var everything: some View {
+    // MARK: Words
+
+    private var wordsSection: some View {
         VStack(spacing: 16) {
-            LazyVGrid(columns: columns, spacing: 10) {
-                ForEach(shortcuts, id: \.title) { shortcut in
-                    NavigationLink {
-                        destination(for: shortcut.title)
-                    } label: {
-                        HStack(spacing: 10) {
-                            FitImage(name: shortcut.image)
-                                .frame(width: 46, height: 46)
-                            Text(tr(shortcut.title))
-                                .font(.system(size: 16, weight: .medium))
-                                .foregroundStyle(Color.ink)
-                                .multilineTextAlignment(.leading)
-                                .lineLimit(2)
-                                .minimumScaleFactor(0.85)
-                            Spacer(minLength: 0)
-                        }
-                        .padding(.leading, 8)
-                        .padding(.trailing, 10)
-                        .frame(height: 64)
-                        .card()
-                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-                    }
-                    .buttonStyle(PressStyle())
-                }
-            }
-            .rise(0.08)
-
-            SectionTitle(text: "About ourselves")
-                .rise(0.12)
-
-            topicGrid
-
-            carousel("Great speeches", kind: .speech, more: .speeches)
-                .rise(0.2)
-            carousel("Famous quotes", kind: .quote, more: .quotes)
-                .rise(0.24)
-        }
-    }
-
-    private var topicGrid: some View {
-        LazyVGrid(columns: columns, spacing: 10) {
-            ForEach(topics) { topic in
-                TopicLink(topic: topic) {
-                    TopicScreen(topic: topic)
-                } label: {
-                    TopicTile(topic: topic)
-                }
-            }
-        }
-        .rise(0.16)
-    }
-
-    /// A row of lessons of one kind that scrolls sideways, and the way to all of them.
-    @ViewBuilder
-    private func carousel(_ title: String, kind: Lesson.Kind, more: ExploreFilter) -> some View {
-        let items = lessons(kind)
-        if !items.isEmpty {
-            VStack(alignment: .leading, spacing: 10) {
-                HStack(alignment: .lastTextBaseline) {
-                    SectionTitle(text: title)
-                    Button {
-                        Haptics.select()
-                        withAnimation(.easeInOut(duration: 0.2)) { filter = more }
-                    } label: {
-                        Text(tr("See all"))
-                            .font(.figtree(15, .semibold))
-                            .foregroundStyle(Color.brandBlue)
-                            .fixedSize()
-                    }
-                    .buttonStyle(PressStyle())
-                }
-                ScrollView(.horizontal) {
-                    LazyHStack(spacing: 10) {
-                        ForEach(items) { lesson in
-                            Button {
-                                open(lesson, source: "explore_row")
-                            } label: {
-                                LessonCard(lesson: lesson, read: readIDs.contains(lesson.id))
+            if trimmed.isEmpty {
+                LazyVGrid(columns: columns, spacing: 10) {
+                    ForEach(shortcuts, id: \.title) { shortcut in
+                        NavigationLink {
+                            destination(for: shortcut.title)
+                        } label: {
+                            HStack(spacing: 10) {
+                                FitImage(name: shortcut.image)
+                                    .frame(width: 46, height: 46)
+                                Text(tr(shortcut.title))
+                                    .font(.figtree(16, .medium))
+                                    .foregroundStyle(Color.ink)
+                                    .multilineTextAlignment(.leading)
+                                    .lineLimit(2)
+                                    .minimumScaleFactor(0.85)
+                                Spacer(minLength: 0)
                             }
-                            .buttonStyle(PressStyle())
+                            .padding(.leading, 8)
+                            .padding(.trailing, 10)
+                            .frame(height: 64)
+                            .card()
+                            .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                        }
+                        .buttonStyle(PressStyle())
+                    }
+                }
+                .rise(0.08)
+            }
+            if !topics.isEmpty {
+                SectionTitle(text: "Topics")
+                LazyVGrid(columns: columns, spacing: 10) {
+                    ForEach(topics) { topic in
+                        TopicLink(topic: topic) {
+                            TopicScreen(topic: topic)
+                        } label: {
+                            TopicTile(topic: topic)
                         }
                     }
-                    .padding(.horizontal, 20)
                 }
-                .scrollIndicators(.hidden)
-                .padding(.horizontal, -20)
+                .rise(0.12)
+            }
+            let words = lessons(.word)
+            if !words.isEmpty {
+                SectionTitle(text: "Word stories")
+                lessonList(words)
             }
         }
     }
 
-    /// Every lesson of one kind, one under the other.
-    @ViewBuilder
-    private func lessonList(_ kind: Lesson.Kind) -> some View {
-        let items = lessons(kind)
-        if items.isEmpty {
-            VStack(spacing: 12) {
-                Image("mascot_think")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(height: 150)
-                    .accessibilityHidden(true)
-                Text(tr("Nothing here yet"))
-                    .font(.serif(20, weight: .medium))
-                    .foregroundStyle(Color.muted)
-                    .multilineTextAlignment(.center)
+    // MARK: Speeches, by era
+
+    private var speechesSection: some View {
+        let items = lessons(.speech)
+        let eras = ExploreEra.allCases.filter { era in items.contains { ExploreEra.of($0) == era } }
+        let shown = facet.flatMap(ExploreEra.init(rawValue:)).map { era in items.filter { ExploreEra.of($0) == era } } ?? items
+        return VStack(spacing: 14) {
+            SectionIntro(art: "obj_letter", title: "Speeches that changed history",
+                         line: "Who spoke, what was at stake, and the words that carried the crowd.")
+            if eras.count > 1 {
+                FacetChips(options: eras.map { (id: $0.rawValue, label: tr($0.title)) }, selection: $facet)
             }
-            .padding(.top, 30)
-            .frame(maxWidth: .infinity)
+            if facet == nil && trimmed.isEmpty {
+                // Era by era, oldest first.
+                ForEach(eras, id: \.self) { era in
+                    let group = items.filter { ExploreEra.of($0) == era }
+                    VStack(alignment: .leading, spacing: 10) {
+                        GroupTitle(text: tr(era.title), count: group.count)
+                        lessonList(group)
+                    }
+                }
+            } else {
+                lessonList(shown)
+            }
+        }
+    }
+
+    // MARK: Quotes, by author
+
+    private var quotesSection: some View {
+        let items = lessons(.quote)
+        // The authors, those with the most quotations first.
+        var tally: [String: Int] = [:]
+        for lesson in items { tally[ExploreAuthor.of(lesson), default: 0] += 1 }
+        let authors = tally.keys.sorted { (tally[$0] ?? 0, $1) > (tally[$1] ?? 0, $0) }
+        let shown = facet.map { name in items.filter { ExploreAuthor.of($0) == name } } ?? items
+        return VStack(spacing: 14) {
+            SectionIntro(art: "obj_quill", title: "Words that stayed",
+                         line: "The famous lines of your language: who wrote them, when, and why they work.")
+            if authors.count > 1 {
+                FacetChips(options: authors.map { (id: $0, label: $0) }, selection: $facet)
+            }
+            lessonList(shown)
+        }
+    }
+
+    // MARK: Expressions, by theme
+
+    private var expressionsSection: some View {
+        let items = idioms
+        let themes = IdiomTheme.order.filter { theme in items.contains { $0.theme == theme } }
+        let shown = facet.map { theme in items.filter { $0.theme == theme } } ?? items
+        return VStack(spacing: 14) {
+            SectionIntro(art: "obj_bubble", title: "The expressions of your language",
+                         line: "Where they were born, what they meant then, and how to use them today.")
+            if themes.count > 1 {
+                FacetChips(options: themes.map { (id: $0, label: tr(IdiomTheme.title($0))) }, selection: $facet)
+            }
+            if items.isEmpty {
+                nothing
+            } else {
+                LazyVStack(spacing: 10) {
+                    ForEach(shown) { item in
+                        Button {
+                            Haptics.tap()
+                            Analytics.track("expression_opened", ["id": item.id, "source": "explore"])
+                            idiom = item
+                        } label: {
+                            IdiomRow(item: item, read: idiomsRead.contains(item.id))
+                        }
+                        .buttonStyle(PressStyle())
+                    }
+                }
+            }
+        }
+    }
+
+    // MARK: Lists
+
+    @ViewBuilder
+    private func lessonList(_ items: [Lesson]) -> some View {
+        if items.isEmpty {
+            nothing
         } else {
             LazyVStack(spacing: 10) {
                 ForEach(items) { lesson in
@@ -223,10 +289,313 @@ struct TopicsView: View {
         }
     }
 
+    private var nothing: some View {
+        VStack(spacing: 12) {
+            Image("mascot_think")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 150)
+                .accessibilityHidden(true)
+            Text(tr("Nothing here yet"))
+                .font(.serif(20, weight: .medium))
+                .foregroundStyle(Color.muted)
+                .multilineTextAlignment(.center)
+        }
+        .padding(.top, 30)
+        .frame(maxWidth: .infinity)
+    }
+
     private func open(_ lesson: Lesson, source: String) {
         Haptics.tap()
         Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": source])
         reading = lesson
+    }
+}
+
+// MARK: - The pieces of Explore
+
+/// The four sections of Explore, side by side: a drawing of the kit, the
+/// name and how many there are. The open one is filled in blue.
+struct SectionSwitch: View {
+    @Binding var selection: ExploreFilter
+    let counts: [ExploreFilter: Int]
+
+    var body: some View {
+        HStack(spacing: 6) {
+            ForEach(ExploreFilter.allCases, id: \.self) { option in
+                let on = option == selection
+                Button {
+                    guard !on else { return }
+                    Haptics.select()
+                    withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { selection = option }
+                } label: {
+                    VStack(spacing: 4) {
+                        Image(option.art)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 34, height: 34)
+                            .scaleEffect(on ? 1.08 : 1)
+                            .accessibilityHidden(true)
+                        Text(tr(option.title))
+                            .font(.figtree(13, .bold))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.7)
+                        Text(verbatim: "\(counts[option] ?? 0)")
+                            .font(.figtree(11, .semibold))
+                            .opacity(0.7)
+                    }
+                    .foregroundStyle(on ? Color.white : Color.ink)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 10)
+                    .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .fill(on ? Color.brandBlue : Color.white))
+                    .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .strokeBorder(on ? Color.clear : Color.line.opacity(0.8), lineWidth: 1))
+                    .shadow(color: Color.blueDark.opacity(on ? 0.22 : 0.05), radius: on ? 10 : 6, y: 4)
+                    .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                }
+                .buttonStyle(PressStyle())
+                .accessibilityAddTraits(on ? .isSelected : [])
+            }
+        }
+    }
+}
+
+/// What a section is about: a drawing, a title and a line, on soft blue.
+struct SectionIntro: View {
+    let art: String
+    /// Keys of the strings files.
+    let title: String
+    let line: String
+
+    var body: some View {
+        HStack(spacing: 14) {
+            Image(art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 56, height: 56)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(tr(title))
+                    .font(.slab(19))
+                    .foregroundStyle(Color.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(tr(line))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(14)
+        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.blueTint))
+    }
+}
+
+/// A row of chips that narrows a section: "All" and each era, author or theme.
+/// The labels come already translated; a tap on the open one opens all again.
+struct FacetChips: View {
+    let options: [(id: String, label: String)]
+    @Binding var selection: String?
+
+    var body: some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: 8) {
+                chip(nil, tr("All"))
+                ForEach(options, id: \.id) { option in
+                    chip(option.id, option.label)
+                }
+            }
+            .padding(.horizontal, 20)
+            .padding(.vertical, 2)
+        }
+        .scrollIndicators(.hidden)
+        .padding(.horizontal, -20)
+    }
+
+    private func chip(_ id: String?, _ label: String) -> some View {
+        let on = selection == id
+        return Button {
+            Haptics.select()
+            withAnimation(.easeInOut(duration: 0.2)) { selection = on ? nil : id }
+        } label: {
+            Text(label)
+                .font(.figtree(14, .semibold))
+                .lineLimit(1)
+                .foregroundStyle(on ? Color.white : Color.ink)
+                .padding(.horizontal, 14)
+                .frame(height: 36)
+                .background(Capsule().fill(on ? Color.blueDark : Color.white))
+                .overlay(Capsule().strokeBorder(on ? Color.clear : Color.line, lineWidth: 1))
+                .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
+    }
+}
+
+/// The title of a group in a list, with how many it holds.
+struct GroupTitle: View {
+    /// Already translated.
+    let text: String
+    let count: Int
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(text)
+                .font(.slab(20))
+                .foregroundStyle(Color.ink)
+            Spacer()
+            Text(verbatim: "\(count)")
+                .font(.figtree(14, .bold))
+                .foregroundStyle(Color.brandBlue)
+                .padding(.horizontal, 10)
+                .frame(height: 26)
+                .background(Capsule().fill(Color.blueTint))
+        }
+        .padding(.top, 6)
+        .accessibilityAddTraits(.isHeader)
+    }
+}
+
+/// An expression in a list: the world it was born in, the words, what they
+/// mean, and the green tick once its story was read.
+struct IdiomRow: View {
+    let item: Idiom
+    var read = false
+
+    var body: some View {
+        HStack(spacing: 14) {
+            Image(IdiomTheme.art(item.theme))
+                .resizable()
+                .scaledToFit()
+                .padding(10)
+                .frame(width: 64, height: 64)
+                .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.blueTint))
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(item.era)
+                    .font(.figtree(12, .semibold))
+                    .foregroundStyle(Color.brandBlue)
+                    .lineLimit(1)
+                Text(item.expression)
+                    .font(.serif(18))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.leading)
+                    .lineLimit(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(item.meaning)
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+                    .multilineTextAlignment(.leading)
+                    .lineLimit(2)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            HStack(spacing: 8) {
+                if read { ReadTick() }
+                Image(systemName: "chevron.forward")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(Color.muted)
+                    .accessibilityHidden(true)
+            }
+        }
+        .padding(10)
+        .padding(.trailing, 6)
+        .card()
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+    }
+}
+
+/// The worlds the expressions were born in, in the order they are offered.
+enum IdiomTheme {
+    static let order = ["court", "war", "sea", "farm", "kitchen", "trade", "stage", "church"]
+
+    /// A key of the strings files.
+    static func title(_ theme: String) -> String {
+        switch theme {
+        case "court": return "Court and kings"
+        case "war": return "War"
+        case "sea": return "The sea"
+        case "farm": return "The countryside"
+        case "kitchen": return "The kitchen"
+        case "trade": return "Trade and money"
+        case "stage": return "The stage"
+        case "church": return "The church"
+        default: return "Other"
+        }
+    }
+
+    /// A drawing of the kit for the theme.
+    static func art(_ theme: String) -> String {
+        switch theme {
+        case "court": return "obj_lorgnette"
+        case "war": return "obj_trophy"
+        case "sea": return "obj_letter"
+        case "farm": return "obj_rose"
+        case "kitchen": return "obj_flame"
+        case "trade": return "obj_idea"
+        case "stage": return "obj_bubble"
+        case "church": return "obj_book"
+        default: return "obj_quill"
+        }
+    }
+}
+
+/// The great eras the speeches are grouped by, from the year in their byline.
+enum ExploreEra: String, CaseIterable, Hashable {
+    case antiquity, medieval, classical, nineteenth, modern, undated
+
+    /// A key of the strings files.
+    var title: String {
+        switch self {
+        case .antiquity: return "Antiquity"
+        case .medieval: return "Middle Ages and Renaissance"
+        case .classical: return "17th and 18th centuries"
+        case .nineteenth: return "19th century"
+        case .modern: return "20th century and after"
+        case .undated: return "Other"
+        }
+    }
+
+    /// The era of a lesson: the first year in its byline ("Danton, 1792"),
+    /// read in any script's digits. A year under 500 is antiquity, whether
+    /// the byline says "BC" in its language or not.
+    static func of(_ lesson: Lesson) -> ExploreEra {
+        let text = lesson.hand
+        var digits = ""
+        var year: Int?
+        for character in text + " " {
+            if let value = character.wholeNumberValue, (0...9).contains(value) {
+                digits.append(String(value))
+            } else {
+                if digits.count >= 2 && digits.count <= 4, let number = Int(digits) {
+                    year = number
+                    break
+                }
+                digits = ""
+            }
+        }
+        guard let year else { return .undated }
+        switch year {
+        case ..<500: return .antiquity
+        case ..<1600: return .medieval
+        case ..<1800: return .classical
+        case ..<1900: return .nineteenth
+        default: return .modern
+        }
+    }
+}
+
+/// Who a quotation is by: its byline without the year ("Voltaire, 1759").
+enum ExploreAuthor {
+    static func of(_ lesson: Lesson) -> String {
+        let hand = lesson.hand
+        let separators: [Character] = [",", "，", "、", "،", "("]
+        if let cut = hand.firstIndex(where: { separators.contains($0) }) {
+            let name = hand[..<cut].trimmingCharacters(in: .whitespaces)
+            if !name.isEmpty { return name }
+        }
+        return hand.trimmingCharacters(in: .whitespaces)
     }
 }
 
