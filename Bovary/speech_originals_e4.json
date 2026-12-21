@@ -61,5 +61,68 @@
    "en": "I belong to a small country. A rocky promontory in the Mediterranean…",
    "fr": "J’appartiens à un petit pays. Un promontoire rocheux en Méditerranée…"
   }
+ },
+ "ru-nevsky-neva": {
+  "lang": "ru",
+  "full": false,
+  "text": "Не в силе Бог, но в правде.",
+  "translations": {
+   "en": "God is not in might, but in truth.",
+   "fr": "Dieu n’est pas dans la force, mais dans la vérité."
+  }
+ },
+ "ru-peter-poltava": {
+  "lang": "ru",
+  "full": false,
+  "text": "Воины! Се пришёл час, который решит судьбу Отечества. И так не должны вы помышлять, что сражаетесь за Петра, но за государство, Петру вручённое, за род свой, за Отечество. А о Петре ведайте, что ему жизнь его не дорога, только бы жила Россия.",
+  "translations": {
+   "en": "Soldiers! The hour has come that will decide the fate of the Fatherland. You must not think that you are fighting for Peter, but for the state entrusted to Peter, for your kin, for the Fatherland. And know this of Peter: his life is not dear to him, so long as Russia lives.",
+   "fr": "Soldats ! L’heure est venue qui décidera du sort de la patrie. Ne pensez pas que vous combattez pour Pierre, mais pour l’État confié à Pierre, pour votre lignée, pour la patrie. Et sachez de Pierre que sa vie ne lui est pas chère, pourvu que vive la Russie."
+  }
+ },
+ "ru-lomonosov-chemistry": {
+  "lang": "ru",
+  "full": false,
+  "text": "Широко распростирает химия руки свои в дела человеческие, слушатели.",
+  "translations": {
+   "en": "Chemistry stretches its hands far and wide into human affairs, listeners.",
+   "fr": "La chimie étend largement ses mains dans les affaires humaines, auditeurs."
+  }
+ },
+ "ru-dostoevsky-pushkin": {
+  "lang": "ru",
+  "full": false,
+  "text": "Смирись, гордый человек, и прежде всего сломи свою гордость. Смирись, праздный человек, и прежде всего потрудись на родной ниве.",
+  "translations": {
+   "en": "Humble yourself, proud man, and first of all break your pride. Humble yourself, idle man, and first of all labour on your native soil.",
+   "fr": "Humilie-toi, homme orgueilleux, et d’abord brise ton orgueil. Humilie-toi, homme oisif, et d’abord travaille sur ta terre natale."
+  }
+ },
+ "ru-molotov-1941": {
+  "lang": "ru",
+  "full": false,
+  "text": "Наше дело правое. Враг будет разбит. Победа будет за нами.",
+  "translations": {
+   "en": "Our cause is just. The enemy will be defeated. Victory will be ours.",
+   "fr": "Notre cause est juste. L’ennemi sera écrasé. La victoire sera à nous."
+  }
+ },
+ "ru-gagarin-address": {
+  "lang": "ru",
+  "full": false,
+  "text": "Дорогие друзья, близкие и незнакомые, соотечественники, люди всех стран и континентов! Через несколько минут могучий космический корабль унесёт меня в далёкие просторы Вселенной.",
+  "translations": {
+   "en": "Dear friends, near and unknown, fellow countrymen, people of all countries and continents! In a few minutes a mighty spaceship will carry me into the distant expanses of the Universe.",
+   "fr": "Chers amis, proches et inconnus, compatriotes, peuples de tous les pays et continents ! Dans quelques minutes, un puissant vaisseau spatial m’emportera dans les lointaines étendues de l’Univers."
+  }
+ },
+ "ru-solzhenitsyn-nobel": {
+  "lang": "ru",
+  "full": false,
+  "text": "Одно слово правды весь мир перетянет.",
+  "translations": {
+   "en": "One word of truth outweighs the whole world.",
+   "fr": "Une seule parole de vérité pèse plus que le monde entier."
+  }
  }
 }
