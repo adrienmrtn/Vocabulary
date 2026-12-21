@@ -138,6 +138,15 @@ struct MainTabView: View {
                 ExpressionPage(item: idiom, theme: AppTheme.at(0)) {}
                     .background(Color.cream.ignoresSafeArea())
             }
+        case "curiosity":
+            if let item = CuriosityCatalog.all.first {
+                CuriosityPage(item: item, theme: AppTheme.at(0)) { false }
+                    .background(Color.white.ignoresSafeArea())
+            }
+        case "curiosityanswer":
+            if let item = CuriosityCatalog.all.first {
+                CuriosityAnswerView(item: item, openAll: true)
+            }
         case "story":
             if let idiom = ExpressionCatalog.all.dropFirst().first {
                 ExpressionStoryView(item: idiom)

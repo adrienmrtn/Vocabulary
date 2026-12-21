@@ -17,6 +17,13 @@ struct WordsView: View {
     /// word and its choices while the member scrolls.
     @State private var items: [FeedItem] = []
     @State private var story: Idiom?
+    /// Questions about words slipped into the feed, and the one whose answer is open.
+    @State private var curiosities: [Curiosity] = []
+    @State private var answer: Curiosity?
+    /// How far the endless part of the feed went in the questions.
+    @State private var curiosityCursor = 0
+    /// A second answer asked for today without Premium: the gate before it.
+    @State private var storyGate: Curiosity?
     /// The lessons of the day (a word or a great speech, told with pictures),
     /// and the one being read.
     @State private var lessons: [Lesson] = []
@@ -77,6 +84,11 @@ struct WordsView: View {
         .animation(.easeInOut(duration: 0.25), value: onLesson)
         .onChange(of: current) { _, raw in
             guard let raw else { return }
+            if raw == FeedItem.gateID {
+                Analytics.track("feed_gate_shown", ["pages": FreeAllowance.pagesToday.count])
+                return
+            }
+            FreeAllowance.reached(raw)
             Haptics.page()
             if swipes < 3 { swipes += 1 }
             // The pictures of the pages that follow are fetched while this one is read.
@@ -101,6 +113,10 @@ struct WordsView: View {
             }
             if landed.hasPrefix(FeedItem.idiomPrefix) {
                 Analytics.track("expression_viewed", ["id": String(landed.dropFirst(FeedItem.idiomPrefix.count))])
+                return
+            }
+            if landed.hasPrefix(FeedItem.curiosityPrefix) {
+                Analytics.track("curiosity_shown", ["id": String(landed.dropFirst(FeedItem.curiosityPrefix.count))])
                 return
             }
             if let index = words.firstIndex(where: { $0.text == landed }) {
@@ -138,6 +154,18 @@ struct WordsView: View {
         }
         .fullScreenCover(item: $story, onDismiss: storyClosed) { idiom in
             ExpressionStoryView(item: idiom)
+        }
+        .fullScreenCover(item: $answer, onDismiss: answerClosed) { item in
+            CuriosityAnswerView(item: item)
+        }
+        .sheet(item: $storyGate) { item in
+            StoryGateSheet(item: item) {
+                storyGate = nil
+                // The offer opens once the sheet is down, as from the crown.
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { showOffer = true }
+            }
+            .presentationDetents([.medium, .large])
+            .presentationDragIndicator(.visible)
         }
         .fullScreenCover(item: $lesson, onDismiss: moveOn) { lesson in
             LessonView(lesson: lesson) {
@@ -177,15 +205,20 @@ struct WordsView: View {
         if case .everything = filter.kind {
             lessons = LessonCatalog.today()
             idioms = ExpressionCatalog.today(count: 8, level: WordDifficulty.level)
+            curiosities = CuriosityCatalog.today(count: 8, level: WordDifficulty.level)
         } else {
             lessons = []
             idioms = []
+            curiosities = []
         }
         idiomCursor = 0
+        curiosityCursor = 0
         serial = 0
         wordCursor = 0
         storyCursor = lessons.isEmpty ? 0 : min(3, lessons.count)
         items = layout()
+        // The first page counts among the day's pages without being scrolled to.
+        if let first = items.first { FreeAllowance.reached(first.id) }
         // The first pictures are fetched before the feed is looked at.
         LessonPictures.warm(Array(covers(from: 0).prefix(6)))
         loaded = key
@@ -208,13 +241,59 @@ struct WordsView: View {
         moveOn()
     }
 
+    /// A member without Premium, once the plans are known (so a subscriber
+    /// never sees a gate while the app starts).
+    private var gated: Bool {
+        !subscriptions.isPremium && subscriptions.main != nil
+    }
+
+    /// The pages of the feed the member may reach: all of them with Premium,
+    /// the day's fifteen without.
+    private var shownItems: [FeedItem] {
+        guard gated else { return items }
+        return Array(items.prefix(FreeAllowance.open(of: items.map(\.id))))
+    }
+
+    /// Back from the answer to a question: read to its end, the feed slides
+    /// on to the next page.
+    private func answerClosed() {
+        guard let opened = openedItem, opened.hasPrefix(FeedItem.curiosityPrefix) else { return }
+        var id = String(opened.dropFirst(FeedItem.curiosityPrefix.count))
+        if let mark = id.firstIndex(of: "#") { id = String(id[..<mark]) }
+        guard CuriosityProgress.read.contains(id) else { return }
+        completed = opened
+        moveOn()
+    }
+
+    /// Opens the answer to a question: the lesson that tells it when the
+    /// language has one, the answer's own chapters otherwise.
+    @discardableResult
+    private func reveal(_ item: Curiosity, page: String) -> Bool {
+        // Without Premium, one new answer a day.
+        guard FreeAllowance.mayOpenStory(item.id, premium: !gated) else {
+            storyGate = item
+            return false
+        }
+        FreeAllowance.openStory(item.id)
+        openedItem = page
+        if let told = item.story {
+            CuriosityProgress.markRead(item.id)
+            lesson = told
+        } else {
+            answer = item
+        }
+        return true
+    }
+
     /// Back from a lesson read to its end: the feed slides on to the next page
     /// by itself, so the member lands on something new.
     private func moveOn() {
         guard let done = completed else { return }
         completed = nil
         guard let index = items.firstIndex(where: { $0.id == done }), index + 1 < items.count else { return }
-        let next = items[index + 1].id
+        // Past the day's last free page, the feed moves on to its gate.
+        let open = shownItems
+        let next = index + 1 < open.count ? open[index + 1].id : FeedItem.gateID
         Analytics.track("feed_moved_on", ["from": done, "to": next])
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
             withAnimation(.spring(response: 0.6, dampingFraction: 0.86)) {
@@ -244,6 +323,16 @@ struct WordsView: View {
                 serial += 1
                 added.append(.again(.lesson(stories[storyCursor % stories.count]), serial))
                 storyCursor += 1
+            }
+            // A question about a word, twice in ten pages, away from the stories.
+            if step == 0 || step == 6 {
+                let questions = CuriosityCatalog.today(count: CuriosityCatalog.all.count,
+                                                       level: WordDifficulty.level)
+                if !questions.isEmpty {
+                    serial += 1
+                    added.append(.again(.curiosity(questions[(curiosities.count + curiosityCursor) % questions.count]), serial))
+                    curiosityCursor += 1
+                }
             }
             // An expression of the language every five pages or so, unread ones first.
             if step == 4 || step == 9 {
@@ -454,6 +543,7 @@ struct WordsView: View {
         var result: [FeedItem] = []
         var pending = idioms[...]
         var stories = lessons[...]
+        var questions = curiosities[...]
         for (index, word) in words.enumerated() {
             if let told = LessonCatalog.word(word.text) {
                 result.append(.lesson(told))
@@ -467,6 +557,11 @@ struct WordsView: View {
             }
             if shown % 5 == 0, let next = pending.popFirst() {
                 result.append(.idiom(next))
+            }
+            // A question about a word after the first, the seventh, the thirteenth:
+            // never next to a speech or an expression.
+            if shown % 6 == 1, let next = questions.popFirst() {
+                result.append(.curiosity(next))
             }
         }
         return result
@@ -488,7 +583,7 @@ struct WordsView: View {
             let room = max(proxy.safeAreaInsets.bottom, TabBarState.shared.room + 34) + 6
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
-                    ForEach(items) { item in
+                    ForEach(shownItems) { item in
                         // A lesson is a picture: it slides whole, as a video would.
                         let flat = item.isLesson
                         Group {
@@ -508,6 +603,8 @@ struct WordsView: View {
                                     openedItem = item.id
                                     story = idiom
                                 }
+                            case let .curiosity(question):
+                                curiosityPage(question, page: item.id, theme: theme, room: room)
                             case .again:
                                 EmptyView()
                             }
@@ -521,6 +618,12 @@ struct WordsView: View {
                             }
                             .id(item.id)
                     }
+                    // Without Premium, the feed ends after the day's fifteenth page.
+                    if shownItems.count < items.count {
+                        FeedGatePage(theme: theme, bottomRoom: room) { showOffer = true }
+                            .frame(width: proxy.size.width, height: proxy.size.height)
+                            .id(FeedItem.gateID)
+                    }
                 }
                 .scrollTargetLayout()
             }
@@ -531,6 +634,13 @@ struct WordsView: View {
         }
         .background(theme.ground)
         .ignoresSafeArea()
+    }
+
+    /// A question about a word, on its own page.
+    private func curiosityPage(_ question: Curiosity, page: String, theme: AppTheme, room: CGFloat) -> some View {
+        CuriosityPage(item: question, theme: theme, bottomRoom: room,
+                      open: { reveal(question, page: page) },
+                      save: { word in saving = word })
     }
 
     /// The filter has no word to show: say so, and offer the way back.
@@ -1215,12 +1325,16 @@ enum FeedItem: Identifiable {
     case word(Word)
     case idiom(Idiom)
     case lesson(Lesson)
+    case curiosity(Curiosity)
     /// A page added below today's words, numbered so that a word met again
     /// further down is a page of its own.
     indirect case again(FeedItem, Int)
 
     static let idiomPrefix = "idiom:"
     static let lessonPrefix = "lesson:"
+    static let curiosityPrefix = "curiosity:"
+    /// The page that ends the feed of a free member for the day.
+    static let gateID = "gate:feed"
 
     var isLesson: Bool {
         if case .lesson = base { return true }
@@ -1238,6 +1352,7 @@ enum FeedItem: Identifiable {
         case let .word(word): return word.text
         case let .idiom(idiom): return Self.idiomPrefix + idiom.id
         case let .lesson(lesson): return Self.lessonPrefix + lesson.id
+        case let .curiosity(item): return Self.curiosityPrefix + item.id
         case let .again(inner, number): return "\(inner.id)#\(number)"
         }
     }

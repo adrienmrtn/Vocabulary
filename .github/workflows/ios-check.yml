@@ -65,6 +65,8 @@ jobs:
           NAME=feedquiz_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen feedquiz
           NAME=feedguess_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen feedguess
           NAME=expression_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expression
+          NAME=curiosity_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen curiosity
+          NAME=curiosityanswer_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen curiosityanswer
           NAME=story_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen story
           NAME=storyend_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen storyend
           NAME=expression_en shoot -screenshotTab 0 -screenshotScreen expression
