@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref }}
       # App Store Connect only takes builds made with the iOS 26 SDK or later.
       - name: Newest Xcode
         run: |
