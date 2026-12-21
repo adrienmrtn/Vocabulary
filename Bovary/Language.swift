@@ -29,6 +29,8 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case arabic = "ar"
     case hebrew = "he"
     case japanese = "ja"
+    case chinese = "zh-Hans"
+    case korean = "ko"
 
     var id: String { rawValue }
 
@@ -61,6 +63,8 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .arabic: return ("العربية", "🇸🇦", "ar-SA")
         case .hebrew: return ("עברית", "🇮🇱", "he-IL")
         case .japanese: return ("日本語", "🇯🇵", "ja-JP")
+        case .chinese: return ("简体中文", "🇨🇳", "zh-CN")
+        case .korean: return ("한국어", "🇰🇷", "ko-KR")
         }
     }
 
@@ -69,6 +73,10 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     /// The round flag drawn for the language, in the style of the badges.
     var flagImage: String { "flag_" + rawValue.replacingOccurrences(of: "-", with: "_") }
     var defaultVoice: String { details.voice }
+
+    /// Chinese, Japanese and Korean: square characters, set without capitals,
+    /// italics or letter spacing.
+    var isCJK: Bool { self == .japanese || self == .chinese || self == .korean }
 
     /// Arabic and Hebrew are laid out from right to left.
     var isRightToLeft: Bool { self == .arabic || self == .hebrew }
@@ -84,6 +92,9 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         }
         if preferred.hasPrefix("iw") {
             return .hebrew
+        }
+        if preferred.hasPrefix("zh") {
+            return .chinese
         }
         return AppLanguage(rawValue: String(preferred.prefix(2))) ?? .english
     }

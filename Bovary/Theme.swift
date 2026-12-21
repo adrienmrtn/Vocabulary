@@ -72,19 +72,20 @@ enum Fonts {
     /// even instead of each letter falling back on its own.
     static var useSystem: Bool {
         switch Translations.language {
-        case .greek, .russian, .hebrew, .arabic, .japanese: return true
+        case .greek, .russian, .hebrew, .arabic, .japanese, .chinese, .korean: return true
         default: return false
         }
     }
 
-    /// Arabic letters join: spacing them out breaks the words.
-    static var allowsTracking: Bool { Translations.language != .arabic }
+    /// Arabic letters join: spacing them out breaks the words. Chinese,
+    /// Japanese and Korean characters are set square, without extra spacing.
+    static var allowsTracking: Bool { Translations.language != .arabic && !Translations.language.isCJK }
 
     /// Hebrew, Arabic and Japanese have no italics: a slanted copy of the
     /// letters reads badly, so the emphasis stays upright.
     static var allowsItalic: Bool {
         switch Translations.language {
-        case .hebrew, .arabic, .japanese: return false
+        case .hebrew, .arabic, .japanese, .chinese, .korean: return false
         default: return true
         }
     }
@@ -134,6 +135,7 @@ enum Quotes {
             return ("\u{AB}", "\u{BB}")
         case .hebrew: return ("\"", "\"")
         case .japanese: return ("\u{300C}", "\u{300D}")
+        case .chinese, .korean: return ("\u{201C}", "\u{201D}")
         }
     }
 

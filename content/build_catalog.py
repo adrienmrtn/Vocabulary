@@ -40,7 +40,7 @@ PARTS_BY_LANGUAGE = {
 # English is the default; "--lang fr" builds the French catalogue from content/fr.
 LANG = "en"
 # Languages written without spaces between words.
-UNSPACED = {"ja"}
+UNSPACED = {"ja", "zh-Hans"}
 # A language's own settings, from content/<code>/books.json: its parts of speech
 # ("parts") when they are not listed above.
 CONFIG = {}

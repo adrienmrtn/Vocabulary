@@ -703,7 +703,7 @@ struct WordsView: View {
             if today {
                 Text(tr("Word of the day").uppercased(with: Translations.locale))
                     .font(.figtree(12, .bold))
-                    .kerning(0.8)
+                    .scriptTracking(0.8)
                     .foregroundStyle(Color.ink)
                     .padding(.horizontal, 12)
                     .frame(height: 26)

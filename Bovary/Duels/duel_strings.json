@@ -14,6 +14,7 @@
   "hu": "Bezárás",
   "it": "Chiudi",
   "ja": "閉じる",
+  "ko": "닫기",
   "nb": "Lukk",
   "nl": "Sluiten",
   "pl": "Zamknij",
@@ -24,7 +25,8 @@
   "sk": "Zavrieť",
   "sl": "Zapri",
   "sv": "Stäng",
-  "tr": "Kapat"
+  "tr": "Kapat",
+  "zh-Hans": "关闭"
  },
  "duel.friend.busy": {
   "ar": "@%@ في مبارزة أخرى الآن",
@@ -41,6 +43,7 @@
   "hu": "@%@ már egy másik párbajban van",
   "it": "@%@ sta già giocando un duello",
   "ja": "@%@は別のデュエル中です",
+  "ko": "@%@님은 이미 대결 중이에요",
   "nb": "@%@ er allerede i en duell",
   "nl": "@%@ zit al in een duel",
   "pl": "@%@ toczy już inny pojedynek",
@@ -51,7 +54,8 @@
   "sk": "@%@ už hrá iný duel",
   "sl": "@%@ je že v dvoboju",
   "sv": "@%@ är redan i en duell",
-  "tr": "@%@ zaten bir düelloda"
+  "tr": "@%@ zaten bir düelloda",
+  "zh-Hans": "@%@ 正在对决中"
  },
  "duel.friend.cancel": {
   "ar": "إلغاء التحدي",
@@ -68,6 +72,7 @@
   "hu": "Kihívás visszavonása",
   "it": "Annulla la sfida",
   "ja": "申し込みを取り消す",
+  "ko": "도전 취소",
   "nb": "Avbryt utfordringen",
   "nl": "Uitdaging annuleren",
   "pl": "Anuluj wyzwanie",
@@ -78,7 +83,8 @@
   "sk": "Zrušiť výzvu",
   "sl": "Prekliči izziv",
   "sv": "Avbryt utmaningen",
-  "tr": "Daveti iptal et"
+  "tr": "Daveti iptal et",
+  "zh-Hans": "取消挑战"
  },
  "duel.friend.challenge": {
   "ar": "تحدٍّ في مبارزة",
@@ -95,6 +101,7 @@
   "hu": "Kihívás párbajra",
   "it": "Sfida a duello",
   "ja": "デュエルを申し込む",
+  "ko": "대결 신청",
   "nb": "Utfordre til duell",
   "nl": "Uitdagen voor een duel",
   "pl": "Wyzwij na pojedynek",
@@ -105,7 +112,8 @@
   "sk": "Vyzvať na duel",
   "sl": "Izzovi na dvoboj",
   "sv": "Utmana på duell",
-  "tr": "Düelloya davet et"
+  "tr": "Düelloya davet et",
+  "zh-Hans": "发起对决"
  },
  "duel.friend.declined": {
   "ar": "تم رفض المبارزة من قِبل @%@",
@@ -122,6 +130,7 @@
   "hu": "@%@ elutasította a párbajt",
   "it": "@%@ ha rifiutato il duello",
   "ja": "@%@がデュエルを辞退しました",
+  "ko": "@%@님이 대결을 거절했어요",
   "nb": "@%@ avslo duellen",
   "nl": "@%@ heeft het duel afgewezen",
   "pl": "@%@ odrzuca pojedynek",
@@ -132,7 +141,8 @@
   "sk": "@%@ odmieta duel",
   "sl": "@%@ zavrača dvoboj",
   "sv": "@%@ tackade nej till duellen",
-  "tr": "@%@ düelloyu reddetti"
+  "tr": "@%@ düelloyu reddetti",
+  "zh-Hans": "@%@ 拒绝了对决"
  },
  "duel.friend.failed": {
   "ar": "تعذّر إرسال التحدي إلى @%@",
@@ -149,6 +159,7 @@
   "hu": "Nem sikerült elküldeni a kihívást @%@ játékosnak",
   "it": "Impossibile inviare la sfida a @%@",
   "ja": "@%@にデュエルを申し込めませんでした",
+  "ko": "@%@님에게 도전을 보내지 못했어요",
   "nb": "Kunne ikke sende utfordringen til @%@",
   "nl": "Kan de uitdaging niet naar @%@ sturen",
   "pl": "Nie udało się wysłać wyzwania do @%@",
@@ -159,7 +170,8 @@
   "sk": "Výzvu pre @%@ sa nepodarilo odoslať",
   "sl": "Izziva za @%@ ni mogoče poslati",
   "sv": "Det gick inte att skicka utmaningen till @%@",
-  "tr": "@%@ düelloya davet edilemedi"
+  "tr": "@%@ düelloya davet edilemedi",
+  "zh-Hans": "无法向 @%@ 发送挑战"
  },
  "duel.friend.headToHead": {
   "ar": "مبارزاتكما الودّية (أنت – صديقك)",
@@ -176,6 +188,7 @@
   "hu": "Baráti párbajaitok (te – barátod)",
   "it": "I vostri duelli amichevoli (tu – amico)",
   "ja": "友だちデュエルの戦績（自分 – 友だち）",
+  "ko": "친선 대결 전적 (나 – 친구)",
   "nb": "Venneduellene deres (du – venn)",
   "nl": "Jullie vriendschappelijke duels (jij – vriend)",
   "pl": "Wasze pojedynki towarzyskie (ty – znajomy)",
@@ -186,7 +199,8 @@
   "sk": "Vaše priateľské duely (ty – priateľ)",
   "sl": "Vajini prijateljski dvoboji (ti – prijatelj)",
   "sv": "Era vänskapsdueller (du – vän)",
-  "tr": "Arkadaş düellolarınız (sen – arkadaşın)"
+  "tr": "Arkadaş düellolarınız (sen – arkadaşın)",
+  "zh-Hans": "你们的友谊对决（你 – 好友）"
  },
  "duel.friend.left": {
   "ar": "انسحاب @%@ من المبارزة",
@@ -203,6 +217,7 @@
   "hu": "@%@ kilépett a párbajból",
   "it": "@%@ ha abbandonato il duello",
   "ja": "@%@がデュエルから退出しました",
+  "ko": "@%@님이 대결을 떠났어요",
   "nb": "@%@ forlot duellen",
   "nl": "@%@ heeft het duel verlaten",
   "pl": "@%@ opuszcza pojedynek",
@@ -213,7 +228,8 @@
   "sk": "@%@ opúšťa duel",
   "sl": "@%@ zapušča dvoboj",
   "sv": "@%@ lämnade duellen",
-  "tr": "@%@ düellodan çıktı"
+  "tr": "@%@ düellodan çıktı",
+  "zh-Hans": "@%@ 离开了对决"
  },
  "duel.friend.noAnswer": {
   "ar": "لا رد من @%@",
@@ -230,6 +246,7 @@
   "hu": "@%@ nem válaszolt",
   "it": "@%@ non ha risposto",
   "ja": "@%@から応答がありません",
+  "ko": "@%@님이 응답하지 않았어요",
   "nb": "@%@ svarte ikke",
   "nl": "@%@ heeft niet gereageerd",
   "pl": "Brak odpowiedzi od @%@",
@@ -240,7 +257,8 @@
   "sk": "@%@ neodpovedá",
   "sl": "@%@ se ne odziva",
   "sv": "@%@ svarade inte",
-  "tr": "@%@ cevap vermedi"
+  "tr": "@%@ cevap vermedi",
+  "zh-Hans": "@%@ 没有回应"
  },
  "duel.friend.noTrophies": {
   "ar": "مبارزة ودّية: لا كؤوس على المحك.",
@@ -257,6 +275,7 @@
   "hu": "Baráti párbaj: trófea nem forog kockán.",
   "it": "Duello amichevole: nessun trofeo in palio.",
   "ja": "友だちデュエル：トロフィーの増減はありません。",
+  "ko": "친선 대결: 트로피는 걸려 있지 않아요.",
   "nb": "Venneduell: ingen trofeer står på spill.",
   "nl": "Vriendschappelijk duel: er staan geen trofeeën op het spel.",
   "pl": "Pojedynek towarzyski: nie gracie o trofea.",
@@ -267,7 +286,8 @@
   "sk": "Priateľský duel: o trofeje sa nehrá.",
   "sl": "Prijateljski dvoboj: trofeje niso v igri.",
   "sv": "Vänskapsduell: inga troféer står på spel.",
-  "tr": "Arkadaş düellosu: kupalar etkilenmez."
+  "tr": "Arkadaş düellosu: kupalar etkilenmez.",
+  "zh-Hans": "友谊对决：不涉及奖杯。"
  },
  "duel.friend.offline": {
   "ar": "غير متصل حاليًا",
@@ -284,6 +304,7 @@
   "hu": "Jelenleg nincs online",
   "it": "Al momento non è online",
   "ja": "現在オフライン",
+  "ko": "지금은 오프라인",
   "nb": "Ikke pålogget akkurat nå",
   "nl": "Nu niet online",
   "pl": "Teraz nie jest online",
@@ -294,7 +315,8 @@
   "sk": "Práve nie je online",
   "sl": "Trenutno ni na spletu",
   "sv": "Inte online just nu",
-  "tr": "Şu an çevrimiçi değil"
+  "tr": "Şu an çevrimiçi değil",
+  "zh-Hans": "当前不在线"
  },
  "duel.friend.online": {
   "ar": "متصل الآن",
@@ -311,6 +333,7 @@
   "hu": "Online",
   "it": "Online",
   "ja": "オンライン",
+  "ko": "지금 온라인",
   "nb": "Pålogget",
   "nl": "Online",
   "pl": "Online",
@@ -321,7 +344,8 @@
   "sk": "Online",
   "sl": "Na spletu",
   "sv": "Online",
-  "tr": "Çevrimiçi"
+  "tr": "Çevrimiçi",
+  "zh-Hans": "当前在线"
  },
  "duel.friend.ready": {
   "ar": "استعدّوا!",
@@ -338,6 +362,7 @@
   "hu": "Készüljetek!",
   "it": "Preparatevi!",
   "ja": "準備はいいですか？",
+  "ko": "준비하세요!",
   "nb": "Gjør dere klare!",
   "nl": "Maak je klaar!",
   "pl": "Przygotujcie się!",
@@ -348,7 +373,8 @@
   "sk": "Pripravte sa!",
   "sl": "Pripravita se!",
   "sv": "Gör er redo!",
-  "tr": "Hazır olun!"
+  "tr": "Hazır olun!",
+  "zh-Hans": "准备好！"
  },
  "duel.friend.rematch": {
   "ar": "إعادة المبارزة",
@@ -365,6 +391,7 @@
   "hu": "Visszavágó",
   "it": "Rivincita",
   "ja": "再戦",
+  "ko": "재대결",
   "nb": "Omkamp",
   "nl": "Revanche",
   "pl": "Rewanż",
@@ -375,7 +402,8 @@
   "sk": "Odveta",
   "sl": "Revanša",
   "sv": "Revansch",
-  "tr": "Rövanş"
+  "tr": "Rövanş",
+  "zh-Hans": "再战一局"
  },
  "duel.friend.title": {
   "ar": "مبارزة بين الأصدقاء",
@@ -392,6 +420,7 @@
   "hu": "Baráti párbaj",
   "it": "Duello tra amici",
   "ja": "友だちデュエル",
+  "ko": "친선 대결",
   "nb": "Venneduell",
   "nl": "Duel tussen vrienden",
   "pl": "Pojedynek znajomych",
@@ -402,7 +431,8 @@
   "sk": "Priateľský duel",
   "sl": "Prijateljski dvoboj",
   "sv": "Duell mellan vänner",
-  "tr": "Arkadaş düellosu"
+  "tr": "Arkadaş düellosu",
+  "zh-Hans": "友谊对决"
  },
  "duel.friend.unavailable": {
   "ar": "المبارزات غير متاحة بعد لدى @%@",
@@ -419,6 +449,7 @@
   "hu": "@%@ még nem tud párbajozni",
   "it": "@%@ non ha ancora i duelli",
   "ja": "@%@はまだデュエルを利用できません",
+  "ko": "@%@님은 아직 대결을 이용할 수 없어요",
   "nb": "@%@ har ikke dueller ennå",
   "nl": "@%@ heeft de duels nog niet",
   "pl": "@%@ nie ma jeszcze pojedynków",
@@ -429,7 +460,8 @@
   "sk": "@%@ ešte nemá duely",
   "sl": "@%@ še nima dvobojev",
   "sv": "@%@ har inte duellerna än",
-  "tr": "@%@ henüz düello oynayamıyor"
+  "tr": "@%@ henüz düello oynayamıyor",
+  "zh-Hans": "@%@ 还没有开通对决"
  },
  "duel.friends.title": {
   "ar": "ترتيب الأصدقاء",
@@ -446,6 +478,7 @@
   "hu": "Barátok ranglistája",
   "it": "Classifica amici",
   "ja": "友だちランキング",
+  "ko": "친구 순위표",
   "nb": "Vennerangering",
   "nl": "Vriendenklassement",
   "pl": "Ranking znajomych",
@@ -456,7 +489,8 @@
   "sk": "Rebríček priateľov",
   "sl": "Lestvica prijateljev",
   "sv": "Vännernas topplista",
-  "tr": "Arkadaş sıralaması"
+  "tr": "Arkadaş sıralaması",
+  "zh-Hans": "好友排行榜"
  },
  "duel.game.correct": {
   "ar": "إجابة صحيحة!",
@@ -473,6 +507,7 @@
   "hu": "Helyes!",
   "it": "Giusto!",
   "ja": "正解！",
+  "ko": "정답!",
   "nb": "Riktig!",
   "nl": "Goed!",
   "pl": "Dobrze!",
@@ -483,7 +518,8 @@
   "sk": "Správne!",
   "sl": "Pravilno!",
   "sv": "Rätt!",
-  "tr": "Doğru!"
+  "tr": "Doğru!",
+  "zh-Hans": "正确！"
  },
  "duel.game.counter": {
   "ar": "السؤال %1$d / %2$d",
@@ -500,6 +536,7 @@
   "hu": "%1$d. kérdés / %2$d",
   "it": "Domanda %1$d / %2$d",
   "ja": "第%1$d問 / 全%2$d問",
+  "ko": "문제 %1$d / %2$d",
   "nb": "Spørsmål %1$d / %2$d",
   "nl": "Vraag %1$d / %2$d",
   "pl": "Pytanie %1$d / %2$d",
@@ -510,7 +547,8 @@
   "sk": "Otázka %1$d / %2$d",
   "sl": "Vprašanje %1$d / %2$d",
   "sv": "Fråga %1$d / %2$d",
-  "tr": "Soru %1$d / %2$d"
+  "tr": "Soru %1$d / %2$d",
+  "zh-Hans": "第 %1$d / %2$d 题"
  },
  "duel.game.lock": {
   "ar": "تأكيد",
@@ -527,6 +565,7 @@
   "hu": "Megerősítés",
   "it": "Conferma",
   "ja": "決定",
+  "ko": "확정",
   "nb": "Bekreft",
   "nl": "Bevestigen",
   "pl": "Zatwierdź",
@@ -537,7 +576,8 @@
   "sk": "Potvrdiť",
   "sl": "Potrdi",
   "sv": "Bekräfta",
-  "tr": "Onayla"
+  "tr": "Onayla",
+  "zh-Hans": "锁定"
  },
  "duel.game.locked": {
   "ar": "تم تأكيد الإجابة",
@@ -554,6 +594,7 @@
   "hu": "Megerősítve",
   "it": "Risposta confermata",
   "ja": "回答済み",
+  "ko": "확정됨",
   "nb": "Svar bekreftet",
   "nl": "Antwoord bevestigd",
   "pl": "Zatwierdzono",
@@ -564,7 +605,8 @@
   "sk": "Odpoveď potvrdená",
   "sl": "Odgovor potrjen",
   "sv": "Svar bekräftat",
-  "tr": "Cevap onaylandı"
+  "tr": "Cevap onaylandı",
+  "zh-Hans": "已锁定"
  },
  "duel.game.sliderAnswer": {
   "ar": "الإجابة: %@",
@@ -581,6 +623,7 @@
   "hu": "Válasz: %@",
   "it": "Risposta: %@",
   "ja": "正解：%@",
+  "ko": "정답: %@",
   "nb": "Svar: %@",
   "nl": "Antwoord: %@",
   "pl": "Odpowiedź: %@",
@@ -591,7 +634,8 @@
   "sk": "Odpoveď: %@",
   "sl": "Odgovor: %@",
   "sv": "Svar: %@",
-  "tr": "Cevap: %@"
+  "tr": "Cevap: %@",
+  "zh-Hans": "答案：%@"
  },
  "duel.game.sliderTheirs": {
   "ar": "@%1$@: %2$@",
@@ -608,6 +652,7 @@
   "hu": "@%1$@: %2$@",
   "it": "@%1$@: %2$@",
   "ja": "@%1$@：%2$@",
+  "ko": "@%1$@: %2$@",
   "nb": "@%1$@: %2$@",
   "nl": "@%1$@: %2$@",
   "pl": "@%1$@: %2$@",
@@ -618,7 +663,8 @@
   "sk": "@%1$@: %2$@",
   "sl": "@%1$@: %2$@",
   "sv": "@%1$@: %2$@",
-  "tr": "@%1$@: %2$@"
+  "tr": "@%1$@: %2$@",
+  "zh-Hans": "@%1$@：%2$@"
  },
  "duel.game.sliderThem": {
   "ar": "إجابة @%@ كانت أقرب",
@@ -635,6 +681,7 @@
   "hu": "@%@ volt közelebb",
   "it": "La risposta di @%@ era più vicina",
   "ja": "@%@のほうが近かった",
+  "ko": "@%@님이 더 가까웠어요",
   "nb": "@%@ var nærmere",
   "nl": "@%@ zat er dichter bij",
   "pl": "Odpowiedź @%@ była bliżej",
@@ -645,7 +692,8 @@
   "sk": "@%@ má bližšiu odpoveď",
   "sl": "@%@ ima bližji odgovor",
   "sv": "@%@ var närmare",
-  "tr": "@%@ daha yakındı"
+  "tr": "@%@ daha yakındı",
+  "zh-Hans": "@%@ 更接近"
  },
  "duel.game.sliderTie": {
   "ar": "تعادل: نقطة لكل لاعب",
@@ -662,6 +710,7 @@
   "hu": "Döntetlen: egy-egy pont mindkettőtöknek",
   "it": "Parità: un punto a testa",
   "ja": "引き分け：どちらも1ポイント",
+  "ko": "막상막하: 한 점씩",
   "nb": "Uavgjort: ett poeng til hver",
   "nl": "Gelijk: ieder een punt",
   "pl": "Remis: po punkcie dla każdego",
@@ -672,7 +721,8 @@
   "sk": "Remíza: každý získava bod",
   "sl": "Izenačeno: vsak dobi točko",
   "sv": "Oavgjort: en poäng var",
-  "tr": "Berabere: ikinize de birer puan"
+  "tr": "Berabere: ikinize de birer puan",
+  "zh-Hans": "不分上下：各得一分"
  },
  "duel.game.sliderYou": {
   "ar": "كنت الأقرب!",
@@ -689,6 +739,7 @@
   "hu": "Te voltál közelebb!",
   "it": "La tua risposta era più vicina!",
   "ja": "あなたのほうが近かった！",
+  "ko": "당신이 더 가까웠어요!",
   "nb": "Du var nærmest!",
   "nl": "Jij zat er dichter bij!",
   "pl": "Twoja odpowiedź była bliżej!",
@@ -699,7 +750,8 @@
   "sk": "Tvoja odpoveď je bližšie!",
   "sl": "Tvoj odgovor je bližji!",
   "sv": "Du var närmast!",
-  "tr": "Sen daha yakındın!"
+  "tr": "Sen daha yakındın!",
+  "zh-Hans": "你更接近！"
  },
  "duel.game.theyAnswered": {
   "ar": "وصلت إجابة @%@",
@@ -716,6 +768,7 @@
   "hu": "@%@ válaszolt",
   "it": "@%@ ha risposto",
   "ja": "@%@が回答しました",
+  "ko": "@%@님이 답했어요",
   "nb": "@%@ har svart",
   "nl": "@%@ heeft geantwoord",
   "pl": "@%@ ma już odpowiedź",
@@ -726,7 +779,8 @@
   "sk": "Odpoveď od @%@ je tu",
   "sl": "Prispel je odgovor od @%@",
   "sv": "@%@ har svarat",
-  "tr": "@%@ cevap verdi"
+  "tr": "@%@ cevap verdi",
+  "zh-Hans": "@%@ 已作答"
  },
  "duel.game.timeUp": {
   "ar": "انتهى الوقت",
@@ -743,6 +797,7 @@
   "hu": "Lejárt az idő",
   "it": "Tempo scaduto",
   "ja": "時間切れ",
+  "ko": "시간 종료",
   "nb": "Tiden er ute",
   "nl": "Tijd is om",
   "pl": "Koniec czasu",
@@ -753,7 +808,8 @@
   "sk": "Čas vypršal",
   "sl": "Čas je potekel",
   "sv": "Tiden är ute",
-  "tr": "Süre doldu"
+  "tr": "Süre doldu",
+  "zh-Hans": "时间到"
  },
  "duel.game.waiting": {
   "ar": "في انتظار @%@…",
@@ -770,6 +826,7 @@
   "hu": "Várakozás @%@ játékosra…",
   "it": "In attesa di @%@…",
   "ja": "@%@の回答を待っています…",
+  "ko": "@%@님을 기다리는 중…",
   "nb": "Venter på @%@…",
   "nl": "Wachten op @%@…",
   "pl": "Czekamy na @%@…",
@@ -780,7 +837,8 @@
   "sk": "Čakáme na @%@…",
   "sl": "Čakamo na @%@…",
   "sv": "Väntar på @%@…",
-  "tr": "@%@ bekleniyor…"
+  "tr": "@%@ bekleniyor…",
+  "zh-Hans": "正在等待 @%@……"
  },
  "duel.game.wrong": {
   "ar": "إجابة خاطئة",
@@ -797,6 +855,7 @@
   "hu": "Rossz válasz",
   "it": "Risposta sbagliata",
   "ja": "不正解",
+  "ko": "오답",
   "nb": "Feil svar",
   "nl": "Fout antwoord",
   "pl": "Zła odpowiedź",
@@ -807,7 +866,8 @@
   "sk": "Nesprávna odpoveď",
   "sl": "Napačen odgovor",
   "sv": "Fel svar",
-  "tr": "Yanlış cevap"
+  "tr": "Yanlış cevap",
+  "zh-Hans": "回答错误"
  },
  "duel.invite.banner": {
   "ar": "بانتظارك لخوض مبارزة",
@@ -824,6 +884,7 @@
   "hu": "párbajra hív téged",
   "it": "ti sfida a duello",
   "ja": "デュエルを申し込んでいます",
+  "ko": "님이 대결을 신청했어요",
   "nb": "utfordrer deg til duell",
   "nl": "daagt je uit voor een duel",
   "pl": "wyzywa cię na pojedynek",
@@ -834,7 +895,8 @@
   "sk": "vyzýva ťa na duel",
   "sl": "izziva te na dvoboj",
   "sv": "utmanar dig på duell",
-  "tr": "seni düelloya davet ediyor"
+  "tr": "seni düelloya davet ediyor",
+  "zh-Hans": "向你发起对决"
  },
  "duel.league.all": {
   "ar": "كل الدوريات",
@@ -851,6 +913,7 @@
   "hu": "Összes liga",
   "it": "Tutte le leghe",
   "ja": "すべてのリーグ",
+  "ko": "모든 리그",
   "nb": "Alle ligaer",
   "nl": "Alle liga's",
   "pl": "Wszystkie ligi",
@@ -861,7 +924,8 @@
   "sk": "Všetky ligy",
   "sl": "Vse lige",
   "sv": "Alla ligor",
-  "tr": "Tüm ligler"
+  "tr": "Tüm ligler",
+  "zh-Hans": "所有联赛"
  },
  "duel.league.here": {
   "ar": "أنت هنا",
@@ -878,6 +942,7 @@
   "hu": "Itt tartasz",
   "it": "Sei qui",
   "ja": "現在地",
+  "ko": "현재 위치",
   "nb": "Du er her",
   "nl": "Je bent hier",
   "pl": "Tu jesteś",
@@ -888,7 +953,8 @@
   "sk": "Si tu",
   "sl": "Tukaj si",
   "sv": "Du är här",
-  "tr": "Buradasın"
+  "tr": "Buradasın",
+  "zh-Hans": "你在这里"
  },
  "duel.league.name": {
   "ar": "دوري %@",
@@ -905,6 +971,7 @@
   "hu": "%@-liga",
   "it": "Lega %@",
   "ja": "%@リーグ",
+  "ko": "%@ 리그",
   "nb": "%@-ligaen",
   "nl": "%@-liga",
   "pl": "Liga %@",
@@ -915,7 +982,8 @@
   "sk": "Liga %@",
   "sl": "Liga %@",
   "sv": "%@-ligan",
-  "tr": "%@ Ligi"
+  "tr": "%@ Ligi",
+  "zh-Hans": "%@联赛"
  },
  "duel.league.position": {
   "ar": "الدوري %d",
@@ -932,6 +1000,7 @@
   "hu": "%d. liga",
   "it": "Lega %d",
   "ja": "リーグ%d",
+  "ko": "리그 %d",
   "nb": "Liga %d",
   "nl": "Liga %d",
   "pl": "Liga %d",
@@ -942,7 +1011,8 @@
   "sk": "Liga %d",
   "sl": "Liga %d",
   "sv": "Liga %d",
-  "tr": "%d. Lig"
+  "tr": "%d. Lig",
+  "zh-Hans": "第%d联赛"
  },
  "duel.league.required": {
   "ar": "الكؤوس المطلوبة",
@@ -959,6 +1029,7 @@
   "hu": "Szükséges trófeák",
   "it": "Trofei richiesti",
   "ja": "必要なトロフィー",
+  "ko": "필요한 트로피",
   "nb": "Trofeer som kreves",
   "nl": "Benodigde trofeeën",
   "pl": "Wymagane trofea",
@@ -969,7 +1040,8 @@
   "sk": "Potrebné trofeje",
   "sl": "Potrebne trofeje",
   "sv": "Troféer som krävs",
-  "tr": "Gereken kupa"
+  "tr": "Gereken kupa",
+  "zh-Hans": "所需奖杯"
  },
  "duel.league.road": {
   "ar": "الدوريات",
@@ -986,6 +1058,7 @@
   "hu": "Ligák",
   "it": "Leghe",
   "ja": "リーグ",
+  "ko": "리그",
   "nb": "Ligaer",
   "nl": "Liga's",
   "pl": "Ligi",
@@ -996,7 +1069,8 @@
   "sk": "Ligy",
   "sl": "Lige",
   "sv": "Ligor",
-  "tr": "Ligler"
+  "tr": "Ligler",
+  "zh-Hans": "联赛"
  },
  "duel.league.toNext": {
   "ar": "بقي %1$d من الكؤوس لبلوغ %2$@",
@@ -1013,6 +1087,7 @@
   "hu": "%2$@: még %1$d trófea",
   "it": "Ancora %1$d trofei per la %2$@",
   "ja": "%2$@まであとトロフィー%1$d個",
+  "ko": "%1$d트로피 더 모으면 %2$@ 진입",
   "nb": "%1$d trofeer igjen til %2$@",
   "nl": "Nog %1$d trofeeën tot de %2$@",
   "pl": "%2$@: brakuje %1$d trofeów",
@@ -1023,7 +1098,8 @@
   "sk": "Nasleduje %2$@: ešte %1$d trofejí",
   "sl": "Sledi %2$@: še %1$d trofej",
   "sv": "%1$d troféer kvar till %2$@",
-  "tr": "%2$@ için %1$d kupa daha"
+  "tr": "%2$@ için %1$d kupa daha",
+  "zh-Hans": "再获得%1$d座奖杯即可进入%2$@"
  },
  "duel.league.top": {
   "ar": "أنت في أعلى دوري",
@@ -1040,6 +1116,7 @@
   "hu": "A legmagasabb ligában vagy",
   "it": "Sei nella lega più alta",
   "ja": "最上位のリーグにいます",
+  "ko": "최고 리그에 있어요",
   "nb": "Du er i den øverste ligaen",
   "nl": "Je zit in de hoogste liga",
   "pl": "Jesteś w najwyższej lidze",
@@ -1050,7 +1127,8 @@
   "sk": "Si v najvyššej lige",
   "sl": "V najvišji ligi si",
   "sv": "Du är i den högsta ligan",
-  "tr": "En üst ligdesin"
+  "tr": "En üst ligdesin",
+  "zh-Hans": "你已在最高联赛"
  },
  "duel.league.yourTrophies": {
   "ar": "كؤوسك",
@@ -1067,6 +1145,7 @@
   "hu": "A trófeáid",
   "it": "I tuoi trofei",
   "ja": "あなたのトロフィー",
+  "ko": "내 트로피",
   "nb": "Dine trofeer",
   "nl": "Jouw trofeeën",
   "pl": "Twoje trofea",
@@ -1077,7 +1156,8 @@
   "sk": "Tvoje trofeje",
   "sl": "Tvoje trofeje",
   "sv": "Dina troféer",
-  "tr": "Kupaların"
+  "tr": "Kupaların",
+  "zh-Hans": "你的奖杯"
  },
  "duel.load.failed": {
   "ar": "تعذّر تحميل المبارزات. تحقّق من اتصالك.",
@@ -1094,6 +1174,7 @@
   "hu": "Nem sikerült betölteni a párbajokat. Ellenőrizd az internetkapcsolatodat.",
   "it": "Impossibile caricare i duelli. Controlla la connessione.",
   "ja": "デュエルを読み込めませんでした。接続を確認してください。",
+  "ko": "대결을 불러오지 못했어요. 연결을 확인하세요.",
   "nb": "Kunne ikke laste inn duellene. Sjekk tilkoblingen.",
   "nl": "Kan de duels niet laden. Controleer je verbinding.",
   "pl": "Nie udało się wczytać pojedynków. Sprawdź połączenie.",
@@ -1104,7 +1185,8 @@
   "sk": "Duely sa nepodarilo načítať. Skontroluj pripojenie.",
   "sl": "Dvobojev ni mogoče naložiti. Preveri povezavo.",
   "sv": "Det gick inte att ladda duellerna. Kontrollera din anslutning.",
-  "tr": "Düellolar yüklenemedi. Bağlantını kontrol et."
+  "tr": "Düellolar yüklenemedi. Bağlantını kontrol et.",
+  "zh-Hans": "无法加载对决。请检查网络连接。"
  },
  "duel.match.failed.body": {
   "ar": "تحقّق من اتصالك ثم أعد المحاولة.",
@@ -1121,6 +1203,7 @@
   "hu": "Ellenőrizd az internetkapcsolatodat, majd próbáld újra.",
   "it": "Controlla la connessione e riprova.",
   "ja": "接続を確認して、もう一度お試しください。",
+  "ko": "연결을 확인한 다음 다시 시도하세요.",
   "nb": "Sjekk tilkoblingen, og prøv igjen.",
   "nl": "Controleer je verbinding en probeer het opnieuw.",
   "pl": "Sprawdź połączenie i spróbuj ponownie.",
@@ -1131,7 +1214,8 @@
   "sk": "Skontroluj pripojenie a skús to znova.",
   "sl": "Preveri povezavo in poskusi znova.",
   "sv": "Kontrollera din anslutning och försök igen.",
-  "tr": "Bağlantını kontrol edip tekrar dene."
+  "tr": "Bağlantını kontrol edip tekrar dene.",
+  "zh-Hans": "请检查网络连接，然后重试。"
  },
  "duel.match.failed.title": {
   "ar": "لا يوجد خصم حاليًا",
@@ -1148,6 +1232,7 @@
   "hu": "Most nincs szabad ellenfél",
   "it": "Nessun avversario al momento",
   "ja": "今は対戦相手がいません",
+  "ko": "지금은 상대가 없어요",
   "nb": "Ingen motstander akkurat nå",
   "nl": "Nu even geen tegenstander",
   "pl": "Na razie brak przeciwników",
@@ -1158,7 +1243,8 @@
   "sk": "Zatiaľ žiadny súper",
   "sl": "Trenutno ni nasprotnika",
   "sv": "Ingen motståndare just nu",
-  "tr": "Şu an rakip yok"
+  "tr": "Şu an rakip yok",
+  "zh-Hans": "暂时没有对手"
  },
  "duel.match.found": {
   "ar": "وجدنا لك خصمًا!",
@@ -1175,6 +1261,7 @@
   "hu": "Megvan az ellenfeled!",
   "it": "Avversario trovato!",
   "ja": "対戦相手が見つかりました！",
+  "ko": "상대를 찾았어요!",
   "nb": "Motstander funnet!",
   "nl": "Tegenstander gevonden!",
   "pl": "Przeciwnik znaleziony!",
@@ -1185,7 +1272,8 @@
   "sk": "Súper nájdený!",
   "sl": "Nasprotnik najden!",
   "sv": "Motståndare hittad!",
-  "tr": "Rakip bulundu!"
+  "tr": "Rakip bulundu!",
+  "zh-Hans": "找到对手了！"
  },
  "duel.match.hint": {
   "ar": "20 سؤالًا. يفوز من يجمع أكثر الإجابات الصحيحة.",
@@ -1202,6 +1290,7 @@
   "hu": "20 kérdés. Az nyer, akinek több a helyes válasza.",
   "it": "20 domande. Vince chi dà più risposte giuste.",
   "ja": "全20問。正解数が多いほうの勝ちです。",
+  "ko": "20문제. 가장 많이 맞힌 사람이 이겨요.",
   "nb": "20 spørsmål. Flest riktige svar vinner.",
   "nl": "20 vragen. Wie de meeste goed heeft, wint.",
   "pl": "20 pytań. Wygrywa ten, kto ma więcej poprawnych odpowiedzi.",
@@ -1212,7 +1301,8 @@
   "sk": "20 otázok. Vyhráva ten, kto má viac správnych odpovedí.",
   "sl": "20 vprašanj. Zmaga, kdor ima več pravilnih odgovorov.",
   "sv": "20 frågor. Flest rätta svar vinner.",
-  "tr": "20 soru. En çok doğru yapan kazanır."
+  "tr": "20 soru. En çok doğru yapan kazanır.",
+  "zh-Hans": "20道题。答对最多者获胜。"
  },
  "duel.match.retry": {
   "ar": "إعادة المحاولة",
@@ -1229,6 +1319,7 @@
   "hu": "Újra",
   "it": "Riprova",
   "ja": "もう一度試す",
+  "ko": "다시 시도",
   "nb": "Prøv igjen",
   "nl": "Opnieuw proberen",
   "pl": "Spróbuj ponownie",
@@ -1239,7 +1330,8 @@
   "sk": "Skúsiť znova",
   "sl": "Poskusi znova",
   "sv": "Försök igen",
-  "tr": "Tekrar dene"
+  "tr": "Tekrar dene",
+  "zh-Hans": "再试一次"
  },
  "duel.match.searching": {
   "ar": "جارٍ البحث عن خصم…",
@@ -1256,6 +1348,7 @@
   "hu": "Ellenfél keresése…",
   "it": "Ricerca di un avversario…",
   "ja": "対戦相手を探しています…",
+  "ko": "상대를 찾는 중…",
   "nb": "Leter etter en motstander…",
   "nl": "Tegenstander zoeken…",
   "pl": "Szukamy przeciwnika…",
@@ -1266,7 +1359,8 @@
   "sk": "Hľadáme súpera…",
   "sl": "Iščemo nasprotnika…",
   "sv": "Söker motståndare…",
-  "tr": "Rakip aranıyor…"
+  "tr": "Rakip aranıyor…",
+  "zh-Hans": "正在寻找对手……"
  },
  "duel.match.searching.body": {
   "ar": "نبحث عن لاعب في مستواك.",
@@ -1283,6 +1377,7 @@
   "hu": "Hozzád hasonló szintű játékost keresünk.",
   "it": "Cerchiamo un giocatore del tuo livello.",
   "ja": "同じくらいのレベルのプレイヤーを探しています。",
+  "ko": "비슷한 레벨의 플레이어를 찾고 있어요.",
   "nb": "Vi finner en spiller på ditt nivå.",
   "nl": "We zoeken een speler van jouw niveau.",
   "pl": "Szukamy gracza na twoim poziomie.",
@@ -1293,7 +1388,8 @@
   "sk": "Hľadáme hráča na tvojej úrovni.",
   "sl": "Iščemo tebi enakovrednega igralca.",
   "sv": "Vi letar efter en spelare på din nivå.",
-  "tr": "Seviyene uygun bir oyuncu arıyoruz."
+  "tr": "Seviyene uygun bir oyuncu arıyoruz.",
+  "zh-Hans": "正在寻找与你水平相当的玩家。"
  },
  "duel.play": {
   "ar": "ابحث عن خصم",
@@ -1310,6 +1406,7 @@
   "hu": "Ellenfél keresése",
   "it": "Trova un avversario",
   "ja": "対戦相手を探す",
+  "ko": "상대 찾기",
   "nb": "Finn en motstander",
   "nl": "Zoek een tegenstander",
   "pl": "Znajdź przeciwnika",
@@ -1320,7 +1417,8 @@
   "sk": "Nájsť súpera",
   "sl": "Poišči nasprotnika",
   "sv": "Hitta en motståndare",
-  "tr": "Rakip bul"
+  "tr": "Rakip bul",
+  "zh-Hans": "寻找对手"
  },
  "duel.play.caption": {
   "ar": "20 سؤالًا · نحو 4 دقائق",
@@ -1337,6 +1435,7 @@
   "hu": "20 kérdés · kb. 4 perc",
   "it": "20 domande · circa 4 minuti",
   "ja": "20問 · 約4分",
+  "ko": "20문제 · 약 4분",
   "nb": "20 spørsmål · ca. 4 minutter",
   "nl": "20 vragen · ongeveer 4 minuten",
   "pl": "20 pytań · około 4 minut",
@@ -1347,7 +1446,8 @@
   "sk": "20 otázok · asi 4 minúty",
   "sl": "20 vprašanj · približno 4 minute",
   "sv": "20 frågor · cirka 4 minuter",
-  "tr": "20 soru · yaklaşık 4 dakika"
+  "tr": "20 soru · yaklaşık 4 dakika",
+  "zh-Hans": "20道题 · 约4分钟"
  },
  "duel.promotion.continue": {
   "ar": "متابعة",
@@ -1364,6 +1464,7 @@
   "hu": "Tovább",
   "it": "Continua",
   "ja": "続ける",
+  "ko": "계속",
   "nb": "Fortsett",
   "nl": "Verder",
   "pl": "Dalej",
@@ -1374,7 +1475,8 @@
   "sk": "Pokračovať",
   "sl": "Naprej",
   "sv": "Fortsätt",
-  "tr": "Devam"
+  "tr": "Devam",
+  "zh-Hans": "继续"
  },
  "duel.promotion.title": {
   "ar": "دوري جديد",
@@ -1391,6 +1493,7 @@
   "hu": "Új liga",
   "it": "Nuova lega",
   "ja": "新しいリーグ",
+  "ko": "새 리그",
   "nb": "Ny liga",
   "nl": "Nieuwe liga",
   "pl": "Nowa liga",
@@ -1401,7 +1504,8 @@
   "sk": "Nová liga",
   "sl": "Nova liga",
   "sv": "Ny liga",
-  "tr": "Yeni lig"
+  "tr": "Yeni lig",
+  "zh-Hans": "新联赛"
  },
  "duel.quit.body": {
   "ar": "المغادرة الآن تُحتسب هزيمة.",
@@ -1418,6 +1522,7 @@
   "hu": "Ha most kilépsz, az vereségnek számít.",
   "it": "Se esci ora, conta come una sconfitta.",
   "ja": "今やめると、負けとして記録されます。",
+  "ko": "지금 나가면 패배로 처리돼요.",
   "nb": "Forlater du nå, teller det som tap.",
   "nl": "Als je nu stopt, telt dat als een nederlaag.",
   "pl": "Wyjście teraz liczy się jako porażka.",
@@ -1428,7 +1533,8 @@
   "sk": "Ak teraz odídeš, počíta sa to ako prehra.",
   "sl": "Če ga zapustiš zdaj, se šteje kot poraz.",
   "sv": "Om du lämnar nu räknas det som en förlust.",
-  "tr": "Şimdi çıkarsan yenilgi sayılır."
+  "tr": "Şimdi çıkarsan yenilgi sayılır.",
+  "zh-Hans": "现在离开将判负。"
  },
  "duel.quit.confirm": {
   "ar": "مغادرة",
@@ -1445,6 +1551,7 @@
   "hu": "Kilépés",
   "it": "Esci",
   "ja": "やめる",
+  "ko": "나가기",
   "nb": "Forlat",
   "nl": "Verlaten",
   "pl": "Wyjdź",
@@ -1455,7 +1562,8 @@
   "sk": "Odísť",
   "sl": "Zapusti",
   "sv": "Lämna",
-  "tr": "Çık"
+  "tr": "Çık",
+  "zh-Hans": "离开"
  },
  "duel.quit.stay": {
   "ar": "متابعة المبارزة",
@@ -1472,6 +1580,7 @@
   "hu": "Párbaj folytatása",
   "it": "Continua il duello",
   "ja": "デュエルを続ける",
+  "ko": "계속하기",
   "nb": "Fortsett duellen",
   "nl": "Doorgaan met het duel",
   "pl": "Kontynuuj pojedynek",
@@ -1482,7 +1591,8 @@
   "sk": "Pokračovať v dueli",
   "sl": "Nadaljuj dvoboj",
   "sv": "Fortsätt duellen",
-  "tr": "Düelloya devam et"
+  "tr": "Düelloya devam et",
+  "zh-Hans": "继续游戏"
  },
  "duel.quit.title": {
   "ar": "هل تريد مغادرة المبارزة؟",
@@ -1499,6 +1609,7 @@
   "hu": "Kilépsz a párbajból?",
   "it": "Uscire dal duello?",
   "ja": "デュエルをやめますか？",
+  "ko": "대결을 나갈까요?",
   "nb": "Forlate duellen?",
   "nl": "Duel verlaten?",
   "pl": "Opuścić pojedynek?",
@@ -1509,7 +1620,8 @@
   "sk": "Opustiť duel?",
   "sl": "Zapustiš dvoboj?",
   "sv": "Lämna duellen?",
-  "tr": "Düellodan çıkılsın mı?"
+  "tr": "Düellodan çıkılsın mı?",
+  "zh-Hans": "离开对决？"
  },
  "duel.recent.less": {
   "ar": "عرض أقل",
@@ -1526,6 +1638,7 @@
   "hu": "Kevesebb mutatása",
   "it": "Mostra meno",
   "ja": "閉じる",
+  "ko": "접기",
   "nb": "Vis færre",
   "nl": "Minder tonen",
   "pl": "Pokaż mniej",
@@ -1536,7 +1649,8 @@
   "sk": "Zobraziť menej",
   "sl": "Pokaži manj",
   "sv": "Visa färre",
-  "tr": "Daha az göster"
+  "tr": "Daha az göster",
+  "zh-Hans": "收起"
  },
  "duel.recent.more": {
   "ar": "عرض المزيد",
@@ -1553,6 +1667,7 @@
   "hu": "Több mutatása",
   "it": "Mostra altri",
   "ja": "もっと見る",
+  "ko": "더 보기",
   "nb": "Vis flere",
   "nl": "Meer tonen",
   "pl": "Pokaż więcej",
@@ -1563,7 +1678,8 @@
   "sk": "Zobraziť viac",
   "sl": "Pokaži več",
   "sv": "Visa fler",
-  "tr": "Daha fazla göster"
+  "tr": "Daha fazla göster",
+  "zh-Hans": "查看更多"
  },
  "duel.recent.title": {
   "ar": "آخر المبارزات",
@@ -1580,6 +1696,7 @@
   "hu": "Legutóbbi párbajok",
   "it": "Ultimi duelli",
   "ja": "最近のデュエル",
+  "ko": "최근 대결",
   "nb": "Siste dueller",
   "nl": "Laatste duels",
   "pl": "Ostatnie pojedynki",
@@ -1590,7 +1707,8 @@
   "sk": "Posledné duely",
   "sl": "Zadnji dvoboji",
   "sv": "Senaste duellerna",
-  "tr": "Son düellolar"
+  "tr": "Son düellolar",
+  "zh-Hans": "最近对决"
  },
  "duel.result.abandoned": {
   "ar": "انسحاب من المبارزة",
@@ -1607,6 +1725,7 @@
   "hu": "Félbehagyott párbaj",
   "it": "Duello abbandonato",
   "ja": "途中棄権",
+  "ko": "대결 중단",
   "nb": "Duell forlatt",
   "nl": "Duel afgebroken",
   "pl": "Pojedynek przerwany",
@@ -1617,7 +1736,8 @@
   "sk": "Duel opustený",
   "sl": "Dvoboj zapuščen",
   "sv": "Duellen avbröts",
-  "tr": "Düello terk edildi"
+  "tr": "Düello terk edildi",
+  "zh-Hans": "对决已放弃"
  },
  "duel.result.again": {
   "ar": "العب مجددًا",
@@ -1634,6 +1754,7 @@
   "hu": "Újabb párbaj",
   "it": "Gioca ancora",
   "ja": "もう一度対戦",
+  "ko": "다시 하기",
   "nb": "Spill igjen",
   "nl": "Opnieuw spelen",
   "pl": "Zagraj ponownie",
@@ -1644,7 +1765,8 @@
   "sk": "Hrať znova",
   "sl": "Igraj znova",
   "sv": "Spela igen",
-  "tr": "Tekrar oyna"
+  "tr": "Tekrar oyna",
+  "zh-Hans": "再玩一次"
  },
  "duel.result.defeat": {
   "ar": "هزيمة",
@@ -1661,6 +1783,7 @@
   "hu": "Vereség",
   "it": "Sconfitta",
   "ja": "敗北",
+  "ko": "패배",
   "nb": "Tap",
   "nl": "Verloren",
   "pl": "Porażka",
@@ -1671,7 +1794,8 @@
   "sk": "Prehra",
   "sl": "Poraz",
   "sv": "Förlust",
-  "tr": "Yenilgi"
+  "tr": "Yenilgi",
+  "zh-Hans": "失败"
  },
  "duel.result.done": {
   "ar": "إنهاء",
@@ -1688,6 +1812,7 @@
   "hu": "Befejezés",
   "it": "Termina",
   "ja": "終了",
+  "ko": "완료",
   "nb": "Avslutt",
   "nl": "Klaar",
   "pl": "Zakończ",
@@ -1698,7 +1823,8 @@
   "sk": "Dokončiť",
   "sl": "Končaj",
   "sv": "Avsluta",
-  "tr": "Bitir"
+  "tr": "Bitir",
+  "zh-Hans": "完成"
  },
  "duel.result.draw": {
   "ar": "تعادل",
@@ -1715,6 +1841,7 @@
   "hu": "Döntetlen",
   "it": "Pareggio",
   "ja": "引き分け",
+  "ko": "무승부",
   "nb": "Uavgjort",
   "nl": "Gelijkspel",
   "pl": "Remis",
@@ -1725,7 +1852,8 @@
   "sk": "Remíza",
   "sl": "Neodločeno",
   "sv": "Oavgjort",
-  "tr": "Berabere"
+  "tr": "Berabere",
+  "zh-Hans": "平局"
  },
  "duel.result.suddenDeath": {
   "ar": "حُسمت بالموت المفاجئ",
@@ -1742,6 +1870,7 @@
   "hu": "Hirtelen halál döntött",
   "it": "Deciso allo spareggio",
   "ja": "サドンデスで決着",
+  "ko": "서든데스로 결정",
   "nb": "Avgjort i sudden death",
   "nl": "Beslist in sudden death",
   "pl": "Rozstrzygnęła nagła śmierć",
@@ -1752,7 +1881,8 @@
   "sk": "Rozhodla náhla smrť",
   "sl": "Odločeno v nenadni smrti",
   "sv": "Avgjordes i sudden death",
-  "tr": "Ani ölümle sonuçlandı"
+  "tr": "Ani ölümle sonuçlandı",
+  "zh-Hans": "加时赛决出胜负"
  },
  "duel.result.syncFailed": {
   "ar": "تعذّر حفظ النتيجة. ستُرسل فور عودة الاتصال.",
@@ -1769,6 +1899,7 @@
   "hu": "Az eredményt nem sikerült elmenteni. Amint újra lesz kapcsolat, elküldjük.",
   "it": "Non è stato possibile salvare il risultato. Verrà inviato appena torna la connessione.",
   "ja": "結果を保存できませんでした。接続が回復したら自動で送信されます。",
+  "ko": "결과를 저장하지 못했어요. 다시 온라인이 되면 바로 전송돼요.",
   "nb": "Resultatet kunne ikke lagres. Det sendes så snart du er på nett igjen.",
   "nl": "Het resultaat kon niet worden opgeslagen. Het wordt verstuurd zodra je weer verbinding hebt.",
   "pl": "Nie udało się zapisać wyniku. Wyślemy go, gdy tylko wróci połączenie.",
@@ -1779,7 +1910,8 @@
   "sk": "Výsledok sa nepodarilo uložiť. Odošle sa hneď, ako sa obnoví pripojenie.",
   "sl": "Rezultata ni bilo mogoče shraniti. Poslan bo takoj, ko se povezava vrne.",
   "sv": "Resultatet kunde inte sparas. Det skickas så fort du är uppkopplad igen.",
-  "tr": "Sonuç kaydedilemedi. Bağlantı gelir gelmez gönderilecek."
+  "tr": "Sonuç kaydedilemedi. Bağlantı gelir gelmez gönderilecek.",
+  "zh-Hans": "结果未能保存。你恢复联网后会立即发送。"
  },
  "duel.result.victory": {
   "ar": "انتصار!",
@@ -1796,6 +1928,7 @@
   "hu": "Győzelem!",
   "it": "Vittoria!",
   "ja": "勝利！",
+  "ko": "승리!",
   "nb": "Seier!",
   "nl": "Gewonnen!",
   "pl": "Zwycięstwo!",
@@ -1806,7 +1939,8 @@
   "sk": "Víťazstvo!",
   "sl": "Zmaga!",
   "sv": "Seger!",
-  "tr": "Zafer!"
+  "tr": "Zafer!",
+  "zh-Hans": "胜利！"
  },
  "duel.review.noAnswer": {
   "ar": "لا إجابة",
@@ -1823,6 +1957,7 @@
   "hu": "Nincs válasz",
   "it": "Nessuna risposta",
   "ja": "無回答",
+  "ko": "무응답",
   "nb": "Ikke noe svar",
   "nl": "Geen antwoord",
   "pl": "Brak odpowiedzi",
@@ -1833,7 +1968,8 @@
   "sk": "Bez odpovede",
   "sl": "Brez odgovora",
   "sv": "Inget svar",
-  "tr": "Yanıt yok"
+  "tr": "Yanıt yok",
+  "zh-Hans": "未作答"
  },
  "duel.review.open": {
   "ar": "مراجعة الأسئلة",
@@ -1850,6 +1986,7 @@
   "hu": "Kérdések áttekintése",
   "it": "Le domande del duello",
   "ja": "問題を振り返る",
+  "ko": "문제 다시 보기",
   "nb": "Gå gjennom spørsmålene",
   "nl": "Vragen terugkijken",
   "pl": "Pytania z pojedynku",
@@ -1860,7 +1997,8 @@
   "sk": "Prejsť otázky",
   "sl": "Preglej vprašanja",
   "sv": "Gå igenom frågorna",
-  "tr": "Soruları incele"
+  "tr": "Soruları incele",
+  "zh-Hans": "回顾题目"
  },
  "duel.round.of": {
   "ar": "الجولة %1$d من %2$d",
@@ -1877,6 +2015,7 @@
   "hu": "%1$d/%2$d. kör",
   "it": "Round %1$d di %2$d",
   "ja": "第%1$dラウンド（全%2$dラウンド）",
+  "ko": "%2$d라운드 중 %1$d라운드",
   "nb": "Runde %1$d av %2$d",
   "nl": "Ronde %1$d van %2$d",
   "pl": "Runda %1$d z %2$d",
@@ -1887,7 +2026,8 @@
   "sk": "Kolo %1$d z %2$d",
   "sl": "Krog %1$d od %2$d",
   "sv": "Omgång %1$d av %2$d",
-  "tr": "Tur %1$d/%2$d"
+  "tr": "Tur %1$d/%2$d",
+  "zh-Hans": "第%1$d轮/共%2$d轮"
  },
  "duel.round.pick.theirChoice": {
   "ar": "اختيار @%@",
@@ -1904,6 +2044,7 @@
   "hu": "@%@ választása",
   "it": "La scelta di @%@",
   "ja": "@%@が選んだ科目",
+  "ko": "@%@님의 선택",
   "nb": "Valgt av @%@",
   "nl": "Keuze van @%@",
   "pl": "@%@ wybiera:",
@@ -1914,7 +2055,8 @@
   "sk": "@%@ vyberá:",
   "sl": "@%@ izbira:",
   "sv": "Valt av @%@",
-  "tr": "@%@ seçti:"
+  "tr": "@%@ seçti:",
+  "zh-Hans": "@%@ 选的主题"
  },
  "duel.round.pick.theirs": {
   "ar": "في انتظار اختيار @%@ للمادة…",
@@ -1931,6 +2073,7 @@
   "hu": "@%@ tantárgyat választ…",
   "it": "@%@ sta scegliendo la materia…",
   "ja": "@%@が科目を選んでいます…",
+  "ko": "@%@님이 주제를 고르는 중…",
   "nb": "@%@ velger fag…",
   "nl": "@%@ kiest het vak…",
   "pl": "@%@ wybiera przedmiot…",
@@ -1941,7 +2084,8 @@
   "sk": "@%@ vyberá predmet…",
   "sl": "@%@ izbira predmet…",
   "sv": "@%@ väljer ämne…",
-  "tr": "@%@ alanı seçiyor…"
+  "tr": "@%@ alanı seçiyor…",
+  "zh-Hans": "@%@ 正在选择主题……"
  },
  "duel.round.pick.title": {
   "ar": "اختر المادة",
@@ -1958,6 +2102,7 @@
   "hu": "Válassz tantárgyat",
   "it": "Scegli la materia",
   "ja": "科目を選びましょう",
+  "ko": "주제를 고르세요",
   "nb": "Velg fag",
   "nl": "Kies het vak",
   "pl": "Wybierz przedmiot",
@@ -1968,7 +2113,8 @@
   "sk": "Vyber predmet",
   "sl": "Izberi predmet",
   "sv": "Välj ämne",
-  "tr": "Alanı seç"
+  "tr": "Alanı seç",
+  "zh-Hans": "选择主题"
  },
  "duel.round.short": {
   "ar": "ج%d",
@@ -1985,6 +2131,7 @@
   "hu": "K%d",
   "it": "R%d",
   "ja": "R%d",
+  "ko": "R%d",
   "nb": "R%d",
   "nl": "R%d",
   "pl": "R%d",
@@ -1995,7 +2142,8 @@
   "sk": "K%d",
   "sl": "K%d",
   "sv": "O%d",
-  "tr": "T%d"
+  "tr": "T%d",
+  "zh-Hans": "第%d轮"
  },
  "duel.round.sprint.body": {
   "ar": "الوقت قصير: أجب بسرعة!",
@@ -2012,6 +2160,7 @@
   "hu": "Kevés az idő: válaszolj gyorsan!",
   "it": "Poco tempo: rispondi in fretta!",
   "ja": "制限時間が短くなります。すばやく答えましょう！",
+  "ko": "시간이 짧아요: 빨리 답하세요!",
   "nb": "Kort tid: Svar raskt!",
   "nl": "Weinig tijd: antwoord snel!",
   "pl": "Mało czasu: odpowiadaj szybko!",
@@ -2022,7 +2171,8 @@
   "sk": "Málo času: odpovedaj rýchlo!",
   "sl": "Malo časa: odgovarjaj hitro!",
   "sv": "Kort om tid: svara snabbt!",
-  "tr": "Süre kısa: hızlı cevap ver!"
+  "tr": "Süre kısa: hızlı cevap ver!",
+  "zh-Hans": "计时很短：快速作答！"
  },
  "duel.round.sprint.title": {
   "ar": "جولة السرعة الأخيرة",
@@ -2039,6 +2189,7 @@
   "hu": "Végső hajrá",
   "it": "Sprint finale",
   "ja": "ラストスパート",
+  "ko": "마지막 스프린트",
   "nb": "Sluttspurt",
   "nl": "Eindsprint",
   "pl": "Finałowy sprint",
@@ -2049,7 +2200,8 @@
   "sk": "Záverečný šprint",
   "sl": "Zaključni sprint",
   "sv": "Slutspurt",
-  "tr": "Final sprinti"
+  "tr": "Final sprinti",
+  "zh-Hans": "最后冲刺"
  },
  "duel.round.title": {
   "ar": "الجولة %d",
@@ -2066,6 +2218,7 @@
   "hu": "%d. kör",
   "it": "Round %d",
   "ja": "第%dラウンド",
+  "ko": "%d라운드",
   "nb": "Runde %d",
   "nl": "Ronde %d",
   "pl": "Runda %d",
@@ -2076,7 +2229,8 @@
   "sk": "%d. kolo",
   "sl": "%d. krog",
   "sv": "Omgång %d",
-  "tr": "%d. Tur"
+  "tr": "%d. Tur",
+  "zh-Hans": "第%d轮"
  },
  "duel.stats.best": {
   "ar": "أعلى عدد من الكؤوس",
@@ -2093,6 +2247,7 @@
   "hu": "Trófearekord",
   "it": "Record di trofei",
   "ja": "最高トロフィー数",
+  "ko": "최고 트로피",
   "nb": "Troférekord",
   "nl": "Trofeeënrecord",
   "pl": "Rekord trofeów",
@@ -2103,7 +2258,8 @@
   "sk": "Rekord trofejí",
   "sl": "Rekord trofej",
   "sv": "Troférekord",
-  "tr": "Kupa rekoru"
+  "tr": "Kupa rekoru",
+  "zh-Hans": "最高奖杯"
  },
  "duel.stats.bestStreak": {
   "ar": "أفضل سلسلة",
@@ -2120,6 +2276,7 @@
   "hu": "Legjobb sorozat",
   "it": "Serie migliore",
   "ja": "最長連勝",
+  "ko": "최장 연승",
   "nb": "Beste rekke",
   "nl": "Beste reeks",
   "pl": "Najlepsza seria",
@@ -2130,7 +2287,8 @@
   "sk": "Najlepšia séria",
   "sl": "Najboljši niz",
   "sv": "Bästa svit",
-  "tr": "En iyi seri"
+  "tr": "En iyi seri",
+  "zh-Hans": "最长连胜"
  },
  "duel.stats.empty": {
   "ar": "العب أول مبارزة لك لترى إحصاءاتك.",
@@ -2147,6 +2305,7 @@
   "hu": "Játszd le az első párbajod, hogy lásd a statisztikáidat.",
   "it": "Gioca il tuo primo duello per vedere le tue statistiche.",
   "ja": "最初のデュエルをプレイすると、成績が表示されるよ。",
+  "ko": "첫 대결을 하면 통계를 볼 수 있어요.",
   "nb": "Spill din første duell for å se statistikken din.",
   "nl": "Speel je eerste duel om je statistieken te zien.",
   "pl": "Zagraj pierwszy pojedynek, żeby zobaczyć swoje statystyki.",
@@ -2157,7 +2316,8 @@
   "sk": "Zahraj si prvý duel a uvidíš svoje štatistiky.",
   "sl": "Odigraj prvi dvoboj in si oglej svojo statistiko.",
   "sv": "Spela din första duell för att se din statistik.",
-  "tr": "İstatistiklerini görmek için ilk düellonu oyna."
+  "tr": "İstatistiklerini görmek için ilk düellonu oyna.",
+  "zh-Hans": "完成你的第一场对决，即可查看统计。"
  },
  "duel.stats.games": {
   "ar": "مبارزات",
@@ -2174,6 +2334,7 @@
   "hu": "Párbajok",
   "it": "Duelli",
   "ja": "対戦数",
+  "ko": "대결",
   "nb": "Dueller",
   "nl": "Duels",
   "pl": "Pojedynki",
@@ -2184,7 +2345,8 @@
   "sk": "Duely",
   "sl": "Dvoboji",
   "sv": "Dueller",
-  "tr": "Düello"
+  "tr": "Düello",
+  "zh-Hans": "对决"
  },
  "duel.stats.losses": {
   "ar": "هزائم",
@@ -2201,6 +2363,7 @@
   "hu": "Vereségek",
   "it": "Sconfitte",
   "ja": "敗北",
+  "ko": "패",
   "nb": "Tap",
   "nl": "Nederlagen",
   "pl": "Przegrane",
@@ -2211,7 +2374,8 @@
   "sk": "Prehry",
   "sl": "Porazi",
   "sv": "Förluster",
-  "tr": "Mağlubiyet"
+  "tr": "Mağlubiyet",
+  "zh-Hans": "负"
  },
  "duel.stats.streak": {
   "ar": "انتصارات متتالية",
@@ -2228,6 +2392,7 @@
   "hu": "Győzelmi sorozat",
   "it": "Vittorie di fila",
   "ja": "連勝",
+  "ko": "연승",
   "nb": "Seire på rad",
   "nl": "Zeges op rij",
   "pl": "Seria wygranych",
@@ -2238,7 +2403,8 @@
   "sk": "Séria výhier",
   "sl": "Niz zmag",
   "sv": "Vinstsvit",
-  "tr": "Üst üste galibiyet"
+  "tr": "Üst üste galibiyet",
+  "zh-Hans": "连胜"
  },
  "duel.stats.title": {
   "ar": "الإحصائيات",
@@ -2255,6 +2421,7 @@
   "hu": "Statisztika",
   "it": "Statistiche",
   "ja": "戦績",
+  "ko": "통계",
   "nb": "Statistikk",
   "nl": "Statistieken",
   "pl": "Statystyki",
@@ -2265,7 +2432,8 @@
   "sk": "Štatistiky",
   "sl": "Statistika",
   "sv": "Statistik",
-  "tr": "İstatistikler"
+  "tr": "İstatistikler",
+  "zh-Hans": "统计"
  },
  "duel.stats.winRate": {
   "ar": "نسبة الفوز",
@@ -2282,6 +2450,7 @@
   "hu": "Sikerarány",
   "it": "Successo",
   "ja": "勝率",
+  "ko": "승률",
   "nb": "Seiersrate",
   "nl": "Winratio",
   "pl": "Skuteczność",
@@ -2292,7 +2461,8 @@
   "sk": "Úspešnosť",
   "sl": "Uspešnost",
   "sv": "Vinstandel",
-  "tr": "Başarı"
+  "tr": "Başarı",
+  "zh-Hans": "胜率"
  },
  "duel.stats.wins": {
   "ar": "انتصارات",
@@ -2309,6 +2479,7 @@
   "hu": "Győzelmek",
   "it": "Vittorie",
   "ja": "勝利",
+  "ko": "승",
   "nb": "Seire",
   "nl": "Zeges",
   "pl": "Wygrane",
@@ -2319,7 +2490,8 @@
   "sk": "Výhry",
   "sl": "Zmage",
   "sv": "Vinster",
-  "tr": "Galibiyet"
+  "tr": "Galibiyet",
+  "zh-Hans": "胜"
  },
  "duel.suddenDeath.body": {
   "ar": "%1$d – %2$d. سؤال أخير: الأقرب إلى الإجابة يفوز.",
@@ -2336,6 +2508,7 @@
   "hu": "%1$d – %2$d. Egy utolsó kérdés: az nyer, aki közelebb van.",
   "it": "%1$d – %2$d. Un'ultima domanda: vince chi si avvicina di più.",
   "ja": "%1$d – %2$d。最後の1問です。答えがより近いほうの勝ちです。",
+  "ko": "%1$d – %2$d. 마지막 한 문제: 가장 가까운 답이 이겨요.",
   "nb": "%1$d – %2$d. Ett siste spørsmål: Den som er nærmest, vinner.",
   "nl": "%1$d – %2$d. Nog één vraag: wie er het dichtst bij zit, wint.",
   "pl": "%1$d – %2$d. Ostatnie pytanie: wygrywa ten, kto będzie bliżej.",
@@ -2346,7 +2519,8 @@
   "sk": "%1$d – %2$d. Posledná otázka: vyhráva najbližšia odpoveď.",
   "sl": "%1$d – %2$d. Še zadnje vprašanje: zmaga najbližji odgovor.",
   "sv": "%1$d – %2$d. En sista fråga: närmast vinner.",
-  "tr": "%1$d – %2$d. Son bir soru: en yakın tahmin kazanır."
+  "tr": "%1$d – %2$d. Son bir soru: en yakın tahmin kazanır.",
+  "zh-Hans": "%1$d – %2$d。最后一题：最接近的答案获胜。"
  },
  "duel.suddenDeath.title": {
   "ar": "الموت المفاجئ",
@@ -2363,6 +2537,7 @@
   "hu": "Hirtelen halál",
   "it": "Spareggio",
   "ja": "サドンデス",
+  "ko": "서든데스",
   "nb": "Sudden death",
   "nl": "Sudden death",
   "pl": "Nagła śmierć",
@@ -2373,7 +2548,8 @@
   "sk": "Náhla smrť",
   "sl": "Nenadna smrt",
   "sv": "Sudden death",
-  "tr": "Ani ölüm"
+  "tr": "Ani ölüm",
+  "zh-Hans": "加时赛"
  },
  "duel.trophies.count": {
   "ar": "الكؤوس: %d",
@@ -2390,6 +2566,7 @@
   "hu": "%d trófea",
   "it": "%d trofei",
   "ja": "トロフィー%d個",
+  "ko": "트로피 %d개",
   "nb": "%d trofeer",
   "nl": "%d trofeeën",
   "pl": "Trofea: %d",
@@ -2400,7 +2577,8 @@
   "sk": "%d trofejí",
   "sl": "%d trofej",
   "sv": "%d troféer",
-  "tr": "%d kupa"
+  "tr": "%d kupa",
+  "zh-Hans": "%d座奖杯"
  },
  "duel.trophies.title": {
   "ar": "الكؤوس",
@@ -2417,6 +2595,7 @@
   "hu": "Trófeák",
   "it": "Trofei",
   "ja": "トロフィー",
+  "ko": "트로피",
   "nb": "Trofeer",
   "nl": "Trofeeën",
   "pl": "Trofea",
@@ -2427,7 +2606,8 @@
   "sk": "Trofeje",
   "sl": "Trofeje",
   "sv": "Troféer",
-  "tr": "Kupalar"
+  "tr": "Kupalar",
+  "zh-Hans": "奖杯"
  },
  "duel.verdict.leading": {
   "ar": "التقدّم لك %1$d–%2$d",
@@ -2444,6 +2624,7 @@
   "hu": "vezetsz: %1$d–%2$d",
   "it": "sei in vantaggio %1$d a %2$d",
   "ja": "%1$d対%2$dでリード中",
+  "ko": "당신이 %1$d–%2$d로 앞서요",
   "nb": "du leder %1$d–%2$d",
   "nl": "je staat voor met %1$d-%2$d",
   "pl": "prowadzisz %1$d:%2$d",
@@ -2454,7 +2635,8 @@
   "sk": "vedieš %1$d:%2$d",
   "sl": "vodiš %1$d : %2$d",
   "sv": "du leder med %1$d–%2$d",
-  "tr": "%1$d-%2$d öndesin"
+  "tr": "%1$d-%2$d öndesin",
+  "zh-Hans": "你以%1$d–%2$d领先"
  },
  "duel.verdict.point": {
   "ar": "+1 نقطة",
@@ -2471,6 +2653,7 @@
   "hu": "+1 pont",
   "it": "+1 punto",
   "ja": "+1ポイント",
+  "ko": "+1점",
   "nb": "+1 poeng",
   "nl": "+1 punt",
   "pl": "+1 punkt",
@@ -2481,7 +2664,8 @@
   "sk": "+1 bod",
   "sl": "+1 točka",
   "sv": "+1 poäng",
-  "tr": "+1 puan"
+  "tr": "+1 puan",
+  "zh-Hans": "+1分"
  },
  "duel.verdict.tied": {
   "ar": "تعادل %1$d–%1$d",
@@ -2498,6 +2682,7 @@
   "hu": "döntetlen: %1$d–%1$d",
   "it": "parità: %1$d a %1$d",
   "ja": "%1$d対%1$dの同点",
+  "ko": "%1$d 대 %1$d 동점",
   "nb": "uavgjort %1$d–%1$d",
   "nl": "gelijke stand: %1$d-%1$d",
   "pl": "remis %1$d:%1$d",
@@ -2508,7 +2693,8 @@
   "sk": "nerozhodne %1$d:%1$d",
   "sl": "izenačeno %1$d : %1$d",
   "sv": "oavgjort %1$d–%1$d",
-  "tr": "durum %1$d-%1$d berabere"
+  "tr": "durum %1$d-%1$d berabere",
+  "zh-Hans": "%1$d平"
  },
  "duel.verdict.trailing": {
   "ar": "التقدّم لـ @%1$@ %2$d–%3$d",
@@ -2525,6 +2711,7 @@
   "hu": "@%1$@ vezet: %2$d–%3$d",
   "it": "@%1$@ è in vantaggio %2$d a %3$d",
   "ja": "@%1$@が%2$d対%3$dでリード",
+  "ko": "@%1$@님이 %2$d–%3$d로 앞서요",
   "nb": "@%1$@ leder %2$d–%3$d",
   "nl": "@%1$@ staat voor met %2$d-%3$d",
   "pl": "@%1$@ prowadzi %2$d:%3$d",
@@ -2535,7 +2722,8 @@
   "sk": "@%1$@ vedie %2$d:%3$d",
   "sl": "@%1$@ vodi %2$d : %3$d",
   "sv": "@%1$@ leder med %2$d–%3$d",
-  "tr": "@%1$@ %2$d-%3$d önde"
+  "tr": "@%1$@ %2$d-%3$d önde",
+  "zh-Hans": "@%1$@ 以%2$d–%3$d领先"
  },
  "duel.you": {
   "ar": "أنت",
@@ -2552,6 +2740,7 @@
   "hu": "Te",
   "it": "Tu",
   "ja": "自分",
+  "ko": "나",
   "nb": "Du",
   "nl": "Jij",
   "pl": "Ty",
@@ -2562,7 +2751,8 @@
   "sk": "Ty",
   "sl": "Ti",
   "sv": "Du",
-  "tr": "Sen"
+  "tr": "Sen",
+  "zh-Hans": "你"
  },
  "elevateProfile.back": {
   "ar": "رجوع",
@@ -2579,6 +2769,7 @@
   "hu": "Vissza",
   "it": "Indietro",
   "ja": "戻る",
+  "ko": "뒤로",
   "nb": "Tilbake",
   "nl": "Terug",
   "pl": "Wstecz",
@@ -2589,7 +2780,8 @@
   "sk": "Späť",
   "sl": "Nazaj",
   "sv": "Tillbaka",
-  "tr": "Geri"
+  "tr": "Geri",
+  "zh-Hans": "返回"
  },
  "friends.add.requestSubtitle": {
   "ar": "أدخل @ صديقك: سيصله طلب ليقبله.",
@@ -2606,6 +2798,7 @@
   "hu": "Írd be a barátod @-nevét: kap egy kérést, amit elfogadhat.",
   "it": "Inserisci la @ del tuo amico: riceverà una richiesta da accettare.",
   "ja": "友だちの@を入力すると、承認を求めるリクエストが届きます。",
+  "ko": "친구의 사용자 이름을 입력하세요. 친구에게 수락 요청이 가요.",
   "nb": "Skriv inn @-en til vennen din: vennen får en forespørsel å godta.",
   "nl": "Vul de @ van je vriend in: die krijgt dan een verzoek dat hij kan accepteren.",
   "pl": "Wpisz @ znajomego: dostanie prośbę do zaakceptowania.",
@@ -2616,7 +2809,8 @@
   "sk": "Zadaj @ svojho priateľa: príde mu žiadosť na potvrdenie.",
   "sl": "Vpiši @ svojega prijatelja: prejel bo prošnjo, ki jo lahko sprejme.",
   "sv": "Ange din väns @: hen får en förfrågan att godkänna.",
-  "tr": "Arkadaşının @ adresini gir: kabul etmesi için bir istek alır."
+  "tr": "Arkadaşının @ adresini gir: kabul etmesi için bir istek alır.",
+  "zh-Hans": "输入好友的用户名。对方会收到一个待接受的请求。"
  },
  "friends.add.title": {
   "ar": "إضافة صديق",
@@ -2633,6 +2827,7 @@
   "hu": "Adj hozzá egy barátot",
   "it": "Aggiungi un amico",
   "ja": "友だちを追加",
+  "ko": "친구 추가",
   "nb": "Legg til en venn",
   "nl": "Voeg een vriend toe",
   "pl": "Dodaj znajomego",
@@ -2643,7 +2838,8 @@
   "sk": "Pridať priateľa",
   "sl": "Dodaj prijatelja",
   "sv": "Lägg till en vän",
-  "tr": "Arkadaş ekle"
+  "tr": "Arkadaş ekle",
+  "zh-Hans": "添加好友"
  },
  "friends.error.alreadyFriends": {
   "ar": "أنتما صديقان بالفعل.",
@@ -2660,6 +2856,7 @@
   "hu": "Már barátok vagytok.",
   "it": "Siete già amici.",
   "ja": "すでに友だちです。",
+  "ko": "이미 친구예요.",
   "nb": "Dere er allerede venner.",
   "nl": "Jullie zijn al vrienden.",
   "pl": "Jesteście już znajomymi.",
@@ -2670,7 +2867,8 @@
   "sk": "Už ste priatelia.",
   "sl": "Že sta prijatelja.",
   "sv": "Ni är redan vänner.",
-  "tr": "Zaten arkadaşsınız."
+  "tr": "Zaten arkadaşsınız.",
+  "zh-Hans": "你们已经是好友了。"
  },
  "friends.error.cannotAddSelf": {
   "ar": "لا يمكنك إضافة نفسك.",
@@ -2687,6 +2885,7 @@
   "hu": "Nem adhatod hozzá magad.",
   "it": "Non puoi aggiungere te stesso.",
   "ja": "自分自身を追加することはできません。",
+  "ko": "자기 자신은 추가할 수 없어요.",
   "nb": "Du kan ikke legge til deg selv.",
   "nl": "Je kunt jezelf niet toevoegen.",
   "pl": "Nie możesz dodać siebie.",
@@ -2697,7 +2896,8 @@
   "sk": "Nemôžeš pridať sám seba.",
   "sl": "Sebe ne moreš dodati.",
   "sv": "Du kan inte lägga till dig själv.",
-  "tr": "Kendini ekleyemezsin."
+  "tr": "Kendini ekleyemezsin.",
+  "zh-Hans": "不能添加自己。"
  },
  "friends.error.generic": {
   "ar": "حدث خطأ ما. حاول ثانية.",
@@ -2714,6 +2914,7 @@
   "hu": "Hiba történt. Próbáld újra.",
   "it": "Qualcosa è andato storto. Riprova.",
   "ja": "エラーが発生しました。もう一度お試しください。",
+  "ko": "문제가 생겼어요. 다시 시도하세요.",
   "nb": "Noe gikk galt. Prøv igjen.",
   "nl": "Er is iets misgegaan. Probeer het opnieuw.",
   "pl": "Coś poszło nie tak. Spróbuj ponownie.",
@@ -2724,7 +2925,8 @@
   "sk": "Niečo sa pokazilo. Skús to znova.",
   "sl": "Prišlo je do napake. Poskusi znova.",
   "sv": "Något gick fel. Försök igen.",
-  "tr": "Bir şeyler ters gitti. Tekrar dene."
+  "tr": "Bir şeyler ters gitti. Tekrar dene.",
+  "zh-Hans": "出了点问题。请重试。"
  },
  "friends.error.handleNotAllowed": {
   "ar": "هذا @ غير مسموح به. اختر غيره.",
@@ -2741,6 +2943,7 @@
   "hu": "Ez a @-név nem engedélyezett. Válassz másikat.",
   "it": "Questa @ non è consentita. Scegline un'altra.",
   "ja": "この@は使えません。別のものを選んでください。",
+  "ko": "사용할 수 없는 사용자 이름이에요. 다른 걸 고르세요.",
   "nb": "Denne @-en er ikke tillatt. Velg en annen.",
   "nl": "Deze @ is niet toegestaan. Kies een andere.",
   "pl": "Ten @ jest niedozwolony. Wybierz inny.",
@@ -2751,7 +2954,8 @@
   "sk": "Tento @ nie je povolený. Vyber si iný.",
   "sl": "Ta @ ni dovoljen. Izberi drugega.",
   "sv": "Detta @ är inte tillåtet. Välj ett annat.",
-  "tr": "Bu @ kullanılamaz. Başka bir tane seç."
+  "tr": "Bu @ kullanılamaz. Başka bir tane seç.",
+  "zh-Hans": "这个用户名不可用。请换一个。"
  },
  "friends.error.handleTaken": {
   "ar": "هذا @ مستخدم من قبل.",
@@ -2768,6 +2972,7 @@
   "hu": "Ez a @-név már foglalt.",
   "it": "Questa @ è già in uso.",
   "ja": "この@はすでに使われています。",
+  "ko": "이미 사용 중인 사용자 이름이에요.",
   "nb": "Denne @-en er allerede tatt.",
   "nl": "Deze @ is al bezet.",
   "pl": "Ten @ jest już zajęty.",
@@ -2778,7 +2983,8 @@
   "sk": "Tento @ je už obsadený.",
   "sl": "Ta @ je že zaseden.",
   "sv": "Detta @ är redan upptaget.",
-  "tr": "Bu @ zaten alınmış."
+  "tr": "Bu @ zaten alınmış.",
+  "zh-Hans": "这个用户名已被占用。"
  },
  "friends.error.invalidHandle": {
   "ar": "هذا @ غير صالح.",
@@ -2795,6 +3001,7 @@
   "hu": "Ez a @-név érvénytelen.",
   "it": "Questa @ non è valida.",
   "ja": "この@は使えません。",
+  "ko": "유효하지 않은 사용자 이름이에요.",
   "nb": "Denne @-en er ikke gyldig.",
   "nl": "Deze @ is ongeldig.",
   "pl": "Ten @ jest nieprawidłowy.",
@@ -2805,7 +3012,8 @@
   "sk": "Tento @ je neplatný.",
   "sl": "Ta @ ni veljaven.",
   "sv": "Detta @ är ogiltigt.",
-  "tr": "Bu @ geçersiz."
+  "tr": "Bu @ geçersiz.",
+  "zh-Hans": "这个用户名无效。"
  },
  "friends.error.notFriends": {
   "ar": "لستما صديقين.",
@@ -2822,6 +3030,7 @@
   "hu": "Nem vagytok barátok.",
   "it": "Non siete amici.",
   "ja": "友だちではありません。",
+  "ko": "친구가 아니에요.",
   "nb": "Dere er ikke venner.",
   "nl": "Jullie zijn geen vrienden.",
   "pl": "Nie jesteście znajomymi.",
@@ -2832,7 +3041,8 @@
   "sk": "Nie ste priatelia.",
   "sl": "Nista prijatelja.",
   "sv": "Ni är inte vänner.",
-  "tr": "Arkadaş değilsiniz."
+  "tr": "Arkadaş değilsiniz.",
+  "zh-Hans": "你们还不是好友。"
  },
  "friends.error.notSignedIn": {
   "ar": "سجّل الدخول للمتابعة.",
@@ -2849,6 +3059,7 @@
   "hu": "A folytatáshoz jelentkezz be.",
   "it": "Accedi per continuare.",
   "ja": "続けるにはログインしてください。",
+  "ko": "계속하려면 로그인하세요.",
   "nb": "Logg inn for å fortsette.",
   "nl": "Log in om verder te gaan.",
   "pl": "Zaloguj się, aby kontynuować.",
@@ -2859,7 +3070,8 @@
   "sk": "Ak chceš pokračovať, prihlás sa.",
   "sl": "Prijavi se in nadaljuj.",
   "sv": "Logga in för att fortsätta.",
-  "tr": "Devam etmek için giriş yap."
+  "tr": "Devam etmek için giriş yap.",
+  "zh-Hans": "请登录后继续。"
  },
  "friends.error.requestAlreadySent": {
   "ar": "أُرسل الطلب من قبل.",
@@ -2876,6 +3088,7 @@
   "hu": "A kérést már elküldted.",
   "it": "Richiesta già inviata.",
   "ja": "リクエスト送信済みです。",
+  "ko": "이미 요청을 보냈어요.",
   "nb": "Forespørselen er allerede sendt.",
   "nl": "Verzoek al verzonden.",
   "pl": "Prośba została już wysłana.",
@@ -2886,7 +3099,8 @@
   "sk": "Žiadosť je už odoslaná.",
   "sl": "Prošnja je že poslana.",
   "sv": "Förfrågan har redan skickats.",
-  "tr": "İstek zaten gönderildi."
+  "tr": "İstek zaten gönderildi.",
+  "zh-Hans": "请求已发送。"
  },
  "friends.error.requestNotFound": {
   "ar": "لم يعد هذا الطلب متاحًا.",
@@ -2903,6 +3117,7 @@
   "hu": "Ez a kérés már nem érhető el.",
   "it": "Questa richiesta non è più disponibile.",
   "ja": "このリクエストは利用できなくなりました。",
+  "ko": "더 이상 유효하지 않은 요청이에요.",
   "nb": "Denne forespørselen finnes ikke lenger.",
   "nl": "Dit verzoek is niet langer beschikbaar.",
   "pl": "Ta prośba nie jest już dostępna.",
@@ -2913,7 +3128,8 @@
   "sk": "Táto žiadosť už nie je dostupná.",
   "sl": "Ta prošnja ni več na voljo.",
   "sv": "Förfrågan finns inte längre.",
-  "tr": "Bu istek artık mevcut değil."
+  "tr": "Bu istek artık mevcut değil.",
+  "zh-Hans": "此请求已失效。"
  },
  "friends.error.userNotFound": {
   "ar": "لا يوجد مستخدم بهذا @.",
@@ -2930,6 +3146,7 @@
   "hu": "Nincs ilyen @-nevű felhasználó.",
   "it": "Nessun utente con questa @.",
   "ja": "この@のユーザーは見つかりません。",
+  "ko": "이 사용자 이름의 사용자가 없어요.",
   "nb": "Ingen bruker med denne @-en.",
   "nl": "Geen gebruiker met deze @.",
   "pl": "Nie ma użytkownika o takim @.",
@@ -2940,7 +3157,8 @@
   "sk": "Žiadny používateľ s týmto @.",
   "sl": "Uporabnika s tem @ ni.",
   "sv": "Ingen användare med detta @.",
-  "tr": "Bu @ adresine sahip kullanıcı yok."
+  "tr": "Bu @ adresine sahip kullanıcı yok.",
+  "zh-Hans": "没有使用这个用户名的用户。"
  },
  "friends.handle.edit.subtitle": {
   "ar": "يتيح @ الخاص بك لأصدقائك العثور عليك.",
@@ -2957,6 +3175,7 @@
   "hu": "A @-neved alapján találnak meg a barátaid.",
   "it": "La tua @ permette agli amici di trovarti.",
   "ja": "@を設定すると、友だちが見つけやすくなります。",
+  "ko": "친구들이 사용자 이름으로 나를 찾을 수 있어요.",
   "nb": "@-en din gjør at vennene dine finner deg.",
   "nl": "Met je @ kunnen vrienden je vinden.",
   "pl": "Dzięki twojemu @ znajomi mogą cię znaleźć.",
@@ -2967,7 +3186,8 @@
   "sk": "Podľa tvojho @ ťa priatelia nájdu.",
   "sl": "Po @ te prijatelji najdejo.",
   "sv": "Ditt @ låter vänner hitta dig.",
-  "tr": "@ adresin sayesinde arkadaşların seni bulabilir."
+  "tr": "@ adresin sayesinde arkadaşların seni bulabilir.",
+  "zh-Hans": "好友可以通过你的用户名找到你。"
  },
  "friends.handle.edit.title": {
   "ar": "تعديل @ الخاص بك",
@@ -2984,6 +3204,7 @@
   "hu": "@-név módosítása",
   "it": "Modifica la tua @",
   "ja": "@を変更",
+  "ko": "사용자 이름 편집",
   "nb": "Endre @-en din",
   "nl": "Je @ wijzigen",
   "pl": "Zmień swój @",
@@ -2994,7 +3215,8 @@
   "sk": "Uprav svoj @",
   "sl": "Spremeni svoj @",
   "sv": "Redigera ditt @",
-  "tr": "@ adresini düzenle"
+  "tr": "@ adresini düzenle",
+  "zh-Hans": "编辑用户名"
  },
  "friends.handle.placeholder": {
   "ar": "اسم المستخدم",
@@ -3011,6 +3233,7 @@
   "hu": "felhasználónév",
   "it": "nome utente",
   "ja": "ニックネーム",
+  "ko": "사용자 이름",
   "nb": "brukernavn",
   "nl": "gebruikersnaam",
   "pl": "nazwa użytkownika",
@@ -3021,7 +3244,8 @@
   "sk": "používateľské meno",
   "sl": "uporabniško ime",
   "sv": "användarnamn",
-  "tr": "kullanıcı adı"
+  "tr": "kullanıcı adı",
+  "zh-Hans": "用户名"
  },
  "friends.handle.rules": {
   "ar": "من 3 إلى 20 رمزًا، حروف وأرقام فقط، ويبدأ بحرف.",
@@ -3038,6 +3262,7 @@
   "hu": "3-20 karakter, csak betűk és számok, betűvel kell kezdődnie.",
   "it": "Da 3 a 20 caratteri, solo lettere e numeri, deve iniziare con una lettera.",
   "ja": "3〜20文字、英数字のみ使えます。先頭は英字にしてください。",
+  "ko": "3~20자, 영문자와 숫자만, 영문자로 시작해야 해요.",
   "nb": "3-20 tegn, bare bokstaver og tall, må starte med en bokstav.",
   "nl": "3 tot 20 tekens, alleen letters en cijfers, begint met een letter.",
   "pl": "Od 3 do 20 znaków, tylko litery i cyfry, na początku litera.",
@@ -3048,7 +3273,8 @@
   "sk": "3 až 20 znakov, iba písmená a číslice, na začiatku písmeno.",
   "sl": "Od 3 do 20 znakov, samo črke in številke, na začetku črka.",
   "sv": "3-20 tecken, bara bokstäver och siffror, måste börja med en bokstav.",
-  "tr": "3-20 karakter, sadece harf ve rakam, bir harfle başlamalı."
+  "tr": "3-20 karakter, sadece harf ve rakam, bir harfle başlamalı.",
+  "zh-Hans": "3-20个字符，仅限字母和数字，须以字母开头。"
  },
  "friends.handle.save": {
   "ar": "حفظ",
@@ -3065,6 +3291,7 @@
   "hu": "Mentés",
   "it": "Salva",
   "ja": "保存",
+  "ko": "저장",
   "nb": "Lagre",
   "nl": "Opslaan",
   "pl": "Zapisz",
@@ -3075,7 +3302,8 @@
   "sk": "Uložiť",
   "sl": "Shrani",
   "sv": "Spara",
-  "tr": "Kaydet"
+  "tr": "Kaydet",
+  "zh-Hans": "保存"
  },
  "friends.lastSeen": {
   "ar": "آخر ظهور %@",
@@ -3092,6 +3320,7 @@
   "hu": "Utoljára online: %@",
   "it": "Ultimo accesso %@",
   "ja": "最終オンライン：%@",
+  "ko": "마지막 접속 %@",
   "nb": "Sist sett %@",
   "nl": "Laatst gezien %@",
   "pl": "Ostatnio online %@",
@@ -3102,7 +3331,8 @@
   "sk": "Naposledy online %@",
   "sl": "Nazadnje online %@",
   "sv": "Senast sedd %@",
-  "tr": "Son görülme: %@"
+  "tr": "Son görülme: %@",
+  "zh-Hans": "上次在线：%@"
  },
  "friends.remove": {
   "ar": "إزالة من الأصدقاء",
@@ -3119,6 +3349,7 @@
   "hu": "Barát eltávolítása",
   "it": "Rimuovi amico",
   "ja": "友だちから削除",
+  "ko": "친구 삭제",
   "nb": "Fjern venn",
   "nl": "Vriend verwijderen",
   "pl": "Usuń ze znajomych",
@@ -3129,7 +3360,8 @@
   "sk": "Odobrať priateľa",
   "sl": "Odstrani prijatelja",
   "sv": "Ta bort vän",
-  "tr": "Arkadaşı kaldır"
+  "tr": "Arkadaşı kaldır",
+  "zh-Hans": "删除好友"
  },
  "friends.remove.confirm": {
   "ar": "إزالة",
@@ -3146,6 +3378,7 @@
   "hu": "Eltávolítás",
   "it": "Rimuovi",
   "ja": "削除",
+  "ko": "삭제",
   "nb": "Fjern",
   "nl": "Verwijderen",
   "pl": "Usuń",
@@ -3156,7 +3389,8 @@
   "sk": "Odobrať",
   "sl": "Odstrani",
   "sv": "Ta bort",
-  "tr": "Kaldır"
+  "tr": "Kaldır",
+  "zh-Hans": "删除"
  },
  "friends.remove.message": {
   "ar": "يمكنك إضافته مرة أخرى لاحقًا باستخدام @ الخاص به.",
@@ -3173,6 +3407,7 @@
   "hu": "Később újra hozzáadhatod a @-neve alapján.",
   "it": "Potrai aggiungerlo di nuovo più tardi con la sua @.",
   "ja": "あとから@で、また追加することもできます。",
+  "ko": "나중에 사용자 이름으로 다시 추가할 수 있어요.",
   "nb": "Du kan legge vennen til igjen senere med @-en.",
   "nl": "Je kunt ze later opnieuw toevoegen met hun @.",
   "pl": "Możesz później dodać go ponownie przez jego @.",
@@ -3183,7 +3418,8 @@
   "sk": "Neskôr si ho môžeš znova pridať cez jeho @.",
   "sl": "Pozneje ga lahko spet dodaš prek @.",
   "sv": "Du kan lägga till hen igen senare med hens @.",
-  "tr": "Daha sonra @ adresiyle tekrar ekleyebilirsin."
+  "tr": "Daha sonra @ adresiyle tekrar ekleyebilirsin.",
+  "zh-Hans": "之后可以用对方的用户名再次添加。"
  },
  "friends.remove.title": {
   "ar": "هل تريد إزالة هذا الصديق؟",
@@ -3200,6 +3436,7 @@
   "hu": "Eltávolítod ezt a barátot?",
   "it": "Rimuovere questo amico?",
   "ja": "この友だちを削除しますか？",
+  "ko": "이 친구를 삭제할까요?",
   "nb": "Fjerne denne vennen?",
   "nl": "Deze vriend verwijderen?",
   "pl": "Usunąć tego znajomego?",
@@ -3210,7 +3447,8 @@
   "sk": "Odobrať tohto priateľa?",
   "sl": "Odstraniš tega prijatelja?",
   "sv": "Ta bort den här vännen?",
-  "tr": "Bu arkadaş kaldırılsın mı?"
+  "tr": "Bu arkadaş kaldırılsın mı?",
+  "zh-Hans": "删除这位好友？"
  },
  "friends.request.autoAccepted": {
   "ar": "أصبحتما صديقين الآن!",
@@ -3227,6 +3465,7 @@
   "hu": "Most már barátok vagytok!",
   "it": "Ora siete amici!",
   "ja": "これで友だちになりました！",
+  "ko": "이제 친구예요!",
   "nb": "Nå er dere venner!",
   "nl": "Jullie zijn nu vrienden!",
   "pl": "Jesteście teraz znajomymi!",
@@ -3237,7 +3476,8 @@
   "sk": "Teraz ste priatelia!",
   "sl": "Zdaj sta prijatelja!",
   "sv": "Ni är nu vänner!",
-  "tr": "Artık arkadaşsınız!"
+  "tr": "Artık arkadaşsınız!",
+  "zh-Hans": "你们现在是好友了！"
  },
  "friends.request.send": {
   "ar": "إرسال الطلب",
@@ -3254,6 +3494,7 @@
   "hu": "Kérés küldése",
   "it": "Invia richiesta",
   "ja": "リクエストを送る",
+  "ko": "요청 보내기",
   "nb": "Send forespørsel",
   "nl": "Verzoek verzenden",
   "pl": "Wyślij prośbę",
@@ -3264,7 +3505,8 @@
   "sk": "Odoslať žiadosť",
   "sl": "Pošlji prošnjo",
   "sv": "Skicka förfrågan",
-  "tr": "İstek gönder"
+  "tr": "İstek gönder",
+  "zh-Hans": "发送请求"
  },
  "friends.request.sent": {
   "ar": "أُرسل الطلب!",
@@ -3281,6 +3523,7 @@
   "hu": "Kérés elküldve!",
   "it": "Richiesta inviata!",
   "ja": "リクエストを送信しました！",
+  "ko": "요청을 보냈어요!",
   "nb": "Forespørsel sendt!",
   "nl": "Verzoek verzonden!",
   "pl": "Prośba wysłana!",
@@ -3291,7 +3534,8 @@
   "sk": "Žiadosť odoslaná!",
   "sl": "Prošnja poslana!",
   "sv": "Förfrågan har skickats!",
-  "tr": "İstek gönderildi!"
+  "tr": "İstek gönderildi!",
+  "zh-Hans": "请求已发送！"
  },
  "friends.requests.accept": {
   "ar": "قبول",
@@ -3308,6 +3552,7 @@
   "hu": "Elfogadás",
   "it": "Accetta",
   "ja": "承認",
+  "ko": "수락",
   "nb": "Godta",
   "nl": "Accepteren",
   "pl": "Akceptuj",
@@ -3318,7 +3563,8 @@
   "sk": "Prijať",
   "sl": "Sprejmi",
   "sv": "Acceptera",
-  "tr": "Kabul et"
+  "tr": "Kabul et",
+  "zh-Hans": "接受"
  },
  "friends.requests.decline": {
   "ar": "رفض",
@@ -3335,6 +3581,7 @@
   "hu": "Elutasítás",
   "it": "Rifiuta",
   "ja": "拒否",
+  "ko": "거절",
   "nb": "Avslå",
   "nl": "Afwijzen",
   "pl": "Odrzuć",
@@ -3345,7 +3592,8 @@
   "sk": "Odmietnuť",
   "sl": "Zavrni",
   "sv": "Avböj",
-  "tr": "Reddet"
+  "tr": "Reddet",
+  "zh-Hans": "拒绝"
  },
  "friends.requests.title": {
   "ar": "الطلبات الواردة",
@@ -3362,6 +3610,7 @@
   "hu": "BEÉRKEZETT KÉRÉSEK",
   "it": "RICHIESTE RICEVUTE",
   "ja": "届いたリクエスト",
+  "ko": "친구 요청",
   "nb": "MOTTATTE FORESPØRSLER",
   "nl": "VRIENDVERZOEKEN",
   "pl": "OTRZYMANE PROŚBY",
@@ -3372,7 +3621,8 @@
   "sk": "ŽIADOSTI O PRIATEĽSTVO",
   "sl": "PREJETE PROŠNJE",
   "sv": "VÄNFÖRFRÅGNINGAR",
-  "tr": "GELEN İSTEKLER"
+  "tr": "GELEN İSTEKLER",
+  "zh-Hans": "好友请求"
  },
  "friends.stats.streak": {
   "ar": "السلسلة",
@@ -3389,6 +3639,7 @@
   "hu": "Sorozat",
   "it": "Serie",
   "ja": "連続記録",
+  "ko": "연속 기록",
   "nb": "Dager på rad",
   "nl": "Reeks",
   "pl": "Seria",
@@ -3399,7 +3650,8 @@
   "sk": "Séria",
   "sl": "Niz",
   "sv": "Svit",
-  "tr": "Seri"
+  "tr": "Seri",
+  "zh-Hans": "连续天数"
  },
  "friends.you": {
   "ar": "أنت",
@@ -3416,6 +3668,7 @@
   "hu": "Te",
   "it": "Tu",
   "ja": "自分",
+  "ko": "나",
   "nb": "Du",
   "nl": "Jij",
   "pl": "Ty",
@@ -3426,7 +3679,8 @@
   "sk": "Ty",
   "sl": "Ti",
   "sv": "Du",
-  "tr": "Sen"
+  "tr": "Sen",
+  "zh-Hans": "你"
  },
  "profile.friendLink.title": {
   "ar": "إضافة @%@ كصديق؟",
@@ -3443,6 +3697,7 @@
   "hu": "Felveszed barátnak: @%@?",
   "it": "Aggiungere @%@ agli amici?",
   "ja": "@%@ を友だちに追加しますか？",
+  "ko": "@%@님을 친구로 추가할까요?",
   "nb": "Legge til @%@ som venn?",
   "nl": "@%@ toevoegen als vriend?",
   "pl": "Dodać @%@ do znajomych?",
@@ -3453,7 +3708,8 @@
   "sk": "Pridať @%@ medzi priateľov?",
   "sl": "Dodam @%@ med prijatelje?",
   "sv": "Lägga till @%@ som vän?",
-  "tr": "@%@ arkadaş olarak eklensin mi?"
+  "tr": "@%@ arkadaş olarak eklensin mi?",
+  "zh-Hans": "添加 @%@ 为好友？"
  },
  "profile.qr.camera.denied.body": {
   "ar": "اسمح بالوصول إلى الكاميرا من الإعدادات لمسح رمز.",
@@ -3470,6 +3726,7 @@
   "hu": "Engedélyezd a kamerát a Beállításokban, hogy kódot olvashass be.",
   "it": "Consenti l'accesso alla fotocamera in Impostazioni per scansionare un codice.",
   "ja": "コードをスキャンするには、「設定」でカメラへのアクセスを許可してください。",
+  "ko": "코드를 스캔하려면 설정에서 카메라 접근을 허용하세요.",
   "nb": "Gi Bovary tilgang til kameraet i Innstillinger for å skanne en kode.",
   "nl": "Sta cameratoegang toe in Instellingen om een code te scannen.",
   "pl": "Zezwól na dostęp do aparatu w Ustawieniach, żeby zeskanować kod.",
@@ -3480,7 +3737,8 @@
   "sk": "Ak chceš skenovať kód, povoľ prístup k fotoaparátu v Nastaveniach.",
   "sl": "Dovoli dostop do kamere v Nastavitvah, da skeniraš kodo.",
   "sv": "Tillåt kameraåtkomst i Inställningar för att skanna en kod.",
-  "tr": "Kod taramak için Ayarlar'dan kamera erişimine izin ver."
+  "tr": "Kod taramak için Ayarlar'dan kamera erişimine izin ver.",
+  "zh-Hans": "请在“设置”中允许访问相机，以便扫描二维码。"
  },
  "profile.qr.camera.denied.title": {
   "ar": "الوصول إلى الكاميرا متوقف",
@@ -3497,6 +3755,7 @@
   "hu": "A kamera-hozzáférés ki van kapcsolva",
   "it": "L'accesso alla fotocamera è disattivato",
   "ja": "カメラへのアクセスがオフです",
+  "ko": "카메라 접근이 꺼져 있어요",
   "nb": "Kameraet er slått av for Bovary",
   "nl": "Cameratoegang staat uit",
   "pl": "Dostęp do aparatu jest wyłączony",
@@ -3507,7 +3766,8 @@
   "sk": "Prístup k fotoaparátu je vypnutý",
   "sl": "Dostop do kamere je izklopljen",
   "sv": "Kameraåtkomst är avstängd",
-  "tr": "Kamera erişimi kapalı"
+  "tr": "Kamera erişimi kapalı",
+  "zh-Hans": "相机访问已关闭"
  },
  "profile.qr.camera.unavailable": {
   "ar": "لا توجد كاميرا متاحة على هذا الجهاز.",
@@ -3524,6 +3784,7 @@
   "hu": "Ezen az eszközön nincs elérhető kamera.",
   "it": "Nessuna fotocamera disponibile su questo dispositivo.",
   "ja": "このデバイスではカメラを利用できません。",
+  "ko": "이 기기에는 사용할 수 있는 카메라가 없어요.",
   "nb": "Ingen kamera tilgjengelig på denne enheten.",
   "nl": "Geen camera beschikbaar op dit apparaat.",
   "pl": "Na tym urządzeniu nie ma dostępnego aparatu.",
@@ -3534,7 +3795,8 @@
   "sk": "Na tomto zariadení nie je dostupný fotoaparát.",
   "sl": "V tej napravi ni na voljo nobene kamere.",
   "sv": "Ingen kamera tillgänglig på den här enheten.",
-  "tr": "Bu cihazda kullanılabilir kamera yok."
+  "tr": "Bu cihazda kullanılabilir kamera yok.",
+  "zh-Hans": "此设备没有可用的相机。"
  },
  "profile.qr.invalid": {
   "ar": "هذا ليس رمز صديق من Bovary.",
@@ -3551,6 +3813,7 @@
   "hu": "Ez nem Bovary-barátkód.",
   "it": "Questo non è un codice amico Bovary.",
   "ja": "これはBovaryの友だちコードではありません。",
+  "ko": "Bovary 친구 코드가 아니에요.",
   "nb": "Dette er ikke en vennekode fra Bovary.",
   "nl": "Dit is geen Bovary-vriendencode.",
   "pl": "To nie jest kod znajomego z Sophii.",
@@ -3561,7 +3824,8 @@
   "sk": "Toto nie je kód priateľa zo Sophie.",
   "sl": "To ni koda prijatelja iz Sophie.",
   "sv": "Det här är ingen vänkod från Bovary.",
-  "tr": "Bu bir Bovary arkadaş kodu değil."
+  "tr": "Bu bir Bovary arkadaş kodu değil.",
+  "zh-Hans": "这不是 Bovary 好友码。"
  },
  "profile.qr.mine": {
   "ar": "رمز QR الخاص بي",
@@ -3578,6 +3842,7 @@
   "hu": "QR-kódom",
   "it": "Il mio QR code",
   "ja": "マイQRコード",
+  "ko": "내 QR 코드",
   "nb": "Min QR-kode",
   "nl": "Mijn QR-code",
   "pl": "Mój kod QR",
@@ -3588,7 +3853,8 @@
   "sk": "Môj QR kód",
   "sl": "Moja QR-koda",
   "sv": "Min QR-kod",
-  "tr": "QR kodum"
+  "tr": "QR kodum",
+  "zh-Hans": "我的二维码"
  },
  "profile.qr.mine.hint": {
   "ar": "اعرض هذا الرمز على صديق: يمسحه في Bovary ليضيفك.",
@@ -3605,6 +3871,7 @@
   "hu": "Mutasd meg ezt a kódot egy barátodnak: beolvassa a Sophiában, és felvesz téged.",
   "it": "Mostra questo codice a un amico: lo scansiona in Bovary per aggiungerti.",
   "ja": "このコードを友だちに見せよう。Bovaryでスキャンすると追加してもらえます。",
+  "ko": "친구에게 이 코드를 보여 주세요. Bovary에서 스캔하면 나를 추가할 수 있어요.",
   "nb": "Vis koden til en venn, som skanner den i Bovary for å legge deg til.",
   "nl": "Laat deze code aan een vriend zien: die scant hem in Bovary om je toe te voegen.",
   "pl": "Pokaż ten kod znajomemu: zeskanuje go w Sophii, żeby cię dodać.",
@@ -3615,7 +3882,8 @@
   "sk": "Ukáž tento kód priateľovi: naskenuje ho v Sophii a pridá si ťa.",
   "sl": "Pokaži to kodo prijatelju: skenira jo v Sophii in te doda.",
   "sv": "Visa koden för en vän: hen skannar den i Bovary för att lägga till dig.",
-  "tr": "Bu kodu bir arkadaşına göster: seni eklemek için Bovary'da tarasın."
+  "tr": "Bu kodu bir arkadaşına göster: seni eklemek için Bovary'da tarasın.",
+  "zh-Hans": "把这个码给好友看：对方在 Bovary 中扫描即可添加你。"
  },
  "profile.qr.scan": {
   "ar": "مسح",
@@ -3632,6 +3900,7 @@
   "hu": "Beolvasás",
   "it": "Scansiona",
   "ja": "スキャン",
+  "ko": "스캔",
   "nb": "Skann",
   "nl": "Scannen",
   "pl": "Skanuj",
@@ -3642,7 +3911,8 @@
   "sk": "Skenovať",
   "sl": "Skeniraj",
   "sv": "Skanna",
-  "tr": "Tara"
+  "tr": "Tara",
+  "zh-Hans": "扫描"
  },
  "profile.qr.scan.hint": {
   "ar": "وجّه الكاميرا نحو رمز QR الخاص بصديقك في Bovary.",
@@ -3659,6 +3929,7 @@
   "hu": "Irányítsd a kamerát a barátod Bovary QR-kódjára.",
   "it": "Inquadra il QR code Bovary del tuo amico.",
   "ja": "友だちのBovary QRコードにカメラを向けてください。",
+  "ko": "친구의 Bovary QR 코드에 카메라를 맞추세요.",
   "nb": "Rett kameraet mot vennens QR-kode i Bovary.",
   "nl": "Richt de camera op de Bovary-QR-code van je vriend.",
   "pl": "Skieruj aparat na kod QR znajomego z Sophii.",
@@ -3669,7 +3940,8 @@
   "sk": "Namier fotoaparát na priateľov QR kód zo Sophie.",
   "sl": "Usmeri kamero v prijateljevo QR-kodo iz Sophie.",
   "sv": "Rikta kameran mot din väns QR-kod i Bovary.",
-  "tr": "Kamerayı arkadaşının Bovary QR koduna tut."
+  "tr": "Kamerayı arkadaşının Bovary QR koduna tut.",
+  "zh-Hans": "将相机对准好友的 Bovary 二维码。"
  },
  "profile.qr.scan.title": {
   "ar": "امسح رمز صديق",
@@ -3686,6 +3958,7 @@
   "hu": "Olvasd be egy barátod kódját",
   "it": "Scansiona il codice di un amico",
   "ja": "友だちのコードをスキャン",
+  "ko": "친구 코드 스캔",
   "nb": "Skann koden til en venn",
   "nl": "Scan de code van een vriend",
   "pl": "Zeskanuj kod znajomego",
@@ -3696,7 +3969,8 @@
   "sk": "Naskenuj kód priateľa",
   "sl": "Skeniraj kodo prijatelja",
   "sv": "Skanna en väns kod",
-  "tr": "Arkadaşının kodunu tara"
+  "tr": "Arkadaşının kodunu tara",
+  "zh-Hans": "扫描好友的码"
  },
  "profile.qr.scanAgain": {
   "ar": "مسح رمز آخر",
@@ -3713,6 +3987,7 @@
   "hu": "Másik kód beolvasása",
   "it": "Scansiona un altro codice",
   "ja": "別のコードをスキャン",
+  "ko": "다른 코드 스캔",
   "nb": "Skann en annen kode",
   "nl": "Nog een code scannen",
   "pl": "Zeskanuj inny kod",
@@ -3723,7 +3998,8 @@
   "sk": "Naskenovať ďalší kód",
   "sl": "Skeniraj drugo kodo",
   "sv": "Skanna en till kod",
-  "tr": "Başka bir kod tara"
+  "tr": "Başka bir kod tara",
+  "zh-Hans": "扫描另一个码"
  },
  "settings.reset.alert.cancel": {
   "ar": "إلغاء",
@@ -3740,6 +4016,7 @@
   "hu": "Mégsem",
   "it": "Annulla",
   "ja": "キャンセル",
+  "ko": "취소",
   "nb": "Avbryt",
   "nl": "Annuleren",
   "pl": "Anuluj",
@@ -3750,7 +4027,8 @@
   "sk": "Zrušiť",
   "sl": "Prekliči",
   "sv": "Avbryt",
-  "tr": "İptal"
+  "tr": "İptal",
+  "zh-Hans": "取消"
  },
  "tab.duels": {
   "ar": "المبارزات",
@@ -3767,6 +4045,7 @@
   "hu": "Párbajok",
   "it": "Duelli",
   "ja": "デュエル",
+  "ko": "대결",
   "nb": "Dueller",
   "nl": "Duels",
   "pl": "Pojedynki",
@@ -3777,7 +4056,8 @@
   "sk": "Duely",
   "sl": "Dvoboji",
   "sv": "Dueller",
-  "tr": "Düello"
+  "tr": "Düello",
+  "zh-Hans": "对决"
  },
  "tiktokBlocker.notifications.open": {
   "ar": "فتح الإعدادات",
@@ -3794,6 +4074,7 @@
   "hu": "Beállítások megnyitása",
   "it": "Apri Impostazioni",
   "ja": "設定を開く",
+  "ko": "설정 열기",
   "nb": "Åpne Innstillinger",
   "nl": "Open Instellingen",
   "pl": "Otwórz Ustawienia",
@@ -3804,26 +4085,37 @@
   "sk": "Otvoriť Nastavenia",
   "sl": "Odpri Nastavitve",
   "sv": "Öppna Inställningar",
-  "tr": "Ayarları aç"
+  "tr": "Ayarları aç",
+  "zh-Hans": "打开设置"
  },
  "duel.signin.title": {
   "en": "Sign in to play duels",
-  "fr": "Connecte-toi pour jouer en duel"
+  "fr": "Connecte-toi pour jouer en duel",
+  "ko": "대결하려면 로그인하세요",
+  "zh-Hans": "登录后即可对决"
  },
  "duel.signin.body": {
   "en": "Your trophies, your league and your friends are kept on our server, so duels need an account. It takes one tap.",
-  "fr": "Tes trophées, ta ligue et tes amis sont gardés sur notre serveur : les duels ont besoin d’un compte. Il suffit d’un geste."
+  "fr": "Tes trophées, ta ligue et tes amis sont gardés sur notre serveur : les duels ont besoin d’un compte. Il suffit d’un geste.",
+  "ko": "트로피, 리그, 친구가 서버에 저장되기 때문에 대결에는 계정이 필요해요. 한 번만 탭하면 돼요.",
+  "zh-Hans": "你的奖杯、联赛和好友保存在我们的服务器上，所以对决需要账户。轻点一下即可。"
  },
  "duel.signin.apple": {
   "en": "Continue with Apple",
-  "fr": "Continuer avec Apple"
+  "fr": "Continuer avec Apple",
+  "ko": "Apple로 계속하기",
+  "zh-Hans": "通过 Apple 继续"
  },
  "duel.signin.google": {
   "en": "Continue with Google",
-  "fr": "Continuer avec Google"
+  "fr": "Continuer avec Google",
+  "ko": "Google로 계속하기",
+  "zh-Hans": "通过 Google 继续"
  },
  "duel.signin.failed": {
   "en": "Sign-in failed. Please try again.",
-  "fr": "La connexion a échoué. Réessaie."
+  "fr": "La connexion a échoué. Réessaie.",
+  "ko": "로그인에 실패했어요. 다시 시도해 주세요.",
+  "zh-Hans": "登录失败。请重试。"
  }
 }
