@@ -60,14 +60,17 @@ enum GameMode: String, Identifiable {
         }
     }
 
-    var kinds: [QuestionKind] {
+    /// The questions a mode asks: on words, and on quotations where there are some.
+    var kinds: [LevelKind] {
+        let quotes = QuoteBank.playable
         switch self {
-        case .sprint: return [.meaning, .gap, .synonym]
-        case .rush: return [.trueFalse, .meaning]
-        case .perfection: return [.meaning, .gap, .synonym]
-        case .shuffle: return [.meaning, .gap, .synonym, .trueFalse, .listen]
-        case .daily: return [.meaning, .gap, .synonym, .trueFalse]
-        case .review: return [.meaning, .gap, .synonym, .listen]
+        case .sprint: return [.riddle, .gap, .synonym, .guess] + (quotes ? [.quoteAuthor] : [])
+        case .rush: return [.trueFalse, .riddle] + (quotes ? [.quoteTrue] : [])
+        case .perfection: return [.riddle, .gap, .synonym, .guess] + (quotes ? [.quoteGap, .quoteAuthor] : [])
+        case .shuffle: return [.riddle, .gap, .synonym, .trueFalse, .guess, .match]
+            + (quotes ? [.quoteGap, .quoteAuthor, .quoteTrue] : [])
+        case .daily: return [.guess, .gap, .synonym, .trueFalse, .riddle]
+        case .review: return [.riddle, .gap, .synonym, .guess, .trueFalse]
         }
     }
 
@@ -93,84 +96,6 @@ enum GameMode: String, Identifiable {
         case .review: return 5 + correct * 3
         default: return 5 + min(correct * 2, 40)
         }
-    }
-}
-
-enum QuestionKind {
-    case meaning, gap, synonym, trueFalse, listen
-}
-
-struct Question: Identifiable {
-    let id = UUID()
-    let kind: QuestionKind
-    let word: Word
-    let caption: String
-    let prompt: String
-    let options: [String]
-    let answer: String
-}
-
-// MARK: - Questions
-
-/// Builds every question from the catalogue entry alone: no extra content needed.
-enum QuestionFactory {
-    static func make(_ kind: QuestionKind, for word: Word) -> Question {
-        switch kind {
-        case .gap:
-            if let question = gap(word) { return question }
-        case .synonym:
-            if let question = synonym(word) { return question }
-        case .trueFalse:
-            return trueFalse(word)
-        case .listen:
-            return Question(kind: .listen, word: word, caption: "Which word did you hear?",
-                            prompt: "", options: wordOptions(word), answer: word.text)
-        case .meaning:
-            break
-        }
-        return Question(kind: .meaning, word: word, caption: "Which word means this?",
-                        prompt: word.meaning, options: wordOptions(word), answer: word.text)
-    }
-
-    /// Wrong answers: same part of speech and a close level, never a synonym of the right one.
-    private static func distractors(_ word: Word, count: Int) -> [Word] {
-        let others = Catalog.all.filter { $0 != word && !word.synonyms.contains($0.text) }
-        let close = others.filter { $0.partOfSpeech == word.partOfSpeech && abs($0.level - word.level) <= 1 }
-        let pool = close.count >= count ? close : others
-        return Array(pool.shuffled().prefix(count))
-    }
-
-    private static func wordOptions(_ word: Word) -> [String] {
-        LevelQuestions.wordOptions(word, choices: 4)
-    }
-
-    private static func gap(_ word: Word) -> Question? {
-        guard let blanked = LevelQuestions.blanked(word.example, word: word, mark: "_____") else { return nil }
-        return Question(kind: .gap, word: word, caption: "Fill the gap", prompt: blanked,
-                        options: wordOptions(word), answer: word.text)
-    }
-
-    private static func synonym(_ word: Word) -> Question? {
-        guard let target = word.synonyms.first else { return nil }
-        var wrong: [String] = []
-        for other in Catalog.all.shuffled() where other != word {
-            guard let candidate = other.synonyms.first else { continue }
-            if candidate != word.text && !word.synonyms.contains(candidate) && !wrong.contains(candidate) {
-                wrong.append(candidate)
-            }
-            if wrong.count == 3 { break }
-        }
-        guard wrong.count == 3 else { return nil }
-        return Question(kind: .synonym, word: word, caption: "Closest in meaning to",
-                        prompt: word.text, options: (wrong + [target]).shuffled(), answer: target)
-    }
-
-    private static func trueFalse(_ word: Word) -> Question {
-        let other = distractors(word, count: 1).first
-        let shown = (Bool.random() ? nil : other) ?? word
-        return Question(kind: .trueFalse, word: word, caption: "True or false?",
-                        prompt: tr("“%@” means: %@", word.text, shown.meaning),
-                        options: ["True", "False"], answer: shown == word ? "True" : "False")
     }
 }
 
@@ -249,15 +174,22 @@ struct GameView: View {
 
     @ObservedObject private var subscriptions = Subscriptions.shared
     @Environment(\.dismiss) private var dismiss
-    @State private var question: Question?
+    @State private var question: LevelQuestion?
     @State private var queue: [Word] = []
+    @State private var quotes: [QuoteItem] = []
     @State private var asked = 0
     @State private var correct = 0
     @State private var picked: String?
+    /// Whether the question on screen was answered right.
+    @State private var lastRight = true
+    /// The answer in full, shown after every question.
+    @State private var revealed = false
     @State private var elapsed: Double = 0
     @State private var finished = false
     @State private var best = 0
     @State private var earned = 0
+    /// A life won back by a good review.
+    @State private var lifeWon = false
     /// Whether this game beat the best score of its mode.
     @State private var newBest = false
     /// The words answered wrong, shown at the end.
@@ -320,20 +252,37 @@ struct GameView: View {
                         .padding(.top, 6)
                     ScrollView {
                         VStack(spacing: 16) {
-                            EmmaSays(pose: pose(for: question), text: bubble(for: question), height: 96)
+                            EmmaSays(pose: pose, text: bubble(for: question), height: 96)
                                 .padding(.top, 10)
-                            card(question)
+                            if revealed {
+                                QuizRevealCard(question: question, right: lastRight)
+                                    .transition(.asymmetric(insertion: .move(edge: .bottom).combined(with: .opacity),
+                                                            removal: .opacity))
+                            } else {
+                                QuizQuestionView(question: question, picked: picked,
+                                                 onChoose: choose, onMatched: matched)
+                                    .id(question.id)
+                                    .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
+                                                            removal: .move(edge: .leading).combined(with: .opacity)))
+                            }
                         }
                         .padding(.horizontal, 20)
                         .padding(.bottom, 30)
                     }
                     .scrollIndicators(.hidden)
                     .scrollBounceBehavior(.basedOnSize)
+                    if revealed {
+                        continueButton
+                            .padding(.horizontal, 20)
+                            .padding(.bottom, 12)
+                            .transition(.move(edge: .bottom).combined(with: .opacity))
+                    }
                 }
             }
         }
         .foregroundStyle(Color.ink)
         .animation(.easeInOut(duration: 0.3), value: finished)
+        .animation(.spring(response: 0.45, dampingFraction: 0.85), value: revealed)
         .toolbar(.hidden, for: .navigationBar)
         .hidesFloatingTabBar()
         .onAppear {
@@ -355,7 +304,8 @@ struct GameView: View {
             ])
         }
         .onReceive(ticker) { _ in
-            guard !locked, !finished, question != nil else { return }
+            // The clock stops while the answer is read.
+            guard !locked, !finished, question != nil, !revealed, picked == nil else { return }
             elapsed += 0.1
             if let limit = mode.timeLimit, elapsed >= limit {
                 finish()
@@ -402,27 +352,36 @@ struct GameView: View {
     }
 
     private var topBar: some View {
-        HStack(spacing: 12) {
-            closeButton
-            GeometryReader { proxy in
-                ZStack(alignment: .leading) {
-                    Capsule().fill(Color.line)
-                    Capsule()
-                        .fill(mode.timeLimit != nil && progress < 0.25 ? Color.coral : Color.brandBlue)
-                        .frame(width: max(proxy.size.width * progress, 10))
-                        .animation(.easeInOut(duration: 0.3), value: progress)
+        VStack(spacing: 6) {
+            HStack(spacing: 12) {
+                closeButton
+                GeometryReader { proxy in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(Color.line)
+                        Capsule()
+                            .fill(mode.timeLimit != nil && progress < 0.25 ? Color.coral : Color.brandBlue)
+                            .frame(width: max(proxy.size.width * progress, 12))
+                            .animation(.easeInOut(duration: 0.3), value: progress)
+                    }
                 }
+                .frame(height: 14)
+                Text(statusText)
+                    .font(.figtree(15, .bold))
+                    .monospacedDigit()
+                    .foregroundStyle(Color.brandBlue)
+                    .padding(.horizontal, 10)
+                    .frame(height: 30)
+                    .background(Capsule().fill(Color.blueTint))
             }
-            .frame(height: 12)
-            Text(statusText)
-                .font(.figtree(15, .bold))
-                .monospacedDigit()
-                .foregroundStyle(Color.brandBlue)
-                .padding(.horizontal, 10)
-                .frame(height: 30)
-                .background(Capsule().fill(Color.blueTint))
+            HStack(spacing: 6) {
+                Image(mode.art).resizable().scaledToFit().frame(width: 18, height: 18)
+                Text(tr(title ?? mode.title).uppercased())
+                    .font(.figtree(12, .bold))
+                    .tracking(1.4)
+                    .lineLimit(1)
+            }
+            .foregroundStyle(Color.brandBlue)
         }
-        .frame(height: 44)
     }
 
     private var statusText: String {
@@ -445,107 +404,42 @@ struct GameView: View {
         return min(Double(correct % 10) / 10, 1)
     }
 
-    private func pose(for question: Question) -> EmmaPose {
-        guard let picked else { return .think }
-        return picked == question.answer ? .cheer : .kind
+    private var pose: EmmaPose {
+        guard picked != nil else { return .think }
+        return lastRight ? .cheer : .kind
     }
 
-    private func bubble(for question: Question) -> String {
-        guard let picked else { return tr(question.caption) }
-        if picked == question.answer {
+    private func bubble(for question: LevelQuestion) -> String {
+        guard picked != nil else { return question.bubble }
+        if lastRight {
             return [tr("Exactly!"), tr("Well done!"), tr("Spot on!")][asked % 3]
         }
-        return tr("It was “%@”.", question.answer)
-    }
-
-    private func card(_ question: Question) -> some View {
-        VStack(spacing: 14) {
-            VStack(spacing: 10) {
-                if question.kind == .listen {
-                    Button {
-                        Haptics.tap()
-                        Speaker.shared.say(question.word.text)
-                    } label: {
-                        Image(systemName: "speaker.wave.2.fill")
-                            .font(.system(size: 32))
-                            .foregroundStyle(.white)
-                            .frame(width: 92, height: 92)
-                            .background(Circle().fill(Color.brandBlue))
-                            .shadow(color: Color.brandBlue.opacity(0.35), radius: 14, y: 8)
-                            .contentShape(Circle())
-                    }
-                    .buttonStyle(PressStyle())
-                    .accessibilityLabel(tr("Play the word again"))
-                } else {
-                    Text(tr(question.prompt))
-                        .font(question.kind == .synonym ? .slab(40) : .slab(23, .medium))
-                        .multilineTextAlignment(.center)
-                        .lineSpacing(3)
-                        .minimumScaleFactor(0.6)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-            }
-            .padding(.horizontal, 20)
-            .padding(.vertical, 26)
-            .frame(maxWidth: .infinity, minHeight: 160)
-            .background(RoundedRectangle(cornerRadius: 26, style: .continuous).fill(Color.blueTint))
-
-            VStack(spacing: 10) {
-                ForEach(question.options, id: \.self) { option in
-                    Button {
-                        choose(option)
-                    } label: {
-                        HStack(spacing: 12) {
-                            Text(tr(option))
-                                .font(.figtree(17, .semibold))
-                                .multilineTextAlignment(.leading)
-                                .fixedSize(horizontal: false, vertical: true)
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                            if picked != nil && option == question.answer {
-                                Image(systemName: "checkmark.circle.fill")
-                                    .font(.system(size: 20, weight: .bold))
-                                    .foregroundStyle(Color.lagoon)
-                                    .transition(.scale.combined(with: .opacity))
-                            } else if picked == option {
-                                Image(systemName: "xmark.circle.fill")
-                                    .font(.system(size: 20, weight: .bold))
-                                    .foregroundStyle(Color.coral)
-                                    .transition(.scale.combined(with: .opacity))
-                            }
-                        }
-                        .foregroundStyle(Color.ink)
-                        .padding(.horizontal, 18)
-                        .padding(.vertical, 15)
-                        .frame(minHeight: 58)
-                        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(fill(for: option, in: question)))
-                        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                            .strokeBorder(stroke(for: option, in: question), lineWidth: picked == nil ? 1.5 : 2))
-                        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-                    }
-                    .buttonStyle(PressStyle())
-                    .disabled(picked != nil)
-                    .modifier(Shake(amount: picked == option && option != question.answer ? 1 : 0))
-                }
-            }
-            .animation(.spring(response: 0.3, dampingFraction: 0.6), value: picked)
+        if question.kind == .match {
+            return tr("Almost. Here they are, side by side.")
         }
-        .id(question.id)
-        .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
-                                removal: .move(edge: .leading).combined(with: .opacity)))
+        return tr("The answer was “%@”.", question.answer)
     }
 
-    private func fill(for option: String, in question: Question) -> Color {
-        guard picked != nil else { return .white }
-        if option == question.answer { return Color.lagoon.opacity(0.12) }
-        return picked == option ? Color.coral.opacity(0.1) : .white
+    private var continueButton: some View {
+        Button {
+            Haptics.tap()
+            if !lastRight && mode == .perfection {
+                finish()
+            } else {
+                next()
+            }
+        } label: {
+            Text(tr("Continue"))
+                .font(.figtree(18, .semibold))
+                .foregroundStyle(.white)
+                .frame(maxWidth: .infinity)
+                .frame(height: 58)
+                .background(Capsule().fill(lastRight ? Color.lagoon : Color.brandBlue))
+                .shadow(color: (lastRight ? Color.lagoon : Color.brandBlue).opacity(0.3), radius: 12, y: 6)
+                .contentShape(Capsule())
+        }
+        .buttonStyle(PressStyle())
     }
-
-    private func stroke(for option: String, in question: Question) -> Color {
-        guard picked != nil else { return Color.line }
-        if option == question.answer { return .lagoon }
-        return picked == option ? .coral : Color.line
-    }
-
 
     private var results: some View {
         VStack(spacing: 0) {
@@ -563,7 +457,7 @@ struct GameView: View {
                     .modifier(Pop(delay: 0.05))
 
                     VStack(spacing: 6) {
-                        Text(tr(mode.title).uppercased())
+                        Text(tr(title ?? mode.title).uppercased())
                             .font(.figtree(13, .bold))
                             .tracking(1.6)
                             .foregroundStyle(Color.brandBlue)
@@ -578,6 +472,17 @@ struct GameView: View {
                         if newBest {
                             TagPill(text: tr("New record!"))
                                 .padding(.top, 4)
+                        }
+                        if lifeWon {
+                            HStack(spacing: 6) {
+                                Image(systemName: "heart.fill").foregroundStyle(Color.coral)
+                                Text(tr("+1 life for this review"))
+                            }
+                            .font(.figtree(15, .bold))
+                            .padding(.horizontal, 14)
+                            .frame(height: 34)
+                            .background(Capsule().fill(Color.coral.opacity(0.1)))
+                            .padding(.top, 4)
                         }
                     }
                     .rise(0.1)
@@ -688,12 +593,16 @@ struct GameView: View {
         correct = 0
         elapsed = 0
         picked = nil
+        revealed = false
         earned = 0
         newBest = false
+        lifeWon = false
         missed = []
         finished = false
         best = ReviewStore.shared.best(for: mode)
         queue = firstQueue()
+        // A topic's game stays on its words; the others also ask about quotations.
+        quotes = pool == nil ? QuoteBank.all.shuffled() : []
         Analytics.track("game_started", [
             "mode": mode.rawValue, "topic": title, "pool": source?.count, "best": best
         ])
@@ -720,14 +629,26 @@ struct GameView: View {
             finish()
             return
         }
-        let word = queue.removeFirst()
-        let made = QuestionFactory.make(mode.kinds.randomElement() ?? .meaning, for: word)
+        var kind = mode.kinds.randomElement() ?? .riddle
+        var made: LevelQuestion?
+        if kind.isQuote {
+            if let quote = quotes.popLast() {
+                made = LevelQuestions.quote(kind, for: quote, choices: 4)
+            }
+            if made == nil { kind = .riddle }
+        }
+        if made == nil {
+            let word = queue.removeFirst()
+            made = LevelQuestions.make(kind, for: word, choices: 4)
+        }
+        guard let ready = made else { return }
         picked = nil
+        revealed = false
         askedAt = Date()
         withAnimation(.spring(response: 0.45, dampingFraction: 0.85)) {
-            question = made
+            question = ready
         }
-        if made.kind == .listen {
+        if ready.kind == .listen, let word = ready.word {
             Speaker.shared.say(word.text)
         }
     }
@@ -735,28 +656,45 @@ struct GameView: View {
     private func choose(_ option: String) {
         guard picked == nil, !finished, let current = question else { return }
         picked = option
+        record(option == current.answer, current)
+    }
+
+    private func matched(_ clean: Bool) {
+        guard picked == nil, !finished, let current = question else { return }
+        picked = clean ? current.answer : "-"
+        record(clean, current)
+    }
+
+    private func record(_ right: Bool, _ current: LevelQuestion) {
         asked += 1
-        let right = option == current.answer
-        ReviewStore.shared.record(current.word.text, correct: right)
+        lastRight = right
+        let words = current.pairs.isEmpty ? (current.word.map { [$0] } ?? []) : current.pairs
+        for word in words {
+            ReviewStore.shared.record(word.text, correct: right)
+        }
         Analytics.track("game_answer", [
-            "mode": mode.rawValue, "kind": String(describing: current.kind), "lemma": current.word.text,
+            "mode": mode.rawValue, "kind": current.kind.rawValue, "lemma": current.subject,
             "correct": right, "ms": Int(Date().timeIntervalSince(askedAt) * 1000), "number": asked,
-            "level": current.word.level
+            "level": current.word?.level
         ])
         if right {
             correct += 1
             Haptics.success()
         } else {
-            if !missed.contains(current.word) { missed.append(current.word) }
+            for word in words where !missed.contains(word) { missed.append(word) }
             Haptics.error()
         }
-        let pause = mode == .rush ? 0.45 : (right ? 0.8 : 1.4)
-        DispatchQueue.main.asyncAfter(deadline: .now() + pause) {
-            guard !finished else { return }
-            if !right && mode == .perfection {
-                finish()
-            } else {
+        // A moment to see the answer, then the answer in full; in Rush, only the
+        // answer marked, so the minute goes on.
+        if mode == .rush {
+            DispatchQueue.main.asyncAfter(deadline: .now() + (right ? 0.45 : 1.1)) {
+                guard !finished else { return }
                 next()
+            }
+        } else {
+            DispatchQueue.main.asyncAfter(deadline: .now() + (right ? 0.5 : 0.8)) {
+                guard !finished, picked != nil else { return }
+                revealed = true
             }
         }
     }
@@ -773,6 +711,12 @@ struct GameView: View {
         let pays = mode != .daily || !DailyChallenge.doneToday
         earned = pays ? mode.points(correct: correct, asked: asked) : 0
         if mode == .daily { DailyChallenge.markDone() }
+        // A review well done gives a life back.
+        if mode == .review, asked >= 3, Double(correct) / Double(asked) >= 0.6,
+           Lives.shared.count < Lives.capacity, !Lives.shared.unlimited {
+            Lives.shared.gain(1, source: "review")
+            lifeWon = true
+        }
         if earned > 0 {
             Progression.shared.add(earned, source: mode.rawValue)
             League.shared.add(earned)

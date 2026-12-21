@@ -3,15 +3,17 @@ import Foundation
 
 // MARK: - Progress
 
-/// The endless path of levels. A level is eight questions played with three
-/// hearts; finishing it with a heart left opens the next one. The path never
-/// ends: the words grow rarer, the questions harder and the choices wider as
-/// the number climbs, and the words missed on the way come back first.
+/// The endless path of levels. A level is eight questions on words and
+/// quotations, played with the member's lives; reaching its end opens the
+/// next one. The path never ends: the words grow rarer, the questions harder
+/// and the choices wider as the number climbs, and the words missed on the
+/// way come back first.
 final class LevelStore: ObservableObject {
     static let shared = LevelStore()
 
     static let questions = 8
-    static let hearts = 3
+    /// Levels in a chapter of the path.
+    static let chapterLength = 5
 
     private enum Key {
         static let current = "levelCurrent"
@@ -35,6 +37,12 @@ final class LevelStore: ObservableObject {
 
     var totalStars: Int {
         starsByLevel.values.reduce(0, +)
+    }
+
+    /// Stars for a level reached to its end: three without a mistake, two
+    /// with one or two, one beyond.
+    static func stars(mistakes: Int) -> Int {
+        mistakes == 0 ? 3 : (mistakes <= 2 ? 2 : 1)
     }
 
     /// Keeps the best stars of a finished level and opens the next one.
@@ -68,21 +76,41 @@ final class LevelStore: ObservableObject {
         let symbol: String
         let color: Color
         let first: Int
+        /// The drawing of the kit at the head of the stretch.
+        let art: String
+        /// What it is about, in a line.
+        let detail: String
     }
 
     static func stage(for level: Int) -> Stage {
         switch level {
-        case ..<6: return Stage(name: "First steps", symbol: "leaf.fill", color: .lagoon, first: 1)
-        case 6..<13: return Stage(name: "Everyday words", symbol: "book.fill", color: .sky, first: 6)
-        case 13..<21: return Stage(name: "Refined words", symbol: "sparkles", color: .brandBlue, first: 13)
-        case 21..<31: return Stage(name: "Rare words", symbol: "diamond.fill", color: .plum, first: 21)
-        default: return Stage(name: "Mastery", symbol: "crown.fill", color: .amber, first: 31)
+        case ..<6: return Stage(name: "First steps", symbol: "leaf.fill", color: .lagoon, first: 1,
+                                art: "scene_armchair", detail: "Everyday words and famous lines")
+        case 6..<13: return Stage(name: "Everyday words", symbol: "book.fill", color: .sky, first: 6,
+                                  art: "scene_desk", detail: "The words you hear, said just right")
+        case 13..<21: return Stage(name: "Refined words", symbol: "sparkles", color: .brandBlue, first: 13,
+                                   art: "scene_shelf", detail: "Words that make a sentence shine")
+        case 21..<31: return Stage(name: "Rare words", symbol: "diamond.fill", color: .plum, first: 21,
+                                   art: "scene_window", detail: "Rare words and great authors")
+        default: return Stage(name: "Mastery", symbol: "crown.fill", color: .amber, first: 31,
+                              art: "obj_trophy", detail: "Only for those who love words")
         }
+    }
+
+    /// The last level of a stage, or nil for the endless last one.
+    static func stageEnd(for level: Int) -> Int? {
+        let first = stage(for: level).first
+        var probe = level
+        while probe < first + 40 {
+            if stage(for: probe + 1).first != first { return probe }
+            probe += 1
+        }
+        return nil
     }
 
     /// How many answers each question offers: two at first, then three, then four.
     static func choices(for level: Int) -> Int {
-        level <= 4 ? 2 : (level <= 14 ? 3 : 4)
+        level <= 3 ? 2 : (level <= 12 ? 3 : 4)
     }
 
     /// The catalogue levels (1 to 3) a level draws its words from, moved up or
@@ -101,7 +129,7 @@ final class LevelStore: ObservableObject {
         return Array(Set(base.map { min(max($0 + shift, 1), 3) })).sorted()
     }
 
-    /// The eight words of a level: those missed before first, then fresh ones.
+    /// The words a level draws on: those missed before first, then fresh ones.
     static func words(for level: Int) -> [Word] {
         let wanted = Set(wordLevels(for: level))
         var pool = Catalog.all.filter { wanted.contains($0.level) }
@@ -111,18 +139,42 @@ final class LevelStore: ObservableObject {
         return ReviewStore.shared.pick(count: questions, from: pool)
     }
 
-    /// The kind of each question: the first one always makes the member guess,
-    /// the history of a word shows up once a level, and the ear is tested
-    /// from the sixth level on.
+    /// The kind of each question. Every level mixes a matching board, a true
+    /// or false, a sentence with a gap and quotations; the first question
+    /// always makes the member guess a meaning.
     static func kinds(for level: Int) -> [LevelKind] {
-        if level <= 3 {
-            return [.guess, .riddle, .guess, .gap, .riddle, .trueFalse, .guess, .riddle]
+        let quotes = QuoteBank.playable
+        var pool: [LevelKind] = [.riddle, .gap, .synonym, .trueFalse, .guess]
+        if quotes {
+            pool += level <= 5 ? [.quoteAuthor, .quoteTrue] : [.quoteAuthor, .quoteGap, .quoteTrue]
         }
-        var pool: [LevelKind] = [.riddle, .gap, .synonym, .trueFalse, .guess, .riddle]
-        if level >= 6 { pool.append(.listen) }
-        var picked = [LevelKind.guess, .origin] + (0..<(questions - 2)).map { _ in pool.randomElement() ?? .riddle }
-        let first = picked.removeFirst()
-        return [first] + picked.shuffled()
+        var picked: [LevelKind] = [.match]
+        if quotes { picked.append(level % 2 == 0 ? .quoteGap : .quoteAuthor) }
+        picked.append(.trueFalse)
+        while picked.count < questions - 1 {
+            picked.append(pool.randomElement() ?? .riddle)
+        }
+        return [.guess] + picked.shuffled()
+    }
+
+    /// The eight questions of a level.
+    static func makeQuestions(for level: Int) -> [LevelQuestion] {
+        let words = words(for: level)
+        let kinds = kinds(for: level)
+        let choices = choices(for: level)
+        var quotes = QuoteBank.all.shuffled()
+        var made: [LevelQuestion] = []
+        for (index, kind) in kinds.enumerated() {
+            if kind.isQuote, let quote = quotes.popLast(),
+               let question = LevelQuestions.quote(kind, for: quote, choices: choices) {
+                made.append(question)
+                continue
+            }
+            let candidate: Word? = words.isEmpty ? Catalog.all.randomElement() : words[index % words.count]
+            guard let word = candidate else { continue }
+            made.append(LevelQuestions.make(kind.isQuote ? .riddle : kind, for: word, choices: choices))
+        }
+        return made
     }
 }
 
@@ -130,22 +182,56 @@ final class LevelStore: ObservableObject {
 
 enum LevelKind: String {
     case guess, riddle, gap, origin, synonym, trueFalse, listen
+    /// Each word to its meaning, on a board.
+    case match
+    /// A quotation with a word taken out.
+    case quoteGap
+    /// Who said it?
+    case quoteAuthor
+    /// A quotation and a name: true or false?
+    case quoteTrue
+
+    var isQuote: Bool {
+        self == .quoteGap || self == .quoteAuthor || self == .quoteTrue
+    }
 }
 
 struct LevelQuestion: Identifiable {
     let id = UUID()
     let kind: LevelKind
-    let word: Word
+    /// The word asked about; nil for a quotation.
+    let word: Word?
     /// What Emma says, already translated.
     let bubble: String
-    /// The text on the card: a word, a definition, a sentence or a story.
+    /// The text on the card: a word, a definition, a sentence or a quotation.
     let prompt: String
     let options: [String]
     let answer: String
+    /// The quotation asked about.
+    var quote: QuoteItem? = nil
+    /// The words of a matching board.
+    var pairs: [Word] = []
 
     /// A single word on the card is drawn large.
     var promptIsWord: Bool {
         kind == .guess || kind == .synonym
+    }
+
+    /// The small label on the card: what kind of question it is.
+    var kindLabel: String {
+        switch kind {
+        case .guess, .riddle, .origin, .listen: return "Multiple choice"
+        case .gap, .quoteGap: return "Fill the gap"
+        case .synonym: return "Closest word"
+        case .trueFalse, .quoteTrue: return "True or false?"
+        case .match: return "Match"
+        case .quoteAuthor: return "Who said it?"
+        }
+    }
+
+    /// What is recorded and shown for it: the word, or the quotation's author.
+    var subject: String {
+        word?.text ?? quote?.author ?? ""
     }
 }
 
@@ -158,6 +244,12 @@ enum LevelQuestions {
             return LevelQuestion(kind: .guess, word: word, bubble: tr("What do you think this word means?"),
                                  prompt: word.text, options: (wrong + [word.meaning]).shuffled(),
                                  answer: word.meaning)
+        case .match:
+            let others = distractors(word, count: 3)
+            if others.count == 3 {
+                return LevelQuestion(kind: .match, word: word, bubble: tr("Match each word with its meaning."),
+                                     prompt: "", options: [], answer: "", pairs: ([word] + others).shuffled())
+            }
         case .gap:
             if let sentence = blanked(word.example, word: word) {
                 return LevelQuestion(kind: .gap, word: word, bubble: tr("Which word fills the gap?"),
@@ -188,9 +280,9 @@ enum LevelQuestions {
                     if candidate != word.text && !word.synonyms.contains(candidate) && !wrong.contains(candidate) {
                         wrong.append(candidate)
                     }
-                    if wrong.count == choices - 1 { break }
+                    if wrong.count == max(choices, 3) - 1 { break }
                 }
-                if wrong.count == choices - 1 {
+                if wrong.count == max(choices, 3) - 1 {
                     return LevelQuestion(kind: .synonym, word: word, bubble: tr("Which one is closest in meaning?"),
                                          prompt: word.text, options: (wrong + [target]).shuffled(), answer: target)
                 }
@@ -205,11 +297,38 @@ enum LevelQuestions {
         case .listen:
             return LevelQuestion(kind: .listen, word: word, bubble: tr("Listen. Which word did you hear?"),
                                  prompt: "", options: wordOptions(word, choices: choices), answer: word.text)
-        case .riddle:
+        case .riddle, .quoteGap, .quoteAuthor, .quoteTrue:
             break
         }
         return LevelQuestion(kind: .riddle, word: word, bubble: tr("Which word hides behind this?"),
                              prompt: word.meaning, options: wordOptions(word, choices: choices), answer: word.text)
+    }
+
+    /// A question on a quotation, or nil when this one cannot be asked that way.
+    static func quote(_ kind: LevelKind, for quote: QuoteItem, choices: Int) -> LevelQuestion? {
+        let count = max(choices, 3)
+        switch kind {
+        case .quoteGap:
+            if let gap = QuoteBank.gap(in: quote) {
+                let options = (QuoteBank.gapDecoys(for: gap.word, count: count - 1) + [gap.word]).shuffled()
+                return LevelQuestion(kind: .quoteGap, word: nil, bubble: tr("A famous line. Which word is missing?"),
+                                     prompt: "“\(gap.text)”", options: options, answer: gap.word, quote: quote)
+            }
+            return self.quote(.quoteAuthor, for: quote, choices: choices)
+        case .quoteTrue:
+            let other = QuoteBank.otherAuthors(than: quote.author, count: 1).first
+            let shown = (Bool.random() ? nil : other) ?? quote.author
+            return LevelQuestion(kind: .quoteTrue, word: nil, bubble: tr("True or false?"),
+                                 prompt: tr("“%@” was said by %@.", quote.text, shown),
+                                 options: [tr("True"), tr("False")],
+                                 answer: shown == quote.author ? tr("True") : tr("False"), quote: quote)
+        default:
+            let others = QuoteBank.otherAuthors(than: quote.author, count: count - 1)
+            guard others.count == count - 1 else { return nil }
+            return LevelQuestion(kind: .quoteAuthor, word: nil, bubble: tr("Who said it?"),
+                                 prompt: "“\(quote.text)”", options: (others + [quote.author]).shuffled(),
+                                 answer: quote.author, quote: quote)
+        }
     }
 
     /// Wrong answers: the same part of speech and a close level, never a synonym.
@@ -246,9 +365,7 @@ enum LevelQuestions {
             stem = String(stem.dropLast())
         }
         // Japanese has no spaces: a word followed by "\\w*" would swallow the sentence.
-        let ideographic = word.text.unicodeScalars.contains {
-            (0x3040...0x30FF).contains($0.value) || (0x4E00...0x9FFF).contains($0.value)
-        }
+        let ideographic = QuoteBank.isIdeographic(word.text)
         let pattern = ideographic
             ? NSRegularExpression.escapedPattern(for: word.text)
             : "\\b" + NSRegularExpression.escapedPattern(for: stem) + "\\w*"
@@ -321,6 +438,7 @@ struct EmmaSays: View {
     }
 }
 
+
 // MARK: - Playing a level
 
 /// A level opened from a screen: the number to play.
@@ -329,19 +447,22 @@ struct LevelLaunch: Identifiable {
     var id: Int { level }
 }
 
+/// A level: Emma on top, a question, then always its answer in full, then the
+/// next question. A wrong answer costs a life; with none left, the level waits.
 struct LevelPlayView: View {
     @State var level: Int
     let onClose: () -> Void
 
     @ObservedObject private var progress = LevelStore.shared
+    @ObservedObject private var lives = Lives.shared
     @State private var questions: [LevelQuestion] = []
     @State private var index = 0
-    @State private var hearts = LevelStore.hearts
     @State private var results: [Bool] = []
     @State private var picked: String?
     @State private var revealed = false
     @State private var finished = false
-    @State private var lostHeart = false
+    @State private var outOfLives = false
+    @State private var lostLife = false
     @State private var startedAt = Date()
     @State private var askedAt = Date()
     @State private var earned = 0
@@ -356,16 +477,31 @@ struct LevelPlayView: View {
         results.last ?? true
     }
 
+    private var answered: Bool {
+        results.count > index
+    }
+
     private var stage: LevelStore.Stage {
         LevelStore.stage(for: level)
+    }
+
+    private var mistakes: Int {
+        results.filter { !$0 }.count
     }
 
     var body: some View {
         ZStack {
             Color.cream.ignoresSafeArea()
-            if finished {
-                LevelResultView(level: level, results: results, hearts: hearts, earned: earned, replay: replay,
-                                words: questions.prefix(results.count).map(\.word),
+            if outOfLives {
+                OutOfLivesView(onRefilled: {
+                    withAnimation { outOfLives = false }
+                    if answered { next() }
+                }, onClose: onClose)
+                .transition(.opacity)
+            } else if finished {
+                LevelResultView(level: level, results: results, stars: LevelStore.stars(mistakes: mistakes),
+                                earned: earned, replay: replay,
+                                words: questions.prefix(results.count).compactMap(\.word),
                                 onNext: { start(replay ? LevelStore.shared.current : level + 1) },
                                 onRetry: { start(level) },
                                 onClose: onClose)
@@ -373,25 +509,15 @@ struct LevelPlayView: View {
             } else if questions.isEmpty {
                 VStack(spacing: 16) {
                     Text(tr("Nothing here yet"))
-                        .font(.serif(24))
-                    Button {
-                        Haptics.tap()
-                        onClose()
-                    } label: {
-                        Text(tr("Close"))
-                            .font(.system(size: 17, weight: .semibold))
-                            .foregroundStyle(.white)
-                            .padding(.horizontal, 28)
-                            .frame(height: 50)
-                            .background(Capsule().fill(Color.brandBlue))
-                    }
-                    .buttonStyle(PressStyle())
+                        .font(.slab(24))
+                    PrimaryButton(title: "Close") { onClose() }
+                        .padding(.horizontal, 40)
                 }
             } else if let question {
                 VStack(spacing: 0) {
                     header
-                        .padding(.horizontal, 20)
-                        .padding(.top, 8)
+                        .padding(.horizontal, 16)
+                        .padding(.top, 6)
                     page(question)
                         .id(question.id)
                         .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
@@ -404,11 +530,12 @@ struct LevelPlayView: View {
         .animation(.spring(response: 0.45, dampingFraction: 0.85), value: index)
         .animation(.easeInOut(duration: 0.35), value: finished)
         .onAppear {
+            lives.refresh()
             if questions.isEmpty { start(level) }
             // Screenshots taken by CI: -screenshotAnswer right (or wrong) answers the first question.
             if let answer = UserDefaults.standard.string(forKey: "screenshotAnswer") {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
-                    guard let question else { return }
+                    guard let question, question.kind != .match else { return }
                     let option = answer == "right" ? question.answer
                         : (question.options.first { $0 != question.answer } ?? question.answer)
                     choose(option)
@@ -418,25 +545,25 @@ struct LevelPlayView: View {
         .onDisappear {
             guard !finished, !questions.isEmpty else { return }
             Analytics.track("level_abandoned", ["level": level, "asked": results.count,
-                                                "correct_count": results.filter { $0 }.count, "hearts": hearts])
+                                                "correct_count": results.filter { $0 }.count, "lives": lives.count])
         }
     }
 
-    /// One question: Emma, the card and the choices, then the word once answered.
+    /// One question: Emma, the card and the answers, then the answer in full.
     private func page(_ question: LevelQuestion) -> some View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 16) {
-                    EmmaSays(pose: pose, text: bubble(for: question))
-                        .padding(.top, 12)
+                    EmmaSays(pose: pose, text: bubble(for: question), height: 104)
+                        .padding(.top, 10)
                     if revealed {
-                        RevealCard(word: question.word, right: lastRight)
+                        QuizRevealCard(question: question, right: lastRight)
                             .transition(.asymmetric(insertion: .move(edge: .bottom).combined(with: .opacity),
                                                     removal: .opacity))
                     } else {
-                        promptCard(question)
+                        QuizQuestionView(question: question, picked: picked,
+                                         onChoose: choose, onMatched: matched)
                             .transition(.opacity)
-                        options(question)
                     }
                 }
                 .padding(.horizontal, 20)
@@ -456,21 +583,24 @@ struct LevelPlayView: View {
     // MARK: Pieces
 
     private var pose: EmmaPose {
-        guard revealed || picked != nil else { return .think }
+        guard answered else { return .think }
         return lastRight ? .cheer : .kind
     }
 
     private func bubble(for question: LevelQuestion) -> String {
-        guard picked != nil else { return question.bubble }
+        guard answered else { return question.bubble }
         if lastRight {
             return [tr("Exactly!"), tr("Well done!"), tr("Spot on!")][index % 3]
         }
-        return [tr("Almost. Now you know it."), tr("Not this one. It will come back.")][index % 2]
+        if question.kind == .match {
+            return tr("Almost. Here they are, side by side.")
+        }
+        return tr("The answer was “%@”.", question.answer)
     }
 
     private var header: some View {
-        VStack(spacing: 10) {
-            HStack(spacing: 14) {
+        VStack(spacing: 8) {
+            HStack(spacing: 12) {
                 Button {
                     Haptics.tap()
                     onClose()
@@ -482,147 +612,34 @@ struct LevelPlayView: View {
                         .contentShape(Rectangle())
                 }
                 .accessibilityLabel(tr("Close"))
-                // One segment per question, coloured by its answer.
-                HStack(spacing: 4) {
-                    ForEach(0..<LevelStore.questions, id: \.self) { slot in
+                GeometryReader { proxy in
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(Color.line)
                         Capsule()
-                            .fill(segmentColor(slot))
-                            .frame(height: 8)
-                            .overlay {
-                                if slot == results.count && !revealed {
-                                    Capsule().strokeBorder(Color.brandBlue.opacity(0.5), lineWidth: 1.5)
-                                }
+                            .fill(LinearGradient(colors: [Color.brandBlue, Color.blueDark],
+                                                 startPoint: .leading, endPoint: .trailing))
+                            .frame(width: max(proxy.size.width * fraction, 12))
+                            .overlay(alignment: .top) {
+                                Capsule().fill(Color.white.opacity(0.35)).frame(height: 3).padding(.horizontal, 6).padding(.top, 3)
                             }
                     }
                 }
-                .animation(.spring(response: 0.4, dampingFraction: 0.7), value: results.count)
-                HStack(spacing: 3) {
-                    ForEach(0..<LevelStore.hearts, id: \.self) { slot in
-                        Image(systemName: slot < hearts ? "heart.fill" : "heart")
-                            .font(.system(size: 15, weight: .bold))
-                            .foregroundStyle(slot < hearts ? Color.coral : Color.line)
-                            .scaleEffect(lostHeart && slot == hearts ? 1.5 : 1)
-                    }
-                }
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel(tr("%@ hearts left", "\(hearts)"))
+                .frame(height: 14)
+                .animation(.spring(response: 0.4, dampingFraction: 0.7), value: fraction)
+                LivesPill(bump: lostLife)
             }
-            HStack(spacing: 6) {
-                Image(systemName: stage.symbol)
-                    .font(.system(size: 11, weight: .bold))
-                Text(tr("Level %@", "\(level)").uppercased() + " · " + tr(stage.name).uppercased())
-                    .font(.system(size: 12, weight: .bold))
-                    .tracking(1.4)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.7)
-            }
-            .foregroundStyle(stage.color)
+            Text(tr("Level %@", "\(level)").uppercased() + " · " + tr(stage.name).uppercased())
+                .font(.figtree(12, .bold))
+                .tracking(1.4)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+                .foregroundStyle(stage.color)
         }
     }
 
-    private func segmentColor(_ slot: Int) -> Color {
-        guard slot < results.count else { return Color.line }
-        return results[slot] ? Color.lagoon : Color.coral
-    }
-
-    private func promptCard(_ question: LevelQuestion) -> some View {
-        VStack(spacing: 14) {
-            if question.kind == .listen {
-                Button {
-                    Haptics.tap()
-                    Speaker.shared.say(question.word.text)
-                } label: {
-                    Image(systemName: "speaker.wave.2.fill")
-                        .font(.system(size: 32))
-                        .foregroundStyle(.white)
-                        .frame(width: 92, height: 92)
-                        .background(Circle().fill(Color.brandBlue))
-                        .shadow(color: Color.brandBlue.opacity(0.35), radius: 14, y: 8)
-                        .contentShape(Circle())
-                }
-                .buttonStyle(PressStyle())
-                .accessibilityLabel(tr("Play the word again"))
-                Text(tr("Tap to listen again"))
-                    .font(.system(size: 14, weight: .medium))
-                    .foregroundStyle(Color.muted)
-            } else if question.promptIsWord {
-                Text(question.prompt)
-                    .font(.serif(46))
-                    .multilineTextAlignment(.center)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.5)
-                Text(question.word.partOfSpeech)
-                    .font(.serif(17, weight: .medium))
-                    .foregroundStyle(Color.muted)
-            } else {
-                Text(question.prompt)
-                    .font(.serif(question.kind == .riddle ? 25 : 23, weight: question.kind == .riddle ? .bold : .medium))
-                    .multilineTextAlignment(.center)
-                    .lineSpacing(3)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-        }
-        .padding(.horizontal, 22)
-        .padding(.vertical, 28)
-        .frame(maxWidth: .infinity, minHeight: 190)
-        .card(radius: 26)
-    }
-
-    private func options(_ question: LevelQuestion) -> some View {
-        VStack(spacing: 10) {
-            ForEach(question.options, id: \.self) { option in
-                Button {
-                    choose(option)
-                } label: {
-                    HStack(spacing: 12) {
-                        Text(option)
-                            .font(.system(size: question.kind == .guess ? 16 : 18,
-                                          weight: question.kind == .guess ? .medium : .semibold))
-                            .multilineTextAlignment(.leading)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                        if let mark = mark(option, question) {
-                            Image(systemName: mark.symbol)
-                                .font(.system(size: 20, weight: .bold))
-                                .foregroundStyle(mark.color)
-                                .transition(.scale.combined(with: .opacity))
-                        }
-                    }
-                    .foregroundStyle(Color.ink)
-                    .padding(.horizontal, 20)
-                    .padding(.vertical, 16)
-                    .frame(minHeight: 60)
-                    .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(fill(option, question)))
-                    .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
-                        .strokeBorder(stroke(option, question), lineWidth: picked == nil ? 1 : 2))
-                    .shadow(color: Color.ink.opacity(picked == nil ? 0.05 : 0), radius: 8, y: 4)
-                    .contentShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
-                }
-                .buttonStyle(PressStyle())
-                .disabled(picked != nil)
-                .modifier(Shake(amount: picked == option && option != question.answer ? 1 : 0))
-            }
-        }
-        .animation(.spring(response: 0.3, dampingFraction: 0.6), value: picked)
-    }
-
-    private func mark(_ option: String, _ question: LevelQuestion) -> (symbol: String, color: Color)? {
-        guard picked != nil else { return nil }
-        if option == question.answer { return ("checkmark.circle.fill", .lagoon) }
-        if option == picked { return ("xmark.circle.fill", .coral) }
-        return nil
-    }
-
-    private func fill(_ option: String, _ question: LevelQuestion) -> Color {
-        guard picked != nil else { return .white }
-        if option == question.answer { return Color.lagoon.opacity(0.12) }
-        return option == picked ? Color.coral.opacity(0.1) : .white
-    }
-
-    private func stroke(_ option: String, _ question: LevelQuestion) -> Color {
-        guard picked != nil else { return Color.line }
-        if option == question.answer { return .lagoon }
-        return option == picked ? .coral : Color.line
+    private var fraction: Double {
+        guard !questions.isEmpty else { return 0 }
+        return Double(results.count) / Double(questions.count)
     }
 
     private var continueButton: some View {
@@ -631,7 +648,7 @@ struct LevelPlayView: View {
             next()
         } label: {
             Text(tr("Continue"))
-                .font(.system(size: 18, weight: .semibold))
+                .font(.figtree(18, .semibold))
                 .foregroundStyle(.white)
                 .frame(maxWidth: .infinity)
                 .frame(height: 58)
@@ -647,14 +664,8 @@ struct LevelPlayView: View {
     private func start(_ number: Int) {
         level = number
         replay = number < LevelStore.shared.current
-        let words = LevelStore.words(for: number)
-        let kinds = LevelStore.kinds(for: number)
-        let choices = LevelStore.choices(for: number)
-        questions = words.enumerated().map { item in
-            LevelQuestions.make(kinds[item.offset % kinds.count], for: item.element, choices: choices)
-        }
+        questions = LevelStore.makeQuestions(for: number)
         index = 0
-        hearts = LevelStore.hearts
         results = []
         picked = nil
         revealed = false
@@ -662,67 +673,74 @@ struct LevelPlayView: View {
         finished = false
         startedAt = Date()
         askedAt = Date()
-        Analytics.track("level_started", ["level": number, "stage": stage.name, "best_level": progress.current])
-        speakIfNeeded()
-    }
-
-    private func speakIfNeeded() {
-        guard let question, question.kind == .listen else { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
-            Speaker.shared.say(question.word.text)
-        }
+        lives.refresh()
+        outOfLives = lives.isEmpty
+        Analytics.track("level_started", ["level": number, "stage": stage.name, "best_level": progress.current,
+                                          "lives": lives.count])
     }
 
     private func choose(_ option: String) {
-        guard picked == nil, let question else { return }
-        let right = option == question.answer
+        guard picked == nil, !answered, let question else { return }
         picked = option
+        record(option == question.answer, question: question)
+    }
+
+    private func matched(_ clean: Bool) {
+        guard !answered, let question else { return }
+        picked = clean ? question.answer : "-"
+        record(clean, question: question)
+    }
+
+    private func record(_ right: Bool, question: LevelQuestion) {
         results.append(right)
-        ReviewStore.shared.record(question.word.text, correct: right)
+        if let word = question.word {
+            ReviewStore.shared.record(word.text, correct: right)
+        }
+        for word in question.pairs where word != question.word {
+            ReviewStore.shared.record(word.text, correct: right)
+        }
         Analytics.track("level_answer", [
-            "level": level, "kind": question.kind.rawValue, "lemma": question.word.text, "correct": right,
+            "level": level, "kind": question.kind.rawValue, "lemma": question.subject, "correct": right,
             "ms": Int(Date().timeIntervalSince(askedAt) * 1000), "number": results.count,
-            "word_level": question.word.level
+            "word_level": question.word?.level
         ])
         if right {
             Haptics.success()
         } else {
             Haptics.error()
-            withAnimation(.spring(response: 0.25, dampingFraction: 0.4)) {
-                hearts -= 1
-                lostHeart = true
-            }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
-                withAnimation(.spring()) { lostHeart = false }
+            lives.lose()
+            withAnimation(.spring(response: 0.25, dampingFraction: 0.4)) { lostLife = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
+                withAnimation(.spring()) { lostLife = false }
             }
         }
-        // A moment to see the answer, then the word's card.
+        // A moment to see the answer, then the answer in full.
         DispatchQueue.main.asyncAfter(deadline: .now() + (right ? 0.6 : 0.9)) {
-            guard picked != nil else { return }
+            guard answered else { return }
             revealed = true
         }
     }
 
     private func next() {
-        if hearts <= 0 || index + 1 >= questions.count {
+        if index + 1 >= questions.count {
             finish()
+            return
+        }
+        if lives.isEmpty {
+            withAnimation { outOfLives = true }
             return
         }
         picked = nil
         revealed = false
         index += 1
         askedAt = Date()
-        speakIfNeeded()
     }
 
     private func finish() {
         let right = results.filter { $0 }.count
-        let passed = hearts > 0
-        let stars = passed ? max(1, hearts) : 0
-        earned = replay ? 0 : right * 5 + (passed ? 20 + stars * 10 : 0)
-        if passed {
-            LevelStore.shared.complete(level, stars: stars)
-        }
+        let stars = LevelStore.stars(mistakes: mistakes)
+        earned = replay ? 0 : right * 5 + 20 + stars * 10
+        LevelStore.shared.complete(level, stars: stars)
         if earned > 0 {
             League.shared.add(earned)
             Progression.shared.add(earned, source: "level")
@@ -730,10 +748,10 @@ struct LevelPlayView: View {
         UserStore.shared.markActive()
         Rewards.shared.check()
         Analytics.track("level_finished", [
-            "level": level, "passed": passed, "stars": stars, "correct_count": right, "asked": results.count,
+            "level": level, "passed": true, "stars": stars, "correct_count": right, "asked": results.count,
             "seconds": Int(Date().timeIntervalSince(startedAt)), "points": earned, "replay": replay
         ])
-        passed ? Haptics.success() : Haptics.error()
+        Haptics.success()
         finished = true
     }
 }
@@ -869,7 +887,7 @@ struct FlowChips: View {
 struct LevelResultView: View {
     let level: Int
     let results: [Bool]
-    let hearts: Int
+    let stars: Int
     let earned: Int
     var replay: Bool = false
     let words: [Word]
@@ -880,8 +898,7 @@ struct LevelResultView: View {
     @State private var shownStars = 0
     @ObservedObject private var store = UserStore.shared
 
-    private var passed: Bool { hearts > 0 }
-    private var stars: Int { passed ? max(1, hearts) : 0 }
+    private var passed: Bool { true }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -1040,48 +1057,74 @@ struct LevelResultView: View {
     }
 }
 
+
 // MARK: - The path
 
-/// Every level so far and the next few, as a winding path: finished ones carry
-/// their stars, the current one invites, the ones ahead wait.
+/// The path of levels, chapter by chapter: each stretch opens on its drawing,
+/// then the levels wind down the page as medallions joined by a dotted line.
+/// Finished ones carry their stars, the current one has Emma beside it, the
+/// ones ahead wait with a lock. Every fifth level is a trophy.
 struct LevelPathView: View {
     @ObservedObject private var progress = LevelStore.shared
+    @ObservedObject private var lives = Lives.shared
     @State private var playing: LevelLaunch?
 
+    private static let rowHeight: CGFloat = 118
+    private static let swing: CGFloat = 78
+    private static let decor = ["obj_books", "obj_quill", "obj_rose", "obj_lorgnette", "obj_openbook", "obj_letter", "obj_idea"]
+
     private var shown: [Int] {
-        Array(1...(progress.current + 6))
+        Array(1...(progress.current + 8))
+    }
+
+    /// How far a level sits from the middle: a slow wave.
+    private static func offset(_ level: Int) -> CGFloat {
+        CGFloat(sin(Double(level - 1) * .pi / 4)) * swing
     }
 
     var body: some View {
         ScrollViewReader { reader in
             ScrollView {
                 VStack(spacing: 0) {
+                    HStack {
+                        Text(tr("Your path"))
+                            .font(.slab(30))
+                        Spacer()
+                        LivesPill()
+                    }
+                    .padding(.top, 8)
+                    .padding(.bottom, 6)
                     ForEach(shown, id: \.self) { level in
                         let stage = LevelStore.stage(for: level)
                         if stage.first == level {
-                            stageBanner(stage)
-                                .padding(.top, level == 1 ? 8 : 28)
-                                .padding(.bottom, 14)
+                            chapter(stage)
+                                .padding(.top, level == 1 ? 10 : 30)
+                                .padding(.bottom, 18)
                         }
-                        node(level)
-                            .offset(x: CGFloat(sin(Double(level) * 0.9)) * 80)
-                            .padding(.vertical, 10)
+                        row(level)
                             .id(level)
                     }
-                    Text(tr("And many more levels after these."))
-                        .font(.system(size: 14, weight: .medium))
-                        .foregroundStyle(Color.muted)
-                        .padding(.top, 20)
+                    VStack(spacing: 8) {
+                        Image("obj_lorgnette").resizable().scaledToFit().frame(height: 54)
+                        Text(tr("And many more levels after these."))
+                            .font(.figtree(14, .medium))
+                            .foregroundStyle(Color.muted)
+                    }
+                    .padding(.top, 24)
                 }
                 .padding(.horizontal, 20)
-                .padding(.bottom, 40)
+                .padding(.bottom, 60)
             }
+            .scrollIndicators(.hidden)
             .onAppear {
-                reader.scrollTo(progress.current, anchor: .center)
+                lives.refresh()
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) {
+                    reader.scrollTo(progress.current, anchor: .center)
+                }
             }
         }
         .background(Color.cream.ignoresSafeArea())
-        .navigationTitle(tr("Levels"))
+        .navigationTitle("")
         .navigationBarTitleDisplayMode(.inline)
         .hidesFloatingTabBar()
         .fullScreenCover(item: $playing) { launch in
@@ -1090,21 +1133,100 @@ struct LevelPathView: View {
         .trackScreen("level_path")
     }
 
-    private func stageBanner(_ stage: LevelStore.Stage) -> some View {
-        HStack(spacing: 10) {
-            IconDisc(symbol: stage.symbol, color: stage.color, size: 36)
-            VStack(alignment: .leading, spacing: 1) {
-                Text(tr("From level %@", "\(stage.first)").uppercased())
-                    .font(.system(size: 11, weight: .bold))
-                    .tracking(1.2)
-                    .foregroundStyle(stage.color)
+    /// The head of a chapter: its drawing, its name and how far the member is in it.
+    private func chapter(_ stage: LevelStore.Stage) -> some View {
+        let end = LevelStore.stageEnd(for: stage.first)
+        let total = end.map { $0 - stage.first + 1 }
+        let done = max(0, min(progress.current - stage.first, total ?? Int.max))
+        return HStack(spacing: 14) {
+            VStack(alignment: .leading, spacing: 6) {
+                Text(tr("Chapter %@", "\(chapterNumber(stage))").uppercased())
+                    .font(.figtree(12, .bold))
+                    .tracking(1.4)
+                    .foregroundStyle(.white.opacity(0.85))
                 Text(tr(stage.name))
-                    .font(.serif(22))
+                    .font(.slab(24))
+                    .foregroundStyle(.white)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                Text(tr(stage.detail))
+                    .font(.figtree(14, .medium))
+                    .foregroundStyle(.white.opacity(0.85))
+                    .fixedSize(horizontal: false, vertical: true)
+                if let total {
+                    HStack(spacing: 8) {
+                        GeometryReader { proxy in
+                            ZStack(alignment: .leading) {
+                                Capsule().fill(Color.white.opacity(0.25))
+                                Capsule().fill(Color.white)
+                                    .frame(width: max(proxy.size.width * CGFloat(done) / CGFloat(max(total, 1)), 6))
+                            }
+                        }
+                        .frame(height: 7)
+                        Text("\(done)/\(total)")
+                            .font(.figtree(12, .bold))
+                            .foregroundStyle(.white)
+                            .monospacedDigit()
+                    }
+                    .padding(.top, 4)
+                }
             }
-            Spacer(minLength: 0)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            Image(stage.art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 96, height: 96)
+                .padding(6)
+                .background(Circle().fill(Color.white.opacity(0.92)))
+                .accessibilityHidden(true)
         }
-        .padding(14)
-        .card()
+        .padding(18)
+        .background(
+            RoundedRectangle(cornerRadius: 26, style: .continuous)
+                .fill(LinearGradient(colors: [stage.color, stage.color.opacity(0.78)],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+        )
+        .shadow(color: stage.color.opacity(0.28), radius: 14, y: 8)
+    }
+
+    private func chapterNumber(_ stage: LevelStore.Stage) -> Int {
+        [1, 6, 13, 21, 31].firstIndex(of: stage.first).map { $0 + 1 } ?? 1
+    }
+
+    /// One level on the path, with the dotted line down to the next one.
+    private func row(_ level: Int) -> some View {
+        let x = Self.offset(level)
+        let nextX = Self.offset(level + 1)
+        let linked = LevelStore.stage(for: level + 1).first != level + 1
+        let reached = level < progress.current
+        return ZStack {
+            if linked {
+                PathLink(from: x, to: nextX, height: Self.rowHeight)
+                    .stroke(reached ? LevelStore.stage(for: level).color.opacity(0.55) : Color.line,
+                            style: StrokeStyle(lineWidth: 6, lineCap: .round, dash: [0.1, 14]))
+            }
+            // Emma beside the current level; a drawing of the kit beside some others.
+            if level == progress.current {
+                Image("mascot_explore")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 104)
+                    .offset(x: x > 0 ? x - 118 : x + 118, y: -6)
+                    .accessibilityHidden(true)
+            } else if level % 3 == 2 && level > progress.current {
+                Image(Self.decor[(level / 3) % Self.decor.count])
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 54, height: 54)
+                    .opacity(0.85)
+                    .offset(x: x > 0 ? x - 110 : x + 110)
+                    .accessibilityHidden(true)
+            }
+            node(level)
+                .offset(x: x)
+        }
+        .frame(maxWidth: .infinity)
+        .frame(height: Self.rowHeight)
     }
 
     @ViewBuilder
@@ -1112,53 +1234,110 @@ struct LevelPathView: View {
         let done = level < progress.current
         let current = level == progress.current
         let color = LevelStore.stage(for: level).color
+        let trophy = level % LevelStore.chapterLength == 0
+        let open = done || current
         Button {
-            guard done || current else { return }
+            guard open else { return }
             Haptics.tap()
             playing = LevelLaunch(level: level)
         } label: {
-            VStack(spacing: 6) {
+            VStack(spacing: 5) {
                 ZStack {
-                    Circle()
-                        .fill(done || current ? color.gradient : Color.line.gradient)
-                        .frame(width: current ? 84 : 68, height: current ? 84 : 68)
-                        .shadow(color: (done || current ? color : .clear).opacity(0.35), radius: 10, y: 6)
                     if current {
-                        Circle()
-                            .strokeBorder(color.opacity(0.35), lineWidth: 6)
-                            .frame(width: 104, height: 104)
+                        PulseRing(color: color)
+                    }
+                    // The medallion stands on its darker edge, like a coin.
+                    Circle()
+                        .fill(open ? color.opacity(0.65) : Color(hex: 0xD9D3CE))
+                        .frame(width: 74, height: 74)
+                        .offset(y: 6)
+                    Circle()
+                        .fill(open ? AnyShapeStyle(color.gradient) : AnyShapeStyle(Color.line))
+                        .frame(width: 74, height: 74)
+                        .overlay(Circle().strokeBorder(Color.white.opacity(open ? 0.35 : 0.8), lineWidth: 3))
+                    if trophy {
+                        Image("obj_trophy")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 44, height: 44)
+                            .saturation(open ? 1 : 0)
+                            .opacity(open ? 1 : 0.55)
+                    } else if current {
                         Image(systemName: "play.fill")
-                            .font(.system(size: 28, weight: .bold))
+                            .font(.system(size: 28, weight: .heavy))
                             .foregroundStyle(.white)
                     } else if done {
                         Text("\(level)")
-                            .font(.serif(28))
+                            .font(.slab(28))
                             .foregroundStyle(.white)
                     } else {
                         Image(systemName: "lock.fill")
                             .font(.system(size: 20, weight: .bold))
-                            .foregroundStyle(Color.muted.opacity(0.6))
+                            .foregroundStyle(Color.muted.opacity(0.55))
                     }
                 }
+                .frame(width: 96, height: 84)
                 if done {
                     HStack(spacing: 2) {
                         ForEach(0..<3, id: \.self) { slot in
                             Image(systemName: "star.fill")
-                                .font(.system(size: 11, weight: .bold))
+                                .font(.system(size: 12, weight: .bold))
                                 .foregroundStyle(slot < progress.stars(for: level) ? Color.amber : Color.line)
                         }
                     }
                 } else if current {
-                    Text(tr("Level %@", "\(level)"))
-                        .font(.system(size: 14, weight: .bold))
-                        .foregroundStyle(color)
+                    Text(tr("Start"))
+                        .font(.figtree(13, .heavy))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 12)
+                        .frame(height: 24)
+                        .background(Capsule().fill(color))
+                } else {
+                    Text("\(level)")
+                        .font(.figtree(12, .bold))
+                        .foregroundStyle(Color.muted.opacity(0.6))
                 }
             }
             .contentShape(Rectangle())
         }
         .buttonStyle(PressStyle())
-        .disabled(!(done || current))
+        .disabled(!open)
         .accessibilityLabel(tr("Level %@", "\(level)"))
+    }
+}
+
+/// The dotted line from one level down to the next, curving with the path.
+struct PathLink: Shape {
+    let from: CGFloat
+    let to: CGFloat
+    let height: CGFloat
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let start = CGPoint(x: rect.midX + from, y: rect.midY + 30)
+        let end = CGPoint(x: rect.midX + to, y: rect.midY + height - 30)
+        path.move(to: start)
+        path.addCurve(to: end,
+                      control1: CGPoint(x: start.x, y: start.y + height * 0.45),
+                      control2: CGPoint(x: end.x, y: end.y - height * 0.45))
+        return path
+    }
+}
+
+/// A soft ring breathing around the level to play.
+struct PulseRing: View {
+    let color: Color
+    @State private var on = false
+
+    var body: some View {
+        Circle()
+            .strokeBorder(color.opacity(0.35), lineWidth: 7)
+            .frame(width: 96, height: 96)
+            .scaleEffect(on ? 1.08 : 0.94)
+            .opacity(on ? 0.5 : 1)
+            .onAppear {
+                withAnimation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true)) { on = true }
+            }
     }
 }
 
@@ -1189,13 +1368,14 @@ struct LevelHero: View {
                             .frame(height: 22)
                             .background(Capsule().fill(Color.white.opacity(0.2)))
                         }
+                        LivesPill(light: true)
+                            .scaleEffect(0.85)
                     }
-                    .opacity(0.9)
                     Text(tr(stage.name))
                         .font(.slab(28))
                         .lineLimit(2)
                         .minimumScaleFactor(0.7)
-                    Text(tr("Eight questions, three hearts. Endless levels."))
+                    Text(tr("Eight questions on words and quotes. Five lives. Endless levels."))
                         .font(.system(size: 15))
                         .opacity(0.85)
                         .fixedSize(horizontal: false, vertical: true)
@@ -1522,3 +1702,4 @@ struct FeedQuizPage: View {
         return theme.text.opacity(0.5)
     }
 }
+
