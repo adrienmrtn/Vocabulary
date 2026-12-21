@@ -1,11 +1,11 @@
 import SwiftUI
 import RevenueCat
-import UserNotifications
 
-// The end of the onboarding, after the manifesto: a surprise to open (the
-// free trial), the promise of a reminder the day before it ends, how the
-// trial goes day by day, then the offer itself. Closing the offer, or
-// dismissing the App Store sheet, shows the lower price once.
+// The end of the onboarding, after the account: Bovary thanks the member by
+// name and lists what she will teach, then keeps the best for last, a gift
+// (the free trial), then the offer with everything it opens. Closing the
+// offer, or dismissing the App Store sheet, brings "Wait, I have another
+// offer for you!" and the lower price, once.
 
 /// What a plan costs, already formatted. Built from a RevenueCat package, or
 /// made up for the screenshots taken by CI, where no plan can load.
@@ -52,27 +52,27 @@ struct PlanQuote {
 /// True while CI takes its screenshots: the plans are made up.
 private var previewing: Bool { UserDefaults.standard.string(forKey: "screenshotScreen") != nil }
 
-/// Runs the four pages. A member who can no longer have the free trial goes
-/// straight to the plain offer: nothing here promises what Apple will not give.
+/// Runs the three pages. A member who can no longer have the free trial
+/// skips the gift and gets the plain offer: nothing here promises what Apple
+/// will not give.
 struct TrialFlow: View {
     let onFinish: () -> Void
-    var start: Stage = .gift
+    var start: Stage = .thanks
 
     enum Stage: Int {
-        case gift, reminder, timeline, paywall
+        case thanks, gift, paywall
 
         var name: String {
             switch self {
+            case .thanks: return "trial_thanks"
             case .gift: return "trial_gift"
-            case .reminder: return "trial_reminder"
-            case .timeline: return "trial_timeline"
             case .paywall: return "trial_paywall"
             }
         }
     }
 
     @ObservedObject private var subscriptions = Subscriptions.shared
-    @State private var stage: Stage = .gift
+    @State private var stage: Stage = .thanks
     @State private var forward = true
 
     /// The yearly plan of the current offering.
@@ -90,24 +90,25 @@ struct TrialFlow: View {
         return 3
     }
 
+    /// Whether the free trial can be offered: while the plans load it is taken to be.
+    private var hasTrial: Bool { days != nil && (main?.trialDays != nil || main == nil) }
+
     var body: some View {
         ZStack {
             Color.cream.ignoresSafeArea()
             Group {
-                if let days, main?.trialDays != nil || main == nil {
-                    switch stage {
-                    case .gift:
-                        TrialGiftPage(days: days, next: { go(.reminder) })
-                    case .reminder:
-                        TrialReminderPage(next: { go(.timeline) })
-                    case .timeline:
-                        TrialTimelinePage(days: days, main: main, next: { go(.paywall) })
-                    case .paywall:
+                switch stage {
+                case .thanks:
+                    TrialThanksPage(next: { go(hasTrial ? .gift : .paywall) })
+                case .gift:
+                    TrialGiftPage(days: days ?? 3, next: { go(.paywall) })
+                case .paywall:
+                    if hasTrial {
                         TrialPaywall(main: main, onFinish: onFinish)
+                    } else {
+                        // No trial to give: the plain offer, with what the subscription opens.
+                        OfferView(onContinue: onFinish, source: "onboarding")
                     }
-                } else {
-                    // No trial to give: the plain offer, with what the subscription opens.
-                    OfferView(onContinue: onFinish, source: "onboarding")
                 }
             }
             .id(stage)
@@ -133,7 +134,96 @@ struct TrialFlow: View {
     }
 }
 
-// MARK: - 1 · The surprise
+// MARK: - 1 · Thanks, and what Bovary will teach
+
+/// "Thanks for all these answers, Léa!", then what Bovary will teach, the
+/// four kinds of lesson appearing one after the other with their check.
+struct TrialThanksPage: View {
+    let next: () -> Void
+
+    @State private var shown = 0
+    @State private var started = false
+
+    private let items: [(art: String, title: String)] = [
+        ("obj_bubble", "Quotes"), ("iso_debate", "Speeches"), ("iso_words", "Words"), ("iso_medal_expression", "Expressions")
+    ]
+
+    private var title: String {
+        let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
+        return name.isEmpty ? tr("Thanks for all these answers!") : tr("Thanks for all these answers, %@!", name)
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(spacing: 18) {
+                    Mascot(size: 130, pose: "cheer")
+                        .padding(.top, 18)
+                    Text(title)
+                        .font(.slab(28))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .rise(0.1)
+                    Text(tr("Now I'll teach you to go deeper into your language by learning…"))
+                        .font(.figtree(18))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .rise(0.2)
+                    VStack(spacing: 10) {
+                        ForEach(items.indices, id: \.self) { index in
+                            row(items[index], on: index < shown)
+                        }
+                    }
+                    .padding(.top, 6)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.bottom, OnboardingLayout.gap)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: "Continue", enabled: shown >= items.count, action: next)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .task {
+            guard !started else { return }
+            started = true
+            try? await Task.sleep(nanoseconds: 900_000_000)
+            for index in items.indices {
+                guard !Task.isCancelled else { return }
+                withAnimation(.spring(response: 0.45, dampingFraction: 0.75)) { shown = index + 1 }
+                Haptics.tap()
+                try? await Task.sleep(nanoseconds: 550_000_000)
+            }
+        }
+    }
+
+    private func row(_ item: (art: String, title: String), on: Bool) -> some View {
+        HStack(spacing: 14) {
+            FitImage(name: item.art)
+                .frame(width: 44, height: 44)
+            Text(tr(item.title))
+                .font(.figtree(19, .semibold))
+                .foregroundStyle(Color.ink)
+            Spacer(minLength: 0)
+            Image(systemName: "checkmark.circle.fill")
+                .font(.system(size: 24))
+                .foregroundStyle(Color.brandBlue)
+                .scaleEffect(on ? 1 : 0.3)
+                .opacity(on ? 1 : 0)
+        }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 10)
+        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(on ? Color.bMint : Color.white))
+        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Color.line, lineWidth: on ? 0 : 1.5))
+        .opacity(on ? 1 : 0.35)
+        .offset(x: on ? 0 : 18)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+// MARK: - 2 · The gift
 
 /// Confetti that falls once, behind the ticket.
 private struct Confetti: View {
@@ -186,8 +276,8 @@ private struct NotchedTicket: Shape {
     }
 }
 
-/// The free trial as a violet ticket, with Bovary jumping out of it and
-/// confetti all around.
+/// "But wait, I saved the best for last: I have a gift for you." Bovary keeps
+/// the line a moment, then the box opens on the free trial as a ticket.
 struct TrialGiftPage: View {
     let days: Int
     let next: () -> Void
@@ -200,10 +290,16 @@ struct TrialGiftPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            TagPill(text: tr("I have a surprise for you."))
-                .frame(maxWidth: .infinity)
-                .padding(.top, 20)
-                .rise(0.05)
+            HStack(alignment: .center, spacing: 12) {
+                Mascot(size: 64, pose: "gift")
+                Text(tr("But wait, I saved the best for last: I have a gift for you."))
+                    .font(.slab(22))
+                    .foregroundStyle(Color.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+            }
+            .padding(.top, 20)
+            .rise(0.05)
 
             Spacer(minLength: 8)
 
@@ -221,7 +317,7 @@ struct TrialGiftPage: View {
 
             Spacer(minLength: 20)
 
-            PrimaryButton(title: "Continue", haptic: false, action: next)
+            PrimaryButton(title: "Continue", enabled: shown, haptic: false, action: next)
             Text(tr("No commitment. Cancel anytime."))
                 .font(.figtree(14))
                 .foregroundStyle(Color.muted)
@@ -231,11 +327,12 @@ struct TrialGiftPage: View {
         .padding(.bottom, 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .onAppear {
-            withAnimation(.spring(response: 0.6, dampingFraction: 0.62).delay(0.25)) { shown = true }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+            // The line is read first; then the box opens.
+            withAnimation(.spring(response: 0.6, dampingFraction: 0.62).delay(1.1)) { shown = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
                 UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { Haptics.success() }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.65) { Haptics.success() }
             Analytics.track("trial_gift_opened", [:])
         }
     }
@@ -252,7 +349,7 @@ struct TrialGiftPage: View {
                 .foregroundStyle(Color.brandBlue)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
-            Text(tr("Before you start, all of Bovary is on us."))
+            Text(tr("We're offering you all of Bovary for %@ days.", "\(days)"))
                 .font(.figtree(16))
                 .foregroundStyle(Color.muted)
                 .multilineTextAlignment(.center)
@@ -291,245 +388,6 @@ private struct Line: Shape {
         path.move(to: CGPoint(x: rect.minX, y: rect.midY))
         path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
         return path
-    }
-}
-
-// MARK: - 2 · A reminder the day before the trial ends
-
-/// The notification, as it will show the day before the trial ends: Bovary on
-/// a teal tile, the app's name and "now", then the message.
-struct TrialNotificationPreview: View {
-    var large: Bool = false
-
-    var body: some View {
-        HStack(alignment: .top, spacing: 12) {
-            Image("mascot_zen")
-                .resizable()
-                .scaledToFit()
-                .padding(3)
-                .frame(width: large ? 40 : 30, height: large ? 40 : 30)
-                .background(RoundedRectangle(cornerRadius: large ? 10 : 7, style: .continuous).fill(Color.brandBlue))
-            VStack(alignment: .leading, spacing: 2) {
-                HStack {
-                    Text(verbatim: "Bovary").font(.figtree(13, .bold))
-                    Spacer(minLength: 8)
-                    Text(tr("now")).font(.figtree(13)).foregroundStyle(Color.muted)
-                }
-                Text(tr("Your free trial ends tomorrow"))
-                    .font(.figtree(large ? 15 : 13, .bold))
-                    .fixedSize(horizontal: false, vertical: true)
-                Text(tr("Your words are waiting for you."))
-                    .font(.figtree(large ? 14 : 12))
-                    .foregroundStyle(Color(hex: 0x4A5257))
-            }
-        }
-        .padding(large ? 14 : 10)
-        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
-        .shadow(color: Color.blueDark.opacity(0.10), radius: 16, y: 6)
-        .accessibilityHidden(true)
-    }
-}
-
-/// A pink bell that rings, with a teal "1" on it, then the promise, the
-/// notification itself and Bovary, calm: no bad surprises.
-struct TrialReminderPage: View {
-    let next: () -> Void
-
-    /// 0: nothing, 1: the bell, 2: the title, 3: the notification, 4: the button.
-    @State private var stage = 0
-    @State private var ring = false
-    @State private var asking = false
-
-    var body: some View {
-        VStack(spacing: 0) {
-            ScrollView {
-                VStack(spacing: 0) {
-                    FillImage(name: "iso_reminders")
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 250)
-                        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-                        .scaleEffect(stage >= 1 ? 1 : 0.9)
-                        .opacity(stage >= 1 ? 1 : 0)
-                        .padding(.top, 10)
-                        .accessibilityHidden(true)
-
-                    Text(tr("We'll remind you 1 day before your free trial ends"))
-                        .font(.slab(28))
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 20)
-                        .opacity(stage >= 2 ? 1 : 0)
-                        .offset(y: stage >= 2 ? 0 : 12)
-
-                    TrialNotificationPreview(large: true)
-                        .padding(12)
-                        .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color.mist))
-                        .padding(.top, 18)
-                        .opacity(stage >= 3 ? 1 : 0)
-                        .offset(y: stage >= 3 ? 0 : -18)
-
-                    TagPill(text: tr("No bad surprises."))
-                        .padding(.top, 16)
-                    .opacity(stage >= 3 ? 1 : 0)
-                }
-                .padding(.horizontal, OnboardingLayout.side)
-            }
-            .scrollBounceBehavior(.basedOnSize)
-            .scrollIndicators(.hidden)
-
-            // The button comes once the animation is over.
-            PrimaryButton(title: "Continue", enabled: stage >= 4 && !asking, haptic: false, action: allow)
-                .opacity(stage >= 4 ? 1 : 0)
-                .padding(.horizontal, OnboardingLayout.side)
-                .padding(.top, 8)
-        }
-        .padding(.top, 12)
-        .padding(.bottom, OnboardingLayout.bottom)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .onAppear(perform: play)
-    }
-
-    private func play() {
-        if previewing {
-            stage = 4
-            return
-        }
-        withAnimation(.spring(response: 0.55, dampingFraction: 0.7).delay(0.3)) { stage = 1 }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
-            withAnimation(.easeInOut(duration: 0.16).repeatCount(7, autoreverses: true)) { ring = true }
-            UIImpactFeedbackGenerator(style: .rigid).impactOccurred()
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.8) {
-            withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { stage = 2 }
-            Haptics.page()
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2.6) {
-            withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { stage = 3 }
-            Haptics.page()
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 3.4) {
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { stage = 4 }
-        }
-    }
-
-    /// Asks for notifications if iOS has not asked yet, so the reminder can
-    /// really come. A refusal changes nothing: the home page says it too.
-    private func allow() {
-        asking = true
-        UNUserNotificationCenter.current().getNotificationSettings { settings in
-            DispatchQueue.main.async {
-                if settings.authorizationStatus == .notDetermined {
-                    Notifications.requestPermission { next() }
-                } else {
-                    next()
-                }
-            }
-        }
-    }
-}
-
-// MARK: - 3 · How the trial works
-
-/// Three steps on a line: today everything unlocks, the reminder comes the day
-/// before the end, then the subscription starts. They appear one by one.
-struct TrialTimelinePage: View {
-    let days: Int
-    let main: PlanQuote?
-    let next: () -> Void
-
-    @State private var revealed = 0
-    @State private var done = false
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            Text(tr("How your free trial works"))
-                .font(.slab(30))
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 22)
-                .rise(0.05)
-            Text(tr("%@ today", main?.zero ?? "0"))
-                .font(.figtree(22, .bold))
-                .foregroundStyle(Color.brandBlue)
-                .padding(.horizontal, 10)
-                .padding(.vertical, 4)
-                .background(RoundedRectangle(cornerRadius: 8, style: .continuous).fill(Color.bMint))
-                .padding(.top, 14)
-                .rise(0.15)
-
-            VStack(alignment: .leading, spacing: 0) {
-                row(1, art: "art_premium", line: true,
-                    title: tr("Today"),
-                    text: tr("All of Bovary unlocks: every topic, every game."))
-                row(2, art: "iso_reminders", line: true,
-                    title: tr("Day %@ · your reminder", "\(max(1, days - 1))"),
-                    text: tr("The day before it ends, we let you know."))
-                row(3, art: "iso_star", line: false,
-                    title: tr("Day %@ · Bovary Premium", "\(days)"),
-                    text: main.map { tr("%@ per year. Cancel before then, in two taps.", $0.price) }
-                        ?? tr("Cancel before then, in two taps."))
-            }
-            .padding(.top, 26)
-
-            Spacer(minLength: 20)
-
-            PrimaryButton(title: "Continue", enabled: done, haptic: false, action: next)
-                .opacity(done ? 1 : 0)
-        }
-        .padding(.horizontal, OnboardingLayout.side)
-        .padding(.top, 12)
-        .padding(.bottom, OnboardingLayout.bottom)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .onAppear(perform: play)
-    }
-
-    private func play() {
-        if previewing {
-            revealed = 3
-            done = true
-            return
-        }
-        for index in 1...3 {
-            // Quick: the three steps are in place within a second and a half.
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.25 + Double(index - 1) * 0.4) {
-                withAnimation(.spring(response: 0.45, dampingFraction: 0.85)) { revealed = index }
-                Haptics.page()
-            }
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) {
-            withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { done = true }
-        }
-    }
-
-    private func row(_ step: Int, art: String, line: Bool, title: String, text: String) -> some View {
-        HStack(alignment: .top, spacing: 16) {
-            FitImage(name: art)
-                .frame(width: 52, height: 52)
-                .frame(maxHeight: .infinity, alignment: .top)
-                .background(alignment: .top) {
-                    if line {
-                        Capsule()
-                            .fill(Color.bMint)
-                            .frame(width: 3)
-                            .padding(.top, 56)
-                            .padding(.bottom, 4)
-                    }
-                }
-            VStack(alignment: .leading, spacing: 4) {
-                Text(title)
-                    .font(.figtree(18, .bold))
-                    .fixedSize(horizontal: false, vertical: true)
-                Text(text)
-                    .font(.figtree(15))
-                    .foregroundStyle(Color.muted)
-                    .lineSpacing(3)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .padding(.top, 2)
-            .padding(.bottom, line ? 22 : 0)
-        }
-        .fixedSize(horizontal: false, vertical: true)
-        .opacity(revealed >= step ? 1 : 0)
-        .offset(y: revealed >= step ? 0 : 10)
     }
 }
 
@@ -604,6 +462,18 @@ struct TrialPaywall: View {
     @State private var purchased = false
     /// No plan after a short wait: Bovary says so rather than leaving the page empty.
     @State private var gaveUp = false
+    /// "Wait, I have another offer for you!", for a moment before the lower price.
+    @State private var waiting = false
+
+    /// What Premium opens, each with its drawing from the kit.
+    private let features: [(art: String, title: String, detail: String)] = [
+        ("iso_medal_expression", "Expressions", "Where the sayings you use come from"),
+        ("iso_debate", "Speeches", "The great speeches, read and explained"),
+        ("obj_bubble", "Quotes", "Famous quotations, and what they really mean"),
+        ("iso_words", "Words", "Rare, precise words, a new one every day"),
+        ("iso_shuffle", "Games and duels", "Quizzes, practice and duels with friends"),
+        ("iso_widgets", "Widgets", "Your word of the day on your Home and Lock Screen")
+    ]
 
     /// The lower price, shown once when leaving.
     private var discount: PlanQuote? {
@@ -622,25 +492,42 @@ struct TrialPaywall: View {
                 Spacer()
             }
 
-            Spacer(minLength: 12)
-
             if let main {
-                FitImage(name: "iso_premium")
-                    .frame(maxWidth: 210, maxHeight: 210)
-                    .padding(.bottom, 14)
-                    .rise(0.08)
-                OfferHeadline(days: main.trialDays, price: main.price,
-                              monthly: main.monthly, periodName: main.periodName)
-                    .padding(.horizontal, 8)
-                    .rise(0.15)
+                ScrollView {
+                    VStack(spacing: 18) {
+                        Text(tr("Unlock all of Bovary"))
+                            .font(.slab(28))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .rise(0.05)
+                        VStack(spacing: 8) {
+                            ForEach(features.indices, id: \.self) { index in
+                                featureRow(features[index])
+                                    .rise(0.1 + Double(index) * 0.06)
+                            }
+                        }
+                        OfferHeadline(days: main.trialDays, price: main.price,
+                                      monthly: main.monthly, periodName: main.periodName)
+                            .padding(.horizontal, 8)
+                            .padding(.top, 4)
+                            .rise(0.5)
+                    }
+                    .padding(.vertical, 6)
+                }
+                .scrollBounceBehavior(.basedOnSize)
+                .scrollIndicators(.hidden)
             } else if gaveUp {
+                Spacer(minLength: 12)
                 Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
                        mascot: 96)
+                Spacer(minLength: 12)
             } else {
+                Spacer(minLength: 12)
                 ProgressView().controlSize(.large).tint(Color.brandBlue)
+                Spacer(minLength: 12)
             }
 
-            Spacer(minLength: 12)
+            Spacer(minLength: 8)
 
             // One plan only: the button buys the yearly plan of the offer, with its free days.
             SecuredLine()
@@ -658,6 +545,12 @@ struct TrialPaywall: View {
         .overlay {
             if busy { ProgressView().controlSize(.large) }
         }
+        .overlay {
+            if waiting {
+                waitView
+                    .transition(.opacity)
+            }
+        }
         .alert(tr("Subscription"), isPresented: Binding(get: { message != nil }, set: { if !$0 { message = nil } })) {
             Button(tr("OK")) {}
         } message: {
@@ -666,7 +559,11 @@ struct TrialPaywall: View {
         .onAppear {
             shownAt = Date()
             Checkout.viewed(main, paywall: "main")
-            if UserDefaults.standard.string(forKey: "screenshotScreen") == "trialexit" { showExit = true }
+            switch UserDefaults.standard.string(forKey: "screenshotScreen") {
+            case "trialexit": showExit = true
+            case "trialwait": waiting = true
+            default: break
+            }
         }
         .task(id: main == nil) {
             // No plan yet: asks the store again a few times.
@@ -678,8 +575,8 @@ struct TrialPaywall: View {
             }
         }
         .task {
-            // The way out stays hidden for eight seconds.
-            guard (try? await Task.sleep(nanoseconds: 8_000_000_000)) != nil else { return }
+            // The way out stays hidden for six seconds.
+            guard (try? await Task.sleep(nanoseconds: 6_000_000_000)) != nil else { return }
             withAnimation(.easeInOut(duration: 0.9)) { canClose = true }
         }
         .sheet(isPresented: $showExit) {
@@ -724,9 +621,56 @@ struct TrialPaywall: View {
         // The lower price then stays on the home page for 24 hours.
         DiscountWindow.start()
         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
-        Checkout.viewed(discount, paywall: "discount")
-        showExit = true
+        // "Wait, I have another offer for you!", then the lower price.
+        withAnimation(.easeOut(duration: 0.25)) { waiting = true }
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 1_700_000_000)
+            Checkout.viewed(discount, paywall: "discount")
+            showExit = true
+            withAnimation(.easeIn(duration: 0.3)) { waiting = false }
+        }
         return true
+    }
+
+    /// One thing Premium opens: its drawing, its name and a line.
+    private func featureRow(_ feature: (art: String, title: String, detail: String)) -> some View {
+        HStack(spacing: 14) {
+            FitImage(name: feature.art)
+                .frame(width: 42, height: 42)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(tr(feature.title))
+                    .font(.figtree(17, .bold))
+                    .foregroundStyle(Color.ink)
+                Text(tr(feature.detail))
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+            Image(systemName: "checkmark")
+                .font(.system(size: 15, weight: .bold))
+                .foregroundStyle(Color.brandBlue)
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 8)
+        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.bMint))
+        .accessibilityElement(children: .combine)
+    }
+
+    /// Bovary stops the member on the way out: another offer is coming.
+    private var waitView: some View {
+        ZStack {
+            Color.cream.ignoresSafeArea()
+            VStack(spacing: 18) {
+                Mascot(size: 150, pose: "gift2")
+                Text(tr("Wait, I have another offer for you!"))
+                    .font(.slab(30))
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .rise(0.1)
+            }
+            .padding(.horizontal, OnboardingLayout.side)
+        }
     }
 
     private func buy(_ quote: PlanQuote, paywall: String) {
