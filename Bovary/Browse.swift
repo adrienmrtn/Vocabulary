@@ -65,36 +65,34 @@ struct FilterChips<Option: Hashable>: View {
 
 /// What the Explore tab shows: everything, or one kind of content.
 enum ExploreFilter: String, CaseIterable, Hashable {
-    case all, topics, words, speeches, quotes
+    case words, speeches, quotes, expressions
 
     /// A key of the strings files.
     var title: String {
         switch self {
-        case .all: return "All"
-        case .topics: return "Topics"
         case .words: return "Words"
         case .speeches: return "Speeches"
         case .quotes: return "Quotes"
+        case .expressions: return "Expressions"
         }
     }
 
-    var art: String? {
+    var art: String {
         switch self {
-        case .all: return nil
-        case .topics: return "obj_books"
         case .words: return Lesson.Kind.word.art
         case .speeches: return Lesson.Kind.speech.art
         case .quotes: return Lesson.Kind.quote.art
+        case .expressions: return "obj_bubble"
         }
     }
 
-    /// The kind of lesson listed, for the filters that list lessons.
+    /// The kind of lesson listed, for the sections made of lessons.
     var kind: Lesson.Kind? {
         switch self {
         case .words: return .word
         case .speeches: return .speech
         case .quotes: return .quote
-        default: return nil
+        case .expressions: return nil
         }
     }
 }

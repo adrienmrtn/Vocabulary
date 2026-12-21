@@ -280,7 +280,7 @@ struct FloatingTabBar: View {
     @Binding var selection: Int
 
     private static let items: [(title: String, symbol: String)] = [
-        ("Words", "house"), ("Topics", "square.grid.2x2"), ("Practice", "graduationcap"),
+        ("Words", "house"), ("Explore", "square.grid.2x2"), ("Practice", "graduationcap"),
         ("Stats", "chart.bar"), ("Profile", "person")
     ]
 
