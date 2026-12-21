@@ -245,12 +245,12 @@ struct SecretsPage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 0) {
-                    WordWall()
-                        .padding(.top, 8)
+                    WordWall(tile: 78, spacing: 10)
+                        .padding(.top, 14)
                         .rise(0.05)
                     VStack(spacing: 12) {
                         Text(tr("Discover the secrets of your language every day"))
-                            .font(.slab(31))
+                            .font(.slab(28))
                             .multilineTextAlignment(.center)
                             .fixedSize(horizontal: false, vertical: true)
                             .rise(0.25)
@@ -262,7 +262,7 @@ struct SecretsPage: View {
                             .rise(0.35)
                     }
                     .padding(.horizontal, OnboardingLayout.side)
-                    .padding(.top, 24)
+                    .padding(.top, 18)
                     HStack(spacing: 12) {
                         fact(BovaryFacts.lessons, tr("stories of words and speeches")) {
                             Image("obj_openbook").resizable().scaledToFit()
@@ -272,7 +272,7 @@ struct SecretsPage: View {
                         }
                     }
                     .padding(.horizontal, OnboardingLayout.side)
-                    .padding(.top, 22)
+                    .padding(.top, 18)
                     .rise(0.5)
                 }
                 .padding(.bottom, OnboardingLayout.gap)
@@ -545,11 +545,12 @@ struct SpeechesPage: View {
                             .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
                             .shadow(color: Color.blueDark.opacity(0.22), radius: 10, y: 6)
                             .rotationEffect(.degrees(-4))
-                            .offset(y: 120)
+                            .offset(y: -138)
                             .zIndex(3)
                             .transition(.scale(scale: 0.4).combined(with: .opacity))
                     }
                 }
+                .padding(.top, 34)
                 .frame(height: 330)
                 .frame(maxWidth: .infinity)
                 .accessibilityHidden(true)
