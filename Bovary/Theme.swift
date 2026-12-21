@@ -19,26 +19,26 @@ extension Color {
     // as accents. The older names are kept so every screen takes the colours.
     static let cream = Color.white
     static let ink = Color(hex: 0x2D2C2B)
-    /// The colour of what can be done.
-    static let brandBlue = Color(hex: 0x0061EF)
+    /// The colour of what can be done: the blue of the app icon.
+    static let brandBlue = Color(hex: 0x3259AE)
     /// The under-lip of a blue button, and blue text on a mist ground.
-    static let blueDark = Color(hex: 0x0045B5)
+    static let blueDark = Color(hex: 0x22408A)
     /// The soft fill that goes with the blue.
-    static let blueTint = Color(hex: 0xEAF2FF)
+    static let blueTint = Color(hex: 0xEAEFFA)
     static let line = Color(hex: 0xEFE8E3)
     /// The under-lip of a card button.
     static let lip = Color(hex: 0xE4DAD4)
     static let muted = Color(hex: 0x5C5753)
-    static let bTeal = Color(hex: 0x0061EF)
-    static let deepTeal = Color(hex: 0x0061EF)
-    static let bMint = Color(hex: 0xDCEBFF)
+    static let bTeal = Color(hex: 0x3259AE)
+    static let deepTeal = Color(hex: 0x3259AE)
+    static let bMint = Color(hex: 0xDCE4F6)
     static let accentPink = Color(hex: 0xFF5BAC)
-    static let violet = Color(hex: 0x0045B5)
+    static let violet = Color(hex: 0x22408A)
     /// The warm ground of cards, round buttons and capsules.
     static let mist = Color(hex: 0xF9F4F2)
     /// The sky of the headers and its clouds.
-    static let skyBlue = Color(hex: 0x0B74E5)
-    static let skyLight = Color(hex: 0x4D9DF2)
+    static let skyBlue = Color(hex: 0x3A62B8)
+    static let skyLight = Color(hex: 0x6F8FD6)
     static let cloud = Color(hex: 0xFFD3E4)
     static let sunYellow = Color(hex: 0xFFB000)
 }

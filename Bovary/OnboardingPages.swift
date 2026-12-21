@@ -1932,7 +1932,7 @@ private struct NovelCover: View {
                                    bottomTrailingRadius: 14, topTrailingRadius: 14)
                 .fill(Color.deepTeal)
                 .overlay(alignment: .leading) {
-                    Rectangle().fill(Color(hex: 0x0045B5)).frame(width: 6)
+                    Rectangle().fill(Color.blueDark).frame(width: 6)
                 }
                 .clipShape(UnevenRoundedRectangle(topLeadingRadius: 6, bottomLeadingRadius: 6,
                                                   bottomTrailingRadius: 14, topTrailingRadius: 14))

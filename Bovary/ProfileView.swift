@@ -437,8 +437,15 @@ struct IconTile: View {
     var body: some View {
         GeometryReader { proxy in
             let radius = proxy.size.width * 0.23
-            IconOptions.backgrounds[background].color
-                .overlay(Image(IconOptions.characters[character].image).resizable().scaledToFit())
+            // The icon the app ships with is its own drawing, not a character on a ground.
+            Group {
+                if character == 0 && background == 0 {
+                    Image("icon_default").resizable().scaledToFill()
+                } else {
+                    IconOptions.backgrounds[background].color
+                        .overlay(Image(IconOptions.characters[character].image).resizable().scaledToFit())
+                }
+            }
                 .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
                 .overlay(
                     RoundedRectangle(cornerRadius: radius, style: .continuous)
