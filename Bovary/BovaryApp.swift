@@ -115,6 +115,63 @@ struct MainTabView: View {
     /// The tabs' names in the analytics.
     static let names = [0: "words", 1: "topics", 2: "practice", 3: "duels", 4: "profile"]
 
+    /// A screen CI opens over the tabs for its screenshots.
+    @ViewBuilder
+    private func screenshotScreen(_ id: String) -> some View {
+        switch id {
+        case "league": LeagueView()
+        case "delete": DeleteAccountScreen()
+        case "level": LevelPlayView(level: 1) { shot = nil }
+        case "levels": LevelPathView()
+        case "levelresult":
+            LevelResultView(level: 4, results: [true, true, false, true, true, true, false, true], stars: 2,
+                            earned: 60, words: Array(Catalog.all.prefix(8)),
+                            onNext: {}, onRetry: {}, onClose: { shot = nil })
+        case "feedquiz":
+            FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)], kind: .recall),
+                         theme: AppTheme.at(0))
+                .background(Color.cream.ignoresSafeArea())
+        case "feedguess":
+            FeedQuizPage(quiz: FeedQuiz(slot: 2, word: Catalog.all[min(40, Catalog.all.count - 1)], kind: .guess),
+                         theme: AppTheme.at(0))
+                .background(Color.cream.ignoresSafeArea())
+        case "expression":
+            if let idiom = ExpressionCatalog.all.dropFirst().first {
+                ExpressionPage(item: idiom, theme: AppTheme.at(0)) {}
+                    .background(Color.cream.ignoresSafeArea())
+            }
+        case "story":
+            if let idiom = ExpressionCatalog.all.dropFirst().first {
+                ExpressionStoryView(item: idiom)
+            }
+        case "storyend":
+            if let idiom = ExpressionCatalog.all.dropFirst().first {
+                ExpressionStoryView(item: idiom, openAll: true)
+            }
+        case "lesson":
+            // "-screenshotLessonID effroi" shows that lesson instead of the first.
+            let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
+            if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.first {
+                LessonPage(lesson: lesson) {}
+                    .ignoresSafeArea()
+            }
+        case "lessonread":
+            if let lesson = LessonCatalog.all.first {
+                LessonView(lesson: lesson)
+            }
+        case "lessonend":
+            let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
+            if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.dropFirst().first {
+                LessonView(lesson: lesson, openAll: true)
+            }
+        case "trialgift": TrialFlow(onFinish: {}, start: .gift)
+        case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
+        case "trialtimeline": TrialFlow(onFinish: {}, start: .timeline)
+        case "trialpaywall", "trialexit": TrialFlow(onFinish: {}, start: .paywall)
+        default: EmptyView()
+        }
+    }
+
     var body: some View {
         // Since 1.0.2 the tabs are switched by a floating bar of Bovary's own;
         // the system's bar stays hidden on every tab.
@@ -162,60 +219,7 @@ struct MainTabView: View {
             if let screen = UserDefaults.standard.string(forKey: "screenshotScreen") { shot = screen }
         }
         .sheet(item: Binding(get: { shot.map(ScreenshotScreen.init) }, set: { shot = $0?.id })) { screen in
-            NavigationStack {
-                switch screen.id {
-                case "league": LeagueView()
-                case "delete": DeleteAccountScreen()
-                case "level": LevelPlayView(level: 1) { shot = nil }
-                case "levels": LevelPathView()
-                case "levelresult":
-                    LevelResultView(level: 4, results: [true, true, false, true, true, true, false, true], hearts: 1,
-                                    earned: 60, words: Array(Catalog.all.prefix(8)),
-                                    onNext: {}, onRetry: {}, onClose: { shot = nil })
-                case "feedquiz":
-                    FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)], kind: .recall),
-                                 theme: AppTheme.at(0))
-                        .background(Color.cream.ignoresSafeArea())
-                case "feedguess":
-                    FeedQuizPage(quiz: FeedQuiz(slot: 2, word: Catalog.all[min(40, Catalog.all.count - 1)], kind: .guess),
-                                 theme: AppTheme.at(0))
-                        .background(Color.cream.ignoresSafeArea())
-                case "expression":
-                    if let idiom = ExpressionCatalog.all.dropFirst().first {
-                        ExpressionPage(item: idiom, theme: AppTheme.at(0)) {}
-                            .background(Color.cream.ignoresSafeArea())
-                    }
-                case "story":
-                    if let idiom = ExpressionCatalog.all.dropFirst().first {
-                        ExpressionStoryView(item: idiom)
-                    }
-                case "storyend":
-                    if let idiom = ExpressionCatalog.all.dropFirst().first {
-                        ExpressionStoryView(item: idiom, openAll: true)
-                    }
-                case "lesson":
-                    // "-screenshotLessonID effroi" shows that lesson instead of the first.
-                    let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
-                    if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.first {
-                        LessonPage(lesson: lesson) {}
-                            .ignoresSafeArea()
-                    }
-                case "lessonread":
-                    if let lesson = LessonCatalog.all.first {
-                        LessonView(lesson: lesson)
-                    }
-                case "lessonend":
-                    let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID")
-                    if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.dropFirst().first {
-                        LessonView(lesson: lesson, openAll: true)
-                    }
-                case "trialgift": TrialFlow(onFinish: {}, start: .gift)
-                case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
-                case "trialtimeline": TrialFlow(onFinish: {}, start: .timeline)
-                case "trialpaywall", "trialexit": TrialFlow(onFinish: {}, start: .paywall)
-                default: EmptyView()
-                }
-            }
+            NavigationStack { screenshotScreen(screen.id) }
         }
         .fullScreenCover(item: $league.outcome) { outcome in
             LeagueOutcomeView(outcome: outcome) { league.outcome = nil }
