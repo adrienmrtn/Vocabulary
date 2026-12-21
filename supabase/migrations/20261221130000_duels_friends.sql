@@ -497,34 +497,6 @@ BEGIN
 END;
 $$;
 
--- The friends with their presence, for the list in the Duels tab.
-CREATE OR REPLACE FUNCTION public.duel_friends_presence()
-RETURNS jsonb
-LANGUAGE plpgsql
-STABLE
-SECURITY DEFINER
-SET search_path TO 'public'
-AS $$
-DECLARE
-  uid uuid := auth.uid();
-BEGIN
-  IF uid IS NULL THEN
-    RAISE EXCEPTION 'not_authenticated';
-  END IF;
-  RETURN coalesce((
-    SELECT jsonb_agg(jsonb_build_object(
-      'user_id', f.fid,
-      'online', public.duel_is_online(f.fid),
-      'can_challenge', public.duel_can_challenge(f.fid)
-    ))
-    FROM (
-      SELECT CASE WHEN x.user_id = uid THEN x.friend_id ELSE x.user_id END AS fid
-      FROM public.friendships x WHERE x.user_id = uid OR x.friend_id = uid
-    ) f
-  ), '[]'::jsonb);
-END;
-$$;
-
 -- One question for the app: the prompt key and the text in the pool's language.
 CREATE OR REPLACE FUNCTION public.duel_question_json(q public.duel_questions)
 RETURNS jsonb
@@ -690,55 +662,6 @@ BEGIN
     result := result || substr(alphabet, 1 + floor(random() * 36)::int, 1);
   END LOOP;
   RETURN result;
-END;
-$$;
-
--- add_friend_by_handle
-CREATE OR REPLACE FUNCTION public.add_friend_by_handle(target_handle text)
-RETURNS uuid
-LANGUAGE plpgsql
-SECURITY DEFINER
-SET search_path TO 'public'
-AS $$
-DECLARE
-  uid uuid := auth.uid();
-  cleaned text;
-  friend uuid;
-  a uuid;
-  b uuid;
-BEGIN
-  IF uid IS NULL THEN
-    RAISE EXCEPTION 'not_authenticated';
-  END IF;
-
-  cleaned := lower(btrim(coalesce(target_handle, '')));
-  cleaned := regexp_replace(cleaned, '^@+', '');
-  cleaned := regexp_replace(cleaned, '[^a-z0-9]', '', 'g');
-
-  IF cleaned = '' THEN
-    RAISE EXCEPTION 'invalid_handle';
-  END IF;
-
-  SELECT p.user_id INTO friend
-  FROM public.friend_handles p
-  WHERE p.handle = cleaned;
-
-  IF friend IS NULL THEN
-    RAISE EXCEPTION 'user_not_found';
-  END IF;
-
-  IF friend = uid THEN
-    RAISE EXCEPTION 'cannot_add_self';
-  END IF;
-
-  a := LEAST(uid, friend);
-  b := GREATEST(uid, friend);
-
-  INSERT INTO public.friendships (user_id, friend_id)
-  VALUES (a, b)
-  ON CONFLICT (user_id, friend_id) DO NOTHING;
-
-  RETURN friend;
 END;
 $$;
 
@@ -1091,14 +1014,17 @@ END;
 $$;
 
 -- duel_friends_leaderboard
-CREATE OR REPLACE FUNCTION public.duel_friends_leaderboard()
+DROP FUNCTION IF EXISTS public.duel_friends_leaderboard();
+CREATE FUNCTION public.duel_friends_leaderboard()
 RETURNS TABLE (
   user_id uuid,
   handle text,
   avatar_id text,
   trophies int,
   league_position int,
-  is_me boolean
+  is_me boolean,
+  online boolean,
+  can_challenge boolean
 )
 LANGUAGE plpgsql
 STABLE
@@ -1126,7 +1052,9 @@ BEGIN
     p.avatar_id,
     coalesce(dp.trophies, 0),
     public.duel_league_position(coalesce(dp.trophies, 0)),
-    c.id = uid
+    c.id = uid,
+    c.id <> uid AND public.duel_is_online(c.id),
+    c.id <> uid AND public.duel_can_challenge(c.id)
   FROM cohort c
   JOIN public.friend_handles p ON p.user_id = c.id
     LEFT JOIN public.duel_profiles dp ON dp.user_id = c.id
@@ -2631,9 +2559,9 @@ DECLARE
     'duel_friends_leaderboard', 'duel_ping', 'duel_go_offline', 'duel_invite_friend',
     'duel_invite_status', 'duel_invite_cancel', 'duel_invite_respond', 'duel_friend_state',
     'duel_friend_answer', 'duel_friend_leave', 'duel_friend_pick', 'duel_set_language',
-    'duel_friends_presence', 'friend_profile', 'friend_my_handle', 'friend_report_stats',
+    'friend_profile', 'friend_my_handle', 'friend_report_stats',
     'friends_leaderboard', 'send_friend_request', 'respond_friend_request', 'cancel_friend_request',
-    'pending_friend_requests', 'outgoing_pending_handles', 'remove_friend', 'add_friend_by_handle',
+    'pending_friend_requests', 'outgoing_pending_handles', 'remove_friend',
     'update_my_handle'];
   all_names text[] := ARRAY[
     'random_handle_base', 'normalize_handle_base', 'allocate_unique_handle', 'handle_is_allowed',
