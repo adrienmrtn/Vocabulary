@@ -71,11 +71,16 @@ object Progression {
         noteGoal()
     }
 
-    val todayPoints: Int
-        get() {
-            val day = Days.today()
-            return (ledger[day.toString()] ?: 0) + UserStore.state.history.count { localDay(it.seenAt) == day } * PER_WORD_READ
-        }
+    val todayPoints: Int get() = pointsOn(Days.today())
+
+    private fun pointsOn(day: LocalDate): Int =
+        (ledger[day.toString()] ?: 0) + UserStore.state.history.count { localDay(it.seenAt) == day } * PER_WORD_READ
+
+    /** The points of each of the last [count] days, today's last. */
+    fun lastDays(count: Int): List<Int> {
+        val today = Days.today()
+        return (count - 1 downTo 0).map { pointsOn(today.minusDays(it.toLong())) }
+    }
 
     /** From 0 to 1. */
     val todayFraction: Float get() = (todayPoints.toFloat() / maxOf(goal, 1)).coerceAtMost(1f)
