@@ -106,6 +106,10 @@ jobs:
           find ~/.maestro/tests -name '*.png' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
           find ~/.maestro/tests -name 'maestro.log' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
           cd "$RUNNER_TEMP/results"
+          # GitHub refuses files over 100 MB: only the end of a long log goes to the branch.
+          for f in logcat.txt maestro.log; do
+            if [ -f "$f" ]; then tail -c 20000000 "$f" > "$f.end" && mv "$f.end" "$f"; fi
+          done
           printf 'Run %s on %s (%s)\n' "$GITHUB_RUN_ID" "$GITHUB_REF_NAME" "$GITHUB_SHA" > RUN.txt
           git init -q -b ci/android-smoke-results
           git config user.name "github-actions"
