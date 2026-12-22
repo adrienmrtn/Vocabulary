@@ -127,7 +127,7 @@ private object FeedMemory {
         position = 0
         page = 0
         opened = null
-        FeedBars.onPicture = items.firstOrNull() is FeedItem.OfLesson
+        FeedBars.lesson = (items.firstOrNull() as? FeedItem.OfLesson)?.lesson
         words.firstOrNull()?.let { UserStore.markSeen(it.text) }
     }
 
@@ -195,7 +195,7 @@ fun WordsView() {
             key(memory.loaded) { Feed(theme) }
         }
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Crossfade(FeedBars.onPicture && memory.words.isNotEmpty(), animationSpec = tween(250), label = "bar") { onPicture ->
+            Crossfade(FeedBars.lesson != null && memory.words.isNotEmpty(), animationSpec = tween(250), label = "bar") { onPicture ->
                 if (onPicture) LessonTopBar() else TopBar(theme, filterId, memory.position, memory.words.size)
             }
             // The day before the free trial ends, and on its last day.
@@ -225,7 +225,7 @@ private fun Feed(theme: AppTheme) {
     val hint = memory.swipes.value < 3
 
     LaunchedEffect(pager) {
-        snapshotFlow { latest[pager.currentPage]?.base is FeedItem.OfLesson }.collect { FeedBars.onPicture = it }
+        snapshotFlow { (latest[pager.currentPage]?.base as? FeedItem.OfLesson)?.lesson }.collect { FeedBars.lesson = it }
     }
     LaunchedEffect(pager) {
         var first = true

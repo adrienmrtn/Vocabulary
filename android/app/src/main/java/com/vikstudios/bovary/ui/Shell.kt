@@ -152,7 +152,7 @@ fun MainTabs() {
     val feedRoot = tab == 0 && stack.isEmpty()
     val darkGround = feedRoot && AppTheme.at(Settings.theme.value).ground.luminance() < 0.5f
     // A lesson's picture runs under the status bar alone, until a sheet covers it.
-    val underPicture = feedRoot && FeedBars.onPicture && Nav.sheets.isEmpty()
+    val underPicture = feedRoot && FeedBars.darkOnTop && Nav.sheets.isEmpty()
     SystemBarIcons(darkContent = !darkGround && !underPicture, darkNavigation = !darkGround || underPicture)
     val whole = stack.lastOrNull() is Screen.Game || !TabBarState.visible
 

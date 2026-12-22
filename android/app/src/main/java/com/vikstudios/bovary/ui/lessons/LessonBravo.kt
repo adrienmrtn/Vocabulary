@@ -26,7 +26,6 @@ import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.ThumbUp
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
-import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -66,6 +65,7 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.feed.FeedSpacer
 import com.vikstudios.bovary.ui.feed.FitColumn
 import com.vikstudios.bovary.ui.feed.shareText
@@ -92,7 +92,8 @@ internal fun LessonBravo(lesson: Lesson, done: () -> Unit) {
     val lemma = lesson.id.takeIf { lesson.isWord && Catalog.word(it) != null }
     val favorite = if (lemma != null) UserStore.isFavorite(lemma) else LessonProgress.isLiked(lesson.id)
     val thumbsUp = LessonProgress.isThumbsUp(lesson.id)
-    val shown = remember { Animatable(0f) }
+    val still = reducedMotion
+    val shown = remember { Animatable(if (still) 1f else 0f) }
     LaunchedEffect(Unit) { shown.animateTo(1f, spring(dampingRatio = 0.6f, stiffness = 158f)) }
 
     Box(Modifier.fillMaxSize().semantics { paneTitle = tr("Lesson complete") }) {
@@ -169,6 +170,6 @@ private fun KeepButton(title: String, icon: ImageVector, on: Boolean, tint: Colo
         Icon(icon, null, tint = if (on) Color.White else tint,
             modifier = Modifier.size(20.dp).graphicsLayer { scaleX = bounce; scaleY = bounce })
         FitText(tr(title), sans(15, FontWeight.SemiBold), if (on) Color.White else Palette.ink,
-            Modifier.weight(1f, fill = false), minScale = 0.7f)
+            Modifier.weight(1f, fill = false), minScale = 0.7f, maxLines = 2)
     }
 }

@@ -49,6 +49,7 @@ import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.DiscountWindow
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.FeedFilter
+import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.AppTheme
@@ -57,16 +58,19 @@ import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.lessons.isDarkOnTop
 import com.vikstudios.bovary.ui.onboarding.clock
 import com.vikstudios.bovary.ui.sans
 import kotlin.math.max
 import kotlin.math.min
 import kotlinx.coroutines.delay
 
-/** What the shell needs to know of the feed: a lesson's picture runs under the status bar, whose icons then turn white. */
+/** What runs under the bars of the feed: a lesson's picture, when one is on screen. */
 object FeedBars {
-    var onPicture by mutableStateOf(false)
-        internal set
+    internal var lesson by mutableStateOf<Lesson?>(null)
+
+    /** The status bar's icons turn white over a photograph. */
+    val darkOnTop: Boolean get() = lesson?.isDarkOnTop == true
 }
 
 /** The feed's options on the leading side, where the member is in the middle, the crown on the trailing side. */

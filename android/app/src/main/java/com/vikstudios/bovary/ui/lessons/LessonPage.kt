@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -160,6 +159,9 @@ fun LessonPage(lesson: Lesson, lemma: String? = null, hint: Boolean = false, ope
     }
 }
 
+/** Its picture calls for white icons over it: any but a drawing of the kit, which stands on a pale ground. */
+val Lesson.isDarkOnTop: Boolean get() = !hasPicture || !LessonPictures.isKitArt(cover)
+
 /** The picture under the status bar, ending on a curve, with like and share on its lower corner. */
 @Composable
 private fun Cover(lesson: Lesson, lemma: String?) {
@@ -169,10 +171,10 @@ private fun Cover(lesson: Lesson, lemma: String?) {
     }
     BoxWithConstraints(Modifier.fillMaxSize()) {
         LessonCover(lesson, Modifier.fillMaxSize().clip(arc)
-            // A veil under the status bar, so its white icons read on any picture.
+            // A veil under the status bar, so its white icons read on any photograph.
             .drawWithContent {
                 drawContent()
-                drawRect(Brush.verticalGradient(0f to Color.Black.copy(alpha = 0.4f), 1f to Color.Transparent,
+                if (lesson.isDarkOnTop) drawRect(Brush.verticalGradient(0f to Color.Black.copy(alpha = 0.4f), 1f to Color.Transparent,
                     endY = 96.dp.toPx()))
             }
             .clearAndSetSemantics { })
@@ -223,7 +225,7 @@ private fun Texts(lesson: Lesson, modifier: Modifier) {
         Column {
             // A word needs no line above it: the badge says what it is.
             if (!lesson.isWord && lesson.hand.isNotEmpty()) {
-                Text(lesson.hand, style = sans(15), color = Palette.muted, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(lesson.hand, style = sans(15), color = Palette.muted, maxLines = 2, overflow = TextOverflow.Ellipsis)
             }
             // A quotation stands between the language's quotation marks.
             FitText(if (lesson.kind == Lesson.QUOTE) Quotes.ensure(lesson.title) else lesson.title,
@@ -238,12 +240,10 @@ private fun Texts(lesson: Lesson, modifier: Modifier) {
         val definition = lesson.definition
         if (definition != null) {
             // The meaning first, in a word or two: the story waits in the lesson.
-            Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).background(Palette.blueTint, RoundedCornerShape(16.dp))) {
-                Box(Modifier.padding(vertical = 10.dp).width(4.dp).fillMaxHeight().background(Palette.brandBlue, CircleShape))
-                Text(definition, style = sans(19, FontWeight.Medium).copy(lineHeight = 26.sp), color = Palette.ink,
-                    maxLines = 4, overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.padding(start = 12.dp, end = 16.dp, top = 12.dp, bottom = 12.dp))
-            }
+            Text(definition, style = sans(19, FontWeight.Medium).copy(lineHeight = 26.sp), color = Palette.ink,
+                maxLines = 4, overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.fillMaxWidth().background(Palette.blueTint, RoundedCornerShape(16.dp)).leadingBar(10.dp)
+                    .padding(horizontal = 16.dp, vertical = 12.dp))
             Text(tr("Tap Start to discover its story"), style = sans(14), color = Palette.muted, maxLines = 2,
                 overflow = TextOverflow.Ellipsis)
         } else {

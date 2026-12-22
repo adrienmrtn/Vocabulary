@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
@@ -48,6 +47,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onGloballyPositioned
@@ -64,6 +67,8 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
@@ -294,32 +299,36 @@ private fun WordBlock(step: LessonStep) {
 /** The word's card, before its story: the word, how it sounds, what it means, and a sentence that uses it. */
 @Composable
 private fun IntroBlock(step: LessonStep) {
-    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).background(Palette.blueTint, RoundedCornerShape(24.dp))) {
-        Box(Modifier.padding(vertical = 18.dp).width(4.dp).fillMaxHeight().background(Palette.brandBlue, CircleShape))
-        Column(Modifier.padding(start = 16.dp, end = 20.dp, top = 20.dp, bottom = 20.dp).fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                FitImage("obj_openbook", Modifier.size(20.dp))
-                Kicker(trCapitals("Definition"), Palette.brandBlue)
-            }
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                FitText(step.word ?: "", slab(42), Palette.blueDark, Modifier.fillMaxWidth().semantics { heading() },
-                    textAlign = TextAlign.Start)
-                step.meta?.takeIf { it.isNotEmpty() }?.let { Text(it, style = sans(15), color = Palette.muted) }
-            }
-            step.text?.let {
-                Text(it, style = sans(20, FontWeight.Medium).copy(lineHeight = 28.sp), color = Palette.ink)
-            }
-            step.quote?.takeIf { it.isNotEmpty() }?.let { example ->
-                Column(Modifier.fillMaxWidth().background(Color.White, RoundedCornerShape(18.dp)).padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text(trCapitals("In a sentence"), style = sans(11, FontWeight.Bold).tracked(0.8), color = Palette.muted)
-                    Text(Quotes.wrap(example), color = Palette.ink,
-                        style = TextStyle(fontFamily = FontFamily.Serif, fontSize = 18.sp, lineHeight = 25.sp).readingItalic())
-                }
+    Column(Modifier.fillMaxWidth().background(Palette.blueTint, RoundedCornerShape(24.dp)).leadingBar(18.dp)
+        .padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            FitImage("obj_openbook", Modifier.size(20.dp))
+            Kicker(trCapitals("Definition"), Palette.brandBlue)
+        }
+        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            FitText(step.word ?: "", slab(42), Palette.blueDark, Modifier.fillMaxWidth().semantics { heading() },
+                textAlign = TextAlign.Start)
+            step.meta?.takeIf { it.isNotEmpty() }?.let { Text(it, style = sans(15), color = Palette.muted) }
+        }
+        step.text?.let {
+            Text(it, style = sans(20, FontWeight.Medium).copy(lineHeight = 28.sp), color = Palette.ink)
+        }
+        step.quote?.takeIf { it.isNotEmpty() }?.let { example ->
+            Column(Modifier.fillMaxWidth().background(Color.White, RoundedCornerShape(18.dp)).padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(trCapitals("In a sentence"), style = sans(11, FontWeight.Bold).tracked(0.8), color = Palette.muted)
+                Text(Quotes.wrap(example), color = Palette.ink,
+                    style = TextStyle(fontFamily = FontFamily.Serif, fontSize = 18.sp, lineHeight = 25.sp).readingItalic())
             }
         }
     }
+}
+
+/** A bar in the brand's blue down the leading side of a card, drawn so it takes the height of what the card holds. */
+fun Modifier.leadingBar(inset: Dp): Modifier = drawBehind {
+    val wide = 4.dp.toPx()
+    val x = if (layoutDirection == LayoutDirection.Rtl) size.width - wide else 0f
+    drawRoundRect(Palette.brandBlue, Offset(x, inset.toPx()), Size(wide, size.height - 2 * inset.toPx()), CornerRadius(wide / 2))
 }
 
 /**
