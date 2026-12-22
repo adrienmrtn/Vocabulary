@@ -97,6 +97,7 @@ import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.MedalBannerHost
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.duels.social.DuelInviteBannerHost
+import com.vikstudios.bovary.ui.feed.FeedBars
 import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.ui.profile.LeagueOutcomeView
 import kotlin.math.roundToInt
@@ -150,7 +151,9 @@ fun MainTabs() {
     // system bars' icons turn light over it, dark everywhere else.
     val feedRoot = tab == 0 && stack.isEmpty()
     val darkGround = feedRoot && AppTheme.at(Settings.theme.value).ground.luminance() < 0.5f
-    SystemBarIcons(darkContent = !darkGround, darkNavigation = !darkGround)
+    // A lesson's picture runs under the status bar alone, until a sheet covers it.
+    val underPicture = feedRoot && FeedBars.onPicture && Nav.sheets.isEmpty()
+    SystemBarIcons(darkContent = !darkGround && !underPicture, darkNavigation = !darkGround || underPicture)
     val whole = stack.lastOrNull() is Screen.Game || !TabBarState.visible
 
     // What follows the app coming and going: the week's league, the medals, the friends' green dot.
