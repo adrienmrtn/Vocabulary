@@ -12420,13 +12420,13 @@
   "title": "Io vi esorto alle storie",
   "hand": "Ugo Foscolo, 1809",
   "hook": "Un poeta sale in cattedra all'università di Pavia. **Invece di una lezione, rivolge un appello a un popolo che non ha ancora uno Stato.**",
-  "cover": "lesson_togatus",
+  "cover": "lesson_t_foscolo",
   "steps": [
    {
     "type": "image",
-    "asset": "lesson_togatus",
-    "alt": "Statua di marmo di un uomo avvolto nella toga",
-    "caption": "Statua di un uomo in toga, I secolo · Metropolitan Museum of Art. Un oratore romano, per evocare l'eloquenza civile"
+    "asset": "lesson_t_foscolo",
+    "alt": "Ritratto dipinto: Ugo Foscolo, riccioli rosso-bruni, occhi azzurri e colletto bianco aperto, volge la testa verso destra sotto un cielo di tempesta.",
+    "caption": "Ugo Foscolo, dipinto di François-Xavier Fabre, 1813, Biblioteca Nazionale, Firenze · pubblico dominio · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12540,13 +12540,13 @@
   "title": "Senza Patria voi non avete nome",
   "hand": "Giuseppe Mazzini, 1860",
   "hook": "Un esule scrive agli operai italiani. **Non parla loro di diritti, ma di doveri, e il primo dovere è la Patria.**",
-  "cover": "lesson_patrie",
+  "cover": "lesson_t_mazzini",
   "steps": [
    {
     "type": "image",
-    "asset": "lesson_patrie",
-    "alt": "Incisione: una piazza con folla, fumo di cannone e cavalieri",
-    "caption": "*Proclamazione della patria in pericolo*, luglio 1792 · Biblioteca del Congresso. Un popolo in armi, per illustrare l'idea di patria"
+    "asset": "lesson_t_mazzini",
+    "alt": "Vecchia fotografia nella finestra ad arco di un album, con filetti dorati: Giuseppe Mazzini, con la barba e vestito di scuro, siede con le mani incrociate.",
+    "caption": "Giuseppe Mazzini, fotografia su carta albuminata, 1860-1862 · pubblico dominio · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12597,13 +12597,13 @@
   "title": "Libera Chiesa in libero Stato",
   "hand": "Camillo Benso di Cavour, 1861",
   "hook": "Il Regno d'Italia ha pochi giorni. **Il suo primo ministro dichiara che la capitale deve essere Roma, che è ancora del papa.**",
-  "cover": "lesson_p_azeglio",
+  "cover": "lesson_t_cavour",
   "steps": [
    {
     "type": "image",
-    "asset": "lesson_p_azeglio",
-    "alt": "Ritratto di Massimo d'Azeglio",
-    "caption": "Massimo d'Azeglio, predecessore di Cavour alla guida del governo piemontese · Francesco Gonin · Wikimedia Commons. Per illustrare"
+    "asset": "lesson_t_cavour",
+    "alt": "Ritratto dipinto: Camillo di Cavour, capelli rossicci, occhialini tondi e barba sotto il mento, guarda da uno sfondo scuro.",
+    "caption": "Camillo Benso di Cavour, dipinto di Antonio Ciseri, XIX secolo · pubblico dominio · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12659,13 +12659,13 @@
   "title": "Preparate il discorso funebre",
   "hand": "Giacomo Matteotti, 1924",
   "hook": "Un deputato socialista parla per ore alla Camera, interrotto di continuo dalle urla. **Denuncia le violenze delle elezioni. Undici giorni dopo viene rapito.**",
-  "cover": "lesson_peroraison",
+  "cover": "lesson_t_matteotti",
   "steps": [
    {
     "type": "image",
-    "asset": "lesson_peroraison",
-    "alt": "Litografia: in un tribunale, un avvocato in toga alza il braccio in piena arringa",
-    "caption": "Honoré Daumier, *Una perorazione alla Demostene*, 1847 · Metropolitan Museum of Art. Un oratore del XIX secolo, per illustrare"
+    "asset": "lesson_t_matteotti",
+    "alt": "Ritratto color seppia: Giacomo Matteotti, giovane, fronte alta e colletto bianco, ci guarda dritto; la sua firma attraversa la giacca.",
+    "caption": "Giacomo Matteotti, cartolina con firma in facsimile, prima del luglio 1924 · pubblico dominio · Wikimedia Commons"
    },
    {
     "type": "title",
