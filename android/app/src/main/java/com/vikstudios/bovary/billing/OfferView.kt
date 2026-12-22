@@ -8,10 +8,12 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -37,35 +39,50 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.revenuecat.purchases.Package
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.billing.PinnedOffer
+import com.vikstudios.bovary.billing.PremiumFeatures
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.Speech
+import com.vikstudios.bovary.ui.components.pop
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.ui.sans
+import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 /**
  * The subscription offer, as `OfferView` on iOS since 1.0.2: one sentence on a
  * white page ("Try 3 days for free, then … per year"), with a single yearly
- * plan and a single button. The close button only shows after a few seconds;
- * closing shows the lower price, if there is one, for as long as its 24 hours last.
+ * plan and a single button. At the end of the onboarding the close button only
+ * shows after a few seconds; everywhere else it is there at once. Closing shows
+ * the lower price, if there is one, for as long as its 24 hours last.
+ *
+ * [pitch], for a gate, is the line that says what Premium opens there (a key,
+ * translated here): it comes above the free days and the list.
  */
 @Composable
-fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: String = "unknown") {
+fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: String = "unknown", pitch: String? = null) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var showMain by remember { mutableStateOf(false) }
-    var canClose by remember { mutableStateOf(false) }
+    // The one place where the way out comes late: inside the app it shows at once.
+    val onboarding = source == "onboarding"
+    var canClose by remember { mutableStateOf(!onboarding) }
     var busy by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
     var showDiscount by remember { mutableStateOf(false) }
@@ -90,6 +107,7 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
             "paywall" to paywall,
             "trial_eligible" to Subscriptions.trialEligible,
             "discount_seconds_left" to (DiscountWindow.remaining() / 1000).toInt(),
+            "discount_trial_days" to PlanQuote.discount?.trialDays,
         )
         if (item != null) {
             details["product"] = item.product.id
@@ -115,9 +133,9 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
         logView(if (discount) "discount" else "main")
     }
     LaunchedEffect(Unit) { Subscriptions.refresh() }
-    // The way out stays hidden for eight seconds.
     LaunchedEffect(Unit) {
-        delay(8_000)
+        if (canClose) return@LaunchedEffect
+        delay(7_000)
         canClose = true
     }
     DisposableEffect(Unit) {
@@ -212,12 +230,12 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
             else -> close()
         }
     }
-    Box(Modifier.fillMaxSize().background(Palette.cream).systemBarsPadding()) {
+    Box(Modifier.fillMaxSize().background(Palette.cream)) {
         AnimatedContent(discounted, transitionSpec = {
             (fadeIn(tween(450)) + scaleIn(tween(450), initialScale = 1.04f)) togetherWith fadeOut(tween(300))
         }, label = "discount") { showing ->
             if (showing && offer != null) {
-                DiscountView(offer, Subscriptions.plan?.let(::PlanQuote), busy,
+                DiscountView(offer, Subscriptions.plan?.let(::PlanQuote), busy, closeLate = onboarding,
                     buy = { quote -> quote.item?.let(::buy) }, decline = ::decline,
                     other = {
                         showDiscount = false
@@ -225,7 +243,7 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
                     },
                     restore = ::restore)
             } else {
-                MainPage(plan, trialDays, canClose, onClose = ::close, onBuy = ::buy, onContinue = onContinue,
+                MainPage(plan, trialDays, canClose, pitch, onClose = ::close, onBuy = ::buy, onContinue = onContinue,
                     onRestore = ::restore)
             }
         }
@@ -234,33 +252,42 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
     OfferAlert(message) { message = null }
 }
 
-/** Paywall A: one sentence in the middle of a white page, one button. */
+/** Paywall A: one sentence in the middle of a white page, one button. With a pitch, what Premium opens over it. */
 @Composable
 private fun MainPage(
     plan: Package?,
     trialDays: Int?,
     canClose: Boolean,
+    pitch: String?,
     onClose: () -> Unit,
     onBuy: (Package) -> Unit,
     onContinue: () -> Unit,
     onRestore: () -> Unit,
 ) {
-    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp).padding(bottom = 8.dp)) {
+    Column(Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = 20.dp).padding(bottom = 8.dp)) {
         Row { OfferCloseButton(canClose || plan == null, onClick = onClose) }
-        Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
-            Column(Modifier.verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
-                if (plan != null) {
-                    FitImage("iso_premium", Modifier.padding(bottom = 14.dp).size(200.dp).rise(0.08))
-                    OfferHeadline(trialDays, plan.price, plan.monthlyEquivalent, Modifier.padding(horizontal = 8.dp).rise(0.15),
-                        periodName = plan.periodName)
-                } else {
-                    Speech(tr("Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
+        if (plan != null && pitch != null) {
+            Pitch(pitch, trialDays, Modifier.weight(1f))
+            PinnedOffer(trialDays, plan.price, plan.monthlyEquivalent, Modifier.rise(0.3), plan.periodName)
+            Spacer(Modifier.height(8.dp))
+        } else {
+            Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+                Column(Modifier.verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
+                    if (plan != null) {
+                        FitImage("iso_premium", Modifier.padding(bottom = 14.dp).size(200.dp).rise(0.08))
+                        OfferHeadline(trialDays, plan.price, plan.monthlyEquivalent,
+                            Modifier.padding(horizontal = 8.dp).rise(0.15), periodName = plan.periodName)
+                    } else {
+                        Speech(tr("Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
+                    }
                 }
             }
         }
         if (plan != null) {
-            Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center,
-                modifier = Modifier.fillMaxWidth().padding(bottom = 14.dp))
+            if (pitch == null) {
+                Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().padding(bottom = 14.dp))
+            }
             SecuredLine()
             OfferBand {
                 ChunkyButton(if (trialDays == null) tr("Subscribe") else tr("Try for %@", plan.zeroPrice)) { onBuy(plan) }
@@ -272,34 +299,55 @@ private fun MainPage(
     }
 }
 
+/** What is locked at a gate, centred, the free days on a pill, then the lessons Premium opens. */
+@Composable
+private fun Pitch(pitch: String, trialDays: Int?, modifier: Modifier) {
+    Column(modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 6.dp),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Row(horizontalArrangement = Arrangement.spacedBy((-12).dp)) {
+            listOf("iso_debate", "obj_bubble", "iso_medal_expression").forEachIndexed { index, art ->
+                Box(Modifier.pop(0.05 + index * 0.08).size(74.dp).clip(CircleShape).background(Palette.mist)
+                    .border(4.dp, Color.White, CircleShape), contentAlignment = Alignment.Center) {
+                    FitImage(art, Modifier.size(48.dp))
+                }
+            }
+        }
+        Text(tr(pitch), style = slab(25).copy(lineHeight = 32.sp), color = Palette.ink, textAlign = TextAlign.Center,
+            modifier = Modifier.rise(0.1).semantics { heading() })
+        if (trialDays != null) GiftPill(tr("Free for %@ days", "$trialDays"), Modifier.rise(0.16))
+        PremiumFeatures(premiumFeatures.take(4), stagger = 0.2)
+    }
+}
+
 /**
  * The lower yearly price, for someone who closed the main offer: Bovary holds
- * out an open gift, with the time the price has left. The way out only appears
- * after five seconds; "Other" goes back to the regular offer.
+ * out an open gift, with the time the price has left. At the end of the
+ * onboarding only ([closeLate]), the way out comes after four seconds; "Other"
+ * goes back to the regular offer.
  */
 @Composable
 private fun DiscountView(
     offer: PlanQuote,
     regular: PlanQuote?,
     busy: Boolean,
+    closeLate: Boolean,
     buy: (PlanQuote) -> Unit,
     decline: () -> Unit,
     other: () -> Unit,
     restore: () -> Unit,
 ) {
-    var canDecline by remember { mutableStateOf(false) }
+    var canDecline by remember { mutableStateOf(!closeLate) }
     LaunchedEffect(Unit) {
         Haptics.success()
-        // The way out stays hidden for five seconds.
-        delay(5_000)
+        delay(4_000)
         canDecline = true
     }
     Box(Modifier.fillMaxSize()) {
         WelcomeDiscount(price = offer.price, regular = regular?.price, monthly = offer.monthly,
-            percent = regular?.let { offer.discount(it) } ?: 0, periodName = offer.periodName, busy = busy,
-            canClose = canDecline, onAccept = { buy(offer) }, onClose = decline, onRestore = restore,
+            percent = regular?.let { offer.discount(it) } ?: 0, periodName = offer.periodName,
+            trialDays = offer.trialDays, busy = busy, canClose = canDecline, onAccept = { buy(offer) }, onClose = decline, onRestore = restore,
             last = { OfferLink("Other", other) })
-        DiscountClock(Modifier.align(Alignment.TopCenter).padding(top = 14.dp))
+        DiscountClock(Modifier.align(Alignment.TopCenter).systemBarsPadding().padding(top = 14.dp))
     }
 }
 

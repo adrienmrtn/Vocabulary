@@ -39,6 +39,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -63,6 +64,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
@@ -405,6 +407,7 @@ internal fun MadeByPage(next: () -> Unit) {
     val activity = LocalContext.current.findActivity()
     LaunchedEffect(Unit) {
         delay(1400)
+        Analytics.track("rating_prompt", mapOf("from" to "onboarding"))
         activity?.let { ReviewPrompt.askInOnboarding(it) }
     }
     val seconds = rememberSeconds()
