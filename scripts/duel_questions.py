@@ -135,7 +135,7 @@ def clean(text):
     return re.sub(r"\s+", " ", text)
 
 
-BC_MARKERS = ["BC", "B.C", "av. J", "v. Chr", "a.C", "a. C", "紀元前", "ق.م", "p.n.e", "pr. n. l", "př. n. l",
+BC_MARKERS = ["BC", "B.C", "av. J", "v. Chr", "a.C", "a. C", "紀元前", "公元前", "ق.م", "p.n.e", "pr. n. l", "př. n. l",
               "до н", "f.Kr", "f. Kr", "eKr", "e.Kr", "eaa", "π.Χ", "לפנה", "î.Hr", "î. Hr", "pr. Kr", "M.Ö", "MÖ",
               "v.Chr", "f.v.t", "e.ä.a", "пр. н", "Kr. e", "i.e."]
 
@@ -143,7 +143,7 @@ BC_MARKERS = ["BC", "B.C", "av. J", "v. Chr", "a.C", "a. C", "紀元前", "ق.م
 def split_hand(hand):
     """'Martin Luther King, 1963' → ('Martin Luther King', 1963); BC and centuries give no year."""
     hand = clean(hand)
-    parts = re.split(r"\s*[,،、]\s*", hand)
+    parts = re.split(r"\s*[,،、，]\s*", hand)
     who = parts[0] if len(parts) > 1 else hand
     rest = " ".join(parts[1:]) if len(parts) > 1 else ""
     year = None
@@ -167,7 +167,7 @@ def source_author(source):
     """'Fyodor Dostoevsky, Crime and Punishment' → 'Fyodor Dostoevsky'."""
     if not source:
         return None
-    return clean(re.split(r"\s*[,،、]\s*", source)[0]) or None
+    return clean(re.split(r"\s*[,،、，]\s*", source)[0]) or None
 
 
 ASSETS = CONTENT / "Assets.xcassets"

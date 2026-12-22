@@ -4007,5 +4007,3463 @@
   "topics": [
    "literature"
   ]
+ },
+ {
+  "lemma": "usva",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈusʋɑ",
+  "definition": "Ohut, maan tai veden yllä leijuva sumu",
+  "example": "Aamulla usva peitti järven niin, että laiturin pää katosi näkyvistä.",
+  "synonyms": [
+   "sumu",
+   "utu",
+   "auer"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "auer",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈɑu̯er",
+  "definition": "Kuumalla säällä kaukomaisemaa pehmentävä ohut utu",
+  "example": "Heinäkuun auer sinersi vaarojen yllä koko iltapäivän.",
+  "synonyms": [
+   "utu",
+   "usva"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "routa",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈrou̯tɑ",
+  "definition": "Maaperän jäätyminen tai jäätynyt maakerros",
+  "example": "Routa nostatti pihatien laatat niin, ettei portti enää sulkeutunut.",
+  "synonyms": [],
+  "origin": "Samaa juurta on verbi roudata merkityksessä ’jäätyä’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "railo",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈrɑi̯lo",
+  "definition": "Jäähän auennut pitkä halkeama; kuvaannollisesti syvä erimielisyys",
+  "example": "Pilkkijät kiersivät railon kaukaa, vaikka jää näytti kestävältä.",
+  "synonyms": [
+   "halkeama",
+   "repeämä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "nietos",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈnie̯tos",
+  "definition": "Tuulen kasaama korkea lumikinos",
+  "example": "Auto oli kadonnut yön aikana valkoisen nietoksen alle.",
+  "synonyms": [
+   "kinos",
+   "lumikasa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "viima",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋiːmɑ",
+  "definition": "Kylmä, pureva ilmavirta",
+  "example": "Mereltä puhaltava viima sai matkustajat vetämään huput päähänsä.",
+  "synonyms": [
+   "kylmä tuuli",
+   "puhuri"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "vihuri",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋihuri",
+  "definition": "Äkillinen, lyhyt ja kova tuulenpuuska",
+  "example": "Vihuri vei sateenvarjon käsistäni keskellä siltaa.",
+  "synonyms": [
+   "puuska",
+   "tuulispää"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "tyven",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈtyʋen",
+  "definition": "Täysin tuuleton, liikkumaton",
+  "example": "Selkä oli niin tyven, että saaret näkyivät vedessä ylösalaisin.",
+  "synonyms": [
+   "tyyni",
+   "tuuleton"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "maininki",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmɑi̯niŋki",
+  "definition": "Tuulen tyynnyttyä jatkuva loiva, pitkä aalto",
+  "example": "Myrsky oli ohi, mutta mainingit keinuttivat venettä vielä aamulla.",
+  "synonyms": [
+   "aalto",
+   "laine"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "ulappa",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈulɑpːɑ",
+  "definition": "Avoin, laaja vesialue kaukana rannasta",
+  "example": "Purjevene pieneni pisteeksi ulapalle.",
+  "synonyms": [
+   "aava",
+   "selkä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "karikko",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkɑrikːo",
+  "definition": "Vedenalainen tai pintaa hipova kivinen matalikko; kuvaannollisesti vaaranpaikka",
+  "example": "Neuvottelut ajoivat karikolle heti ensimmäisessä palkkakysymyksessä.",
+  "synonyms": [
+   "matalikko",
+   "kari"
+  ],
+  "origin": "Johdos sanasta kari.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "business"
+  ]
+ },
+ {
+  "lemma": "poukama",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpou̯kɑmɑ",
+  "definition": "Pieni, suojaisa lahti",
+  "example": "Soudimme poukamaan syömään eväät tuulelta suojassa.",
+  "synonyms": [
+   "lahdelma",
+   "lahti"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "harju",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈhɑrju",
+  "definition": "Mannerjäätikön sulamisvesien kerrostama pitkä, kapea selänne",
+  "example": "Polku kulkee harjun lakea, ja järvi kimaltelee sen molemmin puolin.",
+  "synonyms": [
+   "selänne"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "kuru",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkuru",
+  "definition": "Jyrkkäseinäinen, kapea laakso",
+  "example": "Kurun pohjalla lunta riitti juhannukseen asti.",
+  "synonyms": [
+   "rotko",
+   "sola"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "korpi",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkorpi",
+  "definition": "Syrjäinen, synkkä metsä; suotyyppinä kosteapohjainen kuusimetsä",
+  "example": "Mökki on niin syvällä korvessa, ettei puhelimeen saa kenttää.",
+  "synonyms": [
+   "erämaa",
+   "salo"
+  ],
+  "origin": "Vanha itämerensuomalainen sana; viron vastine on kõrb.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "lehto",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈlehto",
+  "definition": "Rehevä, multavapohjainen lehtimetsä",
+  "example": "Toukokuussa lehto on valkoisenaan vuokkoja.",
+  "synonyms": [
+   "lehtimetsä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "salo",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsɑlo",
+  "definition": "Laaja, asumaton metsäseutu",
+  "example": "Hirvi katosi salon hämärään ääntäkään päästämättä.",
+  "synonyms": [
+   "korpi",
+   "erämaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "hete",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈhete",
+  "definition": "Upottava lähteensilmä tai suonpaikka",
+  "example": "Hete näytti kiinteältä sammalikolta, kunnes saapas upposi siihen.",
+  "synonyms": [
+   "lähde",
+   "silmäke"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "pälvi",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpælʋi",
+  "definition": "Lumesta sulanut paljas kohta maassa",
+  "example": "Ensimmäiset leskenlehdet kurkistivat etelärinteen pälvestä.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "riite",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈriːte",
+  "definition": "Vastajäätynyt, hyvin ohut jääkerros",
+  "example": "Lahdenpohja oli yöllä vetänyt riitteen, joka helisi airojen alla.",
+  "synonyms": [
+   "jääkalvo"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "sohjo",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsohjo",
+  "definition": "Vetinen, puoliksi sulanut lumi tai jää",
+  "example": "Bussi roiskautti sohjot suoraan vaaleille housuilleni.",
+  "synonyms": [
+   "loska",
+   "hyhmä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "hyhmä",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈhyhmæ",
+  "definition": "Vedessä ajelehtiva puuromainen jääsohjo",
+  "example": "Joki työnsi hyhmää niin sakeana, että lautta jäi rantaan.",
+  "synonyms": [
+   "suppo",
+   "sohjo"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "kelo",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkelo",
+  "definition": "Pystyyn kuollut ja kuivunut, harmaantunut mänty",
+  "example": "Kelo oli seissyt kankaalla kauemmin kuin kukaan kylässä muisti.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "naava",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈnɑːʋɑ",
+  "definition": "Vanhojen puiden oksilla riippuva harmaanvihreä jäkälä",
+  "example": "Naava kertoo, että metsässä on yhä puhdas ilma.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "aarniometsä",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈɑːrnioˌmetsæ",
+  "definition": "Ihmisen koskematon ikivanha metsä",
+  "example": "Aarniometsässä kaatunut puu saa lahota rauhassa vuosikymmeniä.",
+  "synonyms": [
+   "ikimetsä",
+   "luonnonmetsä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "lainehtia",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈlɑi̯nehtiɑ",
+  "definition": "Aaltoilla pehmeästi kuin vesi",
+  "example": "Kypsä ohra lainehti tuulessa tien molemmin puolin.",
+  "synonyms": [
+   "aaltoilla",
+   "keinua"
+  ],
+  "origin": "Johdos sanasta laine.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "viheriöidä",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈʋiheriøi̯dæ",
+  "definition": "Olla vihreänä, kasvaa vehreänä",
+  "example": "Vielä syyskuussakin piha viheriöi kuin keskikesällä.",
+  "synonyms": [
+   "vihertää",
+   "rehottaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "karehtia",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkɑrehtiɑ",
+  "definition": "Väreillä pieninä aaltoina veden pinnalla",
+  "example": "Lammen pinta karehti, vaikka tuulta tuskin tunsi.",
+  "synonyms": [
+   "väreillä"
+  ],
+  "origin": "Johdos sanasta kare ’pieni väre veden pinnalla’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "hallanarka",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈhɑlːɑnˌɑrkɑ",
+  "definition": "Helposti yöpakkasesta vahingoittuva",
+  "example": "Hallanarat taimet kannettiin illaksi sisään.",
+  "synonyms": [
+   "kylmänarka"
+  ],
+  "origin": "Yhdyssana: halla ja arka.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "suojaisa",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈsuo̯jɑi̯sɑ",
+  "definition": "Tuulelta tai katseilta suojassa oleva",
+  "example": "Teltta pystytettiin suojaisaan notkoon kuusten taakse.",
+  "synonyms": [
+   "suojainen",
+   "rauhaisa"
+  ],
+  "origin": "Johdos sanasta suoja.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "hypoteesi",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈhypoteːsi",
+  "definition": "Perusteltu oletus, jonka paikkansapitävyyttä tutkimuksessa koetellaan",
+  "example": "Aineisto kumosi hypoteesin, ja juuri siksi tulos oli kiinnostava.",
+  "synonyms": [
+   "oletus",
+   "olettamus"
+  ],
+  "origin": "Kreikan sanasta hypothesis ’perusta, oletus’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "empiirinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈempiːrinen",
+  "definition": "Kokemukseen ja havaintoihin perustuva",
+  "example": "Teoria on kaunis, mutta empiirinen näyttö puuttuu.",
+  "synonyms": [
+   "kokemusperäinen"
+  ],
+  "origin": "Kreikan sanasta empeiria ’kokemus’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "todentaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈtodentɑː",
+  "definition": "Osoittaa havainnoin tai kokein todeksi",
+  "example": "Mittausvirhe huomattiin vasta, kun tulosta yritettiin todentaa toisessa laboratoriossa.",
+  "synonyms": [
+   "varmentaa",
+   "vahvistaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "otanta",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈotɑntɑ",
+  "definition": "Menettely, jolla tutkittavat valitaan suuremmasta joukosta",
+  "example": "Kysely meni pieleen, koska otanta suosi kaupunkilaisia.",
+  "synonyms": [
+   "otos"
+  ],
+  "origin": "Johdos verbistä ottaa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "kausaalinen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈkɑu̯sɑːlinen",
+  "definition": "Syyn ja seurauksen suhdetta koskeva",
+  "example": "Jäätelön ja hukkumisten välillä ei ole kausaalista yhteyttä, vain yhteinen helle.",
+  "synonyms": [
+   "syysuhteinen"
+  ],
+  "origin": "Latinan sanasta causa ’syy’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "entropia",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈentropiɑ",
+  "definition": "Järjestelmän epäjärjestyksen mitta",
+  "example": "Fyysikko väitti työpöytänsä olevan entropian elävä todiste.",
+  "synonyms": [
+   "epäjärjestys"
+  ],
+  "origin": "Rudolf Clausius muodosti sanan 1800-luvulla kreikan muutosta merkitsevästä sanasta tropē.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "symbioosi",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsymbioːsi",
+  "definition": "Kahden eliölajin tiivis yhteiselämä; kuvaannollisesti läheinen riippuvuus",
+  "example": "Jäkälä on sienen ja levän symbioosi.",
+  "synonyms": [
+   "yhteiselo"
+  ],
+  "origin": "Kreikan sanasta symbiosis ’yhteiselämä’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "rihmasto",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈrihmɑsto",
+  "definition": "Sienen maanalainen, ohuista säikeistä muodostuva verkko",
+  "example": "Tatin rihmasto jatkaa elämäänsä, vaikka itiöemä päätyisi pannulle.",
+  "synonyms": [
+   "sienirihmasto"
+  ],
+  "origin": "Johdos sanasta rihma ’lanka, säie’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "perimä",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈperimæ",
+  "definition": "Eliön geenien kokonaisuus",
+  "example": "Suden perimästä löytyi jälkiä koirista vain muutamasta yksilöstä.",
+  "synonyms": [
+   "genomi",
+   "geenistö"
+  ],
+  "origin": "Johdos verbistä periä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "kiteytyä",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkitey̯tyæ",
+  "definition": "Muuttua kiteiksi; kuvaannollisesti tiivistyä selkeään muotoon",
+  "example": "Pitkän kokouksen anti kiteytyi yhteen lauseeseen.",
+  "synonyms": [
+   "tiivistyä",
+   "selkiytyä"
+  ],
+  "origin": "Johdos sanasta kide.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "vuorovesi",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋuo̯roˌʋesi",
+  "definition": "Kuun ja Auringon vetovoiman aiheuttama merenpinnan säännöllinen nousu ja lasku",
+  "example": "Vuorovesi oli vienyt hiekkalinnan ja toisen sandaalin.",
+  "synonyms": [
+   "nousu- ja laskuvesi"
+  ],
+  "origin": "Yhdyssana: vuoro ja vesi.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "luotain",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈluo̯tɑi̯n",
+  "definition": "Laite, jolla tutkitaan syvyyksiä tai avaruutta",
+  "example": "Luotain lähetti kuvan planeetasta, jota kukaan ei ollut nähnyt läheltä.",
+  "synonyms": [
+   "mittalaite"
+  ],
+  "origin": "Johdos verbistä luodata ’mitata syvyyttä’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "kiertorata",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkie̯rtoˌrɑtɑ",
+  "definition": "Taivaankappaleen tai satelliitin kulkema rata toisen kappaleen ympäri",
+  "example": "Satelliitti asettui kiertoradalleen puoli tuntia laukaisun jälkeen.",
+  "synonyms": [
+   "rata"
+  ],
+  "origin": "Yhdyssana: kierto ja rata.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "pyrstötähti",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpyrstøˌtæhti",
+  "definition": "Aurinkoa kiertävä jäinen kappale, jolla on Auringon lähellä valaiseva pyrstö",
+  "example": "Isoisä muisti pyrstötähden, jota koko kylä oli kokoontunut katsomaan.",
+  "synonyms": [
+   "komeetta"
+  ],
+  "origin": "Yhdyssana: pyrstö ja tähti.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "kerrostuma",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkerːostumɑ",
+  "definition": "Vähitellen päällekkäin kertynyt aines tai aineskerros",
+  "example": "Järvenpohjan kerrostumista luetaan tuhansien vuosien ilmasto.",
+  "synonyms": [
+   "sedimentti",
+   "kerros"
+  ],
+  "origin": "Johdos sanasta kerros.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "kitka",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkitkɑ",
+  "definition": "Toisiaan vasten liikkuvien pintojen välinen vastus; kuvaannollisesti hankaus",
+  "example": "Pieni kitka työryhmässä voi tuottaa parempia ajatuksia.",
+  "synonyms": [
+   "hankaus",
+   "vastus"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "society"
+  ]
+ },
+ {
+  "lemma": "poikkeama",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpoi̯kːeɑmɑ",
+  "definition": "Ero odotetusta tai normaalista",
+  "example": "Yksi ainoa poikkeama mittaussarjassa sai tutkijan valvomaan yön.",
+  "synonyms": [
+   "ero",
+   "anomalia"
+  ],
+  "origin": "Johdos verbistä poiketa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "uute",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈuːte",
+  "definition": "Liuottamalla kasvista tai muusta aineesta erotettu tiiviste",
+  "example": "Yrttikauppias myi kuusenkerkistä tehtyä uutetta pienissä pulloissa.",
+  "synonyms": [
+   "tinktuura",
+   "ekstrakti"
+  ],
+  "origin": "Samaa juurta kuin verbi uuttaa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "mittakaava",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmitːɑˌkɑːʋɑ",
+  "definition": "Kuvan ja todellisuuden kokosuhde; laajuusluokka",
+  "example": "Vasta kartan mittakaava paljasti, miten pitkä matka oli edessä.",
+  "synonyms": [
+   "suuruusluokka"
+  ],
+  "origin": "Yhdyssana: mitta ja kaava.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "oirehdus",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈoi̯rehdus",
+  "definition": "Lievä tai alkava oire",
+  "example": "Lääkäri piti rintapistoa stressin oirehduksena.",
+  "synonyms": [
+   "oire",
+   "enne"
+  ],
+  "origin": "Johdos verbistä oirehtia, joka pohjautuu sanaan oire.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "tienviitta",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈtie̯nˌʋiːtːɑ",
+  "definition": "Tien varressa oleva suuntaa näyttävä kyltti; kuvaannollisesti ohje",
+  "example": "Mummon neuvo on ollut minulle tienviitta vaikeissa valinnoissa.",
+  "synonyms": [
+   "opaste",
+   "kyltti"
+  ],
+  "origin": "Yhdyssana: tie ja viitta.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "character"
+  ]
+ },
+ {
+  "lemma": "taival",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈtɑi̯ʋɑl",
+  "definition": "Pitkä ja usein vaivalloinen matka",
+  "example": "Viimeinen taival tuntureiden yli hiihdettiin otsalamppujen valossa.",
+  "synonyms": [
+   "matka",
+   "taipale"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "taivaltaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈtɑi̯ʋɑltɑː",
+  "definition": "Kulkea pitkää matkaa vaivoja säästämättä",
+  "example": "He taivalsivat kolme päivää kohtaamatta ketään.",
+  "synonyms": [
+   "vaeltaa",
+   "matkata"
+  ],
+  "origin": "Johdos sanasta taival.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "samoilla",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈsɑmoi̯lːɑ",
+  "definition": "Kuljeskella luonnossa ilman tarkkaa päämäärää",
+  "example": "Lapsena samoilin metsissä aamusta iltaan taskut täynnä käpyjä.",
+  "synonyms": [
+   "vaellella",
+   "kuljeskella"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "kulkuri",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkulkuri",
+  "definition": "Paikasta toiseen vaeltava ihminen vailla vakituista kotia",
+  "example": "Kulkuri soitti haitaria asemalla ja hävisi yöjunaan.",
+  "synonyms": [
+   "kiertolainen",
+   "maankiertäjä"
+  ],
+  "origin": "Johdos verbistä kulkea.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "kievari",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkie̯ʋɑri",
+  "definition": "Entisajan majatalo, josta sai ruokaa, yösijan ja kyydin",
+  "example": "Vanha kievari toimii nykyään kesäkahvilana.",
+  "synonyms": [
+   "majatalo",
+   "krouvi"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "etappi",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈetɑpːi",
+  "definition": "Matkan tai hankkeen yksi osuus",
+  "example": "Retken raskain etappi oli nousu viimeiselle harjanteelle.",
+  "synonyms": [
+   "osuus",
+   "vaihe"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "business"
+  ]
+ },
+ {
+  "lemma": "pyhiinvaellus",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpyhiːnˌʋɑelːus",
+  "definition": "Matka pyhänä pidettyyn paikkaan",
+  "example": "Matka runoilijan kotitaloon oli hänelle todellinen pyhiinvaellus.",
+  "synonyms": [
+   "toivioretki"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "laavu",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈlɑːʋu",
+  "definition": "Vinokattoinen, edestä avoin erämaan suoja",
+  "example": "Laavun edessä paloi nuotio, ja kahvi tuoksui savulta.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "pitkospuut",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpitkosˌpuːt",
+  "definition": "Kosteikon yli rinnakkain laskettuja kulkulankkuja",
+  "example": "Pitkospuut natisivat, ja suo tuoksui suopursulta.",
+  "synonyms": [],
+  "origin": "Yhdyssanan alkuosa liittyy sanaan pitkä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "syrjäinen",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈsyrjæi̯nen",
+  "definition": "Kaukana asutuksesta tai vilkkaista paikoista sijaitseva",
+  "example": "Syrjäinen kylä sai laajakaistan ennen kuin bussivuoron.",
+  "synonyms": [
+   "etäinen",
+   "eristynyt"
+  ],
+  "origin": "Johdos sanasta syrjä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "kaukokaipuu",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkɑu̯koˌkɑi̯puː",
+  "definition": "Voimakas halu päästä kauas vieraille maille",
+  "example": "Junan vihellys herätti hänessä vanhan kaukokaipuun.",
+  "synonyms": [
+   "matkakuume"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "harhailla",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈhɑrhɑi̯lːɑ",
+  "definition": "Kulkea päämäärättä tai suunnan kadottaneena",
+  "example": "Harhailimme vanhankaupungin kujilla, kunnes löysimme torin sattumalta.",
+  "synonyms": [
+   "eksyillä",
+   "kuljeksia"
+  ],
+  "origin": "Johdos sanasta harha.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "rantautua",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈrɑntɑu̯tuɑ",
+  "definition": "Tulla vesiltä maihin; kuvaannollisesti saapua uuteen maahan",
+  "example": "Ketju rantautui Suomeen vasta, kun kilpailijat olivat jo lähteneet.",
+  "synonyms": [
+   "nousta maihin"
+  ],
+  "origin": "Johdos sanasta ranta.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "business"
+  ]
+ },
+ {
+  "lemma": "lossi",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈlosːi",
+  "definition": "Lyhyen vesimatkan yli autoja ja ihmisiä kuljettava lautta",
+  "example": "Lossi kulki viimeisen kerran kymmeneltä, ja me saavuimme minuuttia myöhemmin.",
+  "synonyms": [
+   "lautta"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "luovia",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈluo̯ʋiɑ",
+  "definition": "Purjehtia mutkitellen vastatuuleen; kuvaannollisesti edetä taitavasti esteiden välissä",
+  "example": "Puheenjohtaja luovi kahden riitaisan ryhmän välissä koko syksyn.",
+  "synonyms": [
+   "kryssiä",
+   "puikkelehtia"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "määränpää",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmæːræmˌpæː",
+  "definition": "Paikka, johon matka tai pyrkimys suuntautuu",
+  "example": "Junan määränpää vaihtui ilmoitustaululla kolmannen kerran.",
+  "synonyms": [
+   "päämäärä",
+   "kohde"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "penger",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpeŋːer",
+  "definition": "Maasta koottu tai luonnon muodostama korkea reunus",
+  "example": "Istuimme rautatien penkereellä ja laskimme tavaravaunuja.",
+  "synonyms": [
+   "valli",
+   "törmä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "levähtää",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈleʋæhtæː",
+  "definition": "Pysähtyä hetkeksi lepäämään",
+  "example": "Levähdimme kivellä ennen viimeistä nousua.",
+  "synonyms": [
+   "huoahtaa",
+   "hengähtää"
+  ],
+  "origin": "Johdos verbistä levätä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "muukalainen",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmuːkɑlɑi̯nen",
+  "definition": "Vieraasta maasta tai muualta tullut ihminen",
+  "example": "Kahden talven jälkeen hän ei enää tuntenut itseään kylässä muukalaiseksi.",
+  "synonyms": [
+   "vieras",
+   "ulkopaikkakuntalainen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "jäähyväiset",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈjæːˌhyʋæi̯set",
+  "definition": "Eron hetkellä lausutut tai vietetyt hyvästit",
+  "example": "Jäähyväiset laiturilla venyivät, koska juna oli myöhässä.",
+  "synonyms": [
+   "hyvästit"
+  ],
+  "origin": "Muodostunut hyvästelytoivotuksesta jää hyvästi.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "kotiutua",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkotiutuɑ",
+  "definition": "Tottua uuteen paikkaan niin, että se tuntuu kodilta",
+  "example": "Kissa kotiutui uuteen asuntoon nopeammin kuin me.",
+  "synonyms": [
+   "sopeutua",
+   "juurtua"
+  ],
+  "origin": "Johdos sanasta koti.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "poiketa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈpoi̯ketɑ",
+  "definition": "Käydä jossakin ohimennen; erota jostakin",
+  "example": "Poikkesimme kahville tätini luokse, vaikka kiire painoi.",
+  "synonyms": [
+   "pistäytyä",
+   "piipahtaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "piipahtaa",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈpiːpɑhtɑː",
+  "definition": "Käydä jossakin hyvin lyhyesti",
+  "example": "Hän lupasi piipahtaa viideksi minuutiksi ja lähti puoliltaöin.",
+  "synonyms": [
+   "pistäytyä",
+   "poiketa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "loitota",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈloi̯totɑ",
+  "definition": "Siirtyä kauemmaksi, etääntyä",
+  "example": "Rannan valot loittonivat, ja laivan kansi hiljeni.",
+  "synonyms": [
+   "etääntyä",
+   "kaikota"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "kaikota",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkɑi̯kotɑ",
+  "definition": "Poistua kauemmas, hävitä näkyvistä",
+  "example": "Viimeisetkin turistit kaikkosivat rannalta sateen alkaessa.",
+  "synonyms": [
+   "etääntyä",
+   "kadota"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "erämaa",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈeræˌmɑː",
+  "definition": "Laaja, asumaton ja luonnontilainen seutu",
+  "example": "Erämaassa hiljaisuus alkaa kuulua korvissa.",
+  "synonyms": [
+   "korpi",
+   "salo"
+  ],
+  "origin": "Yhdyssanan alkuosa erä on merkinnyt metsästysretkeä ja -aluetta.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "umpimähkään",
+  "level": 1,
+  "part_of_speech": "adv.",
+  "ipa": "ˈumpiˌmæhkæːn",
+  "definition": "Suunnittelematta ja harkitsematta",
+  "example": "Valitsimme kylän kartalta umpimähkään ja löysimme parhaan ravintolan.",
+  "synonyms": [
+   "sattumanvaraisesti",
+   "summamutikassa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "kannattava",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈkɑnːɑtːɑʋɑ",
+  "definition": "Voittoa tai hyötyä tuottava",
+  "example": "Kahvilasta tuli kannattava vasta, kun lounaslista lyheni puoleen.",
+  "synonyms": [
+   "tuottoisa",
+   "tuottava"
+  ],
+  "origin": "Verbin kannattaa partisiippi.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "tinkiä",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈtiŋkiæ",
+  "definition": "Pyrkiä alentamaan hintaa tai antaa periksi vaatimuksistaan",
+  "example": "Laadusta emme tingi, aikataulusta voidaan keskustella.",
+  "synonyms": [
+   "hieroa kauppaa",
+   "joustaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "vakuus",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋɑkuːs",
+  "definition": "Omaisuus tai lupaus, joka turvaa lainan takaisinmaksun",
+  "example": "Pankki vaati lainan vakuudeksi koko talon.",
+  "synonyms": [
+   "pantti",
+   "takuu"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "velkoja",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋelkojɑ",
+  "definition": "Se, jolle joku on velkaa",
+  "example": "Velkojat kokoontuivat, mutta jaettavaa ei ollut enää kenellekään.",
+  "synonyms": [
+   "saamamies"
+  ],
+  "origin": "Johdos verbistä velkoa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "vakavarainen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈʋɑkɑʋɑrɑi̯nen",
+  "definition": "Taloudellisesti vahvalla pohjalla oleva",
+  "example": "Vakavarainen perheyritys selvisi lamasta ilman irtisanomisia.",
+  "synonyms": [
+   "varakas",
+   "maksukykyinen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "suhdanne",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsuhdɑnːe",
+  "definition": "Talouselämän vaihteleva yleistila",
+  "example": "Kun suhdanne kääntyi, tilauskirjat tyhjenivät kuukaudessa.",
+  "synonyms": [
+   "taloustilanne"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "toimeksianto",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈtoi̯meksiˌɑnto",
+  "definition": "Tehtävä, jonka joku antaa toisen hoidettavaksi",
+  "example": "Graafikko sai toimeksiannon perjantaina ja määräajan maanantaiksi.",
+  "synonyms": [
+   "tilaus",
+   "tehtävä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "urakka",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈurɑkːɑ",
+  "definition": "Sovittuun hintaan tehtävä työ; suuri ja rasittava työmäärä",
+  "example": "Ullakon siivous paisui kolmen viikonlopun urakaksi.",
+  "synonyms": [
+   "työ",
+   "savotta"
+  ],
+  "origin": "Venäjän sanasta urok ’määrätty työ’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "savotta",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsɑʋotːɑ",
+  "definition": "Metsätyömaa; puhekielessä iso ja raskas työ",
+  "example": "Veroilmoituksesta tuli tänä vuonna melkoinen savotta.",
+  "synonyms": [
+   "urakka",
+   "hakkuutyömaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "yritteliäs",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈyritːeliæs",
+  "definition": "Aloitekykyinen ja valmis tarttumaan toimeen",
+  "example": "Yritteliäs naapuri myi omenoita jo ennen kuin puu oli hänen.",
+  "synonyms": [
+   "aikaansaava",
+   "toimelias"
+  ],
+  "origin": "Johdos verbistä yrittää.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "aikaansaava",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈɑi̯kɑːnˌsɑːʋɑ",
+  "definition": "Paljon ja nopeasti valmista tekevä",
+  "example": "Aikaansaava sihteeri hoiti asian puhelun aikana.",
+  "synonyms": [
+   "tehokas",
+   "toimelias"
+  ],
+  "origin": "Muodostettu ilmauksesta saada aikaan.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "tuottoisa",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈtuo̯tːoi̯sɑ",
+  "definition": "Hyvää tuottoa antava",
+  "example": "Harrastuksesta kasvoi vaivihkaa tuottoisa sivutoimi.",
+  "synonyms": [
+   "kannattava",
+   "antoisa"
+  ],
+  "origin": "Johdos sanasta tuotto.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "ylijäämä",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈyliˌjæːmæ",
+  "definition": "Se, mikä jää yli, kun menot on vähennetty tuloista",
+  "example": "Yhdistys käytti konsertin ylijäämän uusiin nuotteihin.",
+  "synonyms": [
+   "voitto",
+   "tuotto"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "osuuskunta",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈosuːsˌkuntɑ",
+  "definition": "Jäsentensä omistama ja heidän hyödykseen toimiva yhteisö",
+  "example": "Kylän ainoan kaupan pelasti asukkaiden perustama osuuskunta.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "panttaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈpɑntːɑː",
+  "definition": "Antaa omaisuutta velan vakuudeksi; pidätellä itsellään",
+  "example": "Älä panttaa tietoa, josta koko tiimi hyötyisi.",
+  "synonyms": [
+   "pidätellä"
+  ],
+  "origin": "Johdos sanasta pantti.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "kilpailuttaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkilpɑi̯lutːɑː",
+  "definition": "Pyytää tarjouksia useilta ja valita niistä paras",
+  "example": "Taloyhtiö kilpailutti kattoremontin ja säästi kolmanneksen.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "omavarainen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈomɑˌʋɑrɑi̯nen",
+  "definition": "Omilla varoillaan tai tuotteillaan toimeen tuleva",
+  "example": "Saari on perunoiden suhteen omavarainen, kahvin suhteen ei lainkaan.",
+  "synonyms": [
+   "riippumaton",
+   "itsenäinen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "varanto",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋɑrɑnto",
+  "definition": "Tulevaa tarvetta varten säästetty määrä",
+  "example": "Pohjaveden varannot hupenivat kuivan kesän aikana.",
+  "synonyms": [
+   "varasto",
+   "reservi"
+  ],
+  "origin": "Johdos sanasta vara.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "science"
+  ]
+ },
+ {
+  "lemma": "saneerata",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈsɑneːrɑtɑ",
+  "definition": "Uudistaa yritys kannattavaksi supistaen; peruskorjata",
+  "example": "Uusi johtaja palkattiin saneeraamaan tappiollinen tehdas.",
+  "synonyms": [
+   "tervehdyttää",
+   "uudistaa"
+  ],
+  "origin": "Latinan verbistä sanare ’parantaa’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "välikäsi",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋæliˌkæsi",
+  "definition": "Tuottajan ja ostajan väliin asettuva kauppias tai välittäjä",
+  "example": "Viljelijä myy porkkanansa suoraan ravintoloille ilman välikäsiä.",
+  "synonyms": [
+   "välittäjä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "irtisanoa",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈirtiˌsɑnoɑ",
+  "definition": "Ilmoittaa sopimuksen tai työsuhteen päättymisestä",
+  "example": "Vuokralainen irtisanoi sopimuksen kesken lumisimman talven.",
+  "synonyms": [
+   "erottaa",
+   "purkaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "edunsaaja",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈedunˌsɑːjɑ",
+  "definition": "Se, joka saa sopimuksesta tai päätöksestä hyödyn",
+  "example": "Vakuutuksen edunsaajaksi oli yllättäen merkitty naapuri.",
+  "synonyms": [
+   "hyötyjä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "kitsas",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈkitsɑs",
+  "definition": "Rahaa tai kiitosta vastahakoisesti antava",
+  "example": "Pomo oli kitsas kehuissaan, siksi yksi sana tuntui juhlalta.",
+  "synonyms": [
+   "saita",
+   "pihi",
+   "nuuka"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "puhti",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpuhti",
+  "definition": "Voima ja into tehdä jotakin",
+  "example": "Kolmannen kokouksen jälkeen kaikilta loppui puhti.",
+  "synonyms": [
+   "tarmo",
+   "veto",
+   "virta"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "suostutella",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈsuo̯stutelːɑ",
+  "definition": "Yrittää ystävällisesti saada joku suostumaan",
+  "example": "Hän suostutteli isänsä vihdoin lääkäriin.",
+  "synonyms": [
+   "taivutella",
+   "maanitella"
+  ],
+  "origin": "Johdos verbistä suostua.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "maanitella",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈmɑːnitelːɑ",
+  "definition": "Houkutella hellästi ja kärsivällisesti",
+  "example": "Kissaa maaniteltiin puusta alas tonnikalapurkin avulla.",
+  "synonyms": [
+   "suostutella",
+   "houkutella"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "taivutella",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈtɑi̯ʋutelːɑ",
+  "definition": "Koettaa vähitellen saada toinen muuttamaan kantaansa",
+  "example": "Kustantaja taivutteli kirjailijaa vielä yhteen kiertueeseen.",
+  "synonyms": [
+   "suostutella",
+   "maanitella"
+  ],
+  "origin": "Johdos verbistä taivuttaa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "vedota",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈʋedotɑ",
+  "definition": "Viitata johonkin perusteluna tai pyytää hartaasti; vaikuttaa tunteisiin",
+  "example": "Hän vetosi väsymykseen ja lähti juhlista ennen puheita.",
+  "synonyms": [
+   "nojata",
+   "viitata"
+  ],
+  "origin": "Johdos verbistä vetää.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "perustella",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈperustelːɑ",
+  "definition": "Esittää syitä väitteen tai ratkaisun tueksi",
+  "example": "Perustele ehdotuksesi kahdella lauseella, niin luen loputkin.",
+  "synonyms": [
+   "argumentoida",
+   "selittää"
+  ],
+  "origin": "Johdos verbistä perustaa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "lietsoa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈlie̯tsoɑ",
+  "definition": "Kiihdyttää tulta tai tunteita voimakkaammiksi",
+  "example": "Otsikko lietsoi pelkoa, jolle ei ollut mitään perustetta.",
+  "synonyms": [
+   "yllyttää",
+   "kiihdyttää"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "yllyttää",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈylːytːæː",
+  "definition": "Kehottaa toista johonkin, usein huonoon tekoon",
+  "example": "Serkut yllyttivät häntä hyppäämään laiturilta vaatteet päällä.",
+  "synonyms": [
+   "usuttaa",
+   "kiihottaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "usuttaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈusutːɑː",
+  "definition": "Yllyttää jotakuta toisen kimppuun",
+  "example": "Politiikassa on helppo usuttaa ihmisiä toisiaan vastaan.",
+  "synonyms": [
+   "yllyttää",
+   "ärsyttää"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "puoltaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈpuo̯ltɑː",
+  "definition": "Asettua kannattamaan ehdotusta tai henkilöä",
+  "example": "Kaikki lausunnot puolsivat koulun säilyttämistä.",
+  "synonyms": [
+   "kannattaa",
+   "tukea"
+  ],
+  "origin": "Johdos sanasta puoli.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "imarrella",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈimɑrːelːɑ",
+  "definition": "Kehua liioitellen saavuttaakseen toisen suosion",
+  "example": "Myyjä imarteli takkia sovittavaa asiakasta häpeilemättä.",
+  "synonyms": [
+   "mielistellä",
+   "liehitellä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "kaunopuheinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈkɑu̯noˌpuhei̯nen",
+  "definition": "Taitavasti ja vaikuttavasti puhuva",
+  "example": "Kaunopuheinen asianajaja sai hetkeksi unohtamaan todisteet.",
+  "synonyms": [
+   "sujuvasanainen",
+   "sanavalmis"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "retoriikka",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈretoriːkːɑ",
+  "definition": "Puhetaito; vaikuttamaan pyrkivä puhetapa",
+  "example": "Puheen retoriikka oli komeaa, mutta lupaukset jäivät hämäriksi.",
+  "synonyms": [
+   "puhetaito"
+  ],
+  "origin": "Kreikan sanasta rhētorikē ’puhetaito’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "painokas",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈpɑi̯nokɑs",
+  "definition": "Vakavasti ja voimakkaasti korostettu",
+  "example": "Hän esitti painokkaan vetoomuksen kirjaston puolesta.",
+  "synonyms": [
+   "vakuuttava",
+   "tähdentävä"
+  ],
+  "origin": "Johdos sanasta paino.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "puhutteleva",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈpuhutːeleʋɑ",
+  "definition": "Voimakkaasti ajatuksiin tai tunteisiin vaikuttava",
+  "example": "Mustavalkoinen kuva oli niin puhutteleva, ettei tekstiä tarvittu.",
+  "synonyms": [
+   "vaikuttava",
+   "koskettava"
+  ],
+  "origin": "Verbin puhutella partisiippi.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "lepytellä",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈlepytelːæ",
+  "definition": "Yrittää saada suuttunut leppymään",
+  "example": "Hän lepytteli puolisoaan korvapuusteilla ja tiskivuorolla.",
+  "synonyms": [
+   "hyvitellä",
+   "tyynnytellä"
+  ],
+  "origin": "Johdos verbistä leppyä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "kehottaa",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkehotːɑː",
+  "definition": "Pyytää tai neuvoa painokkaasti tekemään jotakin",
+  "example": "Kapteeni kehotti matkustajia pysymään sisällä myrskyn ajan.",
+  "synonyms": [
+   "neuvoa",
+   "pyytää"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "agitaatio",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈɑɡitɑːtio",
+  "definition": "Mielialoihin vaikuttava kiihotuspuhe tai -toiminta",
+  "example": "Tehtaan portilla agitaatio alkoi jo ennen aamuvuoroa.",
+  "synonyms": [
+   "kiihotus",
+   "lietsonta"
+  ],
+  "origin": "Latinan verbistä agitare ’panna liikkeelle’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "tähdentää",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈtæhdentæː",
+  "definition": "Tuoda erityisesti esiin, korostaa",
+  "example": "Opettaja tähdensi, ettei lähteitä saa keksiä.",
+  "synonyms": [
+   "korostaa",
+   "painottaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "väite",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋæi̯te",
+  "definition": "Todeksi esitetty lausuma, jota ei ole vielä osoitettu oikeaksi",
+  "example": "Rohkea väite tarvitsee rohkeammat todisteet.",
+  "synonyms": [
+   "teesi",
+   "lausuma"
+  ],
+  "origin": "Johdos verbistä väittää.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "kiistää",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkiːstæː",
+  "definition": "Sanoa jokin väite perättömäksi",
+  "example": "Ministeri kiisti huhun, jota kukaan ei ollut vielä kuullut.",
+  "synonyms": [
+   "kieltää",
+   "torjua"
+  ],
+  "origin": "Johdos sanasta kiista.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "kärjistää",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkærjistæː",
+  "definition": "Tehdä erimielisyys tai ilmaus tahallaan jyrkemmäksi",
+  "example": "Kärjistin vähän, jotta keskustelu pääsisi alkuun.",
+  "synonyms": [
+   "jyrkentää",
+   "liioitella"
+  ],
+  "origin": "Johdos sanasta kärki.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "saivarrella",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈsɑi̯ʋɑrːelːɑ",
+  "definition": "Takertua väittelyssä mitättömiin yksityiskohtiin",
+  "example": "Älä saivartele sanoista, kun talo palaa.",
+  "synonyms": [
+   "viisastella",
+   "halkoa hiuksia"
+  ],
+  "origin": "Pohjana on sana saivar ’täin muna’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "inttää",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈintːæː",
+  "definition": "Väittää itsepäisesti vastaan tai samaa toistaen",
+  "example": "Veljekset inttivät tunnin siitä, kumpi oli nähnyt karhun ensin.",
+  "synonyms": [
+   "jankuttaa",
+   "väittää vastaan"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "jankuttaa",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈjɑŋkutːɑː",
+  "definition": "Toistaa samaa asiaa kyllästymiseen asti",
+  "example": "Hän jankutti remontista niin kauan, että tapetit vaihdettiin.",
+  "synonyms": [
+   "inttää",
+   "jauhaa"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "kumota",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkumotɑ",
+  "definition": "Osoittaa vääräksi tai tehdä mitättömäksi",
+  "example": "Yksi valokuva riitti kumoamaan koko teorian.",
+  "synonyms": [
+   "torjua",
+   "mitätöidä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "riitauttaa",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈriːtɑutːɑː",
+  "definition": "Asettaa päätös tai sopimus kiistanalaiseksi, usein oikeudessa",
+  "example": "Perilliset riitauttivat testamentin heti hautajaisten jälkeen.",
+  "synonyms": [
+   "kiistää"
+  ],
+  "origin": "Johdos sanasta riita.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "business"
+  ]
+ },
+ {
+  "lemma": "ristiriita",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈristiˌriːtɑ",
+  "definition": "Kahden asian yhteensopimattomuus tai osapuolten erimielisyys",
+  "example": "Puheen ja tekojen ristiriita huomattiin nopeasti.",
+  "synonyms": [
+   "epäsuhta",
+   "konflikti"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "kyseenalaistaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkyseːnˌɑlɑi̯stɑː",
+  "definition": "Esittää epäily jonkin oikeutuksesta tai paikkansapitävyydestä",
+  "example": "Hyvä oppilas uskaltaa kyseenalaistaa myös oppikirjan.",
+  "synonyms": [
+   "epäillä"
+  ],
+  "origin": "Muodostettu ilmauksesta kyseen alainen.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "johdonmukainen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈjohdomˌmukɑi̯nen",
+  "definition": "Loogisesti etenevä ja ristiriidaton",
+  "example": "Hänen kantansa ei miellyttänyt, mutta se oli johdonmukainen.",
+  "synonyms": [
+   "looginen",
+   "järjestelmällinen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "yksioikoinen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈyksiˌoi̯koi̯nen",
+  "definition": "Asioita liikaa yksinkertaistava",
+  "example": "Yksioikoinen selitys oli helppo muistaa ja siksi vaarallinen.",
+  "synonyms": [
+   "yksinkertaistava",
+   "suoraviivainen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "moniselitteinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈmoniˌselitːei̯nen",
+  "definition": "Useilla tavoilla ymmärrettävissä oleva",
+  "example": "Sopimuksen moniselitteinen kohta maksoi molemmille omaisuuden.",
+  "synonyms": [
+   "epäselvä",
+   "tulkinnanvarainen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "puolueeton",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈpuo̯lueˌeton",
+  "definition": "Kenenkään puolelle asettumaton",
+  "example": "Riitaan pyydettiin puolueeton sovittelija naapurikunnasta.",
+  "synonyms": [
+   "tasapuolinen",
+   "objektiivinen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "näsäviisas",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈnæsæˌʋiːsɑs",
+  "definition": "Nokkavasti ja röyhkeästi viisasteleva",
+  "example": "Näsäviisas huomautus sai luokan nauramaan ja opettajan vaikenemaan.",
+  "synonyms": [
+   "nenäkäs",
+   "nokkava"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "character"
+  ]
+ },
+ {
+  "lemma": "kinastella",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkinɑstelːɑ",
+  "definition": "Riidellä sanallisesti pikkuasioista",
+  "example": "He kinastelivat kartasta, kunnes bussi oli mennyt.",
+  "synonyms": [
+   "kiistellä",
+   "nahistella"
+  ],
+  "origin": "Johdos sanasta kina.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "tulkinnanvarainen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈtulkinːɑnˌʋɑrɑi̯nen",
+  "definition": "Eri tavoin tulkittavissa oleva",
+  "example": "Pykälä on niin tulkinnanvarainen, että juristit iloitsevat.",
+  "synonyms": [
+   "moniselitteinen",
+   "epäselvä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "eittämättä",
+  "level": 3,
+  "part_of_speech": "adv.",
+  "ipa": "ˈei̯tːæmætːæ",
+  "definition": "Ilman epäilystä, kiistatta",
+  "example": "Tämä on eittämättä kaupungin paras lohikeitto.",
+  "synonyms": [
+   "kiistatta",
+   "epäilemättä"
+  ],
+  "origin": "Kieltomuoto vanhasta verbistä eittää ’kieltää, kiistää’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "paradoksi",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpɑrɑdoksi",
+  "definition": "Näennäisesti mahdoton, mutta silti tosi ajatus tai tilanne",
+  "example": "Kiireen paradoksi on, että hidas ehtii enemmän.",
+  "synonyms": [
+   "ristiriita"
+  ],
+  "origin": "Kreikan sanoista para ’vastoin’ ja doxa ’luulo’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "sovitella",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈsoʋitelːɑ",
+  "definition": "Yrittää saada riitapuolet yhteisymmärrykseen",
+  "example": "Isosisko sovitteli riitaa pelikonsolista kuin kokenut diplomaatti.",
+  "synonyms": [
+   "välittää"
+  ],
+  "origin": "Johdos verbistä sopia.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "haihtua",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈhɑi̯htuɑ",
+  "definition": "Muuttua nesteestä kaasuksi; kuvaannollisesti kadota vähitellen",
+  "example": "Epäluulo haihtui ensimmäisen yhteisen kahvikupin aikana.",
+  "synonyms": [
+   "höyrystyä",
+   "kadota"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "painottomuus",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈpɑi̯notːomuːs",
+  "definition": "Tila, jossa kappale ei tunnu painavan mitään",
+  "example": "Painottomuudessa kyynel ei valu, vaan jää palloksi silmäkulmaan.",
+  "synonyms": [],
+  "origin": "Johdos sanasta paino.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "muunnos",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmuːnːos",
+  "definition": "Alkuperäisestä jossakin suhteessa poikkeava muoto",
+  "example": "Viruksen uusi muunnos levisi satamasta kaupunkiin viikossa.",
+  "synonyms": [
+   "variantti",
+   "toisinto"
+  ],
+  "origin": "Johdos verbistä muuntaa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "lieveilmiö",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈlie̯ʋeˌilmiø",
+  "definition": "Jonkin asian ohessa syntyvä, usein kielteinen seuraus",
+  "example": "Melu on suosittujen festivaalien väistämätön lieveilmiö.",
+  "synonyms": [
+   "sivuilmiö",
+   "sivuvaikutus"
+  ],
+  "origin": "Yhdyssana: lieve ’helma, reuna’ ja ilmiö.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "society"
+  ]
+ },
+ {
+  "lemma": "todennäköisyys",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈtodenˌnækøi̯syːs",
+  "definition": "Mitta sille, miten varmasti jokin tapahtuu",
+  "example": "Sateen todennäköisyys oli viisi prosenttia, ja kastuimme läpimäriksi.",
+  "synonyms": [
+   "mahdollisuus"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "suure",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsuːre",
+  "definition": "Mitattavissa oleva ominaisuus, kuten pituus tai massa",
+  "example": "Aika on suure, jota jokainen mittaa omalla tavallaan.",
+  "synonyms": [],
+  "origin": "Johdos sanasta suuri.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "siitepöly",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈsiːteˌpøly",
+  "definition": "Kasvin heteissä syntyvä hieno pöly, joka hedelmöittää kukan",
+  "example": "Koivun siitepöly värjäsi auton keltaiseksi yhdessä yössä.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "luonnonlaki",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈluo̯nːonˌlɑki",
+  "definition": "Luonnossa poikkeuksetta vaikuttava säännönmukaisuus",
+  "example": "Perheessämme oli luonnonlaki, että viimeinen pulla kuului isälle.",
+  "synonyms": [],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "topakka",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈtopɑkːɑ",
+  "definition": "Reippaasti ja määrätietoisesti toimiva",
+  "example": "Topakka mummo järjesti jonon kassalle kahdella sanalla.",
+  "synonyms": [
+   "napakka",
+   "ripeä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "reipas",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈrei̯pɑs",
+  "definition": "Pirteä, rohkea ja toimelias",
+  "example": "Reipas kävely aamuvarhaisella pelasti koko työpäivän.",
+  "synonyms": [
+   "pirteä",
+   "ripeä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "lipevä",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈlipeʋæ",
+  "definition": "Epämiellyttävän mairea ja liukaskielinen",
+  "example": "Lipevä autokauppias kutsui minua ystäväksi ennen nimeni kysymistä.",
+  "synonyms": [
+   "mielistelevä",
+   "imelä"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "luihu",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈlui̯hu",
+  "definition": "Epäluotettavan ja salakavalan oloinen",
+  "example": "Romaanin luihu kamreeri kuuntelee ovien takana.",
+  "synonyms": [
+   "kavala",
+   "viekas"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "suopea",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈsuo̯peɑ",
+  "definition": "Hyväntahtoinen ja myötämielinen",
+  "example": "Kriitikot olivat esikoiskirjalle yllättävän suopeita.",
+  "synonyms": [
+   "myötämielinen",
+   "hyväntahtoinen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "hienotunteinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈhie̯noˌtuntei̯nen",
+  "definition": "Toisten tunteita huomaavaisesti varova",
+  "example": "Hän oli liian hienotunteinen huomauttaakseen nurinpäin olevasta paidasta.",
+  "synonyms": [
+   "tahdikas",
+   "huomaavainen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "tahdikas",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈtɑhdikɑs",
+  "definition": "Vaistomaisesti ymmärtävä, mitä on sopivaa sanoa ja milloin vaieta",
+  "example": "Tahdikas isäntä vaihtoi puheenaihetta ennen kuin riita ehti syttyä.",
+  "synonyms": [
+   "hienotunteinen",
+   "hienovarainen"
+  ],
+  "origin": "Johdos sanasta tahti.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "omahyväinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈomɑˌhyʋæi̯nen",
+  "definition": "Itseensä ja saavutuksiinsa liian tyytyväinen",
+  "example": "Omahyväinen hymy katosi, kun tulostaulu päivittyi.",
+  "synonyms": [
+   "itsetyytyväinen",
+   "itserakas"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "ylimielinen",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈyliˌmie̯linen",
+  "definition": "Muita itseään huonompina pitävä",
+  "example": "Ylimielinen vastaus maksoi yritykselle uskollisimman asiakkaan.",
+  "synonyms": [
+   "kopea",
+   "koppava"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "hillitty",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈhilːitːy",
+  "definition": "Tunteensa ja eleensä hallitseva; vaatimattoman tyylikäs",
+  "example": "Hänen hillitty surunsa kosketti enemmän kuin yksikään puhe.",
+  "synonyms": [
+   "maltillinen",
+   "pidättyväinen"
+  ],
+  "origin": "Verbin hillitä partisiippi.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "hurmaantua",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈhurmɑːntuɑ",
+  "definition": "Ihastua niin, että arvostelukyky unohtuu",
+  "example": "Hurmaannuimme taloon ja huomasimme homeen vasta keväällä.",
+  "synonyms": [
+   "ihastua",
+   "lumoutua"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "tuskastua",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈtuskɑstuɑ",
+  "definition": "Menettää kärsivällisyytensä",
+  "example": "Hän tuskastui kokoamisohjeeseen jo toisella sivulla.",
+  "synonyms": [
+   "hermostua",
+   "turhautua"
+  ],
+  "origin": "Johdos sanasta tuska.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "haltioitua",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈhɑltioi̯tuɑ",
+  "definition": "Joutua innostuksen tai ihastuksen valtaan",
+  "example": "Yleisö haltioitui viulistista niin, että ylimääräisiä kappaleita soitettiin neljä.",
+  "synonyms": [
+   "hurmioitua",
+   "innostua"
+  ],
+  "origin": "Johdos sanasta haltia: ihminen on ikään kuin haltian vallassa.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "apeus",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈɑpeus",
+  "definition": "Alakuloinen, surumielinen mieliala",
+  "example": "Sunnuntai-illan apeus helpotti, kun ystävä soitti.",
+  "synonyms": [
+   "alakulo",
+   "murhe"
+  ],
+  "origin": "Johdos sanasta apea.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "kaihertaa",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkɑi̯hertɑː",
+  "definition": "Vaivata mieltä jatkuvasti ja hiljaa",
+  "example": "Lähettämättä jäänyt kirje kaihersi häntä vuosikausia.",
+  "synonyms": [
+   "kalvaa",
+   "hiertää"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "jurottaa",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈjurotːɑː",
+  "definition": "Olla vaiti ja pahantuulisena",
+  "example": "Teini jurotti takapenkillä Lahteen asti.",
+  "synonyms": [
+   "murjottaa",
+   "mököttää"
+  ],
+  "origin": "Samaa pesyettä kuin adjektiivi juro.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "lemma": "heltyä",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈheltyæ",
+  "definition": "Tulla lempeämmäksi, antaa tunteille periksi",
+  "example": "Ankara kapellimestari heltyi hymyyn vasta viimeisen soinnun jälkeen.",
+  "synonyms": [
+   "leppyä",
+   "liikuttua"
+  ],
+  "origin": "Johdos sanasta hellä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "mielipaha",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmie̯liˌpɑhɑ",
+  "definition": "Pettymyksen tai loukkaantumisen aiheuttama ikävä tunne",
+  "example": "Hän nieli mielipahansa ja onnitteli voittajaa.",
+  "synonyms": [
+   "harmi",
+   "pettymys"
+  ],
+  "origin": "Yhdyssana: mieli ja paha.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "levollinen",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈleʋolːinen",
+  "definition": "Rauhallinen ja huolista vapaa",
+  "example": "Leikkausta edeltävänä iltana hän oli kumman levollinen.",
+  "synonyms": [
+   "rauhallinen",
+   "tyyni"
+  ],
+  "origin": "Johdos sanasta lepo.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "loitsu",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈloi̯tsu",
+  "definition": "Sanoilla taikavoimaa tavoitteleva kansanrunouden teksti",
+  "example": "Vanha loitsu käski kivun kivimäkeen.",
+  "synonyms": [
+   "taikasanat",
+   "manaus"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "taru",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈtɑru",
+  "definition": "Kansan suussa elänyt kertomus jumalista, sankareista tai synnyistä",
+  "example": "Lapin tarun mukaan kettu sytyttää revontulet hännällään.",
+  "synonyms": [
+   "myytti",
+   "tarina"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "alkusointu",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈɑlkuˌsoi̯ntu",
+  "definition": "Peräkkäisten sanojen samanlainen alkuäänne tai -tavu",
+  "example": "Kalevalan säkeet soivat alkusoinnun voimalla.",
+  "synonyms": [
+   "allitteraatio"
+  ],
+  "origin": "Yhdyssana: alku ja sointu.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "loppusointu",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈlopːuˌsoi̯ntu",
+  "definition": "Säkeiden päätteiden äänteellinen yhtäläisyys",
+  "example": "Räppäri löysi sanalle ”yksinäinen” täydellisen loppusoinnun.",
+  "synonyms": [
+   "riimi"
+  ],
+  "origin": "Yhdyssana: loppu ja sointu.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "vertauskuva",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈʋertɑu̯sˌkuʋɑ",
+  "definition": "Konkreettinen asia, joka edustaa jotakin abstraktia",
+  "example": "Tyhjä tuoli on elokuvassa poissaolon vertauskuva.",
+  "synonyms": [
+   "symboli",
+   "tunnuskuva"
+  ],
+  "origin": "Yhdyssana: vertaus ja kuva.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "kehyskertomus",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈkehysˌkertomus",
+  "definition": "Kertomus, jonka sisään muut kertomukset on sijoitettu",
+  "example": "Junamatka toimii romaanin kehyskertomuksena.",
+  "synonyms": [],
+  "origin": "Yhdyssana: kehys ja kertomus.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "arkaainen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈɑrkɑːinen",
+  "definition": "Hyvin vanhaan aikaan tai vanhentuneeseen kieleen kuuluva",
+  "example": "Lakitekstin arkaainen kieli sai vuokralaiset ymmälleen.",
+  "synonyms": [
+   "muinainen",
+   "vanhahtava"
+  ],
+  "origin": "Kreikan sanasta arkhaios ’vanha’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "aforismi",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈɑforismi",
+  "definition": "Lyhyeen ja iskevään muotoon puettu ajatus",
+  "example": "Hän kirjoitti joka aamu yhden aforismin ja illalla poisti sen.",
+  "synonyms": [
+   "mietelause",
+   "mietelmä"
+  ],
+  "origin": "Kreikan sanasta aphorismos ’määritelmä’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "elegia",
+  "level": 3,
+  "part_of_speech": "subst.",
+  "ipa": "ˈeleɡiɑ",
+  "definition": "Surumielinen, kaipaava runo tai sävellys",
+  "example": "Säveltäjä kirjoitti elegian hiljenneelle kotikylälleen.",
+  "synonyms": [
+   "valitusruno"
+  ],
+  "origin": "Kreikan sanasta elegeia.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "murhenäytelmä",
+  "level": 2,
+  "part_of_speech": "subst.",
+  "ipa": "ˈmurheˌnæy̯telmæ",
+  "definition": "Traagisesti päättyvä näytelmä; kuvaannollisesti järkyttävä tapahtumasarja",
+  "example": "Kreikkalainen murhenäytelmä täytti ulkoilmateatterin.",
+  "synonyms": [
+   "tragedia"
+  ],
+  "origin": "Yhdyssana: murhe ja näytelmä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "vanhahtava",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈʋɑnhɑhtɑʋɑ",
+  "definition": "Menneen ajan tyyliä tai kieltä muistuttava",
+  "example": "Kutsun vanhahtava sävy sopi kartanohäihin.",
+  "synonyms": [
+   "arkaainen",
+   "vanhanaikainen"
+  ],
+  "origin": "Johdos sanasta vanha.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "hapuilla",
+  "level": 2,
+  "part_of_speech": "verbi",
+  "ipa": "ˈhɑpui̯lːɑ",
+  "definition": "Etsiä epävarmasti käsillään tai sanoillaan",
+  "example": "Hapuilin pimeässä katkaisijaa ja löysin kissan.",
+  "synonyms": [
+   "haparoida",
+   "tunnustella"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "juoruta",
+  "level": 1,
+  "part_of_speech": "verbi",
+  "ipa": "ˈjuo̯rutɑ",
+  "definition": "Levittää tietoja toisten yksityisasioista",
+  "example": "Hississä ei kannata juoruta, seinillä on korvat.",
+  "synonyms": [
+   "kieliä",
+   "juoruilla"
+  ],
+  "origin": "Johdos sanasta juoru.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "joukkohenki",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈjou̯kːoˌheŋki",
+  "definition": "Ryhmän yhteenkuuluvuuden tunne",
+  "example": "Tappioputki vain vahvisti joukkueen joukkohenkeä.",
+  "synonyms": [
+   "yhteishenki"
+  ],
+  "origin": "Yhdyssana: joukko ja henki.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "perinne",
+  "level": 1,
+  "part_of_speech": "subst.",
+  "ipa": "ˈperinːe",
+  "definition": "Sukupolvelta toiselle siirtyvä tapa",
+  "example": "Perheen perinne on uida avannossa jouluaattona.",
+  "synonyms": [
+   "traditio",
+   "tapa"
+  ],
+  "origin": "Samaa pesyettä kuin verbi periä.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "tasavertainen",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈtɑsɑˌʋertɑi̯nen",
+  "definition": "Arvoltaan ja oikeuksiltaan samassa asemassa oleva",
+  "example": "Pöydän ääressä harjoittelija oli johtajan kanssa tasavertainen.",
+  "synonyms": [
+   "yhdenvertainen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "säädyllinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈsæːdylːinen",
+  "definition": "Hyvien tapojen ja sovinnaisuuden mukainen",
+  "example": "Hän poistui juhlista säädylliseen aikaan ja jatkoi iltaa muualla.",
+  "synonyms": [
+   "kunniallinen",
+   "siivo"
+  ],
+  "origin": "Johdos sanasta sääty.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "sovinnainen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈsoʋinːɑi̯nen",
+  "definition": "Yleisiin tapoihin mukautuva, omaperäisyyttä vailla oleva",
+  "example": "Sovinnainen lahja, kynttilä, päätyi komeroon muiden kynttilöiden viereen.",
+  "synonyms": [
+   "tavanomainen",
+   "konventionaalinen"
+  ],
+  "origin": "Johdos sanasta sovinto.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "character"
+  ]
+ },
+ {
+  "lemma": "karsastaa",
+  "level": 3,
+  "part_of_speech": "verbi",
+  "ipa": "ˈkɑrsɑstɑː",
+  "definition": "Suhtautua epäluuloisesti tai vastahakoisesti",
+  "example": "Isoisä karsasti pitkään pankkikortteja.",
+  "synonyms": [
+   "vieroksua",
+   "vierastaa"
+  ],
+  "origin": "Johdos sanasta karsas ’kiero’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "hyveellinen",
+  "level": 2,
+  "part_of_speech": "adj.",
+  "ipa": "ˈhyʋeːlːinen",
+  "definition": "Moraalisesti moitteeton",
+  "example": "Tammikuussa kaikki ovat hyveellisiä, helmikuussa enää harvat.",
+  "synonyms": [
+   "siveellinen",
+   "nuhteeton"
+  ],
+  "origin": "Johdos sanasta hyve.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "nuhteeton",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈnuhteːton",
+  "definition": "Käytökseltään täysin moitteeton",
+  "example": "Kolmenkymmenen vuoden nuhteeton palvelus päättyi kakkukahveihin.",
+  "synonyms": [
+   "moitteeton",
+   "tahraton"
+  ],
+  "origin": "Sananmukaisesti ’nuhteita vailla’.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "riippumaton",
+  "level": 1,
+  "part_of_speech": "adj.",
+  "ipa": "ˈriːpːumɑton",
+  "definition": "Muiden vallasta, vaikutuksesta tai avusta vapaa",
+  "example": "Riippumaton arvioija löysi virheen, jonka kaikki olivat hyväksyneet.",
+  "synonyms": [
+   "itsenäinen",
+   "omavarainen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "säntillinen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈsæntilːinen",
+  "definition": "Tarkasti aikaa ja sääntöjä noudattava",
+  "example": "Säntillinen kirjastonhoitaja sammutti valot tasan kahdeksalta.",
+  "synonyms": [
+   "täsmällinen",
+   "tunnollinen"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "verrannollinen",
+  "level": 3,
+  "part_of_speech": "adj.",
+  "ipa": "ˈʋerːɑnːolːinen",
+  "definition": "Samassa suhteessa kuin jokin toinen suure muuttuva",
+  "example": "Hinta ei ole aina suoraan verrannollinen laatuun.",
+  "synonyms": [],
+  "origin": "Johdos verbistä verrata.",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "business"
+  ]
  }
 ]

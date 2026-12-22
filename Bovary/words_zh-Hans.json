@@ -3378,5 +3378,4237 @@
    "debate",
    "persuasion"
   ]
+ },
+ {
+  "lemma": "霁月",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "jìyuè",
+  "definition": "雨雪过后初晴时的明月，也比喻人品高洁、胸怀坦荡。",
+  "example": "一场秋雨过后，霁月当空，院子里亮得能看清落叶。",
+  "synonyms": [
+   "明月"
+  ],
+  "origin": "“霁”指雨雪停止、天空放晴。黄庭坚称赞周敦颐胸怀“如光风霁月”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "暮霭",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "mù'ǎi",
+  "definition": "傍晚时的云气和雾气。",
+  "example": "远山渐渐隐入暮霭，渡口只剩下一点灯火。",
+  "synonyms": [
+   "暮色",
+   "烟霭"
+  ],
+  "origin": "“暮”是傍晚，“霭”是云气。柳永《雨霖铃》有“暮霭沉沉楚天阔”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "晨曦",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "chénxī",
+  "definition": "清晨的阳光。",
+  "example": "晨曦透过树叶，在石阶上洒下点点光斑。",
+  "synonyms": [
+   "朝晖",
+   "曙光"
+  ],
+  "origin": "“曦”指阳光，多指早晨的阳光。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "余晖",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "yúhuī",
+  "definition": "傍晚太阳落山前后的光辉。",
+  "example": "夕阳的余晖把整座古城染成了金色。",
+  "synonyms": [
+   "夕照",
+   "残阳"
+  ],
+  "origin": "“余”是剩下，“晖”是阳光。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "滂沱",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "pāngtuó",
+  "definition": "形容雨下得很大，也形容眼泪流得很多。",
+  "example": "大雨滂沱，出租车一辆也打不到。",
+  "synonyms": [
+   "瓢泼",
+   "倾盆"
+  ],
+  "origin": "《诗经·小雅·渐渐之石》有“月离于毕，俾滂沱矣”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "淅沥",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "xīlì",
+  "definition": "形容轻微的雨声、落叶声等。",
+  "example": "窗外雨声淅沥，正是读书的好时候。",
+  "synonyms": [
+   "沙沙"
+  ],
+  "origin": "拟声词，模仿细雨和落叶的声音。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "凛冽",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "lǐnliè",
+  "definition": "刺骨地寒冷。",
+  "example": "凛冽的北风里，环卫工人已经扫完了半条街。",
+  "synonyms": [
+   "刺骨",
+   "严寒"
+  ],
+  "origin": "“凛”“冽”都有寒冷的意思，部首“冫”表示冰。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "萧瑟",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "xiāosè",
+  "definition": "形容风吹树木的声音，也形容景色冷落凄凉。",
+  "example": "深秋的海滨游人散尽，显得格外萧瑟。",
+  "synonyms": [
+   "萧索",
+   "冷落"
+  ],
+  "origin": "宋玉《九辩》有“悲哉秋之为气也，萧瑟兮草木摇落而变衰”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "葱茏",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "cōnglóng",
+  "definition": "形容草木青翠茂盛。",
+  "example": "几场春雨过后，山坡上一片葱茏。",
+  "synonyms": [
+   "葱郁",
+   "苍翠"
+  ],
+  "origin": "“葱”取青葱之色，“茏”指草木茂盛。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "蓊郁",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "wěngyù",
+  "definition": "形容草木茂盛浓密。",
+  "example": "荷塘四周树木蓊郁，走进去便觉得凉了几分。",
+  "synonyms": [
+   "葱郁",
+   "繁茂"
+  ],
+  "origin": "“蓊”指草木茂盛，“郁”指繁盛浓密。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "嶙峋",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "línxún",
+  "definition": "形容山石突兀重叠，也形容人瘦削或刚正有骨气。",
+  "example": "怪石嶙峋的山路让徒步的人叫苦不迭。",
+  "synonyms": [
+   "突兀",
+   "峻峭"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "崎岖",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "qíqū",
+  "definition": "形容山路高低不平，也比喻处境艰难。",
+  "example": "通往村小的路崎岖难走，老师每天要走两个小时。",
+  "synonyms": [
+   "坎坷",
+   "不平"
+  ],
+  "origin": "两个字都从“山”，本来就用来形容山路不平。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "逶迤",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "wēiyí",
+  "definition": "形容道路、山脉、河流等弯弯曲曲、连绵不断的样子。",
+  "example": "长城沿着山脊逶迤而去，消失在云雾里。",
+  "synonyms": [
+   "蜿蜒",
+   "绵延"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "潺潺",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "chánchán",
+  "definition": "形容溪水、泉水等流动的声音。",
+  "example": "夜里躺在帐篷中，能听见潺潺的溪水声。",
+  "synonyms": [
+   "淙淙"
+  ],
+  "origin": "叠字拟声，模仿水流缓缓流动的声音。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "汹涌",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "xiōngyǒng",
+  "definition": "形容水势猛烈地向上翻滚。",
+  "example": "台风逼近，海面上波涛汹涌，渡轮全部停航。",
+  "synonyms": [
+   "澎湃",
+   "奔腾"
+  ],
+  "origin": "两个字都从“水”，本指水势翻腾上涌。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "馥郁",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "fùyù",
+  "definition": "形容香气浓厚。",
+  "example": "推开老茶庄的木门，馥郁的茶香扑面而来。",
+  "synonyms": [
+   "浓郁",
+   "芬芳"
+  ],
+  "origin": "“馥”指香气，“郁”指浓盛。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "斑斓",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "bānlán",
+  "definition": "形容色彩错杂灿烂。",
+  "example": "潜到十米深处，珊瑚和鱼群一片斑斓。",
+  "synonyms": [
+   "绚丽",
+   "缤纷"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "旷野",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "kuàngyě",
+  "definition": "空阔的原野。",
+  "example": "汽车抛锚在旷野上，四下里只有风声。",
+  "synonyms": [
+   "荒野",
+   "原野"
+  ],
+  "origin": "“旷”指空而宽阔。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "隘口",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "àikǒu",
+  "definition": "狭隘而险要的山口。",
+  "example": "商队必须赶在大雪封山前翻过这个隘口。",
+  "synonyms": [
+   "关口",
+   "要隘"
+  ],
+  "origin": "“隘”指狭窄、险要的地方。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "渡口",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "dùkǒu",
+  "definition": "有船摆渡过河的地方。",
+  "example": "大桥通车以后，老渡口就冷清了。",
+  "synonyms": [
+   "津渡",
+   "码头"
+  ],
+  "origin": "“渡”本指横过水面。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "霜降",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "shuāngjiàng",
+  "definition": "二十四节气之一，在公历十月二十三日前后，此时天气渐冷、开始有霜。",
+  "example": "过了霜降，奶奶种的白菜反而更甜。",
+  "synonyms": [],
+  "origin": "二十四节气中秋季的最后一个，因“气肃而凝，露结为霜”而得名。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "惊蛰",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "jīngzhé",
+  "definition": "二十四节气之一，在公历三月六日前后，此时天气转暖、春雷始鸣。",
+  "example": "惊蛰一过，田里的蛙声就热闹起来了。",
+  "synonyms": [],
+  "origin": "古人认为春雷惊醒了冬眠的动物，“蛰”指动物冬眠。汉代为避景帝刘启的名讳，由“启蛰”改称“惊蛰”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "蛰伏",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "zhéfú",
+  "definition": "动物冬眠时潜伏不动，也比喻人隐居或暂时不活动。",
+  "example": "他蛰伏了五年，带着一部长篇小说重新出现。",
+  "synonyms": [
+   "潜伏",
+   "隐居"
+  ],
+  "origin": "“蛰”指虫类等动物藏在土里冬眠。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "character"
+  ]
+ },
+ {
+  "lemma": "栖息",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "qīxī",
+  "definition": "在某处停留、休息，多用于鸟类等动物。",
+  "example": "这片湿地每年冬天都有上万只候鸟栖息。",
+  "synonyms": [
+   "停歇",
+   "栖居"
+  ],
+  "origin": "“栖”本指鸟停在树上。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "凋零",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "diāolíng",
+  "definition": "草木凋谢零落，也比喻事物衰败或老人相继去世。",
+  "example": "懂这门手艺的老匠人已经凋零殆尽。",
+  "synonyms": [
+   "凋谢",
+   "衰败"
+  ],
+  "origin": "“凋”和“零”都有草木落下的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "蔓延",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "mànyán",
+  "definition": "像蔓草一样向四周延伸扩展。",
+  "example": "火势借着风向山谷蔓延。",
+  "synonyms": [
+   "扩散",
+   "延伸"
+  ],
+  "origin": "由蔓生的草不断延伸的样子得来。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "枯萎",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "kūwěi",
+  "definition": "植物因失去水分而干枯萎缩。",
+  "example": "出差半个月，阳台上的薄荷全枯萎了。",
+  "synonyms": [
+   "干枯",
+   "凋萎"
+  ],
+  "origin": "“枯”是失去水分，“萎”是植物打蔫。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "姹紫嫣红",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "chà zǐ yān hóng",
+  "definition": "形容各种颜色的花卉艳丽好看。",
+  "example": "四月的植物园姹紫嫣红，到处是拍照的人。",
+  "synonyms": [
+   "万紫千红",
+   "五彩缤纷"
+  ],
+  "origin": "明代汤显祖《牡丹亭·惊梦》有“原来姹紫嫣红开遍”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "风和日丽",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "fēng hé rì lì",
+  "definition": "形容天气晴朗暖和。",
+  "example": "难得周末风和日丽，全家一起去郊外放风筝。",
+  "synonyms": [
+   "春暖花开",
+   "天朗气清"
+  ],
+  "origin": "字面意思就是微风和畅、阳光明丽。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "万籁俱寂",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wàn lài jù jì",
+  "definition": "形容周围环境非常安静，一点儿声响都没有。",
+  "example": "万籁俱寂的深夜，只有冰箱偶尔嗡嗡作响。",
+  "synonyms": [
+   "鸦雀无声",
+   "悄无声息"
+  ],
+  "origin": "“籁”本是古代的一种管乐器，后泛指从孔穴里发出的声音。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "沧海桑田",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "cāng hǎi sāng tián",
+  "definition": "大海变成桑田，桑田变成大海，比喻世事变化很大。",
+  "example": "四十年沧海桑田，小渔村变成了大都市。",
+  "synonyms": [
+   "白云苍狗",
+   "翻天覆地"
+  ],
+  "origin": "出自晋代葛洪《神仙传》：麻姑说自己已经见过东海三次变为桑田。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "鬼斧神工",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "guǐ fǔ shén gōng",
+  "definition": "形容技艺精巧，不像人力所能做成，也用来形容自然景观奇妙。",
+  "example": "溶洞里的钟乳石千姿百态，真是鬼斧神工。",
+  "synonyms": [
+   "巧夺天工",
+   "浑然天成"
+  ],
+  "origin": "源自《庄子·达生》：梓庆削木做成鐻，见到的人惊讶得以为出自鬼神之手。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "巧夺天工",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "qiǎo duó tiān gōng",
+  "definition": "人工的精巧胜过天然，形容技艺极其精巧。",
+  "example": "这件核雕巧夺天工，连船上的窗户都能打开。",
+  "synonyms": [
+   "鬼斧神工",
+   "精妙绝伦"
+  ],
+  "origin": "“夺”在这里是胜过的意思，“天工”指自然的创造。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "烟波浩渺",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "yān bō hào miǎo",
+  "definition": "形容水面辽阔，雾气笼罩，望不到边际。",
+  "example": "站在岳阳楼上，眼前的洞庭湖烟波浩渺。",
+  "synonyms": [
+   "一望无际",
+   "碧波万顷"
+  ],
+  "origin": "“烟波”指雾气笼罩的水面，“浩渺”指水面辽阔。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "层峦叠嶂",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "céng luán dié zhàng",
+  "definition": "形容山峰重重叠叠，连绵不断。",
+  "example": "高铁穿过一条条隧道，窗外尽是层峦叠嶂。",
+  "synonyms": [
+   "重峦叠嶂",
+   "崇山峻岭"
+  ],
+  "origin": "“峦”指山峰，“嶂”指像屏障一样的山。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "崇山峻岭",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "chóng shān jùn lǐng",
+  "definition": "高大险峻的山岭。",
+  "example": "这条铁路穿过崇山峻岭，修了整整十年。",
+  "synonyms": [
+   "层峦叠嶂"
+  ],
+  "origin": "王羲之《兰亭集序》有“此地有崇山峻岭，茂林修竹”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "星罗棋布",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xīng luó qí bù",
+  "definition": "像星星那样罗列，像棋子那样分布，形容数量多、分布广。",
+  "example": "湖面上小岛星罗棋布，船夫却从不迷路。",
+  "synonyms": [
+   "密密麻麻",
+   "鳞次栉比"
+  ],
+  "origin": "用天上的星星和棋盘上的棋子作比喻。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "雨后春笋",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yǔ hòu chūn sǔn",
+  "definition": "春天雨后竹笋长得又多又快，比喻新事物大量涌现。",
+  "example": "地铁开通后，沿线的咖啡馆如雨后春笋般冒了出来。",
+  "synonyms": [
+   "层出不穷"
+  ],
+  "origin": "竹笋在春雨之后生长极快，因此用来作比喻。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "生机盎然",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "shēng jī àng rán",
+  "definition": "形容充满生命力，生气勃勃。",
+  "example": "孩子们一来，沉闷的老院子顿时生机盎然。",
+  "synonyms": [
+   "生机勃勃",
+   "朝气蓬勃"
+  ],
+  "origin": "“盎然”形容充满、洋溢的样子。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature"
+  ]
+ },
+ {
+  "lemma": "跋涉",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "báshè",
+  "definition": "翻山渡水，形容旅途艰苦。",
+  "example": "邮递员长途跋涉两天，才把信送到牧民手里。",
+  "synonyms": [
+   "奔波",
+   "翻山越岭"
+  ],
+  "origin": "在陆地上走山路叫“跋”，徒步过水叫“涉”，《诗经·鄘风·载驰》有“大夫跋涉”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "羁旅",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "jīlǚ",
+  "definition": "长久寄居他乡，也指在外作客的人。",
+  "example": "羁旅多年，他最怕听见有人说家乡话。",
+  "synonyms": [
+   "客居",
+   "漂泊"
+  ],
+  "origin": "“羁”本指马笼头，引申为停留在外、受束缚。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "行囊",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "xíngnáng",
+  "definition": "出门时所带的行李袋子。",
+  "example": "他把母亲晒的笋干塞进行囊，踏上了北上的列车。",
+  "synonyms": [
+   "行李",
+   "行装"
+  ],
+  "origin": "“囊”是口袋。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "驿站",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "yìzhàn",
+  "definition": "古代供传递公文的人中途换马、住宿的地方，今天也指途中的服务点。",
+  "example": "这家小客栈成了骑行者休整的驿站。",
+  "synonyms": [
+   "客栈"
+  ],
+  "origin": "“站”字表示驿站，来自蒙古语 jam 的音译，元代起通行。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "漂泊",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "piāobó",
+  "definition": "随水漂流，比喻生活不固定、四处奔走。",
+  "example": "在外漂泊十年后，她决定回乡开一家面馆。",
+  "synonyms": [
+   "流浪",
+   "辗转"
+  ],
+  "origin": "“泊”本指停船靠岸，“漂”是在水上浮动。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "辗转",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "zhǎnzhuǎn",
+  "definition": "身体翻来覆去，也指经过许多人手或许多地方。",
+  "example": "这封信辗转三个国家，半年后才到她手里。",
+  "synonyms": [
+   "曲折",
+   "周折"
+  ],
+  "origin": "《诗经·周南·关雎》有“悠哉悠哉，辗转反侧”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "邂逅",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "xièhòu",
+  "definition": "没有约定而偶然相遇。",
+  "example": "他们在一趟晚点的火车上邂逅，后来成了一家人。",
+  "synonyms": [
+   "偶遇",
+   "巧遇"
+  ],
+  "origin": "《诗经·郑风·野有蔓草》有“邂逅相遇，适我愿兮”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "启程",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "qǐchéng",
+  "definition": "动身上路。",
+  "example": "考察队定于明早六点启程前往雪山。",
+  "synonyms": [
+   "动身",
+   "出发"
+  ],
+  "origin": "“启”是开始，“程”是路程。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "饯行",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "jiànxíng",
+  "definition": "设酒食送别远行的人。",
+  "example": "同事们在老地方摆了一桌，为他饯行。",
+  "synonyms": [
+   "送别",
+   "饯别"
+  ],
+  "origin": "“饯”从“食”，本义就是用酒食送行。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "接风",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "jiēfēng",
+  "definition": "设宴款待远来或远归的人。",
+  "example": "爸爸做了一桌子菜，给留学归来的姐姐接风。",
+  "synonyms": [
+   "洗尘"
+  ],
+  "origin": "与“洗尘”意思相同，常说“接风洗尘”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "盘桓",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "pánhuán",
+  "definition": "徘徊，也指在一个地方逗留。",
+  "example": "他们在小镇盘桓了几日，才恋恋不舍地离开。",
+  "synonyms": [
+   "逗留",
+   "徘徊"
+  ],
+  "origin": "陶渊明《归去来兮辞》有“抚孤松而盘桓”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "流连忘返",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "liú lián wàng fǎn",
+  "definition": "留恋不止，舍不得离去。",
+  "example": "夜市的小吃让外地游客流连忘返。",
+  "synonyms": [
+   "恋恋不舍",
+   "乐不思归"
+  ],
+  "origin": "《孟子·梁惠王下》有“从流下而忘反谓之流”，“流连”原指沉迷游乐。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "风尘仆仆",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "fēng chén pú pú",
+  "definition": "形容旅途奔波，忙碌劳累。",
+  "example": "记者风尘仆仆地赶到灾区，顾不上喝一口水。",
+  "synonyms": [
+   "舟车劳顿"
+  ],
+  "origin": "“风尘”指旅途的劳累，“仆仆”形容行路疲惫的样子。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "背井离乡",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "bèi jǐng lí xiāng",
+  "definition": "离开家乡，到外地生活。",
+  "example": "为了供弟弟上学，她十八岁就背井离乡去打工。",
+  "synonyms": [
+   "远走他乡",
+   "颠沛流离"
+  ],
+  "origin": "“井”指家乡，古代有以井为中心划分乡里的说法。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "宾至如归",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bīn zhì rú guī",
+  "definition": "客人到这里就像回到自己家一样，形容招待周到。",
+  "example": "老板娘的一碗热姜汤，让住客有宾至如归的感觉。",
+  "synonyms": [
+   "无微不至"
+  ],
+  "origin": "出自《左传·襄公三十一年》，子产说晋文公接待诸侯时“宾至如归”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "business"
+  ]
+ },
+ {
+  "lemma": "跋山涉水",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "bá shān shè shuǐ",
+  "definition": "翻越山岭，蹚水过河，形容走远路的艰苦。",
+  "example": "植物学家跋山涉水，只为找到一种野生兰花。",
+  "synonyms": [
+   "翻山越岭",
+   "长途跋涉"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "science"
+  ]
+ },
+ {
+  "lemma": "风土人情",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "fēng tǔ rén qíng",
+  "definition": "一个地方特有的自然环境和风俗、习惯。",
+  "example": "她每到一地都要先逛菜市场，了解当地的风土人情。",
+  "synonyms": [
+   "风俗习惯"
+  ],
+  "origin": "“风土”指地方的自然环境和习俗。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "曲径通幽",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "qū jìng tōng yōu",
+  "definition": "弯曲的小路通向幽静的地方，也形容文章或意境曲折深远。",
+  "example": "园林不大，却处处曲径通幽。",
+  "synonyms": [
+   "别有洞天"
+  ],
+  "origin": "唐代常建《题破山寺后禅院》有“曲径通幽处，禅房花木深”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "别有洞天",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bié yǒu dòng tiān",
+  "definition": "另有一番境界，形容景物或艺术引人入胜。",
+  "example": "书店门面很小，走进去却别有洞天。",
+  "synonyms": [
+   "曲径通幽",
+   "引人入胜"
+  ],
+  "origin": "道教把神仙居住的地方称为“洞天”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "走马观花",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "zǒu mǎ guān huā",
+  "definition": "骑在奔跑的马上看花，比喻粗略地看一看。",
+  "example": "五天玩七个城市，只能走马观花。",
+  "synonyms": [
+   "浮光掠影",
+   "浅尝辄止"
+  ],
+  "origin": "源自唐代孟郊《登科后》：“春风得意马蹄疾，一日看尽长安花。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "滥觞",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "lànshāng",
+  "definition": "江河发源处水浅，仅能浮起酒杯，后比喻事物的起源。",
+  "example": "不少学者认为，这部小说是中国武侠类型的滥觞。",
+  "synonyms": [
+   "起源",
+   "发端"
+  ],
+  "origin": "《荀子·子道》说长江“其源可以滥觞”，“觞”是酒杯。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "嬗变",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "shànbiàn",
+  "definition": "逐渐演变，物理学中也指一种元素转变为另一种元素。",
+  "example": "展览讲述了旗袍百年来的嬗变。",
+  "synonyms": [
+   "演变",
+   "蜕变"
+  ],
+  "origin": "“嬗”有更替、变迁的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "蜕变",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "tuìbiàn",
+  "definition": "像蝉、蛇脱皮那样发生质的变化，多指向好的方面转变。",
+  "example": "一年的军旅生活让这个腼腆的男孩彻底蜕变。",
+  "synonyms": [
+   "转变",
+   "嬗变"
+  ],
+  "origin": "“蜕”指蛇、蝉等脱去的皮。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "character"
+  ]
+ },
+ {
+  "lemma": "涅槃",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "nièpán",
+  "definition": "佛教指超脱生死的境界，常说“凤凰涅槃”比喻在磨难中获得新生。",
+  "example": "濒临倒闭的老厂转型成功，完成了一次涅槃。",
+  "synonyms": [
+   "重生"
+  ],
+  "origin": "梵语 nirvāṇa 的音译，本义是熄灭。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "business"
+  ]
+ },
+ {
+  "lemma": "悖论",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "bèilùn",
+  "definition": "从看似合理的前提出发，却推出自相矛盾结论的命题。",
+  "example": "“这句话是假的”就是一个经典的悖论。",
+  "synonyms": [
+   "矛盾",
+   "吊诡"
+  ],
+  "origin": "“悖”是相反、违背的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "谬误",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "miùwù",
+  "definition": "错误，差错，也指不符合实际的认识。",
+  "example": "这本科普书专门纠正流传已久的谬误。",
+  "synonyms": [
+   "错误",
+   "差错"
+  ],
+  "origin": "“谬”指荒唐错误的话，所以从“言”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "佐证",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "zuǒzhèng",
+  "definition": "可以用来证明的证据。",
+  "example": "新出土的竹简为这一推测提供了有力佐证。",
+  "synonyms": [
+   "证据",
+   "旁证"
+  ],
+  "origin": "“佐”是辅助，“佐证”即辅助证明的材料。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "臆测",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "yìcè",
+  "definition": "凭主观想象去推测。",
+  "example": "没有数据支持，你说的不过是臆测。",
+  "synonyms": [
+   "揣测",
+   "猜测"
+  ],
+  "origin": "“臆”本指胸，引申为主观的。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "揣测",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "chuǎicè",
+  "definition": "推测，估量。",
+  "example": "与其揣测老板的心思，不如直接去问。",
+  "synonyms": [
+   "猜测",
+   "推测"
+  ],
+  "origin": "“揣”本有度量、估计的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "character"
+  ]
+ },
+ {
+  "lemma": "推演",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "tuīyǎn",
+  "definition": "根据已有条件一步步推断演算。",
+  "example": "工程师在电脑上推演了洪水来临时的各种情况。",
+  "synonyms": [
+   "推断",
+   "演算"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "business"
+  ]
+ },
+ {
+  "lemma": "演绎",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "yǎnyì",
+  "definition": "由一般原理推出特殊结论，也指表现、发挥。",
+  "example": "年轻演员把这个老角色演绎得十分动人。",
+  "synonyms": [
+   "推理",
+   "诠释"
+  ],
+  "origin": "“绎”本指抽丝，引申为理出头绪。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "归纳",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "guīnà",
+  "definition": "把零散的事实概括出一般的道理，也指归拢整理。",
+  "example": "请把大家的意见归纳成三条。",
+  "synonyms": [
+   "概括",
+   "总结"
+  ],
+  "origin": "作为逻辑学术语，与“演绎”相对。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "甄别",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "zhēnbié",
+  "definition": "审查鉴别真假、优劣。",
+  "example": "专家花了三天才甄别出那幅赝品。",
+  "synonyms": [
+   "鉴别",
+   "辨别"
+  ],
+  "origin": "“甄”本指制作陶器，引申为审查鉴别。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "business"
+  ]
+ },
+ {
+  "lemma": "勘探",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "kāntàn",
+  "definition": "查明地下矿藏分布和地质构造等情况。",
+  "example": "地质队在戈壁勘探了半年，终于找到了水源。",
+  "synonyms": [
+   "勘查",
+   "探测"
+  ],
+  "origin": "“勘”指实地查看。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "肇始",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "zhàoshǐ",
+  "definition": "开始，发端。",
+  "example": "这场文学运动肇始于一份小小的校园刊物。",
+  "synonyms": [
+   "发端",
+   "开端"
+  ],
+  "origin": "“肇”本身就是开始的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "窥探",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "kuītàn",
+  "definition": "暗中察看。",
+  "example": "天文学家借助望远镜窥探宇宙的童年。",
+  "synonyms": [
+   "窥视",
+   "打探"
+  ],
+  "origin": "“窥”指从小孔或缝隙里看。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "探赜索隐",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "tàn zé suǒ yǐn",
+  "definition": "探究深奥的道理，搜索隐秘的事迹。",
+  "example": "他一生埋首古籍，探赜索隐，乐此不疲。",
+  "synonyms": [
+   "钩深致远",
+   "寻根究底"
+  ],
+  "origin": "出自《周易·系辞上》：“探赜索隐，钩深致远。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "格物致知",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "gé wù zhì zhī",
+  "definition": "推究事物的原理，从而获得知识。",
+  "example": "孩子拆开闹钟看个究竟，也算是格物致知。",
+  "synonyms": [
+   "寻根究底"
+  ],
+  "origin": "源自《礼记·大学》：“致知在格物，物格而后知至。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "character"
+  ]
+ },
+ {
+  "lemma": "潜移默化",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "qián yí mò huà",
+  "definition": "人的思想、性格在不知不觉中受到影响而改变。",
+  "example": "父母的一言一行都在潜移默化地影响孩子。",
+  "synonyms": [
+   "耳濡目染",
+   "春风化雨"
+  ],
+  "origin": "“潜”和“默”都指不显露，“移”和“化”都指改变。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "浩如烟海",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "hào rú yān hǎi",
+  "definition": "形容文献、资料等非常丰富。",
+  "example": "面对浩如烟海的资料，新手常常不知从何查起。",
+  "synonyms": [
+   "汗牛充栋",
+   "不计其数"
+  ],
+  "origin": "用广阔的大海来形容典籍之多。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "汗牛充栋",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "hàn niú chōng dòng",
+  "definition": "形容藏书非常多。",
+  "example": "老教授的书房汗牛充栋，连楼梯上都摆满了书。",
+  "synonyms": [
+   "浩如烟海",
+   "学富五车"
+  ],
+  "origin": "柳宗元为陆质写的墓表说书“处则充栋宇，出则汗牛马”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "微乎其微",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "wēi hū qí wēi",
+  "definition": "形容非常小或非常少。",
+  "example": "这种药的副作用微乎其微，可以放心服用。",
+  "synonyms": [
+   "微不足道"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "扑朔迷离",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "pū shuò mí lí",
+  "definition": "形容事情错综复杂，难以辨别清楚。",
+  "example": "案情扑朔迷离，连老刑警也一时理不出头绪。",
+  "synonyms": [
+   "错综复杂",
+   "虚虚实实"
+  ],
+  "origin": "出自《木兰诗》：“雄兔脚扑朔，雌兔眼迷离。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "science"
+  ]
+ },
+ {
+  "lemma": "匪夷所思",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "fěi yí suǒ sī",
+  "definition": "指事物怪异或言行离奇，不是一般人所能想象的。",
+  "example": "章鱼能从硬币大小的洞里钻出去，真是匪夷所思。",
+  "synonyms": [
+   "不可思议"
+  ],
+  "origin": "出自《周易·涣卦》：“涣有丘，匪夷所思。”“夷”指平常。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "融会贯通",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "róng huì guàn tōng",
+  "definition": "把各方面的知识或道理融合贯穿起来，从而得到全面透彻的理解。",
+  "example": "公式背得再熟，不能融会贯通也解不了难题。",
+  "synonyms": [
+   "触类旁通",
+   "举一反三"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "character"
+  ]
+ },
+ {
+  "lemma": "举一反三",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "jǔ yī fǎn sān",
+  "definition": "从一件事情类推而知道其他许多事情。",
+  "example": "他学东西快，是因为善于举一反三。",
+  "synonyms": [
+   "触类旁通",
+   "闻一知十"
+  ],
+  "origin": "《论语·述而》：“举一隅不以三隅反，则不复也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "character"
+  ]
+ },
+ {
+  "lemma": "触类旁通",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "chù lèi páng tōng",
+  "definition": "掌握了某一事物的知识或规律，就能推知同类的其他事物。",
+  "example": "学会一门编程语言后，再学别的便能触类旁通。",
+  "synonyms": [
+   "举一反三",
+   "融会贯通"
+  ],
+  "origin": "《周易》中有“触类而长之”和“旁通”的说法。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "lemma": "按图索骥",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "àn tú suǒ jì",
+  "definition": "按照图像去寻找好马，比喻按线索寻找，也比喻拘泥成法。",
+  "example": "她拿着爷爷的老照片，按图索骥找到了当年的老宅。",
+  "synonyms": [
+   "顺藤摸瓜"
+  ],
+  "origin": "相传伯乐的儿子拿着《相马经》去找好马，结果找回一只大蛤蟆。“骥”是好马。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "瓶颈",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "píngjǐng",
+  "definition": "瓶子口部下面较细的部分，比喻容易发生阻碍的关键环节。",
+  "example": "公司发展遇到了瓶颈，订单多却招不到人。",
+  "synonyms": [
+   "关卡",
+   "障碍"
+  ],
+  "origin": "瓶身再大，水也只能从细细的瓶颈流出，因此有了比喻义。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "契机",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "qìjī",
+  "definition": "促使事物转化的关键时机。",
+  "example": "一次停电，竟成了他们研发新产品的契机。",
+  "synonyms": [
+   "转机",
+   "时机"
+  ],
+  "origin": "“机”指事物变化的枢纽。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "斡旋",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "wòxuán",
+  "definition": "居中调解，挽回僵局。",
+  "example": "在双方老友的斡旋下，合同终于续签。",
+  "synonyms": [
+   "调停",
+   "周旋"
+  ],
+  "origin": "“斡”本指旋转。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "磋商",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "cuōshāng",
+  "definition": "反复商量，仔细讨论。",
+  "example": "经过三轮磋商，两家公司就价格达成一致。",
+  "synonyms": [
+   "协商",
+   "洽谈"
+  ],
+  "origin": "“磋”本指把象牙等加工成器物，引申为仔细商讨。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "洽谈",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "qiàtán",
+  "definition": "为达成合作等目的而接洽商谈。",
+  "example": "展会第一天，就有十几位客商前来洽谈。",
+  "synonyms": [
+   "商谈",
+   "磋商"
+  ],
+  "origin": "“洽”有接洽、联系之意。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "盈亏",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "yíngkuī",
+  "definition": "指赚钱或赔本，也指月亮的圆和缺。",
+  "example": "开店头一年，盈亏全看这个春节。",
+  "synonyms": [
+   "损益"
+  ],
+  "origin": "由月亮的圆缺引申到生意的赚赔。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "science"
+  ]
+ },
+ {
+  "lemma": "斥资",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "chìzī",
+  "definition": "拿出一大笔钱。",
+  "example": "这家药厂斥资两亿元新建实验室。",
+  "synonyms": [
+   "出资",
+   "投资"
+  ],
+  "origin": "“斥”在这里是拿出、支付的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "筹措",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "chóucuò",
+  "definition": "想办法弄到（款子、粮食等）。",
+  "example": "村民们一起筹措修桥的款项。",
+  "synonyms": [
+   "筹集",
+   "张罗"
+  ],
+  "origin": "“筹”本指计数用的竹签，引申为谋划。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "拮据",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "jiéjū",
+  "definition": "手头紧，经济状况窘迫。",
+  "example": "刚毕业那几年，他手头拮据，却从没停止买书。",
+  "synonyms": [
+   "窘迫",
+   "困窘"
+  ],
+  "origin": "《诗经·豳风·鸱鸮》有“予手拮据”，原形容鸟筑巢时辛劳的样子。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "垄断",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "lǒngduàn",
+  "definition": "独占市场或某种资源。",
+  "example": "几家巨头垄断了这一行，小店很难生存。",
+  "synonyms": [
+   "独占",
+   "把持"
+  ],
+  "origin": "《孟子·公孙丑下》讲有人登上“龙断”，即高地，左右张望以网罗集市上的利益。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "掮客",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "qiánkè",
+  "definition": "替人介绍买卖、从中赚取佣金的人，也指投机活动的中间人。",
+  "example": "他靠一部电话做起了艺术品掮客。",
+  "synonyms": [
+   "经纪人",
+   "中间人"
+  ],
+  "origin": "“掮”是用肩扛东西。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "翘楚",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "qiáochǔ",
+  "definition": "比喻杰出的人才或事物。",
+  "example": "这家小公司是芯片设计行业的翘楚。",
+  "synonyms": [
+   "佼佼者",
+   "俊杰"
+  ],
+  "origin": "《诗经·周南·汉广》有“翘翘错薪，言刈其楚”，“楚”是高出杂树丛的荆木。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "圭臬",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "guīniè",
+  "definition": "比喻准则或法度。",
+  "example": "年轻厨师把师父的菜谱奉为圭臬。",
+  "synonyms": [
+   "准则",
+   "标准"
+  ],
+  "origin": "“圭”和“臬”是古代测日影、定方位和时刻的器具。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "business"
+  ]
+ },
+ {
+  "lemma": "筚路蓝缕",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "bì lù lán lǚ",
+  "definition": "驾着简陋的车、穿着破旧的衣服开辟山林，形容创业的艰苦。",
+  "example": "创始人筚路蓝缕，从一间车库做到了上市。",
+  "synonyms": [
+   "披荆斩棘",
+   "白手起家"
+  ],
+  "origin": "出自《左传·宣公十二年》：“筚路蓝缕，以启山林。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "白手起家",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "bái shǒu qǐ jiā",
+  "definition": "形容在条件很差的情况下创立一番事业。",
+  "example": "她白手起家，如今拥有三十家分店。",
+  "synonyms": [
+   "自力更生"
+  ],
+  "origin": "“白手”就是空手。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "步步为营",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bù bù wéi yíng",
+  "definition": "军队每前进一步就设下一道营垒，形容行动谨慎、防备严密。",
+  "example": "新品牌进入市场时步步为营，先从一座城市做起。",
+  "synonyms": [
+   "稳扎稳打"
+  ],
+  "origin": "原是军事用语，《三国演义》里有黄忠步步为营的描写。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "釜底抽薪",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "fǔ dǐ chōu xīn",
+  "definition": "抽去锅底下的柴火，比喻从根本上解决问题。",
+  "example": "要治理污染，就得关停源头工厂，釜底抽薪。",
+  "synonyms": [
+   "斩草除根",
+   "拔本塞源"
+  ],
+  "origin": "“釜”是古代的锅。这句话也是《三十六计》中的一计。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "饮鸩止渴",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "yǐn zhèn zhǐ kě",
+  "definition": "喝毒酒解渴，比喻用有害的办法解决眼前困难，不顾后患。",
+  "example": "借新债还旧债，无异于饮鸩止渴。",
+  "synonyms": [
+   "杀鸡取卵",
+   "挖肉补疮"
+  ],
+  "origin": "“鸩”指用鸩鸟羽毛浸泡的毒酒。《后汉书·霍谞传》中有类似的比喻。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "杀鸡取卵",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "shā jī qǔ luǎn",
+  "definition": "比喻贪图眼前好处而损害长远利益。",
+  "example": "景区门票一涨再涨，简直是杀鸡取卵。",
+  "synonyms": [
+   "竭泽而渔",
+   "饮鸩止渴"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "竭泽而渔",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "jié zé ér yú",
+  "definition": "排干池塘的水捉鱼，比喻只图眼前利益，不留余地。",
+  "example": "禁渔期就是为了防止竭泽而渔。",
+  "synonyms": [
+   "杀鸡取卵"
+  ],
+  "origin": "出自《吕氏春秋·义赏》：“竭泽而渔，岂不获得？而明年无鱼。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "囤积居奇",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "tún jī jū qí",
+  "definition": "囤积稀缺商品，等待高价出售。",
+  "example": "口罩紧缺时，有商家囤积居奇，被罚了款。",
+  "synonyms": [
+   "待价而沽"
+  ],
+  "origin": "《史记·吕不韦列传》记吕不韦见到子楚时说“此奇货可居”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "待价而沽",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "dài jià ér gū",
+  "definition": "等有好价钱才卖，也比喻等待好的条件才肯出来任职。",
+  "example": "这位工程师待价而沽，婉拒了好几家公司。",
+  "synonyms": [
+   "囤积居奇"
+  ],
+  "origin": "源自《论语·子罕》：“沽之哉！沽之哉！我待贾者也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "入不敷出",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "rù bù fū chū",
+  "definition": "收入不够支出。",
+  "example": "剧场入不敷出，全靠热心观众捐款维持。",
+  "synonyms": [
+   "捉襟见肘",
+   "寅吃卯粮"
+  ],
+  "origin": "“敷”是足够的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "捉襟见肘",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "zhuō jīn jiàn zhǒu",
+  "definition": "拉一下衣襟就露出胳膊肘，形容困难重重，顾此失彼。",
+  "example": "人手一减，售后部门立刻捉襟见肘。",
+  "synonyms": [
+   "顾此失彼",
+   "左支右绌"
+  ],
+  "origin": "《庄子·让王》说曾子贫困，“捉衿而肘见”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "开源节流",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "kāi yuán jié liú",
+  "definition": "开辟财源，节省开支。",
+  "example": "订单减少后，工厂只能开源节流。",
+  "synonyms": [
+   "增收节支",
+   "精打细算"
+  ],
+  "origin": "源自《荀子·富国》：“节其流，开其源。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "举足轻重",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "jǔ zú qīng zhòng",
+  "definition": "处于重要地位，一举一动都关系到全局。",
+  "example": "这个港口在国际贸易中举足轻重。",
+  "synonyms": [
+   "至关重要"
+  ],
+  "origin": "《后汉书·窦融传》有“举足左右，便有轻重”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "因势利导",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yīn shì lì dǎo",
+  "definition": "顺着事情发展的趋势加以引导。",
+  "example": "孩子爱拆玩具，老师便因势利导，教他修理。",
+  "synonyms": [
+   "顺水推舟",
+   "循循善诱"
+  ],
+  "origin": "《史记·孙子吴起列传》记孙膑说“善战者因其势而利导之”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "另辟蹊径",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "lìng pì xī jìng",
+  "definition": "另外开辟一条路，比喻另创新的方法或风格。",
+  "example": "同行都在降价，她另辟蹊径，做起了定制。",
+  "synonyms": [
+   "独辟蹊径",
+   "别具一格"
+  ],
+  "origin": "“蹊径”就是小路。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "science"
+  ]
+ },
+ {
+  "lemma": "力挽狂澜",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "lì wǎn kuáng lán",
+  "definition": "比喻尽力挽回危险的局势。",
+  "example": "最后十分钟，替补门将力挽狂澜。",
+  "synonyms": [
+   "扭转乾坤",
+   "中流砥柱"
+  ],
+  "origin": "“澜”是大波浪，韩愈《进学解》有“回狂澜于既倒”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "中流砥柱",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "zhōng liú dǐ zhù",
+  "definition": "比喻坚强的、能起支柱作用的人或集体。",
+  "example": "这批老技师是车间的中流砥柱。",
+  "synonyms": [
+   "擎天柱",
+   "顶梁柱"
+  ],
+  "origin": "砥柱是黄河三门峡中的一座石岛，屹立在激流之中。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "雷厉风行",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "léi lì fēng xíng",
+  "definition": "像打雷一样猛烈，像刮风一样快，形容执行政策法令严格迅速。",
+  "example": "新校长雷厉风行，一周就修好了操场。",
+  "synonyms": [
+   "大刀阔斧",
+   "令行禁止"
+  ],
+  "origin": "韩愈《潮州刺史谢上表》有“雷厉风飞”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "事必躬亲",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "shì bì gōng qīn",
+  "definition": "不论什么事情一定要亲自去做。",
+  "example": "经理事必躬亲，累得自己住进了医院。",
+  "synonyms": [
+   "亲力亲为"
+  ],
+  "origin": "“躬”指自身，《诗经·小雅·节南山》有“弗躬弗亲，庶民弗信”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "尸位素餐",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "shī wèi sù cān",
+  "definition": "占着职位不做事，白吃饭。",
+  "example": "改革首先触动了那些尸位素餐的人。",
+  "synonyms": [
+   "滥竽充数",
+   "碌碌无为"
+  ],
+  "origin": "“素餐”见于《诗经·魏风·伐檀》“不素餐兮”。古代祭祀时代死者受祭的人叫“尸”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "锱铢必较",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "zī zhū bì jiào",
+  "definition": "对很少的钱或很小的事都一定要计较。",
+  "example": "谈生意可以锱铢必较，对朋友就不必了。",
+  "synonyms": [
+   "斤斤计较"
+  ],
+  "origin": "“锱”和“铢”都是古代极小的重量单位。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "character"
+  ]
+ },
+ {
+  "lemma": "分道扬镳",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "fēn dào yáng biāo",
+  "definition": "分路而行，比喻因目标不同而各走各的路。",
+  "example": "两位创始人理念不合，最终分道扬镳。",
+  "synonyms": [
+   "各奔东西",
+   "各奔前程"
+  ],
+  "origin": "“镳”是马嚼子两端露出的部分，“扬镳”就是提起马嚼子驱马前进。典出《魏书》元志的故事。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "驳斥",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "bóchì",
+  "definition": "反驳错误的言论或意见。",
+  "example": "他用一组数据当场驳斥了谣言。",
+  "synonyms": [
+   "反驳",
+   "批驳"
+  ],
+  "origin": "“斥”有责备、排斥的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "辩驳",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "biànbó",
+  "definition": "提出理由或根据来否定对方的意见。",
+  "example": "证据确凿，他一时无从辩驳。",
+  "synonyms": [
+   "反驳",
+   "争辩"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "诘问",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "jiéwèn",
+  "definition": "追问，责问。",
+  "example": "面对记者的诘问，发言人沉默了片刻。",
+  "synonyms": [
+   "质问",
+   "追问"
+  ],
+  "origin": "“诘”是追问、责问的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "诡辩",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "guǐbiàn",
+  "definition": "表面上似乎有理、实际上违反逻辑的辩论。",
+  "example": "把迟到说成“错峰出行”，纯属诡辩。",
+  "synonyms": [
+   "狡辩",
+   "强辩"
+  ],
+  "origin": "“诡”是欺诈、怪异。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "置喙",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "zhìhuì",
+  "definition": "插嘴，多用于否定。",
+  "example": "这是人家的家务事，外人不便置喙。",
+  "synonyms": [
+   "插嘴",
+   "多嘴"
+  ],
+  "origin": "“喙”是鸟兽的嘴，也借指人的嘴。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "龃龉",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "jǔyǔ",
+  "definition": "上下牙齿对不齐，比喻意见不合、互相抵触。",
+  "example": "两个部门为预算起了龃龉。",
+  "synonyms": [
+   "分歧",
+   "摩擦"
+  ],
+  "origin": "两个字都从“齿”，本义就是牙齿参差不齐。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "诟病",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "gòubìng",
+  "definition": "指责，批评。",
+  "example": "这款手机的续航一直为用户所诟病。",
+  "synonyms": [
+   "指责",
+   "非议"
+  ],
+  "origin": "“诟”是辱骂，“诟病”见于《礼记·儒行》。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "訾议",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "zǐyì",
+  "definition": "评论人的短处。",
+  "example": "他行事磊落，没有什么可供人訾议的。",
+  "synonyms": [
+   "非议",
+   "指摘"
+  ],
+  "origin": "“訾”是说人坏话的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "箴言",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "zhēnyán",
+  "definition": "规劝告诫的话。",
+  "example": "外婆的那句箴言，他记了一辈子。",
+  "synonyms": [
+   "格言",
+   "忠告"
+  ],
+  "origin": "“箴”与“针”相通，像针灸治病一样劝诫人。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "规劝",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "guīquàn",
+  "definition": "郑重地劝告，使人改正错误。",
+  "example": "朋友再三规劝，他才戒掉了熬夜。",
+  "synonyms": [
+   "劝告",
+   "劝诫"
+  ],
+  "origin": "“规”有匡正的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "怂恿",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "sǒngyǒng",
+  "definition": "鼓动别人去做某事。",
+  "example": "室友怂恿我报名参加了脱口秀。",
+  "synonyms": [
+   "鼓动",
+   "撺掇"
+  ],
+  "origin": "两个字都有“心”作底，表示鼓动人心。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "斥责",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "chìzé",
+  "definition": "用严厉的言语指出别人的错误或罪行。",
+  "example": "教练从不当众斥责队员。",
+  "synonyms": [
+   "责备",
+   "训斥"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "揶揄",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "yéyú",
+  "definition": "嘲笑，戏弄。",
+  "example": "老友见面，免不了互相揶揄几句。",
+  "synonyms": [
+   "戏弄",
+   "调侃"
+  ],
+  "origin": "《后汉书·王霸传》写市人“举手邪揄之”，“邪揄”即揶揄。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "奉承",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "fèngchéng",
+  "definition": "用好听的话恭维人、讨好人。",
+  "example": "听惯了奉承，他反而怀念老师的批评。",
+  "synonyms": [
+   "恭维",
+   "讨好"
+  ],
+  "origin": "本指恭敬地承受，后来转指讨好。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "阿谀",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "ēyú",
+  "definition": "说好听的话迎合别人。",
+  "example": "他宁可得罪上司，也不肯阿谀。",
+  "synonyms": [
+   "奉承",
+   "谄媚"
+  ],
+  "origin": "“阿”是迎合，“谀”是用言语讨好，“阿”在这里读 ē。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "游说",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "yóushuì",
+  "definition": "用话语说服别人接受自己的主张。",
+  "example": "环保组织游说议员支持新法案。",
+  "synonyms": [
+   "劝说",
+   "说服"
+  ],
+  "origin": "战国时策士周游各国，劝说君主采纳主张，称为游说，“说”读 shuì。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "循循善诱",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xún xún shàn yòu",
+  "definition": "善于有步骤地引导别人学习。",
+  "example": "在她循循善诱下，最怕数学的孩子也举起了手。",
+  "synonyms": [
+   "谆谆教导",
+   "诲人不倦"
+  ],
+  "origin": "《论语·子罕》中颜渊赞孔子“夫子循循然善诱人”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "苦口婆心",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "kǔ kǒu pó xīn",
+  "definition": "形容怀着好心再三恳切地劝说。",
+  "example": "民警苦口婆心，终于劝住了要汇款的老人。",
+  "synonyms": [
+   "语重心长",
+   "谆谆告诫"
+  ],
+  "origin": "“婆心”指像老婆婆那样仁慈的心肠，原多见于佛教禅宗语录。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "语重心长",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yǔ zhòng xīn cháng",
+  "definition": "言辞恳切，情意深长。",
+  "example": "临行前，父亲语重心长地嘱咐了一番。",
+  "synonyms": [
+   "苦口婆心"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "巧舌如簧",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "qiǎo shé rú huáng",
+  "definition": "舌头灵巧得像乐器里的簧片，形容花言巧语、能说会道。",
+  "example": "推销员巧舌如簧，老人差点签了合同。",
+  "synonyms": [
+   "花言巧语",
+   "能说会道"
+  ],
+  "origin": "源自《诗经·小雅·巧言》：“巧言如簧，颜之厚矣。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "口若悬河",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "kǒu ruò xuán hé",
+  "definition": "说话像瀑布一样滔滔不绝，形容能言善辩。",
+  "example": "一说到恐龙，六岁的弟弟就口若悬河。",
+  "synonyms": [
+   "滔滔不绝",
+   "侃侃而谈"
+  ],
+  "origin": "《世说新语·赏誉》：“郭子玄语议如悬河写水，注而不竭。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "三缄其口",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "sān jiān qí kǒu",
+  "definition": "形容说话十分谨慎，不肯或不敢开口。",
+  "example": "被问到转会传闻，他三缄其口。",
+  "synonyms": [
+   "守口如瓶",
+   "闭口不谈"
+  ],
+  "origin": "《孔子家语·观周》记周太庙前有铜人，“三缄其口”，背上刻着“古之慎言人也”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "character"
+  ]
+ },
+ {
+  "lemma": "振振有词",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "zhèn zhèn yǒu cí",
+  "definition": "自以为理由充分，说个没完。",
+  "example": "弄坏了花瓶，他还振振有词地怪猫。",
+  "synonyms": [
+   "理直气壮",
+   "强词夺理"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "强词夺理",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "qiǎng cí duó lǐ",
+  "definition": "没有道理却硬说成有道理。",
+  "example": "明明闯了红灯还强词夺理，交警也被气笑了。",
+  "synonyms": [
+   "蛮不讲理",
+   "胡搅蛮缠"
+  ],
+  "origin": "“强”在这里读 qiǎng，是勉强的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "据理力争",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "jù lǐ lì zhēng",
+  "definition": "依据道理，尽力争取或争辩。",
+  "example": "她据理力争，终于要回了加班费。",
+  "synonyms": [
+   "理直气壮",
+   "义正词严"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
+ },
+ {
+  "lemma": "无稽之谈",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "wú jī zhī tán",
+  "definition": "没有根据、无从查考的话。",
+  "example": "喝醋能软化血管，不过是无稽之谈。",
+  "synonyms": [
+   "不经之谈",
+   "胡说八道"
+  ],
+  "origin": "“稽”是考查，《尚书·大禹谟》有“无稽之言勿听”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "断章取义",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "duàn zhāng qǔ yì",
+  "definition": "不顾全文，只截取其中一段或一句的意思。",
+  "example": "视频被剪得断章取义，完全歪曲了他的原意。",
+  "synonyms": [
+   "以偏概全"
+  ],
+  "origin": "春秋时人们在外交场合引用《诗经》，常只取其中一章表达己意。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "以偏概全",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yǐ piān gài quán",
+  "definition": "用片面的情况来概括全面。",
+  "example": "遇到一个粗鲁的司机就骂全城，未免以偏概全。",
+  "synonyms": [
+   "管中窥豹",
+   "一叶障目"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "混淆是非",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "hùn xiáo shì fēi",
+  "definition": "故意把正确的说成错误的，把错误的说成正确的。",
+  "example": "这篇文章混淆是非，把受害者写成了肇事者。",
+  "synonyms": [
+   "颠倒黑白",
+   "指鹿为马"
+  ],
+  "origin": "“淆”是混杂的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "颠倒黑白",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "diān dǎo hēi bái",
+  "definition": "把黑的说成白的，白的说成黑的，形容歪曲事实。",
+  "example": "监控录像清清楚楚，谁也别想颠倒黑白。",
+  "synonyms": [
+   "混淆是非",
+   "指鹿为马"
+  ],
+  "origin": "《楚辞·九章·怀沙》有“变白以为黑兮，倒上以为下”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "各执一词",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "gè zhí yī cí",
+  "definition": "各人坚持各人的说法，形容意见不一致。",
+  "example": "两位司机各执一词，只好调出行车记录仪。",
+  "synonyms": [
+   "莫衷一是",
+   "各持己见"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "莫衷一是",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "mò zhōng yī shì",
+  "definition": "意见分歧，不能得出一致的结论。",
+  "example": "关于这座古墓的主人，学界至今莫衷一是。",
+  "synonyms": [
+   "众说纷纭",
+   "各执一词"
+  ],
+  "origin": "“衷”是折中、决断的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "science"
+  ]
+ },
+ {
+  "lemma": "模棱两可",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "mó léng liǎng kě",
+  "definition": "态度、意见含糊，没有明确的主张。",
+  "example": "合同里最怕出现模棱两可的条款。",
+  "synonyms": [
+   "含糊其辞",
+   "不置可否"
+  ],
+  "origin": "唐代宰相苏味道主张处事“模棱以持两端可矣”，被人称作“苏模棱”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "business"
+  ]
+ },
+ {
+  "lemma": "不置可否",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bù zhì kě fǒu",
+  "definition": "不说对，也不说不对，指不明确表态。",
+  "example": "听完方案，客户不置可否地笑了笑。",
+  "synonyms": [
+   "模棱两可"
+  ],
+  "origin": "“置”是放、立，这里指表示。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "吹毛求疵",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "chuī máo qiú cī",
+  "definition": "故意挑剔毛病，寻找差错。",
+  "example": "排版已经很好了，再改就是吹毛求疵。",
+  "synonyms": [
+   "求全责备",
+   "鸡蛋里挑骨头"
+  ],
+  "origin": "出自《韩非子·大体》：“不吹毛而求小疵。”“疵”是小毛病。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "character"
+  ]
+ },
+ {
+  "lemma": "求同存异",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "qiú tóng cún yì",
+  "definition": "找出共同点，保留不同意见。",
+  "example": "合租生活的秘诀就是求同存异。",
+  "synonyms": [
+   "和而不同"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "society"
+  ]
+ },
+ {
+  "lemma": "针锋相对",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "zhēn fēng xiāng duì",
+  "definition": "针尖对针尖，比喻双方策略、论点等尖锐对立。",
+  "example": "辩论赛上，两位四辩针锋相对，互不相让。",
+  "synonyms": [
+   "水火不容",
+   "唇枪舌剑"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate"
+  ]
+ },
+ {
+  "lemma": "唇枪舌剑",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "chún qiāng shé jiàn",
+  "definition": "形容争辩激烈，言辞锋利。",
+  "example": "股东会上一番唇枪舌剑，议案勉强通过。",
+  "synonyms": [
+   "针锋相对",
+   "舌战"
+  ],
+  "origin": "嘴唇像枪，舌头像剑，用兵器比喻言辞。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "business"
+  ]
+ },
+ {
+  "lemma": "危言耸听",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "wēi yán sǒng tīng",
+  "definition": "故意说吓人的话，使听的人吃惊。",
+  "example": "冰川正在消失，这绝不是危言耸听。",
+  "synonyms": [
+   "耸人听闻",
+   "骇人听闻"
+  ],
+  "origin": "“耸”是使人惊动的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "赧然",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "nǎnrán",
+  "definition": "形容因羞愧而脸红的样子。",
+  "example": "被老师当众表扬，他赧然低下了头。",
+  "synonyms": [
+   "羞赧",
+   "羞愧"
+  ],
+  "origin": "“赧”从“赤”，本义就是因羞愧而脸红。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "怅然",
+  "level": 2,
+  "part_of_speech": "形",
+  "ipa": "chàngrán",
+  "definition": "形容不如意、失望的样子。",
+  "example": "末班船已经开走，她怅然站在码头。",
+  "synonyms": [
+   "失落",
+   "惘然"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "释怀",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "shìhuái",
+  "definition": "抛开心中的牵挂或不快，不再放在心上。",
+  "example": "多年以后，他终于对那次失败释怀了。",
+  "synonyms": [
+   "释然",
+   "放下"
+  ],
+  "origin": "“释”是放下、解开，“怀”指心怀。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "缅怀",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "miǎnhuái",
+  "definition": "深情地追念已往的人或事。",
+  "example": "清明这天，人们来到陵园缅怀先烈。",
+  "synonyms": [
+   "追念",
+   "怀念"
+  ],
+  "origin": "“缅”是遥远的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "society"
+  ]
+ },
+ {
+  "lemma": "踟蹰",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "chíchú",
+  "definition": "心中犹豫，要走不走的样子。",
+  "example": "他在产房门外踟蹰，不知该先笑还是先哭。",
+  "synonyms": [
+   "徘徊",
+   "踯躅"
+  ],
+  "origin": "《诗经·邶风·静女》有“爱而不见，搔首踟蹰”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "忐忑",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "tǎntè",
+  "definition": "心神不安。",
+  "example": "等待面试结果的那几天，她一直忐忑不安。",
+  "synonyms": [
+   "不安",
+   "惴惴"
+  ],
+  "origin": "字形很有趣：心在“上”又在“下”，正像七上八下。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "愠怒",
+  "level": 3,
+  "part_of_speech": "形",
+  "ipa": "yùnnù",
+  "definition": "心里恼怒而不明显表露。",
+  "example": "他脸上闪过一丝愠怒，随即又笑了。",
+  "synonyms": [
+   "恼怒",
+   "气恼"
+  ],
+  "origin": "“愠”是含怒，《论语·学而》有“人不知而不愠”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "lemma": "恻隐",
+  "level": 2,
+  "part_of_speech": "动",
+  "ipa": "cèyǐn",
+  "definition": "对遭受不幸的人表示同情、不忍。",
+  "example": "看到路边发抖的小狗，她动了恻隐之心。",
+  "synonyms": [
+   "怜悯",
+   "同情"
+  ],
+  "origin": "《孟子·公孙丑上》：“恻隐之心，仁之端也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "lemma": "耳鬓厮磨",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "ěr bìn sī mó",
+  "definition": "两人的耳朵和鬓发相接触，形容相处亲密。",
+  "example": "两只鹦鹉整天耳鬓厮磨，谁也离不开谁。",
+  "synonyms": [
+   "形影不离",
+   "亲密无间"
+  ],
+  "origin": "《红楼梦》里用来写宝玉和黛玉从小一处长大。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "怦然心动",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "pēng rán xīn dòng",
+  "definition": "因受到吸引而心中跳动，产生爱慕或想要的念头。",
+  "example": "橱窗里的那架旧钢琴让她怦然心动。",
+  "synonyms": [
+   "心驰神往"
+  ],
+  "origin": "“怦”模仿心跳的声音。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "忍俊不禁",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "rěn jùn bù jīn",
+  "definition": "忍不住笑出来。",
+  "example": "小朋友一本正经的回答让全场忍俊不禁。",
+  "synonyms": [
+   "哑然失笑"
+  ],
+  "origin": "“忍俊”就是含笑，因此说“忍俊不禁地笑”是重复。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "黯然神伤",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "àn rán shén shāng",
+  "definition": "心神沮丧，情绪低落、悲伤。",
+  "example": "听到老戏院要拆的消息，他黯然神伤。",
+  "synonyms": [
+   "黯然销魂",
+   "伤心"
+  ],
+  "origin": "“黯然”形容心情沮丧，江淹《别赋》有“黯然销魂者，唯别而已矣”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "五味杂陈",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "wǔ wèi zá chén",
+  "definition": "各种味道混在一起，形容感受复杂，说不清楚。",
+  "example": "看着女儿出嫁，父亲心里五味杂陈。",
+  "synonyms": [
+   "百感交集"
+  ],
+  "origin": "“五味”指甜、酸、苦、辣、咸。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "百感交集",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "bǎi gǎn jiāo jí",
+  "definition": "各种感触交织在一起。",
+  "example": "三十年后重逢，姐妹俩百感交集。",
+  "synonyms": [
+   "五味杂陈",
+   "感慨万千"
+  ],
+  "origin": "《世说新语·言语》记卫玠渡江时说：“见此芒芒，不觉百端交集。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "虚怀若谷",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xū huái ruò gǔ",
+  "definition": "胸怀像山谷那样宽广，形容非常谦虚。",
+  "example": "这位院士虚怀若谷，常向学生请教。",
+  "synonyms": [
+   "谦虚谨慎",
+   "不耻下问"
+  ],
+  "origin": "源自《老子》：“敦兮其若朴，旷兮其若谷。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "刚愎自用",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "gāng bì zì yòng",
+  "definition": "固执己见，不肯听取别人的意见。",
+  "example": "将军刚愎自用，终于吃了败仗。",
+  "synonyms": [
+   "一意孤行",
+   "固执己见"
+  ],
+  "origin": "“愎”是任性、固执，《左传·宣公十二年》有“刚愎不仁”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "特立独行",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "tè lì dú xíng",
+  "definition": "形容人志行高洁、不随波逐流。",
+  "example": "她特立独行，把婚礼办在了图书馆。",
+  "synonyms": [
+   "卓尔不群",
+   "我行我素"
+  ],
+  "origin": "出自《礼记·儒行》：“其特立独行有如此者。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "随波逐流",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "suí bō zhú liú",
+  "definition": "比喻没有主见，只跟着别人走。",
+  "example": "选专业时，他没有随波逐流去报热门。",
+  "synonyms": [
+   "人云亦云",
+   "随声附和"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "沽名钓誉",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "gū míng diào yù",
+  "definition": "故意做作或用某种手段谋取名誉。",
+  "example": "他匿名捐款，不愿被说成沽名钓誉。",
+  "synonyms": [
+   "欺世盗名",
+   "哗众取宠"
+  ],
+  "origin": "“沽”是买，把名誉当作可以买来、钓来的东西。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "society"
+  ]
+ },
+ {
+  "lemma": "哗众取宠",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "huá zhòng qǔ chǒng",
+  "definition": "用浮夸的言行迎合众人，以博得好感或拥护。",
+  "example": "标题哗众取宠，内容却空空如也。",
+  "synonyms": [
+   "沽名钓誉"
+  ],
+  "origin": "《汉书·艺文志》有“苟以哗众取宠”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "society"
+  ]
+ },
+ {
+  "lemma": "韬光养晦",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "tāo guāng yǎng huì",
+  "definition": "隐藏才能，不使外露。",
+  "example": "落选之后，他韬光养晦，专心读书。",
+  "synonyms": [
+   "深藏不露",
+   "不露圭角"
+  ],
+  "origin": "“韬”本指弓袋或剑套，引申为隐藏；“晦”是昏暗不明。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "business"
+  ]
+ },
+ {
+  "lemma": "睚眦必报",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "yá zì bì bào",
+  "definition": "像瞪一下眼睛那样极小的怨恨也要报复，形容心胸狭窄。",
+  "example": "跟睚眦必报的人合伙，迟早要吃亏。",
+  "synonyms": [
+   "小肚鸡肠",
+   "耿耿于怀"
+  ],
+  "origin": "《史记·范雎蔡泽列传》：“一饭之德必偿，睚眦之怨必报。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character"
+  ]
+ },
+ {
+  "lemma": "附庸风雅",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "fù yōng fēng yǎ",
+  "definition": "缺乏文化修养的人为了装点门面而结交文人、参加文化活动。",
+  "example": "他买画并非附庸风雅，而是真心喜欢。",
+  "synonyms": [
+   "装点门面"
+  ],
+  "origin": "“附庸”本指依附于诸侯的小国，“风雅”原指《诗经》中的《国风》和大小《雅》。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "character",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "人情世故",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "rén qíng shì gù",
+  "definition": "为人处世的道理和经验。",
+  "example": "他技术一流，却不大懂人情世故。",
+  "synonyms": [
+   "世态人情"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society"
+  ]
+ },
+ {
+  "lemma": "世态炎凉",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "shì tài yán liáng",
+  "definition": "指有钱有势时人就巴结，无钱无势时人就冷淡。",
+  "example": "公司破产后，他尝尽了世态炎凉。",
+  "synonyms": [
+   "人情冷暖"
+  ],
+  "origin": "“炎”是热，“凉”是冷，用来比喻人情的变化。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "约定俗成",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yuē dìng sú chéng",
+  "definition": "事物的名称或习惯经人们长期使用而确定下来、得到公认。",
+  "example": "公司里约定俗成，周五可以穿便装。",
+  "synonyms": [
+   "习以为常"
+  ],
+  "origin": "出自《荀子·正名》：“约定俗成谓之宜。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "science"
+  ]
+ },
+ {
+  "lemma": "墨守成规",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "mò shǒu chéng guī",
+  "definition": "思想保守，守着老规矩不肯改变。",
+  "example": "如果墨守成规，老字号也会被时代淘汰。",
+  "synonyms": [
+   "因循守旧",
+   "抱残守缺"
+  ],
+  "origin": "战国时墨子善于守城，后人称牢固的防守为“墨守”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "society",
+   "business"
+  ]
+ },
+ {
+  "lemma": "东山再起",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "dōng shān zài qǐ",
+  "definition": "比喻失势或失败之后重新得势。",
+  "example": "破产三年后，他凭一款小游戏东山再起。",
+  "synonyms": [
+   "卷土重来"
+  ],
+  "origin": "东晋谢安曾隐居会稽东山，后来重新出来做官。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "曲高和寡",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "qǔ gāo hè guǎ",
+  "definition": "曲调高深，能跟着唱的人很少，比喻言论或作品不通俗，能理解的人很少。",
+  "example": "这部电影口碑极佳，却曲高和寡，票房惨淡。",
+  "synonyms": [
+   "阳春白雪"
+  ],
+  "origin": "出自宋玉《对楚王问》：“是其曲弥高，其和弥寡。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "阳春白雪",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yáng chūn bái xuě",
+  "definition": "战国时楚国的一种高雅歌曲，比喻高深、不通俗的文学艺术。",
+  "example": "交响乐不该只是少数人的阳春白雪。",
+  "synonyms": [
+   "曲高和寡"
+  ],
+  "origin": "出自宋玉《对楚王问》，与“下里巴人”相对。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "下里巴人",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "xià lǐ bā rén",
+  "definition": "战国时楚国的民间歌曲，泛指通俗的文学艺术。",
+  "example": "他的画既不是阳春白雪，也不是下里巴人。",
+  "synonyms": [
+   "通俗易懂"
+  ],
+  "origin": "出自宋玉《对楚王问》，“下里”指乡里，“巴人”指巴地的人。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "妙笔生花",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "miào bǐ shēng huā",
+  "definition": "形容写作能力高超，写出的文章动人。",
+  "example": "她妙笔生花，把一次普通的赶集写得热闹非凡。",
+  "synonyms": [
+   "文采斐然"
+  ],
+  "origin": "《开元天宝遗事》记李白少年时梦见笔头生花，后来名闻天下。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "字斟句酌",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "zì zhēn jù zhuó",
+  "definition": "对每一字、每一句都仔细推敲，形容写作或说话慎重。",
+  "example": "道歉信只有百来字，他却字斟句酌写了一夜。",
+  "synonyms": [
+   "咬文嚼字",
+   "反复推敲"
+  ],
+  "origin": "“斟酌”本指倒酒时掌握分量，引申为反复考虑。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "跃然纸上",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yuè rán zhǐ shàng",
+  "definition": "形容描写或刻画得非常生动逼真。",
+  "example": "寥寥几笔，一个倔老头便跃然纸上。",
+  "synonyms": [
+   "栩栩如生",
+   "活灵活现"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature"
+  ]
+ },
+ {
+  "lemma": "余音绕梁",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yú yīn rào liáng",
+  "definition": "形容歌声或音乐优美，余味不尽。",
+  "example": "一曲终了，余音绕梁，观众迟迟不肯离场。",
+  "synonyms": [
+   "回味无穷"
+  ],
+  "origin": "《列子·汤问》记韩娥唱歌后，“余音绕梁欐，三日不绝”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "literature",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "海市蜃楼",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "hǎi shì shèn lóu",
+  "definition": "因光线折射而在空中或地面出现的虚幻景象，比喻虚无缥缈的事物。",
+  "example": "没有客户的商业计划不过是海市蜃楼。",
+  "synonyms": [
+   "空中楼阁",
+   "镜花水月"
+  ],
+  "origin": "古人以为是蜃（大蛤）吐气形成的楼台城郭，所以叫“蜃楼”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "昙花一现",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "tán huā yī xiàn",
+  "definition": "比喻美好的事物或景象出现不久就很快消失。",
+  "example": "那支乐队昙花一现，只留下一张专辑。",
+  "synonyms": [
+   "转瞬即逝",
+   "稍纵即逝"
+  ],
+  "origin": "昙花夜间开放，几小时后便凋谢。这一说法源自佛经中的优昙钵花。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "薪火相传",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "xīn huǒ xiāng chuán",
+  "definition": "前一根柴刚烧完，后一根已点燃，比喻学问、技艺代代相传。",
+  "example": "古琴制作在这个家族里薪火相传了六代。",
+  "synonyms": [
+   "代代相传",
+   "一脉相承"
+  ],
+  "origin": "源自《庄子·养生主》：“指穷于为薪，火传也，不知其尽也。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "society"
+  ]
+ },
+ {
+  "lemma": "钟灵毓秀",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "zhōng líng yù xiù",
+  "definition": "指美好的自然环境孕育出优秀的人物。",
+  "example": "这座江南小城钟灵毓秀，出过好几位大画家。",
+  "synonyms": [
+   "人杰地灵"
+  ],
+  "origin": "“钟”是聚集，“毓”是养育。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "nature",
+   "society"
+  ]
+ },
+ {
+  "lemma": "人杰地灵",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "rén jié dì líng",
+  "definition": "指有杰出的人降生或到过，其地也因此成为名胜之地。",
+  "example": "导游一路夸自己的家乡人杰地灵。",
+  "synonyms": [
+   "钟灵毓秀"
+  ],
+  "origin": "出自唐代王勃《滕王阁序》：“人杰地灵，徐孺下陈蕃之榻。”",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "鳞次栉比",
+  "level": 3,
+  "part_of_speech": "成语",
+  "ipa": "lín cì zhì bǐ",
+  "definition": "像鱼鳞和梳子齿那样密密地排列着，多形容房屋等。",
+  "example": "港口边的老房子鳞次栉比，窗台上晒满了鱼干。",
+  "synonyms": [
+   "密密麻麻"
+  ],
+  "origin": "“鳞”是鱼鳞，“栉”是梳子、篦子的总称。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "车水马龙",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "chē shuǐ mǎ lóng",
+  "definition": "车像流水，马像游龙，形容来往车马很多，十分热闹。",
+  "example": "窗外车水马龙，他却在阳台上静静地养兰花。",
+  "synonyms": [
+   "川流不息",
+   "熙来攘往"
+  ],
+  "origin": "《后汉书·皇后纪》记马太后说外戚门前“车如流水，马如游龙”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "society"
+  ]
+ },
+ {
+  "lemma": "川流不息",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "chuān liú bù xī",
+  "definition": "形容行人、车马等像流水一样连续不断。",
+  "example": "展馆门口参观的人川流不息。",
+  "synonyms": [
+   "络绎不绝",
+   "车水马龙"
+  ],
+  "origin": "“川”是河流，所以不能写成“穿”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "络绎不绝",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "luò yì bù jué",
+  "definition": "形容行人、车马等前后相接，连续不断。",
+  "example": "樱花一开，来赏花的游客络绎不绝。",
+  "synonyms": [
+   "川流不息",
+   "接连不断"
+  ],
+  "origin": "“络绎”指往来相续、前后相接。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "日新月异",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "rì xīn yuè yì",
+  "definition": "每天每月都有新的变化，形容发展、进步很快。",
+  "example": "人工智能日新月异，教材年年都要重写。",
+  "synonyms": [
+   "突飞猛进",
+   "一日千里"
+  ],
+  "origin": "《礼记·大学》有“苟日新，日日新，又日新”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "business"
+  ]
+ },
+ {
+  "lemma": "与时俱进",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "yǔ shí jù jìn",
+  "definition": "随着时代的发展而不断前进。",
+  "example": "老字号也要与时俱进，学会在网上卖货。",
+  "synonyms": [
+   "推陈出新"
+  ],
+  "origin": "“俱”是一起的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "推陈出新",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "tuī chén chū xīn",
+  "definition": "去掉旧事物的糟粕，创造出新的事物。",
+  "example": "这位大厨推陈出新，用豆腐做出了甜点。",
+  "synonyms": [
+   "革故鼎新",
+   "除旧布新"
+  ],
+  "origin": "本指仓库里用新粮换掉陈粮。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "独占鳌头",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "dú zhàn áo tóu",
+  "definition": "比喻居首位或取得第一名。",
+  "example": "国产电动车在这一市场上独占鳌头。",
+  "synonyms": [
+   "名列前茅",
+   "首屈一指"
+  ],
+  "origin": "科举时代，状元在殿前接榜时所站的石阶上刻有巨鳌的头，因此用来指中状元。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "society"
+  ]
+ },
+ {
+  "lemma": "首屈一指",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "shǒu qū yī zhǐ",
+  "definition": "弯下手指计数时首先弯下大拇指，表示位居第一。",
+  "example": "论修表的手艺，他在全城首屈一指。",
+  "synonyms": [
+   "独占鳌头",
+   "数一数二"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "博弈",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "bóyì",
+  "definition": "本指下棋，今指各方为谋取利益而互相竞争、较量。",
+  "example": "房价背后是买卖双方长期的博弈。",
+  "synonyms": [
+   "较量",
+   "角逐"
+  ],
+  "origin": "《论语·阳货》有“不有博弈者乎”，“弈”是围棋。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "权衡",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "quánhéng",
+  "definition": "比较和考虑利弊、轻重。",
+  "example": "权衡再三，她放弃了高薪，选择留在家乡。",
+  "synonyms": [
+   "衡量",
+   "考量"
+  ],
+  "origin": "“权”是秤锤，“衡”是秤杆。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "酝酿",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "yùnniàng",
+  "definition": "造酒的发酵过程，比喻事先考虑、商量，或事物逐渐成熟。",
+  "example": "这个剧本在他心里酝酿了整整八年。",
+  "synonyms": [
+   "筹划",
+   "孕育"
+  ],
+  "origin": "两个字都从“酉”，都与酿酒有关。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "沉淀",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "chéndiàn",
+  "definition": "溶液中的固体物质沉到底部，也比喻凝聚、积累。",
+  "example": "时间沉淀下来的，往往是最朴素的东西。",
+  "synonyms": [
+   "积淀",
+   "凝聚"
+  ],
+  "origin": "“淀”本指水底的渣滓。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "折射",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "zhéshè",
+  "definition": "光线等从一种介质进入另一种介质时改变方向，比喻通过某事物表现出实质。",
+  "example": "一张旧菜单折射出三十年的物价变迁。",
+  "synonyms": [
+   "反映",
+   "映照"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "society"
+  ]
+ },
+ {
+  "lemma": "辐射",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "fúshè",
+  "definition": "从中心向各个方向沿直线伸展出去，也指热、光等向四周传播。",
+  "example": "这座枢纽的影响力辐射周边八个省。",
+  "synonyms": [
+   "扩散",
+   "放射"
+  ],
+  "origin": "“辐”是车轮上连接轴心和轮圈的木条，向四面伸展。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "business"
+  ]
+ },
+ {
+  "lemma": "端倪",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "duānní",
+  "definition": "事情的头绪、迹象。",
+  "example": "账目上的小数点让会计看出了端倪。",
+  "synonyms": [
+   "头绪",
+   "眉目"
+  ],
+  "origin": "《庄子·大宗师》有“反覆终始，不知端倪”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "纰漏",
+  "level": 3,
+  "part_of_speech": "名",
+  "ipa": "pīlòu",
+  "definition": "因疏忽而产生的差错、漏洞。",
+  "example": "婚礼筹备得再周密，也难免出点纰漏。",
+  "synonyms": [
+   "疏漏",
+   "差错"
+  ],
+  "origin": "“纰”指布帛、丝缕等破坏散开。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "lemma": "经纬",
+  "level": 2,
+  "part_of_speech": "名",
+  "ipa": "jīngwěi",
+  "definition": "织物的纵线和横线，也指经线和纬线，比喻事物的条理。",
+  "example": "他几句话就理清了整件事的经纬。",
+  "synonyms": [
+   "条理",
+   "脉络"
+  ],
+  "origin": "“经”是织布的纵线，“纬”是横线，后来也用于地球的经线和纬线。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "罗盘",
+  "level": 1,
+  "part_of_speech": "名",
+  "ipa": "luópán",
+  "definition": "利用磁针测定方向的仪器。",
+  "example": "风暴打坏了导航，老船长翻出了祖传的罗盘。",
+  "synonyms": [
+   "指南针"
+  ],
+  "origin": "由指南针和刻有方位的圆盘组成，宋代已用于航海。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "science",
+   "travel"
+  ]
+ },
+ {
+  "lemma": "憩息",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "qìxī",
+  "definition": "休息。",
+  "example": "徒步的队伍在一棵大榕树下憩息。",
+  "synonyms": [
+   "歇息",
+   "小憩"
+  ],
+  "origin": "“憩”就是休息，《诗经·召南·甘棠》有“召伯所憩”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "远眺",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "yuǎntiào",
+  "definition": "向远处看。",
+  "example": "登上灯塔远眺，对岸的城市清晰可见。",
+  "synonyms": [
+   "眺望",
+   "远望"
+  ],
+  "origin": "“眺”指往远处看。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "nature"
+  ]
+ },
+ {
+  "lemma": "徜徉",
+  "level": 3,
+  "part_of_speech": "动",
+  "ipa": "chángyáng",
+  "definition": "闲游，安闲自在地步行。",
+  "example": "周日的下午，她喜欢在旧书市里徜徉。",
+  "synonyms": [
+   "漫步",
+   "流连"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel",
+   "literature"
+  ]
+ },
+ {
+  "lemma": "游历",
+  "level": 1,
+  "part_of_speech": "动",
+  "ipa": "yóulì",
+  "definition": "到远地游览、考察。",
+  "example": "他用一年时间游历了黄河沿岸的村庄。",
+  "synonyms": [
+   "游览",
+   "周游"
+  ],
+  "origin": "“历”是经过的意思。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "travel"
+  ]
+ },
+ {
+  "lemma": "诚恳",
+  "level": 1,
+  "part_of_speech": "形",
+  "ipa": "chéngkěn",
+  "definition": "真诚而恳切。",
+  "example": "他的道歉很诚恳，大家便不再追究。",
+  "synonyms": [
+   "恳切",
+   "真挚"
+  ],
+  "origin": "“恳”从“心”，指真心实意。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "character"
+  ]
+ },
+ {
+  "lemma": "言之凿凿",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "yán zhī záo záo",
+  "definition": "形容说得非常确实。",
+  "example": "邻居言之凿凿，说昨晚看见了流星。",
+  "synonyms": [
+   "信誓旦旦",
+   "有根有据"
+  ],
+  "origin": "“凿凿”指确实、确切。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "动之以情，晓之以理",
+  "level": 1,
+  "part_of_speech": "成语",
+  "ipa": "dòng zhī yǐ qíng, xiǎo zhī yǐ lǐ",
+  "definition": "用感情打动人，用道理说服人。",
+  "example": "班主任动之以情，晓之以理，终于把离家的孩子劝了回来。",
+  "synonyms": [
+   "语重心长",
+   "循循善诱"
+  ],
+  "origin": "“晓”是使人明白。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "emotions"
+  ]
+ },
+ {
+  "lemma": "力排众议",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "lì pái zhòng yì",
+  "definition": "竭力排除各种不同的意见，使自己的主张占上风。",
+  "example": "导演力排众议，把主角交给了一个新人。",
+  "synonyms": [],
+  "origin": "“排”是排除，《三国演义》中写诸葛亮舌战群儒，回目即有“鲁子敬力排众议”。",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "persuasion",
+   "debate"
+  ]
+ },
+ {
+  "lemma": "不攻自破",
+  "level": 2,
+  "part_of_speech": "成语",
+  "ipa": "bù gōng zì pò",
+  "definition": "不用攻击，自己就会破灭，形容论点站不住脚。",
+  "example": "只要公布原始录音，谣言就不攻自破。",
+  "synonyms": [
+   "站不住脚",
+   "漏洞百出"
+  ],
+  "origin": "",
+  "quote": "",
+  "quote_source": "",
+  "topics": [
+   "debate",
+   "persuasion"
+  ]
  }
 ]
