@@ -1,4 +1,4 @@
-# Practice (a quick quiz, a few answers), then Stats.
+# Practice: the page from top to bottom, then the first question of a level, which is never the board.
 appId: com.vikstudios.bovary
 ---
 - launchApp
@@ -9,51 +9,36 @@ appId: com.vikstudios.bovary
 - tapOn: "Practice"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
-    visible: "Quick quiz"
+    visible: "Play level 1"
     timeout: 5000
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 04_01_practice
-- tapOn: "Start"
+- scroll
+- takeScreenshot: 04_02_practice_middle
+- scroll
+- takeScreenshot: 04_03_practice_bottom
+- scrollUntilVisible:
+    element: "Play level 1"
+    direction: UP
+- tapOn: "Play level 1"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible:
       id: "answer"
     timeout: 5000
-- runFlow: common/anr.yaml
-- takeScreenshot: 04_02_question_1
+- waitForAnimationToEnd
+- takeScreenshot: 04_04_question
 - tapOn:
     id: "answer"
     index: 0
-- runFlow: common/anr.yaml
-- takeScreenshot: 04_03_answered_1
-- repeat:
-    times: 4
-    commands:
-      - extendedWaitUntil:
-          visible:
-            id: "answer"
-          timeout: 5000
-      - waitForAnimationToEnd
-      - takeScreenshot: 04_04_question
-      - tapOn:
-          id: "answer"
-          index: 1
+- extendedWaitUntil:
+    visible: "Continue"
+    timeout: 5000
+- takeScreenshot: 04_05_answer
+- tapOn: "Continue"
 - waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 04_05_question_after
-- back
+- tapOn: "Close"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 04_06_practice_again
-- scroll
-- runFlow: common/anr.yaml
-- takeScreenshot: 04_07_practice_bottom
-# Stats
-- tapOn: "Stats"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 04_08_stats
-- scroll
-- runFlow: common/anr.yaml
-- takeScreenshot: 04_09_stats_bottom
