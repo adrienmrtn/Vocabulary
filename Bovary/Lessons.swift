@@ -396,7 +396,6 @@ struct ScrollHint: View {
     /// Already translated; nil shows the chevron alone.
     let text: String?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var bob = false
 
     var body: some View {
         HStack(spacing: 6) {
@@ -406,11 +405,14 @@ struct ScrollHint: View {
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
             }
-            Image(systemName: "chevron.down")
-                .font(.system(size: 15, weight: .heavy))
-                .offset(y: bob ? 3 : -3)
-                // Scoped to the chevron, so the endless bob never moves the feed.
-                .animation(reduceMotion ? nil : Animation.easeInOut(duration: 0.9).repeatForever(autoreverses: true), value: bob)
+            // Moved by the clock, without any animation: an endless one also caught
+            // the first layout of the page, and the chevron flew across the card.
+            TimelineView(.animation(minimumInterval: 1.0 / 30, paused: reduceMotion)) { clock in
+                Image(systemName: "chevron.down")
+                    .font(.system(size: 15, weight: .heavy))
+                    .frame(width: 18, height: 18)
+                    .offset(y: reduceMotion ? 0 : 3 * sin(clock.date.timeIntervalSinceReferenceDate * .pi / 0.9))
+            }
         }
         .foregroundStyle(Color.brandBlue)
         .padding(.horizontal, text == nil ? 12 : 14)
@@ -419,10 +421,6 @@ struct ScrollHint: View {
         .overlay(Capsule().strokeBorder(Color.brandBlue.opacity(0.18), lineWidth: 1))
         .frame(maxWidth: .infinity)
         .accessibilityLabel(text ?? tr("Swipe up for more words"))
-        .onAppear {
-            guard !reduceMotion else { return }
-            bob = true
-        }
     }
 }
 
@@ -454,15 +452,23 @@ struct LessonCover: View {
     }
 
     /// Under the feed's buttons and above the curve, so nothing covers it.
+    @ViewBuilder
     private func drawing(_ art: String) -> some View {
-        ZStack {
-            LinearGradient(colors: [Color.blueTint, Color.bMint], startPoint: .top, endPoint: .bottom)
-            Image(art)
-                .resizable()
-                .scaledToFit()
-                .padding(.horizontal, compact ? 8 : 80)
-                .padding(.top, compact ? 8 : 116)
-                .padding(.bottom, compact ? 8 : 48)
+        if art.hasPrefix("iso_") {
+            // A little landscape with its own sky: from edge to edge, like a photograph.
+            Color.clear
+                .overlay { Image(art).resizable().scaledToFill() }
+                .clipped()
+        } else {
+            ZStack {
+                LinearGradient(colors: [Color.blueTint, Color.bMint], startPoint: .top, endPoint: .bottom)
+                Image(art)
+                    .resizable()
+                    .scaledToFit()
+                    .padding(.horizontal, compact ? 8 : 80)
+                    .padding(.top, compact ? 8 : 116)
+                    .padding(.bottom, compact ? 8 : 48)
+            }
         }
     }
 }
@@ -762,6 +768,7 @@ struct LessonView: View {
                     Image(name)
                         .resizable()
                         .scaledToFit()
+                        .clipShape(RoundedRectangle(cornerRadius: name.hasPrefix("iso_") ? 20 : 0, style: .continuous))
                         .frame(maxHeight: 240)
                         .padding(24)
                         .frame(maxWidth: .infinity)

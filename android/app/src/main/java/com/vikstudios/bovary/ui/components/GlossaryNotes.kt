@@ -180,10 +180,14 @@ fun WordPieces(pieces: List<WordPiece>, join: String?, modifier: Modifier = Modi
     }
 }
 
-/** Says once per page that the underlined words can be tapped; nothing when none of the page's texts has one. */
+/** Says once that the underlined words can be tapped; nothing when none of the texts has one, or one read `before` had. */
 @Composable
-fun GlossaryHint(texts: List<String?>, modifier: Modifier = Modifier) {
-    if (!remember(texts) { texts.any { it != null && Glossary.hasTerm(it) } }) return
+fun GlossaryHint(texts: List<String?>, modifier: Modifier = Modifier, before: List<String?> = emptyList()) {
+    val shown = remember(texts, before) {
+        fun hasTerm(list: List<String?>) = list.any { it != null && Glossary.hasTerm(it) }
+        hasTerm(texts) && !hasTerm(before)
+    }
+    if (!shown) return
     Row(modifier, Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
         Icon(Icons.Filled.TouchApp, null, tint = Palette.muted, modifier = Modifier.size(18.dp))
         Text(tr("Tap an underlined word to see what it is."), style = sans(13, FontWeight.Medium), color = Palette.muted)

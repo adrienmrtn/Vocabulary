@@ -133,19 +133,20 @@ fun LessonPage(lesson: Lesson, theme: AppTheme, lemma: String? = null, hint: Boo
 val Lesson.coverArt: String
     get() = if (cover.isEmpty() && isWord) Catalog.word(id)?.let(FeedArt::art) ?: "obj_openbook" else cover
 
-/** This cover calls for white icons over it: any but a drawing of the kit, which stands on a pale ground. */
-internal fun standsOnDark(cover: String): Boolean = !LessonPictures.isKitArt(cover)
+/** This cover calls for white icons over it: any but an object of the kit, which stands on a pale ground. */
+internal fun standsOnDark(cover: String): Boolean = !LessonPictures.isKitArt(cover) || cover.startsWith("iso_")
 
 /**
  * The cover of a page of the feed. A photograph or a painting covers the
- * frame; a drawing of Bovary's kit (a scene, a topic, an object, Emma) is
- * shown whole on the mist of the blue; a lesson with no picture gets a cover
+ * frame, and so does the landscape of a topic; a drawing of Bovary's kit (a
+ * scene, an object, Emma) is shown whole on the mist of the blue; a lesson with no picture gets a cover
  * set in type. `side` is the room the round buttons take on the trailing side.
  */
 @Composable
 internal fun LessonCover(name: String, lesson: Lesson?, side: Dp, modifier: Modifier = Modifier) {
     when {
         name.isEmpty() -> if (lesson != null) TypeCover(lesson, side, modifier)
+        name.startsWith("iso_") -> LessonPicture(name, modifier, ground = Color.Black)
         LessonPictures.isKitArt(name) ->
             Box(modifier.background(Brush.verticalGradient(listOf(Palette.blueTint, Palette.mint)))) {
                 // Under the feed's bar, above the curve and beside the buttons, so nothing covers it.

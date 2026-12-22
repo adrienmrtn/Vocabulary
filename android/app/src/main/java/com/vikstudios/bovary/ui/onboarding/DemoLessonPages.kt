@@ -116,7 +116,7 @@ internal fun WordDemoLesson(word: String, next: () -> Unit) {
                 DemoHeading("The story behind it")
                 if (hasNotePicture(demo.image)) CaptionedPicture(demo.image.orEmpty(), demo.imageCaption, Modifier.rise(0.1))
                 else WordCover(demo.word)
-                DemoStory(demo.story.orEmpty())
+                DemoStory(demo.story.orEmpty(), before = listOf(demo.etymology) + demo.parts.map { it.note })
             }
             if (demo.hasUsage) add {
                 DemoHeading("How to use it")
@@ -166,7 +166,7 @@ internal fun ExpressionDemoLesson(next: () -> Unit) {
                 DemoHeading("The story behind it")
                 if (hasNotePicture(demo.image)) CaptionedPicture(demo.image.orEmpty(), demo.imageCaption, Modifier.rise(0.1))
                 else FitImage("obj_lorgnette", Modifier.rise(0.1).fillMaxWidth().height(110.dp))
-                DemoStory(demo.story)
+                DemoStory(demo.story, before = listOf(demo.origin) + demo.parts.map { it.note })
             }
             if (demo.example != null || demo.tip != null) add {
                 DemoHeading("How to use it")
@@ -266,10 +266,10 @@ private fun DemoHeading(key: String) {
 
 /** The story, and the line that says its underlined words answer a tap. */
 @Composable
-private fun DemoStory(text: String) {
+private fun DemoStory(text: String, before: List<String?>) {
     Text(remember(text) { Glossary.link(LessonText.styled(text)) }, style = sans(19).copy(lineHeight = 28.sp), color = Palette.ink,
         modifier = Modifier.rise(0.25))
-    GlossaryHint(listOf(text), Modifier.rise(0.35))
+    GlossaryHint(listOf(text), Modifier.rise(0.35), before)
 }
 
 /** The picture of the catalogue's lesson on the word, when there is one. */

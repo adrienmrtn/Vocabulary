@@ -1799,7 +1799,7 @@ struct LessonDemoPage: View {
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
                 .rise(0.25)
-            GlossaryHint(texts: [storyText])
+            GlossaryHint(texts: [storyText], before: [etymology?.text, card?.parts.map(\.note).joined(separator: " ")])
                 .rise(0.35)
         }
     }
@@ -2005,7 +2005,8 @@ struct ExpressionDemoPage: View {
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
                 .rise(0.25)
-            GlossaryHint(texts: [expression.story])
+            GlossaryHint(texts: [expression.story],
+                         before: [expression.origin, expression.parts?.map(\.note).joined(separator: " ")])
                 .rise(0.35)
         }
     }

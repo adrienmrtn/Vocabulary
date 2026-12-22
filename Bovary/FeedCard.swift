@@ -43,6 +43,12 @@ struct FeedCard<Cover: View, Extra: View>: View {
                 // Half the page; it gives way to a long text down to a third.
                 Color.clear
                     .overlay { cover() }
+                    // A light veil under the status bar: the time reads on a dark picture.
+                    .overlay(alignment: .top) {
+                        LinearGradient(colors: [Color.white.opacity(0.6), Color.white.opacity(0)],
+                                       startPoint: .top, endPoint: .bottom)
+                            .frame(height: 76)
+                    }
                     .clipped()
                     .clipShape(ArcBottom())
                     .accessibilityHidden(true)

@@ -295,9 +295,11 @@ struct WordPieces: View {
 struct GlossaryHint: View {
     /// The texts of the page: no hint when nothing in them is underlined.
     let texts: [String?]
+    /// The texts read just above: the hint was already given if one had a term.
+    var before: [String?] = []
 
     var body: some View {
-        if texts.contains(where: { Glossary.hasTerm($0 ?? "") }) {
+        if texts.contains(where: { Glossary.hasTerm($0 ?? "") }), !before.contains(where: { Glossary.hasTerm($0 ?? "") }) {
             Label(tr("Tap an underlined word to see what it is."), systemImage: "hand.tap.fill")
                 .font(.figtree(13, .medium))
                 .foregroundStyle(Color.muted)

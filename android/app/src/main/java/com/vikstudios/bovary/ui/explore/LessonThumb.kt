@@ -85,6 +85,7 @@ internal fun LessonThumb(lesson: Lesson) {
     Box(Modifier.size(side).clip(RoundedCornerShape(16.dp)).clearAndSetSemantics { }) {
         when {
             name.isEmpty() -> TypeThumb(lesson)
+            name.startsWith("iso_") -> PictureThumb(name)
             LessonPictures.isKitArt(name) ->
                 FitImage(name, Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Palette.blueTint, Palette.mint)))
                     .padding(8.dp))
