@@ -35,12 +35,12 @@ import com.vikstudios.bovary.ui.serif
 fun CustomizeScreen() {
     SimpleScreen("Customize the app", 12.dp) {
         // Themes first, across the page; the icon takes the last row whole.
-        WideTile("Themes", "iso_themes", Screen.Themes, Modifier.rise(0.02), detail = "The theme colours the Words tab.")
+        WideTile("Themes", "obj_rose", Screen.Themes, Modifier.rise(0.02), detail = "The theme colours the Words tab.")
         Row(Modifier.rise(0.06).height(IntrinsicSize.Max), Arrangement.spacedBy(10.dp)) {
-            Tile("Notifications", "iso_reminders", Screen.Reminders)
-            Tile("Voices", "iso_voices", Screen.Voices)
+            Tile("Notifications", "obj_letter", Screen.Reminders)
+            Tile("Voices", "obj_bubble", Screen.Voices)
         }
-        WideTile("App icon", "iso_appicon", Screen.AppIcon, Modifier.rise(0.1))
+        WideTile("App icon", "icon_default", Screen.AppIcon, Modifier.rise(0.1))
     }
 }
 

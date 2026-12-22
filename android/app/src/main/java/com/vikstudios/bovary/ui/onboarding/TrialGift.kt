@@ -98,10 +98,10 @@ import kotlin.math.sin
 // The gift of the end of the onboarding (TrialFlow.swift): a box that waits
 // closed among rays that fill the page, and the free trial inside it.
 
-private val gifts = listOf("iso_literature" to "Every word", "iso_collections" to "Every topic", "iso_shuffle" to "Every game")
+private val gifts = listOf("obj_book" to "Every word", "obj_books" to "Every topic", "obj_trophy" to "Every game")
 
 /**
- * "But wait, I saved the best for last: I have a gift for you." A tap on the
+ * "And the best for last… I have a gift for you." A tap on the
  * box, or on the button, lifts the lid: light pours out, the rays turn gold,
  * confetti bursts once and is gone, and the free trial shows.
  */
@@ -160,8 +160,13 @@ private fun GiftAnnouncement() {
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Mascot(104.dp, "gift")
-        Text(tr("But wait, I saved the best for last: I have a gift for you."), style = slab(24).copy(lineHeight = 30.sp),
-            color = Palette.ink, textAlign = TextAlign.Center, modifier = Modifier.rise(0.05).semantics { heading() })
+        Column(Modifier.rise(0.05), horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(tr("And the best for last…"), style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink,
+                textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+            Text(tr("I have a gift for you."), style = sans(19).copy(lineHeight = 26.sp), color = Palette.muted,
+                textAlign = TextAlign.Center)
+        }
     }
 }
 

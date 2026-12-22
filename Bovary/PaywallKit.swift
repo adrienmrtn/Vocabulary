@@ -207,12 +207,12 @@ struct PremiumFeatures: View {
     typealias Feature = (art: String, title: String, detail: String)
 
     static let all: [Feature] = [
-        ("iso_debate", "Speeches", "The great speeches, read and explained"),
-        ("obj_bubble", "Quotes", "Famous quotations, and what they really mean"),
-        ("iso_medal_expression", "Expressions", "Where the sayings you use come from"),
-        ("iso_words", "Words", "Rare, precise words, a new one every day"),
-        ("iso_shuffle", "Games and duels", "Quizzes, practice and duels with friends"),
-        ("iso_widgets", "Widgets", "Your word of the day on your Home and Lock Screen")
+        ("obj_bubble", "Speeches", "The great speeches, read and explained"),
+        ("obj_quill", "Quotes", "Famous quotations, and what they really mean"),
+        ("obj_lorgnette", "Expressions", "Where the sayings you use come from"),
+        ("obj_book", "Words", "Rare, precise words, a new one every day"),
+        ("obj_trophy", "Games and duels", "Quizzes, practice and duels with friends"),
+        ("obj_letter", "Widgets", "Your word of the day on your Home and Lock Screen")
     ]
 
     var items: [Feature] = PremiumFeatures.all

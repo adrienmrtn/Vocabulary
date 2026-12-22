@@ -206,5 +206,6 @@ final class LanguageStore: ObservableObject {
         Backend.shared.languageChanged()
         // The notifications already planned carry words of the other language.
         Notifications.scheduleWords()
+        TrialReminder.plan()
     }
 }

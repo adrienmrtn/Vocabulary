@@ -515,7 +515,7 @@ struct LeagueView: View {
 struct LeagueRules: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            FitImage(name: "iso_podium")
+            FitImage(name: "obj_trophy")
                 .frame(width: 96, height: 96)
             Text(tr("How to climb"))
                 .font(.serif(28))
@@ -554,7 +554,7 @@ struct LeagueOutcomeView: View {
     var body: some View {
         VStack(spacing: 18) {
             Spacer()
-            FitImage(name: promoted ? "iso_trophy" : (demoted ? "iso_history" : "iso_podium"))
+            FitImage(name: promoted ? "obj_trophy" : (demoted ? "obj_openbook" : "obj_trophy"))
                 .frame(width: 210, height: 210)
                 .scaleEffect(shown ? 1 : 0.7)
                 .opacity(shown ? 1 : 0)

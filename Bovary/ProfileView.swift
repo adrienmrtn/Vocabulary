@@ -15,10 +15,10 @@ struct ProfileView: View {
     }
 
     private let shortcuts: [(title: String, image: String)] = [
-        ("History", "iso_history"),
-        ("Favorites", "iso_favorites"),
-        ("Your words", "iso_words"),
-        ("Collections", "iso_collections")
+        ("History", "obj_openbook"),
+        ("Favorites", "bonus_heart"),
+        ("Your words", "obj_book"),
+        ("Collections", "obj_books")
     ]
 
     /// How many the member has, drawn at the end of a shortcut's row.
@@ -108,7 +108,7 @@ struct ProfileView: View {
                         .buttonStyle(PressStyle())
                         Rectangle().fill(Color.line).frame(height: 1)
                         NavigationLink { CustomizeScreen() } label: {
-                            ProfileRow(image: "iso_themes", title: "Customize the app",
+                            ProfileRow(image: "obj_rose", title: "Customize the app",
                                        detail: "Themes, reminders, voices, widgets, icon")
                         }
                         .buttonStyle(PressStyle())
@@ -168,7 +168,7 @@ struct PremiumUpsellCard: View {
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     Spacer(minLength: 0)
-                    FitImage(name: "iso_premium")
+                    FitImage(name: "bonus_crown")
                         .frame(width: 78, height: 78)
                         .accessibilityHidden(true)
                 }
@@ -359,22 +359,22 @@ struct CustomizeScreen: View {
             VStack(spacing: 12) {
                 // Themes first, across the page; the four others in a square.
                 NavigationLink { ThemesScreen() } label: {
-                    ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "iso_themes")
+                    ProfileFeature(title: "Themes", detail: "The theme colours the Words tab.", image: "obj_rose")
                 }
                 .buttonStyle(PressStyle())
                 .rise(0.02)
                 LazyVGrid(columns: columns, spacing: 10) {
                     NavigationLink { RemindersScreen() } label: {
-                        ProfileTile(title: "Notifications", image: "iso_reminders")
+                        ProfileTile(title: "Notifications", image: "obj_letter")
                     }
                     NavigationLink { VoiceScreen() } label: {
-                        ProfileTile(title: "Voices", image: "iso_voices")
+                        ProfileTile(title: "Voices", image: "obj_bubble")
                     }
                     NavigationLink { WidgetScreen() } label: {
-                        ProfileTile(title: "Home Screen widgets", image: "iso_widgets")
+                        ProfileTile(title: "Home Screen widgets", image: "obj_letter")
                     }
                     NavigationLink { IconScreen() } label: {
-                        ProfileTile(title: "App icon", image: "iso_appicon")
+                        ProfileTile(title: "App icon", image: "icon_default")
                     }
                 }
                 .buttonStyle(PressStyle())
@@ -919,6 +919,14 @@ struct ReminderSettings: View {
 }
 
 enum Notifications {
+    /// Whether the member wants words through the day. Never set for those who
+    /// allowed them before the end of the trial had its own notification.
+    static let wordsKey = "wordRemindersOn"
+
+    private static var wordsWanted: Bool {
+        UserDefaults.standard.object(forKey: wordsKey) as? Bool ?? true
+    }
+
     /// Asks iOS for permission, plans the words if it is given, then goes on.
     static func requestPermission(then completion: @escaping () -> Void) {
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
@@ -930,6 +938,7 @@ enum Notifications {
                 "end": defaults.object(forKey: "reminderEnd") as? Int ?? 22 * 60
             ])
             DispatchQueue.main.async {
+                defaults.set(true, forKey: wordsKey)
                 scheduleWords()
                 completion()
             }
@@ -950,14 +959,13 @@ enum Notifications {
             guard settings.authorizationStatus == .authorized
                     || settings.authorizationStatus == .provisional else { return }
             DispatchQueue.main.async {
-                let requests = wordRequests()
+                let requests = wordsWanted ? wordRequests() : []
                 center.getPendingNotificationRequests { pending in
                     // Adding replaces a request of the same name: only those
                     // that are not planned again need to go.
                     let keep = Set(requests.map(\.identifier))
-                    // "trial-reminder", "trial-ends-tomorrow": the end of the trial was once a
-                    // notification; it is now only a card in the app (TrialEndingBanner), and a
-                    // reminder still waiting goes.
+                    // "trial-reminder", "trial-ends-tomorrow": what the end of the trial was called
+                    // before TrialReminder.
                     let old = pending.map(\.identifier).filter {
                         ($0.hasPrefix("word-") && !keep.contains($0))
                             || $0 == "trial-reminder" || $0 == "trial-ends-tomorrow"

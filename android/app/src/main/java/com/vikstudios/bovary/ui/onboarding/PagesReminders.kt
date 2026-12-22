@@ -115,6 +115,7 @@ internal fun NotificationsPage(next: () -> Unit) {
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         Notifications.markAsked()
         log(granted, asked = true)
+        Notifications.wantWords(true)
         Notifications.scheduleWords(context)
         next()
     }
@@ -125,6 +126,7 @@ internal fun NotificationsPage(next: () -> Unit) {
             when {
                 allowed -> {
                     log(true, asked = false)
+                    Notifications.wantWords(true)
                     Notifications.scheduleWords(context)
                     next()
                 }

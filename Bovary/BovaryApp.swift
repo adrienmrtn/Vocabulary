@@ -184,6 +184,8 @@ struct MainTabView: View {
                 LessonView(lesson: lesson, openAll: true)
             }
         case "trialthanks": TrialFlow(onFinish: {}, start: .thanks)
+        case "trialready": TrialFlow(onFinish: {}, start: .ready)
+        case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
         case "trialgift": TrialFlow(onFinish: {}, start: .gift)
         case "trialpaywall", "trialexit", "trialwait": TrialFlow(onFinish: {}, start: .paywall)
         case "expressiondemo":

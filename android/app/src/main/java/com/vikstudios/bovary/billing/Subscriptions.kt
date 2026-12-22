@@ -24,11 +24,13 @@ import com.revenuecat.purchases.awaitRestore
 import com.revenuecat.purchases.interfaces.UpdatedCustomerInfoListener
 import com.revenuecat.purchases.models.Period
 import com.vikstudios.bovary.BuildConfig
+import com.vikstudios.bovary.BovaryApplication
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.analytics.MetaAds
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.notify.Notifications
 import kotlinx.coroutines.CancellationException
 import java.text.NumberFormat
 import java.util.Currency
@@ -276,6 +278,7 @@ object Subscriptions {
         statusKnown = true
         // Named as on iOS ("trial"); read by name, as the period above.
         trialEndsAt = entitlement?.takeIf { active && period == "trial" && it.willRenew }?.expirationDate?.time
+        Notifications.planTrialEnd(BovaryApplication.context, trialEndsAt)
     }
 }
 

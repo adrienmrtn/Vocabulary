@@ -13,14 +13,16 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import com.vikstudios.bovary.MainActivity
 import com.vikstudios.bovary.R
+import com.vikstudios.bovary.billing.TrialNotice
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.tr
 import java.time.ZoneId
 
 /**
- * The word notifications, as `Notifications` on iOS. The end of the free trial
- * is no longer a notification: the home page says it (TrialEndingBanner).
+ * The word notifications, as `Notifications` on iOS. They stay off
+ * until the member turns them on. The end of the free trial has its own
+ * notification, the day before; the home page says it too (TrialEndingBanner).
  *
  * Android has no queue of planned notifications: one alarm waits for the next
  * word, and when it rings the word is shown and the following alarm is set.
@@ -33,14 +35,16 @@ import java.time.ZoneId
  */
 object Notifications {
     private const val WORDS_CHANNEL = "words"
-    /** What the trial reminder used: kept to take away what an earlier version left. */
     private const val TRIAL_CHANNEL = "trial"
-    private const val TRIAL_KEY = "trialReminderAt"
+    /** When the free trial ends, kept so the alarm can be set again after a restart. */
+    private const val TRIAL_KEY = "trialEndForReminder"
+    /** Whether the member wants words through the day. */
+    private const val WORDS_KEY = "wordRemindersOn"
     private const val WORD_REQUEST = 1
     private const val TRIAL_REQUEST = 2
 
     const val ACTION_WORD = "com.vikstudios.bovary.WORD"
-    private const val ACTION_TRIAL = "com.vikstudios.bovary.TRIAL"
+    internal const val ACTION_TRIAL = "com.vikstudios.bovary.TRIAL"
     const val EXTRA_SERIAL = "serial"
     const val EXTRA_SLOT = "slot"
     /** On the intent a notification opens: which notification ("word-3", "trial") and its word, for the analytics. */
@@ -55,6 +59,11 @@ object Notifications {
     /** Whether the app may still show the system's request (Android 13 and later, never asked yet). */
     fun canAsk(context: Context): Boolean =
         Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && !allowed(context) && !Prefs.bool(ASKED_KEY, false)
+
+    /** On once the member asked for words. Before that key existed, being asked by the system meant it. */
+    private val wordsWanted: Boolean get() = Prefs.bool(WORDS_KEY, Prefs.bool(ASKED_KEY, false))
+
+    fun wantWords(on: Boolean) = Prefs.putBool(WORDS_KEY, on)
 
     /** The system's request was shown and answered. */
     fun markAsked() = Prefs.putBool(ASKED_KEY, true)
@@ -83,7 +92,8 @@ object Notifications {
         val manager = context.getSystemService(NotificationManager::class.java) ?: return
         manager.createNotificationChannel(
             NotificationChannel(WORDS_CHANNEL, tr("Notifications"), NotificationManager.IMPORTANCE_DEFAULT))
-        runCatching { manager.deleteNotificationChannel(TRIAL_CHANNEL) }
+        manager.createNotificationChannel(
+            NotificationChannel(TRIAL_CHANNEL, tr("Free trial reminder"), NotificationManager.IMPORTANCE_DEFAULT))
     }
 
     private fun alarms(context: Context) = context.getSystemService(AlarmManager::class.java)
@@ -98,9 +108,8 @@ object Notifications {
      * and the waiting alarm goes.
      */
     fun scheduleWords(context: Context, now: Long = System.currentTimeMillis()) {
-        cancelTrialReminder(context)
         val alarms = alarms(context) ?: return
-        if (!allowed(context)) {
+        if (!allowed(context) || !wordsWanted) {
             runCatching { alarms.cancel(pending(context, ACTION_WORD, WORD_REQUEST)) }
             return
         }
@@ -114,17 +123,45 @@ object Notifications {
         setAlarm(context, next.fireAt, intent)
     }
 
-    /** A trial reminder an earlier version set: its alarm goes. */
-    private fun cancelTrialReminder(context: Context) {
-        if (Prefs.long(TRIAL_KEY, 0) <= 0) return
+    /** Sets the alarm of the day before the trial ends, or takes it away ([end] null: no trial, or cancelled). */
+    fun planTrialEnd(context: Context, end: Long?) {
+        val fire = end?.let { TrialNotice.moment(it) }
+        val intent = pending(context, ACTION_TRIAL, TRIAL_REQUEST)
+        if (fire == null) {
+            if (Prefs.long(TRIAL_KEY, 0) <= 0) return
+            Prefs.remove(TRIAL_KEY)
+            runCatching { alarms(context)?.cancel(intent) }
+            return
+        }
+        Prefs.putLong(TRIAL_KEY, end)
+        setAlarm(context, fire, intent)
+    }
+
+    /** "Your free trial ends tomorrow", the notification promised at the end of the onboarding. */
+    @android.annotation.SuppressLint("MissingPermission")
+    internal fun showTrialEnd(context: Context) {
+        val end = Prefs.long(TRIAL_KEY, 0)
         Prefs.remove(TRIAL_KEY)
-        runCatching { alarms(context)?.cancel(pending(context, ACTION_TRIAL, TRIAL_REQUEST)) }
+        if (end <= System.currentTimeMillis() || !allowed(context)) return
+        createChannels(context)
+        val tomorrow = TrialNotice.at(end) == TrialNotice.TOMORROW
+        val text = tr(if (tomorrow) "Your Bovary subscription starts tomorrow. You can cancel anytime in your Google Play settings."
+            else "No commitment. Cancel anytime.")
+        val notification = NotificationCompat.Builder(context, TRIAL_CHANNEL)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(tr(if (tomorrow) "Your free trial ends tomorrow" else "Your free trial is ending soon"))
+            .setContentText(text)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(text))
+            .setContentIntent(openApp(context, 90, "trial"))
+            .setAutoCancel(true)
+            .build()
+        runCatching { NotificationManagerCompat.from(context).notify(TRIAL_CHANNEL, 0, notification) }
     }
 
     /** After a restart or a clock change: the alarms are gone or out of step. */
     fun restore(context: Context) {
         scheduleWords(context)
-        cancelTrialReminder(context)
+        Prefs.long(TRIAL_KEY, 0).takeIf { it > 0 }?.let { planTrialEnd(context, it) }
     }
 
     /** Opens the app; each notification has its own request code, so it keeps its own word. */
@@ -160,6 +197,7 @@ object Notifications {
 class AlarmReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         when (intent.action) {
+            Notifications.ACTION_TRIAL -> Notifications.showTrialEnd(context)
             Notifications.ACTION_WORD -> {
                 Notifications.showWord(context, intent.getLongExtra(Notifications.EXTRA_SERIAL, 0),
                     intent.getIntExtra(Notifications.EXTRA_SLOT, 0))

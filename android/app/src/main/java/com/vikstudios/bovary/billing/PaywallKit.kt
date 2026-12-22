@@ -305,11 +305,11 @@ class PremiumFeature(val art: String, val title: String, val detail: String)
 
 /** Everything Premium opens. The first four are the lessons, shown alone at a gate. */
 val premiumFeatures = listOf(
-    PremiumFeature("iso_debate", "Speeches", "The great speeches, read and explained"),
-    PremiumFeature("obj_bubble", "Quotes", "Famous quotations, and what they really mean"),
-    PremiumFeature("iso_medal_expression", "Expressions", "Where the sayings you use come from"),
-    PremiumFeature("iso_words", "Words", "Rare, precise words, a new one every day"),
-    PremiumFeature("iso_shuffle", "Games and duels", "Quizzes, practice and duels with friends"),
+    PremiumFeature("obj_bubble", "Speeches", "The great speeches, read and explained"),
+    PremiumFeature("obj_quill", "Quotes", "Famous quotations, and what they really mean"),
+    PremiumFeature("obj_lorgnette", "Expressions", "Where the sayings you use come from"),
+    PremiumFeature("obj_book", "Words", "Rare, precise words, a new one every day"),
+    PremiumFeature("obj_trophy", "Games and duels", "Quizzes, practice and duels with friends"),
 )
 
 /** What Premium opens, on one white card. Each row rises after the one before. */

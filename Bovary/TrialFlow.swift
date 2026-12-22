@@ -2,8 +2,9 @@ import SwiftUI
 import RevenueCat
 
 // The end of the onboarding, after the account: Bovary thanks the member by
-// name and lists what she will teach, then keeps the best for last, a gift
-// (the free trial), then the offer with everything it opens. Closing the
+// name and lists what she will teach, says that everything is ready, then
+// keeps the best for last, a gift (the free trial), promises a notification
+// before it ends, then the offer with everything it opens. Closing the
 // offer, or dismissing the App Store sheet, brings "Wait, I have another
 // offer for you!" and the lower price, once.
 
@@ -52,20 +53,22 @@ struct PlanQuote {
 /// True while CI takes its screenshots: the plans are made up.
 private var previewing: Bool { UserDefaults.standard.string(forKey: "screenshotScreen") != nil }
 
-/// Runs the three pages. A member who can no longer have the free trial
-/// skips the gift and gets the plain offer: nothing here promises what Apple
+/// Runs the pages. A member who can no longer have the free trial
+/// skips the gift and the promise of a notification and gets the plain offer: nothing here promises what Apple
 /// will not give.
 struct TrialFlow: View {
     let onFinish: () -> Void
     var start: Stage = .thanks
 
     enum Stage: Int {
-        case thanks, gift, paywall
+        case thanks, ready, gift, reminder, paywall
 
         var name: String {
             switch self {
             case .thanks: return "trial_thanks"
+            case .ready: return "trial_ready"
             case .gift: return "trial_gift"
+            case .reminder: return "trial_reminder"
             case .paywall: return "trial_paywall"
             }
         }
@@ -99,9 +102,13 @@ struct TrialFlow: View {
             Group {
                 switch stage {
                 case .thanks:
-                    TrialThanksPage(next: { go(hasTrial ? .gift : .paywall) })
+                    TrialThanksPage(next: { go(.ready) })
+                case .ready:
+                    TrialReadyPage(next: { go(hasTrial ? .gift : .paywall) })
                 case .gift:
-                    TrialGiftPage(days: days ?? 3, next: { go(.paywall) })
+                    TrialGiftPage(days: days ?? 3, next: { go(hasTrial ? .reminder : .paywall) })
+                case .reminder:
+                    TrialReminderPage(next: { go(.paywall) })
                 case .paywall:
                     if hasTrial {
                         TrialPaywall(main: main, onFinish: onFinish)
@@ -145,7 +152,7 @@ struct TrialThanksPage: View {
     @State private var started = false
 
     private let items: [(art: String, title: String)] = [
-        ("obj_bubble", "Quotes"), ("iso_debate", "Speeches"), ("iso_words", "Words"), ("iso_medal_expression", "Expressions")
+        ("obj_quill", "Quotes"), ("obj_bubble", "Speeches"), ("obj_book", "Words"), ("obj_lorgnette", "Expressions")
     ]
 
     private var title: String {
@@ -223,9 +230,227 @@ struct TrialThanksPage: View {
     }
 }
 
-// MARK: - 2 · The gift
+// MARK: - 2 · Everything is ready
 
-/// "But wait, I saved the best for last: I have a gift for you." The box
+/// "Everything is ready, Léa! Soon you'll impress your friends and family with
+/// everything you know." Around Bovary, what they will say then.
+struct TrialReadyPage: View {
+    let next: () -> Void
+
+    @State private var shown = 0
+    @State private var started = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// A short phone, where the picture is drawn smaller.
+    private var small: Bool { UIScreen.main.bounds.height < 700 }
+
+    private var title: String {
+        let name = UserStore.shared.state.displayName.trimmingCharacters(in: .whitespaces)
+        return name.isEmpty ? tr("Everything is ready!") : tr("Everything is ready, %@!", name)
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(spacing: small ? 14 : 22) {
+                    VStack(spacing: 10) {
+                        bubble("Where did you learn that word?", index: 0, side: .leading)
+                        bubble("You know so many things!", index: 1, side: .trailing)
+                        bubble("Tell us another story!", index: 2, side: .leading)
+                    }
+                    .padding(.top, small ? 14 : 34)
+                    Mascot(size: small ? 150 : 200, pose: "cheer")
+                        .background {
+                            Circle()
+                                .fill(Color.blueTint)
+                                .frame(width: small ? 176 : 236, height: small ? 176 : 236)
+                        }
+                        .padding(.vertical, 10)
+                        .rise(0.05)
+                    Text(title)
+                        .font(.slab(30))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .rise(0.15)
+                    Text(tr("Soon you'll impress your friends and family with everything you know."))
+                        .font(.figtree(18))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .rise(0.25)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.bottom, OnboardingLayout.gap)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: "Continue", enabled: true, action: next)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .task {
+            guard !started else { return }
+            started = true
+            Haptics.success()
+            try? await Task.sleep(nanoseconds: 500_000_000)
+            for index in 0..<3 {
+                guard !Task.isCancelled else { return }
+                withAnimation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.45, dampingFraction: 0.65)) {
+                    shown = index + 1
+                }
+                Haptics.tap()
+                try? await Task.sleep(nanoseconds: 600_000_000)
+            }
+        }
+    }
+
+    /// What someone says to the member, on their side of the page.
+    private func bubble(_ text: String, index: Int, side: HorizontalAlignment) -> some View {
+        let on = index < shown
+        return Text(tr(text))
+            .font(.figtree(17, .semibold))
+            .foregroundStyle(side == .leading ? Color.ink : Color.white)
+            .fixedSize(horizontal: false, vertical: true)
+            .padding(.horizontal, 18)
+            .padding(.vertical, 12)
+            .background(
+                UnevenRoundedRectangle(topLeadingRadius: 20, bottomLeadingRadius: side == .leading ? 5 : 20,
+                                       bottomTrailingRadius: side == .leading ? 20 : 5, topTrailingRadius: 20,
+                                       style: .continuous)
+                    .fill(side == .leading ? Color.white : Color.brandBlue)
+                    .shadow(color: Color.blueDark.opacity(0.1), radius: 10, y: 4)
+            )
+            .scaleEffect(on ? 1 : 0.6, anchor: side == .leading ? .bottomLeading : .bottomTrailing)
+            .opacity(on ? 1 : 0)
+            .frame(maxWidth: .infinity, alignment: side == .leading ? .leading : .trailing)
+    }
+}
+
+// MARK: - 4 · A notification before the trial ends
+
+/// "We'll send you a notification 1 day before your free trial ends. No bad
+/// surprises." The notification drops from the bell as the member will get
+/// it. The button asks iOS for the permission, for this one notification only:
+/// the daily words stay off until they are turned on in the profile.
+struct TrialReminderPage: View {
+    let next: () -> Void
+
+    @State private var dropped = false
+    @State private var ringing = false
+    @State private var asking = false
+    /// Notifications were refused before: the app itself will say it.
+    @State private var refused = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(spacing: 26) {
+                    bell
+                        .padding(.top, 40)
+                    TrialNotificationCard()
+                        .offset(y: dropped ? 0 : -46)
+                        .scaleEffect(dropped ? 1 : 0.86)
+                        .opacity(dropped ? 1 : 0)
+                    VStack(spacing: 12) {
+                        Text(tr(refused ? "We'll remind you in the app 1 day before your free trial ends."
+                                        : "We'll send you a notification 1 day before your free trial ends."))
+                            .font(.slab(28))
+                            .multilineTextAlignment(.center)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(tr("No bad surprises."))
+                            .font(.figtree(18))
+                            .foregroundStyle(Color.muted)
+                            .multilineTextAlignment(.center)
+                    }
+                    .rise(0.2)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.bottom, OnboardingLayout.gap)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: "Continue", enabled: !asking) {
+                asking = true
+                TrialReminder.requestPermission {
+                    asking = false
+                    next()
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .task {
+            refused = await TrialReminder.refused()
+            guard (try? await Task.sleep(nanoseconds: 450_000_000)) != nil else { return }
+            Haptics.tap()
+            if !reduceMotion {
+                withAnimation(.easeInOut(duration: 0.11).repeatCount(7, autoreverses: true)) { ringing = true }
+            }
+            withAnimation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.55, dampingFraction: 0.7)) {
+                dropped = true
+            }
+            guard (try? await Task.sleep(nanoseconds: 800_000_000)) != nil else { return }
+            withAnimation(.easeOut(duration: 0.15)) { ringing = false }
+        }
+    }
+
+    private var bell: some View {
+        ZStack {
+            Circle()
+                .fill(Color.blueTint)
+                .frame(width: 148, height: 148)
+            Image(systemName: "bell.fill")
+                .font(.system(size: 66, weight: .semibold))
+                .foregroundStyle(Color.brandBlue)
+                .rotationEffect(.degrees(ringing ? 11 : 0), anchor: .top)
+            Text(verbatim: "1")
+                .font(.figtree(22, .bold))
+                .foregroundStyle(.white)
+                .frame(width: 42, height: 42)
+                .background(Circle().fill(Color.coral))
+                .overlay(Circle().stroke(Color.white, lineWidth: 4))
+                .offset(x: 36, y: -34)
+                .scaleEffect(dropped ? 1 : 0.4)
+        }
+        .accessibilityHidden(true)
+    }
+}
+
+/// The notification as iOS will show it.
+private struct TrialNotificationCard: View {
+    var body: some View {
+        HStack(alignment: .center, spacing: 12) {
+            FitImage(name: "icon_default")
+                .frame(width: 44, height: 44)
+            VStack(alignment: .leading, spacing: 2) {
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    Text(tr("Your free trial ends tomorrow"))
+                        .font(.figtree(16, .bold))
+                        .foregroundStyle(Color.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Spacer(minLength: 0)
+                    Text(tr("now"))
+                        .font(.figtree(13))
+                        .foregroundStyle(Color.muted)
+                }
+                Text(tr("Your words are waiting for you."))
+                    .font(.figtree(15))
+                    .foregroundStyle(Color.ink.opacity(0.75))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(14)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.white)
+            .shadow(color: Color.blueDark.opacity(0.14), radius: 18, y: 8))
+        .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(Color.line, lineWidth: 1))
+        .accessibilityElement(children: .combine)
+    }
+}
+
+// MARK: - 3 · The gift
+
+/// "And the best for last… I have a gift for you." The box
 /// waits closed in the middle of rays that fill the page, rocking a little.
 /// A tap on it (or on the button) lifts the lid: light pours out, the rays
 /// turn gold, confetti bursts once and is gone, and the free trial shows.
@@ -242,7 +467,7 @@ struct TrialGiftPage: View {
     private var small: Bool { UIScreen.main.bounds.height < 700 }
 
     private let items: [(art: String, title: String)] = [
-        ("iso_literature", "Every word"), ("iso_collections", "Every topic"), ("iso_shuffle", "Every game")
+        ("obj_book", "Every word"), ("obj_books", "Every topic"), ("obj_trophy", "Every game")
     ]
 
     var body: some View {
@@ -311,11 +536,17 @@ struct TrialGiftPage: View {
         } else {
             VStack(spacing: 12) {
                 Mascot(size: 104, pose: "gift")
-                Text(tr("But wait, I saved the best for last: I have a gift for you."))
-                    .font(.slab(24))
-                    .foregroundStyle(Color.ink)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
+                VStack(spacing: 6) {
+                    Text(tr("And the best for last…"))
+                        .font(.slab(30))
+                        .foregroundStyle(Color.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text(tr("I have a gift for you."))
+                        .font(.figtree(19))
+                        .foregroundStyle(Color.muted)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .multilineTextAlignment(.center)
             }
             .frame(maxWidth: .infinity)
             .rise(0.05)
@@ -632,7 +863,7 @@ struct TrialPaywall: View {
                 ScrollView {
                     VStack(spacing: 16) {
                         // The promise, centred: the crown of the kit and one line.
-                        FitImage(name: "iso_premium")
+                        FitImage(name: "bonus_crown")
                             .frame(width: 80, height: 80)
                             .modifier(Pop(delay: 0.05))
                         Text(tr("Unlock all of Bovary"))

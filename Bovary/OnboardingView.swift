@@ -178,7 +178,7 @@ enum OnboardingStep {
         .language,
         .talk(key: "hello",
               lines: ["Hi, I'm Bovary!",
-                      "I'm the heroine of one of the great novels of French literature.",
+                      "I'm one of the heroines of one of the greatest novels in classic literature.",
                       "And every day, I'll help you discover words, speeches and the history of your language."],
               cta: "Hi Bovary!", pose: "wave"),
         .secrets,

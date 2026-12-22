@@ -32,7 +32,7 @@ import com.vikstudios.bovary.ui.serif
 @Composable
 fun LeagueRulesSheet() {
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(24.dp), Arrangement.spacedBy(16.dp)) {
-        FitImage("iso_podium", Modifier.size(96.dp))
+        FitImage("obj_trophy", Modifier.size(96.dp))
         Text(tr("How to climb"), style = serif(28), color = Palette.ink, modifier = Modifier.semantics { heading() })
         Rule(Icons.AutoMirrored.Filled.MenuBook, "Each word you read: 10 points")
         Rule(Icons.Filled.CalendarMonth, "Each day you open Bovary: 20 points")

@@ -71,13 +71,13 @@ fun ProfileView() {
         SectionTitle("Your Vocabulary", Modifier.rise(0.08))
         TestMeBanner(state.history.size, Modifier.rise(0.1)) { Nav.push(Screen.HistoryTest) }
         Column(Modifier.rise(0.12).fillMaxWidth().card()) {
-            ProfileRow("iso_history", "History", value = state.history.size) { Nav.push(Screen.History) }
+            ProfileRow("obj_openbook", "History", value = state.history.size) { Nav.push(Screen.History) }
             RowLine()
-            ProfileRow("iso_favorites", "Favorites", value = state.favorites.size) { Nav.push(Screen.Favorites) }
+            ProfileRow("bonus_heart", "Favorites", value = state.favorites.size) { Nav.push(Screen.Favorites) }
             RowLine()
-            ProfileRow("iso_words", "Your words", value = state.customWords.size) { Nav.push(Screen.OwnWords) }
+            ProfileRow("obj_book", "Your words", value = state.customWords.size) { Nav.push(Screen.OwnWords) }
             RowLine()
-            ProfileRow("iso_collections", "Collections", value = state.collections.size) { Nav.push(Screen.Collections) }
+            ProfileRow("obj_books", "Collections", value = state.collections.size) { Nav.push(Screen.Collections) }
         }
 
         // The figures and the app's look, each behind a single row.
@@ -85,7 +85,7 @@ fun ProfileView() {
         Column(Modifier.rise(0.16).fillMaxWidth().card()) {
             ProfileRow("bonus_trophy", "Statistics", detail = "XP, lessons, time spent and your week") { Nav.push(Screen.Statistics) }
             RowLine()
-            ProfileRow("iso_themes", "Customize the app", detail = "Themes, reminders, voices, icon") { Nav.push(Screen.Customize) }
+            ProfileRow("obj_rose", "Customize the app", detail = "Themes, reminders, voices, icon") { Nav.push(Screen.Customize) }
         }
     }
 }

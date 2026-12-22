@@ -25,10 +25,10 @@ struct TopicsView: View {
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
-        ("Favorites", "iso_favorites"),
-        ("Collections", "iso_collections"),
-        ("Your own words", "iso_words"),
-        ("History", "iso_history")
+        ("Favorites", "bonus_heart"),
+        ("Collections", "obj_books"),
+        ("Your own words", "obj_book"),
+        ("History", "obj_openbook")
     ]
 
     private var section: ExploreFilter {

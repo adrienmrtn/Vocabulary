@@ -9,11 +9,11 @@ import java.time.ZonedDateTime
 /** A limit of the day, reached: the offer opens with its own words. */
 enum class DailyLimit(val source: String, val pitch: String, val art: List<String>) {
     FEED("limit_feed", "You've reached today's limit. Unlock everything!",
-        listOf("iso_debate", "iso_unlock", "iso_words")),
+        listOf("obj_bubble", "bonus_gift", "obj_book")),
     COURSE("limit_course", "You've read today's free lesson. Unlock every speech, quote and expression!",
-        listOf("iso_debate", "obj_bubble", "iso_medal_expression")),
+        listOf("obj_bubble", "obj_quill", "obj_lorgnette")),
     WORD("limit_word", "You've read today's two free words. Unlock them all!",
-        listOf("iso_words", "obj_openbook", "obj_quill")),
+        listOf("obj_book", "obj_openbook", "obj_quill")),
 }
 
 /**

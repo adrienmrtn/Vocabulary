@@ -1,4 +1,5 @@
 import SwiftUI
+import UserNotifications
 
 /// When the free trial ends, as the home page says it: the day before, then on
 /// its last day. Nothing earlier, nothing once it is over.
@@ -18,7 +19,8 @@ enum TrialNotice: Equatable {
     }
 }
 
-/// The end of the free trial, said in the app (it is not a notification): a
+/// The end of the free trial, said in the app as well as by the notification
+/// of `TrialReminder` (which needs a permission): a
 /// card under the top bar of the home page, the day before the trial ends and
 /// on its last day, with the way to the App Store's subscription settings.
 /// Closed, it stays away until the next day.
@@ -100,5 +102,72 @@ struct TrialEndingBanner: View {
 
     private static func day(_ date: Date) -> Int {
         Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+    }
+}
+
+/// The notification promised at the end of the onboarding: the day before the
+/// free trial ends. It is planned once the trial has started, planned again
+/// when its end or the language changes, and removed when the member cancels.
+enum TrialReminder {
+    static let identifier = "trial-end"
+
+    /// When to say it: a little more than a day before the end, so there is
+    /// still time to cancel, and never at night. Nil once it is too late.
+    static func moment(before end: Date, now: Date = Date(), calendar: Calendar = .current) -> Date? {
+        var fire = end.addingTimeInterval(-25 * 3600)
+        let hour = calendar.component(.hour, from: fire)
+        if hour < 9 {
+            // The evening before, rather than in the middle of the night.
+            let day = calendar.date(byAdding: .day, value: -1, to: fire) ?? fire
+            fire = calendar.date(bySettingHour: 20, minute: 0, second: 0, of: day) ?? fire
+        } else if hour >= 21 {
+            fire = calendar.date(bySettingHour: 20, minute: 30, second: 0, of: fire) ?? fire
+        }
+        return fire > now.addingTimeInterval(60) ? fire : nil
+    }
+
+    static func plan(_ end: Date? = Subscriptions.shared.trialEndsAt) {
+        let center = UNUserNotificationCenter.current()
+        guard let end, let fire = moment(before: end) else {
+            center.removePendingNotificationRequests(withIdentifiers: [identifier])
+            return
+        }
+        let content = UNMutableNotificationContent()
+        if TrialNotice.at(end, now: fire) == .tomorrow {
+            content.title = tr("Your free trial ends tomorrow")
+            content.body = tr("Your Bovary subscription starts tomorrow. You can cancel anytime in your App Store settings.")
+        } else {
+            content.title = tr("Your free trial is ending soon")
+            content.body = tr("No commitment. Cancel anytime.")
+        }
+        content.sound = .default
+        let parts = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: fire)
+        // Without the permission iOS keeps nothing: the card of the home page says it.
+        center.add(UNNotificationRequest(identifier: identifier, content: content,
+                                         trigger: UNCalendarNotificationTrigger(dateMatching: parts, repeats: false)))
+    }
+
+    static func refused() async -> Bool {
+        await UNUserNotificationCenter.current().notificationSettings().authorizationStatus == .denied
+    }
+
+    /// Asks iOS once. This permission is for the end of the trial only: the
+    /// daily words stay off until the member turns them on.
+    static func requestPermission(then completion: @escaping () -> Void) {
+        let center = UNUserNotificationCenter.current()
+        center.getNotificationSettings { settings in
+            guard settings.authorizationStatus == .notDetermined else {
+                DispatchQueue.main.async(execute: completion)
+                return
+            }
+            UserDefaults.standard.set(false, forKey: Notifications.wordsKey)
+            center.requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
+                Analytics.track("trial_reminder_permission", ["granted": granted])
+                DispatchQueue.main.async {
+                    plan()
+                    completion()
+                }
+            }
+        }
     }
 }

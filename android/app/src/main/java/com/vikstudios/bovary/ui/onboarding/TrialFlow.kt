@@ -98,17 +98,20 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 // The end of the onboarding, after the account (TrialFlow.swift): Bovary
-// thanks the member by name and lists what she will teach, then keeps the best
-// for last, a gift (the free trial), then the offer with everything it opens.
+// thanks the member by name and lists what she will teach, says that
+// everything is ready, then keeps the best for last, a gift (the free trial),
+// promises a notification before it ends, then the offer with all it opens.
 // Closing the offer, or dismissing Google Play's sheet, brings "Wait, I have
 // another offer for you!" and the lower price, once.
 
-/** The three pages, with the name the analytics give each. */
-private enum class TrialStage(val event: String) { Thanks("trial_thanks"), Gift("trial_gift"), Paywall("trial_paywall") }
+/** The pages, with the name the analytics give each. */
+private enum class TrialStage(val event: String) {
+    Thanks("trial_thanks"), Ready("trial_ready"), Gift("trial_gift"), Reminder("trial_reminder"), Paywall("trial_paywall")
+}
 
 /**
- * Runs the three pages. A member who can no longer have the free trial skips
- * the gift and gets the plain offer: nothing here promises what Google Play
+ * Runs the pages. A member who can no longer have the free trial skips the
+ * gift and the promise of a notification, and gets the plain offer: nothing here promises what Google Play
  * will not give.
  */
 @Composable
@@ -130,9 +133,11 @@ internal fun TrialFlow(onFinish: () -> Unit) {
         stage = next
     }
 
-    // From the gift, the system back returns to the thanks. The offer has its
+    // The system back returns to the page before. The offer has its
     // own way out, and on the thanks the onboarding decides.
-    BackHandler(enabled = stage == TrialStage.Gift) { go(TrialStage.Thanks) }
+    BackHandler(enabled = stage == TrialStage.Ready || stage == TrialStage.Gift || stage == TrialStage.Reminder) {
+        go(TrialStage.entries[stage.ordinal - 1])
+    }
     val density = LocalDensity.current
     AnimatedContent(stage, Modifier.fillMaxSize().background(Palette.cream), transitionSpec = {
         val into = with(density) { 48.dp.roundToPx() } * (if (forward) 1 else -1)
@@ -141,8 +146,12 @@ internal fun TrialFlow(onFinish: () -> Unit) {
             .togetherWith(fadeOut(tween(180)) + slideOutHorizontally(tween(180)) { away })
     }, label = "trial") { shown ->
         when {
-            shown == TrialStage.Thanks -> TrialThanksPage { go(if (hasTrial) TrialStage.Gift else TrialStage.Paywall) }
-            shown == TrialStage.Gift -> TrialGiftPage(main?.trialDays ?: 3) { go(TrialStage.Paywall) }
+            shown == TrialStage.Thanks -> TrialThanksPage { go(TrialStage.Ready) }
+            shown == TrialStage.Ready -> TrialReadyPage { go(if (hasTrial) TrialStage.Gift else TrialStage.Paywall) }
+            shown == TrialStage.Gift -> TrialGiftPage(main?.trialDays ?: 3) {
+                go(if (hasTrial) TrialStage.Reminder else TrialStage.Paywall)
+            }
+            shown == TrialStage.Reminder -> TrialReminderPage { go(TrialStage.Paywall) }
             hasTrial -> TrialPaywall(main, onFinish)
             // No trial to give: the plain offer, with what the subscription opens.
             else -> OfferView(onContinue = onFinish, source = "onboarding")
@@ -152,8 +161,8 @@ internal fun TrialFlow(onFinish: () -> Unit) {
 
 // 1 · Thanks, and what Bovary will teach
 
-private val taught = listOf("obj_bubble" to "Quotes", "iso_debate" to "Speeches", "iso_words" to "Words",
-    "iso_medal_expression" to "Expressions")
+private val taught = listOf("obj_quill" to "Quotes", "obj_bubble" to "Speeches", "obj_book" to "Words",
+    "obj_lorgnette" to "Expressions")
 
 /** "Thanks for all these answers, Léa!", then the four kinds of lesson, one after the other with their check. */
 @Composable
@@ -398,7 +407,7 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
             if (main != null) {
                 Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 6.dp),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                    FitImage("iso_premium", Modifier.pop(0.05).size(80.dp))
+                    FitImage("bonus_crown", Modifier.pop(0.05).size(80.dp))
                     Text(tr("Unlock all of Bovary"), style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink,
                         textAlign = TextAlign.Center, modifier = Modifier.rise(0.08).semantics { heading() })
                     PremiumFeatures(stagger = 0.14)

@@ -40,7 +40,9 @@ final class Subscriptions: ObservableObject {
     @Published private(set) var trialEligible = true
     /// When the member's free trial ends and the paid subscription starts, while
     /// it is running and set to renew: the home page says so the day before.
-    @Published private(set) var trialEndsAt: Date?
+    @Published private(set) var trialEndsAt: Date? {
+        didSet { TrialReminder.plan(trialEndsAt) }
+    }
 
     /// A member without Premium, once that is known: the free day has its limits.
     var gated: Bool { !isPremium && (statusKnown || main != nil) }

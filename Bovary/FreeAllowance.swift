@@ -145,9 +145,9 @@ enum DailyLimit: String, Identifiable {
 
     var art: [String] {
         switch self {
-        case .feed: return ["iso_debate", "iso_unlock", "iso_words"]
-        case .course: return ["iso_debate", "obj_bubble", "iso_medal_expression"]
-        case .word: return ["iso_words", "obj_openbook", "obj_quill"]
+        case .feed: return ["obj_bubble", "bonus_gift", "obj_book"]
+        case .course: return ["obj_bubble", "obj_quill", "obj_lorgnette"]
+        case .word: return ["obj_book", "obj_openbook", "obj_quill"]
         }
     }
 

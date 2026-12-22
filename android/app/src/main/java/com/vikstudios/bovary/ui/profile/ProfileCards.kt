@@ -146,7 +146,7 @@ internal fun PremiumUpsellCard(modifier: Modifier = Modifier) {
                 TagPill(tr("BOVARY PREMIUM"))
                 Text(tr("You're missing the best of Bovary"), style = slab(22), color = Color.White)
             }
-            FitImage("iso_premium", Modifier.size(78.dp))
+            FitImage("bonus_crown", Modifier.size(78.dp))
         }
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             missing.forEach { line ->

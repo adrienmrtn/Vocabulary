@@ -72,10 +72,10 @@ import com.vikstudios.bovary.ui.serif
 import kotlinx.coroutines.delay
 
 private val shortcuts = listOf(
-    Triple("Favorites", "iso_favorites", Screen.Favorites),
-    Triple("Collections", "iso_collections", Screen.Collections),
-    Triple("Your own words", "iso_words", Screen.OwnWords),
-    Triple("History", "iso_history", Screen.History),
+    Triple("Favorites", "bonus_heart", Screen.Favorites),
+    Triple("Collections", "obj_books", Screen.Collections),
+    Triple("Your own words", "obj_book", Screen.OwnWords),
+    Triple("History", "obj_openbook", Screen.History),
 )
 
 /**

@@ -104,7 +104,7 @@ struct OfferView: View {
             }
             Spacer(minLength: 12)
             if let plan {
-                FitImage(name: "iso_premium")
+                FitImage(name: "bonus_crown")
                     .frame(maxWidth: 210, maxHeight: 210)
                     .padding(.bottom, 14)
                     .rise(0.08)

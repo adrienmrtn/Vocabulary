@@ -97,7 +97,7 @@ struct PracticeView: View {
                     NavigationLink {
                         HistoryScreen()
                     } label: {
-                        ImageRow(title: "Your history", image: "iso_history")
+                        ImageRow(title: "Your history", image: "obj_openbook")
                     }
                     .buttonStyle(PressStyle())
                     .rise(0.28)

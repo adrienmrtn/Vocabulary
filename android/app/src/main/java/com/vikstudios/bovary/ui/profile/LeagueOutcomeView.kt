@@ -60,7 +60,7 @@ fun LeagueOutcomeView(outcome: League.Outcome, onClose: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(24.dp)) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
             Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
-            FitImage(if (promoted) "iso_trophy" else if (demoted) "iso_history" else "iso_podium", Modifier.size(210.dp).graphicsLayer {
+            FitImage(if (promoted) "obj_trophy" else if (demoted) "obj_openbook" else "obj_trophy", Modifier.size(210.dp).graphicsLayer {
                 scaleX = 0.7f + 0.3f * shown.value
                 scaleY = scaleX
                 alpha = shown.value.coerceIn(0f, 1f)

@@ -279,7 +279,7 @@ private fun MainPage(
             Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
                 Column(Modifier.verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
                     if (plan != null) {
-                        FitImage("iso_premium", Modifier.padding(bottom = 14.dp).size(200.dp).rise(0.08))
+                        FitImage("bonus_crown", Modifier.padding(bottom = 14.dp).size(200.dp).rise(0.08))
                         OfferHeadline(trialDays, plan.price, plan.monthlyEquivalent,
                             Modifier.padding(horizontal = 8.dp).rise(0.15), periodName = plan.periodName)
                     } else {

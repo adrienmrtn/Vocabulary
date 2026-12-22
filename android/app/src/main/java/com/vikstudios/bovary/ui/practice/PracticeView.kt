@@ -87,7 +87,7 @@ fun PracticeView() {
         SectionTitle("By theme", Modifier.rise(0.22))
         ThemeStrip(Modifier.rise(0.22))
         RankCard(Modifier.rise(0.26))
-        ImageRow("Your history", "iso_history", Modifier.rise(0.28)) { Nav.push(Screen.History) }
+        ImageRow("Your history", "obj_openbook", Modifier.rise(0.28)) { Nav.push(Screen.History) }
     }
 }
 

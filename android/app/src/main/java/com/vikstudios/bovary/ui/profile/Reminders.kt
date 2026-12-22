@@ -82,6 +82,7 @@ fun RemindersScreen() {
         ))
         allowed = Notifications.allowed(context)
         canAsk = Notifications.canAsk(context)
+        Notifications.wantWords(true)
         Notifications.scheduleWords(context)
         if (granted) {
             Haptics.success()

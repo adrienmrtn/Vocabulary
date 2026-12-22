@@ -61,7 +61,7 @@ appId: com.vikstudios.bovary
 - runFlow:
     file: common/page.yaml
     env:
-      TEXT: ".*I'm the heroine of one of the great novels.*"
+      TEXT: ".*I'm one of the heroines of one of the greatest.*"
       SHOT: "01_04_hello_2"
       BUTTON: "Continue"
 - runFlow:
@@ -422,6 +422,12 @@ appId: com.vikstudios.bovary
       SHOT: "01_50_thanks"
       BUTTON: "Continue"
 - runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Everything is ready.*"
+      SHOT: "01_50b_ready"
+      BUTTON: "Continue"
+- runFlow:
     file: common/see.yaml
     env:
       TEXT: "Open my surprise"
@@ -433,6 +439,16 @@ appId: com.vikstudios.bovary
       TEXT: "Claim my gift"
       SHOT: "01_51b_gift_open"
       BUTTON: "Claim my gift"
+# The promise of a notification; Android asks for the permission, once.
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*send you a notification.*"
+      SHOT: "01_51c_reminder"
+- tapOn: "Continue"
+- tapOn:
+    text: "Allow"
+    optional: true
 - runFlow:
     file: common/see.yaml
     env:
