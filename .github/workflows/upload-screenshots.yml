@@ -4,7 +4,9 @@ name: App Store screenshots
 # language the app teaches, keeps them as a downloadable artifact and, unless
 # "upload" is unticked, replaces the screenshots of the chosen version in App
 # Store Connect, making that version if it is not there yet. Nothing is
-# submitted for review.
+# submitted for review, unless a build number is given in submit_build: the
+# texts and the screenshots kept in the repository are then sent, and that
+# build goes to App Review.
 on:
   workflow_dispatch:
     inputs:
@@ -16,11 +18,16 @@ on:
         description: App Store version to put them on (empty for the app's MARKETING_VERSION in project.yml)
         type: string
         default: ""
+      submit_build:
+        description: Build number to submit to App Review with the texts and screenshots of the repository
+        type: string
+        default: ""
 
 concurrency: app-store-screenshots
 
 jobs:
   screenshots:
+    if: inputs.submit_build == ''
     runs-on: macos-latest
     timeout-minutes: 45
     steps:
@@ -54,3 +61,36 @@ jobs:
           ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           APP_VERSION: ${{ inputs.version }}
+
+  review:
+    if: inputs.submit_build != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Send the texts
+        run: bundle exec fastlane ios upload_texts
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      - name: Send the screenshots
+        run: bundle exec fastlane ios upload_screenshots
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      - name: Submit to App Review
+        run: bundle exec fastlane ios submit_review
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          BUILD_NUMBER: ${{ inputs.submit_build }}
