@@ -1,6 +1,9 @@
 package com.vikstudios.bovary.data
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import com.vikstudios.bovary.ui.components.LessonText
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
@@ -225,7 +228,12 @@ object LessonProgress {
 
     val read: Set<String> get() = readState.value
 
+    /** How many lessons were read to their end since the app started, again or not: a level waiting for a life counts on it. */
+    var finishes by mutableIntStateOf(0)
+        private set
+
     fun markRead(id: String) {
+        finishes += 1
         val ids = read
         if (id in ids) return
         val updated = ids + id
