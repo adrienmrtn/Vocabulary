@@ -83,7 +83,7 @@ struct TopicsView: View {
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                .padding(.bottom, 24)
+                .tabBarFoot()
             }
             .tabRoot()
             .fullScreenCover(item: $reading, onDismiss: { readIDs = LessonProgress.read }) { lesson in

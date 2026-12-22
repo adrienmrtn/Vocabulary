@@ -1898,7 +1898,7 @@ struct ExpressionDemoPage: View {
     private var footer: String {
         guard stage < order.count - 1 else { return "Continue" }
         switch order[stage + 1] {
-        case .origin: return "Where does it come from?"
+        case .origin: return "Where does this expression come from?"
         case .story: return "And its story?"
         case .usage: return "How do I use it?"
         default: return "Got it"

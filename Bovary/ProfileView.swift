@@ -118,8 +118,7 @@ struct ProfileView: View {
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                // The floating tab bar keeps its own room (floatingTab); a margin over it.
-                .padding(.bottom, 32)
+                .tabBarFoot()
             }
             .tabRoot()
             .fullScreenCover(item: $offer) { entry in

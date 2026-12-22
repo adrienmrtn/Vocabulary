@@ -68,7 +68,6 @@ struct DuelsHomeView: View {
                 }
             }
             .background(DS.canvas.ignoresSafeArea())
-            .tabBarClearance()
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(isPresented: $showLeagues) {
                 if let home = service.home {
@@ -170,7 +169,8 @@ struct DuelsHomeView: View {
                     }
                 }
                 .padding(.horizontal, 20)
-                .padding(.bottom, 120)
+                // Room inside the page, never in the insets: see tabRoot().
+                .tabBarFoot()
             }
             // The sky of the header runs up under the status bar, as on the other tabs.
             .safeAreaInset(edge: .top, spacing: 0) {
@@ -833,7 +833,7 @@ struct DuelsHomeView: View {
                     .multilineTextAlignment(.center)
             }
             Button(languageManager.text("duel.match.retry")) {
-                Task { await refresh() }
+                retrySignIn()
             }
             .font(DS.sans(.footnote, .semibold))
             .foregroundStyle(DS.inkSecondary)
@@ -846,6 +846,19 @@ struct DuelsHomeView: View {
         .padding(32)
         .frame(maxWidth: 420)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    /// The silent sign-in once more, with the spinner over the prompt while it runs.
+    private func retrySignIn() {
+        guard !signingIn else { return }
+        signingIn = true
+        signInFailed = false
+        Task { @MainActor in
+            // Once signed in, the page refreshes by itself.
+            await AuthService.shared.ensureSignedIn()
+            signingIn = false
+            signInFailed = !auth.isSignedIn
+        }
     }
 
     private func signIn(_ provider: Backend.Provider) {

@@ -197,9 +197,13 @@ extension ScreenHeader where Trailing == EmptyView {
 extension View {
     /// For the first screen of a tab: the title is drawn in the content, so the
     /// system bar is hidden, and the status bar area stays cream while scrolling.
+    ///
+    /// The scroll view keeps the same insets from its first layout on: changing
+    /// them once the page is up (contentMargins that follow a measure) moved the
+    /// scroll by the height of the status bar and cut the title. The room for
+    /// the floating tab bar belongs inside the page instead: see tabBarFoot().
     func tabRoot() -> some View {
         self
-            .tabBarClearance()
             .background(Color.cream)
             .toolbar(.hidden, for: .navigationBar)
             .safeAreaInset(edge: .top, spacing: 0) {
@@ -214,38 +218,24 @@ extension View {
 // MARK: - Room for the floating tab bar
 
 extension View {
-    /// Keeps the end of the scroll views below free of the floating tab bar.
-    /// The room the safe area already gives is measured, and only what is
-    /// missing is added: a page the bar's inset already reaches gets nothing
-    /// more, a pushed page it does not reach gets all of it.
+    /// Keeps the end of the scroll views below free of the floating tab bar, on
+    /// the pushed screens. The room is set once, before the first layout, and
+    /// never changes while the screen is up.
     func tabBarClearance() -> some View { modifier(TabBarClearance()) }
 
     /// For a scroll view that runs sideways: no room at its foot.
     func noTabBarClearance() -> some View { contentMargins(.bottom, 0, for: .scrollContent) }
+
+    /// For the page inside the scroll view of a tab: empty room at its end, so
+    /// the last row clears the floating tab bar. It is part of the page, so it
+    /// can grow with the bar without moving the scroll.
+    func tabBarFoot() -> some View { modifier(TabBarFoot()) }
 }
 
-private struct TabBarClearance: ViewModifier {
-    @ObservedObject private var tabBar = TabBarState.shared
-    @State private var inset: CGFloat = 0
-
-    func body(content: Content) -> some View {
-        content
-            .contentMargins(.bottom, extra, for: .scrollContent)
-            .background {
-                GeometryReader { proxy in
-                    Color.clear
-                        .onAppear { inset = proxy.safeAreaInsets.bottom }
-                        .onChange(of: proxy.safeAreaInsets.bottom) { _, value in inset = value }
-                }
-            }
-    }
-
-    /// What the safe area lacks for the last row to clear the bar, with a margin.
-    private var extra: CGFloat {
-        guard tabBar.visible else { return 0 }
-        let needed = tabBar.height + Self.windowBottom + 16
-        return max(0, needed - inset)
-    }
+@MainActor
+private enum TabBarRoom {
+    /// The bar, the home indicator under it, and a margin.
+    static func needed(bar: CGFloat) -> CGFloat { bar + windowBottom + 16 }
 
     /// The home indicator's room at the bottom of the screen.
     private static var windowBottom: CGFloat {
@@ -253,5 +243,34 @@ private struct TabBarClearance: ViewModifier {
             .compactMap { $0 as? UIWindowScene }
             .flatMap(\.windows)
         return (windows.first { $0.isKeyWindow } ?? windows.first)?.safeAreaInsets.bottom ?? 0
+    }
+}
+
+private struct TabBarFoot: ViewModifier {
+    @ObservedObject private var tabBar = TabBarState.shared
+
+    func body(content: Content) -> some View {
+        content.padding(.bottom, TabBarRoom.needed(bar: tabBar.height))
+    }
+}
+
+private struct TabBarClearance: ViewModifier {
+    /// The room, kept from the first time the screen is drawn.
+    private final class Kept {
+        var room: CGFloat?
+    }
+
+    @State private var kept = Kept()
+
+    func body(content: Content) -> some View {
+        content.contentMargins(.bottom, room, for: .scrollContent)
+    }
+
+    @MainActor private var room: CGFloat {
+        if let room = kept.room { return room }
+        let tabBar = TabBarState.shared
+        let room = tabBar.visible ? TabBarRoom.needed(bar: tabBar.height) : 0
+        kept.room = room
+        return room
     }
 }

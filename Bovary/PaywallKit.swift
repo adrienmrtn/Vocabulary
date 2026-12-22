@@ -180,6 +180,24 @@ struct OfferHeadline: View {
     }
 }
 
+/// The same sentence, smaller, between a list that scrolls and the button: always
+/// whole on screen, whatever the phone, the language and the text size.
+struct PinnedOffer: View {
+    let days: Int?
+    let price: String
+    let monthly: String?
+    var periodName: String = tr("year")
+
+    var body: some View {
+        OfferHeadline(days: days, price: price, monthly: monthly, periodName: periodName, size: 21)
+            .dynamicTypeSize(...DynamicTypeSize.xLarge)
+            .frame(maxWidth: .infinity)
+            .padding(.horizontal, 4)
+            .padding(.top, 10)
+            .padding(.bottom, 4)
+    }
+}
+
 /// What Premium opens, on one white card: a drawing of the kit on a mist
 /// tile, the name and a line, a check. Each row rises after the one before.
 struct PremiumFeatures: View {
@@ -280,22 +298,20 @@ struct WelcomeDiscount<Last: View>: View {
             }
             .padding(.top, 8)
 
-            ScrollView {
-                VStack(spacing: -26) {
-                    Image("mascot_gift")
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 200, height: 198)
-                        .modifier(Pop(delay: 0.1))
-                        .accessibilityHidden(true)
-                    ticket
-                        .rise(0.2)
+            // The price on the ticket stays in sight: Bovary gets smaller on a short
+            // screen, and where the ticket still has to scroll, the price is said again
+            // above the button.
+            ViewThatFits(in: .vertical) {
+                gift(size: 200)
+                gift(size: 140)
+                gift(size: 96)
+                VStack(spacing: 10) {
+                    ScrollView { gift(size: 96) }
+                        .scrollBounceBehavior(.basedOnSize)
+                        .scrollIndicators(.hidden)
+                    pinnedPrice
                 }
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, 8)
             }
-            .scrollBounceBehavior(.basedOnSize)
-            .scrollIndicators(.hidden)
             .frame(maxHeight: .infinity)
 
             ChunkyButton(title: trialDays.map { tr("Start my %@ free days", "\($0)") } ?? tr("Use my gift"), fill: .deepTeal, shadow: Color(hex: 0x0A3436),
@@ -310,6 +326,38 @@ struct WelcomeDiscount<Last: View>: View {
         .overlay {
             if busy { ProgressView().controlSize(.large) }
         }
+    }
+
+    /// Bovary in her open box over the ticket.
+    private func gift(size: CGFloat) -> some View {
+        VStack(spacing: -size * 0.13) {
+            Image("mascot_gift")
+                .resizable()
+                .scaledToFit()
+                .frame(width: size, height: size)
+                .modifier(Pop(delay: 0.1))
+                .accessibilityHidden(true)
+            ticket
+                .rise(0.2)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 8)
+    }
+
+    private var pinnedPrice: some View {
+        Group {
+            if let trialDays {
+                Text(tr("%@ days free, then %@/%@", "\(trialDays)", price, periodName))
+                    .font(.figtree(17, .bold))
+            } else {
+                priceLine
+            }
+        }
+        .multilineTextAlignment(.center)
+        .fixedSize(horizontal: false, vertical: true)
+        .dynamicTypeSize(...DynamicTypeSize.xLarge)
+        .frame(maxWidth: .infinity)
+        .padding(.bottom, 12)
     }
 
     private var ticket: some View {

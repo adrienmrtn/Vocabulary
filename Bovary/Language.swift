@@ -161,8 +161,17 @@ func tr(_ key: String) -> String {
 }
 
 /// The same, for a text with values in it: each "%@" takes the next value.
+/// Some keys are written with French marks, « %@ »: a translation brings its
+/// own, and where the key itself is shown (English) they become the language's.
 func tr(_ key: String, _ values: String...) -> String {
-    String(format: Translations.text(key), arguments: values)
+    var text = Translations.text(key)
+    if text == key, key.contains("\u{AB} ") {
+        let marks = Quotes.marks
+        text = text
+            .replacingOccurrences(of: "\u{AB} ", with: marks.open)
+            .replacingOccurrences(of: " \u{BB}", with: marks.close)
+    }
+    return String(format: text, arguments: values)
 }
 
 /// Holds the member's choice and tells the views when it changes.

@@ -88,11 +88,12 @@ final class DuelService {
         }
         isLoadingHome = true
         defer { isLoadingHome = false }
-        await flushPendingFinish()
-        await sendLanguageIfNeeded()
+        // Never a spinner forever: these two are tried again on the next visit, and a page the
+        // server does not send in time counts as a failure.
+        try? await Self.withTimeout(seconds: 5) { await self.flushPendingFinish() }
+        try? await Self.withTimeout(seconds: 4) { await self.sendLanguageIfNeeded() }
         do {
-            // Never a spinner forever: a server that does not answer counts as a failure.
-            let fresh: DuelHome = try await Self.withTimeout(seconds: 15) { [client] in
+            let fresh: DuelHome = try await Self.withTimeout(seconds: 12) { [client] in
                 try await client
                     .rpc("duel_home")
                     .execute()
@@ -118,18 +119,59 @@ final class DuelService {
         var description: String { "timeout" }
     }
 
-    /// Runs `work`, or throws `TimeoutError` when it takes longer than `seconds`.
+    /// Runs `work`, or throws `TimeoutError` when it takes longer than `seconds`. It returns on
+    /// time even when `work` ignores cancellation (a session refresh, for one): that work is left
+    /// to end on its own, and its answer is dropped.
     static func withTimeout<T: Sendable>(seconds: Double,
                                          _ work: @escaping @Sendable () async throws -> T) async throws -> T {
-        try await withThrowingTaskGroup(of: T.self) { group in
-            group.addTask { try await work() }
-            group.addTask {
-                try await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000))
-                throw TimeoutError()
+        let race = TimeoutRace<T>()
+        let worker = Task {
+            do {
+                race.finish(.success(try await work()))
+            } catch {
+                race.finish(.failure(error))
             }
-            defer { group.cancelAll() }
-            guard let first = try await group.next() else { throw TimeoutError() }
-            return first
+        }
+        let clock = Task {
+            try? await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000))
+            race.finish(.failure(TimeoutError()))
+        }
+        defer {
+            worker.cancel()
+            clock.cancel()
+        }
+        return try await withTaskCancellationHandler {
+            try await withCheckedThrowingContinuation { race.wait($0) }
+        } onCancel: {
+            race.finish(.failure(CancellationError()))
+        }
+    }
+
+    /// The first result wins, whether it comes before or after someone waits for it.
+    private final class TimeoutRace<T: Sendable>: @unchecked Sendable {
+        private let lock = NSLock()
+        private var result: Result<T, Error>?
+        private var waiter: CheckedContinuation<T, Error>?
+
+        func wait(_ continuation: CheckedContinuation<T, Error>) {
+            lock.lock()
+            let done = result
+            if done == nil { waiter = continuation }
+            lock.unlock()
+            if let done { continuation.resume(with: done) }
+        }
+
+        func finish(_ value: Result<T, Error>) {
+            lock.lock()
+            guard result == nil else {
+                lock.unlock()
+                return
+            }
+            result = value
+            let waiting = waiter
+            waiter = nil
+            lock.unlock()
+            waiting?.resume(with: value)
         }
     }
 

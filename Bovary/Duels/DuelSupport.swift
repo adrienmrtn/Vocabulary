@@ -856,18 +856,32 @@ final class AuthService {
 
     @ObservationIgnored private var waiting = true
 
-    /// Waits for the launch's sign-in, and signs in (anonymously) if it never came.
+    /// Leaves the launch's sign-in a second, then signs in (anonymously) itself: at launch the
+    /// catalogue downloads first and can hold the sign-in back. Returns after eight seconds at
+    /// the latest, session or not, so the page never spins on: it then shows the sign-in prompt,
+    /// and refreshes by itself if the session still comes.
     func ensureSignedIn() async {
-        if Backend.shared.client.auth.currentSession == nil {
-            for _ in 0..<16 where Backend.shared.client.auth.currentSession == nil {
-                try? await Task.sleep(nanoseconds: 500_000_000)
-            }
-            if Backend.shared.client.auth.currentSession == nil {
+        if !(await sessionArrives(within: 1)) {
+            Task {
                 await Backend.shared.ensureSignedIn()
+                await MainActor.run { self.revision += 1 }
             }
+            _ = await sessionArrives(within: 7)
         }
-        waiting = false
-        await MainActor.run { revision += 1 }
+        await MainActor.run {
+            waiting = false
+            revision += 1
+        }
+    }
+
+    /// True as soon as there is a session; false once the time is up or the task is cancelled.
+    private func sessionArrives(within seconds: Double) async -> Bool {
+        let end = Date().addingTimeInterval(seconds)
+        while Backend.shared.client.auth.currentSession == nil {
+            guard Date() < end, !Task.isCancelled else { return false }
+            try? await Task.sleep(nanoseconds: 250_000_000)
+        }
+        return true
     }
 
     static func topViewController() -> UIViewController? {

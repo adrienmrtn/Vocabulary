@@ -167,16 +167,14 @@ struct OfferView: View {
                                 .rise(0.16)
                         }
                         PremiumFeatures(items: Array(PremiumFeatures.all.prefix(4)), stagger: 0.2)
-                        OfferHeadline(days: trialDays, price: plan.price, monthly: plan.monthlyEquivalent,
-                                      periodName: plan.periodName, size: 23)
-                            .padding(.horizontal, 8)
-                            .padding(.top, 4)
-                            .rise(0.45)
                     }
                     .padding(.vertical, 6)
                 }
                 .scrollBounceBehavior(.basedOnSize)
                 .scrollIndicators(.hidden)
+                PinnedOffer(days: trialDays, price: plan.price, monthly: plan.monthlyEquivalent,
+                            periodName: plan.periodName)
+                    .rise(0.3)
                 Spacer(minLength: 8)
                 SecuredLine()
                 ChunkyButton(title: trialDays == nil ? tr("Subscribe") : tr("Try for %@", plan.zeroPrice)) {

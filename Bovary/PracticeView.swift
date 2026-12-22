@@ -104,8 +104,7 @@ struct PracticeView: View {
                 }
                 .foregroundStyle(Color.ink)
                 .padding(.horizontal, 20)
-                // The floating tab bar covers the bottom of the page.
-                .padding(.bottom, 120)
+                .tabBarFoot()
             }
             .tabRoot()
             .onAppear(perform: refresh)

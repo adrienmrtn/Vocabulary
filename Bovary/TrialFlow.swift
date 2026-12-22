@@ -657,7 +657,7 @@ struct TrialPaywall: View {
                     VStack(spacing: 16) {
                         // The promise, centred: the crown of the kit and one line.
                         FitImage(name: "iso_premium")
-                            .frame(width: 104, height: 104)
+                            .frame(width: 80, height: 80)
                             .modifier(Pop(delay: 0.05))
                         Text(tr("Unlock all of Bovary"))
                             .font(.slab(30))
@@ -667,16 +667,15 @@ struct TrialPaywall: View {
                             .padding(.top, -6)
                             .rise(0.08)
                         PremiumFeatures(stagger: 0.14)
-                        OfferHeadline(days: main.trialDays, price: main.price,
-                                      monthly: main.monthly, periodName: main.periodName)
-                            .padding(.horizontal, 8)
-                            .padding(.top, 6)
-                            .rise(0.5)
                     }
                     .padding(.vertical, 6)
                 }
                 .scrollBounceBehavior(.basedOnSize)
                 .scrollIndicators(.hidden)
+                // The price never scrolls away: the features do, above it.
+                PinnedOffer(days: main.trialDays, price: main.price,
+                            monthly: main.monthly, periodName: main.periodName)
+                    .rise(0.3)
             } else if gaveUp {
                 Spacer(minLength: 12)
                 Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
