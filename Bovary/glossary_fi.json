@@ -1,0 +1,1255 @@
+[
+ {
+  "terms": [
+   "talkoista",
+   "talkoot"
+  ],
+  "title": "Talkoot",
+  "text": "Yhteinen urakka, johon naapurit tai ystävät tulevat ilman palkkaa. Isäntäväki tarjoaa ruokaa, ja seuraavalla kerralla autetaan vuorostaan heitä."
+ },
+ {
+  "terms": [
+   "Lakoniaan",
+   "Lakonia"
+  ],
+  "title": "Lakonia",
+  "text": "Seutu Etelä-Kreikassa Peloponnesoksen niemimaalla. Sen pääkaupunki oli Sparta, joka tunnettiin ankarasta kurista ja lyhyistä vastauksista.",
+  "map": {
+   "lat": 36.95,
+   "lon": 22.6,
+   "radius_km": 45,
+   "span_km": 700,
+   "label": "Lakonia"
+  }
+ },
+ {
+  "terms": [
+   "Spartalaiset",
+   "spartalaiset",
+   "Spartaa",
+   "Spartan"
+  ],
+  "title": "Sparta",
+  "text": "Kreikkalainen kaupunkivaltio, joka eli sotaa varten. Pojat vietiin kotoa seitsenvuotiaina ja koulutettiin sotilaiksi. Sparta voitti Ateenan vuonna 404 eaa.",
+  "map": {
+   "lat": 37.08,
+   "lon": 22.43,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Sparta"
+  }
+ },
+ {
+  "terms": [
+   "Filip Makedonialainen"
+  ],
+  "title": "Filip Makedonialainen",
+  "text": "Makedonian kuningas vuosina 359–336 eaa. Hän alisti lähes kaikki kreikkalaiset valtiot. Hänen poikansa oli Aleksanteri Suuri."
+ },
+ {
+  "terms": [
+   "Ateenassa",
+   "Ateenaan",
+   "Ateenan",
+   "Ateena"
+  ],
+  "title": "Ateena",
+  "text": "Kreikan pääkaupunki. 400-luvulla eaa. se oli kaupunkivaltio, jossa vapaat miehet äänestivät laeista. Naiset, orjat ja muualta tulleet jäivät ulkopuolelle.",
+  "map": {
+   "lat": 37.98,
+   "lon": 23.73,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Ateena"
+  }
+ },
+ {
+  "terms": [
+   "päivänkorentoja"
+  ],
+  "title": "Päivänkorento",
+  "text": "Pieni hentosiipinen hyönteinen, jolla on pitkät pyrstösukaset. Toukat elävät vedessä, mutta aikuinen elää vain tunteja tai muutaman päivän."
+ },
+ {
+  "terms": [
+   "Epikuros"
+  ],
+  "title": "Epikuros",
+  "text": "Kreikkalainen filosofi (341–270 eaa.). Hänen mielestään onni on vapautta kivusta ja pelosta, ei ylellisyyttä. Myöhemmin nimi liitettiin aiheetta herkutteluun."
+ },
+ {
+  "terms": [
+   "Lapissa"
+  ],
+  "title": "Lappi",
+  "text": "Suomen pohjoisin osa, suurelta osin napapiirin pohjoispuolella. Poroja on siellä suunnilleen yhtä paljon kuin ihmisiä, eikä aurinko pohjoisimmassa nouse keskitalvella.",
+  "map": {
+   "lat": 68.0,
+   "lon": 26.0,
+   "radius_km": 200,
+   "span_km": 1300,
+   "label": "Lappi"
+  }
+ },
+ {
+  "terms": [
+   "Homeroksella",
+   "Homeroksen"
+  ],
+  "title": "Homeros",
+  "text": "Runoilija, jonka nimiin antiikin kreikkalaiset panivat Iliaan ja Odysseian, 700-luvulta eaa. Kukaan ei tiedä varmasti, onko häntä ollut olemassa."
+ },
+ {
+  "terms": [
+   "Iliaan"
+  ],
+  "title": "Ilias",
+  "text": "Kreikkalainen sankarieepos, yli viisitoistatuhatta säettä. Se kertoo muutamasta viikosta Troijan sodan lopulla ja sankari Akilleen vihasta."
+ },
+ {
+  "terms": [
+   "Aleksandrian"
+  ],
+  "title": "Aleksandria",
+  "text": "Egyptin satamakaupunki, jonka Aleksanteri Suuri perusti 331 eaa. Siellä oli antiikin kuuluisin kirjasto, johon koottiin valtava määrä kirjakääröjä.",
+  "map": {
+   "lat": 31.2,
+   "lon": 29.92,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Aleksandria"
+  }
+ },
+ {
+  "terms": [
+   "pergamentti"
+  ],
+  "title": "Pergamentti",
+  "text": "Ohueksi raaputettu ja pingotettu eläimen nahka, jolle kirjoitettiin ennen paperia. Yhteen suureen Raamattuun saattoi kulua satojen eläinten nahat."
+ },
+ {
+  "terms": [
+   "Konstantinopolissa"
+  ],
+  "title": "Konstantinopoli",
+  "text": "Nykyinen Istanbul Euroopan ja Aasian välisen salmen rannalla. Se oli yli tuhat vuotta Itä-Rooman pääkaupunki ja vuodesta 1453 osmanien.",
+  "map": {
+   "lat": 41.01,
+   "lon": 28.96,
+   "radius_km": 0,
+   "span_km": 1300,
+   "label": "Konstantinopoli"
+  }
+ },
+ {
+  "terms": [
+   "Arkhimedeen",
+   "Arkhimedes"
+  ],
+  "title": "Arkhimedes",
+  "text": "Matemaatikko ja keksijä Syrakusassa Sisiliassa, kuoli 212 eaa. Tarinan mukaan hän juoksi alasti kylvystä huutaen ”heureka”, olen keksinyt."
+ },
+ {
+  "terms": [
+   "Strömsössä",
+   "Strömsö"
+  ],
+  "title": "Strömsö",
+  "text": "Ylen ruotsinkielinen ohjelma, jota tehdään merenrantahuvilassa Vaasassa. Siellä askartelu, puutarha ja ruoka onnistuvat aina.",
+  "map": {
+   "lat": 63.08,
+   "lon": 21.57,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Vaasa"
+  }
+ },
+ {
+  "terms": [
+   "löylyksi",
+   "löylyä",
+   "löyly"
+  ],
+  "title": "Löyly",
+  "text": "Kuuma höyry, joka nousee, kun kiukaalle heitetään vettä. Sana on hyvin vanha, ja unkarissa sitä vastaa sielua tarkoittava sana lélek."
+ },
+ {
+  "terms": [
+   "kiukaalle",
+   "kiukaan"
+  ],
+  "title": "Kiuas",
+  "text": "Saunan uuni, jonka päällä on kasa kiviä. Puilla tai sähköllä kuumennetut kivet hohkaavat lämpöä, ja niille heitetty vesi höyrystyy heti."
+ },
+ {
+  "terms": [
+   "tervahaudoissa"
+  ],
+  "title": "Tervahauta",
+  "text": "Rinteeseen kaivettu suppilo, johon ladottiin männynpuuta. Kun turpeella peitetty kasa kyti päiväkausia, terva valui pohjalta tynnyriin."
+ },
+ {
+  "terms": [
+   "Tervaa",
+   "tervan",
+   "Terva",
+   "terva"
+  ],
+  "title": "Terva",
+  "text": "Musta, sitkeä ja savuntuoksuinen aine, jota saadaan männystä kuumentamalla. Sillä suojattiin veneet ja katot. Suomi myi sitä koko Euroopan laivoille."
+ },
+ {
+  "terms": [
+   "häpeäpaaluksi",
+   "häpeäpaaluun"
+  ],
+  "title": "Häpeäpaalu",
+  "text": "Paalu kirkon tai torin luona, johon tuomittu sidottiin kaikkien nähtäväksi. Rangaistus oli ennen kaikkea julkinen nöyryytys."
+ },
+ {
+  "terms": [
+   "kaakinpuu"
+  ],
+  "title": "Kaakinpuu",
+  "text": "Vanha nimitys häpeäpaalulle, johon rikkoja kahlittiin julkisesti. Usein hänet myös ruoskittiin siinä."
+ },
+ {
+  "terms": [
+   "kujanjuoksuun",
+   "kujanjuoksu",
+   "Kujanjuoksu",
+   "gatlopp"
+  ],
+  "title": "Kujanjuoksu",
+  "text": "Sotaväen rangaistus 1600- ja 1700-luvulla. Tuomittu kulki kahden sotilasrivin välissä, ja miehet löivät häntä vitsoilla selkään."
+ },
+ {
+  "terms": [
+   "ruotujakolaitoksen",
+   "ruotujakolaitos",
+   "ruotuihin"
+  ],
+  "title": "Ruotujakolaitos",
+  "text": "Ruotsin vallan ajan tapa pitää sotaväkeä. Muutama talo muodosti ruodun, joka antoi yhdelle sotilaalle torpan ja elannon."
+ },
+ {
+  "terms": [
+   "kruununvouti"
+  ],
+  "title": "Kruununvouti",
+  "text": "Virkamies, joka keräsi verot valtiolle ja pani tuomiot täytäntöön. Vouti oli maaseudulla vallan kasvot ja usein pelätty mies."
+ },
+ {
+  "terms": [
+   "kortteerin",
+   "kortteeri"
+  ],
+  "title": "Kortteeri",
+  "text": "Vanha sana asunnolle tai majapaikalle, erityisesti sotilaiden. Se on tullut ruotsin sanasta kvarter."
+ },
+ {
+  "terms": [
+   "parrasvaloissa",
+   "parrasvaloina",
+   "parras"
+  ],
+  "title": "Parrasvalot",
+  "text": "Lamput näyttämön etureunassa, jota sanotaan partaaksi. Ne valaisivat näyttelijät alhaalta, ensin kynttilöillä ja öljyllä, sitten kaasulla."
+ },
+ {
+  "terms": [
+   "öljylamppuja"
+  ],
+  "title": "Öljylamppu",
+  "text": "Valaisin, jossa sydänlanka imee öljyä ja palaa pienellä liekillä. Ennen sähköä tällaiset lamput valaisivat kodit ja teatterit."
+ },
+ {
+  "terms": [
+   "nuotan",
+   "nuotta"
+  ],
+  "title": "Nuotta",
+  "text": "Pitkä kalaverkko, jossa on perä kuin pussi. Se lasketaan veneestä kaareksi ja vedetään miesvoimin rantaan tai jään alta avannosta."
+ },
+ {
+  "terms": [
+   "vesiperä"
+  ],
+  "title": "Vesiperä",
+  "text": "Nuotan perä eli pussi, jossa on vain vettä. Kalamiehelle se tarkoitti turhaa päivän työtä."
+ },
+ {
+  "terms": [
+   "taljaan",
+   "taljan"
+  ],
+  "title": "Talja",
+  "text": "Kahden pylpyrän ja köyden laite, jolla raskaan taakan saa nousemaan pienemmällä voimalla. Laivoilla sillä nostettiin purjeita ja lastia."
+ },
+ {
+  "terms": [
+   "pyy",
+   "Pyy"
+  ],
+  "title": "Pyy",
+  "text": "Pieni, ruskeankirjava metsäkanalintu, joka viihtyy tiheässä kuusikossa. Se on Suomen metsäkanalinnuista pienin ja maistuva saalis."
+ },
+ {
+  "terms": [
+   "katajaan",
+   "kataja"
+  ],
+  "title": "Kataja",
+  "text": "Piikikäs havupensas, joka kasvaa karullakin maalla. Se on matala mutta sitkeä, ja siksi suomalaiset vertaavat itseään mielellään siihen."
+ },
+ {
+  "terms": [
+   "aitassa"
+  ],
+  "title": "Aitta",
+  "text": "Pieni kylmä hirsirakennus talon pihalla. Siellä säilytettiin viljaa, lihaa ja vaatteita, ja kesällä siellä myös nukuttiin."
+ },
+ {
+  "terms": [
+   "veräjästä",
+   "veräjä"
+  ],
+  "title": "Veräjä",
+  "text": "Aidassa oleva portti, usein pelkkiä irrotettavia puomeja. Siitä karja ja ihmiset kulkivat laitumelle."
+ },
+ {
+  "terms": [
+   "Canossassa",
+   "Canossaan",
+   "Canossan",
+   "Canossa"
+  ],
+  "title": "Canossa",
+  "text": "Linna Pohjois-Italiassa, nykyään raunio. Kirkosta erotettu kuningas Henrik IV tuli sinne talvella 1077 pyytämään paavilta anteeksi.",
+  "map": {
+   "lat": 44.58,
+   "lon": 10.46,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Canossa"
+  }
+ },
+ {
+  "terms": [
+   "Henrik IV"
+  ],
+  "title": "Henrik IV",
+  "text": "Saksan kuningas ja myöhemmin keisari (1050–1106). Hän riiteli paavin kanssa siitä, kumpi saa nimittää piispat, ja joutui pyytämään armoa Canossassa."
+ },
+ {
+  "terms": [
+   "Gregorius VII"
+  ],
+  "title": "Gregorius VII",
+  "text": "Paavi vuosina 1073–1085. Hän halusi kirkon vapaaksi kuninkaiden vallasta ja uskalsi erottaa Saksan kuninkaan kirkosta. Hän kuoli maanpaossa."
+ },
+ {
+  "terms": [
+   "kirkonkirouksessa",
+   "kirkonkirouksen"
+  ],
+  "title": "Kirkonkirous",
+  "text": "Kirkon ankarin rangaistus: ihminen suljettiin yhteisön ja ehtoollisen ulkopuolelle. Kuninkaan alamaiset saattoivat silloin lakata tottelemasta."
+ },
+ {
+  "terms": [
+   "Pontius Pilatus",
+   "Pilatus"
+  ],
+  "title": "Pontius Pilatus",
+  "text": "Rooman maaherra Juudeassa vuosina 26–36. Evankeliumien mukaan hän tuomitsi Jeesuksen kuolemaan, ja yhden mukaan hän pesi kätensä väkijoukon edessä."
+ },
+ {
+  "terms": [
+   "Jobin",
+   "Job"
+  ],
+  "title": "Job",
+  "text": "Raamatun hurskas mies, jolta viedään omaisuus, lapset ja terveys. Sanansaattajat tuovat hänelle yhtenä päivänä yhä pahempia uutisia."
+ },
+ {
+  "terms": [
+   "Troijan"
+  ],
+  "title": "Troija",
+  "text": "Antiikin kaupunki Luoteis-Turkissa. Kreikkalaisten runojen mukaan sitä piiritettiin kymmenen vuotta. Rauniot alettiin kaivaa esiin 1870-luvulla.",
+  "map": {
+   "lat": 39.96,
+   "lon": 26.24,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Troija"
+  }
+ },
+ {
+  "terms": [
+   "Syrakusan",
+   "Syrakusa"
+  ],
+  "title": "Syrakusa",
+  "text": "Kaupunki Sisilian itärannikolla. Kreikkalaiset perustivat sen 700-luvulla eaa., ja se oli aikanaan yhtä mahtava kuin Ateena.",
+  "map": {
+   "lat": 37.07,
+   "lon": 15.29,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Syrakusa"
+  }
+ },
+ {
+  "terms": [
+   "Dionysiosta"
+  ],
+  "title": "Dionysios",
+  "text": "Syrakusan yksinvaltias noin vuonna 400 eaa. Hänen kerrotaan epäilleen kaikkia niin, ettei hän uskaltanut päästää parturia kurkkunsa lähelle."
+ },
+ {
+  "terms": [
+   "Damokleen",
+   "Damokles"
+  ],
+  "title": "Damokles",
+  "text": "Syrakusan hovimies, joka kadehti hallitsijaansa. Kertomuksen mukaan hän sai istua valtaistuimella, mutta pään päällä riippui miekka yhdestä jouhesta."
+ },
+ {
+  "terms": [
+   "Ciceron",
+   "Cicero"
+  ],
+  "title": "Cicero",
+  "text": "Roomalainen poliitikko ja Rooman kuuluisin puhuja (106–43 eaa.). Hänet murhattiin Marcus Antoniuksen vaatimuksesta."
+ },
+ {
+  "terms": [
+   "Pyrrhoksen",
+   "Pyrrhos"
+  ],
+  "title": "Pyrrhos",
+  "text": "Epeiroksen kuningas Luoteis-Kreikassa (319–272 eaa.). Hän voitti roomalaiset kahdesti mutta menetti niin paljon miehiä, että joutui luopumaan."
+ },
+ {
+  "terms": [
+   "Ausculumissa"
+  ],
+  "title": "Ausculum",
+  "text": "Nykyinen Ascoli Satriano Etelä-Italiassa. Kuningas Pyrrhos voitti siellä roomalaiset vuonna 279 eaa., mutta tappiot olivat murskaavat.",
+  "map": {
+   "lat": 41.2,
+   "lon": 15.56,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Ausculum"
+  }
+ },
+ {
+  "terms": [
+   "Horatius"
+  ],
+  "title": "Horatius",
+  "text": "Roomalainen runoilija (65–8 eaa.), vapautetun orjan poika. Häneltä on peräisin myös sanonta carpe diem, tartu hetkeen."
+ },
+ {
+  "terms": [
+   "Aristoteles"
+  ],
+  "title": "Aristoteles",
+  "text": "Kreikkalainen filosofi (384–322 eaa.), Platonin oppilas ja Aleksanteri Suuren opettaja. Hän kirjoitti kaikesta, logiikasta kaloihin."
+ },
+ {
+  "terms": [
+   "Plinius"
+  ],
+  "title": "Plinius vanhempi",
+  "text": "Roomalainen virkamies, joka kokosi aikansa tiedon jättiteokseen Naturalis historia. Hän kuoli vuonna 79 Vesuviuksen purkauksessa."
+ },
+ {
+  "terms": [
+   "Christoph Martin Wieland"
+  ],
+  "title": "Christoph Martin Wieland",
+  "text": "Saksalainen valistusajan kirjailija (1733–1813). Hän käänsi Shakespearea saksaksi ja opetti Weimarin nuorta herttuaa."
+ },
+ {
+  "terms": [
+   "La Fontaine"
+  ],
+  "title": "Jean de La Fontaine",
+  "text": "Ranskalainen runoilija (1621–1695). Hänen eläintarinansa, joissa ketut ja korpit ovat kuin ihmisiä, opetellaan Ranskassa yhä ulkoa."
+ },
+ {
+  "terms": [
+   "Venetsian"
+  ],
+  "title": "Venetsia",
+  "text": "Laguunin saarille rakennettu kaupunki Koillis-Italiassa. Keskiajalla se oli rikas kauppatasavalta, jonka laivat purjehtivat koko Välimerellä.",
+  "map": {
+   "lat": 45.44,
+   "lon": 12.33,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Venetsia"
+  }
+ },
+ {
+  "terms": [
+   "Baabelissa",
+   "Baabelin",
+   "Baabel"
+  ],
+  "title": "Baabel",
+  "text": "Raamatun nimi Babylonille, suurkaupungille Eufratin varrella nykyisessä Irakissa. Tarinan torni muistuttaa kaupungin korkeita tiilitemppeleitä.",
+  "map": {
+   "lat": 32.54,
+   "lon": 44.42,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Babylon"
+  }
+ },
+ {
+  "terms": [
+   "Hieronymuksen"
+  ],
+  "title": "Hieronymus",
+  "text": "Kirkkoisä (n. 347–420), joka käänsi Raamatun latinaksi. Hänen käännöstään, Vulgataa, käytettiin läntisessä kirkossa yli tuhat vuotta."
+ },
+ {
+  "terms": [
+   "Lukianos"
+  ],
+  "title": "Lukianos",
+  "text": "Kreikaksi kirjoittanut pilkkakirjailija 100-luvulta, syntynyt nykyisen Turkin itäosassa. Hän kertoi muun muassa matkasta Kuuhun."
+ },
+ {
+  "terms": [
+   "Styx-virtaan",
+   "Styx"
+  ],
+  "title": "Styks",
+  "text": "Kreikkalaisissa taruissa joki elävien ja kuolleiden maailman rajalla. Sen veden uskottiin tekevän haavoittumattomaksi."
+ },
+ {
+  "terms": [
+   "Sisyfoksen",
+   "Sisyfos"
+  ],
+  "title": "Sisyfos",
+  "text": "Tarujen kreikkalainen kuningas, joka petti kuoleman. Rangaistukseksi hän työntää kiveä ylös mäkeä, ja aina se vierii takaisin alas."
+ },
+ {
+  "terms": [
+   "Camus"
+  ],
+  "title": "Albert Camus",
+  "text": "Algeriassa syntynyt ranskalainen kirjailija ja ajattelija (1913–1960). Hän kirjoitti romaanit Sivullinen ja Rutto ja sai Nobelin palkinnon 1957."
+ },
+ {
+  "terms": [
+   "Siinailla"
+  ],
+  "title": "Siinai",
+  "text": "Vuori, jolla Mooses sai Raamatun mukaan kymmenen käskyä. Se on perinteisesti sijoitettu Egyptiin, Siinain niemimaan eteläosaan.",
+  "map": {
+   "lat": 28.54,
+   "lon": 33.98,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Siinai"
+  }
+ },
+ {
+  "terms": [
+   "Hoosean"
+  ],
+  "title": "Hoosea",
+  "text": "Raamatun profeetta Israelissa 700-luvulla eaa. Hän moitti kansaa epäjumalista ja varoitti tuhosta, joka seuraisi."
+ },
+ {
+  "terms": [
+   "Athene-jumalattaren"
+  ],
+  "title": "Athene",
+  "text": "Kreikkalaisten viisauden ja sodankäynnin jumalatar, Ateenan suojelija. Hänen lintunsa pöllö oli kuvattu kaupungin hopearahoihin."
+ },
+ {
+  "terms": [
+   "Aristofaneelta"
+  ],
+  "title": "Aristofanes",
+  "text": "Ateenalainen komediakirjailija (n. 446–386 eaa.). Hän pilkkasi näytelmissään poliitikkoja, sotaa ja filosofeja nimeltä."
+ },
+ {
+  "terms": [
+   "Gordionin"
+  ],
+  "title": "Gordion",
+  "text": "Muinaisen Fryygian pääkaupunki nykyisessä Turkissa. Siellä oli vaunut, joiden solmua kukaan ei saanut auki ennen Aleksanteri Suurta.",
+  "map": {
+   "lat": 39.65,
+   "lon": 31.98,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Gordion"
+  }
+ },
+ {
+  "terms": [
+   "Akilleen"
+  ],
+  "title": "Akilles",
+  "text": "Kreikkalaisten paras soturi Troijan sodassa. Tarun mukaan hän oli haavoittumaton muualta paitsi kantapäästään."
+ },
+ {
+  "terms": [
+   "Gettysburgissa",
+   "Gettysburg"
+  ],
+  "title": "Gettysburg",
+  "text": "Pieni kaupunki Pennsylvaniassa. Heinäkuussa 1863 siellä käytiin Yhdysvaltain sisällissodan verisin taistelu.",
+  "map": {
+   "lat": 39.83,
+   "lon": -77.23,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Gettysburg"
+  }
+ },
+ {
+  "terms": [
+   "konsuli"
+  ],
+  "title": "Konsuli",
+  "text": "Rooman tasavallan korkein virka. Konsuleita oli kaksi, heidät valittiin vuodeksi, ja kumpikin saattoi estää toisen päätökset."
+ },
+ {
+  "terms": [
+   "Pistoriaa"
+  ],
+  "title": "Pistoria",
+  "text": "Nykyinen Pistoia Toscanassa, Firenzen luoteispuolella. Catilina miehineen kaatui sen lähellä alkuvuodesta 62 eaa.",
+  "map": {
+   "lat": 43.93,
+   "lon": 10.92,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Pistoria"
+  }
+ },
+ {
+  "terms": [
+   "Valmyssä"
+  ],
+  "title": "Valmy",
+  "text": "Kylä Koillis-Ranskassa. Siellä vallankumouksen sotilaat pysäyttivät preussilaiset 20. syyskuuta 1792. Seuraavana päivänä kuninkuus lakkautettiin.",
+  "map": {
+   "lat": 49.08,
+   "lon": 4.77,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Valmy"
+  }
+ },
+ {
+  "terms": [
+   "Verdun"
+  ],
+  "title": "Verdun",
+  "text": "Linnoituskaupunki Meuse-joen varrella Ranskassa. Preussilaiset valtasivat sen 1792, ja 1916 siellä käytiin yksi ensimmäisen maailmansodan pisimmistä taisteluista.",
+  "map": {
+   "lat": 49.16,
+   "lon": 5.38,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Verdun"
+  }
+ },
+ {
+  "terms": [
+   "Gravelinesin"
+  ],
+  "title": "Gravelines",
+  "text": "Rannikkokaupunki Pohjois-Ranskassa. Sen edustalla englantilaiset laivat löivät Espanjan armadan elokuussa 1588.",
+  "map": {
+   "lat": 50.99,
+   "lon": 2.13,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Gravelines"
+  }
+ },
+ {
+  "terms": [
+   "Tilburyssa",
+   "Tilburyyn"
+  ],
+  "title": "Tilbury",
+  "text": "Paikka Thamesin suulla Lontoosta itään. Sinne koottiin 1588 armeija torjumaan espanjalaisten maihinnousua.",
+  "map": {
+   "lat": 51.46,
+   "lon": 0.36,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Tilbury"
+  }
+ },
+ {
+  "terms": [
+   "nez percén",
+   "nez percé"
+  ],
+  "title": "Nez percé",
+  "text": "Yhdysvaltain luoteisosan alkuperäiskansa, joka kutsuu itseään nimellä nimiipuu. Se oli kuuluisa hevosistaan. Ranskankielinen nimi tarkoittaa lävistettyä nenää."
+ },
+ {
+  "terms": [
+   "triumviirien",
+   "Triumviirit",
+   "triumviirit"
+  ],
+  "title": "Triumviirit",
+  "text": "Kolme miestä, jotka jakavat vallan. Octavianus, Antonius ja Lepidus hallitsivat Roomaa vuodesta 43 eaa. ja tapattivat satoja vastustajiaan."
+ },
+ {
+  "terms": [
+   "liktorien",
+   "liktorit"
+  ],
+  "title": "Liktorit",
+  "text": "Rooman korkeimpien virkamiesten vartijat. He kantoivat vitsakimppua, joskus kirveen kanssa, merkkinä oikeudesta rangaista."
+ },
+ {
+  "terms": [
+   "Quintilianus"
+  ],
+  "title": "Quintilianus",
+  "text": "Roomalainen puhetaidon opettaja ensimmäisen vuosisadan lopulta. Hänen oppikirjassaan neuvotaan, miten puhuja kasvatetaan lapsesta asti."
+ },
+ {
+  "terms": [
+   "Thukydideen",
+   "Thukydides"
+  ],
+  "title": "Thukydides",
+  "text": "Ateenalainen sotapäällikkö ja historioitsija 400-luvulla eaa. Hänen kirjaansa Ateenan ja Spartan sodasta pidetään kriittisen historian alkuna."
+ },
+ {
+  "terms": [
+   "Maranhãosta",
+   "Maranhãossa"
+  ],
+  "title": "Maranhão",
+  "text": "Osavaltio Brasilian pohjoisrannikolla. 1600-luvulla se oli erillinen portugalilainen siirtomaa, joka eli alkuperäiskansojen työllä.",
+  "map": {
+   "lat": -5.0,
+   "lon": -45.3,
+   "radius_km": 320,
+   "span_km": 4500,
+   "label": "Maranhão"
+  }
+ },
+ {
+  "terms": [
+   "Angosturassa",
+   "Angosturan",
+   "Angostura"
+  ],
+  "title": "Angostura",
+  "text": "Kaupunki Orinocojoen varrella Venezuelassa, nykyään Ciudad Bolívar. Nimi tarkoittaa kapeikkoa, sillä joki on siinä kapeimmillaan.",
+  "map": {
+   "lat": 8.12,
+   "lon": -63.55,
+   "radius_km": 0,
+   "span_km": 2200,
+   "label": "Angostura"
+  }
+ },
+ {
+  "terms": [
+   "Janiculumilla",
+   "Janiculumin"
+  ],
+  "title": "Janiculum",
+  "text": "Kukkula Rooman länsireunalla, Tiberin takana. Garibaldi puolusti siellä Rooman tasavaltaa 1849, ja paikalla on nyt hänen patsaansa."
+ },
+ {
+  "terms": [
+   "Pariisin kommuunin",
+   "Pariisin kommuuni"
+  ],
+  "title": "Pariisin kommuuni",
+  "text": "Kapinallinen hallinto, joka piti Pariisia hallussaan 72 päivää keväällä 1871. Hallituksen joukot murskasivat sen, ja tuhansia ihmisiä kuoli."
+ },
+ {
+  "terms": [
+   "Uuteen-Kaledoniaan"
+  ],
+  "title": "Uusi-Kaledonia",
+  "text": "Ranskalle kuuluva saariryhmä Tyynellämerellä Australian itäpuolella. 1800-luvulla Ranska lähetti sinne vankeja.",
+  "map": {
+   "lat": -21.3,
+   "lon": 165.5,
+   "radius_km": 200,
+   "span_km": 4500,
+   "label": "Uusi-Kaledonia"
+  }
+ },
+ {
+  "terms": [
+   "Hartfordissa"
+  ],
+  "title": "Hartford",
+  "text": "Connecticutin osavaltion pääkaupunki Yhdysvaltain itärannikolla, New Yorkin ja Bostonin välissä.",
+  "map": {
+   "lat": 41.76,
+   "lon": -72.68,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Hartford"
+  }
+ },
+ {
+  "terms": [
+   "Salamancan"
+  ],
+  "title": "Salamanca",
+  "text": "Yliopistokaupunki Länsi-Espanjassa. Sen yliopisto on Euroopan vanhimpia. Francon päämaja oli siellä sisällissodan alussa.",
+  "map": {
+   "lat": 40.97,
+   "lon": -5.66,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Salamanca"
+  }
+ },
+ {
+  "terms": [
+   "Rubicon-joki",
+   "Rubicon"
+  ],
+  "title": "Rubicon",
+  "text": "Pieni joki Pohjois-Italiassa, Gallian provinssin ja Italian raja. Roomalainen sotapäällikkö ei saanut viedä joukkojaan sen yli.",
+  "map": {
+   "lat": 44.1,
+   "lon": 12.4,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Rubicon"
+  }
+ },
+ {
+  "terms": [
+   "torpparisuvusta",
+   "torppari"
+  ],
+  "title": "Torppari",
+  "text": "Vuokraviljelijä, joka maksoi maastaan tekemällä työtä isännän pelloilla. Häätö uhkasi aina. Vuoden 1918 jälkeen torpparit saivat lunastaa tilansa."
+ },
+ {
+  "terms": [
+   "pappilan"
+  ],
+  "title": "Pappila",
+  "text": "Papin virkatalo maatiloineen. Se oli pitäjän suurimpia taloja, ja sen mailla asui usein torppareita."
+ },
+ {
+  "terms": [
+   "Tuusulassa"
+  ],
+  "title": "Tuusula",
+  "text": "Pitäjä Helsingin pohjoispuolella. Aleksis Kivi kuoli siellä 1872, ja myöhemmin Tuusulanjärven rannalle muuttivat Sibelius ja Juhani Aho.",
+  "map": {
+   "lat": 60.4,
+   "lon": 25.03,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Tuusula"
+  }
+ },
+ {
+  "terms": [
+   "Karjalan kannaksella",
+   "Karjalankannaksella"
+  ],
+  "title": "Karjalankannas",
+  "text": "Suomenlahden ja Laatokan välinen maakaistale. Suomi menetti sen Neuvostoliitolle talvi- ja jatkosodassa.",
+  "map": {
+   "lat": 60.6,
+   "lon": 29.5,
+   "radius_km": 70,
+   "span_km": 900,
+   "label": "Karjalankannas"
+  }
+ },
+ {
+  "terms": [
+   "Vienasta"
+  ],
+  "title": "Viena",
+  "text": "Karjalan pohjoisosa Venäjän puolella, Vienanmeren länsipuolella. Lönnrot kuuli siellä monet Kalevalan lauluista.",
+  "map": {
+   "lat": 65.0,
+   "lon": 31.5,
+   "radius_km": 120,
+   "span_km": 1300,
+   "label": "Viena"
+  }
+ },
+ {
+  "terms": [
+   "Parolan"
+  ],
+  "title": "Parola",
+  "text": "Paikka Hattulassa lähellä Hämeenlinnaa. Siellä oli laaja sotilasleiri, jossa keisari Aleksanteri II vieraili 1863.",
+  "map": {
+   "lat": 61.05,
+   "lon": 24.37,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Parola"
+  }
+ },
+ {
+  "terms": [
+   "suurlakko"
+  ],
+  "title": "Suurlakko",
+  "text": "Lokakuun lopussa 1905 koko Suomi lopetti työt noin viikoksi. Junat seisoivat ja tehtaat olivat kiinni, ja keisari lupasi uudistuksia."
+ },
+ {
+  "terms": [
+   "Antreassa",
+   "Antrean"
+  ],
+  "title": "Antrea",
+  "text": "Entinen pitäjä ja rautatieasema Karjalassa Vuoksen varrella. Se jäi Neuvostoliitolle sodan jälkeen ja on nyt Kamennogorsk Venäjällä.",
+  "map": {
+   "lat": 60.95,
+   "lon": 29.13,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Antrea"
+  }
+ },
+ {
+  "terms": [
+   "talvisodan",
+   "Talvisota"
+  ],
+  "title": "Talvisota",
+  "text": "Sota Suomen ja Neuvostoliiton välillä 30.11.1939–13.3.1940. Suomi säilyi itsenäisenä mutta menetti noin kymmenesosan alueestaan."
+ },
+ {
+  "terms": [
+   "Suomen sodasta"
+  ],
+  "title": "Suomen sota",
+  "text": "Ruotsin ja Venäjän sota vuosina 1808–1809. Ruotsi hävisi, ja Suomesta tuli Venäjän keisarin suuriruhtinaskunta."
+ },
+ {
+  "terms": [
+   "Saarijärven"
+  ],
+  "title": "Saarijärvi",
+  "text": "Pitäjä Keski-Suomessa. Nuori Runeberg oli siellä kotiopettajana 1820-luvulla ja näki, miten halla vei köyhien sadon.",
+  "map": {
+   "lat": 62.7,
+   "lon": 25.25,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Saarijärvi"
+  }
+ },
+ {
+  "terms": [
+   "kalevalamitassa",
+   "kalevalamitan"
+  ],
+  "title": "Kalevalamitta",
+  "text": "Vanha suomalainen runomitta: säkeessä on tavallisesti kahdeksan tavua, sanat alkavat usein samalla äänteellä ja asia sanotaan toiseen kertaan eri sanoin."
+ },
+ {
+  "terms": [
+   "Halla",
+   "halla"
+  ],
+  "title": "Halla",
+  "text": "Kesällä tai alkusyksystä tuleva yöpakkanen, joka paleltaa viljan pellolla. Yksi yö saattoi viedä koko vuoden leivän."
+ },
+ {
+  "terms": [
+   "Linnan juhlin"
+  ],
+  "title": "Linnan juhlat",
+  "text": "Presidentin itsenäisyyspäivän vastaanotto Presidentinlinnassa 6. joulukuuta. Miljoonat suomalaiset katsovat kättelyn televisiosta."
+ },
+ {
+  "terms": [
+   "Dreyfusin",
+   "Dreyfus"
+  ],
+  "title": "Dreyfusin juttu",
+  "text": "Juutalainen kapteeni Alfred Dreyfus tuomittiin syyttömänä vakoilusta 1894, ja Ranska jakautui kahtia. Hänet vapautettiin syytteistä vasta 1906."
+ },
+ {
+  "terms": [
+   "Wormsia",
+   "Wormsin"
+  ],
+  "title": "Worms",
+  "text": "Saksalainen kaupunki Reinin varrella. Täällä valtiopäivät vaativat 1521 keisari Kaarle V:n edessä Lutheria perumaan kirjansa. Hän kieltäytyi.",
+  "map": {
+   "lat": 49.63,
+   "lon": 8.36,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Worms"
+  }
+ },
+ {
+  "terms": [
+   "Wartburgin"
+  ],
+  "title": "Wartburg",
+  "text": "Linna Thüringenissä Saksassa. Lutheria piiloteltiin siellä 1521–1522 ritariksi puettuna, ja hän käänsi Uuden testamentin noin yhdessätoista viikossa.",
+  "map": {
+   "lat": 50.97,
+   "lon": 10.31,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Wartburg"
+  }
+ },
+ {
+  "terms": [
+   "Elballe",
+   "Elban"
+  ],
+  "title": "Elba",
+  "text": "Pieni italialainen saari Toscanan edustalla. Napoleon sai sen hallittavakseen erottuaan 1814 mutta poistui sieltä kymmenen kuukauden kuluttua.",
+  "map": {
+   "lat": 42.78,
+   "lon": 10.28,
+   "radius_km": 14,
+   "span_km": 800,
+   "label": "Elba"
+  }
+ },
+ {
+  "terms": [
+   "Bear Pawin",
+   "Bear Paw"
+  ],
+  "title": "Bear Paw",
+  "text": "Matalia vuoria Pohjois-Montanassa, noin 65 kilometriä Kanadasta. Täällä Josephin väki saarrettiin syksyllä 1877, melkein rajalla.",
+  "map": {
+   "lat": 48.38,
+   "lon": -109.21,
+   "radius_km": 20,
+   "span_km": 1500,
+   "label": "Bear Paw"
+  }
+ },
+ {
+  "terms": [
+   "Wallowan"
+  ],
+  "title": "Wallowa",
+  "text": "Laakso Oregonin koillisosassa, vuorten ja kirkkaan järven keskellä. Se oli Josephin kansan koti, kunnes armeija ajoi heidät pois 1877.",
+  "map": {
+   "lat": 45.4,
+   "lon": -117.25,
+   "radius_km": 35,
+   "span_km": 1200,
+   "label": "Wallowa"
+  }
+ },
+ {
+  "terms": [
+   "Akropoliin",
+   "Akropolis"
+  ],
+  "title": "Akropolis",
+  "text": "Kallio keskellä Ateenaa, huipullaan Athenen temppeli Parthenon. Suuret rakennukset tehtiin 400-luvulla eaa., Perikleen aikana.",
+  "map": {
+   "lat": 37.97,
+   "lon": 23.73,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Akropolis"
+  }
+ },
+ {
+  "terms": [
+   "Värilitografia",
+   "värilitografia",
+   "litografiassa",
+   "litografia"
+  ],
+  "title": "Litografia",
+  "text": "Painomenetelmä, jossa kuva piirretään sileälle kivelle rasvaliidulla. Väri tarttuu vain rasvaan. Se teki kuvista halpoja 1800-luvulla."
+ },
+ {
+  "terms": [
+   "aikalaiskaiverrus",
+   "kaiverruksessa",
+   "pistekaiverrus",
+   "kaiverrus"
+  ],
+  "title": "Kaiverrus",
+  "text": "Metallilevyyn uurrettu kuva. Väri jää uurteisiin ja puristuu paperille, joten saman kuvan voi painaa monta kertaa."
+ },
+ {
+  "terms": [
+   "giljotinoitiin",
+   "giljotinoidaan",
+   "giljotiinille",
+   "giljotiiniin",
+   "giljotiinin",
+   "giljotiini"
+  ],
+  "title": "Giljotiini",
+  "text": "Putoavalla terällä toimiva teloituslaite, Ranskassa käytössä vuodesta 1792. Sen piti tehdä kuolemasta nopea ja kaikille samanlainen. Viimeinen kerta oli 1977."
+ },
+ {
+  "terms": [
+   "kolmas sääty"
+  ],
+  "title": "Kolmas sääty",
+  "text": "Vanhassa Ranskassa kaikki, jotka eivät olleet pappeja eivätkä aatelisia: talonpojat, kauppiaat, asianajajat, siis valtaosa kansasta ja veronmaksajista."
+ },
+ {
+  "terms": [
+   "Pompeiuksen",
+   "Pompeius"
+  ],
+  "title": "Pompeius",
+  "text": "Roomalainen sotapäällikkö, Caesarin liittolainen ja myöhemmin kilpailija sisällissodassa. Hänet murhattiin Egyptissä 48 eaa."
+ },
+ {
+  "terms": [
+   "Plutarkhoksesta",
+   "Plutarkhoksen",
+   "Plutarkhos"
+  ],
+  "title": "Plutarkhos",
+  "text": "Kreikkalainen kirjailija noin vuosilta 46–120. Hän vertasi pareittain kreikkalaisten ja roomalaisten suurmiesten elämää, ja Shakespeare lainasi häneltä."
+ },
+ {
+  "terms": [
+   "Boyacássa",
+   "Boyacán"
+  ],
+  "title": "Boyacá",
+  "text": "Seutu Kolumbiassa, jossa Bolívar voitti espanjalaiset 7. elokuuta 1819. Voitto avasi tien Bogotáan.",
+  "map": {
+   "lat": 5.45,
+   "lon": -73.43,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Boyacá"
+  }
+ },
+ {
+  "terms": [
+   "Orinocolla",
+   "Orinocon"
+  ],
+  "title": "Orinoco",
+  "text": "Yksi Etelä-Amerikan suurimmista joista, yli 2 000 kilometriä pitkä ja enimmäkseen Venezuelassa. Angostura oli sen kapeimmalla kohdalla.",
+  "map": {
+   "lat": 8.14,
+   "lon": -63.55,
+   "radius_km": 0,
+   "span_km": 2200,
+   "label": "Orinoco"
+  }
+ },
+ {
+  "terms": [
+   "Lexingtonissa",
+   "Lexingtonin"
+  ],
+  "title": "Lexington",
+  "text": "Pieni kaupunki Bostonin lähellä. Siellä ammuttiin Yhdysvaltain itsenäisyyssodan ensimmäiset laukaukset 19. huhtikuuta 1775.",
+  "map": {
+   "lat": 42.45,
+   "lon": -71.23,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Lexington"
+  }
+ },
+ {
+  "terms": [
+   "Sorbonnessa"
+  ],
+  "title": "Sorbonne",
+  "text": "Pariisin yliopisto, jonka juuret ovat 1200-luvulla. Nimi tulee papista nimeltä Robert de Sorbon.",
+  "map": {
+   "lat": 48.848,
+   "lon": 2.343,
+   "radius_km": 0,
+   "span_km": 60,
+   "label": "Sorbonne"
+  }
+ },
+ {
+  "terms": [
+   "Gibraltar"
+  ],
+  "title": "Gibraltar",
+  "text": "Kallio Espanjan eteläkärjessä, kapean salmen partaalla. Nimi tulee arabian sanoista Jabal Tariq, Tariqin vuori.",
+  "map": {
+   "lat": 36.14,
+   "lon": -5.35,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Gibraltar"
+  }
+ },
+ {
+  "terms": [
+   "visigoottien"
+  ],
+  "title": "Visigootit",
+  "text": "Germaaninen kansa, joka ryösti Rooman 410 ja hallitsi myöhemmin Espanjaa. Valtakunta kaatui, kun Tariqin joukot tulivat 711."
+ },
+ {
+  "terms": [
+   "Armadan",
+   "Armada"
+  ],
+  "title": "Espanjan armada",
+  "text": "Noin 130 laivan laivasto, jonka Espanjan Filip II lähetti Englantia vastaan 1588. Tykit, polttolaivat ja myrskyt tuhosivat siitä suuren osan."
+ },
+ {
+  "terms": [
+   "inkvisition",
+   "inkvisitio"
+  ],
+  "title": "Inkvisitio",
+  "text": "Katolisen kirkon tuomioistuin, joka tutki harhaoppisia. Portugalissa se toimi 1536–1821, ja saarnaaja Vieirakin joutui sen eteen."
+ },
+ {
+  "terms": [
+   "Karjalassa",
+   "Karjalasta",
+   "Karjalan",
+   "Karjalaa"
+  ],
+  "title": "Karjala",
+  "text": "Alue Suomen ja Venäjän rajan molemmin puolin. Suomi menetti osan siitä Neuvostoliitolle, ja yli 400 000 ihmistä jätti kotinsa.",
+  "map": {
+   "lat": 62.0,
+   "lon": 31.5,
+   "radius_km": 200,
+   "span_km": 1300,
+   "label": "Karjala"
+  }
+ }
+]

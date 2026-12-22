@@ -27,71 +27,196 @@
  {
   "word": "Pusilanim",
   "level": 1,
-  "definition": "Lipsit de curaj, fricos.",
-  "etymology": "Din latinescul pusillus, „foarte mic”, și animus, „suflet”.",
-  "story": "La propriu, „cu suflet mic”: exact opusul lui mărinimos, „cu suflet mare”."
+  "definition": "Lipsit de curaj, care dă înapoi în fața oricărui risc sau a oricărei răspunderi.",
+  "etymology": "Din latina târzie, „pusillanimis”, format din „pusillus”, foarte mic, și „animus”, suflet. E exact opusul lui „mărinimos”, cu suflet mare.",
+  "story": "În „Conu Leonida față cu reacțiunea”, comedia lui Caragiale din 1880, un pensionar se laudă în pat cu revoluțiile lui. Noaptea aude pocnituri în stradă și baricadează ușa cu mobila, tremurând. Dimineața află adevărul: erau doar niște petrecăreți de lăsata secului.",
+  "example": "Tăcerea lui pusilanimă l-a lăsat pe coleg să se apere singur.",
+  "tip": "E un cuvânt livresc și mai aspru decât „fricos”: conține o judecată morală. Defectul se numește „pusilanimitate”.",
+  "parts": [
+   {
+    "word": "pusillus",
+    "note": "În latină, „foarte mic, neînsemnat”: un diminutiv care micșorează ceva deja mic."
+   },
+   {
+    "word": "animus",
+    "note": "Sufletul ca izvor al curajului și al voinței. Îl regăsești în „unanim”, adică „cu un singur suflet”."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Laconic",
   "level": 1,
-  "definition": "Scurt, exprimat în foarte puține cuvinte.",
-  "etymology": "De la Laconia, ținutul din jurul Spartei.",
-  "story": "Filip al Macedoniei a amenințat Sparta: „Dacă intru în Laconia, vă fac orașul una cu pământul.” Spartanii au răspuns cu un singur cuvânt: „Dacă.”"
+  "definition": "Care spune totul în foarte puține cuvinte, uneori cu o anumită răceală.",
+  "etymology": "Din grecescul „lakōnikós”, „din Laconia”, ținutul Spartei. Oamenii de acolo erau vestiți pentru că vorbeau puțin și nimereau la țintă.",
+  "story": "Filip al II-lea al Macedoniei, stăpân peste aproape toată Grecia, i-ar fi amenințat pe spartani: „Dacă intru în Laconia, vă fac orașul una cu pământul.” Spartanii au răspuns cu un singur cuvânt: „Dacă.” Întâmplarea o povestește Plutarh, patru secole mai târziu.",
+  "example": "La scrisoarea mea de trei pagini mi-a răspuns cu un laconic „bine”.",
+  "tip": "Se spune despre oameni, răspunsuri, mesaje. Nu e chiar „concis”: cel concis e scurt și clar, cel laconic poate părea și distant."
  },
  {
   "word": "Atrabilar",
   "level": 1,
-  "definition": "Ursuz, irascibil.",
-  "etymology": "Din latinescul atra bilis, „fiere neagră”.",
-  "story": "Medicina antică credea că prea multă fiere neagră îi face pe oameni triști și irascibili."
+  "definition": "Mereu posomorât și gata să se supere din orice.",
+  "etymology": "Din latinescul „atra bilis”, „fiere neagră”: una dintre licorile care, după medicii antici, hotărau firea omului. „Melancolie” spune același lucru în greacă.",
+  "story": "În 1666, Molière joacă la Paris „Mizantropul”: Alceste, scârbit de fățărnicia saloanelor, se ceartă cu toată lumea și vrea să se retragă în pustiu. Primul subtitlu ales era „Atrabilarul îndrăgostit”. Publicul pricepea pe loc: omul acesta avea prea multă fiere neagră.",
+  "example": "Era un critic atrabilar, în stare să desființeze o carte pentru o virgulă.",
+  "tip": "Cuvânt rar și livresc, folosit adesea cu ironie. În vorbirea obișnuită spunem „ursuz” sau „arțăgos”.",
+  "parts": [
+   {
+    "word": "atra",
+    "note": "În latină, „neagră”, dar un negru mat, de rău augur."
+   },
+   {
+    "word": "bilis",
+    "note": "Fierea, lichidul amar produs de ficat. Și azi spunem despre un om înveninat că „varsă fiere”."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Inefabil",
   "level": 1,
-  "definition": "Care nu poate fi exprimat în cuvinte.",
-  "etymology": "Din latinescul ineffabilis, „care nu poate fi spus”.",
-  "story": "Întâi s-a spus despre numele lui Dumnezeu, care nu trebuia rostit. Azi ajunge un apus de soare."
+  "definition": "Atât de adânc sau de frumos, încât niciun cuvânt nu-l poate cuprinde.",
+  "etymology": "Din latinescul „ineffabilis”, format din „in-”, „ne-”, și verbul „effari”, „a rosti”. Vechea limbă bisericească avea pentru aceeași idee cuvântul „negrăit”.",
+  "story": "La Liturghia Sfântului Ioan Gură de Aur, preotul i se adresează lui Dumnezeu cu un șir de cuvinte care recunosc că niciunul nu ajunge: „negrăit și necuprins cu gândul, nevăzut, neajuns”. De acolo, din vorbirea despre Dumnezeu, ideea a trecut la muzică, la poezie, la iubire.",
+  "example": "În vocea ei era ceva inefabil, care făcea sala să tacă.",
+  "tip": "Se folosește și ca substantiv, mai ales în critica literară: „inefabilul poeziei”, adică partea ei care nu se poate explica.",
+  "parts": [
+   {
+    "word": "in-",
+    "note": "„Ne-”, ca în „invizibil” sau „incredibil”."
+   },
+   {
+    "word": "effabilis",
+    "note": "„Care poate fi rostit”, de la verbul latin „fari”, „a vorbi”. „Infans”, copilul mic, era în latină „cel care nu vorbește”."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Sicofant",
   "level": 1,
-  "definition": "Delator, calomniator.",
-  "etymology": "Din grecescul sykophántes, „cel care arată smochina”.",
-  "story": "La Atena era un denunțător de profesie. De ce smochina? Se certau pe asta chiar grecii."
+  "definition": "Om care denunță sau calomniază pe alții ca să tragă un folos.",
+  "etymology": "Din grecescul „sykophántēs”, la propriu „cel care arată smochinele”. De ce smochinele nu știau sigur nici anticii: poate îi pâra pe cei care le scoteau pe ascuns din țară.",
+  "story": "La Atena nu exista procuror: orice cetățean putea acuza pe altul și, în unele procese, lua o parte din amendă. În 425 î.Hr., Aristofan se răzbună pe scenă: în comedia „Aharnienii”, un sicofant e înfășurat în paie ca o oală și trimis pachet în Beoția.",
+  "example": "Regimul își hrănea sicofanții, gata să-și vândă vecinul pentru o favoare.",
+  "tip": "Cuvânt livresc și disprețuitor. Atenție la engleză: „sycophant” nu înseamnă denunțător, ci lingușitor.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "În greacă, „smochină”. Se ascunde și în numele sicomorului, un arbore înrudit cu smochinul."
+   },
+   {
+    "word": "phaínein",
+    "note": "„A arăta, a scoate la lumină”: aceeași rădăcină ca în „fenomen”, ceea ce se arată."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petricor",
   "level": 2,
-  "definition": "Mirosul pământului uscat atins de ploaie.",
-  "etymology": "Din grecescul petra, „piatră”, și ichor, sângele zeilor.",
-  "story": "Doi chimiști australieni au inventat cuvântul în 1964, când au descoperit uleiul pe care pietrele uscate îl păstrează și ploaia îl eliberează."
+  "definition": "Mirosul care se ridică din pământul uscat când cad primii stropi de ploaie.",
+  "etymology": "Cuvânt inventat în engleză, „petrichor”, din două cuvinte grecești: „pétra”, piatră, și „ichṓr”, licoarea care curgea în loc de sânge prin vinele zeilor.",
+  "story": "În 1964, doi chimiști australieni, Isabel Joy Bear și Richard Thomas, încălzesc roci uscate și scot din ele un ulei gălbui. El era vinovatul: pe secetă, pietrele adună substanțe de la plante, iar ploaia le eliberează în aer. Mirosul fără nume își primește, în sfârșit, numele.",
+  "example": "După două luni de secetă, petricorul a intrat pe fereastră înaintea furtunii.",
+  "tip": "Cuvântul e tânăr și încă rar în română: explică-l când îl folosești prima oară. E substantiv neutru, folosit aproape numai la singular.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "În greacă, „stâncă, piatră”. O găsești și în „petrol”, uleiul din piatră, și în numele Petru."
+   },
+   {
+    "word": "ichṓr",
+    "note": "La Homer, sângele zeilor: altfel decât al nostru, fiindcă zeii nu mănâncă pâine și nu beau vin."
+   }
+  ],
+  "join": "+",
+  "image": "petrichor",
+  "image_caption": "Ploaie de vară în grădină: acum se ridică petricorul · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Ataraxie",
   "level": 2,
-  "definition": "Liniște sufletească, neclintire.",
-  "etymology": "Din grecescul ataraxía, „lipsă de tulburare”.",
-  "story": "Era idealul epicureilor și al stoicilor: nimic din afară să nu te poată tulbura."
+  "definition": "Liniște a sufletului pe care nicio teamă și nicio dorință nu o poate tulbura.",
+  "etymology": "Din grecescul „ataraxía”, „lipsă de tulburare”. Pentru Epicur era o parte din însăși fericirea; au căutat-o, pe alte căi, și scepticii, și stoicii.",
+  "story": "Pe la 306 î.Hr., Epicur cumpără la Atena o casă cu grădină și își adună acolo prietenii. Mănâncă pâine și beau apă. Odată cere un borcănaș de brânză, ca să poată, spune el, face un ospăț când are chef. Cine dorește puțin nu are de ce să se teamă.",
+  "example": "A primit vestea cu o ataraxie care i-a scos din sărite pe toți.",
+  "tip": "Nu înseamnă „apatie”: apaticului nu-i pasă de nimic, pe când cel ajuns la ataraxie e senin. E un termen de filozofie, folosit uneori și în glumă.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "În greacă, „fără”, ca în „anonim”, fără nume, sau „ateu”, fără zeu."
+   },
+   {
+    "word": "táraxis",
+    "note": "„Tulburare, agitație”: la început și cea a apei răscolite, care își pierde limpezimea."
+   }
+  ],
+  "join": "+",
+  "image": "epicurus",
+  "image_caption": "Bustul lui Epicur, filozoful ataraxiei"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Cuvânt care apare o singură dată într-un text sau într-o limbă.",
-  "etymology": "Din grecescul hápax legómenon, „spus o singură dată”.",
-  "story": "În poemele lui Homer sunt sute: sensul lor se ghicește doar din context."
+  "definition": "Cuvânt care apare o singură dată într-o operă, la un autor sau într-o limbă întreagă.",
+  "etymology": "Prescurtare a grecescului „hápax legómenon”, „spus o singură dată”. Îl folosesc cercetătorii textelor vechi, pentru care fiecare hapax e o mică enigmă.",
+  "story": "Unul dintre cele mai celebre cuvinte unice se spune zilnic. În Tatăl nostru, „pâinea noastră cea spre ființă” traduce grecescul „epioúsios”, care practic nu apare nicăieri în afara acestei rugăciuni. „De toate zilele”? „De mâine”? „Spre ființă”? Se discută de aproape două mii de ani.",
+  "example": "Termenul e un hapax: fără alte exemple, sensul lui rămâne o presupunere.",
+  "tip": "Se citește „hápax”, cu accent pe prima silabă. În afara filologiei se folosește rar, de obicei pentru ceva cu totul unic.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "În greacă, „o singură dată”."
+   },
+   {
+    "word": "legómenon",
+    "note": "„Spus”, de la verbul „légein”, a spune, înrudit cu „dialog” și „prolog”."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Manuscris de pe care s-a răzuit textul vechi pentru a se scrie altul.",
-  "etymology": "Din grecescul palímpsestos, „răzuit din nou”.",
-  "story": "Călugării răzuiau pergamente vechi ca să le refolosească. În 1906, sub o carte de rugăciuni, a reapărut o operă pierdută a lui Arhimede."
+  "definition": "Manuscris de pe care s-a răzuit un prim text, pentru a scrie altul deasupra.",
+  "etymology": "Din grecescul „palímpsēstos”, „răzuit din nou”. Pergamentul era scump: în loc să arunce o carte veche, copiștii îi radeau cuvintele.",
+  "story": "În 1229, un preot răzuiește o carte grecească veche și scrie peste ea rugăciuni. În 1906, la Constantinopol, savantul danez Johan Ludvig Heiberg o ia în mâini și citește printre rânduri: dedesubt sunt tratate de Arhimede, dintre care unul era socotit pierdut.",
+  "example": "Bucureștiul e un palimpsest: sub fiecare bulevard ghicești o uliță mai veche.",
+  "tip": "Se folosește des la figurat, pentru un oraș, un text sau o memorie în care se văd straturile vechi. Pluralul e „palimpseste”.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "În greacă, „din nou”, ca în „palindrom”, cuvântul care se citește și de la coadă la cap."
+   },
+   {
+    "word": "psên",
+    "note": "„A răzui, a rade”: ceea ce făceau copiștii cu un cuțitaș sau cu piatră ponce."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Palimpsestul lui Arhimede: sub rugăciuni se ghicesc un text mai vechi și figuri de geometrie · Matthew Kon"
  },
  {
   "word": "Apotropaic",
   "level": 2,
-  "definition": "Menit să alunge răul și nenorocul.",
-  "etymology": "Din grecescul apotrépein, „a abate”.",
-  "story": "Ochii pe care grecii îi pictau pe prora corăbiilor erau apotropaici: trebuiau să alunge nenorocul."
+  "definition": "Menit să alunge răul, deochiul sau ghinionul.",
+  "etymology": "Din grecescul „apotrópaios”, „care abate răul”, de la verbul „apotrépein”, „a întoarce din drum”.",
+  "story": "Grecii pictau la prora corăbiilor doi ochi mari, care vegheau asupra drumului și, se crede, țineau răul la distanță. Obiceiuri înrudite avem și noi: în noaptea de Sfântul Andrei, spre 30 noiembrie, ușile și ferestrele se ungeau cu usturoi, ca să nu intre strigoii.",
+  "example": "Potcoava de deasupra ușii are un rol apotropaic: ține ghinionul afară.",
+  "tip": "Termen de etnografie și de istoria artei, potrivit pentru obiecte, gesturi, semne: „amuletă apotropaică”. În vorbirea de zi cu zi spunem „contra deochiului”.",
+  "parts": [
+   {
+    "word": "apó",
+    "note": "În greacă, „departe de”. Îl găsești și în „apostrof” și „apogeu”."
+   },
+   {
+    "word": "trépein",
+    "note": "„A întoarce”, ca în „tropic”, linia de la care Soarele pare să facă cale întoarsă."
+   }
+  ],
+  "join": "+"
  }
 ]

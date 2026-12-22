@@ -1,8 +1,19 @@
 {
  "expression": "A umbla cu cioara vopsită",
- "meaning": "A încerca să înșeli pe cineva prezentând un lucru fără valoare drept unul prețios.",
- "origin": "Originea nu este sigură. Explicația populară vorbește despre un negustor care ar fi vopsit o cioară ca s-o vândă drept pasăre rară.",
- "story": "Imaginați-vă târgul: o pasăre cu pene strălucitoare, vândută scump. Prima ploaie spală vopseaua și dezvăluie o cioară obișnuită. De atunci, cine încearcă să păcălească « umblă cu cioara vopsită ».",
+ "meaning": "A încerca să păcălești pe cineva, dându-i un lucru fără valoare drept unul prețios.",
+ "parts": [
+  {
+   "word": "Cioara",
+   "note": "Pasăre cenușie cu negru, pe care o vezi pe orice câmp. Nimeni n-ar da un ban pe ea: e aici semnul lucrului de nimic."
+  },
+  {
+   "word": "Vopsită",
+   "note": "Cu câteva pene colorate, cioara trece drept pasăre rară. Vopseaua e minciuna: arată bine doar până la prima ploaie."
+  }
+ ],
+ "join": "+",
+ "origin": "Nu știm cine a spus-o primul și nici când. Povestea cu negustorul care vinde o cioară vopsită e o explicație populară, nu un fapt dovedit. Imaginea se potrivește însă bine cu târgurile de altădată, unde marfa se cumpăra din ochi.",
+ "story": "Zi de târg. Pe o tarabă, într-o colivie, stă o pasăre verde cu roșu, adusă, zice negustorul, tocmai din Indii. Un țăran numără banii și pleacă fericit cu ea acasă.\n\nPe drum începe ploaia. Culorile se scurg, iar din colivie se aude un „cra!” cât se poate de românesc. De atunci, când cineva îți laudă prea tare marfa, îi spui să nu umble cu cioara vopsită.",
  "example": "Nu mai umbla cu cioara vopsită: știm cu toții că mașina e plină de rugină.",
- "tip": "Se folosește mai ales la negativ, ca avertisment: « nu umbla cu cioara vopsită »."
+ "tip": "Apare mai ales la negativ, ca avertisment: „nu umbla cu cioara vopsită!”. Se spune și „a vinde cioara vopsită”. E familiară, bună la o discuție sau într-un articol ironic, nu într-o scrisoare oficială."
 }

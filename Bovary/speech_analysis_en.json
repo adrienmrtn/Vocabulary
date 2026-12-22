@@ -1,0 +1,2149 @@
+{
+ "speeches": {
+  "hugo-misere": {
+   "before": "In February 1848 a revolution drove out the king, and the new Republic promised work for all. In June the Paris workers rose when the state workshops that fed them were closed; the army killed thousands. A year on, the Assembly is dominated by conservatives who see poverty as fate, and anyone who mentions it as a troublemaker.\n\nHugo was elected on their side. That day, he is speaking **against his own camp**.",
+   "devices": [
+    {
+     "name": "Concession",
+     "line": "I am not, gentlemen, one of those who believe that suffering can be abolished in this world",
+     "what": "Granting your opponents a point first, the better to move forward afterwards.",
+     "effect": "The right expects a dreamer. By admitting that suffering will never disappear, he takes away its best argument **before anyone can use it**."
+    },
+    {
+     "name": "Antithesis",
+     "line": "suffering is a divine law […] poverty can be destroyed",
+     "what": "Setting two ideas face to face so that each sharpens the other.",
+     "effect": "Suffering comes from God, poverty comes from men. The whole speech lives in the gap between two words that everyone was confusing."
+    },
+    {
+     "name": "Correction",
+     "line": "I do not say reduced, lessened, limited, contained; I say destroyed",
+     "what": "Trying out several words and rejecting them, so that the right one lands harder.",
+     "effect": "He names every half measure his colleagues might have voted for, and throws them out one by one. After four timid verbs, “destroyed” falls like a hammer."
+    },
+    {
+     "name": "Analogy",
+     "line": "poverty can disappear as leprosy has disappeared",
+     "what": "Explaining one thing by its likeness to another that the audience already knows.",
+     "effect": "Leprosy too was once thought eternal and sent by heaven. It vanished from France. If a disease of the body can end, why not a disease of society?"
+    }
+   ],
+   "after": "The right shouts, the left applauds, and Hugo drifts away from his old allies for good. Two years later he opposes the coup of Louis-Napoléon Bonaparte and leaves for nineteen years of exile. There, on the island of Guernsey, he finishes the novel that carries this speech further: ==*Les Misérables*, in 1862==."
+  },
+  "lincoln-gettysburg": {
+   "before": "From 1 to 3 July 1863, the Confederate army of General Lee tried to win the war on Northern soil, and was thrown back at Gettysburg. Thousands of bodies were left in shallow graves in the fields. A local lawyer, David Wills, bought seventeen acres to bury the Union dead properly.\n\nLincoln has other worries: the war is tearing the North apart, riots against the draft have shaken New York, and **an election is a year away**.",
+   "devices": [
+    {
+     "name": "Tricolon",
+     "line": "of the people, by the people, for the people",
+     "what": "Three groups of the same shape and length, one after another.",
+     "effect": "The word “people” comes back three times like a drumbeat. A cemetery speech should be about the dead; Lincoln ends on those who are alive, and who rule."
+    },
+    {
+     "name": "Anaphora",
+     "line": "we can not dedicate — we can not consecrate — we can not hallow",
+     "what": "Beginning several phrases in a row with the same words.",
+     "effect": "He has been invited to dedicate this ground, and says three times that he cannot. The place in the ceremony that he gives up goes to the soldiers: they have already done it."
+    },
+    {
+     "name": "Antithesis",
+     "line": "those who here gave their lives that that nation might live",
+     "what": "Setting opposites face to face in the same sentence.",
+     "effect": "Death and life touch in a few words. For the families standing there, the loss is given a reason: these deaths are the price of a life greater than theirs."
+    },
+    {
+     "name": "Archaism",
+     "line": "Four score and seven years ago",
+     "what": "Using an old-fashioned turn of phrase on purpose.",
+     "effect": "A score is twenty: this is eighty-seven years, counted the way the Bible counts a man's life. It leads back to 1776 and to the promise that all are equal, not to the Constitution, which allowed slavery."
+    }
+   ],
+   "after": "The applause was scattered, and newspapers split along party lines: one in Chicago called the remarks silly and dishwatery. Lincoln was re-elected in 1864, saw the war won, and was murdered in April 1865. Five copies in his own hand survive, all slightly different. The text is carved in ==the Lincoln Memorial in Washington==, and American children still learn it by heart."
+  },
+  "truth-akron": {
+   "before": "In 1851 no American woman can vote, and a married woman owns almost nothing: her wages and her children belong to her husband. The first women's rights convention, at Seneca Falls, is only three years old. The year before, a new law has ordered even the free states to hand back people who have escaped from slavery.\n\nTruth travels alone, in a cart, from town to town. In many halls she is **the only Black woman, and the only one who has been owned**.",
+   "devices": [
+    {
+     "name": "Enumeration",
+     "line": "I have plowed and reaped and husked and chopped and mowed",
+     "what": "Piling up words of the same kind, one after another.",
+     "effect": "Five jobs, five verbs, joined by “and” as if the day would never end. The ministers talk about woman in general; she shows them what one woman has done with her arms."
+    },
+    {
+     "name": "Rhetorical question",
+     "line": "can any man do more than that?",
+     "what": "Asking a question to which everybody already knows the answer.",
+     "effect": "The men in the room must reply in silence, and the answer is no. She needs no theory of equality. A row of fields is enough."
+    },
+    {
+     "name": "Comparison",
+     "line": "I can carry as much as any man, and can eat as much too, if I can get it",
+     "what": "Measuring one thing against another, point by point.",
+     "effect": "The formula “as much as any man” returns like a scale on which she puts one weight after another. Then hunger slips in, with a smile: she worked like a man, and was not fed like one."
+    },
+    {
+     "name": "Metonymy",
+     "line": "I am a woman's rights",
+     "what": "Naming one thing by another that is closely tied to it.",
+     "effect": "She does not say that she is for women's rights: she *is* them, on her two feet, in front of everyone. The turn of phrase is odd, and nobody forgets it."
+    }
+   ],
+   "after": "The people present remember a powerful moment, though they do not all remember the same words. Truth went on lecturing, recruited Black soldiers for the North, and met Lincoln in 1864. American women got the vote in 1920, thirty-seven years after her death. The text closest to that day is Robinson's; ==the famous refrain was added in 1863==."
+  },
+  "cicero-catiline": {
+   "before": "Catiline is from an old patrician family, and he is drowning in debt. He has run for the consulship and lost, beaten by Cicero, a newcomer whose family had never held high office. He tries again in 63 BC, promises to cancel debts, and loses again.\n\nSo he prepares a rising: an army is gathering in Etruria, north of Rome, and fires are planned in the city. The Senate has given the consuls full powers. But **to execute a citizen without trial is against the law**, and Cicero knows it.",
+   "devices": [
+    {
+     "name": "Apostrophe",
+     "line": "How long, Catiline, will you abuse our patience?",
+     "what": "Turning away from the audience to speak directly to one person.",
+     "effect": "No greeting, no “fathers of the Senate”: the usual opening is thrown away. The attack begins with the first word, and three hundred men turn to look at the same bench."
+    },
+    {
+     "name": "Rhetorical question",
+     "line": "Do you not feel that your plans are laid bare?",
+     "what": "Asking without expecting an answer, because the answer is already plain.",
+     "effect": "He fires a volley of them, with no pause in which to reply. To speak, Catiline would have to interrupt the consul; to say nothing is to admit it."
+    },
+    {
+     "name": "Anaphora",
+     "line": "not the night guard on the Palatine, not the watches of the city, not the fear of the people",
+     "what": "Beginning each item of a series with the same word.",
+     "effect": "In Latin it is *nihil*, “nothing”, hammered six times. Each blow recalls a measure already taken: the list sounds like reproach, and it is also a warning that the city is guarded."
+    },
+    {
+     "name": "Exclamation",
+     "line": "Oh, the times! Oh, the customs!",
+     "what": "Breaking off the argument to let out a cry of indignation.",
+     "effect": "*O tempora, o mores!* The real scandal is not one criminal, it is an age that lets him sit there. The senators, who hesitated to act, are included in the blame."
+    }
+   ],
+   "after": "Catiline tried to answer, was shouted down, and left Rome that night. In December Cicero had five of his accomplices strangled without trial. He was hailed as father of his country, and five years later **exiled for those very executions**. He published the speech in 60 BC, probably polished. It has been a school text ever since: ==“O tempora, o mores” is still a joke about modern life==."
+  },
+  "danton-audace": {
+   "before": "In April 1792 France declared war on Austria, and everything went wrong: its officers, mostly nobles, had fled abroad. In July the Prussian commander, the Duke of Brunswick, threatened to destroy Paris if the royal family was harmed. The Parisians answered by storming the king's palace on 10 August.\n\nLouis XVI is now a prisoner, and nobody quite governs. The interior minister wants to leave for the Loire. Danton, a big man with a scarred face and a huge voice, **has fetched his own mother and children to Paris** to show that he is staying.",
+   "devices": [
+    {
+     "name": "Climax",
+     "line": "we need boldness, more boldness, always boldness",
+     "what": "Arranging words so that each step goes further than the last.",
+     "effect": "A frightened room is given a rhythm to walk to. The word is the same for deputies, volunteers and himself: what is needed is not a plan, but a state of mind."
+    },
+    {
+     "name": "Repetition",
+     "line": "de l'audace, encore de l'audace, toujours de l'audace",
+     "what": "Saying the same word again, on purpose.",
+     "effect": "The French word is short, open and easy to shout, with its hissing end. Said three times by the loudest voice in the Assembly, it needs no explanation and can be passed on in the street."
+    },
+    {
+     "name": "Correction",
+     "line": "is no signal of alarm: it is the charge against the enemies of the homeland",
+     "what": "Refusing one meaning in order to impose another.",
+     "effect": "The bell will ring in any case, and people will tremble. He decides beforehand what they will hear: not “hide”, but “attack”. Fear changes direction."
+    }
+   ],
+   "after": "The Assembly voted what he asked: every citizen must serve or hand over his weapon. The Prussians were stopped at Valmy on 20 September, and the Republic was proclaimed the day after. Danton did nothing to stop the prison massacres, for which he is still blamed. In April 1794 the Revolution sent him to the guillotine; ==he asked the executioner to show his head to the people==. The text comes from a newspaper report."
+  },
+  "elizabeth-tilbury": {
+   "before": "Philip II of Spain was once the husband of Elizabeth's half-sister and a king in England. Now he wants the country back in the Catholic Church. In February 1587 Elizabeth had her Catholic rival Mary, Queen of Scots, beheaded, and Philip made up his mind.\n\nEngland has no permanent army. The men at Tilbury are farmers and craftsmen, badly armed, some of them unpaid. Her councillors are afraid that **one of them may be paid to shoot her**, and beg her not to walk among them.",
+   "devices": [
+    {
+     "name": "Prolepsis",
+     "line": "I know I have the body but of a weak and feeble woman",
+     "what": "Voicing the audience's objection yourself, before anyone else can.",
+     "effect": "The words are harsher than any that a soldier would have dared to use. Once the queen has said them, there is nothing left to whisper around the camp fires."
+    },
+    {
+     "name": "Antithesis",
+     "line": "the body but of a weak and feeble woman; but I have the heart and stomach of a king",
+     "what": "Setting two opposite ideas in two matching halves.",
+     "effect": "Body against heart, woman against king. The first half is what they can see, the second what they must believe, and the little “but” swings the sentence round."
+    },
+    {
+     "name": "Synecdoche",
+     "line": "the heart and stomach of a king",
+     "what": "Naming a whole person by one of its parts.",
+     "effect": "A king is reduced to the two organs where courage was thought to live. If she has those, she has everything that matters in a king; the rest is only clothing."
+    },
+    {
+     "name": "Enumeration",
+     "line": "for my God, and for my kingdom, and for my people, my honour and my blood",
+     "what": "Adding term to term so that the sum grows.",
+     "effect": "The list descends from heaven to earth, from God to her own blood “in the dust”. A queen offers to die in the same mud as they will: rank falls away."
+    }
+   ],
+   "after": "The camp was broken up within days, and thousands of sailors who had saved the country died of typhus in the ports, many of them unpaid. Elizabeth reigned until 1603. The words reached print only in 1654, from the letter of the chaplain Leonel Sharp. Most historians think them close to what was said, but ==no transcript made that day exists==."
+  },
+  "douglass-fourth": {
+   "before": "Douglass learned to read in secret, against the law of Maryland. When he published his life story in 1845 he named his former master, and had to flee to Britain so as not to be recaptured; friends there bought his freedom for 711 dollars.\n\nIn the spring of 1852 *Uncle Tom's Cabin*, a novel about slavery, is selling faster than any American book before it. An election is coming, and **both main parties have promised to leave slavery alone**.",
+   "devices": [
+    {
+     "name": "Antithesis",
+     "line": "your boasted liberty, an unholy license",
+     "what": "Setting two opposite ideas face to face.",
+     "effect": "Each fine word of the holiday is followed by its reverse, like a coin turned over. The listeners hear their own vocabulary come back to them, changed."
+    },
+    {
+     "name": "Anaphora",
+     "line": "your national greatness, swelling vanity; your sounds of rejoicing are empty and heartless",
+     "what": "Beginning each member of a series with the same word.",
+     "effect": "“Your” returns more than ten times. He is not insulting anyone: he is only giving everything back to its owner. Each “your” moves him one step further from the party."
+    },
+    {
+     "name": "Accumulation",
+     "line": "mere bombast, fraud, deception, impiety, and hypocrisy",
+     "what": "Heaping up words of the same family without pausing.",
+     "effect": "The five nouns fall faster and faster, as in a sermon against sin. By the time “hypocrisy” arrives, the churches that defend slavery are standing in the dock."
+    },
+    {
+     "name": "Question and answer",
+     "line": "What, to the American slave, is your 4th of July? I answer",
+     "what": "Asking a question in order to answer it yourself.",
+     "effect": "For half an hour he has praised the Founding Fathers, and the room is at ease. The question opens a trapdoor. Nobody has time to answer before he does."
+    }
+   ],
+   "after": "The hall applauded for a long time and hundreds of copies were ordered on the spot. During the Civil War Douglass recruited Black soldiers, two of his own sons among them, and argued with Lincoln face to face. He died in 1895, a famous man, in his house above Washington. Each July his descendants and thousands of others ==read the speech aloud in public==."
+  },
+  "jaures-jeunesse": {
+   "before": "This farmer's son from the Tarn came first in the entrance examination of France's most demanding school. He defended the striking miners of Carmaux, next to Albi, then lost his seat in 1898, partly for taking the side of Captain Dreyfus.\n\nHe is back in parliament since 1902 and is vice-president of the Chamber. The nationalist press calls him a traitor, because he dares to hope for **peace with Germany**.",
+   "devices": [
+    {
+     "name": "Anaphora",
+     "line": "Courage is to love life […] Courage is to seek the truth and to speak it",
+     "what": "Beginning several sentences with the same words.",
+     "effect": "He was a teacher here, and the refrain works like a dictation: the boys could write it down. The word “courage”, always kept for soldiers, is quietly given a new owner."
+    },
+    {
+     "name": "Antithesis",
+     "line": "to go towards the ideal and to understand the real",
+     "what": "Setting two opposite ideas side by side.",
+     "effect": "A dreamer keeps the first half, a cynic the second. He asks the pupils to hold on to both at once, and that is the difficult part."
+    },
+    {
+     "name": "Personification",
+     "line": "the law of the triumphant lie that passes",
+     "what": "Giving a thing or an idea the behaviour of a living being.",
+     "effect": "The lie goes by in triumph like a conqueror at the head of a parade, and the crowd bows. Everyone present thinks of the forged papers that convicted Dreyfus. He names nobody."
+    },
+    {
+     "name": "Ternary rhythm",
+     "line": "with our soul, our mouth and our hands",
+     "what": "Building a phrase in three beats of the same kind.",
+     "effect": "First what we think, then what we say, then what we applaud. In three steps he shows how a decent person ends up cheering with the mob."
+    }
+   ],
+   "after": "The local press was divided, and the nationalists sneered. Jaurès founded the newspaper *L'Humanité* the next year. His murderer, Raoul Villain, was acquitted in 1919, and Madame Jaurès was ordered to pay the costs. In 1924 his coffin was carried to the Panthéon, followed by the miners of Carmaux. ==Few French towns lack a street or a school with his name.=="
+  },
+  "joseph-surrender": {
+   "before": "In 1855 a treaty left the Nez Perce most of their land. Gold was found on it, and in 1863 a new treaty took away nine tenths. Joseph's father refused to sign, and on his deathbed made his son promise never to sell the valley.\n\nIn May 1877 General Howard gives the last bands thirty days to leave. Young men, mad with grief, kill settlers, and the army comes. The Nez Perce beat it more than once on the way, but at the Big Hole, at dawn, **soldiers fire into the sleeping tents**.",
+   "devices": [
+    {
+     "name": "Parataxis",
+     "line": "I am tired of fighting. Our chiefs are killed; Looking Glass is dead",
+     "what": "Setting short sentences side by side, with no linking words.",
+     "effect": "The facts drop one after another like stones into water. No complaint, no accusation: the officers who are listening can fill in the accusation for themselves."
+    },
+    {
+     "name": "Epistrophe",
+     "line": "Looking Glass is dead, Too-hul-hul-sote is dead. The old men are all dead",
+     "what": "Ending several phrases in a row with the same word.",
+     "effect": "“Is dead” closes each phrase like a door. He gives names, not numbers. For the soldiers these were targets; in his mouth they become people."
+    },
+    {
+     "name": "Climax by the smallest",
+     "line": "the little children are freezing to death",
+     "what": "Placing last the detail that weighs the most.",
+     "effect": "Chiefs, old men, young men, and then the children. The list goes down in power and up in pain. After that no one can speak of honour or of flags."
+    },
+    {
+     "name": "Solemn vow",
+     "line": "From where the sun now stands I will fight no more forever",
+     "what": "Binding yourself in public, by words that cannot be taken back.",
+     "effect": "He swears by neither God nor paper, but by the sun that everyone can see. “No more forever” is odd English, and that oddness has kept it alive."
+    }
+   ],
+   "after": "Joseph had been promised that his people would go home. They were sent to Kansas, then to present-day Oklahoma, where many died of malaria. In 1879 he pleaded in Washington before politicians, and was applauded. In 1885 the survivors were allowed to return to the Northwest, but never to the Wallowa valley. He died in 1904; his doctor is said to have written: ==of a broken heart==."
+  },
+  "antony-caesar": {
+   "before": "In 1599 the Globe has just opened on the south bank of the Thames. Queen Elizabeth is sixty-five, has no child, and refuses to name an heir; it is dangerous even to raise the subject. A play about the murder of a ruler, and the chaos that follows, is therefore not quite about Rome.\n\nShakespeare takes the story from Plutarch, just translated into English. Plutarch only says that Antony moved the crowd and showed the bloodstained robe. **The words are all to be invented.**",
+   "devices": [
+    {
+     "name": "Ternary opening",
+     "line": "Friends, Romans, countrymen",
+     "what": "Three forms of address in a row, each longer than the last.",
+     "effect": "One syllable, two syllables, three. Brutus began with “Romans”, the citizen first. Antony puts “friends” before everything, and has the crowd on his side before he has said a thing."
+    },
+    {
+     "name": "Irony",
+     "line": "For Brutus is an honourable man",
+     "what": "Saying one thing while letting the opposite be understood.",
+     "effect": "He promised not to attack, and he does not. The praise returns, exactly the same, after each fact that contradicts it, until the word “honourable” is rotten."
+    },
+    {
+     "name": "Antithesis",
+     "line": "The evil that men do lives after them; The good is oft interred with their bones",
+     "what": "Setting two opposite ideas in two matching lines.",
+     "effect": "He pretends to accept that Caesar will be remembered for his faults. The crowd, which likes to be fair, at once begins to look for the good that is about to be buried."
+    },
+    {
+     "name": "Denial",
+     "line": "I come to bury Caesar, not to praise him",
+     "what": "Announcing that you will not do what you are about to do.",
+     "effect": "The conspirators listening are reassured. For the next hundred lines he praises Caesar without a break, and nobody can say when he began."
+    }
+   ],
+   "after": "In the play, the crowd runs through the streets burning houses, and tears apart a harmless poet because he bears the same name as one of the killers. In history, the conspirators had to flee, and Brutus died at Philippi two years later. A Swiss traveller, Thomas Platter, saw a play about Caesar in London in September 1599, very probably this one. It is ==still taught as a masterclass in manipulation==."
+  },
+  "pericles-funeral": {
+   "before": "Pericles knows that Sparta is stronger on land. So he has brought the whole population of the countryside inside the city walls, and left the fields to the enemy. From the ramparts, farmers have watched the Spartans cut down their vines and burn their houses.\n\nFamilies are sleeping in temples and towers. **Many want to fight or to make peace, and they blame him.** For years he has been re-elected, year after year; nothing says that he will be next time.",
+   "devices": [
+    {
+     "name": "Antithesis",
+     "line": "it is run not for the few but for the many",
+     "what": "Setting two opposite terms on either side of a “not… but”.",
+     "effect": "The few means Sparta, ruled by a handful of old families. Without naming the enemy, he defines his own city as its opposite, and gives the mourners a side to be proud of."
+    },
+    {
+     "name": "Hyperbole",
+     "line": "famous men have the whole earth as their tomb",
+     "what": "Stretching the truth to make its scale felt.",
+     "effect": "The families are standing in front of a few cypress coffins. In one line the cemetery wall disappears, and the grave becomes as wide as the world."
+    },
+    {
+     "name": "Comparison",
+     "line": "we are rather a model to others than imitators of them",
+     "what": "Placing yourself beside others in order to judge.",
+     "effect": "Even the grieving straighten up a little. He is selling the war as the defence of something unique, and the flattery does its work."
+    }
+   ],
+   "after": "The next summer the plague entered the overcrowded city and killed perhaps a quarter of its people, including Pericles' two sons. The Athenians fined him, then called him back; he died of it in 429 BC. Athens surrendered in 404. At Gettysburg, in 1863, Edward Everett opened with these funerals. During the First World War ==lines of the speech were posted on London buses==. All we have is Thucydides' version."
+  },
+  "socrates-apology": {
+   "before": "In 404 BC Athens lost its long war against Sparta. The victors put thirty men in power, who killed some 1,500 citizens in a few months; their leader, Critias, had been a follower of Socrates. Democracy is back, and an amnesty forbids anyone to be tried for those events.\n\nSo the charge speaks only of gods and of young people. For decades, too, comedy has made fun of this barefoot man who stops people in the street; **the jurors have been laughing at him since they were boys**.",
+   "devices": [
+    {
+     "name": "Paradox",
+     "line": "what I do not know, I do not think I know either",
+     "what": "A statement that shocks common sense and turns out to be true.",
+     "effect": "The wisest man would be the one who knows where his knowledge stops. For jurors who hold important positions, it is a lesson that they did not ask for."
+    },
+    {
+     "name": "Irony",
+     "line": "I am likely to be a little wiser than this man in just this",
+     "what": "Pretending to say little, so that the listener measures how much is meant.",
+     "effect": "“A little”, “just this”: he makes himself tiny. But behind the modest words, a powerful politician has been found less wise than a man with no shoes."
+    },
+    {
+     "name": "Maxim",
+     "line": "The unexamined life is not worth living for a human being",
+     "what": "A general truth packed into one short sentence.",
+     "effect": "He has just been offered a way out: be quiet, and live. The answer fits in one line. To stop asking questions would be to stop being human."
+    }
+   ],
+   "after": "His friends arranged an escape; he refused, because he had obeyed the laws of the city all his life. After a month in prison he drank hemlock, a poison, talking about the soul with his friends until the last. Plato, who was about twenty-eight, gave up politics and spent his life making him speak. The Athenians, it was later said, regretted it. ==Philosophy still tells its story from that day.=="
+  },
+  "hortensia-forum": {
+   "before": "In November 43 BC the three men made their alliance official, and the lists went up in the Forum. A name on a white board meant that anyone could kill the man and claim a reward; his house went to the state. Some three hundred senators were listed, according to Appian, and Cicero was among the first to die.\n\nBut few people dare to buy the houses of the dead, and the money does not come in. **Soldiers are waiting for their pay.** That leaves the widows and daughters.",
+   "devices": [
+    {
+     "name": "Dilemma",
+     "line": "If the women have done wrong, let the triumvirs proscribe them as they proscribed their men, and if they have done nothing wrong, they should not be punished",
+     "what": "Leaving the opponent two ways out, both of them blocked.",
+     "effect": "To answer, the triumvirs must either call old ladies public enemies, or admit that they are robbing innocent people. The crowd sees both doors close."
+    },
+    {
+     "name": "Rhetorical question",
+     "line": "Why should we pay taxes when we have no part in the honours",
+     "what": "Asking a question that contains its own answer.",
+     "effect": "A petition would have asked for mercy. A question asks for reasons, and the most powerful men in Rome have none to give in public."
+    },
+    {
+     "name": "Enumeration",
+     "line": "the honours, the commands, the statecraft",
+     "what": "Listing one by one the parts of a whole.",
+     "effect": "She draws up the inventory of all that is closed to women. Each noun is a door shut in their faces, and suddenly the bill for the war looks absurd."
+    }
+   ],
+   "after": "In October 42 BC the triumvirs' army crushed Brutus and Cassius at Philippi. Then the three turned on one another, and Octavian, alone at last, became the emperor Augustus. A writer of the next century said that in Hortensia her father seemed to breathe again. Boccaccio gave her a chapter among his famous women, around 1361, and ==that is how she reached the painter of this page==."
+  },
+  "tariq-sea": {
+   "before": "In less than eighty years the Arab empire has spread from Arabia to the Atlantic. Across the water lies the kingdom of the Visigoths, a Germanic people who have ruled Spain since the fall of Rome. In 710 their king dies, Roderic takes the throne, and part of the nobility refuses to recognise him.\n\nWhen Tariq lands, Roderic is said to be far away in the north, fighting the Basques. **He rushes south with a divided army.** Tariq has the strait at his back, and reinforcements a long way off.",
+   "devices": [
+    {
+     "name": "Rhetorical question",
+     "line": "O people, where is there to flee?",
+     "what": "Asking a question to which there is no possible answer.",
+     "effect": "Each man looks for a way out, and finds none. The general does not have to say that retreat is impossible: they have just discovered it for themselves."
+    },
+    {
+     "name": "Parallelism",
+     "line": "The sea is behind you and the enemy is before you",
+     "what": "Repeating the same construction with different words.",
+     "effect": "The sentence is built like the trap: water, men, water, men. In Arabic the two halves rhyme and answer each other. You can see the narrow strip of sand."
+    },
+    {
+     "name": "Oath",
+     "line": "by God, nothing is left to you but steadfastness and endurance",
+     "what": "Calling on God to guarantee what you say.",
+     "effect": "After two closed doors he opens the only one that remains. It leads forward, and it is not a place but a quality: holding on."
+    }
+   ],
+   "after": "Within a few years most of the peninsula was conquered. Tariq's superior, Musa, hurried over, jealous, it is said, of his success; both were called back to Damascus, and Tariq vanishes from history. Muslim rule in Spain lasted until the fall of Granada in 1492, and left us the mosque of Córdoba and the Alhambra. ==Generations of Arab schoolchildren have learned these lines by heart==, whoever wrote them."
+  },
+  "luther-worms": {
+   "before": "It began in 1517 with a protest against indulgences, certificates sold by the Church that were supposed to shorten the punishment of sins after death. Printing carried the protest all over Germany in weeks. In June 1520 the Pope gave Luther sixty days to submit; in December, before his students, he threw the Pope's letter into a fire.\n\nHis journey to Worms is a triumph, with crowds at every stop. **The emperor's envoys want a single word: *revoco*, I take it back.**",
+   "devices": [
+    {
+     "name": "Division",
+     "line": "the books are not all of one kind",
+     "what": "Splitting a question into parts so as to answer each one separately.",
+     "effect": "They asked for yes or no. He turns the trial into a lesson: to condemn him, the assembly would now have to open the books and discuss them, one pile at a time."
+    },
+    {
+     "name": "Metaphor",
+     "line": "my conscience is captive to the Word of God",
+     "what": "Describing one thing as if it were another.",
+     "effect": "The prisoner in the room says that he is already a prisoner, of someone greater than the emperor. No earthly judge can free him, and none can hold him."
+    },
+    {
+     "name": "Doubling",
+     "line": "I cannot and will not retract anything",
+     "what": "Joining two close words so that each strengthens the other.",
+     "effect": "“Cannot” alone would sound like weakness, “will not” alone like pride. Together they leave no crack for a compromise."
+    },
+    {
+     "name": "Condition",
+     "line": "Unless I am convinced by the testimony of the Scriptures or by clear reason",
+     "what": "Accepting to yield, but only on terms that you set yourself.",
+     "effect": "He sounds open: convince me. But he has chosen the judges, the Bible and reason, and left out the two present in the room, the Church and the Empire."
+    }
+   ],
+   "after": "The young emperor declared the next day that a single friar could not be right against a thousand years of Christianity. Luther's New Testament, in September 1522, sold about three thousand copies in weeks and helped shape modern German. Western Christianity split for good, and wars of religion tore Europe apart for more than a century. ==The right to follow one's conscience is often traced back to that room==, though Luther did not grant it to everyone."
+  },
+  "vieira-fish": {
+   "before": "Vieira has been the king's favourite preacher in Lisbon, his secret agent in Paris and The Hague, and has made enemies at every step. In 1653 he chose to come out to Maranhão as a missionary. There, expeditions go up the rivers and bring back Indigenous people in chains, under the pretext of “ransoming” them from their enemies.\n\nIn his first Lent there, he told the settlers from the pulpit that they were living in mortal sin. They promised to change. **Nothing has changed.**",
+   "devices": [
+    {
+     "name": "Allegory",
+     "line": "the big ones eat the small",
+     "what": "Keeping up one image from end to end, in which each detail has a second meaning.",
+     "effect": "The settlers may laugh at first: it is only about fish. Then each of them recognises a neighbour, and finally himself. To protest would be to confess."
+    },
+    {
+     "name": "Apostrophe",
+     "line": "The first thing about you, fish, that scandalises me",
+     "what": "Addressing someone or something that is absent, or cannot answer.",
+     "effect": "He says “you” to the fish, looking at the pews. The people sitting there have become the audience of a reproach meant for them, and have lost the right to reply."
+    },
+    {
+     "name": "Climax",
+     "line": "A great scandal it is, but the circumstance makes it greater still",
+     "what": "Rising step by step towards the strongest point.",
+     "effect": "He lets them believe that they have heard the worst, and climbs one more step. The word “scandal” prepares the ear for the social truth that follows: big and small."
+    },
+    {
+     "name": "Metaphor",
+     "line": "You are the salt of the earth",
+     "what": "Naming one thing by another that resembles it.",
+     "effect": "Salt keeps food from rotting. If the town is rotting in spite of its preachers, he says, either the salt does not salt, or the earth will not be salted."
+    }
+   ],
+   "after": "The law of 1655 placed the Indigenous villages under the protection of the Jesuits, and the settlers never forgave them. Back in Portugal, Vieira was jailed for two years by the Inquisition, the Church's court, over his prophecies. His pity had limits: he consoled enslaved Africans but accepted that they were slaves. The poet Fernando Pessoa called him ==the emperor of the Portuguese language==, and schoolchildren still study this sermon."
+  },
+  "henry-liberty": {
+   "before": "In December 1773, colonists in Boston threw a cargo of English tea into the harbour rather than pay the tax on it. London closed the port and sent troops. Twelve colonies met in Philadelphia the next autumn and wrote to the king; no answer has come.\n\nVirginia is the largest and richest of them. If she arms, the others will follow. Henry has already been called a traitor for a speech, ten years earlier. **To raise soldiers without the governor is rebellion**, and rebellion means the rope.",
+   "devices": [
+    {
+     "name": "False alternative",
+     "line": "give me liberty or give me death!",
+     "what": "Reducing every choice to two, one of which nobody can want.",
+     "effect": "The delegates had come to discuss a petition. In nine words there is nothing left between the free man and the corpse. Caution itself begins to smell of cowardice."
+    },
+    {
+     "name": "Rhetorical question",
+     "line": "Is life so dear, or peace so sweet, as to be purchased at the price of chains and slavery?",
+     "what": "Asking a question to which only one answer is honourable.",
+     "effect": "Life, peace: he takes the two best arguments of the moderates and puts a price tag on them. Said like that, nobody will admit to having thought of paying."
+    },
+    {
+     "name": "Allusion",
+     "line": "Gentlemen may cry, Peace, Peace — but there is no peace",
+     "what": "Slipping in the words of a text that everyone recognises.",
+     "effect": "It is the prophet Jeremiah, denouncing false reassurers. In a church, among people who know their Bible by heart, the moderates suddenly find themselves in the wrong book."
+    },
+    {
+     "name": "Prophetic present",
+     "line": "The war is actually begun!",
+     "what": "Speaking of what is to come as though it had already happened.",
+     "effect": "No shot has been fired yet. By moving the war into the present he changes the question: no longer whether to fight, but why we are standing here."
+    }
+   ],
+   "after": "The motion passed by a handful of votes. In 1776 Henry became the first governor of independent Virginia, and some militiamen sewed “Liberty or Death” on their hunting shirts. He later opposed the American Constitution, which he thought gave the state too much power. The words were taken up by people he had not had in mind: ==rebellious slaves, suffragettes, students facing tanks==."
+  },
+  "mirabeau-bayonets": {
+   "before": "The kingdom is bankrupt, and bread has not been so dear for decades. To raise new taxes Louis XVI has called the Estates-General, an assembly of the clergy, the nobility and everyone else, which had not met since 1614. It has argued for six weeks about how to vote: by order, and the privileged win; by head, and the commoners do.\n\nOn 20 June the deputies found their hall locked. **Regiments, many of them foreign, are gathering around Paris.**",
+   "devices": [
+    {
+     "name": "Metonymy",
+     "line": "by the power of bayonets",
+     "what": "Naming a thing by an object that is closely tied to it.",
+     "effect": "He does not say “the army”, which might be honourable. He says the blade at the end of the gun. The king's authority shrinks to a piece of steel pointed at unarmed men."
+    },
+    {
+     "name": "Antithesis",
+     "line": "we are here by the will of the people, and that we will be torn from here only by the power of bayonets",
+     "what": "Setting two opposite ideas in two halves of a sentence.",
+     "effect": "On one side a will, on the other a weapon. In a single sentence, the source of power has moved: it no longer comes down from the king, it comes up from the nation."
+    },
+    {
+     "name": "Command",
+     "line": "Go and tell those who sent you",
+     "what": "Using the imperative to reverse the roles.",
+     "effect": "The marquis came to give an order. He goes away carrying one, like a servant sent back with a message, in front of six hundred witnesses."
+    }
+   ],
+   "after": "Told of the refusal, Louis XVI is said to have sighed: well then, let them stay. Three weeks later Paris took the Bastille. Mirabeau died in April 1791, mourned by huge crowds, and was the first great man laid in the Panthéon. Then his letters were found: he had been ==secretly paid by the king==. His body was taken out by a side door in 1794."
+  },
+  "robespierre-death-penalty": {
+   "before": "Under the monarchy the law killed for a great many crimes, and differently according to rank: the sword for nobles, the rope for commoners, the wheel for highway robbers, whose bones were broken in public. A servant could be hanged for stealing from his master.\n\nIn 1764 a young Milanese, Cesare Beccaria, asked in a small book what right the state has to kill. All Europe read it. In the Assembly, however, **most deputies fear that without the scaffold crime will have no limit**.",
+   "devices": [
+    {
+     "name": "Oxymoron",
+     "line": "judicial murders",
+     "what": "Joining two words that contradict each other.",
+     "effect": "Justice punishes murder; here it commits it. The deputies are lawyers for the most part, and it is their own trade that is put on the wrong side of the bar."
+    },
+    {
+     "name": "Antithesis",
+     "line": "I come to beg not the gods, but the lawmakers",
+     "what": "Setting two terms against each other with “not… but”.",
+     "effect": "The Athenians could only pray. The men in front of him can vote. He turns compassion into a duty, with a hint of reproach: you have no excuse."
+    },
+    {
+     "name": "Parallelism",
+     "line": "A victor who puts his captive enemies to death is called a barbarian! A grown man who slaughters a child he could disarm and punish seems a monster!",
+     "what": "Repeating the same sentence pattern to bring two cases together.",
+     "effect": "Two scenes, two verdicts that nobody disputes. The third, the state and its prisoner, need not even be spelled out: the listener has already pronounced the sentence."
+    },
+    {
+     "name": "Metaphor",
+     "line": "the laws of blood",
+     "what": "Describing one thing through the image of another.",
+     "effect": "Ink is replaced by blood. The code that they are drafting article by article, in a quiet hall, is stained before it is even printed."
+    }
+   ],
+   "after": "Two days later the Assembly kept the death penalty. To make it equal for all, it chose beheading, and the machine recommended by Dr Guillotin was first used in April 1792. Nearly seventeen thousand people were condemned to death during the Terror, in which Robespierre played a leading part. When France debated the question again, in 1908 and in 1981, ==abolitionists quoted this speech, always with a certain embarrassment==."
+  },
+  "napoleon-fontainebleau": {
+   "before": "In 1812 Napoleon lost an army in Russia, in 1813 another at Leipzig. In the first months of 1814, with a handful of men, he won battle after battle in Champagne, but could not be everywhere at once. The Allies marched on Paris while he was looking elsewhere.\n\nAt Fontainebleau his marshals told him that the army would obey its generals, not him. In the night of 12 April **he swallowed the poison that he had carried since Russia; it was too old, and he survived**.",
+   "devices": [
+    {
+     "name": "Synecdoche",
+     "line": "let me at least embrace your flag!",
+     "what": "Letting a part stand for the whole.",
+     "effect": "He cannot embrace a thousand men, so he embraces the one thing that belongs to them all. Hardened soldiers wept: each of them had just been held in his arms."
+    },
+    {
+     "name": "Apostrophe",
+     "line": "Farewell, my children!",
+     "what": "Calling directly to the listeners, by a name chosen for them.",
+     "effect": "“Soldiers” at the beginning, “my friends” in the middle, “my children” at the end. The general has become a father, and one does not abandon a father."
+    },
+    {
+     "name": "Justification",
+     "line": "I have sacrificed all our interests to those of the homeland",
+     "what": "Presenting a defeat as something that you chose.",
+     "effect": "He was forced to abdicate; in his version, he gives himself up. “Our cause was not lost”: the soldiers can go home without feeling beaten."
+    },
+    {
+     "name": "Antithesis",
+     "line": "if I have agreed to outlive myself, it is to serve your glory still",
+     "what": "Setting life and death side by side in one thought.",
+     "effect": "Only his closest companions know of the poison. For them, the sentence is a confession. For the others it is a promise: he will write their story."
+    }
+   ],
+   "after": "On the road to the coast crowds insulted him, and he had to put on a foreign uniform to get through. He came back from Elba, ruled for a hundred days, and lost for ever at Waterloo in June 1815. On the island of Saint Helena he did what he had promised, dictating his memories. The courtyard is ==still called the Court of Farewells==."
+  },
+  "bolivar-angostura": {
+   "before": "Born rich in Caracas, orphaned young, Bolívar swore in Rome in 1805 that he would free his country. Twice he took Caracas, twice he was driven out. In exile in Jamaica, then in Haiti, he was saved by the Haitian president, Alexandre Pétion, who gave him ships and rifles on one condition: **free the slaves**.\n\nIn 1819 he holds little more than the plains and the great river. The local warlords obey him when it suits them. He needs a law above them, and above himself.",
+   "devices": [
+    {
+     "name": "Maxim",
+     "line": "An ignorant people is a blind instrument of its own destruction",
+     "what": "A general truth packed into one short sentence.",
+     "effect": "No enemy is named, not even Spain. The danger he points to is at home, among the free citizens of tomorrow, and the deputies are reminded that a victory settles nothing."
+    },
+    {
+     "name": "Metaphor",
+     "line": "Morals and enlightenment are the poles of a Republic",
+     "what": "Describing one thing as if it were another.",
+     "effect": "The Earth turns on two poles; take away one and it goes astray. Morality without knowledge, or knowledge without morality, would not be enough."
+    },
+    {
+     "name": "Repetition",
+     "line": "morals and enlightenment are our first needs",
+     "what": "Taking up the same words again on purpose.",
+     "effect": "The pair returns, and the sentence moves from “a Republic” to “our”. What was a general principle becomes the first item on tomorrow's agenda, before the army and the money."
+    },
+    {
+     "name": "Chiasmus",
+     "line": "the people get used to obeying him, and he gets used to commanding them",
+     "what": "Crossing two matching ideas like the arms of an X.",
+     "effect": "The trap closes from both sides at once. Nobody has been wicked; habit has been enough. He is speaking of tyrants, and of himself."
+    }
+   ],
+   "after": "That summer Bolívar led his ragged army over the freezing passes of the Andes, surprised the Spaniards and freed Bogotá. He went on to liberate what are now Colombia, Venezuela, Ecuador, Peru and Bolivia. But his great republic fell apart, and he died of tuberculosis in 1830, on his way to exile, convinced that he had “ploughed the sea”. ==“Moral y luces” is still learned in Venezuelan schools.=="
+  },
+  "garibaldi-rome": {
+   "before": "In November 1848 a riot drove the Pope out of Rome, disguised as a simple priest. Romans elected an assembly by universal male suffrage and proclaimed a republic, the first since antiquity. Volunteers came from all over Italy, among them Garibaldi, a sailor who had learned guerrilla warfare in South America.\n\nOn 30 April he sent the French running from the walls. They came back with siege guns and thirty thousand men. **Some leaders want to die in the streets; he wants to take the war elsewhere.**",
+   "devices": [
+    {
+     "name": "Antithesis",
+     "line": "I offer neither pay, nor quarters, nor provisions; I offer hunger, thirst",
+     "what": "Setting what is refused against what is given.",
+     "effect": "The verb “offer” does not change, and that is where the shock lies. One offers a gift; he offers hunger. Those who laugh at the joke have already joined."
+    },
+    {
+     "name": "Enumeration",
+     "line": "hunger, thirst, forced marches, battles and death",
+     "what": "Listing things one by one, without comment.",
+     "effect": "It reads like a soldier's days in order: the empty belly, the road, the fight, the end. He has hidden nothing, so nobody will be able to say that he was deceived."
+    },
+    {
+     "name": "Challenge",
+     "line": "Whoever loves the homeland, follow me",
+     "what": "Turning a request into a test of character.",
+     "effect": "He gives no order and calls no one by name. But whoever stays in the square now knows what that says about him, and so does his neighbour."
+    }
+   ],
+   "after": "Garibaldi reached the coast almost alone and fled to New York, where he worked in a candle factory. In 1860 he landed in Sicily with about a thousand volunteers in red shirts and conquered the south of Italy, which he then handed to the king. Rome became the capital in 1871. ==Italian towns nearly all have their Garibaldi square==, and politicians still copy the speech: a leader who promises only effort."
+  },
+  "seattle-1854": {
+   "before": "In 1851 about twenty American settlers landed on a wet beach of Puget Sound, in the far northwest of what is now the United States. Seattle, a war leader who had become a Catholic, welcomed them, traded with them and fished beside them. Smallpox and other diseases brought by newcomers had already emptied whole villages.\n\nIn 1853 the region became a separate territory. Its governor, Isaac Stevens, was also in charge of finding a route for a railway. **He wanted the land cleared quickly**, treaty by treaty.",
+   "devices": [
+    {
+     "name": "Prosopopoeia",
+     "line": "Dead, did I say? There is no death, only a change of worlds",
+     "what": "Making an absent or dead person speak.",
+     "effect": "Here a white doctor lends his words to a dead chief, who himself speaks for the dead. The sentence is beautiful, and that is why so few people asked who was holding the pen."
+    },
+    {
+     "name": "Simile",
+     "line": "as the morning mist flees before the morning sun",
+     "what": "Comparing two things with a linking word such as “as” or “like”.",
+     "effect": "A conquest becomes a sunrise: gentle, natural, with nobody to blame. The image suited the settlers of 1887 very well. It is a clue about who wrote it."
+    },
+    {
+     "name": "Antithesis",
+     "line": "Day and night cannot dwell together",
+     "what": "Setting two opposites face to face.",
+     "effect": "Two peoples are turned into two halves of the sky that never meet. In reality they were living side by side, and many families were mixed."
+    },
+    {
+     "name": "Self-correction",
+     "line": "powerless. Dead, did I say? There is no death",
+     "what": "Pretending to take back a word in order to replace it with a stronger one.",
+     "effect": "The speaker seems to be thinking aloud. For a second the reader hears a living voice, even though the page was written thirty-three years later."
+    }
+   ],
+   "after": "War broke out in 1855, and Seattle kept his people out of it. In 1865 the town that bears his name passed a law against Native people living there. The false sentence, carried by posters and by the ecology movement of the 1970s, went round the world. The Duwamish have spent decades ==asking the American government to recognise them as a tribe==."
+  },
+  "anthony-vote": {
+   "before": "Anthony is a Quaker's daughter, a former teacher, and has learned to travel in all weathers with a suitcase of petitions. In 1869 her movement split: the new amendment protected the vote of Black men, and said nothing of women. She felt betrayed, and sometimes said so in ugly words.\n\nThe lawyers of her camp have found another way. **What if the Constitution, as it stands, already gives women the vote?** Someone only has to try. When the marshal comes to arrest her, she holds out her wrists for handcuffs.",
+   "devices": [
+    {
+     "name": "Ironic understatement",
+     "line": "the alleged crime of having voted",
+     "what": "Saying less in order to let more be heard.",
+     "effect": "The word “crime” is followed by the most ordinary act of a citizen. The gap between the two does the work: the jurors-to-be are smiling before the proof has begun."
+    },
+    {
+     "name": "Eliminating wrong answers",
+     "line": "not we, the white male citizens; nor yet we, the male citizens; but we, the whole people",
+     "what": "Ruling out the false readings one by one until the right one is left.",
+     "effect": "She reads the sentence that every American knows and adds the words that are not in it. Heard aloud, they are absurd. The founders wrote “people”, so people it must be."
+    },
+    {
+     "name": "Syllogism",
+     "line": "Being persons, then, women are citizens",
+     "what": "Deducing a conclusion from two statements already accepted.",
+     "effect": "“Then” is the smallest word and the most dangerous. Whoever has nodded twice is now obliged to nod a third time."
+    },
+    {
+     "name": "Antithesis",
+     "line": "not to give the blessings of liberty, but to secure them",
+     "what": "Setting two verbs against each other.",
+     "effect": "What is given can be refused, or taken back. What is secured was already yours. She is not asking for a present; she is asking for her own property."
+    }
+   ],
+   "after": "The judge avoided sending her to prison for not paying: she would have been able to appeal to a higher court. The election officers who had let the women vote were briefly jailed, and the women of Rochester brought them meals. In 1979 she became the first real woman on an American coin in circulation. On election days ==people still stick their “I Voted” badges on her grave==."
+  },
+  "michel-trial": {
+   "before": "Paris had held out through a winter of siege, eating rats and the elephants of its zoo, before France surrendered to Prussia in January 1871. In March the government tried to take back the cannon on the hill of Montmartre. Women, Louise Michel among them, stood between the soldiers and the guns; the soldiers refused to fire.\n\nSeventy-two days of Commune followed, the last of them a week of massacre. **Tens of thousands were arrested**, and the military courts would sit for years.",
+   "devices": [
+    {
+     "name": "Provocation",
+     "line": "If you are not cowards, kill me!",
+     "what": "Daring your opponent to do what he is threatening to do.",
+     "effect": "The officers wear their courage on their uniforms. She makes the death sentence a test of it, and takes away both the pleasure of mercy and the pride of severity."
+    },
+    {
+     "name": "Parallelism",
+     "line": "I do not want to defend myself, I do not want to be defended",
+     "what": "Repeating a sentence shape while changing one element.",
+     "effect": "Active, then passive: no defence by her, none by anyone else. The two doors through which a trial usually lets in a little pity are shut one after the other."
+    },
+    {
+     "name": "Metonymy",
+     "line": "has a right only to a little lead",
+     "what": "Naming the material or the tool instead of the thing itself.",
+     "effect": "“A little lead” for the bullets of a firing squad: she speaks of her own death as if it were a small ration that is being shared out. She wants hers."
+    },
+    {
+     "name": "Threat",
+     "line": "If you let me live, I will never stop crying for vengeance",
+     "what": "Announcing what will follow if the other does not give way.",
+     "effect": "An ordinary prisoner promises to behave. She warns the judges of the price of clemency. It is also a promise that she kept, on both sides of the ocean."
+    }
+   ],
+   "after": "In New Caledonia, in the South Pacific, she taught the Kanak people, collected their legends, and took their side in their revolt of 1878, unlike most of the deported. Back in France, she took to the platform again. In 1888 a man shot her in the head; she testified in his favour. Huge crowds followed her coffin in January 1905. ==Many French schools now bear her name.=="
+  },
+  "zola-jury": {
+   "before": "In 1894 a cleaning lady working for French intelligence brought back a torn note from the German embassy. Someone in the French army was selling secrets. The handwriting vaguely resembled that of Captain Alfred Dreyfus, a Jew in a staff that did not like Jews.\n\nIn 1896 Colonel Picquart found the real author, Major Esterhazy. The army sent Picquart far away. On 11 January 1898 **Esterhazy was unanimously acquitted**, and two days later Zola struck.",
+   "devices": [
+    {
+     "name": "Epistrophe",
+     "line": "I swear that Dreyfus is innocent. And by my forty years of work, by the authority that this labour may have given me, I swear that Dreyfus is innocent",
+     "what": "Ending several sentences with the same words.",
+     "effect": "Each sentence starts from somewhere else and arrives at the same place, like roads into a square. The judge has forbidden the question; the answer is heard three times."
+    },
+    {
+     "name": "Climax",
+     "line": "before this court which represents human justice, before you, gentlemen of the jury, who are the very voice of the nation, before all of France, before the whole world",
+     "what": "Arranging elements from the smallest to the largest.",
+     "effect": "The walls of the courtroom fall one after another. Twelve ordinary citizens suddenly have the whole world looking over their shoulders."
+    },
+    {
+     "name": "Anaphora",
+     "line": "I stake my life on it, I stake my honour on it",
+     "what": "Beginning each phrase with the same words.",
+     "effect": "Two stakes are put on the table, one after the other, the way a gambler pushes forward his chips. The crowd outside is quite ready to take the first."
+    },
+    {
+     "name": "Plain ending",
+     "line": "if Dreyfus is not innocent! He is innocent",
+     "what": "Following a grand movement with a very short sentence.",
+     "effect": "The voice has climbed through curses and oaths, and then puts everything down. Three words, no ornament. A fact does not need to shout."
+    }
+   ],
+   "after": "In August 1898 a key document was proved to be a forgery; its author, Colonel Henry, was found in his cell with his throat cut. Dreyfus was tried again in 1899, found guilty once more, then pardoned. Zola died in 1902 of fumes from a blocked chimney, and many suspected a crime. When his ashes entered the Panthéon in 1908, ==a journalist fired at Dreyfus and wounded him in the arm==."
+  },
+  "roosevelt-arena": {
+   "before": "Roosevelt was a sickly, asthmatic child who built himself a body by force: boxing, a ranch in the Wild West, a cavalry charge in Cuba in 1898. President at forty-two, the youngest ever, he fought the great monopolies and won the Nobel Peace Prize.\n\nHe has handed over to his friend Taft, and news of his successor's timidity reaches him on his travels. In America **some are already asking whether he will run again**. He says that he is speaking of the citizen in general; many hear him speak of himself.",
+   "devices": [
+    {
+     "name": "Extended metaphor",
+     "line": "the man who is actually in the arena, whose face is marred by dust and sweat and blood",
+     "what": "Carrying a single image through a whole passage.",
+     "effect": "You can smell the sand. The scholars had come to hear political theory, and find themselves watching a gladiator. The citizen is no longer an abstraction."
+    },
+    {
+     "name": "Antithesis",
+     "line": "It is not the critic who counts […] The credit belongs to the man who is actually in the arena",
+     "what": "Opposing two figures, one refused and one honoured.",
+     "effect": "The critic gets one line, the fighter gets all the rest. The space given to each already tells you who is worth more."
+    },
+    {
+     "name": "Anaphora",
+     "line": "who strives valiantly; who errs, who comes short again and again",
+     "what": "Beginning each member of the sentence with the same word.",
+     "effect": "“Who” comes back like the breathing of a man who gets up again. The sentence itself refuses to stop, just as its hero does."
+    },
+    {
+     "name": "Polysyndeton",
+     "line": "dust and sweat and blood",
+     "what": "Repeating the linking word where a comma would be enough.",
+     "effect": "Each “and” adds a layer to the face. With commas, it would be a list; this way, the reader has time to see the stains accumulate."
+    }
+   ],
+   "after": "A Paris newspaper is said to have had the lecture printed for the schoolteachers of France. In 1912 Roosevelt did climb back into the arena: he ran for a new party, was shot in the chest at Milwaukee, and spoke for over an hour before going to hospital. He lost. Nelson Mandela is said to have given these lines to the captain of the Springboks, South Africa's rugby team, in 1995. ==Athletes and company heads still pin them to their walls.=="
+  },
+  "pankhurst-freedom": {
+   "before": "For forty years British women asked politely: petitions, meetings, bills buried in committee. In 1903 Pankhurst founded a new union in Manchester with her daughters, and its motto was “Deeds, not words”. In prison, hunger strikers have been held down and fed through a tube pushed up the nose.\n\nIn June 1913 **Emily Davison was fatally struck by the king's horse** at the Epsom Derby. In October, on reaching New York, Pankhurst was held at Ellis Island as an undesirable, until President Wilson let her in.",
+   "devices": [
+    {
+     "name": "Metaphor",
+     "line": "a soldier who has temporarily left the field of battle",
+     "what": "Naming a person through the image of another.",
+     "effect": "The well-dressed lady on the platform turns into an officer on leave. Broken windows cease to be vandalism; they become acts of war, with their own rules."
+    },
+    {
+     "name": "Dilemma",
+     "line": "choose between giving us freedom or giving us death",
+     "what": "Leaving the opponent only two ways out, both costly.",
+     "effect": "The prisoner is the one holding the key. If she eats, the government wins; as long as she does not, it is the government that has to decide whether a woman dies."
+    },
+    {
+     "name": "Aside",
+     "line": "it seems strange it should have to be explained",
+     "what": "Slipping a personal remark into the middle of a sentence.",
+     "effect": "A dry little British pause. It makes the audience smile, and also puts them slightly in the wrong: Americans, born of a rebellion, ought to have understood by themselves."
+    },
+    {
+     "name": "Allusion",
+     "line": "freedom or giving us death",
+     "what": "Echoing a famous text that the audience knows.",
+     "effect": "American children learned Patrick Henry at school. She has no need to name him: by applauding their hero, her listeners have already begun to applaud her."
+    }
+   ],
+   "after": "She sailed home with about 20,000 dollars and was arrested on board ship at Plymouth. When war came, she put her troops at the service of the government, to the anger of her pacifist daughter Sylvia. She died in June 1928, aged sixty-nine. In 1930 a statue of her was unveiled beside Parliament, and ==the band was that of the Metropolitan Police, who had so often arrested her==."
+  },
+  "unamuno-salamanca": {
+   "before": "Unamuno has never belonged to any camp for long. The dictator Primo de Rivera exiled him to the Canary Islands in 1924; he came back in triumph, cheered the Republic in 1931, then turned against it. When the generals rose, he believed that they would restore order, and gave them money.\n\nThen his friends began to disappear. The mayor of Salamanca, a doctor, was shot at the end of July. In Granada, in August, it was the poet Federico García Lorca. **He went to see Franco to plead for prisoners, and obtained nothing.**",
+   "devices": [
+    {
+     "name": "Paronomasia",
+     "line": "Venceréis, pero no convenceréis",
+     "what": "Bringing together two words that sound alike.",
+     "effect": "The ear expects the same word and receives another. The victors hear their triumph grow by one syllable, and turn into a failure. It can be remembered after a single hearing."
+    },
+    {
+     "name": "Antithesis",
+     "line": "You will win […] But you will not convince",
+     "what": "Setting two ideas in opposition on either side of a “but”.",
+     "effect": "He begins by granting them everything: the war, the future. The hall can only agree. Then “but” arrives, and what they have won is no longer worth much."
+    },
+    {
+     "name": "Prophetic future",
+     "line": "You will win, because you have more than enough brute force",
+     "what": "Stating what is to come as a certainty.",
+     "effect": "No “if”, no “perhaps”. An old man, alone, speaks to officers of their victory as a historian would, and already passes judgment on it."
+    },
+    {
+     "name": "Backhanded praise",
+     "line": "more than enough brute force",
+     "what": "Paying a compliment that is really a reproach.",
+     "effect": "“More than enough”: a thing one has too much of. In the version that tradition has kept, the soldiers are recognised as strong, and at once shown to be only that."
+    }
+   ],
+   "after": "His funeral, on 1 January 1937, was taken over by the Falange, the fascist party, whose members carried the coffin. Spain lived under Franco until 1975. The scene, true in outline and partly rewritten, became the emblem of thought facing force, and Alejandro Amenábar made a film of it in 2019. The city council, which had struck him off its list in October 1936, ==gave him back his seat only in 2011==."
+  },
+  "gandhi-quit-india": {
+   "before": "When Britain went to war in 1939 it took India with it, without consulting any elected Indian. More than two million Indians would serve in its armies. In the spring of 1942 Singapore and Rangoon fell, refugees walked back across the mountains, and Britain's prestige went with them.\n\nChurchill had no intention of letting go of the empire. Gandhi too was contested: **Nehru hesitated to weaken the fight against fascism**, and Jinnah's Muslim League, which wanted a separate state, stayed away.",
+   "devices": [
+    {
+     "name": "Watchword",
+     "line": "The mantra is: “Do or Die”",
+     "what": "Condensing a whole plan into a formula that can be repeated.",
+     "effect": "“Mantra” is a religious word, for a phrase recited until it becomes part of you. A political order takes on the weight of a prayer, and no police force can confiscate it."
+    },
+    {
+     "name": "Alternative",
+     "line": "We shall either free India or die in the attempt",
+     "what": "Reducing the future to two outcomes.",
+     "effect": "Prison, compromise and patience have vanished from the sentence. But both outcomes concern himself and his people; neither threatens the life of an Englishman."
+    },
+    {
+     "name": "Hyperbole",
+     "line": "let every breath of yours give expression to it",
+     "what": "Going beyond the possible in order to give the measure of a demand.",
+     "effect": "Nobody thinks of an idea with every breath. The image asks for more than a vote: a way of living. It is also a slogan that costs nothing, and that everyone has at hand."
+    },
+    {
+     "name": "Metaphor",
+     "line": "You may imprint it on your hearts",
+     "what": "Speaking of an idea as if it were a mark pressed into matter.",
+     "effect": "The leaders will be locked up and the newspapers gagged, and he expects it. The only press that cannot be seized is the one that he describes here."
+    }
+   ],
+   "after": "Crowds cut telegraph wires and pulled up rails; the police and the army fired, and more than a thousand people died. Gandhi's secretary, then his wife Kasturba, died beside him in detention. The revolt was crushed, but London understood that it could not hold the country much longer. Independence came with partition, and up to a million dead. On 30 January 1948 ==Gandhi was shot by a Hindu extremist==."
+  },
+  "churchill-blood-toil": {
+   "before": "For ten years Churchill had been out of office, warning of German rearmament to half-empty benches; the war brought him back in 1939. In early May 1940 the Commons debated the failed campaign in Norway, and Chamberlain's majority collapsed. The Foreign Secretary, Lord Halifax, was the favourite to succeed him; he declined, since a lord could hardly lead the Commons.\n\nChurchill has told his ministers the same thing in private, a few hours earlier. **On that very day German troops are crossing the Meuse at Sedan.**",
+   "devices": [
+    {
+     "name": "Enumeration",
+     "line": "blood, toil, tears and sweat",
+     "what": "Listing items one by one, without comment.",
+     "effect": "Three words come from the body, and one from work. No glory, no flag. After years of reassuring speeches, bad news said plainly sounds almost like respect."
+    },
+    {
+     "name": "Question and answer",
+     "line": "You ask, what is our policy? I will say: It is to wage war",
+     "what": "Asking the question that the audience has in mind and answering it at once.",
+     "effect": "The members had come to question him. He does it for them, and controls both sides of the conversation. The answer leaves no room for those who hoped to negotiate."
+    },
+    {
+     "name": "Repetition",
+     "line": "Victory at all costs, victory in spite of all terror, victory, however long and hard the road may be",
+     "what": "Hammering the same word home, again and again.",
+     "effect": "Each return of the word costs more than the last: the price, then the terror, then the time. By the end it is no longer a boast but a load to be carried."
+    },
+    {
+     "name": "Negative turn",
+     "line": "I have nothing to offer but",
+     "what": "Beginning with a refusal, so that the exception stands out.",
+     "effect": "“Nothing” empties the room. For half a second the House wonders whether he is resigning. The four nouns fall into that silence."
+    }
+   ],
+   "after": "Two weeks later Halifax wanted to explore peace terms, and Churchill persuaded the cabinet to refuse. Dunkirk, the fall of France and the Blitz followed. Chamberlain, already ill, supported him loyally and died in November. Voters removed Churchill in July 1945, two months after victory in Europe. He won the Nobel Prize in Literature in 1953, partly for his speeches. ==The five-pound note carries these words with his portrait.=="
+  },
+  "lincoln-second-inaugural": {
+   "before": "Rain has turned Washington's streets to deep mud. Indoors, the new vice-president, Andrew Johnson, ill and full of whiskey, has just made a rambling speech that shamed everyone. When Lincoln steps forward outside, the sun comes out, and many take it as a sign.\n\nThe man himself is worn out: he has lost a great deal of weight, and a son of eleven, Willie, died in the White House in 1862. Many people in the crowd are Black, some of them soldiers. **Many Northerners want traitors hanged.**",
+   "devices": [
+    {
+     "name": "Antithesis",
+     "line": "With malice toward none, with charity for all",
+     "what": "Setting two opposite ideas in two matching phrases.",
+     "effect": "The victors were expecting names of the guilty. “None” takes away the enemy, “all” takes him in. The whole policy of peace is in eight words."
+    },
+    {
+     "name": "Parallelism",
+     "line": "Both read the same Bible and pray to the same God",
+     "what": "Giving two sides the same grammatical form.",
+     "effect": "“Both”, “the same”, “the same”: after four years of “us” and “them”, he puts the two camps into one sentence. It is a small act of reunion, done with grammar."
+    },
+    {
+     "name": "Anaphora",
+     "line": "With malice toward none, with charity for all, with firmness in the right",
+     "what": "Beginning each phrase with the same word.",
+     "effect": "Three times “with”, like three breaths before lifting a weight. The verb comes only afterwards, and when it does, it is modest: let us strive."
+    },
+    {
+     "name": "Metaphor",
+     "line": "to bind up the nation's wounds",
+     "what": "Treating a country as a body that can be hurt.",
+     "effect": "Washington is one vast hospital, and the poet Walt Whitman has been visiting its wounded for two years. The image is before everyone's eyes. A nurse does not ask which side the blood comes from."
+    }
+   ],
+   "after": "That evening Frederick Douglass, first stopped at the door of the White House, told Lincoln that the speech was “a sacred effort”. Lee surrendered on 9 April. Lincoln was dead within a week, and Johnson, his successor, let the former masters of the South regain power. Black Americans had to wait a century for the rights promised to them. ==“Malice toward none” is still quoted whenever a country comes out of a civil war.=="
+  },
+  "fdr-infamy": {
+   "before": "Japan has been at war in China since 1937. In the summer of 1941 Washington cut off its oil, and Tokyo gave itself a few months to break out. Talks were still going on; on the Sunday, the Japanese envoys handed over their reply about an hour after the first bombs.\n\nIn America, a powerful movement, with the aviator Charles Lindbergh as its star, had demanded that the country stay out. **By Sunday evening it had fallen silent.** Roosevelt, paralysed by polio, walks to the desk on his son's arm, in steel leg braces.",
+   "devices": [
+    {
+     "name": "Emphatic apposition",
+     "line": "Yesterday, December 7th, 1941 — a date which will live in infamy —",
+     "what": "Slipping a definition in beside a word, between two pauses.",
+     "effect": "The sentence stops before it has even said what happened. History has already judged; the listener learns the verdict before the crime."
+    },
+    {
+     "name": "Anaphora",
+     "line": "Last night Japanese forces attacked Hong Kong. Last night Japanese forces attacked Guam. Last night Japanese forces attacked the Philippine Islands",
+     "what": "Beginning each sentence with the same words.",
+     "effect": "On the radio there is no map, so the repetition draws one. The names come from all over the ocean, and the listener feels surrounded."
+    },
+    {
+     "name": "Doubling",
+     "line": "suddenly and deliberately attacked",
+     "what": "Joining two words so that each completes the other.",
+     "effect": "“Suddenly” describes the victims' shock, “deliberately” the aggressor's intent. The second word is a lawyer's: it turns an attack into a premeditated crime."
+    },
+    {
+     "name": "Passive voice",
+     "line": "the United States of America was suddenly and deliberately attacked",
+     "what": "Making the one who suffers the action the subject of the sentence.",
+     "effect": "The country is presented as motionless, at peace, when the blow falls. It has done nothing. Those who wanted peace yesterday can want war today without contradicting themselves."
+    }
+   ],
+   "after": "Some sixty million Americans are thought to have heard the speech. On 11 December Hitler declared war on the United States, and the war became truly worldwide. In February 1942 Roosevelt signed the order that sent some 120,000 people of Japanese origin to camps, most of them American citizens; Congress apologised in 1988. ==After 11 September 2001, newspapers took up the word “infamy” again.=="
+  },
+  "kennedy-berliner": {
+   "before": "In 1948 Stalin blockaded West Berlin, and for almost a year American and British aircraft fed the city. By 1961 some three million people had fled the East, and the Berlin escape route was closed in one night, on 13 August, with barbed wire, then concrete.\n\nKennedy was relieved, in private: a wall was better than a war. The Berliners sensed it. In October 1962 the Cuban crisis brought the world to the edge of nuclear war. **He now wants to talk with Moscow, and his advisers have written him a careful speech.**",
+   "devices": [
+    {
+     "name": "Parallelism",
+     "line": "the proudest boast was ‘civis Romanus sum’. Today, in the world of freedom, the proudest boast is ‘Ich bin ein Berliner’",
+     "what": "Building two sentences on the same pattern.",
+     "effect": "The same frame, with two thousand years between the pictures. The besieged, half-rebuilt city takes the place of Rome, and its people grow by a head."
+    },
+    {
+     "name": "Epistrophe",
+     "line": "communism is the wave of the future. Let them come to Berlin",
+     "what": "Ending each argument with the same sentence.",
+     "effect": "He does not refute, he invites. The Wall itself answers: you do not lock in people who are happy. After the second time, the crowd is waiting for the line."
+    },
+    {
+     "name": "Quotation in a foreign language",
+     "line": "Ich bin ein Berliner",
+     "what": "Leaving a phrase in the language of the listeners.",
+     "effect": "The accent is terrible, and that is moving: the most powerful man in the world has practised, for them. He then jokingly thanks the interpreter for translating his German."
+    },
+    {
+     "name": "Inclusive definition",
+     "line": "All free men, wherever they may live, are citizens of Berlin",
+     "what": "Stretching the meaning of a word until it takes everyone in.",
+     "effect": "A Berliner was somebody trapped behind a wall. By the end of the speech it is somebody who is free. The word has turned inside out, and the prisoner is on the other side."
+    }
+   ],
+   "after": "Kennedy, who had largely left his careful text behind, told an aide on the plane that they would never have another day like it. He was murdered in Dallas five months later, and that night Berliners put candles in their windows. The square took his name within days. The Wall killed at least 140 people before 1989. Ronald Reagan came in 1987 to ask Gorbachev to pull it down. ==Politicians still borrow the formula for any city under attack.=="
+  },
+  "jefferson-first-inaugural": {
+   "before": "Jefferson wrote that all men are created equal, and owns more than a hundred slaves. As vice-president he secretly fought his own president, John Adams, once his close friend. A law of 1798 allowed journalists to be jailed for criticising the government, and several of them were.\n\nThe tie came from a flaw: electors voted for two names without saying which was for president, and Aaron Burr, his running mate, had not stepped aside. **Two states had begun to think of calling out their militias.**",
+   "devices": [
+    {
+     "name": "Parallelism",
+     "line": "We are all Republicans, we are all Federalists",
+     "what": "Repeating the same sentence with one word changed.",
+     "effect": "Said by the defeated, it would be a plea. Said by the winner, it is a gift. In his own manuscript he put no capitals: we are all for the republic, and all for the federation."
+    },
+    {
+     "name": "Distinction",
+     "line": "Every difference of opinion is not a difference of principle",
+     "what": "Separating two ideas that people usually confuse.",
+     "effect": "For ten years each quarrel had been treated as treason. With one line he brings the argument back to its true size, and lets the other side lose without being the enemy."
+    },
+    {
+     "name": "Metaphor",
+     "line": "let them stand undisturbed as monuments of the safety with which error of opinion may be tolerated",
+     "what": "Describing people as though they were objects.",
+     "effect": "Opponents are not locked up, they are exhibited, like statues. The image protects them and makes gentle fun of them. Under the previous government some had gone to prison."
+    },
+    {
+     "name": "Personification",
+     "line": "where reason is left free to combat it",
+     "what": "Giving an idea the behaviour of a person.",
+     "effect": "Reason becomes the only soldier that a free country needs. It is faith as much as an argument: he is betting that people who may read everything will judge well."
+    }
+   ],
+   "after": "The Constitution was amended in 1804 so that such a tie could not happen again. That same year Burr killed Alexander Hamilton in a duel. In 1803 Jefferson bought Louisiana from Napoleon and doubled the size of the country. He and Adams began to write to each other again in 1812, and died on the same day, 4 July 1826, fifty years after independence. ==Presidents still echo his “we are all” after a divisive election.=="
+  },
+  "henryv-crispin": {
+   "before": "In 1599 England is at war again: in March the Earl of Essex leaves London with a large army to crush a rebellion in Ireland, and Shakespeare seems to salute him in this very play. The adventure will end in failure, and Essex on the scaffold in 1601.\n\nThe audience also knows this prince from two earlier plays, as a drinker and friend of thieves. A little before this scene, **a plain soldier tells the disguised king that he will have to answer for all those severed legs and arms**.",
+   "devices": [
+    {
+     "name": "Climax",
+     "line": "We few, we happy few, we band of brothers",
+     "what": "Rising by steps, each one stronger than the last.",
+     "effect": "Three times he names the same handful of men. First they are not many, then they are lucky, then they are a family. Nothing has changed on the field, except the way they see themselves."
+    },
+    {
+     "name": "Paradox",
+     "line": "The fewer men, the greater share of honour",
+     "what": "A statement that seems absurd and yet holds.",
+     "effect": "His lords were counting soldiers; Henry counts like an heir. If glory is a cake, reinforcements are just more mouths. The arithmetic is false, and irresistible."
+    },
+    {
+     "name": "Promise",
+     "line": "For he to-day that sheds his blood with me / Shall be my brother",
+     "what": "Binding the listener by offering a reward in advance.",
+     "effect": "He is a king by birth, and most of his men are archers paid by the day. Blood was what separated them; spilled together, it becomes what unites them."
+    },
+    {
+     "name": "Antithesis",
+     "line": "be he ne'er so vile, / This day shall gentle his condition",
+     "what": "Bringing two opposite ranks together in one sentence.",
+     "effect": "“Vile” means low-born here, and “to gentle” means to make noble. In one day of mud a peasant can climb what usually takes generations."
+    }
+   ],
+   "after": "At the end of the battle in the play, the king reads the list of the English dead: four names, “none else of name”, and twenty-five others. The brothers of the morning have lost their names again. Henry died in 1422, and almost all his conquests were lost by 1453. The phrase gave its title to ==a book and a television series about American paratroopers==, *Band of Brothers*, in 1992 and 2001."
+  },
+  "mandela-rivonia": {
+   "before": "On 21 March 1960, at Sharpeville, police fired on a crowd protesting against the passes that Black people had to carry, and killed sixty-nine. The ANC was banned, and Mandela, a boxer and lawyer, went underground, sometimes disguised as a chauffeur. In 1961 he helped to found an armed wing, Umkhonto we Sizwe, “Spear of the Nation”.\n\nIn July 1963 police found its plans at a farm north of Johannesburg, with papers in his handwriting. **The United Nations has asked for the accused to be freed**; Pretoria takes no notice.",
+   "devices": [
+    {
+     "name": "Parallelism",
+     "line": "I have fought against white domination, and I have fought against black domination",
+     "what": "Repeating a sentence with a single word changed.",
+     "effect": "The government says that he wants revenge. One word is changed, and the charge falls: his enemy is not a colour. The symmetry is as exact as a pair of scales."
+    },
+    {
+     "name": "Climax",
+     "line": "an ideal which I hope to live for and to achieve. But if needs be, it is an ideal for which I am prepared to die",
+     "what": "Moving by steps from the lightest to the heaviest.",
+     "effect": "Hope, live, achieve, die. He puts life first, so that nobody can take him for a fanatic. The last word comes alone, at the very end, facing the judge."
+    },
+    {
+     "name": "Repetition",
+     "line": "It is an ideal […] it is an ideal for which",
+     "what": "Taking up the same word at each stage of the argument.",
+     "effect": "“Ideal” comes back three times in a few lines. It is what stays when all else is taken away: the vote, freedom, and perhaps life."
+    },
+    {
+     "name": "Reserve",
+     "line": "if needs be",
+     "what": "Adding a condition that softens a strong statement.",
+     "effect": "Three small words, added on advice. Without them, he would seem to be asking for the rope. With them, he leaves the decision, and the shame of it, to the court."
+    }
+   ],
+   "after": "Witnesses recall a long silence when he sat down, then a sigh from the public benches. He broke stones for years on Robben Island, off Cape Town. It was forbidden to quote him or publish his photograph; he became the most famous prisoner in the world all the same. The trial had been recorded on fragile plastic belts, which were restored only in the 2010s. ==You can now hear the last sentence in his own voice.=="
+  },
+  "king-mountaintop": {
+   "before": "Since the great march of 1963, laws have opened restaurants, buses and polling stations. But King says that it is no use sitting at the counter if you cannot pay for the hamburger. He is preparing a march of the poor on Washington, and has come out against the war in Vietnam, which has cost him friends, donors and the ear of the president.\n\nThe FBI has bugged his hotel rooms; an anonymous letter urged him to kill himself. **He is thirty-nine, and an autopsy will find the heart of a man of sixty.**",
+   "devices": [
+    {
+     "name": "Allegory",
+     "line": "I've seen the Promised Land. I may not get there with you",
+     "what": "Telling one story by means of another, detail by detail.",
+     "effect": "The strikers know the Book of Exodus from church: slavery, the desert, the mountain. They understand at once who they are in the story, and who he is."
+    },
+    {
+     "name": "Antithesis",
+     "line": "I may not get there with you. But I want you to know tonight, that we, as a people, will get to the Promised Land",
+     "what": "Setting two outcomes against each other.",
+     "effect": "“I” will perhaps not arrive, “we” will. In two sentences he removes himself from the cause, so that no bullet can stop it."
+    },
+    {
+     "name": "Understatement",
+     "line": "Longevity has its place",
+     "what": "Saying less than one means, on purpose.",
+     "effect": "A slightly comic phrase, almost from an insurance contract, for the desire not to die. It lets a smile in just before the hardest part."
+    },
+    {
+     "name": "Inclusive “we”",
+     "line": "we, as a people, will get to the Promised Land",
+     "what": "Joining speaker and listeners in one pronoun.",
+     "effect": "Refuse collectors, whom white bosses call “boy”, are given the name that the Bible keeps for the chosen: a people. It is their placard, “I am a man”, in the plural."
+    }
+   ],
+   "after": "He finished and almost fell back into his seat, his eyes wet. His murder set off riots in more than a hundred cities. On 16 April Memphis recognised the union and raised the wages. James Earl Ray, a white escaped convict, pleaded guilty, then withdrew his confession. The Lorraine Motel is now a civil rights museum, and ==room 306 is kept as it was==."
+  }
+ },
+ "pictures": {
+  "lesson_hugo": {
+   "title": "Victor Hugo, head in hand",
+   "intro": "Étienne Carjat took this portrait, published in 1876 in a series on the famous people of Paris. Hugo is seventy-four. The speeches of our lessons date from 1849, when he was forty-seven, without a beard and without exile. We see the old man; we hear the younger one.",
+   "details": [
+    {
+     "title": "Light on the forehead",
+     "text": "Against the plain grey background, light goes to the forehead and the white hair and leaves the rest in the dark. Hugo's admirers and caricaturists alike made his high forehead the sign of his genius. The photographer does the same with plain studio light."
+    },
+    {
+     "title": "The hand at the temple",
+     "text": "The fingers press the temple, the head leans on them. It is the old pose of the thinker and the melancholic, repeated by painters for centuries. It was also useful: resting the head kept the sitter still during the exposure."
+    },
+    {
+     "title": "Tired eyes",
+     "text": "The eyes look down and past us, under heavy lids, with pouches below. By 1876 Hugo had lost his wife and three of his four grown children, and had spent nineteen years in exile. The image of the prophet also shows what the years had cost."
+    },
+    {
+     "title": "The white beard",
+     "text": "Every hair of the beard is sharp. In 1849 Hugo was clean-shaven: the beard came during his exile, and it changed his image. The politician in a frock coat became the patriarch whom France printed on postcards, plates and calendars."
+    },
+    {
+     "title": "The watch chain",
+     "text": "A thin bright line crosses the dark waistcoat: the chain of a pocket watch. It is the only shining object on him. No medal, no ribbon, though he was a member of the French Academy and a senator. He comes as a private citizen, dressed in black like any other."
+    },
+    {
+     "title": "What the elbow rests on",
+     "text": "In the shadow at the lower left the arm leans on something thick, with two bright points of metal: it looks like a large old book with clasps or corners. It is out of focus and easily missed, yet it is what holds up the whole pose."
+    }
+   ],
+   "closing": "The picture gives us the monument, calm and tired. It hides the fighter of 1849, who was interrupted by his own side when he said that misery could be destroyed."
+  },
+  "lesson_gettysburg": {
+   "title": "Lincoln in the crowd at Gettysburg",
+   "intro": "This photograph was taken on the day of the speech itself, 19 November 1863, from the back of the crowd. Yet for almost ninety years nobody noticed whom it showed. Only in 1952 did an archivist, Josephine Cobb, enlarge the plate and find Lincoln in it.",
+   "details": [
+    {
+     "title": "The bare head",
+     "text": "Here he is: a thin, bearded face, no hat, eyes lowered. He is among the least visible people in the picture. The most famous speaker in American history is a pale patch, a few millimetres wide on the plate, lost among taller men."
+    },
+    {
+     "title": "The tall man with the sash",
+     "text": "The bearded man in the top hat is usually identified as Ward Hill Lamon, a friend and bodyguard of Lincoln who was in charge of the ceremony. The pale band across his chest marks the officials. Our eye goes to him first, and this is how Lincoln escapes us."
+    },
+    {
+     "title": "The officials on the platform",
+     "text": "Heads stand out against the empty sky because these men are standing on a low platform. The white sashes belong to the marshals who kept order. Notice a boy on the right, one of the few faces turned clearly towards the camera."
+    },
+    {
+     "title": "Hats that turn to mist",
+     "text": "The nearer the crowd, the more it dissolves. The plate needed a long exposure, and everything that moved left a smear: hats, shoulders, hands. The sharp faces are those of people who happened to keep still."
+    },
+    {
+     "title": "The flag that hangs",
+     "text": "The long dark shape rising above the hats is a flag hanging limp from its pole. Beside it, bare branches: it is November. Nothing here looks like a triumph, and it was not one. The graves of the soldiers were still being filled."
+    },
+    {
+     "title": "A back in the way",
+     "text": "The largest figure is a man seen from behind, out of focus. The photographer had no privileged place: he worked behind the public, as one spectator among others. We stand where an ordinary listener stood, too far away to catch every word."
+    }
+   ],
+   "closing": "There is no known photograph of Lincoln speaking that day: he spoke for about two minutes. The picture shows what the speech says, a crowd of people in which the president is only one head among the others."
+  },
+  "lesson_truth": {
+   "title": "Sojourner Truth in the studio",
+   "intro": "This portrait was made in the Randall photographic studio about 1870, almost twenty years after the speech at Akron. Truth was then over seventy. Nothing here is accidental: she chose how she was shown, and she sold such pictures to pay for her campaigns.",
+   "details": [
+    {
+     "title": "A gaze that does not give way",
+     "text": "She looks directly into the lens, her head slightly tilted, her lips closed. No smile to please, no sadness to move us. The light falls from one side and models the cheekbones and the lines of the brow: this is the face of a person, not of a cause."
+    },
+    {
+     "title": "The white shawl",
+     "text": "The brightest thing in the picture is this shawl, so white that the weave almost disappears. With the plain cap, it recalls the dress of Quaker women. Truth refused both rich clothes and rags: she shows herself as a respectable free woman."
+    },
+    {
+     "title": "The hand that worked",
+     "text": "The hand rests on the dress, broad, veined, with strong knuckles. Truth had done farm work since childhood, first as a slave in New York State. In the reports of her speech, her argument is the same as this hand: I have ploughed and reaped, so who will call me weak?"
+    },
+    {
+     "title": "A fireplace that is probably painted",
+     "text": "Look at the shelves, the vases and the fringe of the mantelpiece: they are flat and a little blurred. This is most likely a painted backcloth, common in studios. It gives anyone who sits down there a comfortable parlour for the time of one exposure."
+    },
+    {
+     "title": "The carved head on the chair",
+     "text": "At the top of the armchair a small carved face looks out over her shoulder. This throne-like seat is studio furniture, used by every client. It gives weight to the sitter, and it leaves her in the position of someone who receives, not someone who serves."
+    }
+   ],
+   "closing": "Under earlier portraits she had printed: “I sell the shadow to support the substance.” Unable to write, robbed of her own words by those who rewrote her speech, she kept control of her image."
+  },
+  "lesson_cicero": {
+   "title": "A bust of Cicero",
+   "intro": "Cicero spoke against Catiline in 63 BC, at forty-three. This bust follows the ancient type of his portrait, but it is a later sculptor's Cicero: dark polished stone, ample drapery, coloured foot. It shows the great orator as later centuries wished to see him.",
+   "details": [
+    {
+     "title": "The furrowed brow",
+     "text": "The light catches the bumps of the forehead and the two folds between the eyebrows. Roman portraits of the Republic loved such marks: wrinkles meant experience and seriousness. The face is that of a man who is weighing what he is about to say."
+    },
+    {
+     "title": "Eyes without pupils",
+     "text": "The eyes are smooth, with no iris and no pupil. On many ancient marbles these were painted, and the paint has gone. Here the empty eye gives the face its distance: it looks towards something, but we shall never meet its gaze."
+    },
+    {
+     "title": "A head that turns away",
+     "text": "The body faces us, the head turns to the side, and the tendons of the neck tighten. The movement suits a man who addresses somebody. In the speech too everything depends on a turn: Cicero leaves the senators and speaks to Catiline alone."
+    },
+    {
+     "title": "The knob on the shoulder",
+     "text": "The cloth is gathered under a round fastening on the shoulder. A toga, the dress of a citizen in the Senate, was held by its own folds and needed no brooch. A pinned cloak was for soldiers and travellers. The sculptor wanted noble folds more than exact ones."
+    },
+    {
+     "title": "Two kinds of stone",
+     "text": "Compare the smooth, even black of the head with the body, crossed by pale veins and spots. The difference suggests two separate pieces. The sculptor kept the quiet stone for the face, where a vein would have looked like a scar, and the lively one for the cloth."
+    },
+    {
+     "title": "The red foot",
+     "text": "The bust stands on a foot of red marble with white veins. This taste for coloured stones belongs to the palaces and libraries of modern collectors, where Cicero had his place among the books, as a master of Latin prose."
+    }
+   ],
+   "closing": "The bust gives us an orator in stone, calm and silent. It hides what frightened Catiline: the voice, and the hand that points. For that, only the first sentence remains."
+  },
+  "lesson_danton": {
+   "title": "Danton engraved by Claessens",
+   "intro": "An engraved portrait, made to be sold in print shops and kept in albums. It is signed by L. A. Claessens, an engraver from the Low Countries. The Revolution made faces travel like this, on paper. Danton was thirty-two when he called for audacity in 1792.",
+   "details": [
+    {
+     "title": "The eyes raised",
+     "text": "Danton does not look at us. His head turns, his eyes go up and away, as if he were answering someone in the galleries. Artists of the time gave this look to orators and to inspired men. It says: here is somebody who sees further than the room."
+    },
+    {
+     "title": "A face he did not hide",
+     "text": "The face is broad, with thick lips and a heavy jaw. Danton was marked by childhood accidents and smallpox, and he joked that his ugliness frightened people. The engraver keeps the strength but smooths the scars almost entirely."
+    },
+    {
+     "title": "The open collar",
+     "text": "The shirt is unbuttoned and the neck is free, where a gentleman would have worn a tied cravat. The pleated frill falls to each side. An open neck suggests a man who speaks loudly and has no time for ceremony. Witnesses remembered above all his powerful voice."
+    },
+    {
+     "title": "The powdered hair",
+     "text": "The hair is powdered and rolled above the ear in the fashion of the old monarchy. The Revolution had changed the laws faster than the hairdressers. The leader of the street was also a lawyer, and he still dressed as one."
+    },
+    {
+     "title": "A picture made of dots",
+     "text": "Come close: there are hardly any lines in the face or coat, only thousands of small dots. This is stipple engraving, prized for soft skin and shadows. For the frame the engraver changes method and uses straight ruled lines, so the portrait seems rounder."
+    },
+    {
+     "title": "A name cut in stone",
+     "text": "The frame imitates a stone oval with a plaque, like a monument. Under the edge, in tiny script, the engraver has signed with the word “sculp.”, short for the Latin “he engraved it”. The paper pretends to be marble, while the man was often called a traitor."
+    }
+   ],
+   "closing": "A calm oval for a man who was a storm. The print keeps his gaze and his open collar; it cannot give the voice, nor say that he was guillotined in April 1794, nineteen months after the speech."
+  },
+  "lesson_elizabeth": {
+   "title": "Elizabeth I by Crispijn de Passe",
+   "intro": "Crispijn de Passe engraved this portrait in 1603, after a drawing by Isaac Oliver, just when Elizabeth had died at sixty-nine. The speech at Tilbury is fifteen years older. It is both a portrait and a tomb: the Latin texts speak of her in the past.",
+   "details": [
+    {
+     "title": "A small face in a vast collar",
+     "text": "The face takes up a tiny part of the sheet. Around it spread the lace ruff, the pearls, the crown and two great wings of gauze edged with ornament. The queen's real age can hardly be read: the costume does the reigning, and the woman almost vanishes into it."
+    },
+    {
+     "title": "A gown like armour",
+     "text": "Stones and pearls cover the dress in regular rows, like the plates of a suit of armour. No legend of a breastplate at Tilbury is needed. The body she called “weak and feeble” is here entirely hidden under the signs of power."
+    },
+    {
+     "title": "The sceptre held low",
+     "text": "The right hand holds the sceptre loosely, head up, like a walking stick. The other hand carries the orb, sign of rule under God. These are the objects of a coronation. Kings held the same ones, and that is the point."
+    },
+    {
+     "title": "Sword and book",
+     "text": "On the table lies an open Bible, marked “Verbum Dei”, the word of God. Across it leans a sword on whose blade we can read “Iustitia”, justice. The queen who said she would take up arms has the weapon within reach, but not in her hand."
+    },
+    {
+     "title": "“Always the same”",
+     "text": "Under the royal arms runs her motto, “Semper eadem”, always the same. The ending of the Latin word is feminine. Just below, the inscription gives her birth at Greenwich in 1533: the engraver sets the unchanging motto beside a date."
+    },
+    {
+     "title": "A date hidden in a word",
+     "text": "“Mortua anno MIserICorDIæ”: she died in the year of mercy. Look at the capitals inside the word: M, I, I, C, D, I. Read as Roman numerals and added together, they make 1603, the year of her death."
+    }
+   ],
+   "closing": "Read the Latin verses at the bottom: she has the face and dress of a virgin, they say, but a manly spirit above her sex. In 1603 the image still repeats her own argument from Tilbury."
+  },
+  "lesson_douglass": {
+   "title": "Frederick Douglass in his case",
+   "intro": "This is not a print but an object: a silvered metal plate in a case that fits in the hand. Samuel J. Miller made it in Akron, Ohio, between 1847 and 1852, so close to the speech of 1852 that this is the face the audience in Rochester saw.",
+   "details": [
+    {
+     "title": "The frown",
+     "text": "The brow is drawn together, the mouth firmly closed, the eyes fixed. Douglass disliked the grinning, docile faces that white artists gave to Black people. He decided that a camera would never catch him smiling for them. This severity is chosen."
+    },
+    {
+     "title": "Dressed as an equal",
+     "text": "White shirt, high collar, knotted tie, and a waistcoat with a pattern of leaves. He had escaped from slavery in 1838, less than fifteen years before. The clothes of a gentleman are part of his argument: look at me and say that I am not a citizen."
+    },
+    {
+     "title": "Hair drawn with light",
+     "text": "Each curl catches its own point of light. A daguerreotype has no paper and no negative: the image lies directly on polished silver, which explains its sharpness. It also means that this plate is unique. There is no second copy of it, only photographs of it."
+    },
+    {
+     "title": "A name pressed into velvet",
+     "text": "The lining bears, on two small ribbons, “S. J. Miller” and “Akron, O.”: the photographer advertises himself inside the case. Akron is also the town where Sojourner Truth spoke in 1851. The campaigns against slavery and for women shared the same roads."
+    },
+    {
+     "title": "A frame for a jewel",
+     "text": "Gilt mat, embossed border, red edge, leather case: people kept a loved face like this, closed, in a pocket or on a table. To place a man who had been listed as property among the treasured portraits of a family was already a statement."
+    },
+    {
+     "title": "The traces of time",
+     "text": "On the left of the oval there are a dark stain and some small spots. The silver surface tarnishes when air reaches it, and one touch can erase the image. That is why the plate lives behind glass. A face this strong rests on something very fragile."
+    }
+   ],
+   "closing": "Douglass became one of the most photographed Americans of his century, and he wrote about pictures. He knew that a portrait could answer an insult without a word. It hides only his voice."
+  },
+  "lesson_jaures": {
+   "title": "Jean Jaurès by Henri Manuel",
+   "intro": "Henri Manuel ran a well-known portrait studio in Paris in the early 1900s and photographed politicians and artists. The speech to the pupils of Albi dates from 1903, when Jaurès was forty-three. The portrait belongs to the last decade or so of his life.",
+   "details": [
+    {
+     "title": "A look towards the side",
+     "text": "Jaurès does not face us. His eyes, clear under thick eyebrows, are turned towards the light. This gaze into the distance was a convention for statesmen, but here it stays calm: no frown, no raised chin. We seem to interrupt someone who is following an idea."
+    },
+    {
+     "title": "The beard, hair by hair",
+     "text": "The light picks out every hair of the beard, brown and grey mixed. Caricaturists needed nothing more to draw him: a square beard and a broad body. It also recalled the schoolmaster, and Jaurès had indeed taught philosophy at the school in Albi."
+    },
+    {
+     "title": "From dark to light",
+     "text": "Behind him the background changes: black on the left, almost white on the right. The lit side of the setting meets the shaded side of the face, and the dark back of the head meets the dark. This old studio method makes a head stand out like a sculpture."
+    },
+    {
+     "title": "A coat with no details",
+     "text": "The lower half of the picture is nearly black: no buttons, no hands, no decoration. The photographer has removed the orator's great tool, the gesture. Witnesses describe him with his arms in motion, his fist beating time. Here only the head is left to speak."
+    },
+    {
+     "title": "“Député”",
+     "text": "At the top we read “Jean Jaurès, Député”, member of parliament. A printed name like this belongs to a picture made for sale: voters bought portraits of politicians as we now follow them on a screen. His title is given, his party is not."
+    },
+    {
+     "title": "A number, crossed out and corrected",
+     "text": "In the corner someone has written a number, struck it out and started again. It is the mark of an archive: this copy was filed by a news agency in New York. A French socialist had become a face that American papers might need at any moment."
+    }
+   ],
+   "closing": "The portrait gives the thinker rather than the speaker. That is close to the words of Albi: seek the truth and say it. It cannot show the end: he was murdered in a Paris café on 31 July 1914."
+  },
+  "lesson_joseph": {
+   "title": "Chief Joseph by Edward Curtis",
+   "intro": "Edward Curtis photographed Chief Joseph in 1903, twenty-six years after the surrender. Joseph was about sixty-three and died the next year, still far from his valley. Curtis used the image in his huge book on the native peoples of North America.",
+   "details": [
+    {
+     "title": "The face, very close",
+     "text": "Curtis brings the camera near and lights the face from one side. Every line shows: the folds of the brow, the pouches under the eyes, the mouth turned down. He keeps the background empty, so that nothing tells us where we are. Only this face counts."
+    },
+    {
+     "title": "Eyes that meet ours",
+     "text": "The two eyes are not lit in the same way: one is brighter, the other sinks into shadow. He looks straight at us, without anger and without appeal. People often read here “my heart is sick and sad”; but we bring that sentence with us, the photograph does not say it."
+    },
+    {
+     "title": "The hair swept up",
+     "text": "The hair above the forehead is combed high and back. Among the Nez Perce this style was linked to those who kept their old religion and refused to become Christian farmers on the reservation. In 1903, wearing it was still a way of saying no."
+    },
+    {
+     "title": "The shell discs",
+     "text": "Two large discs of white shell hang from rings at his ears. Shells from the Pacific travelled far inland by trade, from people to people. These ornaments speak of a rich and connected world, not of the bare misery that the public expected to see."
+    },
+    {
+     "title": "Rows of beads",
+     "text": "The strings of beads fall in more than a dozen curves and catch as much light as the face. With the strips of fur on either side, they frame him almost like a robe of state. He came to the camera dressed for a solemn occasion."
+    },
+    {
+     "title": "What the caption leaves out",
+     "text": "The margin says “Chief Joseph – Nez Percé” and nothing more: no place, no date of birth, no word of the exile. In small letters elsewhere stand the plate number, the copyright and the printer. The image was a product, and its owner was the photographer."
+    }
+   ],
+   "closing": "Curtis wanted to record what he called a vanishing race, and his soft brown tones make history look like fate. But nothing had vanished by itself: Joseph was still asking Washington for his land."
+  },
+  "lesson_caesar": {
+   "title": "The death of Caesar by Camuccini",
+   "intro": "In Rome, in the 1790s, the young Camuccini prepared a huge painting of Caesar's murder. This is a working sheet in pen and wash. Shakespeare's play is two centuries older, the event itself eighteen centuries. We see an artist looking for his scene.",
+   "details": [
+    {
+     "title": "Caesar in the centre",
+     "text": "He is crowned with leaves, half risen from his seat, his arms stretched to both sides. One pushes a man away, the other goes up towards the dagger. The body forms a cross in the middle of the sheet: every line of the drawing leads to it."
+    },
+    {
+     "title": "The dagger in the air",
+     "text": "The blade is raised above the attacker's own head, against empty paper, so that nobody can miss it. Camuccini chooses the second before the blow. There is no wound and no blood: the painter leaves the horror to our imagination, as the ancient tragedies did."
+    },
+    {
+     "title": "The wave from the left",
+     "text": "The conspirators arrive as one mass, leaning forward, one blade raised behind them. Their togas are drawn in long parallel curves that carry the eye to the right. The arms repeat like a rhythm, and the group moves as if it had one body."
+    },
+    {
+     "title": "The man who draws back",
+     "text": "On the right an older bearded man recoils in his seat, his hands open. He does not help and does not strike. Ancient writers say that most of the senators were not in the plot and sat frozen with fear. Here the spectator of the picture has his double."
+    },
+    {
+     "title": "The statue that watches",
+     "text": "A nude hero stands on a high pedestal above the attackers. The ancient authors report that Caesar fell at the foot of a statue of Pompey, the rival he had defeated. The drawing probably prepares this bitter detail: the dead enemy looks down on his victory."
+    },
+    {
+     "title": "Statues in three strokes",
+     "text": "Look at the niches: a few quick lines are enough for each statue, and the arches are not even regular. Elsewhere the wash already places the shadows. The hand is still thinking. In the finished painting everything will be smooth, and this haste will be gone."
+    }
+   ],
+   "closing": "One man is missing: Mark Antony, whom the conspirators had kept talking outside the door. In Shakespeare it is he who will show the crowd what this drawing shows us, the wounds and the men who made them."
+  },
+  "lesson_s_pericles": {
+   "title": "Pericles speaks, by Philipp von Foltz",
+   "intro": "The speech was given in 431 BC. Philipp von Foltz, a painter in Munich, imagined it in 1852, and what we see is a photograph of his picture, sold some twenty-five years later. Three periods are laid one over the other: ours is a fourth.",
+   "details": [
+    {
+     "title": "The helmet and the arm",
+     "text": "Pericles stands higher than everyone, one arm thrown out over the crowd, the other hand on his chest. The helmet comes from ancient busts, which always show him with it. Plutarch claims that artists were hiding the odd length of his head."
+    },
+    {
+     "title": "The city as an argument",
+     "text": "Behind the crowd rises the Acropolis, with its great gateway, the Parthenon and the bronze Athena with her spear. In his speech Pericles praises the city before the dead. The painter turns this into space: the hand points straight at the monuments."
+    },
+    {
+     "title": "Those who do not agree",
+     "text": "On the left a man in a dark cloak stretches out his arm and points; others frown, and one soldier raises his hand. Not everybody admires him. The war was his policy, and many held him responsible for it. Foltz paints a debate, not a ceremony."
+    },
+    {
+     "title": "The listeners on the right",
+     "text": "Here nobody shouts. One man rests his chin on his hand, another crosses his arms, a young man crowned with leaves sits half naked on the steps. With these poses the painter shows all the ways of listening: weighing, doubting, dreaming."
+    },
+    {
+     "title": "The giant face",
+     "text": "At the lower left lies a colossal marble head, beside a man who holds a chisel. The sculptors of the Parthenon are at work among the public. Its blank eyes look out of the picture, over the heads of the living, and it is larger than any of them."
+    },
+    {
+     "title": "Jewels on the ground",
+     "text": "A kneeling man reaches into a wide basin and lifts out a string of beads; around him lie cloth, vessels and precious objects. The painter does not explain them. But they catch the light in the foreground, and they remind us that this city was rich, and that its allies paid."
+    }
+   ],
+   "closing": "Look for the dead: there is no coffin and nobody weeps. The burial took place in the public cemetery outside the walls. Foltz has kept the glory of Athens and left out the reason for the speech."
+  },
+  "lesson_s_socrates": {
+   "title": "The death of Socrates by David",
+   "intro": "David painted this in Paris in 1787, two years before the Revolution and more than two thousand years after the event. It shows the last hour of Socrates, about a month after the trial where he gave the speech of our lesson. The source is Plato's Phaedo.",
+   "details": [
+    {
+     "title": "The raised finger",
+     "text": "Socrates goes on teaching. Plato says that he spent his last day arguing that the soul does not die, and the finger points upwards. David gives this man of seventy the chest of an athlete: the body itself says that he is not defeated."
+    },
+    {
+     "title": "The gap above the cup",
+     "text": "His other hand is open above the cup of poison and does not yet touch it. He is not even looking at it. The whole painting turns on these few centimetres of dark wall. He will take death as one takes something on a table while talking."
+    },
+    {
+     "title": "The man who cannot look",
+     "text": "The young man in red has brought the poison. He holds out the cup, turns his back and hides his eyes with his hand. It is the jailer's servant who weeps, and the condemned man who is calm. David gives him the strongest colour in the picture."
+    },
+    {
+     "title": "Plato, old and absent",
+     "text": "At the foot of the bed an old man in grey sits with his head bowed, a scroll and an inkwell near him: Plato. He was in fact about twenty-eight, and he writes that he was ill that day. David paints the author who will remember, as if the scene came from his mind."
+    },
+    {
+     "title": "The hand on the knee",
+     "text": "Crito, the old friend, holds Socrates by the thigh and looks up at him. He had offered to arrange an escape, and Socrates had refused it. This grip is the last attempt to keep him. Behind, the others cover their faces or lean on the wall."
+    },
+    {
+     "title": "The family on the stairs",
+     "text": "Far back, through the arch, small figures are climbing the steps, and one turns to look. They are the family, sent away so that their tears should not disturb the talk. Almost everyone misses them: the philosopher's household is painted as a detail."
+    }
+   ],
+   "closing": "On the floor lies the open chain: he is already free, says the painting. It makes him a hero of marble. The Socrates of the trial was more awkward and funnier, a man who kept repeating what he did not know."
+  },
+  "lesson_s_hortensia": {
+   "title": "Hortensia by Robinet Testard",
+   "intro": "Hortensia spoke in Rome in 42 BC. Robinet Testard, painter at a French princely court, imagined her about 1490 to illustrate a translation of Boccaccio's book on famous women. He dresses the Romans in the clothes that he saw around him every day.",
+   "details": [
+    {
+     "title": "A face that looks up",
+     "text": "She lifts her chin towards the men above her, and her cheek is coloured by fine red strokes. The mouth is slightly open: she is speaking. The painter gives her the clearest profile of the scene, so that we know whose picture this is."
+    },
+    {
+     "title": "Hands that argue",
+     "text": "Two large open hands stand out against the bare wall, in the very centre. One shows its palm. In medieval images the hands do the talking: this gesture belongs to a person who presents a case. She holds no paper and no weapon."
+    },
+    {
+     "title": "Three men at the wall",
+     "text": "These are the triumvirs, the three masters of Rome. The sloping parapet puts them above the women, and their eyes look down. But they are squeezed into a corner, their fingers clutching the edge. The place of power looks less comfortable than the place below."
+    },
+    {
+     "title": "The hand over the mouth",
+     "text": "The third man covers his mouth with his hand. Surprise, embarrassment, a whispered remark? The painter does not tell us. Beside a woman who speaks, he has set a powerful man who does not, and history agrees: they had to give way in part."
+    },
+    {
+     "title": "The women behind her",
+     "text": "Two other women stand in the doorway, half hidden by the great blue hood. They stand for the fourteen hundred who were to be taxed. One, with grey shadows around her eyes, looks worried; the other watches with a calm face. Hortensia is not alone."
+    },
+    {
+     "title": "Writing that shows through",
+     "text": "Look at the grey wall: lines of letters appear, running backwards. This is no inscription. It is the text on the other side of the parchment, showing through after five centuries. The picture is a page of a book, and the story literally stands behind it."
+    }
+   ],
+   "closing": "The ermine and the gowns are wrong for Rome, but the arrangement is right: power above, a woman below, and only her hands and voice between them. The picture omits the Forum and its crowd."
+  },
+  "lesson_s_tariq": {
+   "title": "Tariq imagined by Theodor Hosemann",
+   "intro": "Theodor Hosemann was an illustrator in Berlin in the middle of the 1800s. He had never seen a picture of Tariq, because none exists: more than eleven centuries separate them. He gave readers what they expected of an Eastern conqueror, bright and noble.",
+   "details": [
+    {
+     "title": "A helmet from the theatre",
+     "text": "Two golden wings rise from a helmet wrapped in a turban. Nothing like it is known from the army of 711. Hosemann combines the ancient hero, the knight and the East of the stage. The costume tells us about Berlin in the 1800s, not about North Africa."
+    },
+    {
+     "title": "The curved sword",
+     "text": "The raised blade makes the longest line of the picture and leads our eye out of it. The curved sabre is the usual sign of the East in European images. In 711 the swords of Arab and Berber fighters were straight; the curved ones spread centuries later."
+    },
+    {
+     "title": "The shield like a sun",
+     "text": "The round shield is the brightest spot, almost at the centre. The artist used the technique well: black grainy crayon for the shadows, then flat colours printed over it, yellow, red and green. The metal seems to shine although the paper is mat."
+    },
+    {
+     "title": "A horse that bows",
+     "text": "The horse arches its neck and carries its head low under gold and red tassels. It walks slowly while the rider makes his great gesture. This parade step comes from the portraits of kings on horseback, which every European artist knew by heart."
+    },
+    {
+     "title": "The army in grey",
+     "text": "Behind the horse the soldiers melt into a blue and grey dust: spears, helmets, backs of horses. Hosemann draws them fast and almost without colour. The method raises the hero, but it also shows how the legend works: one name remains, the others become a mist."
+    },
+    {
+     "title": "Hills, and no sea",
+     "text": "Look at the horizon: pale hills from one side to the other. The famous sentence says “the sea is behind you”, and here there is no sea, no ship, no strait. The artist illustrates a conqueror. He has perhaps never read the speech."
+    }
+   ],
+   "closing": "The picture and the speech have something in common: both were composed long after Tariq, by people who needed a hero. Under the image a single printed word, “Tarik”, is all that joins the figure to the man."
+  },
+  "lesson_s_luther": {
+   "title": "Luther by Lucas Cranach",
+   "intro": "Lucas Cranach, painter to the court of Saxony, lived in the same town as Luther and knew him well. He engraved him in 1520, a few months before the Diet of Worms. For once we have the speaker's face from life, almost at the moment of the speech.",
+   "details": [
+    {
+     "title": "The eyes under the brow",
+     "text": "The eyes sit deep, under a strong fold of the brow, and look past us. Cranach does not flatter: the cheeks are hollow, the bones show. Here is a man of thirty-six who fasts and works too much. Germany was to know a much heavier Luther later."
+    },
+    {
+     "title": "The ring of hair",
+     "text": "The top of the skull is shaved and a crown of short curls runs around it. This is the tonsure, the sign of a monk. In 1520 Luther already attacks the Pope in print, but he still wears the hair and the habit of the order that he will leave."
+    },
+    {
+     "title": "The closed mouth",
+     "text": "The lips are firm and the corner is slightly tightened. Around them Cranach places small dots and short curved lines, so that the skin seems alive. This mouth will ask for one day to think, then refuse to take anything back."
+    },
+    {
+     "title": "The habit, almost empty",
+     "text": "The broad hood and the shoulders are hardly drawn: a contour, a few shadows, and the rest is bare paper. All the work has gone into the head. The big light mass of cloth serves as a base, like that of a bust, and makes the face darker and more intense."
+    },
+    {
+     "title": "A contest between two images",
+     "text": "The Latin says that Luther himself expresses the eternal image of his mind, while Lucas shows only his mortal features. It is a graceful bow from the artist: for the real portrait, read the books. Below are the date, 1520, and the winged serpent, his mark."
+    },
+    {
+     "title": "A ghost in the margin",
+     "text": "Left of the forehead there are stray lines: a slanting stroke, a few curls. They are not dirt. Cranach seems to have tried out a small head on the same copper plate and then rubbed it away, but not completely."
+    }
+   ],
+   "closing": "The portrait may have looked too stubborn: another version soon showed a gentler Luther with a book in his hand. This one is closer to Worms, a thin man alone with his conviction."
+  },
+  "lesson_s_vieira2": {
+   "title": "Saint Anthony and the fish by Veronese",
+   "intro": "Veronese painted this legend in Venice about 1580. Vieira preached on the same story in Brazil in 1654, and there is no sign that he knew the picture. They share the saint, the sea and the trick: speaking to the fish so that people hear.",
+   "details": [
+    {
+     "title": "The saint against the sky",
+     "text": "Anthony stands alone on his rock, cut out against the clouds. His body bends like a bow: the feet go one way, the arm the other. The grey of his habit is the poorest colour in the painting, and it is placed at the highest point."
+    },
+    {
+     "title": "The finger that points",
+     "text": "The hand leaves the body and stops above empty water. Everything in the painting obeys it, faces and arms alike. It is the gesture of an orator who changes his audience: you do not listen, so I shall speak to them."
+    },
+    {
+     "title": "The white lilies",
+     "text": "A sprig of white lilies rises in front of the friar's shoulder. The lily, sign of purity, is one of the usual marks of Saint Anthony of Padua. For a visitor in 1580 the flower was as good as a written name."
+    },
+    {
+     "title": "The crowd in colour",
+     "text": "Red cloak, yellow, pink silk, a bare back, white turbans: this is the Venetian painter at home. The Eastern clothes mark these people as strangers to the true faith in the eyes of his time. They were the ones who refused to listen, and now they stare."
+    },
+    {
+     "title": "The dark half",
+     "text": "Almost half of the canvas is sea, nearly black, with pale flecks scattered on the surface. The fish are very hard to find; the colours have probably darkened with age. The composition is bold: the true audience of the sermon is a great empty space."
+    },
+    {
+     "title": "The other friar",
+     "text": "Behind the crowd a second friar in the same grey habit looks on, easily missed against the dark hillside. He is probably the companion of the saint. He stands where a preacher seldom looks, behind the public. In the distance the towers of a town stand out against the light."
+    }
+   ],
+   "closing": "In the legend the fish are good and the people are ashamed. Vieira goes further: his fish devour one another, the big eating the small, and the settlers in the pews had to recognise themselves."
+  },
+  "lesson_s_henry": {
+   "title": "“Give me liberty” by Currier & Ives",
+   "intro": "Currier & Ives of New York sold cheap coloured prints to hang at home. This one appeared in 1876, for the hundredth birthday of the United States. The speech is from 1775. Nobody drew the scene then, just as nobody wrote down the words.",
+   "details": [
+    {
+     "title": "The arm and the fist",
+     "text": "One hand is flung towards the ceiling, the other is closed on the chest. The two halves of the sentence have become two gestures: liberty above, the life he offers against his heart. The long brown coat separates him from all the blue ones."
+    },
+    {
+     "title": "A forest of hands",
+     "text": "Everyone raises an arm: the image shows applause and an oath at once. Memory has tidied things up. The vote that followed was close, and witnesses spoke of a deep silence after the last words rather than of cheering."
+    },
+    {
+     "title": "The man who does not move",
+     "text": "On the left a seated man in a violet cloak keeps his hand on the table and his lips closed. In all this agitation he alone stays still. The artist needed him: a movement looks stronger beside someone who does not share it."
+    },
+    {
+     "title": "A paper on the table",
+     "text": "Under a delegate's hand lies a sheet whose first word seems to be “Resolved”. Henry was indeed defending a resolution: Virginia should prepare its defence. The print remembers that this cry was, to begin with, an argument for a vote."
+    },
+    {
+     "title": "The minutes that never existed",
+     "text": "Against the table lean thick papers marked “Proceedings of the Virginia Assembly”. They suggest that everything was recorded. In fact no transcript of the speech was made: the text we quote was rebuilt by William Wirt and printed in 1817."
+    },
+    {
+     "title": "A church turned into a palace",
+     "text": "Look up: columns, a red curtain, a gallery with spectators. The convention met in a plain wooden church in Richmond, now called St. John's. A hundred years later the birth of a nation seemed to require a grander stage."
+    }
+   ],
+   "closing": "The caption calls these words “the war cry of the Revolution”. The print shows not the day of 1775 but what Americans in 1876 wanted to remember of it, which is also true of the text itself."
+  },
+  "lesson_s_mirabeau": {
+   "title": "Mirabeau by Alexandre-Évariste Fragonard",
+   "intro": "The scene took place on 23 June 1789. Fragonard, son of the famous painter, treated it about 1830, just after another revolution. The new parliament was then looking for a painting of this very moment for its hall, and several artists competed.",
+   "details": [
+    {
+     "title": "The man on the left",
+     "text": "Mirabeau rises above the benches, dressed in black, his arm level like a barrier. Fragonard does not put him in the centre: he is at the edge, against a bright wall that cuts out his profile. The gesture has to cross the whole room."
+    },
+    {
+     "title": "The messenger in white",
+     "text": "Facing him, in a pale cloak, stands the marquis de Dreux-Brézé, sent by the king. He too holds out his arm. Two gestures answer each other over the heads of the crowd. He has the better costume and the light, but nobody obeys him any more."
+    },
+    {
+     "title": "The ray of light",
+     "text": "A beam of sunlight falls across the hall from upper right to lower left. It passes over the king's envoy and ends on the side of the deputies. The painter may well have wanted the light to take sides; at the least, it makes a debate look like a storm."
+    },
+    {
+     "title": "A dark shape at the window",
+     "text": "The great half-round window is blocked by a black mass topped by something like a crown. It is probably the canopy of the royal throne, seen against the light. The king has left: his place is now a shadow in front of the day."
+    },
+    {
+     "title": "Hats, benches, legs",
+     "text": "In the foreground all is movement: a man leans back and waves his hat, others turn or climb over the benches. The brush is quick and leaves many faces unfinished. The Third Estate was ordered to wear black, and this black becomes a mass, a force."
+    },
+    {
+     "title": "The tiny witnesses",
+     "text": "High up between the columns two or three very small figures are looking down. They give the scale of the hall, which the painter makes enormous. They also recall that the public followed the debates: words spoken here were in the streets of Paris that evening."
+    }
+   ],
+   "closing": "The versions of Mirabeau's answer differ. The painting avoids the problem, since it has no words. It keeps the one thing all agree on: a man stood up, stretched out his arm and did not leave."
+  },
+  "lesson_s_robespierre": {
+   "title": "Robespierre at about thirty-two",
+   "intro": "An unknown artist painted this portrait about 1790, close to the speech of 30 May 1791 against the death penalty. Robespierre was a deputy from Arras in his early thirties. To see him as people did then, we must forget for a moment what came later.",
+   "details": [
+    {
+     "title": "The hint of a smile",
+     "text": "The corners of the mouth rise a little and the eyes meet ours with attention. The light is gentle. We look for the man of the Terror in this face and do not find him. That is the lesson of the portrait: a face does not announce the future."
+    },
+    {
+     "title": "The powdered hair",
+     "text": "The hair is curled at the sides and powdered white, some of it blending into the dark background. Robespierre kept this careful style to the end, when many revolutionaries had given it up. His enemies laughed at his neatness; it was a form of discipline."
+    },
+    {
+     "title": "The cravat, painted with love",
+     "text": "The white cloth is tied in a large bow and falls in pleats. The painter follows every fold, and it is the brightest and freest passage of the picture. A deputy lived on his pay and had few clothes, but they had to be impeccable."
+    },
+    {
+     "title": "Stripes on stripes",
+     "text": "The coat has thin brown stripes, the waistcoat below has yellow and dark ones, and the lapels are very wide. It is the latest fashion of 1790. The Revolution did not yet have a uniform: this severe-minded lawyer dresses as an elegant young man."
+    },
+    {
+     "title": "Nothing around him",
+     "text": "The background is a plain brown darkness: no book, no desk, no speech in his hand. Most deputies liked to be painted with the tools of their work. Here there is only the person, and the heavy gold frame makes the silence around him greater."
+    }
+   ],
+   "closing": "The young man in the frame asked that the state should never kill. Three years later he had sent many people to the guillotine, and he died on it himself on 28 July 1794. The portrait knows only the first sentence."
+  },
+  "lesson_s_napoleon": {
+   "title": "The farewell at Fontainebleau by Vernet",
+   "intro": "Napoleon said farewell on 20 April 1814. Horace Vernet painted the scene in 1825, eleven years later, when the kings had returned and the tricolour flag was forbidden in France. The painter was a great admirer of the Emperor, and it shows.",
+   "details": [
+    {
+     "title": "Two faces side by side",
+     "text": "General Petit holds Napoleon by the waist, and his grey head almost touches the Emperor's. One face is moved, the other seems carved. Napoleon does not look at him: he is already looking at the flag. Yet in this one man he embraces all the others."
+    },
+    {
+     "title": "The open hand",
+     "text": "The Emperor's left arm crosses the centre of the painting and ends in an open palm. It asks for the flag, and it also gives something up. The whole speech is in this passage from words to gesture: he cannot embrace everyone, so he will kiss the eagle."
+    },
+    {
+     "title": "The eagle and the three colours",
+     "text": "At the top of the staff shines the small gilded eagle, given by Napoleon to each regiment. Below, the silk is heavy with gold letters. In 1825 the king's flag was white: to paint these three colours so brightly was a political act."
+    },
+    {
+     "title": "The soldier who hides his eyes",
+     "text": "The man who carries the flag holds it with one hand and covers his face with the other. A grenadier of the Guard was supposed never to weep. Vernet does not show us the tears, and so he makes them stronger."
+    },
+    {
+     "title": "A hat on the ground",
+     "text": "A black hat lies alone in the dust, in the empty space before us. It has probably fallen from the general as he rushed forward, since he is bareheaded. A small disorder in a ceremony: it tells us that the emotion was not planned."
+    },
+    {
+     "title": "The red coat at the edge",
+     "text": "On the far right stands a man in a red British uniform, a dark band around his head. The allied powers had sent officers to escort Napoleon to Elba; the British one, Neil Campbell, had just been wounded in the head. In the family scene, here is the guard."
+    }
+   ],
+   "closing": "The painting has done as much as the speech for the legend. It keeps silent about the defeat, the dead and the tired country. And less than a year later the man who was leaving came back."
+  },
+  "lesson_s_bolivar": {
+   "title": "Bolívar by José Gil de Castro",
+   "intro": "José Gil de Castro, a painter of African descent born in Lima, portrayed the leaders of independence. This is Bolívar in 1825, at the height of his power, ten years after the Jamaica Letter written in exile and six years after the Angostura speech.",
+   "details": [
+    {
+     "title": "A thin, watchful face",
+     "text": "The hair is already leaving the forehead, the cheeks are lined, the eyes are wide open and fixed on us. He is about forty-two. Of a portrait made in Lima that year Bolívar wrote that it had the greatest exactness and likeness. No hero's mask, then, but a tired man."
+    },
+    {
+     "title": "The golden leaves",
+     "text": "Every leaf of the embroidery is painted separately, almost flat, with a clear edge. Gil de Castro came from a world of church images, where gold and pattern honour a saint. He uses the same patience for a general of the republic."
+    },
+    {
+     "title": "The hidden hand",
+     "text": "The right arm bends and the hand disappears into the coat. Europeans knew this pose from the portraits of Napoleon, though it is older than him. Bolívar had seen Napoleon's glory in Paris, and he admired it and mistrusted it."
+    },
+    {
+     "title": "The sword at rest",
+     "text": "The gloved hand rests on a sabre in its golden scabbard, whose point leaves the picture. The weapon serves as a support. The war is almost won: what remains is the harder work of which he spoke at Angostura, giving laws to the new countries."
+    },
+    {
+     "title": "The floor that rises",
+     "text": "The pink and blue tiles climb towards us instead of lying flat, and the boots seem to stand on their tips. The painter did not follow the academic rules of perspective. The effect is strange and strong: the man floats, sharp as a cut-out, out of any real place."
+    },
+    {
+     "title": "One spur",
+     "text": "At the heel of a single boot there is a small golden spur. The other boot shows none from the front. It is a tiny reminder of how he lived: thousands of kilometres on horseback, across plains and over the Andes, between two speeches."
+    }
+   ],
+   "closing": "The picture has no landscape, no battle, no crowd. It shows one man alone, dressed in gold. At Angostura he had warned against exactly that: nothing is so dangerous as leaving power for long to one citizen."
+  },
+  "lesson_s_garibaldi": {
+   "title": "Garibaldi in Rome, a popular print",
+   "intro": "This anonymous print was made after the events, when Garibaldi was already a legend, for a large public and at a low price. It does not show the speech of 2 July 1849 but the fighting before it, when the Roman Republic resisted the French army.",
+   "details": [
+    {
+     "title": "The rider who fills the sky",
+     "text": "The horse rears, the sabre goes out of the picture, the feathered hat stands out against a pale sky. He wears a poncho, brought from South America, where he had fought for years. His face is calm while everything around him is moving."
+    },
+    {
+     "title": "The red shirts",
+     "text": "The volunteers wear red shirts with trousers and hats of every kind: stripes, straw, caps. Only the shirt makes them an army. The colour comes from Garibaldi's years in Uruguay, and the printer repeats it across the page so that we always find his men."
+    },
+    {
+     "title": "The other side",
+     "text": "On the left the enemy wears blue coats, red trousers, tall caps and full packs. These are the French, sent to bring back the Pope. The uniform makes one block of them, while each volunteer has his own outline. The print has chosen its side."
+    },
+    {
+     "title": "The horseman behind",
+     "text": "A dark-skinned rider in a red cloak and cap follows with a lance. He recalls Andrea Aguyar, a freed slave from Uruguay and a close companion of Garibaldi, who was killed in Rome at the end of June 1849. The popular images did not forget him."
+    },
+    {
+     "title": "The dome in the sunset",
+     "text": "St Peter's rises above the trees in an orange sky. It tells everyone where we are, and what is at stake: the city of the Pope that wants to become the capital of a people. It was on the square before this church that Garibaldi made his offer."
+    },
+    {
+     "title": "The man on the ground",
+     "text": "At the bottom, under the feet of the others, a soldier in blue and red has fallen, his face hidden. The eye slides over him towards the hero. Yet here is the end of the list in the speech: hunger, thirst, forced marches, battles and death."
+    }
+   ],
+   "closing": "The print sells glory: colours, courage, a splendid horse. The speech did the opposite, and promised only suffering. Rome fell the next day; it joined Italy twenty-one years later."
+  },
+  "lesson_s_seattle": {
+   "title": "Chief Seattle by E. M. Sammis",
+   "intro": "This is the only known photograph of the chief whose name the city bears. E. M. Sammis took it in his studio in Seattle in 1864, ten years after the real speech and two years before the old man's death. Everything else we have of him passed through other hands.",
+   "details": [
+    {
+     "title": "The closed eyes",
+     "text": "His eyes are shut, or nearly so. Perhaps he blinked, perhaps the light was too strong: we do not know. It troubled people, and in some later copies open eyes were painted on him. His face, like his words, was corrected after him."
+    },
+    {
+     "title": "The hands",
+     "text": "The hands lie one over the other, large and lined. The pose is simple, without the raised chin or the feathers that customers expected from a “chief”. He was a leader of the Suquamish and Duwamish, a people of canoes, fish and big wooden houses."
+    },
+    {
+     "title": "The woven hat",
+     "text": "On his lap lies a wide conical hat, finely woven; you can follow the circles of the weave. Such hats, of root or bark, kept off the rain of the Pacific coast. It is the most exact object here, and it contradicts the false speech with its buffalo of the plains."
+    },
+    {
+     "title": "The Greek urn",
+     "text": "The big pale urn on its stand is a studio prop, meant to give a classical dignity to any customer. Beside the hat and the blanket it looks borrowed, like the ornate Victorian phrases that a newspaper put in his mouth in 1887."
+    },
+    {
+     "title": "The thin white stick",
+     "text": "A pale cane stands between his knees. You will not find it everywhere: about 1907 the sculptor James Wehn had the picture enlarged and retouched, and the cane, the urn and the curtain were removed. Here we still have the untidy version, closer to that day in the studio."
+    }
+   ],
+   "closing": "One photograph, retouched several times; one speech, rewritten at least three times. The photograph cannot tell us what he said in 1854. It does give us what the famous quotation lacks: a real man from a real place."
+  },
+  "lesson_s_anthony": {
+   "title": "Susan B. Anthony by Sarony",
+   "intro": "Napoleon Sarony, the New York photographer of actors and celebrities, made this portrait about 1870. Anthony was then around fifty. A few years later, in 1872, she voted, was arrested, and went from village to village to explain why it was no crime.",
+   "details": [
+    {
+     "title": "Eyes that do not pose",
+     "text": "She does not look at the camera. Her eyes are lowered behind thin spectacles, as if she were reading or thinking. Sarony was known for dramatic poses; here he chose the opposite. Anthony wanted to be taken seriously, and thinking is what we see her do."
+    },
+    {
+     "title": "The spectacles",
+     "text": "The frames are so thin that they almost disappear into the skin. Many people took off their glasses for a portrait, and women more than others. She keeps hers. They belong to someone who worked with laws, letters and account books."
+    },
+    {
+     "title": "The lace",
+     "text": "A wide collar of white lace falls in two large petals on the dark dress. Opponents liked to claim that women who wanted the vote had given up being women. Anthony answered by her dress as well: dark, careful, with this one bright ornament."
+    },
+    {
+     "title": "The quiet hands",
+     "text": "One hand is laid over the other, near what seems to be a book or some papers. The hands frame nothing and beg for nothing. Her speech has the same calm: she reads the Constitution aloud and draws the conclusion."
+    },
+    {
+     "title": "The name in full",
+     "text": "The signature runs across the whole width, with a firm B in the middle. A signed portrait could be sold or given to supporters. The name counts here: it is the one she signed on the voters' list in November 1872, and the one the court wrote on the charge."
+    }
+   ],
+   "closing": "The oval and the lace give us a peaceful lady. They hide the fines, the insults and the thousands of miles of travel. She died in 1906; American women won the vote nationally in 1920."
+  },
+  "lesson_s_michel": {
+   "title": "Louise Michel in prison",
+   "intro": "Ernest Appert photographed the prisoners of the Paris Commune at Versailles in 1871, for the authorities and for sale to the public. Louise Michel was forty-one and awaiting her trial. The portrait was made a few months at most before she challenged her judges.",
+   "details": [
+    {
+     "title": "The gaze",
+     "text": "The body is turned to the side, but the eyes come back to us. They are pale, wide open and steady, with shadows below. She does not lower them and does not implore. She looks at the camera as she will look at the officers of the council of war."
+    },
+    {
+     "title": "The loose hair",
+     "text": "The hair hangs free to the shoulders, uneven and tangled. In 1871 a respectable woman pinned hers up. Prison may explain it, but for the buyers of these pictures such hair was proof of a wild nature. The same detail reads today as freedom."
+    },
+    {
+     "title": "The crossed arms",
+     "text": "Her arms are folded over the body, one hand open under the elbow. It is a pose of rest and of refusal. She told the court: “I do not want to defend myself.” Nothing in the picture says it better than these arms, which offer nothing."
+    },
+    {
+     "title": "The teacher's dress",
+     "text": "A row of buttons, a bit of lace at the neck, a small ornament on the chest: she is dressed simply and with care. Louise Michel was a schoolteacher in Montmartre. The dress remembers the teacher, whereas the caption speaks only of the criminal."
+    },
+    {
+     "title": "The words in ink",
+     "text": "Below someone has written “chef des incendiaires”, chief of the arsonists. During the last days of the Commune, Paris was burning, and women were accused of it by rumour. The portrait shows no fire. The accusation is entirely in the handwriting."
+    },
+    {
+     "title": "The corner of a chair",
+     "text": "Behind her we see the back of a plain chair against a bare wall. No curtain, no column, none of the furniture of a studio. The setting is that of a file, and Appert is known to have built false scenes of the Commune from portraits like this one."
+    }
+   ],
+   "closing": "The image was meant to show a culprit. Because she meets the lens without fear, it has become the portrait of a heroine. She asked for death, and the judges sent her to New Caledonia."
+  },
+  "lesson_s_zola": {
+   "title": "The Zola trial in Le Monde illustré",
+   "intro": "The page is a news picture: the trial opened on 7 February 1898 and this issue is dated the 12th. The caption says “drawn from life”. We are in the courtroom before Zola's declaration to the jury, which he read on 21 February.",
+   "details": [
+    {
+     "title": "The lawyer on his feet",
+     "text": "Fernand Labori, Zola's lawyer, leans forward and throws his arm towards the judges. His black gown makes the darkest mass in the upper part of the drawing. The artist gives him the action: at this moment the defence speaks, and the writer has to wait."
+    },
+    {
+     "title": "Zola, listening",
+     "text": "The first of the three seated men is Zola, named in the caption: strong profile, short dark beard, hands near the rail. The black square above his hair is not his hat, it is the cap that Labori holds. The author of “J'accuse” is a man who listens and leans forward."
+    },
+    {
+     "title": "The two others",
+     "text": "Beside him the caption names Perrenx, the manager of the newspaper L'Aurore, and Ernest Vaughan, its director, with the grey beard. A newspaper was on trial as much as a writer. It had printed the open letter in some three hundred thousand copies."
+    },
+    {
+     "title": "A head on a hand",
+     "text": "At the raised bench a man in a gown rests his cheek on his hand. Boredom, tiredness, distrust? The arm of the lawyer reaches out towards this closed face. The court had decided that the Dreyfus affair itself must not be mentioned, and here is the wall."
+    },
+    {
+     "title": "Seen over the shoulders",
+     "text": "The bottom of the page is filled with backs, gowns and lawyers' caps, drawn large and dark. Malteste places us in the crowd, on a bench too low, trying to see. The reader of 1898 did not look at the trial from outside: he was squeezed into it."
+    },
+    {
+     "title": "The people at the back",
+     "text": "Row upon row of faces stand against the wall, with guards in uniform among them. The trial drew great crowds, and outside there were shouts against Zola and against the Jews. The drawing keeps the noise out: here everyone is only watching."
+    }
+   ],
+   "closing": "The picture does not show the one who matters most. Alfred Dreyfus, innocent, was a prisoner on Devil's Island and knew nothing of the trial. Zola was found guilty; Dreyfus was cleared in 1906."
+  },
+  "lesson_s_roosevelt": {
+   "title": "Roosevelt in Paris, 1910",
+   "intro": "Paris, 21 April 1910. Theodore Roosevelt, out of office for a year, is on a tour of Europe. A photographer of the Rol agency catches this departure by car two days before the lecture at the Sorbonne in which he praised the man in the arena.",
+   "details": [
+    {
+     "title": "The men on the steps",
+     "text": "Three men in top hats and dark coats come down from the house. The caption names Roosevelt but does not say which one he is. Nobody poses or looks at us: this is a press picture, taken in the few seconds between the door and the car."
+    },
+    {
+     "title": "A coat with two rows of buttons",
+     "text": "This man also wears a top hat, but the two rows of shining buttons give him away: it is a servant's livery. He stands beside the open car door, ready to close it. At a quick glance, servant and guest look alike."
+    },
+    {
+     "title": "The driver bends to his wheel",
+     "text": "The driver leans over the steering wheel, busy with the controls. The passengers have a closed cabin and padded leather; his own place is open to the air. The body of the car still copies the horse carriage, down to its big side lamps."
+    },
+    {
+     "title": "Faces behind the glass",
+     "text": "Three men in white shirt fronts and dark coats look on from the landing, behind a glazed porch. They are probably the staff of the house. A former president is received here like a head of state, and the household has come out to see him leave."
+    },
+    {
+     "title": "A guard, and a blur",
+     "text": "A man in uniform, with a peaked cap and a white glove, stands in the left corner. The dark vertical blur across him is something very close to the lens. It suggests that the photographer was working from behind an obstacle, perhaps a gate."
+    },
+    {
+     "title": "A crack in the glass",
+     "text": "The black line crossing the whole picture was never in the street. The image was made on a plate of glass, and the glass has cracked. In the dark margin below are the numbers and handwriting with which the agency filed the plate."
+    }
+   ],
+   "closing": "The picture shows ceremony: polished steps, doormats, servants. The lecture praised the opposite, a face marred by dust and sweat and blood. The speaker of that sentence was travelling in great comfort."
+  },
+  "lesson_s_pankhurst": {
+   "title": "Emmeline Pankhurst, 1913",
+   "intro": "A studio portrait from Matzene of Chicago, dated November 1913: the very month in which Emmeline Pankhurst spoke in Hartford, Connecticut. She was fifty-five, sentenced to three years of penal servitude in Britain, and free only on a temporary licence.",
+   "details": [
+    {
+     "title": "A level gaze",
+     "text": "Her body is turned to the side, but her head comes round to face us. The lips are closed and there is no smile. A soft light from the left shows the fine lines around the eyes. She neither pleads nor threatens, and the speech has the same calm."
+    },
+    {
+     "title": "Lace, not armour",
+     "text": "The newspapers of the time liked to draw suffragettes as shrill and unwomanly. She presents the opposite: patterned lace, sheer sleeves, neat rows of small dark buttons. Dressing with care was also a way to answer the caricature."
+    },
+    {
+     "title": "Hands at rest",
+     "text": "The hands lie loosely in her lap, holding something small and dark that is hard to make out. A long cord with pale beads leads the eye down to them. Nothing here tells you that these hands belong to a woman who had been on hunger strike in prison."
+    },
+    {
+     "title": "A chair like a throne",
+     "text": "The high back, the twisted posts and the carved leaves belong to a chair in an old style, a common piece of studio furniture. Its dark mass frames her on one side and gives her the bearing of a judge rather than of a convict."
+    },
+    {
+     "title": "An empty room",
+     "text": "To the right there is only a cloudy backdrop and a pale panelled wall, both out of focus. No banner, no sash, no slogan. Without the caption you could not guess her cause: everything is left to the face."
+    }
+   ],
+   "closing": "In Hartford she said that she was there as a soldier who had left the field of battle. The portrait shows the other half of her strategy: a respectable lady whom it was hard to imagine in a cell."
+  },
+  "lesson_s_unamuno": {
+   "title": "Unamuno in 1925",
+   "intro": "The Paris press agency Meurisse photographed Miguel de Unamuno in 1925. He was about sixty and in exile, after attacking the dictatorship of Primo de Rivera. Eleven years separate this picture from the ceremony in Salamanca.",
+   "details": [
+    {
+     "title": "Two small circles",
+     "text": "Thin round glasses sit in front of very dark eyes. The brim keeps the forehead in shadow, so the light falls on the nose and beard and the eyes look out from the half-dark. He looks straight at the lens, without any sign of welcome."
+    },
+    {
+     "title": "The dented hat",
+     "text": "The soft felt has been pinched by hand and the dent is not even in the middle. Its wide black shape is the strongest form in the picture. It is the hat of a man who walks a great deal, not of an official who expects to be saluted."
+    },
+    {
+     "title": "A collar without a tie",
+     "text": "Two white points lie open over a dark garment closed right up to the neck, and there is no tie. Unamuno dressed like this for years, and people often compared him to a Protestant pastor. It was a personal uniform, and he kept it up."
+    },
+    {
+     "title": "Button after button",
+     "text": "Follow the small shining buttons down the front: a straight, strict line between the wide lapels of the coat. There is no decoration, no watch chain, no ribbon. The black mass makes the white beard and collar stand out even more."
+    },
+    {
+     "title": "The stone behind him",
+     "text": "The background is a wall of large blocks with deep joints. The horizontal lines run towards him and stop at his shoulders. It was probably just the nearest wall, but it gives the figure something of a monument, square and hard to move."
+    }
+   ],
+   "closing": "The picture shows a man already used to paying for what he said. In 1936 he first supported the military rising, then spoke against it in public. No photograph can show that change of mind."
+  },
+  "lesson_s_gandhi": {
+   "title": "Gandhi writes, Nehru leans in",
+   "intro": "Bombay, August 1942. Jawaharlal Nehru, in the white cap, and Mohandas Gandhi sit on the floor during the session that voted the Quit India resolution. Gandhi's speech belongs to that same session, and both men were arrested within hours of it.",
+   "details": [
+    {
+     "title": "Eyes on the page",
+     "text": "Gandhi, seventy-two years old, does not look up. The thin arm of his glasses crosses his temple, and strong light falls on his shaved head and bare shoulder. In the middle of a crowded meeting he looks as if he were alone with his sheet of paper."
+    },
+    {
+     "title": "The pencil and the pad",
+     "text": "Everything in the picture leads here: both faces point down to this pad. He holds the pencil upright and steadies the pages with the other hand on his knee. We cannot read a word. The photograph shows the work of writing, not the message."
+    },
+    {
+     "title": "The white cap",
+     "text": "Nehru wears the plain folded cap that supporters of the national movement had made their sign. It was cut from homespun cloth, and wearing it was a way to refuse British textiles. Here the light has burnt it to almost pure white."
+    },
+    {
+     "title": "A hand on the mat",
+     "text": "Nehru puts his weight on one spread hand to come closer. It is not a pose that anyone would choose for an official portrait. The woven pattern of the floor covering shows between his fingers: the leaders sit on the ground like everyone else."
+    },
+    {
+     "title": "The people cut off",
+     "text": "At the edges you find sleeves, knees and white cloth, but no other whole face. The photographer closed in on two men in the middle of a crowd. The meeting itself, with its thousands of listeners, is left out of the frame."
+    },
+    {
+     "title": "A hole in the print",
+     "text": "The white disc in the corner is not part of the scene. It looks like a hole punched in the paper so that the print could be filed, and there is a pale border around the image. We are looking at an office copy, handled and stored for years."
+    }
+   ],
+   "closing": "The most famous words of that night were short: do or die. The picture shows how quiet the preparation could be, two men and a pencil. It hides what came next, prison for both before the sun was up."
+  },
+  "lesson_lincoln": {
+   "title": "Lincoln by Gardner, 1863",
+   "intro": "Alexander Gardner photographed Lincoln in Washington on 8 November 1863, eleven days before the Gettysburg Address. The president was fifty-four. The second inaugural address came sixteen months later, when the war was almost over.",
+   "details": [
+    {
+     "title": "Eyes that do not quite match",
+     "text": "Cover one half of the face, then the other. The eye on our right sits a little differently and seems to look slightly past us. Heavy brows throw both into shadow. This small imbalance is one reason why the face appears both present and far away."
+    },
+    {
+     "title": "The mouth and the furrows",
+     "text": "Two deep folds run from the nose around the mouth. There is a mole on the cheek at our left. The lower lip is full and the mouth firmly shut. The photographer has softened nothing: the plate records each crease of the skin."
+    },
+    {
+     "title": "A forehead like a map",
+     "text": "Long wrinkles cross the forehead, sharp enough to count. A glass plate could hold extraordinary detail as long as the sitter kept still. Portraits of that time ask for patience, which explains in part why nobody smiles in them."
+    },
+    {
+     "title": "The crooked bow",
+     "text": "The bow tie leans to one side and its two ends do not match. The collar opens unevenly too. Nobody straightened it before the picture was taken, or nobody dared. It is a very human detail in an image that has become a national icon."
+    },
+    {
+     "title": "Where the focus ends",
+     "text": "Look at the ears and the edges of the hair: they are soft, while the eyes and mouth are crisp. The lens was sharp only at one distance. The blur makes the face come forward from the plain background, as if it were moving towards us."
+    }
+   ],
+   "closing": "There is no flag, no desk, no sign of power. The second inaugural address does the same with words: it refuses triumph and speaks of a shared fault. The face had already carried two and a half years of war."
+  },
+  "lesson_p_kennedy": {
+   "title": "Kennedy by Aaron Shikler",
+   "intro": "This is the official White House portrait of John F. Kennedy, painted by Aaron Shikler in 1970, seven years after the president was killed. He never posed for it. The Berlin speech belongs to June 1963, five months before his death.",
+   "details": [
+    {
+     "title": "The eyes we cannot see",
+     "text": "Presidents in official portraits usually look at us or at the horizon. Here the head is bowed and the lids are lowered. The painter closes the door on the eyes, and we are left to wonder whether this is thought, fatigue or sorrow."
+    },
+    {
+     "title": "Folded arms",
+     "text": "The arms cross the body like a barrier, one hand closed and the other half hidden under the sleeve. The pose is private, that of a man who thinks he is unobserved. Compare it with the open gestures of a speaker in front of a crowd."
+    },
+    {
+     "title": "One cool note",
+     "text": "Almost everything is brown, grey or sand. The tie is the one cool, bluish accent, and the shirt the one bright white. Together they form a narrow line that leads the eye from the hands back up to the lowered face."
+    },
+    {
+     "title": "The coat dissolves",
+     "text": "At the bottom the drawing loosens. The jacket is no more than a few brown shadows and one dark notch for the pocket, and the edge melts into the wall. The painter keeps precision for the head and hands and lets the rest go."
+    },
+    {
+     "title": "A wall made of brushstrokes",
+     "text": "There is no desk, no flag, no column: only bare strokes of pale paint, some thick, some scraped. An official portrait normally fills this space with signs of office. Leaving it empty makes absence itself a part of the picture."
+    }
+   ],
+   "closing": "The painting is an elegy: it shows the man through his death. Nothing here recalls the voice that joked with the crowd in Berlin and shouted four words of German. It is memory, not a record."
+  },
+  "lesson_p_jefferson": {
+   "title": "Jefferson by Thomas Sully",
+   "intro": "Thomas Sully went to Monticello in 1821 to paint Jefferson from life. His sitter was seventy-seven and long retired. The inaugural address dates from 1801, twenty years earlier: this is the old statesman, not the newly elected president.",
+   "details": [
+    {
+     "title": "A face lit in the dark",
+     "text": "The light picks out the head and leaves almost everything else in shadow. The hair is white and the cheeks are ruddy. He looks away to the side, past the viewer. Sully had studied this face in person, and it is the most carefully finished part."
+    },
+    {
+     "title": "The long fur-lined coat",
+     "text": "Over a plain black suit he wears a long coat edged with brown fur. It is a coat for keeping an old man warm, not a costume of state. At his throat a small flash of red shows between the white neckcloth and the black."
+    },
+    {
+     "title": "The rolled paper",
+     "text": "The hand hangs in shadow, but the end of a rolled document catches the light. Painters gave such scrolls to lawmakers and writers. The painter does not say which text it is. Many viewers will think of the Declaration of Independence."
+    },
+    {
+     "title": "A giant column",
+     "text": "The column is far thicker than the man, and its stone is a storm of loose strokes in cream, rust and grey. Columns are an old device for giving a portrait grandeur. This spotted stone recalls the marble used in the Capitol in Washington."
+    },
+    {
+     "title": "The carved foot",
+     "text": "At the bottom, the free brushwork stops and a neat ring of carved leaves appears. It is painted with an architect's care. That suits the sitter: Jefferson designed his own house and loved the forms of ancient Rome."
+    },
+    {
+     "title": "The breeches of another age",
+     "text": "Look at the legs, almost lost in the dark: he wears breeches that stop at the knee, with stockings below. By the 1820s fashion had moved to long trousers. The old man keeps the dress of the generation that made the Revolution."
+    }
+   ],
+   "closing": "The setting is grand, but the man is plain. The address does the same: great principles, spoken so softly that many in the room could not hear. What the picture leaves out is the bitter election he had just won."
+  },
+  "lesson_p_shakespeare": {
+   "title": "The Chandos portrait",
+   "intro": "This is the Chandos portrait, named after a former owner. It was probably painted between 1600 and 1610 by John Taylor, soon after Henry V, which dates from 1599. It may be the one likeness made in Shakespeare's lifetime, but nobody has proved it.",
+   "details": [
+    {
+     "title": "A look over the shoulder",
+     "text": "The body turns one way and the dark eyes come back to meet us. The warm light falls on the high bald forehead. There is no attempt to flatter: the skin is a little flushed and the lids are heavy. He seems to be weighing up the person in front of him."
+    },
+    {
+     "title": "The gold ring",
+     "text": "A tiny curve of bright paint makes an earring. Fashionable men in Elizabethan and Jacobean London did wear them, courtiers and adventurers among them. It is the only jewel in the picture and the painter needed just a stroke or two to make it."
+    },
+    {
+     "title": "The untied strings",
+     "text": "The white collar lies open and its two thin strings hang loose. A formal sitter would have had them tied and might have worn a stiff ruff. This is a relaxed look, often chosen for poets, and it makes the man feel close to us."
+    },
+    {
+     "title": "An oval that is only painted",
+     "text": "The curved band at the edge is not a frame. The painter has pretended that we see the man through an oval opening. It was a common trick in portraits, and it separates his space from ours. Much of it has sunk into the dark."
+    },
+    {
+     "title": "Clothes with no story",
+     "text": "The dark clothes are now one flat black area with hardly a fold to see. Four centuries of varnish, wear and cleaning have changed the paint. There is no pen, no book and no inscription to tell us who this is."
+    }
+   ],
+   "closing": "It is a fitting face for a speech whose speaker is also a mask. Shakespeare invented the words of Henry V nearly two centuries after Agincourt, and we are still not quite certain of the face behind the words."
+  },
+  "lesson_p_mlk": {
+   "title": "King in Washington, 1964",
+   "intro": "Marion S. Trikosko took this picture in Washington on 26 March 1964, while the Senate was dealing with the Civil Rights Act. King was thirty-five. The Memphis speech came four years later, on 3 April 1968, the eve of his murder.",
+   "details": [
+    {
+     "title": "Listening, not speaking",
+     "text": "The mouth is closed and the eyes look up, beyond the camera. This is not the orator at full voice but a man who listens or waits for a question. Small points of light in the eyes keep the face alive in the middle of a dark picture."
+    },
+    {
+     "title": "The big blurred hands",
+     "text": "The hands are closer to the lens than the face, so they look very large. They are also slightly out of focus: the photographer chose the eyes. One hand rests on the other at the edge of the lectern, heavy and still."
+    },
+    {
+     "title": "A wedding ring",
+     "text": "A pale band shines on one finger. King had married Coretta Scott in 1953 and had four children by the time of this photograph. In Memphis he would say that, like anybody, he would like to live a long life."
+    },
+    {
+     "title": "The badge on the lapel",
+     "text": "The small badge on his jacket carries two pale parallel bars that look like an equals sign. It is the only trace of the cause in the whole picture. Everything else, from the dotted tie to the white cuff, is the correct dress of a Baptist pastor."
+    },
+    {
+     "title": "Seen from below",
+     "text": "The camera is placed lower than the man, so we look up at him as an audience would. Behind him is only a dark curtain with soft vertical folds. Without any setting, the photograph could belong to any day of those years."
+    }
+   ],
+   "closing": "The picture catches him in the middle of a long effort, tired but attentive. In Memphis he said that he might not get there with his people. With that in mind, the raised look is hard to see innocently."
+  }
+ }
+}

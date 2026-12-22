@@ -27,71 +27,200 @@
  {
   "word": "Lakonický",
   "level": 1,
-  "definition": "Stručný, vyjadrený veľmi málo slovami.",
-  "etymology": "Podľa Lakónie, kraja okolo Sparty.",
-  "story": "Filip Macedónsky pohrozil Sparte: „Ak vtrhnem do Lakónie, zrovnám vaše mesto so zemou.“ Sparťania odpovedali jediným slovom: „Ak.“"
+  "definition": "Veľmi stručný: pár slovami povie všetko podstatné a nič neprikrášľuje.",
+  "etymology": "Z gréckeho lakónikos, „lakónsky“. Lakónia je kraj, ktorého hlavným mestom bola Sparta, a Sparťania sa preslávili tým, že hovorili málo a trefne.",
+  "story": "V 4. storočí pred n. l. pohrozil Filip Macedónsky, otec Alexandra Veľkého, Sparte: „Ak vtrhnem do Lakónie, zrovnám vaše mesto so zemou.“ Sparťania odpovedali jediným slovom: „Ak.“ Príhodu zaznamenal Plutarchos.",
+  "example": "Na trojstranový list prišla lakonická odpoveď: „Súhlasím.“",
+  "tip": "Lakonická býva odpoveď, správa alebo poznámka. Nie je to výčitka, skôr uznanie. Príslovka znie „lakonicky“: lakonicky odpísal."
  },
  {
   "word": "Malomyseľný",
   "level": 1,
-  "definition": "Zbavený odvahy a nádeje.",
-  "etymology": "Z „malý“ a „myseľ“, podľa latinského pusillanimis.",
-  "story": "Doslova „malej mysle“: presný opak veľkomyseľného."
+  "definition": "Taký, ktorý stratil odvahu a nádej a vopred čaká neúspech.",
+  "etymology": "Od „malý“ a „myseľ“. Rovnako je utvorené grécke oligopsychos aj latinské pusillanimis, doslova „malého ducha“.",
+  "story": "V Etike Nikomachovej zo 4. storočia pred n. l. opisuje Aristoteles dvoch ľudí. Veľkomyseľný vie, že má na veľké veci, a pustí sa do nich. Malomyseľný by na ne stačil tiež, lenže si neverí, a tak sa ich sám vopred vzdá.",
+  "parts": [
+   {
+    "word": "malý",
+    "note": "Tu nejde o vzrast, ale o mieru: málo odvahy, málo nádeje."
+   },
+   {
+    "word": "myseľ",
+    "note": "Duch, nálada. Počuť ju aj v spojení „byť dobrej mysle“."
+   }
+  ],
+  "join": "+",
+  "example": "Po treťom odmietnutí ostal malomyseľný a prestal posielať prihlášky.",
+  "tip": "Nejde o zbabelosť, ale o skľúčenosť. Podstatné meno je „malomyseľnosť“: prepadol malomyseľnosti. V bežnej reči povieme skôr „klesol na duchu“."
  },
  {
   "word": "Nevysloviteľný",
   "level": 1,
-  "definition": "Príliš veľký alebo krásny na to, aby sa dal vyjadriť slovami.",
-  "etymology": "Preklad latinského ineffabilis, „čo nemožno vysloviť“.",
-  "story": "Najprv sa to hovorilo o Božom mene, ktoré sa nesmelo vyslovovať."
+  "definition": "Taký veľký, krásny alebo silný, že sa nedá vyjadriť slovami.",
+  "etymology": "Od slova „vysloviť“ so záporom „ne-“. Rovnako je utvorené latinské ineffabilis, „čo nemožno vypovedať“.",
+  "story": "Podľa židovskej tradície smel Božie meno vysloviť iba veľkňaz, a to raz za rok, v jeruzalemskom chráme na sviatok Jom kipur. Všetci ostatní namiesto neho hovorili „Pán“. Písali sa štyri písmená, ktoré sa nahlas nečítali: meno doslova nevysloviteľné.",
+  "parts": [
+   {
+    "word": "ne-",
+    "note": "Zápor: toto sa nepodarí."
+   },
+   {
+    "word": "vysloviť",
+    "note": "Vypustiť z úst ako slovo. Práve „slovo“ sa v ňom skrýva."
+   },
+   {
+    "word": "-teľný",
+    "note": "Prípona, ktorá hovorí, čo sa dá urobiť: viditeľný sa dá vidieť, nevysloviteľný sa vysloviť nedá."
+   }
+  ],
+  "join": "+",
+  "example": "Keď uvidela syna vystupovať z lietadla, pocítila nevysloviteľnú úľavu.",
+  "tip": "Spája sa s citmi: radosť, úľava, žiaľ, šťastie. Pri všedných veciach znie prehnane. Blízke slovo je „nevýslovný“, to je o čosi knižnejšie."
  },
  {
   "word": "Sykofant",
   "level": 1,
-  "definition": "Pochlebník, udavač.",
-  "etymology": "Z gréckeho sykophántes, „ten, kto ukazuje figu“.",
-  "story": "V Aténach to bol profesionálny udavač. Prečo figa? O tom sa hádali už samotní Gréci."
+  "definition": "Udavač, ktorý žaluje iných pre vlastný prospech; niekedy aj podlízavý pochlebník.",
+  "etymology": "Z gréckeho sykophantés, doslova „ten, kto ukazuje figu“. Prečo práve figa, sa nevie: hádali sa o tom už v staroveku.",
+  "story": "Atény v 5. storočí pred n. l. nemajú štátneho žalobcu: suseda môže obžalovať každý občan a za vyhraný spor býva odmena. Niektorí si z toho urobia živnosť a vydierajú bohatých. Aristofanes sa im pomstí v komédii Acharňania: udavača tam zabalia ako hrniec a predajú za hranice.",
+  "parts": [
+   {
+    "word": "sýkon",
+    "note": "Po grécky „figa“, ovocie, ktorým bolo okolie Atén povestné."
+   },
+   {
+    "word": "fainein",
+    "note": "Po grécky „ukazovať, vyjavovať“. Odtiaľ aj „fenomén“."
+   }
+  ],
+  "join": "+",
+  "example": "Riaditeľ sa obklopil sykofantmi a pravdu už nepočul.",
+  "tip": "Knižné a urážlivé slovo. V slovenčine je to najmä udavač; význam „pochlebník“ je bližší anglickému sycophant."
  },
  {
   "word": "Efemérny",
   "level": 1,
-  "definition": "Krátkodobý, pominuteľný.",
-  "etymology": "Z gréckeho ephémeros, „trvajúci jeden deň“.",
-  "story": "Podenky sa latinsky volajú Ephemeroptera: dospelé žijú niekedy len pár hodín."
+  "definition": "Veľmi krátkodobý: zjaví sa a hneď zasa zmizne.",
+  "etymology": "Z gréckeho efémeros, „trvajúci jeden deň“. Grécki lekári tak označovali aj horúčku, ktorá do druhého dňa prejde.",
+  "story": "Júnový podvečer na rieke Tise. Z hladiny sa zdvihnú milióny podeniek. Tri roky žili ako larvy v bahne, teraz majú pár hodín na to, aby sa spárili a nakládli vajíčka. Na jedlo už ani nemajú ústa. Vedci dali celému radu meno Ephemeroptera.",
+  "parts": [
+   {
+    "word": "epi",
+    "note": "Po grécky „na, počas“."
+   },
+   {
+    "word": "hémera",
+    "note": "Po grécky „deň“. Nájdete ho aj v Dekamerone, knihe desiatich dní."
+   }
+  ],
+  "join": "+",
+  "example": "Kaviareň vydržala jedno leto. Bola efemérna, ale všetci na ňu spomínajú.",
+  "tip": "Hodí sa na módu, slávu, pouličné umenie aj náladu. V bežnej reči stačí „pominuteľný“, efemérny znie učenejšie."
  },
  {
   "word": "Petrichor",
   "level": 2,
-  "definition": "Zemitá vôňa dažďa dopadajúceho na suchú zem.",
-  "etymology": "Z gréckeho petra, „kameň“, a ichór, krv bohov.",
-  "story": "Dvaja austrálski chemici slovo vymysleli v roku 1964, keď objavili olej, ktorý suché kamene uchovávajú a dážď uvoľňuje."
+  "definition": "Svieža zemitá vôňa, ktorá sa zdvihne, keď dážď dopadne na vyprahnutú zem.",
+  "etymology": "Slovo zložili vedci z dvoch gréckych výrazov, petra a ichór. Do slovenčiny prišlo z angličtiny.",
+  "story": "V roku 1964 opísali dvaja austrálski chemici, Isabel Joy Bearová a Richard Thomas, v časopise Nature žltkastý olej. Za sucha sa hromadí v kameňoch a pôde a prvý dážď ho uvoľní do vzduchu. Vôňu poznal každý, meno jej dali až oni.",
+  "parts": [
+   {
+    "word": "petra",
+    "note": "Po grécky „skala“. Odtiaľ meno Peter aj petrografia, náuka o horninách."
+   },
+   {
+    "word": "ichór",
+    "note": "V gréckych bájach tekutina, ktorá bohom prúdi v žilách namiesto krvi."
+   }
+  ],
+  "join": "+",
+  "example": "Po troch týždňoch horúčav otvorila okno a nadýchla sa petrichoru.",
+  "tip": "Je mužského rodu: ten petrichor. Pozná ho málokto, tak v rozhovore pridajte vysvetlenie: „viete, tá vôňa po daždi“.",
+  "image": "petrichor",
+  "image_caption": "Dážď na teplej zemi: chvíľa, keď sa zdvihne petrichor · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Ataraxia",
   "level": 2,
-  "definition": "Duševný pokoj, nevzrušenosť.",
-  "etymology": "Z gréckeho ataraxía, „neotrasenosť“.",
-  "story": "Bol to ideál epikurejcov a stoikov: nič zvonka nás nemá vyviesť z rovnováhy."
+  "definition": "Neotrasiteľný duševný pokoj, ktorý nenaruší strach ani túžba.",
+  "etymology": "Z gréckeho ataraxia, „neprítomnosť zmätku“. Slovo patrilo filozofom, ktorí sa pýtali, ako žiť šťastne.",
+  "story": "Na konci 4. storočia pred n. l. kúpil Epikuros v Aténach záhradu a žil v nej s priateľmi. Jedli chlieb, pili vodu a rozprávali sa. Učil, že šťastie nie je hostina, ale život bez bolesti a bez strachu z bohov, smrti a zajtrajška. Tomu stavu hovoril ataraxia.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Grécky zápor, ako v slove „atypický“."
+   },
+   {
+    "word": "tarassein",
+    "note": "Po grécky „kaliť, čeriť“, napríklad vodu. Ataraxia je myseľ pokojná ako hladina plesa."
+   }
+  ],
+  "join": "+",
+  "example": "Okolo sa všetci hádali a on sedel v dokonalej ataraxii.",
+  "tip": "Nie je to ľahostajnosť ani lenivosť, ale pokoj, ku ktorému sa človek dopracoval. Pozor na lekárske slovo „ataxia“, to je porucha pohybu.",
+  "image": "epicurus",
+  "image_caption": "Antická busta Epikura, filozofa duševného pokoja"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Slovo, ktoré sa v texte alebo jazyku vyskytuje iba raz.",
-  "etymology": "Z gréckeho hápax legómenon, „povedané raz“.",
-  "story": "V Homérových eposoch ich sú stovky: ich význam možno odhadnúť len z kontextu."
+  "definition": "Slovo, ktoré sa v určitom texte, u jedného autora alebo v celom zachovanom jazyku objaví iba raz.",
+  "etymology": "Skrátené grécke hapax legomenon, „raz povedané“. Učenci tak značili výrazy, ktoré nemali s čím porovnať.",
+  "story": "V 3. storočí pred n. l. čítali učenci v Alexandrii Homéra a každú chvíľu narazili na slovo, ktoré sa inde nevyskytovalo. Vypisovali si ich a význam odhadovali z okolitých veršov. O niektoré sa filológovia hádajú dodnes.",
+  "parts": [
+   {
+    "word": "hapax",
+    "note": "Po grécky „raz, jediný raz“."
+   },
+   {
+    "word": "legomenon",
+    "note": "Po grécky „povedané“. Rovnaký koreň má „logika“ a „dialóg“."
+   }
+  ],
+  "join": "+",
+  "example": "Toto slovo je hapax: poznáme ho z jediného riadka a nikto si nie je istý, čo znamená.",
+  "tip": "Skloňuje sa bez hapaxu, množné číslo je hapaxy. Nemýliť si s neologizmom, to je slovo nové, nie ojedinelé."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Rukopis, z ktorého bol starý text zoškrabaný a prepísaný.",
-  "etymology": "Z gréckeho palímpsestos, „znova zoškrabaný“.",
-  "story": "Mnísi zoškrabovali starý pergamen, aby ho mohli znova použiť. V roku 1906 sa pod modlitebnou knihou objavilo stratené dielo Archimeda."
+  "definition": "Rukopis, z ktorého zoškrabali starý text, aby naň napísali nový. Prenesene vec, pod ktorou presvitá minulosť.",
+  "etymology": "Z gréckeho palimpséstos, „znova zoškrabaný“. Pergamen, teda spracovaná koža, bol drahý, a tak sa používal druhý raz.",
+  "story": "Konštantínopol, rok 1906. Dánsky učenec Johan Ludvig Heiberg si prezerá stredovekú modlitebnú knihu. Medzi modlitbami presvitajú bledé riadky a geometrické obrazce. Je to Archimedes: jeho spisy niekto v 13. storočí zoškrabal a jeden z nich dovtedy nijaký novodobý učenec nepoznal.",
+  "parts": [
+   {
+    "word": "palin",
+    "note": "Po grécky „znova, späť“. Odtiaľ aj palindróm, ktorý sa číta aj odzadu."
+   },
+   {
+    "word": "psén",
+    "note": "Po grécky „trieť, škrabať“."
+   }
+  ],
+  "join": "+",
+  "example": "Staré mesto je palimpsest: gotické pivnice, barokové priečelia, neón zo sedemdesiatych rokov.",
+  "tip": "Dnes sa používa najmä prenesene, o meste, pamäti alebo románe. Vždy ide o vrstvy, z ktorých tú spodnú stále vidieť.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Archimedov palimpsest: pod modlitbami presvitá starší text · Matthew Kon"
  },
  {
   "word": "Apotropajný",
   "level": 2,
-  "definition": "Určený na odvrátenie zla a nešťastia.",
-  "etymology": "Z gréckeho apotrépein, „odvrátiť“.",
-  "story": "Oči, ktoré Gréci maľovali na prove lodí, boli apotropajné: mali odháňať nešťastie."
+  "definition": "Taký, ktorý má odháňať zlo, nešťastie alebo zlý pohľad.",
+  "etymology": "Z gréckeho apotropaios, „odvracajúci zlo“. Gréci tak nazývali aj bohov, ktorých prosili o ochranu.",
+  "story": "Grécka loď má na prove dvojicu veľkých, doširoka otvorených očí. Majú hľadať cestu a zastrašiť zlo. Také isté oči maľovali na čaše na víno: kto pil, zakryl si tvár maskou s hrozivým pohľadom. Podobné znaky vidno na rybárskych člnoch dodnes.",
+  "parts": [
+   {
+    "word": "apo",
+    "note": "Po grécky „od, preč“."
+   },
+   {
+    "word": "trepein",
+    "note": "Po grécky „obracať“. Ten istý koreň má „trópy“: nad obratníkmi sa Slnko na svojej ročnej ceste otáča."
+   }
+  ],
+  "join": "+",
+  "example": "Červená stužka na kočíku má apotropajný význam: chráni dieťa pred urieknutím.",
+  "tip": "Odborné slovo z dejín umenia a národopisu. Hovorí sa o apotropajnom význame, geste alebo predmete. V rozhovore stačí „ochranný“."
  }
 ]

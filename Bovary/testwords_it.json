@@ -27,71 +27,196 @@
  {
   "word": "Pusillanime",
   "level": 1,
-  "definition": "Privo di coraggio, vile.",
-  "etymology": "Dal latino pusillus, «piccolissimo», e animus, «animo».",
-  "story": "Alla lettera «dall'animo piccolo»: l'esatto contrario di magnanimo, «dall'animo grande»."
+  "definition": "Che manca di coraggio e si tira indietro davanti a ogni rischio o responsabilità.",
+  "etymology": "Dal latino tardo «pusillanimis», unione di «pusillus», piccolissimo, e «animus», animo. È il rovescio di «magnanimo», dall'animo grande.",
+  "story": "Don Abbondio, nei «Promessi sposi», è forse il pusillanime più famoso d'Italia. Per paura di due sgherri rifiuta di sposare Renzo e Lucia. Quando il cardinale Federigo Borromeo gliene chiede conto, si difende così: «Il coraggio, uno non se lo può dare».",
+  "example": "Il suo silenzio pusillanime lasciò il collega a difendersi da solo.",
+  "tip": "È più severo di «timido» o «pauroso»: contiene un giudizio morale. Vale anche come nome, «un pusillanime», e il difetto si chiama «pusillanimità».",
+  "parts": [
+   {
+    "word": "pusillus",
+    "note": "In latino «piccolissimo, meschino»: un diminutivo che rimpicciolisce qualcosa di già piccolo."
+   },
+   {
+    "word": "animus",
+    "note": "L'animo, cioè il coraggio e la forza di volontà. Lo ritrovi in «magnanimo» e «unanime»."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Laconico",
   "level": 1,
-  "definition": "Che si esprime con pochissime parole.",
-  "etymology": "Dalla Laconia, la regione di Sparta.",
-  "story": "Filippo di Macedonia minacciò Sparta: «Se invado la Laconia, raderò al suolo la vostra città». Gli Spartani risposero con una parola sola: «Se»."
+  "definition": "Che dice tutto in pochissime parole, a volte con una certa freddezza.",
+  "etymology": "Dal greco «lakōnikós», «della Laconia», la regione di Sparta. I suoi abitanti erano famosi perché parlavano poco e colpivano nel segno.",
+  "story": "Filippo II di Macedonia, padrone di quasi tutta la Grecia, avrebbe mandato a dire a Sparta: «Se entro in Laconia, raderò al suolo la vostra città». Gli Spartani risposero con una parola sola: «Se». L'aneddoto lo racconta Plutarco, quattro secoli più tardi.",
+  "example": "Alla mia lunga lettera rispose con un laconico «va bene».",
+  "tip": "Si dice di persone, di risposte, di messaggi. Non equivale a «conciso»: chi è conciso è chiaro e breve, chi è laconico può anche sembrare scostante."
  },
  {
   "word": "Atrabiliare",
   "level": 1,
-  "definition": "Di umore cupo e irascibile.",
-  "etymology": "Dal latino atra bilis, «bile nera».",
-  "story": "La medicina antica credeva che un eccesso di bile nera rendesse tristi e collerici."
+  "definition": "Di umore nero, sempre cupo e pronto ad arrabbiarsi.",
+  "etymology": "Dal latino «atra bilis», «bile nera»: uno dei liquidi che, secondo i medici antichi, decidevano il carattere. «Malinconia» dice la stessa cosa in greco.",
+  "story": "Nel 1666 Molière porta in scena a Parigi «Il misantropo»: Alceste, disgustato dall'ipocrisia dei salotti, litiga con tutti e vorrebbe andare a vivere in un deserto. Il primo sottotitolo previsto era «L'atrabiliare innamorato». Il pubblico capiva subito: troppa bile nera.",
+  "example": "Era un critico atrabiliare, capace di stroncare un libro per una virgola.",
+  "tip": "Parola rara e letteraria, spesso usata con ironia. Non cambia al maschile e al femminile: «un vecchio atrabiliare», «una zia atrabiliare».",
+  "parts": [
+   {
+    "word": "atra",
+    "note": "In latino «nera», ma di un nero opaco e funesto. Ha la stessa radice di «atroce»."
+   },
+   {
+    "word": "bilis",
+    "note": "La bile, il liquido amaro prodotto dal fegato. Ancora oggi chi si arrabbia «si rode il fegato»."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Ineffabile",
   "level": 1,
-  "definition": "Che non si può esprimere a parole.",
-  "etymology": "Dal latino ineffabilis, «che non si può dire».",
-  "story": "Si disse prima del nome di Dio, che non andava pronunciato. Dante lo usa per la visione del Paradiso."
+  "definition": "Così grande o così bello che nessuna parola riesce a dirlo.",
+  "etymology": "Dal latino «ineffabilis», formato da «in-», «non», e dal verbo «effari», «dire, pronunciare». È parente di «favola» e di «fama».",
+  "story": "In cima al Paradiso Dante sente cantare tutto il cielo, e gli sembra «un riso dell'universo». Le parole non bastano più e il poeta può solo esclamare: «Oh gioia! oh ineffabile allegrezza!». È il canto ventisettesimo, a un passo dalla visione di Dio.",
+  "example": "Provò un'ineffabile tenerezza nel rivedere quella casa.",
+  "tip": "Si usa anche per scherzo, di una persona impossibile da descrivere: «l'ineffabile ragioniere». Non confonderlo con «infallibile», che non sbaglia mai.",
+  "parts": [
+   {
+    "word": "in-",
+    "note": "«Non», come in «invisibile» o «incredibile»."
+   },
+   {
+    "word": "effabilis",
+    "note": "«Che si può dire», dal verbo latino «fari», «parlare». L'«infante», alla lettera, è chi non parla ancora."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Sicofante",
   "level": 1,
-  "definition": "Delatore, calunniatore.",
-  "etymology": "Dal greco sykophántes, «colui che mostra il fico».",
-  "story": "Ad Atene era un accusatore di professione. Perché il fico? Ne discutevano già gli antichi greci."
+  "definition": "Chi denuncia o calunnia gli altri per ricavarne un vantaggio.",
+  "etymology": "Dal greco «sykophántēs», alla lettera «colui che mostra i fichi». Già gli antichi discutevano sul perché: forse denunciava chi li esportava di nascosto o chi li rubava.",
+  "story": "Ad Atene non c'era un pubblico ministero: qualunque cittadino poteva accusare un altro e, in certi processi, intascare una parte della multa. Nel 425 a.C. Aristofane si vendica in teatro: un sicofante viene impacchettato nella paglia come un vaso e spedito in Beozia.",
+  "example": "Nel regime prosperavano i sicofanti, pronti a vendere un vicino per un favore.",
+  "tip": "Parola colta e sprezzante. Attenzione all'inglese: «sycophant» non è il delatore, ma l'adulatore, chi lusinga i potenti.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "In greco «fico», il frutto. È anche nel nome del sicomoro, un albero parente del fico."
+   },
+   {
+    "word": "phaínein",
+    "note": "«Mostrare, far apparire»: la stessa radice di «fenomeno», ciò che si mostra."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petricore",
   "level": 2,
-  "definition": "L'odore della pioggia sulla terra asciutta.",
-  "etymology": "Dal greco petra, «pietra», e ichor, il sangue degli dèi.",
-  "story": "Due chimici australiani lo coniarono nel 1964, scoprendo l'olio che le pietre trattengono e che la pioggia libera."
+  "definition": "L'odore che sale dalla terra asciutta quando arrivano le prime gocce di pioggia.",
+  "etymology": "Parola inventata in inglese, «petrichor», unendo due parole greche: «pétra», pietra, e «ichṓr», il liquido che scorreva al posto del sangue nelle vene degli dèi.",
+  "story": "Nel 1964 due chimici australiani, Isabel Joy Bear e Richard Thomas, riscaldano delle rocce secche e ne ricavano un olio giallastro. È lui: durante la siccità le pietre assorbono sostanze delle piante, che la pioggia poi libera nell'aria. All'odore senza nome danno un nome.",
+  "example": "Dopo due mesi di siccità, il petricore entrò dalle finestre prima ancora del temporale.",
+  "tip": "È maschile: «il petricore». La parola è giovane e ancora rara, quindi conviene spiegarla la prima volta che la si usa.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "In greco «roccia, pietra». È anche in «petrolio», l'olio di pietra, e nel nome Pietro."
+   },
+   {
+    "word": "ichṓr",
+    "note": "Nei poemi di Omero, il sangue degli dèi: un liquido speciale, perché gli dèi non mangiano pane e non bevono vino."
+   }
+  ],
+  "join": "+",
+  "image": "petrichor",
+  "image_caption": "Un acquazzone in giardino: è l'ora del petricore · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Callipigia",
   "level": 2,
-  "definition": "Dalle belle natiche.",
-  "etymology": "Dal greco kallos, «bellezza», e pygé, «natiche».",
-  "story": "Una statua antica del museo di Napoli si chiama Venere Callipigia: solleva la veste per guardarsi."
+  "definition": "Dalle belle natiche: si dice soprattutto di una celebre statua di Venere.",
+  "etymology": "Dal greco «kallípygos», unione di «kállos», bellezza, e «pygḗ», natiche. Era un titolo della dea Afrodite, la Venere dei Romani.",
+  "story": "Ateneo di Naucrati racconta di due sorelle di campagna che, per decidere chi avesse il sedere più bello, chiesero un parere a un passante. Finì con due matrimoni ricchi, e le ragazze, riconoscenti, avrebbero dedicato a Siracusa un tempio ad Afrodite callipigia.",
+  "example": "Al museo di Napoli i visitatori girano intorno alla Venere Callipigia per ammirarla dal lato giusto.",
+  "tip": "Il maschile è «callipigio». È una parola dotta per una cosa che dotta non è: proprio per questo si usa quasi sempre con un sorriso.",
+  "parts": [
+   {
+    "word": "kállos",
+    "note": "In greco «bellezza». Lo ritrovi in «calligrafia», la bella scrittura."
+   },
+   {
+    "word": "pygḗ",
+    "note": "In greco «natiche». In italiano sopravvive quasi soltanto qui."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Atarassia",
   "level": 2,
-  "definition": "Serenità dell'animo, libero da ogni turbamento.",
-  "etymology": "Dal greco ataraxía, «assenza di agitazione».",
-  "story": "Era l'ideale di epicurei e stoici: che nulla di esterno possa turbarti."
+  "definition": "Pace dell'animo che nessuna paura e nessun desiderio riescono a turbare.",
+  "etymology": "Dal greco «ataraxía», «assenza di turbamento». Per Epicuro era una parte essenziale della felicità; la cercavano, per altre strade, anche gli scettici e gli stoici.",
+  "story": "Una nave è in balìa della tempesta e i passeggeri tremano. Il filosofo Pirrone, tranquillo, indica un maialino che a bordo continua a mangiare: ecco, dice, la calma che il saggio dovrebbe avere. L'atarassia è questo: non smettere di vivere, smettere di agitarsi.",
+  "example": "Accolse la notizia con un'atarassia che irritò tutti i presenti.",
+  "tip": "Non è «apatia»: l'apatico non prova interesse per nulla, chi ha raggiunto l'atarassia è sereno. La forza sta nella calma, non nell'indifferenza.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "In greco «senza», come in «anonimo», senza nome, o «ateo», senza dio."
+   },
+   {
+    "word": "táraxis",
+    "note": "«Agitazione, scompiglio»: in origine anche quello dell'acqua smossa, che diventa torbida."
+   }
+  ],
+  "join": "+",
+  "image": "epicurus",
+  "image_caption": "Busto di Epicuro, il filosofo dell'atarassia"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Parola attestata una sola volta in un testo o in una lingua.",
-  "etymology": "Dal greco hápax legómenon, «detto una sola volta».",
-  "story": "Nei poemi di Omero ce ne sono centinaia: il loro senso si indovina solo dal contesto."
+  "definition": "Parola che compare una volta sola in un'opera, in un autore o in un'intera lingua.",
+  "etymology": "Abbreviazione del greco «hápax legómenon», «detto una volta sola». Lo usano gli studiosi di testi antichi, per i quali ogni hapax è un piccolo enigma.",
+  "story": "Dante ne ha inventati di splendidi. Nel Paradiso dice a un'anima: «s'io m'intuassi, come tu t'inmii», cioè se io entrassi in te come tu entri in me. Due verbi creati per un solo verso, nel canto nono, e mai più ripresi nel poema.",
+  "example": "Quel termine è un hapax: senza altri esempi, gli studiosi discutono ancora sul significato.",
+  "tip": "È maschile e invariabile: «un hapax», «due hapax». L'accento cade sulla prima sillaba e, in italiano, l'h non si sente.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "In greco «una volta sola»."
+   },
+   {
+    "word": "legómenon",
+    "note": "«Detto», dal verbo «légein», dire, parente di «dialogo» e «prologo»."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Palinsesto",
   "level": 2,
-  "definition": "Manoscritto su cui si scrisse dopo averne raschiato il testo precedente.",
-  "etymology": "Dal greco palímpsestos, «raschiato di nuovo».",
-  "story": "I monaci raschiavano vecchie pergamene per riusarle. Nel 1906, sotto un libro di preghiere, riapparve un'opera perduta di Archimede."
+  "definition": "Manoscritto da cui si è cancellato un primo testo per scriverne sopra un altro. Oggi, il programma delle trasmissioni di una rete.",
+  "etymology": "Dal greco «palímpsēstos», «raschiato di nuovo». La pergamena costava cara: invece di buttare un vecchio libro, se ne grattavano via le parole.",
+  "story": "Roma, 1819. Nella Biblioteca Vaticana Angelo Mai esamina un commento ai Salmi di sant'Agostino. Sotto, quasi invisibile, scorge un'altra scrittura: è la «Repubblica» di Cicerone, creduta perduta da secoli. Entusiasta, il giovane Leopardi gli dedica una poesia.",
+  "example": "La città è un palinsesto: sotto ogni piazza se ne intravede una più antica.",
+  "tip": "Alla radio e in tv il palinsesto è la griglia dei programmi, scritta e riscritta di continuo. In senso figurato si dice di tutto ciò che lascia affiorare strati precedenti.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "In greco «di nuovo», come in «palindromo», la parola che si legge anche al contrario."
+   },
+   {
+    "word": "psên",
+    "note": "«Raschiare, grattare»: quello che i copisti facevano con una lama o con la pietra pomice."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Il palinsesto di Archimede: sotto le preghiere medievali riaffiorano un testo più antico e figure di geometria · Matthew Kon"
  }
 ]

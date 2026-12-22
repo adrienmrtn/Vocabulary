@@ -1,8 +1,19 @@
 {
  "expression": "Kantaa kortensa kekoon",
- "meaning": "Tehdä oma osuutensa yhteisen asian hyväksi.",
- "origin": "Ilmaus tulee muurahaisista: jokainen muurahainen kantaa pienen korren tai neulasen yhteiseen kekoon.",
- "story": "Yksi korsi ei paljon paina, mutta tuhansien muurahaisten korsista kasvaa metsään kokonainen keko. Samoin pienetkin teot rakentavat yhdessä jotain suurta.",
+ "meaning": "Tehdä oma pieni osuutensa yhteisen asian hyväksi, yhdessä muiden kanssa.",
+ "parts": [
+  {
+   "word": "Korsi",
+   "note": "Ohut kuivunut heinän tai viljan varsi. Yksinään se ei paina juuri mitään eikä siitä ole kenellekään iloa."
+  },
+  {
+   "word": "Keko",
+   "note": "Muurahaisten pesä metsässä: suuri kasa neulasia ja korsia, jonka tuhannet pienet kantajat ovat koonneet pala palalta."
+  }
+ ],
+ "join": "+",
+ "origin": "Kuva on lainattu muurahaisilta, joita Suomen metsissä näkee kaikkialla. Sanonta on vanha ja yleinen, mutta sen ensimmäistä käyttäjää ei tunneta.",
+ "story": "Kesäpäivä havumetsässä. Polun yli kulkee muurahaisten jono. Yksi niistä raahaa kortta, joka on sitä itseään monta kertaa pidempi. Se kompuroi, kääntyy, yrittää uudelleen ja katoaa lopulta kekoon.\n\nYksi korsi ei muuta mitään. Mutta kun jokainen tuo omansa, keko voi kasvaa ihmisen korkuiseksi. Siksi samaa sanotaan talkoista, keräyksistä ja kaikesta, missä moni tekee vähän.",
  "example": "Jokainen voi kantaa kortensa kekoon lajittelemalla jätteensä.",
- "tip": "Sävy on myönteinen ja vaatimaton: korostetaan, että oma osuus on pieni mutta tärkeä."
+ "tip": "Omistusliite vaihtuu tekijän mukaan: kannan korteni kekoon, kannoimme kortemme kekoon. Sävy on lämmin ja vaatimaton, joten sanonta sopii hyvin omasta avusta puhumiseen."
 }

@@ -37,7 +37,14 @@
     "type": "text",
     "text": "En el mismo discurso pide que la ley primera de la república sea el culto a la dignidad plena del hombre. Martí murió en combate en 1895, sin ver la independencia de Cuba."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 de noviembre de 1891",
+   "place": "Liceo Cubano, Tampa, Florida",
+   "work": "Discurso en el Liceo Cubano",
+   "audience": "Emigrados cubanos, muchos de ellos tabaqueros",
+   "scene": "Invitado por los clubes de emigrados, Martí llega a una ciudad donde pocos lo han oído hablar. Años atrás se había distanciado de los jefes militares de la independencia, y ahora necesita que todos vuelvan a confiar unos en otros."
+  }
  },
  {
   "id": "marti-nuestra-america",
@@ -73,7 +80,14 @@
     "type": "text",
     "text": "Martí pedía conocer la historia y la geografía propias antes que las de Europa. Por eso el ensayo se sigue leyendo en las escuelas de toda la región."
    }
-  ]
+  ],
+  "context": {
+   "date": "Enero de 1891",
+   "place": "Nueva York",
+   "work": "«Nuestra América», La Revista Ilustrada de Nueva York",
+   "audience": "Los lectores hispanoamericanos",
+   "scene": "Martí vive exiliado en Nueva York, donde trabaja como periodista y cónsul. Ha seguido de cerca la conferencia de Washington, en la que Estados Unidos quiso ampliar su influencia sobre el continente, y escribe para alertar a los vecinos del sur."
+  }
  },
  {
   "id": "juarez-respeto",
@@ -109,7 +123,14 @@
     "type": "text",
     "text": "La máxima está grabada hoy en edificios públicos y se aprende de memoria en las escuelas mexicanas. Poca gente recuerda el resto del manifiesto."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 de julio de 1867",
+   "place": "Ciudad de México",
+   "work": "Manifiesto a la nación",
+   "audience": "Los mexicanos",
+   "scene": "El presidente regresa a la capital después de cuatro años de gobierno itinerante, perseguido hasta la frontera norte. Tiene que elegir entre la venganza y la ley frente a quienes apoyaron al imperio, y explicar esa elección al país."
+  }
  },
  {
   "id": "bolivar-jamaica",
@@ -151,7 +172,14 @@
     "type": "text",
     "text": "En la misma carta duda de que esa unión sea posible y prevé repúblicas separadas. La historia le dio la razón al Bolívar pesimista."
    }
-  ]
+  ],
+  "context": {
+   "date": "6 de septiembre de 1815",
+   "place": "Kingston, Jamaica",
+   "work": "Carta de Jamaica",
+   "audience": "Un caballero inglés, identificado como Henry Cullen",
+   "scene": "Derrotado y refugiado en una isla británica, Bolívar busca apoyo para volver a la guerra mientras España recupera sus colonias. Una pregunta de cortesía le da pie para examinar, región por región, el porvenir del continente."
+  }
  },
  {
   "id": "sanmartin-libres",
@@ -187,7 +215,14 @@
     "type": "text",
     "text": "==El imperativo en primera persona del plural, «seamos»==, incluye al que habla: es una **exhortación**, no una orden."
    }
-  ]
+  ],
+  "context": {
+   "date": "27 de julio de 1819",
+   "place": "Mendoza",
+   "work": "Orden general al Ejército de los Andes",
+   "audience": "Los soldados del Ejército de los Andes",
+   "scene": "San Martín ya ha cruzado los Andes y prepara la campaña del Perú, pero falta dinero y se teme una nueva expedición española. Pide a sus hombres que sigan aunque no haya paga ni uniformes. La orden se conoce por copias y su texto se ha discutido."
+  }
  },
  {
   "id": "morelos-sentimientos",
@@ -223,7 +258,14 @@
     "type": "text",
     "text": "Morelos fue capturado y fusilado en 1815. Su programa inspiró las constituciones mexicanas posteriores."
    }
-  ]
+  ],
+  "context": {
+   "date": "14 de septiembre de 1813",
+   "place": "Chilpancingo",
+   "work": "Sentimientos de la Nación, punto 12",
+   "audience": "Los diputados del Congreso insurgente",
+   "scene": "El cura que dirige la insurgencia tras la muerte de Hidalgo controla buena parte del sur. Quiere que la guerra tenga un gobierno y un programa, y entrega al Congreso una lista de principios para el país que aún no existe."
+  }
  },
  {
   "id": "sarmiento-ideas",
@@ -259,7 +301,14 @@
     "type": "text",
     "text": "*Facundo* abre con una invocación célebre a la sombra del caudillo Facundo Quiroga, para que explique la vida secreta de un pueblo. ==Hablarle a un muerto como si oyera== se llama **apóstrofe**."
    }
-  ]
+  ],
+  "context": {
+   "date": "1840; publicada en 1845",
+   "place": "Baños de Zonda, San Juan, Argentina",
+   "work": "Facundo, advertencia del autor",
+   "audience": "Los partidarios de Rosas en San Juan",
+   "scene": "Golpeado por los hombres del gobierno y expulsado de su provincia, el maestro y periodista deja un mensaje en francés que sus perseguidores no saben leer. La escena la cuenta él mismo, cinco años después, desde Chile."
+  }
  },
  {
   "id": "allende-alamedas",
@@ -299,7 +348,14 @@
     "type": "text",
     "text": "Allende murió ese mismo día en el palacio. La dictadura duró diecisiete años; la frase de las alamedas se repitió en cada marcha por la democracia."
    }
-  ]
+  ],
+  "context": {
+   "date": "11 de septiembre de 1973",
+   "place": "Palacio de La Moneda, Santiago de Chile",
+   "work": "Último mensaje, por Radio Magallanes",
+   "audience": "Los chilenos que escuchan la radio",
+   "scene": "El presidente habla por teléfono con la emisora, acompañado por unos pocos leales. Los militares le exigen la rendición y han anunciado que bombardearán el palacio; otras radios ya fueron silenciadas y la señal puede cortarse."
+  }
  },
  {
   "id": "evita-honores",
@@ -334,7 +390,14 @@
     "type": "text",
     "text": "==La oposición entre honores y lucha== es una **antítesis**: deja el cargo y conserva el combate. Eva Perón murió en julio de 1952, a los 33 años."
    }
-  ]
+  ],
+  "context": {
+   "date": "31 de agosto de 1951",
+   "place": "Buenos Aires",
+   "work": "Mensaje radial de renuncia a la candidatura",
+   "audience": "Los oyentes de la cadena nacional",
+   "scene": "Nueve días antes, una multitud le había exigido que aceptara la vicepresidencia, y los mandos militares se oponían. Eva Perón anuncia por radio su decisión. La frase del título resume el mensaje; su texto exacto varía según las fuentes."
+  }
  },
  {
   "id": "garciamarquez-soledad",
@@ -376,7 +439,14 @@
     "type": "text",
     "text": "==La última frase contradice la última línea de su novela==, donde las estirpes condenadas no tenían segunda oportunidad. Retomar un texto propio para darle la vuelta es una forma de **intertextualidad**."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 de diciembre de 1982",
+   "place": "Estocolmo",
+   "work": "Discurso de aceptación del premio Nobel",
+   "audience": "La Academia Sueca y sus invitados",
+   "scene": "El novelista colombiano, que vive en México, es el cuarto latinoamericano que recibe el premio de Literatura. Son años de dictaduras en el Cono Sur y de guerra en Centroamérica, y decide hablar de eso antes que de sus libros."
+  }
  },
  {
   "id": "neruda-paciencia",
@@ -418,7 +488,14 @@
     "type": "text",
     "text": "==«Ardiente paciencia»== une dos ideas que parecen opuestas, el fuego y la espera. Esa unión se llama **oxímoron**. Antonio Skármeta tomó la expresión como título de una novela."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 de diciembre de 1971",
+   "place": "Estocolmo",
+   "work": "Hacia la ciudad espléndida, discurso del Nobel",
+   "audience": "La Academia Sueca y sus invitados",
+   "scene": "El poeta, enfermo, representa en Francia al gobierno de Salvador Allende, elegido un año antes. Ante la Academia recuerda la huida a caballo que lo llevó por los Andes hacia Argentina cuando el gobierno chileno lo perseguía, en 1949."
+  }
  },
  {
   "id": "lincoln-gettysburg",
@@ -486,7 +563,14 @@
     "type": "text",
     "text": "Dos horas de elocuencia se olvidaron, y tres preposiciones se quedaron."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 de noviembre de 1863",
+   "place": "Cementerio Nacional de los Soldados, Gettysburg, Pensilvania",
+   "work": "Inauguración del cementerio militar",
+   "audience": "La multitud reunida para honrar a los soldados de la Unión",
+   "scene": "En plena guerra de Secesión, el presidente acude como invitado secundario a la ceremonia. Algunas tumbas aún están por terminar, la guerra no está ganada y hay que decir para qué han muerto esos hombres."
+  }
  },
  {
   "id": "truth-akron",
@@ -549,7 +633,14 @@
     "type": "text",
     "text": "Conviene leer la frase famosa sabiendo de quién es la pluma."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 de mayo de 1851",
+   "place": "Akron, Ohio",
+   "work": "Convención por los derechos de la mujer de Ohio",
+   "audience": "Asistentes a la convención, entre ellos varios pastores",
+   "scene": "Una antigua esclava, predicadora y abolicionista, pide la palabra en una sala donde se discute si las mujeres merecen derechos. Habla sin texto; lo que leemos depende de lo que otros anotaron o recordaron."
+  }
  },
  {
   "id": "cicero-catiline",
@@ -607,7 +698,14 @@
     "type": "text",
     "text": "Un pintor italiano de 1888 y un orador romano de hace más de dos mil años dicen lo mismo: se puede hablar ante mil personas y apuntar a una."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 de noviembre de 63 a. C.",
+   "place": "Templo de Júpiter Estátor, Roma",
+   "work": "Primera Catilinaria",
+   "audience": "El Senado romano, con Catilina presente",
+   "scene": "El cónsul ha reunido al Senado de urgencia, en un templo vigilado. Sabe que hay una conjura en marcha, pero le faltan pruebas para detener a su jefe, que se ha atrevido a acudir: tiene que forzarlo a marcharse."
+  }
  },
  {
   "id": "hugo-misere",
@@ -666,7 +764,14 @@
     "type": "text",
     "text": "Trece años después, en 1862, publicó *Los miserables*. Ahí la misma palabra pasó a ser el título de una novela."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 de julio de 1849",
+   "place": "Asamblea Legislativa, Palacio Borbón, París",
+   "work": "Debate sobre la asistencia pública",
+   "audience": "Los diputados, con mayoría conservadora",
+   "scene": "El poeta más célebre de Francia se sienta entre los conservadores del partido del orden. Pide a esa mayoría leyes contra la pobreza extrema, y sus propios compañeros de bancada empiezan a verlo como un extraño."
+  }
  },
  {
   "id": "danton-audace",
@@ -734,7 +839,14 @@
     "type": "text",
     "text": "En el zócalo de su estatua del cruce del Odéon, en París (1891), está grabada la frase. Tres veces la misma palabra, y todavía se lee desde la calle."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 de septiembre de 1792",
+   "place": "Asamblea Legislativa, París",
+   "work": "Discurso sobre la defensa de la patria",
+   "audience": "Los diputados de la Asamblea",
+   "scene": "El ministro de Justicia habla a una ciudad que espera al ejército prusiano de un día para otro. Algunos miembros del gobierno piensan en abandonar París; él quiere que todos se queden y tomen las armas."
+  }
  },
  {
   "id": "elizabeth-tilbury",
@@ -802,7 +914,14 @@
     "type": "text",
     "text": "Hay discursos que valen más por lo que se atreven a nombrar que por lo que prometen."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 de agosto de 1588 (calendario juliano)",
+   "place": "Campamento de Tilbury, a orillas del Támesis",
+   "work": "Arenga a las tropas de Tilbury",
+   "audience": "Los soldados reunidos contra la invasión española",
+   "scene": "La reina visita a unas tropas que aún esperan el desembarco enemigo. Sus consejeros temen por su seguridad entre tanta gente armada, y ella debe convencer a los soldados de que puede encabezar una guerra."
+  }
  },
  {
   "id": "douglass-fourth",
@@ -872,7 +991,14 @@
     "type": "text",
     "text": "Dos frases bastan para oír toda la distancia entre dos palabras pequeñas."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 de julio de 1852",
+   "place": "Corinthian Hall, Rochester, Nueva York",
+   "work": "Conmemoración del Día de la Independencia",
+   "audience": "Entre 500 y 600 personas, invitadas por abolicionistas",
+   "scene": "Douglass, nacido esclavo, es ya director de periódico y uno de los oradores más conocidos del país. Dos años antes, una ley ha obligado a los estados del norte a devolver a los fugitivos, y a él le piden que celebre la libertad."
+  }
  },
  {
   "id": "jaures-jeunesse",
@@ -939,7 +1065,14 @@
     "type": "text",
     "text": "Aquel día de 1903 solo hablaba a los chavales de un liceo, y dejó una definición."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 de julio de 1903",
+   "place": "Liceo de Albi, Tarn, Francia",
+   "work": "Discurso a la juventud, en la entrega de premios",
+   "audience": "Los alumnos del liceo, sus familias y sus profesores",
+   "scene": "El líder socialista vuelve como invitado de honor a la escuela donde enseñó de joven. Ante unos adolescentes que terminan el año escolar, habla de la república, de la paz y de lo que se puede pedir a una vida corriente."
+  }
  },
  {
   "id": "joseph-surrender",
@@ -1006,7 +1139,14 @@
     "type": "text",
     "text": "Aun así, lo que nos ha llegado es una forma: frases que caben en un respiro."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 de octubre de 1877",
+   "place": "Montañas Bear Paw, Montana",
+   "work": "Rendición de los nez percé",
+   "audience": "El coronel Nelson Miles y el general Oliver Howard",
+   "scene": "Tras cinco días de asedio bajo la nieve, uno de los jefes nez percé entrega las armas muy cerca de la frontera. Varios de los otros jefes han muerto y parte de su gente se ha dispersado sin abrigo por las colinas."
+  }
  },
  {
   "id": "antony-caesar",
@@ -1072,7 +1212,13 @@
     "type": "text",
     "text": "La obra se imprimió en 1623, y esa sola frase sigue aún en boca de quien quiere decir lo contrario de lo que dice."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "work": "Julio César, acto III, escena 2",
+   "audience": "En la obra, la plebe de Roma reunida en el Foro",
+   "scene": "César acaba de ser asesinado y su amigo Marco Antonio recibe permiso para hablar en el funeral. La multitud está de parte de los asesinos, y él ha prometido no acusarlos: cada palabra puede costarle la vida."
+  }
  },
  {
   "id": "pericles-funeral",
@@ -1142,7 +1288,14 @@
     "type": "text",
     "text": "Al verano siguiente, la peste llegó a Atenas, y Pericles murió en 429 a. C. La frase sobrevivió a la ciudad que elogiaba."
    }
-  ]
+  ],
+  "context": {
+   "date": "Invierno de 431 a. C.",
+   "place": "Cementerio público, Atenas",
+   "work": "Discurso fúnebre (Tucídides, II, 35-46)",
+   "audience": "Ciudadanos, extranjeros y familias de los caídos",
+   "scene": "El dirigente más influyente de Atenas despide a los primeros muertos de una guerra que él mismo ha defendido. Debe consolar a las familias y convencer a la ciudad de que siga luchando. Tucídides escribió el texto que leemos."
+  }
  },
  {
   "id": "socrates-apology",
@@ -1208,7 +1361,14 @@
     "type": "text",
     "text": "Un último apunte: Platón estuvo presente y escribió el texto más tarde. También Jenofonte escribió una Apología de Sócrates, con un discurso distinto. El Sócrates que habla aquí es el de Platón."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 a. C.",
+   "place": "Tribunal popular, Atenas",
+   "work": "Apología de Sócrates, de Platón",
+   "audience": "Unos 500 jurados elegidos por sorteo",
+   "scene": "Un filósofo de setenta años se defiende solo, sin discurso preparado por un profesional, en una ciudad que acaba de salir de una derrota y de una tiranía. Se juega la vida; el relato es de su discípulo Platón."
+  }
  },
  {
   "id": "hortensia-forum",
@@ -1275,7 +1435,14 @@
     "type": "text",
     "text": "En español, la idea de cargas iguales y derechos iguales tiene su momento famoso en 1931, cuando Clara Campoamor defendió el voto de las mujeres en las Cortes. Los argumentos eran otros, pero la pregunta de fondo la había planteado Hortensia dos mil años antes."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 a. C.",
+   "place": "Foro romano, Roma",
+   "work": "Protesta contra el tributo impuesto a las mujeres ricas",
+   "audience": "Octaviano, Antonio y Lépido, ante la multitud",
+   "scene": "Ningún abogado ha querido defender a las afectadas, así que la hija de un orador célebre habla en su nombre. Se enfrenta a tres hombres que han hecho matar a sus rivales. El discurso nos llega reescrito por Apiano."
+  }
  },
  {
   "id": "tariq-sea",
@@ -1341,7 +1508,14 @@
     "type": "text",
     "text": "Probablemente nunca se dijo en aquella orilla, pero resume tan bien la situación que ya casi nadie cuenta el cruce sin ella."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Costa del estrecho de Gibraltar, según la tradición",
+   "work": "Nafh al-Tib, de al-Maqqari (hacia 1630)",
+   "audience": "Los soldados de Tariq, en su mayoría bereberes",
+   "scene": "Un ejército recién llegado de África espera al del rey visigodo Rodrigo, mucho más numeroso según los cronistas. La arenga se atribuye al general, pero los relatos más antiguos de la conquista no la mencionan."
+  }
  },
  {
   "id": "luther-worms",
@@ -1409,7 +1583,14 @@
     "type": "text",
     "text": "La frase que todos conocen, «Aquí estoy, no puedo hacer otra cosa», no figura en las actas de la sesión, y aparece en una versión impresa en Wittenberg poco después. La mayoría de los historiadores la tratan como un añadido: la leyenda se quedó con la pose y olvidó el método."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 de abril de 1521",
+   "place": "Palacio episcopal, Worms",
+   "work": "Dieta de Worms",
+   "audience": "Carlos V, los príncipes y los prelados del Imperio",
+   "scene": "El monje ha tenido un día para decidir si reniega de sus libros. Un siglo antes, Jan Hus también había viajado con salvoconducto a un concilio, y acabó en la hoguera: Lutero sabe lo que puede costarle la respuesta."
+  }
  },
  {
   "id": "vieira-fish",
@@ -1481,7 +1662,14 @@
     "type": "text",
     "text": "Los colonos lo entendieron muy bien. En 1661 expulsaron a Vieira y a los jesuitas de Maranhão."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 de junio de 1654",
+   "place": "São Luís do Maranhão, Brasil",
+   "work": "Sermón de San Antonio a los peces",
+   "audience": "Los colonos portugueses de Maranhão",
+   "scene": "El jesuita más famoso del imperio portugués predica en la fiesta de san Antonio ante quienes viven del trabajo de los indígenas. Está a punto de embarcar en secreto para pedir al rey que los proteja, y elige no acusar de frente."
+  }
  },
  {
   "id": "henry-liberty",
@@ -1542,7 +1730,14 @@
     "type": "text",
     "text": "Sus resoluciones se aprobaron por un margen estrecho, y los combates de Lexington y Concord llegaron menos de cuatro semanas después. Las palabras pueden ser de Wirt, pero el dilema ya había hecho su trabajo."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 de marzo de 1775",
+   "place": "Iglesia de San Juan, Richmond, Virginia",
+   "work": "Segunda Convención de Virginia",
+   "audience": "Delegados de Virginia, entre ellos Washington y Jefferson",
+   "scene": "Un abogado conocido por su elocuencia pide armar a la milicia, mientras muchos delegados confían todavía en un acuerdo con el rey. No quedó ninguna transcripción: William Wirt reconstruyó el discurso décadas después."
+  }
  },
  {
   "id": "mirabeau-bayonets",
@@ -1614,7 +1809,14 @@
     "type": "text",
     "text": "El 27 de junio el rey cede y ordena a nobleza y clero que se unan a la Asamblea. Los rostros están en bronce, pero las palabras exactas no están en ninguna parte."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 de junio de 1789",
+   "place": "Sala de los Menus-Plaisirs, Versalles",
+   "work": "Respuesta al marqués de Dreux-Brézé",
+   "audience": "Los diputados del Tercer Estado y el enviado del rey",
+   "scene": "Un noble elegido por el pueblo llano contesta al enviado de Luis XVI, que viene a hacer desalojar la sala. Si los diputados salen, la joven Asamblea Nacional se acaba ese mismo día. Las versiones de la réplica no coinciden."
+  }
  },
  {
   "id": "robespierre-death-penalty",
@@ -1680,7 +1882,14 @@
     "type": "text",
     "text": "En España, la Constitución de 1978 abolió la pena de muerte salvo en tiempos de guerra, y el Código Penal Militar de 1995 cerró esa excepción. Francia, por su parte, no la abolió hasta el 9 de octubre de 1981."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 de mayo de 1791",
+   "place": "Asamblea Constituyente, París",
+   "work": "Debate sobre la pena de muerte",
+   "audience": "Los diputados que redactan el nuevo Código Penal",
+   "scene": "Todavía no hay Terror ni república. Un abogado de Arrás, minoritario en la Asamblea, interviene cuando se decide qué castigos conservará la nueva Francia, y defiende una abolición que casi ningún país ha intentado."
+  }
  },
  {
   "id": "napoleon-fontainebleau",
@@ -1746,7 +1955,14 @@
     "type": "text",
     "text": "El texto es incierto, y el gesto es lo único en que coinciden todos los relatos, y lo que Vernet fijó. Fue una despedida a medias: once meses después Napoleón desembarcaba en Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 de abril de 1814",
+   "place": "Patio del Caballo Blanco, palacio de Fontainebleau",
+   "work": "Los adioses a la Vieja Guardia",
+   "audience": "Los soldados de la Guardia y los comisarios aliados",
+   "scene": "El emperador vencido está por partir hacia una pequeña isla del Mediterráneo. Antes de subir al carruaje se despide de los veteranos que le fueron más fieles. Las versiones de sus palabras varían según los testigos."
+  }
  },
  {
   "id": "bolivar-angostura",
@@ -1809,7 +2025,14 @@
     "type": "text",
     "text": "Esa es la propiedad de una máxima: no lleva firma, así que también juzga a su autor. Es lo que pasa con muchos refranes que repetimos sin saber de quién son."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 de febrero de 1819",
+   "place": "Angostura, hoy Ciudad Bolívar, Venezuela",
+   "work": "Discurso de Angostura",
+   "audience": "Los diputados del segundo Congreso de Venezuela",
+   "scene": "En plena guerra contra España, el jefe del ejército devuelve el mando a un Congreso que apenas controla una parte del país. Quiere fijar de antemano qué clase de república saldrá de la victoria, si es que llega."
+  }
  },
  {
   "id": "garibaldi-rome",
@@ -1875,7 +2098,14 @@
     "type": "text",
     "text": "Casi un siglo después, en mayo de 1940, Churchill ofreció «sangre, sudor y lágrimas». Se suele decir que se inspiró en Garibaldi, pero no está probado. Lo que está claro es que la construcción es la misma."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 de julio de 1849",
+   "place": "Plaza de San Pedro, Roma",
+   "work": "Llamamiento a los voluntarios",
+   "audience": "Soldados y ciudadanos de la República Romana",
+   "scene": "La ciudad está a punto de rendirse a los franceses, pero el general se niega a deponer las armas. Busca hombres dispuestos a seguirlo por las montañas. Nadie copió el discurso en el momento, y las versiones son varias."
+  }
  },
  {
   "id": "seattle-1854",
@@ -1942,7 +2172,14 @@
     "type": "text",
     "text": "En la fotografía de 1864 está el hombre, pero las palabras son de otros. Quizá Smith conservó algo de lo que dijo de verdad, pero no podemos saber cuánto."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854, probablemente en enero",
+   "place": "Territorio de Washington",
+   "work": "Guion de Ted Perry para la película Home (1972)",
+   "audience": "El gobernador Isaac Stevens",
+   "scene": "El jefe de los suquamish y los duwamish habló cuando el gobierno negociaba la cesión de las tierras de su pueblo. Se ignora lo que dijo: la frase célebre es de un guionista del siglo XX, que la escribió en su nombre."
+  }
  },
  {
   "id": "anthony-vote",
@@ -2008,7 +2245,14 @@
     "type": "text",
     "text": "El punto débil de un silogismo es la premisa que no se escribe: que ser ciudadana equivale a votar. En 1875 el Tribunal Supremo la rechazó por unanimidad, y esa línea hubo que añadirla a la Constitución en 1920, catorce años después de su muerte. En España, las mujeres votaron por primera vez en 1933."
    }
-  ]
+  ],
+  "context": {
+   "date": "Primeros meses de 1873",
+   "place": "Condados de Monroe y Ontario, Nueva York",
+   "work": "Conferencia antes de su juicio por haber votado",
+   "audience": "Los vecinos, posibles miembros de su jurado",
+   "scene": "Con más de cincuenta años y una vida entera de campaña por el sufragio, Anthony espera el juicio en libertad. Aprovecha los meses que le quedan para explicar su caso pueblo por pueblo, a la gente que podría juzgarla."
+  }
  },
  {
   "id": "michel-trial",
@@ -2080,7 +2324,14 @@
     "type": "text",
     "text": "Los jueces eligieron la deportación a una plaza fortificada. Michel viajó a Nueva Caledonia en 1873 y volvió a Francia tras la amnistía de 1880. Victor Hugo le dedicó el poema *Viro Major*, «más grande que un hombre», fechado en diciembre de 1871."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 de diciembre de 1871",
+   "place": "Sexto consejo de guerra, Versalles",
+   "work": "Proceso de Louise Michel",
+   "audience": "Un tribunal de oficiales del ejército, sin jurado",
+   "scene": "Los tribunales militares juzgan a miles de detenidos de la Comuna y muchos acusados tratan de salvarse. La maestra de Montmartre, vestida de luto, renuncia a defenderse ante unos jueces que pueden enviarla al paredón."
+  }
  },
  {
   "id": "zola-jury",
@@ -2152,7 +2403,14 @@
     "type": "text",
     "text": "Zola murió en 1902. En 1906 el Tribunal de Casación declaró inocente a Dreyfus, cuatro años después, y su prenda nunca llegó a perderse."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 de febrero de 1898",
+   "place": "Audiencia de lo penal del Sena, París",
+   "work": "Proceso por «J'accuse…!»",
+   "audience": "Los doce jurados",
+   "scene": "El novelista más leído de Francia está acusado de difamación por haber defendido a un capitán judío condenado por espionaje. Fuera, grupos hostiles gritan contra él; dentro, el presidente no deja hablar del caso."
+  }
  },
  {
   "id": "roosevelt-arena",
@@ -2223,7 +2481,14 @@
     "type": "text",
     "text": "Tampoco conviene tomarlo como un cartel motivacional. Es una frase de más de cien palabras, y su fuerza viene de que no se sale del ruedo ni un momento."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 de abril de 1910",
+   "place": "La Sorbona, París",
+   "work": "Ciudadanía en una república",
+   "audience": "Profesores, estudiantes e invitados",
+   "scene": "El expresidente de Estados Unidos hace escala en París durante una gira triunfal por Europa, después de meses de safari en África. En la universidad más célebre de Francia elige hablar de los deberes del ciudadano común."
+  }
  },
  {
   "id": "pankhurst-freedom",
@@ -2294,7 +2559,14 @@
     "type": "text",
     "text": "En España las mujeres votaron por primera vez en las elecciones de noviembre de 1933, tras reconocerse el sufragio femenino en la Constitución de 1931."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 de noviembre de 1913",
+   "place": "Parsons Theatre, Hartford, Connecticut",
+   "work": "Libertad o muerte",
+   "audience": "Un público estadounidense, en parte sufragista",
+   "scene": "La dirigente de las sufragistas británicas, debilitada por varias huelgas de hambre, recorre Estados Unidos para reunir dinero. Al volver la espera de nuevo la cárcel, y tiene que explicar por qué su movimiento rompe vidrios."
+  }
  },
  {
   "id": "unamuno-salamanca",
@@ -2365,7 +2637,14 @@
     "quote": "« vencer no es convencer ni conquistar es convertir »",
     "text": "De una carta de diciembre de 1936 al escultor Quintín de Torre. La frase pudo ser reconstruida, pero las dos palabras son suyas."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 de octubre de 1936",
+   "place": "Paraninfo de la Universidad de Salamanca",
+   "work": "Acto de la Fiesta de la Raza",
+   "audience": "Autoridades, militares, falangistas y profesores",
+   "scene": "El rector, que meses antes apoyó a los militares sublevados, preside el acto mientras varios de sus amigos están presos o fueron fusilados. No tenía previsto hablar. Nadie transcribió sus palabras, que se reconstruyeron después."
+  }
  },
  {
   "id": "gandhi-quit-india",
@@ -2435,7 +2714,14 @@
     "type": "text",
     "text": "Aquel descampado se llama hoy August Kranti Maidan, «explanada de la Revolución de Agosto»."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 de agosto de 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Discurso «Quit India»",
+   "audience": "El Comité del Congreso Nacional Indio",
+   "scene": "A los setenta y dos años, Gandhi lanza su último gran movimiento contra el poder británico en plena guerra mundial, con Japón a las puertas de la India. Sabe que pueden detenerlo en cuestión de horas."
+  }
  },
  {
   "id": "quote-sorjuana-entendimiento",
@@ -2476,7 +2762,14 @@
     "type": "text",
     "text": "Sor Juana prefiere enriquecer la mente antes que poner la mente al servicio del dinero."
    }
-  ]
+  ],
+  "context": {
+   "date": "Siglo XVII",
+   "place": "Ciudad de México",
+   "work": "Soneto «En perseguirme, mundo, ¿qué interesas?»",
+   "audience": "El «mundo», al que interpela en el primer verso",
+   "scene": "Sor Juana es famosa en la corte virreinal, pero su celda llena de libros incomoda a parte del clero, que ve mal a una monja dedicada a las letras. En el soneto pregunta al mundo qué gana con atacarla."
+  }
  },
  {
   "id": "quote-borges-paraiso",
@@ -2517,7 +2810,13 @@
     "type": "text",
     "text": "Borges no se queja: describe la **ironía** de su destino con una calma que impresiona más que cualquier lamento."
    }
-  ]
+  ],
+  "context": {
+   "date": "1960",
+   "place": "Buenos Aires",
+   "work": "«Poema de los dones», El hacedor",
+   "scene": "El nuevo gobierno ha puesto a Borges al frente de la Biblioteca Nacional, un cargo que soñaba desde joven. Camina despacio por las galerías, guiado por la memoria, entre estantes de los que apenas distingue los colores."
+  }
  },
  {
   "id": "quote-borges-tiempo",
@@ -2558,7 +2857,13 @@
     "type": "text",
     "text": "Esa vuelta de una metáfora sobre sí misma es típica de Borges, que retoma la vieja imagen de Heráclito."
    }
-  ]
+  ],
+  "context": {
+   "date": "1947",
+   "place": "Buenos Aires",
+   "work": "Nueva refutación del tiempo",
+   "scene": "Borges imprime por su cuenta un ensayo breve en el que lleva al extremo a los filósofos idealistas para probar que el tiempo no existe. El propio título encierra una broma: nada puede ser nuevo si no hay tiempo."
+  }
  },
  {
   "id": "quote-marti-culto",
@@ -2593,7 +2898,13 @@
     "type": "text",
     "text": "Es una **sentencia**, una verdad general que se separa del texto y circula sola."
    }
-  ]
+  ],
+  "context": {
+   "date": "Mayo de 1884",
+   "place": "Nueva York",
+   "work": "«Maestros ambulantes», La América",
+   "scene": "Martí escribe para una revista neoyorquina leída por comerciantes y agricultores de Hispanoamérica. Piensa en los campesinos que viven lejos de toda escuela y propone enviarles maestros que conversen con ellos de lo que les sirve."
+  }
  },
  {
   "id": "quote-marti-rosa",
@@ -2628,7 +2939,13 @@
     "type": "text",
     "text": "Cuatro versos de ocho sílabas que riman abba forman una **redondilla**: blanca con franca, enero con sincero."
    }
-  ]
+  ],
+  "context": {
+   "date": "1891",
+   "place": "Nueva York",
+   "work": "Versos sencillos, XXXIX",
+   "scene": "Agotado por el trabajo político, Martí pasó una temporada en las montañas por consejo médico y allí escribió estos poemas. Los leyó primero a sus amigos y luego los imprimió, meses antes de volcarse en la guerra de Cuba."
+  }
  },
  {
   "id": "quote-neruda-olvido",
@@ -2669,7 +2986,13 @@
     "type": "text",
     "text": "El verso dice en once palabras lo que tantos han sentido: que olvidar dura más que amar."
    }
-  ]
+  ],
+  "context": {
+   "date": "1924",
+   "place": "Santiago de Chile",
+   "work": "Veinte poemas de amor, poema 20",
+   "scene": "Neruda no ha cumplido veinte años y estudia para ser profesor de francés. En el último de los veinte poemas, un hombre recuerda a una mujer bajo el cielo estrellado y duda de si todavía la quiere."
+  }
  },
  {
   "id": "quote-mistral-piececitos",
@@ -2704,7 +3027,13 @@
     "type": "text",
     "text": "El «os» es la forma de segunda persona plural que Mistral usaba en verso, aunque en Chile se hablara con «ustedes»."
    }
-  ]
+  ],
+  "context": {
+   "date": "1922",
+   "place": "Nueva York",
+   "work": "«Piececitos», Desolación",
+   "scene": "Mistral ha enseñado en escuelas de todo Chile, desde el desierto hasta la Patagonia, y conoce la pobreza de sus alumnos. Un instituto hispánico de Nueva York publica su primer libro el mismo año en que México la invita a trabajar."
+  }
  },
  {
   "id": "quote-vallejo-golpes",
@@ -2739,7 +3068,13 @@
     "type": "text",
     "text": "Vallejo murió en París en 1938; hoy es considerado uno de los grandes renovadores de la poesía en español."
    }
-  ]
+  ],
+  "context": {
+   "date": "1918",
+   "place": "Lima",
+   "work": "«Los heraldos negros», poema inicial del libro",
+   "scene": "Vallejo ha llegado a la capital desde Santiago de Chuco, un pueblo de los Andes, y trabaja como maestro. Abre su primer libro con un poema sobre el dolor que llega sin explicación, escrito con palabras de conversación."
+  }
  },
  {
   "id": "quote-rulfo-comala",
@@ -2774,7 +3109,13 @@
     "type": "text",
     "text": "Gabriel García Márquez contó que leer *Pedro Páramo* le cambió la manera de escribir."
    }
-  ]
+  ],
+  "context": {
+   "date": "1955",
+   "place": "Ciudad de México",
+   "work": "Pedro Páramo",
+   "scene": "Rulfo, que tiene ya un libro de cuentos, publica su única gran novela. Juan Preciado cumple la promesa hecha a su madre moribunda y llega a un pueblo sofocante y vacío, donde pronto no sabrá con quién está hablando."
+  }
  },
  {
   "id": "quote-cortazar-rayuela",
@@ -2809,7 +3150,13 @@
     "type": "text",
     "text": "Esa **paradoja** resume la idea del azar que guía todo el libro."
    }
-  ]
+  ],
+  "context": {
+   "date": "1963",
+   "place": "Buenos Aires",
+   "work": "Rayuela, capítulo 1",
+   "scene": "Cortázar vive en París desde hace más de una década y trabaja como traductor. Su protagonista, un argentino sin oficio claro, busca por los puentes a una uruguaya con la que nunca se cita: prefieren dejarlo a la suerte."
+  }
  },
  {
   "id": "quote-paz-soledad",
@@ -2844,7 +3191,13 @@
     "type": "text",
     "text": "Paz recibió el Nobel de Literatura en 1990."
    }
-  ]
+  ],
+  "context": {
+   "date": "1950",
+   "place": "México",
+   "work": "El laberinto de la soledad, «La dialéctica de la soledad»",
+   "scene": "Paz, joven diplomático destinado en París, escribe sobre su país desde lejos, tras haber observado a los mexicanos de Los Ángeles. Al final del ensayo deja a México y se pregunta por lo que comparten todos los seres humanos."
+  }
  },
  {
   "id": "quote-garciamarquez-vivir",
@@ -2885,7 +3238,12 @@
     "type": "text",
     "text": "Es una **gradación**: la vida se transforma al pasar por la memoria y luego por el relato."
    }
-  ]
+  ],
+  "context": {
+   "date": "2002",
+   "work": "Vivir para contarla, epígrafe",
+   "scene": "El escritor ha superado un cáncer y se dedica a contar su infancia en Aracataca y sus comienzos como periodista. Quiere que el lector sepa, antes de empezar, qué clase de verdad puede esperar de unas memorias."
+  }
  },
  {
   "id": "quote-dario-princesa",
@@ -2926,7 +3284,13 @@
     "type": "text",
     "text": "Darío renovó el ritmo del español y abrió paso a toda la poesía moderna de la lengua."
    }
-  ]
+  ],
+  "context": {
+   "date": "1896",
+   "place": "Buenos Aires",
+   "work": "«Sonatina», Prosas profanas",
+   "scene": "Darío, nicaragüense de menos de treinta años, vive en Buenos Aires del periodismo y reúne a su alrededor a los poetas jóvenes. Llena sus versos de palacios, cisnes y hadas, contra la prosa gris de la ciudad moderna."
+  }
  },
  {
   "id": "quote-hernandez-hermanos",
@@ -2961,7 +3325,14 @@
     "type": "text",
     "text": "Muchos argentinos citan estos versos sin saber que vienen del poema nacional."
    }
-  ]
+  ],
+  "context": {
+   "date": "1879",
+   "place": "Buenos Aires",
+   "work": "La vuelta de Martín Fierro, canto XXXII",
+   "audience": "En el poema, los hijos de Fierro y el de Cruz",
+   "scene": "El gaucho perseguido de la primera parte ha vuelto de vivir entre los indígenas y ha encontrado a sus hijos. Van a separarse de nuevo, cada uno por su camino, y el padre les deja lo único que tiene: su experiencia."
+  }
  },
  {
   "id": "quote-storni-alba",
@@ -2996,7 +3367,14 @@
     "type": "text",
     "text": "Al final del poema, la poeta le pide al hombre que se purifique antes de exigirle nada."
    }
-  ]
+  ],
+  "context": {
+   "date": "1918",
+   "place": "Buenos Aires",
+   "work": "«Tú me quieres blanca», El dulce daño",
+   "audience": "Un hombre, al que la voz del poema tutea",
+   "scene": "Storni, una joven madre soltera, se gana la vida con distintos empleos y entra en círculos literarios casi solo masculinos. En el poema responde a un hombre que exige virtud a los demás y se perdona todo a sí mismo."
+  }
  },
  {
   "id": "quote-quiroga-decalogo",
@@ -3031,7 +3409,13 @@
     "type": "text",
     "text": "Quiroga aconseja aprender imitando a los grandes antes de encontrar la voz propia."
    }
-  ]
+  ],
+  "context": {
+   "date": "1927",
+   "work": "Decálogo del perfecto cuentista, mandamiento I",
+   "audience": "Los jóvenes que quieren escribir cuentos",
+   "scene": "Quiroga, uruguayo instalado en Argentina, ha publicado ya sus libros más conocidos y vive de vender cuentos a las revistas. Reparte su oficio en diez mandamientos, con el tono solemne y burlón de quien imita la Biblia."
+  }
  },
  {
   "id": "quote-garcilaso-cozco",
@@ -3066,7 +3450,13 @@
     "type": "text",
     "text": "Es considerado el primer gran escritor mestizo de América."
    }
-  ]
+  ],
+  "context": {
+   "date": "1609",
+   "place": "Lisboa",
+   "work": "Comentarios reales de los Incas, primera parte",
+   "scene": "Nacido en el Cusco poco después de la conquista y criado en quechua y en español, el autor vive en Córdoba, ya anciano. Quiere corregir a los cronistas españoles que escribieron sobre los incas sin entender su lengua."
+  }
  },
  {
   "id": "quote-huidobro-rosa",
@@ -3101,7 +3491,13 @@
     "type": "text",
     "text": "En el mismo poema escribe: «El poeta es un pequeño Dios»."
    }
-  ]
+  ],
+  "context": {
+   "date": "1916",
+   "work": "«Arte poética», El espejo de agua",
+   "audience": "Los poetas",
+   "scene": "El poeta chileno, de poco más de veinte años, está a punto de instalarse en París y mezclarse con las vanguardias. En un poema muy breve expone el programa con el que piensa romper con la poesía descriptiva."
+  }
  },
  {
   "id": "quote-bolivar-arado",
@@ -3142,7 +3538,14 @@
     "type": "text",
     "text": "Bolívar murió en Santa Marta el 17 de diciembre de 1830."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 de noviembre de 1830",
+   "place": "Barranquilla, Colombia",
+   "work": "Carta al general Juan José Flores",
+   "audience": "Juan José Flores, presidente del Ecuador",
+   "scene": "Sin cargo ni fortuna, el Libertador espera un barco en la costa. Le han llegado noticias del asesinato de Sucre, su mejor general, y escribe a un antiguo compañero de armas que ahora gobierna un país separado de Colombia."
+  }
  },
  {
   "id": "quote-cervantes-mancha",
@@ -3196,7 +3599,13 @@
     "type": "text",
     "text": "Para empezar un relato, a veces funciona mejor lo que callas que lo que dices."
    }
-  ]
+  ],
+  "context": {
+   "date": "1605",
+   "place": "Madrid",
+   "work": "Don Quijote de la Mancha, primera parte, capítulo I",
+   "scene": "Con cincuenta y siete años, Cervantes ha sido soldado, cautivo y recaudador, y no ha logrado triunfar en el teatro. Presenta a un hidalgo de aldea que ha leído demasiadas novelas, y el libro será un éxito inmediato."
+  }
  },
  {
   "id": "quote-calderon-sueno",
@@ -3250,7 +3659,13 @@
     "type": "text",
     "text": "Cuando un día te parezca irreal, recuerda que lo que haces dentro de él sí cuenta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1635",
+   "work": "La vida es sueño, jornada II, escena 19",
+   "audience": "Segismundo habla a solas, en su torre",
+   "scene": "El príncipe encerrado desde la infancia ha pasado un solo día en palacio, violento y desconcertado. Despierta otra vez encadenado y ya no sabe qué ha sido real. Calderón escribe para los escenarios del Madrid de Felipe IV."
+  }
  },
  {
   "id": "quote-machado-camino",
@@ -3304,7 +3719,13 @@
     "type": "text",
     "text": "La próxima vez que dudes por no ver el camino entero, recuerda que nadie lo ve. Se hace andando."
    }
-  ]
+  ],
+  "context": {
+   "date": "1912",
+   "place": "Madrid",
+   "work": "Campos de Castilla, «Proverbios y cantares», XXIX",
+   "scene": "Machado da clases de francés en un colegio secundario de Soria, en Castilla, y escribe versos breves, cercanos a la copla popular. El libro sale el mismo año en que muere su joven esposa, Leonor, y él deja la ciudad."
+  }
  },
  {
   "id": "quote-neruda-versos",
@@ -3358,7 +3779,13 @@
     "type": "text",
     "text": "Para hablar de una pérdida, a veces basta con decir que vas a hablar de ella."
    }
-  ]
+  ],
+  "context": {
+   "date": "1924",
+   "place": "Santiago de Chile",
+   "work": "Veinte poemas de amor, poema 20",
+   "scene": "Un estudiante de provincias, llegado a la capital desde Temuco, firma con seudónimo su segundo libro. En el poema 20, un hombre mira la noche estrellada y trata de escribir sobre un amor que ha terminado."
+  }
  },
  {
   "id": "quote-unamuno-venceréis",
@@ -3412,7 +3839,14 @@
     "type": "text",
     "text": "Cuando alguien te impone algo por la fuerza, recuerda la diferencia entre vencer y convencer."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 de octubre de 1936",
+   "place": "Paraninfo de la Universidad de Salamanca",
+   "work": "Acto de la Fiesta de la Raza",
+   "audience": "Autoridades, militares y profesores",
+   "scene": "El escritor y rector contesta sin papeles a unos oradores que han exaltado la guerra, en la ciudad donde Franco tiene su cuartel general. La frase procede de testimonios posteriores: nadie grabó ni copió el discurso."
+  }
  },
  {
   "id": "quote-garciamarquez-hielo",
@@ -3466,7 +3900,13 @@
     "type": "text",
     "text": "Para enganchar a alguien, empieza por el final de la historia y vuelve atrás."
    }
-  ]
+  ],
+  "context": {
+   "date": "1967",
+   "place": "Buenos Aires",
+   "work": "Cien años de soledad, capítulo 1",
+   "scene": "García Márquez, periodista y guionista sin apenas dinero, ha pasado año y medio encerrado en su casa de México para escribir la novela. La editorial Sudamericana la publica en Argentina, y los lectores la agotan en semanas."
+  }
  },
  {
   "id": "quote-quevedo-nariz",
@@ -3520,7 +3960,12 @@
     "type": "text",
     "text": "Si quieres hacer reír, exagera, y exagera en orden creciente."
    }
-  ]
+  ],
+  "context": {
+   "date": "Siglo XVII; publicado en 1648",
+   "work": "Soneto «A una nariz», El Parnaso español",
+   "scene": "En la corte, los poetas se pelean en verso y los insultos corren en copias manuscritas. Suele decirse que este soneto apunta a Góngora, aunque no lo nombra; se imprimió cuando Quevedo ya había muerto."
+  }
  },
  {
   "id": "quote-becquer-poesia",
@@ -3574,7 +4019,13 @@
     "type": "text",
     "text": "Para un elogio inolvidable, responde a una gran pregunta con alguien concreto."
    }
-  ]
+  ],
+  "context": {
+   "date": "1871",
+   "place": "Madrid",
+   "work": "Rimas, XXI",
+   "scene": "Bécquer vivió del periodismo y apenas publicó sus poemas en revistas. El libro sale unos meses después de su muerte, por suscripción entre amigos. En esta rima, una mujer le hace la pregunta que todo poeta teme."
+  }
  },
  {
   "id": "quote-ortega-circunstancia",
@@ -3628,7 +4079,14 @@
     "type": "text",
     "text": "Antes de citar una frase famosa, busca cómo terminaba. La segunda mitad suele ser la que importa."
    }
-  ]
+  ],
+  "context": {
+   "date": "1914",
+   "place": "Madrid",
+   "work": "Meditaciones del Quijote, «Lector…»",
+   "audience": "El lector, a quien se dirige el prólogo",
+   "scene": "A los treinta y un años, el catedrático de Metafísica de Madrid presenta su primer libro como una serie de ensayos sobre España. Quiere una filosofía que parta del paisaje y de las cosas cercanas, no de ideas abstractas."
+  }
  },
  {
   "id": "quote-manrique-rios",
@@ -3681,7 +4139,12 @@
     "type": "text",
     "text": "Una comparación con la naturaleza puede volver aceptable una idea muy dura."
    }
-  ]
+  ],
+  "context": {
+   "date": "Hacia 1476",
+   "work": "Coplas por la muerte de su padre, copla III",
+   "scene": "Un caballero de la alta nobleza castellana, en plena guerra por el trono, llora a su padre, maestre de Santiago. Antes de elogiarlo recuerda al lector una verdad que alcanza por igual a ricos y a pobres."
+  }
  },
  {
   "id": "quote-ladran-sancho",
@@ -3735,7 +4198,10 @@
     "type": "text",
     "text": "Cuando te ladren, puedes seguir usándola. Pero no digas que es del *Quijote*."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Es una frase apócrifa: don Quijote no la dice en ninguna de las dos partes de la novela. Se repite para restar importancia a las críticas, y suele relacionarse con unos versos de Goethe sobre perros que ladran a unos jinetes."
+  }
  },
  {
   "id": "quote-pasionaria-pasaran",
@@ -3789,7 +4255,14 @@
     "type": "text",
     "text": "Una consigna corta, en futuro, puede valer más que un discurso largo."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 de julio de 1936",
+   "place": "Madrid",
+   "work": "Discurso radiado tras el golpe militar",
+   "audience": "Los oyentes de la radio en la España republicana",
+   "scene": "La sublevación ha empezado en Marruecos y se extiende por la Península. La diputada comunista por Asturias pide por el micrófono que nadie se rinda, cuando todavía no se sabe qué ciudades seguirán con la República."
+  }
  },
  {
   "id": "quote-bolivar-naturaleza",
@@ -3843,7 +4316,14 @@
     "type": "text",
     "text": "Cuando alguien te diga que todo está en tu contra, recuerda que una frase puede convertir el obstáculo en el desafío."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 de marzo de 1812",
+   "place": "Caracas",
+   "work": "Recuerdos sobre la rebelión de Caracas, 1829",
+   "audience": "Los supervivientes, entre los escombros",
+   "scene": "Un joven oficial de la primera república venezolana ayuda entre las ruinas del terremoto, mientras se predica que Dios castiga a los rebeldes. Lo cuenta años después José Domingo Díaz, un adversario que quería desacreditarlo."
+  }
  },
  {
   "id": "quote-borges-biblioteca",
@@ -3897,7 +4377,13 @@
     "type": "text",
     "text": "Cuando cites, busca el original. A veces es aún más hermoso."
    }
-  ]
+  ],
+  "context": {
+   "date": "1960",
+   "place": "Buenos Aires",
+   "work": "«Poema de los dones», El hacedor",
+   "scene": "Borges dirige la Biblioteca Nacional y recorre a tientas unas salas que ya no puede leer. Otro director ciego, Paul Groussac, ocupó el cargo antes que él, y el poema juega con la idea de que ambos son el mismo hombre."
+  }
  },
  {
   "id": "quote-lorca-verde",
@@ -3951,7 +4437,13 @@
     "type": "text",
     "text": "En poesía, no tengas miedo de repetir una palabra. La insistencia también es música."
    }
-  ]
+  ],
+  "context": {
+   "date": "1928",
+   "place": "Madrid",
+   "work": "«Romance sonámbulo», Romancero gitano",
+   "scene": "El poeta granadino toma el romance, la forma más antigua de la poesía popular española, y lo llena de imágenes de sueño. En este, un contrabandista herido busca de noche la casa de la muchacha que lo esperaba."
+  }
  },
  {
   "id": "quote-sorjuana-necios",
@@ -4005,7 +4497,14 @@
     "type": "text",
     "text": "Para desmontar una hipocresía, pon las dos conductas una frente a otra, con las mismas palabras."
    }
-  ]
+  ],
+  "context": {
+   "date": "1689",
+   "place": "Madrid",
+   "work": "Redondillas, en Inundación castálida",
+   "audience": "Los hombres que acusan a las mujeres",
+   "scene": "Una monja jerónima de México, protegida por los virreyes, ve impresos sus poemas al otro lado del océano. En estas redondillas discute con lógica de abogada la doble moral con que los hombres juzgan a las mujeres."
+  }
  },
  {
   "id": "quote-dario-juventud",
@@ -4059,7 +4558,13 @@
     "type": "text",
     "text": "Para expresar una nostalgia, háblale directamente a lo que se va."
    }
-  ]
+  ],
+  "context": {
+   "date": "1905",
+   "place": "Madrid",
+   "work": "Cantos de vida y esperanza",
+   "scene": "El poeta nicaragüense, admirado a los dos lados del Atlántico, no ha cumplido aún cuarenta años y ya escribe como quien se despide. El poema repasa sus amores, uno tras otro, con un ritmo ligero de canción."
+  }
  },
  {
   "id": "quote-teresa-muero",
@@ -4113,7 +4618,12 @@
     "type": "text",
     "text": "Cuando un sentimiento te parezca imposible de explicar, prueba la paradoja. A veces es la única manera."
    }
-  ]
+  ],
+  "context": {
+   "date": "Siglo XVI",
+   "work": "Poema «Vivo sin vivir en mí»",
+   "scene": "La fundadora carmelita escribe versos para sus monjas, que los cantan en el convento. Toma un estribillo que ya circulaba en la poesía amorosa y lo lleva a lo divino: el amado ausente, aquí, es Dios."
+  }
  },
  {
   "id": "quote-gracian-breve",
@@ -4167,7 +4677,13 @@
     "type": "text",
     "text": "Antes de enviar un mensaje, quita todo lo que el lector puede adivinar."
    }
-  ]
+  ],
+  "context": {
+   "date": "1647",
+   "place": "Huesca",
+   "work": "Oráculo manual y arte de prudencia, aforismo 105",
+   "scene": "El jesuita aragonés publica sin permiso de su orden y firma con el nombre de Lorenzo, no de Baltasar. Su librito reúne consejos para moverse en un mundo de apariencias, donde hablar de más puede salir caro."
+  }
  },
  {
   "id": "quote-zorrilla-angel",
@@ -4220,7 +4736,14 @@
     "type": "text",
     "text": "Cuando quieras convencer con suavidad, pregunta en lugar de afirmar."
    }
-  ]
+  ],
+  "context": {
+   "date": "28 de marzo de 1844",
+   "place": "Teatro de la Cruz, Madrid",
+   "work": "Don Juan Tenorio, parte I, acto IV, escena 3",
+   "audience": "En la obra, doña Inés",
+   "scene": "Zorrilla tiene veintisiete años y ha escrito el drama en unas semanas. En la escena, don Juan ha sacado a la novicia del convento y la tiene en su quinta, junto al río: el seductor habla, y no se sabe si finge."
+  }
  },
  {
   "id": "efímero",
@@ -13033,7 +13556,14 @@
     "text": "En la isla vivía entonces un joven encomendero, Bartolomé de las Casas. Años después renunció a sus indígenas y dedicó su vida a defenderlos. ==Conocemos el sermón gracias a él.==",
     "note": "El texto llega a través de la *Historia de las Indias* de Las Casas: es dominio público, pero no es una transcripción literal."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 de diciembre de 1511",
+   "place": "Santo Domingo, isla de La Española",
+   "work": "Sermón del cuarto domingo de Adviento",
+   "audience": "El gobernador Diego Colón y los colonos principales",
+   "scene": "Los dominicos llevan apenas un año en la isla y han visto morir a los taínos en las minas. El predicador habla en nombre de toda su comunidad a los mismos vecinos que la mantienen. Las Casas conservó el sermón."
+  }
  },
  {
   "id": "castelar-sinai",
@@ -13088,7 +13618,14 @@
     "text": "El fragmento se aprendió de memoria en las escuelas durante generaciones. ==Castelar fue después presidente de la Primera República, en 1873.==",
     "note": "Emilio Castelar murió en 1899: el texto es de dominio público."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 de abril de 1869",
+   "place": "Cortes Constituyentes, Madrid",
+   "work": "Debate sobre la libertad de cultos",
+   "audience": "Los diputados, entre ellos el canónigo Manterola",
+   "scene": "El diputado republicano replica sin papeles a un canónigo que acaba de defender la unidad católica de España. Se decide si la nueva Constitución permitirá por primera vez practicar otras religiones en el país."
+  }
  },
  {
   "id": "campoamor-voto",
@@ -13147,7 +13684,14 @@
     "text": "Hoy su nombre está en calles y colegios de toda España. ==Su libro de 1936 se titula *Mi pecado mortal: el voto femenino y yo*.==",
     "note": "Clara Campoamor murió en 1972: solo se citan fragmentos breves."
    }
-  ]
+  ],
+  "context": {
+   "date": "1 de octubre de 1931",
+   "place": "Cortes Constituyentes, Palacio de las Cortes, Madrid",
+   "work": "Debate sobre el sufragio femenino",
+   "audience": "Los diputados y la diputada Victoria Kent",
+   "scene": "La abogada defiende un artículo de la nueva Constitución casi sola, en contra de buena parte de su propio partido. Muchos republicanos temen perder las próximas elecciones si las mujeres pueden votar."
+  }
  },
  {
   "id": "azana-paz-piedad",
@@ -13203,7 +13747,14 @@
     "text": "Durante décadas el discurso apenas pudo citarse en España. ==Hoy «paz, piedad y perdón» se recuerda como el testamento moral de la República.==",
     "note": "Manuel Azaña murió en 1940: el texto es de dominio público en España."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 de julio de 1938",
+   "place": "Ayuntamiento de Barcelona",
+   "work": "Discurso en el segundo aniversario de la guerra",
+   "audience": "Autoridades de la República e invitados",
+   "scene": "El presidente de una República que pierde terreno habla mientras otros dirigentes piden resistir hasta el final. Él piensa ya en la paz y en cómo convivirán después los que hoy se matan. Será uno de sus últimos discursos."
+  }
  },
  {
   "id": "ibarruri-brigadas",
@@ -13259,7 +13810,14 @@
     "text": "En 1996, España concedió la nacionalidad a los brigadistas supervivientes. ==La promesa de la Pasionaria se cumplió casi sesenta años tarde.==",
     "note": "Dolores Ibárruri murió en 1989: solo se citan fragmentos breves."
    }
-  ]
+  ],
+  "context": {
+   "date": "Finales de octubre de 1938",
+   "place": "Barcelona",
+   "work": "Despedida a las Brigadas Internacionales",
+   "audience": "Los voluntarios que se marchan y la población",
+   "scene": "La dirigente comunista despide a los extranjeros que combatieron por la República, retirados cuando la batalla del Ebro aún no ha terminado. El texto se imprimió esos días; se discute si lo pronunció durante el desfile."
+  }
  },
  {
   "id": "quote-cervantes-libertad",
@@ -13306,7 +13864,14 @@
     "text": "Comer en libertad un pedazo de pan, dice don Quijote, vale más que los banquetes del castillo.",
     "note": "Cervantes, *Don Quijote*, segunda parte, capítulo 58."
    }
-  ]
+  ],
+  "context": {
+   "date": "1615",
+   "place": "Madrid",
+   "work": "Don Quijote de la Mancha, segunda parte, capítulo 58",
+   "audience": "En la novela, Sancho Panza",
+   "scene": "Don Quijote vuelve al camino tras una larga estancia entre lujos y burlas en el palacio de los duques. Cervantes, que tiene ya sesenta y ocho años y morirá al año siguiente, conoció el cautiverio en carne propia."
+  }
  },
  {
   "id": "quote-quevedo-polvo",
@@ -13352,7 +13917,12 @@
     "type": "text",
     "text": "El soneto se publicó en 1648, después de la muerte del poeta, en la recopilación *El Parnaso español*."
    }
-  ]
+  ],
+  "context": {
+   "date": "Hacia 1630; publicado en 1648",
+   "work": "Soneto «Amor constante más allá de la muerte»",
+   "scene": "Quevedo, cortesano temido por sus sátiras, reunió una larga serie de sonetos dirigidos a una mujer llamada Lisi. En este se imagina ya muerto, a la orilla del río del olvido. Se imprimió tres años después de su muerte."
+  }
  },
  {
   "id": "quote-gongora-caliente",
@@ -13398,7 +13968,12 @@
     "type": "text",
     "text": "El estribillo se ha convertido en refrán y se usa sin saber que es de Góngora."
    }
-  ]
+  ],
+  "context": {
+   "date": "1581",
+   "work": "Letrilla «Ándeme yo caliente»",
+   "scene": "Góngora es un joven de familia acomodada de Córdoba, más amigo de los versos y las cartas que de los libros de leyes. Se burla de los tratados de Estado y de los héroes de leyenda con un estribillo que cualquiera puede cantar."
+  }
  },
  {
   "id": "quote-becquer-golondrinas",
@@ -13444,7 +14019,13 @@
     "type": "text",
     "text": "Muchos lectores lo aprenden de memoria en el colegio. Es uno de los poemas más recitados en lengua española."
    }
-  ]
+  ],
+  "context": {
+   "date": "1871",
+   "place": "Madrid",
+   "work": "Rimas, LIII",
+   "scene": "Bécquer rehízo sus poemas de memoria después de que el manuscrito se perdiera en la revolución de 1868. No llegó a verlos en un libro. En esta rima, un amante abandonado se asoma a un balcón donde ya no lo esperan."
+  }
  },
  {
   "id": "quote-machado-dos-espanas",
@@ -13486,7 +14067,13 @@
     "type": "text",
     "text": "La expresión «las dos Españas» se usa desde entonces para hablar de la fractura política del país."
    }
-  ]
+  ],
+  "context": {
+   "date": "Hacia 1913; publicado en 1917",
+   "work": "Campos de Castilla, «Proverbios y cantares», LIII",
+   "audience": "Un niño español que acaba de nacer",
+   "scene": "Viudo y trasladado a Baeza, Machado observa un país pobre y dividido, gobernado por turnos por los mismos partidos. Escribe unos versos con aire de nana, dirigidos a quien todavía no sabe dónde le ha tocado nacer."
+  }
  },
  {
   "id": "quote-lorca-cinco",
@@ -13532,7 +14119,13 @@
     "type": "text",
     "text": "Dos años después, Lorca fue asesinado al comienzo de la guerra civil. El *Llanto* se lee a menudo como si llorara también por él."
    }
-  ]
+  ],
+  "context": {
+   "date": "1935",
+   "place": "Madrid",
+   "work": "Llanto por Ignacio Sánchez Mejías, parte I",
+   "scene": "El torero había vuelto a los ruedos con más de cuarenta años, y Lorca pierde a un amigo que reunía a su alrededor a los poetas de su generación. La primera parte del poema cuenta la cornada y la muerte."
+  }
  },
  {
   "id": "quote-neruda-primavera",
@@ -13578,7 +14171,10 @@
     "type": "text",
     "text": "Una cita apócrifa no es necesariamente falsa en su espíritu. Pero conviene saber quién dijo qué."
    }
-  ]
+  ],
+  "context": {
+   "scene": "La frase circula en pancartas y muros con la firma del poeta chileno, pero no se ha encontrado en sus libros ni en sus discursos. Es una cita apócrifa: se ignora quién la escribió y cuándo empezó a atribuírsele."
+  }
  },
  {
   "id": "quote-borges-lector",
@@ -13624,7 +14220,13 @@
     "type": "text",
     "text": "La frase se cita mucho en bibliotecas y ferias del libro."
    }
-  ]
+  ],
+  "context": {
+   "date": "1969",
+   "place": "Buenos Aires",
+   "work": "«Un lector», Elogio de la sombra",
+   "scene": "A los setenta años, ciego desde hace más de una década, Borges depende de que otros le lean en voz alta. Hace balance de su vida en un libro sobre la vejez y la ceguera, y se pregunta qué ha sido por encima de todo."
+  }
  },
  {
   "id": "quote-teresa-nada",
@@ -13670,7 +14272,12 @@
     "type": "text",
     "text": "«Solo Dios basta» se ha vuelto una divisa de la mística española."
    }
-  ]
+  ],
+  "context": {
+   "date": "Siglo XVI",
+   "work": "Poema «Nada te turbe»",
+   "scene": "Teresa vivió entre viajes, enfermedades, deudas y sospechas de la Inquisición. Según la tradición, llevaba estos versos en su breviario, donde se hallaron al morir; se le atribuyen, aunque no se conserva una prueba segura."
+  }
  },
  {
   "id": "quote-sanjuan-tarde",
@@ -13716,7 +14323,13 @@
     "type": "text",
     "text": "La metáfora escolar del examen hace accesible una idea mística."
    }
-  ]
+  ],
+  "context": {
+   "date": "Siglo XVI",
+   "work": "Dichos de luz y amor",
+   "audience": "Las monjas y los frailes a los que guiaba",
+   "scene": "Fray Juan era confesor en los conventos de la reforma carmelita y dejaba a cada persona pequeños papeles con un consejo para meditar. Las frases se reunieron después; esta resume lo que para él contaba al final."
+  }
  },
  {
   "id": "quote-larra-manana",
@@ -13762,7 +14375,14 @@
     "type": "text",
     "text": "La expresión es todavía sinónimo de burocracia y de pereza administrativa en el mundo hispano."
    }
-  ]
+  ],
+  "context": {
+   "date": "Enero de 1833",
+   "place": "Madrid",
+   "work": "«Vuelva usted mañana», El Pobrecito Hablador",
+   "audience": "Los lectores madrileños de su revista",
+   "scene": "Con veintitrés años, Larra publica él mismo una revista satírica y firma con seudónimo. Imagina a un visitante extranjero lleno de prisa y de proyectos, y lo lleva de puerta en puerta por las oficinas de la capital."
+  }
  },
  {
   "id": "quote-frayluis-deciamos",
@@ -13808,7 +14428,13 @@
     "type": "text",
     "text": "Pero se ha convertido en símbolo de serenidad frente a la injusticia. Unamuno la repitió al volver a su cátedra tras su destierro, en 1930."
    }
-  ]
+  ],
+  "context": {
+   "date": "Tras su regreso, en diciembre de 1576",
+   "place": "Universidad de Salamanca",
+   "audience": "Los estudiantes, según la tradición",
+   "scene": "Absuelto por la Inquisición tras casi cinco años de cárcel, el catedrático vuelve a la universidad donde lo habían denunciado. La anécdota de su primera clase es tardía y ningún documento de la época la confirma."
+  }
  },
  {
   "id": "quote-zapata-de-pie",
@@ -13854,7 +14480,10 @@
     "type": "text",
     "text": "La foto de la Pasionaria acompaña esta lección porque fue ella quien la hizo universal."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Es una atribución dudosa: la frase no figura en ningún documento conocido de Zapata, el jefe campesino que reclamaba tierras en Morelos. Dolores Ibárruri usó una versión muy parecida por radio en julio de 1936."
+  }
  },
  {
   "id": "quote-juarez-respeto",
@@ -13900,7 +14529,14 @@
     "type": "text",
     "text": "Está grabada en monumentos y aulas de todo México."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 de julio de 1867",
+   "place": "Ciudad de México",
+   "work": "Manifiesto a la nación",
+   "audience": "Los mexicanos",
+   "scene": "Juárez acaba de entrar en la capital después de años de gobierno itinerante. El imperio ha caído, Maximiliano ha sido fusilado pese a las peticiones de clemencia de Europa, y el presidente debe fijar el tono de la paz."
+  }
  },
  {
   "id": "quote-lope-violante",
@@ -13946,7 +14582,13 @@
     "type": "text",
     "text": "Muchos poetas lo han imitado en otras lenguas."
    }
-  ]
+  ],
+  "context": {
+   "date": "Hacia 1613",
+   "work": "La niña de plata, acto III",
+   "audience": "En la comedia, los personajes en escena",
+   "scene": "Lope llena los corrales de comedias de Madrid y escribe a una velocidad que asombra. En mitad de una intriga de amores sevillana, deja que un criado gracioso presuma de poeta y se meta en un apuro delante del público."
+  }
  },
  {
   "id": "quote-espronceda-pirata",
@@ -13988,7 +14630,13 @@
     "type": "text",
     "text": "El ritmo, octosílabos y versos agudos que suenan como golpes, lo hace fácil de recitar. Generaciones de escolares lo aprendieron de memoria."
    }
-  ]
+  ],
+  "context": {
+   "date": "Enero de 1835",
+   "place": "Madrid",
+   "work": "«Canción del pirata», revista El Artista",
+   "scene": "De vuelta del exilio en Londres y París, Espronceda lleva a la prensa madrileña los héroes del romanticismo europeo. Su capitán canta de noche en la popa, alegre, aunque sobre él pesa una condena a muerte."
+  }
  },
  {
   "id": "quote-calderon-honor",
@@ -14034,6 +14682,12 @@
     "type": "text",
     "text": "La pieza sigue representándose; los versos de Crespo son de los más citados del teatro español."
    }
-  ]
+  ],
+  "context": {
+   "date": "Hacia 1636",
+   "work": "El alcalde de Zalamea, jornada I",
+   "audience": "En la obra, el general don Lope de Figueroa",
+   "scene": "Un campesino rico aloja en su casa a un viejo general, y los dos discuten de igual a igual sobre lo que un vasallo debe al rey. El choque con un capitán que ronda a su hija acaba de empezar."
+  }
  }
 ]

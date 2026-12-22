@@ -218,7 +218,14 @@
     "type": "text",
     "text": "Kratko je trajalo, a zadržalo se."
    }
-  ]
+  ],
+  "context": {
+   "date": "19. studenoga 1863.",
+   "place": "Nacionalno vojničko groblje, Gettysburg, Pennsylvania",
+   "work": "Otvaranje Nacionalnog vojničkog groblja",
+   "audience": "Mnoštvo okupljeno na bojištu",
+   "scene": "Građanski rat traje treću godinu i ishod je još neizvjestan. Predsjednik, kojem je u programu namijenjena sporedna uloga, mora pred svježim grobovima reći zašto se rat uopće nastavlja."
+  }
  },
  {
   "id": "snatriti",
@@ -489,7 +496,14 @@
     "type": "text",
     "text": "Zato je pobijedila inačica s refrenom. Refren putuje dalje od argumenta, pa ga pamtimo čak i kad nije izgovoren."
    }
-  ]
+  ],
+  "context": {
+   "date": "29. svibnja 1851.",
+   "place": "Akron, Ohio",
+   "work": "Kongres za ženska prava u Ohiju",
+   "audience": "Sudionice i sudionici kongresa, među njima svećenici",
+   "scene": "Bivša robinja, sada putujuća propovjednica, traži riječ na skupu na kojem se raspravlja o tome što žene smiju. Njezine riječi poznajemo samo iz tuđih zapisa, a dva najvažnija bitno se razlikuju."
+  }
  },
  {
   "id": "predmnijevati",
@@ -747,7 +761,14 @@
     "type": "text",
     "text": "Rečenica koja se stoljećima uči u školama počinje pitanjem, a odgovor je dala sama dvorana svojim odmicanjem."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. studenoga 63. pr. Kr.",
+   "place": "Hram Jupitera Statora, Rim",
+   "work": "Prvi govor protiv Katiline",
+   "audience": "Rimski senat i sam Katilina",
+   "scene": "Konzul je upravo izbjegao atentat i sazvao hitnu sjednicu na čuvanom mjestu. Za uhićenje nema dovoljno dokaza, pa riječima mora postići da protivnik sam ode iz grada."
+  }
  },
  {
   "id": "nesmiljen",
@@ -1002,7 +1023,14 @@
     "type": "text",
     "text": "Jedna rečenica nosi cijelu lekciju."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. srpnja 1849.",
+   "place": "Zakonodavna skupština, palača Bourbon, Pariz",
+   "work": "Rasprava o javnoj pomoći",
+   "audience": "Zastupnici, većinom konzervativci",
+   "scene": "Slavni pisac sjedi među konzervativcima, koji od njega očekuju umjerenost. On ih poziva da zakonom priskoče siromašnima i time riskira raskid s vlastitim političkim taborom."
+  }
  },
  {
   "id": "prijetvoran",
@@ -1250,7 +1278,14 @@
     "type": "text",
     "text": "Tri puta ista riječ, i svaki put veća."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. rujna 1792.",
+   "place": "Zakonodavna skupština, dvorana Manège, Pariz",
+   "work": "Govor o obrani domovine",
+   "audience": "Zastupnici Zakonodavne skupštine",
+   "scene": "Monarhija je pala prije tri tjedna, a neki ministri već pomišljaju na bijeg vlade iz Pariza. Danton se tomu protivi i od zastupnika traži opću mobilizaciju."
+  }
  },
  {
   "id": "pronicav",
@@ -1514,7 +1549,14 @@
     "type": "text",
     "text": "Armada je bila poražena jedanaest dana ranije, a kraljica je ipak došla pred vojsku."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. kolovoza 1588. (stari kalendar)",
+   "place": "Vojni tabor u Tilburyju na Temzi",
+   "work": "Govor vojsci u Tilburyju",
+   "audience": "Engleska kopnena vojska",
+   "scene": "Savjetnici strahuju za kraljičinu sigurnost među tolikim naoružanim ljudima, a ona ipak obilazi postrojbe. Riječi su sačuvane u pismu koje je kapelan Leonel Sharp napisao desetljećima poslije."
+  }
  },
  {
   "id": "jezgrovit",
@@ -1780,7 +1822,14 @@
     "type": "text",
     "text": "Ropstvo je u Sjedinjenim Državama ukinuto 1865., trinaest godina poslije, i govor je bio tiskan kao knjižica već iste godine kad je održan."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. srpnja 1852.",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "Što je robu Četvrti srpnja?",
+   "audience": "Rochestersko žensko društvo protiv ropstva i gosti",
+   "scene": "Najpoznatiji crni govornik u zemlji i urednik vlastitih novina pozvan je da uveliča državni praznik. Dvije godine ranije pooštren je zakon o odbjeglim robovima, a on odlučuje o tome ne šutjeti."
+  }
  },
  {
   "id": "nakana",
@@ -2047,7 +2096,14 @@
     "type": "text",
     "text": "Ostala je dvorana, pljesak za učenike i jedna riječ koju je netko tog ljeta napokon odredio."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. srpnja 1903.",
+   "place": "Licej u Albiju",
+   "work": "Govor mladeži",
+   "audience": "Učenici, roditelji i profesori",
+   "scene": "Socijalistički prvak vraća se u školu u kojoj je nekoć predavao, na svečanu podjelu nagrada na kraju školske godine. Umjesto uobičajenih čestitki govori maturantima o republici, miru i radu."
+  }
  },
  {
   "id": "pomutnja",
@@ -2314,7 +2370,14 @@
     "type": "text",
     "text": "Tako je jedna od najpoznatijih rečenica američkog jezika došla iz bilježnice jednog časnika, izrečena na jeziku koji on nije razumio."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. listopada 1877.",
+   "place": "Planine Bear Paw, Montana",
+   "work": "Poruka o predaji američkoj vojsci",
+   "audience": "General Howard i pukovnik Miles",
+   "scene": "Nakon petodnevne opsade većina je poglavica mrtva, a dio naroda razbježao se po brdima bez hrane. Riječi znamo samo preko tumača i engleskog zapisa jednog časnika."
+  }
  },
  {
   "id": "iskon",
@@ -2576,7 +2639,14 @@
     "type": "text",
     "text": "Drama je tiskana tek 1623., a rečenica o Brutu pokazala se jačom od svake optužnice."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599.",
+   "place": "London",
+   "work": "Julije Cezar, III. čin, 2. prizor",
+   "audience": "U drami: rimski puk na Forumu",
+   "scene": "Cezar je tek ubijen, a svjetina je upravo klicala njegovim ubojicama. Antonije dobiva dopuštenje za kratak pogrebni govor i ima samo nekoliko minuta da preokrene raspoloženje. Riječi su Shakespeareove."
+  }
  },
  {
   "id": "suton",
@@ -2838,7 +2908,14 @@
     "type": "text",
     "text": "Sljedećeg ljeta u Ateni je izbila kuga, 429. umro je Periklo, a rat je grad na kraju izgubio. Rečenica je nadživjela grad koji je slavila."
    }
-  ]
+  ],
+  "context": {
+   "date": "zima 431./430. pr. Kr.",
+   "place": "Javno groblje, Atena",
+   "work": "Tukidid, Povijest Peloponeskog rata, II, 35–46",
+   "audience": "Građani, stranci i obitelji poginulih",
+   "scene": "Vodeći atenski državnik mora utješiti obitelji i opravdati rat koji je sam zagovarao. Govor poznajemo samo u Tukididovoj obradi, a povjesničar otvoreno priznaje da ne prenosi doslovne riječi."
+  }
  },
  {
   "id": "milozvučan",
@@ -3105,7 +3182,14 @@
     "type": "text",
     "text": "Platon je, kako sam kaže, bio u dvorani, ali piše naknadno, a i Ksenofont je ostavio svoju *Apologiju*, prilično drukčiju. Sokrat koji ovdje govori Platonov je, i ne možemo odvojiti udio jednog od drugog."
    }
-  ]
+  ],
+  "context": {
+   "date": "399. pr. Kr.",
+   "place": "Narodni sud, Atena",
+   "work": "Platon, Obrana Sokratova, 21d i 42a",
+   "audience": "Oko petsto porotnika izabranih ždrijebom",
+   "scene": "Filozof se brani sam, svakodnevnim govorom s trga, bez molbi i suza kakve sud očekuje. Umjesto da ublaži optužbu, objašnjava kako je svojim ispitivanjem uglednika stekao neprijatelje."
+  }
  },
  {
   "id": "bjelodan",
@@ -3368,7 +3452,14 @@
     "type": "text",
     "text": "Ipak, Kvintilijan u 1. stoljeću kaže da se njezin latinski govor još čita, i to ne samo iz uljudnosti prema ženama. Engleski ima svoju inačicu iste misli, „nema oporezivanja bez zastupanja“, a istu težinu nosi i Hortenzijino pitanje o udjelu u vlasti."
    }
-  ]
+  ],
+  "context": {
+   "date": "42. pr. Kr.",
+   "place": "Forum, Rim",
+   "work": "Apijan, Građanski ratovi, IV, 32–34",
+   "audience": "Trijumviri i okupljeni narod",
+   "scene": "Rimljanke nemaju pravo javno nastupati u politici, a ipak jedna od njih govori pred ljudima koji svakodnevno potpisuju smrtne osude. Tekst je na grčkom sastavio Apijan, dva stoljeća kasnije."
+  }
  },
  {
   "id": "bešćutan",
@@ -3642,7 +3733,13 @@
     "type": "text",
     "text": "Vjerojatno nikad nije izgovoren na toj obali, a ipak tako točno sažima trenutak da se prelazak više ne pripovijeda bez njega."
    }
-  ]
+  ],
+  "context": {
+   "date": "711.",
+   "work": "Al-Makari, Nafh al-tib, oko 1630",
+   "audience": "Vojska, većinom Berberi",
+   "scene": "Zapovjednik je prešao tjesnac i čeka sukob s kraljevom vojskom, daleko od pojačanja. Govor mu pripisuju znatno kasniji arapski pisci, dok ga najstariji izvori o osvajanju ne spominju."
+  }
  },
  {
   "id": "cjepidlaka",
@@ -3910,7 +4007,14 @@
     "type": "text",
     "text": "Poznata rečenica *Hier stehe ich, ich kann nicht anders* nije u zapisima sa sabora, a pojavljuje se tek u tiskanoj inačici iz Wittenberga i većina je povjesničara smatra dodatkom. Legenda je zadržala pozu, a zaboravila metodu."
    }
-  ]
+  ],
+  "context": {
+   "date": "18. travnja 1521.",
+   "place": "Biskupski dvor, Worms",
+   "work": "Saslušanje pred carskim saborom",
+   "audience": "Car Karlo V., knezovi i crkveni velikodostojnici",
+   "scene": "Profesor iz Wittenberga imao je jednu noć za razmišljanje. Ako ustraje, prijeti mu sudbina Jana Husa, kojeg je stotinu godina prije na lomaču poslao crkveni sabor unatoč carskom jamstvu."
+  }
  },
  {
   "id": "plandovati",
@@ -4182,7 +4286,14 @@
     "type": "text",
     "text": "Naseljenici su razumjeli i predobro: 1661. otjerali su Vieiru i isusovce iz Maranhãa. Tiskani tekst nije zapisnik toga dana nego njegovo vlastito, kasnije uređeno izdanje."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. lipnja 1654.",
+   "place": "São Luís do Maranhão, Brazil",
+   "work": "Propovijed svetog Antuna ribama",
+   "audience": "Portugalski naseljenici",
+   "scene": "Isusovac je na čelu misija u koloniji i u otvorenom je sukobu s robovlasnicima koji pune crkvu. Blagdan sveca daje mu priliku da ih prozove, a da nikoga ne imenuje."
+  }
  },
  {
   "id": "perivoj",
@@ -4436,7 +4547,14 @@
     "type": "text",
     "text": "Njegove rezolucije prolaze s malom većinom, a borbe kod Lexingtona i Concorda počinju 19. travnja, manje od četiri tjedna kasnije. Riječi možda jesu Wirtove, ali je dilema svoje obavila."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. ožujka 1775.",
+   "place": "Crkva sv. Ivana, Richmond, Virginia",
+   "work": "Drugi virginijski konvent",
+   "audience": "Zastupnici kolonije Virginije",
+   "scene": "Odvjetnik i vatreni govornik traži da se odmah ustroji milicija, a oprezniji zastupnici još čekaju odgovor iz Londona. Tekst je iz sjećanja svjedoka sastavio životopisac William Wirt i objavio 1817."
+  }
  },
  {
   "id": "usplahiren",
@@ -4701,7 +4819,14 @@
     "type": "text",
     "text": "Stoljeće kasnije Republika je prizor odlila u broncu: Dalouova reljefna skica izložena je 1883., a brončani reljef u Palais-Bourbonu od 1891. Kralj je 27. lipnja popustio, lica su u bronci, a točnih riječi nema nigdje."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. lipnja 1789.",
+   "place": "Dvorana Menus-Plaisirs, Versailles",
+   "work": "Kraljevska sjednica državnih staleža",
+   "audience": "Markiz de Dreux-Brézé i zastupnici Trećeg staleža",
+   "scene": "Plemić kojeg je vlastiti stalež odbacio odgovara kraljevu izaslaniku u dvorani koju bi trebalo isprazniti. Oko palače su vojnici, a nitko ne zna hoće li dobiti zapovijed da uđu."
+  }
  },
  {
   "id": "zadužbina",
@@ -4963,7 +5088,14 @@
     "type": "text",
     "text": "Hrvatska je smrtnu kaznu ukinula Ustavom iz 1990., Francuska zakonom od 9. listopada 1981. Argument je čekao gotovo dvjesto godina da ga netko sasluša do kraja."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. svibnja 1791.",
+   "place": "Ustavotvorna skupština, dvorana Manège, Pariz",
+   "work": "Rasprava o kaznenom zakoniku",
+   "audience": "Zastupnici Ustavotvorne skupštine",
+   "scene": "Mladi odvjetnik iz Arrasa, još bez veće moći, zastupa manjinsko stajalište. Želi uvjeriti skupštinu da država koja ubija ne štiti zakon, nego kvari javni moral."
+  }
  },
  {
   "id": "uznosit",
@@ -5222,7 +5354,14 @@
     "type": "text",
     "text": "Tekst ostaje nesiguran, gesta ne: svi je izvori bilježe, a Vernet ju je 1825. učvrstio. Ti oproštaji nisu bili potpuni: 1. ožujka 1815., manje od godine poslije, Napoleon se iskrcava u Golfe-Juanu."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. travnja 1814.",
+   "place": "Dvorište Cheval-Blanc, dvorac Fontainebleau",
+   "work": "Oproštaj od Stare garde",
+   "audience": "Vojnici Stare garde",
+   "scene": "Poraženi car odlazi u progonstvo pod nadzorom stranih povjerenika. Prije polaska obraća se ljudima koji bi se za njega još borili i traži od njih da nastave služiti Francuskoj."
+  }
  },
  {
   "id": "krepost",
@@ -5484,7 +5623,14 @@
     "type": "text",
     "text": "Takva je narav maksime: na njoj nema imena. Zato ona jednako sudi i onome tko ju je napisao."
    }
-  ]
+  ],
+  "context": {
+   "date": "15. veljače 1819.",
+   "place": "Angostura, danas Ciudad Bolívar, Venezuela",
+   "work": "Otvaranje Kongresa u Angosturi",
+   "audience": "Zastupnici drugog venezuelanskog kongresa",
+   "scene": "Rat za neovisnost još nije dobiven, a zapovjednik već raspravlja o tome kakvu državu treba graditi. Boji se da narod odgojen u pokornosti neće znati sačuvati slobodu bez škole i čvrstih ustanova."
+  }
  },
  {
   "id": "ruho",
@@ -5750,7 +5896,14 @@
     "type": "text",
     "text": "Odjek je poznat: Churchill u svibnju 1940. nudi „krv, trud, suze i znoj”, istim načinom gradnje. Da je posudio od Garibaldija, često se tvrdi i vjerojatno je, ali nije dokazano."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. srpnja 1849.",
+   "place": "Trg svetog Petra, Rim",
+   "work": "Poziv dobrovoljcima pri odlasku iz Rima",
+   "audience": "Vojnici i građani na trgu",
+   "scene": "Republika je pala, a francuske postrojbe stoje pred vratima grada. Zapovjednik dobrovoljaca odbija predaju i traži ljude koji će s njim u brda. Govor nije bio zapisan, prenijeli su ga svjedoci."
+  }
  },
  {
   "id": "mudroslovlje",
@@ -6033,7 +6186,14 @@
     "type": "text",
     "text": "Na fotografiji iz 1864. čovjek je tu, a riječi su tuđe. Što je od njegova govora ostalo u Smithovu tekstu, ne možemo znati."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854.",
+   "place": "Obala Puget Sounda, danas Seattle",
+   "work": "Tekst Teda Perryja za film Home (1972)",
+   "audience": "Guverner Isaac Stevens i okupljeni narod",
+   "scene": "Poglavica naroda Suquamish i Duwamish odgovara guverneru koji dolazi otkupiti zemlju. Taj govor nitko nije doslovno zapisao, a slavna rečenica nastala je više od stoljeća poslije, za film."
+  }
  },
  {
   "id": "jogunast",
@@ -6304,7 +6464,14 @@
     "type": "text",
     "text": "Retka koji je nedostajao upisan je u Ustav tek 1920., četrnaest godina nakon njezine smrti. U Hrvatskoj su žene glasovale prvi put 1945."
    }
-  ]
+  ],
+  "context": {
+   "date": "početak 1873.",
+   "place": "Okrug Monroe, New York",
+   "work": "Je li zločin da građanin SAD-a glasuje?",
+   "audience": "Stanovnici okruga, mogući porotnici",
+   "scene": "Optužena čeka suđenje i to vrijeme koristi za obilazak mjesta iz kojih će doći njezini porotnici. Na sudu možda neće smjeti govoriti, pa svoju obranu iznosi unaprijed, večer za večeri."
+  }
  },
  {
   "id": "uzdanica",
@@ -6576,7 +6743,14 @@
     "type": "text",
     "text": "Vijeće je izabralo progonstvo u utvrđeno mjesto. Godine 1873. otplovila je u Novu Kaledoniju, a nakon amnestije 1880. vratila se i opet progovorila. Victor Hugo posvetio joj je pjesmu iz tog prosinca, *Viro Major*, što na latinskom znači „veća od čovjeka“."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. prosinca 1871.",
+   "place": "Šesto ratno vijeće, Versailles",
+   "work": "Suđenje Louise Michel",
+   "audience": "Časnici ratnog vijeća",
+   "scene": "Sedam mjeseci nakon sloma Komune vojni sudovi i dalje izriču kazne. Učiteljica s Montmartrea odbija obranu i ne moli za milost, premda joj prijeti smrtna kazna."
+  }
  },
  {
   "id": "bdjeti",
@@ -6840,7 +7014,14 @@
     "type": "text",
     "text": "Zola je otišao u Englesku prije izdržavanja kazne i umro 1902. Dreyfusa je 1906. oslobodio Kasacijski sud. Zolin ulog nikad nije propao: njegovi su pepeo 1908. prenijeli u Panthéon."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. veljače 1898.",
+   "place": "Porotni sud departmana Seine, Pariz",
+   "work": "Izjava porotnicima",
+   "audience": "Dvanaest porotnika",
+   "scene": "Najčitaniji francuski romanopisac odgovara za klevetu vojnih sudaca, a na ulici ga dočekuje neprijateljska svjetina. Kapetan zbog kojeg je sve počelo zatočen je na Vražjem otoku."
+  }
  },
  {
   "id": "kivan",
@@ -7087,7 +7268,14 @@
     "type": "text",
     "text": "Predavanje je izgubilo naslov, a odlomak je dobio svoj. Rečenicu je 1974. citirao Richard Nixon u oproštajnom govoru. ==Ono što se pamti nije bio argument, nego slika u kojoj se boravi.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "23. travnja 1910.",
+   "place": "Sorbonna, Pariz",
+   "work": "Građanstvo u republici",
+   "audience": "Profesori, studenti i uglednici",
+   "scene": "Bivši predsjednik na povratku iz Afrike obilazi europske prijestolnice. Pred učenom publikom brani djelovanje od podsmijeha i pita što republika smije tražiti od običnog čovjeka."
+  }
  },
  {
   "id": "ganuće",
@@ -7338,7 +7526,14 @@
     "type": "text",
     "text": "Rat 1914. zaustavio je borbu, žene starije od trideset godina s imovinskim uvjetom glasale su 1918., a ravnopravno biračko pravo postalo je zakon 2. srpnja 1928., osamnaest dana nakon njezine smrti. U Jugoslaviji su žene prvi put glasale 1945."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. studenoga 1913.",
+   "place": "Hartford, Connecticut",
+   "work": "Sloboda ili smrt",
+   "audience": "Pristaše ženskog prava glasa u Connecticutu",
+   "scene": "Vođa britanskih sufražetkinja prikuplja u Americi novac i potporu, a kod kuće je čeka povratak u zatvor. Mora objasniti zašto njezine pristaše razbijaju izloge i gladuju."
+  }
  },
  {
   "id": "mučaljiv",
@@ -7593,7 +7788,14 @@
     "quote": "„vencer no es convencer“",
     "text": "Iz njegova pisma iz prosinca 1936. Cijela rečenica možda je rekonstruirana, ==ali te su dvije riječi njegove.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "12. listopada 1936.",
+   "place": "Paraninf, Sveučilište u Salamanci",
+   "work": "Svečanost u povodu Dana rase",
+   "audience": "Profesori, časnici, falangisti i Carmen Polo",
+   "scene": "Građanski rat traje tri mjeseca, a stari rektor sluša govornike koji veličaju nasilje. Ustaje iako nije bio najavljen. Zapisa nema, a poznata je inačica rekonstrukcija, objavljena 1941. u Londonu."
+  }
  },
  {
   "id": "čeznuti",
@@ -7848,7 +8050,14 @@
     "type": "text",
     "text": "Tlo na kojem je govorio danas se zove August Kranti Maidan, „Poligon kolovoške revolucije“."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. kolovoza 1942.",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Govor uz rezoluciju Quit India",
+   "audience": "Odbor Indijskog nacionalnog kongresa",
+   "scene": "Usred svjetskog rata Kongres traži hitan odlazak Britanaca. Gandhi zna da bi vodstvo moglo biti uhićeno svakog trena, pa ljudima mora ostaviti uputu koja će vrijediti i bez njega."
+  }
  },
  {
   "id": "hr-zrinski-siget-1566",
@@ -7892,7 +8101,13 @@
     "type": "text",
     "text": "Zajčev zbor i danas se pjeva na stadionima i u školama."
    }
-  ]
+  ],
+  "context": {
+   "date": "1876.",
+   "place": "Zagreb, praizvedba opere",
+   "work": "Ivan Zajc, Nikola Šubić Zrinjski, posljednji čin",
+   "scene": "Na pozornici je rujan 1566.: utvrda gori, a posada se sprema za proboj. Riječi nisu povijesni zapis, nego stihovi libreta Huge Badalića, napisani tri stoljeća nakon opsade Sigeta."
+  }
  },
  {
   "id": "hr-starcevic-bog-i-hrvati",
@@ -7935,7 +8150,13 @@
     "type": "text",
     "text": "Njegove su ideje kasnije tumačene na vrlo različite, katkad i suprotne načine."
    }
-  ]
+  ],
+  "context": {
+   "date": "1861.",
+   "place": "Hrvatski sabor, Zagreb",
+   "work": "Geslo pravaške politike",
+   "scene": "Sabor raspravlja treba li se Hrvatska vezati uz Beč ili uz Peštu. Starčević odbija oba izbora i s Eugenom Kvaternikom postavlja temelje politike koja se poziva na hrvatsko državno pravo."
+  }
  },
  {
   "id": "hr-bozicni-ustav-1990",
@@ -7974,7 +8195,14 @@
     "type": "text",
     "text": "Datum 30. svibnja i danas se obilježava kao Dan državnosti."
    }
-  ]
+  ],
+  "context": {
+   "date": "22. prosinca 1990.",
+   "place": "Hrvatski sabor, Zagreb",
+   "work": "Ustav Republike Hrvatske, Izvorišne osnove",
+   "audience": "Zastupnici i građani Hrvatske",
+   "scene": "Hrvatska je formalno još jugoslavenska republika, a dio zemlje već je izvan nadzora vlasti. Prvi višestranački Sabor donosi ustav koji novu državu utemeljuje u dugoj povijesti."
+  }
  },
  {
   "id": "hr-ustavna-odluka-1991",
@@ -8013,7 +8241,14 @@
     "type": "text",
     "text": "Glagol ==proglašava se== čini rečenicu činom: izgovorena i izglasana, ona stvara državu."
    }
-  ]
+  ],
+  "context": {
+   "date": "25. lipnja 1991.",
+   "place": "Hrvatski sabor, Zagreb",
+   "work": "Ustavna odluka o suverenosti i samostalnosti",
+   "audience": "Zastupnici Sabora",
+   "scene": "Mjesec dana ranije građani su se na referendumu velikom većinom izjasnili za samostalnost. Sabor sada tu volju pretvara u pravni čin, istoga dana kad to čini i Slovenija."
+  }
  },
  {
   "id": "hitar",
@@ -10616,7 +10851,13 @@
     "type": "text",
     "text": "Ako ljeti budeš u Dubrovniku, poslušaj kad se pjeva na otvaranju Igara."
    }
-  ]
+  ],
+  "context": {
+   "date": "1628.",
+   "place": "Dubrovnik",
+   "work": "Dubravka",
+   "scene": "Dok susjednim zemljama vladaju Osmanlije i Venecija, mali grad sam bira svojeg kneza. Gundulić, i sam član vlastele, za dubrovačku publiku piše igru o pastirima koji slave svoju Dubravu."
+  }
  },
  {
   "id": "quote-hr-lijepa-nasa",
@@ -10660,7 +10901,14 @@
     "type": "text",
     "text": "Sljedeći put kad je čuješ, znaš da ju je napisao pravnik u carskoj službi, a uglazbio kadet."
    }
-  ]
+  ],
+  "context": {
+   "date": "14. ožujka 1835.",
+   "place": "Zagreb",
+   "work": "Horvatska domovina, u listu Danica",
+   "audience": "Čitatelji Gajeve Danice",
+   "scene": "Gajev tjednik izlazi tek nekoliko mjeseci i okuplja prve preporoditelje. Mihanović, pravnik i carski činovnik, šalje mu domoljubnu pjesmu od četrnaest strofa, bez pomisli na himnu."
+  }
  },
  {
   "id": "quote-hr-gaj-nije-propala",
@@ -10710,7 +10958,12 @@
     "type": "text",
     "text": "Kad kažeš „još nije sve izgubljeno“, govoriš kao Gaj."
    }
-  ]
+  ],
+  "context": {
+   "date": "1833.",
+   "work": "Horvatov sloga i zjedinjenje",
+   "scene": "Gaj je tri godine prije objavio nacrt novog pravopisa, a svoje novine još nema. Hrvatske su zemlje upravno razjedinjene, pa budnica poziva razdvojene krajeve da se prepoznaju kao jedna cjelina."
+  }
  },
  {
   "id": "quote-hr-tesla-buducnost",
@@ -10761,7 +11014,10 @@
     "type": "text",
     "text": "Kad netko drugi pobere slavu za tvoj rad, sjeti se Tesle."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Izumitelj je u starosti gledao kako drugima pripisuju zasluge za radio i električne mreže. Rečenica se veže uz to razdoblje i prenose je životopisci, ali njezino podrijetlo nije pouzdano utvrđeno."
+  }
  },
  {
   "id": "quote-hr-radic-guske",
@@ -10811,7 +11067,14 @@
     "type": "text",
     "text": "Kad netko žuri bez plana, reci mu što je Radić rekao."
    }
-  ]
+  ],
+  "context": {
+   "date": "24. studenoga 1918.",
+   "place": "Narodno vijeće SHS, Zagreb",
+   "work": "Govor protiv bezuvjetnog ujedinjenja",
+   "audience": "Članovi Narodnog vijeća",
+   "scene": "Talijanska vojska napreduje na obali i većina vijećnika želi izaslanstvo odmah poslati u Beograd. Radić ostaje gotovo sam u zahtjevu da se prije odluke utvrdi kakva će država biti."
+  }
  },
  {
   "id": "quote-hr-ujevic-jadikovka",
@@ -10855,7 +11118,13 @@
     "type": "text",
     "text": "Pročitaj cijelu pjesmu naglas. Traje minutu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1920.",
+   "place": "Beograd",
+   "work": "Svakidašnja jadikovka, zbirka Lelek sebra",
+   "scene": "Ujević se iz ratnog Pariza vratio razočaran u politiku kojoj je kao mladić bio odan. U prvoj samostalnoj zbirci obraća se Bogu glasom čovjeka koji više nema ni druga ni oslonca."
+  }
  },
  {
   "id": "quote-hr-libertas",
@@ -10906,7 +11175,13 @@
     "type": "text",
     "text": "Kad prođeš ispod tih vrata, podigni pogled."
    }
-  ]
+  ],
+  "context": {
+   "place": "Tvrđava Lovrijenac, Dubrovnik",
+   "work": "Natpis nad ulazom u tvrđavu",
+   "audience": "Svatko tko ulazi u tvrđavu",
+   "scene": "Tko drži Lovrijenac, prijeti i samom gradu, pa se posada često mijenjala da se nitko ondje ne učvrsti. Latinski stih stariji je od natpisa: potječe iz srednjovjekovne basne o psu i vuku."
+  }
  },
  {
   "id": "quote-hr-sokrat",
@@ -10956,7 +11231,14 @@
     "type": "text",
     "text": "Kad si potpuno siguran, postavi još jedno pitanje."
    }
-  ]
+  ],
+  "context": {
+   "date": "399. pr. Kr.",
+   "place": "Narodni sud, Atena",
+   "work": "Platon, Obrana Sokratova, 21d",
+   "audience": "Oko petsto porotnika",
+   "scene": "Sokrat pred sudom prepričava kako je provjeravao proročanstvo iz Delfa. Kratka izreka koju svi navode ne stoji u Platonovu tekstu, nego je kasniji sažetak tog odlomka."
+  }
  },
  {
   "id": "quote-hr-alea",
@@ -11007,7 +11289,14 @@
     "type": "text",
     "text": "„Prijeći Rubikon“ i danas kažemo za odluku koja se ne može povući."
    }
-  ]
+  ],
+  "context": {
+   "date": "siječanj 49. pr. Kr.",
+   "place": "Rijeka Rubikon, sjeverna Italija",
+   "work": "Svetonije, Božanski Julije, 32",
+   "audience": "Cezarova pratnja i vojnici",
+   "scene": "Osvajač Galije mora birati između povratka bez vojske, uz prijetnju suđenjem, i građanskog rata. Riječi su zapisali Svetonije i Plutarh, više od stoljeća poslije, i ne slažu se u svemu."
+  }
  },
  {
   "id": "quote-hr-descartes",
@@ -11058,7 +11347,13 @@
     "type": "text",
     "text": "Kad sumnjaš u sebe: misliš, dakle jesi."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637.",
+   "place": "Leiden",
+   "work": "Rasprava o metodi, IV. dio",
+   "scene": "Francuz koji živi u Nizozemskoj objavljuje svoju prvu knjigu bez potpisa, i to na francuskom umjesto na latinskom. Želi da ga razumiju i ljudi izvan sveučilišta, pa im pripovijeda vlastiti put do sigurnosti."
+  }
  },
  {
   "id": "quote-hr-hamlet",
@@ -11109,7 +11404,13 @@
     "type": "text",
     "text": "Kad oklijevaš, sjeti se: i Hamlet je oklijevao."
    }
-  ]
+  ],
+  "context": {
+   "date": "oko 1600.",
+   "place": "London",
+   "work": "Hamlet, III. čin, 1. prizor",
+   "scene": "Princ vjeruje da je sam, a kralj i Polonije prisluškuju ga iza zastora. Ofelija čeka u blizini kao mamac. Iz njegovih riječi žele doznati je li doista lud ili se pretvara."
+  }
  },
  {
   "id": "quote-hr-heureka",
@@ -11160,7 +11461,13 @@
     "type": "text",
     "text": "Kad riješiš problem, reci to naglas."
    }
-  ]
+  ],
+  "context": {
+   "date": "3. stoljeće pr. Kr.",
+   "place": "Sirakuza, Sicilija",
+   "work": "Vitruvije, O arhitekturi, IX, predgovor",
+   "scene": "Kralj sumnja da ga je majstor prevario i zadatak povjerava najboljem matematičaru u gradu. Prema priči učenjak je iz kupelji gol istrčao na ulicu. Zapisao ju je tek Vitruvije, oko dvjesto godina poslije."
+  }
  },
  {
   "id": "quote-hr-armstrong",
@@ -11211,7 +11518,14 @@
     "type": "text",
     "text": "Kad počinješ nešto novo: i mali korak može biti skok."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. srpnja 1969.",
+   "place": "More Tišine, Mjesec",
+   "work": "Misija Apollo 11",
+   "audience": "Gledatelji televizijskog prijenosa diljem svijeta",
+   "scene": "Nekoliko sati nakon slijetanja zapovjednik misije oprezno izlazi iz modula, dok Aldrin čeka unutra. Nitko pouzdano ne zna kako će se tlo ponašati, a cijeli svijet sluša preko radijske veze."
+  }
  },
  {
   "id": "quote-hr-galilei",
@@ -11262,7 +11576,14 @@
     "type": "text",
     "text": "Kad moraš popustiti neistini, barem to možeš misliti."
    }
-  ]
+  ],
+  "context": {
+   "date": "22. lipnja 1633.",
+   "place": "Samostan Santa Maria sopra Minerva, Rim",
+   "work": "Giuseppe Baretti, The Italian Library, 1757",
+   "audience": "Suci rimske inkvizicije",
+   "scene": "Bolestan i gotovo sedamdesetogodišnji učenjak na koljenima čita odricanje od Kopernikova nauka. Rečenica koju mu pripisuje legenda pojavljuje se u tisku više od stoljeća nakon presude."
+  }
  },
  {
   "id": "quote-hr-king-san",
@@ -11313,7 +11634,14 @@
     "type": "text",
     "text": "Kad govoriš pred drugima, pokušaj ponoviti jednu rečenicu. Ljudi će je zapamtiti."
    }
-  ]
+  ],
+  "context": {
+   "date": "28. kolovoza 1963.",
+   "place": "Lincolnov spomenik, Washington",
+   "work": "Marš na Washington za posao i slobodu",
+   "audience": "Oko 250 000 ljudi",
+   "scene": "Kongres razmatra zakon o građanskim pravima, a na Jugu je policija još u svibnju na prosvjednike puštala pse. Mladi baptistički pastor govori među posljednjima, nakon dugog i vrućeg dana."
+  }
  },
  {
   "id": "quote-hr-churchill-krv",
@@ -11364,7 +11692,14 @@
     "type": "text",
     "text": "Kad vodiš ljude, reci istinu o cijeni."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. svibnja 1940.",
+   "place": "Donji dom, Westminsterska palača, London",
+   "work": "Prvi govor u ulozi premijera",
+   "audience": "Zastupnici Donjeg doma",
+   "scene": "Churchill je na dužnosti tri dana i traži povjerenje za koalicijsku vladu. Mnogi mu u vlastitoj stranci ne vjeruju, a njemački tenkovi istodobno probijaju bojišnicu na rijeci Meusi."
+  }
  },
  {
   "id": "quote-hr-heraklit",
@@ -11415,7 +11750,13 @@
     "type": "text",
     "text": "Kad se budeš bojao promjene, sjeti se: sve teče."
    }
-  ]
+  ],
+  "context": {
+   "date": "oko 500. pr. Kr.",
+   "place": "Efez, Mala Azija",
+   "work": "Platon, Kratil, 402a",
+   "scene": "Mislilac plemićkog roda, kojeg su već u antici zvali Mračnim, piše kratke i zagonetne rečenice. Slavna izreka nije među sačuvanim ulomcima: njome su njegov nauk saželi kasniji autori."
+  }
  },
  {
   "id": "quote-hr-seneka-skola",
@@ -11466,7 +11807,13 @@
     "type": "text",
     "text": "Kad vidiš geslo iznad škole, znaš što je Seneka zaista napisao."
    }
-  ]
+  ],
+  "context": {
+   "date": "oko 62. – 65.",
+   "work": "Moralna pisma Luciliju, 106, 12",
+   "audience": "Prijatelj Lucilije",
+   "scene": "Neronov nekadašnji učitelj povukao se s dvora i piše pisma o tome kako dobro živjeti. Upravo je potrošio stranice na sitničavo filozofsko pitanje i na kraju se ljuti na takvo mudrovanje."
+  }
  },
  {
   "id": "quote-hr-ciceron-tempora",
@@ -11517,7 +11864,14 @@
     "type": "text",
     "text": "Kad budeš jadikovao nad vremenima, znaj da to ljudi rade već 2000 godina."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. studenoga 63. pr. Kr.",
+   "place": "Hram Jupitera Statora, Rim",
+   "work": "Prvi govor protiv Katiline, 1, 2",
+   "audience": "Rimski senat",
+   "scene": "Konzul nabraja što se sve zna o zavjeri, a čovjek o kojem govori sluša ga s klupe. Prekorava i senatore, i samoga sebe, zato što se protiv krivca još ništa nije poduzelo."
+  }
  },
  {
   "id": "quote-hr-berliner",
@@ -11568,7 +11922,14 @@
     "type": "text",
     "text": "Kad želiš pokazati potporu, pokušaj progovoriti jezikom drugoga."
    }
-  ]
+  ],
+  "context": {
+   "date": "26. lipnja 1963.",
+   "place": "Vijećnica Schöneberg, Zapadni Berlin",
+   "work": "Govor pred vijećnicom Schöneberg",
+   "audience": "Više od 400 000 Berlinčana",
+   "scene": "Grad je otok okružen Istočnom Njemačkom i strahuje da će ga saveznici žrtvovati. Američki predsjednik upravo je vidio zid i na papirić si zapisuje kako se njemačke riječi izgovaraju."
+  }
  },
  {
   "id": "quote-hr-marulic-judita",
@@ -11604,7 +11965,13 @@
     "type": "text",
     "text": "Judita koja pobjeđuje Holoferna bila je poruka suvremenicima ugroženima od Osmanlija."
    }
-  ]
+  ],
+  "context": {
+   "date": "1501. (tiskano 1521.)",
+   "place": "Split; tiskano u Veneciji",
+   "work": "Judita, početak prvog pjevanja",
+   "scene": "Splitski humanist, u Europi poznat po latinskim djelima, okreće se čitateljima koji latinski ne znaju. Na početku epa najavljuje junakinju i pritom moli Boga za pomoć u pripovijedanju."
+  }
  },
  {
   "id": "quote-hr-zrinski-pismo",
@@ -11640,7 +12007,14 @@
     "type": "text",
     "text": "Posmrtni ostaci Zrinskog i Frankopana preneseni su 1919. u zagrebačku katedralu."
    }
-  ]
+  ],
+  "context": {
+   "date": "29. travnja 1671.",
+   "place": "Bečko Novo Mjesto",
+   "work": "Oproštajno pismo supruzi",
+   "audience": "Katarina Zrinska",
+   "scene": "Bivši hrvatski ban zna da će sutra ujutro biti pogubljen, zajedno sa šurjakom Frankopanom. Katarina je i sama bila u uroti, a obitelji oduzimaju imanja. Ostalo mu je samo ovo pismo."
+  }
  },
  {
   "id": "quote-hr-gundulic-kolo",
@@ -11676,7 +12050,13 @@
     "type": "text",
     "text": "Isto kolo vrti se i u Boetiju i u srednjovjekovnim rukopisima: sreća se okreće svima."
    }
-  ]
+  ],
+  "context": {
+   "date": "17. stoljeće (tiskano 1826.)",
+   "place": "Dubrovnik",
+   "work": "Osman, I. pjevanje",
+   "scene": "Vijest o ubojstvu mladog sultana 1622. odjeknula je Europom, a Dubrovnik mu je plaćao danak. Pjesnik suvremeni događaj pretvara u ep. Djelo je ostalo nedovršeno i dugo je kružilo u prijepisima."
+  }
  },
  {
   "id": "quote-hr-drzic-ljudi-nahvao",
@@ -11712,7 +12092,14 @@
     "type": "text",
     "text": "Držić je kasnije pisao pisma Cosimu Mediciju s planom urote protiv dubrovačke vlade."
    }
-  ]
+  ],
+  "context": {
+   "date": "1551.",
+   "place": "Vijećnica, Dubrovnik",
+   "work": "Dundo Maroje, prolog Dugog Nosa",
+   "audience": "Dubrovačka vlastela i građani",
+   "scene": "Pokladno je vrijeme i u Vijećnici igra družina Pomet. Prije same komedije na pozornicu izlazi čarobnjak i pod krinkom bajke o dalekim zemljama govori o ljudima koji sjede u gledalištu."
+  }
  },
  {
   "id": "quote-hr-senoa-budi-svoj",
@@ -11748,7 +12135,13 @@
     "type": "text",
     "text": "Rečenica se danas citira i kao osobni savjet."
    }
-  ]
+  ],
+  "context": {
+   "date": "druga polovica 19. stoljeća",
+   "place": "Zagreb",
+   "work": "Budi svoj!",
+   "scene": "Šenoa je urednik, kazališni čovjek i gradski senator, a najviše piše za čitatelje koji su dotad kupovali njemačke knjige. U ovoj se pjesmi izravno obraća čitatelju i traži od njega uspravan život."
+  }
  },
  {
   "id": "quote-hr-goran-jama",
@@ -11784,6 +12177,11 @@
     "type": "text",
     "text": "Kovačić je ubijen u srpnju 1943. *Jama* je prevedena na mnoge jezike."
    }
-  ]
+  ],
+  "context": {
+   "date": "1943.",
+   "work": "Jama, I. pjevanje",
+   "scene": "Pjesnik je krajem 1942. sa starim Vladimirom Nazorom otišao u partizane i poemu piše među borcima i ranjenicima. Govor prepušta žrtvi ustaškog pokolja, koja sama pripovijeda što joj je učinjeno."
+  }
  }
 ]

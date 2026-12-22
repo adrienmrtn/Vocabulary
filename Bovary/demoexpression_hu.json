@@ -1,8 +1,19 @@
 {
  "expression": "Kilóg a lóláb",
- "meaning": "Kiderül valakinek a rejtett, rossz szándéka.",
- "origin": "A népi hiedelem szerint az ördög emberi alakot ölthetett, de lólábát nem tudta elrejteni, és ez elárulta.",
- "story": "Az elegáns idegen kedvesen mosolyog, finom ruhát visel, mindenki megbízik benne. Aztán valaki észreveszi a köpenye alól kilógó patát. Ettől kezdve mindenki tudja, kivel van dolga.",
+ "meaning": "Kiderül, hogy a szép szavak vagy a kedves ajánlat mögött rejtett, önző szándék van.",
+ "parts": [
+  {
+   "word": "Az ördög lólába",
+   "note": "A néphit szerint az ördög bármilyen alakot felvehet, de az egyik lába ló patája marad, és azt nem tudja átváltoztatni."
+  },
+  {
+   "word": "Kilóg a lóláb",
+   "note": "Ma már senki sem gondol patára: ami kilóg, az a hátsó szándék, amelyet valaki gondosan el akart takarni."
+  }
+ ],
+ "join": "→",
+ "origin": "A patás ördög egész Európában ismert alak, a németek is Pferdefußt, vagyis lólábat emlegetnek, ha egy ügyben bökkenő van. Azt, hogy a magyar szólás önállóan született-e, vagy német mintára, nem tudjuk biztosan.",
+ "story": "Bál a fogadóban. Megérkezik egy elegáns idegen: finom köpeny, kifogástalan modor, mindenkihez van egy kedves szava. Tánc közben meglebben a köpeny, és valaki lenéz. A csizma helyén pata.\n\nA népmesék ördöge így bukik le újra meg újra. Az ördög lassan kikopott a történetből, a lóláb viszont megmaradt: ma egy túl szép szerződés vagy egy gyanúsan ingyenes ajándék alól lóg ki.",
  "example": "Hiába beszélt a közjóról, hamar kilógott a lóláb: csak a saját hasznát nézte.",
- "tip": "Mindig leleplezésről szól: arra mondjuk, amikor a valódi szándék akaratlanul kiderül."
+ "tip": "Mindig leleplezésről szól, ezért bírálatként hat. Gyakran áll múlt időben vagy kérdésben: „Hol lóg ki a lóláb?”"
 }

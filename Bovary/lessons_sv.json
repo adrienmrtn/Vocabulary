@@ -222,7 +222,14 @@
     "type": "text",
     "text": "Två minuter, tio meningar, ett ord som vandrar. En idé som ska bli ihågkommen behöver ofta just tre steg."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 november 1863",
+   "place": "Soldatkyrkogården i Gettysburg, Pennsylvania",
+   "work": "Invigningen av soldatkyrkogården",
+   "audience": "En folkmassa samlad vid krigsgravarna",
+   "scene": "Lincoln är president i ett land som har slitits itu av inbördeskriget. Han är inbjuden att säga några ord efter dagens huvudtalare, och måste förklara varför så många har dött och varför kriget ska fortsätta."
+  }
  },
  {
   "id": "fager",
@@ -498,7 +505,14 @@
     "type": "text",
     "text": "Det är Gages version som vann. En refräng är lättare att bära med sig än ett resonemang, och därför lever frågan kvar medan det hon verkligen sa i Akron nästan är glömt."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 maj 1851",
+   "place": "Akron, Ohio",
+   "work": "Kvinnorättskonventet i Ohio",
+   "audience": "Konventets deltagare, bland dem flera pastorer",
+   "scene": "Truth är omkring femtio år, född i slaveri och nu kringresande predikant. Hon tar ordet utan manus i en debatt om kvinnans förmåga. Talet finns i två nedteckningar, från 1851 och 1863, som skiljer sig kraftigt åt."
+  }
  },
  {
   "id": "högdragen",
@@ -768,7 +782,14 @@
     "type": "text",
     "text": "Målaren Maccari färdigställde fresken 1888 och gjorde Cicero till en gammal man, fast han var 43. Han hade valt att peka ut sin motståndare, inte att beskriva honom."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 november 63 f.Kr.",
+   "place": "Jupiter Stators tempel, Rom",
+   "work": "Första talet mot Catilina",
+   "audience": "Roms senat, med Catilina själv på plats",
+   "scene": "Cicero är konsul och har just undgått ett mordförsök. Han vet att en kupp förbereds men har svårt att få senaten att handla. Nu måste han få motståndaren att avslöja sig eller ge sig av."
+  }
  },
  {
   "id": "oförvägen",
@@ -1038,7 +1059,14 @@
     "type": "text",
     "text": "Han gav sina åhörare rätt i en mening och tog den tillbaka i nästa. Därför kunde ingen enkelt avfärda honom."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 juli 1849",
+   "place": "Lagstiftande församlingen, Palais Bourbon, Paris",
+   "work": "Debatten om lagar för den offentliga fattigvården",
+   "audience": "Församlingens ledamöter",
+   "scene": "Hugo är en firad författare och invald på de konservativas lista. Han begär ordet för de fattigaste inför kolleger som helst vill tala om ordning. Dagen blir ett steg bort från hans egna partivänner."
+  }
  },
  {
   "id": "bitterljuv",
@@ -1310,7 +1338,14 @@
     "type": "text",
     "text": "Tre repetitioner räckte för att få en hel stad att resa sig, och för att ge eftervärlden en formulering som aldrig riktigt gått ur bruk."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 september 1792",
+   "place": "Lagstiftande församlingen, Salle du Manège, Paris",
+   "work": "Talet om fosterlandets försvar",
+   "audience": "Församlingens ledamöter",
+   "scene": "Kungen är avsatt sedan tre veckor och fiendens trupper närmar sig huvudstaden. Danton, justitieminister, ska få en skrämd stad att gripa till vapen i stället för att fly. Samma dag börjar morden i fängelserna."
+  }
  },
  {
   "id": "lömsk",
@@ -1594,7 +1629,14 @@
     "type": "text",
     "text": "Hon vände sin svaghet till sitt första argument, och därför är det den hon blir ihågkommen för."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 augusti 1588",
+   "place": "Lägret i Tilbury, vid Themsen, Essex",
+   "work": "Talet till trupperna i Tilbury",
+   "audience": "Soldaterna i den engelska landarmén",
+   "scene": "Den spanska flottan är på flykt, men ingen i lägret vet säkert att faran är över. Drottningen har rest till sina soldater för att visa att hon delar risken. Orden är kända genom ett brev som skrevs decennier senare."
+  }
  },
  {
   "id": "omutlig",
@@ -1881,7 +1923,14 @@
     "type": "text",
     "text": "En dag för sent och ett enda litet ord som aldrig kommer: det räckte för att hela salen skulle förstå."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 juli 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "Högtidstal med anledning av nationaldagen",
+   "audience": "Fem till sex hundra åhörare",
+   "scene": "Douglass har flytt ur slaveriet och är nu tidningsman och en av rörelsens stora talare. Han är inbjuden att fira friheten medan miljoner människor ännu är andras egendom. Frågan är om han tänker spela med."
+  }
  },
  {
   "id": "fåfänga",
@@ -2164,7 +2213,14 @@
     "type": "text",
     "text": "Aulan i Albi hade bara velat ha ett tal till prisutdelningen, och fick en definition som fortfarande lärs ut."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 juli 1903",
+   "place": "Gymnasiet i Albi, södra Frankrike",
+   "work": "Talet till ungdomen, vid prisutdelningen",
+   "audience": "Elever, föräldrar och lärare",
+   "scene": "Den socialistiske politikern är tillbaka på skolan där han började som ung filosofilärare. Han ska säga något till dem som snart lämnar bänkarna, och väljer att tala om fred, arbete och karaktär."
+  }
  },
  {
   "id": "hänförelse",
@@ -2431,7 +2487,14 @@
     "type": "text",
     "text": "Det som finns kvar är texten, kort och kall som dagen den skrevs."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 oktober 1877",
+   "place": "Bear Paw-bergen, Montana",
+   "work": "Kapitulationen efter nez percé-folkets flykt",
+   "audience": "Överste Miles och general Howard",
+   "scene": "Joseph för ordet för ett utmattat folk som har belägrats i flera dagar i snö och kyla. Flera av de andra ledarna är döda. Hans ord nådde eftervärlden genom en tolk och en officer, så ordalydelsen är omstridd."
+  }
  },
  {
   "id": "förtröstan",
@@ -2706,7 +2769,14 @@
     "type": "text",
     "text": "En teaterscen blev den mest berömda lektionen i hur man talar sig förbi ett förbud."
    }
-  ]
+  ],
+  "context": {
+   "date": "omkring 1599, tryckt 1623",
+   "place": "Forum i Rom, i pjäsen",
+   "work": "Julius Caesar, tredje akten, scen 2",
+   "audience": "Folket i Rom, på scenen",
+   "scene": "Caesar är nyss mördad och folket har just hyllat hans banemän. Antonius får tala vid båren, men bara på mördarnas villkor. Ett enda felsteg kan kosta honom livet, så allt hänger på hur han lägger orden."
+  }
  },
  {
   "id": "vånda",
@@ -2976,7 +3046,14 @@
     "type": "text",
     "text": "Sommaren därpå kom pesten till Aten, och Perikles dog 429. Kriget gick förlorat, men meningen levde längre än staden den prisade."
    }
-  ]
+  ],
+  "context": {
+   "date": "vintern 431/430 f.Kr.",
+   "place": "Den offentliga begravningsplatsen, Aten",
+   "work": "Gravtalet, i Thukydides II, 35–46",
+   "audience": "Atens medborgare, främlingar och de stupades anhöriga",
+   "scene": "Perikles är stadens ledande politiker och den som drev på kriget mot Sparta. Nu ska han trösta familjerna till dess första offer och samtidigt få staden att hålla ut. Talet är återgivet av historikern Thukydides."
+  }
  },
  {
   "id": "försmå",
@@ -3238,7 +3315,14 @@
     "type": "text",
     "text": "Platon var själv där, men skrev långt senare, och Xenofon skrev ett annat försvarstal. Sokrates som talar här är Platons."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 f.Kr.",
+   "place": "Folkdomstolen i Aten",
+   "work": "Platon, Sokrates försvarstal, 21d",
+   "audience": "Omkring femhundra jurymedlemmar",
+   "scene": "En gammal man som i årtionden har förhört atenarna på gator och torg står åtalad för gudlöshet och för att fördärva de unga. Han riskerar livet men vägrar att smickra juryn. Orden är Platons, nedskrivna efteråt."
+  }
  },
  {
   "id": "fåvitsk",
@@ -3497,7 +3581,14 @@
     "type": "text",
     "text": "Argumentet har ett eko i svensk historia. ”Ingen beskattning utan representation” hördes i Amerika 1775, och i Sverige fick kvinnor rösta i riksdagsval första gången 1921."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 f.Kr.",
+   "place": "Forum Romanum, Rom",
+   "work": "Talet mot skatten på rika kvinnor",
+   "audience": "De tre triumvirerna och folket på Forum",
+   "scene": "Hortensia för ordet för kvinnor som ska bekosta ett inbördeskrig. Rom styrs av tre män som låter döda sina fiender, och ingen man vågar försvara dem. Talet finns bara i Appianos grekiska version, långt senare."
+  }
  },
  {
   "id": "durkdriven",
@@ -3767,7 +3858,14 @@
     "type": "text",
     "text": "Talet sades alltså sannolikt aldrig på den stranden. Men det sammanfattar läget så träffande att erövringen knappast berättas utan det."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Södra Spanien, nära Gibraltar sund",
+   "work": "Talet före slaget, enligt al-Maqqari (omkring 1630)",
+   "audience": "Tariqs trupper, enligt traditionen",
+   "scene": "En befälhavare har fört sin här över sundet och väntar strid mot visigoternas kung. Så berättar krönikorna, men de äldsta källorna nämner inget tal. Orden är med stor sannolikhet diktade i efterhand."
+  }
  },
  {
   "id": "fryntlig",
@@ -4039,7 +4137,14 @@
     "type": "text",
     "text": "Legenden behöll hållningen och tappade metoden."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 april 1521",
+   "place": "Riksdagen i Worms",
+   "work": "Svaret inför riksdagen",
+   "audience": "Kejsar Karl V, furstarna och kyrkans män",
+   "scene": "Luther är redan bannlyst och har fått en natt på sig att tänka efter. Vägrar han att ta tillbaka sina skrifter kan han dömas som kättare. De mest kända orden saknas i protokollen och tillkom i trycket."
+  }
  },
  {
   "id": "illfundig",
@@ -4320,7 +4425,14 @@
     "type": "text",
     "text": "Nybyggarna förstod nog. År 1661 körde de ut Vieira och jesuiterna ur Maranhão. Den tryckta texten är hans egen redigerade version, ingen nedteckning av vad som sades den dagen."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 juni 1654",
+   "place": "São Luís do Maranhão, Brasilien",
+   "work": "Den helige Antonius predikan till fiskarna",
+   "audience": "Nybyggarna i kolonin",
+   "scene": "Jesuiten Vieira har gjort sig ovän med kolonins jordägare, som håller urbefolkningen i slaveri. Om några dagar ska han i hemlighet segla till Lissabon för att söka kungens hjälp. Först predikar han på helgonets dag."
+  }
  },
  {
   "id": "valhänt",
@@ -4582,7 +4694,14 @@
     "type": "text",
     "text": "Henrys förslag går igenom med knapp marginal. Striderna vid Lexington och Concord börjar den 19 april, mindre än fyra veckor senare. Orden kan vara Wirts, men dilemmat hade gjort sitt."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 mars 1775",
+   "place": "St. John’s Church, Richmond, Virginia",
+   "work": "Virginias andra konvent",
+   "audience": "Konventets delegater, bland dem Washington och Jefferson",
+   "scene": "Advokaten Henry vill att kolonin ska beväpna sig, medan många ännu hoppas på försoning med kungen. Ingen skrev ned talet. Texten sattes samman av biografen William Wirt ur gamla vittnens minnen och trycktes 1817."
+  }
  },
  {
   "id": "spörsmål",
@@ -4857,7 +4976,14 @@
     "type": "text",
     "text": "Dalou gjutte scenen i brons ett sekel senare, och reliefen hänger sedan 1891 i Palais-Bourbon. Den 27 juni ger kungen med sig och beordrar adeln och prästerskapet att ansluta sig. Ansiktena finns i brons, de exakta orden finns ingenstans."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 juni 1789",
+   "place": "Salle des Menus-Plaisirs, Versailles",
+   "work": "Svaret till Dreux-Brézé efter kungasessionen",
+   "audience": "Kungens ceremonimästare och de kvarvarande deputerade",
+   "scene": "Kungen har befallt stånden att skiljas åt, men en del av salen sitter kvar. Mirabeau, en skandalomsusad greve som valts av tredje ståndet, tar ordet. Vad han exakt sade finns i flera versioner."
+  }
  },
  {
   "id": "fägring",
@@ -5132,7 +5258,14 @@
     "type": "text",
     "text": "Frankrike avskaffade dödsstraffet 1981. I Sverige hände den sista avrättningen 1910, då Alfred Ander halshöggs på Långholmen; 1921 avskaffades straffet för fredstida brott och 1973 helt och hållet."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 maj 1791",
+   "place": "Nationalförsamlingen, Salle du Manège, Paris",
+   "work": "Debatten om dödsstraffet i den nya strafflagen",
+   "audience": "Nationalförsamlingens ledamöter",
+   "scene": "Robespierre är en ung advokat från Arras, känd för sin stränghet mot sig själv. Frankrike skriver om hela sin strafflag, och han vill övertyga en tveksam majoritet om att staten inte ska få döda."
+  }
  },
  {
   "id": "snille",
@@ -5406,7 +5539,14 @@
     "type": "text",
     "text": "Det blev ett farväl som nästan inte var ett. Den 1 mars 1815, mindre än ett år senare, gick Napoleon i land vid Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 april 1814",
+   "place": "Slottsgården i Fontainebleau",
+   "work": "Avskedet från gardet",
+   "audience": "Det gamla gardet och de allierades kommissarier",
+   "scene": "Den besegrade kejsaren har avsagt sig tronen och ska föras till Elba. Innan vagnen går tar han farväl av soldaterna som stannat till slutet. Orden återges olika av vittnena, och ingen officiell text finns."
+  }
  },
  {
   "id": "järtecken",
@@ -5681,7 +5821,14 @@
     "type": "text",
     "text": "Det är vad en maxim har för egenskap: den bär inget namn, och därför dömer den också sin författare."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 februari 1819",
+   "place": "Angostura, i dag Ciudad Bolívar, Venezuela",
+   "work": "Öppnandet av kongressen i Angostura",
+   "audience": "Kongressens deputerade",
+   "scene": "Bolívar leder ett krig som ännu inte är vunnet, i ett land som knappt finns. Han vill ge det en författning innan segern är säker, och måste förklara vad ett folk behöver för att kunna styra sig självt."
+  }
  },
  {
   "id": "dväljas",
@@ -5951,7 +6098,14 @@
     "type": "text",
     "text": "Ett eko hör vi i Churchills tal i underhuset i maj 1940: ”blod, möda, tårar och svett”. Samma bygge, ett erbjudande följt av bara substantiv. Att Churchill lånat från Garibaldi är ofta påstått och rimligt, men inte bevisat."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 juli 1849",
+   "place": "Peterstorget, Rom",
+   "work": "Uppropet till frivilliga vid republikens fall",
+   "audience": "Soldater och invånare i Rom",
+   "scene": "Den romerska republiken har gett upp och franska trupper väntar utanför staden. Garibaldi tänker inte lägga ned vapnen utan söker män som följer honom ut. Ordalydelsen bygger på vittnens minnen."
+  }
  },
  {
   "id": "dryfta",
@@ -6222,7 +6376,14 @@
     "type": "text",
     "text": "Fotografiet från 1864 är det enda som finns. Mannen syns på det, men orden är andras."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854, citatet från omkring 1970",
+   "place": "Bosättningen Seattle, Washingtonterritoriet",
+   "work": "Ted Perrys manus till filmen Home (1972)",
+   "audience": "Guvernör Isaac Stevens, vid det verkliga talet 1854",
+   "scene": "Hövdingen talade verkligen inför guvernören när hans folks mark stod på spel, men på sitt eget språk och utan protokoll. En läkare gav ut en version 1887. Det berömda citatet skrevs av en manusförfattare på 1970-talet."
+  }
  },
  {
   "id": "beveka",
@@ -6496,7 +6657,14 @@
     "type": "text",
     "text": "Den saknade raden skrevs in i konstitutionen 1920, fjorton år efter Anthonys död. I Sverige fick kvinnor rösta i riksdagsval första gången 1921."
    }
-  ]
+  ],
+  "context": {
+   "date": "början av 1873",
+   "place": "Monroe County, New York",
+   "work": "Föredraget om kvinnors rätt att rösta",
+   "audience": "Invånarna i länet, möjliga jurymän",
+   "scene": "Anthony är över femtio år och en av rösträttsrörelsens ledare. Hon har gripits för att ha lagt sin röst och väntar på rättegång. Från ort till ort lägger hon fram sin sak för dem som kanske ska döma henne."
+  }
  },
  {
   "id": "begabba",
@@ -6776,7 +6944,14 @@
     "type": "text",
     "text": "Victor Hugo tillägnade henne dikten *Viro Major*, »större än en man«, daterad december 1871. Det var den mening som den fångna kvinnan fick av en av århundradets stora röster."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 december 1871",
+   "place": "Sjätte krigsrätten, Versailles",
+   "work": "Rättegången mot Louise Michel",
+   "audience": "Domare som alla är officerare",
+   "scene": "Ett halvår efter Pariskommunens fall döms fångarna på löpande band, och flera av hennes vänner är redan avrättade. Lärarinnan från Montmartre avstår från försvar. Tidningsreferatet är källan till hennes ord."
+  }
  },
  {
   "id": "städse",
@@ -7056,7 +7231,14 @@
     "type": "text",
     "text": "Två dagar senare dömer juryn honom till det högsta straffet, ett års fängelse och 3 000 francs i böter. Han lämnade landet för England innan straffet kunde avtjänas. Zola dog 1902, och 1906 friades Dreyfus: löftet hade aldrig behövt lösas in."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 februari 1898",
+   "place": "Assisedomstolen, Justitiepalatset, Paris",
+   "work": "Förklaringen till juryn",
+   "audience": "Tolv jurymän och en fullsatt rättssal",
+   "scene": "Zola står åtalad efter sitt öppna brev till presidenten om den oskyldigt dömde kaptenen Dreyfus. Affären delar Frankrike i två läger, och domaren vägrar att låta den tas upp. Författaren sätter hela sitt namn på spel."
+  }
  },
  {
   "id": "vedergälla",
@@ -7331,7 +7513,14 @@
     "type": "text",
     "text": "På svenska lever samma ord vidare i »politisk arena« och »arenan för en strid«, långt bort från sanden den en gång betydde."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 april 1910",
+   "place": "Sorbonne, Paris",
+   "work": "Citizenship in a Republic",
+   "audience": "Professorer, studenter och inbjudna gäster",
+   "scene": "Expresidenten har lämnat Vita huset året innan och reser genom Europa efter en lång expedition i Afrika. Inför ett lärt auditorium talar han om vad en republik kräver av sina vanliga medborgare."
+  }
  },
  {
   "id": "utröna",
@@ -7611,7 +7800,14 @@
     "type": "text",
     "text": "Kriget 1914 satte stopp för kampen. Kvinnor över 30 med viss egendom fick rösta 1918, och lika rösträtt från 21 år blev lag den 2 juli 1928, arton dagar efter hennes död. Svenska kvinnor fick rösträtt genom beslut 1919 och röstade första gången 1921."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 november 1913",
+   "place": "Hartford, Connecticut",
+   "work": "Föreläsningsresan i USA",
+   "audience": "Rösträttskvinnor och andra åhörare i Hartford",
+   "scene": "Pankhurst är dömd till straffarbete i England och har släppts efter hungerstrejk, men kan gripas på nytt. I USA samlar hon stöd och måste förklara varför hennes rörelse krossar fönster och trotsar lagen."
+  }
  },
  {
   "id": "blidka",
@@ -7886,7 +8082,14 @@
     "quote": "« vencer no es convencer »",
     "text": "Ur Unamunos eget brev till skulptören Quintín de Torre, december 1936. Meningen i salen kan vara rekonstruerad, men de två orden är hans."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 oktober 1936",
+   "place": "Universitetets aula, Salamanca",
+   "work": "Högtiden på Fiesta de la Raza",
+   "audience": "Militärer, kyrkans män, professorer och Francos hustru",
+   "scene": "Inbördeskriget är tre månader gammalt. Den gamle rektorn har först stött upproret men sett sina vänner fängslas. Ingen skrev ned hans ord den dagen, och den berömda repliken är känd genom senare återgivningar."
+  }
  },
  {
   "id": "varsam",
@@ -8140,7 +8343,14 @@
     "type": "text",
     "text": "Platsen i Bombay heter i dag August Kranti Maidan, »Augustirevolutionens plats«."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 augusti 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Kongresspartiets möte om Quit India",
+   "audience": "Kongressens delegater och en stor folkmassa",
+   "scene": "Världskriget har nått Indiens gräns och samtalen med London har brutit samman. Gandhi, 72 år, ska leda en ny kamp utan vapen. Han räknar med att snart gripas och vill lämna efter sig något som alla kan minnas."
+  }
  },
  {
   "id": "vansklig",
@@ -10855,7 +11065,12 @@
     "type": "text",
     "text": "Nästa gång du ser någon kämpa: säg det inte högt, men tänk det."
    }
-  ]
+  ],
+  "context": {
+   "date": "skrivet 1901, tryckt 1902",
+   "work": "Ett drömspel",
+   "scene": "Strindberg är drygt femtio år och har lagt en svår kris bakom sig. Han bygger en pjäs som följer drömmens logik, där en guds dotter stiger ned till jorden för att ta reda på om människorna klagar med rätta."
+  }
  },
  {
   "id": "quote-sv-lindgren-lort",
@@ -10905,7 +11120,12 @@
     "type": "text",
     "text": "När du tvekar inför något rätt: tänk på Jonatan."
    }
-  ]
+  ],
+  "context": {
+   "date": "1973",
+   "work": "Bröderna Lejonhjärta",
+   "scene": "I sagolandet Nangijala förbereds ett uppror mot en tyrann. Den yngre brodern, som nyss var sjuk och sängliggande, försöker förstå varför den äldre frivilligt utsätter sig för fara. Svaret blir bokens moraliska kärna."
+  }
  },
  {
   "id": "quote-sv-pippi-stark",
@@ -10955,7 +11175,12 @@
     "type": "text",
     "text": "Säg den till ett barn som just upptäckt att hen är starkast i klassen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1945 och framåt",
+   "work": "Berättelserna om Pippi Långstrump",
+   "scene": "Pippi kom till som en saga för Astrid Lindgrens sjuka dotter och blev bok vid krigets slut. En flicka utan föräldrar är starkare än alla vuxna omkring henne. Repliken cirkulerar i flera former, så ordalydelsen varierar."
+  }
  },
  {
   "id": "quote-sv-hammarskjold-berg",
@@ -11005,7 +11230,12 @@
     "type": "text",
     "text": "Inför ett stort projekt: börja klättra innan du mäter."
    }
-  ]
+  ],
+  "context": {
+   "date": "1963",
+   "work": "Vägmärken",
+   "scene": "I åratal förde FN:s generalsekreterare korta anteckningar om plikt, ensamhet och tro, utan att visa dem för någon. Manuskriptet hittades först efter hans död. Bergen, som han vandrade i sedan ungdomen, återkommer där ofta."
+  }
  },
  {
   "id": "quote-sv-palme-vilja",
@@ -11055,7 +11285,14 @@
     "type": "text",
     "text": "Nästa gång någon säger \"det går inte\", fråga: vill vi?"
    }
-  ]
+  ],
+  "context": {
+   "date": "12 maj 1964",
+   "place": "Blå hallen, Stockholms stadshus",
+   "work": "Tal vid kongressfesten",
+   "audience": "Kamrater i arbetarrörelsen",
+   "scene": "Palme är ett ungt statsråd utan eget departement och en av partiets mest lovande talare. Många anser att de stora striderna är över och att politik mest är förvaltning. Han vill visa att det ännu finns något att välja."
+  }
  },
  {
   "id": "quote-sv-boye-knoppar",
@@ -11105,7 +11342,12 @@
     "type": "text",
     "text": "Läs den nästa gång en förändring gör ont."
    }
-  ]
+  ],
+  "context": {
+   "date": "1935",
+   "work": "”Ja visst gör det ont”, i För trädets skull",
+   "scene": "Boye är 34 år och har bakom sig ett uppbrott från äktenskapet och en tid i Berlin. Hon ger ut sin fjärde diktsamling, där fri vers och rim blandas. Dikten om våren blir den mest älskade av dem alla."
+  }
  },
  {
   "id": "quote-sv-tegner-dunkelt",
@@ -11149,7 +11391,14 @@
     "type": "text",
     "text": "Om du inte kan säga det enkelt: tänk lite till."
    }
-  ]
+  ],
+  "context": {
+   "date": "1820",
+   "place": "Lund",
+   "work": "Epilog vid magisterpromotionen",
+   "audience": "De nyblivna magistrarna vid universitetet",
+   "scene": "Skalden är professor i grekiska och ska skicka ut en ny årskull i livet. Tidens unga romantiker beundrar det gåtfulla och djupsinniga i den tyska filosofin. Tegnér tar strid för klarheten, på vers."
+  }
  },
  {
   "id": "quote-sv-danielsson-sannolikt",
@@ -11193,7 +11442,14 @@
     "type": "text",
     "text": "När någon säger \"det kommer aldrig att hända\", tänk på Tage."
    }
-  ]
+  ],
+  "context": {
+   "date": "1979",
+   "place": "Berns, Stockholm",
+   "work": "”Om sannolikhet”, i Under dubbelgöken",
+   "audience": "Lunchgäster på restaurangen",
+   "scene": "I mars har en reaktor havererat vid Harrisburg i USA, och Sverige förbereder en folkomröstning om kärnkraften. Komikern Danielsson, motståndare till den, låtsas helt enkelt försöka förstå experternas resonemang."
+  }
  },
  {
   "id": "quote-sv-lagerlof-gosta",
@@ -11243,7 +11499,12 @@
     "type": "text",
     "text": "Prova att börja din nästa berättelse med \"Äntligen\"."
    }
-  ]
+  ],
+  "context": {
+   "date": "1891",
+   "work": "Gösta Berlings saga",
+   "scene": "En okänd lärarinna i Landskrona har vunnit en tidningstävling med några kapitel och fått ledigt för att skriva klart sin debutroman. I första scenen väntar en värmländsk församling på en präst som dricker för mycket."
+  }
  },
  {
   "id": "quote-sv-soderberg-alskad",
@@ -11293,7 +11554,12 @@
     "type": "text",
     "text": "Nästa gång någon provocerar dig: kanske står de bara på ett lägre trappsteg."
    }
-  ]
+  ],
+  "context": {
+   "date": "1905",
+   "work": "Doktor Glas",
+   "scene": "Romanen är en dagbok, förd av en ung och ensam läkare i Stockholm. En patient har bett honom om hjälp mot sin man, och han brottas med vad han har rätt att göra. Mellan besöken grubblar han över människors drivkrafter."
+  }
  },
  {
   "id": "quote-sv-transtromer-sanningar",
@@ -11337,7 +11603,12 @@
     "type": "text",
     "text": "Läs en dikt av Tranströmer högt. Det tar en minut."
    }
-  ]
+  ],
+  "context": {
+   "date": "1970",
+   "work": "”Preludier”, i Mörkerseende",
+   "scene": "Tranströmer är nära fyrtio år och arbetar som psykolog vid sidan av skrivandet. I en tid när mycken svensk poesi är öppet politisk håller han fast vid sina täta bilder. Här söker han punkten där en människa får syn på sig själv."
+  }
  },
  {
   "id": "quote-sv-sokrates",
@@ -11387,7 +11658,14 @@
     "type": "text",
     "text": "När du är helt säker: ställ en fråga till."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 f.Kr.",
+   "place": "Aten",
+   "work": "Platon, Sokrates försvarstal, 21d",
+   "audience": "Juryn i Sokrates rättegång",
+   "scene": "Filosofen är omkring sjuttio år och kämpar för sitt liv i rätten. Han berättar hur han prövade ett orakelsvar genom att fråga ut stadens kloka män. Den korta formeln är en senare förenkling av det Platon skrev."
+  }
  },
  {
   "id": "quote-sv-alea",
@@ -11438,7 +11716,14 @@
     "type": "text",
     "text": "\"Att korsa Rubicon\" säger vi fortfarande om ett beslut som inte kan göras om."
    }
-  ]
+  ],
+  "context": {
+   "date": "januari 49 f.Kr.",
+   "place": "Floden Rubicon, norra Italien",
+   "work": "Suetonius, Caesar, 32",
+   "audience": "Caesars soldater och närmaste män",
+   "scene": "Senaten kräver att Caesar lämnar ifrån sig sina legioner. Går han över gränsfloden med dem är han rikets fiende och inbördeskriget ett faktum. Repliken är känd genom författare som skrev mer än hundra år senare."
+  }
  },
  {
   "id": "quote-sv-oxenstierna-forstand",
@@ -11488,7 +11773,13 @@
     "type": "text",
     "text": "När du känner dig liten inför makten: tänk på att makten också är osäker."
    }
-  ]
+  ],
+  "context": {
+   "date": "1648, enligt traditionen",
+   "work": "Tillskrivet brev till sonen Johan",
+   "audience": "Sonen Johan, sändebud vid fredsförhandlingarna",
+   "scene": "Rikskanslern sägs ha tröstat sin son, som kände sig för oerfaren bland Europas diplomater i Westfalen. Något sådant brev har inte hittats, och liknande ord har tillskrivits påven Julius III. Citatet är alltså osäkert."
+  }
  },
  {
   "id": "quote-sv-karlsson-lugn",
@@ -11538,7 +11829,12 @@
     "type": "text",
     "text": "Nästa gång mjölken spills: \"Det är en världslig sak.\""
    }
-  ]
+  ],
+  "context": {
+   "date": "1955",
+   "work": "Lillebror och Karlsson på taket",
+   "scene": "En ensam pojke i en vanlig familj i Vasastan får besök genom fönstret av en liten självgod man med propeller på ryggen. Leksaker går sönder och föräldrarna tror inte på honom. Gästen har alltid ett svar till hands."
+  }
  },
  {
   "id": "quote-sv-froding-dans",
@@ -11588,7 +11884,12 @@
     "type": "text",
     "text": "Läs den högt med takt. Det är svårt att låta bli att stampa."
    }
-  ]
+  ],
+  "context": {
+   "date": "1891",
+   "work": "”Det var dans bort i vägen”, i Gitarr och dragharmonika",
+   "scene": "Fröding är omkring trettio år, tidningsman i Karlstad och okänd som poet. Hans första diktsamling hämtar tonen från värmländskt folkliv, spelmän och byfester. Den blir en framgång och ger svensk vers en ny musik."
+  }
  },
  {
   "id": "quote-sv-nobel-testamente",
@@ -11632,7 +11933,13 @@
     "type": "text",
     "text": "När Nobelpriset delas ut: nu vet du vilka ord juryn försöker leva upp till."
    }
-  ]
+  ],
+  "context": {
+   "date": "27 november 1895",
+   "place": "Svensk-norska klubben, Paris",
+   "work": "Alfred Nobels testamente",
+   "scene": "Uppfinnaren är 62 år, barnlös och en av Europas rikaste män. Utan jurist bestämmer han vad som ska ske med pengarna från sprängämnena. Släkten vet ingenting, och efter hans död året därpå börjar en lång tvist."
+  }
  },
  {
   "id": "quote-sv-jag-ar-zlatan",
@@ -11676,7 +11983,12 @@
     "type": "text",
     "text": "\"Zlatanera\" betyder att göra något med kraft och självförtroende. Prova ordet."
    }
-  ]
+  ],
+  "context": {
+   "date": "2011",
+   "work": "Jag är Zlatan Ibrahimović",
+   "scene": "Fotbollsspelaren är på toppen av sin karriär och låter författaren David Lagercrantz skriva hans liv. Boken går från barndomen i Rosengård till de stora klubbarna, och försvarar en stil som många hemma har kallat skrytsam."
+  }
  },
  {
   "id": "quote-sv-skolstrejk",
@@ -11726,7 +12038,14 @@
     "type": "text",
     "text": "Försök sammanfatta din viktigaste åsikt i tre ord."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 augusti 2018",
+   "place": "Utanför riksdagshuset, Stockholm",
+   "work": "Handmålad skylt",
+   "audience": "Riksdagens politiker och förbipasserande",
+   "scene": "Sommaren har varit ovanligt varm med stora skogsbränder, och det är tre veckor kvar till riksdagsvalet. En femtonåring sätter sig ensam på gatan i stället för att gå till skolan. Hon vill att politikerna ska följa klimatavtalet."
+  }
  },
  {
   "id": "quote-sv-descartes-tanker",
@@ -11777,7 +12096,13 @@
     "type": "text",
     "text": "Nästa gång du tvivlar på dig själv: du tänker, alltså finns du."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Tryckt i Leiden, Nederländerna",
+   "work": "Discours de la méthode, del IV",
+   "scene": "Descartes är en fransman som bor i Nederländerna, där han får tänka i fred. Några år tidigare har Galilei dömts i Rom. Han ger ut boken utan sitt namn och på franska, för att nå fler än de lärda."
+  }
  },
  {
   "id": "sv-vasa-mora-1520",
@@ -11825,7 +12150,14 @@
     "type": "text",
     "text": "Ett tal som först misslyckades blev, i efterhand, en nations grundberättelse."
    }
-  ]
+  ],
+  "context": {
+   "date": "julen 1520",
+   "place": "Mora, Dalarna",
+   "work": "Talet till dalkarlarna, enligt Peder Svarts krönika",
+   "audience": "Dalkarlarna i Mora",
+   "scene": "Gustav Eriksson är en jagad adelsman i tjugoårsåldern vars far har avrättats i Stockholm några veckor tidigare. Han behöver en här och hoppas på bönderna. Talet är känt genom en krönika som skrevs för att hedra honom."
+  }
  },
  {
   "id": "sv-gustav-adolf-1630",
@@ -11869,7 +12201,14 @@
     "type": "text",
     "text": "==Talet läses som ett testamente: en kung som räknar med sin egen död och ändå går.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "19 maj 1630",
+   "place": "Stockholms slott",
+   "work": "Avskedstalet till ständerna",
+   "audience": "Adel, präster, borgare och bönder",
+   "scene": "Kungen är 35 år och ska snart segla med sin armé till Tyskland. Han lämnar ett fattigt land och en dotter på tre år som är hans enda arvinge. Riksdagen ska övertygas om att kriget är nödvändigt och hålla ihop utan honom."
+  }
  },
  {
   "id": "sv-hansson-folkhemmet-1928",
@@ -11913,7 +12252,14 @@
     "type": "text",
     "text": "Folkhemmet blir ramen för pensioner, barnbidrag och bostadspolitik under decennierna som följer."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 januari 1928",
+   "place": "Andra kammaren, Riksdagshuset, Stockholm",
+   "work": "Remissdebatten",
+   "audience": "Riksdagens ledamöter",
+   "scene": "Hansson leder ett parti i opposition, och till hösten är det val. Han vill visa att Socialdemokraterna inte bara företräder arbetarna utan kan tala för hela folket. Regeringsmakten får han först fyra år senare."
+  }
  },
  {
   "id": "sv-segerstedt-1933",
@@ -11957,7 +12303,14 @@
     "type": "text",
     "text": "==Han dog i mars 1945, några veckor innan freden. Hans ledare har blivit symbolen för den fria pressens mod.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "3 februari 1933",
+   "place": "Göteborg",
+   "work": "Spalten ”I dag”, Göteborgs Handels- och Sjöfartstidning",
+   "audience": "Tidningens läsare",
+   "scene": "Hitler har varit rikskansler i fyra dagar. Chefredaktören, tidigare professor i religionshistoria, tar ställning medan andra väntar och ser. Texten väcker ilska i Berlin och inleder tolv års kamp mot nazismen."
+  }
  },
  {
   "id": "sv-lagerlof-nobel-1909",
@@ -12001,7 +12354,14 @@
     "type": "text",
     "text": "Det blev ett av de mest älskade Nobeltalen, just för att det inte handlar om henne själv."
    }
-  ]
+  ],
+  "context": {
+   "date": "10 december 1909",
+   "place": "Grand Hôtel, Stockholm",
+   "work": "Talet vid Nobelbanketten",
+   "audience": "Kungligheter, akademiledamöter och gäster",
+   "scene": "Lagerlöf är 51 år och har nyss tagit emot litteraturpriset. Fadern, som älskade böcker och förlorade gården Mårbacka, fick aldrig uppleva hennes framgång. I stället för ett högtidligt tack väljer hon att berätta."
+  }
  },
  {
   "id": "sv-palme-hanoi-1972",
@@ -12045,7 +12405,13 @@
     "type": "text",
     "text": "Uttalandet visar hur ett litet lands ledare kan använda ord som sitt enda vapen."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 december 1972",
+   "work": "Uttalandet om bombningarna av Hanoi",
+   "audience": "Radions lyssnare och världens regeringar",
+   "scene": "Några dagar före jul bombar USA Nordvietnams städer trots att fredssamtal har pågått. Statsminister Palme har länge kritiserat kriget. Nu väger han varje ord, väl medveten om att Washington lyssnar."
+  }
  },
  {
   "id": "sv-lindgren-aldrig-vald-1978",
@@ -12089,7 +12455,14 @@
     "type": "text",
     "text": "Talet visar hur en enkel berättelse kan bära ett politiskt budskap."
    }
-  ]
+  ],
+  "context": {
+   "date": "22 oktober 1978",
+   "place": "Paulskirche, Frankfurt am Main",
+   "work": "Mottagandet av tyska bokhandelns fredspris",
+   "audience": "Inbjudna gäster från kultur och politik",
+   "scene": "Lindgren är sjuttio år och den första barnboksförfattaren som får priset. I ett Västtyskland präglat av terrordåd och krav på hårdare tag väljer hon att börja i barnkammaren. Arrangörerna hade hellre velat ha ett kort tack."
+  }
  },
  {
   "id": "sv-simonsson-frihet-1439",
@@ -12133,7 +12506,13 @@
     "type": "text",
     "text": "Raden citeras fortfarande i tal och vid högtider."
    }
-  ]
+  ],
+  "context": {
+   "date": "omkring 1439",
+   "place": "Strängnäs",
+   "work": "Frihetsvisan, i Engelbrektsvisan",
+   "scene": "Unionskungen Erik av Pommern har mist sin makt efter ett folkligt uppror, men landet är oroligt och stormännen strider om styret. En biskop med inflytande i rikets råd skriver en visa om upprorets mördade ledare."
+  }
  },
  {
   "id": "quote-sv-thorild-tanka-fritt",
@@ -12169,7 +12548,12 @@
     "type": "text",
     "text": "Varje student som går in i aulan passerar under den meningen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1794",
+   "work": "Rätt, eller alla samhällens eviga lag",
+   "scene": "Thorild har dömts till landsförvisning efter en skrift om tankefrihet och lämnat Sverige. Revolutionen i Frankrike får Europas makthavare att frukta fria ord. Långt senare sätter Uppsala universitet upp hans mening i guld."
+  }
  },
  {
   "id": "quote-sv-dagerman-trost",
@@ -12205,7 +12589,12 @@
     "type": "text",
     "text": "==Essän läses fortfarande som ett av de ärligaste svenska försöken att tala om livets mening.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1952",
+   "work": "Vårt behov av tröst är omättligt",
+   "scene": "Dagerman har skrivit romaner, pjäser och reportage i rasande takt och har sedan nästan tystnat. Skulder och förväntningar tynger honom. I en kort text prövar han öppet vad som kan få en människa utan tro att leva vidare."
+  }
  },
  {
   "id": "quote-sv-kellgren-snille",
@@ -12241,7 +12630,12 @@
     "type": "text",
     "text": "==Begåvning kräver arbete och omdöme, inte bara känsla.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1787",
+   "work": "Man äger ej snille för det man är galen",
+   "scene": "Kellgren är tidningsman, kritiker och Gustav III:s medarbetare, och bestämmer mer än de flesta över den litterära smaken. Yngre skalder hyllar känslan och regelbrottet. Han svarar med en satir på vers."
+  }
  },
  {
   "id": "quote-sv-lenngren-dotter",
@@ -12277,7 +12671,12 @@
     "type": "text",
     "text": "==Under ytan är det en vass kritik av hur flickor uppfostrades.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1798",
+   "work": "Några ord till min k. Dotter, i fall jag hade någon",
+   "scene": "Lenngren är en av landets skarpaste pennor men publicerar sig utan namn i Stockholms Posten, som hennes man är med och ger ut. Dikten låtsas vara en mors goda råd om hur en flicka bör vara. Läsarna har tvistat om hur ironisk den är."
+  }
  },
  {
   "id": "quote-sv-rydberg-tomten",
@@ -12313,7 +12712,12 @@
     "type": "text",
     "text": "==Det är en julsaga som egentligen är en filosofisk dikt om tid och förgänglighet.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1881",
+   "work": "Tomten, i Ny Illustrerad Tidning",
+   "scene": "Rydberg är drygt femtio år och en av landets mest lästa författare, upptagen av religion och fornnordisk myt. Till julen skriver han om ett gammalt väsen ur folktron. Jenny Nyströms teckningar ger figuren dess utseende."
+  }
  },
  {
   "id": "quote-sv-linne-disposuit",
@@ -12349,7 +12753,12 @@
     "type": "text",
     "text": "==Hans system används än i dag av biologer i hela världen.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1700-talet",
+   "work": "Latinskt valspråk",
+   "scene": "Naturforskaren i Uppsala har gett växter och djur ett system som hela Europa börjar använda. Självförtroendet är stort, och för honom är ordningen ett sätt att läsa skapelsen. Det är osäkert om han själv formulerade orden."
+  }
  },
  {
   "id": "quote-sv-heidenstam-sverige",
@@ -12385,7 +12794,12 @@
     "type": "text",
     "text": "==Sången kallas ibland Sveriges inofficiella nationalsång.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1899",
+   "work": "”Sverige”, i diktsviten Ett folk",
+   "scene": "Sverige har ännu inte allmän rösträtt, och unionen med Norge knakar. Heidenstam vill skriva fram en nationell känsla som omfattar alla, även de fattiga. Dikten ingår i en svit som trycks i Svenska Dagbladet."
+  }
  },
  {
   "id": "quote-sv-almqvist-det-gar-an",
@@ -12421,7 +12835,12 @@
     "type": "text",
     "text": "==Tre ord blev en symbol för kvinnors rätt att själva bestämma över sina liv.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1839",
+   "work": "Det går an",
+   "scene": "Författaren är präst och skolman, och riskerar båda sina roller med en liten berättelse om två resande från Stockholm till Lidköping. Den handlar om att leva ihop utan vigsel, i en tid då en gift kvinna är omyndig."
+  }
  },
  {
   "id": "quote-sv-kamprad-ogjort",
@@ -12457,7 +12876,13 @@
     "type": "text",
     "text": "==Den uttrycker en svensk företagarmentalitet: ödmjukhet och optimism i samma andetag.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1976",
+   "work": "En möbelhandlares testamente",
+   "audience": "IKEA:s medarbetare",
+   "scene": "Kamprad är femtio år och hans företag växer snabbt utomlands. Han fruktar att sparsamheten och uppfinningsrikedomen ska gå förlorade när firman blir stor. Därför skriver han ned sina grundregler för dem som ska ta över."
+  }
  },
  {
   "id": "quote-sv-boye-i-rorelse",
@@ -12493,7 +12918,12 @@
     "type": "text",
     "text": "==En av de mest citerade svenska verserna om att inte stanna.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1927",
+   "work": "”I rörelse”, i Härdarna",
+   "scene": "Boye är i tjugofemårsåldern, nyinflyttad i Stockholm och engagerad i den radikala rörelsen Clarté. I sin tredje diktsamling har hon lämnat ungdomens tunga stämningar. Tonen är uppbrottets, nästan som en marsch."
+  }
  },
  {
   "id": "quote-sv-lagerlof-nils",
@@ -12529,7 +12959,13 @@
     "type": "text",
     "text": "==Nils syntes på den svenska tjugokronorssedeln i många år.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1906",
+   "work": "Nils Holgerssons underbara resa genom Sverige",
+   "audience": "Folkskolans barn",
+   "scene": "Lärarkåren vill ersätta den gamla läseboken och vänder sig till landets mest kända berätterska. Hon har samlat fakta om natur och landskap i flera år utan att hitta formen. Lösningen blir att låta ett barn se allt från luften."
+  }
  },
  {
   "id": "quote-sv-stagnelius-nacken",
@@ -12565,7 +13001,12 @@
     "type": "text",
     "text": "==Dikten blandar ljuv musik med djup sorg, typiskt för svensk romantik.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1820-talet, tryckt efter hans död",
+   "work": "Näcken",
+   "scene": "Stagnelius är en sjuklig och ensam tjänsteman i Stockholm som skriver mer än han ger ut. Han lånar en figur ur folktron, vattnets spelman, för att tala om längtan efter frälsning. De flesta av hans dikter trycktes postumt."
+  }
  },
  {
   "id": "quote-sv-ekelof-ensamma",
@@ -12601,7 +13042,12 @@
     "type": "text",
     "text": "==Raden blev en paroll för dem som vägrar följa strömmen.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1941",
+   "work": "Färjesång",
+   "scene": "Kriget rasar runt ett neutralt Sverige, och överallt krävs det att man väljer sida och leder. Ekelöf är 34 år och bryter med sina tidiga, drömlika dikter. Han söker en hållning som inte lånar sin styrka av någon grupp."
+  }
  },
  {
   "id": "quote-sv-akesson-vit-mans-slav",
@@ -12637,7 +13083,12 @@
     "type": "text",
     "text": "==Dikten blev en tidig text i den svenska kvinnorörelsen.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1963",
+   "work": "”Äktenskapsfrågan”, i Husfrid",
+   "scene": "Många svenska kvinnor är hemmafruar, och tidens reklam målar hemmet i ljusa färger. Åkesson skriver om samma kök med ett torftigt, avskalat språk. Raden anspelar på det slaveri som västvärlden just då diskuterar."
+  }
  },
  {
   "id": "quote-sv-key-bildning",
@@ -12673,7 +13124,12 @@
     "type": "text",
     "text": "==Citatet visar hur kloka ord ibland hittar en upphovsperson i efterhand.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "omkring 1900, tillskrivet",
+   "work": "Bevingat ord med osäker källa",
+   "scene": "Ellen Key skrev och föreläste flitigt om skola och självstudier och ogillade plugg för provens skull. Tanken passar henne väl, men liknande ord finns hos flera andra. Var citatet först stod är inte säkert klarlagt."
+  }
  },
  {
   "id": "quote-sv-key-barnets-arhundrade",
@@ -12709,7 +13165,12 @@
     "type": "text",
     "text": "==Ett boktitel blev ett program för hundra år av skolreformer.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1900",
+   "work": "Barnets århundrade",
+   "scene": "Key är femtio år och en omstridd föreläsare om uppfostran, kärlek och kvinnans roll. I skolorna råder utantilläxor och kroppsstraff. Hon väljer sekelskiftet för att kräva att de nya hundra åren ska börja med de minsta."
+  }
  },
  {
   "id": "quote-sv-lagerkvist-skymmer",
@@ -12745,7 +13206,12 @@
     "type": "text",
     "text": "==Dikten har tonsatts och läses ofta vid begravningar och bröllop.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1919",
+   "work": "Kaos",
+   "scene": "Lagerkvist är 28 år och har gett ut dikter fulla av ångest under världskrigets år. I en bok som annars är orolig och mörk placerar han några lugna strofer på rim. De handlar om kvällen, men också om att ta avsked."
+  }
  },
  {
   "id": "quote-sv-bellman-skugga",
@@ -12781,7 +13247,12 @@
     "type": "text",
     "text": "==Det är just blandningen av glädje och dödsmedvetande som gjort Bellman odödlig.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1790",
+   "work": "Fredmans epistel nr 81",
+   "scene": "Fredman, en försupen urmakare, och musikanten Movitz står vid en grav bland de sörjande. Den döda är en hustru ur deras egen krets. Epistlarna är sånger som Bellman i åratal framfört för vänner innan de trycktes med noter."
+  }
  },
  {
   "id": "quote-sv-karl-xii-krig",
@@ -12817,7 +13288,14 @@
     "type": "text",
     "text": "==Ett stolt löfte kan bli ett fängelse: han vägrade fred när den hade behövts.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "våren 1700, enligt traditionen",
+   "place": "Stockholm",
+   "work": "Voltaire, Karl XII:s historia (1731)",
+   "audience": "Kungens råd",
+   "scene": "Den sjuttonårige kungen får veta att grannländerna har gått till angrepp. Rådet är oroligt, och han sägs ha svarat med några få ord innan han lämnade staden för alltid. Voltaire gjorde yttrandet känt; ordalydelsen är osäker."
+  }
  },
  {
   "id": "quote-sv-hammarskjold-tack",
@@ -12853,6 +13331,11 @@
     "type": "text",
     "text": "==Raden läses ofta vid nyår, bröllop och begravningar.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1953, utgivet 1963",
+   "work": "Vägmärken",
+   "scene": "Hammarskjöld är 47 år när han oväntat väljs till FN:s högsta post, mitt under det kalla kriget. I sin privata dagbok skriver han ned hur han vill möta uppdraget. Ingen i hans omgivning kände till anteckningarna."
+  }
  }
 ]

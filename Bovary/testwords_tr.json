@@ -27,71 +27,126 @@
  {
   "word": "Veciz",
   "level": 1,
-  "definition": "Az sözle çok şey anlatan.",
-  "etymology": "Arapça vecîz, «kısa ve öz» sözcüğünden.",
-  "story": "Atasözleri vecizdir: tek bir cümlede bir ömrün tecrübesini taşırlar."
+  "definition": "Az sözle çok şey anlatan; kısa, özlü ve akılda kalan.",
+  "etymology": "Arapça vecîz, “kısa ve öz” sözcüğünden. Aynı kökten gelen vecize, “özdeyiş” demektir.",
+  "story": "Bektaşi geleneği uzun bir ahlak dersini tek cümleye sığdırır: “Eline, beline, diline sahip ol.” Çalma, iffetini koru, kimseyi sözünle incitme demektir. 13. yüzyılda yaşayan Hacı Bektaş Veli'nin yoluna bağlanan bu söz, yüzyıllardır deftere yazılmadan ezberlenir.",
+  "example": "Kitabın son sayfasındaki veciz cümleyi defterine yazdı.",
+  "tip": "Daha çok “söz”, “ifade” ve “cümle” ile kullanılır: “veciz bir ifade”. İnsan için söylenmez; az konuşana “az ve öz konuşur” denir."
  },
  {
   "word": "Dalkavuk",
   "level": 1,
-  "definition": "Çıkarı için güçlüye yaltaklanan kişi.",
-  "etymology": "Geleneksel açıklamaya göre «dal» (çıplak) ve «kavuk» sözcüklerinden.",
-  "story": "Osmanlı'da zenginlerin sofrasında onları güldürüp övgüler düzen kişilere bu ad verilirdi."
+  "definition": "Çıkarı için güçlü kişileri öven, onlara yaranmaya çalışan kimse.",
+  "etymology": "Yaygın açıklamaya göre “dal”, yani çıplak, ve “kavuk” sözcüklerinden: kavuğuna sarık sarmayan kişi. Kesin değildir.",
+  "story": "Eski bir fıkrada paşa patlıcanı över, dalkavuk hemen katılır: “Yemeklerin sultanıdır efendim!” Ertesi gün paşanın midesi bozulur, patlıcana söver. Dalkavuk yine atılır: “Zaten yenecek şey değildir!” Paşa şaşırınca cevap hazırdır: “Ben sizin dalkavuğunuzum efendim, patlıcanın değil.”",
+  "parts": [
+   {
+    "word": "Dal",
+    "note": "Buradaki dal, ağaç dalı değildir. Eski dilde “çıplak, yalın” demektir; “daltaban” da yalınayak kişidir."
+   },
+   {
+    "word": "Kavuk",
+    "note": "Osmanlı'da erkeklerin giydiği yüksek başlık. Üstüne sarık sarılırdı; sarığı olmayan kavuk eksik görünürdü."
+   }
+  ],
+  "join": "+",
+  "example": "Eski müdürün her şakasına gülen o dalkavuk, yenisine de aynı kahkahayı attı.",
+  "tip": "Ağır ve küçültücü bir sözdür; birinin yüzüne söylemek hakaret sayılır. Davranışın adı “dalkavukluk”tur."
  },
  {
   "word": "Mütereddit",
   "level": 1,
-  "definition": "Karar veremeyen, kararsız.",
-  "etymology": "Arapça teraddud, «gidip gelme» sözcüğünden.",
-  "story": "Sözcüğün kökü bir yere gidip geri dönmeyi anlatır: aklı iki seçenek arasında gidip gelen kişi."
+  "definition": "Bir türlü karar veremeyen; bir adım atıp bir adım geri çekilen.",
+  "etymology": "Arapça tereddüt'ten, “gidip gidip geri dönme” anlamından gelir. “Geri çevirme” demek olan ret de aynı köktendir.",
+  "story": "Ünlü bir düşünce oyununda aç bir eşek, tıpatıp aynı iki saman yığınının tam ortasında durur. Hangisine gideceğine karar veremez ve sonunda açlıktan ölür. Hikâye, 14. yüzyıl düşünürü Jean Buridan'ın adıyla anılır, ama onun yazılarında geçmez. Mütereddit olmanın en acıklı resmidir.",
+  "example": "Kapının önünde bir süre mütereddit durdu, sonra zile bastı.",
+  "tip": "Kitap dilinden, eski bir sözcüktür. Günlük konuşmada “kararsız” ya da “tereddütlü” denir. Çift d ile yazılır."
  },
  {
   "word": "Gurbet",
   "level": 1,
-  "definition": "Doğup büyünülen yerden uzakta olma durumu.",
-  "etymology": "Arapça gurba, «yabancılık» sözcüğünden.",
-  "story": "Türk halk müziğinde gurbet türküleri ayrı bir dünyadır: sılaya, yani memlekete duyulan özlemi anlatırlar."
+  "definition": "Doğup büyüdüğü yerden uzakta olma; insanın kendini yabancı hissettiği uzak yer.",
+  "etymology": "Arapça gurbet, “yabancı bir yerde olma” sözcüğünden. Garip de aynı köktendir: ilk anlamı “memleketinden uzakta, kimsesiz”.",
+  "story": "30 Ekim 1961'de Türkiye ile Almanya bir iş gücü anlaşması imzalar. Binlerce insan bavulunu alıp İstanbul'da Sirkeci Garı'ndan trene biner, günler sonra Münih'te iner. Birkaç yıl çalışıp dönmeyi düşünürler; çoğu kalır. Köyde onların adı artık “gurbetçi”dir.",
+  "example": "Yirmi yıl gurbette çalıştı, emekli olunca köyüne döndü.",
+  "tip": "“Gurbete çıkmak” ve “gurbette olmak” denir. Karşıtı “sıla”dır: insanın özlediği memleketi."
  },
  {
   "word": "Yakamoz",
   "level": 1,
-  "definition": "Geceleri denizde parıldayan ışık.",
-  "etymology": "Kökeni tartışmalıdır; Rumca bir sözcükten geldiği düşünülür.",
-  "story": "Deniz canlılarının saçtığı bu ışığın adı, 2007'de uluslararası bir yarışmada dünyanın en güzel sözcüğü seçildi."
+  "definition": "Gece denizde, su kıpırdadıkça parlayan ışık. Onu küçücük deniz canlıları saçar.",
+  "etymology": "Rumcadan, denizdeki parıltıyı anlatan diakamós sözcüğünden geldiği düşünülür.",
+  "story": "Karanlık bir yaz gecesi. Kayıkçı küreği suya daldırır ve su bir an mavi mavi parlar. Işığı saçan, gözle zor seçilen canlılardır; su çalkalandıkça ışıldarlar. Balıkçılar sürünün yerini bu parıltıdan anlardı. 2007'de Almanya'da bir dergi, yakamozu dünyanın en güzel sözcüğü seçti.",
+  "example": "Teknenin ardında uzun bir yakamoz izi kaldı.",
+  "tip": "Ayın denizdeki yansımasına da yakamoz diyenler çoktur. Sözlükteki ilk anlam ise canlıların saçtığı ışıktır."
  },
  {
   "word": "İstiğna",
   "level": 2,
-  "definition": "Hiçbir şeye ihtiyaç duymama, gönül tokluğu.",
-  "etymology": "Arapça istiğnâ, «muhtaç olmama» sözcüğünden.",
-  "story": "Tasavvufta istiğna, insanın kimseden bir şey beklemeyecek kadar içten zengin olmasıdır."
+  "definition": "Elindekiyle yetinip kimseden bir şey beklememe; gönül tokluğu.",
+  "etymology": "Arapça istiğnâ, “muhtaç olmama” sözcüğünden. “Zengin” anlamındaki gani de aynı köktendir: burada zengin olan gönüldür.",
+  "story": "Büyük İskender, Korint'te güneşlenen filozof Diyojen'in karşısına dikilir ve bir dileği olup olmadığını sorar. Diyojen başını kaldırır: “Gölge etme, başka ihsan istemem.” Dünyanın en güçlü adamının ona verecek bir şeyi yoktur. Eskiçağ yazarlarının aktardığı bu sahne, istiğnanın en kısa dersidir.",
+  "example": "Önerilen makamı istiğna ile geri çevirdi: “Benim işim bana yeter.”",
+  "tip": "Edebî bir sözcüktür. Divan şiirinde başka bir tonu daha vardır: sevgilinin âşığa yüz vermemesi, nazlı ilgisizliği."
  },
  {
   "word": "Hicran",
   "level": 2,
-  "definition": "Ayrılığın verdiği derin acı.",
-  "etymology": "Arapça hicrân, «ayrılık» sözcüğünden.",
-  "story": "Divan şiirinin en sevilen sözcüklerinden biridir: sevgiliden ayrı düşen âşığın yarası."
+  "definition": "Sevilen birinden ayrı kalmanın verdiği, kolay dinmeyen acı.",
+  "etymology": "Arapça hicrân, “ayrılık” sözcüğünden. Hicret, yani “göç” de aynı köktendir: ikisinde de geride bırakılan biri vardır.",
+  "story": "Fuzûlî, 16. yüzyılda Bağdat'ta Leylâ ile Mecnun'un hikâyesini yazar. Kays, Leylâ'dan ayrı düşünce çöle çekilir, insanlardan kaçar, ceylanlarla dost olur. Herkes ona Mecnun, “deli” der. Divan şairleri yüzyıllar boyunca kendi hicranlarını onunkiyle ölçtüler.",
+  "example": "Mektupları koyduğu kutuyu yıllarca açmadı; bütün hicranı oradaydı.",
+  "tip": "Şiir ve şarkı sözcüğüdür; “hicran yarası” kalıbıyla çok duyulur. Günlük konuşmada “ayrılık acısı” denir."
  },
  {
   "word": "Mütehakkim",
   "level": 2,
-  "definition": "Başkalarına söz geçirmek isteyen, buyurgan.",
-  "etymology": "Arapça tahakkum, «baskı kurma» sözcüğünden.",
-  "story": "Tahakküm kökünden gelir: her şeye hükmetmeye kalkan kişi."
+  "definition": "Herkese hükmetmek isteyen, emir verir gibi davranan; buyurgan.",
+  "etymology": "Arapça tahakküm, “zorla hükmetme” sözcüğünden. Hüküm, hâkim ve mahkeme de aynı kökten gelir.",
+  "story": "Herodot'un anlattığına göre Pers kralı Serhas, Çanakkale Boğazı'na kurdurduğu köprüyü fırtına yıkınca öfkeden deliye döner. Denize üç yüz kırbaç vurulmasını, suya bir çift pranga atılmasını emreder. Dalgalara bile söz geçirmeye kalkan bir hükümdar: mütehakkim tam da budur.",
+  "example": "Mütehakkim bir sesle “Kimse yerinden kalkmasın” dedi.",
+  "tip": "Kişi için de; ses, tavır ve bakış için de kullanılır. Eski bir sözcüktür, bugün “buyurgan” daha yaygındır."
  },
  {
   "word": "Şehrengiz",
   "level": 2,
-  "definition": "Bir şehrin güzellerini ve güzelliklerini anlatan şiir türü.",
-  "etymology": "Farsça şehr, «şehir», ve engîz, «coşturan» sözcüklerinden.",
-  "story": "Osmanlı şairleri Edirne'yi, İstanbul'u, Bursa'yı şehrengizlerle anlattı: şehri coşturan şiirler."
+  "definition": "Osmanlı şiirinde, bir şehrin güzellerini ve güzelliklerini anlatan uzun şiir.",
+  "etymology": "Farsça şehr, “şehir”, ve engîz, “coşturan, karıştıran” sözcüklerinden: şehri birbirine katan şiir.",
+  "story": "Türün bilinen ilk Türkçe örneklerinden birini, Priştineli şair Mesîhî 16. yüzyılın başında Edirne için yazar. Sarayı bırakıp çarşıya iner: genç esnafı adlarıyla, meslekleriyle ve şakalarla över. Padişahları övmeye alışmış bir şiirde, birdenbire sokağın insanları görünür.",
+  "parts": [
+   {
+    "word": "Şehr",
+    "note": "Farsça “şehir”. Türkçedeki şehir ve hemşehri sözcükleri de buradan gelir."
+   },
+   {
+    "word": "Engîz",
+    "note": "“Coşturan, uyandıran”. Bir şiirin, şehirde herkesi konuşturacak kadar ses getirdiğini söyler."
+   }
+  ],
+  "join": "+",
+  "example": "Tezinde, 16. yüzyılda Bursa için yazılmış bir şehrengizi inceledi.",
+  "tip": "Edebiyat tarihi terimidir. Bir şehri sevgiyle anlatan yeni kitaplar için de benzetme yoluyla kullanılır."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Eski yazısı kazınarak üzerine yeniden yazılmış el yazması.",
-  "etymology": "Yunanca palímpsestos, «yeniden kazınmış» sözcüğünden.",
-  "story": "Keşişler eski parşömenleri kazıyıp yeniden kullanırdı. 1906'da bir dua kitabının altından Arşimet'in kayıp bir eseri çıktı."
+  "definition": "Eski yazısı kazınıp üzerine yeniden yazılmış el yazması.",
+  "etymology": "Yunanca palímpsēstos, “yeniden kazınmış” sözcüğünden. Yazı, parşömen denen işlenmiş deriye yazılırdı; pahalıydı, bu yüzden eski kitaplar yeniden kullanılırdı.",
+  "story": "1906'da Danimarkalı bilgin Johan Heiberg, İstanbul'da eski bir dua kitabını inceler. Duaların altında soluk satırlar ve çizimler seçilir: bunlar Arşimet'indir! Aralarında, herkesin kayıp sandığı “Yöntem” adlı eseri de vardır. Yüz yıl sonra bazı sayfalar ancak röntgen ışınlarıyla okunabildi.",
+  "parts": [
+   {
+    "word": "Pálin",
+    "note": "Yunanca “yeniden, geri”. Tersinden de aynı okunan söze verilen palindrom adında da bu sözcük vardır."
+   },
+   {
+    "word": "Psēstós",
+    "note": "“Kazınmış”. Mürekkep bıçakla ya da ponza taşıyla silinirdi, ama çoğu zaman soluk bir iz kalırdı."
+   }
+  ],
+  "join": "+",
+  "example": "İstanbul bir palimpsesttir: aynı sokakta Roma, Bizans ve Osmanlı üst üste durur.",
+  "tip": "Bugün daha çok benzetme olarak kullanılır: altında eskisinin izi görünen şehirler, anılar ve kitaplar için.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Arşimet palimpsestinden bir sayfa: duaların altında eski yazı seçiliyor · Matthew Kon"
  }
 ]

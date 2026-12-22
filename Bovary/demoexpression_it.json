@@ -1,8 +1,19 @@
 {
  "expression": "Andare a Canossa",
- "meaning": "Umiliarsi e ammettere il proprio torto davanti a qualcuno.",
- "origin": "Nel gennaio 1077 l'imperatore Enrico IV, scomunicato, si presentò al castello di Canossa, dove si trovava papa Gregorio VII, per chiedere perdono.",
- "story": "Secondo le cronache, Enrico attese tre giorni davanti alle porte del castello, nella neve, a piedi nudi e vestito da penitente. Solo allora il papa gli tolse la scomunica: da qui l'immagine della resa più umiliante.",
- "example": "Dopo le sue accuse infondate, ha dovuto andare a Canossa e scusarsi con tutti.",
- "tip": "L'espressione è passata anche in tedesco: « nach Canossa gehen »."
+ "meaning": "Ammettere il proprio torto e umiliarsi davanti a qualcuno che fino a ieri si combatteva.",
+ "parts": [
+  {
+   "word": "Canossa",
+   "note": "Un castello su una rupe dell'Appennino, vicino a Reggio Emilia. Nel 1077 ospitava papa Gregorio VII: chi voleva il suo perdono doveva salire fin lassù."
+  },
+  {
+   "word": "Andare a Canossa",
+   "note": "La salita è diventata un'immagine: ci va chiunque torni da un avversario a capo chino, per chiedere scusa o una tregua."
+  }
+ ],
+ "join": "→",
+ "origin": "L'episodio è storico: lo racconta il papa stesso in una lettera. Il modo di dire si diffuse molto più tardi, dopo che nel 1872 Bismarck, in lite con la Chiesa, promise ai deputati tedeschi: «A Canossa non ci andiamo».",
+ "story": "Gennaio 1077, un inverno durissimo. Davanti alle mura c'è un uomo scalzo, vestito di lana grezza: è Enrico IV, re di Germania, scomunicato dal papa. Se non ottiene il perdono, rischia la corona.\n\nAspetta tre giorni. Alla fine la contessa Matilde, padrona del castello, intercede per lui e la porta si apre. Da allora il nome di quel luogo vuol dire resa a capo chino.",
+ "example": "Dopo mesi di accuse infondate, ha dovuto andare a Canossa e scusarsi davanti a tutti.",
+ "tip": "Si legge spesso nei giornali, a proposito di politica. Chi va a Canossa si piega da sé, per convenienza; chi è costretto a un'umiliazione passa invece «sotto le forche caudine»."
 }

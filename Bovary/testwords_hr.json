@@ -27,71 +27,196 @@
  {
   "word": "Lakoničan",
   "level": 1,
-  "definition": "Sažet, izražen s vrlo malo riječi.",
-  "etymology": "Po Lakoniji, pokrajini oko Sparte.",
-  "story": "Filip Makedonski zaprijetio je Sparti: »Ako upadnem u Lakoniju, sravnit ću vaš grad sa zemljom.« Spartanci su odgovorili jednom riječju: »Ako.«"
+  "definition": "Tako kratak i jezgrovit da jedna riječ kaže koliko tuđa cijela rečenica.",
+  "etymology": "Od grčkog lakōnikós, »lakonski«. Lakonija je pokrajina na jugu Grčke, a glavni joj je grad bila Sparta, gdje se kratkoća u govoru cijenila kao vrlina.",
+  "story": "U 4. stoljeću pr. Kr. Filip Makedonski, otac Aleksandra Velikog, zaprijetio je Sparti: »Ako upadnem u Lakoniju, sravnit ću vaš grad sa zemljom.« Prema Plutarhu, Spartanci su mu otpisali samo jednu riječ: »Ako.«",
+  "example": "Na poruku od tri stranice stigao je lakoničan odgovor: »Može.«",
+  "tip": "Lakoničan nije isto što i šutljiv: govori malo, ali pogodi bit. Kaže se za čovjeka, odgovor ili stil."
  },
  {
   "word": "Malodušan",
   "level": 1,
-  "definition": "Bez hrabrosti i pouzdanja.",
-  "etymology": "Od »mal« i »duša«, prema latinskom pusillanimis.",
-  "story": "Doslovno »male duše«: točna suprotnost velikodušnome."
+  "definition": "Koji nema hrabrosti ni vjere u sebe, pa odustaje čim naiđe na prvu teškoću.",
+  "etymology": "Složenica od »mal« i »duša«, načinjena prema latinskom pusillanimis. Suprotnost joj je »velikodušan«, čovjek velike duše.",
+  "story": "Aristotel u Nikomahovoj etici opisuje čovjeka male duše: vrijedi mnogo, ali sam ne vjeruje da išta zaslužuje, pa se povlači i od časti i od lijepih djela. Za filozofa to nije skromnost, nego pogreška, jer čovjek tako samoga sebe zakida.",
+  "example": "Nakon dva izgubljena seta ostali su malodušni i predali utakmicu.",
+  "tip": "Ne miješaj ga sa »sebičan«: malodušnom ne nedostaje dobrote, nego hrabrosti. Imenica je »malodušnost«.",
+  "parts": [
+   {
+    "word": "mal",
+    "note": "Malen, neznatan. U složenici opisuje mjeru: duša u kojoj ima premalo mjesta za hrabrost."
+   },
+   {
+    "word": "duša",
+    "note": "Ovdje znači srčanost, ono iz čega dolaze odvažnost i pouzdanje, kao u izrazu »skupiti dušu«."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Neizreciv",
   "level": 1,
-  "definition": "Prevelik ili prelijep da bi se izrazio riječima.",
-  "etymology": "Prijevod latinskog ineffabilis, »što se ne može izreći«.",
-  "story": "Najprije se tako govorilo o Božjem imenu, koje se nije smjelo izgovarati."
+  "definition": "Toliko velik, lijep ili bolan da se riječima ne može izraziti.",
+  "etymology": "Tvorenica od »ne-« i »izreći«, prema latinskom ineffabilis, »što se ne može izgovoriti«.",
+  "story": "U jeruzalemskom Hramu Božje je ime, prema židovskoj predaji, naglas izgovarao samo veliki svećenik, i to na Dan pomirenja. Ni danas ga pobožni Židovi ne izgovaraju: kad u tekstu naiđu na četiri slova imena, kažu Adonaj, »Gospodin«.",
+  "example": "Kad je ugledala brata živog, obuzela ju je neizreciva radost.",
+  "tip": "Najčešće stoji uz velike osjećaje: neizreciva tuga, sreća, zahvalnost. Za sitnice zvuči pretjerano.",
+  "parts": [
+   {
+    "word": "ne-",
+    "note": "Niječni predmetak: okreće značenje riječi u suprotno."
+   },
+   {
+    "word": "izreći",
+    "note": "Izgovoriti do kraja, pretočiti misao u riječi. Neizrecivo je ono što pri tom pretakanju ostane u nama."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Sikofant",
   "level": 1,
-  "definition": "Ulizica, doušnik.",
-  "etymology": "Od grčkog sykophántes, »onaj koji pokazuje smokvu«.",
-  "story": "U Ateni je to bio profesionalni doušnik. Zašto smokva? O tome su se sporili već i sami Grci."
+  "definition": "Potkazivač i klevetnik koji optužuje druge radi vlastite koristi; danas i podmukao ulizica.",
+  "etymology": "Od grčkog sykophántēs, od sŷkon, »smokva«, i phaínein, »pokazivati«. Doslovno je to čovjek koji pokazuje smokve ili ih prijavljuje.",
+  "story": "Stara Atena nije imala državnog tužitelja, pa je optužnicu mogao podići svaki građanin. Neki su od toga živjeli: bogatašima su prijetili sudom i uzimali novac za šutnju. Zašto baš smokva? Možda zbog prijavljivanja zabranjenog izvoza smokava, ali u to su sumnjali već i sami Grci.",
+  "example": "Direktor se okružio sikofantima koji su mu donosili priče o kolegama.",
+  "tip": "Knjiška i oštra riječ. U svakodnevnom govoru kažemo doušnik, klevetnik ili ulizica.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "Grčka riječ za smokvu, jedna od najvažnijih voćaka stare Atike."
+   },
+   {
+    "word": "phaínein",
+    "note": "Pokazati, iznijeti na vidjelo, a na sudu i prijaviti. Isti je korijen u riječi »fenomen«."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Efemeran",
   "level": 1,
-  "definition": "Kratkotrajan, prolazan.",
-  "etymology": "Od grčkog ephémeros, »koji traje jedan dan«.",
-  "story": "Vodencvjetovi se latinski zovu Ephemeroptera: odrasli ponekad žive tek nekoliko sati."
+  "definition": "Koji traje vrlo kratko i nestane gotovo čim se pojavi.",
+  "etymology": "Od grčkog ephḗmeros, »koji traje jedan dan«, od epí, »na«, i hēméra, »dan«.",
+  "story": "Aristotel je zapisao da uz rijeku Hipanis, današnji Bug u Ukrajini, živi krilati kukac koji izleti ujutro, a ugine sa zalaskom sunca. Nazvao ga je efemeron. I danas se vodencvjetovi latinski zovu Ephemeroptera: odrasli često ne dožive ni drugi dan.",
+  "example": "Slava s društvenih mreža zna biti efemerna: u ponedjeljak te znaju svi, u petak nitko.",
+  "tip": "Biranija je zamjena za »kratkotrajan«. Kaže se za modu, slavu ili uspjeh, a ne za sastanak koji je kratko trajao.",
+  "parts": [
+   {
+    "word": "epí",
+    "note": "Grčki prijedlog »na, tijekom«. Nalazimo ga i u riječima »epidemija« i »epilog«."
+   },
+   {
+    "word": "hēméra",
+    "note": "Grčka riječ za dan. Efemerno je, dakle, ono što traje koliko i jedan dan."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petrikor",
   "level": 2,
-  "definition": "Zemljani miris kiše na suhom tlu.",
-  "etymology": "Od grčkog petra, »kamen«, i ihor, krv bogova.",
-  "story": "Dvojica australskih kemičara skovala su riječ 1964., kad su otkrili ulje koje suho kamenje čuva, a kiša oslobađa."
+  "definition": "Ugodan zemljani miris koji se digne kad kiša padne na suho tlo.",
+  "etymology": "Od grčkog pétra, »kamen«, i ikhṓr, tekućine koja u mitovima bogovima teče žilama umjesto krvi.",
+  "story": "Isabel Bear i Richard Thomas, dvoje australskih kemičara, zagrijavali su suho kamenje i iz njega izdvojili žućkasto ulje. Ono se u suši nakuplja u tlu, a kiša ga oslobodi. Miris su 1964. u časopisu Nature krstili petrikorom: krvlju kamena.",
+  "example": "Otvorila je prozor nakon ljetnog pljuska i udahnula petrikor.",
+  "tip": "Riječ je mlada i rijetka, pa je u razgovoru dobro odmah dodati: »onaj miris nakon kiše«.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "Kamen, stijena. Isti je korijen u imenu Petar i u riječi »petrolej«, kamenom ulju."
+   },
+   {
+    "word": "ikhṓr",
+    "note": "Zlatna tekućina koja grčkim bogovima teče žilama umjesto krvi. Tako je miris kiše postao krv kamena."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Ataraksija",
   "level": 2,
-  "definition": "Duševni mir, nepomućenost.",
-  "etymology": "Od grčkog ataraxía, »neuznemirenost«.",
-  "story": "Bio je to ideal epikurejaca i stoika: ništa izvana ne smije nas izbaciti iz ravnoteže."
+  "definition": "Duboki duševni mir koji ne mogu poremetiti ni strah ni nevolja.",
+  "etymology": "Od grčkog ataraxía, »neuznemirenost«: a- znači »bez«, a tarakhḗ »uzburkanost«, primjerice mora.",
+  "story": "Filozof Piron plovio je po oluji, a suputnici su bili izvan sebe od straha. On im je pokazao prase koje je na palubi mirno jelo dalje: tako bi se, rekao je, trebao držati mudrac. Epikur je isti mir tražio u svom vrtu u Ateni, uz prijatelje, kruh i vodu.",
+  "example": "Dok su svi oko nje paničarili, ona je sjedila u potpunoj ataraksiji.",
+  "tip": "Nije ravnodušnost: ravnodušnome nije stalo, a tko je postigao ataraksiju, vidi oluju i ostaje miran.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Grčki predmetak »bez«, kao u riječima »atom«, nedjeljiv, ili »apatija«, bez osjećaja."
+   },
+   {
+    "word": "tarakhḗ",
+    "note": "Uzburkanost, metež, voda kad se zamuti. Ataraksija je zato duša mirna kao more bez valova."
+   }
+  ],
+  "join": "+",
+  "image": "epicurus",
+  "image_caption": "Epikur, filozof koji je u spokoju vidio cilj života"
  },
  {
   "word": "Hapaks",
   "level": 2,
-  "definition": "Riječ koja se u tekstu ili jeziku pojavljuje samo jednom.",
-  "etymology": "Od grčkog hápax legómenon, »rečeno jednom«.",
-  "story": "U Homerovim epovima ima ih na stotine: njihovo se značenje može samo naslutiti iz konteksta."
+  "definition": "Riječ koja se u jednom djelu ili u cijelom jeziku pojavljuje samo jedanput.",
+  "etymology": "Skraćeno od grčkog hápax legómenon, »jednom rečeno«. Tim su izrazom stari učenjaci obilježavali rijetke riječi u rukopisima.",
+  "story": "Bog u Knjizi Postanka zapovijeda Noi da arku sagradi od drva »gofer«. Te riječi nema nigdje drugdje u Bibliji, pa nitko sa sigurnošću ne zna o kojem je stablu riječ. Prevoditelji već dvije tisuće godina nagađaju: čempres, cedar, smolasto drvo.",
+  "example": "Prevoditelj je zapeo na hapaksu: nije bilo druge rečenice s kojom bi ga usporedio.",
+  "tip": "Stručna riječ iz filologije. Ne kaže se za rijetku riječ općenito, nego samo za onu koja je zabilježena jedan jedini put.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "Grčki prilog »jedanput«. U hrvatskom je od cijelog izraza ostao samo on."
+   },
+   {
+    "word": "legómenon",
+    "note": "»Rečeno«, od glagola légein, »govoriti«, koji je srodan s riječju lógos, »riječ, govor«."
+   }
+  ],
+  "join": "+",
+  "image": "noahs_ark",
+  "image_caption": "Noina arka i životinje koje ulaze u nju, kako ih je zamislio slikar · Edward Hicks"
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Rukopis s kojeg je stari tekst sastrugan i prepisan.",
-  "etymology": "Od grčkog palímpsestos, »ponovno sastrugan«.",
-  "story": "Redovnici su strugali stari pergament da bi ga ponovno upotrijebili. Godine 1906. ispod molitvenika pojavilo se izgubljeno Arhimedovo djelo."
+  "definition": "Rukopis s kojega je stari tekst sastrugan da bi se na istom listu napisao novi.",
+  "etymology": "Od grčkog palímpsēstos, »ponovno sastrugan«, od pálin, »ponovno«, i psên, »strugati«.",
+  "story": "Pergament je bio skup, pa je u 13. stoljeću jedan pisar sastrugao staru knjigu i preko nje ispisao molitve. Danski učenjak Johan Ludvig Heiberg proučio je 1906. u Carigradu taj molitvenik i ispod molitava prepoznao Arhimedova djela, među njima i jedno koje se smatralo izgubljenim.",
+  "example": "Stari grad je palimpsest: ispod baroknih kuća leže srednjovjekovni zidovi, a ispod njih rimska cesta.",
+  "tip": "Prenosi se i na gradove, zidove i pamćenje: na sve gdje se ispod novoga sloja još nazire stari.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "Ponovno, natrag. Isti je korijen u riječi »palindrom«, koja se jednako čita s obje strane."
+   },
+   {
+    "word": "psên",
+    "note": "Strugati, trljati. Tinta se s pergamenta mogla sastrugati nožem, pa je list opet bio prazan."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Stranica Arhimedova palimpsesta: ispod molitvi nazire se stariji tekst · Matthew Kon"
  },
  {
   "word": "Apotropejski",
   "level": 2,
-  "definition": "Namijenjen odbijanju zla i nesreće.",
-  "etymology": "Od grčkog apotrépein, »odvratiti«.",
-  "story": "Oči koje su Grci slikali na pramce brodova bile su apotropejske: trebale su tjerati nesreću."
+  "definition": "Koji ima zadaću otjerati zlo, urok i nesreću, poput amuleta ili naslikanog oka.",
+  "etymology": "Od grčkog apotrépein, »odvratiti«, od apó, »od«, i trépein, »okrenuti«.",
+  "story": "Na atenskoj vazi iz 5. stoljeća pr. Kr. Odisej plovi pokraj sirena, a na pramcu mu je naslikano veliko oko. Takve su oči brodu trebale čuvati put i tjerati zlo. Na Malti ribari i danas slikaju oči na svojim šarenim čamcima.",
+  "example": "Potkova iznad vrata ima apotropejsku ulogu: vjeruje se da tjera nesreću.",
+  "tip": "Stručna riječ iz arheologije i etnologije. Obično stoji uz imenice znak, predmet, obred ili uloga.",
+  "parts": [
+   {
+    "word": "apó",
+    "note": "Od, dalje od. Nalazimo ga i u riječima »apostol«, poslan, i »apokalipsa«, otkrivenje."
+   },
+   {
+    "word": "trépein",
+    "note": "Okrenuti. Apotropejski znak zlu okreće leđa i šalje ga onamo odakle je došlo."
+   }
+  ],
+  "join": "+"
  }
 ]

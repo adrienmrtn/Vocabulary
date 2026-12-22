@@ -1,8 +1,21 @@
 {
  "expression": "No dar papaya",
- "meaning": "No ofrecer a nadie la ocasión de aprovecharse de uno por descuido.",
- "origin": "Es una expresión colombiana del siglo XX. Su origen exacto no está documentado; la imagen viene de la papaya, una fruta blanda y fácil de partir que está en todas las mesas.",
- "story": "La papaya partida es la fruta servida: nadie tiene que esforzarse para comérsela. Quien deja el celular a la vista o la puerta abierta «da papaya», y el refrán lo remata: a papaya puesta, papaya partida.",
+ "meaning": "No dejar una ocasión servida para que otro se aproveche de ti: cuidar tus cosas y también tus palabras.",
+ "parts": [
+  {
+   "word": "La papaya",
+   "note": "Fruta tropical grande, dulce y blanda. Partida y puesta en la mesa, no hay que pelar ni esperar nada: cualquiera que pase se lleva un trozo."
+  },
+  {
+   "word": "Dar papaya",
+   "note": "Poner algo así de fácil al primer aprovechado: el celular sobre la mesa, el bolso abierto, un secreto contado en voz alta."
+  }
+ ],
+ "join": "→",
+ "origin": "Es una expresión de Colombia, muy viva desde el siglo XX. Nadie ha encontrado quién la dijo primero ni en qué ciudad; lo que se entiende sin explicación es la imagen de la fruta.",
+ "story": "Mediodía en una cafetería de Bogotá. Alguien deja el celular junto a la taza y se levanta por una servilleta. Cuando vuelve, la taza sigue ahí. El celular, no.\n\nLa mesera no culpa solo al ladrón: «Es que dio papaya». La fruta estaba partida y servida. Por eso el dicho tiene una segunda parte, que es una advertencia: a papaya puesta, papaya partida.",
  "example": "Guarda el celular en el bus, no des papaya.",
- "tip": "Se usa sobre todo en forma negativa, como consejo de prudencia, y hoy se entiende en buena parte de América Latina."
+ "tip": "Es coloquial y se usa sobre todo como consejo: «no des papaya». También vale para las bromas: quien llega con un peinado ridículo da papaya para que se rían de él.",
+ "image": "papaya",
+ "image_caption": "Papayas enteras y abiertas, con sus semillas negras · Scott Bauer, USDA ARS"
 }

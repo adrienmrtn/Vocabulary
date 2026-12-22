@@ -1,8 +1,21 @@
 {
  "expression": "Irse por los cerros de Úbeda",
- "meaning": "Desviarse del tema y hablar de algo que no viene al caso.",
- "origin": "Su origen es incierto. La explicación más repetida es una leyenda sobre la conquista de Úbeda por Fernando III en 1233: un caballero llegó tarde y se excusó diciendo que se había perdido por aquellos cerros.",
- "story": "Cuenta la leyenda que, cuando el rey preguntó por qué había faltado a la batalla, el caballero respondió que se había extraviado por los cerros. La excusa sonó tan poco creíble que quedó para siempre como sinónimo de irse por las ramas.",
- "example": "Le pregunté por el presupuesto y se fue por los cerros de Úbeda.",
- "tip": "Es coloquial y suele usarse para reprochar, con cariño o sin él, a quien no contesta lo que se le pregunta."
+ "meaning": "Desviarse del tema: te preguntan una cosa y contestas otra que no viene al caso, a veces a propósito.",
+ "parts": [
+  {
+   "word": "Los cerros de Úbeda",
+   "note": "Las lomas que rodean Úbeda, ciudad de Jaén, en Andalucía. Están cubiertas de olivos y todas se parecen: es fácil imaginar a alguien perdido allí."
+  },
+  {
+   "word": "Irse por los cerros",
+   "note": "Dejar el camino y acabar entre las lomas. En una conversación, dejar la pregunta y acabar hablando de cualquier otra cosa."
+  }
+ ],
+ "join": "→",
+ "origin": "Se suele contar una leyenda situada en 1233, cuando el rey Fernando III tomó la ciudad, entonces musulmana. Ningún documento de la época la confirma. El dicho, eso sí, es antiguo: Cervantes ya nombra estos cerros en el Quijote, en 1615.",
+ "story": "Ha terminado el asalto y la ciudad es del rey. Entonces aparece un caballero, limpio y descansado, al que nadie ha visto en toda la batalla. «¿Dónde estabais?», pregunta Fernando III. «Señor, me perdí por esos cerros.»\n\nUnas lomas suaves, a la vista de la muralla. La excusa hizo reír a todo el ejército, dice la leyenda, y desde entonces se va por los cerros de Úbeda quien no responde a lo que se le pregunta.",
+ "example": "Le pregunté cuánto iba a costar la obra y se fue por los cerros de Úbeda.",
+ "tip": "Es coloquial y va casi siempre con «irse» o «salirse». Si no quieres nombrar Úbeda, «irse por las ramas» dice casi lo mismo: dar rodeos sin llegar a lo importante.",
+ "image": "ubeda_hills",
+ "image_caption": "Olivares y caminos entre los cerros de la comarca de Úbeda · Michael Gaylard, CC BY 2.0"
 }

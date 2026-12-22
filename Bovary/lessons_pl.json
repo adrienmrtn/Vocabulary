@@ -214,7 +214,14 @@
     "type": "text",
     "text": "Z dwugodzinnej mowy został cień, a z dwóch minut zostało zdanie, które cytuje się do dziś."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 listopada 1863",
+   "place": "Narodowy Cmentarz Żołnierzy, Gettysburg, Pensylwania",
+   "work": "Poświęcenie cmentarza wojskowego (Gettysburg Address)",
+   "audience": "Tłum uczestników uroczystości",
+   "scene": "Lincoln jest prezydentem kraju rozdartego wojną secesyjną, a na polach wokół cztery miesiące wcześniej padły tysiące żołnierzy. Ma zabrać głos jako drugi i nadać sens tej śmierci, choć końca wojny jeszcze nie widać."
+  }
  },
  {
   "id": "markotny",
@@ -481,7 +488,14 @@
     "type": "text",
     "text": "Wygrała wersja z refrenem, bo ==refren podróżuje dalej niż argument==: łatwo go powtórzyć, a trudno zapomnieć."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 maja 1851",
+   "place": "Akron, Ohio",
+   "work": "Konwencja praw kobiet w Ohio",
+   "audience": "Uczestniczki i uczestnicy konwencji, wśród nich duchowni",
+   "scene": "Sojourner Truth, dawna niewolnica, wędruje po kraju i przemawia przeciw niewolnictwu. Zabiera głos w sporze o to, czy kobiety zasługują na te same prawa, a jej słowa znamy tylko z dwóch niezgodnych ze sobą relacji."
+  }
  },
  {
   "id": "butny",
@@ -739,7 +753,14 @@
     "type": "text",
     "text": "Jedno zdanie, jedno imię, i człowiek, który siedział wśród senatorów, został sam."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 listopada 63 r. p.n.e.",
+   "place": "Świątynia Jowisza Statora, Rzym",
+   "work": "Pierwsza mowa przeciw Katylinie",
+   "audience": "Senat rzymski, w obecności Katyliny",
+   "scene": "Cyceron jest konsulem i wie o spisku, który ma obalić władzę w Rzymie, lecz brakuje mu dowodów, by od razu uderzyć. Chce publicznie obnażyć przeciwnika i zmusić go do opuszczenia miasta."
+  }
  },
  {
   "id": "rubaszny",
@@ -989,7 +1010,14 @@
     "type": "text",
     "text": "Jedno słowo zniszczyło zgodę, ale zostało po nim zdanie."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 lipca 1849",
+   "place": "Zgromadzenie Ustawodawcze, Pałac Burboński, Paryż",
+   "work": "Debata o pomocy publicznej",
+   "audience": "Deputowani Zgromadzenia Ustawodawczego",
+   "scene": "Hugo jest sławnym pisarzem i posłem wybranym z listy konserwatywnej. W mieście, które dopiero co przeszło cholerę, domaga się od własnego obozu ustaw przeciw biedzie, a nie samego współczucia."
+  }
  },
  {
   "id": "wątły",
@@ -1246,7 +1274,14 @@
     "type": "text",
     "text": "Pomnik Dantona z 1891 roku na skrzyżowaniu Odéon w Paryżu nosi to zdanie na cokole. Zdanie przetrwało wszystko, nawet jego autora."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 września 1792",
+   "place": "Zgromadzenie Ustawodawcze, Sala Maneżu, Paryż",
+   "work": "Wezwanie do mobilizacji Paryża",
+   "audience": "Deputowani Zgromadzenia Ustawodawczego",
+   "scene": "Danton od trzech tygodni jest ministrem sprawiedliwości, monarchia właśnie upadła, a wojska pruskie idą na stolicę. Musi powstrzymać panikę i przekonać deputowanych, by rzucili do obrony wszystkie siły."
+  }
  },
  {
   "id": "błahy",
@@ -1519,7 +1554,14 @@
     "type": "text",
     "text": "Zostały słowa, a każdy kolejny wiek dopisał do nich własny obraz."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 sierpnia 1588 (kalendarz juliański)",
+   "place": "Obóz wojskowy w Tilbury nad Tamizą",
+   "work": "Mowa do wojsk w Tilbury",
+   "audience": "Żołnierze pod dowództwem hrabiego Leicester",
+   "scene": "Elżbieta I przyjeżdża do armii, która czeka na hiszpański desant z Flandrii. Musi dowieść, że potrafi stać na czele kraju w wojnie; tekst mowy przekazał po latach kapelan Leonel Sharp."
+  }
  },
  {
   "id": "potulny",
@@ -1802,7 +1844,14 @@
     "type": "text",
     "text": "Niewolnictwo zniesiono trzynaście lat później, w 1865 roku. Mowę czyta się co lato na nowo. Opiera się na jednym zaimku."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 lipca 1852",
+   "place": "Corinthian Hall, Rochester, stan Nowy Jork",
+   "work": "„Czym jest dla niewolnika czwarty lipca?”",
+   "audience": "Około 500–600 osób, głównie przeciwnicy niewolnictwa",
+   "scene": "Douglass, zbiegły niewolnik, a dziś słynny mówca i wydawca, dostaje zaproszenie na obchody święta niepodległości. Miliony ludzi w kraju wciąż są czyjąś własnością i on nie zamierza tego przemilczeć."
+  }
  },
  {
   "id": "gawęda",
@@ -2074,7 +2123,14 @@
     "type": "text",
     "text": "Zostało po nim zdanie, które można dopisać do własnej listy."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 lipca 1903",
+   "place": "Liceum w Albi, Francja",
+   "work": "Mowa do młodzieży (rozdanie nagród)",
+   "audience": "Uczniowie, rodzice i nauczyciele",
+   "scene": "Jaurès, socjalistyczny poseł z tych stron, wraca do szkoły, w której kiedyś uczył filozofii. Zamiast zwykłych gratulacji próbuje powiedzieć młodym, jak żyć przyzwoicie i pracować dla pokoju."
+  }
  },
  {
   "id": "niedola",
@@ -2337,7 +2393,14 @@
     "type": "text",
     "text": "Lekcja stylu pozostaje. Gdy to, co się mówi, jest dość ciężkie, wystarczą krótkie zdania. Łączenie ich byłoby już przekonywaniem."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 października 1877",
+   "place": "Góry Bear Paw, Montana",
+   "work": "Poddanie się Nez Percé",
+   "audience": "Pułkownik Miles i generał Howard",
+   "scene": "Wódz Joseph prowadził swoich ludzi przez góry w stronę Kanady, byle uniknąć rezerwatu. Otoczony tuż przed granicą składa broń, a jego słowa docierają do nas przez tłumacza i zapis amerykańskiego oficera."
+  }
  },
  {
   "id": "ułuda",
@@ -2604,7 +2667,14 @@
     "type": "text",
     "text": "Zaufanie do szlachetnych słów trwa krócej niż pamięć o faktach."
    }
-  ]
+  ],
+  "context": {
+   "date": "ok. 1599",
+   "place": "Londyn",
+   "work": "„Juliusz Cezar”, akt III, scena 2",
+   "audience": "Na scenie: lud rzymski na Forum",
+   "scene": "W tragedii Szekspira Marek Antoniusz staje nad ciałem zamordowanego przyjaciela, za zgodą jego zabójców. Tłum im sprzyja, a on nie może ich otwarcie oskarżyć, więc cała gra toczy się między wierszami."
+  }
  },
  {
   "id": "udręka",
@@ -2878,7 +2948,14 @@
     "type": "text",
     "text": "Latem następnego roku wybucha w Atenach zaraza, a w 429 roku Perykles umiera. Wojna zostaje przegrana. Zdanie przeżyło miasto, które sławiło."
    }
-  ]
+  ],
+  "context": {
+   "date": "zima 431/430 p.n.e.",
+   "place": "Cmentarz publiczny za murami, Ateny",
+   "work": "Tukidydes, „Wojna peloponeska”, ks. II",
+   "audience": "Ateńczycy i rodziny poległych",
+   "scene": "Perykles, najważniejszy polityk Aten, żegna poległych w pierwszym roku wojny ze Spartą. Ma pocieszyć rodziny i przekonać miasto, że warto walczyć dalej; mowę znamy z wersji napisanej przez Tukidydesa."
+  }
  },
  {
   "id": "biadać",
@@ -3153,7 +3230,14 @@
     "type": "text",
     "text": "Ostrożnie z tekstem: Platon był na procesie i spisał mowę później, Ksenofont napisał własną, inną „Obronę”. Sokrates, który do nas mówi, jest Sokratesem Platona."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 p.n.e.",
+   "place": "Sąd ludowy, Ateny",
+   "work": "Platon, „Obrona Sokratesa”",
+   "audience": "Kilkuset wylosowanych sędziów",
+   "scene": "Siedemdziesięcioletni filozof broni się sam przed zarzutem bezbożności i psucia młodzieży, a w grze jest jego życie. Zamiast prosić o litość, tłumaczy, skąd wzięła się jego zła sława; spisał to jego uczeń, Platon."
+  }
  },
  {
   "id": "dojmujący",
@@ -3421,7 +3505,14 @@
     "quote": "„Nic o nas bez nas.”",
     "text": "Hasło z konstytucji *Nihil novi* z 1505 roku, dawna polska wersja zasady, że kto dźwiga ciężary, ma prawo współdecydować."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 r. p.n.e.",
+   "place": "Forum Romanum, Rzym",
+   "work": "Appian, „Wojny domowe”, ks. IV",
+   "audience": "Triumwirowie i tłum na Forum",
+   "scene": "Hortensja, córka słynnego mówcy, występuje w imieniu bogatych Rzymianek, które mają zapłacić za wojnę domową. Kobieta przemawiająca publicznie do władców to rzecz niezwykła; jej słowa przekazał po dwóch wiekach Appian."
+  }
  },
  {
   "id": "krotochwilny",
@@ -3691,7 +3782,14 @@
     "type": "text",
     "text": "Prawdopodobnie te słowa nigdy nie padły na tamtym brzegu. Streszczają jednak sytuację tak dobrze, że ==przeprawy przez cieśninę nikt już nie opowiada bez nich==."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Południe Półwyspu Iberyjskiego",
+   "work": "al-Makkari, „Nafh at-tib”, ok. 1630",
+   "audience": "Według tradycji: żołnierze przed bitwą",
+   "scene": "Tarik przeprawił się z Afryki z kilkoma tysiącami ludzi i ma się zmierzyć z królem Wizygotów. Mowę przypisała mu późniejsza tradycja: najstarsze kroniki podboju milczą o niej, a pełny tekst zapisano wieki później."
+  }
  },
  {
   "id": "spolegliwy",
@@ -3959,7 +4057,14 @@
     "type": "text",
     "text": "Znane „Hier stehe ich, ich kann nicht anders”, po polsku „Tu stoję i inaczej nie mogę”, pojawia się dopiero w druku wittenberskim, tuż po wydarzeniach, i większość historyków uważa je za dopisek. ==Legenda zachowała pozę i zgubiła metodę.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "18 kwietnia 1521",
+   "place": "Sejm Rzeszy, Wormacja",
+   "work": "Odpowiedź Lutra na sejmie w Wormacji",
+   "audience": "Cesarz Karol V, książęta i dostojnicy Rzeszy",
+   "scene": "Luter, zakonnik i profesor z Wittenbergi, jest już wyklęty przez papieża. Po dniu namysłu ma powiedzieć, czy wyrzeka się swoich pism, a odmowa może go kosztować wolność, a nawet życie."
+  }
  },
  {
   "id": "bałamutny",
@@ -4231,7 +4336,14 @@
     "type": "text",
     "text": "Osadnicy zrozumieli aż za dobrze. ==W 1661 roku wypędzili Vieirę i jezuitów z Maranhão.== Tekst, który dziś czytamy, to jego własna, poprawiona wersja z druku z 1679 roku, nie zapis tego dnia."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 czerwca 1654",
+   "place": "São Luís do Maranhão, Brazylia",
+   "work": "„Kazanie świętego Antoniego do ryb”",
+   "audience": "Portugalscy osadnicy",
+   "scene": "Jezuita António Vieira broni rdzennych mieszkańców przed niewolą i ma przeciw sobie własnych parafian. W dzień świętego Antoniego wybiera okrężną drogę, by powiedzieć im prawdę tuż przed potajemnym wyjazdem do Lizbony."
+  }
  },
  {
   "id": "blichtr",
@@ -4489,7 +4601,14 @@
     "type": "text",
     "text": "Wniosek Henry’ego przeszedł niewielką większością głosów, a 19 kwietnia, niecałe cztery tygodnie później, zaczęły się walki pod Lexington i Concord. ==Słowa mogą być Wirta, ale dylemat zrobił swoje.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "23 marca 1775",
+   "place": "Kościół św. Jana, Richmond, Wirginia",
+   "work": "Drugi Konwent Wirginii",
+   "audience": "Delegaci, wśród nich Waszyngton i Jefferson",
+   "scene": "Patrick Henry, prawnik i polityk, chce, by kolonia zaczęła się zbroić, choć wielu delegatów liczy na ugodę z królem. Tekst mowy odtworzył ze wspomnień świadków William Wirt i wydał go dopiero w 1817 roku."
+  }
  },
  {
   "id": "frasunek",
@@ -4770,7 +4889,14 @@
     "type": "text",
     "text": "27 czerwca król ustępuje i każe szlachcie oraz duchowieństwu dołączyć do Zgromadzenia. ==Twarze są w brązie, a dokładnych słów nie ma nigdzie.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "23 czerwca 1789",
+   "place": "Sala Menus-Plaisirs, Wersal",
+   "work": "Odpowiedź po posiedzeniu królewskim",
+   "audience": "Markiz de Dreux-Brézé i posłowie stanu trzeciego",
+   "scene": "Mirabeau, hrabia wybrany przez stan trzeci, zostaje na sali mimo królewskiego rozkazu. Jeśli deputowani teraz wyjdą, ich młode Zgromadzenie Narodowe przestanie istnieć; odpowiedź znamy w kilku różnych wersjach."
+  }
  },
  {
   "id": "mitręga",
@@ -5056,7 +5182,14 @@
     "type": "text",
     "text": "We Francji karę śmierci zniesiono ustawą z 9 października 1981 roku. W Polsce zrobił to kodeks karny z 1997 roku, a ostatnią egzekucję wykonano w 1988."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 maja 1791",
+   "place": "Konstytuanta, Sala Maneżu, Paryż",
+   "work": "Debata nad kodeksem karnym",
+   "audience": "Deputowani Konstytuanty",
+   "scene": "Robespierre jest jeszcze młodym prawnikiem z Artois, znanym z obrony słabszych. Zgromadzenie układa nowe prawo karne i trzeba rozstrzygnąć, czy państwo może odbierać życie w imię sprawiedliwości."
+  }
  },
  {
   "id": "rejwach",
@@ -5334,7 +5467,14 @@
     "type": "text",
     "text": "To pożegnanie nie było do końca pożegnaniem: 1 marca 1815 roku Napoleon lądował w Golfe-Juan, niespełna rok później."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 kwietnia 1814",
+   "place": "Dziedziniec Białego Konia, pałac w Fontainebleau",
+   "work": "Pożegnanie ze Starą Gwardią",
+   "audience": "Żołnierze Starej Gwardii i komisarze sprzymierzonych",
+   "scene": "Napoleon stracił Paryż i tron, a powóz ma go zabrać na wygnanie. Po raz ostatni staje przed ludźmi, którzy byli mu najwierniejsi; najbardziej znaną wersję słów podał jego sekretarz, baron Fain."
+  }
  },
  {
   "id": "warchoł",
@@ -5547,7 +5687,7 @@
  {
   "id": "bolivar-angostura",
   "kind": "speech",
-  "title": "Moral y luces son nuestras primeras necesidades",
+  "title": "Moralność i oświata to nasze pierwsze potrzeby",
   "hand": "Bolívar, 1819",
   "hook": "Generał oddaje władzę kongresowi i mówi bardzo długo. **Zostaje po tym kilka zdań bez „ja” i bez daty, a jedno z nich osądzi w końcu jego samego.**",
   "cover": "lesson_s_bolivar",
@@ -5561,7 +5701,7 @@
    {
     "type": "title",
     "kicker": "WIELKIE PRZEMÓWIENIE · 15 LUTEGO 1819",
-    "title": "Moral y luces son nuestras primeras necesidades"
+    "title": "Moralność i oświata to nasze pierwsze potrzeby"
    },
    {
     "type": "text",
@@ -5608,7 +5748,14 @@
     "type": "text",
     "text": "Na tym polega własność maksymy: nie ma na niej nazwiska, więc osądza także tego, kto ją wypowiedział."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 lutego 1819",
+   "place": "Angostura, dziś Ciudad Bolívar, Wenezuela",
+   "work": "Mowa na otwarcie kongresu w Angosturze",
+   "audience": "Deputowani drugiego kongresu Wenezueli",
+   "scene": "Bolívar dowodzi wojną z Hiszpanią, choć większość kraju wciąż jest poza jego zasięgiem. Mimo to przedstawia projekt konstytucji i pyta, co sprawi, że nowa republika przetrwa dłużej niż jej generałowie."
+  }
  },
  {
   "id": "pieczeniarz",
@@ -5866,7 +6013,14 @@
     "type": "text",
     "text": "Echo słychać w maju 1940 roku, gdy Churchill obiecuje „krew, znój, łzy i pot”. Zapożyczenie z Garibaldiego bywa przypuszczane i bywa prawdopodobne, ale nikt go nie udowodnił."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 lipca 1849",
+   "place": "Plac św. Piotra, Rzym",
+   "work": "Wezwanie do ochotników po upadku obrony",
+   "audience": "Żołnierze i mieszkańcy Rzymu",
+   "scene": "Republika Rzymska przegrała, a Francuzi lada chwila wejdą do miasta. Garibaldi nie chce się poddać i szuka ludzi, którzy pójdą z nim w góry; mówił bez kartki, a świadkowie zapamiętali różne wersje."
+  }
  },
  {
   "id": "perorować",
@@ -6124,7 +6278,14 @@
     "type": "text",
     "text": "Fotografia z 1864 roku zamyka tę historię: człowiek tam jest, a słowa należą do innych."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854",
+   "place": "Zatoka Puget, dziś stan Waszyngton",
+   "work": "Tekst H. A. Smitha, „Seattle Sunday Star”, 1887",
+   "audience": "Gubernator Isaac Stevens",
+   "scene": "Wódz Seattle naprawdę przemówił, gdy przybysze chcieli przejąć ziemie jego ludu, lecz nikt nie zapisał tego na miejscu. Smith ogłosił swoją wersję po 33 latach, a najsłynniejsze zdanie dopisał scenarzysta Ted Perry do filmu z 1972 roku."
+  }
  },
  {
   "id": "hołdować",
@@ -6382,7 +6543,14 @@
     "type": "text",
     "text": "Brakującą linijkę dopisano do Konstytucji w 1920 roku, czternaście lat po śmierci Anthony. Polki wybierały już wtedy od dwóch lat, od dekretu z listopada 1918."
    }
-  ]
+  ],
+  "context": {
+   "date": "początek 1873",
+   "place": "Hrabstwo Monroe, stan Nowy Jork",
+   "work": "Wykład o prawie kobiet do głosowania",
+   "audience": "Mieszkańcy hrabstwa, przyszli ławnicy",
+   "scene": "Susan B. Anthony czeka na proces, bo wrzuciła głos do urny w wyborach prezydenckich. Wykorzystuje czas przed rozprawą, by jeździć od miejscowości do miejscowości i przekonać ludzi, że to prawo stoi po jej stronie."
+  }
  },
  {
   "id": "zaiste",
@@ -6646,7 +6814,14 @@
     "type": "text",
     "text": "Sąd wybrał zesłanie w twierdzy. W 1873 roku Michel popłynęła na Nową Kaledonię, a po amnestii z 1880 roku wróciła do Francji. Victor Hugo poświęcił jej wiersz „Viro Major”, „większa niż mężczyzna”, datowany na grudzień 1871."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 grudnia 1871",
+   "place": "6. sąd wojenny, Wersal",
+   "work": "Proces Louise Michel po upadku Komuny",
+   "audience": "Sąd złożony z oficerów",
+   "scene": "Nauczycielka z Montmartre odpowiada za udział w Komunie Paryskiej, której wielu uczestników już stracono. Nie chce obrońcy ani łaski; jej słowa zapisało sprawozdanie „Gazette des tribunaux”."
+  }
  },
  {
   "id": "nieopatrznie",
@@ -6899,7 +7074,14 @@
     "type": "text",
     "text": "Zola zmarł 29 września 1902 roku. Sąd Kasacyjny oczyścił Dreyfusa 12 lipca 1906 roku, cztery lata po jego śmierci, więc zastaw nie przepadł."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 lutego 1898",
+   "place": "Sąd przysięgłych, Pałac Sprawiedliwości, Paryż",
+   "work": "„Oświadczenie dla przysięgłych”",
+   "audience": "Dwunastu przysięgłych",
+   "scene": "Zola, najgłośniejszy pisarz Francji, jest sądzony za artykuł „J'accuse…!”, w którym oskarżył dowództwo armii. Sąd nie pozwala mówić o samej sprawie Dreyfusa, więc pisarz kładzie na szali własne nazwisko."
+  }
  },
  {
   "id": "hołubić",
@@ -7139,7 +7321,14 @@
     "type": "text",
     "text": "Wykład zgubił swój tytuł, a akapit dostał własny. Cytował go Richard Nixon w przemówieniu rezygnacyjnym 8 sierpnia 1974 roku. Kilka dni później, 5 maja, w Christianii, Roosevelt wygłosił jeszcze spóźniony wykład noblowski."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 kwietnia 1910",
+   "place": "Sorbona, Paryż",
+   "work": "„Citizenship in a Republic” (Obywatelstwo w republice)",
+   "audience": "Profesorowie i studenci",
+   "scene": "Roosevelt od roku nie jest prezydentem, wraca z wyprawy do Afryki i objeżdża Europę witany jak głowa państwa. Uczonej publiczności mówi o tym, czego republika wymaga od zwykłego obywatela."
+  }
  },
  {
   "id": "schlebiać",
@@ -7388,7 +7577,14 @@
     "type": "text",
     "text": "W Polsce kobiety otrzymały prawa wyborcze w listopadzie 1918 roku, razem z odrodzonym państwem, czyli o dekadę wcześniej niż Brytyjki z pełną równością."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 listopada 1913",
+   "place": "Hartford, Connecticut",
+   "work": "„Freedom or Death” (Wolność albo śmierć)",
+   "audience": "Amerykańscy słuchacze",
+   "scene": "Emmeline Pankhurst, przywódczyni brytyjskich sufrażystek, jest na wolności tylko warunkowo i w kraju czeka ją więzienie. Tłumaczy Amerykanom, dlaczego kobiety sięgnęły po walkę, i szuka wsparcia dla sprawy."
+  }
  },
  {
   "id": "urągać",
@@ -7647,7 +7843,14 @@
     "quote": "„Vencer no es convencer.”",
     "text": "Z listu z grudnia 1936 roku do rzeźbiarza Quintína de Torre, w którym sam streścił, co powiedział. Zdanie może być rekonstrukcją, ale oba słowa są jego."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 października 1936",
+   "place": "Paraninfo, Uniwersytet w Salamance",
+   "work": "Uroczystość Święta Rasy",
+   "audience": "M.in. gen. Millán-Astray, Carmen Polo i biskup Pla y Deniel",
+   "scene": "Od trzech miesięcy trwa wojna domowa, a rektor Unamuno, który najpierw poparł bunt, widzi aresztowania przyjaciół. Zabiera głos wśród zwolenników Franco; stenogramu nie ma, a słynna wersja jest późniejszą rekonstrukcją."
+  }
  },
  {
   "id": "zgoła",
@@ -7897,7 +8100,14 @@
     "type": "text",
     "text": "Przed świtem 9 sierpnia aresztowano Gandhiego, Nehru i całe kierownictwo Kongresu. Gandhi siedział w pałacu Agi Chana w Pune do 6 maja 1944, gdzie zmarli jego sekretarz Mahadev Desai i żona Kasturba. Ruch trwał bez przywódców, stłumiono go w ciągu miesięcy, a Indie uzyskały niepodległość 15 sierpnia 1947 roku. Plac nazywa się dziś August Kranti Maidan, czyli Plac Sierpniowej Rewolucji."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 sierpnia 1942",
+   "place": "Gowalia Tank Maidan, Bombaj",
+   "work": "Mowa po uchwaleniu rezolucji „Quit India”",
+   "audience": "Komitet Indyjskiego Kongresu Narodowego",
+   "scene": "Trwa wojna, Japończycy stoją u granic Indii, a rozmowy z Londynem zawiodły. Gandhi ma 72 lata i wzywa do masowego oporu bez przemocy, wiedząc, że aresztowania mogą przyjść w każdej chwili."
+  }
  },
  {
   "id": "pl-pilsudski-kadrowa-1914",
@@ -7940,7 +8150,14 @@
     "type": "text",
     "text": "Słowo ==kadra== znaczy tu dokładnie to, co mówi Piłsudski: zalążek, z którego ma się rozwinąć cała armia."
    }
-  ]
+  ],
+  "context": {
+   "date": "3 sierpnia 1914",
+   "place": "Oleandry, Kraków",
+   "work": "Utworzenie Pierwszej Kompanii Kadrowej",
+   "audience": "Strzelcy, w większości studenci i robotnicy",
+   "scene": "Piłsudski dowodzi garstką ochotników bez własnego państwa, w chwili gdy Europa pogrąża się w wojnie. Chce, by Polacy ruszyli do walki jako osobne wojsko, a nie tylko jako poborowi w armiach zaborców."
+  }
  },
  {
   "id": "pl-jan-pawel-ii-warszawa-1979",
@@ -7989,7 +8206,14 @@
     "type": "text",
     "text": "Wielu historyków łączy tamte dni z wielkimi strajkami sierpnia 1980 roku i narodzinami „Solidarności”."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 czerwca 1979",
+   "place": "Plac Zwycięstwa, Warszawa",
+   "work": "Homilia w czasie pierwszej pielgrzymki do Polski",
+   "audience": "Setki tysięcy wiernych",
+   "scene": "Papież od niespełna ośmiu miesięcy, Karol Wojtyła wraca do kraju rządzonego przez komunistów. Władze liczą na spokojną uroczystość religijną, a pytanie brzmi, co wolno mu powiedzieć w samym centrum stolicy."
+  }
  },
  {
   "id": "pl-walesa-kongres-1989",
@@ -8039,7 +8263,14 @@
     "type": "text",
     "text": "To lekcja retoryki: ==zacznij od słów, które słuchacz uważa za swoje==, a od pierwszego zdania będzie po twojej stronie."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 listopada 1989",
+   "place": "Kapitol, Waszyngton",
+   "work": "Przemówienie przed Kongresem USA",
+   "audience": "Obie izby Kongresu Stanów Zjednoczonych",
+   "scene": "Wałęsa nie pełni żadnego urzędu państwowego, przyjeżdża jako przywódca „Solidarności” i laureat Pokojowej Nagrody Nobla. Blok wschodni się rozpada, a Polska potrzebuje pomocy, by zmiany się utrzymały."
+  }
  },
  {
   "id": "pl-kosciuszko-przysiega-1794",
@@ -8082,7 +8313,14 @@
     "type": "text",
     "text": "Powstanie upada jesienią, a w 1795 roku Polska znika z mapy. Miejsce przysięgi do dziś zaznacza na Rynku tablica."
    }
-  ]
+  ],
+  "context": {
+   "date": "24 marca 1794",
+   "place": "Rynek Główny, Kraków",
+   "work": "Przysięga Naczelnika, początek insurekcji",
+   "audience": "Wojsko i mieszkańcy Krakowa",
+   "scene": "Kościuszko, generał doświadczony w wojnie o niepodległość Stanów Zjednoczonych, obejmuje dowództwo powstania przeciw Rosji. Dostaje władzę niemal nieograniczoną, więc najpierw musi publicznie powiedzieć, do czego jej użyje."
+  }
  },
  {
   "id": "pl-beck-honor-1939",
@@ -8125,7 +8363,14 @@
     "type": "text",
     "text": "Spór o politykę Becka trwa do dziś, ale jego słowo ==honor== zostało w polszczyźnie jak przysłowie."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 maja 1939",
+   "place": "Sejm, Warszawa",
+   "work": "Odpowiedź na żądania Hitlera",
+   "audience": "Posłowie na Sejm",
+   "scene": "Beck kieruje polską dyplomacją od 1932 roku i przez lata starał się utrzymać równowagę między Berlinem a Moskwą. Tydzień po wypowiedzeniu przez Hitlera układu o nieagresji musi powiedzieć światu, czy Polska ustąpi."
+  }
  },
  {
   "id": "pl-starzynski-warszawa-1939",
@@ -8168,7 +8413,14 @@
     "type": "text",
     "text": "Jego słowa wracają w każdą rocznicę oblężenia i powstania warszawskiego."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 września 1939",
+   "place": "Polskie Radio, Warszawa",
+   "work": "Przemówienie radiowe z oblężonej stolicy",
+   "audience": "Mieszkańcy Warszawy",
+   "scene": "Starzyński, prezydent miasta i komisarz cywilny przy dowództwie obrony, został w Warszawie, gdy rząd opuścił kraj. Przez radio podtrzymuje ludzi, którym brakuje wody, chleba i nadziei na odsiecz."
+  }
  },
  {
   "id": "pl-mazowiecki-gruba-linia-1989",
@@ -8207,7 +8459,14 @@
     "type": "text",
     "text": "To przykład, jak jedna metafora może żyć własnym życiem, niezależnie od woli mówcy."
    }
-  ]
+  ],
+  "context": {
+   "date": "24 sierpnia 1989",
+   "place": "Sejm, Warszawa",
+   "work": "Przemówienie w dniu wyboru na premiera",
+   "audience": "Posłowie na Sejm",
+   "scene": "Mazowiecki, katolicki publicysta i doradca strajkujących stoczniowców, staje na czele rządu w kraju, który wciąż należy do Układu Warszawskiego. Przejmuje gospodarkę w rozsypce i musi określić, za co odpowiada."
+  }
  },
  {
   "id": "pl-szczepkowska-1989",
@@ -8246,7 +8505,14 @@
     "type": "text",
     "text": "Dziś to zdanie przytacza się zawsze, gdy mowa o końcu PRL."
    }
-  ]
+  ],
+  "context": {
+   "date": "28 października 1989",
+   "place": "Studio Telewizji Polskiej, Warszawa",
+   "work": "Rozmowa w Dzienniku Telewizyjnym",
+   "audience": "Widzowie głównego wydania wiadomości",
+   "scene": "Joanna Szczepkowska, aktorka teatralna i filmowa, przychodzi do studia na zwykłą rozmowę. Rząd Mazowieckiego działa od niedawna, ale nikt jeszcze oficjalnie nie nazwał tego, co się w kraju zmieniło."
+  }
  },
  {
   "id": "błogi",
@@ -11057,7 +11323,13 @@
     "type": "text",
     "text": "Następnym razem, gdy wyjedziesz na długo, przypomnij sobie ten wers."
    }
-  ]
+  ],
+  "context": {
+   "date": "1834",
+   "place": "Paryż",
+   "work": "„Pan Tadeusz”, księga I, inwokacja",
+   "scene": "Mickiewicz żyje na emigracji wśród Polaków skłóconych po przegranym powstaniu listopadowym. Ucieka pamięcią do krainy dzieciństwa i otwiera poemat wezwaniem, jak dawni poeci, tyle że nie zwraca się do muzy."
+  }
  },
  {
   "id": "quote-pl-szymborska-nic-dwa-razy",
@@ -11101,7 +11373,12 @@
     "type": "text",
     "text": "Gdy coś ci nie wyjdzie, przypomnij sobie: urodziliśmy się bez wprawy."
    }
-  ]
+  ],
+  "context": {
+   "date": "1957",
+   "work": "„Nic dwa razy”, tom „Wołanie do Yeti”",
+   "scene": "Po październikowej odwilży Szymborska odchodzi od poezji zaangażowanej i znajduje własny, lekki i przekorny ton. W tym tomie pisze o miłości i przemijaniu tak prosto, że wiersz szybko trafia do piosenki."
+  }
  },
  {
   "id": "quote-pl-szymborska-sprawdzono",
@@ -11145,7 +11422,12 @@
     "type": "text",
     "text": "Zanim ocenisz kogoś, zapytaj, co byś zrobił na jego miejscu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1957",
+   "work": "„Minuta ciszy po Ludwice Wawrzyńskiej”",
+   "scene": "W lutym 1955 roku warszawska nauczycielka Ludwika Wawrzyńska wyniosła z płonącego baraku dzieci i zmarła od oparzeń. Szymborska nie pisze jej pomnika, lecz pyta, co każdy z nas zrobiłby w takiej chwili."
+  }
  },
  {
   "id": "quote-pl-kochanowski-orszulo",
@@ -11195,7 +11477,13 @@
     "type": "text",
     "text": "Przeczytaj cały Tren VIII. Ma tylko kilkanaście wersów."
    }
-  ]
+  ],
+  "context": {
+   "date": "1580",
+   "place": "Kraków",
+   "work": "„Treny”, Tren VIII",
+   "scene": "Kochanowski, uznany poeta i dawny dworzanin, stracił małą córeczkę. Wydaje cykl żałobny poświęcony dziecku, co dziwi współczesnych, i zapisuje w nim, jak zmienia się dom, w którym zabrakło jednego głosu."
+  }
  },
  {
   "id": "quote-pl-mazurek",
@@ -11239,7 +11527,14 @@
     "type": "text",
     "text": "Gdy usłyszysz hymn, pomyśl: napisano go, gdy Polski nie było."
    }
-  ]
+  ],
+  "context": {
+   "date": "lipiec 1797",
+   "place": "Reggio Emilia, Włochy",
+   "work": "„Pieśń Legionów Polskich we Włoszech”",
+   "audience": "Żołnierze Legionów generała Dąbrowskiego",
+   "scene": "Polski nie ma na mapie od dwóch lat, a jej żołnierze służą we Włoszech u boku wojsk Bonapartego. Wybicki, prawnik i poseł na emigracji, pisze dla nich pieśń, która ma podtrzymać nadzieję na powrót."
+  }
  },
  {
   "id": "quote-pl-rej-gesi",
@@ -11289,7 +11584,13 @@
     "type": "text",
     "text": "Gdy ktoś zamiast polskiego słowa używa obcego bez powodu, możesz zacytować Reja."
    }
-  ]
+  ],
+  "context": {
+   "date": "1562",
+   "work": "„Do tego, co czytał”, zbiór „Zwierzyniec”",
+   "audience": "Czytelnik książki",
+   "scene": "Rej, szlachcic samouk, należy do pierwszych pisarzy, którzy tworzą wyłącznie po polsku. W świecie, gdzie uczoność znaczy łacinę, zwraca się wprost do czytelnika i broni swojego wyboru z humorem."
+  }
  },
  {
   "id": "quote-pl-pilsudski-zwyciezony",
@@ -11333,7 +11634,10 @@
     "type": "text",
     "text": "Po porażce przypomnij sobie pierwszą połowę. Po sukcesie drugą."
    }
-  ]
+  ],
+  "context": {
+   "scene": "To zdanie przypisuje się Piłsudskiemu, choć trudno wskazać dzień i miejsce, w którym miałoby paść. Pasuje do życiorysu człowieka, który znał zesłanie, więzienie i klęski, zanim stanął na czele niepodległego państwa."
+  }
  },
  {
   "id": "quote-pl-jp2-oblicze",
@@ -11383,7 +11687,14 @@
     "type": "text",
     "text": "Zauważ, jak dwa słowa mogą przenieść ogólną myśl na konkretne miejsce."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 czerwca 1979",
+   "place": "Plac Zwycięstwa, Warszawa",
+   "work": "Homilia w czasie pierwszej pielgrzymki do Polski",
+   "audience": "Wierni zgromadzeni na mszy",
+   "scene": "Jan Paweł II odprawia mszę w wigilię Zielonych Świątek, przy wielkim krzyżu ustawionym w sercu stolicy PRL. Kończy homilię prośbą do Ducha Świętego, której tłum słucha w pełnym napięcia skupieniu."
+  }
  },
  {
   "id": "quote-pl-walesa-nie-chce",
@@ -11433,7 +11744,12 @@
     "type": "text",
     "text": "Następnym razem, gdy trzeba zmywać, powiedz to jak Wałęsa."
    }
-  ]
+  ],
+  "context": {
+   "date": "1990",
+   "work": "Wypowiedź z kampanii prezydenckiej",
+   "scene": "Obóz „Solidarności” właśnie się dzieli, a Wałęsa rywalizuje o prezydenturę między innymi z premierem Mazowieckim. Pytany o ambicje, mówi krótko i po swojemu, a zdanie od razu wchodzi do codziennej polszczyzny."
+  }
  },
  {
   "id": "quote-pl-herbert-badz-wierny",
@@ -11483,7 +11799,13 @@
     "type": "text",
     "text": "Przeczytaj cały wiersz. Jest krótki, a zostaje na długo."
    }
-  ]
+  ],
+  "context": {
+   "date": "1974",
+   "place": "Warszawa",
+   "work": "„Przesłanie Pana Cogito”, tom „Pan Cogito”",
+   "scene": "Herbert zamyka tom o Panu Cogito wierszem w trybie rozkazującym, jakby zostawiał testament. Kilka lat później, w czasach „Solidarności” i stanu wojennego, wielu ludzi będzie go znało na pamięć."
+  }
  },
  {
   "id": "quote-pl-milosz-poeta-pamieta",
@@ -11533,7 +11855,13 @@
     "type": "text",
     "text": "Gdy zobaczysz pomnik w Gdańsku, poszukaj tych słów."
    }
-  ]
+  ],
+  "context": {
+   "date": "1950",
+   "place": "Waszyngton",
+   "work": "„Który skrzywdziłeś”, tom „Światło dzienne” (1953)",
+   "scene": "Miłosz pracuje jeszcze w dyplomacji Polski Ludowej i widzi z bliska, jak rządzi stalinizm. Pisze do bezimiennego władcy otoczonego pochlebcami, a wkrótce potem zerwie z władzą i zostanie na Zachodzie."
+  }
  },
  {
   "id": "quote-pl-sienkiewicz-pokrzepienie",
@@ -11583,7 +11911,12 @@
     "type": "text",
     "text": "Gdy potrzebujesz otuchy, sięgnij po przygodę. Sienkiewicz by to pochwalił."
    }
-  ]
+  ],
+  "context": {
+   "date": "1888",
+   "work": "„Pan Wołodyjowski”, epilog",
+   "scene": "Sienkiewicz kończy cykl powieści o XVII-wiecznych wojnach, który czytelnicy śledzili w gazetach odcinek po odcinku. Po latach pracy żegna się z nimi i zdradza, po co właściwie pisał."
+  }
  },
  {
   "id": "quote-pl-rejs-piosenki",
@@ -11627,7 +11960,12 @@
     "type": "text",
     "text": "Gdy ktoś odrzuca coś tylko dlatego, że nowe, przypomnij mu inżyniera Mamonia."
    }
-  ]
+  ],
+  "context": {
+   "date": "1970",
+   "work": "„Rejs”, film Marka Piwowskiego",
+   "scene": "Na statku wycieczkowym przypadkowy pasażer na gapę zostaje wzięty za instruktora kulturalno-oświatowego i zaczyna organizować zabawę. Inżynier Mamoń z całą powagą objaśnia swój gust muzyczny."
+  }
  },
  {
   "id": "quote-pl-mis-plaszcz",
@@ -11671,7 +12009,12 @@
     "type": "text",
     "text": "Gdy urząd cię zbywa, pomyśl o Misiu. To pomaga."
    }
-  ]
+  ],
+  "context": {
+   "date": "1981",
+   "work": "„Miś”, film Stanisława Barei",
+   "scene": "Bareja pokazuje kraj, w którym klient zawsze jest petentem, a każdy, kto stoi za ladą, ma nad nim władzę. W szatni ktoś upomina się o swoją własność i trafia na mur obojętności."
+  }
  },
  {
   "id": "quote-pl-fredro-wola-nieba",
@@ -11721,7 +12064,13 @@
     "type": "text",
     "text": "Gdy coś nie wychodzi po twojemu, powiedz to z uśmiechem."
    }
-  ]
+  ],
+  "context": {
+   "date": "1834",
+   "place": "Lwów",
+   "work": "„Zemsta”, akt IV",
+   "scene": "Fredro wystawia komedię o dwóch sąsiadach, którzy dzielą zamek i od lat się nienawidzą. Zdanie to ulubione powiedzenie Rejenta Milczka, człowieka, który pod pobożną miną skrywa zawziętość."
+  }
  },
  {
   "id": "quote-pl-tuwim-lokomotywa",
@@ -11771,7 +12120,13 @@
     "type": "text",
     "text": "Przeczytaj go dziecku na głos i przyspieszaj z nim."
    }
-  ]
+  ],
+  "context": {
+   "date": "1938",
+   "place": "Warszawa",
+   "work": "„Lokomotywa”, wiersz dla dzieci",
+   "scene": "Tuwim, gwiazda poezji i kabaretu międzywojnia, traktuje wiersze dla najmłodszych równie poważnie jak te dla dorosłych. Tutaj sprawdza, czy samym rytmem słów da się wprawić w ruch wielką maszynę."
+  }
  },
  {
   "id": "quote-pl-curie-zrozumiec",
@@ -11821,7 +12176,10 @@
     "type": "text",
     "text": "Gdy coś cię przeraża, spróbuj się o tym dowiedzieć jak najwięcej."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Zdanie przypisuje się Marii Skłodowskiej-Curie, ale jego dokładne pochodzenie pozostaje niepewne. Dobrze pasuje do uczonej, która całe życie badała promieniowanie, zjawisko dla współczesnych tajemnicze."
+  }
  },
  {
   "id": "quote-pl-sokrates",
@@ -11871,7 +12229,14 @@
     "type": "text",
     "text": "Gdy jesteś zupełnie pewny, zadaj jeszcze jedno pytanie."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 p.n.e.",
+   "place": "Sąd ludowy, Ateny",
+   "work": "Platon, „Obrona Sokratesa”, 21d",
+   "audience": "Ateńscy sędziowie",
+   "scene": "Oskarżony Sokrates opowiada sędziom, jak próbował zrozumieć zagadkową odpowiedź wyroczni w Delfach. Krótka formuła, którą dziś powtarzamy, jest późniejszym skrótem: Platon zapisał tę myśl dłużej i ostrożniej."
+  }
  },
  {
   "id": "quote-pl-alea",
@@ -11922,7 +12287,14 @@
     "type": "text",
     "text": "„Przekroczyć Rubikon” mówimy dziś o decyzji, której nie da się odwrócić."
    }
-  ]
+  ],
+  "context": {
+   "date": "styczeń 49 p.n.e.",
+   "place": "Nad Rubikonem, północna Italia",
+   "work": "Swetoniusz, „Boski Juliusz”, 32",
+   "audience": "Żołnierze Cezara",
+   "scene": "Cezar wraca z Galii ze zwycięskim wojskiem, a senat każe mu złożyć dowództwo. Jeśli przejdzie rzekę z bronią, zacznie wojnę domową; scenę opisał Swetoniusz ponad półtora wieku później."
+  }
  },
  {
   "id": "quote-pl-hamlet",
@@ -11973,7 +12345,13 @@
     "type": "text",
     "text": "Gdy się wahasz, pamiętaj: Hamlet też się wahał."
    }
-  ]
+  ],
+  "context": {
+   "date": "ok. 1600",
+   "place": "Londyn",
+   "work": "„Hamlet”, akt III, scena 1",
+   "scene": "Książę Danii udaje obłąkanego, by zyskać czas i zbadać prawdę o śmierci ojca. Król i Poloniusz podsłuchują go z ukrycia, a on, przekonany, że jest sam, zastanawia się, czy warto dalej żyć."
+  }
  },
  {
   "id": "quote-pl-mickiewicz-romantycznosc",
@@ -12015,7 +12393,13 @@
     "type": "text",
     "text": "„Mędrca szkiełko i oko” do dziś znaczy chłodne, naukowe spojrzenie."
    }
-  ]
+  ],
+  "context": {
+   "date": "1822",
+   "place": "Wilno",
+   "work": "„Romantyczność”, tom „Ballady i romanse”",
+   "scene": "Młody Mickiewicz, nauczyciel w Kownie, wydaje pierwszy tom poezji i rzuca wyzwanie uczonym klasykom. W biały dzień na rynku miasteczka dziewczyna rozmawia z kimś, kogo inni nie widzą, i trzeba wybrać, komu wierzyć."
+  }
  },
  {
   "id": "quote-pl-mickiewicz-goryczy",
@@ -12057,7 +12441,13 @@
     "type": "text",
     "text": "Morał jest prosty: pełne życie wymaga także cierpienia."
    }
-  ]
+  ],
+  "context": {
+   "date": "1823",
+   "place": "Wilno",
+   "work": "„Dziady”, część II",
+   "scene": "W noc Zaduszek wieśniacy zbierają się w kaplicy, a Guślarz przywołuje duchy i pyta, czego im potrzeba. Mickiewicz bierze ten obrzęd z ludowej tradycji Litwy i Białorusi i zamienia go w dramat o winie i karze."
+  }
  },
  {
   "id": "quote-pl-mickiewicz-improwizacja",
@@ -12099,7 +12489,13 @@
     "type": "text",
     "text": "W 1968 roku władze zdjęły *Dziady* w reżyserii Kazimierza Dejmka ze sceny Teatru Narodowego. ==Protest studentów rozpoczął wydarzenia marcowe.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1832",
+   "place": "Paryż",
+   "work": "„Dziady”, część III, Wielka Improwizacja",
+   "scene": "Mickiewicz pisze tę część po klęsce powstania listopadowego i wraca w niej do procesu wileńskich studentów, który sam przeżył. Uwięziony poeta Konrad rzuca wyzwanie Bogu w imieniu cierpiących rodaków."
+  }
  },
  {
   "id": "quote-pl-slowacki-testament",
@@ -12131,7 +12527,14 @@
     "type": "text",
     "text": "Z ostatniego wersu Aleksander Kamiński wziął tytuł książki *Kamienie na szaniec* z 1943 roku, o młodych konspiratorach z Szarych Szeregów."
    }
-  ]
+  ],
+  "context": {
+   "date": "1840",
+   "place": "Paryż",
+   "work": "„Testament mój”",
+   "audience": "Przyjaciele poety",
+   "scene": "Słowacki jest chory na płuca, żyje na emigracji i ma poczucie, że rodacy go nie doceniają. Mając około trzydziestu lat, pisze pożegnanie i zastanawia się, co po nim zostanie."
+  }
  },
  {
   "id": "quote-pl-slowacki-winkelried",
@@ -12167,7 +12570,13 @@
     "type": "text",
     "text": "U Słowackiego ==Polska ma nie tyle cierpieć, ile walczyć== i poświęcić się za innych."
    }
-  ]
+  ],
+  "context": {
+   "date": "1834",
+   "place": "Paryż",
+   "work": "„Kordian”, akt II",
+   "scene": "Młody Kordian błąka się po Europie i traci kolejne złudzenia, aż na szczycie Mont Blanc odnajduje cel. Słowacki wydaje dramat bezimiennie i włącza się w spór o sens przegranego powstania."
+  }
  },
  {
   "id": "quote-pl-slowacki-smutno",
@@ -12203,7 +12612,13 @@
     "type": "text",
     "text": "Poeta pisze o bocianach, które wrócą do Polski, choć on sam nie może."
    }
-  ]
+  ],
+  "context": {
+   "date": "1836",
+   "place": "Na morzu, w drodze do Aleksandrii",
+   "work": "„Hymn”",
+   "scene": "Słowacki od lat żyje poza krajem i płynie przez Morze Śródziemne ku Egiptowi. O zachodzie słońca, na pokładzie, pisze modlitwę człowieka bez domu, który nie wie, gdzie znajdzie swój grób."
+  }
  },
  {
   "id": "quote-pl-norwid-slowo",
@@ -12239,7 +12654,11 @@
     "type": "text",
     "text": "To także zasada Bovary: szukać słowa, które pasuje jak ulał."
    }
-  ]
+  ],
+  "context": {
+   "work": "„Ogólniki”, cykl „Vade-mecum”",
+   "scene": "Norwid żyje w Paryżu w biedzie i na próżno szuka wydawcy dla swojego najważniejszego zbioru wierszy. W otwierającym cykl utworze pyta, czego oprócz wielkich uogólnień wymaga się od poety."
+  }
  },
  {
   "id": "quote-pl-norwid-piekno",
@@ -12275,7 +12694,13 @@
     "type": "text",
     "text": "Zachwyt nie jest więc luksusem, tylko początkiem działania."
    }
-  ]
+  ],
+  "context": {
+   "date": "1851",
+   "place": "Paryż",
+   "work": "„Promethidion”",
+   "scene": "Norwid ma trzydzieści lat i wydaje traktat wierszem, ułożony na wzór dialogów Platona. Rozmówcy spierają się o to, do czego potrzebna jest sztuka i co łączy ją z rzemiosłem oraz codziennym trudem."
+  }
  },
  {
   "id": "quote-pl-krasicki-hymn",
@@ -12311,7 +12736,12 @@
     "type": "text",
     "text": "W szkołach tamtych czasów uczniowie uczyli się tego hymnu na pamięć."
    }
-  ]
+  ],
+  "context": {
+   "date": "1774",
+   "work": "„Hymn do miłości ojczyzny”",
+   "scene": "Dwa lata po pierwszym rozbiorze biskup Krasicki, którego Warmia znalazła się pod panowaniem Prus, ogłasza krótki wiersz patriotyczny. Szybko staje się on pieśnią kadetów Szkoły Rycerskiej w Warszawie."
+  }
  },
  {
   "id": "quote-pl-kochanowski-lipa",
@@ -12353,7 +12783,13 @@
     "type": "text",
     "text": "Lipa obiecuje cień, szum liści i pszczoły, które zbierają miód. Cała filozofia spokojnego życia w jednym wierszu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1584",
+   "place": "Kraków",
+   "work": "„Na lipę”, zbiór „Fraszki”",
+   "scene": "Kochanowski porzucił życie dworskie i osiadł w swoim majątku. Rok śmierci poety jest też rokiem wydania „Fraszek”, w których obok żartów znalazło się to łagodne zaproszenie do odpoczynku."
+  }
  },
  {
   "id": "quote-pl-kochanowski-odprawa",
@@ -12395,7 +12831,14 @@
     "type": "text",
     "text": "To pierwsza polska tragedia na wzór grecki."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 stycznia 1578",
+   "place": "Ujazdów (Jazdów) pod Warszawą",
+   "work": "„Odprawa posłów greckich”",
+   "audience": "Goście weselni, wśród nich król Stefan Batory",
+   "scene": "Tragedię wystawiono na weselu podkanclerzego Jana Zamoyskiego, w przededniu wojny z Moskwą. Trojanie mają zdecydować, czy oddać Helenę, a Ulisses, wysłannik Greków, ocenia państwo, które daje się przekupić."
+  }
  },
  {
   "id": "quote-pl-wyspianski-chinczyki",
@@ -12431,7 +12874,14 @@
     "type": "text",
     "text": "Ale Dziennikarz nie chce rozmawiać z chłopem o Polsce. ==Inteligencja i lud się nie rozumieją==: to temat całego dramatu."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 marca 1901",
+   "place": "Teatr Miejski, Kraków",
+   "work": "„Wesele”, akt I, scena 1",
+   "audience": "Krakowska publiczność premiery",
+   "scene": "Wyspiański był na prawdziwym weselu w Bronowicach i kilka miesięcy później pokazuje jego gości na scenie. Dramat zaczyna się od pozornie błahej rozmowy gospodarza ze wsi z dziennikarzem z miasta."
+  }
  },
  {
   "id": "quote-pl-konopnicka-rota",
@@ -12467,7 +12917,12 @@
     "type": "text",
     "text": "W 1910 roku, z muzyką Feliksa Nowowiejskiego, *Rotę* zaśpiewano w Krakowie na 500-lecie bitwy pod Grunwaldem."
    }
-  ]
+  ],
+  "context": {
+   "date": "1908",
+   "work": "„Rota”",
+   "scene": "Konopnicka, poetka znana z obrony słabszych, reaguje na pruską ustawę pozwalającą wywłaszczać polskich właścicieli ziemi. Układa wiersz jak zbiorowe ślubowanie, które można wypowiedzieć razem, na głos."
+  }
  },
  {
   "id": "quote-pl-asnyk-do-mlodych",
@@ -12503,7 +12958,13 @@
     "type": "text",
     "text": "Wiersz kończy się myślą, że każde pokolenie buduje na pracy poprzedniego."
    }
-  ]
+  ],
+  "context": {
+   "date": "1880",
+   "work": "„Do młodych”",
+   "audience": "Młode pokolenie",
+   "scene": "Asnyk, dawny powstaniec i poeta z Krakowa, widzi spór romantyków z pozytywistami z obu stron. Zachęca młodych do odkrywania świata, ale prosi ich też o szacunek dla tego, w co wierzyli starsi."
+  }
  },
  {
   "id": "quote-pl-twardowski-spieszmy",
@@ -12539,7 +13000,13 @@
     "type": "text",
     "text": "Dlatego tak łatwo go zapamiętać i tak trudno o nim zapomnieć."
    }
-  ]
+  ],
+  "context": {
+   "date": "1971",
+   "work": "„Śpieszmy się”",
+   "audience": "Anna Kamieńska, której wiersz jest dedykowany",
+   "scene": "Ksiądz Twardowski pisze o wierze językiem codziennym, bez kazań i wielkich słów. Wiersz dedykuje zaprzyjaźnionej poetce i mówi w nim o tym, jak łatwo spóźnić się z miłością do najbliższych."
+  }
  },
  {
   "id": "quote-pl-gombrowicz-zachwyca",
@@ -12575,7 +13042,13 @@
     "type": "text",
     "text": "Pytanie Gałkiewicza zadaje sobie potem niemal każdy uczeń."
    }
-  ]
+  ],
+  "context": {
+   "date": "1937",
+   "place": "Warszawa",
+   "work": "„Ferdydurke”",
+   "scene": "Gombrowicz ma trzydzieści trzy lata i drugą książką wywołuje burzę wśród krytyków. W szkolnej klasie nauczyciel żąda uwielbienia dla wieszcza, a jeden z uczniów, przyparty do muru, nie potrafi go z siebie wydobyć."
+  }
  },
  {
   "id": "quote-pl-lem-lustra",
@@ -12611,7 +13084,13 @@
     "type": "text",
     "text": "*Solaris* przetłumaczono na kilkadziesiąt języków i dwukrotnie sfilmowano."
    }
-  ]
+  ],
+  "context": {
+   "date": "1961",
+   "place": "Warszawa",
+   "work": "„Solaris”",
+   "scene": "Rok pierwszego lotu człowieka w kosmos przynosi powieść, która studzi zachwyt nad podbojem gwiazd. Na stacji badawczej zmęczony naukowiec tłumaczy nowo przybyłemu, dlaczego kontakt z obcym rozumem się nie udaje."
+  }
  },
  {
   "id": "quote-pl-brzechwa-chrzaszcz",
@@ -12647,7 +13126,11 @@
     "type": "text",
     "text": "W Szczebrzeszynie na Roztoczu stoi dziś rzeźba chrząszcza grającego na skrzypcach."
    }
-  ]
+  ],
+  "context": {
+   "work": "„Chrząszcz”",
+   "scene": "Brzechwa był z zawodu adwokatem i znawcą prawa autorskiego, a sławę dały mu wiersze dla dzieci. Tu bierze znany łamaniec językowy i dopisuje do niego całą historię: wół pyta chrząszcza, po co właściwie tak hałasuje."
+  }
  },
  {
   "id": "quote-pl-szymborska-kot",
@@ -12683,7 +13166,13 @@
     "type": "text",
     "text": "Trzy lata później Szymborska dostaje Nagrodę Nobla."
    }
-  ]
+  ],
+  "context": {
+   "date": "1993",
+   "place": "Poznań",
+   "work": "„Kot w pustym mieszkaniu”, tom „Koniec i początek”",
+   "scene": "Szymborska opłakuje bliskiego człowieka, ale nie mówi o tym wprost ani słowem. Oddaje głos zwierzęciu, które zna rytm domu i nie rozumie, dlaczego nagle nic nie dzieje się tak jak zawsze."
+  }
  },
  {
   "id": "quote-pl-lec-do-ludzi",
@@ -12719,6 +13208,12 @@
     "type": "text",
     "text": "Lec przypomina, że słowa mają trafić do słuchacza, a nie tylko być poprawne."
    }
-  ]
+  ],
+  "context": {
+   "date": "1957",
+   "place": "Kraków",
+   "work": "„Myśli nieuczesane”",
+   "scene": "Lec, poeta i satyryk, przeżył hitlerowski obóz, a po wojnie był dyplomatą i na krótko emigrantem. W czasie odwilży wydaje tom aforyzmów, w których jedno zdanie potrafi ominąć cenzurę i trafić w sedno."
+  }
  }
 ]

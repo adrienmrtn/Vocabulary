@@ -1,8 +1,19 @@
 {
  "expression": "At gå som katten om den varme grød",
- "meaning": "At undgå at sige tingene direkte og tale udenom.",
- "origin": "Billedet er en kat, der gerne vil have grøden, men ikke tør stikke snuden i, fordi den er for varm.",
- "story": "Katten lister rundt om skålen, igen og igen, snuser og trækker sig tilbage. Den vil så gerne, men brænder sig ikke. Sådan går vi også rundt om et emne, vi ikke tør tage op.",
- "example": "Hold op med at gå som katten om den varme grød, og sig hvad du mener.",
- "tip": "Det samme billede findes på svensk og tysk: « som katten kring het gröt », « wie die Katze um den heißen Brei »."
+ "meaning": "At tale udenom: man kredser om et ømt emne, men tør ikke sige, hvad det egentlig handler om.",
+ "parts": [
+  {
+   "word": "Katten om grøden",
+   "note": "Katten lugter maden og vil have den, men den er kogende varm. Den går rundt om skålen uden at sætte snuden i."
+  },
+  {
+   "word": "Vi om sagen",
+   "note": "Vi ved godt, hvad der skal siges, men er bange for at brænde os. Så taler vi om alt det, der ligger udenom."
+  }
+ ],
+ "join": "→",
+ "origin": "Billedet er flere hundrede år gammelt og deles af dansk, norsk, svensk og tysk. Ingen ved, hvem der sagde det først. Det krævede ingen opfinder: enhver, der havde både kat og komfur, kunne se det ske.",
+ "story": "Et bondekøkken en vinteraften. Gryden er løftet af ilden, og grøden damper i fadet midt på bordet. Katten springer op, strækker hals, trækker sig tilbage. En runde til. Og en til.\n\nEnhver kunne genkende sig selv: naboen, der vil bede om at låne penge, men snakker om vejret i en time. I dag er køkkenet skiftet ud med mødelokalet, men katten går der endnu.",
+ "example": "Du har gået som katten om den varme grød hele aftenen. Er det noget med jobbet?",
+ "tip": "Man siger »gå som katten om« eller »gå rundt om den varme grød«. Udtrykket er en mild kritik og bruges tit som opfordring: »Hold op med at gå som katten om den varme grød!«"
 }

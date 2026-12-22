@@ -27,71 +27,196 @@
  {
   "word": "Lakonisk",
   "level": 1,
-  "definition": "Kort och torr, med mycket få ord.",
-  "etymology": "Efter Lakonien, landskapet kring Sparta.",
-  "story": "Filip av Makedonien hotade Sparta: ”Om jag invaderar Lakonien jämnar jag er stad med marken.” Spartanerna svarade med ett enda ord: ”Om.”"
+  "definition": "Som säger mycket med mycket få ord, kort och torrt.",
+  "etymology": "Ordet betyder egentligen ”från Lakonien”, landskapet kring staden Sparta i Grekland. Spartanerna var kända för att hålla sig kort.",
+  "story": "Kung Filip av Makedonien ville skrämma Sparta. Enligt en antik berättelse lät han hälsa: ”Om jag går in i Lakonien jämnar jag er stad med marken.” Spartanerna skickade tillbaka ett enda ord: ”Om.”",
+  "example": "På frågan hur matchen hade gått kom ett lakoniskt svar: ”Vi förlorade.”",
+  "tip": "Lakonisk är inte detsamma som sur eller tystlåten. Ordet beskriver ett sätt att uttrycka sig: ett svar, en kommentar, en stil. Ofta finns det en glimt av humor i det."
  },
  {
   "word": "Sykofant",
   "level": 1,
-  "definition": "Smickrare, angivare.",
-  "etymology": "Av grekiskans sykophántes, ”den som visar fikonet”.",
-  "story": "I Aten var det en yrkesangivare. Varför fikonet? Det grälade redan grekerna själva om."
+  "definition": "En person som smickrar de mäktiga för egen vinning. I antikens Aten: en som anmälde andra för pengar.",
+  "etymology": "Av grekiskans sykophántes, ordagrant ”den som visar fram fikon”. Varför just fikon visste inte ens grekerna säkert.",
+  "story": "I Aten fanns ingen åklagare. Vem som helst kunde dra en annan inför rätta, och i vissa mål fick anmälaren en del av boten. Några gjorde det till ett yrke och hotade rika grannar med process. Dem kallade man sykofanter.",
+  "parts": [
+   {
+    "word": "sykon",
+    "note": "Grekiska för fikon, frukten som odlades överallt kring Aten."
+   },
+   {
+    "word": "phainein",
+    "note": "Grekiska för att visa eller avslöja."
+   }
+  ],
+  "join": "+",
+  "example": "Direktören omgav sig med sykofanter som skrattade åt alla hans skämt.",
+  "tip": "I dagens svenska är betydelsen oftast smickrare. Ordet är nedsättande och ganska lärt. I vardagen säger man hellre inställsam eller rövslickare."
  },
  {
   "word": "Outsäglig",
   "level": 1,
-  "definition": "För stor eller för vacker för att sägas med ord.",
-  "etymology": "Översättning av latinets ineffabilis, ”som inte kan sägas”.",
-  "story": "Ordet användes först om Guds namn, som inte fick uttalas."
+  "definition": "Så stor, vacker eller smärtsam att den inte kan beskrivas med ord.",
+  "etymology": "Ordet är byggt av svenska delar och säger precis vad det betyder: det som inte går att säga ut.",
+  "story": "I Nya testamentet berättar aposteln Paulus om en människa som rycktes upp till paradiset. Där hörde hon, enligt den svenska bibeln från 1917, ”outsägliga ord”, ord som ingen får uttala. Han säger inte mer än så.",
+  "parts": [
+   {
+    "word": "o-",
+    "note": "Gör ordet till sin motsats, som i omöjlig."
+   },
+   {
+    "word": "ut + säga",
+    "note": "Att säga ut något är att få fram det helt och hållet."
+   }
+  ],
+  "join": "+",
+  "example": "Hon kände en outsäglig lättnad när flygplanet äntligen landade.",
+  "tip": "Ordet hör till skriftspråket och passar till starka känslor: outsäglig glädje, outsägligt lidande. Adverbet är vanligt: outsägligt vacker."
  },
  {
   "word": "Svårmodig",
   "level": 1,
-  "definition": "Tungsint och dyster.",
-  "etymology": "Av ”svår” och ”mod”, i betydelsen sinnelag.",
-  "story": "Den gamla läkekonsten trodde att svart galla gjorde människor svårmodiga: melankoli betyder just ”svart galla”."
+  "definition": "Som har lätt för dystra tankar och ser tungt på livet.",
+  "etymology": "Ordet är sammansatt av svår, i den gamla betydelsen tung, och mod, som förr betydde sinne. Den svårmodige har ett tungt sinne.",
+  "story": "Antikens läkare trodde att kroppen styrdes av fyra vätskor. Den som hade för mycket svart galla blev svårmodig. År 1514 ritade konstnären Albrecht Dürer tillståndet: en bevingad kvinna med handen under kinden, overksam bland sina verktyg.",
+  "parts": [
+   {
+    "word": "svår",
+    "note": "Här i den äldre betydelsen tung, som i tyskans schwer."
+   },
+   {
+    "word": "mod",
+    "note": "Här inte tapperhet utan sinnelag, som i högmod och tålamod."
+   }
+  ],
+  "join": "+",
+  "example": "Filmen är svårmodig men aldrig tråkig.",
+  "tip": "Svårmodig beskriver ofta ett sinnelag eller en stämning, inte bara en dålig dag. Man kan säga det om en person, en melodi eller ett landskap."
  },
  {
   "word": "Efemär",
   "level": 1,
-  "definition": "Kortlivad, flyktig.",
-  "etymology": "Av grekiskans ephémeros, ”för en dag”.",
-  "story": "Dagsländan heter Ephemeroptera på latin: som vuxen lever den ibland bara några timmar."
+  "definition": "Som bara varar en mycket kort tid och sedan är borta.",
+  "etymology": "Av grekiskans ephémeros, som betyder ”för en dag”. Ordet användes bland annat om febrar som gick över på ett dygn.",
+  "story": "En varm kväll vid ån stiger tusentals dagsländor ur vattnet. De har levt där som larver, ibland i flera år. Nu har de vingar men kan inte äta. De parar sig, lägger ägg och dör, ofta inom ett dygn. Forskarna döpte dem till Ephemeroptera.",
+  "parts": [
+   {
+    "word": "epi",
+    "note": "Grekiska för på eller under."
+   },
+   {
+    "word": "hemera",
+    "note": "Grekiska för dag."
+   }
+  ],
+  "join": "+",
+  "example": "Berömmelsen på nätet är ofta efemär.",
+  "tip": "Ordet är skriftspråkligt och används gärna om konst, mode och ryktbarhet. I vardagen räcker kortlivad eller flyktig."
  },
  {
   "word": "Mångata",
   "level": 2,
-  "definition": "Månens glittrande, väglika spegling på vattnet.",
-  "etymology": "Av ”måne” och ”gata”: månens gata.",
-  "story": "Ordet brukar nämnas bland världens oöversättliga ord: svenskan har ett eget namn för månljuset på sjön."
+  "definition": "Den glittrande strimma av månljus på vattnet som ser ut som en väg mot månen.",
+  "etymology": "Ett rent svenskt ord, sammansatt av måne och gata. Gata har här kvar sin äldre betydelse av väg eller öppen strimma.",
+  "story": "Du står på bryggan en stilla augustikväll. Månen har just gått upp, och en skimrande väg löper över sjön, rakt mot dina fötter. Går du åt sidan följer den med. Varje liten våg är en spegel som bara når dina ögon i en viss vinkel.",
+  "parts": [
+   {
+    "word": "måne",
+    "note": "Månen, som måste stå lågt för att strimman ska bli lång."
+   },
+   {
+    "word": "gata",
+    "note": "Här en väg av ljus, inte en gata i en stad."
+   }
+  ],
+  "join": "+",
+  "example": "Vi satt på klipporna och såg mångatan bli allt längre.",
+  "tip": "Nästan alltid i bestämd form: mångatan. När solen gör samma sak talar man om en solgata."
  },
  {
   "word": "Petrikor",
   "level": 2,
-  "definition": "Den jordiga doften av regn på torr mark.",
-  "etymology": "Av grekiskans petra, ”sten”, och ichor, gudarnas blod.",
-  "story": "Två australiska kemister myntade ordet 1964, när de upptäckte oljan som torra stenar bär på och som regnet frigör."
+  "definition": "Den friska, jordiga doften som stiger från marken när det regnar efter en torr period.",
+  "etymology": "Ordet skapades av två forskare 1964, av grekiskans petra, sten, och ichor, vätskan som rinner i gudarnas ådror hos Homeros.",
+  "story": "I Australien undrade kemisterna Isabel Bear och Richard Thomas varför regn doftar. De fann att torra stenar och lera suger åt sig oljor från växter. När dropparna slår ned frigörs doften. De beskrev den i tidskriften Nature 1964 och gav den ett namn.",
+  "parts": [
+   {
+    "word": "petra",
+    "note": "Grekiska för sten eller klippa."
+   },
+   {
+    "word": "ichor",
+    "note": "Gudarnas blod i de grekiska myterna."
+   }
+  ],
+  "join": "+",
+  "example": "Efter tre veckors värme kom regnet, och hela gården fylldes av petrikor.",
+  "tip": "Ordet är ovanligt på svenska, och många behöver få det förklarat. Säg ”doften av petrikor” eller helt enkelt regndoft.",
+  "image": "petrichor",
+  "image_caption": "Regn som slår mot marken: det är nu doften stiger · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Ataraxi",
   "level": 2,
-  "definition": "Själslig ro, orubblighet.",
-  "etymology": "Av grekiskans ataraxía, ”oberördhet”.",
-  "story": "Det var epikuréernas och stoikernas ideal: att ingenting utifrån ska kunna rubba en."
+  "definition": "Ett själens lugn som varken oro, begär eller olyckor kan rubba.",
+  "etymology": "Av grekiskans ataraxía, frihet från oro. Filosoferna använde ordet om det lugn man når genom att tänka klart.",
+  "story": "Omkring år 306 f.Kr. köpte Epikuros en trädgård vid Aten. Där levde han med sina vänner på bröd, vatten och samtal. Även kvinnor och slavar var välkomna. Han lärde att den som slutar frukta gudarna och döden kan leva i ataraxi.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Grekisk förstavelse som betyder utan."
+   },
+   {
+    "word": "tarachē",
+    "note": "Grekiska för oro eller förvirring."
+   }
+  ],
+  "join": "+",
+  "example": "Mitt i flyttkaoset satt han och läste med en ataraxi som gjorde oss andra avundsjuka.",
+  "tip": "Ett filosofiskt ord. Blanda inte ihop det med apati: apati är likgiltighet i dag, medan ataraxi är ett lugn som man har arbetat sig fram till.",
+  "image": "epicurus",
+  "image_caption": "Filosofen Epikuros i marmor, med det lugn han lärde ut"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Ett ord som bara förekommer en enda gång i en text eller ett språk.",
-  "etymology": "Av grekiskans hápax legómenon, ”sagt en gång”.",
-  "story": "I Homeros dikter finns hundratals: deras betydelse kan bara gissas ur sammanhanget."
+  "definition": "Ett ord som bara finns belagt en enda gång, i en text, hos en författare eller i ett helt språk.",
+  "etymology": "En förkortning av grekiskans hápax legómenon, ”något som är sagt en enda gång”. Antikens lärda antecknade det i marginalen till gamla texter.",
+  "story": "En översättare sitter med Iliaden och stöter på ett ord som inte finns någon annanstans. Ingen ordbok hjälper. Hon får gissa av sammanhanget, precis som biblioteksmännen i Alexandria för mer än tvåtusen år sedan. Homeros har hundratals sådana ord.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "Grekiska för en enda gång."
+   },
+   {
+    "word": "legómenon",
+    "note": "Grekiska för sagt."
+   }
+  ],
+  "join": "+",
+  "example": "Forskarna är oense om vad ordet betyder, eftersom det är ett hapax.",
+  "tip": "Man säger ett hapax. Fackmän skriver ofta hela uttrycket, hapax legomenon, med flertalet hapax legomena."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "En handskrift vars gamla text skrapats bort och skrivits över.",
-  "etymology": "Av grekiskans palímpsestos, ”skrapad på nytt”.",
-  "story": "Munkar skrapade gammalt pergament för att återanvända det. 1906 dök ett förlorat verk av Arkimedes upp under en bönbok."
+  "definition": "En handskrift där den gamla texten har skrapats bort och en ny skrivits ovanpå. Även om annat med synliga lager av historia.",
+  "etymology": "Av grekiskans palímpsestos, ”skrapad på nytt”. Pergament, beredd djurhud, var så dyrt att man hellre skrapade än kastade.",
+  "story": "År 1906 granskade den danske forskaren Johan Ludvig Heiberg en medeltida bönbok i Konstantinopel. Under bönerna skymtade en blekare skrift på tvären. Det var verk av matematikern Arkimedes, bland dem ett som man trodde var förlorat.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "Grekiska för igen."
+   },
+   {
+    "word": "psen",
+    "note": "Grekiska för att skrapa eller gnida."
+   }
+  ],
+  "join": "+",
+  "example": "Rom är en palimpsest där varje sekel har byggt ovanpå det förra.",
+  "tip": "Ordet används ofta bildligt om städer, minnen och konstverk. Man säger en palimpsest, flera palimpsester.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Arkimedespalimpsesten: böner i svart, och tvärs under dem en äldre text med figurer · Matthew Kon"
  }
 ]

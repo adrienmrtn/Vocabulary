@@ -1,0 +1,1944 @@
+{
+ "speeches": {
+  "lincoln-gettysburg": {
+   "before": "Sisällissota on kestänyt yli kaksi vuotta. Tammikuussa Lincoln on julistanut etelävaltioiden orjat vapaiksi, ja moni pohjoisessa ajattelee, ettei sotaan lähdetty sen takia. Heinäkuussa väkijoukot New Yorkissa nousivat kutsuntoja vastaan. Seuraavana syksynä on presidentinvaalit, eikä jatkokausi ole varma.\n\nHän tulee junalla Washingtonista edellisenä päivänä. Poika on kotona sairaana, ja hän itse on sairastumassa isorokon lievään muotoon.",
+   "devices": [
+    {
+     "name": "Toisto",
+     "line": "emme voi vihkiä – emme voi pyhittää – emme voi tehdä tätä maata pyhäksi",
+     "what": "Sama lauseen alku tulee kolme kertaa peräkkäin.",
+     "effect": "Kaikki ovat tulleet vihkimään hautausmaata, ja puhuja sanoo, ettei se onnistu. Joka kerralla elävät pienenevät ja kuolleet kasvavat."
+    },
+    {
+     "name": "Vastakohta",
+     "line": "Maailma tuskin huomaa tai muistaa pitkään, mitä sanomme täällä, mutta se ei voi koskaan unohtaa, mitä he tekivät täällä",
+     "what": "Kaksi vastakkaista asiaa pannaan rinnakkain, tässä sanat ja teot.",
+     "effect": "Hän tekee omista sanoistaan pieniä, jotta sotilaiden teko näyttäisi suurelta. Kävi päinvastoin: juuri nämä sanat maailma muistaa."
+    },
+    {
+     "name": "Metafora",
+     "line": "vapauden uuden syntymän",
+     "what": "Selityksen tilalla on kuva: kansakunta on lapsi, joka syntyy.",
+     "effect": "Puhe alkoi isistä ja kansakunnan syntymästä. Nyt sen on synnyttävä uudelleen, tällä kertaa ilman orjuutta. Hän sanoo sen mainitsematta orjuutta."
+    },
+    {
+     "name": "Kolmen sarja",
+     "line": "kansan hallitus, kansan kautta ja kansaa varten",
+     "what": "Kolme jäsentä, joissa vain pieni sana tai pääte vaihtuu.",
+     "effect": "Englanniksi vaihtuu pelkkä prepositio: ==*of*, *by*, *for*==. Kolme pikkusanaa kertoo, kenen valta on, kuka sitä käyttää ja ketä se palvelee."
+    }
+   ],
+   "after": "Muistot eroavat: yhdet muistavat aplodit, toiset hiljaisuuden. Eräs chicagolainen lehti piti puhetta latteana. Everett kirjoitti seuraavana päivänä, että olisi ollut iloinen, jos olisi kahdessa tunnissa päässyt yhtä lähelle ydintä kuin Lincoln kahdessa minuutissa. Orjuus kiellettiin koko maassa 1865, samana vuonna kuin Lincoln murhattiin. Käsin kirjoitettuja versioita on viisi, ja ne poikkeavat toisistaan hieman."
+  },
+  "truth-akron": {
+   "before": "Orjuus on yhä laillista puolessa maata, ja edellisestä vuodesta myös vapaiden osavaltioiden on pitänyt luovuttaa karanneet orjat. Naiset eivät saa äänestää, eikä vaimo yleensä omista edes omaa palkkaansa. Naisten oikeuksien liike on kolmen vuoden ikäinen ja koostuu enimmäkseen valkoisista, hyvin toimeentulevista naisista.\n\nTruth kiertää maata ja elättää itsensä myymällä elämäntarinaansa. Hän on sanellut sen, sillä hän ei osaa kirjoittaa. Osa salista ei haluaisi mustaa naista puhujaksi.",
+   "devices": [
+    {
+     "name": "Toisto",
+     "line": "yhtä paljon lihaksia kuin kenellä tahansa miehellä",
+     "what": "Sama vertailu palaa virke virkkeeltä.",
+     "effect": "”Kuin kuka tahansa mies” on mittanauha, jonka hän asettaa omaa ruumistaan vasten. Lopulta miesten on todistettava, että he riittävät."
+    },
+    {
+     "name": "Luettelo ja-sanalla",
+     "line": "Olen kyntänyt ja korjannut satoa ja kuorinut ja hakannut ja niittänyt",
+     "what": "Monta tekemistä sidotaan yhteen ja-sanalla pilkun sijasta.",
+     "effect": "Kuulija kuulee työpäivän kuluvan askare askareelta ilman taukoa. Jokainen **ja** on vastaus sille, joka juuri sanoi naisia heikoiksi."
+    },
+    {
+     "name": "Retorinen kysymys",
+     "line": "voiko kukaan mies tehdä enempää?",
+     "what": "Kysymys, johon ei odoteta vastausta, koska se on selvä.",
+     "effect": "Salissa istuu miespuolisia pastoreita. Jos he vaikenevat, he myöntävät hänen olevan oikeassa, ja kyllä-vastaus kuulostaisi naurettavalta."
+    },
+    {
+     "name": "Huumori",
+     "line": "ja syömään yhtä paljonkin, jos vain saan",
+     "what": "Vitsi keventää tunnelmaa ja sanoo samalla jotain totta.",
+     "effect": "Yleisö saa nauraa. Sitten seuraa ajatus: hän on ollut orja ja tietää, millaista on tehdä miehen työt ja jäädä silti nälkäiseksi."
+    }
+   ],
+   "after": "Varhaisimman laajan version painatti muutamaa viikkoa myöhemmin hänen ystävänsä Marius Robinson. Vuonna 1863 Frances Gage julkaisi toisen, jossa on keksitty etelän murre ja kuuluisa kysymys. ==Juuri Gagen versiosta tuli symboli.== Truth puhui vielä kolmekymmentä vuotta ja kuoli 1883. Naisten äänioikeus kirjattiin Yhdysvaltain perustuslakiin 1920."
+  },
+  "cicero-catiline": {
+   "before": "Samana kesänä Catilina on hävinnyt konsulinvaalit jo toisen kerran. Hänen ympärilleen kerääntyy muita velkaantuneita, ja Etruriassa Rooman pohjoispuolella odottaa tyytymättömien veteraanien joukko. Lokakuussa senaatti antaa konsuleille valtuudet tehdä, mitä valtion pelastaminen vaatii.\n\nCicerolla on silti ongelma: **kirjallisia todisteita ei ole**. Hän on myös sukunsa ensimmäinen konsuli. Jos hän iskee ylimykseen pelkkien huhujen varassa, hän voi menettää kaiken.",
+   "devices": [
+    {
+     "name": "Retorinen kysymys",
+     "line": "Kuinka kauan, Catilina, aiot käyttää kärsivällisyyttämme väärin?",
+     "what": "Kysymys, joka ei hae vastausta vaan syyttää.",
+     "effect": "Hän ei tervehdi eikä selitä. Kysymys olettaa syyllisyyden tunnetuksi, ja Catilina joutuu puolustuskannalle ennen kuin yhtäkään todistetta on esitetty."
+    },
+    {
+     "name": "Anafora",
+     "line": "ei yövartio Palatiumilla, eivät kaupungin vartiot, ei kansan pelko",
+     "what": "Peräkkäiset jäsenet alkavat samalla sanalla.",
+     "effect": "Latinassa sana *nihil*, ei mikään, iskee kuusi kertaa. Joka jäsen lisää yhden vaaran merkin, ja senaattorit näkevät itse, miten tilanne on kiristynyt."
+    },
+    {
+     "name": "Puhuttelu",
+     "line": "Etkö tunne, että suunnitelmasi ovat paljastuneet?",
+     "what": "Puhuja kääntyy yhden ihmisen puoleen kaikkien kuullen.",
+     "effect": "Tapana oli puhua koko senaatille. Nyt yhtä miestä sinutellaan muiden katsellessa. Hänet on jo osoitettu, ja hän on yksin."
+    },
+    {
+     "name": "Huudahdus",
+     "line": "Voi aikoja! Voi tapoja!",
+     "what": "Lyhyt tunteenpurkaus katkaisee pitkät virkkeet.",
+     "effect": "Latinaksi ==*O tempora, o mores!*== Hän valittaa aikaa, jossa kaikki tietävät eikä kukaan tee mitään. Se on moite senaattoreillekin."
+    }
+   ],
+   "after": "Catilina yritti vastata, mutta hänet huudettiin hiljaiseksi, ja samana yönä hän lähti joukkojensa luo. Joulukuussa Cicero teloitutti viisi salaliittolaista ilman oikeudenkäyntiä ja sai isänmaan isän nimen. Viisi vuotta myöhemmin hänet ajettiin siitä maanpakoon. Hän julkaisi puheen kolme vuotta jälkikäteen, luultavasti hiottuna. ==Latinan opiskelijat lukevat sitä yhä.=="
+  },
+  "hugo-misere": {
+   "before": "Vuonna 1848 vallankumous karkotti kuninkaan, ja tasavalta lupasi työtä kaikille. Kesäkuussa Pariisin työläiset nousivat kapinaan, kun valtion työpajat suljettiin, ja armeija surmasi tuhansia. Vuotta myöhemmin kokousta hallitsevat konservatiivit. Heille köyhyys on kohtalo ja siitä puhuva kiihottaja.\n\nHugo on valittu heidän joukostaan. Tänä päivänä hän puhuu siis **omaa leiriään vastaan**.",
+   "devices": [
+    {
+     "name": "Myönnytys",
+     "line": "En ole, hyvät herrat, niitä, jotka uskovat, että kärsimys voidaan poistaa tästä maailmasta",
+     "what": "Puhuja antaa vastustajalle ensin yhdessä asiassa oikeuden.",
+     "effect": "Oikeisto odottaa haaveilijaa. Kun hän myöntää, että kärsimys jää, hän vie heiltä parhaan vastaväitteen ennen kuin he ehtivät käyttää sitä."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "kärsimys on jumalallinen laki. […] kurjuus voidaan hävittää",
+     "what": "Kaksi käsitettä asetetaan toisiaan vastaan.",
+     "effect": "Kärsimys tulee Jumalalta, kurjuus ihmisiltä. Kuulijat olivat sekoittaneet nämä kaksi sanaa, ja koko puhe mahtuu niiden väliin."
+    },
+    {
+     "name": "Kohoava luettelo",
+     "line": "en sano vähentää, lieventää, rajoittaa, hillitä; sanon hävittää",
+     "what": "Sanat järjestetään niin, että vahvin tulee viimeisenä.",
+     "effect": "Hän kokeilee neljää varovaista sanaa, joita poliitikot käyttävät, ja heittää ne pois yksi kerrallaan. Jäljelle jää yksi, josta ei voi tinkiä."
+    },
+    {
+     "name": "Vertaus",
+     "line": "niin kuin spitaali oli ihmisruumiin tauti",
+     "what": "Asia selitetään vertaamalla sitä toiseen.",
+     "effect": "Spitaali, eli lepra, oli keskiajan kauhu ja lähes kadonnut Euroopasta. Jos yksi vitsaus on voitettu, miksei toista?"
+    }
+   ],
+   "after": "Oikeisto raivostui, ja Hugo erkani pian lopullisesti entisistä liittolaisistaan. Kaksi vuotta myöhemmin hän vastusti Louis-Napoléon Bonaparten vallankaappausta ja joutui maanpakoon yhdeksäntoista vuodeksi. Guernseyn saarella Englannin kanaalissa hän sai valmiiksi romaanin, joka jatkaa tätä puhetta: ==*Kurjat*, 1862==."
+  },
+  "danton-audace": {
+   "before": "Elokuun 10. päivänä aseistetut pariisilaiset ovat vallanneet kuninkaan palatsin, ja kuningas istuu perheineen vankina. Kukaan ei tarkkaan tiedä, kuka hallitsee: väistyvä kansalliskokous, kaupungin radikaali neuvosto vai ministerit. Osa ministereistä haluaisi siirtää hallituksen pois Pariisista.\n\nDanton, kovaääninen asianajaja, jonka kasvoissa on rokonarpia, sanoo ei. Hän vaatii kuolemaa jokaiselle, joka kieltäytyy taistelemasta tai luovuttamasta asettaan.",
+   "devices": [
+    {
+     "name": "Kolminkertainen toisto",
+     "line": "rohkeutta, vielä rohkeutta, aina rohkeutta",
+     "what": "Sama sana kolmesti, joka kerta vahvempana.",
+     "effect": "Hän ei anna suunnitelmaa vaan sykkeen. Pelkäävä ei ehdi ajatella preussilaisia, sillä sana palaa ennen kuin pelko ehtii."
+    },
+    {
+     "name": "Uusi tulkinta",
+     "line": "ei ole hätämerkki: se kutsuu hyökkäykseen",
+     "what": "Tuttu merkki saa uuden merkityksen.",
+     "effect": "Hälytyskelloa soitettiin tulipalon ja vaaran aikana, ja se herätti kauhua. Yhdellä lauseella sama ääni muuttuu paosta hyökkäykseksi."
+    },
+    {
+     "name": "Voitto preesensissä",
+     "line": "ja Ranska on pelastettu",
+     "what": "Lopputulos sanotaan kuin se olisi jo totta.",
+     "effect": "Ei ”voidaan pelastaa” vaan **on pelastettu**. Vihollinen marssii vielä, mutta lauseessa voitto on jo tapahtunut, ja rohkeus näyttää maksaneen itsensä."
+    }
+   ],
+   "after": "Kokous hurrasi. Samana iltapäivänä väkijoukot alkoivat surmata vankeja kaupungin vankiloissa, ja muutamassa päivässä kuoli yli tuhat ihmistä. Danton ei estänyt sitä. Preussilaiset pysäytettiin Valmyssä 20. syyskuuta. Huhtikuussa 1794 entiset ystävät lähettivät hänet itsensä giljotiiniin. ==Sanat on hakattu hänen patsaaseensa Pariisissa.=="
+  },
+  "elizabeth-tilbury": {
+   "before": "Kolmekymmentä vuotta Eurooppa on odottanut, että hän menisi naimisiin tai kaatuisi. Paavi on julistanut hänet erotetuksi. Vuotta aiemmin hän on antanut mestata Maria Stuartin, katolisen kruununperijän, ja Espanjan Filip II on vastannut noin 130 laivan laivastolla.\n\nLeirin väki on enimmäkseen kiireesti koottuja talonpoikia ja käsityöläisiä. Neuvonantajat ovat huolissaan: yksi petturin laukaus riittää.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "heikon ja hauraan naisen ruumis; mutta minulla on kuninkaan sydän ja rohkeus",
+     "what": "Kaksi vastakohtaa, joiden välissä on sana mutta.",
+     "effect": "Hän sanoo ääneen sen, mitä sotilaat ajattelevat, ja kääntää sen samalla hengenvedolla. Heikkoudesta tulee ponnahduslauta eikä vastaväite."
+    },
+    {
+     "name": "Kolmen sarja",
+     "line": "Jumalani, valtakuntani ja kansani puolesta",
+     "what": "Kolme samanlaista jäsentä rakentaa lupauksen.",
+     "effect": "Matka kulkee taivaasta maahan ja sieltä miehiin, jotka seisovat hänen edessään. Kuolemaan valmiit sotilaat ovat samassa rivissä kuin Jumala."
+    },
+    {
+     "name": "Puhuttelu",
+     "line": "Rakas kansani",
+     "what": "Puhuja valitsee nimen niille, jotka kuuntelevat.",
+     "effect": "Hän olisi voinut sanoa sotilaat tai alamaiset. Englannin *my loving people* tarkoittaa oikeastaan kansaa, joka rakastaa minua. Sellaista rakkautta on vaikea pettää."
+    },
+    {
+     "name": "Lisäys, joka nostaa",
+     "line": "ja vieläpä Englannin kuninkaan",
+     "what": "Viimeinen lisä vahvistaa sen, mitä juuri sanottiin.",
+     "effect": "Kuninkaan sydän olisi riittänyt. Lisäys tekee siitä englantilaisen, ja uhkaaja on Espanjan kuningas. Koko sota mahtuu viimeisiin sanoihin."
+    }
+   ],
+   "after": "Parman herttua ei koskaan tullut. Armada ajettiin Skotlannin ympäri, ja myrskyt veivät ehkä kolmasosan laivoista. Voitosta tuli taru, mutta englantilaisia merimiehiä kuoli pilkkukuumeeseen, monet ilman palkkaansa. ==Teksti on säilynyt paljon myöhemmin kirjoitetussa kirjeessä, joka painettiin 1654.== Useimmat tutkijat pitävät sitä pääosin aitona. Elisabet hallitsi vuoteen 1603."
+  },
+  "douglass-fourth": {
+   "before": "Douglass on maan tunnetuin musta puhuja ja julkaisee omaa lehteä Rochesterissa. Hänen vapautensa on ostettu: englantilaiset ystävät maksoivat entiselle omistajalle 1846. Mutta vuoden 1850 lain mukaan orjuudesta paenneen saa ottaa kiinni missä tahansa, ja kansalaisten on autettava.\n\nHänen oma talonsa on pysähdyspaikka pakoreitillä Kanadaan. Joinakin öinä hän piilottaa siellä ihmisiä. Ja nyt hänen pitäisi juhlia vapautta.",
+   "devices": [
+    {
+     "name": "Retorinen kysymys",
+     "line": "Mitä teidän heinäkuun neljäs päivänne on amerikkalaiselle orjalle?",
+     "what": "Puhuja kysyy voidakseen itse vastata.",
+     "effect": "Pitkän ja kohteliaan alun jälkeen kaikki pysähtyy. Juhlapukuinen yleisö joutuu katsomaan päiväänsä silmin, joita kukaan ei ollut kutsunut."
+    },
+    {
+     "name": "Toistuva omistusliite",
+     "line": "kerskumanne vapaus epäpyhää mielivaltaa; kansallinen suuruutenne pöyhkeää turhamaisuutta",
+     "what": "Jokaisessa jäsenessä kuuluu pääte -nne, teidän.",
+     "effect": "Joka **-nne** vetää rajan salin halki. Juhla, vapaus ja isät ovat heidän. Hän ei sano mistään niistä ”meidän”."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "huutonne vapaudesta ja tasa-arvosta onttoa pilkkaa",
+     "what": "Kaunis sana saa parikseen vastakohtansa.",
+     "effect": "Hän ottaa juhlapuheiden omat sanat ja näyttää, miltä ne kuulostavat orjan korvissa. Kuulijat eivät voi enää kuulla niitä entiseen tapaan."
+    },
+    {
+     "name": "Luettelo",
+     "line": "pelkkää mahtipontisuutta, petosta, harhautusta, jumalattomuutta ja tekopyhyyttä",
+     "what": "Monta samanlaista sanaa kasataan tiheään.",
+     "effect": "Alussa on tyhjää puhetta ja lopussa synti. Yleisö on kirkkoväkeä ja orjuuden vastustajia, ja heille tekopyhyys on pahimpia sanoja."
+    }
+   ],
+   "after": "Lehtitiedon mukaan puhe sai suuret aplodit, ja se painettiin heti vihkoseksi. Sisällissodassa Douglass värväsi mustia sotilaita, heidän joukossaan kaksi poikaansa, ja tapasi Lincolnin Valkoisessa talossa. Orjuus lakkautettiin 1865. Hän kuoli 1895. ==Puhetta luetaan ääneen heinäkuun neljännen tienoilla eri puolilla Yhdysvaltoja.=="
+  },
+  "jaures-jeunesse": {
+   "before": "Ranska on kahtia Dreyfusin jutun jäljiltä: juutalainen upseeri tuomittiin vakoilusta, jota hän ei ollut tehnyt. Jaurès puolusti häntä, menetti paikkansa parlamentissa 1898 ja palasi 1902. Nyt kiistellään kirkon vallasta, ja hän on hallituksen tukijoiden tärkeimpiä ääniä.\n\nSalissa istuu nuoria miehiä, joita odottaa asepalvelus. Lehdet ylistävät armeijaa ja haaveilevat kostosta Saksalle. **Rohkeus** tarkoittaa useimmille kuolemista isänmaan puolesta.",
+   "devices": [
+    {
+     "name": "Anafora",
+     "line": "Rohkeus on rakastaa […] se on […] Rohkeus on etsiä totuutta ja sanoa se",
+     "what": "Virke toisensa jälkeen alkaa samalla tavalla.",
+     "effect": "Hän kuulostaa opettajalta, joka sanelee määritelmää, ja sellainen hän samassa koulussa olikin. Joka alku vaihtaa palan vanhasta merkityksestä uuteen."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "kulkea kohti ihannetta ja ymmärtää todellisuus",
+     "what": "Kaksi eri suuntiin vetävää asiaa pidetään yhdessä.",
+     "effect": "Nuoret ovat tottuneet valitsemaan: haaveilija vai realisti. Hän pyytää molempia yhtä aikaa. Lause sopii häneen itseensä, sosialistiin, joka neuvottelee."
+    },
+    {
+     "name": "Personifikaatio",
+     "line": "ohi kulkevan voittoisan valheen lakiin",
+     "what": "Käsite käyttäytyy kuin elävä olento.",
+     "effect": "Valhe marssii ohi kuin voittokulkue yleisöineen. Dreyfusin jutun jälkeen kaikki tiesivät, miltä se näyttää. Rohkea on se, joka jää seisomaan kadun reunaan."
+    },
+    {
+     "name": "Kolmen sarja",
+     "line": "sielullamme, suullamme ja käsillämme",
+     "what": "Kolme jäsentä kulkee sisältä ulos.",
+     "effect": "Valehdella voi ajatuksella, äänellä ja aplodeilla. Koulupojat oppivat, että myös pelkkä käsien taputtaja on mukana."
+    }
+   ],
+   "after": "Seuraavana vuonna Jaurès perusti lehden *L'Humanité*, ja 1905 hän sai Ranskan sosialistit samaan puolueeseen. Yksitoista vuotta hän yritti estää sodan Saksaa vastaan. Nuori nationalisti ampui hänet pariisilaisessa kahvilassa 31. heinäkuuta 1914. ==Kolme päivää myöhemmin sota alkoi.== Hänen arkkunsa siirrettiin Panthéoniin 1924, ja puhetta luetaan yhä ranskalaisissa kouluissa."
+  },
+  "joseph-surrender": {
+   "before": "Vuoden 1863 sopimus on antanut Wallowan laakson pois, vaikka Josephin ryhmä ei ole allekirjoittanut sitä. Kulta ja laidunmaa houkuttelevat uudisasukkaita. Joseph haluaa välttää sodan, mutta lähdön aikana muutama nuori mies tappaa valkoisia, ja sitten on liian myöhäistä.\n\nElokuussa armeija hyökkää leiriin Big Holessa aamun sarastaessa. Ainakin kahdeksankymmentä kuolee, monet heistä naisia ja lapsia. Bear Paw'lla heitä piiritetään viisi päivää lumessa. Josephin veli Ollokot kaatuu ensimmäisten joukossa.",
+   "devices": [
+    {
+     "name": "Asyndeton",
+     "line": "Looking Glass on kuollut, Too-hul-hul-sote on kuollut. Vanhat miehet ovat kaikki kuolleet",
+     "what": "Lauseet ovat vierekkäin ilman sidesanoja.",
+     "effect": "Ei sanaa ”siksi”, ei sanaa ”ja”. Jokainen kuolema seisoo yksin kuin hauta rivissä. Kuulija joutuu itse tekemään johtopäätöksen."
+    },
+    {
+     "name": "Epifora",
+     "line": "on kuollut […] on kuollut […] on kuollut",
+     "what": "Peräkkäiset lauseet päättyvät samoihin sanoihin.",
+     "effect": "Sana putoaa kuin isku jokaisen lauseen lopussa. Viimeisestä hän ei sano ”veljeni” vaan vain, että nuorten johtaja on kuollut. Se painaa enemmän."
+    },
+    {
+     "name": "Konkreettiset yksityiskohdat",
+     "line": "eikä meillä ole huopia; pienet lapset paleltuvat kuoliaiksi",
+     "what": "Suurten käsitteiden tilalla on näkyviä asioita.",
+     "effect": "Ei sanaakaan kunniasta tai tappiosta. Puuttuva huopa kertoo enemmän kuin sana antautuminen, eikä yksikään upseeri voi väittää sille vastaan."
+    },
+    {
+     "name": "Metonymia",
+     "line": "Siitä, missä aurinko nyt seisoo, en enää koskaan taistele",
+     "what": "Auringon paikka taivaalla edustaa ajan hetkeä.",
+     "effect": "Hän voisi sanoa ”tästä lähtien”. Kun aurinko on todistajana, lupaus kuulostaa valalta koko taivaan eikä vain kenraalin edessä."
+    }
+   ],
+   "after": "Upseerit olivat luvanneet, että kansa pääsee takaisin luoteeseen. Sen sijaan heidät vietiin Kansasiin ja Intiaaniterritorioon, missä monet kuolivat tauteihin. Pohjoiseen he pääsivät 1885, mutta ==Joseph ei saanut enää asua laaksossaan==. Hän kuoli 1904. Sanat merkitsi muistiin luutnantti Wood tulkin kautta, ja tutkijat kiistelevät siitä, paljonko niistä on Woodin omaa."
+  },
+  "antony-caesar": {
+   "before": "Näytelmässä Caesar on juuri puukotettu kuoliaaksi. Hänen ystävänsä Brutus uskoo, että kansa ymmärtää, kunhan sille selitetään. Cassius varoittaa: älä anna Antoniuksen puhua. Brutus ei kuuntele.\n\nLontoo vuonna 1599 ei ole Rooma, mutta pelko on tuttu. Kuningatar Elisabet on 65-vuotias ja lapseton, eikä kukaan uskalla ääneen kysyä, kuka tulee hänen jälkeensä. Näytelmä hallitsijan murhasta on vaarallinen, joten Shakespeare sijoittaa sen turvallisesti antiikkiin.",
+   "devices": [
+    {
+     "name": "Ironia",
+     "line": "ja Brutus on kunniallinen mies",
+     "what": "Sanat sanovat yhtä, tilanne opettaa kuulemaan päinvastaista.",
+     "effect": "Ensimmäisellä kerralla se on kohteliaisuus. Joka toistolla yleisö on saanut uuden syyn epäillä, ja lopulta ==kunniallinen== on haukkumasana."
+    },
+    {
+     "name": "Kolmen sarja",
+     "line": "Ystävät, roomalaiset, maanmiehet",
+     "what": "Kolme puhuttelua peräkkäin, läheisestä yhteiseen.",
+     "effect": "Brutus aloitti sanasta roomalaiset. Antonius aloittaa ystävistä. Englannissa sanat myös pitenevät: yksi, kaksi, kolme tavua, *Friends, Romans, countrymen*."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "tulen hautaamaan Caesaria, en ylistämään häntä",
+     "what": "Kaksi vastakkaista tekoa asetetaan samaan lauseeseen.",
+     "effect": "Lupaus rauhoittaa kansan, joka juuri hurrasi Brutukselle. Sitten hän ylistää Caesaria yli sadan säkeen verran. Kehumisen kieltänyttä uskotaan, kun hän kehuu."
+    },
+    {
+     "name": "Metafora",
+     "line": "Ihmisten pahat teot elävät heidän jälkeensä; hyvät haudataan usein heidän luidensa kanssa",
+     "what": "Yleinen totuus saa kuvan haudasta ja luista.",
+     "effect": "Hänen takanaan makaa oikea ruumis. Lause kuulostaa viisaudelta, mutta se on kehotus: kaivakaa hyvä esiin ennen kuin on liian myöhäistä."
+    }
+   ],
+   "after": "Näytelmässä kansa ryntää polttamaan murhaajien taloja ja repii kappaleiksi viattoman runoilijan vain siksi, että hänellä on sama nimi kuin yhdellä heistä. Sveitsiläinen matkailija näki Lontoossa syyskuussa 1599 näytelmän Caesarista, luultavasti tämän. ==Oikean Antoniuksen sanoja ei tunneta==, ja antiikin lähteet ovat eri mieltä. Puhetta tutkitaan yhä taitavan manipulaation mallina."
+  },
+  "pericles-funeral": {
+   "before": "Sota Spartaa vastaan on kestänyt keväästä. Perikles, joka on johtanut kaupunkia yli viisitoista vuotta, on valinnut epäsuositun suunnitelman: maaseutu hylätään, pysytään muurien sisällä ja luotetaan laivastoon. Talonpojat ovat nähneet muurilta omien oliivipuidensa palavan.\n\nTuhannet ihmiset asuvat ahtaissa suojissa ja temppeleissä. Sota on hänen ja suunnitelma hänen, ja kuolleet ovat sen tulos. Puhujaksi valitaan mies, joka lähetti heidät matkaan.",
+   "devices": [
+    {
+     "name": "Määritelmä vastakohdalla",
+     "line": "ei harvojen vaan monien hyväksi",
+     "what": "Käsite selitetään sanomalla, mitä se ei ole.",
+     "effect": "**Harvat** oli tuttu iskusana: Spartaa hallitsi pieni joukko. Vihollista mainitsematta hän kertoo sureville, mistä sodassa on kyse."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "olemme pikemminkin esikuva muille kuin heidän jäljittelijöitään",
+     "what": "Kaksi osaa vastakkain: se, joka johtaa, ja se, joka seuraa.",
+     "effect": "Suru vaihtuu ylpeydeksi. Vanhemmat kuulevat, että pojat kuolivat jonkin sellaisen puolesta, jota muu maailma haluaa matkia, eikä vain peltotilkun."
+    },
+    {
+     "name": "Hyperbola",
+     "line": "kuuluisien miesten hautana on koko maa",
+     "what": "Tietoinen liioittelu suurentaa sanottua.",
+     "effect": "Vieressä on sypressipuisia arkkuja, joissa luut lepäävät heimoittain. Hän siirtää katseen niistä koko maailmaan. Arkku voidaan unohtaa, maailma ei."
+    }
+   ],
+   "after": "Muutamaa kuukautta myöhemmin täyteen ahdettuun kaupunkiin tuli rutto. Ehkä joka neljäs kuoli. Kansa erotti Perikleen ja sakotti häntä, valitsi hänet uudelleen, ja 429 eaa. tauti vei hänetkin. Ateena hävisi sodan 404. ==Thukydides sanoo itse, ettei muistanut puheita sanasta sanaan== vaan antoi puhujien sanoa sen, mitä tilanne vaati."
+  },
+  "socrates-apology": {
+   "before": "Viisi vuotta aiemmin Ateena on hävinnyt sodan Spartaa vastaan. Voittajat panivat kolmekymmentä miestä hallitsemaan kaupunkia, ja kahdeksassa kuukaudessa teloitettiin ehkä tuhatviisisataa kansalaista. Johtaja Kritias oli nuorena kulkenut Sokrateen seurassa.\n\nDemokratia on palannut, ja armahdus kieltää vanhojen kaivelun. Siksi syytteessä ei puhuta politiikasta. Siinä sanotaan, ettei hän usko kaupungin jumaliin ja että hän turmelee nuorisoa. Kaikki ymmärtävät silti.",
+   "devices": [
+    {
+     "name": "Paradoksi",
+     "line": "mitä en tiedä, sitä en myöskään luule tietäväni",
+     "what": "Väite kuulostaa ensin mahdottomalta mutta pitää paikkansa.",
+     "effect": "Ylpeydestä syytetty mies sanoo olevansa viisain, koska tietää, ettei tiedä. Omasta asiastaan varmat tuomarit tuntevat piston."
+    },
+    {
+     "name": "Vähättely",
+     "line": "Olen luultavasti hiukan viisaampi kuin tämä mies",
+     "what": "Suuri asia sanotaan pienin sanoin.",
+     "effect": "Sanat ”luultavasti” ja ”hiukan” kuulostavat nöyriltä. Mutta mies, josta hän puhuu, on tunnettu poliitikko. Vaatimattomuus kirvelee enemmän kuin kerskailu."
+    },
+    {
+     "name": "Mietelause",
+     "line": "Tutkimaton elämä ei ole ihmiselle elämisen arvoinen",
+     "what": "Kokonainen elämänkatsomus lyhyessä, muistettavassa lauseessa.",
+     "effect": "Hän sanoo sen syylliseksi julistamisen jälkeen, kun olisi voinut luvata vaieta. Hän selittää, miksei voi, ja että asia koskee kaikkia eikä vain häntä."
+    }
+   ],
+   "after": "Noin 500 tuomarista niukka enemmistö piti häntä syyllisenä. Kun hän sitten ehdotti rangaistukseksi ilmaisia aterioita kaupungin laskuun, vielä useampi äänesti kuoleman puolesta. Kuukautta myöhemmin hän tyhjensi myrkkymaljan. Platon oli oikeudessa paikalla ja kirjoitti puheen muutamaa vuotta myöhemmin. ==Ksenofonin versio on erilainen==, eikä kukaan tiedä tarkkoja sanoja."
+  },
+  "hortensia-forum": {
+   "before": "Edellisenä vuonna triumviirit ovat panneet torille nimilistoja. Listalla olevan sai tappaa kuka tahansa, ja omaisuus meni heille. Satoja senaattoreita murhattiin, heidän joukossaan Cicero, jonka pää ja kädet naulattiin puhujalavalle.\n\nMonia tiloja ei kuitenkaan ostanut kukaan, sillä kukaan ei uskaltanut näyttää olevansa rikas. Rahaa puuttuu yhä. Uuden listan naiset ovat usein murhattujen leskiä ja tyttäriä.",
+   "devices": [
+    {
+     "name": "Dilemma",
+     "line": "Jos olemme tehneet vääryyttä, julistakaa meidät lainsuojattomiksi, kuten miehetkin",
+     "what": "Kaksi tietä, ja kumpikin vie samaan päähän.",
+     "effect": "Triumviirit eivät voi sanoa naisia syyllisiksi, sillä silloin heidät pitäisi tappaa keskellä toria. Eivät he voi sanoa syyttömiksikään. Molemmat ovet ovat kiinni."
+    },
+    {
+     "name": "Retorinen kysymys",
+     "line": "Miksi me maksaisimme veroa",
+     "what": "Kysymys, joka jättää vastaajan sanattomaksi.",
+     "effect": "Pyynnöstä on tullut kuulustelu. Rooman mahtavimmat miehet istuvat lavalla kansan edessä ja joutuvat vastaamaan naiselle."
+    },
+    {
+     "name": "Luettelo",
+     "line": "viroissa, sotapäällikkyydessä eikä valtiotaidossa",
+     "what": "Useita asioita luetellaan, jotta määrä näkyisi.",
+     "effect": "Hän luettelee kaiken, mistä naiset on suljettu pois. Listasta tulee lasku toiseen suuntaan: näyttäkää ensin, mitä saamme, ja pyytäkää maksua sitten."
+    }
+   ],
+   "after": "Samana syksynä Antonius ja Octavianus voittivat Brutuksen ja Cassiuksen Filippoissa. Kymmenen vuotta myöhemmin he sotivat keskenään, ja Octavianuksesta tuli Augustus, ensimmäinen keisari. Hortensian myöhemmistä vaiheista ei tiedetä. Hänen ajatuksensa palasi 1800-luvulla, kun Yhdysvaltain ja Englannin naiset vaativat äänioikeutta sanoin ==ei veroa ilman edustusta==."
+  },
+  "tariq-sea": {
+   "before": "Visigootit, germaaninen kansa, ovat hallinneet Espanjaa yli kaksisataa vuotta. Kruunu ei kuitenkaan periydy itsestään. Kun kuningas Witiza kuolee noin vuonna 710, Roderik ottaa vallan, eivätkä kilpailijat hyväksy häntä.\n\nArabit ovat seitsemässäkymmenessä vuodessa valloittaneet kaiken Persiasta Marokkoon. Pieni joukko on jo ryöstellyt vastarannalla. Nyt Tariq ylittää salmen, joka on kapeimmillaan vajaat viisitoista kilometriä, ja Roderikin sanotaan sotivan kaukana pohjoisessa.",
+   "devices": [
+    {
+     "name": "Retorinen kysymys",
+     "line": "Ihmiset, minne voisitte paeta?",
+     "what": "Kysymys, jonka vastaus on, ettei vastausta ole.",
+     "effect": "Hän ei käske mitään. Sotilaat katsovat ympärilleen ja huomaavat itse, että jäljellä on vain yksi suunta."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "Meri on takananne ja vihollinen edessänne",
+     "what": "Kaksi vastakkaista uhkaa sulkee kuulijan väliinsä.",
+     "effect": "Takana ja edessä: koko kartta yhdellä rivillä. Arabiaksi lauseessa on lisäksi rytmi ja sointu, joten se on helppo huutaa ja muistaa."
+    },
+    {
+     "name": "Vala",
+     "line": "Jumalan nimeen, teille ei jää muuta kuin lujuus ja kestävyys",
+     "what": "Puhuja ottaa Jumalan sanojensa todistajaksi.",
+     "effect": "Tähän asti on puhuttu maastosta. Valan myötä toivottomuudesta tulee velvollisuus, ja kaksi hyvettä seisoo siinä, missä pakotien pitäisi olla."
+    }
+   ],
+   "after": "Roderik hävisi, ja pääkaupunki Toledo kaatui lähes vastarinnatta. Musa tuli perässä suuremman armeijan kanssa ja oli kertomusten mukaan kateellinen. Molemmat kutsuttiin kalifin luo Damaskokseen, ja Tariq katoaa historiasta. Muslimivaltioita oli niemimaalla vuoteen 1492. ==Puhe tunnetaan vasta paljon myöhemmistä teksteistä==, samoin tarina laivojen polttamisesta."
+  },
+  "luther-worms": {
+   "before": "Neljä vuotta aiemmin Luther on hyökännyt aneita vastaan. Ne olivat kirkon myymiä todistuksia, joiden sanottiin lyhentävän kuoleman jälkeistä rangaistusta. Kirjapainot ovat levittäneet hänen tekstejään satojatuhansia kappaleita. Joulukuussa 1520 hän poltti julkisesti paavin uhkauskirjeen.\n\nHänen ruhtinaansa Fredrik Viisas on vaatinut, että häntä kuullaan Saksassa. Kaikki muistavat Jan Husin, jolle luvattiin sata vuotta aiemmin turvallinen matka ja joka silti poltettiin roviolla.",
+   "devices": [
+    {
+     "name": "Metafora",
+     "line": "omatuntoni on Jumalan sanan vanki",
+     "what": "Mielen tilaa kuvataan kuin se olisi oikea vankeus.",
+     "effect": "Häntä uhkaa oikea vankityrmä. Kun hän sanoo olevansa jo vanki, ja vielä korkeamman herran, keisarin uhkaus jää toiseksi."
+    },
+    {
+     "name": "Ehto",
+     "line": "Ellei minua vakuuteta Raamatun todistuksella tai selvin järjen perustein",
+     "what": "Myöntymiselle asetetaan vaatimus, joka on täytettävä ensin.",
+     "effect": "Se kuulostaa sovittelevalta: osoittakaa vain. Mutta hän on juuri päättänyt säännöt, eikä paavi saa olla tuomari. Vanha järjestys kaatuu sanaan **ellei**."
+    },
+    {
+     "name": "Kaksinkertainen kielto",
+     "line": "En voi enkä tahdo peruuttaa mitään",
+     "what": "Kaksi verbiä vahvistaa saman kieltäytymisen.",
+     "effect": "*Voida* kuuluu omalletunnolle, *tahtoa* tahdolle. Pelkkä ”en tahdo” olisi uhmaa ja pelkkä ”en voi” heikkoutta. Yhdessä niitä ei liikuta kukaan."
+    },
+    {
+     "name": "Rukous lopussa",
+     "line": "Jumala minua auttakoon. Aamen",
+     "what": "Puhe muuttuu muutamaksi sanaksi Jumalalle.",
+     "effect": "Pitkät lauseet ovat ohi. Hän kääntyy keisarista toisen tuomarin puoleen, ja yhtäkkiä kuuluu, että hän pelkää."
+    }
+   ],
+   "after": "Keisari julisti hänet lainsuojattomaksi. Kotimatkalla Fredrik Viisas järjesti valesieppauksen ja piilotti hänet Wartburgin linnaan, jossa hän käänsi Uuden testamentin yhdessätoista viikossa. ==Sanat ”tässä seison” lisättiin vasta painettuun tekstiin.== Mikael Agricola opiskeli Lutherin johdolla Wittenbergissä ja julkaisi Uuden testamentin suomeksi 1548."
+  },
+  "vieira-fish": {
+   "before": "Vieira on kuninkaan saarnaaja Lissabonissa ja Euroopan kuuluisimpia puhujia, mutta hän on lähtenyt köyhään siirtokuntaan lähelle Amazonia. Uudisasukkaat elävät siellä sokerilla ja tupakalla. Afrikkalaiset orjat ovat kalliita, joten ihmisiä pyydystetään jokien varsilta.\n\nHän on kirjoittanut siitä kuninkaalle ja tehnyt itsestään vihatun. Muutama päivä saarnan jälkeen hän nousee salaa Portugaliin menevään laivaan hakeakseen uuden lain.",
+   "devices": [
+    {
+     "name": "Allegoria",
+     "line": "Ensimmäinen asia teissä, kalat, joka minua pahentaa, on se, että syötte toisianne",
+     "what": "Kokonainen kertomus, jossa kaikki tarkoittaa jotain muuta.",
+     "effect": "Hän puhuu kaloille, eikä siitä voi kukaan valittaa. Penkeissä istuvat uudisasukkaat tietävät silti tarkkaan, keitä suuret kalat ovat."
+    },
+    {
+     "name": "Paheneva väite",
+     "line": "Ette ainoastaan syö toisianne: suuret syövät pienet",
+     "what": "Väitteen perään tulee heti pahempi.",
+     "effect": "Ensin syy on kaikkien. Sitten hän tarkentaa, kuka syö kenet, ja sillä hetkellä kaikki kirkossa eivät voi enää istua rauhassa."
+    },
+    {
+     "name": "Raamatun lause lähtökohtana",
+     "line": "”Te olette maan suola”, sanoo Kristus, meidän Herramme, saarnaajille",
+     "what": "Saarna alkaa tutusta Raamatun kohdasta.",
+     "effect": "Suola estää lihaa pilaantumasta. Jos maa kuitenkin on mätä, joko suola on huonoa tai maa ei ota sitä vastaan. Juhlapäivästä tulee syytös."
+    }
+   ],
+   "after": "Vieira sai lakinsa: 1655 kuningas asetti kylät jesuiittojen suojelukseen. Uudisasukkaat kostivat 1661 ja karkottivat hänet veljineen. Sen jälkeen inkvisitio, kirkon tuomioistuin, piti häntä vangittuna ennustustensa vuoksi. Hän kuoli Brasiliassa 1697, melkein yhdeksänkymmenen iässä. Runoilija Fernando Pessoa kutsui häntä ==portugalin kielen keisariksi==."
+  },
+  "henry-liberty": {
+   "before": "Kun Bostonin asukkaat ovat heittäneet teelastin mereen, Lontoo on sulkenut kaupungin sataman ja lähettänyt sotilaita. Virginian kuvernööri on hajottanut siirtokunnan edustajakokouksen, ja siksi kokoonnutaan kirkkoon Richmondissa.\n\nUseimmat toivovat vielä, että kuningas antaa periksi. Henry, terävästä kielestään tunnettu asianajaja, ehdottaa, että Virginia aseistaa miliisinsä. Se on lähellä kapinaa, ja siitä seuraa kuolema. Penkeissä istuvat George Washington ja Thomas Jefferson.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "antakaa minulle vapaus tai antakaa minulle kuolema",
+     "what": "Kaksi ääripäätä ilman mitään siltä väliltä.",
+     "effect": "Kokous etsii keskitietä, ja hän ottaa sen pois. Epäröivän on ensin selitettävä, miksi kolmas vaihtoehto olisi olemassa."
+    },
+    {
+     "name": "Viittaus Raamattuun",
+     "line": "Rauha, rauha – mutta rauhaa ei ole",
+     "what": "Lainataan sanoja tekstistä, jonka kaikki tuntevat.",
+     "effect": "Kohta on profeetta Jeremiaalta, joka varoitti vääristä lohduttajista. Kirkossa jokainen ymmärtää: varovaiset ovat vääriä profeettoja."
+    },
+    {
+     "name": "Peräkkäiset kysymykset",
+     "line": "Miksi seisomme täällä toimettomina? Mitä herrat toivovat? Mitä he haluavat?",
+     "what": "Kysymyksiä sataa niin, ettei kukaan ehdi vastata.",
+     "effect": "Tahti kiihtyy ja kohteliaisuus katoaa. Kysymykset osoitetaan yhdelle ryhmälle, ”herroille”, ja varovainen tuntee yhtäkkiä olevansa esillä."
+    },
+    {
+     "name": "Metafora",
+     "line": "ostettava kahleiden ja orjuuden hinnalla",
+     "what": "Poliittista sortoa kuvataan orjuutena.",
+     "effect": "Kuva oli siirtokunnissa tavallinen. Se kuulostaa toiselta, kun tietää, että Henry ja monet kuulijoista omistivat itse orjia."
+    }
+   ],
+   "after": "Ehdotus meni läpi niukasti. Neljä viikkoa myöhemmin ammuttiin ensimmäiset laukaukset Lexingtonissa Massachusettsissa. Henrystä tuli Virginian ensimmäinen kuvernööri 1776. Hän sanoi orjuutta pahaksi mutta ei koskaan vapauttanut omia orjiaan. ==William Wirt kokosi puheen vanhojen miesten muistoista==, ja historioitsijat ovat eri mieltä siitä, paljonko on Henryn omaa."
+  },
+  "mirabeau-bayonets": {
+   "before": "Valtio on vararikossa ja leipä kalliimpaa kuin vuosikymmeniin. Toukokuussa kuningas on kutsunut kolme säätyä koolle ensi kerran sitten vuoden 1614. Ne riitelevät viikkoja äänestystavasta, sillä jos säädyllä on yksi ääni, kansan edustajat häviävät aina.\n\nMirabeau on kreivi, mutta hänet on valinnut kolmas sääty, sillä aateli torjui hänet. Hän on istunut vankilassa velkojen ja rakkausjuttujen takia. Harva luottaa häneen, mutta kaikki kuuntelevat.",
+   "devices": [
+    {
+     "name": "Metonymia",
+     "line": "vain pistinten voimasta",
+     "what": "Esine edustaa jotain itseään suurempaa.",
+     "effect": "Hän ei sano armeija tai väkivalta. Pistin on kiväärin piippuun kiinnitetty teräs, ja jokainen edustaja näkee sen omaa rintaansa vasten."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "kansan tahdosta ja että meidät revitään täältä vain pistinten voimalla",
+     "what": "Kaksi vallan lajia samassa virkkeessä.",
+     "effect": "Tahto väkivaltaa vastaan. Kuningasta ei esitetä oikeuden edustajana, vain sinä, joka voi lähettää sotilaita."
+    },
+    {
+     "name": "Käsky",
+     "line": "Menkää sanomaan niille, jotka lähettivät teidät",
+     "what": "Käskymuoto kääntää osat toisin päin.",
+     "effect": "Dreux-Brézé, kuninkaan seremoniamestari, toi käskyn ja saa sellaisen mukaansa. ”Niille, jotka lähettivät teidät” jättää lisäksi kuninkaan nimettömäksi."
+    }
+   ],
+   "after": "Kuningas antoi periksi, kerrotun mukaan sanoen, että jääkööt sitten. Neljä päivää myöhemmin hän pyysi aatelia ja papistoa liittymään mukaan, ja 14. heinäkuuta vallattiin Bastilji. Mirabeau kuoli 1791 ja haudattiin Panthéoniin. ==Hänet siirrettiin sieltä pois, kun paljastui, että kuningas oli salaa maksanut hänelle.== Kohtaus jäi silti koulukirjoihin."
+  },
+  "robespierre-death-penalty": {
+   "before": "Kuninkaiden aikana kuolemaan saattoi johtaa yli sata rikosta, ja tapa riippui säädystä. Aatelinen mestattiin, köyhä hirtettiin tai murskattiin pyörällä. Vuonna 1757 kuningasta puukolla haavoittanut mies revittiin hevosilla kappaleiksi yleisön edessä.\n\nItalialaisen Beccarian kirjaa kuolemanrangaistusta vastaan lukevat kaikki valistuneet. Robespierre on 33-vuotias asianajaja Arrasista. Kotikaupungissaan hän on kärsinyt, kun on joutunut allekirjoittamaan kuolemantuomion.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "en jumalia, vaan lainsäätäjiä",
+     "what": "Kaksi vastaanottajaa asetetaan vastakkain.",
+     "effect": "Hän muistuttaa kreikkalaisesta tarinasta, jossa kansa pyysi julman teloituksen jälkeen jumalilta sovitusta. Syy ei ole taivaassa vaan tämän salin miehissä."
+    },
+    {
+     "name": "Oksymoron",
+     "line": "jotka määräävät oikeudellisia murhia",
+     "what": "Kaksi yhteensopimatonta sanaa pakotetaan pariksi.",
+     "effect": "Murha on juuri se, minkä laki kieltää. Sana ”oikeudellinen” tekee valtiosta rikollisen, joka on kirjoittanut itselleen luvan."
+    },
+    {
+     "name": "Vertaus",
+     "line": "Aikuinen, joka teurastaa lapsen, jonka hän voisi riisua aseista ja rangaista",
+     "what": "Kuva muuttaa periaatteen kohtaukseksi.",
+     "effect": "Valtio on vahva aikuinen ja vangittu rikollinen lapsi. Tuomio ei kuulosta enää oikeudelta vaan puolustuskyvyttömän teurastukselta."
+    },
+    {
+     "name": "Huudahdus",
+     "line": "kutsutaan barbaariksi!",
+     "what": "Huutomerkki tekee väitteestä tuomion.",
+     "effect": "Sotavankien tappamista oli pitkään pidetty häpeänä. Kuulijat ovat samaa mieltä ja huomaavat vasta sitten, että sama sääntö koskee heidän omaa lakiaan."
+    }
+   ],
+   "after": "Kokous säilytti kuolemanrangaistuksen mutta lopetti kidutuksen ja määräsi kaikille saman kuoleman. Siitä syntyi giljotiini, käytössä vuodesta 1792. Samana vuonna Robespierre vaati kuninkaan kuolemaa ikävänä poikkeuksena. Terrorin aikana teloitettiin tuomion perusteella noin seitsemäntoistatuhatta ihmistä. ==Hän itse mestattiin 28. heinäkuuta 1794.== Ranska luopui kuolemanrangaistuksesta vasta 1981."
+  },
+  "napoleon-fontainebleau": {
+   "before": "Kaksi vuotta sitten hän hallitsi melkein koko Eurooppaa. Sitten tulivat Venäjä, jossa armeija jäätyi ja nääntyi nälkään, ja tappio Leipzigissa. Nyt hänen omat marsalkkansa ovat väsyneitä eivätkä suostu marssimaan Pariisiin.\n\nHänen vaimonsa ja kolmivuotias poikansa ovat matkalla Itävaltaan, eikä hän näe heitä enää koskaan. Viikkoa ennen jäähyväisiä hän yritti surmata itsensä myrkyllä, mutta myrkky oli vanhaa eikä tehonnut.",
+   "devices": [
+    {
+     "name": "Puhuttelu",
+     "line": "Hyvästi, lapseni!",
+     "what": "Puhuja tekee kuulijoista perheensä.",
+     "effect": "He ovat arpisia veteraaneja, osa häntä itseään vanhempia. Hän on juuri menettänyt oman poikansa. Keisari katoaa, ja jäljelle jää isä, joka hyvästelee."
+    },
+    {
+     "name": "Kiertoilmaus",
+     "line": "jos olen suostunut elämään itseni jälkeen",
+     "what": "Kipeä asia sanotaan pehmeämmin tai kiertäen.",
+     "effect": "Harva sotilas tietää itsemurhayrityksestä. Hänelle sanoissa on toinen pohja: se mies, joka hän oli, on jo kuollut, ja eloon jäi todistaja."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "minä lähden; te, ystäväni, jatkakaa Ranskan palvelemista",
+     "what": "Kaksi lyhyttä lausetta erottaa puhujan kuulijoista.",
+     "effect": "Itselleen hän käyttää kaksi sanaa. Koko tulevaisuus jää heille. Hän antaa vielä yhden käskyn, vaikka hänellä ei ole siihen enää oikeutta."
+    },
+    {
+     "name": "Vertauskuvallinen ele",
+     "line": "antakaa minun edes syleillä lippuanne!",
+     "what": "Yhteen esineeseen kohdistuva ele koskee kaikkia.",
+     "effect": "Satoja miehiä ei voi syleillä. Lippu, johon voitot on kirjailtu, ottaa suudelman vastaan, ja jokainen sotilas tuntee saaneensa sen."
+    }
+   ],
+   "after": "Napoleon lähti Elban saarelle, jonka hän oli saanut hallittavakseen. Yhdentoista kuukauden päästä hän oli taas Pariisissa, ja kaarti seurasi häntä Waterloohon, missä se murskattiin. Saint Helenan saarella hän piti lupauksensa ja saneli muistelmansa. Hän kuoli 1821. ==Puheesta on useita versioita, jotka paikalla olleet kirjoittivat muistiin.== Linnan portaita kutsutaan nyt jäähyväisten portaiksi."
+  },
+  "bolivar-angostura": {
+   "before": "Venezuela on julistautunut vapaaksi kahdesti ja hävinnyt molemmat kerrat. Bolívar on paennut Jamaikalle ja Haitiin, jossa presidentti Pétion antoi hänelle aseita, kun hän lupasi vapauttaa orjat. Hän on nähnyt omien kaupunkiensa tuhoutuvan.\n\nNyt hänellä on vain etelän tasangot ja joki. Osa upseereista haluaisi mieluummin sotapäällikön kuin lakikirjan. Silti hän järjestää vaalit kesken sodan ja sanelee puhettaan veneessä Orinocolla.",
+   "devices": [
+    {
+     "name": "Metafora",
+     "line": "Tietämätön kansa on oman tuhonsa sokea väline",
+     "what": "Käsitteestä tehdään kuva, jonka voi nähdä.",
+     "effect": "Väline tekee, mitä käsi tahtoo, eikä sokea näe, kenen käsi se on. Vapauden voi siis menettää kenenkään huomaamatta."
+    },
+    {
+     "name": "Toisto",
+     "line": "Moraali ja valistus ovat tasavallan navat; moraali ja valistus ovat ensimmäiset tarpeemme",
+     "what": "Sama sanapari aloittaa kaksi lausetta.",
+     "effect": "Ensin puhutaan kaikista tasavalloista, sitten **meidän** tarpeistamme. Toisto tuo yleisen totuuden köyhään jokisatamaan, jossa useimmat eivät osaa lukea."
+    },
+    {
+     "name": "Kuva luonnosta",
+     "line": "tasavallan navat",
+     "what": "Politiikkaa verrataan johonkin luonnossa pysyvään.",
+     "effect": "Ilman napoja kompassi ei näytä mihinkään. Hän puhuu maassa, joka rakennetaan alusta, ja sen on ensin tiedettävä, missä on pohjoinen."
+    }
+   ],
+   "after": "Kongressi antoi hänelle vallan heti takaisin. Samana kesänä hän vei armeijan Andien lumien yli ja voitti Boyacássa, ja joulukuussa syntyi Suur-Kolumbia. Ajatus erityisestä moraalin ja koulutuksen vallasta ei toteutunut. Myöhemmin hän hallitsi diktaattorina ja kuoli 1830 pettyneenä matkalla maanpakoon. ==Venezuelassa lause moraalista ja valistuksesta opitaan yhä koulussa.=="
+  },
+  "garibaldi-rome": {
+   "before": "Marraskuussa 1848 paavi on paennut Roomasta tavallisen papin vaatteissa. Helmikuussa perustetaan tasavalta, joka lakkauttaa kuolemanrangaistuksen ja inkvisition. Italia ei ole vielä maa vaan pienten valtioiden tilkkutäkki, ja haave sen yhdistämisestä on nuori.\n\nRanska lähettää armeijan palauttamaan paavin. Kuukauden vapaaehtoiset pitävät puoliaan Janiculumin kukkulalla. Kesäkuun 30. päivänä puolustus murtuu, ja tasavallan kokous antautuu.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "En tarjoa palkkaa, majapaikkaa enkä muonaa; tarjoan nälkää, janoa",
+     "what": "Ensin se, mitä hänellä ei ole, sitten se, mitä on.",
+     "effect": "Värvääjä lupaa rahaa, katon ja ruokaa. Hän pyyhkii kaikki kolme pois ja tarjoaa vastakohdan. Ainoa houkutin on rehellisyys."
+    },
+    {
+     "name": "Luettelo",
+     "line": "nälkää, janoa, pakkomarsseja, taisteluita ja kuolemaa",
+     "what": "Jäsen lisätään jäseneen, kunnes tulee viimeinen.",
+     "effect": "Lista on matkasuunnitelma. Jokainen näkee, miten tie päättyy, ja voi jäädä pois minkä tahansa sanan kohdalla. Joka silti lähtee, on jo valinnut."
+    },
+    {
+     "name": "Kehotus",
+     "line": "Joka rakastaa isänmaata, seuratkoon minua",
+     "what": "Ehtoa seuraa kehotus kolmannessa persoonassa.",
+     "effect": "Hän ei komenna, sillä virallinen sota on ohi. Mutta torille jäävän on vastattava itselleen, mitä hän rakastaa."
+    }
+   ],
+   "after": "Noin neljätuhatta seurasi häntä, ja perässä oli neljä armeijaa. Joukko hupeni päivä päivältä. Hänen raskaana oleva vaimonsa Anita kuoli elokuussa maatalossa Ravennan lähellä, ja hän pakeni Amerikkaan. Vuonna 1860 hän valloitti Etelä-Italian tuhannen miehen kanssa. ==Sanat tunnetaan silminnäkijöiltä, ja versiot eroavat.== Roomasta tuli Italian pääkaupunki 1871."
+  },
+  "seattle-1854": {
+   "before": "Ensimmäiset uudisasukkaat ovat nousseet maihin lahdella vain kolme vuotta aiemmin. Isorokko ja tuhkarokko ovat jo tappaneet suuren osan rannikon kansoista. Päällikkö on valinnut rauhan valkoisten kanssa, ja he ovat antaneet kylälleen hänen nimensä.\n\nNyt saapuu 35-vuotias kuvernööri Isaac Stevens, jonka tehtävä on ostaa mahdollisimman paljon maata nopeasti. Joka ei allekirjoita, voi menettää maansa joka tapauksessa.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "Päivä ja yö eivät voi asua yhdessä",
+     "what": "Kaksi vastakohtaa osoittaa jonkin mahdottomaksi.",
+     "effect": "Kuvassa kukaan ei ole paha, ei päivä eikä yö. Kansojen ero esitetään luonnonlakina, ja se on surullisempaa kuin syytös."
+    },
+    {
+     "name": "Vertaus",
+     "line": "niin kuin aamusumu pakenee aamuauringon edestä",
+     "what": "Asiaa verrataan toiseen sanoilla niin kuin.",
+     "effect": "Sumu ei taistele, se vain haihtuu. Niin hänen kansansa olisi kadonnut, hiljaa. Kuva sopi uudisasukkaille hyvin, ja siksi on syytä kysyä, kuka sen kirjoitti."
+    },
+    {
+     "name": "Itsensä korjaaminen",
+     "line": "Kuolleet, sanoinko? Kuolemaa ei ole, on vain maailmojen vaihtuminen",
+     "what": "Puhuja keskeyttää ja muuttaa omaa sanaansa.",
+     "effect": "Hän on juuri varoittanut kuolleiden voimasta. Sitten hän peruu sanan kuollut, ja varoitus kasvaa: he eivät ole kadonneet, vain muuttaneet."
+    },
+    {
+     "name": "Yllättävä käänne",
+     "line": "nämä rannat kuhisevat heimoni näkymättömiä vainajia",
+     "what": "Tyhjä paikka täytetään sillä, mitä ei näe.",
+     "effect": "Ostajat luulevat saavansa tyhjän maan. Hän antaa heidän pitää maan mutta vie heiltä yksinäisyyden ja samalla täyden omistuksen."
+    }
+   ],
+   "after": "Tammikuussa 1855 hän pani merkkinsä Point Elliottin sopimukseen. Kansa sai pienen reservaatin, ja vuoden sisällä alueella sodittiin. Hän kuoli 1866. ==Puhe painettiin vasta 1887, ja sen julkaisi lääkäri, joka sanoi kirjoittaneensa siitä muistiinpanot 33 vuotta aiemmin.== 1970-luvulla syntyi aivan uusi versio ympäristöelokuvaa varten, ja se on useimmiten julisteissa."
+  },
+  "anthony-vote": {
+   "before": "Sisällissodan jälkeen perustuslakiin on lisätty mustien miesten äänioikeus. Naisliike, joka oli vastustanut orjuutta vuosikymmeniä, sai kuulla, ettei ollut sen vuoro. Lisäyksessä kuitenkin sanotaan, että kaikki maassa syntyneet ovat kansalaisia.\n\nMarraskuussa 1872 Anthony tarttuu tähän ja äänestää Rochesterissa neljäntoista muun naisen kanssa. Kahden viikon päästä poliisi hakee hänet kotoa. Hän vaatii käsirautoja, aivan kuten mies saisi.",
+   "devices": [
+    {
+     "name": "Korjaaminen",
+     "line": "emme me, valkoiset miespuoliset kansalaiset, emmekä me, miespuoliset kansalaiset, vaan me, koko kansa",
+     "what": "Väärät tulkinnat poistetaan yksi kerrallaan.",
+     "effect": "Hän lukee perustuslain alkua kuin juristi ja tarkistaa, mitä siinä ei lue. Joka poisto näyttää, kuinka paljon miehet ovat lisänneet itse."
+    },
+    {
+     "name": "Lainaus vastapuolen lähteestä",
+     "line": "Me, kansa, perustimme unionin",
+     "what": "Tuttu lainaus pannaan puhujan palvelukseen.",
+     "effect": "*We, the people* on perustuslain alku, jonka jokainen koululainen osaa. Joka kiistää Anthonyn sanat, joutuu kiistämään maansa syntytodistuksen."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "Emmekä perustaneet sitä antaaksemme vapauden siunauksia, vaan turvataksemme ne",
+     "what": "Kaksi verbiä erotetaan toisistaan.",
+     "effect": "Lahjan voi jättää antamatta. Sen, mikä on jo sinun, voi vain turvata tai varastaa. Äänioikeutta hän ei siis pyydä."
+    },
+    {
+     "name": "Sananvalinta puolustuksena",
+     "line": "väitetystä rikoksesta, että olen äänestänyt",
+     "what": "Yksi pieni sana vie koko syytteeltä pohjan.",
+     "effect": "Lain kielessä väitetty tarkoittaa, ettei mitään ole todistettu. Hän sanoo sen kuivasti, ja yleisö kuulee, miten outoa on pitää ääntä rikoksena."
+    }
+   ],
+   "after": "Hän puhui niin monella paikkakunnalla, että syyttäjä siirrätti oikeudenkäynnin toiseen piirikuntaan. Kesäkuussa 1873 tuomari määräsi valamiehet toteamaan hänet syylliseksi ilman neuvottelua. Sadan dollarin sakkoa hän ei maksanut koskaan. Hän kuoli 1906. ==Naisten äänioikeus tuli perustuslakiin 1920==, ja lisäystä kutsutaan usein hänen nimellään."
+  },
+  "michel-trial": {
+   "before": "Edellisenä talvena Pariisi on nääntynyt saksalaisten piirittämänä, ja ihmiset ovat syöneet rottia. Kun hallitus yrittää maaliskuussa 1871 hakea kaupungin tykit Montmartrelta, kansa nousee ja valitsee oman hallinnon. Se kestää 72 päivää. Toukokuun viimeisellä viikolla kaduilla ammutaan tuhansia.\n\nMontmartren opettaja Michel on hoitanut haavoittuneita ja taistellut barrikadeilla. Hän antautui vasta, kun sotilaat pidättivät hänen sijastaan hänen äitinsä.",
+   "devices": [
+    {
+     "name": "Nurinkurinen pyyntö",
+     "line": "vaadin osuuteni!",
+     "what": "Puhuja vaatii sitä, mitä muut anovat välttääkseen.",
+     "effect": "Syytetty pyytää yleensä armoa. Hän vaatii luoteja kuin ne olisivat oikeus, ja silloin rangaistus lakkaa toimimasta uhkana."
+    },
+    {
+     "name": "Metonymia",
+     "line": "oikeus vain vähään lyijyyn",
+     "what": "Aine edustaa sitä, mitä siitä tehdään.",
+     "effect": "Lyijy tarkoittaa luoteja. Sävy on melkein välinpitämätön, ja juuri siksi tuhannet teloitetut näkyvät sanan takaa selvemmin."
+    },
+    {
+     "name": "Ehto ja uhkaus",
+     "line": "Jos annatte minun elää, en koskaan lakkaa huutamasta kostoa",
+     "what": "Jos-sanaa seuraa se, mitä vastapuoli ei halua.",
+     "effect": "Tuomareilla on kaksi mahdollisuutta, ja armosta hän tekee vaarallisemman. Heidän on tehtävä hänestä marttyyri tai pidettävä hänet hengissä huutamassa."
+    },
+    {
+     "name": "Toisto",
+     "line": "En halua puolustautua, en halua, että minua puolustetaan",
+     "what": "Sama kieltäytyminen kahdessa muodossa.",
+     "effect": "Ensin hän hylkää oman puolustuksensa, sitten asianajajan. Oikeudelta loppuvat säännöt, ja se jää katsomaan jotain, mitä se ei ohjaa."
+    }
+   ],
+   "after": "Tuomarit eivät ampuneet häntä. Hänet tuomittiin karkotettavaksi ja vietiin 1873 laivalla Uuteen-Kaledoniaan Tyynellemerelle. Siellä hän opetti alkuperäiskansan kanakien lapsia ja asettui heidän puolelleen kapinassa 1878. Armahduksen jälkeen 1880 suuri joukko otti hänet vastaan Pariisissa. Hän kuoli 1905. ==Hänen nimeään kantaa yhä moni ranskalainen koulu.=="
+  },
+  "zola-jury": {
+   "before": "Vuonna 1894 juutalainen kapteeni Alfred Dreyfus on tuomittu vakoilusta Saksan hyväksi ja lähetetty Pirunsaarelle Etelä-Amerikan edustalle. Todisteet ovat vääriä. Kun rehellinen upseeri löytää syyllisen, majuri Esterhazyn, sotaoikeus vapauttaa tämän muutamassa minuutissa.\n\nKaksi päivää myöhemmin Zola syyttää kenraaleja avoimessa kirjeessä pakottaakseen esiin oikeudenkäynnin. Nyt hän istuu itse syytettynä. Ulkona huudetaan ”kuolema Zolalle” ja ”kuolema juutalaisille”.",
+   "devices": [
+    {
+     "name": "Epifora",
+     "line": "vannon, että Dreyfus on syytön",
+     "what": "Useat virkkeet päättyvät samoihin sanoihin.",
+     "effect": "Tuomari on kieltänyt puhumasta Dreyfusin omasta jutusta. Zola ei voi todistaa, joten hän vannoo. Lause putoaa kerta toisensa jälkeen kuin leima."
+    },
+    {
+     "name": "Laajeneva sarja",
+     "line": "koko Ranskan edessä, koko maailman edessä",
+     "what": "Jäsenet kasvavat pienestä suureen.",
+     "effect": "Hän aloittaa oikeussalista, siirtyy valamiehiin ja päättyy koko maailmaan. Valamiehet, tavalliset kauppiaat ja käsityöläiset, saavat tietää, ketkä katsovat."
+    },
+    {
+     "name": "Panos",
+     "line": "tuhoutukoot teokseni, jos Dreyfus ei ole syytön!",
+     "what": "Puhuja panee oman arvonsa vaakakuppiin.",
+     "effect": "Hän on maan luetuimpia kirjailijoita. Hänellä ei ole syytä valehdella ja kaikki menetettävänä, ja muuta todistetta hän ei saa näyttää."
+    },
+    {
+     "name": "Lyhyt loppu",
+     "line": "Hän on syytön",
+     "what": "Pitkien virkkeiden jälkeen tulee melkein paljas lause.",
+     "effect": "Ei enää vannomista, ei minää. Vain kolme sanaa preesensissä. Tämä lause valamiesten on otettava mukaansa."
+    }
+   ],
+   "after": "Hän sai ankarimman tuomion, vuoden vankeutta, ja pakeni Englantiin yöpaita sanomalehteen käärittynä. Asiaa ei silti saatu vaiennettua. Dreyfus armahdettiin 1899 ja vapautettiin syytteestä kokonaan 1906. Zola oli silloin ollut kuolleena neljä vuotta: hän tukehtui, kun savupiippu oli tukossa, ehkä jonkun tahallaan tukkimana. ==1908 hänen arkkunsa siirrettiin Panthéoniin.=="
+  },
+  "roosevelt-arena": {
+   "before": "Theodore Roosevelt on jättänyt Valkoisen talon vuotta aiemmin, vasta viisikymppisenä, ja lähtenyt Afrikkaan metsästämään. Nyt hän kiertää Euroopan pääkaupunkeja ja saa kuninkaallisen vastaanoton. Kotona hänen seuraajansa Taft on perääntymässä yhteisistä uudistuksista.\n\nSorbonnessa odottavat professorit, ministerit ja opiskelijat maassa, joka on väsynyt poliitikkoihin ja ylpeä arvostelijoistaan. Hän päättää sanoa, mitä ajattelee juuri arvostelijoista.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "ei se mies, joka osoittaa, miten vahva kompastuu",
+     "what": "Yksi hahmo piirretään, jotta toinen näkyisi paremmin.",
+     "effect": "Katsojalla on puhdas sormi, taistelijalla likaiset kasvot. Salissa on oppineita, jotka elävät muiden arvostelusta, joten terveiset ovat aika suorat."
+    },
+    {
+     "name": "Metafora",
+     "line": "joka on todella areenalla",
+     "what": "Koko elämä kuvataan paikkana, jossa taistellaan.",
+     "effect": "Roomalaisella areenalla on hiekkaa, verta ja katsomo. Kuva kysyy jokaiselta, missä hän itse istuu, eikä kovin moni vastaa mielellään: katsomossa."
+    },
+    {
+     "name": "Toisto",
+     "line": "joka ponnistelee urheasti; joka erehtyy, joka jää vajaaksi",
+     "what": "Samalla sanalla alkavia sivulauseita kasataan peräkkäin.",
+     "effect": "Yksi virke jatkuu yli sata sanaa. Se on yhtä sitkeä kuin mies, jota se kuvaa: se kaatuu, nousee ja jatkaa taas uudella *joka*-sanalla."
+    },
+    {
+     "name": "Kolmen sarja",
+     "line": "pöly, hiki ja veri",
+     "what": "Kolme lyhyttä sanaa vahvistuu loppua kohti.",
+     "effect": "Pöly tulee ulkoa, hiki työstä ja veri vammasta. Kasvot nähdään läheltä, eivätkä ne muistuta enää presidentin virallista muotokuvaa."
+    }
+   ],
+   "after": "Lehti *Le Temps* painoi puheen ja lähetti sen ranskalaisille opettajille. Kahden vuoden päästä Roosevelt astui itse takaisin areenalle: hän haastoi Taftin, häntä ammuttiin rintaan ennen kokousta, ja hän puhui silti yli tunnin. Vaalit hän hävisi. Kohta tunnetaan nyt paremmin kuin muu puhe, joka käsittelee ==kansalaisen velvollisuuksia tasavallassa==."
+  },
+  "pankhurst-freedom": {
+   "before": "Englannin naiset ovat pyytäneet äänioikeutta lähes viisikymmentä vuotta. 1903 Pankhurst perustaa liikkeen, jonka tunnus on ”tekoja, ei sanoja”. Jäsenet rikkovat ikkunoita, polttavat tyhjiä taloja ja lakkoilevat syömättä vankilassa, jossa heitä pakkosyötetään letkulla.\n\nKeväällä 1913 hän on saanut kolmen vuoden tuomion. Uusi laki päästää nälkälakkolaiset kotiin toipumaan ja pidättää heidät sitten uudelleen, ja sitä sanotaan kissa ja hiiri -laiksi. Oikeastaan hänen pitäisi siis olla sellissä.",
+   "devices": [
+    {
+     "name": "Metafora",
+     "line": "sotilaana, joka on tilapäisesti jättänyt taistelukentän",
+     "what": "Puhuja antaa itselleen odottamattoman osan.",
+     "effect": "Lavalla seisoo pienikokoinen, hyvin pukeutunut 55-vuotias leski. Sana sotilas törmää siihen, mitä yleisö näkee, ja pakottaa ajattelemaan uudelleen."
+    },
+    {
+     "name": "Välihuomautus",
+     "line": "tuntuu oudolta, että sitä täytyy selittää",
+     "what": "Kommentti katkaisee virkkeen keskeltä.",
+     "effect": "Hän on ihmettelevinään kulma koholla. Amerikkalaiset ovat itse tehneet vallankumouksen Englantia vastaan, joten miksi asia pitää selittää juuri heille?"
+    },
+    {
+     "name": "Dilemma",
+     "line": "sen on valittava, antaako se meille vapauden vai kuoleman",
+     "what": "Vastapuolelle jää kaksi vaihtoehtoa, ja molemmat maksavat.",
+     "effect": "Hän lainaa Patrick Henryn kuuluisia sanoja mutta kääntää ne: ==valita joutuu hallitus==, ja nälkälakko tekee uhasta todellisen."
+    }
+   ],
+   "after": "Hän palasi kotiin kerättyjen rahojen kanssa, ja hänet pidätettiin ennen maihinnousua. Maailmansodan alettua 1914 hän keskeytti taistelun ja kehotti naisia työhön maan hyväksi. 1918 äänioikeuden saivat yli 30-vuotiaat naiset, 1928 naiset samoin ehdoin kuin miehet. ==Hän kuoli muutama viikko ennen kuin viimeinen laki tuli voimaan.== Yhä kiistellään, ratkaisiko väkivalta vai sotatyö."
+  },
+  "unamuno-salamanca": {
+   "before": "Heinäkuussa 1936 kenraalit ovat nousseet Espanjan tasavaltaa vastaan, ja maa sotii itseään vastaan. Yliopiston rehtori Unamuno, 72-vuotias, maan tunnetuin ajattelija, on aluksi tukenut heitä. Hän uskoi heidän tuovan järjestyksen.\n\nSitten hänen ystäviään alkaa kadota. Yksi kollega on ammuttu, eräs pappi vangittu. Taskussa hänellä on vangin vaimon kirje, jossa pyydetään apua, ja sen kääntöpuolelle hän raapustaa tukisanoja juhlan aikana.",
+   "devices": [
+    {
+     "name": "Antiteesi ja sanaleikki",
+     "line": "Te voitatte […] Mutta te ette vakuuta",
+     "what": "Kaksi samankaltaista sanaa asetetaan vastakkain.",
+     "effect": "Espanjaksi ==*Venceréis, pero no convenceréis*==. Jälkimmäinen verbi sisältää edellisen, joten vakuuttaminen on todellista voittamista. Suomeksi leikki säilyy vain osin."
+    },
+    {
+     "name": "Myönnytys",
+     "line": "koska teillä on raakaa voimaa yllin kyllin",
+     "what": "Vastustajalle annetaan oikeus tavalla, joka satuttaa.",
+     "effect": "Hän ei kiellä, etteivätkö he voita. Hän antaa vain yhden syyn, eikä se ole sellainen, josta voi yliopistossa ylpeillä."
+    },
+    {
+     "name": "Puhuttelu",
+     "line": "Te voitatte, koska teillä on",
+     "what": "Sana te vetää rajan puhujan ja salin väliin.",
+     "effect": "Kolme kuukautta aiemmin hän olisi sanonut **me**. Upseerit istuvat eturivissä, ja vanha mies siirtyy kaikkien nähden toiselle puolelle."
+    }
+   ],
+   "after": "Kenraali Millán-Astray huusi, ja Francon vaimo saattoi Unamunon ulos käsikynkkää. Hänet erotettiin rehtorin virasta, ja hän eli kotonaan vartioituna kuolemaansa asti, 31. joulukuuta samana vuonna. Lehdet vaikenivat hänen sanoistaan. ==Tunnetun tekstin kirjoitti Lontoossa 1941 Luis Portillo, joka ei ollut paikalla.== Sanamuotoa epäillään, yhteenottoa ei."
+  },
+  "gandhi-quit-india": {
+   "before": "Britannia on vienyt Intian maailmansotaan kysymättä siltä mitään. Helmikuussa 1942 Singapore on kaatunut, ja japanilaiset ovat Burman rajalla. Maaliskuussa Lontoo tarjoaa itsehallintoa sodan jälkeen, ja Gandhin kerrotaan verranneen lupausta tulevaisuuteen päivättyyn šekkiin.\n\nHän on 72-vuotias ja on johtanut väkivallatonta vastarintaa yli kaksikymmentä vuotta. Monet ystävät sanovat hänen auttavan vihollista. Hänen mielestään vain vapaalla Intialla on jotain puolustettavaa.",
+   "devices": [
+    {
+     "name": "Mantra",
+     "line": "Mantra on: ”Tee tai kuole”",
+     "what": "Lyhyt lause, joka on tehty toistettavaksi.",
+     "effect": "Mantra kuuluu rukoukseen, ja sen osaa myös lukutaidoton. Kamppailu siirtyy politiikasta hengitykseen, eikä poliisi voi takavarikoida sitä."
+    },
+    {
+     "name": "Antiteesi",
+     "line": "Joko vapautamme Intian tai kuolemme yrittäessämme",
+     "what": "Kaksi mahdollisuutta ilman keskitietä.",
+     "effect": "Englannissa ”tee tai kuole” on sotilaiden kieltä. Hänellä se kääntyy: on oltava valmis kuolemaan mutta ==ei koskaan tappamaan==."
+    },
+    {
+     "name": "Metafora",
+     "line": "antaa jokaisen hengenvetonne ilmaista sitä",
+     "what": "Ruumiin jokahetkinen tapa edustaa vakaumusta.",
+     "effect": "Ihminen hengittää nukkuessaankin ja vankilassakin. Hän tietää, että hänet voidaan pian pidättää, ja antaa jotain, mikä toimii ilman johtajaa."
+    }
+   ],
+   "after": "Hänet pidätettiin ennen aamunkoittoa ja samoin melkein koko kongressipuolueen johto. Maa puhkesi lakkoihin, ja rautateitä ja lennätinlinjoja rikottiin. Yli kuusikymmentätuhatta vangittiin ja ainakin tuhat kuoli. Hänen vaimonsa Kasturba kuoli vankeudessa 1944. Intia vapautui 15. elokuuta 1947 kahtia jaettuna. ==Viisi kuukautta myöhemmin hindunationalisti ampui Gandhin.=="
+  },
+  "fi-kielimanifesti-1863": {
+   "before": "Suomi on ollut osa Venäjää vuodesta 1809, mutta oikeudet, virastot ja oppikoulut toimivat yhä ruotsiksi. Talonpoika voi saada tuomion kielellä, jota ei ymmärrä. Vuonna 1850 sensuuri on jopa kieltänyt julkaisemasta suomeksi muuta kuin uskonnollisia ja taloudellisia kirjoja.\n\nKrimin sodan hävinnyt keisari tarvitsee rauhalliset rajamaat ja tyytyväisiä alamaisia. Snellman on juuri päässyt senaattiin. Useimmat hänen virkatovereistaan ovat ruotsinkielisiä ja pitävät hanketta mahdottomana.",
+   "devices": [
+    {
+     "name": "Määräaika",
+     "line": "kahdenkymmenen vuoden kuluessa",
+     "what": "Toive muuttuu tehtäväksi, kun sille annetaan päivä.",
+     "effect": "Ilman vuosilukua virkamiehet olisivat voineet nyökätä ja unohtaa. Kaksikymmentä vuotta on toisaalta niin pitkä aika, ettei kukaan menetä virkaansa heti."
+    },
+    {
+     "name": "Rinnastus",
+     "line": "ruotsin rinnalle virkakieleksi",
+     "what": "Kaksi asiaa asetetaan vierekkäin saman arvoisina.",
+     "effect": "Sana ”rinnalle” rauhoittaa: ruotsia ei syrjäytetä. Samalla se on rohkea, sillä palvelijoiden ja talonpoikien kieli nostetaan herrojen kielen tasolle."
+    },
+    {
+     "name": "Velvoittava muoto",
+     "line": "on […] saatettava",
+     "what": "Lause ei kuvaa asiaa vaan määrää tekemään sen.",
+     "effect": "Tässä ei kysytä, haluaako joku. ”On saatettava” panee velvollisuuden virkamiehelle, jonka on nyt opittava kansan kieli eikä päinvastoin."
+    }
+   ],
+   "after": "Virkamiehet jarruttivat, ja vuoden 1883 määräaika täyttyi vain osin. Suomen kieli sai täyden aseman virastoissa vasta 1900-luvun alussa. Suomenkielisiä kouluja syntyi silti nopeasti, ja 1880-luvun lopulla niistä tuli jo ylioppilaita joukoittain. ==Nykyinen perustuslaki tuntee kaksi kansalliskieltä, suomen ja ruotsin.== Tässä lainattu lause on tiivistelmä, ei asetuksen sanamuoto."
+  },
+  "fi-eduskuntauudistus-1906": {
+   "before": "Vanhassa järjestelmässä aateli, papisto, porvarit ja talonpojat kokoontuvat erikseen. Tehtaan työläinen, torppari ja piika eivät kuulu mihinkään, ja vain pieni osa kansasta saa äänestää. Naisasialiikkeet ja työväenyhdistykset ovat vaatineet äänioikeutta kokouksissa ja kulkueissa jo vuosia.\n\nMarraskuussa 1905 keisari Nikolai II joutuu lupaamaan uudistuksen. Komitea kirjoittaa ehdotuksen puolessa vuodessa. Kiire on suuri, sillä kukaan ei tiedä, kuinka kauan keisarin heikkous kestää.",
+   "devices": [
+    {
+     "name": "Yleistävä sana",
+     "line": "kaikille",
+     "what": "Yksi sana korvaa pitkän luettelon.",
+     "effect": "Ennen laissa lueteltiin, ketkä saavat äänestää: maa, vero ja sääty ratkaisivat. **Kaikille** pyyhkii listan pois ja kääntää kysymyksen: kuka enää jää ulkopuolelle ja miksi?"
+    },
+    {
+     "name": "Tarkennus",
+     "line": "miehille ja naisille",
+     "what": "Yleinen sana selitetään heti perään.",
+     "effect": "Muualla ”kaikki” oli tarkoittanut miehiä. Siksi lakiin tarvitaan nämä kolme sanaa, ettei kukaan voi myöhemmin lukea sitä vanhaan tapaan."
+    },
+    {
+     "name": "Sanapari",
+     "line": "Äänioikeus ja vaalikelpoisuus",
+     "what": "Kaksi oikeutta sidotaan yhteen ja-sanalla.",
+     "effect": "Äänestää voi toisen puolesta, mutta vaalikelpoinen voi itse tulla valituksi. Tämä pari teki Suomesta poikkeuksen: Uudessa-Seelannissa naiset saivat vielä vain äänestää."
+    }
+   ],
+   "after": "Äänioikeutettujen määrä kymmenkertaistui. Ensimmäisten naisedustajien joukossa oli entinen piika Miina Sillanpää, josta tuli 1926 Suomen ensimmäinen naisministeri. Keisari hajotti eduskunnan kerta toisensa jälkeen, joten monet sen laeista jäivät odottamaan. ==Köyhimmät jäivät yhä ulkopuolelle==: esimerkiksi köyhäinavun varassa elävä ei saanut äänestää. Lause tiivistää lain, se ei ole sanatarkka."
+  },
+  "fi-itsenaisyysjulistus-1917": {
+   "before": "Maaliskuussa 1917 keisari on luopunut kruunusta, ja samalla on katkennut side, joka on yhdistänyt Suomen Venäjään sata vuotta. Kukaan ei ole varma, kenelle ylin valta kuuluu. Kesällä eduskunta ottaa sen itselleen, ja Venäjän hallitus hajottaa eduskunnan.\n\nMarraskuussa yleislakko vaatii kuolonuhreja, ja maassa on kaksi vastakkaista kaartia. Venäläisiä sotilaita on yhä kymmeniätuhansia. Svinhufvud on palannut keväällä Siperiasta, jonne keisari oli hänet karkottanut.",
+   "devices": [
+    {
+     "name": "Metafora",
+     "line": "ottaa kohtalonsa omiin käsiinsä",
+     "what": "Poliittinen päätös kuvataan käsillä tehtävänä.",
+     "effect": "Kohtalo on yleensä jotain, mille ei voi mitään. Kun siihen tarttuu käsin, siitä tulee työkalu. Sata vuotta muut olivat pitäneet siitä kiinni."
+    },
+    {
+     "name": "Personifikaatio",
+     "line": "Suomen kansa",
+     "what": "Miljoonat ihmiset puhuvat yhtenä henkilönä.",
+     "effect": "Kansa on juuri tuolloin syvästi jakautunut. Lause esittää sen yhtenä tekijänä ja kertoo toiveesta enemmän kuin tilanteesta."
+    },
+    {
+     "name": "Preesens",
+     "line": "ottaa kohtalonsa",
+     "what": "Tapahtuma sanotaan nykyhetkessä, ei toiveena.",
+     "effect": "Ei ”haluaa ottaa” eikä ”pyytää saada”. Lupaa ei kysytä keneltäkään, ja ulkomaille asia ilmoitetaan tosiasiana."
+    }
+   ],
+   "after": "Eduskunta hyväksyi itsenäisyyden äänin 100–88. Vähemmistökin kannatti sitä mutta olisi halunnut sopia ensin Venäjän kanssa. Ruotsi ja Ranska tunnustivat Suomen 4. tammikuuta 1918, heti Leninin jälkeen. Kolmen viikon päästä alkoi sisällissota. ==Lause tiivistää julistuksen ajatuksen==, ja varsinainen teksti on pidempi ja virallisempi. Kirjoittajina toimivat senaatin jäsenet."
+  },
+  "fi-mannerheim-miekantuppi-1918": {
+   "before": "Tammikuun lopussa punaiset ottavat vallan Helsingissä, ja senaatti siirtyy Vaasaan. Samoina öinä Mannerheimin joukot riisuvat aseista venäläisiä varuskuntia Pohjanmaalla. Hän on palvellut kolmekymmentä vuotta Venäjän armeijassa, ja osa omista epäilee häntä siksi.\n\nHelmikuussa senaatti pyytää häneltä kysymättä apua Saksasta. Hän on vähällä erota. Hän pelkää, että voiton kunnia ja päätösvalta menevät vieraalle suurvallalle.",
+   "devices": [
+    {
+     "name": "Vertauskuva",
+     "line": "En pane miekkaani tuppeen",
+     "what": "Näkyvä esine edustaa kokonaista tekoa.",
+     "effect": "Tuppi on miekan kotelo, ja miekka tupessa tarkoittaa rauhaa. Vuonna 1918 taistellaan konekivääreillä, mutta miekka tekee sodasta ritarillisen ja kenraalista vartijan."
+    },
+    {
+     "name": "Kieltolause lupauksena",
+     "line": "En pane",
+     "what": "Se, mitä puhuja ei tee, sitoo häntä.",
+     "effect": "”Taistelen” olisi tavallinen käsky. Kielto on vala, jonka rikkominen näkyisi heti. Sotilaat kuulevat, ettei johtaja lähde kotiin ennen heitä."
+    },
+    {
+     "name": "Ehto",
+     "line": "ennen kuin laillinen järjestys vallitsee maassa",
+     "what": "Lupaukselle annetaan päättymishetki.",
+     "effect": "Sana ”laillinen” kuuluu vain toiselle puolelle. Kumpikin osapuoli uskoi puolustavansa oikeutta, ja lause ratkaisee riidan kysymättä vastustajalta."
+    }
+   ],
+   "after": "Valkoiset voittivat toukokuussa. Noin 38 000 ihmistä kuoli, suuri osa teloituksissa ja vankileirien nälkään ja tauteihin. Mannerheim erosi, kun hallitus nojasi yhä Saksaan, mutta palasi valtionhoitajana. Itä-Karjalaa ei liitetty Suomeen. ==Heinäkuussa 1941 hän muistutti sanoistaan uudessa päiväkäskyssä==, ja sitä arvosteltiin myös omassa hallituksessa. Presidentiksi hän tuli 1944."
+  },
+  "fi-kallio-1940": {
+   "before": "Neuvostoliitto on vaatinut syksyllä 1939 alueita Leningradin turvaksi. Suomi on kieltäytynyt, ja marraskuun lopussa pommit putoavat Helsinkiin. Pieni armeija pysäyttää hyökkääjän viikoiksi ja saa maailman ihailun mutta vain vähän aseita.\n\nHelmikuussa rintama Karjalankannaksella murtuu. Ranska ja Britannia lupaavat joukkoja, mutta lupaukset pienenevät päivä päivältä. Pääministeri Ryti neuvottelee Moskovassa ja odottaa presidentin valtuutusta.",
+   "devices": [
+    {
+     "name": "Kirous itseä kohtaan",
+     "line": "Kuivukoon käteni",
+     "what": "Puhuja toivoo pahaa itselleen eikä toiselle.",
+     "effect": "Tavallisesti kirotaan vihollista. Hän kääntää vihan omaan käteensä, sillä se tekee teon, jota hän pitää vääränä mutta välttämättömänä."
+    },
+    {
+     "name": "Viittaus Raamattuun",
+     "line": "Kuivukoon käteni",
+     "what": "Sanat muistuttavat vanhaa pyhää tekstiä.",
+     "effect": "Sakarjan kirjassa uhataan paimenta, joka hylkää laumansa: hänen käsivartensa kuivukoon. Uskovainen Kallio tiesi, millaisen paimenen sanoja hän lainasi."
+    },
+    {
+     "name": "Passiivi",
+     "line": "joka on pakotettu allekirjoittamaan",
+     "what": "Tekijä jää sanomatta, mutta kaikki tietävät sen.",
+     "effect": "Käsi on pakotettu, ei mies. Hän ei syytä ketään nimeltä mutta tekee selväksi, ettei suostumus ollut vapaa."
+    },
+    {
+     "name": "Vähättelevä sana",
+     "line": "tällaisen paperin",
+     "what": "Suuri asia sanotaan pienellä arkisella sanalla.",
+     "effect": "Rauhansopimuksesta tulee pelkkä **paperi**. Siihen voi panna nimen, mutta se ei saa häneltä arvoa eikä oikeutta."
+    }
+   ],
+   "after": "Rauha tuli voimaan 13. maaliskuuta kello yksitoista, ja liput laskettiin puolitankoon. Kallio sairastui elokuussa ja erosi marraskuussa. Joulukuun 19. päivänä hän oli lähdössä kotiin Nivalaan, kun hän lyyhistyi Helsingin asemalla kunniakomppanian edessä ja kuoli. ==Siksi kansa muisti hänen sanansa ennustuksena.== Sanamuoto on säilynyt vain muistelmissa."
+  },
+  "fi-finlandia-hymni-1940": {
+   "before": "Helmikuussa 1899 keisari Nikolai II rajoittaa Suomen omaa lainsäädäntöä. Puoli miljoonaa suomalaista allekirjoittaa vetoomuksen, mutta keisari ei ota sitä vastaan. Marraskuussa pidetään juhlat lakkautettujen lehtien hyväksi, ja niihin 33-vuotias Sibelius säveltää musiikkia historiallisiin kuvaelmiin. Viimeinen niistä on ”Suomi herää”.\n\nVuonna 1940 säveltäjä on 74-vuotias ja melkein vaiennut. Maa hautaa talvisodan kaatuneita, ja tuhannet perheet etsivät uutta kotia.",
+   "devices": [
+    {
+     "name": "Apostrofi",
+     "line": "Oi Suomi, katso",
+     "what": "Runoilija puhuttelee maata kuin elävää ihmistä.",
+     "effect": "Maa on väsynyt ja painanut päänsä. Sana **katso** pyytää sitä nostamaan katseensa, kuten surevaa ystävää pyydetään."
+    },
+    {
+     "name": "Vertauskuva",
+     "line": "sinun päiväs koittaa",
+     "what": "Aamun valo edustaa toivoa ja vapautta.",
+     "effect": "Päivä ei ole jossain kaukana vaan koittaa juuri nyt. Keväällä 1940 se ei ole kuvaus vaan rohkaisu, sillä pimeää on vielä paljon."
+    },
+    {
+     "name": "Vastakohta",
+     "line": "yön uhka karkoitettu on jo pois",
+     "what": "Yö ja päivä asetetaan toistensa vastakohdiksi.",
+     "effect": "Yöllä ei ole nimeä, joten laulaja voi ajatella keisaria, sotaa tai omaa suruaan. Siksi sanat toimivat yhä, kun syyt ovat vaihtuneet."
+    },
+    {
+     "name": "Vanha runokieli",
+     "line": "sinun päiväs",
+     "what": "Lyhennetty omistusliite kuulostaa virreltä.",
+     "effect": "Arkikielessä sanottaisiin päiväsi. Lyhyt muoto sopii hitaaseen säveleen ja antaa tuoreelle tekstille vanhan, juhlallisen soinnin."
+    }
+   ],
+   "after": "Laulu levisi kuoroihin ja kouluihin, ja sitä on ehdotettu monta kertaa kansallislauluksi. Virallisesti sellaista ei ole säädetty laissa, vaan asema on tavan mukaan Maamme-laululla. ==Sävel on kulkenut maailmalle==: sitä lauletaan virtenä monella kielellä, ja Biafra, joka erosi Nigeriasta 1967, otti sen kansallislaulukseen. Sibelius kuoli 1957."
+  },
+  "fi-kekkonen-ety-1975": {
+   "before": "Eurooppa on ollut kolmekymmentä vuotta jaettuna kahteen leiriin, ja Berliinin halki kulkee muuri. Neuvostoliitto haluaa rajoilleen tunnustuksen, länsi haluaa ihmisten ja tiedon liikkuvan vapaammin. Suomi tarjoutuu 1969 isännäksi molemmille.\n\nKekkonen on ollut presidentti lähes kaksikymmentä vuotta. Suomella on sopimus Moskovan kanssa, ja lännessä puhutaan pilkallisesti suomettumisesta, naapurin mielen mukaan elämisestä. Kokous on hänen vastauksensa siihen.",
+   "devices": [
+    {
+     "name": "Antiteesi",
+     "line": "ei synny aseista, vaan luottamuksesta",
+     "what": "Väärä vastaus torjutaan ennen oikeaa.",
+     "effect": "Salissa istuvat miehet, joiden käskystä voitaisiin laukaista tuhansia ydinaseita. Heille sanotaan kohteliaasti, että he ovat etsineet turvaa väärästä paikasta."
+    },
+    {
+     "name": "Kasvun kuva",
+     "line": "Turvallisuus ei synny",
+     "what": "Käsitteestä puhutaan kuin se syntyisi elävänä.",
+     "effect": "Sitä ei voi ostaa eikä rakentaa tehtaassa. Syntyminen vie aikaa ja vaatii kaksi osapuolta, ja sitä varten heidät on kutsuttu."
+    },
+    {
+     "name": "Mietelause",
+     "line": "Turvallisuus ei synny aseista, vaan luottamuksesta",
+     "what": "Laaja ajatus tiivistyy yhteen muistettavaan lauseeseen.",
+     "effect": "Kukaan ei voi vastustaa sitä ääneen. Puolueeton isäntä ei syytä ketään, ja juuri siksi molemmat puolet voivat nyökätä samalle lauseelle."
+    }
+   ],
+   "after": "Vuonna 1976 Moskovaan syntyi ryhmä, joka alkoi valvoa sopimuksen noudattamista, ja monet sen jäsenet vangittiin. Tšekkoslovakiassa asiakirjaan vetosi Peruskirja 77, jonka tekijöihin kuului Václav Havel. Kokouksesta kasvoi pysyvä järjestö, Etyj. Kekkonen erosi sairaana 1981. ==Venäjän hyökkäys Ukrainaan 2022 rikkoi Helsingissä sovittuja periaatteita.=="
+  },
+  "fi-niinisto-peili-2022": {
+   "before": "Suomella on Venäjän kanssa yli 1 300 kilometriä yhteistä rajaa. Joulukuussa 2021 Moskova vaatii kirjallisesti, ettei Nato saa enää ottaa uusia jäseniä. Se koskee myös Suomea, joka on aina sanonut voivansa hakea, jos tahtoo.\n\nEnnen sotaa noin joka neljäs suomalainen kannattaa jäsenyyttä. Helmikuun hyökkäyksen jälkeen luku nousee muutamassa kuukaudessa yli seitsemäänkymmeneen prosenttiin. Päätös on tekemättä, ja koko maailma arvailee naapurin vastausta.",
+   "devices": [
+    {
+     "name": "Suora puhuttelu",
+     "line": "Te aiheutitte tämän",
+     "what": "Puhuja kääntyy poissa olevan puoleen.",
+     "effect": "Kysyjä on toimittaja, mutta vastaus menee hänen ohitseen Moskovaan. Diplomaatti puhuisi ”osapuolista”. Pieni sana te kertoo, kenestä on kyse."
+    },
+    {
+     "name": "Metafora",
+     "line": "Katsokaa peiliin",
+     "what": "Tuttu sanonta korvaa pitkän perustelun.",
+     "effect": "Peilistä näkee vain itsensä. Kysymykseen siitä, kuka provosoi, saadaan vastaus ilman yhtään syytöstä, ja sen ymmärtää jokainen."
+    },
+    {
+     "name": "Lyhyys",
+     "line": "Te aiheutitte tämän. Katsokaa peiliin.",
+     "what": "Kaksi lyhyttä lausetta ilman selityksiä.",
+     "effect": "Suomen presidentit ovat puhuneet Venäjästä vuosikymmeniä varovasti ja pitkästi. Viisi sanaa kertoo jo pituudellaan, että se aika on ohi."
+    }
+   ],
+   "after": "Seuraavana päivänä presidentti ja pääministeri Sanna Marin kannattivat jäsenyyttä julkisesti, ja 18. toukokuuta Suomi jätti hakemuksen yhdessä Ruotsin kanssa. Turkki ja Unkari viivyttivät asiaa. Jäsenyyden myötä Naton ja Venäjän välinen maaraja suunnilleen kaksinkertaistui. ==Sanat sanottiin englanniksi==, ja suomenkieliset versiot vaihtelevat hieman."
+  }
+ },
+ "pictures": {
+  "lesson_caesar": {
+   "title": "Caesarin kuolema, Camuccinin luonnos",
+   "intro": "Roomassa 1790-luvulla nuori Camuccini valmisteli valtavaa maalausta Caesarin murhasta. Tämä on työpiirros, kynää ja laimennettua mustetta. Shakespearen näytelmä on kaksi vuosisataa vanhempi, itse tapahtuma kahdeksantoista. Näemme taiteilijan etsimässä kohtaustaan.",
+   "details": [
+    {
+     "title": "Caesar keskellä",
+     "text": "Hänellä on lehtiseppele, ja hän on puoliksi noussut kädet levällään. Toinen käsi työntää miestä pois, toinen kohoaa tikaria vasten. Vartalo muodostaa ristin paperin keskelle, ja piirroksen jokainen viiva johtaa siihen."
+    },
+    {
+     "title": "Tikari ilmassa",
+     "text": "Terä on kohotettu hyökkääjän pään yläpuolelle tyhjää paperia vasten, jottei kukaan voi olla näkemättä sitä. Camuccini valitsee iskua edeltävän hetken. Ei haavaa, ei verta: kauheuden hän jättää mielikuvitukselle, kuten antiikin tragediat."
+    },
+    {
+     "title": "Aalto vasemmalta",
+     "text": "Salaliittolaiset tulevat yhtenä massana, etunojassa, kohotettu terä takanaan. Toogat on piirretty pitkinä yhdensuuntaisina kaarina, jotka vetävät katsetta oikealle. Käsivarret toistuvat rytminä, ja ryhmä liikkuu kuin yksi ruumis."
+    },
+    {
+     "title": "Mies joka perääntyy",
+     "text": "Oikealla vanhempi parrakas mies vetäytyy tuolissaan taaksepäin kädet avoinna. Hän ei auta eikä iske. Antiikin kirjoittajien mukaan useimmat senaattorit eivät kuuluneet juoneen vaan jähmettyivät kauhusta. Hänessä kuvan katsojalla on kaksoisolento."
+    },
+    {
+     "title": "Patsas joka katsoo",
+     "text": "Alaston sankari seisoo korkealla jalustalla hyökkääjien yläpuolella. Antiikin lähteet kertovat Caesarin kaatuneen voittamansa kilpailijan Pompeiuksen patsaan juureen. Piirros valmistelee luultavasti katkeraa yksityiskohtaa: kuollut vihollinen katselee kostoaan."
+    },
+    {
+     "title": "Patsaita kolmella viivalla",
+     "text": "Katso syvennyksiä: muutama nopea viiva riittää kuhunkin patsaaseen, eivätkä holvit ole edes suorassa. Muualla muste jo asettelee varjoja. Käsi ajattelee vielä. Valmiissa maalauksessa kaikki on sileää, ja tämä kiire on poissa."
+    }
+   ],
+   "closing": "Yksi mies puuttuu: Marcus Antonius, jota salaliittolaiset olivat pidätelleet oven ulkopuolella. Shakespearella juuri hän näyttää kansalle sen, minkä piirros näyttää meille, haavat ja niiden tekijät."
+  },
+  "lesson_cicero": {
+   "title": "Ciceron rintakuva",
+   "intro": "Cicero puhui Catilinaa vastaan vuonna 63 eaa., 43-vuotiaana. Rintakuva noudattaa hänen antiikkista muotokuvatyyppiään, mutta sen teki myöhempi kuvanveistäjä: tummaa kiillotettua kiveä, runsaat laskokset, värillinen jalka. Näin suuri puhuja haluttiin myöhemmin nähdä.",
+   "details": [
+    {
+     "title": "Rypistynyt otsa",
+     "text": "Valo tarttuu otsan kohoumiin ja kulmakarvojen väliseen kahteen ryppyyn. Rooman tasavallan muotokuvat rakastivat tällaisia jälkiä: rypyt merkitsivät kokemusta ja vakavuutta. Nämä ovat sanojaan punnitsevan miehen kasvot."
+    },
+    {
+     "title": "Silmät ilman pupilleja",
+     "text": "Silmät ovat sileät, ilman iiristä ja pupillia. Monissa antiikin marmoreissa ne maalattiin, ja väri on kadonnut. Tässä tyhjä silmä luo etäisyyttä: hän katsoo jotakin, mutta emme koskaan tavoita katsetta."
+    },
+    {
+     "title": "Pää joka kääntyy pois",
+     "text": "Vartalo on meihin päin, mutta pää kiertyy sivulle ja kaulan jänteet kiristyvät. Liike sopii mieheen, joka puhuttelee jotakuta. Puheessakin kaikki riippuu käännöksestä: Cicero jättää senaattorit ja puhuu Catilinalle yksin."
+    },
+    {
+     "title": "Nappi olkapäällä",
+     "text": "Kangas on koottu olkapäälle pyöreän soljen alle. Tooga, kansalaisen puku senaatissa, pysyi yllä omien laskostensa varassa eikä tarvinnut solkea. Kiinnitetty viitta kuului sotilaille ja matkamiehille. Veistäjä halusi ylväitä laskoksia, ei oikeita."
+    },
+    {
+     "title": "Kahta kiveä",
+     "text": "Vertaa pään tasaista mustaa pintaa vartaloon, jossa on vaaleita juovia ja laikkuja. Ero viittaa kahteen erilliseen kappaleeseen. Rauhallinen kivi säästettiin kasvoihin, joissa juova näyttäisi arvelta, ja eloisa kivi kankaaseen."
+    },
+    {
+     "title": "Punainen jalka",
+     "text": "Rintakuva seisoo valkojuovaisella punaisella marmorijalalla. Mieltymys värillisiin kiviin kuuluu myöhempien keräilijöiden palatseihin ja kirjastoihin, joissa Cicerolla oli paikkansa kirjojen joukossa latinan proosan mestarina."
+    }
+   ],
+   "closing": "Rintakuva antaa meille kivisen puhujan, tyynen ja äänettömän. Se kätkee sen, mikä Catilinaa pelotti: äänen ja osoittavan käden. Niistä on jäljellä vain ensimmäinen virke."
+  },
+  "lesson_danton": {
+   "title": "Danton, Claessensin kaiverrus",
+   "intro": "Kaiverrettu muotokuva, jollaisia myytiin kuvakaupoissa ja säilytettiin albumeissa. Sen on signeerannut alankomaalainen kaivertaja L. A. Claessens. Vallankumouksen aikana kasvot matkustivat näin, paperilla. Danton oli 32-vuotias vaatiessaan rohkeutta vuonna 1792.",
+   "details": [
+    {
+     "title": "Kohotetut silmät",
+     "text": "Danton ei katso meihin. Pää kääntyy, katse nousee ylös ja pois, kuin hän vastaisi jollekulle lehterillä. Ajan taiteilijat antoivat tällaisen katseen puhujille ja innoitetuille miehille. Se sanoo: tässä on joku, joka näkee salia kauemmas."
+    },
+    {
+     "title": "Kasvot joita hän ei peitellyt",
+     "text": "Kasvot ovat leveät, huulet paksut ja leuka raskas. Lapsuuden tapaturmat ja isorokko olivat jättäneet Dantoniin jälkensä, ja hän vitsaili rumuutensa pelottavan ihmisiä. Kaivertaja säilyttää voiman mutta silottaa arvet lähes kokonaan."
+    },
+    {
+     "title": "Avoin kaulus",
+     "text": "Paita on auki ja kaula paljaana siinä, missä herrasmiehellä pitäisi olla solmittu kaulaliina. Avoin kaula sopii miehelle, joka puhuu kovaa eikä ehdi muodollisuuksiin. Aikalaiset muistivat ennen kaikkea hänen valtavan äänensä."
+    },
+    {
+     "title": "Puuteroidut hiukset",
+     "text": "Hiukset on puuteroitu ja kiharrettu korvan yli vanhan kuningasvallan tapaan. Vallankumous oli muuttanut lait nopeammin kuin kampaukset. Kadun johtaja oli myös asianajaja, ja hän pukeutui yhä sellaisen tavoin."
+    },
+    {
+     "title": "Pisteistä tehty kuva",
+     "text": "Katso läheltä: kasvoissa ja takissa on tuskin viivoja, vain tuhansia pikku pisteitä. Tekniikka on nimeltään pistekaiverrus, ja siitä pidettiin, koska sillä sai pehmeän ihon ja varjot. Kehyksessä kaivertaja siirtyy suoriin viivoihin, ja muotokuva pyöristyy."
+    },
+    {
+     "title": "Kiveen hakattu nimi",
+     "text": "Kehys esittää kivistä soikiota, jossa on laatta kuin muistomerkissä. Reunan alle kaivertaja on pannut nimensä ja lyhenteen ”sculp.”, latinaksi ”hän kaiversi tämän”. Paperi leikkii marmoria, vaikka miestä itseään kutsuttiin usein petturiksi."
+    }
+   ],
+   "closing": "Tyyni soikio miehen ympärillä, joka oli myrsky. Lehti säilyttää katseen ja avoimen kauluksen. Ääntä se ei voi antaa, eikä se kerro, että hänet giljotinoitiin huhtikuussa 1794, yhdeksäntoista kuukautta puheen jälkeen."
+  },
+  "lesson_douglass": {
+   "title": "Frederick Douglass kotelossaan",
+   "intro": "Tämä ei ole painokuva vaan esine: hopeoitu metallilevy kotelossa, joka mahtuu käteen. Samuel J. Miller teki sen Akronissa Ohiossa vuosina 1847–1852. Kasvot ovat siis lähes samat, jotka Rochesterin yleisö näki.",
+   "details": [
+    {
+     "title": "Rypistynyt otsa",
+     "text": "Kulmat ovat kurtussa, suu kiinni, katse vakaa. Douglass inhosi hymyileviä, alistuvia kasvoja, joita valkoiset taiteilijat antoivat mustille. Hän päätti, ettei yksikään kamera näkisi hänen hymyilevän heidän mielikseen. Ankaruus on valittu."
+    },
+    {
+     "title": "Puettu kuin vertainen",
+     "text": "Valkoinen paita, korkea kaulus, solmittu huivi ja lehtikuvioinen liivi. Hän oli paennut orjuudesta 1838, alle viisitoista vuotta aiemmin. Herrasmiehen vaatteet kuuluvat hänen perusteluunsa: katso minua ja sano, etten ole kansalainen."
+    },
+    {
+     "title": "Valolla piirretyt hiukset",
+     "text": "Jokaisessa kiharassa on oma valopisteensä. Dagerrotypiassa ei ole paperia eikä negatiivia: kuva on suoraan kiillotetulla hopealla, ja siksi se on näin terävä. Siksi levy on myös ainutkertainen. Sitä on vain yksi kappale."
+    },
+    {
+     "title": "Nimi sametissa",
+     "text": "Vuoressa lukee ”S. J. Miller” ja ”Akron, O.” kahdella pienellä nauhalla: valokuvaaja mainostaa kotelon sisällä. Akronissa puhui myös Sojourner Truth vuonna 1851. Taistelu orjuutta vastaan ja taistelu naisten puolesta kulkivat samoja teitä."
+    },
+    {
+     "title": "Kehys jalokivelle",
+     "text": "Kullattu reuna, kohokuvioitu nauha, nahkakotelo: näin rakkaan kasvoja kannettiin taskussa tai pidettiin pöydällä. Jo se oli kannanotto, että perheen aarteiden joukkoon pantiin mies, joka oli kirjattu omaisuudeksi."
+    },
+    {
+     "title": "Ajan jäljet",
+     "text": "Soikion vasemmalla puolella on tumma läikkä ja muutama pieni piste. Hopeapinta himmenee ilman päästessä siihen, ja yksikin kosketus voi pyyhkiä kuvan. Siksi levy on lasin takana. Näin vahvat kasvot lepäävät hyvin hauraan varassa."
+    }
+   ],
+   "closing": "Douglassista tuli vuosisatansa kuvatuimpia amerikkalaisia, ja hän kirjoitti kuvista. Hän tiesi, että muotokuva voi vastata loukkaukseen sanaakaan sanomatta. Ainoa, minkä se kätkee, on ääni."
+  },
+  "lesson_elizabeth": {
+   "title": "Elisabet I, Crispijn de Passe",
+   "intro": "Crispijn de Passe kaiversi muotokuvan 1603 Isaac Oliverin piirroksen mukaan, juuri kun Elisabet oli kuollut 69-vuotiaana. Tilburyn puhe on viisitoista vuotta vanhempi. Kuva on yhtä aikaa muotokuva ja hautamuistomerkki: latinankieliset tekstit puhuvat hänestä vainajana.",
+   "details": [
+    {
+     "title": "Pienet kasvot suuressa kauluksessa",
+     "text": "Kasvot täyttävät arkista pienen osan. Niiden ympärillä levittäytyvät pitsikaulus, helmet, kruunu ja kaksi suurta ohuen kankaan siipeä. Kuningattaren ikää tuskin näkee. Hallitsija on puku, ja nainen melkein katoaa siihen."
+    },
+    {
+     "title": "Puku kuin haarniska",
+     "text": "Kivet ja helmet peittävät puvun säännöllisinä riveinä kuin haarniskan levyt. Tilburyn rintapanssarin legendaa ei tarvita. Ruumis, jota hän kutsui heikoksi ja hauraaksi, on tässä kokonaan vallan merkkien alla."
+    },
+    {
+     "title": "Valtikka matalalla",
+     "text": "Oikea käsi pitää valtikkaa löyhästi kuin kävelykeppiä. Toisessa on valtakunnanomena, merkki hallitsemisesta Jumalan alaisuudessa. Ne ovat kruunajaisesineitä. Kuninkaat pitelivät samoja esineitä, ja juuri siitä on kyse."
+    },
+    {
+     "title": "Miekka ja kirja",
+     "text": "Pöydällä on avoin raamattu ja sanat ”Verbum Dei”, Jumalan sana. Sen päällä lepää miekka, jonka terässä lukee ”Iustitia”, oikeus. Kuningattarella, joka sanoi tarttuvansa aseisiin, on ase ulottuvilla mutta ei kädessä."
+    },
+    {
+     "title": "”Aina sama”",
+     "text": "Kuninkaallisen vaakunan alla on hänen tunnuslauseensa ”Semper eadem”, aina sama. Latinan pääte kertoo, että kyse on naisesta. Aivan alapuolella lukee, että hän syntyi Greenwichissä 1533: kaivertaja panee muuttumattoman päivämäärän viereen."
+    },
+    {
+     "title": "Sanaan kätketty vuosi",
+     "text": "”Mortua anno MIserICorDIæ”: hän kuoli armon vuonna. Katso sanan sisällä olevia isoja kirjaimia: M, I, I, C, D, I. Lue ne roomalaisina numeroina ja laske yhteen. Summa on 1603, hänen kuolinvuotensa."
+    }
+   ],
+   "closing": "Lue alareunan latinankieliset säkeet: hänellä on neidon kasvot ja puku, ne sanovat, mutta sukupuolensa ylittävä miehen rohkeus. Vielä 1603 kuva toistaa hänen oman perustelunsa Tilburysta."
+  },
+  "lesson_gettysburg": {
+   "title": "Lincoln Gettysburgin väkijoukossa",
+   "intro": "Valokuva on otettu puhepäivänä 19. marraskuuta 1863 väkijoukon takaa. Silti kukaan ei lähes yhdeksäänkymmeneen vuoteen huomannut, kenet se näyttää. Vasta 1952 arkistonhoitaja Josephine Cobb suurensi levyn ja löysi Lincolnin.",
+   "details": [
+    {
+     "title": "Paljas pää",
+     "text": "Tässä hän on: laihat parrakkaat kasvot, ei hattua, katse alaspäin. Hän kuuluu huonoiten näkyviin. Yhdysvaltain kuuluisin puhuja on levyllä vaalea täplä, muutaman millimetrin levyinen, kadoksissa pidempien miesten seassa."
+    },
+    {
+     "title": "Pitkä mies jolla on nauha",
+     "text": "Parrakas mies korkeassa hatussa on yleensä tunnistettu Ward Hill Lamoniksi, Lincolnin ystäväksi ja henkivartijaksi, joka johti juhlamenoja. Rinnan poikki kulkeva vaalea nauha kertoo tehtävästä. Katse menee ensin häneen, ja siksi Lincoln jää huomaamatta."
+    },
+    {
+     "title": "Miehet lavalla",
+     "text": "Päät erottuvat tyhjää taivasta vasten, koska miehet seisovat matalalla lavalla. Valkoiset nauhat ovat järjestysmiesten. Huomaa oikealla poika, yksi harvoista selvästi kameraan kääntyneistä kasvoista."
+    },
+    {
+     "title": "Hatut jotka muuttuvat sumuksi",
+     "text": "Mitä lähempänä väkijoukko on, sitä enemmän se hajoaa. Levy vaati pitkän valotuksen, ja kaikki liikkuva muuttui suttuiseksi juovaksi: hatut, olkapäät, kädet. Terävät kasvot kuuluvat niille, jotka sattuivat olemaan paikallaan."
+    },
+    {
+     "title": "Lippu joka roikkuu",
+     "text": "Pitkä tumma muoto hattujen yllä on lippu, joka roikkuu veltosti tangossaan. Vieressä näkyy paljaita oksia: on marraskuu. Mikään ei näytä riemujuhlalta, eikä se ollutkaan. Sotilaiden hautoja täytettiin yhä."
+    },
+    {
+     "title": "Selkä tiellä",
+     "text": "Suurin hahmo on takaapäin nähty mies, epäterävä. Valokuvaajalla ei ollut erityispaikkaa, vaan hän työskenteli yleisön takana katsojana muiden joukossa. Seisomme siinä, missä tavallinen kuulija seisoi, liian kaukana kuullakseen joka sanan."
+    }
+   ],
+   "closing": "Lincolnista ei tunneta kuvaa puhumassa sinä päivänä, sillä hän puhui vain noin kaksi minuuttia. Kuva näyttää sen, mitä puhe sanoo: väkijoukon, jossa presidentti on vain yksi pää muiden joukossa."
+  },
+  "lesson_hugo": {
+   "title": "Victor Hugo käsi ohimolla",
+   "intro": "Muotokuvaa pidetään yleensä valokuvaaja Étienne Carjat'n työnä, ja se ajoitetaan vuoteen 1876. Mies on siinä 74-vuotias. Oppitunnin puhe on vuodelta 1849, jolloin hän oli 47, vailla partaa ja maanpakoa. Näemme vanhuksen mutta kuulemme nuoremman.",
+   "details": [
+    {
+     "title": "Valo otsalla",
+     "text": "Yksinkertaista harmaata taustaa vasten valo osuu otsaan ja valkoisiin hiuksiin ja jättää muun varjoon. Sekä ihailijat että pilapiirtäjät tekivät korkeasta otsasta neron merkin. Valokuvaaja tekee saman tavallisella studiovalolla."
+    },
+    {
+     "title": "Käsi ohimolla",
+     "text": "Sormet painuvat ohimoon, pää lepää niiden varassa. Se on ajattelijan ja surumielisen vanha asento, jota maalarit toistivat vuosisatoja. Siitä oli myös hyötyä: tuettu pää ei liiku valotuksen aikana."
+    },
+    {
+     "title": "Väsyneet silmät",
+     "text": "Silmät katsovat alas ja ohitsemme raskaiden luomien alta. Vuoteen 1876 mennessä Hugo oli menettänyt vaimonsa ja kolme neljästä aikuisesta lapsestaan ja elänyt yhdeksäntoista vuotta maanpaossa. Profeetan kuva näyttää myös, mitä vuodet maksoivat."
+    },
+    {
+     "title": "Valkoinen parta",
+     "text": "Jokainen karva on terävä. Vuonna 1849 Hugo oli sileäksi ajeltu. Parta tuli maanpaossa ja muutti hänen kuvansa: pitkätakkisesta poliitikosta tuli vanha patriarkka, jota Ranska painoi postikortteihin, lautasiin ja kalentereihin."
+    },
+    {
+     "title": "Kellonketju",
+     "text": "Ohut vaalea viiva kulkee tumman liivin poikki: taskukellon ketju. Se on ainoa, mikä hänessä kiiltää. Ei mitalia, ei nauhaa, vaikka hän istui Ranskan akatemiassa ja senaatissa. Hän tulee yksityishenkilönä, mustissa kuten kaikki muutkin."
+    },
+    {
+     "title": "Se mihin kyynärpää nojaa",
+     "text": "Alhaalla vasemmalla varjossa käsivarsi nojaa johonkin paksuun, jossa on kaksi kiiltävää metallipistettä. Se näyttää suurelta vanhalta kirjalta, jossa on hakaset tai kulmaraudat. Se on epäterävä ja helppo ohittaa, mutta se kannattelee koko asentoa."
+    }
+   ],
+   "closing": "Kuva antaa meille monumentin, tyynen ja väsyneen. Se kätkee vuoden 1849 taistelijan, jonka oma puoli keskeytti, kun hän sanoi, että kurjuus voidaan hävittää."
+  },
+  "lesson_jaures": {
+   "title": "Jean Jaurès, Henri Manuel",
+   "intro": "Henri Manuel piti Pariisissa 1900-luvun alussa tunnettua muotokuvastudiota ja kuvasi poliitikkoja ja taiteilijoita. Puhe Albin oppilaille on vuodelta 1903, jolloin Jaurès oli 43-vuotias. Muotokuva kuuluu suunnilleen hänen elämänsä viimeiseen vuosikymmeneen.",
+   "details": [
+    {
+     "title": "Katse sivulle",
+     "text": "Jaurès ei katso meihin. Tuuheiden kulmien alla kirkkaat silmät ovat kääntyneet valoon. Valtiomiehet kuvattiin usein katse kaukana, mutta tässä se on rauhallinen: ei rypistystä, ei kohotettua leukaa. Kuin häiritsisimme jonkun ajatuksenkulkua."
+    },
+    {
+     "title": "Parta karva karvalta",
+     "text": "Valo poimii partakarvat yksitellen, ruskeat ja harmaat sekaisin. Pilapiirtäjät eivät muuta tarvinneet: neliskulmainen parta ja leveä vartalo. Se muistutti myös opettajasta, ja olihan Jaurès opettanut filosofiaa Albissa."
+    },
+    {
+     "title": "Tummasta vaaleaan",
+     "text": "Tausta muuttuu: vasemmalla musta, oikealla melkein valkoinen. Vaalea puoli kohtaa kasvojen varjopuolen, ja tumma takaraivo kohtaa pimeän. Vanha studiotemppu saa pään nousemaan esiin kuin veistos."
+    },
+    {
+     "title": "Takki ilman yksityiskohtia",
+     "text": "Alaosa on lähes musta: ei nappeja, ei käsiä. Valokuvaaja on poistanut puhujan suuren välineen, eleen. Aikalaiset kuvaavat hänet kädet liikkeessä ja nyrkki tahtia lyömässä. Tässä vain pää saa puhua."
+    },
+    {
+     "title": "”Député”",
+     "text": "Ylhäällä lukee ”Jean Jaurès, Député”, kansanedustaja. Painettu nimi kuuluu myytäväksi tarkoitettuun kuvaan: äänestäjät ostivat poliitikkojen muotokuvia niin kuin me seuraamme heitä ruudulta. Titteli on mainittu, puolue ei."
+    },
+    {
+     "title": "Yliviivattu ja korjattu numero",
+     "text": "Kulmaan joku on kirjoittanut numeron, vetänyt sen yli ja aloittanut alusta. Se on arkiston jälki: kuva oli newyorkilaisen kuvatoimiston hallussa. Ranskalaisesta sosialistista oli tullut kasvot, joita amerikkalaiset lehdet saattoivat tarvita koska tahansa."
+    }
+   ],
+   "closing": "Muotokuva näyttää ajattelijan enemmän kuin puhujan. Se on lähellä Albin sanoja: etsi totuutta ja sano se. Loppua se ei voi näyttää: hänet murhattiin pariisilaisessa kahvilassa 31. heinäkuuta 1914."
+  },
+  "lesson_joseph": {
+   "title": "Päällikkö Joseph, Edward Curtis",
+   "intro": "Edward Curtis kuvasi päällikkö Josephin 1903, 26 vuotta antautumisen jälkeen. Joseph oli noin 63-vuotias ja kuoli seuraavana vuonna, yhä kaukana laaksostaan. Curtis käytti kuvaa jättimäisessä teoksessaan Pohjois-Amerikan alkuperäiskansoista.",
+   "details": [
+    {
+     "title": "Kasvot aivan lähellä",
+     "text": "Curtis tulee lähelle ja antaa valon tulla sivulta. Jokainen viiva näkyy: otsan uurteet, silmäpussit, alaspäin painuva suu. Tausta on tyhjä, joten mikään ei kerro, missä olemme. Vain kasvoilla on väliä."
+    },
+    {
+     "title": "Silmät jotka kohtaavat omamme",
+     "text": "Silmät eivät ole yhtä kirkkaat: toinen on valossa, toinen varjossa. Hän katsoo suoraan meihin ilman vihaa ja mitään pyytämättä. Moni lukee kuvaan sanat ”sydämeni on sairas ja surullinen”, mutta ne tuomme itse. Valokuva ei sano niitä."
+    },
+    {
+     "title": "Taakse kammattu tukka",
+     "text": "Otsatukka on kammattu korkealle ja taakse. Nez perce -kansan parissa tyyli liitettiin niihin, jotka pitivät kiinni vanhasta uskonnostaan ja kieltäytyivät ryhtymästä kristityiksi maanviljelijöiksi reservaatissa. Vuonna 1903 se oli yhä tapa sanoa ei."
+    },
+    {
+     "title": "Simpukkakiekot",
+     "text": "Kaksi suurta valkoista simpukkakiekkoa riippuu renkaista korvien kohdalla. Tyynenmeren simpukat kulkivat kaupassa kauas sisämaahan kansalta kansalle. Korut kertovat rikkaasta ja verkottuneesta maailmasta, eivät siitä kurjuudesta, jota yleisö odotti."
+    },
+    {
+     "title": "Helmirivit",
+     "text": "Helminauhat laskeutuvat yli tusinana kaarena ja keräävät yhtä paljon valoa kuin kasvot. Turkissuikaleiden kanssa ne kehystävät hänet lähes kuin kuninkaan viitta. Hän oli pukeutunut kuin juhlatilaisuuteen."
+    },
+    {
+     "title": "Mitä kuvateksti jättää pois",
+     "text": "Reunuksessa lukee ”Chief Joseph – Nez Percé” eikä muuta: ei paikkaa, ei syntymävuotta, ei sanaa karkotuksesta. Pienellä painettuina ovat levyn numero ja oikeuksien omistaja. Kuva oli tavaraa, ja sen omistaja oli valokuvaaja."
+    }
+   ],
+   "closing": "Curtis halusi tallentaa niin sanotun katoavan rodun, ja pehmeät ruskeat sävyt saavat historian näyttämään kohtalolta. Mikään ei kuitenkaan ollut kadonnut itsestään: Joseph vaati yhä maataan takaisin Washingtonissa."
+  },
+  "lesson_s_anthony": {
+   "title": "Susan B. Anthony, Sarony",
+   "intro": "Napoleon Sarony, New Yorkin näyttelijöiden ja julkkisten valokuvaaja, teki muotokuvan noin 1870. Anthony oli silloin viidenkymmenen vaiheilla. Pari vuotta myöhemmin, 1872, hän äänesti, joutui pidätetyksi ja kiersi kylästä kylään selittämässä, miksei se ollut rikos.",
+   "details": [
+    {
+     "title": "Silmät jotka eivät poseeraa",
+     "text": "Hän ei katso kameraan. Katse on laskettu ohuiden lasien takana, kuin hän lukisi tai ajattelisi. Sarony tunnettiin dramaattisista asennoista, mutta tässä hän valitsi päinvastoin. Anthony halusi, että hänet otetaan vakavasti, ja näemme hänen ajattelevan."
+    },
+    {
+     "title": "Silmälasit",
+     "text": "Sangat ovat niin ohuet, että ne melkein häviävät ihoon. Moni otti lasit pois muotokuvaa varten, naiset useammin kuin muut. Hän pitää omansa. Ne kuuluvat ihmiselle, joka tekee työtä lakien, kirjeiden ja tilikirjojen parissa."
+    },
+    {
+     "title": "Pitsi",
+     "text": "Leveä valkoinen pitsikaulus laskeutuu kahtena suurena liuskana tummalle puvulle. Vastustajat väittivät mielellään, etteivät äänioikeutta vaativat naiset enää olleet naisia. Anthony vastasi vaatteillakin: tumma, huoliteltu puku ja tämä ainoa vaalea koriste."
+    },
+    {
+     "title": "Hiljaiset kädet",
+     "text": "Toinen käsi lepää toisen päällä lähellä jotakin, joka näyttää kirjalta tai papereilta. Kädet eivät ano mitään. Hänen puheessaan on sama tyyneys: hän lukee perustuslain ääneen ja vetää johtopäätöksen."
+    },
+    {
+     "title": "Koko nimi",
+     "text": "Nimikirjoitus kulkee koko leveyden yli, ja keskellä on tukeva B. Nimikirjoituksella varustetun kuvan saattoi myydä tai antaa kannattajille. Nimellä on tässä väliä: sen hän kirjoitti äänestäjäluetteloon 1872, ja sen oikeus kirjoitti syytteeseen."
+    }
+   ],
+   "closing": "Soikio ja pitsi näyttävät rauhallisen rouvan. Ne kätkevät sakon, loukkaukset ja tuhannet matkakilometrit. Hän kuoli 1906, ja naiset koko Yhdysvalloissa saivat äänioikeuden 1920."
+  },
+  "lesson_s_bolivar": {
+   "title": "Bolívar, José Gil de Castro",
+   "intro": "José Gil de Castro, afrikkalaista syntyperää oleva limalainen maalari, maalasi itsenäisyystaistelun johtajien muotokuvia. Tässä on Bolívar vuonna 1825 valtansa huipulla, kuusi vuotta Angosturan puheen jälkeen.",
+   "details": [
+    {
+     "title": "Laihat, valppaat kasvot",
+     "text": "Hiusraja on vetäytynyt, posket ovat uurteiset ja silmät avoinna meitä kohti. Hän on 41-vuotias. Limassa sinä vuonna tehdystä muotokuvasta Bolívar kirjoitti, että se oli mitä tarkin ja näköisin. Ei siis sankarinaamio vaan väsynyt mies."
+    },
+    {
+     "title": "Kultaiset lehdet",
+     "text": "Kirjonnan jokainen lehti on maalattu erikseen, lähes litteänä ja selvin reunoin. Gil de Castro tuli kirkkokuvien maailmasta, jossa kulta ja kuviot kunnioittavat pyhimystä. Saman kärsivällisyyden hän antaa tasavallan kenraalille."
+    },
+    {
+     "title": "Piilotettu käsi",
+     "text": "Oikea käsivarsi taipuu ja käsi katoaa takkiin. Eurooppalaiset tunsivat asennon Napoleonin muotokuvista, vaikka se on häntä vanhempi. Bolívar oli nähnyt Napoleonin loiston Pariisissa ja sekä ihaillut että epäillyt sitä."
+    },
+    {
+     "title": "Sapeli levossa",
+     "text": "Hansikoitu käsi lepää kullatussa tupessa olevalla sapelilla, jonka kärki jää kuvan ulkopuolelle. Ase on tukena. Sota on lähes voitettu. Jäljellä on vaikeampi työ, josta hän puhui Angosturassa: lakien antaminen uusille maille."
+    },
+    {
+     "title": "Lattia joka nousee",
+     "text": "Vaaleanpunaiset ja siniset laatat kiipeävät meitä kohti eivätkä makaa maassa, ja saappaat näyttävät seisovan varpaillaan. Maalari ei noudattanut akatemioiden perspektiivisääntöjä. Vaikutelma on outo ja voimakas: mies leijuu, terävänä kuin leikattu hahmo."
+    },
+    {
+     "title": "Yksi ainoa kannus",
+     "text": "Toisen saappaan kannassa on pieni kultainen kannus. Toisessa sitä ei edestä näy. Se muistuttaa hänen elämästään: tuhansia kilometrejä hevosen selässä, tasankojen ja Andien yli, kahden puheen välissä."
+    }
+   ],
+   "closing": "Taulussa ei ole maisemaa, taistelua eikä väkijoukkoa. Siinä on yksin mies kullassa. Angosturassa hän oli varoittanut juuri tästä: mikään ei ole niin vaarallista kuin jättää valta pitkään yhdelle kansalaiselle."
+  },
+  "lesson_s_garibaldi": {
+   "title": "Garibaldi Roomassa, kansankuva",
+   "intro": "Tuntemattoman tekemä painokuva syntyi jälkeenpäin, kun Garibaldi oli jo legenda, halvalla ja suurelle yleisölle. Se ei esitä 2. heinäkuuta 1849 pidettyä puhetta vaan sitä edeltäneitä taisteluja, kun Rooman tasavalta piti puoliaan Ranskan armeijaa vastaan.",
+   "details": [
+    {
+     "title": "Ratsastaja joka täyttää taivaan",
+     "text": "Hevonen nousee takajaloilleen, sapeli ulottuu kuvan ulkopuolelle ja sulkahattu erottuu vaaleaa taivasta vasten. Hänellä on poncho Etelä-Amerikasta, jossa hän oli taistellut vuosia. Kasvot ovat tyynet, kun kaikki ympärillä liikkuu."
+    },
+    {
+     "title": "Punaiset paidat",
+     "text": "Vapaaehtoisilla on punaiset paidat mutta kaikenlaisia housuja ja hattuja: raitoja, olkea, lakkeja. Vasta paita tekee heistä armeijan. Väri tulee Garibaldin Uruguayn-vuosilta, ja painaja toistaa sitä, jotta löydämme hänen miehensä."
+    },
+    {
+     "title": "Toinen puoli",
+     "text": "Vasemmalla vihollisella on siniset takit, punaiset housut, korkeat päähineet ja täydet reput. He ovat ranskalaisia, lähetettyinä palauttamaan paavi valtaan. Univormu tekee heistä yhden möhkäleen, mutta jokaisella vapaaehtoisella on omat ääriviivansa. Kuva on valinnut puolensa."
+    },
+    {
+     "title": "Ratsastaja takana",
+     "text": "Tummaihoinen ratsastaja punaisessa viitassa ja lakissa seuraa peitsen kanssa. Hän muistuttaa Andrea Aguyarista, uruguaylaisesta vapautetusta orjasta ja Garibaldin läheisestä toverista, joka kaatui Roomassa kesäkuun lopussa 1849. Kansankuvat eivät unohtaneet häntä."
+    },
+    {
+     "title": "Kupoli auringonlaskussa",
+     "text": "Pietarinkirkko kohoaa puiden yllä oranssia taivasta vasten. Se kertoo, missä olemme ja mistä on kyse: paavin kaupungista, joka haluaa kansan pääkaupungiksi. Kirkon edustan aukiolla Garibaldi teki tarjouksensa."
+    },
+    {
+     "title": "Mies maassa",
+     "text": "Alhaalla toisten jaloissa makaa kaatunut sotilas kasvot piilossa. Katse liukuu hänen ohitseen sankariin. Silti hän on puheen luettelon loppu: nälkää, janoa, pakkomarsseja, taisteluja ja kuolemaa."
+    }
+   ],
+   "closing": "Painokuva myy kunniaa: värejä, rohkeutta, komean hevosen. Puhe teki päinvastoin ja lupasi vain kärsimystä. Seuraavana päivänä Rooma kaatui, ja kaupunki liitettiin Italiaan kaksikymmentäyksi vuotta myöhemmin."
+  },
+  "lesson_s_henry": {
+   "title": "”Antakaa vapaus”, Currier & Ives",
+   "intro": "Newyorkilainen Currier & Ives myi halpoja värikuvia kodin seinälle. Tämä ilmestyi 1876, kun Yhdysvallat täytti sata vuotta. Puhe on vuodelta 1775. Kukaan ei silloin piirtänyt kohtausta, kuten ei kukaan kirjoittanut sanojakaan muistiin.",
+   "details": [
+    {
+     "title": "Käsivarsi ja nyrkki",
+     "text": "Toinen käsi lentää kattoa kohti, toinen on nyrkissä rintaa vasten. Lauseen kahdesta puoliskosta on tullut kaksi elettä: vapaus ylhäällä, tarjottu elämä sydämen kohdalla. Pitkä ruskea takki erottaa hänet kaikista sinisistä."
+    },
+    {
+     "title": "Käsien metsä",
+     "text": "Kaikki nostavat kätensä: kuvassa on yhtä aikaa suosionosoitus ja vala. Muisti on siivonnut. Äänestys puheen jälkeen oli tiukka, ja silminnäkijät kertoivat viimeisten sanojen jälkeisestä syvästä hiljaisuudesta pikemmin kuin hurraahuudoista."
+    },
+    {
+     "title": "Mies joka ei liiku",
+     "text": "Vasemmalla istuu mies violetissa viitassa käsi pöydällä ja suu kiinni. Kaiken innostuksen keskellä vain hän on paikallaan. Taiteilija tarvitsi hänet: liike näyttää voimakkaammalta sellaisen vieressä, joka ei siihen yhdy."
+    },
+    {
+     "title": "Paperi pöydällä",
+     "text": "Erään edustajan käden alla on arkki, jonka ensimmäinen sana näyttää olevan ”Resolved”, päätetty. Henry puolusti näet esitystä: Virginian piti ryhtyä puolustuskuntoon. Kuva muistaa, että huuto oli ensin perustelu äänestystä varten."
+    },
+    {
+     "title": "Pöytäkirja jota ei ollut",
+     "text": "Pöytää vasten seisoo paksuja papereita, joissa lukee ”Proceedings of the Virginia Assembly”. Ne antavat ymmärtää, että kaikki kirjattiin. Todellisuudessa puheesta ei pidetty pöytäkirjaa. Siteeraamamme tekstin kokosi William Wirt, ja se painettiin 1817."
+    },
+    {
+     "title": "Kirkosta tehty palatsi",
+     "text": "Katso ylös: pylväitä, punainen esirippu, lehteri täynnä katsojia. Kokous pidettiin yksinkertaisessa puukirkossa Richmondissa, nykyisessä St. John'sissa. Sata vuotta myöhemmin kansakunnan synty tuntui vaativan suuremman näyttämön."
+    }
+   ],
+   "closing": "Kuvateksti kutsuu sanoja ”vallankumouksen sotahuudoksi”. Painokuva ei näytä vuoden 1775 päivää vaan sen, mitä amerikkalaiset halusivat siitä muistaa 1876. Sama pätee tekstiin."
+  },
+  "lesson_s_hortensia": {
+   "title": "Hortensia, Robinet Testard",
+   "intro": "Hortensia puhui Roomassa vuonna 42 eaa. Ranskalaisen ruhtinashovin maalari Robinet Testard kuvitteli hänet noin 1490 Boccaccion kuuluisista naisista kertovan kirjan käännökseen. Hän pukee roomalaiset vaatteisiin, joita näki joka päivä.",
+   "details": [
+    {
+     "title": "Ylös katsovat kasvot",
+     "text": "Hän nostaa leukansa ylhäällä olevia miehiä kohti, ja poskea värittävät hienot punaiset viivat. Suu on hieman auki: hän puhuu. Maalari antaa hänelle kohtauksen selkeimmän profiilin, jotta tiedämme, kenen kuva tämä on."
+    },
+    {
+     "title": "Kädet jotka perustelevat",
+     "text": "Kaksi suurta avointa kättä näkyy paljasta muuria vasten kuvan keskellä. Toisesta näkyy kämmen. Keskiajan kuvissa puhuvat kädet, ja tämä ele kuuluu asiansa esittäjälle. Hänellä ei ole papereita eikä asetta."
+    },
+    {
+     "title": "Kolme miestä muurilla",
+     "text": "He ovat triumviraatti, Rooman kolme herraa. Viisto kaide nostaa heidät naisten yläpuolelle, ja he katsovat alas. Silti he ahtautuvat nurkkaan ja puristavat reunaa sormillaan. Vallan paikka näyttää epämukavammalta kuin paikka alhaalla."
+    },
+    {
+     "title": "Käsi suulla",
+     "text": "Kolmas mies pitää kättä suunsa edessä. Hämmästys, nolous, kuiskattu huomautus? Maalari ei kerro. Puhuvan naisen vierelle hän on pannut vaikenevan mahtimiehen, ja niin kävikin: heidän oli osittain annettava periksi."
+    },
+    {
+     "title": "Naiset hänen takanaan",
+     "text": "Kaksi muuta naista seisoo oviaukossa, osin suuren sinisen päähineen peitossa. He edustavat niitä neljäätoistasataa, joita uhkasi vero. Toinen näyttää huolestuneelta, silmien ympärillä on harmaata varjoa, toinen on tyyni. Hortensia ei ole yksin."
+    },
+    {
+     "title": "Läpi kuultava kirjoitus",
+     "text": "Katso harmaata muuria: siinä on kirjainrivejä, jotka kulkevat väärinpäin. Se ei ole piirtokirjoitus. Pergamentin toisen puolen teksti kuultaa läpi viiden vuosisadan jälkeen. Kuva on kirjan sivu, ja tarina on kirjaimellisesti sen takana."
+    }
+   ],
+   "closing": "Kärpännahka ja puvut ovat väärin Roomaan, mutta asetelma on oikein: valta ylhäällä, nainen alhaalla ja välissä vain hänen kätensä ja äänensä. Puuttuu Forum ja sen väkijoukko."
+  },
+  "lesson_s_luther": {
+   "title": "Luther, Lucas Cranach",
+   "intro": "Lucas Cranach, Saksin hovimaalari, asui samassa kaupungissa kuin Luther ja tunsi hänet hyvin. Hän kaiversi kuvan 1520, muutama kuukausi ennen Wormsin valtiopäiviä. Kerrankin meillä on puhujan kasvot elävästä mallista ja lähes puheen ajalta.",
+   "details": [
+    {
+     "title": "Silmät kulmien alla",
+     "text": "Silmät ovat syvällä voimakkaan poimun alla ja katsovat ohitsemme. Cranach ei imartele: posket ovat kuopalla ja luut näkyvät. Tässä on 36-vuotias mies, joka paastoaa ja tekee liikaa työtä. Myöhemmin Saksa tunsi paljon tukevamman Lutherin."
+    },
+    {
+     "title": "Hiusrengas",
+     "text": "Päälaki on ajeltu, ja lyhyiden kiharoiden seppele kiertää sitä. Se on tonsuuri, munkin merkki. Vuonna 1520 Luther hyökkää jo painetussa sanassa paavia vastaan, mutta hänellä on yhä sen veljeskunnan tukka ja puku, jonka hän jättää."
+    },
+    {
+     "title": "Suljettu suu",
+     "text": "Huulet ovat lujat, suupieli hieman kireä. Niiden ympärille Cranach panee pieniä pisteitä ja lyhyitä kaaria, ja iho näyttää elävältä. Tämä suu pyytää päivän miettimisaikaa ja kieltäytyy sitten perumasta mitään."
+    },
+    {
+     "title": "Lähes tyhjä kaapu",
+     "text": "Väljä huppu ja olkapäät on tuskin piirretty: ääriviiva, muutama varjo, muu paljasta paperia. Kaikki työ on pantu päähän. Suuri vaalea kangasmassa on kuin rintakuvan jalusta, ja kasvot näyttävät sen yllä tummemmilta ja kiihkeämmiltä."
+    },
+    {
+     "title": "Kahden kuvan kilpa",
+     "text": "Latinankielinen teksti sanoo, että Luther ilmaisee itse mielensä ikuisen kuvan, Lucas vain hänen kuolevaiset kasvonsa. Taiteilija kumartaa sirosti: jos haluat oikean muotokuvan, lue kirjat. Alla on M D XX, 1520."
+    },
+    {
+     "title": "Haamu marginaalissa",
+     "text": "Otsan vasemmalla puolella on irrallisia viivoja: vino veto, muutama kihara. Se ei ole likaa. Cranach näyttää kokeilleen pientä päätä samalle kuparilevylle ja hanganneen sen pois, muttei kokonaan. Hänen merkkinsä, siivekkään käärmeen, luona näemme hänet työssä."
+    }
+   ],
+   "closing": "Ehkä muotokuva näytti liian itsepäiseltä: pian ilmestyi toinen versio, lempeämpi Luther kirja kädessä. Tämä on lähempänä Wormsia, laiha mies yksin vakaumuksensa kanssa."
+  },
+  "lesson_s_michel": {
+   "title": "Louise Michel vankilassa",
+   "intro": "Ernest Appert kuvasi Pariisin kommuunin vankeja Versailles'ssa 1871 viranomaisille ja myyntiin. Louise Michel oli 41-vuotias ja odotti oikeudenkäyntiään. Muotokuva otettiin enintään muutama kuukausi ennen kuin hän uhmasi tuomareitaan.",
+   "details": [
+    {
+     "title": "Katse",
+     "text": "Vartalo on käännetty sivulle, mutta silmät palaavat meihin. Ne ovat vaaleat, avoimet ja vakaat, alla varjot. Hän ei laske niitä eikä rukoile. Niin kuin hän katsoo kameraan, hän katsoo sotaoikeuden upseereihin."
+    },
+    {
+     "title": "Avoimet hiukset",
+     "text": "Hiukset riippuvat olkapäille epätasaisina ja takkuisina. Vuonna 1871 säädyllinen nainen pani hiuksensa ylös. Vankila voi selittää asian, mutta kuvan ostajille se todisti villin luonteen. Me luemme samasta yksityiskohdasta vapauden."
+    },
+    {
+     "title": "Ristityt kädet",
+     "text": "Käsivarret ovat ristissä vartalon edessä, toinen käsi avoinna kyynärpään alla. Siinä on lepo ja kieltäytyminen samalla kertaa. Oikeudelle hän sanoi: ”En halua puolustautua.” Mikään kuvassa ei sano sitä paremmin kuin nämä kädet."
+    },
+    {
+     "title": "Opettajan puku",
+     "text": "Nappirivi, hiukan pitsiä kaulassa, pieni koru rinnassa: hän on pukeutunut yksinkertaisesti mutta huolella. Louise Michel oli opettaja Montmartrella. Puku muistaa opettajan, teksti puhuu vain rikollisesta."
+    },
+    {
+     "title": "Musteella kirjoitetut sanat",
+     "text": "Kuvan alle joku on kirjoittanut ”chef des incendiaires”, tuhopolttajien johtaja. Kommuunin viimeisinä päivinä Pariisi paloi, ja huhu syytti naisia. Muotokuvassa ei näy tulta. Koko syytös on käsialassa."
+    },
+    {
+     "title": "Tuolin kulma",
+     "text": "Hänen takanaan näkyy tavallisen tuolin selkänoja paljasta seinää vasten. Ei verhoa, ei pylvästä, ei studion kalusteita. Näin kuvataan poliisin papereihin, ja Appertin tiedetään koonneen tällaisista muotokuvista väärennettyjä kohtauksia kommuunista."
+    }
+   ],
+   "closing": "Kuvan piti näyttää syyllinen. Koska hän kohtaa linssin pelotta, siitä on tullut sankarittaren muotokuva. Hän pyysi kuolemaa, ja tuomarit lähettivät hänet Uuteen-Kaledoniaan."
+  },
+  "lesson_s_mirabeau": {
+   "title": "Mirabeau, Alexandre-Évariste Fragonard",
+   "intro": "Kohtaus tapahtui 23. kesäkuuta 1789. Fragonard, kuuluisan maalarin poika, maalasi sen noin 1830, juuri uuden vallankumouksen jälkeen. Uusi parlamentti halusi silloin saliinsa maalauksen täsmälleen tästä hetkestä, ja useat taiteilijat kilpailivat.",
+   "details": [
+    {
+     "title": "Mies vasemmalla",
+     "text": "Mirabeau kohoaa penkkien yläpuolelle mustissa, käsivarsi suorana kuin puomi. Fragonard ei pane häntä keskelle vaan reunaan, vaaleaa seinää vasten, joka leikkaa profiilin esiin. Eleen on ylitettävä koko sali."
+    },
+    {
+     "title": "Valkopukuinen lähetti",
+     "text": "Vastapäätä seisoo vaaleassa viitassa kuninkaan lähettämä markiisi Dreux-Brézé. Hänkin ojentaa kätensä. Kaksi elettä vastaa toisilleen väen päiden yli. Hänellä on hienompi puku ja valo, mutta kukaan ei enää tottele."
+    },
+    {
+     "title": "Valonsäde",
+     "text": "Valonsäde halkoo salin oikealta ylhäältä vasemmalle alas. Se kulkee kuninkaan lähetin ohi ja päättyy edustajien puolelle. Ehkä maalari halusi valon valitsevan puolensa. Ainakin se saa väittelyn näyttämään ukonilmalta."
+    },
+    {
+     "title": "Tumma muoto ikkunan edessä",
+     "text": "Suuren puolipyöreän ikkunan peittää musta möhkäle, jonka päällä on jotakin kruunun näköistä. Luultavasti se on valtaistuimen katos vastavalossa. Kuningas on lähtenyt: hänen paikkansa on nyt varjo päivän edessä."
+    },
+    {
+     "title": "Hattuja, penkkejä, jalkoja",
+     "text": "Etualalla kaikki liikkuu: yksi mies nojautuu taaksepäin ja heiluttaa hattuaan, toiset kääntyvät tai kiipeävät penkkien yli. Sivellin on nopea ja monet kasvot keskeneräisiä. Kolmannen säädyn oli määrä pukeutua mustaan, ja mustasta tulee voimaa."
+    },
+    {
+     "title": "Pienet todistajat",
+     "text": "Ylhäällä pylväiden välissä pari hyvin pientä hahmoa katsoo alas. Ne näyttävät salin koon, ja maalari tekee siitä jättimäisen. Ne muistuttavat myös, että väki seurasi väittelyjä: täällä sanottu oli Pariisin kaduilla samana iltana."
+    }
+   ],
+   "closing": "Mirabeaun vastauksesta on eri versioita. Maalaus välttää ongelman, sillä siinä ei ole sanoja. Se säilyttää ainoan, mistä kaikki ovat samaa mieltä: mies nousi, ojensi kätensä eikä lähtenyt."
+  },
+  "lesson_s_napoleon": {
+   "title": "Jäähyväiset Fontainebleaussa, Vernet",
+   "intro": "Napoleon jätti hyvästit 20. huhtikuuta 1814. Horace Vernet maalasi kohtauksen 1825, yksitoista vuotta myöhemmin, kun kuninkaat olivat palanneet ja trikolori oli Ranskassa kielletty. Monelle silloiselle ostajalle kuva oli kotona pidettävä muisto.",
+   "details": [
+    {
+     "title": "Kahdet kasvot vierekkäin",
+     "text": "Kenraali Petit pitää Napoleonia vyötäisiltä, ja hänen harmaa päänsä melkein koskettaa keisarin päätä. Toiset kasvot ovat liikuttuneet, toiset kuin kivestä. Napoleon ei katso häneen vaan jo lippuun. Yhdessä miehessä hän syleilee kaikkia muita."
+    },
+    {
+     "title": "Avoin käsi",
+     "text": "Keisarin vasen käsivarsi kulkee kuvan keskeltä ja päättyy avoimeen käteen. Se pyytää lippua, ja samalla se luopuu jostakin. Koko puhe on tässä siirtymässä sanasta eleeseen: hän ei voi syleillä kaikkia, joten hän suutelee kotkaa."
+    },
+    {
+     "title": "Kotka ja kolme väriä",
+     "text": "Tangon päässä kiiltää pieni kullattu kotka, jollaisen Napoleon antoi jokaiselle rykmentille. Sen alla silkki on raskas kultakirjaimista. Vuonna 1825 kuninkaan lippu oli valkoinen, ja kolmen värin maalaaminen näin selvästi oli poliittinen teko."
+    },
+    {
+     "title": "Sotilas joka peittää silmänsä",
+     "text": "Lipunkantaja pitää tankoa toisella kädellä ja peittää kasvonsa toisella. Kaartin krenatöörin ei pitänyt itkeä koskaan. Vernet ei näytä kyyneleitä, ja juuri siksi ne tuntuvat voimakkaammilta."
+    },
+    {
+     "title": "Hattu maassa",
+     "text": "Musta hattu lojuu yksin pölyssä tyhjässä tilassa edessämme. Luultavasti se putosi kenraalilta, kun hän syöksyi eteenpäin, sillä hän on paljain päin. Pieni epäjärjestys juhlamenoissa kertoo, ettei tunnetta ollut suunniteltu."
+    },
+    {
+     "title": "Punainen takki reunassa",
+     "text": "Äärimmäisenä oikealla seisoo mies punaisessa brittiunivormussa, tumma side päässä. Liittolaiset olivat lähettäneet upseereita saattamaan Napoleonin Elballe. Britti Neil Campbell oli juuri haavoittunut päähän. Perhekohtauksen keskellä on siis vartija."
+    }
+   ],
+   "closing": "Maalaus on tehnyt legendan hyväksi yhtä paljon kuin puhe. Se vaikenee tappiosta, kuolleista ja uupuneesta maasta. Alle vuotta myöhemmin lähtevä mies tuli takaisin."
+  },
+  "lesson_s_pericles": {
+   "title": "Perikles puhuu, Philipp von Foltz",
+   "intro": "Puhe pidettiin talvella 431/430 eaa. Münchenläinen maalari Philipp von Foltz kuvitteli sen 1852, ja me näemme hänen taulustaan otetun valokuvan, jota myytiin noin kaksikymmentäviisi vuotta myöhemmin. Kolme aikaa on päällekkäin, ja meidän on neljäs.",
+   "details": [
+    {
+     "title": "Kypärä ja käsivarsi",
+     "text": "Perikles seisoo muita ylempänä, toinen käsi heitettynä väen ylle ja toinen rinnalla. Kypärä tulee antiikin rintakuvista, joissa hänellä on se aina. Plutarkhoksen mukaan taiteilijat peittivät sillä hänen epätavallisen pitkän päänsä."
+    },
+    {
+     "title": "Kaupunki perusteluna",
+     "text": "Väkijoukon takana kohoaa Akropolis suurine portteineen, Parthenon ja pronssinen Athene keihäineen. Puheessaan Perikles ylistää kaupunkia ennen kuolleita. Maalari tekee siitä tilaa: käsi osoittaa suoraan rakennuksiin."
+    },
+    {
+     "title": "Ne jotka eivät ole samaa mieltä",
+     "text": "Vasemmalla tummaviittainen mies osoittaa käsi ojossa. Toiset kurtistavat kulmiaan, ja sotilas nostaa kätensä. Kaikki eivät ihaile häntä. Sota oli hänen politiikkaansa, ja moni syytti häntä siitä. Foltz maalaa väittelyn, ei juhlamenoa."
+    },
+    {
+     "title": "Kuulijat oikealla",
+     "text": "Täällä ei kukaan huuda. Yksi mies nojaa leukaansa käteen, toinen pitää kädet ristissä, seppelepäinen nuorukainen istuu puolialasti portailla. Asennoilla maalari näyttää kaikki kuuntelemisen tavat: punnita, epäillä, haaveilla."
+    },
+    {
+     "title": "Jättimäiset kasvot",
+     "text": "Alhaalla vasemmalla on valtava marmoripää, vieressä mies taltan kanssa. Parthenonin veistäjät työskentelevät keskellä yleisöä. Tyhjät silmät katsovat kuvasta ulos elävien päiden yli, ja pää on suurempi kuin kukaan heistä."
+    },
+    {
+     "title": "Koruja maassa",
+     "text": "Polvistunut mies työntää kätensä valkoiseen astiaan ja nostaa helminauhan. Ympärillä on kankaita, astioita ja aarteita. Maalari ei selitä niitä. Ne kuitenkin keräävät valoa ja muistuttavat, että kaupunki oli rikas ja sen liittolaiset maksoivat."
+    }
+   ],
+   "closing": "Etsi kuolleita: ei ole arkkua, eikä kukaan itke. Hautajaiset pidettiin yleisellä hautausmaalla muurien ulkopuolella. Foltz säilytti Ateenan kunnian ja jätti pois puheen syyn."
+  },
+  "lesson_s_robespierre": {
+   "title": "Robespierre noin 32-vuotiaana",
+   "intro": "Tuntematon taiteilija maalasi muotokuvan noin 1790, lähellä 30. toukokuuta 1791 pidettyä puhetta kuolemanrangaistusta vastaan. Robespierre oli kolmissakymmenissä oleva Arrasin edustaja. Nähdäksemme hänet kuten silloin on hetkeksi unohdettava, mitä myöhemmin tapahtui.",
+   "details": [
+    {
+     "title": "Hienoinen hymy",
+     "text": "Suupielet nousevat hiukan, ja silmät kohtaavat omamme tarkkaavaisina. Valo on lempeä. Etsimme näistä kasvoista terrorin miestä emmekä löydä. Se on muotokuvan opetus: kasvot eivät ennusta tulevaisuutta."
+    },
+    {
+     "title": "Puuteroidut hiukset",
+     "text": "Hiukset on kiharrettu sivuilta ja puuteroitu valkoisiksi, ja osa niistä sulautuu tummaan taustaan. Robespierre piti huolitellun tyylinsä loppuun asti, vaikka moni vallankumouksellinen luopui siitä. Viholliset nauroivat siisteydelle. Hänelle se oli kuria."
+    },
+    {
+     "title": "Rakkaudella maalattu kaulaliina",
+     "text": "Valkoinen kangas on solmittu suurelle rusetille ja laskeutuu poimuina. Maalari seuraa jokaista taitetta, ja se on kuvan kirkkain ja vapain kohta. Edustaja eli palkkiollaan ja omisti vähän vaatteita, mutta niiden piti olla moitteettomat."
+    },
+    {
+     "title": "Raitoja raitojen päällä",
+     "text": "Takissa on ohuita ruskeita raitoja, liivissä keltaisia ja tummia, ja kauluskäänteet ovat hyvin leveät. Se on vuoden 1790 uusinta muotia. Vallankumouksella ei ollut vielä univormua, ja ankara asianajaja pukeutuu tyylikkään nuorukaisen tavoin."
+    },
+    {
+     "title": "Ei mitään ympärillä",
+     "text": "Tausta on pelkkää ruskeaa varjoa: ei kirjaa, ei kirjoituspöytää, ei puhetta kädessä. Useimmat edustajat halusivat kuvaan työvälineensä. Tässä on vain ihminen, ja raskas kultakehys suurentaa hiljaisuutta hänen ympärillään."
+    }
+   ],
+   "closing": "Kehyksen nuorukainen pyysi, ettei valtio koskaan tappaisi. Kolme vuotta myöhemmin hän oli lähettänyt monia giljotiinille ja kuoli siihen itse 28. heinäkuuta 1794. Muotokuva tuntee vasta ensimmäisen lauseen."
+  },
+  "lesson_s_seattle": {
+   "title": "Päällikkö Seattle, E. M. Sammis",
+   "intro": "Tämä on ainoa tunnettu valokuva päälliköstä, joka antoi kaupungille nimensä. E. M. Sammis otti sen studiossaan Seattlessa 1864, kymmenen vuotta puheen jälkeen ja kaksi vuotta ennen vanhuksen kuolemaa. Kaikki muu hänestä on kulkenut toisten käsien kautta.",
+   "details": [
+    {
+     "title": "Suljetut silmät",
+     "text": "Silmät ovat kiinni tai melkein. Ehkä hän räpäytti, ehkä valo oli liian voimakas: emme tiedä. Se häiritsi ihmisiä niin, että myöhempiin kopioihin maalattiin avoimet silmät. Hänen kasvojaan korjattiin jälkikäteen aivan kuin hänen sanojaan."
+    },
+    {
+     "title": "Kädet",
+     "text": "Kädet ovat päällekkäin, suuret ja uurteiset. Asento on yksinkertainen, ilman kohotettua leukaa tai sulkia, joita asiakkaat päälliköltä odottivat. Hän johti suquamisheja ja duwamisheja, kansoja, jotka elivät kanooteista, kalasta ja suurista puutaloista."
+    },
+    {
+     "title": "Punottu hattu",
+     "text": "Sylissä on leveä kartiohattu, niin hienosti punottu, että renkaita voi seurata. Tällaiset juurista tai kaarnasta tehdyt hatut pitivät rannikon sateen loitolla. Se on kuvan tarkin esine, ja se kumoaa väärän puheen preeriabiisoneineen."
+    },
+    {
+     "title": "Studion pylväs",
+     "text": "Vasemmalla näkyvät vaalea pylväs ja jalusta ovat tavallista valokuvastudion rekvisiittaa. Niiden piti tuoda klassista arvokkuutta. Hatun ja peitteen vieressä ne näyttävät lainatuilta kuin ne juhlavat 1800-luvun lauseet, jotka pantiin hänen suuhunsa."
+    },
+    {
+     "title": "Verho",
+     "text": "Tumma raidallinen verho sulkee oikean puolen kuin teatterissa. Valokuvaaja järjesti näyttämön asiakkailleen, jotka ostivat kuvia tunnetuista ihmisistä. Vanhus istuu hiukan sivussa, kärsivällisesti, kulisseissa, jotka eivät ole hänen."
+    }
+   ],
+   "closing": "Yksi ainoa kuva, retusoitu. Yksi ainoa puhe, kirjoitettu uudelleen ainakin kolmesti. Valokuva ei voi kertoa, mitä hän sanoi 1854. Mutta se antaa sen, mikä kuuluisalta lainaukselta puuttuu: todellisen miehen todellisesta paikasta."
+  },
+  "lesson_s_socrates": {
+   "title": "Sokrateen kuolema, David",
+   "intro": "David maalasi tämän Pariisissa 1787, kaksi vuotta ennen vallankumousta ja yli kaksituhatta vuotta tapahtuman jälkeen. Näemme Sokrateen viimeisen hetken, noin kuukausi sen oikeudenkäynnin jälkeen, jossa hän piti oppitunnin puheen. Lähteenä on Platonin dialogi Faidon.",
+   "details": [
+    {
+     "title": "Kohotettu sormi",
+     "text": "Sokrates opettaa yhä. Platonin mukaan hän vietti viimeisen päivänsä perustellen, ettei sielu kuole, ja sormi osoittaa ylös. David antaa seitsemänkymmenvuotiaalle urheilijan rinnan: jo ruumis sanoo, ettei häntä ole voitettu."
+    },
+    {
+     "title": "Rako maljan yllä",
+     "text": "Toinen käsi on avoinna myrkkymaljan yllä mutta ei vielä kosketa sitä. Hän ei edes katso siihen. Koko maalaus kääntyy näiden muutaman tumman senttimetrin varassa. Hän ottaa kuoleman niin kuin pöydältä otetaan jotakin kesken puheen."
+    },
+    {
+     "title": "Mies joka ei voi katsoa",
+     "text": "Punapukuinen nuori mies on tuonut myrkyn. Hän ojentaa maljan, kääntää selkänsä ja peittää silmänsä. Vankilan palvelija itkee, ja tuomittu on tyyni. David antaa hänelle kuvan voimakkaimman värin."
+    },
+    {
+     "title": "Platon, vanhana ja poissaolevana",
+     "text": "Vuoteen päässä istuu harmaapukuinen vanhus pää painuksissa, vieressään kirjakäärö ja mustepullo: Platon. Oikeasti hän oli noin 28-vuotias ja kirjoittaa olleensa sinä päivänä sairas. David maalaa kirjoittajan, joka tulee muistamaan."
+    },
+    {
+     "title": "Käsi reidellä",
+     "text": "Vanha ystävä Kriton pitää Sokrateesta kiinni reidestä ja katsoo ylös häneen. Hän oli tarjoutunut järjestämään paon, mutta Sokrates kieltäytyi. Ote on viimeinen yritys pidätellä häntä. Takana muut peittävät kasvonsa."
+    },
+    {
+     "title": "Perhe portaissa",
+     "text": "Kaukana holvin takana pieniä hahmoja nousee portaita, ja yksi kääntyy katsomaan. Siellä on perhe, joka lähetettiin pois, jottei itku häiritsisi keskustelua. Lähes kaikilta se jää huomaamatta: filosofin kotiväki on maalattu yksityiskohdaksi."
+    }
+   ],
+   "closing": "Lattialla on avattu kahle: hän on jo vapaa, maalaus sanoo. Se tekee hänestä marmorisankarin. Oikeudenkäynnin Sokrates oli kömpelömpi ja hauskempi mies, joka toisti, mitä ei tiennyt."
+  },
+  "lesson_s_tariq": {
+   "title": "Tariq Theodor Hosemannin silmin",
+   "intro": "Theodor Hosemann oli berliiniläinen kuvittaja 1800-luvun puolivälissä. Hän ei ollut nähnyt Tariqin kuvaa, sillä sellaista ei ole: heitä erottaa yli yksitoista vuosisataa. Hän antoi lukijoille, mitä nämä odottivat itämaiselta valloittajalta: väriä ja jaloutta.",
+   "details": [
+    {
+     "title": "Kypärä teatterista",
+     "text": "Kaksi kultaista siipeä kohoaa turbaaniin kiedotusta kypärästä. Mitään sellaista ei tunneta vuoden 711 armeijasta. Hosemann sekoittaa antiikin sankarin, ritarin ja näyttämön itämaat. Puku kertoo 1800-luvun Berliinistä, ei Pohjois-Afrikasta."
+    },
+    {
+     "title": "Käyrä miekka",
+     "text": "Kohotettu terä on kuvan pisin viiva ja vie katseen ulos kuvasta. Käyrä sapeli on eurooppalaisten kuvien tavallinen itämaiden merkki. Vuonna 711 arabien ja berberien miekat olivat suoria. Käyrät yleistyivät vuosisatoja myöhemmin."
+    },
+    {
+     "title": "Kilpi kuin aurinko",
+     "text": "Pyöreä kilpi on kirkkain kohta lähes kuvan keskellä. Taiteilija käytti tekniikkaa taitavasti: rakeista mustaa liitua varjoihin ja sen päälle tasaisia värejä, keltaista, punaista ja vihreää. Metalli näyttää kiiltävän, vaikka paperi on mattaa."
+    },
+    {
+     "title": "Hevonen joka kumartaa",
+     "text": "Hevonen kaartaa kaulansa ja kantaa päätään alhaalla kulta- ja punatupsujen alla. Se kävelee hitaasti, kun ratsastaja tekee suuren eleensä. Paraatiaskel tulee kuninkaiden ratsastajamuotokuvista, jotka jokainen eurooppalainen taiteilija osasi ulkoa."
+    },
+    {
+     "title": "Harmaa armeija",
+     "text": "Hevosen takana sotilaat sulavat siniharmaaksi pölyksi: keihäitä, kypäriä, hevosten selkiä. Hosemann piirtää heidät nopeasti ja lähes värittä. Se nostaa sankarin esiin mutta näyttää myös, miten legenda toimii: yksi nimi jää, muut muuttuvat sumuksi."
+    },
+    {
+     "title": "Kukkuloita, ei merta",
+     "text": "Katso taivaanrantaa: vaaleita kukkuloita reunasta reunaan. Kuuluisan lauseen mukaan meri on takananne, mutta tässä ei ole merta, laivoja eikä salmea. Taiteilija kuvittaa valloittajaa. Ehkä hän ei ollut koskaan lukenut puhetta."
+    }
+   ],
+   "closing": "Kuvalla ja puheella on yhteistä: molemmat syntyivät kauan Tariqin jälkeen ihmisiltä, jotka tarvitsivat sankarin. Kuvan alle painettu yksi sana, ”Tarik”, on ainoa, mikä sitoo hahmon mieheen."
+  },
+  "lesson_s_vieira2": {
+   "title": "Pyhä Antonius ja kalat, Veronese",
+   "intro": "Veronese maalasi legendan Venetsiassa noin 1580. Vieira saarnasi samasta kertomuksesta Brasiliassa 1654, eikä mikään viittaa siihen, että hän olisi tuntenut taulun. Yhteistä on pyhimys, meri ja temppu: puhutaan kaloille, jotta ihmiset kuulisivat.",
+   "details": [
+    {
+     "title": "Pyhimys taivasta vasten",
+     "text": "Antonius seisoo yksin kalliollaan pilviä vasten. Vartalo taipuu kuin jousi: jalat yhteen suuntaan, käsivarsi toiseen. Kaavun harmaa on taulun köyhin väri, ja se on kaikkein korkeimmalla."
+    },
+    {
+     "title": "Osoittava sormi",
+     "text": "Käsi irtoaa vartalosta ja pysähtyy tyhjän veden ylle. Kaikki taulussa tottelee sitä, kasvot ja käsivarret. Näin tekee puhuja, joka vaihtaa yleisöä: te ette kuuntele, siis puhun niille."
+    },
+    {
+     "title": "Valkoiset liljat",
+     "text": "Valkoinen liljanoksa kohoaa munkin olkapään edestä. Lilja merkitsee puhtautta ja on Antonius Padovalaisen tavallisia tunnuksia. Vuoden 1580 katsojalle kukka oli yhtä selvä kuin kirjoitettu nimi."
+    },
+    {
+     "title": "Värikäs väkijoukko",
+     "text": "Punainen viitta, keltaista, vaaleanpunaista silkkiä, paljas selkä, valkoisia turbaaneja: tässä venetsialainen maalari on kotonaan. Itämaiset vaatteet kertovat kansasta, jolle oikea usko on vieras, kuten asia silloin nähtiin. He kieltäytyivät kuuntelemasta, nyt he tuijottavat."
+    },
+    {
+     "title": "Pimeä puolisko",
+     "text": "Lähes puolet kankaasta on merta, melkein mustaa, pinnalla vaaleita roiskeita. Kaloja on hyvin vaikea löytää, ja värit ovat luultavasti tummuneet ajan mittaan. Se on rohkeaa: saarnan todellinen yleisö on suuri tyhjyys."
+    },
+    {
+     "title": "Toinen munkki",
+     "text": "Väkijoukon takana toinen munkki samassa harmaassa kaavussa katselee, helposti ohitettavissa lehvien seassa. Hän on toveri, joka tietää jo sen, minkä muut vasta huomaavat. Kaukana kaupungin tornit näkyvät valoa vasten."
+    }
+   ],
+   "closing": "Legendassa kalat ovat hyviä ja ihmiset häpeävät. Vieira menee pidemmälle: hänen kalansa syövät toisiaan, suuret pieniä, ja penkeissä istuvat siirtomaaisännät saivat tunnistaa itsensä."
+  },
+  "lesson_s_zola": {
+   "title": "Zolan oikeudenkäynti, Le Monde illustré",
+   "intro": "Sivu on uutiskuva: oikeudenkäynti alkoi 7. helmikuuta 1898, ja numero on päivätty 12. päiväksi. Kuvatekstin mukaan se on ”piirretty paikan päällä”. Olemme salissa ennen kuin Zola 21. helmikuuta luki lausuntonsa valamiehille.",
+   "details": [
+    {
+     "title": "Seisova asianajaja",
+     "text": "Zolan asianajaja Fernand Labori nojautuu eteenpäin ja heittää kätensä tuomareita kohti. Musta kaapu on piirroksen yläosan tummin kohta. Taiteilija antaa hänelle toiminnan: juuri nyt puhuu puolustus, ja kirjailijan on odotettava."
+    },
+    {
+     "title": "Zola kuuntelee",
+     "text": "Kolmesta istuvasta ensimmäinen on tekstissä nimetty Zola: voimakas profiili, lyhyt tumma parta, kädet lähellä kaidetta. Musta neliö hiusten yllä ei ole hänen hattunsa vaan Laborin pitelemä lakki. ”J'accusen” kirjoittaja kuuntelee etunojassa."
+    },
+    {
+     "title": "Kaksi muuta",
+     "text": "Vieressä kuvateksti mainitsee L'Aurore-lehden vastaavan Perrenxin ja johtajan Ernest Vaughanin, jolla on harmaa parta. Syytettynä oli yhtä lailla lehti kuin kirjailija. Se oli painanut avoimen kirjeen noin kolmenasatanatuhantena kappaleena."
+    },
+    {
+     "title": "Pää käden varassa",
+     "text": "Korotetun pöydän ääressä kaapupukuinen mies nojaa poskeaan käteen. Ikävystymistä, väsymystä, epäluuloa? Asianajajan käsi kurottaa näitä suljettuja kasvoja kohti. Oikeus oli päättänyt, ettei itse Dreyfusin juttua saanut mainita, ja tässä on se muuri."
+    },
+    {
+     "title": "Olkapäiden yli",
+     "text": "Sivun alaosa on täynnä selkiä, kaapuja ja asianajajien lakkeja, suurina ja tummina. Malteste panee meidät yleisöön liian matalalle penkille kurkistelemaan. Vuoden 1898 lukija ei katsonut oikeudenkäyntiä ulkoa: hän oli ahdettuna sisään."
+    },
+    {
+     "title": "Väki takana",
+     "text": "Kasvoja on rivi rivin takana seinää vasten, joukossa univormupukuisia vartijoita. Oikeudenkäynti veti suuria joukkoja, ja ulkona huudettiin Zolaa ja juutalaisia vastaan. Piirros jättää melun ulos: täällä kaikki vain katsovat."
+    }
+   ],
+   "closing": "Kuvassa ei ole sitä, josta kaikessa on kyse. Syytön Alfred Dreyfus oli vankina Pirunsaarella eikä tiennyt oikeudenkäynnistä mitään. Zola tuomittiin. Dreyfus vapautettiin syytteistä 1906."
+  },
+  "lesson_truth": {
+   "title": "Sojourner Truth studiossa",
+   "intro": "Muotokuva otettiin Randallin valokuvaamossa noin 1870, lähes kaksikymmentä vuotta Akronin puheen jälkeen. Truth oli silloin yli seitsemänkymmenen. Mikään ei ole sattumaa: hän päätti itse, millaisena näkyi, ja rahoitti kampanjansa myymällä näitä kuvia.",
+   "details": [
+    {
+     "title": "Katse joka ei väisty",
+     "text": "Hän katsoo suoraan linssiin, pää hieman kallellaan, huulet kiinni. Ei hymyä miellyttämään, ei surua liikuttamaan. Sivulta tuleva valo muovaa poskipäät ja otsan uurteet: nämä ovat ihmisen kasvot, eivät aatteen."
+    },
+    {
+     "title": "Valkoinen huivi",
+     "text": "Kuvan kirkkain kohta on huivi, niin valkoinen, että kudos melkein katoaa. Yksinkertaisen myssyn kanssa se tuo mieleen kveekarinaisten puvun. Truth torjui sekä hienot vaatteet että ryysyt: hän näyttäytyy kunniallisena vapaana naisena."
+    },
+    {
+     "title": "Käsi joka teki työtä",
+     "text": "Käsi lepää puvulla, leveä ja suoninen, rystyset vahvat. Truth oli tehnyt maatyötä lapsesta asti, ensin orjana New Yorkin osavaltiossa. Puheen selostuksissa perustelu on sama kuin tämä käsi: olen kyntänyt ja niittänyt, kuka sanoo minua heikoksi?"
+    },
+    {
+     "title": "Todennäköisesti maalattu takka",
+     "text": "Katso hyllyjä, maljakoita ja reunuksen hapsuja: ne ovat litteitä ja hieman sumeita. Luultavasti ne on maalattu taustakankaaseen, joita studioissa usein oli. Se antoi kenelle tahansa kodikkaan salongin yhden valotuksen ajaksi."
+    },
+    {
+     "title": "Tuolin veistetty pää",
+     "text": "Nojatuolin yläreunasta pienet veistetyt kasvot katsovat hänen olkapäänsä yli. Valtaistuinta muistuttava tuoli on studion kaluste, jota kaikki asiakkaat käyttivät. Se tuo arvokkuutta: hän on se, joka ottaa vastaan, ei se, joka palvelee."
+    }
+   ],
+   "closing": "Varhaisempien muotokuvien alle hän painatti: ”Myyn varjoa elättääkseni ruumiin.” Hän ei osannut kirjoittaa, ja toiset kirjoittivat hänen puheensa uusiksi. Omasta kuvastaan hän piti kiinni itse."
+  },
+  "lesson_s_roosevelt": {
+   "title": "Roosevelt Pariisissa 1910",
+   "intro": "Pariisi, 21. huhtikuuta 1910. Edellisvuonna presidentin tehtävän jättänyt Theodore Roosevelt on Euroopan-kiertueella. Rol-toimiston kuvaaja tallentaa autolähdön kaksi päivää ennen Sorbonnen luentoa, jossa hän ylisti miestä areenalla.",
+   "details": [
+    {
+     "title": "Miehet portailla",
+     "text": "Kolme silinterihattuista miestä tummissa takeissa tulee talosta. Kuvateksti mainitsee Rooseveltin muttei kerro, kuka hän on. Kukaan ei poseeraa eikä katso meihin: tämä on lehtikuva, otettu niinä muutamana sekuntina, jotka mahtuvat oven ja auton väliin."
+    },
+    {
+     "title": "Takki jossa on kaksi nappiriviä",
+     "text": "Tälläkin miehellä on silinteri, mutta kaksi kiiltävien nappien riviä paljastaa hänet: se on palvelijan livree. Hän seisoo auton avoimen oven vieressä valmiina sulkemaan sen. Nopealla silmäyksellä palvelija ja vieras näyttävät samalta."
+    },
+    {
+     "title": "Kuljettaja ratin yllä",
+     "text": "Kuljettaja kumartuu ratin ylle hallintalaitteiden kimpussa. Matkustajilla on suljettu koppi ja pehmustettu nahka, hänen oma paikkansa on taivasalla. Auton kori jäljittelee yhä hevosvaunuja suuria sivulyhtyjä myöten."
+    },
+    {
+     "title": "Kasvoja lasin takana",
+     "text": "Kolme miestä valkoisissa paidanrinnuksissa ja tummissa takeissa katselee tasanteelta lasikuistin takaa. He ovat luultavasti talon palvelusväkeä. Entinen presidentti otetaan vastaan kuin valtionpäämies, ja väki on tullut katsomaan hänen lähtöään."
+    },
+    {
+     "title": "Vartija ja sumea juova",
+     "text": "Univormupukuinen mies, lippalakki päässä ja valkoinen hansikas kädessä, seisoo vasemmassa kulmassa. Hänen poikkinsa kulkeva tumma pystyjuova on jotakin aivan linssin lähellä. Se viittaa siihen, että kuvaaja työskenteli esteen, ehkä portin, takaa."
+    },
+    {
+     "title": "Halkeama lasissa",
+     "text": "Koko kuvan poikki kulkevaa mustaa viivaa ei ollut kadulla. Kuva otettiin lasilevylle, ja lasi on haljennut. Alareunan tummassa marginaalissa ovat numerot ja käsiala, joilla toimisto arkistoi levyn."
+    }
+   ],
+   "closing": "Kuvassa on seremoniaa: kiillotettuja portaita, ovimattoja, palvelijoita. Luento ylisti päinvastaista, pölyn, hien ja veren tahrimia kasvoja. Sen lauseen sanoja matkusti hyvin mukavasti."
+  },
+  "lesson_s_pankhurst": {
+   "title": "Emmeline Pankhurst 1913",
+   "intro": "Chicagolaisen Matzenen studiomuotokuva on päivätty marraskuuhun 1913: samassa kuussa Emmeline Pankhurst puhui Hartfordissa Connecticutissa. Hän oli viisikymmentäviisivuotias, Britanniassa kolmeksi vuodeksi pakkotyöhön tuomittu ja vapaana vain väliaikaisesti.",
+   "details": [
+    {
+     "title": "Tasainen katse",
+     "text": "Vartalo on sivuttain, mutta pää kääntyy meihin. Huulet ovat kiinni, eikä hän hymyile. Vasemmalta tuleva pehmeä valo näyttää hienot juonteet silmien ympärillä. Hän ei ano eikä uhkaa, ja puheessa on sama tyyneys."
+    },
+    {
+     "title": "Pitsiä, ei panssaria",
+     "text": "Ajan lehdet piirsivät suffragetit mielellään kimeinä ja epänaisellisina. Hän näyttää päinvastaista: kuvioitua pitsiä, ohuet hihat, siistit rivit pieniä tummia nappeja. Huolellinen pukeutuminen oli sekin vastaus pilakuvalle."
+    },
+    {
+     "title": "Lepäävät kädet",
+     "text": "Kädet ovat rennosti sylissä ja pitelevät jotakin pientä ja tummaa, josta on vaikea saada selvää. Pitkä nauha vaaleine helmineen vie katseen niihin. Mikään ei kerro, että kädet kuuluvat naiselle, joka on ollut vankilassa nälkälakossa."
+    },
+    {
+     "title": "Tuoli kuin valtaistuin",
+     "text": "Korkea selkänoja, kierretyt tolpat ja veistetyt lehdet kuuluvat vanhan tyylin tuoliin, tavalliseen studiokalusteeseen. Sen tumma massa kehystää hänet yhdeltä puolelta ja antaa hänelle tuomarin ryhdin, ei vangin."
+    },
+    {
+     "title": "Tyhjä huone",
+     "text": "Oikealla on vain pilvimäinen taustakangas ja vaalea paneeliseinä, molemmat epäteräviä. Ei lippua, ei nauhaa, ei iskulausetta. Ilman kuvatekstiä et arvaisi hänen asiaansa: kaikki on jätetty kasvojen varaan."
+    }
+   ],
+   "closing": "Hartfordissa hän sanoi olevansa sotilas, joka on poistunut taistelukentältä. Muotokuva näyttää hänen strategiansa toisen puolen: kunnianarvoisan rouvan, jota oli vaikea kuvitella selliin."
+  },
+  "lesson_s_unamuno": {
+   "title": "Unamuno vuonna 1925",
+   "intro": "Pariisilainen kuvatoimisto Meurisse kuvasi Miguel de Unamunon 1925. Hän oli noin kuusikymmenvuotias ja maanpaossa arvosteltuaan Primo de Riveran diktatuuria. Kuvan ja Salamancan juhlatilaisuuden välissä on yksitoista vuotta.",
+   "details": [
+    {
+     "title": "Kaksi pientä ympyrää",
+     "text": "Ohuet pyöreät lasit ovat hyvin tummien silmien edessä. Lieri pitää otsan varjossa, joten valo osuu nenään ja partaan ja silmät katsovat puolihämärästä. Hän katsoo suoraan linssiin ilman merkkiäkään tervetulotoivotuksesta."
+    },
+    {
+     "title": "Kolhittu hattu",
+     "text": "Pehmeää huopaa on nipistetty käsin, eikä painauma ole edes keskellä. Leveä musta muoto on kuvan voimakkain. Se on paljon kävelevän miehen hattu, ei virkamiehen, joka odottaa tervehdyksiä."
+    },
+    {
+     "title": "Kaulus ilman solmiota",
+     "text": "Kaksi valkoista kärkeä on avoinna tumman, kaulaan asti suljetun vaatteen päällä, eikä solmiota ole. Unamuno pukeutui näin vuosikausia, ja häntä verrattiin usein protestanttiseen pappiin. Se oli hänen oma univormunsa, ja hän pysyi siinä."
+    },
+    {
+     "title": "Nappi napin jälkeen",
+     "text": "Seuraa pieniä kiiltäviä nappeja alaspäin: suora, ankara viiva takin leveiden käänteiden välissä. Ei kunniamerkkiä, ei kellonketjua, ei nauhaa. Musta massa saa valkoisen parran ja kauluksen erottumaan entistä enemmän."
+    },
+    {
+     "title": "Kivi hänen takanaan",
+     "text": "Taustalla on muuri suurista lohkareista, joiden saumat ovat syvät. Vaakasuorat viivat kulkevat häntä kohti ja pysähtyvät olkapäihin. Se oli kai vain lähin seinä, mutta se tekee hahmosta hiukan muistomerkin, kulmikkaan ja vaikeasti siirrettävän."
+    }
+   ],
+   "closing": "Kuvassa on mies, joka oli jo tottunut maksamaan sanoistaan. Vuonna 1936 hän ensin tuki sotilaskapinaa ja puhui sitten julkisesti sitä vastaan. Mikään valokuva ei voi näyttää sitä mielenmuutosta."
+  },
+  "lesson_s_gandhi": {
+   "title": "Gandhi kirjoittaa, Nehru kumartuu",
+   "intro": "Bombay, elokuu 1942. Valkolakkinen Jawaharlal Nehru ja Mohandas Gandhi istuvat lattialla kokouksessa, joka hyväksyi Quit India -päätöslauselman, vaatimuksen lähteä Intiasta. Gandhin puhe kuuluu samaan kokoukseen, ja molemmat pidätettiin tuntien sisällä siitä.",
+   "details": [
+    {
+     "title": "Silmät paperissa",
+     "text": "Seitsemänkymmentäkaksivuotias Gandhi ei nosta katsettaan. Lasien ohut sanka kulkee ohimon poikki, ja voimakas valo osuu ajeltuun päähän ja paljaaseen olkapäähän. Täpötäyden kokouksen keskellä hän näyttää olevan yksin arkkinsa kanssa."
+    },
+    {
+     "title": "Kynä ja lehtiö",
+     "text": "Kaikki kuvassa johtaa tänne: molemmat kasvot ovat kääntyneet lehtiöön. Hän pitää kynää pystyssä ja tukee sivuja toisella kädellä polveaan vasten. Emme saa selvää sanastakaan. Valokuva näyttää kirjoittamisen työn, ei viestiä."
+    },
+    {
+     "title": "Valkoinen lakki",
+     "text": "Nehrulla on yksinkertainen taitettu lakki, jonka kansallisen liikkeen kannattajat olivat ottaneet merkikseen. Se tehtiin kotikutoisesta kankaasta, ja sen käyttäminen oli tapa torjua brittiläiset tekstiilit. Tässä valo on polttanut sen lähes puhtaan valkoiseksi."
+    },
+    {
+     "title": "Käsi matolla",
+     "text": "Nehru siirtää painonsa levitetyn käden varaan päästäkseen lähemmäs. Viralliseen muotokuvaan kukaan ei valitsisi tällaista asentoa. Maton kudottu kuvio näkyy sormien välistä: johtajat istuvat maassa kuten kaikki muutkin."
+    },
+    {
+     "title": "Pois rajatut ihmiset",
+     "text": "Reunoilla on hihoja, polvia ja valkoista kangasta mutta ei muita kokonaisia kasvoja. Kuvaaja meni lähelle kahta miestä väkijoukon keskellä. Itse kokous tuhansine kuulijoineen on jätetty ulkopuolelle."
+    },
+    {
+     "title": "Reikä vedoksessa",
+     "text": "Kulman valkoinen ympyrä ei kuulu kohtaukseen. Se näyttää reiältä, joka on lävistetty paperiin arkistointia varten, ja kuvaa kiertää vaalea reuna. Katsomme toimistokappaletta, jota on käsitelty ja säilytetty vuosia."
+    }
+   ],
+   "closing": "Illan kuuluisimmat sanat olivat lyhyet: tee tai kuole. Kuva näyttää, miten hiljaista valmistelu saattoi olla, kaksi miestä ja kynä. Se kätkee jatkon, molempien vankeuden ennen auringonnousua."
+  }
+ }
+}

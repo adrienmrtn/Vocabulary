@@ -27,71 +27,187 @@
  {
   "word": "Lakonisk",
   "level": 1,
-  "definition": "Kort og tørr, med svært få ord.",
-  "etymology": "Etter Lakonia, landskapet rundt Sparta.",
-  "story": "Filip av Makedonia truet Sparta: «Hvis jeg invaderer Lakonia, jevner jeg byen deres med jorden.» Spartanerne svarte med ett ord: «Hvis.»"
+  "definition": "Som sier det nødvendige med svært få ord, ofte tørt og med litt humor.",
+  "etymology": "Av gresk lakonikós, «fra Lakonia», landskapet sør i Hellas der Sparta lå. Spartanerne var kjent for å snakke kort.",
+  "story": "Kong Filip av Makedonia, faren til Alexander den store, truet Sparta: «Hvis jeg går inn i Lakonia, jevner jeg byen deres med jorden.» Spartanerne sendte ett ord tilbake: «Hvis.» Forfatteren Plutark forteller historien flere hundre år senere.",
+  "example": "Hun skrev tre sider, og svaret hans var lakonisk: «Greit.»",
+  "tip": "Brukes om svar, kommentarer og personer. En lakonisk kommentar er kort, men ikke sur: Det ligger nesten alltid en tørr humor i den."
  },
  {
   "word": "Sykofant",
   "level": 1,
-  "definition": "Smisker, angiver.",
-  "etymology": "Av gresk sykophántes, «den som viser fiken».",
-  "story": "I Athen var det en profesjonell angiver. Hvorfor fikenen? Det var grekerne selv uenige om."
+  "definition": "En person som smisker med mektige folk for å få fordeler selv. I oldtidens Athen: en angiver.",
+  "etymology": "Av gresk sykophántes, satt sammen av ordet for «fiken» og ordet for «å vise». Hvorfor akkurat fiken, var grekerne selv uenige om.",
+  "story": "Athen hadde ingen offentlig aktor: Enhver borger kunne trekke en annen for retten. Noen gjorde det til et levebrød og truet rike folk med rettssak hvis de ikke betalte. Dem kalte man sykofanter. Først senere kom ordet til å bety spyttslikker.",
+  "example": "Statsministeren hadde samlet sykofanter rundt seg, og ingen våget å si imot.",
+  "tip": "Et sterkt og nedsettende ord, mest brukt i skrift. I dagligtale sier man spyttslikker eller rævslikker, det siste ganske grovt.",
+  "parts": [
+   {
+    "word": "Sŷkon",
+    "note": "Gresk for «fiken», den søte frukten som var hverdagsmat i Athen."
+   },
+   {
+    "word": "Phaínein",
+    "note": "Gresk for «å vise» eller «å bringe for dagen», som når man melder noen."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Usigelig",
   "level": 1,
-  "definition": "For stor eller for vakker til å sies med ord.",
-  "etymology": "Oversettelse av latin ineffabilis, «som ikke kan sies».",
-  "story": "Ordet ble først brukt om Guds navn, som ikke skulle uttales."
+  "definition": "Så stor, så vakker eller så vond at ord ikke strekker til.",
+  "etymology": "Laget av u-, si og -lig: «som ikke kan sies». Tysk unsäglich og latin ineffabilis er bygd på samme måte.",
+  "story": "I jødisk tradisjon uttaler man ikke Guds navn, som skrives med fire hebraiske bokstaver. Når den som leser høyt, kommer til navnet, sier han Adonaj i stedet, «Herren». Navnet står på siden, alle kan se det, og ingen sier det.",
+  "example": "Da legen smilte, kjente de en usigelig lettelse.",
+  "tip": "Står nesten alltid ved følelser: usigelig glede, usigelig sorg. Det kan også forsterke et annet ord: «usigelig vakker».",
+  "parts": [
+   {
+    "word": "U-",
+    "note": "Forstavelsen snur ordet om, som i uklar og umulig."
+   },
+   {
+    "word": "Si",
+    "note": "Å uttrykke noe med ord."
+   },
+   {
+    "word": "-lig",
+    "note": "Endelsen betyr her «som kan», som i leselig: det som kan leses."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Tungsindig",
   "level": 1,
-  "definition": "Tung i sinnet, dyster.",
-  "etymology": "Av «tung» og «sinn».",
-  "story": "Den gamle legekunsten trodde at svart galle gjorde folk tungsindige: melankoli betyr nettopp «svart galle»."
+  "definition": "Som bærer på en dyp og varig tristhet og tar livet tungt.",
+  "etymology": "Av tung og sinn, med endelsen -ig. Sinnet er tenkt som noe som kan veie: Man kan også være lett til sinns.",
+  "story": "På 1890-tallet maler Edvard Munch en mann som sitter på stranden i Åsgårdstrand med hodet i hånden, mens livet går videre bak ham. Han kaller bildet Melankoli. Ordet er gresk for «svart galle», for de gamle legene mente at for mye av den gjorde folk tungsindige.",
+  "example": "Bestefar var en tungsindig mann som sjelden sa hva han tenkte på.",
+  "tip": "Beskriver et gemytt, ikke en dårlig dag. Substantivet er tungsinn. Er man bare lei seg en ettermiddag, er man trist.",
+  "parts": [
+   {
+    "word": "Tung",
+    "note": "Som veier mye."
+   },
+   {
+    "word": "Sinn",
+    "note": "Det indre mennesket: tanker, følelser og humør."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Efemer",
   "level": 1,
-  "definition": "Kortlivet, forbigående.",
-  "etymology": "Av gresk ephémeros, «for en dag».",
-  "story": "Døgnfluen heter Ephemeroptera: som voksen lever den noen ganger bare noen få timer."
+  "definition": "Som bare varer ganske kort og er borte nesten før man har sett det.",
+  "etymology": "Av gresk ephémeros, «som varer en dag». Leger brukte tidlig ordet om en feber som gikk over på et døgn.",
+  "story": "En lun sommerkveld står det en sky av døgnfluer over elva. De har levd i måneder eller år som larver på bunnen. Nå har de vinger, men ingen munn de kan bruke: De skal pare seg, legge egg og dø, ofte før sola står opp. Det vitenskapelige navnet er Ephemeroptera.",
+  "example": "Snøkunst er efemer: Et mildvær er nok, så er den borte.",
+  "tip": "Et ord for skriftspråket. Til hverdags sier man kortvarig eller flyktig. Efemer passer godt til mote, berømmelse og skjønnhet.",
+  "parts": [
+   {
+    "word": "Epí",
+    "note": "Gresk for «på» eller «i løpet av»."
+   },
+   {
+    "word": "Heméra",
+    "note": "Gresk for «dag»."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petrikor",
   "level": 2,
-  "definition": "Den jordaktige lukten av regn på tørr mark.",
-  "etymology": "Av gresk petra, «stein», og ichor, gudenes blod.",
-  "story": "To australske kjemikere laget ordet i 1964, da de oppdaget oljen som tørre steiner lagrer og regnet frigjør."
+  "definition": "Den friske, jordaktige lukten som stiger opp når det regner på tørr mark.",
+  "etymology": "Et kunstig ord, satt sammen av to greske: pétra, «stein», og ichor, væsken som i mytene renner i gudenes årer i stedet for blod.",
+  "story": "I 1964 undersøkte de australske forskerne Isabel Joy Bear og Richard Thomas hvorfor regn lukter godt. I tørketiden samler stein og leire oljer fra planter. Når de første dråpene faller, slipper lukten fri. De skrev om det i tidsskriftet Nature og ga den et navn.",
+  "example": "Etter tre uker uten regn åpnet hun vinduet og trakk pusten dypt: petrikor.",
+  "tip": "Et nytt og sjeldent ord som mange liker å kunne. Skrives også petrichor. Vil du være sikker på å bli forstått, kan du si «lukten av regn».",
+  "parts": [
+   {
+    "word": "Pétra",
+    "note": "Gresk for «klippe» eller «stein», som i petroleum, «steinolje»."
+   },
+   {
+    "word": "Ichór",
+    "note": "Gudenes blod i de greske mytene, en gyllen væske."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Ataraksi",
   "level": 2,
-  "definition": "Sjelefred, uforstyrrethet.",
-  "etymology": "Av gresk ataraxía, «uforstyrrethet».",
-  "story": "Det var epikureernes og stoikernes ideal: at ingenting utenfra skal kunne bringe en ut av fatning."
+  "definition": "En dyp sinnsro som verken frykt, begjær eller uhell kan forstyrre.",
+  "etymology": "Av gresk ataraxía, «uforstyrrethet»: a- betyr «uten», og resten kommer av et ord for uro og forvirring.",
+  "story": "Et skip er i ferd med å gå under i en storm, og passasjerene skriker. Filosofen Pyrrhon peker på en gris som rolig spiser videre på dekket: Slik skal den vise ha det. Anekdoten er gammel og kanskje oppdiktet, men flere greske skoler satte nettopp den roen som livets mål.",
+  "example": "Alle løp for å rekke toget, bare han satt igjen i fullkommen ataraksi.",
+  "tip": "Et filosofisk ord som særlig hører til Epikur og elevene hans. Brukt om hverdagen virker det lett ironisk. «Sinnsro» er det vanlige ordet.",
+  "parts": [
+   {
+    "word": "A-",
+    "note": "Gresk forstavelse for «uten», som i ateist, en uten gud."
+   },
+   {
+    "word": "Taraché",
+    "note": "Gresk for «uro», som når vann blir rørt opp."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Et ord som bare forekommer én eneste gang i en tekst eller et språk.",
-  "etymology": "Av gresk hápax legómenon, «sagt én gang».",
-  "story": "I Homers dikt finnes det hundrevis: betydningen kan bare gjettes ut fra sammenhengen."
+  "definition": "Et ord som bare er funnet én eneste gang i en tekst, hos en forfatter eller i et helt språk.",
+  "etymology": "Forkortet av gresk hápax legómenon, «sagt én gang». Hápax betyr «én gang».",
+  "story": "Gud ber Noah bygge arken av gofertre. Det hebraiske ordet gofer står bare på dette ene stedet i Bibelen, og ingen vet hvilket tre det var: sypress, seder eller noe helt annet. Oversetterne har ofte bare latt ordet stå.",
+  "example": "Ordet er et hapax: Det finnes på én eneste runestein, og forskerne krangler om betydningen.",
+  "tip": "Brukes av språkfolk og bibelforskere: «et hapax». Den fulle formen er hapax legomenon. Jo eldre teksten er, desto vanskeligere er hapaxet å tyde.",
+  "image": "noahs_ark",
+  "image_caption": "Dyrene går om bord i Noahs ark, bygd av det gåtefulle gofertreet · Edward Hicks"
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Et håndskrift der den gamle teksten er skrapt bort og skrevet over.",
-  "etymology": "Av gresk palímpsestos, «skrapt på nytt».",
-  "story": "Munker skrapte gammelt pergament for å bruke det igjen. I 1906 dukket et forsvunnet verk av Arkimedes opp under en bønnebok."
+  "definition": "Et håndskrift på pergament der den første teksten er skrapt av, så det kunne skrives en ny.",
+  "etymology": "Av gresk palímpsestos, «skrapt på nytt». Pergament er dyreskinn og var så dyrt at man brukte det flere ganger.",
+  "story": "I 1906 sitter den danske filologen Johan Ludvig Heiberg i Konstantinopel med en bønnebok fra middelalderen. Mellom linjene skimter han svake greske bokstaver på tvers: tekster av Arkimedes, blant dem en som alle trodde var tapt. Matematikken var skrapt av for å gi plass til bønner.",
+  "example": "Bydelen er en palimpsest: Under hvert nybygg aner man den gamle havna.",
+  "tip": "Brukes i dag mest som et bilde på steder og tekster der det gamle skinner gjennom det nye. Trykket ligger på siste stavelse.",
+  "parts": [
+   {
+    "word": "Pálin",
+    "note": "Gresk for «igjen», som i palindrom, et ord som også kan leses baklengs."
+   },
+   {
+    "word": "Psestós",
+    "note": "Gresk for «skrapt» eller «gnidd glatt»."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "En side av Arkimedes-palimpsesten: Under bønnene skimter man den eldre teksten · Matthew Kon"
  },
  {
   "word": "Apotropeisk",
   "level": 2,
-  "definition": "Ment å avverge ulykke.",
-  "etymology": "Av gresk apotrépein, «å vende bort».",
-  "story": "Øynene grekerne malte på baugen av skipene sine, var apotropeiske: de skulle holde ulykken unna."
+  "definition": "Som skal holde onde krefter og ulykker borte. Sies om tegn, gjenstander og handlinger.",
+  "etymology": "Av gresk apotrépein, «å vende bort». Det onde blir altså ikke bekjempet, men sendt en annen vei.",
+  "story": "På en fest i Athen løfter en gjest vinskålen for å drikke. På utsiden er det malt to store øyne, så skålen dekker ansiktet hans som en stirrende maske. Mange forskere mener at øynene skulle skremme det onde bort mens han var opptatt av vinen. De samme øynene satt på baugen av skipene.",
+  "example": "Hesteskoen over døra har en apotropeisk funksjon: Den skal holde uhell ute.",
+  "tip": "Et fagord fra arkeologi og religionshistorie. Et hverdagsord finnes nesten ikke; man må si «som skal beskytte mot ulykke».",
+  "parts": [
+   {
+    "word": "Apó",
+    "note": "Gresk for «bort» eller «vekk fra»."
+   },
+   {
+    "word": "Trépein",
+    "note": "Gresk for «å vende»."
+   }
+  ],
+  "join": "+"
  }
 ]

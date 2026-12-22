@@ -27,71 +27,196 @@
  {
   "word": "Lakonický",
   "level": 1,
-  "definition": "Stručný, vyjádřený velmi málo slovy.",
-  "etymology": "Podle Lakónie, kraje kolem Sparty.",
-  "story": "Filip Makedonský pohrozil Spartě: „Jestli vtrhnu do Lakónie, srovnám vaše město se zemí.“ Sparťané odpověděli jediným slovem: „Jestli.“"
+  "definition": "Velmi stručný: několika slovy řekne všechno podstatné a nic nepřikrášluje.",
+  "etymology": "Z řeckého lakónikos, „lakónský“. Lakónie je kraj, jehož hlavním městem byla Sparta, a Sparťané prosluli tím, že mluvili málo a trefně.",
+  "story": "Ve 4. století př. n. l. pohrozil Filip Makedonský, otec Alexandra Velikého, Spartě: „Jestli vtrhnu do Lakónie, srovnám vaše město se zemí.“ Sparťané odpověděli jediným slovem: „Jestli.“ Historku zaznamenal Plútarchos.",
+  "example": "Na třístránkový dopis přišla lakonická odpověď: „Souhlasím.“",
+  "tip": "Lakonická bývá odpověď, zpráva nebo poznámka. Není to výtka, spíš uznání. Pozor na záměnu s „ironický“: lakonický znamená jen úsporný."
  },
  {
   "word": "Malomyslný",
   "level": 1,
-  "definition": "Zbavený odvahy a naděje.",
-  "etymology": "Z „malý“ a „mysl“, podle latinského pusillanimis.",
-  "story": "Doslova „malé mysli“: přesný opak velkomyslného."
+  "definition": "Takový, který ztratil odvahu a naději a dopředu čeká nezdar.",
+  "etymology": "Od „malý“ a „mysl“. Stejně je utvořené řecké oligopsychos i latinské pusillanimis, doslova „malého ducha“.",
+  "story": "V Etice Níkomachově ze 4. století př. n. l. popisuje Aristotelés dva lidi. Velkomyslný ví, že má na velké věci, a pustí se do nich. Malomyslný by na ně stačil také, jenže si nevěří, a tak se jich sám předem vzdá.",
+  "parts": [
+   {
+    "word": "malý",
+    "note": "Tady nejde o vzrůst, ale o míru: málo odvahy, málo naděje."
+   },
+   {
+    "word": "mysl",
+    "note": "Duch, nálada. Slyšíš ji i v „dobré mysli“ a v pozdravu „mysli nahoru“."
+   }
+  ],
+  "join": "+",
+  "example": "Po třetím odmítnutí byl malomyslný a přestal posílat přihlášky.",
+  "tip": "Nejde o zbabělost, ale o sklíčenost. Často se objevuje sloveso „malomyslnět“: nemalomyslni, zkus to znovu."
  },
  {
   "word": "Nevýslovný",
   "level": 1,
-  "definition": "Příliš velký nebo krásný na to, aby se dal vyjádřit slovy.",
-  "etymology": "Překlad latinského ineffabilis, „co nelze vyslovit“.",
-  "story": "Nejdřív se to říkalo o Božím jménu, které se nesmělo vyslovovat."
+  "definition": "Tak velký, krásný nebo silný, že se nedá vyjádřit slovy.",
+  "etymology": "Od slova „vyslovit“ se záporem „ne-“. Stejně je utvořené latinské ineffabilis, „co nelze vypovědět“.",
+  "story": "Podle židovské tradice směl Boží jméno vyslovit jen velekněz, a to jedinkrát v roce, v jeruzalémském chrámu na svátek Jom kipur. Všichni ostatní místo něj říkali „Pán“. Psala se čtyři písmena, která se nahlas nečetla: jméno doslova nevýslovné.",
+  "parts": [
+   {
+    "word": "ne-",
+    "note": "Zápor: tohle se nepodaří."
+   },
+   {
+    "word": "vyslovit",
+    "note": "Vypustit z úst jako slovo. Právě „slovo“ se v něm skrývá."
+   }
+  ],
+  "join": "+",
+  "example": "Když uviděla syna sestupovat z letadla, pocítila nevýslovnou úlevu.",
+  "tip": "Pojí se s city: radost, úleva, žal, štěstí. U všedních věcí zní přehnaně. Běžné je i příslovce: „nevýslovně šťastný“."
  },
  {
   "word": "Sykofant",
   "level": 1,
-  "definition": "Pochlebník, udavač.",
-  "etymology": "Z řeckého sykophántes, „ten, kdo ukazuje fík“.",
-  "story": "V Athénách to byl profesionální udavač. Proč fík? O tom se přeli už sami Řekové."
+  "definition": "Udavač, který žaluje jiné pro vlastní prospěch; někdy také podlézavý pochlebník.",
+  "etymology": "Z řeckého sykophantés, doslova „ten, kdo ukazuje fík“. Proč zrovna fík, se neví: přeli se o to už ve starověku.",
+  "story": "Athény v 5. století př. n. l. nemají státního žalobce: obžalovat souseda může každý občan a za vyhraný spor bývá odměna. Někteří si z toho udělají živnost a vydírají bohaté. Aristofanés se jim pomstí v komedii Acharňané: udavače tam zabalí jako hrnec a prodají za hranice.",
+  "parts": [
+   {
+    "word": "sýkon",
+    "note": "Řecky „fík“, ovoce, kterým bylo okolí Athén pověstné."
+   },
+   {
+    "word": "fainein",
+    "note": "Řecky „ukazovat, vyjevovat“. Odtud i „fenomén“."
+   }
+  ],
+  "join": "+",
+  "example": "Ředitel se obklopil sykofanty a pravdu už neslyšel.",
+  "tip": "Knižní a urážlivé slovo. V češtině je to hlavně udavač; význam „pochlebník“ je bližší anglickému sycophant."
  },
  {
   "word": "Efemérní",
   "level": 1,
-  "definition": "Krátkodobý, pomíjivý.",
-  "etymology": "Z řeckého ephémeros, „trvající jeden den“.",
-  "story": "Jepice se latinsky jmenují Ephemeroptera: dospělé žijí někdy jen pár hodin."
+  "definition": "Velmi krátkodobý: objeví se a hned zase zmizí.",
+  "etymology": "Z řeckého efémeros, „trvající jeden den“. Řečtí lékaři tak označovali i horečku, která do druhého dne přejde.",
+  "story": "Červnový podvečer na řece Tise. Z hladiny se zvednou miliony jepic. Tři roky žily jako larvy v bahně, teď mají pár hodin na to, aby se spářily a nakladly vajíčka. Ústa k jídlu už ani nemají. Vědci dali celému řádu jméno Ephemeroptera.",
+  "parts": [
+   {
+    "word": "epi",
+    "note": "Řecky „na, po dobu“."
+   },
+   {
+    "word": "hémera",
+    "note": "Řecky „den“. Najdeš ho i v Dekameronu, knize deseti dnů."
+   }
+  ],
+  "join": "+",
+  "example": "Kavárna vydržela jedno léto. Byla efemérní, ale všichni na ni vzpomínají.",
+  "tip": "Hodí se na módu, slávu, pouliční umění i náladu. Hovorově by stačilo „pomíjivý“, efemérní zní učeněji."
  },
  {
-  "word": "Litost",
+  "word": "Lítost",
   "level": 2,
-  "definition": "Trýznivý stav, v němž člověk náhle pozná vlastní ubohost.",
-  "etymology": "Staročeské slovo, příbuzné se slovem „lítý“.",
-  "story": "Milan Kundera v Knize smíchu a zapomnění tvrdí, že slovo litost nelze přeložit do žádného jiného jazyka."
+  "definition": "Trýznivý pocit, když člověk náhle uvidí vlastní ubohost. Běžně prostě smutek nad ztrátou nebo nad vlastním činem.",
+  "etymology": "Dnes se píše „lítost“. Souvisí zřejmě s „lítý“, tedy krutý, dravý. Hryzavá bolest tak dala jméno smutku i soucitu.",
+  "story": "V Knize smíchu a zapomnění plave student s dívkou v řece. Ona je rychlejší, a když ho předhoní, on se cítí směšný a uhodí ji. Milan Kundera tomu říká lítost a tvrdí, že pro ni marně hledá slovo v jiných jazycích.",
+  "parts": [
+   {
+    "word": "lítý",
+    "note": "Krutý, zuřivý. Známe „lítou šelmu“ i „lítý boj“."
+   },
+   {
+    "word": "lítost",
+    "note": "Krutost obrácená dovnitř: něco nás hryže a my s tím nic nenaděláme."
+   }
+  ],
+  "join": "→",
+  "example": "Přepadla ho lítost, když si uvědomil, že se na oslavu vůbec nehodí.",
+  "tip": "V běžné řeči říkáme „je mi líto“ nebo „mít lítost s někým“. Kunderův význam je užší: bolest z vlastního ponížení, která touží po pomstě."
  },
  {
   "word": "Petrichor",
   "level": 2,
-  "definition": "Zemitá vůně deště dopadajícího na suchou zem.",
-  "etymology": "Z řeckého petra, „kámen“, a ichór, krev bohů.",
-  "story": "Dva australští chemici slovo vymysleli v roce 1964, když objevili olej, který suché kameny uchovávají a déšť uvolňuje."
+  "definition": "Svěží zemitá vůně, která se zvedne, když déšť dopadne na vyprahlou zem.",
+  "etymology": "Slovo složili vědci ze dvou řeckých výrazů, petra a ichór. Do češtiny přišlo z angličtiny.",
+  "story": "V roce 1964 popsali dva australští chemici, Isabel Joy Bearová a Richard Thomas, v časopise Nature nažloutlý olej. Za sucha se hromadí v kamenech a půdě a první déšť ho uvolní do vzduchu. Vůni znal každý, jméno jí dali až oni.",
+  "parts": [
+   {
+    "word": "petra",
+    "note": "Řecky „skála“. Odtud jméno Petr i petrografie, nauka o horninách."
+   },
+   {
+    "word": "ichór",
+    "note": "V řeckých bájích tekutina, která bohům proudí v žilách místo krve."
+   }
+  ],
+  "join": "+",
+  "example": "Po třech týdnech veder otevřela okno a nadechla se petrichoru.",
+  "tip": "Je mužského rodu: ten petrichor. Zná ho málokdo, tak v hovoru přidej vysvětlení: „víš, ta vůně po dešti“.",
+  "image": "petrichor",
+  "image_caption": "Déšť na teplé zemi: chvíle, kdy se zvedá petrichor · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Ataraxie",
   "level": 2,
-  "definition": "Duševní klid, nevzrušenost.",
-  "etymology": "Z řeckého ataraxía, „neotřesenost“.",
-  "story": "Byl to ideál epikurejců a stoiků: nic zvenčí nás nemá vyvést z rovnováhy."
+  "definition": "Neotřesitelný duševní klid, který nenaruší strach ani touha.",
+  "etymology": "Z řeckého ataraxia, „nepřítomnost zmatku“. Slovo patřilo filosofům, kteří se ptali, jak žít šťastně.",
+  "story": "Na konci 4. století př. n. l. koupil Epikúros v Athénách zahradu a žil v ní s přáteli. Jedli chléb, pili vodu a povídali si. Učil, že štěstí není hostina, ale život bez bolesti a bez strachu z bohů, smrti a zítřka. Tomu stavu říkal ataraxie.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Řecký zápor, jako v „atypický“."
+   },
+   {
+    "word": "tarassein",
+    "note": "Řecky „kalit, čeřit“, třeba vodu. Ataraxie je mysl klidná jako hladina rybníka."
+   }
+  ],
+  "join": "+",
+  "example": "Kolem se všichni hádali a on seděl v dokonalé ataraxii.",
+  "tip": "Není to lhostejnost ani lenost, ale klid, ke kterému se člověk dopracoval. Pozor na lékařské slovo „ataxie“, to je porucha pohybu.",
+  "image": "epicurus",
+  "image_caption": "Antická busta Epikúra, filosofa duševního klidu"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Slovo, které se v textu nebo jazyce vyskytuje jen jednou.",
-  "etymology": "Z řeckého hápax legómenon, „řečeno jednou“.",
-  "story": "V Homérových eposech jich jsou stovky: jejich význam lze odhadnout jen z kontextu."
+  "definition": "Slovo, které se v určitém textu, u jednoho autora nebo v celém dochovaném jazyce objeví jen jednou.",
+  "etymology": "Zkrácené řecké hapax legomenon, „jednou řečené“. Učenci tak značili výrazy, které neměli s čím porovnat.",
+  "story": "Ve 3. století př. n. l. četli učenci v Alexandrii Homéra a každou chvíli narazili na slovo, které se jinde nevyskytovalo. Vypisovali si je a význam odhadovali z okolních veršů. O některá se filologové přou dodnes.",
+  "parts": [
+   {
+    "word": "hapax",
+    "note": "Řecky „jednou, jedinkrát“."
+   },
+   {
+    "word": "legomenon",
+    "note": "Řecky „řečené“. Stejný kořen má „logika“ a „dialog“."
+   }
+  ],
+  "join": "+",
+  "example": "Tohle slovo je hapax: známe ho z jediného řádku a nikdo si není jistý, co znamená.",
+  "tip": "Skloňuje se bez hapaxu, množné číslo je hapaxy. Neplést s neologismem, to je slovo nové, ne ojedinělé."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Rukopis, z něhož byl starý text seškrábán a přepsán.",
-  "etymology": "Z řeckého palímpsestos, „znovu seškrábaný“.",
-  "story": "Mniši seškrabovali starý pergamen, aby ho mohli znovu použít. Roku 1906 se pod modlitební knihou objevilo ztracené dílo Archimédovo."
+  "definition": "Rukopis, z něhož seškrábali starý text, aby na něj napsali nový. Přeneseně věc, pod kterou prosvítá minulost.",
+  "etymology": "Z řeckého palimpséstos, „znovu seškrábaný“. Pergamen, tedy zpracovaná kůže, byl drahý, a tak se používal podruhé.",
+  "story": "Konstantinopol, rok 1906. Dánský učenec Johan Ludvig Heiberg prohlíží středověkou modlitební knihu. Mezi modlitbami prosvítají bledé řádky a geometrické obrazce. Je to Archimédés: jeho spisy někdo ve 13. století seškrábal a jeden z nich do té doby žádný novodobý učenec neznal.",
+  "parts": [
+   {
+    "word": "palin",
+    "note": "Řecky „znovu, zpět“. Odtud i palindrom, který se čte i pozpátku."
+   },
+   {
+    "word": "psén",
+    "note": "Řecky „třít, škrábat“."
+   }
+  ],
+  "join": "+",
+  "example": "Staré Město je palimpsest: románské sklepy, barokní průčelí, neon ze sedmdesátých let.",
+  "tip": "Dnes se užívá hlavně přeneseně, o městě, paměti nebo románu. Vždy jde o vrstvy, z nichž ta spodní je pořád vidět.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Archimédův palimpsest: pod modlitbami prosvítá starší text · Matthew Kon"
  }
 ]

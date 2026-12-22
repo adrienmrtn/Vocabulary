@@ -226,7 +226,14 @@
     "type": "text",
     "text": "Twee uur is vergeten, twee minuten leeft voort."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 november 1863",
+   "place": "Soldatenbegraafplaats, Gettysburg, Pennsylvania",
+   "work": "Gettysburg Address, inwijding van de begraafplaats",
+   "audience": "Duizenden bezoekers van de plechtigheid",
+   "scene": "De Burgeroorlog duurt al meer dan twee jaar en een einde is niet in zicht. President Lincoln moet de rouwenden zeggen waarvoor deze mannen gevallen zijn, en waarom het Noorden moet volhouden."
+  }
  },
  {
   "id": "laatdunkend",
@@ -497,7 +504,14 @@
     "type": "text",
     "text": "Wat Truth werkelijk zei, weten we maar half. Wat wij haar horen zeggen, dichtte iemand anders erbij."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 mei 1851",
+   "place": "Akron, Ohio",
+   "work": "Toespraak op het vrouwenrechtencongres van Ohio",
+   "audience": "De deelnemers aan het congres",
+   "scene": "Een vrouw die zelf in slavernij heeft geleefd, trekt als predikster door het land en vraagt hier het woord. Haar toespraak kennen we alleen uit verslagen van anderen, en de beroemde vraag staat pas in een versie uit 1863."
+  }
  },
  {
   "id": "zwaarmoedig",
@@ -771,7 +785,14 @@
     "type": "text",
     "text": "Wie één naam uitspreekt, richt de hele zaal."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 november 63 v.Chr.",
+   "place": "Tempel van Jupiter Stator, Rome",
+   "work": "Eerste rede tegen Catilina",
+   "audience": "De Romeinse senaat, met Catilina erbij",
+   "scene": "Consul Cicero weet van een samenzwering, maar sluitend bewijs heeft hij nog niet. Hij wil Catilina in het openbaar ontmaskeren en hem de stad uit krijgen voordat de staatsgreep losbarst."
+  }
  },
  {
   "id": "wuft",
@@ -1046,7 +1067,14 @@
     "type": "text",
     "text": "Eén klein woordje verandert een toegeving in een eis."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 juli 1849",
+   "place": "Wetgevende Vergadering, Palais Bourbon, Parijs",
+   "work": "Debat over de openbare bijstand",
+   "audience": "De leden van de Wetgevende Vergadering",
+   "scene": "Een jaar na de bloedig neergeslagen Juniopstand is de conservatieve meerderheid banger voor de armen dan voor de armoede. Hugo, de beroemde dichter uit hun eigen gelederen, vraagt de staat om in te grijpen."
+  }
  },
  {
   "id": "verstokt",
@@ -1323,7 +1351,14 @@
     "type": "text",
     "text": "Danton werd op 5 april 1794 zelf onder de guillotine gelegd. Zijn standbeeld op het kruispunt van de Odéon in Parijs, uit 1891, draagt de zin op de sokkel."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 september 1792",
+   "place": "Salle du Manège, Parijs",
+   "work": "Rede over de mobilisatie tegen de invasie",
+   "audience": "De leden van de Wetgevende Vergadering",
+   "scene": "Drie weken geleden is de koning ten val gebracht, de Pruisen rukken op en sommigen denken er al over de hoofdstad op te geven. Danton, de sterke man van de nieuwe regering, wil van paniek strijdlust maken."
+  }
  },
  {
   "id": "welbespraakt",
@@ -1591,7 +1626,14 @@
     "type": "text",
     "text": "Dus ook hier geldt: lees met een korreltje zout. Het zijn haar woorden, maar door de hand van een ander bewaard."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 augustus 1588 (oude kalender)",
+   "place": "Legerkamp Tilbury aan de Theems, Essex",
+   "work": "Toespraak tot de troepen in Tilbury",
+   "audience": "Het Engelse landleger onder de graaf van Leicester",
+   "scene": "Engeland verwacht nog altijd een Spaanse landing, en tegen alle voorzichtigheid in begeeft de koningin zich tussen haar gewapende onderdanen. De tekst kennen we pas uit een brief die een kapelaan tientallen jaren later schreef."
+  }
  },
  {
   "id": "verguizen",
@@ -1869,7 +1911,14 @@
     "type": "text",
     "text": "De rede verscheen datzelfde jaar nog als brochure. De slavernij werd in 1865 afgeschaft, dertien jaar later."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 juli 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "What to the Slave Is the Fourth of July?",
+   "audience": "500 tot 600 gasten van een antislavernijvereniging",
+   "scene": "Douglass geeft inmiddels een eigen krant uit en is een van de bekendste bestrijders van de slavernij. Sinds 1850 dwingt een federale wet ook de noordelijke staten om gevluchte slaven uit te leveren, en juist hij moet nu een feestrede houden."
+  }
  },
  {
   "id": "bezweren",
@@ -2148,7 +2197,14 @@
     "type": "text",
     "text": "Van de hele rede blijft een zin over die op elk schoolplein zou passen, en dat is precies waarom ze nog wordt geciteerd."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 juli 1903",
+   "place": "Lyceum, Albi",
+   "work": "Rede tot de jeugd (Discours à la jeunesse)",
+   "audience": "Leerlingen, ouders en leraren bij de prijsuitreiking",
+   "scene": "De socialist Jaurès keert als bekend politicus terug naar de school waar hij ooit lesgaf. In plaats van de gebruikelijke gelukwensen krijgen de leerlingen een rede over republiek, vrede en de vraag hoe je moet leven."
+  }
  },
  {
   "id": "verkneukelen",
@@ -2415,7 +2471,14 @@
     "type": "text",
     "text": "Wat blijft, is de vorm: korte zinnen, een koude dag, en een man die niets meer uitlegt."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 oktober 1877",
+   "place": "Bear Paw Mountains, Montana",
+   "work": "Overgave van de Nez Perce",
+   "audience": "Kolonel Nelson Miles en generaal Oliver Howard",
+   "scene": "Na vijf dagen beleg in de sneeuw zijn verschillende leiders dood, en Joseph moet beslissen voor wie nog leeft. Zijn boodschap bereikt ons via een tolk en de pen van een officier, en over de precieze woorden bestaat twijfel."
+  }
  },
  {
   "id": "zwelgen",
@@ -2681,7 +2744,13 @@
     "type": "text",
     "text": "Wat is geschiedenis, wat is Shakespeare. De echte Antonius hield in maart 44 voor Christus een rede voor Caesar, maar die tekst is verloren. Shakespeare las erover bij Plutarchus, in de Engelse vertaling van Thomas North uit 1579."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "place": "Londen",
+   "work": "Shakespeare, Julius Caesar, derde bedrijf, scène 2",
+   "scene": "Op het toneel ligt Caesars lijk op het Forum, en het volk heeft zojuist zijn moordenaars toegejuicht. Antonius mag spreken maar niemand beschuldigen. Van zijn woorden hangt af welke kant Rome kiest."
+  }
  },
  {
   "id": "bejegenen",
@@ -2951,7 +3020,14 @@
     "type": "text",
     "text": "Wat volgde: de pest in de zomer van 430, de dood van Perikles in 429, de verloren oorlog. De zin overleefde de stad die ze prees."
    }
-  ]
+  ],
+  "context": {
+   "date": "winter 431/430 v.Chr.",
+   "place": "Kerameikos, Athene",
+   "work": "Thucydides, De Peloponnesische Oorlog, boek II",
+   "audience": "Burgers, vreemdelingen en familie van de gevallenen",
+   "scene": "De belangrijkste staatsman van Athene heeft de stad de oorlog in geleid en staat nu voor de families van de eerste doden. Hij moet hun verlies zin geven. De tekst is van Thucydides, die zelf zegt dat hij niet letterlijk citeert."
+  }
  },
  {
   "id": "weemoed",
@@ -3225,7 +3301,14 @@
     "type": "text",
     "text": "Plato was erbij en schreef later. Ook Xenofon schreef een Apologie, met een andere rede. De Socrates die hier spreekt, is die van Plato."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 v.Chr.",
+   "place": "Volksrechtbank, Athene",
+   "work": "Plato, Apologie van Socrates",
+   "audience": "Zo’n vijfhonderd door loting aangewezen rechters",
+   "scene": "Athene heeft een oorlog verloren en een schrikbewind doorstaan, en wie lastige vragen stelt, wordt gewantrouwd. Socrates voert zelf het woord en zijn leven staat op het spel. Wat hij zei, kennen we van zijn leerling Plato."
+  }
  },
  {
   "id": "lankmoedig",
@@ -3496,7 +3579,14 @@
     "type": "text",
     "text": "Het verwante Nederlandse geval is de Tiende Penning van Alva in 1569: een belasting die gewone Nederlanders niet hadden goedgekeurd, en die het verzet in de Opstand mee aanwakkerde. Wie betaalt, wil gehoord worden."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 v.Chr.",
+   "place": "Forum Romanum, Rome",
+   "work": "Appianus, Burgeroorlogen, boek IV",
+   "audience": "De triumviri en de menigte op het Forum",
+   "scene": "Rome leeft in angst voor de mannen die dodenlijsten laten ophangen, en geen man durft de vrouwen te verdedigen. Dus spreekt een vrouw zelf de machthebbers toe. Wat rest is de latere Griekse versie van Appianus."
+  }
  },
  {
   "id": "snood",
@@ -3750,7 +3840,14 @@
     "type": "text",
     "text": "Nederlands kent hetzelfde beeld in de uitdrukking *de bruggen achter zich verbranden*: elke terugweg afsnijden. Misschien is de rede nooit op die kust uitgesproken, maar ze vat de situatie zo goed samen dat de oversteek zelden meer zonder haar verteld wordt."
    }
-  ]
+  ],
+  "context": {
+   "date": "juli 711 (volgens de overlevering)",
+   "place": "Zuid-Spanje, precieze plaats onbekend",
+   "work": "al-Maqqari, Nafh al-Tib, rond 1630",
+   "audience": "Tariqs leger, grotendeels Berbers",
+   "scene": "De bevelhebber staat met enkele duizenden mannen in een vreemd land, tegenover het leger van de Visigotische koning. De toespraak wordt hem toegeschreven. De bekende tekst komt uit een boek van zo’n negenhonderd jaar later."
+  }
  },
  {
   "id": "roemrucht",
@@ -4006,7 +4103,14 @@
     "type": "text",
     "text": "De bekende zin *Hier sta ik, ik kan niet anders* ontbreekt in de verslagen van de zitting en duikt pas op in een kort daarna gedrukte versie. De legende hield de houding en liet de methode vallen."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 april 1521",
+   "place": "Bisschoppelijk paleis, Worms",
+   "work": "Verdediging voor de Rijksdag van Worms",
+   "audience": "Keizer Karel V en de vorsten en standen van het Rijk",
+   "scene": "De professor uit Wittenberg is al uit de kerk gezet en riskeert nu ook vervolging door het Rijk. Een eeuw eerder eindigde Jan Hus op de brandstapel, ondanks een beloofde vrijgeleide, en dat is niemand in de zaal vergeten."
+  }
  },
  {
   "id": "luttel",
@@ -4282,7 +4386,14 @@
     "type": "text",
     "text": "Nederland kent dezelfde omweg door dieren in de *Reynaert de Vos*, waar een vos hoogwaardigheidsbekleders de les leest. De kolonisten begrepen Vieira ook best: in 1661 zetten ze hem en de jezuïeten uit Maranhão."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 juni 1654",
+   "place": "São Luís do Maranhão, Brazilië",
+   "work": "Preek van Sint Antonius tot de vissen",
+   "audience": "De Portugese kolonisten van de stad",
+   "scene": "De jezuïet Vieira preekt in een kolonie die rijk wil worden met tot slaaf gemaakte inheemsen. Openlijke verwijten hebben weinig uitgehaald. Op de feestdag van de heilige kiest hij een omweg die moeilijk tegen te spreken is."
+  }
  },
  {
   "id": "ontredderd",
@@ -4560,7 +4671,14 @@
     "type": "text",
     "text": "Zijn voorstellen werden met een kleine meerderheid aangenomen, en vier weken later volgden Lexington en Concord. De woorden zijn misschien van Wirt, maar het dilemma had zijn werk gedaan."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 maart 1775",
+   "place": "St. John’s Church, Richmond, Virginia",
+   "work": "Rede voor de Tweede Conventie van Virginia",
+   "audience": "De afgevaardigden, onder wie Washington",
+   "scene": "In Boston liggen Britse troepen, maar in Virginia hopen velen nog op de koning. De advocaat Patrick Henry wil een militie op de been brengen. De bekende tekst is in 1817 door zijn biograaf William Wirt uit herinneringen samengesteld."
+  }
  },
  {
   "id": "delgen",
@@ -4835,7 +4953,14 @@
     "type": "text",
     "text": "Op 27 juni geeft de koning toe en beveelt adel en geestelijkheid zich bij de Vergadering te voegen."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 juni 1789",
+   "place": "Hôtel des Menus-Plaisirs, Versailles",
+   "work": "Antwoord aan de markies de Dreux-Brézé",
+   "audience": "De ceremoniemeester en de Derde Stand",
+   "scene": "De koning heeft de afgevaardigden bevolen uiteen te gaan, en rond Parijs verzamelen zich troepen. Wie nu blijft zitten, weigert openlijk te gehoorzamen. Wat Mirabeau precies zei, is in verschillende versies overgeleverd."
+  }
  },
  {
   "id": "gispen",
@@ -5109,7 +5234,14 @@
     "type": "text",
     "text": "Frankrijk schafte de doodstraf af in 1981. Nederland schafte haar voor gewone misdrijven al in 1870 af. Hoeveel jaren er tussen de woorden en de wet liggen, verschilt per land."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 mei 1791",
+   "place": "Salle du Manège, Parijs",
+   "work": "Debat over de afschaffing van de doodstraf",
+   "audience": "De leden van de Constituerende Vergadering",
+   "scene": "Frankrijk schrijft een nieuw wetboek van strafrecht en wil af van de wrede terechtstellingen van het oude regime. De jonge advocaat uit Arras vraagt meer dan een mildere vorm van straf, al heeft hij de meerderheid tegen zich."
+  }
  },
  {
   "id": "deren",
@@ -5375,7 +5507,14 @@
     "type": "text",
     "text": "Het was een afscheid dat er geen helemaal was. Op 1 maart 1815, nog geen jaar later, landt Napoleon bij Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 april 1814",
+   "place": "Cour du Cheval-Blanc, kasteel van Fontainebleau",
+   "work": "Afscheid van de Oude Garde",
+   "audience": "De Oude Garde en commissarissen van de geallieerden",
+   "scene": "De man die Europa heeft beheerst, vertrekt als verliezer en ziet zijn trouwste soldaten nog één keer. Zijn woorden kennen we alleen van getuigen, en de bekendste versie komt van zijn secretaris Fain."
+  }
  },
  {
   "id": "verkwanselen",
@@ -5637,7 +5776,14 @@
     "type": "text",
     "text": "Dat is de eigenschap van een spreuk. Er staat geen naam op, en dus oordeelt hij ook over wie hem schreef."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 februari 1819",
+   "place": "Angostura, nu Ciudad Bolívar, Venezuela",
+   "work": "Rede van Angostura, opening van het Congres",
+   "audience": "De leden van het tweede Congres van Venezuela",
+   "scene": "De oorlog tegen Spanje is nog niet gewonnen, maar Bolívar wil de toekomstige staat al vormgeven. Welke grondwet past bij een volk dat eeuwenlang door vreemden is bestuurd en de vrijheid nog moet leren?"
+  }
  },
  {
   "id": "toorn",
@@ -5891,7 +6037,14 @@
     "type": "text",
     "text": "In Nederland kennen we de echo uit mei 1940: Churchills “bloed, zweet en tranen”, ook een aanbod gevolgd door kale zelfstandige naamwoorden. Of hij Garibaldi kende, is plausibel maar nooit bewezen."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 juli 1849",
+   "place": "Sint-Pietersplein, Rome",
+   "work": "Toespraak tot de vrijwilligers",
+   "audience": "Soldaten en burgers op het Sint-Pietersplein",
+   "scene": "Militair is het gedaan met de Romeinse Republiek, de Fransen staan klaar om de stad in te trekken. Garibaldi wil niet capituleren en zoekt mannen die met hem de bergen in gaan. Zijn woorden kennen we alleen van getuigen."
+  }
  },
  {
   "id": "faam",
@@ -6151,7 +6304,14 @@
     "type": "text",
     "text": "Sluit af met de foto van 1864. De man staat erop, de woorden zijn van anderen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854 (precieze datum onzeker)",
+   "place": "Seattle, Washington Territory",
+   "work": "Henry A. Smith, Seattle Sunday Star, 29 oktober 1887",
+   "audience": "Gouverneur Isaac Stevens, kolonisten en inheemsen",
+   "scene": "De nieuwe gouverneur wil het land aan de Puget Sound openen voor witte kolonisten, en het opperhoofd van de Duwamish en Suquamish antwoordt hem. Een verslag ontbreekt. De beroemde zin komt uit een filmtekst van begin jaren zeventig."
+  }
  },
  {
   "id": "vernuft",
@@ -6421,7 +6581,14 @@
     "type": "text",
     "text": "De ontbrekende regel kwam in 1920 in de Grondwet, als negentiende amendement, veertien jaar na haar dood. In Nederland kregen vrouwen in 1919 actief kiesrecht."
    }
-  ]
+  ],
+  "context": {
+   "date": "winter en voorjaar 1873",
+   "place": "Monroe County, New York",
+   "work": "Is It a Crime for a Citizen of the United States to Vote?",
+   "audience": "De inwoners van de postdistricten in de county",
+   "scene": "De bekendste voorvechtster van vrouwenrechten in het land wacht op haar proces, omdat ze bij de presidentsverkiezingen een stembiljet heeft ingeleverd. Intussen reist ze van dorp tot dorp en legt haar zaak zelf aan het publiek voor."
+  }
  },
  {
   "id": "nooddruft",
@@ -6689,7 +6856,14 @@
     "type": "text",
     "text": "De krijgsraad koos een derde weg en veroordeelde haar tot deportatie naar een versterkte plaats. In 1873 voer ze naar Nieuw-Caledonië en na de amnestie van 1880 kwam ze terug. Victor Hugo schreef al in december 1871 een gedicht voor haar, *Viro Major*, Latijn voor „groter dan een man”."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 december 1871",
+   "place": "Zesde krijgsraad, Versailles",
+   "work": "Proces tegen Louise Michel",
+   "audience": "De officieren van de krijgsraad",
+   "scene": "Na de nederlaag van de Parijse Commune berechten militaire rechtbanken duizenden gevangenen. De onderwijzeres Louise Michel kan de doodstraf krijgen, en veel beklaagden voor haar hebben hun rol juist kleiner gemaakt."
+  }
  },
  {
   "id": "kim",
@@ -6949,7 +7123,14 @@
     "type": "text",
     "text": "Twee dagen later veroordeelt de jury hem tot het maximum, een jaar cel en 3000 frank boete. Zola vertrekt naar Engeland voordat hij de straf hoeft uit te zitten. Hij sterft in 1902, en in 1906 wordt Dreyfus vrijgesproken, zodat zijn pand nooit verbeurd is."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 februari 1898",
+   "place": "Hof van assisen, Paleis van Justitie, Parijs",
+   "work": "Verklaring aan de jury",
+   "audience": "De twaalf gezworenen in het proces tegen Zola",
+   "scene": "De Joodse kapitein Dreyfus zit wegens vermeend landverraad op Duivelseiland, en Frankrijk is diep verdeeld. De beroemde romanschrijver staat terecht om zijn open brief aan de president, en buiten schreeuwt de menigte om zijn dood."
+  }
  },
  {
   "id": "afgunst",
@@ -7200,7 +7381,14 @@
     "type": "text",
     "text": "De lezing is haar titel kwijtgeraakt en die ene alinea heeft er zelf een gekregen. In 1974 haalde Richard Nixon haar aan in zijn aftreedrede."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 april 1910",
+   "place": "Sorbonne, Parijs",
+   "work": "Citizenship in a Republic",
+   "audience": "Hoogleraren, studenten en genodigden",
+   "scene": "De vroegere Amerikaanse president reist na een lange expeditie in Afrika door Europa en wordt overal gevierd. In Parijs vertelt hij de geleerde elite van een andere republiek wat een staat van zijn burgers nodig heeft."
+  }
  },
  {
   "id": "tweedracht",
@@ -7459,7 +7647,13 @@
     "type": "text",
     "text": "Daarna kwam de oorlog en een wapenstilstand, in 1918 een beperkt kiesrecht voor vrouwen boven de dertig en in juli 1928 gelijkheid, achttien dagen na haar dood. ==In Nederland kregen vrouwen in 1919 actief kiesrecht==, na het passieve in 1917."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 november 1913",
+   "place": "Parsons Theatre, Hartford, Connecticut",
+   "work": "Freedom or Death",
+   "scene": "De leidster van de Britse suffragettes zoekt in Amerika geld en begrip voor haar beweging. In Engeland wacht haar nog het grootste deel van drie jaar straf, en ze moet uitleggen waarom vrouwen ruiten ingooien en branden stichten."
+  }
  },
  {
   "id": "behoedzaam",
@@ -7718,7 +7912,14 @@
     "quote": "« vencer no es convencer »\n„overwinnen is niet overtuigen”",
     "text": "Unamuno zelf, in een brief van december 1936 aan Quintín de Torre. De zin uit de zaal mag een reconstructie zijn, deze twee woorden zijn van hem."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 oktober 1936",
+   "place": "Paraninfo van de universiteit, Salamanca",
+   "work": "Plechtigheid voor de Fiesta de la Raza",
+   "audience": "Hoogleraren, officieren, falangisten en genodigden",
+   "scene": "De burgeroorlog is drie maanden oud, en de bejaarde rector en filosoof ziet vrienden verdwijnen. Voor een zaal vol aanhangers van Franco neemt hij het woord. Niemand schreef mee, de zin kennen we uit latere overlevering."
+  }
  },
  {
   "id": "broos",
@@ -7980,7 +8181,14 @@
     "type": "text",
     "text": "De plek waar hij sprak, heet nu August Kranti Maidan, het Augustusrevolutieplein."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 augustus 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Rede bij de Quit India-resolutie",
+   "audience": "Het Congrescomité en een grote menigte",
+   "scene": "Midden in de wereldoorlog eist het Congres het einde van het Britse bestuur, en Londen zal dat niet laten gebeuren. Gandhi beseft dat hij snel kan worden opgepakt. Hij moet de mensen iets meegeven dat ook zonder hem werkt."
+  }
  },
  {
   "id": "argeloos",
@@ -10506,7 +10714,12 @@
     "type": "text",
     "text": "Wil je iemand ontmaskeren? Laat hem zichzelf voorstellen, in zijn eigen woorden."
    }
-  ]
+  ],
+  "context": {
+   "date": "1860",
+   "work": "Max Havelaar, hoofdstuk 1",
+   "scene": "Douwes Dekker heeft in Lebak ontslag genomen nadat zijn klacht over misbruik van de bevolking was afgewezen, en leeft sindsdien in armoede. Zijn roman begint verrassend genoeg niet op Java, maar op een kantoor in Amsterdam."
+  }
  },
  {
   "id": "quote-multatuli-gelezen",
@@ -10559,7 +10772,13 @@
     "type": "text",
     "text": "Soms moet je de vorm doorbreken om je boodschap te laten horen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1860",
+   "work": "Max Havelaar, slot",
+   "audience": "De lezers en koning Willem III",
+   "scene": "Het verhaal van de ambtenaar Havelaar is bijna verteld en niemand heeft hem recht gedaan. Voor de schrijver staat er veel op het spel: hij wil eerherstel voor zichzelf en bescherming voor de Javanen."
+  }
  },
  {
   "id": "quote-annefrank-goedheid",
@@ -10613,7 +10832,14 @@
     "type": "text",
     "text": "Lees de hele brief. Zo hoor je de stem van een meisje dat bewust kiest, niet naïef is."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 juli 1944",
+   "place": "Het Achterhuis, Prinsengracht 263, Amsterdam",
+   "work": "Het Achterhuis, dagboekbrief van 15 juli 1944",
+   "audience": "Haar denkbeeldige vriendin Kitty",
+   "scene": "Anne is vijftien. De geallieerden zijn in Normandië geland en op de radio klinkt hoop, maar buiten gaan de deportaties en razzia’s haar niet uit het hoofd. Ze vraagt zich af wat er van haar idealen overblijft."
+  }
  },
  {
   "id": "quote-cruijff-nadeel",
@@ -10666,7 +10892,11 @@
     "type": "text",
     "text": "De volgende keer dat iets tegenzit, zoek de andere kant. Cruijff zou het doen."
    }
-  ]
+  ],
+  "context": {
+   "date": "jaren 80",
+   "scene": "Cruijff sluit in die jaren zijn loopbaan als speler af en wordt trainer, en journalisten hangen aan zijn lippen. De uitspraak is mondeling overgeleverd en leeft voort in talloze citaten. Bij welke gelegenheid hij haar voor het eerst deed, is onduidelijk."
+  }
  },
  {
   "id": "quote-cruijff-doorhebt",
@@ -10719,7 +10949,10 @@
     "type": "text",
     "text": "Als je iets niet ziet, probeer het eerst te begrijpen. Daarna zie je het overal."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Cruijff zag op het veld ruimtes die anderen ontgingen, en later moest hij als trainer en analist uitleggen hoe dat werkte. De uitspraak staat in verzamelingen van zijn citaten. Wanneer en waar hij haar deed, is niet zeker."
+  }
  },
  {
   "id": "quote-wilhelmus-nassouwe",
@@ -10772,7 +11005,13 @@
     "type": "text",
     "text": "Lees een oud lied twee keer: de eerste keer om de melodie, de tweede om de verborgen boodschap."
    }
-  ]
+  ],
+  "context": {
+   "date": "tussen 1568 en 1572",
+   "work": "Wilhelmus, eerste couplet",
+   "audience": "De aanhangers van de Opstand",
+   "scene": "Oranjes eerste veldtocht tegen Alva is mislukt, zijn geld is op en hij leeft in ballingschap. Zijn aanhang heeft troost en overtuiging nodig. Een onbekende dichter laat de prins in de ik-vorm uitleggen waarom hij vecht."
+  }
  },
  {
   "id": "quote-erasmus-blinden",
@@ -10826,7 +11065,13 @@
     "type": "text",
     "text": "Als je ergens als expert wordt gezien, vraag je af: ben ik goed, of zijn de anderen blind?"
    }
-  ]
+  ],
+  "context": {
+   "date": "16de eeuw",
+   "work": "Adagia, III, iv, 96",
+   "audience": "Geleerden en studenten in heel Europa",
+   "scene": "Erasmus leest zich door de antieke literatuur heen en noteert elke spreuk die hij tegenkomt, met commentaar. Dankzij de boekdrukkunst wordt de verzameling een bestseller, en hij blijft haar zijn leven lang uitbreiden."
+  }
  },
  {
   "id": "quote-vondel-kersnacht",
@@ -10880,7 +11125,13 @@
     "type": "text",
     "text": "Contrast tussen licht en donker werkt altijd. Gebruik het om iets kostbaars te laten stralen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Schouwburg, Keizersgracht, Amsterdam",
+   "work": "Gijsbrecht van Aemstel, Rei van Klaerissen",
+   "scene": "De belegeraars lijken vertrokken en Amsterdam viert opgelucht kerstmis. In het klooster zingen de nonnen over de geboorte in Bethlehem en de kindermoord van Herodes, terwijl de vijand met een list al binnen de muren is."
+  }
  },
  {
   "id": "quote-lucebert-weerloos",
@@ -10933,7 +11184,12 @@
     "type": "text",
     "text": "Kijk vandaag eens rond: wat om je heen is waardevol en weerloos?"
    }
-  ]
+  ],
+  "context": {
+   "date": "1953",
+   "work": "De zeer oude zingt, in: Van de afgrond en de luchtmens",
+   "scene": "Nog geen tien jaar na de oorlog breken de Vijftigers met rijm, hoofdletters en nette gevoelens. Lucebert geldt als hun keizer. In dit gedicht laat hij een heel oude stem aan het woord, die zegt wat er na een lang leven overblijft."
+  }
  },
  {
   "id": "quote-marsman-holland",
@@ -10986,7 +11242,12 @@
     "type": "text",
     "text": "Beschrijf een landschap op de snelheid waarmee het beweegt. De lezer voelt het mee."
    }
-  ]
+  ],
+  "context": {
+   "date": "1936",
+   "work": "Herinnering aan Holland",
+   "scene": "Marsman heeft zijn baan als advocaat opgegeven en trekt met zijn vrouw door Europa, dat steeds onrustiger wordt. Ver van huis ziet hij in gedachten het land voor zich waar hij vandaan komt."
+  }
  },
  {
   "id": "quote-spinoza-begrijpen",
@@ -11040,7 +11301,13 @@
     "type": "text",
     "text": "Wanneer iemand je ergert, probeer Spinoza: eerst begrijpen, dan pas oordelen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1677",
+   "place": "Den Haag",
+   "work": "Tractatus politicus, I, 4",
+   "scene": "In 1672 heeft een woedende menigte in Den Haag de gebroeders De Witt vermoord, en ook Spinoza was daar diep door geschokt. In zijn laatste jaren schrijft hij over de staat, en over de vraag hoe je menselijke hartstochten moet bestuderen."
+  }
  },
  {
   "id": "quote-reve-avonden",
@@ -11093,7 +11360,13 @@
     "type": "text",
     "text": "Wil je verveling beschrijven? Wees heel precies over dingen die niet belangrijk zijn."
    }
-  ]
+  ],
+  "context": {
+   "date": "1947",
+   "place": "Amsterdam",
+   "work": "De avonden, eerste zin",
+   "scene": "Nederland is twee jaar bevrijd en bezig met de wederopbouw, en van jonge schrijvers verwacht men optimisme. De debutant, die zich dan Simon van het Reve noemt, komt met een kantoorbediende die nog bij zijn ouders woont."
+  }
  },
  {
   "id": "quote-gorter-lente",
@@ -11147,7 +11420,12 @@
     "type": "text",
     "text": "Begin je iets nieuws, zeg het dan in de eerste zin. Gorter deed het ook."
    }
-  ]
+  ],
+  "context": {
+   "date": "1889",
+   "work": "Mei, eerste zang",
+   "scene": "Gorter is een jonge classicus die nog aan zijn proefschrift werkt, en bijna niemand kent hem als dichter. Zijn lange gedicht volgt het meisje Mei, dat aan de Hollandse kust aanspoelt en één maand te leven heeft."
+  }
  },
  {
   "id": "quote-kloos-god",
@@ -11201,7 +11479,13 @@
     "type": "text",
     "text": "Iedereen heeft een plek in zichzelf waar hij koning is. Zorg ervoor dat je die vindt."
    }
-  ]
+  ],
+  "context": {
+   "date": "jaren 1880",
+   "place": "Amsterdam",
+   "work": "Ik ben een God in ’t diepst van mijn gedachten",
+   "scene": "Kloos en zijn vrienden zijn begin twintig, wonen op kamers en vinden de brave domineespoëzie van hun tijd dood. In De Nieuwe Gids eisen ze een kunst die alleen aan het gevoel van de kunstenaar gehoorzaamt."
+  }
  },
  {
   "id": "quote-vangogh-teeder",
@@ -11255,7 +11539,14 @@
     "type": "text",
     "text": "Vraag je bij je werk af wat je wilt dat anderen erover zeggen. Het antwoord kan je richting geven."
    }
-  ]
+  ],
+  "context": {
+   "date": "juli 1882",
+   "place": "Den Haag",
+   "work": "Brief aan Theo van Gogh",
+   "audience": "Zijn broer Theo in Parijs",
+   "scene": "Van Gogh komt net uit het ziekenhuis en leeft tot ergernis van zijn familie samen met Sien Hoornik, een arme ongehuwde moeder. In de ogen van velen is hij een mislukkeling, en aan Theo legt hij uit wat hij als kunstenaar wil bereiken."
+  }
  },
  {
   "id": "quote-hamlet-nl",
@@ -11309,7 +11600,13 @@
     "type": "text",
     "text": "Twijfel je? Dan ben je in goed gezelschap: de beroemdste held van het toneel twijfelde ook."
    }
-  ]
+  ],
+  "context": {
+   "date": "rond 1600",
+   "place": "Londen",
+   "work": "Hamlet, derde bedrijf, scène 1",
+   "scene": "Aan het hof van Elsinore houden de koning en zijn raadsheer zich verborgen om de prins af te luisteren, want zijn vreemde gedrag verontrust hen. Hamlet komt op en denkt dat hij alleen is."
+  }
  },
  {
   "id": "quote-descartes-nl",
@@ -11363,7 +11660,13 @@
     "type": "text",
     "text": "Weet je even niets meer zeker, begin dan bij wat je niet kunt betwijfelen. Bouw van daaruit verder."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Leiden",
+   "work": "Discours de la méthode, deel IV",
+   "scene": "Vier jaar eerder is Galilei in Rome veroordeeld, en Descartes heeft daarop een boek achtergehouden. Dit werk verschijnt zonder zijn naam op de titelpagina. Hij vertelt erin hoe hij heel zijn kennis opnieuw wilde opbouwen."
+  }
  },
  {
   "id": "quote-caesar-nl",
@@ -11417,7 +11720,14 @@
     "type": "text",
     "text": "Moet je kiezen? Vraag je af of je de dobbelsteen al hebt geworpen, of hem nog kunt terugpakken."
    }
-  ]
+  ],
+  "context": {
+   "date": "januari 49 v.Chr.",
+   "place": "Aan de Rubicon, Noord-Italië",
+   "work": "Suetonius, Leven van Caesar, 32",
+   "audience": "Zijn officieren en soldaten",
+   "scene": "De senaat eist dat Caesar zijn leger ontbindt, en zonder leger wacht hem een proces. Zelf vermeldt hij deze woorden niet in zijn verslag van de oorlog. Ze zijn pas meer dan een eeuw later door Suetonius en Plutarchus opgetekend."
+  }
  },
  {
   "id": "quote-gezelle-schrijverke",
@@ -11471,7 +11781,12 @@
     "type": "text",
     "text": "Lees het gedicht hardop. De klank doet de helft van het werk."
    }
-  ]
+  ],
+  "context": {
+   "date": "1857",
+   "work": "Het schrijverke",
+   "scene": "Gezelle is 27, sinds kort priester en leraar op het kleinseminarie van Roeselare. Hij leert zijn leerlingen kijken, luisteren en dichten in hun eigen Vlaams, in een land waar deftige mensen Frans spreken."
+  }
  },
  {
   "id": "quote-bredero-verkeren",
@@ -11524,7 +11839,13 @@
     "type": "text",
     "text": "Gaat het goed? 't Kan verkeren. Gaat het slecht? 't Kan ook verkeren."
    }
-  ]
+  ],
+  "context": {
+   "date": "rond 1615",
+   "place": "Amsterdam",
+   "work": "Lijfspreuk van Bredero",
+   "scene": "Amsterdam groeit in die jaren razendsnel, en fortuinen worden er even snel gemaakt als verspeeld. Bredero, zoon van een schoenmaker en opgeleid als schilder, maakt toneel over gewone stadsmensen en ondertekent zijn werk met deze woorden."
+  }
  },
  {
   "id": "nl-plakkaat-1581",
@@ -11572,7 +11893,14 @@
     "type": "text",
     "text": "Een **analogie** kan een revolutie rechtvaardigen. Wie het beeld kiest, kiest ook de conclusie."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 juli 1581",
+   "place": "Staten-Generaal, Den Haag",
+   "work": "Plakkaat van Verlatinghe, aanhef",
+   "audience": "Alle inwoners en besturen van de opstandige gewesten",
+   "scene": "Tot nu toe zeiden de opstandelingen dat ze alleen tegen slechte raadgevers van de koning vochten. Nu zeggen ze de koning zelf de gehoorzaamheid op, en ambtenaren moeten hem afzweren. Zo’n stap vraagt om een ijzersterke verantwoording."
+  }
  },
  {
   "id": "nl-oranje-1584",
@@ -11621,7 +11949,14 @@
     "type": "text",
     "text": "Het Wilhelmus, het oudste volkslied ter wereld, laat hem nog steeds spreken: “Wilhelmus van Nassouwe ben ik, van Duitsen bloed.”"
    }
-  ]
+  ],
+  "context": {
+   "date": "10 juli 1584",
+   "place": "Prinsenhof, Delft",
+   "work": "Laatste woorden, volgens de overlevering",
+   "audience": "Zijn familie en hofhouding",
+   "scene": "De leider van de Opstand heeft net gegeten en verlaat de eetzaal, terwijl de Spaanse troepen de ene stad na de andere innemen. Zijn laatste woorden werden kort na de moord rondverteld. Of ze letterlijk kloppen, is niet zeker."
+  }
  },
  {
   "id": "nl-thorbecke-1849",
@@ -11669,7 +12004,14 @@
     "type": "text",
     "text": "Wie veel belooft, wordt aan woorden gemeten. Wie weinig belooft, aan resultaten."
    }
-  ]
+  ],
+  "context": {
+   "date": "1849",
+   "place": "Tweede Kamer, Den Haag",
+   "work": "Aantreden van het eerste kabinet-Thorbecke",
+   "audience": "De leden van de Tweede Kamer",
+   "scene": "De Leidse hoogleraar die de nieuwe grondwet schreef, krijgt een jaar later eindelijk de leiding van een kabinet, al mag koning Willem III hem niet. De uitspraak wordt hem toegeschreven, een letterlijk verslag ontbreekt."
+  }
  },
  {
   "id": "nl-kuyper-1880",
@@ -11717,7 +12059,14 @@
     "type": "text",
     "text": "Een beeld uit het boerenleven, een erf en een duim, droeg hier een heel wereldbeeld."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 oktober 1880",
+   "place": "Nieuwe Kerk, Amsterdam",
+   "work": "Souvereiniteit in eigen kring",
+   "audience": "Genodigden bij de opening van de Vrije Universiteit",
+   "scene": "De nieuwe universiteit begint met een handvol hoogleraren en studenten, betaald uit de bijdragen van gewone gereformeerde gezinnen. Kuyper moet aan een sceptische buitenwereld uitleggen waarom zo’n eigen instelling nodig is."
+  }
  },
  {
   "id": "nl-albert-1914",
@@ -11766,7 +12115,14 @@
     "type": "text",
     "text": "Soms is de sterkste belofte er een die je zelf in de hand hebt."
    }
-  ]
+  ],
+  "context": {
+   "date": "4 augustus 1914",
+   "place": "Paleis der Natie, Brussel",
+   "work": "Toespraak tot de Verenigde Kamers",
+   "audience": "De leden van Kamer en Senaat",
+   "scene": "België is neutraal en heeft een klein, slecht voorbereid leger, maar de regering heeft de Duitse eis afgewezen. De jonge koning komt te paard naar het parlement en vraagt een verdeeld land om eensgezind te zijn."
+  }
  },
  {
   "id": "nl-wilhelmina-1940",
@@ -11814,7 +12170,13 @@
     "type": "text",
     "text": "Een eerste zin kan een toon zetten die vijf jaar meegaat."
    }
-  ]
+  ],
+  "context": {
+   "date": "10 mei 1940",
+   "work": "Proclamatie bij de Duitse inval",
+   "audience": "Het Nederlandse volk",
+   "scene": "In alle vroegte landen parachutisten bij Den Haag, met de opdracht de koningin en de regering gevangen te nemen. Duitsland had beloofd de neutraliteit te eerbiedigen. Wilhelmina richt zich nog diezelfde dag tot haar volk."
+  }
  },
  {
   "id": "nl-februaristaking-1941",
@@ -11862,7 +12224,14 @@
     "type": "text",
     "text": "Elk jaar op 25 februari wordt bij het beeld van De Dokwerker in Amsterdam herdacht. Soms is één woord genoeg, als je het drie keer zegt."
    }
-  ]
+  ],
+  "context": {
+   "date": "25 februari 1941",
+   "place": "Amsterdam",
+   "work": "Stakingspamflet van de illegale CPN",
+   "audience": "Arbeiders en trampersoneel in Amsterdam",
+   "scene": "De avond ervoor hebben gemeentearbeiders op de Noordermarkt in de open lucht besproken wat ze kunnen doen. Staken is onder de bezetting verboden en levensgevaarlijk. Vóór de ochtenddienst moet het pamflet de hele stad bereiken."
+  }
  },
  {
   "id": "nl-juliana-1948",
@@ -11910,7 +12279,14 @@
     "type": "text",
     "text": "Bescheidenheid is ook een retorische keuze. Soms een heel krachtige."
    }
-  ]
+  ],
+  "context": {
+   "date": "6 september 1948",
+   "place": "Nieuwe Kerk, Amsterdam",
+   "work": "Inhuldigingsrede",
+   "audience": "De Staten-Generaal in verenigde vergadering",
+   "scene": "Juliana is 39 en heeft de oorlogsjaren met haar kinderen in Canada doorgebracht. Twee dagen eerder heeft haar moeder na een halve eeuw afstand gedaan. Nu moet ze in haar eigen toon laten horen wat voor koningin ze wil zijn."
+  }
  },
  {
   "id": "quote-nl-annefrank-voortleven",
@@ -11960,7 +12336,14 @@
     "type": "text",
     "text": "Het is vertaald in zeventig talen. Haar wens is uitgekomen."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 april 1944",
+   "place": "Het Achterhuis, Prinsengracht 263, Amsterdam",
+   "work": "Het Achterhuis, dagboekbrief van 5 april 1944",
+   "audience": "Haar denkbeeldige vriendin Kitty",
+   "scene": "Een week eerder heeft minister Bolkestein op Radio Oranje gevraagd om dagboeken en brieven uit de oorlog te bewaren. Anne, veertien jaar, neemt haar schrijven sindsdien nog serieuzer en vraagt zich af of ze echt talent heeft."
+  }
  },
  {
   "id": "quote-nl-multatuli-roeping",
@@ -12004,7 +12387,12 @@
     "type": "text",
     "text": "Multatuli betekent in het Latijn “ik heb veel gedragen”. Hij wist hoe moeilijk het is om je eigen idee na te leven."
    }
-  ]
+  ],
+  "context": {
+   "date": "1862",
+   "work": "Ideeën, eerste bundel",
+   "scene": "Max Havelaar heeft Multatuli beroemd gemaakt, maar niet rijk, en in Indië verandert er weinig. Hij begint aan een reeks losse, genummerde invallen waarin hij alles aanpakt wat hem dwarszit, van geloof tot opvoeding."
+  }
  },
  {
   "id": "quote-nl-spinoza-zeldzaam",
@@ -12055,7 +12443,13 @@
     "type": "text",
     "text": "Een goede afsluiter erkent de moeite van de lezer. Dat maakt het einde menselijk."
    }
-  ]
+  ],
+  "context": {
+   "date": "1677",
+   "place": "Amsterdam",
+   "work": "Ethica, deel V, slot",
+   "scene": "Spinoza heeft jaren aan zijn hoofdwerk gewerkt en het bij leven niet durven uitgeven, omdat men hem voor een atheïst hield. Enkele maanden na zijn dood laten vrienden het drukken, met alleen zijn initialen op de titelpagina."
+  }
  },
  {
   "id": "quote-nl-grotius-mare",
@@ -12100,7 +12494,14 @@
     "type": "text",
     "text": "De Groot ontsnapte later uit Slot Loevestein in een boekenkist. Een man van ideeën en van daden."
    }
-  ]
+  ],
+  "context": {
+   "date": "1609",
+   "place": "Leiden",
+   "work": "Mare liberum",
+   "audience": "De vorsten en volken van de christelijke wereld",
+   "scene": "De Republiek onderhandelt met Spanje over een bestand, en de Spanjaarden willen dat de Nederlanders uit Azië wegblijven. De jonge jurist levert de argumenten waarom niemand hun de vaart op Indië mag verbieden."
+  }
  },
  {
   "id": "quote-nl-huizinga-spel",
@@ -12144,7 +12545,12 @@
     "type": "text",
     "text": "Spelen is geen tijdverdrijf maar de oorsprong van orde."
    }
-  ]
+  ],
+  "context": {
+   "date": "1938",
+   "work": "Homo ludens",
+   "scene": "Huizinga is hoogleraar in Leiden en ziet hoe massabewegingen in Europa hun marsen en leuzen dodelijk ernstig nemen. Tegen die achtergrond onderzoekt hij wat spelen eigenlijk is, en wat een beschaving eraan te danken heeft."
+  }
  },
  {
   "id": "quote-nl-huizinga-herfsttij",
@@ -12188,7 +12594,12 @@
     "type": "text",
     "text": "Een goede eerste zin opent een deur. Deze opent er een van vijfhonderd jaar."
    }
-  ]
+  ],
+  "context": {
+   "date": "1919",
+   "work": "Herfsttij der Middeleeuwen, eerste zin",
+   "scene": "Het idee voor het boek kreeg Huizinga jaren eerder op een wandeling bij Groningen, met de schilderijen van Van Eyck in zijn hoofd. Hij schreef het terwijl om Nederland heen een wereldoorlog woedde en opnieuw een tijdperk ten einde liep."
+  }
  },
  {
   "id": "quote-nl-schmidt-dikkertje",
@@ -12232,7 +12643,12 @@
     "type": "text",
     "text": "Ze wordt de “koningin van het Nederlandse kinderboek” genoemd. Goede taal begint vaak met spelen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1950",
+   "work": "Dikkertje Dap",
+   "scene": "Schmidt werkt op de documentatieafdeling van Het Parool en schrijft tussendoor voor de krant. In de zuinige jaren na de oorlog zijn kinderversjes vaak vooral leerzaam. Zij stuurt haar jongetje liever ’s ochtends vroeg naar de dierentuin."
+  }
  },
  {
   "id": "quote-nl-vondel-trouw",
@@ -12282,7 +12698,13 @@
     "type": "text",
     "text": "Vondel schreef in de taal van zijn tijd. De oude spelling hoort bij het vers, net als de muziek bij een lied."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Schouwburg, Keizersgracht, Amsterdam",
+   "work": "Gijsbrecht van Aemstel, reizang",
+   "scene": "Amsterdam staat in brand, en Badeloch weet niet of haar man de strijd zal overleven. Terwijl zij op hem wacht, bezingt het koor wat hen verbindt. Vondel had twee jaar eerder zijn eigen vrouw Maaike verloren."
+  }
  },
  {
   "id": "quote-nl-bloem-dapperstraat",
@@ -12326,7 +12748,12 @@
     "type": "text",
     "text": "Schoonheid hoeft niet groots te zijn. Soms ligt ze in een gewone straat in de regen."
    }
-  ]
+  ],
+  "context": {
+   "date": "jaren 1940",
+   "work": "De Dapperstraat",
+   "scene": "Bloem is de zestig genaderd en heeft een leven vol geldzorgen en saaie kantoorbanen achter zich. De straat uit de titel is een echte marktstraat in Amsterdam-Oost, en geen plek waar dichters gewoonlijk hun inspiratie zoeken."
+  }
  },
  {
   "id": "quote-nl-campert-poezie",
@@ -12370,7 +12797,12 @@
     "type": "text",
     "text": "Het gedicht staat op muren, kaarten en in schoolboeken. Bevestig vandaag ook iets."
    }
-  ]
+  ],
+  "context": {
+   "date": "jaren 1950",
+   "work": "Poëzie is een daad",
+   "scene": "Campert is een twintiger en heeft in Parijs tussen schilders en dichters geleefd die alles anders wilden doen. In dit gedicht vraagt hij zich af waar een vers nog voor dient, enkele jaren na oorlog en bezetting."
+  }
  },
  {
   "id": "quote-nl-vanostaijen-boem",
@@ -12414,7 +12846,13 @@
     "type": "text",
     "text": "Van Ostaijen stierf in 1928 op 32-jarige leeftijd. Zijn experimenten zijn een eeuw later nog modern."
    }
-  ]
+  ],
+  "context": {
+   "date": "1921",
+   "place": "Antwerpen",
+   "work": "Boem Paukeslag, in: Bezette Stad",
+   "scene": "Van Ostaijen is als aanhanger van de Vlaamse beweging na de oorlog naar Berlijn uitgeweken en leeft er tussen dadaïsten en expressionisten. Hij kijkt terug op Antwerpen onder de bezetting, met zijn lege straten en lawaaiige music-halls."
+  }
  },
  {
   "id": "quote-nl-elsschot-droom",
@@ -12458,7 +12896,12 @@
     "type": "text",
     "text": "Iedereen kent een droom die op praktische bezwaren strandde."
    }
-  ]
+  ],
+  "context": {
+   "date": "1910",
+   "work": "Het huwelijk",
+   "scene": "Alfons De Ridder is 28, getrouwd en heeft nog geen boek gepubliceerd. Zijn gedicht over een verbitterd echtpaar blijft jaren in de la liggen. Pas in de jaren dertig komt het in druk en vindt het zijn lezers."
+  }
  },
  {
   "id": "quote-nl-haasse-oeroeg",
@@ -12502,7 +12945,13 @@
     "type": "text",
     "text": "Een eerste zin hoeft niet lang te zijn. Hij moet een vraag oproepen: waarom niet meer?"
    }
-  ]
+  ],
+  "context": {
+   "date": "1948",
+   "work": "Oeroeg, eerste zin",
+   "audience": "De lezers van het Boekenweekgeschenk",
+   "scene": "De novelle wint een prijsvraag en wordt in de Boekenweek zonder naam van de schrijver uitgedeeld. Intussen vechten Nederlandse soldaten op Java. Haasse schrijft over de plek waar zij zelf opgroeide."
+  }
  },
  {
   "id": "quote-nl-conscience-lezen",
@@ -12546,7 +12995,12 @@
     "type": "text",
     "text": "Wie lezers maakt, verandert een land meer dan wie alleen boeken maakt."
    }
-  ]
+  ],
+  "context": {
+   "place": "Antwerpen",
+   "work": "Opschrift bij het standbeeld van Hendrik Conscience",
+   "scene": "Conscience, zoon van een Franse vader en een Vlaamse moeder, schreef in de taal van gewone mensen, tegen de mode in. De woorden zijn niet van hem maar over hem, als dank van een publiek dat vóór hem weinig te lezen had."
+  }
  },
  {
   "id": "quote-nl-stevin-wonder",
@@ -12590,7 +13044,13 @@
     "type": "text",
     "text": "Het Nederlandse woord *wiskunde*, de “kunst van het gewisse”, danken we aan hem."
    }
-  ]
+  ],
+  "context": {
+   "date": "1586",
+   "place": "Leiden",
+   "work": "De Beghinselen der Weeghconst",
+   "scene": "Stevin, afkomstig uit Brugge, heeft zich in Leiden gevestigd en vindt Nederlands de beste taal voor de wetenschap. In zijn boek over gewicht en evenwicht lost hij een oud raadsel op: hoe zwaar trekt een last op een helling?"
+  }
  },
  {
   "id": "quote-nl-tollens-bloed",
@@ -12634,7 +13094,12 @@
     "type": "text",
     "text": "Wie een tekst zingt, zingt ook zijn ideeën mee. Het loont om te luisteren naar wat je zingt."
    }
-  ]
+  ],
+  "context": {
+   "date": "1817",
+   "work": "Wien Neêrlands bloed",
+   "scene": "Napoleon is verslagen en Noord en Zuid vormen samen een nieuw koninkrijk, dat nog geen gevoel van eenheid kent. Het Wilhelmus geldt als een partijlied van Oranje, dus looft men een prijs uit voor iets waar iedereen zich in kan vinden."
+  }
  },
  {
   "id": "quote-nl-gezelle-riet",
@@ -12684,7 +13149,12 @@
     "type": "text",
     "text": "Gezelle wordt gezien als de grootste Vlaamse dichter van de negentiende eeuw. Luister eens naar een woord voor je het begrijpt."
    }
-  ]
+  ],
+  "context": {
+   "date": "1858",
+   "work": "’t Ruischen van het ranke riet",
+   "scene": "Gezelle geeft les in Roeselare en publiceert dat jaar zijn eerste bundels. Collega’s en overheden vinden de jonge priester maar vreemd. Aan de waterkant hoort hij in de wind een stem die op de zijne lijkt."
+  }
  },
  {
   "id": "quote-nl-erasmus-concedo",
@@ -12735,7 +13205,12 @@
     "type": "text",
     "text": "Wie een tekst schrijft, bepaalt niet altijd hoe hij gelezen wordt."
    }
-  ]
+  ],
+  "context": {
+   "date": "vanaf 1509",
+   "work": "Motto bij zijn embleem van Terminus",
+   "scene": "In Italië krijgt Erasmus van zijn leerling Alexander Stewart, een Schotse koningszoon, een antieke gemme cadeau. Hij laat er een zegel van maken voor zijn brieven. Vijanden zien er het bewijs in dat hij zich boven iedereen verheven voelt."
+  }
  },
  {
   "id": "quote-nl-oranje-tranquillus",
@@ -12780,7 +13255,11 @@
     "type": "text",
     "text": "In crisis is wie kalm blijft vaak degene die gevolgd wordt."
    }
-  ]
+  ],
+  "context": {
+   "work": "Lijfspreuk van Willem van Oranje",
+   "scene": "Willem van Oranje was een van de rijkste edelen van de Nederlanden voordat hij tegen Filips II in opstand kwam. De spreuk hoort bij de penningen en zinnebeelden waarmee hij en zijn aanhang zich lieten kennen, vaak samen met een ijsvogel op zee."
+  }
  },
  {
   "id": "quote-nl-coen-dispereert",
@@ -12824,6 +13303,12 @@
     "type": "text",
     "text": "Een citaat kan moedig klinken en toch een zware schaduw dragen. Kijk altijd wie het zei."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 september 1618",
+   "work": "Brief aan de Heren XVII",
+   "audience": "De Heren XVII, bestuurders van de VOC",
+   "scene": "Coen is pas aangesteld als hoogste gezagsdrager in Azië en voelt zich door zijn bazen in de steek gelaten. Engelse concurrenten en Javaanse vorsten bedreigen de handelsposten. Hij vraagt om schepen, geld, soldaten en vooral durf."
+  }
  }
 ]

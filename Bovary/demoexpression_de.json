@@ -1,8 +1,19 @@
 {
  "expression": "Etwas auf dem Kerbholz haben",
- "meaning": "Etwas Unrechtes getan haben, eine Schuld oder Straftat auf dem Gewissen haben.",
- "origin": "Das Kerbholz war ein Holzstab, in den Kerben für Schulden oder Lieferungen geschnitten wurden. Er wurde längs gespalten: Gläubiger und Schuldner behielten je eine Hälfte.",
- "story": "Beim Bezahlen legte man die beiden Hälften aneinander, und die Kerben mussten genau passen, so ließ sich nicht schummeln. Wer viel auf dem Kerbholz hatte, stand also tief in der Schuld.",
+ "meaning": "Etwas Unrechtes getan haben: Auf dem Konto stehen Vergehen, für die man noch geradestehen müsste.",
+ "parts": [
+  {
+   "word": "Das Kerbholz",
+   "note": "Ein Holzstab, in den man für jeden geschuldeten Betrag eine Kerbe schnitt. Er war ein Schuldschein für Leute, die nicht lesen und schreiben konnten."
+  },
+  {
+   "word": "Auf dem Kerbholz",
+   "note": "Was dort eingeschnitten ist, ist man noch schuldig. Aus den Schulden in Geld wurde mit der Zeit die Schuld im moralischen Sinn."
+  }
+ ],
+ "join": "→",
+ "origin": "Kerbhölzer waren in ganz Europa üblich, vom Mittelalter bis ins 19. Jahrhundert, und viele liegen heute in Museen. Die Herkunft der Wendung gilt deshalb als gesichert. Nur wann aus den Schulden Untaten wurden, lässt sich nicht genau sagen.",
+ "story": "Ein Wirtshaus, vor ein paar hundert Jahren. Der Gast hat kein Geld dabei. Der Wirt schneidet Kerben quer in einen Stab und spaltet ihn der Länge nach: eine Hälfte für ihn, eine für den Gast.\n\nAm Zahltag legen beide ihre Hälften aneinander. Hat jemand heimlich eine Kerbe dazugeschnitten, passt es nicht mehr. Wer viele Kerben hat, steht tief in der Schuld. Das Holz ist verschwunden, der schlechte Ruf ist geblieben.",
  "example": "Der Verdächtige hatte schon einiges auf dem Kerbholz.",
- "tip": "Heute meist für Vergehen und Straftaten, nicht mehr für echte Geldschulden."
+ "tip": "Meist mit „einiges“, „viel“ oder „nichts“: Er hat einiges auf dem Kerbholz. Es geht um Vergehen, nicht mehr um Geld, und der Ton ist umgangssprachlich."
 }

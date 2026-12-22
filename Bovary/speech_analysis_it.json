@@ -1,0 +1,1938 @@
+{
+ "speeches": {
+  "lincoln-gettysburg": {
+   "before": "La guerra è cominciata nel 1861, quando undici Stati del Sud si sono staccati per difendere la schiavitù. Il 1° gennaio 1863 Lincoln ha dichiarato liberi gli schiavi dei territori ribelli: da quel momento non si combatte più soltanto per tenere unito il Paese.\n\nMa il Nord è stanco. A luglio, a New York, una rivolta contro la leva obbligatoria ha fatto più di cento morti, e fra un anno si vota. **Il presidente può perdere la guerra, e anche il posto.**",
+   "devices": [
+    {
+     "name": "Il tricolon",
+     "line": "del popolo, dal popolo, per il popolo",
+     "what": "Tre elementi della stessa forma e della stessa lunghezza messi in fila.",
+     "effect": "Tre passi bastano a dire tutto di una democrazia: di chi è, chi la esercita, a chi serve. Chi ascolta può ripeterla uscendo dal cimitero, senza averla mai letta."
+    },
+    {
+     "name": "L'anafora",
+     "line": "non possiamo dedicare, non possiamo consacrare, non possiamo santificare",
+     "what": "Più frasi consecutive cominciano con le stesse parole.",
+     "effect": "È venuto a inaugurare un cimitero e dichiara, tre volte, di non poterlo fare. Ogni verbo è più sacro del precedente: il merito passa dagli oratori ai soldati."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "ciò che diciamo qui, ma non potrà mai dimenticare ciò che essi fecero qui",
+     "what": "Due idee opposte messe una di fronte all'altra.",
+     "effect": "Parole contro fatti, noi contro loro. Lincoln rimpicciolisce il proprio discorso per ingrandire i morti. L'ironia della storia: il mondo ha ricordato anche le parole."
+    },
+    {
+     "name": "La metafora della nascita",
+     "line": "una nuova nascita di libertà",
+     "what": "Si parla di una cosa con le parole di un'altra, senza dire «come».",
+     "effect": "La nazione, all'inizio del discorso, è «concepita»; alla fine rinasce. In mezzo ci sono le tombe. I caduti non chiudono una storia: la fanno ricominciare."
+    }
+   ],
+   "after": "L'applauso fu educato e i giornali si divisero secondo il partito. La guerra finì nell'aprile 1865; cinque giorni dopo la resa del generale sudista Lee, Lincoln fu colpito a morte in un teatro. Alla fine dello stesso anno la schiavitù era abolita in tutto il Paese. Oggi il discorso è inciso nel marmo del Lincoln Memorial, a Washington, **dove Martin Luther King parlò nel 1963**."
+  },
+  "truth-akron": {
+   "before": "Nel 1851 negli Stati Uniti ci sono più di tre milioni di schiavi, e una donna sposata non dispone quasi di nulla: né del salario, né dei figli in caso di separazione. Il movimento per i diritti delle donne ha appena tre anni.\n\nTruth ha già fatto una cosa inaudita: nel 1828 ha vinto in tribunale contro il bianco che aveva venduto illegalmente suo figlio Peter in Alabama. Vive della vendita della propria autobiografia, che ha dettato, e gira il Paese da sola. **È nera, donna, ex schiava: in sala nessuno è meno previsto di lei.**",
+   "devices": [
+    {
+     "name": "La domanda retorica",
+     "line": "c'è un uomo che possa fare di più?",
+     "what": "Una domanda di cui tutti conoscono già la risposta.",
+     "effect": "Nessun uomo in sala può rispondere «io». La domanda rovescia la prova: non è più lei a dover dimostrare di essere forte, sono loro a dover dimostrare il contrario."
+    },
+    {
+     "name": "Il polisindeto",
+     "line": "Ho arato e mietuto e sgranato e spaccato legna e falciato",
+     "what": "La stessa congiunzione, «e», ripetuta fra tutti gli elementi di un elenco.",
+     "effect": "Ogni «e» aggiunge un lavoro senza lasciare riposo, come una giornata nei campi. L'elenco non sostiene un'opinione: porta il corpo di lei come prova."
+    },
+    {
+     "name": "Il parallelismo",
+     "line": "Ho tanti muscoli quanto qualsiasi uomo e posso lavorare quanto qualsiasi uomo",
+     "what": "La stessa costruzione ripetuta in due frasi vicine.",
+     "effect": "L'uguaglianza che gli altri discutono, la frase la mette già in atto: da una parte lei, dall'altra «qualsiasi uomo», e in mezzo sempre lo stesso «quanto»."
+    }
+   ],
+   "after": "Truth continuò a parlare per altri trent'anni. Durante la guerra civile raccolse viveri per i soldati neri e nel 1864 fu ricevuta da Lincoln. Morì nel 1883 senza aver mai potuto votare. Dal 2009 un suo busto è nel Campidoglio di Washington, **il primo dedicato lì a una donna nera**. Sotto il suo nome circola ancora, quasi sempre, la versione riscritta da Gage."
+  },
+  "cicero-catiline": {
+   "before": "Catilina è un nobile pieno di debiti che ha perso le elezioni a console due volte. Attira chi è rovinato come lui promettendo di cancellare i debiti, e in Etruria un suo uomo, Manlio, sta già radunando un esercito.\n\nCicerone è il suo contrario: il primo della famiglia ad arrivare al potere, senza antenati da esibire. Il Senato gli ha dato poteri straordinari, ma mettere a morte un cittadino senza processo può costargli la carriera. **Gli serve che Catilina se ne vada da solo.**",
+   "devices": [
+    {
+     "name": "L'apostrofe",
+     "line": "Fino a quando, Catilina, abuserai della nostra pazienza?",
+     "what": "L'oratore lascia il pubblico e si rivolge direttamente a una persona.",
+     "effect": "Un discorso al Senato comincerebbe con un saluto ai senatori. Qui no: il primo a essere nominato è l'accusato, e tutta la sala si gira a guardarlo."
+    },
+    {
+     "name": "Le interrogative a raffica",
+     "line": "dove sei stato, chi hai convocato, quale decisione hai preso",
+     "what": "Una serie di domande brevi che non aspettano risposta.",
+     "effect": "Sembra un interrogatorio, ma Cicerone conosce già le risposte e lo fa capire. Senza mostrare una prova, dice a Catilina che le sue spie sanno tutto."
+    },
+    {
+     "name": "L'enumerazione",
+     "line": "il presidio notturno del Palatino, le ronde della città, la paura del popolo",
+     "what": "Un elenco di elementi che si accumulano.",
+     "effect": "In poche parole la città intera entra nella sala: guardie, strade, folla impaurita. Chi non ha paura di tutto questo, lascia intendere, non è più un romano come gli altri."
+    },
+    {
+     "name": "L'esclamazione",
+     "line": "O tempi! O costumi!",
+     "what": "Un grido breve che interrompe il ragionamento.",
+     "effect": "Non accusa più un uomo ma un'epoca intera, che sa e lascia fare. In latino, *O tempora, o mores!*, è diventata la battuta di chiunque brontoli contro i suoi contemporanei."
+    }
+   ],
+   "after": "Il 5 dicembre cinque complici di Catilina furono strangolati in carcere senza processo. Cicerone fu acclamato «padre della patria», poi, nel 58 a.C., pagò quella scelta con l'esilio. Il testo che leggiamo non è una trascrizione: **lo pubblicò lui stesso circa tre anni dopo**, e può averlo ritoccato. Da allora generazioni di studenti imparano il latino con queste righe."
+  },
+  "hugo-misere": {
+   "before": "Nel febbraio 1848 una rivoluzione ha cacciato il re e la Repubblica ha promesso lavoro a tutti. A giugno, però, il governo chiude gli «ateliers nationaux», i cantieri pubblici che davano un salario ai disoccupati. Gli operai alzano le barricate e l'esercito ne uccide migliaia.\n\nUn anno dopo la paura non è passata. Per la maggioranza la povertà è una fatalità, e chi ne parla è un agitatore. Hugo deve a quella maggioranza il suo seggio: **quel giorno parla contro il proprio campo.**",
+   "devices": [
+    {
+     "name": "La concessione",
+     "line": "Non sono, signori, di quelli che credono che si possa sopprimere la sofferenza in questo mondo",
+     "what": "Dare ragione all'avversario su un punto per avanzare meglio sul resto.",
+     "effect": "La destra si aspetta un sognatore. Ammettendo che la sofferenza non sparirà mai, Hugo le toglie l'argomento migliore **prima ancora che lo usi**."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "la sofferenza è una legge divina; […] distruggere la miseria",
+     "what": "Due idee messe a confronto perché si veda la differenza.",
+     "effect": "La sofferenza viene da Dio, la miseria viene dagli uomini. Il discorso intero sta nella distanza fra due parole che tutti confondevano."
+    },
+    {
+     "name": "La correzione",
+     "line": "non dico diminuire, ridurre, limitare, circoscrivere; dico distruggere",
+     "what": "Scartare una dopo l'altra le parole troppo deboli, per imporre quella giusta.",
+     "effect": "Quattro verbi da compromesso, gli stessi che i deputati si preparavano a proporre, cadono uno dopo l'altro. Ne resta uno solo, e non si può più addolcire."
+    },
+    {
+     "name": "La similitudine",
+     "line": "come la lebbra era una malattia del corpo umano",
+     "what": "Un paragone esplicito, introdotto da «come».",
+     "effect": "La lebbra sembrava eterna ed è sparita dall'Europa. Se la miseria è una malattia, non è più un destino: qualcuno può, e quindi deve, curarla."
+    }
+   ],
+   "after": "Hugo si allontanò per sempre dai suoi vecchi alleati. Il 2 dicembre 1851 si oppose al colpo di Stato di Luigi Napoleone Bonaparte e partì per un esilio di quasi diciannove anni. A Guernsey, un'isola della Manica, finì il romanzo che prolunga questo discorso: *I miserabili*, 1862. Oggi le associazioni francesi contro la povertà citano ancora questa pagina."
+  },
+  "danton-audace": {
+   "before": "In aprile la Francia ha dichiarato guerra all'Austria, e la guerra va malissimo: ufficiali nobili passano al nemico, i soldati scappano. A luglio il duca di Brunswick, capo degli invasori, minaccia di distruggere Parigi se si tocca il re. Ottiene l'effetto opposto: il 10 agosto la folla assalta il palazzo delle Tuileries e la famiglia reale finisce prigioniera.\n\nAlcuni ministri vogliono portare il governo lontano dalla capitale. **Danton, che ha trentadue anni, si oppone: chi lascia Parigi perde la Francia.**",
+   "devices": [
+    {
+     "name": "La ripetizione in crescendo",
+     "line": "audacia, ancora audacia, sempre audacia",
+     "what": "La stessa parola torna, accompagnata ogni volta da un termine più forte.",
+     "effect": "«Ancora» chiede uno sforzo in più, «sempre» toglie il limite. In francese, *de l'audace, encore de l'audace, toujours de l'audace*, il ritmo è quello di un tamburo che accelera."
+    },
+    {
+     "name": "La correzione",
+     "line": "non è un segnale d'allarme: è la carica contro i nemici della patria",
+     "what": "Negare il nome abituale di una cosa per dargliene un altro.",
+     "effect": "Tutti stanno per sentire le campane e avranno paura. Danton cambia in anticipo il significato di quel suono: da «scappate» diventa «attaccate»."
+    },
+    {
+     "name": "Il presente al posto del futuro",
+     "line": "e la Francia è salva",
+     "what": "Un fatto ancora da venire detto come se fosse già accaduto.",
+     "effect": "Non dice «sarà salva». Fra l'audacia e la salvezza non c'è spazio per il dubbio: a deputati che pensano alla fuga offre una vittoria già scritta."
+    }
+   ],
+   "after": "L'Assemblea applaudì e decretò la pena di morte per chi rifiutasse di marciare o di consegnare le armi. Il 21 settembre, il giorno dopo la vittoria di Valmy, la monarchia fu abolita. A Danton si rimprovera di non aver fermato i massacri nelle prigioni. Le parole ci arrivano dai giornali, con piccole differenze; **il triplo «audacia» è diventato un proverbio francese.**"
+  },
+  "elizabeth-tilbury": {
+   "before": "Filippo II di Spagna è l'uomo più potente d'Europa. È stato il marito di Maria, la sorellastra cattolica di Elisabetta, e considera quest'ultima un'eretica sul trono sbagliato. Nel 1587 lei ha fatto decapitare Maria Stuarda, la rivale cattolica: per Filippo è il pretesto che mancava.\n\nL'Inghilterra non ha un esercito permanente, solo uomini presi dai campi e addestrati in fretta. Se gli spagnoli sbarcano, **Londra dista un giorno di marcia o poco più.**",
+   "devices": [
+    {
+     "name": "La prolessi",
+     "line": "So di avere il corpo di una donna debole e fragile",
+     "what": "Dire per primi l'obiezione che gli altri stanno pensando.",
+     "effect": "L'obiezione è nella testa di ogni soldato. Detta da lei, ad alta voce, non può più essere mormorata: resta soltanto da ascoltare la risposta."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "ma ho il cuore e lo stomaco di un re, e di un re d'Inghilterra per giunta",
+     "what": "Due immagini contrarie accostate nella stessa frase.",
+     "effect": "Fuori una donna, dentro un re. Il piccolo «per giunta» è un colpo d'orgoglio offerto ai soldati: non un re qualunque, il loro."
+    },
+    {
+     "name": "La contrapposizione",
+     "line": "Temano i tiranni; io mi sono sempre comportata",
+     "what": "Definire sé stessi mostrando chi è il proprio contrario.",
+     "effect": "I consiglieri temevano un attentato. Lei trasforma il rischio in prova: solo un tiranno ha paura del suo popolo armato, dunque Filippo, e non lei."
+    },
+    {
+     "name": "L'alternativa estrema",
+     "line": "vivere o morire tra tutti voi",
+     "what": "Mettere in gioco i due soli esiti possibili.",
+     "effect": "Una regina, di solito, guarda la guerra da lontano. Con tre parole, «tra tutti voi», si mette nella stessa fila dei contadini che la ascoltano."
+    }
+   ],
+   "after": "Lo sbarco non ci fu: vento e tempeste spinsero la flotta spagnola attorno alla Scozia, e molte navi non tornarono mai a casa. Molti marinai inglesi, invece, morirono di malattia senza aver ricevuto la paga. Elisabetta regnò fino al 1603. Gli storici discutono se le parole siano proprio sue, perché la lettera di Sharp è tarda, **ma ormai sono la sua voce per tutti.**"
+  },
+  "douglass-fourth": {
+   "before": "Per la legge del 1850 chi aiuta uno schiavo in fuga rischia il carcere, e un nero libero può essere portato al Sud sulla parola di un cacciatore di uomini. Molte famiglie di Rochester stanno scappando in Canada, a poche ore di battello: la casa di Douglass è una delle ultime tappe prima del lago.\n\nLui stesso è legalmente libero solo dal 1846, quando amici inglesi lo hanno comprato dal suo padrone per 150 sterline. **A quest'uomo si chiede di festeggiare la libertà.**",
+   "devices": [
+    {
+     "name": "L'antitesi",
+     "line": "Questo Quattro Luglio è vostro, non mio. Voi potete gioire, io devo piangere.",
+     "what": "Due termini opposti si rispondono parola per parola.",
+     "effect": "Il pubblico è venuto a condividere una festa e scopre che c'è un confine in mezzo alla sala. Nessun insulto: bastano due pronomi per tracciarlo."
+    },
+    {
+     "name": "L'accumulazione",
+     "line": "pura retorica, frode, inganno, empietà e ipocrisia",
+     "what": "Molti termini vicini nel significato, gettati uno sull'altro.",
+     "effect": "Una sola parola si potrebbe discutere, cinque di fila no. I bei suoni della festa, campane e inni, vengono ribattezzati uno per uno."
+    },
+    {
+     "name": "La domanda e la risposta",
+     "line": "Che cos'è, per lo schiavo americano, il vostro 4 luglio? Rispondo",
+     "what": "L'oratore pone una domanda e si risponde da solo.",
+     "effect": "Costringe chi ascolta a guardare la festa con altri occhi per un istante. Il «vostro», infilato nella domanda, contiene già tutta la risposta."
+    },
+    {
+     "name": "La metafora",
+     "line": "un velo sottile per coprire crimini",
+     "what": "Un'immagine concreta al posto di un'idea astratta.",
+     "effect": "Le preghiere del 4 luglio diventano una stoffa stesa su qualcosa che non si vuole vedere. È sottile: basta un discorso per strapparla."
+    }
+   ],
+   "after": "La sala, tutta di antischiavisti, applaudì a lungo e ordinò subito centinaia di copie stampate. Douglass, durante la guerra civile, convinse Lincoln ad accettare soldati neri; due suoi figli si arruolarono. Morì nel 1895, celebre in tutto il mondo. Ancora oggi, **ogni 4 luglio, negli Stati Uniti gruppi di cittadini leggono questo discorso ad alta voce in piazza.**"
+  },
+  "jaures-jeunesse": {
+   "before": "Nel 1871 la Francia ha perso contro la Germania l'Alsazia e una parte della Lorena. Da allora nelle scuole si insegna la rivincita: carte con le province dipinte di viola, esercizi col fucile, eroi in uniforme. Coraggio vuol dire coraggio in battaglia.\n\nJaurès viene da un'altra battaglia, quella per l'innocenza del capitano Dreyfus: gli è costata il seggio nel 1898, e lo ha riconquistato solo da un anno. **Sa che dire la verità può essere più rischioso che marciare.**",
+   "devices": [
+    {
+     "name": "L'anafora",
+     "line": "Il coraggio è cercare la verità e dirla",
+     "what": "Le stesse parole aprono frasi successive.",
+     "effect": "«Il coraggio è» torna come un ritornello. A ogni giro la parola cambia un po' significato, finché non resta quasi più nulla dell'eroe con la spada."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "andare verso l'ideale e comprendere il reale",
+     "what": "Due termini opposti tenuti insieme nella stessa frase.",
+     "effect": "Ai giovani si dice di solito di scegliere: sognatori o pratici. Jaurès unisce i due con una semplice «e»: il coraggio sta proprio nel non rinunciare a nessuno."
+    },
+    {
+     "name": "L'infinito che definisce",
+     "line": "amare la vita e guardare la morte con sguardo tranquillo",
+     "what": "Usare verbi all'infinito, senza soggetto né tempo.",
+     "effect": "Senza «io» e senza «voi», la frase è di chiunque la dica. Non è un ordine agli studenti, è una porta lasciata aperta."
+    },
+    {
+     "name": "L'enumerazione ternaria",
+     "line": "con la nostra anima, la nostra bocca e le nostre mani",
+     "what": "Tre elementi in fila che coprono un intero.",
+     "effect": "Si può mentire pensando, parlando o applaudendo. Il cerchio si stringe fino al gesto più banale in una sala di premiazione: battere le mani con gli altri."
+    }
+   ],
+   "after": "Un anno dopo Jaurès fondò il giornale *L'Humanité*. Passò l'ultimo decennio a cercare di impedire la guerra con la Germania. Il suo assassino, un nazionalista, fu assolto nel 1919; nel 1924 il corpo di Jaurès fu portato al Panthéon, tra i grandi di Francia. **La pagina sul coraggio, in Francia, si legge ancora a scuola.**"
+  },
+  "joseph-surrender": {
+   "before": "Nel 1855 un trattato lasciava ai Nez Perce quasi tutte le loro terre. Poi fu trovato l'oro, e nel 1863 un secondo trattato ne tolse nove decimi. Il padre di Giuseppe non lo firmò mai e, morendo, si fece promettere dal figlio che la valle dov'era sepolto non sarebbe stata venduta.\n\nNel maggio 1877 il generale Howard dà trenta giorni per andarsene. Alcuni giovani, esasperati, uccidono dei coloni: comincia la fuga. **Giuseppe non voleva quella guerra, e per mesi ha avuto il compito di proteggere donne, vecchi e bambini.**",
+   "devices": [
+    {
+     "name": "La paratassi",
+     "line": "Fa freddo e non abbiamo coperte; i bambini piccoli muoiono di freddo.",
+     "what": "Frasi brevi accostate, senza «perché» né «dunque».",
+     "effect": "Nessuna accusa, nessuna spiegazione. Il generale che ascolta deve fare da sé il collegamento fra la neve, le coperte mancanti e i bambini."
+    },
+    {
+     "name": "La ripetizione",
+     "line": "Looking Glass è morto, Too-hul-hul-sote è morto. I vecchi sono tutti morti.",
+     "what": "La stessa parola torna più volte a breve distanza.",
+     "effect": "«Morto» batte come una campana. I nomi propri scorrono e la parola accanto non cambia mai: è l'appello di un popolo che non risponde più."
+    },
+    {
+     "name": "La metafora del cuore",
+     "line": "il mio cuore è malato e triste",
+     "what": "Una parte del corpo dà forma a un sentimento.",
+     "effect": "Non parla di sconfitta militare. Un capo che confessa la tristezza invece di vantare l'onore toglie al vincitore il piacere del trionfo."
+    },
+    {
+     "name": "L'immagine solenne del tempo",
+     "line": "Dal punto in cui ora sta il sole, non combatterò mai più",
+     "what": "Indicare un momento attraverso un'immagine della natura.",
+     "effect": "Una data la leggono i soldati, il sole lo vedono tutti. La promessa ha un testimone che nessuno può corrompere, e che domani tornerà a sorgere."
+    }
+   ],
+   "after": "Il colonnello Miles aveva promesso il ritorno verso casa. Washington non lo permise: i prigionieri furono mandati in Kansas e poi in Oklahoma, dove molti morirono di malaria. Solo nel 1885 i superstiti tornarono nel Nord-Ovest, ma Giuseppe mai nella sua valle. Morì nel 1904; **il medico della riserva scrisse che era morto di crepacuore.**"
+  },
+  "antony-caesar": {
+   "before": "Bruto ha appena spiegato alla piazza perché ha ucciso un amico: lo amava, dice, ma amava di più Roma, e Cesare voleva farsi re. La folla è convinta, qualcuno propone di fargli una statua. Cassio, l'altro capo della congiura, aveva sconsigliato di lasciar parlare Antonio. Bruto, sicuro della propria onestà, gli ha dato il permesso ed è perfino uscito di scena.\n\n**Antonio resta solo con un cadavere, un pubblico ostile e un testamento in tasca.**",
+   "devices": [
+    {
+     "name": "L'antifrasi, o ironia",
+     "line": "e Bruto è un uomo d'onore",
+     "what": "Dire il contrario di ciò che si vuole far capire.",
+     "effect": "Le parole restano un complimento, il senso si rovescia poco a poco. Antonio non ha violato i patti: è la folla che, da sola, arriva alla parola «traditori»."
+    },
+    {
+     "name": "La captatio benevolentiae",
+     "line": "Amici, romani, concittadini, prestatemi orecchio",
+     "what": "Conquistare la simpatia di chi ascolta fin dalle prime parole.",
+     "effect": "Bruto aveva cominciato con «Romani». Antonio mette davanti «amici»: prima il legame personale, poi la politica. Chiede solo un orecchio, quasi un favore."
+    },
+    {
+     "name": "La litote, o falsa modestia",
+     "line": "vengo a seppellire Cesare, non a lodarlo",
+     "what": "Fingere di fare meno di ciò che si fa davvero.",
+     "effect": "Un elogio, in quel momento, sarebbe fischiato. Annunciando un semplice funerale Antonio abbassa le difese, e poi per tutta la scena non farà altro che lodare."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "Il male che gli uomini fanno sopravvive loro; il bene è spesso sepolto con le loro ossa",
+     "what": "Due affermazioni contrarie costruite allo stesso modo.",
+     "effect": "Sembra una massima malinconica, è un'esca. Se il bene fatto da Cesare è stato sepolto, a chi ascolta viene subito voglia di sapere quale fosse."
+    }
+   ],
+   "after": "Nella tragedia Antonio legge infine il testamento: Cesare lascia denaro a ogni cittadino. La folla corre a bruciare le case dei congiurati e, per errore, fa a pezzi un poeta che ha lo stesso nome di uno di loro. Bruto e Cassio fuggono da Roma. Da più di quattro secoli la scena si studia **come lezione di manipolazione**: mostra come si può accusare senza mai accusare."
+  },
+  "pericles-funeral": {
+   "before": "Atene è ricca e temuta: ha trasformato i suoi alleati in sudditi che pagano. Sparta e le altre città le hanno dichiarato guerra. Pericle sa che per terra gli spartani sono più forti: ha fatto entrare tutti i contadini dentro le mura e lascia che il nemico bruci i loro campi, mentre la flotta colpisce altrove.\n\nLa scelta è sensata e odiosa. **Chi ascolta il discorso ha perso un figlio, un raccolto, o tutti e due.**",
+   "devices": [
+    {
+     "name": "La massima",
+     "line": "Poiché gli uomini illustri hanno per sepolcro la terra intera.",
+     "what": "Una verità generale, senza nomi né date.",
+     "effect": "Ogni famiglia in lacrime può metterci il proprio figlio. Un soldato qualunque, sepolto con molti altri, diventa di colpo un uomo illustre."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "non è amministrata per pochi, ma per i più",
+     "what": "Due termini contrari messi a confronto.",
+     "effect": "«Pochi» è Sparta, governata da un gruppo ristretto. Senza nominare il nemico, Pericle spiega per che cosa si combatte: due modi opposti di vivere insieme."
+    },
+    {
+     "name": "Il rovesciamento",
+     "line": "siamo piuttosto noi un modello per altri che imitatori di altri",
+     "what": "Scambiare le parti: chi sembrava seguire, guida.",
+     "effect": "A gente chiusa dentro le mura, che vede il fumo dei propri campi, ricorda che è il mondo a guardare Atene. L'orgoglio deve prendere il posto della paura."
+    }
+   ],
+   "after": "Pochi mesi dopo la peste, portata nella città sovraffollata, uccise forse un quarto degli abitanti, compresi due figli di Pericle; poi toccò a lui. Atene si arrese a Sparta nel 404 a.C. Il discorso esiste solo nella versione di Tucidide, scritta anni dopo. **Da allora chi vuole elogiare la democrazia ricomincia da qui**, dai rivoluzionari francesi ai presidenti americani."
+  },
+  "socrates-apology": {
+   "before": "Nel 404 a.C. Sparta ha vinto la guerra e ha imposto ad Atene trenta tiranni, che in pochi mesi hanno fatto uccidere più di mille cittadini. Il loro capo, Crizia, aveva frequentato Socrate. Tornata la democrazia, un'amnistia vieta di processare qualcuno per quei fatti: l'accusa parlerà dunque di dèi e di giovani, ma **tutti in tribunale pensano a Crizia.**\n\nSocrate passa le giornate in piazza a fare domande imbarazzanti. Ha tre figli, nessuna ricchezza, e non ha mai scritto una riga.",
+   "devices": [
+    {
+     "name": "Il paradosso",
+     "line": "ciò che non so, non credo neppure di saperlo",
+     "what": "Un'affermazione che sembra assurda e invece, a pensarci, regge.",
+     "effect": "L'uomo accusato di credersi troppo furbo rivendica la propria ignoranza. Il pubblico non sa se ridere o arrabbiarsi: i sapienti della città sono avvisati."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "io a morire, voi a vivere",
+     "what": "Due destini opposti in pochissime parole.",
+     "effect": "Sembra che i giudici abbiano la parte migliore. Subito dopo Socrate mette in dubbio proprio questo: il condannato, tranquillo, lascia ai vincitori l'inquietudine."
+    },
+    {
+     "name": "L'ironia socratica",
+     "line": "Probabilmente sono più sapiente di quest'uomo in questo piccolo punto",
+     "what": "Fingersi piccoli per far vedere la piccolezza degli altri.",
+     "effect": "«Piccolo punto», dice, e intanto demolisce la reputazione di un uomo potente. La modestia della forma rende la frecciata più difficile da perdonare."
+    },
+    {
+     "name": "La massima",
+     "line": "Una vita senza ricerca non è degna di essere vissuta da un uomo.",
+     "what": "Una verità generale chiusa in una sola frase.",
+     "effect": "Potrebbe salvarsi promettendo di tacere. Questa frase spiega il rifiuto: per lui smettere di fare domande sarebbe già una forma di morte."
+    }
+   ],
+   "after": "Gli amici avevano corrotto i guardiani per farlo fuggire. Socrate rifiutò: non si obbedisce alle leggi solo quando fa comodo. Bevve la cicuta, un veleno vegetale, parlando dell'anima. Platone, che aveva meno di trent'anni, gli dedicò quasi tutta la sua opera. Che cosa disse davvero resta incerto, ma **la filosofia occidentale comincia in gran parte da questo processo perduto.**"
+  },
+  "hortensia-forum": {
+   "before": "Nel 43 a.C. i tre nuovi padroni di Roma hanno affisso nel Foro liste di nomi: chiunque può uccidere un proscritto e riscuotere una taglia. Centinaia di senatori e di cavalieri sono morti o in fuga; fra le vittime c'è Cicerone, di cui testa e mani sono state esposte sulla tribuna.\n\nMolte delle donne tassate sono vedove o orfane di quelle liste. Per la legge romana non possono votare né ricoprire cariche. **Parlare nel Foro, per una di loro, è già uno scandalo.**",
+   "devices": [
+    {
+     "name": "La domanda retorica",
+     "line": "Perché dovremmo pagare le tasse",
+     "what": "Una domanda che contiene già la propria risposta.",
+     "effect": "I triumviri dovrebbero rispondere davanti alla folla, e non hanno niente da dire. La domanda mette sotto accusa chi credeva di essere il giudice."
+    },
+    {
+     "name": "L'enumerazione",
+     "line": "non abbiamo parte alcuna negli onori, nei comandi, nel governo",
+     "what": "Una serie di elementi elencati uno dopo l'altro.",
+     "effect": "Tre porte chiuse, una dopo l'altra. L'elenco delle esclusioni, che gli uomini trovavano ovvio, diventa di colpo un argomento contro di loro."
+    },
+    {
+     "name": "Il dilemma",
+     "line": "se siamo colpevoli, proscrivete anche noi, e se non lo siamo, non puniteci",
+     "what": "Due sole possibilità, e tutte e due danno torto all'avversario.",
+     "effect": "Nessuno oserebbe proscrivere millequattrocento signore. Resta l'altra strada: riconoscere che sono innocenti, e quindi che la tassa è una punizione senza motivo."
+    }
+   ],
+   "after": "Ortensia ottenne che un migliaio di donne fossero cancellate dalla lista. Di lei non sappiamo quasi altro. Il suo discorso latino, ancora letto al tempo dell'imperatore Domiziano, è andato perduto come quasi tutto ciò che scrissero le romane. **Il legame fra tasse e rappresentanza tornerà nel Settecento**, nelle colonie americane: nessuna tassa senza voto in Parlamento."
+  },
+  "tariq-sea": {
+   "before": "Il regno dei Visigoti, un popolo germanico padrone della Spagna da oltre due secoli, è spaccato. Nel 710 il re Vitiza è morto e una parte dei nobili ha scelto Roderico, un'altra sostiene i figli del re scomparso. Dall'altra parte dello stretto, in pochi decenni, gli eserciti musulmani hanno conquistato tutto il Nord Africa.\n\nNel 710 un primo piccolo sbarco è tornato carico di bottino. **Tariq, forse un ex schiavo liberato, parte la primavera dopo con ben altre forze.**",
+   "devices": [
+    {
+     "name": "La domanda retorica",
+     "line": "O gente, dove fuggire?",
+     "what": "Una domanda a cui nessuno può rispondere.",
+     "effect": "È la domanda che ogni soldato spaventato si fa in silenzio. L'oratore la dice ad alta voce e la chiude subito: fuggire non è vietato, è impossibile."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "Il mare è alle vostre spalle e il nemico davanti a voi",
+     "what": "Due elementi opposti che si rispondono.",
+     "effect": "Dietro e davanti: in una riga il terreno diventa una trappola. Lo spazio stesso obbliga a combattere, e il comandante non ha bisogno di minacciare."
+    },
+    {
+     "name": "La prosa rimata",
+     "line": "non vi resta che la fermezza e la costanza",
+     "what": "In arabo, frasi brevi che finiscono con suoni simili: il *saj'*.",
+     "effect": "La traduzione perde la musica: *amamakum*, davanti a voi, fa eco a *wara'ikum*, dietro di voi. È uno stile da letterati, ed è uno degli indizi che il testo è stato composto più tardi."
+    }
+   ],
+   "after": "In meno di dieci anni quasi tutta la penisola passò sotto il dominio musulmano: nacque al-Andalus, con Cordova come capitale. Tariq fu richiamato a Damasco dal califfo insieme al suo superiore e sparì dalla storia. L'ultimo regno musulmano, Granada, cadde nel 1492. L'arringa, probabilmente inventata, **si impara ancora a memoria in molte scuole del mondo arabo.**"
+  },
+  "luther-worms": {
+   "before": "Tutto è cominciato con un commercio. Per pagare la nuova basilica di San Pietro, la Chiesa vende indulgenze, cioè la riduzione delle pene dopo la morte. Nel 1517 Lutero protesta con novantacinque tesi e la stampa, inventata da pochi decenni, le diffonde in tutta la Germania.\n\nNel 1520 il papa gli intima di ritrattare; lui brucia il documento in pubblico. Carlo V è stato appena eletto e ha bisogno dei principi tedeschi: **uno di loro, Federico di Sassonia, protegge il monaco.** Per questo Lutero ha il diritto di essere ascoltato.",
+   "devices": [
+    {
+     "name": "La distinzione",
+     "line": "A meno che io non sia convinto dalla testimonianza delle Scritture o da chiara ragione",
+     "what": "Separare i casi per non rispondere con un solo sì o un solo no.",
+     "effect": "Non rifiuta in assoluto: detta le condizioni. Da quel momento tocca ai suoi giudici portare prove, e l'accusato si è preso il ruolo dell'esaminatore."
+    },
+    {
+     "name": "La metafora",
+     "line": "prigioniero della Parola di Dio",
+     "what": "Un'immagine concreta che sostituisce un'idea.",
+     "effect": "Tutti lo minacciano di arresto, e lui dichiara di essere già prigioniero, ma di qualcun altro. L'imperatore arriva secondo."
+    },
+    {
+     "name": "La doppia negazione",
+     "line": "Non posso né voglio ritrattare nulla",
+     "what": "Due verbi negati uno accanto all'altro.",
+     "effect": "«Non posso» riguarda la coscienza, «non voglio» il coraggio. Insieme chiudono ogni via d'uscita: né la forza né la persuasione serviranno."
+    },
+    {
+     "name": "La formula di chiusura",
+     "line": "Dio mi aiuti. Amen.",
+     "what": "Finire con le parole di una preghiera.",
+     "effect": "Una difesa davanti a un tribunale non finisce con «amen». Chi ascolta capisce che, per lui, il vero giudice non è seduto in quella sala."
+    }
+   ],
+   "after": "Carlo V dichiarò che un solo frate non poteva avere ragione contro mille anni di cristianesimo. Ma non riuscì mai ad arrestarlo, e nel giro di una generazione metà della Germania era protestante. Seguirono oltre cent'anni di guerre di religione. Lutero morì nel suo letto nel 1546. **Oggi chi si riconosce nelle Chiese protestanti è contato in centinaia di milioni.**"
+  },
+  "vieira-fish": {
+   "before": "Nel Maranhão, lontanissimo dalla capitale, i coloni sono poveri e coltivano zucchero e tabacco. Gli schiavi africani costano troppo: preferiscono risalire i fiumi e catturare gli indigeni, che la legge del re, in teoria, protegge. I gesuiti li raccolgono in villaggi propri, e i coloni li accusano di volerli per sé.\n\nVieira è stato consigliere e ambasciatore del re. Nel 1653 ha già predicato ai coloni che chi tiene schiavi illegalmente andrà all'inferno. **Lo hanno ascoltato, e non hanno liberato nessuno.**",
+   "devices": [
+    {
+     "name": "L'allegoria",
+     "line": "La prima cosa che di voi, pesci, mi scandalizza è che vi mangiate gli uni gli altri.",
+     "what": "Un'immagine continuata, in cui ogni dettaglio rimanda ad altro.",
+     "effect": "Il predicatore può dire tutto, perché parla di pesci. Chi si offende deve prima ammettere di essersi riconosciuto."
+    },
+    {
+     "name": "La gradazione",
+     "line": "Non solo vi mangiate gli uni gli altri, ma i grandi mangiano i piccoli.",
+     "what": "Passare da un'affermazione grave a una più grave.",
+     "effect": "Mangiarsi fra pari sarebbe già una vergogna. Con «ma» compare l'ingiustizia: qualcuno, lì dentro, è sempre dalla parte dei denti."
+    },
+    {
+     "name": "Il gioco sull'autorità",
+     "line": "Voi, dice Cristo nostro Signore parlando ai predicatori, siete il sale della terra",
+     "what": "Partire da una citazione che nessuno può contestare.",
+     "effect": "Il sale impedisce di marcire. Se la terra marcisce, o il sale non sala o la terra non vuole essere salata: i coloni hanno già capito quale delle due."
+    }
+   ],
+   "after": "La legge ottenuta a Lisbona nel 1655 affidò gli indigeni ai gesuiti; sei anni dopo la rivolta dei coloni la rese lettera morta. Più tardi Vieira fu processato dall'Inquisizione portoghese per le sue profezie. Difese gli indigeni, ma non chiese mai di abolire la schiavitù degli africani: anche questo va detto. **I suoi sermoni sono fra i capolavori della prosa portoghese.**"
+  },
+  "henry-liberty": {
+   "before": "Da dieci anni Londra impone tasse alle colonie americane, che non hanno deputati in Parlamento. Nel dicembre 1773, a Boston, dei coloni gettano in mare un carico di tè. Il re risponde chiudendo il porto e mandando soldati.\n\nLa Virginia è la colonia più popolosa: se si muove lei, la rivolta non è più affare di Boston. Henry, avvocato senza grandi studi, è già famoso per aver sfiorato il tradimento con un discorso contro il re nel 1765. **Questa volta propone di prendere le armi contro il proprio sovrano: la pena è la forca.**",
+   "devices": [
+    {
+     "name": "Il falso dilemma",
+     "line": "datemi la libertà o datemi la morte",
+     "what": "Ridurre tutte le possibilità a due soltanto.",
+     "effect": "Trattare, aspettare, scrivere un'altra petizione: tutto sparisce. Chi vuole prudenza si ritrova, senza averlo detto, nel campo della schiavitù."
+    },
+    {
+     "name": "La ripetizione ironica",
+     "line": "Pace, pace! — ma non c'è pace",
+     "what": "Riprendere le parole dell'avversario per smentirle.",
+     "effect": "È un'eco della Bibbia, del profeta Geremia, che i delegati conoscono a memoria. I moderati diventano i falsi profeti che rassicurano prima della rovina."
+    },
+    {
+     "name": "Le domande incalzanti",
+     "line": "Perché restiamo qui inerti? Che cosa desiderano i signori?",
+     "what": "Una serie di domande che non lascia il tempo di rispondere.",
+     "effect": "Il ritmo accelera e l'inerzia diventa colpa. Nessuno può alzarsi a dire che cosa desidera senza sembrare un vigliacco."
+    },
+    {
+     "name": "La metafora",
+     "line": "La prossima burrasca che soffierà dal nord",
+     "what": "Un'immagine naturale per un fatto politico.",
+     "effect": "A nord c'è Boston, occupata dai soldati. Una burrasca non si discute, arriva: la guerra non è più una scelta della Virginia, ma il tempo che fa."
+    }
+   ],
+   "after": "La Virginia si armò, e poche settimane dopo la guerra cominciò. Henry divenne il primo governatore dello Stato indipendente e poi si batté perché la Costituzione avesse una carta dei diritti. Tenne schiavi per tutta la vita: scrisse che era un male, ma che vivere senza era scomodo. La frase, vera o ricostruita, **è passata sulle bandiere e poi, nel mondo intero, nella bocca di altri ribelli.**"
+  },
+  "mirabeau-bayonets": {
+   "before": "Il re ha bisogno di soldi: lo Stato è in bancarotta. Per questo ha convocato gli Stati generali, l'assemblea dei tre ordini del regno, che non si riuniva dal 1614. Il Terzo Stato rappresenta quasi tutti i francesi ma conta un voto su tre, contro clero e nobiltà alleati.\n\nMirabeau è un nobile rovinato, pieno di debiti e di scandali, chiuso più volte in prigione su richiesta del padre. Gli altri nobili non l'hanno voluto fra loro. **Ha una voce enorme, il viso segnato dal vaiolo e nulla da perdere.**",
+   "devices": [
+    {
+     "name": "La metonimia",
+     "line": "se non per la potenza delle baionette",
+     "what": "Nominare un oggetto al posto di ciò che rappresenta.",
+     "effect": "Dire «con la forza» sarebbe un'astrazione. La lama in cima al fucile si vede, e davanti a uomini in abito nero, senza armi, fa vergogna a chi la userebbe."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "siamo qui per volontà del popolo, e che non ce ne strapperanno se non con la potenza delle baionette",
+     "what": "Due forze opposte messe a confronto nella stessa frase.",
+     "effect": "Da un lato una volontà, dall'altro delle lame. Fino a quel giorno in Francia comandava la volontà del re: qui, di colpo, ne compare un'altra."
+    },
+    {
+     "name": "L'apostrofe",
+     "line": "Andate a dire a coloro che vi mandano",
+     "what": "Rivolgersi direttamente a qualcuno, con un ordine.",
+     "effect": "L'inviato del re è venuto a dare un comando e se ne va con un messaggio da portare. In una frase il gran maestro delle cerimonie è diventato un fattorino."
+    }
+   ],
+   "after": "Dreux-Brézé, si racconta, uscì camminando all'indietro, come si fa davanti a un sovrano. Tre settimane dopo cadeva la Bastiglia. Mirabeau dominò l'Assemblea, ma intanto consigliava in segreto il re, a pagamento. Morì nel 1791 e fu il primo grande uomo sepolto al Panthéon; **scoperte le lettere segrete, ne fu tolto nel 1794.** La frase è rimasta nei libri di scuola."
+  },
+  "robespierre-death-penalty": {
+   "before": "Nella Francia dei re si moriva in molti modi, secondo la colpa e il rango: la spada per i nobili, la corda per gli altri, la ruota per i briganti. Nel 1764 un milanese di ventisei anni, Cesare Beccaria, ha pubblicato *Dei delitti e delle pene*, che chiede di finirla. Il libro ha fatto il giro d'Europa e nel 1786 la Toscana è stata il primo Stato ad abolire la pena capitale.\n\nLa Rivoluzione ha promesso leggi nuove. **Per Robespierre è il momento di fare lo stesso a Parigi.**",
+   "devices": [
+    {
+     "name": "L'ossimoro",
+     "line": "omicidi giuridici",
+     "what": "Due parole che si contraddicono, unite in una sola espressione.",
+     "effect": "La giustizia dovrebbe punire gli omicidi. Attaccando i due termini, Robespierre obbliga i deputati a chiedersi in che cosa il boia sia diverso dall'assassino."
+    },
+    {
+     "name": "L'analogia",
+     "line": "Un uomo fatto che sgozza un fanciullo che può disarmare e punire sembra un mostro!",
+     "what": "Un caso su cui tutti concordano, usato per giudicarne un altro.",
+     "effect": "Nessuno difende chi uccide un bambino indifeso. E un condannato in catene, davanti allo Stato intero, è forse più pericoloso? La risposta si dà da sola."
+    },
+    {
+     "name": "La correzione",
+     "line": "Vengo a pregare non gli dèi, ma i legislatori",
+     "what": "Negare una cosa per affermarne con più forza un'altra.",
+     "effect": "I Greci correvano nei templi. Oggi il potere di fermare il sangue è nelle mani di uomini seduti lì davanti: la preghiera diventa una responsabilità."
+    }
+   ],
+   "after": "L'Assemblea respinse l'abolizione e fece un solo passo: una pena uguale per tutti, senza torture. Ne nacque la ghigliottina, usata dal 1792. Fra il 1793 e il 1794, con Robespierre al governo, i condannati furono circa diciassettemila. La Francia abolì la pena di morte **solo nel 1981, e il ministro Badinter, in aula, citò proprio il dibattito del 1791.**"
+  },
+  "napoleon-fontainebleau": {
+   "before": "Nel 1812 Napoleone è entrato in Russia con mezzo milione di uomini e ne è uscito con poche decine di migliaia. L'Europa intera gli si è rivoltata contro. Nell'inverno 1814 combatte in Francia con ragazzi appena arruolati, vince ancora qualche battaglia, ma i suoi marescialli non vogliono più continuare.\n\nNella notte fra il 12 e il 13 aprile, a Fontainebleau, ha tentato di avvelenarsi: il veleno, vecchio, non ha fatto effetto. **Una settimana dopo scende in cortile a salutare gli unici che non lo hanno lasciato.**",
+   "devices": [
+    {
+     "name": "La sineddoche",
+     "line": "che io abbracci almeno la vostra bandiera",
+     "what": "Una parte che sta al posto del tutto.",
+     "effect": "Non può stringere centinaia di uomini. Bacia la stoffa che li ha guidati in battaglia, e ogni granatiere sente il gesto su di sé."
+    },
+    {
+     "name": "L'apostrofe affettuosa",
+     "line": "Addio, figli miei!",
+     "what": "Rivolgersi al pubblico con un nome che crea un legame.",
+     "effect": "Molti granatieri hanno la sua età e i baffi grigi. Chiamandoli figli, il generale sconfitto smette di essere un capo politico e diventa un padre che parte."
+    },
+    {
+     "name": "L'eufemismo",
+     "line": "se ho acconsentito a sopravvivermi, è per servire ancora la vostra gloria",
+     "what": "Dire con parole più dolci una cosa dura o vergognosa.",
+     "effect": "Poteva morire in battaglia e non l'ha fatto: è l'accusa che teme. La rovescia in un dovere, quello di restare vivo per raccontare le loro imprese."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "parto; voi, amici miei, continuate a servire la Francia",
+     "what": "Due destini opposti accostati nella stessa frase.",
+     "effect": "Una parola per lui, un compito per loro. Impedisce che la fedeltà a un uomo diventi rivolta: la scena commuove proprio perché nessuno tira fuori la spada."
+    }
+   ],
+   "after": "All'isola d'Elba restò dieci mesi. Al ritorno la vecchia Guardia lo seguì di nuovo, fino a Waterloo, il 18 giugno 1815. Poi venne Sant'Elena, in mezzo all'Atlantico, dove morì nel 1821 e dove dettò davvero, come promesso, i suoi ricordi. **Il cortile di Fontainebleau si chiama ancora oggi Cour des Adieux**, il cortile degli addii."
+  },
+  "bolivar-angostura": {
+   "before": "Bolívar è nato ricco, a Caracas, ed è rimasto orfano da bambino. A Roma, nel 1805, ha giurato di liberare il suo continente. Da allora ha fondato due repubbliche in Venezuela e le ha perdute tutte e due; è stato esule ad Haiti, il cui presidente gli ha dato armi in cambio della promessa di liberare gli schiavi.\n\nNel 1819 controlla solo pianure e fiumi. **Fa eleggere un congresso lo stesso: vuole che l'Europa veda uno Stato, non una banda di ribelli.**",
+   "devices": [
+    {
+     "name": "La sentenza",
+     "line": "Morale e lumi sono i nostri primi bisogni",
+     "what": "Una verità generale in forma brevissima.",
+     "effect": "«Lumi» vuol dire istruzione. A un popolo che manca di tutto dice che la scuola viene prima del resto: la frase è fatta per essere dipinta sui muri, e lo sarà."
+    },
+    {
+     "name": "La metafora",
+     "line": "Morale e lumi sono i poli di una Repubblica",
+     "what": "Un'immagine per rendere visibile un'idea.",
+     "effect": "La Terra gira su due poli e nessuno dei due basta. Un popolo istruito ma corrotto, oppure onesto ma ignorante, non sta in equilibrio."
+    },
+    {
+     "name": "Il paradosso",
+     "line": "Un popolo ignorante è uno strumento cieco della propria distruzione.",
+     "what": "Accostare due idee che sembrano escludersi.",
+     "effect": "Uno strumento serve di solito a chi lo tiene in mano. Qui il popolo è insieme l'attrezzo e la vittima: è così, avverte, che nascono i tiranni acclamati."
+    }
+   ],
+   "after": "Pochi mesi dopo Bolívar passò le Ande e vinse a Boyacá, in Colombia. Guidò l'indipendenza di mezza America del Sud, e uno Stato, la Bolivia, porta il suo nome. Ma la grande unione che sognava si spezzò. Morì nel 1830, malato e in partenza per l'esilio. **In Venezuela la frase sui lumi si legge ancora sulle scuole**, e ogni partito cerca di appropriarsi del suo autore."
+  },
+  "garibaldi-rome": {
+   "before": "Nel 1848 l'Europa insorge. A Roma il primo ministro del papa è assassinato, Pio IX scappa travestito da semplice prete e nel febbraio 1849 nasce una repubblica, guidata fra gli altri da Mazzini. Abolisce la pena di morte e l'Inquisizione, e proclama la libertà di culto.\n\nIl nuovo presidente francese, Luigi Napoleone, manda l'esercito per compiacere i cattolici. Garibaldi, tornato dal Sudamerica con la sua camicia rossa, difende il colle del Gianicolo per un mese. **Il 30 giugno, l'ultimo giorno di battaglia, ha perso due amici: Luciano Manara e Andrea Aguyar, un uruguaiano ex schiavo.**",
+   "devices": [
+    {
+     "name": "L'enumerazione",
+     "line": "offro fame, sete, marce forzate, battaglie e morte",
+     "what": "Un elenco di nomi in fila, senza nessun commento.",
+     "effect": "Ogni parola fa uscire qualcuno dalla piazza con il pensiero. Chi resta dopo l'ultima, «morte», sa a che cosa ha detto di sì."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "Non offro né paga, né quartiere, né provvigioni; offro fame, sete, marce forzate, battaglie e morte.",
+     "what": "Due elenchi contrari messi di fronte.",
+     "effect": "È un bando di arruolamento capovolto. Dicendo la verità peggiore, Garibaldi offre in silenzio l'unica cosa che non nomina: l'onore."
+    },
+    {
+     "name": "L'ellissi",
+     "line": "Chi ama la patria mi segua.",
+     "what": "Tacere ciò che chi ascolta può completare da solo.",
+     "effect": "Non dice «chi non viene è un vile», ma il ragionamento si chiude nella testa di ognuno. E «mi segua» promette che lui camminerà davanti."
+    }
+   ],
+   "after": "Inseguito da quattro eserciti, Garibaldi sciolse la colonna a San Marino e perse la moglie Anita, malata e incinta. Undici anni dopo sbarcò in Sicilia con i Mille; Roma divenne italiana nel 1870. Nessuno scrisse le parole quel giorno: i testimoni concordano sul senso, non sulla forma. **La promessa di sole fatiche è rimasta un modello**, da Churchill agli allenatori negli spogliatoi."
+  },
+  "seattle-1854": {
+   "before": "Nel 1853 gli Stati Uniti creano il Territorio di Washington, e il governatore Stevens ha un compito preciso: ottenere le terre in fretta, prima della ferrovia. Le malattie portate dagli europei hanno già ucciso gran parte dei popoli della costa.\n\nSeattle, il cui nome si pronunciava più o meno «Si'ahl», ha circa settant'anni. Da bambino ha visto arrivare le navi dell'esploratore Vancouver, da giovane è stato un guerriero temuto, poi si è fatto battezzare. **Ha scelto di trattare, perché ha contato i coloni e ha contato i suoi.**",
+   "devices": [
+    {
+     "name": "Il chiasmo",
+     "line": "La terra non appartiene all'uomo; l'uomo appartiene alla terra.",
+     "what": "Gli stessi termini ripresi in ordine inverso.",
+     "effect": "La seconda metà gira la prima come un guanto. È una forma perfetta per un manifesto, ed è proprio per un film ecologista che fu scritta."
+    },
+    {
+     "name": "La similitudine",
+     "line": "come la nebbia del mattino fugge davanti al sole del mattino",
+     "what": "Un paragone esplicito, introdotto da «come».",
+     "effect": "Nella versione del 1887 la scomparsa di un popolo sembra un fatto naturale, quasi dolce. Piaceva ai lettori bianchi dell'epoca, e solleva dalla colpa chi quel popolo lo scacciava."
+    },
+    {
+     "name": "La personificazione",
+     "line": "ha pianto lacrime di compassione sul mio popolo",
+     "what": "Dare gesti o sentimenti umani a una cosa inanimata.",
+     "effect": "Il cielo che piange è un'immagine da poesia vittoriana. È uno dei punti in cui, sotto il nome del capo, si sente la penna del dottor Smith."
+    },
+    {
+     "name": "La correzione",
+     "line": "Morti, ho detto? Non c'è morte, solo un cambiamento di mondi.",
+     "what": "Riprendere una propria parola per smentirla.",
+     "effect": "La voce sembra esitare e poi rilanciare. La consolazione diventa un avvertimento: i vostri vicini invisibili saranno sempre lì, trattateli bene."
+    }
+   ],
+   "after": "I Duwamish cedettero la terra su cui sorge la città che porta il nome del loro capo, e **ancora oggi chiedono di essere riconosciuti dal governo federale**. Seattle morì nel 1866 nella riserva di Port Madison. Negli anni Settanta il testo di Perry conquistò il movimento ecologista; gli studiosi ne ricostruirono la storia negli anni Ottanta. La frase resta bella, purché si dica di chi è."
+  },
+  "anthony-vote": {
+   "before": "Dopo la guerra civile la Costituzione ha riconosciuto cittadini gli ex schiavi e, nel 1870, ha dato il voto agli uomini neri. Alle donne è stato risposto di aspettare. Alcune hanno notato però che il testo dice «persone», non «uomini», e decidono di provare: se passa, hanno vinto; se le arrestano, avranno un processo di cui parlerà tutto il Paese.\n\nAnthony ha cinquantatré anni, non si è mai sposata e vive di conferenze. **Rischia fino a tre anni di carcere, e lo considera un buon affare.**",
+   "devices": [
+    {
+     "name": "Il sillogismo",
+     "line": "Essendo persone, dunque, le donne sono cittadine",
+     "what": "Un ragionamento a tre passi: due premesse e una conclusione obbligata.",
+     "effect": "Il pubblico di campagna diffida degli slogan. Un ragionamento, invece, si può controllare: chi non trova l'errore deve votare per assolverla."
+    },
+    {
+     "name": "La correzione",
+     "line": "non noi, i cittadini maschi bianchi; e neppure noi, i cittadini maschi; ma noi, il popolo intero",
+     "what": "Escludere le interpretazioni sbagliate una dopo l'altra.",
+     "effect": "Aggiunge alla Costituzione le parole che gli avversari ci leggono senza che ci siano. Sentite ad alta voce, suonano ridicole."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "non per concedere i benefici della libertà, ma per assicurarli",
+     "what": "Due verbi contrapposti nella stessa frase.",
+     "effect": "Chi concede può anche riprendersi il regalo. La libertà, dice, era già delle donne: nessuno gliela deve dare, bisogna solo smettere di negarla."
+    },
+    {
+     "name": "La minimizzazione",
+     "line": "non solo non ho commesso alcun reato, ma ho semplicemente esercitato i miei diritti",
+     "what": "Presentare come normale ciò che è accusato di essere grave.",
+     "effect": "Quel «semplicemente» sposta lo scandalo. Strano non è che una donna voti: strano è che qualcuno mandi le guardie per questo."
+    }
+   ],
+   "after": "Al processo il giudice le chiese se avesse qualcosa da dire, e se ne pentì: lei parlò senza lasciarsi interrompere. Non fu mai incarcerata, perché così non poteva fare ricorso. Morì nel 1906. L'emendamento del 1920 è soprannominato con il suo nome, e **a ogni elezione presidenziale molte donne di Rochester vanno a incollare sulla sua tomba l'adesivo «Ho votato».**"
+  },
+  "michel-trial": {
+   "before": "Nell'inverno 1870 i prussiani assediano Parigi: si mangiano cani e topi. Il governo francese firma una pace che la città trova vergognosa. Il 18 marzo 1871 manda i soldati a riprendere i cannoni di Montmartre; Louise Michel è fra le donne che si mettono in mezzo, e i soldati si rifiutano di sparare. Comincia la Comune: scuola gratuita e laica, orari di lavoro più umani.\n\nDura due mesi. **Nell'ultima settimana di maggio l'esercito fucila migliaia di parigini per le strade.**",
+   "devices": [
+    {
+     "name": "Il dilemma",
+     "line": "Se non siete dei vigliacchi, uccidetemi!",
+     "what": "Lasciare all'avversario due sole scelte, tutte e due dannose.",
+     "effect": "I giudici sono ufficiali: «vigliacchi» è la parola che non possono sopportare. Se vogliono punirla, sarà clemenza, e la clemenza li offende."
+    },
+    {
+     "name": "L'anafora",
+     "line": "Non voglio difendermi, non voglio essere difesa",
+     "what": "Due frasi che cominciano allo stesso modo.",
+     "effect": "Chiude due porte: la propria parola e quella dell'avvocato. Il processo perde il suo meccanismo, perché l'accusata non gioca la parte prevista."
+    },
+    {
+     "name": "L'ironia amara",
+     "line": "ogni cuore che batte per la libertà abbia diritto soltanto a un po' di piombo",
+     "what": "Usare una parola nobile, «diritto», per una cosa atroce.",
+     "effect": "Il governo dice di ristabilire il diritto. Lei prende la parola e ci mette dentro una pallottola: in un'aula di tribunale, è il colpo più preciso."
+    },
+    {
+     "name": "L'iperbole della totalità",
+     "line": "appartengo tutta intera alla rivoluzione sociale",
+     "what": "Un'affermazione che non lascia nessuna eccezione.",
+     "effect": "Nessuna attenuante, nessun pentimento a metà. In un'epoca in cui una donna apparteneva per legge al padre o al marito, dice di appartenere a un'idea."
+    }
+   ],
+   "after": "In Nuova Caledonia insegnò a leggere ai kanak, il popolo dell'isola, e nel 1878 fu tra i pochi deportati a sostenerne la rivolta. Tornata a Parigi, diventò una figura dell'anarchia; fu ferita alla testa da un attentatore, e chiese che non venisse punito. Al suo funerale, nel 1905, c'erano decine di migliaia di persone. **Oggi portano il suo nome molte scuole francesi e una stazione della metropolitana vicino a Parigi.**"
+  },
+  "zola-jury": {
+   "before": "Nel 1894 i servizi segreti trovano una lettera che offre segreti militari alla Germania. Accusano Dreyfus, ufficiale ebreo, su una perizia di scrittura sbagliata. Due anni dopo il colonnello Picquart scopre il vero autore, un altro ufficiale, Esterhazy: l'esercito trasferisce Picquart e assolve Esterhazy in tre minuti.\n\nZola è ricco, celebre, spera in un seggio all'Académie française. **Scrivendo al presidente rinuncia a tutto.** Attorno al tribunale si grida «A morte Zola» e «A morte gli ebrei».",
+   "devices": [
+    {
+     "name": "L'epifora",
+     "line": "davanti al mondo intero, giuro che Dreyfus è innocente",
+     "what": "Più frasi finiscono con le stesse parole.",
+     "effect": "L'accusa cambia argomento, il presidente interrompe, la folla urla. La frase torna uguale tre volte, come qualcosa contro cui non si può fare nulla."
+    },
+    {
+     "name": "La gradazione",
+     "line": "davanti a tutta la Francia, davanti al mondo intero",
+     "what": "Termini disposti dal più piccolo al più grande.",
+     "effect": "I giurati hanno paura dei loro vicini di casa. Zola allarga il cerchio fino a mostrare loro un altro pubblico, quello che li giudicherà domani."
+    },
+    {
+     "name": "Il giuramento come scommessa",
+     "line": "Che tutto questo crolli, che le mie opere periscano, se Dreyfus non è innocente!",
+     "what": "Augurarsi una disgrazia se si sta mentendo.",
+     "effect": "Mette sul tavolo l'unica cosa che ha davvero, i suoi libri. È una promessa antica, quasi religiosa, in bocca a uno scrittore che non credeva in Dio."
+    },
+    {
+     "name": "La frase nuda",
+     "line": "È innocente.",
+     "what": "Chiudere con una frase brevissima dopo un lungo crescendo.",
+     "effect": "Dopo tanti «giuro», il verbo sparisce. Non resta più l'opinione di un uomo, ma un fatto: è così che dovrebbe parlare una sentenza."
+    }
+   ],
+   "after": "Zola fuggì a Londra per non finire in carcere e tornò dopo undici mesi. Morì nel 1902, soffocato dal fumo di un camino ostruito: forse un incidente, forse un delitto. Ai funerali c'era Dreyfus, che fu riabilitato quattro anni dopo. Nel 1908 le spoglie di Zola furono portate al Panthéon, e un nazionalista sparò a Dreyfus durante la cerimonia. **Il caso diede forza all'idea moderna dell'intellettuale che si espone in pubblico.**"
+  },
+  "roosevelt-arena": {
+   "before": "Da bambino Roosevelt soffriva d'asma e si è costruito il corpo a forza di ginnastica. Nel 1884 ha perso la moglie e la madre nello stesso giorno, ed è andato a fare l'allevatore nel Dakota. Ha combattuto a Cuba, è diventato presidente a quarantadue anni dopo l'assassinio di McKinley, ha vinto il Nobel per la pace.\n\nHa promesso di non ricandidarsi e se ne sta già pentendo: il successore che ha scelto, Taft, lo delude. **Quando parla di chi osa e di chi critica, parla anche di sé.**",
+   "devices": [
+    {
+     "name": "La metafora continuata",
+     "line": "l'uomo che è davvero nell'arena, il cui volto è segnato da polvere, sudore e sangue",
+     "what": "Un'immagine sviluppata per tutta la frase.",
+     "effect": "La politica, vista dagli uffici, sembra sporca. Nell'arena lo sporco diventa una prova d'onore: polvere e sudore sono la divisa di chi ha provato."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "Non è il critico che conta",
+     "what": "Due figure contrapposte: chi guarda e chi agisce.",
+     "effect": "Comincia dal perdente. Il critico esce di scena alla prima riga, e per tutto il resto della frase l'uomo che combatte ha il palco per sé."
+    },
+    {
+     "name": "L'accumulazione",
+     "line": "che lotta con valore; che sbaglia, che fallisce più e più volte",
+     "what": "Tante frasi brevi agganciate allo stesso soggetto con «che».",
+     "effect": "Il periodo avanza a fatica, colpo dopo colpo, proprio come l'uomo che descrive. L'errore è messo in mezzo alle virtù, senza vergogna."
+    },
+    {
+     "name": "La litote morale",
+     "line": "anime fredde e timide che non conoscono né la vittoria né la sconfitta",
+     "what": "Colpire negando, senza insultare apertamente.",
+     "effect": "Non le chiama vili. Dice soltanto che non conoscono nulla: per un uditorio di studiosi, il cui mestiere è conoscere, è un giudizio molto severo."
+    }
+   ],
+   "after": "Il discorso ebbe un successo enorme: un giornale parigino lo mandò a migliaia di maestri e in pochi giorni divenne un libro. Due anni dopo Roosevelt tornò nell'arena, candidato contro Taft e contro Wilson; un uomo gli sparò al petto, e lui parlò lo stesso per più di un'ora prima di andare in ospedale. Perse. **Il brano è oggi fra i preferiti di sportivi, soldati e imprenditori.**"
+  },
+  "pankhurst-freedom": {
+   "before": "Per quarant'anni le inglesi hanno chiesto il voto con petizioni educate, e il Parlamento le ha ignorate. Nel 1903 Pankhurst, vedova e madre, fonda a Manchester un'unione dal motto «fatti, non parole»: vetrine rotte, cassette della posta incendiate, catene ai cancelli dei ministeri.\n\nIn prigione chi digiuna viene nutrita a forza con un tubo. Nel giugno 1913 Emily Davison muore travolta dal cavallo del re a una corsa. **All'arrivo a New York Pankhurst è stata trattenuta alla frontiera come persona immorale: l'ha fatta entrare il presidente Wilson.**",
+   "devices": [
+    {
+     "name": "Il dilemma",
+     "line": "tra darci la libertà o darci la morte",
+     "what": "L'avversario ha due sole possibilità, e perde comunque.",
+     "effect": "Il governo inglese si crede più forte. Lei mostra che la forza non gli serve: contro chi accetta di morire non ha più niente da minacciare."
+    },
+    {
+     "name": "La metafora della guerra",
+     "line": "come un soldato che ha lasciato",
+     "what": "Descrivere una lotta politica con le parole di un campo di battaglia.",
+     "effect": "Il pubblico americano ammira i soldati e disprezza chi spacca vetrine. Cambiando nome alla cosa, lei cambia il giudizio: una vetrina, in guerra, è poca cosa."
+    },
+    {
+     "name": "L'eco storica",
+     "line": "tra darci la libertà o darci la morte",
+     "what": "Riprendere una frase celebre che il pubblico conosce.",
+     "effect": "È la frase di Patrick Henry, che ogni scolaro americano sa a memoria. Se era eroica in bocca a lui, perché sarebbe isterica in bocca a una donna?"
+    }
+   ],
+   "after": "Il pubblico uscì commosso e versò denaro per la causa. Nell'agosto 1914, scoppiata la guerra mondiale, Pankhurst sospese la lotta e chiese alle donne di sostituire gli uomini in fabbrica: la mossa le attirò critiche, anche da sua figlia Sylvia, pacifista. Dal 1930 la sua statua sta accanto al Parlamento di Londra, **lo stesso da cui la polizia la portava via di peso.**"
+  },
+  "unamuno-salamanca": {
+   "before": "Unamuno è forse il più celebre intellettuale di Spagna: romanziere, filosofo, professore di greco. Non è mai andato d'accordo con nessun potere: la monarchia lo ha multato, un dittatore lo ha mandato in esilio nel 1924, la Repubblica lo ha festeggiato e poi deluso.\n\nNel luglio 1936 crede che i generali vogliano rimettere ordine, e perfino dona loro del denaro. Poi uccidono il sindaco di Salamanca e arrestano alcuni suoi amici. **Va da Franco a chiedere grazia per dei prigionieri, e torna a mani vuote.**",
+   "devices": [
+    {
+     "name": "La paronomasia",
+     "line": "Venceréis, pero no convenceréis",
+     "what": "Due parole dal suono quasi uguale e dal senso diverso.",
+     "effect": "In spagnolo la seconda contiene la prima, con una sillaba in più. L'orecchio la sente arrivare, e proprio quella sillaba è ciò che ai vincitori manca."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "forza bruta in abbondanza. Ma non convincerete",
+     "what": "Opporre due idee attraverso un «ma».",
+     "effect": "Concede tutto quello che i militari vantano, la forza, e li ferma sulla soglia. Per un professore, chi non convince non ha ancora cominciato a vincere."
+    },
+    {
+     "name": "La forma della profezia",
+     "line": "Vincerete, perché avete forza bruta in abbondanza",
+     "what": "Parlare al futuro, come di una cosa certa.",
+     "effect": "Nell'ottobre 1936 nessuno sa come finirà la guerra. Annunciare la vittoria a chi si odia, e toglierle valore nella stessa frase, è più duro di un insulto."
+    }
+   ],
+   "after": "Franco vinse nel 1939 e governò fino alla morte, nel 1975. Il regime tentò di appropriarsi di Unamuno, con falangisti in uniforme a portarne la bara; gli esuli ne fecero un simbolo opposto. Nel 2019 il film *Mientras dure la guerra* di Alejandro Amenábar ha riaperto la discussione. **Le parole esatte restano incerte; il no, quel giorno, davanti a uomini armati, no.**"
+  },
+  "gandhi-quit-india": {
+   "before": "Nel 1939 il viceré britannico ha dichiarato guerra alla Germania a nome di 400 milioni di indiani, senza consultare nessuno. Oltre due milioni di indiani si arruoleranno. A marzo del 1942 Londra ha mandato un ministro, Stafford Cripps, a promettere molto, ma solo a guerra finita. La missione è fallita.\n\nGandhi è combattuto: non vuole aiutare il Giappone né fermare la guerra contro Hitler. **Ma pensa che un popolo non libero non possa difendere la libertà altrui.**",
+   "devices": [
+    {
+     "name": "La parola d'ordine",
+     "line": "Do or Die",
+     "what": "Una formula brevissima, fatta per essere ripetuta.",
+     "effect": "Entra in un respiro, si scrive su un muro in tre secondi, si passa al vicino sull'autobus. Quando i capi saranno in cella, la formula farà il loro lavoro."
+    },
+    {
+     "name": "Il parallelismo",
+     "line": "O libereremo l'India o moriremo nel tentativo",
+     "what": "Due frasi costruite allo stesso modo, legate da «o».",
+     "effect": "La spiegazione ha la stessa forma dello slogan. Non c'è un terzo caso, per esempio aspettare: è proprio quello che Londra proponeva."
+    },
+    {
+     "name": "La metafora religiosa",
+     "line": "Ecco un mantra, un mantra breve, che vi do.",
+     "what": "Prendere una parola dalla preghiera per parlare di politica.",
+     "effect": "Un mantra è una formula sacra da ripetere. A una folla di hindu e musulmani, contadini e avvocati, Gandhi non dà un programma, ma qualcosa da dirsi ogni mattina."
+    }
+   ],
+   "after": "Senza capi, la rivolta non fu sempre pacifica: linee ferroviarie sabotate, stazioni di polizia incendiate, più di mille morti sotto i colpi della repressione. La moglie di Gandhi, Kasturba, morì in prigionia nel 1944. L'indipendenza arrivò nel 1947, insieme alla divisione tra India e Pakistan e a massacri spaventosi. Il 30 gennaio 1948 Gandhi fu ucciso da un estremista hindu. **L'8 agosto in India si ricorda ancora ogni anno.**"
+  },
+  "foscolo-storie": {
+   "before": "Foscolo è nato su un'isola greca, Zante, da madre greca e padre veneziano. A diciannove anni credeva in Napoleone liberatore; poi, nel 1797, Napoleone ha ceduto Venezia all'Austria con una firma. Da quel tradimento è nato il suo romanzo, *Le ultime lettere di Jacopo Ortis*.\n\nNel 1807, nei *Sepolcri*, ha scritto che le tombe dei grandi accendono i vivi. **Ora ha uno stipendio pagato dal regime che lo ha deluso, e davanti a sé dei ragazzi che fra poco saranno chiamati soldati in Russia.**",
+   "devices": [
+    {
+     "name": "L'anafora",
+     "line": "né più calamità da compiangere, né più errori da evitare, né più virtù che vi facciano rispettare",
+     "what": "Le stesse parole ripetute all'inizio di ogni membro.",
+     "effect": "Il ritmo sale un gradino alla volta: dalle sventure agli sbagli, poi alle virtù, infine alle grandi anime. Si parte dalla vergogna e si arriva all'orgoglio."
+    },
+    {
+     "name": "L'apostrofe",
+     "line": "O Italiani, io vi esorto alle storie",
+     "what": "Rivolgersi solennemente a qualcuno chiamandolo per nome.",
+     "effect": "In aula ci sono lombardi, veneti, emiliani, sudditi di Stati diversi. Chiamarli tutti «Italiani» significa dare un nome a un popolo prima che esista lo Stato."
+    },
+    {
+     "name": "L'antitesi",
+     "line": "né più errori da evitare, né più virtù che vi facciano rispettare",
+     "what": "Accostare due idee contrarie nella stessa frase.",
+     "effect": "Non lusinga il pubblico con una storia tutta gloriosa. Mettendo gli errori accanto alle virtù, promette ai giovani che il passato serve a scegliere."
+    }
+   ],
+   "after": "L'aula era gremita e l'accoglienza fu calorosa. Caduto Napoleone, nel 1815 gli austriaci gli chiesero un giuramento di fedeltà: Foscolo preferì l'esilio e morì povero vicino a Londra nel 1827. Nel 1871 l'Italia unita riportò le sue ossa a Santa Croce, a Firenze, **fra le tombe che aveva cantato**. La frase viene ripetuta ancora oggi, spesso in forma accorciata, da professori e ministri."
+  },
+  "vittorioemanuele-grido": {
+   "before": "Dieci anni prima il Piemonte ha sfidato da solo l'Austria e ha perso. Cavour ha imparato la lezione: serve un alleato forte. Nel 1855 ha mandato quindicimila soldati a combattere in Crimea accanto a francesi e inglesi, solo per sedersi al tavolo dei grandi. Nel luglio 1858, a Plombières, ha ottenuto da Napoleone III un patto segreto: **la Francia aiuterà il Piemonte, ma soltanto se sarà l'Austria ad attaccare.**\n\nBisogna dunque provocare senza sembrare provocatori. In cambio, la Francia avrà Savoia e Nizza.",
+   "devices": [
+    {
+     "name": "La litote",
+     "line": "non siamo insensibili al grido di dolore",
+     "what": "Affermare una cosa negando il suo contrario.",
+     "effect": "«Non siamo insensibili» sembra prudente, quasi timido. Tradotto, vuol dire: siamo pronti a intervenire. L'Austria capisce, ma non ha una frase a cui aggrapparsi."
+    },
+    {
+     "name": "La concessione",
+     "line": "Nel mentre che rispettiamo i trattati",
+     "what": "Ammettere prima un punto per far passare il successivo.",
+     "effect": "La diplomazia europea vuole sentire la parola «trattati», e la sente per prima. Subito dopo, il resto della frase li svuota."
+    },
+    {
+     "name": "La metafora",
+     "line": "grido di dolore che da tante parti d'Italia si leva verso di noi",
+     "what": "Un'immagine che si può sentire, al posto di un'idea politica.",
+     "effect": "Le petizioni dei patrioti diventano una voce umana. E chi sente gridare non può restare seduto: un problema di confini si trasforma in un dovere morale."
+    }
+   ],
+   "after": "L'espressione fece il giro d'Europa in pochi giorni, e i volontari cominciarono a passare il confine per arruolarsi in Piemonte. In aprile l'Austria cadde nella trappola con un ultimatum. Due anni dopo, il 17 marzo 1861, Vittorio Emanuele II diventava il primo re d'Italia. **Lo storico «grido» è finito anche sui titoli dei giornali**, dove serve per ogni categoria che protesta."
+  },
+  "mazzini-doveri": {
+   "before": "Mazzini è cresciuto a Genova e veste sempre di nero, a lutto, dice, per la sua patria. Arrestato a venticinque anni, condannato a morte in contumacia nel 1833, ha organizzato insurrezioni quasi tutte fallite. Nel 1849 ha guidato la Repubblica Romana, vivendo in una sola stanza e mangiando in trattoria come tutti.\n\nA Londra vede bambini italiani portati via alle famiglie povere e costretti a suonare l'organetto per strada. **Per loro ha aperto una scuola serale: è a quel mondo che pensa scrivendo.**",
+   "devices": [
+    {
+     "name": "L'enumerazione",
+     "line": "né segno, né voto, né diritti, né battesimo di fratelli tra i popoli",
+     "what": "Una serie di negazioni messe una dopo l'altra.",
+     "effect": "A ogni «né» all'operaio viene tolto qualcosa: l'identità, la bandiera, la scheda, la legge. Alla fine è nudo davanti al mondo."
+    },
+    {
+     "name": "La metafora brutale",
+     "line": "Siete i bastardi dell'Umanità.",
+     "what": "Un'immagine volutamente offensiva al posto di un termine neutro.",
+     "effect": "Nell'Ottocento il figlio illegittimo non aveva né nome né eredità. È un insulto per svegliare, non per umiliare: chi si offende ha già cominciato a reagire."
+    },
+    {
+     "name": "Il lessico religioso",
+     "line": "battesimo di fratelli",
+     "what": "Usare parole della fede per un'idea politica.",
+     "effect": "I suoi lettori conoscono la chiesa più dei giornali. Con «battesimo» la nazione diventa una nascita spirituale, e la politica un impegno preso davanti a Dio e agli uomini."
+    },
+    {
+     "name": "Il «voi» diretto",
+     "line": "voi non avete nome",
+     "what": "Parlare al lettore come se lo si avesse davanti.",
+     "effect": "Non dice «gli operai», dice «voi». Il libro si leggeva spesso ad alta voce, per chi non sapeva leggere, e quel «voi» diventava una voce nella stanza."
+    }
+   ],
+   "after": "Il libretto fu tradotto in molte lingue e lo lessero, fra gli altri, Gandhi e il cinese Sun Yat-sen. In Italia rimase a lungo sospetto: Mazzini, repubblicano, faceva paura anche al nuovo regno, e morì a Pisa sotto falso nome. **La Repubblica che aveva immaginato arrivò solo il 2 giugno 1946**, settantaquattro anni dopo la sua morte."
+  },
+  "cavour-roma": {
+   "before": "In diciotto mesi è cambiato tutto. Nel 1859 l'Italia era divisa in sette Stati; ora, dopo la guerra all'Austria, i plebisciti e l'impresa di Garibaldi al Sud, ce n'è uno solo. Cavour, che parla meglio il francese dell'italiano e a Roma non è mai stato, deve tenerlo insieme.\n\nGaribaldi vuole marciare sul papa. Pio IX ha scomunicato chi gli ha tolto le terre. **Una mossa sbagliata, e la Francia, che ha soldati a Roma, può diventare nemica.**",
+   "devices": [
+    {
+     "name": "La simmetria",
+     "line": "Libera Chiesa in libero Stato.",
+     "what": "Due espressioni costruite allo stesso modo, una dentro l'altra.",
+     "effect": "Lo stesso aggettivo vale per tutti e due: nessuno comanda sull'altro. È un'offerta al papa, che perde un regno e in cambio non avrà più governi a nominargli i vescovi."
+    },
+    {
+     "name": "L'ellissi del verbo",
+     "line": "Libera Chiesa in libero Stato.",
+     "what": "Una frase a cui manca il verbo, lasciato a chi ascolta.",
+     "effect": "Non dice «sarà» né «dovrebbe essere». Senza verbo non c'è data, dunque nemmeno minaccia: è un principio, e un principio si può ripetere in ogni trattativa."
+    },
+    {
+     "name": "La ripetizione",
+     "line": "Libera Chiesa in libero Stato.",
+     "what": "La stessa parola torna a brevissima distanza.",
+     "effect": "«Libera… libero»: l'orecchio memorizza da solo. In un'epoca in cui i discorsi duravano ore, cinque parole riassumono una politica e stanno in un titolo di giornale."
+    }
+   ],
+   "after": "Il papa rifiutò. Cavour si ammalò due mesi dopo; un frate suo amico gli diede l'assoluzione nonostante la scomunica, e fu punito per questo. Presa Roma nel 1870, Pio IX si dichiarò prigioniero in Vaticano, e per decenni ai cattolici fu detto di non votare. La pace fra Stato e Chiesa fu firmata nel 1929. **Oggi l'articolo 7 della Costituzione li dice «indipendenti e sovrani», ciascuno nel proprio ordine.**"
+  },
+  "matteotti-1924": {
+   "before": "Matteotti viene dal Polesine, una terra poverissima alla foce del Po. Di famiglia agiata, laureato in legge, ha scelto i braccianti. Nel 1921 i fascisti lo hanno sequestrato e picchiato; da allora dorme spesso lontano da casa. Conta tutto: ha pubblicato un libro con date, luoghi e nomi di centinaia di violenze.\n\nMussolini governa dal 1922, ma nel 1924 l'Italia non è ancora una dittatura: ci sono partiti e giornali. **È il momento in cui qualcuno può ancora parlare, e tutti sanno che non durerà.**",
+   "devices": [
+    {
+     "name": "L'antitesi",
+     "line": "Io, il mio discorso l'ho fatto. Ora voi preparate il discorso funebre per me.",
+     "what": "Due parti opposte: «io» ha finito, «voi» cominciate.",
+     "effect": "Ai compagni che si congratulano consegna un compito. Lo stesso nome, «discorso», passa dalla politica al cimitero nel giro di una frase."
+    },
+    {
+     "name": "L'ironia tragica",
+     "line": "preparate il discorso funebre per me",
+     "what": "Dire una cosa terribile con il tono di una battuta.",
+     "effect": "Nessun lamento, nessuna posa da martire. Il sorriso amaro mostra che aveva calcolato il prezzo, e la frase, dopo il 10 giugno, è diventata insopportabile."
+    },
+    {
+     "name": "La dislocazione",
+     "line": "Io, il mio discorso l'ho fatto.",
+     "what": "Anticipare il complemento e riprenderlo con un pronome.",
+     "effect": "È italiano parlato, non da tribuna. Il «mio discorso» viene davanti a tutto: era quello che contava, ed è già al sicuro nei verbali."
+    }
+   ],
+   "after": "Cinque uomini della polizia segreta fascista lo caricarono su un'auto sul lungotevere. L'opposizione, per protesta, lasciò la Camera: è la «secessione dell'Aventino». Il re non intervenne. Gli esecutori ebbero pene lievi, e un nuovo processo, nel 1947, inflisse l'ergastolo a tre di loro. **Nel 2024, a cent'anni dal delitto, il Parlamento lo ha ricordato in seduta solenne nella stessa aula.**"
+  },
+  "calamandrei-costituzione": {
+   "before": "Calamandrei, sotto il fascismo, è stato uno dei pochi avvocati a non iscriversi al partito. Suo figlio Franco è stato partigiano a Roma. Nel 1946 è entrato nell'Assemblea che ha scritto la Costituzione: comunisti, cattolici, liberali, divisi su tutto e d'accordo su quel testo.\n\nMa nel 1955 polizia e tribunali usano ancora leggi del 1931, e uno sciopero può finire male. **Un gruppo di studenti ha organizzato le lezioni proprio perché a scuola della Costituzione non si parla.**",
+   "devices": [
+    {
+     "name": "L'anafora",
+     "line": "nelle montagne dove caddero i partigiani, nelle carceri dove furono imprigionati, nei campi dove furono impiccati",
+     "what": "La stessa costruzione apre ogni parte della frase.",
+     "effect": "«Nelle… nelle… nei…»: si cammina di luogo in luogo, come in una processione. La Costituzione smette di essere un libro e diventa una mappa."
+    },
+    {
+     "name": "La metafora",
+     "line": "è un pezzo di carta: la lascio cadere e non si muove",
+     "what": "Un'immagine concreta per spiegare un'idea.",
+     "effect": "Dal maggior giurista d'Italia ci si aspetta un elogio. Lui la fa cadere, nelle parole, davanti a tutti: chi la raccoglierà? La domanda è rivolta ai ragazzi."
+    },
+    {
+     "name": "La negazione che definisce",
+     "line": "La Costituzione non è una macchina",
+     "what": "Dire prima che cosa una cosa non è, e solo dopo che cos'è.",
+     "effect": "Toglie subito l'illusione più comoda, quella che qualcun altro abbia già sistemato tutto. Se non va da sola, qualcuno la deve spingere."
+    },
+    {
+     "name": "Il lessico religioso",
+     "line": "andare in pellegrinaggio",
+     "what": "Una parola sacra portata nella vita civile.",
+     "effect": "Un pellegrino va a piedi, con rispetto, dove qualcuno ha sofferto. Parla a cattolici e non credenti insieme, com'erano insieme i partigiani di cui racconta."
+    }
+   ],
+   "after": "La lezione fu registrata su disco e fece il giro delle scuole. L'anno dopo, nel 1956, la Corte costituzionale cominciò finalmente a lavorare e nella prima sentenza colpì proprio una norma del 1931. Calamandrei morì pochi mesi più tardi. **Le sue frasi tornano a ogni referendum sulla Costituzione, citate spesso da entrambe le parti.**"
+  },
+  "giovanni23-luna": {
+   "before": "Quando è stato eletto, nel 1958, tutti pensavano a un papa di passaggio: era vecchio e bonario. Tre mesi dopo ha sorpreso anche i cardinali annunciando un concilio, per aprire la Chiesa al mondo moderno. Molti, in Vaticano, hanno provato a rallentarlo.\n\nOra 2.500 vescovi sono arrivati da ogni continente. Al mattino il papa ha criticato i «profeti di sventura». Fuori, intanto, Stati Uniti e Unione Sovietica si minacciano: **fra pochi giorni i missili a Cuba porteranno il mondo vicino alla guerra atomica.**",
+   "devices": [
+    {
+     "name": "La personificazione",
+     "line": "persino la luna si è affrettata stasera",
+     "what": "Attribuire a una cosa un comportamento umano.",
+     "effect": "La luna è in piazza come una fedele qualunque, venuta a curiosare. Dopo ore di latino e di cerimonie, la folla capisce che può sorridere."
+    },
+    {
+     "name": "Il linguaggio quotidiano",
+     "line": "Tornando a casa, troverete i bambini.",
+     "what": "Parole semplici, da conversazione, in un momento solenne.",
+     "effect": "Un papa di solito parla di dogmi. Questo pensa al ritorno in autobus, alla porta di casa, ai figli già a letto: per un attimo entra in cucina."
+    },
+    {
+     "name": "Il gesto affidato",
+     "line": "Date una carezza ai vostri bambini e dite: questa è la carezza del Papa.",
+     "what": "Chiedere a chi ascolta di compiere un gesto al proprio posto.",
+     "effect": "Come una staffetta: la mano del papa passa a migliaia di mani e arriva a chi non era in piazza. Un discorso di pochi minuti continua, quella notte, in migliaia di case."
+    }
+   ],
+   "after": "Molti italiani lo videro in televisione e raccontarono di aver svegliato i figli per dare loro quella carezza. Due settimane più tardi il papa lanciò via radio un appello alla pace durante la crisi di Cuba, e nel 1963 scrisse la *Pacem in terris*, rivolta per la prima volta «a tutti gli uomini di buona volontà». Morì il 3 giugno di quell'anno, prima della fine del concilio. **Lo chiamano ancora «il papa buono».**"
+  },
+  "pertini-arsenali": {
+   "before": "Pertini ha fatto quasi quindici anni tra carcere e confino. Quando la madre chiese la grazia per lui, le scrisse indignato: non la voleva. Nel 1943 i nazisti lo condannarono a morte, e scappò da Regina Coeli, il carcere di Roma. Nel 1945 fu tra i capi dell'insurrezione di Milano.\n\nNel giugno 1978 il presidente Leone si dimette sotto il peso degli scandali. I partiti litigano per giorni su chi eleggere. **Alla fine scelgono lui, con 832 voti su 995: più di chiunque prima.**",
+   "devices": [
+    {
+     "name": "L'antitesi",
+     "line": "arsenali di guerra, sorgente di morte, si colmino i granai, sorgente di vita",
+     "what": "Due immagini contrarie costruite in modo identico.",
+     "effect": "Le due metà hanno la stessa forma, così l'occhio vede uno scambio: ciò che esce da una parte entra dall'altra. Il disarmo diventa una faccenda di magazzini e di pane."
+    },
+    {
+     "name": "La metafora",
+     "line": "sorgente di vita per milioni di creature umane",
+     "what": "Un'immagine naturale per un'idea astratta.",
+     "effect": "Da una sorgente l'acqua esce da sola, senza fine. Un arsenale, dunque, non è una protezione tranquilla: anche fermo, produce morte."
+    },
+    {
+     "name": "Il congiuntivo esortativo",
+     "line": "Si svuotino gli arsenali di guerra",
+     "what": "Un verbo che esprime un augurio e insieme un comando.",
+     "effect": "Non dice chi deve farlo. È una preghiera laica rivolta a Mosca, a Washington e anche a Roma, pronunciata da un uomo che ha combattuto con le armi in mano."
+    }
+   ],
+   "after": "I parlamentari lo applaudirono a lungo, e gli italiani lo adottarono. Nel 1980 criticò in televisione i ritardi nei soccorsi ai terremotati dell'Irpinia; nel 1981 passò la notte accanto al pozzo di Vermicino, dove era caduto un bambino. Il disarmo che chiedeva cominciò solo nel 1987, con il primo trattato fra le due superpotenze. **La frase sui granai si legge ancora sugli striscioni delle marce per la pace.**"
+  }
+ },
+ "pictures": {
+  "lesson_caesar": {
+   "title": "La morte di Cesare di Camuccini",
+   "intro": "A Roma, negli anni Novanta del Settecento, il giovane Camuccini prepara un quadro enorme sull'uccisione di Cesare. Questo è un foglio di lavoro, a penna e acquerello. Il dramma di Shakespeare ha già due secoli, il fatto diciotto. Vediamo un artista che cerca la sua scena.",
+   "details": [
+    {
+     "title": "Cesare al centro",
+     "text": "Ha una corona di foglie, si è alzato a metà dal seggio e tende le braccia dai due lati. Con una respinge un uomo, l'altra sale verso il pugnale. Il corpo forma una croce in mezzo al foglio: ogni linea del disegno porta lì."
+    },
+    {
+     "title": "Il pugnale in aria",
+     "text": "La lama è alzata sopra la testa di chi colpisce, contro la carta vuota: impossibile non vederla. Camuccini sceglie l'attimo prima del colpo. Non c'è ferita e non c'è sangue: l'orrore lo lascia alla nostra immaginazione, come facevano le tragedie antiche."
+    },
+    {
+     "title": "L'onda da sinistra",
+     "text": "I congiurati arrivano come una massa sola, piegati in avanti, con una lama alzata alle spalle. Le toghe sono lunghe curve parallele che spingono l'occhio verso destra. Le braccia si ripetono come un ritmo, e il gruppo si muove come un corpo unico."
+    },
+    {
+     "title": "L'uomo che si ritrae",
+     "text": "A destra un uomo più anziano, con la barba, arretra sul seggio con le mani aperte. Non aiuta e non colpisce. Gli autori antichi dicono che quasi tutti i senatori ignoravano la congiura e rimasero impietriti. È lo spettatore dentro il disegno: noi."
+    },
+    {
+     "title": "La statua che guarda",
+     "text": "Un eroe nudo, su un alto piedistallo, domina gli assalitori. Secondo gli antichi Cesare cadde ai piedi di una statua di Pompeo, il rivale che aveva vinto. Il disegno prepara probabilmente questo dettaglio amaro: il nemico morto guarda dall'alto la propria rivincita."
+    },
+    {
+     "title": "Statue in tre tratti",
+     "text": "Guardate le nicchie: per ogni statua bastano poche linee veloci, e gli archi non sono nemmeno regolari. Altrove l'acquerello sistema già le ombre. La mano sta ancora pensando. Nel quadro finito tutto sarà liscio, e questa fretta non ci sarà più."
+    }
+   ],
+   "closing": "Manca un uomo: Marco Antonio, che i congiurati avevano trattenuto fuori dalla porta con una scusa. In Shakespeare sarà lui a mostrare alla folla ciò che questo disegno mostra a noi: le ferite e chi le ha fatte."
+  },
+  "lesson_cicero": {
+   "title": "Un busto di Cicerone",
+   "intro": "Cicerone parlò contro Catilina nel 63 a.C., a quarantatré anni. Il busto segue il tipo antico del suo ritratto, ma è il Cicerone di uno scultore venuto molto dopo: pietra scura lucidata, panneggio abbondante, piede colorato. È il grande oratore come lo vollero vedere i secoli successivi.",
+   "details": [
+    {
+     "title": "La fronte aggrottata",
+     "text": "La luce coglie le sporgenze della fronte e le due pieghe fra le sopracciglia. I ritratti romani della Repubblica amavano questi segni: le rughe volevano dire esperienza e serietà. È il viso di un uomo che pesa ciò che sta per dire."
+    },
+    {
+     "title": "Occhi senza pupille",
+     "text": "Gli occhi sono lisci, senza iride né pupilla. In molti marmi antichi erano dipinti, e il colore è andato perduto. Qui l'occhio vuoto dà al viso la sua distanza: guarda verso qualcosa, ma il suo sguardo non lo incontreremo mai."
+    },
+    {
+     "title": "Una testa che si gira",
+     "text": "Il corpo è rivolto a noi, la testa va di lato e i tendini del collo si tendono. Il movimento conviene a un uomo che si rivolge a qualcuno. Anche nel discorso tutto dipende da una svolta: Cicerone lascia i senatori e parla al solo Catilina."
+    },
+    {
+     "title": "Il bottone sulla spalla",
+     "text": "La stoffa è raccolta sotto un fermaglio rotondo. La toga, l'abito dei cittadini in Senato, stava su grazie alle sue pieghe e non aveva bisogno di spille. Il mantello fissato era da soldati e da viaggiatori. Lo scultore voleva pieghe nobili, più che esatte."
+    },
+    {
+     "title": "Due pietre diverse",
+     "text": "Confrontate il nero uniforme della testa con il corpo, attraversato da vene chiare e macchie. La differenza fa pensare a due pezzi separati. Per il viso è stata scelta la pietra tranquilla, dove una vena sembrerebbe una cicatrice, e per la stoffa quella più viva."
+    },
+    {
+     "title": "Il piede rosso",
+     "text": "Il busto poggia su un piede di marmo rosso venato di bianco. Il gusto delle pietre colorate appartiene ai palazzi e alle biblioteche dei collezionisti moderni, dove Cicerone aveva il suo posto fra i libri, da maestro della prosa latina."
+    }
+   ],
+   "closing": "Il busto ci dà un oratore di pietra, calmo e muto. Nasconde ciò che spaventò Catilina: la voce e la mano puntata. Per quelle ci resta soltanto la prima frase."
+  },
+  "lesson_danton": {
+   "title": "Danton inciso da Claessens",
+   "intro": "Un ritratto inciso, fatto per essere venduto nelle botteghe di stampe e conservato negli album. Lo firma L. A. Claessens, incisore dei Paesi Bassi. La Rivoluzione fece viaggiare così i volti, sulla carta. Danton aveva trentadue anni quando, nel 1792, chiese audacia.",
+   "details": [
+    {
+     "title": "Gli occhi alzati",
+     "text": "Danton non ci guarda. Gira la testa e manda gli occhi in alto, lontano, come se rispondesse a qualcuno in tribuna. Gli artisti dell'epoca davano questo sguardo agli oratori e agli ispirati. Dice: ecco uno che vede più in là della sala."
+    },
+    {
+     "title": "Un viso che non nascondeva",
+     "text": "Il viso è largo, le labbra spesse, la mascella pesante. Danton portava i segni di incidenti d'infanzia e del vaiolo, e scherzava sulla propria bruttezza, che faceva paura. L'incisore conserva la forza ma liscia quasi del tutto le cicatrici."
+    },
+    {
+     "title": "Il colletto aperto",
+     "text": "La camicia è sbottonata e il collo è libero, là dove un gentiluomo avrebbe annodato una cravatta. La gala a pieghe cade dai due lati. Un collo aperto fa pensare a chi parla forte e non ha tempo per le cerimonie. I testimoni ricordavano soprattutto la sua voce."
+    },
+    {
+     "title": "I capelli incipriati",
+     "text": "I capelli sono incipriati e arrotolati sopra l'orecchio, alla moda della vecchia monarchia. La Rivoluzione aveva cambiato le leggi più in fretta dei parrucchieri. Il capo della piazza era anche un avvocato, e continuava a presentarsi come tale."
+    },
+    {
+     "title": "Un'immagine fatta di punti",
+     "text": "Avvicinatevi: nel viso e nella giacca non ci sono quasi linee, solo migliaia di puntini. È l'incisione a punti, apprezzata per la pelle e le ombre morbide. Per la cornice l'incisore cambia metodo e usa righe dritte: così il ritratto sembra più rotondo."
+    },
+    {
+     "title": "Un nome scolpito",
+     "text": "La cornice imita un ovale di pietra con la sua targa, come un monumento. Sotto il bordo, in caratteri minuscoli, l'incisore ha firmato con «sculp.», abbreviazione del latino «incise». La carta si finge marmo, mentre l'uomo fu spesso chiamato traditore."
+    }
+   ],
+   "closing": "Un ovale calmo per un uomo che era una tempesta. La stampa conserva lo sguardo e il colletto aperto; non può darci la voce, né dirci che fu ghigliottinato nell'aprile 1794, diciannove mesi dopo il discorso."
+  },
+  "lesson_douglass": {
+   "title": "Frederick Douglass nel suo astuccio",
+   "intro": "Non è una stampa, è un oggetto: una lastra di metallo argentata, in un astuccio che sta in una mano. Samuel J. Miller la realizzò ad Akron, in Ohio, fra il 1847 e il 1852. È quindi vicinissima al discorso del 1852: questo è il viso che vide il pubblico di Rochester.",
+   "details": [
+    {
+     "title": "Lo sguardo severo",
+     "text": "Le sopracciglia sono tese, la bocca è chiusa, gli occhi fissi. Douglass detestava i visi docili e sorridenti che gli artisti bianchi davano ai neri. Aveva deciso che nessuna macchina fotografica lo avrebbe sorpreso a sorridere per loro. La severità è una scelta."
+    },
+    {
+     "title": "Vestito da pari",
+     "text": "Camicia bianca, colletto alto, cravatta annodata e un panciotto a foglie. Era fuggito dalla schiavitù nel 1838, meno di quindici anni prima. Gli abiti da gentiluomo fanno parte del suo ragionamento: guardatemi, e provate a dire che non sono un cittadino."
+    },
+    {
+     "title": "Capelli disegnati dalla luce",
+     "text": "Ogni ricciolo prende il suo punto di luce. Il dagherrotipo non ha né carta né negativo: l'immagine sta direttamente sull'argento lucidato, e per questo è così nitida. Vuol dire anche che la lastra è unica: non ne esiste una seconda, solo fotografie di questa."
+    },
+    {
+     "title": "Un nome impresso nel velluto",
+     "text": "Sulla fodera, in due piccoli nastri, si legge «S. J. Miller» e «Akron, O.»: il fotografo si fa pubblicità dentro l'astuccio. Akron è anche la città dove Sojourner Truth parlò nel 1851. Le lotte contro la schiavitù e per le donne facevano la stessa strada."
+    },
+    {
+     "title": "Una cornice da gioiello",
+     "text": "Lamina dorata, bordo in rilievo, filo rosso, custodia di cuoio: così si teneva un viso amato, chiuso, in tasca o su un tavolo. Mettere fra i ritratti cari di una famiglia un uomo che era stato elencato fra le proprietà era già una dichiarazione."
+    },
+    {
+     "title": "I segni del tempo",
+     "text": "A sinistra dell'ovale ci sono una macchia scura e qualche puntino. L'argento si annerisce quando l'aria lo raggiunge, e basta un dito per cancellare l'immagine. Per questo la lastra vive sotto vetro. Un viso così forte poggia su una cosa fragilissima."
+    }
+   ],
+   "closing": "Douglass diventò uno degli americani più fotografati del suo secolo, e scrisse sulle immagini. Sapeva che un ritratto può rispondere a un insulto senza una parola. Qui manca solo la voce."
+  },
+  "lesson_elizabeth": {
+   "title": "Elisabetta I di Crispijn de Passe",
+   "intro": "Crispijn de Passe incise questo ritratto nel 1603, da un disegno di Isaac Oliver, quando Elisabetta era appena morta a sessantanove anni. Il discorso di Tilbury è di quindici anni prima. È insieme un ritratto e una tomba: i testi latini parlano di lei al passato.",
+   "details": [
+    {
+     "title": "Un viso piccolo in un collare immenso",
+     "text": "Il viso occupa una parte minuscola del foglio. Intorno si aprono il collare di pizzo, le perle, la corona e due grandi ali di velo. L'età vera della regina quasi non si legge: è il costume che regna, e la donna ci scompare dentro."
+    },
+    {
+     "title": "Un abito come un'armatura",
+     "text": "Pietre e perle coprono il vestito in file regolari, come le piastre di un'armatura. Non serve nessuna leggenda di corazze a Tilbury. Il corpo che lei aveva detto «debole e fragile» è qui del tutto nascosto sotto i segni del potere."
+    },
+    {
+     "title": "Lo scettro tenuto basso",
+     "text": "La mano destra regge lo scettro senza stringerlo, quasi fosse un bastone da passeggio. L'altra porta il globo, segno del governo sotto Dio. Sono gli oggetti dell'incoronazione. I re tenevano gli stessi, ed è proprio questo il punto."
+    },
+    {
+     "title": "La spada e il libro",
+     "text": "Sul tavolo c'è una Bibbia aperta, segnata «Verbum Dei», parola di Dio. Di traverso, una spada sulla cui lama si legge «Iustitia», giustizia. La regina che aveva promesso di prendere le armi ne ha una a portata di mano, ma non in mano."
+    },
+    {
+     "title": "«Sempre la stessa»",
+     "text": "Sotto lo stemma reale corre il suo motto, «Semper eadem», sempre la stessa. La terminazione latina è femminile. Subito sotto, l'iscrizione ricorda la nascita a Greenwich nel 1533: l'incisore mette il motto dell'immutabile accanto a una data."
+    },
+    {
+     "title": "Una data nascosta in una parola",
+     "text": "«Mortua anno MIserICorDIæ»: morta nell'anno della misericordia. Guardate le maiuscole dentro la parola: M, I, I, C, D, I. Lette come numeri romani e sommate danno 1603, l'anno della sua morte."
+    }
+   ],
+   "closing": "Leggete i versi latini in basso: ha viso e abito di vergine, dicono, ma uno spirito virile, superiore al suo sesso. Nel 1603 l'immagine ripete ancora il suo stesso argomento di Tilbury."
+  },
+  "lesson_gettysburg": {
+   "title": "Lincoln tra la folla di Gettysburg",
+   "intro": "La fotografia fu scattata il giorno stesso del discorso, il 19 novembre 1863, dal fondo della folla. Eppure per quasi novant'anni nessuno si accorse di chi mostrava. Solo nel 1952 un'archivista, Josephine Cobb, ingrandì la lastra e vi trovò Lincoln.",
+   "details": [
+    {
+     "title": "La testa nuda",
+     "text": "Eccolo: un viso magro con la barba, niente cappello, gli occhi bassi. È fra le persone meno visibili dell'immagine. L'oratore più celebre della storia americana è una macchia chiara, larga pochi millimetri sulla lastra, persa fra uomini più alti."
+    },
+    {
+     "title": "L'uomo alto con la fascia",
+     "text": "L'uomo barbuto col cilindro è di solito identificato con Ward Hill Lamon, amico e guardia del corpo di Lincoln, responsabile della cerimonia. La striscia chiara sul petto distingue gli addetti. L'occhio va prima a lui, ed è così che Lincoln ci sfugge."
+    },
+    {
+     "title": "Le autorità sul palco",
+     "text": "Le teste si stagliano contro il cielo vuoto perché questi uomini stanno su una pedana bassa. Le fasce bianche sono di chi teneva l'ordine. Notate un ragazzo a destra: è uno dei pochi visi rivolti chiaramente verso l'apparecchio."
+    },
+    {
+     "title": "Cappelli che diventano nebbia",
+     "text": "Più la folla è vicina, più si scioglie. La lastra chiedeva una posa lunga, e ciò che si muoveva lasciava una scia: cappelli, spalle, mani. I visi nitidi sono di chi, per caso, è rimasto fermo."
+    },
+    {
+     "title": "La bandiera che pende",
+     "text": "La lunga forma scura sopra i cappelli è una bandiera floscia lungo l'asta. Accanto, rami spogli: è novembre. Niente qui somiglia a un trionfo, e non lo era. Le tombe dei soldati si stavano ancora riempiendo."
+    },
+    {
+     "title": "Una schiena davanti",
+     "text": "La figura più grande è un uomo di spalle, sfocato. Il fotografo non aveva un posto privilegiato: lavorava dietro al pubblico, spettatore fra gli altri. Siamo dove stava un ascoltatore qualunque, troppo lontano per cogliere ogni parola."
+    }
+   ],
+   "closing": "Non si conosce nessuna fotografia di Lincoln mentre parla quel giorno: durò circa due minuti. L'immagine mostra ciò che il discorso dice: una folla in cui il presidente è soltanto una testa fra le altre."
+  },
+  "lesson_hugo": {
+   "title": "Victor Hugo, la testa sulla mano",
+   "intro": "Étienne Carjat pubblicò questo ritratto nel 1876, in una serie dedicata alle celebrità di Parigi. Hugo ha settantaquattro anni. Il discorso sulla miseria è del 1849: ne aveva quarantasette, senza barba e senza esilio. Vediamo il vecchio, ascoltiamo l'uomo più giovane.",
+   "details": [
+    {
+     "title": "La luce sulla fronte",
+     "text": "Sullo sfondo grigio la luce va alla fronte e ai capelli bianchi, e lascia il resto al buio. Ammiratori e caricaturisti facevano entrambi della sua fronte alta il segno del genio. Il fotografo fa lo stesso, con una semplice luce di studio."
+    },
+    {
+     "title": "La mano alla tempia",
+     "text": "Le dita premono la tempia e la testa vi si appoggia. È l'antica posa del pensatore e del malinconico, che i pittori ripetono da secoli. Era anche comoda: con la testa appoggiata si restava fermi durante la posa."
+    },
+    {
+     "title": "Occhi stanchi",
+     "text": "Gli occhi guardano in basso, oltre noi, sotto palpebre pesanti. Nel 1876 Hugo aveva perso la moglie e tre dei quattro figli cresciuti, e aveva passato diciannove anni in esilio. L'immagine del profeta mostra anche quanto gli anni erano costati."
+    },
+    {
+     "title": "La barba bianca",
+     "text": "Ogni pelo della barba è nitido. Nel 1849 Hugo era rasato: la barba arrivò con l'esilio e cambiò la sua immagine. Il politico in redingote diventò il patriarca che la Francia stampò su cartoline, piatti e calendari."
+    },
+    {
+     "title": "La catena dell'orologio",
+     "text": "Una sottile linea lucente attraversa il panciotto scuro: è la catena di un orologio da tasca, l'unica cosa che brilla. Nessuna medaglia, nessun nastro, benché fosse accademico di Francia e senatore. Viene da privato cittadino, vestito di nero come tutti."
+    },
+    {
+     "title": "Su che cosa poggia il gomito",
+     "text": "Nell'ombra, in basso a sinistra, il braccio poggia su qualcosa di spesso, con due punti di metallo: sembra un grosso libro antico con i fermagli. È sfocato e sfugge facilmente, eppure è ciò che regge tutta la posa."
+    }
+   ],
+   "closing": "L'immagine ci dà il monumento, calmo e stanco. Nasconde il combattente del 1849, interrotto dalla sua stessa parte quando disse che la miseria si poteva distruggere."
+  },
+  "lesson_jaures": {
+   "title": "Jean Jaurès di Henri Manuel",
+   "intro": "Henri Manuel aveva a Parigi, all'inizio del Novecento, uno studio famoso dove posavano politici e artisti. Il discorso agli allievi di Albi è del 1903, quando Jaurès aveva quarantatré anni. Il ritratto appartiene all'incirca all'ultimo decennio della sua vita.",
+   "details": [
+    {
+     "title": "Uno sguardo di lato",
+     "text": "Jaurès non ci guarda. Gli occhi chiari, sotto sopracciglia folte, vanno verso la luce. Lo sguardo lontano era d'obbligo per gli uomini di Stato, ma qui resta calmo: niente fronte corrugata, niente mento alzato. Sembra di interrompere uno che segue un'idea."
+    },
+    {
+     "title": "La barba, pelo per pelo",
+     "text": "La luce stacca ogni pelo, castano e grigio insieme. Ai caricaturisti non serviva altro per disegnarlo: una barba quadrata e un corpo largo. Ricordava anche il maestro di scuola, e Jaurès aveva davvero insegnato filosofia nel liceo di Albi."
+    },
+    {
+     "title": "Dal buio alla luce",
+     "text": "Dietro di lui lo sfondo cambia: nero a sinistra, quasi bianco a destra. Il lato chiaro incontra la parte in ombra del viso, e la nuca scura incontra il buio. È un vecchio metodo di studio, che fa sporgere una testa come una scultura."
+    },
+    {
+     "title": "Una giacca senza dettagli",
+     "text": "La metà bassa è quasi nera: niente bottoni, niente mani, nessuna decorazione. Il fotografo ha tolto all'oratore il suo grande strumento, il gesto. I testimoni lo descrivono con le braccia in moto e il pugno che batte il tempo. Qui a parlare resta solo la testa."
+    },
+    {
+     "title": "«Député»",
+     "text": "In alto si legge «Jean Jaurès, Député», deputato. Un nome stampato così è di un'immagine fatta per la vendita: gli elettori compravano i ritratti dei politici come noi oggi li seguiamo su uno schermo. C'è la carica, non il partito."
+    },
+    {
+     "title": "Un numero, cancellato e corretto",
+     "text": "Nell'angolo qualcuno ha scritto un numero, lo ha barrato e ha ricominciato. È il segno di un archivio: questa copia fu schedata da un'agenzia di stampa di New York. Un socialista francese era diventato un volto che ai giornali americani poteva servire da un momento all'altro."
+    }
+   ],
+   "closing": "Il ritratto dà il pensatore più che l'oratore. È vicino alle parole di Albi: cercare la verità e dirla. Non può mostrare la fine: fu assassinato in un caffè di Parigi il 31 luglio 1914."
+  },
+  "lesson_joseph": {
+   "title": "Capo Giuseppe di Edward Curtis",
+   "intro": "Edward Curtis fotografò Capo Giuseppe nel 1903, ventisei anni dopo la resa. Giuseppe aveva circa sessantatré anni e morì l'anno dopo, ancora lontano dalla sua valle. Curtis usò l'immagine nella sua immensa opera sui popoli nativi del Nord America.",
+   "details": [
+    {
+     "title": "Il viso, vicinissimo",
+     "text": "Curtis avvicina l'apparecchio e illumina il viso da un lato. Si vede ogni linea: le pieghe della fronte, le borse sotto gli occhi, la bocca all'ingiù. Lo sfondo è vuoto, così niente ci dice dove siamo. Conta solo questo volto."
+    },
+    {
+     "title": "Occhi che incontrano i nostri",
+     "text": "I due occhi non hanno la stessa luce: uno è più chiaro, l'altro affonda nell'ombra. Ci guarda dritto, senza rabbia e senza supplica. Spesso qui si legge «il mio cuore è malato e triste», ma quella frase la portiamo noi: la fotografia non la dice."
+    },
+    {
+     "title": "I capelli sollevati",
+     "text": "Sopra la fronte i capelli sono pettinati in alto e indietro. Fra i Nez Perce questa acconciatura era legata a chi conservava la religione antica e rifiutava di diventare contadino cristiano nella riserva. Portarla, nel 1903, era ancora un modo di dire no."
+    },
+    {
+     "title": "I dischi di conchiglia",
+     "text": "Due grandi dischi bianchi pendono dalle orecchie. Le conchiglie del Pacifico viaggiavano lontano, scambiate di popolo in popolo. Questi ornamenti parlano di un mondo ricco e collegato, non della nuda miseria che il pubblico si aspettava di vedere."
+    },
+    {
+     "title": "File di perline",
+     "text": "I fili di perline scendono in più di dodici curve e prendono tanta luce quanto il viso. Con le strisce di pelliccia ai lati lo incorniciano quasi come un manto da cerimonia. Si è presentato al fotografo vestito per un'occasione solenne."
+    },
+    {
+     "title": "Ciò che la scritta tace",
+     "text": "Il margine dice «Chief Joseph – Nez Percé» e basta: nessun luogo, nessuna data di nascita, nessuna parola sull'esilio. In piccolo, altrove, il numero della tavola, il diritto d'autore, lo stampatore. L'immagine era un prodotto, e il proprietario era il fotografo."
+    }
+   ],
+   "closing": "Curtis voleva documentare quella che chiamava una razza che svanisce, e i suoi toni morbidi fanno sembrare la storia un destino. Ma niente era svanito da solo: Giuseppe chiedeva ancora a Washington la sua terra."
+  },
+  "lesson_s_anthony": {
+   "title": "Susan B. Anthony di Sarony",
+   "intro": "Napoleon Sarony, il fotografo newyorkese degli attori e delle celebrità, fece questo ritratto verso il 1870. Anthony aveva circa cinquant'anni. Poco dopo, nel 1872, votò, fu arrestata e andò di villaggio in villaggio a spiegare perché non era un reato.",
+   "details": [
+    {
+     "title": "Occhi che non posano",
+     "text": "Non guarda l'apparecchio. Gli occhi sono bassi dietro le lenti sottili, come se leggesse o riflettesse. Sarony era noto per le pose teatrali; qui scelse il contrario. Anthony voleva essere presa sul serio, e la vediamo intenta a pensare."
+    },
+    {
+     "title": "Gli occhiali",
+     "text": "La montatura è così sottile che quasi sparisce nella pelle. Molti si toglievano gli occhiali per il ritratto, e le donne più degli altri. Lei li tiene. Sono di una persona che lavora con leggi, lettere e libri di conti."
+    },
+    {
+     "title": "Il pizzo",
+     "text": "Un largo colletto di pizzo bianco scende in due petali sul vestito scuro. Gli avversari dicevano volentieri che chi voleva il voto aveva smesso di essere donna. Anthony rispondeva anche con l'abito: scuro, curato, con questo solo ornamento chiaro."
+    },
+    {
+     "title": "Le mani tranquille",
+     "text": "Una mano è posata sull'altra, vicino a quello che sembra un libro o delle carte. Le mani non mostrano niente e non chiedono niente. Il suo discorso ha la stessa calma: legge la Costituzione ad alta voce e ne trae la conclusione."
+    },
+    {
+     "title": "Il nome per intero",
+     "text": "La firma attraversa tutta la larghezza, con una B decisa nel mezzo. Un ritratto firmato si poteva vendere o regalare ai sostenitori. E qui il nome conta: è quello che scrisse sulla lista degli elettori nel novembre 1872, e quello che il tribunale scrisse nell'accusa."
+    }
+   ],
+   "closing": "L'ovale e il pizzo ci danno una signora tranquilla. Nascondono la multa, gli insulti e le migliaia di chilometri di viaggio. Morì nel 1906; le americane ottennero il voto in tutto il Paese nel 1920."
+  },
+  "lesson_s_bolivar": {
+   "title": "Bolívar di José Gil de Castro",
+   "intro": "José Gil de Castro, pittore di origine africana nato a Lima, ritrasse i capi dell'indipendenza. Questo è Bolívar nel 1825, al culmine del potere: sono passati dieci anni dalla Lettera dalla Giamaica, scritta in esilio, e sei dal discorso di Angostura.",
+   "details": [
+    {
+     "title": "Un viso magro e attento",
+     "text": "I capelli lasciano già la fronte, le guance sono segnate, gli occhi spalancati ci fissano. Ha circa quarantadue anni. Di un ritratto fatto a Lima quell'anno Bolívar scrisse che era di grandissima esattezza e somiglianza. Niente maschera d'eroe: un uomo stanco."
+    },
+    {
+     "title": "Le foglie d'oro",
+     "text": "Ogni foglia del ricamo è dipinta per conto suo, quasi piatta, con il bordo netto. Gil de Castro veniva dal mondo delle immagini di chiesa, dove l'oro e il disegno onorano un santo. Usa la stessa pazienza per un generale della repubblica."
+    },
+    {
+     "title": "La mano nascosta",
+     "text": "Il braccio destro si piega e la mano sparisce nella giacca. Gli europei conoscevano la posa dai ritratti di Napoleone, anche se è più antica di lui. Bolívar aveva visto la gloria di Napoleone a Parigi: la ammirava e ne diffidava."
+    },
+    {
+     "title": "La spada a riposo",
+     "text": "La mano guantata poggia su una sciabola nel fodero dorato, la cui punta esce dal quadro. L'arma serve da appoggio. La guerra è quasi vinta: resta il lavoro più difficile, quello di cui aveva parlato ad Angostura, dare leggi ai nuovi Paesi."
+    },
+    {
+     "title": "Il pavimento che sale",
+     "text": "Le piastrelle rosa e azzurre si alzano verso di noi invece di stare distese, e gli stivali sembrano reggersi sulle punte. Il pittore non segue le regole accademiche della prospettiva. L'effetto è strano e forte: l'uomo galleggia, nitido come un ritaglio."
+    },
+    {
+     "title": "Uno sperone solo",
+     "text": "Al tacco di uno stivale c'è un piccolo sperone d'oro. Sull'altro, di fronte, non se ne vede. È un minuscolo ricordo di come viveva: migliaia di chilometri a cavallo, per pianure e oltre le Ande, fra un discorso e l'altro."
+    }
+   ],
+   "closing": "Nel quadro non ci sono paesaggio, battaglia, folla. C'è un uomo solo, vestito d'oro. Ad Angostura aveva messo in guardia proprio da questo: niente è così pericoloso come lasciare a lungo il potere a un solo cittadino."
+  },
+  "lesson_s_garibaldi": {
+   "title": "Garibaldi a Roma, stampa popolare",
+   "intro": "Questa stampa anonima fu fatta dopo i fatti, quando Garibaldi era già una leggenda, per un pubblico largo e a poco prezzo. Non mostra il discorso del 2 luglio 1849 ma i combattimenti di prima, quando la Repubblica Romana resisteva ai francesi.",
+   "details": [
+    {
+     "title": "Il cavaliere che riempie il cielo",
+     "text": "Il cavallo si impenna, la sciabola esce dall'immagine, il cappello piumato spicca sul cielo chiaro. Porta un poncho, ricordo del Sudamerica, dove aveva combattuto per anni. Il viso è calmo mentre intorno tutto si muove."
+    },
+    {
+     "title": "Le camicie rosse",
+     "text": "I volontari hanno camicie rosse, e pantaloni e cappelli di ogni tipo: righe, paglia, berretti. Solo la camicia ne fa un esercito. Il colore viene dagli anni di Garibaldi in Uruguay, e lo stampatore lo ripete dappertutto, così troviamo sempre i suoi."
+    },
+    {
+     "title": "L'altra parte",
+     "text": "A sinistra il nemico ha giacche blu, pantaloni rossi, copricapi alti e zaini pieni. Sono i francesi, mandati a riportare il papa. L'uniforme ne fa un blocco solo, mentre ogni volontario ha la sua sagoma. La stampa ha scelto da che parte stare."
+    },
+    {
+     "title": "Il cavaliere dietro",
+     "text": "Un cavaliere dalla pelle scura, con mantello e berretto rossi, segue con una lancia. Ricorda Andrea Aguyar, schiavo liberato venuto dall'Uruguay e compagno fedele di Garibaldi, ucciso a Roma alla fine di giugno del 1849. Le immagini popolari non lo dimenticarono."
+    },
+    {
+     "title": "La cupola nel tramonto",
+     "text": "San Pietro si alza sopra gli alberi in un cielo arancione. Dice a tutti dove siamo e che cosa è in gioco: la città del papa, che vuole diventare la capitale di un popolo. È nella piazza davanti a questa chiesa che Garibaldi fece la sua offerta."
+    },
+    {
+     "title": "L'uomo a terra",
+     "text": "In basso, sotto i piedi degli altri, è caduto un soldato in blu e rosso, il viso nascosto. L'occhio gli scivola sopra e corre all'eroe. Eppure ecco la fine dell'elenco del discorso: fame, sete, marce forzate, battaglie e morte."
+    }
+   ],
+   "closing": "La stampa vende gloria: colori, coraggio, uno splendido cavallo. Il discorso fece il contrario e promise solo fatiche. I francesi entrarono il giorno dopo; Roma si unì all'Italia ventuno anni più tardi."
+  },
+  "lesson_s_henry": {
+   "title": "«Datemi la libertà» di Currier & Ives",
+   "intro": "La ditta Currier & Ives di New York vendeva stampe colorate a buon mercato da appendere in casa. Questa uscì nel 1876, per i cent'anni degli Stati Uniti. Il discorso è del 1775. Nessuno allora disegnò la scena, così come nessuno trascrisse le parole.",
+   "details": [
+    {
+     "title": "Il braccio e il pugno",
+     "text": "Una mano è lanciata verso il soffitto, l'altra è chiusa sul petto. Le due metà della frase sono diventate due gesti: in alto la libertà, sul cuore la vita che offre. La lunga giacca marrone lo separa da tutte quelle blu."
+    },
+    {
+     "title": "Una foresta di mani",
+     "text": "Tutti alzano un braccio: l'immagine mostra insieme un applauso e un giuramento. La memoria ha messo ordine. Il voto che seguì fu di stretta misura, e i testimoni parlarono di un silenzio profondo dopo le ultime parole, più che di acclamazioni."
+    },
+    {
+     "title": "L'uomo che non si muove",
+     "text": "A sinistra un uomo seduto, col mantello viola, tiene la mano sul tavolo e le labbra chiuse. In tanta agitazione è l'unico fermo. All'artista serviva: un movimento sembra più forte accanto a chi non lo condivide."
+    },
+    {
+     "title": "Una carta sul tavolo",
+     "text": "Sotto la mano di un delegato c'è un foglio la cui prima parola sembra «Resolved», «si delibera». Henry difendeva infatti una proposta: la Virginia doveva prepararsi alla difesa. La stampa ricorda che quel grido, all'inizio, serviva a ottenere un voto."
+    },
+    {
+     "title": "I verbali mai esistiti",
+     "text": "Contro il tavolo sono appoggiate carte con la scritta «Proceedings of the Virginia Assembly», atti dell'assemblea. Fanno credere che tutto sia stato registrato. In realtà nessuno trascrisse il discorso: il testo fu ricostruito da William Wirt e stampato nel 1817."
+    },
+    {
+     "title": "Una chiesa diventata palazzo",
+     "text": "Guardate in alto: colonne, una tenda rossa, una galleria con spettatori. L'assemblea si riunì in una semplice chiesa di legno a Richmond, oggi chiamata St. John's. Cent'anni dopo, la nascita di una nazione sembrava chiedere una scena più grande."
+    }
+   ],
+   "closing": "La didascalia chiama queste parole «il grido di guerra della Rivoluzione». La stampa non mostra il giorno del 1775 ma ciò che gli americani del 1876 volevano ricordarne; e questo vale anche per il testo."
+  },
+  "lesson_s_hortensia": {
+   "title": "Ortensia di Robinet Testard",
+   "intro": "Ortensia parlò a Roma nel 42 a.C. Robinet Testard, pittore di una corte principesca francese, la immaginò verso il 1490 per illustrare la traduzione di un libro di Boccaccio sulle donne famose. Veste i Romani con gli abiti che vedeva intorno a sé ogni giorno.",
+   "details": [
+    {
+     "title": "Un viso che guarda in su",
+     "text": "Alza il mento verso gli uomini sopra di lei, e la guancia è colorata con sottili tratti rossi. La bocca è appena aperta: sta parlando. Il pittore le dà il profilo più netto della scena, perché si capisca di chi è questa immagine."
+    },
+    {
+     "title": "Mani che argomentano",
+     "text": "Due grandi mani aperte spiccano sul muro nudo, proprio al centro. Una mostra il palmo. Nelle immagini medievali sono le mani a parlare: questo è il gesto di chi espone una causa. Non ha carte e non ha armi."
+    },
+    {
+     "title": "Tre uomini al muro",
+     "text": "Sono i triumviri, i tre padroni di Roma. Il parapetto inclinato li mette più in alto delle donne, e i loro occhi guardano giù. Ma stanno stretti in un angolo, le dita aggrappate al bordo. Il posto del potere sembra meno comodo di quello di sotto."
+    },
+    {
+     "title": "La mano sulla bocca",
+     "text": "Il terzo uomo si copre la bocca. Sorpresa, imbarazzo, una frase sussurrata? Il pittore non lo dice. Accanto a una donna che parla ha messo un potente che tace, e la storia è d'accordo: in parte dovettero cedere."
+    },
+    {
+     "title": "Le donne dietro di lei",
+     "text": "Altre due donne stanno sulla porta, mezze nascoste dal grande cappuccio blu. Rappresentano le millequattrocento da tassare. Una, con le ombre grigie intorno agli occhi, sembra preoccupata; l'altra guarda serena. Ortensia non è sola."
+    },
+    {
+     "title": "Una scrittura che traspare",
+     "text": "Guardate il muro grigio: compaiono righe di lettere, al contrario. Non è un'iscrizione. È il testo dell'altro lato della pergamena, che traspare dopo cinque secoli. L'immagine è la pagina di un libro, e la storia le sta letteralmente dietro."
+    }
+   ],
+   "closing": "L'ermellino e gli abiti sono sbagliati per Roma, ma la disposizione è giusta: il potere in alto, una donna in basso, e fra loro solo le mani e la voce. Mancano il Foro e la sua folla."
+  },
+  "lesson_s_luther": {
+   "title": "Lutero di Lucas Cranach",
+   "intro": "Lucas Cranach, pittore della corte di Sassonia, viveva nella stessa città di Lutero e lo conosceva bene. Lo incise nel 1520, qualche mese prima della Dieta di Worms. Per una volta abbiamo il viso dell'oratore preso dal vero, quasi al momento del discorso.",
+   "details": [
+    {
+     "title": "Gli occhi sotto la fronte",
+     "text": "Gli occhi sono profondi, sotto una forte piega della fronte, e guardano oltre noi. Cranach non lusinga: guance scavate, ossa in vista. È un uomo di trentasei anni che digiuna e lavora troppo. La Germania ne conoscerà poi uno molto più pesante."
+    },
+    {
+     "title": "L'anello di capelli",
+     "text": "La cima del cranio è rasata e intorno corre una corona di riccioli corti. È la tonsura, il segno dei monaci. Nel 1520 Lutero attacca già il papa nei suoi libri, ma porta ancora i capelli e l'abito dell'ordine che lascerà."
+    },
+    {
+     "title": "La bocca chiusa",
+     "text": "Le labbra sono ferme, l'angolo appena teso. Intorno Cranach mette puntini e brevi linee curve, così la pelle sembra viva. Questa bocca chiederà un giorno per riflettere, poi rifiuterà di ritirare anche una sola parola."
+    },
+    {
+     "title": "L'abito, quasi vuoto",
+     "text": "Il largo cappuccio e le spalle sono appena disegnati: un contorno, poche ombre, il resto è carta nuda. Tutto il lavoro è andato nella testa. La grande massa chiara fa da base, come in un busto, e rende il viso più scuro e intenso."
+    },
+    {
+     "title": "Una gara fra due immagini",
+     "text": "Il latino dice che Lutero esprime da sé l'immagine eterna della sua mente, mentre Lucas ne mostra solo i tratti mortali. È un inchino dell'artista: per il vero ritratto, leggete i libri. Sotto, la data 1520 e il serpente alato, la sua firma."
+    },
+    {
+     "title": "Un fantasma nel margine",
+     "text": "A sinistra della fronte ci sono linee sperdute: un tratto obliquo, qualche ricciolo. Non è sporco. Cranach sembra aver provato una piccola testa sulla stessa lastra di rame e poi averla cancellata, ma non del tutto."
+    }
+   ],
+   "closing": "Forse il ritratto parve troppo ostinato: presto un'altra versione mostrò un Lutero più mite, con un libro in mano. Questo è più vicino a Worms: un uomo magro, solo con la sua convinzione."
+  },
+  "lesson_s_michel": {
+   "title": "Louise Michel in prigione",
+   "intro": "Ernest Appert fotografò a Versailles, nel 1871, i prigionieri della Comune di Parigi, per le autorità e per venderne le immagini. Louise Michel aveva quarantun anni e aspettava il processo. Il ritratto precede di pochi mesi al massimo la sfida ai giudici.",
+   "details": [
+    {
+     "title": "Lo sguardo",
+     "text": "Il corpo è girato di lato, ma gli occhi tornano su di noi. Sono chiari, spalancati, fermi, con un'ombra sotto. Non li abbassa e non supplica. Guarda l'obiettivo come guarderà gli ufficiali del consiglio di guerra."
+    },
+    {
+     "title": "I capelli sciolti",
+     "text": "I capelli scendono liberi sulle spalle, irregolari e arruffati. Nel 1871 una donna perbene li raccoglieva. Forse si spiega con la prigione, ma per chi comprava queste immagini era la prova di una natura selvaggia. Lo stesso dettaglio oggi si legge come libertà."
+    },
+    {
+     "title": "Le braccia incrociate",
+     "text": "Le braccia sono piegate sul corpo, una mano aperta sotto il gomito. È una posa di riposo e di rifiuto. Al tribunale disse: «Non voglio difendermi». Niente, nell'immagine, lo dice meglio di queste braccia che non offrono nulla."
+    },
+    {
+     "title": "Il vestito della maestra",
+     "text": "Una fila di bottoni, un po' di pizzo al collo, un piccolo ornamento sul petto: è vestita con semplicità e con cura. Louise Michel insegnava a Montmartre. L'abito ricorda la maestra, mentre la scritta parla solo della criminale."
+    },
+    {
+     "title": "Le parole a inchiostro",
+     "text": "Sotto qualcuno ha scritto «chef des incendiaires», capo degli incendiari. Negli ultimi giorni della Comune Parigi bruciava, e le voci davano la colpa alle donne. Nel ritratto non c'è fuoco. L'accusa sta tutta nella scrittura."
+    },
+    {
+     "title": "L'angolo di una sedia",
+     "text": "Dietro di lei si vede lo schienale di una sedia qualunque contro un muro nudo. Nessuna tenda, nessuna colonna, niente arredi da studio. È lo sfondo di una scheda di polizia; e si sa che Appert costruì false scene della Comune con ritratti come questo."
+    }
+   ],
+   "closing": "L'immagine doveva mostrare una colpevole. Poiché affronta l'obiettivo senza paura, è diventata il ritratto di un'eroina. Chiese la morte, e i giudici la mandarono in Nuova Caledonia."
+  },
+  "lesson_s_mirabeau": {
+   "title": "Mirabeau di Alexandre-Évariste Fragonard",
+   "intro": "La scena avvenne il 23 giugno 1789. Fragonard, figlio del celebre pittore, la dipinse verso il 1830, subito dopo un'altra rivoluzione. Il nuovo parlamento cercava allora un quadro proprio su questo momento per la sua aula, e diversi artisti erano in gara.",
+   "details": [
+    {
+     "title": "L'uomo a sinistra",
+     "text": "Mirabeau emerge dai banchi, vestito di nero, il braccio teso come una sbarra. Fragonard non lo mette al centro: è sul bordo, contro un muro chiaro che ne ritaglia il profilo. Il gesto deve attraversare tutta la sala."
+    },
+    {
+     "title": "Il messaggero in bianco",
+     "text": "Di fronte, in mantello chiaro, c'è il marchese di Dreux-Brézé, mandato dal re. Anche lui tende il braccio. Due gesti si rispondono sopra le teste della folla. Lui ha il costume più bello e la luce, ma nessuno gli obbedisce più."
+    },
+    {
+     "title": "Il raggio di luce",
+     "text": "Un fascio di sole taglia la sala dall'alto a destra verso il basso a sinistra. Passa sopra l'inviato del re e finisce dalla parte dei deputati. Forse il pittore ha voluto che anche la luce scegliesse; di certo trasforma un dibattito in una tempesta."
+    },
+    {
+     "title": "Una forma scura alla finestra",
+     "text": "La grande finestra a mezzaluna è chiusa da una massa nera, con in cima qualcosa che somiglia a una corona. È probabilmente il baldacchino del trono visto controluce. Il re se n'è andato: il suo posto è un'ombra davanti al giorno."
+    },
+    {
+     "title": "Cappelli, banchi, gambe",
+     "text": "In primo piano è tutto movimento: un uomo si piega indietro e agita il cappello, altri si girano o scavalcano i banchi. Il pennello è rapido e lascia molti visi incompiuti. Al Terzo Stato era imposto il nero, e quel nero diventa una massa, una forza."
+    },
+    {
+     "title": "I testimoni minuscoli",
+     "text": "In alto, fra le colonne, due o tre figure piccolissime guardano giù. Danno la misura della sala, che il pittore fa enorme. Ricordano anche che il pubblico seguiva i dibattiti: le parole dette qui, la sera erano per le strade di Parigi."
+    }
+   ],
+   "closing": "Le versioni della risposta di Mirabeau non coincidono. Il quadro evita il problema, perché non ha parole. Conserva la sola cosa su cui tutti concordano: un uomo si alzò, tese il braccio e non uscì."
+  },
+  "lesson_s_napoleon": {
+   "title": "L'addio di Fontainebleau di Vernet",
+   "intro": "Napoleone disse addio il 20 aprile 1814. Horace Vernet dipinse la scena nel 1825, undici anni dopo, quando i re erano tornati e il tricolore era vietato in Francia. Il pittore era un grande ammiratore dell'imperatore, e si vede.",
+   "details": [
+    {
+     "title": "Due visi accostati",
+     "text": "Il generale Petit stringe Napoleone alla vita, e la sua testa grigia sfiora quella dell'imperatore. Un viso è commosso, l'altro sembra scolpito. Napoleone non lo guarda: ha già gli occhi sulla bandiera. Eppure in quest'uomo solo abbraccia tutti gli altri."
+    },
+    {
+     "title": "La mano aperta",
+     "text": "Il braccio sinistro dell'imperatore attraversa il centro del quadro e finisce in un palmo aperto. Chiede la bandiera, e insieme rinuncia a qualcosa. Il discorso è tutto in questo passaggio dalle parole al gesto: non può abbracciare ognuno, bacerà l'aquila."
+    },
+    {
+     "title": "L'aquila e i tre colori",
+     "text": "In cima all'asta brilla la piccola aquila dorata che Napoleone dava a ogni reggimento. Sotto, la seta è pesante di lettere d'oro. Nel 1825 la bandiera del re era bianca: dipingere questi tre colori così vivi era un atto politico."
+    },
+    {
+     "title": "Il soldato che si copre gli occhi",
+     "text": "L'uomo che porta la bandiera la regge con una mano e con l'altra si copre il viso. Un granatiere della Guardia non doveva piangere mai. Vernet non ci mostra le lacrime, e così le rende più forti."
+    },
+    {
+     "title": "Un cappello a terra",
+     "text": "Un cappello nero è solo nella polvere, nello spazio vuoto davanti a noi. È caduto probabilmente al generale mentre si slanciava, visto che è a testa nuda. Un piccolo disordine in una cerimonia: ci dice che l'emozione non era prevista."
+    },
+    {
+     "title": "La giacca rossa al margine",
+     "text": "All'estrema destra c'è un uomo in uniforme rossa britannica, una benda scura intorno alla testa. Gli alleati avevano mandato ufficiali a scortare Napoleone all'Elba; l'inglese, Neil Campbell, era stato appena ferito al capo. In una scena di famiglia, ecco il guardiano."
+    }
+   ],
+   "closing": "Il quadro ha fatto per la leggenda quanto il discorso. Tace sulla sconfitta, sui morti e sul Paese stremato. E meno di un anno dopo l'uomo che partiva era di ritorno."
+  },
+  "lesson_s_pericles": {
+   "title": "Pericle parla, di Philipp von Foltz",
+   "intro": "Il discorso è del 431 a.C. Philipp von Foltz, pittore di Monaco di Baviera, lo immaginò nel 1852, e quella che vediamo è una fotografia del suo quadro, venduta circa venticinque anni dopo. Tre epoche una sopra l'altra: la nostra è la quarta.",
+   "details": [
+    {
+     "title": "L'elmo e il braccio",
+     "text": "Pericle è più in alto di tutti, un braccio lanciato sopra la folla, l'altra mano sul petto. L'elmo viene dai busti antichi, che lo mostrano sempre così. Secondo Plutarco gli artisti nascondevano in questo modo la sua testa stranamente lunga."
+    },
+    {
+     "title": "La città come argomento",
+     "text": "Dietro la folla sale l'Acropoli, con il grande ingresso, il Partenone e l'Atena di bronzo con la lancia. Nel discorso Pericle loda la città prima dei morti. Il pittore lo traduce nello spazio: la mano indica i monumenti."
+    },
+    {
+     "title": "Quelli che non sono d'accordo",
+     "text": "A sinistra un uomo col mantello scuro tende il braccio e indica; altri corrugano la fronte, un soldato alza la mano. Non tutti lo ammirano. La guerra era la sua politica, e molti gliene davano la colpa. Foltz dipinge un dibattito, non una cerimonia."
+    },
+    {
+     "title": "Gli ascoltatori a destra",
+     "text": "Qui nessuno grida. Un uomo appoggia il mento alla mano, un altro incrocia le braccia, un giovane coronato di foglie siede mezzo nudo sui gradini. Con queste pose il pittore mostra tutti i modi di ascoltare: valutare, dubitare, sognare."
+    },
+    {
+     "title": "Il viso gigante",
+     "text": "In basso a sinistra c'è una colossale testa di marmo, accanto a un uomo con lo scalpello. Gli scultori del Partenone lavorano in mezzo al pubblico. Gli occhi vuoti guardano fuori dal quadro, sopra le teste dei vivi, ed è più grande di tutti loro."
+    },
+    {
+     "title": "Gioielli per terra",
+     "text": "Un uomo in ginocchio affonda la mano in un largo bacile e ne tira fuori un filo di perle; intorno, stoffe, vasi, oggetti preziosi. Il pittore non spiega. Ma prendono luce in primo piano e ricordano che la città era ricca, e che i suoi alleati pagavano."
+    }
+   ],
+   "closing": "Cercate i morti: non c'è una bara e nessuno piange. La sepoltura avvenne nel cimitero pubblico, fuori dalle mura. Foltz ha tenuto la gloria di Atene e ha lasciato fuori il motivo del discorso."
+  },
+  "lesson_s_robespierre": {
+   "title": "Robespierre a circa trentadue anni",
+   "intro": "Un artista sconosciuto dipinse questo ritratto verso il 1790, vicino al discorso del 30 maggio 1791 contro la pena di morte. Robespierre era un deputato di Arras, poco più che trentenne. Per vederlo come allora, dobbiamo dimenticare per un momento il seguito.",
+   "details": [
+    {
+     "title": "Un accenno di sorriso",
+     "text": "Gli angoli della bocca salgono appena e gli occhi incontrano i nostri con attenzione. La luce è dolce. Cerchiamo in questo viso l'uomo del Terrore e non lo troviamo. È la lezione del ritratto: una faccia non annuncia il futuro."
+    },
+    {
+     "title": "I capelli incipriati",
+     "text": "I capelli sono arricciati ai lati e imbiancati di cipria, in parte fusi con lo sfondo scuro. Robespierre tenne questo stile curato fino alla fine, quando molti rivoluzionari lo avevano lasciato. I nemici ridevano della sua precisione: era una disciplina."
+    },
+    {
+     "title": "La cravatta, dipinta con amore",
+     "text": "La stoffa bianca è annodata in un grande fiocco e scende a pieghe. Il pittore ne segue ogni piega: è il punto più luminoso e più libero del quadro. Un deputato viveva della sua paga e aveva pochi vestiti, ma dovevano essere impeccabili."
+    },
+    {
+     "title": "Righe su righe",
+     "text": "La giacca ha sottili righe marroni, il panciotto ne ha di gialle e scure, e i risvolti sono larghissimi. È l'ultima moda del 1790. La Rivoluzione non aveva ancora un'uniforme: questo avvocato dalle idee severe si veste da giovane elegante."
+    },
+    {
+     "title": "Niente intorno",
+     "text": "Lo sfondo è un semplice buio marrone: nessun libro, nessuna scrivania, nessun discorso in mano. Molti deputati amavano farsi dipingere con gli strumenti del loro lavoro. Qui c'è solo la persona, e la pesante cornice d'oro ingrandisce il silenzio."
+    }
+   ],
+   "closing": "Il giovane nella cornice chiedeva che lo Stato non uccidesse mai. Tre anni dopo aveva mandato molti alla ghigliottina, e vi morì lui stesso il 28 luglio 1794. Il ritratto conosce solo la prima frase."
+  },
+  "lesson_s_seattle": {
+   "title": "Capo Seattle di E. M. Sammis",
+   "intro": "È l'unica fotografia conosciuta del capo di cui la città porta il nome. E. M. Sammis la scattò nel suo studio di Seattle nel 1864, dieci anni dopo il vero discorso e due prima della morte del vecchio. Tutto il resto, di lui, è passato per le mani di altri.",
+   "details": [
+    {
+     "title": "Gli occhi chiusi",
+     "text": "Gli occhi sono chiusi, o quasi. Forse ha battuto le palpebre, forse la luce era troppo forte: non lo sappiamo. La cosa dava fastidio, e su alcune copie successive gli furono dipinti occhi aperti. Il suo viso, come le sue parole, fu corretto dopo di lui."
+    },
+    {
+     "title": "Le mani",
+     "text": "Le mani sono una sull'altra, grandi e segnate. La posa è semplice, senza il mento alzato né le piume che i clienti si aspettavano da un «capo». Guidava i Suquamish e i Duwamish, popoli di canoe, di pesca e di grandi case di legno."
+    },
+    {
+     "title": "Il cappello intrecciato",
+     "text": "In grembo tiene un largo cappello a cono, di trama fine: se ne seguono i cerchi. Cappelli così, di radici o corteccia, riparavano dalla pioggia del Pacifico. È l'oggetto più esatto dell'immagine, e smentisce il falso discorso con i suoi bisonti delle praterie."
+    },
+    {
+     "title": "L'urna greca",
+     "text": "La grande urna chiara sul suo piedistallo è un arredo di studio, per dare a ogni cliente una dignità classica. Accanto al cappello e alla coperta sembra presa in prestito, come le ornate frasi vittoriane che un giornale gli mise in bocca nel 1887."
+    },
+    {
+     "title": "Il sottile bastone bianco",
+     "text": "Fra le ginocchia c'è un bastone chiaro. Non lo troverete dappertutto: verso il 1907 lo scultore James Wehn fece ingrandire e ritoccare l'immagine, e sparirono bastone, urna e tenda. Questa è la versione in disordine, più vicina a quel giorno in studio."
+    }
+   ],
+   "closing": "Una fotografia ritoccata più volte; un discorso riscritto almeno tre. L'immagine non può dirci che cosa disse nel 1854. Ci dà però ciò che manca alla frase celebre: un uomo vero, di un luogo vero."
+  },
+  "lesson_s_socrates": {
+   "title": "La morte di Socrate di David",
+   "intro": "David dipinse questo quadro a Parigi nel 1787, due anni prima della Rivoluzione e più di duemila anni dopo il fatto. Mostra l'ultima ora di Socrate, circa un mese dopo il processo in cui parlò come nella nostra lezione. La fonte è il *Fedone* di Platone.",
+   "details": [
+    {
+     "title": "Il dito alzato",
+     "text": "Socrate continua a insegnare. Platone racconta che passò l'ultimo giorno a sostenere che l'anima non muore, e il dito indica il cielo. A quest'uomo di settant'anni David dà il torace di un atleta: il corpo stesso dice che non è vinto."
+    },
+    {
+     "title": "Lo spazio sopra la coppa",
+     "text": "L'altra mano è aperta sopra la coppa del veleno e ancora non la tocca. Non la guarda nemmeno. Tutto il quadro ruota intorno a questi pochi centimetri di muro scuro. Prenderà la morte come si prende qualcosa dal tavolo mentre si parla."
+    },
+    {
+     "title": "L'uomo che non può guardare",
+     "text": "Il giovane in rosso ha portato il veleno. Tende la coppa, si gira e si copre gli occhi. Piange il servo dei carcerieri, e il condannato è calmo. David gli dà il colore più forte del quadro."
+    },
+    {
+     "title": "Platone, vecchio e assente",
+     "text": "Ai piedi del letto un vecchio in grigio siede a testa china, con un rotolo e un calamaio accanto: è Platone. In realtà aveva circa ventotto anni, e scrive che quel giorno era malato. David dipinge l'autore che ricorderà, come se la scena uscisse dalla sua mente."
+    },
+    {
+     "title": "La mano sul ginocchio",
+     "text": "Critone, il vecchio amico, stringe la gamba di Socrate e lo guarda. Gli aveva offerto di organizzare la fuga, e Socrate aveva rifiutato. Questa stretta è l'ultimo tentativo di trattenerlo. Dietro, gli altri si coprono il viso o si appoggiano al muro."
+    },
+    {
+     "title": "La famiglia sulle scale",
+     "text": "In fondo, oltre l'arco, piccole figure salgono i gradini e una si volta a guardare. È la famiglia, mandata via perché le lacrime non disturbassero il discorso. Quasi nessuno la nota: la casa del filosofo è dipinta come un dettaglio."
+    }
+   ],
+   "closing": "A terra c'è la catena aperta: è già libero, dice il quadro. Ne fa un eroe di marmo. Il Socrate del processo era più scomodo e più buffo, uno che continuava a ripetere ciò che non sapeva."
+  },
+  "lesson_s_tariq": {
+   "title": "Tariq immaginato da Theodor Hosemann",
+   "intro": "Theodor Hosemann era un illustratore di Berlino, a metà dell'Ottocento. Non aveva mai visto un'immagine di Tariq, perché non ne esistono: li separano più di undici secoli. Diede ai lettori ciò che si aspettavano da un conquistatore orientale, brillante e nobile.",
+   "details": [
+    {
+     "title": "Un elmo da teatro",
+     "text": "Due ali d'oro escono da un elmo avvolto in un turbante. Nulla di simile è noto dell'esercito del 711. Hosemann mescola l'eroe antico, il cavaliere e l'Oriente del palcoscenico. Il costume ci parla della Berlino dell'Ottocento, non del Nord Africa."
+    },
+    {
+     "title": "La spada curva",
+     "text": "La lama alzata è la linea più lunga dell'immagine e ci porta fuori. La sciabola curva è il segno abituale dell'Oriente nelle figure europee. Nel 711 le spade di arabi e berberi erano dritte; quelle curve si diffusero secoli dopo."
+    },
+    {
+     "title": "Lo scudo come un sole",
+     "text": "Lo scudo rotondo è il punto più luminoso, quasi al centro. L'artista conosce la tecnica: matita nera granulosa per le ombre, poi colori piatti stampati sopra, giallo, rosso e verde. Il metallo sembra brillare, eppure la carta è opaca."
+    },
+    {
+     "title": "Un cavallo che si inchina",
+     "text": "Il cavallo inarca il collo e tiene la testa bassa sotto nappe d'oro e rosse. Va al passo mentre il cavaliere fa il suo grande gesto. È il passo di parata dei ritratti di re a cavallo, che ogni artista europeo sapeva a memoria."
+    },
+    {
+     "title": "L'esercito in grigio",
+     "text": "Dietro il cavallo i soldati si sciolgono in una polvere blu e grigia: lance, elmi, groppe. Hosemann li disegna in fretta, quasi senza colore. Così innalza l'eroe, ma mostra anche come funziona la leggenda: resta un nome, gli altri diventano nebbia."
+    },
+    {
+     "title": "Colline, e niente mare",
+     "text": "Guardate l'orizzonte: colline pallide da un lato all'altro. La frase celebre dice «il mare è alle vostre spalle», e qui non ci sono né mare, né navi, né stretto. L'artista illustra un conquistatore. Forse il discorso non l'ha mai letto."
+    }
+   ],
+   "closing": "L'immagine e il discorso hanno qualcosa in comune: entrambi furono composti molto dopo Tariq, da gente che aveva bisogno di un eroe. Sotto, una sola parola stampata, «Tarik», lega la figura all'uomo."
+  },
+  "lesson_s_vieira2": {
+   "title": "Sant'Antonio e i pesci di Veronese",
+   "intro": "Veronese dipinse questa leggenda a Venezia verso il 1580. Vieira predicò sulla stessa storia in Brasile nel 1654, e nulla dice che conoscesse il quadro. Hanno in comune il santo, il mare e il trucco: parlare ai pesci perché sentano gli uomini.",
+   "details": [
+    {
+     "title": "Il santo contro il cielo",
+     "text": "Antonio sta solo sulla roccia, ritagliato contro le nuvole. Il corpo si piega come un arco: i piedi vanno da una parte, il braccio dall'altra. Il grigio del saio è il colore più povero del dipinto, e sta nel punto più alto."
+    },
+    {
+     "title": "Il dito che indica",
+     "text": "La mano si stacca dal corpo e si ferma sopra l'acqua vuota. Tutto nel quadro le obbedisce, visi e braccia. È il gesto di un oratore che cambia pubblico: voi non ascoltate, dunque parlerò a loro."
+    },
+    {
+     "title": "I gigli bianchi",
+     "text": "Un ramo di gigli bianchi sale davanti alla spalla del frate. Il giglio, segno di purezza, è uno degli attributi abituali di sant'Antonio da Padova. Per chi guardava nel 1580, il fiore valeva quanto un nome scritto."
+    },
+    {
+     "title": "La folla a colori",
+     "text": "Mantello rosso, giallo, seta rosa, una schiena nuda, turbanti bianchi: qui il pittore veneziano è a casa sua. Gli abiti orientali indicano, agli occhi del suo tempo, gente lontana dalla vera fede. Erano quelli che non volevano ascoltare, e ora guardano a bocca aperta."
+    },
+    {
+     "title": "La metà scura",
+     "text": "Quasi metà della tela è mare, quasi nero, con macchie chiare sparse in superficie. I pesci si trovano a fatica; i colori si sono probabilmente scuriti col tempo. La composizione è audace: il vero pubblico della predica è un grande spazio vuoto."
+    },
+    {
+     "title": "L'altro frate",
+     "text": "Dietro la folla un secondo frate, con lo stesso saio, guarda la scena; sfugge facilmente contro il pendio scuro. È probabilmente il compagno del santo. Sta dove un predicatore guarda di rado, alle spalle del pubblico. In lontananza, in controluce, le torri di una città."
+    }
+   ],
+   "closing": "Nella leggenda i pesci sono buoni e gli uomini si vergognano. Vieira va oltre: i suoi pesci si divorano, i grandi mangiano i piccoli, e i coloni seduti in chiesa dovevano riconoscersi."
+  },
+  "lesson_s_zola": {
+   "title": "Il processo Zola su Le Monde illustré",
+   "intro": "La pagina è un'immagine d'attualità: il processo si aprì il 7 febbraio 1898 e questo numero porta la data del 12. La didascalia dice «disegnato dal vero». Siamo in aula prima della dichiarazione di Zola ai giurati, letta il 21 febbraio.",
+   "details": [
+    {
+     "title": "L'avvocato in piedi",
+     "text": "Fernand Labori, difensore di Zola, si sporge e lancia il braccio verso i giudici. La toga nera è la massa più scura della parte alta. L'artista dà a lui l'azione: in questo momento parla la difesa, e lo scrittore deve aspettare."
+    },
+    {
+     "title": "Zola, in ascolto",
+     "text": "Il primo dei tre seduti è Zola, nominato nella didascalia: profilo forte, barba corta e scura, mani vicino alla sbarra. Il quadrato nero sopra i capelli non è il suo cappello, è il tocco che Labori tiene in mano. L'autore di «J'accuse» ascolta, proteso in avanti."
+    },
+    {
+     "title": "Gli altri due",
+     "text": "Accanto a lui la didascalia indica Perrenx, gerente del giornale L'Aurore, ed Ernest Vaughan, il direttore, con la barba grigia. Sotto processo c'era un giornale quanto uno scrittore. Aveva stampato la lettera aperta in circa trecentomila copie."
+    },
+    {
+     "title": "Una testa sulla mano",
+     "text": "Al banco rialzato un uomo in toga appoggia la guancia alla mano. Noia, stanchezza, diffidenza? Il braccio dell'avvocato si tende verso questo viso chiuso. La corte aveva deciso che dell'affare Dreyfus non si doveva parlare: ecco il muro."
+    },
+    {
+     "title": "Visto da sopra le spalle",
+     "text": "Il fondo della pagina è pieno di schiene, toghe e berretti da avvocato, grandi e scuri. Malteste ci mette tra la folla, su un banco troppo basso, a cercare di vedere. Il lettore del 1898 non guardava il processo da fuori: ci stava stretto dentro."
+    },
+    {
+     "title": "La gente in fondo",
+     "text": "File e file di visi contro il muro, con guardie in uniforme fra loro. Il processo attirava folle, e fuori si gridava contro Zola e contro gli ebrei. Il disegno lascia fuori il rumore: qui tutti guardano soltanto."
+    }
+   ],
+   "closing": "L'immagine non mostra chi conta di più. Alfred Dreyfus, innocente, era prigioniero sull'isola del Diavolo e del processo non sapeva nulla. Zola fu condannato; Dreyfus fu riabilitato nel 1906."
+  },
+  "lesson_truth": {
+   "title": "Sojourner Truth in studio",
+   "intro": "Il ritratto fu fatto nello studio fotografico Randall verso il 1870, quasi vent'anni dopo il discorso di Akron. Truth aveva più di settant'anni. Qui nulla è casuale: sceglieva come mostrarsi, e vendeva queste immagini per pagare le sue campagne.",
+   "details": [
+    {
+     "title": "Uno sguardo che non cede",
+     "text": "Guarda dritto nell'obiettivo, la testa appena inclinata, le labbra chiuse. Nessun sorriso per piacere, nessuna tristezza per commuovere. La luce viene da un lato e modella gli zigomi e le linee della fronte: è il viso di una persona, non di una causa."
+    },
+    {
+     "title": "Lo scialle bianco",
+     "text": "È la cosa più luminosa dell'immagine, così bianca che la trama quasi scompare. Con la cuffia semplice ricorda l'abito delle quacchere. Truth rifiutava sia i vestiti ricchi sia gli stracci: si mostra come una rispettabile donna libera."
+    },
+    {
+     "title": "La mano che ha lavorato",
+     "text": "La mano riposa sul vestito, larga, con le vene e nocche robuste. Truth aveva lavorato nei campi fin da bambina, prima da schiava nello Stato di New York. Nei resoconti del discorso l'argomento è questa mano: ho arato e mietuto, chi mi dirà debole?"
+    },
+    {
+     "title": "Un camino probabilmente dipinto",
+     "text": "Guardate le mensole, i vasi e la frangia del camino: sono piatti e un po' sfocati. È quasi certamente un fondale dipinto, comune negli studi. Dava a chi si sedeva lì un salotto comodo, per il tempo di una posa."
+    },
+    {
+     "title": "La testa scolpita sulla poltrona",
+     "text": "In cima alla poltrona un piccolo viso intagliato si affaccia sopra la sua spalla. Questa sedia da trono è un arredo dello studio, usato da ogni cliente. Dà peso a chi si siede, e mette lei nella posizione di chi riceve, non di chi serve."
+    }
+   ],
+   "closing": "Sotto ritratti precedenti aveva fatto stampare: «Vendo l'ombra per sostenere la sostanza». Non sapeva scrivere, e altri riscrissero le sue parole; della propria immagine, invece, tenne il controllo."
+  },
+  "lesson_s_roosevelt": {
+   "title": "Roosevelt a Parigi, 1910",
+   "intro": "Parigi, 21 aprile 1910. Theodore Roosevelt, da un anno non più presidente, è in viaggio per l'Europa. Un fotografo dell'agenzia Rol coglie questa partenza in auto due giorni prima della conferenza alla Sorbona in cui lodò l'uomo nell'arena.",
+   "details": [
+    {
+     "title": "Gli uomini sui gradini",
+     "text": "Tre uomini in cilindro e cappotto scuro escono dalla casa. La didascalia nomina Roosevelt ma non dice quale sia. Nessuno posa né ci guarda: è una foto di cronaca, presa nei pochi secondi fra la porta e l'auto."
+    },
+    {
+     "title": "Un cappotto con due file di bottoni",
+     "text": "Anche quest'uomo porta il cilindro, ma le due file di bottoni lucidi lo tradiscono: è la livrea di un domestico. Sta accanto alla portiera aperta, pronto a chiuderla. A colpo d'occhio, servitore e ospite si somigliano."
+    },
+    {
+     "title": "L'autista chino sul volante",
+     "text": "L'autista si piega sul volante, occupato con i comandi. I passeggeri hanno una cabina chiusa e cuoio imbottito; il suo posto è all'aria aperta. La carrozzeria imita ancora la carrozza a cavalli, fino ai grandi fanali laterali."
+    },
+    {
+     "title": "Visi dietro il vetro",
+     "text": "Tre uomini con lo sparato bianco e la giacca scura guardano dal pianerottolo, dietro una vetrata. Sono probabilmente il personale di casa. Un ex presidente è ricevuto qui come un capo di Stato, e la servitù è uscita a vederlo partire."
+    },
+    {
+     "title": "Una guardia e una macchia",
+     "text": "Un uomo in uniforme, berretto a visiera e guanto bianco, sta nell'angolo sinistro. La sfocatura scura che lo attraversa è qualcosa di vicinissimo all'obiettivo. Fa pensare che il fotografo lavorasse da dietro un ostacolo, forse un cancello."
+    },
+    {
+     "title": "Una crepa nel vetro",
+     "text": "La linea nera che attraversa tutta l'immagine in strada non c'è mai stata. La foto fu fatta su una lastra di vetro, e il vetro si è incrinato. Sul margine scuro in basso ci sono i numeri e la scrittura con cui l'agenzia archiviò la lastra."
+    }
+   ],
+   "closing": "L'immagine mostra la cerimonia: gradini lucidi, zerbini, domestici. La conferenza lodava il contrario, un volto segnato da polvere, sudore e sangue. Chi pronunciò quella frase viaggiava molto comodo."
+  },
+  "lesson_s_pankhurst": {
+   "title": "Emmeline Pankhurst, 1913",
+   "intro": "Un ritratto dello studio Matzene di Chicago, datato novembre 1913: il mese stesso in cui Emmeline Pankhurst parlò a Hartford, nel Connecticut. Aveva cinquantacinque anni, era condannata in patria a tre anni di lavori forzati ed era libera solo con un permesso provvisorio.",
+   "details": [
+    {
+     "title": "Uno sguardo diritto",
+     "text": "Il corpo è girato di lato, ma la testa torna verso di noi. Le labbra sono chiuse, non c'è sorriso. Una luce dolce da sinistra mostra le rughe sottili intorno agli occhi. Non supplica e non minaccia, e il discorso ha la stessa calma."
+    },
+    {
+     "title": "Pizzo, non armatura",
+     "text": "I giornali dell'epoca disegnavano volentieri le suffragette stridule e poco femminili. Lei presenta il contrario: pizzo lavorato, maniche trasparenti, file ordinate di piccoli bottoni scuri. Vestirsi con cura era anche un modo di rispondere alla caricatura."
+    },
+    {
+     "title": "Mani a riposo",
+     "text": "Le mani sono abbandonate in grembo e tengono qualcosa di piccolo e scuro, difficile da riconoscere. Un lungo cordone con perle chiare porta l'occhio fin lì. Niente dice che sono le mani di una donna che in carcere aveva fatto lo sciopero della fame."
+    },
+    {
+     "title": "Una sedia come un trono",
+     "text": "Lo schienale alto, i montanti ritorti e le foglie intagliate sono di una sedia in stile antico, comune arredo da studio. La massa scura la incornicia da un lato e le dà il portamento di un giudice, più che di una condannata."
+    },
+    {
+     "title": "Una stanza vuota",
+     "text": "A destra ci sono solo un fondale nuvoloso e un muro chiaro a pannelli, sfocati. Nessuno striscione, nessuna fascia, nessuno slogan. Senza didascalia non indovinereste la sua causa: tutto è affidato al viso."
+    }
+   ],
+   "closing": "A Hartford disse di essere lì come un soldato che ha lasciato il campo di battaglia. Il ritratto mostra l'altra metà della sua strategia: una signora rispettabile, difficile da immaginare in una cella."
+  },
+  "lesson_s_unamuno": {
+   "title": "Unamuno nel 1925",
+   "intro": "L'agenzia di stampa parigina Meurisse fotografò Miguel de Unamuno nel 1925. Aveva circa sessant'anni ed era in esilio, dopo aver attaccato la dittatura di Primo de Rivera. Undici anni separano questa immagine dalla cerimonia di Salamanca.",
+   "details": [
+    {
+     "title": "Due piccoli cerchi",
+     "text": "Sottili lenti tonde stanno davanti a occhi scurissimi. La tesa tiene la fronte in ombra: la luce cade sul naso e sulla barba, e gli occhi guardano dalla penombra. Fissa l'obiettivo senza nessun segno di benvenuto."
+    },
+    {
+     "title": "Il cappello ammaccato",
+     "text": "Il feltro morbido è stato pizzicato a mano, e la piega non è nemmeno al centro. La sua larga forma nera è la più forte dell'immagine. È il cappello di uno che cammina molto, non di un funzionario che aspetta il saluto."
+    },
+    {
+     "title": "Un colletto senza cravatta",
+     "text": "Due punte bianche si aprono su un indumento scuro chiuso fino al collo, e la cravatta non c'è. Unamuno si vestì così per anni, e spesso lo paragonavano a un pastore protestante. Era un'uniforme tutta sua, e le restò fedele."
+    },
+    {
+     "title": "Un bottone dopo l'altro",
+     "text": "Seguite i piccoli bottoni lucidi sul davanti: una linea dritta e severa fra i larghi risvolti del cappotto. Nessuna decorazione, nessuna catena d'orologio, nessun nastro. La massa nera fa risaltare ancora di più barba e colletto."
+    },
+    {
+     "title": "La pietra alle spalle",
+     "text": "Lo sfondo è un muro di grandi blocchi con giunti profondi. Le linee orizzontali corrono verso di lui e si fermano alle spalle. Era probabilmente solo il muro più vicino, ma dà alla figura qualcosa del monumento, quadrato e difficile da spostare."
+    }
+   ],
+   "closing": "L'immagine mostra un uomo già abituato a pagare per ciò che dice. Nel 1936 prima appoggiò la rivolta dei militari, poi le parlò contro in pubblico. Nessuna fotografia può mostrare quel ripensamento."
+  },
+  "lesson_s_gandhi": {
+   "title": "Gandhi scrive, Nehru si avvicina",
+   "intro": "Bombay, agosto 1942. Jawaharlal Nehru, col berretto bianco, e Mohandas Gandhi sono seduti a terra durante la sessione che votò la risoluzione «Quit India», lasciate l'India. Il discorso di Gandhi è di quella stessa sessione, e poche ore dopo tutti e due furono arrestati.",
+   "details": [
+    {
+     "title": "Gli occhi sulla pagina",
+     "text": "Gandhi, settantadue anni, non alza lo sguardo. La stanghetta sottile gli attraversa la tempia e una luce forte cade sulla testa rasata e sulla spalla nuda. In mezzo a una riunione affollata sembra solo con il suo foglio."
+    },
+    {
+     "title": "La matita e il blocco",
+     "text": "Tutto porta qui: i due visi puntano verso questo blocco. Tiene la matita dritta e con l'altra mano ferma le pagine sul ginocchio. Non si legge una parola. La fotografia mostra il lavoro dello scrivere, non il messaggio."
+    },
+    {
+     "title": "Il berretto bianco",
+     "text": "Nehru porta il semplice berretto piegato che i sostenitori del movimento nazionale avevano scelto come segno. Era di stoffa tessuta in casa, e indossarlo voleva dire rifiutare i tessuti britannici. La luce lo ha quasi bruciato fino al bianco puro."
+    },
+    {
+     "title": "Una mano sulla stuoia",
+     "text": "Per avvicinarsi Nehru carica il peso su una mano aperta. Nessuno sceglierebbe questa posa per un ritratto ufficiale. Fra le dita si vede l'intreccio del tappeto: i capi siedono per terra come tutti gli altri."
+    },
+    {
+     "title": "Le persone tagliate",
+     "text": "Ai bordi ci sono maniche, ginocchia e stoffa bianca, ma nessun altro viso intero. Il fotografo si è stretto su due uomini in mezzo alla folla. La riunione, con le sue migliaia di ascoltatori, resta fuori."
+    },
+    {
+     "title": "Un buco nella stampa",
+     "text": "Il disco bianco nell'angolo non fa parte della scena. Sembra un foro fatto nella carta per archiviare la foto, e intorno all'immagine c'è un bordo chiaro. Stiamo guardando una copia d'ufficio, maneggiata e conservata per anni."
+    }
+   ],
+   "closing": "Le parole più celebri di quella notte furono brevi: fare o morire. L'immagine mostra quanto silenziosa poteva essere la preparazione: due uomini e una matita. Nasconde il seguito, l'arresto di entrambi prima del sorgere del sole."
+  }
+ }
+}

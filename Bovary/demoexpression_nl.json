@@ -1,8 +1,19 @@
 {
  "expression": "Boter op je hoofd hebben",
- "meaning": "Anderen iets verwijten wat je zelf ook doet.",
- "origin": "Het komt van het oude spreekwoord « Wie boter op zijn hoofd heeft, moet niet in de zon lopen »: de boter smelt en verraadt je.",
- "story": "Stel je iemand voor die boter onder zijn hoed verstopt. Zolang hij in de schaduw blijft, merkt niemand iets. Maar in de zon druipt de boter langs zijn gezicht en ziet iedereen wat hij verborg.",
+ "meaning": "Een ander iets verwijten terwijl je er zelf ook schuldig aan bent.",
+ "parts": [
+  {
+   "word": "Boter op het hoofd",
+   "note": "Letterlijk: een kluit boter onder je hoed. Vroeger was boter duur. Wie hem daar verstopte, had iets te verbergen."
+  },
+  {
+   "word": "In de zon",
+   "note": "In de warmte smelt de boter en druipt hij langs je gezicht. Dan ziet iedereen wat jij liever geheimhield: dat je zelf ook fout zat."
+  }
+ ],
+ "join": "→",
+ "origin": "Het is de helft van een spreekwoord: ‘Wie boter op zijn hoofd heeft, moet uit de zon blijven.’ Dat staat al in oude spreekwoordenboeken, en ook in Zuid-Duitsland kent men het beeld. Wie het heeft bedacht, weet niemand.",
+ "story": "Een marktplein in de zomer. Een man heeft bij een kraam een kluit boter gestolen en onder zijn hoed gestopt. Zolang hij in de schaduw blijft, merkt niemand iets.\n\nMaar dan stapt hij het volle licht in om luid op een andere dief te schelden. Langs zijn slapen loopt een gele straal. Iedereen lacht. Of dit ooit echt gebeurd is, doet er niet toe: het beeld zegt genoeg. Wie zelf iets te verbergen heeft, kan beter zwijgen.",
  "example": "Zij klaagt dat ik altijd te laat ben, maar ze heeft zelf boter op haar hoofd.",
- "tip": "Wordt vaak gebruikt als « hij heeft boter op zijn hoofd », zonder de rest van het spreekwoord."
+ "tip": "Pas het bezit aan: hij heeft boter op zijn hoofd, jullie hebben boter op je hoofd. Het gaat om schijnheiligheid, niet zomaar om een fout. Informeel, maar ook gewoon in de krant."
 }

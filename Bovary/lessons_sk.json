@@ -210,7 +210,14 @@
     "type": "text",
     "text": "Lincoln nepotreboval viac času, len pozorne zvolené slová."
    }
-  ]
+  ],
+  "context": {
+   "date": "19. novembra 1863",
+   "place": "Národný vojenský cintorín, Gettysburg, Pensylvánia",
+   "work": "Slávnostné otvorenie cintorína (Gettysburg Address)",
+   "audience": "Účastníci slávnosti",
+   "scene": "Lincoln je prezidentom krajiny rozdelenej občianskou vojnou a stojí pri hroboch vojakov, ktorí tu padli pred štyrmi mesiacmi. Hlavným rečníkom dňa je niekto iný, on má len krátko povedať, aký to všetko malo zmysel."
+  }
  },
  {
   "id": "malebný",
@@ -461,7 +468,14 @@
     "type": "text",
     "text": "Skutočná reč zostala v Robinsonovom zázname a v hlase ženy, ktorá nevedela čítať."
    }
-  ]
+  ],
+  "context": {
+   "date": "29. mája 1851",
+   "place": "Akron, Ohio",
+   "work": "Kongres za práva žien v Ohiu",
+   "audience": "Účastníci kongresu, medzi nimi kňazi",
+   "scene": "Sojourner Truth, bývalá otrokyňa, chodí po krajine a hovorí proti otroctvu. Vstupuje do sporu o to, či ženám patria rovnaké práva ako mužom, a jej slová poznáme len z dvoch správ, ktoré sa výrazne líšia."
+  }
  },
  {
   "id": "márnivý",
@@ -715,7 +729,14 @@
     "type": "text",
     "text": "Jedna veta, jedno meno a celá sála sa otočila na jedného muža."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. novembra 63 pred Kr.",
+   "place": "Chrám Jupitera Statora, Rím",
+   "work": "Prvá reč proti Catilinovi",
+   "audience": "Rímsky senát za prítomnosti Catilinu",
+   "scene": "Cicero je konzulom a vie o sprisahaní, ktoré má v Ríme zvrhnúť vládu. Na okamžitý zásah mu chýbajú dôkazy, a tak chce súpera odhaliť pred všetkými a prinútiť ho, aby mesto opustil sám."
+  }
  },
  {
   "id": "ostýchavý",
@@ -970,7 +991,14 @@
     "type": "text",
     "text": "Jedno ale, jeden dobre zvolený výraz, a z poslanca sa stal hlas núdznych."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. júla 1849",
+   "place": "Zákonodarné zhromaždenie, Bourbonský palác, Paríž",
+   "work": "Rozprava o verejnej pomoci chudobným",
+   "audience": "Poslanci Zákonodarného zhromaždenia",
+   "scene": "Hugo je slávny spisovateľ a poslanec zvolený za konzervatívcov. V Paríži, kde na jar vyčíňala cholera, žiada od vlastného tábora zákony proti chudobe, nielen súcitné slová."
+  }
  },
  {
   "id": "úlisný",
@@ -1226,7 +1254,14 @@
     "type": "text",
     "text": "Jeho socha na križovatke Odéon z roku 1891 nesie na podstavci túto vetu. Zostala po ňom jedna veta a jej tri úderné slová."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. septembra 1792",
+   "place": "Zákonodarné zhromaždenie, sála Manège, Paríž",
+   "work": "Výzva na mobilizáciu Paríža",
+   "audience": "Poslanci Zákonodarného zhromaždenia",
+   "scene": "Danton je tri týždne ministrom spravodlivosti, monarchia práve padla a pruské vojská smerujú na hlavné mesto. Musí zastaviť paniku a presvedčiť poslancov, aby na obranu nasadili všetky sily."
+  }
  },
  {
   "id": "tklivý",
@@ -1490,7 +1525,14 @@
     "type": "text",
     "text": "Tridsaťpäť rokov po udalosti zostala z reči jedna veta a v nej všetko."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. augusta 1588 (juliánsky kalendár)",
+   "place": "Vojenský tábor v Tilbury na Temži",
+   "work": "Reč k vojskám v Tilbury",
+   "audience": "Vojaci pod velením grófa z Leicestru",
+   "scene": "Alžbeta prichádza k armáde, ktorá čaká na španielske vylodenie z Flámska. Musí ukázať, že dokáže viesť krajinu vo vojne, hoci o tom mnohí pochybujú; jej slová zapísal až po rokoch kaplán Leonel Sharp."
+  }
  },
  {
   "id": "prchký",
@@ -1756,7 +1798,14 @@
     "type": "text",
     "text": "Otroctvo v Spojených štátoch zrušili až v roku 1865, trinásť rokov po tomto večeri. Zámená z Rochestra potom zostali ako dôkaz, že rozdelenie sa dalo pomenovať už vtedy."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. júla 1852",
+   "place": "Corinthian Hall, Rochester, štát New York",
+   "work": "„Čím je pre otroka štvrtý júl?“",
+   "audience": "Prevažne odporcovia otroctva",
+   "scene": "Douglass, otrok na úteku a dnes slávny rečník a vydavateľ novín, dostal pozvanie prehovoriť k výročiu nezávislosti. Milióny ľudí v krajine sú stále niečím majetkom a on o tom nemieni zdvorilo mlčať."
+  }
  },
  {
   "id": "strohý",
@@ -2022,7 +2071,14 @@
     "type": "text",
     "text": "Z rozdávania cien v jednej provinčnej sále zostala definícia, ktorú si ľudia opakujú dodnes."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. júla 1903",
+   "place": "Lýceum v Albi, Francúzsko",
+   "work": "Reč k mládeži (odovzdávanie cien)",
+   "audience": "Žiaci, rodičia a učitelia",
+   "scene": "Jaurès, socialistický poslanec z tohto kraja, sa vracia do školy, kde kedysi učil. Namiesto zvyčajných blahoželaní sa usiluje mladým povedať, ako žiť čestne a pracovať pre mier."
+  }
  },
  {
   "id": "márnotratný",
@@ -2288,7 +2344,14 @@
     "type": "text",
     "text": "Slová zostali, hoci v inej reči než v tej, v ktorej boli vyslovené."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. októbra 1877",
+   "place": "Pohorie Bear Paw, Montana",
+   "work": "Kapitulácia Nez Percé",
+   "audience": "Plukovník Miles a generál Howard",
+   "scene": "Náčelník Joseph viedol svojich ľudí cez hory smerom ku Kanade, aby nemuseli do rezervácie. Obkľúčený kúsok od hranice skladá zbrane a jeho slová sa k nám dostali cez tlmočníka a zápis amerického dôstojníka."
+  }
  },
  {
   "id": "luzný",
@@ -2538,7 +2601,14 @@
     "type": "text",
     "text": "Hra je teda vymyslená reč o skutočnej udalosti. A dodnes ju vieme naspamäť lepšie než čokoľvek, čo odznelo naozaj."
    }
-  ]
+  ],
+  "context": {
+   "date": "okolo 1599",
+   "place": "Londýn",
+   "work": "„Július Caesar“, 3. dejstvo, 2. výjav",
+   "audience": "Na javisku: rímsky ľud na Fóre",
+   "scene": "V Shakespearovej tragédii stojí Marcus Antonius nad telom zavraždeného priateľa a hovorí s dovolením jeho vrahov. Dav je na ich strane a on ich nesmie otvorene obviniť, takže všetko podstatné hovorí medzi riadkami."
+  }
  },
  {
   "id": "bohorovný",
@@ -2808,7 +2878,14 @@
     "type": "text",
     "text": "O rok na to prepukol v Aténach mor a roku 429 pr. Kr. Perikles zomrel. Vojnu mesto prehralo, no veta prežila mesto, ktoré chválila."
    }
-  ]
+  ],
+  "context": {
+   "date": "zima 431/430 pred Kr.",
+   "place": "Verejný cintorín za hradbami, Atény",
+   "work": "Thukydides, „Dejiny peloponézskej vojny“, 2. kniha",
+   "audience": "Aténčania a rodiny padlých",
+   "scene": "Perikles, najvplyvnejší politik Atén, sa lúči s padlými z prvého roka vojny so Spartou. Má utešiť pozostalých a presvedčiť mesto, že sa oplatí bojovať ďalej; reč poznáme v podobe, akú jej dal Thukydides."
+  }
  },
  {
   "id": "blahosklonný",
@@ -3083,7 +3160,14 @@
     "type": "text",
     "text": "Poctivo na záver: Platón tam bol a písal neskôr, rovnako ako Xenofón, ktorého verzia je iná. Sokrates, ktorý tu hovorí, je Platónov Sokrates, nie zápisnica zo súdu."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 pred Kr.",
+   "place": "Ľudový súd, Atény",
+   "work": "Platón, „Obrana Sokrata“",
+   "audience": "Niekoľko sto vylosovaných sudcov",
+   "scene": "Sedemdesiatročný filozof sa sám háji proti obvineniu z bezbožnosti a kazenia mládeže a ide mu o život. Neprosí o milosť, ale vysvetľuje, prečo si narobil toľko nepriateľov; zapísal to jeho žiak Platón."
+  }
  },
  {
   "id": "mrzký",
@@ -3354,7 +3438,14 @@
     "type": "text",
     "text": "Podobný argument poznáme z dejín aj u nás: rovnaké povinnosti, rovnaké práva. Američania ho zhutnili do hesla o dani bez zastúpenia, Francúzka Olympe de Gouges ho v roku 1791 zaplatila popravou."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 pred Kr.",
+   "place": "Forum Romanum, Rím",
+   "work": "Appianos, „Občianske vojny“, 4. kniha",
+   "audience": "Triumviri a dav na Fóre",
+   "scene": "Hortensia, dcéra slávneho rečníka, hovorí za bohaté Rimanky, ktoré majú zaplatiť občiansku vojnu. Žena, ktorá verejne oslovuje vládcov, je niečo nevídané; jej slová podal až o dve storočia neskôr Appianos."
+  }
  },
  {
   "id": "zunivý",
@@ -3628,7 +3719,14 @@
     "type": "text",
     "text": "Na tomto pobreží to azda nikdy nezaznelo. Veta však zhŕňa situáciu tak dobre, že sa dnes prechod nerozpráva bez nej."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Juh Pyrenejského polostrova",
+   "work": "al-Maqqarí, „Nafh at-tíb“, 17. storočie",
+   "audience": "Podľa tradície vojaci pred bitkou",
+   "scene": "Táriq sa s niekoľkými tisíckami mužov preplavil z Afriky a má sa stretnúť s vizigótskym kráľom. Reč mu pripísala až neskoršia tradícia: najstaršie kroniky o nej mlčia a plné znenie zapísali o celé stáročia neskôr."
+  }
  },
  {
   "id": "driečny",
@@ -3904,7 +4002,14 @@
     "type": "text",
     "text": "Slávne nemecké Hier stehe ich, ich kann nicht anders chýba v záznamoch zo snemu a objavuje sa až v wittenberskej tlači. Legenda si nechala pózu a stratila metódu."
    }
-  ]
+  ],
+  "context": {
+   "date": "18. apríla 1521",
+   "place": "Ríšsky snem, Worms",
+   "work": "Lutherova odpoveď na sneme vo Wormse",
+   "audience": "Cisár Karol V., kniežatá a ríšski hodnostári",
+   "scene": "Luther, mních a profesor z Wittenbergu, je už pápežom vylúčený z cirkvi. Po dni na rozmyslenie má povedať, či sa zriekne svojich spisov, a odmietnutie ho môže stáť slobodu aj život."
+  }
  },
  {
   "id": "trúchliť",
@@ -4168,7 +4273,14 @@
     "type": "text",
     "text": "Osadníci pochopili celkom dobre. V roku 1661 vyhnali Vieiru aj jezuitov z Maranhãa."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. júna 1654",
+   "place": "São Luís do Maranhão, Brazília",
+   "work": "„Kázeň svätého Antona rybám“",
+   "audience": "Portugalskí osadníci",
+   "scene": "Jezuita António Vieira bráni domorodých obyvateľov pred zotročením a má proti sebe vlastných farníkov. Na sviatok svätého Antona volí okľuku, aby im povedal pravdu do očí, tesne pred tajným odchodom do Portugalska."
+  }
  },
  {
   "id": "hatiť",
@@ -4422,7 +4534,14 @@
     "type": "text",
     "text": "Henryho návrhy prešli len tesne a o necelé štyri týždne sa začali boje pri Lexingtone. Slová môžu byť Wirtove, dilema svoju prácu urobila."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. marca 1775",
+   "place": "Kostol svätého Jána, Richmond, Virgínia",
+   "work": "Druhý virgínsky konvent",
+   "audience": "Delegáti, medzi nimi Washington a Jefferson",
+   "scene": "Patrick Henry, právnik a politik, chce, aby sa kolónia začala ozbrojovať, kým mnohí ešte dúfajú v dohodu s kráľom. Text reči zostavil zo spomienok pamätníkov William Wirt a vydal ho až v roku 1817."
+  }
  },
  {
   "id": "striehnuť",
@@ -4684,7 +4803,14 @@
     "type": "text",
     "text": "Dňa 27. júna kráľ ustúpi. Tváre sú v bronze, presné slová nie sú nikde."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. júna 1789",
+   "place": "Sála Menus-Plaisirs, Versailles",
+   "work": "Odpoveď po kráľovskom zasadnutí",
+   "audience": "Markíz de Dreux-Brézé a poslanci tretieho stavu",
+   "scene": "Mirabeau, gróf zvolený za tretí stav, ostáva v sále napriek kráľovmu rozkazu. Ak teraz poslanci odídu, ich čerstvé Národné zhromaždenie zanikne; odpoveď sa zachovala v niekoľkých rôznych zneniach."
+  }
  },
  {
   "id": "luna",
@@ -4970,7 +5096,14 @@
     "type": "text",
     "text": "Zákon, ktorý trest smrti napokon zrušil vo Francúzsku, pochádza z 9. októbra 1981. Slovensko ho zrušilo v roku 1990, ešte v spoločnom štáte Čechov a Slovákov."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. mája 1791",
+   "place": "Ústavodarné zhromaždenie, sála Manège, Paríž",
+   "work": "Rozprava o trestnom zákonníku",
+   "audience": "Poslanci Ústavodarného zhromaždenia",
+   "scene": "Robespierre je zatiaľ mladý advokát z Artois, známy tým, že sa zastáva slabších. Zhromaždenie píše nové trestné právo a má rozhodnúť, či štát smie v mene spravodlivosti brať život."
+  }
  },
  {
   "id": "blaho",
@@ -5252,7 +5385,14 @@
     "type": "text",
     "text": "Bola to rozlúčka, ktorá celkom rozlúčkou nebola. Napoleon pristál v zálive Golfe-Juan 1. marca 1815, necelý rok po tom nádvorí."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. apríla 1814",
+   "place": "Nádvorie Bieleho koňa, zámok Fontainebleau",
+   "work": "Rozlúčka so starou gardou",
+   "audience": "Vojaci starej gardy a komisári spojencov",
+   "scene": "Napoleon prišiel o Paríž aj o trón a koč ho má odviezť do vyhnanstva. Naposledy predstupuje pred mužov, ktorí mu boli najvernejší; najznámejšie znenie jeho slov podal tajomník, barón Fain."
+  }
  },
  {
   "id": "jarmo",
@@ -5539,7 +5679,14 @@
     "type": "text",
     "text": "Taká je vlastnosť výroku: nemá na sebe meno, a preto súdi aj svojho autora."
    }
-  ]
+  ],
+  "context": {
+   "date": "15. februára 1819",
+   "place": "Angostura, dnes Ciudad Bolívar, Venezuela",
+   "work": "Otváracia reč kongresu v Angosture",
+   "audience": "Poslanci druhého venezuelského kongresu",
+   "scene": "Bolívar vedie vojnu so Španielskom a väčšina krajiny je stále mimo jeho dosahu. Napriek tomu predkladá návrh ústavy a pýta sa, čo zaručí, aby nová republika prežila svojich generálov."
+  }
  },
  {
   "id": "strasť",
@@ -5821,7 +5968,14 @@
     "type": "text",
     "text": "Ozvena prišla neskôr: Churchill v máji 1940 sľubuje „krv, driny, slzy a pot“, tiež ponuku a zoznam holých podstatných mien. Že sa Garibaldim inšpiroval, sa často tvrdí a je to možné, no nie je to dokázané."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. júla 1849",
+   "place": "Námestie svätého Petra, Rím",
+   "work": "Výzva dobrovoľníkom po páde obrany",
+   "audience": "Vojaci a obyvatelia Ríma",
+   "scene": "Rímska republika prehrala a Francúzi každú chvíľu vstúpia do mesta. Garibaldi sa nechce vzdať a hľadá ľudí, ktorí s ním odídu do hôr; hovoril spatra a svedkovia si zapamätali rôzne znenia."
+  }
  },
  {
   "id": "pahreba",
@@ -6104,7 +6258,14 @@
     "type": "text",
     "text": "Fotografia z roku 1864 je jediná, ktorú máme. Ten muž tam je, slová sú cudzie."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854",
+   "place": "Pugetov záliv, dnes štát Washington",
+   "work": "Text H. A. Smitha, „Seattle Sunday Star“, 1887",
+   "audience": "Guvernér Isaac Stevens",
+   "scene": "Náčelník Seattle naozaj prehovoril, keď prisťahovalci chceli pôdu jeho ľudu, no nikto to na mieste nezapísal. Smith uverejnil svoju verziu po 33 rokoch a najslávnejšiu vetu pridal až scenárista Ted Perry pre film z roku 1972."
+  }
  },
  {
   "id": "sudba",
@@ -6374,7 +6535,14 @@
     "type": "text",
     "text": "Chýbajúci riadok sa do ústavy dostal v roku 1920 ako devätnásty dodatok, štrnásť rokov po jej smrti. V Československu volili ženy prvýkrát v parlamentných voľbách v apríli 1920."
    }
-  ]
+  ],
+  "context": {
+   "date": "začiatok roka 1873",
+   "place": "Okres Monroe, štát New York",
+   "work": "Prednáška o volebnom práve žien",
+   "audience": "Obyvatelia okresu, z ktorých mala vzísť porota",
+   "scene": "Susan B. Anthony čaká na proces, lebo vhodila lístok do urny v prezidentských voľbách. Čas pred súdom využíva na cesty z obce do obce a usiluje sa ľudí presvedčiť, že zákon stojí na jej strane."
+  }
  },
  {
   "id": "úvrať",
@@ -6649,7 +6817,14 @@
     "type": "text",
     "text": "Victor Hugo jej v decembri 1871 venoval báseň *Viro Major*, „väčšia než muž“. Pre vojenských sudcov slová, ktoré ju mali ponížiť, skončili ako pomník."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. decembra 1871",
+   "place": "6. vojnová rada, Versailles",
+   "work": "Proces s Louise Michelovou po páde Komúny",
+   "audience": "Súd zložený z dôstojníkov",
+   "scene": "Učiteľka z Montmartru sa zodpovedá za účasť v Parížskej komúne, za ktorú už iných popravili. Nechce obhajcu ani milosť; jej slová zachytila správa v novinách „Gazette des tribunaux“."
+  }
  },
  {
   "id": "zavše",
@@ -6913,7 +7088,14 @@
     "type": "text",
     "text": "Zola zomrel 29. septembra 1902. Kasačný súd očistil Dreyfusa 12. júla 1906, štyri roky po jeho smrti, a jeho popol preniesli do Panteónu 4. júna 1908. Záloh nikdy nepripadol veriteľovi."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. februára 1898",
+   "place": "Porotný súd, Justičný palác, Paríž",
+   "work": "„Vyhlásenie porote“",
+   "audience": "Dvanásť porotcov",
+   "scene": "Zola, najslávnejší francúzsky spisovateľ svojej doby, je súdený za článok „J'accuse…!“, v ktorom obvinil velenie armády. O samotnom Dreyfusovom prípade súd hovoriť nedovolí, a tak spisovateľ ponúka ako záruku sám seba."
+  }
  },
  {
   "id": "zveľadiť",
@@ -7172,7 +7354,14 @@
     "type": "text",
     "text": "V slovenčine zostalo slovo aréna blízko latinčiny: označuje kruhové javisko cirkusu, ale dnes aj šport a politiku. Kto je „v aréne“, ten sa nenachádza v hľadisku."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. apríla 1910",
+   "place": "Sorbonna, Paríž",
+   "work": "„Citizenship in a Republic“ (Občianstvo v republike)",
+   "audience": "Profesori a študenti",
+   "scene": "Roosevelt už rok nie je prezidentom, vracia sa z africkej výpravy a Európa ho víta ako hlavu štátu. Učenému publiku vykladá, čo republika žiada od obyčajného občana."
+  }
  },
  {
   "id": "šantiť",
@@ -7431,7 +7620,14 @@
     "type": "text",
     "text": "Ženy na Slovensku získali volebné právo v Československu, ktoré vzniklo v roku 1918, a prvýkrát volili v parlamentných voľbách v roku 1920."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. novembra 1913",
+   "place": "Hartford, Connecticut",
+   "work": "„Freedom or Death“ (Sloboda alebo smrť)",
+   "audience": "Americké publikum",
+   "scene": "Emmeline Pankhurstová, vodkyňa britských sufražetiek, je na slobode len dočasne a doma ju čaká väzenie. Američanom vysvetľuje, prečo sa ženy uchýlili k boju, a hľadá pre ne podporu."
+  }
  },
  {
   "id": "úpieť",
@@ -7706,7 +7902,14 @@
     "quote": "« vencer no es convencer ni conquistar es convertir »",
     "text": "Z Unamunovho listu sochárovi Quintínovi de Torre z decembra 1936: „víťaziť nie je presvedčiť a ani dobyť, ale obrátiť“. Veta môže byť rekonštrukcia, tie dve slová sú jeho."
    }
-  ]
+  ],
+  "context": {
+   "date": "12. októbra 1936",
+   "place": "Aula (Paraninfo) univerzity, Salamanca",
+   "work": "Slávnosť Fiesta de la Raza",
+   "audience": "Gen. Millán-Astray, Carmen Polo, biskup Pla y Deniel",
+   "scene": "Občianska vojna trvá tretí mesiac a rektor Unamuno, ktorý vzburu spočiatku podporil, vidí, ako miznú jeho priatelia. Berie si slovo medzi Francovými stúpencami; záznam neexistuje a slávne znenie je neskoršia rekonštrukcia."
+  }
  },
  {
   "id": "brojiť",
@@ -7980,7 +8183,14 @@
     "type": "text",
     "text": "Miesto, kde to odznelo, sa dnes volá August Kranti Maidan, Námestie augustovej revolúcie."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. augusta 1942",
+   "place": "Gowalia Tank Maidan, Bombaj",
+   "work": "Reč po prijatí rezolúcie „Quit India“",
+   "audience": "Výbor Indického národného kongresu",
+   "scene": "Zúri vojna, Japonci stoja pri hraniciach Indie a rokovania s Londýnom zlyhali. Sedemdesiatdvaročný Gándhí vyzýva na masový odpor bez násilia a vie, že zatýkanie môže prísť každú chvíľu."
+  }
  },
  {
   "id": "sk-konstantin-benatky-867",
@@ -8024,7 +8234,14 @@
     "type": "text",
     "text": "Slovensko si dodnes 5. júla pripomína sviatok svätého Cyrila a Metoda."
    }
-  ]
+  ],
+  "context": {
+   "date": "867",
+   "place": "Benátky",
+   "work": "„Život Konštantína“, 16. kapitola",
+   "audience": "Latinskí biskupi, kňazi a mnísi",
+   "scene": "Konštantín cestuje z Veľkej Moravy do Ríma so žiakmi, ktorých chce dať vysvätiť. V Benátkach ho napadnú pre to, že Slovanom dal písmo a bohoslužbu v ich reči; dišputu zachytil jeho staroslovienský životopis."
+  }
  },
  {
   "id": "sk-martinska-deklaracia-1918",
@@ -8067,7 +8284,14 @@
     "type": "text",
     "text": "Budova, kde sa deklarácia podpísala, stojí v Martine dodnes."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. októbra 1918",
+   "place": "Budova Tatra banky, Martin",
+   "work": "Deklarácia slovenského národa",
+   "audience": "Zástupcovia slovenských politických prúdov",
+   "scene": "Monarchia sa rozpadá a Slováci v Uhorsku nemajú vlastný snem ani vládu. Na zhromaždenie zvolané Slovenskou národnou stranou prichádzajú politici, kňazi aj podnikatelia a musia povedať, kam chcú patriť."
+  }
  },
  {
   "id": "sk-hlinka-1918",
@@ -8106,7 +8330,14 @@
     "type": "text",
     "text": "Hlinkovo dedičstvo je sporné: jeho strana po jeho smrti v roku 1938 viedla vojnový slovenský štát spojený s nacistickým Nemeckom."
    }
-  ]
+  ],
+  "context": {
+   "date": "24. mája 1918",
+   "place": "Martin",
+   "work": "Dôverná porada Slovenskej národnej strany",
+   "audience": "Vedúci slovenskí politici",
+   "scene": "Vojna ešte trvá a za podobné reči hrozí v Uhorsku väzenie, ktoré Hlinka dobre pozná. Slovenskí predáci váhajú, či sa otvorene prihlásiť k spoločnému štátu s Čechmi, a farár z Ružomberka žiada koniec otáľania."
+  }
  },
  {
   "id": "sk-ustava-1992",
@@ -8145,7 +8376,14 @@
     "type": "text",
     "text": "1. januára 1993 sa Slovensko stáva samostatným štátom. Rozdelenie prebehlo bez jediného výstrelu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1. septembra 1992",
+   "place": "Bratislava",
+   "work": "Preambula Ústavy Slovenskej republiky",
+   "audience": "Slovenská národná rada",
+   "scene": "Slovensko je ešte súčasťou federácie, no jej koniec je už dohodnutý. Poslanci schvaľujú základný zákon budúceho štátu a prvými slovami musia vysvetliť, kto ho zakladá a z akých dejín vyrastá."
+  }
  },
  {
   "id": "bázeň",
@@ -12334,7 +12572,14 @@
     "type": "text",
     "text": "Nabudúce, keď zaznie hymna, vieš, že ju zložil študent na protest."
    }
-  ]
+  ],
+  "context": {
+   "date": "1844",
+   "place": "Bratislava",
+   "work": "„Nad Tatrou sa blýska“",
+   "audience": "Spolužiaci z lýcea",
+   "scene": "Matúška má dvadsaťtri rokov a študuje na evanjelickom lýceu, kde úrady odstavili obľúbeného učiteľa Ľudovíta Štúra. Študenti sa rozhodnú školu opustiť a potrebujú pieseň, ktorá im pred cestou dodá odvahu."
+  }
  },
  {
   "id": "quote-sk-stefanik-verit",
@@ -12384,7 +12629,10 @@
     "type": "text",
     "text": "Napíš si tie tri slová na začiatok tohto týždňa."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Heslo sa pripisuje Štefánikovi, astronómovi, letcovi a diplomatovi, ktorý pomohol presadiť vznik Československa. Presný zdroj doložený nie je, ale opakuje sa na pamätníkoch a v knihách o jeho živote."
+  }
  },
  {
   "id": "quote-sk-janosik",
@@ -12428,7 +12676,14 @@
     "type": "text",
     "text": "Keď niečo citovať, ale nie je isté, kto to povedal, povedz: „hovorí legenda“."
    }
-  ]
+  ],
+  "context": {
+   "date": "marec 1713",
+   "place": "Liptovský Mikuláš",
+   "work": "Ľudová tradícia o Jánošíkovi",
+   "audience": "Podľa legendy dav pri poprave",
+   "scene": "Bývalý vojak a zbojnícky kapitán má asi dvadsaťpäť rokov a súd ho práve poslal na smrť. Výrok mu pripísala až ľudová tradícia, zachované súdne spisy ho nepoznajú."
+  }
  },
  {
   "id": "quote-sk-chalupka-mor-ho",
@@ -12478,7 +12733,12 @@
     "type": "text",
     "text": "Prečítaj ju nahlas. Je dlhá, ale končí silno."
    }
-  ]
+  ],
+  "context": {
+   "date": "1864",
+   "work": "„Mor ho!“",
+   "scene": "Chalupka, evanjelický farár v Hornej Lehote, patrí k básnikom štúrovskej generácie. V rozprávaní o poslaní slovanských mládencov k rímskemu cisárovi hovorí aj o svojej dobe a o národe, ktorý sa nechce skloniť."
+  }
  },
  {
   "id": "quote-sk-dubcek-tvar",
@@ -12522,7 +12782,13 @@
     "type": "text",
     "text": "Keď hovoríš o „ľudskej tvári“ niečoho, vieš, odkiaľ to pochádza."
    }
-  ]
+  ],
+  "context": {
+   "date": "1968",
+   "work": "Prejavy a program Pražskej jari",
+   "audience": "Občania Československa",
+   "scene": "Dubček je prvý Slovák na čele komunistickej strany a ľudia ho nečakane začnú mať radi. Chce režim uvoľniť bez toho, aby ho zrušil, a v Moskve to sledujú s rastúcou nedôverou."
+  }
  },
  {
   "id": "quote-sk-svatopluk-pruty",
@@ -12566,7 +12832,14 @@
     "type": "text",
     "text": "Keď sa tím háda, rozdaj prúty."
    }
-  ]
+  ],
+  "context": {
+   "date": "okolo 950",
+   "place": "Konštantínopol",
+   "work": "„De administrando imperio“, 41. kapitola",
+   "audience": "Cisárov syn Roman",
+   "scene": "Byzantský cisár spisuje pre svojho syna príručku o vládnutí a o susedných národoch. Smrť veľkomoravského kráľa v nej podáva ako poučný príbeh, približne pol storočia po udalostiach."
+  }
  },
  {
   "id": "quote-sk-proglas",
@@ -12616,7 +12889,14 @@
     "type": "text",
     "text": "5. júla, na sviatok Cyrila a Metoda, si spomeň na túto vetu."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. storočie",
+   "place": "Veľká Morava",
+   "work": "„Proglas“, predslov k evanjeliu",
+   "audience": "Slovania",
+   "scene": "Na Veľkej Morave sa prvý raz číta evanjelium v reči, ktorej ľudia rozumejú, a latinskí kňazi proti tomu protestujú. Báseň, pripisovaná Konštantínovi, obhajuje písmo ako dar, na ktorý má právo každý."
+  }
  },
  {
   "id": "quote-sk-hej-slovaci",
@@ -12660,7 +12940,13 @@
     "type": "text",
     "text": "Keď počuješ poľskú hymnu, vieš, že má slovenskú sestru."
    }
-  ]
+  ],
+  "context": {
+   "date": "1834",
+   "place": "Praha",
+   "work": "„Hej, Slováci“",
+   "scene": "Tomášik, mladý evanjelický teológ, sa zastaví v Prahe cestou na štúdiá do Berlína. V uliciach počuje najmä nemčinu a s úzkosťou premýšľa, či podobný osud nečaká aj reč jeho domova."
+  }
  },
  {
   "id": "quote-sk-stur-narecie",
@@ -12710,7 +12996,14 @@
     "type": "text",
     "text": "Každý slovenský text, ktorý dnes čítaš, nesie jeho stopu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1846",
+   "place": "Bratislava (Prešporok)",
+   "work": "„Nárečja slovenskuo alebo potreba písaňja v tomto nárečí“",
+   "audience": "Slovenskí vzdelanci",
+   "scene": "Štúr má za sebou odvolanie z lýcea a vydáva prvé slovenské politické noviny. Musí vysvetliť, prečo majú Slováci opustiť češtinu ako spisovný jazyk, a proti nemu stoja vážení muži vrátane Jána Kollára."
+  }
  },
  {
   "id": "quote-sk-masaryk-nebat",
@@ -12761,7 +13054,10 @@
     "type": "text",
     "text": "Keď budeš voliť, zmeraj to týmito štyrmi slovami."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Masaryk stál na čele republiky sedemnásť rokov a ľudia si o ňom rozprávali ako o mužovi zásad. Heslo sa mu pripisuje, no nikto spoľahlivo nedoložil, kedy a komu ho povedal; žije najmä v ústnej tradícii."
+  }
  },
  {
   "id": "quote-sk-havel-pravda",
@@ -12812,7 +13108,14 @@
     "type": "text",
     "text": "Keď počuješ „pravdoláskar“, vieš, odkiaľ to slovo pochádza."
    }
-  ]
+  ],
+  "context": {
+   "date": "jeseň 1989",
+   "place": "Praha",
+   "work": "Prejavy nežnej revolúcie",
+   "audience": "Demonštranti na námestí",
+   "scene": "Havel, ešte nedávno väznený dramatik, hovorí za Občianske fórum k obrovským davom a rokuje o odovzdaní moci. Kedy presne heslo zaznelo prvý raz, nie je isté, pamätníci sa v tom rozchádzajú."
+  }
  },
  {
   "id": "quote-sk-sokrates",
@@ -12862,7 +13165,14 @@
     "type": "text",
     "text": "Keď si úplne istý, polož ešte jednu otázku."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 pred n. l.",
+   "place": "Ľudový súd, Atény",
+   "work": "Platón, „Obrana Sokrata“, 21d",
+   "audience": "Aténski sudcovia",
+   "scene": "Obžalovaný Sokrates rozpráva sudcom, ako sa usiloval pochopiť záhadnú odpoveď delfskej veštiarne. Krátka formula, ktorú dnes opakujeme, je neskoršia skratka: Platón tú myšlienku zapísal dlhšou a opatrnejšou vetou."
+  }
  },
  {
   "id": "quote-sk-alea",
@@ -12913,7 +13223,14 @@
     "type": "text",
     "text": "„Prekročiť Rubikon“ hovoríme dodnes o rozhodnutí, ktoré sa nedá vrátiť."
    }
-  ]
+  ],
+  "context": {
+   "date": "január 49 pred n. l.",
+   "place": "Pri rieke Rubikon, severná Itália",
+   "work": "Suetonius, „Božský Julius“, 32",
+   "audience": "Caesarovi vojaci",
+   "scene": "Caesar sa vracia z Galie s víťazným vojskom a senát mu nariadil vzdať sa velenia. Len čo rieku prekročí so zbraňou, začne sa občianska vojna; scénu opísal Suetonius viac než poldruha storočia po nej."
+  }
  },
  {
   "id": "quote-sk-descartes",
@@ -12964,7 +13281,13 @@
     "type": "text",
     "text": "Keď pochybuješ o sebe: myslíš, teda si."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Leiden, Holandsko",
+   "work": "„Rozprava o metóde“, 4. časť",
+   "scene": "Descartes žije v ústraní v Holandsku a knihu vydáva bez svojho mena. Píše po francúzsky, nie po latinsky, aby ho mohol čítať každý, a opisuje, ako si raz predsavzal neveriť ničomu, čo nie je celkom isté."
+  }
  },
  {
   "id": "quote-sk-hamlet",
@@ -13015,7 +13338,13 @@
     "type": "text",
     "text": "Keď váhaš, spomeň si: aj Hamlet váhal."
    }
-  ]
+  ],
+  "context": {
+   "date": "okolo 1600",
+   "place": "Londýn",
+   "work": "„Hamlet“, 3. dejstvo, 1. scéna",
+   "scene": "Dánsky princ predstiera šialenstvo, aby získal čas a zistil pravdu o otcovej smrti. Kráľ s Poloniom ho tajne počúvajú a on v domnení, že je sám, zvažuje, či má zmysel žiť ďalej."
+  }
  },
  {
   "id": "quote-sk-heureka",
@@ -13066,7 +13395,13 @@
     "type": "text",
     "text": "Keď vyriešiš problém, povedz to nahlas."
    }
-  ]
+  ],
+  "context": {
+   "date": "3. storočie pred n. l.",
+   "place": "Syrakúzy, Sicília",
+   "work": "Vitruvius, „O architektúre“, 9. kniha",
+   "scene": "Archimedes je najslávnejší matematik svojej doby a slúži kráľovi, ktorý chce vedieť, či ho neoklamal zlatník. Podľa Vitruvia ho riešenie tak nadchne, že vybehne na ulicu nahý; príbeh je však až neskoršia tradícia."
+  }
  },
  {
   "id": "quote-sk-armstrong",
@@ -13117,7 +13452,14 @@
     "type": "text",
     "text": "Keď začínaš niečo nové: aj malý krok môže byť skok."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. júla 1969 (svetový čas)",
+   "place": "More pokoja, Mesiac",
+   "work": "Misia Apollo 11",
+   "audience": "Riadiace stredisko a diváci na celom svete",
+   "scene": "Armstrong pristál s Buzzom Aldrinom takmer s prázdnou nádržou a o niekoľko hodín otvára poklop. Osem rokov po Kennedyho sľube sleduje celý svet na obrazovkách, čo sa stane na konci rebríka."
+  }
  },
  {
   "id": "quote-sk-galilei",
@@ -13168,7 +13510,13 @@
     "type": "text",
     "text": "Keď musíš ustúpiť nepravde, môžeš si to aspoň myslieť."
    }
-  ]
+  ],
+  "context": {
+   "date": "22. júna 1633",
+   "place": "Kláštor Santa Maria sopra Minerva, Rím",
+   "work": "Giuseppe Baretti, „The Italian Library“, 1757",
+   "scene": "Takmer sedemdesiatročný Galilei kľačí pred inkvizítormi a číta text, ktorým sa zrieka vlastného učenia. Slávny výrok mu pripísala až legenda; tlačou ho uviedol Baretti viac než sto rokov po procese."
+  }
  },
  {
   "id": "quote-sk-seneca-skola",
@@ -13219,7 +13567,13 @@
     "type": "text",
     "text": "Keď uvidíš heslo nad školou, vieš, čo Seneca naozaj napísal."
    }
-  ]
+  ],
+  "context": {
+   "date": "okolo 62–65",
+   "work": "„Listy Luciliovi“, 106. list",
+   "audience": "Priateľ Lucilius",
+   "scene": "Seneca, bývalý vychovávateľ cisára Nera, sa stiahol z politiky a píše priateľovi o tom, ako žiť. Po dlhom výklade učenej otázky sa zarazí a vyčíta filozofom aj sebe, na čo míňajú čas."
+  }
  },
  {
   "id": "quote-sk-kollar-slavy-dcera",
@@ -13263,7 +13617,12 @@
     "type": "text",
     "text": "Keď pôjdeš po starých mestách, hľadaj v názvoch slovanské korene."
    }
-  ]
+  ],
+  "context": {
+   "date": "1824",
+   "work": "„Slávy dcera“, Predspev",
+   "scene": "Kollár je evanjelickým kazateľom v Pešti a zo štúdií v Jene si odniesol spomienku na lásku k farárovej dcére. Krajinu pri rieke Sála, kde kedysi žili Slovania, oplakáva v slávnostných veršoch podľa antického vzoru."
+  }
  },
  {
   "id": "quote-sk-kopala-studienku",
@@ -13299,7 +13658,11 @@
     "type": "text",
     "text": "Pieseň spievajú zbory aj babky pri stole."
    }
-  ]
+  ],
+  "context": {
+   "work": "Slovenská ľudová pieseň",
+   "scene": "Autora ani rok vzniku nepoznáme, pieseň sa odovzdávala ústne a má viacero podôb. Voda bola na dedine miestom stretnutí a studnička v ľudových piesňach často znamená lásku a čakanie na ňu."
+  }
  },
  {
   "id": "quote-sk-tancuj-tancuj",
@@ -13335,7 +13698,11 @@
     "type": "text",
     "text": "Pieseň sa spieva aj na svadbách a pri futbale."
    }
-  ]
+  ],
+  "context": {
+   "work": "Slovenská ľudová pieseň",
+   "scene": "Autor nie je známy, pieseň vznikla pre tanec, nie pre koncertnú sieň. Spieva sa v rýchlom rytme, keď je v izbe plno ľudí a hostiteľ sa smeje aj trochu bojí o svoje zariadenie."
+  }
  },
  {
   "id": "quote-sk-kralova-hola",
@@ -13371,7 +13738,11 @@
     "type": "text",
     "text": "Smútok je skrytý v obraze, nie vyslovený priamo."
    }
-  ]
+  ],
+  "context": {
+   "work": "Slovenská ľudová pieseň",
+   "scene": "Pieseň nemá známeho autora a spieva sa pomaly, často viachlasne. Hovorí v nej mladý muž, ktorý sa z hôr už domov nevráti a posiela po druhých odkaz svojim blízkym."
+  }
  },
  {
   "id": "quote-sk-anicka-dusicka",
@@ -13403,7 +13774,11 @@
     "type": "text",
     "text": "Dušička je nežné oslovenie, doslova malá duša."
    }
-  ]
+  ],
+  "context": {
+   "work": "Slovenská ľudová pieseň",
+   "scene": "Autor ani čas vzniku nie sú známe, pieseň sa šírila ústnym podaním. Dvaja mladí ľudia sa v nej zhovárajú a jedna obyčajná otázka o mokrých čižmách v sebe skrýva zvedavosť aj žiarlivosť."
+  }
  },
  {
   "id": "quote-sk-sol-nad-zlato",
@@ -13439,7 +13814,11 @@
     "type": "text",
     "text": "Rozprávka bola sfilmovaná a vysiela sa každé Vianoce."
    }
-  ]
+  ],
+  "context": {
+   "work": "„Prostonárodné slovenské povesti“",
+   "scene": "Dobšinský, evanjelický farár v Drienčanoch, zapisuje rozprávky, ktoré si ľudia rozprávali po večeroch. V tejto chce starý kráľ zistiť, ktorá z troch dcér ho má najradšej, a odpoveď najmladšej ho rozhnevá."
+  }
  },
  {
   "id": "quote-sk-jozef-mak",
@@ -13475,7 +13854,13 @@
     "type": "text",
     "text": "Román patrí k vrcholom slovenskej medzivojnovej prózy."
    }
-  ]
+  ],
+  "context": {
+   "date": "1933",
+   "place": "Martin",
+   "work": "„Jozef Mak“",
+   "scene": "Hronský, učiteľ a pracovník Matice slovenskej, píše román o nemanželskom chlapcovi z horskej dediny. Nezaujímajú ho hrdinovia ani páni, ale človek, akých sú zástupy a ktorého si nikto nevšimne."
+  }
  },
  {
   "id": "quote-sk-warhol-15-minut",
@@ -13511,6 +13896,13 @@
     "type": "text",
     "text": "V Medzilaborciach neďaleko Mikovej stojí múzeum jeho diel."
    }
-  ]
+  ],
+  "context": {
+   "date": "1968",
+   "place": "Moderna Museet, Štokholm",
+   "work": "Katalóg výstavy Andyho Warhola",
+   "audience": "Návštevníci výstavy",
+   "scene": "Warhol, syn rusínskych prisťahovalcov, má v Štokholme svoju prvú veľkú európsku výstavu v múzeu. Výrok stojí v jej katalógu, hoci o tom, či ho naozaj vymyslel on sám, sa dodnes vedú spory."
+  }
  }
 ]
