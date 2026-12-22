@@ -53,7 +53,7 @@ jobs:
           shoot() {
             xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
             xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded YES "$@"
-            sleep 7
+            sleep ${WAIT:-7}
             xcrun simctl io "$DEVICE" screenshot "shots/$NAME.png"
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$NAME.png" --out "shots/$NAME.jpg" >/dev/null
           }
@@ -112,6 +112,10 @@ jobs:
           done
           NAME=trialthanks_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialthanks
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
+          NAME=trialpaywall_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen trialpaywall
+          NAME=explore_fr shoot -screenshotTab 1 -appLanguage fr
+          NAME=profile_fr shoot -screenshotTab 4 -appLanguage fr
+          WAIT=20 NAME=duels_fr shoot -screenshotTab 3 -appLanguage fr
           NAME=trialpaywall_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialpaywall
           NAME=trialwait_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialwait
           NAME=trialexit_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialexit
