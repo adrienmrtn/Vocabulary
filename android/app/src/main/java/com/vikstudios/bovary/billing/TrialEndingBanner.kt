@@ -12,6 +12,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
@@ -36,6 +38,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.min
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Days
 import com.vikstudios.bovary.data.Prefs
@@ -89,8 +92,8 @@ fun TrialEndingBanner(modifier: Modifier = Modifier) {
                 Text(tr(if (today) "Your Bovary subscription starts today. You can cancel anytime in your Google Play settings."
                     else "Your Bovary subscription starts tomorrow. You can cancel anytime in your Google Play settings."),
                     style = sans(13), color = Palette.muted)
-                Text(tr("Manage"), style = sans(13, FontWeight.SemiBold), color = Palette.brandBlue,
-                    modifier = Modifier.padding(top = 4.dp).clip(CircleShape).background(Palette.blueTint)
+                // 48 dp to touch around a smaller pill.
+                Box(Modifier.heightIn(min = 48.dp).clip(CircleShape)
                         .pressable {
                             Haptics.tap()
                             Analytics.track("trial_banner_manage")
@@ -98,11 +101,14 @@ fun TrialEndingBanner(modifier: Modifier = Modifier) {
                                 context.startActivity(Intent(Intent.ACTION_VIEW,
                                     Uri.parse(Subscriptions.manageUrl(context.packageName))))
                             }
-                        }
-                        .padding(horizontal = 12.dp, vertical = 6.dp))
+                        }, contentAlignment = Alignment.CenterStart) {
+                    Text(tr("Manage"), style = sans(13, FontWeight.SemiBold), color = Palette.brandBlue,
+                        modifier = Modifier.clip(CircleShape).background(Palette.blueTint)
+                            .padding(horizontal = 12.dp, vertical = 6.dp))
+                }
             }
             val close = tr("Close")
-            Box(Modifier.size(32.dp).clip(CircleShape).semantics { contentDescription = close }.pressable {
+            Box(Modifier.offset(x = 8.dp, y = (-8).dp).size(48.dp).clip(CircleShape).semantics { contentDescription = close }.pressable {
                 Haptics.tap()
                 Analytics.track("trial_banner_closed")
                 closedDay = Days.todayOrdinal()

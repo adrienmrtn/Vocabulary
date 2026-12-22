@@ -12,7 +12,7 @@ class OnboardingFlowTest {
 
     @Test
     fun theTrialIsOneStepBeforeTheSplash() {
-        // As on iOS: the gift, the reminder, the timeline and the offer all live in TrialFlow.
+        // As on iOS: the thanks, the gift and the offer all live in TrialFlow.
         assertTrue(trial > 0)
         assertEquals(1, flow.count { it == OnboardingStep.Trial })
         assertEquals(flow.size - 2, trial)
@@ -32,6 +32,24 @@ class OnboardingFlowTest {
     fun backSkipsTheLoadingPage() {
         val loading = flow.indexOf(OnboardingStep.Loading)
         assertEquals(loading - 1, OnboardingStep.previousIndex(loading + 1))
+    }
+
+    @Test
+    fun skippedPagesArePassedBothWays() {
+        val test = setOf(OnboardingStep.Test, OnboardingStep.TestScore, OnboardingStep.Ranking)
+        val before = flow.indexOf(OnboardingStep.Test) - 1
+        val after = flow.indexOf(OnboardingStep.Ranking) + 1
+        assertEquals(after, OnboardingStep.nextIndex(before, skip = { it in test }))
+        assertEquals(before, OnboardingStep.previousIndex(after, skip = { it in test }))
+        // Whatever is missing, there is always a first and a last page.
+        assertEquals(flow.size - 1, OnboardingStep.nextIndex(0, skip = { true }))
+        assertEquals(0, OnboardingStep.previousIndex(flow.size - 1, skip = { true }))
+    }
+
+    @Test
+    fun everyPageHasItsOwnNameInTheAnalytics() {
+        val names = flow.map { it.analyticsName }
+        assertEquals(names.size, names.toSet().size)
     }
 
     @Test

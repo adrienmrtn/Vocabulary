@@ -1,61 +1,40 @@
 package com.vikstudios.bovary.ui.onboarding
 
-import android.Manifest
 import android.app.Activity
-import android.os.Build
 import androidx.activity.compose.BackHandler
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedContent
-import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.CubicBezierEasing
-import androidx.compose.animation.core.LinearEasing
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
-import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBarsPadding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.text.BasicText
-import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.SheetState
-import androidx.compose.material3.SheetValue
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberBottomSheetState
+import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -68,35 +47,24 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.CornerRadius
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.geometry.RoundRect
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Outline
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.PathEffect
-import androidx.compose.ui.graphics.PathOperation
-import androidx.compose.ui.graphics.Shape
-import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.tooling.preview.Preview
-import androidx.compose.ui.unit.Density
-import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.ChunkyButton
 import com.vikstudios.bovary.billing.DiscountWindow
@@ -105,461 +73,146 @@ import com.vikstudios.bovary.billing.OfferBand
 import com.vikstudios.bovary.billing.OfferBusy
 import com.vikstudios.bovary.billing.OfferCloseButton
 import com.vikstudios.bovary.billing.OfferFooter
-import com.vikstudios.bovary.billing.OfferHeadline
 import com.vikstudios.bovary.billing.OfferView
+import com.vikstudios.bovary.billing.PinnedOffer
 import com.vikstudios.bovary.billing.PlanQuote
+import com.vikstudios.bovary.billing.PremiumFeatures
 import com.vikstudios.bovary.billing.SecuredLine
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.billing.WelcomeDiscount
-import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
-import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
-import com.vikstudios.bovary.ui.components.FillImage
 import com.vikstudios.bovary.ui.components.FitImage
+import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
-import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.Speech
+import com.vikstudios.bovary.ui.components.pop
+import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
-import com.vikstudios.bovary.ui.components.softShadow
-import com.vikstudios.bovary.ui.hand
-import com.vikstudios.bovary.ui.onboarding.kit.TagPill
+import com.vikstudios.bovary.ui.onboarding.kit.Mascot
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
-import kotlin.math.PI
-import kotlin.random.Random
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-// The end of the onboarding, after the manifesto (TrialFlow.swift): a surprise
-// to open (the free trial), the promise of a reminder the day before it ends,
-// how the trial goes day by day, then the offer itself. Closing the offer, or
-// dismissing Google Play's purchase sheet, shows the lower price once.
+// The end of the onboarding, after the account (TrialFlow.swift): Bovary
+// thanks the member by name and lists what she will teach, then keeps the best
+// for last, a gift (the free trial), then the offer with everything it opens.
+// Closing the offer, or dismissing Google Play's sheet, brings "Wait, I have
+// another offer for you!" and the lower price, once.
 
-/** The four pages, with the name the analytics give each. */
-private enum class TrialStage(val event: String) {
-    Gift("trial_gift"),
-    Reminder("trial_reminder"),
-    Timeline("trial_timeline"),
-    Paywall("trial_paywall");
-
-    companion object {
-        /** "gift", "reminder", "timeline" or "paywall" (also as "trial_gift", "trialgift"…); the gift otherwise. */
-        fun of(name: String): TrialStage = when (name.lowercase().removePrefix("trial").removePrefix("_")) {
-            "reminder" -> Reminder
-            "timeline" -> Timeline
-            "paywall", "exit" -> Paywall
-            else -> Gift
-        }
-    }
-}
-
-/** `.spring(response:dampingFraction:)` on iOS: the stiffness that gives the same period. */
-private fun <T> trialSpring(response: Float, damping: Float) =
-    spring<T>(dampingRatio = damping, stiffness = ((2 * PI / response) * (2 * PI / response)).toFloat())
-
-/** SwiftUI's `.easeOut`. */
-private val TrialEaseOut = CubicBezierEasing(0f, 0f, 0.58f, 1f)
-
-private val TrialSoftInk = Color(0xFF5C5753)
+/** The three pages, with the name the analytics give each. */
+private enum class TrialStage(val event: String) { Thanks("trial_thanks"), Gift("trial_gift"), Paywall("trial_paywall") }
 
 /**
- * Runs the four pages, from [start] ("gift", "reminder", "timeline" or
- * "paywall"). A member who can no longer have the free trial goes straight to
- * the plain offer: nothing here promises what Google Play will not give.
+ * Runs the three pages. A member who can no longer have the free trial skips
+ * the gift and gets the plain offer: nothing here promises what Google Play
+ * will not give.
  */
 @Composable
-internal fun TrialFlow(onFinish: () -> Unit, start: String = "gift") {
-    val first = remember(start) { TrialStage.of(start) }
-    var stage by rememberSaveable { mutableStateOf(first) }
+internal fun TrialFlow(onFinish: () -> Unit) {
+    var stage by rememberSaveable { mutableStateOf(TrialStage.Thanks) }
     var forward by remember { mutableStateOf(true) }
     // The yearly plan of the current offering.
     val main = PlanQuote.main
-    // Days of free trial on offer. While the plans load, the trial is taken to
-    // be the usual three days; once they are known, the plan decides.
-    val days: Int? = if (main != null) main.trialDays else 3
+    // While the plans load, the trial is taken to be the usual three days;
+    // once they are known, the plan decides.
+    val hasTrial = main == null || main.trialDays != null
 
     LaunchedEffect(Unit) { Subscriptions.refresh() }
-    LaunchedEffect(Unit) { Analytics.track("onboarding_trial_step", mapOf("step" to first.event)) }
+    LaunchedEffect(stage) { Analytics.track("onboarding_trial_step", mapOf("step" to stage.event)) }
 
-    fun go(next: TrialStage, ahead: Boolean = true) {
+    fun go(next: TrialStage) {
         Haptics.page()
-        forward = ahead
+        forward = next > stage
         stage = next
-        Analytics.track("onboarding_trial_step", mapOf("step" to next.event))
     }
 
+    // From the gift, the system back returns to the thanks. The offer has its
+    // own way out, and on the thanks the onboarding decides.
+    BackHandler(enabled = stage == TrialStage.Gift) { go(TrialStage.Thanks) }
     val density = LocalDensity.current
-    Box(Modifier.fillMaxSize().background(Palette.cream).systemBarsPadding()) {
-        if (days != null) {
-            // The system back steps back through the pages; on the gift the
-            // onboarding decides, on the offer its close button does.
-            BackHandler(enabled = stage == TrialStage.Reminder || stage == TrialStage.Timeline) {
-                go(if (stage == TrialStage.Timeline) TrialStage.Reminder else TrialStage.Gift, ahead = false)
-            }
-            AnimatedContent(stage, transitionSpec = {
-                val into = with(density) { 48.dp.roundToPx() } * (if (forward) 1 else -1)
-                val away = with(density) { 32.dp.roundToPx() } * (if (forward) -1 else 1)
-                (fadeIn(tween(380, delayMillis = 100)) + slideInHorizontally(trialSpring(0.42f, 0.9f)) { into })
-                    .togetherWith(fadeOut(tween(180)) + slideOutHorizontally(tween(180)) { away })
-            }, label = "trial") { shown ->
-                when (shown) {
-                    TrialStage.Gift -> TrialGiftPage(days) { go(TrialStage.Reminder) }
-                    TrialStage.Reminder -> TrialReminderPage { go(TrialStage.Timeline) }
-                    TrialStage.Timeline -> TrialTimelinePage(days, main) { go(TrialStage.Paywall) }
-                    TrialStage.Paywall -> TrialPaywall(main, onFinish)
-                }
-            }
-        } else {
+    AnimatedContent(stage, Modifier.fillMaxSize().background(Palette.cream), transitionSpec = {
+        val into = with(density) { 48.dp.roundToPx() } * (if (forward) 1 else -1)
+        val away = with(density) { 32.dp.roundToPx() } * (if (forward) -1 else 1)
+        (fadeIn(tween(380, delayMillis = 100)) + slideInHorizontally(spring(dampingRatio = 0.9f, stiffness = 220f)) { into })
+            .togetherWith(fadeOut(tween(180)) + slideOutHorizontally(tween(180)) { away })
+    }, label = "trial") { shown ->
+        when {
+            shown == TrialStage.Thanks -> TrialThanksPage { go(if (hasTrial) TrialStage.Gift else TrialStage.Paywall) }
+            shown == TrialStage.Gift -> TrialGiftPage(main?.trialDays ?: 3) { go(TrialStage.Paywall) }
+            hasTrial -> TrialPaywall(main, onFinish)
             // No trial to give: the plain offer, with what the subscription opens.
-            OfferView(onContinue = onFinish, source = "onboarding")
+            else -> OfferView(onContinue = onFinish, source = "onboarding")
         }
     }
 }
 
-// Shared pieces
+// 1 · Thanks, and what Bovary will teach
 
-/** Bovary as drawn since 1.0.2: "cheer", "zen", "gift", "explore" or "peek". She pops in, then floats gently. */
+private val taught = listOf("obj_bubble" to "Quotes", "iso_debate" to "Speeches", "iso_words" to "Words",
+    "iso_medal_expression" to "Expressions")
+
+/** "Thanks for all these answers, Léa!", then the four kinds of lesson, one after the other with their check. */
 @Composable
-private fun TrialMascot(size: Dp, pose: String, modifier: Modifier = Modifier) {
-    val picture = when (pose) {
-        "zen" -> R.drawable.mascot_zen
-        "gift" -> R.drawable.mascot_gift
-        "explore" -> R.drawable.mascot_explore
-        "peek" -> R.drawable.mascot_peek
-        else -> R.drawable.mascot_cheer
-    }
-    val appear = remember { Animatable(0f) }
-    LaunchedEffect(Unit) { appear.animateTo(1f, trialSpring(0.5f, 0.6f)) }
-    val float = rememberInfiniteTransition(label = "float")
-    val lift by float.animateFloat(-1f, 1f, infiniteRepeatable(tween(2400), RepeatMode.Reverse), label = "lift")
-    Image(painterResource(picture), contentDescription = null, contentScale = ContentScale.Fit,
-        modifier = modifier.size(size * 1.25f).graphicsLayer {
-            val scale = 0.6f + 0.4f * appear.value
-            scaleX = scale
-            scaleY = scale
-            alpha = appear.value.coerceIn(0f, 1f)
-            rotationZ = 2f * lift
-            translationY = -3.dp.toPx() * lift
-        })
-}
-
-/** A handwritten line, in Caveat Brush (`HandText` on iOS). [text] is already translated. */
-@Composable
-private fun TrialHand(text: String, size: Int, modifier: Modifier = Modifier, color: Color = Palette.brandBlue,
-                      align: TextAlign = TextAlign.Start) {
-    Text(text, style = hand(size), color = color, textAlign = align, modifier = modifier)
-}
-
-// 1 · The surprise
-
-private class TrialPiece(val x: Float, val y: Float, val w: Dp, val h: Dp, val angle: Float, val color: Color)
-
-/** Confetti that falls once, behind the ticket. */
-@Composable
-private fun TrialConfetti(modifier: Modifier = Modifier) {
-    val pieces = remember {
-        val colors = listOf(Palette.brandBlue, Palette.accentPink, Palette.violet, Color(0xFFF5B700), Color(0xFF4D9DF2))
-        List(46) {
-            TrialPiece(Random.nextFloat(), Random.nextFloat() * 0.75f, listOf(8, 10, 14).random().dp,
-                listOf(14, 18, 8).random().dp, Random.nextFloat() * 90f, colors.random())
-        }
-    }
-    val time = remember { Animatable(0f) }
-    LaunchedEffect(Unit) { time.animateTo(1.95f, tween(1950, easing = LinearEasing)) }
-    Canvas(modifier.clearAndSetSemantics {}) {
-        val t = time.value
-        val above = 30.dp.toPx()
-        pieces.forEachIndexed { index, piece ->
-            // Each piece falls for 1.4 s, a little after the one before it.
-            val progress = TrialEaseOut.transform(((t - (index % 12) * 0.05f) / 1.4f).coerceIn(0f, 1f))
-            val x = piece.x * size.width
-            val y = -above + (piece.y * size.height + above) * progress
-            val w = piece.w.toPx()
-            val h = piece.h.toPx()
-            rotate(piece.angle + 120f * progress, pivot = Offset(x, y)) {
-                drawRoundRect(piece.color.copy(alpha = 0.85f), topLeft = Offset(x - w / 2, y - h / 2), size = Size(w, h),
-                    cornerRadius = CornerRadius(3.dp.toPx()))
-            }
-        }
-    }
-}
-
-/** A ticket's outline: a rounded rectangle with a round notch on each side. */
-private val TrialNotchedTicket = object : Shape {
-    override fun createOutline(size: Size, layoutDirection: LayoutDirection, density: Density): Outline {
-        val radius = with(density) { 14.dp.toPx() }
-        val corner = with(density) { 26.dp.toPx() }
-        val card = Path().apply { addRoundRect(RoundRect(0f, 0f, size.width, size.height, CornerRadius(corner))) }
-        val notches = Path().apply {
-            addOval(Rect(Offset(0f, size.height / 2), radius))
-            addOval(Rect(Offset(size.width, size.height / 2), radius))
-        }
-        return Outline.Generic(Path().apply { op(card, notches, PathOperation.Difference) })
-    }
-}
-
-/** The free trial: the gift, then the offer on a mist card. */
-@Composable
-private fun TrialGiftPage(days: Int, next: () -> Unit) {
-    var shown by remember { mutableStateOf(false) }
-    val level by animateFloatAsState(if (shown) 1f else 0f, trialSpring(0.6f, 0.62f), label = "gift")
+private fun TrialThanksPage(next: () -> Unit) {
+    val name = remember { UserStore.state.displayName.trim() }
+    var shown by rememberSaveable { mutableIntStateOf(0) }
     LaunchedEffect(Unit) {
-        Analytics.track("trial_gift_opened")
-        launch {
-            delay(250)
-            shown = true
-        }
-        delay(350)
-        Haptics.page()
-        delay(450)
-        Haptics.success()
-    }
-    Column(Modifier.fillMaxSize().padding(horizontal = OnboardingLayout.side).padding(bottom = 4.dp),
-        horizontalAlignment = Alignment.CenterHorizontally) {
-        TagPill(tr("I have a surprise for you."), Modifier.padding(top = 20.dp).rise(0.05))
-        Spacer(Modifier.weight(1f).heightIn(min = 8.dp))
-        FitImage("art_gift", Modifier.size(210.dp).clearAndSetSemantics {}.graphicsLayer {
-            val scale = 0.6f + 0.4f * level
-            scaleX = scale
-            scaleY = scale
-            alpha = level.coerceIn(0f, 1f)
-        })
-        TrialTicket(days, Modifier.offset(y = (-10).dp).graphicsLayer {
-            alpha = level.coerceIn(0f, 1f)
-            translationY = 14.dp.toPx() * (1f - level)
-        })
-        Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
-        PrimaryButton("Continue", haptic = false, onClick = next)
-        Box(Modifier.height(40.dp), contentAlignment = Alignment.Center) {
-            Text(tr("No commitment. Cancel anytime."), style = sans(14), color = Palette.muted, textAlign = TextAlign.Center)
+        delay(900)
+        while (shown < taught.size) {
+            shown++
+            Haptics.tap()
+            delay(550)
         }
     }
-}
-
-/** The offer on a mist card: the days, a line, then what opens. */
-@Composable
-private fun TrialTicket(days: Int, modifier: Modifier = Modifier) {
-    val items: List<Pair<String, String>> = listOf(
-        "iso_literature" to "Every word",
-        "iso_collections" to "Every topic",
-        "iso_shuffle" to "Every game",
-    )
-    Column(
-        modifier.fillMaxWidth().semantics(mergeDescendants = true) {}
-            .background(Palette.mist, RoundedCornerShape(24.dp))
-            .padding(horizontal = 18.dp, vertical = 22.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        Text(tr("BOVARY PREMIUM"), style = sans(13, FontWeight.SemiBold).copy(letterSpacing = 1.sp), color = Palette.blueDark)
-        BasicText(tr("%@ days free", "$days"),
-            style = sans(40, FontWeight.Bold).copy(color = Palette.brandBlue, textAlign = TextAlign.Center),
-            maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 20.sp, maxFontSize = 40.sp),
-            modifier = Modifier.fillMaxWidth())
-        Text(tr("Before you start, all of Bovary is on us."), style = sans(16), color = Palette.muted,
-            textAlign = TextAlign.Center)
-        Canvas(Modifier.fillMaxWidth().padding(vertical = 8.dp).height(2.dp)) {
-            drawLine(Color(0xFFA9CBF7), Offset(0f, size.height / 2), Offset(size.width, size.height / 2),
-                strokeWidth = 2.dp.toPx(),
-                pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx())))
-        }
-        Row(Modifier.fillMaxWidth()) {
-            items.forEach { (art, title) ->
-                Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    FitImage(art, Modifier.size(52.dp))
-                    BasicText(tr(title), style = sans(13, FontWeight.SemiBold).copy(color = Palette.ink, textAlign = TextAlign.Center),
-                        maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 13.sp))
-                }
-            }
-        }
-    }
-}
-
-// 2 · A reminder the day before the trial ends
-
-/**
- * The notification, as it would show the day before the trial ends: Bovary on
- * a teal tile, the app's name and "now", then the message.
- */
-@Composable
-private fun TrialNotificationPreview(large: Boolean, modifier: Modifier = Modifier) {
-    val shape = RoundedCornerShape(18.dp)
-    val tile = RoundedCornerShape(if (large) 10.dp else 7.dp)
-    Row(modifier.fillMaxWidth().softShadow(12.dp, shape, 0.12f).background(Color.White, shape)
-        .padding(if (large) 14.dp else 10.dp).clearAndSetSemantics {},
-        horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Image(painterResource(R.drawable.mascot_zen), contentDescription = null, contentScale = ContentScale.Fit,
-            modifier = Modifier.size(if (large) 40.dp else 30.dp).clip(tile).background(Palette.brandBlue).padding(3.dp))
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("Bovary", style = sans(13, FontWeight.Bold), color = Palette.ink, modifier = Modifier.weight(1f))
-                Text(tr("now"), style = sans(13), color = Palette.muted, modifier = Modifier.padding(start = 8.dp))
-            }
-            Text(tr("Your free trial ends tomorrow"), style = sans(if (large) 15 else 13, FontWeight.Bold), color = Palette.ink)
-            Text(tr("Your words are waiting for you."), style = sans(if (large) 14 else 12), color = TrialSoftInk)
-        }
-    }
-}
-
-/**
- * A pink bell that rings, with a teal "1" on it, then the promise, the
- * notification itself and Bovary, calm: no bad surprises. "Continue" asks for
- * the right to notify, if Android has not asked yet.
- */
-@Composable
-private fun TrialReminderPage(next: () -> Unit) {
-    val context = LocalContext.current
-    // 0: nothing, 1: the bell, 2: the title, 3: the notification, 4: the button.
-    var stage by remember { mutableIntStateOf(0) }
-    var asking by remember { mutableStateOf(false) }
-    val bell by animateFloatAsState(if (stage >= 1) 1f else 0f, trialSpring(0.55f, 0.7f), label = "bell")
-    val title by animateFloatAsState(if (stage >= 2) 1f else 0f, trialSpring(0.55f, 0.75f), label = "title")
-    val note by animateFloatAsState(if (stage >= 3) 1f else 0f, trialSpring(0.55f, 0.75f), label = "note")
-    val button by animateFloatAsState(if (stage >= 4) 1f else 0f, trialSpring(0.5f, 0.85f), label = "button")
-    LaunchedEffect(Unit) {
-        delay(300)
-        stage = 1
-        delay(500)
-        Haptics.tap()
-        delay(1_000)
-        stage = 2
-        Haptics.page()
-        delay(800)
-        stage = 3
-        Haptics.page()
-        delay(800)
-        stage = 4
-    }
-    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        Notifications.markAsked()
-        Analytics.track("notification_permission", mapOf(
-            "granted" to granted,
-            "asked" to true,
-            "source" to "trial_reminder",
-            "per_day" to Settings.remindersPerDay.value,
-            "start" to Settings.reminderStart.value,
-            "end" to Settings.reminderEnd.value,
-        ))
-        Notifications.scheduleWords(context)
-        next()
-    }
-    /** A refusal changes nothing: the home page says when the trial ends too. */
-    fun allow() {
-        asking = true
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && Notifications.canAsk(context)) {
-            permission.launch(Manifest.permission.POST_NOTIFICATIONS)
-        } else {
-            next()
-        }
-    }
-    Column(Modifier.fillMaxSize().padding(top = 12.dp, bottom = OnboardingLayout.bottom)) {
+    Column(Modifier.fillMaxSize().systemBarsPadding()) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
-            .padding(horizontal = OnboardingLayout.side), horizontalAlignment = Alignment.CenterHorizontally) {
-            FillImage("iso_reminders", Modifier.padding(top = 10.dp).fillMaxWidth().height(250.dp)
-                .clearAndSetSemantics {}.graphicsLayer {
-                    val scale = 0.9f + 0.1f * bell
-                    scaleX = scale
-                    scaleY = scale
-                    alpha = bell.coerceIn(0f, 1f)
-                }.clip(RoundedCornerShape(28.dp)))
-            Text(tr("We'll remind you 1 day before your free trial ends"), style = slab(28), color = Palette.ink,
-                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 20.dp).graphicsLayer {
-                    alpha = title.coerceIn(0f, 1f)
-                    translationY = 12.dp.toPx() * (1f - title)
-                })
-            Box(Modifier.padding(top = 18.dp).graphicsLayer {
-                alpha = note.coerceIn(0f, 1f)
-                translationY = -18.dp.toPx() * (1f - note)
-            }.background(Palette.mist, RoundedCornerShape(20.dp)).padding(12.dp)) {
-                TrialNotificationPreview(large = true)
+            .padding(horizontal = OnboardingLayout.side).padding(bottom = OnboardingLayout.gap),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp)) {
+            Mascot(130.dp, "cheer", Modifier.padding(top = 18.dp))
+            Text(if (name.isEmpty()) tr("Thanks for all these answers!") else tr("Thanks for all these answers, %@!", name),
+                style = slab(28).copy(lineHeight = 35.sp), color = Palette.ink, textAlign = TextAlign.Center,
+                modifier = Modifier.rise(0.1).semantics { heading() })
+            Text(tr("Now I'll teach you to go deeper into your language by learning…"),
+                style = sans(18).copy(lineHeight = 25.sp), color = Palette.muted, textAlign = TextAlign.Center,
+                modifier = Modifier.rise(0.2))
+            Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                taught.forEachIndexed { index, (art, title) -> TaughtRow(art, title, index < shown) }
             }
-            TagPill(tr("No bad surprises."), Modifier.padding(top = 16.dp).graphicsLayer { alpha = note.coerceIn(0f, 1f) })
         }
-        // The button comes once the animation is over.
-        PrimaryButton("Continue", Modifier.padding(horizontal = OnboardingLayout.side).padding(top = 8.dp)
-            .graphicsLayer { alpha = button.coerceIn(0f, 1f) }, enabled = stage >= 4 && !asking, haptic = false,
-            onClick = ::allow)
+        OnboardingFooter("Continue", enabled = shown >= taught.size, onClick = next)
     }
 }
 
-// 3 · How the trial works
-
-/**
- * Three steps on a line: today everything unlocks, the reminder comes the day
- * before the end, then the subscription starts. They appear one by one, all in
- * place within a second and a half.
- */
 @Composable
-private fun TrialTimelinePage(days: Int, main: PlanQuote?, next: () -> Unit) {
-    var revealed by remember { mutableIntStateOf(0) }
-    var done by remember { mutableStateOf(false) }
-    val button by animateFloatAsState(if (done) 1f else 0f, trialSpring(0.4f, 0.85f), label = "button")
-    LaunchedEffect(Unit) {
-        // At 0.25 s, 0.65 s and 1.05 s.
-        launch {
-            for (step in 1..3) {
-                delay(if (step == 1) 250 else 400)
-                revealed = step
-                Haptics.page()
-            }
-        }
-        delay(1_400)
-        done = true
-    }
-    Column(Modifier.fillMaxSize().padding(horizontal = OnboardingLayout.side)
-        .padding(top = 12.dp, bottom = OnboardingLayout.bottom)) {
-        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())) {
-            Text(tr("How your free trial works"), style = slab(30), color = Palette.ink,
-                modifier = Modifier.padding(top = 22.dp).rise(0.05))
-            Text(tr("%@ today", main?.zero ?: "0"), style = sans(22, FontWeight.Bold), color = Palette.brandBlue,
-                modifier = Modifier.padding(top = 14.dp).rise(0.15).background(Palette.mist, RoundedCornerShape(8.dp))
-                    .padding(horizontal = 10.dp, vertical = 4.dp))
-            Column(Modifier.padding(top = 26.dp)) {
-                TrialStep(1, revealed, "art_premium", true,
-                    tr("Today"), tr("All of Bovary unlocks: every topic, every game."))
-                TrialStep(2, revealed, "iso_reminders", true,
-                    tr("Day %@ · your reminder", "${maxOf(1, days - 1)}"), tr("The day before it ends, we let you know."))
-                TrialStep(3, revealed, "iso_star", false,
-                    tr("Day %@ · Bovary Premium", "$days"),
-                    main?.let { tr("%@ per year. Cancel before then, in two taps.", it.price) }
-                        ?: tr("Cancel before then, in two taps."))
-            }
-            Spacer(Modifier.height(20.dp))
-        }
-        PrimaryButton("Continue", Modifier.graphicsLayer { alpha = button.coerceIn(0f, 1f) }, enabled = done,
-            haptic = false, onClick = next)
-    }
-}
-
-/** One step: a round icon, the line down to the next step, what happens and when. */
-@Composable
-private fun TrialStep(step: Int, revealed: Int, art: String, line: Boolean, title: String, text: String) {
-    val shown by animateFloatAsState(if (revealed >= step) 1f else 0f, trialSpring(0.45f, 0.85f), label = "step")
-    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min).semantics(mergeDescendants = true) {}.graphicsLayer {
-        alpha = shown.coerceIn(0f, 1f)
-        translationY = 10.dp.toPx() * (1f - shown)
-    }, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-        Column(Modifier.fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
-            FitImage(art, Modifier.size(52.dp))
-            if (line) {
-                Box(Modifier.padding(top = 4.dp, bottom = 4.dp).width(3.dp).weight(1f).clip(CircleShape).background(Palette.mist))
-            }
-        }
-        Column(Modifier.weight(1f).padding(top = 2.dp, bottom = if (line) 22.dp else 0.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(title, style = sans(18, FontWeight.Bold), color = Palette.ink)
-            Text(text, style = sans(15), color = Palette.muted, lineHeight = 21.sp)
-        }
+private fun TaughtRow(art: String, title: String, on: Boolean) {
+    val level by animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = 0.75f, stiffness = 195f), label = "row")
+    val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val shape = RoundedCornerShape(18.dp)
+    Row(Modifier.fillMaxWidth().graphicsLayer {
+        alpha = 0.35f + 0.65f * level.coerceIn(0f, 1f)
+        translationX = 18.dp.toPx() * (1 - level) * (if (rtl) -1 else 1)
+    }.clip(shape).background(if (on) Palette.mint else Color.White)
+        .border(1.5.dp, if (on) Color.Transparent else Palette.line, shape)
+        .padding(horizontal = 16.dp, vertical = 10.dp).semantics(mergeDescendants = true) {},
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+        FitImage(art, Modifier.size(44.dp))
+        Text(tr(title), style = sans(19, FontWeight.SemiBold), color = Palette.ink, modifier = Modifier.weight(1f))
+        Icon(Icons.Filled.CheckCircle, null, tint = Palette.brandBlue, modifier = Modifier.size(26.dp).graphicsLayer {
+            scaleX = 0.3f + 0.7f * level
+            scaleY = 0.3f + 0.7f * level
+            alpha = level.coerceIn(0f, 1f)
+        })
     }
 }
 
 // Buying, with the events the dashboard reads
 
 /** One purchase from the trial flow: the same events as the other offers. */
-private object TrialCheckout {
+private object Checkout {
     fun details(quote: PlanQuote?, paywall: String): MutableMap<String, Any?> {
         val details = mutableMapOf<String, Any?>(
             "source" to "onboarding",
@@ -567,6 +220,7 @@ private object TrialCheckout {
             "trial_eligible" to Subscriptions.trialEligible,
             "discount_seconds_left" to (DiscountWindow.remaining() / 1000).toInt(),
         )
+        if (paywall == "discount") details["discount_trial_days"] = quote?.trialDays
         val item = quote?.item
         if (item != null) {
             details["product"] = item.product.id
@@ -598,7 +252,6 @@ private object TrialCheckout {
                 Analytics.track("purchase_completed", result)
                 Analytics.flush()
                 Haptics.success()
-                // The end of the trial is then told on the home page (TrialEndingBanner).
             }
             Subscriptions.Outcome.Cancelled -> Analytics.track("purchase_cancelled", result)
             is Subscriptions.Outcome.Failed -> {
@@ -611,9 +264,12 @@ private object TrialCheckout {
     }
 }
 
-// 4 · The offer
+// 3 · The offer
 
-@OptIn(ExperimentalMaterial3Api::class)
+/**
+ * What Premium opens, the price pinned under it and one button. Closed, or
+ * after Google Play's own sheet is dismissed, it brings the lower price, once.
+ */
 @Composable
 private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
     val context = LocalContext.current
@@ -621,18 +277,18 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
     var canClose by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
+    // "Wait, I have another offer for you!", for a moment before the lower price.
+    var waiting by remember { mutableStateOf(false) }
     var showExit by remember { mutableStateOf(false) }
     var exitSeen by remember { mutableStateOf(false) }
     var purchased by remember { mutableStateOf(false) }
     val shownAt = remember { System.currentTimeMillis() }
-    // The sheet opens at its full height, as the iOS one does.
-    val exitSheet = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded))
     // The lower price, shown once when leaving.
     val discount = PlanQuote.discount
 
     fun seconds() = ((System.currentTimeMillis() - shownAt) / 1000).toInt()
 
-    LaunchedEffect(Unit) { TrialCheckout.viewed(main, "main") }
+    LaunchedEffect(Unit) { Checkout.viewed(main, "main") }
     // No plan yet: asks the store again a few times, and after a short wait says
     // so, with Bovary, rather than leaving the page empty.
     var gaveUp by remember { mutableStateOf(false) }
@@ -640,25 +296,19 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
         if (main != null) return@LaunchedEffect
         repeat(3) {
             delay(2_500)
-            if (PlanQuote.main != null) return@LaunchedEffect
             if (it == 0) gaveUp = true
             Subscriptions.refresh()
         }
     }
-    // The way out stays hidden for eight seconds.
+    // The way out stays hidden for seven seconds.
     LaunchedEffect(Unit) {
-        delay(8_000)
+        delay(7_000)
         canClose = true
     }
     DisposableEffect(Unit) {
         onDispose {
             Analytics.track("paywall_dismissed", mapOf("source" to "onboarding", "seconds" to seconds(), "purchased" to purchased))
         }
-    }
-
-    /** Closes a sheet with its animation, then takes it away. */
-    fun hide(sheet: SheetState, then: () -> Unit) {
-        scope.launch { sheet.hide() }.invokeOnCompletion { then() }
     }
 
     /** Shows the lower price, once. False when there is none to show. */
@@ -669,14 +319,19 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
         // The lower price then stays on the home page for 24 hours.
         DiscountWindow.start()
         Haptics.page()
-        TrialCheckout.viewed(lower, "discount")
-        showExit = true
+        waiting = true
+        scope.launch {
+            delay(1_700)
+            Checkout.viewed(lower, "discount")
+            showExit = true
+            waiting = false
+        }
         return true
     }
 
-    fun close() {
-        Analytics.track("paywall_closed", mapOf("source" to "onboarding", "paywall" to "main", "seconds" to seconds()))
-        if (!presentExit()) onFinish()
+    fun close(paywall: String) {
+        Analytics.track("paywall_closed", mapOf("source" to "onboarding", "paywall" to paywall, "seconds" to seconds()))
+        if (paywall == "discount" || !presentExit()) onFinish()
     }
 
     fun buy(quote: PlanQuote, paywall: String) {
@@ -688,7 +343,7 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
         val activity = context.findActivity() ?: return
         busy = true
         scope.launch {
-            val outcome = TrialCheckout.buy(activity, quote, paywall)
+            val outcome = Checkout.buy(activity, quote, paywall)
             busy = false
             when (outcome) {
                 Subscriptions.Outcome.Purchased -> {
@@ -724,24 +379,37 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
         }
     }
 
-    // The system back does what the close button does. Never while a purchase is under way.
-    BackHandler { if (!busy) close() }
+    // The system back does what the visible way out does, and waits for it too:
+    // never while a purchase is under way.
+    var canDecline by remember { mutableStateOf(false) }
+    BackHandler {
+        when {
+            busy || waiting -> Unit
+            showExit -> if (canDecline) close("discount")
+            canClose || main == null -> close("main")
+        }
+    }
 
     Box(Modifier.fillMaxSize()) {
-        Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
-            Row { OfferCloseButton(canClose, onClick = ::close) }
-            Box(Modifier.weight(1f).fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
-                Column(Modifier.verticalScroll(rememberScrollState())) {
-                    if (main != null) {
-                        FitImage("iso_premium", Modifier.align(Alignment.CenterHorizontally).padding(bottom = 14.dp)
-                            .size(200.dp).rise(0.08))
-                        OfferHeadline(main.trialDays, main.price, main.monthly,
-                            Modifier.padding(horizontal = 8.dp).rise(0.15), periodName = main.periodName)
-                    } else if (gaveUp) {
-                        Speech(tr("Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
-                    } else {
-                        CircularProgressIndicator(Modifier.align(Alignment.CenterHorizontally), color = Palette.brandBlue)
-                    }
+        Column(Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = 20.dp)
+            // Under the lower price, nothing of the first offer is read out.
+            .then(if (waiting || showExit) Modifier.clearAndSetSemantics {} else Modifier)) {
+            Row { OfferCloseButton(canClose) { close("main") } }
+            if (main != null) {
+                Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 6.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                    FitImage("iso_premium", Modifier.pop(0.05).size(80.dp))
+                    Text(tr("Unlock all of Bovary"), style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink,
+                        textAlign = TextAlign.Center, modifier = Modifier.rise(0.08).semantics { heading() })
+                    PremiumFeatures(stagger = 0.14)
+                }
+                // The price never scrolls away: the features do, above it.
+                PinnedOffer(main.trialDays, main.price, main.monthly, Modifier.rise(0.3), main.periodName)
+                Spacer(Modifier.height(8.dp))
+            } else {
+                Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
+                    if (gaveUp) Speech(tr("Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
+                    else CircularProgressIndicator(color = Palette.brandBlue)
                 }
             }
             // One plan only: the button buys the yearly plan of the offer, with its free days.
@@ -754,62 +422,34 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
             }
             OfferFooter(onRestore = ::restore)
         }
+        AnimatedVisibility(waiting, enter = fadeIn(tween(250)), exit = fadeOut(tween(300))) { AnotherOffer() }
+        AnimatedVisibility(showExit && discount != null, enter = slideInVertically(tween(400)) { it }, exit = fadeOut()) {
+            if (discount != null) {
+                LaunchedEffect(Unit) {
+                    Haptics.page()
+                    // The way out stays hidden for four seconds.
+                    delay(4_000)
+                    canDecline = true
+                }
+                WelcomeDiscount(price = discount.price, regular = main?.price, monthly = discount.monthly,
+                    percent = main?.let { discount.discount(it) } ?: 0, periodName = discount.periodName,
+                    trialDays = discount.trialDays, busy = busy, canClose = canDecline,
+                    onAccept = { buy(discount, "discount") }, onClose = { close("discount") }, onRestore = ::restore)
+            }
+        }
         if (busy) OfferBusy()
     }
     OfferAlert(message) { message = null }
+}
 
-    if (showExit && discount != null) {
-        ModalBottomSheet(onDismissRequest = { showExit = false }, sheetState = exitSheet, containerColor = Color.White,
-            shape = RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp)) {
-            TrialExitSheet(discount, main, busy,
-                onAccept = { buy(discount, "discount") },
-                onDecline = {
-                    Analytics.track("paywall_closed", mapOf("source" to "onboarding", "paywall" to "discount",
-                        "seconds" to seconds()))
-                    hide(exitSheet) {
-                        showExit = false
-                        onFinish()
-                    }
-                },
-                onRestore = ::restore)
-        }
+/** Bovary stops the member on the way out: another offer is coming. Every tap waits with her. */
+@Composable
+private fun AnotherOffer() {
+    Column(Modifier.fillMaxSize().background(Palette.cream).pressable(ripple = false) {}.systemBarsPadding()
+        .padding(horizontal = OnboardingLayout.side), horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(18.dp, Alignment.CenterVertically)) {
+        Mascot(150.dp, "gift2")
+        Text(tr("Wait, I have another offer for you!"), style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink,
+            textAlign = TextAlign.Center, modifier = Modifier.rise(0.1).semantics { liveRegion = LiveRegionMode.Assertive })
     }
-}
-
-// "Welcome discount": the lower price, with Bovary and a gift
-
-@Composable
-private fun TrialExitSheet(
-    offer: PlanQuote,
-    base: PlanQuote?,
-    busy: Boolean,
-    onAccept: () -> Unit,
-    onDecline: () -> Unit,
-    onRestore: () -> Unit,
-) {
-    LaunchedEffect(Unit) { Haptics.page() }
-    WelcomeDiscount(price = offer.price, regular = base?.price, monthly = offer.monthly,
-        percent = base?.let { offer.discount(it) } ?: 0, onAccept = onAccept, onClose = onDecline, onRestore = onRestore,
-        modifier = Modifier.navigationBarsPadding(), periodName = offer.periodName, busy = busy)
-}
-
-// Previews
-
-@Preview(showBackground = true)
-@Composable
-private fun TrialGiftPreview() {
-    TrialGiftPage(3) {}
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun TrialTimelinePreview() {
-    TrialTimelinePage(3, PlanQuote.previewMain) {}
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun TrialExitPreview() {
-    TrialExitSheet(PlanQuote.previewDiscount, PlanQuote.previewMain, busy = false, onAccept = {}, onDecline = {},
-        onRestore = {})
 }
