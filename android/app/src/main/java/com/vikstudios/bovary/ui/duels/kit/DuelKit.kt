@@ -142,7 +142,7 @@ fun Modifier.dsOptionCard(state: DSOptionState = DSOptionState.IDLE, radius: Dp 
 /** The big blue button of the duels, on its darker lip. The title is already translated; the caller picks the haptic. */
 @Composable
 fun DSPrimaryButton(title: String, modifier: Modifier = Modifier, fill: Color = DS.accent, foreground: Color = Color.White,
-                    enabled: Boolean = true, onClick: () -> Unit) {
+                    enabled: Boolean = true, icon: ImageVector? = null, onClick: () -> Unit) {
     val interaction = remember { MutableInteractionSource() }
     val pressed by interaction.collectIsPressedAsState()
     val drop by animateDpAsState(if (pressed) 3.dp else 0.dp, label = "press")
@@ -150,11 +150,14 @@ fun DSPrimaryButton(title: String, modifier: Modifier = Modifier, fill: Color = 
     Box(modifier.fillMaxWidth().graphicsLayer { alpha = if (enabled) 1f else 0.45f }) {
         Box(Modifier.matchParentSize().padding(top = 3.dp)
             .background(if (fill == DS.accent) Palette.blueDark else fill.copy(alpha = 0.75f), shape))
-        Text(title, style = sans(17, FontWeight.Bold), color = foreground, textAlign = TextAlign.Center, maxLines = 2,
-            overflow = TextOverflow.Ellipsis,
-            modifier = Modifier.padding(bottom = 3.dp).offset(y = drop).fillMaxWidth().clip(shape).background(fill)
-                .clickable(interaction, ripple(), enabled, role = Role.Button, onClick = onClick)
-                .padding(horizontal = 12.dp, vertical = 17.dp))
+        Row(Modifier.padding(bottom = 3.dp).offset(y = drop).fillMaxWidth().clip(shape).background(fill)
+            .clickable(interaction, ripple(), enabled, role = Role.Button, onClick = onClick)
+            .padding(horizontal = 12.dp, vertical = 17.dp),
+            Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
+            if (icon != null) Icon(icon, null, tint = foreground, modifier = Modifier.size(18.dp))
+            Text(title, style = sans(17, FontWeight.Bold), color = foreground, textAlign = TextAlign.Center, maxLines = 2,
+                overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+        }
     }
 }
 

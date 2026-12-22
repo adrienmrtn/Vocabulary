@@ -7,6 +7,7 @@ import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.Word
 import com.vikstudios.bovary.data.duels.DuelLeague
+import com.vikstudios.bovary.data.duels.DuelRecentMatch
 import com.vikstudios.bovary.ui.duels.kit.DuelFriendEntry
 
 /** A screen pushed above a tab's first screen, as a NavigationLink does on iOS. */
@@ -77,6 +78,8 @@ sealed interface Sheet {
 
     /** A duel between friends: open it with `DuelFriendPresenter.present`. */
     data class DuelFriendGame(val entry: DuelFriendEntry) : Sheet
+    /** A duel of the history, question by question (`DuelReviewStore.has` says which ones can be). */
+    data class DuelReview(val match: DuelRecentMatch) : Sheet
     data class DuelLeaguePreview(val league: DuelLeague, val reached: Boolean) : Sheet
 
     /** A friend link opened from outside: the request, ready to send. */
@@ -89,7 +92,7 @@ sealed interface Sheet {
     /** Covers the whole screen, as a `.fullScreenCover` on iOS, rather than sliding up as a card. */
     val fullScreen: Boolean 
         get() = when (this) {
-            is ExpressionStory, is LessonReader, is CuriosityAnswer, is LevelPlay, DuelGame, is DuelFriendGame,
+            is ExpressionStory, is LessonReader, is CuriosityAnswer, is LevelPlay, DuelGame, is DuelFriendGame, is DuelReview,
             is DuelLeaguePreview -> true
             else -> false
         }

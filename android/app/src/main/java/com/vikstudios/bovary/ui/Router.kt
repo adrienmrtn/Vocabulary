@@ -6,6 +6,7 @@ import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.OfferView
 import com.vikstudios.bovary.ui.duels.DuelFlowView
 import com.vikstudios.bovary.ui.duels.DuelFriendFlowView
+import com.vikstudios.bovary.ui.duels.DuelHistoryReview
 import com.vikstudios.bovary.ui.duels.social.AddFriendSheet
 import com.vikstudios.bovary.ui.duels.social.DuelLeaguePreview
 import com.vikstudios.bovary.ui.duels.social.DuelLeagueRoadView
@@ -131,6 +132,7 @@ fun SheetContent(sheet: Sheet) {
         Sheet.LeagueRules -> LeagueRulesSheet()
         Sheet.DuelGame -> DuelFlowView(close)
         is Sheet.DuelFriendGame -> DuelFriendFlowView(sheet.entry, close)
+        is Sheet.DuelReview -> DuelHistoryReview(sheet.match, close)
         is Sheet.DuelLeaguePreview -> DuelLeaguePreview(sheet.league, sheet.reached, close)
         is Sheet.FriendLink -> FriendLinkSheet(sheet.handle)
         Sheet.EditHandle -> EditHandleSheet()
