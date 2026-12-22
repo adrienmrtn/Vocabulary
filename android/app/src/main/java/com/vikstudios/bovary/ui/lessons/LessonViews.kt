@@ -88,7 +88,6 @@ import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.components.rise
-import com.vikstudios.bovary.ui.onboarding.split
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
