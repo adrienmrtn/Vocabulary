@@ -1,4 +1,4 @@
-package com.vikstudios.bovary.ui.screens
+package com.vikstudios.bovary.ui.practice
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
@@ -41,8 +41,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -51,6 +51,10 @@ import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.Catalog
+import com.vikstudios.bovary.data.GameMode
+import com.vikstudios.bovary.data.LevelKind
+import com.vikstudios.bovary.data.LevelQuestion
+import com.vikstudios.bovary.data.LevelQuestions
 import com.vikstudios.bovary.data.ReviewStore
 import com.vikstudios.bovary.data.Topic
 import com.vikstudios.bovary.data.Word
@@ -64,126 +68,14 @@ import com.vikstudios.bovary.ui.components.CardLabel
 import com.vikstudios.bovary.ui.components.ChoicePill
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.LockedTopicNotice
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
 import kotlin.math.ceil
 import kotlin.math.max
 import kotlin.math.min
-
-/** A mode is a set of rules laid over the same questions. */
-enum class GameMode(val id: String, val title: String, val rule: String, val kinds: List<QuestionKind>,
-                    /** The number of questions, for modes that end after a fixed count. */
-                    val questionLimit: Int?,
-                    /** The length in seconds, for modes played against the clock. */
-                    val timeLimit: Double?) {
-    SPRINT("sprint", "Sprint", "Ten questions, as fast as you can",
-        listOf(QuestionKind.MEANING, QuestionKind.GAP, QuestionKind.SYNONYM), 10, null),
-    RUSH("rush", "Rush", "As many right answers as you can in 60 seconds",
-        listOf(QuestionKind.TRUE_FALSE, QuestionKind.MEANING), null, 60.0),
-    PERFECTION("perfection", "Perfection", "Keep going until your first mistake",
-        listOf(QuestionKind.MEANING, QuestionKind.GAP, QuestionKind.SYNONYM), null, null),
-    SHUFFLE("shuffle", "Game shuffle", "Ten questions, a mix of all games",
-        listOf(QuestionKind.MEANING, QuestionKind.GAP, QuestionKind.SYNONYM, QuestionKind.TRUE_FALSE, QuestionKind.LISTEN), 10, null);
-
-    companion object {
-        fun of(id: String) = entries.firstOrNull { it.id == id } ?: SHUFFLE
-    }
-}
-
-enum class QuestionKind {
-    MEANING, GAP, SYNONYM, TRUE_FALSE, LISTEN;
-
-    /** The name iOS gives the same kind, for the analytics. */
-    val analyticsName: String
-        get() = when (this) {
-            MEANING -> "meaning"
-            GAP -> "gap"
-            SYNONYM -> "synonym"
-            TRUE_FALSE -> "trueFalse"
-            LISTEN -> "listen"
-        }
-}
-
-data class Question(
-    val kind: QuestionKind,
-    val word: Word,
-    val caption: String,
-    val prompt: String,
-    val options: List<String>,
-    val answer: String,
-    val serial: Long = System.nanoTime(),
-)
-
-/** Builds every question from the catalogue entry alone: no extra content needed. */
-object QuestionFactory {
-    fun make(kind: QuestionKind, word: Word, all: List<Word> = Catalog.all): Question {
-        when (kind) {
-            QuestionKind.GAP -> gap(word, all)?.let { return it }
-            QuestionKind.SYNONYM -> synonym(word, all)?.let { return it }
-            QuestionKind.TRUE_FALSE -> return trueFalse(word, all)
-            QuestionKind.LISTEN -> return Question(QuestionKind.LISTEN, word, "Which word did you hear?", "",
-                wordOptions(word, all), word.text)
-            QuestionKind.MEANING -> Unit
-        }
-        return Question(QuestionKind.MEANING, word, "Which word means this?", word.meaning, wordOptions(word, all), word.text)
-    }
-
-    /** Wrong answers: same part of speech and a close level, never a synonym of the right one. */
-    private fun distractors(word: Word, count: Int, all: List<Word>): List<Word> {
-        val others = all.filter { it != word && it.text !in word.synonyms }
-        val close = others.filter { it.partOfSpeech == word.partOfSpeech && kotlin.math.abs(it.level - word.level) <= 1 }
-        val pool = if (close.size >= count) close else others
-        return pool.shuffled().take(count)
-    }
-
-    private fun wordOptions(word: Word, all: List<Word>) =
-        (distractors(word, 3, all).map { it.text } + word.text).shuffled()
-
-    /** The example with the word blanked out, or null when the example does not hold it. */
-    fun blank(word: Word): String? {
-        var stem = word.text
-        if (stem.length > 4 && (stem.endsWith("e") || stem.endsWith("y"))) stem = stem.dropLast(1)
-        val pattern = Regex("\\b" + Regex.escape(stem) + "\\w*", RegexOption.IGNORE_CASE)
-        val match = pattern.find(word.example) ?: return null
-        return word.example.replaceRange(match.range, "_____")
-    }
-
-    private fun gap(word: Word, all: List<Word>): Question? {
-        val blanked = blank(word) ?: return null
-        return Question(QuestionKind.GAP, word, "Fill the gap", blanked, wordOptions(word, all), word.text)
-    }
-
-    private fun synonym(word: Word, all: List<Word>): Question? {
-        val target = word.synonyms.firstOrNull() ?: return null
-        val wrong = ArrayList<String>()
-        for (other in all.shuffled()) {
-            if (other == word) continue
-            val candidate = other.synonyms.firstOrNull() ?: continue
-            if (candidate != word.text && candidate !in word.synonyms && candidate !in wrong) wrong.add(candidate)
-            if (wrong.size == 3) break
-        }
-        if (wrong.size != 3) return null
-        return Question(QuestionKind.SYNONYM, word, "Closest in meaning to", word.text, (wrong + target).shuffled(), target)
-    }
-
-    private fun trueFalse(word: Word, all: List<Word>): Question {
-        val other = distractors(word, 1, all).firstOrNull()
-        val shown = (if (kotlin.random.Random.nextBoolean()) null else other) ?: word
-        return Question(QuestionKind.TRUE_FALSE, word, "True or false?", tr("“%@” means: %@", word.text, shown.meaning),
-            listOf("True", "False"), if (shown == word) "True" else "False")
-    }
-}
-
-object Game {
-    /**
-     * Whether a game on these words can ask at least one question. The wrong
-     * answers come from the whole catalogue, so one word is enough to play,
-     * as long as the catalogue can fill the four options of a question.
-     */
-    fun canPlay(pool: List<Word>?): Boolean = Catalog.all.size >= 4 && pool?.isEmpty() != true
-}
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 @Composable
 fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSlug: String?) {
@@ -195,7 +87,7 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
     val questionLimit = mode.questionLimit?.let { min(it, (pool ?: Catalog.all).size) }
     val scope = rememberCoroutineScope()
 
-    var question by remember { mutableStateOf<Question?>(null) }
+    var question by remember { mutableStateOf<LevelQuestion?>(null) }
     var queue by remember { mutableStateOf<List<Word>>(emptyList()) }
     var asked by remember { mutableIntStateOf(0) }
     var correct by remember { mutableIntStateOf(0) }
@@ -226,16 +118,16 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         if (queue.isEmpty()) queue = ReviewStore.pick(40, pool)
         val word = queue.firstOrNull() ?: run { finish(); return }
         queue = queue.drop(1)
-        val made = QuestionFactory.make(mode.kinds.random(), word)
+        val made = LevelQuestions.make(mode.kinds.filterNot { it.isQuote || it == LevelKind.MATCH }.ifEmpty { listOf(LevelKind.RIDDLE) }.random(), word, 4)
         picked = null
         askedAt = System.currentTimeMillis()
         question = made
-        if (made.kind == QuestionKind.LISTEN) Speaker.say(word.text)
+        if (made.kind == LevelKind.LISTEN) Speaker.say(word.text)
     }
 
     fun start() {
         // Nothing starts on a locked topic, or without a question to ask.
-        if (locked || !Game.canPlay(pool)) return
+        if (locked || !GameMode.canPlay(pool)) return
         asked = 0
         correct = 0
         elapsed = 0.0
@@ -253,11 +145,11 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
         picked = option
         asked++
         val right = option == current.answer
-        ReviewStore.record(current.word.text, right)
+        current.word?.let { ReviewStore.record(it.text, right) }
         Analytics.track("game_answer", mapOf(
-            "mode" to mode.id, "kind" to current.kind.analyticsName, "lemma" to current.word.text,
+            "mode" to mode.id, "kind" to current.kind.id, "lemma" to current.subject,
             "correct" to right, "ms" to (System.currentTimeMillis() - askedAt), "number" to asked,
-            "level" to current.word.level,
+            "level" to current.word?.level,
         ))
         if (right) {
             correct++
@@ -296,7 +188,7 @@ fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSl
     ScreenFrame(title) {
         when {
             locked -> LockedTopicNotice()
-            !Game.canPlay(pool) -> Text(tr("Nothing here yet"), style = serif(20, bold = false), color = Palette.muted,
+            !GameMode.canPlay(pool) -> Text(tr("Nothing here yet"), style = serif(20, bold = false), color = Palette.muted,
                 textAlign = TextAlign.Center, modifier = Modifier.align(Alignment.Center).padding(horizontal = 32.dp))
             finished -> Results(mode, correct, asked, elapsed, best, onAgain = { start() })
             else -> question?.let { current ->
@@ -342,19 +234,19 @@ private fun Status(mode: GameMode, limit: Int?, asked: Int, correct: Int, elapse
 }
 
 @Composable
-private fun QuestionCard(question: Question, picked: String?, choose: (String) -> Unit) {
+private fun QuestionCard(question: LevelQuestion, picked: String?, choose: (String) -> Unit) {
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        CardLabel(question.caption, Modifier.padding(top = 12.dp))
-        if (question.kind == QuestionKind.LISTEN) {
+        CardLabel(question.kind.label, Modifier.padding(top = 12.dp))
+        if (question.kind == LevelKind.LISTEN) {
             val label = tr("Play the word again")
             Box(Modifier.padding(vertical = 12.dp).size(96.dp).clip(CircleShape).background(Palette.brandBlue)
                 .semantics { contentDescription = label }
-                .pressable { Haptics.tap(); Speaker.say(question.word.text) }, contentAlignment = Alignment.Center) {
+                .pressable { Haptics.tap(); Speaker.say(question.word?.text.orEmpty()) }, contentAlignment = Alignment.Center) {
                 Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = Color.White, modifier = Modifier.size(40.dp))
             }
         } else {
-            Text(tr(question.prompt), style = serif(if (question.kind == QuestionKind.SYNONYM) 40 else 26), color = Palette.ink,
+            Text(question.prompt, style = serif(if (question.kind == LevelKind.SYNONYM) 40 else 26), color = Palette.ink,
                 textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(bottom = 12.dp))
         }
         question.options.forEach { option ->
@@ -371,7 +263,7 @@ private fun QuestionCard(question: Question, picked: String?, choose: (String) -
                 picked == option -> Palette.bad
                 else -> Palette.line
             }
-            ChoicePill(tr(option), Modifier.testTag("answer").pressable(enabled = picked == null) { choose(option) }, fill = fill, stroke = stroke) {
+            ChoicePill(option, Modifier.testTag("answer").pressable(enabled = picked == null) { choose(option) }, fill = fill, stroke = stroke) {
                 if (picked != null && isAnswer) {
                     Icon(Icons.Filled.CheckCircle, null, tint = Palette.good)
                 } else if (picked == option) {
@@ -389,7 +281,7 @@ private fun Results(mode: GameMode, correct: Int, asked: Int, elapsed: Double, b
         GameMode.SPRINT -> tr("right out of %@, in %@ seconds", "$asked", seconds)
         GameMode.RUSH -> tr("right answers in 60 seconds")
         GameMode.PERFECTION -> tr("in a row before your first mistake")
-        GameMode.SHUFFLE -> tr("right out of %@", "$asked")
+        else -> tr("right out of %@", "$asked")
     }
     Column(Modifier.fillMaxSize().padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 12.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {

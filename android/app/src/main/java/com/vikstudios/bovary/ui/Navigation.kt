@@ -2,9 +2,12 @@ package com.vikstudios.bovary.ui
 
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.snapshots.SnapshotStateList
+import com.vikstudios.bovary.data.Curiosity
 import com.vikstudios.bovary.data.Idiom
+import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.Word
-import com.vikstudios.bovary.ui.lessons.Lesson
+import com.vikstudios.bovary.data.duels.DuelLeague
+import com.vikstudios.bovary.ui.duels.kit.DuelFriendEntry
 
 /** A screen pushed above a tab's first screen, as a NavigationLink does on iOS. */
 sealed interface Screen {
@@ -21,6 +24,21 @@ sealed interface Screen {
     data object Language : Screen
     /** A game. `pool` names the words asked about; null is the whole catalogue. */
     data class Game(val mode: String, val title: String, val pool: List<String>? = null, val topic: String? = null) : Screen
+    /** What was already read, by kind ("words", "stories", "speeches", "quotes", "expressions", "curiosities"). */
+    data class ReadArchive(val kind: String) : Screen
+    /** The path of levels. */
+    data object Levels : Screen
+    /** The weekly league of readers. */
+    data object League : Screen
+    data object Medals : Screen
+    data object Statistics : Screen
+    data object Customize : Screen
+    data object AppIcon : Screen
+    data object DeleteAccount : Screen
+    data object Rate : Screen
+    /** The road of the thirty leagues of the duels. */
+    data object DuelLeagues : Screen
+    data class Friend(val userId: String, val handle: String) : Screen
 }
 
 /** What slides up over the app, as a `.sheet` does on iOS. */
@@ -40,8 +58,38 @@ sealed interface Sheet {
     /** A lesson of the feed, read from top to bottom. */
     data class LessonReader(val lesson: Lesson) : Sheet
 
+    /** The answer to a question of the feed or of Explore. */
+    data class CuriosityAnswer(val curiosity: Curiosity) : Sheet
+
+    /** The day's free answer is spent: what comes back at midnight, and the offer. */
+    data class StoryGate(val curiosity: Curiosity) : Sheet
+
+    /** A level of the path, played to its result. */
+    data class LevelPlay(val level: Int) : Sheet
+    data object GoalPicker : Sheet
+    data object LeagueRules : Sheet
+
+    /** A ranked duel, from the choice of the subject to the result and its review. */
+    data object DuelGame : Sheet
+
+    /** A duel between friends: open it with `DuelFriendPresenter.present`. */
+    data class DuelFriendGame(val entry: DuelFriendEntry) : Sheet
+    data class DuelLeaguePreview(val league: DuelLeague, val reached: Boolean) : Sheet
+
+    /** A friend link opened from outside: the request, ready to send. */
+    data class FriendLink(val handle: String) : Sheet
+    data object EditHandle : Sheet
+    data object AddFriend : Sheet
+    data object MyFriendCode : Sheet
+    data object ScanFriendCode : Sheet
+
     /** Covers the whole screen, as a `.fullScreenCover` on iOS, rather than sliding up as a card. */
-    val fullScreen: Boolean get() = this is ExpressionStory || this is LessonReader
+    val fullScreen: Boolean 
+        get() = when (this) {
+            is ExpressionStory, is LessonReader, is CuriosityAnswer, is LevelPlay, DuelGame, is DuelFriendGame,
+            is DuelLeaguePreview -> true
+            else -> false
+        }
 }
 
 /**
@@ -51,6 +99,9 @@ sealed interface Sheet {
  */
 object Nav {
     const val TABS = 5
+
+    /** The index of the Duels tab, where friend links lead. */
+    const val DUELS = 3
 
     val stacks: List<SnapshotStateList<Screen>> = List(TABS) { mutableStateListOf() }
 
@@ -78,6 +129,13 @@ object Nav {
             else -> return false
         }
         return true
+    }
+
+    /** Opens a tab on its first screen, with nothing over it. */
+    fun openTab(index: Int) {
+        sheets.clear()
+        popToRoot(index)
+        com.vikstudios.bovary.data.Settings.selectedTab.value = index
     }
 
     fun present(sheet: Sheet) {

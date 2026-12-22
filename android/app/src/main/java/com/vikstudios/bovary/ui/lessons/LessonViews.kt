@@ -22,7 +22,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
@@ -86,24 +85,28 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.data.Lesson
+import com.vikstudios.bovary.data.LessonProgress
+import com.vikstudios.bovary.data.LessonStep
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.FitText
+import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
-import com.vikstudios.bovary.ui.feed.FitText
 import com.vikstudios.bovary.ui.feed.feedBottomRoom
 import com.vikstudios.bovary.ui.hand
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 import kotlin.random.Random
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 // The page in the feed
 

@@ -1,4 +1,4 @@
-package com.vikstudios.bovary.ui.screens
+package com.vikstudios.bovary.billing
 
 import android.content.Intent
 import android.net.Uri
@@ -37,8 +37,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.analytics.Analytics
-import com.vikstudios.bovary.billing.Subscriptions
-import com.vikstudios.bovary.billing.TrialNotice
 import com.vikstudios.bovary.data.Days
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.tr

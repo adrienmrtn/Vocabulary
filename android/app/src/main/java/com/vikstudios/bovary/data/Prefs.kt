@@ -4,6 +4,10 @@ import android.content.Context
 import android.content.SharedPreferences
 import androidx.compose.runtime.MutableState
 import androidx.compose.runtime.mutableStateOf
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
+import kotlinx.serialization.json.Json
+import java.util.concurrent.ConcurrentHashMap
 
 /**
  * The app's settings, kept on the device like `UserDefaults` on iOS. The keys
@@ -12,6 +16,9 @@ import androidx.compose.runtime.mutableStateOf
  */
 object Prefs {
     private var preferences: SharedPreferences? = null
+
+    /** What unit tests write, where there are no preferences. */
+    private val memory = ConcurrentHashMap<String, Any>()
 
     fun init(context: Context) {
         if (preferences == null) {
@@ -22,23 +29,45 @@ object Prefs {
     /** Null only in unit tests, where nothing is saved. */
     val store: SharedPreferences? get() = preferences
 
-    fun string(key: String): String? = preferences?.getString(key, null)
-    fun putString(key: String, value: String?) {
-        preferences?.edit()?.apply { if (value == null) remove(key) else putString(key, value) }?.apply()
+    /** For tests: start again from nothing. */
+    fun clearMemory() = memory.clear()
+
+    private inline fun <reified T : Any> read(key: String, stored: SharedPreferences.() -> T): T? =
+        preferences?.let { if (it.contains(key)) it.stored() else null } ?: memory[key] as? T
+
+    private fun write(key: String, value: Any?, edit: SharedPreferences.Editor.() -> Unit) {
+        val store = preferences
+        if (store != null) store.edit().apply(edit).apply()
+        else if (value == null) memory.remove(key) else memory[key] = value
     }
 
-    fun int(key: String, default: Int): Int = preferences?.getInt(key, default) ?: default
-    fun putInt(key: String, value: Int) { preferences?.edit()?.putInt(key, value)?.apply() }
+    fun string(key: String): String? = read(key) { getString(key, "").orEmpty() }
+    fun putString(key: String, value: String?) =
+        write(key, value) { if (value == null) remove(key) else putString(key, value) }
 
-    fun long(key: String, default: Long): Long = preferences?.getLong(key, default) ?: default
-    fun putLong(key: String, value: Long) { preferences?.edit()?.putLong(key, value)?.apply() }
+    fun int(key: String, default: Int): Int = read(key) { getInt(key, default) } ?: default
+    fun putInt(key: String, value: Int) = write(key, value) { putInt(key, value) }
 
-    fun bool(key: String, default: Boolean): Boolean = preferences?.getBoolean(key, default) ?: default
-    fun putBool(key: String, value: Boolean) { preferences?.edit()?.putBoolean(key, value)?.apply() }
+    fun long(key: String, default: Long): Long = read(key) { getLong(key, default) } ?: default
+    fun putLong(key: String, value: Long) = write(key, value) { putLong(key, value) }
 
-    fun has(key: String): Boolean = preferences?.contains(key) == true
+    fun bool(key: String, default: Boolean): Boolean = read(key) { getBoolean(key, default) } ?: default
+    fun putBool(key: String, value: Boolean) = write(key, value) { putBoolean(key, value) }
 
-    fun remove(key: String) { preferences?.edit()?.remove(key)?.apply() }
+    // Lists of ids or days, one a line, and tables, as JSON.
+
+    fun list(key: String): List<String> = string(key)?.split('\n')?.filter { it.isNotEmpty() } ?: emptyList()
+    fun putList(key: String, value: Collection<String>) = putString(key, value.joinToString("\n"))
+
+    private val counts = MapSerializer(String.serializer(), Int.serializer())
+
+    fun intMap(key: String): Map<String, Int> =
+        string(key)?.let { runCatching { Json.decodeFromString(counts, it) }.getOrNull() } ?: emptyMap()
+    fun putIntMap(key: String, value: Map<String, Int>) = putString(key, Json.encodeToString(counts, value))
+
+    fun has(key: String): Boolean = preferences?.contains(key) ?: memory.containsKey(key)
+
+    fun remove(key: String) = write(key, null) { remove(key) }
 }
 
 /** An Int setting that Compose can watch. */

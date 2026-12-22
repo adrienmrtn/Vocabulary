@@ -32,6 +32,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.ui.Palette
 import kotlinx.coroutines.CoroutineScope

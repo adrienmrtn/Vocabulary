@@ -19,6 +19,9 @@ import java.util.UUID
 object UserStore {
     private const val STORAGE_KEY = "userState"
 
+    /** The collection the bookmark fills. Its name is data: it is shown through `tr`. */
+    const val SAVED_COLLECTION = "Saved"
+
     /** Every field is written, as the database functions expect. */
     val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; coerceInputValues = true }
 
@@ -32,6 +35,18 @@ object UserStore {
         state = Prefs.string(STORAGE_KEY)?.let {
             runCatching { json.decodeFromString<UserState>(it) }.getOrNull()
         } ?: UserState()
+    }
+
+    /** Everything the member did, read from the device at launch. */
+    fun loadAll() {
+        load()
+        ReviewStore.load()
+        MissedWords.load()
+        LevelStore.load()
+        Progression.load()
+        Lives.load()
+        League.load()
+        Rewards.load()
     }
 
     private fun commit(new: UserState) {
@@ -61,6 +76,7 @@ object UserStore {
         Analytics.track(if (removed) "favorite_removed" else "favorite_added",
             mapOf("lemma" to lemma, "count" to favorites.size))
         commit(state.copy(favorites = favorites))
+        Rewards.check()
     }
 
     // Collections
@@ -70,10 +86,24 @@ object UserStore {
     fun isSaved(lemma: String, collectionId: String) =
         state.collections.any { it.id == collectionId && lemma in it.words }
 
+    /** The bookmark button: adds to the "Saved" collection, or removes from every collection. */
+    fun toggleSaved(lemma: String) {
+        val saved = isSaved(lemma)
+        Analytics.track(if (saved) "saved_removed" else "saved_added", mapOf("lemma" to lemma))
+        val collections = when {
+            saved -> state.collections.map { it.copy(words = it.words - lemma) }
+            state.collections.any { it.name == SAVED_COLLECTION } -> {
+                val index = state.collections.indexOfFirst { it.name == SAVED_COLLECTION }
+                state.collections.mapIndexed { at, it -> if (at == index) it.copy(words = listOf(lemma) + it.words) else it }
+            }
+            else -> listOf(WordCollection(newId(), SAVED_COLLECTION, listOf(lemma))) + state.collections
+        }
+        commit(state.copy(collections = collections))
+    }
+
     /** Puts the word in one collection, or takes it out of it. */
     fun toggleSaved(lemma: String, collectionId: String) {
         val collection = state.collections.firstOrNull { it.id == collectionId } ?: return
-        // On iOS the bookmark adds to "Saved"; here it puts the word in a collection of the member's choice.
         Analytics.track(if (lemma in collection.words) "saved_removed" else "saved_added",
             mapOf("lemma" to lemma, "collection" to collection.name))
         val collections = state.collections.map { collection ->
@@ -100,8 +130,9 @@ object UserStore {
 
     fun renameCollection(id: String, name: String) {
         val trimmed = name.trim()
-        if (trimmed.isEmpty() || state.collections.none { it.id == id }) return
-        Analytics.track("collection_renamed", mapOf("name" to trimmed))
+        val before = state.collections.firstOrNull { it.id == id }?.name ?: return
+        if (trimmed.isEmpty()) return
+        Analytics.track("collection_renamed", mapOf("name" to trimmed, "before" to before))
         commit(state.copy(collections = state.collections.map { if (it.id == id) it.copy(name = trimmed) else it }))
     }
 
@@ -157,11 +188,15 @@ object UserStore {
         return if (today in state.activityDays) state else state.copy(activityDays = state.activityDays + today)
     }
 
-    fun wasActive(date: LocalDate) = dayString(date) in state.activityDays
+    /** Active that day, or kept in the streak by a freeze. */
+    fun wasActive(date: LocalDate) = dayString(date).let { it in state.activityDays || StreakFreeze.isFrozen(it) }
 
     /** Consecutive active days, counting back from today (or from yesterday if today has not started yet). */
     val streak: Int
-        get() = Streak.count(state.activityDays.toSet(), Days.today())
+        get() {
+            StreakFreeze.cover()
+            return Streak.count(state.activityDays.toSet() + StreakFreeze.frozen, Days.today())
+        }
 
     /** The last seven days, oldest first, for the streak row; the labels in the app's language. */
     val week: List<Pair<String, Boolean>>
@@ -237,6 +272,13 @@ object UserStore {
     fun wipe() {
         state = UserState()
         ReviewStore.replace(emptyMap())
+        LevelStore.reset()
+        Progression.reset()
+        Lives.reset()
+        ExpressionProgress.reset()
+        MissedWords.reset()
+        CuriosityProgress.reset()
+        FreeAllowance.reset()
         save()
     }
 }

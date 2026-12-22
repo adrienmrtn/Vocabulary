@@ -104,9 +104,10 @@ object Subscriptions {
     /**
      * Whether the member can still have the free trial (`trialEligible` on iOS).
      * Google Play only gives a free phase to those still eligible, so this is
-     * whether the yearly plan has one; true while the plans load.
+     * whether the yearly plan has one; true while the plans load. On a debug
+     * build the trial pages always show, even to a tester who used the trial.
      */
-    val trialEligible: Boolean get() = plan == null || trialDays != null
+    val trialEligible: Boolean get() = BuildConfig.DEBUG || plan == null || trialDays != null
 
     fun start(context: Context) {
         if (BuildConfig.REVENUECAT_KEY.isEmpty() || configured) return

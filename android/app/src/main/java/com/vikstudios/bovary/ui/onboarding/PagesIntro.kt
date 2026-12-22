@@ -6,7 +6,6 @@ import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
-import androidx.compose.animation.scaleIn
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
@@ -47,11 +46,11 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.LocalFireDepartment
-import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Icon
@@ -139,9 +138,9 @@ import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
-import kotlinx.coroutines.delay
 import java.text.NumberFormat
 import kotlin.math.roundToInt
+import kotlinx.coroutines.delay
 
 // Shared helpers of the onboarding pages.
 
@@ -869,7 +868,7 @@ private fun highlighted(sentence: String, word: String): AnnotatedString = build
     append(sentence)
     val start = sentence.indexOf(word, ignoreCase = true)
     if (start >= 0) {
-        addStyle(SpanStyle(background = Highlighter, fontWeight = FontWeight.Bold, fontFamily = Fonts.roboto),
+        addStyle(SpanStyle(background = Highlighter, fontWeight = FontWeight.Bold, fontFamily = Fonts.family),
             start, start + word.length)
     }
 }

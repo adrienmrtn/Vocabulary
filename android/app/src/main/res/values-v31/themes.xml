@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--
-        Android 12 and later draw their own splash before the app: the teal of
+        Android 12 and later draw their own splash before the app: the blue of
         the app's splash (SplashView), with the icon, so it flows into Bovary
-        on the same teal. The launch screen of iOS is that teal too.
+        on the same blue. The launch screen of iOS is that blue too.
     -->
     <style name="Theme.Bovary.Starting" parent="Theme.Bovary">
         <item name="android:windowBackground">@color/brand_blue</item>

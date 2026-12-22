@@ -1,4 +1,4 @@
-package com.vikstudios.bovary.ui.screens
+package com.vikstudios.bovary.ui.feed
 
 import android.content.Intent
 import androidx.compose.animation.core.Animatable
@@ -17,7 +17,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -25,39 +24,16 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.VerticalPager
 import androidx.compose.foundation.pager.rememberPagerState
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
-import androidx.compose.material.icons.automirrored.filled.Label
-import androidx.compose.material.icons.automirrored.filled.LibraryBooks
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material.icons.filled.AccountBalance
-import androidx.compose.material.icons.filled.AutoAwesome
-import androidx.compose.material.icons.filled.AutoFixHigh
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
-import androidx.compose.material.icons.filled.BusinessCenter
-import androidx.compose.material.icons.filled.Campaign
-import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
-import androidx.compose.material.icons.filled.Flight
-import androidx.compose.material.icons.filled.FormatQuote
-import androidx.compose.material.icons.filled.Forum
-import androidx.compose.material.icons.filled.History
-import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.Looks3
-import androidx.compose.material.icons.filled.LooksOne
-import androidx.compose.material.icons.filled.LooksTwo
 import androidx.compose.material.icons.filled.Palette
-import androidx.compose.material.icons.filled.Person
-import androidx.compose.material.icons.filled.Science
-import androidx.compose.material.icons.filled.Spa
 import androidx.compose.material.icons.filled.Tune
-import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.WorkspacePremium
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.Share
@@ -77,20 +53,16 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
-import androidx.compose.ui.text.AnnotatedString
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -102,10 +74,12 @@ import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.DiscountWindow
 import com.vikstudios.bovary.billing.Subscriptions
+import com.vikstudios.bovary.billing.TrialEndingBanner
 import com.vikstudios.bovary.data.Days
 import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.FeedFilter
 import com.vikstudios.bovary.data.FeedItem
+import com.vikstudios.bovary.data.LessonCatalog
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
@@ -116,31 +90,17 @@ import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
-import com.vikstudios.bovary.ui.Screen
-import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.Speaker
-import com.vikstudios.bovary.ui.ToolbarButton
-import com.vikstudios.bovary.ui.components.CardLabel
-import com.vikstudios.bovary.ui.components.card
+import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
-import com.vikstudios.bovary.ui.components.rise
-import com.vikstudios.bovary.ui.feed.Accents
-import com.vikstudios.bovary.ui.feed.ExpressionPage
-import com.vikstudios.bovary.ui.feed.FeedQuizPage
-import com.vikstudios.bovary.ui.feed.FeedSpacer
-import com.vikstudios.bovary.ui.feed.FitText
-import com.vikstudios.bovary.ui.feed.feedBottomRoom
-import com.vikstudios.bovary.ui.feed.feedTopRoom
-import com.vikstudios.bovary.ui.hand
-import com.vikstudios.bovary.ui.lessons.LessonCatalog
 import com.vikstudios.bovary.ui.lessons.LessonPage
 import com.vikstudios.bovary.ui.lessons.LessonPictures
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
-import kotlinx.coroutines.delay
 import kotlin.math.absoluteValue
+import kotlinx.coroutines.delay
 
 /** What the feed had on screen, kept while the member visits the other tabs. */
 private object FeedMemory {
@@ -258,25 +218,26 @@ private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPo
             FeedMemory.onLesson = item is FeedItem.OfLesson
             // The pictures of the pages that follow are fetched while this one is read.
             LessonPictures.prefetch(covers(items, page + 1).take(5))
-            when (item) {
+            when (val shown = item.base) {
                 is FeedItem.OfLesson -> {
-                    if (!first) Analytics.track("lesson_viewed", mapOf("id" to item.lesson.id))
+                    if (!first) Analytics.track("lesson_viewed", mapOf("id" to shown.lesson.id))
                     // A word shown as its lesson is still a word of the day.
-                    val index = words.indexOfFirst { it.text == item.lesson.id }
+                    val index = words.indexOfFirst { it.text == shown.lesson.id }
                     if (index >= 0) {
                         onPosition(index)
                         FeedViews.log(words[index], index)
                         if (!first) UserStore.markSeen(words[index].text)
                     }
                 }
-                is FeedItem.OfQuiz -> if (!first) Analytics.track("feed_quiz_viewed", mapOf("slot" to "${item.quiz.slot}"))
-                is FeedItem.OfIdiom -> if (!first) Analytics.track("expression_viewed", mapOf("id" to item.idiom.id))
+                is FeedItem.OfQuiz -> if (!first) Analytics.track("feed_quiz_viewed", mapOf("slot" to "${shown.quiz.slot}"))
+                is FeedItem.OfIdiom -> if (!first) Analytics.track("expression_viewed", mapOf("id" to shown.idiom.id))
                 is FeedItem.OfWord -> {
-                    val index = words.indexOf(item.word).coerceAtLeast(0)
+                    val index = words.indexOf(shown.word).coerceAtLeast(0)
                     onPosition(index)
-                    FeedViews.log(item.word, index)
-                    if (!first) UserStore.markSeen(item.word.text)
+                    FeedViews.log(shown.word, index)
+                    if (!first) UserStore.markSeen(shown.word.text)
                 }
+                is FeedItem.OfCuriosity, is FeedItem.Again -> Unit
             }
             first = false
         }
@@ -295,7 +256,7 @@ private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPo
             },
             contentAlignment = Alignment.Center,
         ) {
-            when (val item = items[index]) {
+            when (val item = items[index].base) {
                 is FeedItem.OfWord -> WordPage(item.word, theme)
                 is FeedItem.OfIdiom -> ExpressionPage(item.idiom, theme) { Nav.present(Sheet.ExpressionStory(item.idiom)) }
                 is FeedItem.OfQuiz -> FeedQuizPage(item.quiz, theme)
@@ -303,6 +264,7 @@ private fun Feed(items: List<FeedItem>, words: List<Word>, theme: AppTheme, onPo
                     lemma = item.lesson.id.takeIf { id -> words.any { it.text == id } }) {
                     Nav.present(Sheet.LessonReader(item.lesson))
                 }
+                is FeedItem.OfCuriosity, is FeedItem.Again -> Unit
             }
         }
     }
@@ -553,223 +515,5 @@ private fun PageAction(icon: ImageVector, label: String, tint: Color, pop: Boole
             scaleX = bounce.value
             scaleY = bounce.value
         })
-    }
-}
-
-// The feed's options
-
-/** The icon of a filter, by the name `FeedFilter` gives it. */
-fun filterIcon(name: String): ImageVector = when (name) {
-    "sparkles" -> Icons.Filled.AutoAwesome
-    "heart" -> Icons.Filled.FavoriteBorder
-    "person" -> Icons.Filled.Person
-    "megaphone" -> Icons.Filled.Campaign
-    "forum" -> Icons.Filled.Forum
-    "briefcase" -> Icons.Filled.BusinessCenter
-    "books" -> Icons.AutoMirrored.Filled.LibraryBooks
-    "science" -> Icons.Filled.Science
-    "leaf" -> Icons.Filled.Spa
-    "flight" -> Icons.Filled.Flight
-    "account_balance" -> Icons.Filled.AccountBalance
-    "one" -> Icons.Filled.LooksOne
-    "two" -> Icons.Filled.LooksTwo
-    "three" -> Icons.Filled.Looks3
-    "quote" -> Icons.Filled.FormatQuote
-    "heart_filled" -> Icons.Filled.Favorite
-    "eye_off" -> Icons.Filled.VisibilityOff
-    else -> Icons.AutoMirrored.Filled.Label
-}
-
-/** What the three dots open: the filters, then the history and the themes. */
-@Composable
-fun FeedSheet() {
-    ScreenFrame("Your feed", showBack = false, actions = { ToolbarButton("Done") { Nav.dismiss(Sheet.FeedOptions) } }) {
-        Column(
-            Modifier.fillMaxSize().verticalScroll(rememberScrollState())
-                .padding(horizontal = 20.dp).padding(top = 12.dp, bottom = 24.dp),
-            verticalArrangement = Arrangement.spacedBy(22.dp),
-        ) {
-            FilterChip(FeedFilter.everything, Modifier.rise(0.05))
-            FilterSection("By theme", FeedFilter.topics, Modifier.rise(0.1))
-            FilterSection("By level", FeedFilter.levels, Modifier.rise(0.15))
-            FilterSection("Yours", FeedFilter.personal, Modifier.rise(0.2))
-            // How hard the words are: the level the test found, or the member's choice.
-            Column(Modifier.rise(0.22), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                CardLabel("Difficulty of your words")
-                (0..3).chunked(2).forEach { pair ->
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        pair.forEach { DifficultyChip(it, Modifier.weight(1f)) }
-                    }
-                }
-            }
-            Column(Modifier.rise(0.25).card(20.dp)) {
-                LinkRow(Icons.Filled.History, "History") { Nav.push(Screen.History) }
-                Box(Modifier.padding(start = 52.dp).fillMaxWidth().height(1.dp).background(Palette.line))
-                LinkRow(Icons.Filled.Palette, "Themes") { Nav.push(Screen.Themes) }
-            }
-        }
-    }
-}
-
-@Composable
-private fun FilterSection(title: String, filters: List<FeedFilter>, modifier: Modifier) {
-    Column(modifier, verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        CardLabel(title)
-        filters.chunked(2).forEach { pair ->
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                pair.forEach { FilterChip(it, Modifier.weight(1f)) }
-                if (pair.size == 1) Spacer(Modifier.weight(1f))
-            }
-        }
-    }
-}
-
-@Composable
-private fun FilterChip(filter: FeedFilter, modifier: Modifier) {
-    val on = filter.id == Settings.feedFilter.value
-    val locked = filter.isLocked(Subscriptions.isPremium)
-    val shape = RoundedCornerShape(16.dp)
-    Row(
-        modifier.fillMaxWidth().heightIn(min = 52.dp).semantics { selected = on }.clip(shape)
-            .background(if (on) Palette.brandBlue else Color.White)
-            .border(1.5.dp, if (on) Color.Transparent else Palette.line, shape)
-            .pressable {
-                if (locked) {
-                    Haptics.tap()
-                    Nav.present(Sheet.Offer(source = "feed_options"))
-                } else {
-                    Haptics.select()
-                    Settings.feedFilter.value = filter.id
-                    Nav.dismiss(Sheet.FeedOptions)
-                }
-            }
-            .padding(horizontal = 14.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
-    ) {
-        Icon(filterIcon(filter.icon), null, tint = if (on) Color.White else Palette.brandBlue, modifier = Modifier.size(20.dp))
-        Text(tr(filter.name), style = sans(15, FontWeight.SemiBold), color = if (on) Color.White else Palette.ink,
-            maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
-        if (locked) Icon(Icons.Filled.Lock, null, tint = Palette.muted, modifier = Modifier.size(14.dp))
-    }
-}
-
-/** One level of difficulty, or "Automatic": the level found by the test. */
-@Composable
-private fun DifficultyChip(level: Int, modifier: Modifier) {
-    val on = Settings.wordDifficulty.value == level
-    val shape = RoundedCornerShape(16.dp)
-    Row(
-        modifier.fillMaxWidth().height(52.dp).semantics { selected = on }.clip(shape)
-            .background(if (on) Palette.brandBlue else Color.White)
-            .border(2.dp, if (on) Color.Transparent else Palette.line, shape)
-            .pressable {
-                Haptics.select()
-                Settings.wordDifficulty.value = level
-            }
-            .padding(horizontal = 14.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
-    ) {
-        Icon(if (level == 0) Icons.Filled.AutoFixHigh else filterIcon(listOf("one", "two", "three")[level - 1]), null,
-            tint = if (on) Color.White else Palette.brandBlue, modifier = Modifier.size(20.dp))
-        FitText(if (level == 0) tr("Automatic") else tr(WordDifficulty.name(level)), sans(15, FontWeight.Bold),
-            if (on) Color.White else Palette.ink, Modifier.weight(1f), minScale = 0.7f, textAlign = TextAlign.Start)
-    }
-}
-
-/** A row that opens another screen: an icon, a title, a chevron. */
-@Composable
-fun LinkRow(icon: ImageVector, title: String, trailing: String? = null, onClick: () -> Unit) {
-    Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).pressable(onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.width(24.dp).size(20.dp))
-        Text(tr(title), style = sans(16, FontWeight.Medium), color = Palette.ink, modifier = Modifier.weight(1f))
-        if (trailing != null) Text(trailing, style = sans(15), color = Palette.muted, maxLines = 1)
-        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
-    }
-}
-
-// A word in full
-
-/**
- * Everything about one word, as the "i" of the feed opens it: the word in
- * the middle, then an example, the synonyms and the word's story.
- */
-@Composable
-fun WordDetailView(word: Word) {
-    LaunchedEffect(word.text) { Analytics.screen("word_detail") }
-    Column(
-        Modifier.fillMaxSize().background(Color.White).verticalScroll(rememberScrollState())
-            .padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 28.dp),
-    ) {
-        val close = tr("Close")
-        Box(Modifier.size(44.dp).semantics { contentDescription = close }.clip(CircleShape).background(Palette.mist)
-            .pressable { Haptics.tap(); Nav.dismiss(Sheet.WordDetail(word)) }, contentAlignment = Alignment.Center) {
-            Icon(Icons.Filled.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp))
-        }
-        Column(Modifier.fillMaxWidth().offset(y = (-4).dp), horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            FitText(word.text, slab(44), Palette.ink, Modifier.fillMaxWidth())
-            if (word.pronunciation.isNotEmpty()) {
-                val listen = tr("Listen to %@", word.text)
-                Row(
-                    Modifier.height(34.dp).semantics { contentDescription = listen }.clip(CircleShape)
-                        .background(Palette.mint).pressable { Haptics.tap(); Speaker.say(word.text) }
-                        .padding(horizontal = 14.dp),
-                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    Text("/${word.pronunciation}/", style = sans(16), color = Palette.deepTeal, maxLines = 1,
-                        overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-                    Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = Palette.deepTeal, modifier = Modifier.size(17.dp))
-                }
-            }
-            Text(word.definition, style = sans(20).copy(lineHeight = 27.sp), color = Palette.ink,
-                textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp))
-        }
-        if (word.example.isNotEmpty()) {
-            DetailLabel("Example")
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("1.", style = sans(18, FontWeight.Bold), color = Palette.teal)
-                Text(highlighted(word.example, word.text), style = sans(18).copy(lineHeight = 25.sp), color = Palette.ink)
-            }
-        }
-        if (!word.quote.isNullOrEmpty()) {
-            DetailLabel("In literature")
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text("“${word.quote}”", style = hand(23).copy(lineHeight = 28.sp), color = Palette.deepTeal)
-                if (!word.quoteSource.isNullOrEmpty()) Text(tr("— %@", word.quoteSource), style = sans(14), color = Palette.muted)
-            }
-        }
-        if (word.synonyms.isNotEmpty()) {
-            DetailLabel("Synonyms")
-            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                word.synonyms.forEach { synonym ->
-                    Text(synonym, style = sans(16, FontWeight.Medium), color = Palette.deepTeal, maxLines = 1,
-                        modifier = Modifier.clip(CircleShape).background(Palette.mint)
-                            .padding(horizontal = 14.dp, vertical = 7.dp))
-                }
-            }
-        }
-        if (word.origin.isNotEmpty()) {
-            DetailLabel("Its story")
-            Text(word.origin, style = sans(18).copy(lineHeight = 25.sp), color = Accents.slate)
-        }
-    }
-}
-
-@Composable
-private fun DetailLabel(text: String) {
-    Text(tr(text).uppercase(Translations.language.locale), style = sans(13, FontWeight.Bold).copy(letterSpacing = 0.8.sp),
-        color = Palette.muted, modifier = Modifier.padding(top = 26.dp, bottom = 8.dp))
-}
-
-/** The example with the word in bold, wherever it appears. */
-private fun highlighted(sentence: String, word: String): AnnotatedString = buildAnnotatedString {
-    append(sentence)
-    val start = sentence.indexOf(word, ignoreCase = true)
-    if (word.isNotEmpty() && start >= 0) {
-        addStyle(SpanStyle(fontWeight = FontWeight.Bold), start, start + word.length)
     }
 }

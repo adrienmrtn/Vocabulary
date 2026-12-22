@@ -36,7 +36,6 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
@@ -48,9 +47,9 @@ const val SPLASH_MILLIS = 1400L
 const val SPLASH_FADE_MILLIS = 450
 
 /**
- * Shown at each launch while the app gets ready: Bovary on the teal ground,
+ * Shown at each launch while the app gets ready: Bovary on the blue of the icon,
  * with handwritten words drifting behind her, and the name. The system splash
- * before it is the same teal (themes.xml), so nothing flashes. As on iOS
+ * before it is the same blue (themes.xml), so nothing flashes. As on iOS
  * (SplashView in Rewards.swift).
  */
 @Composable
@@ -62,7 +61,7 @@ fun SplashView() {
     val drift by animateFloatAsState(if (shown) 1f else 0f, tween(2400), label = "drift")
     Box(Modifier.fillMaxSize().background(Palette.teal).clearAndSetSemantics { contentDescription = "Bovary" },
         contentAlignment = Alignment.Center) {
-        HandwrittenWords(Color(0xFF0045B5), modifier = Modifier.fillMaxSize().graphicsLayer {
+        HandwrittenWords(Color(0xFF4169BD), modifier = Modifier.fillMaxSize().graphicsLayer {
             translationY = (10f - 20f * drift) * density
         })
         Column(Modifier.padding(top = 40.dp).padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -81,7 +80,7 @@ fun SplashView() {
                     translationY = (1f - appear) * 12f * density
                 })
             Text(tr("Learn %@ words", Translations.language.displayName.uppercase(Translations.language.locale)),
-                style = sans(15).copy(letterSpacing = 0.4.sp), color = Color.White,
+                style = sans(15).tracked(0.4), color = Color.White,
                 modifier = Modifier.padding(top = 4.dp).graphicsLayer { alpha = appear.coerceIn(0f, 1f) })
         }
     }

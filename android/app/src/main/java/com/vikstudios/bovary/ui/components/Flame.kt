@@ -140,7 +140,7 @@ fun FlameView(day: Int, lit: Boolean = true, modifier: Modifier = Modifier) {
         }
         Text(
             "$day",
-            fontFamily = Fonts.alegreya, fontWeight = FontWeight.Bold, fontSize = (side * 0.24f).sp,
+            fontFamily = Fonts.family, fontWeight = FontWeight.Bold, fontSize = (side * 0.24f).sp,
             color = if (lit) Color.White else Color(0xFFA9B4C6),
             style = androidx.compose.ui.text.TextStyle(
                 shadow = Shadow(Color(0xFF9A2E00).copy(alpha = 0.9f * catch.coerceIn(0f, 1f)), Offset(0f, side * 0.03f), 0f)),

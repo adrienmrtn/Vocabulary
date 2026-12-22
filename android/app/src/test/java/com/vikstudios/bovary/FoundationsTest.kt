@@ -37,7 +37,7 @@ class FoundationsTest {
     @Test fun everyTranslationFileKeepsThePlaceholdersOfItsKey() {
         val folder = File("../../Bovary")
         val files = folder.listFiles { file -> file.name.startsWith("strings_") }.orEmpty()
-        assertEquals(24, files.size)
+        assertEquals("every language but English, the key itself", AppLanguage.entries.size - 1, files.size)
         for (file in files) {
             val table = Translations.parse(file.readText())
             for ((key, value) in table) {
@@ -53,7 +53,11 @@ class FoundationsTest {
         assertEquals(AppLanguage.PORTUGUESE_BRAZIL, AppLanguage.device(Locale.forLanguageTag("pt")))
         assertEquals(AppLanguage.NORWEGIAN, AppLanguage.device(Locale.forLanguageTag("nn-NO")))
         assertEquals(AppLanguage.HEBREW, AppLanguage.device(Locale("iw")))
-        assertEquals(AppLanguage.ENGLISH, AppLanguage.device(Locale.forLanguageTag("zh-CN")))
+        assertEquals(AppLanguage.CHINESE, AppLanguage.device(Locale.forLanguageTag("zh-CN")))
+        assertEquals(AppLanguage.KOREAN, AppLanguage.device(Locale.forLanguageTag("ko-KR")))
+        assertEquals(AppLanguage.SPANISH, AppLanguage.device(Locale.forLanguageTag("es-ES")))
+        assertEquals(AppLanguage.SPANISH_LATAM, AppLanguage.device(Locale.forLanguageTag("es-MX")))
+        assertEquals(AppLanguage.ENGLISH, AppLanguage.device(Locale.forLanguageTag("th-TH")))
         assertTrue(AppLanguage.ARABIC.isRightToLeft)
         assertFalse(AppLanguage.FRENCH.isRightToLeft)
     }
@@ -81,6 +85,8 @@ class FoundationsTest {
         val bundled = listOf(word("c"), word("a"), word("b"))
         val downloaded = listOf(word("z"), word("a"), word("b"), word("y"), word("c"))
         assertEquals(listOf("c", "a", "b", "y", "z"), WordPicker.orderLike(downloaded, bundled).map { it.text })
+        assertEquals("a shipped word missing online is kept", listOf("c", "a", "b", "z"),
+            WordPicker.orderLike(listOf(word("z"), word("b")), bundled).map { it.text })
     }
 
     @Test fun nineTopicsOutOfTenAreForSubscribers() {

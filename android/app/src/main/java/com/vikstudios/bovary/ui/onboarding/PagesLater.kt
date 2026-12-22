@@ -57,11 +57,11 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.TimePickerDefaults
-import androidx.compose.material3.SheetValue
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.runtime.Composable
@@ -144,7 +144,6 @@ import com.vikstudios.bovary.ui.onboarding.kit.ArcBottom
 import com.vikstudios.bovary.ui.onboarding.kit.FitText
 import com.vikstudios.bovary.ui.onboarding.kit.HandText
 import com.vikstudios.bovary.ui.onboarding.kit.Mascot
-import com.vikstudios.bovary.ui.onboarding.kit.MascotDisc
 import com.vikstudios.bovary.ui.onboarding.kit.OnboardingPage
 import com.vikstudios.bovary.ui.onboarding.kit.Slate
 import com.vikstudios.bovary.ui.onboarding.kit.SmallCaps
@@ -152,11 +151,11 @@ import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
 import java.time.LocalTime
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 /** The activity behind a Compose context, for sign-in and permission requests. */
 internal fun Context.findActivity(): Activity? {

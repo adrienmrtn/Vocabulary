@@ -1,6 +1,5 @@
-package com.vikstudios.bovary.ui.screens
+package com.vikstudios.bovary.ui.library
 
-import android.content.ComponentName
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
@@ -9,27 +8,29 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -39,25 +40,34 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.Catalog
-import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
-import com.vikstudios.bovary.data.VoiceOption
+import com.vikstudios.bovary.data.Word
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.AppTheme
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
-import com.vikstudios.bovary.ui.Speaker
-import com.vikstudios.bovary.ui.components.ChoiceMark
-import com.vikstudios.bovary.ui.components.ChoicePill
-import com.vikstudios.bovary.ui.components.PrimaryButton
-import com.vikstudios.bovary.ui.components.SectionLabel
+import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
+
+// Themes
+
+@Composable
+fun ThemesScreen() {
+    LaunchedEffect(Unit) { Analytics.screen("themes") }
+    ScreenFrame("Themes") {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            Text(tr("The theme colours the Words tab."), style = sans(15), color = Palette.muted)
+            ThemeGrid()
+        }
+    }
+}
 
 /**
  * The word-feed themes. On top, today's word dressed in the chosen theme: it
@@ -132,26 +142,5 @@ private fun Swatch(item: AppTheme, on: Boolean, modifier: Modifier, onClick: () 
         }
         Text(tr(item.name), style = sans(13, if (on) FontWeight.Bold else FontWeight.Medium),
             color = if (on) Palette.ink else Palette.muted, maxLines = 1)
-    }
-}
-
-/** The voices of the language learned; each one says a sentence when chosen. */
-@Composable
-fun VoiceList() {
-    var voice = Prefs.string(Speaker.VOICE_KEY) ?: Translations.language.defaultVoice
-    val current = androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(voice) }
-    voice = current.value
-    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        VoiceOption.all.forEach { option ->
-            val on = voice == option.id
-            ChoicePill(tr(option.name), Modifier.pressable {
-                Haptics.select()
-                Analytics.track("voice_changed", mapOf("voice" to option.id, "before" to voice))
-                current.value = option.id
-                Prefs.putString(Speaker.VOICE_KEY, option.id)
-                Speaker.say(tr("Flaubert searched for the right word."), option.id)
-            }, fill = if (on) Palette.blueTint else Color.White, stroke = if (on) Palette.brandBlue else Palette.line,
-                strokeWidth = if (on) 2.dp else 1.5.dp) { ChoiceMark(on) }
-        }
     }
 }

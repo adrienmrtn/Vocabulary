@@ -15,7 +15,6 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.gestures.draggable
@@ -28,7 +27,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -45,12 +43,12 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.BarChart
+import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.School
-import androidx.compose.material.icons.outlined.BarChart
+import androidx.compose.material.icons.outlined.EmojiEvents
 import androidx.compose.material.icons.outlined.GridView
 import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Person
@@ -60,18 +58,19 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -82,40 +81,60 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
-import com.vikstudios.bovary.billing.OfferView
+import androidx.lifecycle.compose.LifecycleStartEffect
+import com.vikstudios.bovary.data.League
+import com.vikstudios.bovary.data.Rewards
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.StreakFreeze
+import com.vikstudios.bovary.data.duels.DuelLinkInbox
+import com.vikstudios.bovary.data.duels.DuelLiveService
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.ui.components.FitText
+import com.vikstudios.bovary.ui.components.MedalBannerHost
 import com.vikstudios.bovary.ui.components.pressable
-import com.vikstudios.bovary.ui.feed.ExpressionStoryView
-import com.vikstudios.bovary.ui.feed.FitText
-import com.vikstudios.bovary.ui.lessons.LessonView
+import com.vikstudios.bovary.ui.duels.social.DuelInviteBannerHost
 import com.vikstudios.bovary.ui.onboarding.findActivity
-import com.vikstudios.bovary.ui.screens.AddWordSheet
-import com.vikstudios.bovary.ui.screens.FeedSheet
-import com.vikstudios.bovary.ui.screens.SaveToCollectionSheet
-import com.vikstudios.bovary.ui.screens.ScreenContent
-import com.vikstudios.bovary.ui.screens.TabRoot
-import com.vikstudios.bovary.ui.screens.WordDetailView
+import com.vikstudios.bovary.ui.profile.LeagueOutcomeView
 import kotlin.math.roundToInt
 
 private data class TabItem(val title: String, val on: ImageVector, val off: ImageVector)
 
 private val tabs = listOf(
     TabItem("Words", Icons.Filled.Home, Icons.Outlined.Home),
-    TabItem("Topics", Icons.Filled.GridView, Icons.Outlined.GridView),
+    TabItem("Explore", Icons.Filled.GridView, Icons.Outlined.GridView),
     TabItem("Practice", Icons.Filled.School, Icons.Outlined.School),
-    TabItem("Stats", Icons.Filled.BarChart, Icons.Outlined.BarChart),
+    TabItem("Duels", Icons.Filled.EmojiEvents, Icons.Outlined.EmojiEvents),
     TabItem("Profile", Icons.Filled.Person, Icons.Outlined.Person),
 )
 
 /** The room the floating tab bar takes above the system's navigation bar, kept free on every tab but the feed. */
 object TabBarLayout {
     val space = 76.dp
+}
+
+/** Whether the tab bar shows. A screen that needs the whole height hides it with `HidesTabBar()`. */
+object TabBarState {
+    private var hiders by mutableIntStateOf(0)
+    val visible: Boolean get() = hiders == 0
+
+    fun hide() {
+        hiders++
+    }
+
+    fun show() {
+        hiders = maxOf(0, hiders - 1)
+    }
+}
+
+/** While on screen, the tab bar steps aside. */
+@Composable
+fun HidesTabBar() = DisposableEffect(Unit) {
+    TabBarState.hide()
+    onDispose { TabBarState.show() }
 }
 
 /** The five tabs, each with its own stack of screens, and the sheets above them. */
@@ -132,14 +151,31 @@ fun MainTabs() {
     val feedRoot = tab == 0 && stack.isEmpty()
     val darkGround = feedRoot && AppTheme.at(Settings.theme.value).ground.luminance() < 0.5f
     SystemBarIcons(darkContent = !darkGround, darkNavigation = !darkGround)
-    val game = stack.lastOrNull() is Screen.Game
+    val whole = stack.lastOrNull() is Screen.Game || !TabBarState.visible
+
+    // What follows the app coming and going: the week's league, the medals, the friends' green dot.
+    LifecycleStartEffect(Unit) {
+        League.refresh()
+        StreakFreeze.refresh()
+        Rewards.check()
+        DuelLiveService.start()
+        onStopOrDispose { DuelLiveService.stop() }
+    }
+    // A friend link opened from outside: the Duels tab takes it.
+    val link = DuelLinkInbox.pending
+    LaunchedEffect(link) {
+        if (link == null) return@LaunchedEffect
+        DuelLinkInbox.pending = null
+        Nav.openTab(Nav.DUELS)
+        Nav.present(Sheet.FriendLink(link))
+    }
 
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         // A game fills the screen, above the gesture bar. The feed runs under the
         // floating bar, whose room each of its pages keeps free; every other
         // screen stops above it, so nothing is out of reach under it.
         val room = when {
-            game -> Modifier.navigationBarsPadding()
+            whole -> Modifier.navigationBarsPadding()
             feedRoot -> Modifier
             else -> Modifier.navigationBarsPadding().padding(bottom = TabBarLayout.space)
         }
@@ -164,7 +200,7 @@ fun MainTabs() {
         }
         // Since 1.0.2 the tabs are switched by a floating bar of Bovary's own.
         // A game fills the screen, as on iOS: the bar comes back with Done.
-        AnimatedVisibility(!game, Modifier.align(Alignment.BottomCenter),
+        AnimatedVisibility(!whole, Modifier.align(Alignment.BottomCenter),
             enter = slideInVertically(tween(250)) { it } + fadeIn(tween(250)),
             exit = slideOutVertically(tween(250)) { it } + fadeOut(tween(250))) {
             FloatingTabBar(tab) { index ->
@@ -177,6 +213,12 @@ fun MainTabs() {
             }
         }
         SheetHost()
+        League.outcome?.let { outcome ->
+            BackHandler { League.outcome = null }
+            Cover { LeagueOutcomeView(outcome) { League.outcome = null } }
+        }
+        MedalBannerHost(Modifier.align(Alignment.TopCenter))
+        DuelInviteBannerHost(Modifier.align(Alignment.TopCenter))
     }
 }
 
@@ -273,9 +315,15 @@ private fun SheetPanel(entry: Nav.SheetEntry) {
     }
 }
 
-/** A sheet that covers everything, as a `.fullScreenCover` does on iOS: the expression stories. */
+/** A sheet that covers everything, as a `.fullScreenCover` does on iOS: the stories, the lessons, the games. */
 @Composable
-private fun FullScreenPanel(entry: Nav.SheetEntry) {
+private fun FullScreenPanel(entry: Nav.SheetEntry) = Cover {
+    val screen = entry.stack.lastOrNull()
+    if (screen != null) ScreenContent(screen) else SheetContent(entry.sheet)
+}
+
+@Composable
+private fun Cover(content: @Composable () -> Unit) {
     val appear = remember { MutableTransitionState(false) }.apply { targetState = true }
     AnimatedVisibility(appear, enter = slideInVertically(tween(320)) { it } + fadeIn(tween(200)), exit = fadeOut()) {
         Box(
@@ -288,24 +336,8 @@ private fun FullScreenPanel(entry: Nav.SheetEntry) {
                 .navigationBarsPadding()
                 .imePadding(),
         ) {
-            CompositionLocalProvider(LocalInSheet provides true) {
-                SheetContent(entry.sheet)
-            }
+            CompositionLocalProvider(LocalInSheet provides true, content = content)
         }
-    }
-}
-
-@Composable
-private fun SheetContent(sheet: Sheet) {
-    when (sheet) {
-        is Sheet.WordDetail -> WordDetailView(sheet.word)
-        is Sheet.SaveToCollection -> SaveToCollectionSheet(sheet.lemma)
-        is Sheet.Offer -> OfferView(onContinue = { Nav.dismiss(sheet) }, discountFirst = sheet.discountFirst,
-            source = sheet.source)
-        Sheet.FeedOptions -> FeedSheet()
-        Sheet.AddWord -> AddWordSheet()
-        is Sheet.ExpressionStory -> ExpressionStoryView(sheet.idiom) { Nav.dismiss(sheet) }
-        is Sheet.LessonReader -> LessonView(sheet.lesson) { Nav.dismiss(sheet) }
     }
 }
 

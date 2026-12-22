@@ -44,6 +44,8 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.JsonArray
@@ -83,6 +85,9 @@ object Backend {
             install(Postgrest)
         }
     }
+
+    /** One sign-in at a time: two started together would make two anonymous accounts. */
+    private val signingIn = Mutex()
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var signedIn = false
@@ -163,7 +168,7 @@ object Backend {
      * An anonymous account, so data can be backed up before the member signs in
      * with Google. Needs "Anonymous sign-ins" enabled in the project.
      */
-    private suspend fun signInAnonymously() {
+    private suspend fun signInAnonymously() = signingIn.withLock {
         client.auth.sessionStatus.first { it !is SessionStatus.Initializing }
         if (client.auth.currentSessionOrNull() == null) {
             signedIn = try {
@@ -178,6 +183,16 @@ object Backend {
         }
         identifyPurchases()
     }
+
+    /** The id of the Supabase account of the moment, anonymous or not; null before the first sign-in. */
+    val userId: String? get() = client.auth.currentUserOrNull()?.id
+
+    /** For what cannot wait for the launch's own sign-in, such as the duels. */
+    suspend fun ensureSignedIn() = signInAnonymously()
+
+    /** Calls a function of the database and gives its answer as JSON text. Throws as Supabase does. */
+    suspend fun rpc(function: String, parameters: JsonObject = JsonObject(emptyMap())): String =
+        client.postgrest.rpc(function, parameters).data
 
     /** RevenueCat's webhook finds the Supabase account by this attribute, anonymous or not, as on iOS. */
     private fun identifyPurchases() {

@@ -10,7 +10,7 @@ import com.vikstudios.bovary.data.FeedQuiz
 import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.Word
-import com.vikstudios.bovary.ui.lessons.Lesson
+import com.vikstudios.bovary.data.Lesson
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -36,12 +36,14 @@ class FeedTest {
         assertTrue(onTopic < offTopic)
     }
 
-    @Test fun todaysWordOpensTheFeedWhenItFits() {
+    @Test fun todaysWordOpensTheFeedWhateverItsLevel() {
         val all = catalogue(90)
         val today = all[4]
         assertEquals(today, FeedFilter.everyday(all, 739_000, level = 0, topics = emptySet(), seen = emptySet(), today = today).first())
         val hard = FeedFilter.everyday(all, 739_000, level = 3, topics = emptySet(), seen = emptySet(), today = all[0])
-        assertTrue(hard.none { it.text == "word0" })
+        assertEquals("word0", hard.first().text)
+        assertTrue(hard.drop(1).all { it.level == 3 })
+        assertEquals(20, hard.size)
     }
 
     @Test fun aLevelWithTooFewWordsBorrowsFromTheOthers() {
@@ -74,6 +76,8 @@ class FeedTest {
                 is FeedItem.OfIdiom -> "e"
                 is FeedItem.OfQuiz -> if (it.quiz.kind == FeedQuiz.Kind.GUESS) "g" else "r"
                 is FeedItem.OfLesson -> "l"
+                is FeedItem.OfCuriosity -> "c"
+                is FeedItem.Again -> "+"
             }
         }
         assertEquals(listOf("w", "w", "g", "w", "w", "e", "w", "w", "r", "w", "w"), kinds)

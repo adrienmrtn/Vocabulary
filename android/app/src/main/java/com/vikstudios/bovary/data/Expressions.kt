@@ -1,7 +1,6 @@
 package com.vikstudios.bovary.data
 
 import androidx.compose.runtime.mutableStateOf
-import com.vikstudios.bovary.ui.lessons.Lesson
 import kotlinx.serialization.Serializable
 
 /**
@@ -92,7 +91,7 @@ object ExpressionProgress {
 
     /** A Compose state, so the feed's page says "Already read" once the story is closed. */
     private val readState by lazy {
-        mutableStateOf(Prefs.string(READ_KEY)?.split('\n')?.filter { it.isNotEmpty() }?.toSet() ?: emptySet())
+        mutableStateOf(Prefs.list(READ_KEY).toSet())
     }
 
     val read: Set<String> get() = readState.value
@@ -104,12 +103,23 @@ object ExpressionProgress {
         if (id in ids) return
         val updated = ids + id
         readState.value = updated
-        Prefs.putString(READ_KEY, updated.joinToString("\n"))
+        Prefs.putList(READ_KEY, updated)
+        League.add(30)
+        Rewards.check()
     }
 
     fun quizAnswered(right: Boolean) {
         if (!right) return
         Prefs.putInt(QUIZ_KEY, quizzesRight + 1)
+        League.add(15)
+        Rewards.check()
+    }
+
+    /** Forget it all, with the rest of the member's data. */
+    fun reset() {
+        readState.value = emptySet()
+        Prefs.remove(READ_KEY)
+        Prefs.remove(QUIZ_KEY)
     }
 }
 
@@ -172,77 +182,6 @@ data class FeedQuiz(val slot: Int, val word: Word, val kind: Kind) {
             val pool = if (fitting.size >= 10) fitting else unseen
             if (pool.isEmpty()) return null
             return pool[roll(pool.size)]
-        }
-    }
-}
-
-/** One page of the home feed. */
-sealed interface FeedItem {
-    val key: String
-
-    data class OfWord(val word: Word) : FeedItem {
-        override val key: String get() = word.text
-    }
-
-    data class OfIdiom(val idiom: Idiom) : FeedItem {
-        override val key: String get() = IDIOM_PREFIX + idiom.id
-    }
-
-    data class OfQuiz(val quiz: FeedQuiz) : FeedItem {
-        override val key: String get() = QUIZ_PREFIX + quiz.slot
-    }
-
-    /** A word or a great speech told with pictures. */
-    data class OfLesson(val lesson: Lesson) : FeedItem {
-        override val key: String get() = LESSON_PREFIX + lesson.id
-    }
-
-    companion object {
-        const val IDIOM_PREFIX = "idiom:"
-        const val QUIZ_PREFIX = "quiz:"
-        const val LESSON_PREFIX = "lesson:"
-
-        /**
-         * The feed of a language that has lessons, as on iOS: the words, each
-         * as its illustrated lesson when it has one, and a great speech after
-         * the third word, the ninth, the fifteenth. Never after the last word.
-         */
-        fun lessons(words: List<Word>, stories: List<Lesson>, told: (String) -> Lesson?): List<FeedItem> {
-            val result = mutableListOf<FeedItem>()
-            val pending = ArrayDeque(stories)
-            words.forEachIndexed { index, word ->
-                val lesson = told(word.text)
-                result.add(if (lesson != null) OfLesson(lesson) else OfWord(word))
-                val shown = index + 1
-                if (shown >= words.size) return@forEachIndexed
-                if (shown % 6 == 3) pending.removeFirstOrNull()?.let { result.add(OfLesson(it)) }
-            }
-            return result
-        }
-
-        /**
-         * The words, and after every second one something to play with, in
-         * turn: a new word to guess, an expression and its story, a question
-         * on a word seen a moment ago, another expression. Never after the last word.
-         */
-        fun layout(words: List<Word>, idioms: List<Idiom>, history: Set<String>): List<FeedItem> {
-            val result = mutableListOf<FeedItem>()
-            val pending = ArrayDeque(idioms)
-            val excluded = words.map { it.text }.toMutableSet().apply { addAll(history) }
-            words.forEachIndexed { index, word ->
-                result.add(OfWord(word))
-                val shown = index + 1
-                if (shown % 2 != 0 || shown >= words.size) return@forEachIndexed
-                when ((shown / 2 - 1) % 4) {
-                    0 -> FeedQuiz.fresh(index, excluded)?.let { fresh ->
-                        excluded.add(fresh.text)
-                        result.add(OfQuiz(FeedQuiz(index, fresh, FeedQuiz.Kind.GUESS)))
-                    }
-                    2 -> if (index >= 1) result.add(OfQuiz(FeedQuiz(index, words[index - 1], FeedQuiz.Kind.RECALL)))
-                    else -> pending.removeFirstOrNull()?.let { result.add(OfIdiom(it)) }
-                }
-            }
-            return result
         }
     }
 }
