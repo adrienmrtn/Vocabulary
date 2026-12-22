@@ -24,6 +24,8 @@ data class QuoteItem(
     val date: String,
     /** The lesson's hook and first paragraph: the story behind the words. */
     val story: String,
+    /** Where it was said and the work it comes from: "Paris · Le Cid, acte II". */
+    val origin: String = "",
 )
 
 /** The quotation lessons of the language being learned, turned into what a question needs. */
