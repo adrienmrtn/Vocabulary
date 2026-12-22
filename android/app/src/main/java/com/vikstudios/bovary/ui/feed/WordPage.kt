@@ -55,7 +55,7 @@ import kotlin.math.min
 
 /** A word that has no lesson: the drawing of its topic, its meaning, a sentence, and the way to its page. (`WordCard` on iOS.) */
 @Composable
-internal fun WordCard(word: Word, theme: AppTheme, hint: Boolean) {
+internal fun WordCard(word: Word, theme: AppTheme, hint: Boolean, allowed: () -> Boolean = { true }) {
     FeedCard(
         theme = theme,
         badge = if (Catalog.isWordOfTheDay(word.text)) FeedBadge(tr("Word of the day"), "obj_idea", Palette.sunYellow)
@@ -76,8 +76,10 @@ internal fun WordCard(word: Word, theme: AppTheme, hint: Boolean) {
             Rewards.noteShare()
         },
         open = {
-            Nav.present(Sheet.WordDetail(word))
-            Analytics.track("word_detail_opened", mapOf("lemma" to word.text, "source" to "feed"))
+            if (allowed()) {
+                Nav.present(Sheet.WordDetail(word))
+                Analytics.track("word_detail_opened", mapOf("lemma" to word.text, "source" to "feed"))
+            }
         },
     ) {
         val listen = tr("Listen to %@", word.text)

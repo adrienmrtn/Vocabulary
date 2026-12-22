@@ -3,6 +3,7 @@ package com.vikstudios.bovary.ui.feed
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -21,6 +22,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
@@ -50,8 +52,12 @@ import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.GlossaryNotes
 import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.ReadingFooter
+import com.vikstudios.bovary.ui.components.ReadingRoom
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.readingPassage
+import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
@@ -67,8 +73,7 @@ fun CuriosityAnswerView(curiosity: Curiosity, onClose: () -> Unit) {
     val chapters = curiosity.answer
     var shown by rememberSaveable(curiosity.id) { mutableIntStateOf(1) }
     val latest by rememberUpdatedState(shown)
-    val scroll = rememberScrollState()
-    val tops = remember { HashMap<Int, Float>() }
+    val scroll = rememberReadingScroll(top = 8.dp)
 
     DisposableEffect(curiosity.id) {
         val opened = System.currentTimeMillis()
@@ -78,45 +83,44 @@ fun CuriosityAnswerView(curiosity: Curiosity, onClose: () -> Unit) {
                 "seconds" to ((System.currentTimeMillis() - opened) / 1000).toInt()))
         }
     }
-    // A new chapter comes to the top of the page.
-    LaunchedEffect(shown) {
-        if (shown <= 1) return@LaunchedEffect
-        delay(150)
-        tops[shown - 1]?.let { scroll.animateScrollTo(it.toInt(), tween(500)) }
+
+    fun advance() {
+        Haptics.page()
+        if (scroll.readOn()) return
+        if (shown >= chapters.size) return onClose()
+        scroll.follow(shown)
+        shown += 1
+        if (shown >= chapters.size) {
+            CuriosityProgress.markRead(curiosity.id)
+            Analytics.track("curiosity_finished", mapOf("id" to curiosity.id))
+        }
     }
 
     GlossaryNotes { Column(Modifier.fillMaxSize().background(Palette.cream)) {
         StoryHeader(chapters.size, shown, onClose)
-        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)
-            .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 48.dp)) {
-            Column(Modifier.padding(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                TagPill(tr("Did you know?"), fill = Palette.blueTint)
-                Text(curiosity.question, style = slab(32).copy(lineHeight = 39.sp), color = Palette.ink,
-                    modifier = Modifier.semantics { heading() })
-            }
-            chapters.take(shown).forEachIndexed { index, chapter ->
-                ChapterCard(index + 1, chapter, Modifier.padding(bottom = 12.dp)
-                    .onGloballyPositioned { tops[index] = it.positionInParent().y })
-            }
-            if (shown >= chapters.size) {
-                After(curiosity, Modifier.padding(top = 6.dp).rise(), onClose)
-            } else {
-                PrimaryButton("Continue", Modifier.padding(top = 10.dp), haptic = false) {
-                    Haptics.page()
-                    shown += 1
-                    if (shown >= chapters.size) {
-                        CuriosityProgress.markRead(curiosity.id)
-                        Analytics.track("curiosity_finished", mapOf("id" to curiosity.id))
-                    }
+        Box(Modifier.weight(1f).fillMaxWidth()) {
+            Column(Modifier.fillMaxSize().verticalScroll(scroll.state)
+                .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = ReadingRoom),
+                verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Column(Modifier.padding(bottom = 10.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    TagPill(tr("Did you know?"), fill = Palette.blueTint)
+                    Text(curiosity.question, style = slab(32).copy(lineHeight = 39.sp), color = Palette.ink,
+                        modifier = Modifier.semantics { heading() })
                 }
+                chapters.take(shown).forEachIndexed { index, chapter ->
+                    key(index) { ChapterCard(index + 1, chapter, Modifier.readingPassage(index, scroll)) }
+                }
+                if (shown >= chapters.size) After(curiosity, Modifier.readingPassage(chapters.size, scroll))
             }
+            ReadingFooter(if (shown >= chapters.size && !scroll.moreBelow) "Done" else "Continue", scroll,
+                Modifier.align(Alignment.BottomCenter), ground = Palette.cream) { advance() }
         }
     } }
 }
 
 /** What to remember, the word the question is about, and the way out. */
 @Composable
-private fun After(curiosity: Curiosity, modifier: Modifier, onClose: () -> Unit) {
+private fun After(curiosity: Curiosity, modifier: Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(18.dp)) {
         if (curiosity.takeaway.isNotEmpty()) {
             Column(Modifier.fillMaxWidth().background(Palette.blueTint, RoundedCornerShape(20.dp)).padding(18.dp),
@@ -142,6 +146,5 @@ private fun After(curiosity: Curiosity, modifier: Modifier, onClose: () -> Unit)
                 Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Palette.muted, modifier = Modifier.size(24.dp))
             }
         }
-        PrimaryButton("Done") { onClose() }
     }
 }

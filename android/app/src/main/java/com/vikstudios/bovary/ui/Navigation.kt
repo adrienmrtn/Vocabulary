@@ -3,6 +3,7 @@ package com.vikstudios.bovary.ui
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.snapshots.SnapshotStateList
 import com.vikstudios.bovary.data.Curiosity
+import com.vikstudios.bovary.data.DailyLimit
 import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.Word
@@ -51,9 +52,11 @@ sealed interface Sheet {
     /**
      * The offer. With `discountFirst`, the lower price shows first while its 24 hours last.
      * `source` says where it was opened from, for the analytics. `pitch` is
-     * the key of the sentence that says what opens, for a gate that has one.
+     * the key of the sentence that says what opens, for a gate that has one, and
+     * `limit` the limit of the day that was reached.
      */
-    data class Offer(val discountFirst: Boolean = false, val source: String = "unknown", val pitch: String? = null) : Sheet
+    data class Offer(val discountFirst: Boolean = false, val source: String = "unknown", val pitch: String? = null,
+        val limit: DailyLimit? = null) : Sheet
     data object FeedOptions : Sheet
     data object AddWord : Sheet
     /** The story of an expression of the feed, told one chapter at a time. */
@@ -64,9 +67,6 @@ sealed interface Sheet {
 
     /** The answer to a question of the feed or of Explore. */
     data class CuriosityAnswer(val curiosity: Curiosity) : Sheet
-
-    /** The day's free answer is spent: what comes back at midnight, and the offer. */
-    data class StoryGate(val curiosity: Curiosity) : Sheet
 
     /** A level of the path, played to its result. */
     data class LevelPlay(val level: Int) : Sheet

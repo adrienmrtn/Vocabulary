@@ -285,13 +285,7 @@ appId: com.vikstudios.bovary
     file: common/page.yaml
     env:
       TEXT: ".*I also teach you the meaning of the expressions.*"
-      SHOT: "01_33_expressions_1"
-      BUTTON: "Continue"
-- runFlow:
-    file: common/page.yaml
-    env:
-      TEXT: ".*Ones you've surely heard.*"
-      SHOT: "01_34_expressions_2"
+      SHOT: "01_33_expressions"
       BUTTON: "Show me"
 - runFlow:
     file: common/demo_lesson.yaml

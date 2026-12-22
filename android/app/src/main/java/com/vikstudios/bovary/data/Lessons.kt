@@ -203,15 +203,16 @@ object LessonCatalog {
     fun today(day: Long = Days.todayOrdinal(), read: Set<String> = LessonProgress.read): List<Lesson> {
         val known = Catalog.all.map { it.text }.toSet()
         val (quoted, told) = all.filter { !it.isWord || it.id !in known }.partition { it.kind == Lesson.QUOTE }
-        // A quotation after every second speech, so a day brings both.
-        val quotes = ArrayDeque(quoted)
-        val lessons = told.flatMapIndexed { index, story ->
-            listOfNotNull(story, if (index % 2 == 1) quotes.removeFirstOrNull() else null)
-        } + quotes
-        if (lessons.size <= 1) return lessons
-        val shift = (day % lessons.size).toInt()
-        val turned = lessons.drop(shift) + lessons.take(shift)
-        return turned.filter { it.id !in read } + turned.filter { it.id in read }
+        fun turned(list: List<Lesson>): List<Lesson> {
+            if (list.size <= 1) return list
+            val shift = (day % list.size).toInt()
+            val turn = list.drop(shift) + list.take(shift)
+            return turn.filter { it.id !in read } + turn.filter { it.id in read }
+        }
+        // A speech opens the day, then a quotation, and so on: each day brings both.
+        val speeches = turned(told)
+        val quotes = turned(quoted)
+        return (0 until maxOf(speeches.size, quotes.size)).flatMap { listOfNotNull(speeches.getOrNull(it), quotes.getOrNull(it)) }
     }
 }
 

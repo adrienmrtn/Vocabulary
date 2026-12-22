@@ -195,12 +195,16 @@ class HabitTest {
         assertEquals(setOf("mot1", "mot2"), ReviewStore.due(today.plusDays(4)).map { it.text }.toSet())
     }
 
-    @Test fun oneAnswerAndFifteenPagesADay() {
-        assertTrue(FreeAllowance.mayOpenStory("a", premium = false))
-        FreeAllowance.openStory("a")
-        assertTrue(FreeAllowance.mayOpenStory("a", premium = false))
-        assertFalse(FreeAllowance.mayOpenStory("b", premium = false))
-        assertTrue(FreeAllowance.mayOpenStory("b", premium = true))
+    @Test fun oneCourseTwoWordsAndFifteenPagesADay() {
+        val course = FreeAllowance.Kind.COURSE
+        val word = FreeAllowance.Kind.WORD
+        assertTrue(FreeAllowance.open(course, "a", read = false))
+        assertTrue("open again the same day", FreeAllowance.open(course, "a", read = false))
+        assertFalse(FreeAllowance.open(course, "b", read = false))
+        assertTrue("read before", FreeAllowance.open(course, "b", read = true))
+        assertTrue(FreeAllowance.open(word, "a", read = false))
+        assertTrue(FreeAllowance.open(word, "b", read = false))
+        assertFalse(FreeAllowance.open(word, "c", read = false))
         val ids = (1..40).map { "p$it" }
         assertEquals(15, FreeAllowance.open(ids))
         ids.take(10).forEach { FreeAllowance.reached(it) }

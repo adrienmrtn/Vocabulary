@@ -35,6 +35,7 @@ import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.Curiosity
 import com.vikstudios.bovary.data.CuriosityCatalog
 import com.vikstudios.bovary.data.CuriosityProgress
+import com.vikstudios.bovary.data.DailyLimit
 import com.vikstudios.bovary.data.Days
 import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.ExpressionProgress
@@ -42,7 +43,9 @@ import com.vikstudios.bovary.data.FeedFilter
 import com.vikstudios.bovary.data.FeedItem
 import com.vikstudios.bovary.data.FreeAllowance
 import com.vikstudios.bovary.data.IntSetting
+import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.LessonCatalog
+import com.vikstudios.bovary.data.LessonProgress
 import com.vikstudios.bovary.data.Rewards
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.Translations
@@ -209,8 +212,8 @@ private class Pages(val items: List<FeedItem>, gated: Boolean) {
 private fun Feed(theme: AppTheme) {
     val memory = FeedMemory
     val items = memory.items
-    // A member without Premium, once the plans are known, so a subscriber never sees a gate while the app starts.
-    val gated = !Subscriptions.isPremium && Subscriptions.plansKnown
+    // A member without Premium, once that is known, so a subscriber never sees a gate while the app starts.
+    val gated = Subscriptions.gated
     val pages = remember(items, gated) { Pages(items, gated) }
     val latest by rememberUpdatedState(pages)
     val pager = rememberPagerState(memory.page.coerceIn(0, maxOf(0, pages.count - 1))) { latest.count }
@@ -222,8 +225,17 @@ private fun Feed(theme: AppTheme) {
     LaunchedEffect(pager) {
         var first = true
         snapshotFlow { pager.settledPage }.collect { page ->
-            land(latest[page], page, arriving = !first)
+            val arriving = !first
             first = false
+            val item = latest[page]
+            land(item, page, arriving)
+            if (item == null && arriving) {
+                // The gate settles, then the offer opens over it.
+                delay(500)
+                if (pager.settledPage == page && Subscriptions.gated) {
+                    Nav.present(Sheet.Offer(source = DailyLimit.FEED.source, limit = DailyLimit.FEED))
+                }
+            }
         }
     }
     // Back from a lesson, a story or an answer read to its end: the feed slides on to the next page by itself.
@@ -247,16 +259,18 @@ private fun Feed(theme: AppTheme) {
         val item = pages[index]
         when (val shown = item?.base) {
             null -> FeedGatePage(theme)
-            is FeedItem.OfWord -> WordCard(shown.word, theme, hint)
+            is FeedItem.OfWord -> WordCard(shown.word, theme, hint) { allowed(FreeAllowance.Kind.WORD, shown.word.text, read = false) }
             is FeedItem.OfIdiom -> ExpressionPage(shown.idiom, theme, hint) {
-                memory.open(item.key, Sheet.ExpressionStory(shown.idiom))
+                if (allowed(FreeAllowance.Kind.COURSE, shown.idiom.id, shown.idiom.id in ExpressionProgress.read)) {
+                    memory.open(item.key, Sheet.ExpressionStory(shown.idiom))
+                }
             }
             is FeedItem.OfCuriosity -> CuriosityPage(shown.curiosity, theme, hint) {
-                reveal(shown.curiosity, item.key, premium = !gated)
+                reveal(shown.curiosity, item.key)
             }
             is FeedItem.OfLesson -> LessonPage(shown.lesson, theme, hint = hint,
                 lemma = shown.lesson.id.takeIf { shown.lesson.isWord && Catalog.word(it) != null }) {
-                memory.open(item.key, Sheet.LessonReader(shown.lesson))
+                if (allowed(shown.lesson)) memory.open(item.key, Sheet.LessonReader(shown.lesson))
             }
             is FeedItem.Again -> Unit
         }
@@ -314,17 +328,25 @@ private fun readToItsEnd(sheet: Sheet): Boolean = when (sheet) {
     else -> false
 }
 
+/** Whether this may be opened today. When the day's count is spent, the offer opens in its place. */
+internal fun allowed(kind: FreeAllowance.Kind, id: String, read: Boolean): Boolean {
+    if (!Subscriptions.gated || FreeAllowance.open(kind, id, read)) return true
+    Analytics.track("gate_shown", mapOf("gate" to "limit", "kind" to kind.name.lowercase(), "id" to id))
+    Nav.present(Sheet.Offer(source = kind.limit.source, limit = kind.limit))
+    return false
+}
+
+/** The same for a lesson: a word is a word, everything else a course. */
+internal fun allowed(lesson: Lesson): Boolean = allowed(
+    if (lesson.isWord) FreeAllowance.Kind.WORD else FreeAllowance.Kind.COURSE, lesson.id, lesson.id in LessonProgress.read)
+
 /**
  * Opens the answer to a question: the lesson that tells it when the language
- * has one, the answer's own chapters otherwise. Without Premium, one new
- * answer a day.
+ * has one, the answer's own chapters otherwise. Without Premium, it is the
+ * day's one course.
  */
-private fun reveal(curiosity: Curiosity, page: String, premium: Boolean) {
-    if (!FreeAllowance.mayOpenStory(curiosity.id, premium)) {
-        Nav.present(Sheet.StoryGate(curiosity))
-        return
-    }
-    FreeAllowance.openStory(curiosity.id)
+private fun reveal(curiosity: Curiosity, page: String) {
+    if (!allowed(FreeAllowance.Kind.COURSE, curiosity.id, curiosity.id in CuriosityProgress.read)) return
     val told = curiosity.story
     if (told != null) CuriosityProgress.markRead(curiosity.id)
     FeedMemory.open(page, if (told != null) Sheet.LessonReader(told) else Sheet.CuriosityAnswer(curiosity))

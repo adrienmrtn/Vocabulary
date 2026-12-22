@@ -87,6 +87,13 @@ object Subscriptions {
     var plansKnown by mutableStateOf(false)
         private set
 
+    /** RevenueCat has said whether the member subscribes (kept from the last launch when offline). */
+    var statusKnown by mutableStateOf(false)
+        private set
+
+    /** A member without Premium, once that is known: the free day has its limits. */
+    val gated: Boolean get() = !isPremium && (statusKnown || plansKnown)
+
     private var configured = false
 
     /** Whether a lower price exists, for the crown's countdown and the offer shown on closing. */
@@ -266,6 +273,7 @@ object Subscriptions {
         }
         Prefs.putString(Analytics.PREMIUM_STATUS_KEY, status)
         isPremium = active
+        statusKnown = true
         // Named as on iOS ("trial"); read by name, as the period above.
         trialEndsAt = entitlement?.takeIf { active && period == "trial" && it.willRenew }?.expirationDate?.time
     }

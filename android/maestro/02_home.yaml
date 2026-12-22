@@ -205,5 +205,6 @@ appId: com.vikstudios.bovary
           id: "feed_open"
       - waitForAnimationToEnd
       - runFlow: common/anr.yaml
+      # The day's one course was the expression: the offer opens in its place.
       - takeScreenshot: 02_23_answer
       - back

@@ -21,7 +21,6 @@ import com.vikstudios.bovary.ui.explore.TopicsView
 import com.vikstudios.bovary.ui.feed.CuriosityAnswerView
 import com.vikstudios.bovary.ui.feed.ExpressionStoryView
 import com.vikstudios.bovary.ui.feed.FeedSheet
-import com.vikstudios.bovary.ui.feed.StoryGateSheet
 import com.vikstudios.bovary.ui.feed.WordDetailView
 import com.vikstudios.bovary.ui.feed.WordsView
 import com.vikstudios.bovary.ui.lessons.LessonView
@@ -121,13 +120,12 @@ fun SheetContent(sheet: Sheet) {
         is Sheet.WordDetail -> WordDetailView(sheet.word)
         is Sheet.SaveToCollection -> SaveToCollectionSheet(sheet.lemma)
         is Sheet.Offer -> OfferView(onContinue = close, discountFirst = sheet.discountFirst, source = sheet.source,
-            pitch = sheet.pitch)
+            pitch = sheet.pitch, limit = sheet.limit)
         Sheet.FeedOptions -> FeedSheet()
         Sheet.AddWord -> AddWordSheet()
         is Sheet.ExpressionStory -> ExpressionStoryView(sheet.idiom, close)
         is Sheet.LessonReader -> LessonView(sheet.lesson, close)
         is Sheet.CuriosityAnswer -> CuriosityAnswerView(sheet.curiosity, close)
-        is Sheet.StoryGate -> StoryGateSheet(sheet.curiosity)
         is Sheet.LevelPlay -> LevelPlayView(sheet.level, close)
         Sheet.GoalPicker -> GoalPickerSheet()
         Sheet.LeagueRules -> LeagueRulesSheet()

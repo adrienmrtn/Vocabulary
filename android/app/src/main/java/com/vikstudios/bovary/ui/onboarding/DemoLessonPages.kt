@@ -69,7 +69,9 @@ import com.vikstudios.bovary.ui.components.WordPieces
 import com.vikstudios.bovary.ui.components.hasNotePicture
 import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.components.pop
+import com.vikstudios.bovary.ui.components.readingPassage
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.feed.EmmaPose
@@ -90,7 +92,7 @@ import kotlinx.coroutines.launch
 // The two lessons to try (`LessonDemoPage` and `ExpressionDemoPage` on iOS):
 // a word of the test, then an expression. Silent: no voice reads them.
 
-/** The word and what it means, where it comes from, its story, how to use it, then praise. */
+/** The word and what it means, the pieces it is made of, its story, then praise. */
 @Composable
 internal fun WordDemoLesson(word: String, next: () -> Unit) {
     val demo = remember(word) { WordDemo.of(word) }
@@ -99,30 +101,25 @@ internal fun WordDemoLesson(word: String, next: () -> Unit) {
         LaunchedEffect(Unit) { next() }
         return
     }
+    // What the member read about where the word comes from: its pieces, or a few lines without them.
+    val origin = remember(demo) { if (demo.parts.isEmpty()) listOf(demo.etymology) else demo.parts.map { it.note } }
     val passages = remember(demo) {
         buildList<@Composable () -> Unit> {
             add {
                 DemoTitleCard { FitText(demo.word, slab(40), Palette.ink, smallest = 0.5f, textAlign = TextAlign.Center) }
-                DemoFact("What it means", "obj_openbook", demo.definition, Palette.blueTint, 0.25)
-                demo.example?.let { DemoExample(it, 0.4) }
+                DemoFact("What it means", "obj_openbook", demo.definition, Palette.blueTint)
             }
             add {
                 DemoHeading("Where it comes from")
                 if (demo.parts.isNotEmpty()) WordPieces(demo.parts, demo.join)
-                DemoFact(null, "obj_quill", demo.etymology.orEmpty(), Palette.mist, 0.35)
-                GlossaryHint(listOf(demo.etymology) + demo.parts.map { it.note }, Modifier.rise(0.45))
+                else DemoFact(null, "obj_quill", demo.etymology.orEmpty(), Palette.mist)
+                GlossaryHint(origin)
             }
             add {
                 DemoHeading("The story behind it")
-                if (hasNotePicture(demo.image)) CaptionedPicture(demo.image.orEmpty(), demo.imageCaption, Modifier.rise(0.1))
+                if (hasNotePicture(demo.image)) CaptionedPicture(demo.image.orEmpty(), demo.imageCaption)
                 else WordCover(demo.word)
-                DemoStory(demo.story.orEmpty(), before = listOf(demo.etymology) + demo.parts.map { it.note })
-            }
-            if (demo.hasUsage) add {
-                DemoHeading("How to use it")
-                if (demo.synonyms.isNotEmpty()) DemoWords("Close in meaning", demo.synonyms, 0.12)
-                demo.antonym?.let { DemoWords("The opposite", listOf(it), 0.22) }
-                demo.tip?.let { DemoFact("Good to know", "obj_quill", it, Palette.mist, 0.32) }
+                DemoStory(demo.story.orEmpty(), before = origin)
             }
         }
     }
@@ -135,7 +132,7 @@ internal fun WordDemoLesson(word: String, next: () -> Unit) {
     }
 }
 
-/** An expression, told like the lesson on a word. */
+/** An expression, in two taps: what it means, then where it comes from. */
 @Composable
 internal fun ExpressionDemoLesson(next: () -> Unit) {
     val demo = remember { IdiomDemo.current }
@@ -151,27 +148,14 @@ internal fun ExpressionDemoLesson(next: () -> Unit) {
                     FitImage("obj_bubble", Modifier.size(46.dp))
                     Text(quoted, style = slab(30).copy(lineHeight = 37.sp), color = Palette.ink, textAlign = TextAlign.Center)
                 }
-                DemoFact("What it means", "obj_openbook", demo.meaning, Palette.blueTint, 0.25)
-                // The question its story opens with, when the catalogue tells it too.
-                val hook = remember { ExpressionCatalog.all.firstOrNull { it.expression.equals(demo.expression, ignoreCase = true) }?.hook }
-                if (!hook.isNullOrEmpty()) Box(Modifier.rise(0.45)) { EmmaSays(EmmaPose.THINK, hook, 120.dp) }
+                DemoFact("What it means", "obj_openbook", demo.meaning, Palette.blueTint)
             }
-            if (demo.origin != null) add {
+            if (demo.origin != null || demo.parts.isNotEmpty()) add {
                 DemoHeading("Where it comes from")
+                if (hasNotePicture(demo.image)) CaptionedPicture(demo.image.orEmpty(), demo.imageCaption, maxHeight = 220.dp)
                 if (demo.parts.isNotEmpty()) WordPieces(demo.parts, demo.join)
-                DemoFact(null, "obj_quill", demo.origin, Palette.mist, 0.4)
-                GlossaryHint(listOf(demo.origin) + demo.parts.map { it.note }, Modifier.rise(0.5))
-            }
-            if (demo.story != null) add {
-                DemoHeading("The story behind it")
-                if (hasNotePicture(demo.image)) CaptionedPicture(demo.image.orEmpty(), demo.imageCaption, Modifier.rise(0.1))
-                else FitImage("obj_lorgnette", Modifier.rise(0.1).fillMaxWidth().height(110.dp))
-                DemoStory(demo.story, before = listOf(demo.origin) + demo.parts.map { it.note })
-            }
-            if (demo.example != null || demo.tip != null) add {
-                DemoHeading("How to use it")
-                demo.example?.let { DemoExample(it, 0.12) }
-                demo.tip?.let { DemoFact("Good to know", "obj_idea", it, Palette.mist, 0.25) }
+                else DemoFact(null, "obj_quill", demo.origin.orEmpty(), Palette.mist)
+                GlossaryHint(if (demo.parts.isEmpty()) listOf(demo.origin) else demo.parts.map { it.note })
             }
         }
     }
@@ -193,26 +177,17 @@ internal fun ExpressionDemoLesson(next: () -> Unit) {
 private fun DemoReading(tag: String, passages: List<@Composable () -> Unit>, praise: @Composable () -> Unit, done: () -> Unit) {
     var revealed by rememberSaveable { mutableIntStateOf(1) }
     var cheering by rememberSaveable { mutableStateOf(false) }
-    val scroll = rememberScrollState()
-    val tops = remember { HashMap<Int, Float>() }
-    val scope = rememberCoroutineScope()
-    var viewport by remember { mutableIntStateOf(0) }
+    val scroll = rememberReadingScroll(top = 18.dp)
 
     fun advance() {
+        if (scroll.readOn()) return Haptics.page()
         if (revealed >= passages.size) {
             cheering = true
             return
         }
         Haptics.page()
-        val target = revealed
+        scroll.follow(revealed)
         revealed += 1
-        // Once the passage is in the page, bring it up, the end of the one before still in sight.
-        scope.launch {
-            repeat(2) { withFrameNanos { } }
-            val top = ((tops[target] ?: return@launch) - viewport * 0.14f).roundToInt().coerceAtLeast(0)
-            if (reducedMotion) scroll.scrollTo(top)
-            else scroll.animateScrollTo(top, spring(dampingRatio = 0.84f, stiffness = 130f))
-        }
     }
 
     Crossfade(cheering, animationSpec = tween(250), label = "bravo") { over ->
@@ -230,22 +205,18 @@ private fun DemoReading(tag: String, passages: List<@Composable () -> Unit>, pra
             }
         } else GlossaryNotes {
             Column(Modifier.fillMaxSize()) {
-                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().onSizeChanged { viewport = it.height }) {
-                    // Room under the last passage, so it can rise on the page.
-                    val room = if (revealed > 1) maxHeight * 0.86f else OnboardingLayout.gap
-                    Column(Modifier.fillMaxSize().verticalScroll(scroll)
-                        .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, top = 18.dp, bottom = room),
-                        Arrangement.spacedBy(30.dp)) {
-                        passages.take(revealed).forEachIndexed { index, passage ->
-                            Column(Modifier.fillMaxWidth().onGloballyPositioned { tops[index] = it.positionInParent().y }.rise(),
-                                Arrangement.spacedBy(16.dp)) {
-                                if (index == 0) TagPill(tr(tag))
-                                passage()
-                            }
+                Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll.state)
+                    .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, top = 18.dp, bottom = 32.dp),
+                    Arrangement.spacedBy(30.dp)) {
+                    passages.take(revealed).forEachIndexed { index, passage ->
+                        Column(Modifier.readingPassage(index, scroll), Arrangement.spacedBy(16.dp)) {
+                            if (index == 0) TagPill(tr(tag))
+                            passage()
                         }
                     }
                 }
-                OnboardingFooter(if (revealed >= passages.size) "Finish" else "Continue", onClick = { advance() })
+                OnboardingFooter(if (revealed >= passages.size && !scroll.moreBelow) "Finish" else "Continue",
+                    onClick = { advance() })
             }
         }
     }
@@ -261,15 +232,14 @@ private fun DemoTitleCard(content: @Composable () -> Unit) {
 
 @Composable
 private fun DemoHeading(key: String) {
-    Text(tr(key), style = slab(26), color = Palette.ink, modifier = Modifier.rise(0.02).semantics { heading() })
+    Text(tr(key), style = slab(26), color = Palette.ink, modifier = Modifier.semantics { heading() })
 }
 
 /** The story, and the line that says its underlined words answer a tap. */
 @Composable
 private fun DemoStory(text: String, before: List<String?>) {
-    Text(remember(text) { Glossary.link(LessonText.styled(text)) }, style = sans(19).copy(lineHeight = 28.sp), color = Palette.ink,
-        modifier = Modifier.rise(0.25))
-    GlossaryHint(listOf(text), Modifier.rise(0.35), before)
+    Text(remember(text) { Glossary.link(LessonText.styled(text)) }, style = sans(19).copy(lineHeight = 28.sp), color = Palette.ink)
+    GlossaryHint(listOf(text), before = before)
 }
 
 /** The picture of the catalogue's lesson on the word, when there is one. */
@@ -280,45 +250,19 @@ private fun WordCover(word: String) {
     }
     val step = lesson?.steps?.firstOrNull { it.type == "image" }
     val picture = step?.asset ?: lesson?.cover
-    if (picture.isNullOrEmpty()) return FitImage("obj_book", Modifier.rise(0.1).fillMaxWidth().height(120.dp))
-    LessonPicture(picture, Modifier.rise(0.1).fillMaxWidth().height(250.dp).clip(RoundedCornerShape(24.dp))
+    if (picture.isNullOrEmpty()) return FitImage("obj_book", Modifier.fillMaxWidth().height(120.dp))
+    LessonPicture(picture, Modifier.fillMaxWidth().height(250.dp).clip(RoundedCornerShape(24.dp))
         .semantics { step?.alt?.let { contentDescription = it } })
 }
 
 /** A drawing and a few lines on a tinted ground, under small capitals when there is a title. */
 @Composable
-private fun DemoFact(title: String?, icon: String, text: String, tint: Color, delay: Double) {
-    Row(Modifier.rise(delay).fillMaxWidth().background(tint, RoundedCornerShape(20.dp)).padding(16.dp), Arrangement.spacedBy(12.dp)) {
+private fun DemoFact(title: String?, icon: String, text: String, tint: Color) {
+    Row(Modifier.fillMaxWidth().background(tint, RoundedCornerShape(20.dp)).padding(16.dp), Arrangement.spacedBy(12.dp)) {
         FitImage(icon, Modifier.size(34.dp))
         Column(Modifier.weight(1f), Arrangement.spacedBy(6.dp)) {
             if (title != null) SmallCaps(title, size = 12, color = Palette.brandBlue)
             Text(remember(text) { Glossary.link(LessonText.styled(text)) }, style = sans(18).copy(lineHeight = 26.sp), color = Palette.ink)
-        }
-    }
-}
-
-/** A sentence that uses the word, set like a quotation. */
-@Composable
-private fun DemoExample(text: String, delay: Double) {
-    Row(Modifier.rise(delay).height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
-        Box(Modifier.width(4.dp).fillMaxHeight().background(Palette.brandBlue, CircleShape))
-        Column(Modifier.weight(1f).padding(vertical = 6.dp), Arrangement.spacedBy(6.dp)) {
-            SmallCaps("In a sentence", size = 12, color = Palette.brandBlue)
-            Text(text, style = sans(18).copy(lineHeight = 26.sp).readingItalic(), color = Palette.ink)
-        }
-    }
-}
-
-@OptIn(ExperimentalLayoutApi::class)
-@Composable
-private fun DemoWords(title: String, words: List<String>, delay: Double) {
-    Column(Modifier.rise(delay), Arrangement.spacedBy(8.dp)) {
-        SmallCaps(title, size = 12, color = Palette.brandBlue)
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            words.forEach { word ->
-                Text(word, style = sans(16, FontWeight.SemiBold), color = Palette.brandBlue,
-                    modifier = Modifier.background(Palette.blueTint, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp))
-            }
         }
     }
 }

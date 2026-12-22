@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -59,13 +60,13 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.LockBadge
 import com.vikstudios.bovary.ui.components.ScreenHeader
-import com.vikstudios.bovary.ui.components.StatusBarScrim
-import androidx.compose.foundation.lazy.rememberLazyListState
 import com.vikstudios.bovary.ui.components.SectionTitle
+import com.vikstudios.bovary.ui.components.StatusBarScrim
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.openTopic
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.feed.allowed
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import kotlinx.coroutines.delay
@@ -251,7 +252,7 @@ private fun LazyListScope.lessonRows(query: String, lessons: List<Lesson>) {
     }
     items(lessons, key = { "lesson-${it.id}" }, contentType = { "story" }) { lesson ->
         LessonRow(lesson, lesson.id in read, Modifier.animateItem(fadeOutSpec = null)) {
-            if (lesson.isWord || !gated(lesson.id, lesson.kind, read)) openLesson(lesson, "explore_list")
+            if (if (lesson.isWord) allowed(lesson) else !gated(lesson.id, lesson.kind, read)) openLesson(lesson, "explore_list")
         }
     }
 }

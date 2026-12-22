@@ -42,6 +42,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
@@ -89,9 +90,13 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.GlossaryNotes
 import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.ReadingFooter
+import com.vikstudios.bovary.ui.components.ReadingRoom
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.readingPassage
+import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.onboarding.kit.TagPill
@@ -118,9 +123,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
     // The chapters, then the question: what the bar on top counts.
     val steps = item.story.size + (if (item.quiz == null) 0 else 1)
     val done = chaptersShown + (if (picked == null) 0 else 1)
-    val scroll = rememberScrollState()
-    val tops = remember { mutableStateMapOf<Int, Float>() }
-    var chaptersTop by remember { mutableStateOf(0f) }
+    val scroll = rememberReadingScroll(top = 8.dp)
     val shownNow by rememberUpdatedState(chaptersShown)
 
     DisposableEffect(item.id) {
@@ -132,42 +135,46 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
                 "seconds" to ((System.currentTimeMillis() - opened) / 1000).toInt()))
         }
     }
-    // A new chapter comes to the top of the page.
-    LaunchedEffect(chaptersShown) {
-        if (chaptersShown == 0) return@LaunchedEffect
-        delay(150)
-        tops[chaptersShown - 1]?.let { scroll.animateScrollTo((chaptersTop + it).toInt(), tween(500)) }
+    // The question's answer grows its card: it comes into view.
+    LaunchedEffect(picked) { if (picked != null) scroll.follow(item.story.size + 1) }
+
+    fun advance() {
+        Haptics.page()
+        if (scroll.readOn()) return
+        if (allShown) return onClose()
+        chaptersShown += 1
+        scroll.follow(chaptersShown)
+        if (chaptersShown >= item.story.size) {
+            ExpressionProgress.markRead(item.id)
+            Analytics.track("expression_story_finished", mapOf("id" to item.id))
+        }
     }
 
     GlossaryNotes { Column(Modifier.fillMaxSize().background(Palette.cream)) {
         StoryHeader(steps, done, onClose)
-        Column(
-            Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)
-                .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 48.dp),
-            verticalArrangement = Arrangement.spacedBy(18.dp),
-        ) {
-            Hero(item)
-            Guess(item)
-            if (chaptersShown > 0) Column(Modifier.onGloballyPositioned { chaptersTop = it.positionInParent().y },
-                verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Box(Modifier.weight(1f).fillMaxWidth()) {
+            Column(
+                Modifier.fillMaxSize().verticalScroll(scroll.state)
+                    .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = ReadingRoom),
+                verticalArrangement = Arrangement.spacedBy(16.dp),
+            ) {
+                Column(Modifier.readingPassage(0, scroll), verticalArrangement = Arrangement.spacedBy(18.dp)) {
+                    Hero(item)
+                    Guess(item)
+                }
                 item.story.take(chaptersShown).forEachIndexed { index, chapter ->
-                    ChapterCard(index + 1, chapter,
-                        Modifier.onGloballyPositioned { tops[index] = it.positionInParent().y })
+                    key(index) { ChapterCard(index + 1, chapter, Modifier.readingPassage(index + 1, scroll)) }
                 }
+                if (allShown) After(item, picked, Modifier.readingPassage(item.story.size + 1, scroll), onPick = { picked = it })
             }
-            if (allShown) {
-                After(item, picked, Modifier.rise(), onPick = { picked = it }, onClose = onClose)
-            } else {
-                PrimaryButton(if (chaptersShown == 0) "Read the story" else "Continue the story",
-                    Modifier.padding(top = 4.dp).testTag("story_next"), haptic = false) {
-                    Haptics.page()
-                    chaptersShown += 1
-                    if (chaptersShown >= item.story.size) {
-                        ExpressionProgress.markRead(item.id)
-                        Analytics.track("expression_story_finished", mapOf("id" to item.id))
-                    }
-                }
-            }
+            ReadingFooter(
+                when {
+                    allShown -> if (scroll.moreBelow) "Continue" else "Done"
+                    chaptersShown == 0 -> "Read the story"
+                    else -> "Continue the story"
+                },
+                scroll, Modifier.align(Alignment.BottomCenter), Modifier.testTag("story_next"), ground = Palette.cream,
+            ) { advance() }
         }
     } }
 }
@@ -195,7 +202,7 @@ internal fun StoryHeader(steps: Int, done: Int, onClose: () -> Unit) {
 /** One chapter of a story or of an answer, numbered. Its text marks foreign words and titles in *italics*. */
 @Composable
 internal fun ChapterCard(number: Int, chapter: Idiom.Chapter, modifier: Modifier = Modifier) {
-    Column(modifier.fillMaxWidth().rise().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(28.dp).background(Palette.brandBlue, CircleShape), contentAlignment = Alignment.Center) {
                 Text("$number", style = sans(14, FontWeight.Bold), color = Color.White, maxLines = 1)
@@ -210,7 +217,7 @@ internal fun ChapterCard(number: Int, chapter: Idiom.Chapter, modifier: Modifier
 
 @Composable
 private fun Hero(item: Idiom) {
-    Column(Modifier.rise().padding(bottom = 6.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Column(Modifier.padding(bottom = 6.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             FitImage(item.art, Modifier.size(50.dp).background(Palette.blueTint, CircleShape).padding(7.dp))
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -269,7 +276,7 @@ internal fun CardHeading(icon: ImageVector, title: String) {
 
 /** What the expression means, examples, the closing question, and the ways out. */
 @Composable
-private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -> Unit, onClose: () -> Unit) {
+private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -> Unit) {
     val context = LocalContext.current
     Column(modifier, verticalArrangement = Arrangement.spacedBy(18.dp)) {
         Column(Modifier.fillMaxWidth().background(Palette.blueTint, RoundedCornerShape(20.dp)).padding(18.dp),
@@ -335,7 +342,6 @@ private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -
             Icon(Icons.Filled.Share, null, tint = Palette.ink, modifier = Modifier.size(18.dp))
             Text(tr("Share"), style = sans(16, FontWeight.SemiBold), color = Palette.ink)
         }
-        PrimaryButton("Done") { onClose() }
     }
 }
 

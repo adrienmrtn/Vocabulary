@@ -52,6 +52,7 @@ import com.revenuecat.purchases.Package
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.billing.PinnedOffer
 import com.vikstudios.bovary.billing.PremiumFeatures
+import com.vikstudios.bovary.data.DailyLimit
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
@@ -59,6 +60,7 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.Speech
 import com.vikstudios.bovary.ui.components.pop
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.feed.MidnightCountdown
 import com.vikstudios.bovary.ui.onboarding.findActivity
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -72,11 +74,13 @@ import kotlinx.coroutines.launch
  * shows after a few seconds; everywhere else it is there at once. Closing shows
  * the lower price, if there is one, for as long as its 24 hours last.
  *
+ * [limit] is the limit of the day the member has just reached: the offer opens on it.
  * [pitch], for a gate, is the line that says what Premium opens there (a key,
  * translated here): it comes above the free days and the list.
  */
 @Composable
-fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: String = "unknown", pitch: String? = null) {
+fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: String = "unknown", pitch: String? = null,
+    limit: DailyLimit? = null) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var showMain by remember { mutableStateOf(false) }
@@ -243,7 +247,7 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
                     },
                     restore = { restore() })
             } else {
-                MainPage(plan, trialDays, canClose, pitch, onClose = { close() }, onBuy = { buy(it) }, onContinue = onContinue,
+                MainPage(plan, trialDays, canClose, limit?.pitch ?: pitch, limit, onClose = { close() }, onBuy = { buy(it) }, onContinue = onContinue,
                     onRestore = { restore() })
             }
         }
@@ -259,6 +263,7 @@ private fun MainPage(
     trialDays: Int?,
     canClose: Boolean,
     pitch: String?,
+    limit: DailyLimit?,
     onClose: () -> Unit,
     onBuy: (Package) -> Unit,
     onContinue: () -> Unit,
@@ -267,7 +272,7 @@ private fun MainPage(
     Column(Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = 20.dp).padding(bottom = 8.dp)) {
         Row { OfferCloseButton(canClose || plan == null, onClick = onClose) }
         if (plan != null && pitch != null) {
-            Pitch(pitch, trialDays, Modifier.weight(1f))
+            Pitch(pitch, limit, trialDays, Modifier.weight(1f))
             PinnedOffer(trialDays, plan.price, plan.monthlyEquivalent, Modifier.rise(0.3), plan.periodName)
             Spacer(Modifier.height(8.dp))
         } else {
@@ -278,7 +283,7 @@ private fun MainPage(
                         OfferHeadline(trialDays, plan.price, plan.monthlyEquivalent,
                             Modifier.padding(horizontal = 8.dp).rise(0.15), periodName = plan.periodName)
                     } else {
-                        Speech(tr("Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
+                        Speech(tr(limit?.pitch ?: "Unlock all of Bovary"), tr("Plans are not available right now."), mascot = 96.dp)
                     }
                 }
             }
@@ -301,11 +306,11 @@ private fun MainPage(
 
 /** What is locked at a gate, centred, the free days on a pill, then the lessons Premium opens. */
 @Composable
-private fun Pitch(pitch: String, trialDays: Int?, modifier: Modifier) {
+private fun Pitch(pitch: String, limit: DailyLimit?, trialDays: Int?, modifier: Modifier) {
     Column(modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 6.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy((-12).dp)) {
-            listOf("iso_debate", "obj_bubble", "iso_medal_expression").forEachIndexed { index, art ->
+            (limit ?: DailyLimit.COURSE).art.forEachIndexed { index, art ->
                 Box(Modifier.pop(0.05 + index * 0.08).size(74.dp).clip(CircleShape).background(Palette.mint)
                     .border(4.dp, Color.White, CircleShape), contentAlignment = Alignment.Center) {
                     FitImage(art, Modifier.size(48.dp))
@@ -314,6 +319,8 @@ private fun Pitch(pitch: String, trialDays: Int?, modifier: Modifier) {
         }
         Text(tr(pitch), style = slab(25).copy(lineHeight = 32.sp), color = Palette.ink, textAlign = TextAlign.Center,
             modifier = Modifier.rise(0.1).semantics { heading() })
+        // A limit of the day comes back at midnight, and says when.
+        if (limit != null) MidnightCountdown("or come back in %@", Palette.muted, Modifier.rise(0.13))
         if (trialDays != null) GiftPill(tr("Free for %@ days", "$trialDays"), Modifier.rise(0.16))
         PremiumFeatures(premiumFeatures.take(4), stagger = 0.2)
     }

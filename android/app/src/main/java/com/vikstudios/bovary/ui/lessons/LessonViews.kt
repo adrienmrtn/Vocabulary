@@ -87,9 +87,13 @@ import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.GlossaryNotes
 import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.ReadingFooter
+import com.vikstudios.bovary.ui.components.ReadingRoom
 import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.readingPassage
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
@@ -102,8 +106,8 @@ import kotlinx.coroutines.launch
 
 /**
  * A lesson read from top to bottom, as `LessonView` on iOS. Each tap on the
- * button brings the next passage under the ones already read and brings it
- * up to the upper third of the screen; nothing is ever replaced.
+ * button brings the next passage under the ones already read, and the page
+ * glides just enough to show it (`ReadingScroll`); nothing is ever replaced.
  */
 @Composable
 fun LessonView(lesson: Lesson, close: () -> Unit) {
@@ -119,10 +123,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
     // The passage just shown is a question with no right answer yet.
     val locked = last != null && last.type == "quiz" && picked[revealed - 1] != last.answer
 
-    val scroll = rememberScrollState()
-    val tops = remember(lesson.id) { HashMap<Int, Float>() }
-    var viewport by remember { mutableIntStateOf(0) }
-    val scope = rememberCoroutineScope()
+    val scroll = rememberReadingScroll(top = 12.dp)
     val opened = remember(lesson.id) { System.currentTimeMillis() }
     val shown = rememberUpdatedState(revealed)
 
@@ -139,6 +140,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
     }
 
     fun advance() {
+        if (scroll.readOn()) return Haptics.page()
         if (locked) return
         Haptics.page()
         if (finished) {
@@ -146,20 +148,16 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
             cheering = true
             return
         }
-        val target = revealed
+        scroll.follow(revealed)
         revealed += 1
         if (revealed >= count) {
             LessonProgress.markRead(lesson.id)
             Analytics.track("lesson_finished", mapOf("id" to lesson.id, "kind" to lesson.kind))
         }
-        // Once the passage is in the page, bring it up to 38 % of the height.
-        scope.launch {
-            repeat(2) { withFrameNanos { } }
-            val top = tops[target] ?: return@launch
-            scroll.animateScrollTo((top - viewport * 0.38f).roundToInt().coerceAtLeast(0),
-                spring(dampingRatio = 0.84f, stiffness = 130f))
-        }
     }
+    // What a right or wrong answer says comes into view by itself.
+    val answered = picked[revealed - 1]
+    LaunchedEffect(answered) { if (answered != null) scroll.follow(revealed - 1) }
 
     LessonDirection { GlossaryNotes {
         Box(Modifier.fillMaxSize().background(Color.White)) {
@@ -167,33 +165,27 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
                 LessonBravo(lesson, close)
             } else Column(Modifier.fillMaxSize()) {
                 LessonHeader(revealed, count, close)
-                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().onSizeChanged { viewport = it.height }) {
-                    // Room under the last passage, so it can rise to the upper third.
-                    val room = maxOf(160.dp, maxHeight * 0.85f)
+                Box(Modifier.weight(1f).fillMaxWidth()) {
                     Column(
-                        Modifier.fillMaxSize().verticalScroll(scroll)
-                            .padding(horizontal = 24.dp).padding(top = 12.dp, bottom = room),
+                        Modifier.fillMaxSize().verticalScroll(scroll.state)
+                            .padding(horizontal = 24.dp).padding(top = 12.dp, bottom = ReadingRoom),
                         verticalArrangement = Arrangement.spacedBy(20.dp),
                     ) {
                         for (index in 0 until minOf(revealed, count)) {
                             key(index) {
-                                Box(Modifier.fillMaxWidth()
-                                    .onGloballyPositioned { tops[index] = it.positionInParent().y }.rise()) {
-                                    Passage(lesson, steps[index], index, picked, topic)
-                                }
+                                Box(Modifier.readingPassage(index, scroll)) { Passage(lesson, steps[index], index, picked, topic) }
                             }
                         }
                     }
-                    // The button that brings the next passage, on a white fade over the text.
-                    Box(
-                        Modifier.align(Alignment.BottomCenter).fillMaxWidth()
-                            .background(Brush.verticalGradient(0f to Color.White.copy(alpha = 0f), 0.38f to Color.White,
-                                1f to Color.White))
-                            .padding(horizontal = 24.dp).padding(top = 28.dp, bottom = 10.dp),
-                    ) {
-                        PrimaryButton(if (locked) "Pick the right sentence" else if (finished) "Finish" else "Continue",
-                            enabled = !locked, haptic = false) { advance() }
-                    }
+                    ReadingFooter(
+                        when {
+                            scroll.moreBelow -> "Continue"
+                            locked -> "Pick the right sentence"
+                            finished -> "Finish"
+                            else -> "Continue"
+                        },
+                        scroll, Modifier.align(Alignment.BottomCenter), enabled = scroll.moreBelow || !locked,
+                    ) { advance() }
                 }
             }
         }

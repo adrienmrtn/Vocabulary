@@ -68,7 +68,9 @@ import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.launch
 
 private const val SCHEME = "bovary-note:"
-private val termStyle = TextLinkStyles(SpanStyle(color = Palette.brandBlue, textDecoration = TextDecoration.Underline))
+/** Bold, underlined, on a touch of blue: it reads as something to tap. */
+private val termStyle = TextLinkStyles(SpanStyle(color = Palette.brandBlue, fontWeight = FontWeight.Bold,
+    background = Palette.brandBlue.copy(alpha = 0.1f), textDecoration = TextDecoration.Underline))
 
 /** The same text with its hard terms underlined; they answer a tap inside `GlossaryNotes`. */
 fun Glossary.link(text: AnnotatedString): AnnotatedString {
@@ -170,7 +172,7 @@ fun WordPieces(pieces: List<WordPiece>, join: String?, modifier: Modifier = Modi
                     modifier = Modifier.size(20.dp))
             }
             val last = becomes && index == pieces.lastIndex
-            Column(Modifier.rise(0.1 + index * 0.15).fillMaxWidth().background(if (last) Color.White else Palette.blueTint, shape)
+            Column(Modifier.fillMaxWidth().background(if (last) Color.White else Palette.blueTint, shape)
                 .border(2.dp, if (last) Palette.brandBlue else Color.Transparent, shape).padding(16.dp),
                 Arrangement.spacedBy(6.dp)) {
                 Text(piece.word, style = slab(24).copy(lineHeight = 30.sp), color = if (last) Palette.brandBlue else Palette.ink)
