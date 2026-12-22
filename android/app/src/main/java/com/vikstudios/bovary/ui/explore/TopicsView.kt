@@ -285,8 +285,8 @@ private fun ShortcutTile(title: String, image: String, screen: Screen, modifier:
         .padding(start = 8.dp, end = 10.dp, top = 6.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         FitImage(image, Modifier.size(46.dp))
-        // Half a tile is narrow: large text grows a little less here, so no word is cut.
-        val size = with(LocalDensity.current) { 16 * minOf(fontScale, 1.15f) / fontScale }
+        // Half a tile is narrow: large text barely grows here, so no word is cut.
+        val size = with(LocalDensity.current) { 16 * minOf(fontScale, 1.05f) / fontScale }
         Text(tr(title), style = sans(size, FontWeight.Medium), color = Palette.ink, maxLines = 3, overflow = TextOverflow.Ellipsis)
     }
 }
