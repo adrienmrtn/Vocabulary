@@ -1478,6 +1478,11 @@ struct LessonIntroPage: View {
 
     var body: some View {
         TalkPage(lines: lines, cta: "Show me", pose: "explore", next: next)
+            // The picture of that lesson is fetched now, so it is there when its story comes.
+            .task {
+                guard let lesson = WordTest.demoWord?.card.lesson ?? WordTest.lessonToTry?.lesson else { return }
+                LessonPictures.prepare(lesson)
+            }
     }
 }
 

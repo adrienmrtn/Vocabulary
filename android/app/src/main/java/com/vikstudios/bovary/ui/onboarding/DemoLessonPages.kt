@@ -52,6 +52,7 @@ import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.Glossary
+import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.LessonCatalog
 import com.vikstudios.bovary.data.Quotes
 import com.vikstudios.bovary.data.tr
@@ -245,9 +246,7 @@ private fun DemoStory(text: String, before: List<String?>) {
 /** The picture of the catalogue's lesson on the word, when there is one. */
 @Composable
 private fun WordCover(word: String) {
-    val lesson = remember(word) {
-        LessonCatalog.word(word.lowercase()) ?: LessonCatalog.all.firstOrNull { it.isWord && it.title.equals(word, ignoreCase = true) }
-    }
+    val lesson = remember(word) { lessonOf(word) }
     val step = lesson?.steps?.firstOrNull { it.type == "image" }
     val picture = step?.asset ?: lesson?.cover
     if (picture.isNullOrEmpty()) return FitImage("obj_book", Modifier.fillMaxWidth().height(120.dp))
@@ -278,3 +277,7 @@ private fun DemoReward(title: String, text: String) {
             modifier = Modifier.rise(0.2))
     }
 }
+
+/** The catalogue's lesson on a word of the test, for its picture. */
+internal fun lessonOf(word: String): Lesson? =
+    LessonCatalog.word(word.lowercase()) ?: LessonCatalog.all.firstOrNull { it.isWord && it.title.equals(word, ignoreCase = true) }

@@ -1,9 +1,11 @@
 package com.vikstudios.bovary.ui.onboarding
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.ui.lessons.LessonPictures
 import kotlinx.coroutines.flow.first
 import kotlinx.serialization.Serializable
 
@@ -41,6 +43,11 @@ internal fun LessonIntroPage(next: () -> Unit) {
                 pick.first.word)
             else -> tr("You knew every word! Let's see how one of my lessons works, on « %@ ».", pick.first.word)
         }
+    }
+    // The picture of that lesson is fetched now, so it is there when its story comes.
+    LaunchedEffect(Unit) {
+        val lesson = WordTest.demoWord()?.first?.word?.let(::lessonOf) ?: return@LaunchedEffect
+        LessonPictures.prefetch(lesson.steps.mapNotNull { it.asset } + lesson.cover)
     }
     TalkPage(listOf(line), cta = "Show me", pose = "explore", next = next)
 }
