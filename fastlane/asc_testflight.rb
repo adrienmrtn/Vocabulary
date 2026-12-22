@@ -48,7 +48,13 @@ end
 
 number = ENV.fetch("BUILD_NUMBER").strip
 app = call(:Get, "/v1/apps?filter[bundleId]=#{BUNDLE_ID}")["data"].first
-builds = call(:Get, "/v1/builds?filter[app]=#{app['id']}&filter[version]=#{number}&include=buildBetaDetail,betaGroups&limit=5")
+builds = call(:Get, "/v1/builds?filter[app]=#{app['id']}&filter[version]=#{number}&include=buildBetaDetail,betaGroups,preReleaseVersion&limit=20&sort=-uploadedDate")
+trains = (builds["included"] || []).select { |x| x["type"] == "preReleaseVersions" }.to_h { |x| [x["id"], x["attributes"]["version"]] }
+# The same number can exist under an older version: each is named, and the newest is taken.
+builds["data"].each do |b|
+  puts "Found #{trains[b.dig('relationships', 'preReleaseVersion', 'data', 'id')]} (#{number}), " \
+       "uploaded #{b['attributes']['uploadedDate']}: #{b['attributes']['processingState']}, needs iOS #{b['attributes']['minOsVersion']}"
+end
 build = builds["data"].first
 abort "Build #{number} is not in App Store Connect (yet)." if build.nil?
 a = build["attributes"]
@@ -57,7 +63,8 @@ if a["usesNonExemptEncryption"].nil?
   call(:Patch, "/v1/builds/#{build['id']}", { data: { type: "builds", id: build["id"], attributes: { usesNonExemptEncryption: false } } })
   puts "   export compliance answered: no non-exempt encryption"
 end
-(builds["included"] || []).select { |x| x["type"] == "buildBetaDetails" }.each do |d|
+detail = build.dig("relationships", "buildBetaDetail", "data", "id")
+(builds["included"] || []).select { |x| x["type"] == "buildBetaDetails" && x["id"] == detail }.each do |d|
   puts "   internal: #{d['attributes']['internalBuildState']}, external: #{d['attributes']['externalBuildState']}"
 end
 already = (build.dig("relationships", "betaGroups", "data") || []).map { |g| g["id"] }
