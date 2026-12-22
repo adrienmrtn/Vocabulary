@@ -9,11 +9,16 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -21,6 +26,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.painter.BitmapPainter
@@ -28,13 +34,22 @@ import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.Catalog
+import com.vikstudios.bovary.data.Lesson
+import com.vikstudios.bovary.ui.Images
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.FitImage
+import java.io.File
+import java.net.HttpURLConnection
+import java.net.URL
+import java.util.concurrent.ConcurrentHashMap
+import kotlin.math.max
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -42,10 +57,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import java.io.File
-import java.net.HttpURLConnection
-import java.net.URL
-import java.util.concurrent.ConcurrentHashMap
+import kotlinx.serialization.json.put
 
 /**
  * Where the pictures of the lessons come from, as on iOS
@@ -60,7 +72,6 @@ object LessonPictures {
     private val memory = object : LruCache<String, ImageBitmap>((Runtime.getRuntime().maxMemory() / 8 / 1024).toInt()) {
         override fun sizeOf(key: String, value: ImageBitmap): Int = value.width * value.height * 4 / 1024
     }
-    private val resources = ConcurrentHashMap<String, Int>()
     private val fetching = ConcurrentHashMap<String, Mutex>()
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
@@ -72,18 +83,15 @@ object LessonPictures {
 
     private fun file(context: Context, name: String): File = File(folder(context), "$name.jpg")
 
-    /** The drawable shipped with the app under this name, or 0. */
-    fun resource(context: Context, name: String): Int {
-        if (!safe(name) || name.contains('-')) return 0
-        return resources.getOrPut(name) {
-            @Suppress("DiscouragedApi")
-            context.resources.getIdentifier(name, "drawable", context.packageName)
-        }
-    }
+    /** The drawable shipped with the app under this name, if any. */
+    fun resource(name: String): Int? = if (safe(name)) Images.find(name) else null
+
+    /** A drawing of Bovary's kit (a scene, an object, Emma), shown whole on a soft ground. */
+    fun isKitArt(name: String): Boolean = name.startsWith("scene_") || name.startsWith("obj_") || name.startsWith("mascot_")
 
     /** The picture is on the device: shipped, in memory, or already fetched. */
     fun has(context: Context, name: String): Boolean =
-        safe(name) && (resource(context, name) != 0 || memory.get(name) != null || file(context, name).exists())
+        safe(name) && (resource(name) != null || memory.get(name) != null || file(context, name).exists())
 
     /** A fetched picture that is already in memory, without waiting. */
     fun ready(name: String): ImageBitmap? = if (safe(name)) memory.get(name) else null
@@ -135,7 +143,7 @@ object LessonPictures {
     /** Fetches pictures ahead of the moment they are shown, so none is waited for. */
     fun prefetch(names: List<String>) {
         val context = Catalog.appContext ?: return
-        val missing = names.distinct().filter { safe(it) && resource(context, it) == 0 && memory.get(it) == null }
+        val missing = names.distinct().filter { safe(it) && resource(it) == null && memory.get(it) == null }
         for (name in missing) scope.launch { load(context, name) }
     }
 
@@ -153,8 +161,8 @@ object LessonPictures {
 @Composable
 fun rememberLessonPainter(name: String): Painter? {
     val context = LocalContext.current
-    val id = remember(name) { LessonPictures.resource(context, name) }
-    if (id != 0) return painterResource(id)
+    val id = remember(name) { LessonPictures.resource(name) }
+    if (id != null) return painterResource(id)
     var bitmap by remember(name) { mutableStateOf(LessonPictures.ready(name)) }
     LaunchedEffect(name) {
         if (bitmap == null) bitmap = LessonPictures.load(context, name)
@@ -168,24 +176,33 @@ fun rememberLessonPainter(name: String): Painter? {
  * quiet ground until it arrives. It fills the frame it is given.
  */
 @Composable
-fun LessonPicture(name: String, modifier: Modifier = Modifier, contentScale: ContentScale = ContentScale.Crop) {
+fun LessonPicture(name: String, modifier: Modifier = Modifier, contentScale: ContentScale = ContentScale.Crop,
+                  ground: Color = Palette.mist) {
     val painter = rememberLessonPainter(name)
     if (painter != null) {
         Image(painter, contentDescription = null, modifier = modifier, contentScale = contentScale)
     } else {
-        Box(modifier.background(Palette.mist))
+        Box(modifier.background(ground))
     }
 }
 
 /**
  * A picture shown whole, with round corners, as wide as the page allows and
- * never taller than `maxHeight`: the pictures inside a lesson.
+ * never taller than `maxHeight`: the pictures inside a lesson. A drawing of
+ * the kit stands on the mist of the blue.
  */
 @Composable
 fun LessonFigure(name: String, description: String, modifier: Modifier = Modifier, maxHeight: Dp = 440.dp) {
-    val painter = rememberLessonPainter(name)
     val shape = RoundedCornerShape(20.dp)
-    val label = Modifier.semantics { contentDescription = description }
+    val label = if (description.isEmpty()) Modifier else Modifier.semantics {
+        contentDescription = description
+        role = Role.Image
+    }
+    if (LessonPictures.isKitArt(name)) {
+        FitImage(name, modifier.fillMaxWidth().heightIn(max = 288.dp).background(Palette.blueTint, shape).then(label).padding(24.dp))
+        return
+    }
+    val painter = rememberLessonPainter(name)
     BoxWithConstraints(modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
         val size = painter?.intrinsicSize?.takeIf { it != Size.Unspecified }
         if (painter == null || size == null || !(size.width > 0f) || !(size.height > 0f)) {
