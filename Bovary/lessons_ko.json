@@ -6,8 +6,14 @@
   "pronunciation": "aeteuthada",
   "hand": "오늘의 단어",
   "hook": "떠나는 사람을 보내는 마음에는 슬픔만 있는 것이 아니다. **그 복잡한 마음을 한 단어로 부른다.**",
-  "cover": "",
+  "cover": "lesson_ja_86",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_86",
+    "alt": "동트기 전 방 안에서 떠나려고 일어선 남자를 모기장 안의 여인이 살며시 붙잡고 있다.",
+    "caption": "스즈키 하루노부, *새벽의 이별*, 1767~68년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -43,8 +49,14 @@
   "pronunciation": "geurium",
   "hand": "오늘의 단어",
   "hook": "그림을 그리는 것과 사람을 그리는 것. **우리말에서 두 동작은 같은 소리를 낸다.**",
-  "cover": "",
+  "cover": "lesson_ja_173",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_173",
+    "alt": "버드나무 아래 자리에 앉은 여인이 고개를 들어 보름달을 바라보고 있다.",
+    "caption": "작자 미상, *달을 보는 여인*, 19세기 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -80,8 +92,14 @@
   "pronunciation": "seolleda",
   "hand": "오늘의 단어",
   "hook": "'설레임'이라고 쓰는 사람이 많다. **하지만 사전에 있는 말은 따로 있다.**",
-  "cover": "",
+  "cover": "lesson_w_frivole",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_frivole",
+    "alt": "파란 드레스를 입은 젊은 여인이 꽃다발과 쪽지를 손에 들고 미소 지으며 뒤돌아본다.",
+    "caption": "장 오노레 프라고나르, *연애편지*, 1770년대 초 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -116,8 +134,14 @@
   "title": "새로 스물여덟 글자를 만드니",
   "hand": "세종, 1446년",
   "hook": "한 나라의 왕이 문자를 만든 이유를 직접 밝혔다. **그 이유는 단 한 문장, 그리고 그 문장은 '따름이다'로 끝난다.**",
-  "cover": "",
+  "cover": "lesson_ja_108",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_108",
+    "alt": "힘찬 초서로 쓴 한자가 종이 위를 달리는 명나라 때의 서예 두루마리이다.",
+    "caption": "축윤명, *어부(漁賦)* (부분), 1507년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1446년",
@@ -178,8 +202,14 @@
   "pronunciation": "aryeonhada",
   "hand": "오늘의 단어",
   "hook": "기억은 사라지지 않는다. **다만 가장자리가 번질 뿐이다.**",
-  "cover": "",
+  "cover": "lesson_ja_121",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_121",
+    "alt": "아침 안개에 싸인 강가에서 나무와 물의 윤곽이 보랏빛과 분홍빛으로 번져 있다.",
+    "caption": "클로드 모네, *지베르니 근처 센강의 지류(안개)*, 1897년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -215,8 +245,14 @@
   "pronunciation": "seoneulhada",
   "hand": "오늘의 단어",
   "hook": "가을바람도 서늘하고, 무서운 이야기도 서늘하다. **두 감각은 몸속에서 만난다.**",
-  "cover": "",
+  "cover": "lesson_ja_136",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_136",
+    "alt": "아침 안개가 자욱한 길을 말과 가마를 탄 나그네들이 지나간다.",
+    "caption": "우타가와 히로시게, *도카이도 53차 중 미시마, 아침 안개*, 1833~34년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -252,8 +288,14 @@
   "pronunciation": "gojeuneokhada",
   "hand": "오늘의 단어",
   "hook": "조용한 곳은 많다. **그러나 마음까지 가라앉는 곳은 드물다.**",
-  "cover": "",
+  "cover": "lesson_ja_177",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_177",
+    "alt": "안개 낀 물가 바위산 아래에 작은 정자와 조각배가 인적 없이 놓여 있다.",
+    "caption": "작자 미상, *호숫가의 암자*, 15세기 말~16세기 초 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -353,8 +395,14 @@
   "pronunciation": "yunseul",
   "hand": "오늘의 단어",
   "hook": "강물 위에서 반짝이는 빛에도 이름이 있다. **아주 오래된 순우리말이다.**",
-  "cover": "",
+  "cover": "lesson_ja_49",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_49",
+    "alt": "구름 사이로 쏟아진 빛이 바다 위에서 반짝이고 작은 돛배 한 척이 떠 있다.",
+    "caption": "귀스타브 르 그레, *바다 위의 브리그선*, 1856년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -390,8 +438,14 @@
   "pronunciation": "neoul",
   "hand": "오늘의 단어",
   "hook": "바람 한 점 없는데 파도가 덮친다. **그 물결을 부르는 이름이 있다.**",
-  "cover": "",
+  "cover": "lesson_ja_41",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_41",
+    "alt": "거대한 파도가 작은 배들을 덮칠 듯 솟구치고 멀리 산이 조그맣게 보인다.",
+    "caption": "가쓰시카 호쿠사이, *가나가와 앞바다의 파도 아래*, 1830~33년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -427,8 +481,14 @@
   "pronunciation": "mippeuda",
   "hand": "오늘의 단어",
   "hook": "'예쁘다'와 한 글자 차이. **하지만 칭찬하는 대상은 얼굴이 아니라 마음이다.**",
-  "cover": "",
+  "cover": "lesson_en_166",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_166",
+    "alt": "긴 옷을 입은 여인이 잔과 십자가를 들고 서 있고 발치에는 작은 개가 앉아 있다.",
+    "caption": "E 시리즈 타로키의 거장, *믿음*, 1467년 이전 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -463,8 +523,14 @@
   "title": "만족함을 알고 그치기를 바라노라",
   "hand": "을지문덕, 612년",
   "hook": "고구려의 장군이 적장에게 시 한 수를 보냈다. **겉으로는 칭찬이다. 속으로는 조롱이다.**",
-  "cover": "",
+  "cover": "lesson_de_116",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_116",
+    "alt": "투구를 쓰고 칼을 든 전사를 올리브 가지를 든 젊은 여인이 부드럽게 말리고 있다.",
+    "caption": "폼페오 바토니, *평화와 전쟁의 알레고리*, 1776년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 612년",
@@ -521,8 +587,14 @@
   "pronunciation": "salgapda",
   "hand": "오늘의 단어",
   "hook": "무뚝뚝한 사람의 반대말. **사람 사이의 온도를 재는 말이다.**",
-  "cover": "",
+  "cover": "lesson_ja_166",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_166",
+    "alt": "한 여인이 몸을 숙여 마주 앉은 여인에게 찻잔을 건네고 있다.",
+    "caption": "메리 커샛, *오후의 다과회*, 1890~91년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -558,8 +630,14 @@
   "pronunciation": "毅然 · uiyeonhada",
   "hand": "오늘의 단어",
   "hook": "무너질 만한 일 앞에서 무너지지 않는 사람. **그 태도를 가리키는 한자어다.**",
-  "cover": "",
+  "cover": "lesson_en_153",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_153",
+    "alt": "구름 낀 파란 하늘 아래 굵고 늙은 참나무 한 그루가 숲 한가운데 굳건히 서 있다.",
+    "caption": "테오도르 루소, *참나무*, 19세기 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -595,8 +673,14 @@
   "pronunciation": "超然 · choyeonhada",
   "hand": "오늘의 단어",
   "hook": "칭찬에도 비난에도 흔들리지 않는다. **세상 위로 한 걸음 올라선 태도다.**",
-  "cover": "",
+  "cover": "lesson_ja_52",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_52",
+    "alt": "마른 나무와 소나무가 선 바위 너머로 호수처럼 넓은 물 위에 조각배 두 척이 떠 있다.",
+    "caption": "조옹, *어은도*, 14세기 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -695,8 +779,14 @@
   "pronunciation": "欣快 · heunkwaehi",
   "hand": "오늘의 단어",
   "hook": "\"네\"라고 말하는 방법은 여러 가지다. **가장 기분 좋은 \"네\"가 있다.**",
-  "cover": "",
+  "cover": "lesson_ja_57",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_57",
+    "alt": "흰 두건을 쓴 노인이 자리에 앉아 환하게 웃고 있고 위에는 시가 적혀 있다.",
+    "caption": "가쓰시카 호쿠사이, *차선을 파는 승려*, 1802년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -732,8 +822,14 @@
   "pronunciation": "無色 · musaekhada",
   "hand": "오늘의 단어",
   "hook": "'~이 무색할 정도로'. **비교 대상의 빛을 빼앗는 말이다.**",
-  "cover": "",
+  "cover": "lesson_w_ostentatoire",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ostentatoire",
+    "alt": "울타리에 앉은 공작이 눈부신 긴 꼬리를 늘어뜨리고 뒤에서는 다른 공작이 꼬리를 펼치고 있다.",
+    "caption": "토머스 뷰익, *공작*, 목판화, 연도 미상 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -769,8 +865,14 @@
   "pronunciation": "窮塞 · gungsaekhada",
   "hand": "오늘의 단어",
   "hook": "살림만 궁색한 것이 아니다. **변명도 궁색할 수 있다.**",
-  "cover": "",
+  "cover": "lesson_w_narquois",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_narquois",
+    "alt": "누더기 망토를 두른 맨발의 거지가 한 손을 내밀고 서 있다.",
+    "caption": "자크 칼로, *모자도 신발도 없는 거지*, 연작 *거지들* 12번, 에칭, 1622년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -805,8 +907,14 @@
   "title": "구천은 오천으로 칠십만을 깨뜨렸다",
   "hand": "계백, 660년",
   "hook": "나라가 기울 때 한 장군이 오천 명을 이끌고 나섰다. **그는 병사들에게 승리의 확률이 아니라 역사 속의 한 사례를 말했다.**",
-  "cover": "",
+  "cover": "lesson_es_15",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_15",
+    "alt": "연기가 피어오르는 전장에서 한 병사가 다친 동료를 부축하고 뒤로 보병들이 줄지어 나아간다.",
+    "caption": "조제프 루이 이폴리트 벨랑제, *전투 장면*, 1825년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 말 · 660년",
@@ -858,8 +966,14 @@
   "pronunciation": "漸入佳境 · jeomipgagyeong",
   "hand": "오늘의 단어",
   "hook": "사탕수수를 거꾸로 먹던 화가가 있었다. **그의 대답이 사자성어가 되었다.**",
-  "cover": "",
+  "cover": "lesson_ja_132",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_132",
+    "alt": "안개 낀 험한 산골짜기로 좁은 길과 다리가 이어지고 말을 탄 사람이 점점 깊이 들어간다.",
+    "caption": "원요, *촉도도*, 1743년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -895,8 +1009,14 @@
   "pronunciation": "反芻 · banchu",
   "hand": "오늘의 단어",
   "hook": "소는 먹은 풀을 다시 씹는다. **사람은 지나간 일을 다시 씹는다.**",
-  "cover": "",
+  "cover": "lesson_w_placide",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_placide",
+    "alt": "풀밭에 얼룩소 한 마리가 편안히 엎드려 있고 곁에 다른 소가 서 있다.",
+    "caption": "콩스탕 트루아용, *노르망디의 목장*, 1852년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -932,8 +1052,14 @@
   "pronunciation": "餘韻 · yeoun",
   "hand": "오늘의 단어",
   "hook": "종을 치면 소리는 사라진다. **그런데 무언가가 남는다.**",
-  "cover": "",
+  "cover": "lesson_ja_155",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_155",
+    "alt": "소용돌이무늬와 돌기로 장식된 푸른 녹이 슨 고대 청동 종이다.",
+    "caption": "청동 종(요), 서주 시대(기원전 1046~771년) · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -1031,8 +1157,14 @@
   "pronunciation": "恪別 · gakbyeolhada",
   "hand": "오늘의 단어",
   "hook": "\"각별히 조심하세요\". **이 말에는 원래 '삼가다'는 뜻이 숨어 있다.**",
-  "cover": "",
+  "cover": "lesson_ja_97",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_97",
+    "alt": "깊은 밤 어머니가 젖먹이를 안아 올려 정성스레 들여다보고 있다.",
+    "caption": "기타가와 우타마로, *풍속미인시계* 중 *자시*, 1790년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -1068,8 +1200,14 @@
   "pronunciation": "面灸 · myeonguseureopda",
   "hand": "오늘의 단어",
   "hook": "칭찬이 지나치면 얼굴이 뜨거워진다. **그 화끈거림을 부르는 말이다.**",
-  "cover": "",
+  "cover": "lesson_w_pudeur",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_pudeur",
+    "alt": "온몸을 망토로 감싼 여인이 손으로 옷자락을 끌어 올려 얼굴 아래쪽을 가리고 있다.",
+    "caption": "*옷을 두른 여인상*, 테라코타, 그리스 세계(소아시아로 추정), 기원전 2세기 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -1105,8 +1243,14 @@
   "pronunciation": "hearida",
   "hand": "오늘의 단어",
   "hook": "별을 헤아리는 것과 마음을 헤아리는 것. **우리말은 둘을 같은 동사로 쓴다.**",
-  "cover": "",
+  "cover": "lesson_en_173",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_173",
+    "alt": "한 여인이 창백한 얼굴을 들어 초승달과 희미한 별들을 바라보고 있다.",
+    "caption": "외젠 카리에르, *관조하는 여인*, 1901년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -1141,8 +1285,14 @@
   "title": "땅속의 귀신들까지 너를 죽이기로 의논하였다",
   "hand": "최치원, 881년",
   "hook": "스물다섯 살의 신라 청년이 당나라 반란군 우두머리에게 격문을 썼다. **전설에 따르면 그 글을 읽던 반란군 우두머리는 침상에서 굴러떨어졌다.**",
-  "cover": "",
+  "cover": "lesson_ja_26",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_26",
+    "alt": "귀신을 보고 놀란 남자가 뒤로 벌렁 넘어지고 있다.",
+    "caption": "가쓰카와 슌쇼, *여자 유령에 놀라 넘어지는 남자*, 1782년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 881년",
@@ -1194,8 +1344,14 @@
   "pronunciation": "galmuri",
   "hand": "오늘의 단어",
   "hook": "가을에 거둔 곡식을 곳간에 넣던 말. **지금은 한 해를 정리할 때 쓴다.**",
-  "cover": "",
+  "cover": "lesson_de_66",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_66",
+    "alt": "해 질 녘 그루터기만 남은 밭에서 농부들이 거둔 곡식을 단으로 묶고 있다.",
+    "caption": "레옹 오귀스탱 레르미트, *수확하는 사람들*, 1888~89년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -1231,8 +1387,14 @@
   "pronunciation": "majungmul",
   "hand": "오늘의 단어",
   "hook": "물을 얻으려면 먼저 물 한 바가지를 부어야 한다. **그 첫 물에 이름이 있다.**",
-  "cover": "",
+  "cover": "lesson_w_exhaustif",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_exhaustif",
+    "alt": "앞치마를 두른 여인이 우물가에 기대어 아이와 마주 보고 있고 발치에 물뿌리개가 놓여 있다.",
+    "caption": "카미유 피사로, *우물가의 여인과 아이*, 1882년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -1268,8 +1430,14 @@
   "pronunciation": "dorandoran",
   "hand": "오늘의 단어",
   "hook": "큰 소리도, 속삭임도 아니다. **다정한 대화에는 고유한 소리가 있다.**",
-  "cover": "",
+  "cover": "lesson_ja_175",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_175",
+    "alt": "기모노를 입은 여인들이 한곳에 모여 쉬면서 이야기를 나누고 있다.",
+    "caption": "조분사이 에이시, *아사쿠사 봉납당에서 쉬는 여인들*, 1790년대 초 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -1372,8 +1540,14 @@
   "pronunciation": "eoseureum",
   "hand": "오늘의 단어",
   "hook": "낮도 밤도 아닌 시간. **우리말은 그 사이를 놓치지 않았다.**",
-  "cover": "",
+  "cover": "lesson_de_160",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_160",
+    "alt": "구름 낀 저녁 하늘 아래 넓은 초록 들판에 흰옷 입은 사람과 양 몇 마리가 어렴풋이 보인다.",
+    "caption": "조지 이네스, *이탈리아의 황혼*, 1890년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -1409,8 +1583,14 @@
   "pronunciation": "sinabeuro",
   "hand": "오늘의 단어",
   "hook": "변화는 소리 없이 온다. **그 걸음걸이를 가리키는 순우리말이 있다.**",
-  "cover": "",
+  "cover": "lesson_ja_33",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_33",
+    "alt": "밤새 눈이 지붕마다 소복이 쌓이고 도롱이를 걸친 사람들이 천천히 눈길을 걷는다.",
+    "caption": "우타가와 히로시게, *간바라, 밤눈* (도카이도 53차), 1833년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -1446,8 +1626,14 @@
   "pronunciation": "onggolchada",
   "hand": "오늘의 단어",
   "hook": "크다고 다 단단한 것은 아니다. **작아도 꽉 찬 것을 칭찬하는 말이다.**",
-  "cover": "",
+  "cover": "lesson_figues",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_figues",
+    "alt": "노랗게 물든 잎 위에 속이 꽉 찬 무화과가 접시 가득 담겨 있다.",
+    "caption": "조반나 가르초니, *무화과 접시*, 1651~1662년경 · 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -1482,8 +1668,14 @@
   "title": "우리나라는 곧 고구려의 옛 땅이다",
   "hand": "서희, 993년",
   "hook": "거란의 80만 대군이 쳐들어왔다고 했다. 고려는 땅을 떼어 주자는 쪽으로 기울었다. **한 사람이 혼자 적진으로 가서, 말만으로 땅을 더 얻어 돌아왔다.**",
-  "cover": "",
+  "cover": "lesson_es_59",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_59",
+    "alt": "한 남자가 가슴에 손을 얹고 높은 모자를 쓴 채 앉아 있는 원로들 앞에서 홀로 말하고 있다.",
+    "caption": "테오도르 샤세리오, *베네치아 원로원 의원들 앞에서 말하는 오셀로*, 1844년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 말 · 993년",
@@ -1535,8 +1727,14 @@
   "pronunciation": "gomsalgutda",
   "hand": "오늘의 단어",
   "hook": "곰이 들어 있지만 곰처럼 무뚝뚝하다는 뜻이 아니다. **정반대다.**",
-  "cover": "",
+  "cover": "lesson_ja_59",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_59",
+    "alt": "집 앞에 나온 남녀가 찾아온 나그네에게 손을 내밀어 따뜻하게 맞이하고 있다.",
+    "caption": "게오르크 펜츠, *나그네를 대접하다* (*일곱 가지 자비의 행위* 중), 1534년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -1572,8 +1770,14 @@
   "pronunciation": "angan-him",
   "hand": "오늘의 단어",
   "hook": "버티는 데는 특별한 힘이 든다. **우리말은 그 힘에 이름을 붙였다.**",
-  "cover": "",
+  "cover": "lesson_es_16",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_16",
+    "alt": "무릎을 꿇은 남자가 두 손으로 밧줄을 움켜쥐고 온 힘을 다해 당기고 있다.",
+    "caption": "베르나르디노 포체티, *무릎 꿇고 밧줄을 당기는 남자*, 1604년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -1609,8 +1813,14 @@
   "pronunciation": "edureuda",
   "hand": "오늘의 단어",
   "hook": "하고 싶은 말을 곧장 하지 않는 기술. **한국어 대화의 중요한 동사다.**",
-  "cover": "",
+  "cover": "lesson_es_17",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_17",
+    "alt": "나무 사이로 난 길이 곧장 뻗지 않고 크게 휘어 돌아간다.",
+    "caption": "알프레드 시슬레, *길모퉁이*, 1873년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -1722,8 +1932,14 @@
   "pronunciation": "碌碌 · nongnokhada",
   "hand": "오늘의 단어",
   "hook": "\"녹록지 않다\". **늘 부정과 함께 다니는 말이다.**",
-  "cover": "",
+  "cover": "lesson_ja_112",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_112",
+    "alt": "힘센 장사 긴토키가 만만치 않은 상대인 덴구와 맞붙어 씨름하고 있다.",
+    "caption": "도리이 기요미쓰, *사카타 긴토키와 덴구의 씨름*, 1715~18년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -1759,8 +1975,14 @@
   "pronunciation": "ganeum",
   "hand": "오늘의 단어",
   "hook": "총구를 겨누던 말. **지금은 마음과 미래를 겨눈다.**",
-  "cover": "",
+  "cover": "lesson_w_aplomb",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_aplomb",
+    "alt": "이집트 상형 문자가 새겨진 붉은 돌로 된 다림추이다.",
+    "caption": "하트셉수트의 이름이 새겨진 다림추, 홍옥수, 이집트, 기원전 1473~1458년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 과학",
@@ -1796,8 +2018,14 @@
   "pronunciation": "orosi",
   "hand": "오늘의 단어",
   "hook": "무언가를 나누지 않고 통째로. **그 온전함을 표현하는 말이다.**",
-  "cover": "",
+  "cover": "lesson_ja_77",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_77",
+    "alt": "안개 낀 저녁 들판 위로 이지러진 데 없이 둥근 주황빛 달이 떠오른다.",
+    "caption": "조지 이네스, *월출*, 1891년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -1832,8 +2060,14 @@
   "title": "차라리 계림의 개나 돼지가 될지언정",
   "hand": "박제상, 5세기 초",
   "hook": "일본의 왕이 그에게 벼슬을 주겠다고 했다. 그는 두 번 '차라리'라고 대답했다. **그리고 그 대답 때문에 죽었다.**",
-  "cover": "",
+  "cover": "lesson_es_167",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_167",
+    "alt": "긴 수염의 남자가 돌을 내밀며 꾀지만 앉아 있는 이는 손짓으로 거절한다.",
+    "caption": "크리스토펠 예거르(루벤스 원화), *악마에게 유혹받는 그리스도*, 1633~35년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 말 · 5세기 초",
@@ -1885,8 +2119,14 @@
   "pronunciation": "punyeom",
   "hand": "오늘의 단어",
   "hook": "원래는 무당의 말이었다. **지금은 술자리의 말이 되었다.**",
-  "cover": "",
+  "cover": "lesson_de_12",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_12",
+    "alt": "초라한 차림의 남자가 지팡이를 짚고 시골길 전신주 옆을 터덜터덜 걷고 있다.",
+    "caption": "폴 가바르니, *토마 비를로크의 말*, 1852~53년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -1922,8 +2162,14 @@
   "pronunciation": "neokduri",
   "hand": "오늘의 단어",
   "hook": "죽은 이의 넋이 하던 말. **산 사람의 한탄이 되었다.**",
-  "cover": "",
+  "cover": "lesson_en_27",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_27",
+    "alt": "머릿수건 위에 털모자를 쓴 노파가 눈을 내리깔고 시름 어린 얼굴을 하고 있다.",
+    "caption": "코르넬리스 비스허르, *노파의 얼굴*, 1649~58년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -1959,8 +2205,14 @@
   "pronunciation": "詭辯 · gwebyeon",
   "hand": "오늘의 단어",
   "hook": "말은 맞는 것 같은데 결론이 이상하다. **그런 논리를 부르는 말이다.**",
-  "cover": "",
+  "cover": "lesson_en_66",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_66",
+    "alt": "검은 모자에 흰 깃을 단 변호사 두 사람이 얼굴을 맞대고 이야기하고 있다.",
+    "caption": "오노레 도미에, *두 변호사*, 1860년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -2072,8 +2324,14 @@
   "pronunciation": "牽強附會 · gyeongangbuhoe",
   "hand": "오늘의 단어",
   "hook": "증거를 억지로 끌어다 붙이는 사람. **그 솜씨를 꼬집는 사자성어다.**",
-  "cover": "",
+  "cover": "lesson_w_recalcitrant",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_recalcitrant",
+    "alt": "한 남자가 짐 사이에 주저앉은 노새의 고삐를 두 손으로 억지로 끌어당기고 있다.",
+    "caption": "카를 베르네, *노새를 일으키는 스페인 노새꾼*, 1817년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -2109,8 +2367,14 @@
   "pronunciation": "我田引水 · ajeoninsu",
   "hand": "오늘의 단어",
   "hook": "가뭄이 들면 누구나 제 논부터 생각한다. **그 모습이 말이 되었다.**",
-  "cover": "",
+  "cover": "lesson_es_18",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_18",
+    "alt": "논 사이로 난 길을 삿갓 쓴 나그네들이 걸어가고 왼쪽에는 석등이 서 있다.",
+    "caption": "우타가와 히로시게, *가케가와, 아키바산 갈림길*, 1847~1852년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -2146,8 +2410,14 @@
   "pronunciation": "他山之石 · tasanjiseok",
   "hand": "오늘의 단어",
   "hook": "다른 산의 거친 돌로 내 옥을 간다. **3천 년 된 시에서 나온 말이다.**",
-  "cover": "",
+  "cover": "lesson_de_54",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_54",
+    "alt": "연두색 옥을 갈아 만든 작은 거북이 머리를 움츠리고 있다.",
+    "caption": "*거북*, 옥, 중국, 1368~1644년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -2182,8 +2452,14 @@
   "title": "신에게는 아직 열두 척의 배가 있습니다",
   "hand": "이순신, 1597년",
   "hook": "왕은 수군을 없애고 육지에서 싸우라고 했다. 장군은 숫자 하나로 대답했다. **그 숫자보다 중요한 것은 그 앞에 붙은 한 낱말이었다.**",
-  "cover": "",
+  "cover": "lesson_de_77",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_77",
+    "alt": "어두운 하늘 아래 거센 파도를 헤치며 배들이 나아간다.",
+    "caption": "뤼돌프 바크하위선, *바다의 폭풍*, 1701년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 말 · 1597년",
@@ -2240,8 +2516,14 @@
   "pronunciation": "反面敎師 · banmyeongyosa",
   "hand": "오늘의 단어",
   "hook": "나쁜 선생님에게서도 배운다. **'이렇게는 하지 말자'는 가르침이다.**",
-  "cover": "",
+  "cover": "lesson_w_incurie",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_incurie",
+    "alt": "엉망으로 어질러진 집 안에서 어른들이 술잔을 채우고 담배를 피우며 흥청거린다.",
+    "caption": "얀 스테인, *방탕한 집안*, 1663~1664년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -2277,8 +2559,14 @@
   "pronunciation": "錦衣還鄕 · geumuihwanhyang",
   "hand": "오늘의 단어",
   "hook": "성공했는데 아무도 모른다면? **항우는 그것을 밤에 비단옷을 입는 일에 비유했다.**",
-  "cover": "",
+  "cover": "lesson_ja_8",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_8",
+    "alt": "깃발과 창을 든 행렬이 말과 함께 후지산을 배경으로 당당히 나아간다.",
+    "caption": "가쓰시카 호쿠사이, *도카이도 53차 하라*, 1806년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -2314,8 +2602,14 @@
   "pronunciation": "臥薪嘗膽 · wasinsangdam",
   "hand": "오늘의 단어",
   "hook": "딱딱한 장작 위에서 잠을 자고, 쓰디쓴 쓸개를 핥았다. **복수를 잊지 않기 위해서였다.**",
-  "cover": "",
+  "cover": "lesson_de_152",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_152",
+    "alt": "연기 나는 제단 앞에서 어린 한니발이 제물에 손을 얹고 원수를 갚겠다고 맹세한다.",
+    "caption": "작자 미상, *로마에 대한 영원한 적의를 맹세하는 한니발*, 1808년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -2420,8 +2714,14 @@
   "pronunciation": "切齒腐心 · jeolchibusim",
   "hand": "오늘의 단어",
   "hook": "이를 갈고 속을 썩인다. **패배한 사람의 다음 1년을 말한다.**",
-  "cover": "",
+  "cover": "lesson_w_vindicte",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_vindicte",
+    "alt": "머리카락을 바람에 날리며 눈썹을 찌푸린 얼굴이 분노에 찬 눈으로 아래를 노려본다.",
+    "caption": "피에르폴 프뤼동, *복수의 얼굴*, 1804년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -2457,8 +2757,14 @@
   "pronunciation": "浩然之氣 · hoyeonjigi",
   "hand": "오늘의 단어",
   "hook": "맹자가 '잘 기른다'고 자랑한 것은 재산이 아니었다. **마음의 크기였다.**",
-  "cover": "",
+  "cover": "lesson_en_58",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_58",
+    "alt": "푸른빛과 금빛에 잠긴 눈 덮인 산맥이 안개 낀 골짜기 위로 웅장하게 솟아 있다.",
+    "caption": "토머스 모런, *시에라산맥의 정상*, 1872~75년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -2494,8 +2800,14 @@
   "pronunciation": "靑出於藍 · cheongchureoram",
   "hand": "오늘의 단어",
   "hook": "쪽풀에서 뽑은 물감이 쪽풀보다 더 푸르다. **스승이 가장 기뻐하는 패배다.**",
-  "cover": "",
+  "cover": "lesson_es_26",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_26",
+    "alt": "앉아 있는 노인 곁에서 아이가 선 채로 책을 읽고 있다.",
+    "caption": "장자크 드 부아시외, *책 읽는 아이와 노인*, 1770년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -2530,8 +2842,14 @@
   "title": "싸우지 않으면 화친이요, 화친은 매국이다",
   "hand": "흥선대원군, 1871년",
   "hook": "돌비석 하나에 열두 글자. **선택지는 둘뿐이었고, 그중 하나는 '나라를 파는 것'이었다.**",
-  "cover": "",
+  "cover": "lesson_de_51",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_51",
+    "alt": "옛 돌북과 비석에 새겨진 글자를 한 줄씩 가지런히 옮겨 쓴 서예 작품이다.",
+    "caption": "전대흔, 석고문과 벽락비 임서, 서예, 청나라 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1871년",
@@ -2584,8 +2902,14 @@
   "pronunciation": "登龍門 · deungyongmun",
   "hand": "오늘의 단어",
   "hook": "급류를 거슬러 오른 잉어는 용이 된다. **그 문의 이름이 등용문이다.**",
-  "cover": "",
+  "cover": "lesson_ja_85",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_85",
+    "alt": "푸른 소용돌이 속에서 큰 잉어가 입을 벌리고 힘차게 솟구친다.",
+    "caption": "가쓰시카 다이토 2세, *잉어*, 1830~44년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -2621,8 +2945,14 @@
   "pronunciation": "過猶不及 · gwayubulgeup",
   "hand": "오늘의 단어",
   "hook": "지나친 것과 모자란 것은 같다. **공자가 두 제자를 비교하며 한 말이다.**",
-  "cover": "",
+  "cover": "lesson_gargantua",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_gargantua",
+    "alt": "식탁에 앉은 수염 난 거인에게 조그만 하인들이 음식을 끝없이 날라 온다.",
+    "caption": "*이름난 가르강튀아*, 에피날 펠르랭 인쇄 민중 판화, 1800년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -2658,8 +2988,14 @@
   "pronunciation": "溫故知新 · ongojisin",
   "hand": "오늘의 단어",
   "hook": "옛것을 데워 새것을 안다. **'溫'은 원래 '데운다'는 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_ja_88",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_88",
+    "alt": "남녀가 단풍 가지를 태워 술을 따뜻하게 데우고 곁에 어린아이가 있다.",
+    "caption": "스즈키 하루노부, *숲에서 단풍을 태워 술을 데우다*, 1768년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -2765,8 +3101,14 @@
   "pronunciation": "苦盡甘來 · gojingamnae",
   "hand": "오늘의 단어",
   "hook": "쓴맛이 다하면 단맛이 온다. **인생을 혀로 설명한 사자성어다.**",
-  "cover": "",
+  "cover": "lesson_w_repit",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_repit",
+    "alt": "밀을 베던 농부들이 배나무 그늘에 둘러앉아 먹고 마시며 달콤하게 쉬고 있다.",
+    "caption": "피터르 브뤼헐(대), *추수하는 사람들*, 1565년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -2802,8 +3144,14 @@
   "pronunciation": "塞翁之馬 · saeongjima",
   "hand": "오늘의 단어",
   "hook": "말이 도망갔다. 불행일까? **변방의 노인은 대답하지 않았다.**",
-  "cover": "",
+  "cover": "lesson_de_8",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_8",
+    "alt": "금빛 구리로 만든 말이 갈기를 날리며 달려가는 모양의 풍향계이다.",
+    "caption": "앨빈 L. 주얼, *달리는 말 모양의 풍향계*, 1860년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -2839,8 +3187,14 @@
   "pronunciation": "虛心坦懷 · heosimtanhoe",
   "hand": "오늘의 단어",
   "hook": "마음을 비우고 속을 평평하게 펼친다. **협상 기사에 자주 나오는 말이다.**",
-  "cover": "",
+  "cover": "lesson_en_127",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_127",
+    "alt": "소박한 방의 작은 난로 곁에서 남자 넷이 이야기를 나누고 바닥에는 개가 잠들어 있다.",
+    "caption": "토머스 힉스, *친구의 충고*, 1881~90년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -2875,8 +3229,14 @@
   "title": "이런들 어떠하리, 저런들 어떠하리",
   "hand": "이방원과 정몽주, 1392년경",
   "hook": "한 사람이 노래로 물었다. 다른 사람이 노래로 대답했다. **그 대답이 그의 목숨값이 되었다.**",
-  "cover": "",
+  "cover": "lesson_w_volubile",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_volubile",
+    "alt": "나팔꽃 덩굴이 대나무 지주를 휘감고 올라가며 색색의 꽃을 피웠다.",
+    "caption": "우타가와 히로시게, *나팔꽃*, 1840년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "말의 대결 · 1392년경",
@@ -2933,8 +3293,14 @@
   "pronunciation": "日就月將 · ilchwiwoljang",
   "hand": "오늘의 단어",
   "hook": "날마다 나아가고 달마다 자란다. **3천 년 전 시에 나오는 말이다.**",
-  "cover": "",
+  "cover": "lesson_w_dichotomie",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_dichotomie",
+    "alt": "반쯤 차오른 달의 분화구와 바다가 가는 선으로 섬세하게 새겨져 있다.",
+    "caption": "클로드 멜랑, *상현달*, 인그레이빙, 1635년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -2970,8 +3336,14 @@
   "pronunciation": "刮目相對 · gwalmoksangdae",
   "hand": "오늘의 단어",
   "hook": "무식하다는 놀림을 받던 장수가 있었다. **사흘 뒤, 친구는 눈을 비벼야 했다.**",
-  "cover": "",
+  "cover": "lesson_es_153",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_153",
+    "alt": "눈썹을 치켜올리고 눈을 크게 뜬 얼굴이 놀라움과 감탄을 드러낸다.",
+    "caption": "에두아르두스 야코부스(샤를 르브룅 원작), *놀라움이 섞인 감탄*, 1698년 이후 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -3007,8 +3379,14 @@
   "pronunciation": "換骨奪胎 · hwangoltaltae",
   "hand": "오늘의 단어",
   "hook": "원래는 신선이 되는 방법이었다. **나중에는 시를 짓는 비법이 되었다.**",
-  "cover": "",
+  "cover": "lesson_w_ephemere",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ephemere",
+    "alt": "날개를 펼친 큰 사슴벌레 둘레에 나비와 잠자리 같은 곤충들이 가득 그려져 있다.",
+    "caption": "요리스 후프나헐, *곤충과 바람 신의 머리*, 펜과 수채, 1590~1600년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -3109,8 +3487,14 @@
   "pronunciation": "勞心焦思 · nosimchosa",
   "hand": "오늘의 단어",
   "hook": "마음이 일하고 생각이 탄다. **걱정의 무게를 그대로 담은 말이다.**",
-  "cover": "",
+  "cover": "lesson_es_1",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_1",
+    "alt": "수염 난 남자가 잠을 이루지 못하고 창밖을 바라보고 있다.",
+    "caption": "앙리 드 툴루즈로트레크, *잠 못 드는 밤*, 1893년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -3146,8 +3530,14 @@
   "pronunciation": "戰戰兢兢 · jeonjeongeunggeung",
   "hand": "오늘의 단어",
   "hook": "깊은 연못가에 선 듯, 얇은 얼음 위를 걷는 듯. **그 떨림이 네 글자가 되었다.**",
-  "cover": "",
+  "cover": "lesson_en_111",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_111",
+    "alt": "흰 치마를 입은 줄타기 곡예사가 어두운 관중 위에서 아슬아슬하게 균형을 잡고 있다.",
+    "caption": "장 루이 포랭, *줄 타는 곡예사*, 1885년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -3183,8 +3573,14 @@
   "pronunciation": "愚公移山 · ugongisan",
   "hand": "오늘의 단어",
   "hook": "아흔 살 노인이 산을 옮기겠다고 했다. **사람들은 웃었다.**",
-  "cover": "",
+  "cover": "lesson_es_130",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_130",
+    "alt": "두 남자가 넓은 들판에서 몸을 굽혀 묵묵히 삽으로 땅을 파고 있다.",
+    "caption": "장프랑수아 밀레, *땅 파는 사람들*, 1855~56년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -3219,8 +3615,14 @@
   "title": "이날에 목 놓아 통곡하노라",
   "hand": "장지연, 1905년",
   "hook": "신문 사설 한 편이 검열을 피해 실렸다. **제목은 다섯 글자, '이날에 목 놓아 크게 운다'였다.**",
-  "cover": "",
+  "cover": "lesson_en_85",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_85",
+    "alt": "한 여인이 무릎을 꿇고 두 손에 얼굴을 묻은 채 울고 있다.",
+    "caption": "빈센트 반 고흐, *우는 여인*, 1883년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1905년 11월 20일",
@@ -3273,8 +3675,14 @@
   "pronunciation": "磨斧作針 · mabujakchim",
   "hand": "오늘의 단어",
   "hook": "어린 이백은 공부를 그만두려 했다. **냇가의 한 노파가 그를 붙잡았다.**",
-  "cover": "",
+  "cover": "lesson_en_80",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_80",
+    "alt": "젊은 여인이 푸른 방에서 고개를 숙이고 바느질에 몰두하고 있다.",
+    "caption": "피에르오귀스트 르누아르, *바느질하는 젊은 여인*, 1879년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -3310,8 +3718,14 @@
   "pronunciation": "守株待兔 · sujudaeto",
   "hand": "오늘의 단어",
   "hook": "토끼 한 마리가 그루터기에 부딪혀 죽었다. **농부는 그날부터 쟁기를 내려놓았다.**",
-  "cover": "",
+  "cover": "lesson_w_superfetatoire",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_superfetatoire",
+    "alt": "갈색 토끼 한 마리가 귀를 세운 채 웅크리고 있고 털이 한 올 한 올 보인다.",
+    "caption": "알브레히트 뒤러, *산토끼*, 수채와 과슈, 1502년(원화는 빈 알베르티나 소장) · 위키미디어 공용, 퍼블릭 도메인"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -3347,8 +3761,14 @@
   "pronunciation": "刻舟求劍 · gakjugugeom",
   "hand": "오늘의 단어",
   "hook": "강물에 칼을 떨어뜨린 남자는 뱃전에 금을 그었다. **배는 계속 움직이고 있었다.**",
-  "cover": "",
+  "cover": "lesson_es_43",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_43",
+    "alt": "숲이 우거진 넓은 강에서 한 남자가 배에 서서 장대로 물을 밀며 나아간다.",
+    "caption": "스타니슬라스 레핀, *프랑스의 어느 개울*, 1880년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -3449,8 +3869,14 @@
   "pronunciation": "四面楚歌 · samyeonchoga",
   "hand": "오늘의 단어",
   "hook": "밤이 되자 사방에서 고향의 노래가 들렸다. **항우는 그 노래가 무엇을 뜻하는지 알았다.**",
-  "cover": "",
+  "cover": "lesson_siege1453",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_siege1453",
+    "alt": "성벽에 둘러싸인 도시를 군대의 천막과 배들이 사방에서 에워싸고 있다.",
+    "caption": "*콘스탄티노폴리스 공방전*, 장 르 타베르니에 작으로 전하는 세밀화, 1455년 이후 · 프랑스 국립도서관, 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -3486,8 +3912,14 @@
   "pronunciation": "兔死狗烹 · tosagupaeng",
   "hand": "오늘의 단어",
   "hook": "천하를 얻게 해 준 장군이 체포되었다. **그는 사냥개의 운명을 떠올렸다.**",
-  "cover": "",
+  "cover": "lesson_w_sagace",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_sagace",
+    "alt": "사냥꾼이 잡은 짐승을 들어 올리자 사냥개가 코를 치켜들고 올려다본다.",
+    "caption": "귀스타브 쿠르베, *사냥이 끝난 뒤*, 1859년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -3523,8 +3955,14 @@
   "pronunciation": "甘呑苦吐 · gamtangoto",
   "hand": "오늘의 단어",
   "hook": "달면 삼키고 쓰면 뱉는다. **우리 속담을 한자 네 자로 옮긴 말이다.**",
-  "cover": "",
+  "cover": "lesson_w_amertume",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_amertume",
+    "alt": "한 남자가 쓴 약을 맛보고 눈을 질끈 감으며 입을 크게 벌려 얼굴을 찡그린다.",
+    "caption": "아드리안 브라우어르, *쓴 약*, 1636~1638년경 · 슈테델 미술관(프랑크푸르트), 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -3559,8 +3997,14 @@
   "title": "합하면 이루고 흩어지면 패한다",
   "hand": "안중근, 1910년",
   "hook": "사형 선고를 받은 남자가 감옥에서 책을 쓰기 시작했다. **제목은 『동양평화론』. 그는 그것을 끝내지 못했다.**",
-  "cover": "",
+  "cover": "lesson_w_inherent",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_inherent",
+    "alt": "거친 바다의 작은 배에서 두 어부가 힘을 합쳐 청어가 가득한 그물을 끌어 올린다.",
+    "caption": "윈즐로 호머, *청어 그물*, 1885년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1910년",
@@ -3612,8 +4056,14 @@
   "pronunciation": "泣斬馬謖 · eupchammasok",
   "hand": "오늘의 단어",
   "hook": "제갈량은 가장 아끼던 장수를 처형했다. **그리고 울었다.**",
-  "cover": "",
+  "cover": "lesson_w_blamer",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_blamer",
+    "alt": "엄한 얼굴의 아버지가 무릎 꿇고 비는 자식을 밀어내고 둘레의 사람들이 슬퍼한다.",
+    "caption": "장바티스트 그뢰즈, *죄지은 딸의 뉘우침*, 1770년대 초 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -3649,8 +4099,14 @@
   "pronunciation": "三顧草廬 · samgochoryeo",
   "hand": "오늘의 단어",
   "hook": "유비는 두 번이나 헛걸음을 했다. **세 번째에야 문이 열렸다.**",
-  "cover": "",
+  "cover": "lesson_en_175",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_175",
+    "alt": "삿갓을 쓴 세 나그네가 짐 실은 말과 함께 눈 내리는 언덕길을 걷고 있다.",
+    "caption": "우타가와 히로시게, *아스카산의 잔설*, 1837/38년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -3686,8 +4142,14 @@
   "pronunciation": "水魚之交 · sueojigyo",
   "hand": "오늘의 단어",
   "hook": "물고기는 물을 떠나 살 수 없다. **유비는 자신과 제갈량을 그렇게 설명했다.**",
-  "cover": "",
+  "cover": "lesson_w_torpeur",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_torpeur",
+    "alt": "검은 바탕의 둥근 접시에 주황빛 물고기 세 마리가 헤엄치듯 그려져 있다.",
+    "caption": "물고기 접시, 적화식 도기, 캄파니아, 헬골란트 화가 작으로 추정, 기원전 350~325년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -3785,8 +4247,14 @@
   "pronunciation": "管鮑之交 · gwanpojigyo",
   "hand": "오늘의 단어",
   "hook": "\"나를 낳은 이는 부모, 나를 알아준 이는 친구\". **2,600년 전 재상의 고백이다.**",
-  "cover": "",
+  "cover": "lesson_drogmans",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_drogmans",
+    "alt": "터번을 쓴 두 남자가 낮은 상을 사이에 두고 앉아 빵을 떼고 물을 마시며 함께 먹는다.",
+    "caption": "탕크레드 뒤마, *베이루트의 두 통역관*, 1889년 · 미국 의회도서관, 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -3822,8 +4290,14 @@
   "pronunciation": "竹馬故友 · jukmagou",
   "hand": "오늘의 단어",
   "hook": "대나무 막대를 말 삼아 타던 시절. **그 시절의 친구를 부르는 말이다.**",
-  "cover": "",
+  "cover": "lesson_ja_131",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_131",
+    "alt": "많은 아이들이 깃발과 부채를 들고 어울려 놀고 있다.",
+    "caption": "하규(서명), *노는 아이들*, 1508년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -3859,8 +4333,14 @@
   "pronunciation": "同病相憐 · dongbyeongsangnyeon",
   "hand": "오늘의 단어",
   "hook": "같은 병을 앓아 본 사람만 아는 것이 있다. **그래서 서로를 가엾게 여긴다.**",
-  "cover": "",
+  "cover": "lesson_w_pernicieux",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_pernicieux",
+    "alt": "병들어 지친 사람들이 한배에 모여 앉아 서로 기댄 채 고요한 물 위를 떠간다.",
+    "caption": "에르네스트 에베르, *말라리아*, 1848~1849년 · 오르세 미술관(파리), 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -3895,8 +4375,14 @@
   "title": "우리는 이에 우리 조선이 독립국임을 선언하노라",
   "hand": "민족 대표 33인, 1919년",
   "hook": "1919년 3월 1일 오후, 서울의 한 공원에서 한 청년이 종이를 펼쳐 읽기 시작했다. **첫 문장의 동사는 '선언하노라'였다.**",
-  "cover": "",
+  "cover": "lesson_s_henry",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_s_henry",
+    "alt": "사람들로 가득한 회의장에서 한 연설가가 팔을 들어 올리며 외치고 있다.",
+    "caption": "커리어 앤드 아이브스, *\"자유가 아니면 죽음을 달라!\"*, 석판화, 1876년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1919년 3월 1일",
@@ -3953,8 +4439,14 @@
   "pronunciation": "類類相從 · yuyusangjong",
   "hand": "오늘의 단어",
   "hook": "비슷한 사람끼리 모인다. **좋은 뜻으로도, 비꼬는 뜻으로도 쓴다.**",
-  "cover": "",
+  "cover": "lesson_ja_28",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_28",
+    "alt": "꽃 핀 가지에는 참새들이 모여 앉고 그 아래에서는 강아지들이 어울려 논다.",
+    "caption": "나가사와 로세쓰, *강아지와 참새와 꽃*, 1792~94년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -3990,8 +4482,14 @@
   "pronunciation": "易地思之 · yeokjisaji",
   "hand": "오늘의 단어",
   "hook": "\"내가 너라면?\". **맹자에게서 나온 생각의 기술이다.**",
-  "cover": "",
+  "cover": "lesson_en_101",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_101",
+    "alt": "은화에 서로 반대쪽을 바라보는 두 얼굴의 신이 새겨져 있다.",
+    "caption": "야누스 신을 새긴 로마 디드라크마 은화, 기원전 225~214년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -4027,8 +4525,14 @@
   "pronunciation": "結草報恩 · gyeolchoboeun",
   "hand": "오늘의 단어",
   "hook": "전쟁터에서 적장의 말이 풀에 걸려 넘어졌다. **누군가 밤사이 풀을 묶어 두었다.**",
-  "cover": "",
+  "cover": "lesson_w_fougueux",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_fougueux",
+    "alt": "투구를 쓴 병사가 앞발을 들고 날뛰는 말의 고삐를 힘껏 붙잡고 있다.",
+    "caption": "카를 베르네, *날뛰는 말을 붙잡은 흉갑기병*, 석판화, 1817~1836년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -4134,8 +4638,14 @@
   "pronunciation": "白骨難忘 · baekgollanmang",
   "hand": "오늘의 단어",
   "hook": "뼈만 남아도 잊지 못한다. **옛사람들의 감사는 이 정도였다.**",
-  "cover": "",
+  "cover": "lesson_es_74",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_74",
+    "alt": "화려한 꽃무늬 천 위에 해골 세 개가 나란히 놓여 있다.",
+    "caption": "폴 세잔, *세 개의 해골*, 1902~1906년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -4171,8 +4681,14 @@
   "pronunciation": "靑天霹靂 · cheongcheonbyeongnyeok",
   "hand": "오늘의 단어",
   "hook": "원래는 붓놀림을 칭찬한 말이었다. **지금은 나쁜 소식에 쓴다.**",
-  "cover": "",
+  "cover": "lesson_ja_12",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_12",
+    "alt": "폭풍우 치는 하늘 아래 언덕 위의 성과 무너진 벽으로 비가 비스듬히 쏟아진다.",
+    "caption": "샤를 쿠르트리, *번개*, 1868년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -4208,8 +4724,14 @@
   "pronunciation": "雪上加霜 · seolsanggasang",
   "hand": "오늘의 단어",
   "hook": "눈이 쌓인 곳에 서리까지 내린다. **불운이 겹치는 날의 말이다.**",
-  "cover": "",
+  "cover": "lesson_es_149",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_149",
+    "alt": "알프스 골짜기에 눈보라와 눈사태와 폭풍이 한꺼번에 휘몰아치고 아래에 사람들이 조그맣게 보인다.",
+    "caption": "조지프 말러드 윌리엄 터너, *아오스타 계곡: 눈보라, 눈사태, 폭풍우*, 1836~37년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -4244,8 +4766,14 @@
   "title": "대한민국은 민주공화제로 함",
   "hand": "대한민국 임시정부, 1919년",
   "hook": "나라를 잃은 사람들이 남의 나라 땅에서 헌법을 만들었다. **첫 조항은 단 한 줄이었다.**",
-  "cover": "",
+  "cover": "lesson_w_emoi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_emoi",
+    "alt": "선거가 열린 광장에 빽빽이 모인 시민들이 깃발과 현수막을 흔들고 있다.",
+    "caption": "토머스 롤런드슨·오거스터스 찰스 퓨진, *코번트 가든 시장, 웨스트민스터 선거*, 채색 애쿼틴트, 1808년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1919년 4월 11일",
@@ -4302,8 +4830,14 @@
   "pronunciation": "錦上添花 · geumsangcheomhwa",
   "hand": "오늘의 단어",
   "hook": "비단만으로도 아름다운데 그 위에 꽃을 수놓는다. **설상가상의 반대말이다.**",
-  "cover": "",
+  "cover": "lesson_en_92",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_92",
+    "alt": "비단 두루마리에 사계절의 꽃과 바위와 풀이 시 구절과 함께 그려져 있다.",
+    "caption": "왕곡상, *사계절의 꽃과 시*, 1531년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -4339,8 +4873,14 @@
   "pronunciation": "畫龍點睛 · hwaryongjeomjeong",
   "hand": "오늘의 단어",
   "hook": "화가는 용 네 마리를 그리고 눈동자만 남겼다. **눈을 찍자 무슨 일이 일어났을까.**",
-  "cover": "",
+  "cover": "lesson_ja_46",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_46",
+    "alt": "분수가 있는 정원에서 흰옷 입은 여인이 붓을 들어 캔버스에 색을 얹고 있다.",
+    "caption": "존 싱어 사전트, *빌라 토를로니아의 분수, 이탈리아 프라스카티*, 1907년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -4376,8 +4916,14 @@
   "pronunciation": "白眉 · baengmi",
   "hand": "오늘의 단어",
   "hook": "다섯 형제 중 가장 뛰어난 이는 눈썹이 하얬다. **그래서 '최고'를 흰 눈썹이라 한다.**",
-  "cover": "",
+  "cover": "lesson_en_26",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_26",
+    "alt": "흰 수염의 노인이 나무 탁자에 앉아 긴 담뱃대에 불을 붙이고 있다.",
+    "caption": "요한 카를 로트, *담뱃대에 불을 붙이는 노인*, 1660년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -4483,8 +5029,14 @@
   "pronunciation": "壓卷 · apgwon",
   "hand": "오늘의 단어",
   "hook": "과거 시험 답안지 더미. **가장 잘 쓴 답안은 맨 위에서 다른 답안을 눌렀다.**",
-  "cover": "",
+  "cover": "lesson_ja_32",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_32",
+    "alt": "흰 수염의 노인이 커다란 책과 모래시계가 놓인 책상에서 깃펜을 들고 있다.",
+    "caption": "살로몬 더 코닝크, *서기*, 연도 미상 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -4520,8 +5072,14 @@
   "pronunciation": "推敲 · toego",
   "hand": "오늘의 단어",
   "hook": "민다로 할까, 두드린다로 할까. **한 글자를 고민하던 시인이 고관의 행렬에 부딪혔다.**",
-  "cover": "",
+  "cover": "lesson_w_apophtegme",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_apophtegme",
+    "alt": "모자를 쓴 학자가 책과 꽃병이 놓인 책상 앞에서 골똘히 글을 쓰고 있다.",
+    "caption": "알브레히트 뒤러, *로테르담의 에라스뮈스*, 인그레이빙, 1526년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -4557,8 +5115,14 @@
   "pronunciation": "自家撞着 · jagadangchak",
   "hand": "오늘의 단어",
   "hook": "자기 말이 자기 말에 부딪힌다. **토론에서 가장 피해야 할 상태다.**",
-  "cover": "",
+  "cover": "lesson_w_prolixe",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_prolixe",
+    "alt": "높은 연단의 연설가가 방해받을까 두려워 스스로 말을 끊고 아래의 남자를 내려다본다.",
+    "caption": "오노레 도미에, *돌아온 방코글레비주앵*, 『르 샤리바리』 1869년 12월 14일 자 석판화 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -4593,8 +5157,14 @@
   "title": "강도 일본이 우리의 국호를 없이하며",
   "hand": "신채호, 1923년",
   "hook": "역사학자가 쓴 혁명 선언. **첫 문장의 주어는 '강도'였다.**",
-  "cover": "",
+  "cover": "lesson_patrie",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_patrie",
+    "alt": "광장에 모인 군중 앞에서 말을 탄 이들이 조국이 위험에 빠졌음을 알리고 있다.",
+    "caption": "*조국이 위험에 처했음을 선포하다*, 1792년 7월 · 미국 의회도서관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1923년",
@@ -4647,8 +5217,14 @@
   "pronunciation": "矛盾 · mosun",
   "hand": "오늘의 단어",
   "hook": "\"이 창으로 이 방패를 찌르면 어떻게 되오?\". **상인은 대답하지 못했다.**",
-  "cover": "",
+  "cover": "lesson_w_debonnaire",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_debonnaire",
+    "alt": "한 손에는 창처럼 긴 십자가를, 다른 손에는 붉은 방패를 든 사람이 글자로 가득한 면 위에 서 있다.",
+    "caption": "*그리스도의 병사로 그린 루트비히 경건왕*, 라바누스 마우루스 『성스러운 십자가 찬미』의 세밀화, 9세기 · 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -4684,8 +5260,14 @@
   "pronunciation": "杞憂 · giu",
   "hand": "오늘의 단어",
   "hook": "하늘이 무너질까 봐 잠을 못 이룬 사람이 있었다. **기나라 사람이었다.**",
-  "cover": "",
+  "cover": "lesson_ja_117",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_117",
+    "alt": "금방이라도 무너질 듯한 먹구름 아래 바닷가에 사람들이 모여 있다.",
+    "caption": "외젠 부댕, *다가오는 폭풍*, 1864년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -4721,8 +5303,14 @@
   "pronunciation": "老婆心 · nopasim",
   "hand": "오늘의 단어",
   "hook": "\"노파심에서 하는 말인데\". **원래는 선사의 자비심을 가리켰다.**",
-  "cover": "",
+  "cover": "lesson_w_ferveur",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ferveur",
+    "alt": "주름진 얼굴의 노파가 촛불 빛 속에서 묵주를 쥐고 두 손 모아 빌고 있다.",
+    "caption": "마티아스 스톰, *기도하는 노파*, 1630년대 말~1640년대 초 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -4824,8 +5412,14 @@
   "pronunciation": "惰性 · taseong",
   "hand": "오늘의 단어",
   "hook": "물리학에서는 멈추지 않으려는 힘. **생활에서는 바뀌지 않으려는 습관이다.**",
-  "cover": "",
+  "cover": "lesson_en_59",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_59",
+    "alt": "모자를 쓴 노인이 불가의 의자에 앉아 늘 그러듯 긴 담뱃대에 불을 붙인다.",
+    "caption": "요제프 이스라엘스, *담배 피우는 사람*, 1882년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 과학",
@@ -4861,8 +5455,14 @@
   "pronunciation": "警鐘 · gyeongjong",
   "hand": "오늘의 단어",
   "hook": "불이 나면 종을 쳤다. **지금은 사회에 종을 친다.**",
-  "cover": "",
+  "cover": "lesson_w_ebranler",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ebranler",
+    "alt": "교회 종지기가 두 손으로 밧줄을 힘껏 당겨 종을 울리고 있다.",
+    "caption": "J. J. 그랑빌, *종지기*, 베랑제 『전집』의 목판 삽화, 1836년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -4898,8 +5498,14 @@
   "pronunciation": "一針 · ilchim",
   "hand": "오늘의 단어",
   "hook": "침 한 대로 병을 다스리듯. **말 한마디로 잘못을 찌른다.**",
-  "cover": "",
+  "cover": "lesson_w_admonester",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_admonester",
+    "alt": "정원에서 수도사가 손을 들어 훈계하고 분홍 옷의 젊은 여인은 고개를 돌린다.",
+    "caption": "제앙조르주 비베르, *꾸지람*, 1874년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -4934,8 +5540,14 @@
   "title": "어린이를 내려다보지 마시고 쳐다보아 주시오",
   "hand": "방정환, 1923년",
   "hook": "'어린이'라는 말이 널리 쓰이게 된 것은 한 사람 덕분이었다. **그는 그 말에 선언문 하나를 붙였다.**",
-  "cover": "",
+  "cover": "lesson_de_170",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_170",
+    "alt": "밝은 옷을 입은 아이들이 바닷가 얕은 물에서 즐겁게 놀고 있다.",
+    "caption": "에드워드 헨리 포타스트, *휴일*, 1915년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1923년 5월 1일",
@@ -4988,8 +5600,14 @@
   "pronunciation": "正鵠 · jeonggok",
   "hand": "오늘의 단어",
   "hook": "과녁 한가운데의 작은 점. **말이 거기에 꽂히면 '정곡을 찔렀다'고 한다.**",
-  "cover": "",
+  "cover": "lesson_ja_67",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_67",
+    "alt": "장식이 있는 화살통 두 개와 활과 화살이 펜으로 그려져 있다.",
+    "caption": "피사넬로, *화살통과 화살집*, 1438년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -5025,8 +5643,14 @@
   "pronunciation": "不世出 · bulsechul",
   "hand": "오늘의 단어",
   "hook": "한 세대에 한 번도 나오기 힘든 사람. **최고의 찬사 가운데 하나다.**",
-  "cover": "",
+  "cover": "lesson_de_90",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_90",
+    "alt": "빙하로 덮인 산봉우리가 갈라진 얼음 너머로 홀로 우뚝 솟아 있다.",
+    "caption": "오귀스트로잘리 비송, *몽모디, 사부아*, 1860년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -5062,8 +5686,14 @@
   "pronunciation": "前無後無 · jeonmuhumu",
   "hand": "오늘의 단어",
   "hook": "앞에도 없고 뒤에도 없다. **역사에서 단 한 번이라는 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_ja_101",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_101",
+    "alt": "갑옷을 두른 듯한 코뿔소 한 마리가 옆모습으로 서 있다.",
+    "caption": "알브레히트 뒤러, *코뿔소*, 1515년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -5171,8 +5801,14 @@
   "pronunciation": "反響 · banhyang",
   "hand": "오늘의 단어",
   "hook": "산에서 외치면 소리가 돌아온다. **좋은 연설도 그렇게 돌아온다.**",
-  "cover": "",
+  "cover": "lesson_ja_68",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_68",
+    "alt": "절벽과 큰 바위 사이 깊은 골짜기로 가느다란 물줄기가 흘러간다.",
+    "caption": "로돌프 브레댕, *협곡의 급류*, 1871년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -5208,8 +5844,14 @@
   "pronunciation": "波長 · pajang",
   "hand": "오늘의 단어",
   "hook": "돌을 던지면 물결이 퍼진다. **말을 던져도 물결이 퍼진다.**",
-  "cover": "",
+  "cover": "lesson_ja_123",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_123",
+    "alt": "수련이 떠 있는 연못의 수면이 푸른빛과 초록빛으로 잔잔히 일렁인다.",
+    "caption": "클로드 모네, *수련*, 1906년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 과학",
@@ -5245,8 +5887,14 @@
   "pronunciation": "餘波 · yeopa",
   "hand": "오늘의 단어",
   "hook": "폭풍은 지나갔다. **그러나 바다는 아직 출렁인다.**",
-  "cover": "",
+  "cover": "lesson_ja_164",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_164",
+    "alt": "흰 파도가 바닷가 바위에 부서지고 멀리 기울어진 배가 보인다.",
+    "caption": "요한 크리스티안 달, *폭풍 속의 노르웨이 해안*, 1819년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -5281,8 +5929,14 @@
   "title": "강보에 싸인 두 병정에게",
   "hand": "윤봉길, 1932년",
   "hook": "스물네 살의 아버지가 거사를 앞두고 두 아들에게 글을 남겼다. **아이들은 아직 글을 읽을 수 없는 나이였다.**",
-  "cover": "",
+  "cover": "lesson_en_139",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_139",
+    "alt": "곡괭이를 멘 아버지가 어린아이를 안고 가족과 함께 길을 떠난다.",
+    "caption": "테오필알렉상드르 스탱랑, *파드칼레의 분노*, 1893년 12월 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1932년 4월",
@@ -5339,8 +5993,14 @@
   "pronunciation": "龜鑑 · gwigam",
   "hand": "오늘의 단어",
   "hook": "거북 등껍질과 거울. **둘 다 옛사람이 앞일과 자신을 비춰 보던 물건이다.**",
-  "cover": "",
+  "cover": "lesson_de_15",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_15",
+    "alt": "베일을 쓴 여인이 거울 앞에 옆모습으로 서 있고 팔에는 뱀이 감겨 있다.",
+    "caption": "히로니무스 비릭스(요하네스 스트라다누스 원화), *신중함*, 1598년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -5376,8 +6036,14 @@
   "pronunciation": "傍證 · bangjeung",
   "hand": "오늘의 단어",
   "hook": "'방증'과 '반증'. **한 글자 차이로 뜻이 정반대가 된다.**",
-  "cover": "",
+  "cover": "lesson_ja_143",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_143",
+    "alt": "등불을 든 여인이 장지문에 비친 사람들의 그림자를 돌아본다.",
+    "caption": "이소다 고류사이(추정), *장지문에 비친 그림자를 돌아보는 유녀*, 1770년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -5413,8 +6079,14 @@
   "pronunciation": "反證 · banjeung",
   "hand": "오늘의 단어",
   "hook": "\"이는 ~을 반증한다\"는 문장의 절반은 틀렸다. **올바른 단어는 따로 있다.**",
-  "cover": "",
+  "cover": "lesson_w_paradigme",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_paradigme",
+    "alt": "한가운데의 금빛 태양을 행성들의 궤도와 황도 별자리가 둘러싸고 있는 천체도이다.",
+    "caption": "안드레아스 셀라리우스, *코페르니쿠스의 천체도*, 『대우주의 조화』 수록, 암스테르담, 1660년경 · 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -5522,8 +6194,14 @@
   "pronunciation": "一喝 · ilgal",
   "hand": "오늘의 단어",
   "hook": "선사는 제자를 깨우칠 때 크게 소리쳤다. **한 번의 고함이 긴 설명보다 나았다.**",
-  "cover": "",
+  "cover": "lesson_ja_98",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_98",
+    "alt": "얼굴에 붉은 분장을 한 가부키 배우가 팔짱을 끼고 매섭게 노려본다.",
+    "caption": "우타가와 구니사다, *우메오마루로 분한 3대 아라시 기치사부로*, 1840년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -5559,8 +6237,14 @@
   "pronunciation": "叱咤 · jilta",
   "hand": "오늘의 단어",
   "hook": "두 글자가 모두 '꾸짖다'. **그만큼 큰 꾸지람이다.**",
-  "cover": "",
+  "cover": "lesson_w_courroux",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_courroux",
+    "alt": "한 사람이 채찍을 치켜들고 성전의 장사꾼들을 크게 꾸짖으며 몰아낸다.",
+    "caption": "렘브란트, *성전에서 장사꾼을 쫓아내는 그리스도*, 에칭, 1635년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -5596,8 +6280,14 @@
   "pronunciation": "悔恨 · hoehan",
   "hand": "오늘의 단어",
   "hook": "후회는 지나간다. **회한은 남는다.**",
-  "cover": "",
+  "cover": "lesson_en_50",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_50",
+    "alt": "수염 난 노인이 붉어진 눈으로 위를 바라보며 가슴에 손을 얹고 있다.",
+    "caption": "후세페 데 리베라, *참회하는 성 베드로*, 1630년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -5632,8 +6322,14 @@
   "title": "나는 우리나라가 세계에서 가장 아름다운 나라가 되기를 원한다",
   "hand": "김구, 1947년",
   "hook": "독립운동가가 해방된 조국에 바라는 것을 썼다. **그는 가장 강한 나라가 아니라 가장 아름다운 나라를 원했다.**",
-  "cover": "",
+  "cover": "lesson_w_amene",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_amene",
+    "alt": "푸른 하늘 아래 언덕 위 둥근 신전과 큰 나무들, 다리와 바다가 어우러진 아름다운 땅이 펼쳐진다.",
+    "caption": "클로드 로랭, *행렬이 있는 델포이 풍경*, 1673년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1947년",
@@ -5691,8 +6387,14 @@
   "pronunciation": "恨 · han",
   "hand": "오늘의 단어",
   "hook": "번역하기 가장 어려운 한국어 단어 가운데 하나. **슬픔도 분노도 아닌, 그 둘이 오래 굳은 것이다.**",
-  "cover": "",
+  "cover": "lesson_en_83",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_83",
+    "alt": "한 사람이 어두운 물가에서 뺨을 손에 괴고 눈을 내리깐 채 앉아 있다.",
+    "caption": "에드바르 뭉크, *멜랑콜리 III*, 1902년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -5728,8 +6430,14 @@
   "pronunciation": "情 · jeong",
   "hand": "오늘의 단어",
   "hook": "사랑과도 우정과도 다르다. **함께 보낸 시간이 만든 끈이다.**",
-  "cover": "",
+  "cover": "lesson_ja_137",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_137",
+    "alt": "아늑한 부엌에서 어머니가 아이를 무릎에 앉혀 밥을 먹이고 곁에 소년과 강아지가 있다.",
+    "caption": "빌럼 판 미리스, *아이에게 밥을 먹이는 어머니(행복한 어머니)*, 1707년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -5765,8 +6473,14 @@
   "pronunciation": "nunchi",
   "hand": "오늘의 단어",
   "hook": "아무도 말하지 않았는데 다 알아챈다. **그 능력에 붙은 한국어 이름이다.**",
-  "cover": "",
+  "cover": "lesson_ja_145",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_145",
+    "alt": "한 남자가 살짝 열린 문 뒤에서 얼굴만 내밀고 안을 살핀다.",
+    "caption": "앙리 드 툴루즈로트레크, *문가에서*, 1885년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -5868,8 +6582,14 @@
   "pronunciation": "興 · heung",
   "hand": "오늘의 단어",
   "hook": "장단 하나에 어깨가 들썩인다. **마음이 '일어나는' 순간이다.**",
-  "cover": "",
+  "cover": "lesson_w_allegresse",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_allegresse",
+    "alt": "농부 한 쌍이 팔을 들고 다리를 차올리며 신나게 춤춘다.",
+    "caption": "알브레히트 뒤러, *춤추는 농부 부부*, 1514년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -5905,8 +6625,14 @@
   "pronunciation": "神明 · sinmyeong",
   "hand": "오늘의 단어",
   "hook": "신이 내린 듯 흥겹다. **'신명 나다'에는 그런 뜻이 숨어 있다.**",
-  "cover": "",
+  "cover": "lesson_de_165",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_165",
+    "alt": "주막 앞마당에서 농부들이 붉은 천을 휘날리며 춤추고 사람들이 둘러서서 구경한다.",
+    "caption": "다비트 테니르스(자), *춤추는 농부들이 있는 풍경*, 1645~50년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -5942,8 +6668,14 @@
   "pronunciation": "古拙 · gojolhada",
   "hand": "오늘의 단어",
   "hook": "서툴러 보이는데 아름답다. **조선 백자를 설명할 때 자주 나오는 말이다.**",
-  "cover": "",
+  "cover": "lesson_es_133",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_133",
+    "alt": "보름달처럼 둥근 백자 항아리에 은은한 분홍빛 얼룩이 배어 있다.",
+    "caption": "*달항아리*, 한국, 조선, 17세기 말~18세기 중엽 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -5978,8 +6710,14 @@
   "title": "마음속의 38선이 무너지고야",
   "hand": "김구, 1948년",
   "hook": "나라가 둘로 갈라지려 할 때, 한 노인이 동포들에게 울며 글을 썼다. **그는 땅 위의 선보다 마음속의 선을 먼저 보았다.**",
-  "cover": "",
+  "cover": "lesson_de_115",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_115",
+    "alt": "형제들이 구덩이 곁에서 어린 요셉을 낯선 상인에게 넘기고 있다.",
+    "caption": "주사위의 거장, *형제들에게 팔리는 요셉*, 1533년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1948년 2월 10일",
@@ -6032,8 +6770,14 @@
   "pronunciation": "質樸 · jilbakhada",
   "hand": "오늘의 단어",
   "hook": "다듬지 않은 통나무. **꾸미지 않아 더 단단한 것을 칭찬하는 말이다.**",
-  "cover": "",
+  "cover": "lesson_de_130",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_130",
+    "alt": "등받이가 높고 엮은 자리를 댄, 꾸밈없는 나무 의자이다.",
+    "caption": "작자 미상, 셰이커 공동체의 의자, 1831~40년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -6069,8 +6813,14 @@
   "pronunciation": "淡白 · dambaekhada",
   "hand": "오늘의 단어",
   "hook": "맛에도 쓰고 사람에게도 쓴다. **둘 다 '군더더기가 없다'는 칭찬이다.**",
-  "cover": "",
+  "cover": "lesson_w_limpide",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_limpide",
+    "alt": "돌 선반 위에 맑은 물 한 잔과 마늘 세 통, 갈색 주전자가 놓여 있다.",
+    "caption": "장 시메옹 샤르댕, *물잔과 커피 주전자*, 1760년경 · 카네기 미술관(피츠버그)"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -6106,8 +6856,14 @@
   "pronunciation": "眞率 · jinsolhada",
   "hand": "오늘의 단어",
   "hook": "사과를 받아들이게 만드는 것은 말솜씨가 아니다. **진솔함이다.**",
-  "cover": "",
+  "cover": "lesson_es_46",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_46",
+    "alt": "터번을 쓴 노인이 등불을 들고 정직한 사람을 찾아다닌다.",
+    "caption": "조반니 베네데토 카스틸리오네, *정직한 사람을 찾는 디오게네스*, 1645~1647년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -6216,8 +6972,14 @@
   "pronunciation": "謙虛 · gyeomheohada",
   "hand": "오늘의 단어",
   "hook": "낮추는 것만으로는 부족하다. **비워야 한다.**",
-  "cover": "",
+  "cover": "lesson_de_163",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_163",
+    "alt": "금빛 승려 두 사람이 무릎을 꿇고 두 손을 모은 채 눈을 내리감고 있다.",
+    "caption": "*무릎 꿇은 승려들*, 미얀마, 19세기 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -6253,8 +7015,14 @@
   "pronunciation": "傲慢 · oman",
   "hand": "오늘의 단어",
   "hook": "그리스 비극의 영웅들은 모두 이것 때문에 무너졌다. **우리말로는 '오만'이다.**",
-  "cover": "",
+  "cover": "lesson_w_outrecuidance",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_outrecuidance",
+    "alt": "태양 가까이 날아오른 이카로스가 하늘에서 떨어지고 땅에서는 농부가 밭을 간다.",
+    "caption": "아드리안 콜라르트(한스 볼 원화), *이카로스의 추락*, 1584년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -6290,8 +7058,14 @@
   "pronunciation": "偏見 · pyeongyeon",
   "hand": "오늘의 단어",
   "hook": "한쪽으로 기운 눈. **오스틴은 이것을 오만과 짝지었다.**",
-  "cover": "",
+  "cover": "lesson_es_79",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_79",
+    "alt": "높은 모자를 쓴 남자가 옆으로 돌아선 채 못마땅한 눈길로 곁눈질한다.",
+    "caption": "프란시스코 데 고야, *화가 프란시스코 고야 이 루시엔테스*, 『로스 카프리초스』 1번, 1797~1799년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -6326,8 +7100,14 @@
   "title": "널리 인간을 이롭게 하라",
   "hand": "『삼국유사』, 1281년경",
   "hook": "한 나라의 건국 신화가 네 글자로 요약된다. **그 네 글자는 지금 대한민국 교육법에 적혀 있다.**",
-  "cover": "",
+  "cover": "lesson_es_135",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_135",
+    "alt": "씨 뿌리는 사람이 갈아 놓은 밭을 성큼성큼 걸으며 곡식 씨앗을 흩뿌린다.",
+    "caption": "장프랑수아 밀레, *씨 뿌리는 사람*, 1851년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "위대한 글 · 1281년경",
@@ -6375,8 +7155,14 @@
   "pronunciation": "先入見 · seonipgyeon",
   "hand": "오늘의 단어",
   "hook": "보기도 전에 이미 본 것. **머릿속에 먼저 들어온 생각이다.**",
-  "cover": "",
+  "cover": "lesson_de_136",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_136",
+    "alt": "제복 차림의 두 감시원이 부푼 치마를 입은 여인을 의심하며 막대로 치마를 들추려 한다.",
+    "caption": "오노레 도미에, *마침내 의심받는 크리놀린*, 1857년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -6412,8 +7198,14 @@
   "pronunciation": "旣視感 · gisigam",
   "hand": "오늘의 단어",
   "hook": "처음 온 곳인데 와 본 것 같다. **프랑스어를 한자로 옮긴 말이다.**",
-  "cover": "",
+  "cover": "lesson_w_onirique",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_onirique",
+    "alt": "줄무늬 진 하늘에 턱을 괸 거대하고 신비로운 얼굴이 떠 있다.",
+    "caption": "오딜롱 르동, *꿈속에서 나는 하늘에 떠 있는 신비로운 얼굴을 보았다*, 『고야에게 바침』 1번, 1885년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 과학",
@@ -6449,8 +7241,14 @@
   "pronunciation": "所懷 · sohoe",
   "hand": "오늘의 단어",
   "hook": "은퇴식 연설에 빠지지 않는 단어. **마음에 품어 온 것을 꺼낸다는 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_ja_174",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_174",
+    "alt": "비녀를 여러 개 꽂은 여인이 눈을 내리깔고 긴 편지를 읽으며 생각에 잠겨 있다.",
+    "caption": "조분사이 에이시, *편지를 읽는 유녀*, 1820년대 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6552,8 +7350,14 @@
   "pronunciation": "感懷 · gamhoe",
   "hand": "오늘의 단어",
   "hook": "\"감회가 새롭다\". **오랜만에 돌아온 자리에서 쓰는 말이다.**",
-  "cover": "",
+  "cover": "lesson_en_110",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_110",
+    "alt": "부드러운 하늘 아래 개울가에 오래된 물레방앗간이 서 있다.",
+    "caption": "조지 이네스, *오래된 방앗간*, 1849년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6589,8 +7393,14 @@
   "pronunciation": "懷抱 · hoepo",
   "hand": "오늘의 단어",
   "hook": "오래 품고 있던 말들. **'회포를 푼다'는 그것을 밤새 꺼내 놓는 일이다.**",
-  "cover": "",
+  "cover": "lesson_ja_125",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_125",
+    "alt": "호수가 보이는 툇마루에 모인 여인들이 음악과 술과 차를 즐기고 있다.",
+    "caption": "기타가와 우타마로, *잔치를 즐기는 미인들*, 1788~90년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6626,8 +7436,14 @@
   "pronunciation": "哀歡 · aehwan",
   "hand": "오늘의 단어",
   "hook": "슬픔과 기쁨을 한 단어로 묶었다. **보통 사람의 삶이 그렇기 때문이다.**",
-  "cover": "",
+  "cover": "lesson_w_bleme",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_bleme",
+    "alt": "헐렁한 흰옷에 얼굴을 하얗게 칠한 광대 피에로가 가만히 서 있다.",
+    "caption": "폴 가바르니, *피에로*, 1850~1860년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6729,8 +7545,14 @@
   "pronunciation": "喜怒哀樂 · huiroaerak",
   "hand": "오늘의 단어",
   "hook": "네 가지 감정이면 사람의 마음을 다 그릴 수 있을까. **『중용』은 그렇다고 보았다.**",
-  "cover": "",
+  "cover": "lesson_w_grommeler",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_grommeler",
+    "alt": "다섯 사람의 얼굴이 바싹 붙어 저마다 다른 표정으로 일그러져 있다.",
+    "caption": "루이레오폴 부아이, *찡그린 얼굴들*, 1823년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6766,8 +7588,14 @@
   "pronunciation": "惻隱之心 · cheugeunjisim",
   "hand": "오늘의 단어",
   "hook": "아이가 우물에 빠지려 한다. **맹자는 그 순간의 마음으로 인간을 설명했다.**",
-  "cover": "",
+  "cover": "lesson_ja_75",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_75",
+    "alt": "흰말을 탄 기사가 헐벗은 사람에게 자기의 초록 망토를 나누어 준다.",
+    "caption": "엘 그레코, *성 마르티노와 거지*, 1597~1600년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -6803,8 +7631,14 @@
   "pronunciation": "憐憫 · yeonmin",
   "hand": "오늘의 단어",
   "hook": "동정은 위에서 아래를 본다. **연민은 옆에서 함께 아파한다.**",
-  "cover": "",
+  "cover": "lesson_ja_47",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_47",
+    "alt": "문 앞 돌계단에 주저앉은 노인이 개와 함께 손을 내밀고 창 안에서 두 사람이 내다본다.",
+    "caption": "테오도르 제리코, *가엾은 노인을 불쌍히 여기소서*, 1821년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6906,8 +7740,14 @@
   "pronunciation": "敬畏 · gyeongoe",
   "hand": "오늘의 단어",
   "hook": "사막의 밤하늘 앞에서 사람은 작아진다. **존경과 두려움이 동시에 드는 감정이다.**",
-  "cover": "",
+  "cover": "lesson_w_ineffable",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ineffable",
+    "alt": "작은 두 사람이 구름 위에 서서 빛을 둘러싼 거대한 천사들의 소용돌이를 바라본다.",
+    "caption": "귀스타브 도레, 단테 『천국편』 제31곡 삽화, 목판화, 1868년 · 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6943,8 +7783,14 @@
   "pronunciation": "肅然 · sugyeonhada",
   "hand": "오늘의 단어",
   "hook": "아무도 지시하지 않았는데 모두 조용해진다. **그 공기를 가리키는 말이다.**",
-  "cover": "",
+  "cover": "lesson_en_1",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_1",
+    "alt": "높은 천장의 고딕 성당 안에 거대한 기둥이 늘어서고 사람들이 조그맣게 보인다.",
+    "caption": "카를 프리드리히 싱켈, *빈 슈테판 대성당 내부*, 1810년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -6980,8 +7826,14 @@
   "pronunciation": "悲壯 · bijanghada",
   "hand": "오늘의 단어",
   "hook": "슬프지만 물러서지 않는다. **전장에 나서는 사람의 얼굴이다.**",
-  "cover": "",
+  "cover": "lesson_de_133",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_133",
+    "alt": "긴 옷을 입은 남자가 열쇠를 꽉 쥐고 굳은 얼굴로 앞을 바라보며 서 있다.",
+    "caption": "오귀스트 로댕, *칼레의 시민(장 데르)*, 1889년 원형 제작 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -7083,8 +7935,14 @@
   "pronunciation": "決然 · gyeoryeonhada",
   "hand": "오늘의 단어",
   "hook": "망설임이 끝난 사람의 표정. **이미 결정한 사람만 가질 수 있다.**",
-  "cover": "",
+  "cover": "lesson_ja_178",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_178",
+    "alt": "갑옷을 입은 무사가 눈 덮인 바위산 앞에서 입을 굳게 다물고 칼을 치켜든다.",
+    "caption": "슌바이사이 호쿠에이, *눈 속의 무사로 분한 4대 나카무라 우타에몬*, 1835년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -7120,8 +7978,14 @@
   "pronunciation": "斷乎 · danhohada",
   "hand": "오늘의 단어",
   "hook": "칼로 자르듯이. **'아니요'를 말하는 가장 분명한 방법이다.**",
-  "cover": "",
+  "cover": "lesson_ja_162",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_162",
+    "alt": "수염 난 종규가 귀신을 물리치려고 칼을 높이 치켜들고 있다.",
+    "caption": "가쓰카와 슌에이, *종규*, 1793년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -7157,8 +8021,14 @@
   "pronunciation": "躊躇 · jujeohada",
   "hand": "오늘의 단어",
   "hook": "두 글자 모두 '머뭇거린다'. **그만큼 발이 무겁다.**",
-  "cover": "",
+  "cover": "lesson_ja_43",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_43",
+    "alt": "파란 드레스를 입은 젊은 여인이 닫힌 문 앞에서 고개를 숙인 채 머뭇거린다.",
+    "caption": "알프레드 스테방스, *망설임*, 1867년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -7261,8 +8131,14 @@
   "pronunciation": "點綴 · jeomcheoldoeda",
   "hand": "오늘의 단어",
   "hook": "점과 점을 실로 꿴다. **한 사람의 삶이 그렇게 엮인다.**",
-  "cover": "",
+  "cover": "lesson_de_104",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_104",
+    "alt": "진주와 색색의 보석이 줄줄이 꿰어진 긴 목걸이이다.",
+    "caption": "펜던트가 달린 목걸이, 인도, 1916년 이전 입수 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -7298,8 +8174,14 @@
   "pronunciation": "反目 · banmok",
   "hand": "오늘의 단어",
   "hook": "서로 눈을 돌린다. **말하지 않아도 사이가 나쁘다는 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_w_rancune",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_rancune",
+    "alt": "책상 앞의 남자는 굳은 얼굴로 고개를 돌리고 곁의 여인은 다른 곳을 바라본다.",
+    "caption": "에드가르 드가, *토라짐*, 1870년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -7335,8 +8217,14 @@
   "pronunciation": "軋轢 · allyeok",
   "hand": "오늘의 단어",
   "hook": "조직 안에서 들리는 삐걱 소리. **원래는 수레바퀴 소리였다.**",
-  "cover": "",
+  "cover": "lesson_ja_87",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_87",
+    "alt": "바둑판을 둘러싼 아이들이 서로 밀치며 다투고 바둑돌이 바닥에 흩어져 있다.",
+    "caption": "가쓰시카 호쿠사이(슌로), *바둑을 두다 다투는 중국과 타타르 아이들*, 1790년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -7439,8 +8327,14 @@
   "pronunciation": "葛藤 · galdeung",
   "hand": "오늘의 단어",
   "hook": "칡과 등나무는 반대 방향으로 감긴다. **둘이 만나면 풀 수 없게 엉킨다.**",
-  "cover": "",
+  "cover": "lesson_ja_21",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_21",
+    "alt": "등나무 꽃이 길게 늘어진 아래로 기모노 차림의 여인들이 거닐고 있다.",
+    "caption": "도리이 기요나가, *가메이도 신사의 등꽃 구경*, 1786년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -7476,8 +8370,14 @@
   "pronunciation": "妥協 · tahyeop",
   "hand": "오늘의 단어",
   "hook": "양쪽이 한 걸음씩 물러난다. **그래야 같은 자리에 설 수 있다.**",
-  "cover": "",
+  "cover": "lesson_w_consensuel",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_consensuel",
+    "alt": "두 집안의 부모가 탁자에 둘러앉아 공증인과 조건을 의논하고 약혼한 남녀는 옆에서 손을 잡고 있다.",
+    "caption": "아브라함 보스, *계약*, 연작 *도시의 결혼* 첫 번째 판, 에칭, 1633년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -7513,8 +8413,14 @@
   "pronunciation": "折衷 · jeolchung",
   "hand": "오늘의 단어",
   "hook": "양쪽 끝을 꺾어 가운데로 모은다. **협상의 기술이다.**",
-  "cover": "",
+  "cover": "lesson_w_vilipender",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_vilipender",
+    "alt": "검은 모자를 쓴 남자가 손가락 사이에 작은 천칭을 들고 양쪽을 맞추고 있다.",
+    "caption": "아드리안 이젠브란트, *금을 다는 남자*, 1515~1520년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -7618,8 +8524,14 @@
   "pronunciation": "說得 · seoldeuk",
   "hand": "오늘의 단어",
   "hook": "말로 무엇을 얻는가. **상대의 마음이다.**",
-  "cover": "",
+  "cover": "lesson_en_131",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_131",
+    "alt": "법복 입은 변호사가 재판정을 향해 손을 뻗어 호소하고 피에로와 젊은 여인이 지켜본다.",
+    "caption": "제앙 조르주 비베르, *피에로의 재판*, 연도 미상 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -7655,8 +8567,14 @@
   "pronunciation": "懷柔 · hoeyu",
   "hand": "오늘의 단어",
   "hook": "강요하지 않고 품에 안는다. **그러나 목적은 같다.**",
-  "cover": "",
+  "cover": "lesson_ja_115",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_115",
+    "alt": "날개 달린 아이가 앉아 있는 여인의 귓가에 달콤하게 속삭이고 있다.",
+    "caption": "존 더글러스 밀러(윌리앙 부그로 원화), *사랑의 속삭임*, 1889년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -7692,8 +8610,14 @@
   "pronunciation": "雄辯 · ungbyeon",
   "hand": "오늘의 단어",
   "hook": "\"침묵은 웅변보다 강하다\". **웅변을 칭찬하려면 침묵을 데려와야 했다.**",
-  "cover": "",
+  "cover": "lesson_s_pericles",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_s_pericles",
+    "alt": "페리클레스가 아크로폴리스를 배경으로 수많은 군중 앞에서 연설하고 있다.",
+    "caption": "필리프 폰 폴츠, *페리클레스의 추도 연설*, 1852년(1875~1880년경 사진 복제) · 레이크스 미술관, 위키미디어 공용"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -7797,8 +8721,14 @@
   "pronunciation": "達辯 · dalbyeon",
   "hand": "오늘의 단어",
   "hook": "막힘없이 흐르는 말. **그러나 달변가가 늘 옳은 것은 아니다.**",
-  "cover": "",
+  "cover": "lesson_w_faconde",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_faconde",
+    "alt": "광장에서 떠돌이 약장수가 팔을 뻗으며 거침없이 말을 늘어놓는다.",
+    "caption": "오노레 도미에, 연작 *곡예사들* 중 한 점, 『라 카리카튀르』 게재 석판화, 1839년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -7834,8 +8764,14 @@
   "pronunciation": "訥辯 · nulbyeon",
   "hand": "오늘의 단어",
   "hook": "공자는 말을 더듬는 사람을 나쁘게 보지 않았다. **오히려 군자의 덕으로 보았다.**",
-  "cover": "",
+  "cover": "lesson_ja_103",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_103",
+    "alt": "수염 난 남자의 돌 머리상이 입을 가볍게 다물고 먼 곳을 바라본다.",
+    "caption": "*수염 난 남자의 머리*, 기원전 5세기, 키프로스 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -7871,8 +8807,14 @@
   "pronunciation": "寸鐵殺人 · choncheolsarin",
   "hand": "오늘의 단어",
   "hook": "한 치짜리 쇠붙이로도 사람을 쓰러뜨릴 수 있다. **짧은 말이 그렇다.**",
-  "cover": "",
+  "cover": "lesson_de_39",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_39",
+    "alt": "길고 가는 나무 화살 끝에 작은 쇠촉이 달려 있다.",
+    "caption": "화살, 1922년 이전 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -7971,8 +8913,14 @@
   "pronunciation": "語不成說 · eobulseongseol",
   "hand": "오늘의 단어",
   "hook": "말이 말이 되지 않는다. **토론에서 상대를 가장 강하게 반박하는 말이다.**",
-  "cover": "",
+  "cover": "lesson_en_187",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_187",
+    "alt": "황소 여러 마리가 허공에서 뒤엉켜 뛰고 한 마리는 거꾸로 뒤집혀 있다.",
+    "caption": "프란시스코 데 고야, *바보의 어리석음*, 『디스파라테스』 중, 1816~19년(1877년 출간) · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -8008,8 +8956,14 @@
   "pronunciation": "言語道斷 · eoneododan",
   "hand": "오늘의 단어",
   "hook": "원래는 진리가 너무 깊어 말이 끊긴다는 뜻이었다. **지금은 너무 어이없어 말이 끊긴다.**",
-  "cover": "",
+  "cover": "lesson_w_effroi",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_effroi",
+    "alt": "눈을 부릅뜬 남자가 기가 막힌 듯 입을 벌리고 굳어 있다.",
+    "caption": "존 다운먼 또는 그의 모작(샤를 르브룅 원작), *경악*, 연도 미상 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -8045,8 +8999,14 @@
   "pronunciation": "東問西答 · dongmunseodap",
   "hand": "오늘의 단어",
   "hook": "동쪽을 물었는데 서쪽을 대답한다. **정치인의 기자회견에 자주 등장한다.**",
-  "cover": "",
+  "cover": "lesson_w_incongru",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_incongru",
+    "alt": "교실에서 모자 쓴 선생이 앞에 선 아이들에게 책을 읽히고 다른 아이들은 딴 일을 한다.",
+    "caption": "알렉산더르 부트 원화에 따름, *선생과 학생들*, 17세기 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -8150,8 +9110,14 @@
   "pronunciation": "橫說竪說 · hoengseolsuseol",
   "hand": "오늘의 단어",
   "hook": "원래는 자유자재로 설법한다는 칭찬이었다. **지금은 정반대의 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_peroraison",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_peroraison",
+    "alt": "법정에서 변호사가 몸을 뒤로 젖히고 팔을 쳐들며 장황하게 떠들어 댄다.",
+    "caption": "오노레 도미에, *데모스테네스풍의 맺음말*, 연작 *법조인들*, 1847년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 토론",
@@ -8187,8 +9153,14 @@
   "pronunciation": "重言復言 · jungeonbueon",
   "hand": "오늘의 단어",
   "hook": "같은 말을 하고 또 한다. **불안할수록 그렇게 된다.**",
-  "cover": "",
+  "cover": "lesson_w_logorrhee",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_logorrhee",
+    "alt": "변호사가 팔을 들고 끝없이 변론하는 동안 한 판사는 의자에 기대 고개를 젖히고 있다.",
+    "caption": "오노레 도미에, *변호사 로베르 마케르*, 연작 *카리카튀라나*, 1838년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 설득",
@@ -8224,8 +9196,14 @@
   "pronunciation": "一目瞭然 · ilmogyoyeon",
   "hand": "오늘의 단어",
   "hook": "한 번 보면 다 보인다. **좋은 보고서가 목표로 하는 상태다.**",
-  "cover": "",
+  "cover": "lesson_ja_128",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_128",
+    "alt": "언덕 위에서 내려다본 마을의 지붕과 흰 벽들이 한눈에 들어온다.",
+    "caption": "폴 세잔, *오베르 전경*, 1873~75년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 일",
@@ -8328,8 +9306,14 @@
   "pronunciation": "明澄 · myeongjinghada",
   "hand": "오늘의 단어",
   "hook": "물이 가라앉으면 바닥이 보인다. **좋은 문장도 그렇다.**",
-  "cover": "",
+  "cover": "lesson_es_77",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_77",
+    "alt": "흰 눈이 덮인 둑 사이로 맑은 청록색 개울이 흐른다.",
+    "caption": "존 헨리 트와트먼, *얼어붙은 풍경*, 1889년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8365,8 +9349,14 @@
   "pronunciation": "含蓄 · hamchuk",
   "hand": "오늘의 단어",
   "hook": "짧은 시 한 줄에 긴 이야기가 들어 있다. **그것을 함축이라 한다.**",
-  "cover": "",
+  "cover": "lesson_en_57",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_57",
+    "alt": "물총새가 연못 위 가는 갈대 곁으로 날아 내리고 왼쪽 위에는 짧은 시가 적혀 있다.",
+    "caption": "우타가와 히로시게, *노란 꽃 핀 물풀 위의 물총새*, 1853년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8402,8 +9392,14 @@
   "pronunciation": "行間 · haenggan",
   "hand": "오늘의 단어",
   "hook": "글자가 없는 곳을 읽는다. **'행간을 읽다'는 그런 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_ja_64",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_64",
+    "alt": "페르시아어 글줄이 가는 금빛 선으로 나뉘어 층층이 쓰인 옛 필사본의 한 쪽이다.",
+    "caption": "『앵무새 이야기(투티나마)』의 본문, 1560년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8505,8 +9501,14 @@
   "pronunciation": "隱喩 · eunyu",
   "hand": "오늘의 단어",
   "hook": "\"내 마음은 호수요\". **'같다'를 빼는 순간 은유가 된다.**",
-  "cover": "",
+  "cover": "lesson_es_109",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_109",
+    "alt": "수련이 가득 떠 있는 잔잔한 물 위로 아치형 나무다리가 놓여 있다.",
+    "caption": "클로드 모네, *수련 연못*, 1900년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8542,8 +9544,14 @@
   "pronunciation": "直喩 · jigyu",
   "hand": "오늘의 단어",
   "hook": "'처럼', '같이', '듯이'. **이 작은 말들이 직유를 만든다.**",
-  "cover": "",
+  "cover": "lesson_es_163",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_163",
+    "alt": "키 큰 사이프러스들이 타오르는 불꽃처럼 소용돌이치며 하늘로 솟아 있다.",
+    "caption": "빈센트 반 고흐, *사이프러스*, 1889년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8579,8 +9587,14 @@
   "pronunciation": "逆說 · yeokseol",
   "hand": "오늘의 단어",
   "hook": "님은 갔는데 보내지 않았다. **모순인데 참이다.**",
-  "cover": "",
+  "cover": "lesson_en_104",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_104",
+    "alt": "오이디푸스가 수수께끼를 내는 스핑크스 앞에 서 있다.",
+    "caption": "클로드 페르디낭 가야르, *오이디푸스와 스핑크스*, 1867년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8616,8 +9630,14 @@
   "pronunciation": "反語 · baneo",
   "hand": "오늘의 단어",
   "hook": "죽어도 울지 않겠다는 말. **진짜 뜻은 정반대일지도 모른다.**",
-  "cover": "",
+  "cover": "lesson_en_144",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_144",
+    "alt": "희고 둥근 눈이 두 쌍 달린, 얼굴을 감추는 길쭉한 나무 가면이다.",
+    "caption": "가면(에망웅구), 1900년대 초 추정 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8653,8 +9673,14 @@
   "pronunciation": "諷刺 · pungja",
   "hand": "오늘의 단어",
   "hook": "돌려 말하면서 찌른다. **탈을 쓴 광대가 양반에게 하던 일이다.**",
-  "cover": "",
+  "cover": "lesson_de_94",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_94",
+    "alt": "머리 대신 물건이 달린 심사 위원들이 탁자에 둘러앉아 있다.",
+    "caption": "클레망 프뤼슈, *이름난 회화 심사 위원단, 1841년 살롱*, 1840년(1841년 재판) · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8690,8 +9716,14 @@
   "pronunciation": "諧謔 · haehak",
   "hand": "오늘의 단어",
   "hook": "풍자는 찌르고, 해학은 감싼다. **둘 다 웃음이지만 온도가 다르다.**",
-  "cover": "",
+  "cover": "lesson_ja_167",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_167",
+    "alt": "배불뚝이 포대 화상이 부채를 치켜든 젊은이를 한 팔로 들어 올리며 웃고 있다.",
+    "caption": "마스노부, *포대 화상과 젊은이*, 1760~70년대 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -8727,8 +9759,14 @@
   "pronunciation": "iksal",
   "hand": "오늘의 단어",
   "hook": "일부러 웃긴다. **그 솜씨를 가리키는 순우리말이다.**",
-  "cover": "",
+  "cover": "lesson_ja_62",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_62",
+    "alt": "높은 모자를 쓴 남자의 코가 얼굴 절반만큼 크게 우스꽝스럽게 그려져 있다.",
+    "caption": "클로드 모네, *코가 큰 남자의 캐리커처*, 1855~56년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -8764,8 +9802,14 @@
   "pronunciation": "neoseure",
   "hand": "오늘의 단어",
   "hook": "어색한 자리를 푸는 사람. **'너스레를 떤다'고 한다.**",
-  "cover": "",
+  "cover": "lesson_de_61",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_61",
+    "alt": "한 병사가 팔을 들고 둘러앉은 동료들에게 신나게 이야기를 늘어놓는다.",
+    "caption": "귀스타브 르 그레, *이야기하는 주아브 병사*, 1857년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -8801,8 +9845,14 @@
   "pronunciation": "neoksal",
   "hand": "오늘의 단어",
   "hook": "처음 보는 사람에게도 스스럼없다. **칭찬일 수도, 핀잔일 수도 있다.**",
-  "cover": "",
+  "cover": "lesson_w_petulant",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_petulant",
+    "alt": "볼이 발그레한 여인이 손가락을 들고 왁자하게 웃는 남자들 사이에 스스럼없이 끼어 있다.",
+    "caption": "프란스 할스, *참회 화요일의 즐거운 사람들*, 1616~1617년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -8838,8 +9888,14 @@
   "pronunciation": "ttuksim",
   "hand": "오늘의 단어",
   "hook": "재능보다 오래 가는 것. **한국 기업가 전기에 꼭 나오는 단어다.**",
-  "cover": "",
+  "cover": "lesson_w_prevarication",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_prevarication",
+    "alt": "농부가 몸을 굽혀 쟁기를 잡고 묵직한 황소 네 마리를 뒤따라 밭을 간다.",
+    "caption": "피터르 뒤폰트(1870~1911), *밭 가는 황소*, 연도 미상 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -8875,8 +9931,14 @@
   "pronunciation": "baejjang",
   "hand": "오늘의 단어",
   "hook": "배에 힘을 주고 버틴다. **두려울 때 필요한 것이다.**",
-  "cover": "",
+  "cover": "lesson_w_intrepide",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_intrepide",
+    "alt": "돛대가 부러진 작은 배 위의 남자가 상어와 거센 파도에 둘러싸여도 태연히 누워 있다.",
+    "caption": "윈즐로 호머, *멕시코 만류*, 1899년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -8912,8 +9974,14 @@
   "pronunciation": "壅拙 · ongjolhada",
   "hand": "오늘의 단어",
   "hook": "작은 일에 오래 화를 낸다. **마음의 통로가 막혀 있다는 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_w_atrabilaire",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_atrabilaire",
+    "alt": "긴 가발을 쓴 배우가 의자에 다리를 꼬고 앉아 잔뜩 토라진 얼굴로 고개를 돌리고 있다.",
+    "caption": "쥘리앵 발루 드 빌뇌브, *『인간 혐오자』의 알세스트를 맡은 르루 씨*, 1850년대 중반 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -8949,8 +10017,14 @@
   "pronunciation": "偏狹 · pyeonhyeophada",
   "hand": "오늘의 단어",
   "hook": "기울어 있고 좁다. **두 가지 결점이 한 단어에 들어 있다.**",
-  "cover": "",
+  "cover": "lesson_w_peremptoire",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_peremptoire",
+    "alt": "의자에 몸을 젖힌 판사가 헌병에게 붙들린 남자를 깔보듯 바라본다.",
+    "caption": "오노레 도미에, 연작 *법조인들* 중 한 점, 『르 샤리바리』 게재 석판화, 1845년 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -8986,8 +10060,14 @@
   "pronunciation": "寬大 · gwandaehada",
   "hand": "오늘의 단어",
   "hook": "실수를 보고도 웃어넘긴다. **마음이 큰 사람이다.**",
-  "cover": "",
+  "cover": "lesson_w_magnanimite",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_magnanimite",
+    "alt": "붉은 망토를 두른 로마 장군이 무릎 꿇은 여인을 너그럽게 맞이한다.",
+    "caption": "조반니 안토니오 펠레그리니, *스키피오의 관용*, 1710년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9023,8 +10103,14 @@
   "pronunciation": "度量 · doryang",
   "hand": "오늘의 단어",
   "hook": "원래는 자와 됫박이었다. **지금은 마음의 크기를 잰다.**",
-  "cover": "",
+  "cover": "lesson_w_probant",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_probant",
+    "alt": "금세공사가 작은 저울을 들고 무게를 재는 동안 잘 차려입은 남녀가 기다린다.",
+    "caption": "페트뤼스 크리스튀스, *공방의 금세공사*, 1449년 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9060,8 +10146,14 @@
   "pronunciation": "雅量 · aryang",
   "hand": "오늘의 단어",
   "hook": "용서를 구할 때 꺼내는 단어. **상대의 마음이 넓기를 바라는 말이다.**",
-  "cover": "",
+  "cover": "lesson_en_55",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_55",
+    "alt": "옅은 하늘 아래 넓고 잔잔한 청록색 바다가 돛단배들을 품고 있다.",
+    "caption": "에두아르 마네, *바다 풍경, 잔잔한 날씨*, 1864년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9097,8 +10189,14 @@
   "pronunciation": "觀照 · gwanjo",
   "hand": "오늘의 단어",
   "hook": "휩쓸리지 않고 바라본다. **노년의 시에 자주 나오는 태도다.**",
-  "cover": "",
+  "cover": "lesson_ja_124",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_124",
+    "alt": "소나무 숲과 안개 낀 산이 먹으로 그려져 있고 아래로 작은 사람이 거닌다.",
+    "caption": "이세탁, *송운(松雲)*, 청나라, 18세기 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 문학",
@@ -9134,8 +10232,14 @@
   "pronunciation": "省察 · seongchal",
   "hand": "오늘의 단어",
   "hook": "하루에 세 번 자신을 돌아본다. **증자가 남긴 습관이다.**",
-  "cover": "",
+  "cover": "lesson_w_vaciller",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_vaciller",
+    "alt": "한 여인이 어두운 방에서 거울에 비친 촛불을 바라보며 생각에 잠겨 있다.",
+    "caption": "조르주 드 라투르, *참회하는 막달레나*, 1640년경 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9171,8 +10275,14 @@
   "pronunciation": "自省 · jaseong",
   "hand": "오늘의 단어",
   "hook": "남을 탓하기 전에. **스스로를 먼저 살핀다.**",
-  "cover": "",
+  "cover": "lesson_en_142",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_142",
+    "alt": "모자를 쓴 화가가 그늘진 얼굴로 자기 자신을 뚫어지게 들여다본다.",
+    "caption": "렘브란트 판레인, *모자와 목도리를 한 얼굴이 어두운 자화상*, 1633년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -9208,8 +10318,14 @@
   "pronunciation": "bukkeureoum",
   "hand": "오늘의 단어",
   "hook": "\"죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를\". **한 시인이 이 말을 평생의 기준으로 삼았다.**",
-  "cover": "",
+  "cover": "lesson_ja_95",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_95",
+    "alt": "눈 속을 걷는 여인이 우산과 두건으로 얼굴을 숨기듯 가리고 있다.",
+    "caption": "우타가와 히로시게, *눈 속을 걷는 여인* (족자), 1840년대~1850년대 초 · 메트로폴리탄 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -9245,8 +10361,14 @@
   "pronunciation": "廉恥 · yeomchi",
   "hand": "오늘의 단어",
   "hook": "\"염치가 없다\". **부끄러움을 모른다는 가장 날카로운 꾸지람이다.**",
-  "cover": "",
+  "cover": "lesson_w_vergogne",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_vergogne",
+    "alt": "늙은 남자가 젊은 여인을 껴안고 히죽거리는 사이 여인은 그의 돈주머니를 빼돌린다.",
+    "caption": "쿠엔틴 마시스, *어울리지 않는 연인*, 1520~1525년경 · 워싱턴 국립 미술관(이미지 위키미디어 공용)"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9282,8 +10404,14 @@
   "pronunciation": "體面 · chemyeon",
   "hand": "오늘의 단어",
   "hook": "배가 고파도 괜찮다고 말한다. **남에게 보이는 얼굴 때문이다.**",
-  "cover": "",
+  "cover": "lesson_w_fatuite",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_fatuite",
+    "alt": "왼쪽에서는 남자가 거울 앞에서 목을 조여 가며 치장하고 오른쪽에서는 한껏 멋을 부리고 섰다.",
+    "caption": "J. 루이스 마크스, *옷 입는 멋쟁이, 다 차려입은 멋쟁이*, 채색 에칭, 영국, 1815~1825년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -9319,8 +10447,14 @@
   "pronunciation": "面目 · myeonmok",
   "hand": "오늘의 단어",
   "hook": "\"뵐 면목이 없습니다\". **얼굴을 들 수 없다는 뜻이다.**",
-  "cover": "",
+  "cover": "lesson_en_135",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_135",
+    "alt": "헝클어진 머리의 수염 난 노인이 얼굴을 들지 못하고 아래를 내려다본다.",
+    "caption": "렘브란트 판레인, *아래를 보는 수염 난 노인의 흉상*, 1631년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -9356,8 +10490,14 @@
   "pronunciation": "分數 · bunsu",
   "hand": "오늘의 단어",
   "hook": "수학의 분수와 같은 한자다. **나에게 나누어진 몫을 뜻한다.**",
-  "cover": "",
+  "cover": "lesson_ja_66",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_66",
+    "alt": "어둑한 부엌에서 어머니가 빵을 썰어 두 아이에게 나누어 준다.",
+    "caption": "에버르트 피터르스, *가족의 식사*, 1890년대경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -9393,8 +10533,14 @@
   "pronunciation": "kkamnyang",
   "hand": "오늘의 단어",
   "hook": "그 일을 감당할 그릇이 되는가. **순우리말은 그것을 '깜냥'이라 한다.**",
-  "cover": "",
+  "cover": "lesson_ja_118",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_118",
+    "alt": "사람들이 저마다 통과 짐을 머리와 어깨에 이고 지고 줄지어 걷는다.",
+    "caption": "폴리도로 다 카라바조를 따른 소묘, *통과 꾸러미를 나르는 남녀*, 연도 미상 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9430,8 +10576,14 @@
   "pronunciation": "geureut",
   "hand": "오늘의 단어",
   "hook": "사람을 그릇에 비유한다. **크기와 깊이를 함께 재는 셈이다.**",
-  "cover": "",
+  "cover": "lesson_ja_39",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_39",
+    "alt": "갈색 유약을 바른 찻사발의 금 간 자리가 가는 금빛 선으로 이어져 있다.",
+    "caption": "*찻사발*, 1600년대 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9467,8 +10619,14 @@
   "pronunciation": "nadeuri",
   "hand": "오늘의 단어",
   "hook": "나갔다가 들어온다. **두 동사를 붙이니 짧은 소풍이 되었다.**",
-  "cover": "",
+  "cover": "lesson_de_41",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_41",
+    "alt": "고운 옷을 입은 여인들과 보따리를 든 남자가 나비 나는 꽃 들판을 거닌다.",
+    "caption": "구보 슌만, *봄꽃 따기*, 1789년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 여행",
@@ -9504,8 +10662,14 @@
   "pronunciation": "noeul",
   "hand": "오늘의 단어",
   "hook": "해가 지기 직전, 하늘이 불탄다. **그 순간의 이름이다.**",
-  "cover": "",
+  "cover": "lesson_es_141",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_141",
+    "alt": "연못과 검은 나무들 위로 저녁 하늘이 붉은빛과 주황빛으로 타오른다.",
+    "caption": "조지 이네스, *풍경, 해 질 녘*, 1887~89년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 자연",
@@ -9541,8 +10705,14 @@
   "pronunciation": "aureuda",
   "hand": "오늘의 단어",
   "hook": "흩어진 것을 한데 모은다. **좋은 지도자에게 붙는 동사다.**",
-  "cover": "",
+  "cover": "lesson_de_22",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_22",
+    "alt": "남녀와 아이가 탁자에 둘러앉아 저마다 악기를 들고 함께 연주한다.",
+    "caption": "얀 스테인, *가족 음악회*, 1666년 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 사회",
@@ -9578,8 +10748,14 @@
   "pronunciation": "ureoreuda",
   "hand": "오늘의 단어",
   "hook": "고개를 들어 하늘을 본다. **그 동작이 존경의 뜻이 되었다.**",
-  "cover": "",
+  "cover": "lesson_es_94",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_94",
+    "alt": "한 사람이 두 팔을 벌리고 고개를 젖혀 하늘 높은 곳을 우러러본다.",
+    "caption": "에듬 부샤르동, *황홀경에 든 성 스테파노*, 18세기 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9615,8 +10791,14 @@
   "pronunciation": "yeomida",
   "hand": "오늘의 단어",
   "hook": "옷깃을 여민다. **마음도 함께 여민다.**",
-  "cover": "",
+  "cover": "lesson_ja_156",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_156",
+    "alt": "눈 내리는 날 우산을 쓴 여인이 기모노 옷자락을 손으로 여미며 걷는다.",
+    "caption": "스즈키 하루노부, *설중미인*, 1770년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9652,8 +10834,14 @@
   "pronunciation": "chuseureuda",
   "hand": "오늘의 단어",
   "hook": "흘러내린 짐을 다시 추켜올린다. **무너진 마음도 그렇게 한다.**",
-  "cover": "",
+  "cover": "lesson_de_87",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_87",
+    "alt": "한 남자가 등에 큰 광주리를 지고 지팡이를 짚은 채 뒷모습으로 서 있다.",
+    "caption": "샤를 에밀 자크, *넝마주이*, 1843년경 · 시카고 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 감정",
@@ -9689,8 +10877,14 @@
   "pronunciation": "seulgi",
   "hand": "오늘의 단어",
   "hook": "'지혜'라는 한자어가 들어오기 전부터 있던 말. **우리 조상들이 똑똑함을 부르던 이름이다.**",
-  "cover": "",
+  "cover": "lesson_owlcoin",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_owlcoin",
+    "alt": "은화의 한 면에는 아테나 여신이, 다른 면에는 지혜를 상징하는 올빼미가 새겨져 있다.",
+    "caption": "아테네의 테트라드라크마 은화, 아테나와 올빼미, 기원전 449~440년경 · 클리블랜드 미술관"
+   },
    {
     "type": "word",
     "kicker": "한 단어 · 성품",
@@ -9725,8 +10919,14 @@
   "title": "죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를",
   "hand": "윤동주, 1941년",
   "hook": "한국인이 가장 사랑하는 시의 첫 줄. **시인은 이 시집이 나오는 것을 보지 못했다.**",
-  "cover": "",
+  "cover": "lesson_en_28",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_28",
+    "alt": "동틀 무렵 들판에 맨발로 선 젊은 여인이 고개를 들어 하늘을 바라본다.",
+    "caption": "쥘 브르통, *종달새의 노래*, 1884년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1941년",
@@ -9769,8 +10969,14 @@
   "title": "별 하나에 추억과 별 하나에 사랑과",
   "hand": "윤동주, 1941년",
   "hook": "별을 세는 밤, 시인은 별마다 하나씩 이름을 붙인다. **그 목록의 끝에는 '어머니'가 두 번 나온다.**",
-  "cover": "",
+  "cover": "lesson_de_1",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_1",
+    "alt": "구름바다 위로 눈 덮인 봉우리가 솟고 밤하늘에 별과 초승달이 떠 있다.",
+    "caption": "펠릭스 발로통, *융프라우*, 1892년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1941년",
@@ -9809,8 +11015,14 @@
   "title": "님은 갔습니다. 아아, 사랑하는 나의 님은 갔습니다",
   "hand": "한용운, 1926년",
   "hook": "스님이자 독립운동가가 사랑 시집을 냈다. **그 '님'이 누구인지는 백 년째 논쟁 중이다.**",
-  "cover": "",
+  "cover": "lesson_de_157",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_157",
+    "alt": "앙상한 나무 사이 풀숲에 앉은 여인이 손을 이마에 대고 먼 곳을 바라본다.",
+    "caption": "카스파르 다비트 프리드리히, *앙상한 나무 사이 거미줄 곁의 여인*, 1803년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1926년",
@@ -9854,8 +11066,14 @@
   "title": "남들은 자유를 사랑한다지마는, 나는 복종을 좋아하여요",
   "hand": "한용운, 1926년",
   "hook": "독립운동가가 '복종을 좋아한다'고 썼다. **이 시는 자유에 대한 가장 역설적인 찬가다.**",
-  "cover": "",
+  "cover": "lesson_de_32",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_32",
+    "alt": "한 젊은 남자가 앉아 있는 여인 앞에 무릎을 꿇고 사랑을 맹세한다.",
+    "caption": "샤를 클레망 베르비크, *맹세*, 1786~1800년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1926년",
@@ -9890,8 +11108,14 @@
   "title": "나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리우리다",
   "hand": "김소월, 1922년",
   "hook": "떠나는 연인에게 진달래꽃을 뿌려 주겠다는 시. **그런데 정말 그녀는 울지 않을까?**",
-  "cover": "",
+  "cover": "lesson_ja_11",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_11",
+    "alt": "만개한 꽃나무 아래를 두 여인이 붉은 우산을 쓰고 걷고 발치에는 꽃잎이 흩어져 있다.",
+    "caption": "헬렌 하이드, *꽃비*, 1905년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1922년",
@@ -9935,8 +11159,14 @@
   "title": "다시 천고의 뒤에 백마 타고 오는 초인이 있어",
   "hand": "이육사, 1945년 발표",
   "hook": "여러 차례 투옥된 시인의 마지막 시. **그는 '천고의 뒤'를 내다보았다.**",
-  "cover": "",
+  "cover": "lesson_ja_76",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_76",
+    "alt": "끝없이 이어진 흰 모래 언덕 앞을 말들이 끄는 마차가 외로이 지나간다.",
+    "caption": "티머시 H. 오설리번, *모래 언덕, 네바다주 카슨 사막*, 1867년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1945년 발표",
@@ -9976,8 +11206,14 @@
   "title": "하루라도 책을 읽지 않으면 입안에 가시가 돋는다",
   "hand": "안중근, 1910년",
   "hook": "사형을 앞둔 남자가 감옥에서 붓을 들었다. **그가 쓴 것은 원한이 아니라 독서에 관한 말이었다.**",
-  "cover": "",
+  "cover": "lesson_en_3",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_3",
+    "alt": "수염 난 노인이 작은 창가 탁자에서 커다란 책을 펼쳐 읽고 있다.",
+    "caption": "오딜롱 르동, *책 읽는 사람*, 1892년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1910년",
@@ -10016,8 +11252,14 @@
   "title": "이익을 보거든 의를 생각하고, 위태로움을 보거든 목숨을 바쳐라",
   "hand": "안중근, 1910년",
   "hook": "『논어』의 한 구절을 감옥에서 다시 썼다. **그것은 그가 이미 살아 낸 문장이었다.**",
-  "cover": "",
+  "cover": "lesson_de_10",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_10",
+    "alt": "갑옷 입은 기사가 죽음과 악마를 곁에 두고도 흔들림 없이 말을 몰아 나아간다.",
+    "caption": "알브레히트 뒤러, *기사, 죽음, 악마*, 1513년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1910년",
@@ -10052,8 +11294,14 @@
   "title": "백성은 나라의 근본이요, 밥은 백성의 하늘이다",
   "hand": "『세종실록』, 15세기",
   "hook": "왕이 정치의 원칙을 밝힐 때 인용한 말. **그 원칙은 놀랍도록 현실적이었다. 밥.**",
-  "cover": "",
+  "cover": "lesson_w_ressasser",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ressasser",
+    "alt": "붉은 옷의 여인이 무릎을 꿇고 큰 체로 곡식을 치고 곁에서 다른 이가 낟알을 고른다.",
+    "caption": "귀스타브 쿠르베, *밀 체질하는 여인들*, 1854년, 낭트 미술관 · 사진 위키미디어 공용"
+   },
    {
     "type": "title",
     "kicker": "명언 · 15세기",
@@ -10088,8 +11336,14 @@
   "title": "싸움이 급하니 나의 죽음을 알리지 말라",
   "hand": "이순신, 1598년",
   "hook": "7년 전쟁의 마지막 전투, 마지막 순간. **그는 자신의 죽음까지 작전에 넣었다.**",
-  "cover": "",
+  "cover": "lesson_w_interlope",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_interlope",
+    "alt": "큰 돛배가 흰 연기를 뿜으며 바다 위에서 대포를 쏘고 있다.",
+    "caption": "*예포를 쏘는 영국 군함*, 1690년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1598년",
@@ -10128,8 +11382,14 @@
   "title": "청산리 벽계수야 수이 감을 자랑 마라",
   "hand": "황진이, 16세기",
   "hook": "기생 시인이 근엄한 왕족을 시 한 수로 무너뜨렸다. **비밀은 이름 하나에 숨어 있었다.**",
-  "cover": "",
+  "cover": "lesson_ja_3",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_3",
+    "alt": "한 여인이 흐르는 시냇물에 비친 달을 고개 숙여 바라본다.",
+    "caption": "스즈키 하루노부, *풍류 여섯 다마가와* 중, 18세기 중엽 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 16세기",
@@ -10164,8 +11424,14 @@
   "title": "어버이 살아신 제 섬길 일란 다 하여라",
   "hand": "정철, 16세기",
   "hook": "관찰사가 백성에게 노래를 지어 주었다. **가장 오래 남은 것은 '때'에 대한 경고였다.**",
-  "cover": "",
+  "cover": "lesson_ja_138",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_138",
+    "alt": "나이 든 부부가 찻상 앞에 나란히 앉아 있고 창가에는 고양이가 있다.",
+    "caption": "장프랑수아 라파엘리, *오후의 차*, 1880년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 16세기",
@@ -10204,8 +11470,14 @@
   "title": "폐족이 몸을 지키는 길은 오직 책을 읽는 것뿐이다",
   "hand": "정약용, 1800년대 초",
   "hook": "유배지의 아버지가 몰락한 집안의 아들들에게 편지를 썼다. **그가 권한 것은 복수도, 출세도 아니었다.**",
-  "cover": "",
+  "cover": "lesson_ja_61",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_61",
+    "alt": "매화 가지가 뻗은 외딴집 창 너머로 책을 읽는 선비가 보인다.",
+    "caption": "게이사이 에이센, *오두막에서 책 읽는 학자*, 1820년대 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1800년대 초",
@@ -10244,8 +11516,14 @@
   "title": "모든 것은 오직 마음이 지어낸다",
   "hand": "원효, 7세기",
   "hook": "당나라로 유학 가던 스님이 밤중에 물을 마셨다. **아침에 그 그릇을 보고 그는 유학을 그만두었다.**",
-  "cover": "",
+  "cover": "lesson_en_112",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_112",
+    "alt": "갈색 수도복을 입은 수도자가 해골 앞에 무릎을 꿇고 깊은 묵상에 잠겨 있다.",
+    "caption": "엘 그레코, *무릎 꿇고 묵상하는 성 프란치스코*, 1595~1600년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 7세기",
@@ -10280,8 +11558,14 @@
   "title": "좋은 울음터로다, 한바탕 울 만하구나",
   "hand": "박지원, 1780년",
   "hook": "끝없는 들판을 처음 본 선비가 웃지 않고 울고 싶다고 했다. **그는 왜 우는지를 길게 설명했다.**",
-  "cover": "",
+  "cover": "lesson_es_31",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_31",
+    "alt": "텅 빈 하늘 아래 끝없는 벌판이 펼쳐지고 말 탄 사람과 천막이 조그맣게 보인다.",
+    "caption": "로저 펜턴, *세바스토폴 고원*, 1855년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1780년",
@@ -10320,8 +11604,14 @@
   "title": "날이 추워진 뒤에야 소나무와 잣나무가 늦게 시듦을 안다",
   "hand": "김정희, 1844년",
   "hook": "유배된 학자가 제자에게 그림 한 폭을 보냈다. **그 안에 『논어』의 한 문장을 적었다.**",
-  "cover": "",
+  "cover": "lesson_ja_2",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_2",
+    "alt": "눈 덮인 소나무 가지에 학 두 마리가 앉아 있다.",
+    "caption": "가쓰시카 호쿠사이, *설송에 학*, 1834년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1844년",
@@ -10360,8 +11650,14 @@
   "title": "눈 덮인 들판을 걸어갈 때 어지럽게 걷지 말라",
   "hand": "이양연, 19세기 (서산대사의 시로 널리 알려짐)",
   "hook": "김구가 평생 즐겨 쓴 시. **오랫동안 서산대사의 작품으로 알려졌지만, 실은 다른 사람의 시일 가능성이 크다.**",
-  "cover": "",
+  "cover": "lesson_ja_72",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_72",
+    "alt": "아무도 밟지 않은 넓은 눈밭에 작은 전나무 두 그루가 서 있고 멀리 숲이 보인다.",
+    "caption": "존 라 파지, *눈밭, 아침, 록스버리*, 1864년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 19세기",
@@ -10396,8 +11692,14 @@
   "title": "역사란 아와 비아의 투쟁이다",
   "hand": "신채호, 1931년",
   "hook": "역사학자가 역사를 한 문장으로 정의했다. **그 정의에는 '나'와 '나 아닌 것'만 있었다.**",
-  "cover": "",
+  "cover": "lesson_es_11",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_es_11",
+    "alt": "두 남자가 덤불 사이에서 칼을 들고 서로 맞서 싸운다.",
+    "caption": "프란시스코 데 고야, *오늘날의 결투*, 1825~1826년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1931년",
@@ -10432,8 +11734,14 @@
   "title": "사람이 이 세상에 나서 학문이 아니면 사람이 될 수 없다",
   "hand": "이이, 1577년",
   "hook": "조선 최고의 학자가 초보자를 위한 책을 썼다. **첫 문장은 왜 배워야 하는지에 대한 대답이었다.**",
-  "cover": "",
+  "cover": "lesson_w_ergoter",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_w_ergoter",
+    "alt": "책을 펼친 스승이 강단에서 가르치고 학생들이 긴 의자에 줄지어 앉아 있다.",
+    "caption": "라우렌티우스 데 볼톨리나, *볼로냐에서 강의하는 독일의 하인리히*, 14세기 후반 · 베를린 동판화 전시실, 위키미디어 공용"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1577년",
@@ -10468,8 +11776,14 @@
   "title": "가을바람에 괴로이 읊조리니, 세상에 나를 알아주는 이 적구나",
   "hand": "최치원, 9세기",
   "hook": "타국에서 이름을 떨친 천재가 가을밤 비를 보며 쓴 시. **그는 외로웠다.**",
-  "cover": "",
+  "cover": "lesson_ja_24",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_24",
+    "alt": "가파른 바위산과 마른 나무 아래 정자에 사람이 고요히 앉아 있고 여백에 한시가 적혀 있다.",
+    "caption": "화암, *가을날의 대화*, 1732년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 9세기",
@@ -10500,8 +11814,14 @@
   "title": "세 가지 한",
   "hand": "허난설헌, 16세기",
   "hook": "조선의 여성 시인은 죽기 전에 자기 시를 모두 태우라고 했다. **동생은 그 말을 따르지 않았다.**",
-  "cover": "",
+  "cover": "lesson_ja_60",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_60",
+    "alt": "한 여인이 덮다 만 책을 손에 든 채 머리를 괴고 시름에 잠겨 있다.",
+    "caption": "장바티스트 카미유 코로, *중단된 독서*, 1870년경 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 16세기",
@@ -10540,8 +11860,14 @@
   "title": "이와 개의 죽음은 같다",
   "hand": "이규보, 13세기",
   "hook": "한 손님이 개가 맞아 죽는 것을 보고 마음 아파했다. 이규보는 이가 불에 타 죽는 것을 보고 마음 아팠다고 했다. **손님은 놀림받는다고 생각했다.**",
-  "cover": "",
+  "cover": "lesson_en_155",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_155",
+    "alt": "밤거리 모퉁이에 선 두 남자가 그늘 속으로 걸어가는 작은 떠돌이 개를 바라본다.",
+    "caption": "테오필알렉상드르 스탱랑, *떠돌이 개들*, 1915년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 13세기",
@@ -10580,8 +11906,14 @@
   "title": "박제가 되어 버린 천재를 아시오?",
   "hand": "이상, 1936년",
   "hook": "소설의 첫 문장이 독자에게 질문을 던진다. **그리고 마지막 문장은 날개를 부른다.**",
-  "cover": "",
+  "cover": "lesson_de_6",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_de_6",
+    "alt": "다이달로스가 커다란 날개를 단 아들 이카로스를 붙잡고 함께 하늘을 올려다본다.",
+    "caption": "줄리오 로마노, *다이달로스와 이카로스*, 1530년대 초 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1936년",
@@ -10621,8 +11953,14 @@
   "title": "괴상하게도 오늘은 운수가 좋더니만",
   "hand": "현진건, 1924년",
   "hook": "인력거꾼에게 유난히 손님이 많은 날이었다. **그날이 가장 슬픈 날이 되었다.**",
-  "cover": "",
+  "cover": "lesson_ja_37",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_ja_37",
+    "alt": "세찬 비가 쏟아지는 비탈길을 가마꾼과 행인들이 몸을 숙이고 달려간다.",
+    "caption": "우타가와 히로시게, *쇼노, 소나기* (도카이도 53차), 1833년 · 클리블랜드 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 1924년",
@@ -10661,8 +11999,14 @@
   "title": "한산섬 달 밝은 밤에 수루에 혼자 앉아",
   "hand": "이순신, 16세기",
   "hook": "전쟁 중의 장군이 밤에 혼자 앉아 시를 지었다. **그 시에는 승리도, 적도 나오지 않는다.**",
-  "cover": "",
+  "cover": "lesson_en_121",
   "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_en_121",
+    "alt": "어두운 바닷가 바위에 한 사람이 둥근달 같은 커다란 빛을 등지고 홀로 앉아 있다.",
+    "caption": "오딜롱 르동, *멜랑콜리*, 1876년 · 시카고 미술관"
+   },
    {
     "type": "title",
     "kicker": "명언 · 16세기",
