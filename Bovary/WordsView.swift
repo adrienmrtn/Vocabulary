@@ -70,18 +70,13 @@ struct WordsView: View {
                     .id(loaded)
             }
             VStack(spacing: 10) {
-                if onLesson {
-                    lessonTopBar
-                } else {
-                    topBar(theme)
-                }
+                topBar
                 // The day before the free trial ends, and on its last day.
                 TrialEndingBanner()
                     .padding(.horizontal, 16)
             }
         }
         .animation(.easeInOut(duration: 0.3), value: themeIndex)
-        .animation(.easeInOut(duration: 0.25), value: onLesson)
         .onChange(of: current) { _, raw in
             guard let raw else { return }
             if raw == FeedItem.gateID {
@@ -372,51 +367,9 @@ struct WordsView: View {
 
     // MARK: Top bar
 
-    /// The page on screen is a lesson: a picture from edge to edge.
-    private var onLesson: Bool {
-        guard !words.isEmpty, let shown = current ?? items.first?.id else { return false }
-        return shown.hasPrefix(FeedItem.lessonPrefix)
-    }
-
-    /// Over a lesson's picture: Bovary's mark, then the filter and the crown in white.
-    private var lessonTopBar: some View {
-        HStack(spacing: 10) {
-            Spacer(minLength: 0)
-            Button {
-                Haptics.tap()
-                showOptions = true
-            } label: {
-                Image(systemName: "slider.horizontal.3")
-                    .font(.system(size: 17, weight: .semibold))
-                    .foregroundStyle(.white)
-                    .frame(width: 44, height: 44)
-                    .background(Circle().fill(Color.black.opacity(0.45)))
-                    .contentShape(Circle())
-            }
-            .buttonStyle(PressStyle())
-            .accessibilityLabel(tr("Feed options"))
-            if !subscriptions.isPremium {
-                Button {
-                    Haptics.tap()
-                    Analytics.track("premium_crown_tapped", ["counting": false])
-                    showOffer = true
-                } label: {
-                    Image(systemName: "crown")
-                        .font(.system(size: 18, weight: .semibold))
-                        .foregroundStyle(.white)
-                        .frame(width: 44, height: 44)
-                        .background(Circle().fill(Color.black.opacity(0.45)))
-                        .contentShape(Circle())
-                }
-                .buttonStyle(PressStyle())
-                .accessibilityLabel(tr("Premium"))
-            }
-        }
-        .padding(.horizontal, 16)
-        .padding(.top, 8)
-    }
-
-    private func topBar(_ theme: AppTheme) -> some View {
+    /// The same three buttons over every page, in white so they read on a
+    /// picture as on a plain ground.
+    private var topBar: some View {
         HStack(spacing: 10) {
             Button {
                 Haptics.tap()
@@ -424,16 +377,16 @@ struct WordsView: View {
             } label: {
                 Image(systemName: "slider.horizontal.3")
                     .font(.system(size: 17, weight: .semibold))
-                    .foregroundStyle(theme.text)
+                    .foregroundStyle(Color.ink)
                     .frame(width: 44, height: 44)
-                    .background(Circle().fill(theme.text.opacity(0.07)))
+                    .background(Circle().fill(Color.white).shadow(color: .black.opacity(0.16), radius: 7, y: 3))
                     .overlay(alignment: .topTrailing) {
                         // A dot says the feed is filtered.
                         if filterID != FeedFilter.everything.id {
                             Circle()
                                 .fill(Color.accentPink)
                                 .frame(width: 11, height: 11)
-                                .overlay(Circle().stroke(theme.ground, lineWidth: 2))
+                                .overlay(Circle().stroke(Color.white, lineWidth: 2))
                         }
                     }
                     .contentShape(Circle())
@@ -441,10 +394,10 @@ struct WordsView: View {
             .buttonStyle(PressStyle())
             .accessibilityLabel(tr("Feed options"))
             Spacer(minLength: 0)
-            progress(theme)
+            progress
             Spacer(minLength: 0)
             if !subscriptions.isPremium {
-                crown(theme)
+                crown
             } else {
                 Color.clear.frame(width: 44, height: 44)
             }
@@ -454,7 +407,7 @@ struct WordsView: View {
     }
 
     /// Where the member is in today's words: "3/20" and a bar. Opens the feed's options.
-    private func progress(_ theme: AppTheme) -> some View {
+    private var progress: some View {
         let total = max(words.count, 1)
         let shown = min(position + 1, total)
         return Button {
@@ -473,19 +426,19 @@ struct WordsView: View {
                     .layoutPriority(1)
                 GeometryReader { proxy in
                     ZStack(alignment: .leading) {
-                        Capsule().fill(theme.text.opacity(0.12))
+                        Capsule().fill(Color.line)
                         Capsule()
-                            .fill(themeIndex == 0 ? Color.bTeal : theme.text)
+                            .fill(Color.bTeal)
                             .frame(width: proxy.size.width * CGFloat(shown) / CGFloat(total))
                     }
                 }
                 .frame(minWidth: 36, maxWidth: 70)
                 .frame(height: 5)
             }
-            .foregroundStyle(theme.text)
+            .foregroundStyle(Color.ink)
             .padding(.horizontal, 14)
-            .frame(height: 36)
-            .background(Capsule().fill(theme.text.opacity(0.07)))
+            .frame(height: 44)
+            .background(Capsule().fill(Color.white).shadow(color: .black.opacity(0.16), radius: 7, y: 3))
             .contentShape(Capsule())
             .animation(.easeOut(duration: 0.25), value: shown)
         }
@@ -496,7 +449,7 @@ struct WordsView: View {
 
     /// The crown opens the offer. While the lower price has time left, it
     /// counts that time down, second by second.
-    private func crown(_ theme: AppTheme) -> some View {
+    private var crown: some View {
         let counting = subscriptions.discount != nil && discountUntil > Date().timeIntervalSince1970
         return Button {
             Haptics.tap()
@@ -522,9 +475,9 @@ struct WordsView: View {
                 } else {
                     Image(systemName: "crown")
                         .font(.system(size: 18, weight: .semibold))
-                        .foregroundStyle(themeIndex == 0 ? Color.violet : theme.text)
+                        .foregroundStyle(Color.violet)
                         .frame(width: 44, height: 44)
-                        .background(Circle().fill(theme.text.opacity(0.07)))
+                        .background(Circle().fill(Color.white).shadow(color: .black.opacity(0.16), radius: 7, y: 3))
                 }
             }
             .lineLimit(1)
@@ -571,8 +524,11 @@ struct WordsView: View {
     private func covers(from index: Int) -> [String] {
         guard index < items.count else { return [] }
         return items[index...].compactMap { item in
-            if case let .lesson(entry) = item.base { return entry.cover }
-            return nil
+            switch item.base {
+            case let .lesson(entry): return entry.cover
+            case let .curiosity(question): return CuriosityPage.cover(question)
+            default: return nil
+            }
         }
     }
 
@@ -584,22 +540,26 @@ struct WordsView: View {
             ScrollView(.vertical) {
                 LazyVStack(spacing: 0) {
                     ForEach(shownItems) { item in
-                        // A lesson is a picture: it slides whole, as a video would.
-                        let flat = item.isLesson
                         Group {
                             switch item.base {
                             case let .lesson(entry):
                                 LessonPage(lesson: entry,
+                                           theme: theme,
                                            lemma: Catalog.word(for: entry.id) != nil && entry.kind == .word ? entry.id : nil,
                                            hint: swipes < 3,
-                                           bottomRoom: room) {
+                                           bottomRoom: room,
+                                           save: { saving = Catalog.word(for: entry.id) }) {
                                     openedItem = item.id
                                     lesson = entry
                                 }
                             case let .word(word):
-                                page(word, theme: theme, room: room, first: item.id == shownItems.first?.id)
+                                WordCard(word: word, theme: theme, hint: swipes < 3, bottomRoom: room,
+                                         save: { saving = word }) {
+                                    detail = word
+                                    Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
+                                }
                             case let .idiom(idiom):
-                                ExpressionPage(item: idiom, theme: theme, bottomRoom: room) {
+                                ExpressionPage(item: idiom, theme: theme, hint: swipes < 3, bottomRoom: room) {
                                     openedItem = item.id
                                     story = idiom
                                 }
@@ -610,12 +570,6 @@ struct WordsView: View {
                             }
                         }
                             .frame(width: proxy.size.width, height: proxy.size.height)
-                            .scrollTransition(.interactive, axis: .vertical) { content, phase in
-                                content
-                                    .opacity(phase.isIdentity || flat ? 1 : 0.25)
-                                    .scaleEffect(phase.isIdentity || flat ? 1 : 0.9)
-                                    .blur(radius: phase.isIdentity || flat ? 0 : 3)
-                            }
                             .id(item.id)
                     }
                     // Without Premium, the feed ends after the day's fifteenth page.
@@ -638,7 +592,7 @@ struct WordsView: View {
 
     /// A question about a word, on its own page.
     private func curiosityPage(_ question: Curiosity, page: String, theme: AppTheme, room: CGFloat) -> some View {
-        CuriosityPage(item: question, theme: theme, bottomRoom: room,
+        CuriosityPage(item: question, theme: theme, hint: swipes < 3, bottomRoom: room,
                       open: { reveal(question, page: page) },
                       save: { word in saving = word })
     }
@@ -675,155 +629,6 @@ struct WordsView: View {
         .padding(.horizontal, 28)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(theme.ground.ignoresSafeArea())
-    }
-
-    private func page(_ word: Word, theme: AppTheme, room: CGFloat, first: Bool = false) -> some View {
-        let liked = store.isFavorite(word.text)
-        let plain = themeIndex == 0
-
-        let today = Catalog.isWordOfTheDay(word.text)
-        // Bovary greets on the first page, then nudges now and then.
-        let note: String? = first ? BovaryLines.greeting(name: store.state.displayName)
-                                  : BovaryLines.nudge(for: word.text)
-
-        return VStack(spacing: 0) {
-            Spacer(minLength: note == nil ? 100 : 76)
-
-            if let note {
-                BovaryNote(text: note, pose: first ? "wave" : "peek", dark: !plain)
-                    .padding(.bottom, 16)
-            }
-
-            // A drawing above the word, from what it is about, and the badge of the day's word.
-            FeedArtTile(art: today ? "obj_idea" : FeedArt.art(for: word),
-                        tint: plain ? (today ? Color.sunYellow.opacity(0.25) : FeedArt.tint(for: word))
-                                    : theme.text.opacity(0.1),
-                        size: 104)
-                .padding(.bottom, 14)
-            if today {
-                Text(tr("Word of the day").uppercased(with: Translations.locale))
-                    .font(.figtree(12, .bold))
-                    .scriptTracking(0.8)
-                    .foregroundStyle(Color.ink)
-                    .padding(.horizontal, 12)
-                    .frame(height: 26)
-                    .background(Capsule().fill(Color.sunYellow))
-                    .padding(.bottom, 10)
-            }
-
-            Text(word.text)
-                .font(.slab(38))
-                .minimumScaleFactor(0.5)
-                .lineLimit(1)
-                .multilineTextAlignment(.center)
-
-            Button {
-                Haptics.tap()
-                Speaker.shared.say(word.text)
-                Analytics.track("pronunciation_played", ["lemma": word.text, "source": "feed"])
-            } label: {
-                HStack(spacing: 8) {
-                    Text(word.pronunciation.isEmpty ? tr("Listen") : ipaText(word.pronunciation))
-                        .font(.figtree(16))
-                    Image(systemName: "speaker.wave.2")
-                        .font(.system(size: 14, weight: .semibold))
-                }
-                .foregroundStyle(plain ? Color.deepTeal : theme.text)
-                .padding(.horizontal, 14)
-                .frame(height: 34)
-                .background(Capsule().fill(plain ? Color.bMint : theme.text.opacity(0.14)))
-                .contentShape(Capsule())
-            }
-            .buttonStyle(PressStyle())
-            .padding(.top, 12)
-            .accessibilityLabel(tr("Listen to %@", "\(word.text)"))
-
-            Text(word.definition)
-                .font(.figtree(19))
-                .foregroundStyle(plain ? Color.muted : theme.text.opacity(0.85))
-                .multilineTextAlignment(.center)
-                .lineSpacing(3)
-                .lineLimit(4)
-                .minimumScaleFactor(0.8)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 18)
-
-            // The word at work, in a sentence: how it is used.
-            if !word.example.isEmpty {
-                Text(verbatim: Quotes.wrap(word.example))
-                    .font(.figtree(16).readingItalic())
-                    .foregroundStyle(plain ? Color.muted : theme.text.opacity(0.7))
-                    .multilineTextAlignment(.center)
-                    .lineSpacing(2)
-                    .lineLimit(3)
-                    .minimumScaleFactor(0.85)
-                    .padding(.horizontal, 14)
-                    .padding(.vertical, 10)
-                    .frame(maxWidth: .infinity)
-                    .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                        .fill(plain ? Color.blueTint.opacity(0.6) : theme.text.opacity(0.08)))
-                    .padding(.top, 16)
-            }
-
-            Spacer(minLength: 20)
-
-            // Four plain icons: the word's story, share, favorite, save.
-            HStack {
-                action("info.circle", label: tr("Discover its story")) {
-                    detail = word
-                    Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
-                }
-                Spacer()
-                ShareLink(item: "\(word.text): \(word.definition)\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)") {
-                    icon("square.and.arrow.up")
-                }
-                .simultaneousGesture(TapGesture().onEnded {
-                    Analytics.track("word_shared", ["lemma": word.text, "source": "feed"])
-                    Rewards.shared.noteShare()
-                })
-                .accessibilityLabel(tr("Share"))
-                Spacer()
-                Button {
-                    Haptics.tap()
-                    store.toggleFavorite(word.text)
-                } label: {
-                    icon(liked ? "heart.fill" : "heart")
-                        .foregroundStyle(liked ? Color.accentPink : theme.text)
-                        .contentTransition(.symbolEffect(.replace))
-                        .symbolEffect(.bounce, value: liked)
-                }
-                .accessibilityLabel(tr("Favorite"))
-                Spacer()
-                action(store.isSaved(word.text) ? "bookmark.fill" : "bookmark", label: tr("Add to a collection")) {
-                    saving = word
-                }
-            }
-            .padding(.horizontal, 12)
-            ScrollHint(text: swipes < 3 ? tr("Swipe up for more words") : nil)
-                .padding(.top, 8)
-                // The tab bar sits below.
-                .padding(.bottom, room)
-        }
-        .foregroundStyle(theme.text)
-        .padding(.horizontal, 28)
-    }
-
-    private func icon(_ symbol: String) -> some View {
-        Image(systemName: symbol)
-            .font(.system(size: 24))
-            .frame(width: 48, height: 48)
-            .contentShape(Rectangle())
-    }
-
-    private func action(_ symbol: String, label: String, _ run: @escaping () -> Void) -> some View {
-        Button {
-            Haptics.tap()
-            run()
-        } label: {
-            icon(symbol)
-                .contentTransition(.symbolEffect(.replace))
-        }
-        .accessibilityLabel(label)
     }
 }
 

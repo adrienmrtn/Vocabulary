@@ -137,139 +137,67 @@ enum CuriosityProgress {
 struct CuriosityPage: View {
     let item: Curiosity
     let theme: AppTheme
+    var hint = false
     /// The room kept free at the bottom for the tab bar.
-    var bottomRoom: CGFloat = 92
+    var bottomRoom: CGFloat = 110
     /// Opens the answer; false when a gate stands before it.
     let open: () -> Bool
     /// Saves the related word in a collection, when there is one.
     var save: ((Word) -> Void)? = nil
 
+    @ObservedObject private var store = UserStore.shared
     @State private var liked = false
     @State private var read = false
 
-    private var plain: Bool { theme.name == "White" }
+    /// The picture of the lesson that answers, else of the word's own lesson.
+    static func cover(_ item: Curiosity) -> String {
+        let told = item.story ?? LessonCatalog.word(item.word)
+        guard let cover = told?.cover, !cover.isEmpty else { return "obj_idea" }
+        return cover
+    }
 
     var body: some View {
-        VStack(spacing: 0) {
-            Spacer(minLength: 100)
-            Image("obj_idea")
-                .resizable()
-                .scaledToFit()
-                .frame(height: 76)
-                .padding(.bottom, 22)
-                .accessibilityHidden(true)
-            Text(item.question)
-                .font(.serif(36))
-                .multilineTextAlignment(.center)
-                .lineSpacing(2)
-                .minimumScaleFactor(0.6)
-                .lineLimit(5)
-            pill
-                .padding(.top, 18)
-            reveal
-                .padding(.top, 30)
-            actions
-                .padding(.top, 26)
-            Spacer(minLength: 20)
-            Image(systemName: "chevron.compact.down")
-                .font(.system(size: 26, weight: .semibold))
-                .opacity(0.45)
-                .padding(.bottom, bottomRoom)
-                .accessibilityHidden(true)
-        }
-        .foregroundStyle(theme.text)
-        .padding(.horizontal, 26)
+        let related = item.related
+        FeedCard(theme: theme,
+                 badge: .init(text: tr("Did you know?"), art: "obj_idea", ground: .sunYellow),
+                 title: item.question, titleLines: 5,
+                 cta: tr(read ? "Read the answer again" : "Discover the answer"),
+                 ctaSymbol: read ? "checkmark" : "play.fill",
+                 hint: hint, bottomRoom: bottomRoom,
+                 liked: liked,
+                 like: {
+                     Haptics.tap()
+                     CuriosityProgress.toggleLiked(item.id)
+                     liked.toggle()
+                     Analytics.track("curiosity_liked", ["id": item.id, "liked": liked])
+                 },
+                 saved: related.map { store.isSaved($0.text) } ?? false,
+                 save: saving(related),
+                 shareText: shareText,
+                 onShare: {
+                     Analytics.track("curiosity_shared", ["id": item.id])
+                     Rewards.shared.noteShare()
+                 },
+                 open: { _ in
+                     Analytics.track("curiosity_revealed", ["id": item.id, "lesson": item.story != nil])
+                     if open() { read = true }
+                 },
+                 cover: { LessonCover(name: Self.cover(item)) },
+                 extra: { EmptyView() })
         .onAppear {
             liked = CuriosityProgress.liked.contains(item.id)
             read = CuriosityProgress.read.contains(item.id)
         }
     }
 
-    private var pill: some View {
-        Text(tr("Did you know?"))
-            .font(.serif(17, weight: .medium))
-            .readingItalic()
-            .foregroundStyle(theme.text.opacity(0.7))
-            .padding(.horizontal, 18)
-            .frame(height: 36)
-            .background(Capsule().fill(plain ? Color.white : theme.text.opacity(0.1)))
-            .overlay(Capsule().stroke(plain ? Color.line : .clear, lineWidth: 1))
-            .shadow(color: .black.opacity(plain ? 0.05 : 0), radius: 8, y: 3)
-    }
-
-    private var reveal: some View {
-        Button {
-            Haptics.tap()
-            Analytics.track("curiosity_revealed", ["id": item.id, "lesson": item.story != nil])
-            if open() { read = true }
-        } label: {
-            HStack(spacing: 10) {
-                Text(tr(read ? "Read the answer again" : "Discover the answer"))
-                    .font(.figtree(18, .semibold))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.8)
-                Image(systemName: read ? "checkmark" : "chevron.down")
-                    .font(.system(size: 15, weight: .bold))
-            }
-            .foregroundStyle(plain ? Color.white : theme.ground)
-            .padding(.horizontal, 30)
-            .frame(height: 56)
-            .background(Capsule().fill(plain ? Color.brandBlue : theme.text))
-            .shadow(color: (plain ? Color.brandBlue : Color.black).opacity(0.25), radius: 12, y: 6)
-            .contentShape(Capsule())
-        }
-        .buttonStyle(PressStyle())
-    }
-
-    private var actions: some View {
-        HStack(spacing: 18) {
-            ShareLink(item: shareText) {
-                circle("square.and.arrow.up")
-            }
-            .simultaneousGesture(TapGesture().onEnded {
-                Analytics.track("curiosity_shared", ["id": item.id])
-                Rewards.shared.noteShare()
-            })
-            .accessibilityLabel(tr("Share"))
-            Button {
-                Haptics.tap()
-                CuriosityProgress.toggleLiked(item.id)
-                liked.toggle()
-                Analytics.track("curiosity_liked", ["id": item.id, "liked": liked])
-            } label: {
-                circle(liked ? "heart.fill" : "heart", tint: liked ? Color.accentPink : nil)
-                    .contentTransition(.symbolEffect(.replace))
-                    .symbolEffect(.bounce, value: liked)
-            }
-            .buttonStyle(PressStyle())
-            .accessibilityLabel(tr("Favorite"))
-            if let word = item.related, let save {
-                Button {
-                    Haptics.tap()
-                    save(word)
-                } label: {
-                    circle(UserStore.shared.isSaved(word.text) ? "bookmark.fill" : "bookmark")
-                }
-                .buttonStyle(PressStyle())
-                .accessibilityLabel(tr("Add to a collection"))
-            }
-        }
+    private func saving(_ word: Word?) -> (() -> Void)? {
+        guard let word, let save else { return nil }
+        return { save(word) }
     }
 
     private var shareText: String {
         let first = (item.answer.first?.text ?? "").replacingOccurrences(of: "*", with: "")
         return "\(item.question)\n\n\(first)\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)"
-    }
-
-    private func circle(_ symbol: String, tint: Color? = nil) -> some View {
-        Image(systemName: symbol)
-            .font(.system(size: 21, weight: .medium))
-            .foregroundStyle(tint ?? (plain ? Color.brandBlue : theme.text))
-            .frame(width: 56, height: 56)
-            .background(Circle().fill(plain ? Color.white : theme.text.opacity(0.1)))
-            .overlay(Circle().stroke(plain ? Color.line : .clear, lineWidth: 1))
-            .shadow(color: .black.opacity(plain ? 0.05 : 0), radius: 8, y: 3)
-            .contentShape(Circle())
     }
 }
 

@@ -136,12 +136,24 @@ struct MainTabView: View {
         case "expression":
             if let idiom = ExpressionCatalog.all.dropFirst().first {
                 ExpressionPage(item: idiom, theme: AppTheme.at(0)) {}
-                    .background(Color.cream.ignoresSafeArea())
+                    .ignoresSafeArea()
             }
+        case "wordcard":
+            // A word that has no lesson of its own.
+            if let word = Catalog.all.first(where: { LessonCatalog.word($0.text) == nil }) {
+                WordCard(word: word, theme: AppTheme.at(0), hint: true, save: {}, open: {})
+                    .ignoresSafeArea()
+            }
+        case "savesheet":
+            Color.cream.ignoresSafeArea()
+                .sheet(isPresented: .constant(true)) { SaveToCollectionSheet(lemma: Catalog.all[0].text) }
+        case "bravo":
+            // The confetti a while after the burst.
+            Color.white.ignoresSafeArea().overlay { ConfettiOnce() }
         case "curiosity":
             if let item = CuriosityCatalog.all.first {
-                CuriosityPage(item: item, theme: AppTheme.at(0)) { false }
-                    .background(Color.white.ignoresSafeArea())
+                CuriosityPage(item: item, theme: AppTheme.at(0), open: { false })
+                    .ignoresSafeArea()
             }
         case "curiosityanswer":
             if let item = CuriosityCatalog.all.first {
