@@ -91,6 +91,7 @@ fun AddWordSheet() {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)) {
             val colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = Palette.brandBlue, cursorColor = Palette.brandBlue,
+                unfocusedBorderColor = Palette.lip,
                 unfocusedContainerColor = Color.White, focusedContainerColor = Color.White)
             OutlinedTextField(word, { word = it }, singleLine = true, placeholder = { Text(tr("Word")) }, colors = colors,
                 shape = RoundedCornerShape(14.dp), keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.None),

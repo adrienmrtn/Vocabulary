@@ -33,9 +33,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
@@ -91,16 +91,15 @@ internal fun SectionSwitch(selection: ExploreFilter, modifier: Modifier = Modifi
                     .border(1.dp, if (on) Color.Transparent else Palette.line, shape)
                     .semantics { role = Role.Tab; selected = on }
                     .pressable { if (!on) { Haptics.select(); onSelect(option) } }
-                    .padding(vertical = 10.dp, horizontal = 4.dp),
+                    .padding(vertical = 10.dp, horizontal = 3.dp),
                 horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp),
             ) {
-                FitImage(option.art, Modifier.size(34.dp).graphicsLayer {
-                    val scale = if (on) 1.08f else 1f
-                    scaleX = scale
-                    scaleY = scale
-                })
+                // On the blue tile a pale disc keeps the blue drawings visible.
+                FitImage(option.art, Modifier.size(34.dp).drawBehind {
+                    if (on) drawCircle(Color.White.copy(alpha = 0.92f), 21.dp.toPx())
+                }.padding(if (on) 2.dp else 0.dp))
                 FitText(tr(option.title), sans(13, FontWeight.Bold), if (on) Color.White else Palette.ink,
-                    Modifier.fillMaxWidth().height(line), minScale = 0.6f)
+                    Modifier.fillMaxWidth().height(line), minScale = 0.5f)
             }
         }
     }

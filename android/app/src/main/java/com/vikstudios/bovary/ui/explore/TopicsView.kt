@@ -29,10 +29,15 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.intl.LocaleList
+import androidx.compose.ui.text.style.Hyphens
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.analytics.Analytics
@@ -51,6 +56,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.FitImage
+import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.LockBadge
 import com.vikstudios.bovary.ui.components.ScreenHeader
 import com.vikstudios.bovary.ui.components.SectionTitle
@@ -151,7 +157,8 @@ private fun LazyListScope.words(
     if (told.isNotEmpty()) {
         item("stories") {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                SectionTitle("Word stories", Modifier.weight(1f))
+                FitText(tr("Word stories"), serif(22), Palette.ink, Modifier.weight(1f).padding(top = 8.dp).semantics { heading() },
+                    minScale = 0.7f, textAlign = TextAlign.Start)
                 if (hasArchive(query, lessons)) {
                     AlreadyReadLink(Modifier.padding(top = 8.dp)) { Nav.push(Screen.ReadArchive(ExploreFilter.WORDS.id)) }
                 }
@@ -278,7 +285,9 @@ private fun ShortcutTile(title: String, image: String, screen: Screen, modifier:
         .padding(start = 8.dp, end = 10.dp, top = 6.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         FitImage(image, Modifier.size(46.dp))
-        Text(tr(title), style = sans(16, FontWeight.Medium), color = Palette.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        // Half a tile is narrow: large text grows a little less here, so no word is cut.
+        val size = with(LocalDensity.current) { 16 * minOf(fontScale, 1.15f) / fontScale }
+        Text(tr(title), style = sans(size, FontWeight.Medium), color = Palette.ink, maxLines = 3, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -289,7 +298,8 @@ fun TopicTile(topic: Topic, modifier: Modifier = Modifier) {
             verticalArrangement = Arrangement.spacedBy(4.dp)) {
             FitImage(topic.art, Modifier.fillMaxWidth().height(104.dp))
             // Two lines kept for every name, so the tiles line up.
-            Text(tr(topic.name), style = serif(18), color = Palette.ink, maxLines = 2, minLines = 2, overflow = TextOverflow.Ellipsis)
+            val name = serif(18).copy(hyphens = Hyphens.Auto, localeList = LocaleList(Translations.language.code))
+            Text(tr(topic.name), style = name, color = Palette.ink, maxLines = 2, minLines = 2, overflow = TextOverflow.Ellipsis)
         }
         if (topic.isLocked(Subscriptions.isPremium)) LockBadge(Modifier.align(Alignment.TopEnd).padding(8.dp))
     }
