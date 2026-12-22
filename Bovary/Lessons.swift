@@ -1120,7 +1120,6 @@ private struct LessonBravo: View {
     let still: Bool
     let done: () -> Void
     @State private var shown = false
-    @State private var fallen = false
     @State private var favorite = false
     @State private var thumbsUp = false
 
@@ -1174,41 +1173,12 @@ private struct LessonBravo: View {
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 
-    private struct Piece {
-        let x: CGFloat, y: CGFloat, w: CGFloat, h: CGFloat, angle: Double, color: Color
-    }
-
-    private let pieces: [Piece] = {
-        var generator = SystemRandomNumberGenerator()
-        let colors: [Color] = [.brandBlue, .blueDark, Color(hex: 0xFFE08A), Color(hex: 0xF27BB1), .skyLight]
-        return (0..<54).map { _ in
-            Piece(x: CGFloat.random(in: 0...1, using: &generator),
-                  y: CGFloat.random(in: 0.05...1, using: &generator),
-                  w: ([8, 10, 14] as [CGFloat]).randomElement(using: &generator) ?? 10,
-                  h: ([14, 18, 8] as [CGFloat]).randomElement(using: &generator) ?? 14,
-                  angle: Double.random(in: 0...90, using: &generator),
-                  color: colors.randomElement(using: &generator) ?? .brandBlue)
-        }
-    }()
-
     var body: some View {
         ZStack {
             Color.white.ignoresSafeArea()
             if !still {
-                GeometryReader { proxy in
-                    ForEach(pieces.indices, id: \.self) { index in
-                        let piece = pieces[index]
-                        RoundedRectangle(cornerRadius: 3)
-                            .fill(piece.color.opacity(0.9))
-                            .frame(width: piece.w, height: piece.h)
-                            .rotationEffect(.degrees(piece.angle + (fallen ? 160 : 0)))
-                            .position(x: piece.x * proxy.size.width,
-                                      y: fallen ? piece.y * proxy.size.height : -30)
-                            .animation(.easeOut(duration: 1.5).delay(Double(index % 14) * 0.05), value: fallen)
-                    }
-                }
-                .ignoresSafeArea()
-                .accessibilityHidden(true)
+                ConfettiOnce()
+                    .ignoresSafeArea()
             }
             VStack(spacing: 0) {
                 Spacer(minLength: 12)
@@ -1284,7 +1254,6 @@ private struct LessonBravo: View {
         .onAppear {
             favorite = lemma.map { UserStore.shared.isFavorite($0) } ?? LessonProgress.isLiked(lesson.id)
             thumbsUp = LessonProgress.isThumbsUp(lesson.id)
-            fallen = true
             withAnimation(still ? .easeInOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.6)) { shown = true }
         }
     }

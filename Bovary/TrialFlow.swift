@@ -225,69 +225,21 @@ struct TrialThanksPage: View {
 
 // MARK: - 2 · The gift
 
-/// Confetti that falls once, behind the ticket.
-private struct Confetti: View {
-    @State private var fallen = false
-
-    private struct Piece {
-        let x: CGFloat, y: CGFloat, w: CGFloat, h: CGFloat, angle: Double, color: Color
-    }
-
-    private let pieces: [Piece] = {
-        var generator = SystemRandomNumberGenerator()
-        let colors: [Color] = [.brandBlue, .accentPink, .violet, Color(hex: 0xF5B700), Color(hex: 0x4D9DF2)]
-        return (0..<46).map { _ in
-            Piece(x: CGFloat.random(in: 0...1, using: &generator),
-                  y: CGFloat.random(in: 0...0.75, using: &generator),
-                  w: ([8, 10, 14] as [CGFloat]).randomElement(using: &generator) ?? 10,
-                  h: ([14, 18, 8] as [CGFloat]).randomElement(using: &generator) ?? 14,
-                  angle: Double.random(in: 0...90, using: &generator),
-                  color: colors.randomElement(using: &generator) ?? .brandBlue)
-        }
-    }()
-
-    var body: some View {
-        GeometryReader { proxy in
-            ForEach(pieces.indices, id: \.self) { index in
-                let piece = pieces[index]
-                RoundedRectangle(cornerRadius: 3)
-                    .fill(piece.color.opacity(0.85))
-                    .frame(width: piece.w, height: piece.h)
-                    .rotationEffect(.degrees(piece.angle + (fallen ? 120 : 0)))
-                    .position(x: piece.x * proxy.size.width,
-                              y: fallen ? piece.y * proxy.size.height : -30)
-                    .animation(.easeOut(duration: 1.4).delay(Double(index % 12) * 0.05), value: fallen)
-            }
-        }
-        .onAppear { fallen = true }
-        .allowsHitTesting(false)
-        .accessibilityHidden(true)
-    }
-}
-
-/// A ticket's outline: a rounded rectangle with a round notch on each side.
-private struct NotchedTicket: Shape {
-    func path(in rect: CGRect) -> Path {
-        let radius: CGFloat = 14
-        let y = rect.midY
-        return Path(roundedRect: rect, cornerRadius: 26, style: .continuous)
-            .subtracting(Path(ellipseIn: CGRect(x: rect.minX - radius, y: y - radius, width: radius * 2, height: radius * 2)))
-            .subtracting(Path(ellipseIn: CGRect(x: rect.maxX - radius, y: y - radius, width: radius * 2, height: radius * 2)))
-    }
-}
-
-/// "But wait, I saved the best for last: I have a gift for you." The gift
-/// waits closed, light turning around it, and nudges now and then. A tap and
-/// it pops open with confetti on the free trial; the button only comes then.
+/// "But wait, I saved the best for last: I have a gift for you." The box
+/// waits closed in the middle of rays that fill the page, rocking a little.
+/// A tap on it (or on the button) lifts the lid: light pours out, the rays
+/// turn gold, confetti bursts once and is gone, and the free trial shows.
 struct TrialGiftPage: View {
     let days: Int
     let next: () -> Void
 
-    @State private var opened = false
-    @State private var lidOff = false
-    @State private var shown = false
-    @State private var nudge = false
+    @State private var opened = UserDefaults.standard.bool(forKey: "screenshotGiftOpen")
+    @State private var rocking = false
+    @State private var twinkling = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// A short phone, where the box is drawn smaller.
+    private var small: Bool { UIScreen.main.bounds.height < 700 }
 
     private let items: [(art: String, title: String)] = [
         ("iso_literature", "Every word"), ("iso_collections", "Every topic"), ("iso_shuffle", "Every game")
@@ -295,220 +247,250 @@ struct TrialGiftPage: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack(alignment: .center, spacing: 12) {
-                Mascot(size: 64, pose: "gift")
-                Text(tr("But wait, I saved the best for last: I have a gift for you."))
-                    .font(.slab(22))
-                    .foregroundStyle(Color.ink)
-                    .fixedSize(horizontal: false, vertical: true)
-                Spacer(minLength: 0)
-            }
-            .padding(.top, 20)
-            .rise(0.05)
-            .zIndex(1)
-
+            heading
+                .frame(minHeight: small ? 150 : 190, alignment: .top)
+                .padding(.top, small ? 6 : 20)
             Spacer(minLength: 8)
-
-            gift
-                .zIndex(0)
-
-            Group {
-                if opened {
-                    ticket
-                        .reveal(shown)
-                } else {
-                    Label(tr("Tap to open your gift"), systemImage: "hand.tap.fill")
-                        .font(.figtree(17, .semibold))
-                        .foregroundStyle(Color.brandBlue)
-                        .scaleEffect(nudge ? 1.05 : 0.97)
-                        .padding(.top, 18)
-                        .transition(.opacity)
-                }
+            box
+            Spacer(minLength: 8)
+            if opened {
+                contents
+                    .transition(.opacity.combined(with: .offset(y: 18)))
+                Spacer(minLength: 12)
             }
-            .zIndex(1)
-
-            Spacer(minLength: 20)
-
-            Group {
-                PrimaryButton(title: "Claim my gift", enabled: shown, haptic: false, action: next)
-                Text(tr("No commitment. Cancel anytime."))
-                    .font(.figtree(14))
-                    .foregroundStyle(Color.muted)
-                    .frame(height: 40)
+            PrimaryButton(title: opened ? "Claim my gift" : "Open my surprise", haptic: false) {
+                if opened { next() } else { open() }
             }
-            .reveal(shown)
-            .zIndex(1)
+            Text(tr("No commitment. Cancel anytime."))
+                .font(.figtree(14))
+                .foregroundStyle(Color.muted)
+                .frame(height: 40)
+                .opacity(opened ? 1 : 0)
         }
         .padding(.horizontal, OnboardingLayout.side)
         .padding(.bottom, 4)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background {
+            GiftRays(color: opened ? Color.sunYellow : Color.brandBlue)
+                .opacity(opened ? 0.24 : 0.12)
+                .ignoresSafeArea()
+        }
         .overlay {
             if opened {
-                Confetti()
+                ConfettiOnce(origin: CGPoint(x: 0.5, y: 0.42))
                     .ignoresSafeArea()
             }
         }
         .onAppear {
             Analytics.track("trial_gift_shown", [:])
-            if UserDefaults.standard.bool(forKey: "screenshotGiftOpen") {
-                lidOff = true
-                opened = true
-                shown = true
-                return
-            }
             guard !reduceMotion else { return }
-            withAnimation(.easeInOut(duration: 0.6).repeatForever(autoreverses: true)) { nudge = true }
+            withAnimation(.easeInOut(duration: 0.55).repeatForever(autoreverses: true)) { rocking = true }
+            withAnimation(.easeInOut(duration: 1.3).repeatForever(autoreverses: true)) { twinkling = true }
         }
     }
 
-    /// The box on a white disc, rays turning behind it: closed, then open.
-    private var gift: some View {
-        let disc: CGFloat = opened ? 180 : 220
-        return ZStack {
-            GiftRays(color: opened ? Color.sunYellow : Color.brandBlue)
-                .frame(width: disc * 1.75, height: disc * 1.75)
-                .opacity(opened ? 0.5 : 0.32)
-            Circle()
-                .fill(Color.white)
-                .frame(width: disc, height: disc)
-                .shadow(color: Color.blueDark.opacity(0.12), radius: 18, y: 10)
-            if opened {
-                Image("art_gift")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: disc * 0.86, height: disc * 0.86)
-                    .clipShape(Circle())
-                    .transition(.scale(scale: 0.35).combined(with: .opacity))
-            } else {
-                ClosedGift(lidOff: lidOff)
-                    .scaleEffect(disc / 260)
-                    .rotationEffect(.degrees(nudge ? 5 : -5), anchor: .bottom)
-                    .transition(.scale(scale: 1.2).combined(with: .opacity))
+    /// Bovary announces the gift; once it is open, what it holds.
+    @ViewBuilder
+    private var heading: some View {
+        if opened {
+            VStack(spacing: 10) {
+                Text(tr("BOVARY PREMIUM"))
+                    .font(.figtree(13, .bold))
+                    .scriptTracking(1)
+                    .foregroundStyle(Color.brandBlue)
+                Text(tr("All of Bovary free for %@ days", "\(days)"))
+                    .font(.slab(34))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .minimumScaleFactor(0.7)
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .frame(maxWidth: .infinity)
+            .padding(.top, 24)
+            .transition(.opacity.combined(with: .offset(y: 14)))
+        } else {
+            VStack(spacing: 12) {
+                Mascot(size: 104, pose: "gift")
+                Text(tr("But wait, I saved the best for last: I have a gift for you."))
+                    .font(.slab(24))
+                    .foregroundStyle(Color.ink)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity)
+            .rise(0.05)
+            .transition(.opacity.combined(with: .offset(y: -14)))
         }
-        .frame(height: disc + 20)
-        .contentShape(Circle())
+    }
+
+    private var box: some View {
+        ZStack {
+            GiftBox(opened: opened)
+                .scaleEffect(small ? 0.78 : 1)
+                .frame(height: small ? 150 : 200)
+                .rotationEffect(.degrees(opened || reduceMotion ? 0 : (rocking ? 2.4 : -2.4)), anchor: .bottom)
+            star(22, x: -122, y: -66)
+            star(16, x: 112, y: -92)
+            star(14, x: 126, y: 12)
+            star(12, x: -106, y: 40)
+        }
+        .padding(.top, opened ? (small ? 44 : 64) : 24)
+        .contentShape(Rectangle())
         .onTapGesture(perform: open)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(tr(opened ? "All of Bovary free for %@ days" : "Tap to open your gift", "\(days)"))
         .accessibilityAddTraits(opened ? [] : .isButton)
     }
 
+    private func star(_ size: CGFloat, x: CGFloat, y: CGFloat) -> some View {
+        Image(systemName: "sparkle")
+            .font(.system(size: size, weight: .bold))
+            .foregroundStyle(opened ? Color.sunYellow : Color.brandBlue.opacity(0.45))
+            .scaleEffect(twinkling ? 1.15 : 0.75)
+            .offset(x: x, y: y)
+            .accessibilityHidden(true)
+    }
+
+    /// What the trial opens, in three pictures.
+    private var contents: some View {
+        HStack(alignment: .top) {
+            ForEach(items.indices, id: \.self) { index in
+                VStack(spacing: 6) {
+                    FitImage(name: items[index].art)
+                        .frame(width: 46, height: 46)
+                    Text(tr(items[index].title))
+                        .font(.figtree(13, .semibold))
+                        .foregroundStyle(Color.ink)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                }
+                .frame(maxWidth: .infinity)
+            }
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 16)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.white)
+            .shadow(color: Color.blueDark.opacity(0.1), radius: 14, y: 6))
+        .accessibilityElement(children: .combine)
+    }
+
     private func open() {
         guard !opened else { return }
         UIImpactFeedbackGenerator(style: .heavy).impactOccurred()
+        Haptics.success()
         Analytics.track("trial_gift_opened", [:])
-        withAnimation(.easeOut(duration: 0.22)) {
-            lidOff = true
-            nudge = false
+        withAnimation(reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.6, dampingFraction: 0.68)) {
+            opened = true
         }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
-            withAnimation(.spring(response: 0.5, dampingFraction: 0.55)) { opened = true }
-            Haptics.success()
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
-            withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) { shown = true }
-        }
-    }
-
-    /// The offer on a mist card: what it is, a line, then what opens.
-    private var ticket: some View {
-        VStack(spacing: 8) {
-            Text(tr("BOVARY PREMIUM"))
-                .font(.figtree(13, .semibold))
-                .scriptTracking(1)
-                .foregroundStyle(Color.blueDark)
-            Text(tr("All of Bovary free for %@ days", "\(days)"))
-                .font(.slab(28))
-                .foregroundStyle(Color.brandBlue)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .minimumScaleFactor(0.7)
-            Line()
-                .stroke(Color(hex: 0xA9CBF7), style: StrokeStyle(lineWidth: 2, dash: [6, 5]))
-                .frame(height: 2)
-                .padding(.vertical, 8)
-            HStack(alignment: .top) {
-                ForEach(items.indices, id: \.self) { index in
-                    VStack(spacing: 6) {
-                        FitImage(name: items[index].art)
-                            .frame(width: 46, height: 46)
-                        Text(tr(items[index].title))
-                            .font(.figtree(13, .semibold))
-                            .foregroundStyle(Color.ink)
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.7)
-                    }
-                    .frame(maxWidth: .infinity)
-                }
-            }
-        }
-        .padding(.horizontal, 18)
-        .padding(.vertical, 18)
-        .frame(maxWidth: .infinity)
-        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.bMint))
-        .padding(.top, 14)
-        .accessibilityElement(children: .combine)
     }
 }
 
-/// A closed gift drawn in the colours of the open one: a navy box, a red
-/// ribbon and its bow. The lid flies off when it opens.
-private struct ClosedGift: View {
-    var lidOff: Bool
+/// A flat face of the box, its corners given in the space of a unit cube and
+/// drawn in isometric view: (1, 1, 0), the nearest corner, is at the bottom.
+private struct BoxFace: Shape {
+    let corners: [(x: CGFloat, y: CGFloat, z: CGFloat)]
 
-    private let navy = Color(hex: 0x34548C)
-    private let navyDark = Color(hex: 0x27416E)
+    static func point(_ x: CGFloat, _ y: CGFloat, _ z: CGFloat, in rect: CGRect) -> CGPoint {
+        let unit = rect.width / 1.732
+        return CGPoint(x: rect.midX + (x - y) * 0.866 * unit,
+                       y: rect.maxY - unit + (x + y) * 0.5 * unit - z * unit)
+    }
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.addLines(corners.map { Self.point($0.x, $0.y, $0.z, in: rect) })
+        path.closeSubpath()
+        return path
+    }
+}
+
+/// The bow on top of the lid: two loops, two tails and the knot.
+private struct BoxBow: Shape {
+    let height: CGFloat
+
+    func path(in rect: CGRect) -> Path {
+        let knot = BoxFace.point(0.5, 0.5, height, in: rect)
+        var path = Path()
+        for side in [CGFloat(-1), 1] {
+            path.move(to: knot)
+            path.addCurve(to: knot,
+                          control1: CGPoint(x: knot.x + side * 62, y: knot.y - 58),
+                          control2: CGPoint(x: knot.x + side * 74, y: knot.y + 6))
+            path.closeSubpath()
+            path.move(to: knot)
+            path.addLine(to: CGPoint(x: knot.x + side * 26, y: knot.y + 26))
+            path.addLine(to: CGPoint(x: knot.x + side * 9, y: knot.y + 23))
+            path.closeSubpath()
+        }
+        path.addEllipse(in: CGRect(x: knot.x - 10, y: knot.y - 9, width: 20, height: 17))
+        return path
+    }
+}
+
+/// The gift in isometric view, navy with a red ribbon. Closed, it waits; opened, the lid lifts
+/// and light comes out.
+private struct GiftBox: View {
+    let opened: Bool
+
+    private let body0: CGFloat = 0.82
+    private let lidHeight: CGFloat = 0.2
+    private let rim: CGFloat = 0.07
+
+    private let line = Color(hex: 0x14264D)
     private let ribbon = Color(hex: 0xE2574C)
+    private let ribbonShade = Color(hex: 0xB93F37)
 
     var body: some View {
-        VStack(spacing: -2) {
-            VStack(spacing: -8) {
-                bow
-                ZStack {
-                    RoundedRectangle(cornerRadius: 9, style: .continuous)
-                        .fill(navy)
-                        .frame(width: 176, height: 42)
-                    Rectangle()
-                        .fill(ribbon)
-                        .frame(width: 30, height: 42)
-                }
-            }
-            .offset(x: lidOff ? 30 : 0, y: lidOff ? -90 : 0)
-            .rotationEffect(.degrees(lidOff ? 28 : 0))
-            .opacity(lidOff ? 0 : 1)
-            .zIndex(1)
-            ZStack {
-                RoundedRectangle(cornerRadius: 10, style: .continuous)
-                    .fill(navyDark)
-                    .frame(width: 156, height: 128)
-                Rectangle()
-                    .fill(ribbon)
-                    .frame(width: 30, height: 128)
-            }
+        let h = body0
+        ZStack {
+            BoxFace(corners: [(-0.14, -0.14, 0), (1.14, -0.14, 0), (1.14, 1.14, 0), (-0.14, 1.14, 0)])
+                .fill(Color.blueDark.opacity(0.2))
+                .blur(radius: 10)
+            // The inside, then the two sides the eye sees.
+            face([(0, 0, h), (1, 0, h), (1, 1, h), (0, 1, h)], line)
+            face([(0, 1, 0), (1, 1, 0), (1, 1, h), (0, 1, h)], Color.brandBlue)
+            face([(1, 1, 0), (1, 0, 0), (1, 0, h), (1, 1, h)], Color.blueDark)
+            face([(0.4, 1, 0), (0.6, 1, 0), (0.6, 1, h), (0.4, 1, h)], ribbon)
+            face([(1, 0.6, 0), (1, 0.4, 0), (1, 0.4, h), (1, 0.6, h)], ribbonShade)
+            Ellipse()
+                .fill(RadialGradient(colors: [Color(hex: 0xFFF1C9), Color.sunYellow.opacity(0.55), Color.sunYellow.opacity(0)],
+                                     center: .center, startRadius: 2, endRadius: 84))
+                .frame(width: 172, height: 130)
+                .offset(y: -44)
+                .opacity(opened ? 1 : 0)
+            lid
+                .offset(x: opened ? 10 : 0, y: opened ? -84 : 0)
+                .rotationEffect(.degrees(opened ? -11 : 0))
         }
+        .frame(width: 190, height: 200)
+        .environment(\.layoutDirection, .leftToRight)
         .accessibilityHidden(true)
     }
 
-    private var bow: some View {
-        HStack(spacing: -4) {
-            Ellipse()
-                .stroke(ribbon, lineWidth: 10)
-                .frame(width: 50, height: 32)
-                .rotationEffect(.degrees(-18))
-            Circle()
-                .fill(ribbon)
-                .frame(width: 20, height: 20)
-                .zIndex(1)
-            Ellipse()
-                .stroke(ribbon, lineWidth: 10)
-                .frame(width: 50, height: 32)
-                .rotationEffect(.degrees(18))
+    private var lid: some View {
+        let h = body0, top = body0 + lidHeight, a = -rim, b = 1 + rim
+        return ZStack {
+            face([(a, b, h), (b, b, h), (b, b, top), (a, b, top)], Color(hex: 0x3F69C2))
+            face([(b, b, h), (b, a, h), (b, a, top), (b, b, top)], Color(hex: 0x2A4C99))
+            face([(a, a, top), (b, a, top), (b, b, top), (a, b, top)], Color(hex: 0x5580D6))
+            face([(0.4, b, h), (0.6, b, h), (0.6, b, top), (0.4, b, top)], ribbon)
+            face([(b, 0.6, h), (b, 0.4, h), (b, 0.4, top), (b, 0.6, top)], ribbonShade)
+            face([(a, 0.4, top), (b, 0.4, top), (b, 0.6, top), (a, 0.6, top)], ribbon)
+            face([(0.4, a, top), (0.6, a, top), (0.6, b, top), (0.4, b, top)], ribbon)
+            BoxBow(height: top)
+                .fill(Color(hex: 0xF27A6E))
+                .overlay(BoxBow(height: top).stroke(line, style: StrokeStyle(lineWidth: 2, lineJoin: .round)))
         }
+    }
+
+    private func face(_ corners: [(x: CGFloat, y: CGFloat, z: CGFloat)], _ color: Color) -> some View {
+        BoxFace(corners: corners)
+            .fill(color)
+            .overlay(BoxFace(corners: corners).stroke(line, style: StrokeStyle(lineWidth: 2, lineJoin: .round)))
     }
 }
 
-/// Light turning slowly behind the gift: rays fading out from the middle.
+/// Wide rays over the whole page, turning very slowly behind the gift.
 private struct GiftRays: View {
     var color: Color
 
@@ -516,13 +498,14 @@ private struct GiftRays: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
-        RaysShape(count: 16)
-            .fill(RadialGradient(colors: [color, color.opacity(0)], center: .center,
-                                 startRadius: 60, endRadius: 190))
+        RaysShape(count: 14)
+            .fill(color)
             .rotationEffect(.degrees(turning ? 360 : 0))
+            .mask(RadialGradient(colors: [.black, .black.opacity(0.85), .clear], center: .center,
+                                 startRadius: 40, endRadius: 480))
             .onAppear {
                 guard !reduceMotion else { return }
-                withAnimation(.linear(duration: 26).repeatForever(autoreverses: false)) { turning = true }
+                withAnimation(.linear(duration: 70).repeatForever(autoreverses: false)) { turning = true }
             }
             .allowsHitTesting(false)
             .accessibilityHidden(true)
@@ -536,8 +519,9 @@ private struct RaysShape: Shape {
     func path(in rect: CGRect) -> Path {
         var path = Path()
         let centre = CGPoint(x: rect.midX, y: rect.midY)
-        let radius = max(rect.width, rect.height) / 2
-        let half = Double.pi / Double(count) / 2
+        // Past the corners, so that the rays reach the edges at any angle.
+        let radius = hypot(rect.width, rect.height)
+        let half = Double.pi / Double(count) * 0.42
         for index in 0..<count {
             let angle = Double(index) * 2 * Double.pi / Double(count)
             path.move(to: centre)
@@ -547,16 +531,6 @@ private struct RaysShape: Shape {
                                      y: centre.y + radius * CGFloat(sin(angle + half))))
             path.closeSubpath()
         }
-        return path
-    }
-}
-
-/// A straight line across its frame, for dashed rules.
-private struct Line: Shape {
-    func path(in rect: CGRect) -> Path {
-        var path = Path()
-        path.move(to: CGPoint(x: rect.minX, y: rect.midY))
-        path.addLine(to: CGPoint(x: rect.maxX, y: rect.midY))
         return path
     }
 }

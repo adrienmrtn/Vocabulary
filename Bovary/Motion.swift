@@ -110,6 +110,32 @@ struct FloatingArt: View {
     }
 }
 
+// MARK: - Confetti
+
+/// One burst of confetti that falls off the page and is gone: nothing of it
+/// stays on screen. Nothing at all with Reduce Motion.
+struct ConfettiOnce: View {
+    var origin = CGPoint(x: 0.5, y: 0.35)
+
+    @State private var over = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        ZStack {
+            if !over, !reduceMotion {
+                PathConfettiBurst(colors: [.brandBlue, .skyLight, .accentPink, .sunYellow, Color(hex: 0xE2574C)],
+                                  pieceCount: 110, duration: 2.6, origin: origin)
+            }
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+        .task {
+            guard (try? await Task.sleep(nanoseconds: 2_800_000_000)) != nil else { return }
+            over = true
+        }
+    }
+}
+
 // MARK: - Tab headers
 
 /// The large serif title at the top of a tab, with room for a button on the right.

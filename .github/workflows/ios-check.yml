@@ -112,6 +112,8 @@ jobs:
           done
           NAME=trialthanks_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialthanks
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
+          NAME=trialgiftopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES
+          NAME=trialgiftopen_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen trialgift -screenshotGiftOpen YES
           NAME=trialpaywall_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen trialpaywall
           NAME=explore_fr shoot -screenshotTab 1 -appLanguage fr
           NAME=profile_fr shoot -screenshotTab 4 -appLanguage fr

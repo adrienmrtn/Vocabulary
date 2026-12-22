@@ -3,7 +3,8 @@ import RevenueCat
 
 /// The subscription offer: one sentence on a white page ("Try 3 days for
 /// free, then … per year"), with a single yearly plan and a single button.
-/// The close button only shows after a few seconds; closing shows the lower
+/// At the end of the onboarding the close button only shows after a few
+/// seconds; everywhere else it is there at once. Closing shows the lower
 /// price, if there is one, for as long as its 24 hours last.
 struct OfferView: View {
     let onContinue: () -> Void
@@ -24,6 +25,9 @@ struct OfferView: View {
     @State private var shownAt = Date()
     @State private var purchased = false
 
+    /// The one place where the way out comes late: inside the app it shows at once.
+    private var onboarding: Bool { source == "onboarding" }
+
     /// Always the yearly plan of the current offering.
     private var plan: Package? {
         subscriptions.main?.annual ?? subscriptions.main?.availablePackages.first
@@ -38,7 +42,7 @@ struct OfferView: View {
         ZStack {
             Color.white.ignoresSafeArea()
             if showDiscount || (discountFirst && !showMain && DiscountWindow.remaining() > 0), let offer = subscriptions.discount {
-                DiscountView(offer: offer, regular: plan, buy: buy, decline: declineDiscount,
+                DiscountView(offer: offer, regular: plan, closeLate: onboarding, buy: buy, decline: declineDiscount,
                              other: { showDiscount = false; showMain = true }, restore: restore)
                     .transition(.opacity.combined(with: .scale(scale: 1.04)))
             } else if pitch != nil {
@@ -80,9 +84,8 @@ struct OfferView: View {
             }
         }
         .task {
-            // The way out stays hidden for eight seconds, seven at a gate.
-            let seconds: UInt64 = pitch == nil ? 8 : 7
-            guard (try? await Task.sleep(nanoseconds: seconds * 1_000_000_000)) != nil else { return }
+            // At the end of the onboarding, the way out stays hidden for seven seconds.
+            guard onboarding, (try? await Task.sleep(nanoseconds: 7_000_000_000)) != nil else { return }
             withAnimation(.easeIn(duration: 0.4)) {
                 canClose = true
             }
@@ -93,7 +96,7 @@ struct OfferView: View {
     private var page: some View {
         VStack(spacing: 0) {
             HStack {
-                OfferCloseButton(visible: canClose || plan == nil, action: close)
+                OfferCloseButton(visible: canClose || !onboarding || plan == nil, action: close)
                 Spacer()
             }
             Spacer(minLength: 12)
@@ -133,7 +136,7 @@ struct OfferView: View {
     private var pitchPage: some View {
         VStack(spacing: 0) {
             HStack {
-                OfferCloseButton(visible: canClose || plan == nil, action: close)
+                OfferCloseButton(visible: canClose || !onboarding || plan == nil, action: close)
                 Spacer()
             }
             if let plan {
@@ -336,11 +339,12 @@ enum DiscountWindow {
 }
 
 /// The lower yearly price, for someone who closed the main offer: Bovary
-/// holds out an open gift. The way out only appears after a few seconds;
-/// "Other" goes back to the regular offer.
+/// holds out an open gift. "Other" goes back to the regular offer.
 private struct DiscountView: View {
     let offer: Offering
     let regular: Package?
+    /// At the end of the onboarding only: the way out comes after four seconds.
+    let closeLate: Bool
     let buy: (Package) -> Void
     let decline: () -> Void
     let other: () -> Void
@@ -362,7 +366,7 @@ private struct DiscountView: View {
                         monthly: package?.monthlyEquivalent, percent: percent,
                         periodName: package?.periodName ?? tr("year"),
                         trialDays: Subscriptions.shared.trialEligible ? package?.trialDays : nil,
-                        canClose: canDecline,
+                        canClose: canDecline || !closeLate,
                         onAccept: { if let package { buy(package) } },
                         onClose: decline, restore: restore) {
             Button(tr("Other"), action: other)
@@ -383,8 +387,7 @@ private struct DiscountView: View {
         }
         .onAppear { Haptics.success() }
         .task {
-            // The way out stays hidden for four seconds.
-            guard (try? await Task.sleep(nanoseconds: 4_000_000_000)) != nil else { return }
+            guard closeLate, (try? await Task.sleep(nanoseconds: 4_000_000_000)) != nil else { return }
             withAnimation(.easeIn(duration: 0.4)) { canDecline = true }
         }
     }
