@@ -199,5 +199,13 @@ object League {
         Rewards.check()
     }
 
+    /** Back to the first tier and no points, when the member's data is erased. */
+    fun reset() {
+        tier = 0
+        outcome = null
+        listOf(TIER_KEY, WEEK_KEY, LEDGER_KEY, SNAPSHOT_KEY, PROMOTED_KEY).forEach { Prefs.remove(it) }
+        tick++
+    }
+
     val promotedOnce: Boolean get() = Prefs.bool(PROMOTED_KEY, false)
 }

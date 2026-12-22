@@ -279,6 +279,10 @@ object UserStore {
         MissedWords.reset()
         CuriosityProgress.reset()
         FreeAllowance.reset()
+        StreakFreeze.reset()
+        DailyChallenge.reset()
+        League.reset()
+        Rewards.reset()
         save()
     }
 }

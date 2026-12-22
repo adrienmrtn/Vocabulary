@@ -49,6 +49,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.ScreenHeader
+import com.vikstudios.bovary.ui.components.StatusBarScrim
 import com.vikstudios.bovary.ui.duels.DuelAdviceCard
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
@@ -157,6 +158,7 @@ private fun DuelsPage(home: DuelHome, gain: HeroGain?, scroll: ScrollState) {
             }
             if (home.recent.isNotEmpty()) RecentDuels(home.recent, kept.matches, Modifier.padding(top = 24.dp).dsStagger(4))
         }
+        StatusBarScrim { scroll.value }
     }
 }
 

@@ -237,6 +237,14 @@ final class League: ObservableObject {
         Rewards.shared.check()
     }
 
+    /// Back to the first tier and no points, when the member's data is erased.
+    func reset() {
+        tier = 0
+        outcome = nil
+        for key in [Key.tier, Key.week, Key.ledger, Key.snapshot, Key.promoted] { defaults.removeObject(forKey: key) }
+        tick += 1
+    }
+
     var promotedOnce: Bool {
         defaults.bool(forKey: Key.promoted)
     }

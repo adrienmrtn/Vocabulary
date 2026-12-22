@@ -59,6 +59,8 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.LockBadge
 import com.vikstudios.bovary.ui.components.ScreenHeader
+import com.vikstudios.bovary.ui.components.StatusBarScrim
+import androidx.compose.foundation.lazy.rememberLazyListState
 import com.vikstudios.bovary.ui.components.SectionTitle
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.openTopic
@@ -107,24 +109,28 @@ fun TopicsView() {
     }
     val rise = { seconds: Double -> if (entering) Modifier.rise(seconds) else Modifier }
 
-    LazyColumn(Modifier.fillMaxSize().background(Palette.cream).imePadding(),
-        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        item("header") { ScreenHeader("Explore") }
-        item("sections") {
-            SectionSwitch(section, Modifier.padding(top = 6.dp).then(rise(0.03))) {
-                Analytics.track("explore_filter_changed", mapOf("filter" to it.id, "before" to section.id))
-                exploreSection.value = it.id
-                facet = null
+    val list = rememberLazyListState()
+    Box(Modifier.fillMaxSize().background(Palette.cream)) {
+        LazyColumn(Modifier.fillMaxSize().imePadding(), list,
+            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            item("header") { ScreenHeader("Explore") }
+            item("sections") {
+                SectionSwitch(section, Modifier.padding(top = 6.dp).then(rise(0.03))) {
+                    Analytics.track("explore_filter_changed", mapOf("filter" to it.id, "before" to section.id))
+                    exploreSection.value = it.id
+                    facet = null
+                }
+            }
+            item("search") { SearchField(query, Modifier.padding(vertical = 6.dp).then(rise(0.05))) { query = it } }
+            when (section) {
+                ExploreFilter.WORDS -> words(query, topics, lessons, rise)
+                ExploreFilter.SPEECHES -> speeches(query, lessons, facet, choose)
+                ExploreFilter.QUOTES -> quotes(query, lessons, facet, choose)
+                ExploreFilter.EXPRESSIONS -> expressions(query, idioms, facet, choose)
             }
         }
-        item("search") { SearchField(query, Modifier.padding(vertical = 6.dp).then(rise(0.05))) { query = it } }
-        when (section) {
-            ExploreFilter.WORDS -> words(query, topics, lessons, rise)
-            ExploreFilter.SPEECHES -> speeches(query, lessons, facet, choose)
-            ExploreFilter.QUOTES -> quotes(query, lessons, facet, choose)
-            ExploreFilter.EXPRESSIONS -> expressions(query, idioms, facet, choose)
-        }
+        StatusBarScrim { if (list.firstVisibleItemIndex > 0) Int.MAX_VALUE else list.firstVisibleItemScrollOffset }
     }
 }
 

@@ -155,6 +155,11 @@ enum StreakFreeze {
         static let rewarded = "freezeRewardedStreak"
     }
 
+    /// Back to the one freeze of a new member, when the member's data is erased.
+    static func reset() {
+        for key in [Key.count, Key.started, Key.days, Key.rewarded] { UserDefaults.standard.removeObject(forKey: key) }
+    }
+
     static var available: Int {
         let defaults = UserDefaults.standard
         if !defaults.bool(forKey: Key.started) {
@@ -233,6 +238,14 @@ enum DailyChallenge {
     /// The days the challenge was taken, for the medal.
     static var days: Int {
         UserDefaults.standard.stringArray(forKey: daysKey)?.count ?? 0
+    }
+
+    /// Forgets the days it was taken, in every language, when the member's data is erased.
+    static func reset() {
+        for language in AppLanguage.allCases {
+            UserDefaults.standard.removeObject(forKey: "dailyChallengeDone_\(language.rawValue)")
+            UserDefaults.standard.removeObject(forKey: "dailyChallengeDays_\(language.rawValue)")
+        }
     }
 
     static func markDone() {

@@ -473,6 +473,10 @@ final class UserStore: ObservableObject {
         MissedWords.shared.reset()
         CuriosityProgress.reset()
         FreeAllowance.reset()
+        StreakFreeze.reset()
+        DailyChallenge.reset()
+        League.shared.reset()
+        Rewards.shared.reset()
         save()
     }
 

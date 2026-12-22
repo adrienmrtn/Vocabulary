@@ -114,6 +114,14 @@ object Rewards {
         queue = queue + fresh
     }
 
+    /** Back to no medal, when the member's data is erased. */
+    fun reset() {
+        earned = emptySet()
+        queue = emptyList()
+        Prefs.remove(KEY)
+        Prefs.remove(SHARED_KEY)
+    }
+
     /** The banner was seen or tapped away: the next one, if any, can come. */
     fun dismiss() {
         queue = queue.drop(1)

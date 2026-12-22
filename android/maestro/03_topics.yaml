@@ -68,6 +68,9 @@ appId: com.vikstudios.bovary
 - back
 - waitForAnimationToEnd
 # Speeches, quotes and expressions
+- scrollUntilVisible:
+    element: "Speeches"
+    direction: UP
 - tapOn: "Speeches"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml

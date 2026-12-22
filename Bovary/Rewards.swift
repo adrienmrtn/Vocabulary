@@ -110,6 +110,15 @@ final class Rewards: ObservableObject {
         showNext()
     }
 
+    /// Back to no medal, when the member's data is erased.
+    func reset() {
+        earned = []
+        queue = []
+        announcing = nil
+        UserDefaults.standard.removeObject(forKey: key)
+        UserDefaults.standard.removeObject(forKey: sharedKey)
+    }
+
     private func showNext() {
         guard announcing == nil, !queue.isEmpty else { return }
         let medal = queue.removeFirst()

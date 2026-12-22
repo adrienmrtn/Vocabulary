@@ -150,6 +150,9 @@ object StreakFreeze {
             return Prefs.int(COUNT_KEY, 0)
         }
 
+    /** Back to the one freeze of a new member, when the member's data is erased. */
+    fun reset() = listOf(COUNT_KEY, STARTED_KEY, DAYS_KEY, REWARDED_KEY).forEach { Prefs.remove(it) }
+
     /** The days a freeze kept in the streak. */
     val frozen: Set<String> get() = Prefs.list(DAYS_KEY).toSet()
 
@@ -208,6 +211,14 @@ object DailyChallenge {
         Prefs.putString(key, today)
         val known = Prefs.list(daysKey)
         if (today !in known) Prefs.putList(daysKey, known + today)
+    }
+
+    /** Forgets the days it was taken, in every language, when the member's data is erased. */
+    fun reset() {
+        AppLanguage.entries.forEach {
+            Prefs.remove("dailyChallengeDone_${it.code}")
+            Prefs.remove("dailyChallengeDays_${it.code}")
+        }
     }
 
     val words: List<Word> get() = pick(Catalog.all, Days.today().toString())
