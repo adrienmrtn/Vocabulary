@@ -336,7 +336,7 @@ fun OnboardingView(onFinish: () -> Unit) {
     Box(Modifier.fillMaxSize().background(ground)) {
         Box(Modifier.fillMaxSize().graphicsLayer { alpha = wash }
             .background(Brush.verticalGradient(0f to Color(0xFFDCEBFF), 0.78f to Color.White)))
-        Box(Modifier.fillMaxSize().navigationBarsPadding().imePadding()) {
+        Box(Modifier.fillMaxSize().imePadding()) {
             if (!launching) {
                 AnimatedContent(
                     targetState = index,
@@ -355,9 +355,10 @@ fun OnboardingView(onFinish: () -> Unit) {
                     label = "page",
                 ) { shown ->
                     val step = steps[shown]
-                    // The trial draws up to the top of the screen, and keeps the room of the status bar itself.
-                    val top = if (step == OnboardingStep.Trial) 0.dp else status + barHeight
-                    Box(Modifier.fillMaxSize().padding(top = top)) {
+                    // The trial draws from edge to edge, and keeps the room of the system bars itself.
+                    val room = if (step == OnboardingStep.Trial) Modifier
+                        else Modifier.navigationBarsPadding().padding(top = status + barHeight)
+                    Box(Modifier.fillMaxSize().then(room)) {
                         Page(step, shown, ::next, ::trialDone, onLoggedIn = { returning ->
                             session.loggingIn = false
                             // An account that went through the onboarding before goes
