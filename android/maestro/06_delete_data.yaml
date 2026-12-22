@@ -47,6 +47,9 @@ appId: com.vikstudios.bovary
 - takeScreenshot: 06_03_favorites_empty
 - back
 - waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Collections"
+    direction: DOWN
 - tapOn: "Collections"
 - waitForAnimationToEnd
 - assertNotVisible: "Weekend"
