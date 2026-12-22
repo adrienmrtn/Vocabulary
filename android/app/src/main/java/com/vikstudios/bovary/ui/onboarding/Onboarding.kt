@@ -359,7 +359,7 @@ fun OnboardingView(onFinish: () -> Unit) {
                     val room = if (step == OnboardingStep.Trial) Modifier
                         else Modifier.navigationBarsPadding().padding(top = status + barHeight)
                     Box(Modifier.fillMaxSize().then(room)) {
-                        Page(step, shown, ::next, ::trialDone, onLoggedIn = { returning ->
+                        Page(step, shown, { next() }, { trialDone() }, onLoggedIn = { returning ->
                             session.loggingIn = false
                             // An account that went through the onboarding before goes
                             // straight to the app; a new one carries on from the start.
@@ -388,7 +388,7 @@ fun OnboardingView(onFinish: () -> Unit) {
                     val label = tr("Back")
                     Box(Modifier.size(48.dp).clip(CircleShape)
                         .semantics { contentDescription = label; role = Role.Button }
-                        .pressable(enabled = showsBar, onClick = ::back), contentAlignment = Alignment.Center) {
+                        .pressable(enabled = showsBar, onClick = { back() }), contentAlignment = Alignment.Center) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBackIos, null, tint = if (dark) Color.White else Palette.ink,
                             modifier = Modifier.padding(start = 6.dp).size(20.dp))
                     }

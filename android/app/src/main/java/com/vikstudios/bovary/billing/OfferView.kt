@@ -236,15 +236,15 @@ fun OfferView(onContinue: () -> Unit, discountFirst: Boolean = false, source: St
         }, label = "discount") { showing ->
             if (showing && offer != null) {
                 DiscountView(offer, Subscriptions.plan?.let(::PlanQuote), busy, closeLate = onboarding,
-                    buy = { quote -> quote.item?.let(::buy) }, decline = ::decline,
+                    buy = { quote -> quote.item?.let { buy(it) } }, decline = { decline() },
                     other = {
                         showDiscount = false
                         showMain = true
                     },
-                    restore = ::restore)
+                    restore = { restore() })
             } else {
-                MainPage(plan, trialDays, canClose, pitch, onClose = ::close, onBuy = ::buy, onContinue = onContinue,
-                    onRestore = ::restore)
+                MainPage(plan, trialDays, canClose, pitch, onClose = { close() }, onBuy = { buy(it) }, onContinue = onContinue,
+                    onRestore = { restore() })
             }
         }
         if (busy) OfferBusy()

@@ -139,7 +139,7 @@ internal fun TrialGiftPage(days: Int, next: () -> Unit) {
                     }
                     GiftScene({ level }, seconds, if (small) 0.78f else 1f,
                         label = if (opened) tr("All of Bovary free for %@ days", "$days") else tr("Tap to open your gift"),
-                        onOpen = if (opened) null else ::open)
+                        onOpen = if (opened) null else fun() { open() })
                     AnimatedVisibility(opened, enter = fadeIn(tween(400)) + slideInVertically { it / 4 }) { GiftContents() }
                 }
             }

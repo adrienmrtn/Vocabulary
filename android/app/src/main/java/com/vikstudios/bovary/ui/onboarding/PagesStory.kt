@@ -161,20 +161,21 @@ internal fun TalkPage(lines: List<String>, cta: String, pose: String, next: () -
             }
         }
     }
+    // Reads the state at the time of the tap, never a value kept from an earlier line.
     fun advance() {
         when {
-            typing -> {
+            shown < pieces.size -> {
                 shown = pieces.size
                 Haptics.tap()
             }
-            !last -> {
+            index < lines.size - 1 -> {
                 Haptics.page()
                 index++
             }
             else -> next()
         }
     }
-    OnboardingPage(cta = if (last) cta else "Continue", next = ::advance, centered = true,
+    OnboardingPage(cta = if (last) cta else "Continue", next = { advance() }, centered = true,
         modifier = Modifier.tapAnywhere { if (typing) advance() }) {
         Column(Modifier.fillMaxWidth().padding(bottom = 40.dp), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy((-12).dp)) {

@@ -63,7 +63,7 @@ fun EditHandleSheet() {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(18.dp)) {
         SheetHeader(duelText("friends.handle.edit.title"))
         Text(duelText("friends.handle.edit.subtitle"), style = sans(15), color = DS.inkSecondary)
-        HandleField(draft, if (refusal == null) DSOptionState.IDLE else DSOptionState.WRONG, shake, onDone = ::save) {
+        HandleField(draft, if (refusal == null) DSOptionState.IDLE else DSOptionState.WRONG, shake, onDone = { save() }) {
             draft = it
             refusal = null
         }
@@ -72,6 +72,6 @@ fun EditHandleSheet() {
             Text(it, style = sans(13, FontWeight.Medium), color = DS.danger,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
         }
-        ActionButton(duelText("friends.handle.save"), busy = saving, enabled = cleanHandle(draft).isNotEmpty(), onClick = ::save)
+        ActionButton(duelText("friends.handle.save"), busy = saving, enabled = cleanHandle(draft).isNotEmpty(), onClick = { save() })
     }
 }

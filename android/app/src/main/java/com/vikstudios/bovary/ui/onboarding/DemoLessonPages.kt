@@ -245,7 +245,7 @@ private fun DemoReading(tag: String, passages: List<@Composable () -> Unit>, pra
                         }
                     }
                 }
-                OnboardingFooter(if (revealed >= passages.size) "Finish" else "Continue", onClick = ::advance)
+                OnboardingFooter(if (revealed >= passages.size) "Finish" else "Continue", onClick = { advance() })
             }
         }
     }

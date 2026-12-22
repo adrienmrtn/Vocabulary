@@ -183,7 +183,7 @@ internal fun LoginSheet(onDismiss: () -> Unit, done: (Boolean) -> Unit) {
                 Text(tr("Sign in to find your progress on all your devices."), style = sans(16), color = Palette.muted,
                     textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp))
                 Spacer(Modifier.height(28.dp))
-                ProviderButton("Continue with Google", dark = false, enabled = !busy, onClick = ::signIn) {
+                ProviderButton("Continue with Google", dark = false, enabled = !busy, onClick = { signIn() }) {
                     Image(painterResource(R.drawable.google_g), null, modifier = Modifier.size(20.dp))
                 }
             }

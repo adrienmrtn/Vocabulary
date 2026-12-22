@@ -75,7 +75,7 @@ fun AddFriendSheet() {
             false -> DSOptionState.WRONG
             null -> DSOptionState.IDLE
         }
-        HandleField(draft, state, shake, onDone = ::add) {
+        HandleField(draft, state, shake, onDone = { add() }) {
             draft = it
             feedback = null
         }
@@ -88,7 +88,7 @@ fun AddFriendSheet() {
         }
         CodeActions()
         ActionButton(duelText("friends.request.send"), busy = sending,
-            enabled = cleanHandle(draft).isNotEmpty() && feedback?.success != true, onClick = ::add)
+            enabled = cleanHandle(draft).isNotEmpty() && feedback?.success != true, onClick = { add() })
     }
 }
 

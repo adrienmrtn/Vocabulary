@@ -97,7 +97,7 @@ fun PictureExplorer(asset: String, picture: SpeechAnalysis.Picture, spots: List<
     val detail = picture.details.getOrNull(stop - 1)
     val shape = RoundedCornerShape(24.dp)
     Column(modifier.fillMaxWidth().clip(shape).background(Color.White).border(1.5.dp, Palette.line, shape)) {
-        ExplorerFrame(asset, picture.title, spots, stop, ::go)
+        ExplorerFrame(asset, picture.title, spots, stop, { go(it) })
         Column(Modifier.fillMaxWidth().padding(20.dp), Arrangement.spacedBy(10.dp)) {
             val count = if (detail == null) "" else "  ${stop.localized()}/${spots.size.localized()}"
             Text(tr("Look closer").capitals() + count, style = sans(12, FontWeight.Bold).tracked(0.8), color = Palette.brandBlue)
@@ -107,7 +107,7 @@ fun PictureExplorer(asset: String, picture: SpeechAnalysis.Picture, spots: List<
                 val text = detail?.text ?: if (stop == 0) picture.intro else picture.closing
                 Text(remember(text) { Glossary.link(text) }, style = sans(17).copy(lineHeight = 25.sp), color = Palette.ink)
             }
-            ExplorerControls(stop, last, ::go)
+            ExplorerControls(stop, last, { go(it) })
         }
     }
 }

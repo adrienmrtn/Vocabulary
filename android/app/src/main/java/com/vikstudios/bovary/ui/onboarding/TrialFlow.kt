@@ -420,7 +420,7 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
                     if (main != null) buy(main, "main") else onFinish()
                 }
             }
-            OfferFooter(onRestore = ::restore)
+            OfferFooter(onRestore = { restore() })
         }
         AnimatedVisibility(waiting, enter = fadeIn(tween(250)), exit = fadeOut(tween(300))) { AnotherOffer() }
         AnimatedVisibility(showExit && discount != null, enter = slideInVertically(tween(400)) { it }, exit = fadeOut()) {
@@ -434,7 +434,7 @@ private fun TrialPaywall(main: PlanQuote?, onFinish: () -> Unit) {
                 WelcomeDiscount(price = discount.price, regular = main?.price, monthly = discount.monthly,
                     percent = main?.let { discount.discount(it) } ?: 0, periodName = discount.periodName,
                     trialDays = discount.trialDays, busy = busy, canClose = canDecline,
-                    onAccept = { buy(discount, "discount") }, onClose = { close("discount") }, onRestore = ::restore)
+                    onAccept = { buy(discount, "discount") }, onClose = { close("discount") }, onRestore = { restore() })
             }
         }
         if (busy) OfferBusy()

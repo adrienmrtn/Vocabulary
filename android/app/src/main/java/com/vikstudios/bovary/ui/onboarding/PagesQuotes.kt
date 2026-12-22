@@ -189,7 +189,7 @@ internal fun WhyBovaryPage(next: () -> Unit) {
     }
     val hint = tr("Tap to continue")
     fun advance() = if (shown < quotes.size) reveal() else next()
-    Column(Modifier.fillMaxSize().tapAnywhere(::advance)
+    Column(Modifier.fillMaxSize().tapAnywhere { advance() }
         .semantics { onClick(hint) { advance(); true } }) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)
             .padding(start = OnboardingLayout.side, end = OnboardingLayout.side, top = OnboardingLayout.top, bottom = 20.dp)) {

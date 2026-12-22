@@ -152,7 +152,7 @@ private fun Crown() {
     if (counting) {
         val left = DiscountWindow.remaining(now)
         Row(
-            Modifier.height(48.dp).then(spoken).clip(CircleShape).background(Palette.violet).pressable(onClick = ::open).padding(horizontal = 12.dp),
+            Modifier.height(48.dp).then(spoken).clip(CircleShape).background(Palette.violet).pressable(onClick = { open() }).padding(horizontal = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(6.dp),
         ) {
@@ -161,7 +161,7 @@ private fun Crown() {
                 style = sans(13, FontWeight.Bold).copy(fontFeatureSettings = "tnum"), color = Color.White, maxLines = 1)
         }
     } else {
-        Box(Modifier.size(48.dp).then(spoken).barGround().pressable(onClick = ::open), contentAlignment = Alignment.Center) {
+        Box(Modifier.size(48.dp).then(spoken).barGround().pressable(onClick = { open() }), contentAlignment = Alignment.Center) {
             Icon(Icons.Outlined.WorkspacePremium, null, tint = Palette.violet, modifier = Modifier.size(22.dp))
         }
     }

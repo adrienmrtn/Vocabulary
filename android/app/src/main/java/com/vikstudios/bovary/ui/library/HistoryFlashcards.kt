@@ -124,7 +124,7 @@ internal fun HistoryFlashcards(lemmas: List<String>) {
             when {
                 at >= deck.size -> Finished(known, deck.size)
                 // A card already answered leaves with its meaning shown.
-                word != null -> Card(word, at < index || revealed, ::reveal)
+                word != null -> Card(word, at < index || revealed, { reveal() })
             }
         }
         when {

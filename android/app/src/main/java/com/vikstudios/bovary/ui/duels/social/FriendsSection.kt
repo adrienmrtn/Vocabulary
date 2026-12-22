@@ -81,7 +81,7 @@ internal fun FriendsSection(modifier: Modifier = Modifier) {
     }
 
     Column(modifier.animateContentSize(), Arrangement.spacedBy(10.dp)) {
-        if (SocialService.pendingRequests.isNotEmpty()) RequestsCard(SocialService.pendingRequests, answering, ::respond)
+        if (SocialService.pendingRequests.isNotEmpty()) RequestsCard(SocialService.pendingRequests, answering, { a, b -> respond(a, b) })
         HandleCard()
         ActionButton(duelText("friends.add.title"), icon = Icons.Filled.PersonAdd) {
             Haptics.tap()

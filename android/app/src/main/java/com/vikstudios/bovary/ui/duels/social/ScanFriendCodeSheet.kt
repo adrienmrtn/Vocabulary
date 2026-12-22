@@ -146,7 +146,7 @@ fun ScanFriendCodeSheet() {
             when (camera) {
                 Camera.CHECKING -> CircularProgressIndicator(color = Color.White)
                 Camera.READY -> {
-                    CameraPreview(Modifier.fillMaxSize(), onUnavailable = { camera = Camera.UNAVAILABLE }, onCode = ::handle)
+                    CameraPreview(Modifier.fillMaxSize(), onUnavailable = { camera = Camera.UNAVAILABLE }, onCode = { handle(it) })
                     Box(Modifier.fillMaxSize().padding(44.dp).border(3.dp, Color.White, RoundedCornerShape(DS.radius)))
                     InvalidCode(rejected != null)
                 }
