@@ -55,8 +55,14 @@ builds["data"].each do |b|
   puts "Found #{trains[b.dig('relationships', 'preReleaseVersion', 'data', 'id')]} (#{number}), " \
        "uploaded #{b['attributes']['uploadedDate']}: #{b['attributes']['processingState']}, needs iOS #{b['attributes']['minOsVersion']}"
 end
-build = builds["data"].first
-abort "Build #{number} is not in App Store Connect (yet)." if build.nil?
+version = File.read(File.expand_path("../project.yml", __dir__))[/MARKETING_VERSION: "([^"]+)"/, 1]
+uploads = call(:Get, "/v1/apps/#{app['id']}/buildUploads?filter[cfBundleVersion]=#{number}&limit=20")
+((uploads || {})["data"] || []).each do |u|
+  puts "Upload #{u['attributes']['cfBundleShortVersionString']} (#{number}): #{JSON.generate(u['attributes'])}"
+end
+# Only the version being built counts.
+build = builds["data"].find { |b| trains[b.dig("relationships", "preReleaseVersion", "data", "id")] == version }
+abort "Build #{version} (#{number}) is not in App Store Connect (yet)." if build.nil?
 a = build["attributes"]
 puts "Build #{number}: #{a['processingState']}, expired: #{a['expired']}, encryption answered: #{!a['usesNonExemptEncryption'].nil?}"
 if a["usesNonExemptEncryption"].nil?
