@@ -3,8 +3,15 @@ package com.vikstudios.bovary.data.duels
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.vikstudios.bovary.backend.Backend
+import com.vikstudios.bovary.data.League
+import com.vikstudios.bovary.data.Prefs
+import com.vikstudios.bovary.data.UserStore
+import kotlinx.coroutines.CancellationException
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
 
 enum class FriendsLeaderboardPeriod(val rpcValue: String) { WEEK("week"), ALL("all") }
 
@@ -52,13 +59,13 @@ class SocialError(val reason: Reason, detail: String? = null) : Exception(detail
 
 /**
  * The friends: a handle (@…) per member, requests sent by handle, link or QR
- * code, and the leaderboard of friends. Observable from Compose.
- *
- * Interface shared with the profile and the duels; the calls are ported by
- * the owner of the friends (`SocialService.swift`).
+ * code, and the leaderboard of friends (`SocialService.swift`). Observable
+ * from Compose.
  */
 object SocialService {
-    var myHandle by mutableStateOf<String?>(null)
+    private const val HANDLE_KEY = "bovary_my_handle"
+
+    var myHandle by mutableStateOf(Prefs.string(HANDLE_KEY)?.takeIf { it.isNotEmpty() })
         private set
     var leaderboard by mutableStateOf<List<FriendLeaderboardEntry>>(emptyList())
         private set
@@ -71,28 +78,132 @@ object SocialService {
     var isLoadingLeaderboard by mutableStateOf(false)
         private set
 
-    suspend fun refreshMyHandle() = Unit
+    private fun remember(handle: String?) {
+        myHandle = handle?.takeIf { it.isNotEmpty() }
+        Prefs.putString(HANDLE_KEY, myHandle)
+    }
+
+    /** Runs a refresh: offline, or without the function on the server, what is on screen stays. */
+    private suspend inline fun quietly(block: () -> Unit) {
+        try {
+            block()
+        } catch (error: CancellationException) {
+            throw error
+        } catch (_: Exception) {
+        }
+    }
+
+    /** Runs an action of the member: a failure is told, as a `SocialError`. */
+    private suspend inline fun <T> asked(block: () -> T): T {
+        if (!DuelAccount.isSignedIn) throw SocialError(SocialError.Reason.NOT_SIGNED_IN)
+        return try {
+            block()
+        } catch (error: CancellationException) {
+            throw error
+        } catch (error: Exception) {
+            throw SocialError.from(error)
+        }
+    }
+
+    /** The member's handle; the server gives one on the first call. */
+    suspend fun refreshMyHandle() {
+        if (!DuelAccount.isSignedIn) return
+        isLoadingHandle = true
+        try {
+            quietly { remember(DuelJson.decodeFromString<String>(Backend.rpc("friend_my_handle"))) }
+        } finally {
+            isLoadingHandle = false
+        }
+    }
 
     /** The handle as the server keeps it. Throws a `SocialError`, as the calls below. */
-    suspend fun updateHandle(raw: String): String = throw SocialError(SocialError.Reason.NOT_SIGNED_IN)
+    suspend fun updateHandle(raw: String): String = asked {
+        val updated = DuelJson.decodeFromString<String>(
+            Backend.rpc("update_my_handle", buildJsonObject { put("new_handle", raw) }))
+        remember(updated)
+        updated
+    }
 
-    /** This week's points, the words read and the streak, for the friends' tables. */
-    suspend fun reportStats() = Unit
+    /** This week's points, the words read, the streak and the avatar: what friends see of the member. */
+    suspend fun reportStats() {
+        if (!DuelAccount.isSignedIn) return
+        quietly {
+            Backend.rpc("friend_report_stats", buildJsonObject {
+                put("p_week_key", League.weekKey())
+                put("p_week_points", League.myPoints)
+                put("p_words_read", UserStore.state.history.size)
+                put("p_streak", UserStore.streak)
+                put("p_avatar_id", Avatars.mine)
+            })
+        }
+    }
 
-    suspend fun sendFriendRequest(handle: String): SendRequestOutcome = throw SocialError(SocialError.Reason.NOT_SIGNED_IN)
+    suspend fun sendFriendRequest(handle: String): SendRequestOutcome = asked {
+        val result = DuelJson.decodeFromString<String>(
+            Backend.rpc("send_friend_request", buildJsonObject { put("target_handle", handle) }))
+        val outcome = if (result == "accepted") SendRequestOutcome.ACCEPTED else SendRequestOutcome.SENT
+        if (outcome == SendRequestOutcome.ACCEPTED) refreshLeaderboard()
+        refreshPendingRequests()
+        outcome
+    }
 
-    suspend fun respondToRequest(requestId: String, accept: Boolean) = Unit
+    suspend fun respondToRequest(requestId: String, accept: Boolean) = asked {
+        Backend.rpc("respond_friend_request", buildJsonObject {
+            put("request_id", requestId)
+            put("accept", accept)
+        })
+        refreshPendingRequests()
+        if (accept) refreshLeaderboard()
+    }
 
-    suspend fun refreshPendingRequests() = Unit
+    suspend fun refreshPendingRequests() {
+        if (!DuelAccount.isSignedIn) {
+            pendingRequests = emptyList()
+            return
+        }
+        quietly { pendingRequests = DuelJson.decodeFromString(Backend.rpc("pending_friend_requests")) }
+    }
 
-    suspend fun removeFriend(userId: String) = Unit
+    suspend fun removeFriend(userId: String) = asked {
+        Backend.rpc("remove_friend", buildJsonObject { put("friend", userId) })
+        refreshLeaderboard()
+    }
 
     suspend fun changePeriod(newPeriod: FriendsLeaderboardPeriod) {
+        if (period == newPeriod) return
         period = newPeriod
         refreshLeaderboard()
     }
 
-    suspend fun refreshLeaderboard() = Unit
+    suspend fun refreshLeaderboard() {
+        if (!DuelAccount.isSignedIn) {
+            leaderboard = emptyList()
+            return
+        }
+        isLoadingLeaderboard = true
+        try {
+            quietly {
+                leaderboard = DuelJson.decodeFromString(Backend.rpc("friends_leaderboard", buildJsonObject {
+                    put("period", period.rpcValue)
+                    put("p_week_key", League.weekKey())
+                }))
+            }
+        } finally {
+            isLoadingLeaderboard = false
+        }
+    }
 
-    suspend fun refreshAll() = Unit
+    suspend fun refreshAll() {
+        refreshMyHandle()
+        reportStats()
+        refreshLeaderboard()
+        refreshPendingRequests()
+    }
+
+    /** After a change of account: nothing of the one before stays on screen. */
+    fun clearLocalState() {
+        remember(null)
+        leaderboard = emptyList()
+        pendingRequests = emptyList()
+    }
 }

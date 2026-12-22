@@ -1,8 +1,15 @@
 package com.vikstudios.bovary.data.duels
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.IconOptions
 import com.vikstudios.bovary.data.Settings
+import io.github.jan.supabase.auth.auth
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withTimeoutOrNull
 
 /**
@@ -15,9 +22,36 @@ object DuelAccount {
 
     val isSignedIn: Boolean get() = userId != null
 
+    /** The account of the moment, for a page to follow. */
+    val changes: Flow<String?> get() = Backend.client.auth.sessionStatus.map { userId }.distinctUntilChanged()
+
+    /** The sign-in of the launch is still on its way. */
+    var isBootstrapping by mutableStateOf(true)
+        private set
+
+    /** Whose trophies, handle and friends are kept on the device. */
+    private var shown: String? = userId
+
+    /** Forgets what belongs to the account before, once it is another one's turn. */
+    fun noteAccount() {
+        val current = userId ?: return clear()
+        if (shown != null && shown != current) clear()
+        shown = current
+    }
+
+    private fun clear() {
+        shown = null
+        DuelService.clearLocalState()
+        SocialService.clearLocalState()
+    }
+
     /** Waits for the session, eight seconds at most, so a page never spins on. True when there is one. */
     suspend fun ensureSignedIn(): Boolean {
-        if (!isSignedIn) withTimeoutOrNull(8_000) { Backend.ensureSignedIn() }
+        try {
+            if (!isSignedIn) withTimeoutOrNull(8_000) { Backend.ensureSignedIn() }
+        } finally {
+            isBootstrapping = false
+        }
         return isSignedIn
     }
 }
