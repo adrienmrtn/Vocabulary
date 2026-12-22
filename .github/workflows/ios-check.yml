@@ -8,6 +8,10 @@ on:
     branches: ["claude/**"]
     paths: ["Bovary/**", "BovaryWidget/**", "Bovary.xcodeproj/**", ".github/workflows/ios-check.yml"]
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Take only the screenshots and films whose name matches this pattern (empty: all)"
+        default: ""
 
 concurrency:
   group: ios-check-${{ github.ref }}
@@ -19,9 +23,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        runner: [macos-15, macos-15-intel]
+        runner: ${{ fromJSON(inputs.only && '["macos-15-intel"]' || '["macos-15", "macos-15-intel"]') }}
     runs-on: ${{ matrix.runner }}
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Build
@@ -37,6 +41,8 @@ jobs:
         run: grep -E "error:" build.log | sort -u | head -80
       - name: Screenshots
         continue-on-error: true
+        env:
+          ONLY: ${{ inputs.only }}
         run: |
           APP=$(find build/Build/Products -name "Bovary.app" -maxdepth 2 | head -1)
           DEVICE=$(xcrun simctl list devices available -j | python3 -c "
@@ -50,12 +56,17 @@ jobs:
           xcrun simctl install "$DEVICE" "$APP"
           xcrun simctl privacy "$DEVICE" grant notifications com.vikstudios.bovary || true
           mkdir -p shots
+          wanted() { [ -z "$ONLY" ] || echo "$1" | grep -qE "$ONLY"; }
+          # Printed as soon as it is taken: a run cut short keeps what it has.
+          emit() { echo "SHOT-BEGIN $(basename "$1")"; base64 -i "$1" | fold -w 4000; echo "SHOT-END"; }
           shoot() {
+            wanted "$NAME" || return 0
             xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
             xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded YES "$@"
             sleep ${WAIT:-7}
             xcrun simctl io "$DEVICE" screenshot "shots/$NAME.png"
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$NAME.png" --out "shots/$NAME.jpg" >/dev/null
+            emit "shots/$NAME.jpg"
           }
           NAME=words shoot -screenshotTab 0
           NAME=practice shoot -screenshotTab 2
@@ -139,12 +150,15 @@ jobs:
           NAME=limit_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen limit -screenshotLimit course
           # Lessons read by themselves, filmed: each tap must glide, never jump.
           film() {
+            wanted "$NAME" || return 0
             xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
             xcrun simctl io "$DEVICE" recordVideo --codec h264 --force "shots/$NAME.mp4" & REC=$!
             sleep 1
             xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded YES -screenshotTab 0 -appLanguage fr "$@"
             sleep 20
             kill -INT $REC; wait $REC || true
+            avconvert --source "shots/$NAME.mp4" --preset PresetLowQuality --output "shots/$NAME.small.mov" --replace && mv "shots/$NAME.small.mov" "shots/$NAME.mp4"
+            emit "shots/$NAME.mp4"
           }
           NAME=film_word film -screenshotScreen lessonread -screenshotTaps 9
           NAME=film_story film -screenshotScreen story -screenshotTaps 9
@@ -166,6 +180,7 @@ jobs:
           WAIT=5 NAME=bravo_c shoot -screenshotScreen bravo
           NAME=expressiondemo_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen expressiondemo
           # The splash, caught while it shows, then the first onboarding page.
+          wanted onb || exit 0
           xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
           xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage fr
           sleep 0.6
@@ -174,6 +189,7 @@ jobs:
           xcrun simctl io "$DEVICE" screenshot "shots/onboarding.png"
           for n in splash onboarding; do
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+            emit "shots/$n.jpg"
           done
           # Every onboarding page, in English, opened directly.
           for i in $(seq 1 45); do
@@ -183,6 +199,7 @@ jobs:
             n=$(printf "onb_%02d" $i)
             xcrun simctl io "$DEVICE" screenshot "shots/$n.png"
             sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+            emit "shots/$n.jpg"
           done
           # A few onboarding pages in Hebrew, Arabic, Chinese and Korean.
           for L in he ar zh-Hans ko; do
@@ -193,11 +210,6 @@ jobs:
               n=$(printf "onb_%s_%02d" $L $i)
               xcrun simctl io "$DEVICE" screenshot "shots/$n.png"
               sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+              emit "shots/$n.jpg"
             done
-          done
-          for f in shots/film_*.mp4; do
-            avconvert --source "$f" --preset PresetLowQuality --output "${f%.mp4}.small.mov" --replace && mv "${f%.mp4}.small.mov" "$f"
-          done
-          for f in shots/*.jpg shots/film_*.mp4; do
-            echo "SHOT-BEGIN $(basename $f)"; base64 -i "$f" | fold -w 4000; echo "SHOT-END"
           done
