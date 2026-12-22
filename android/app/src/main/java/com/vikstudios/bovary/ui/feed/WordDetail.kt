@@ -4,10 +4,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -15,9 +15,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -33,23 +31,22 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
-import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.Word
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.data.trCapitals
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Sheet
-import com.vikstudios.bovary.ui.Speaker
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.hand
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
+import com.vikstudios.bovary.ui.tracked
 
 // A word in full
 
@@ -65,7 +62,7 @@ fun WordDetailView(word: Word) {
             .padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 28.dp),
     ) {
         val close = tr("Close")
-        Box(Modifier.size(44.dp).semantics { contentDescription = close }.clip(CircleShape).background(Palette.mist)
+        Box(Modifier.size(48.dp).semantics { contentDescription = close }.clip(CircleShape).background(Palette.mist)
             .pressable { Haptics.tap(); Nav.dismiss(Sheet.WordDetail(word)) }, contentAlignment = Alignment.Center) {
             Icon(Icons.Filled.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp))
         }
@@ -73,17 +70,7 @@ fun WordDetailView(word: Word) {
             verticalArrangement = Arrangement.spacedBy(10.dp)) {
             FitText(word.text, slab(44), Palette.ink, Modifier.fillMaxWidth())
             if (word.pronunciation.isNotEmpty()) {
-                val listen = tr("Listen to %@", word.text)
-                Row(
-                    Modifier.height(34.dp).semantics { contentDescription = listen }.clip(CircleShape)
-                        .background(Palette.mint).pressable { Haptics.tap(); Speaker.say(word.text) }
-                        .padding(horizontal = 14.dp),
-                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    Text("/${word.pronunciation}/", style = sans(16), color = Palette.deepTeal, maxLines = 1,
-                        overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-                    Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = Palette.deepTeal, modifier = Modifier.size(17.dp))
-                }
+                ListenPill(word, source = null)
             }
             Text(word.definition, style = sans(20).copy(lineHeight = 27.sp), color = Palette.ink,
                 textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp))
@@ -104,7 +91,7 @@ fun WordDetailView(word: Word) {
         }
         if (word.synonyms.isNotEmpty()) {
             DetailLabel("Synonyms")
-            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 word.synonyms.forEach { synonym ->
                     Text(synonym, style = sans(16, FontWeight.Medium), color = Palette.deepTeal, maxLines = 1,
@@ -115,14 +102,14 @@ fun WordDetailView(word: Word) {
         }
         if (word.origin.isNotEmpty()) {
             DetailLabel("Its story")
-            Text(word.origin, style = sans(18).copy(lineHeight = 25.sp), color = Accents.slate)
+            Text(word.origin, style = sans(18).copy(lineHeight = 25.sp), color = Palette.muted)
         }
     }
 }
 
 @Composable
 private fun DetailLabel(text: String) {
-    Text(tr(text).uppercase(Translations.language.locale), style = sans(13, FontWeight.Bold).copy(letterSpacing = 0.8.sp),
+    Text(trCapitals(text), style = sans(13, FontWeight.Bold).tracked(0.8),
         color = Palette.muted, modifier = Modifier.padding(top = 26.dp, bottom = 8.dp))
 }
 

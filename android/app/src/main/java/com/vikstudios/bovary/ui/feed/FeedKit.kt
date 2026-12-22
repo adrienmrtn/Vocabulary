@@ -1,24 +1,36 @@
 package com.vikstudios.bovary.ui.feed
 
+import android.content.Context
+import android.content.Intent
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Cancel
 import androidx.compose.material.icons.filled.CheckCircle
@@ -29,29 +41,28 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.data.Links
+import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.TabBarLayout
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
-
-/** The app's accents, shared by the answers, the expressions and their stories (`Theme.swift`). */
-object Accents {
-    val coral = Color(0xFFF04E37)
-    val lagoon = Color(0xFF2BB3A3)
-    val sky = Color(0xFF4FA3D9)
-    val amber = Color(0xFFF5A623)
-    val plum = Color(0xFF7B3F98)
-    /** The grey of the definitions on the white pages. */
-    val slate = Color(0xFF5C5753)
-}
+import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.sans
+import kotlin.math.min
 
 /** The space a feed page keeps free at the bottom, so its last row sits above the floating tab bar. */
 @Composable
@@ -61,24 +72,62 @@ fun feedBottomRoom(): Dp = WindowInsets.navigationBars.asPaddingValues().calcula
 @Composable
 fun feedTopRoom(): Dp = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + 64.dp
 
-/** Flexible space in a feed page, never less than `min`. */
+/** Flexible space in a page, never less than `min`. */
 @Composable
 fun ColumnScope.FeedSpacer(min: Dp) {
-    Spacer(Modifier.heightIn(min = min).weight(1f))
+    Spacer(Modifier.height(min))
+    Spacer(Modifier.weight(1f))
+}
+
+/**
+ * The column of a page: as tall as the room it is given, and scrolling only
+ * when it holds more, as with a large text on a small screen.
+ */
+@Composable
+fun FitColumn(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
+    val scroll = rememberScrollState()
+    BoxWithConstraints(modifier) {
+        val room = maxHeight
+        Column(Modifier.fillMaxWidth().verticalScroll(scroll, enabled = scroll.maxValue in 1 until Int.MAX_VALUE)
+            .heightIn(min = room), horizontalAlignment = Alignment.CenterHorizontally, content = content)
+    }
 }
 
 /** The small arrow at the foot of a question page: there is more below. */
 @Composable
 fun MoreBelow(color: Color, modifier: Modifier = Modifier) {
-    Icon(Icons.Filled.KeyboardArrowDown, null, tint = color.copy(alpha = 0.35f), modifier = modifier.size(34.dp))
+    Icon(Icons.Filled.KeyboardArrowDown, null, tint = color.copy(alpha = 0.45f), modifier = modifier.size(34.dp))
 }
 
-/** A symbol on a soft disc of its colour: the icon of a row or a counter (`IconDisc` on iOS). */
+/**
+ * The sign that more waits below: a chevron that bobs, and while the member
+ * is new to the feed, a line that says so. Always the same height, so the
+ * page does not move when the line goes.
+ */
 @Composable
-fun IconDisc(icon: ImageVector, color: Color, size: Dp = 40.dp) {
-    Box(Modifier.size(size).clip(CircleShape).background(color.copy(alpha = 0.12f)), contentAlignment = Alignment.Center) {
-        Icon(icon, null, tint = color, modifier = Modifier.size(size * 0.48f))
+fun ScrollHint(told: Boolean, modifier: Modifier = Modifier) {
+    val line = tr("Swipe up for more words")
+    val still = reducedMotion
+    val bobbing = rememberInfiniteTransition(label = "hint")
+    val bob by bobbing.animateFloat(-3f, 3f, infiniteRepeatable(tween(900), RepeatMode.Reverse), label = "bob")
+    Box(modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = line }, contentAlignment = Alignment.Center) {
+        Row(Modifier.heightIn(min = 30.dp).background(Palette.blueTint, CircleShape)
+            .border(1.dp, Palette.brandBlue.copy(alpha = 0.18f), CircleShape).padding(horizontal = 14.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            if (told) FitText(line, sans(13, FontWeight.SemiBold), Palette.brandBlue, Modifier.weight(1f, fill = false), minScale = 0.8f)
+            Icon(Icons.Filled.KeyboardArrowDown, null, tint = Palette.brandBlue,
+                modifier = Modifier.size(20.dp).graphicsLayer { translationY = if (still) 0f else bob.dp.toPx() })
+        }
     }
+}
+
+/** The line that ends what is shared from the app, with the way to it. */
+val invitation: String get() = "${tr("Learn a new word every day with Bovary")} ${Links.SHARE}"
+
+/** Opens the system's share sheet on a text. */
+fun Context.shareText(text: String) {
+    val intent = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
+    startActivity(Intent.createChooser(intent, null))
 }
 
 /**
@@ -107,8 +156,8 @@ fun AnswerRow(
     val shape = RoundedCornerShape(radius)
     val fill = when {
         !revealed -> idleFill
-        isAnswer -> Accents.lagoon
-        isPicked -> Accents.coral
+        isAnswer -> Palette.lagoon
+        isPicked -> Palette.coral
         else -> idleFill
     }
     val color = when {

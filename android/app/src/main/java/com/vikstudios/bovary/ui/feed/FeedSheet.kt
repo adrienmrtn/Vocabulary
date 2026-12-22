@@ -40,10 +40,7 @@ import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Spa
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -53,7 +50,6 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.FeedFilter
@@ -74,6 +70,7 @@ import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.sans
+import kotlin.math.min
 
 // The feed's options
 
@@ -167,8 +164,8 @@ private fun FilterChip(filter: FeedFilter, modifier: Modifier) {
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         Icon(filterIcon(filter.icon), null, tint = if (on) Color.White else Palette.brandBlue, modifier = Modifier.size(20.dp))
-        Text(tr(filter.name), style = sans(15, FontWeight.SemiBold), color = if (on) Color.White else Palette.ink,
-            maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+        FitText(tr(filter.name), sans(15, FontWeight.SemiBold), if (on) Color.White else Palette.ink, Modifier.weight(1f),
+            minScale = 0.7f, textAlign = TextAlign.Start)
         if (locked) Icon(Icons.Filled.Lock, null, tint = Palette.muted, modifier = Modifier.size(14.dp))
     }
 }
@@ -179,7 +176,7 @@ private fun DifficultyChip(level: Int, modifier: Modifier) {
     val on = Settings.wordDifficulty.value == level
     val shape = RoundedCornerShape(16.dp)
     Row(
-        modifier.fillMaxWidth().height(52.dp).semantics { selected = on }.clip(shape)
+        modifier.fillMaxWidth().heightIn(min = 52.dp).semantics { selected = on }.clip(shape)
             .background(if (on) Palette.brandBlue else Color.White)
             .border(2.dp, if (on) Color.Transparent else Palette.line, shape)
             .pressable {
