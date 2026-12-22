@@ -1232,7 +1232,7 @@
    },
    {
     "title": "Pravidlo vztahů",
-    "text": "Přísloví přeneslo zvukový jev na lidské vztahy. Podobně říkají Němci a Poláci."
+    "text": "Přísloví přeneslo zvukový jev na lidské vztahy. Podobně říkají Němci a Slováci."
    }
   ],
   "today": "Říkáme to, když někdo sklízí, co zasel.",
@@ -1352,7 +1352,7 @@
  {
   "id": "cs-byt-za-vodou",
   "expression": "Být za vodou",
-  "meaning": "Mít nejhorší za sebou, být v bezpečí.",
+  "meaning": "Mít nejhorší za sebou, být zajištěný a v bezpečí.",
   "level": 1,
   "theme": "war",
   "era": "Lidová řeč",
@@ -1397,7 +1397,7 @@
    },
    {
     "title": "Nejvyšší blaženost",
-    "text": "Kdo je v sedmém nebi, je na samém vrcholu štěstí. Angličtina má pro změnu nebe číslo devět."
+    "text": "Kdo je v sedmém nebi, je na samém vrcholu štěstí. Angličané znají kromě sedmého nebe i „oblak číslo devět“."
    }
   ],
   "today": "Říkáme to o zamilovaných a šťastných.",
@@ -1855,7 +1855,7 @@
   "story": [
    {
     "title": "Král Epiru",
-    "text": "Král Pyrrhos porazil Římany u Herakleie a Auskula, ale ztratil přitom nejlepší vojáky."
+    "text": "Král Pyrrhos porazil Římany u Hérakleie a Auscula, ale ztratil přitom nejlepší vojáky."
    },
    {
     "title": "Ještě jedno takové",
@@ -1892,7 +1892,7 @@
    },
    {
     "title": "Noc pádu",
-    "text": "V noci z něj vylezli ukrytí vojáci a otevřeli brány. Dnes se tak jmenuje i druh počítačového viru."
+    "text": "V noci z něj vylezli ukrytí vojáci a otevřeli brány. Dnes se tak jmenuje i druh škodlivého počítačového programu."
    }
   ],
   "today": "Říkáme to o zrádném daru nebo skrytém útočníkovi.",
@@ -1991,7 +1991,7 @@
    },
    {
     "title": "Sokolové",
-    "text": "V Čechách verš proslavil Sokol, spolek založený roku 1862 Miroslavem Tyršem. Tělocvik a národní uvědomění šly ruku v ruce."
+    "text": "V Čechách verš proslavil Sokol, spolek, který roku 1862 založili Miroslav Tyrš a Jindřich Fügner. Tělocvik a národní uvědomění šly ruku v ruce."
    }
   ],
   "today": "Říkáme to jako výzvu ke sportu a zdravému životu.",
@@ -2390,7 +2390,7 @@
    },
    {
     "title": "Příbuzní",
-    "text": "Podobně se říká „až naprší a uschne“ nebo „až kozy budou prdět“."
+    "text": "Podobně se říká „až naprší a uschne“ nebo „na svatého Nikdy“."
    }
   ],
   "today": "Říkáme tak o slibu, který se nesplní.",
@@ -2530,7 +2530,7 @@
   "story": [
    {
     "title": "Bajka",
-    "text": "Ve Faidrově bajce loví lev společně s krávou, kozou a ovcí."
+    "text": "Ve Faedrově bajce loví lev společně s krávou, kozou a ovcí."
    },
    {
     "title": "Dělení",
@@ -2549,8 +2549,8 @@
   "quiz": {
    "question": "Kdo napsal bajku o lvím dělení?",
    "choices": [
-    "Faidros",
-    "Ezop z Prahy",
+    "Faedrus",
+    "Vergilius",
     "Homér"
    ],
    "answer": 0
@@ -2867,7 +2867,7 @@
    },
    {
     "title": "Německý vzor",
-    "text": "Němci říkají „Das ist mir Wurst“: je mi to klobása, tedy jedno. Klobása má dva konce, oba stejné."
+    "text": "Němci říkají „Das ist mir Wurst“: je mi to klobása, tedy jedno. Proč zrovna klobása, se neví jistě; prý proto, že má oba konce stejné."
    },
    {
     "title": "Čeština",
@@ -2987,7 +2987,7 @@
   ],
   "today": "Tak mluvíme o někom, kdo předstírá soucit.",
   "examples": [
-   "Neplač krokodýlí slzy, sám jsi to udělal.",
+   "Neroň krokodýlí slzy, sám jsi to udělal.",
    "Ronil krokodýlí slzy nad zavřenou továrnou."
   ],
   "quiz": {
@@ -3081,11 +3081,11 @@
   "level": 2,
   "theme": "stage",
   "era": "Starověk",
-  "hook": "Co bylo v nádobě, kterou žena nesměla otevřít?",
+  "hook": "Co bylo v nádobě, kterou otevřela první žena?",
   "story": [
    {
     "title": "Dar bohů",
-    "text": "Podle Hésioda poslal Zeus na zem Pandoru, první ženu, s nádobou, kterou nesměla otevřít."
+    "text": "Podle Hésioda poslal Zeus lidem Pandoru, první ženu. Osudnou se stala nádoba, v níž bylo ukryto všechno zlo."
    },
    {
     "title": "Zvědavost",
@@ -3126,7 +3126,7 @@
    },
    {
     "title": "Konzervatoř Evropy",
-    "text": "Anglický historik hudby Charles Burney, který zemí cestoval, nazval Čechy „konzervatoří Evropy“."
+    "text": "Anglickému historikovi hudby Charlesi Burneymu, který zemí roku 1772 cestoval, se připisuje výrok, že Čechy jsou „konzervatoří Evropy“."
    },
    {
     "title": "Slavní",
@@ -3139,11 +3139,11 @@
    "Na svatbě hrála celá rodina: co Čech, to muzikant."
   ],
   "quiz": {
-   "question": "Kdo nazval Čechy konzervatoří Evropy?",
+   "question": "Komu se připisuje výrok o konzervatoři Evropy?",
    "choices": [
-    "Charles Burney",
-    "Mozart",
-    "Napoleon"
+    "Charlesi Burneymu",
+    "Mozartovi",
+    "Napoleonovi"
    ],
    "answer": 0
   }
@@ -3241,7 +3241,7 @@
    },
    {
     "title": "Obrat",
-    "text": "Čeština převzala španělskou variantu. Každý národ si tak vybral za nesrozumitelné své sousedy."
+    "text": "Čeština používá španělskou variantu. Každý jazyk si tak za nesrozumitelnou vybral jinou cizí zemi."
    }
   ],
   "today": "Říkáme tak o něčem, čemu vůbec nerozumíme.",

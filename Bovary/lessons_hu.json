@@ -218,7 +218,14 @@
     "type": "text",
     "text": "Két óra beszéd kiment a fejekből, két perc beszéd viszont ott maradt."
    }
-  ]
+  ],
+  "context": {
+   "date": "1863. november 19.",
+   "place": "Nemzeti katonai temető, Gettysburg, Pennsylvania",
+   "work": "A nemzeti katonai temető felavatása",
+   "audience": "A csatatéren összegyűlt tömeg",
+   "scene": "Harmadik éve tart a polgárháború, és a vége még nem látszik. Az elnöknek a műsorban csak mellékszerepet szántak, mégis neki kell megmondania a friss síroknál, miért érdemes folytatni."
+  }
  },
  {
   "id": "borong",
@@ -485,7 +492,14 @@
     "type": "text",
     "text": "Amit biztosan tudunk: egy írástudatlan asszony rögtönzött, és a terem hallgatott."
    }
-  ]
+  ],
+  "context": {
+   "date": "1851. május 29.",
+   "place": "Akron, Ohio",
+   "work": "Az ohiói nőjogi gyűlés",
+   "audience": "A gyűlés résztvevői, köztük lelkészek",
+   "scene": "Egy egykori rabszolga, most vándorprédikátor kér szót a gyűlésen, ahol arról vitáznak, mire képesek a nők. A beszédet csak mások lejegyzéséből ismerjük, és a változatok erősen eltérnek."
+  }
  },
  {
   "id": "délceg",
@@ -755,7 +769,14 @@
     "type": "text",
     "text": "Egyetlen név a mondat közepén elég volt ahhoz, hogy a terem egy emberre figyeljen."
    }
-  ]
+  ],
+  "context": {
+   "date": "Kr. e. 63. november 8.",
+   "place": "Iuppiter Stator temploma, Róma",
+   "work": "Első beszéd Catilina ellen",
+   "audience": "A római szenátus és maga Catilina",
+   "scene": "A consul épp most menekült meg egy merénylettől, és őrzött helyre hívta össze a szenátust. Letartóztatásra nincs elég bizonyítéka, ezért szavakkal kell elérnie, hogy ellenfele magától távozzon."
+  }
  },
  {
   "id": "léha",
@@ -1042,7 +1063,14 @@
     "type": "text",
     "text": "Egy mondat elég volt: a szenvedést meghagyta, a nyomort viszont megtámadta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1849. július 9.",
+   "place": "Törvényhozó Nemzetgyűlés, Palais Bourbon, Párizs",
+   "work": "Vita a közsegélyezésről",
+   "audience": "A többségükben konzervatív képviselők",
+   "scene": "A híres író a konzervatívok között ül, akik mértékletességet várnak tőle. Ő törvényeket követel a legszegényebbek javára, és ezzel kockára teszi a helyét a saját politikai táborában."
+  }
  },
  {
   "id": "dac",
@@ -1331,7 +1359,14 @@
     "type": "text",
     "text": "Dantont 1794. április 5-én guillotine-nal kivégezték. Az Odéon-kereszteződés szobrának talapzatán, amelyet 1891-ben állítottak fel, ott áll a mondat."
    }
-  ]
+  ],
+  "context": {
+   "date": "1792. szeptember 2.",
+   "place": "Törvényhozó gyűlés, Manège-terem, Párizs",
+   "work": "Beszéd a haza védelméről",
+   "audience": "A törvényhozó gyűlés képviselői",
+   "scene": "Három hete bukott meg a királyság, és néhány miniszter már azt fontolgatja, hogy a kormány elhagyja Párizst. Danton ezt ellenzi, és az egész ország mozgósítását kéri a képviselőktől."
+  }
  },
  {
   "id": "révület",
@@ -1619,7 +1654,14 @@
     "type": "text",
     "text": "Az Armada tizenegy nappal korábban már vereséget szenvedett, a királynő tehát nem csata előtt, hanem a várakozás idején kereste meg a katonáit."
    }
-  ]
+  ],
+  "context": {
+   "date": "1588. augusztus 9. (régi naptár)",
+   "place": "Katonai tábor, Tilbury, a Temze mellett",
+   "work": "Beszéd a tilburyi csapatokhoz",
+   "audience": "Az angol szárazföldi sereg",
+   "scene": "A tanácsosok féltik a királynőt ennyi fegyveres között, ő mégis végigjárja a csapatokat. Szavait Leonel Sharp lelkész levele őrizte meg, amely évtizedekkel később íródott."
+  }
  },
  {
   "id": "epekedik",
@@ -1901,7 +1943,14 @@
     "type": "text",
     "text": "Tizenhárom évvel később, 1865-ben az Egyesült Államokban eltörölték a rabszolgaságot. A mondat a nyelvtanával rajzolt határt, és a határ idővel elmozdult."
    }
-  ]
+  ],
+  "context": {
+   "date": "1852. július 5.",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "Mit jelent a rabszolgának július negyedike?",
+   "audience": "A rochesteri rabszolgaság-ellenes hölgyegylet",
+   "scene": "Az ország legismertebb fekete szónokától ünnepi szavakat várnak. 1850 óta szigorúbb törvény sújtja a szökött rabszolgákat, és ő eldöntötte, hogy erről az ünnep kedvéért sem hallgat."
+  }
  },
  {
   "id": "délibáb",
@@ -2176,7 +2225,14 @@
     "type": "text",
     "text": "Egy iskolai évzáró beszéd lett a sorozat kezdete: egy szót lehet úgy definiálni, hogy sosem hagyjuk abba a mondatot."
    }
-  ]
+  ],
+  "context": {
+   "date": "1903. július 30.",
+   "place": "Az albi líceum",
+   "work": "Beszéd az ifjúsághoz",
+   "audience": "Diákok, szülők, tanárok",
+   "scene": "A szocialista politikus a tanévzáró díjkiosztóra tér vissza egykori iskolájába. Elég volna néhány udvarias szó, ő azonban a köztársaságról, a békéről és a munkáról beszél a fiataloknak."
+  }
  },
  {
   "id": "verőfény",
@@ -2435,7 +2491,14 @@
     "type": "text",
     "text": "A szavak nem közvetlenül jutottak el hozzánk: tolmács fordította őket angolra, és Charles Erskine Scott Wood hadnagy jegyezte le. ==Hogy mennyire pontos a szöveg, vitatott==, ezért nem szó szerinti jegyzőkönyvként érdemes olvasni."
    }
-  ]
+  ],
+  "context": {
+   "date": "1877. október 5.",
+   "place": "Bear Paw-hegység, Montana",
+   "work": "Üzenet a megadásról az amerikai hadseregnek",
+   "audience": "Howard tábornok és Miles ezredes",
+   "scene": "A törzsfők többsége halott, a nép egy része élelem nélkül szóródott szét a hegyekben. Josephnek a megmaradtak sorsáról kell döntenie. Szavait tolmács és egy tiszt jegyzete közvetíti."
+  }
  },
  {
   "id": "kacér",
@@ -2702,7 +2765,14 @@
     "type": "text",
     "text": "Amit tehát a darabban hallasz, az színház, nem jegyzőkönyv, és éppen ezért tanít valamit arról, hogyan lehet szó nélkül ellentmondani."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "place": "London",
+   "work": "Julius Caesar, III. felvonás, 2. szín",
+   "audience": "A darabban: a római nép a Forumon",
+   "scene": "Caesart épp most ölték meg, és a tömeg az imént még a gyilkosait éltette. Antonius csak gyászbeszédre kapott engedélyt, és kevés ideje van megfordítani a hangulatot. A szavak Shakespeare-éi."
+  }
  },
  {
   "id": "balga",
@@ -2960,7 +3030,14 @@
     "type": "text",
     "text": "A következő nyáron kitört a pestis Athénban, Periklész i. e. 429-ben meghalt, a háborút a város elvesztette. A mondat túlélte azt a várost, amelyet dicsért."
    }
-  ]
+  ],
+  "context": {
+   "date": "i. e. 431/430 tele",
+   "place": "Köztemető, Athén",
+   "work": "Thuküdidész, A peloponnészoszi háború, II, 35–46",
+   "audience": "Polgárok, idegenek, az elesettek családjai",
+   "scene": "Athén vezető államférfijának vigasztalnia kell a családokat, és igazolnia a háborút, amelyet ő maga szorgalmazott. A beszédet csak Thuküdidész megfogalmazásában ismerjük, nem szó szerint."
+  }
  },
  {
   "id": "csalogány",
@@ -3218,7 +3295,14 @@
     "type": "text",
     "text": "Fontos tudni: Platón jelen volt a perben, de később írta meg, és Xenophón *Apológiája* más beszédet ad Szókratész szájába. A hang, amelyet hallasz, Platóné."
    }
-  ]
+  ],
+  "context": {
+   "date": "i. e. 399",
+   "place": "Népbíróság, Athén",
+   "work": "Platón, Szókratész védőbeszéde, 21d",
+   "audience": "Mintegy ötszáz kisorsolt esküdt",
+   "scene": "A filozófus maga védekezik, a piactér hétköznapi nyelvén, könyörgés és könnyek nélkül, pedig a bíróság ezekhez szokott. Elmondja, hogyan szerzett ellenségeket a tekintélyes emberek faggatásával."
+  }
  },
  {
   "id": "garabonciás",
@@ -3485,7 +3569,14 @@
     "type": "text",
     "text": "A gondolat, hogy ne legyen teher képviselet nélkül, később is visszatért. Az amerikai gyarmatok 1775 körül így mondták: ==nincs adózás képviselet nélkül==. Hortensia ugyanezt mondta kétezer évvel korábban, csak a fórum kövén állva."
    }
-  ]
+  ],
+  "context": {
+   "date": "i. e. 42",
+   "place": "Forum, Róma",
+   "work": "Appianosz, Polgárháborúk, IV, 32–34",
+   "audience": "A triumvirek és az összegyűlt nép",
+   "scene": "A római nőknek nincs szavuk a politikában, most mégis egyikük beszél azok előtt, akik naponta írnak alá halálos ítéleteket. A görög szöveget Appianosz fogalmazta meg, két évszázaddal később."
+  }
  },
  {
   "id": "fondorlat",
@@ -3755,7 +3846,13 @@
     "type": "text",
     "text": "A beszéd valószínűleg soha nem hangzott el azon a parton. A helyzetet viszont olyan pontosan összefoglalja, hogy az átkelést azóta alig lehet nélküle elmesélni."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "work": "Al-Makkari, Nafh at-tíb, 17. század",
+   "audience": "A többségében berber sereg",
+   "scene": "A hadvezér átkelt a szoroson, és erősítéstől távol várja az összecsapást a király hadával. A beszédet jóval későbbi arab szerzők tulajdonítják neki, a hódítás legkorábbi forrásai nem említik."
+  }
  },
  {
   "id": "pernahajder",
@@ -4028,7 +4125,14 @@
     "type": "text",
     "text": "A híres „Hier stehe ich, ich kann nicht anders” hiányzik az ülés jegyzőkönyveiből, és csak a nem sokkal később nyomtatott wittenbergi változatban bukkan fel. ==A legenda a pózt megtartotta, a módszert elfelejtette.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1521. április 18.",
+   "place": "Püspöki udvar, Worms",
+   "work": "Kihallgatás a birodalmi gyűlés előtt",
+   "audience": "V. Károly császár, fejedelmek és főpapok",
+   "scene": "A wittenbergi professzornak egyetlen éjszakája volt gondolkodni. Ha kitart, Husz János sorsa fenyegeti, akit száz évvel korábban a császári menlevél ellenére máglyára küldtek."
+  }
  },
  {
   "id": "regös",
@@ -4304,7 +4408,14 @@
     "type": "text",
     "text": "A telepesek értették, miről van szó. 1661-ben kiűzték Vieirát és a jezsuitákat Maranhãóból."
    }
-  ]
+  ],
+  "context": {
+   "date": "1654. június 13.",
+   "place": "São Luís do Maranhão, Brazília",
+   "work": "Szent Antal prédikációja a halaknak",
+   "audience": "Portugál telepesek",
+   "scene": "A jezsuita a gyarmat misszióit vezeti, és nyílt vitában áll a rabszolgatartókkal, akik a padokban ülnek. A szent ünnepe módot ad rá, hogy megdorgálja őket, de senkit se nevezzen meg."
+  }
  },
  {
   "id": "rigolyás",
@@ -4571,7 +4682,14 @@
     "type": "text",
     "text": "A határozati javaslat szűk többséggel átment, Lexingtonnál négy héten belül eldördültek az első lövések. A szavak talán Wirtéi, de a dilemma elvégezte a dolgát."
    }
-  ]
+  ],
+  "context": {
+   "date": "1775. március 23.",
+   "place": "St. John templom, Richmond, Virginia",
+   "work": "A második virginiai konvent",
+   "audience": "Virginia gyarmat küldöttei",
+   "scene": "A tüzes szavú ügyvéd azonnal milíciát akar szervezni, az óvatosabbak még Londontól várnak választ. A szöveget tanúk emlékeiből William Wirt állította össze, és 1817-ben adta ki."
+  }
  },
  {
   "id": "almárium",
@@ -4852,7 +4970,14 @@
     "type": "text",
     "text": "A köztársaság egy évszázaddal később bronzba öntötte a jelenetet. Június 27-én a király engedett, és a nemességet, a papságot is a Nemzetgyűlésbe parancsolta. Az arcok bronzban vannak, a pontos szavak sehol sincsenek."
    }
-  ]
+  ],
+  "context": {
+   "date": "1789. június 23.",
+   "place": "Menus-Plaisirs terme, Versailles",
+   "work": "A rendi gyűlés királyi ülése",
+   "audience": "Dreux-Brézé márki és a harmadik rend küldöttei",
+   "scene": "Egy nemes, akit a saját rendje elutasított, felel a király emberének egy teremben, amelynek már üresnek kellene lennie. Katonák vannak a közelben, és senki sem tudja, kapnak-e parancsot."
+  }
  },
  {
   "id": "kótyavetye",
@@ -5135,7 +5260,14 @@
     "type": "text",
     "text": "Franciaország csak 1981. október 9-én törölte el a halálbüntetést. Magyarországon az Alkotmánybíróság 1990 őszén mondta ki, hogy az alkotmányellenes."
    }
-  ]
+  ],
+  "context": {
+   "date": "1791. május 30.",
+   "place": "Alkotmányozó Nemzetgyűlés, Manège-terem, Párizs",
+   "work": "Vita a büntető törvénykönyvről",
+   "audience": "Az Alkotmányozó Nemzetgyűlés képviselői",
+   "scene": "A fiatal arrasi ügyvédnek még nincs nagy hatalma, és kisebbségi álláspontot képvisel. Arról akarja meggyőzni a képviselőket, hogy az ölő állam nem a törvényt védi, hanem a közerkölcsöt rontja."
+  }
  },
  {
   "id": "kurázsi",
@@ -5417,7 +5549,14 @@
     "type": "text",
     "text": "A búcsú nem egészen az volt, aminek látszott. 1815. március 1-jén, alig tizenegy hónappal később, Napóleon már a Golfe-Juan partján lépett szárazföldre."
    }
-  ]
+  ],
+  "context": {
+   "date": "1814. április 20.",
+   "place": "Cour du Cheval-Blanc, fontainebleau-i kastély",
+   "work": "Búcsú a régi gárdától",
+   "audience": "A régi gárda katonái",
+   "scene": "A legyőzött császár külföldi megbízottak felügyelete alatt indul száműzetésbe. Előtte még szól azokhoz, akik tovább harcolnának érte, és arra kéri őket, hogy szolgálják Franciaországot."
+  }
  },
  {
   "id": "nyavalya",
@@ -5692,7 +5831,14 @@
     "type": "text",
     "text": "Ez a szentencia tulajdonsága: nincs rajta név. Ezért az is megítélheti, aki kimondta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1819. február 15.",
+   "place": "Angostura, ma Ciudad Bolívar, Venezuela",
+   "work": "Az angosturai kongresszus megnyitása",
+   "audience": "A venezuelai kongresszus képviselői",
+   "scene": "A függetlenségi háború még nem dőlt el, de a hadvezér már azon gondolkodik, milyen államot építsenek. Attól tart, hogy az engedelmességhez szokott nép iskolák nélkül elveszíti a szabadságát."
+  }
  },
  {
   "id": "malaszt",
@@ -5966,7 +6112,14 @@
     "type": "text",
     "text": "Churchill 1940 májusában hasonlóan ajánlott vért, verejtéket és könnyeket: egy ajánlat, amelyet puszta főnevek követnek. Hogy ismerte-e Garibaldit, azt nem tudjuk."
    }
-  ]
+  ],
+  "context": {
+   "date": "1849. július 2.",
+   "place": "Szent Péter tér, Róma",
+   "work": "Felhívás az önkéntesekhez",
+   "audience": "Katonák és polgárok a téren",
+   "scene": "A köztársaság elbukott, a francia csapatok a város előtt állnak. Az önkéntesek vezére nem teszi le a fegyvert, hanem embereket keres, akik vele tartanak a hegyekbe. A beszédet csak tanúk őrizték meg."
+  }
  },
  {
   "id": "évődik",
@@ -6229,7 +6382,14 @@
     "type": "text",
     "text": "Biztos az 1855-ös Point Elliott-i szerződés, amelyet Seattle aláírt, és a város neve. Az 1864-es fényképen ott ül a férfi, a szavak viszont mások szavai."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854",
+   "place": "A Puget-szoros partja, a mai Seattle",
+   "work": "Ted Perry szövege a Home című filmhez, 1972",
+   "audience": "Isaac Stevens kormányzó és az összegyűlt nép",
+   "scene": "A törzsfő a kormányzónak válaszol, aki meg akarja venni népe földjét. Ezt a beszédet senki sem jegyezte le szó szerint, a híres mondat pedig több mint egy évszázaddal később, egy filmhez készült."
+  }
  },
  {
   "id": "őgyeleg",
@@ -6483,7 +6643,14 @@
     "type": "text",
     "text": "Magyarországon a nők szűk feltételekkel 1919-ben szavazhattak először, általános és egyenlő szavazati joguk csak 1945-ben lett."
    }
-  ]
+  ],
+  "context": {
+   "date": "1873 eleje",
+   "place": "Monroe megye, New York",
+   "work": "Bűn-e, ha az Egyesült Államok polgára szavaz?",
+   "audience": "A megye lakói, a lehetséges esküdtek",
+   "scene": "A vádlott a tárgyalására vár, és közben bejárja azokat a helyeket, ahonnan az esküdtjei jönnek majd. A bíróságon talán nem szólalhat meg, ezért estéről estére előre elmondja a védelmét."
+  }
  },
  {
   "id": "áldomás",
@@ -6739,7 +6906,14 @@
     "type": "text",
     "text": "A bírák deportálást szabtak ki rá erődített helyen. 1873-ban hajóra szállt Új-Kaledónia felé, az 1880-as amnesztia után pedig hazatért Franciaországba. Victor Hugo 1871 decemberében verset írt hozzá *Viro Major* címmel, ami annyit tesz: „többet érő, mint egy férfi”."
    }
-  ]
+  ],
+  "context": {
+   "date": "1871. december 16.",
+   "place": "Hatodik hadbíróság, Versailles",
+   "work": "Louise Michel pere",
+   "audience": "A hadbíróság tisztjei",
+   "scene": "Hét hónappal a Kommün bukása után a katonai bíróságok még mindig sorra hozzák az ítéleteket. A montmartre-i tanítónő nem kér kegyelmet, noha halálbüntetés fenyegeti."
+  }
  },
  {
   "id": "ragály",
@@ -7019,7 +7193,14 @@
     "type": "text",
     "text": "Zola 1902-ben meghalt. 1906. július 12-én a semmítőszék felmentette Dreyfust, Zola hamvait pedig 1908-ban a Panthéonba vitték. A tét tehát sosem veszett el."
    }
-  ]
+  ],
+  "context": {
+   "date": "1898. február 21.",
+   "place": "Seine megyei esküdtszék, Párizs",
+   "work": "Nyilatkozat az esküdtekhez",
+   "audience": "A tizenkét esküdt",
+   "scene": "A legolvasottabb francia regényíró a katonai bírák rágalmazásáért áll bíróság előtt, odakint ellenséges tömeg várja. A százados, aki miatt minden elkezdődött, az Ördög-szigeten raboskodik."
+  }
  },
  {
   "id": "kedély",
@@ -7286,7 +7467,14 @@
     "type": "text",
     "text": "Az előadás később elvesztette a címét, a bekezdés pedig kapott egyet. 1974. augusztus 8-án Richard Nixon lemondó beszédében idézte."
    }
-  ]
+  ],
+  "context": {
+   "date": "1910. április 23.",
+   "place": "Sorbonne, Párizs",
+   "work": "Polgárság a köztársaságban",
+   "audience": "Professzorok, diákok, meghívott vendégek",
+   "scene": "A volt elnök Afrikából hazafelé tartva az európai fővárosokat járja. A tudós közönség előtt a cselekvést védi a gúnnyal szemben, és azt kérdezi, mit várhat el a köztársaság az egyszerű embertől."
+  }
  },
  {
   "id": "fortély",
@@ -7553,7 +7741,14 @@
     "type": "text",
     "text": "Magyarországon a nők az első korlátozott szavazati jogot az 1910-es évek végén, a teljeset 1945-ben kapták meg."
    }
-  ]
+  ],
+  "context": {
+   "date": "1913. november 13.",
+   "place": "Hartford, Connecticut",
+   "work": "Szabadság vagy halál",
+   "audience": "Connecticuti választójogi egyesület és vendégei",
+   "scene": "A brit szüfrazsettek vezetője pénzt és támogatást gyűjt Amerikában, otthon pedig a börtön várja. Meg kell értetnie, miért törnek be kirakatokat a társai, és miért éheznek a cellában."
+  }
  },
  {
   "id": "szenvedély",
@@ -7815,7 +8010,14 @@
     "type": "text",
     "text": "Decemberben egy szobrásznak írt levelében maga is összefoglalta: *vencer no es convencer*. Lehet, hogy a mondat rekonstrukció, de a két szó az övé."
    }
-  ]
+  ],
+  "context": {
+   "date": "1936. október 12.",
+   "place": "Paraninfo, Salamancai Egyetem",
+   "work": "Ünnepség a Faj napján",
+   "audience": "Professzorok, tisztek, falangisták, Carmen Polo",
+   "scene": "Három hónapja tart a polgárháború, és az idős rektor az erőszakot dicsőítő szónokokat hallgatja. Feláll, bár nem szerepelt a műsorban. Jegyzőkönyv nincs, a híres változatot 1941-ben közölte Luis Portillo."
+  }
  },
  {
   "id": "fürge",
@@ -8070,7 +8272,14 @@
     "type": "text",
     "text": "A helyszín neve ma August Kranti Maidan, vagyis Augusztusi Forradalom Tere. A jelszó tehát túlélte azt, aki kimondta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1942. augusztus 8.",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Beszéd a Quit India határozathoz",
+   "audience": "Az Indiai Nemzeti Kongresszus bizottsága",
+   "scene": "A világháború közepén a Kongresszus a britek azonnali távozását követeli. Gandhi tudja, hogy a vezetőket bármikor elfoghatják, ezért olyan útmutatást kell hagynia, amely nélküle is érvényes."
+  }
  },
  {
   "id": "hu-petofi-nemzeti-dal-1848",
@@ -8119,7 +8328,14 @@
     "type": "text",
     "text": "Március 15. ma nemzeti ünnep. A vers első sorát, a „Talpra magyar”-t mindenki ismeri."
    }
-  ]
+  ],
+  "context": {
+   "date": "1848. március 15.",
+   "place": "Pest",
+   "work": "Nemzeti dal",
+   "audience": "A pesti ifjúság és az utca népe",
+   "scene": "Két nappal korábban Bécsben megbukott Metternich, és a hír felgyorsít mindent. A huszonöt éves költő eredetileg egy későbbi gyűlésre szánta a verset, most esőben, térről térre járva mondja el."
+  }
  },
  {
   "id": "hu-12-pont-1848",
@@ -8158,7 +8374,14 @@
     "type": "text",
     "text": "A 12 pont mintája lett az 1956-os egyetemi pontoknak is."
    }
-  ]
+  ],
+  "context": {
+   "date": "1848. március 15.",
+   "place": "Pest",
+   "work": "A tizenkét pont",
+   "audience": "Pest lakossága és az országgyűlés",
+   "scene": "Pozsonyban az országgyűlés napok óta reformokról vitázik, a pesti fiatalok nem akarnak tovább várni. Követeléseiket egyetlen lapra írják, és a cenzor engedélye nélkül viszik nyomdába."
+  }
  },
  {
   "id": "hu-kossuth-megadjuk-1848",
@@ -8201,7 +8424,14 @@
     "type": "text",
     "text": "Kossuth később kormányzó lesz, majd emigrációba kényszerül. Torinóban hal meg 1894-ben."
    }
-  ]
+  ],
+  "context": {
+   "date": "1848. július 11.",
+   "place": "Képviselőház, Pest",
+   "work": "A haza megmentéséről szóló beszéd",
+   "audience": "Az első népképviseleti országgyűlés tagjai",
+   "scene": "A pénzügyminiszter lázasan, sápadtan áll a képviselők elé, hangja eleinte alig hallatszik. Az új kormánynak se elég katonája, se elég pénze, a déli határon pedig már lőnek."
+  }
  },
  {
   "id": "hu-batthyany-1849",
@@ -8244,7 +8474,14 @@
     "type": "text",
     "text": "Kivégzésének helyén Pesten ma örökmécses ég."
    }
-  ]
+  ],
+  "context": {
+   "date": "1849. október 6.",
+   "place": "Újépület, Pest",
+   "work": "A hagyomány által őrzött utolsó szavak",
+   "audience": "A kivégzőosztag",
+   "scene": "Az egykori miniszterelnököt kötél általi halálra ítélték, de előző éjjel megsebesítette a nyakát, ezért golyó vár rá. Vérveszteségtől gyengén, támogatva megy ki a laktanya udvarára."
+  }
  },
  {
   "id": "hu-nagy-imre-elvtarsak-1956",
@@ -8287,7 +8524,14 @@
     "type": "text",
     "text": "Tanulság minden szónoknak: a megszólítás nem formalitás. Az első szóval eldöntöd, kihez beszélsz."
    }
-  ]
+  ],
+  "context": {
+   "date": "1956. október 23.",
+   "place": "Parlament, Budapest",
+   "work": "Beszéd a Kossuth téri tüntetőkhöz",
+   "audience": "A téren várakozó tömeg",
+   "scene": "A politikust csak nemrég vették vissza a pártba, és vonakodva jött el a térre. Este van, a tömeg órák óta őt hívja, ő pedig nyugalomra akarja inteni azokat, akik már ennél többet várnak."
+  }
  },
  {
   "id": "hu-nagy-imre-radio-1956",
@@ -8326,7 +8570,14 @@
     "type": "text",
     "text": "1989. június 16-án százezrek vesznek részt újratemetésén a Hősök terén."
    }
-  ]
+  ],
+  "context": {
+   "date": "1956. november 4.",
+   "place": "Parlament, Budapest",
+   "work": "Rádióbeszéd a szovjet támadás hajnalán",
+   "audience": "Az ország népe és a világ közvéleménye",
+   "scene": "Alig múlt öt óra, a városból ágyúszó hallatszik. A miniszterelnök néhány mondatot olvas be, amelyet több nyelven megismételnek, majd még aznap reggel a jugoszláv követségen keres menedéket."
+  }
  },
  {
   "id": "hu-koztarsasag-1989",
@@ -8365,7 +8616,14 @@
     "type": "text",
     "text": "Október 23. ma kettős nemzeti ünnep: a forradalomé és a köztársaságé."
    }
-  ]
+  ],
+  "context": {
+   "date": "1989. október 23.",
+   "place": "Országház, Kossuth tér, Budapest",
+   "work": "A Magyar Köztársaság kikiáltása",
+   "audience": "A Kossuth téren összegyűlt tömeg",
+   "scene": "Délben megszólalnak a harangok, és az ideiglenes államfő az Országházból szól a térhez. Az országban még szovjet csapatok állomásoznak, de a népköztársaság ezzel véget ér."
+  }
  },
  {
   "id": "hűvös",
@@ -10971,7 +11229,14 @@
     "type": "text",
     "text": "Ha cselekvésre akarsz bírni valakit, tegyél fel neki egy kérdést, amelyre csak egy válasz lehetséges."
    }
-  ]
+  ],
+  "context": {
+   "date": "1848. március 15.",
+   "place": "Pest",
+   "work": "Nemzeti dal",
+   "audience": "A pesti ifjúság és az utca népe",
+   "scene": "Petőfi két nappal korábban írta a verset, és reggel a kávéházban olvassa fel először társainak. Hogy a Nemzeti Múzeum lépcsőjén is elszavalta, az a hagyomány része, biztos forrás nincs rá."
+  }
  },
  {
   "id": "quote-petofi-szabadsag",
@@ -11021,7 +11286,13 @@
     "type": "text",
     "text": "Ha döntened kell két fontos dolog között, írd le őket sorrendben. Petőfi hat sorban megtette."
    }
-  ]
+  ],
+  "context": {
+   "date": "1847. január 1.",
+   "place": "Pest",
+   "work": "Szabadság, szerelem!",
+   "scene": "A költő éppen ezen a napon tölti be huszonnegyedik évét. Összegyűjtött verseinek kiadására készül, és Júlia kezéért még meg kell küzdenie a lány apjával. Néhány sorban foglalja össze, miért él."
+  }
  },
  {
   "id": "quote-szechenyi-lesz",
@@ -11071,7 +11342,14 @@
     "type": "text",
     "text": "Ha valaki a régi szép időket emlegeti, idézd Széchenyit: nem volt, hanem lesz."
    }
-  ]
+  ],
+  "context": {
+   "date": "1830",
+   "place": "Pest",
+   "work": "Hitel, a könyv befejezése",
+   "audience": "A magyar birtokos nemesség",
+   "scene": "A gazdag gróf bankkölcsönt kért, de az ősi birtokjog miatt nem kapott. Ebből nőtt ki könyve, amely a saját osztályát bírálja, és amelyet felháborodott olvasói közül néhányan el is égettek."
+  }
  },
  {
   "id": "quote-kolcsey-himnusz",
@@ -11121,7 +11399,14 @@
     "type": "text",
     "text": "Január 22-én, a magyar kultúra napján olvasd el az egész verset. Több, mint amit a himnuszként éneklünk."
    }
-  ]
+  ],
+  "context": {
+   "date": "1823. január 22.",
+   "place": "Szatmárcseke",
+   "work": "Hymnus",
+   "audience": "Isten, a magyar nép nevében",
+   "scene": "A költő magányosan gazdálkodik távoli birtokán, miközben Bécs évek óta országgyűlés nélkül kormányoz. Imát ír egy régebbi kor nevében. Nyomtatásban csak évekkel később jelenik meg."
+  }
  },
  {
   "id": "quote-vorosmarty-szozat",
@@ -11171,7 +11456,13 @@
     "type": "text",
     "text": "Ha valamit fontosnak tartasz, mondd ki egyenesen, felszólító módban."
    }
-  ]
+  ],
+  "context": {
+   "date": "1836",
+   "work": "Szózat",
+   "audience": "Minden magyar",
+   "scene": "Az országgyűlést feloszlatták, fiatal ellenzékieket tartóztatnak le, és Wesselényi ellen per folyik. Vörösmarty nem vádat ír, hanem arra kéri olvasóit, hogy a rossz években is tartsanak ki."
+  }
  },
  {
   "id": "quote-madach-kuzdj",
@@ -11221,7 +11512,13 @@
     "type": "text",
     "text": "Ha nehéz napod van, mondd magadnak Madách utolsó sorát."
    }
-  ]
+  ],
+  "context": {
+   "date": "1861",
+   "work": "Az ember tragédiája, XV. szín",
+   "audience": "A műben: Ádám",
+   "scene": "Egy alsósztregovai nemes, akit a szabadságharc után bebörtönöztek, és akinek a házassága is tönkrement, Arany Jánosnak küldi el a kéziratát. A zárójelenetben az ember választ kér az égtől."
+  }
  },
  {
   "id": "quote-jozsef-attila-dunanal",
@@ -11271,7 +11568,14 @@
     "type": "text",
     "text": "Ha egy régi vita nyomaszt, gondolj József Attilára: rendezni közös dolgainkat, ez a mi munkánk."
    }
-  ]
+  ],
+  "context": {
+   "date": "1936",
+   "place": "Budapest",
+   "work": "A Dunánál",
+   "audience": "A Szép Szó olvasói",
+   "scene": "A Szép Szó különszámot készít a magyar múltról, amikor Európa-szerte fajról és vérről szónokolnak. A költő a rakparton ülve a saját őseire gondol: kunra, székelyre, románra."
+  }
  },
  {
   "id": "quote-ady-gog-magog",
@@ -11321,7 +11625,13 @@
     "type": "text",
     "text": "Ha valami újat mutatsz be, ne kérj bocsánatot. Mutasd be magad úgy, ahogy Ady tette."
    }
-  ]
+  ],
+  "context": {
+   "date": "1906",
+   "place": "Budapest",
+   "work": "Új versek, a kötet nyitó verse",
+   "scene": "Az újságíró költő első hosszú párizsi útja után harmadik kötetét adja ki, amelyet Lédának ajánl. A nyitó versben bemutatkozik: Verecke útján érkezett, de Dévénynél új dalokkal akar betörni."
+  }
  },
  {
   "id": "quote-arany-walesi",
@@ -11371,7 +11681,13 @@
     "type": "text",
     "text": "Ha valamit nem mondhatsz ki nyíltan, mondj el egy történetet. Aki érti, érteni fogja."
    }
-  ]
+  ],
+  "context": {
+   "date": "1857 (megjelent 1863)",
+   "place": "Nagykőrös",
+   "work": "A walesi bárdok",
+   "scene": "A nagykőrösi tanár a hatalomnak nem ír dicséretet, a balladát viszont a fiókjában tartja. Hat évvel később, enyhébb időkben, saját lapjában közli, mintha régi angol tárgyú költemény volna."
+  }
  },
  {
   "id": "quote-karinthy-humor",
@@ -11421,7 +11737,11 @@
     "type": "text",
     "text": "Ha legközelebb valaki azt mondja, „ez csak vicc”, gondolj Karinthyra."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. század",
+   "scene": "A budapesti kávéházak legendás tréfacsinálója a hírlapokból élt, és bántotta, ha csak mulattatónak tartották. A mondást szájhagyomány és visszaemlékezések őrzik, pontos alkalma nem ismert."
+  }
  },
  {
   "id": "quote-radnoti-tajek",
@@ -11465,7 +11785,13 @@
     "type": "text",
     "text": "Ha a hazádról beszélsz, mondj egy konkrét helyet, egy utcát, egy fát. Ez többet mond minden szólamnál."
    }
-  ]
+  ],
+  "context": {
+   "date": "1944. január 17.",
+   "place": "Budapest",
+   "work": "Nem tudhatom",
+   "scene": "A költő két munkaszolgálat után van, és számíthat rá, hogy újra behívják. Európa városait bombázzák, a front közeledik. Az a haza, amelyet szeret, a törvényeiben nem fogadja el őt magyarnak."
+  }
  },
  {
   "id": "quote-weores-bobita",
@@ -11509,7 +11835,14 @@
     "type": "text",
     "text": "Olvass fel egy verset hangosan. A nyelv zenéjét csak így hallod."
    }
-  ]
+  ],
+  "context": {
+   "date": "1955",
+   "place": "Budapest",
+   "work": "Bóbita",
+   "audience": "Gyerekek",
+   "scene": "Weöres felnőtteknek szánt verseit évekig alig közölték, gyerekkönyvvel viszont megjelenhetett. Ritmusjátékai közül sok eredetileg nem is gyerekvers volt, mégis az óvodákban terjedt el leghamarabb."
+  }
  },
  {
   "id": "quote-deak-ido",
@@ -11559,7 +11892,14 @@
     "type": "text",
     "text": "Ha elveszítesz valamit, ne mondj le róla magadtól. Deák szerint ez a különbség."
    }
-  ]
+  ],
+  "context": {
+   "date": "1861",
+   "place": "Országgyűlés, Pest",
+   "work": "Felirat az uralkodóhoz",
+   "audience": "Ferenc József és a magyar országgyűlés",
+   "scene": "Tizenkét év önkényuralom után először ül össze az országgyűlés, a császár pedig alá akarja rendelni Magyarországot a bécsi birodalmi tanácsnak. Deák jogi érvekkel felel, engedni nem hajlandó."
+  }
  },
  {
   "id": "quote-rakoczi-cum-deo",
@@ -11610,7 +11950,13 @@
     "type": "text",
     "text": "Ha mottót keresel, gondolj a hármas szabályra: három szó, egy irány."
    }
-  ]
+  ],
+  "context": {
+   "date": "1703",
+   "work": "Felirat a kuruc zászlókon",
+   "audience": "A kuruc csapatok",
+   "scene": "Az ország egyik legnagyobb birtokosa Bécsújhelyről, a börtönből szökött Lengyelországba, és onnan tér vissza a tiszaháti jobbágyok élére. A zászló közös célt ad nemesnek és parasztnak."
+  }
  },
  {
   "id": "quote-csokonai-remeny",
@@ -11660,7 +12006,13 @@
     "type": "text",
     "text": "Ha egy érzés foglalkoztat, szólítsd meg, mint egy embert. A versek így születnek."
    }
-  ]
+  ],
+  "context": {
+   "date": "1803",
+   "work": "A Reményhez",
+   "audience": "A megszemélyesített Remény",
+   "scene": "A debreceni költő állás és vagyon nélkül maradt, kedvesét évekkel korábban máshoz adták. A verset énekelt dallamra szánta. Tüdőbeteg, és alig két éve van hátra az életéből."
+  }
  },
  {
   "id": "quote-szent-istvan-intelmek",
@@ -11710,7 +12062,13 @@
     "type": "text",
     "text": "Ha valaki szerint a különbség gyengeség, idézd az első magyar királyt."
    }
-  ]
+  ],
+  "context": {
+   "date": "11. század eleje",
+   "work": "Intelmek Imre herceghez, VI. fejezet",
+   "audience": "Imre herceg",
+   "scene": "A fiatal keresztény királyságba papok, lovagok és mesteremberek érkeznek német, olasz és más földről. A király nevében írt latin könyv trónörökösének magyarázza el, miért kell megbecsülni őket."
+  }
  },
  {
   "id": "quote-babits-jonas",
@@ -11760,7 +12118,12 @@
     "type": "text",
     "text": "Ha igazságtalanságot látsz, emlékezz Babitsra: a hallgatás is döntés."
    }
-  ]
+  ],
+  "context": {
+   "date": "1938",
+   "work": "Jónás könyve",
+   "scene": "A próféta megszökött a feladata elől, de belátja, hogy el kell mennie Ninivébe, a bűnös városba. Az idősödő, súlyos beteg Babits saját magával is vitázik arról, mi a költő dolga rossz időkben."
+  }
  },
  {
   "id": "quote-illyes-zsarnoksag",
@@ -11810,7 +12173,13 @@
     "type": "text",
     "text": "Ha ismétlést használsz, használd bátran: a tizedik ismétlés erősebb, mint az első."
    }
-  ]
+  ],
+  "context": {
+   "date": "1950 (megjelent 1956. november 2.)",
+   "place": "Budapest",
+   "work": "Egy mondat a zsarnokságról",
+   "scene": "A költő elismert író, de ezt a kéziratot csak néhány barátja ismeri. Két nappal a megjelenése után szovjet tankok törnek a városra, és a vers évtizedekig ismét tiltott olvasmány lesz."
+  }
  },
  {
   "id": "quote-caesar-kocka",
@@ -11861,7 +12230,14 @@
     "type": "text",
     "text": "Ha meghoztál egy nehéz döntést, mondd: a kocka el van vetve. És ne nézz vissza."
    }
-  ]
+  ],
+  "context": {
+   "date": "i. e. 49 januárja",
+   "place": "A Rubicon folyó, Észak-Itália",
+   "work": "Suetonius, Az isteni Julius, 32",
+   "audience": "Caesar kísérete és katonái",
+   "scene": "Gallia meghódítója vagy sereg nélkül tér haza, és perbe fogják, vagy polgárháborúba kezd. A szavakat több mint egy évszázaddal később jegyezte le Suetonius és Plutarkhosz, eltérő részletekkel."
+  }
  },
  {
   "id": "quote-szokratesz-tudom",
@@ -11912,7 +12288,14 @@
     "type": "text",
     "text": "Egy vitában próbáld ki: „nem tudom, magyarázd el”. Gyakran ez a legokosabb lépés."
    }
-  ]
+  ],
+  "context": {
+   "date": "i. e. 399",
+   "place": "Népbíróság, Athén",
+   "work": "Platón, Szókratész védőbeszéde, 21d",
+   "audience": "Mintegy ötszáz esküdt",
+   "scene": "Szókratész a bíróság előtt meséli el, hogyan próbálta megcáfolni a delphoi jóslatot. A rövid mondás, amelyet mindenki idéz, nincs benne Platón szövegében, ennek a résznek a későbbi kivonata."
+  }
  },
  {
   "id": "quote-hu-kolcsey-huszt",
@@ -11948,7 +12331,14 @@
     "type": "text",
     "text": "A sor a reformkor jelmondata lett."
    }
-  ]
+  ],
+  "context": {
+   "date": "1831. december 29.",
+   "place": "Cseke",
+   "work": "Huszt",
+   "audience": "A versben: a romok között tűnődő vándor",
+   "scene": "A romantika költői szívesen merengenek várromokon, és a letűnt dicsőséget siratják. Kölcsey, aki hamarosan követként megy az országgyűlésre, ezzel a szokással fordul szembe."
+  }
  },
  {
   "id": "quote-hu-arany-toldi",
@@ -11984,7 +12374,13 @@
     "type": "text",
     "text": "A hőségben egyedül Toldi Miklós dolgozik: már az első kép elárulja az erejét."
    }
-  ]
+  ],
+  "context": {
+   "date": "1846 (megjelent 1847)",
+   "place": "Nagyszalonta",
+   "work": "Toldi, első ének",
+   "scene": "A nagyszalontai jegyző névtelenül küldi be pályaművét, és alig ismerik az irodalomban. Hősét, a bátyja által kisemmizett fiút munka közben, a béresek között mutatja be."
+  }
  },
  {
   "id": "quote-hu-arany-csaladi-kor",
@@ -12020,7 +12416,12 @@
     "type": "text",
     "text": "A vers 1849 után íródott: a csendes családi kép mögött ott a vereség utáni gyász."
    }
-  ]
+  ],
+  "context": {
+   "date": "1851",
+   "work": "Családi kör",
+   "scene": "A szabadságharc bukása után Arany elvesztette állását, és bizonytalanságban él. Az esti képbe egy vándorló, béna katona is bekopog, és a háborúról mesél a családnak."
+  }
  },
  {
   "id": "quote-hu-petofi-szeptember",
@@ -12062,7 +12463,14 @@
     "type": "text",
     "text": "Két év múlva Petőfi elesik a segesvári csatában."
    }
-  ]
+  ],
+  "context": {
+   "date": "1847 szeptembere",
+   "place": "Koltó",
+   "work": "Szeptember végén",
+   "audience": "Szendrey Júlia",
+   "scene": "Teleki Sándor gróf az üres kastélyát adta kölcsön a néhány hetes házaspárnak. A fiatal férj a kertből a hegyekre lát, és boldogsága közepén arra gondol, mi lesz a felesége szerelmével, ha ő meghal."
+  }
  },
  {
   "id": "quote-hu-petofi-alfold",
@@ -12104,7 +12512,13 @@
     "type": "text",
     "text": "A vers a délibábot, a ménest és a tanyát teszi költészetté."
    }
-  ]
+  ],
+  "context": {
+   "date": "1844",
+   "place": "Pest",
+   "work": "Az alföld",
+   "scene": "A huszonegy éves Petőfi éppen segédszerkesztői állást kapott Pesten a vándorszínészet és a nélkülözés évei után. A városból gondol vissza a síkságra, ahol gyerekkorát töltötte."
+  }
  },
  {
   "id": "quote-hu-petofi-janos-vitez",
@@ -12146,7 +12560,13 @@
     "type": "text",
     "text": "Kacsóh Pongrác daljátékot írt belőle 1904-ben."
    }
-  ]
+  ],
+  "context": {
+   "date": "1845",
+   "place": "Pest",
+   "work": "János vitéz, első fejezet",
+   "scene": "Petőfi néhány hét alatt írja meg a történetet 1844 végén, a nép nyelvén és versformájában. Hőse talált gyerek, aki mások nyáját őrzi, és a patakparton meglátja a mosó Iluskát."
+  }
  },
  {
   "id": "quote-hu-petofi-egy-gondolat",
@@ -12188,7 +12608,13 @@
     "type": "text",
     "text": "1849 júliusában Segesvárnál tűnik el. Sírját nem ismerjük."
    }
-  ]
+  ],
+  "context": {
+   "date": "1846 decembere",
+   "place": "Pest",
+   "work": "Egy gondolat bánt engemet…",
+   "scene": "Európában még béke van, de a költő a francia forradalom történetét olvassa, és hisz a közelgő harcban. Körülötte sokan tüdőbajban halnak meg fiatalon, ő másféle véget kíván magának."
+  }
  },
  {
   "id": "quote-hu-ady-orizem",
@@ -12224,7 +12650,13 @@
     "type": "text",
     "text": "Ady 1919 januárjában, 41 évesen hal meg."
    }
-  ]
+  ],
+  "context": {
+   "date": "1916",
+   "work": "Őrizem a szemed",
+   "audience": "Csinszka, a költő felesége",
+   "scene": "Ady a háború elején fordult szembe a lelkesedéssel, ezért támadják, egészsége is romlik. Az előző évben vette feleségül a nála tizenhét évvel fiatalabb Boncza Bertát, akivel Csucsán élnek."
+  }
  },
  {
   "id": "quote-hu-jozsef-attila-tiszta-szivvel",
@@ -12260,7 +12692,13 @@
     "type": "text",
     "text": "Horger Antal professzor kizárta a tanári pályáról. Ma a vers a magyar líra klasszikusa."
    }
-  ]
+  ],
+  "context": {
+   "date": "1925 márciusa",
+   "place": "Szeged",
+   "work": "Tiszta szívvel",
+   "scene": "A tizenkilenc éves egyetemista verse egy szegedi napilapban jelenik meg. Szüleit elvesztette, és gyakran éhezik. A lap eljut a professzorához, aki magához hívatja."
+  }
  },
  {
   "id": "quote-hu-jozsef-attila-mama",
@@ -12296,7 +12734,13 @@
     "type": "text",
     "text": "A versben a mama ruhát visz fel a padlásra, és egyre nagyobb lesz, végül az égig ér."
    }
-  ]
+  ],
+  "context": {
+   "date": "1934",
+   "work": "Mama",
+   "audience": "A költő halott anyja",
+   "scene": "Pőcze Borbála tizenöt évvel korábban, rákban halt meg, amikor fia tizennégy éves volt. A költő ekkoriban lélekelemzésre jár, és sokszor tér vissza gyerekkorának egy-egy hétköznapi képéhez."
+  }
  },
  {
   "id": "quote-hu-kosztolanyi-vendeg",
@@ -12332,7 +12776,13 @@
     "type": "text",
     "text": "Kosztolányi a magyar nyelv egyik legnagyobb mestere volt."
    }
-  ]
+  ],
+  "context": {
+   "date": "1933",
+   "place": "Budapest",
+   "work": "Hajnali részegség",
+   "scene": "A költő álmatlanul áll budai házának ablakánál, és az alvó szomszédok lakásait nézi. Közel jár az ötvenhez, és számot vet azzal, mit keresett eddig, és mi mellett ment el."
+  }
  },
  {
   "id": "quote-hu-pal-utcai-einstand",
@@ -12368,7 +12818,14 @@
     "type": "text",
     "text": "A regényt több tucat nyelvre fordították, Nemecsek alakja világszerte ismert."
    }
-  ]
+  ],
+  "context": {
+   "date": "1906",
+   "place": "Budapest",
+   "work": "A Pál utcai fiúk",
+   "audience": "Fiatal olvasók",
+   "scene": "Molnár egy ifjúsági lap felkérésére írja folytatásokban a regényt, saját józsefvárosi gyerekkorából merítve. A Múzeumkertben kisfiúk golyóznak, amikor két erősebb fiú megáll mellettük."
+  }
  },
  {
   "id": "quote-hu-vorosmarty-konyvtar",
@@ -12404,7 +12861,13 @@
     "type": "text",
     "text": "A vers végén felel: „Mi dolgunk a világon? küzdeni / Erőnk szerint a legnemesbekért.“"
    }
-  ]
+  ],
+  "context": {
+   "date": "1844",
+   "place": "Pest",
+   "work": "Gondolatok a könyvtárban",
+   "scene": "A költő az akadémiai könyvtár polcai között arra gondol, hogy a papír ócska ruhákból, szegények rongyaiból készült. Rajta a bölcsesség szavai állnak, odakint pedig milliók élnek nyomorban."
+  }
  },
  {
   "id": "quote-hu-pilinszky-negysoros",
@@ -12440,7 +12903,12 @@
     "type": "text",
     "text": "Pilinszky költészete a 20. századi szenvedés tanúja."
    }
-  ]
+  ],
+  "context": {
+   "date": "1950-es évek",
+   "work": "Négysoros, a Harmadnapon című kötetben",
+   "scene": "Pilinszky katonaként 1945-ben Németországban látta a lágerek foglyait, és ez egész költészetét meghatározta. Az ötvenes évek elején nem közölték verseit. Ez a darab egyetlen éjszakát sűrít négy sorba."
+  }
  },
  {
   "id": "quote-hu-kertesz-sorstalansag",
@@ -12476,7 +12944,13 @@
     "type": "text",
     "text": "Kertész Imre 2002-ben irodalmi Nobel-díjat kapott."
    }
-  ]
+  ],
+  "context": {
+   "date": "1975",
+   "place": "Budapest",
+   "work": "Sorstalanság, a regény befejezése",
+   "scene": "Kertész több mint tíz évig írta a könyvet, az első kiadó elutasította, megjelenésekor alig figyeltek rá. A hazatért fiútól mindenki borzalmakat akar hallani, ő azonban mást is el akar mondani."
+  }
  },
  {
   "id": "quote-hu-juhasz-anna",
@@ -12512,7 +12986,13 @@
     "type": "text",
     "text": "Tizennégy évvel később újabb nagy verset írt hozzá: ennek már a címe is *Anna örök*."
    }
-  ]
+  ],
+  "context": {
+   "date": "1912",
+   "work": "Milyen volt…",
+   "audience": "Sárvári Anna emléke",
+   "scene": "Juhász Gyula tanárként ismerte meg a színésznőt Nagyváradon, szerelme viszonzatlan maradt. Évekkel később, távol tőle próbálja felidézni az arcát, és a tájban keresi, amit elfelejtett."
+  }
  },
  {
   "id": "quote-hu-szent-gyorgyi-felfedezes",
@@ -12548,7 +13028,11 @@
     "type": "text",
     "text": "Szegedi paprika és Nobel-díj: a világ egyik legízletesebb tudományos története."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. század",
+   "scene": "A biokémikus később Amerikában dolgozott, és szívesen beszélt arról, hogy a kutatáshoz kíváncsiság kell, nem drága műszer. A mondatot neki tulajdonítják, és több megfogalmazásban is forgalomban van."
+  }
  },
  {
   "id": "quote-hu-balassi-vitezek",
@@ -12584,7 +13068,13 @@
     "type": "text",
     "text": "Balassi a magyar nyelvű műköltészet megteremtője."
    }
-  ]
+  ],
+  "context": {
+   "date": "1589 körül",
+   "work": "Egy katonaének",
+   "audience": "A végvári vitézek",
+   "scene": "A költő végvári tisztként szolgált, de perek és botrányok után elvesztette vagyonát és barátait. Lengyelországba készül, és búcsúzóul arról az életről ír, amelyben a legjobban otthon érezte magát."
+  }
  },
  {
   "id": "quote-hu-zrinyi-ne-bantsd",
@@ -12620,7 +13110,13 @@
     "type": "text",
     "text": "Zrínyi 1664-ben vadászbalesetben halt meg."
    }
-  ]
+  ],
+  "context": {
+   "date": "1661",
+   "work": "Az török áfium ellen való orvosság",
+   "audience": "A magyar nemesség",
+   "scene": "Várad 1660-ban török kézre került, Bécs pedig nem siet segíteni. A horvát bán és hadvezér állandó magyar hadsereget követel. Kéziratban terjesztett röpirata csak a halála után jelent meg nyomtatásban."
+  }
  },
  {
   "id": "quote-hu-tamasi-otthon",
@@ -12656,6 +13152,11 @@
     "type": "text",
     "text": "Tamási sírja Farkaslakán, szülőfalujában van."
    }
-  ]
+  ],
+  "context": {
+   "date": "1934",
+   "work": "Ábel Amerikában",
+   "scene": "Tamási maga is élt az Egyesült Államokban, mielőtt visszatért Erdélybe. Hőse, a talpraesett székely fiú egy másik idegentől hallja a választ arra, amit messze a hazájától régóta kérdez."
+  }
  }
 ]

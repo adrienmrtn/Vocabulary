@@ -27,71 +27,196 @@
  {
   "word": "Pusilânime",
   "level": 1,
-  "definition": "Que não tem coragem nem firmeza.",
-  "etymology": "Do latim pusillus, «muito pequeno», e animus, «alma».",
-  "story": "Literalmente «de alma pequena»: o contrário exato de magnânimo, «de alma grande»."
+  "definition": "Que não tem coragem nem firmeza: recua diante do primeiro perigo ou de uma simples decisão difícil.",
+  "etymology": "Do latim tardio pusillanimis, formado por pusillus, «muito pequeno», e animus, «ânimo, coragem». À letra, é quem tem a alma pequena.",
+  "story": "À porta do Inferno, o poeta Dante cruza-se com uma multidão que nunca tomou partido, nem pelo bem nem pelo mal. O Céu não os quer, o Inferno também não. Entre eles vê «o que fez por cobardia a grande recusa»: muitos leitores reconhecem ali o papa Celestino V, que renunciou em 1294.",
+  "example": "Foi uma decisão pusilânime: calou-se na reunião para não desagradar ao diretor.",
+  "tip": "Lê-se com acento no «lâ»: pusi-LÂ-nime. É mais culto e mais duro do que «medroso», porque censura o carácter e não apenas o medo. O contrário exato é «magnânimo», de alma grande.",
+  "parts": [
+   {
+    "word": "Pusillus",
+    "note": "«Muito pequeno», em latim."
+   },
+   {
+    "word": "Animus",
+    "note": "«Ânimo, coragem». É a mesma raiz de animar, unânime e magnânimo."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Lacónico",
   "level": 1,
-  "definition": "Breve, de pouquíssimas palavras.",
-  "etymology": "Da Lacónia, a região de Esparta.",
-  "story": "Filipe da Macedónia ameaçou Esparta: «Se eu invadir a Lacónia, arrasarei a vossa cidade.» Os espartanos responderam com uma só palavra: «Se.»"
+  "definition": "Que diz o que tem a dizer em muito poucas palavras, às vezes numa só.",
+  "etymology": "Do grego lakonikós, «da Lacónia», a região de Esparta. Os espartanos tinham fama de falar pouco e com pontaria.",
+  "story": "No século IV a.C., Filipe da Macedónia já dominava quase toda a Grécia. Mandou um aviso a Esparta: «Se eu entrar na Lacónia, arraso a vossa cidade.» Segundo Plutarco, a resposta dos espartanos coube numa palavra: «Se.»",
+  "example": "À mensagem de três páginas, respondeu com um lacónico «Está bem».",
+  "tip": "Diz-se de uma pessoa, de uma resposta ou de um estilo. Não é o mesmo que «seco»: uma resposta lacónica é curta, mas pode ter graça. O advérbio é «laconicamente»."
  },
  {
   "word": "Atrabiliário",
   "level": 1,
-  "definition": "De humor sombrio e irritadiço.",
-  "etymology": "Do latim atra bilis, «bílis negra».",
-  "story": "A medicina antiga acreditava que o excesso de bílis negra deixava as pessoas tristes e coléricas."
+  "definition": "Que anda quase sempre de mau humor, sombrio e pronto a irritar-se com tudo e com todos.",
+  "etymology": "Do latim atra bilis, «bílis negra», um líquido que os médicos antigos julgavam existir no corpo e ao qual atribuíam a tristeza e a cólera.",
+  "story": "Durante mais de mil anos, um médico explicava o feitio das pessoas pela mistura de quatro líquidos: sangue, fleuma, bílis amarela e bílis negra. A um doente amargo e desconfiado, diagnosticava excesso da última e receitava dieta e sangrias. A bílis negra nunca existiu, mas o adjetivo ficou.",
+  "example": "O vizinho atrabiliário voltou a queixar-se do barulho, às quatro da tarde.",
+  "tip": "É uma palavra literária, boa para um retrato: «um velho atrabiliário». Existe também «atrabilioso». A prima grega é «melancolia», que quer dizer exatamente o mesmo, «bílis negra».",
+  "parts": [
+   {
+    "word": "Atra",
+    "note": "«Negra, escura», em latim."
+   },
+   {
+    "word": "Bilis",
+    "note": "«Bílis», o líquido amargo que o fígado produz para a digestão."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Inefável",
   "level": 1,
-  "definition": "Que não se pode exprimir por palavras.",
-  "etymology": "Do latim ineffabilis, «que não se pode dizer».",
-  "story": "Dizia-se primeiro do nome de Deus, que não devia ser pronunciado. Hoje, basta um pôr do sol."
+  "definition": "Que é tão belo, tão grande ou tão íntimo que não se consegue dizer por palavras.",
+  "etymology": "Do latim ineffabilis: in-, «não», e effabilis, «que se pode dizer», do verbo effari, «falar, exprimir». É, à letra, o indizível.",
+  "story": "No judaísmo, o nome de Deus escreve-se com quatro letras hebraicas, mas não se pronuncia: ao ler em voz alta, diz-se «o Senhor» em seu lugar. É o nome inefável por excelência. Só mais tarde a palavra saiu dos textos religiosos e serviu para uma música, um rosto ou uma alegria.",
+  "example": "Sentiu uma paz inefável ao ouvir o coro na igreja vazia.",
+  "tip": "Guarda-a para o que te deixa sem palavras no bom sentido. Para algo horrível, diz-se antes «indizível» ou «inominável». É do registo cuidado.",
+  "parts": [
+   {
+    "word": "In-",
+    "note": "«Não», como em invisível ou incapaz."
+   },
+   {
+    "word": "Effabilis",
+    "note": "«Que se pode dizer», da mesma família de fábula e afável."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Sicofanta",
   "level": 1,
-  "definition": "Delator, caluniador.",
-  "etymology": "Do grego sykophántes, «aquele que mostra o figo».",
-  "story": "Em Atenas era um denunciante profissional. Porquê o figo? Nem os gregos sabiam ao certo."
+  "definition": "Pessoa que denuncia ou calunia os outros por interesse, para ganhar dinheiro ou favores.",
+  "etymology": "Do grego sykophántes, formado por sykon, «figo», e phainein, «mostrar»: à letra, «o que mostra os figos». Porquê figos, ninguém sabe ao certo.",
+  "story": "Na Atenas antiga não havia ministério público: qualquer cidadão podia levar outro a tribunal e, em certos casos, ficava com parte da multa. Alguns fizeram disso profissão e ameaçavam gente rica com processos. Conta Plutarco que os primeiros denunciavam quem exportava figos às escondidas, mas os próprios gregos duvidavam.",
+  "example": "Rodeou-se de sicofantas que lhe contavam tudo o que se dizia nos corredores.",
+  "tip": "Vale para homem e mulher: «um sicofanta», «uma sicofanta». Cuidado com o inglês sycophant, que quer dizer «bajulador»: em português, o sicofanta denuncia, não lisonjeia.",
+  "parts": [
+   {
+    "word": "Sykon",
+    "note": "«Figo», em grego."
+   },
+   {
+    "word": "Phainein",
+    "note": "«Mostrar, revelar». Está também em fenómeno, aquilo que se mostra."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petricor",
   "level": 2,
-  "definition": "O cheiro da chuva sobre a terra seca.",
-  "etymology": "Do grego petra, «pedra», e ichor, o sangue dos deuses.",
-  "story": "Dois químicos australianos criaram a palavra em 1964, ao descobrir o óleo que as pedras guardam e que a chuva liberta."
+  "definition": "O cheiro agradável que sobe da terra quando a chuva cai depois de muitos dias de tempo seco.",
+  "etymology": "Palavra inventada em inglês, petrichor, com dois elementos gregos: petra, «pedra», e ichor, o líquido que corria nas veias dos deuses em vez de sangue.",
+  "story": "Em 1964, dois químicos australianos, Isabel Joy Bear e Richard Thomas, quiseram saber de onde vem o cheiro da primeira chuva. Aqueceram rochas secas em laboratório e recolheram um óleo amarelado, guardado nos poros da pedra. A chuva solta-o no ar. Faltava dar-lhe um nome, e escolheram este.",
+  "example": "Abriu a janela depois da trovoada e deixou entrar o petricor.",
+  "tip": "É masculino: «o petricor». Ainda falta em alguns dicionários, por isso, num texto, convém que a frase ajude o leitor a perceber. Só se diz do cheiro da chuva em terra seca, não do cheiro a humidade.",
+  "parts": [
+   {
+    "word": "Petra",
+    "note": "«Pedra, rocha», em grego. Está em petróleo, o óleo da pedra."
+   },
+   {
+    "word": "Ichor",
+    "note": "O sangue dourado dos deuses, na mitologia grega."
+   }
+  ],
+  "join": "+",
+  "image": "petrichor",
+  "image_caption": "Chuva sobre a terra seca · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Calipígio",
   "level": 2,
-  "definition": "Que tem nádegas bonitas.",
-  "etymology": "Do grego kallos, «beleza», e pygé, «nádegas».",
-  "story": "Uma estátua antiga do museu de Nápoles chama-se Vénus Calipígia: ergue a túnica para se admirar."
+  "definition": "Que tem nádegas bonitas. Diz-se sobretudo de estátuas, com um sorriso erudito.",
+  "etymology": "Do grego kallípygos, formado por kállos, «beleza», e pygé, «nádegas».",
+  "story": "Um autor antigo, Ateneu, conta que duas irmãs de Siracusa discutiam qual delas tinha as nádegas mais bonitas e pediram a um rapaz que passava que decidisse. Ele escolheu a mais velha e casou com ela; o irmão dele casou com a outra. Ricas e agradecidas, mandaram construir um templo a Afrodite Calipígia.",
+  "example": "O guia parou diante da estátua e, para não corar, chamou-lhe apenas «calipígia».",
+  "tip": "No feminino, «calipígia». É uma palavra rara e brincalhona: diz com elegância o que de outro modo soaria atrevido. A Vénus Calipígia, estátua romana, está no museu arqueológico de Nápoles.",
+  "parts": [
+   {
+    "word": "Kállos",
+    "note": "«Beleza», como em caligrafia, a escrita bela."
+   },
+   {
+    "word": "Pygé",
+    "note": "«Nádegas», em grego."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Ataraxia",
   "level": 2,
-  "definition": "Serenidade da alma, livre de qualquer perturbação.",
-  "etymology": "Do grego ataraxía, «ausência de agitação».",
-  "story": "Era o ideal de epicuristas e estoicos: que nada de fora te possa abalar."
+  "definition": "Estado de quem tem a alma serena e não se deixa perturbar pelo medo, pelo desejo ou pelas más notícias.",
+  "etymology": "Do grego ataraxía: a-, «sem», e um derivado de tarássein, «agitar, perturbar». Era a calma procurada por várias escolas de filosofia.",
+  "story": "Conta-se que o filósofo grego Pirro viajava num barco quando rebentou uma tempestade. Os passageiros gritavam de medo. Pirro apontou para um porquinho que continuava a comer, sossegado, no meio da confusão: era essa a tranquilidade, disse, que o sábio devia alcançar.",
+  "example": "Recebeu a notícia com uma ataraxia que irritou toda a família.",
+  "tip": "É termo de filosofia, mas serve com ironia para quem não se enerva com nada. Lê-se «ataracsia». Não é apatia: o apático não quer saber, o sereno sabe e não treme.",
+  "parts": [
+   {
+    "word": "A-",
+    "note": "«Sem», como em anónimo, sem nome."
+   },
+   {
+    "word": "Taraxía",
+    "note": "«Agitação», do verbo que se usava para a água revolvida."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Hápax",
   "level": 2,
-  "definition": "Palavra que aparece uma única vez num texto ou numa língua.",
-  "etymology": "Do grego hápax legómenon, «dito uma só vez».",
-  "story": "Nos poemas de Homero há centenas: o sentido só se adivinha pelo contexto."
+  "definition": "Palavra que aparece uma única vez num texto, na obra de um autor ou em tudo o que nos chegou de uma língua.",
+  "etymology": "Do grego hápax legómenon, «dito uma só vez». Usa-se quase sempre abreviado, só com a primeira palavra.",
+  "story": "No Génesis, Deus manda Noé construir a arca com madeira de «gófer». Que árvore é essa? A palavra não volta a aparecer em toda a Bíblia hebraica. Há quem proponha o cipreste, há quem proponha o cedro. Sem outra frase para comparar, os tradutores continuam a adivinhar.",
+  "example": "O verso tem um hápax que os especialistas discutem há dois séculos.",
+  "tip": "É masculino e não muda no plural: «um hápax», «vários hápax». Termo de linguistas e filólogos, útil também para falar de um acontecimento único na vida.",
+  "parts": [
+   {
+    "word": "Hápax",
+    "note": "«Uma só vez», em grego."
+   },
+   {
+    "word": "Legómenon",
+    "note": "«Dito». Vem da família de léxico e diálogo."
+   }
+  ],
+  "join": "+",
+  "image": "noahs_ark",
+  "image_caption": "A arca de Noé, com os animais a entrar dois a dois · Edward Hicks"
  },
  {
   "word": "Palimpsesto",
   "level": 2,
-  "definition": "Manuscrito que guarda vestígios de uma escrita anterior apagada.",
-  "etymology": "Do grego palímpsestos, «raspado de novo».",
-  "story": "Os monges raspavam pergaminhos velhos para os reutilizar. Em 1906, sob um livro de orações, reapareceu uma obra perdida de Arquimedes."
+  "definition": "Manuscrito cujo primeiro texto foi raspado para se escrever outro por cima, mas de que ainda se adivinham as linhas antigas.",
+  "etymology": "Do grego palímpsestos, «raspado de novo»: pálin, «outra vez», e psên, «raspar».",
+  "story": "O pergaminho, feito de pele de animal, era caro: no século XIII, um copista raspou um livro velho e escreveu orações por cima. Em 1906, em Constantinopla, o dinamarquês Heiberg examinou esse livro e, debaixo das preces, leu tratados de Arquimedes, um dos quais se julgava perdido.",
+  "example": "Lisboa é um palimpsesto: debaixo de cada rua há outra cidade.",
+  "tip": "Além do sentido próprio, usa-se muito em sentido figurado, para uma cidade, uma memória ou um texto onde as camadas antigas transparecem.",
+  "parts": [
+   {
+    "word": "Pálin",
+    "note": "«De novo», em grego. Está em palíndromo, o que se lê também ao contrário."
+   },
+   {
+    "word": "Psestos",
+    "note": "«Raspado», do verbo psên."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Uma página do palimpsesto de Arquimedes: por baixo da oração, a escrita antiga · Matthew Kon"
  }
 ]

@@ -230,7 +230,14 @@
     "type": "text",
     "text": "Due ore sono svanite, due minuti sono rimasti: a volte basta una sola frase, se è fatta bene."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 novembre 1863",
+   "place": "Cimitero nazionale dei soldati, Gettysburg, Pennsylvania",
+   "work": "Discorso di Gettysburg, inaugurazione del cimitero",
+   "audience": "La folla venuta a onorare i caduti della battaglia",
+   "scene": "Presidente da due anni e mezzo, Lincoln guida il Nord in una guerra civile di cui nessuno vede la fine. Davanti a tombe ancora fresche deve dire ai vivi perché vale la pena continuare."
+  }
  },
  {
   "id": "ardimento",
@@ -513,7 +520,14 @@
     "type": "text",
     "text": "Ha vinto la versione di Gage, perché un ritornello viaggia più lontano di un ragionamento. Quello che Truth disse davvero ad Akron lo sappiamo meno bene di quello che le fecero dire dopo."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 maggio 1851",
+   "place": "Akron, Ohio",
+   "work": "Convention dell'Ohio sui diritti delle donne",
+   "audience": "Delegate, simpatizzanti e pastori ostili al voto femminile",
+   "scene": "Ex schiava diventata predicatrice itinerante, Truth prende la parola in un'assemblea che discute se le donne siano capaci di votare. Nessuno trascrive il discorso parola per parola: ne restano due versioni molto diverse, di Robinson e di Gage."
+  }
  },
  {
   "id": "blandire",
@@ -791,7 +805,14 @@
     "type": "text",
     "text": "Un senatore italiano, oggi, passa ogni giorno sotto questa scena: l'apostrofe più celebre della storia è appesa al muro di casa."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 novembre 63 a.C.",
+   "place": "Tempio di Giove Statore, Roma",
+   "work": "Prima Catilinaria",
+   "audience": "Il Senato riunito, con Catilina presente",
+   "scene": "Console in carica, Cicerone è appena scampato a un attentato e conosce i piani dei congiurati, ma non ha ancora prove scritte. Deve spingere l'avversario a scoprirsi e convincere i senatori che il pericolo è reale."
+  }
  },
  {
   "id": "impervio",
@@ -1067,7 +1088,14 @@
     "type": "text",
     "text": "Tredici anni dopo, nel 1862, la stessa parola è nel titolo di un romanzo, in italiano *I miserabili*. La frase del 1849 ne era la prova generale."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 luglio 1849",
+   "place": "Assemblea legislativa, Palais Bourbon, Parigi",
+   "work": "Dibattito sull'assistenza pubblica",
+   "audience": "I deputati dell'Assemblea, in maggioranza conservatori",
+   "scene": "Scrittore celebre e deputato di Parigi, Hugo interviene a favore di una commissione che prepari leggi per i poveri. Parla dai banchi della destra, e la sua stessa parte teme che la carità diventi un obbligo dello Stato."
+  }
  },
  {
   "id": "indole",
@@ -1348,7 +1376,14 @@
     "type": "text",
     "text": "La statua di Danton, al crocevia dell'Odéon a Parigi (1891), porta la frase sul basamento. Danton fu ghigliottinato il 5 aprile 1794."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 settembre 1792",
+   "place": "Assemblea legislativa, sala del Maneggio, Parigi",
+   "work": "Discorso sulla mobilitazione contro gli invasori",
+   "audience": "I deputati dell'Assemblea legislativa",
+   "scene": "La monarchia è caduta da tre settimane e il nuovo ministro della Giustizia è l'uomo forte del governo provvisorio. Mentre in città si parla di fuggire verso sud, vuole ottenere uomini, armi e pieni poteri per i commissari."
+  }
  },
  {
   "id": "livore",
@@ -1620,7 +1655,14 @@
     "type": "text",
     "text": "Una regina ha trasformato l'obiezione in un'arma: il modo più sicuro di vincere un dubbio è nominarlo per primo."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 agosto 1588 (calendario giuliano)",
+   "place": "Campo militare di Tilbury, sul Tamigi, Essex",
+   "work": "Discorso alle truppe di Tilbury",
+   "audience": "I soldati accampati agli ordini del conte di Leicester",
+   "scene": "L'Inghilterra aspetta uno sbarco spagnolo e la regina ha scelto di mostrarsi ai suoi uomini, contro il parere di chi teme un attentato. Il testo ci arriva da una lettera del cappellano Leonel Sharp, scritta decenni più tardi."
+  }
  },
  {
   "id": "rampogna",
@@ -1870,7 +1912,14 @@
     "type": "text",
     "text": "Bastano due frasi per sentire che cosa separa chi festeggia da chi ricorda."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 luglio 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "Che cos'è il Quattro Luglio per lo schiavo?",
+   "audience": "Cinque o seicento persone, invitate da antischiaviste",
+   "scene": "Giornalista ed ex schiavo, Douglass è ormai una delle voci più note dell'abolizionismo. Da due anni una legge federale permette di dare la caccia ai fuggiaschi anche negli Stati liberi, e a lui si chiede un discorso di festa."
+  }
  },
  {
   "id": "sollazzo",
@@ -2125,7 +2174,14 @@
     "type": "text",
     "text": "La definizione, intanto, è rimasta in piedi da sola, ==senza bisogno di chi l'ha pronunciata==."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 luglio 1903",
+   "place": "Liceo di Albi, Tarn, Francia",
+   "work": "Discorso alla gioventù, cerimonia dei premi",
+   "audience": "Gli studenti del liceo, i genitori e i professori",
+   "scene": "Il capo socialista torna nella scuola dove ha cominciato a insegnare, in un'Europa che accumula armi e alleanze. A ragazzi che stanno per diventare adulti vuole spiegare che si può essere valorosi senza la guerra."
+  }
  },
  {
   "id": "bramosia",
@@ -2392,7 +2448,14 @@
     "type": "text",
     "text": "Le parole furono messe per iscritto in inglese dal tenente Charles Erskine Scott Wood, attraverso un interprete. Gli storici discutono ancora su quanto siano vicine a ciò che Giuseppe disse davvero: leggi questo testo come una testimonianza, non come una registrazione parola per parola."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 ottobre 1877",
+   "place": "Monti Bear Paw, Montana",
+   "work": "Dichiarazione di resa dei Nez Perce",
+   "audience": "Il generale Howard e il colonnello Miles",
+   "scene": "Dopo cinque giorni di assedio sotto la neve, molti capi sono morti e il Canada resta fuori portata. Giuseppe depone le armi per salvare chi è ancora vivo; le sue parole passano da un interprete e dalla penna del tenente Wood."
+  }
  },
  {
   "id": "vagheggiare",
@@ -2663,7 +2726,14 @@
     "type": "text",
     "text": "Tutto si riduce a questo: una frase invariata, e ogni volta qualcosa di diverso nell'orecchio di chi ascolta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "place": "Londra; la scena è nel Foro di Roma",
+   "work": "Giulio Cesare, atto III, scena 2",
+   "audience": "Nella finzione, la folla dei cittadini romani",
+   "scene": "Shakespeare immagina i funerali di Cesare: Antonio, amico del morto, parla accanto al corpo con il permesso degli assassini. La folla ha appena acclamato Bruto, e lui ha pochi minuti per farle cambiare idea senza violare i patti."
+  }
  },
  {
   "id": "fremito",
@@ -2930,7 +3000,14 @@
     "type": "text",
     "text": "L'estate seguente scoppiò la peste ad Atene, e nel 429 Pericle morì. La guerra fu perduta, ma la frase è sopravvissuta alla città che celebrava."
    }
-  ]
+  ],
+  "context": {
+   "date": "Inverno 431/430 a.C.",
+   "place": "Cimitero pubblico del Ceramico, Atene",
+   "work": "Tucidide, La guerra del Peloponneso, II, 35-46",
+   "audience": "Cittadini, stranieri e famiglie dei caduti",
+   "scene": "Pericle guida Atene da anni e ha voluto lui la strategia che apre il conflitto con Sparta. Davanti ai parenti in lutto deve dare un senso alle prime perdite; il testo che leggiamo è la ricostruzione di Tucidide."
+  }
  },
  {
   "id": "lungimirante",
@@ -3197,7 +3274,14 @@
     "type": "text",
     "text": "Platone dice di essere stato presente, ma scrisse dopo, e anche Senofonte compose un'Apologia con un discorso diverso. ==Il Socrate che parla è quello di Platone==, non una trascrizione."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 a.C.",
+   "place": "Tribunale popolare, Atene",
+   "work": "Platone, Apologia di Socrate, 21d e 42a",
+   "audience": "Circa cinquecento giudici estratti a sorte",
+   "scene": "Atene è uscita da poco dalla sconfitta e dalla tirannide dei Trenta, e il filosofo ha tra i suoi vecchi allievi uomini detestati. Rischia la vita, ma sceglie di spiegare come vive invece di supplicare; a riferirlo è Platone."
+  }
  },
  {
   "id": "millantare",
@@ -3463,7 +3547,14 @@
     "type": "text",
     "text": "In Italia l'argomento «stessi pesi, stessi diritti» ha avuto la sua data il 2 giugno 1946, quando le donne votarono per la prima volta in un'elezione nazionale. Duemila anni dopo, Ortensia aveva ancora ragione."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 a.C.",
+   "place": "Tribunale dei triumviri, Foro romano, Roma",
+   "work": "Appiano, Guerre civili, IV, 32-33",
+   "audience": "I triumviri Ottaviano, Antonio e Lepido, e la folla",
+   "scene": "In piena stagione delle proscrizioni nessun uomo osa difendere le matrone colpite dalla nuova imposta, e una di loro parla in pubblico. Le parole ci arrivano nel greco di Appiano, due secoli dopo."
+  }
  },
  {
   "id": "abbacinare",
@@ -3729,7 +3820,14 @@
     "type": "text",
     "text": "Quelle parole non furono probabilmente mai dette su quella spiaggia. Eppure riassumono così bene la situazione, un ==esercito con il mare dietro e il nemico davanti==, che nessuno racconta più lo sbarco senza di esse."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Sud della penisola iberica, luogo incerto",
+   "work": "al-Maqqari, Nafh al-Tib, XVII secolo",
+   "audience": "Secondo la tradizione, le sue truppe berbere",
+   "scene": "Un comandante berbero ha passato lo stretto e sta per affrontare l'esercito del re visigoto, più numeroso. L'arringa gli è attribuita da autori molto posteriori: le cronache più antiche della conquista non ne parlano."
+  }
  },
  {
   "id": "bolso",
@@ -4005,7 +4103,14 @@
     "type": "text",
     "text": "Le parole celebri, «Qui sto, non posso fare altrimenti», mancano nei verbali della Dieta e compaiono nella versione stampata a Wittenberg poco dopo. ==La leggenda ha conservato la posa e dimenticato il metodo.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "18 aprile 1521",
+   "place": "Dieta imperiale, palazzo vescovile, Worms",
+   "work": "Risposta alla Dieta di Worms",
+   "audience": "Carlo V, i principi e gli inviati delle città",
+   "scene": "Il monaco scomunicato è arrivato con un salvacondotto imperiale, ma tutti ricordano Jan Hus, bruciato un secolo prima malgrado una garanzia simile. Gli si chiede una sola parola di ritrattazione, e ha avuto un giorno per pensarci."
+  }
  },
  {
   "id": "esiziale",
@@ -4294,7 +4399,14 @@
     "type": "text",
     "text": "I coloni capirono benissimo. Nel 1661 cacciarono Vieira e i gesuiti dal Maranhão, e il sermone che leggiamo è il testo da lui rivisto per la stampa, non un verbale di quel giorno."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 giugno 1654",
+   "place": "São Luís do Maranhão, Brasile",
+   "work": "Sermone di Sant'Antonio ai pesci",
+   "audience": "I coloni portoghesi riuniti per la festa del santo",
+   "scene": "Missionario e predicatore del re, il gesuita Vieira si batte contro la riduzione in schiavitù degli indigeni. Dal pulpito ha davanti proprio chi ne trae profitto, e sta per partire di nascosto per la corte di Lisbona."
+  }
  },
  {
   "id": "forbito",
@@ -4565,7 +4677,14 @@
     "type": "text",
     "text": "Le risoluzioni di Henry passano con un margine stretto, e a Lexington si spara meno di quattro settimane dopo. ==Le parole possono essere di Wirt; il dilemma aveva già fatto il suo lavoro.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "23 marzo 1775",
+   "place": "Chiesa di St. John, Richmond, Virginia",
+   "work": "Seconda Convenzione della Virginia",
+   "audience": "I delegati, tra cui Washington e Jefferson",
+   "scene": "Avvocato e delegato, Henry chiede di armare una milizia mentre molti contano ancora su un accordo con Londra. Il discorso fu ricostruito da William Wirt sui ricordi dei presenti e stampato solo nel 1817."
+  }
  },
  {
   "id": "ineluttabile",
@@ -4849,7 +4968,14 @@
     "type": "text",
     "text": "La frase lascia al re due sole mosse: cedere, o far caricare dei deputati disarmati. Il 27 giugno cede, e ordina a nobiltà e clero di unirsi all'Assemblea. ==I volti sono in bronzo, le parole esatte non sono da nessuna parte.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "23 giugno 1789",
+   "place": "Sala dei Menus-Plaisirs, Versailles",
+   "work": "Risposta a Dreux-Brézé, dopo la seduta reale",
+   "audience": "Il gran maestro delle cerimonie e i deputati",
+   "scene": "Il re ha ordinato di sciogliere la riunione, e chi resta in sala gli disobbedisce apertamente. Nobile eletto dal Terzo Stato, Mirabeau replica all'inviato della corte; della risposta circolano versioni diverse, nessuna presa sul momento."
+  }
  },
  {
   "id": "procace",
@@ -5119,7 +5245,14 @@
     "type": "text",
     "text": "In Italia la pena capitale scomparve dal codice Zanardelli nel 1889, ma tornò nel Novecento. Dal 2007 la Costituzione la esclude senza eccezioni."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 maggio 1791",
+   "place": "Assemblea costituente, sala del Maneggio, Parigi",
+   "work": "Discorso contro la pena di morte",
+   "audience": "I deputati dell'Assemblea costituente",
+   "scene": "Avvocato di Arras, Robespierre è un deputato di minoranza, noto per le sue posizioni di principio. Si vota il nuovo codice penale, e tenta di ottenere un'abolizione completa in un Paese che conosce ancora la ruota e il rogo."
+  }
  },
  {
   "id": "sesquipedale",
@@ -5403,7 +5536,14 @@
     "type": "text",
     "text": "Fu un addio a metà. L'1 marzo 1815, meno di un anno dopo, Napoleone sbarca a Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 aprile 1814",
+   "place": "Cortile del Cavallo Bianco, castello di Fontainebleau",
+   "work": "Addio alla Vecchia Guardia",
+   "audience": "I granatieri della Guardia e i commissari alleati",
+   "scene": "Sconfitto e costretto ad abdicare, l'imperatore sta per partire verso il piccolo regno che gli è stato lasciato. Saluta i soldati più fedeli; le parole variano secondo i testimoni, e qui si segue il suo segretario Fain."
+  }
  },
  {
   "id": "tralignare",
@@ -5669,7 +5809,14 @@
     "type": "text",
     "text": "Una massima non porta nessun nome, e per questo giudica anche chi l'ha pronunciata."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 febbraio 1819",
+   "place": "Angostura, oggi Ciudad Bolívar, Venezuela",
+   "work": "Discorso di Angostura",
+   "audience": "I deputati del secondo Congresso del Venezuela",
+   "scene": "La guerra contro la Spagna non è vinta e il Libertador vuole già dare alla repubblica leggi e istituzioni. Rimette il comando nelle mani degli eletti e spiega quale governo può reggere un popolo uscito da tre secoli di dominio coloniale."
+  }
  },
  {
   "id": "zotico",
@@ -5939,7 +6086,14 @@
     "type": "text",
     "text": "Nel maggio 1940 Churchill promise «sangue, fatica, lacrime e sudore»: stessa costruzione, anche se un debito diretto verso Garibaldi non è provato."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 luglio 1849",
+   "place": "Piazza San Pietro, Roma",
+   "work": "Appello ai volontari prima della ritirata",
+   "audience": "Soldati della Repubblica Romana e cittadini",
+   "scene": "La difesa della città è finita e i francesi stanno per entrare, ma Garibaldi rifiuta di arrendersi e cerca chi lo segua sulle montagne. Non ha scritto nulla: le sue parole sono state riferite dai presenti in forme diverse."
+  }
  },
  {
   "id": "mefitico",
@@ -6206,7 +6360,14 @@
     "type": "text",
     "text": "Resta la fotografia del 1864: l'uomo c'è davvero, le parole sono di altri."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854 il discorso, primi anni Settanta la frase",
+   "place": "Seattle, Territorio di Washington",
+   "work": "Testo di Ted Perry per il film Home, 1972",
+   "audience": "Nel 1854, il governatore Isaac Stevens e i coloni",
+   "scene": "Il capo dei Suquamish e dei Duwamish parla ai bianchi alla vigilia dei trattati che toglieranno terre al suo popolo. Nessuno trascrive quel giorno; la frase famosa è apocrifa, opera di uno sceneggiatore più di un secolo dopo."
+  }
  },
  {
   "id": "rabbuffo",
@@ -6407,7 +6568,7 @@
  {
   "id": "anthony-vote",
   "kind": "speech",
-  "title": "È un crimine per una cittadina votare",
+  "title": "È un crimine per una cittadina votare?",
   "hand": "Susan B. Anthony, 1873",
   "hook": "Arrestata per aver votato, Susan B. Anthony non si difende: annuncia che dimostrerà, e lo fa davanti ai futuri giurati. **La dimostrazione è di tre righe, e ne mancava una.**",
   "cover": "lesson_s_anthony",
@@ -6421,7 +6582,7 @@
    {
     "type": "title",
     "kicker": "GRANDE DISCORSO · INIZIO 1873",
-    "title": "È un crimine per una cittadina votare"
+    "title": "È un crimine per una cittadina votare?"
    },
    {
     "type": "text",
@@ -6468,7 +6629,14 @@
     "type": "text",
     "text": "Il punto debole di un sillogismo è la premessa non detta, qui che essere cittadini voglia dire poter votare. Nel 1875 la Corte Suprema la respinse; l'emendamento mancante arrivò nel 1920, quattordici anni dopo la sua morte."
    }
-  ]
+  ],
+  "context": {
+   "date": "Inizio 1873",
+   "place": "Contea di Monroe, stato di New York",
+   "work": "Conferenza sul diritto di voto delle cittadine",
+   "audience": "Gli abitanti dei distretti, possibili giurati",
+   "scene": "In attesa del processo, la militante gira di villaggio in villaggio per spiegare la propria causa a chi potrebbe giudicarla. Vuole trasformare un'accusa personale in una questione costituzionale che riguarda metà del Paese."
+  }
  },
  {
   "id": "trasecolare",
@@ -6732,7 +6900,14 @@
     "type": "text",
     "text": "Victor Hugo le ha dedicato una poesia datata proprio dicembre 1871. Si intitola *Viro Major*, in latino: più grande di un uomo."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 dicembre 1871",
+   "place": "Sesto consiglio di guerra, Versailles",
+   "work": "Processo a Louise Michel, Gazette des tribunaux",
+   "audience": "Gli ufficiali che compongono il tribunale militare",
+   "scene": "Sette mesi dopo la caduta della Comune, i tribunali militari giudicano migliaia di insorti. La maestra di Montmartre ha perso molti compagni, fucilati, e rifiuta di lasciarsi difendere da un avvocato."
+  }
  },
  {
   "id": "esimio",
@@ -6992,7 +7167,14 @@
     "type": "text",
     "text": "Due giorni dopo la giuria lo condanna al massimo: un anno di carcere e tremila franchi di multa. Nel 1906 la Corte di cassazione scagiona Dreyfus. Zola è morto da quattro anni, e le sue opere non sono andate perdute."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 febbraio 1898",
+   "place": "Corte d'assise della Senna, Palazzo di Giustizia, Parigi",
+   "work": "Dichiarazione ai giurati",
+   "audience": "I dodici giurati e un'aula affollata",
+   "scene": "Uno dei romanzieri più letti di Francia è processato per diffamazione dopo la sua lettera aperta al presidente della Repubblica. Fuori la folla gli è ostile, mentre Dreyfus è ancora prigioniero sull'Isola del Diavolo."
+  }
  },
  {
   "id": "lambire",
@@ -7247,7 +7429,14 @@
     "type": "text",
     "text": "La conferenza ha perso il suo titolo. Il paragrafo ne ha guadagnato uno, *The Man in the Arena*, che Roosevelt non gli ha mai dato. Nel 1974 Richard Nixon lo cita la sera in cui annuncia le dimissioni."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 aprile 1910",
+   "place": "Grande anfiteatro della Sorbona, Parigi",
+   "work": "Citizenship in a Republic",
+   "audience": "Professori, studenti e invitati dell'università",
+   "scene": "L'ex presidente degli Stati Uniti attraversa l'Europa, accolto ovunque con onori ufficiali. A un pubblico di intellettuali spiega che una repubblica dipende dalla qualità dei suoi cittadini comuni più che dalle sue élite."
+  }
  },
  {
   "id": "tronfio",
@@ -7520,7 +7709,14 @@
     "type": "text",
     "text": "Nel 1918 le britanniche sopra i trent'anni ottengono il voto, a certe condizioni. La piena parità con gli uomini diventa legge il 2 luglio 1928. Emmeline Pankhurst era morta il 14 giugno, diciotto giorni prima. In Italia le donne votarono per la prima volta nel 1946."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 novembre 1913",
+   "place": "Parsons Theatre, Hartford, Connecticut",
+   "work": "Freedom or Death",
+   "audience": "Un pubblico americano, sostenitori del voto alle donne",
+   "scene": "La fondatrice delle suffragette britanniche è in America per raccogliere fondi tra una detenzione e l'altra. Deve far capire a persone benpensanti perché delle donne rispettabili spaccano vetrine e rischiano la vita in cella."
+  }
  },
  {
   "id": "indugiare",
@@ -7795,7 +7991,14 @@
     "quote": "« Vencer no es convencer. »",
     "text": "«Vincere non è convincere.» Lettera di Unamuno, dicembre 1936: è così che riassume lui stesso ciò che disse. La frase famosa forse è rifatta, le due parole sono sue."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 ottobre 1936",
+   "place": "Paraninfo dell'Università di Salamanca",
+   "work": "Cerimonia per la Fiesta de la Raza",
+   "audience": "Autorità franchiste, tra cui Carmen Polo e Millán-Astray",
+   "scene": "Il vecchio rettore presiede una festa ufficiale nel cuore della Spagna di Franco, dopo aver ascoltato discorsi che incitano all'odio. Prende la parola senza averlo previsto; la frase è tramandata, perché nessuno ne fece un verbale."
+  }
  },
  {
   "id": "uggioso",
@@ -8081,7 +8284,14 @@
     "type": "text",
     "text": "Il luogo dove parlò ha cambiato nome. Oggi si chiama *August Kranti Maidan*, la spianata della Rivoluzione d'agosto."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 agosto 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Discorso «Quit India»",
+   "audience": "I delegati del Congresso nazionale indiano",
+   "scene": "In piena guerra mondiale il Congresso ha appena deciso di sfidare apertamente l'impero britannico. Gandhi, che sa di poter essere arrestato da un momento all'altro, deve lasciare a milioni di persone un'istruzione che non abbia bisogno di capi."
+  }
  },
  {
   "id": "fievole",
@@ -11054,7 +11264,12 @@
     "type": "text",
     "text": "Quando ti senti perso, ricordati che il poema più grande della lingua comincia proprio così."
    }
-  ]
+  ],
+  "context": {
+   "date": "Primi anni del Trecento",
+   "work": "Commedia, Inferno, canto I, vv. 1-3",
+   "scene": "Bandito da Firenze con una condanna a morte, il poeta vive ospite di signori e corti altrui. In apertura del suo viaggio immaginario mette in scena sé stesso, smarrito e solo, la notte prima del Venerdì santo."
+  }
  },
  {
   "id": "quote-dante-speranza",
@@ -11108,7 +11323,12 @@
     "type": "text",
     "text": "Oggi lo si scrive per scherzo sulle porte degli uffici. Ma rileggilo lentamente: fa ancora paura."
    }
-  ]
+  ],
+  "context": {
+   "date": "Primi anni del Trecento",
+   "work": "Commedia, Inferno, canto III, vv. 1-9",
+   "scene": "Il pellegrino ha appena accettato di seguire Virgilio e non ha ancora visto nessun dannato. Prima di varcare la soglia si ferma davanti a una scritta di cui non capisce il senso, e la sua guida lo prende per mano."
+  }
  },
  {
   "id": "quote-dante-canoscenza",
@@ -11162,7 +11382,13 @@
     "type": "text",
     "text": "Per motivare qualcuno, non dirgli cosa fare: ricordagli chi è."
    }
-  ]
+  ],
+  "context": {
+   "date": "Primi anni del Trecento",
+   "work": "Commedia, Inferno, canto XXVI, vv. 118-120",
+   "audience": "Nel racconto, i compagni dell'ultima navigazione",
+   "scene": "Nell'ottava bolgia l'eroe di Itaca, chiuso in una lingua di fuoco, racconta a Virgilio come morì. Con una sola nave e un equipaggio invecchiato era arrivato al limite del mondo permesso, e doveva convincerlo a proseguire."
+  }
  },
  {
   "id": "quote-machiavelli-fine",
@@ -11216,7 +11442,14 @@
     "type": "text",
     "text": "Prima di dare del «machiavellico» a qualcuno, leggi il capitolo XVIII. È più sottile."
    }
-  ]
+  ],
+  "context": {
+   "date": "1513, pubblicato nel 1532",
+   "place": "Sant'Andrea in Percussina, presso Firenze",
+   "work": "Il Principe, capitolo XVIII",
+   "audience": "Opera dedicata a Lorenzo di Piero de' Medici",
+   "scene": "L'ex segretario fiorentino, senza più incarichi, mette per iscritto ciò che ha imparato in quattordici anni di missioni. La massima che gli si attribuisce è apocrifa: qui si indica il capitolo da cui è stata ricavata."
+  }
  },
  {
   "id": "quote-manzoni-lago",
@@ -11270,7 +11503,12 @@
     "type": "text",
     "text": "Per cominciare una storia, prova a partire da lontano e avvicinarti lentamente ai personaggi."
    }
-  ]
+  ],
+  "context": {
+   "date": "1840-1842 (prima edizione 1827)",
+   "work": "I promessi sposi, capitolo I",
+   "scene": "Già famoso in tutta Europa, lo scrittore milanese ripubblica il suo romanzo in una lingua rinnovata, vicina al fiorentino vivo. L'apertura situa la vicenda nel 1628, in una Lombardia sotto dominio spagnolo."
+  }
  },
  {
   "id": "quote-manzoni-carneade",
@@ -11324,7 +11562,12 @@
     "type": "text",
     "text": "La prossima volta che incontri un nome ignoto, puoi dirlo così. Poi però cercalo."
    }
-  ]
+  ],
+  "context": {
+   "date": "1840-1842 (prima edizione 1827)",
+   "work": "I promessi sposi, capitolo VIII",
+   "scene": "È la notte in cui Renzo e Lucia tentano di sposarsi di sorpresa, davanti a un curato che ha paura di celebrare le nozze. Lui non sospetta nulla e legge tranquillo, mentre i due promessi sono già alla sua porta."
+  }
  },
  {
   "id": "quote-leopardi-infinito",
@@ -11378,7 +11621,13 @@
     "type": "text",
     "text": "Quando qualcosa ti limita, prova a usarlo come Leopardi: come trampolino per immaginare."
    }
-  ]
+  ],
+  "context": {
+   "date": "1819",
+   "place": "Recanati, Marche",
+   "work": "L'infinito, in Canti",
+   "scene": "In quell'anno il giovane conte ha tentato di fuggire dalla casa paterna, ed è stato scoperto. Una malattia agli occhi gli impedisce a lungo di leggere, e la collina dietro casa diventa il suo spazio di libertà."
+  }
  },
  {
   "id": "quote-lampedusa-cambi",
@@ -11431,7 +11680,13 @@
     "type": "text",
     "text": "Quando ti promettono un grande cambiamento, chiediti cosa resterà uguale."
    }
-  ]
+  ],
+  "context": {
+   "date": "1958, postumo",
+   "work": "Il Gattopardo, parte I",
+   "audience": "Nel romanzo, lo zio don Fabrizio, principe di Salina",
+   "scene": "L'autore, ultimo principe della sua casata, racconta l'arrivo dell'Unità in Sicilia attraverso una famiglia nobile. Nel maggio 1860 il giovane Tancredi saluta lo zio prima di unirsi ai ribelli, e gli spiega in una frase la sua scelta."
+  }
  },
  {
   "id": "quote-galileo-muove",
@@ -11485,7 +11740,14 @@
     "type": "text",
     "text": "Il *pur* è decisivo: anche dopo tutto, nonostante tutto. Una sola sillaba può valere un'intera ribellione."
    }
-  ]
+  ],
+  "context": {
+   "date": "22 giugno 1633 secondo la leggenda; 1757 a stampa",
+   "place": "Santa Maria sopra Minerva, Roma",
+   "work": "Giuseppe Baretti, The Italian Library, 1757",
+   "audience": "I cardinali del Sant'Uffizio",
+   "scene": "Vecchio e malato, lo scienziato più celebre d'Europa legge in ginocchio un'abiura preparata dai giudici. Le parole di sfida che gli si attribuiscono sono quasi certamente apocrife: a stamparle fu Baretti, oltre un secolo dopo."
+  }
  },
  {
   "id": "quote-garibaldi-obbedisco",
@@ -11539,7 +11801,14 @@
     "type": "text",
     "text": "A volte la risposta più forte è la più corta. Togli tutto, lascia il verbo."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 agosto 1866",
+   "place": "Bezzecca, Trentino",
+   "work": "Telegramma al generale La Marmora",
+   "audience": "Alfonso La Marmora, capo dell'esercito italiano",
+   "scene": "I volontari di Garibaldi sono gli unici italiani ad avanzare in una guerra segnata dalle sconfitte di Custoza e Lissa. Trento sembra vicina, quando arriva l'ordine di ritirarsi perché si sta trattando con l'Austria."
+  }
  },
  {
   "id": "quote-ungaretti-immenso",
@@ -11593,7 +11862,13 @@
     "type": "text",
     "text": "Prova a riassumere un'emozione in quattro parole. È più difficile che scriverne quattrocento."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 gennaio 1917",
+   "place": "Santa Maria la Longa, Friuli",
+   "work": "Mattina, in L'Allegria",
+   "scene": "Il fante Ungaretti è a riposo nelle retrovie, dopo mesi di trincea tra fango e compagni morti. In una mattina d'inverno, vicino al fronte ma per un momento al sicuro, annota l'effetto della luce."
+  }
  },
  {
   "id": "quote-quasimodo-sera",
@@ -11646,7 +11921,13 @@
     "type": "text",
     "text": "Quando scrivi, lascia che la lunghezza delle frasi imiti ciò che raccontano."
    }
-  ]
+  ],
+  "context": {
+   "date": "1930",
+   "place": "Firenze, edizioni di Solaria",
+   "work": "Ed è subito sera, da Acque e terre",
+   "scene": "Geometra del Genio civile lontano dalla sua isola, il poeta esordisce nella cerchia fiorentina di Solaria. I tre versi chiudevano una poesia più lunga, Solitudini; li isolò lui stesso, e nel 1942 diedero il titolo a una raccolta."
+  }
  },
  {
   "id": "quote-medici-giovinezza",
@@ -11700,7 +11981,14 @@
     "type": "text",
     "text": "Lorenzo morì nel 1492, a quarantatré anni. Due anni dopo, i Medici furono cacciati da Firenze. Il domani, davvero, non era certo."
    }
-  ]
+  ],
+  "context": {
+   "date": "1490 circa",
+   "place": "Firenze",
+   "work": "Canzona di Bacco, nei Canti carnascialeschi",
+   "audience": "I fiorentini in festa per il carnevale",
+   "scene": "Il signore di fatto della città organizza cortei di carri e maschere, e ne scrive lui stesso i versi. Soffre già della gotta che lo ucciderà, mentre per le strade i canti celebrano un dio del vino giovane e innamorato."
+  }
  },
  {
   "id": "quote-dazeglio-italiani",
@@ -11754,7 +12042,12 @@
     "type": "text",
     "text": "Le citazioni migliorano viaggiando. Quando puoi, risali all'originale."
    }
-  ]
+  ],
+  "context": {
+   "date": "1867, postumo",
+   "work": "I miei ricordi, prefazione",
+   "scene": "Dopo una vita tra pittura, romanzi e governo, d'Azeglio guarda con distacco il Paese appena unito e il carattere dei suoi abitanti. Morì nel 1866 senza finire le memorie; la formula celebre gli è attribuita, ma rielabora il suo testo."
+  }
  },
  {
   "id": "quote-cicerone-tempora",
@@ -11808,7 +12101,14 @@
     "type": "text",
     "text": "Oggi la si usa con ironia, per i piccoli scandali. Ma ricordati che fu detta davanti a un uomo che voleva incendiare Roma."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 novembre 63 a.C.",
+   "place": "Tempio di Giove Statore, Roma",
+   "work": "Prima Catilinaria, I, 2",
+   "audience": "I senatori, con Catilina seduto tra loro",
+   "scene": "Il console ha informatori tra i congiurati e sa dove si sono riuniti la notte precedente. Il Senato gli ha già dato poteri straordinari, ma l'uomo che accusa siede ancora libero in aula, e questo lo scandalizza."
+  }
  },
  {
   "id": "quote-gramsci-pessimismo",
@@ -11862,7 +12162,14 @@
     "type": "text",
     "text": "Quando affronti qualcosa di difficile, separa ciò che pensi da ciò che fai. Possono avere umori diversi."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 dicembre 1929",
+   "place": "Carcere di Turi, Bari",
+   "work": "Lettere dal carcere",
+   "audience": "Il fratello Carlo",
+   "scene": "Condannato a più di vent'anni dal Tribunale speciale fascista, Gramsci ha ottenuto da poco il permesso di scrivere in cella. Al fratello, che teme per il suo morale, spiega come resiste alla prigione e alla malattia."
+  }
  },
  {
   "id": "quote-calvino-inferno",
@@ -11916,7 +12223,13 @@
     "type": "text",
     "text": "Oggi, cerca una cosa che non è inferno, e dalle un po' di spazio."
    }
-  ]
+  ],
+  "context": {
+   "date": "1972",
+   "work": "Le città invisibili, pagina finale",
+   "audience": "Nel libro, l'imperatore Kublai Khan",
+   "scene": "Calvino vive a Parigi e immagina un viaggiatore che descrive a un sovrano le città del suo impero. Alla fine l'atlante mostra anche i luoghi da incubo, e l'imperatore si chiede se valga la pena continuare a cercare."
+  }
  },
  {
   "id": "quote-levi-uomo",
@@ -11970,7 +12283,14 @@
     "type": "text",
     "text": "Alcuni testi si leggono per capire. Questo si legge per non dimenticare."
    }
-  ]
+  ],
+  "context": {
+   "date": "1947",
+   "place": "Torino, editore De Silva",
+   "work": "Shemà, in apertura di Se questo è un uomo",
+   "audience": "Chi legge, al riparo nella propria casa",
+   "scene": "Tornato da poco, il giovane chimico scrive ovunque, in treno e in laboratorio, ciò che ha visto nel Lager. Mette dei versi prima della testimonianza e riprende la forma di una preghiera, in un Paese che preferisce voltare pagina."
+  }
  },
  {
   "id": "quote-cesare-alea",
@@ -12024,7 +12344,14 @@
     "type": "text",
     "text": "Quando devi decidere, chiediti se stai lanciando un dado o se puoi ancora riprenderlo."
    }
-  ]
+  ],
+  "context": {
+   "date": "Gennaio del 49 a.C.",
+   "place": "Riva del Rubicone, al confine dell'Italia",
+   "work": "Svetonio, Vite dei Cesari, Cesare, 32",
+   "audience": "I soldati della sua legione",
+   "scene": "Il Senato ha intimato al conquistatore delle Gallie di lasciare il comando, e tornare a Roma da privato significa un processo. La frase è riferita più di un secolo dopo, da Svetonio in latino e da Plutarco in greco."
+  }
  },
  {
   "id": "quote-montale-parola",
@@ -12078,7 +12405,14 @@
     "type": "text",
     "text": "Quando non sai cosa vuoi, comincia da ciò che non vuoi. È già una risposta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1925",
+   "place": "Torino, Piero Gobetti editore",
+   "work": "Non chiederci la parola, in Ossi di seppia",
+   "audience": "Un lettore che aspetta certezze",
+   "scene": "Il poeta non ha ancora trent'anni e pubblica con Gobetti, un editore antifascista perseguitato dal regime. In un tempo di proclami e di oratori sicuri di sé, deve dire che cosa può ancora promettere un poeta."
+  }
  },
  {
   "id": "foscolo-storie",
@@ -12133,7 +12467,14 @@
     "text": "La frase è diventata un motto dell'insegnamento della storia in Italia. ==Il Risorgimento la leggerà come un invito all'unità.==",
     "note": "Ugo Foscolo morì nel 1827: il testo è di pubblico dominio."
    }
-  ]
+  ],
+  "context": {
+   "date": "22 gennaio 1809",
+   "place": "Università di Pavia",
+   "work": "Dell'origine e dell'ufficio della letteratura",
+   "audience": "Studenti, professori e pubblico della prolusione",
+   "scene": "Poeta e ufficiale dell'esercito napoleonico, Foscolo sale sulla cattedra che era stata di Vincenzo Monti. Si è rifiutato di inserire l'elogio dell'imperatore che ci si aspettava, e parla ai giovani di un Paese che politicamente non esiste."
+  }
  },
  {
   "id": "vittorioemanuele-grido",
@@ -12184,7 +12525,14 @@
     "text": "«Il grido di dolore» è rimasta un'espressione comune per indicare un appello disperato.",
     "note": "Vittorio Emanuele II morì nel 1878: il testo è di pubblico dominio."
    }
-  ]
+  ],
+  "context": {
+   "date": "10 gennaio 1859",
+   "place": "Parlamento subalpino, Torino",
+   "work": "Discorso della Corona",
+   "audience": "Senatori e deputati del Regno di Sardegna",
+   "scene": "Il re di un piccolo Stato apre la sessione parlamentare mentre le cancellerie d'Europa pesano ogni sua sillaba. Vuole far capire agli italiani che è pronto alla guerra, senza dare all'Austria il diritto di chiamarlo aggressore."
+  }
  },
  {
   "id": "mazzini-doveri",
@@ -12235,7 +12583,13 @@
     "text": "Mazzini morì a Pisa nel 1872, sotto falso nome, ancora ricercato dalla polizia del regno che aveva contribuito a creare.",
     "note": "Giuseppe Mazzini morì nel 1872: il testo è di pubblico dominio."
    }
-  ]
+  ],
+  "context": {
+   "date": "1860",
+   "work": "Dei doveri dell'uomo, capitolo V",
+   "audience": "Gli operai italiani, a cui il libro è dedicato",
+   "scene": "In esilio da quasi trent'anni, Mazzini ha tenuto a Londra una scuola gratuita per i lavoratori italiani immigrati. Raccoglie in volume le sue lezioni e vuole convincerli che la questione nazionale riguarda anche la loro miseria."
+  }
  },
  {
   "id": "cavour-roma",
@@ -12290,7 +12644,14 @@
     "text": "La formula «libera Chiesa in libero Stato» aveva precedenti francesi, ma è Cavour che l'ha resa celebre.",
     "note": "Camillo Benso di Cavour morì nel 1861: il testo è di pubblico dominio."
    }
-  ]
+  ],
+  "context": {
+   "date": "25 e 27 marzo 1861",
+   "place": "Camera dei deputati, Palazzo Carignano, Torino",
+   "work": "Discorsi su Roma capitale",
+   "audience": "I deputati del primo Parlamento italiano",
+   "scene": "Primo capo del governo dell'Italia unita da pochi giorni, Cavour deve frenare chi vuole marciare subito sulla città del papa. Cerca una formula che rassicuri insieme i cattolici e Napoleone III, dopo contatti segreti con la Santa Sede."
+  }
  },
  {
   "id": "matteotti-1924",
@@ -12349,7 +12710,14 @@
     "text": "Oggi a Matteotti sono intitolate strade e piazze in quasi ogni città d'Italia.",
     "note": "Giacomo Matteotti morì nel 1924. La frase finale è una testimonianza dei compagni, non un passo verbalizzato."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 maggio 1924",
+   "place": "Camera dei deputati, Montecitorio, Roma",
+   "work": "Discorso contro la convalida delle elezioni",
+   "audience": "Una Camera a maggioranza fascista, Mussolini presente",
+   "scene": "A trentanove anni, il segretario dei socialisti unitari è già stato aggredito più volte dagli squadristi. Denuncia i brogli tra urla e minacce; la frase finale non è a verbale, la riferirono i compagni di partito."
+  }
  },
  {
   "id": "calamandrei-costituzione",
@@ -12401,7 +12769,14 @@
     "text": "Calamandrei morì l'anno seguente, nel 1956. ==Il discorso, registrato, è ancora ascoltato nelle scuole italiane.==",
     "note": "Piero Calamandrei morì nel 1956: si citano solo brevi estratti."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 gennaio 1955",
+   "place": "Società Umanitaria, Milano",
+   "work": "Discorso sulla Costituzione",
+   "audience": "Studenti universitari e medi",
+   "scene": "Giurista e padre costituente, Calamandrei vede che molte promesse della Carta sono rimaste sulla pagina: a sette anni dalla sua entrata in vigore, la Corte costituzionale non funziona ancora. Affida a dei ventenni ciò che la sua generazione ha conquistato."
+  }
  },
  {
   "id": "giovanni23-luna",
@@ -12453,7 +12828,14 @@
     "text": "Giovanni XXIII morì l'anno seguente, nel 1963. ==È stato proclamato santo nel 2014.==",
     "note": "Si citano solo brevi estratti."
    }
-  ]
+  ],
+  "context": {
+   "date": "11 ottobre 1962, sera",
+   "place": "Finestra del Palazzo Apostolico, piazza San Pietro",
+   "work": "Discorso della luna",
+   "audience": "I fedeli della fiaccolata riuniti in piazza",
+   "scene": "In mattinata il papa ha inaugurato il primo concilio da quasi un secolo, con una lunga cerimonia in latino. Da poche settimane sa di essere gravemente malato; a sera la piazza piena di luci lo chiama, e lui improvvisa."
+  }
  },
  {
   "id": "pertini-arsenali",
@@ -12504,7 +12886,14 @@
     "text": "Sandro Pertini morì nel 1990.",
     "note": "Si citano solo brevi estratti."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 luglio 1978",
+   "place": "Montecitorio, Roma",
+   "work": "Messaggio di insediamento alle Camere",
+   "audience": "Deputati e senatori in seduta comune",
+   "scene": "A ottantun anni l'antico prigioniero del fascismo giura come capo dello Stato, dopo le dimissioni di Giovanni Leone. Il Paese è scosso dal terrorismo e il mondo dalla corsa agli armamenti, e lui parla da militante prima che da notabile."
+  }
  },
  {
   "id": "quote-dante-amor",
@@ -12550,7 +12939,13 @@
     "type": "text",
     "text": "Alla fine del racconto Dante sviene per la pietà, «come corpo morto cade»."
    }
-  ]
+  ],
+  "context": {
+   "date": "Primi anni del Trecento",
+   "work": "Commedia, Inferno, canto V, vv. 103-105",
+   "audience": "Nel racconto, Dante e Virgilio",
+   "scene": "Nel secondo cerchio il vento si placa un momento, e una donna di Romagna risponde a chi le ha chiesto la sua storia. Parla con le parole della poesia cortese, la stessa che l'autore aveva scritto da giovane."
+  }
  },
  {
   "id": "quote-dante-serva",
@@ -12592,7 +12987,12 @@
     "type": "text",
     "text": "==È una delle prime volte che un poeta parla dell'Italia come di un tutto.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "Primi decenni del Trecento",
+   "work": "Commedia, Purgatorio, canto VI, vv. 76-78",
+   "scene": "Esule, il poeta ha visto da vicino le guerre tra guelfi e ghibellini e un potere imperiale assente. L'incontro di due anime nate nella stessa città fa scattare un'invettiva in cui parla in prima persona, fuori dal racconto."
+  }
  },
  {
   "id": "quote-petrarca-pace",
@@ -12638,7 +13038,13 @@
     "type": "text",
     "text": "Per tre secoli, poeti di tutta Europa hanno imitato questo modello: lo si chiama petrarchismo."
    }
-  ]
+  ],
+  "context": {
+   "date": "Metà del Trecento",
+   "work": "Canzoniere, sonetto 134",
+   "audience": "Laura, la donna amata",
+   "scene": "Petrarca vive a lungo in Provenza, dove si è innamorato di una donna che non lo ricambia. Per decenni riscrive e ordina le sue poesie in volgare, cercando la forma esatta per un sentimento che non trova riposo."
+  }
  },
  {
   "id": "quote-machiavelli-temuto",
@@ -12684,7 +13090,14 @@
     "type": "text",
     "text": "Il libro, pubblicato nel 1532 dopo la morte dell'autore, fu messo all'Indice dalla Chiesa nel 1559."
    }
-  ]
+  ],
+  "context": {
+   "date": "1513, pubblicato nel 1532",
+   "place": "Sant'Andrea in Percussina, presso Firenze",
+   "work": "Il Principe, capitolo XVII",
+   "audience": "Opera dedicata a Lorenzo di Piero de' Medici",
+   "scene": "Di giorno litiga all'osteria, la sera si veste bene e legge gli antichi: così racconta il suo esilio in campagna a un amico. Spera che questo piccolo trattato convinca i nuovi padroni di Firenze a ridargli un lavoro."
+  }
  },
  {
   "id": "quote-galileo-libro",
@@ -12726,7 +13139,14 @@
     "type": "text",
     "text": "Dieci anni dopo, nel 1633, Galileo fu condannato dall'Inquisizione per aver sostenuto il moto della Terra."
    }
-  ]
+  ],
+  "context": {
+   "date": "1623",
+   "place": "Roma, stampato per l'Accademia dei Lincei",
+   "work": "Il Saggiatore, capitolo 6",
+   "audience": "Lettera a Virginio Cesarini, contro Orazio Grassi",
+   "scene": "Matematico del granduca di Toscana, Galileo è già stato ammonito per le sue idee su Copernico. Il nuovo papa Urbano VIII gli è favorevole, e lui ne approfitta per difendere un modo di studiare la natura senza appoggiarsi alle autorità."
+  }
  },
  {
   "id": "quote-ariosto-donne",
@@ -12768,7 +13188,14 @@
     "type": "text",
     "text": "L'ironia è costante: Ariosto ama i suoi cavalieri, ma sorride delle loro follie."
    }
-  ]
+  ],
+  "context": {
+   "date": "1532 (prima edizione 1516)",
+   "place": "Ferrara",
+   "work": "Orlando furioso, canto I, ottava 1",
+   "audience": "Opera dedicata al cardinale Ippolito d'Este",
+   "scene": "Funzionario e diplomatico al servizio di una corte che ama i romanzi cavallereschi, Ariosto riprende una storia lasciata interrotta da Boiardo. La ritoccherà per tutta la vita, limandone la lingua fino all'ultima edizione."
+  }
  },
  {
   "id": "quote-alfieri-volli",
@@ -12814,7 +13241,14 @@
     "type": "text",
     "text": "Scrisse una ventina di tragedie. A scuola, la frase si cita ancora come motto della forza di volontà."
    }
-  ]
+  ],
+  "context": {
+   "date": "6 settembre 1783",
+   "place": "Siena",
+   "work": "Risposta a Ranieri de' Calzabigi",
+   "audience": "Ranieri de' Calzabigi, letterato e librettista",
+   "scene": "Il conte piemontese ha appena fatto stampare le sue prime tragedie, e un critico autorevole gli ha scritto lodi e riserve. Nella risposta racconta come ha imparato da adulto il mestiere e la lingua in cui scrive."
+  }
  },
  {
   "id": "quote-beccaria-pena",
@@ -12856,7 +13290,13 @@
     "type": "text",
     "text": "Il libro è tradotto in francese, letto da Voltaire e da Caterina II di Russia. Nel 1786 il Granducato di Toscana è tra i primi Stati al mondo ad abolire la pena di morte."
    }
-  ]
+  ],
+  "context": {
+   "date": "1764",
+   "place": "Scritto a Milano, stampato a Livorno",
+   "work": "Dei delitti e delle pene, Della pena di morte",
+   "scene": "A ventisei anni il giovane marchese attacca un sistema in cui si tortura per ottenere confessioni e si giustizia in piazza. Il rischio è serio, e il libro esce anonimo e lontano dalla sua città."
+  }
  },
  {
   "id": "quote-foscolo-sepolcri",
@@ -12898,7 +13338,14 @@
     "type": "text",
     "text": "Foscolo pensa alla chiesa di Santa Croce a Firenze, dove sono sepolti Machiavelli, Michelangelo, Galileo. Anche lui vi è sepolto dal 1871."
    }
-  ]
+  ],
+  "context": {
+   "date": "1807",
+   "place": "Brescia, stampato da Bettoni",
+   "work": "Dei Sepolcri, vv. 151-152",
+   "audience": "L'amico poeta Ippolito Pindemonte",
+   "scene": "Una legge napoleonica sui cimiteri ha acceso la discussione tra i due amici, e Foscolo la trasforma in poesia civile. Non crede in un aldilà, e si chiede che cosa possa salvare gli uomini dall'oblio."
+  }
  },
  {
   "id": "quote-leopardi-silvia",
@@ -12944,7 +13391,14 @@
     "type": "text",
     "text": "È uno dei testi più studiati nelle scuole italiane."
    }
-  ]
+  ],
+  "context": {
+   "date": "Aprile 1828",
+   "place": "Pisa",
+   "work": "A Silvia, in Canti",
+   "audience": "Silvia, una ragazza morta giovane",
+   "scene": "L'inverno mite di Pisa ha ridato energia al poeta, che torna ai versi dopo anni quasi tutti di prosa. Scrive alla sorella di aver ritrovato il cuore di un tempo, e ripensa alla casa paterna e a chi vi ha conosciuto."
+  }
  },
  {
   "id": "quote-manzoni-sventurata",
@@ -12990,7 +13444,12 @@
     "type": "text",
     "text": "È un esempio celebre di **reticenza**: dire meno per far capire di più."
    }
-  ]
+  ],
+  "context": {
+   "date": "1827; edizione definitiva 1840-1842",
+   "work": "I promessi sposi, capitolo X",
+   "scene": "Manzoni si ispira a un caso vero del Seicento, quello di suor Virginia de Leyva. Nella prima stesura aveva raccontato la relazione della monaca per molte pagine; per il romanzo stampato taglia quasi tutto."
+  }
  },
  {
   "id": "quote-pascoli-aquilone",
@@ -13032,7 +13491,12 @@
     "type": "text",
     "text": "Il poemetto finisce con la morte di un compagno di scuola, morto bambino."
    }
-  ]
+  ],
+  "context": {
+   "date": "1900",
+   "work": "L'aquilone, in Poemetti (poi Primi poemetti)",
+   "scene": "Professore ormai adulto e segnato dai lutti familiari, Pascoli vive in una terra lontana dal suo paese. Un'aria di primavera anticipata lo riporta di colpo al collegio degli Scolopi, tra i compagni di allora."
+  }
  },
  {
   "id": "quote-dannunzio-pioggia",
@@ -13078,7 +13542,14 @@
     "type": "text",
     "text": "Eugenio Montale scherzerà su questa poesia; generazioni di studenti l'hanno imparata a memoria."
    }
-  ]
+  ],
+  "context": {
+   "date": "1903",
+   "place": "Versilia, Toscana",
+   "work": "La pioggia nel pineto, in Alcyone",
+   "audience": "Ermione, nome poetico di Eleonora Duse",
+   "scene": "All'apice della fama, D'Annunzio trascorre le estati sulla costa toscana con la grande attrice, sua compagna. Dedica a quei mesi un intero libro di versi, come il diario di una vacanza che diventa mito."
+  }
  },
  {
   "id": "quote-pirandello-cosi",
@@ -13124,7 +13595,14 @@
     "type": "text",
     "text": "Il titolo stesso è un'**ironia**: «così è» afferma, «se vi pare» ritira l'affermazione. Pirandello ricevette il premio Nobel nel 1934."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 giugno 1917",
+   "place": "Teatro Olimpia, Milano",
+   "work": "Così è (se vi pare), atto III, ultima scena",
+   "audience": "In scena, i notabili di una città di provincia",
+   "scene": "Pirandello ricava la commedia da una sua novella, mentre l'Italia è in guerra e la moglie soffre di una grave malattia mentale. Sul palco una piccola società pretende di sapere chi mente, e convoca l'unica persona che può dirlo."
+  }
  },
  {
   "id": "quote-svevo-originale",
@@ -13166,7 +13644,13 @@
     "type": "text",
     "text": "Il romanzo fu riconosciuto in Francia prima che in Italia, grazie anche all'amico James Joyce, che aveva insegnato inglese a Svevo a Trieste."
    }
-  ]
+  ],
+  "context": {
+   "date": "1923",
+   "place": "Trieste; stampato a Bologna da Cappelli",
+   "work": "La coscienza di Zeno",
+   "scene": "Dopo due romanzi ignorati, Svevo aveva quasi smesso di pubblicare per venticinque anni e lavorava nell'azienda della famiglia della moglie. A sessantun anni ci riprova, con un narratore che si confessa e mente al suo psicoanalista."
+  }
  },
  {
   "id": "quote-collodi-legno",
@@ -13208,7 +13692,14 @@
     "type": "text",
     "text": "*Pinocchio* è uno dei libri più tradotti al mondo."
    }
-  ]
+  ],
+  "context": {
+   "date": "Luglio 1881, a puntate; in volume nel 1883",
+   "place": "Roma, Giornale per i bambini",
+   "work": "Le avventure di Pinocchio, capitolo I",
+   "audience": "I piccoli lettori del giornale",
+   "scene": "Giornalista fiorentino, Collodi manda alla redazione i primi capitoli definendoli una bambinata. L'Italia unita ha appena reso obbligatoria la scuola elementare e cerca storie per una nuova generazione di lettori."
+  }
  },
  {
   "id": "quote-pavese-morte",
@@ -13254,7 +13745,13 @@
     "type": "text",
     "text": "Sulla prima pagina di una copia dei suoi *Dialoghi con Leucò*, trovata nella stanza, aveva scritto: «Non fate troppi pettegolezzi»."
    }
-  ]
+  ],
+  "context": {
+   "date": "22 marzo 1950, pubblicata nel 1951",
+   "work": "Verrà la morte e avrà i tuoi occhi",
+   "audience": "L'attrice americana Constance Dowling",
+   "scene": "Affermato come scrittore e colonna della casa editrice Einaudi, Pavese attraversa una crisi profonda dopo la partenza di lei. Scrive poche poesie, alcune in inglese, che gli amici troveranno tra le sue carte."
+  }
  },
  {
   "id": "quote-eco-rosa",
@@ -13300,7 +13797,13 @@
     "type": "text",
     "text": "Eco spiegò di aver scelto il titolo proprio perché la rosa ha così tanti significati da non averne più nessuno."
    }
-  ]
+  ],
+  "context": {
+   "date": "1980",
+   "place": "Milano, Bompiani",
+   "work": "Il nome della rosa, ultima riga",
+   "scene": "Il narratore, Adso da Melk, è ormai un vecchio monaco che ricorda i fatti vissuti da novizio. Ha raccolto i frammenti di una biblioteca perduta, e posa la penna con un verso preso da un autore medievale."
+  }
  },
  {
   "id": "quote-francesco-cantico",
@@ -13346,7 +13849,13 @@
     "type": "text",
     "text": "Nel 2015 papa Francesco ha intitolato «Laudato si'» la sua enciclica sull'ambiente."
    }
-  ]
+  ],
+  "context": {
+   "date": "1225 circa",
+   "place": "San Damiano, Assisi, secondo la tradizione",
+   "work": "Cantico delle creature",
+   "scene": "Sofferente e tormentato dalla luce, Francesco sarebbe stato ospitato in una capanna accanto al convento di Chiara. Sceglie la lingua di tutti invece del latino, perché i suoi frati possano cantare la lode per le strade."
+  }
  },
  {
   "id": "quote-michelangelo-angelo",
@@ -13392,6 +13901,12 @@
     "type": "text",
     "text": "Molti dei suoi *Prigioni*, figure che sembrano uscire dal blocco grezzo, sono rimasti incompiuti. Sembrano illustrare proprio quel sonetto."
    }
-  ]
+  ],
+  "context": {
+   "date": "1540 circa",
+   "work": "Rime, 151",
+   "audience": "La marchesa Vittoria Colonna",
+   "scene": "Ormai sessantenne e celebrato in tutta Europa, lo scultore scambia versi e lettere con una poetessa che ammira. La frase sull'angelo è apocrifa; il sonetto, commentato in pubblico già quando era in vita, è invece autentico."
+  }
  }
 ]

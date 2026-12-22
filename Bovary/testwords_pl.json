@@ -27,71 +27,196 @@
  {
   "word": "Lakoniczny",
   "level": 1,
-  "definition": "Zwięzły, wyrażony bardzo niewieloma słowami.",
-  "etymology": "Od Lakonii, krainy wokół Sparty.",
-  "story": "Filip Macedoński zagroził Sparcie: „Jeśli wkroczę do Lakonii, zrównam wasze miasto z ziemią”. Spartanie odpowiedzieli jednym słowem: „Jeśli”."
+  "definition": "Bardzo zwięzły: mówi wszystko, co trzeba, w kilku słowach i bez ozdobników.",
+  "etymology": "Z greckiego lakonikós, „lakoński”. Lakonia to kraina, której stolicą była Sparta, a Spartanie słynęli z tego, że mówią mało i celnie.",
+  "story": "W IV wieku p.n.e. Filip Macedoński, ojciec Aleksandra Wielkiego, zagroził Sparcie: „Jeśli wkroczę do Lakonii, zrównam wasze miasto z ziemią”. Spartanie odpisali jednym słowem: „Jeśli”. Tę anegdotę przekazał Plutarch.",
+  "example": "Na trzy strony moich pytań szef odpisał lakonicznie: „Zgoda”.",
+  "tip": "Lakoniczna jest wypowiedź: odpowiedź, notatka, komunikat. To nie zarzut, ale bywa, że „zbyt lakoniczny” znaczy: za mało wyjaśnił."
  },
  {
   "word": "Małoduszny",
   "level": 1,
-  "definition": "Pozbawiony odwagi i wielkoduszności.",
-  "etymology": "Kalka łacińskiego pusillanimis: „mały” i „dusza”.",
-  "story": "Dosłownie „o małej duszy”: dokładne przeciwieństwo wielkodusznego."
+  "definition": "Taki, któremu brakuje odwagi i szerokiego gestu: tchórzliwy, małostkowy, niezdolny przebaczyć.",
+  "etymology": "Od „mały” i „dusza”. Tak samo zbudowane są grecki oligópsychos i łaciński pusillanimis, dosłownie „o małym duchu”.",
+  "story": "W „Etyce nikomachejskiej”, spisanej w IV wieku p.n.e., Arystoteles ustawia ludzi na skali. Na szczycie stoi wielkoduszny, który wie, że zasługuje na wiele. Na dole małoduszny: mógłby dokonać czegoś dużego, ale sam sobie tego odmawia i się wycofuje.",
+  "parts": [
+   {
+    "word": "mały",
+    "note": "Tu nie o wzroście, lecz o skali: mało odwagi, mało hojności."
+   },
+   {
+    "word": "dusza",
+    "note": "Dawniej siedziba charakteru, zwłaszcza męstwa. Stąd też „wielkoduszny”, dokładne przeciwieństwo."
+   }
+  ],
+  "join": "+",
+  "example": "Odmówić przeprosin, gdy wszyscy znali prawdę, było po prostu małoduszne.",
+  "tip": "Małoduszny może być człowiek, ale też gest, decyzja albo milczenie. Rzeczownik brzmi „małoduszność”. To słowo poważne, raczej z eseju niż z podwórka."
  },
  {
   "word": "Niewysłowiony",
   "level": 1,
-  "definition": "Zbyt wielki lub piękny, by dało się go wyrazić słowami.",
-  "etymology": "Kalka łacińskiego ineffabilis, „którego nie można wypowiedzieć”.",
-  "story": "Najpierw mówiono tak o imieniu Boga, którego nie wolno było wymawiać."
+  "definition": "Tak wielki, piękny albo silny, że nie da się go oddać słowami.",
+  "etymology": "Od dawnego „wysłowić”, czyli wyrazić słowami, z przeczeniem „nie-”. Tak samo zbudowane jest łacińskie ineffabilis, „którego nie można wypowiedzieć”.",
+  "story": "Według żydowskiej tradycji imię Boga wymawiał tylko arcykapłan, raz w roku, w Świątyni Jerozolimskiej, w dniu Jom Kippur. Wszyscy inni zastępowali je słowem „Pan”. Pisano cztery litery, których nie czytało się na głos: imię niewysłowione w sensie dosłownym.",
+  "parts": [
+   {
+    "word": "nie-",
+    "note": "Przeczenie: to się nie uda."
+   },
+   {
+    "word": "wysłowić",
+    "note": "Ubrać w słowa. W środku siedzi „słowo”, tak jak w „wysłowić się”."
+   }
+  ],
+  "join": "+",
+  "example": "Patrzyła na śpiące dziecko z niewysłowioną czułością.",
+  "tip": "Łączy się z uczuciami: radość, żal, ulga, czułość. O zwykłych rzeczach zabrzmi przesadnie. Bliski krewny to przysłówek „niewymownie”."
  },
  {
   "word": "Sykofant",
   "level": 1,
-  "definition": "Pochlebca, donosiciel.",
-  "etymology": "Z greckiego sykophántes, „ten, kto pokazuje figę”.",
-  "story": "W Atenach był to zawodowy donosiciel. Dlaczego figa? Spierali się o to już sami Grecy."
+  "definition": "Donosiciel, który oskarża innych dla zysku, a także służalczy pochlebca.",
+  "etymology": "Z greckiego sykophántes, dosłownie „ten, kto pokazuje figę”. Skąd figa, nie wiadomo: spierali się o to już starożytni.",
+  "story": "Ateny w V wieku p.n.e. nie mają prokuratora: oskarżyć może każdy obywatel, a za wygraną bywa nagroda. Niektórzy robią z tego zawód i szantażują bogatych. Arystofanes mści się na nich w komedii „Acharnejczycy”: donosiciela pakują tam jak garnek i sprzedają na wywóz.",
+  "parts": [
+   {
+    "word": "sýkon",
+    "note": "Po grecku „figa”, owoc, z którego słynęły okolice Aten."
+   },
+   {
+    "word": "phaínein",
+    "note": "Po grecku „pokazywać, ujawniać”. Stąd też „fenomen” i „epifania”."
+   }
+  ],
+  "join": "+",
+  "example": "Dyrektor otoczył się sykofantami i przestał słyszeć prawdę.",
+  "tip": "Słowo książkowe i obraźliwe. W polszczyźnie to przede wszystkim donosiciel. Znaczenie „pochlebca” jest bliższe angielskiemu sycophant."
  },
  {
   "word": "Efemeryczny",
   "level": 1,
-  "definition": "Krótkotrwały, przelotny.",
-  "etymology": "Z greckiego ephémeros, „trwający jeden dzień”.",
-  "story": "Jętki to po łacinie Ephemeroptera: dorosłe żyją czasem zaledwie kilka godzin."
+  "definition": "Bardzo krótkotrwały: pojawia się i zaraz znika.",
+  "etymology": "Z greckiego ephémeros, „trwający jeden dzień”. Tak lekarze starożytni nazywali też gorączkę, która mija po dobie.",
+  "story": "Arystoteles opisał nad rzeką Hypanis, na północ od Morza Czarnego, skrzydlate stworzenie, które żyje tylko jeden dzień i ginie o zachodzie słońca. Nazwał je ephémeron. Dziś jętki noszą nazwę Ephemeroptera: dorosłe nie jedzą i żyją czasem zaledwie kilka godzin.",
+  "parts": [
+   {
+    "word": "epí",
+    "note": "Po grecku „na, przez”."
+   },
+   {
+    "word": "heméra",
+    "note": "Po grecku „dzień”. Siedzi także w „Dekameronie”, księdze dziesięciu dni."
+   }
+  ],
+  "join": "+",
+  "example": "Klub istniał jedną zimę. Był efemeryczny, ale wszyscy go pamiętają.",
+  "tip": "Pasuje do mody, sławy, sztuki ulicznej, uczucia. Rzeczownik „efemeryda” to coś, co szybko znikło: pismo, partia, zespół."
  },
  {
   "word": "Petrichor",
   "level": 2,
-  "definition": "Ziemisty zapach deszczu padającego na suchą ziemię.",
-  "etymology": "Z greckiego petra, „kamień”, i ichor, krew bogów.",
-  "story": "Dwóch australijskich chemików ukuło to słowo w 1964 roku, odkrywszy olejek, który gromadzą suche kamienie, a uwalnia deszcz."
+  "definition": "Ziemisty, świeży zapach, który unosi się, gdy deszcz spada na suchą ziemię.",
+  "etymology": "Słowo ułożone przez naukowców z dwóch greckich wyrazów, pétra i ichór. Do polszczyzny trafiło z angielskiego.",
+  "story": "W 1964 roku dwoje australijskich chemików, Isabel Joy Bear i Richard Thomas, opisało w piśmie „Nature” żółtawy olejek. W czasie suszy zbiera się on w skałach i glebie, a pierwszy deszcz uwalnia go do powietrza. Zapach znali wszyscy, dopiero oni dali mu nazwę.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "Po grecku „skała”. Stąd imię Piotr i „petrografia”, nauka o skałach."
+   },
+   {
+    "word": "ichór",
+    "note": "W mitach greckich płyn, który zamiast krwi płynie w żyłach bogów."
+   }
+  ],
+  "join": "+",
+  "example": "Po trzech tygodniach upału otworzyła okno i wciągnęła petrichor.",
+  "tip": "Końcówkę czyta się jak słowo „chór” z krótkim „o”. Nie każdy zna to słowo, więc w rozmowie dobrze dodać: „wiesz, zapach po deszczu”.",
+  "image": "petrichor",
+  "image_caption": "Deszcz na ciepłej ziemi: chwila, w której unosi się petrichor · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Ataraksja",
   "level": 2,
-  "definition": "Spokój ducha, niewzruszoność.",
-  "etymology": "Z greckiego ataraxía, „niewzruszenie”.",
-  "story": "Był to ideał epikurejczyków i stoików: nic z zewnątrz nie ma prawa wytrącić nas z równowagi."
+  "definition": "Niewzruszony spokój ducha, którego nie mącą lęk ani pragnienia.",
+  "etymology": "Z greckiego ataraxía, „brak zamętu”. Był to termin filozofów, którzy pytali, jak żyć szczęśliwie.",
+  "story": "Pod koniec IV wieku p.n.e. Epikur kupił w Atenach ogród i zamieszkał w nim z przyjaciółmi. Jedli chleb, pili wodę, rozmawiali. Uczył, że szczęście to nie uczta, lecz brak bólu i lęku: przed bogami, śmiercią, jutrem. Ten stan nazywał ataraksją.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Greckie przeczenie, jak w „atypowy”."
+   },
+   {
+    "word": "tárassein",
+    "note": "Po grecku „mącić, burzyć”, na przykład wodę. Ataraksja to dusza jak gładkie jezioro."
+   }
+  ],
+  "join": "+",
+  "example": "W środku kłótni siedział z miną człowieka, który osiągnął ataraksję.",
+  "tip": "To nie obojętność ani lenistwo: ataraksja jest wypracowana. Używana żartem, dobrze opisuje kogoś, kogo nic nie rusza.",
+  "image": "epicurus",
+  "image_caption": "Antyczne popiersie Epikura, filozofa spokoju"
  },
  {
   "word": "Hapaks",
   "level": 2,
-  "definition": "Słowo, które pojawia się tylko raz w tekście lub w języku.",
-  "etymology": "Z greckiego hápax legómenon, „powiedziane raz”.",
-  "story": "W poematach Homera jest ich setki: ich znaczenie można tylko odgadnąć z kontekstu."
+  "definition": "Słowo, które w danym tekście, u autora albo w całym zachowanym języku występuje tylko raz.",
+  "etymology": "Skrót greckiego hápax legómenon, „raz powiedziane”. Tak uczeni oznaczali wyrazy, których nie mieli z czym porównać.",
+  "story": "W III wieku p.n.e. uczeni z Aleksandrii czytali Homera i co chwila trafiali na wyraz, którego nie było nigdzie indziej. Spisywali takie słowa i zgadywali ich sens z sąsiednich wersów. O niektóre filolodzy spierają się do dziś.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "Po grecku „raz, jeden jedyny raz”."
+   },
+   {
+    "word": "legómenon",
+    "note": "Po grecku „powiedziane”. Ten sam rdzeń kryje się w „logice” i „dialogu”."
+   }
+  ],
+  "join": "+",
+  "example": "To słowo to hapaks: znamy je z jednej linijki i nikt nie jest pewien, co znaczy.",
+  "tip": "Liczba mnoga: hapaksy. Pełna nazwa, hapax legomenon, pojawia się w tekstach naukowych. Nie myl z neologizmem, czyli słowem nowym."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Rękopis, z którego zeskrobano dawny tekst i zapisano go na nowo.",
-  "etymology": "Z greckiego palímpsestos, „ponownie zeskrobany”.",
-  "story": "Mnisi zeskrobywali stary pergamin, by użyć go ponownie. W 1906 roku spod modlitewnika wyłoniło się zaginione dzieło Archimedesa."
+  "definition": "Rękopis, z którego zeskrobano dawny tekst, by napisać nowy. Przenośnie: coś, spod czego prześwituje przeszłość.",
+  "etymology": "Z greckiego palímpsestos, „ponownie zeskrobany”. Pergamin, czyli wyprawiona skóra, był drogi, więc używano go drugi raz.",
+  "story": "Konstantynopol, 1906 rok. Duński uczony Johan Ludvig Heiberg ogląda średniowieczny modlitewnik. Między modlitwami majaczą blade linie i rysunki geometryczne. To Archimedes: jego traktaty zeskrobano w XIII wieku, a jednego z nich nie znał dotąd żaden współczesny uczony.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "Po grecku „znowu”. Stąd też „palindrom”, który czyta się także od końca."
+   },
+   {
+    "word": "psēn",
+    "note": "Po grecku „trzeć, skrobać”."
+   }
+  ],
+  "join": "+",
+  "example": "Stare miasto jest palimpsestem: gotyckie piwnice, barokowe fasady, neon z lat siedemdziesiątych.",
+  "tip": "Dziś używa się go głównie przenośnie: o mieście, pamięci, powieści pełnej dawnych tekstów. Zawsze chodzi o warstwy, z których dolna wciąż jest widoczna.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Palimpsest Archimedesa: pod modlitwami prześwituje starszy tekst · Matthew Kon"
  },
  {
   "word": "Apotropeiczny",
   "level": 2,
-  "definition": "Mający odpędzać zło i nieszczęście.",
-  "etymology": "Z greckiego apotrépein, „odwracać”.",
-  "story": "Oczy malowane przez Greków na dziobach statków były apotropeiczne: miały odpędzać nieszczęście."
+  "definition": "Taki, który ma odpędzać zło, nieszczęście albo złe spojrzenie.",
+  "etymology": "Z greckiego apotrópaios, „odwracający zło”. Grecy nazywali tak bogów, których proszono o ochronę.",
+  "story": "Grecki statek ma na dziobie parę wielkich, szeroko otwartych oczu. Mają wypatrywać drogi i odstraszać zło. Takie same oczy malowano na czarach do wina: kto pił, zasłaniał twarz maską z groźnym spojrzeniem. Podobne znaki spotyka się na łodziach rybackich do dziś.",
+  "parts": [
+   {
+    "word": "apó",
+    "note": "Po grecku „od, precz”."
+   },
+   {
+    "word": "trépein",
+    "note": "Po grecku „obracać”. Ten sam rdzeń ma „tropik”: nad nim Słońce zawraca w swojej rocznej wędrówce."
+   }
+  ],
+  "join": "+",
+  "example": "Czerwona wstążeczka przy wózku ma znaczenie apotropeiczne: chroni dziecko przed urokiem.",
+  "tip": "Termin z historii sztuki i etnografii. Zwykle mówi się o znaczeniu, funkcji, geście albo amulecie. W rozmowie wystarczy „odpędzający zło”."
  }
 ]

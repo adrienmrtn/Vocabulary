@@ -210,7 +210,14 @@
     "type": "text",
     "text": "Dvě hodiny dávno utichly, dvě minuty zůstaly."
    }
-  ]
+  ],
+  "context": {
+   "date": "19. listopadu 1863",
+   "place": "Národní vojenský hřbitov, Gettysburg, Pensylvánie",
+   "work": "Slavnostní vysvěcení hřbitova (Gettysburg Address)",
+   "audience": "Účastníci slavnosti",
+   "scene": "Lincoln je prezidentem země rozdělené občanskou válkou a stojí u hrobů vojáků, kteří tu padli před čtyřmi měsíci. Hlavním řečníkem dne je někdo jiný, on má jen krátce promluvit a říct, proč to všechno mělo smysl."
+  }
  },
  {
   "id": "prostořeký",
@@ -461,7 +468,14 @@
     "type": "text",
     "text": "Vyhrála ta druhá verze. Refrén se šíří dál než argument, protože se dá zapamatovat, opakovat a vytisknout na plakát."
    }
-  ]
+  ],
+  "context": {
+   "date": "29. května 1851",
+   "place": "Akron, Ohio",
+   "work": "Sjezd za práva žen v Ohiu",
+   "audience": "Účastníci sjezdu, mezi nimi duchovní",
+   "scene": "Sojourner Truth, bývalá otrokyně, objíždí zemi a mluví proti otroctví. Vstupuje do sporu o to, zda ženám patří stejná práva jako mužům, a její slova známe jen ze dvou zpráv, které se od sebe výrazně liší."
+  }
  },
  {
   "id": "ledabylý",
@@ -719,7 +733,14 @@
     "type": "text",
     "text": "Jedno oslovení stačilo, aby z mluvčího vznikl žalobce a z posluchače obviněný."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. listopadu 63 př. n. l.",
+   "place": "Chrám Jova Statora, Řím",
+   "work": "První řeč proti Catilinovi",
+   "audience": "Římský senát za přítomnosti Catiliny",
+   "scene": "Cicero je konzulem a ví o spiknutí, které má v Římě svrhnout vládu. Chybí mu důkazy k okamžitému zásahu, a tak chce soupeře odhalit přede všemi a přimět ho, aby město opustil sám."
+  }
  },
  {
   "id": "zarputilý",
@@ -993,7 +1014,14 @@
     "type": "text",
     "text": "O třináct let později vyšla kniha, v češtině známá jako *Bídníci*, a to slovo má v titulu dodnes."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. července 1849",
+   "place": "Zákonodárné shromáždění, Bourbonský palác, Paříž",
+   "work": "Debata o veřejné pomoci chudým",
+   "audience": "Poslanci Zákonodárného shromáždění",
+   "scene": "Hugo je slavný spisovatel a poslanec zvolený za konzervativce. V Paříži, kde na jaře řádila cholera, žádá po vlastním táboře zákony proti chudobě, ne jen soucitná slova."
+  }
  },
  {
   "id": "tklivý",
@@ -1274,7 +1302,14 @@
     "type": "text",
     "text": "Danton byl gilotinován 5. dubna 1794 a jeho socha u Odeonu nese tuto větu na podstavci."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. září 1792",
+   "place": "Zákonodárné shromáždění, sál Manège, Paříž",
+   "work": "Výzva k mobilizaci Paříže",
+   "audience": "Poslanci Zákonodárného shromáždění",
+   "scene": "Danton je tři týdny ministrem spravedlnosti, monarchie právě padla a pruská vojska míří na hlavní město. Musí zastavit paniku a přesvědčit poslance, aby na obranu vsadili všechny síly."
+  }
  },
  {
   "id": "nabubřelý",
@@ -1538,7 +1573,14 @@
     "type": "text",
     "text": "Zbroj, kterou prý ten den měla na sobě, je pozdější tradice, žádný zápis z roku 1588 se o ní nezmiňuje."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. srpna 1588 (juliánský kalendář)",
+   "place": "Vojenský tábor v Tilbury na Temži",
+   "work": "Řeč k vojskům v Tilbury",
+   "audience": "Vojáci pod velením hraběte z Leicesteru",
+   "scene": "Alžběta přijíždí k armádě, která čeká na španělské vylodění z Flander. Musí ukázat, že dokáže vést zemi ve válce, i když o tom mnozí pochybují; její slova zaznamenal až po letech kaplan Leonel Sharp."
+  }
  },
  {
   "id": "uštěpačný",
@@ -1792,7 +1834,14 @@
     "type": "text",
     "text": "Gramatika tu kreslí čáru, o které se mluví."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. července 1852",
+   "place": "Corinthian Hall, Rochester, stát New York",
+   "work": "„Čím je pro otroka čtvrtý červenec?“",
+   "audience": "Převážně odpůrci otroctví",
+   "scene": "Douglass, uprchlý otrok a dnes slavný řečník a vydavatel novin, dostal pozvání promluvit k výročí nezávislosti. Miliony lidí v zemi jsou stále něčím majetkem a on o tom nehodlá zdvořile mlčet."
+  }
  },
  {
   "id": "pošetilý",
@@ -2052,7 +2101,14 @@
     "type": "text",
     "text": "Slovo, které měl každý rok na jazyku školák, ==odvaha==, drží v jedné vazbě dodnes."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. července 1903",
+   "place": "Lyceum v Albi, Francie",
+   "work": "Řeč k mládeži (rozdílení cen)",
+   "audience": "Žáci, rodiče a učitelé",
+   "scene": "Jaurès, socialistický poslanec z tohoto kraje, se vrací do školy, kde kdysi učil. Místo obvyklých blahopřání se snaží mladým říct, jak žít poctivě a pracovat pro mír."
+  }
  },
  {
   "id": "velebit",
@@ -2311,7 +2367,14 @@
     "type": "text",
     "text": "Zůstala jedna řeč bez ozdob, kterou nelze číst jako doslovný protokol, ale kterou nejde nepoznat."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. října 1877",
+   "place": "Pohoří Bear Paw, Montana",
+   "work": "Kapitulace Nez Percé",
+   "audience": "Plukovník Miles a generál Howard",
+   "scene": "Náčelník Joseph vedl své lidi přes hory směrem ke Kanadě, aby nemuseli do rezervace. Obklíčen kousek od hranice skládá zbraně a jeho slova k nám došla přes tlumočníka a zápis amerického důstojníka."
+  }
  },
  {
   "id": "lpět",
@@ -2566,7 +2629,14 @@
     "type": "text",
     "text": "Zbyla věta, která chválí a zabíjí zároveň."
    }
-  ]
+  ],
+  "context": {
+   "date": "kolem 1599",
+   "place": "Londýn",
+   "work": "„Julius Caesar“, 3. dějství, 2. scéna",
+   "audience": "Na jevišti: římský lid na Foru",
+   "scene": "V Shakespearově tragédii stojí Marcus Antonius nad tělem zavražděného přítele a mluví se svolením jeho vrahů. Dav je na jejich straně a on je nesmí otevřeně obvinit, takže vše podstatné říká mezi řádky."
+  }
  },
  {
   "id": "chlácholit",
@@ -2828,7 +2898,14 @@
     "type": "text",
     "text": "Příští léto udeřil v Aténách mor a Periklés zemřel roku 429 př. n. l. Válka byla prohrána, město padlo a věta o hrobě přežila svůj původ."
    }
-  ]
+  ],
+  "context": {
+   "date": "zima 431/430 př. n. l.",
+   "place": "Veřejné pohřebiště, Athény",
+   "work": "Thúkydidés, „Dějiny peloponéské války“, 2. kniha",
+   "audience": "Athéňané a rodiny padlých",
+   "scene": "Periklés, nejvlivnější politik Athén, se loučí s padlými z prvního roku války se Spartou. Má utěšit pozůstalé a přesvědčit město, že má cenu bojovat dál; řeč známe v podobě, kterou jí dal Thúkydidés."
+  }
  },
  {
   "id": "žadonit",
@@ -3082,7 +3159,14 @@
     "type": "text",
     "text": "Poctivě k textu: Platón u toho byl a psal později, také Xenofón napsal Apologii, a ta je jiná. Sókratés, který tu mluví, je Sókratés Platónův."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 př. n. l.",
+   "place": "Lidový soud, Athény",
+   "work": "Platón, „Obrana Sókratova“",
+   "audience": "Několik set vylosovaných soudců",
+   "scene": "Sedmdesátiletý filozof se sám hájí proti obvinění z bezbožnosti a kažení mládeže a jde mu o život. Neprosí o milost, ale vysvětluje, proč si nadělal tolik nepřátel; zapsal to jeho žák Platón."
+  }
  },
  {
   "id": "zášť",
@@ -3341,7 +3425,14 @@
     "type": "text",
     "text": "Slova, která čteme, napsal řecky historik Appianos o dvě století později, jsou tedy jeho. Hortensiina řeč ale existovala latinsky a Quintilianus v 1. století píše, že se čte, a to nejen jako poklona jejímu pohlaví. Angličtina z podobné myšlenky udělala heslo „no taxation without representation“, česky řečeno žádné zdanění bez zastoupení."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 př. n. l.",
+   "place": "Forum Romanum, Řím",
+   "work": "Appiános, „Občanské války“, 4. kniha",
+   "audience": "Triumvirové a dav na Foru",
+   "scene": "Hortensia, dcera slavného řečníka, mluví za bohaté Římanky, které mají zaplatit občanskou válku. Žena, která veřejně oslovuje vládce, je něco nevídaného; její slova podal až o dvě století později Appiános."
+  }
  },
  {
   "id": "chrabrý",
@@ -3595,7 +3686,14 @@
     "type": "text",
     "text": "Na té pláži sice nejspíš nezazněla, ==ale situaci vystihuje tak dokonale, že se přechod do Španělska bez ní už nevypráví.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Jih Pyrenejského poloostrova",
+   "work": "al-Makkarí, „Nafh at-tíb“, kolem 1630",
+   "audience": "Podle tradice vojáci před bitvou",
+   "scene": "Tárik se s několika tisíci muži přeplavil z Afriky a má se utkat s vizigótským králem. Řeč mu připsala až pozdější tradice: nejstarší kroniky o ní mlčí a plné znění bylo zapsáno o celá staletí později."
+  }
  },
  {
   "id": "spanilý",
@@ -3847,7 +3945,14 @@
     "type": "text",
     "text": "Slavná věta „Hier stehe ich, ich kann nicht anders“ chybí v záznamech ze sněmu a objevuje se až ve vytištěné verzi z Wittenbergu. Legenda zachovala pózu a zapomněla metodu, a Češi znají podobnou chvíli z Kostnice, kde před koncilem stál Jan Hus."
    }
-  ]
+  ],
+  "context": {
+   "date": "18. dubna 1521",
+   "place": "Říšský sněm, Worms",
+   "work": "Lutherova odpověď na sněmu ve Wormsu",
+   "audience": "Císař Karel V., knížata a říšští hodnostáři",
+   "scene": "Luther, mnich a profesor z Wittenbergu, je už papežem vyobcován z církve. Po dni na rozmyšlenou má říct, zda se zřekne svých spisů, a odmítnutí ho může stát svobodu i život."
+  }
  },
  {
   "id": "lačný",
@@ -4107,7 +4212,14 @@
     "type": "text",
     "text": "Podrobně vykreslí jen chobotnici, zahalenou jako mnich, měkkou jako sama mírnost, přitom největšího zrádce moře. Osadníci to pochopili dost dobře, protože roku 1661 vyhnali Vieiru i jezuity z Maranhãa."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. června 1654",
+   "place": "São Luís do Maranhão, Brazílie",
+   "work": "„Kázání svatého Antonína k rybám“",
+   "audience": "Portugalští osadníci",
+   "scene": "Jezuita António Vieira brání domorodé obyvatele před zotročením a má proti sobě vlastní farníky. Na svátek svatého Antonína volí okliku, aby jim řekl pravdu do očí, těsně před tajným odjezdem do Portugalska."
+  }
  },
  {
   "id": "brunátný",
@@ -4357,7 +4469,14 @@
     "type": "text",
     "text": "Slova mohou být Wirtova, ale dilema si svou práci odvedlo."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. března 1775",
+   "place": "Kostel svatého Jana, Richmond, Virginie",
+   "work": "Druhý virginský konvent",
+   "audience": "Delegáti, mezi nimi Washington a Jefferson",
+   "scene": "Patrick Henry, právník a politik, chce, aby se kolonie začala ozbrojovat, zatímco mnozí ještě doufají v dohodu s králem. Text řeči sestavil ze vzpomínek pamětníků William Wirt a vydal ho až roku 1817."
+  }
  },
  {
   "id": "prahnout",
@@ -4622,7 +4741,14 @@
     "type": "text",
     "text": "O století později dal scénu odlít Jules Dalou, jehož sádrový reliéf byl na Salonu 1883 a bronz stojí od roku 1891 v Bourbonském paláci. Dvacátého sedmého června král ustoupil a nařídil šlechtě i duchovenstvu připojit se ke shromáždění, tváře jsou v bronzu, přesná slova nikde."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. června 1789",
+   "place": "Sál Menus-Plaisirs, Versailles",
+   "work": "Odpověď po královském zasedání",
+   "audience": "Markýz de Dreux-Brézé a poslanci třetího stavu",
+   "scene": "Mirabeau, hrabě zvolený za třetí stav, zůstává v sále navzdory králově rozkazu. Pokud teď poslanci odejdou, jejich čerstvé Národní shromáždění zanikne; odpověď se dochovala v několika různých zněních."
+  }
  },
  {
   "id": "znesvětit",
@@ -4876,7 +5002,14 @@
     "type": "text",
     "text": "Francie zrušila trest smrti zákonem z 9. října 1981, Československo už roku 1990."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. května 1791",
+   "place": "Ústavodárné shromáždění, sál Manège, Paříž",
+   "work": "Debata o trestním zákoníku",
+   "audience": "Poslanci Ústavodárného shromáždění",
+   "scene": "Robespierre je zatím mladý advokát z Artois, známý tím, že se zastává slabších. Shromáždění píše nové trestní právo a má rozhodnout, zda stát smí ve jménu spravedlnosti brát život."
+  }
  },
  {
   "id": "planout",
@@ -5134,7 +5267,14 @@
     "type": "text",
     "text": "Bylo to loučení, které docela loučením nebylo: 1. března 1815, necelý rok poté, Napoleon přistává v zálivu Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. dubna 1814",
+   "place": "Nádvoří Bílého koně, zámek Fontainebleau",
+   "work": "Rozloučení se starou gardou",
+   "audience": "Vojáci staré gardy a komisaři spojenců",
+   "scene": "Napoleon přišel o Paříž i o trůn a kočár ho má odvézt do vyhnanství. Naposledy předstupuje před muže, kteří mu byli nejvěrnější; nejznámější znění jeho slov podal tajemník, baron Fain."
+  }
  },
  {
   "id": "slast",
@@ -5400,7 +5540,14 @@
     "type": "text",
     "text": "Taková je vlastnost průpovědi. Nenese na sobě žádné jméno, a proto může soudit i svého autora."
    }
-  ]
+  ],
+  "context": {
+   "date": "15. února 1819",
+   "place": "Angostura, dnes Ciudad Bolívar, Venezuela",
+   "work": "Zahajovací řeč kongresu v Angostuře",
+   "audience": "Poslanci druhého venezuelského kongresu",
+   "scene": "Bolívar vede válku se Španělskem a většina země je stále mimo jeho dosah. Přesto předkládá návrh ústavy a ptá se, co zajistí, aby nová republika přežila své generály."
+  }
  },
  {
   "id": "luna",
@@ -5674,7 +5821,14 @@
     "type": "text",
     "text": "Stejnou stavbu má Churchillův projev z 13. května 1940, nabídka následovaná holými podstatnými jmény: „krev, dřina, slzy a pot“. Že se Garibaldim inspiroval, se často tvrdí a je to možné, ale doloženo to není."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. července 1849",
+   "place": "Náměstí svatého Petra, Řím",
+   "work": "Výzva dobrovolníkům po pádu obrany",
+   "audience": "Vojáci a obyvatelé Říma",
+   "scene": "Římská republika prohrála a Francouzi každou chvíli vstoupí do města. Garibaldi se nechce vzdát a hledá lidi, kteří s ním odejdou do hor; mluvil spatra a svědci si zapamatovali různá znění."
+  }
  },
  {
   "id": "červánky",
@@ -5945,7 +6099,14 @@
     "type": "text",
     "text": "Fotografie z roku 1864 je jediná, která existuje. Ten muž tam je, slova jsou cizí."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854",
+   "place": "Pugetův záliv, dnes stát Washington",
+   "work": "Text H. A. Smithe, „Seattle Sunday Star“, 1887",
+   "audience": "Guvernér Isaac Stevens",
+   "scene": "Náčelník Seattle opravdu promluvil, když přistěhovalci chtěli půdu jeho lidu, ale nikdo to na místě nezapsal. Smith otiskl svou verzi po 33 letech a nejslavnější větu připsal až scenárista Ted Perry pro film z roku 1972."
+  }
  },
  {
   "id": "rek",
@@ -6219,7 +6380,14 @@
     "type": "text",
     "text": "Chybějící řádek se do ústavy dopsal až v roce 1920, devatenáctým dodatkem, čtrnáct let po její smrti."
    }
-  ]
+  ],
+  "context": {
+   "date": "začátek roku 1873",
+   "place": "Okres Monroe, stát New York",
+   "work": "Přednáška o volebním právu žen",
+   "audience": "Obyvatelé okresu, z nichž měla vzejít porota",
+   "scene": "Susan B. Anthonyová čeká na proces, protože vhodila lístek do urny v prezidentských volbách. Čas před soudem využívá k cestám od obce k obci a snaží se lidi přesvědčit, že zákon stojí na její straně."
+  }
  },
  {
   "id": "hodokvas",
@@ -6494,7 +6662,14 @@
     "type": "text",
     "text": "Victor Hugo jí věnoval báseň z prosince 1871 a dal jí latinský název *Viro Major*, tedy „větší než muž“."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. prosince 1871",
+   "place": "6. válečná rada, Versailles",
+   "work": "Proces s Louise Michelovou po pádu Komuny",
+   "audience": "Soud složený z důstojníků",
+   "scene": "Učitelka z Montmartru se zodpovídá za účast v Pařížské komuně, za kterou už byli jiní popraveni. Nechce obhájce ani milost; její slova zachytila zpráva v listu „Gazette des tribunaux“."
+  }
  },
  {
   "id": "skvost",
@@ -6762,7 +6937,14 @@
     "type": "text",
     "text": "Dreyfuse zprostila obžaloby Kasační soud 12. července 1906. Zola byl už čtyři roky po smrti a jeho zástava nepropadla; v roce 1908 mu popel přenesli do Panthéonu."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. února 1898",
+   "place": "Porotní soud, Justiční palác, Paříž",
+   "work": "„Prohlášení porotě“",
+   "audience": "Dvanáct porotců",
+   "scene": "Zola, nejslavnější francouzský spisovatel své doby, je souzen za článek „J'accuse…!“, v němž obvinil velení armády. O samotné Dreyfusově věci soud mluvit nedovolí, a tak spisovatel nabízí jako záruku sám sebe."
+  }
  },
  {
   "id": "přelud",
@@ -7017,7 +7199,14 @@
     "type": "text",
     "text": "A poslední poznámka: o dvanáct dní později, 5. května 1910, přednesl Roosevelt v Christianii opožděnou nobelovskou přednášku, protože cenu míru získal už za rok 1906."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. dubna 1910",
+   "place": "Sorbonna, Paříž",
+   "work": "„Citizenship in a Republic“ (Občanství v republice)",
+   "audience": "Profesoři a studenti",
+   "scene": "Roosevelt už rok není prezidentem, vrací se z africké výpravy a Evropa ho vítá jako hlavu státu. Učenému publiku vykládá, co republika žádá od obyčejného občana."
+  }
  },
  {
   "id": "bázeň",
@@ -7277,7 +7466,14 @@
     "type": "text",
     "text": "U nás volily ženy poprvé v obecních volbách roku 1919 a do parlamentu v roce 1920."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. listopadu 1913",
+   "place": "Hartford, Connecticut",
+   "work": "„Freedom or Death“ (Svoboda, nebo smrt)",
+   "audience": "Americké publikum",
+   "scene": "Emmeline Pankhurstová, vůdkyně britských sufražetek, je na svobodě jen dočasně a doma ji čeká vězení. Američanům vysvětluje, proč se ženy uchýlily k boji, a hledá pro ně podporu."
+  }
  },
  {
   "id": "rozmar",
@@ -7535,7 +7731,14 @@
     "type": "text",
     "text": "V dopise sochaři Quintínovi de Torre z prosince shrnuje, co řekl: *vencer no es convencer*. Věta může být rekonstrukce, ale ta dvě slova jsou jeho."
    }
-  ]
+  ],
+  "context": {
+   "date": "12. října 1936",
+   "place": "Aula (Paraninfo) univerzity, Salamanca",
+   "work": "Slavnost Fiesta de la Raza",
+   "audience": "Gen. Millán-Astray, Carmen Polová, biskup Pla y Deniel",
+   "scene": "Občanská válka trvá třetí měsíc a rektor Unamuno, který vzpouru zprvu podpořil, vidí, jak mizí jeho přátelé. Bere si slovo mezi Francovými stoupenci; záznam neexistuje a slavné znění je pozdější rekonstrukce."
+  }
  },
  {
   "id": "hbitý",
@@ -7789,7 +7992,14 @@
     "type": "text",
     "text": "Nezávislost přišla až 15. srpna 1947. Dnes se místo jmenuje August Kranti Maidan, Pole srpnové revoluce."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. srpna 1942",
+   "place": "Gowalia Tank Maidan, Bombaj",
+   "work": "Řeč po přijetí rezoluce „Quit India“",
+   "audience": "Výbor Indického národního kongresu",
+   "scene": "Zuří válka, Japonci stojí u hranic Indie a jednání s Londýnem selhalo. Dvaasedmdesátiletý Gándhí vyzývá k masovému odporu bez násilí a ví, že zatýkání může přijít každou chvíli."
+  }
  },
  {
   "id": "cs-narodni-vybor-1918",
@@ -7832,7 +8042,14 @@
     "type": "text",
     "text": "28. říjen je dodnes státním svátkem."
    }
-  ]
+  ],
+  "context": {
+   "date": "28. října 1918",
+   "place": "Praha",
+   "work": "Provolání Národního výboru",
+   "audience": "Obyvatelé nového státu",
+   "scene": "Válka končí a z Vídně přichází zpráva, kterou lidé v Praze čtou jako kapitulaci. Muži Národního výboru převezmou úřady dřív, než je někdo stačí zastavit, a večer musí lidem říct, že mají vlastní stát a mají zachovat klid."
+  }
  },
  {
   "id": "cs-masaryk-poselstvi-1918",
@@ -7877,7 +8094,14 @@
     "type": "text",
     "text": "Vztah Čechů a Němců pak určí osud republiky na dalších třicet let."
    }
-  ]
+  ],
+  "context": {
+   "date": "22. prosince 1918",
+   "place": "Pražský hrad",
+   "work": "První poselství prezidenta republiky",
+   "audience": "Poslanci Revolučního Národního shromáždění",
+   "scene": "Masaryk se den předtím vrátil z exilu a složil slib prezidenta státu, který trvá necelé dva měsíce. Hranice ještě nejsou potvrzeny a v pohraničí žijí miliony Němců, kteří do republiky nechtěli."
+  }
  },
  {
   "id": "cs-povstani-1945",
@@ -7920,7 +8144,14 @@
     "type": "text",
     "text": "Obyčejná slova, opakovaná znovu a znovu, ==se stala hlasem celého města==."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. května 1945",
+   "place": "Budova rozhlasu, Vinohrady, Praha",
+   "work": "Rozhlasová výzva na začátku povstání",
+   "audience": "Posluchači v Praze a okolí",
+   "scene": "V Evropě končí válka, ale Prahu stále drží německá vojska. Hlasatelé vysílají z budovy, do níž pronikli esesáci, a volají na pomoc každého, kdo je slyší, hlavně české policisty, četníky a vojáky."
+  }
  },
  {
   "id": "cs-gottwald-1948",
@@ -7963,7 +8194,14 @@
     "type": "text",
     "text": "Tím příběhem otevírá Milan Kundera *Knihu smíchu a zapomnění*."
    }
-  ]
+  ],
+  "context": {
+   "date": "25. února 1948",
+   "place": "Václavské náměstí, Praha",
+   "work": "Projev po přijetí demise ministrů",
+   "audience": "Shromáždění stoupenci komunistů",
+   "scene": "Pět dní trvá vládní krize a na všechno se čeká z Hradu, kde rozhoduje nemocný prezident Beneš. Gottwald, předseda vlády a šéf KSČ, přichází davu oznámit, jak jednání dopadlo."
+  }
  },
  {
   "id": "cs-srpen-1968",
@@ -8006,7 +8244,14 @@
     "type": "text",
     "text": "Pražské jaro končí. Za půl roku se na protest upálí Jan Palach."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. srpna 1968",
+   "place": "Československý rozhlas, Praha",
+   "work": "Prohlášení předsednictva ÚV KSČ „Všemu lidu…“",
+   "audience": "Občané Československa",
+   "scene": "Vedení strany v čele s Dubčekem zasedá v noci, když dostane zprávu, že hranice překračují cizí vojska. Musí rychle říct lidem, co se děje, a zaujmout postoj, který už nepůjde vzít zpět."
+  }
  },
  {
   "id": "cs-charta-77",
@@ -8049,7 +8294,14 @@
     "type": "text",
     "text": "Klíčové je slovo ==společenství==: ne strana, ne organizace, ale lidé spojení svědomím."
    }
-  ]
+  ],
+  "context": {
+   "date": "1. ledna 1977",
+   "place": "Praha",
+   "work": "Prohlášení Charty 77",
+   "audience": "Úřady a veřejnost",
+   "scene": "Československo podepsalo mezinárodní úmluvy o lidských právech, ale doma je nedodržuje a stíhá i rockové hudebníky. Lidé velmi různých názorů se proto spojí a připomenou státu jeho vlastní závazek; režim odpoví výslechy."
+  }
  },
  {
   "id": "cs-havel-novorocni-1990",
@@ -8098,7 +8350,14 @@
     "type": "text",
     "text": "Mnozí lidé si ho pamatují jako nejupřímnější projev, jaký kdy slyšeli."
    }
-  ]
+  ],
+  "context": {
+   "date": "1. ledna 1990",
+   "place": "Praha",
+   "work": "Novoroční projev prezidenta republiky",
+   "audience": "Občané u televize a rozhlasu",
+   "scene": "Havel je hlavou státu teprve třetí den a ještě na jaře 1989 seděl ve vězení. Od projevu se čeká slavnostní přání, on však chce začít poctivou zprávou o tom, v jakém stavu země je."
+  }
  },
  {
   "id": "cs-havel-kongres-1990",
@@ -8147,7 +8406,14 @@
     "type": "text",
     "text": "Je to lekce rétoriky: vzít protivníkovu formuli a obrátit ji."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. února 1990",
+   "place": "Kapitol, Washington",
+   "work": "Projev v Kongresu USA",
+   "audience": "Obě komory Kongresu Spojených států",
+   "scene": "Havel přijíždí jako prezident země, kde ještě stojí sovětská vojska. Američtí zákonodárci čekají, o co požádá, a dramatik jim místo toho nabízí zkušenost, kterou si lidé odnesli z totalitního režimu."
+  }
  },
  {
   "id": "malebný",
@@ -10677,7 +10943,14 @@
     "type": "text",
     "text": "Až uslyšíš „pravdoláskaři“, víš, odkud to slovo pochází."
    }
-  ]
+  ],
+  "context": {
+   "date": "podzim 1989",
+   "place": "Václavské náměstí, Praha",
+   "work": "Projevy sametové revoluce",
+   "audience": "Demonstranti na náměstí",
+   "scene": "Havel, ještě nedávno vězněný dramatik, mluví za Občanské fórum k statisícovým davům a jedná o předání moci. Kdy přesně heslo zaznělo poprvé, není jisté, pamětníci se v tom rozcházejí."
+  }
  },
  {
   "id": "quote-cs-komensky-skola-hrou",
@@ -10728,7 +11001,13 @@
     "type": "text",
     "text": "Nauč se dnes něco hrou: třeba touto lekcí."
    }
-  ]
+  ],
+  "context": {
+   "date": "1654",
+   "place": "Sárospatak, Uhry",
+   "work": "„Schola ludus“",
+   "scene": "Komenský přijel do Sárospataku na pozvání rodu Rákócziů, aby tu opravil školu. Žáci se nudili nad latinou, a tak pro ně napsal hry, v nichž učivo sami předvádějí na jevišti před rodiči a hosty."
+  }
  },
  {
   "id": "quote-cs-masaryk-nebat",
@@ -10778,7 +11057,10 @@
     "type": "text",
     "text": "Až budeš volit, zkus to měřit těmito čtyřmi slovy."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Masaryk stál v čele republiky sedmnáct let a lidé si o něm vyprávěli jako o muži zásad. Heslo se mu připisuje, ale nikdo spolehlivě nedoložil, kdy a komu ho řekl; žije hlavně v ústní tradici."
+  }
  },
  {
   "id": "quote-cs-hus-pravda",
@@ -10828,7 +11110,13 @@
     "type": "text",
     "text": "6. července, v den výročí, si přečti větu nahlas."
    }
-  ]
+  ],
+  "context": {
+   "date": "1412",
+   "work": "„Výklad víry“",
+   "audience": "Čeští čtenáři a posluchači",
+   "scene": "Hus je v ostrém sporu s církevními úřady kvůli prodeji odpustků a musí opustit Prahu. Píše česky, aby mu rozuměli i lidé bez latiny, a vykládá jim, čeho se má křesťan držet."
+  }
  },
  {
   "id": "quote-cs-capek-robot",
@@ -10878,7 +11166,14 @@
     "type": "text",
     "text": "Až uvidíš robota, vzpomeň si: je to české slovo."
    }
-  ]
+  ],
+  "context": {
+   "date": "1920, vyprávěno 24. prosince 1933",
+   "place": "Praha",
+   "work": "Karel Čapek, „O slově robot“, Lidové noviny",
+   "audience": "Čtenáři Lidových novin",
+   "scene": "Karel přišel za bratrem Josefem s nápadem na hru a s potížemi, jak pojmenovat umělé dělníky. Josef zrovna maloval a měl v ústech štětec; výjev známe z Karlova novinového článku o třináct let později."
+  }
  },
  {
   "id": "quote-cs-svejk-ferdinand",
@@ -10928,7 +11223,13 @@
     "type": "text",
     "text": "Až budeš oznamovat velkou zprávu, zkus to tónem posluhovačky."
    }
-  ]
+  ],
+  "context": {
+   "date": "1921",
+   "place": "Praha",
+   "work": "„Osudy dobrého vojáka Švejka“, díl I, kap. 1",
+   "scene": "Hašek se nedávno vrátil z války a z Ruska a román vydává v levných sešitech. Začíná ho v pražském bytě v létě 1914, kdy si obyčejní lidé ještě neumějí představit, co je čeká."
+  }
  },
  {
   "id": "quote-cs-svejk-poslusne",
@@ -10978,7 +11279,12 @@
     "type": "text",
     "text": "Až dostaneš hloupý příkaz, vzpomeň si na Švejka."
    }
-  ]
+  ],
+  "context": {
+   "date": "1921–1923",
+   "work": "„Osudy dobrého vojáka Švejka za světové války“",
+   "scene": "Švejk slouží v rakousko-uherské armádě jako sluha nadporučíka Lukáše a přivádí ho svou ochotou do zoufalství. Hašek román nedokončil, zemřel v Lipnici v lednu 1923."
+  }
  },
  {
   "id": "quote-cs-macha-maj",
@@ -11028,7 +11334,13 @@
     "type": "text",
     "text": "1. máje se ti tyto verše hodí víc než přání."
    }
-  ]
+  ],
+  "context": {
+   "date": "1836",
+   "place": "Praha",
+   "work": "„Máj“, 1. zpěv",
+   "scene": "Pětadvacetiletý student práv vydává na vlastní náklady báseň, která nechce sloužit národu ani poučovat. Líčí jarní krajinu u jezera a pod její krásou se chystá příběh viny, trestu a smrti."
+  }
  },
  {
   "id": "quote-cs-kundera-lehkost",
@@ -11078,7 +11390,13 @@
     "type": "text",
     "text": "Až budeš mít pocit, že na ničem nezáleží, vzpomeň si na Kunderu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1984",
+   "place": "Paříž",
+   "work": "„Nesnesitelná lehkost bytí“",
+   "scene": "Kundera žije ve Francii a československé občanství mu režim odebral. Vypráví o chirurgovi Tomášovi a Tereze v čase srpnové okupace a ptá se, jakou cenu má život, který prožijeme jen jednou."
+  }
  },
  {
   "id": "quote-cs-havel-nevzkveta",
@@ -11128,7 +11446,14 @@
     "type": "text",
     "text": "Až uslyšíš oficiální optimismus, vzpomeň si na tuto větu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1. ledna 1990",
+   "place": "Praha",
+   "work": "Novoroční projev prezidenta republiky",
+   "audience": "Občané u televize a rozhlasu",
+   "scene": "Prezidenti komunistického státu na Nový rok vypočítávali úspěchy a lidé to brali jako povinný obřad. Havel je v úřadu třetí den a hned v úvodu s tímto zvykem skoncuje."
+  }
  },
  {
   "id": "quote-cs-kafka-sekera",
@@ -11179,7 +11504,14 @@
     "type": "text",
     "text": "Vyber si příště knihu, která tě znepokojí."
    }
-  ]
+  ],
+  "context": {
+   "date": "27. ledna 1904",
+   "place": "Praha",
+   "work": "Dopis Oskaru Pollakovi",
+   "audience": "Oskar Pollak, přítel ze studií",
+   "scene": "Kafkovi je dvacet, studuje práva a ještě nic nevydal. Příteli, jemuž svěřuje své literární pokusy, líčí silný zážitek z četby deníků dramatika Hebbela a uvažuje, k čemu vlastně knihy jsou."
+  }
  },
  {
   "id": "quote-cs-kafka-promena",
@@ -11229,7 +11561,13 @@
     "type": "text",
     "text": "Napiš první větu příběhu, kde se stane nemožné, a mluv o tom klidně."
    }
-  ]
+  ],
+  "context": {
+   "date": "1915",
+   "place": "Lipsko",
+   "work": "„Proměna“ (Die Verwandlung), 1. kapitola",
+   "scene": "Kafka pracuje v pražské úrazové pojišťovně a píše po nocích, německy. Povídku o obchodním cestujícím, který živí celou rodinu, napsal už na podzim 1912, ale na vydání čekala tři roky."
+  }
  },
  {
   "id": "quote-cs-masaryk-diskuse",
@@ -11279,7 +11617,13 @@
     "type": "text",
     "text": "Až se budeš hádat o politice, pamatuj: hádka je součást demokracie."
    }
-  ]
+  ],
+  "context": {
+   "date": "od roku 1928",
+   "work": "Karel Čapek, „Hovory s T. G. Masarykem“",
+   "audience": "Karel Čapek",
+   "scene": "Spisovatel tráví s prezidentem dlouhé hodiny a zapisuje si, co mu vypráví o dětství, víře i politice. Masarykovi je téměř osmdesát a kolem mladé republiky se v Evropě množí diktatury."
+  }
  },
  {
   "id": "quote-cs-komensky-kšaft",
@@ -11329,7 +11673,14 @@
     "type": "text",
     "text": "Až uslyšíš inaugurační projev, poslouchej, jestli se v něm Komenský neobjeví."
    }
-  ]
+  ],
+  "context": {
+   "date": "1650",
+   "place": "Lešno, Polsko",
+   "work": "„Kšaft umírající matky, Jednoty bratrské“",
+   "audience": "Rozptýlení členové Jednoty bratrské",
+   "scene": "Vestfálský mír z roku 1648 pohřbil naděje českých exulantů na návrat. Komenský, poslední biskup své církve, píše její závěť a odkazuje v ní národu to, co z ní má zůstat."
+  }
  },
  {
   "id": "quote-cs-zatopek-ryba",
@@ -11379,7 +11730,10 @@
     "type": "text",
     "text": "Zítra ráno se proběhni, i kdyby jen kolem bloku."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Výrok se připisuje Emilu Zátopkovi, vytrvalci, který trénoval tvrději než kdokoli před ním a rád o běhu žertoval. Kde a kdy ho pronesl, doložit neumíme; koluje v životopisech a rozhovorech."
+  }
  },
  {
   "id": "quote-cs-hrabal-papir",
@@ -11429,7 +11783,12 @@
     "type": "text",
     "text": "Až budeš něco vyhazovat, podívej se, jestli to není kniha."
    }
-  ]
+  ],
+  "context": {
+   "date": "1976",
+   "work": "„Příliš hlučná samota“",
+   "scene": "Hrabal smí po letech zákazu zase vydávat, ale jen s ústupky, a tahle kniha koluje v opisech. Napsal ji podle vlastní zkušenosti ze sběrny ve Spálené ulici, kde pracoval v padesátých letech."
+  }
  },
  {
   "id": "quote-cs-sokrates",
@@ -11479,7 +11838,14 @@
     "type": "text",
     "text": "Když jsi si úplně jistý, polož ještě jednu otázku."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 př. n. l.",
+   "place": "Lidový soud, Athény",
+   "work": "Platón, „Obrana Sókratova“, 21d",
+   "audience": "Athénští soudci",
+   "scene": "Obžalovaný Sókratés vypráví soudcům, jak se snažil pochopit záhadnou odpověď delfské věštírny. Krátká formule, kterou dnes opakujeme, je pozdější zkratka: Platón tu myšlenku zapsal delší a opatrnější větou."
+  }
  },
  {
   "id": "quote-cs-alea",
@@ -11530,7 +11896,14 @@
     "type": "text",
     "text": "„Překročit Rubikon“ říkáme dodnes o rozhodnutí, které nelze vrátit."
    }
-  ]
+  ],
+  "context": {
+   "date": "leden 49 př. n. l.",
+   "place": "U řeky Rubikon, severní Itálie",
+   "work": "Suetonius, „Božský Julius“, 32",
+   "audience": "Caesarovi vojáci",
+   "scene": "Caesar se vrací z Galie s vítězným vojskem a senát mu nařídil vzdát se velení. Jakmile řeku překročí se zbraní, začne občanská válka; scénu popsal Suetonius víc než půldruhého století poté."
+  }
  },
  {
   "id": "quote-cs-hamlet",
@@ -11581,7 +11954,13 @@
     "type": "text",
     "text": "Až budeš váhat, vzpomeň si: i Hamlet váhal."
    }
-  ]
+  ],
+  "context": {
+   "date": "kolem 1600",
+   "place": "Londýn",
+   "work": "„Hamlet“, 3. dějství, 1. scéna",
+   "scene": "Dánský princ předstírá šílenství, aby získal čas a zjistil pravdu o otcově smrti. Král s Poloniem ho tajně poslouchají a on, v domnění, že je sám, zvažuje, zda má smysl žít dál."
+  }
  },
  {
   "id": "quote-cs-palach-pochoden",
@@ -11625,7 +12004,14 @@
     "type": "text",
     "text": "Až půjdeš přes Václavské náměstí, zastav se u pomníku v dlažbě."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. ledna 1969",
+   "place": "Václavské náměstí, Praha",
+   "work": "Dopis na rozloučenou",
+   "audience": "Veřejnost a představitelé státu",
+   "scene": "Janu Palachovi je dvacet a studuje historii a politickou ekonomii na filozofické fakultě. Země si po okupaci zvyká na ústupky a on chce lidi vyburcovat z rezignace krajním činem, který vysvětluje v dopise."
+  }
  },
  {
   "id": "quote-cs-nemcova-babicka",
@@ -11661,7 +12047,13 @@
     "type": "text",
     "text": "*Babička* patří k nejčtenějším českým knihám všech dob."
    }
-  ]
+  ],
+  "context": {
+   "date": "1855",
+   "place": "Praha",
+   "work": "„Babička“, závěrečná věta",
+   "scene": "Němcová žije v bídě, rodinu sleduje policie a nedávno jí zemřel syn. V knize se vrací do údolí svého dětství a na konci nechává kněžnu u okna zámku přihlížet pohřebnímu průvodu."
+  }
  },
  {
   "id": "quote-cs-erben-kytice",
@@ -11697,7 +12089,13 @@
     "type": "text",
     "text": "Balady jako *Vodník* nebo *Polednice* se dodnes učí ve škole."
    }
-  ]
+  ],
+  "context": {
+   "date": "1853",
+   "place": "Praha",
+   "work": "„Kytice“, úvodní báseň",
+   "scene": "Erben, archivář města Prahy, sbírá po léta písně a pověsti, které by jinak zanikly. Svou jedinou básnickou sbírku otevírá starou pověstí o sirotcích a mateřídoušce a vkládá do ní smysl celé práce."
+  }
  },
  {
   "id": "quote-cs-tyl-kde-domov-muj",
@@ -11733,7 +12131,14 @@
     "type": "text",
     "text": "Od roku 1918 je její první sloka českou státní hymnou."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. prosince 1834",
+   "place": "Stavovské divadlo, Praha",
+   "work": "„Fidlovačka“, hudba František Škroup",
+   "audience": "Pražské publikum premiéry",
+   "scene": "Tyl uvádí veselohru z pražské ševcovské slavnosti v době, kdy se ve Stavovském divadle hraje hlavně německy. Hra úspěch nemá, ale jedna klidná píseň z ní začne žít vlastním životem."
+  }
  },
  {
   "id": "quote-cs-palacky-rakousko",
@@ -11769,7 +12174,14 @@
     "type": "text",
     "text": "O padesát let později se Rakousko-Uhersko skutečně rozpadlo."
    }
-  ]
+  ],
+  "context": {
+   "date": "1865",
+   "place": "Praha",
+   "work": "„Idea státu rakouského“",
+   "audience": "Čtenáři a politici v monarchii",
+   "scene": "Palacký, historik a vůdce české politiky, vidí, že se chystá rozdělení říše mezi Němce a Maďary. Ještě jednou hájí spravedlivou federaci a varuje Vídeň, co se stane, když Slovany přehlédne."
+  }
  },
  {
   "id": "quote-cs-bozi-bojovnici",
@@ -11805,7 +12217,13 @@
     "type": "text",
     "text": "Bedřich Smetana použil melodii v symfonických básních *Tábor* a *Blaník* z cyklu *Má vlast*."
    }
-  ]
+  ],
+  "context": {
+   "date": "první polovina 15. století",
+   "work": "Husitský chorál, Jistebnický kancionál",
+   "audience": "Husitští bojovníci",
+   "scene": "Husité se brání křížovým výpravám, které proti nim vyhlásil papež s králem Zikmundem. Píseň slouží jako modlitba i vojenský řád: připomíná jim, za co bojují a jak se mají v boji chovat."
+  }
  },
  {
   "id": "quote-cs-smetana-libuse",
@@ -11841,7 +12259,14 @@
     "type": "text",
     "text": "*Libuše* se dodnes hraje při slavnostních příležitostech národa."
    }
-  ]
+  ],
+  "context": {
+   "date": "11. června 1881",
+   "place": "Národní divadlo, Praha",
+   "work": "„Libuše“, závěrečné proroctví",
+   "audience": "Publikum při otevření Národního divadla",
+   "scene": "Smetana operu dokončil už před lety a odkládal ji pro tuto slavnostní chvíli. Sám je v té době hluchý; divadlo, na které se skládal celý národ, za dva měsíce vyhoří a bude se stavět znovu."
+  }
  },
  {
   "id": "quote-cs-jirasek-libuse",
@@ -11877,7 +12302,13 @@
     "type": "text",
     "text": "Jde o pověst, ne historii, ale každé české dítě ji zná."
    }
-  ]
+  ],
+  "context": {
+   "date": "1894",
+   "place": "Praha",
+   "work": "„Staré pověsti české“",
+   "scene": "Jirásek, gymnaziální profesor a autor historických románů, převypravuje dávné příběhy pro mladé čtenáře. Čerpá z kronik od Kosmy po Hájka a nechává kněžnu Libuši hledět přes řeku do hustých lesů."
+  }
  },
  {
   "id": "quote-cs-neruda-kam-s-nim",
@@ -11913,7 +12344,12 @@
     "type": "text",
     "text": "Otázka „kam s ním?“ zůstala v češtině jako povzdech nad každou zbytečnou věcí."
    }
-  ]
+  ],
+  "context": {
+   "work": "„Kam s ním?“, fejeton",
+   "audience": "Čtenáři novin",
+   "scene": "Neruda, stálý fejetonista Národních listů, umí z drobné domácí nesnáze udělat obraz celé Prahy. Tentokrát jeho vypravěč zjišťuje, že zbavit se staré věci může být těžší než získat novou."
+  }
  },
  {
   "id": "quote-cs-dyk-zeme-mluvi",
@@ -11949,7 +12385,12 @@
     "type": "text",
     "text": "Verše se často citují v dobách, kdy lidé uvažují o emigraci."
    }
-  ]
+  ],
+  "context": {
+   "date": "1921",
+   "work": "„Země mluví“, sbírka „Okno“",
+   "scene": "Dyk byl za první světové války vězněn ve Vídni pro odpor k Rakousku a verše z té doby vydal až v samostatném státě. Zemi nechává mluvit jako matku, která nehrozí, jen klidně připomíná, jak se věci mají."
+  }
  },
  {
   "id": "quote-cs-capek-matka",
@@ -11985,7 +12426,14 @@
     "type": "text",
     "text": "Čapek umírá na konci téhož roku, krátce po Mnichovské dohodě."
    }
-  ]
+  ],
+  "context": {
+   "date": "12. února 1938",
+   "place": "Stavovské divadlo, Praha",
+   "work": "„Matka“, závěr hry",
+   "audience": "Pražské publikum premiéry",
+   "scene": "Ve Španělsku zuří občanská válka a Hitler chystá anšlus Rakouska. Čapek, celý život odpůrce války, přivádí na jeviště ženu, která už ztratila muže i čtyři syny a chrání posledního."
+  }
  },
  {
   "id": "quote-cs-hrabal-kral",
@@ -12021,7 +12469,12 @@
     "type": "text",
     "text": "Román dlouho vycházel jen v samizdatu, oficiálně až v roce 1989."
    }
-  ]
+  ],
+  "context": {
+   "date": "1971",
+   "work": "„Obsluhoval jsem anglického krále“",
+   "scene": "Hrabal nesmí po srpnové okupaci vydávat a román píše během několika letních týdnů, téměř bez oprav. Malý číšník s velkými ambicemi v něm prochází hotely, válkou i ztrátou všeho, co nashromáždil."
+  }
  },
  {
   "id": "quote-cs-pravda-vitezi",
@@ -12057,7 +12510,13 @@
     "type": "text",
     "text": "Václav Havel ho rozšířil o lásku: „Pravda a láska musí zvítězit“."
    }
-  ]
+  ],
+  "context": {
+   "date": "1920",
+   "place": "Praha",
+   "work": "Standarta prezidenta republiky",
+   "scene": "Nový stát si zákonem z března 1920 určuje vlajku, znaky a prezidentskou standartu. Hledá slova, která ho spojí s dějinami staršími než habsburská vláda, a najde je v odkazu husitů."
+  }
  },
  {
   "id": "quote-cs-kryl-bratricku",
@@ -12093,7 +12552,12 @@
     "type": "text",
     "text": "Kryl emigroval v roce 1969 a jeho písně se šířily tajně."
    }
-  ]
+  ],
+  "context": {
+   "date": "1968",
+   "work": "„Bratříčku, zavírej vrátka“",
+   "scene": "Čtyřiadvacetiletý písničkář Karel Kryl reaguje na srpnový vpád vojsk jen s kytarou a hlasem. Album stejného názvu smí vyjít na jaře 1969, brzy je zakázáno a autor zůstává v Německu."
+  }
  },
  {
   "id": "quote-cs-modlitba-pro-martu",
@@ -12129,7 +12593,14 @@
     "type": "text",
     "text": "V listopadu 1989 ji Kubišová zpívala z balkonu na Václavském náměstí."
    }
-  ]
+  ],
+  "context": {
+   "date": "1968",
+   "place": "Praha",
+   "work": "„Modlitba pro Martu“, hudba Jindřich Brabec",
+   "audience": "Posluchači v okupované zemi",
+   "scene": "Píseň vznikla pro televizní seriál a po srpnové okupaci se z ní stala hymna odporu. Marta Kubišová patří k největším hvězdám, za necelé dva roky jí režim zakáže veřejně zpívat."
+  }
  },
  {
   "id": "quote-cs-kundera-pamet",
@@ -12165,7 +12636,13 @@
     "type": "text",
     "text": "Věta se cituje v debatách o historii po celém světě."
    }
-  ]
+  ],
+  "context": {
+   "date": "1978",
+   "place": "Francie",
+   "work": "„Kniha smíchu a zapomnění“, 1. část",
+   "scene": "Kundera od roku 1975 žije ve Francii a píše o zemi, která přepisuje vlastní minulost. Mirek, bývalý stoupenec reforem, si vede podrobné zápisky, i když mu přátelé radí, aby je raději ukryl."
+  }
  },
  {
   "id": "quote-cs-kundera-zert",
@@ -12197,7 +12674,13 @@
     "type": "text",
     "text": "Ludvík je vyloučen ze strany i ze školy. ==Režim nerozumí žertu.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1967",
+   "place": "Praha",
+   "work": "„Žert“",
+   "scene": "Kunderův první román vychází v době, kdy cenzura povoluje. Vrací se na začátek padesátých let, kdy se od mladých komunistů čekalo povinné nadšení a jedna pohlednice mohla rozhodnout o celém životě."
+  }
  },
  {
   "id": "quote-cs-patocka-trpet",
@@ -12233,7 +12716,14 @@
     "type": "text",
     "text": "Jeho věta je ==filosofie převedená do činu==."
    }
-  ]
+  ],
+  "context": {
+   "date": "březen 1977",
+   "place": "Praha",
+   "work": "„Co můžeme očekávat od Charty 77?“",
+   "audience": "Signatáři Charty a veřejnost",
+   "scene": "Devětašedesátiletý filozof, jemuž režim znemožnil přednášet, se postavil do čela Charty 77 a chodí na vyčerpávající výslechy. V jednom z posledních textů odpovídá těm, kdo se ptají, zda to celé má smysl."
+  }
  },
  {
   "id": "quote-cs-bata-zakaznik",
@@ -12269,7 +12759,13 @@
     "type": "text",
     "text": "Heslo je ==zkratka celé obchodní filosofie==."
    }
-  ]
+  ],
+  "context": {
+   "place": "Zlín",
+   "work": "Heslo firmy Baťa",
+   "audience": "Prodavači a zákazníci",
+   "scene": "Baťa vybudoval z rodinné dílny světový podnik a v krizi roku 1922 snížil ceny bot na polovinu. Prodavače učí, že obchod nežije z jednoho nákupu, ale z toho, že se člověk vrátí."
+  }
  },
  {
   "id": "quote-cs-werich-vyvrbi",
@@ -12305,7 +12801,10 @@
     "type": "text",
     "text": "Je to česká verze klidného optimismu."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Výrok se připisuje Janu Werichovi, herci a spisovateli, který si humor uchoval i v emigraci a za normalizace. Přesný zdroj doložen není, ale sedí k muži, jehož lidé měli rádi za klid a nadhled."
+  }
  },
  {
   "id": "quote-cs-sverak-marecku",
@@ -12341,6 +12840,11 @@
     "type": "text",
     "text": "Svěrák je i spoluautorem Járy Cimrmana a scénáře k oscarovému filmu *Kolja*."
    }
-  ]
+  ],
+  "context": {
+   "date": "1976",
+   "work": "„Marečku, podejte mi pero!“, film Oldřicha Lipského",
+   "scene": "Mistr Jiří Kroupa se kvůli povýšení musí vrátit do lavice a chodí do večerní školy, zatímco jeho syn studuje denně. Zdeněk Svěrák a Ladislav Smoljak ve scénáři ukazují, že se dospělí ve třídě chovají jako děti."
+  }
  }
 ]

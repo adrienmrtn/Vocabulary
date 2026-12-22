@@ -27,71 +27,183 @@
  {
   "word": "Lakoninen",
   "level": 1,
-  "definition": "Lyhytsanainen ja kuiva.",
-  "etymology": "Lakoniasta, Spartan ympärillä olevasta maakunnasta.",
-  "story": "Filip Makedonialainen uhkasi Spartaa: ”Jos hyökkään Lakoniaan, hävitän kaupunkinne.” Spartalaiset vastasivat yhdellä sanalla: ”Jos.”"
+  "definition": "Hyvin lyhyt ja kuiva ilmaisultaan, mutta usein osuva.",
+  "etymology": "Sana tarkoittaa alun perin ”lakonialaista”. Lakonia on Spartan kaupunkia ympäröivä seutu Kreikassa, ja spartalaiset tunnettiin vähistä sanoistaan.",
+  "story": "Kuningas Filip Makedonialainen halusi pelotella Spartaa. Antiikin kertomuksen mukaan hän uhkasi: ”Jos hyökkään Lakoniaan, hävitän kaupunkinne.” Spartalaiset lähettivät takaisin yhden sanan: ”Jos.”",
+  "example": "Kun valmentajalta kysyttiin tappiosta, vastaus oli lakoninen: ”Hävisimme.”",
+  "tip": "Lakoninen ei tarkoita töykeää eikä hiljaista. Sana kuvaa ilmaisutapaa: vastausta, kommenttia tai tyyliä, jossa on usein ripaus huumoria."
  },
  {
   "word": "Efemeerinen",
   "level": 1,
-  "definition": "Lyhytikäinen, ohimenevä.",
-  "etymology": "Kreikan sanasta ephémeros, ’päivän kestävä’.",
-  "story": "Päivänkorentojen tieteellinen nimi on Ephemeroptera: aikuisena ne elävät joskus vain muutaman tunnin."
+  "definition": "Hyvin lyhytikäinen: kestää vain hetken ja katoaa.",
+  "etymology": "Kreikan sanasta ephémeros, ”päivän kestävä”. Sanaa käytettiin muun muassa kuumeesta, joka meni ohi vuorokaudessa.",
+  "story": "Lämpimänä iltana joesta nousee tuhansia päivänkorentoja. Ne ovat eläneet vedessä toukkina, jotkin vuosia. Nyt niillä on siivet, mutta ne eivät pysty syömään. Ne parittelevat, munivat ja kuolevat, usein vuorokaudessa. Tutkijat antoivat niille nimen Ephemeroptera.",
+  "parts": [
+   {
+    "word": "epi",
+    "note": "Kreikkaa: päällä tai aikana."
+   },
+   {
+    "word": "hemera",
+    "note": "Kreikkaa: päivä."
+   }
+  ],
+  "join": "+",
+  "example": "Somessa maine on usein efemeeristä.",
+  "tip": "Kirjakielen sana, joka sopii taiteeseen, muotiin ja maineeseen. Arjessa riittää lyhytikäinen tai ohimenevä."
  },
  {
   "word": "Sykofantti",
   "level": 1,
-  "definition": "Mielistelijä, ilmiantaja.",
-  "etymology": "Kreikan sanasta sykophántes, ’viikunan näyttäjä’.",
-  "story": "Ateenassa se tarkoitti ammattimaista ilmiantajaa. Miksi viikuna? Siitä kiistelivät jo kreikkalaiset itse."
+  "definition": "Ihminen, joka mielistelee vaikutusvaltaisia oman etunsa vuoksi. Antiikin Ateenassa: rahasta toimiva ilmiantaja.",
+  "etymology": "Kreikan sanasta sykophántes, kirjaimellisesti ”viikunoiden näyttäjä”. Miksi juuri viikunoiden, sitä eivät varmasti tienneet edes kreikkalaiset.",
+  "story": "Ateenassa ei ollut syyttäjää. Kuka tahansa kansalainen sai haastaa toisen oikeuteen, ja joissakin jutuissa syytteen nostaja sai osan sakosta. Jotkut tekivät siitä ammatin ja uhkailivat rikkaita naapureitaan oikeusjutuilla. Heitä kutsuttiin sykofanteiksi.",
+  "parts": [
+   {
+    "word": "sykon",
+    "note": "Kreikkaa: viikuna, hedelmä, jota kasvatettiin kaikkialla Ateenan ympärillä."
+   },
+   {
+    "word": "phainein",
+    "note": "Kreikkaa: näyttää tai paljastaa."
+   }
+  ],
+  "join": "+",
+  "example": "Johtaja oli ympäröinyt itsensä sykofanteilla, jotka nauroivat kaikille hänen vitseilleen.",
+  "tip": "Sana on harvinainen ja halventava. Puheessa sanotaan mieluummin mielistelijä tai nuoleskelija."
  },
  {
   "word": "Kalsea",
   "level": 1,
-  "definition": "Kolea, kylmä ja ankea.",
-  "etymology": "Vanha suomalainen sana, sukua sanoille kalsa ja kolea.",
-  "story": "Kalsea kuvaa sitä kosteaa kylmyyttä, joka tunkee luihin asti: syksyn sää tai tyly vastaanotto."
+  "definition": "Epämiellyttävän kylmä ja kolkko. Sanotaan säästä, paikasta, äänestä tai ihmisen käytöksestä.",
+  "etymology": "Vanha kuvaileva sana, jonka rinnalla murteissa tunnetaan myös kalsa. Tarkempi alkuperä on epävarma.",
+  "story": "Marraskuun ilta Helsingin rannassa. Lunta ei ole, mereltä puhaltaa, ja kosteus menee takin läpi. Mittari näyttää kahta plusastetta, mutta talvipakkanenkin tuntuisi lämpimämmältä. Tätä ei sanota pakkaseksi eikä viileydeksi. Se on kalseaa.",
+  "example": "Odotushuone oli kalsea, ja valot surisivat katossa.",
+  "tip": "Kalsea ei kerro vain lämpötilasta vaan tunnelmasta. Siksi myös ääni, hymy tai vastaanotto voi olla kalsea."
  },
  {
   "word": "Ataraksia",
   "level": 1,
-  "definition": "Mielenrauha, järkkymättömyys.",
-  "etymology": "Kreikan sanasta ataraxía, ’häiriintymättömyys’.",
-  "story": "Se oli epikurolaisten ja stoalaisten ihanne: mikään ulkoinen ei saa järkyttää mieltä."
+  "definition": "Mielen tyyneys, jota huolet, halut ja vastoinkäymiset eivät horjuta.",
+  "etymology": "Kreikan sanasta ataraxía, vapaus levottomuudesta. Filosofit tarkoittivat sillä rauhaa, johon päästään ajattelemalla selkeästi.",
+  "story": "Noin vuonna 306 eaa. Epikuros osti puutarhan Ateenasta. Siellä hän eli ystäviensä kanssa leivällä, vedellä ja keskusteluilla. Myös naisia ja orjia oli mukana. Hän opetti, että ataraksiaan pääsee, kun lakkaa pelkäämästä jumalia ja kuolemaa.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Kreikan etuliite, joka tarkoittaa ”ilman”."
+   },
+   {
+    "word": "tarachē",
+    "note": "Kreikkaa: levottomuus tai sekasorto."
+   }
+  ],
+  "join": "+",
+  "example": "Muuttokaaoksen keskellä hän luki kirjaa ataraksian vallassa.",
+  "tip": "Filosofian sana. Älä sekoita apatiaan: apatia on nykykielessä välinpitämättömyyttä, ataraksia taas tyyneyttä, jonka eteen on tehty työtä."
  },
  {
   "word": "Poronkusema",
   "level": 2,
-  "definition": "Vanha matkan mitta, noin seitsemän ja puoli kilometriä.",
-  "etymology": "Sanoista poro ja kusta.",
-  "story": "Poronkusema on matka, jonka poro jaksaa vetää ahkioa ennen kuin sen täytyy pysähtyä virtsaamaan."
+  "definition": "Vanha pohjoinen matkan mitta: noin seitsemän ja puoli kilometriä.",
+  "etymology": "Yhdyssana kertoo asian suoraan: matka, jonka vetävä poro kulkee ennen kuin sen on pysähdyttävä virtsaamaan.",
+  "story": "Talvi Lapissa ennen teitä ja moottorikelkkoja. Poro vetää rekeä lumen yli, eikä kukaan mittaa kilometrejä. Sanotaan, ettei poro voi virtsata juostessaan ja että liian pitkä matka tekee sille pahaa. Siksi ajaja pysähtyi ajoissa, ja pysähdyksistä tuli mitta.",
+  "parts": [
+   {
+    "word": "poro",
+    "note": "Kesytetty peura, joka on vetänyt Lapissa ihmisiä ja tavaraa vuosisatojen ajan."
+   },
+   {
+    "word": "kusema",
+    "note": "Kusta-verbistä. Tässä se tarkoittaa taukoa, joka mittaa matkan."
+   }
+  ],
+  "join": "+",
+  "example": "Lähin kauppa on täältä kolmen poronkuseman päässä.",
+  "tip": "Nykyään sanaa käytetään leikillisesti. Tarkka pituus vaihtelee kertojan, kelin ja poron mukaan, joten älä suunnista sen varassa."
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Sana, joka esiintyy tekstissä tai kielessä vain kerran.",
-  "etymology": "Kreikan ilmauksesta hápax legómenon, ’kerran sanottu’.",
-  "story": "Homeroksen runoissa niitä on satoja: niiden merkitys on arvattava asiayhteydestä."
+  "definition": "Sana, joka tunnetaan vain yhdestä ainoasta kohdasta: yhdessä tekstissä, yhdellä kirjailijalla tai koko kielessä.",
+  "etymology": "Lyhenne kreikan ilmauksesta hápax legómenon, ”kerran sanottu”. Antiikin oppineet merkitsivät tällaisia sanoja muistiin.",
+  "story": "Kääntäjä istuu Iliaan ääressä ja kohtaa sanan, jota ei ole missään muualla. Yksikään sanakirja ei auta. Hänen on arvattava merkitys asiayhteydestä, kuten Aleksandrian kirjastonhoitajat yli kaksituhatta vuotta sitten. Homeroksella tällaisia sanoja on satoja.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "Kreikkaa: yhden ainoan kerran."
+   },
+   {
+    "word": "legómenon",
+    "note": "Kreikkaa: sanottu."
+   }
+  ],
+  "join": "+",
+  "example": "Tutkijat kiistelevät sanan merkityksestä, sillä se on hapax.",
+  "tip": "Kielentutkijat käyttävät usein koko ilmausta: hapax legomenon, monikossa hapax legomena."
  },
  {
   "word": "Palimpsesti",
   "level": 2,
-  "definition": "Käsikirjoitus, jonka vanha teksti on raaputettu pois ja kirjoitettu yli.",
-  "etymology": "Kreikan sanasta palímpsestos, ’uudelleen raaputettu’.",
-  "story": "Munkit raaputtivat vanhaa pergamenttia käyttääkseen sen uudelleen. Vuonna 1906 rukouskirjan alta paljastui kadonnut Arkhimedeen teos."
+  "definition": "Käsikirjoitus, josta vanha teksti on raaputettu pois ja jonka päälle on kirjoitettu uusi. Kuvaannollisesti: jokin, jossa menneet kerrokset näkyvät.",
+  "etymology": "Kreikan sanasta palímpsestos, ”uudelleen raaputettu”. Eläimen nahasta tehty pergamentti oli niin kallista, että se kannatti käyttää kahdesti.",
+  "story": "Vuonna 1906 tanskalainen tutkija Johan Ludvig Heiberg tutki keskiaikaista rukouskirjaa Konstantinopolissa. Rukousten alta kuulsi haaleampi teksti. Se oli matemaatikko Arkhimedeen teoksia, joista yhtä oli luultu kadonneeksi.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "Kreikkaa: uudelleen."
+   },
+   {
+    "word": "psen",
+    "note": "Kreikkaa: raaputtaa tai hangata."
+   }
+  ],
+  "join": "+",
+  "example": "Rooma on palimpsesti, jossa jokainen vuosisata on rakentanut edellisen päälle.",
+  "tip": "Sanaa käytetään usein kuvaannollisesti kaupungeista, muistista ja taiteesta.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Arkhimedeen palimpsesti: päällä mustat rukoukset, alla poikittain vanhempi teksti kuvioineen · Matthew Kon"
  },
  {
   "word": "Apotrooppinen",
   "level": 2,
-  "definition": "Pahaa torjumaan tarkoitettu.",
-  "etymology": "Kreikan sanasta apotrépein, ’kääntää pois’.",
-  "story": "Kreikkalaiset maalasivat laivojensa keulaan silmiä, joiden piti torjua onnettomuus."
+  "definition": "Sellainen, jonka uskotaan torjuvan pahaa, esimerkiksi amuletti, merkki tai ele.",
+  "etymology": "Kreikan verbistä apotrépein, ”kääntää pois”. Apotrooppinen esine ei siis tuo onnea vaan kääntää onnettomuuden muualle.",
+  "story": "Ateenalainen juhlavieras nostaa viinimaljan huulilleen. Maljan kylkeen on maalattu kaksi suurta silmää, ja vastapäätä istuva näkee kasvojen tilalla tuijottavan naamion. Samanlaisia silmiä maalattiin laivojen keulaan. Niiden tehtävänä pidetään usein pahan torjumista.",
+  "parts": [
+   {
+    "word": "apo",
+    "note": "Kreikkaa: pois."
+   },
+   {
+    "word": "trépein",
+    "note": "Kreikkaa: kääntää."
+   }
+  ],
+  "join": "+",
+  "example": "Oven yläpuolelle naulattu hevosenkenkä on apotrooppinen esine.",
+  "tip": "Tutkimuksen kieltä: sana esiintyy arkeologiassa ja kansanperinteessä. Arjessa sanotaan pahaa torjuva tai suojaava."
  },
  {
   "word": "Petrikoori",
   "level": 2,
-  "definition": "Sateen maanläheinen tuoksu kuivalla maalla.",
-  "etymology": "Kreikan sanoista petra, ’kivi’, ja ikhor, jumalten veri.",
-  "story": "Kaksi australialaista kemistiä keksi sanan vuonna 1964, kun he löysivät öljyn, jota kuivat kivet varastoivat ja sade vapauttaa."
+  "definition": "Raikas, maanläheinen tuoksu, joka nousee maasta, kun kuivan ajan jälkeen sataa.",
+  "etymology": "Kaksi tutkijaa loi sanan vuonna 1964 kreikan sanoista petra, kivi, ja ikhor, neste, joka virtaa jumalten suonissa Homeroksen runoissa.",
+  "story": "Australiassa kemistit Isabel Bear ja Richard Thomas pohtivat, miksi sade tuoksuu. He huomasivat, että kuivat kivet ja savi imevät itseensä kasvien öljyjä. Kun pisarat osuvat maahan, tuoksu vapautuu. He kertoivat löydöstä Nature-lehdessä 1964 ja antoivat sille nimen.",
+  "parts": [
+   {
+    "word": "petra",
+    "note": "Kreikkaa: kivi tai kallio."
+   },
+   {
+    "word": "ikhor",
+    "note": "Jumalten veri kreikkalaisissa taruissa."
+   }
+  ],
+  "join": "+",
+  "example": "Kolmen viikon helteen jälkeen satoi, ja piha tuoksui petrikoorilta.",
+  "tip": "Sana on suomessa harvinainen, ja sen voi joutua selittämään. Tavallisesti puhutaan sateen tuoksusta.",
+  "image": "petrichor",
+  "image_caption": "Sade osuu maahan: juuri nyt tuoksu nousee · Yuna Izmaya, CC BY-SA 4.0"
  }
 ]

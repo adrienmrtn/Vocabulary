@@ -1,8 +1,19 @@
 {
  "expression": "Ana ugglor i mossen",
- "meaning": "Misstänka att något inte står rätt till.",
- "origin": "Ursprunget är oklart. En vanlig teori är att ordet « ugglor » från början var ett annat ord som har missuppfattats, men det är inte belagt.",
- "story": "Föreställ dig en mörk myr där något rör sig mellan tuvorna. Du ser inget tydligt, men du anar att något lurar där. Precis så känns det när något verkar misstänkt.",
+ "meaning": "Misstänka att något inte står rätt till, fast man ännu inte vet vad det är.",
+ "parts": [
+  {
+   "word": "Ulvar i mossen",
+   "note": "Vargar i myren, en verklig fara. ”Ulv” är ett gammalt ord för varg, och på Jylland i Danmark lät flertalet ungefär som ”uller”."
+  },
+  {
+   "word": "Ugglor i mossen",
+   "note": "Ett ord man inte kände igen blev ett annat som lät nästan likadant. Faran försvann, men misstanken stannade kvar."
+  }
+ ],
+ "join": "→",
+ "origin": "Uttrycket kom hit från Danmark, där man säger ”der er ugler i mosen”. Förklaringen med vargarna är den vanligaste, men den är inte bevisad. Fågeln tycks alltså ha hamnat i myren av misstag.",
+ "story": "En höstkväll på Jylland. En bonde går hem längs myren, där dimman ligger tät över tuvorna. Något rör sig där ute. Han ser ingenting, men han skyndar på stegen, för det kan vara varg.\n\nDet är den känslan som lever kvar. I dag räcker det med en kollega som plötsligt är misstänkt vänlig, eller en räkning som är lite för låg. Man ser ingen fara, men man anar den.",
  "example": "När chefen plötsligt bjöd alla på lunch anade vi ugglor i mossen.",
- "tip": "Samma uttryck finns på danska: « der er ugler i mosen »."
+ "tip": "Man anar ugglor i mossen, eller säger att det är ugglor i mossen. Alltid flertal: en ensam uggla fungerar inte. Uttrycket är vardagligt men går bra även i en tidning."
 }

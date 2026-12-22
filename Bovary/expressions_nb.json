@@ -1492,11 +1492,11 @@
   "story": [
    {
     "title": "Fabelen",
-    "text": "Æsop og La Fontaine fortalte om jegere som solgte skinnet av en bjørn før de hadde fanget den."
+    "text": "La Fontaine fortalte i 1668 om to venner som solgte skinnet av en bjørn før de hadde fanget den."
    },
    {
     "title": "Advarsel",
-    "text": "Bjørnen slapp unna, og jegerne satt igjen med gjeld."
+    "text": "Da bjørnen dukket opp, ble de vettskremte, og handelen falt i fisk."
    }
   ],
   "today": "Vi advarer mot å glede seg for tidlig.",
@@ -1507,7 +1507,7 @@
   "quiz": {
    "question": "Hvem fortalte fabelen?",
    "choices": [
-    "Æsop og La Fontaine",
+    "La Fontaine",
     "Asbjørnsen og Moe",
     "Grimm"
    ],
@@ -1722,8 +1722,8 @@
   "hook": "Kan man smøre på tålmodighet?",
   "story": [
    {
-    "title": "Som smør",
-    "text": "Bildet er hentet fra kjøkkenet: man smører et tynt lag over seg, som smør på brødskiva."
+    "title": "Som en salve",
+    "text": "Bildet er å smøre seg inn, som med en salve: Tålmodigheten blir et lag som beskytter mens man venter."
    },
    {
     "title": "Lang venting",
@@ -1736,11 +1736,11 @@
    "Smør deg med tålmodighet, våren kommer."
   ],
   "quiz": {
-   "question": "Hvorfra er bildet hentet?",
+   "question": "Hva betyr uttrykket?",
    "choices": [
-    "Kjøkkenet",
-    "Fjøset",
-    "Kirken"
+    "Å belage seg på å vente",
+    "Å smøre matpakke",
+    "Å skryte av seg selv"
    ],
    "answer": 0
   }
@@ -1892,7 +1892,7 @@
    },
    {
     "title": "Usikker opprinnelse",
-    "text": "Det fortelles ulike anekdoter om opphavet, men ingen er sikre. Uttrykket er typisk norsk."
+    "text": "Det fortelles ulike anekdoter om opphavet, men ingen er sikre. Uttrykket finnes også på dansk og svensk."
    }
   ],
   "today": "Vi sier det når noen blir avslørt eller sitter i klisteret.",
@@ -1921,7 +1921,7 @@
   "story": [
    {
     "title": "Eventyret",
-    "text": "I folkeeventyret samlet av Asbjørnsen og Moe krangler en kone med mannen sin: han sier enga er slått, hun påstår den er klipt. Hun gir seg aldri."
+    "text": "I folkeeventyret samlet av Asbjørnsen og Moe krangler en kone med mannen sin: Han sier at åkeren skal skjæres, hun påstår at den skal klippes. Hun gir seg aldri."
    },
    {
     "title": "Mot strømmen",
@@ -2086,7 +2086,7 @@
   "story": [
    {
     "title": "Roret",
-    "text": "Styr betyr ror. Et skip som går over styr, kan ikke lenger styres."
+    "text": "Styr betyr ror. Uttrykket kommer trolig fra sjømannsspråket, om det som gikk over bord bak ved roret og var tapt."
    },
    {
     "title": "Planer som havarerer",
@@ -2408,7 +2408,7 @@
  {
   "id": "nb-sette-taering-etter-naering",
   "expression": "Sette tæring etter næring",
-  "meaning": "Bruke ikke mer enn man tjener.",
+  "meaning": "Ikke bruke mer enn man tjener.",
   "level": 2,
   "theme": "trade",
   "era": "1700-tallet",
@@ -2420,7 +2420,7 @@
    },
    {
     "title": "Husholdning",
-    "text": "Rådet stammer fra gamle husholdningsbøker."
+    "text": "Rådet er gammelt og hørte til den kloke husholdningen: Bruk ikke mer enn det som kommer inn."
    }
   ],
   "today": "Om ansvarlig økonomi.",
@@ -2584,8 +2584,8 @@
     "text": "Den tyske munken Thomas Murner brukte bildet i 1512."
    },
    {
-    "title": "Felles bad",
-    "text": "Hele familien badet i samme vann. Til slutt var vannet så grumsete at et barn kunne forsvinne."
+    "title": "En moderne myte",
+    "text": "Det fortelles at hele familien badet i samme vann, så grumsete at et barn kunne forsvinne i det. Det er en moderne myte; bildet er bare en overdrivelse."
    }
   ],
   "today": "Om overdrevne reformer.",
@@ -2746,7 +2746,7 @@
   "story": [
    {
     "title": "Asculum",
-    "text": "Kong Pyrrhos av Epirus slo romerne i 279 f.Kr., men mistet så mange soldater at han ikke kunne fortsette."
+    "text": "Kong Pyrrhus av Epirus slo romerne i 279 f.Kr., men mistet så mange soldater at han ikke kunne fortsette."
    },
    {
     "title": "Plutark",
@@ -2759,7 +2759,7 @@
    "Det var en pyrrhusseier."
   ],
   "quiz": {
-   "question": "Hvem slo Pyrrhus?",
+   "question": "Hvem vant Pyrrhus over i 279 f.Kr.?",
    "choices": [
     "Romerne",
     "Perserne",
@@ -2972,16 +2972,16 @@
   "meaning": "Noe mistenkelig er på gang.",
   "level": 1,
   "theme": "farm",
-  "era": "1800-tallet",
-  "hook": "Hva gjør uglene?",
+  "era": "1700-tallet",
+  "hook": "Var det virkelig ugler?",
   "story": [
    {
-    "title": "Varsel",
-    "text": "Ugler ble sett som et varsel om ulykke."
+    "title": "Ulver, ikke ugler",
+    "text": "Uttrykket kommer fra dansk. Opprinnelig var det ulver i mosen, og ulv kunne i dansk dialekt lyde nesten som ugle."
    },
    {
-    "title": "Mosen",
-    "text": "Myra og mosen var skumle steder der man gikk seg vill."
+    "title": "Ulven forsvant",
+    "text": "Da ulvene forsvant fra Danmark, ga ordene ikke lenger mening, og ulvene ble til ugler."
    }
   ],
   "today": "Om mistanke.",
@@ -2990,11 +2990,11 @@
    "Det er ugler i mosen her."
   ],
   "quiz": {
-   "question": "Hva var uglen et tegn på?",
+   "question": "Hvilket dyr var det opprinnelig i mosen?",
    "choices": [
-    "Ulykke",
-    "Rikdom",
-    "Vår"
+    "Ulver",
+    "Rever",
+    "Bjørner"
    ],
    "answer": 0
   }
@@ -3042,8 +3042,8 @@
   "hook": "Hva er baklås?",
   "story": [
    {
-    "title": "Geværet",
-    "text": "Baklåsen er mekanismen bak i et gevær. Hvis den setter seg fast, kan man ikke skyte."
+    "title": "Låsen",
+    "text": "En lås går i baklås når den har satt seg fast, så nøkkelen verken kan låse opp eller igjen."
    },
    {
     "title": "Hodet",
@@ -3056,11 +3056,11 @@
    "Jeg gikk helt i baklås på eksamen."
   ],
   "quiz": {
-   "question": "Hvor sitter baklåsen?",
+   "question": "Hva var det som opprinnelig gikk i baklås?",
    "choices": [
-    "I et gevær",
-    "I en dør",
-    "I en bil"
+    "En lås",
+    "Et gevær",
+    "En bil"
    ],
    "answer": 0
   }

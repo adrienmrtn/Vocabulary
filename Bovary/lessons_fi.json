@@ -210,7 +210,14 @@
     "type": "text",
     "text": "Pitkä puhe unohtui, lyhyt jäi. Kolmesta sanasta kasvoi lause, jonka ihmiset osaavat ulkoa yli 160 vuotta myöhemmin."
    }
-  ]
+  ],
+  "context": {
+   "date": "19. marraskuuta 1863",
+   "place": "Gettysburgin sotilashautausmaa, Pennsylvania",
+   "work": "Sotilashautausmaan vihkiäiset",
+   "audience": "Hautojen äärelle kokoontunut väkijoukko",
+   "scene": "Lincoln johtaa maata, jonka sisällissota on repinyt kahtia. Häntä on pyydetty sanomaan muutama sana päivän pääpuhujan jälkeen, ja hänen on kerrottava, miksi niin moni on kuollut ja miksi sotaa yhä jatketaan."
+  }
  },
  {
   "id": "ylevä",
@@ -457,7 +464,14 @@
     "type": "text",
     "text": "Kertosäe kulkee pidemmälle kuin argumentti, koska sen jaksaa muistaa. Siksi nainen, joka ei osannut kirjoittaa, sai nimensä historiaan toisen kirjoittamalla lauseella."
    }
-  ]
+  ],
+  "context": {
+   "date": "29. toukokuuta 1851",
+   "place": "Akron, Ohio",
+   "work": "Ohion naisten oikeuksien kokous",
+   "audience": "Kokousväki, mukana useita pappeja",
+   "scene": "Truth on noin viisikymmentävuotias kiertävä saarnaaja, joka on syntynyt orjaksi. Hän pyytää puheenvuoron ilman papereita. Puheesta on kaksi kirjallista versiota, vuosilta 1851 ja 1863, ja ne eroavat jyrkästi toisistaan."
+  }
  },
  {
   "id": "vilpitön",
@@ -715,7 +729,14 @@
     "type": "text",
     "text": "Aina kun joku nimeää vastustajansa kasvoihin, hän tekee saman kuin Cicero. Lause on yli kaksi tuhatta vuotta vanha, ja sen alku on yhä kaikkien tuntema."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. marraskuuta 63 eaa.",
+   "place": "Jupiter Statorin temppeli, Rooma",
+   "work": "Ensimmäinen puhe Catilinaa vastaan",
+   "audience": "Rooman senaatti, Catilina itse paikalla",
+   "scene": "Konsuli Cicero on juuri välttänyt murhayrityksen. Hän tietää vallankaappauksen olevan tekeillä, mutta senaatti epäröi. Nyt hänen on saatava vastustajansa paljastamaan itsensä tai poistumaan kaupungista."
+  }
  },
  {
   "id": "väkevä",
@@ -989,7 +1010,14 @@
     "type": "text",
     "text": "Tuhoamisen voi aloittaa vain, jos uskaltaa ensin myöntää, ettei kaikkea voi muuttaa."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. heinäkuuta 1849",
+   "place": "Lakiasäätävä kansalliskokous, Palais Bourbon, Pariisi",
+   "work": "Keskustelu julkista köyhäinapua koskevista laeista",
+   "audience": "Kansalliskokouksen edustajat",
+   "scene": "Hugo on juhlittu kirjailija, joka on valittu konservatiivien listalta. Hän ottaa puheeksi köyhimmät salissa, joka puhuisi mieluummin järjestyksestä. Päivä vie hänet askeleen kauemmas omista riveistään."
+  }
  },
  {
   "id": "itsepintainen",
@@ -1266,7 +1294,14 @@
     "type": "text",
     "text": "Danton giljotinoitiin 5. huhtikuuta 1794. Hänen patsaansa Odéonin risteyksessä Pariisissa, pystytetty 1891, kantaa jalustassaan tuon lauseen."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. syyskuuta 1792",
+   "place": "Lakiasäätävä kokous, Salle du Manège, Pariisi",
+   "work": "Puhe isänmaan puolustuksesta",
+   "audience": "Kokouksen edustajat",
+   "scene": "Kuningas on syrjäytetty kolme viikkoa aiemmin, ja vihollinen lähestyy pääkaupunkia. Oikeusministeri Dantonin on saatava pelästynyt kaupunki tarttumaan aseisiin eikä pakenemaan. Samana päivänä vankiloissa alkaa verilöyly."
+  }
  },
  {
   "id": "ynseä",
@@ -1550,7 +1585,14 @@
     "type": "text",
     "text": "Hän ei kiistänyt sitä, mitä kaikki ajattelivat. Hän otti sen haltuun."
    }
-  ]
+  ],
+  "context": {
+   "date": "elokuu 1588",
+   "place": "Tilburyn leiri Thamesin varrella, Essex",
+   "work": "Puhe Tilburyn joukoille",
+   "audience": "Englannin maa-armeijan sotilaat",
+   "scene": "Espanjan laivasto on hajallaan, mutta leirissä ei tiedetä, onko vaara ohi. Kuningatar on tullut sotilaidensa luo osoittaakseen jakavansa riskin. Sanat tunnetaan kirjeestä, joka kirjoitettiin vuosikymmeniä myöhemmin."
+  }
  },
  {
   "id": "kaiho",
@@ -1836,7 +1878,14 @@
     "type": "text",
     "text": "Kaksi pientä sanaa riittää: kun pronominit ovat eri puolilla, ei tarvita huutoa."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. heinäkuuta 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "Itsenäisyyspäivän juhlapuhe",
+   "audience": "Viitisen- tai kuutisensataa kuulijaa",
+   "scene": "Douglass on orjuudesta paennut lehtimies ja liikkeensä suuria puhujia. Hänet on kutsuttu juhlimaan vapautta aikana, jolloin miljoonat ihmiset ovat yhä toisten omaisuutta. Salissa odotetaan tuttua ylistystä."
+  }
  },
  {
   "id": "kiihko",
@@ -2099,7 +2148,14 @@
     "type": "text",
     "text": "Lyseon salissa kaikui silloin vain koulupuhe. Silti se on yksi niistä harvoista, jotka ihmiset muistavat vielä sata vuotta myöhemmin, yhden toistuvan alun ansiosta."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. heinäkuuta 1903",
+   "place": "Albin lyseo, Etelä-Ranska",
+   "work": "Puhe nuorisolle palkintojenjakojuhlassa",
+   "audience": "Oppilaat, vanhemmat ja opettajat",
+   "scene": "Sosialistipoliitikko on palannut kouluun, jossa hän aloitti nuorena filosofian opettajana. Hänen pitäisi sanoa jotain niille, jotka pian jättävät koulunpenkin. Hän puhuu rauhasta, työstä ja luonteen lujuudesta."
+  }
  },
  {
   "id": "mielijohde",
@@ -2354,7 +2410,14 @@
     "type": "text",
     "text": "Tyylioppi pysyy silti: kun asia on tarpeeksi raskas, lyhyet virkkeet riittävät, ja niiden sitominen olisi jo todistelua."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. lokakuuta 1877",
+   "place": "Bear Paw -vuoret, Montana",
+   "work": "Antautuminen nez percé -kansan paon päätteeksi",
+   "audience": "Eversti Miles ja kenraali Howard",
+   "scene": "Joseph puhuu uupuneen kansan puolesta, jota on piiritetty päiväkausia lumessa ja pakkasessa. Moni muu johtaja on kuollut. Sanat ovat säilyneet tulkin ja upseerin kautta, joten tarkka muoto on kiistanalainen."
+  }
  },
  {
   "id": "vivahde",
@@ -2608,7 +2671,14 @@
     "type": "text",
     "text": "Kauniit sanat jäävät siis näytelmäkirjailijalta, ja ne osoittavat, että ylistys voi olla terävin ase."
    }
-  ]
+  ],
+  "context": {
+   "date": "noin 1599, painettu 1623",
+   "place": "Rooman Forum, näytelmässä",
+   "work": "Julius Caesar, 3. näytös, 2. kohtaus",
+   "audience": "Rooman kansa näyttämöllä",
+   "scene": "Caesar on juuri murhattu, ja kansa on hurrannut murhaajille. Antonius saa puhua paarien ääressä, mutta vain murhaajien ehdoilla. Yksikin väärä sana voi viedä hengen, joten kaikki riippuu siitä, miten hän asettelee puheensa."
+  }
  },
  {
   "id": "nuhdella",
@@ -2882,7 +2952,14 @@
     "type": "text",
     "text": "Seuraavana kesänä Ateenaan puhkesi rutto, Perikles kuoli vuonna 429 eKr., ja sota hävittiin. Virke eli kauemmin kuin kaupunki, jota se ylisti."
    }
-  ]
+  ],
+  "context": {
+   "date": "talvi 431/430 eaa.",
+   "place": "Julkinen hautausmaa, Ateena",
+   "work": "Hautajaispuhe, Thukydides II, 35–46",
+   "audience": "Ateenalaiset, muukalaiset ja kaatuneiden omaiset",
+   "scene": "Perikles on kaupungin johtava poliitikko ja ajoi itse sotaa Spartaa vastaan. Nyt hänen on lohdutettava ensimmäisten uhrien perheitä ja saatava kaupunki kestämään. Puheen on välittänyt historioitsija Thukydides omin sanoin."
+  }
  },
  {
   "id": "uhkua",
@@ -3169,7 +3246,14 @@
     "type": "text",
     "text": "**Toinen äänestys** määräsi kuoleman. Platon oli paikalla, mutta kirjoitti vasta jälkeenpäin, ja Xenofonkin kirjoitti oman, erilaisen puolustuspuheensa. Puhuva Sokrates on Platonin Sokrates."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 eaa.",
+   "place": "Kansantuomioistuin, Ateena",
+   "work": "Platon, Sokrateen puolustuspuhe, 21d",
+   "audience": "Noin viisisataa valamiestä",
+   "scene": "Vanha mies, joka on vuosikymmeniä kuulustellut ateenalaisia kaduilla ja toreilla, on syytettynä jumalattomuudesta ja nuorison turmelemisesta. Henki on vaarassa, mutta hän ei mielistele. Sanat kirjoitti muistiin Platon."
+  }
  },
  {
   "id": "kavala",
@@ -3456,7 +3540,14 @@
     "type": "text",
     "text": "Suomalaiselle lukijalle sama ajatus, samat velvollisuudet ja samat oikeudet, on tuttu omasta historiasta: Suomi antoi naisille äänioikeuden ja vaalikelpoisuuden vuonna 1906 ensimmäisenä Euroopassa, ja eduskuntaan valittiin seuraavana vuonna yhdeksäntoista naista."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 eaa.",
+   "place": "Forum Romanum, Rooma",
+   "work": "Puhe rikkaille naisille määrättyä veroa vastaan",
+   "audience": "Triumviirit ja Forumin väki",
+   "scene": "Hortensia puhuu naisten puolesta, joiden pitäisi maksaa sisällissota. Roomaa hallitsee kolme miestä, jotka surmauttavat vastustajiaan, eikä kukaan mies uskalla puolustaa heitä. Puhe on säilynyt vain Appianoksen kreikaksi."
+  }
  },
  {
   "id": "ylenpalttinen",
@@ -3726,7 +3817,14 @@
     "type": "text",
     "text": "Puhetta tuskin lausuttiin sillä rannalla. Silti se tiivistää tilanteen niin hyvin, ettei ylitystä enää kerrota ilman sitä."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Etelä-Espanja, Gibraltarinsalmen lähellä",
+   "work": "Puhe ennen taistelua, al-Maqqarin mukaan (n. 1630)",
+   "audience": "Tariqin joukot, perimätiedon mukaan",
+   "scene": "Komentaja on tuonut armeijansa salmen yli ja odottaa taistelua visigoottien kuningasta vastaan. Näin kronikat kertovat, mutta varhaisimmat lähteet eivät mainitse puhetta. Se on todennäköisesti sepitetty jälkikäteen."
+  }
  },
  {
   "id": "rietas",
@@ -3994,7 +4092,14 @@
     "type": "text",
     "text": "Kuuluisat sanat, saksaksi ”Hier stehe ich, ich kann nicht anders”, puuttuvat istunnon pöytäkirjoista ja ilmestyvät painettuun versioon vähän myöhemmin. ==Legenda säilytti asennon mutta hylkäsi menetelmän.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "18. huhtikuuta 1521",
+   "place": "Wormsin valtiopäivät",
+   "work": "Vastaus valtiopäivien edessä",
+   "audience": "Keisari Kaarle V, ruhtinaat ja kirkonmiehet",
+   "scene": "Luther on jo kirkonkirouksessa ja on saanut yhden yön miettimisaikaa. Jos hän ei peru kirjoituksiaan, hänet voidaan tuomita harhaoppisena. Kuuluisimmat sanat puuttuvat pöytäkirjoista ja ilmestyivät vasta painettuun tekstiin."
+  }
  },
  {
   "id": "auvo",
@@ -4294,7 +4399,14 @@
     "type": "text",
     "text": "Siirtokuntalaiset ymmärsivät kyllä: vuonna 1661 he karkottivat Vieiran ja jesuiitat Maranhãosta."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. kesäkuuta 1654",
+   "place": "São Luís do Maranhão, Brasilia",
+   "work": "Pyhän Antoniuksen saarna kaloille",
+   "audience": "Siirtokunnan asukkaat",
+   "scene": "Jesuiitta Vieira on riidoissa siirtokunnan maanomistajien kanssa, jotka pitävät alkuperäiskansojen ihmisiä orjina. Muutaman päivän päästä hän purjehtii salaa Lissaboniin hakemaan kuninkaan apua. Sitä ennen hän saarnaa."
+  }
  },
  {
   "id": "sulous",
@@ -4584,7 +4696,14 @@
     "type": "text",
     "text": "Päätöslauselmat menivät läpi niukasti, ja Lexingtonin taistelu alkoi alle neljän viikon kuluttua. Sanat voivat olla Wirtin, mutta dilemma oli jo tehnyt työnsä."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. maaliskuuta 1775",
+   "place": "St. John’s Church, Richmond, Virginia",
+   "work": "Virginian toinen konventti",
+   "audience": "Edustajat, joukossa Washington ja Jefferson",
+   "scene": "Asianajaja Henry vaatii siirtokuntaa aseistautumaan, vaikka moni toivoo yhä sovintoa kuninkaan kanssa. Kukaan ei kirjoittanut puhetta muistiin. Elämäkerturi William Wirt kokosi tekstin todistajien muistoista ja julkaisi sen 1817."
+  }
  },
  {
   "id": "hiisi",
@@ -4878,7 +4997,14 @@
     "type": "text",
     "text": "Tasavalta valoi kohtauksen pronssiin vuosisata myöhemmin. Kuningas antoi periksi 27. kesäkuuta, ja kasvot ovat pronssissa, mutta tarkat sanat eivät ole missään."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. kesäkuuta 1789",
+   "place": "Salle des Menus-Plaisirs, Versailles",
+   "work": "Vastaus Dreux-Brézélle kuninkaan istunnon jälkeen",
+   "audience": "Kuninkaan seremoniamestari ja saliin jääneet edustajat",
+   "scene": "Kuningas on käskenyt säädyt eri saleihin, mutta osa edustajista jää istumaan. Puheenvuoron ottaa Mirabeau, pahamaineinen kreivi, jonka kolmas sääty on valinnut edustajakseen. Hänen sanoistaan on useita versioita."
+  }
  },
  {
   "id": "paatos",
@@ -5160,7 +5286,14 @@
     "type": "text",
     "text": "Ranska lakkautti kuolemanrangaistuksen vasta 9. lokakuuta 1981. Suomessa rauhanajan rikosten kuolemanrangaistus poistui vuonna 1949 ja sodanajan rikostenkin osalta vuonna 1972."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. toukokuuta 1791",
+   "place": "Kansalliskokous, Salle du Manège, Pariisi",
+   "work": "Keskustelu uuden rikoslain kuolemanrangaistuksesta",
+   "audience": "Kansalliskokouksen edustajat",
+   "scene": "Robespierre on nuori arrasilainen asianajaja, joka tunnetaan ankarista periaatteistaan. Ranska kirjoittaa koko rikoslakinsa uusiksi, ja hän yrittää saada epäröivän enemmistön kieltämään valtiolta oikeuden tappaa."
+  }
  },
  {
   "id": "tautologia",
@@ -5430,7 +5563,14 @@
     "type": "text",
     "text": "Jäähyväiset eivät olleet aivan lopulliset: Napoleon nousi maihin Golfe-Juanissa 1. maaliskuuta 1815, alle vuotta myöhemmin."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. huhtikuuta 1814",
+   "place": "Fontainebleaun linnan piha",
+   "work": "Jäähyväiset kaartille",
+   "audience": "Vanha kaarti ja liittoutuneiden komissaarit",
+   "scene": "Lyöty keisari on luopunut kruunusta, ja hänet viedään Elban saarelle. Ennen vaunujen lähtöä hän hyvästelee sotilaat, jotka pysyivät loppuun asti. Silminnäkijät kertovat sanat eri tavoin, eikä virallista tekstiä ole."
+  }
  },
  {
   "id": "kirvoittaa",
@@ -5686,7 +5826,14 @@
     "type": "text",
     "text": "Mietelauseen ominaisuus on, ettei siihen ole kirjoitettu nimeä. Siksi se tuomitsee myös kirjoittajansa."
    }
-  ]
+  ],
+  "context": {
+   "date": "15. helmikuuta 1819",
+   "place": "Angostura, nykyinen Ciudad Bolívar, Venezuela",
+   "work": "Angosturan kongressin avajaiset",
+   "audience": "Kongressin edustajat",
+   "scene": "Bolívar johtaa sotaa, jota ei ole vielä voitettu, maassa, jota tuskin on olemassa. Hän haluaa sille perustuslain jo ennen voittoa ja selittää, mitä kansa tarvitsee voidakseen hallita itseään."
+  }
  },
  {
   "id": "panetella",
@@ -5936,7 +6083,14 @@
     "type": "text",
     "text": "Samanlainen rakenne kuuluu Churchillin ”verta, vaivaa, kyyneleitä ja hikeä” -puheessa toukokuussa 1940. Suora velka Garibaldille on usein väitetty ja uskottava, mutta sitä ei ole todistettu."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. heinäkuuta 1849",
+   "place": "Pietarinaukio, Rooma",
+   "work": "Vetoomus vapaaehtoisille tasavallan kukistuessa",
+   "audience": "Sotilaat ja Rooman asukkaat",
+   "scene": "Rooman tasavalta on luovuttanut, ja ranskalaiset odottavat kaupungin porteilla. Garibaldi ei aio laskea aseitaan vaan etsii miehiä, jotka lähtevät hänen mukaansa. Sanamuoto perustuu silminnäkijöiden muistoihin."
+  }
  },
  {
   "id": "anoa",
@@ -6187,7 +6341,14 @@
     "type": "text",
     "text": "Vuoden 1864 valokuvassa mies on läsnä, sanat ovat muiden."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854, sitaatti noin 1970",
+   "place": "Seattlen siirtokunta, Washingtonin territorio",
+   "work": "Ted Perryn käsikirjoitus elokuvaan Home (1972)",
+   "audience": "Kuvernööri Isaac Stevens, oikean puheen kuulijana 1854",
+   "scene": "Päällikkö puhui kuvernöörille, kun hänen kansansa maat olivat vaakalaudalla, mutta omalla kielellään ja ilman pöytäkirjaa. Eräs lääkäri julkaisi oman versionsa 1887. Kuuluisan lauseen kirjoitti elokuvan käsikirjoittaja."
+  }
  },
  {
   "id": "kimmeltää",
@@ -6442,7 +6603,14 @@
     "type": "text",
     "text": "Puuttuva rivi kirjoitettiin perustuslakiin vuonna 1920, neljätoista vuotta Anthonyn kuoleman jälkeen. Suomessa naiset saivat äänioikeuden vuonna 1906, samana vuonna kuin hän kuoli."
    }
-  ]
+  ],
+  "context": {
+   "date": "alkuvuosi 1873",
+   "place": "Monroen piirikunta, New York",
+   "work": "Luento naisten äänioikeudesta",
+   "audience": "Piirikunnan asukkaat, mahdolliset valamiehet",
+   "scene": "Anthony on yli viisikymmentävuotias ja äänioikeusliikkeen johtajia. Hänet on pidätetty äänestämisestä, ja oikeudenkäynti odottaa. Paikkakunta kerrallaan hän esittää asiansa niille, jotka saattavat päätyä tuomitsemaan hänet."
+  }
  },
  {
   "id": "virvoittaa",
@@ -6698,7 +6866,14 @@
     "type": "text",
     "text": "Tuomio oli karkotus linnoitettuun paikkaan. Michel purjehti Uuteen-Kaledoniaan 1873 ja palasi Ranskaan vuoden 1880 armahduksen jälkeen. Victor Hugo kirjoitti hänelle runon *Viro Major*, ”miestä suurempi”."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. joulukuuta 1871",
+   "place": "Kuudes sotaoikeus, Versailles",
+   "work": "Louise Michelin oikeudenkäynti",
+   "audience": "Upseereista koottu tuomaristo",
+   "scene": "Pariisin kommuunin kukistumisesta on puoli vuotta, ja vankeja tuomitaan yhä. Montmartren opettaja on jo menettänyt teloitettuja ystäviään ja luopuu puolustuksesta. Hänen sanansa tunnetaan lehden oikeusselostuksesta."
+  }
  },
  {
   "id": "visusti",
@@ -6946,7 +7121,14 @@
     "type": "text",
     "text": "Zola kuoli 1902. Vuonna 1906 ylin oikeus vapautti Dreyfusin kaikesta, ja ==pantti jäi lunastamatta==."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. helmikuuta 1898",
+   "place": "Oikeuspalatsi, Pariisi",
+   "work": "Julistus valamiehille",
+   "audience": "Kaksitoista valamiestä ja täysi oikeussali",
+   "scene": "Zola on syytteessä avoimesta kirjeestään, joka puolusti syyttömänä tuomittua kapteeni Dreyfusia. Kiista jakaa Ranskan kahtia, eikä tuomari salli puhua itse asiasta. Kirjailija panee peliin koko maineensa."
+  }
  },
  {
   "id": "kajo",
@@ -7194,7 +7376,14 @@
     "type": "text",
     "text": "Luento menetti nimensä, mutta kappale sai omansa. Richard Nixon lainasi sitä eropuheessaan 1974, ja ==yksi virke on elänyt koko luentoa pidempään==."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. huhtikuuta 1910",
+   "place": "Sorbonne, Pariisi",
+   "work": "Citizenship in a Republic",
+   "audience": "Professorit, opiskelijat ja kutsuvieraat",
+   "scene": "Entinen presidentti jätti Valkoisen talon vuotta aiemmin ja kiertää nyt Eurooppaa pitkän Afrikan-matkan jälkeen. Oppineelle yleisölle hän puhuu siitä, mitä tasavalta vaatii tavallisilta kansalaisiltaan."
+  }
  },
  {
   "id": "karttaa",
@@ -7445,7 +7634,14 @@
     "type": "text",
     "text": "Sota katkaisi taistelun 1914. Britannian naiset saivat osittaisen äänioikeuden 1918 ja tasa-arvoisen heinäkuussa 1928, kahdeksantoista päivää hänen kuolemansa jälkeen. Suomessa naiset äänestivät jo 1907, ==ensimmäisinä Euroopassa==."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. marraskuuta 1913",
+   "place": "Hartford, Connecticut",
+   "work": "Yhdysvaltain-kiertueen puhe",
+   "audience": "Äänioikeusliikkeen väki ja muut kuulijat",
+   "scene": "Pankhurst on tuomittu Englannissa pakkotyöhön ja päästetty vapaaksi nälkälakon vuoksi, mutta hänet voidaan vangita uudelleen. Yhdysvalloissa hän hakee tukea ja selittää, miksi hänen liikkeensä rikkoo ikkunoita ja lakia."
+  }
  },
  {
   "id": "auliisti",
@@ -7700,7 +7896,14 @@
     "type": "text",
     "text": "Lause voi olla jälkikäteen kirjoitettu, mutta ==nämä kaksi sanaa ovat hänen omansa==."
    }
-  ]
+  ],
+  "context": {
+   "date": "12. lokakuuta 1936",
+   "place": "Salamancan yliopiston juhlasali",
+   "work": "Fiesta de la Raza -juhla",
+   "audience": "Upseereita, kirkonmiehiä, professoreita ja Francon vaimo",
+   "scene": "Sisällissota on kestänyt kolme kuukautta. Vanha rehtori tuki aluksi kapinaa, mutta on sitten nähnyt ystäviään vangittavan. Kukaan ei kirjannut hänen sanojaan sinä päivänä, ja kuuluisa lause tunnetaan myöhemmistä kertomuksista."
+  }
  },
  {
   "id": "uljas",
@@ -7950,7 +8153,14 @@
     "type": "text",
     "text": "Paikka, Gowalia Tank Maidan Bombayssa, kantaa nykyään nimeä ==August Kranti Maidan==, Elokuun vallankumouksen kenttä."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. elokuuta 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "Kongressipuolueen Quit India -kokous",
+   "audience": "Kongressin edustajat ja suuri väkijoukko",
+   "scene": "Maailmansota on edennyt Intian rajoille, ja neuvottelut Lontoon kanssa ovat kariutuneet. Gandhi, 72, aloittaa uuden aseettoman taistelun. Hän arvaa joutuvansa pian vangituksi ja haluaa jättää jälkeensä jotain helposti muistettavaa."
+  }
  },
  {
   "id": "vieno",
@@ -10542,7 +10752,12 @@
     "type": "text",
     "text": "Kun kaupat on tehty ja kaduttaa: ei auta itku markkinoilla."
    }
-  ]
+  ],
+  "context": {
+   "date": "1870",
+   "work": "Seitsemän veljestä",
+   "scene": "Kivi kirjoittaa köyhyydessä ja sairaana romaania kielellä, jolla niitä ei juuri ole kirjoitettu. Kertomus seitsemästä kurittomasta veljeksestä on täynnä kansan puheenpartta ja sananlaskuja. Ensimmäiset arviot olivat murskaavia."
+  }
  },
  {
   "id": "quote-fi-kivi-elan",
@@ -10592,7 +10807,13 @@
     "type": "text",
     "text": "Kun luet Kiveä, todistat että hän oli oikeassa."
    }
-  ]
+  ],
+  "context": {
+   "date": "31. joulukuuta 1872",
+   "place": "Tuusula",
+   "work": "Viimeiset sanat, veli Albertin kertomana",
+   "scene": "Mielisairaalasta päässyt kirjailija viettää viimeiset kuukautensa pienessä mökissä veljensä hoivissa. Hän on 38-vuotias, köyhä ja lähes unohdettu. Sanat perustuvat perimätietoon, eikä niistä ole aikalaisen pöytäkirjaa."
+  }
  },
  {
   "id": "quote-fi-arwidsson-suomalaisia",
@@ -10642,7 +10863,12 @@
     "type": "text",
     "text": "Kun lainaat sitä, sano 'sanotaan'. Niin se on rehellisintä."
    }
-  ]
+  ],
+  "context": {
+   "date": "1800-luku, tekijä epävarma",
+   "work": "Lentävä lause ilman varmaa lähdettä",
+   "scene": "Suomi on irrotettu Ruotsista ja liitetty Venäjään, ja oppineet pohtivat, mihin he kuuluvat. Turun dosentti Arwidsson menetti virkansa kirjoitustensa takia. Lause on pantu hänen nimiinsä, mutta sitä ei löydy hänen teksteistään."
+  }
  },
  {
   "id": "quote-fi-paasikivi-tosiasiat",
@@ -10692,12 +10918,18 @@
     "type": "text",
     "text": "Ennen isoa päätöstä: kirjoita ylös tosiasiat, ei toiveita."
    }
-  ]
+  ],
+  "context": {
+   "date": "6. joulukuuta 1944",
+   "place": "Helsinki",
+   "work": "Itsenäisyyspäivän puhe",
+   "scene": "Paasikivi on ollut pääministerinä vasta muutaman viikon. Aselepo Neuvostoliiton kanssa on raskas, ja valvontakomissio istuu Helsingissä. Hänen on saatava väsynyt ja katkera kansa hyväksymään uusi ulkopolitiikka."
+  }
  },
  {
   "id": "quote-fi-linna-suo",
   "kind": "quote",
-  "title": "Alussa oli suo, kuokka – ja Jussi",
+  "title": "Alussa olivat suo, kuokka – ja Jussi",
   "hand": "Väinö Linna, 1959",
   "hook": "Raamatun ensimmäinen lause, suomalaisittain. **Linna aloittaa kansallisen eepoksensa yhdellä lauseella.**",
   "cover": "lesson_p_linna",
@@ -10711,7 +10943,7 @@
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1959",
-    "title": "Alussa oli suo, kuokka – ja Jussi"
+    "title": "Alussa olivat suo, kuokka – ja Jussi"
    },
    {
     "type": "text",
@@ -10742,7 +10974,12 @@
     "type": "text",
     "text": "Kokeile aloittaa oma tarinasi sanoilla \"Alussa olivat…\""
    }
-  ]
+  ],
+  "context": {
+   "date": "1959",
+   "work": "Täällä Pohjantähden alla, ensimmäinen osa",
+   "scene": "Tehtaalla työskennellyt Linna on jo kuuluisa sotaromaanistaan. Nyt hän alkaa kertoa Suomen historiaa torpparien kannalta, 1880-luvulta lähtien. Nuori renki on saanut luvan raivata itselleen viljelymaata pappilan takamailta."
+  }
  },
  {
   "id": "quote-fi-leino-nocturne",
@@ -10792,7 +11029,12 @@
     "type": "text",
     "text": "Lue runo ääneen kesäyönä. Ja kuuntele, laulaako ruisrääkkä."
    }
-  ]
+  ],
+  "context": {
+   "date": "1905",
+   "work": "”Nocturne”, kokoelmassa Talviyö",
+   "scene": "Leino on alle kolmekymppinen mutta jo maan johtavia runoilijoita, mutta hänen elämänsä on levotonta. Sortovuosien kireässä ilmapiirissä hän kirjoittaa runon, jossa ei ole politiikkaa lainkaan. Kulkija seisahtuu kesäyöhön."
+  }
  },
  {
   "id": "quote-fi-jansson-epavarmaa",
@@ -10842,7 +11084,12 @@
     "type": "text",
     "text": "Kun tulevaisuus huolettaa: Tuu-tikki olisi tyytyväinen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1957",
+   "work": "Taikatalvi (Trollvinter)",
+   "scene": "Muumisarjakuvien menestys on uuvuttanut Janssonin, ja hän etsii kirjoihinsa uutta sävyä. Muumipeikko herää kesken talviunen maailmaan, josta kukaan ei ole hänelle kertonut. Hän yrittää saada oppaaltaan selviä vastauksia."
+  }
  },
  {
   "id": "quote-fi-kalevala-mieleni",
@@ -10892,7 +11139,12 @@
     "type": "text",
     "text": "Kalevalanpäivä on 28. helmikuuta. Lue silloin nämä neljä säettä."
    }
-  ]
+  ],
+  "context": {
+   "date": "1849",
+   "work": "Kalevala, 1. runo",
+   "scene": "Piirilääkäri Lönnrot on vaeltanut vuosia rajaseuduilla ja kirjoittanut muistiin runonlaulajien lauluja. Niistä hän sommittelee yhtenäisen eepoksen aikana, jolloin suomeksi on hyvin vähän kirjallisuutta. Näin laulu lähtee liikkeelle."
+  }
  },
  {
   "id": "quote-fi-sibelius-kriitikko",
@@ -10942,7 +11194,13 @@
     "type": "text",
     "text": "Kun saat ilkeää palautetta: muista Sibelius."
    }
-  ]
+  ],
+  "context": {
+   "date": "1937, muistelman ilmestymisvuosi",
+   "work": "Bengt de Törne, Sibelius: A Close-Up",
+   "audience": "Törne, nuorena säveltäjänä",
+   "scene": "Sibelius oli maailmankuulu, mutta arvostelut satuttivat häntä läpi elämän. Hänen oppilaansa Törne kertoo muistelmassaan mestarin lohduttaneen häntä lehtiarvioiden takia. Lause on siis toisen muistiin merkitsemä."
+  }
  },
  {
   "id": "quote-fi-maamme",
@@ -10992,7 +11250,14 @@
     "type": "text",
     "text": "Itsenäisyyspäivänä tiedät nyt, kuka sanat kirjoitti ja millä kielellä."
    }
-  ]
+  ],
+  "context": {
+   "date": "1848",
+   "place": "Kumtähden kenttä, Helsinki",
+   "work": "”Vårt land”, Vänrikki Stoolin tarinoiden alkuruno",
+   "audience": "Ylioppilaat kevätjuhlassaan 13. toukokuuta 1848",
+   "scene": "Euroopassa kuohuu vallankumousten kevät, ja viranomaiset pelkäävät levottomuuksia myös Suomessa. Ylioppilaat kokoontuvat kevätjuhlaan ja laulavat Paciuksen uuden sävelmän Runebergin ruotsinkieliseen runoon."
+  }
  },
  {
   "id": "quote-fi-ahtisaari-tahto",
@@ -11036,7 +11301,14 @@
     "type": "text",
     "text": "Kun riita tuntuu toivottomalta: kysy, haluavatko molemmat ratkaista sen."
    }
-  ]
+  ],
+  "context": {
+   "date": "10. joulukuuta 2008",
+   "place": "Oslon kaupungintalo",
+   "work": "Nobelin rauhanpalkinnon luento",
+   "audience": "Norjan kuningaspari, Nobel-komitea ja kutsuvieraat",
+   "scene": "Entinen presidentti on 71-vuotias ja on neuvotellut rauhaa kolmella mantereella. Karjalasta lapsena paennut Ahtisaari tietää, mitä sota tekee siviileille. Hän haastaa johtajat, jotka pitävät joitakin kiistoja ikuisina."
+  }
  },
  {
   "id": "quote-fi-sokrates",
@@ -11086,7 +11358,14 @@
     "type": "text",
     "text": "Kun olet täysin varma: kysy vielä yksi kysymys."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 eaa.",
+   "place": "Ateena",
+   "work": "Platon, Sokrateen puolustuspuhe, 21d",
+   "audience": "Valamiehet Sokrateen oikeudenkäynnissä",
+   "scene": "Seitsemänkymppinen filosofi puolustautuu syytteessä, joka voi viedä hengen. Hän kertoo, miten koetteli oraakkelin vastausta kyselemällä kaupungin viisailta. Tunnettu lyhyt lause on myöhempi tiivistys Platonin tekstistä."
+  }
  },
  {
   "id": "quote-fi-alea",
@@ -11137,7 +11416,14 @@
     "type": "text",
     "text": "\"Ylittää Rubicon\" sanotaan yhä päätöksestä, jota ei voi perua."
    }
-  ]
+  ],
+  "context": {
+   "date": "tammikuu 49 eaa.",
+   "place": "Rubicon-joki, Pohjois-Italia",
+   "work": "Suetonius, Caesar, 32",
+   "audience": "Caesarin sotilaat ja lähimmät miehet",
+   "scene": "Senaatti vaatii Caesaria luopumaan legioonistaan. Jos hän vie ne rajajoen yli, hän on valtion vihollinen ja sisällissota alkaa. Sanat tunnetaan kirjailijoilta, jotka kertoivat tapahtumasta yli sata vuotta myöhemmin."
+  }
  },
  {
   "id": "quote-fi-descartes",
@@ -11188,7 +11474,13 @@
     "type": "text",
     "text": "Kun epäilet itseäsi: ajattelet, siis olet."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Painettu Leidenissä, Alankomaissa",
+   "work": "Discours de la méthode, osa IV",
+   "scene": "Descartes on ranskalainen, joka asuu Alankomaissa saadakseen ajatella rauhassa. Galilei on tuomittu Roomassa vain muutamaa vuotta aiemmin. Kirja ilmestyy ilman tekijän nimeä ja ranskaksi, jotta muutkin kuin oppineet voivat lukea sen."
+  }
  },
  {
   "id": "quote-fi-waltari-sinuhe",
@@ -11232,7 +11524,12 @@
     "type": "text",
     "text": "Kokeile aloittaa päiväkirjasi \"Minä, (nimesi),…\". Se tuntuu historialta."
    }
-  ]
+  ],
+  "context": {
+   "date": "1945",
+   "work": "Sinuhe egyptiläinen",
+   "scene": "Sota on juuri päättynyt, ja Waltari purkaa pettymyksensä kaukaiseen menneisyyteen. Kertoja on vanha lääkäri, joka on karkotettu Punaisenmeren rannalle ja kirjoittaa elämäntarinansa vain itseään varten. Hän aloittaa nimestään."
+  }
  },
  {
   "id": "quote-fi-sodergran-maa",
@@ -11282,7 +11579,12 @@
     "type": "text",
     "text": "Lue runo hiljaa. Sitten mieti, mikä on sinun maasi, jota ei ole."
    }
-  ]
+  ],
+  "context": {
+   "date": "1925",
+   "work": "”Landet som icke är”, samannimisessä kokoelmassa",
+   "scene": "Södergran sairasti tuberkuloosia lähes koko aikuisikänsä ja eli syrjässä Raivolassa, Karjalankannaksella. Aikalaiset pilkkasivat hänen rohkeaa vapaata mittaansa. Runo on hänen viimeisiään ja painettiin vasta kuoleman jälkeen."
+  }
  },
  {
   "id": "quote-fi-hamlet",
@@ -11333,7 +11635,13 @@
     "type": "text",
     "text": "Kun epäröit, muista: Hamletkin epäröi."
    }
-  ]
+  ],
+  "context": {
+   "date": "noin 1600",
+   "place": "Helsingørin linna, näytelmässä",
+   "work": "Hamlet, 3. näytös, 1. kohtaus",
+   "scene": "Tanskan prinssi teeskentelee hullua, sillä hän ei voi luottaa hovissa kehenkään. Isän haamu on vaatinut häntä kostamaan murhan. Kuningas ja hänen neuvonantajansa ovat piiloutuneet kuuntelemaan, kun prinssi astuu esiin."
+  }
  },
  {
   "id": "quote-fi-heureka",
@@ -11384,7 +11692,13 @@
     "type": "text",
     "text": "Kun ratkaiset ongelman: sano se ääneen."
    }
-  ]
+  ],
+  "context": {
+   "date": "200-luku eaa.",
+   "place": "Syrakusa, Sisilia",
+   "work": "Vitruvius, De architectura, IX, johdanto",
+   "scene": "Matemaatikko Arkhimedes on saanut kuninkaalta pulman, jota kukaan ei osaa ratkaista: onko seppä huijannut? Tarina kylpylästä tunnetaan vasta roomalaiselta arkkitehdiltä, joka eli noin kaksisataa vuotta myöhemmin."
+  }
  },
  {
   "id": "quote-fi-armstrong",
@@ -11435,7 +11749,14 @@
     "type": "text",
     "text": "Kun aloitat jotain uutta: pienikin askel voi olla harppaus."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. heinäkuuta 1969",
+   "place": "Rauhallisuuden meri, Kuu",
+   "work": "Apollo 11 -lennon radioyhteys",
+   "audience": "Lennonjohto Houstonissa ja sadat miljoonat katsojat",
+   "scene": "Kuumoduuli on laskeutunut, ja polttoainetta oli jäljellä enää hyvin vähän. Koelentäjä Armstrong laskeutuu tikkaita kömpelössä puvussa kameran edessä. Kylmän sodan kilpajuoksu on ratkeamassa, ja koko maailma kuuntelee."
+  }
  },
  {
   "id": "quote-fi-galilei",
@@ -11486,7 +11807,13 @@
     "type": "text",
     "text": "Kun joudut myöntymään väärään, voit ainakin ajatella sen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1633, perimätiedon mukaan",
+   "place": "Rooma",
+   "work": "Giuseppe Baretti, The Italian Library (1757)",
+   "scene": "Lähes 70-vuotias tähtitieteilijä on pakotettu polvillaan kieltämään oppi, jota hän on puolustanut kirjassaan. Vastarinta voisi viedä hengen. Lause on kirjattu tässä muodossa vasta yli sata vuotta myöhemmin, joten se lienee legendaa."
+  }
  },
  {
   "id": "fi-kielimanifesti-1863",
@@ -11530,7 +11857,13 @@
     "type": "text",
     "text": "==Päätös avasi tien suomenkieliselle koululle, virkamiehistölle ja kirjallisuudelle.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1. elokuuta 1863",
+   "place": "Parola, Hattula",
+   "work": "Kielikäsky",
+   "scene": "Keisari vierailee suuriruhtinaskunnassa ja tarkastaa joukkojaan. Valtiopäivät on kutsuttu koolle ensi kerran yli puoleen vuosisataan. Senaattori Snellman käyttää hetken hyväkseen ja vie kielikysymyksen suoraan hallitsijalle."
+  }
  },
  {
   "id": "fi-eduskuntauudistus-1906",
@@ -11574,7 +11907,13 @@
     "type": "text",
     "text": "==Pieni maa näytti suuntaa koko maailmalle.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "20. heinäkuuta 1906",
+   "work": "Valtiopäiväjärjestys ja vaalilaki",
+   "audience": "Suomen suuriruhtinaskunnan asukkaat",
+   "scene": "Venäjä on hävinnyt sodan Japanille, ja lakot ovat horjuttaneet keisarin valtaa. Suomessa neljä säätyä edustaa vain pientä osaa kansasta. Ne päättävät lopettaa oman järjestelmänsä, ja Nikolai II vahvistaa uudet lait."
+  }
  },
  {
   "id": "fi-itsenaisyysjulistus-1917",
@@ -11618,7 +11957,14 @@
     "type": "text",
     "text": "==Joulukuun kuudes on Suomen tärkein kansallinen juhlapäivä.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "4. joulukuuta 1917",
+   "place": "Heimolan talo, Helsinki",
+   "work": "Senaatin julistus eduskunnalle",
+   "audience": "Eduskunnan jäsenet",
+   "scene": "Keisarikunta on romahtanut, eikä Pietarissa ole hallitusta, jonka kaikki tunnustaisivat. Svinhufvudin senaatti on vasta viikon vanha, ja maata vaivaavat nälkä ja lakot. Eduskunta on yhtä mieltä päämäärästä mutta ei keinoista."
+  }
  },
  {
   "id": "fi-mannerheim-miekantuppi-1918",
@@ -11662,7 +12008,13 @@
     "type": "text",
     "text": "==Päiväkäsky muistuttaa, miten yksi lause voi kantaa koko aikakauden ristiriidat.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "23. helmikuuta 1918",
+   "place": "Antrean asema, Karjalankannas",
+   "work": "Ylipäällikön päiväkäsky",
+   "scene": "Sisällissota on kestänyt vajaan kuukauden, ja saksalaisten apu on tekeillä. Mannerheim haluaa näyttää, että sotaa johtaa suomalainen armeija. Päiväkäsky ulottuu myös Vienan Karjalaan, mikä teki siitä myöhemmin kiistellyn."
+  }
  },
  {
   "id": "fi-kallio-1940",
@@ -11706,7 +12058,13 @@
     "type": "text",
     "text": "==Sanat kertovat kansakunnan tuskasta tavalla, jota mikään asiakirja ei tavoita.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "maaliskuu 1940",
+   "place": "Helsinki",
+   "work": "Rauhanehtojen hyväksyminen",
+   "scene": "Suomi on taistellut yli kolme kuukautta ylivoimaa vastaan, eikä apua ole riittävästi tulossa. Maanviljelijästä presidentiksi noussut Kallio joutuu antamaan suostumuksensa ehtoihin. Sanat tunnetaan läsnäolleiden muistoista."
+  }
  },
  {
   "id": "fi-finlandia-hymni-1940",
@@ -11750,7 +12108,12 @@
     "type": "text",
     "text": "==Musiikki, joka syntyi protestista, sai sanat toivosta.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1940",
+   "work": "Finlandia-hymni",
+   "scene": "Sibeliuksen sävellys on yli neljäkymmentä vuotta vanha, ja sen hidasta jaksoa on laulettu eri sanoin. Talvisodan vuonna Koskenniemi, aikansa näkyviä runoilijoita, kirjoittaa siihen tekstin, joka syrjäyttää aiemmat."
+  }
  },
  {
   "id": "fi-kekkonen-ety-1975",
@@ -11790,7 +12153,14 @@
     "type": "text",
     "text": "==Ihmisoikeusjärjestöt idässä käyttivät Helsingin sopimusta myöhemmin perustanaan.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "30. heinäkuuta 1975",
+   "place": "Finlandia-talo, Helsinki",
+   "work": "Etykin huippukokouksen avajaiset",
+   "audience": "35 valtion johtajat",
+   "scene": "Kylmän sodan vastapuolet istuvat samassa salissa, mukana Yhdysvaltain Ford ja Neuvostoliiton Brežnev. Kekkonen on ajanut kokousta vuosia osoittaakseen Suomen puolueettomuuden. Sitaatti tiivistää puheen ajatuksen, ei sanamuotoa."
+  }
  },
  {
   "id": "fi-niinisto-peili-2022",
@@ -11834,7 +12204,14 @@
     "type": "text",
     "text": "Lause levisi nopeasti ympäri maailmaa."
    }
-  ]
+  ],
+  "context": {
+   "date": "11. toukokuuta 2022",
+   "place": "Presidentinlinna, Helsinki",
+   "work": "Tiedotustilaisuus Boris Johnsonin kanssa",
+   "audience": "Suomalaiset ja ulkomaiset toimittajat",
+   "scene": "Niinistö on vuosia pitänyt yhteyttä Putiniin, ja nyt yhteinen raja on uutisissa kaikkialla. Hän on juuri allekirjoittanut Britannian kanssa julistuksen keskinäisestä avusta. Toimittaja kysyy, provosoiko Suomi naapuriaan."
+  }
  },
  {
   "id": "quote-fi-snellman-sivistys",
@@ -11870,7 +12247,12 @@
     "type": "text",
     "text": "==Suomen koulutusjärjestelmä on yhä maan ylpeyden aihe.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1800-luku, lähde epävarma",
+   "work": "Snellmanin nimiin pantu lause",
+   "scene": "Snellman ajoi suomen kielen ja koulun asiaa lehdissään, yliopistolla ja senaatissa. Pieni maa suuren keisarikunnan reunalla ei hänestä voinut nojata väkivaltaan. Ajatus on hänen, mutta tarkkaa lähdettä sanoille ei tunneta."
+  }
  },
  {
   "id": "quote-fi-nurmi-mieli",
@@ -11906,7 +12288,12 @@
     "type": "text",
     "text": "==Sitaatti kuvaa suomalaista sisua urheilussa.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1900-luku, lähde epävarma",
+   "work": "Nurmen nimiin pantu lause",
+   "scene": "Nurmi voitti yhdeksän olympiakultaa ja harjoitteli järjestelmällisemmin kuin kukaan ennen häntä. Lehtimiehille hän puhui niukasti, mikä vain kasvatti legendaa. Lause kiertää eri muodoissa, eikä sen alkuperää tunneta varmasti."
+  }
  },
  {
   "id": "quote-fi-runeberg-paavo",
@@ -11942,12 +12329,17 @@
     "type": "text",
     "text": "==Runo kuvaa sitkeyttä, jota suomalaiset pitävät omana hyveenään.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1830",
+   "work": "Saarijärven Paavo (Bonden Paavo)",
+   "scene": "Runeberg oli nuorena kotiopettajana Saarijärvellä ja näki sisämaan köyhyyden läheltä. Hän kirjoittaa ruotsiksi talonpojasta, jonka vilja paleltuu yhä uudelleen. Vaimo menettää toivonsa, mutta mies vastaa hänelle joka kerta."
+  }
  },
  {
   "id": "quote-fi-runeberg-sotilaspoika",
   "kind": "quote",
-  "title": "Mun isäni oli kersantti",
+  "title": "Isäni oli nuori sotilas",
   "hand": "J. L. Runeberg, 1860",
   "hook": "Vänrikki Stoolin tarinoissa poika kertoo isästään. **Runo opetettiin koululaisille sukupolvien ajan.**",
   "cover": "",
@@ -11955,7 +12347,7 @@
    {
     "type": "title",
     "kicker": "KUULUISA SITAATTI · 1860",
-    "title": "Mun isäni oli kersantti"
+    "title": "Isäni oli nuori sotilas"
    },
    {
     "type": "text",
@@ -11978,7 +12370,12 @@
     "type": "text",
     "text": "==Sen ensimmäinen säe tunnetaan yhä laajalti.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1860",
+   "work": "Sotilaspoika, Vänrikki Stoolin tarinat, toinen osa",
+   "scene": "Suomen sodasta on kulunut puoli vuosisataa, ja sen muisto elää lauluina. Runossa puhuu orpo poika, joka odottaa täyttävänsä viisitoista voidakseen lähteä sotaan. Isä ja isoisä ovat olleet sotilaita ennen häntä."
+  }
  },
  {
   "id": "quote-fi-agricola-abckiria",
@@ -12014,7 +12411,13 @@
     "type": "text",
     "text": "==Hänen kuolinpäiväänsä 9. huhtikuuta vietetään suomen kielen päivänä.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1543",
+   "place": "Painettu Tukholmassa",
+   "work": "Abckiria",
+   "scene": "Agricola on palannut Wittenbergistä, jossa hän opiskeli Lutherin johdolla. Uskonpuhdistus vaatii, että jokainen ymmärtää Jumalan sanaa omalla kielellään, mutta suomeksi ei ole kirjoja. Hän aloittaa alusta, kirjaimista."
+  }
  },
  {
   "id": "quote-fi-juteini-arvon",
@@ -12050,7 +12453,12 @@
     "type": "text",
     "text": "==Se oli varhainen merkki suomalaisuuden heräämisestä.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1810",
+   "work": "Laulu Suomessa",
+   "scene": "Suomi on vasta vuoden kuulunut Venäjän keisarille, ja sivistyneistö puhuu ruotsia. Hämäläisen talon poika Juteini on opiskellut Turussa ja alkaa runoilla kansan kielellä. Laulu ylistää niitä, joita harvoin ylistettiin."
+  }
  },
  {
   "id": "quote-fi-paasilinna-janis",
@@ -12086,7 +12494,12 @@
     "type": "text",
     "text": "==Kirja on käännetty kymmenille kielille, ja siitä on tehty elokuvia.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1975",
+   "work": "Jäniksen vuosi",
+   "scene": "Paasilinna on kyllästynyt lehtityöhön ja irtautuu siitä kirjoittaakseen. Suomi on kaupungistunut nopeasti, ja moni kaipaa metsään. Romaanin päähenkilö on väsynyt helsinkiläinen toimittaja, jonka työmatka katkeaa maantiellä."
+  }
  },
  {
   "id": "quote-fi-torvalds-koodi",
@@ -12122,7 +12535,13 @@
     "type": "text",
     "text": "==Lause tiivistää insinöörien kunnioituksen tekoja kohtaan.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "25. elokuuta 2000",
+   "work": "Viesti Linux-ytimen postituslistalla",
+   "audience": "Linuxin kehittäjät",
+   "scene": "Torvalds on kolmekymppinen ja johtaa verkossa suuren ohjelmoijajoukon yhteistyötä. Listalla väitellään siitä, miten jokin asia pitäisi ratkaista. Hän vastaa pitkään perusteluun kahdella lyhyellä virkkeellä."
+  }
  },
  {
   "id": "quote-fi-raikkonen-rauhaan",
@@ -12158,7 +12577,14 @@
     "type": "text",
     "text": "==Lauseesta tuli suomalaisen vähäpuheisuuden ja itsevarmuuden symboli.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "4. marraskuuta 2012",
+   "place": "Yas Marinan rata, Abu Dhabi",
+   "work": "Lotus-tallin radioliikenne",
+   "audience": "Räikkösen kilpailuinsinööri",
+   "scene": "Räikkönen on palannut formuloihin kahden vuoden tauon jälkeen eikä ole vielä voittanut kertaakaan. Nyt hän on kilpailun kärjessä, ja talli syöttää hänelle tietoja takaa tulevista. Radio kuuluu suorassa lähetyksessä."
+  }
  },
  {
   "id": "quote-fi-nykanen-elama",
@@ -12194,7 +12620,12 @@
     "type": "text",
     "text": "==Se on Suomen rakastetuimpia sanontoja.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1990-luku",
+   "work": "Nykäsen lausahdus, tarkka tilanne epävarma",
+   "scene": "Nykänen oli 1980-luvun ylivoimainen mäkihyppääjä, jonka elämä uran jälkeen täytti iltapäivälehdet. Hän esiintyi laulajana ja antoi haastatteluja, joista poimittiin lentäviä lauseita. Syntyhetkestä kerrotaan eri tavoin."
+  }
  },
  {
   "id": "quote-fi-topelius-maamme-kirja",
@@ -12230,7 +12661,13 @@
     "type": "text",
     "text": "==Se loi kuvan Suomesta, jota monet vieläkin kantavat mukanaan.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1875",
+   "work": "Maamme kirja (Boken om vårt land)",
+   "audience": "Kansakoulujen oppilaat",
+   "scene": "Kansakoulu on nuori laitos, ja sille tarvitaan luettavaa omasta maasta. Topelius, historian professori ja lasten satusetä, kirjoittaa kirjan ruotsiksi, ja suomennos seuraa pian. Hän haluaa kaikkien kokevan maan yhteiseksi."
+  }
  },
  {
   "id": "quote-fi-kalevala-vainamoinen",
@@ -12266,7 +12703,12 @@
     "type": "text",
     "text": "==Väinämöinen on viisas laulaja, joka voittaa laulamalla, ei miekalla.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1849",
+   "work": "Kalevala",
+   "scene": "Säepari kuului runonlaulajien vakiokalustoon jo ennen kuin Lönnrot pani sen kirjaan. Esilaulaja ehti sen aikana muistella, mitä seuraavaksi tapahtuu. Eepoksessa se ilmoittaa kuulijalle, kuka astuu esiin."
+  }
  },
  {
   "id": "quote-fi-saarikoski-mita",
@@ -12302,7 +12744,12 @@
     "type": "text",
     "text": "==Kokoelma muutti tapaa, jolla suomeksi kirjoitetaan runoa.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1962",
+   "work": "Mitä tapahtuu todella?",
+   "scene": "Saarikoski on noin 25-vuotias, lehtien lempihahmo ja vastikään kommunistiksi julistautunut. Berliiniin on noussut muuri, ja maailma jakautuu leireihin. Hän leikkaa runoihinsa puhetta, uutisia ja muistiinpanoja."
+  }
  },
  {
   "id": "quote-fi-sillanpaa-nuorena-nukkunut",
@@ -12338,7 +12785,12 @@
     "type": "text",
     "text": "==Hän on ainoa suomalainen kirjallisuuden nobelisti.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1931",
+   "work": "Nuorena nukkunut",
+   "scene": "Sillanpää on itse köyhän mäkitupalaisen poika Hämeenkyröstä. Hän kertoo vanhan talonpoikaissuvun viimeisestä jäsenestä, piikana palvelevasta tytöstä, jonka elämä päättyy sisällissodan kesänä. Romaani teki hänet tunnetuksi ulkomailla."
+  }
  },
  {
   "id": "quote-fi-kianto-punainen-viiva",
@@ -12374,7 +12826,12 @@
     "type": "text",
     "text": "==Romaani on klassikko demokratian ja köyhyyden kuvauksena.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1909",
+   "work": "Punainen viiva",
+   "scene": "Suomi on juuri käynyt ensimmäiset vaalinsa, joissa myös köyhimmät saivat äänestää. Kianto asuu Suomussalmella ja tuntee korven nälän läheltä. Hän vie agitaattorit ja suuret lupaukset mökkiin, jossa syödään pettuleipää."
+  }
  },
  {
   "id": "quote-fi-sauna-sananlasku",
@@ -12410,7 +12867,11 @@
     "type": "text",
     "text": "==Suomalainen saunakulttuuri on Unescon aineetonta kulttuuriperintöä.=="
    }
-  ]
+  ],
+  "context": {
+   "work": "Suomalainen sananlasku",
+   "scene": "Maaseudulla lääkäriin oli pitkä matka, ja sairaat hoidettiin kotona. Kuppari, kansanparantaja ja kätilö tekivät työnsä löylyn lämmössä. Sananlasku luettelee kodin lääkkeet ja on kiertänyt suusta suuhun ilman tunnettua tekijää."
+  }
  },
  {
   "id": "quote-fi-canth-kovan-onnen",
@@ -12446,7 +12907,14 @@
     "type": "text",
     "text": "==Canthin syntymäpäivä 19. maaliskuuta on tasa-arvon päivä.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1888",
+   "place": "Suomalainen Teatteri, Helsinki",
+   "work": "Kovan onnen lapsia",
+   "audience": "Pääkaupungin teatteriyleisö",
+   "scene": "Kuopiolainen kauppias ja leskiäiti Canth on jo näytelmillään suututtanut papit ja virkamiehet. Nyt hän tuo näyttämölle nälkäiset työmiehet, jotka ovat valmiita rikkomaan lakia. Osa yleisöstä järkyttyy."
+  }
  },
  {
   "id": "quote-fi-kivi-sydameni-laulu",
@@ -12482,7 +12950,12 @@
     "type": "text",
     "text": "==Runo puhuu kuolemasta lempeästi kuin kehtolaulu.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1870",
+   "work": "Sydämeni laulu, romaanissa Seitsemän veljestä",
+   "scene": "Romaanin loppupuolella veljekset ovat jo asettuneet aloilleen ja perustaneet perheitä. Runon laulaa kirjassa nuori äiti lapselleen. Kivi itse on tuolloin sairas ja velkainen, ja hänellä on elinaikaa kaksi vuotta."
+  }
  },
  {
   "id": "quote-fi-hiljaa-hyva-tulee",
@@ -12518,7 +12991,11 @@
     "type": "text",
     "text": "==Se kuvaa suomalaista suhtautumista aikaan ja työhön.=="
    }
-  ]
+  ],
+  "context": {
+   "work": "Suomalainen sananlasku",
+   "scene": "Neuvo on kulkenut suullisena perintönä, eikä sillä ole tunnettua tekijää. Se sopi yhtä hyvin pellolle kuin verstaaseen, jossa hätäily pilasi työn. Samaa ajatusta toistavat monet kansat, roomalaisista lähtien."
+  }
  },
  {
   "id": "quote-fi-aho-rautatie",
@@ -12554,6 +13031,11 @@
     "type": "text",
     "text": "==Kertomus kuvaa, miten moderni aika saapui suomalaiseen maalaiselämään.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1884",
+   "work": "Rautatie",
+   "scene": "Aho on 23-vuotias ylioppilas ja lehtimies Savosta, ja rataverkko työntyy juuri kohti hänen kotiseutujaan. Hän kuvaa hellällä huumorilla vanhaa pariskuntaa, joka ei ole koskaan nähnyt junaa. Pappilassa ihmeestä jo puhutaan."
+  }
  }
 ]

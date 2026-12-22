@@ -1,8 +1,19 @@
 {
  "expression": "Pabucu dama atılmak",
- "meaning": "Gözden düşmek, değerini ve itibarını yitirmek.",
- "origin": "En çok anlatılan açıklama Ahilik geleneğine dayanır: kurallara uymayan ya da kötü iş yapan esnafın pabucu, herkes görsün diye damın üstüne atılırmış. Kesin kaynağı tartışmalıdır.",
- "story": "Çarşının ortasında, damın üstünde duran bir çift pabuç düşünün. Herkes kimin olduğunu bilir ve ustanın itibarı bir anda sarsılır. Zamanla deyim, yerini başkasına kaptıran herkes için kullanılır oldu.",
- "example": "Yeni telefon çıkınca eskisinin pabucu dama atıldı.",
- "tip": "Genellikle nesneler ve modası geçen şeyler için de kullanılır, yalnızca insanlar için değil."
+ "meaning": "Gözden düşmek: eskiden sevilen, değer verilen birinin ya da bir şeyin yerini yenisi almış olmak.",
+ "parts": [
+  {
+   "word": "Pabuç",
+   "note": "Ayakkabının eski adı. Farsça pâpûş sözcüğünden, yani “ayağı örten” sözünden gelir."
+  },
+  {
+   "word": "Dam",
+   "note": "Evin ya da dükkânın üstü. Oraya atılan pabucu kolayca geri alamazsınız, ama sokaktan geçen herkes görür."
+  }
+ ],
+ "join": "+",
+ "origin": "En çok anlatılan açıklama Ahiliğe, yani Anadolu esnafının meslek ve ahlak birliğine dayanır. Hoş bir açıklamadır, ama eski belgelerle kanıtlanmış değildir; onu bir gelenek anlatısı olarak okumak gerekir.",
+ "story": "Anlatıya göre kunduracılar çarşısında bir sabah, müşteri elinde bir çift pabuçla gelir: tabanı üç günde açılmıştır. Esnafın başı pabuca bakar, ustaya bakar ve pabucu dükkânın damına fırlatır.\n\nArtık her geçen, yukarı bakıp kimin çürük mal sattığını anlar. Müşteriler de yan dükkâna gider. Deyim böylece, yerini bir başkasına kaptıran herkes için söylenir olmuş.",
+ "example": "Kardeşi doğunca bizim küçüğün pabucu dama atıldı.",
+ "tip": "Kişiye göre çekilir: “pabucum dama atıldı”, “pabucun dama atılır”. Eşyalar için de söylenir ve çoğu zaman şaka tonu taşır."
 }

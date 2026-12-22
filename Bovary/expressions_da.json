@@ -55,7 +55,7 @@
    },
    {
     "title": "Fem plukkede høns",
-    "text": "Til sidst står det i avisen, at fem høns har plukket sig selv nøgne og er døde af kærlighed til en hane. Andersen slutter med morallen: Én lille fjer kan nok blive til fem høns."
+    "text": "Til sidst står det i avisen, at fem høns har plukket sig af kærlighedssorg til hanen og hakket hinanden til døde. Andersen slutter med morallen: Én lille fjer kan nok blive til fem høns."
    }
   ],
   "today": "Siges om rygter, sladder og medier, der gør en lille sag stor.",
@@ -643,7 +643,7 @@
    },
    {
     "title": "Hans forsvar",
-    "text": "Jeppe klager selv: »Alle Folk siger, at Jeppe drikker, men ingen siger, hvorfor Jeppe drikker.« Han har slid, en hård kone og en hånende degn at drikke for."
+    "text": "Hos Holberg siger Jeppe: »Folk siger nok i Herredet, at Jeppe drikker, men de siger ikke, hvorfor Jeppe drikker.« Han har slid, en hård kone og en degn, der gør ham til hanrej."
    },
    {
     "title": "Baron for en dag",
@@ -713,7 +713,7 @@
   "story": [
    {
     "title": "Et gammelt handelsord",
-    "text": "Fal betyder til salg eller til at købe. Ordet kom ind i dansk fra nedertysk og er beslægtet med tysk feil, som også betyder til salg."
+    "text": "Fal betyder til salg eller til at købe. Ordet er gammelt nordisk, oldnordisk falr, og er beslægtet med tysk feil, som også betyder til salg."
    },
    {
     "title": "Fra varer til mennesker",
@@ -964,7 +964,7 @@
   "story": [
    {
     "title": "Kongen i sneen",
-    "text": "I januar 1077 kom kong Henrik 4. til borgen Canossa for at bede pave Gregor 7. om at ophæve hans bandlysning. Ifølge krønikerne stod han tre dage foran porten som botsmand."
+    "text": "I januar 1077 kom kong Henrik 4. til borgen Canossa for at bede pave Gregor 7. om at ophæve hans bandlysning. Ifølge krønikerne stod han tre dage foran porten som bodfærdig synder."
    },
    {
     "title": "Bismarck",
@@ -1594,8 +1594,8 @@
     "text": "Den, der går over åen for at hente vand, har jo vand lige ved fødderne. Turen er spildt."
    },
    {
-    "title": "Dansk særpræg",
-    "text": "Udtrykket er typisk dansk og bruges om omveje i alt fra indkøb til bureaukrati."
+    "title": "Nordisk billede",
+    "text": "Svenskerne går også over åen efter vand, og nordmændene går over bækken. Udtrykket bruges om omveje i alt fra indkøb til bureaukrati."
    }
   ],
   "today": "Vi siger det, når nogen gør tingene unødigt besværlige.",
@@ -1888,11 +1888,11 @@
   "story": [
    {
     "title": "Fablen",
-    "text": "Æsop og La Fontaine fortalte om jægere, der solgte skindet af en bjørn, før de havde fanget den."
+    "text": "La Fontaine fortalte i 1668 om to venner, der solgte skindet af en bjørn, før de havde fanget den."
    },
    {
     "title": "Advarsel",
-    "text": "Bjørnen slap væk, og jægerne stod tilbage med en gæld."
+    "text": "Da bjørnen dukkede op, blev de skrækslagne, og handlen faldt til jorden."
    }
   ],
   "today": "Vi advarer mod at glæde sig for tidligt.",
@@ -1903,7 +1903,7 @@
   "quiz": {
    "question": "Hvem fortalte fablen?",
    "choices": [
-    "Æsop og La Fontaine",
+    "La Fontaine",
     "H.C. Andersen",
     "Grimm"
    ],
@@ -2213,12 +2213,12 @@
   "meaning": "Standse op og vurdere situationen.",
   "level": 1,
   "theme": "farm",
-  "era": "Bondesamfundet",
+  "era": "Ældre tid",
   "hook": "Hvorfor en finger i jorden?",
   "story": [
    {
-    "title": "Landmandens test",
-    "text": "En landmand stak fingeren i jorden for at mærke fugt og varme, før han såede."
+    "title": "Det gamle råd",
+    "text": "I sin ældre, længere form lyder rådet: Stik fingeren i jorden og lugt, hvor du er. Man skal altså finde ud af, hvor man er havnet."
    },
    {
     "title": "Eftertanke",
@@ -2231,11 +2231,11 @@
    "Partiet må stikke en finger i jorden."
   ],
   "quiz": {
-   "question": "Hvem stak fingeren i jorden?",
+   "question": "Hvad skulle man gøre bagefter ifølge den længere form?",
    "choices": [
-    "Landmanden",
-    "Sømanden",
-    "Præsten"
+    "Lugte, hvor man er",
+    "Så korn",
+    "Grave en brønd"
    ],
    "answer": 0
   }
@@ -2334,7 +2334,7 @@
    "choices": [
     "La Fontaine",
     "H.C. Andersen",
-    "Aisopos alene"
+    "Ludvig Holberg"
    ],
    "answer": 0
   }
@@ -2808,11 +2808,11 @@
   "level": 1,
   "theme": "sea",
   "era": "1900-tallet",
-  "hook": "Hvem går i vandet?",
+  "hook": "Hvorfor ender den narrede i vandet?",
   "story": [
    {
-    "title": "Fisken",
-    "text": "En fisk, der bider på krogen, går i vandet efter maddingen og bliver fanget."
+    "title": "Billedet",
+    "text": "Den, der bliver narret, ender med våde fødder, som om nogen havde lokket ham ud i vandet. Det præcise ophav er usikkert."
    },
    {
     "title": "Narret",
@@ -2825,11 +2825,11 @@
    "Gå ikke i vandet på den."
   ],
   "quiz": {
-   "question": "Hvilket dyr er billedet?",
+   "question": "Hvad betyder udtrykket?",
    "choices": [
-    "En fisk",
-    "En hund",
-    "En and"
+    "At lade sig narre",
+    "At tage en svømmetur",
+    "At vaske op"
    ],
    "answer": 0
   }
@@ -2849,7 +2849,7 @@
    },
    {
     "title": "Husholdning",
-    "text": "Rådet kom fra gamle husholdningsbøger."
+    "text": "Rådet er gammelt og hørte til den kloge husholdning: Brug ikke mere, end der kommer ind."
    }
   ],
   "today": "Om økonomisk ansvar.",
@@ -2939,16 +2939,16 @@
   "meaning": "Der er noget mistænkeligt i gære.",
   "level": 1,
   "theme": "farm",
-  "era": "1800-tallet",
-  "hook": "Hvad laver uglerne?",
+  "era": "1700-tallet",
+  "hook": "Var det virkelig ugler?",
   "story": [
    {
-    "title": "Uglen som varsel",
-    "text": "Ugler blev set som tegn på ulykke."
+    "title": "Ulve, ikke ugler",
+    "text": "Oprindelig var der ulve i mosen, og det var en reel fare. Ulv kunne i dialekt lyde næsten som ugle."
    },
    {
-    "title": "Mosen",
-    "text": "Mosen var et uhyggeligt sted, hvor man let gik vild."
+    "title": "Ulven forsvandt",
+    "text": "Da ulvene forsvandt fra Danmark, gav ordene ikke længere mening, og ulvene blev til ugler."
    }
   ],
   "today": "Om mistanke.",
@@ -2957,11 +2957,11 @@
    "Jeg aner ugler i mosen."
   ],
   "quiz": {
-   "question": "Hvad var uglen et tegn på?",
+   "question": "Hvilket dyr var der oprindelig i mosen?",
    "choices": [
-    "Ulykke",
-    "Rigdom",
-    "Forår"
+    "Ulve",
+    "Ræve",
+    "Bjørne"
    ],
    "answer": 0
   }

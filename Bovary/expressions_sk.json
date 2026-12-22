@@ -931,7 +931,7 @@
   "story": [
    {
     "title": "Hora plná dreva",
-    "text": "Na Slovensku hora znamená aj les. Kto doň nesie drevo, márne sa namáha."
+    "text": "Na Slovensku hora znamená aj les. Kto do nej nesie drevo, márne sa namáha."
    },
    {
     "title": "Starý obraz",
@@ -1649,7 +1649,7 @@
  {
   "id": "sk-byt-za-vodou",
   "expression": "Byť za vodou",
-  "meaning": "Mať najhoršie za sebou.",
+  "meaning": "Mať najhoršie za sebou, byť zabezpečený.",
   "level": 1,
   "theme": "war",
   "era": "Ľudová reč",
@@ -1694,7 +1694,7 @@
    },
    {
     "title": "Riziko",
-    "text": "Pôvodne šlo snáď o žoldnierov, ktorí predávali život za mzdu. Dnes ide o každého, kto sa verejne vystaví riziku."
+    "text": "Pôvodne šlo azda o žoldnierov, ktorí predávali život za mzdu. Dnes ide o každého, kto sa verejne vystaví riziku."
    }
   ],
   "today": "Hovoríme to o človeku, ktorý riskuje vlastnú povesť.",
@@ -1751,12 +1751,12 @@
   "meaning": "Zo sporu dvoch profituje tretí.",
   "level": 1,
   "theme": "court",
-  "era": "Staroveký Rím",
+  "era": "Latinské príslovie",
   "hook": "Kto má úžitok z cudzej bitky?",
   "story": [
    {
     "title": "Latinská múdrosť",
-    "text": "Rimania hovorili duobus litigantibus tertius gaudet: keď sa dvaja súdia, tretí sa raduje."
+    "text": "Latinské príslovie znie duobus litigantibus tertius gaudet: keď sa dvaja súdia, tretí sa raduje."
    },
    {
     "title": "Politika",
@@ -1859,7 +1859,7 @@
    },
    {
     "title": "Božie požehnanie",
-    "text": "Príslovie spája usilovnosť s Božou pomocou. Angličania majú vtáka, ktorý ranný chytí červíka."
+    "text": "Príslovie spája usilovnosť s Božou pomocou. Angličania zasa hovoria, že ranný vták chytí červíka."
    }
   ],
   "today": "Hovoríme to, keď niekoho budíme alebo chválime rannú usilovnosť.",
@@ -2062,7 +2062,7 @@
   ],
   "today": "Hovoríme to o niekom, kto hádku ešte rozdúcha.",
   "examples": [
-   "Nepridávaj olej do ohňa, už aj tak sa hnevá.",
+   "Neprilievaj olej do ohňa, už aj tak sa hnevá.",
    "Jeho komentár iba prilial olej do ohňa."
   ],
   "quiz": {
@@ -2200,7 +2200,7 @@
     "text": "V Lukášovom evanjeliu si mladší syn vypýta dedičstvo a premárni ho v cudzine."
    },
    {
-    "title": "Pri svine",
+    "title": "Pri sviniach",
     "text": "Keď príde hlad, pasie svine a závidí im. Rozhodne sa vrátiť."
    },
    {
@@ -2530,7 +2530,7 @@
   "story": [
    {
     "title": "Bájka",
-    "text": "Vo Faidrovej bájke loví lev spolu s kravou, kozou a ovcou."
+    "text": "Vo Faedrovej bájke loví lev spolu s kravou, kozou a ovcou."
    },
    {
     "title": "Delenie",
@@ -2549,7 +2549,7 @@
   "quiz": {
    "question": "Kto napísal bájku o levom delení?",
    "choices": [
-    "Faidros",
+    "Faedrus",
     "Homér",
     "Vergílius"
    ],
@@ -2839,7 +2839,7 @@
   ],
   "today": "Tak hovoríme o niekom, kto predstiera súcit.",
   "examples": [
-   "Neplač krokodílie slzy.",
+   "Neroň krokodílie slzy.",
    "Ronil krokodílie slzy nad zatvorenou továrňou."
   ],
   "quiz": {
@@ -2933,11 +2933,11 @@
   "level": 2,
   "theme": "stage",
   "era": "Starovek",
-  "hook": "Čo bolo v nádobe, ktorú žena nesmela otvoriť?",
+  "hook": "Čo bolo v nádobe, ktorú otvorila prvá žena?",
   "story": [
    {
     "title": "Dar bohov",
-    "text": "Podľa Hésioda poslal Zeus na zem Pandoru s nádobou, ktorú nesmela otvoriť."
+    "text": "Podľa Hésioda poslal Zeus ľuďom Pandoru, prvú ženu. Osudnou sa stala nádoba, v ktorej bolo ukryté všetko zlo."
    },
    {
     "title": "Zvedavosť",
@@ -3167,7 +3167,7 @@
    },
    {
     "title": "Ľudia",
-    "text": "Tak isto sa správa človek, ktorý sa tvári, že ho problém nezaujíma."
+    "text": "Takisto sa správa človek, ktorý sa tvári, že ho problém nezaujíma."
    }
   ],
   "today": "Hovoríme tak o niekom, kto sa vyhýba konfrontácii nečinnosťou.",

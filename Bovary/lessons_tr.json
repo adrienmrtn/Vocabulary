@@ -214,7 +214,14 @@
     "type": "text",
     "text": "Yıldız konuşmacı unutuldu, kısa konuşma okul kitaplarına girdi."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 Kasım 1863",
+   "place": "Gettysburg Askerî Mezarlığı, Pensilvanya",
+   "work": "Ulusal askerî mezarlığın açılış töreni",
+   "audience": "Kalabalık bir halk ve asıl konuşmacı Edward Everett",
+   "scene": "İç Savaş üçüncü yılında ve kimin kazanacağı belli değil. Başkan törene biraz da nezaketen çağrılmış, ama binlerce askerin ne uğruna öldüğünü anlatmak ona düşüyor."
+  }
  },
  {
   "id": "ihtişam",
@@ -473,7 +480,14 @@
     "type": "text",
     "text": "Kazanan versiyon ==nakaratlı olan== oldu. Bir argüman kalabalıkta unutulur, tekrarlanan bir soru ise ağızdan ağıza yolculuk eder."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 Mayıs 1851",
+   "place": "Akron, Ohio",
+   "work": "Kadın hakları kongresinde konuşma",
+   "audience": "Kongreye katılan kadınlar ve onlara karşı çıkan rahipler",
+   "scene": "Eskiden köle olan gezgin bir vaiz, elinde hiçbir metin olmadan söz istiyor. Tam olarak ne dediği hâlâ tartışılıyor, çünkü 1851 ve 1863'te basılan iki aktarım birbirinden epey farklı."
+  }
  },
  {
   "id": "feragat",
@@ -735,7 +749,14 @@
     "type": "text",
     "text": "Tek bir isim, koca bir salonu ikiye böldü."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 Kasım MÖ 63",
+   "place": "Jüpiter Stator Tapınağı, Roma",
+   "work": "Catilina'ya karşı birinci söylev",
+   "audience": "Senatörler ve aralarında oturan Catilina",
+   "scene": "Konsül bir darbe planını ortaya çıkarmış, ama tutuklama için elindeki kanıt zayıf. Senatoyu tehlikeye inandırması ve rakibini şehirden ayrılmaya zorlaması gerekiyor."
+  }
  },
  {
   "id": "hercai",
@@ -1001,7 +1022,14 @@
     "type": "text",
     "text": "Bir bağlaç, bir kelime farkı ve geriye bütün bir roman kaldı."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 Temmuz 1849",
+   "place": "Yasama Meclisi, Bourbon Sarayı, Paris",
+   "work": "Kamu yardımı üzerine görüşme",
+   "audience": "Yasama Meclisi üyeleri",
+   "scene": "Ünlü şair artık bir milletvekili ve muhafazakârlarla aynı sıralarda oturuyor. Paris'in yoksul mahallelerinde görülenleri anlatırken, seçilmesine yardım edenlerle arasını açmayı göze alıyor."
+  }
  },
  {
   "id": "mütemadiyen",
@@ -1273,7 +1301,14 @@
     "type": "text",
     "text": "Paris'te Odéon kavşağındaki heykelinin kaidesinde (1891) bu cümle yazılı."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 Eylül 1792",
+   "place": "Yasama Meclisi, Manège salonu, Paris",
+   "work": "Vatanın savunması üzerine konuşma",
+   "audience": "Yasama Meclisi üyeleri",
+   "scene": "Prusya ordusu başkente doğru ilerliyor, krallık ise üç hafta önce devrilmiş. Yeni adalet bakanının paniği yatıştırması ve gönüllüleri cepheye yollaması gerekiyor."
+  }
  },
  {
   "id": "tezat",
@@ -1537,7 +1572,14 @@
     "type": "text",
     "text": "Söz otuz beş yıl sonra kâğıda döküldü, ama on bir gün önce kazanılmış bir savaşın ardından söylenmişti."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 Ağustos 1588 (eski takvim)",
+   "place": "Tilbury ordugâhı, Thames kıyısı, İngiltere",
+   "work": "Tilbury'de askerlere konuşma",
+   "audience": "Leicester kontunun komutasındaki askerler",
+   "scene": "Armada püskürtülmüş, ama ordugâhta hâlâ bir çıkarma bekleniyor. Kraliçe, tehlikeyi paylaştığını göstermek için askerlerin yanına kendisi geliyor. Metin, sonradan yazılmış bir mektupla günümüze ulaştı."
+  }
  },
  {
   "id": "rehavet",
@@ -1795,7 +1837,14 @@
     "type": "text",
     "text": "Köleliğin kaldırılması için on üç yıl daha beklemek gerekecek: 1865."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 Temmuz 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "“Köle için Dört Temmuz nedir?”",
+   "audience": "Rochester Kadınlar Kölelik Karşıtı Derneği",
+   "scene": "Eski köle artık bir gazetenin sahibi ve ülkenin en iyi hatiplerinden biri. Ondan bağımsızlık gününü kutlaması isteniyor; oysa Güney'de milyonlarca insan hâlâ başkalarının malı sayılıyor."
+  }
  },
  {
   "id": "tefekkür",
@@ -2053,7 +2102,14 @@
     "type": "text",
     "text": "Karne töreni konuşmaları çabuk unutulur. Bu, bir cümle kalıbı sayesinde unutulmayanlardan biri."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 Temmuz 1903",
+   "place": "Albi Lisesi, Tarn",
+   "work": "Ödül töreninde “Gençliğe Söylev”",
+   "audience": "Öğrenciler, aileleri ve öğretmenler",
+   "scene": "Sosyalist milletvekili, gençken felsefe okuttuğu liseye dönüyor. Herkes tatilden önce birkaç iyi dilek bekliyor, o ise gençlere barıştan, emekten ve kendilerine düşen sorumluluktan söz ediyor."
+  }
  },
  {
   "id": "yadsımak",
@@ -2335,7 +2391,14 @@
     "type": "text",
     "text": "Bu yüzden elimizdeki metin kelimesi kelimesine bir kayıt değil, bir subayın defterine geçen özettir."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 Ekim 1877",
+   "place": "Bear Paw Dağları, Montana",
+   "work": "ABD ordusuna teslim olurken söylenen sözler",
+   "audience": "Albay Miles, General Howard ve kendi halkı",
+   "scene": "Beş günlük kuşatmanın sonunda reislerin çoğu ölmüş, aileler soğukta tepelere dağılmış. Sözler bize bir subayın İngilizce notlarından ulaştı, aslına ne kadar yakın oldukları tartışmalı."
+  }
  },
  {
   "id": "kayırmak",
@@ -2621,7 +2684,14 @@
     "type": "text",
     "text": "Yani kalabalığı çeviren bu cümle tarihin değil, tiyatronun ürünü."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599 dolayları",
+   "place": "Sahne Roma Forumu'nda geçer",
+   "work": "Shakespeare, “Julius Caesar”, 3. perde, 2. sahne",
+   "audience": "Oyunda: Caesar'ın naaşı önündeki Roma halkı",
+   "scene": "Konuşmayı Shakespeare yazdı, gerçek Antonius'un sözleri kayboldu. Oyunda, öldürülen adamın dostu katillerin izniyle kürsüye çıkıyor ve karşısında az önce Brütüs'ü alkışlamış bir kalabalık buluyor."
+  }
  },
  {
   "id": "ikilem",
@@ -2891,7 +2961,14 @@
     "type": "text",
     "text": "Sonraki yaz Atina'da veba çıktı, Perikles MÖ 429'da öldü ve savaş kaybedildi. Bu cümle, övdüğü kentten uzun yaşadı."
    }
-  ]
+  ],
+  "context": {
+   "date": "MÖ 431/430 kışı",
+   "place": "Kerameikos, Atina",
+   "work": "Thukydides, “Peloponnesos Savaşı”, 2. kitap, 35–46",
+   "audience": "Atinalılar, yabancılar ve ölenlerin yakınları",
+   "scene": "Sparta ile savaşın ilk yılı bitmiş, şehir ölülerini devlet töreniyle gömüyor. Perikles'in aileleri avutması ve savaşın sürmesi gerektiğine herkesi inandırması lazım. Konuşmayı bize Thukydides aktarıyor."
+  }
  },
  {
   "id": "meltem",
@@ -3165,7 +3242,14 @@
     "type": "text",
     "text": "Bu konuşmayı Platon dinlemiş ve sonra yazmıştır; Ksenophon da kendi “Savunma”sını yazdı ve konuşma farklı. Bize konuşan Sokrates, Platon'un Sokrates'idir."
    }
-  ]
+  ],
+  "context": {
+   "date": "MÖ 399",
+   "place": "Atina mahkemesi",
+   "work": "Platon, “Sokrates'in Savunması”, 21d",
+   "audience": "Kurayla seçilmiş yaklaşık beş yüz yurttaş",
+   "scene": "Yetmiş yaşındaki filozof dinsizlikle ve gençleri yoldan çıkarmakla suçlanıyor, cezası ölüm olabilir. Merhamet dilemek yerine bilge ününün nereden geldiğini anlatıyor. Sözleri Platon'un kaleminden okuyoruz."
+  }
  },
  {
   "id": "seyyah",
@@ -3436,7 +3520,14 @@
     "type": "text",
     "text": "Aynı yük, aynı hak düşüncesi Türkiye'de de tanıdık: kadınlar 1930'da belediye seçimlerinde, 1934'te milletvekili seçiminde oy kullanma hakkını aldı."
    }
-  ]
+  ],
+  "context": {
+   "date": "MÖ 42",
+   "place": "Roma Forumu, Roma",
+   "work": "Appianos, “İç Savaşlar”, 4. kitap, 32–33",
+   "audience": "Octavianus, Antonius, Lepidus ve forumdaki halk",
+   "scene": "Yeni yöneticiler hasımlarını listelerle öldürtüyor ve savaş için para arıyor. Büyük bir hatibin kızı, varlıklı kadınlar adına, o günlerde pek az kişinin karşı çıkabildiği üç adamın önünde konuşuyor."
+  }
  },
  {
   "id": "mütehassis",
@@ -3698,7 +3789,14 @@
     "type": "text",
     "text": "Bu sözler o kıyıda muhtemelen hiç söylenmedi. Yine de durumu o kadar iyi özetliyor ki geçiş artık onsuz anlatılmıyor."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "İspanya'nın güney kıyısı, Cebelitarık yakınları",
+   "work": "Makkarî, “Nefhu't-Tîb”, 1630 dolayları",
+   "audience": "Rivayete göre savaş öncesinde ordusu",
+   "scene": "Berberi komutan boğazı geçmiş, Vizigot kralı da ordusuyla üzerine geliyor. Konuşmayı ona sonraki tarihçiler atfediyor: seferi anlatan en eski kaynaklarda böyle bir söz yok."
+  }
  },
  {
   "id": "firak",
@@ -3950,7 +4048,14 @@
     "type": "text",
     "text": "Meşhur “Hier stehe ich, ich kann nicht anders” cümlesi oturum tutanaklarında yok, Wittenberg'de kısa süre sonra basılan versiyonda beliriyor. Efsane duruşu aldı, yöntemi unuttu."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 Nisan 1521",
+   "place": "Piskopos Sarayı, Worms",
+   "work": "Worms Meclisi'ne verilen cevap",
+   "audience": "İmparator V. Karl, prensler ve şehir temsilcileri",
+   "scene": "Aforoz edilmiş keşişe, kitaplarını reddedip reddetmeyeceğine karar vermesi için bir gece tanınmış. Elinde imparatorun güvenlik belgesi var, ama yüz yıl önce böyle bir belge Jan Hus'u ateşten kurtaramamıştı."
+  }
  },
  {
   "id": "bedbin",
@@ -4222,7 +4327,14 @@
     "type": "text",
     "text": "Yerleşimciler söylenenleri çok iyi anladı: 1661'de Vieira'yı ve Cizvitleri Maranhão'dan kovdular."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 Haziran 1654",
+   "place": "São Luís do Maranhão, Brezilya",
+   "work": "“Aziz Antonius'un Balıklara Vaazı”",
+   "audience": "Portekizli yerleşimciler",
+   "scene": "Cizvit rahip, cemaatin köleleştirdiği yerli halkı savunuyor ve çok düşman kazanmış. Üç gün sonra kralı görmek için gizlice yola çıkacak; bugün ise kimsenin adını anmadan gerçeği söylemek zorunda."
+  }
  },
  {
   "id": "hemhal",
@@ -4488,7 +4600,14 @@
     "type": "text",
     "text": "Önergeler dar bir farkla geçti ve 19 Nisan 1775'te, dört haftadan kısa sürede, Lexington'da çatışma başladı. Sözler Wirt'in olabilir, ama ikilem işini yapmıştı."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 Mart 1775",
+   "place": "St. John Kilisesi, Richmond, Virginia",
+   "work": "İkinci Virginia Kongresi'nde konuşma",
+   "audience": "Aralarında Washington ve Jefferson'ın olduğu delegeler",
+   "scene": "Avukat Henry koloninin silahlanmasını istiyor, birçok delege ise kralla uzlaşmayı umuyor. O gün kimse tutanak tutmadı: metni 1817'de biyografi yazarı William Wirt tanıkların anılarından kurdu."
+  }
  },
  {
   "id": "tecessüs",
@@ -4759,7 +4878,14 @@
     "type": "text",
     "text": "27 Haziran'da kral boyun eğdi ve soyluları ile din adamlarını Meclis'e katılmaya çağırdı. Yüzler tunçta duruyor, kesin sözler hiçbir yerde."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 Haziran 1789",
+   "place": "Menus-Plaisirs salonu, Versailles",
+   "work": "Dreux-Brézé markisine verilen cevap",
+   "audience": "Kralın elçisi ve Üçüncü Tabaka temsilcileri",
+   "scene": "Kral tabakaların ayrı ayrı toplanmasını buyurmuş, ama Üçüncü Tabaka yerinden kalkmıyor. Halkın seçtiği bir kont, saray görevlisine karşılık veriyor. Sözler birden çok biçimde aktarılıyor."
+  }
  },
  {
   "id": "istiğrak",
@@ -5013,7 +5139,14 @@
     "type": "text",
     "text": "Fransa ölüm cezasını 9 Ekim 1981'de kaldırdı. Türkiye'de ise olağan dönem suçları için 2002'de, tümüyle 2004'te kaldırıldı."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 Mayıs 1791",
+   "place": "Kurucu Meclis, Manège salonu, Paris",
+   "work": "Ceza kanunu görüşmeleri: ölüm cezası",
+   "audience": "Kurucu Meclis üyeleri",
+   "scene": "Arraslı genç avukat henüz iktidardan çok uzak ve zayıfların savunucusu olarak tanınıyor. Meclis, devletin insan öldürmeye hakkı olup olmadığını tartışıyor; o ise tam bir kaldırma istiyor."
+  }
  },
  {
   "id": "müreffeh",
@@ -5267,7 +5400,14 @@
     "type": "text",
     "text": "Bu bir veda gibi görünse de tam bir veda değildi: Napolyon 1 Mart 1815'te, yani bir yıldan kısa bir süre sonra Golfe-Juan'a çıkacaktı."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 Nisan 1814",
+   "place": "Beyaz At Avlusu, Fontainebleau Sarayı",
+   "work": "Eski Muhafızlara veda",
+   "audience": "Eski Muhafız askerleri ve müttefik temsilcileri",
+   "scene": "Yenilen imparator iki hafta önce tahttan çekilmiş, onu Elbe Adası'na götürecek araba bekliyor. Yıllardır peşinden gelen askerlerin karşısına son kez çıkıyor. Sözlerin resmî bir kaydı yok."
+  }
  },
  {
   "id": "serazat",
@@ -5533,7 +5673,14 @@
     "type": "text",
     "text": "Bir vecizenin özelliği budur: üstünde ad yoktur, bu yüzden söyleyeni de yargılar."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 Şubat 1819",
+   "place": "Angostura (bugünkü Ciudad Bolívar), Venezuela",
+   "work": "Angostura Kongresi'nin açılış konuşması",
+   "audience": "Kongre üyeleri",
+   "scene": "İspanya'yla savaş sürüyor, Caracas hâlâ düşmanın elinde. General yine de bir anayasa taslağı getiriyor ve vekilleri, bir ülkeyi ayakta tutmak için zaferin yetmeyeceğine inandırmaya çalışıyor."
+  }
  },
  {
   "id": "sanrı",
@@ -5803,7 +5950,14 @@
     "type": "text",
     "text": "Aynı yapıyı Churchill'in Mayıs 1940'taki “kan, emek, gözyaşı ve ter” sözünde de görürüz, ama Garibaldi'den aldığı kanıtlanmış değildir, yalnızca olası görünür."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 Temmuz 1849",
+   "place": "San Pietro Meydanı, Roma",
+   "work": "Roma Cumhuriyeti'ni savunanlara çağrı",
+   "audience": "Askerler ve Roma halkı",
+   "scene": "Cumhuriyet teslim oluyor, Fransızlar şehre girmek üzere. Garibaldi silah bırakmayı reddediyor ve kimlerin kendisiyle geleceğini öğrenmek istiyor. Sözler sonradan, tanıkların belleğinden yazıldı."
+  }
  },
  {
   "id": "yalvaç",
@@ -6070,7 +6224,14 @@
     "type": "text",
     "text": "Kesin olan şeyler var: Seattle 22 Ocak 1855'te Point Elliott Antlaşması'nı imzaladı ve şehir onun adını taşıyor. 1864 fotoğrafında adam orada duruyor, sözcükler ise başkalarının."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854, muhtemelen ocak",
+   "place": "Puget Sound kıyısı, bugünkü Seattle",
+   "work": "Ted Perry, “Home” filminin senaryosu, 1972",
+   "audience": "Vali Isaac Stevens, yerleşimciler ve kendi halkı",
+   "scene": "Şef, halkının topraklarını satın almak isteyen valiye cevap verdi, ama o gün yazılmış bir kayıt yok. Doktor Smith 1887'de kendi metnini yayımladı; en ünlü sözleri ise 20. yüzyılda bir senarist yazdı."
+  }
  },
  {
   "id": "ağınmak",
@@ -6340,7 +6501,14 @@
     "type": "text",
     "text": "Eksik satır Anayasa'ya 1920'de, Anthony'nin 1906'daki ölümünden on dört yıl sonra On Dokuzuncu Değişiklik olarak yazıldı. Türkiye'de kadınlar milletvekili seçme ve seçilme hakkını 1934'te kazandı."
    }
-  ]
+  ],
+  "context": {
+   "date": "1873 başları",
+   "place": "Monroe ilçesi, New York",
+   "work": "“ABD vatandaşının oy vermesi suç mudur?”",
+   "audience": "İlçe halkı, yani jüri üyesi olabilecek kişiler",
+   "scene": "Başkanlık seçiminde oy kullandığı için tutuklandı ve birkaç ay sonra yargılanacak. O güne kadar kasaba kasaba dolaşıyor, davasını hakkında karar verebilecek insanlara kendisi anlatıyor."
+  }
  },
  {
   "id": "mutena",
@@ -6612,7 +6780,14 @@
     "type": "text",
     "text": "Yargıçlar sürgün kararı verdi. Michel 1873'te Yeni Kaledonya'ya gemiyle gönderildi ve 1880 affından sonra Fransa'ya döndü. Victor Hugo 1871 Aralık tarihli *Viro Major* şiirini ona yazmıştı; başlık Latince “insandan büyük” demek."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 Aralık 1871",
+   "place": "Altıncı Savaş Divanı, Versailles",
+   "work": "Sanığın duruşmadaki sözleri",
+   "audience": "Asker yargıçlar ve dinleyiciler",
+   "scene": "Montmartre'lı öğretmen Paris Komünü için savaştı, şimdi onu galipler yargılıyor. Arkadaşlarının birçoğu çoktan kurşuna dizilmiş. Savunulmayı reddediyor ve sözü kendisi alıyor."
+  }
  },
  {
   "id": "belagat",
@@ -6884,7 +7059,14 @@
     "type": "text",
     "text": "İki gün sonra jüri onu suçlu buldu: en ağır ceza, bir yıl hapis ve üç bin frank para cezası. Zola cezayı çekmeden İngiltere'ye gitti. Dreyfus 12 Temmuz 1906'da aklandı; Zola dört yıl önce ölmüştü ve rehinini hiç kaybetmedi."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 Şubat 1898",
+   "place": "Seine Ağır Ceza Mahkemesi, Adalet Sarayı, Paris",
+   "work": "“Jüriye Bildiri”",
+   "audience": "On iki jüri üyesi ve tıklım tıklım bir salon",
+   "scene": "Fransa'nın en çok okunan romancısı, “Suçluyorum” yazısıyla bu davayı kendi üzerine çekti. Mahkeme başkanı Dreyfus meselesini konuşturmuyor, dışarıda da öfkeli kalabalıklar yazarı tehdit ediyor."
+  }
  },
  {
   "id": "lakayt",
@@ -7151,7 +7333,14 @@
     "type": "text",
     "text": "Konferans adını yitirdi, pasaj kendi adını kazandı. Richard Nixon 8 Ağustos 1974'teki istifa konuşmasında bu pasajı andı."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 Nisan 1910",
+   "place": "Sorbonne'un büyük amfisi, Paris",
+   "work": "“Bir Cumhuriyette Yurttaşlık” konferansı",
+   "audience": "Profesörler, öğrenciler ve davetliler",
+   "scene": "Eski başkan Afrika'daki safariden dönüyor, Avrupa onu bir devlet başkanı gibi karşılıyor. Fransa'nın en ünlü üniversitesinde, cumhuriyetin sıradan yurttaştan ne beklediğini anlatıyor."
+  }
  },
  {
   "id": "varsayım",
@@ -7402,7 +7591,14 @@
     "type": "text",
     "text": "1914'te savaş bir ateşkes getirdi. 1918'de otuz yaş üstü, mülk sahibi kadınlar oy aldı. Eşit oy hakkı 2 Temmuz 1928'de yasalaştı, Pankhurst'ün ölümünden on sekiz gün sonra. Türkiye'de kadınlar 1930'da yerel, 1934'te milletvekili seçimlerinde oy kullanma hakkını kazandı."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 Kasım 1913",
+   "place": "Hartford, Connecticut",
+   "work": "“Özgürlük ya da Ölüm” konuşması",
+   "audience": "Kadınlara oy hakkını destekleyen Amerikalılar",
+   "scene": "İngiliz süfrajetlerinin önderi para toplamaya gelmiş, ülkesinde ise cezasının kalanı onu bekliyor. Kadınların neden vitrin kırdığını ve hapiste neden yemek yemediğini Amerikalılara anlatması gerekiyor."
+  }
  },
  {
   "id": "cömert",
@@ -7657,7 +7853,14 @@
     "type": "text",
     "text": "Cümle yeniden kurulmuş olabilir. Ama iki sözcük gerçekten onun ve ==yenmek ile ikna etmek arasındaki fark onun kendi el yazısında duruyor.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "12 Ekim 1936",
+   "place": "Salamanca Üniversitesi tören salonu",
+   "work": "“Irk Günü” töreni",
+   "audience": "General Millán-Astray, Carmen Polo, piskopos, davetliler",
+   "scene": "İç Savaş üçüncü ayında ve Franco'nun karargâhı bu şehirde. Darbeyi önce destekleyen yaşlı rektör, şimdi dostlarının hapse atıldığını görüyor. Tutanak yok, söz sonraki anlatılarla biliniyor."
+  }
  },
  {
   "id": "samimi",
@@ -7911,7 +8114,14 @@
     "type": "text",
     "text": "Gandhi Mayıs 1944'e kadar tutuklu kaldı. Dışarıda üç hece onsuz dolaştı. Hindistan 15 Ağustos 1947'de bağımsız oldu. Konuştuğu alanın adı bugün *August Kranti Maidan*, yani “Ağustos Devrimi Meydanı”."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 Ağustos 1942",
+   "place": "Gowalia Tank Meydanı, Bombay",
+   "work": "“Hindistan'ı Terk Edin” konuşması",
+   "audience": "Tüm Hindistan Kongre Komitesi",
+   "scene": "Dünya savaşta, Japonlar Hindistan sınırına dayanmış, Londra ise bağımsızlığı erteliyor. Yetmişini geçen Gandhi son büyük kampanyasını başlatıyor ve her an tutuklanabileceğini biliyor."
+  }
  },
  {
   "id": "gurur",
@@ -10578,7 +10788,13 @@
     "type": "text",
     "text": "Bir ilkeyi akılda kalıcı yapmak için onu iki eşit parçaya bölün."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 Nisan 1931",
+   "work": "Cumhuriyet Halk Fırkası adına millete beyanname",
+   "audience": "Seçime hazırlanan yurttaşlar",
+   "scene": "Ülke yeni bir milletvekili seçimine gidiyor ve dünya ekonomik bunalımın içinde. Cumhurbaşkanı, partisinin değişmez siyasetini herkesin aklında tutabileceği kadar kısa bir cümleyle özetliyor."
+  }
  },
  {
   "id": "quote-ataturk-ilim",
@@ -10628,7 +10844,14 @@
     "type": "text",
     "text": "Bir şeyi önemli göstermek için önce uzun bir liste yapın, sonra hepsini tek kelimeye bağlayın."
    }
-  ]
+  ],
+  "context": {
+   "date": "22 Eylül 1924",
+   "place": "Samsun",
+   "work": "Samsun öğretmenleriyle konuşma",
+   "audience": "Şehrin öğretmenleri",
+   "scene": "Cumhuriyet bir yaşına basmak üzere, medreseler aynı yılın baharında kapatılmış. Mustafa Kemal yurt gezisinde öğretmenlerin çay davetine katılıyor ve yeni kuşağa kimin yol göstereceğini konuşuyor."
+  }
  },
  {
   "id": "quote-ataturk-genclik",
@@ -10678,7 +10901,14 @@
     "type": "text",
     "text": "Bir konuşmanın en önemli kısmını sona saklayın ve dinleyiciye doğrudan seslenin."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 Ekim 1927",
+   "place": "Ankara",
+   "work": "“Nutuk”, sondaki “Gençliğe Hitabe”",
+   "audience": "Kurultay delegeleri ve gelecek kuşaklar",
+   "scene": "Günlerdir süren büyük anlatının son dakikaları. Kürsüdeki lider geçmişin hesabını bitirmiş, şimdi salondakileri aşıp kendisinden sonra gelecek olanlara, belki de en zor günlerde okuyacaklara sesleniyor."
+  }
  },
  {
   "id": "quote-nazim-davet",
@@ -10722,7 +10952,13 @@
     "type": "text",
     "text": "Zor bir dengeyi anlatmak için iki imge kullanın: biri tek kişiyi, diğeri topluluğu göstersin."
    }
-  ]
+  ],
+  "context": {
+   "date": "1947",
+   "place": "Bursa Cezaevi",
+   "work": "“Davet”",
+   "scene": "Şair 1938'de yirmi sekiz yılı aşkın hapse mahkûm edilmiş, dokuz yıldır içeride. Adı basında anılmıyor, kitapları basılmıyor; şiirleri elden ele dolaşıyor ve o, göremediği memleketi yazıyor."
+  }
  },
  {
   "id": "quote-nazim-en-guzel-deniz",
@@ -10766,7 +11002,14 @@
     "type": "text",
     "text": "Kötü bir günün sonunda kendinize sorun: benim “henüz gidilmemiş denizim” ne?"
    }
-  ]
+  ],
+  "context": {
+   "date": "24 Eylül 1945",
+   "place": "Bursa Cezaevi",
+   "work": "“Piraye İçin Yazılmış Saat 21-22 Şiirleri”",
+   "audience": "Eşi Piraye",
+   "scene": "Dünya savaşı yeni bitmiş, ama şair için hiçbir şey değişmemiş. Eşine söz vermiş: her gece saat dokuzla on arasında yalnız onu düşünecek ve ona yazacak. Bu dizeler o saatlerden birinden kalma."
+  }
  },
  {
   "id": "quote-yunus-tanis",
@@ -10810,7 +11053,14 @@
     "type": "text",
     "text": "Yeni biriyle tanışırken Yunus'u hatırlayın: işi kolay kılmak sizin elinizde."
    }
-  ]
+  ],
+  "context": {
+   "date": "13.–14. yüzyıl",
+   "place": "Anadolu",
+   "work": "“Yunus Emre Divanı”",
+   "audience": "Aynı yolun yolcuları",
+   "scene": "Selçuklu düzeni dağılmış, Anadolu beylikler ve göçler arasında bölünmüş. Tapduk Emre'ye bağlı bir derviş olarak anılan Yunus, birbirine yabancı insanlara herkesin anladığı dille sesleniyor."
+  }
  },
  {
   "id": "quote-yaratilani-hosgor",
@@ -10854,7 +11104,10 @@
     "type": "text",
     "text": "Bir sözü alıntılamadan önce kaynağını kontrol edin. Ünlü isim, sözün kaynağı demek değildir."
    }
-  ]
+  ],
+  "context": {
+   "scene": "Söz genellikle Yunus Emre'ye mal edilir, ama divanının bilinen yazmalarında yoktur. Ne zaman ve kimin ağzından çıktığını bilmiyoruz; bugünkü yaygınlığını kitaplara, levhalara ve konuşmalara borçlu."
+  }
  },
  {
   "id": "quote-mevlana-gorun",
@@ -10904,7 +11157,11 @@
     "type": "text",
     "text": "Bir fikri ters çevirerek söyleyin: kelimeler aynı kalır, ama cümle hafızaya kazınır."
    }
-  ]
+  ],
+  "context": {
+   "work": "“Mevlânâ'nın yedi öğüdü” diye bilinen liste",
+   "scene": "Mevlânâ'nın Farsça eserlerinde bu cümle bulunmuyor, yani elimizde ona ait olduğunu gösteren bir kaynak yok. Söz, duvarlara asılan Türkçe bir öğüt listesiyle yayıldı ve yazarı belirsiz kaldı."
+  }
  },
  {
   "id": "quote-orhan-veli-istanbul",
@@ -10954,7 +11211,13 @@
     "type": "text",
     "text": "Bir yeri anlatırken görüntü yerine sesleri sayın. Okurunuz o yerde olduğunu hissedecek."
    }
-  ]
+  ],
+  "context": {
+   "date": "1947",
+   "place": "İstanbul",
+   "work": "“İstanbul'u Dinliyorum”",
+   "scene": "Garip kitabıyla ortalığı karıştıran şair otuz üç yaşında ve Ankara'daki memurluğundan ayrılmış. Bu kez kavga etmiyor: çocukluğunun geçtiği şehirde duruyor ve çevresine kulak veriyor."
+  }
  },
  {
   "id": "quote-fatih-istanbul",
@@ -11004,7 +11267,12 @@
     "type": "text",
     "text": "Büyük bir hedefe başlarken iki seçeneği yan yana koyun. Üçüncü yol olmadığını görmek insanı güçlendirir."
    }
-  ]
+  ],
+  "context": {
+   "date": "1453 baharı, rivayete göre",
+   "place": "Konstantinopolis surları önü",
+   "scene": "Yirmi bir yaşındaki padişah, babasının alamadığı şehri kuşatıyor ve vezirlerinden bazıları geri dönmeyi öneriyor. Söz o yılların kaynaklarında yer almaz, sonradan anlatılagelen bir rivayettir."
+  }
  },
  {
   "id": "quote-istiklal-marsi",
@@ -11048,7 +11316,14 @@
     "type": "text",
     "text": "Birini cesaretlendirmek istediğinizde, ilk kelimeniz “korkma” olsun."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 Mart 1921 (Meclis'te kabulü)",
+   "place": "Türkiye Büyük Millet Meclisi, Ankara",
+   "work": "“İstiklal Marşı”",
+   "audience": "Şiirin ithaf edildiği “Kahraman Ordumuz”",
+   "scene": "Ankara'da kışın ortası, Yunan ordusu Anadolu içlerinde. Burdur milletvekili olan şair Taceddin Dergâhı'nda kalıyor ve geleceği belirsiz bir savaşın ortasında, henüz kazanılmamış bir bağımsızlığın marşını yazıyor."
+  }
  },
  {
   "id": "quote-sait-faik-sevmek",
@@ -11092,7 +11367,12 @@
     "type": "text",
     "text": "Bir şeye yeniden başlamak için büyük bir neden aramayın. Bir insanı sevmek yeter."
    }
-  ]
+  ],
+  "context": {
+   "date": "1954",
+   "work": "“Alemdağ'da Var Bir Yılan”",
+   "scene": "Sait Faik ağır hasta, siroz teşhisiyle yıllardır perhizde yaşıyor. Son öykülerinde kalabalık şehirde yalnız dolaşan bir adam, belki de yalnız düşlerinde var olan bir dostu arıyor. Kitap, öldüğü yıl çıktı."
+  }
  },
  {
   "id": "quote-tanpinar-zaman",
@@ -11136,7 +11416,12 @@
     "type": "text",
     "text": "Kendinizi bir şeyin tam içinde ya da dışında hissetmediğinizde, Tanpınar'ın dizelerini hatırlayın."
    }
-  ]
+  ],
+  "context": {
+   "date": "1961 (kitap olarak)",
+   "work": "“Ne İçindeyim Zamanın”, “Şiirler”",
+   "scene": "Edebiyat profesörü ve romancı Tanpınar kendini her şeyden önce şair sayardı, ama şiirlerini yıllarca bitmemiş gördü. Tek şiir kitabının başına koyduğu bu parça, düşle uyanıklık arasındaki bir hâli anlatıyor."
+  }
  },
  {
   "id": "quote-namik-kemal-hurriyet",
@@ -11181,7 +11466,11 @@
     "type": "text",
     "text": "Yeni bir fikri anlatırken herkesin bildiği eski bir kalıbı kullanın. Kalıp tanıdık, fikir yeni olur."
    }
-  ]
+  ],
+  "context": {
+   "work": "“Hürriyet Kasidesi”",
+   "scene": "Genç gazeteci, saltanatın sınırlanmasını isteyen Yeni Osmanlılar arasında ve bunun bedelini sürgünle ödüyor. Padişahlara övgü yazılan bir biçimi alıp bambaşka bir sevgiliye sesleniyor."
+  }
  },
  {
   "id": "quote-asik-veysel-yol",
@@ -11225,7 +11514,11 @@
     "type": "text",
     "text": "Hayatınızı tek bir imgeyle anlatmayı deneyin. Bir yol mu, bir han mı, bir nehir mi?"
    }
-  ]
+  ],
+  "context": {
+   "work": "“Uzun İnce Bir Yoldayım”",
+   "scene": "Şarkışla'nın Sivrialan köyünde doğan Veysel yedi yaşında çiçek hastalığına yakalandı, sonra hiç görmez oldu ve babasının getirdiği sazla avundu. Kırkına doğru köyünden çıkıp yurdu yaya dolaşmaya başladı."
+  }
  },
  {
   "id": "quote-nasreddin-ya-tutarsa",
@@ -11275,7 +11568,13 @@
     "type": "text",
     "text": "İmkânsız görünen bir projeye başlarken arkadaşlarınız gülerse, Hoca'nın cevabını verin."
    }
-  ]
+  ],
+  "context": {
+   "place": "Akşehir Gölü kıyısı",
+   "work": "Nasreddin Hoca fıkrası",
+   "audience": "Göl kıyısında onu izleyenler",
+   "scene": "Fıkrayı kimin ne zaman anlatmaya başladığı bilinmiyor; Hoca'nın adına yüzyıllar boyunca yeni hikâyeler eklendi. Bu kez elinde bir kaşık maya, karşısında koca bir göl ve onunla alay eden insanlar var."
+  }
  },
  {
   "id": "quote-cahit-sitki-otuz-bes",
@@ -11319,7 +11618,12 @@
     "type": "text",
     "text": "Bir doğum gününde kendinize Cahit Sıtkı'nın sorusunu sorun: yolun neresindeyim?"
    }
-  ]
+  ],
+  "context": {
+   "date": "1946",
+   "work": "“Otuz Beş Yaş”",
+   "scene": "Şair, Cumhuriyet Halk Partisi'nin şiir yarışmasında bu şiirle birinci oldu ve bir anda ünlendi. Otuzlarının ortasını yeni geçmiş, aynadaki yüzüne şaşırarak bakıyor. On yıl sonra, kırk altı yaşında ölecek."
+  }
  },
  {
   "id": "quote-attila-ilhan-mecburum",
@@ -11363,7 +11667,12 @@
     "type": "text",
     "text": "Bir duyguyu anlatırken alışılmış kelimeyi değil, beklenmedik olanı seçin."
    }
-  ]
+  ],
+  "context": {
+   "date": "1960",
+   "work": "“Ben Sana Mecburum”",
+   "scene": "Attilâ İlhan otuz beş yaşında, gazetecilik ve senaryo yazarlığıyla geçiniyor. Şiirlerinde şehir, yağmur, sigara dumanı ve polisiye film havası var; bu kitapta büyük bir aşk da o sokaklarda dolaşıyor."
+  }
  },
  {
   "id": "quote-caesar-zile",
@@ -11414,7 +11723,14 @@
     "type": "text",
     "text": "Bir başarıyı anlatırken üç kısa fiil kullanın ve “ve” demeyin."
    }
-  ]
+  ],
+  "context": {
+   "date": "Ağustos MÖ 47",
+   "place": "Zela, bugünkü Zile, Tokat",
+   "work": "Plutarkhos, “Caesar”, 50",
+   "audience": "Roma'daki bir dostu",
+   "scene": "İç savaşın galibi, Mısır'dan dönerken Anadolu'da Roma topraklarına giren bir kralla karşılaşıyor. Suetonius aynı sözün sonradan zafer alayında bir levhada taşındığını yazar."
+  }
  },
  {
   "id": "quote-sokrates-bilmiyorum",
@@ -11465,7 +11781,14 @@
     "type": "text",
     "text": "Bir tartışmada “bilmiyorum, açıklar mısın?” demeyi deneyin. Çoğu zaman en akıllıca hamle budur."
    }
-  ]
+  ],
+  "context": {
+   "date": "MÖ 399",
+   "place": "Atina mahkemesi",
+   "work": "Platon, “Sokrates'in Savunması”, 21d (özet)",
+   "audience": "Atinalı yargıçlar",
+   "scene": "Yargılanan filozof, Delphoi kâhininin sözünü nasıl sınadığını ve bu yüzden nasıl düşman kazandığını anlatıyor. Bu kısa biçim sonradan oluştu; Platon aynı düşünceyi başka sözcüklerle veriyor."
+  }
  },
  {
   "id": "tr-alparslan-malazgirt",
@@ -11510,7 +11833,14 @@
     "text": "Zafer, Anadolu'nun kapılarını açtı. Birini ikna etmek istiyorsanız, önce ondan istediğinizi kendiniz yapın.",
     "note": "İbnü'l-Esir, «el-Kâmil fi't-Tarih» · Selçuklu dönemi kronikleri."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 Ağustos 1071",
+   "place": "Malazgirt Ovası, Muş",
+   "work": "İbnü'l-Esîr, “el-Kâmil fi't-Târîh”",
+   "audience": "Selçuklu askerleri",
+   "scene": "Sultan, sayıca kendisinden üstün bir orduyla karşı karşıya ve barış önerisi geri çevrilmiş. Cuma namazının ardından askerlerinin önüne çıkıyor. Sözleri savaştan sonra yazılan kroniklerden biliyoruz."
+  }
  },
  {
   "id": "tr-kanuni-letter",
@@ -11555,7 +11885,14 @@
     "text": "Kısa süre sonra Osmanlı ile Fransa arasında uzun sürecek bir ittifak doğdu. Sözü nasıl başlattığınız, ilişkiyi nasıl kuracağınızı da belirler.",
     "note": "Kanuni Sultan Süleyman'ın I. François'ya mektubu, 1526 · Paris, Bibliothèque nationale."
    }
-  ]
+  ],
+  "context": {
+   "date": "Şubat 1526",
+   "place": "İstanbul",
+   "work": "I. François'ya mektup",
+   "audience": "Fransa kralı I. François",
+   "scene": "Fransa kralı Madrid'de tutsak, annesinin yolladığı elçi ise gizlice İstanbul'a ulaşmış. Otuz bir yaşındaki padişah, V. Karl'a karşı kendisine uzanan bu eli tutup tutmayacağına karar veriyor."
+  }
  },
  {
   "id": "tr-ataturk-canakkale",
@@ -11599,7 +11936,14 @@
     "text": "57. Alay'ın neredeyse tamamı şehit düştü; bugün Türk ordusunda 57 numaralı alay yoktur. Bir emri anlamlı kılan, nedenini söylemektir.",
     "note": "Mustafa Kemal'in Anafartalar muharebelerine ait hatıraları."
    }
-  ]
+  ],
+  "context": {
+   "date": "25 Nisan 1915",
+   "place": "Conkbayırı yolu, Arıburnu, Gelibolu",
+   "work": "57. Alay'a verilen taarruz emri",
+   "audience": "57. Alay'ın subayları ve askerleri",
+   "scene": "Anzak birlikleri şafakta karaya çıktı ve yarımadaya hâkim tepelere tırmanıyor. 19. Tümen'in genç komutanı üstlerinden emir beklemeden harekete geçiyor. Sözü sonradan kendisi aktardı."
+  }
  },
  {
   "id": "tr-halide-edib-sultanahmet",
@@ -11644,7 +11988,14 @@
     "text": "Öfkeli bir kalabalığı yönlendirmek istiyorsanız, düşmanı daraltın ve dost çevresini genişletin.",
     "note": "Halide Edib Adıvar, «Türk'ün Ateşle İmtihanı» · Sultanahmet mitingi, 23 Mayıs 1919."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 Mayıs 1919",
+   "place": "Sultanahmet Meydanı, İstanbul",
+   "work": "Sultanahmet mitingi",
+   "audience": "İzmir'in işgalini protesto eden büyük bir kalabalık",
+   "scene": "İzmir'in işgalinden sekiz gün sonra şehir yasta, limanda yabancı savaş gemileri duruyor. Otuzlu yaşlarındaki romancı, siyah örtülerle donatılmış kürsüye çıkıyor ve öfkeyle umutsuzluk arasındaki halka sesleniyor."
+  }
  },
  {
   "id": "tr-ataturk-ordular",
@@ -11688,7 +12039,14 @@
     "text": "Bir ekibe yön verirken uzun planlar yerine tek bir açık hedef söyleyin. Sonra: İleri!",
     "note": "Başkomutan Mustafa Kemal'in ordulara emri, 1 Eylül 1922."
    }
-  ]
+  ],
+  "context": {
+   "date": "1 Eylül 1922",
+   "place": "Batı Cephesi",
+   "work": "Başkomutan'ın ordulara bildirisi",
+   "audience": "Türkiye Büyük Millet Meclisi orduları",
+   "scene": "30 Ağustos'taki meydan savaşı kazanılmış, Yunan ordusunun kalanı batıya çekiliyor. Askerler günlerdir uykusuz yürüyor, ama düşmanın yeniden toparlanmasına fırsat vermemek gerekiyor."
+  }
  },
  {
   "id": "tr-ataturk-nutuk",
@@ -11732,7 +12090,14 @@
     "text": "Uzun bir konuşmaya başlarken dinleyiciye önce bir tarih, bir yer, bir olay verin. Gerisini o takip eder.",
     "note": "Mustafa Kemal Atatürk, «Nutuk», 1927."
    }
-  ]
+  ],
+  "context": {
+   "date": "15–20 Ekim 1927",
+   "place": "Ankara",
+   "work": "“Nutuk”, Cumhuriyet Halk Fırkası İkinci Kurultayı",
+   "audience": "Kurultay delegeleri ve milletvekilleri",
+   "scene": "Cumhurbaşkanı, sekiz yıl önce başlayan mücadeleyi kendi ağzından ve belgeleriyle anlatmaya hazırlanıyor. Eski silah arkadaşlarından bazılarıyla yolları ayrılmış, bu yüzden her tarih ve her telgraf önem taşıyor."
+  }
  },
  {
   "id": "tr-ataturk-onuncu-yil",
@@ -11776,7 +12141,14 @@
     "text": "Bir başarıyı kutlarken önce kısaca özetleyin, sonra hemen yeni bir hedef verin.",
     "note": "Mustafa Kemal Atatürk, «Onuncu Yıl Nutku», 29 Ekim 1933."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 Ekim 1933",
+   "place": "Ankara Hipodromu",
+   "work": "“Onuncu Yıl Nutku”",
+   "audience": "Törendeki halk, yabancı konuklar ve radyo dinleyicileri",
+   "scene": "Ülke günlerdir bayraklarla donatılmış, taklar kurulmuş, yeni bir marş söyleniyor. Yazı, hukuk, giyim ve takvim on yılda değişti; cumhurbaşkanı halkına bu değişimin karnesini sunuyor."
+  }
  },
  {
   "id": "tr-pamuk-nobel",
@@ -11821,7 +12193,14 @@
     "text": "Soyut bir şey anlatacaksanız, somut bir nesneyle başlayın. Bavul, defter, mektup: dinleyici onu görür.",
     "note": "Orhan Pamuk, «Babamın Bavulu», Nobel konuşması, 2006."
    }
-  ]
+  ],
+  "context": {
+   "date": "7 Aralık 2006",
+   "place": "İsveç Akademisi, Stockholm",
+   "work": "“Babamın Bavulu”, Nobel konuşması",
+   "audience": "İsveç Akademisi üyeleri ve davetliler",
+   "scene": "Elli dört yaşındaki romancı ödül töreninden üç gün önce kürsüde. Bir yıl önce Türkiye'de sözleri yüzünden yargılanmıştı, herkes siyaset bekliyor; o ise dört yıl önce ölen babasını anlatıyor."
+  }
  },
  {
   "id": "quote-orhun-bilge-kagan",
@@ -11858,7 +12237,14 @@
     "text": "1893'te Danimarkalı Vilhelm Thomsen bu yazıyı çözdü. Taşa kazınan sözler, kâğıttan uzun yaşar.",
     "note": "Bilge Kağan Yazıtı, doğu yüzü · V. Thomsen, 1893."
    }
-  ]
+  ],
+  "context": {
+   "date": "735",
+   "place": "Orhun vadisi, Moğolistan",
+   "work": "“Bilge Kağan Yazıtı”, doğu yüzü",
+   "audience": "Türk beyleri ve halkı",
+   "scene": "Bilge Kağan zehirlenerek öldü ve oğlu onun için bir anıt diktirdi. Taşta konuşan ses kağanın kendisi: Çin egemenliğinde geçen yılları ve devletin nasıl yeniden kurulduğunu hatırlatıyor."
+  }
  },
  {
   "id": "quote-dede-korkut-dunya",
@@ -11894,7 +12280,13 @@
     "text": "Bu söz, mezar taşlarından şarkılara kadar Türkçede yaşar. Geçici olduğunu bilmek, anı değerli kılar.",
     "note": "«Kitab-ı Dedem Korkut», Dresden yazması."
    }
-  ]
+  ],
+  "context": {
+   "date": "15.–16. yüzyıl yazmaları",
+   "work": "“Kitab-ı Dedem Korkut”",
+   "audience": "Destanı dinleyen Oğuz beyleri",
+   "scene": "Hikâyeler yazıya geçmeden önce yüzyıllarca ozanların kopuzuyla anlatıldı. Savaş ve şölen sahneleri biterken söze yaşlı bilge karışır, ölüp gitmiş yiğitleri anar ve dinleyenler için dua eder."
+  }
  },
  {
   "id": "quote-yunus-bir-ben",
@@ -11930,7 +12322,13 @@
     "text": "Yedi yüz yıl önce söylenmiş bu dize, bugün psikolojinin de sorusudur. Sizin içinizdeki «ben» kim?",
     "note": "Yunus Emre, «Divan»."
    }
-  ]
+  ],
+  "context": {
+   "date": "13.–14. yüzyıl",
+   "place": "Anadolu",
+   "work": "“Yunus Emre Divanı”",
+   "scene": "Tasavvuf yolunda derviş önce kendi benliğiyle uğraşır, Hakk'a oradan ulaşacağına inanır. Yunus medreselerde ağır terimlerle tartışılan bu düşünceyi, ilahi gibi söylenebilecek birkaç yalın dizeye sığdırıyor."
+  }
  },
  {
   "id": "quote-mevlana-ne-olursan",
@@ -11966,7 +12364,11 @@
     "text": "Söz yine de Mevlânâ'nın hoşgörüsünü özetlediği için ona yapışmıştır. Bir alıntıyı paylaşmadan önce kaynağını sorun.",
     "note": "Bkz. Abdülbaki Gölpınarlı'nın Mevlânâ çalışmaları."
    }
-  ]
+  ],
+  "context": {
+   "work": "Ebû Saîd-i Ebü'l-Hayr'a atfedilen bir rubai",
+   "scene": "Asıl metin Farsça bir dörtlük ve Mevlânâ'dan iki yüzyıl önce yaşamış bir sufinin adıyla da aktarılıyor. Mevlânâ'nın eserlerinin eski yazmalarında bulunmuyor, ama Konya'ya gelenler onu bu sözle tanıyor."
+  }
  },
  {
   "id": "quote-mevlana-hamdim",
@@ -12002,7 +12404,12 @@
     "text": "Sözün tam olarak bu biçimde eserlerinde geçtiği tartışmalıdır, ama Mevlevî geleneği onu benimsemiştir. Siz bu yolun neresindesiniz?",
     "note": "Mevlevî geleneği; söz Mevlânâ'ya atfedilir."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. yüzyıl, atıf",
+   "place": "Konya",
+   "scene": "Saygın bir müderris olan Mevlânâ, 1244'te Şems-i Tebrîzî ile karşılaşınca derslerini bırakıp şiire ve semaya yöneldi. Bu üç kelimenin onun hayatını özetlediği söylenir, ama bu biçimiyle ona ait olduğu kesin değil."
+  }
  },
  {
   "id": "quote-haci-bektas-eline",
@@ -12038,7 +12445,12 @@
     "text": "Türkçenin ses uyumu sözü akılda tutar: eline, beline, diline. Kendi kuralınızı üç kelimeyle yazabilir misiniz?",
     "note": "Bektaşi geleneği, «Makâlât»."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. yüzyıl, geleneğe göre",
+   "place": "Anadolu",
+   "scene": "Horasan'dan gelen Hacı Bektaş, bugün adını taşıyan yöreye yerleşip dervişlerini yetiştirdi. Öğüt, yola yeni girenlere sözlü olarak aktarıldı; onun kendi cümlesi mi, yoksa geleneğin ürünü mü olduğu bilinmiyor."
+  }
  },
  {
   "id": "quote-karacaoglan-kar",
@@ -12074,7 +12486,13 @@
     "text": "Bir ad, bir harf ve bir manzara aynı kelimede buluşur. Siz en sevdiğiniz adı neye benzetirdiniz?",
     "note": "Karacaoğlan türküsü, halk ağzından derleme."
    }
-  ]
+  ],
+  "context": {
+   "date": "17. yüzyıl",
+   "place": "Toroslar, Çukurova",
+   "work": "Türkü, halk ağzından derleme",
+   "scene": "Karacaoğlan'ın hayatı hakkında bildiklerimiz çoğunlukla şiirlerinden geliyor. Göçebe Türkmenler arasında sazıyla dolaşan âşık, karşısındaki her dağda ve her mevsimde sevdiği kızı görüyor."
+  }
  },
  {
   "id": "quote-fuzuli-ask-derdi",
@@ -12111,7 +12529,14 @@
     "text": "Fuzûlî'nin gazelleri bugün de bestelenip okunur. Bırakmak istemediğiniz bir «dert» var mı?",
     "note": "Fuzûlî, «Türkçe Divan», gazel."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. yüzyıl",
+   "place": "Bağdat",
+   "work": "“Türkçe Divan”, gazel",
+   "audience": "Şiirde: âşığı iyileştirmek isteyen hekim",
+   "scene": "Fuzûlî ömrünü Irak'ta geçirdi ve Bağdat 1534'te Osmanlılara geçince yeni efendilere kasideler sundu. Gazellerinde ise iktidar değil, çaresi aranmayan bir aşk var ve şair herkesin beklediğinin tersini istiyor."
+  }
  },
  {
   "id": "quote-nedim-sadabad",
@@ -12148,7 +12573,14 @@
     "text": "Lale Devri 1730'da Patrona Halil isyanıyla sona erdi. Neşenin de bir tarihi vardır.",
     "note": "Nedim, «Divan», şarkı."
    }
-  ]
+  ],
+  "context": {
+   "date": "1720'ler",
+   "place": "İstanbul",
+   "work": "“Divan”, şarkı",
+   "audience": "Şiirde: şairin sevgilisi",
+   "scene": "Lale Devri'nin şairi, sadrazam Damat İbrahim Paşa'nın çevresinde yaşıyor. Kâğıthane'deki yeni saray 1722'de açılmış, havuzları ve bahçeleri bütün şehrin dilinde; o da güzel bir gün için plan yapıyor."
+  }
  },
  {
   "id": "quote-seyh-galip-hosca-bak",
@@ -12185,7 +12617,14 @@
     "text": "Bu beyit, özsaygıyı kibirden ayırır: kendine değer ver, çünkü emanetsin.",
     "note": "Şeyh Gâlib, «Divan»."
    }
-  ]
+  ],
+  "context": {
+   "date": "18. yüzyıl sonu",
+   "place": "İstanbul",
+   "work": "“Divan”",
+   "audience": "İnsana, her okura",
+   "scene": "Gâlib genç yaşta “Hüsn ü Aşk”ı yazarak ustalığını gösterdi, sonra Mevlevî yoluna girip şeyh oldu. Bu dizelerde bir mürşit gibi konuşuyor ve kendini küçük gören insana kim olduğunu hatırlatıyor."
+  }
  },
  {
   "id": "quote-ziya-pasa-ayinesi",
@@ -12222,7 +12661,12 @@
     "text": "Bugün de «Ayinesi iştir kişinin» diye kısaltılarak kullanılır. Sizin aynanızda ne görünüyor?",
     "note": "Ziya Paşa, «Terkib-i Bend»."
    }
-  ]
+  ],
+  "context": {
+   "date": "1870 dolayları",
+   "work": "“Terkib-i Bend”",
+   "scene": "Bir zamanlar sarayda kâtiplik yapan Ziya Paşa, Sadrazam Âli Paşa'ya karşı çıktığı için Avrupa'ya kaçmış. Uzaktan memleketin hâline bakıyor ve rütbeyle liyakatin birbirine karıştığı bir düzeni taşlıyor."
+  }
  },
  {
   "id": "quote-namik-kemal-mersiye",
@@ -12258,7 +12702,11 @@
     "text": "Namık Kemal'in şiirleri yasaklandı, kendisi sürgüne gönderildi. Bir fikri sevdirmek için ona yüz verin.",
     "note": "Namık Kemal, «Vatan Mersiyesi»."
    }
-  ]
+  ],
+  "context": {
+   "work": "“Vatan Mersiyesi”",
+   "scene": "Osmanlı Devleti toprak kaybediyor ve şair, ölen biri için yakılan ağıtı bu kez ülkesi için yazıyor. Yıllar sonra Mustafa Kemal, Millî Mücadele sırasında bu beyte umutlu bir karşılık verecek."
+  }
  },
  {
   "id": "quote-akif-canakkale",
@@ -12295,7 +12743,13 @@
     "text": "Şiir, okullarda ve törenlerde okunur. Bazen en büyük övgü, sözün yetmediğini söylemektir.",
     "note": "Mehmet Âkif Ersoy, «Çanakkale Şehitlerine», «Âsım» («Safahat», altıncı kitap), 1924."
    }
-  ]
+  ],
+  "context": {
+   "date": "1924 (kitap olarak)",
+   "work": "“Âsım”, “Safahat”ın altıncı kitabı",
+   "audience": "Çanakkale'de ölen askerler",
+   "scene": "Mehmet Âkif savaşta cepheden uzakta, görevle Arabistan çöllerindeydi ve zafer haberini orada aldı. Bu bölüm, eski kuşakla yeni kuşağı konuşturan uzun bir manzum eserin içinde yer alıyor."
+  }
  },
  {
   "id": "quote-yahya-kemal-sessiz-gemi",
@@ -12331,7 +12785,11 @@
     "text": "Sevenler boşuna bekler; gidenler dönmez. Bazen en güçlü söz, adını hiç anmadığınız şeydir.",
     "note": "Yahya Kemal Beyatlı, «Sessiz Gemi», 1925."
    }
-  ]
+  ],
+  "context": {
+   "work": "“Sessiz Gemi”, “Kendi Gök Kubbemiz”",
+   "scene": "Yahya Kemal bir dize için yıllarca beklemesiyle ünlüydü ve hayattayken hiç şiir kitabı çıkarmadı. Dostlarının ezberinde ve dergilerde dolaşan şiirleri, 1958'deki ölümünden sonra bir araya getirildi."
+  }
  },
  {
   "id": "quote-orhan-veli-anlatamiyorum",
@@ -12367,7 +12825,12 @@
     "text": "Şiir daha sonra şarkı oldu. Bazen bir soru, bir açıklamadan daha çok şey söyler.",
     "note": "Orhan Veli Kanık, «Anlatamıyorum»."
    }
-  ]
+  ],
+  "context": {
+   "date": "1940'lar",
+   "work": "“Anlatamıyorum”",
+   "scene": "Orhan Veli ve iki arkadaşı ölçüyü, uyağı ve süslü sözü şiirden atmak istiyor, eleştirmenler ise onlarla alay ediyor. Bu şiirde alaycı genç yok: sade kelimeleriyle içindekine yetişemeyen biri konuşuyor."
+  }
  },
  {
   "id": "quote-evliya-seyahat",
@@ -12404,7 +12867,14 @@
     "text": "Evliya on ciltlik bir dünya gezisi yazdı. Bazen bir yanlış kelime, doğru yolu gösterir.",
     "note": "Evliya Çelebi, «Seyahatnâme», 1. cilt."
    }
-  ]
+  ],
+  "context": {
+   "date": "Ağustos 1630 (rüyanın gecesi)",
+   "place": "Ahi Çelebi Camii, İstanbul (rüyada)",
+   "work": "“Seyahatnâme”, 1. cilt",
+   "audience": "Rüyada: Hz. Muhammed",
+   "scene": "Saray kuyumcusunun oğlu on dokuz yaşında ve şehrinden çıkıp dünyayı görmek istiyor, ama ailesinden izin alamıyor. Kırk yılı aşan yolculuğunu bu geceye bağlıyor; hikâyeyi yalnız kendisinden biliyoruz."
+  }
  },
  {
   "id": "quote-veysel-kara-toprak",
@@ -12440,7 +12910,11 @@
     "text": "Türkü bugün hâlâ söylenir. Sadakati en çok neyde buluyorsunuz?",
     "note": "Âşık Veysel, «Kara Toprak»."
    }
-  ]
+  ],
+  "context": {
+   "work": "“Kara Toprak”",
+   "scene": "Veysel köyünde meyve bahçesi yetiştiren bir çiftçiydi, toprağı elleriyle tanıyordu. Genç yaşta ailesinden kayıplar yaşadı, ilk eşi de onu bırakıp gitti; türküde kimin yanında kaldığını düşünüyor."
+  }
  },
  {
   "id": "quote-ahmed-arif-hasret",
@@ -12476,7 +12950,12 @@
     "text": "Abartı (**mübalağa**), duygunun gerçek boyutunu gösterir. Siz neyi «eskittiniz»?",
     "note": "Ahmed Arif, «Hasretinden Prangalar Eskittim», 1968."
    }
-  ]
+  ],
+  "context": {
+   "date": "1968",
+   "work": "“Hasretinden Prangalar Eskittim”",
+   "scene": "Ahmed Arif 1950'lerin başında tutuklanıp ağır sorgulardan geçti, sonra uzun yıllar gazetelerde çalıştı. Şiirleri kitaplaşmadan önce dergilerde, mektuplarda ve ezberlerde yaşadı; kırk bir yaşında ilk kitabını verdi."
+  }
  },
  {
   "id": "quote-kanuni-muhibbi",
@@ -12513,7 +12992,12 @@
     "text": "Beyit bugün hastane duvarlarında asılı durur. Gücünüz ne olursa olsun, sağlığınız onun temelidir.",
     "note": "Muhibbî (Kanuni Sultan Süleyman), «Divan»."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. yüzyıl",
+   "work": "“Muhibbî Divanı”, gazel",
+   "scene": "Üç kıtada orduları olan padişah yaşlanmış, gut ağrıları çekiyor ve oğulları arasındaki taht kavgasını görmüş. Sarayda yazdığı binlerce şiirden biri bu; burada hükümdar değil, yorgun bir insan konuşuyor."
+  }
  },
  {
   "id": "quote-hamit-makber",
@@ -12549,6 +13033,12 @@
     "text": "«Makber», Türk şiirinde kişisel acının açıkça söylendiği ilk büyük eserlerden biridir. Acıyı yazmak, onu taşınabilir kılar.",
     "note": "Abdülhak Hâmid Tarhan, «Makber», 1885."
    }
-  ]
+  ],
+  "context": {
+   "date": "1885",
+   "work": "“Makber”",
+   "audience": "Ölen eşi Fatma Hanım",
+   "scene": "Diplomat şair Bombay'daki görevinden, vereme yakalanan karısıyla dönüyordu. Yolculuk Beyrut'ta yarım kaldı ve Hâmid, onu orada toprağa verdikten sonra günlerce yazdı."
+  }
  }
 ]

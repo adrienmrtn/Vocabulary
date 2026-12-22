@@ -1,4 +1,1584 @@
 [
- {"terms": ["jeu de quilles", "quilles"], "title": "Le jeu de quilles", "text": "On lance une boule de bois pour renverser des quilles dressées au bout d’une allée. Ce jeu de village, très populaire en France depuis le Moyen Âge, est un ancêtre du bowling."},
- {"terms": ["Berry"], "title": "Le Berry", "text": "Ancienne province du centre de la France, autour de Bourges et de Châteauroux. C’est la campagne des romans de George Sand, qui y a passé une grande partie de sa vie.", "map": {"lat": 46.95, "lon": 2.05, "radius_km": 70, "span_km": 950, "label": "Berry"}}
+ {
+  "terms": [
+   "jeu de quilles",
+   "quilles",
+   "quille"
+  ],
+  "title": "Le jeu de quilles",
+  "text": "L'ancêtre du bowling. On dresse des quilles de bois au bout d'une allée, souvent neuf, et on lance une boule pour les renverser. C'était le jeu du dimanche dans bien des villages."
+ },
+ {
+  "terms": [
+   "Berry"
+  ],
+  "title": "Le Berry",
+  "text": "Une ancienne province du centre de la France, autour de Bourges et de Châteauroux. Son parler et ses légendes remplissent les romans de George Sand, qui vivait à Nohant.",
+  "map": {
+   "lat": 46.95,
+   "lon": 2.1,
+   "radius_km": 75,
+   "span_km": 900,
+   "label": "Berry"
+  }
+ },
+ {
+  "terms": [
+   "encensoir"
+  ],
+  "title": "L'encensoir",
+  "text": "Un petit récipient de métal percé de trous, suspendu à des chaînes. On y pose des grains d'encens sur des braises, et on le balance pour répandre la fumée parfumée."
+ },
+ {
+  "terms": [
+   "grand-messe"
+  ],
+  "title": "La grand-messe",
+  "text": "La messe la plus solennelle, chantée, avec encens et plusieurs prêtres ou assistants autour de l'autel. Par image, on le dit aussi d'une grande réunion de parti."
+ },
+ {
+  "terms": [
+   "Aristote"
+  ],
+  "title": "Aristote",
+  "text": "Philosophe grec (384-322 av. J.-C.), élève de Platon et précepteur d'Alexandre le Grand. Il a écrit sur presque tout : la logique, les animaux, le théâtre, l'art de bien vivre."
+ },
+ {
+  "terms": [
+   "Laconie"
+  ],
+  "title": "La Laconie",
+  "text": "Une région du sud de la Grèce, entre deux chaînes de montagnes. Sa capitale était Sparte, dont les habitants passaient pour parler le moins possible.",
+  "map": {
+   "lat": 36.95,
+   "lon": 22.5,
+   "radius_km": 45,
+   "span_km": 700,
+   "label": "Laconie"
+  }
+ },
+ {
+  "terms": [
+   "Spartiates",
+   "Spartiate",
+   "Sparte"
+  ],
+  "title": "Sparte",
+  "text": "La grande rivale militaire d'Athènes. Les garçons y quittaient leur famille à sept ans pour devenir soldats, et la ville resta longtemps sans remparts, tant elle se fiait à ses hommes.",
+  "map": {
+   "lat": 37.08,
+   "lon": 22.43,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Sparte"
+  }
+ },
+ {
+  "terms": [
+   "Philippe de Macédoine"
+  ],
+  "title": "Philippe II de Macédoine",
+  "text": "Roi de Macédoine, au nord de la Grèce, de 359 à 336 av. J.-C. D'un royaume affaibli, il fit le maître des cités grecques. Son fils, Alexandre le Grand, ira jusqu'en Inde.",
+  "map": {
+   "lat": 40.77,
+   "lon": 22.05,
+   "radius_km": 150,
+   "span_km": 1100,
+   "label": "Macédoine"
+  }
+ },
+ {
+  "terms": [
+   "Plutarque"
+  ],
+  "title": "Plutarque",
+  "text": "Écrivain grec des Ier et IIe siècles. Ses Vies parallèles racontent par paires les grands hommes de Grèce et de Rome. Montaigne en faisait un de ses livres de chevet."
+ },
+ {
+  "terms": [
+   "Alceste"
+  ],
+  "title": "Alceste",
+  "text": "Le héros du Misanthrope de Molière. Il exige que l'on dise toujours la vérité, même blessante, et ne supporte pas les compliments de salon. Molière jouait le rôle lui-même."
+ },
+ {
+  "terms": [
+   "Athéniens",
+   "Athènes"
+  ],
+  "title": "Athènes",
+  "text": "Au Ve siècle avant notre ère, la cité la plus brillante de Grèce et le berceau de la démocratie : les citoyens votaient en personne. Femmes, esclaves et étrangers en étaient exclus.",
+  "map": {
+   "lat": 37.98,
+   "lon": 23.73,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Athènes"
+  }
+ },
+ {
+  "terms": [
+   "Aristophane"
+  ],
+  "title": "Aristophane",
+  "text": "Le grand auteur comique d'Athènes (vers 446-386 av. J.-C.). Il se moquait des politiciens, des généraux et des philosophes en les nommant, parfois sous leurs yeux."
+ },
+ {
+  "terms": [
+   "Syracuse"
+  ],
+  "title": "Syracuse",
+  "text": "Une ville de la côte est de la Sicile, fondée par des Grecs de Corinthe. Elle fut l'une des plus puissantes cités de la Méditerranée ; Archimède y vécut et y mourut.",
+  "map": {
+   "lat": 37.06,
+   "lon": 15.29,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Syracuse"
+  }
+ },
+ {
+  "terms": [
+   "Athénée"
+  ],
+  "title": "Athénée",
+  "text": "Un écrivain grec né en Égypte, vers l'an 200. Son grand livre met en scène un banquet de savants qui parlent de vins, de poissons, de courtisanes et de mille anecdotes."
+ },
+ {
+  "terms": [
+   "Aphrodite Callipyge",
+   "Aphrodite"
+  ],
+  "title": "Aphrodite",
+  "text": "La déesse grecque de l'amour et de la beauté, que les Romains appellent Vénus. Dans l'Iliade, elle ose entrer dans la bataille, reçoit une égratignure et rentre en pleurant."
+ },
+ {
+  "terms": [
+   "Vénus callipyge"
+  ],
+  "title": "La Vénus callipyge",
+  "text": "Une statue romaine de marbre, copie d'un original grec disparu, exposée au Musée archéologique de Naples. Elle se retourne pour regarder son propre dos.",
+  "map": {
+   "lat": 40.853,
+   "lon": 14.25,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Naples"
+  }
+ },
+ {
+  "terms": [
+   "Brassens"
+  ],
+  "title": "Georges Brassens",
+  "text": "Auteur-compositeur né à Sète (1921-1981). Avec une guitare, une moustache et une pipe, il a mis en chansons les poètes et s'est moqué des gendarmes et des gens bien-pensants."
+ },
+ {
+  "terms": [
+   "Michel Siffre"
+  ],
+  "title": "Michel Siffre",
+  "text": "Géologue et explorateur niçois (1939-2024). Il s'est enfermé plusieurs fois sous terre, sans montre ni soleil, pour découvrir que notre corps possède sa propre horloge."
+ },
+ {
+  "terms": [
+   "Iliade"
+  ],
+  "title": "L'Iliade",
+  "text": "Un poème grec de plus de quinze mille vers, attribué à Homère. Il raconte quelques semaines de la guerre de Troie, de la colère d'Achille aux funérailles d'Hector."
+ },
+ {
+  "terms": [
+   "Genèse"
+  ],
+  "title": "La Genèse",
+  "text": "Le premier livre de la Bible : la création du monde, Adam et Ève, le Déluge, la tour de Babel, puis l'histoire d'Abraham et de ses descendants."
+ },
+ {
+  "terms": [
+   "Mallarmé"
+  ],
+  "title": "Stéphane Mallarmé",
+  "text": "Poète français (1842-1898), professeur d'anglais. Ses vers, très difficiles, cherchent la musique avant le sens. Le mardi, tout ce que Paris comptait d'artistes venait l'écouter."
+ },
+ {
+  "terms": [
+   "légende juive"
+  ],
+  "title": "Le Talmud",
+  "text": "Le grand recueil des discussions des rabbins de l'Antiquité, où la loi se mêle aux récits. C'est là que l'on trouve déjà l'ange qui fait tout oublier au nouveau-né."
+ },
+ {
+  "terms": [
+   "île de la Cité",
+   "Petit-Pont"
+  ],
+  "title": "L'île de la Cité",
+  "text": "L'île de la Seine où Paris est né, et où se dresse Notre-Dame. Le Petit-Pont, qui la relie à la rive gauche, était au Moyen Âge l'une des rares entrées de la ville.",
+  "map": {
+   "lat": 48.855,
+   "lon": 2.347,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Île de la Cité"
+  }
+ },
+ {
+  "terms": [
+   "prévôt de Paris"
+  ],
+  "title": "Le prévôt de Paris",
+  "text": "L'homme du roi dans la capitale au Moyen Âge : à la fois juge, chef de la police et gouverneur. Étienne Boileau, nommé par Saint Louis, est resté le plus célèbre."
+ },
+ {
+  "terms": [
+   "deniers",
+   "demi-denier",
+   "denier"
+  ],
+  "title": "Le denier",
+  "text": "La petite pièce courante du Moyen Âge. Douze deniers faisaient un sou, vingt sous faisaient une livre."
+ },
+ {
+  "terms": [
+   "péager"
+  ],
+  "title": "Le péager",
+  "text": "L'homme chargé d'encaisser le péage à l'entrée d'un pont, d'une route ou d'une ville."
+ },
+ {
+  "terms": [
+   "maître Pathelin",
+   "Pathelin"
+  ],
+  "title": "La Farce de maître Pathelin",
+  "text": "Une comédie du XVe siècle, d'auteur inconnu. Un avocat rusé vole un marchand, puis se fait rouler à son tour par un berger. Elle a si bien plu que « patelin » veut encore dire mielleux."
+ },
+ {
+  "terms": [
+   "drapier"
+  ],
+  "title": "Le drapier",
+  "text": "Le marchand qui vend au mètre des étoffes de laine, le drap. Au Moyen Âge, c'était un des commerces les plus riches."
+ },
+ {
+  "terms": [
+   "aunes"
+  ],
+  "title": "L'aune",
+  "text": "Une ancienne mesure des tissus, d'environ 1,20 mètre à Paris. Elle variait d'une ville à l'autre, pour le bonheur des tricheurs."
+ },
+ {
+  "terms": [
+   "poudre noire"
+  ],
+  "title": "La poudre noire",
+  "text": "Un mélange de salpêtre, de soufre et de charbon, inventé en Chine. Ce fut le seul explosif des armes à feu jusqu'au XIXe siècle. Elle prend l'humidité, et fait beaucoup de fumée."
+ },
+ {
+  "terms": [
+   "Ancien Régime"
+  ],
+  "title": "L'Ancien Régime",
+  "text": "Le nom donné, après coup, à la France d'avant 1789 : un roi, trois ordres, le clergé, la noblesse et le tiers état, et des droits différents pour chacun."
+ },
+ {
+  "terms": [
+   "ordalie"
+  ],
+  "title": "L'ordalie",
+  "text": "Une épreuve physique destinée à faire parler Dieu : porter un fer brûlant, plonger la main dans l'eau bouillante, être jeté dans un étang. L'Église y met fin en 1215."
+ },
+ {
+  "terms": [
+   "concile du Latran"
+  ],
+  "title": "Le concile du Latran",
+  "text": "Une grande assemblée d'évêques réunie en 1215 à Rome, au palais du Latran, par le pape Innocent III. Elle a aussi rendu obligatoire la confession annuelle.",
+  "map": {
+   "lat": 41.886,
+   "lon": 12.505,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Rome"
+  }
+ },
+ {
+  "terms": [
+   "Alcuin"
+  ],
+  "title": "Alcuin",
+  "text": "Un moine anglais, né à York vers 735. Charlemagne l'appela à sa cour pour diriger l'école du palais et remettre de l'ordre dans les livres et l'écriture."
+ },
+ {
+  "terms": [
+   "quenouille"
+  ],
+  "title": "La quenouille",
+  "text": "Un bâton que la fileuse tient sous le bras ou à la ceinture, garni de laine ou de lin. Elle en tire les fibres et les tord en fil, tout en marchant ou en causant."
+ },
+ {
+  "terms": [
+   "Philippe le Bel"
+  ],
+  "title": "Philippe le Bel",
+  "text": "Roi de France de 1285 à 1314. Il défia le pape et fit arrêter les Templiers. Ses trois fils régnèrent l'un après l'autre et moururent sans héritier mâle."
+ },
+ {
+  "terms": [
+   "Francs saliens",
+   "loi salique"
+  ],
+  "title": "La loi salique",
+  "text": "Le vieux code des Francs saliens, un peuple germanique installé vers la Belgique actuelle. Un article sur l'héritage des terres servit, mille ans plus tard, à écarter les femmes du trône."
+ },
+ {
+  "terms": [
+   "parlementer"
+  ],
+  "title": "Parlementer",
+  "text": "Discuter avec l'ennemi pendant un combat ou un siège, sous la protection d'un drapeau blanc ou d'un signal, pour obtenir une trêve ou des conditions de reddition."
+ },
+ {
+  "terms": [
+   "Catherine d'Alexandrie"
+  ],
+  "title": "Sainte Catherine d'Alexandrie",
+  "text": "Une jeune savante chrétienne d'Égypte qui, selon la légende, l'emporta dans un débat contre cinquante philosophes avant d'être condamnée par l'empereur. Elle est la patronne des étudiants et des filles à marier.",
+  "map": {
+   "lat": 31.2,
+   "lon": 29.92,
+   "radius_km": 0,
+   "span_km": 1800,
+   "label": "Alexandrie"
+  }
+ },
+ {
+  "terms": [
+   "catherinettes"
+  ],
+  "title": "Les catherinettes",
+  "text": "Les ouvrières de la couture encore célibataires à vingt-cinq ans. Chaque 25 novembre, elles défilaient à Paris sous un chapeau extravagant fabriqué par leurs camarades."
+ },
+ {
+  "terms": [
+   "Capétiens"
+  ],
+  "title": "Les Capétiens",
+  "text": "La famille de rois issue d'Hugues Capet, élu en 987. De père en fils ou de cousin en cousin, elle a régné sur la France jusqu'à la Révolution."
+ },
+ {
+  "terms": [
+   "La Fontaine"
+  ],
+  "title": "Jean de La Fontaine",
+  "text": "Le poète des Fables (1621-1695). Il emprunte ses histoires à Ésope et à d'autres, et fait parler les bêtes pour peindre la cour de Louis XIV et les travers de tous."
+ },
+ {
+  "terms": [
+   "larcins"
+  ],
+  "title": "Le larcin",
+  "text": "Un petit vol commis en cachette et sans violence : une pomme, une poule, une bourse."
+ },
+ {
+  "terms": [
+   "chandelles",
+   "chandelle"
+  ],
+  "title": "La chandelle",
+  "text": "Une mèche entourée de suif, c'est-à-dire de graisse de bœuf ou de mouton. Elle fumait, sentait mauvais, et il fallait couper la mèche sans cesse. La bougie de cire, elle, était un luxe."
+ },
+ {
+  "terms": [
+   "batteries côtières"
+  ],
+  "title": "La batterie côtière",
+  "text": "Un groupe de canons installé sur le rivage, souvent derrière un parapet de pierre, pour tirer sur les navires ennemis qui s'approchent d'un port."
+ },
+ {
+  "terms": [
+   "disputatio"
+  ],
+  "title": "La disputatio",
+  "text": "Le grand exercice des universités médiévales : on défend une thèse en public, un adversaire l'attaque, et le maître tranche à la fin. Tout se passe en latin."
+ },
+ {
+  "terms": [
+   "justice seigneuriale"
+  ],
+  "title": "La justice seigneuriale",
+  "text": "Avant 1789, bien des seigneurs avaient le droit de juger les habitants de leurs terres pour les vols, les querelles ou les dettes, et d'encaisser les amendes."
+ },
+ {
+  "terms": [
+   "joutes"
+  ],
+  "title": "La joute",
+  "text": "Un combat d'honneur entre deux chevaliers lancés l'un contre l'autre, lance en avant, de chaque côté d'une barrière. En 1559, le roi Henri II y reçut une blessure mortelle."
+ },
+ {
+  "terms": [
+   "heaume"
+  ],
+  "title": "Le heaume",
+  "text": "Le grand casque du chevalier, qui enfermait toute la tête et ne laissait qu'une fente pour les yeux."
+ },
+ {
+  "terms": [
+   "fonderies",
+   "métal en fusion"
+  ],
+  "title": "La fonderie",
+  "text": "L'atelier où l'on fait fondre le métal pour le verser dans des moules : cloches, canons, statues. Le moule est souvent fait de sable tassé."
+ },
+ {
+  "terms": [
+   "George Sand"
+  ],
+  "title": "George Sand",
+  "text": "Le nom de plume d'Aurore Dupin (1804-1876). Elle portait parfois l'habit d'homme, aima Musset et Chopin, et raconta les paysans du Berry dans La Mare au diable."
+ },
+ {
+  "terms": [
+   "romans champêtres"
+  ],
+  "title": "Les romans champêtres",
+  "text": "Des romans qui se passent à la campagne, parmi les paysans. George Sand en a écrit plusieurs dans les années 1840, dont La Petite Fadette et François le Champi."
+ },
+ {
+  "terms": [
+   "service à la russe"
+  ],
+  "title": "Le service à la russe",
+  "text": "Les plats arrivent l'un après l'autre, déjà découpés, et chacun est servi à sa place. C'est notre façon actuelle ; elle s'est imposée en France au XIXe siècle."
+ },
+ {
+  "terms": [
+   "orfèvrerie"
+  ],
+  "title": "L'orfèvrerie",
+  "text": "L'art de travailler l'or et l'argent pour en faire des plats, des coupes ou des objets d'église."
+ },
+ {
+  "terms": [
+   "charlatans"
+  ],
+  "title": "Le charlatan",
+  "text": "Un vendeur ambulant de remèdes miracles. Sur les places, il montait sur une estrade, faisait rire la foule, arrachait une dent, puis vendait ses poudres et ses élixirs."
+ },
+ {
+  "terms": [
+   "grivois"
+  ],
+  "title": "Grivois",
+  "text": "Qui parle d'amour physique avec gaieté, de façon un peu osée, mais sans grossièreté."
+ },
+ {
+  "terms": [
+   "chanoines"
+  ],
+  "title": "Le chanoine",
+  "text": "Un prêtre attaché à une cathédrale. Avec ses confrères, il chante les offices, gère les biens et forme le conseil de l'évêque."
+ },
+ {
+  "terms": [
+   "saint Benoît"
+  ],
+  "title": "Saint Benoît",
+  "text": "Un moine italien du VIe siècle, fondateur de l'abbaye du Mont-Cassin. Sa règle partage la journée entre la prière, le travail et la lecture ; des milliers de monastères l'ont suivie."
+ },
+ {
+  "terms": [
+   "novices"
+  ],
+  "title": "Le novice",
+  "text": "Quelqu'un qui vient d'entrer au monastère et fait ses preuves, un an ou plus, avant de prononcer ses vœux."
+ },
+ {
+  "terms": [
+   "Vatican II"
+  ],
+  "title": "Le concile Vatican II",
+  "text": "Une assemblée de tous les évêques catholiques, de 1962 à 1965. Elle a ouvert l'Église au monde moderne : la messe, dite en latin, passe alors aux langues de chaque pays.",
+  "map": {
+   "lat": 41.902,
+   "lon": 12.453,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Vatican"
+  }
+ },
+ {
+  "terms": [
+   "Agathocle"
+  ],
+  "title": "Agathocle",
+  "text": "Fils de potier devenu maître de Syracuse, en Sicile (361-289 av. J.-C.). Assiégé chez lui par les Carthaginois, il eut l'audace d'aller attaquer Carthage."
+ },
+ {
+  "terms": [
+   "Carthage"
+  ],
+  "title": "Carthage",
+  "text": "La grande ville marchande fondée par les Phéniciens près de l'actuelle Tunis. Rivale de Rome pendant plus d'un siècle, elle fut rasée en 146 av. J.-C.",
+  "map": {
+   "lat": 36.85,
+   "lon": 10.32,
+   "radius_km": 0,
+   "span_km": 1300,
+   "label": "Carthage"
+  }
+ },
+ {
+  "terms": [
+   "Hernán Cortès"
+  ],
+  "title": "Hernán Cortés",
+  "text": "Le conquérant espagnol du Mexique (1485-1547). Avec quelques centaines d'hommes, des alliés indigènes et la variole, il abattit en deux ans l'Empire aztèque."
+ },
+ {
+  "terms": [
+   "saborder"
+  ],
+  "title": "Saborder",
+  "text": "Couler volontairement son propre navire, en ouvrant ou en perçant la coque sous la ligne de flottaison."
+ },
+ {
+  "terms": [
+   "Gaule cisalpine"
+  ],
+  "title": "La Gaule cisalpine",
+  "text": "« La Gaule de ce côté-ci des Alpes », vue de Rome : la plaine du Pô, au nord de l'Italie, peuplée de Gaulois et devenue province romaine.",
+  "map": {
+   "lat": 45.0,
+   "lon": 10.0,
+   "radius_km": 170,
+   "span_km": 1100,
+   "label": "Gaule cisalpine"
+  }
+ },
+ {
+  "terms": [
+   "Rubicon"
+  ],
+  "title": "Le Rubicon",
+  "text": "Une petite rivière qui se jette dans l'Adriatique près de Rimini. On ne sait pas avec certitude laquelle des rivières de la région portait ce nom.",
+  "map": {
+   "lat": 44.15,
+   "lon": 12.4,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Rubicon"
+  }
+ },
+ {
+  "terms": [
+   "Pompée"
+  ],
+  "title": "Pompée",
+  "text": "Général romain (106-48 av. J.-C.), d'abord allié et gendre de César, puis chef du camp adverse. Battu, il s'enfuit en Égypte, où on l'assassine à sa descente du bateau."
+ },
+ {
+  "terms": [
+   "Suétone"
+  ],
+  "title": "Suétone",
+  "text": "Un historien romain (vers 70-122), secrétaire d'un empereur. Sa Vie des douze Césars fourmille de détails intimes et de ragots, pas toujours sûrs."
+ },
+ {
+  "terms": [
+   "Grande Armée"
+  ],
+  "title": "La Grande Armée",
+  "text": "L'armée de Napoléon. Celle qui entre en Russie en juin 1812 compte plus de 400 000 hommes, venus de toute l'Europe. Quelques dizaines de milliers en reviennent."
+ },
+ {
+  "terms": [
+   "Bérézina"
+  ],
+  "title": "La Bérézina",
+  "text": "Une rivière de l'actuelle Biélorussie, bordée de marais. Du 26 au 29 novembre 1812, ce qui restait de l'armée de Napoléon la franchit sur deux ponts de bois.",
+  "map": {
+   "lat": 54.32,
+   "lon": 28.35,
+   "radius_km": 0,
+   "span_km": 1800,
+   "label": "Bérézina"
+  }
+ },
+ {
+  "terms": [
+   "pontonniers"
+  ],
+  "title": "Les pontonniers",
+  "text": "Les soldats chargés de construire des ponts. Ceux du général Éblé, des Hollandais pour beaucoup, travaillèrent dans l'eau jusqu'à la poitrine, entre les glaçons."
+ },
+ {
+  "terms": [
+   "jeu de paume"
+  ],
+  "title": "Le jeu de paume",
+  "text": "L'ancêtre du tennis. On y joua d'abord avec la paume de la main, puis avec une raquette, dans une salle aux murs de laquelle la balle pouvait rebondir."
+ },
+ {
+  "terms": [
+   "symposiarque"
+  ],
+  "title": "Le symposiarque",
+  "text": "Le « roi du banquet » chez les Grecs, choisi parmi les convives, souvent aux dés. Il fixait le nombre de coupes que chacun devait boire et le thème de la conversation."
+ },
+ {
+  "terms": [
+   "cratère"
+  ],
+  "title": "Le cratère",
+  "text": "Un grand vase à large ouverture dans lequel les Grecs mélangeaient le vin et l'eau. Le cratère des volcans lui doit son nom."
+ },
+ {
+  "terms": [
+   "Léman",
+   "Ripaille",
+   "Thonon"
+  ],
+  "title": "Ripaille et le Léman",
+  "text": "Le château de Ripaille se trouve à Thonon, sur la rive française du lac Léman, face à la Suisse. On peut encore visiter ses tours et ses vignes.",
+  "map": {
+   "lat": 46.38,
+   "lon": 6.49,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Ripaille"
+  }
+ },
+ {
+  "terms": [
+   "antipape"
+  ],
+  "title": "Antipape",
+  "text": "Un pape élu contre un autre, que l'Église catholique ne reconnaît pas dans sa liste officielle. Félix V, qui renonça en 1449, fut le dernier."
+ },
+ {
+  "terms": [
+   "trébuchet"
+  ],
+  "title": "Le trébuchet",
+  "text": "Une petite balance de changeur, assez fine pour peser des pièces d'or. Au Moyen Âge, le même mot désignait aussi une énorme machine à lancer des pierres."
+ },
+ {
+  "terms": [
+   "bon aloi"
+  ],
+  "title": "L'aloi",
+  "text": "La proportion de métal précieux contenue dans une pièce. Une monnaie de bon aloi contient tout l'or ou l'argent qu'elle promet."
+ },
+ {
+  "terms": [
+   "truelle"
+  ],
+  "title": "La truelle",
+  "text": "L'outil du maçon : une lame plate, souvent triangulaire, au bout d'un manche coudé, qui sert à prendre et à étaler le mortier."
+ },
+ {
+  "terms": [
+   "palefroi"
+  ],
+  "title": "Le palefroi",
+  "text": "Le cheval de voyage et de parade du Moyen Âge, choisi pour son pas doux. Les dames le montaient aussi."
+ },
+ {
+  "terms": [
+   "destrier"
+  ],
+  "title": "Le destrier",
+  "text": "Le grand cheval de combat du chevalier. On dit que l'écuyer le menait de la main droite, la dextre : de là viendrait son nom."
+ },
+ {
+  "terms": [
+   "sylviculture"
+  ],
+  "title": "La sylviculture",
+  "text": "L'art de cultiver les forêts : choisir les arbres à couper, laisser entrer la lumière, préparer la génération suivante, qui poussera sur cent ans ou plus."
+ },
+ {
+  "terms": [
+   "pilori"
+  ],
+  "title": "Le pilori",
+  "text": "Un poteau ou une petite tour où l'on exposait les condamnés, la tête et les mains prises dans une planche. La foule pouvait se moquer d'eux et leur jeter des ordures."
+ },
+ {
+  "terms": [
+   "Halles",
+   "pilori des Halles"
+  ],
+  "title": "Les Halles",
+  "text": "Le grand marché de Paris, au cœur de la ville, du XIIe siècle à 1969. Zola l'appelait « le ventre de Paris ». Il a depuis déménagé à Rungis.",
+  "map": {
+   "lat": 48.862,
+   "lon": 2.345,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Les Halles"
+  }
+ },
+ {
+  "terms": [
+   "Sixte V"
+  ],
+  "title": "Sixte V",
+  "text": "Pape de 1585 à 1590, fils de paysans et grand bâtisseur. En cinq ans, il traça de nouvelles rues dans Rome et dressa l'obélisque de la place Saint-Pierre."
+ },
+ {
+  "terms": [
+   "sentinelle"
+  ],
+  "title": "La sentinelle",
+  "text": "Le soldat qui monte la garde pendant que les autres dorment. S'endormir à ce poste pouvait lui coûter la vie."
+ },
+ {
+  "terms": [
+   "zouaves",
+   "zouave",
+   "Zouaoua"
+  ],
+  "title": "Les zouaves",
+  "text": "Des soldats de l'armée française d'Afrique, reconnaissables à leur pantalon bouffant et à leur calotte rouge. Le nom vient des Zouaoua, des Kabyles des montagnes d'Algérie.",
+  "map": {
+   "lat": 36.55,
+   "lon": 4.3,
+   "radius_km": 45,
+   "span_km": 1200,
+   "label": "Kabylie"
+  }
+ },
+ {
+  "terms": [
+   "chéchia"
+  ],
+  "title": "La chéchia",
+  "text": "Un bonnet rond de laine rouge, porté en Afrique du Nord. En Tunisie, des artisans en fabriquent encore, dans un souk qui leur est réservé."
+ },
+ {
+  "terms": [
+   "pont de l'Alma"
+  ],
+  "title": "Le pont de l'Alma",
+  "text": "Un pont de Paris, près de la tour Eiffel, qui porte le nom d'une victoire de 1854 en Crimée. En janvier 1910, l'eau monta jusqu'aux épaules de son zouave de pierre.",
+  "map": {
+   "lat": 48.8635,
+   "lon": 2.3015,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Pont de l'Alma"
+  }
+ },
+ {
+  "terms": [
+   "froment"
+  ],
+  "title": "Le froment",
+  "text": "Le blé tendre, celui dont on fait la farine blanche. Longtemps, il resta la céréale des riches."
+ },
+ {
+  "terms": [
+   "lavandières"
+  ],
+  "title": "Les lavandières",
+  "text": "Les femmes qui lavaient le linge à la main, à genoux au bord de l'eau, dans une caisse garnie de paille. Au lavoir circulaient aussi toutes les nouvelles du village."
+ },
+ {
+  "terms": [
+   "battoir"
+  ],
+  "title": "Le battoir",
+  "text": "Une palette de bois à manche court, avec laquelle on frappait le linge mouillé et savonné pour en chasser l'eau et la crasse."
+ },
+ {
+  "terms": [
+   "roi Salomon"
+  ],
+  "title": "Le roi Salomon",
+  "text": "Roi d'Israël, fils de David, au Xe siècle avant notre ère selon la Bible. Deux femmes se disputant un bébé, il proposa de le couper en deux : la vraie mère renonça pour le sauver."
+ },
+ {
+  "terms": [
+   "théologiens"
+  ],
+  "title": "Le théologien",
+  "text": "Un savant qui étudie Dieu et la religion en s'appuyant sur les textes sacrés et sur le raisonnement."
+ },
+ {
+  "terms": [
+   "amers"
+  ],
+  "title": "Les amers",
+  "text": "Des points fixes et bien visibles sur la côte, un clocher, un moulin, un rocher, dont le marin se sert pour savoir où il est. Rien à voir avec le goût."
+ },
+ {
+  "terms": [
+   "Saint-Germain-en-Laye"
+  ],
+  "title": "Saint-Germain-en-Laye",
+  "text": "Une ville à l'ouest de Paris, dont le château fut l'une des grandes résidences des rois de France. Louis XIV y est né.",
+  "map": {
+   "lat": 48.898,
+   "lon": 2.094,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Saint-Germain-en-Laye"
+  }
+ },
+ {
+  "terms": [
+   "duel judiciaire"
+  ],
+  "title": "Le duel judiciaire",
+  "text": "Un combat ordonné par la justice pour départager deux adversaires : on pensait que Dieu donnerait la victoire à celui qui disait vrai. Celui de Jarnac fut le dernier autorisé par un roi de France."
+ },
+ {
+  "terms": [
+   "bretteur"
+  ],
+  "title": "Le bretteur",
+  "text": "Un homme qui manie bien l'épée et cherche volontiers querelle. Une brette était une longue épée."
+ },
+ {
+  "terms": [
+   "jarret"
+  ],
+  "title": "Le jarret",
+  "text": "La partie de la jambe située derrière le genou. Un tendon coupé à cet endroit, et l'on ne tient plus debout."
+ },
+ {
+  "terms": [
+   "fauconnerie"
+  ],
+  "title": "La fauconnerie",
+  "text": "L'art de chasser avec un oiseau de proie dressé, faucon, autour ou épervier. L'oiseau revient se poser sur le poing ganté de son maître."
+ },
+ {
+  "terms": [
+   "Bacchus",
+   "Dionysos"
+  ],
+  "title": "Bacchus",
+  "text": "Le dieu romain du vin, de la fête et du théâtre, que les Grecs nomment Dionysos. On le représente couronné de feuilles de vigne ou de lierre."
+ },
+ {
+  "terms": [
+   "Caudium",
+   "Samnites"
+  ],
+  "title": "Les Samnites et Caudium",
+  "text": "Les Samnites étaient un peuple de montagnards du sud de l'Italie, longtemps en guerre contre Rome. Caudium se trouvait entre Capoue et Bénévent.",
+  "map": {
+   "lat": 41.13,
+   "lon": 14.6,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Caudium"
+  }
+ },
+ {
+  "terms": [
+   "joug"
+  ],
+  "title": "Le joug",
+  "text": "La pièce de bois qui attache deux bœufs par la tête ou le cou. Faire passer des vaincus sous un joug de lances, c'était les traiter comme du bétail."
+ },
+ {
+  "terms": [
+   "Épire"
+  ],
+  "title": "L'Épire",
+  "text": "Un ancien royaume de montagnes au bord de la mer Ionienne, partagé aujourd'hui entre la Grèce et l'Albanie. Pyrrhus en partit pour l'Italie avec une vingtaine d'éléphants.",
+  "map": {
+   "lat": 39.6,
+   "lon": 20.7,
+   "radius_km": 80,
+   "span_km": 1100,
+   "label": "Épire"
+  }
+ },
+ {
+  "terms": [
+   "Tarente"
+  ],
+  "title": "Tarente",
+  "text": "Une riche cité grecque au fond d'un golfe du sud de l'Italie. Menacée par Rome, elle appela Pyrrhus à son secours.",
+  "map": {
+   "lat": 40.47,
+   "lon": 17.24,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Tarente"
+  }
+ },
+ {
+  "terms": [
+   "Héraclée",
+   "Ausculum"
+  ],
+  "title": "Héraclée et Ausculum",
+  "text": "Deux batailles gagnées par Pyrrhus dans le sud de l'Italie, en 280 et 279 av. J.-C. À Héraclée, les chevaux romains, qui n'avaient jamais vu d'éléphants, prirent la fuite.",
+  "map": {
+   "lat": 40.2,
+   "lon": 16.7,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Héraclée"
+  }
+ },
+ {
+  "terms": [
+   "chanvre"
+  ],
+  "title": "Le chanvre",
+  "text": "Une grande plante dont la tige donne des fibres très solides. On en a fait pendant des siècles les cordages des navires, les voiles et les toiles de ménage."
+ },
+ {
+  "terms": [
+   "Odyssée"
+  ],
+  "title": "L'Odyssée",
+  "text": "Le second grand poème attribué à Homère. Après la chute de Troie, Ulysse met dix ans à rentrer chez lui, à Ithaque, entre naufrages, monstres et magiciennes."
+ },
+ {
+  "terms": [
+   "détroit de Messine"
+  ],
+  "title": "Le détroit de Messine",
+  "text": "Le bras de mer qui sépare la Sicile du bout de la botte italienne. Large de trois kilomètres à peine au plus étroit, il est agité de courants et de tourbillons bien réels.",
+  "map": {
+   "lat": 38.2,
+   "lon": 15.6,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Détroit de Messine"
+  }
+ },
+ {
+  "terms": [
+   "arbore son pavillon"
+  ],
+  "title": "Le pavillon",
+  "text": "En mer, le drapeau d'un navire. Il dit à quel pays il appartient ; tirer sous un faux pavillon passait pour une traîtrise."
+ },
+ {
+  "terms": [
+   "gréés"
+  ],
+  "title": "Gréer",
+  "text": "Équiper un navire de ses mâts, de ses voiles et de ses cordages."
+ },
+ {
+  "terms": [
+   "rabatteurs"
+  ],
+  "title": "Le rabatteur",
+  "text": "À la chasse, celui qui fait du bruit dans les buissons pour pousser le gibier vers les tireurs ou les filets."
+ },
+ {
+  "terms": [
+   "charretier"
+  ],
+  "title": "Le charretier",
+  "text": "L'homme qui conduit une charrette et son attelage, le plus souvent à pied, à côté du cheval. Ses jurons étaient proverbiaux."
+ },
+ {
+  "terms": [
+   "carême"
+  ],
+  "title": "Le carême",
+  "text": "Les quarante jours qui précèdent Pâques. Les chrétiens se privaient alors de viande, et souvent d'œufs et de beurre ; le poisson et les fruits secs prenaient leur place."
+ },
+ {
+  "terms": [
+   "Corinthe"
+  ],
+  "title": "Corinthe",
+  "text": "Une ville grecque située sur l'isthme qui relie le Péloponnèse au reste du pays. Elle a donné son nom à de petits raisins secs très noirs.",
+  "map": {
+   "lat": 37.94,
+   "lon": 22.93,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Corinthe"
+  }
+ },
+ {
+  "terms": [
+   "Vénitiens",
+   "Venise"
+  ],
+  "title": "Venise",
+  "text": "La ville bâtie sur l'eau, au nord-est de l'Italie. République indépendante pendant près de mille ans, elle dominait au Moyen Âge le commerce entre l'Orient et l'Europe.",
+  "map": {
+   "lat": 45.44,
+   "lon": 12.33,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Venise"
+  }
+ },
+ {
+  "terms": [
+   "tête de Turc"
+  ],
+  "title": "La tête de Turc",
+  "text": "Une attraction de foire du XIXe siècle : un dynamomètre surmonté d'une tête à turban. On frappait dessus à coups de poing ou de maillet pour montrer sa force."
+ },
+ {
+  "terms": [
+   "Ottoman"
+  ],
+  "title": "Les Ottomans",
+  "text": "Les souverains turcs qui prirent Constantinople en 1453 et bâtirent un empire du Danube à l'Égypte. Il a duré jusqu'en 1922.",
+  "map": {
+   "lat": 39.5,
+   "lon": 33.0,
+   "radius_km": 600,
+   "span_km": 3500,
+   "label": "Empire ottoman"
+  }
+ },
+ {
+  "terms": [
+   "croisades"
+  ],
+  "title": "Les croisades",
+  "text": "Les expéditions armées des chrétiens d'Occident vers Jérusalem, du XIe au XIIIe siècle. Prise en 1099, la ville fut reprise par Saladin en 1187.",
+  "map": {
+   "lat": 31.78,
+   "lon": 35.23,
+   "radius_km": 0,
+   "span_km": 2500,
+   "label": "Jérusalem"
+  }
+ },
+ {
+  "terms": [
+   "ingénue",
+   "jeune premier",
+   "père noble"
+  ],
+  "title": "Les emplois de théâtre",
+  "text": "Chaque acteur était engagé pour un type de rôle : le jeune premier joue les amoureux, l'ingénue les jeunes filles naïves, le père noble les vieillards respectables."
+ },
+ {
+  "terms": [
+   "Lévitique"
+  ],
+  "title": "Le Lévitique",
+  "text": "Le troisième livre de la Bible. Il fixe les règles des sacrifices, des fêtes, de l'alimentation et de la pureté chez les anciens Hébreux."
+ },
+ {
+  "terms": [
+   "Yom Kippour"
+  ],
+  "title": "Yom Kippour",
+  "text": "Le Grand Pardon, le jour le plus solennel de l'année juive. On jeûne vingt-cinq heures et l'on demande pardon à Dieu, après l'avoir demandé aux hommes."
+ },
+ {
+  "terms": [
+   "Azazel"
+  ],
+  "title": "Azazel",
+  "text": "Un nom mystérieux de la Bible : un démon du désert, un lieu escarpé, ou le bouc lui-même ? Les savants en discutent depuis l'Antiquité."
+ },
+ {
+  "terms": [
+   "pharisien"
+  ],
+  "title": "Le pharisien",
+  "text": "Membre d'un courant du judaïsme antique très attaché à l'étude et au respect de la Loi. Les Évangiles, qui le critiquent, ont fait du mot un synonyme d'hypocrite."
+ },
+ {
+  "terms": [
+   "Grégoire le Grand"
+  ],
+  "title": "Grégoire le Grand",
+  "text": "Pape de 590 à 604. Dans une Rome ruinée par la guerre et la peste, il nourrit la population et envoya des moines convertir l'Angleterre."
+ },
+ {
+  "terms": [
+   "Marie de Magdala",
+   "Marie-Madeleine"
+  ],
+  "title": "Marie-Madeleine",
+  "text": "Une femme de Magdala, village au bord du lac de Tibériade. Elle suivit Jésus jusqu'à la croix et, selon les Évangiles, fut la première à le voir ressuscité.",
+  "map": {
+   "lat": 32.825,
+   "lon": 35.515,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Magdala"
+  }
+ },
+ {
+  "terms": [
+   "Ponce Pilate"
+  ],
+  "title": "Ponce Pilate",
+  "text": "Gouverneur romain de la Judée de 26 à 36 environ. Une pierre gravée à son nom, trouvée en 1961 à Césarée, confirme qu'il a bien existé.",
+  "map": {
+   "lat": 32.5,
+   "lon": 34.89,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Césarée"
+  }
+ },
+ {
+  "terms": [
+   "Judée"
+  ],
+  "title": "La Judée",
+  "text": "La région de Jérusalem, dans l'Antiquité. Royaume puis province romaine, elle se révolta deux fois contre Rome.",
+  "map": {
+   "lat": 31.6,
+   "lon": 35.1,
+   "radius_km": 60,
+   "span_km": 700,
+   "label": "Judée"
+  }
+ },
+ {
+  "terms": [
+   "écriture gothique"
+  ],
+  "title": "L'écriture gothique",
+  "text": "L'écriture serrée et anguleuse de la fin du Moyen Âge. Elle faisait tenir plus de texte sur le parchemin, très cher, mais se lisait mal."
+ },
+ {
+  "terms": [
+   "jambages"
+  ],
+  "title": "Le jambage",
+  "text": "Un trait vertical d'une lettre. Le i en a un, le n et le u en ont deux, le m en a trois."
+ },
+ {
+  "terms": [
+   "copistes"
+  ],
+  "title": "Le copiste",
+  "text": "Celui qui recopiait les livres à la main, avant l'imprimerie. Une Bible entière lui demandait un an de travail, parfois davantage."
+ },
+ {
+  "terms": [
+   "Forum"
+  ],
+  "title": "Le Forum",
+  "text": "La grande place de la Rome antique : temples, tribunaux, marchés, et une tribune d'où les orateurs parlaient à la foule.",
+  "map": {
+   "lat": 41.892,
+   "lon": 12.485,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Rome"
+  }
+ },
+ {
+  "terms": [
+   "Catilina"
+  ],
+  "title": "Catilina",
+  "text": "Un noble romain ruiné qui complota, en 63 av. J.-C., pour prendre le pouvoir par la force. Cicéron, alors consul, le dénonça en plein Sénat. Il mourut au combat quelques semaines plus tard."
+ },
+ {
+  "terms": [
+   "Cicéron"
+  ],
+  "title": "Cicéron",
+  "text": "Homme politique et l'orateur le plus admiré de Rome (106-43 av. J.-C.). Marc Antoine, qu'il avait attaqué, le fit tuer et exposa sa tête et ses mains au Forum."
+ },
+ {
+  "terms": [
+   "Thucydide"
+  ],
+  "title": "Thucydide",
+  "text": "Un général athénien exilé après une défaite (Ve siècle av. J.-C.). Il en profita pour écrire l'histoire de la guerre entre Athènes et Sparte, en cherchant les causes plutôt que les dieux."
+ },
+ {
+  "terms": [
+   "Pythie",
+   "Delphes"
+  ],
+  "title": "Delphes et la Pythie",
+  "text": "Le sanctuaire le plus célèbre de Grèce, à flanc de montagne. Une prêtresse, la Pythie, y répondait aux questions au nom d'Apollon, souvent en phrases à double sens.",
+  "map": {
+   "lat": 38.48,
+   "lon": 22.5,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Delphes"
+  }
+ },
+ {
+  "terms": [
+   "Fronde"
+  ],
+  "title": "La Fronde",
+  "text": "Une révolte des magistrats, puis des grands seigneurs, contre le pouvoir royal, de 1648 à 1653. Louis XIV, enfant, dut fuir Paris : il ne l'oublia jamais."
+ },
+ {
+  "terms": [
+   "place de Grève"
+  ],
+  "title": "La place de Grève",
+  "text": "L'actuelle place de l'Hôtel-de-Ville, à Paris, alors en pente vers la Seine. On y exécutait les condamnés, et les ouvriers sans travail y attendaient l'embauche.",
+  "map": {
+   "lat": 48.8565,
+   "lon": 2.3515,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Place de Grève"
+  }
+ },
+ {
+  "terms": [
+   "garde des Sceaux"
+  ],
+  "title": "Le garde des Sceaux",
+  "text": "Le nom traditionnel du ministre de la Justice. Il conserve encore le sceau de la République, la presse qui marque dans la cire les textes les plus solennels."
+ },
+ {
+  "terms": [
+   "Commune de Paris"
+  ],
+  "title": "La Commune de Paris",
+  "text": "Le gouvernement révolutionnaire qui tint Paris pendant 72 jours, au printemps 1871. L'armée l'écrasa en une semaine, la « Semaine sanglante », et fit des milliers de morts."
+ },
+ {
+  "terms": [
+   "Rethondes"
+  ],
+  "title": "La clairière de Rethondes",
+  "text": "Une clairière de la forêt de Compiègne. L'armistice de 1918 y fut signé dans un wagon ; en juin 1940, Hitler fit signer à la France sa défaite dans le même wagon.",
+  "map": {
+   "lat": 49.427,
+   "lon": 2.906,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Rethondes"
+  }
+ },
+ {
+  "terms": [
+   "Caluire"
+  ],
+  "title": "Caluire",
+  "text": "Une commune voisine de Lyon. Le 21 juin 1943, la Gestapo y arrêta Jean Moulin et plusieurs chefs de la Résistance, réunis chez un médecin.",
+  "map": {
+   "lat": 45.8,
+   "lon": 4.85,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Caluire"
+  }
+ },
+ {
+  "terms": [
+   "Panthéon"
+  ],
+  "title": "Le Panthéon",
+  "text": "Une ancienne église de Paris transformée, à la Révolution, en tombeau des grands hommes, puis des grandes femmes : Voltaire, Hugo, Zola, Jean Moulin, Marie Curie, Simone Veil.",
+  "map": {
+   "lat": 48.846,
+   "lon": 2.346,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Panthéon"
+  }
+ },
+ {
+  "terms": [
+   "Wartburg"
+  ],
+  "title": "La Wartburg",
+  "text": "Un château fort de Thuringe, en Allemagne. Luther s'y cacha en 1521 sous un faux nom et y traduisit le Nouveau Testament en onze semaines environ.",
+  "map": {
+   "lat": 50.966,
+   "lon": 10.306,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Wartburg"
+  }
+ },
+ {
+  "terms": [
+   "Maranhão"
+  ],
+  "title": "Le Maranhão",
+  "text": "Une région de la côte nord du Brésil, près de l'embouchure de l'Amazone. Au XVIIe siècle, les colons portugais y vivaient du travail forcé des Indiens.",
+  "map": {
+   "lat": -2.55,
+   "lon": -44.3,
+   "radius_km": 200,
+   "span_km": 3500,
+   "label": "Maranhão"
+  }
+ },
+ {
+  "terms": [
+   "Menus-Plaisirs"
+  ],
+  "title": "Les Menus-Plaisirs",
+  "text": "Le service de la cour chargé des fêtes, des spectacles et des décors. C'est dans une de ses salles, à Versailles, que s'ouvrirent les États généraux de 1789.",
+  "map": {
+   "lat": 48.797,
+   "lon": 2.134,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Versailles"
+  }
+ },
+ {
+  "terms": [
+   "Vieille Garde"
+  ],
+  "title": "La Vieille Garde",
+  "text": "Les vétérans de la Garde impériale, choisis parmi les plus grands et les plus aguerris. On les appelait « les grognards », car eux seuls osaient se plaindre à Napoléon."
+ },
+ {
+  "terms": [
+   "Tilbury"
+  ],
+  "title": "Tilbury",
+  "text": "Un fort sur la Tamise, à l'est de Londres. En août 1588, une armée y campait dans l'attente d'un débarquement espagnol qui n'eut jamais lieu.",
+  "map": {
+   "lat": 51.45,
+   "lon": 0.37,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Tilbury"
+  }
+ },
+ {
+  "terms": [
+   "Nez-Percés"
+  ],
+  "title": "Les Nez-Percés",
+  "text": "Un peuple du nord-ouest des États-Unis, célèbre pour ses chevaux. Il se nomme lui-même Nimiipuu ; le surnom vient de trappeurs français.",
+  "map": {
+   "lat": 45.8,
+   "lon": -116.5,
+   "radius_km": 170,
+   "span_km": 1800,
+   "label": "Pays des Nez-Percés"
+  }
+ },
+ {
+  "terms": [
+   "Homère"
+  ],
+  "title": "Homère",
+  "text": "Le nom que les Grecs donnaient à l'auteur de l'Iliade et de l'Odyssée, vers le VIIIe siècle avant notre ère. On le disait aveugle ; on ne sait même pas s'il a vraiment existé."
+ },
+ {
+  "terms": [
+   "indulgences"
+  ],
+  "title": "Les indulgences",
+  "text": "Des certificats que l'Église catholique vendait au temps de Luther. Ils devaient abréger la peine de l'âme après la mort, et l'argent servit notamment à bâtir Saint-Pierre de Rome."
+ },
+ {
+  "terms": [
+   "ciguë"
+  ],
+  "title": "La ciguë",
+  "text": "Une plante vénéneuse à petites fleurs blanches. À Athènes, on en tirait la boisson qui servait à exécuter les condamnés : le corps s'engourdissait à partir des pieds."
+ },
+ {
+  "terms": [
+   "Cesare Beccaria",
+   "Beccaria"
+  ],
+  "title": "Cesare Beccaria",
+  "text": "Un penseur italien du XVIIIe siècle. Son petit livre Des délits et des peines, paru en 1764, attaquait la torture et la peine de mort, et fit changer des lois dans toute l'Europe."
+ },
+ {
+  "terms": [
+   "états généraux"
+  ],
+  "title": "Les états généraux",
+  "text": "Une assemblée de l'ancien royaume de France, que le roi convoquait quand il avait besoin d'appui ou d'argent. Elle réunissait le clergé, la noblesse et le tiers état."
+ },
+ {
+  "terms": [
+   "Wisigoths"
+  ],
+  "title": "Les Wisigoths",
+  "text": "Un peuple germanique qui pilla Rome en 410, puis s'installa dans le sud de la France et en Espagne. Leur royaume, dont Tolède était la capitale, tomba en 711."
+ },
+ {
+  "terms": [
+   "Alhambra"
+  ],
+  "title": "L'Alhambra",
+  "text": "Le palais fortifié des derniers souverains musulmans d'Espagne, sur une colline de Grenade. On l'admire pour ses stucs sculptés, ses fontaines et ses cours.",
+  "map": {
+   "lat": 37.176,
+   "lon": -3.588,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Grenade"
+  }
+ },
+ {
+  "terms": [
+   "Puget Sound"
+  ],
+  "title": "Le Puget Sound",
+  "text": "Un bras de mer profond et ramifié du Pacifique, à l'extrême nord-ouest des États-Unis. La ville de Seattle est sur sa rive.",
+  "map": {
+   "lat": 47.6,
+   "lon": -122.4,
+   "radius_km": 70,
+   "span_km": 1200,
+   "label": "Puget Sound"
+  }
+ },
+ {
+  "terms": [
+   "Duwamish"
+  ],
+  "title": "Les Duwamish",
+  "text": "Un peuple amérindien du lieu où se trouve aujourd'hui la ville de Seattle. Ils vivaient de la pêche, voyageaient en canoë et bâtissaient de grandes maisons de cèdre."
+ },
+ {
+  "terms": [
+   "Nouvelle-Calédonie"
+  ],
+  "title": "La Nouvelle-Calédonie",
+  "text": "Un archipel du Pacifique Sud, pris par la France en 1853. Au XIXe siècle, on y envoya des milliers de condamnés et d'insurgés, dont Louise Michel.",
+  "map": {
+   "lat": -21.3,
+   "lon": 165.5,
+   "radius_km": 200,
+   "span_km": 4000,
+   "label": "Nouvelle-Calédonie"
+  }
+ },
+ {
+  "terms": [
+   "Kanaks"
+  ],
+  "title": "Les Kanaks",
+  "text": "Les premiers habitants de la Nouvelle-Calédonie, dans le Pacifique Sud. En 1878, ils se soulevèrent contre les Français, qui prenaient leurs terres."
+ },
+ {
+  "terms": [
+   "île du Diable"
+  ],
+  "title": "L'île du Diable",
+  "text": "Un îlot rocheux au large de la Guyane, en Amérique du Sud, qui servait de prison. Le capitaine Dreyfus y fut détenu, presque seul, de 1895 à 1899.",
+  "map": {
+   "lat": 5.294,
+   "lon": -52.584,
+   "radius_km": 0,
+   "span_km": 2500,
+   "label": "Île du Diable"
+  }
+ },
+ {
+  "terms": [
+   "Ellis Island"
+  ],
+  "title": "Ellis Island",
+  "text": "Une petite île du port de New York. De 1892 à 1954, des millions d'immigrants y furent examinés avant de pouvoir entrer aux États-Unis."
+ },
+ {
+  "terms": [
+   "Phalange"
+  ],
+  "title": "La Phalange",
+  "text": "Un parti espagnol fondé en 1933 sur le modèle du fascisme italien. Ses membres portaient la chemise bleue. Franco en fit le noyau du parti unique de son régime."
+ },
+ {
+  "terms": [
+   "Ligue musulmane"
+  ],
+  "title": "La Ligue musulmane",
+  "text": "Un parti fondé en 1906 pour défendre les musulmans de l'Inde britannique. Dirigé par Muhammad Ali Jinnah, il obtint la création du Pakistan en 1947."
+ },
+ {
+  "terms": [
+   "Boccace"
+  ],
+  "title": "Boccace",
+  "text": "Un écrivain florentin du XIVe siècle, auteur du Décaméron, cent récits que se racontent des jeunes gens qui fuient la peste. Il écrivit aussi un livre sur les femmes célèbres."
+ },
+ {
+  "terms": [
+   "daguerréotype"
+  ],
+  "title": "Le daguerréotype",
+  "text": "Le premier procédé photographique vendu au public, en 1839. L'image se forme sur une plaque de cuivre argentée, et chaque épreuve est unique."
+ },
+ {
+  "terms": [
+   "tonsure"
+  ],
+  "title": "La tonsure",
+  "text": "Le sommet du crâne rasé, signe des moines et des prêtres, avec une couronne de cheveux autour. L'Église catholique a abandonné l'usage en 1972."
+ },
+ {
+  "terms": [
+   "Chemin des Dames"
+  ],
+  "title": "Le Chemin des Dames",
+  "text": "Une crête du département de l'Aisne. L'offensive française d'avril 1917 y échoua avec des pertes énormes, et des soldats refusèrent ensuite de remonter à l'assaut.",
+  "map": {
+   "lat": 49.44,
+   "lon": 3.67,
+   "radius_km": 15,
+   "span_km": 600,
+   "label": "Chemin des Dames"
+  }
+ },
+ {
+  "terms": [
+   "mont Valérien"
+  ],
+  "title": "Le mont Valérien",
+  "text": "Une colline et un fort à l'ouest de Paris. Les Allemands y fusillèrent plus de mille résistants et otages. C'est aujourd'hui le mémorial de la France combattante.",
+  "map": {
+   "lat": 48.873,
+   "lon": 2.214,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Mont Valérien"
+  }
+ },
+ {
+  "terms": [
+   "Sobibor"
+  ],
+  "title": "Sobibor",
+  "text": "Un camp d'extermination nazi dans l'est de la Pologne occupée. En 1942 et 1943, on y assassina au moins 170 000 Juifs. Une révolte des prisonniers, en octobre 1943, mena à sa fermeture.",
+  "map": {
+   "lat": 51.447,
+   "lon": 23.594,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Sobibor"
+  }
+ },
+ {
+  "terms": [
+   "quakers",
+   "quaker"
+  ],
+  "title": "Les quakers",
+  "text": "Un mouvement protestant né en Angleterre au XVIIe siècle. Sans prêtres, vêtus simplement, ses membres refusent la guerre et furent parmi les premiers à combattre l'esclavage."
+ },
+ {
+  "terms": [
+   "dauphin"
+  ],
+  "title": "Le dauphin",
+  "text": "Le titre du fils aîné du roi de France, héritier du trône. Il venait d'une province, le Dauphiné, cédée à la France en 1349."
+ }
 ]

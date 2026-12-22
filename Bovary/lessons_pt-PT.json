@@ -218,7 +218,14 @@
     "type": "text",
     "text": "Dois minutos chegaram para pôr uma ideia de governo numa frase que se decora de uma vez."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 de novembro de 1863",
+   "place": "Cemitério militar de Gettysburg, Pensilvânia",
+   "work": "Inauguração do cemitério dos soldados",
+   "audience": "A multidão vinda para a cerimónia",
+   "scene": "Quatro meses depois da batalha, o presidente vem homenagear os mortos de uma guerra civil que ainda não acabou. Tem de dizer a um país dividido para que serve continuar a combater."
+  }
  },
  {
   "id": "efémero",
@@ -485,7 +492,14 @@
     "type": "text",
     "text": "Fica uma pergunta que não precisou de ser dita por ela para continuar a ser dela."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 de maio de 1851",
+   "place": "Akron, Ohio",
+   "work": "Convenção pelos Direitos das Mulheres",
+   "audience": "Militantes e pastores, muitos contrários ao voto feminino",
+   "scene": "Antiga escrava tornada pregadora itinerante, Truth pede a palavra numa sala agitada. O discurso não foi escrito: a versão célebre só saiu em 1863, pela mão de Frances Gage, e difere muito do relato de 1851."
+  }
  },
  {
   "id": "ufano",
@@ -751,7 +765,14 @@
     "type": "text",
     "text": "A frase tem mais de dois mil anos e ainda serve a quem quer dizer a alguém que já chega."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 de novembro de 63 a.C.",
+   "place": "Templo de Júpiter Estator, Roma",
+   "work": "Primeira Catilinária",
+   "audience": "O Senado romano, com Catilina presente",
+   "scene": "Cícero está no fim do seu ano de cônsul e acaba de escapar a um atentado. Sem provas que cheguem para prender o adversário, quer obrigá-lo a mostrar-se e a deixar a cidade."
+  }
  },
  {
   "id": "mordaz",
@@ -1017,7 +1038,14 @@
     "type": "text",
     "text": "Uma frase de uma linha explica por que razão a miséria não é uma fatalidade."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 de julho de 1849",
+   "place": "Assembleia Legislativa, Palácio Bourbon, Paris",
+   "work": "Debate sobre a assistência pública",
+   "audience": "Os deputados, de maioria conservadora",
+   "scene": "Aos 47 anos, o poeta mais famoso de França senta-se na bancada da ordem, um ano depois das revoltas operárias de junho. Quer convencer os seus de que a pobreza é assunto da lei, e não só da caridade."
+  }
  },
  {
   "id": "austero",
@@ -1285,7 +1313,14 @@
     "type": "text",
     "text": "Danton foi guilhotinado a 5 de abril de 1794. No cruzamento do Odéon, em Paris, a estátua dele, de 1891, traz a frase gravada no pedestal."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 de setembro de 1792",
+   "place": "Assembleia Legislativa, Sala do Manège, Paris",
+   "work": "Discurso sobre a defesa da pátria",
+   "audience": "Os deputados da Assembleia Legislativa",
+   "scene": "A monarquia caiu há três semanas e o inimigo avança sobre a capital. Alguns dirigentes pensam em abandonar Paris; o ministro da Justiça vem pedir homens, armas e poderes para resistir."
+  }
  },
  {
   "id": "ávido",
@@ -1549,7 +1584,14 @@
     "type": "text",
     "text": "Trinta e cinco anos depois, ainda era a frase que se lembrava."
    }
-  ]
+  ],
+  "context": {
+   "date": "9 de agosto de 1588 (calendário antigo)",
+   "place": "Acampamento de Tilbury, junto ao Tamisa",
+   "work": "Discurso às tropas em Tilbury",
+   "audience": "Os soldados reunidos contra a invasão espanhola",
+   "scene": "A rainha visita o exército de terra quando ainda se teme um desembarque. As palavras conhecem-se por uma carta do capelão Leonel Sharp, escrita cerca de trinta e cinco anos mais tarde."
+  }
  },
  {
   "id": "escarnecer",
@@ -1816,7 +1858,14 @@
     "type": "text",
     "text": "A escravatura seria abolida treze anos depois. O discurso, esse, continua a ser lido todos os verões."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 de julho de 1852",
+   "place": "Corinthian Hall, Rochester, Nova Iorque",
+   "work": "Discurso da festa da Independência",
+   "audience": "Umas 500 a 600 pessoas, na maioria abolicionistas",
+   "scene": "Douglass vive em Rochester e dirige ali o seu próprio jornal. Dois anos antes, uma nova lei federal obrigara os estados livres a devolver os escravos fugidos, e a festa nacional calha em plena disputa."
+  }
  },
  {
   "id": "lobrigar",
@@ -2074,7 +2123,14 @@
     "type": "text",
     "text": "Ficou a lição de um professor que, numa sala onde se esperava um discurso comprido e vazio, deu uma definição curta."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 de julho de 1903",
+   "place": "Liceu de Albi, França",
+   "work": "Discurso à juventude",
+   "audience": "Os alunos, as famílias e os professores",
+   "scene": "O deputado socialista volta à escola onde deu aulas em novo. É dia de entrega de prémios, e ele fala a rapazes que vão entrar na vida adulta numa Europa que se arma."
+  }
  },
  {
   "id": "vilipendiar",
@@ -2340,7 +2396,14 @@
     "type": "text",
     "text": "Mesmo assim, ficou a frase final, dita por um homem que já não tinha nada para negociar."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 de outubro de 1877",
+   "place": "Montanhas Bear Paw, Montana",
+   "work": "Rendição dos nez perce",
+   "audience": "O general Howard e o coronel Miles",
+   "scene": "Após cinco dias de cerco e meses de fuga, vários chefes morreram e a neve já cai. O discurso conhece-se pela versão inglesa do tenente Wood, cuja fidelidade é discutida."
+  }
  },
  {
   "id": "desassossego",
@@ -2611,7 +2674,14 @@
     "type": "text",
     "text": "Sobrou uma lição de retórica escrita por um dramaturgo: a melhor acusação é um elogio que a plateia termina sozinha."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "place": "Londres",
+   "work": "Júlio César, ato III, cena 2",
+   "audience": "Em cena, o povo de Roma reunido no Fórum",
+   "scene": "César acaba de ser assassinado, e os conspiradores deixam o seu amigo Marco António falar junto ao corpo. As palavras são de Shakespeare, que parte de Plutarco, e a multidão pode ainda pender para qualquer lado."
+  }
  },
  {
   "id": "enlevo",
@@ -2889,7 +2959,14 @@
     "type": "text",
     "text": "A seguir veio a peste, em 430. Péricles morreu em 429, e Atenas perdeu a guerra. A frase sobreviveu à cidade que elogiava."
    }
-  ]
+  ],
+  "context": {
+   "date": "Inverno de 431-430 a.C.",
+   "place": "Cemitério do Cerâmico, Atenas",
+   "work": "Tucídides, História da Guerra do Peloponeso, II, 35-46",
+   "audience": "Cidadãos, estrangeiros e famílias dos mortos",
+   "scene": "O dirigente mais influente de Atenas fala no funeral dos primeiros mortos da guerra, que ele próprio defendeu. O texto é de Tucídides, que reconstruiu os discursos segundo o seu sentido geral."
+  }
  },
  {
   "id": "azo",
@@ -3159,7 +3236,14 @@
     "type": "text",
     "text": "Platão esteve presente e escreveu mais tarde; Xenofonte também escreveu uma «Apologia», diferente. O Sócrates que fala é o de Platão."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 a.C.",
+   "place": "Tribunal popular, Atenas",
+   "work": "Platão, Apologia de Sócrates, 21d",
+   "audience": "Cerca de 500 jurados sorteados",
+   "scene": "Acusado de impiedade e de corromper os jovens, o filósofo defende-se sem discurso preparado e arrisca a vida. As palavras chegam-nos por Platão, seu discípulo, que assistiu ao julgamento e escreveu mais tarde."
+  }
  },
  {
   "id": "esmero",
@@ -3439,7 +3523,14 @@
     "type": "text",
     "text": "Convém ser honesto quanto ao texto. Apiano escreveu em grego dois séculos depois e compôs as palavras à sua maneira. Mas Quintiliano diz que o discurso latino de Hortensia ainda se lia, e não só por cortesia para com o seu sexo. Séculos mais tarde, os colonos americanos fizeram do mesmo princípio um slogan: «no taxation without representation»."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 a.C.",
+   "place": "Fórum, Roma",
+   "work": "Apiano, Guerras Civis, IV, 32-33",
+   "audience": "Os triúnviros Octaviano, António e Lépido",
+   "scene": "Filha de um orador célebre, Hortensia fala em nome das matronas ricas que os senhores de Roma querem taxar. O texto que lemos é a versão grega de Apiano, composta cerca de dois séculos depois."
+  }
  },
  {
   "id": "torpor",
@@ -3697,7 +3788,14 @@
     "type": "text",
     "text": "Provavelmente nunca foi dito naquela praia. Mas resume tão bem a situação que já ninguém conta a travessia sem ele."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Sul da Península Ibérica",
+   "work": "Al-Maqqari, Nafh al-Tib, c. 1630",
+   "audience": "Os soldados, na maioria berberes",
+   "scene": "Um comandante berbere acaba de atravessar o estreito e prepara-se para enfrentar o rei Rodrigo. O discurso é-lhe atribuído por autores muito posteriores, e as crónicas mais antigas não o mencionam."
+  }
  },
  {
   "id": "inexorável",
@@ -3949,7 +4047,14 @@
     "type": "text",
     "text": "Quanto ao famoso «*Hier stehe ich, ich kann nicht anders*», não está nos registos feitos durante a sessão. Aparece na versão impressa em Wittenberg pouco depois, e a maioria dos historiadores vê nele um acrescento. A lenda guardou a pose e perdeu o método."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 de abril de 1521",
+   "place": "Palácio episcopal, Worms",
+   "work": "Resposta à Dieta de Worms",
+   "audience": "Carlos V, os príncipes e os prelados do Império",
+   "scene": "Já excomungado, o professor de Wittenberg teve um dia para decidir se renega os seus livros. A recusa pode custar-lhe a fogueira; a frase final mais famosa falta nos registos feitos durante a sessão."
+  }
  },
  {
   "id": "ínclito",
@@ -4221,7 +4326,14 @@
     "type": "text",
     "text": "Os colonos perceberam muito bem. O sermão que lemos é o texto revisto por Vieira, publicado em Lisboa a partir de 1679, e não uma transcrição do que foi dito. Em 1661, os colonos expulsaram-no do Maranhão, com os jesuítas."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 de junho de 1654",
+   "place": "São Luís do Maranhão",
+   "work": "Sermão de Santo António aos Peixes",
+   "audience": "Os colonos do Maranhão",
+   "scene": "Missionário e conselheiro do rei, Vieira está em conflito aberto com quem vive do trabalho forçado dos índios. No dia do santo, escolhe uma ficção para dizer do púlpito o que ninguém quer ouvir."
+  }
  },
  {
   "id": "nefando",
@@ -4492,7 +4604,14 @@
     "type": "text",
     "text": "As palavras talvez sejam de Wirt, mas o dilema tinha feito o seu trabalho."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 de março de 1775",
+   "place": "Igreja de São João, Richmond, Virgínia",
+   "work": "Segunda Convenção da Virgínia",
+   "audience": "Os delegados, entre eles Washington e Jefferson",
+   "scene": "Advogado conhecido pela sua eloquência, Henry quer que a colónia arme uma milícia contra o poder britânico. Ninguém registou as palavras: o texto foi reconstruído por William Wirt em 1817."
+  }
  },
  {
   "id": "melífluo",
@@ -4768,7 +4887,14 @@
     "type": "text",
     "text": "Os rostos estão no bronze, mas as palavras exactas não estão em lado nenhum."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 de junho de 1789",
+   "place": "Sala dos Menus-Plaisirs, Versalhes",
+   "work": "Resposta ao marquês de Dreux-Brézé",
+   "audience": "O enviado do rei e os deputados do Terceiro Estado",
+   "scene": "O rei mandou dispersar os deputados, e quem fica na sala entra em desobediência. Nobre eleito pelo Terceiro Estado, Mirabeau responde ao mestre de cerimónias; há várias versões das suas palavras."
+  }
  },
  {
   "id": "soçobrar",
@@ -5034,7 +5160,14 @@
     "type": "text",
     "text": "Dezoito meses depois, o mesmo orador exige a morte do rei, lembra o seu discurso de 1791 e fala de exceção. A 28 de julho de 1794 é guilhotinado por sua vez. Em Portugal, a pena de morte foi abolida para os crimes civis em 1867 e, de vez, na Constituição de 1976; em França, a 9 de outubro de 1981."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 de maio de 1791",
+   "place": "Assembleia Constituinte, Sala do Manège, Paris",
+   "work": "Debate sobre a pena de morte",
+   "audience": "Os deputados da Assembleia Constituinte",
+   "scene": "Jovem advogado de Arras, ainda longe do poder, Robespierre intervém na reforma do código penal. A Assembleia tem de decidir se a nova França continua a executar os seus condenados."
+  }
  },
  {
   "id": "exprobrar",
@@ -5300,7 +5433,14 @@
     "type": "text",
     "text": "Foi uma despedida que não chegou a sê-lo. A 1 de março de 1815, menos de um ano depois, Napoleão desembarca em Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 de abril de 1814",
+   "place": "Pátio do Cavalo Branco, palácio de Fontainebleau",
+   "work": "Despedida da Velha Guarda",
+   "audience": "Os soldados da Velha Guarda e os comissários aliados",
+   "scene": "Vencido e sem trono, o imperador parte dali a instantes para a ilha de Elba. As suas palavras não têm texto oficial: a versão corrente é a do seu secretário, o barão Fain, impressa em 1823."
+  }
  },
  {
   "id": "tartamudear",
@@ -5572,7 +5712,14 @@
     "type": "text",
     "text": "É a propriedade de uma máxima: como não leva nome nenhum, também serve para julgar quem a escreveu."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 de fevereiro de 1819",
+   "place": "Angostura, hoje Ciudad Bolívar, Venezuela",
+   "work": "Discurso de Angostura",
+   "audience": "Os deputados do segundo Congresso da Venezuela",
+   "scene": "Em plena guerra contra Espanha, o Libertador entrega o poder a um congresso reunido numa cidade à beira do Orinoco. Propõe ali as bases de uma república que ainda quase não tem território."
+  }
  },
  {
   "id": "pundonor",
@@ -5838,7 +5985,14 @@
     "type": "text",
     "text": "Em maio de 1940, Churchill ofereceu aos Comuns «sangue, esforço, lágrimas e suor», com o mesmo molde de nomes nus. Que se tenha inspirado em Garibaldi é plausível, mas nunca foi provado."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 de julho de 1849",
+   "place": "Praça de São Pedro, Roma",
+   "work": "Apelo aos voluntários antes de deixar Roma",
+   "audience": "Soldados e habitantes de Roma",
+   "scene": "A República Romana rendeu-se e as tropas francesas estão às portas. Garibaldi recusa depor as armas e procura quem o siga; o texto foi reconstituído a partir de testemunhos divergentes."
+  }
  },
  {
   "id": "opróbrio",
@@ -6109,7 +6263,14 @@
     "type": "text",
     "text": "A fotografia de 1864 mostra que o homem existiu. As palavras que lhe atribuem são de outros."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854; a frase é do início dos anos 1970",
+   "place": "Seattle, Território de Washington",
+   "work": "Ted Perry, texto para o filme Home, 1972",
+   "audience": "Em 1854, o governador Isaac Stevens",
+   "scene": "Em 1854, um chefe suquamish e duwamish falou de facto ao governador que vinha negociar as terras do seu povo. Não há transcrição dessa fala, e a frase célebre foi escrita por um argumentista mais de um século depois."
+  }
  },
  {
   "id": "labéu",
@@ -6364,7 +6525,14 @@
     "type": "text",
     "text": "Em Portugal, Carolina Beatriz Ângelo votou em 1911, e a lei viria a restringir de novo o voto das mulheres."
    }
-  ]
+  ],
+  "context": {
+   "date": "Início de 1873",
+   "place": "Condados de Monroe e de Ontário, Nova Iorque",
+   "work": "Conferência sobre o direito de voto das mulheres",
+   "audience": "Os habitantes de onde sairia o júri",
+   "scene": "Presa por ter votado nas presidenciais de 1872, Anthony espera julgamento em liberdade. Em vez de se calar, vai de terra em terra expor a sua defesa a quem poderá vir a julgá-la."
+  }
  },
  {
   "id": "modorra",
@@ -6619,7 +6787,14 @@
     "type": "text",
     "text": "Os juízes escolheram a deportação para uma praça-forte. Partiu para a Nova Caledónia em 1873 e voltou a França depois da amnistia de 1880. Victor Hugo escreveu-lhe um poema, «Viro Major», «maior do que um homem»."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 de dezembro de 1871",
+   "place": "6.º conselho de guerra, Versalhes",
+   "work": "Processo de Louise Michel",
+   "audience": "Os juízes militares e o público da sala",
+   "scene": "A professora de Montmartre responde pela sua participação na Comuna de Paris, esmagada em maio. Arrisca a pena de morte e recusa defender-se; as palavras vêm do relato da Gazette des tribunaux."
+  }
  },
  {
   "id": "quiçá",
@@ -6881,7 +7056,14 @@
     "type": "text",
     "text": "Zola morreu em 1902. Em 1906, o Tribunal de Cassação declarou Dreyfus inocente. ==O penhor nunca foi pago==, e as cinzas do escritor entraram no Panteão em 1908."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 de fevereiro de 1898",
+   "place": "Tribunal do júri do Sena, Palácio da Justiça, Paris",
+   "work": "Declaração ao júri no processo de «J'accuse…!»",
+   "audience": "Os doze jurados e uma sala lotada",
+   "scene": "O romancista é julgado por difamação depois de acusar oficiais do exército no caso Dreyfus. O capitão cumpre pena na ilha do Diabo, e lá fora a rua grita contra o escritor."
+  }
  },
  {
   "id": "resvalar",
@@ -7152,7 +7334,14 @@
     "type": "text",
     "text": "A conferência perdeu o título, e o parágrafo ganhou o seu. Em 1974, Richard Nixon citou-o no discurso de demissão. Quanto à história de Mandela ter dado o texto ao capitão da seleção sul-africana de râguebi, conta-se muito, mas não está estabelecida."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 de abril de 1910",
+   "place": "Sorbonne, Paris",
+   "work": "Cidadania numa República",
+   "audience": "Professores, estudantes e convidados da Sorbonne",
+   "scene": "Fora da Casa Branca há um ano, Roosevelt atravessa a Europa depois de uma longa expedição em África. Em Paris, fala dos deveres do cidadão comum, de uma república a outra."
+  }
  },
  {
   "id": "bulício",
@@ -7412,7 +7601,14 @@
     "type": "text",
     "text": "Em Portugal, as mulheres só votaram, pela primeira vez, em 1911 com Carolina Beatriz Ângelo, mas por exceção, e o sufrágio feminino pleno veio muito mais tarde, só depois de 1974."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 de novembro de 1913",
+   "place": "Hartford, Connecticut",
+   "work": "Liberdade ou morte",
+   "audience": "Um público americano, em busca de apoio à causa",
+   "scene": "A dirigente das sufragistas britânicas viaja entre duas detenções, enfraquecida pelas greves de fome. Tem de explicar a uma plateia estrangeira por que razão as suas militantes escolheram a ação violenta."
+  }
  },
  {
   "id": "meigo",
@@ -7666,7 +7862,14 @@
     "type": "text",
     "text": "Numa carta de dezembro, resume o que dissera: «vencer no es convencer ni conquistar es convertir». A frase pode ser reconstruída, mas as duas palavras são dele."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 de outubro de 1936",
+   "place": "Paraninfo da Universidade de Salamanca",
+   "work": "Cerimónia da Festa da Raça",
+   "audience": "Militares, falangistas, professores e Carmen Polo",
+   "scene": "Três meses após o início da guerra civil, o velho reitor preside a uma festa do campo franquista, que chegara a apoiar. Não há gravação: a frase chegou por relatos posteriores que não coincidem."
+  }
  },
  {
   "id": "garrido",
@@ -7916,7 +8119,14 @@
     "type": "text",
     "text": "O lugar chama-se hoje August Kranti Maidan, o «Campo da Revolução de Agosto»."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 de agosto de 1942",
+   "place": "Gowalia Tank Maidan, Bombaim",
+   "work": "Discurso «Quit India»",
+   "audience": "O Comité do Congresso Nacional Indiano e a multidão",
+   "scene": "Com os japoneses às portas da Índia, o Congresso acaba de aprovar a exigência de saída imediata dos britânicos. Gandhi, aos 72 anos, lança a campanha sabendo que pode ser preso a qualquer momento."
+  }
  },
  {
   "id": "brioso",
@@ -10679,7 +10889,12 @@
     "type": "text",
     "text": "Quando um sentimento parecer impossível de explicar, experimenta descrevê-lo com opostos."
    }
-  ]
+  ],
+  "context": {
+   "date": "1598",
+   "work": "Rimas, 2.ª edição",
+   "scene": "Camões morreu quase vinte anos antes de este soneto ser impresso. Os seus versos de amor corriam em cópias manuscritas, e os editores foram-nos juntando: este entrou na segunda edição das Rimas, e não na de 1595."
+  }
  },
  {
   "id": "quote-camoes-armas",
@@ -10732,7 +10947,14 @@
     "type": "text",
     "text": "Começar com um eco de algo famoso é uma forma elegante de dizer ao leitor onde te queres situar."
    }
-  ]
+  ],
+  "context": {
+   "date": "1572",
+   "place": "Lisboa",
+   "work": "Os Lusíadas, canto I, estância 1",
+   "audience": "Obra dedicada ao rei D. Sebastião",
+   "scene": "De regresso do Oriente e sem fortuna, Camões consegue licença para imprimir a epopeia em que trabalhou durante anos. A primeira estância anuncia o assunto e mede-se com os antigos."
+  }
  },
  {
   "id": "quote-camoes-mudam",
@@ -10785,7 +11007,12 @@
     "type": "text",
     "text": "Quando tudo à tua volta mudar, lembra-te de que Camões já o sentia há quinhentos anos."
    }
-  ]
+  ],
+  "context": {
+   "date": "1595",
+   "work": "Rimas, soneto",
+   "scene": "Camões já tinha morrido há quinze anos quando saiu a primeira recolha dos seus poemas líricos. Neste soneto, compara o que muda na natureza com o que muda dentro de si, e a comparação não o consola."
+  }
  },
  {
   "id": "quote-pessoa-navegar-pt",
@@ -10839,7 +11066,13 @@
     "type": "text",
     "text": "Antes de citar, procura a origem. Às vezes é ainda mais bonita."
    }
-  ]
+  ],
+  "context": {
+   "date": "Século I a.C., retomada no século XX",
+   "work": "Plutarco, Vida de Pompeu, 50",
+   "audience": "Os marinheiros de Pompeu",
+   "scene": "Encarregado de abastecer Roma, Pompeu manda largar com mau tempo e responde assim aos pilotos, segundo Plutarco. Pessoa, que atribui a frase a navegadores antigos, fez dela uma regra para a sua vida de escritor."
+  }
  },
  {
   "id": "quote-pessoa-tabacaria",
@@ -10893,7 +11126,13 @@
     "type": "text",
     "text": "Nos dias em que te sentires nada, lembra-te da quarta linha."
    }
-  ]
+  ],
+  "context": {
+   "date": "1928",
+   "place": "Lisboa",
+   "work": "Tabacaria",
+   "scene": "À janela de um quarto alugado, Álvaro de Campos olha para a tabacaria do outro lado da rua. Pessoa empresta ao seu engenheiro imaginário um balanço de vida, que só verá impresso cinco anos depois."
+  }
  },
  {
   "id": "quote-pessoa-mar",
@@ -10947,7 +11186,13 @@
     "type": "text",
     "text": "Quando te perguntares se algo valeu a pena, pergunta antes se a tua alma esteve à altura."
    }
-  ]
+  ],
+  "context": {
+   "date": "1934",
+   "place": "Lisboa",
+   "work": "Mensagem, «Mar Português»",
+   "scene": "Mensagem é o único livro de versos em português que Pessoa publicou em vida. Neste poema, põe de lado as datas e os heróis e pergunta quanto custaram as viagens a quem ficou em terra."
+  }
  },
  {
   "id": "quote-pessoa-fingidor-pt",
@@ -11001,7 +11246,12 @@
     "type": "text",
     "text": "Ao ler um poema, não perguntes se o poeta sentiu aquilo. Pergunta o que fez com o que sentiu."
    }
-  ]
+  ],
+  "context": {
+   "date": "1932",
+   "work": "Autopsicografia, revista Presença, n.º 36",
+   "scene": "Pessoa trabalha como correspondente comercial em Lisboa e publica pouco, quase só em revistas. A Presença, feita por poetas mais novos, imprime estes doze versos em que explica o seu ofício."
+  }
  },
  {
   "id": "quote-saramago-repara",
@@ -11054,7 +11304,13 @@
     "type": "text",
     "text": "Hoje, repara numa coisa que vês todos os dias sem nunca a ter visto."
    }
-  ]
+  ],
+  "context": {
+   "date": "1995",
+   "place": "Lisboa",
+   "work": "Ensaio sobre a Cegueira, epígrafe",
+   "scene": "Já lido em muitos países, Saramago publica um romance sobre uma epidemia que tira a vista a uma cidade inteira. À entrada põe a citação de um livro antigo que ele próprio inventou."
+  }
  },
  {
   "id": "quote-eca-verdade",
@@ -11108,7 +11364,13 @@
     "type": "text",
     "text": "Quando contares uma história, a ficção pode ser a forma mais honesta de dizer o que é verdade."
    }
-  ]
+  ],
+  "context": {
+   "date": "1887",
+   "place": "Porto",
+   "work": "A Relíquia, epígrafe",
+   "scene": "Eça é cônsul em Inglaterra e já escandalizou os leitores com os seus romances sobre a sociedade portuguesa. Desta vez mistura a sátira com uma viagem fantástica à Jerusalém de Cristo, e avisa logo à entrada."
+  }
  },
  {
   "id": "quote-vieira-palavras",
@@ -11162,7 +11424,14 @@
     "type": "text",
     "text": "Antes de fazer uma promessa, pergunta-te se há bala na arma."
    }
-  ]
+  ],
+  "context": {
+   "date": "1655",
+   "place": "Capela Real, Lisboa",
+   "work": "Sermão da Sexagésima",
+   "audience": "A corte e os pregadores do reino",
+   "scene": "Vindo das missões do Maranhão, Vieira sobe ao púlpito mais disputado do reino. Aproveita para criticar os pregadores da moda, mais preocupados com o estilo do que com o efeito das suas palavras."
+  }
  },
  {
   "id": "quote-pombal-mortos",
@@ -11215,7 +11484,13 @@
     "type": "text",
     "text": "Numa crise, divide o problema em duas tarefas claras. O resto vem depois."
    }
-  ]
+  ],
+  "context": {
+   "date": "Novembro de 1755",
+   "place": "Lisboa",
+   "audience": "O rei D. José, segundo a tradição",
+   "scene": "Depois do terramoto, do maremoto e do fogo, a corte vive em tendas e o ministro toma conta das operações. A frase é atribuída pela tradição, sem registo da época, e há quem a dê ao marquês de Alorna."
+  }
  },
  {
   "id": "quote-florbela-poeta",
@@ -11268,7 +11543,12 @@
     "type": "text",
     "text": "Às vezes é preciso dizer com orgulho o que se é, sem esperar pela autorização dos outros."
    }
-  ]
+  ],
+  "context": {
+   "date": "1931",
+   "work": "Charneca em Flor, soneto «Ser Poeta»",
+   "scene": "O livro sai poucas semanas depois da morte da autora, que já não o chegou a ver nas livrarias. Num meio literário de homens, uma mulher do Alentejo escreve na primeira pessoa sobre a ambição e o desejo."
+  }
  },
  {
   "id": "quote-sophia-madrugada",
@@ -11321,7 +11601,12 @@
     "type": "text",
     "text": "Quando algo muito esperado acontecer, escreve uma frase sobre esse momento. Vais querer lembrá-la."
    }
-  ]
+  ],
+  "context": {
+   "date": "1974",
+   "work": "25 de Abril, em O Nome das Coisas, 1977",
+   "scene": "Sophia passou anos a denunciar a ditadura e a apoiar as famílias dos presos políticos. Quando o regime cai numa só noite, bastam-lhe quatro versos para registar o que viu começar."
+  }
  },
  {
   "id": "quote-zeca-grandola",
@@ -11374,7 +11659,13 @@
     "type": "text",
     "text": "Uma palavra simples, no momento certo, pode mudar tudo. Até uma canção."
    }
-  ]
+  ],
+  "context": {
+   "date": "1971",
+   "work": "Grândola, Vila Morena, em Cantigas do Maio",
+   "audience": "A gente de Grândola, no Alentejo",
+   "scene": "José Afonso escreveu os versos depois de cantar numa sociedade operária da vila, em 1964. Professor afastado do ensino e vigiado pela polícia, grava-os sem imaginar o uso que os militares lhes hão de dar."
+  }
  },
  {
   "id": "quote-almada-dantas",
@@ -11428,7 +11719,14 @@
     "type": "text",
     "text": "Cuidado com quem atacas: às vezes, ficas na história como o alvo."
    }
-  ]
+  ],
+  "context": {
+   "date": "1915, publicado em 1916",
+   "place": "Lisboa",
+   "work": "Manifesto Anti-Dantas e por extenso",
+   "audience": "Júlio Dantas e a Lisboa literária",
+   "scene": "Almada tem 22 anos e pertence ao grupo do Orpheu, que os jornais tratam como um bando de loucos. A estreia de uma peça de Dantas dá-lhe o pretexto para atacar todo o meio cultural oficial."
+  }
  },
  {
   "id": "quote-eca-politicos",
@@ -11482,7 +11780,10 @@
     "type": "text",
     "text": "Antes de partilhar uma citação, procura de onde vem. Se ninguém sabe, diz «atribuída»."
    }
-  ]
+  ],
+  "context": {
+   "scene": "A frase circula na internet com o nome de Eça, mas não aparece nos seus romances, crónicas ou cartas. É uma atribuição sem fonte: não se conhece dia, lugar nem texto em que ele a tenha dito."
+  }
  },
  {
   "id": "quote-saintexupery-essencial-pt",
@@ -11536,7 +11837,14 @@
     "type": "text",
     "text": "Quando alguém te importa, pergunta-te o que o torna único e que mais ninguém vê."
    }
-  ]
+  ],
+  "context": {
+   "date": "1943",
+   "place": "Nova Iorque",
+   "work": "O Principezinho, capítulo XXI",
+   "audience": "O principezinho, a quem fala a raposa",
+   "scene": "Longe de uma França ocupada, o aviador escreve e ilustra um conto que dedica a um amigo que lá ficou. Neste capítulo, a raposa despede-se do menino que a cativou e deixa-lhe um presente."
+  }
  },
  {
   "id": "quote-fado-amalia",
@@ -11589,7 +11897,13 @@
     "type": "text",
     "text": "Quando não consegues definir algo, enumera o que faz parte dele."
    }
-  ]
+  ],
+  "context": {
+   "date": "Anos 1950",
+   "place": "Lisboa",
+   "work": "Tudo isto é fado",
+   "scene": "Amália canta já nos palcos do mundo inteiro quando grava esta canção de Aníbal Nazaré e Fernando Carvalho. A letra finge uma conversa: alguém pergunta o que é o fado, e a fadista tem de responder."
+  }
  },
  {
   "id": "quote-bocage-retrato",
@@ -11643,7 +11957,13 @@
     "type": "text",
     "text": "Experimenta descrever-te em quatro versos, sem vaidade. É um exercício revelador."
    }
-  ]
+  ],
+  "context": {
+   "date": "Fim do século XVIII",
+   "place": "Lisboa",
+   "work": "Soneto «Magro, de olhos azuis, carão moreno»",
+   "scene": "Antigo marinheiro que andou pela Índia e por Macau, Bocage vive de versos, de cafés e de inimizades. Aqui vira contra si a mesma pena com que retratava os outros."
+  }
  },
  {
   "id": "quote-regio-porai",
@@ -11697,7 +12017,12 @@
     "type": "text",
     "text": "Quando não sabes o que queres, começa por dizer o que não queres. Já é um caminho."
    }
-  ]
+  ],
+  "context": {
+   "date": "1925",
+   "work": "Poemas de Deus e do Diabo, «Cântico Negro»",
+   "scene": "Régio acabou os estudos em Coimbra e estreia-se com este livro. No poema, vozes amáveis oferecem-lhe um caminho já feito, e ele tem de lhes responder; algumas fontes datam a edição de 1926."
+  }
  },
  {
   "id": "caminha-carta",
@@ -11753,7 +12078,14 @@
     "text": "A carta ficou esquecida no arquivo da Torre do Tombo até ser publicada em 1817. ==Hoje é lida como o primeiro texto da história do Brasil.==",
     "note": "Pero Vaz de Caminha morreu em 1500, na Índia: o texto é de domínio público. Ortografia modernizada."
    }
-  ]
+  ],
+  "context": {
+   "date": "1 de maio de 1500",
+   "place": "Porto Seguro, Brasil",
+   "work": "Carta a el-rei D. Manuel sobre o achamento do Brasil",
+   "audience": "O rei D. Manuel I",
+   "scene": "O escrivão da armada de Cabral conta ao rei uma terra de que em Lisboa ninguém ouviu falar. Uma nau vai voltar com a notícia, enquanto ele segue para a Índia, onde morrerá nesse mesmo ano."
+  }
  },
  {
   "id": "camoes-restelo",
@@ -11804,7 +12136,14 @@
     "text": "«Velho do Restelo» tornou-se em Portugal o nome de quem se opõe a qualquer novidade. ==Nem sempre lhe fazem justiça.==",
     "note": "Luís de Camões morreu em 1580: o texto é de domínio público."
    }
-  ]
+  ],
+  "context": {
+   "date": "1572",
+   "place": "Praia do Restelo, Lisboa (cena de 1497)",
+   "work": "Os Lusíadas, canto IV, estâncias 94-104",
+   "audience": "Vasco da Gama e os marinheiros que embarcam",
+   "scene": "No dia da partida para a Índia, um velho ergue a voz entre as famílias que se despedem. A personagem é inventada: Camões mete assim, no centro da sua epopeia, a objeção mais dura à própria viagem."
+  }
  },
  {
   "id": "vieira-bom-ladrao",
@@ -11855,7 +12194,13 @@
     "text": "Mais de três séculos depois, o sermão continua a ser citado sempre que há um escândalo de corrupção.",
     "note": "António Vieira morreu em 1697: o texto é de domínio público."
    }
-  ]
+  ],
+  "context": {
+   "date": "1655",
+   "place": "Igreja da Misericórdia, Lisboa",
+   "work": "Sermão do Bom Ladrão",
+   "scene": "Vieira veio do Maranhão pedir ao rei leis contra a escravização dos índios e viu de perto como se enriquece nas colónias. Leva o assunto para o púlpito e não aponta aos pequenos culpados."
+  }
  },
  {
   "id": "antero-decadencia",
@@ -11906,7 +12251,14 @@
     "text": "Antero suicidou-se em Ponta Delgada em 1891. ==A sua conferência continua a ser um texto de referência sobre o atraso ibérico.==",
     "note": "Antero de Quental morreu em 1891: o texto é de domínio público."
    }
-  ]
+  ],
+  "context": {
+   "date": "27 de maio de 1871",
+   "place": "Casino Lisbonense, Lisboa",
+   "work": "Causas da Decadência dos Povos Peninsulares",
+   "audience": "O público das Conferências Democráticas",
+   "scene": "Antero tem 29 anos e quer abrir em Portugal um debate que a Europa já faz, no próprio ano da Comuna de Paris. Obriga a sala a olhar para trás e a procurar culpas onde costuma ver glórias."
+  }
  },
  {
   "id": "pessoa-ultimatum",
@@ -11957,7 +12309,14 @@
     "text": "O *Ultimatum* é o texto mais provocador do modernismo português.",
     "note": "Fernando Pessoa morreu em 1935: o texto é de domínio público."
    }
-  ]
+  ],
+  "context": {
+   "date": "1917",
+   "place": "Lisboa",
+   "work": "Ultimatum, revista Portugal Futurista",
+   "audience": "Os governantes e escritores da Europa em guerra",
+   "scene": "Soldados portugueses combatem na Flandres e o país vive em sobressalto. Pessoa entrega a Álvaro de Campos um manifesto aos berros, impresso numa revista de que só saiu um número."
+  }
  },
  {
   "id": "delgado-obviamente",
@@ -12008,7 +12367,14 @@
     "text": "Delgado partiu para o exílio. Em 1965 foi assassinado em Espanha por agentes da polícia política portuguesa, a PIDE.",
     "note": "Humberto Delgado morreu em 1965: cita-se apenas uma frase."
    }
-  ]
+  ],
+  "context": {
+   "date": "10 de maio de 1958",
+   "place": "Café Chave d'Ouro, Lisboa",
+   "work": "Conferência de imprensa da candidatura presidencial",
+   "audience": "Jornalistas portugueses e estrangeiros",
+   "scene": "General da Força Aérea e antigo homem do regime, Delgado abre a campanha contra o candidato de Salazar. Uma pergunta de um jornalista obriga-o a dizer o que a oposição só murmurava."
+  }
  },
  {
   "id": "maia-estado",
@@ -12016,13 +12382,13 @@
   "title": "O estado a que chegámos",
   "hand": "Salgueiro Maia, 1974",
   "hook": "De madrugada, num quartel de Santarém, um capitão de vinte e nove anos reúne os seus homens. **Não lhes dá uma ordem: pede voluntários.**",
-  "cover": "lesson_patrie",
+  "cover": "lesson_t_maia",
   "steps": [
    {
     "type": "image",
-    "asset": "lesson_patrie",
-    "alt": "Gravura: uma praça com multidão, fumo e cavaleiros",
-    "caption": "*Proclamação da pátria em perigo*, julho de 1792 · Biblioteca do Congresso. Um povo mobilizado, para ilustrar"
+    "asset": "lesson_t_maia",
+    "alt": "Fotografia em tons de sépia: o capitão Salgueiro Maia, com capacete de carrista e óculos de proteção, de pé num jipe militar aberto, diante de uma multidão.",
+    "caption": "Salgueiro Maia num desfile em Santarém, 25 de janeiro de 1975 · fotografia de Natércia Maia · CC0 · Wikimedia Commons"
    },
    {
     "type": "title",
@@ -12060,7 +12426,14 @@
     "text": "Salgueiro Maia recusou cargos e honras depois da revolução. Morreu em 1992. ==É um dos heróis mais consensuais da democracia portuguesa.==",
     "note": "Cita-se apenas um breve trecho."
    }
-  ]
+  ],
+  "context": {
+   "date": "Madrugada de 25 de abril de 1974",
+   "place": "Escola Prática de Cavalaria, Santarém",
+   "work": "Fala aos militares antes da marcha sobre Lisboa",
+   "audience": "Os militares do quartel, formados na parada",
+   "scene": "O capitão tem 29 anos e já combateu em África. Prepara-se para levar uma coluna contra o governo e quer apenas voluntários; as palavras, ditas de improviso, conhecem-se pela memória de quem lá esteve."
+  }
  },
  {
   "id": "saramago-nobel",
@@ -12115,7 +12488,14 @@
     "text": "Saramago morreu em 2010, em Lanzarote.",
     "note": "Cita-se apenas um breve trecho."
    }
-  ]
+  ],
+  "context": {
+   "date": "7 de dezembro de 1998",
+   "place": "Academia Sueca, Estocolmo",
+   "work": "Conferência Nobel",
+   "audience": "Os membros da Academia Sueca e convidados",
+   "scene": "Três dias antes de receber o prémio, o laureado apresenta-se com a conferência da tradição. Aos 76 anos, começa pela infância na Azinhaga, numa casa pobre onde quase não havia livros."
+  }
  },
  {
   "id": "quote-camoes-alma",
@@ -12157,7 +12537,13 @@
     "type": "text",
     "text": "O soneto é um dos mais recitados da língua portuguesa."
    }
-  ]
+  ],
+  "context": {
+   "date": "1595",
+   "work": "Rimas, soneto",
+   "audience": "Uma mulher amada que morreu",
+   "scene": "O soneto foi impresso quinze anos depois da morte do poeta, sem que se saiba quando o escreveu nem para quem. A tradição liga-o a um naufrágio no Oriente e a uma jovem chamada Dinamene, o que não está provado."
+  }
  },
  {
   "id": "quote-camoes-ines",
@@ -12207,7 +12593,14 @@
     "type": "text",
     "text": "Daí vem também a expressão «agora é tarde, Inês é morta»."
    }
-  ]
+  ],
+  "context": {
+   "date": "1572",
+   "place": "Coimbra (cena de 1355)",
+   "work": "Os Lusíadas, canto III, estância 120",
+   "audience": "Inês de Castro, a quem o narrador se dirige",
+   "scene": "Vasco da Gama conta a história de Portugal ao rei de Melinde e chega ao reinado de D. Afonso IV. Entre batalhas, detém-se numa mulher que vive junto ao Mondego e não sabe o que o rei decidiu."
+  }
  },
  {
   "id": "quote-campos-cartas",
@@ -12249,7 +12642,12 @@
     "type": "text",
     "text": "O poema está datado de outubro de 1935. Pessoa morreu no mês seguinte."
    }
-  ]
+  ],
+  "context": {
+   "date": "21 de outubro de 1935",
+   "work": "Todas as cartas de amor são ridículas",
+   "scene": "Pessoa tem 47 anos e escreve em nome de Álvaro de Campos, o engenheiro que envelheceu com ele. O namoro com Ofélia Queiroz ficou para trás, e o poema só será publicado depois da sua morte."
+  }
  },
  {
   "id": "quote-pessoa-lingua",
@@ -12291,7 +12689,12 @@
     "type": "text",
     "text": "A frase é hoje citada por toda a lusofonia."
    }
-  ]
+  ],
+  "context": {
+   "date": "Século XX",
+   "work": "Livro do Desassossego",
+   "scene": "Quem escreve é Bernardo Soares, um empregado de escritório que Pessoa inventou à sua semelhança. Numa página sobre o amor às palavras, confessa que a política pouco lhe diz e que uma página mal escrita o revolta."
+  }
  },
  {
   "id": "quote-garrett-ninguem",
@@ -12337,7 +12740,14 @@
     "type": "text",
     "text": "A cena é uma das mais famosas do teatro português. Garrett joga com o mito do regresso de D. Sebastião, o rei desaparecido na mesma batalha."
    }
-  ]
+  ],
+  "context": {
+   "date": "1843",
+   "place": "Lisboa",
+   "work": "Frei Luís de Sousa, ato II, cena final",
+   "audience": "Frei Jorge, que interroga o romeiro",
+   "scene": "Um peregrino chegado da Terra Santa traz um recado a D. Madalena e fica sozinho com Frei Jorge. Da resposta que der depende a honra e o futuro de uma família inteira."
+  }
  },
  {
   "id": "quote-camilo-amou",
@@ -12383,7 +12793,13 @@
     "type": "text",
     "text": "É o grande romance do amor romântico em Portugal."
    }
-  ]
+  ],
+  "context": {
+   "date": "1862",
+   "place": "Cadeia da Relação, Porto",
+   "work": "Amor de Perdição, introdução",
+   "scene": "Preso por adultério, Camilo encontra nos registos da mesma cadeia o nome de um tio, detido ali décadas antes. Copia o assento de prisão e, antes de começar o romance, conta ao leitor o destino do rapaz."
+  }
  },
  {
   "id": "quote-cesario-soturnidade",
@@ -12425,7 +12841,13 @@
     "type": "text",
     "text": "Cesário morreu de tuberculose em 1886, aos trinta e um anos. O seu *Livro* foi publicado por um amigo no ano seguinte."
    }
-  ]
+  ],
+  "context": {
+   "date": "10 de junho de 1880",
+   "place": "Porto",
+   "work": "O Sentimento dum Ocidental",
+   "scene": "O país celebra os trezentos anos da morte de Camões, e uma folha comemorativa publica este longo poema. Em vez de cantar as glórias passadas, Cesário caminha ao fim do dia pela Lisboa do seu tempo."
+  }
  },
  {
   "id": "quote-antero-mao",
@@ -12467,7 +12889,14 @@
     "type": "text",
     "text": "O soneto está nos seus *Sonetos Completos*, de 1886, entre os mais altos da língua."
    }
-  ]
+  ],
+  "context": {
+   "date": "1886",
+   "place": "Porto",
+   "work": "Sonetos Completos, «Na mão de Deus»",
+   "audience": "Dedicado a Vitória de Oliveira Martins",
+   "scene": "O antigo agitador de Coimbra e de Lisboa vive retirado em Vila do Conde, doente e longe da política. O amigo Oliveira Martins reúne os seus sonetos num volume que se lê como a história de uma consciência."
+  }
  },
  {
   "id": "quote-sacarneiro-intermedio",
@@ -12509,7 +12938,13 @@
     "type": "text",
     "text": "Em abril de 1916, Sá-Carneiro suicida-se num hotel de Paris. Pessoa escreveu mais tarde um poema em sua memória."
    }
-  ]
+  ],
+  "context": {
+   "date": "Fevereiro de 1914",
+   "place": "Lisboa",
+   "work": "«7», em Indícios de Oiro",
+   "scene": "Sá-Carneiro tem 23 anos, divide-se entre Paris e Lisboa e manda os seus versos a Pessoa, o primeiro leitor. Quatro versos sem título, só com um número, tentam dizer quem é."
+  }
  },
  {
   "id": "quote-torga-universal",
@@ -12555,7 +12990,14 @@
     "type": "text",
     "text": "Torga morreu em 1995."
    }
-  ]
+  ],
+  "context": {
+   "date": "1954",
+   "place": "Brasil",
+   "work": "Conferência reunida em Traço de União, 1955",
+   "audience": "O público brasileiro",
+   "scene": "Torga volta ao país para onde emigrara em rapaz, agora como escritor convidado. Fala de Trás-os-Montes a quem vive do outro lado do Atlântico e defende que a terra pequena pode interessar a todos."
+  }
  },
  {
   "id": "quote-sousamendes-deus",
@@ -12601,7 +13043,12 @@
     "type": "text",
     "text": "Em 1966, Israel reconhece-o como Justo entre as Nações. Em 2021, Portugal homenageia-o no Panteão Nacional."
    }
-  ]
+  ],
+  "context": {
+   "date": "Junho de 1940",
+   "place": "Consulado de Portugal, Bordéus",
+   "scene": "Com a França a cair, o cônsul tem à porta milhares de pessoas em fuga e ordens de Lisboa para recusar vistos. A frase é-lhe atribuída por familiares e testemunhas, sem documento escrito da época."
+  }
  },
  {
   "id": "quote-dinis-flores",
@@ -12643,7 +13090,13 @@
     "type": "text",
     "text": "As cantigas de amigo estão entre os primeiros grandes textos poéticos da língua portuguesa."
    }
-  ]
+  ],
+  "context": {
+   "date": "Fim do século XIII",
+   "work": "Cantiga de amigo, em galego-português",
+   "audience": "As flores do pinheiro, a quem a jovem pergunta",
+   "scene": "O rei de Portugal é também trovador e põe versos na boca de uma rapariga que espera. Estas cantigas eram feitas para ser cantadas e chegaram até nós em cancioneiros copiados mais tarde."
+  }
  },
  {
   "id": "quote-eca-falhamos",
@@ -12685,7 +13138,14 @@
     "type": "text",
     "text": "O final é uma **ironia** perfeita: a filosofia do desencanto não resiste a um transporte público."
    }
-  ]
+  ],
+  "context": {
+   "date": "1888",
+   "place": "Porto",
+   "work": "Os Maias, último capítulo",
+   "audience": "Carlos e Ega, em conversa um com o outro",
+   "scene": "Carlos regressa por uns dias a Lisboa, depois de anos a viver em Paris. Os dois amigos visitam a casa fechada do Ramalhete e comparam o que tinham prometido com o que fizeram."
+  }
  },
  {
   "id": "quote-oneill-portugal",
@@ -12727,7 +13187,13 @@
     "type": "text",
     "text": "Na publicidade, criou o slogan «Há mar e mar, há ir e voltar», para uma campanha de segurança nas praias."
    }
-  ]
+  ],
+  "context": {
+   "date": "1965",
+   "work": "Feira Cabisbaixa, «Portugal»",
+   "audience": "Portugal, tratado por tu",
+   "scene": "O'Neill ganha a vida a escrever anúncios e já foi preso pela polícia política. Num país em guerra colonial e cheio de propaganda patriótica, fala à pátria como se fala a um parente difícil."
+  }
  },
  {
   "id": "quote-alegre-resiste",
@@ -12769,7 +13235,12 @@
     "type": "text",
     "text": "Manuel Alegre voltou a Portugal depois do 25 de Abril e foi deputado durante décadas."
    }
-  ]
+  ],
+  "context": {
+   "date": "1963",
+   "work": "Trova do vento que passa",
+   "scene": "Manuel Alegre volta a Coimbra depois da guerra em Angola e da prisão. O poema passa logo à canção, na voz de Adriano Correia de Oliveira, e corre entre os estudantes que contestam a ditadura."
+  }
  },
  {
   "id": "quote-sophia-cantata",
@@ -12815,7 +13286,13 @@
     "type": "text",
     "text": "Sophia está no Panteão Nacional desde 2014."
    }
-  ]
+  ],
+  "context": {
+   "date": "Gravada em 1970",
+   "work": "Cantata da Paz",
+   "audience": "Os católicos contrários à guerra colonial",
+   "scene": "Sophia escreveu estes versos para uma vigília pela paz, e o padre Francisco Fanhais deu-lhes voz em disco. Cantados em igrejas, punham os crentes diante de uma guerra de que os jornais não podiam falar livremente."
+  }
  },
  {
   "id": "quote-salazar-sos",
@@ -12861,7 +13338,14 @@
     "type": "text",
     "text": "A expressão é hoje usada com ironia para qualquer isolamento teimoso."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 de fevereiro de 1965",
+   "place": "Lisboa",
+   "work": "Posse da Comissão Executiva da União Nacional",
+   "audience": "Os dirigentes do partido único",
+   "scene": "Aos 75 anos, o chefe do governo defende a guerra em África perante os seus. As antigas potências coloniais retiram-se do continente e Portugal perde apoios na ONU, mas ele recusa negociar."
+  }
  },
  {
   "id": "quote-eugenio-urgente",
@@ -12903,7 +13387,12 @@
     "type": "text",
     "text": "==A urgência não é política nem económica: é a do essencial.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1956",
+   "work": "Até Amanhã, «Urgentemente»",
+   "scene": "Funcionário público no Porto, Eugénio de Andrade escreve poemas breves, de palavras simples. Em plena ditadura, usa a linguagem dos avisos e dos telegramas para falar de coisas que nenhum governo decreta."
+  }
  },
  {
   "id": "quote-mendespinto-trabalhos",
@@ -12945,7 +13434,14 @@
     "type": "text",
     "text": "Hoje os historiadores reconhecem que, apesar dos exageros, muitas informações são exatas. O livro critica também a violência dos próprios portugueses."
    }
-  ]
+  ],
+  "context": {
+   "date": "1614",
+   "place": "Lisboa",
+   "work": "Peregrinação, capítulo I",
+   "audience": "Os filhos do autor, a quem deixa o relato",
+   "scene": "Já velho e instalado perto de Almada, um antigo mercador e aventureiro escreve o que viveu na Ásia. Morreu em 1583 sem ver o livro impresso, e desde o início pede ao leitor que acredite nele."
+  }
  },
  {
   "id": "quote-gama-especiaria",
@@ -12991,6 +13487,13 @@
     "type": "text",
     "text": "A frase continua a ser citada como síntese dos Descobrimentos."
    }
-  ]
+  ],
+  "context": {
+   "date": "Maio de 1498",
+   "place": "Calecute, Índia",
+   "work": "Roteiro da viagem de Vasco da Gama",
+   "audience": "Dois mouros de Túnis que falavam castelhano",
+   "scene": "A armada fundeou ao largo e manda primeiro a terra um degredado, para não arriscar a tripulação. O diálogo vem num diário de bordo atribuído a Álvaro Velho e impresso só no século XIX."
+  }
  }
 ]

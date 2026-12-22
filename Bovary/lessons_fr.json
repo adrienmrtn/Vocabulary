@@ -157,7 +157,14 @@
         "type": "text",
         "text": "Un argument pour la raison, puis un refrain pour la mémoire. C'est le refrain que le monde a retenu."
       }
-    ]
+    ],
+    "context": {
+      "date": "28 août 1963",
+      "place": "Lincoln Memorial, Washington",
+      "work": "Marche sur Washington pour l'emploi et la liberté",
+      "audience": "Environ 250 000 manifestants",
+      "scene": "Cent ans après que Lincoln a proclamé l'émancipation, les Noirs du Sud sont encore tenus à l'écart des écoles et des urnes. Le Congrès débat d'une loi sur les droits civiques, et King veut que le pays entier l'entende."
+    }
   },
   {
     "id": "anaphore",
@@ -287,7 +294,14 @@
         "type": "text",
         "text": "Une concession, un « mais », et un verbe bien choisi. ==Hugo n'a eu besoin que d'une phrase.=="
       }
-    ]
+    ],
+    "context": {
+      "date": "9 juillet 1849",
+      "place": "Assemblée législative, Palais Bourbon, Paris",
+      "work": "Débat sur l'assistance publique",
+      "audience": "Les députés de l'Assemblée législative",
+      "scene": "La Deuxième République a un peu plus d'un an, et le souvenir des ouvriers fusillés en juin 1848 est encore vif. Élu avec les voix de la droite, Hugo demande à son propre camp des lois pour les pauvres."
+    }
   },
   {
     "id": "mesquin",
@@ -427,7 +441,14 @@
         "type": "text",
         "text": "Deux minutes, dix phrases, trois mots qui changent. La prochaine fois que tu veux qu'on retienne une idée, donne-lui trois temps."
       }
-    ]
+    ],
+    "context": {
+      "date": "19 novembre 1863",
+      "place": "Cimetière militaire de Gettysburg, Pennsylvanie",
+      "work": "Inauguration du cimetière militaire",
+      "audience": "Des milliers de personnes venues sur le champ de bataille",
+      "scene": "Lincoln est président depuis deux ans et demi, et la guerre de Sécession est loin d'être finie. Il parle après l'orateur principal et doit dire aux vivants pourquoi ces soldats sont morts."
+    }
   },
   {
     "id": "laconique",
@@ -561,7 +582,14 @@
         "type": "text",
         "text": "C'est la version de Gage que le monde a gardée. Robinson avait noté des arguments. Gage a trouvé le refrain, et ==un refrain voyage plus loin qu'un raisonnement==."
       }
-    ]
+    ],
+    "context": {
+      "date": "29 mai 1851",
+      "place": "Akron, Ohio",
+      "work": "Convention pour les droits des femmes de l'Ohio",
+      "audience": "Des militantes, et des pasteurs qui les contredisent",
+      "scene": "Prédicatrice itinérante et abolitionniste, Truth vit de ses conférences et de la vente du récit de sa vie. On débat de ce dont une femme est capable, et peu de gens ici ont travaillé la terre comme elle."
+    }
   },
   {
     "id": "ostracisme",
@@ -689,7 +717,14 @@
         "type": "text",
         "text": "Deux mille ans après, on cite encore la première phrase. Pour accuser, Cicéron n'a pas décrit son adversaire : il l'a appelé par son nom."
       }
-    ]
+    ],
+    "context": {
+      "date": "8 novembre 63 av. J.-C.",
+      "place": "Temple de Jupiter Stator, Rome",
+      "work": "Première Catilinaire",
+      "audience": "Le Sénat romain, en présence de Catilina",
+      "scene": "Le consul a reçu des pouvoirs d'exception, mais il manque de preuves pour arrêter un sénateur de vieille famille. Il lui faut démasquer le conjuré avant que le soulèvement préparé en Italie n'éclate."
+    }
   },
   {
     "id": "pantagruélique",
@@ -820,7 +855,14 @@
         "type": "text",
         "text": "À Paris, au carrefour de l'Odéon, la statue de Danton porte la phrase sur son socle. Un nom dit trois fois, deux adverbes : il n'en fallait pas plus pour qu'elle tienne dans la pierre."
       }
-    ]
+    ],
+    "context": {
+      "date": "2 septembre 1792",
+      "place": "Assemblée législative, Paris",
+      "work": "Discours sur la défense de la patrie",
+      "audience": "Les députés de l'Assemblée législative",
+      "scene": "Le roi a été renversé le 10 août, et les nouveaux ministres héritent d'une invasion. Certains voudraient que le gouvernement quitte Paris ; Danton veut que chacun prenne les armes ou se rende utile."
+    }
   },
   {
     "id": "chimérique",
@@ -959,7 +1001,14 @@
         "type": "text",
         "text": "L'armée espagnole n'a jamais débarqué. La phrase, elle, est restée : la meilleure réponse à une objection, c'est de la faire soi-même."
       }
-    ]
+    ],
+    "context": {
+      "date": "Août 1588",
+      "place": "Camp de Tilbury, Essex, au bord de la Tamise",
+      "work": "Discours aux troupes de Tilbury",
+      "audience": "Les soldats anglais réunis contre l'invasion",
+      "scene": "Venue de Londres par la Tamise, Élisabeth passe en revue une armée levée à la hâte et confiée au comte de Leicester. Personne au camp ne sait encore que la flotte espagnole ne reviendra pas."
+    }
   },
   {
     "id": "palimpseste",
@@ -1094,7 +1143,14 @@
         "type": "text",
         "text": "L'esclavage sera aboli treize ans plus tard. Le discours, lui, se relit chaque été. Il tient dans un pronom."
       }
-    ]
+    ],
+    "context": {
+      "date": "5 juillet 1852",
+      "place": "Corinthian Hall, Rochester, État de New York",
+      "work": "« Que signifie le 4 Juillet pour l'esclave ? »",
+      "audience": "Environ 600 personnes, surtout des abolitionnistes",
+      "scene": "Douglass dirige son propre journal à Rochester. Depuis deux ans, une loi oblige même les États libres à livrer les esclaves en fuite, et c'est à lui que l'on demande de célébrer la liberté américaine."
+    }
   },
   {
     "id": "espiègle",
@@ -1224,7 +1280,14 @@
         "type": "text",
         "text": "Des élèves d'Albi, ce jour de 1903, attendaient un prix. Ils sont repartis avec une définition."
       }
-    ]
+    ],
+    "context": {
+      "date": "30 juillet 1903",
+      "place": "Lycée d'Albi, Tarn",
+      "work": "Discours à la jeunesse",
+      "audience": "Les élèves, leurs parents et leurs professeurs",
+      "scene": "Jaurès est l'une des grandes voix du socialisme français et retrouve le lycée de ses débuts. Le pays reste divisé par l'affaire Dreyfus, et ces garçons seront peut-être un jour envoyés à la guerre."
+    }
   },
   {
     "id": "capharnaüm",
@@ -1355,7 +1418,14 @@
         "type": "text",
         "text": "Mais la leçon de style demeure. Quand ce qu'on a à dire est assez lourd, les phrases courtes suffisent. Les relier, ce serait déjà plaider."
       }
-    ]
+    ],
+    "context": {
+      "date": "5 octobre 1877",
+      "place": "Monts Bear Paw, territoire du Montana",
+      "work": "Message de reddition à l'armée des États-Unis",
+      "audience": "Le général Howard et le colonel Miles",
+      "scene": "Joseph a perdu dans les combats son frère Ollokot et plusieurs autres chefs. Certains espèrent encore se glisser jusqu'au Canada ; lui doit décider pour ceux qui ne peuvent plus marcher."
+    }
   },
   {
     "id": "mélancolie",
@@ -1481,7 +1551,13 @@
         "type": "text",
         "text": "Il a tenu sa promesse à la lettre : il n'a fait que louer Brutus. Quand on répète un éloge devant des faits qui le contredisent, on n'a plus besoin d'accuser."
       }
-    ]
+    ],
+    "context": {
+      "date": "1599",
+      "work": "Shakespeare, Jules César, acte III, scène 2",
+      "audience": "Dans la pièce, les citoyens de Rome réunis au Forum",
+      "scene": "Antoine se tient près du corps de César, devant une foule que l'autre camp vient de gagner à sa cause. Il est seul, surveillé, et un mot de trop pourrait lui coûter la vie."
+    }
   },
   {
     "id": "candide",
@@ -3407,7 +3483,14 @@
         "type": "text",
         "text": "L'été suivant, la peste entre dans Athènes. Périclès meurt en 429, et la cité qu'il donnait en modèle finira par perdre la guerre. La phrase sur les tombeaux n'avait pas besoin d'elle pour durer."
       }
-    ]
+    ],
+    "context": {
+      "date": "Hiver 431-430 av. J.-C.",
+      "place": "Cimetière public, hors des murs d'Athènes",
+      "work": "Thucydide, La Guerre du Péloponnèse, II, 35-46",
+      "audience": "Les Athéniens, des étrangers, les familles des morts",
+      "scene": "Périclès est l'homme le plus écouté de la cité, et cette guerre est en grande partie sa politique. Devant les parents, les veuves et les enfants de ceux qu'elle a tués, il doit convaincre de continuer."
+    }
   },
   {
     "id": "corroborer",
@@ -3966,7 +4049,14 @@
         "type": "text",
         "text": "Platon était dans la salle, le texte le dit deux fois. Mais il écrit après coup, et Xénophon, autre élève, a laissé une *Apologie* bien différente. Le Socrate qui parle ici est celui de Platon, sans qu'on puisse démêler la part de chacun."
       }
-    ]
+    ],
+    "context": {
+      "date": "399 av. J.-C.",
+      "place": "Tribunal du peuple, Athènes",
+      "work": "Platon, Apologie de Socrate",
+      "audience": "Environ 500 jurés",
+      "scene": "Athènes a perdu la guerre et subi une oligarchie sanglante, où figuraient d'anciens proches de Socrate. Le philosophe se défend lui-même, sans avocat, et sa vie dépend du vote."
+    }
   },
   {
     "id": "atavisme",
@@ -4533,7 +4623,14 @@
         "quote": "« La femme a le droit de monter sur l'échafaud ; elle doit avoir également celui de monter à la tribune. »",
         "text": "Olympe de Gouges, *Déclaration des droits de la femme et de la citoyenne*, 1791. Dix-huit siècles plus tard, le même argument : qui partage les peines doit partager le reste."
       }
-    ]
+    ],
+    "context": {
+      "date": "42 av. J.-C.",
+      "place": "Tribune des triumvirs, Forum, Rome",
+      "work": "Rapporté par Appien, Guerres civiles, IV, 32-33",
+      "audience": "Octave, Antoine, Lépide et la foule",
+      "scene": "Beaucoup de ces femmes ont perdu un mari, un père ou un fils dans les proscriptions. Aucun homme n'a osé plaider pour elles, et c'est une fille d'orateur qui affronte en public les maîtres de Rome."
+    }
   },
   {
     "id": "superfétatoire",
@@ -5088,7 +5185,14 @@
         "type": "text",
         "text": "Sur cette plage, personne n'a sans doute prononcé ces phrases. Elles résument pourtant si bien la situation d'une armée débarquée qu'on ne sait plus raconter la traversée sans elles."
       }
-    ]
+    ],
+    "context": {
+      "date": "711",
+      "place": "Sud de l'Espagne",
+      "work": "Rapporté par al-Maqqari, vers 1630",
+      "audience": "Les soldats de Tariq, berbères pour la plupart",
+      "scene": "Selon la tradition, le général parle juste avant d'affronter le roi des Wisigoths, dans un pays que ses hommes ne connaissent pas. Le discours lui est attribué : il a été écrit bien après la conquête."
+    }
   },
   {
     "id": "récalcitrant",
@@ -5643,7 +5747,14 @@
         "type": "text",
         "text": "Reste la formule gravée sur les monuments : *Hier stehe ich, ich kann nicht anders*, « Me voici, je ne puis autrement ». Elle manque dans les notes prises à la séance et n'apparaît que dans la version imprimée peu après à Wittenberg. La légende a gardé la pose et laissé de côté la méthode."
       }
-    ]
+    ],
+    "context": {
+      "date": "18 avril 1521",
+      "place": "Palais épiscopal, Worms, sur le Rhin",
+      "work": "Réponse à la diète de Worms",
+      "audience": "L'empereur Charles Quint et les princes de l'Empire",
+      "scene": "Luther n'a eu qu'une nuit pour se préparer. Un siècle plus tôt, Jan Hus avait lui aussi reçu un sauf-conduit, et il avait fini sur le bûcher : chacun, dans la salle, s'en souvient."
+    }
   },
   {
     "id": "zélateur",
@@ -6214,7 +6325,14 @@
         "type": "text",
         "text": "En 1668, La Fontaine donnera la règle du genre en un vers : « Je me sers d'animaux pour instruire les hommes. » Les colons du Maranhão, eux, avaient très bien compris la leçon. En 1661, ils chassèrent Vieira de la colonie."
       }
-    ]
+    ],
+    "context": {
+      "date": "13 juin 1654",
+      "place": "São Luís do Maranhão, Brésil",
+      "work": "Sermon de saint Antoine aux poissons",
+      "audience": "Les colons portugais de la ville",
+      "scene": "Missionnaire et prédicateur célèbre à la cour de Lisbonne, Vieira parle devant des hommes qui vivent du travail forcé des Indiens. Il ne peut les attaquer de front sans risquer d'être chassé."
+    }
   },
   {
     "id": "acerbe",
@@ -6780,7 +6898,14 @@
         "type": "text",
         "text": "La résolution passe de justesse. Moins de quatre semaines plus tard, le 19 avril, les premiers coups de feu éclatent à Lexington. La phrase est peut-être de Wirt ; l'alternative, elle, avait fait son travail dès 1775."
       }
-    ]
+    ],
+    "context": {
+      "date": "23 mars 1775",
+      "place": "Église St. John, Richmond, Virginie",
+      "work": "Discours à la deuxième convention de Virginie",
+      "audience": "Les délégués de Virginie, dont George Washington",
+      "scene": "Henry défend une motion pour lever une milice. Les troupes britanniques occupent déjà Boston, et bien des délégués attendent encore que le roi réponde à leurs pétitions."
+    }
   },
   {
     "id": "truculent",
@@ -7337,7 +7462,14 @@
         "type": "text",
         "text": "La phrase ne laissait au roi que deux gestes : céder, ou faire charger des députés sans armes. Le 27 juin, il cède. Un siècle plus tard, la République coule la scène en bronze pour le Palais-Bourbon ; Dalou y a mis les visages, mais les mots exacts ne sont nulle part."
       }
-    ]
+    ],
+    "context": {
+      "date": "23 juin 1789",
+      "place": "Salle des Menus-Plaisirs, Versailles",
+      "work": "Réponse au marquis de Dreux-Brézé",
+      "audience": "L'envoyé du roi et les députés du tiers état",
+      "scene": "Mirabeau est un noble à la réputation sulfureuse, connu pour ses dettes, ses prisons et ses pamphlets. Rester assis est désormais une désobéissance ouverte, et nul ne sait si la troupe va entrer."
+    }
   },
   {
     "id": "blême",
@@ -7907,7 +8039,14 @@
         "type": "text",
         "text": "La France a aboli la peine de mort le 9 octobre 1981. L'argument du vainqueur et de l'enfant avait attendu cent quatre-vingt-dix ans qu'une assemblée l'écoute jusqu'au bout."
       }
-    ]
+    ],
+    "context": {
+      "date": "30 mai 1791",
+      "place": "Assemblée constituante, Paris",
+      "work": "Débat sur le Code pénal",
+      "audience": "Les députés de l'Assemblée constituante",
+      "scene": "Jeune avocat d'Arras, Robespierre est alors plus connu pour ses principes que pour son pouvoir. Les députés choisissent les châtiments que la France nouvelle gardera de l'ancienne monarchie."
+    }
   },
   {
     "id": "oisif",
@@ -8477,7 +8616,14 @@
         "type": "text",
         "text": "Ces adieux n'en étaient pas tout à fait. Le 1er mars 1815, moins d'un an plus tard, Napoléon débarque à Golfe-Juan, et la Garde reprend sa place derrière lui."
       }
-    ]
+    ],
+    "context": {
+      "date": "20 avril 1814",
+      "place": "Cour du Cheval-Blanc, château de Fontainebleau",
+      "work": "Adieux à la Vieille Garde",
+      "audience": "Les soldats de la Vieille Garde",
+      "scene": "Ses maréchaux ont refusé de poursuivre la guerre, et Louis XVIII va monter sur le trône. L'empereur déchu part pour l'exil, et ces hommes sont les dernières troupes qui l'entourent."
+    }
   },
   {
     "id": "sagace",
@@ -9040,7 +9186,14 @@
         "type": "text",
         "text": "C'est la force d'une sentence, et son danger pour qui la forge. Elle ne porte ni nom ni date, donc elle vaut pour tous. Celle d'Angostura continue de juger Bolívar."
       }
-    ]
+    ],
+    "context": {
+      "date": "15 février 1819",
+      "place": "Angostura (aujourd'hui Ciudad Bolívar), Venezuela",
+      "work": "Discours au congrès d'Angostura",
+      "audience": "Les députés du congrès",
+      "scene": "Bolívar combat l'Espagne depuis des années et a déjà vu deux républiques s'effondrer. Avant même d'avoir gagné la guerre, il veut décider comment un peuple à peine sorti de la colonie peut se gouverner."
+    }
   },
   {
     "id": "tressaillir",
@@ -9596,7 +9749,14 @@
         "type": "text",
         "text": "En mai 1940, Churchill dira aux Communes qu'il n'a rien à offrir que « du sang, du labeur, des larmes et de la sueur ». Le moule est le même : une offre, puis des noms nus."
       }
-    ]
+    ],
+    "context": {
+      "date": "2 juillet 1849",
+      "place": "Place Saint-Pierre, Rome",
+      "work": "Appel aux volontaires avant le départ de Rome",
+      "audience": "Des soldats et des habitants de la République romaine",
+      "scene": "Garibaldi a tenu les remparts pendant des semaines contre une armée mieux équipée, et perdu beaucoup de ses officiers. La ville va se rendre ; lui veut porter la guerre dans les campagnes."
+    }
   },
   {
     "id": "tergiverser",
@@ -10143,7 +10303,14 @@
         "type": "text",
         "text": "Sur la photographie de 1864, il a les paupières closes et ne dit rien. C'est le document le plus fidèle qu'on ait de lui : un homme présent, dont les mots appartiennent à d'autres."
       }
-    ]
+    ],
+    "context": {
+      "date": "1854",
+      "place": "Seattle, territoire de Washington",
+      "work": "Discours rapporté par Henry Smith en 1887",
+      "audience": "Le gouverneur Isaac Stevens, entre autres",
+      "scene": "Le gouverneur prépare les traités qui prendront leurs terres aux peuples du Puget Sound, et un vieux chef lui répond. La phrase célèbre, elle, vient d'un film des années 1970 et lui est attribuée à tort."
+    }
   },
   {
     "id": "hautain",
@@ -10677,7 +10844,14 @@
         "type": "text",
         "text": "Il faudra donc écrire cette ligne noir sur blanc. Le dix-neuvième amendement le fait en 1920, quatorze ans après la mort de Susan B. Anthony."
       }
-    ]
+    ],
+    "context": {
+      "date": "1873, avant son procès de juin",
+      "place": "Comtés de Monroe et d'Ontario, État de New York",
+      "work": "« Est-ce un crime, pour un citoyen américain, de voter ? »",
+      "audience": "Les habitants, dont ses futurs jurés possibles",
+      "scene": "À cinquante-trois ans, Anthony milite depuis une vingtaine d'années pour le vote des femmes. Elle risque une amende ou la prison, et se sert de l'attente pour plaider sa cause ville après ville."
+    }
   },
   {
     "id": "ineffable",
@@ -11231,7 +11405,14 @@
         "type": "text",
         "text": "Victor Hugo lui a dédié un poème daté de ce mois de décembre. Il s'intitule *Viro Major*, en latin : plus grande qu'un homme."
       }
-    ]
+    ],
+    "context": {
+      "date": "16 décembre 1871",
+      "place": "Sixième conseil de guerre, Versailles",
+      "work": "Procès de Louise Michel, Gazette des tribunaux",
+      "audience": "Un tribunal d'officiers",
+      "scene": "Des milliers de communards passent devant la justice militaire, et plusieurs ont déjà été exécutés. Louise Michel refuse qu'un avocat plaide pour elle, alors qu'elle risque la peine capitale."
+    }
   },
   {
     "id": "déréliction",
@@ -11786,7 +11967,14 @@
         "type": "text",
         "text": "Deux jours plus tard, le jury le condamne au maximum : un an de prison et trois mille francs d'amende. En 1906, la Cour de cassation innocente Dreyfus. Zola est mort depuis quatre ans, et ses œuvres n'ont pas péri."
       }
-    ]
+    ],
+    "context": {
+      "date": "21 février 1898",
+      "place": "Cour d'assises, Palais de justice, Paris",
+      "work": "Déclaration au jury",
+      "audience": "Les douze jurés et une salle comble",
+      "scene": "Zola est le romancier le plus connu de France, et des manifestants crient à mort devant le Palais. Le capitaine Dreyfus, condamné pour trahison en 1894, est toujours détenu à l'île du Diable."
+    }
   },
   {
     "id": "outrecuidance",
@@ -12332,7 +12520,14 @@
         "type": "text",
         "text": "La conférence a perdu son titre. Le paragraphe en a gagné un, *The Man in the Arena*, que Roosevelt ne lui a jamais donné. En 1974, Richard Nixon le cite le soir où il annonce sa démission."
       }
-    ]
+    ],
+    "context": {
+      "date": "23 avril 1910",
+      "place": "La Sorbonne, Paris",
+      "work": "« Citizenship in a Republic »",
+      "audience": "Des professeurs, des étudiants et des invités",
+      "scene": "Roosevelt n'exerce plus aucune fonction et fait le tour des capitales européennes. L'ancien président d'une grande république vient dire à une autre ce qu'elle doit attendre de ses citoyens."
+    }
   },
   {
     "id": "vilipender",
@@ -12897,7 +13092,14 @@
         "type": "text",
         "text": "En 1918, les Britanniques de plus de trente ans obtiennent le droit de vote, sous conditions. L'égalité complète avec les hommes devient loi le 2 juillet 1928. Emmeline Pankhurst est morte le 14 juin, dix-huit jours trop tôt pour la voir."
       }
-    ]
+    ],
+    "context": {
+      "date": "13 novembre 1913",
+      "place": "Parsons Theatre, Hartford, Connecticut",
+      "work": "« Freedom or Death »",
+      "audience": "Un public américain, invité par les suffragistes locales",
+      "scene": "Pankhurst dirige l'aile la plus combative des suffragettes britanniques et vient recueillir des fonds. Elle doit expliquer à un public bienveillant pourquoi des femmes respectables brisent des vitrines."
+    }
   },
   {
     "id": "félicité",
@@ -13469,7 +13671,14 @@
         "quote": "« Vencer no es convencer. »",
         "text": "« Vaincre n'est pas convaincre. » Lettre d'Unamuno à un ami, décembre 1936 : c'est ainsi qu'il résume lui-même ce qu'il a dit. La phrase célèbre est peut-être refaite, les deux mots sont de lui."
       }
-    ]
+    ],
+    "context": {
+      "date": "12 octobre 1936",
+      "place": "Grand amphithéâtre, université de Salamanque",
+      "work": "Cérémonie du « Jour de la Race »",
+      "audience": "Officiers, clergé, professeurs et l'épouse de Franco",
+      "scene": "Unamuno est l'un des plus grands écrivains d'Espagne. Dans une salle pleine d'hommes en armes, il contredit les orateurs de la journée ; ses paroles ne sont connues que par des récits postérieurs."
+    }
   },
   {
     "id": "rancune",
@@ -13878,7 +14087,14 @@
         "type": "text",
         "text": "Le terrain où il a parlé a changé de nom. Il s'appelle aujourd'hui *August Kranti Maidan*, l'esplanade de la Révolution d'août."
       }
-    ]
+    ],
+    "context": {
+      "date": "8 août 1942",
+      "place": "Gowalia Tank Maidan, Bombay",
+      "work": "Discours « Quit India »",
+      "audience": "Le comité du parti du Congrès et une foule nombreuse",
+      "scene": "Gandhi mène des campagnes de désobéissance civile depuis plus de vingt ans. Il en lance une nouvelle en pleine guerre mondiale, contre un empire qui se bat pour sa survie, et s'attend à être arrêté."
+    }
   },
   {
     "id": "quote-caesar-veni",
@@ -13933,7 +14149,14 @@
         "type": "text",
         "text": "La prochaine fois que vous annoncez une réussite, essayez trois verbes courts et pas de « et ». Votre auditoire fera le reste."
       }
-    ]
+    ],
+    "context": {
+      "date": "47 av. J.-C.",
+      "place": "Zéla, dans le Pont (aujourd'hui Zile, Turquie)",
+      "work": "Rapporté par Plutarque, Vie de César, 50",
+      "audience": "Un ami resté à Rome",
+      "scene": "César revient d'Égypte, où il a laissé Cléopâtre sur le trône. Ses adversaires de la guerre civile ne sont pas tous vaincus, et il tient à ce que Rome sache à quelle vitesse il l'emporte."
+    }
   },
   {
     "id": "quote-horace-carpe",
@@ -13984,7 +14207,14 @@
         "type": "text",
         "text": "Carpe diem n'est donc pas un appel à se précipiter. C'est le conseil de cesser de lire l'avenir, et de voir ce qui est devant soi, tant que c'est la saison."
       }
-    ]
+    ],
+    "context": {
+      "date": "23 av. J.-C.",
+      "place": "Rome",
+      "work": "Odes, I, 11",
+      "audience": "Leuconoé, une jeune femme",
+      "scene": "Horace a combattu dans le camp des vaincus pendant les guerres civiles, avant de trouver la paix sous Auguste et une maison en Sabine. Il sait qu'une vie bascule vite, et le dit autour d'une coupe."
+    }
   },
   {
     "id": "quote-descartes-cogito",
@@ -14033,7 +14263,13 @@
         "type": "text",
         "text": "Descartes tente ensuite de rebâtir tout le savoir sur cette seule certitude. Beaucoup jugent que la reconstruction échoue. Le point de départ, lui, n'a jamais été oublié."
       }
-    ]
+    ],
+    "context": {
+      "date": "1637",
+      "place": "Leyde, Pays-Bas",
+      "work": "Discours de la méthode, quatrième partie",
+      "scene": "Descartes s'est installé en Hollande pour travailler en paix. Galilée a été condamné quatre ans plus tôt, et le livre paraît sans nom d'auteur sur la page de titre."
+    }
   },
   {
     "id": "quote-hamlet-be",
@@ -14084,7 +14320,12 @@
         "type": "text",
         "text": "Quatre siècles plus tard, « être ou ne pas être » sert pour tout choix difficile. Dans la pièce, c'est le plus difficile de tous."
       }
-    ]
+    ],
+    "context": {
+      "date": "Vers 1600",
+      "work": "Hamlet, acte III, scène 1",
+      "scene": "Le nouveau roi et son conseiller Polonius, cachés tout près, épient le prince pour savoir s'il est vraiment fou. On a placé Ophélie sur son passage. Hamlet, lui, se croit seul."
+    }
   },
   {
     "id": "quote-pascal-heart",
@@ -14133,7 +14374,13 @@
         "type": "text",
         "text": "Pour Pascal, le cœur saisit ce que les preuves n'atteignent pas : les premiers principes, et Dieu. Les lettres d'amour ont emprunté la phrase plus tard. Elle leur va bien, mais elle parlait de la foi."
       }
-    ]
+    ],
+    "context": {
+      "date": "1670, huit ans après sa mort",
+      "place": "Paris",
+      "work": "Pensées",
+      "scene": "Depuis une nuit de ferveur, en 1654, Pascal consacre à la foi le meilleur de ses forces. Il veut répondre aux libertins de son temps, que la géométrie seule ne conduira pas à Dieu."
+    }
   },
   {
     "id": "quote-voltaire-garden",
@@ -14182,7 +14429,13 @@
         "type": "text",
         "text": "Le jardin, c'est tout ce qui est à portée de main : son travail, son petit monde, rendu un peu meilleur chaque jour. Après tout un livre de grandes théories, Voltaire finit sur une bêche."
       }
-    ]
+    ],
+    "context": {
+      "date": "1759",
+      "place": "Genève",
+      "work": "Candide, chapitre 30",
+      "scene": "À plus de soixante ans, Voltaire vient de s'établir près de la frontière suisse, hors de portée de Paris. Le livre sort sans son nom, est vite interdit, et se vend dans toute l'Europe."
+    }
   },
   {
     "id": "quote-rousseau-chains",
@@ -14230,7 +14483,13 @@
         "type": "text",
         "text": "La même année, Genève fait brûler le livre, et Paris l'interdit. Une génération plus tard, les révolutionnaires de 1789 le citent sans relâche."
       }
-    ]
+    ],
+    "context": {
+      "date": "1762",
+      "place": "Amsterdam",
+      "work": "Du contrat social, livre I, chapitre 1",
+      "scene": "Fils d'horloger, Rousseau signe « citoyen de Genève » dans une Europe de rois. Quelques semaines plus tard, un ordre d'arrestation l'oblige à fuir la France, surtout à cause de son autre livre, l'Émile."
+    }
   },
   {
     "id": "quote-flaubert-bovary",
@@ -14279,7 +14538,12 @@
         "type": "text",
         "text": "Une citation célèbre dont on ne retrouve pas la source chez son auteur est dite **apocryphe**. À retenir : les mots les plus répétés ne sont pas toujours les plus sûrs."
       }
-    ]
+    ],
+    "context": {
+      "date": "1909, première trace imprimée",
+      "work": "Rapporté par René Descharmes, étude sur Flaubert",
+      "scene": "Une romancière aurait demandé à Flaubert quel était son modèle. La réponse n'est imprimée que près de trente ans après la mort de l'écrivain, par ouï-dire : elle reste une attribution sans preuve."
+    }
   },
   {
     "id": "quote-twain-death",
@@ -14329,7 +14593,14 @@
         "type": "text",
         "text": "Répétée depuis plus d'un siècle, la phrase a enflé : on dit aujourd'hui « grandement exagérée ». Ce mot de trop gâche un peu la blague. Plus le mot est petit, plus on rit."
       }
-    ]
+    ],
+    "context": {
+      "date": "1897",
+      "place": "Londres",
+      "work": "Billet publié par le New York Journal",
+      "audience": "Un reporter du New York Journal",
+      "scene": "Ruiné par de mauvais placements, Twain a fait le tour du monde en conférencier pour payer ses dettes. Il porte le deuil de sa fille Susy quand la presse américaine s'inquiète de sa propre santé."
+    }
   },
   {
     "id": "quote-kipling-if",
@@ -14379,7 +14650,14 @@
         "type": "text",
         "text": "Voilà pourquoi ces vers sont accrochés là où les joueurs entrent pour gagner ou perdre : le même calme, quel que soit celui des deux qui les attend sur le court."
       }
-    ]
+    ],
+    "context": {
+      "date": "1910",
+      "place": "Londres",
+      "work": "« If— », dans Rewards and Fairies",
+      "audience": "Un fils, dans le poème",
+      "scene": "Prix Nobel trois ans plus tôt, Kipling est l'un des auteurs les plus lus de l'Empire britannique. Son fils John, qui a treize ans, sera tué à la guerre cinq ans plus tard."
+    }
   },
   {
     "id": "quote-wittgenstein-silence",
@@ -14429,7 +14707,12 @@
         "type": "text",
         "text": "Des années plus tard, il rejettera une grande partie du livre. La dernière phrase a survécu aux doutes : on la cite chaque fois que les mots ne suffisent plus."
       }
-    ]
+    ],
+    "context": {
+      "date": "1921",
+      "work": "Tractatus logico-philosophicus, proposition 7",
+      "scene": "Wittgenstein croit avoir réglé une fois pour toutes les problèmes de la philosophie. Les éditeurs hésitent devant ce petit livre étrange, et l'auteur est parti enseigner dans une école de village en Autriche."
+    }
   },
   {
     "id": "quote-camus-sisyphus",
@@ -14478,7 +14761,13 @@
         "type": "text",
         "text": "Camus ne dit pas que le rocher est léger. Il dit que le sens n'est pas au sommet : il est dans l'effort. Quinze ans plus tard, il reçoit le prix Nobel de littérature."
       }
-    ]
+    ],
+    "context": {
+      "date": "1942",
+      "place": "Paris",
+      "work": "Le Mythe de Sisyphe",
+      "scene": "Né pauvre en Algérie, atteint de tuberculose, Camus est presque inconnu quand il arrive en métropole. L'Étranger paraît la même année : l'essai pose en idées la question que le roman met en scène."
+    }
   },
   {
     "id": "quote-sartre-hell",
@@ -14526,7 +14815,13 @@
         "type": "text",
         "text": "Autrement dit, l'enfer, ce ne sont pas les autres eux-mêmes. C'est de dépendre entièrement de leur regard."
       }
-    ]
+    ],
+    "context": {
+      "date": "27 mai 1944 (première représentation)",
+      "place": "Théâtre du Vieux-Colombier, Paris",
+      "work": "Huis clos, scène 5",
+      "scene": "Paris est encore occupé, et les théâtres jouent sous la censure et le couvre-feu. Sartre, philosophe et professeur, a écrit une pièce brève, en un seul décor, pour une poignée d'acteurs."
+    }
   },
   {
     "id": "quote-beauvoir-woman",
@@ -14571,7 +14866,13 @@
         "type": "text",
         "text": "Le livre se vend vite, fait scandale, et est mis à l'index par le Vatican. Il devient l'un des textes fondateurs du féminisme moderne."
       }
-    ]
+    ],
+    "context": {
+      "date": "1949",
+      "place": "Paris",
+      "work": "Le Deuxième Sexe, tome II",
+      "scene": "Les Françaises votent depuis quatre ans à peine, et une épouse a toujours besoin de l'accord de son mari pour travailler. Beauvoir demande pourquoi la moitié de l'humanité est définie comme « l'Autre »."
+    }
   },
   {
     "id": "quote-delphi-know",
@@ -14617,7 +14918,13 @@
         "type": "text",
         "text": "Deux mots, un verbe et son complément : une **maxime** réduite à l'essentiel. Plus la phrase est courte, plus on s'est disputé sur ce qu'elle veut dire."
       }
-    ]
+    ],
+    "context": {
+      "place": "Temple d'Apollon, Delphes, Grèce",
+      "work": "Inscription, rapportée notamment par Pausanias",
+      "audience": "Les pèlerins venus consulter l'oracle",
+      "scene": "Cités et rois envoient ici des ambassadeurs avant toute grande décision, avec des offrandes et une question pour le dieu. Nul ne sait qui a composé l'inscription ; les Grecs eux-mêmes en discutaient."
+    }
   },
   {
     "id": "quote-lafontaine-loup",
@@ -14671,7 +14978,13 @@
         "type": "text",
         "text": "Quand quelqu'un gagne un débat par la force, cette fable vous donne la phrase exacte pour le dire."
       }
-    ]
+    ],
+    "context": {
+      "date": "1668",
+      "place": "Paris",
+      "work": "Fables, livre I, fable 10",
+      "scene": "La Fontaine a perdu son protecteur, le surintendant Fouquet, que Louis XIV a fait arrêter puis enfermer à vie. Sous couvert d'instruire un prince encore enfant, il parle aussi du pouvoir."
+    }
   },
   {
     "id": "quote-corneille-hais",
@@ -14725,7 +15038,14 @@
         "type": "text",
         "text": "La prochaine fois qu'un compliment vous semble trop fort, essayez la litote : « ce n'est pas mal du tout »."
       }
-    ]
+    ],
+    "context": {
+      "date": "1637",
+      "place": "Théâtre du Marais, Paris",
+      "work": "Le Cid, acte III, scène 4",
+      "audience": "Dans la pièce, Rodrigue",
+      "scene": "La nuit tombe sur la maison en deuil, et Rodrigue s'y présente encore couvert du sang du comte. Chimène vient de réclamer justice au roi ; la voilà face à celui qu'elle poursuit."
+    }
   },
   {
     "id": "quote-boileau-concoit",
@@ -14779,7 +15099,14 @@
         "type": "text",
         "text": "Si vous n'arrivez pas à écrire une phrase, ce n'est souvent pas la phrase le problème. C'est l'idée qu'il faut éclaircir."
       }
-    ]
+    ],
+    "context": {
+      "date": "1674",
+      "place": "Paris",
+      "work": "L'Art poétique, chant I",
+      "audience": "Ceux qui veulent écrire",
+      "scene": "Boileau s'est fait craindre par ses Satires, où il raille les auteurs à la mode. Ami de Racine et de Molière, il met en vers ce que cette génération attend d'un bon écrivain : du travail et de la mesure."
+    }
   },
   {
     "id": "quote-moliere-manger",
@@ -14833,7 +15160,14 @@
         "type": "text",
         "text": "Pour qu'une idée frappe, essayez de la dire dans les deux sens. Le chiasme fait le travail."
       }
-    ]
+    ],
+    "context": {
+      "date": "9 septembre 1668 (première représentation)",
+      "place": "Théâtre du Palais-Royal, Paris",
+      "work": "L'Avare, acte III, scène 1",
+      "audience": "Dans la pièce, Harpagon et maître Jacques, son cuisinier",
+      "scene": "Valère n'est intendant que pour rester près d'Élise, la fille de la maison, qu'il aime en secret. Il approuve donc toutes les manies du père, au grand dépit du cuisinier, qui voudrait servir un vrai repas."
+    }
   },
   {
     "id": "quote-montaigne-lui",
@@ -14886,7 +15220,13 @@
         "type": "text",
         "text": "Quand on vous demande pourquoi vous aimez quelqu'un, la réponse la plus vraie est parfois la plus courte."
       }
-    ]
+    ],
+    "context": {
+      "date": "Ajout manuscrit après 1588, publié en 1595",
+      "place": "Château de Montaigne, Périgord",
+      "work": "Essais, livre I, chapitre 28, « De l'amitié »",
+      "scene": "Retiré dans la tour de son château, Montaigne vit parmi ses livres, dont ceux que La Boétie lui a légués. La phrase manque dans l'édition de 1580 : il l'écrit bien plus tard, à la main, dans la marge."
+    }
   },
   {
     "id": "quote-lavoisier-transforme",
@@ -14940,7 +15280,13 @@
         "type": "text",
         "text": "Une loi bien résumée voyage plus loin que la loi bien écrite. Méfiez-vous seulement de l'attribution."
       }
-    ]
+    ],
+    "context": {
+      "date": "1789",
+      "place": "Paris",
+      "work": "Traité élémentaire de chimie, chapitre XIII",
+      "scene": "Lavoisier, aidé de sa femme Marie-Anne, dote la chimie d'un langage neuf et d'une balance précise. La phrase qu'on lui prête résume un passage sur la fermentation ; il ne l'a pas écrite sous cette forme."
+    }
   },
   {
     "id": "quote-zola-jaccuse",
@@ -14994,7 +15340,14 @@
         "type": "text",
         "text": "Quand vous voulez dénoncer, nommez précisément. L'anaphore donne la force, les noms donnent le courage."
       }
-    ]
+    ],
+    "context": {
+      "date": "13 janvier 1898",
+      "place": "Paris",
+      "work": "Lettre au président de la République, L'Aurore",
+      "audience": "Félix Faure, président de la République",
+      "scene": "L'avant-veille, un conseil de guerre a innocenté Esterhazy en quelques minutes, et la vérité semble enterrée. Zola a la gloire et l'aisance, et met les deux en jeu à la une d'un quotidien."
+    }
   },
   {
     "id": "quote-degaulle-guerre",
@@ -15048,7 +15401,14 @@
         "type": "text",
         "text": "Pour remettre du courage, changez d'échelle : la défaite d'aujourd'hui n'est qu'une partie de l'histoire."
       }
-    ]
+    ],
+    "context": {
+      "date": "Août 1940",
+      "place": "Londres",
+      "work": "Affiche « À tous les Français »",
+      "audience": "Les Français réfugiés en Grande-Bretagne",
+      "scene": "De Gaulle n'a autour de lui que quelques milliers de volontaires, et Vichy vient de le condamner à mort par contumace. Il lui faut recruter, sur les murs d'une ville qui attend les bombes."
+    }
   },
   {
     "id": "quote-danton-audace",
@@ -15102,7 +15462,14 @@
         "type": "text",
         "text": "Pour pousser à l'action, répétez un mot clé en faisant grandir ce qui l'entoure."
       }
-    ]
+    ],
+    "context": {
+      "date": "2 septembre 1792",
+      "place": "Assemblée législative, Paris",
+      "work": "Discours sur la défense de la patrie",
+      "audience": "Les députés de l'Assemblée législative",
+      "scene": "Avocat devenu tribun des quartiers populaires, Danton est l'homme fort du gouvernement né de la chute du roi. Paris craint l'arrivée de l'ennemi, et il faut en quelques heures lever des volontaires."
+    }
   },
   {
     "id": "quote-saintexupery-coeur",
@@ -15156,7 +15523,14 @@
         "type": "text",
         "text": "Quand une chose compte pour vous, demandez-vous ce qui la rend unique et que personne d'autre ne voit."
       }
-    ]
+    ],
+    "context": {
+      "date": "1943",
+      "place": "New York",
+      "work": "Le Petit Prince, chapitre XXI",
+      "audience": "Dans le conte, le petit prince",
+      "scene": "Arrivé aux États-Unis après la défaite de 1940, Saint-Exupéry s'impatiente de reprendre les armes. Il repart comme pilote peu après la parution, et disparaît en mer en juillet 1944."
+    }
   },
   {
     "id": "quote-lamartine-seul",
@@ -15210,7 +15584,13 @@
         "type": "text",
         "text": "Pour exprimer un manque, opposez le petit et le tout. C'est souvent plus juste que les grands mots."
       }
-    ]
+    ],
+    "context": {
+      "date": "1820",
+      "place": "Paris",
+      "work": "« L'Isolement », dans Méditations poétiques",
+      "scene": "Lamartine a vingt-neuf ans et n'a encore presque rien publié. Il écrit ce poème dans sa maison de Milly, en Bourgogne, où tout lui est familier, l'année qui suit la mort de celle qu'il aimait."
+    }
   },
   {
     "id": "quote-racine-serpents",
@@ -15264,7 +15644,14 @@
         "type": "text",
         "text": "Quand vous écrivez, lisez à voix haute. Le son des mots peut porter le sens autant que leur définition."
       }
-    ]
+    ],
+    "context": {
+      "date": "17 novembre 1667 (première représentation)",
+      "place": "Le Louvre, Paris",
+      "work": "Andromaque, acte V, scène 5",
+      "audience": "Louis XIV et la cour",
+      "scene": "La guerre de Troie est finie, mais ses survivants se déchirent encore. Oreste, envoyé des Grecs, apprend que celle qu'il aime vient de se tuer sur le corps d'un autre."
+    }
   },
   {
     "id": "quote-rimbaud-autre",
@@ -15318,7 +15705,14 @@
         "type": "text",
         "text": "Écrire « il » quand on parle de soi aide parfois à se voir plus clairement. Essayez."
       }
-    ]
+    ],
+    "context": {
+      "date": "13 et 15 mai 1871",
+      "place": "Charleville, Ardennes",
+      "work": "Lettres dites « du Voyant »",
+      "audience": "Georges Izambard, puis Paul Demeny",
+      "scene": "Rimbaud a déjà fugué plusieurs fois, et son collège est fermé depuis la guerre contre la Prusse. Pendant que Paris vit les dernières semaines de la Commune, il écrit à ses aînés ce que la poésie doit devenir."
+    }
   },
   {
     "id": "quote-marieantoinette-brioche",
@@ -15372,7 +15766,12 @@
         "type": "text",
         "text": "Avant de répéter un « mot historique », cherchez qui l'a rapporté en premier, et pourquoi."
       }
-    ]
+    ],
+    "context": {
+      "date": "Écrit vers 1765, publié en 1782",
+      "work": "Rousseau, Les Confessions, livre VI",
+      "scene": "Rousseau raconte un souvenir de jeunesse : il a du vin, il cherche du pain et n'ose entrer chez un boulanger. Le mot d'une princesse lui revient alors ; l'attribution à la reine est apocryphe."
+    }
   },
   {
     "id": "quote-beaumarchais-blamer",
@@ -15426,7 +15825,13 @@
         "type": "text",
         "text": "Quand quelqu'un vous complimente, demandez-vous s'il aurait pu vous critiquer. C'est ce qui donne sa valeur au compliment."
       }
-    ]
+    ],
+    "context": {
+      "date": "27 avril 1784 (première publique)",
+      "place": "Théâtre-Français, Paris",
+      "work": "Le Mariage de Figaro, acte V, scène 3",
+      "scene": "Figaro, seul dans la nuit, croit que sa fiancée va le tromper avec le comte, son maître. Il repasse toute sa vie ; l'auteur, fils d'horloger et maintes fois censuré, sait de quoi il parle."
+    }
   },
   {
     "id": "quote-baudelaire-lecteur",
@@ -15480,7 +15885,14 @@
         "type": "text",
         "text": "Pour toucher quelqu'un, ne lui parlez pas de « on ». Dites « tu »."
       }
-    ]
+    ],
+    "context": {
+      "date": "1857",
+      "place": "Paris",
+      "work": "« Au lecteur », Les Fleurs du mal",
+      "audience": "Le lecteur",
+      "scene": "À trente-six ans, Baudelaire est connu comme critique d'art et traducteur d'Edgar Poe. Il réunit enfin ses vers en un livre, et place ce poème à l'entrée, avant même le premier numéro du recueil."
+    }
   },
   {
     "id": "quote-louis14-etat",
@@ -15534,7 +15946,13 @@
         "type": "text",
         "text": "Une phrase célèbre n'a pas besoin d'être vraie pour durer. Elle a besoin d'être juste. Vérifiez tout de même."
       }
-    ]
+    ],
+    "context": {
+      "date": "13 avril 1655, selon la légende",
+      "place": "Parlement de Paris",
+      "audience": "Les magistrats du Parlement",
+      "scene": "Sorti de la Fronde, qui l'a chassé de Paris enfant, le jeune roi ne supporte plus que des juges contestent ses édits fiscaux. Il va le leur dire en personne, mais le mot célèbre lui est prêté bien plus tard."
+    }
   },
   {
     "id": "quote-cambronne-garde",
@@ -15588,7 +16006,14 @@
         "type": "text",
         "text": "Retenez la leçon : entre la version noble et la version vraie, la mémoire collective garde souvent les deux."
       }
-    ]
+    ],
+    "context": {
+      "date": "18 juin 1815",
+      "place": "Waterloo, au sud de Bruxelles",
+      "work": "Rapporté par le Journal général de France",
+      "audience": "Les Anglais qui le somment de se rendre",
+      "scene": "La bataille est perdue et l'armée française en fuite ; quelques bataillons couvrent la retraite. Le mot est attribué à Cambronne par la presse, sans témoin sûr, et l'intéressé l'a démenti."
+    }
   },
   {
     "id": "quote-rabelais-conscience",
@@ -15642,7 +16067,14 @@
         "type": "text",
         "text": "Quand vous apprenez quelque chose de puissant, demandez-vous aussi à quoi il sert."
       }
-    ]
+    ],
+    "context": {
+      "date": "1532",
+      "place": "Lyon",
+      "work": "Pantagruel, chapitre 8",
+      "audience": "Dans le roman, Pantagruel, étudiant à Paris",
+      "scene": "L'imprimerie répand les textes grecs et latins, et une génération découvre un savoir immense. Rabelais, ancien moine devenu médecin, publie son livre pour rire sous le nom d'Alcofribas Nasier."
+    }
   },
   {
     "id": "quote-hugo-luttent",
@@ -15696,7 +16128,13 @@
         "type": "text",
         "text": "Pour donner du souffle à une idée, redéfinissez un mot simple. « Vivre, c'est… » se retient toujours."
       }
-    ]
+    ],
+    "context": {
+      "date": "1853",
+      "place": "Jersey",
+      "work": "Les Châtiments, livre IV, poème 9",
+      "scene": "Ancien pair de France, Hugo n'est plus qu'un proscrit sur une île anglaise. Son livre est imprimé à Bruxelles et passe la frontière en cachette, tandis que beaucoup de Français se résignent au nouvel Empire."
+    }
   },
   {
     "id": "degaulle-appel",
@@ -15761,7 +16199,14 @@
         "text": "Un discours fondateur n'a pas besoin d'être entendu sur le moment. ==Il a besoin d'être juste au moment où on le relit.==",
         "note": "De Gaulle est mort en 1970 : son texte n'est pas encore dans le domaine public en France. On n'en lit ici que des extraits."
       }
-    ]
+    ],
+    "context": {
+      "date": "18 juin 1940",
+      "place": "Studios de la BBC, Londres",
+      "work": "Appel du 18 juin",
+      "audience": "Les Français à l'écoute de la radio de Londres",
+      "scene": "De Gaulle n'a ni troupes, ni mandat, ni argent, et le gouvernement de son pays demande l'armistice. En prenant la parole, il désobéit à ses chefs et joue sa carrière, peut-être sa vie."
+    }
   },
   {
     "id": "veil-ivg",
@@ -15825,7 +16270,14 @@
         "text": "En 2018, Simone Veil entre au Panthéon. ==Sa phrase sur la « gaieté de cœur » est restée comme le modèle d'un discours qui convainc sans élever la voix.==",
         "note": "Simone Veil est morte en 2017 : on ne cite ici que de courts extraits."
       }
-    ]
+    ],
+    "context": {
+      "date": "26 novembre 1974",
+      "place": "Assemblée nationale, Palais Bourbon, Paris",
+      "work": "Présentation du projet de loi sur l'IVG",
+      "audience": "Les députés, dont neuf femmes seulement",
+      "scene": "Le Code pénal punit toujours l'avortement, et le procès de Bobigny, deux ans plus tôt, a ému le pays. Une partie de sa propre majorité est hostile au texte : la ministre doit convaincre au-delà de son camp."
+    }
   },
   {
     "id": "badinter-abolition",
@@ -15889,7 +16341,14 @@
         "text": "En 2007, l'interdiction de la peine de mort est inscrite dans la Constitution. ==Badinter est entré au Panthéon en 2025.==",
         "note": "Robert Badinter est mort en 2024 : on n'en cite ici que des extraits."
       }
-    ]
+    ],
+    "context": {
+      "date": "17 septembre 1981",
+      "place": "Assemblée nationale, Palais Bourbon, Paris",
+      "work": "Présentation du projet de loi d'abolition",
+      "audience": "Les députés de l'Assemblée nationale",
+      "scene": "La gauche est au pouvoir depuis quatre mois, et plusieurs condamnés attendent dans leur cellule. L'ancien avocat devenu garde des Sceaux défend devant les députés le combat de sa vie."
+    }
   },
   {
     "id": "malraux-moulin",
@@ -15949,7 +16408,14 @@
         "text": "Les lycéens français l'étudient encore. ==On l'écoute plus qu'on ne le lit : l'enregistrement fait partie du texte.==",
         "note": "André Malraux est mort en 1976 : son texte n'est pas libre de droits, on n'en cite que des extraits."
       }
-    ]
+    ],
+    "context": {
+      "date": "19 décembre 1964",
+      "place": "Devant le Panthéon, Paris",
+      "work": "Transfert des cendres de Jean Moulin",
+      "audience": "Le général de Gaulle, d'anciens résistants, la foule",
+      "scene": "Vingt ans après la Libération, la République rend hommage à un homme que beaucoup de Français connaissent mal. À travers lui, elle honore ceux de l'ombre, dont les noms sont restés ignorés."
+    }
   },
   {
     "id": "clemenceau-armistice",
@@ -16009,7 +16475,14 @@
         "text": "Clemenceau n'était pas un orateur de grandes phrases. ==Ce jour-là, sa sobriété fait la force du discours.==",
         "note": "Clemenceau est mort en 1929 : son texte est dans le domaine public."
       }
-    ]
+    ],
+    "context": {
+      "date": "11 novembre 1918",
+      "place": "Chambre des députés, Palais Bourbon, Paris",
+      "work": "Annonce de l'armistice",
+      "audience": "Les députés et des tribunes combles",
+      "scene": "À soixante-dix-sept ans, Clemenceau a gouverné la dernière année de la guerre d'une main de fer. Il est aussi le dernier survivant des députés qui avaient protesté, en 1871, contre la perte de l'Alsace-Lorraine."
+    }
   },
   {
     "id": "lamartine-drapeau",
@@ -16068,7 +16541,14 @@
         "text": "Lamartine sera candidat à la présidence en décembre 1848. Il obtiendra moins de 1 % des voix : ==le plus grand orateur du moment ne fut jamais élu.==",
         "note": "Le texte est connu par les récits de l'époque, dont celui de Lamartine lui-même, qui ont pu l'embellir."
       }
-    ]
+    ],
+    "context": {
+      "date": "25 février 1848",
+      "place": "Hôtel de Ville, Paris",
+      "work": "Harangue pour le drapeau tricolore",
+      "audience": "Des ouvriers en armes et la foule des insurgés",
+      "scene": "La République n'a qu'un jour, et son gouvernement siège au milieu des barricades, presque sans force armée. Le choix d'un drapeau dira si la révolution s'arrête là ou si elle continue."
+    }
   },
   {
     "id": "hugo-europe",
@@ -16125,7 +16605,14 @@
         "text": "Le discours est aujourd'hui cité dans les institutions européennes. ==Hugo l'avait daté vaguement : « un jour ». Il a fallu un siècle et deux guerres mondiales.==",
         "note": "Victor Hugo est mort en 1885 : son texte est dans le domaine public."
       }
-    ]
+    ],
+    "context": {
+      "date": "21 août 1849",
+      "place": "Salle Sainte-Cécile, Paris",
+      "work": "Ouverture du Congrès de la paix",
+      "audience": "Des délégués venus d'Europe et des États-Unis",
+      "scene": "Un an après les révolutions de 1848, les armées viennent de rétablir l'ordre à Rome et en Hongrie. Hugo, écrivain et député, parle de paix devant des pasteurs, des économistes et des philanthropes."
+    }
   },
   {
     "id": "bossuet-madame",
@@ -16180,7 +16667,14 @@
         "text": "On récite encore ce passage pour montrer ce que peut une ponctuation. ==Deux points, deux points d'exclamation, et toute une cour se tait.==",
         "note": "Bossuet est mort en 1704 : le texte est dans le domaine public."
       }
-    ]
+    ],
+    "context": {
+      "date": "21 août 1670",
+      "place": "Basilique de Saint-Denis",
+      "work": "Oraison funèbre d'Henriette d'Angleterre",
+      "audience": "La cour et la famille royale",
+      "scene": "Neuf mois plus tôt, Bossuet prononçait l'éloge funèbre de la mère d'Henriette, reine d'Angleterre en exil. Il a assisté la princesse dans ses dernières heures, et la cour qui l'écoute dansait hier avec elle."
+    }
   },
   {
     "id": "quote-pascal-roseau",
@@ -16227,7 +16721,13 @@
         "text": "On dit aujourd'hui « un roseau pensant » pour désigner l'homme dans sa grandeur fragile.",
         "note": "Pascal, *Pensées*, fragment 200 (édition Lafuma)."
       }
-    ]
+    ],
+    "context": {
+      "date": "Vers 1660, publié en 1670",
+      "place": "Paris",
+      "work": "Pensées, fragment 200 (Lafuma)",
+      "scene": "Malade depuis des années, Pascal note ses idées par bribes, quand la douleur le lui permet. Il veut montrer au lecteur sans religion que l'homme est à la fois misérable et grand."
+    }
   },
   {
     "id": "quote-montesquieu-pouvoir",
@@ -16273,7 +16773,13 @@
         "type": "text",
         "text": "Montesquieu ajoute une phrase moins connue, plus inquiétante : ==« tout homme qui a du pouvoir est porté à en abuser »==."
       }
-    ]
+    ],
+    "context": {
+      "date": "1748",
+      "place": "Genève",
+      "work": "De l'esprit des lois, livre XI, chapitre 4",
+      "scene": "Montesquieu a voyagé en Europe et séjourné à Londres, où il a vu un roi compter avec un parlement. Presque aveugle, il achève son livre sous Louis XV et le fait paraître à l'étranger, sans nom d'auteur."
+    }
   },
   {
     "id": "quote-larochefoucauld-maux",
@@ -16319,7 +16825,13 @@
         "type": "text",
         "text": "Nietzsche l'admirait. Les moralistes français, de La Bruyère à Chamfort, l'ont imité."
       }
-    ]
+    ],
+    "context": {
+      "date": "1665",
+      "place": "Paris",
+      "work": "Maximes, 19 (numéro de l'édition de 1678)",
+      "scene": "Le grand seigneur a perdu ses batailles, ses illusions et une part de sa vue. Dans le salon de Mme de Sablé, on compose des sentences à plusieurs, on se les envoie par lettre, on les polit pendant des mois."
+    }
   },
   {
     "id": "quote-corneille-vaincre",
@@ -16365,7 +16877,14 @@
         "type": "text",
         "text": "On emploie aujourd'hui le vers pour dire qu'une victoire facile ne vaut rien, souvent avec un sourire."
       }
-    ]
+    ],
+    "context": {
+      "date": "1637",
+      "place": "Théâtre du Marais, Paris",
+      "work": "Le Cid, acte II, scène 2",
+      "audience": "Dans la pièce, Rodrigue",
+      "scene": "Rodrigue n'a encore jamais combattu, et le comte est le premier soldat de Castille. Tous deux parlent à voix basse, près du palais, d'un duel qui brisera deux familles."
+    }
   },
   {
     "id": "quote-moliere-galere",
@@ -16411,7 +16930,14 @@
         "type": "text",
         "text": "On dit encore « que diable allait-il faire dans cette galère ? » pour quelqu'un qui s'est mis tout seul dans une situation impossible."
       }
-    ]
+    ],
+    "context": {
+      "date": "24 mai 1671 (première représentation)",
+      "place": "Théâtre du Palais-Royal, Paris",
+      "work": "Les Fourberies de Scapin, acte II, scène 7",
+      "audience": "Dans la pièce, Scapin",
+      "scene": "La scène est à Naples, où un enlèvement par des corsaires n'a rien d'invraisemblable. Molière, qui joue lui-même Scapin, revient à la farce après les fastes donnés pour le roi."
+    }
   },
   {
     "id": "quote-lafontaine-courir",
@@ -16458,7 +16984,13 @@
         "text": "La fable est l'une des plus apprises par cœur dans les écoles françaises.",
         "note": "La Fontaine, *Fables*, livre VI, fable 10."
       }
-    ]
+    ],
+    "context": {
+      "date": "1668",
+      "place": "Paris",
+      "work": "Fables, livre VI, fable 10",
+      "scene": "À quarante-six ans, La Fontaine passe pour un rêveur et n'a guère écrit que des contes et des poèmes de circonstance. Il prend de vieux apologues en prose et en fait de petites comédies en vers."
+    }
   },
   {
     "id": "quote-voltaire-apocryphe",
@@ -16504,7 +17036,13 @@
         "type": "text",
         "text": "Une phrase qu'on prête à un grand nom et qu'il n'a pas dite s'appelle une **citation apocryphe**. Celle-ci résume pourtant assez bien son combat."
       }
-    ]
+    ],
+    "context": {
+      "date": "1906",
+      "place": "Londres",
+      "work": "Evelyn Beatrice Hall, The Friends of Voltaire",
+      "scene": "Hall publie sous le pseudonyme de S. G. Tallentyre une série de portraits de philosophes. Elle y décrit la réaction de Voltaire devant un livre qu'il n'aimait pas et que les autorités avaient fait brûler."
+    }
   },
   {
     "id": "quote-hugo-waterloo",
@@ -16550,7 +17088,13 @@
         "type": "text",
         "text": "« Morne plaine » est resté pour désigner un paysage triste, ou une défaite sans gloire."
       }
-    ]
+    ],
+    "context": {
+      "date": "1853",
+      "place": "Jersey",
+      "work": "« L'Expiation », Les Châtiments, livre V",
+      "scene": "Fils d'un général de l'Empire, Hugo a longtemps chanté la gloire de Napoléon. En exil, il reprend cette légende pour la retourner contre le neveu, et ses vers entrent en France sous le manteau."
+    }
   },
   {
     "id": "quote-baudelaire-volupte",
@@ -16596,7 +17140,14 @@
         "type": "text",
         "text": "La musique compte autant que le sens : le refrain alterne les sons doux, le « l » de luxe, calme et volupté."
       }
-    ]
+    ],
+    "context": {
+      "date": "1857",
+      "place": "Paris",
+      "work": "« L'Invitation au voyage », Les Fleurs du mal",
+      "audience": "Une femme aimée",
+      "scene": "Baudelaire vit à Paris, criblé de dettes, et n'ira jamais dans le pays qu'il décrit. Le poème est inspiré par Marie Daubrun, une actrice aux yeux verts ; il paraît d'abord en revue, en 1855."
+    }
   },
   {
     "id": "quote-napoleon-impossible",
@@ -16642,7 +17193,13 @@
         "type": "text",
         "text": "On cite la phrase avec fierté ou avec ironie, selon qu'on parle d'un exploit ou d'une obstination."
       }
-    ]
+    ],
+    "context": {
+      "date": "Juillet 1813",
+      "work": "Lettre au général Lemarois",
+      "audience": "Le général Lemarois, gouverneur de Magdebourg",
+      "scene": "Après le désastre de Russie, Napoléon a levé une armée de très jeunes soldats et obtenu une trêve de quelques semaines. La Prusse et la Russie se préparent, l'Autriche hésite, et chaque place forte compte."
+    }
   },
   {
     "id": "quote-pire-crime-faute",
@@ -16688,7 +17245,12 @@
         "type": "text",
         "text": "L'expression sert aujourd'hui pour toute décision immorale et, en plus, maladroite."
       }
-    ]
+    ],
+    "context": {
+      "date": "Mars 1804",
+      "place": "Paris",
+      "scene": "Bonaparte vient d'échapper à un complot royaliste et sera empereur deux mois plus tard. Le mot aurait couru chez ses propres serviteurs, au lendemain de l'exécution ; son attribution reste incertaine."
+    }
   },
   {
     "id": "quote-pascal-silence",
@@ -16735,7 +17297,13 @@
         "text": "Paul Valéry a reproché à Pascal d'avoir fabriqué un effet de style. La phrase a survécu à la critique.",
         "note": "Pascal, *Pensées*, fragment 201 (édition Lafuma)."
       }
-    ]
+    ],
+    "context": {
+      "date": "Vers 1660, publié plus tard",
+      "place": "Paris",
+      "work": "Pensées, fragment 201 (Lafuma)",
+      "scene": "Pascal connaît les lunettes astronomiques et a mesuré le poids de l'air. Parmi ses papiers se trouve ce fragment d'une seule ligne, sans explication, destiné à un ouvrage sur la foi chrétienne."
+    }
   },
   {
     "id": "quote-ronsard-roses",
@@ -16782,7 +17350,14 @@
         "text": "Le poème est extrait des *Sonnets pour Hélène*, 1578.",
         "note": "« Si m'en croyez » : si vous m'en croyez. Le français du XVIe siècle omet souvent le pronom."
       }
-    ]
+    ],
+    "context": {
+      "date": "1578",
+      "place": "Paris",
+      "work": "Sonnets pour Hélène, livre II",
+      "audience": "Hélène de Surgères",
+      "scene": "Ronsard a été le poète favori de Charles IX, mais le nouveau roi, Henri III, lui préfère le jeune Desportes. Vieillissant et presque sourd, il relève le défi avec un dernier grand recueil d'amour."
+    }
   },
   {
     "id": "quote-villon-neiges",
@@ -16828,7 +17403,13 @@
         "type": "text",
         "text": "Georges Brassens a mis la ballade en musique en 1953, et l'a rendue populaire."
       }
-    ]
+    ],
+    "context": {
+      "date": "Vers 1461",
+      "place": "Paris",
+      "work": "« Ballade des dames du temps jadis », Le Testament",
+      "scene": "Villon a une trentaine d'années et sort de la prison de Meung-sur-Loire, malade et sans le sou. Il écrit un testament de poète, où il lègue des plaisanteries, des rancunes et quelques regrets."
+    }
   },
   {
     "id": "quote-racine-venus",
@@ -16874,7 +17455,14 @@
         "type": "text",
         "text": "Racine s'inspire d'*Hippolyte* d'Euripide et de la *Phèdre* de Sénèque. Sa pièce est souvent tenue pour la plus parfaite de la tragédie française."
       }
-    ]
+    ],
+    "context": {
+      "date": "1er janvier 1677 (première représentation)",
+      "place": "Hôtel de Bourgogne, Paris",
+      "work": "Phèdre, acte I, scène 3",
+      "audience": "Dans la pièce, Œnone, sa nourrice",
+      "scene": "Thésée a disparu depuis des mois, et la reine se laisse mourir sans dire pourquoi. À la ville, une cabale oppose à Racine une autre Phèdre, celle de Pradon, jouée deux jours plus tard."
+    }
   },
   {
     "id": "quote-verlaine-sanglots",
@@ -16920,7 +17508,13 @@
         "type": "text",
         "text": "Le service de renseignement allemand l'avait intercepté, mais l'alerte ne fut pas prise au sérieux partout."
       }
-    ]
+    ],
+    "context": {
+      "date": "1866",
+      "place": "Paris",
+      "work": "« Chanson d'automne », Poèmes saturniens",
+      "scene": "Verlaine a vingt-deux ans et travaille comme employé à l'Hôtel de Ville de Paris. Il fréquente les poètes parnassiens et fait imprimer à petit tirage un livre que presque personne ne remarque."
+    }
   },
   {
     "id": "quote-rostand-nez",
@@ -16966,7 +17560,14 @@
         "type": "text",
         "text": "La pièce triomphe dès le premier soir. On dit qu'on applaudit vingt minutes à la fin de la première."
       }
-    ]
+    ],
+    "context": {
+      "date": "28 décembre 1897 (première représentation)",
+      "place": "Théâtre de la Porte-Saint-Martin, Paris",
+      "work": "Cyrano de Bergerac, acte I, scène 4",
+      "audience": "Dans la pièce, le vicomte de Valvert et le public",
+      "scene": "À l'hôtel de Bourgogne, en 1640, Cyrano vient d'interrompre un spectacle et de chasser l'acteur. Rostand n'a pas trente ans, et le soir de la première il craint un échec retentissant."
+    }
   },
   {
     "id": "quote-henri4-messe",
@@ -17012,7 +17613,12 @@
         "type": "text",
         "text": "En 1598, l'édit de Nantes accorde aux protestants la liberté de culte, sous conditions. L'homme qui avait changé de religion a imposé la coexistence des deux."
       }
-    ]
+    ],
+    "context": {
+      "date": "1593, selon la tradition",
+      "place": "Saint-Denis",
+      "scene": "Le royaume est épuisé par trente ans de guerres de religion, et l'Espagne soutient les adversaires du roi. Le mot, attribué à Henri IV, n'est attesté qu'après sa mort ; rien ne prouve qu'il l'ait dit."
+    }
   },
   {
     "id": "quote-curie-comprendre",
@@ -17058,7 +17664,10 @@
         "type": "text",
         "text": "Elle repose au Panthéon depuis 1995, la première femme à y entrer pour ses propres mérites."
       }
-    ]
+    ],
+    "context": {
+      "scene": "La phrase est attribuée à Marie Curie sans qu'on sache où ni quand elle l'aurait dite. Elle va bien à une chercheuse qui a travaillé des années dans un hangar, à manier une matière que nul ne connaissait."
+    }
   },
   {
     "id": "quote-descartes-bonsens",
@@ -17100,6 +17709,12 @@
         "type": "text",
         "text": "D'où la méthode : quatre règles simples pour bien conduire sa raison. Le livre mènera, dans sa quatrième partie, au fameux « je pense, donc je suis »."
       }
-    ]
+    ],
+    "context": {
+      "date": "1637",
+      "place": "Leyde, Pays-Bas",
+      "work": "Discours de la méthode, première partie",
+      "scene": "C'est la première phrase du livre. À quarante et un ans, Descartes n'a encore rien publié ; il se présente au lecteur en homme ordinaire et raconte ses études avant d'exposer ses idées."
+    }
   }
 ]

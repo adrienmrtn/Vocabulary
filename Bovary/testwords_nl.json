@@ -27,71 +27,200 @@
  {
   "word": "Laconiek",
   "level": 1,
-  "definition": "Kort en droog, met heel weinig woorden.",
-  "etymology": "Van Laconië, de streek rond Sparta.",
-  "story": "Filips van Macedonië dreigde Sparta: ‘Als ik Laconië binnenval, maak ik jullie stad met de grond gelijk.’ De Spartanen antwoordden met één woord: ‘Als.’"
+  "definition": "Kort en droog, zonder je druk te maken: met heel weinig woorden zeg je precies genoeg.",
+  "etymology": "Van Laconië, de Griekse streek rond Sparta. De Spartanen stonden in de Oudheid bekend als mensen die geen woord te veel zeiden.",
+  "story": "Koning Filips van Macedonië, de vader van Alexander de Grote, zou Sparta hebben gedreigd: ‘Als ik Laconië binnenval, maak ik jullie stad met de grond gelijk.’ De Spartanen stuurden een antwoord van één woord terug: ‘Als.’ Zo vertelt de Griekse schrijver Plutarchus het.",
+  "example": "‘Tja, dan nemen we de volgende trein,’ zei ze laconiek.",
+  "tip": "In het Nederlands gaat het vaak ook om de houding: wie laconiek reageert, blijft kalm waar anderen zich opwinden. ‘Laconiek’ is dus niet zomaar ‘kort’."
  },
  {
   "word": "Zwartgallig",
   "level": 1,
-  "definition": "Somber en pessimistisch.",
-  "etymology": "Vertaling van het Griekse melancholia, ‘zwarte gal’.",
-  "story": "De oude geneeskunde dacht dat een teveel aan zwarte gal mensen somber maakte. Het Nederlands vertaalde het woord gewoon letterlijk."
+  "definition": "Somber en pessimistisch, soms met bittere spot: iemand die overal het ergste van verwacht.",
+  "etymology": "Van ‘zwarte gal’, een vertaling van het Griekse melancholía. Melancholie en zwartgallig betekenden dus ooit letterlijk hetzelfde.",
+  "story": "Ruim tweeduizend jaar lang dachten artsen dat het lichaam vier sappen bevatte: bloed, slijm, gele gal en zwarte gal. Wie te veel zwarte gal had, werd somber. De dokter gaf dan een laxeermiddel of liet bloed af. Zwarte gal bleek niet te bestaan, maar de zwartgallige mens is gebleven.",
+  "parts": [
+   {
+    "word": "zwart",
+    "note": "De kleur van rouw en duisternis, in het Grieks mélas."
+   },
+   {
+    "word": "gallig",
+    "note": "Van ‘gal’, het bittere vocht uit de lever, in het Grieks cholḗ."
+   }
+  ],
+  "join": "+",
+  "example": "Zijn zwartgallige grappen over het einde van de wereld maakten het etentje er niet vrolijker op.",
+  "tip": "Sterker en bitterder dan ‘somber’. Je zegt het van mensen, maar ook van humor, boeken en toekomstbeelden: ‘een zwartgallige kijk op de toekomst’."
  },
  {
   "word": "Onuitsprekelijk",
   "level": 1,
-  "definition": "Te groot of te mooi om in woorden te vatten.",
-  "etymology": "Vertaling van het Latijnse ineffabilis, ‘wat niet gezegd kan worden’.",
-  "story": "Het werd eerst gezegd van de naam van God, die niet uitgesproken mocht worden."
+  "definition": "Zo groot, mooi of erg dat je er geen woorden voor kunt vinden.",
+  "etymology": "Letterlijk ‘wat niet uit te spreken is’. Waarschijnlijk is het gevormd naar het Latijnse ineffabilis, dat in kerkelijke teksten van God werd gezegd.",
+  "story": "In de Hebreeuwse Bijbel wordt de naam van God met vier letters geschreven: JHWH. Uit eerbied spreken gelovige Joden die naam niet uit. Komt de voorlezer in de synagoge bij die vier letters, dan zegt hij Adonai, ‘mijn Heer’. De naam staat er, iedereen ziet hem, en niemand zegt hem hardop: onuitsprekelijk.",
+  "parts": [
+   {
+    "word": "on-",
+    "note": "‘Niet’, zoals in onmogelijk."
+   },
+   {
+    "word": "uitspreken",
+    "note": "In klanken en woorden naar buiten brengen."
+   },
+   {
+    "word": "-elijk",
+    "note": "Maakt er een eigenschap van: ‘wat je kunt’, zoals in begrijpelijk."
+   }
+  ],
+  "join": "+",
+  "example": "Toen ze haar zoon na al die jaren terugzag, was haar vreugde onuitsprekelijk.",
+  "tip": "Plechtig van toon, en meestal bij gevoelens: onuitsprekelijk geluk, verdriet of leed. Een moeilijke achternaam noem je liever ‘onuitspreekbaar’."
  },
  {
   "word": "Sycofant",
   "level": 1,
-  "definition": "Vleier, lasteraar.",
-  "etymology": "Van het Griekse sykophántes, ‘wie de vijg toont’.",
-  "story": "In Athene was het een beroepsaanklager. Waarom de vijg? Daar waren de Grieken zelf al niet over uit."
+  "definition": "Iemand die uit eigenbelang vleit of juist anderen zwartmaakt: een hielenlikker of een lasteraar.",
+  "etymology": "Van het Griekse sykophántēs, letterlijk ‘wie de vijg laat zien’. Wat die vijg met aanklagen te maken had, wisten de oude Grieken zelf al niet zeker.",
+  "story": "Het oude Athene had geen officier van justitie: elke burger mocht een ander aanklagen, en soms kreeg hij een deel van de boete. Sommigen maakten daar hun beroep van. Ze sleepten rijke mensen voor de rechter, of dreigden daar alleen mee en lieten zich betalen om te zwijgen. Zij heetten sycofanten.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "‘Vijg’, de vrucht."
+   },
+   {
+    "word": "phaínein",
+    "note": "‘Laten zien’; in het oude Athene ook: iemand aangeven."
+   }
+  ],
+  "join": "+",
+  "example": "Rond de minister hing een kring van sycofanten die elk plan briljant noemden.",
+  "tip": "Een zeldzaam en geleerd scheldwoord. De oude betekenis is lasteraar; onder invloed van het Engelse ‘sycophant’ betekent het nu vaker vleier. Maak dus uit de zin duidelijk wat je bedoelt."
  },
  {
   "word": "Efemeer",
   "level": 1,
-  "definition": "Kortstondig, vergankelijk.",
-  "etymology": "Van het Griekse ephémeros, ‘voor één dag’.",
-  "story": "De eendagsvlieg heet wetenschappelijk Ephemeroptera: als volwassen dier leeft ze soms maar een paar uur."
+  "definition": "Heel kort bestaand en snel weer verdwenen, zonder blijvend spoor.",
+  "etymology": "Van het Griekse ephḗmeros, ‘voor één dag’, via het Frans in het Nederlands gekomen.",
+  "story": "Een zomeravond aan de rivier: duizenden eendagsvliegen stijgen op uit het water. Eén tot drie jaar leefden ze als larve op de bodem. Nu hebben ze vleugels, maar geen mond waarmee ze kunnen eten. Ze paren, en na een paar uur of hooguit enkele dagen is het voorbij. Biologen noemen hen Ephemeroptera.",
+  "parts": [
+   {
+    "word": "epí",
+    "note": "‘Op, voor’; voor de h-klank wordt dat eph-."
+   },
+   {
+    "word": "hēméra",
+    "note": "‘Dag’. Goedendag is in het Grieks nog altijd kaliméra."
+   }
+  ],
+  "join": "+",
+  "example": "De roem van een tv-ster is vaak efemeer: na één seizoen kent niemand hem meer.",
+  "tip": "Een boekenwoord, vooral voor roem, modes en kunst die niet bedoeld is om te blijven. In een gewoon gesprek zeg je ‘kortstondig’ of ‘vluchtig’."
  },
  {
   "word": "Petrichor",
   "level": 2,
-  "definition": "De aardse geur van regen op droge grond.",
-  "etymology": "Van het Griekse petra, ‘steen’, en ichor, het bloed van de goden.",
-  "story": "Twee Australische chemici bedachten het woord in 1964, toen ze de olie ontdekten die stenen vasthouden en regen vrijmaakt."
+  "definition": "De aardse, prettige geur die opstijgt als het na lange droogte begint te regenen.",
+  "etymology": "Een woord uit de wetenschap, in 1964 samengesteld uit twee Griekse woorden.",
+  "story": "Twee onderzoekers in Australië, Isabel Joy Bear en Richard Thomas, wilden weten waar die geur vandaan komt. Uit droog gesteente haalden ze een gelige olie. Die hoopt zich op in droge tijden, en zodra het regent, komt ze vrij in de lucht. In 1964 noemden ze de geur in het tijdschrift Nature petrichor: ‘bloed van de stenen’.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "‘Rots, steen’. Ook de naam Petrus komt ervandaan."
+   },
+   {
+    "word": "ichṓr",
+    "note": "In de Griekse mythen het vocht dat bij de goden door de aderen stroomt in plaats van bloed."
+   }
+  ],
+  "join": "+",
+  "example": "Na het onweer hing er petrichor boven de stoffige velden.",
+  "tip": "Een vrij nieuw woord dat veel mensen niet kennen: leg het even uit of maak het duidelijk uit de zin. Je leest het vooral in boeken en op internet.",
+  "image": "petrichor",
+  "image_caption": "Regen klettert op een pad. Valt hij op droge grond, dan stijgt de geur op · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Ataraxie",
   "level": 2,
-  "definition": "Gemoedsrust, onverstoorbaarheid.",
-  "etymology": "Van het Griekse ataraxía, ‘onverstoordheid’.",
-  "story": "Het was het ideaal van epicuristen en stoïcijnen: dat niets van buitenaf je van slag brengt."
+  "definition": "Volledige gemoedsrust: de toestand waarin angst en begeerte je niet meer uit je evenwicht brengen.",
+  "etymology": "Van het Griekse ataraxía, ‘onverstoorbaarheid’. Het was een vakwoord van de filosofen uit de Oudheid.",
+  "story": "Rond 306 voor Christus kocht Epicurus in Athene een huis met een tuin. Hij leefde er met zijn vrienden, en ook vrouwen en slaven praatten er mee. Hun raad: wees niet bang voor de goden of de dood, en wees tevreden met water, brood en vriendschap. Dan wordt je ziel zo stil als een zee zonder wind.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Het Griekse voorvoegsel voor ‘niet’ of ‘zonder’, zoals in atypisch."
+   },
+   {
+    "word": "tarássein",
+    "note": "‘Omwoelen, in beroering brengen’: het werd ook van de zee bij storm gezegd."
+   }
+  ],
+  "join": "+",
+  "example": "Terwijl iedereen door elkaar schreeuwde, dronk zij met een filosofische ataraxie haar thee op.",
+  "tip": "Een filosofisch woord, in het dagelijks leven plechtig of schertsend. Verwar het niet met onverschilligheid: wie ataraxie kent, is rustig, niet gevoelloos.",
+  "image": "epicurus",
+  "image_caption": "Epicurus in marmer: een kalm gezicht voor een leraar van de gemoedsrust"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Een woord dat maar één keer voorkomt in een tekst of een taal.",
-  "etymology": "Van het Griekse hápax legómenon, ‘één keer gezegd’.",
-  "story": "In de gedichten van Homerus staan er honderden: hun betekenis raad je alleen uit de context."
+  "definition": "Een woord dat in een boek, bij een schrijver of in een hele taal maar één keer voorkomt.",
+  "etymology": "Verkorting van het Griekse hápax legómenon. Al in de Oudheid noemden geleerden zo een woord dat ze maar op één plaats vonden.",
+  "story": "Bij Homerus verandert de tovenares Circe de mannen van Odysseus in varkens. De god Hermes geeft de held een kruid dat hem beschermt: zwarte wortel, melkwitte bloem, en het heet ‘moly’. Bij Homerus staat dat woord alleen op die ene plek. Over welke plant het gaat, wordt al meer dan tweeduizend jaar geraden.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "‘Eén enkele keer’."
+   },
+   {
+    "word": "legómenon",
+    "note": "‘Gezegd’, van légein, ‘zeggen’. Ook ons woord lexicon is ermee verwant."
+   }
+  ],
+  "join": "+",
+  "example": "Dat woord is een hapax: het staat alleen in dit gedicht, en niemand weet zeker wat het betekent.",
+  "tip": "Een vakterm uit de taal- en letterkunde. Het is ‘de’ of ‘het’ hapax; in het meervoud zegt men meestal ‘hapax legomena’."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Een handschrift waarvan de oude tekst is weggeschraapt en overschreven.",
-  "etymology": "Van het Griekse palímpsestos, ‘opnieuw afgeschraapt’.",
-  "story": "Monniken schraapten oud perkament af om het te hergebruiken. In 1906 dook onder een gebedenboek een verloren werk van Archimedes op."
+  "definition": "Een handschrift waarvan de oude tekst is weggeschraapt om het perkament opnieuw te beschrijven.",
+  "etymology": "Van het Griekse palímpsēstos, ‘opnieuw afgeschraapt’, via het Latijn in het Nederlands gekomen.",
+  "story": "Istanbul, 1906. De Deense geleerde Johan Ludvig Heiberg buigt zich over een gebedenboek uit de dertiende eeuw. Tussen de vrome regels schemeren bleke Griekse letters en tekeningen. Een schrijver had oud perkament afgeschraapt, en daarop stond een verloren gewaand werk van de wiskundige Archimedes.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "‘Opnieuw, weer’."
+   },
+   {
+    "word": "psēn",
+    "note": "‘Wrijven, schrapen’: met mes en puimsteen haalde men de inkt van de dierenhuid."
+   }
+  ],
+  "join": "+",
+  "example": "Rome is een palimpsest: onder elke gevel schemert een oudere stad door.",
+  "tip": "Vaak figuurlijk gebruikt voor steden, teksten of herinneringen met verschillende lagen. Het is ‘de’ palimpsest, ook ‘het’ komt voor.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Een bladzijde uit de Archimedes-palimpsest: onder de gebeden schemeren oudere letters en tekeningen door · Matthew Kon"
  },
  {
   "word": "Apotropeïsch",
   "level": 2,
-  "definition": "Bedoeld om onheil af te weren.",
-  "etymology": "Van het Griekse apotrépein, ‘afwenden’.",
-  "story": "De ogen die de Grieken op de boeg van hun schepen schilderden, waren apotropeïsch: ze moesten ongeluk op afstand houden."
+  "definition": "Bedoeld om onheil, boze geesten of het boze oog af te weren.",
+  "etymology": "Van het Griekse apotrépein, ‘afwenden’. Geleerden gebruiken het voor beelden, gebaren en voorwerpen die moeten beschermen.",
+  "story": "Een drinkfeest in Athene, 2500 jaar geleden. Een gast zet zijn wijnschaal aan de mond, en opeens kijken twee reusachtige ogen de kamer in. Zulke ogen schilderden de Grieken ook op de boeg van hun schepen. Waarschijnlijk moesten ze het kwaad terugkijken en zo op afstand houden.",
+  "parts": [
+   {
+    "word": "apó",
+    "note": "‘Weg, af’, zoals in apotheek: een plek waar iets is weggezet."
+   },
+   {
+    "word": "trépein",
+    "note": "‘Draaien, wenden’, ook te vinden in tropen: de keerkringen, waar de zon omkeert."
+   }
+  ],
+  "join": "+",
+  "example": "Boven veel oude deuren hangt een hoefijzer met een apotropeïsche functie: het moet het ongeluk buiten houden.",
+  "tip": "Een vakterm uit de archeologie en de volkskunde. Heel gewone dingen kunnen apotropeïsch zijn: een hoefijzer, een amulet, afkloppen op ongeverfd hout."
  }
 ]

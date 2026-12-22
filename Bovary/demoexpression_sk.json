@@ -1,8 +1,19 @@
 {
  "expression": "Hádzať hrach na stenu",
- "meaning": "Márne niekomu niečo hovoriť, lebo to nepočúva.",
- "origin": "Ide o starý obraz: hrach odhodený na stenu sa neprilepí, iba sa odrazí a spadne.",
- "story": "Predstavte si hrsť suchého hrachu, ktorú hodíte na stenu. Zrnká sa odrazia a rozkotúľajú po zemi, na stene nezostane nič. Rovnako to dopadne s radami, ktoré niekto nechce počuť.",
+ "meaning": "Márne niekoho presviedčať: rady, prosby ani výčitky sa ho nechytia, akoby ste nič nepovedali.",
+ "parts": [
+  {
+   "word": "hrach",
+   "note": "Suchý, tvrdý a guľatý. Sú to vaše slová: jedna rada za druhou, celá hrsť naraz."
+  },
+  {
+   "word": "stena",
+   "note": "Ten, kto nepočúva. Nič do nej nevnikne a nič sa na nej neudrží, každé zrnko sa hneď odrazí."
+  }
+ ],
+ "join": "+",
+ "origin": "Presný vek obrazu nepoznáme, no je starý a spoločný celej strednej Európe: rovnako hovoria Česi, Poliaci aj Nemci. Vznikol tam, kde suchý hrach ležal v každej komore a patril k základnej strave.",
+ "story": "Zima, dedinská kuchyňa. Na stole stojí miska suchého hrachu. Dieťa z nej naberie plnú hrsť a šmarí ju o stenu. Chvíľu to rachotí, zrnká skáču po dlážke a kotúľajú sa pod lavicu.\n\nStena je presne taká ako predtým, ani škrabanec. A teraz si namiesto hrachu predstavte slová a namiesto steny niekoho, kto už päťkrát prikývol a nepočul nič. Veľa hluku, nijaký účinok.",
  "example": "Hovoriť mu, aby jedol zdravšie, je ako hádzať hrach na stenu.",
- "tip": "Často sa používa s prirovnaním « ako hádzať hrach na stenu »."
+ "tip": "Najčastejšie sa hovorí s prirovnaním: „je to ako hádzať hrach na stenu“ alebo len „ako hrach na stenu“. Je to hovorové, no nie hrubé, a vždy v tom počuť únavu."
 }

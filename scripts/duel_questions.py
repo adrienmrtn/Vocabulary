@@ -173,7 +173,9 @@ def source_author(source):
 def setting(lesson):
     """'Victor Hugo, 1849 · Assemblée législative, Paris': shown once a question is answered."""
     context = lesson.get("context") or {}
-    parts = [clean(lesson.get("hand")), clean(context.get("place")), clean(context.get("work"))]
+    # The marks stay on a title at the start or the end of a line: clean() would take one of a pair.
+    keep = lambda t: re.sub(r"\s+", " ", re.sub(r"\*\*|__|\*", "", t or "")).strip()
+    parts = [clean(lesson.get("hand")), keep(context.get("place")), keep(context.get("work"))]
     return " · ".join(p for p in parts if p) or None
 
 

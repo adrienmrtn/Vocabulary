@@ -454,7 +454,7 @@
   "story": [
    {
     "title": "Sasi na tronie",
-    "text": "W latach 1697–1763 królami Polski byli dwaj elektorzy sascy: August II Mocny i August III. Ich panowanie nazwano czasami saskimi."
+    "text": "W latach 1697–1763, z przerwami, królami Polski byli dwaj elektorzy sascy: August II Mocny i August III. Ich panowanie nazwano czasami saskimi."
    },
    {
     "title": "Biesiady",
@@ -602,7 +602,7 @@
   "story": [
    {
     "title": "Chochoł",
-    "text": "Chochoł to krzak róży okryty na zimę słomą. W „Weselu” Wyspiańskiego ożywa i staje się jedną z najbardziej tajemniczych postaci dramatu."
+    "text": "Chochoł to słomiana osłona, którą na zimę okrywa się krzew róży. W „Weselu” Wyspiańskiego ożywa i staje się jedną z najbardziej tajemniczych postaci dramatu."
    },
    {
     "title": "Taniec bez końca",
@@ -622,7 +622,7 @@
    "question": "Czym jest chochoł poza sceną?",
    "choices": [
     "Strachem na wróble",
-    "Krzakiem okrytym słomą na zimę",
+    "Słomianą osłoną krzewu na zimę",
     "Ludowym instrumentem"
    ],
    "answer": 1
@@ -1030,11 +1030,11 @@
   "story": [
    {
     "title": "Podstęp wodza",
-    "text": "Dawni wodzowie udawali odwrót, by wyciągnąć przeciwnika z umocnień na otwarte pole. Tam czekała zasadzka albo przeważająca jazda."
+    "text": "Zwrot tłumaczy się zwykle dawnym fortelem: wodzowie udawali odwrót, by wyciągnąć przeciwnika z umocnień na otwarte pole. Tam czekała zasadzka albo przeważająca jazda."
    },
    {
     "title": "Od wojny do codzienności",
-    "text": "Z języka wojny zwrot przeszedł do mowy potocznej. Kto dał się wywieść w pole, uwierzył w fałszywy trop."
+    "text": "Jeśli to wyjaśnienie jest trafne, zwrot przeszedł z języka wojny do mowy potocznej. Kto dał się wywieść w pole, uwierzył w fałszywy trop."
    }
   ],
   "today": "Dziś mówimy tak o każdym, kto dał się zręcznie zmylić.",
@@ -1043,11 +1043,11 @@
    "Ten test wywiódł w pole połowę klasy."
   ],
   "quiz": {
-   "question": "Skąd pochodzi to wyrażenie?",
+   "question": "Z czym zwykle łączy się pochodzenie tego wyrażenia?",
    "choices": [
-    "Z rolnictwa",
-    "Z wojny",
-    "Z teatru"
+    "Z rolnictwem",
+    "Z wojną",
+    "Z teatrem"
    ],
    "answer": 1
   }
@@ -1162,7 +1162,7 @@
   "story": [
    {
     "title": "Język marynarzy",
-    "text": "Słowo bakier pochodzi z niderlandzkiego i niemieckiego słownictwa morskiego, gdzie bakboord to lewa burta statku."
+    "text": "Słowo bakier wywodzi się prawdopodobnie z niemieckiego i niderlandzkiego słownictwa morskiego, gdzie Backbord, bakboord to lewa burta statku."
    },
    {
     "title": "Przechylona czapka",
@@ -1495,8 +1495,8 @@
     "text": "W micie greckim Syzyf, król Koryntu, oszukał bogów. Za karę musiał wtaczać pod górę głaz, który zawsze staczał się na dół."
    },
    {
-    "title": "Prus i szkoła",
-    "text": "W 1897 roku Bolesław Prus wydał powieść Syzyfowe prace o polskich uczniach w rusyfikowanym gimnazjum. Tytuł utrwalił zwrot w polskiej szkole."
+    "title": "Żeromski i szkoła",
+    "text": "W 1897 roku Stefan Żeromski wydał powieść Syzyfowe prace o polskich uczniach w rusyfikowanym gimnazjum. Tytuł utrwalił zwrot w polskiej szkole."
    }
   ],
   "today": "Mówimy tak o wysiłku, który nigdy nie przynosi efektu.",
@@ -1511,7 +1511,7 @@
     "Prus",
     "Żeromski"
    ],
-   "answer": 1
+   "answer": 2
   }
  },
  {
@@ -1562,7 +1562,7 @@
    },
    {
     "title": "Polska puszcza",
-    "text": "W polskim przekładzie pustynia stała się puszczą. Z czasem zwrot zaczął oznaczać wołanie, którego nikt nie słyszy."
+    "text": "W dawnej polszczyźnie puszcza oznaczała także pustkowie, stąd puszcza w starych przekładach Biblii. Z czasem zwrot zaczął oznaczać wołanie, którego nikt nie słyszy."
    }
   ],
   "today": "Mówimy tak o ostrzeżeniach, które wszyscy ignorują.",
@@ -1689,8 +1689,8 @@
   "hook": "Kto kazał mierzyć siły na zamiary?",
   "story": [
    {
-    "title": "Oda młodego poety",
-    "text": "W 1820 roku Adam Mickiewicz napisał Odę do młodości: „Mierz siłę na zamiary, nie zamiar podług sił”. To wezwanie romantyka do odwagi."
+    "title": "Pieśń młodych przyjaciół",
+    "text": "W 1820 roku Adam Mickiewicz napisał dla kolegów z wileńskiego uniwersytetu Pieśń filaretów: „Mierz siłę na zamiary, nie zamiar podług sił”. To wezwanie romantyka do odwagi."
    },
    {
     "title": "Odwrócony sens",
@@ -1706,7 +1706,7 @@
    "question": "W jakim utworze pojawia się ten zwrot?",
    "choices": [
     "Pan Tadeusz",
-    "Oda do młodości",
+    "Pieśń filaretów",
     "Dziady"
    ],
    "answer": 1
@@ -1925,7 +1925,7 @@
    },
    {
     "title": "Rym, który zapada",
-    "text": "Rym siekierka i kijek sprawił, że przysłowie przetrwało stulecia. Używa się go do dziś w polityce i ekonomii."
+    "text": "Rym stryjek i kijek sprawił, że przysłowie przetrwało stulecia. Używa się go do dziś w polityce i ekonomii."
    }
   ],
   "today": "Mówimy tak o złej zamianie lub decyzji.",
@@ -1949,16 +1949,16 @@
   "meaning": "Cieszyć się z zysku, którego jeszcze nie ma.",
   "level": 2,
   "theme": "trade",
-  "era": "Bajka ezopowa",
+  "era": "Bajka La Fontaine'a",
   "hook": "Kto sprzedaje skórę niezłowionego niedźwiedzia?",
   "story": [
    {
     "title": "Bajka",
-    "text": "Ezop i La Fontaine opowiadali o myśliwych, którzy sprzedali skórę niedźwiedzia, zanim go upolowali. Niedźwiedź uciekł, a oni zostali z długiem."
+    "text": "W bajce La Fontaine'a z XVII wieku dwaj kompani sprzedali skórę niedźwiedzia, zanim go upolowali. Gdy zwierz ruszył na nich, jeden uciekł na drzewo, a drugi udawał martwego."
    },
    {
     "title": "Przestroga",
-    "text": "Polskie przysłowie zachowało ten obraz. Kto dzieli skórę na niedźwiedziu, planuje łup, który wciąż chodzi po lesie."
+    "text": "Polskie przysłowie używa tego samego obrazu. Kto dzieli skórę na niedźwiedziu, planuje łup, który wciąż chodzi po lesie."
    }
   ],
   "today": "Ostrzegamy tak przed przedwczesną radością.",
@@ -1969,8 +1969,8 @@
   "quiz": {
    "question": "Kto opowiadał tę bajkę?",
    "choices": [
-    "Krasicki i Mickiewicz",
-    "Ezop i La Fontaine",
+    "Homer",
+    "La Fontaine",
     "Grimmowie"
    ],
    "answer": 1
@@ -2359,7 +2359,7 @@
   "today": "Mówimy tak o kimś, kto ukrywa złe zamiary.",
   "examples": [
    "Ten miły doradca okazał się wilkiem w owczej skórze.",
-   "Uważaj na wilków w owczej skórze."
+   "Uważaj na wilki w owczej skórze."
   ],
   "quiz": {
    "question": "Gdzie pada ostrzeżenie przed wilkami w owczej skórze?",
@@ -2418,8 +2418,8 @@
   "hook": "Jak Aleksander Wielki rozwiązał zagadkę, której nikt nie umiał rozwiązać?",
   "story": [
    {
-    "title": "Wóz w Gordion",
-    "text": "W mieście Gordion stał dawny wóz króla, przywiązany do dyszla niezwykle splątanym węzłem."
+    "title": "Wóz w Gordionie",
+    "text": "W mieście Gordion stał dawny wóz króla. Jego jarzmo przywiązano do dyszla niezwykle splątanym węzłem."
    },
    {
     "title": "Przepowiednia",
@@ -2871,7 +2871,7 @@
    },
    {
     "title": "Puste nakrycie",
-    "text": "Stąd zwyczaj zostawiania na Wigilię wolnego miejsca dla niespodziewanego gościa."
+    "text": "Z tą gościnnością łączy się dziś zwyczaj zostawiania na Wigilię wolnego miejsca dla niespodziewanego gościa. Dawniej wiązano je też z pamięcią o zmarłych."
    }
   ],
   "today": "Mówimy tak, zapraszając gościa do stołu.",
@@ -2973,12 +2973,12 @@
   "hook": "Dlaczego właśnie Czesi?",
   "story": [
    {
-    "title": "Kino sąsiadów",
-    "text": "Czeskie kino, zwłaszcza w latach 60., słynęło z absurdalnego humoru i zaskakujących zakończeń."
+    "title": "Nikt nic nie wie",
+    "text": "Zwrot najczęściej wywodzi się od czechosłowackiej komedii z 1947 roku, znanej w Polsce pod tytułem „Nikt nic nie wie”."
    },
    {
     "title": "Polska widownia",
-    "text": "Polacy oglądali te filmy chętnie, ale wielu wychodziło z kina, nie wiedząc, o co chodziło."
+    "text": "Tytuł pasował do każdego zamieszania. Skojarzenie umocniło późniejsze czeskie kino, pełne absurdalnego humoru."
    },
    {
     "title": "Wyrażenie",
@@ -3080,7 +3080,7 @@
   "meaning": "Nie wiadomo, jak się skończy, może być tak albo inaczej.",
   "level": 2,
   "theme": "church",
-  "era": "Starożytność",
+  "era": "Dawna polszczyzna",
   "hook": "Jak wyrocznia mogła się nigdy nie pomylić?",
   "story": [
    {

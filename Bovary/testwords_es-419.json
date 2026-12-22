@@ -27,71 +27,198 @@
  {
   "word": "Pusilánime",
   "level": 1,
-  "definition": "Falto de ánimo y de valor.",
-  "etymology": "Del latín pusillus, «muy pequeño», y animus, «alma».",
-  "story": "Literalmente «de alma pequeña»: lo contrario exacto de magnánimo, «de alma grande»."
+  "definition": "Que se acobarda ante cualquier dificultad y no se atreve a actuar ni a defender lo suyo.",
+  "etymology": "Del latín pusillanimis, formado con pusillus, «muy pequeño», y animus, «ánimo, espíritu». El latín copiaba así, pieza por pieza, una palabra griega que significaba «de alma pequeña».",
+  "story": "En Atenas, hacia 330 a. C., Aristóteles describe a sus alumnos un personaje curioso: el hombre de alma pequeña. No es malo ni tonto. Merece cosas buenas y no se atreve a pedirlas, porque se cree menos de lo que es. Lo opone al magnánimo, el de alma grande.",
+  "parts": [
+   {
+    "word": "pusillus",
+    "note": "Muy pequeño, débil, casi insignificante, en latín."
+   },
+   {
+    "word": "animus",
+    "note": "El ánimo, el valor con que uno se enfrenta a las cosas. Está también en «animar» y en «magnánimo», de alma grande."
+   }
+  ],
+  "join": "+",
+  "example": "No seas pusilánime: si el trabajo es tuyo, firma con tu nombre.",
+  "tip": "Es una palabra culta y siempre despectiva. Sirve igual para hombres y mujeres, y también para lo que hacen: una respuesta pusilánime, un acuerdo pusilánime."
  },
  {
   "word": "Lacónico",
   "level": 1,
-  "definition": "Breve, de muy pocas palabras.",
-  "etymology": "De Laconia, la región de Esparta.",
-  "story": "Filipo de Macedonia amenazó a Esparta: «Si invado Laconia, arrasaré vuestra ciudad». Los espartanos respondieron con una sola palabra: «Si»."
+  "definition": "Que dice lo que tiene que decir en muy pocas palabras. Se aplica a personas, respuestas y mensajes.",
+  "etymology": "Del griego lakōnikós, «de Laconia», la región de Grecia cuya capital era Esparta. Sus habitantes tenían fama en todo el mundo griego de hablar poco y con puntería.",
+  "story": "Siglo IV a. C. Filipo de Macedonia, padre de Alejandro Magno, ha sometido a media Grecia y amenaza a Esparta: «Si entro en Laconia, los echaré a todos». Los espartanos, cuenta Plutarco, le contestaron con una carta de una sola palabra: «Si».",
+  "example": "Le escribí tres párrafos y recibí una respuesta lacónica: «Está bien».",
+  "tip": "No equivale a «antipático» ni a «seco»: una frase lacónica puede ser amable, e incluso brillante. Para quien habla poco por carácter existe otra palabra, «taciturno»."
  },
  {
   "word": "Atrabiliario",
   "level": 1,
-  "definition": "De carácter destemplado y violento.",
-  "etymology": "Del latín atra bilis, «bilis negra».",
-  "story": "La medicina antigua creía que un exceso de bilis negra volvía a la gente triste e irritable."
+  "definition": "De genio violento e irritable, que salta por cualquier cosa y trata mal a los demás.",
+  "etymology": "Del latín atra bilis, «bilis negra». Es la misma idea que hay dentro de «melancolía», hecha con las palabras griegas que significan «negra» y «bilis».",
+  "story": "Consulta de un médico, en la Roma del siglo II. El paciente grita, no duerme, sospecha de todos. Galeno y sus seguidores no hablan de carácter, sino de líquidos: el cuerpo tiene cuatro, y a este hombre le sobra bilis negra. La teoría duró más de mil años; la palabra, más.",
+  "parts": [
+   {
+    "word": "atra",
+    "note": "Negra, en latín, con un matiz sombrío: un negro mate, de mal agüero."
+   },
+   {
+    "word": "bilis",
+    "note": "El líquido amargo que produce el hígado. Los médicos antiguos imaginaban, además de la amarilla, una bilis negra que nadie ha encontrado nunca."
+   }
+  ],
+  "join": "+",
+  "example": "El director, atrabiliario y temido, despedía a la gente por un café frío.",
+  "tip": "Es una palabra literaria, más fuerte que «gruñón». Se dice sobre todo de personas con poder o de su carácter: un jefe atrabiliario, un humor atrabiliario."
  },
  {
   "word": "Inefable",
   "level": 1,
-  "definition": "Que no se puede explicar con palabras.",
-  "etymology": "Del latín ineffabilis, «que no puede decirse».",
-  "story": "Primero se dijo del nombre de Dios, que no debía pronunciarse. Hoy basta con un atardecer."
+  "definition": "Tan intenso, tan hermoso o tan extraño que no hay palabras para decirlo.",
+  "etymology": "Del latín ineffabilis, «que no se puede decir», formado con in-, que niega, y effari, «decir en voz alta». De la misma familia latina vienen «fábula» y «afable».",
+  "story": "Jerusalén, hace dos mil años. Según la tradición judía, el nombre de Dios solo se pronunciaba un día al año, en la fiesta del Perdón, y solo podía hacerlo el sumo sacerdote dentro del Templo. Los demás decían «el Señor». Aquel nombre fue, para los creyentes, lo inefable por excelencia.",
+  "parts": [
+   {
+    "word": "in-",
+    "note": "No: el prefijo que niega, como en «invisible» o «increíble»."
+   },
+   {
+    "word": "effabilis",
+    "note": "Que puede decirse en voz alta, del verbo effari, «hablar, pronunciar»."
+   }
+  ],
+  "join": "+",
+  "example": "Al ver a su hija por primera vez sintió una alegría inefable.",
+  "tip": "Es palabra elegante, de lo sublime. En España y en América también se usa con sorna para alguien pintoresco: «el inefable señor Gómez»."
  },
  {
   "word": "Sicofante",
   "level": 1,
-  "definition": "Impostor, calumniador.",
-  "etymology": "Del griego sykophántes, «el que muestra el higo».",
-  "story": "En Atenas era un denunciante profesional. ¿Por qué el higo? Ni los propios griegos se ponían de acuerdo."
+  "definition": "Persona que acusa a otros con mentiras para sacar provecho; por extensión, impostor y calumniador.",
+  "etymology": "Del griego sykophántēs, formado con sŷkon, «higo», y phaínein, «mostrar». Que la palabra contiene un higo es seguro; por qué lo contiene se discute desde la Antigüedad.",
+  "story": "Atenas, siglo V a. C. No hay fiscales: cualquier ciudadano puede denunciar a otro y, en ciertos casos, cobrar parte de la multa. Algunos lo convierten en oficio y amenazan a los ricos con un juicio. Plutarco cuenta que los primeros denunciaban a quien sacaba higos de la ciudad cuando estaba prohibido.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "Higo, en griego. La misma raíz está en «sicómoro», una higuera de Egipto."
+   },
+   {
+    "word": "phaínein",
+    "note": "Mostrar, sacar a la luz. También está en «fenómeno», lo que se muestra."
+   }
+  ],
+  "join": "+",
+  "example": "El periódico vivía de los rumores de un sicofante al que nadie había visto la cara.",
+  "tip": "Es muy rara y muy culta. Cuidado con el inglés sycophant, que significa «adulador»: en español, el sicofante no halaga, calumnia."
  },
  {
   "word": "Petricor",
   "level": 2,
-  "definition": "El olor de la lluvia sobre la tierra seca.",
-  "etymology": "Del griego petra, «piedra», e ichor, la sangre de los dioses.",
-  "story": "Dos químicos australianos lo inventaron en 1964, al descubrir el aceite que guardan las piedras y que la lluvia libera."
+  "definition": "El olor que sube de la tierra seca cuando empieza a llover.",
+  "etymology": "Es una palabra moderna hecha con piezas griegas: pétra, «piedra», e ichṓr, el líquido que corría por las venas de los dioses en lugar de sangre. Nació en inglés, petrichor.",
+  "story": "Australia, 1964. Isabel Joy Bear y Richard Thomas, dos químicos, publican en la revista Nature la explicación de un olor que todo el mundo conocía y nadie sabía nombrar. En los meses secos, piedras y arcillas se cargan de aceites de las plantas; la primera lluvia los suelta en el aire.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "Piedra, en griego. De ahí vienen también «petrificar» y «petróleo», el aceite de la piedra."
+   },
+   {
+    "word": "ichṓr",
+    "note": "La sangre de los dioses griegos: en la Ilíada, es lo que brota cuando un guerrero hiere a Afrodita."
+   }
+  ],
+  "join": "+",
+  "example": "Abrió la ventana con las primeras gotas y la casa se llenó de petricor.",
+  "tip": "Se pronuncia con el acento al final: petricor. Es masculino, el petricor, y nombra solo el olor de la lluvia sobre suelo seco, no el de la tierra ya empapada.",
+  "image": "petrichor",
+  "image_caption": "La lluvia cae sobre un camino · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Calipigia",
   "level": 2,
-  "definition": "Dicho de una mujer: de nalgas hermosas.",
-  "etymology": "Del griego kallos, «belleza», y pygé, «nalgas».",
-  "story": "Una estatua antigua del museo de Nápoles se llama la Venus calipigia: se levanta la túnica para mirarse."
+  "definition": "Que tiene las nalgas hermosas. Se dice de una mujer y, sobre todo, de una célebre estatua de Venus.",
+  "etymology": "Del griego kallípygos, formado con kállos, «belleza», y pygḗ, «nalga». Los griegos lo usaban ya como sobrenombre de Afrodita, la diosa que los romanos llamaron Venus.",
+  "story": "Dos hermanas campesinas de Siracusa, en Sicilia, discuten cuál de las dos tiene las nalgas más bonitas y ponen de juez al primer joven que pasa. Cada una acaba casada con un hijo rico, y las dos levantan un templo a Afrodita Calipigia. Lo cuenta Ateneo, un autor griego amigo de los chismes.",
+  "parts": [
+   {
+    "word": "kállos",
+    "note": "Belleza, en griego. Está también en «caligrafía», la escritura hermosa."
+   },
+   {
+    "word": "pygḗ",
+    "note": "Nalga, en griego. La llevan en su nombre algunos animales: el pigargo es un águila de cola blanca."
+   }
+  ],
+  "join": "+",
+  "example": "En Nápoles, los visitantes rodean la Venus calipigia para verla desde atrás.",
+  "tip": "Es culta y suele decirse con una sonrisa. La estatua, una copia romana en mármol, está en el Museo Arqueológico de Nápoles y mira por encima del hombro su propia espalda."
  },
  {
   "word": "Ataraxia",
   "level": 2,
-  "definition": "Serenidad del alma, libre de toda turbación.",
-  "etymology": "Del griego ataraxía, «ausencia de agitación».",
-  "story": "Era el ideal de epicúreos y estoicos: que nada de fuera pueda alterarte."
+  "definition": "Tranquilidad profunda de quien no se deja alterar por el miedo, los deseos ni las desgracias.",
+  "etymology": "Del griego ataraxía, «ausencia de agitación», formado con a-, que niega, y una palabra de la familia de tarássein, «agitar, revolver», que se decía también del agua.",
+  "story": "Una tormenta sacude un barco y los pasajeros gritan. El filósofo Pirrón señala a un cerdito que sigue comiendo en cubierta: así de tranquilo, dice, debería estar el sabio. Poco después, en un jardín de Atenas, Epicuro hizo de esa calma la meta de la vida feliz.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Sin: el prefijo griego que niega, como en «ateo» o «anónimo»."
+   },
+   {
+    "word": "taraxía",
+    "note": "Agitación, desorden: lo que le pasa al mar con el viento y al ánimo con el miedo."
+   }
+  ],
+  "join": "+",
+  "example": "Mientras todos discutían por el estacionamiento, ella leía con una ataraxia envidiable.",
+  "tip": "No es pereza ni indiferencia: quien vive en ataraxia siente, pero no se deja arrastrar. Es palabra de filosofía, y en la conversación suena a broma culta.",
+  "image": "epicurus",
+  "image_caption": "Epicuro, retrato en mármol"
  },
  {
   "word": "Hápax",
   "level": 2,
-  "definition": "Palabra que aparece una sola vez en un texto o en una lengua.",
-  "etymology": "Del griego hápax legómenon, «dicho una sola vez».",
-  "story": "En los poemas de Homero hay cientos: su sentido solo se adivina por el contexto."
+  "definition": "Palabra que aparece una sola vez en un texto, en la obra de un autor o en todo lo que se conserva de una lengua.",
+  "etymology": "Del griego hápax legómenon, «dicho una sola vez». Los eruditos antiguos lo anotaban en el margen de los manuscritos; hoy nos quedamos con la primera mitad.",
+  "story": "En el Génesis, Dios manda a Noé construir el arca con madera de gófer. ¿Qué árbol es? Nadie lo sabe: la palabra no vuelve a aparecer en toda la Biblia hebrea. Se ha propuesto el ciprés, el cedro, el pino. Con un solo ejemplo, el traductor solo puede adivinar.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "Una sola vez, en griego."
+   },
+   {
+    "word": "legómenon",
+    "note": "Dicho: del verbo légein, «decir», que está también en «léxico»."
+   }
+  ],
+  "join": "+",
+  "example": "El verso es difícil porque contiene un hápax: no hay otra frase con la que comparar.",
+  "tip": "Lleva tilde y hache, y no cambia en plural: un hápax, dos hápax. También se usa en sentido figurado para algo que ocurre una sola vez en la vida.",
+  "image": "noahs_ark",
+  "image_caption": "El arca de Noé y los animales que suben a bordo · Edward Hicks"
  },
  {
   "word": "Palimpsesto",
   "level": 2,
-  "definition": "Manuscrito que conserva huellas de una escritura anterior borrada.",
-  "etymology": "Del griego palímpsestos, «raspado de nuevo».",
-  "story": "Los monjes raspaban pergaminos viejos para reutilizarlos. En 1906, bajo un libro de oraciones, apareció una obra perdida de Arquímedes."
+  "definition": "Manuscrito escrito encima de otro que se había borrado, y en el que todavía se ven huellas del texto antiguo.",
+  "etymology": "Del griego palímpsestos, «raspado de nuevo», formado con pálin, «otra vez», y psân, «rascar, frotar».",
+  "story": "Constantinopla, 1906. El danés Johan Heiberg examina un libro de oraciones del siglo XIII y ve, bajo los rezos, unas líneas borrosas de geometría. Es Arquímedes. El pergamino, hecho de piel, era caro: un monje había borrado las páginas y escrito encima, sin saber lo que tapaba.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "Otra vez, hacia atrás. Está también en «palíndromo», la frase que se lee igual al revés."
+   },
+   {
+    "word": "psân",
+    "note": "Rascar, frotar: el gesto de quien borra una página de pergamino para volver a usarla."
+   }
+  ],
+  "join": "+",
+  "example": "La ciudad es un palimpsesto: bajo cada plaza asoma otra más antigua.",
+  "tip": "En sentido figurado se dice de todo lo que guarda capas de su pasado: una ciudad, una fachada, un recuerdo. Atención a la secuencia de consonantes: palimpsesto, con mps.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "El palimpsesto de Arquímedes: las figuras del texto antiguo asoman bajo el rezo escrito encima · Matthew Kon"
  }
 ]

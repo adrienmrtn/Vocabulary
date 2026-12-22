@@ -1,8 +1,19 @@
 {
  "expression": "Ni luk jeo ni luk mirisao",
- "meaning": "Praviti se potpuno nevinim i nimalo upućenim u nešto.",
- "origin": "Točan izvor nije poznat; izraz se oslanja na to da se luk osjeti u dahu, pa onaj tko ga nije ni jeo ni mirisao nema što skrivati.",
- "story": "Zamislite nekoga s mirisom luka u dahu kako tvrdi da ga nije ni taknuo. Izraz se koristi upravo za takve: one koji glume da nemaju veze sa stvari, iako su je baš oni zakuhali.",
- "example": "Razbio je vazu, a sada sjedi kao da ni luk jeo ni luk mirisao.",
- "tip": "Često s ironijom, za nekoga tko se pravi nevin, a nije."
+ "meaning": "Praviti se potpuno nevin i neupućen, kao da s nečim nemamo baš nikakve veze.",
+ "parts": [
+  {
+   "word": "Ni luk jeo",
+   "note": "Nije ga ni okusio. Tko jede luk, ne može to zatajiti: miris mu satima ostaje u dahu i na prstima."
+  },
+  {
+   "word": "ni luk mirisao",
+   "note": "Nije mu se ni približio. Tvrdnja ide korak dalje od prve, i upravo zato zvuči sumnjivo."
+  }
+ ],
+ "join": "+",
+ "origin": "Autora i mjesto nastanka ne znamo. To je stara pučka izreka, dobro poznata i u Bosni i u Srbiji. Slika je svima bila jasna, jer je luk bio svakodnevna hrana na svakom seoskom stolu.",
+ "story": "Iz smočnice je nestao vijenac luka. Majka postroji djecu i pita tko je bio. Najmlađi razrogači oči: on luk nije ni jeo ni mirisao! Samo što se to, čim zine, osjeti preko cijele kuhinje.\n\nIzreka danas cilja upravo na takvu glumu. Nema više luka, ali ostaju nevino lice i trag koji sve odaje.",
+ "example": "Razbio je vazu, a sada sjedi kao da nije ni luk jeo ni luk mirisao.",
+ "tip": "Gotovo uvijek je ironična: govornik zna istinu. Najčešće ide uz »praviti se« ili »kao da«, i to o nekom drugom, rijetko o sebi."
 }

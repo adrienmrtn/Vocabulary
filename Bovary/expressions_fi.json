@@ -5,12 +5,12 @@
   "meaning": "Onnistua täydellisesti, juuri niin kuin suunniteltiin.",
   "level": 1,
   "theme": "stage",
-  "era": "1990-luvun loppu",
+  "era": "2000-luku",
   "hook": "Mikä on Strömsö, ja miksi siellä kaikki onnistuu?",
   "story": [
    {
     "title": "Televisio-ohjelma",
-    "text": "Strömsö on Ylen ruotsinkielinen tee se itse -ohjelma, jota on esitetty 1990-luvun lopulta asti. Siinä rakennetaan, laitetaan ruokaa ja sisustetaan kauniissa huvilassa."
+    "text": "Strömsö on Ylen ruotsinkielinen tee se itse -ohjelma, jota on esitetty vuodesta 2002. Siinä rakennetaan, laitetaan ruokaa ja sisustetaan kauniissa huvilassa."
    },
    {
     "title": "Aina onnistuu",
@@ -55,7 +55,7 @@
    },
    {
     "title": "Yhteinen kuva",
-    "text": "Sama kuva tunnetaan monessa kielessä. Englannissa puhutaan sikakaupasta säkissä, ruotsissa ja saksassa ostetaan kissa säkissä."
+    "text": "Sama kuva tunnetaan monessa kielessä. Englannissa ja ruotsissa puhutaan siasta säkissä, saksassa ja tanskassa ostetaan kissa säkissä."
    }
   ],
   "today": "Sanontaa käytetään kaupoista ja sopimuksista, joissa ostaja ei tiedä, mitä saa.",
@@ -76,11 +76,11 @@
  {
   "id": "fi-ottaa-onkeensa",
   "expression": "Ottaa onkeensa",
-  "meaning": "Loukkaantua jostakin, pahastua.",
+  "meaning": "Ottaa opikseen, ottaa neuvo tai moite varteen.",
   "level": 1,
   "theme": "sea",
   "era": "Kalastusperinne",
-  "hook": "Mitä onki tekee loukkaantumisessa?",
+  "hook": "Mitä onki tekee, kun neuvo menee perille?",
   "story": [
    {
     "title": "Ongella",
@@ -88,17 +88,17 @@
    },
    {
     "title": "Koukussa",
-    "text": "Ihminen, joka ottaa jonkin sanan onkeensa, tarttuu siihen kuin kala syöttiin. Sana jää kiinni, eikä siitä pääse eroon."
+    "text": "Ihminen, joka ottaa neuvon onkeensa, tarttuu siihen kuin kala syöttiin. Neuvo jää kiinni eikä pääse unohtumaan."
    },
    {
     "title": "Kalastajakansan kieli",
     "text": "Kalastus on Suomessa ollut tärkeä elinkeino järvien ja meren äärellä. Siksi kalastuksen kuvia on jäänyt kieleen runsaasti."
    }
   ],
-  "today": "Sanontaa käytetään, kun joku pahastuu, usein tarpeettomasti.",
+  "today": "Sanontaa käytetään, kun joku ottaa neuvon, varoituksen tai moitteen vakavasti.",
   "examples": [
-   "Älä ota onkeesi, se oli vain vitsi.",
-   "Hän otti onkeensa esimiehen kommentin."
+   "Ota tästä onkeesi, äläkä tee samaa virhettä uudelleen.",
+   "Hän otti onkeensa valmentajan neuvoista."
   ],
   "quiz": {
    "question": "Mihin kuvaan sanonta perustuu?",
@@ -1162,7 +1162,7 @@
   "story": [
    {
     "title": "Onnekas isku",
-    "text": "Kärpäsläpsyllä kahden kärpäsen tappaminen kerralla säästää vaivaa."
+    "text": "Kahden kärpäsen tappaminen yhdellä kärpäslätkän iskulla säästää vaivaa."
    },
    {
     "title": "Muissa kielissä",
@@ -1194,7 +1194,7 @@
   "hook": "Mitä Canossassa tapahtui?",
   "story": [
    {
-    "title": "Keisari lumessa",
+    "title": "Kuningas lumessa",
     "text": "Tammikuussa 1077 kuningas Henrik IV saapui Canossan linnaan pyytämään paavi Gregorius VII:ltä kirkonkirouksen purkamista. Kronikoiden mukaan hän seisoi katuvaisena portilla kolme päivää."
    },
    {
@@ -1558,11 +1558,11 @@
   "story": [
    {
     "title": "Faabeli",
-    "text": "Aisopos ja La Fontaine kertoivat metsästäjistä, jotka myivät karhun taljan ennen kuin olivat saaneet karhua kiinni."
+    "text": "La Fontaine kertoi vuonna 1668 kahdesta ystävyksestä, jotka myivät karhun taljan ennen kuin olivat saaneet karhua kiinni."
    },
    {
     "title": "Varoitus",
-    "text": "Karhu pääsi karkuun, ja metsästäjät jäivät velkaa. Suomessa, karhun maassa, kuva on erityisen eloisa."
+    "text": "Kun karhu ilmestyi, he pelästyivät pahanpäiväisesti ja kauppa raukesi. Suomessa, karhun maassa, kuva on erityisen eloisa."
    }
   ],
   "today": "Varoitamme iloitsemasta liian aikaisin.",
@@ -1573,7 +1573,7 @@
   "quiz": {
    "question": "Kuka kertoi faabelin?",
    "choices": [
-    "Aisopos ja La Fontaine",
+    "La Fontaine",
     "Aleksis Kivi",
     "Grimmin veljekset"
    ],
@@ -2030,7 +2030,7 @@
   "today": "Sanomme sitä täydestä laiskuudesta.",
   "examples": [
    "Hän ei pannut tikkua ristiin koko viikolla.",
-   "Muut tekivät työt, hän ei tikkua ristiin."
+   "Muut tekivät työt, hän ei pannut tikkua ristiin."
   ],
   "quiz": {
    "question": "Mitä ilmaus kuvaa?",
@@ -2387,7 +2387,7 @@
    },
    {
     "title": "Monissa kielissä",
-    "text": "Saksassa tehdään hyttysestä norsu, ruotsissa kanasta höyhen."
+    "text": "Saksassa tehdään hyttysestä norsu, ruotsissa höyhenestä kana."
    }
   ],
   "today": "Liioittelusta.",
@@ -2660,7 +2660,7 @@
    "Hänen akilleen kantapäänsä on kärsimättömyys."
   ],
   "quiz": {
-   "question": "Mihin Akilleus osui?",
+   "question": "Mihin nuoli osui?",
    "choices": [
     "Kantapäähän",
     "Sydämeen",
@@ -2895,7 +2895,7 @@
    "choices": [
     "Hoosean kirjassa",
     "Kalevalassa",
-    "Lukasin evankeliumissa"
+    "Luukkaan evankeliumissa"
    ],
    "answer": 0
   }
@@ -2903,7 +2903,7 @@
  {
   "id": "fi-panna-jauhot-suuhun",
   "expression": "Panna jauhot suuhun",
-  "meaning": "Vaieta, ei osata vastata.",
+  "meaning": "Saada joku sanattomaksi, vaientaa.",
   "level": 2,
   "theme": "kitchen",
   "era": "Kansanomainen",
@@ -2920,8 +2920,8 @@
   ],
   "today": "Hämmentyneestä vaikenemisesta.",
   "examples": [
-   "Hän pani jauhot suuhun.",
-   "Kysymys pani poliitikon jauhot suuhun."
+   "Vastaus pani hänelle jauhot suuhun.",
+   "Kysymys pani poliitikolle jauhot suuhun."
   ],
   "quiz": {
    "question": "Miksi ei voi puhua?",
@@ -3001,8 +3001,8 @@
  },
  {
   "id": "fi-mita-lusikalla-annetaan",
-  "expression": "Mitä lusikalla annetaan, sitä ei kauhalla vaadita",
-  "meaning": "Ei voi odottaa enempää kuin on annettu.",
+  "expression": "Ei voi kauhalla vaatia, jos on lusikalla annettu",
+  "meaning": "Keneltäkään ei voi vaatia enempää kuin hänelle on kykyjä annettu.",
   "level": 2,
   "theme": "kitchen",
   "era": "Kansanomainen",
@@ -3014,13 +3014,13 @@
    },
    {
     "title": "Kohtuus",
-    "text": "Sananlasku muistuttaa, ettei pienistä lahjoista voi odottaa suuria."
+    "text": "Sananlasku muistuttaa, ettei vähäisiltä kyvyiltä voi odottaa suuria."
    }
   ],
-  "today": "Kohtuullisista odotuksista.",
+  "today": "Ihmisen kyvyistä, usein hieman ilkikurisesti.",
   "examples": [
-   "Mitä lusikalla annetaan, sitä ei kauhalla vaadita.",
-   "Älä vaadi liikoja: mitä lusikalla annetaan, sitä ei kauhalla vaadita."
+   "Ei voi kauhalla vaatia, jos on lusikalla annettu.",
+   "Älä ole hänelle liian ankara: ei voi kauhalla vaatia, jos on lusikalla annettu."
   ],
   "quiz": {
    "question": "Kumpi on isompi?",

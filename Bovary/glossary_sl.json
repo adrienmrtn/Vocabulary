@@ -1,0 +1,1421 @@
+[
+ {
+  "terms": [
+   "Špartanci",
+   "Sparte",
+   "Šparta",
+   "Šparti",
+   "Šparto"
+  ],
+  "title": "Šparta",
+  "text": "Grško mesto bojevnikov na jugu Peloponeza. Dečke so že pri sedmih letih odpeljali od doma na vojaško vzgojo, učili pa so jih tudi govoriti na kratko.",
+  "map": {
+   "lat": 37.08,
+   "lon": 22.43,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Šparta"
+  }
+ },
+ {
+  "terms": [
+   "Lakonija",
+   "Lakonijo"
+  ],
+  "title": "Lakonija",
+  "text": "Pokrajina na jugu grškega polotoka Peloponeza, okoli Šparte. Gore jo zapirajo z več strani in mesto dolgo ni imelo niti obzidja.",
+  "map": {
+   "lat": 36.95,
+   "lon": 22.5,
+   "radius_km": 45,
+   "span_km": 600,
+   "label": "Lakonija"
+  }
+ },
+ {
+  "terms": [
+   "Plutarha",
+   "Plutarhu",
+   "Plutarh"
+  ],
+  "title": "Plutarh",
+  "text": "Grški pisec s konca 1. stoletja. V Vzporednih življenjepisih je opisal slavne Grke in Rimljane, najraje skozi drobne zgodbe in duhovite odgovore."
+ },
+ {
+  "terms": [
+   "Aristotelu",
+   "Aristotel"
+  ],
+  "title": "Aristotel",
+  "text": "Grški filozof iz 4. stoletja pr. n. št., Platonov učenec in učitelj mladega Aleksandra Velikega. Pisal je o vsem, od etike in politike do žuželk in rib."
+ },
+ {
+  "terms": [
+   "Nikomahovi"
+  ],
+  "title": "Nikomahova etika",
+  "text": "Aristotelova knjiga o tem, kako dobro živeti. Glavna misel: vrlina je prava mera med dvema skrajnostma. Ime ima po Nikomahu, kakor je bilo ime njegovemu očetu in sinu."
+ },
+ {
+  "terms": [
+   "Filip Makedonski"
+  ],
+  "title": "Filip Makedonski",
+  "text": "Kralj Makedonije od 359 do 336 pr. n. št. Iz majhne severne dežele je ustvaril silo, ki si je podredila skoraj vso Grčijo. Nasledil ga je sin Aleksander."
+ },
+ {
+  "terms": [
+   "Aleksandra Velikega",
+   "Aleksander Veliki"
+  ],
+  "title": "Aleksander Veliki",
+  "text": "Makedonski kralj, ki je do tridesetega leta osvojil Perzijo in prišel do Indije. Umrl je leta 323 pr. n. št. v Babilonu, star dvaintrideset let."
+ },
+ {
+  "terms": [
+   "jeruzalemskem templju"
+  ],
+  "title": "Jeruzalemski tempelj",
+  "text": "Glavno judovsko svetišče na griču v Jeruzalemu. Rimljani so ga porušili leta 70. Od njegovega podpornega zidu je ostal Zahodni zid, ob katerem še danes molijo.",
+  "map": {
+   "lat": 31.78,
+   "lon": 35.24,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Jeruzalemski tempelj"
+  }
+ },
+ {
+  "terms": [
+   "Veliki duhovnik",
+   "veliki duhovnik"
+  ],
+  "title": "Veliki duhovnik",
+  "text": "Poglavar vseh duhovnikov v jeruzalemskem templju. Le on je smel stopiti v najsvetejši prostor, in to samo en dan v letu."
+ },
+ {
+  "terms": [
+   "Dan sprave",
+   "dan sprave",
+   "dne sprave"
+  ],
+  "title": "Dan sprave",
+  "text": "Jom kipur, najsvetejši judovski praznik, septembra ali oktobra. Verniki se postijo od večera do večera in prosijo za odpuščanje grehov."
+ },
+ {
+  "terms": [
+   "Piron"
+  ],
+  "title": "Piron",
+  "text": "Grški filozof (ok. 360–270 pr. n. št.), oče skepticizma: trdil je, da ničesar ne moremo zanesljivo vedeti, zato se nima smisla vznemirjati."
+ },
+ {
+  "terms": [
+   "Epikur"
+  ],
+  "title": "Epikur",
+  "text": "Grški filozof (341–270 pr. n. št.). Učil je, da dobro življenje sestavljajo prijateljstvo in skromni užitki, brez strahu pred bogovi in smrtjo. Na njegovem vrtu so se učile tudi ženske in sužnji."
+ },
+ {
+  "terms": [
+   "Atike",
+   "Atiko"
+  ],
+  "title": "Atika",
+  "text": "Grški polotok okoli Aten. Tla so suha in kamnita: žita je vedno primanjkovalo, oljke, fige in trta pa so tam dobro uspevale.",
+  "map": {
+   "lat": 38.0,
+   "lon": 23.8,
+   "radius_km": 45,
+   "span_km": 500,
+   "label": "Atika"
+  }
+ },
+ {
+  "terms": [
+   "Nature"
+  ],
+  "title": "Nature",
+  "text": "Britanska znanstvena revija, ki izhaja od leta 1869. Je med najuglednejšimi na svetu: v njej je bila leta 1953 objavljena tudi zgradba DNK."
+ },
+ {
+  "terms": [
+   "Noetova",
+   "Noetu"
+  ],
+  "title": "Noetova barka",
+  "text": "Po Svetem pismu ogromna ladja, v kateri so Noe, njegova družina in po en par vseh živali preživeli potop. Deževalo je štirideset dni in štirideset noči.",
+  "image": "noahs_ark",
+  "image_caption": "Noetova barka in živali, ki vstopajo vanjo, kakor si jih je zamislil slikar · Edward Hicks"
+ },
+ {
+  "terms": [
+   "pergamenta",
+   "Pergament"
+  ],
+  "title": "Pergament",
+  "text": "Živalska koža, ostrgana, napeta in zglajena za pisanje. Za eno veliko knjigo je bila včasih potrebna cela čreda ovac, zato so drag list radi uporabili znova."
+ },
+ {
+  "terms": [
+   "Arhimedovega",
+   "Arhimedova",
+   "Arhimed"
+  ],
+  "title": "Arhimed",
+  "text": "Grški matematik in izumitelj iz Sirakuz (3. st. pr. n. št.). Po izročilu je z vzklikom »Eureka!« skočil iz kadi, ko je doumel, zakaj telesa v vodi postanejo lažja."
+ },
+ {
+  "terms": [
+   "Carigradu"
+  ],
+  "title": "Carigrad",
+  "text": "Staro slovensko ime za Konstantinopel, današnji Istanbul: »cesarjevo mesto«. Bil je prestolnica Bizanca, od leta 1453 pa Osmanskega cesarstva.",
+  "map": {
+   "lat": 41.01,
+   "lon": 28.96,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Carigrad"
+  }
+ },
+ {
+  "terms": [
+   "sirene",
+   "siren"
+  ],
+  "title": "Sirene",
+  "text": "V grških mitih bitja, napol ženske, napol ptice. S petjem vabijo mornarje na čeri. Odisej jih je hotel slišati, zato se je dal privezati k jamboru, posadki pa je ušesa zamašil z voskom."
+ },
+ {
+  "terms": [
+   "Odisejeva",
+   "Odiseja",
+   "Odiseji",
+   "Odisej"
+  ],
+  "title": "Odisej",
+  "text": "Zviti kralj Itake, junak Homerjeve Odiseje. Izmislil si je lesenega konja pred Trojo, nato pa je deset let blodil po morju na poti domov."
+ },
+ {
+  "terms": [
+   "Itako"
+  ],
+  "title": "Itaka",
+  "text": "Majhen, hribovit grški otok v Jonskem morju, Odisejev dom. Do njega je junak potoval deset let, čeprav je do Troje le kakih tisoč kilometrov morja.",
+  "map": {
+   "lat": 38.4,
+   "lon": 20.68,
+   "radius_km": 12,
+   "span_km": 700,
+   "label": "Itaka"
+  }
+ },
+ {
+  "terms": [
+   "Malti"
+  ],
+  "title": "Malta",
+  "text": "Otoška država v Sredozemlju, južno od Sicilije. Pisani ribiški čolni z naslikanimi očmi se imenujejo luzzu; oči na premcu naj bi ribiču prinašale srečo.",
+  "map": {
+   "lat": 35.9,
+   "lon": 14.45,
+   "radius_km": 14,
+   "span_km": 900,
+   "label": "Malta"
+  }
+ },
+ {
+  "terms": [
+   "amulet"
+  ],
+  "title": "Amulet",
+  "text": "Majhen predmet, ki ga nosimo pri sebi, da odganja nesrečo: obesek, kamen, košček korale. Od amuleta pričakujemo zaščito, od talismana pa srečo."
+ },
+ {
+  "terms": [
+   "Juvenal"
+  ],
+  "title": "Juvenal",
+  "text": "Rimski pesnik z začetka 2. stoletja, najostrejši satirik svojega časa. Njegova sta tudi »kruha in iger« in »zdrav duh v zdravem telesu«."
+ },
+ {
+  "terms": [
+   "Horacij"
+  ],
+  "title": "Horacij",
+  "text": "Rimski pesnik iz 1. st. pr. n. št., sin osvobojenega sužnja in prijatelj cesarja Avgusta. Njegov je tudi nasvet carpe diem, »užij dan«."
+ },
+ {
+  "terms": [
+   "Ciceronovega",
+   "Ciceronovo",
+   "Ciceronov",
+   "Cicerona",
+   "Ciceron",
+   "Cicero"
+  ],
+  "title": "Cicero",
+  "text": "Najslavnejši rimski govornik (106–43 pr. n. št.), odvetnik in konzul. Uprl se je Marku Antoniju in plačal z glavo: njegovo glavo in roke so razstavili na forumu."
+ },
+ {
+  "terms": [
+   "Svetoniju",
+   "Svetonij"
+  ],
+  "title": "Svetonij",
+  "text": "Rimski pisec z začetka 2. stoletja, cesarski tajnik. V življenjepisih dvanajstih cesarjev je zapisal tako državne zadeve kot dvorne čenče."
+ },
+ {
+  "terms": [
+   "Vergila",
+   "Vergilu",
+   "Vergil"
+  ],
+  "title": "Vergil",
+  "text": "Najslavnejši rimski pesnik (70–19 pr. n. št.), avtor Eneide. V srednjem veku so ga imeli tudi za čarodeja, zato so o njem nastale številne legende."
+ },
+ {
+  "terms": [
+   "Fedrovi",
+   "Fedrus"
+  ],
+  "title": "Fedrus",
+  "text": "Rimski pisec basni iz 1. stoletja, nekdanji suženj. Ezopove zgodbe o živalih je prelil v latinske verze, z njimi pa tudi kritiko mogočnežev."
+ },
+ {
+  "terms": [
+   "Ezopovi",
+   "Ezopa"
+  ],
+  "title": "Ezop",
+  "text": "Legendarni grški pripovednik, po izročilu suženj iz 6. st. pr. n. št. Njegove basni živalim v nekaj vrsticah pripišejo človeške napake."
+ },
+ {
+  "terms": [
+   "La Fontaina"
+  ],
+  "title": "La Fontaine",
+  "text": "Francoski pesnik (1621–1695). Ezopove basni je prelil v več kot dvesto pesmi, ki se jih francoski otroci še danes učijo na pamet."
+ },
+ {
+  "terms": [
+   "Platonovem",
+   "Platonov",
+   "Platonu",
+   "Platon"
+  ],
+  "title": "Platon",
+  "text": "Grški filozof (ok. 427–347 pr. n. št.), Sokratov učenec. Pisal je pogovore, v katerih učitelj z vprašanji zmede sogovornike, v Atenah pa je ustanovil Akademijo."
+ },
+ {
+  "terms": [
+   "Fajdonu",
+   "Fajdon"
+  ],
+  "title": "Fajdon",
+  "text": "Platonov dialog o Sokratovem zadnjem dnevu: v ječi, obdan s prijatelji, filozof govori o nesmrtnosti duše, nato pa mirno popije strup."
+ },
+ {
+  "terms": [
+   "Sokratova",
+   "Sokratov",
+   "Sokrata",
+   "Sokrat"
+  ],
+  "title": "Sokrat",
+  "text": "Atenski filozof, ki ni ničesar zapisal, ampak je mimoidoče spraševal, dokler niso priznali, da ne vedo. Leta 399 pr. n. št. je bil obsojen na smrt in je izpil strup trobelike."
+ },
+ {
+  "terms": [
+   "Homerjevi",
+   "Homer"
+  ],
+  "title": "Homer",
+  "text": "Grški pesnik, ki mu pripisujejo Iliado in Odisejo, iz 8. st. pr. n. št. O njem ne vemo skoraj ničesar; izročilo pravi, da je bil slep."
+ },
+ {
+  "terms": [
+   "Heziodu"
+  ],
+  "title": "Heziod",
+  "text": "Grški pesnik iz časa okoli 700 pr. n. št., kmet iz Beotije. Opisal je, kako so nastali bogovi, pa tudi, kdaj je treba orati in žeti."
+ },
+ {
+  "terms": [
+   "Lukijan"
+  ],
+  "title": "Lukijan",
+  "text": "Pisec iz 2. stoletja, rojen v Samosati, v današnji Turčiji. V grščini je pisal duhovita besedila, med drugim zgodbo o potovanju na Luno."
+ },
+ {
+  "terms": [
+   "trojanski vojni",
+   "Troje",
+   "Troji"
+  ],
+  "title": "Troja",
+  "text": "Mesto na obali današnje Turčije, ki so ga Grki po Homerju oblegali deset let. Ruševine je v 70. letih 19. stoletja izkopal Heinrich Schliemann.",
+  "map": {
+   "lat": 39.96,
+   "lon": 26.24,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Troja"
+  }
+ },
+ {
+  "terms": [
+   "Kreti"
+  ],
+  "title": "Kreta",
+  "text": "Največji grški otok. Pred 3500 leti so tam stale ogromne palače, kakršna je Knosos, s toliko prostori, da so morda navdihnile zgodbo o labirintu.",
+  "map": {
+   "lat": 35.24,
+   "lon": 24.9,
+   "radius_km": 130,
+   "span_km": 1000,
+   "label": "Kreta"
+  }
+ },
+ {
+  "terms": [
+   "Epira"
+  ],
+  "title": "Epir",
+  "text": "Gorata pokrajina na meji današnje Grčije in Albanije. Pir je od tam leta 280 pr. n. št. preplul morje z vojsko in bojnimi sloni.",
+  "map": {
+   "lat": 39.6,
+   "lon": 20.7,
+   "radius_km": 80,
+   "span_km": 900,
+   "label": "Epir"
+  }
+ },
+ {
+  "terms": [
+   "Askulu"
+  ],
+  "title": "Askul",
+  "text": "Mesto na jugu Italije, današnji Ascoli Satriano. Pir je tam leta 279 pr. n. št. premagal Rimljane, izgubil pa toliko mož, da se zmage ni mogel veseliti.",
+  "map": {
+   "lat": 41.2,
+   "lon": 15.56,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Askul"
+  }
+ },
+ {
+  "terms": [
+   "Stiks"
+  ],
+  "title": "Stiks",
+  "text": "Reka, ki v grških mitih loči svet živih od sveta mrtvih. Bogovi so prisegali pri njeni vodi in takšne prisege ni smel nihče prelomiti."
+ },
+ {
+  "terms": [
+   "Tetida"
+  ],
+  "title": "Tetida",
+  "text": "Morska boginja, Ahilova mati. Vedela je, da bo sin umrl mlad, zato ga je skušala narediti nesmrtnega."
+ },
+ {
+  "terms": [
+   "Paridova",
+   "Parisa"
+  ],
+  "title": "Paris",
+  "text": "Trojanski kraljevič, ki je ugrabil Heleno, ženo špartanskega kralja, in s tem sprožil trojansko vojno. Bolj kot po junaštvu je slovel po lokostrelstvu."
+ },
+ {
+  "terms": [
+   "Apolonova",
+   "Apolonu",
+   "Apolon"
+  ],
+  "title": "Apolon",
+  "text": "Grški bog svetlobe, glasbe in prerokovanja. Njegova rastlina je lovor: vanj se je spremenila nimfa Dafna, ko je bežala pred njim."
+ },
+ {
+  "terms": [
+   "Zevsu",
+   "Zevs"
+  ],
+  "title": "Zevs",
+  "text": "Vrhovni grški bog, gospodar neba in strele, s sedežem na Olimpu. Rimljani so mu rekli Jupiter."
+ },
+ {
+  "terms": [
+   "Tezeju",
+   "Tezej"
+  ],
+  "title": "Tezej",
+  "text": "Atenski junak, ki je ubil Minotavra. Po mitu je ob vrnitvi pozabil dvigniti belo jadro, zato se je njegov oče Egej od žalosti vrgel v morje, ki nosi njegovo ime."
+ },
+ {
+  "terms": [
+   "Heraklejevih",
+   "Heraklej",
+   "Herkul"
+  ],
+  "title": "Heraklej",
+  "text": "Najmočnejši grški junak, sin Zevsa in umrljive ženske. V blaznosti je ubil lastne otroke, dvanajst nalog pa je bilo pokora za ta zločin."
+ },
+ {
+  "terms": [
+   "hidro"
+  ],
+  "title": "Hidra",
+  "text": "Vodna kača z mnogimi glavami: za vsako odsekano sta zrasli dve. Heraklej jo je premagal šele, ko je rane ožigal z baklo."
+ },
+ {
+  "terms": [
+   "nemejskega leva"
+  ],
+  "title": "Nemejski lev",
+  "text": "Pošast iz doline Nemeje, katere kože ni mogla prebiti nobena puščica. Heraklej jo je zadavil z rokami in odtlej nosil njeno kožo."
+ },
+ {
+  "terms": [
+   "Hesperid"
+  ],
+  "title": "Hesperide",
+  "text": "Nimfe, ki so na zahodnem robu sveta varovale vrt z zlatimi jabolki. Pomagal jim je zmaj, ki ni nikoli spal."
+ },
+ {
+  "terms": [
+   "kiklop"
+  ],
+  "title": "Kiklop",
+  "text": "Enooki velikan iz grških mitov. Kiklop Polifem je Odiseja zaprl v votlino in začel jesti njegove može, dokler mu junak ni oslepil edinega očesa."
+ },
+ {
+  "terms": [
+   "Kirka"
+  ],
+  "title": "Kirka",
+  "text": "Čarovnica z otoka Ajaja, ki je Odisejeve mornarje s čašo napoja spremenila v svinje. Junaka pa je vzljubila in zadržala eno leto."
+ },
+ {
+  "terms": [
+   "Penelopa"
+  ],
+  "title": "Penelopa",
+  "text": "Odisejeva žena. Snubcem je obljubila, da bo enega izbrala, ko stke mrtvaški prt, ponoči pa je parala, kar je podnevi stkala."
+ },
+ {
+  "terms": [
+   "Karibda",
+   "Karibdo"
+  ],
+  "title": "Karibda",
+  "text": "Vrtinec iz mita so umeščali v Mesinsko ožino, med Italijo in Sicilijo. Morski tokovi tam res delajo vrtince, nevarne za majhne čolne.",
+  "map": {
+   "lat": 38.25,
+   "lon": 15.63,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Karibda"
+  }
+ },
+ {
+  "terms": [
+   "Rubikon"
+  ],
+  "title": "Rubikon",
+  "text": "Rečica v severni Italiji, ki se izliva v Jadran pri Riminiju. Danes je težko reči, kateri potok je bil pravi Rubikon, tako majhen je bil.",
+  "map": {
+   "lat": 44.09,
+   "lon": 12.4,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Rubikon"
+  }
+ },
+ {
+  "terms": [
+   "Julija Cezarja",
+   "Cezarjevega",
+   "Julij Cezar",
+   "Cezarjevem",
+   "Cezarjeva",
+   "Cezarjeve",
+   "Cezarjevi",
+   "Cezarja",
+   "Cezarju",
+   "Cezar"
+  ],
+  "title": "Julij Cezar",
+  "text": "Rimski vojskovodja in pisec (100–44 pr. n. št.). Osvojil je Galijo, zmagal v državljanski vojni in postal dosmrtni diktator. Senatorji so ga umorili na marčeve ide."
+ },
+ {
+  "terms": [
+   "Canossa",
+   "Canossi",
+   "Canosso"
+  ],
+  "title": "Canossa",
+  "text": "Utrdba na skali v severni Italiji, posest mogočne grofice Matilde. Danes so od nje ostale razvaline v predgorju Apeninov.",
+  "map": {
+   "lat": 44.57,
+   "lon": 10.46,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Canossa"
+  }
+ },
+ {
+  "terms": [
+   "Henrik IV"
+  ],
+  "title": "Henrik IV.",
+  "text": "Nemški kralj in poznejši cesar (1050–1106). Prestol je podedoval pri šestih letih in se vse življenje s papeži bojeval za to, kdo imenuje škofe."
+ },
+ {
+  "terms": [
+   "Gregorja VII"
+  ],
+  "title": "Gregor VII.",
+  "text": "Papež od 1073 do 1085, doma iz skromne družine. Zahteval je, naj bo Cerkev neodvisna od vladarjev. Umrl je v pregnanstvu v Salernu."
+ },
+ {
+  "terms": [
+   "izobčenca",
+   "izobčenje",
+   "izobčen",
+   "izobčil"
+  ],
+  "title": "Izobčenje",
+  "text": "Izključitev iz Cerkve. Izobčeni ni smel prejemati zakramentov, podložnikom pa izobčenega kralja ni bilo več treba ubogati: ostal je lahko tudi brez oblasti."
+ },
+ {
+  "terms": [
+   "Bismarck"
+  ],
+  "title": "Bismarck",
+  "text": "Otto von Bismarck (1815–1898), »železni kancler«. Leta 1871 je združil Nemčijo, nato pa se spopadel s Katoliško cerkvijo zaradi šol in duhovnikov."
+ },
+ {
+  "terms": [
+   "sirakuškemu",
+   "Sirakuze",
+   "Sirakuz"
+  ],
+  "title": "Sirakuze",
+  "text": "Grško mesto na vzhodu Sicilije, v antiki eno najbogatejših v Sredozemlju. Tam je živel tudi Arhimed.",
+  "map": {
+   "lat": 37.07,
+   "lon": 15.29,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Sirakuze"
+  }
+ },
+ {
+  "terms": [
+   "Circus Maximus"
+  ],
+  "title": "Circus Maximus",
+  "text": "Ogromno dirkališče za vozove v Rimu, dolgo okoli 600 metrov. Na tribune je šlo več kot 150.000 ljudi, več kot na današnje stadione.",
+  "map": {
+   "lat": 41.886,
+   "lon": 12.485,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Circus Maximus"
+  }
+ },
+ {
+  "terms": [
+   "gladiatorske"
+  ],
+  "title": "Gladiatorji",
+  "text": "Borci, ki so se v rimskih arenah bojevali pred občinstvom. Večinoma so bili sužnji ali ujetniki, najboljši pa so bili slavni kot današnji športniki."
+ },
+ {
+  "terms": [
+   "Sinaj"
+  ],
+  "title": "Sinaj",
+  "text": "Gora na egiptovskem polotoku z istim imenom, visoka 2285 metrov. Po Svetem pismu je Mojzes tam od Boga prejel plošči z desetimi zapovedmi.",
+  "map": {
+   "lat": 28.54,
+   "lon": 33.97,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Sinaj"
+  }
+ },
+ {
+  "terms": [
+   "gore Nebo"
+  ],
+  "title": "Gora Nebo",
+  "text": "Hrib, visok okoli 800 metrov, v današnji Jordaniji, vzhodno od Mrtvega morja. Ob jasnem dnevu se z vrha vidi vse do Jeruzalema.",
+  "map": {
+   "lat": 31.77,
+   "lon": 35.73,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Gora Nebo"
+  }
+ },
+ {
+  "terms": [
+   "Mojzesova",
+   "Mojzesovi",
+   "Mojzesovo",
+   "Mojzes"
+  ],
+  "title": "Mojzes",
+  "text": "Prerok, ki je po Svetem pismu Izraelce popeljal iz egiptovske sužnosti in jih štirideset let vodil skozi puščavo."
+ },
+ {
+  "terms": [
+   "Aron"
+  ],
+  "title": "Aron",
+  "text": "Mojzesov starejši brat in prvi izraelski veliki duhovnik. Govoril je namesto brata, ki je zase trdil, da ni zgovoren."
+ },
+ {
+  "terms": [
+   "Albert Camus",
+   "Camus"
+  ],
+  "title": "Albert Camus",
+  "text": "Francoski pisatelj, rojen v Alžiriji (1913–1960), avtor Tujca. Leta 1957 je dobil Nobelovo nagrado, tri leta pozneje je umrl v avtomobilski nesreči."
+ },
+ {
+  "terms": [
+   "Bestiariji"
+  ],
+  "title": "Bestiariji",
+  "text": "Srednjeveške knjige o živalih, kjer so prave in izmišljene stale druga ob drugi: lev ob samorogu. Vsaka je nosila tudi krščanski nauk."
+ },
+ {
+  "terms": [
+   "Caravaggio"
+  ],
+  "title": "Caravaggio",
+  "text": "Italijanski slikar (1571–1610), mojster ostre svetlobe v temi. Za svetnike so mu pozirali ljudje z ulice. V sliki Tomaž prst zares potisne v rano."
+ },
+ {
+  "terms": [
+   "satirično",
+   "satirik",
+   "Satira"
+  ],
+  "title": "Satira",
+  "text": "Delo, ki se posmehuje napakam ljudi in družbe, da bi jih popravilo ali razkrinkalo. Rimljani so jo imeli za svoj izum."
+ },
+ {
+  "terms": [
+   "basnih",
+   "Basen",
+   "basen",
+   "basni"
+  ],
+  "title": "Basen",
+  "text": "Kratka zgodba, v kateri živali govorijo in ravnajo kot ljudje, na koncu pa stoji nauk."
+ },
+ {
+  "terms": [
+   "omele"
+  ],
+  "title": "Omela",
+  "text": "Zimzelena rastlina, ki raste na vejah tujih dreves. Jagode so bele in tako lepljive, da so z njimi nekoč lovili ptice."
+ },
+ {
+  "terms": [
+   "cepci"
+  ],
+  "title": "Cepec",
+  "text": "Dve palici, spojeni z jermenom: daljšo držimo v rokah, krajša pada po klasju in izbija zrnje. Mlatili so v ritmu, po trije ali štirje."
+ },
+ {
+  "terms": [
+   "skednja",
+   "skednju"
+  ],
+  "title": "Skedenj",
+  "text": "Gospodarsko poslopje s trdim podom, kjer so shranjevali snopje in pozimi mlatili žito. Mlatiči so včasih tam tudi spali."
+ },
+ {
+  "terms": [
+   "Cehi",
+   "cehe",
+   "cehi"
+  ],
+  "title": "Ceh",
+  "text": "Združenje mojstrov iste obrti v mestu. Določalo je cene in kakovost, sprejemalo vajence in skrbelo za vdove članov."
+ },
+ {
+  "terms": [
+   "pirit"
+  ],
+  "title": "Pirit",
+  "text": "Rumenkast, bleščeč mineral iz železa in žvepla, imenovan »zlato norcev«. Je trši od zlata in se pod kladivom iskri, namesto da bi se sploščil."
+ },
+ {
+  "terms": [
+   "Medenina"
+  ],
+  "title": "Medenina",
+  "text": "Rumena zlitina bakra in cinka. Iz nje delajo trobente, kljuke in okraske, zloščena pa zlahka prevara oko."
+ },
+ {
+  "terms": [
+   "Shakespearova",
+   "Shakespearove",
+   "Shakespearovi",
+   "Shakespeara",
+   "Shakespeare",
+   "Shakespearu"
+  ],
+  "title": "William Shakespeare",
+  "text": "Angleški dramatik in pesnik (1564–1616) iz Stratforda, igralec in solastnik londonskega gledališča Globe. Napisal je več kot trideset iger, od Hamleta do Romea in Julije."
+ },
+ {
+  "terms": [
+   "Gordion"
+  ],
+  "title": "Gordion",
+  "text": "Prestolnica stare Frigije v današnji Turčiji, blizu Ankare. Tam se še danes dviga 53 metrov visoka gomila, verjetno kraljevi grob.",
+  "map": {
+   "lat": 39.65,
+   "lon": 31.99,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Gordion"
+  }
+ },
+ {
+  "terms": [
+   "Getsemani"
+  ],
+  "title": "Getsemani",
+  "text": "Oljčnik ob vznožju Oljske gore, ob jeruzalemskem obzidju. Ime pomeni »oljna stiskalnica«. Nekatere oljke tam so stare stoletja.",
+  "map": {
+   "lat": 31.779,
+   "lon": 35.24,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Getsemani"
+  }
+ },
+ {
+  "terms": [
+   "Babilonska",
+   "Babilonu"
+  ],
+  "title": "Babilon",
+  "text": "Mesto ob Evfratu, v današnjem Iraku, v 6. st. pr. n. št. največje na svetu. Stolp iz Svetega pisma je verjetno navdihnil njegov velikanski stopničasti tempelj.",
+  "map": {
+   "lat": 32.54,
+   "lon": 44.42,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Babilon"
+  }
+ },
+ {
+  "terms": [
+   "Sodome"
+  ],
+  "title": "Sodoma",
+  "text": "Mesto, ki ga je po Svetem pismu Bog zaradi pokvarjenosti uničil z ognjem in žveplom. Izročilo ga postavlja k Mrtvemu morju, kjer res stojijo solni stebri.",
+  "map": {
+   "lat": 31.1,
+   "lon": 35.4,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Sodoma"
+  }
+ },
+ {
+  "terms": [
+   "veroizpovedi"
+  ],
+  "title": "Veroizpoved",
+  "text": "Molitev, ki povzema krščansko vero in jo molijo pri nedeljski maši. V njej je rečeno, da je Jezus »trpel pod Poncijem Pilatom«."
+ },
+ {
+  "terms": [
+   "Herodu",
+   "Herod"
+  ],
+  "title": "Herod Antipa",
+  "text": "Vladar Galileje pod rimsko zaščito, sin Heroda Velikega. Dal je usmrtiti Janeza Krstnika."
+ },
+ {
+  "terms": [
+   "Galilejec"
+  ],
+  "title": "Galilejec",
+  "text": "Kdor je iz Galileje, gričevnate pokrajine na severu današnjega Izraela ob istoimenskem jezeru. Jezus je odraščal v Nazaretu, v njenem osrčju.",
+  "map": {
+   "lat": 32.8,
+   "lon": 35.4,
+   "radius_km": 35,
+   "span_km": 400,
+   "label": "Galilejec"
+  }
+ },
+ {
+  "terms": [
+   "upravitelj"
+  ],
+  "title": "Rimski upravitelj",
+  "text": "Človek, ki v cesarjevem imenu upravlja pokrajino: pobira davke, sodi in poveljuje vojski."
+ },
+ {
+  "terms": [
+   "osmanske",
+   "Osmane",
+   "Osmani"
+  ],
+  "title": "Osmani",
+  "text": "Turško cesarstvo (ok. 1300–1922), ki je v 16. stoletju obsegalo Balkan, Bližnji vzhod in severno Afriko. Njegove čete so ropale tudi po Kranjskem in Štajerskem."
+ },
+ {
+  "terms": [
+   "Knjiga o Ruti"
+  ],
+  "title": "Knjiga o Ruti",
+  "text": "Kratka svetopisemska zgodba o mladi vdovi, ki ostane pri tašči in v tujini najde nov dom. Postala je prababica kralja Davida."
+ },
+ {
+  "terms": [
+   "Tretja Mojzesova knjiga"
+  ],
+  "title": "Tretja Mojzesova knjiga",
+  "text": "Svetopisemska knjiga zakonov in obredov, imenovana tudi Levitik. Govori o daritvah, čistosti in praznikih."
+ },
+ {
+  "terms": [
+   "Prvi Mojzesovi knjigi",
+   "Genezi"
+  ],
+  "title": "Prva Mojzesova knjiga",
+  "text": "Prva knjiga Svetega pisma, tudi Geneza: stvarjenje sveta, Adam in Eva, Kajn in Abel, potop in babilonski stolp."
+ },
+ {
+  "terms": [
+   "Drugi Mojzesovi knjigi",
+   "Knjiga Exodus"
+  ],
+  "title": "Eksodus",
+  "text": "Druga knjiga Svetega pisma. Pripoveduje, kako so Izraelci pobegnili iz egiptovske sužnosti in dobili deset zapovedi."
+ },
+ {
+  "terms": [
+   "Knjigi pregovorov"
+  ],
+  "title": "Knjiga pregovorov",
+  "text": "Svetopisemska zbirka življenjskih nasvetov, po izročilu Salomonova. Večina jih gre v en sam stavek."
+ },
+ {
+  "terms": [
+   "pitijskih igrah"
+  ],
+  "title": "Pitijske igre",
+  "text": "Igre v Delfih, v čast Apolonu, vsaka štiri leta. Sprva so tekmovali v glasbi in petju, pozneje tudi v teku in dirkah z vozovi.",
+  "map": {
+   "lat": 38.48,
+   "lon": 22.5,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Pitijske igre"
+  }
+ },
+ {
+  "terms": [
+   "Sveti Hieronim",
+   "sveti Hieronim"
+  ],
+  "title": "Sveti Hieronim",
+  "text": "Cerkveni učenjak (ok. 347–420), ki je prevedel Sveto pismo v latinščino. Rojen je bil v Stridonu, katerega natančno lego še iščejo."
+ },
+ {
+  "terms": [
+   "Božja sodba"
+  ],
+  "title": "Božja sodba",
+  "text": "Srednjeveški dokaz na sodišču: obtoženec prime razbeljeno železo, roko povijejo. Če se v treh dneh čisto zaceli, ga je Bog razglasil za nedolžnega."
+ },
+ {
+  "terms": [
+   "Goriškega"
+  ],
+  "title": "Goriška",
+  "text": "Pokrajina na zahodu Slovenije, ob Soči in Vipavi, z mestom Gorica. Do leta 1918 je bila del Avstro-Ogrske; danes jo deli meja z Italijo.",
+  "map": {
+   "lat": 45.95,
+   "lon": 13.7,
+   "radius_km": 30,
+   "span_km": 400,
+   "label": "Goriška"
+  }
+ },
+ {
+  "terms": [
+   "Aleksandriji"
+  ],
+  "title": "Aleksandrija",
+  "text": "Pristaniško mesto v Egiptu, ki ga je ustanovil Aleksander Veliki. Po odprtju Sueškega prekopa leta 1869 so tam bogate evropske družine iskale varuške.",
+  "map": {
+   "lat": 31.2,
+   "lon": 29.92,
+   "radius_km": 0,
+   "span_km": 3000,
+   "label": "Aleksandrija"
+  }
+ },
+ {
+  "terms": [
+   "Prosena",
+   "ajdova"
+  ],
+  "title": "Prosena in ajdova kaša",
+  "text": "Kaša iz prosa ali ajde, oluščenih in skuhanih zrn. Preden sta prišla krompir in koruza, je bila na kmetih glavna jed."
+ },
+ {
+  "terms": [
+   "Praški groš",
+   "groša",
+   "groš"
+  ],
+  "title": "Praški groš",
+  "text": "Srebrnik, ki so ga od leta 1300 kovali v češki Kutni Hori, kjer so imeli bogate rudnike srebra. Tehtal je slabe štiri grame.",
+  "map": {
+   "lat": 49.95,
+   "lon": 15.27,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Praški groš"
+  }
+ },
+ {
+  "terms": [
+   "motovilo",
+   "motovilu"
+  ],
+  "title": "Motovilo in štrena",
+  "text": "Motovilo je lesena priprava s kraki, na katero so navijali prejo. Snete zanke niti so štrena; če se zmešajo, jih je treba ure razpletati."
+ },
+ {
+  "terms": [
+   "kolovratov",
+   "kolovrati",
+   "kolovrat"
+  ],
+  "title": "Kolovrat",
+  "text": "Priprava za predenje: noga poganja kolo, roke pa iz kosma volne ali lanu vlečejo nit. Pozimi so ob njem predice pele in si pripovedovale zgodbe."
+ },
+ {
+  "terms": [
+   "Jurčičev",
+   "Jurčič"
+  ],
+  "title": "Josip Jurčič",
+  "text": "Pisatelj z Muljave na Dolenjskem (1844–1881). Desetega brata je izdal pri dvaindvajsetih letih; umrl je mlad, za jetiko."
+ },
+ {
+  "terms": [
+   "Cankarjevem",
+   "Cankarja",
+   "Cankarju",
+   "Cankar"
+  ],
+  "title": "Ivan Cankar",
+  "text": "Najpomembnejši slovenski pisatelj in dramatik (1876–1918), doma z Vrhnike. Pisal je o revežih, materi in hinavščini; za svoja politična predavanja je sedel tudi v zaporu."
+ },
+ {
+  "terms": [
+   "Hlapec",
+   "hlapec"
+  ],
+  "title": "Hlapec",
+  "text": "Moški, ki je za hrano, posteljo in nekaj denarja delal na tuji kmetiji. Ostarel hlapec ni imel pravice do ničesar in je lahko končal na cesti."
+ },
+ {
+  "terms": [
+   "Taranto",
+   "Tarent"
+  ],
+  "title": "Taranto",
+  "text": "Pristaniško mesto na jugu Italije, ustanovljeno kot grška kolonija. Po njem se imenujeta pajek tarantela in ples.",
+  "map": {
+   "lat": 40.47,
+   "lon": 17.24,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Taranto"
+  }
+ },
+ {
+  "terms": [
+   "Apuliji"
+  ],
+  "title": "Apulija",
+  "text": "Pokrajina na peti italijanskega škornja, znana po oljkah in vročih poletjih. Ples zoper pajkov pik so tam opisovali še v 20. stoletju.",
+  "map": {
+   "lat": 41.0,
+   "lon": 16.6,
+   "radius_km": 120,
+   "span_km": 900,
+   "label": "Apulija"
+  }
+ },
+ {
+  "terms": [
+   "cvetne nedelje",
+   "velikega petka",
+   "velikem tednu"
+  ],
+  "title": "Veliki teden",
+  "text": "Teden pred veliko nočjo. Začne se s cvetno nedeljo, ko verniki nosijo butare, v petek pa se spominjajo Jezusove smrti na križu."
+ },
+ {
+  "terms": [
+   "hozana"
+  ],
+  "title": "Hozana",
+  "text": "Hebrejski vzklik, prvotno »reši nas!«, ki je postal klic veselja in slavljenja. Še danes ga pojejo pri maši."
+ },
+ {
+  "terms": [
+   "Apostol Pavel",
+   "Pavlovo"
+  ],
+  "title": "Apostol Pavel",
+  "text": "Judovski rokodelec, ki je kristjane najprej preganjal, nato pa njihovo vero ponesel po vsem Sredozemlju. Preživljal se je z izdelovanjem šotorov."
+ },
+ {
+  "terms": [
+   "nargilo"
+  ],
+  "title": "Nargila",
+  "text": "Vodna pipa z dolgo cevjo, pri kateri se dim ohladi v posodi z vodo. Razširjena je od Indije do Turčije."
+ },
+ {
+  "terms": [
+   "Škripec"
+  ],
+  "title": "Škripec",
+  "text": "Kolo z žlebom, po katerem teče vrv; z njim dvignemo težko breme z manj truda. Na mučilnicah so z vrvjo čez škripec raztezali ude."
+ },
+ {
+  "terms": [
+   "rovašu",
+   "Rovaš",
+   "rovaš"
+  ],
+  "title": "Rovaš",
+  "text": "Lesena palica z zarezami za dolgove. Po dolgem so jo razklali: upnik je dobil eno polovico, dolžnik drugo. Ko so ju zložili, ni mogel goljufati nihče."
+ },
+ {
+  "terms": [
+   "Jana Husa",
+   "Husa",
+   "Hus"
+  ],
+  "title": "Jan Hus",
+  "text": "Češki pridigar in rektor praške univerze (ok. 1370–1415). Sto let pred Luthrom je grajal prodajo odpustkov in pridigal v domačem jeziku."
+ },
+ {
+  "terms": [
+   "Konstanca",
+   "Konstanci"
+  ],
+  "title": "Konstanca",
+  "text": "Mesto ob Bodenskem jezeru na jugu Nemčije. Med letoma 1414 in 1418 je tu zasedal koncil, ki je odstavil tri papeže in izvolil enega.",
+  "map": {
+   "lat": 47.66,
+   "lon": 9.18,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Konstanca"
+  }
+ },
+ {
+  "terms": [
+   "koncil"
+  ],
+  "title": "Koncil",
+  "text": "Zbor škofov vse Cerkve, ki odloča o veri in redu. V zgodovini jih je bilo le dobrih dvajset."
+ },
+ {
+  "terms": [
+   "Milčinski"
+  ],
+  "title": "Fran Milčinski",
+  "text": "Pisatelj in mladinski sodnik (1867–1932). Zgodbe o Butalcih so v knjigi izšle šele po njegovi smrti, leta 1949."
+ },
+ {
+  "terms": [
+   "občinski bobnar"
+  ],
+  "title": "Bobnar",
+  "text": "Mož, ki je hodil od ulice do ulice, z bobnom priklical ljudi in glasno prebral razglase: davke, sejme, dražbe."
+ },
+ {
+  "terms": [
+   "kremenjačo"
+  ],
+  "title": "Kremenjača",
+  "text": "Puška, pri kateri kos kremena ob jeklo ukreše iskro in vžge smodnik. V Evropi so jo uporabljali od 17. do 19. stoletja; v dežju je pogosto zatajila."
+ },
+ {
+  "terms": [
+   "Panteonu",
+   "Panteon"
+  ],
+  "title": "Panteon v Parizu",
+  "text": "Velika stavba s kupolo v Parizu, nekoč cerkev. Od revolucije Francija tam pokopava ljudi, ki jim je hvaležna: Voltaira, Hugoja, Zolaja, Marie Curie.",
+  "map": {
+   "lat": 48.846,
+   "lon": 2.346,
+   "radius_km": 0,
+   "span_km": 60,
+   "label": "Panteon v Parizu"
+  }
+ },
+ {
+  "terms": [
+   "afera Dreyfus",
+   "afere Dreyfus",
+   "Dreyfusa",
+   "Dreyfus"
+  ],
+  "title": "Afera Dreyfus",
+  "text": "Alfred Dreyfus, judovski stotnik francoske vojske, je bil leta 1894 po krivem obsojen kot nemški vohun. Primer je Francijo dvanajst let delil na dva tabora."
+ },
+ {
+  "terms": [
+   "Pariške komune",
+   "Pariško komuno",
+   "Komuna",
+   "Komune",
+   "Komuni"
+  ],
+  "title": "Pariška komuna",
+  "text": "Delavska oblast, ki je spomladi 1871 dva meseca vodila Pariz proti volji vlade. Vojska jo je maja krvavo zatrla."
+ },
+ {
+  "terms": [
+   "Valmyju"
+  ],
+  "title": "Valmy",
+  "text": "Vas v vzhodni Franciji. Tam je 20. septembra 1792 mlada revolucionarna vojska ustavila Pruse; naslednji dan so odpravili monarhijo.",
+  "map": {
+   "lat": 49.08,
+   "lon": 4.77,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Valmy"
+  }
+ },
+ {
+  "terms": [
+   "Armade"
+  ],
+  "title": "Španska armada",
+  "text": "Ladjevje kakih 130 ladij, ki ga je španski kralj Filip II. leta 1588 poslal nad Anglijo. Razgnale so ga angleške ladje, dokončale pa nevihte."
+ },
+ {
+  "terms": [
+   "triumvirov",
+   "Triumviri",
+   "triumviri"
+  ],
+  "title": "Triumviri",
+  "text": "Po latinsko »trije možje«. Oktavijan, Antonij in Lepid so si leta 43 pr. n. št., po umoru Cezarja, razdelili vso oblast v Rimu."
+ },
+ {
+  "terms": [
+   "proskribirajte",
+   "proskribiranih"
+  ],
+  "title": "Proskripcija",
+  "text": "Javni seznam ljudi, postavljenih zunaj zakona v starem Rimu. Vsakdo jih je smel ubiti in dobiti nagrado, premoženje pa je vzela država."
+ },
+ {
+  "terms": [
+   "Gibraltar"
+  ],
+  "title": "Gibraltar",
+  "text": "Strma skala na jugu Pirenejskega polotoka, kjer sta Evropa in Afrika narazen le 14 kilometrov. Ime ohranja spomin na Tarika.",
+  "map": {
+   "lat": 36.14,
+   "lon": -5.35,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Gibraltar"
+  }
+ },
+ {
+  "terms": [
+   "vizigotskega",
+   "Vizigotsko"
+  ],
+  "title": "Vizigoti",
+  "text": "Germansko ljudstvo, ki je leta 410 oplenilo Rim, nato pa v Španiji ustanovilo kraljestvo s prestolnico Toledo."
+ },
+ {
+  "terms": [
+   "Wartburgu",
+   "Wartburg"
+  ],
+  "title": "Wartburg",
+  "text": "Grad na hribu nad mestom Eisenach v Turingiji. Luther se je tam skrival pod lažnim imenom »vitez Jörg« in si pustil brado.",
+  "map": {
+   "lat": 50.97,
+   "lon": 10.31,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Wartburg"
+  }
+ },
+ {
+  "terms": [
+   "Wormski",
+   "Wormsu",
+   "Worms",
+   "worms"
+  ],
+  "title": "Worms",
+  "text": "Mesto ob Renu. Leta 1521 je tam zasedal državni zbor, skupščina cesarja, knezov, škofov in mest Svetega rimskega cesarstva.",
+  "map": {
+   "lat": 49.63,
+   "lon": 8.36,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Worms"
+  }
+ },
+ {
+  "terms": [
+   "odpustkov"
+  ],
+  "title": "Odpustek",
+  "text": "Po cerkvenem nauku izbris časne kazni za že odpuščene grehe. V Luthrovem času so ga prodajali za denar, s tiskanim potrdilom."
+ },
+ {
+  "terms": [
+   "jezuitom",
+   "jezuite",
+   "Jezuit"
+  ],
+  "title": "Jezuiti",
+  "text": "Katoliški red, ki ga je leta 1540 ustanovil Ignacij Lojolski. Znani so po šolah in po misijonih od Japonske do Brazilije."
+ },
+ {
+  "terms": [
+   "inkvizicija"
+  ],
+  "title": "Inkvizicija",
+  "text": "Cerkveno sodišče, ki je preganjalo krivoverstvo. Na Portugalskem je delovalo od 1536 do 1821 in posebno preganjalo pokristjanjene Jude."
+ },
+ {
+  "terms": [
+   "Sveti Heleni"
+  ],
+  "title": "Sveta Helena",
+  "text": "Britanski otok sredi južnega Atlantika, 1900 kilometrov od Afrike. Napoleon je tam v ujetništvu umrl 5. maja 1821.",
+  "map": {
+   "lat": -15.96,
+   "lon": -5.7,
+   "radius_km": 10,
+   "span_km": 5000,
+   "label": "Sveta Helena"
+  }
+ },
+ {
+  "terms": [
+   "Nez Percéjih",
+   "Nez Perce",
+   "Nez Percé"
+  ],
+  "title": "Nez Percé",
+  "text": "Ljudstvo s severozahoda ZDA, ki se samo imenuje Nimiipuu. Ime »preluknjani nosovi« so jim dali francoski trgovci. Sloveli so po vzreji konj.",
+  "map": {
+   "lat": 45.6,
+   "lon": -117.2,
+   "radius_km": 120,
+   "span_km": 1500,
+   "label": "Nez Percé"
+  }
+ },
+ {
+  "terms": [
+   "sufražetke",
+   "sufražetk"
+  ],
+  "title": "Sufražetke",
+  "text": "Britanke, ki so na začetku 20. stoletja volilno pravico zahtevale z nepokorščino: razbijale so izložbe, se priklepale na ograje in v zaporu gladovale."
+ },
+ {
+  "terms": [
+   "Delfsko",
+   "Delfih"
+  ],
+  "title": "Delfsko preročišče",
+  "text": "Apolonov tempelj na pobočju Parnasa. Svečenica Pitija je tam v zamaknjenosti odgovarjala na vprašanja kraljev in navadnih ljudi, pogosto dvoumno.",
+  "map": {
+   "lat": 38.48,
+   "lon": 22.5,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Delfsko preročišče"
+  }
+ },
+ {
+  "terms": [
+   "Jugoslovansko ljudsko armado",
+   "jugoslovanska vojska"
+  ],
+  "title": "Jugoslovanska ljudska armada",
+  "text": "Skupna vojska socialistične Jugoslavije, ena številčnejših v Evropi. Leta 1991 je skušala s silo preprečiti osamosvojitev Slovenije."
+ },
+ {
+  "terms": [
+   "Demos"
+  ],
+  "title": "Demos",
+  "text": "Demokratična opozicija Slovenije, zveza novih strank, ki je aprila 1990 zmagala na prvih večstrankarskih volitvah po vojni."
+ },
+ {
+  "terms": [
+   "četverici",
+   "JBTZ"
+  ],
+  "title": "Proces proti četverici",
+  "text": "Leta 1988 je vojaško sodišče v Ljubljani obsodilo Janeza Janšo, Ivana Borštnerja, Davida Tasića in Francija Zavrla zaradi tajnega vojaškega dokumenta."
+ },
+ {
+  "terms": [
+   "Primoža Trubarja",
+   "Trubarjev",
+   "Trubarja",
+   "Trubar"
+  ],
+  "title": "Primož Trubar",
+  "text": "Protestantski pridigar (1508–1586), doma z Raščice. Leta 1550 je izdal Katekizem in Abecednik, prvi tiskani slovenski knjigi."
+ },
+ {
+  "terms": [
+   "Brionsko"
+  ],
+  "title": "Brioni",
+  "text": "Otočje ob istrski obali, nekoč Titovo letovišče. Tam so se 7. julija 1991 ob posredovanju Evrope dogovorili za trimesečni odlog osamosvojitve.",
+  "map": {
+   "lat": 44.91,
+   "lon": 13.77,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Brioni"
+  }
+ }
+]

@@ -27,71 +27,196 @@
  {
   "word": "lakonisch",
   "level": 1,
-  "definition": "Kurz und treffend, mit sehr wenigen Worten.",
-  "etymology": "Von Lakonien, der Landschaft um Sparta.",
-  "story": "Philipp von Makedonien drohte Sparta: „Wenn ich in Lakonien einfalle, mache ich eure Stadt dem Erdboden gleich.“ Die Antwort der Spartaner bestand aus einem einzigen Wort: „Wenn.“"
+  "definition": "Kurz, trocken und treffend: Man sagt mit ganz wenigen Worten genau das, was nötig ist.",
+  "etymology": "Von Lakonien, der griechischen Landschaft rund um Sparta. Die Spartaner waren in der Antike dafür bekannt, kein Wort zu viel zu sagen.",
+  "story": "König Philipp von Makedonien, der Vater Alexanders des Großen, soll Sparta gedroht haben: „Wenn ich in Lakonien einfalle, mache ich eure Stadt dem Erdboden gleich.“ Die Spartaner schickten eine Antwort aus einem einzigen Wort: „Wenn.“ So erzählt es der Schriftsteller Plutarch.",
+  "example": "Auf die Frage, wie das Spiel war, antwortete er lakonisch: „Verloren.“",
+  "tip": "Lakonisch ist mehr als kurz: Es schwingt trockener Humor oder Gelassenheit mit. Typisch sind „lakonisch bemerken“ und „eine lakonische Antwort“."
  },
  {
   "word": "Sykophant",
   "level": 1,
-  "definition": "Verleumder, Denunziant.",
-  "etymology": "Von griechisch sykophántēs, „der die Feige zeigt“.",
-  "story": "In Athen war das ein Berufsankläger. Warum die Feige? Darüber stritten schon die alten Griechen."
+  "definition": "Jemand, der andere aus Eigennutz anschwärzt: ein gewerbsmäßiger Ankläger, Verleumder oder Denunziant.",
+  "etymology": "Von griechisch sykophántēs, wörtlich „der die Feige zeigt“. Was die Feige mit Anklagen zu tun hat, war schon in der Antike umstritten.",
+  "story": "Im alten Athen gab es keinen Staatsanwalt: Jeder Bürger durfte Anklage erheben, und in manchen Fällen bekam er einen Teil der Strafe ausgezahlt. Einige machten daraus ein Geschäft. Sie verklagten Reiche oder drohten nur damit und ließen sich ihr Schweigen bezahlen. Diese Leute nannte man Sykophanten.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "„Feige“, die Frucht."
+   },
+   {
+    "word": "phaínein",
+    "note": "„zeigen, ans Licht bringen“; im alten Athen auch: jemanden anzeigen."
+   }
+  ],
+  "join": "+",
+  "example": "Der alte Beamte galt als Sykophant, der jeden Kollegen beim Chef anschwärzte.",
+  "tip": "Ein seltenes, gelehrtes Schimpfwort. Vorsicht beim Englischen: „sycophant“ heißt dort nicht Verleumder, sondern Schmeichler, Speichellecker."
  },
  {
   "word": "Weltschmerz",
   "level": 1,
-  "definition": "Schmerz über die Unzulänglichkeit der Welt.",
-  "etymology": "Gebildet aus „Welt“ und „Schmerz“; zuerst bei Jean Paul belegt.",
-  "story": "Jean Paul prägte das Wort im 19. Jahrhundert. Seitdem hat es sogar das Englische als Lehnwort übernommen."
+  "definition": "Eine tiefe Traurigkeit darüber, dass die Welt nicht so ist, wie sie sein sollte.",
+  "etymology": "Eine deutsche Zusammensetzung, zuerst bei dem Dichter Jean Paul in den 1820er-Jahren belegt. Durch Heinrich Heine wurde sie wenig später zum Modewort.",
+  "story": "Um 1830 gehörte die Schwermut in Europa fast zum guten Ton. Junge Leute lasen die düsteren Verse des Engländers Lord Byron, und der Dichter Nikolaus Lenau klagte über die ganze Welt. Das Deutsche hatte den Namen für dieses Gefühl. Das Englische hat ihn einfach übernommen: „weltschmerz“.",
+  "parts": [
+   {
+    "word": "Welt",
+    "note": "Das Ganze, in dem wir leben: nicht ein einzelnes Unglück, sondern alles."
+   },
+   {
+    "word": "Schmerz",
+    "note": "Leiden, hier nicht am Körper, sondern im Gemüt."
+   }
+  ],
+  "join": "+",
+  "example": "Mit siebzehn saß sie voller Weltschmerz am Fenster und schrieb Gedichte.",
+  "tip": "Heute oft leicht spöttisch gebraucht, besonders über Jugendliche. Man „hat“ Weltschmerz oder ist „voller Weltschmerz“, immer in der Einzahl."
  },
  {
   "word": "Kummerspeck",
   "level": 1,
-  "definition": "Gewicht, das man aus Kummer ansetzt.",
-  "etymology": "Aus „Kummer“ und „Speck“.",
-  "story": "Wer aus Liebeskummer zur Schokolade greift, legt Kummerspeck zu: ein Wort, um das uns andere Sprachen beneiden."
+  "definition": "Das Gewicht, das man zunimmt, weil man aus Kummer zu viel isst.",
+  "etymology": "Eine scherzhafte Zusammensetzung der Umgangssprache. Sie nennt Ursache und Folge in einem einzigen Wort.",
+  "story": "Die Beziehung ist zu Ende, auf dem Sofa liegen eine Decke und zwei Tafeln Schokolade. Nach ein paar Wochen kneift die Hose. Andere Sprachen brauchen dafür einen ganzen Satz, das Deutsche braucht drei Silben. Im Englischen taucht Kummerspeck deshalb gern in Listen „unübersetzbarer“ Wörter auf, manchmal als „grief bacon“.",
+  "parts": [
+   {
+    "word": "Kummer",
+    "note": "Seelisches Leid, Sorgen, oft Liebeskummer."
+   },
+   {
+    "word": "Speck",
+    "note": "Fett vom Schwein, scherzhaft auch: die Fettpolster des Menschen."
+   }
+  ],
+  "join": "+",
+  "example": "Nach der Trennung hat er fünf Kilo Kummerspeck angesetzt.",
+  "tip": "Umgangssprachlich und liebevoll-ironisch. Man „setzt Kummerspeck an“. Über sich selbst klingt es nett, über andere schnell taktlos."
  },
  {
   "word": "ephemer",
   "level": 1,
-  "definition": "Nur einen Tag dauernd, flüchtig.",
-  "etymology": "Von griechisch ephḗmeros, „für einen Tag“.",
-  "story": "Die Eintagsfliege heißt wissenschaftlich Ephemeroptera: Als erwachsenes Tier lebt sie oft nur wenige Stunden."
+  "definition": "Nur ganz kurz bestehend, schnell wieder verschwunden, ohne bleibende Bedeutung.",
+  "etymology": "Von griechisch ephḗmeros, „für einen Tag“, über das Französische ins Deutsche gekommen.",
+  "story": "Ein Sommerabend am Fluss: Tausende Eintagsfliegen steigen aus dem Wasser auf. Ein bis drei Jahre haben sie als Larven am Grund gelebt. Jetzt haben sie Flügel, aber keinen brauchbaren Mund mehr. Sie paaren sich, und nach Stunden oder wenigen Tagen ist alles vorbei. In der Wissenschaft heißen sie Ephemeroptera, „Eintagsflügler“.",
+  "parts": [
+   {
+    "word": "epí",
+    "note": "„auf, für“; vor dem h-Laut wird daraus eph-."
+   },
+   {
+    "word": "hēméra",
+    "note": "„Tag“. Guten Tag heißt auf Griechisch bis heute kaliméra."
+   }
+  ],
+  "join": "+",
+  "example": "Der Ruhm vieler Internetstars ist ephemer: Nach einem Sommer kennt sie keiner mehr.",
+  "tip": "Ein bildungssprachliches Wort, etwa für Ruhm, Moden oder Kunst, die nicht dauern soll. Betont wird die letzte Silbe. Im Alltag sagt man „flüchtig“ oder „kurzlebig“."
  },
  {
   "word": "Petrichor",
   "level": 2,
-  "definition": "Der erdige Geruch von Regen auf trockenem Boden.",
-  "etymology": "Von griechisch pétra, „Stein“, und ichṓr, dem Blut der Götter.",
-  "story": "Zwei australische Chemiker prägten das Wort 1964, als sie das Öl entdeckten, das trockene Steine speichern und Regen freisetzt."
+  "definition": "Der erdige, angenehme Geruch, der aufsteigt, wenn nach langer Trockenheit Regen auf den Boden fällt.",
+  "etymology": "Ein Kunstwort der Wissenschaft, 1964 aus zwei griechischen Wörtern zusammengesetzt.",
+  "story": "Zwei Forscher in Australien, Isabel Joy Bear und Richard Thomas, wollten wissen, woher der Duft kommt. Sie zogen aus trockenem Gestein ein gelbliches Öl: Es sammelt sich in Dürrezeiten an, und wenn Regen fällt, gelangt es in die Luft. 1964 tauften sie den Geruch in der Zeitschrift Nature Petrichor, sozusagen „Blut der Steine“.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "„Fels, Stein“. Auch der Name Petrus kommt daher."
+   },
+   {
+    "word": "ichṓr",
+    "note": "In der griechischen Sage die Flüssigkeit, die statt Blut in den Adern der Götter fließt."
+   }
+  ],
+  "join": "+",
+  "example": "Nach dem Gewitter lag Petrichor über den Feldern.",
+  "tip": "Betont wird die letzte Silbe: Petri-chor, mit langem o. Das Wort hat nichts mit einem Chor zu tun. Man liest es vor allem in Büchern und im Netz, und meist wird es kurz erklärt.",
+  "image": "petrichor",
+  "image_caption": "Regen prasselt auf einen Weg. Trifft er auf trockene Erde, steigt der Duft auf · Yuna Izmaya, CC BY-SA 4.0"
  },
  {
   "word": "Fisimatenten",
   "level": 2,
-  "definition": "Umstände, Ausflüchte, Unsinn.",
-  "etymology": "Herkunft unsicher; vielleicht von lateinisch visae patentes, „ordnungsgemäß geprüftes Patent“.",
-  "story": "Eine beliebte, aber falsche Legende behauptet, französische Soldaten hätten Mädchen „Visitez ma tente“ zugerufen: „Besuchen Sie mein Zelt.“"
+  "definition": "Überflüssige Umstände, faule Ausreden oder Unsinn, mit denen jemand eine Sache aufhält.",
+  "etymology": "Die Herkunft ist nicht sicher geklärt. Wahrscheinlich steckt lateinisch visae patentes dahinter, „geprüfte Urkunden“, vielleicht vermischt mit einem alten Wort für Zierrat.",
+  "story": "Zur Zeit Napoleons, erzählt man gern, riefen französische Soldaten den Mädchen zu: „Visitez ma tente!“, „Besuchen Sie mein Zelt!“, und die Mütter warnten: „Keine Fisimatenten!“ Hübsch, aber falsch: Das Wort ist schon im 16. Jahrhundert belegt. Näher liegt der Ärger mit Ämtern, die auf jedes Papier noch einen Stempel wollten.",
+  "parts": [
+   {
+    "word": "visae",
+    "note": "Lateinisch „gesehen, geprüft“. Daher kommt auch unser Visum."
+   },
+   {
+    "word": "patentes",
+    "note": "Lateinisch „offen“: gemeint sind offene Briefe, also amtliche Urkunden, die jeder lesen durfte. Daher unser Patent."
+   }
+  ],
+  "join": "+",
+  "example": "Mach keine Fisimatenten und steig endlich ins Auto!",
+  "tip": "Nur in der Mehrzahl und fast immer verneint: „Mach keine Fisimatenten!“ Umgangssprachlich und leicht altmodisch, besonders im Rheinland beliebt."
  },
  {
   "word": "Ataraxie",
   "level": 2,
-  "definition": "Seelenruhe, Unerschütterlichkeit.",
-  "etymology": "Von griechisch ataraxía, „Unerschüttertheit“.",
-  "story": "Sie war das Ideal der Epikureer und Stoiker: Nichts von außen soll einen aus der Ruhe bringen."
+  "definition": "Vollkommene Seelenruhe: der Zustand, in dem einen weder Angst noch Begierde aus dem Gleichgewicht bringt.",
+  "etymology": "Von griechisch ataraxía, „Unerschütterlichkeit“. Das Wort war ein Fachbegriff der antiken Philosophen.",
+  "story": "Um 306 vor Christus kaufte Epikur ein Haus mit Garten in Athen. Dort lebte er mit seinen Freunden, und auch Frauen und Sklaven durften mitreden. Ihr Rat: Fürchte weder die Götter noch den Tod und begnüge dich mit Wasser, Brot und Freundschaft. Dann wird die Seele still wie ein Meer ohne Wind. Diese Stille nannten sie Ataraxie.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Griechische Vorsilbe für „nicht“ oder „ohne“, wie in „atypisch“."
+   },
+   {
+    "word": "tarássein",
+    "note": "„aufwühlen, verwirren“: Man sagte es auch vom Meer im Sturm."
+   }
+  ],
+  "join": "+",
+  "example": "Während alle durcheinanderschrien, trank sie mit philosophischer Ataraxie ihren Tee aus.",
+  "tip": "Ein Wort der Philosophie, im Alltag nur gehoben oder scherzhaft. Nicht dasselbe wie Gleichgültigkeit: Wer Ataraxie besitzt, ist ruhig, nicht stumpf.",
+  "image": "epicurus",
+  "image_caption": "Epikur in Marmor: ein ruhiges Gesicht für einen Lehrer der Seelenruhe"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Ein Wort, das in einem Text oder einer Sprache nur ein einziges Mal belegt ist.",
-  "etymology": "Von griechisch hápax legómenon, „einmal gesagt“.",
-  "story": "In Homers Epen gibt es Hunderte davon: Ihre Bedeutung lässt sich nur aus dem Zusammenhang erraten."
+  "definition": "Ein Wort, das in einem Werk, bei einem Autor oder in einer ganzen Sprache nur ein einziges Mal vorkommt.",
+  "etymology": "Kurzform von griechisch hápax legómenon. So nannten schon die Gelehrten der Antike Wörter, die sie nur an einer Stelle fanden.",
+  "story": "Bei Homer verwandelt die Zauberin Kirke die Gefährten des Odysseus in Schweine. Der Gott Hermes gibt dem Helden ein Kraut, das ihn schützt: schwarze Wurzel, milchweiße Blüte, Name „Moly“. Das Wort steht bei Homer nur dieses eine Mal. Welche Pflanze gemeint ist, rätseln die Gelehrten seit über zweitausend Jahren.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "„ein einziges Mal“."
+   },
+   {
+    "word": "legómenon",
+    "note": "„gesagt“, von légein, „sagen“. Das Wort Lexikon ist damit verwandt."
+   }
+  ],
+  "join": "+",
+  "example": "Das Wort ist ein Hapax: Es steht nur in diesem einen Gedicht, und niemand weiß genau, was es bedeutet.",
+  "tip": "Ein Fachwort der Sprach- und Literaturwissenschaft. Man sagt „das Hapax“, die Mehrzahl lautet meist „Hapaxlegomena“."
  },
  {
   "word": "Palimpsest",
   "level": 2,
-  "definition": "Eine Handschrift, deren alter Text abgeschabt und neu beschrieben wurde.",
-  "etymology": "Von griechisch palímpsēstos, „wieder abgeschabt“.",
-  "story": "Mönche schabten altes Pergament ab, um es wiederzuverwenden. 1906 tauchte unter einem Gebetbuch ein verschollenes Werk des Archimedes auf."
+  "definition": "Ein Schriftstück, dessen alter Text abgeschabt wurde, damit man das Pergament neu beschreiben konnte.",
+  "etymology": "Von griechisch palímpsēstos, „wieder abgeschabt“, über das Lateinische ins Deutsche gekommen.",
+  "story": "Istanbul, 1906. Der dänische Gelehrte Johan Ludvig Heiberg beugt sich über ein Gebetbuch aus dem 13. Jahrhundert. Unter den frommen Zeilen schimmern blasse griechische Buchstaben und Zeichnungen. Ein Schreiber hatte altes Pergament abgeschabt, und darauf stand ein verschollenes Werk des Mathematikers Archimedes.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "„wieder, von Neuem“."
+   },
+   {
+    "word": "psēn",
+    "note": "„reiben, schaben“: Mit Messer und Bimsstein kratzte man die Tinte von der Tierhaut."
+   }
+  ],
+  "join": "+",
+  "example": "Berlin ist ein Palimpsest: Unter jeder neuen Fassade schimmert eine ältere Stadt durch.",
+  "tip": "Heute gern im übertragenen Sinn, für Städte, Texte oder Erinnerungen mit mehreren Schichten. Man sagt „das Palimpsest“, seltener „der“.",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Eine Seite des Archimedes-Palimpsests: Unter den Gebeten schimmern ältere Schrift und Zeichnungen durch · Matthew Kon"
  }
 ]

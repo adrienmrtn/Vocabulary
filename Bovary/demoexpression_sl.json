@@ -1,8 +1,19 @@
 {
  "expression": "Vreči puško v koruzo",
- "meaning": "Obupati, prehitro odnehati.",
- "origin": "Izraz se povezuje z vojaki, ki so med begom odvrgli orožje v koruzno polje. Natančen izvor ni znan.",
- "story": "Predstavljajte si vojaka, ki se ne želi več boriti: puško zaluča med visoka koruzna stebla, kjer je nihče ne bo našel, in odide. Od takrat tako rečemo vsakemu, ki prezgodaj vrže vse skupaj.",
- "example": "Prvi izpit ni šel dobro, a ne bo vrgla puške v koruzo.",
- "tip": "Najpogosteje se uporablja v zanikani obliki, kot spodbuda: « ne vrzi puške v koruzo »."
+ "meaning": "Prehitro obupati in odnehati, čeprav bi se bilo še mogoče potruditi in uspeti.",
+ "parts": [
+  {
+   "word": "Die Flinte ins Korn werfen",
+   "note": "Nemški izrek, dobesedno »vreči kremenjačo v žito«. Kremenjača je stara puška, ki jo vžge iskra kremena; vojak brez nje ni več vojak."
+  },
+  {
+   "word": "Vreči puško v koruzo",
+   "note": "Slovenska različica. Žito se je spremenilo v koruzo, ki je še višja in gostejša: v njej puške res nihče ne najde."
+  }
+ ],
+ "join": "→",
+ "origin": "Izrek je k nam najverjetneje prišel iz nemščine, kjer ga še danes slišimo vsak dan. Podoba je vojaška: bežeči vojak se znebi orožja. Kdo ga je prvi izrekel in po kateri bitki, ni znano.",
+ "story": "Bitka je izgubljena, ob poti šumi visoka koruza. Vojak teče, puška je težka in ga izdaja. Zamahne in jo zaluča med stebla. Zdaj je lažji, a tudi brez vsega, s čimer bi se še lahko branil.\n\nVojska je že zdavnaj odšla, podoba pa je ostala. Danes puško v koruzo vrže dijak pred zadnjim izpitom ali igralec, ki se preda pred koncem tekme.",
+ "example": "Prvi izpit ni šel dobro, a ni vrgla puške v koruzo in jeseni ga je opravila.",
+ "tip": "Najpogosteje ga slišimo kot spodbudo v zanikani obliki: »Ne vrzi puške v koruzo!« Po nikalnici je »puške«, ne »puško«."
 }

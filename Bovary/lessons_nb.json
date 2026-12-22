@@ -210,7 +210,14 @@
     "type": "text",
     "text": "Vi kjenner tredelingen fra eget språk også, som i den gamle formelen «for Gud, konge og fedreland». Lincoln viste at ordene kan være få når hvert av dem er plassert riktig."
    }
-  ]
+  ],
+  "context": {
+   "date": "19. november 1863",
+   "place": "Soldatkirkegården i Gettysburg, Pennsylvania",
+   "work": "Innvielsen av den nasjonale soldatkirkegården",
+   "audience": "En stor folkemengde ved gravene",
+   "scene": "Borgerkrigen har vart i over to år, og ingen vet når den tar slutt. Presidenten er kalt til en gravplass som fortsatt er under arbeid, og må gi de etterlatte en grunn til at krigen skal føres videre."
+  }
  },
  {
   "id": "omstendelig",
@@ -477,7 +484,14 @@
     "type": "text",
     "text": "Det er den versjonen verden husket, og kanskje er det slik et refreng fungerer: det reiser lengre enn et argument."
    }
-  ]
+  ],
+  "context": {
+   "date": "29. mai 1851",
+   "place": "Old Stone Church, Akron, Ohio",
+   "work": "Kvinnerettighetskonvensjonen i Akron",
+   "audience": "Deltakerne på konvensjonen, blant dem flere prester",
+   "scene": "Truth reiser rundt som predikant og taler mot slaveriet, som hun selv har levd under. I Akron går hun inn i en opphetet krangel om hva kvinner tåler. Ordene hennes finnes bare i andres versjoner, og de spriker."
+  }
  },
  {
   "id": "skarpsindig",
@@ -743,7 +757,14 @@
     "type": "text",
     "text": "Fresken, ferdig i 1888, henger i dag i Palazzo Madama, sete for det italienske Senatet. Ofte er det én mann, ikke mengden, som en tale egentlig gjelder."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. november 63 f.Kr.",
+   "place": "Jupiter Stators tempel, Roma",
+   "work": "Den første talen mot Catilina",
+   "audience": "Senatet, med Catilina selv til stede",
+   "scene": "Konsulen Cicero har nettopp unngått et attentat og vet at en væpnet oppstand forberedes utenfor Roma. Bevisene er foreløpig for svake til en dom, så han prøver å drive motstanderen ut av byen med ord."
+  }
  },
  {
   "id": "innbitt",
@@ -1009,7 +1030,14 @@
     "type": "text",
     "text": "Tretten år senere, i 1862, utkom romanen med samme ord i tittelen, kjent som *Les Misérables* og på norsk også som *De elendige*. En setning kan vente lenge på sitt livsverk."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. juli 1849",
+   "place": "Nasjonalforsamlingen, Palais Bourbon, Paris",
+   "work": "Debatten om offentlig hjelp til de fattige",
+   "audience": "Representantene i nasjonalforsamlingen",
+   "scene": "Frykten for nye arbeideropprør sitter i salen etter de blodige junidagene året før. Hugo tilhører høyresiden, men vil ha sine egne til å se fattigdommen som noe lovgiverne har ansvar for."
+  }
  },
  {
   "id": "hovmodig",
@@ -1277,7 +1305,14 @@
     "type": "text",
     "text": "Danton selv ble giljotinert 5. april 1794. Statuen hans ved Carrefour de l'Odéon, fra 1891, har setningen på sokkelen."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. september 1792",
+   "place": "Den lovgivende forsamling, Salle du Manège, Paris",
+   "work": "Tale om forsvaret av fedrelandet",
+   "audience": "Representantene i den lovgivende forsamling",
+   "scene": "Kongen sitter fengslet, og flere ministre vurderer å flytte regjeringen ut av hovedstaden. Danton vil bli. Han ber forsamlingen om fullmakter til å kalle folket til våpen før fienden når byen."
+  }
  },
  {
   "id": "skjødesløs",
@@ -1549,7 +1584,14 @@
     "type": "text",
     "text": "Det at hun bar rustning den dagen, er en senere tradisjon. Ingen beretning fra 1588 sier det."
    }
-  ]
+  ],
+  "context": {
+   "date": "9. august 1588",
+   "place": "Hærleiren ved Tilbury, Essex",
+   "work": "Talen til troppene ved Tilbury",
+   "audience": "De engelske soldatene i leiren",
+   "scene": "Rådgiverne er urolige for å la dronningen gå blant væpnede menn, men hun vil møte soldatene som skal stanse en spansk landgang. Teksten vi har, bygger på et brev skrevet flere tiår senere."
+  }
  },
  {
   "id": "forarge",
@@ -1815,7 +1857,14 @@
     "type": "text",
     "text": "Slaveriet ble avskaffet i USA i 1865, tretten år senere. Ordet «vår» måtte vente like lenge."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. juli 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "«What to the Slave Is the Fourth of July?»",
+   "audience": "Fem–seks hundre tilhørere",
+   "scene": "Douglass gir ut sin egen avis i byen og er en av landets fremste talere mot slaveriet. To år før har en ny lov gjort også nordstatene farlige for rømte slaver, og nå er han bedt om å feire landets frihet."
+  }
  },
  {
   "id": "hige",
@@ -2078,7 +2127,14 @@
     "type": "text",
     "text": "Skoletalen ble ikke glemt. Ordene «Mot er å» står der fortsatt, klare til å fullføres av den som leser."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. juli 1903",
+   "place": "Lyceet i Albi, Sør-Frankrike",
+   "work": "Talen til ungdommen, ved premieutdelingen",
+   "audience": "Elever, lærere og foreldre",
+   "scene": "Jaurès er blitt en ledende sosialist og er tilbake på skolen der yrkeslivet hans begynte. Europa ruster seg, og han vil gi guttene i salen en forståelse av mot som ikke trenger noen slagmark."
+  }
  },
  {
   "id": "dvele",
@@ -2340,7 +2396,14 @@
     "type": "text",
     "text": "Så vi leser ikke et ord-for-ord-referat, men det som er igjen av en dag i kulden, med et folk som ikke lenger hadde noe sted å gå."
    }
-  ]
+  ],
+  "context": {
+   "date": "5. oktober 1877",
+   "place": "Bear Paw-fjellene, Montana",
+   "work": "Overgivelsen til den amerikanske hæren",
+   "audience": "Oberst Nelson Miles og general Oliver Howard",
+   "scene": "Etter fem dagers beleiring i snø og kulde har Joseph mistet broren sin og flere andre høvdinger. Han velger å berge dem som er igjen. Budskapet gikk gjennom tolk og ble ført i pennen av en offiser."
+  }
  },
  {
   "id": "utferdstrang",
@@ -2606,7 +2669,13 @@
     "type": "text",
     "text": "Det som er historie og det som er Shakespeare, skal ikke blandes sammen. Vi kjenner scenen fra teatret, ikke fra et referat."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "work": "«Julius Cæsar», 3. akt, 2. scene",
+   "audience": "I stykket: folket på Forum i Roma",
+   "scene": "Brutus har nettopp fått folket med seg etter drapet, og de sammensvorne føler seg trygge nok til å la Cæsars venn tale ved båren. Det blir stykkets vendepunkt, og alt avhenger av hva han kan antyde uten å bryte avtalen."
+  }
  },
  {
   "id": "vellyd",
@@ -2884,7 +2953,14 @@
     "type": "text",
     "text": "Sommeren etter brøt pesten ut i Athen, og i 429 f.Kr. døde Perikles. Krigen ble tapt, men setningen overlevde byen den hyllet."
    }
-  ]
+  ],
+  "context": {
+   "date": "Vinteren 431/430 f.Kr.",
+   "place": "Kerameikos, Athen",
+   "work": "Gravtalen, Thukydid, 2. bok, kap. 35–46",
+   "audience": "Athens borgere, fremmede og de falnes familier",
+   "scene": "Perikles leder byen og har selv gått inn for krigen som har kostet disse mennene livet. Han må gi sorgen en mening og holde viljen til kamp oppe. Teksten er formet av historikeren Thukydid."
+  }
  },
  {
   "id": "anstand",
@@ -3159,7 +3235,14 @@
     "quote": "« Nå er det tid for å gå, jeg for å dø, dere for å leve. Hvem av oss som går mot det beste, er uklart for alle unntatt guden. »",
     "text": "Platon, Apologien 42a. Platon var til stede og skrev senere, og Xenofon skrev en annen apologi. Sokrates vi hører, er Platons."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 f.Kr.",
+   "place": "Folkedomstolen i Athen",
+   "work": "Platon, «Sokrates' forsvarstale»",
+   "audience": "Omkring fem hundre jurymedlemmer",
+   "scene": "Noen år etter nederlaget mot Sparta leter Athen etter skyldige, og flere av byens verste ledere hadde vært i kretsen rundt Sokrates. Nå står livet hans på spill. Det er eleven Platon som gjengir ordene."
+  }
  },
  {
   "id": "uransakelig",
@@ -3429,7 +3512,14 @@
     "type": "text",
     "text": "Det samme kravet hører vi igjen i det engelske ropet «no taxation without representation»: den som skal bære byrden, bør ha en stemme."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 f.Kr.",
+   "place": "Forum Romanum, Roma",
+   "work": "Appian, «Borgerkrigene», 4. bok, kap. 32–33",
+   "audience": "Triumvirene Octavian, Antonius og Lepidus",
+   "scene": "Navnelister med dødsdommer henger i byen, og ingen mann våger å ta kvinnenes sak. Hortensia trer fram i et rom der bare menn pleier å tale. Vi kjenner innlegget gjennom en gresk historiker fra keisertiden."
+  }
  },
  {
   "id": "vidgjeten",
@@ -3699,7 +3789,14 @@
     "type": "text",
     "text": "Talen ble trolig aldri holdt på den stranden. Men den sammenfatter situasjonen så godt at ==erobringen knapt fortelles uten den==."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Sør-Spania",
+   "work": "Al-Maqqari, «Nafh al-Tib», rundt 1630",
+   "audience": "Tariqs hær, for det meste berbere",
+   "scene": "Hæren har satt over sundet og skal møte vestgoternes konge, langt fra egne forsterkninger. Talen er bare tillagt Tariq: den kjente versjonen står hos en historiker som levde rundt ni hundre år senere."
+  }
  },
  {
   "id": "forfjamset",
@@ -3955,7 +4052,14 @@
     "type": "text",
     "text": "De berømte ordene «Hier stehe ich, ich kann nicht anders», her står jeg, jeg kan ikke annet, står ikke i protokollene fra riksdagen. De dukker opp i en trykt versjon kort etter, og de fleste historikere regner dem som et tillegg. Legenden tok vare på positurene og glemte metoden."
    }
-  ]
+  ],
+  "context": {
+   "date": "18. april 1521",
+   "place": "Riksdagen i Worms",
+   "work": "Forhøret foran keiseren på riksdagen i Worms",
+   "audience": "Keiser Karl V og rikets fyrster",
+   "scene": "Munken fra Wittenberg har fått fritt leide, men alle husker at Jan Hus ble brent hundre år før til tross for et slikt løfte. Dagen i forveien ba han om utsettelse, og nå kan han ikke lenger vente med svaret."
+  }
  },
  {
   "id": "skjellsettende",
@@ -4227,7 +4331,14 @@
     "type": "text",
     "text": "Nybyggerne forsto godt nok. I 1661 kastet de Vieira og jesuittene ut av Maranhão. Teksten vi leser, er hans egen redigerte utgave, trykt fra 1679, ikke et referat av dagen."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. juni 1654",
+   "place": "São Luís, Maranhão, Brasil",
+   "work": "«Den hellige Antonius' preken til fiskene»",
+   "audience": "Portugisiske nybyggere i menigheten",
+   "scene": "Jesuitten Vieira har i lang tid kranglet med nybyggerne om behandlingen av urfolket. Han skal snart reise og har én siste anledning til å si hva han mener, foran dem som tjener på det han fordømmer."
+  }
  },
  {
   "id": "storlåten",
@@ -4493,7 +4604,14 @@
     "type": "text",
     "text": "Forslaget gikk igjennom med knapp margin, og i april, under fire uker senere, falt de første skuddene ved Lexington og Concord. ==Ordene kan være Wirts==, men dilemmaet hadde gjort jobben."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. mars 1775",
+   "place": "St. John's Church, Richmond, Virginia",
+   "work": "Tale i Virginias andre konvensjon",
+   "audience": "Delegatene, blant dem George Washington",
+   "scene": "Britiske soldater holder Boston, og Virginia må avgjøre om kolonien skal stille en egen milits. Advokaten Henry vil overtale de nølende. Teksten ble satt sammen av William Wirt lenge etter Henrys død."
+  }
  },
  {
   "id": "fandenivoldsk",
@@ -4773,7 +4891,14 @@
     "type": "text",
     "text": "Den 27. juni ga kongen etter og ba adelen og presteskapet slutte seg til forsamlingen. Ansiktene er i bronse, men de nøyaktige ordene finnes ingen steder. Slik går det også med «la dem spise kake», der ordlyden flyter, men kaken blir."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. juni 1789",
+   "place": "Stenderforsamlingens sal, Versailles",
+   "work": "Svaret til Dreux-Brézé etter det kongelige møtet",
+   "audience": "Kongens seremonimester og tredjestandens deputerte",
+   "scene": "De deputerte har fått beskjed om å gå hver til sitt, men blir i salen uten å vite om vakten vil bruke makt. Mirabeau er adelsmann og taler likevel for de andre. Ordlyden skifter fra kilde til kilde."
+  }
  },
  {
   "id": "forlede",
@@ -5047,7 +5172,14 @@
     "type": "text",
     "text": "Frankrike avskaffet dødsstraffen i 1981. I Norge ble den fjernet for fredstid i 1902, og i 1979 forsvant den helt fra loven."
    }
-  ]
+  ],
+  "context": {
+   "date": "30. mai 1791",
+   "place": "Nasjonalforsamlingen, Salle du Manège, Paris",
+   "work": "Debatten om ny straffelov",
+   "audience": "Representantene i nasjonalforsamlingen",
+   "scene": "Revolusjonen skal erstatte kongetidens grusomme straffer med en ny lov. Robespierre er advokat fra Arras og ennå mest kjent for å tale de svakes sak, mot et flertall som synes han går for langt."
+  }
  },
  {
   "id": "forsmå",
@@ -5321,7 +5453,14 @@
     "type": "text",
     "text": "Det ble en avskjed som ikke helt var en. Elleve måneder senere, 1. mars 1815, går Napoléon i land ved Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20. april 1814",
+   "place": "Slottsgården, Fontainebleau",
+   "work": "Avskjeden med den gamle garde",
+   "audience": "Soldatene i den gamle garde",
+   "scene": "Keiseren er slått av et samlet Europa og skal reise til øya som er blitt hans nye rike. De siste ukene har marskalkene sviktet ham, men disse soldatene står der ennå. Vitnene husket ordene ulikt."
+  }
  },
  {
   "id": "brøde",
@@ -5609,7 +5748,14 @@
     "type": "text",
     "text": "En maksime bærer ikke navn, og derfor kan den også felle sin egen forfatter."
    }
-  ]
+  ],
+  "context": {
+   "date": "15. februar 1819",
+   "place": "Angostura, nå Ciudad Bolívar, Venezuela",
+   "work": "Talen ved åpningen av kongressen i Angostura",
+   "audience": "Kongressens deputerte",
+   "scene": "Krigen mot Spania pågår, og den nye staten finnes mest på papiret. Bolívar vil likevel at folkevalgte skal vedta en grunnlov, og han advarer dem om hva tre hundre år med kolonistyre har gjort med folket."
+  }
  },
  {
   "id": "anfektelse",
@@ -5899,7 +6045,14 @@
     "type": "text",
     "text": "Ekkoet kommer 91 år senere, da Churchill i mai 1940 tilbød «blod, slit, tårer og svette». Om han lånte fra Garibaldi, vet vi ikke, men oppbyggingen er den samme."
    }
-  ]
+  ],
+  "context": {
+   "date": "2. juli 1849",
+   "place": "Petersplassen, Roma",
+   "work": "Oppropet da den romerske republikken falt",
+   "audience": "Soldater og borgere på plassen",
+   "scene": "Etter en måneds beleiring er forsvarsverkene brutt, og republikken kan ikke reddes. Garibaldi vil heller fortsette i fjellene enn å overgi seg, og han søker menn som vet hva de går til. Vitnene gjengir ham forskjellig."
+  }
  },
  {
   "id": "snusfornuft",
@@ -6177,7 +6330,14 @@
     "type": "text",
     "text": "==Fotografiet fra 1864 er det eneste vi har.== Mannen er der, men ordene tilhører andre."
    }
-  ]
+  ],
+  "context": {
+   "date": "1854, trolig januar",
+   "place": "Puget Sound, i dagens Washington",
+   "work": "Tale til guvernør Stevens, kjent fra senere tekster",
+   "audience": "Guvernør Isaac Stevens og de frammøtte",
+   "scene": "Guvernøren er kommet for å forberede kjøp av urfolkenes land, og Seattle svarer for sine. Ordene hans er tapt: den eldste trykte versjonen er fra 1887, og den mest siterte er skrevet til en film i 1972."
+  }
  },
  {
   "id": "vånde",
@@ -6448,7 +6608,14 @@
     "type": "text",
     "text": "Den manglende linjen kom i 1920, fjorten år etter hennes død. I Norge fikk kvinner alminnelig stemmerett i 1913."
    }
-  ]
+  ],
+  "context": {
+   "date": "1873",
+   "place": "Monroe County og Ontario County, New York",
+   "work": "Foredrag før rettssaken om ulovlig stemmegivning",
+   "audience": "Borgere i distriktene juryen skal hentes fra",
+   "scene": "Anthony har kjempet for kvinners stemmerett i to tiår og er nå selv tiltalt. Mens hun venter på rettssaken, går hun fra sted til sted og legger saken fram for vanlige folk som om de var retten."
+  }
  },
  {
   "id": "beven",
@@ -6724,7 +6891,14 @@
     "type": "text",
     "text": "Victor Hugo skrev et dikt til henne, datert desember 1871. Det heter *Viro Major*, latin for «større enn en mann»."
    }
-  ]
+  ],
+  "context": {
+   "date": "16. desember 1871",
+   "place": "Den sjette krigsretten, Versailles",
+   "work": "Forsvarstalen for krigsretten",
+   "audience": "Krigsrettens offiserer",
+   "scene": "Tusener av kommunarder er allerede skutt eller fengslet, og mange tiltalte prøver å gjøre rollen sin mindre. Lærerinnen Louise Michel har avvist et vanlig forsvar og taler selv, vel vitende om at hun kan bli henrettet."
+  }
  },
  {
   "id": "kverulant",
@@ -6986,7 +7160,14 @@
     "type": "text",
     "text": "To dager senere dømmer juryen ham til høyeste straff: ett års fengsel og 3000 franc i bot. Zola reiste til England før straffen kunne sones. I 1906 frikjente kassasjonsretten Dreyfus. Da hadde Zola vært død i fire år, og verkene hans var ikke gått til grunne."
    }
-  ]
+  ],
+  "context": {
+   "date": "21. februar 1898",
+   "place": "Justispalasset, Paris",
+   "work": "Erklæringen til juryen i rettssaken mot Zola",
+   "audience": "De tolv jurymedlemmene",
+   "scene": "Hæren har skjult at feil mann sitter på Djeveløya, og Zola er tiltalt for å ha skrevet det rett ut. Utenfor roper folkemengden mot ham. Han har mer å tape enn de fleste, for han er en av landets mest leste forfattere."
+  }
  },
  {
   "id": "villnis",
@@ -7244,7 +7425,14 @@
     "type": "text",
     "text": "Noen dager senere, den 5. mai 1910, holdt Roosevelt sitt forsinkede Nobel-foredrag i Christiania, dagens Oslo. Fredsprisen hadde han fått for 1906."
    }
-  ]
+  ],
+  "context": {
+   "date": "23. april 1910",
+   "place": "Sorbonne, Paris",
+   "work": "«Citizenship in a Republic»",
+   "audience": "Professorer, studenter og innbudte gjester",
+   "scene": "Den tidligere presidenten er på vei hjem fra Afrika og blir feiret i by etter by. I Paris taler han til den lærde eliten i en søsterrepublikk om hva de best stilte skylder samfunnet sitt."
+  }
  },
  {
   "id": "uhygge",
@@ -7502,7 +7690,14 @@
     "type": "text",
     "text": "I Norge hadde kvinner fått allmenn stemmerett allerede i 1913, samme år som hun talte i Hartford."
    }
-  ]
+  ],
+  "context": {
+   "date": "13. november 1913",
+   "place": "Hartford, Connecticut",
+   "work": "«Freedom or Death»",
+   "audience": "Et amerikansk publikum",
+   "scene": "Pankhurst leder de militante suffragettene og samler inn penger i USA mellom to fengselsopphold. Tilhørerne har lest om knuste vinduer og branner, og hun må få dem til å forstå hvorfor kvinnene gjør det."
+  }
  },
  {
   "id": "sindig",
@@ -7753,7 +7948,14 @@
     "quote": "« Vencer no es convencer. »",
     "text": "«Å seire er ikke å overbevise.» Fra et brev fra Unamuno i desember 1936, der han selv oppsummerer hva han sa. Den berømte setningen er kanskje bygd om, men de to ordene er hans."
    }
-  ]
+  ],
+  "context": {
+   "date": "12. oktober 1936",
+   "place": "Universitetets festsal, Salamanca",
+   "work": "Universitetets fest på Columbus-dagen",
+   "audience": "Offiserer, falangister, professorer og Francos kone",
+   "scene": "Den gamle filosofen er rektor av generalenes nåde og kan miste alt på å si imot dem. Salen er full av uniformer. Det finnes ikke opptak, og den kjente setningen er overlevert av andre i ettertid."
+  }
  },
  {
   "id": "sårbar",
@@ -8007,7 +8209,14 @@
     "type": "text",
     "text": "Stedet der han talte har skiftet navn. I dag heter det *August Kranti Maidan*, «Augustrevolusjonens plass»."
    }
-  ]
+  ],
+  "context": {
+   "date": "8. august 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "«Quit India»-talen",
+   "audience": "Delegatene i Kongresspartiet",
+   "scene": "Britene har ført India inn i verdenskrigen uten å spørre folkets ledere. Partiet har nettopp stemt for å kreve full uavhengighet, og Gandhi må forberede tilhørerne på en kamp de kanskje må føre uten ledelse."
+  }
  },
  {
   "id": "lunefull",
@@ -10594,7 +10803,14 @@
     "type": "text",
     "text": "Neste gang noen vil «si sannheten for ditt eget beste», tenk på Relling."
    }
-  ]
+  ],
+  "context": {
+   "date": "1884",
+   "place": "København",
+   "work": "«Vildanden», 5. akt",
+   "audience": "I stykket: Gregers Werle",
+   "scene": "Ibsen bor i utlandet og er kjent for å avsløre hyklere på scenen. Her lar han en fordrukken lege snakke med en idealist på et mørkt loft, mens en familie holder på å gå i stykker i rommet ved siden av."
+  }
  },
  {
   "id": "quote-nb-ibsen-folkefiende",
@@ -10644,7 +10860,14 @@
     "type": "text",
     "text": "Når du står alene om en mening, kan du trøste deg med Stockmann. Men sjekk fakta først."
    }
-  ]
+  ],
+  "context": {
+   "date": "1882",
+   "place": "København",
+   "work": "«En folkefiende», 5. akt",
+   "audience": "I stykket: doktor Stockmanns familie",
+   "scene": "Året før ble «Gengangere» møtt med raseri, og Ibsen svarer med et stykke om en mann som får flertallet mot seg. I sluttscenen har doktoren mistet stillingen og hjemmet og samler familien rundt seg."
+  }
  },
  {
   "id": "quote-nb-ibsen-boygen",
@@ -10694,7 +10917,13 @@
     "type": "text",
     "text": "Neste gang du utsetter noe vanskelig: spør deg om du går utenom."
    }
-  ]
+  ],
+  "context": {
+   "date": "1867",
+   "place": "København",
+   "work": "«Peer Gynt», 2. akt og senere",
+   "scene": "Ibsen skriver i Italia og henter Bøygen fra et norsk folkeeventyr samlet av Asbjørnsen. Peer har så vidt sluppet unna trollene i Dovregubbens hall da noe usynlig stenger veien hans i mørket."
+  }
  },
  {
   "id": "quote-nb-ibsen-nora",
@@ -10744,7 +10973,14 @@
     "type": "text",
     "text": "Et dukkehjem er fortsatt et av verdens mest spilte stykker. Se det hvis du får sjansen."
    }
-  ]
+  ],
+  "context": {
+   "date": "1879",
+   "place": "København",
+   "work": "«Et dukkehjem», 3. akt",
+   "audience": "I stykket: ektemannen Torvald Helmer",
+   "scene": "Gift kvinner har på denne tiden få rettigheter over egne penger og egne barn. For første gang på åtte år setter ekteparet seg ned for å snakke alvorlig sammen, og publikum aner ikke hvordan samtalen vil ende."
+  }
  },
  {
   "id": "quote-nb-ja-vi-elsker",
@@ -10794,7 +11030,12 @@
     "type": "text",
     "text": "På 17. mai synger du det. Nå vet du hvorfor det begynner med «Ja»."
    }
-  ]
+  ],
+  "context": {
+   "date": "1859",
+   "work": "«Ja, vi elsker dette landet»",
+   "scene": "Norge er i union med Sverige og mangler en sang alle kan samle seg om. Bjørnson er en ung teatersjef i Bergen da han skriver den første versjonen, og han endrer flere vers før teksten får sin endelige form."
+  }
  },
  {
   "id": "quote-nb-nansen-umulige",
@@ -10844,7 +11085,11 @@
     "type": "text",
     "text": "Bruk den gjerne, men si «sier man» og ikke «sa Nansen»."
    }
-  ]
+  ],
+  "context": {
+   "work": "Tilskrevet; ikke funnet i Nansens tekster",
+   "scene": "Polfareren er lett å tenke seg som opphavsmann, for han gjorde flere ganger det andre hadde kalt umulig. Men lignende ord ble tillagt en fransk minister før 1800, og ingen har kunnet knytte dem til en tale av Nansen."
+  }
  },
  {
   "id": "quote-nb-jante",
@@ -10894,7 +11139,14 @@
     "type": "text",
     "text": "Når noen sier at du ikke skal tro du er noe: nå vet du hvem som sa det først."
    }
-  ]
+  ],
+  "context": {
+   "date": "1933",
+   "place": "Oslo",
+   "work": "«En flyktning krysser sitt spor»",
+   "audience": "I romanen: alle som vokser opp i Jante",
+   "scene": "Sandemose kom til Norge noen år før og har byttet skriftspråk. I romanen ser en voksen mann tilbake på oppveksten for å forstå hvorfor han ble drapsmann, og han skriver ned reglene ingen sa høyt."
+  }
  },
  {
   "id": "quote-nb-hauge-draumen",
@@ -10938,7 +11190,13 @@
     "type": "text",
     "text": "Les hele diktet høyt. Det tar under ett minutt."
    }
-  ]
+  ],
+  "context": {
+   "date": "1966",
+   "place": "Ulvik i Hardanger",
+   "work": "«Det er den draumen», i «Dropar i austavind»",
+   "scene": "Hauge er nær seksti år og arbeider som gartner mens han leser verdenslitteratur om kveldene. Yngre diktere er i ferd med å oppdage ham, og denne samlingen viser hvor mye han kan si med hverdagsord."
+  }
  },
  {
   "id": "quote-nb-overland-sove",
@@ -10982,7 +11240,13 @@
     "type": "text",
     "text": "Når noe galt ikke rammer deg, husk Øverland."
    }
-  ]
+  ],
+  "context": {
+   "date": "1937",
+   "work": "«Du må ikke sove»",
+   "audience": "Leseren",
+   "scene": "Hitler har sittet ved makten i fire år, og det er borgerkrig i Spania. Mange nordmenn mener at dette ikke angår dem. Øverland vil vekke dem med et dikt der en stemme taler fra en drøm om det som kan komme."
+  }
  },
  {
   "id": "quote-nb-grieg-ungdommen",
@@ -11032,7 +11296,13 @@
     "type": "text",
     "text": "Neste gang du hører sangen, tenk på at den ble skrevet mot krig."
    }
-  ]
+  ],
+  "context": {
+   "date": "1936",
+   "work": "«Til ungdommen»",
+   "audience": "Norsk ungdom",
+   "scene": "Den spanske borgerkrigen har brutt ut, og studentene i Oslo vil samle ungdom mot krig og fascisme. Grieg får spørsmål om å skrive noe til arbeidet deres og leverer et dikt som krever mer enn gode ønsker."
+  }
  },
  {
   "id": "quote-nb-gro-typisk-norsk",
@@ -11076,7 +11346,13 @@
     "type": "text",
     "text": "Når en nordmann vinner noe, si det. De vil smile."
    }
-  ]
+  ],
+  "context": {
+   "date": "1. januar 1992",
+   "work": "Statsministerens nyttårstale",
+   "audience": "Seere og lyttere over hele landet",
+   "scene": "Arbeidsløsheden er høy, og landet står foran en ny strid om medlemskap i EF. Brundtland er statsminister for tredje gang og bruker årets mest formelle tale til å gi folk tro på at de kan få til mer enn de tror."
+  }
  },
  {
   "id": "quote-nb-stoltenberg-demokrati",
@@ -11126,7 +11402,14 @@
     "type": "text",
     "text": "Når noen svarer med vold, minn dem på at svaret kan være mer."
    }
-  ]
+  ],
+  "context": {
+   "date": "24. juli 2011",
+   "place": "Oslo domkirke",
+   "work": "Minnetalen under sørgegudstjenesten",
+   "audience": "Etterlatte, kongefamilien og hele landet",
+   "scene": "Mange familier vet ennå ikke sikkert hvem som er døde. Statsministeren har mistet folk han kjente, både på arbeidsplassen sin og i partiets ungdomsorganisasjon, og må samtidig peke ut en vei for landet."
+  }
  },
  {
   "id": "quote-nb-hamsun-sult",
@@ -11170,12 +11453,18 @@
     "type": "text",
     "text": "Neste gang du er i Oslo: gå langs Karl Johan og tenk på Hamsuns helt."
    }
-  ]
+  ],
+  "context": {
+   "date": "1890",
+   "place": "København",
+   "work": "«Sult», åpningen av romanen",
+   "scene": "Hamsun har selv gått uten mat og fast bolig i Kristiania og vil skrive om nervene og innfallene i et sinn under press. Han er lei av romaner om samfunnsproblemer, og første setning fører leseren rett inn i byen."
+  }
  },
  {
   "id": "quote-nb-wergeland-vaar",
   "kind": "quote",
-  "title": "O Vaar, red mig!",
+  "title": "O Foraar! red mig!",
   "hand": "Henrik Wergeland, 1845",
   "hook": "En dødssyk dikter ser våren komme. **Han ber den redde ham.**",
   "cover": "",
@@ -11183,7 +11472,7 @@
    {
     "type": "title",
     "kicker": "KJENT SITAT · 1845",
-    "title": "O Vaar, red mig!"
+    "title": "O Foraar! red mig!"
    },
    {
     "type": "text",
@@ -11214,7 +11503,14 @@
     "type": "text",
     "text": "Neste vår, når du ser de første hestehovene, tenk på Wergeland."
    }
-  ]
+  ],
+  "context": {
+   "date": "1845",
+   "place": "Christiania",
+   "work": "«Til Foraaret»",
+   "audience": "Våren selv",
+   "scene": "Wergeland har vært sengeliggende i lange tider og vet at sykdommen kan ta livet av ham. Han skriver likevel til det siste, og i dette diktet får trær og blomster i oppgave å legge inn et godt ord for den syke."
+  }
  },
  {
   "id": "quote-nb-sokrates",
@@ -11264,7 +11560,14 @@
     "type": "text",
     "text": "Når du er helt sikker, still ett spørsmål til."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 f.Kr.",
+   "place": "Folkedomstolen i Athen",
+   "work": "Platon, «Sokrates' forsvarstale», 21d",
+   "audience": "Omkring fem hundre jurymedlemmer",
+   "scene": "Sokrates må forklare hvorfor så mange mektige menn er blitt sinte på ham. Den korte formelen er en forenkling fra ettertiden: hos Platon står tanken i en lengre setning om et besøk hos en mann med ry for visdom."
+  }
  },
  {
   "id": "quote-nb-alea",
@@ -11315,7 +11618,14 @@
     "type": "text",
     "text": "«Å krysse Rubicon» bruker vi fortsatt om et valg som ikke kan gjøres om."
    }
-  ]
+  ],
+  "context": {
+   "date": "Januar 49 f.Kr.",
+   "place": "Elven Rubicon, Nord-Italia",
+   "work": "Sveton, «Cæsar», kap. 32",
+   "audience": "Cæsars offiserer og soldater",
+   "scene": "Cæsar kommer fra seieren i Gallia, men i Roma venter fiender som vil stille ham for retten. Går han over elven med soldatene, er det borgerkrig. Ordene er gjengitt av forfattere som skrev lenge etter."
+  }
  },
  {
   "id": "quote-nb-proysen-maara",
@@ -11365,7 +11675,11 @@
     "type": "text",
     "text": "Etter en dårlig dag: syng den for deg selv."
    }
-  ]
+  ],
+  "context": {
+   "work": "«Du skal få en dag i mårå»",
+   "scene": "Prøysen arbeidet på gårder i ungdommen og visste hvordan det var å føle seg liten. I visen får en gutt som har mislyktes med noe, høre en stemme som trøster ham, og trøsten går igjen fra barndom til voksen alder."
+  }
  },
  {
   "id": "quote-nb-amundsen-seier",
@@ -11415,7 +11729,13 @@
     "type": "text",
     "text": "Når noen kaller suksessen din flaks: vis dem listen din."
    }
-  ]
+  ],
+  "context": {
+   "date": "1912",
+   "place": "Kristiania",
+   "work": "«Sydpolen»",
+   "scene": "Amundsen er nettopp hjemme fra kappløpet mot polpunktet og vil fortelle hvordan ekspedisjonen ble forberedt. I Storbritannia blir han kritisert for å ha holdt planene skjult, og mange mener at han bare var heldig."
+  }
  },
  {
   "id": "quote-nb-ibsen-brand",
@@ -11465,7 +11785,13 @@
     "type": "text",
     "text": "Neste gang du må velge mellom alt og ingenting: kanskje finnes det et tredje."
    }
-  ]
+  ],
+  "context": {
+   "date": "1866",
+   "place": "København",
+   "work": "«Brand»",
+   "scene": "Ibsen har forlatt Norge, blant annet i sinne over at landet ikke hjalp Danmark i krigen i 1864. Fra Italia skriver han om en prest som ikke tåler halve løfter, og som prøver å leve etter det han forkynner."
+  }
  },
  {
   "id": "quote-nb-munch-skrik",
@@ -11515,7 +11841,13 @@
     "type": "text",
     "text": "Neste gang du ser *Skrik*, husk: figuren skriker ikke, han hører."
    }
-  ]
+  ],
+  "context": {
+   "date": "22. januar 1892",
+   "place": "Nice",
+   "work": "Dagboksnotat",
+   "scene": "Munch er på Rivieraen med stipend, langt hjemmefra, da han skriver ned et minne fra en kveldstur over Kristiania. Han vender tilbake til opplevelsen i flere tekster og bilder i årene som følger."
+  }
  },
  {
   "id": "nb-eidsvoll-1814",
@@ -11559,7 +11891,14 @@
     "type": "text",
     "text": "==Grunnloven fra 1814 er i dag en av verdens eldste gjeldende skrevne grunnlover.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "20. mai 1814",
+   "place": "Eidsvollsbygningen, Eidsvoll",
+   "work": "Eden da Riksforsamlingen ble oppløst",
+   "audience": "Representantene i Riksforsamlingen",
+   "scene": "Mennene har vært samlet i seks uker og har valgt Christian Frederik til konge. Stormaktene har allerede lovet landet bort til Sverige, så de reiser hjem uten å vite om det de har laget, vil overleve sommeren."
+  }
  },
  {
   "id": "nb-wergeland-jodesaken-1841",
@@ -11603,7 +11942,14 @@
     "type": "text",
     "text": "==Jøder i Sverige reiste et minnesmerke på graven hans som takk.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1841",
+   "place": "Christiania",
+   "work": "«Indlæg i Jødesagen»",
+   "audience": "Stortinget og norske lesere",
+   "scene": "Dikteren Wergeland har allerede sendt Stortinget et forslag og vil vinne opinionen før det blir behandlet. I skriftet møter han fordommene én for én. Sitatet er ikke hans egne ord, men paragrafen han angriper."
+  }
  },
  {
   "id": "nb-sverdrup-1872",
@@ -11647,7 +11993,14 @@
     "type": "text",
     "text": "==Parlamentarismen ble innført i Norge, og fem ord ble et prinsipp.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1872",
+   "place": "Stortinget, Christiania",
+   "work": "Debatten om statsrådenes adgang til Stortinget",
+   "audience": "Stortingets representanter",
+   "scene": "Opposisjonen vil at statsrådene skal møte i salen og svare for det de gjør. Sverdrup, jurist og stortingspresident, samler bønder og radikale om kravet. Ordene tillegges ham og er blitt stående som et slagord."
+  }
  },
  {
   "id": "nb-michelsen-1905",
@@ -11691,7 +12044,14 @@
     "type": "text",
     "text": "==Danske prins Carl ble Norges konge Haakon VII samme høst.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "7. juni 1905",
+   "place": "Stortinget, Kristiania",
+   "work": "Vedtaket om å oppløse unionen med Sverige",
+   "audience": "Stortingets representanter",
+   "scene": "Bergensrederen Michelsen har vært statsminister i under tre måneder. Han må finne en form som får landet ut av unionen uten krig, og som utlandet kan godta. Vedtaket blir lest opp og fattet enstemmig."
+  }
  },
  {
   "id": "nb-nansen-1922",
@@ -11735,7 +12095,14 @@
     "type": "text",
     "text": "==Nansenkontoret fikk selv Nobels fredspris i 1938.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1922",
+   "place": "Kristiania",
+   "work": "Nobelforedraget",
+   "audience": "Nobelkomiteen og innbudte gjester",
+   "scene": "Nansen får fredsprisen i et år da millioner sulter i Russland og regjeringene nøler med å gi penger. Sitatet er tillagt ham og oppsummerer arbeidet hans, men er ikke et sikkert utdrag fra selve foredraget."
+  }
  },
  {
   "id": "nb-haakon-1940",
@@ -11779,7 +12146,14 @@
     "type": "text",
     "text": "==Kongens nei ble motstandsviljens symbol, og monogrammet H7 ble malt på vegger over hele landet.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "10. april 1940",
+   "place": "Nybergsund i Trysil",
+   "work": "Statsråd etter møtet med den tyske sendemannen",
+   "audience": "Regjeringen Nygaardsvold",
+   "scene": "Kongen har samme dag møtt den tyske sendemannen på Elverum og fått et krav han må svare på. Han sier at valget er regjeringens, men at han må ta sin egen konsekvens av det. Ordene bygger på referater."
+  }
  },
  {
   "id": "nb-grieg-17-mai-1940",
@@ -11823,7 +12197,13 @@
     "type": "text",
     "text": "==Diktet minner om at frihet ikke er noe man eier, men noe man forsvarer.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "17. mai 1940",
+   "work": "«17. mai 1940»",
+   "audience": "Nordmenn i et delt og okkupert land",
+   "scene": "Sør-Norge er tapt, og tyskerne har forbudt feiringen av grunnlovsdagen. Grieg har meldt seg til tjeneste og har vært med på å frakte Norges Banks gull nordover. Diktet skal erstatte alt som ikke kan synges i gatene."
+  }
  },
  {
   "id": "nb-harald-2016",
@@ -11867,7 +12247,14 @@
     "type": "text",
     "text": "==Talen ble sett av millioner og trykt i aviser verden over.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1. september 2016",
+   "place": "Slottsparken, Oslo",
+   "work": "Kongens tale ved hagefesten",
+   "audience": "1500 gjester fra hele landet",
+   "scene": "Kongeparet feirer 25 år på tronen og har invitert folk fra alle kanter av Norge. Året før kom det uvanlig mange flyktninger til landet, og den 79 år gamle kongen svarer på spørsmålet om hvem som hører til."
+  }
  },
  {
   "id": "quote-nb-bjornson-april",
@@ -11903,7 +12290,12 @@
     "type": "text",
     "text": "==Diktet ble et motto for alle som ønsker fornyelse.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1869",
+   "work": "«Jeg velger meg april», i «Digte og Sange», 1870",
+   "scene": "Bjørnson står midt i strid om teater, språk og politikk og trives med det. De fleste diktere hyller mai og sommeren. Han tar parti for en måned folk helst klager over, og sier samtidig noe om seg selv."
+  }
  },
  {
   "id": "quote-nb-aasen-nordmannen",
@@ -11939,7 +12331,12 @@
     "type": "text",
     "text": "==Sangen synges fortsatt på 17. mai og ved høytider.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1863",
+   "work": "«Nordmannen», i «Symra»",
+   "scene": "Aasen har gitt landsmålet grammatikk og ordbok og mangler nå bevis for at folk kan synge på det. I den lille samlingen «Symra» lar han en bonde og fisker fortelle hvordan forfedrene ryddet seg et hjem."
+  }
  },
  {
   "id": "quote-nb-vinje-rondane",
@@ -11975,7 +12372,12 @@
     "type": "text",
     "text": "==Griegs melodi gjorde diktet kjent over hele landet.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1861",
+   "work": "«Ved Rundarne», i «Ferdaminni fraa Sumaren 1860»",
+   "scene": "Vinje er på vei til fots mot Trondheim for å skrive om kroningen av Karl XV. Journalisten med den skarpe pennen blir stille når han ser fjellene, og reiseskildringen gir plass til et dikt om minne og alder."
+  }
  },
  {
   "id": "quote-nb-hagerup-aust-vagoy",
@@ -12011,7 +12413,13 @@
     "type": "text",
     "text": "==Det ble et av okkupasjonstidens viktigste motstandsdikt.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1941",
+   "work": "«Aust-Vågøy»",
+   "audience": "Nordmenn under okkupasjonen",
+   "scene": "Etter det britiske raidet mot Lofoten brenner tyskerne hus i Svolvær og arresterer folk. Inger Hagerup skriver i sinne og sorg. Diktet går fra hånd til hånd uten navn og blir først trykt åpent etter krigen."
+  }
  },
  {
   "id": "quote-nb-egner-kardemommeloven",
@@ -12047,7 +12455,14 @@
     "type": "text",
     "text": "==Politikere og jurister har sitert den i over seksti år.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1955",
+   "place": "Oslo",
+   "work": "«Folk og røvere i Kardemomme by»",
+   "audience": "I boken: innbyggerne i Kardemomme by",
+   "scene": "Egner er allerede kjent fra radioens barnetime og både skriver, tegner og lager musikken selv. Han finner opp en by uten nød, der selv tre røvere må forholde seg til et lovverk alle kan lære utenat."
+  }
  },
  {
   "id": "quote-nb-brun-kiempers-fodeland",
@@ -12083,7 +12498,14 @@
     "type": "text",
     "text": "==Den regnes som Norges første nasjonalsang.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1771",
+   "place": "København",
+   "work": "«Norges Skaal»",
+   "audience": "Norske studenter i København",
+   "scene": "Norge styres fra København, og landet har ikke eget universitet. Den unge teologen Brun skriver en vise til laget rundt bordet, der nordmenn langt hjemmefra drikker for fjellene og snakker litt for høyt om frihet."
+  }
  },
  {
   "id": "quote-nb-collett-amtmandens",
@@ -12119,7 +12541,13 @@
     "type": "text",
     "text": "==Collett står i dag som statue i Slottsparken i Oslo.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1854–1855",
+   "place": "Christiania",
+   "work": "«Amtmandens Døttre»",
+   "scene": "Camilla Collett er enke med fire sønner da romanen kommer ut uten forfatternavn. Som ung elsket hun dikteren Welhaven uten å få ham, og hun vet hva det koster en kvinne å vente på at andre skal bestemme."
+  }
  },
  {
   "id": "quote-nb-haakon-alt-for-norge",
@@ -12155,7 +12583,14 @@
     "type": "text",
     "text": "==Under krigen ble det et løfte som mange holdt fast ved.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1905",
+   "place": "Kristiania",
+   "work": "Kong Haakon VIIs valgspråk",
+   "audience": "Det norske folk",
+   "scene": "Den danske prinsen krevde en folkeavstemning før han sa ja til tronen. Han kommer til et land som ikke har hatt egen konge på flere hundre år, og må vise at han ikke er der på vegne av noen annen."
+  }
  },
  {
   "id": "quote-nb-naess-rik-pa-mal",
@@ -12191,7 +12626,11 @@
     "type": "text",
     "text": "==Tanken er sentral i norsk friluftsliv og miljøtenkning.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1970-årene",
+   "scene": "Næss har sagt fra seg professoratet i filosofi for å få tid til å leve og ikke bare fungere. Miljøbevegelsen vokser etter Mardøla-aksjonen, der han selv ble båret bort av politiet, og han søker korte ord for en livsstil."
+  }
  },
  {
   "id": "quote-nb-heyerdahl-grenser",
@@ -12227,7 +12666,11 @@
     "type": "text",
     "text": "==Det brukes ofte i debatter om innvandring og reiser.=="
    }
-  ]
+  ],
+  "context": {
+   "work": "Tilskrevet; ordlyden varierer",
+   "scene": "Heyerdahl seilte med mannskap fra mange land og førte FNs flagg på flere av ferdene sine. Ordene knyttes til disse reisene og til engasjementet hans for fred, men de siteres uten en sikker kilde."
+  }
  },
  {
   "id": "quote-nb-by-og-land",
@@ -12263,7 +12706,13 @@
     "type": "text",
     "text": "==Det ble begynnelsen på Arbeiderpartiets lange regjeringstid.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1933",
+   "work": "Arbeiderpartiets kampanje ved stortingsvalget",
+   "audience": "Arbeidere, småbrukere og fiskere",
+   "scene": "Partiet har lenge talt til arbeiderne i industrien, men nå mister også bønder gård og grunn på tvangsauksjon. For å vinne valget må Arbeiderpartiet vise at arbeidsløse og småbrukere har samme interesser."
+  }
  },
  {
   "id": "quote-nb-grieg-torsk",
@@ -12299,7 +12748,11 @@
     "type": "text",
     "text": "==Torsken er et bilde på det norske: kyst, hav og hverdag.=="
    }
-  ]
+  ],
+  "context": {
+   "work": "Tilskrevet; ordlyden er usikker",
+   "scene": "Grieg fikk sin utdannelse i Leipzig og visste hvordan musikken hans ble målt mot den tyske. Selvironien er typisk for brevene og samtalene hans, men akkurat denne formuleringen lar seg ikke feste til en sikker kilde."
+  }
  },
  {
   "id": "quote-nb-asbjornsen-jeg-fant",
@@ -12335,7 +12788,14 @@
     "type": "text",
     "text": "==Eventyret lærer at nysgjerrighet og oppfinnsomhet slår makt og rang.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1840-årene",
+   "place": "Christiania",
+   "work": "«Prinsessen som ingen kunne målbinde»",
+   "audience": "I eventyret: brødrene Per og Pål",
+   "scene": "Tre brødre er på vei til kongsgården, der den som får siste ord mot prinsessen, vinner henne og halve riket. Den yngste stopper hele tiden for å plukke opp skrot langs veien, og de to andre ler av ham."
+  }
  },
  {
   "id": "quote-nb-blix-eit-land",
@@ -12371,7 +12831,11 @@
     "type": "text",
     "text": "==Blix var med på å gjøre nynorsk til et kirkespråk.=="
    }
-  ]
+  ],
+  "context": {
+   "work": "«Barndomsminne frå Nordland»",
+   "scene": "Blix er vokst opp i Gildeskål og er blitt professor i hebraisk i hovedstaden. Som voksen mann langt hjemmefra skriver han om kysten han forlot, på et språk mange ennå mener er for simpelt for salmer."
+  }
  },
  {
   "id": "quote-nb-obstfelder-feil-klode",
@@ -12407,7 +12871,12 @@
     "type": "text",
     "text": "==Linjen brukes i dag om alle som føler seg utenfor.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1893",
+   "work": "«Jeg ser», i «Digte»",
+   "scene": "Obstfelder er i tjueårene og har vært gjennom et sammenbrudd etter et opphold i Amerika. Debutsamlingen hans mangler faste rim og vante bilder, og i dette diktet ser en mann på storbyen som om han var ny i verden."
+  }
  },
  {
   "id": "quote-nb-snorre-kringla",
@@ -12443,7 +12912,13 @@
     "type": "text",
     "text": "==Sagaene ble oversatt til norsk på 1800-tallet og ble en del av nasjonsbyggingen.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "Omkring 1230",
+   "place": "Island",
+   "work": "«Heimskringla», åpningen av «Ynglinga saga»",
+   "scene": "Snorre er høvding, skald og en av Islands mektigste menn, og han kjenner det norske hoffet. Før han forteller om kongene, vil han vise leseren hvordan verden ser ut og hvor nordboerne holder til i den."
+  }
  },
  {
   "id": "quote-nb-havamal-ordet",
@@ -12479,7 +12954,12 @@
     "type": "text",
     "text": "==Strofen er blant de mest siterte fra norrøn litteratur.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "Vikingtiden",
+   "work": "«Håvamål», strofe 76",
+   "scene": "Diktet gir råd om gjestfrihet, vennskap og måtehold, lagt i munnen på Odin. Denne strofen svarer på et spørsmål som angår både konge og bonde, og kommer etter mange linjer om hvor skjørt et liv er."
+  }
  },
  {
   "id": "quote-nb-holberg-nille",
@@ -12515,7 +12995,13 @@
     "type": "text",
     "text": "==Holberg viser hvordan logikk uten fornuft blir dumhet.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "Skrevet 1723, trykt 1731",
+   "work": "«Erasmus Montanus», 2. akt",
+   "audience": "I stykket: moren Nille",
+   "scene": "Studenten Erasmus har lært å disputere i København og finner ingen verdig motstander i landsbyen. Han prøver kunsten på sin egen mor, som ikke kan latin, men som gjerne vil tro på alt den lærde sønnen sier."
+  }
  },
  {
   "id": "quote-nb-gaarder-hvem-er-du",
@@ -12551,7 +13037,14 @@
     "type": "text",
     "text": "==Boken er oversatt til over 60 språk og har lært millioner om filosofi.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1991",
+   "place": "Oslo",
+   "work": "«Sofies verden»",
+   "audience": "I boken: Sofie Amundsen",
+   "scene": "Gaarder er filosofilærer og vil skrive den boken han savner til elevene sine. Han pakker filosofihistorien inn i en gåte: en vanlig skoledag får en jente post uten avsender, og hun må svare for å komme videre."
+  }
  },
  {
   "id": "quote-nb-ibsen-terje-vigen",
@@ -12587,6 +13080,12 @@
     "type": "text",
     "text": "==Diktet leses fortsatt høyt i norske skoler.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1862",
+   "place": "Christiania",
+   "work": "«Terje Vigen»",
+   "scene": "Ibsen var apotekerlærling i Grimstad og hørte historier om folk som rodde til Danmark etter korn i nødsårene. Han er en presset teatermann i hovedstaden da han lager et langt dikt av dem og begynner med en ensom los."
+  }
  }
 ]

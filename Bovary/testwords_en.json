@@ -27,142 +27,241 @@
  {
   "word": "Sycophant",
   "level": 1,
-  "definition": "A person who flatters the powerful to win favour.",
-  "etymology": "From Greek sykophantes, literally \"one who shows the fig\".",
-  "story": "In Athens it meant a professional informer. Why the fig? Nobody knows for sure, and the Greeks themselves already argued about it.",
+  "definition": "A person who flatters powerful people in order to get something from them.",
+  "etymology": "From the Greek sykophantes, literally “one who shows the fig”. In Athens the word meant an informer; English borrowed it in the 16th century, and it slid from telling tales to flattering.",
+  "story": "Athens had no public prosecutor: any citizen could take another to court, and some made a living from it. In a comedy of 425 BC, Aristophanes has one of these informers packed in straw like a pot and carried out of town. Why the fig? Even the Greeks were not sure.",
   "example": "Surrounded by sycophants, the CEO never heard a word of criticism.",
   "synonyms": [
    "flatterer",
    "toady",
    "yes-man"
   ],
-  "tip": "Always an insult: no one calls themselves a sycophant.",
-  "antonym": "critic"
+  "tip": "Always an insult, and always about someone else. The adjective is sycophantic: “a sycophantic interview”.",
+  "antonym": "critic",
+  "parts": [
+   {
+    "word": "Sykon",
+    "note": "Fig, in Greek. The same root gives us sycamore, the “fig-mulberry”."
+   },
+   {
+    "word": "Phainein",
+    "note": "To show, to reveal. It is also hidden in phenomenon, “what shows itself”."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Obfuscate",
   "level": 1,
-  "definition": "To make something deliberately unclear.",
-  "etymology": "From Latin obfuscare, \"to darken\", from fuscus, \"dark\".",
-  "story": "Literally, to throw a shadow over something: what the small print does to a contract.",
+  "definition": "To make something hard to understand, usually on purpose.",
+  "etymology": "From the Latin obfuscare, “to darken”. To obfuscate a question is to turn the lights down on it.",
+  "story": "In 1946 George Orwell took aim at politicians who hide behind long words. A mass of Latin words, he wrote, falls upon the facts like soft snow, blurring the outlines and covering up all the details. Nobody has described obfuscation better. The snow, of course, was no accident.",
   "example": "The report was written to obfuscate the real cost of the project.",
   "synonyms": [
    "obscure",
    "muddy",
    "cloud"
   ],
-  "tip": "Often used of language and data, rarely of physical darkness.",
-  "antonym": "clarify"
+  "tip": "You obfuscate an issue, a fact or the truth, not a room or a street. It nearly always suggests bad faith.",
+  "antonym": "clarify",
+  "parts": [
+   {
+    "word": "Ob-",
+    "note": "Over, in the way of. The same prefix as in obstacle and obscure."
+   },
+   {
+    "word": "Fuscus",
+    "note": "Dark, dusky, in Latin. The colour of the sky just after sunset."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Ineffable",
   "level": 1,
-  "definition": "Too great or too beautiful to be put into words.",
-  "etymology": "From Latin ineffabilis, \"that cannot be spoken\".",
-  "story": "It was first used of the name of God, which was not to be uttered. Today a sunset will do.",
+  "definition": "Too great, too beautiful or too sacred to be put into words.",
+  "etymology": "From the Latin ineffabilis, “that cannot be spoken out”. English has used it since the late Middle Ages, first of all about God.",
+  "story": "In ancient Jerusalem, tradition says, the name of God was spoken aloud on one day of the year, by one man, the high priest, inside the Temple. Everyone else said “the Lord” instead. That is the first meaning of ineffable: not only what we cannot say, but what we dare not say.",
   "example": "Standing at the edge of the canyon, she felt an ineffable calm.",
   "synonyms": [
    "indescribable",
    "inexpressible",
    "unspeakable"
   ],
-  "tip": "Stronger than 'indescribable': it suggests something almost sacred.",
-  "antonym": "expressible"
+  "tip": "Keep it for awe, love or music: ineffable joy, ineffable sadness. For a bad smell, “indescribable” will do.",
+  "antonym": "expressible",
+  "parts": [
+   {
+    "word": "In-",
+    "note": "Not, as in invisible or incredible."
+   },
+   {
+    "word": "Effabilis",
+    "note": "That can be said aloud, from the Latin fari, to speak. An infant, literally, is someone who does not speak yet."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Laconic",
   "level": 1,
-  "definition": "Using very few words.",
-  "etymology": "From Laconia, the region of Sparta.",
-  "story": "Philip of Macedon warned the Spartans: \"If I invade Laconia, I will raze your city.\" Their whole answer was one word: \"If.\"",
-  "example": "His laconic reply, 'Fine', ended the conversation.",
+  "definition": "Using very few words, and often saying a great deal with them.",
+  "etymology": "From Laconia, the region of Greece around Sparta. The Spartans were famous for wasting nothing, least of all words.",
+  "story": "In the 4th century BC, Philip of Macedon, father of Alexander the Great, was conquering Greece. He is said to have sent Sparta a threat: “If I invade Laconia, I will drive you out.” According to Plutarch, the Spartans sent back one word: “If.”",
+  "example": "Ten pages of questions got a laconic reply: “No.”",
   "synonyms": [
    "terse",
    "concise",
    "pithy"
   ],
-  "tip": "Laconic is not rude: it says everything in very few words.",
-  "antonym": "verbose"
+  "tip": "Laconic is not rude, and often admiring: a laconic hero, laconic humour. Someone who is merely abrupt is curt.",
+  "antonym": "verbose",
+  "parts": [
+   {
+    "word": "Laconia",
+    "note": "The country of the Spartans, in the south of Greece. Boys there were trained to answer briefly and to the point."
+   },
+   {
+    "word": "Laconic",
+    "note": "Speaking like a Spartan: short, dry, exact. A whole people's way of talking became an adjective."
+   }
+  ],
+  "join": "→"
  },
  {
   "word": "Pusillanimous",
   "level": 1,
-  "definition": "Lacking courage; timid.",
-  "etymology": "From Latin pusillus, \"very small\", and animus, \"soul\".",
-  "story": "Literally \"small-souled\": the exact opposite of magnanimous, \"great-souled\".",
+  "definition": "Lacking the courage to act; timid in a small, rather shameful way.",
+  "etymology": "From the Latin pusillus, “very small”, and animus, “spirit”. Its exact opposite is magnanimous, “great-spirited”.",
+  "story": "In the 4th century BC, Aristotle drew the portrait of the small-souled man. He is not wicked. He deserves good things, but he thinks himself unworthy of them, and so he steps back from every fine action. When scholars put Aristotle into Latin, they called that failing pusillanimitas.",
   "example": "The pusillanimous committee postponed the decision once again.",
   "synonyms": [
    "timid",
    "cowardly",
    "faint-hearted"
   ],
-  "tip": "A grander way to say 'cowardly', aimed at a lack of nerve rather than fear.",
-  "antonym": "magnanimous"
+  "tip": "Say pew-si-LAN-i-mus. It is formal and cutting: aim it at a decision, a committee or a government, not at a frightened child.",
+  "antonym": "magnanimous",
+  "parts": [
+   {
+    "word": "Pusillus",
+    "note": "Very small, tiny, in Latin: a word for a small child or a small thing."
+   },
+   {
+    "word": "Animus",
+    "note": "Spirit, courage. The same root as in animated, and in unanimous, “of one mind”."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petrichor",
   "level": 2,
-  "definition": "The earthy smell of rain falling on dry ground.",
-  "etymology": "From Greek petra, \"stone\", and ichor, the fluid that flowed in the veins of the gods.",
-  "story": "Two Australian chemists coined it in 1964, when they found the oil that dry stones hold and that rain sets free.",
-  "example": "After the storm, the whole garden smelled of petrichor.",
+  "definition": "The earthy smell that rises when rain falls on dry ground.",
+  "etymology": "Two scientists built the word from Greek in 1964: petra, “stone”, and ichor, the fluid that runs in the veins of the gods in Homer.",
+  "story": "In the 1960s, in Australia, Isabel Joy Bear and Richard Thomas heated dry stones and collected a yellowish oil. It smelled of rain. During a drought, rocks and clay soak it up from plants; the first drops set it free. The smell was as old as the world, and it had no name. They gave it one.",
+  "example": "After three weeks of heat the storm broke, and the whole garden smelled of petrichor.",
   "synonyms": [
    "the smell of rain"
   ],
-  "tip": "A recent, rare word: it always makes an impression."
+  "tip": "Say PET-ri-kor. It has no plural and needs no explanation outdoors: just breathe in and say it.",
+  "parts": [
+   {
+    "word": "Petra",
+    "note": "Stone, in Greek. It is also in petrified, “turned to stone”, and in the name Peter."
+   },
+   {
+    "word": "Ichor",
+    "note": "The blood of the gods. When Aphrodite is wounded in the Iliad, it is not blood that flows, but ichor."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Apricity",
   "level": 2,
-  "definition": "The warmth of the sun on a winter's day.",
-  "etymology": "From Latin apricus, \"warmed by the sun\".",
-  "story": "It appears in an English dictionary of 1623, then almost vanished: a forgotten word for a feeling everyone knows.",
-  "example": "We sat on the bench in January, enjoying the apricity.",
+  "definition": "The warmth of the sun on a cold winter's day.",
+  "etymology": "From the Latin apricus, “warmed by the sun”, used of a sunny wall or a sheltered spot. The apricot, in spite of its name, does not come from it.",
+  "story": "In 1623 Henry Cockeram published a small dictionary to help readers with “hard English words”. This was one of them, explained in a single line: the warmth of the sun in winter. Then almost nobody used it for three hundred years, until lovers of rare words dug it up again.",
+  "example": "We sat on the bench in January, coats open, enjoying the apricity.",
   "synonyms": [
    "winter sunshine"
   ],
-  "tip": "Almost no one uses it: bring it back and make it yours."
+  "tip": "Say a-PRIS-i-tee. Almost nobody knows it, so let the sentence explain it: “the apricity of a February noon”."
  },
  {
   "word": "Sesquipedalian",
   "level": 2,
-  "definition": "Given to using very long words.",
-  "etymology": "From Latin sesquipedalis, \"a foot and a half long\".",
-  "story": "The poet Horace mocked words \"a foot and a half long\". Fittingly, the word itself is one of them.",
-  "example": "His sesquipedalian prose made every essay twice as long as needed.",
+  "definition": "Fond of very long words; or, of a word, very long itself.",
+  "etymology": "From the Latin sesquipedalis, “a foot and a half long”. A Roman foot was about 30 centimetres, so picture a word 45 centimetres long.",
+  "story": "Around 19 BC the poet Horace gave advice to young writers of tragedy. A hero who wants to touch our hearts, he says, must throw away his “sesquipedalia verba”, his words a foot and a half long. Grief speaks simply. English liked the joke so much that it turned it into a word, and a very long one.",
+  "example": "His sesquipedalian prose made every essay twice as long as it needed to be.",
   "synonyms": [
    "long-winded",
    "grandiloquent",
    "verbose"
   ],
-  "tip": "Using it to mock long words is, of course, the joke.",
-  "antonym": "plain-spoken"
+  "tip": "Say ses-kwi-pi-DAY-lee-an. The word is an example of what it mocks, so it is best used with a smile.",
+  "antonym": "plain-spoken",
+  "parts": [
+   {
+    "word": "Sesqui-",
+    "note": "One and a half, in Latin. A sesquicentennial is a 150th anniversary."
+   },
+   {
+    "word": "Pes, pedis",
+    "note": "The foot, and also the unit of length. The same root gives pedal and pedestrian."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Tmesis",
   "level": 2,
-  "definition": "Splitting a word by putting another one inside it.",
-  "etymology": "From Greek tmesis, \"a cutting\".",
-  "story": "\"Abso-bloody-lutely\" is a tmesis. Homer was already doing it, in Greek, nearly three thousand years ago.",
-  "example": "'Fan-bloody-tastic' is a perfect example of tmesis.",
+  "definition": "Splitting a word in two to slip another word inside it.",
+  "etymology": "From the Greek tmesis, “a cutting”. The same root is in atom, “that cannot be cut”, and in anatomy, “cutting up”.",
+  "story": "In My Fair Lady, Eliza Doolittle dreams of a warm room where she could sit “abso-bloomin'-lutely still”. A London flower seller is using a very old trick: in the Iliad, Homer often parts the two halves of a verb and lets other words stand between them.",
+  "example": "“Fan-flaming-tastic” is a tmesis that you can use in front of your grandmother.",
   "synonyms": [
    "word splitting"
   ],
-  "tip": "Mostly a grammarian's word: perfect for a quiz night."
+  "tip": "Say TMEE-sis, or simply MEE-sis. The insert goes just before the stressed syllable: “abso-bloody-lutely”, never “ab-bloody-solutely”.",
+  "parts": [
+   {
+    "word": "Absolutely",
+    "note": "The whole word, polite and a little flat."
+   },
+   {
+    "word": "Abso-bloody-lutely",
+    "note": "The same word, cut open where the stress falls, with another word in the gap. Twice the force."
+   }
+  ],
+  "join": "→"
  },
  {
   "word": "Crapulous",
   "level": 2,
-  "definition": "Unwell from having eaten or drunk too much.",
-  "etymology": "From Latin crapula, \"drunkenness\", from Greek kraipale, \"hangover\".",
-  "story": "The Greeks already had a word for the morning after. English borrowed it, for the most elegant way to say hungover.",
-  "example": "After the wedding, the guests woke up crapulous and quiet.",
+  "definition": "Ill or heavy-headed from having drunk or eaten too much.",
+  "etymology": "From the Latin crapula, “drunkenness”, itself from the Greek kraipale, the headache of the morning after. It has nothing to do with the word crap.",
+  "story": "Around 1733 the painter William Hogarth showed a London club at four in the morning. One man sleeps in his chair, another slides to the floor, a third sets fire to his own cuff instead of his pipe, and a huge punch bowl stands in the middle. Give them five more hours: every one of them will wake up crapulous.",
+  "example": "The morning after the wedding, the guests came down to breakfast crapulous and quiet.",
   "synonyms": [
    "hungover",
    "queasy",
    "bilious"
   ],
-  "tip": "Sounds rude, but it is perfectly respectable Latin.",
-  "antonym": "sober"
+  "tip": "It sounds rude and is perfectly respectable: a way to say hungover in front of anyone. The noun is crapulence.",
+  "antonym": "sober",
+  "parts": [
+   {
+    "word": "Kraipale",
+    "note": "In Greek, the dizzy head that follows a night of wine."
+   },
+   {
+    "word": "Crapula",
+    "note": "The Romans borrowed the word, and used it for the wine as well as for the headache."
+   }
+  ],
+  "join": "→"
  }
 ]

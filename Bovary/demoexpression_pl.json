@@ -1,8 +1,19 @@
 {
  "expression": "Wyjść jak Zabłocki na mydle",
- "meaning": "Stracić na czymś, co miało przynieść zysk.",
- "origin": "Według popularnej anegdoty szlachcic Zabłocki przemycał mydło, holując skrzynie pod wodą za łodzią. Czy ta postać naprawdę istniała, nie wiadomo.",
- "story": "Zabłocki chciał uniknąć cła, więc zanurzył towar w rzece. Gdy na miejscu wyciągnął skrzynie, mydło po prostu się rozpuściło. Zamiast zarobić, stracił wszystko.",
+ "meaning": "Stracić na interesie, który miał przynieść zysk, zwykle dlatego, że chciało się być zbyt sprytnym.",
+ "parts": [
+  {
+   "word": "Zabłocki",
+   "note": "Szlachcic z anegdoty. Wymyślił, jak sprzedać mydło i nie zapłacić cła, czyli opłaty za przewóz towaru."
+  },
+  {
+   "word": "na mydle",
+   "note": "Czyli na handlu mydłem. „Wyjść na czymś” znaczy tu: skończyć interes z zyskiem albo ze stratą."
+  }
+ ],
+ "join": "+",
+ "origin": "Zwrot jest w Polsce znany co najmniej od XIX wieku. Zabłockiego nikt nie odnalazł w dokumentach, a historię opowiada się na kilka sposobów: raz mydło się rozpuszcza, raz tonie cała barka. Wspólny jest tylko morał.",
+ "story": "Noc na Wiśle. Barka z mydłem zbliża się do komory celnej, a Zabłocki nie chce płacić. Każe zepchnąć skrzynie do wody i ciągnąć je na linach za rufą.\n\nCelnicy niczego nie zauważają. Rano Zabłocki triumfuje, wyciąga skrzynie na brzeg, otwiera… a tam tylko mętna piana. Zaoszczędził na cle i stracił cały towar. Od tej pory każdy, kto przechytrzył sam siebie, wychodzi jak on.",
  "example": "Kupił akcje na samym szczycie i wyszedł jak Zabłocki na mydle.",
- "tip": "Używa się go z lekką ironią, zwłaszcza gdy ktoś przechytrzył samego siebie."
+ "tip": "Można dodać, na czym się straciło: „wyszedł na tym remoncie jak Zabłocki na mydle”. Zwrot jest potoczny i żartobliwy, więc nie pasuje do prawdziwego nieszczęścia."
 }

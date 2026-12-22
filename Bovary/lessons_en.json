@@ -60,7 +60,14 @@
     "type": "text",
     "text": "Two minutes, ten sentences, three words that change. Next time you want an idea to be remembered, give it three beats."
    }
-  ]
+  ],
+  "context": {
+   "date": "19 November 1863",
+   "place": "Soldiers' National Cemetery, Gettysburg, Pennsylvania",
+   "work": "Dedication of the Soldiers' National Cemetery",
+   "audience": "A crowd of thousands gathered on the battlefield",
+   "scene": "Lincoln has been president for two and a half years, and the Civil War is far from over. He speaks after the main orator of the day, and he must tell the living what these soldiers died for."
+  }
  },
  {
   "id": "truth-akron",
@@ -123,7 +130,14 @@
     "type": "text",
     "text": "Gage's version is the one the world kept. Robinson wrote down arguments. Gage found the refrain, and ==a refrain travels further than an argument==."
    }
-  ]
+  ],
+  "context": {
+   "date": "29 May 1851",
+   "place": "Akron, Ohio",
+   "work": "Speech to the Ohio Women's Rights Convention",
+   "audience": "Women's rights campaigners, and clergymen who oppose them",
+   "scene": "Truth is an itinerant preacher and abolitionist who earns her living by lecturing and selling her life story. The hall is arguing over what women are capable of, and few there have done the farm labour she has."
+  }
  },
  {
   "id": "cicero-catiline",
@@ -185,7 +199,14 @@
     "type": "text",
     "text": "Two thousand years on, the first sentence is still quoted. To accuse his enemy, Cicero did not describe him. He called him by his name."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 November 63 BC",
+   "place": "Temple of Jupiter Stator, Rome",
+   "work": "First Oration against Catiline",
+   "audience": "The Roman Senate, with Catiline present",
+   "scene": "As consul, Cicero holds emergency powers but not enough proof to arrest a senator of old family. He needs to drive the conspirator into the open before the rising planned in Italy begins."
+  }
  },
  {
   "id": "hugo-misere",
@@ -252,7 +273,14 @@
     "type": "text",
     "text": "A concession, a “but”, and a well-chosen verb. ==Hugo needed only one sentence.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "9 July 1849",
+   "place": "Legislative Assembly, Palais Bourbon, Paris",
+   "work": "Debate on public assistance",
+   "audience": "The deputies of the Legislative Assembly",
+   "scene": "The Second Republic is a year old, and the bloody workers' rising of June 1848 is still fresh in every mind. Hugo, a famous writer elected on the right, asks his own camp to pass laws for the poor."
+  }
  },
  {
   "id": "danton-audace",
@@ -328,7 +356,14 @@
     "type": "text",
     "text": "In Paris, at the carrefour de l'Odéon, Danton's statue carries the sentence on its base. One noun said three times, two adverbs: that was enough for it to last in stone."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 September 1792",
+   "place": "Legislative Assembly, Paris",
+   "work": "Speech on the defence of the country",
+   "audience": "The deputies of the Legislative Assembly",
+   "scene": "The king was overthrown on 10 August, and the new ministers have an invasion on their hands. Some would rather move the government out of Paris; Danton wants every citizen armed or put to work."
+  }
  },
  {
   "id": "elizabeth-tilbury",
@@ -404,7 +439,14 @@
     "type": "text",
     "text": "The Spanish army never landed. The sentence stayed: the best answer to an objection is to make it yourself."
    }
-  ]
+  ],
+  "context": {
+   "date": "August 1588",
+   "place": "Tilbury camp, Essex, on the Thames",
+   "work": "Speech to the troops at Tilbury",
+   "audience": "The English soldiers assembled against the invasion",
+   "scene": "Elizabeth has come down the Thames from London to review an army hastily raised under the Earl of Leicester. Nobody in the camp knows yet that the Spanish fleet will not be coming back."
+  }
  },
  {
   "id": "douglass-fourth",
@@ -473,7 +515,14 @@
     "type": "text",
     "text": "Slavery was abolished thirteen years later. The speech is still read aloud every summer. It rests on a pronoun."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 July 1852",
+   "place": "Corinthian Hall, Rochester, New York",
+   "work": "“What to the Slave Is the Fourth of July?”",
+   "audience": "About 600 people, invited by an anti-slavery society",
+   "scene": "Douglass edits his own newspaper in Rochester. Two years earlier, the Fugitive Slave Act obliged even the free states to help return runaways, and he has been asked to celebrate American liberty."
+  }
  },
  {
   "id": "jaures-jeunesse",
@@ -543,7 +592,14 @@
     "type": "text",
     "text": "The pupils of Albi came that day for a prize. They went home with a definition."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 July 1903",
+   "place": "Lycée of Albi, southern France",
+   "work": "“Discours à la jeunesse” (Address to Youth)",
+   "audience": "The pupils, their parents and teachers",
+   "scene": "Jaurès is one of the leading voices of French socialism and began his career in this lycée. France is still divided by the Dreyfus affair, and he speaks to boys who may one day be asked to go to war."
+  }
  },
  {
   "id": "joseph-surrender",
@@ -608,7 +664,14 @@
     "type": "text",
     "text": "The lesson in style holds all the same. When what you have to say is heavy enough, short sentences will do. To link them would already be to plead."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 October 1877",
+   "place": "Bear Paw Mountains, Montana Territory",
+   "work": "Message of surrender to the United States Army",
+   "audience": "General Howard and Colonel Miles",
+   "scene": "Joseph has lost his brother Ollokot and several other chiefs in the fighting. Others still hope to slip away toward Canada; he must decide for those who can go no further."
+  }
  },
  {
   "id": "antony-caesar",
@@ -673,7 +736,13 @@
     "type": "text",
     "text": "He kept his promise to the letter: he did nothing but praise Brutus. Repeat a compliment in front of facts that contradict it, and you no longer need to accuse."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "work": "Shakespeare, Julius Caesar, act III, scene 2",
+   "audience": "In the play, the citizens of Rome in the Forum",
+   "scene": "Antony stands over Caesar's body, before a crowd that has just been won over by the other side. He is alone, watched, and one wrong word could cost him his life."
+  }
  },
  {
   "id": "quixotic",
@@ -889,7 +958,14 @@
     "type": "text",
     "text": "What came next was grim. The plague broke out in Athens the following summer, Pericles died in 429 BC, and the war was eventually lost, yet the sentence outlived the city it praised."
    }
-  ]
+  ],
+  "context": {
+   "date": "Winter 431–430 BC",
+   "place": "Public cemetery, outside the walls of Athens",
+   "work": "Thucydides, History of the Peloponnesian War, II, 35–46",
+   "audience": "Athenians, foreigners and the families of the dead",
+   "scene": "Pericles is the most influential man in Athens, and the war was largely his policy. He faces parents, widows and children of the men it has killed, and must persuade them to go on."
+  }
  },
  {
   "id": "logophile",
@@ -1163,7 +1239,14 @@
     "type": "text",
     "text": "Plato says twice that he was present, but he wrote later, and Xenophon also wrote an Apology of Socrates with a different speech. The Socrates who speaks here is Plato's."
    }
-  ]
+  ],
+  "context": {
+   "date": "399 BC",
+   "place": "People's court, Athens",
+   "work": "Plato, Apology of Socrates",
+   "audience": "A jury of about 500 citizens",
+   "scene": "Athens has lost a war and come through a brutal oligarchy, in which some of Socrates' former companions took part. The philosopher conducts his own defence, and his life depends on the vote."
+  }
  },
  {
   "id": "obsequious",
@@ -1437,7 +1520,14 @@
     "type": "text",
     "text": "English-speaking history would later compress the same logic into a slogan, no taxation without representation."
    }
-  ]
+  ],
+  "context": {
+   "date": "42 BC",
+   "place": "Tribunal of the triumvirs, Forum, Rome",
+   "work": "Reported by Appian, Civil Wars, IV, 32–33",
+   "audience": "Octavian, Antony, Lepidus and the crowd",
+   "scene": "Many of the women have lost husbands, fathers or sons to the proscriptions. No man has dared to plead for them, so an orator's daughter faces the three rulers of Rome in public."
+  }
  },
  {
   "id": "truculent",
@@ -1703,7 +1793,14 @@
     "type": "text",
     "text": "The speech was ==probably never spoken on that shore==. Yet it sums up the situation so well that the crossing is no longer told without it."
    }
-  ]
+  ],
+  "context": {
+   "date": "711",
+   "place": "Southern Spain",
+   "work": "Reported by al-Maqqari, 17th century",
+   "audience": "Tariq's soldiers, most of them Berbers",
+   "scene": "By tradition, the general speaks just before meeting the Visigothic king in battle, in a country his men do not know. The speech is attributed: it was written down long after the conquest."
+  }
  },
  {
   "id": "insouciant",
@@ -1979,7 +2076,14 @@
     "type": "text",
     "text": "Legend kept the pose and dropped the method."
    }
-  ]
+  ],
+  "context": {
+   "date": "18 April 1521",
+   "place": "Bishop's palace, Worms, on the Rhine",
+   "work": "Reply to the Diet of Worms",
+   "audience": "Emperor Charles V and the estates of the Empire",
+   "scene": "Luther, a monk and professor at Wittenberg, has had one night to prepare. A century earlier Jan Hus also came to be judged under a safe-conduct, and he was burned at the stake."
+  }
  },
  {
   "id": "munificent",
@@ -2259,7 +2363,14 @@
     "type": "text",
     "text": "The settlers understood well enough. In 1661 they expelled Vieira and the Jesuits from Maranhão."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 June 1654",
+   "place": "São Luís do Maranhão, Brazil",
+   "work": "Sermon of Saint Anthony to the Fish",
+   "audience": "The Portuguese settlers of the town",
+   "scene": "Vieira is a Jesuit missionary and a preacher famous at the court in Lisbon. The colonists in front of him live off forced labour, and he is about to cross the Atlantic to plead against them."
+  }
  },
  {
   "id": "pellucid",
@@ -2539,7 +2650,14 @@
     "type": "text",
     "text": "Henry's resolutions pass, narrowly. Fighting begins at Lexington and Concord less than four weeks later. The words may be Wirt's, but the dilemma had already done its work."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 March 1775",
+   "place": "St John's Church, Richmond, Virginia",
+   "work": "Speech to the Second Virginia Convention",
+   "audience": "The delegates of Virginia, Washington among them",
+   "scene": "Henry, a lawyer of thirty-eight, is defending a motion to arm the colony. British troops already occupy Boston, and many delegates still hope that the king will answer their petitions."
+  }
  },
  {
   "id": "querulous",
@@ -2821,7 +2939,14 @@
     "type": "text",
     "text": "On 27 June the king orders the nobility and clergy to join the Assembly. A century later the Republic casts the scene in bronze, and Dalou's relief now hangs in the Palais-Bourbon. The faces are in metal; the exact words are nowhere."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 June 1789",
+   "place": "Salle des Menus-Plaisirs, Versailles",
+   "work": "Reply to the marquis de Dreux-Brézé",
+   "audience": "The king's envoy and the deputies of the Third Estate",
+   "scene": "Mirabeau is a nobleman with a scandalous past, known for his debts, prisons and pamphlets. Staying seated is now open disobedience, and no one in the hall knows whether soldiers will be sent in."
+  }
  },
  {
   "id": "specious",
@@ -3091,7 +3216,14 @@
     "type": "text",
     "text": "France abolished the death penalty on 9 October 1981. In the United Kingdom, the death penalty for murder ended in 1965; in the United States, it still depends on the state."
    }
-  ]
+  ],
+  "context": {
+   "date": "30 May 1791",
+   "place": "Constituent Assembly, Paris",
+   "work": "Debate on the penal code",
+   "audience": "The deputies of the Constituent Assembly",
+   "scene": "Robespierre is a young lawyer from Arras, better known for his principles than for his power. The deputies are choosing which punishments the new France will keep from the old monarchy."
+  }
  },
  {
   "id": "trenchant",
@@ -3361,7 +3493,14 @@
     "type": "text",
     "text": "It was a farewell that was not quite one. On 1 March 1815, less than a year later, he lands at Golfe-Juan."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 April 1814",
+   "place": "Cour du Cheval-Blanc, Château de Fontainebleau",
+   "work": "Farewell to the Old Guard",
+   "audience": "The soldiers of the Old Guard",
+   "scene": "Napoleon's marshals have refused to go on fighting, and Louis XVIII is about to take the throne. The fallen emperor is about to leave for exile, and these are the last troops around him."
+  }
  },
  {
   "id": "abstruse",
@@ -3636,7 +3775,14 @@
     "type": "text",
     "text": "==A maxim carries no name, so it also judges its author.== This one stayed behind to judge Bolívar."
    }
-  ]
+  ],
+  "context": {
+   "date": "15 February 1819",
+   "place": "Angostura (now Ciudad Bolívar), Venezuela",
+   "work": "Address to the Congress of Angostura",
+   "audience": "The deputies of the Congress",
+   "scene": "Bolívar has been fighting Spain for years and has already seen two republics collapse. Before the war is even won, he wants to settle how a people just out of colonial rule can govern itself."
+  }
  },
  {
   "id": "apocryphal",
@@ -3906,7 +4052,14 @@
     "type": "text",
     "text": "English ears will hear Churchill in May 1940: \"blood, toil, tears and sweat\". The build is the same, though a direct debt to Garibaldi is only plausible, not proven."
    }
-  ]
+  ],
+  "context": {
+   "date": "2 July 1849",
+   "place": "St Peter's Square, Rome",
+   "work": "Appeal to the volunteers on leaving Rome",
+   "audience": "Soldiers and citizens of the Roman Republic",
+   "scene": "Garibaldi has held the walls for weeks against a better armed French force, and lost many of his officers. The city is about to surrender; he intends to carry on the war in the countryside."
+  }
  },
  {
   "id": "churlish",
@@ -4177,7 +4330,14 @@
     "type": "text",
     "text": "Look once more at the 1864 portrait. The man is really there, hat on his knees, eyes closed. ==The words printed beneath him have belonged to other people for a century and a half.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "1854",
+   "place": "Seattle, Washington Territory",
+   "work": "Speech reported by Henry Smith in 1887",
+   "audience": "Governor Isaac Stevens, among others",
+   "scene": "The governor has come to prepare the treaties that will take the land from the peoples of Puget Sound. An old chief answers him, but the famous line comes from a film script of the 1970s."
+  }
  },
  {
   "id": "deleterious",
@@ -4444,7 +4604,14 @@
     "type": "text",
     "text": "==The missing line was written into the Constitution in 1920, as the Nineteenth Amendment.== Anthony had died fourteen years earlier."
    }
-  ]
+  ],
+  "context": {
+   "date": "1873, before her trial in June",
+   "place": "Monroe and Ontario counties, New York State",
+   "work": "“Is It a Crime for a Citizen of the United States to Vote?”",
+   "audience": "Local residents, among them her possible jurors",
+   "scene": "Anthony, in her early fifties, has campaigned for women's suffrage for some twenty years. She now risks a fine or prison, and she uses the wait to argue her case town by town."
+  }
  },
  {
   "id": "equanimity",
@@ -4716,7 +4883,14 @@
     "type": "text",
     "text": "Victor Hugo, moved by her, wrote her a poem that December, titled *Viro Major*, Latin for “greater than a man”. ==Her own judges had never found a word for her.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "16 December 1871",
+   "place": "Sixth council of war, Versailles",
+   "work": "Louise Michel's trial, Gazette des tribunaux",
+   "audience": "A court of army officers",
+   "scene": "Thousands of supporters of the Commune are being tried by military courts, and several have already been shot. Michel has refused to let a lawyer plead for her, and she may be sentenced to death."
+  }
  },
  {
   "id": "inveterate",
@@ -4989,7 +5163,14 @@
     "type": "text",
     "text": "Dreyfus was cleared by the Cour de cassation on 12 July 1906. ==Zola had been dead four years, and his pledge was never forfeited.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "21 February 1898",
+   "place": "Assize Court, Palais de Justice, Paris",
+   "work": "Statement to the Jury",
+   "audience": "Twelve jurors and a packed courtroom",
+   "scene": "Zola is the best-known novelist in France, and crowds outside the courthouse are shouting for his death. Captain Dreyfus, convicted of treason in 1894, is still a prisoner on Devil's Island."
+  }
  },
  {
   "id": "inveigle",
@@ -5252,7 +5433,14 @@
     "type": "text",
     "text": "The lecture lost its title and the paragraph acquired its own, a nickname Roosevelt never gave it. Richard Nixon quoted it in his resignation address on 8 August 1974. And the sand is still in the word: in English, as in many languages, an arena is a place where people compete."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 April 1910",
+   "place": "The Sorbonne, Paris",
+   "work": "“Citizenship in a Republic”",
+   "audience": "Professors, students and invited guests",
+   "scene": "Roosevelt is a private citizen again, back from Africa and touring the capitals of Europe. One great republic's former president has been invited to tell another what it should expect of its people."
+  }
  },
  {
   "id": "ennui",
@@ -5524,7 +5712,14 @@
     "type": "text",
     "text": "War came in 1914 and brought a truce. Some British women, those over thirty meeting a property qualification, won the vote in 1918. ==Equal voting at twenty-one became law on 2 July 1928, eighteen days after her death.=="
    }
-  ]
+  ],
+  "context": {
+   "date": "13 November 1913",
+   "place": "Parsons Theatre, Hartford, Connecticut",
+   "work": "“Freedom or Death”",
+   "audience": "An American audience, hosted by local suffragists",
+   "scene": "Pankhurst leads the most militant wing of the British suffrage movement and is on a fund-raising tour. She has to explain to sympathetic strangers why respectable women smash windows and go to prison."
+  }
  },
  {
   "id": "schadenfreude",
@@ -5792,7 +5987,14 @@
     "quote": "“vencer no es convencer”",
     "text": "“To defeat is not to convince.” From a letter of December 1936, where Unamuno sums up what he said. The famous sentence may be reconstructed, but these two words are his."
    }
-  ]
+  ],
+  "context": {
+   "date": "12 October 1936",
+   "place": "Great hall, University of Salamanca",
+   "work": "Ceremony for the Día de la Raza",
+   "audience": "Officers, clergy, professors and Franco's wife",
+   "scene": "Unamuno is one of Spain's great writers and the rector of its oldest university. In a hall full of armed men he contradicts the speakers; his words are known only from later accounts."
+  }
  },
  {
   "id": "ignominious",
@@ -6047,7 +6249,14 @@
     "type": "text",
     "text": "The ground where he spoke has since been renamed. Today it is called *August Kranti Maidan*, the August Revolution Ground."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 August 1942",
+   "place": "Gowalia Tank Maidan, Bombay",
+   "work": "“Quit India” speech",
+   "audience": "The All-India Congress Committee and a large crowd",
+   "scene": "Gandhi is seventy-two and has led campaigns of civil disobedience for more than twenty years. He is launching one more in the middle of a world war, and expects to be arrested for it."
+  }
  },
  {
   "id": "punctilious",
@@ -12168,7 +12377,14 @@
     "type": "text",
     "text": "Next time you report a success, try three short verbs and no “and”. The listener will do the rest."
    }
-  ]
+  ],
+  "context": {
+   "date": "47 BC",
+   "place": "Zela, Pontus (now Zile, Turkey)",
+   "work": "Reported by Plutarch, Life of Caesar, 50",
+   "audience": "A friend in Rome",
+   "scene": "Caesar is on his way back from Egypt, where he left Cleopatra on the throne. His rivals in Rome's civil war are not all beaten, and he wants the capital to know how fast he can win."
+  }
  },
  {
   "id": "quote-horace-carpe",
@@ -12219,7 +12435,14 @@
     "type": "text",
     "text": "So carpe diem is not a call to rush. It is advice to stop reading the future and to notice what is in front of you, while it is in season."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 BC",
+   "place": "Rome",
+   "work": "Odes, I, 11",
+   "audience": "Leuconoe, a young woman",
+   "scene": "Horace fought on the losing side in the civil wars, then found peace under Augustus and a farm in the Sabine hills. He knows how quickly a life can turn, and says so over a cup of wine."
+  }
  },
  {
   "id": "quote-descartes-cogito",
@@ -12268,7 +12491,13 @@
     "type": "text",
     "text": "Descartes then tries to rebuild all knowledge on this one certainty. Many think the rebuilding fails. The starting point has never been forgotten."
    }
-  ]
+  ],
+  "context": {
+   "date": "1637",
+   "place": "Leiden, Netherlands",
+   "work": "Discourse on the Method, part IV",
+   "scene": "Descartes has settled in the Dutch Republic, where he can work in peace. Galileo was condemned four years earlier, so the book appears without its author's name on the title page."
+  }
  },
  {
   "id": "quote-hamlet-be",
@@ -12318,7 +12547,12 @@
     "type": "text",
     "text": "Four centuries later, “to be or not to be” is used for any hard choice. In the play, it is the hardest of all."
    }
-  ]
+  ],
+  "context": {
+   "date": "About 1600",
+   "work": "Hamlet, act III, scene 1",
+   "scene": "The new king and his counsellor Polonius are hidden nearby, spying on the prince to learn whether he is truly mad. Ophelia has been placed in his path. Hamlet believes he is alone."
+  }
  },
  {
   "id": "quote-pascal-heart",
@@ -12368,7 +12602,13 @@
     "type": "text",
     "text": "For Pascal, the heart is what grasps what proofs cannot reach: first principles, and God. Love letters borrowed the line later. It suits them, but it was written about faith."
    }
-  ]
+  ],
+  "context": {
+   "date": "1670, eight years after his death",
+   "place": "Paris",
+   "work": "Pensées",
+   "scene": "Since a night of religious fervour in 1654, Pascal has given his best strength to faith. He is preparing to answer the free-thinkers of his day, whom geometry alone will not bring to God."
+  }
  },
  {
   "id": "quote-voltaire-garden",
@@ -12418,7 +12658,13 @@
     "type": "text",
     "text": "The garden is everything within reach: one's work, one's small world, made a little better each day. After a whole book of grand theories, Voltaire ends on a spade."
    }
-  ]
+  ],
+  "context": {
+   "date": "1759",
+   "place": "Geneva",
+   "work": "Candide, chapter 30",
+   "scene": "Voltaire, in his sixties, has just settled on an estate at the Swiss border, out of reach of Paris. The book comes out without his name, is quickly banned, and sells all over Europe."
+  }
  },
  {
   "id": "quote-rousseau-chains",
@@ -12467,7 +12713,13 @@
     "type": "text",
     "text": "That same year Geneva had the book burned, and Paris banned it. A generation later, the revolutionaries of 1789 quoted it again and again."
    }
-  ]
+  ],
+  "context": {
+   "date": "1762",
+   "place": "Amsterdam",
+   "work": "The Social Contract, book I, chapter 1",
+   "scene": "Rousseau, a watchmaker's son, signs his books “citizen of Geneva” in a Europe of kings. Within weeks an arrest warrant in Paris will force him to flee, chiefly because of his other book, Émile."
+  }
  },
  {
   "id": "quote-flaubert-bovary",
@@ -12517,7 +12769,12 @@
     "type": "text",
     "text": "A famous quotation that cannot be traced to its author is called **apocryphal**. Worth remembering: the most repeated words are not always the most certain."
    }
-  ]
+  ],
+  "context": {
+   "date": "First printed in 1909",
+   "work": "Reported by René Descharmes in a study of Flaubert",
+   "scene": "A woman writer is said to have asked Flaubert who his model was. The answer reached print almost thirty years after his death, by hearsay, and it remains an attribution without proof."
+  }
  },
  {
   "id": "quote-twain-death",
@@ -12566,7 +12823,14 @@
     "type": "text",
     "text": "Retold for more than a century, the line has grown: most people now say “greatly exaggerated”. That extra word spoils the joke a little. The smaller the word, the bigger the laugh."
    }
-  ]
+  ],
+  "context": {
+   "date": "1897",
+   "place": "London",
+   "work": "Note printed in the New York Journal",
+   "audience": "A reporter from the New York Journal",
+   "scene": "Ruined by bad investments, Twain has been lecturing around the world to pay his creditors. He is in mourning for his daughter Susy when the American press begins to worry about his own health."
+  }
  },
  {
   "id": "quote-kipling-if",
@@ -12615,7 +12879,14 @@
     "type": "text",
     "text": "That is why the lines hang where players walk out to win or lose: the same calm, whichever of the two is waiting on the court."
    }
-  ]
+  ],
+  "context": {
+   "date": "1910",
+   "place": "London",
+   "work": "“If—”, in Rewards and Fairies",
+   "audience": "A son, in the poem",
+   "scene": "Kipling won the Nobel Prize three years earlier and is one of the most widely read authors in the Empire. His son John, then thirteen, will be killed in the war five years later."
+  }
  },
  {
   "id": "quote-wittgenstein-silence",
@@ -12665,7 +12936,12 @@
     "type": "text",
     "text": "Years later he rejected much of the book. Its last line has outlived the doubts: it is quoted whenever words are not enough."
    }
-  ]
+  ],
+  "context": {
+   "date": "1921",
+   "work": "Tractatus Logico-Philosophicus, proposition 7",
+   "scene": "Wittgenstein believes he has settled the problems of philosophy for good. Publishers hesitate over this strange little book, and its author has gone off to teach village children in Austria."
+  }
  },
  {
   "id": "quote-camus-sisyphus",
@@ -12714,7 +12990,13 @@
     "type": "text",
     "text": "Camus does not say the rock is light. He says the meaning is not at the top: it is in the pushing. Fifteen years later, he received the Nobel Prize in Literature."
    }
-  ]
+  ],
+  "context": {
+   "date": "1942",
+   "place": "Paris",
+   "work": "The Myth of Sisyphus",
+   "scene": "Camus, born poor in Algiers and ill with tuberculosis, is almost unknown when the war brings him to France. The Stranger comes out the same year, and the essay asks in ideas what the novel shows."
+  }
  },
  {
   "id": "quote-sartre-hell",
@@ -12763,7 +13045,13 @@
     "type": "text",
     "text": "In other words, hell is not people themselves. It is depending entirely on how they see us."
    }
-  ]
+  ],
+  "context": {
+   "date": "27 May 1944 (first night)",
+   "place": "Théâtre du Vieux-Colombier, Paris",
+   "work": "No Exit (Huis clos), scene 5",
+   "scene": "Paris is still under German occupation, and theatres must live with censorship and curfew. Sartre, a philosopher and teacher, writes a short play in one set, with no interval, for a handful of actors."
+  }
  },
  {
   "id": "quote-beauvoir-woman",
@@ -12809,7 +13097,13 @@
     "type": "text",
     "text": "The book sold fast, caused a scandal, and was placed on the Vatican's index of forbidden books. It became one of the founding texts of modern feminism."
    }
-  ]
+  ],
+  "context": {
+   "date": "1949",
+   "place": "Paris",
+   "work": "The Second Sex, volume II",
+   "scene": "Frenchwomen voted for the first time only four years earlier, and a wife still needs her husband's leave to take a job. Beauvoir asks why half of humanity is described as “the other”."
+  }
  },
  {
   "id": "quote-delphi-know",
@@ -12855,7 +13149,13 @@
     "type": "text",
     "text": "Two words, a verb and its object: a **maxim** at its smallest. The shorter the sentence, the longer people have argued over what it means."
    }
-  ]
+  ],
+  "context": {
+   "place": "Temple of Apollo, Delphi, Greece",
+   "work": "Inscription, reported by Pausanias among others",
+   "audience": "Pilgrims coming to consult the oracle",
+   "scene": "Cities and kings send envoys here before any great decision, with offerings and a question for the god. No one knows who first composed the inscription; the Greeks themselves disagreed."
+  }
  },
  {
   "id": "quote-churchill-beaches",
@@ -12909,7 +13209,14 @@
     "type": "text",
     "text": "Next time you must rally people, repeat one strong opening three times, then change it on the last beat."
    }
-  ]
+  ],
+  "context": {
+   "date": "4 June 1940",
+   "place": "House of Commons, London",
+   "work": "Statement on the evacuation of Dunkirk",
+   "audience": "Members of Parliament",
+   "scene": "Churchill has been prime minister for less than four weeks. The country is relieved to have its soldiers back, and he must warn it that an evacuation is not a victory and invasion may be next."
+  }
  },
  {
   "id": "quote-lincoln-house",
@@ -12963,7 +13270,14 @@
     "type": "text",
     "text": "When you defend an unpopular idea, anchor it in a sentence your audience already accepts."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 June 1858",
+   "place": "State Capitol, Springfield, Illinois",
+   "work": "“House Divided” speech",
+   "audience": "The Illinois Republican convention",
+   "scene": "Lincoln is a lawyer who served one term in Congress ten years before. The Supreme Court's Dred Scott decision has just opened the territories to slavery, and his young party must say where it stands."
+  }
  },
  {
   "id": "quote-kennedy-ask",
@@ -13017,7 +13331,14 @@
     "type": "text",
     "text": "To make an idea memorable, try saying it twice, the second time back to front."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 January 1961",
+   "place": "East front of the Capitol, Washington",
+   "work": "Inaugural Address",
+   "audience": "The crowd in the cold, and a television audience",
+   "scene": "Kennedy won by one of the narrowest margins in American history and succeeds Eisenhower, a man of seventy. In the middle of the Cold War, he has to show that a new generation is ready."
+  }
  },
  {
   "id": "quote-roosevelt-fear",
@@ -13071,7 +13392,14 @@
     "type": "text",
     "text": "When people are scared, name the fear itself. It is often smaller than the thing behind it."
    }
-  ]
+  ],
+  "context": {
+   "date": "4 March 1933",
+   "place": "East front of the Capitol, Washington",
+   "work": "First Inaugural Address",
+   "audience": "A large crowd, and millions of radio listeners",
+   "scene": "About one American worker in four has no job, and families are queuing to withdraw their savings. Roosevelt has beaten Herbert Hoover by a landslide and takes over a country close to panic."
+  }
  },
  {
   "id": "quote-king-injustice",
@@ -13125,7 +13453,14 @@
     "type": "text",
     "text": "When someone says “it's none of your business”, answer with a sentence where the small place and the whole world meet."
    }
-  ]
+  ],
+  "context": {
+   "date": "16 April 1963",
+   "place": "Birmingham jail, Alabama",
+   "work": "“Letter from Birmingham Jail”",
+   "audience": "Eight white Alabama clergymen",
+   "scene": "King is thirty-four and leads a campaign of sit-ins and marches in one of the most segregated cities in the South. Moderates beg him to wait for the courts, and he explains why he will not."
+  }
  },
  {
   "id": "quote-austen-truth",
@@ -13179,7 +13514,13 @@
     "type": "text",
     "text": "When you want to mock an idea, state it with too much solemnity. The reader will do the laughing."
    }
-  ]
+  ],
+  "context": {
+   "date": "28 January 1813",
+   "place": "London",
+   "work": "Pride and Prejudice, chapter 1",
+   "scene": "Austen lives in a cottage at Chawton, in Hampshire, with her mother and sister. A publisher refused an earlier version of this novel sixteen years before; she has rewritten it and sold it for £110."
+  }
  },
  {
   "id": "quote-dickens-times",
@@ -13233,7 +13574,13 @@
     "type": "text",
     "text": "When a situation is mixed, don't hide it. Put the two sides next to each other and let them clash."
    }
-  ]
+  ],
+  "context": {
+   "date": "1859",
+   "place": "London",
+   "work": "A Tale of Two Cities, book I, chapter 1",
+   "scene": "Dickens has separated from his wife and quarrelled with his publishers. He needs a strong serial to launch his new weekly, All the Year Round, and takes Carlyle's history of the Revolution as his guide."
+  }
  },
  {
   "id": "quote-keats-beauty",
@@ -13287,7 +13634,13 @@
     "type": "text",
     "text": "When you praise something, a simple definition sentence (*X is Y*) can be stronger than a pile of adjectives."
    }
-  ]
+  ],
+  "context": {
+   "date": "1818",
+   "place": "London",
+   "work": "Endymion, book I",
+   "scene": "Keats is twenty-two and has given up medicine to write. This is his second book, some four thousand lines undertaken as a trial of his powers, and he apologises for its faults in the preface."
+  }
  },
  {
   "id": "quote-shakespeare-stage",
@@ -13341,7 +13694,13 @@
     "type": "text",
     "text": "A metaphor that you develop step by step holds attention much longer than a single image."
    }
-  ]
+  ],
+  "context": {
+   "date": "About 1599",
+   "work": "As You Like It, act II, scene 7",
+   "audience": "In the play, a banished duke and his companions",
+   "scene": "A duke driven out by his brother is sharing a meal with his followers under the trees. Young Orlando has just burst in, sword drawn, to demand food for a starving old servant."
+  }
  },
  {
   "id": "quote-wilde-gutter",
@@ -13395,7 +13754,13 @@
     "type": "text",
     "text": "When you encourage someone, admit the difficulty first. The hope that follows will be believed."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 February 1892 (first night)",
+   "place": "St James's Theatre, London",
+   "work": "Lady Windermere's Fan, act III",
+   "scene": "Late at night, a few gentlemen are talking about women and scandal. Lord Darlington has just told a married woman that he loves her, and he does not know that she is hiding a few steps away."
+  }
  },
  {
   "id": "quote-armstrong-step",
@@ -13449,7 +13814,14 @@
     "type": "text",
     "text": "To mark a big moment, pair the tiny and the immense in the same sentence."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 July 1969 (21 July in Europe)",
+   "place": "Sea of Tranquillity, the Moon",
+   "work": "Apollo 11 mission, first moonwalk",
+   "audience": "Mission control in Houston and a world audience",
+   "scene": "Armstrong, a test pilot of thirty-eight, has just landed by hand with very little fuel to spare. Buzz Aldrin waits in the cabin, Michael Collins is in orbit, and a promise made by Kennedy is being kept."
+  }
  },
  {
   "id": "quote-jefferson-truths",
@@ -13503,7 +13875,14 @@
     "type": "text",
     "text": "Lists of three stick in memory. Put the longest, most important item last."
    }
-  ]
+  ],
+  "context": {
+   "date": "4 July 1776",
+   "place": "Pennsylvania State House, Philadelphia",
+   "work": "Declaration of Independence",
+   "audience": "“A candid world”, in the words of the text",
+   "scene": "The colonies have been at war with the king's troops for more than a year. The delegates need a text that turns a rebellion into a cause, and signing it could be treated as treason."
+  }
  },
  {
   "id": "quote-orwell-equal",
@@ -13557,7 +13936,13 @@
     "type": "text",
     "text": "When you read an official text, watch the small additions. *But* is often where the real rule begins."
    }
-  ]
+  ],
+  "context": {
+   "date": "17 August 1945",
+   "place": "London",
+   "work": "Animal Farm, chapter 10",
+   "scene": "Orwell fought in Spain, where he saw Stalin's agents hunt down their own allies. His book is a fable about a betrayed revolution, and it comes out just as the Second World War ends."
+  }
  },
  {
   "id": "quote-donne-island",
@@ -13611,7 +13996,13 @@
     "type": "text",
     "text": "To make an idea personal, finish by addressing your reader directly: *you*."
    }
-  ]
+  ],
+  "context": {
+   "date": "1624",
+   "place": "London",
+   "work": "Devotions upon Emergent Occasions, Meditation XVII",
+   "scene": "Donne wrote love poems in his youth, then became the most admired preacher in the city. Fever is spreading through London; from his bed he follows the life of the parish by ear."
+  }
  },
  {
   "id": "quote-tennyson-loved",
@@ -13665,7 +14056,13 @@
     "type": "text",
     "text": "When you comfort someone, don't deny the loss. Tell them what the loss proves."
    }
-  ]
+  ],
+  "context": {
+   "date": "1850",
+   "place": "London",
+   "work": "In Memoriam A. H. H., section XXVII",
+   "scene": "Tennyson met Hallam at Cambridge, where both belonged to the same circle of friends. The book first appears without his name; within months he is Poet Laureate, in succession to Wordsworth."
+  }
  },
  {
   "id": "quote-pope-err",
@@ -13719,7 +14116,13 @@
     "type": "text",
     "text": "Want a line people quote? Cut every word they can guess."
    }
-  ]
+  ],
+  "context": {
+   "date": "1711",
+   "place": "London",
+   "work": "An Essay on Criticism, line 525",
+   "scene": "Pope wants a place among the wits of London, where a review can make or ruin a writer. He sets out the rules of good judgement in verse, and earns his first lasting enemies."
+  }
  },
  {
   "id": "quote-elizabeth-tilbury",
@@ -13773,7 +14176,14 @@
     "type": "text",
     "text": "When someone points at your weakness, agree with it first. Then say what it doesn't change."
    }
-  ]
+  ],
+  "context": {
+   "date": "August 1588",
+   "place": "Tilbury camp, Essex, on the Thames",
+   "work": "Letter of Leonel Sharp, published in 1654",
+   "audience": "The English soldiers gathered at Tilbury",
+   "scene": "Philip II of Spain means to remove a Protestant queen whom the pope has excommunicated. She rides among troops who are poorly paid and lightly trained, to show that she trusts them."
+  }
  },
  {
   "id": "quote-henry-liberty",
@@ -13827,7 +14237,14 @@
     "type": "text",
     "text": "Be careful with famous speeches: ask who wrote them down, and when."
    }
-  ]
+  ],
+  "context": {
+   "date": "23 March 1775",
+   "place": "St John's Church, Richmond, Virginia",
+   "work": "William Wirt's biography of Patrick Henry, 1817",
+   "audience": "The delegates of the Second Virginia Convention",
+   "scene": "The convention sits in Richmond to stay clear of the royal governor in Williamsburg. The motion to arm divides the richest colony in America, and the wording that has come down to us is a reconstruction."
+  }
  },
  {
   "id": "quote-frost-road",
@@ -13881,7 +14298,13 @@
     "type": "text",
     "text": "Before quoting a famous line, read the whole poem. The context can turn it upside down."
    }
-  ]
+  ],
+  "context": {
+   "date": "1916",
+   "place": "New York",
+   "work": "“The Road Not Taken”, in Mountain Interval",
+   "scene": "Frost made his name in England, then went home when the war came. His walking companion, the critic and poet Edward Thomas, joined the British army and was killed at Arras in 1917."
+  }
  },
  {
   "id": "quote-holmes-elementary",
@@ -13935,7 +14358,12 @@
     "type": "text",
     "text": "When you hear a quote everyone knows, check it. The real words are often more interesting."
    }
-  ]
+  ],
+  "context": {
+   "date": "1929 (film)",
+   "work": "The Return of Sherlock Holmes",
+   "scene": "The detective of Baker Street is already a star of stage and screen, played by other hands than his author's. The line, never written by Conan Doyle, is an attribution that talking pictures helped to fix."
+  }
  },
  {
   "id": "churchill-blood-toil",
@@ -13996,7 +14424,14 @@
     "text": "The speech was not broadcast live; Churchill later recorded it for posterity. ==Its four nouns were soon shortened in popular memory to three: “blood, sweat and tears”.==",
     "note": "Churchill died in 1965; the speech is still under copyright in Britain. Only short extracts are quoted here."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 May 1940",
+   "place": "House of Commons, London",
+   "work": "First speech as prime minister",
+   "audience": "Members of Parliament",
+   "scene": "Churchill has formed a government with Labour and the Liberals in three days, while German armour moves through the Ardennes. The House is not sure of him, and he must win its trust."
+  }
  },
  {
   "id": "lincoln-second-inaugural",
@@ -14052,7 +14487,14 @@
     "text": "Lincoln wrote that he expected this speech “to wear as well as — perhaps better than — any thing I have produced”. ==Its words are carved on the north wall of the Lincoln Memorial.==",
     "note": "The text is in the public domain."
    }
-  ]
+  ],
+  "context": {
+   "date": "4 March 1865",
+   "place": "East front of the Capitol, Washington",
+   "work": "Second Inaugural Address",
+   "audience": "Tens of thousands of people, many in uniform",
+   "scene": "Congress has just passed the amendment abolishing slavery, and Lee's army is worn out. The question is no longer who will win, but how the victors will treat the defeated."
+  }
  },
  {
   "id": "fdr-infamy",
@@ -14107,7 +14549,14 @@
     "text": "The single “no” was Jeannette Rankin, a pacifist who had also voted against war in 1917. ==“Infamy” has stayed attached to the date ever since.==",
     "note": "As the work of a US president in office, the text is in the public domain."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 December 1941",
+   "place": "House chamber, the Capitol, Washington",
+   "work": "Address to Congress asking for war with Japan",
+   "audience": "A joint session of Congress, and the nation by radio",
+   "scene": "For two years Roosevelt has armed Britain while a large part of the public refused to enter the war. Now he stands before both houses and the Supreme Court, and argument is almost over."
+  }
  },
  {
   "id": "kennedy-berliner",
@@ -14168,7 +14617,14 @@
     "text": "The Wall fell in 1989. ==Kennedy's four German words are still among the best known ever spoken by a foreign leader in Germany.==",
     "note": "As the work of a US president in office, the text is in the public domain."
    }
-  ]
+  ],
+  "context": {
+   "date": "26 June 1963",
+   "place": "Schöneberg Town Hall, West Berlin",
+   "work": "Speech at the Rudolph Wilde Platz",
+   "audience": "Hundreds of thousands of West Berliners",
+   "scene": "Kennedy has just seen the Wall for himself. Many Berliners felt abandoned when it went up and the Western powers did nothing, and he has come to tell them that America will not leave."
+  }
  },
  {
   "id": "jefferson-first-inaugural",
@@ -14224,7 +14680,14 @@
     "text": "Yet the transfer of power was real, and peaceful. ==Historians call it the “Revolution of 1800”: a revolution without a shot.==",
     "note": "The text is in the public domain."
    }
-  ]
+  ],
+  "context": {
+   "date": "4 March 1801",
+   "place": "Senate chamber, the Capitol, Washington",
+   "work": "First Inaugural Address",
+   "audience": "Members of Congress and guests",
+   "scene": "For the first time under the Constitution, the presidency passes from one party to its rival. Jefferson, who has walked to the ceremony from his boarding house, must calm those who fear him."
+  }
  },
  {
   "id": "henryv-crispin",
@@ -14280,7 +14743,13 @@
     "text": "The speech is fiction, but it has been read to real troops, and filmed by Laurence Olivier in 1944 as wartime propaganda.",
     "note": "Shakespeare, *Henry V*, Act 4, Scene 3. The text is in the public domain."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "work": "Henry V, act IV, scene 3",
+   "audience": "In the play, the English lords before the battle",
+   "scene": "It is the morning of the battle, and the king has spent the night in disguise among his men, listening to their fears. The French are fresh and confident, and have already asked about his ransom."
+  }
  },
  {
   "id": "mandela-rivonia",
@@ -14336,7 +14805,14 @@
     "text": "Released in 1990, he became South Africa's first democratically elected president in 1994. ==He repeated the same closing words in his first speech as a free man.==",
     "note": "Nelson Mandela died in 2013; only short extracts are quoted here."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 April 1964",
+   "place": "Palace of Justice, Pretoria",
+   "work": "Statement from the dock, Rivonia Trial",
+   "audience": "Justice Quartus de Wet and the Supreme Court",
+   "scene": "Mandela was already in prison when police raided the movement's hideout at Rivonia. As the first accused he opens the defence, speaking over the judge's head to the country and the world."
+  }
  },
  {
   "id": "king-mountaintop",
@@ -14396,7 +14872,14 @@
     "text": "Many who heard the speech later said it sounded like a farewell. ==Whether King foresaw his death or simply feared it, no one can know.==",
     "note": "King's speeches are under copyright; only short extracts are quoted here."
    }
-  ]
+  ],
+  "context": {
+   "date": "3 April 1968",
+   "place": "Mason Temple, Memphis, Tennessee",
+   "work": "“I've Been to the Mountaintop”",
+   "audience": "Striking sanitation workers and their supporters",
+   "scene": "A march King led in Memphis a few days earlier ended in violence, and a court order now forbids the next one. His critics say non-violence is finished, and that morning his plane had a bomb threat."
+  }
  },
  {
   "id": "quote-shakespeare-rose",
@@ -14443,7 +14926,12 @@
     "text": "Juliet's line just before is often misunderstood: “Wherefore art thou Romeo?” does not mean “where are you?” but **why** are you Romeo.",
     "note": "*Romeo and Juliet*, Act 2, Scene 2. Many editions print “By any other name”; the earliest texts disagree."
    }
-  ]
+  ],
+  "context": {
+   "date": "About 1595",
+   "work": "Romeo and Juliet, act II, scene 2",
+   "scene": "The two have met only that evening, at a masked ball in her father's house. He has climbed the garden wall; if her family's men find him there, they will kill him."
+  }
  },
  {
   "id": "quote-shakespeare-dreams",
@@ -14490,7 +14978,13 @@
     "text": "The line is often misquoted as “dreams are made **of**”. Shakespeare wrote “on”.",
     "note": "*The Tempest*, Act 4, Scene 1."
    }
-  ]
+  ],
+  "context": {
+   "date": "1611",
+   "work": "The Tempest, act IV, scene 1",
+   "audience": "In the play, Ferdinand and Miranda",
+   "scene": "Prospero speaks to the young couple, startled by his sudden change of mood. The play's first recorded performance was before King James I at Whitehall, on 1 November 1611."
+  }
  },
  {
   "id": "quote-shakespeare-brute",
@@ -14536,7 +15030,12 @@
     "type": "text",
     "text": "Today the phrase is used for any betrayal by a friend, often as a joke."
    }
-  ]
+  ],
+  "context": {
+   "date": "1599",
+   "work": "Julius Caesar, act III, scene 1",
+   "scene": "The senators have gathered round Caesar at the Capitol, pretending to plead for a banished man. Ignoring the warnings of the morning, he has come without a guard and has just refused them."
+  }
  },
  {
   "id": "quote-milton-reign",
@@ -14582,7 +15081,14 @@
     "type": "text",
     "text": "The phrase is quoted for anyone who would rather lead something small than obey in something great."
    }
-  ]
+  ],
+  "context": {
+   "date": "1667",
+   "place": "London",
+   "work": "Paradise Lost, book I",
+   "audience": "In the poem, Beelzebub",
+   "scene": "Milton served Cromwell's republic and defended the execution of the king, so the Restoration nearly cost him his life. He sells his ten-book epic to a printer for five pounds down."
+  }
  },
  {
   "id": "quote-pope-fools",
@@ -14628,7 +15134,13 @@
     "type": "text",
     "text": "The line was later set to music in the love song “Fools Rush In” (1940), where the rashness is romantic."
    }
-  ]
+  ],
+  "context": {
+   "date": "1711",
+   "place": "London",
+   "work": "An Essay on Criticism, line 625",
+   "scene": "Pope has read all the learned bores who force their opinions on authors, even in church. The son of a Catholic linen merchant, he has educated himself, and he takes on the literary world."
+  }
  },
  {
   "id": "quote-dickens-more",
@@ -14674,7 +15186,14 @@
     "type": "text",
     "text": "The novel helped turn public opinion against the New Poor Law of 1834."
    }
-  ]
+  ],
+  "context": {
+   "date": "1838",
+   "place": "London",
+   "work": "Oliver Twist, chapter 2",
+   "audience": "In the novel, the master of the workhouse",
+   "scene": "Dickens is in his mid-twenties, and The Pickwick Papers has made everyone laugh. He follows it with an orphan's story, published month by month, about how the parish treats its poor."
+  }
  },
  {
   "id": "quote-wilde-temptation",
@@ -14720,7 +15239,14 @@
     "type": "text",
     "text": "The line is now quoted, cheerfully, in front of cakes."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 February 1892 (first night)",
+   "place": "St James's Theatre, London",
+   "work": "Lady Windermere's Fan, act I",
+   "audience": "In the play, Lady Windermere",
+   "scene": "It is Lady Windermere's birthday, and she is arranging roses for the evening's ball. Her visitor pays her too many compliments, and has come to hint at something about her husband."
+  }
  },
  {
   "id": "quote-keats-negative",
@@ -14766,7 +15292,14 @@
     "type": "text",
     "text": "Keats died of tuberculosis in Rome three years later, aged twenty-five."
    }
-  ]
+  ],
+  "context": {
+   "date": "December 1817",
+   "place": "Hampstead, London",
+   "work": "Letter to George and Tom Keats",
+   "audience": "His brothers, then in Devon",
+   "scene": "Keats has one small book behind him and hardly any readers. He writes to his brothers about plays, dinners and paintings, and in the middle of the news sets down an idea about poetry."
+  }
  },
  {
   "id": "quote-tennyson-strive",
@@ -14813,7 +15346,14 @@
     "type": "text",
     "text": "The last line is inscribed on the memorial cross to Captain Scott's polar party, who died returning from the South Pole in 1912."
    }
-  ]
+  ],
+  "context": {
+   "date": "1842",
+   "place": "London",
+   "work": "“Ulysses”, in Poems",
+   "audience": "In the poem, the hero's old companions",
+   "scene": "Stung by harsh reviews, Tennyson had published almost nothing for ten years. These two volumes bring him back, with a poem in which a king leaves his throne to his son and looks out to sea."
+  }
  },
  {
   "id": "quote-frost-fences",
@@ -14860,7 +15400,13 @@
     "type": "text",
     "text": "The proverb existed before Frost. He made it famous, and most people now quote it as if it were his own advice."
    }
-  ]
+  ],
+  "context": {
+   "date": "1914",
+   "place": "London",
+   "work": "“Mending Wall”, in North of Boston",
+   "scene": "Frost, about forty, has sold his New Hampshire farm and moved his family to England to try his luck as a poet. Far from home, he writes about the neighbours and stone walls he left behind."
+  }
  },
  {
   "id": "quote-orwell-bigbrother",
@@ -14906,7 +15452,13 @@
     "type": "text",
     "text": "“Big Brother” became a byword for state surveillance, and later, ironically, the title of a reality television show in which people chose to be watched."
    }
-  ]
+  ],
+  "context": {
+   "date": "8 June 1949",
+   "place": "London",
+   "work": "Nineteen Eighty-Four, part one, chapter 1",
+   "scene": "Europe has just come out of one totalitarian empire and is watching another tighten its hold. Orwell, a socialist, sets his nightmare in England, to show that it could happen anywhere."
+  }
  },
  {
   "id": "quote-churchill-curtain",
@@ -14952,7 +15504,14 @@
     "type": "text",
     "text": "The image lasted until 1989, when the curtain was torn open."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 March 1946",
+   "place": "Westminster College, Fulton, Missouri",
+   "work": "“The Sinews of Peace”",
+   "audience": "Students and guests, with President Truman",
+   "scene": "The war has been over for less than a year, and the Soviet Union is still seen as an ally. Churchill, now leader of the Opposition, wants Britain and the United States to stand together."
+  }
  },
  {
   "id": "quote-king-arc",
@@ -14998,7 +15557,14 @@
     "type": "text",
     "text": "Five months after Selma, the Voting Rights Act became law."
    }
-  ]
+  ],
+  "context": {
+   "date": "25 March 1965",
+   "place": "State Capitol, Montgomery, Alabama",
+   "work": "“Our God Is Marching On”",
+   "audience": "The marchers from Selma and their supporters",
+   "scene": "Less than three weeks earlier, state troopers beat marchers on the bridge at Selma in front of the cameras. King won the Nobel Peace Prize a few months before; Governor Wallace refuses to receive them."
+  }
  },
  {
   "id": "quote-newton-giants",
@@ -15044,7 +15610,14 @@
     "type": "text",
     "text": "The phrase is now printed on the edge of the British two-pound coin."
    }
-  ]
+  ],
+  "context": {
+   "date": "5 February 1675 (1676, new style)",
+   "place": "Cambridge",
+   "work": "Letter to Robert Hooke",
+   "audience": "Robert Hooke, of the Royal Society",
+   "scene": "Newton is a professor in his early thirties, touchy and secretive. Hooke has hinted that some of his ideas on light were borrowed, and the two men exchange letters of careful politeness."
+  }
  },
  {
   "id": "quote-franklin-taxes",
@@ -15090,7 +15663,14 @@
     "type": "text",
     "text": "The joke is now told every year when tax returns are due."
    }
-  ]
+  ],
+  "context": {
+   "date": "13 November 1789",
+   "place": "Philadelphia",
+   "work": "Letter to Jean-Baptiste Le Roy",
+   "audience": "Jean-Baptiste Le Roy, a scientist in Paris",
+   "scene": "Franklin made many friends in France as American envoy, and he has had no word from Le Roy for a long time. The Bastille fell in July, and he worries about what is happening in Paris."
+  }
  },
  {
   "id": "quote-burke-evil",
@@ -15136,7 +15716,10 @@
     "type": "text",
     "text": "The sentence may be anonymous, but it is not wrong. It is a good example of why quotes are worth checking."
    }
-  ]
+  ],
+  "context": {
+   "scene": "The words are attributed to Burke (1729–1797), a member of the House of Commons and critic of the French Revolution. No book, letter or speech of his contains them, and their true author is unknown."
+  }
  },
  {
   "id": "quote-dickinson-hope",
@@ -15182,7 +15765,13 @@
     "type": "text",
     "text": "The metaphor is so simple that a child can understand it, and so exact that adults keep quoting it."
    }
-  ]
+  ],
+  "context": {
+   "date": "About 1861, published in 1891",
+   "place": "Amherst, Massachusetts",
+   "work": "“‘Hope’ is the thing with feathers”",
+   "scene": "Dickinson is about thirty and seldom receives visitors. She writes at home, often at night, copies her poems out by hand and shows them to very few people, as the country slides into civil war."
+  }
  },
  {
   "id": "quote-blake-sand",
@@ -15228,7 +15817,12 @@
     "type": "text",
     "text": "Blake died poor in 1827. He is now one of the most admired English poets."
    }
-  ]
+  ],
+  "context": {
+   "date": "About 1803, published in 1863",
+   "work": "“Auguries of Innocence”",
+   "scene": "Blake lives by engraving other men's designs, with his wife Catherine to help him print. His own poems find almost no buyers, and this one stays in manuscript long after his death."
+  }
  },
  {
   "id": "quote-shelley-ozymandias",
@@ -15274,7 +15868,13 @@
     "type": "text",
     "text": "Shelley drowned four years later, at twenty-nine."
    }
-  ]
+  ],
+  "context": {
+   "date": "11 January 1818",
+   "place": "London",
+   "work": "“Ozymandias”, printed in The Examiner",
+   "scene": "Shelley, twenty-five, is a radical who hates kings and has been thrown out of Oxford for atheism. Napoleon fell less than three years ago, and Europe's old monarchies are back in place."
+  }
  },
  {
   "id": "quote-johnson-london",
@@ -15320,7 +15920,14 @@
     "type": "text",
     "text": "The sentence is now quoted by every Londoner trying to justify the rent."
    }
-  ]
+  ],
+  "context": {
+   "date": "20 September 1777",
+   "place": "Ashbourne, Derbyshire",
+   "work": "James Boswell, Life of Samuel Johnson",
+   "audience": "James Boswell",
+   "scene": "Johnson, sixty-eight, is staying with an old school friend in the country, and Boswell has come from Scotland to join him. The talk is recorded in Boswell's journal and printed fourteen years later."
+  }
  },
  {
   "id": "candid",

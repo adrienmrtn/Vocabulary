@@ -1,8 +1,19 @@
 {
  "expression": "Onde Judas perdeu as botas",
- "meaning": "Um lugar muito distante e de difícil acesso.",
- "origin": "A origem é popular e incerta. Uma lenda conta que Judas, depois de trair Jesus, teria escondido as moedas de prata nas botas e fugido para um lugar tão remoto que ninguém jamais as encontrou.",
- "story": "Diz a história que muita gente procurou as botas de Judas, e com elas as trinta moedas, sem nunca achá-las. O lugar onde estariam virou sinônimo do fim do mundo.",
+ "meaning": "Um lugar muito longe, difícil de achar e de alcançar, quase fora do mapa.",
+ "parts": [
+  {
+   "word": "Judas",
+   "note": "O apóstolo que, segundo os Evangelhos, entregou Jesus em troca de trinta moedas de prata. Arrependeu-se e teve um fim solitário."
+  },
+  {
+   "word": "As botas perdidas",
+   "note": "Na lenda popular, ele teria escondido o dinheiro nas botas. Todo mundo procurou, ninguém achou: o lugar só pode ser longe demais."
+  }
+ ],
+ "join": "+",
+ "origin": "É uma lenda contada pelo povo, não um episódio da Bíblia: os Evangelhos não falam em botas, e naquele tempo se usavam sandálias. Não se sabe quem inventou a história nem quando.",
+ "story": "Imagine a notícia correndo: Judas morreu descalço, e as trinta moedas sumiram. Alguém conclui que o dinheiro ficou nas botas. Saem todos atrás delas, por estradas de terra, de povoado em povoado, cada vez mais longe.\n\nNunca apareceram. O lugar onde estariam virou então o ponto mais distante que se pode imaginar. É para lá que a gente vai quando a festa é do outro lado da cidade e o motorista já não conhece a rua.",
  "example": "A pousada é linda, mas fica onde Judas perdeu as botas.",
- "tip": "É informal; existe também a variante mais forte « onde Judas perdeu as meias »."
+ "tip": "É informal e bem-humorado: serve para reclamar da distância, não para um texto oficial. Para exagerar ainda mais, há quem diga “onde Judas perdeu as meias”, que ficaria mais adiante."
 }

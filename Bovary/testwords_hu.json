@@ -27,71 +27,185 @@
  {
   "word": "Lakonikus",
   "level": 1,
-  "definition": "Tömör, nagyon kevés szóval kifejezett.",
-  "etymology": "Lakóniáról, a Spárta körüli tájról.",
-  "story": "Makedón Fülöp megfenyegette Spártát: „Ha betörök Lakóniába, a földdel teszem egyenlővé a városotokat.” A spártaiak egyetlen szóval feleltek: „Ha.”"
+  "definition": "Olyan rövid és velős, hogy egyetlen szóval annyit mond, mint más egy egész mondattal.",
+  "etymology": "A görög lakónikosz, „lakóniai” szóból. Lakónia Görögország déli tájegysége, fővárosa Spárta volt, ahol erénynek számított a rövid beszéd.",
+  "story": "Az i. e. 4. században Makedón Fülöp, Nagy Sándor apja így fenyegette meg Spártát: „Ha betörök Lakóniába, a földdel teszem egyenlővé a városotokat.” Plutarkhosz szerint a spártaiak egyetlen szót írtak vissza: „Ha.”",
+  "example": "A háromoldalas levélre lakonikus válasz érkezett: „Rendben.”",
+  "tip": "Nem azonos a szófukarral: a lakonikus ember keveset mond, de a lényegre tapint. Mondjuk válaszra, stílusra és emberre is."
  },
  {
   "word": "Kishitű",
   "level": 1,
-  "definition": "Bátortalan, magában kételkedő.",
-  "etymology": "A „kis” és a „hit” szóból.",
-  "story": "Szó szerint „kis hitű”: aki nem hisz eléggé sem magában, sem a sikerben."
+  "definition": "Aki nem bízik magában vagy a sikerben, ezért már az első nehézségnél feladná.",
+  "etymology": "A „kis” és a „hitű” összetétele: akinek kicsi a hite. Közeli rokona a bibliai „kicsinyhitű”.",
+  "story": "Máté evangéliumában Péter kiszáll a csónakból, és elindul Jézus felé a vízen. Amíg előre néz, jár; amikor megijed a széltől, süllyedni kezd. Jézus kézen fogja, és megkérdezi: „Kicsinyhitű, miért kételkedtél?”",
+  "example": "Ne légy kishitű: háromszor is megcsináltad már a próbavizsgát.",
+  "tip": "Főleg biztatásban él: „ne légy kishitű”. A gyáva a veszélytől fél, a kishitű a saját erejében kételkedik.",
+  "parts": [
+   {
+    "word": "kis",
+    "note": "Csekély, kevés. Nem a termetre utal, hanem arra, mennyi bizalom van valakiben."
+   },
+   {
+    "word": "hit",
+    "note": "Itt nem vallás, hanem bizalom: meggyőződés arról, hogy a dolog sikerülni fog."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Kimondhatatlan",
   "level": 1,
-  "definition": "Túl nagy vagy túl szép ahhoz, hogy szavakba lehessen önteni.",
-  "etymology": "A latin ineffabilis, „ki nem mondható” fordítása.",
-  "story": "Eredetileg Isten nevére mondták, amelyet nem volt szabad kiejteni."
+  "definition": "Olyan nagy, szép vagy fájdalmas, hogy szavakkal nem lehet kifejezni.",
+  "etymology": "A „kimond” igéből képezzük a -hatatlan végződéssel. Pontos megfelelője a latin ineffabilis, „ki nem mondható”.",
+  "story": "A zsidó hagyomány szerint a jeruzsálemi Templomban csak a főpap mondta ki hangosan Isten nevét, ő is csupán engesztelőnapon. A vallásos zsidók ma sem ejtik ki: ha a szövegben a név négy betűjéhez érnek, azt olvassák: Adonáj, „az Úr”.",
+  "example": "Kimondhatatlan örömöt érzett, amikor meglátta a bátyját a peronon.",
+  "tip": "Nagy érzések mellé illik: kimondhatatlan bánat, öröm, hála. Fokozásra is jó: „kimondhatatlanul hálás vagyok”.",
+  "parts": [
+   {
+    "word": "kimond",
+    "note": "Hangosan, végérvényesen szavakba önt valamit, például egy nevet, egy ítéletet vagy egy vallomást."
+   },
+   {
+    "word": "-hatatlan",
+    "note": "Azt jelzi, hogy valamit nem lehet megtenni, mint a „felejthetetlen” vagy a „láthatatlan” szóban."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Sziszifuszi",
   "level": 1,
-  "definition": "Soha véget nem érő, hiábavaló.",
-  "etymology": "Sziszüphosz görög mitológiai király nevéből.",
-  "story": "Az istenek arra ítélték Sziszüphoszt, hogy örökké egy sziklát görgessen fel a hegyre, amely a csúcs előtt mindig visszagurul."
+  "definition": "Olyan munka vagy küzdelem, amely nehéz, soha nem ér véget, és nem vezet eredményre.",
+  "etymology": "Sziszüphosz görög mitológiai király nevéből, a név latinos alakján, a Sisyphuson keresztül.",
+  "story": "Az Odüsszeiában Odüsszeusz az alvilágban látja meg a verejtékező királyt: vállát nekiveti egy óriási sziklának, felgörgeti a dombra, de a kő a csúcs előtt mindig visszagurul. Albert Camus 1942-ben mégis azt írta róla: boldognak kell elképzelnünk.",
+  "example": "Sziszifuszi munka lehet két kisgyerek mellett rendet tartani.",
+  "tip": "Leggyakrabban a munka szó előtt áll. Nem elég, hogy a feladat nehéz: az a lényeg, hogy mindig újra kell kezdeni."
  },
  {
   "word": "Efemer",
   "level": 1,
-  "definition": "Kérészéletű, múló.",
-  "etymology": "A görög ephémeros, „egynapos” szóból.",
-  "story": "A kérészek tudományos neve Ephemeroptera: kifejlett korukban néha csak néhány órát élnek."
+  "definition": "Nagyon rövid életű: szinte abban a pillanatban eltűnik, amikor megjelenik.",
+  "etymology": "A görög ephémerosz, „egy napig tartó” szóból: epi, „rajta”, és héméra, „nap”.",
+  "story": "Arisztotelész feljegyezte, hogy a Hüpanisz folyónál, a mai ukrajnai Bugnál él egy szárnyas rovar, amely reggel kirepül, és napnyugtakor elpusztul. Ephémeronnak nevezte. A tiszavirág, a legnagyobb európai kérész is csak néhány órát tölt szárnyra kelve.",
+  "example": "A közösségi oldalakon a hírnév efemer: hétfőn mindenki ismer, péntekre senki.",
+  "tip": "Választékos szó; magyar párja a „tiszavirág-életű”. Divatra, hírnévre, sikerre mondjuk.",
+  "parts": [
+   {
+    "word": "epi",
+    "note": "Görög elöljáró: „rajta, közben”. Megvan az „epidémia” és az „epilógus” szóban is."
+   },
+   {
+    "word": "héméra",
+    "note": "A nap görög neve. Efemer tehát az, ami csak egy napig tart."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Petrikor",
   "level": 2,
-  "definition": "Az esőáztatta száraz föld földes illata.",
-  "etymology": "A görög petra, „kő”, és ikhór, az istenek vére szavakból.",
-  "story": "Két ausztrál vegyész alkotta meg a szót 1964-ben, amikor felfedezték az olajat, amelyet a száraz kövek tárolnak és az eső felszabadít."
+  "definition": "Az a kellemes, földes illat, amely akkor száll fel, amikor eső hull a száraz földre.",
+  "etymology": "A görög petra, „kő”, és ikhór szóból; az ikhór az a folyadék, amely a mítoszokban az istenek ereiben vér helyett folyik.",
+  "story": "Isabel Bear és Richard Thomas ausztrál vegyészek száraz köveket hevítettek, és sárgás olajat nyertek ki belőlük. Ez az olaj szárazság idején gyűlik össze a talajban, az eső pedig felszabadítja. Az illatot 1964-ben a Nature folyóiratban nevezték el petrikornak: a kő vérének.",
+  "example": "A nyári zápor után kinyitotta az ablakot, és beszívta a petrikort.",
+  "tip": "Fiatal és ritka szó, beszélgetésben érdemes hozzátenni: „tudod, az eső utáni illat”.",
+  "parts": [
+   {
+    "word": "petra",
+    "note": "Kő, szikla. Ugyanez a tő rejlik a Péter névben és a „petróleum”, vagyis kőolaj szóban."
+   },
+   {
+    "word": "ikhór",
+    "note": "Aranyló folyadék, amely a görög istenek ereiben vér helyett folyik. Így lett az eső illatából a kő vére."
+   }
+  ],
+  "join": "+"
  },
  {
   "word": "Ataraxia",
   "level": 2,
-  "definition": "Lelki nyugalom, rendíthetetlenség.",
-  "etymology": "A görög ataraxía, „háborítatlanság” szóból.",
-  "story": "Az epikureusok és a sztoikusok eszménye volt: semmi külső ne zavarhassa meg az embert."
+  "definition": "Mély lelki nyugalom, amelyet sem félelem, sem baj nem tud megzavarni.",
+  "etymology": "A görög ataraxia, „háborítatlanság” szóból: az a- jelentése „nélkül”, a tarakhé pedig felkavartság, például a tengeré.",
+  "story": "Pürrhón filozófus viharban hajózott, útitársai halálra rémültek. Ő egy malacra mutatott, amely a fedélzeten nyugodtan evett tovább: ilyennek kell lennie a bölcsnek, mondta. Epikurosz ugyanezt a békét kereste athéni kertjében, barátok, kenyér és víz mellett.",
+  "example": "Körülötte mindenki pánikolt, ő tökéletes ataraxiában ült a helyén.",
+  "tip": "Nem közöny: a közömbösnek mindegy, az ataraxiát elérő ember viszont látja a vihart, és nyugodt marad.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Görög fosztóképző: „nélkül”. Ilyen az „atom”, az oszthatatlan, és az „apátia”, az érzéketlenség."
+   },
+   {
+    "word": "tarakhé",
+    "note": "Felkavartság, zűrzavar, a felzavart víz. Az ataraxia ezért olyan lélek, amely sima, mint a szélcsendes tenger."
+   }
+  ],
+  "join": "+",
+  "image": "epicurus",
+  "image_caption": "Epikurosz, a filozófus, aki a lelki nyugalomban látta az élet célját"
  },
  {
   "word": "Hapax",
   "level": 2,
-  "definition": "Olyan szó, amely egy szövegben vagy nyelvben csak egyszer fordul elő.",
-  "etymology": "A görög hápax legómenon, „egyszer mondott” kifejezésből.",
-  "story": "Homérosz eposzaiban százával akadnak: jelentésüket csak a szövegkörnyezetből lehet kitalálni."
+  "definition": "Olyan szó, amely egy műben vagy egy egész nyelvben csupán egyszer fordul elő.",
+  "etymology": "A görög hapax legomenon, „egyszer mondott” rövidülése. Az ókori tudósok ezzel a kifejezéssel jelölték a kéziratok ritka szavait.",
+  "story": "A Teremtés könyvében Isten azt parancsolja Noénak, hogy gófer fából építsen bárkát. Ez a szó sehol máshol nem szerepel a Bibliában, ezért senki sem tudja biztosan, melyik fát jelenti. A fordítók kétezer éve találgatnak: ciprus, cédrus vagy gyantás fa?",
+  "example": "A fordító megakadt egy hapaxon: nem volt másik mondat, amellyel összevethette volna.",
+  "tip": "Filológiai szakszó. Nem általában ritka szót jelent, hanem olyat, amelyet egyetlenegyszer jegyeztek fel.",
+  "parts": [
+   {
+    "word": "hapax",
+    "note": "Görög határozószó: „egyszer”. A teljes kifejezésből a magyarban többnyire csak ez marad meg."
+   },
+   {
+    "word": "legomenon",
+    "note": "„Mondott”, a legein, „beszélni” igéből, amely a logosz, „szó, beszéd” rokona."
+   }
+  ],
+  "join": "+",
+  "image": "noahs_ark",
+  "image_caption": "Noé bárkája és a beszálló állatok, ahogyan a festő elképzelte őket · Edward Hicks"
  },
  {
   "word": "Palimpszeszt",
   "level": 2,
-  "definition": "Kézirat, amelyről lekaparták a régi szöveget, és újat írtak rá.",
-  "etymology": "A görög palímpsestos, „újra lekapart” szóból.",
-  "story": "A szerzetesek lekaparták a régi pergament, hogy újra felhasználhassák. 1906-ban egy imakönyv alól előkerült Arkhimédész egy elveszettnek hitt műve."
+  "definition": "Kézirat, amelyről lekaparták a régi szöveget, hogy ugyanarra a lapra újat írjanak.",
+  "etymology": "A görög palimpszésztosz, „újra lekapart” szóból: palin, „ismét”, és pszén, „kaparni”.",
+  "story": "A pergamen drága volt, ezért a 13. században egy írnok lekapart egy régi könyvet, és imákat írt a helyére. A dán Johan Ludvig Heiberg 1906-ban Konstantinápolyban megvizsgálta az imakönyvet, és az imák alatt Arkhimédész műveire ismert, köztük egy elveszettnek hittre.",
+  "example": "Az óváros valóságos palimpszeszt: a barokk házak alatt középkori falak, azok alatt római út.",
+  "tip": "Városra, falra, emlékezetre is mondjuk: mindenre, ahol az új réteg alól átsejlik a régi.",
+  "parts": [
+   {
+    "word": "palin",
+    "note": "Ismét, vissza. Ugyanez az elem van a „palindrom” szóban, amely mindkét irányból ugyanúgy olvasható."
+   },
+   {
+    "word": "pszén",
+    "note": "Kaparni, dörzsölni. A tintát késsel le lehetett kaparni a pergamenről, és a lap megint üres volt."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Az Arkhimédész-palimpszeszt egyik lapja: az imák alatt átdereng a régebbi szöveg · Matthew Kon"
  },
  {
   "word": "Apotropaikus",
   "level": 2,
-  "definition": "A bajt, a rontást elhárító.",
-  "etymology": "A görög apotrépein, „elfordítani” szóból.",
-  "story": "A görögök hajóik orrára festett szemei apotropaikusak voltak: el kellett űzniük a balszerencsét."
+  "definition": "Olyan jel, tárgy vagy szokás, amelynek a baj, a rontás vagy a gonosz elűzése a célja.",
+  "etymology": "A görög apotrepein, „elfordítani” szóból: apo, „el”, és trepein, „fordítani”.",
+  "story": "Egy i. e. 5. századi athéni vázán Odüsszeusz a szirének mellett hajózik el, hajója orrán pedig nagy festett szem látszik. Az ilyen szem dolga az volt, hogy óvja az utat és elűzze a bajt. Máltán a halászok ma is szemeket festenek színes csónakjaikra.",
+  "example": "Az ajtó fölé akasztott patkónak apotropaikus szerepe van: távol tartja a bajt.",
+  "tip": "Régészeti és néprajzi szakszó. Köznyelvi megfelelője a „bajelhárító” vagy a „rontásűző”.",
+  "parts": [
+   {
+    "word": "apo",
+    "note": "El, valamitől távol. Megvan az „apostol”, vagyis küldött, és az „apokalipszis”, vagyis kinyilatkoztatás szóban is."
+   },
+   {
+    "word": "trepein",
+    "note": "Fordítani. Az apotropaikus jel elfordítja a gonoszt, és visszaküldi oda, ahonnan jött."
+   }
+  ],
+  "join": "+"
  }
 ]
