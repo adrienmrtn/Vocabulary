@@ -24,6 +24,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
@@ -62,7 +63,7 @@ fun OwnWordsScreen() {
                 Column(Modifier.fillMaxWidth().card().padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(entry.word, style = serif(22), color = Palette.ink)
                     if (entry.definition.isNotEmpty()) {
-                        Text(if (entry.partOfSpeech.isEmpty()) entry.definition else "(${entry.partOfSpeech}) ${entry.definition}",
+                        Text(if (entry.partOfSpeech.isEmpty()) entry.definition else "(${tr(entry.partOfSpeech)}) ${entry.definition}",
                             style = sans(15), color = Palette.ink)
                     }
                 }
@@ -73,11 +74,11 @@ fun OwnWordsScreen() {
 
 @Composable
 fun AddWordSheet() {
-    var word by remember { mutableStateOf("") }
-    var definition by remember { mutableStateOf("") }
-    // In the abbreviations of the chosen language, as the catalogue writes them.
-    val parts = listOf("n.", "v.", "adj.", "adv.").map { tr(it) }
-    var part by remember { mutableStateOf(parts[0]) }
+    var word by rememberSaveable { mutableStateOf("") }
+    var definition by rememberSaveable { mutableStateOf("") }
+    // Kept as keys, shown in the abbreviations of the chosen language.
+    val parts = listOf("n.", "v.", "adj.", "adv.")
+    var part by rememberSaveable { mutableStateOf(parts[0]) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
     ScreenFrame("Add a word", showBack = false, actions = {
@@ -104,7 +105,7 @@ fun AddWordSheet() {
                         colors = SegmentedButtonDefaults.colors(activeContainerColor = Palette.blueTint,
                             activeContentColor = Palette.brandBlue, activeBorderColor = Palette.brandBlue,
                             inactiveContainerColor = Color.White),
-                        icon = {}) { Text(item) }
+                        icon = {}) { Text(tr(item), maxLines = 1) }
                 }
             }
         }
