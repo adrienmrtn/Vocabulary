@@ -209,7 +209,7 @@ object Quotes {
         }
 
     /** The text between the marks of the member's language. */
-    fun wrap(text: String): String = marks.first + text + marks.second
+    fun wrap(text: String): String = marks.first + "\u2060" + text + "\u2060" + marks.second
 
     /** The same, unless the text already carries marks of its own. */
     fun ensure(text: String): String {

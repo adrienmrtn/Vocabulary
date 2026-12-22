@@ -60,7 +60,7 @@ struct PracticeView: View {
                             TopicLink(topic: topic) {
                                 GameView(mode: .shuffle, title: topic.name, pool: words, topic: topic)
                             } label: {
-                                themeCard(topic, count: words.count)
+                                TopicTile(topic: topic, count: words.count)
                             }
                         }
                     }
@@ -70,6 +70,8 @@ struct PracticeView: View {
                 .padding(.horizontal, 20)
                 .tabBarFoot()
             }
+            // CI also takes the foot of the page: -screenshotFoot YES
+            .defaultScrollAnchor(UserDefaults.standard.bool(forKey: "screenshotFoot") ? .bottom : .top)
             .tabRoot()
             .onAppear(perform: refresh)
             .fullScreenCover(item: $playing, onDismiss: refresh) { launch in
@@ -123,42 +125,6 @@ struct PracticeView: View {
             }
             .buttonStyle(PressStyle())
         }
-    }
-
-    private func themeCard(_ topic: Topic, count: Int) -> some View {
-        VStack(alignment: .leading, spacing: 0) {
-            Color.blueTint
-                .aspectRatio(1.18, contentMode: .fit)
-                .overlay {
-                    Image(topic.art)
-                        .resizable()
-                        .scaledToFill()
-                }
-                .clipped()
-                .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(tr(topic.name))
-                    .font(.slab(18))
-                    .foregroundStyle(Color.ink)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.7)
-                Text(tr("%@ words", "\(count)"))
-                    .font(.figtree(13, .medium))
-                    .foregroundStyle(Color.muted)
-            }
-            .padding(.horizontal, 14)
-            .padding(.vertical, 11)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.white)
-        .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(Color.line, lineWidth: 1.5))
-        .overlay(alignment: .topTrailing) {
-            if topic.isLocked {
-                LockBadge().padding(8)
-            }
-        }
-        .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
     }
 }
 

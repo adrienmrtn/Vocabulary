@@ -424,7 +424,7 @@ private fun TopicChips(topics: List<String>, modifier: Modifier) {
                 Row(Modifier.clip(CircleShape).background(Palette.blueTint).padding(start = 4.dp, end = 12.dp, top = 4.dp, bottom = 4.dp),
                     verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     FitImage(Topic.all.firstOrNull { it.name == topic }?.art ?: "iso_society",
-                        Modifier.size(28.dp), ground = Palette.blueTint)
+                        Modifier.size(28.dp))
                     Text(tr(topic), style = sans(14, FontWeight.Medium), color = Palette.deepTeal, maxLines = 1)
                 }
             }

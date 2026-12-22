@@ -68,9 +68,14 @@ jobs:
             sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$NAME.png" --out "shots/$NAME.jpg" >/dev/null
             emit "shots/$NAME.jpg"
           }
+          # The first launches after a boot are slow: one for nothing, so that an
+          # empty first picture is not taken for a crash.
+          xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded YES -screenshotTab 0 || true
+          sleep 45
           NAME=words shoot -screenshotTab 0
           NAME=practice shoot -screenshotTab 2
           NAME=practice_fr shoot -screenshotTab 2 -appLanguage fr
+          for L in fr de ar lt; do NAME=practicefoot_$L shoot -screenshotTab 2 -appLanguage $L -screenshotFoot YES; done
           NAME=level_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen level
           NAME=levels_fr shoot -screenshotTab 2 -appLanguage fr -screenshotScreen levels
           NAME=feedquiz_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen feedquiz
@@ -234,4 +239,9 @@ jobs:
               sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
               emit "shots/$n.jpg"
             done
+          done
+          echo "== Crash reports"
+          for f in ~/Library/Logs/DiagnosticReports/Bovary*; do
+            [ -e "$f" ] || continue
+            echo "$f"; head -c 6000 "$f"; echo
           done

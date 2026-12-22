@@ -764,35 +764,50 @@ struct LockedTopicNotice: View {
     }
 }
 
+/// A theme, on Explore and on Practice: its scene from edge to edge, its name,
+/// and how many words it holds when that matters.
 struct TopicTile: View {
     let topic: Topic
+    var count: Int? = nil
 
     @ObservedObject private var subscriptions = Subscriptions.shared
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            FitImage(name: topic.art)
-                .frame(maxWidth: .infinity)
-                .frame(height: 104)
-            Text(tr(topic.name))
-                .font(.serif(18))
-                .foregroundStyle(Color.ink)
-                .multilineTextAlignment(.leading)
-                .lineLimit(2, reservesSpace: true)
-                .frame(maxWidth: .infinity, alignment: .leading)
+        VStack(alignment: .leading, spacing: 0) {
+            Color.blueTint
+                .aspectRatio(1.18, contentMode: .fit)
+                .overlay(alignment: .top) {
+                    Image(topic.art)
+                        .resizable()
+                        .scaledToFill()
+                }
+                .clipped()
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(tr(topic.name))
+                    .font(.slab(18))
+                    .foregroundStyle(Color.ink)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.65)
+                if let count {
+                    Text(tr("%@ words", "\(count)"))
+                        .font(.figtree(13, .medium))
+                        .foregroundStyle(Color.muted)
+                }
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 11)
         }
-        .padding(.horizontal, 12)
-        .padding(.top, 10)
-        .padding(.bottom, 12)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color.white)
+        .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(Color.line, lineWidth: 1.5))
         .overlay(alignment: .topTrailing) {
             if topic.isLocked {
-                LockBadge()
-                    .padding(8)
+                LockBadge().padding(8)
             }
         }
-        .card()
-        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
     }
 }
 

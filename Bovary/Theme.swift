@@ -139,10 +139,12 @@ enum Quotes {
         }
     }
 
-    /// The text between the marks of the member's language.
+    /// The text between the marks of the member's language. The word joiners
+    /// keep a mark on the line of its word: iOS takes the German closing mark
+    /// for an opening one, and let it start a line of its own.
     static func wrap(_ text: String) -> String {
         let m = Self.marks
-        return m.open + text + m.close
+        return m.open + "\u{2060}" + text + "\u{2060}" + m.close
     }
 }
 

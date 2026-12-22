@@ -1,30 +1,14 @@
 package com.vikstudios.bovary.ui.practice
 
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.DailyChallenge
 import com.vikstudios.bovary.data.GameMode
 import com.vikstudios.bovary.data.Lives
@@ -36,20 +20,15 @@ import com.vikstudios.bovary.data.Topic
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
-import com.vikstudios.bovary.ui.Images
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
-import com.vikstudios.bovary.ui.components.FitText
-import com.vikstudios.bovary.ui.components.LockBadge
 import com.vikstudios.bovary.ui.components.ScreenHeader
 import com.vikstudios.bovary.ui.components.SectionTitle
 import com.vikstudios.bovary.ui.components.TabColumn
 import com.vikstudios.bovary.ui.components.openTopic
-import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
-import com.vikstudios.bovary.ui.sans
-import com.vikstudios.bovary.ui.slab
+import com.vikstudios.bovary.ui.explore.TopicTile
 
 private fun play(mode: GameMode) = Nav.push(Screen.Game(mode.id, mode.title))
 
@@ -129,29 +108,14 @@ private fun ThemeGrid(modifier: Modifier = Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(12.dp)) {
         topics.chunked(2).forEach { pair ->
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                pair.forEach { ThemeCard(it, Modifier.weight(1f)) }
+                pair.forEach { topic ->
+                    val words = topic.words
+                    TopicTile(topic, Modifier.weight(1f), words.size) {
+                        openTopic(topic, Screen.Game(GameMode.SHUFFLE.id, topic.name, words.map { it.text }, topic.slug))
+                    }
+                }
                 if (pair.size < 2) Spacer(Modifier.weight(1f))
             }
         }
-    }
-}
-
-@Composable
-private fun ThemeCard(topic: Topic, modifier: Modifier = Modifier) {
-    val words = topic.words
-    val shape = RoundedCornerShape(22.dp)
-    Box(modifier.clip(shape).background(Color.White).border(1.5.dp, Palette.line, shape).pressable {
-        openTopic(topic, Screen.Game(GameMode.SHUFFLE.id, topic.name, words.map { it.text }, topic.slug))
-    }) {
-        Column {
-            Image(painterResource(Images.res(topic.art)), null, contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxWidth().aspectRatio(1.18f).background(Palette.blueTint))
-            Column(Modifier.padding(horizontal = 14.dp, vertical = 11.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                FitText(tr(topic.name), slab(18), Palette.ink, minScale = 0.7f, textAlign = TextAlign.Start)
-                FitText(tr("%@ words", "${words.size}"), sans(13, FontWeight.Medium), Palette.muted, minScale = 0.7f,
-                    textAlign = TextAlign.Start)
-            }
-        }
-        if (topic.isLocked(Subscriptions.isPremium)) LockBadge(Modifier.align(Alignment.TopEnd).padding(8.dp))
     }
 }

@@ -1721,7 +1721,6 @@ struct ProfilePage: View {
                 ForEach(topics, id: \.self) { topic in
                     HStack(spacing: 8) {
                         FitImage(name: Topic.all.first { $0.name == topic }?.art ?? "iso_society")
-                            .colorMultiply(Color.blueTint)
                             .frame(width: 28, height: 28)
                         Text(tr(topic))
                             .font(.figtree(14, .medium))

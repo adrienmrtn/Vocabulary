@@ -39,10 +39,8 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -275,10 +273,8 @@ private fun TopicGrid(options: List<String>, selection: Set<Int>, toggle: (Int) 
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp),
                         ) {
-                            // The drawings sit on white: on the tint of a chosen tile they take its colour.
                             Image(painterResource(Images.res(topicImages[options[index]] ?: "iso_emotions")), null,
-                                contentScale = ContentScale.Fit, modifier = Modifier.size(54.dp),
-                                colorFilter = ColorFilter.tint(if (on) Palette.blueTint else Palette.mist, BlendMode.Multiply))
+                                contentScale = ContentScale.Fit, modifier = Modifier.size(54.dp).clip(RoundedCornerShape(12.dp)))
                             FitText(tr(options[index]), sans(15, FontWeight.Bold), Palette.ink, smallest = 0.8f, maxLines = 2)
                         }
                         Tick(on, 22.dp, Modifier.align(Alignment.TopEnd).offset(7.dp, (-7).dp))

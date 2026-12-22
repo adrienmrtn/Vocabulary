@@ -965,9 +965,7 @@ private struct ChoicePage: View {
             toggle(index)
         } label: {
             HStack(spacing: 10) {
-                // The drawings sit on white: on the tint of a chosen tile they take its colour.
                 FitImage(name: Self.topicImages[options[index]] ?? "iso_emotions")
-                    .colorMultiply(on ? Color.blueTint : .white)
                     .frame(width: 54, height: 54)
                 Text(tr(options[index]))
                     .font(.figtree(15, .bold))
