@@ -301,7 +301,7 @@ struct DuelSliderAnswer: View {
         }
         .buttonStyle(DuelPlayButtonStyle(
             fill: model.playerLocked ? DS.accentTint : DS.accent,
-            edge: .clear,
+            edge: model.playerLocked ? Color.line : .blueDark,
             foreground: model.playerLocked ? DS.inkSecondary : .white
         ))
         .disabled(model.playerLocked)

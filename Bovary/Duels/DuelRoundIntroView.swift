@@ -49,6 +49,22 @@ enum DuelSubjects {
         }
     }
 
+    /// The object of the kit that stands for a subject.
+    static func art(_ key: String) -> String {
+        switch key {
+        case "meanings", "w_used": return "obj_book"
+        case "synonyms", "w_pairs", "w_odd": return "obj_books"
+        case "origins", "e_origin", "e_era": return "obj_magnifier"
+        case "w_better", "q_gap": return "obj_quill"
+        case "q_lit": return "obj_openbook"
+        case "q_tf", "s_tf": return "obj_lorgnette"
+        case "quotes": return "obj_quill"
+        case "expressions", "e_gap": return "obj_bubble"
+        case "speeches", "s_gap", "s_title": return "obj_letter"
+        default: return "obj_idea"
+        }
+    }
+
     static func color(_ key: String) -> Color {
         switch key {
         case "meanings": return .brandBlue
@@ -180,11 +196,12 @@ struct DuelRoundIntroView: View {
 
     private var sprint: some View {
         VStack(spacing: 14) {
-            Image(systemName: "bolt.fill")
-                .font(.system(size: 36, weight: .heavy))
-                .foregroundStyle(DS.accent)
-                .frame(width: 88, height: 88)
-                .background(Circle().fill(DS.accentTint))
+            Image("bonus_boost")
+                .resizable()
+                .scaledToFit()
+                .padding(20)
+                .frame(width: 120, height: 120)
+                .background(Circle().fill(Color.sunYellow.opacity(0.2)))
                 .dsPopIn(delay: 0.1)
             Text(languageManager.text("duel.round.sprint.title"))
                 .font(DS.title(.largeTitle, .heavy))
@@ -204,13 +221,15 @@ struct DuelRoundIntroView: View {
     private func subjectCard(_ subject: String, selected: Bool, dimmed: Bool) -> some View {
         let state: DSOptionState = selected ? .selected : (dimmed ? .dimmed : .idle)
         return HStack(spacing: 14) {
-            Image(systemName: DuelSubjects.icon(subject))
-                .font(.system(size: 18, weight: .bold))
-                .foregroundStyle(.white)
-                .frame(width: 44, height: 44)
-                .background(Circle().fill(DuelSubjects.color(subject)))
+            Image(DuelSubjects.art(subject))
+                .resizable()
+                .scaledToFit()
+                .padding(8)
+                .frame(width: 52, height: 52)
+                .background(Circle().fill(DuelSubjects.color(subject).opacity(0.14)))
+                .accessibilityHidden(true)
             Text(DuelSubjects.name(subject, language: languageManager.current))
-                .font(DS.sans(.headline, selected ? .bold : .semibold))
+                .font(.slab(18))
                 .foregroundStyle(DS.ink)
                 .lineLimit(2)
                 .multilineTextAlignment(.leading)

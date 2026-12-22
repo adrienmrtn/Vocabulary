@@ -83,7 +83,7 @@ enum DS {
     }
 
     enum Radius {
-        static let card: CGFloat = 16
+        static let card: CGFloat = 20
         static let control: CGFloat = 16
         static let small: CGFloat = 12
     }
@@ -180,47 +180,33 @@ struct DSPrimaryButtonStyle: ButtonStyle {
     var foreground: Color = .white
 
     func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .font(DS.sans(.headline, .bold))
-            .foregroundStyle(foreground)
-            .lineLimit(2)
-            .minimumScaleFactor(0.8)
-            .multilineTextAlignment(.center)
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 17)
-            .padding(.horizontal, 12)
-            .background(
-                RoundedRectangle(cornerRadius: DS.Radius.control, style: .continuous).fill(fill)
-            )
-            .background(
-                RoundedRectangle(cornerRadius: DS.Radius.control, style: .continuous)
-                    .fill(fill == DS.accent ? Color.blueDark : fill.opacity(0.75))
-                    .offset(y: configuration.isPressed ? 0 : 3)
-            )
-            .offset(y: configuration.isPressed ? 3 : 0)
-            .animation(DS.Motion.press, value: configuration.isPressed)
+        ChunkyStyle(fill: fill, shadow: fill == DS.accent ? .blueDark : fill.opacity(0.75), text: foreground)
+            .makeBody(configuration: configuration)
             .sensoryFeedback(.impact(weight: .medium, intensity: 0.8), trigger: configuration.isPressed) { _, pressed in pressed }
     }
 }
 
+/// The second button: the same pill, white with a line and a pale lip.
 struct DSSecondaryButtonStyle: ButtonStyle {
     var foreground: Color = DS.ink
 
     func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .font(DS.sans(.headline, .semibold))
+        let down = configuration.isPressed
+        return configuration.label
+            .font(DS.sans(.headline, .bold))
             .foregroundStyle(foreground)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
+            .padding(.horizontal, 18)
             .frame(maxWidth: .infinity)
-            .padding(.vertical, 16)
-            .background(
-                RoundedRectangle(cornerRadius: DS.Radius.control, style: .continuous).fill(DS.surface)
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: DS.Radius.control, style: .continuous).strokeBorder(DS.hairline, lineWidth: 1.5)
-            )
-            .opacity(configuration.isPressed ? 0.85 : 1)
-            .scaleEffect(configuration.isPressed ? 0.96 : 1)
-            .animation(DS.Motion.press, value: configuration.isPressed)
+            .frame(height: 52)
+            .background(Capsule().fill(DS.surface))
+            .overlay(Capsule().strokeBorder(DS.hairline, lineWidth: 1.5))
+            .offset(y: down ? 3 : 0)
+            .background(Capsule().fill(DS.hairline).offset(y: 3))
+            .padding(.bottom, 3)
+            .contentShape(Capsule())
+            .animation(.easeOut(duration: 0.08), value: down)
             .sensoryFeedback(.impact(flexibility: .soft, intensity: 0.7), trigger: configuration.isPressed) { _, pressed in pressed }
     }
 }

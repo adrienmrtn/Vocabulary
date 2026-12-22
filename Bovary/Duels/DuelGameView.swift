@@ -197,11 +197,11 @@ struct DuelGameView: View {
     private var questionEyebrow: some View {
         if let subject = model.currentSubject {
             HStack(spacing: 6) {
-                Image(systemName: DuelSubjects.icon(subject))
-                    .font(.system(size: 10, weight: .bold))
-                    .foregroundStyle(.white)
-                    .frame(width: 20, height: 20)
-                    .background(Circle().fill(DuelSubjects.color(subject)))
+                Image(DuelSubjects.art(subject))
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 22, height: 22)
+                    .accessibilityHidden(true)
                 Text(DuelSubjects.name(subject, language: languageManager.current).uppercased(with: Translations.locale))
                     .font(.jakarta(size: 12, weight: .heavy))
                     .scriptTracking(0.8)
@@ -419,11 +419,12 @@ struct DuelGameView: View {
         ZStack {
             DS.canvas.opacity(0.97).ignoresSafeArea()
             VStack(spacing: 14) {
-                Image(systemName: "bolt.fill")
-                    .font(.system(size: 36, weight: .heavy))
-                    .foregroundStyle(DS.accent)
-                    .frame(width: 88, height: 88)
-                    .background(Circle().fill(DS.accentTint))
+                Image("bonus_boost")
+                    .resizable()
+                    .scaledToFit()
+                    .padding(20)
+                    .frame(width: 120, height: 120)
+                    .background(Circle().fill(Color.sunYellow.opacity(0.2)))
                     .dsPopIn(delay: 0.1)
                 Text(languageManager.text("duel.suddenDeath.title"))
                     .font(DS.title(.largeTitle, .heavy))

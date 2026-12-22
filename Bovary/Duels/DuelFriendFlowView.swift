@@ -111,30 +111,37 @@ struct DuelFriendFlowView: View {
 
     private var lobby: some View {
         ZStack {
-            DS.canvas.ignoresSafeArea()
+            DuelFacingGround()
 
             VStack(spacing: 0) {
                 Text(languageManager.text("duel.friend.title").uppercased(with: Translations.locale))
-                    .font(.jakarta(size: 12, weight: .heavy))
+                    .font(.figtree(12, .bold))
                     .scriptTracking(1.2)
-                    .foregroundStyle(DS.accent)
+                    .foregroundStyle(.white)
                     .padding(.top, 20)
 
-                Spacer(minLength: 12)
-                card(friend, fallbackHandle: target?.handle, fallbackAvatar: target?.avatarId, ring: DuelPalette.saffron, online: friendOnline && stage == .waiting)
-                    .background {
-                        // Le défi est parti : des ondes autour de l'ami tant qu'il n'a pas répondu.
-                        if stage == .waiting, target != nil {
-                            DuelPulseRings(color: DS.accent)
-                                .frame(width: 104, height: 104)
-                                .frame(maxHeight: .infinity, alignment: .top)
-                                .transition(.opacity)
-                        }
+                GeometryReader { proxy in
+                    let horizon = proxy.size.height * 0.5
+                    ZStack(alignment: .top) {
+                        card(friend, fallbackHandle: target?.handle, fallbackAvatar: target?.avatarId, ring: DuelPalette.saffron, online: friendOnline && stage == .waiting, onSky: true)
+                            .background {
+                                // The invitation is out: waves around the friend until they answer.
+                                if stage == .waiting, target != nil {
+                                    DuelPulseRings(color: .white)
+                                        .frame(width: 104, height: 104)
+                                        .frame(maxHeight: .infinity, alignment: .top)
+                                        .transition(.opacity)
+                                }
+                            }
+                            .frame(height: max(horizon - 38, 0))
+                        badge
+                            .position(x: proxy.size.width / 2, y: horizon)
+                        card(me, fallbackHandle: player.handle, fallbackAvatar: player.avatarId, ring: DS.accent, online: false)
+                            .frame(height: max(proxy.size.height - horizon - 46, 0))
+                            .offset(y: horizon + 46)
                     }
-                badge
-                    .padding(.vertical, 26)
-                card(me, fallbackHandle: player.handle, fallbackAvatar: player.avatarId, ring: DS.accent, online: false)
-                Spacer(minLength: 12)
+                    .frame(maxWidth: .infinity)
+                }
 
                 footer
                     .padding(.horizontal, 24)
@@ -143,7 +150,7 @@ struct DuelFriendFlowView: View {
         }
     }
 
-    private func card(_ who: DuelOpponent?, fallbackHandle: String?, fallbackAvatar: String?, ring: Color, online: Bool) -> some View {
+    private func card(_ who: DuelOpponent?, fallbackHandle: String?, fallbackAvatar: String?, ring: Color, online: Bool, onSky: Bool = false) -> some View {
         let handle = who?.handle ?? fallbackHandle ?? ""
         return DuelVersusCard(
             avatarId: who?.avatarId ?? fallbackAvatar,
@@ -151,7 +158,8 @@ struct DuelFriendFlowView: View {
             handle: handle,
             trophies: who?.trophies,
             ring: ring,
-            online: online
+            online: online,
+            onSky: onSky
         )
     }
 

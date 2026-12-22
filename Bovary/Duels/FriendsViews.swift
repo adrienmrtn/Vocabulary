@@ -459,31 +459,20 @@ struct FriendProfileView: View {
         let league = DuelService.shared.home?.league(position: profile.leaguePosition)
         let leagueTitle: String = league.map { DuelFormat.leagueName($0, language: languageManager.current) }
             ?? String(format: languageManager.text("duel.league.position"), profile.leaguePosition)
-        let shape = RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous)
-        return VStack(alignment: .leading, spacing: 8) {
-            ZStack {
-                DuelLeagueBackdrop(league: league, thumb: true)
-                DuelPalette.night.opacity(0.45)
-                HStack(alignment: .center, spacing: 8) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(languageManager.text("tab.duels").uppercased(with: Translations.locale))
-                            .font(DS.sans(.caption, .heavy))
-                            .scriptTracking(0.8)
-                            .foregroundStyle(.white)
-                        Text(leagueTitle)
-                            .font(DS.title(.title3, .heavy))
-                            .foregroundStyle(.white)
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.6)
-                    }
-                    Spacer(minLength: 8)
-                    DuelTrophyCount(value: profile.trophies, size: 20, color: .white)
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .center, spacing: 14) {
+                DuelLeagueBadge(position: profile.leaguePosition, size: 64)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(leagueTitle)
+                        .font(.slab(20))
+                        .foregroundStyle(DS.ink)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.7)
+                    DuelTrophyCount(value: profile.trophies, size: 16)
                 }
-                .padding(.horizontal, 16)
+                Spacer(minLength: 0)
             }
-            .frame(height: 96)
-            .frame(maxWidth: .infinity)
-            .clipShape(shape)
+            .dsCard(padding: 14)
             .accessibilityElement(children: .combine)
 
             VStack(spacing: 0) {

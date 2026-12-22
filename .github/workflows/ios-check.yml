@@ -125,6 +125,20 @@ jobs:
             NAME=curiosity_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen curiosity
             NAME=duels_$L shoot -screenshotTab 3 -appLanguage $L
           done
+          for N in duelhome duelroad duelleague duelsubject duelgame duelpromotion; do
+            NAME=${N}_fr shoot -screenshotTab 3 -appLanguage fr -screenshotScreen $N
+          done
+          WAIT=4 NAME=duelsearch_fr shoot -screenshotTab 3 -appLanguage fr -screenshotScreen duelmatch
+          WAIT=14 NAME=duelmatch_fr shoot -screenshotTab 3 -appLanguage fr -screenshotScreen duelmatch
+          NAME=duelpick_fr shoot -screenshotTab 3 -appLanguage fr -screenshotScreen duelgame -screenshotDuelPick YES
+          WAIT=14 NAME=duelresult_fr shoot -screenshotTab 3 -appLanguage fr -screenshotScreen duelresult
+          NAME=duelhome_de shoot -screenshotTab 3 -appLanguage de -screenshotScreen duelhome
+          NAME=duelhome_ar shoot -screenshotTab 3 -appLanguage ar -screenshotScreen duelhome
+          for L in fr de ar; do
+            for N in trialready trialreminder; do
+              NAME=${N}_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen $N
+            done
+          done
           NAME=trialthanks_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialthanks
           NAME=trialgift_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift
           NAME=trialgiftopen_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialgift -screenshotGiftOpen YES

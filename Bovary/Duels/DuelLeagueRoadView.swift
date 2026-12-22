@@ -65,8 +65,10 @@ struct DuelLeagueRoadView: View {
         HStack(spacing: 10) {
             RoundIconButton(systemImage: "chevron.backward", accessibilityLabel: languageManager.text("common.close")) { dismiss() }
             Text(languageManager.text("duel.league.road"))
-                .font(.jakarta(size: 16, weight: .heavy))
+                .font(.slab(20))
                 .foregroundStyle(DS.ink)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
                 .frame(maxWidth: .infinity)
             DuelTrophyCount(value: home.profile.trophies, size: 15)
                 .frame(minWidth: 44, alignment: .trailing)
@@ -136,88 +138,53 @@ struct DuelLeagueRoadView: View {
     }
 
     private func card(_ league: DuelLeague, reached: Bool, isCurrent: Bool) -> some View {
-        ZStack(alignment: .bottomLeading) {
-            DuelLeagueBackdrop(league: league, thumb: true)
-                .saturation(reached ? 1 : 0)
-            cardScrim(reached: reached)
-            cardLabels(league, reached: reached, isCurrent: isCurrent)
-                .padding(.horizontal, 14)
-                .padding(.bottom, isCurrent ? 14 : 12)
-        }
-        .frame(height: isCurrent ? 200 : 110)
-        .frame(maxWidth: .infinity)
-        .clipShape(RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous))
-        .overlay(alignment: .topLeading) {
-            if isCurrent {
-                Text(languageManager.text("duel.league.here").uppercased(with: Translations.locale))
-                    .font(.jakarta(size: 12, weight: .heavy))
-                    .scriptTracking(0.6)
-                    .foregroundStyle(DuelPalette.night)
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 4)
-                    .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(DuelPalette.saffron))
-                    .padding(.leading, 14)
-                    .padding(.top, 12)
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 14) {
+                DuelLeagueBadge(position: league.position, size: isCurrent ? 76 : 58, locked: !reached)
+                VStack(alignment: .leading, spacing: 4) {
+                    if isCurrent {
+                        Text(languageManager.text("duel.league.here"))
+                            .font(.figtree(12, .bold))
+                            .foregroundStyle(DS.ink)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 4)
+                            .background(Capsule().fill(Color.sunYellow))
+                    }
+                    Text(DuelFormat.leagueName(league, language: languageManager.current))
+                        .font(.slab(isCurrent ? 22 : 18))
+                        .foregroundStyle(reached ? DS.ink : DS.inkSecondary)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.7)
+                        .multilineTextAlignment(.leading)
+                    DuelTrophyCount(value: isCurrent ? home.profile.trophies : league.minTrophies, size: 14,
+                                    color: reached ? DS.ink : DS.inkSecondary)
+                }
+                Spacer(minLength: 0)
+                Text("\(league.position)")
+                    .font(.figtree(13, .bold))
+                    .monospacedDigit()
+                    .foregroundStyle(DS.inkSecondary)
+                    .frame(minWidth: 28, minHeight: 28)
+                    .background(Circle().fill(Color.mist))
             }
-        }
-        .overlay(alignment: .topTrailing) {
-            Text("\(league.position)")
-                .font(.jakarta(size: 13, weight: .heavy))
-                .monospacedDigit()
-                .foregroundStyle(.white)
-                .frame(minWidth: 28, minHeight: 28)
-                .background(Circle().fill(Color.white.opacity(0.25)))
-                .padding(10)
-        }
-    }
-
-    /// Le voile qui rend le texte lisible : uni sur une ligue pas encore atteinte, en dégradé
-    /// (l'illustration reste visible en haut) sur une ligue atteinte.
-    @ViewBuilder
-    private func cardScrim(reached: Bool) -> some View {
-        if reached {
-            LinearGradient(
-                colors: [DuelTheme.scrim.opacity(0.18), DuelTheme.scrim.opacity(0.74)],
-                startPoint: .top,
-                endPoint: .bottom
-            )
-        } else {
-            DuelTheme.scrim.opacity(0.55)
-        }
-    }
-
-    private func cardLabels(_ league: DuelLeague, reached: Bool, isCurrent: Bool) -> some View {
-        VStack(alignment: .leading, spacing: isCurrent ? 6 : 2) {
-            Text(DuelFormat.leagueName(league, language: languageManager.current))
-                .font(.jakarta(size: isCurrent ? 22 : 18, weight: .heavy))
-                .foregroundStyle(.white)
-                .lineLimit(1)
-                .minimumScaleFactor(0.6)
             if isCurrent {
-                // Sa propre ligue : les trophées du joueur (et non le seuil de la ligue, 0
-                // pour la première), puis le seuil de la suivante au bout de la jauge.
-                HStack(spacing: 8) {
-                    DuelTrophyCount(value: home.profile.trophies, size: 13, color: .white)
-                    Spacer(minLength: 0)
+                // The bar fills once the road has reached the player's league.
+                HStack(spacing: 10) {
+                    DuelProgressBar(progress: roadFilled ? home.leagueProgress(forTrophies: home.profile.trophies) : 0, height: 12)
+                        .animation(reduceMotion ? nil : DS.Motion.reveal.delay(Self.fillDelay(distance: 0) + 0.25), value: roadFilled)
                     if let next = home.nextLeague(after: league) {
-                        DuelTrophyCount(value: next.minTrophies, size: 13, color: .white)
-                    }
-                }
-                // La jauge se remplit une fois la route arrivée à la ligue du joueur.
-                DuelProgressBar(progress: roadFilled ? home.leagueProgress(forTrophies: home.profile.trophies) : 0, height: 8)
-                    .animation(reduceMotion ? nil : DS.Motion.reveal.delay(Self.fillDelay(distance: 0) + 0.25), value: roadFilled)
-            } else {
-                HStack(spacing: 5) {
-                    DuelTrophyCount(value: league.minTrophies, size: 13, color: .white)
-                    if !reached {
-                        Image(systemName: "lock.fill")
-                            .font(.system(size: 10, weight: .bold))
-                            .foregroundStyle(.white.opacity(0.85))
+                        DuelTrophyCount(value: next.minTrophies, size: 13, color: DS.inkSecondary)
                     }
                 }
             }
         }
+        .padding(14)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous).fill(Color.white))
+        .overlay(RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous)
+            .strokeBorder(isCurrent ? DS.accent : DS.hairline, lineWidth: isCurrent ? 2.5 : 1.5))
+        .background(RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous)
+            .fill(isCurrent ? DS.accent : DS.hairline).offset(y: 3))
     }
 }
 
@@ -246,14 +213,8 @@ struct DuelLeaguePreview: View {
             DuelLeagueBackdrop(league: league)
                 .scaleEffect(revealed ? 1 : 1.12)
                 .ignoresSafeArea()
-            LinearGradient(
-                colors: [DuelTheme.scrim.opacity(0.25), .clear, DuelTheme.scrim.opacity(0.9)],
-                startPoint: .top,
-                endPoint: .bottom
-            )
-            .ignoresSafeArea()
 
-            VStack(alignment: .leading, spacing: 10) {
+            VStack(alignment: .center, spacing: 10) {
                 HStack {
                     Spacer()
                     // Le bouton rond vibre de lui-même.
@@ -267,14 +228,15 @@ struct DuelLeaguePreview: View {
                     .scriptTracking(0.8)
                     .foregroundStyle(DuelPalette.saffron)
                 Text(DuelFormat.leagueName(league, language: languageManager.current))
-                    .font(.jakarta(size: 36, weight: .heavy))
+                    .font(.slab(36))
                     .foregroundStyle(.white)
+                    .multilineTextAlignment(.center)
                     .lineLimit(2)
                     .minimumScaleFactor(0.6)
                 if let standing {
                     caption("duel.league.yourTrophies")
                     DuelTrophyCount(value: standing.trophies, size: 26, color: .white)
-                    DuelProgressBar(progress: revealed ? standing.progress : 0, height: 8)
+                    DuelProgressBar(progress: revealed ? standing.progress : 0, track: Color.white.opacity(0.25), height: 12)
                         .animation(DS.Motion.reveal.delay(0.35), value: revealed)
                     Group {
                         if let next = standing.next {
@@ -289,6 +251,7 @@ struct DuelLeaguePreview: View {
                     }
                     .font(DS.sans(.footnote, .medium))
                     .foregroundStyle(DuelTheme.onArtSecondary)
+                    .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
                 } else {
                     caption("duel.league.required")

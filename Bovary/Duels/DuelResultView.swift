@@ -177,7 +177,7 @@ struct DuelResultView: View {
             Image(won ? "mascot_cheer" : (summary.draw ? "mascot_wave" : "mascot_think"))
                 .resizable()
                 .scaledToFit()
-                .frame(height: 96)
+                .frame(height: 128)
                 .scaleEffect(revealed ? 1 : 0.6)
                 .opacity(revealed ? 1 : 0)
                 .accessibilityHidden(true)
@@ -249,10 +249,11 @@ struct DuelResultView: View {
                 .scaleEffect(crowned ? 1.06 : 1)
                 .overlay(alignment: .top) {
                     if crowned {
-                        Image(systemName: "crown.fill")
-                            .font(.system(size: 22, weight: .bold))
-                            .foregroundStyle(DuelPalette.saffron)
-                            .offset(y: -20)
+                        Image("bonus_crown")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 38, height: 30)
+                            .offset(y: -24)
                             .transition(.scale(scale: 0.2, anchor: .bottom).combined(with: .opacity))
                     }
                 }
@@ -343,7 +344,6 @@ struct DuelResultView: View {
                 .resizable()
                 .scaledToFit()
                 .frame(width: 56, height: 56)
-                .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
                 .rotationEffect(.degrees(showDelta && won ? -4 : 0))
                 .scaleEffect(showDelta && won ? 1.06 : 1)
 
@@ -378,7 +378,7 @@ struct DuelResultView: View {
                     DuelTrophyCount(value: next.minTrophies, size: 13, color: DS.ink)
                 }
             }
-            DuelProgressBar(progress: barProgress, tint: DuelPalette.saffron, track: DS.ink.opacity(0.12), height: 8)
+            DuelProgressBar(progress: barProgress, tint: DuelPalette.saffron, track: Color.line, height: 12)
             Text(nextLeagueCaption)
                 .font(.jakarta(size: 13, weight: .regular))
                 .foregroundStyle(DS.inkSecondary)
@@ -523,13 +523,6 @@ struct DuelPromotionView: View {
             DuelLeagueBackdrop(league: league)
                 .scaleEffect(revealed ? 1 : 1.25)
                 .ignoresSafeArea()
-            LinearGradient(
-                colors: [.clear, DuelTheme.scrim.opacity(0.35), DuelTheme.scrim.opacity(0.92)],
-                startPoint: .top,
-                endPoint: .bottom
-            )
-            .ignoresSafeArea()
-
             VStack(spacing: 14) {
                 Spacer()
                 Text(languageManager.text("duel.promotion.title").uppercased(with: Translations.locale))
@@ -539,7 +532,7 @@ struct DuelPromotionView: View {
                     .opacity(revealed ? 1 : 0)
                     .offset(y: revealed ? 0 : 16)
                 Text(DuelFormat.leagueName(league, language: languageManager.current))
-                    .font(.jakarta(size: 40, weight: .heavy))
+                    .font(.slab(40))
                     .foregroundStyle(.white)
                     .multilineTextAlignment(.center)
                     .lineLimit(2)
@@ -562,7 +555,7 @@ struct DuelPromotionView: View {
                 } label: {
                     Text(languageManager.text("duel.promotion.continue"))
                 }
-                .buttonStyle(DuelPlayButtonStyle())
+                .buttonStyle(DuelPlayButtonStyle(fill: .sunYellow, edge: Color(hex: 0xC98900), foreground: DS.ink))
                 .padding(.top, 18)
                 .opacity(revealed ? 1 : 0)
             }

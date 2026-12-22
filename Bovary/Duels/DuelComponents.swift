@@ -135,14 +135,15 @@ enum DuelHaptics {
 
 // MARK: - Trophées
 
-/// Le pictogramme du trophée, en safran, pour les compteurs.
+/// Le pictogramme du trophée, pour les compteurs.
 struct DuelTrophyIcon: View {
     var size: CGFloat = 16
 
     var body: some View {
-        Image(systemName: "trophy.fill")
-            .font(.system(size: size, weight: .bold))
-            .foregroundStyle(DuelPalette.saffron)
+        Image("obj_trophy")
+            .resizable()
+            .scaledToFit()
+            .frame(width: size * 1.25, height: size * 1.25)
             .accessibilityHidden(true)
     }
 }
@@ -187,46 +188,119 @@ struct DuelAvatar: View {
 
 // MARK: - Ligues
 
-/// Le fond d'une ligue : sa couleur d'accent tout de suite, puis l'illustration dès qu'elle est là.
-struct DuelLeagueBackdrop: View {
-    let league: DuelLeague?
-    var thumb: Bool = false
-
-    var body: some View {
-        // L'image est posée en surimpression : elle remplit la place donnée à la couleur sans
-        // jamais agrandir la vue (une image « à remplir » sans cadre prendrait sa propre taille).
-        //
-        // Elle ne reçoit pas les touches : rogner une image ne rogne que son dessin. Une image
-        // en hauteur dans un bandeau bas déborde, invisible, de plusieurs centaines de points
-        // au-dessus et en dessous, et avalait les touches des boutons voisins (« Défier en
-        // duel », juste au-dessus de la carte de ligue du profil d'un ami).
-        // Bovary's leagues: the league's colour in a gradient, and an object of the kit
-        // (book, quill, rose, trophy…) on the trailing side, one per league.
-        LinearGradient(
-            colors: [Color(duelHex: league?.accentHex ?? ""), Color(duelHex: league?.accentHex ?? "").opacity(0.72)],
-            startPoint: .topLeading,
-            endPoint: .bottomTrailing
-        )
-        .overlay(alignment: .topTrailing) {
-            Image(Self.object(for: league?.position ?? 1))
-                .resizable()
-                .scaledToFit()
-                .frame(width: thumb ? 70 : 120, height: thumb ? 70 : 120)
-                .opacity(0.9)
-                .padding(.top, thumb ? 12 : 30)
-                .padding(.trailing, thumb ? 60 : 18)
-                .allowsHitTesting(false)
-        }
-            .clipped()
-            .contentShape(Rectangle())
-            .accessibilityHidden(true)
-    }
-
+/// A league: one object of Bovary's kit and one soft ground, always the same for a league.
+enum DuelLeagueLook {
     private static let objects = ["obj_book", "obj_quill", "obj_letter", "obj_rose", "obj_idea", "obj_openbook",
                                   "obj_lorgnette", "obj_bubble", "obj_magnifier", "obj_books", "obj_flame"]
+    private static let grounds: [Color] = [
+        .blueTint, Color.cloud.opacity(0.55), Color.sunYellow.opacity(0.2),
+        Color.lagoon.opacity(0.16), Color.plum.opacity(0.13), Color.coral.opacity(0.16),
+    ]
 
     static func object(for position: Int) -> String {
         position >= 30 ? "obj_trophy" : objects[(max(position, 1) - 1) % objects.count]
+    }
+
+    static func ground(for position: Int) -> Color {
+        grounds[(max(position, 1) - 1) % grounds.count]
+    }
+}
+
+/// The league's object on its round ground, for the cards.
+struct DuelLeagueBadge: View {
+    let position: Int
+    var size: CGFloat = 84
+    /// A league still ahead: greyed, with its lock.
+    var locked: Bool = false
+
+    var body: some View {
+        ZStack {
+            Circle().fill(locked ? Color.mist : DuelLeagueLook.ground(for: position))
+            Image(DuelLeagueLook.object(for: position))
+                .resizable()
+                .scaledToFit()
+                .frame(width: size * 0.64, height: size * 0.64)
+                .saturation(locked ? 0 : 1)
+                .opacity(locked ? 0.4 : 1)
+        }
+        .frame(width: size, height: size)
+        .overlay(alignment: .bottomTrailing) {
+            if locked {
+                Image(systemName: "lock.fill")
+                    .font(.system(size: size * 0.16, weight: .bold))
+                    .foregroundStyle(DS.inkSecondary)
+                    .frame(width: size * 0.36, height: size * 0.36)
+                    .background(Circle().fill(Color.white))
+                    .overlay(Circle().strokeBorder(Color.line, lineWidth: 1.5))
+            }
+        }
+        .accessibilityHidden(true)
+    }
+}
+
+/// A league in full screen: Bovary's blue sky, its pink clouds, and the league's object above
+/// the words. It never takes touches.
+struct DuelLeagueBackdrop: View {
+    let league: DuelLeague?
+
+    var body: some View {
+        GeometryReader { proxy in
+            let size = proxy.size
+            ZStack {
+                Color.skyBlue
+                Capsule().fill(Color.skyLight).frame(width: 90, height: 32)
+                    .position(x: size.width * 0.8, y: size.height * 0.15)
+                Capsule().fill(Color.skyLight).frame(width: 60, height: 22)
+                    .position(x: size.width * 0.16, y: size.height * 0.25)
+                Circle().fill(Color.cloud).frame(width: 190, height: 190)
+                    .position(x: size.width * 0.04, y: size.height * 0.53)
+                Circle().fill(Color.cloud).frame(width: 150, height: 150)
+                    .position(x: size.width * 0.98, y: size.height * 0.55)
+                Ellipse().fill(Color.blueDark)
+                    .frame(width: size.width * 1.7, height: size.height)
+                    .position(x: size.width / 2, y: size.height * 1.02)
+                Circle().fill(Color.white)
+                    .frame(width: 210, height: 210)
+                    .position(x: size.width / 2, y: size.height * 0.34)
+                Image(DuelLeagueLook.object(for: league?.position ?? 1))
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 136, height: 136)
+                    .position(x: size.width / 2, y: size.height * 0.34)
+            }
+        }
+        .clipped()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
+}
+
+/// The ground of the screens where two readers face each other: the opponent in the blue sky,
+/// the player on the white page.
+struct DuelFacingGround: View {
+    var body: some View {
+        GeometryReader { proxy in
+            let size = proxy.size
+            VStack(spacing: 0) {
+                ZStack {
+                    Color.skyBlue
+                    Capsule().fill(Color.skyLight).frame(width: 76, height: 28)
+                        .position(x: size.width - 70, y: size.height * 0.15)
+                    Capsule().fill(Color.skyLight).frame(width: 52, height: 20)
+                        .position(x: 46, y: size.height * 0.23)
+                    Circle().fill(Color.cloud).frame(width: 130, height: 130)
+                        .position(x: 12, y: size.height * 0.52)
+                    Circle().fill(Color.cloud).frame(width: 120, height: 120)
+                        .position(x: size.width - 14, y: size.height * 0.52)
+                }
+                .frame(height: size.height * 0.52)
+                .clipShape(ArcBottom(rise: 34))
+                Color.white
+            }
+        }
+        .background(Color.white)
+        .ignoresSafeArea()
+        .accessibilityHidden(true)
     }
 }
 
@@ -234,7 +308,7 @@ struct DuelLeagueBackdrop: View {
 struct DuelProgressBar: View {
     let progress: Double
     var tint: Color = DuelPalette.saffron
-    var track: Color = Color.white.opacity(0.28)
+    var track: Color = Color.line
     var height: CGFloat = 10
 
     var body: some View {
@@ -377,30 +451,14 @@ enum DuelImageTrimmer {
 
 // MARK: - Boutons
 
-/// Le grand bouton des duels : le CTA plein du style « Elevate arrondi » (rectangle arrondi
-/// bleu, texte blanc, pression élastique). Il ne vibre pas de lui-même : chaque appel choisit sa
-/// vibration (`DuelHaptics`), plus appuyée pour lancer une partie.
+/// The main button of the duels: the app's own (`ChunkyStyle`), a pill on its darker lip. It
+/// does not vibrate by itself: each call picks its haptic (`DuelHaptics`).
 struct DuelPlayButtonStyle: ButtonStyle {
     var fill: Color = DS.accent
-    /// Gardé pour les appels existants : le style arrondi n'a plus de tranche sous le bouton.
-    var edge: Color = .clear
+    var edge: Color = .blueDark
     var foreground: Color = .white
 
     func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .font(DS.sans(.headline, .semibold))
-            .foregroundStyle(foreground)
-            .lineLimit(2)
-            .minimumScaleFactor(0.8)
-            .multilineTextAlignment(.center)
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 17)
-            .padding(.horizontal, 12)
-            .background(
-                RoundedRectangle(cornerRadius: DS.Radius.control, style: .continuous).fill(fill)
-            )
-            .opacity(configuration.isPressed ? 0.9 : 1)
-            .scaleEffect(configuration.isPressed ? 0.96 : 1)
-            .animation(DS.Motion.press, value: configuration.isPressed)
+        ChunkyStyle(fill: fill, shadow: edge, text: foreground).makeBody(configuration: configuration)
     }
 }

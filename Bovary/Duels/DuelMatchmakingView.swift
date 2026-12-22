@@ -6,6 +6,8 @@ struct DuelMatchmakingView: View {
     @Environment(LanguageManager.self) private var languageManager
     let player: DuelPlayerIdentity
     let league: DuelLeague?
+    /// A made-up match for CI's pictures: no call to the server, and the countdown waits.
+    var sample: DuelMatch? = nil
     let onReady: (DuelMatch) -> Void
     let onCancel: () -> Void
 
@@ -25,7 +27,7 @@ struct DuelMatchmakingView: View {
 
     var body: some View {
         ZStack {
-            DS.canvas.ignoresSafeArea()
+            DuelFacingGround()
 
             VStack(spacing: 0) {
                 HStack {
@@ -44,9 +46,9 @@ struct DuelMatchmakingView: View {
                     VStack(spacing: 4) {
                         if league != nil {
                             Text(DuelFormat.leagueName(league, language: languageManager.current).uppercased(with: Translations.locale))
-                                .font(.jakarta(size: 12, weight: .heavy))
+                                .font(.figtree(12, .bold))
                                 .scriptTracking(1)
-                                .foregroundStyle(DS.accent)
+                                .foregroundStyle(.white)
                                 .lineLimit(1)
                                 .minimumScaleFactor(0.7)
                         }
@@ -65,27 +67,31 @@ struct DuelMatchmakingView: View {
                         }
                         .padding(.horizontal, 10)
                         .padding(.vertical, 4)
-                        .background(Capsule().fill(topic.tint))
+                        .background(Capsule().fill(Color.white))
                     }
                     .padding(.horizontal, 56)
                 }
                 .padding(.horizontal, 24)
                 .padding(.top, 8)
 
-                Spacer(minLength: 12)
-
-                opponentSlot
-                    .offset(y: appeared ? 0 : -40)
-                    .opacity(appeared ? 1 : 0)
-
-                versusBadge
-                    .padding(.vertical, 26)
-
-                playerCard
-                    .offset(y: appeared ? 0 : 40)
-                    .opacity(appeared ? 1 : 0)
-
-                Spacer(minLength: 12)
+                // The opponent in the sky, the badge on the horizon, the player below it.
+                GeometryReader { proxy in
+                    let horizon = proxy.size.height * 0.46
+                    ZStack(alignment: .top) {
+                        opponentSlot
+                            .offset(y: appeared ? 0 : -40)
+                            .opacity(appeared ? 1 : 0)
+                            .frame(height: max(horizon - 38, 0))
+                        versusBadge
+                            .position(x: proxy.size.width / 2, y: horizon)
+                        playerCard
+                            .offset(y: appeared ? 0 : 40)
+                            .opacity(appeared ? 1 : 0)
+                            .frame(height: max(proxy.size.height - horizon - 46, 0))
+                            .offset(y: horizon + 46)
+                    }
+                    .frame(maxWidth: .infinity)
+                }
 
                 footer
                     .padding(.horizontal, 24)
@@ -106,7 +112,7 @@ struct DuelMatchmakingView: View {
         VStack(spacing: 12) {
             ZStack {
                 if step == .searching {
-                    DuelSearchRadar(color: DS.accent, size: 104)
+                    DuelSearchRadar(color: .white, size: 104)
                         .transition(.opacity)
                 }
                 if let opponent = match?.opponent, step == .found {
@@ -125,27 +131,27 @@ struct DuelMatchmakingView: View {
                     HStack(spacing: 6) {
                         Text("@\(opponent.handle)")
                             .font(DS.title(.title3, .bold))
-                            .foregroundStyle(DS.ink)
+                            .foregroundStyle(.white)
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
                         Text(opponent.flag)
                             .font(.system(size: 20))
                     }
-                    DuelTrophyCount(value: opponent.trophies, size: 15, color: DS.inkSecondary)
+                    DuelTrophyCount(value: opponent.trophies, size: 15, color: .white)
                 }
                 .transition(.move(edge: .top).combined(with: .opacity))
             } else {
                 VStack(spacing: 6) {
                     Text(languageManager.text(step == .failed ? "duel.match.failed.title" : "duel.match.searching"))
                         .font(DS.title(.title3, .bold))
-                        .foregroundStyle(DS.ink)
+                        .foregroundStyle(.white)
                         .multilineTextAlignment(.center)
                     Text(languageManager.text(step == .failed ? "duel.match.failed.body" : "duel.match.searching.body"))
                         .font(DS.sans(.subheadline, .medium))
-                        .foregroundStyle(DS.inkSecondary)
+                        .foregroundStyle(Color.white.opacity(0.9))
                         .multilineTextAlignment(.center)
                     if step == .searching {
-                        DuelWaitingDots(color: DS.accent)
+                        DuelWaitingDots(color: .white)
                             .padding(.top, 8)
                     }
                 }
@@ -216,7 +222,11 @@ struct DuelMatchmakingView: View {
 
         let fetched: DuelMatch
         do {
-            fetched = try await startMatch()
+            if let sample {
+                fetched = sample
+            } else {
+                fetched = try await startMatch()
+            }
         } catch {
             shuffler.cancel()
             withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { step = .failed }
@@ -240,7 +250,7 @@ struct DuelMatchmakingView: View {
         }
         DuelHaptics.opponentFound()
         try? await Task.sleep(for: .seconds(1.7))
-        guard !Task.isCancelled else { return }
+        guard !Task.isCancelled, sample == nil else { return }
 
         for value in [3, 2, 1] {
             withAnimation(.spring(response: 0.3, dampingFraction: 0.55)) { countdown = value }

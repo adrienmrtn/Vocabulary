@@ -10,6 +10,8 @@ struct DuelsHomeView: View {
     /// L'onglet est celui affiché. Il reste en vie quand on en change (une partie en cours ne
     /// doit pas se fermer) : c'est donc ce signal, et non `onAppear`, qui rafraîchit la page.
     var isActive: Bool = true
+    /// A made-up page for CI's pictures.
+    var sample: DuelHome? = nil
 
     @State private var service = DuelService.shared
     @State private var social = SocialService.shared
@@ -57,9 +59,10 @@ struct DuelsHomeView: View {
     var body: some View {
         NavigationStack {
             Group {
-                if auth.isBootstrapping && !auth.isSignedIn {
-                    ProgressView()
-                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                if let sample {
+                    content(sample)
+                } else if auth.isBootstrapping && !auth.isSignedIn {
+                    loading
                 } else if !auth.isSignedIn {
                     signInPrompt
                 } else if let home = service.home {
@@ -67,8 +70,7 @@ struct DuelsHomeView: View {
                 } else if service.homeFailed {
                     failed
                 } else {
-                    ProgressView()
-                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    loading
                 }
             }
             .background(DS.canvas.ignoresSafeArea())
@@ -144,6 +146,7 @@ struct DuelsHomeView: View {
     }
 
     private func refresh() async {
+        guard sample == nil else { return }
         readAdvice()
         if !auth.isSignedIn {
             await AuthService.shared.ensureSignedIn()
@@ -326,33 +329,8 @@ struct DuelsHomeView: View {
         return Button {
             showLeagues = true
         } label: {
-            ZStack(alignment: .bottomLeading) {
-                DuelLeagueBackdrop(league: league)
-                LinearGradient(
-                    colors: [DuelTheme.scrim.opacity(0.32), DuelTheme.scrim.opacity(0.5), DuelTheme.scrim.opacity(0.82)],
-                    startPoint: .top,
-                    endPoint: .bottom
-                )
-                heroLabels(league: league, next: next, trophies: trophies, progress: progress, gained: gained)
-                    .padding(.horizontal, 16)
-                    .padding(.bottom, 14)
-            }
-            .frame(height: 210)
-            .frame(maxWidth: .infinity)
-            .clipShape(RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous))
-            .overlay(alignment: .topTrailing) {
-                HStack(spacing: 4) {
-                    Text(languageManager.text("duel.league.all"))
-                    Image(systemName: "chevron.forward")
-                        .font(.system(size: 10, weight: .heavy))
-                }
-                .font(.jakarta(size: 12, weight: .bold))
-                .foregroundStyle(.white)
-                .padding(.horizontal, 10)
-                .padding(.vertical, 6)
-                .background(Capsule().fill(Color.white.opacity(0.2)))
-                .padding(12)
-            }
+            heroLabels(league: league, next: next, trophies: trophies, progress: progress, gained: gained)
+                .dsCard(padding: 16)
             .overlay(
                 RoundedRectangle(cornerRadius: DS.Radius.card, style: .continuous)
                     .strokeBorder(DuelPalette.saffron, lineWidth: 3)
@@ -363,54 +341,65 @@ struct DuelsHomeView: View {
         .buttonStyle(PressableStyle(scale: 0.98))
     }
 
-    /// Le texte posé en bas de la carte de ligue.
+    /// The league card: its object, its name, the trophies and the way to the next one.
     private func heroLabels(league: DuelLeague?, next: DuelLeague?, trophies: Int, progress: Double, gained: Int) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(String(format: languageManager.text("duel.league.position"), league?.position ?? 1).uppercased(with: Translations.locale))
-                .font(.jakarta(size: 12, weight: .heavy))
-                .scriptTracking(0.8)
-                .foregroundStyle(.white)
-            Text(DuelFormat.leagueName(league, language: languageManager.current))
-                .font(.jakarta(size: 24, weight: .heavy))
-                .foregroundStyle(.white)
-                .lineLimit(1)
-                .minimumScaleFactor(0.6)
-            // Les trophées du joueur à gauche, le seuil de la ligue suivante à droite.
-            HStack(spacing: 8) {
-                DuelTrophyCount(value: trophies, size: 14, color: .white)
-                if showGainChip, gained > 0 {
-                    Text("+\(gained)")
-                        .font(.jakarta(size: 13, weight: .heavy))
-                        .monospacedDigit()
-                        .foregroundStyle(DuelPalette.night)
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, 2)
-                        .background(Capsule().fill(DuelPalette.saffron))
-                        .transition(.scale(scale: 0.3).combined(with: .opacity))
-                }
-                Spacer(minLength: 0)
-                if let next {
-                    DuelTrophyCount(value: next.minTrophies, size: 13, color: .white)
-                }
-            }
-            DuelProgressBar(progress: progress, height: 8)
-            Group {
-                if let next {
-                    Text(String(
-                        format: languageManager.text("duel.league.toNext"),
-                        max(next.minTrophies - trophies, 0),
-                        DuelFormat.leagueName(next, language: languageManager.current)
-                    ))
-                } else {
-                    Text(languageManager.text("duel.league.top"))
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(spacing: 14) {
+                DuelLeagueBadge(position: league?.position ?? 1, size: 84)
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(spacing: 4) {
+                        Text(String(format: languageManager.text("duel.league.position"), league?.position ?? 1).uppercased(with: Translations.locale))
+                            .font(.figtree(12, .bold))
+                            .scriptTracking(0.8)
+                            .foregroundStyle(DS.accent)
+                        Spacer(minLength: 4)
+                        Image(systemName: "chevron.forward")
+                            .font(.system(size: 13, weight: .bold))
+                            .foregroundStyle(DS.inkTertiary)
+                    }
+                    Text(DuelFormat.leagueName(league, language: languageManager.current))
+                        .font(.slab(24))
+                        .foregroundStyle(DS.ink)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.7)
+                        .multilineTextAlignment(.leading)
+                    HStack(spacing: 8) {
+                        DuelTrophyCount(value: trophies, size: 16)
+                        if showGainChip, gained > 0 {
+                            Text("+\(gained)")
+                                .font(.figtree(13, .bold))
+                                .monospacedDigit()
+                                .foregroundStyle(DuelPalette.night)
+                                .padding(.horizontal, 8)
+                                .padding(.vertical, 2)
+                                .background(Capsule().fill(DuelPalette.saffron))
+                                .transition(.scale(scale: 0.3).combined(with: .opacity))
+                        }
+                    }
                 }
             }
-            .font(.jakarta(size: 13, weight: .medium))
-            .foregroundStyle(DuelTheme.onArtSecondary)
-            .lineLimit(2)
-            .minimumScaleFactor(0.8)
-            .frame(maxWidth: .infinity, alignment: .leading)
+            VStack(alignment: .leading, spacing: 8) {
+                DuelProgressBar(progress: progress, height: 12)
+                Group {
+                    if let next {
+                        Text(String(
+                            format: languageManager.text("duel.league.toNext"),
+                            max(next.minTrophies - trophies, 0),
+                            DuelFormat.leagueName(next, language: languageManager.current)
+                        ))
+                    } else {
+                        Text(languageManager.text("duel.league.top"))
+                    }
+                }
+                .font(.figtree(13, .medium))
+                .foregroundStyle(DS.inkSecondary)
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
+            }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
+        .accessibilityHint(Text(languageManager.text("duel.league.all")))
     }
 
     private var playButton: some View {
@@ -494,13 +483,13 @@ struct DuelsHomeView: View {
                 Rectangle().fill(DS.hairline).frame(height: 1)
 
                 HStack(alignment: .top, spacing: 6) {
-                    statCell(systemImage: "flame", tint: DuelPalette.saffron, label: "duel.stats.streak") {
+                    statCell(art: "obj_flame", label: "duel.stats.streak") {
                         DSCountUp(value: profile.winStreak, duration: 0.6, font: Self.statValueFont, color: DS.ink, haptics: false)
                     }
-                    statCell(systemImage: "bolt", tint: DS.accent, label: "duel.stats.bestStreak") {
+                    statCell(art: "bonus_boost", label: "duel.stats.bestStreak") {
                         DSCountUp(value: profile.bestWinStreak, duration: 0.6, font: Self.statValueFont, color: DS.ink, haptics: false)
                     }
-                    statCell(systemImage: "trophy", tint: DuelPalette.saffron, label: "duel.stats.best") {
+                    statCell(art: "obj_trophy", label: "duel.stats.best") {
                         Text(profile.bestTrophies.formatted(language: languageManager.current))
                             .font(Self.statValueFont)
                             .monospacedDigit()
@@ -617,16 +606,15 @@ struct DuelsHomeView: View {
 
     /// Une case du bas de la carte : le pictogramme, la valeur, puis son libellé.
     private func statCell<Value: View>(
-        systemImage: String,
-        tint: Color,
+        art: String,
         label: String,
         @ViewBuilder value: () -> Value
     ) -> some View {
         VStack(spacing: 3) {
-            Image(systemName: systemImage)
-                .font(.system(size: 16, weight: .semibold))
-                .foregroundStyle(tint)
-                .frame(height: 20)
+            Image(art)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 28, height: 28)
             value()
             Text(languageManager.text(label))
                 .font(.jakarta(size: 11, weight: .regular))
@@ -702,9 +690,9 @@ struct DuelsHomeView: View {
                 } label: {
                     Image(systemName: "bolt.fill")
                         .font(.system(size: 15, weight: .heavy))
-                        .foregroundStyle(DuelPalette.night)
+                        .foregroundStyle(.white)
                         .frame(width: 44, height: 44)
-                        .background(Circle().fill(DuelPalette.saffron))
+                        .background(Circle().fill(DS.accent))
                 }
                 // Le lancement du défi vibre déjà (`DuelHaptics.countdown`).
                 .buttonStyle(PressableStyle(scale: 0.92, haptic: false))
@@ -819,9 +807,18 @@ struct DuelsHomeView: View {
 
     // MARK: - Sans compte, sans réseau
 
+    /// While the server answers: Emma, and nothing that looks broken.
+    private var loading: some View {
+        VStack(spacing: 18) {
+            MascotDisc(pose: "wave", size: 170)
+            DuelWaitingDots(color: DS.accent)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
     private var failed: some View {
         VStack(spacing: 14) {
-            Mascot(size: 96, pose: "think")
+            MascotDisc(pose: "think", size: 170)
             Text(languageManager.text("duel.load.failed"))
                 .font(DS.sans(.body, .medium))
                 .foregroundStyle(DS.inkSecondary)
@@ -849,7 +846,7 @@ struct DuelsHomeView: View {
     /// trophies and opponents on the server, so they need one. Apple or Google, right here.
     private var signInPrompt: some View {
         VStack(spacing: 14) {
-            Mascot(size: 104, pose: "wave")
+            MascotDisc(pose: "wave", size: 180)
             Text(languageManager.text("duel.signin.title"))
                 .font(DS.title(.title3, .bold))
                 .foregroundStyle(DS.ink)

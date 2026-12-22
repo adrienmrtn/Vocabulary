@@ -140,20 +140,24 @@ struct DuelVersusBadge: View {
     var body: some View {
         ZStack {
             Circle()
-                .fill(muted ? DS.hairline : DS.accent)
+                .fill(muted ? DS.inkTertiary : Color(hex: 0xC98900))
+                .frame(width: size, height: size)
+                .offset(y: 5)
+            Circle()
+                .fill(muted ? DS.hairline : Color.sunYellow)
                 .frame(width: size, height: size)
             if let number {
                 Text("\(number)")
                     .font(.jakarta(size: counting ? size * 0.5 : size * 0.42, weight: .heavy))
                     .monospacedDigit()
-                    .foregroundStyle(.white)
+                    .foregroundStyle(DS.ink)
                     .contentTransition(.numericText(countsDown: true))
                     .id(counting ? number : -1)
                     .transition(.scale(scale: 2.2).combined(with: .opacity))
             } else {
                 Text("VS")
-                    .font(.jakarta(size: size * 0.32, weight: .heavy))
-                    .foregroundStyle(muted ? DS.inkSecondary : .white)
+                    .font(.slab(size * 0.34, .heavy))
+                    .foregroundStyle(muted ? DS.inkSecondary : DS.ink)
                     .transition(.scale(scale: 0.5).combined(with: .opacity))
             }
         }
@@ -171,6 +175,8 @@ struct DuelVersusCard: View {
     var ring: Color = DS.accent
     /// Pastille verte « en ligne » sur l'avatar.
     var online: Bool = false
+    /// The card stands on the blue sky: white letters.
+    var onSky: Bool = false
 
     var body: some View {
         VStack(spacing: 12) {
@@ -185,7 +191,7 @@ struct DuelVersusCard: View {
                 HStack(spacing: 6) {
                     Text("@\(handle)")
                         .font(DS.title(.title3, .bold))
-                        .foregroundStyle(DS.ink)
+                        .foregroundStyle(onSky ? Color.white : DS.ink)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
                     if !suffix.isEmpty {
@@ -193,7 +199,7 @@ struct DuelVersusCard: View {
                     }
                 }
                 if let trophies {
-                    DuelTrophyCount(value: trophies, size: 15, color: DS.inkSecondary)
+                    DuelTrophyCount(value: trophies, size: 15, color: onSky ? .white : DS.inkSecondary)
                 }
             }
         }
@@ -203,14 +209,14 @@ struct DuelVersusCard: View {
 
 // MARK: - Titres de section
 
-/// Sur-titre de section des pages de duel : petites capitales espacées, grises.
+/// The title of a section of the duel pages, in the app's page-title face.
 struct DuelSectionTitle: View {
     let text: String
 
     var body: some View {
-        Text(text.uppercased(with: Translations.locale))
-            .font(.jakarta(size: 12, weight: .heavy))
-            .scriptTracking(0.8)
-            .foregroundStyle(DS.inkSecondary)
+        Text(text)
+            .font(.slab(20))
+            .foregroundStyle(DS.ink)
+            .accessibilityAddTraits(.isHeader)
     }
 }

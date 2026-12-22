@@ -183,6 +183,21 @@ struct MainTabView: View {
             if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) ?? LessonCatalog.all.dropFirst().first {
                 LessonView(lesson: lesson, openAll: true)
             }
+        case "duelhome": DuelsHomeView(sample: DuelSamples.home)
+        case "duelroad": DuelLeagueRoadView(home: DuelSamples.home)
+        case "duelleague":
+            DuelLeaguePreview(league: DuelSamples.leagues[3], reached: true,
+                              standing: DuelLeagueStanding(trophies: DuelSamples.trophies, progress: 0.5, next: DuelSamples.leagues[4]))
+        case "duelsubject": DuelSubjectPickView(onPlay: { _ in }, onCancel: {})
+        case "duelmatch":
+            DuelMatchmakingView(player: DuelSamples.player, league: DuelSamples.leagues[3], sample: DuelSamples.match,
+                                onReady: { _ in }, onCancel: {})
+        case "duelgame":
+            DuelGameView(model: DuelGameModel(match: DuelSamples.match), player: DuelSamples.player, onFinished: {}, onAbandon: {})
+        case "duelresult":
+            DuelResultView(summary: DuelSamples.summary, player: DuelSamples.player, home: DuelSamples.home,
+                           result: DuelSamples.result, resultFailed: false, onRetrySend: {}, onPlayAgain: {}, onDone: {})
+        case "duelpromotion": DuelPromotionView(league: DuelSamples.leagues[4], onContinue: {})
         case "trialthanks": TrialFlow(onFinish: {}, start: .thanks)
         case "trialready": TrialFlow(onFinish: {}, start: .ready)
         case "trialreminder": TrialFlow(onFinish: {}, start: .reminder)
