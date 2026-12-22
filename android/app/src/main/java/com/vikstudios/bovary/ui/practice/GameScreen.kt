@@ -1,298 +1,270 @@
 package com.vikstudios.bovary.ui.practice
 
-import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material.icons.filled.Cancel
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material.icons.filled.Bolt
+import androidx.compose.material.icons.filled.EmojiEvents
+import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableDoubleStateOf
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableLongStateOf
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.vikstudios.bovary.analytics.Analytics
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.GameMode
-import com.vikstudios.bovary.data.LevelKind
-import com.vikstudios.bovary.data.LevelQuestion
-import com.vikstudios.bovary.data.LevelQuestions
-import com.vikstudios.bovary.data.ReviewStore
 import com.vikstudios.bovary.data.Topic
-import com.vikstudios.bovary.data.Word
+import com.vikstudios.bovary.data.Translations
+import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.data.trCapitals
 import com.vikstudios.bovary.ui.Haptics
+import com.vikstudios.bovary.ui.LocalInSheet
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.ScreenFrame
-import com.vikstudios.bovary.ui.Speaker
-import com.vikstudios.bovary.ui.components.CardLabel
-import com.vikstudios.bovary.ui.components.ChoicePill
-import com.vikstudios.bovary.ui.components.PrimaryButton
-import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.LockedTopicNotice
+import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.card
+import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
-import com.vikstudios.bovary.ui.serif
+import com.vikstudios.bovary.ui.slab
+import com.vikstudios.bovary.ui.tracked
+import java.text.NumberFormat
+import java.util.Locale
 import kotlin.math.ceil
-import kotlin.math.max
-import kotlin.math.min
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
 
+private enum class GamePage { WAITING, EMPTY, PLAY, RESULT }
+
+/** A game, an exercise, the challenge of the day or a review, from its first question to its result. */
 @Composable
 fun GameScreen(modeId: String, title: String, poolLemmas: List<String>?, topicSlug: String?) {
-    val mode = GameMode.of(modeId)
-    val pool = remember(poolLemmas) { poolLemmas?.mapNotNull { Catalog.word(it) } }
     val topic = topicSlug?.let { slug -> Topic.all.firstOrNull { it.slug == slug } }
-    val locked = topic?.isLocked(Subscriptions.isPremium) == true
-    // The mode's number of questions, never more than there are words to ask.
-    val questionLimit = mode.questionLimit?.let { min(it, (pool ?: Catalog.all).size) }
-    val scope = rememberCoroutineScope()
-
-    var question by remember { mutableStateOf<LevelQuestion?>(null) }
-    var queue by remember { mutableStateOf<List<Word>>(emptyList()) }
-    var asked by remember { mutableIntStateOf(0) }
-    var correct by remember { mutableIntStateOf(0) }
-    var picked by remember { mutableStateOf<String?>(null) }
-    var elapsed by remember { mutableDoubleStateOf(0.0) }
-    var finished by remember { mutableStateOf(false) }
-    var best by remember { mutableIntStateOf(0) }
-    // When the question on screen appeared, for the time taken to answer.
-    var askedAt by remember { mutableLongStateOf(0L) }
-
-    fun finish() {
-        if (finished) return
-        Analytics.track("game_finished", mapOf(
-            "mode" to mode.id, "topic" to title, "asked" to asked, "correct_count" to correct,
-            "seconds" to elapsed.toInt(), "best" to best, "new_best" to (correct > best),
-        ))
-        ReviewStore.saveBest(correct, mode.id)
-        best = max(best, correct)
-        finished = true
-        Haptics.success()
+    if (topic?.isLocked(Subscriptions.isPremium) == true) {
+        // Nothing starts on a topic kept for subscribers; the game begins once they subscribe from here.
+        ScreenFrame(title) { LockedTopicNotice() }
+        return
     }
-
-    fun next() {
-        if (questionLimit != null && asked >= questionLimit) {
-            finish()
-            return
-        }
-        if (queue.isEmpty()) queue = ReviewStore.pick(40, pool)
-        val word = queue.firstOrNull() ?: run { finish(); return }
-        queue = queue.drop(1)
-        val made = LevelQuestions.make(mode.kinds.filterNot { it.isQuote || it == LevelKind.MATCH }.ifEmpty { listOf(LevelKind.RIDDLE) }.random(), word, 4)
-        picked = null
-        askedAt = System.currentTimeMillis()
-        question = made
-        if (made.kind == LevelKind.LISTEN) Speaker.say(word.text)
+    val session = remember {
+        GameSession(GameMode.of(modeId), title.takeIf { poolLemmas != null }, poolLemmas?.mapNotNull { Catalog.word(it) })
     }
+    LaunchedEffect(Unit) { session.start() }
+    DisposableEffect(Unit) { onDispose { session.leave() } }
+    LaunchedEffect(session.finished) { if (session.finished) Haptics.success() }
 
-    fun start() {
-        // Nothing starts on a locked topic, or without a question to ask.
-        if (locked || !GameMode.canPlay(pool)) return
-        asked = 0
-        correct = 0
-        elapsed = 0.0
-        picked = null
-        finished = false
-        best = ReviewStore.best(mode.id)
-        queue = ReviewStore.pick(40, pool)
-        Analytics.track("game_started", mapOf("mode" to mode.id, "topic" to title, "pool" to pool?.size, "best" to best))
-        next()
+    val turn = session.turn
+    LaunchedEffect(turn?.question?.serial, turn?.picked) {
+        if (turn?.picked == null) return@LaunchedEffect
+        delay(session.pause)
+        session.settle()
     }
-
-    fun choose(option: String) {
-        val current = question ?: return
-        if (picked != null || finished) return
-        picked = option
-        asked++
-        val right = option == current.answer
-        current.word?.let { ReviewStore.record(it.text, right) }
-        Analytics.track("game_answer", mapOf(
-            "mode" to mode.id, "kind" to current.kind.id, "lemma" to current.subject,
-            "correct" to right, "ms" to (System.currentTimeMillis() - askedAt), "number" to asked,
-            "level" to current.word?.level,
-        ))
-        if (right) {
-            correct++
-            Haptics.success()
-        } else {
-            Haptics.error()
-        }
-        scope.launch {
-            delay(if (mode == GameMode.RUSH) 350 else 700)
-            if (finished) return@launch
-            if (!right && mode == GameMode.PERFECTION) finish() else next()
-        }
-    }
-
-    // Left in the middle of a game.
-    DisposableEffect(Unit) {
-        onDispose {
-            if (!finished && question != null) {
-                Analytics.track("game_abandoned", mapOf(
-                    "mode" to mode.id, "topic" to title, "asked" to asked, "correct_count" to correct,
-                    "seconds" to elapsed.toInt(),
-                ))
+    // The clock stops while an answer is read, and while the app is in the background.
+    val lifecycle = LocalLifecycleOwner.current
+    LaunchedEffect(session.ticking) {
+        if (!session.ticking) return@LaunchedEffect
+        lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            var last = System.nanoTime()
+            while (true) {
+                delay(100)
+                val now = System.nanoTime()
+                session.tick((now - last) / 1e9)
+                last = now
             }
         }
     }
-    // Started on arrival, or once the member subscribes from the locked screen.
-    LaunchedEffect(locked) { if (question == null && !finished) start() }
-    LaunchedEffect(question != null, finished, locked) {
-        while (!locked && !finished && question != null) {
-            delay(100)
-            elapsed += 0.1
-            if (mode.timeLimit != null && elapsed >= mode.timeLimit) finish()
+
+    val page = when {
+        !session.started -> GamePage.WAITING
+        !session.playable -> GamePage.EMPTY
+        session.finished -> GamePage.RESULT
+        else -> GamePage.PLAY
+    }
+    val top = if (LocalInSheet.current) Modifier else Modifier.statusBarsPadding()
+    Crossfade(page, Modifier.fillMaxSize().background(Palette.cream).then(top), tween(300), label = "game") { shown ->
+        when (shown) {
+            GamePage.WAITING -> {}
+            GamePage.EMPTY -> EmptyGame(session.mode)
+            GamePage.RESULT -> GameResults(session, title)
+            GamePage.PLAY -> Column {
+                GameBar(session, title)
+                if (turn != null) {
+                    QuizPager(turn, emmaHeight = 96.dp, onChoose = session::choose, onMatched = session::matched,
+                        onContinue = session::goOn)
+                }
+            }
         }
     }
+}
 
-    ScreenFrame(title) {
-        when {
-            locked -> LockedTopicNotice()
-            !GameMode.canPlay(pool) -> Text(tr("Nothing here yet"), style = serif(20, bold = false), color = Palette.muted,
-                textAlign = TextAlign.Center, modifier = Modifier.align(Alignment.Center).padding(horizontal = 32.dp))
-            finished -> Results(mode, correct, asked, elapsed, best, onAgain = { start() })
-            else -> question?.let { current ->
-                Column(Modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                    Status(mode, questionLimit, asked, correct, elapsed)
-                    AnimatedContent(current, transitionSpec = {
-                        (fadeIn(tween(300)) + slideInVertically(tween(300)) { it / 30 }) togetherWith fadeOut(tween(200))
-                    }, label = "question") { shown ->
-                        QuestionCard(shown, picked, ::choose)
+/** Nothing to ask: no word due, none missed, or none at all. */
+@Composable
+private fun EmptyGame(mode: GameMode) {
+    Column(Modifier.fillMaxSize()) {
+        Box(Modifier.padding(horizontal = 8.dp)) { CloseCross { Nav.back() } }
+        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(start = 28.dp, end = 28.dp, bottom = 80.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp, Alignment.CenterVertically)) {
+            FitImage(EmmaPose.KIND.art, Modifier.size(170.dp))
+            Text(tr(when (mode) {
+                GameMode.REVIEW -> "Nothing to review"
+                GameMode.MISSED -> "No missed words"
+                else -> "Nothing here yet"
+            }), style = slab(26), color = Palette.ink, textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+            val hint = when (mode) {
+                GameMode.MISSED -> "Every word you miss in a game, a level or a duel waits for you here, until you get it right."
+                GameMode.REVIEW -> "Read a few words and play a game: the ones you might forget will wait for you here."
+                else -> null
+            }
+            if (hint != null) Text(tr(hint), style = sans(16), color = Palette.muted, textAlign = TextAlign.Center)
+        }
+    }
+}
+
+/** The cross, the way done or the time left, the count, and the name of the game. */
+@Composable
+private fun GameBar(session: GameSession, title: String) {
+    val mode = session.mode
+    val hurry = mode.timeLimit != null && session.progress < 0.25f
+    Column(Modifier.padding(start = 8.dp, end = 16.dp, top = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            CloseCross { Nav.back() }
+            Box(Modifier.weight(1f).padding(start = 4.dp, end = 12.dp)) {
+                RoundBar(session.progress, SolidColor(if (hurry) Palette.coral else Palette.brandBlue))
+            }
+            Text(status(session), style = sans(15, FontWeight.Bold).copy(fontFeatureSettings = "tnum"), color = Palette.brandBlue,
+                maxLines = 1, modifier = Modifier.clip(CircleShape).background(Palette.blueTint)
+                    .padding(horizontal = 10.dp, vertical = 5.dp))
+        }
+        Row(Modifier.padding(start = 8.dp), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            FitImage(mode.art, Modifier.size(18.dp))
+            Text(trCapitals(title), style = sans(12, FontWeight.Bold).tracked(1.4), color = Palette.brandBlue, maxLines = 1,
+                overflow = TextOverflow.Ellipsis)
+        }
+    }
+}
+
+/** What is left or done: the time and the slips forgiven, the questions, or the right answers in a row. */
+private fun status(session: GameSession): String {
+    val time = session.mode.timeLimit
+    val limit = session.questionLimit
+    val left = time?.let { ceil((it - session.elapsed).coerceAtLeast(0.0)).toInt() }
+    return when {
+        left != null && session.mode == GameMode.WARMUP ->
+            clock(left * 1000L) + " · " + "♥".repeat((GameMode.WARMUP_SLIPS - session.slips).coerceAtLeast(0))
+        left != null -> "$left s"
+        limit != null -> "${minOf(session.asked + if (session.turn?.picked == null) 1 else 0, limit)}/$limit"
+        else -> "🔥 ${session.correct}"
+    }
+}
+
+@Composable
+private fun GameResults(session: GameSession, title: String) {
+    val mode = session.mode
+    // Read once: "Play again" empties the session while this page fades.
+    val correct = remember { session.correct }
+    val asked = remember { session.asked }
+    val line = remember {
+        when (mode) {
+            GameMode.SPRINT -> tr("right out of %@, in %@ seconds", "$asked", oneDecimal(session.elapsed, Translations.language.locale))
+            GameMode.RUSH -> tr("right answers in 60 seconds")
+            GameMode.PERFECTION -> tr("in a row before your first mistake")
+            GameMode.WARMUP -> tr("right answers, %@ slips", "${session.slips}")
+            else -> tr("right out of %@", "$asked")
+        }
+    }
+    val earned = remember { session.earned }
+    val best = remember { session.best }
+    val newBest = remember { session.newBest }
+    val lifeWon = remember { session.lifeWon }
+    val missed = remember { session.missed }
+    Column(Modifier.fillMaxSize()) {
+        Box(Modifier.fillMaxWidth().padding(horizontal = 8.dp)) {
+            Box(Modifier.align(Alignment.CenterEnd)) { CloseCross { Nav.back() } }
+        }
+        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
+            .padding(start = 20.dp, end = 20.dp, bottom = 20.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            EmmaOnDisc(if (correct > 0) EmmaPose.CHEER else EmmaPose.KIND, 190.dp, Palette.blueTint)
+            Column(Modifier.rise(0.1), horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(trCapitals(title), style = sans(13, FontWeight.Bold).tracked(1.6), color = Palette.brandBlue,
+                    textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
+                Column(Modifier.semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text("$correct", style = slab(72), color = Palette.ink)
+                    Text(line, style = sans(17, FontWeight.Medium), color = Palette.muted, textAlign = TextAlign.Center)
+                }
+                if (newBest) TagPill(tr("New record!"), Modifier.padding(top = 4.dp))
+                if (lifeWon) {
+                    Row(Modifier.padding(top = 4.dp).background(Palette.coral.copy(alpha = 0.1f), CircleShape).heightIn(min = 34.dp)
+                        .padding(horizontal = 14.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        FitImage("bonus_heart", Modifier.size(18.dp))
+                        Text(tr("+1 life for this review"), style = sans(15, FontWeight.Bold), color = Palette.ink)
                     }
                 }
             }
-        }
-    }
-}
-
-@Composable
-private fun Status(mode: GameMode, limit: Int?, asked: Int, correct: Int, elapsed: Double) {
-    val left = when {
-        limit != null -> "${min(asked + 1, limit)} / $limit"
-        mode == GameMode.RUSH -> tr("%@ correct", "$correct")
-        else -> tr("Streak %@", "$correct")
-    }
-    val right = when {
-        mode.timeLimit != null -> "${ceil(max(mode.timeLimit - elapsed, 0.0)).toInt()} s"
-        mode == GameMode.SPRINT -> tr("%@ s", "%.1f".format(java.util.Locale.ROOT, elapsed))
-        else -> ""
-    }
-    val progress = when {
-        mode.timeLimit != null -> (1 - elapsed / mode.timeLimit).coerceIn(0.0, 1.0)
-        limit != null && limit > 0 -> min(asked.toDouble() / limit, 1.0)
-        else -> (correct % 10) / 10.0
-    }
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Row {
-            Text(tr(left), style = sans(15, FontWeight.SemiBold), color = Palette.ink)
-            Spacer(Modifier.weight(1f))
-            Text(tr(right), style = sans(15, FontWeight.SemiBold), color = Palette.muted)
-        }
-        LinearProgressIndicator(progress = { progress.toFloat() }, color = Palette.brandBlue, trackColor = Palette.line,
-            drawStopIndicator = {}, modifier = Modifier.fillMaxWidth())
-    }
-}
-
-@Composable
-private fun QuestionCard(question: LevelQuestion, picked: String?, choose: (String) -> Unit) {
-    Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        CardLabel(question.kind.label, Modifier.padding(top = 12.dp))
-        if (question.kind == LevelKind.LISTEN) {
-            val label = tr("Play the word again")
-            Box(Modifier.padding(vertical = 12.dp).size(96.dp).clip(CircleShape).background(Palette.brandBlue)
-                .semantics { contentDescription = label }
-                .pressable { Haptics.tap(); Speaker.say(question.word?.text.orEmpty()) }, contentAlignment = Alignment.Center) {
-                Icon(Icons.AutoMirrored.Filled.VolumeUp, null, tint = Color.White, modifier = Modifier.size(40.dp))
+            Row(Modifier.rise(0.18), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                ResultStat("+$earned", "XP", Icons.Filled.Bolt, Palette.brandBlue, Modifier.weight(1f))
+                if (!mode.keepsOrder) ResultStat("$best", tr("Best"), Icons.Filled.EmojiEvents, Palette.amber, Modifier.weight(1f))
+                ResultStat("${UserStore.streak}", tr("Day streak"), Icons.Filled.LocalFireDepartment, Palette.coral, Modifier.weight(1f))
             }
-        } else {
-            Text(question.prompt, style = serif(if (question.kind == LevelKind.SYNONYM) 40 else 26), color = Palette.ink,
-                textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(bottom = 12.dp))
-        }
-        question.options.forEach { option ->
-            val isAnswer = option == question.answer
-            val fill = when {
-                picked == null -> Color.White
-                isAnswer -> Color(0xFFDDF3EC)
-                picked == option -> Color(0xFFFDE3E0)
-                else -> Color.White
-            }
-            val stroke = when {
-                picked == null -> Palette.line
-                isAnswer -> Palette.good
-                picked == option -> Palette.bad
-                else -> Palette.line
-            }
-            ChoicePill(option, Modifier.testTag("answer").pressable(enabled = picked == null) { choose(option) }, fill = fill, stroke = stroke) {
-                if (picked != null && isAnswer) {
-                    Icon(Icons.Filled.CheckCircle, null, tint = Palette.good)
-                } else if (picked == option) {
-                    Icon(Icons.Filled.Cancel, null, tint = Palette.bad)
+            if (missed.isNotEmpty()) {
+                Column(Modifier.rise(0.24).fillMaxWidth().card(20.dp).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(trCapitals("To review"), style = sans(12, FontWeight.Bold).tracked(1.4), color = Palette.muted)
+                    missed.forEach { word ->
+                        Column(Modifier.semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                            Text(word.text, style = sans(17, FontWeight.Bold), color = Palette.ink)
+                            Text(word.meaning, style = sans(14), color = Palette.muted, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        }
+                    }
+                    Text(tr("They'll come back in your reviews."), style = sans(13, FontWeight.Medium), color = Palette.brandBlue)
                 }
             }
         }
-    }
-}
-
-@Composable
-private fun Results(mode: GameMode, correct: Int, asked: Int, elapsed: Double, best: Int, onAgain: () -> Unit) {
-    val seconds = "%.1f".format(java.util.Locale.ROOT, elapsed)
-    val line = when (mode) {
-        GameMode.SPRINT -> tr("right out of %@, in %@ seconds", "$asked", seconds)
-        GameMode.RUSH -> tr("right answers in 60 seconds")
-        GameMode.PERFECTION -> tr("in a row before your first mistake")
-        else -> tr("right out of %@", "$asked")
-    }
-    Column(Modifier.fillMaxSize().padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 12.dp),
-        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Spacer(Modifier.weight(1f))
-        Text("$correct", style = serif(84), color = Palette.ink)
-        Text(line, style = serif(20, bold = false), color = Palette.ink, textAlign = TextAlign.Center)
-        Text(tr("Best: %@", "$best"), style = sans(15, FontWeight.SemiBold), color = Palette.muted)
-        Spacer(Modifier.weight(1f))
-        PrimaryButton("Play again", onClick = onAgain)
-        Box(Modifier.fillMaxWidth().height(48.dp).pressable { Nav.back() }, contentAlignment = Alignment.Center) {
-            Text(tr("Done"), style = sans(16, FontWeight.SemiBold), color = Palette.ink)
+        Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 8.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            if (mode == GameMode.DAILY) {
+                PrimaryButton("Done") { Nav.back() }
+                Text(tr("A new challenge tomorrow."), style = sans(14, FontWeight.Medium), color = Palette.muted,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(vertical = 10.dp))
+            } else {
+                PrimaryButton("Play again") { session.start() }
+                QuietButton("Done") { Nav.back() }
+            }
         }
     }
 }
+
+private fun oneDecimal(value: Double, locale: Locale): String =
+    NumberFormat.getNumberInstance(locale).apply { minimumFractionDigits = 1; maximumFractionDigits = 1 }.format(value)
