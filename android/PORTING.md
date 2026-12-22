@@ -20,7 +20,7 @@ Every placeholder (`Placeholder("...")`) has its final name, parameters and rout
 
 ## Navigation
 
-- Push: `Nav.push(Screen.Levels)`; back: `Nav.pop()`; tab: `Nav.openTab(Nav.DUELS)`.
+- Push: `Nav.push(Screen.Levels)`; back: `Nav.back()`; tab: `Nav.openTab(Nav.DUELS)`.
 - Sheet: `Nav.present(Sheet.GoalPicker)`; close: `Nav.dismiss(sheet)`. Full-screen ones (`Sheet.isFullScreen`) receive `onClose`, and the shell already gives them insets and system back. A sheet can present another over it, and `Nav.push` inside a sheet pushes in it.
 - Screens and sheets: see the sealed interfaces in `Navigation.kt`; routes in `Router.kt`.
 - Tab root: `TabColumn { ScreenHeader("Title", trailing = { }) ... }`. Pushed screen: `ScreenFrame(title, actions = { }) { }`. Settings-like page: `SimpleScreen(title) { Group("Heading") { Row_("Title") { } ; Line() } }` (F).
@@ -46,7 +46,7 @@ Every placeholder (`Placeholder("...")`) has its final name, parameters and rout
 ## Rules of the product
 
 - Subscriber: `Subscriptions.isPremium`. Gate an action: `withPremium("source") { }`. Topic: `openTopic(topic, destination)`. Offer: `Nav.present(Sheet.Offer(source = "..."))`.
-- The day's free answer: `if (FreeAllowance.mayOpenStory(id)) { FreeAllowance.openStory(id); ... } else Nav.present(Sheet.StoryGate(it))`. Feed pages: `FreeAllowance.reached(key)`, `FreeAllowance.open(keys)`, `FreeAllowance.untilMidnight()`.
+- The day's free answer: `if (FreeAllowance.mayOpenStory(id, Subscriptions.isPremium)) { FreeAllowance.openStory(id); ... } else Nav.present(Sheet.StoryGate(it))`. Feed pages: `FreeAllowance.reached(key)`, `FreeAllowance.open(keys)`, `FreeAllowance.untilMidnight()`.
 - Event: `Analytics.track("name", mapOf("key" to value))`, screen: `Analytics.screen("name")`; names as in Swift.
 - Stores: `UserStore`, `ReviewStore`, `MissedWords`, `Progression`, `StreakFreeze`, `DailyChallenge`, `Rewards`, `League`, `Lives`, `LevelStore` + `LevelQuestions`, `DrillQuestions`, `GameMode`, `LessonCatalog/Progress`, `ExpressionCatalog/Progress`, `CuriosityCatalog/Progress`, `QuoteBank`, `SpeechText`, `FeedFilter`. Their state is observable; they save themselves; most log their own events, so check before you log.
 - Database functions: `Backend.rpc(function, parameters)` gives JSON text, decode with `DuelJson`; call `DuelAccount.ensureSignedIn()` first. After a sign-out or an erased account, F calls `DuelService.clearLocalState()` as DuelsHomeView.swift does. Never call the server from a test.
