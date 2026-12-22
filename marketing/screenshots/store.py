@@ -150,6 +150,10 @@ def circle(color, size, x, y):
             f'left: {x}px; top: {y}px"></i>')
 
 
+ISLAND = '<i style="position: absolute; z-index: 20; left: 135px; top: 12px; width: 120px; height: 34px; border-radius: 17px; background: #000"></i>'
+ANDROID_CAMERA = '<i style="position: absolute; z-index: 20; left: 183px; top: 14px; width: 24px; height: 24px; border-radius: 12px; background: #000"></i>'
+
+
 def phone(inner, x=None, top=268, height=709, rot=0, rtl=False):
     """A phone showing a 390 x 844 screen, height pixels tall."""
     scale = height / 844
@@ -158,8 +162,7 @@ def phone(inner, x=None, top=268, height=709, rot=0, rtl=False):
     return (f'<div dir="{"rtl" if rtl else "ltr"}" style="position: absolute; left: {x:.0f}px; top: {top:.0f}px; width: 390px; height: 844px; '
             f'transform: scale({scale:.4f}) rotate({rot}deg); transform-origin: 0 0; border-radius: 52px; overflow: hidden; background: #fff; '
             f'box-shadow: 0 0 0 11px {INK}, 0 40px 70px rgba(0, 0, 0, .28)">'
-            f'<i style="position: absolute; z-index: 20; left: 135px; top: 12px; width: 120px; height: 34px; border-radius: 17px; '
-            f'background: #000"></i>{inner}</div>')
+            f'{ANDROID_CAMERA if "--play" in sys.argv else ISLAND}{inner}</div>')
 
 
 def headline(text, code, color=INK, accent=BLUE, limit=170):

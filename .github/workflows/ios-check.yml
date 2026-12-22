@@ -14,7 +14,7 @@ on:
         default: ""
 
 concurrency:
-  group: ios-check-${{ github.ref }}
+  group: ios-check-${{ github.ref }}-${{ inputs.only }}
   cancel-in-progress: true
 
 jobs:
@@ -200,30 +200,32 @@ jobs:
           WAIT=5 NAME=bravo_c shoot -screenshotScreen bravo
           NAME=expressiondemo_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen expressiondemo
           # The splash, caught while it shows, then the first onboarding page.
-          wanted onb || exit 0
-          xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
-          xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage fr
-          sleep 0.6
-          xcrun simctl io "$DEVICE" screenshot "shots/splash.png"
-          sleep 4
-          xcrun simctl io "$DEVICE" screenshot "shots/onboarding.png"
-          for n in splash onboarding; do
-            sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
-            emit "shots/$n.jpg"
-          done
-          # Every onboarding page, in English, opened directly.
-          for i in $(seq 1 45); do
+          if wanted onb; then
             xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
-            xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage en -onboardingStep $i
-            sleep 5
-            n=$(printf "onb_%02d" $i)
-            xcrun simctl io "$DEVICE" screenshot "shots/$n.png"
-            sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
-            emit "shots/$n.jpg"
-          done
+            xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage fr
+            sleep 0.6
+            xcrun simctl io "$DEVICE" screenshot "shots/splash.png"
+            sleep 4
+            xcrun simctl io "$DEVICE" screenshot "shots/onboarding.png"
+            for n in splash onboarding; do
+              sips -Z 900 -s format jpeg -s formatOptions 55 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+              emit "shots/$n.jpg"
+            done
+            # Every onboarding page, in English, opened directly.
+            for i in $(seq 1 45); do
+              xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
+              xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage en -onboardingStep $i
+              sleep 5
+              n=$(printf "onb_%02d" $i)
+              xcrun simctl io "$DEVICE" screenshot "shots/$n.png"
+              sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
+              emit "shots/$n.jpg"
+            done
+          fi
           # A few onboarding pages in eight languages.
           for L in he ar zh-Hans ko lv et lt bg; do
             for i in 2 3 6 7 13 18 22 23 25 27 30 32 40; do
+              wanted "onb_$L" || continue
               xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
               xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage $L -onboardingStep $i
               sleep 5

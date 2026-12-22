@@ -72,7 +72,6 @@
  },
  {
   "terms": [
-   "Rīdzenieka",
    "Rīdzenes"
   ],
   "title": "Rīdzene",
@@ -89,8 +88,8 @@
   "terms": [
    "Vidzemes",
    "Vidzeme",
-   "Vidzemi",
-   "Vidzemē"
+   "Vidzemē",
+   "Vidzemi"
   ],
   "title": "Vidzeme",
   "text": "Latvijas novads uz ziemeļiem un austrumiem no Rīgas. Vārds nozīmē „vidus zeme”. Te ir Gauja, Gaiziņkalns un Cēsis.",
@@ -143,8 +142,8 @@
  },
  {
   "terms": [
-   "lībiešu",
    "Lībieši",
+   "lībiešu",
    "Lībiešiem"
   ],
   "title": "Lībieši",
@@ -227,8 +226,8 @@
  },
  {
   "terms": [
-   "sakām",
-   "sakas"
+   "sakas",
+   "zirga sakām"
   ],
   "title": "Sakas",
   "text": "Polsterēts koka loks ap zirga kaklu, pie kura piesien ilksis. Ar sakām zirgs velk ar pleciem un var pavilkt daudz vairāk nekā ar siksnu ap krūtīm."
@@ -260,8 +259,8 @@
  },
  {
   "terms": [
-   "rija",
    "rijā",
+   "rija",
    "riju"
   ],
   "title": "Rija",
@@ -396,9 +395,10 @@
  },
  {
   "terms": [
+   "Mārtiņa Lutera",
    "Mārtiņš Luters",
-   "Luters",
    "Lutera",
+   "Luters",
    "Luteram"
   ],
   "title": "Mārtiņš Luters",
@@ -683,6 +683,7 @@
  },
  {
   "terms": [
+   "Hērakla",
    "Hēraklam",
    "Hērakls"
   ],
@@ -823,8 +824,7 @@
  },
  {
   "terms": [
-   "Svetonijs",
-   "Svētonijs"
+   "Svetonijs"
   ],
   "title": "Svetonijs",
   "text": "Romiešu vēsturnieks (ap 70–pēc 122). „Divpadsmit ķeizaru dzīvē” netrūkst ne valsts darbu, ne galma tenku."
@@ -1142,7 +1142,7 @@
  },
  {
   "terms": [
-   "ver"
+   "pavasaris ver"
   ],
   "title": "Ver",
   "text": "Latīņu „pavasaris”. No tā nāk arī itāliešu primavera un komponista Vivaldi slavenā koncerta nosaukums."
@@ -1280,7 +1280,7 @@
    "melnajā pirtī"
   ],
   "title": "Melnā pirts",
-  "text": "Pirts bez skursteņa. Dūmi piepilda telpu, un tikai tad, kad uguns izkurējusies, tos izvēdina un iet pērties. Siltums tajā ir īpaši maigs."
+  "text": "Pirts bez skursteņa. Dūmi piepilda telpu, un tikai tad, kad uguns izdegusi, tos izvēdina un iet pērties. Siltums tajā ir īpaši maigs."
  },
  {
   "terms": [
@@ -1308,8 +1308,8 @@
   "terms": [
    "drug"
   ],
-  "title": "Drugoj",
-  "text": "Krievu „cits”. Tā pati sakne saglabājusies arī poļu drugi, kas nozīmē „otrais”."
+  "title": "Drug un drugoj",
+  "text": "Krievu „draugs” un „cits” ir vienas saknes vārdi. Arī poļu drugi nozīmē „otrais”: draugs ir tas otrais, kurš iet blakus."
  },
  {
   "terms": [
@@ -1387,7 +1387,7 @@
  },
  {
   "terms": [
-   "Krievi gaida, kad uz kalna iesvilpsies vēzis"
+   "uz kalna iesvilpsies vēzis"
   ],
   "title": "Vēzis uz kalna",
   "text": "Krievu „nekad”: kogda rak na gore svistnet. Vēži svilpt neprot, un kalnā tie arī paši no sevis nekāpj."
@@ -1438,8 +1438,8 @@
  },
  {
   "terms": [
-   "viduslaiku",
    "viduslaikos",
+   "viduslaiku",
    "viduslaikiem"
   ],
   "title": "Viduslaiki",
@@ -1462,9 +1462,6 @@
  },
  {
   "terms": [
-   "mīkla",
-   "mīklu",
-   "mīklas",
    "mīklās"
   ],
   "title": "Mīkla",
@@ -1507,7 +1504,7 @@
  },
  {
   "terms": [
-   "saime"
+   "„saime”"
   ],
   "title": "Saime",
   "text": "Visi, kas dzīvoja un strādāja vienā sētā: saimnieki, bērni, kalpi un kalpones. Ēda pie viena galda, bet katrs savā vietā."
@@ -1550,7 +1547,7 @@
    "Cimze"
   ],
   "title": "Dāvids Cimze",
-  "text": "Mūziķis (1822–1872), Jāņa Cimzes brālis. Valkas skolotāju seminārā brāļi mācīja daudznacionālu paaudzi, no kuras izauga latviešu un igauņu kori."
+  "text": "Mūziķis (1822–1872), Jāņa Cimzes brālis. Abi strādāja Vidzemes skolotāju seminārā Valkā, no kura nāca daudzi latviešu un igauņu koru vadītāji."
  },
  {
   "terms": [
@@ -1585,19 +1582,19 @@
    "Aspazija"
   ],
   "title": "Aspazija",
-  "text": "Elza Rozenberga (1865–1943), dzejniece un dramaturģe, Raiņa dzīvesbiedre. Pēc lugas „Sidraba šķidrauts” 1905. gadā publika teātrī dziedāja revolūcijas dziesmas."
+  "text": "Elza Rozenberga (1865–1943), dzejniece un dramaturģe, Raiņa dzīvesbiedre. Viņas lugas „Sidraba šķidrauts” izrādes 1905. gadā kļuva par politisku notikumu."
  },
  {
   "terms": [
    "Emīls Dārziņš"
   ],
   "title": "Emīls Dārziņš",
-  "text": "Komponists (1875–1910). Daudz ko no saviem darbiem viņš pats iznīcināja. „Melanholisko valsi” no kolēģu pierakstiem atjaunoja pēc viņa nāves."
+  "text": "Komponists (1875–1910). Daudz ko no saviem darbiem viņš pats iznīcināja. „Melanholisko valsi” atjaunoja jau pēc viņa nāves."
  },
  {
   "terms": [
-   "Lāčplēša",
-   "Lāčplēsis"
+   "Lāčplēsis",
+   "Lāčplēša teiku"
   ],
   "title": "Lāčplēsis",
   "text": "Andreja Pumpura eposa (1888) varonis ar lāča ausīm un milzu spēku. Viņš cīnās ar Melno bruņinieku, un abi iegāžas Daugavā."
@@ -1680,7 +1677,7 @@
    "Podnieks"
   ],
   "title": "Juris Podnieks",
-  "text": "Kinorežisors (1950–1992). Filmējis Atmodu un karstos punktus Padomju Savienībā. Divi viņa operatori gāja bojā Bastejkalna apšaudē 1991. gada janvārī."
+  "text": "Kinorežisors (1950–1992). Filmējis Atmodu un karstos punktus Padomju Savienībā. Divus viņa operatorus nāvīgi ievainoja apšaudē pie Bastejkalna 1991. gada janvārī."
  },
  {
   "terms": [
@@ -2128,8 +2125,8 @@
   "terms": [
    "Atēnās",
    "Atēnu",
-   "Atēnas",
-   "Atēnām"
+   "Atēnām",
+   "Atēnas"
   ],
   "title": "Atēnas",
   "text": "Pilsētvalsts, kur 5. gadsimtā p. m. ē. radās demokrātija. Balsot gan drīkstēja tikai pieauguši brīvi vīrieši, ne sievietes, vergi vai ieceļotāji."
@@ -2527,7 +2524,7 @@
    "Tautas padome"
   ],
   "title": "Tautas padome",
-  "text": "Latviešu partiju pārstāvju sapulce, kas 1918. gada 18. novembrī pasludināja valsti. Sākumā tajā bija tikai 38 dalībnieki, jo laiks bija steidzīgs."
+  "text": "Latviešu partiju pārstāvju sapulce, kas 1918. gada 18. novembrī pasludināja valsti. Svinīgajā sēdē piedalījās tikai 38 tās locekļi."
  },
  {
   "terms": [
@@ -2565,5 +2562,797 @@
   ],
   "title": "Vaira Vīķe-Freiberga",
   "text": "Latvijas prezidente no 1999. līdz 2007. gadam, pirmā sieviete šajā amatā. Kanādā bija profesore un pētīja saules dainas."
+ },
+ {
+  "terms": [
+   "Lāčplēša dienā"
+  ],
+  "title": "Lāčplēša diena",
+  "text": "11. novembris, Latvijas brīvības cīnītāju piemiņas diena. 1919. gadā šajā dienā no Pārdaugavas padzina Bermonta karaspēku. Vakarā pie Rīgas pils mūra iededz tūkstošiem sveču."
+ },
+ {
+  "terms": [
+   "Virdžīnijā",
+   "Virdžīnija",
+   "Virdžīnijas"
+  ],
+  "title": "Virdžīnija",
+  "text": "Viena no trīspadsmit britu kolonijām, kas 1776. gadā pasludināja neatkarību. No tās nāca Vašingtons un Džefersons, un tās plantācijās strādāja vergi.",
+  "map": {
+   "lat": 37.5,
+   "lon": -78.5,
+   "radius_km": 200,
+   "span_km": 1800,
+   "label": "Virdžīnija"
+  }
+ },
+ {
+  "terms": [
+   "Manē"
+  ],
+  "title": "Eduārs Manē",
+  "text": "Franču gleznotājs (1832–1883), kura „Brokastis zaļumos” un „Olimpija” izraisīja skandālu. Jaunībā viņš bija jūrskolnieks un kuģoja līdz Brazīlijai."
+ },
+ {
+  "terms": [
+   "Pisarro"
+  ],
+  "title": "Kamils Pisarro",
+  "text": "Impresionists (1830–1903), dzimis Sentomasa salā Karību jūrā. Vienīgais, kurš piedalījās visās astoņās impresionistu izstādēs."
+ },
+ {
+  "terms": [
+   "Gūtmaņalas"
+  ],
+  "title": "Gūtmaņala",
+  "text": "Smilšakmens ala Gaujas krastā Siguldā, apmēram 19 metru dziļa. Viesi tās sienās uzrakstus iegriež jau kopš 17. gadsimta.",
+  "map": {
+   "lat": 57.18,
+   "lon": 24.85,
+   "radius_km": 0,
+   "span_km": 350,
+   "label": "Gūtmaņala"
+  }
+ },
+ {
+  "terms": [
+   "Scipions"
+  ],
+  "title": "Scipions",
+  "text": "Romas karavadonis (ap 236–183 p. m. ē.). 202. gadā p. m. ē. pie Zamas sakāva Hannibālu un ieguva goda vārdu Āfrikānis."
+ },
+ {
+  "terms": [
+   "Miltona"
+  ],
+  "title": "Džons Miltons",
+  "text": "Angļu dzejnieks (1608–1674). Akls būdams, eposu „Zaudētā paradīze” viņš diktēja meitām un palīgiem."
+ },
+ {
+  "terms": [
+   "Veņs Dženmins"
+  ],
+  "title": "Veņs Dženmins",
+  "text": "Ķīniešu gleznotājs un kaligrāfs (1470–1559), viens no četriem Minu dinastijas izcilākajiem meistariem. Ierēdņu eksāmenu viņš neizturēja daudzas reizes."
+ },
+ {
+  "terms": [
+   "stirna"
+  ],
+  "title": "Stirna",
+  "text": "Slaids meža dzīvnieks ar baltu spoguli astes vietā. Pavasarī mazuļi guļ zālē nekustīgi. Neaiztiec tos, māte ir tuvumā."
+ },
+ {
+  "terms": [
+   "hybris"
+  ],
+  "title": "Hibris",
+  "text": "Grieķu vārds pārmērīgai pašpārliecībai, kas aizskar dievus vai cilvēkus. Atēnās par to varēja arī tiesāt."
+ },
+ {
+  "terms": [
+   "Džordžs Stabss"
+  ],
+  "title": "Džordžs Stabss",
+  "text": "Angļu gleznotājs (1724–1806). Zirga „Vistldžekets” portretu gandrīz dabiskā lielumā viņš gleznoja bez jātnieka un pat bez fona."
+ },
+ {
+  "terms": [
+   "Kolkas raga"
+  ],
+  "title": "Kolkas rags",
+  "text": "Kurzemes tālākais ziemeļu gals, kur saskrien divu jūru viļņi. Peldēties tur ir bīstami. Apkārtne ir lībiešu krasts.",
+  "map": {
+   "lat": 57.76,
+   "lon": 22.6,
+   "radius_km": 0,
+   "span_km": 350,
+   "label": "Kolkas rags"
+  }
+ },
+ {
+  "terms": [
+   "Landsortas"
+  ],
+  "title": "Landsortas ieplaka",
+  "text": "Baltijas jūras dziļākā vieta, 459 metri. Dibenā gandrīz nav skābekļa, tāpēc tur vairs nedzīvo zivis.",
+  "map": {
+   "lat": 58.6,
+   "lon": 18.25,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Landsortas ieplaka"
+  }
+ },
+ {
+  "terms": [
+   "Hirošiges"
+  ],
+  "title": "Utagava Hirošige",
+  "text": "Japāņu kokgriezuma meistars (1797–1858), slavens ar ceļu un lietus ainavām. Divas viņa lapas Van Gogs pārgleznoja eļļā."
+ },
+ {
+  "terms": [
+   "Vecmīlgrāvī"
+  ],
+  "title": "Vecmīlgrāvis",
+  "text": "Rīgas daļa pie Mīlgrāvja kanāla. Rūpnieks Augusts Dombrovskis tur strādniekiem uzcēla kultūras namu, bibliotēku un mājas māksliniekiem.",
+  "map": {
+   "lat": 57.03,
+   "lon": 24.12,
+   "radius_km": 0,
+   "span_km": 250,
+   "label": "Vecmīlgrāvis"
+  }
+ },
+ {
+  "terms": [
+   "Monē"
+  ],
+  "title": "Klods Monē",
+  "text": "Franču gleznotājs (1840–1926). Viņa „Iespaids. Saullēkts” deva vārdu impresionismam. Živernī viņš iekārtoja ūdensrozu dārzu."
+ },
+ {
+  "terms": [
+   "Emersons"
+  ],
+  "title": "Pīters Henrijs Emersons",
+  "text": "Angļu fotogrāfs un ārsts (1856–1936). Pierādīja, ka lauku ikdiena bez pozēšanas var būt māksla, un pēc dažiem gadiem pats par to sāka šaubīties."
+ },
+ {
+  "terms": [
+   "Kenseta"
+  ],
+  "title": "Džons Frederiks Kensets",
+  "text": "Amerikāņu ainavists (1816–1872), kura mierīgie ūdeņi un klusā gaisma sagatavoja luminismu. Bija viens no Metropolitēna muzeja dibinātājiem."
+ },
+ {
+  "terms": [
+   "bērzu sulai"
+  ],
+  "title": "Bērzu sula",
+  "text": "Agrā pavasarī bērza stumbrā ieurbj nelielu caurumu, un ūdeņaina sula pil burkā. Raudzēta ar upeņu zariem un rozīnēm, tā burbuļo līdz vasarai."
+ },
+ {
+  "terms": [
+   "Saulkrastos"
+  ],
+  "title": "Saulkrasti",
+  "text": "Kūrortpilsēta Vidzemes piekrastē. Kāpās iet Saulrieta taka. Vēsturiskais Pēterupes vārds glabā upes nosaukumu.",
+  "map": {
+   "lat": 57.26,
+   "lon": 24.41,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Saulkrasti"
+  }
+ },
+ {
+  "terms": [
+   "Brēdēna"
+  ],
+  "title": "Rodolfs Brēdens",
+  "text": "Franču grafiķis (1822–1885), nabadzīgs savrupnieks ar gandrīz mikroskopisku līniju. Pie viņa mācījās Odilons Redons."
+ },
+ {
+  "terms": [
+   "Hekatei"
+  ],
+  "title": "Hekate",
+  "text": "Grieķu burvestību, nakts un krustceļu dieviete. Mākslā viņai bieži ir trīs ķermeņi, lai redzētu uz visām pusēm."
+ },
+ {
+  "terms": [
+   "Oidips"
+  ],
+  "title": "Oidips",
+  "text": "Tēbu ķēniņš grieķu mītā. Atminēja sfinksas mīklu, bet neziņā nogalināja tēvu un apprecēja māti. Patiesību uzzinājis, izdūra sev acis."
+ },
+ {
+  "terms": [
+   "Aldegrēvers"
+  ],
+  "title": "Heinrihs Aldegrēvers",
+  "text": "Vācu gravieris un zeltkalis (ap 1502–pēc 1555). Parakstījās ar monogrammu AG, ļoti līdzīgi Direra slavenajai AD."
+ },
+ {
+  "terms": [
+   "Vislers",
+   "Visleram"
+  ],
+  "title": "Džeimss Maknīls Vislers",
+  "text": "Amerikāņu gleznotājs Londonā (1834–1903), asprātis ar tauriņu paraksta vietā. Viņa pazīstamākā glezna rāda māti profilā."
+ },
+ {
+  "terms": [
+   "Orfejs"
+  ],
+  "title": "Orfejs",
+  "text": "Grieķu mītu dziedonis. Mirušo sievu Eiridīki viņš gandrīz izveda no pazemes, bet pie izejas atskatījās un pazaudēja uz visiem laikiem."
+ },
+ {
+  "terms": [
+   "Ovidijs"
+  ],
+  "title": "Ovidijs",
+  "text": "Romiešu dzejnieks (43 p. m. ē.–17). „Metamorfozās” pārstāstīja ap 250 mītu. Imperators Augusts viņu izsūtīja pie Melnās jūras."
+ },
+ {
+  "terms": [
+   "Lielo Talku"
+  ],
+  "title": "Lielā Talka",
+  "text": "Vienas dienas sakopšana visā Latvijā, parasti aprīļa beigās. Tajā dalībnieki lasa atkritumus un stāda kokus."
+ },
+ {
+  "terms": [
+   "Filemonu"
+  ],
+  "title": "Filemons un Baukīda",
+  "text": "Vecs pāris Frīģijā. Pateicībā par uzņemšanu dievi piepildīja viņu vēlēšanos nomirt reizē: abi pārvērtās par ozolu un liepu."
+ },
+ {
+  "terms": [
+   "Brigē"
+  ],
+  "title": "Brige",
+  "text": "Flandrijas pilsēta, 15. gadsimtā viens no bagātākajiem tirgiem Eiropā. Te Hanzas tirgotāji mainīja kažokādas un vasku pret audumiem.",
+  "map": {
+   "lat": 51.21,
+   "lon": 3.22,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Brige"
+  }
+ },
+ {
+  "terms": [
+   "Pačoli"
+  ],
+  "title": "Luka Pačoli",
+  "text": "Itāļu franciskānis un matemātiķis (ap 1447–1517). Draudzējās ar Leonardo da Vinči, kurš zīmēja attēlus viņa grāmatai par zelta griezumu."
+ },
+ {
+  "terms": [
+   "Tvahtmana"
+  ],
+  "title": "Džons Henrijs Tvahtmans",
+  "text": "Amerikāņu impresionists (1853–1902). Savā fermā Konektikutā viņš atkal un atkal gleznoja vienu strautu, visbiežāk sniegā."
+ },
+ {
+  "terms": [
+   "Berklavu"
+  ],
+  "title": "Eduards Berklavs",
+  "text": "Latvijas politiķis (1914–2004). Pretojās pārkrievošanai, un 1959. gadā viņu izsūtīja strādāt uz Krieviju. Vēlāk viņš vadīja neatkarības kustību."
+ },
+ {
+  "terms": [
+   "Hērodots"
+  ],
+  "title": "Hērodots",
+  "text": "Grieķu rakstnieks (5. gs. p. m. ē.), kuru Cicerons nosauca par vēstures tēvu. Ceļoja, iztaujāja ļaudis un pierakstīja arī to, kam pats neticēja."
+ },
+ {
+  "terms": [
+   "Plejādes"
+  ],
+  "title": "Plejādes",
+  "text": "Zvaigžņu kopa Vērša zvaigznājā. Ar aci saskata sešas vai septiņas, teleskopā vairāk nekā tūkstoti. Japāniski to sauc Subaru."
+ },
+ {
+  "terms": [
+   "Lielajiem Ratiem"
+  ],
+  "title": "Lielie Rati",
+  "text": "Septiņas spožas zvaigznes. Pagarini aizmugures malu piecas reizes uz augšu, un atradīsi Polārzvaigzni, kas rāda ziemeļus."
+ },
+ {
+  "terms": [
+   "Giforda"
+  ],
+  "title": "Sanfords Gifords",
+  "text": "Amerikāņu gleznotājs (1823–1880) no Hudzonas skolas. Viņu interesēja gaisa krāsa: tas, kā migla un saulriets pārņem visu ainavu."
+ },
+ {
+  "terms": [
+   "smilšu pulksteni"
+  ],
+  "title": "Smilšu pulkstenis",
+  "text": "Divi stikla trauki un šaurs kakliņš. Eiropā to pazīst kopš 14. gadsimta. Kuģos ar to mērīja sardzes un ātrumu."
+ },
+ {
+  "terms": [
+   "Fausts",
+   "Fausta",
+   "Gētes"
+  ],
+  "title": "Fausts",
+  "text": "Johana Volfganga fon Gētes drāmas zinātnieks, kurš pārdod dvēseli par dzīves pilnību. Gēte pie šī darba strādāja gandrīz sešdesmit gadus. Latviski to tulkoja Rainis."
+ },
+ {
+  "terms": [
+   "Vailds"
+  ],
+  "title": "Oskars Vailds",
+  "text": "Īru rakstnieks (1854–1900), izslavēts asprātis. Par mīlestību pret vīrieti viņam 1895. gadā piesprieda divus gadus spaidu darbu."
+ },
+ {
+  "terms": [
+   "Hannibālu"
+  ],
+  "title": "Hannibāls",
+  "text": "Kartāgas karavadonis (247–ap 183 p. m. ē.), kurš ar ziloņiem pārgāja Alpus. Itālijā karoja vairāk nekā desmit gadus, taču Romu neieņēma."
+ },
+ {
+  "terms": [
+   "Odisejs"
+  ],
+  "title": "Odisejs",
+  "text": "Itakas ķēniņš, viltīgākais no Trojas kara varoņiem. Mājupceļš viņam ilga desmit gadus, un sieva Pēnelope visu laiku gaidīja."
+ },
+ {
+  "terms": [
+   "VEF"
+  ],
+  "title": "VEF",
+  "text": "Rīgas Valsts elektrotehniskā fabrika. Pirms kara ražoja telefonus, radio, fotoaparātu Minox un pat lidmašīnas. Vēlāk VEF radio skanēja visā Padomju Savienībā."
+ },
+ {
+  "terms": [
+   "Naskas"
+  ],
+  "title": "Naska",
+  "text": "Kultūra Peru dienvidos apmēram no 1. līdz 8. gadsimtam. Tuksnesī tā atstāja milzu zīmējumus, kurus pilnībā redz tikai no gaisa.",
+  "map": {
+   "lat": -14.73,
+   "lon": -75.13,
+   "radius_km": 30,
+   "span_km": 1500,
+   "label": "Naska"
+  }
+ },
+ {
+  "terms": [
+   "Temīda"
+  ],
+  "title": "Temīda",
+  "text": "Grieķu likumības un kārtības dieviete. Senajos tēlos acis viņai nav aizsietas; apsējs parādījās tikai ap 15. gadsimta beigām."
+ },
+ {
+  "terms": [
+   "Goija"
+  ],
+  "title": "Fransisko Goija",
+  "text": "Spāņu gleznotājs (1746–1828). Pēc smagas slimības kļuva kurls. Astoņdesmit ofortu sērijā „Kapričos” viņš izsmēja māņticību un liekulību."
+ },
+ {
+  "terms": [
+   "mūlis",
+   "Mūlis"
+  ],
+  "title": "Mūlis",
+  "text": "Ēzeļa un ķēves pēcnācējs. Izturīgs un uzmanīgs uz kājām, bet savu pēcnācēju tam gandrīz nekad nav."
+ },
+ {
+  "terms": [
+   "Domjē"
+  ],
+  "title": "Onorē Domjē",
+  "text": "Franču mākslinieks (1808–1879), radījis ap četrtūkstoš litogrāfiju. Par karaļa Luija Filipa karikatūru nonāca cietumā."
+ },
+ {
+  "terms": [
+   "kastaņas"
+  ],
+  "title": "Ēdamā kastaņa",
+  "text": "Dienvideiropas koks, kura augļus cep uz ielas ziemā. Rīgas parku zirgkastaņa ir pavisam cita suga, un tās kastaņi nav ēdami."
+ },
+ {
+  "terms": [
+   "Norvēģis Sūlbergs"
+  ],
+  "title": "Haralds Sūlbergs",
+  "text": "Norvēģu gleznotājs (1869–1935). Viņa „Ziemas nakts kalnos” ar dzidri zilo debesi Norvēģijā ir viena no iemīļotākajām gleznām."
+ },
+ {
+  "terms": [
+   "Kains"
+  ],
+  "title": "Kains",
+  "text": "Ādama un Ievas dēls Bībelē, zemkopis. Viņš nogalina brāli, jo Dievs pieņēmis tikai Ābela upuri. Uz jautājumu atbild: „Vai es esmu brāļa sargs?”"
+ },
+ {
+  "terms": [
+   "septiņiem nāves grēkiem"
+  ],
+  "title": "Septiņi nāves grēki",
+  "text": "Lepnība, mantkāre, izvirtība, skaudība, rijība, dusmas un kūtrība. Sarakstu 6. gadsimtā sakārtoja pāvests Gregors I."
+ },
+ {
+  "terms": [
+   "Karavadžo"
+  ],
+  "title": "Karavadžo",
+  "text": "Itāļu gleznotājs (1571–1610), krasas gaismas un ēnas meistars. 1606. gadā Romā kautiņā nogalināja cilvēku un līdz nāvei bija bēglis."
+ },
+ {
+  "terms": [
+   "Dostojevskis"
+  ],
+  "title": "Fjodors Dostojevskis",
+  "text": "Krievu rakstnieks (1821–1881), „Nozieguma un soda” autors. Reiz jau stāvēja nāvessoda laukumā, kad paziņoja apžēlošanu."
+ },
+ {
+  "terms": [
+   "Kaibots"
+  ],
+  "title": "Gistavs Kaibots",
+  "text": "Franču gleznotājs un inženieris (1848–1894). Mantoto naudu tērēja draugu impresionistu gleznām un kolekciju novēlēja valstij."
+ },
+ {
+  "terms": [
+   "vēdekļi"
+  ],
+  "title": "Vēdeklis",
+  "text": "Rokas ventilators. Salokāmo izgudroja Japānā, un Eiropā 16. gadsimtā to atveda portugāļu tirgotāji."
+ },
+ {
+  "terms": [
+   "Aglonu"
+  ],
+  "title": "Aglona",
+  "text": "Ciems Latgalē ar baltu baziliku divu ezeru krastā. 1993. gadā te viesojās pāvests Jānis Pāvils II, un uz dievkalpojumu sabrauca simtiem tūkstošu.",
+  "map": {
+   "lat": 56.13,
+   "lon": 27.01,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Aglona"
+  }
+ },
+ {
+  "terms": [
+   "Rembrants"
+  ],
+  "title": "Rembrants",
+  "text": "Holandiešu gleznotājs (1606–1669). Sevi viņš gleznoja un zīmēja vairākus desmitus reižu, no pašpārliecināta jaunekļa līdz nogurušam vecim."
+ },
+ {
+  "terms": [
+   "Vallotona"
+  ],
+  "title": "Felikss Vallotons",
+  "text": "Šveiciešu mākslinieks (1865–1925). Kokgriezumu sērijā „Intimitātes” ar lieliem melniem laukumiem viņš attēloja noslēpumus starp vīriem un sievām."
+ },
+ {
+  "terms": [
+   "Tolstojs"
+  ],
+  "title": "Ļevs Tolstojs",
+  "text": "Krievu rakstnieks (1828–1910). Grāfs, kurš ģērbās kā zemnieks un ierīkoja skolu zemnieku bērniem. „Annu Kareņinu” pabeidza 1877. gadā."
+ },
+ {
+  "terms": [
+   "Van Deika"
+  ],
+  "title": "Antoniss van Deiks",
+  "text": "Flāmu gleznotājs (1599–1641), Rubensa palīgs un vēlāk Anglijas karaļa portretists. Smailo bārdiņu angliski sauc viņa vārdā."
+ },
+ {
+  "terms": [
+   "bodhisatvas"
+  ],
+  "title": "Bodhisatva",
+  "text": "Budismā būtne, kas ir ceļā uz apskaidrību un palīdz citiem to sasniegt. Mākslā viņu pazīst pēc rotām un mierīgās sejas."
+ },
+ {
+  "terms": [
+   "Rodēns"
+  ],
+  "title": "Ogists Rodēns",
+  "text": "Franču tēlnieks (1840–1917). „Domātāju” viņš sākumā iecerēja kā nelielu figūru virs „Elles vārtiem”, un tajā saskatāms Dante."
+ },
+ {
+  "terms": [
+   "Nacionālajā operā"
+  ],
+  "title": "Latvijas Nacionālā opera",
+  "text": "Balts nams pie pilsētas kanāla Rīgā, celts 1863. gadā kā vācu teātris. Jaunībā tur dejoja Mihails Barišņikovs."
+ },
+ {
+  "terms": [
+   "Teofrasts"
+  ],
+  "title": "Teofrasts",
+  "text": "Aristoteļa skolnieks (ap 371–287 p. m. ē.) un pēctecis. Viņa grāmatas par augiem lika pamatus botānikai."
+ },
+ {
+  "terms": [
+   "Boldīni"
+  ],
+  "title": "Džovanni Boldīni",
+  "text": "Itāļu gleznotājs Parīzē (1842–1931), modes dāmu portretists. Straujo triepienu dēļ viņu sauca par „švīkas meistaru”."
+ },
+ {
+  "terms": [
+   "Josemitas"
+  ],
+  "title": "Josemita",
+  "text": "Granīta klinšu ieleja Kalifornijā. Aizsargāta jau kopš 1864. gada, kad Ābrahams Linkolns to nodeva štatam.",
+  "map": {
+   "lat": 37.74,
+   "lon": -119.59,
+   "radius_km": 25,
+   "span_km": 900,
+   "label": "Josemita"
+  }
+ },
+ {
+  "terms": [
+   "Votkinss"
+  ],
+  "title": "Kārltons Votkinss",
+  "text": "Amerikāņu fotogrāfs (1829–1916). Viņa arhīvu iznīcināja 1906. gada Sanfrancisko zemestrīce un ugunsgrēks."
+ },
+ {
+  "terms": [
+   "Moricsalā"
+  ],
+  "title": "Moricsala",
+  "text": "Sala Usmas ezerā, Latvijas vecākais dabas rezervāts. Vārds ir no Saksijas Morica, kurš 1727. gadā te slēpās no krievu karaspēka.",
+  "map": {
+   "lat": 57.19,
+   "lon": 22.13,
+   "radius_km": 0,
+   "span_km": 350,
+   "label": "Moricsala"
+  }
+ },
+ {
+  "terms": [
+   "Fata Morgana"
+  ],
+  "title": "Fata Morgana",
+  "text": "Sarežģīta mirāža: tāli krasti un kuģi izstiepjas par torņiem un pilīm. Vārds nāk no fejas Morgānas, karaļa Artura māsas."
+ },
+ {
+  "terms": [
+   "Gvardi"
+  ],
+  "title": "Frančesko Gvardi",
+  "text": "Venēciešu gleznotājs (1712–1793). Viņa pilsētas skatos ūdens mirgo un nami šķiet mazliet drebam, gluži pretēji Kanaleto precizitātei."
+ },
+ {
+  "terms": [
+   "Hokusai"
+  ],
+  "title": "Kacusika Hokusai",
+  "text": "Japāņu mākslinieks (1760–1849). „Lielo vilni” radīja ap septiņdesmit gadu vecumā un apgalvoja, ka tikai tagad sāk saprast zīmēšanu."
+ },
+ {
+  "terms": [
+   "Karaliene Viktorija"
+  ],
+  "title": "Karaliene Viktorija",
+  "text": "Lielbritānijas karaliene (1819–1901). Valdīja vairāk nekā 63 gadus. Deviņi bērni apprecējās Eiropas galmos, tāpēc viņu sauca par Eiropas vecmāmiņu."
+ },
+ {
+  "terms": [
+   "Reisdālam"
+  ],
+  "title": "Jākobs van Reisdāls",
+  "text": "Holandiešu ainavists (ap 1629–1682). Viņa gleznās debesis bieži aizņem divas trešdaļas audekla, un mākoņi stāsta visu pārējo."
+ },
+ {
+  "terms": [
+   "Ivana Bargā"
+  ],
+  "title": "Ivans Bargais",
+  "text": "Pirmais Krievijas cars (1530–1584). Livonijas karā izpostīja Vidzemi un Latgali. Valdīšanas otrā pusē sarīkoja teroru pats savā valstī."
+ },
+ {
+  "terms": [
+   "Dobiņī"
+  ],
+  "title": "Šarls Fransuā Dobiņī",
+  "text": "Franču ainavists (1817–1878). Ar laivu darbnīcu „Le Botin” peldēja pa Uāzu un ietekmēja jauno Monē, kurš vēlāk darīja tāpat."
+ },
+ {
+  "terms": [
+   "Ritli"
+  ],
+  "title": "Ritli",
+  "text": "Pļava virs Firvaldšteteru ezera Šveicē. 1859. gadā skolēni savāca naudu, lai to atpirktu un tur neuzbūvētu viesnīcu.",
+  "map": {
+   "lat": 46.97,
+   "lon": 8.59,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Ritli"
+  }
+ },
+ {
+  "terms": [
+   "Hipokrata"
+  ],
+  "title": "Hipokrats",
+  "text": "Grieķu ārsts (ap 460–370 p. m. ē.) no Kosas salas. Slavenais zvērests nosaukts viņa vārdā, taču vai viņš to sacerēja, nav zināms."
+ },
+ {
+  "terms": [
+   "Kalevala"
+  ],
+  "title": "Kalevala",
+  "text": "Somu eposs, ko ārsts Eliass Lenrūts salika no tautas dziesmām un izdeva 1835. gadā. 28. februāris Somijā ir Kalevalas diena."
+ },
+ {
+  "terms": [
+   "sanskritā",
+   "sanskrita"
+  ],
+  "title": "Sanskrits",
+  "text": "Senās Indijas svētā un zinātņu valoda. Kad Eiropas zinātnieki to iepazina, viņi pamanīja līdzību ar grieķu, latīņu un baltu valodām."
+ },
+ {
+  "terms": [
+   "Jumja zīmi"
+  ],
+  "title": "Jumja zīme",
+  "text": "Auglības zīme: divas sakrustotas vārpas ar noliektiem galiem. Koka čukuros to redzēsi arī Brīvdabas muzejā Rīgā."
+ },
+ {
+  "terms": [
+   "meridiāns"
+  ],
+  "title": "Meridiāns",
+  "text": "Iedomāta līnija no pola līdz polam. Visās vietās uz viena meridiāna pusdienlaiks iestājas vienlaikus."
+ },
+ {
+  "terms": [
+   "Čaplins"
+  ],
+  "title": "Čārlijs Čaplins",
+  "text": "Angļu aktieris un režisors (1889–1977). „Lielajā diktatorā” 1940. gadā izsmēja Hitleru un pirmo reizi filmā runāja no sirds."
+ },
+ {
+  "terms": [
+   "Eilenšpīgelu"
+  ],
+  "title": "Tils Eilenšpīgels",
+  "text": "Nerrs un jokdaris no 16. gadsimta sākuma vācu grāmatas. Viņa stāsti latviešu valodā kļuva par „Pilenšpīģeli” un bija īsts lasītāju grāvējs."
+ },
+ {
+  "terms": [
+   "Gogs"
+  ],
+  "title": "Vinsents van Gogs",
+  "text": "Nīderlandiešu gleznotājs (1853–1890). Mākslinieka mūžs ilga tikai desmit gadus, un tajos tapa vairāk nekā divtūkstoš darbu."
+ },
+ {
+  "terms": [
+   "raudātājas"
+  ],
+  "title": "Raudu sievas",
+  "text": "Sievietes, ko daudzās tautās aicināja bērēs skaļi apraudāt mirušo. Latgalē līdzīgu vietu ieņem ofīcijs, kopīga dziedāšana par mirušajiem."
+ },
+ {
+  "terms": [
+   "Halejs"
+  ],
+  "title": "Edmunds Halejs",
+  "text": "Angļu astronoms (1656–1742). Pierunāja Ņūtonu uzrakstīt galveno darbu un pats samaksāja par tā iespiešanu."
+ },
+ {
+  "terms": [
+   "Pēteris Šmits"
+  ],
+  "title": "Pēteris Šmits",
+  "text": "Valodnieks un folklorists (1869–1938). Ilgi mācīja Vladivostokā ķīniešu un mandžūru valodu, vēlāk izdeva latviešu pasakas piecpadsmit sējumos."
+ },
+ {
+  "terms": [
+   "Brontē"
+  ],
+  "title": "Emīlija Brontē",
+  "text": "Angļu rakstniece (1818–1848). „Kalnu aukas” ir viņas vienīgais romāns, izdots ar vīrieša vārdu Eliss Bells. Arī māsas Šarlote un Anna rakstīja."
+ },
+ {
+  "terms": [
+   "Ādažu poligonā"
+  ],
+  "title": "Ādažu poligons",
+  "text": "Lielākais militāro mācību lauks Latvijā. Tajā trenējas arī NATO sabiedrotie. Lielāko daļu aizņem virsāji, purvi un meži, un tur mīt daudz retu putnu.",
+  "map": {
+   "lat": 57.14,
+   "lon": 24.38,
+   "radius_km": 0,
+   "span_km": 250,
+   "label": "Ādažu poligons"
+  }
+ },
+ {
+  "terms": [
+   "naktssargam"
+  ],
+  "title": "Naktssargs",
+  "text": "Pilsētas sargs, kurš ar laternu un tauri gāja pa ielām, sauca stundas un skatījās, vai kaut kur nedeg."
+ },
+ {
+  "terms": [
+   "Mariānas dziļvaga"
+  ],
+  "title": "Mariānas dziļvaga",
+  "text": "Dziļākā vieta okeānā, starp Japānu un Jaungvineju. Everests tajā paslēptos ar visu virsotni, un virs tās vēl būtu divi kilometri ūdens.",
+  "map": {
+   "lat": 11.35,
+   "lon": 142.2,
+   "radius_km": 0,
+   "span_km": 4000,
+   "label": "Mariānas dziļvaga"
+  }
+ },
+ {
+  "terms": [
+   "Nīče"
+  ],
+  "title": "Frīdrihs Nīče",
+  "text": "Vācu filozofs (1844–1900). Domas izteica īsos, asos teikumos. 1889. gadā Turīnā sabruka un vairs neatguva skaidru prātu."
+ },
+ {
+  "terms": [
+   "Barišņikovs"
+  ],
+  "title": "Mihails Barišņikovs",
+  "text": "Dejotājs, dzimis Rīgā 1948. gadā. 1974. gadā viesizrādēs Kanādā nolēma palikt Rietumos un kļuva par Ņujorkas baleta zvaigzni."
+ },
+ {
+  "terms": [
+   "Pērkons ar lielo burtu",
+   "latviešu Pērkons"
+  ],
+  "title": "Pērkons",
+  "text": "Debesu dievs, ražas gādnieks un velnu vajātājs. Dainās viņam ir dēli, kas kaļ, sper, rūc un met zibeņus. Lietuvieši viņu sauc par Perkūnu."
+ },
+ {
+  "terms": [
+   "Sju Jou"
+  ],
+  "title": "Vientuļnieks Sju Jou",
+  "text": "Leģendārs ķīniešu savrupnieks no aizvēstures laikiem. Kad viņam piedāvāja valsti, viņš upē izmazgāja ausis. Ķīniešu un japāņu gleznotāji šo ainu attēloja simtiem reižu."
+ },
+ {
+  "terms": [
+   "Dantes"
+  ],
+  "title": "Dante Aligjēri",
+  "text": "Florences dzejnieks (1265–1321). Politikas dēļ viņu izraidīja no dzimtās pilsētas, un trimdā viņš uzrakstīja ceļojumu cauri ellei, šķīstītavai un paradīzei."
+ },
+ {
+  "terms": [
+   "Utamaro"
+  ],
+  "title": "Kitagava Utamaro",
+  "text": "Japāņu kokgriezuma meistars (ap 1753–1806), slavens ar sieviešu portretiem tuvplānā. 1804. gadā viņu sodīja par nepiedienīgu valdnieka attēlojumu."
  }
 ]

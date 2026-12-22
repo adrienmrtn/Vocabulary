@@ -290,7 +290,8 @@
  },
  {
   "terms": [
-   "Popolcovú stredu"
+   "Popolcovú stredu",
+   "Popolcovou stredou"
   ],
   "title": "Popolcová streda",
   "text": "Prvý deň štyridsaťdňového pôstu pred Veľkou nocou. Popol na čele pripomína slová: prach si a na prach sa obrátiš."
@@ -733,7 +734,8 @@
  },
  {
   "terms": [
-   "Faidrovej"
+   "Faidrovej",
+   "Faedrovej"
   ],
   "title": "Faidros",
   "text": "Rímsky bájkar z 1. storočia, prepustenec cisára Augusta. Previedol Ezopove bájky do úhľadných latinských veršov a pridal vlastné."
@@ -956,7 +958,8 @@
  },
  {
   "terms": [
-   "staroslovienčina"
+   "staroslovienčina",
+   "staroslovienčine"
   ],
   "title": "Staroslovienčina",
   "text": "Prvý spisovný jazyk Slovanov. Vychádzal z reči okolia Solúna v Grécku, odkiaľ pochádzali Konštantín a Metod."
@@ -1509,7 +1512,7 @@
    "Prípona"
   ],
   "title": "Prípona",
-  "text": "Časť slova za koreňom, ktorá mu dáva povolanie: učiť, učiteľ, učiteľka, učiteľský. Slovenčina príponami aj hladí, a tak má pre jednu mamu maminku, mamičku i mamku."
+  "text": "Časť slova za koreňom, ktorá mu dáva povolanie: učiť, učiteľ, učiteľka, učiteľský. Slovenčina príponami aj hladí, a tak má pre jednu mamu mamku, mamičku i mamulienku."
  },
  {
   "terms": [
@@ -1784,7 +1787,7 @@
    "Degas"
   ],
   "title": "Edgar Degas",
-  "text": "Francúzsky maliar, ktorý baletky zachytil asi v polovici svojich diel. Videl čoraz horšie, a tak v starobe miesto štetca bral do rúk pastel a vosk na sošky."
+  "text": "Francúzsky maliar, ktorý baletky zachytil asi v polovici svojich diel. Videl čoraz horšie, a tak v starobe namiesto štetca bral do rúk pastel a vosk na sošky."
  },
  {
   "terms": [
@@ -1864,7 +1867,8 @@
    "irónie",
    "irónia",
    "iróniou",
-   "Ironické"
+   "Ironické",
+   "ironicky"
   ],
   "title": "Irónia",
   "text": "Po grécky eironeia, predstieraná nevedomosť. V komédii bol eirón prefíkanec, ktorý sa robil hlúpejším, než je, a chvastúňa napokon porazil. Majstrom irónie bol Sokrates so svojimi nevinnými otázkami."
@@ -2637,9 +2641,1448 @@
  },
  {
   "terms": [
-   "Vtip"
+   "Vtip dnes"
   ],
   "title": "Vtip",
   "text": "V starej reči znamenal rozum a bystrosť. Rovnakou cestou prešlo nemecké Witz aj anglické wit: od rozumu k pohotovej odpovedi a od nej k žartu."
+ },
+ {
+  "terms": [
+   "Synonymum",
+   "Synonymá",
+   "synonymá",
+   "synonymom",
+   "synonymami"
+  ],
+  "title": "Synonymum",
+  "text": "Slovo rovnakého alebo blízkeho významu, po grécky spolu-meno. Úplné synonymá sú vzácne: jazyk si dve slová pre to isté dlho nenechá a každému časom pridelí iný odtieň."
+ },
+ {
+  "terms": [
+   "zošúchalo"
+  ],
+  "title": "Lesk starej látky",
+  "text": "Lesk na starom kabáte je klam: vlna sa na lakťoch zodrala dohladka, a preto odráža svetlo. Krajčíri preto kabáty obracali, rozpárali ich a zošili znova rubom navonok."
+ },
+ {
+  "terms": [
+   "kopytá"
+  ],
+  "title": "Kopyto",
+  "text": "Kopyto je vlastne jediný obrovský necht. Kôň stojí na každej nohe len na jednom prste a kopyto mu rastie asi centimeter za mesiac, takže ho treba pravidelne strúhať."
+ },
+ {
+  "terms": [
+   "písmenom so strieškou"
+  ],
+  "title": "Písmeno ô",
+  "text": "Strieška sa volá vokáň a vymysleli ju pre slovenčinu v polovici 19. storočia. V Štúrovej prvej podobe spisovnej reči z roku 1846 sa namiesto ô písalo uo: kuoň, muoj."
+ },
+ {
+  "terms": [
+   "prídavným menom nový"
+  ],
+  "title": "Zanoväť",
+  "text": "Botanici poznajú aj zanoväť, žlto kvitnúci ker zo suchých strání. Podobnosť so slovom zanovitý láka, no jazykovedci ju za dokázanú nepokladajú."
+ },
+ {
+  "terms": [
+   "vežu nad dedinou"
+  ],
+  "title": "Kostolná veža",
+  "text": "Najvyššiu kostolnú vežu na Slovensku má Spišská Nová Ves, meria 87 metrov. V mestských vežiach býval hlásnik, ktorý ohlasoval hodiny a hľadal očami požiar."
+ },
+ {
+  "terms": [
+   "mučiť"
+  ],
+  "title": "Tortúra",
+  "text": "Mučenie bolo kedysi riadnou súčasťou vyšetrovania a malo svoje predpisy aj cenník pre kata. Mária Terézia ho v rakúskych krajinách zrušila v roku 1776."
+ },
+ {
+  "terms": [
+   "žriebätá"
+  ],
+  "title": "Žriebä",
+  "text": "Mláďa koňa vstane asi hodinu po narodení a čoskoro vie bežať. V stepi muselo stádu stačiť hneď od prvého dňa, inak by sa stalo korisťou vlkov."
+ },
+ {
+  "terms": [
+   "pražiť"
+  ],
+  "title": "Praženie",
+  "text": "Pri pražení káva stratí vodu, dvakrát zväčší objem a zŕnka začnú hlasno praskať. Tomu zvuku hovoria pražiari prvé prasknutie a počúvajú ho ako hodiny."
+ },
+ {
+  "terms": [
+   "krivdu"
+  ],
+  "title": "Krivda",
+  "text": "Slovo je z tej istej rodiny ako krivý. Aj pravda súvisí s priamym a správnym, a tak v slovanských jazykoch stojí rovné proti krivému. Ľudová rozprávka o Pravde a Krivde ich poslala na cestu ako dvoch pútnikov."
+ },
+ {
+  "terms": [
+   "Jan Steen"
+  ],
+  "title": "Jan Steen",
+  "text": "Holandský maliar, ktorý mal popri ateliéri aj krčmu a pivovar. Jeho izby sú také rozhádzané, že Holanďania dodnes hovoria o domácnosti Jana Steena, keď je niekde neporiadok."
+ },
+ {
+  "terms": [
+   "harmónie"
+  ],
+  "title": "Harmónia",
+  "text": "V gréckej mytológii dcéra lásky a vojny, Afrodity a Área. Slovo pôvodne znamenalo spoj, napríklad dosiek lode, ktoré musia presne sadnúť."
+ },
+ {
+  "terms": [
+   "štyri šťavy"
+  ],
+  "title": "Štyri telesné šťavy",
+  "text": "Krv, hlien, žltá a čierna žlč. Kto mal veľa krvi, bol sangvinik, podľa hlienu bol flegmatik a podľa žlče cholerik. Medicína tú náuku opustila, no slová nám zostali."
+ },
+ {
+  "terms": [
+   "Hippokratovu"
+  ],
+  "title": "Hippokrates",
+  "text": "Grécky lekár z ostrova Kos, ktorý hľadal príčiny chorôb v tele a prostredí, nie v hneve bohov. Slávna prísaha nesie jeho meno, no či ju napísal on, nevedno."
+ },
+ {
+  "terms": [
+   "Fettiho"
+  ],
+  "title": "Domenico Fetti",
+  "text": "Taliansky barokový maliar, dvorný umelec v Mantove. Jeho Melanchólia kľačí s hlavou v dlani nad lebkou, okolo nej sa povaľujú nástroje umenia a vied."
+ },
+ {
+  "terms": [
+   "zrastené spojenie"
+  ],
+  "title": "Zrastené slová",
+  "text": "Niektoré slovné spojenia sa vyslovovali spolu tak dlho, až splynuli. Tak vzniklo dovidenia, bohužiaľ i dnes, v ktorom je ukrytý deň a staré ukazovacie zámeno."
+ },
+ {
+  "terms": [
+   "Zdrobnenina",
+   "zdrobňujúca"
+  ],
+  "title": "Zdrobnenina",
+  "text": "Slovenčina vie zdrobniť aj viackrát: dom, domček, domčúrik. Pri mnohých slovách sme na malosť už zabudli, napríklad pri hodinkách alebo lístku na vlak."
+ },
+ {
+  "terms": [
+   "váza"
+  ],
+  "title": "Váza",
+  "text": "Celá sa ľahko rozbije, no jej črepy vydržia v zemi tisícročia. Archeológovia preto podľa tvaru a výzdoby nádob určujú vek nálezov a niekedy podľa nich pomenujú celú kultúru."
+ },
+ {
+  "terms": [
+   "pozdrave"
+  ],
+  "title": "Pozdrav",
+  "text": "Slovenské servus je latinský pozdrav a znamená sluha, teda som ti k službám. Ten istý význam má aj talianske ciao, ktoré vzniklo z benátskeho slova pre otroka."
+ },
+ {
+  "terms": [
+   "Diogena"
+  ],
+  "title": "Diogenes",
+  "text": "Grécky filozof, ktorý býval vo veľkej hlinenej nádobe a pohŕdal majetkom. Keď sa ho Alexander Veľký opýtal, čo si želá, poprosil ho, aby mu ustúpil zo slnka."
+ },
+ {
+  "terms": [
+   "Dürerovej rytine"
+  ],
+  "title": "Rytier, smrť a diabol",
+  "text": "Dürer vyryl v rokoch 1513 a 1514 tri slávne medené dosky: rytiera so smrťou, svätého Hieronyma v pracovni a okrídlenú Melanchóliu. Volajú sa majstrovské rytiny."
+ },
+ {
+  "terms": [
+   "Acedie"
+  ],
+  "title": "Acedia",
+  "text": "Mnísi ju volali poludňajší démon: okolo obeda sa pustovníkovi v púšti zunovala modlitba, deň sa nekonečne vliekol a chcelo sa mu utiecť. Neskôr z nej vznikol hriech lenivosti."
+ },
+ {
+  "terms": [
+   "bystrina"
+  ],
+  "title": "Bystrina",
+  "text": "Prudký horský potok, po ktorom sa volá aj Bystrica, a tých je na slovanskom území plno. Od Banskej Bystrice po slovinskú Ilirsku Bistricu znamená meno to isté: rýchla voda."
+ },
+ {
+  "terms": [
+   "šľachta",
+   "Šľachtic"
+  ],
+  "title": "Šľachta",
+  "text": "V Uhorsku bola veľmi početná, patril k nej asi každý dvadsiaty obyvateľ. Mnohí drobní zemania nemali viac než sedliak, len erb, titul a právo neplatiť dane."
+ },
+ {
+  "terms": [
+   "erbe"
+  ],
+  "title": "Erb",
+  "text": "Obrazové znamenie rodu alebo mesta, ktoré vzniklo na štítoch rytierov, aby sa v prilbách spoznali. Slovo je z nemeckého Erbe, dedičstvo. Najstaršie mestské erbové privilégium v Európe majú Košice, z roku 1369."
+ },
+ {
+  "terms": [
+   "odrody"
+  ],
+  "title": "Šľachtenie",
+  "text": "Zo semienka jablka nikdy nevyrastie tá istá odroda. Každý strom rovnakého mena je preto vrúbeľ z vrúbľa a všetky sa vracajú k jedinému pôvodnému stromu."
+ },
+ {
+  "terms": [
+   "Calais"
+  ],
+  "title": "Calais",
+  "text": "Prístav na najužšom mieste Lamanšského prielivu, odkiaľ za jasného dňa vidno Anglicko. Po obliehaní zostal anglický viac ako dvesto rokov, až do roku 1558.",
+  "map": {
+   "lat": 50.95,
+   "lon": 1.85,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Calais"
+  }
+ },
+ {
+  "terms": [
+   "Rodin",
+   "Rodinov"
+  ],
+  "title": "Auguste Rodin",
+  "text": "Francúzsky sochár, ktorého na školu umení trikrát neprijali. Jeho prvá veľká socha pôsobila tak živo, že ho obvinili, že odlial skutočného človeka."
+ },
+ {
+  "terms": [
+   "Toulouse-Lautrec"
+  ],
+  "title": "Toulouse-Lautrec",
+  "text": "Potomok starého grófskeho rodu, ktorému po dvoch zlomeninách v detstve prestali rásť nohy. Žil na Montmartri medzi tanečnicami a z plagátu urobil umenie."
+ },
+ {
+  "terms": [
+   "dôstojník"
+  ],
+  "title": "Dôstojník",
+  "text": "Cudzí názov oficier k nám prišiel z francúzštiny a označuje toho, kto zastáva úrad, latinsky officium. Domáce slovo namiesto úradu vyzdvihlo hodnosť a česť."
+ },
+ {
+  "terms": [
+   "Pradenie"
+  ],
+  "title": "Pradenie",
+  "text": "Na jednu ľanovú košeľu bolo treba niekoľko kilometrov nite, a tá prešla celá pomedzi prsty. Preto sa priadlo celú zimu a dievčatá sa na priadkach schádzali spolu, aby im ubehol čas."
+ },
+ {
+  "terms": [
+   "starých váhach",
+   "položiť na váhu",
+   "misky"
+  ],
+  "title": "Miskové váhy",
+  "text": "Starí Egypťania verili, že po smrti leží na jednej miske srdce človeka a na druhej pierko bohyne pravdy Maat. Koho srdce bolo ťažšie, toho zožrala príšera Ammit."
+ },
+ {
+  "terms": [
+   "Stieglitz"
+  ],
+  "title": "Alfred Stieglitz",
+  "text": "Americký fotograf, ktorý vybojoval fotografii miesto medzi umením. V zime roku 1893 vraj stál tri hodiny v newyorskej metelici, aby zachytil jediný koč."
+ },
+ {
+  "terms": [
+   "Harolda Sohlberga"
+  ],
+  "title": "Harald Sohlberg",
+  "text": "Nórsky maliar severných nocí. Zimná noc v pohorí Rondane ho zamestnávala takmer pätnásť rokov a Nóri si ju v ankete zvolili za svoj národný obraz."
+ },
+ {
+  "terms": [
+   "Van Goghovom"
+  ],
+  "title": "Vincent van Gogh",
+  "text": "Holandský maliar, syn farára. Kým začal maľovať, predával obrazy, učil a kázal baníkom v Belgicku. Za desať rokov vytvoril vyše dvetisíc diel, z toho vyše osemsto olejov."
+ },
+ {
+  "terms": [
+   "Seurat"
+  ],
+  "title": "Georges Seurat",
+  "text": "Francúzsky maliar, ktorý skladal obraz z drobných bodiek čistej farby a spojiť ich nechal oko diváka. Nedeľa na ostrove Grande Jatte mu trvala dva roky. Zomrel ako tridsaťjedenročný."
+ },
+ {
+  "terms": [
+   "Monetovom"
+  ],
+  "title": "Claude Monet",
+  "text": "Francúzsky maliar, po ktorého obraze Dojem, východ slnka dostal meno impresionizmus. Vo vode a hmle maľoval aj vtedy, keď mu sivý zákal menil farby na hnedé."
+ },
+ {
+  "terms": [
+   "Le Grayovej"
+  ],
+  "title": "Gustave Le Gray",
+  "text": "Francúzsky priekopník fotografie. Vedel, že jediný záber nezachytí naraz žiarivú oblohu aj tmavé more, a tak ich skladal z dvoch negatívov."
+ },
+ {
+  "terms": [
+   "Dupréovom"
+  ],
+  "title": "Jules Dupré",
+  "text": "Francúzsky krajinár z okruhu barbizonskej školy. Jej maliari chodili do lesa pri Fontainebleau a starých dubov sa zastávali: vďaka nim vznikla jedna z prvých chránených prírodných oblastí na svete."
+ },
+ {
+  "terms": [
+   "nosník váhy"
+  ],
+  "title": "Kosť na váhy",
+  "text": "Najstaršie známe váhy pochádzajú z Egypta a z Blízkeho východu a majú asi päťtisíc rokov. Vážilo sa na nich zrejme najmä vzácne kovy, obilie sa jednoduchšie meralo nádobami."
+ },
+ {
+  "terms": [
+   "bludisko"
+  ],
+  "title": "Bludisko",
+  "text": "Na dlážke katedrály v Chartres je z 13. storočia labyrint s priemerom takmer trinásť metrov. Cesta v ňom má dvestošesťdesiat metrov, ale ani jednu odbočku, takže sa v ňom zablúdiť nedá."
+ },
+ {
+  "terms": [
+   "spes"
+  ],
+  "title": "Spes",
+  "text": "Rímska bohyňa nádeje s kvetom v ruke. Kresťanstvo z nej urobilo jednu z troch božských cností popri viere a láske a do ruky jej dalo kotvu."
+ },
+ {
+  "terms": [
+   "compassio"
+  ],
+  "title": "Compassio",
+  "text": "Latinské pati, trpieť, sa skrýva aj v pacientovi, v pašiách a vo vášni, po francúzsky passion. Nemčina a slovenčina preložili latinské slovo po častiach: Mitleid, súcit."
+ },
+ {
+  "terms": [
+   "echo"
+  ],
+  "title": "Ozvena",
+  "text": "Echo bola grécka víla, ktorú Héra potrestala tým, že smela len opakovať cudzie posledné slová. Zaľúbila sa do Narcisa, od žiaľu sa stratila a zostal po nej iba hlas."
+ },
+ {
+  "terms": [
+   "kométa"
+  ],
+  "title": "Kométa",
+  "text": "Z gréckeho kometes, vlasatá hviezda. V roku 1857 predpovedal akýsi astrológ, že kométa 13. júna zničí Zem. Kométa neprišla vôbec a Parížania sa ešte dlho smiali."
+ },
+ {
+  "terms": [
+   "západom slnka",
+   "východom slnka"
+  ],
+  "title": "Východ slnka",
+  "text": "Slnko, ktoré vidíme sedieť na obzore, je v skutočnosti už pod ním. Vzduch ohýba jeho lúče a dáva nám tak každý deň niekoľko minút svetla navyše."
+ },
+ {
+  "terms": [
+   "presýpacie hodiny"
+  ],
+  "title": "Presýpacie hodiny",
+  "text": "V Európe sa objavili až v 14. storočí, zhruba v čase prvých mechanických hodín. Slúžili námorníkom, kuchárkam aj kazateľom, ktorým stávali rovno na kazateľnici."
+ },
+ {
+  "terms": [
+   "svätý František"
+  ],
+  "title": "František z Assisi",
+  "text": "Syn bohatého obchodníka s látkami, ktorý sa pred biskupom vyzliekol donaha a vrátil otcovi aj šaty. V Grecciu postavil v roku 1223 jasle so živým volom a oslom."
+ },
+ {
+  "terms": [
+   "okrídleného chlapca"
+  ],
+  "title": "Eros",
+  "text": "Grécky boh lásky, po latinsky Cupido alebo Amor. Najstaršie básne ho volajú prvotnou silou sveta. Na bacuľaté dieťa s krídlami ho premenili až neskorší umelci."
+ },
+ {
+  "terms": [
+   "Ochotnícke divadlo"
+  ],
+  "title": "Ochotnícke divadlo",
+  "text": "Za začiatok slovenského divadla sa pokladá večer v Liptovskom Mikuláši v auguste 1830. Ochotníci hrali Chalupkovo Kocúrkovo a viedol ich kníhviazač a kníhkupec Gašpar Fejérpataky-Belopotocký."
+ },
+ {
+  "terms": [
+   "dormire"
+  ],
+  "title": "Dormitórium",
+  "text": "Z latinského dormire je aj dormitórium, spálňa mníchov v kláštore. Spávali v nej spoločne a oblečení, aby boli po nočnom zazvonení hneď pripravení na modlitbu."
+ },
+ {
+  "terms": [
+   "mens"
+  ],
+  "title": "Mens sana",
+  "text": "Latinská myseľ, ktorú poznáme z výroku mens sana in corpore sano, zdravý duch v zdravom tele. Básnik Juvenalis tým neopísal stav, ale povedal, o čo sa treba bohov modliť."
+ },
+ {
+  "terms": [
+   "somnus"
+  ],
+  "title": "Somnus",
+  "text": "Rímsky boh spánku, po grécky Hypnos, brat Smrti a otec snov. Od jeho mena je hypnóza i nespavosť, odborne insomnia."
+ },
+ {
+  "terms": [
+   "verus"
+  ],
+  "title": "Verus",
+  "text": "Z latinského pravdivý je aj Veronika: tak vraj ľudia skrátili vera icon, pravý obraz, teda plátno s odtlačkom Kristovej tváre."
+ },
+ {
+  "terms": [
+   "paralelizmus"
+  ],
+  "title": "Paralelizmus",
+  "text": "Dve vety alebo časti s rovnakou stavbou vedľa seba. Je to základ hebrejskej poézie: žalmy nerýmujú slová, ale myšlienky, a preto sa dajú tak dobre prekladať."
+ },
+ {
+  "terms": [
+   "Tomáš Garrigue Masaryk",
+   "Masaryk"
+  ],
+  "title": "Tomáš Garrigue Masaryk",
+  "text": "V mladosti sa učil za kováča, no stal sa profesorom filozofie. Stredné meno prijal po manželke, Američanke Charlotte Garrigueovej. Vyše tri roky vojny precestoval, aby presvedčil spojencov o novom štáte."
+ },
+ {
+  "terms": [
+   "Kopčian"
+  ],
+  "title": "Kopčany",
+  "text": "Obec na Záhorí, odkiaľ pochádzal Masarykov otec, kočiš na cisárskych majetkoch. V poli pri nej stojí Kostolík svätej Margity z 9. alebo 10. storočia, jediná stojaca stavba, ktorú spájajú s Veľkou Moravou.",
+  "map": {
+   "lat": 48.785,
+   "lon": 17.11,
+   "radius_km": 0,
+   "span_km": 250,
+   "label": "Kopčany"
+  }
+ },
+ {
+  "terms": [
+   "Descartes"
+  ],
+  "title": "René Descartes",
+  "text": "Francúzsky filozof a matematik, ktorý vymyslel aj súradnice: podľa jeho latinského mena sa volajú karteziánske. Rád vstával neskoro. Švédska kráľovná Kristína ho žiadala na hodiny o piatej ráno a v tamojšej zime zomrel."
+ },
+ {
+  "terms": [
+   "Cogito, ergo sum"
+  ],
+  "title": "Cogito, ergo sum",
+  "text": "Objavilo sa v spise Principia philosophiae. Podobnú myšlienku mal dvanásť storočí pred Descartom svätý Augustín: ak sa mýlim, som."
+ },
+ {
+  "terms": [
+   "Seneca",
+   "Senecu"
+  ],
+  "title": "Seneca",
+  "text": "Rímsky stoik narodený v španielskej Córdobe, ktorý chválil skromnosť a pritom patril k najbohatším ľuďom ríše. Nero ho v roku 65 obvinil zo sprisahania a prikázal mu zomrieť vlastnou rukou."
+ },
+ {
+  "terms": [
+   "Luciliovi"
+  ],
+  "title": "Lucilius",
+  "text": "Rímsky úradník, správca Sicílie, a Senecov priateľ. Dostal od neho 124 listov, ktoré sa zachovali. Odpovede chýbajú, a tak niektorí bádatelia hádajú, že listy boli od začiatku písané pre všetkých."
+ },
+ {
+  "terms": [
+   "Nera"
+  ],
+  "title": "Nero",
+  "text": "Rímsky cisár od svojich šestnástich rokov. Vystupoval ako spevák a na olympijských hrách vyhral aj preteky vozov, z ktorých vypadol. Na huslisa pri požiari Ríma hrať nemohol, husle ešte nejestvovali."
+ },
+ {
+  "terms": [
+   "Slovenské ľudové piesne"
+  ],
+  "title": "Slovenské ľudové piesne",
+  "text": "Zbierali ich už Kollár a Šafárik. Neskôr ich na fonograf nahrával aj maďarský skladateľ Béla Bartók, ktorý si na Slovensku zapísal vyše tritisíc nápevov."
+ },
+ {
+  "terms": [
+   "studnička"
+  ],
+  "title": "Studnička",
+  "text": "Na jar chodili dievčatá čistiť studničky a pramene, aby bola voda celý rok zdravá. Pri vode sa dalo stretnúť bez dozoru, a preto je v piesňach studnička miestom lásky."
+ },
+ {
+  "terms": [
+   "hlinená pec"
+  ],
+  "title": "Hlinená pec",
+  "text": "Bola srdcom izby: varilo sa v nej, pieklo a na nej sa spalo. Deti a starí mali na peci najteplejšie miesto, no kto sa do nej pri tanci oprel, mohol zbúrať celé kúrenie domu."
+ },
+ {
+  "terms": [
+   "Rosa"
+  ],
+  "title": "Rosa",
+  "text": "Nepadá z neba, hoci sa to hovorí. V jasnej noci sa tráva ochladí viac než vzduch a para sa na nej zrazí na kvapky. Pod mrakmi rosa takmer nevznikne."
+ },
+ {
+  "terms": [
+   "Hronský"
+  ],
+  "title": "Jozef Cíger Hronský",
+  "text": "Spisovateľ, ktorý si druhé meno zvolil podľa rieky Hron. Písal aj pre deti, Smelý zajko je jeho. V roku 1945 odišiel do exilu a zomrel v argentínskom Lujáne."
+ },
+ {
+  "terms": [
+   "Matice slovenskej"
+  ],
+  "title": "Matica slovenská",
+  "text": "Vznikla v Martine v roku 1863 zo zbierok ľudí a prvým predsedom bol katolícky biskup Moyzes, podpredsedom evanjelický superintendent Kuzmány. V roku 1875 ju uhorská vláda zatvorila."
+ },
+ {
+  "terms": [
+   "Andrej Sládkovič",
+   "Sládkovič"
+  ],
+  "title": "Andrej Sládkovič",
+  "text": "Vlastným menom Andrej Braxatoris, evanjelický farár, syn učiteľa z Krupiny. Pseudonym je vlastne preklad: braxator je po latinsky pivovarník, po slovensky sládok."
+ },
+ {
+  "terms": [
+   "Márie Pischlovej"
+  ],
+  "title": "Mária Pischlová",
+  "text": "Dcéra štiavnického mešťana, ktorá sa vydala za perníkara Gerzsőa. Jej dom na námestí v Banskej Štiavnici je dnes Bankou lásky, kde sú v trezore zásuvky na vyznania."
+ },
+ {
+  "terms": [
+   "Banskej Štiavnici"
+  ],
+  "title": "Banská Štiavnica",
+  "text": "Mesto striebra a zlata uprostred obrovskej vyhasnutej sopky. V roku 1627 tu v bani ako jedni z prvých na svete lámali skalu pušným prachom a v 18. storočí tu vznikla slávna banícka akadémia.",
+  "map": {
+   "lat": 48.459,
+   "lon": 18.893,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Banská Štiavnica"
+  }
+ },
+ {
+  "terms": [
+   "Halle"
+  ],
+  "title": "Halle",
+  "text": "Univerzitné mesto v strednom Nemecku, kam chodili študovať slovenskí evanjelici. Študoval tu aj Štúr. Z mesta pochádza Georg Friedrich Händel.",
+  "map": {
+   "lat": 51.48,
+   "lon": 11.97,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Halle"
+  }
+ },
+ {
+  "terms": [
+   "Poľanou"
+  ],
+  "title": "Poľana",
+  "text": "Pohorie nad Detvou, zvyšok jednej z najväčších vyhasnutých sopiek v strednej Európe. Stúpa až do výšky 1458 metrov a od roku 1990 je biosférickou rezerváciou UNESCO.",
+  "map": {
+   "lat": 48.65,
+   "lon": 19.48,
+   "radius_km": 10,
+   "span_km": 300,
+   "label": "Poľana"
+  }
+ },
+ {
+  "terms": [
+   "kráľa Mateja"
+  ],
+  "title": "Matej Korvín",
+  "text": "Uhorský kráľ z 15. storočia, ktorý v povestiach chodí po krajine prezlečený a trestá zlých pánov. V Bratislave založil v roku 1465 univerzitu a v Budíne mal jednu z najväčších knižníc Európy."
+ },
+ {
+  "terms": [
+   "Čierneho pluku"
+  ],
+  "title": "Čierny pluk",
+  "text": "Žoldnierska armáda kráľa Mateja, jedna z prvých stálych v Európe. Slúžilo v nej veľa Čechov, Moravanov a Slovákov. V roku 1485 s ňou kráľ dobyl Viedeň."
+ },
+ {
+  "terms": [
+   "fujaru"
+  ],
+  "title": "Fujara",
+  "text": "Basová pastierska píšťala, dlhá až okolo 180 centimetrov, a pritom má iba tri dierky. Tóny sa menia silou dychu. UNESCO ju v roku 2005 vyhlásilo za majstrovské dielo dedičstva ľudstva."
+ },
+ {
+  "terms": [
+   "Pavol Országh Hviezdoslav",
+   "Hviezdoslav"
+  ],
+  "title": "Pavol Országh Hviezdoslav",
+  "text": "Prvé básne písal po maďarsky a nemecky, po slovensky začal až ako študent. Preložil Hamleta aj Fausta. Jeho meno nesie asteroid a recitátorská súťaž Hviezdoslavov Kubín."
+ },
+ {
+  "terms": [
+   "Námestove"
+  ],
+  "title": "Námestovo",
+  "text": "Mestečko na hornej Orave, ktoré žilo z plátenníctva a obchodu s modrotlačou. Dolnú časť zaplavila Oravská priehrada a mesto sa z veľkej časti vystavalo nanovo.",
+  "map": {
+   "lat": 49.407,
+   "lon": 19.48,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Námestovo"
+  }
+ },
+ {
+  "terms": [
+   "Hájnik"
+  ],
+  "title": "Hájnik",
+  "text": "Strážca panského lesa, ktorý chytal pytliakov a zlodejov dreva. V dedine nemal ľahký život: jedol panský chlieb a na susedov musel dozerať."
+ },
+ {
+  "terms": [
+   "Kukučín"
+  ],
+  "title": "Martin Kukučín",
+  "text": "Lekár z oravskej Jasenovej, ktorý žil na ostrove Brač a potom v Punta Arenas pri Magalhãesovom prielive. Z ostrova je jeho najslávnejší román Dom v stráni."
+ },
+ {
+  "terms": [
+   "Zeman",
+   "Zemania"
+  ],
+  "title": "Zeman",
+  "text": "Príslušník najnižšej šľachty. Po zrušení poddanstva v roku 1848 stratili zemania prácu poddaných aj výsady a mnohým zostali len dlhy, titul a pýcha."
+ },
+ {
+  "terms": [
+   "kúrie"
+  ],
+  "title": "Kúria",
+  "text": "Zemiansky dom, väčší než sedliacky, menší než kaštieľ. Slovo je z latinského curia, sídla rímskeho senátu, a to isté meno má aj pápežský úrad."
+ },
+ {
+  "terms": [
+   "Dalmácii"
+  ],
+  "title": "Dalmácia",
+  "text": "Chorvátske pobrežie Jadranu s vyše tisíckou ostrovov a skalísk. Podľa nej sa volá pes dalmatín a možno aj dalmatika, rúcho kňazských pomocníkov.",
+  "map": {
+   "lat": 43.5,
+   "lon": 16.5,
+   "radius_km": 130,
+   "span_km": 700,
+   "label": "Dalmácia"
+  }
+ },
+ {
+  "terms": [
+   "Dominik Tatarka",
+   "Tatarka"
+  ],
+  "title": "Dominik Tatarka",
+  "text": "Spisovateľ, ktorý preložil francúzskych autorov a študoval v Prahe a na Sorbonne. V 70. a 80. rokoch smel publikovať iba v samizdate a v exile, a stal sa prvým nositeľom Ceny Jaroslava Seiferta."
+ },
+ {
+  "terms": [
+   "Chartu 77"
+  ],
+  "title": "Charta 77",
+  "text": "Vyhlásenie, ktoré v januári 1977 pripomenulo československej vláde, že sama podpísala zmluvy o ľudských právach. Na Slovensku ju podpísalo len niekoľko desiatok ľudí. Medzi hovorcami bol Václav Havel."
+ },
+ {
+  "terms": [
+   "Chruščov"
+  ],
+  "title": "Nikita Chruščov",
+  "text": "Sovietsky vodca, ktorý vo februári 1956 čítal delegátom asi štyri hodiny tajný prejav o Stalinovi. O pár mesiacov neskôr poslal tanky do Maďarska."
+ },
+ {
+  "terms": [
+   "Kultúrnom živote"
+  ],
+  "title": "Kultúrny život",
+  "text": "Týždenník slovenských spisovateľov. V šesťdesiatych rokoch ho čítali aj Česi a zakázané články si podávali z ruky do ruky. Po okupácii v auguste 1968 ho zastavili."
+ },
+ {
+  "terms": [
+   "Námestí SNP"
+  ],
+  "title": "Námestie SNP",
+  "text": "Srdce Bratislavy nesie meno Slovenského národného povstania z roku 1944. V novembri 1989 na ňom k ľuďom hovorili herec Milan Kňažko a ochranca prírody Ján Budaj."
+ },
+ {
+  "terms": [
+   "17. novembra"
+  ],
+  "title": "17. november",
+  "text": "V ten deň roku 1989 polícia zbila študentský pochod na Národnej triede v Prahe. O deň skôr vyšli do ulíc aj študenti v Bratislave."
+ },
+ {
+  "terms": [
+   "pesničkárom"
+  ],
+  "title": "Pesničkár",
+  "text": "Spevák s gitarou, ktorý si texty píše sám. V Československu ich úrady nútili chodiť na skúšky, takzvané prehrávky, a kto odpovedal nesprávne, nesmel verejne hrať."
+ },
+ {
+  "terms": [
+   "vysťahovalcami"
+  ],
+  "title": "Vysťahovalci",
+  "text": "Pred prvou svetovou vojnou odišlo zo slovenských stolíc do Ameriky asi pol milióna ľudí, najmä do baní a hutí Pensylvánie. V Pittsburghu sa potom podpisovala dohoda o spoločnom štáte Čechov a Slovákov."
+ },
+ {
+  "terms": [
+   "gramofónovú platňu"
+  ],
+  "title": "Gramofónová platňa",
+  "text": "Vynašiel ju Emile Berliner v roku 1887. Prvé hrali asi dve minúty. Vyrábali sa zo šelaku, živice, ktorú vylučuje ázijský hmyz, a pri páde sa rozbili ako tanier."
+ },
+ {
+  "terms": [
+   "Churchill"
+  ],
+  "title": "Winston Churchill",
+  "text": "Britský premiér, ktorý v škole bojoval s vadou reči. Prejavy sa učil naspamäť a písal si ich ako básne. V roku 1953 dostal Nobelovu cenu za literatúru."
+ },
+ {
+  "terms": [
+   "Dolnej snemovni"
+  ],
+  "title": "Dolná snemovňa",
+  "text": "Poslanci v nej sedia oproti sebe a delia ich červené čiary na koberci, údajne vzdialené na dva meče. Miest je menej než poslancov, preto pri veľkých prejavoch mnohí stoja."
+ },
+ {
+  "terms": [
+   "Máze"
+  ],
+  "title": "Máza",
+  "text": "Rieka, ktorá pramení vo Francúzsku a cez Belgicko tečie do Holandska. Pri Sedane ju nemecké tanky prekročili 13. mája 1940 na mieste, kde ich francúzske velenie nečakalo."
+ },
+ {
+  "terms": [
+   "John F. Kennedy",
+   "Kennedy"
+  ],
+  "title": "John F. Kennedy",
+  "text": "Najmladší zvolený americký prezident. Berlínsku vetu si na kartičku napísal foneticky: ish bin ein Bearleener. O päť mesiacov neskôr ho zastrelili v Dallase."
+ },
+ {
+  "terms": [
+   "postavení múru"
+  ],
+  "title": "Berlínsky múr",
+  "text": "Vznikol cez noc z 12. na 13. augusta 1961, najprv ako ostnatý drôt. Obkľučoval celý Západný Berlín v dĺžke asi 155 kilometrov a stál vyše 28 rokov."
+ },
+ {
+  "terms": [
+   "Západnom Berlíne",
+   "Západný Berlín"
+  ],
+  "title": "Západný Berlín",
+  "text": "Keď v roku 1948 Sovieti uzavreli cesty, spojenci ho takmer rok zásobovali letecky. Lietadlá dovážali uhlie aj múku a niektorí piloti zhadzovali deťom čokoládu na malých padákoch.",
+  "map": {
+   "lat": 52.49,
+   "lon": 13.28,
+   "radius_km": 14,
+   "span_km": 500,
+   "label": "Západný Berlín"
+  }
+ },
+ {
+  "terms": [
+   "podkovy"
+  ],
+  "title": "Podkova",
+  "text": "Železná podkova na klince sa v Európe bežne rozšírila až okolo roku 1000. Klince prechádzajú necitlivou rohovinou, takže kôň podkúvanie nebolí. Dvere si ňou ľudia chránili pred zlom."
+ },
+ {
+  "terms": [
+   "hrach"
+  ],
+  "title": "Hrach",
+  "text": "Na hrachu v kláštornej záhrade v Brne objavil mních Gregor Mendel zákony dedičnosti. Vypestoval takmer tridsaťtisíc rastlín a svet jeho prácu tridsaťpäť rokov nevnímal."
+ },
+ {
+  "terms": [
+   "roľník"
+  ],
+  "title": "Poddanstvo",
+  "text": "Slovenskí roľníci boli do roku 1848 poddaní: odrábali robotu na panskom, dávali deviatok z úrody a desiatok cirkvi. Mária Terézia v urbári z roku 1767 presne určila, koľko dní v týždni."
+ },
+ {
+  "terms": [
+   "šašovia"
+  ],
+  "title": "Dvorný šašo",
+  "text": "Poľský Stańczyk slúžil trom kráľom a na obraze Jana Matejka smúti sám, kým sa dvor zabáva. Zvončeky a oslie uši patrili k jeho čiapke, akejsi korune naruby."
+ },
+ {
+  "terms": [
+   "mestských strelcov"
+  ],
+  "title": "Mestskí strelci",
+  "text": "Bratstvá mešťanov, ktorí sa cvičili v streľbe, aby vedeli brániť hradby. Najlepší sa stal na rok kráľom strelcov. Bratislavskí strelci zanechali zbierku veselo maľovaných terčov."
+ },
+ {
+  "terms": [
+   "zabíjačke"
+  ],
+  "title": "Zabíjačka",
+  "text": "Zimný sviatok celého dvora. Klobásy, jaternice a slanina sa údili a mali vydržať do leta, a susedom sa posielala na ochutnanie zabíjačková polievka."
+ },
+ {
+  "terms": [
+   "bola rukavica"
+  ],
+  "title": "Rytierska rukavica",
+  "text": "Železná rukavica mala na každý prst rad pohyblivých plechov ako chrbát raka. Pri korunovácii anglických kráľov hádzal rukavicu na zem kráľovský šampión a vyzýval každého, kto by nárok panovníka popieral."
+ },
+ {
+  "terms": [
+   "znakom sudcovskej moci"
+  ],
+  "title": "Zlomená palica",
+  "text": "Palica patrila aj dedinskému richtárovi: zvolával s ňou obec a svojmu nástupcovi ju slávnostne odovzdal. Keď ju sudca nad odsúdeným zlomil, odvolania už nebolo."
+ },
+ {
+  "terms": [
+   "Index zakázaných kníh"
+  ],
+  "title": "Index zakázaných kníh",
+  "text": "Boli na ňom Galileo, Kopernik, Descartes, Hugo aj oba Dumasovia. Flaubertovu Pani Bovaryovú doň zapísali v roku 1864. Kto chcel študovať, mohol si vyžiadať povolenie."
+ },
+ {
+  "terms": [
+   "zovrelo"
+  ],
+  "title": "Tlakový hrniec",
+  "text": "Pod pokrievkou stúpne tlak a voda vrie pri vyššej teplote. Denis Papin podľa toho v roku 1679 zostrojil prvý tlakový hrniec a učencom z Kráľovskej spoločnosti v ňom uvaril kosti domäkka."
+ },
+ {
+  "terms": [
+   "komára"
+  ],
+  "title": "Komár",
+  "text": "Krv pije len samica, lebo potrebuje bielkoviny na vajíčka. Bzučí preto, že mávne krídlami niekoľkostokrát za sekundu, a samček ju podľa výšky tónu nájde."
+ },
+ {
+  "terms": [
+   "vedie, hrá prím"
+  ],
+  "title": "Prím",
+  "text": "Z latinského prima, prvá. V ľudovej hudbe hrá prím primáš a ostatní ho počúvajú. Kontráš drží rytmus a mnohí hudobníci tvrdia, že podľa neho sa spozná dobrá kapela."
+ },
+ {
+  "terms": [
+   "muchy"
+  ],
+  "title": "Mucha",
+  "text": "Mucha vidí pohyb rýchlejšie než človek a na úder zareaguje za menej než desatinu sekundy. Plácačka má preto dierky, aby pred sebou netlačila vzduch, ktorý ju varuje."
+ },
+ {
+  "terms": [
+   "sedem nebies"
+  ],
+  "title": "Sedem nebies",
+  "text": "Starovekí hvezdári videli sedem pohyblivých telies: Slnko, Mesiac a päť planét. Každému patrila vlastná sféra nad zemou, a podľa nich je aj sedem dní v týždni."
+ },
+ {
+  "terms": [
+   "Matúšovom evanjeliu"
+  ],
+  "title": "Matúšovo evanjelium",
+  "text": "Prvé v poradí v Novom zákone. Tradícia ho pripisuje Matúšovi, vyberačovi daní. Je v ňom Kázeň na vrchu a jediné spomína mudrcov od východu, no neuvádza, že boli traja."
+ },
+ {
+  "terms": [
+   "podmýva brehy"
+  ],
+  "title": "Meandre",
+  "text": "Rieka na vonkajšej strane zákruty breh odnáša a na vnútornej ho ukladá. Tak vznikajú slučky zvané meandre, podľa kľukatej rieky Maiandros v dnešnom Turecku."
+ },
+ {
+  "terms": [
+   "ihla"
+  ],
+  "title": "Ihla",
+  "text": "Ihlu s uškom poznali ľudia už pred štyridsiatimi tisícmi rokov, vyrábali ju z kosti. Až ona dovolila zošiť priliehavé kožušiny a prežiť v ľadovej dobe na Sibíri."
+ },
+ {
+  "terms": [
+   "vykonštruované obvinenia"
+  ],
+  "title": "Vykonštruovaný proces",
+  "text": "Súd, v ktorom je rozsudok hotový vopred. V päťdesiatych rokoch sa v Československu obžalovaní učili výpovede naspamäť. Tak v roku 1954 odsúdili na doživotie aj Gustáva Husáka."
+ },
+ {
+  "terms": [
+   "maslo"
+  ],
+  "title": "Maslo",
+  "text": "Smotana sa mútila v drevenej nádobe s piestom, až kým sa tuk nezhlukol. Trvalo to aj hodinu a zostal z toho cmar. Na jeden kilogram treba vyše dvadsať litrov mlieka."
+ },
+ {
+  "terms": [
+   "trhu",
+   "starých trhoch"
+  ],
+  "title": "Trh",
+  "text": "Právo konať trh udeľoval kráľ a mestá si ho strážili. Dni trhov ostali v menách obcí: Dunajská Streda, Plavecký Štvrtok alebo Spišský Štvrtok."
+ },
+ {
+  "terms": [
+   "Holub"
+  ],
+  "title": "Holub",
+  "text": "Vie sa vrátiť domov aj zo vzdialenosti stoviek kilometrov. Orientuje sa podľa slnka, zemského magnetizmu a zrejme aj podľa pachu. V roku 1850 nosili holuby burzové správy medzi Aachenom a Bruselom."
+ },
+ {
+  "terms": [
+   "octu"
+  ],
+  "title": "Ocot",
+  "text": "Víno zmenia na ocot baktérie, ktoré potrebujú vzduch. Vo Francúzsku sa volá vinaigre, kyslé víno, a rímski vojaci ho pili riedený vodou pod menom posca."
+ },
+ {
+  "terms": [
+   "cez rieku"
+  ],
+  "title": "Brody a kompy",
+  "text": "Mostov bývalo málo, a tak prejsť rieku znamenalo poznať plytký brod alebo zaplatiť prievozníkovi. Kompy premávajú aj dnes, napríklad cez Moravu do Rakúska."
+ },
+ {
+  "terms": [
+   "duobus litigantibus tertius gaudet"
+  ],
+  "title": "Tretí sa smeje",
+  "text": "Myšlienka je stará ako Ezopova bájka, v ktorej sa lev a medveď pobijú o jelenča do bezvládia. Líška prejde pomedzi nich a korisť si odnesie."
+ },
+ {
+  "terms": [
+   "tŕní"
+  ],
+  "title": "Tŕnie",
+  "text": "Botanicky má ruža ostne a hloh tŕne: tŕň je premenený konárik, osteň len výrastok kôry. Príslovie Bez tŕnia niet ruže sa teda prísne vzaté mýli."
+ },
+ {
+  "terms": [
+   "ranný vták"
+  ],
+  "title": "Ranný vták",
+  "text": "Vtáky spievajú na svitaní najsilnejšie. Vzduch je pokojný, hlas sa nesie ďaleko a na hľadanie potravy je ešte tma, takže čas sa dá využiť na obranu územia."
+ },
+ {
+  "terms": [
+   "mal jazdec"
+  ],
+  "title": "Strmeň",
+  "text": "Do Európy ho v 6. až 7. storočí priniesli Avari, jazdci, ktorí sídlili aj na južnom Slovensku. V strmeňoch sa dalo oprieť, postaviť a pevne udrieť."
+ },
+ {
+  "terms": [
+   "böhmische Dörfer"
+  ],
+  "title": "České dediny",
+  "text": "Zemepisné mená z Čiech boli Nemcom nezrozumiteľné. Každý národ má svoju nezrozumiteľnú reč: Angličania hovoria, že je to pre nich gréčtina, a Gréci, že čínština."
+ },
+ {
+  "terms": [
+   "nápadníka"
+  ],
+  "title": "Nápadník",
+  "text": "Na dedine chodil na pytačky s pytačom, výrečným mužom, ktorý začal zďaleka, napríklad že hľadajú zatúlanú jalovičku. Na odpovedi rodičov záležalo často viac ako na dievčine."
+ },
+ {
+  "terms": [
+   "Mačka"
+  ],
+  "title": "Mačka",
+  "text": "Skrotla sama, keď ľudia na Blízkom východe pred takmer desaťtisíc rokmi začali skladovať obilie a prišli zaň myši. Na Cypre našli hrob človeka s mačkou starý asi 9500 rokov."
+ },
+ {
+  "terms": [
+   "na Martina"
+  ],
+  "title": "Deň svätého Martina",
+  "text": "11. novembra sa končil hospodársky rok: platili sa nájmy, prepúšťala sa čeľaď a piekla sa hus. Svätý Martin, ktorý sa s žobrákom rozdelil o plášť, sa narodil v Panónii, v dnešnom Szombathelyi."
+ },
+ {
+  "terms": [
+   "Tantalos"
+  ],
+  "title": "Tantalos",
+  "text": "Bohom podľa mýtu predložil na hostine vlastného syna, aby zistil, či to spoznajú. Podľa neho sa volá prvok tantal, ktorý ponorený v kyseline nič z nej neprijme."
+ },
+ {
+  "terms": [
+   "podsvetí"
+  ],
+  "title": "Podsvetie",
+  "text": "Grécku ríšu mŕtvych strážil trojhlavý pes Kerberos a prievozník Charón pýtal za cestu mincu. Preto Gréci vkladali mŕtvym do úst obolos."
+ },
+ {
+  "terms": [
+   "krokodíl"
+  ],
+  "title": "Krokodíl",
+  "text": "Slzy mu tečú, keď pri jedle hltá vzduch, ktorý mu ich vytláča z očí. Stredoveký bestseller Jeana de Mandeville z nich urobil dôkaz falše. Dodnes je krokodíl bližším príbuzným vtáka než jašterice."
+ },
+ {
+  "terms": [
+   "znehybnejú"
+  ],
+  "title": "Tanatóza",
+  "text": "Tak vedci volajú predstieranú smrť, podľa gréckeho boha Thanata. Okrem chrobákov ju ovládajú aj vačice a hady. Užovka sa pritom prevráti na chrbát a vyplazí jazyk."
+ },
+ {
+  "terms": [
+   "valašskí pastieri"
+  ],
+  "title": "Valašskí pastieri",
+  "text": "Horskí chovatelia oviec, ktorí sa sťahovali po hrebeňoch Karpát a dostávali od zemepánov vlastné valašské právo. Na čele osady stál šoltýs a daň sa platila v ovciach a syre."
+ },
+ {
+  "terms": [
+   "chránené zemepisné označenie"
+  ],
+  "title": "Chránené zemepisné označenie",
+  "text": "Značka, ktorá dovolí meno výrobku používať len v kraji jeho pôvodu. Takto je chránený aj skalický trdelník, prvý slovenský výrobok v tomto zozname."
+ },
+ {
+  "terms": [
+   "Plod z Ameriky"
+  ],
+  "title": "Rajčiak",
+  "text": "Európania sa ho dlho báli, lebo patrí k príbuzným ľuľkovca. Pestovali ho ako ozdobu a v Taliansku sa paradajkové omáčky ujali až koncom 17. storočia."
+ },
+ {
+  "terms": [
+   "pomme de terre"
+  ],
+  "title": "Pomenovanie zemiaka",
+  "text": "Zemiak vypestovali Indiáni v Andách asi pred ôsmimi tisícmi rokov. Francúzov naň vraj nalákal lekárnik Parmentier: pole dal strážiť vojakmi, aby si ľudia mysleli, že je vzácny."
+ },
+ {
+  "terms": [
+   "súkvetie"
+  ],
+  "title": "Súkvetie",
+  "text": "Karfiol je kapusta, ktorej kvety sa zastavili v raste. Tá istá rastlina dala šľachtením aj kel, kaleráb, brokolicu a ružičkový kel, stačilo uprednostniť inú časť."
+ },
+ {
+  "terms": [
+   "rakúskej nemčiny",
+   "rakúsku nemčinu"
+  ],
+  "title": "Rakúska nemčina",
+  "text": "Po vstupe do Európskej únie si Rakúsko nechalo zmluvou chrániť 23 vlastných slov z kuchyne, medzi nimi Paradeiser, Karfiol, Erdäpfel a Marillen."
+ },
+ {
+  "terms": [
+   "kaša"
+  ],
+  "title": "Kaša",
+  "text": "Pred zemiakmi bola na Slovensku základom jedálneho lístka: z prosa, jačmeňa, pohánky či hrachu. V rozprávke sa hrnček varí sám a kaša zaplaví celú dedinu."
+ },
+ {
+  "terms": [
+   "sviečková"
+  ],
+  "title": "Sviečková",
+  "text": "Meno dostala podľa mäsa, sviečkovice, dlhého svalu pozdĺž chrbtice. Prečo sa volá sviečkovica, isté nie je, možno pre podobu so sviecou."
+ },
+ {
+  "terms": [
+   "strihať"
+  ],
+  "title": "Strih odevu",
+  "text": "Starý kroj sa strihal z rovných pásov, aby z prácne tkaného plátna nič nevyšlo nazmar. Oblé kusy sú až mestská móda."
+ },
+ {
+  "terms": [
+   "Weihnachten"
+  ],
+  "title": "Weihnachten",
+  "text": "Je to vlastne starý datív množného čísla, z výrazu na posvätných nociach. Myslí sa ním dvanásť nocí od Vianoc do Troch kráľov, v ktorých sa podľa povier nesmelo prať ani priasť."
+ },
+ {
+  "terms": [
+   "vigília"
+  ],
+  "title": "Vigília",
+  "text": "Latinsky bdenie. Rímski vojaci delili noc na štyri stráže, vigilie, a kresťania z nich prevzali nočné modlitby. Na Bielu sobotu sa v nej svätí oheň a veľká svieca paškál."
+ },
+ {
+  "terms": [
+   "pesach"
+  ],
+  "title": "Pesach",
+  "text": "Židovský sviatok pripomína odchod z egyptského otroctva. Pri večeri sa je nekvasený chlieb maces a horké byliny a najmladšie dieťa sa pýta, čím sa táto noc líši od všetkých ostatných."
+ },
+ {
+  "terms": [
+   "rendez-vous"
+  ],
+  "title": "Rendez-vous",
+  "text": "Kozmonauti ho používajú pre stretnutie dvoch lodí na obežnej dráhe. Prvé sa podarilo v decembri 1965, keď sa Gemini 6 a 7 priblížili na tridsať centimetrov."
+ },
+ {
+  "terms": [
+   "zásuvku"
+  ],
+  "title": "Zásuvka",
+  "text": "Zásuvky sa stali bežnými až v 17. storočí. Predtým sa všetko ukladalo do truhlice a čo človek hľadal, ležalo spravidla naspodku."
+ },
+ {
+  "terms": [
+   "liatinový sporák"
+  ],
+  "title": "Liatinový sporák",
+  "text": "Lacnú liatinu priniesli huty 18. storočia a gróf Rumford navrhol ohnisko, z ktorého teplo neuniká do komína. Na Slovensku odlievali sporáky a kachle napríklad v Hronci."
+ },
+ {
+  "terms": [
+   "komora"
+  ],
+  "title": "Komora",
+  "text": "Pred chladničkou rozhodovala o zime: bývala na severnej strane domu, s malým oknom a hrubými múrmi. Slovo je z gréckeho kamara, klenutá miestnosť, odkiaľ je aj kamera a kamarát."
+ },
+ {
+  "terms": [
+   "Jej pancier"
+  ],
+  "title": "Pancier korytnačky",
+  "text": "Nie je to domček, z ktorého by sa dalo vyliezť. Vyrástol z rebier a chrbtice, a korytnačka preto cez pancier cíti dotyk. Na slovenskom juhu žije jediný pôvodný druh, korytnačka močiarna."
+ },
+ {
+  "terms": [
+   "berylu"
+  ],
+  "title": "Beryl",
+  "text": "Minerál, ktorého zelená odroda je smaragd a modrá akvamarín. Prvé okuliare vznikli koncom 13. storočia v Taliansku a s berylom sa spája aj nemecké Brille."
+ },
+ {
+  "terms": [
+   "opevnené sídlo"
+  ],
+  "title": "Zámok a hrad",
+  "text": "Na Slovensku stojí vyše sto hradov a zrúcanín. Najväčší je Spišský hrad s rozlohou okolo štyroch hektárov, ktorý v roku 1780 vyhorel a nikto ho už neobnovil."
+ },
+ {
+  "terms": [
+   "tramway"
+  ],
+  "title": "Konská železnica",
+  "text": "Anglické slovo znamená koľajovú cestu, tram bol v baniach vozík alebo trám. V Bratislave ju predbehla iná novinka, konská železnica do Svätého Jura z roku 1840, prvá v Uhorsku."
+ },
+ {
+  "terms": [
+   "medzimestskou električkou"
+  ],
+  "title": "Viedenská električka",
+  "text": "Jazdila od roku 1914 medzi Bratislavou a Viedňou a Bratislavčania ňou chodili do divadla či na kávu. Po rozpade monarchie ju zdržali hranice a colníci a skončila sa v roku 1945."
+ },
+ {
+  "terms": [
+   "helikoptéra"
+  ],
+  "title": "Ján Bahýľ",
+  "text": "Vynálezca zo Zvolenskej Slatiny, ktorý si dal patentovať stroj so vzdušnými skrutkami a v roku 1905 sa s ním v Bratislave vzniesol pár metrov nad zem. Patrí k priekopníkom vrtuľníka."
+ },
+ {
+  "terms": [
+   "Galileo Galilei"
+  ],
+  "title": "Galileo Galilei",
+  "text": "Profesor z Padovy, ktorý si ďalekohľad postavil podľa správy z Holandska. Za učenie, že sa Zem hýbe, ho inkvizícia v roku 1633 odsúdila na domáce väzenie do smrti."
+ },
+ {
+  "terms": [
+   "črpákov"
+  ],
+  "title": "Črpák",
+  "text": "Drevená nádoba na žinčicu, ktorú bačovia vyrezávali z jaseňa či javora. Ucho má často podobu hada, psa alebo celej pastierskej scény a na každom kuse je iné."
+ },
+ {
+  "terms": [
+   "oscypek"
+  ],
+  "title": "Oscypek",
+  "text": "Goralský údený syr z poľských Tatier. Keď ho Poľsko chcelo zapísať na európsky zoznam, Slovensko sa ohradilo. Dohodli sa: oscypek a oštiepok sú dva rôzne syry a chránené sú oba."
+ },
+ {
+  "terms": [
+   "Valónsko"
+  ],
+  "title": "Valónsko",
+  "text": "Frankofónny juh Belgicka. Germánske slovo pre cudzincov ukrýva aj poľské Włochy, Taliansko, a vlašský orech, teda orech z románskych krajov."
+ },
+ {
+  "terms": [
+   "valaška"
+  ],
+  "title": "Valaška",
+  "text": "Palica a sekerka v jednom: pastier sa o ňu opieral, rúbal ňou konáre a bránil sa vlkom. Dnes sa s ňou tancuje odzemok a Jánošíka si bez nej nik nevie predstaviť."
+ },
+ {
+  "terms": [
+   "čardáši"
+  ],
+  "title": "Čardáš",
+  "text": "Tanec, ktorého meno je z maďarského csárda, hostinec na puste. Začína sa pomalou časťou a postupne sa zrýchľuje. V 40. rokoch 19. storočia ho pretancovali až na plesy uhorskej šľachty."
+ },
+ {
+  "terms": [
+   "husárskeho",
+   "husári"
+  ],
+  "title": "Husár",
+  "text": "Ľahký uhorský jazdec. Uniformu so šnurovaním a kabátikom prehodeným cez plece okopírovala takmer celá Európa. Slovo k Maďarom zrejme prišlo z juhu, kde gusar znamenal lupiča."
+ },
+ {
+  "terms": [
+   "Františka I"
+  ],
+  "title": "František I.",
+  "text": "Francúzsky kráľ, ktorý k sebe pozval starého Leonarda da Vinci. Preto visí Mona Líza v Paríži a nie vo Florencii."
+ },
+ {
+  "terms": [
+   "korbáčom"
+  ],
+  "title": "Šibačka na Slovensku",
+  "text": "Korbáč sa pletie z ôsmich i viacerých vŕbových prútov a slovo prišlo z tureckého kirbač. Na východe Slovenska sa skôr oblieva vodou a oblievači chodili kedysi s vedrami rovno zo studne."
+ },
+ {
+  "terms": [
+   "Husiti"
+  ],
+  "title": "Husiti v Tábore",
+  "text": "Stúpenci Jana Husa sa v novom meste vzdali majetku a peniaze hádzali do spoločných kadí. Uličky staviali kľukaté, aby sa v nich nepriateľ stratil."
+ },
+ {
+  "terms": [
+   "biblickej hory",
+   "hory Tábor"
+  ],
+  "title": "Hora Tábor",
+  "text": "Osamelý okrúhly kopec v Galilei, vysoký 575 metrov. Evanjeliá meno hory premenenia neuvádzajú, s Táborom ju spojila až neskoršia tradícia.",
+  "map": {
+   "lat": 32.687,
+   "lon": 35.39,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Tábor"
+  }
+ },
+ {
+  "terms": [
+   "majetok po predkoch"
+  ],
+  "title": "Dedičné právo",
+  "text": "V Uhorsku dedili pôdu všetci synovia rovným dielom. Preto sú slovenské polia rozdrobené a dodnes má niekedy jedna parcela desiatky vlastníkov, z ktorých mnohí už nežijú."
+ },
+ {
+  "terms": [
+   "naturáliách"
+  ],
+  "title": "Naturálie",
+  "text": "Platba tovarom namiesto peňazí. Cirkvi patril desiatok, desatina úrody, zvierat aj vína, a na jeho skladovanie sa stavali zvláštne sýpky."
+ },
+ {
+  "terms": [
+   "pochovávaním basy"
+  ],
+  "title": "Pochovávanie basy",
+  "text": "Paródia na pohreb v poslednú fašiangovú noc: basa leží na márach, falošný farár číta žartovné hriechy dediny a plačky zavýjajú. O polnoci hudba zmĺkne na štyridsať dní."
+ },
+ {
+  "terms": [
+   "svätojánske vatry"
+  ],
+  "title": "Svätojánska noc",
+  "text": "Najkratšia noc roka, keď mali mať byliny najväčšiu moc. Páry skákali cez oheň držiac sa za ruky: ak sa nepustili, vydržia spolu."
+ },
+ {
+  "terms": [
+   "upírmi"
+  ],
+  "title": "Cesnak a upíri",
+  "text": "V Európe vypukla upírska horúčka v 18. storočí, po úradných správach zo srbských dedín. Lekár Márie Terézie Gerard van Swieten poveru vyvrátil a cisárovná vykopávanie mŕtvych zakázala."
+ },
+ {
+  "terms": [
+   "naverbovaný"
+  ],
+  "title": "Verbovanie",
+  "text": "Služba trvala dlhé roky, často doživotne, preto sa víno a hudba hodili. Verbunk z hraníc Slovenska a Moravy, slovácky verbuňk, zapísalo UNESCO medzi svetové dedičstvo ľudstva."
+ },
+ {
+  "terms": [
+   "Bocskai"
+  ],
+  "title": "Štefan Bočkaj",
+  "text": "Sedmohradský knieža, ktorý sa v roku 1604 vzbúril proti Habsburgovcom. Sultán mu poslal korunu, no on ju prijal len ako dar, nie ako znak kráľa."
+ },
+ {
+  "terms": [
+   "Dóžu"
+  ],
+  "title": "Juraj Dóža",
+  "text": "Sikulský zeman, ktorého v roku 1514 vymenovali za veliteľa križiackej výpravy proti Turkom. Zhromaždení roľníci sa obrátili proti pánom. Popravili ho vraj na rozžeravenom tróne."
+ },
+ {
+  "terms": [
+   "Rákociho"
+  ],
+  "title": "František II. Rákoci",
+  "text": "Knieža vychované u jezuitov a neskôr najbohatší magnát Uhorska. Po prehranom povstaní odišiel do Poľska, Francúzska a Turecka. Od roku 1906 leží v košickom dóme."
+ },
+ {
+  "terms": [
+   "pratur"
+  ],
+  "title": "Pratur",
+  "text": "Predok domáceho dobytka, v kohútiku vysoký až 180 centimetrov. Posledná krava uhynula v poľskom Jaktorówe v roku 1627. Kreslili ho už umelci v jaskyni Lascaux."
+ },
+ {
+  "terms": [
+   "Truhlica s vankúšmi"
+  ],
+  "title": "Truhlica s výbavou",
+  "text": "Maľovaná truhlica sa na svadbe viezla na voze cez dedinu, aby každý videl, čo si nevesta nesie. Duchny a vankúše sa plnili perím, ktoré sa celé zimy páralo na páračkách."
+ },
+ {
+  "terms": [
+   "UNESCO"
+  ],
+  "title": "UNESCO",
+  "text": "Organizácia so sídlom v Paríži vedie zoznam svetového dedičstva od roku 1978. Podnetom bola záchrana egyptských chrámov v Abú Simbeli, ktoré preniesli pred vodou Asuánskej priehrady."
+ },
+ {
+  "terms": [
+   "Kýčera"
+  ],
+  "title": "Kýčera",
+  "text": "Meno desiatok kopcov na slovenskej, poľskej, ukrajinskej i rumunskej strane Karpát. Jazykovedci sa sporia, či je slovo slovanské, alebo ho roznesli valasi."
+ },
+ {
+  "terms": [
+   "bača"
+  ],
+  "title": "Bača",
+  "text": "Vedúci salaša, ktorý ručil za každú zverenú ovcu a robil syr. Pomáhali mu valasi a najmladší hoňelník naháňal ovce do strungy. Od gazdov sa preberali na jar a vracali na jeseň."
+ },
+ {
+  "terms": [
+   "signare"
+  ],
+  "title": "Signare",
+  "text": "Od latinského signum, znamenie, je aj signál, signatúra a dizajn. Kto nevedel písať, podpisoval zmluvu krížikom, a ten istý kríž bol zároveň prísahou."
+ },
+ {
+  "terms": [
+   "Mýtnik"
+  ],
+  "title": "Mýtnik",
+  "text": "V evanjeliách patria mýtnici medzi opovrhovaných ľudí, lebo vyberali dane pre Rím a brali si navyše. Mýtnikom bol aj apoštol Matúš."
+ },
+ {
+  "terms": [
+   "brodoch"
+  ],
+  "title": "Brod",
+  "text": "Plytké miesto, kde sa dala rieka prejsť pešo alebo s vozom. Zostal v menách miest: Uherský Brod, no aj Oxford, volský brod, a Frankfurt, brod Frankov."
+ },
+ {
+  "terms": [
+   "Banská Bystrica"
+  ],
+  "title": "Baníctvo",
+  "text": "Banská Bystrica stála na medi. V 16. storočí ju Thurzovci a Fuggerovci vyvážali cez Benátky a Lisabon až do Indie a kryli sa ňou aj strechy európskych kostolov.",
+  "map": {
+   "lat": 48.736,
+   "lon": 19.146,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Banská Bystrica"
+  }
+ },
+ {
+  "terms": [
+   "Pavol Jozef Šafárik"
+  ],
+  "title": "Pavol Jozef Šafárik",
+  "text": "Jazykovedec z Kobeliarova, ktorý v Slovanských starožitnostiach dokazoval, že Slovania sú v Európe od pradávna. V Prahe trel takú biedu, že mu priatelia posielali peniaze."
+ },
+ {
+  "terms": [
+   "Prešporok",
+   "Pressburg",
+   "Pozsony"
+  ],
+  "title": "Prešporok",
+  "text": "Hlavné mesto Uhorska od roku 1536, keď Budín ohrozovali Turci. V Dóme svätého Martina tu korunovali jedenásť kráľov, medzi nimi v roku 1741 Máriu Teréziu.",
+  "map": {
+   "lat": 48.144,
+   "lon": 17.11,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Bratislava"
+  }
+ },
+ {
+  "terms": [
+   "Danubius"
+  ],
+  "title": "Danubius",
+  "text": "Dunaj bol pre Rimanov hranicou ríše, ktorú strážili tábory a loďstvo. Dve jej pevnosti sú na Slovensku, Gerulata v Rusovciach a Kelemantia v Iži, a od roku 2021 sú v zozname UNESCO."
+ },
+ {
+  "terms": [
+   "turkických",
+   "turkického"
+  ],
+  "title": "Turkické jazyky",
+  "text": "Rodina od Turecka po Sibír. Maďari žili pred príchodom do Karpát medzi turkickými kmeňmi a prevzali od nich slová pre jačmeň, býka aj víno."
+ },
+ {
+  "terms": [
+   "plăcintă"
+  ],
+  "title": "Rumunské placinty",
+  "text": "Placenta, ktorej recept zapísal Cato starší v 2. storočí pred naším letopočtom, sa skladala z plátov cesta, ovčieho syra a medu. Lekári jej meno dali aj materskému koláču, placente."
+ },
+ {
+  "terms": [
+   "zmizli odtiene"
+  ],
+  "title": "Videnie v šere",
+  "text": "Za slabého svetla pracujú v oku tyčinky, ktoré farby nerozoznajú. Preto je v noci každá mačka čierna. Červená zhasne ako prvá, modrá a zelená vydržia najdlhšie."
+ },
+ {
+  "terms": [
+   "balkánske jazyky"
+  ],
+  "title": "Balkánske jazyky",
+  "text": "Gréčtina, albánčina, bulharčina, macedónčina a rumunčina nie sú blízki príbuzní, no po stáročiach susedstva sa na seba podobajú stavbou viet. Vedci to volajú jazykový zväz."
  }
 ]
