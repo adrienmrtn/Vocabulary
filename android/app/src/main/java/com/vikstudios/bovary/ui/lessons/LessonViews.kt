@@ -148,6 +148,8 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
             cheering = true
             return
         }
+        // A question is the heading of what follows: both come with one tap.
+        if (steps[revealed].type == "question" && revealed + 1 < count) revealed += 1
         scroll.follow(revealed)
         revealed += 1
         if (revealed >= count) {

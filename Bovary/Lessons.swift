@@ -626,6 +626,8 @@ struct LessonView: View {
             withAnimation(.easeOut(duration: 0.25)) { cheering = true }
             return
         }
+        // A question is the heading of what follows: both come with one tap.
+        if steps[revealed].type == "question", revealed + 1 < count { revealed += 1 }
         scroll.follow(revealed)
         revealed += 1
         if revealed >= count {
