@@ -50,9 +50,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.RoundRect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
@@ -60,6 +63,7 @@ import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.drawscope.clipPath
+import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.layout
@@ -73,6 +77,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.data.IconOptions
@@ -272,12 +277,23 @@ fun FillImage(name: String, modifier: Modifier = Modifier) {
         modifier = modifier)
 }
 
-/** A drawing shown whole inside its frame, never cropped: the isometric drawings, which sit on white. */
+/** A drawing shown whole inside its frame, never cropped. The illustrations have soft corners that follow their size. */
 @Composable
 fun FitImage(name: String, modifier: Modifier = Modifier, ground: Color? = null) {
+    val painter = painterResource(Images.res(name))
+    val corners = if (name.startsWith("iso_")) Modifier.softCorners(painter.intrinsicSize) else Modifier
     // On a tinted ground the white of the drawing takes the ground's colour.
-    Image(painterResource(Images.res(name)), contentDescription = null, contentScale = ContentScale.Fit,
-        modifier = modifier, colorFilter = ground?.let { ColorFilter.tint(it, BlendMode.Multiply) })
+    Image(painter, contentDescription = null, contentScale = ContentScale.Fit,
+        modifier = modifier.then(corners), colorFilter = ground?.let { ColorFilter.tint(it, BlendMode.Multiply) })
+}
+
+/** Rounds the picture itself, wherever it is fitted in the middle of its frame (`SoftSquare` on iOS). */
+private fun Modifier.softCorners(picture: Size): Modifier = drawWithContent {
+    val scale = minOf(size.width / picture.width, size.height / picture.height)
+    val fitted = Size(picture.width * scale, picture.height * scale)
+    val corner = Offset((size.width - fitted.width) / 2, (size.height - fitted.height) / 2)
+    val outline = RoundRect(Rect(corner, fitted), CornerRadius(minOf(fitted.width, fitted.height) * 0.22f))
+    clipPath(Path().apply { addRoundRect(outline) }) { this@drawWithContent.drawContent() }
 }
 
 /** A character on a background: the app icon, as drawn in the app. */
@@ -374,14 +390,15 @@ fun ScreenHeader(
 fun Modifier.skyBackdrop(): Modifier = drawBehind {
     val w = size.width
     val h = size.height
-    clipPath(arcBottom(size, 30.dp.toPx(), 10.dp.toPx())) {
+    // Mirrored with the text in a right-to-left language, so the streak stays clear of the date.
+    scale(if (layoutDirection == LayoutDirection.Rtl) -1f else 1f, 1f) { clipPath(arcBottom(size, 30.dp.toPx(), 10.dp.toPx())) {
         drawRect(Palette.skyBlue)
         drawRoundRect(Palette.skyLight, Offset(w - 135.dp.toPx(), 13.dp.toPx()), Size(70.dp.toPx(), 26.dp.toPx()),
             CornerRadius(13.dp.toPx()))
         drawCircle(Palette.cloud, 60.dp.toPx(), Offset(30.dp.toPx(), h + 6.dp.toPx()))
         drawCircle(Palette.cloud, 55.dp.toPx(), Offset(w - 45.dp.toPx(), h + 8.dp.toPx()))
         drawCircle(Palette.cloud, 45.dp.toPx(), Offset(w + 5.dp.toPx(), h - 16.dp.toPx()))
-    }
+    } }
 }
 
 /** A rectangle whose bottom edge curves up in the middle (`ArcBottom` on iOS). */
