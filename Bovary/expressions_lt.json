@@ -1,0 +1,3332 @@
+[
+ {
+  "id": "lt-pilypas-is-kanapiu",
+  "expression": "Kaip Pilypas iš kanapių",
+  "meaning": "Netikėtai, ne laiku ar visai ne į temą.",
+  "level": 1,
+  "theme": "farm",
+  "era": "XVII amžius",
+  "hook": "Ką tas Pilypas veikė kanapėse?",
+  "story": [
+   {
+    "title": "Kiškis lauke",
+    "text": "Posakį pažįsta ir lenkai: „jak Filip z konopi“. Aiškinama, kad senojoje medžiotojų kalboje Filipu buvo vadinamas kiškis. Pabaidytas jis staiga iššokdavo iš aukštų kanapių."
+   },
+   {
+    "title": "Bajoras iš Kanapių",
+    "text": "Kitas pasakojimas mini bajorą Filipą iš Konopių kaimo, kuris seime ištaręs kažką visiškai ne vietoje. Istorija graži, bet panaši į vėlesnį pramaną."
+   },
+   {
+    "title": "Kanapės prie namų",
+    "text": "Kanapės Lietuvoje augo beveik kiekviename ūkyje: iš pluošto vijo virves, iš sėklų spaudė aliejų. Jos užauga aukštesnės už žmogų, tad pasislėpti juose galėjo ne tik kiškis."
+   }
+  ],
+  "today": "Taip sakome apie žmogų, kuris staiga išdygsta arba įsiterpia nei iš šio, nei iš to.",
+  "examples": [
+   "Visi tylėjo, o jis išlindo kaip Pilypas iš kanapių su savo klausimu.",
+   "Kaimynė išdygo kaip Pilypas iš kanapių pačiame vakarienės įkarštyje."
+  ],
+  "quiz": {
+   "question": "Kas, kaip spėjama, medžiotojų kalboje buvo Filipas?",
+   "choices": [
+    "Kurapka",
+    "Vilkas",
+    "Kiškis"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-se-tau-boba-devintines",
+  "expression": "Še tau, boba, Devintinės!",
+  "meaning": "Štai tau ir staigmena; nieko nebepakeisi.",
+  "level": 3,
+  "theme": "church",
+  "era": "Liaudies kalba",
+  "hook": "Kuo Devintinės galėjo nustebinti seną moterį?",
+  "story": [
+   {
+    "title": "Šventė su procesija",
+    "text": "Devintinės – Švenčiausiojo Kristaus Kūno ir Kraujo šventė, minima devintą savaitę po Velykų. Visai Bažnyčiai ją 1264 m. paskelbė popiežius Urbonas IV. Lietuvoje jos procesijai kelias puošiamas berželiais."
+   },
+   {
+    "title": "Kilmė miglota",
+    "text": "Kodėl posakyje atsidūrė boba ir būtent Devintinės, patikimai nežinoma. Panašiai skamba rusų priežodis apie bobutę ir Jurgio dieną, kai valstiečiai neteko teisės išeiti pas kitą poną."
+   },
+   {
+    "title": "Vienas atodūsis",
+    "text": "Žodynai prie šio posakio rašo paprastai: daryk, ką darąs. Tai nusistebėjimas ir susitaikymas vienu kvėpavimu."
+   }
+  ],
+  "today": "Tinka, kai planai subyra paskutinę minutę ir belieka gūžtelėti pečiais.",
+  "examples": [
+   "Susikrovėme daiktus, o skrydį atšaukė. Še tau, boba, Devintinės!",
+   "Še tau, boba, Devintinės: raktai liko viduje."
+  ],
+  "quiz": {
+   "question": "Kada švenčiamos Devintinės?",
+   "choices": [
+    "Rugsėjo devintąją",
+    "Prieš Kalėdas",
+    "Devintą savaitę po Velykų"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-saukstai-popiet",
+  "expression": "Šaukštai popiet",
+  "meaning": "Per vėlu, proga jau praleista.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kaimo gyvenimas",
+  "hook": "Ką veikti su šaukštu, kai pietūs jau suvalgyti?",
+  "story": [
+   {
+    "title": "Vienas dubuo visiems",
+    "text": "Senoje valstiečių troboje šeimyna valgydavo iš vieno dubens, o kiekvienas turėjo savo medinį šaukštą. Kas pavėluodavo, tas rasdavo dubenį tuščią."
+   },
+   {
+    "title": "Šaukštas be pietų",
+    "text": "Popiet šaukštai jau nuplauti ir sukišti į lentynėlę ant sienos. Gali prašyti, kiek nori, bet valgyti nebėra ko."
+   },
+   {
+    "title": "Du žodžiai",
+    "text": "Posakis toks trumpas, kad jam nereikia nė veiksmažodžio. Lotynai tą pačią mintį sakė ilgiau: „post festum“, po šventės."
+   }
+  ],
+  "today": "Sakome, kai kas nors susigriebia po laiko: baigėsi terminas, išpirkti bilietai, išvažiavo traukinys.",
+  "examples": [
+   "Norėjau registruotis į kursus, bet šaukštai popiet.",
+   "Dabar atsiprašinėti – jau šaukštai popiet."
+  ],
+  "quiz": {
+   "question": "Iš ko valgydavo visa šeimyna?",
+   "choices": [
+    "Iš atskirų lėkščių",
+    "Iš medinio lovio",
+    "Iš vieno dubens"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-gryba-pjauti",
+  "expression": "Grybą pjauti",
+  "meaning": "Padaryti kvailystę, smarkiai apsirikti.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Liaudies kalba",
+  "hook": "Kada pjauti grybą yra klaida?",
+  "story": [
+   {
+    "title": "Grybautojų kraštas",
+    "text": "Lietuvoje grybauti moka beveik visi. Dzūkai net dainuoja: „Jei ne grybai ir ne uogos, dzūkų mergos būtų nuogos.“"
+   },
+   {
+    "title": "Baravykas pulkininkas",
+    "text": "Adomas Mickevičius „Pone Tade“ aprašė grybavimą Lietuvoje ir pavadino baravyką grybų pulkininku. Ten gražios musmirės ir kiti netikę grybai lieka samanose."
+   },
+   {
+    "title": "Ne tas grybas",
+    "text": "Kodėl grybas ėmė reikšti klaidą, tiksliai nežinoma. Vaizdas vis dėlto aiškus: nupjovei ne tą, o supratai tik namie."
+   }
+  ],
+  "today": "Dabar „nupjauti grybą“ galima ir per egzaminą, ir per posėdį, visai neišėjus į mišką.",
+  "examples": [
+   "Na ir nupjoviau grybą: išsiunčiau laišką ne tam žmogui.",
+   "Ministras vėl pjauna grybą, o patarėjai aiškinasi."
+  ],
+  "quiz": {
+   "question": "Kas „Pone Tade“ pavadintas grybų pulkininku?",
+   "choices": [
+    "Lepšė",
+    "Baravykas",
+    "Musmirė"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-inkstas-taukuose",
+  "expression": "Gyventi kaip inkstas taukuose",
+  "meaning": "Gyventi sočiai ir be rūpesčių.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kaimo gyvenimas",
+  "hook": "Kodėl inkstui taip gerai?",
+  "story": [
+   {
+    "title": "Per skerstuves",
+    "text": "Kas matė skerdžiamą kiaulę, žino: inkstas guli giliai, apgaubtas storu taukų sluoksniu. Jam ir minkšta, ir šilta."
+   },
+   {
+    "title": "Taukai reiškė gerovę",
+    "text": "Kaime lašiniai ir taukai buvo tikras turtas. Taukuose virdavo spirgučius, jais gardindavo košę, juos taupydavo sunkiausiems pavasario darbams."
+   },
+   {
+    "title": "Tikra tiesa",
+    "text": "Anatomija posakiui pritaria. Riebalinis apvalkalas laiko inkstą vietoje ir saugo jį nuo smūgių."
+   }
+  ],
+  "today": "Dažniausiai sakoma su lengvu pavydu, o kartais ir su įtarimu, iš ko taip gerai gyvenama.",
+  "examples": [
+   "Pas močiutę vasarą gyvenome kaip inkstai taukuose.",
+   "Gavo tarnybą ir dabar gyvena kaip inkstas taukuose."
+  ],
+  "quiz": {
+   "question": "Ką iš tikrųjų daro riebalai apie inkstą?",
+   "choices": [
+    "Saugo jį nuo smūgių",
+    "Valo kraują",
+    "Gamina vitaminus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-nei-i-tvora-nei-i-mieta",
+  "expression": "Nei į tvorą, nei į mietą",
+  "meaning": "Visiškai ne vietoje, be jokios prasmės.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kaimo gyvenimas",
+  "hook": "Kur dėti lentą, kuri niekur netinka?",
+  "story": [
+   {
+    "title": "Tvoros kalba",
+    "text": "Tvorą tverdavo iš to, kas po ranka: karčių, žabų, statinių. Mietas, į žemę įkaltas smailas kuolas, laikė visą svorį."
+   },
+   {
+    "title": "Netinkama medžiaga",
+    "text": "Būdavo ir tokių pagalių, kurie tvorai per silpni, o mietui per kreivi. Taip pradėta vadinti ir kalbą, kuri prie nieko nelimpa."
+   },
+   {
+    "title": "Artimi giminaičiai",
+    "text": "Šalia gyvena „nei šis, nei tas“ ir „nei žuvis, nei mėsa“. Lietuviškas variantas kvepia ką tik nudrožtu medžiu."
+   }
+  ],
+  "today": "Taikliausiai tinka pokalbyje, kai atsakymas neturi nieko bendra su klausimu.",
+  "examples": [
+   "Jo pastaba buvo nei į tvorą, nei į mietą.",
+   "Klausiu apie kainą, o tu man nei į tvorą, nei į mietą – apie orą."
+  ],
+  "quiz": {
+   "question": "Kas yra mietas?",
+   "choices": [
+    "Tvoros vartai",
+    "Medinis plaktukas",
+    "Smailas kuolas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-baltos-lankos",
+  "expression": "Baltos lankos",
+  "meaning": "Visiškai nežinomas, nesuprantamas dalykas.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Liaudies mįslė",
+  "hook": "Kodėl nežinojimas yra baltos spalvos?",
+  "story": [
+   {
+    "title": "Mįslė apie raštą",
+    "text": "„Baltos lankos, juodos avys; kas išmano, tas jas gano.“ Taip mena viena žinomiausių lietuvių mįslių. Lankos yra popierius, o avys – raidės."
+   },
+   {
+    "title": "Neganantis mato tik baltumą",
+    "text": "Kas nemokėjo skaityti, tam puslapis likdavo tuščia pieva. Tikėtina, kad posakis remiasi tuo pačiu vaizdu, nors įrodyti sunku."
+   },
+   {
+    "title": "Mįslės kelias",
+    "text": "Vieną ankstyviausių žinomų mįslės variantų 1887 m. paskelbė Jonas Basanavičius. Tuo metu lietuviškas raštas lotyniškomis raidėmis carinėje Rusijoje buvo uždraustas."
+   }
+  ],
+  "today": "Prisipažįstame, kad apie kvantinę fiziką ar mokesčių deklaraciją neturime nė menkiausio supratimo.",
+  "examples": [
+   "Programavimas man – baltos lankos.",
+   "Sutarties priedai jam buvo baltos lankos, bet pasirašė."
+  ],
+  "quiz": {
+   "question": "Kas mįslėje yra juodos avys?",
+   "choices": [
+    "Raidės",
+    "Varnos",
+    "Debesys"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-rupus-miltai",
+  "expression": "Rupūs miltai!",
+  "meaning": "Švelnus keiksmas iš pykčio ar nuostabos.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kalbos tabu",
+  "hook": "Kuo nusikalto miltai?",
+  "story": [
+   {
+    "title": "Rupūžė už durų",
+    "text": "Lietuviai mėgo keiktis rupūže. Garsiai jos vardą tarti atrodė šiurkštu, todėl lūpos paskutinę akimirką pasukdavo į šalį: rupū… s miltai!"
+   },
+   {
+    "title": "Keiksmas su kauke",
+    "text": "Kalbininkai tai vadina eufemizmu: blogas žodis pakeičiamas nekaltu, kuris prasideda taip pat. Šitaip atsirado ir „rūtelė“, ir „rūgštėlė“."
+   },
+   {
+    "title": "O miltai tikri",
+    "text": "Rupūs miltai iš tiesų yra stambiai malti, su sėlenomis. Iš jų kepama tamsi ruginė duona, kasdienis senosios Lietuvos valgis."
+   }
+  ],
+  "today": "Tinka visur, kur tikras keiksmas netiktų: prie vaikų, prie močiutės, tiesioginiame eteryje.",
+  "examples": [
+   "Rupūs miltai, vėl pamiršau skėtį!",
+   "Kur dingo mano akiniai, rupūs miltai?"
+  ],
+  "quiz": {
+   "question": "Kokį žodį slepia šis keiksmas?",
+   "choices": [
+    "Rupūžę",
+    "Rublį",
+    "Rūpestį"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-simts-pypkiu",
+  "expression": "Po šimts pypkių!",
+  "meaning": "Švelnus keiksmas: po velnių, kad jį kur.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Liaudies kalba",
+  "hook": "Kodėl keikiamasi būtent pypkėmis?",
+  "story": [
+   {
+    "title": "Sutrumpintas šimtas",
+    "text": "„Šimts“ yra nukirptas „šimtas“. Keikdamiesi žmonės mėgo didelius skaičius: siuntė ir šimtą perkūnų, ir šimtą velnių."
+   },
+   {
+    "title": "Pypkė vietoj velnio",
+    "text": "Tikėtina, kad nekalta pypkė čia pakeitė baisesnį žodį. Taip keikdavosi tie, kurie bijojo prisišaukti velnią."
+   },
+   {
+    "title": "Ūkininko pypkė",
+    "text": "Tabakas Lietuvoje paplito XVII–XVIII amžiuje. Pypkė su lenktu cibuku ilgainiui tapo ramaus šeimininko ženklu, tad visas šimtas jų turėjo reikšti rimtą triukšmą."
+   }
+  ],
+  "today": "Posakis gyvas iki šiol, dažnai su šypsena, kai norisi supykti, bet neįžeisti.",
+  "examples": [
+   "Po šimts pypkių, kada pagaliau baigsis tas remontas?",
+   "Vyrai, susikaupkime, po šimts pypkių!"
+  ],
+  "quiz": {
+   "question": "Kas yra pypkės cibukas?",
+   "choices": [
+    "Tabako kapšelis",
+    "Kotelis dūmams traukti",
+    "Dangtelis"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-trauk-ji-devynios",
+  "expression": "Trauk jį devynios!",
+  "meaning": "Tebūnie, velniai jo nematė; kad jį kur.",
+  "level": 3,
+  "theme": "church",
+  "era": "Senieji tikėjimai",
+  "hook": "Kas tos devynios, kurios turi traukti?",
+  "story": [
+   {
+    "title": "Nutylėtas žodis",
+    "text": "Posakyje aiškiai kažko trūksta. Pilnesni variantai mini devynias galybes, kitaip sakant, nelabųjų pulką. Kas atsargesnis, jų nebeįvardydavo."
+   },
+   {
+    "title": "Skaičius su galia",
+    "text": "Devyni lietuvių tautosakoje yra beveik stebuklingas skaičius. Pasakose herojus eina už devynių kalnų, o devynbrolė žolė turi gydyti devynias ligas."
+   },
+   {
+    "title": "Keiksmas ar atodūsis",
+    "text": "Iš pradžių tai buvo tikras prakeiksmas. Dabar jame daugiau numojimo ranka nei pykčio."
+   }
+  ],
+  "today": "Sakome, kai nusprendžiame nebesukti galvos dėl nuostolio ar nesėkmės.",
+  "examples": [
+   "Trauk jį devynios, nusipirksim naują.",
+   "Pavėlavom? Trauk jį devynios, eisim pėsčiomis."
+  ],
+  "quiz": {
+   "question": "Kas, kaip manoma, slepiasi už žodžio „devynios“?",
+   "choices": [
+    "Nelabosios galybės",
+    "Devynios karvės",
+    "Devynios kaimynės"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-perkunas-is-giedro",
+  "expression": "Kaip perkūnas iš giedro dangaus",
+  "meaning": "Visiškai netikėtai, be jokio ženklo.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antika",
+  "hook": "Ar gali griaudėti be debesų?",
+  "story": [
+   {
+    "title": "Dievo ženklas",
+    "text": "Romėnų poetas Horacijus vienoje odėje pasakoja, kaip Jupiteris pravažiavo su žirgais per giedrą dangų. Griaustinis be debesų jį taip pribloškė, kad privertė iš naujo pagalvoti apie dievus."
+   },
+   {
+    "title": "Mūsų Perkūnas",
+    "text": "Lietuviams griaudėjo Perkūnas, vienas svarbiausių senojo tikėjimo dievų. Žaibo pažymėtas ąžuolas buvo laikomas ypatingu medžiu."
+   },
+   {
+    "title": "Kelios kalbos, vienas dangus",
+    "text": "Taip pat sako vokiečiai, rusai ir prancūzai. Lietuvių kalba išlaikė dievo vardą: perkūnas iki šiol yra ir griaustinis."
+   }
+  ],
+  "today": "Taip ateina žinia apie atleidimą, skyrybas ar mokesčių patikrinimą.",
+  "examples": [
+   "Žinia apie įmonės uždarymą trenkė kaip perkūnas iš giedro dangaus.",
+   "Jos laiškas buvo tarsi perkūnas iš giedro dangaus."
+  ],
+  "quiz": {
+   "question": "Kuris poetas aprašė griaustinį giedrame danguje?",
+   "choices": [
+    "Ovidijus",
+    "Homeras",
+    "Horacijus"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-paparcio-ziedas",
+  "expression": "Rasti paparčio žiedą",
+  "meaning": "Rasti neįmanomą laimę, atskleisti paslaptį.",
+  "level": 1,
+  "theme": "church",
+  "era": "Joninių naktis",
+  "hook": "Ko žmonės ieškojo miške trumpiausią naktį?",
+  "story": [
+   {
+    "title": "Joninių naktis",
+    "text": "Pasakojama, kad per Jonines, vidurnaktį, akimirkai pražysta papartis. Kas žiedą nuskins, tas viską žinos ir supras gyvulių kalbą."
+   },
+   {
+    "title": "Drąsos išbandymas",
+    "text": "Laukti reikėdavo vienam, apsibrėžus ratą, ir neatsigręžti, kad ir kaip gąsdintų velniai. Daugelyje sakmių žiedas įkrenta į vyžą netyčia, ir laimė dingsta kartu su ja."
+   },
+   {
+    "title": "O botanika?",
+    "text": "Papartis nežydi. Jis dauginasi sporomis, kurios slypi rudose sankaupose lapų apačioje. Turbūt todėl žiedas ir tapo to, ko nėra, ženklu."
+   }
+  ],
+  "today": "Šiandien paparčio žiedo ieškome ir su žibintuvėliu per Jonines, ir perkeltine prasme.",
+  "examples": [
+   "Rasti tokį butą už tokią kainą – kaip rasti paparčio žiedą.",
+   "Jie elgiasi taip, lyg būtų radę paparčio žiedą."
+  ],
+  "quiz": {
+   "question": "Kaip dauginasi papartis?",
+   "choices": [
+    "Sėklomis",
+    "Sporomis",
+    "Svogūnėliais"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-vilka-mini",
+  "expression": "Vilką mini, vilkas čia",
+  "meaning": "Vos prakalbai apie žmogų, o jis jau ateina.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kalbos tabu",
+  "hook": "Kodėl vilko vardą tarti buvo pavojinga?",
+  "story": [
+   {
+    "title": "Vardas prišaukia",
+    "text": "Piemenys ir medžiotojai tikėjo, kad žvėris išgirsta savo vardą. Todėl vietoj „vilkas“ sakydavo aplinkiniais žodžiais, pavyzdžiui, pilkasis."
+   },
+   {
+    "title": "Šventojo Jurgio šunys",
+    "text": "Lietuvių sakmėse vilkai vadinami šventojo Jurgio šunimis: jis jiems paskiria, ką pjauti. Tad garsiai skųstis vilku buvo dvigubai neatsargu."
+   },
+   {
+    "title": "Romėnų vilkas",
+    "text": "Romėnai sakė „lupus in fabula“, vilkas pasakojime. Taip juokauja jau Terencijaus komedija II amžiuje prieš Kristų."
+   }
+  ],
+  "today": "Dabar vilkas ateina į vidų su kava ir klausia, apie ką kalbame.",
+  "examples": [
+   "Vilką mini, vilkas čia: kaip tik apie tave šnekėjome.",
+   "Tyliau, vilką mini, vilkas čia."
+  ],
+  "quiz": {
+   "question": "Kieno šunimis sakmėse vadinami vilkai?",
+   "choices": [
+    "Perkūno",
+    "Šventojo Petro",
+    "Šventojo Jurgio"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-uzkurti-pirti",
+  "expression": "Užkurti pirtį",
+  "meaning": "Smarkiai išbarti, iškaršti kailį.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Pirties paprotys",
+  "hook": "Kada pirtis nebėra malonumas?",
+  "story": [
+   {
+    "title": "Karštis ir vanta",
+    "text": "Lietuviškoje pirtyje ant įkaitusių akmenų pilamas vanduo, o kūnas plakamas beržine vanta. Iš šalies tai atrodo kaip bausmė."
+   },
+   {
+    "title": "Nuo vantos iki rykštės",
+    "text": "Čia ir slypi pokštas. Beržinė vanta sveikina, beržinė rykštė baudžia, o oda po abiejų raudona."
+   },
+   {
+    "title": "Ypatinga vieta",
+    "text": "Pirtis buvo ne tik prausykla. Joje mynė linus, joje gimdydavo moterys, o sakmėse vėlai vakare ten maudosi laumės."
+   }
+  ],
+  "today": "Dažniausiai pirtį užkuria viršininkas, treneris arba tėvai, pamatę pažymius.",
+  "examples": [
+   "Treneris po rungtynių užkūrė komandai tikrą pirtį.",
+   "Grįši po vidurnakčio – užkursiu pirtį."
+  ],
+  "quiz": {
+   "question": "Kas yra vanta?",
+   "choices": [
+    "Lapuotų šakelių ryšulėlis",
+    "Medinis kibiras",
+    "Pirties krosnis"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-metyti-pedas",
+  "expression": "Mėtyti pėdas",
+  "meaning": "Klaidinti, slėpti tikruosius ketinimus.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Medžioklė",
+  "hook": "Kaip kiškis apgauna šunį?",
+  "story": [
+   {
+    "title": "Kiškio gudrybė",
+    "text": "Prieš atsiguldamas kiškis grįžta savo pėdomis atgal, o paskui ilgu šuoliu atšoka į šalį. Medžiotojai tai vadina atšokomis."
+   },
+   {
+    "title": "Lapė irgi moka",
+    "text": "Lapė brenda upeliu arba bėga keliu, kad vandenyje ir dulkėse dingtų kvapas. Skalikai tada sukasi ratu."
+   },
+   {
+    "title": "Iš miško į miestą",
+    "text": "Vėliau pėdas pradėjo mėtyti ir sukčiai, šnipai bei įsimylėjėliai. Kriminaliniuose romanuose be to neapsieinama."
+   }
+  ],
+  "today": "Sakome apie žmogų, kuris tyčia klaidina klausimais, dokumentais ar gudriu pasakojimu.",
+  "examples": [
+   "Nemėtyk pėdų, sakyk, kur vakar dingai.",
+   "Įmonė mėtė pėdas per kelias užsienio sąskaitas."
+  ],
+  "quiz": {
+   "question": "Kas yra skalikas?",
+   "choices": [
+    "Medžioklinis šuo",
+    "Medžiotojo ragas",
+    "Jaunas kiškis"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-prie-zaizdos-dek",
+  "expression": "Nors prie žaizdos dėk",
+  "meaning": "Labai geras, švelnus, ramus žmogus.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Liaudies medicina",
+  "hook": "Kokį žmogų galima dėti prie žaizdos?",
+  "story": [
+   {
+    "title": "Ką dėdavo prie žaizdos",
+    "text": "Prie žaizdos dėdavo tik tai, kas švelnu ir gydo: gysločio lapą, medų, kramtytą duoną su voratinkliu. Ką nors šiurkštaus dėti būtų kvaila."
+   },
+   {
+    "title": "Žmogus vietoj vaisto",
+    "text": "Iš čia ir pagyrimas: toks geras, kad galėtų žaizdą užgydyti. Rusai sako labai panašiai."
+   },
+   {
+    "title": "Gysločio paslaptis",
+    "text": "Gyslotis auga prie pat takų, tarsi lauktų nubrozdintų kelių. Jo lapuose iš tiesų yra medžiagų, slopinančių bakterijas."
+   }
+  ],
+  "today": "Tai vienas šilčiausių lietuviškų pagyrimų, nors kartais ištariamas ir su ironija.",
+  "examples": [
+   "Mūsų kaimynas – nors prie žaizdos dėk.",
+   "Vakar rėkė, o šiandien jau nors prie žaizdos dėk."
+  ],
+  "quiz": {
+   "question": "Kuris augalas liaudies medicinoje dedamas prie žaizdos?",
+   "choices": [
+    "Gyslotis",
+    "Usnis",
+    "Dilgėlė"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-zeme-pardaves",
+  "expression": "Kaip žemę pardavęs",
+  "meaning": "Labai nusiminęs, nuleidęs galvą.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kaimo gyvenimas",
+  "hook": "Kodėl pardavus žemę niekas nesidžiaugia?",
+  "story": [
+   {
+    "title": "Žemė buvo viskas",
+    "text": "Lietuvos valstiečiui žemė reiškė duoną, vardą ir vietą tarp žmonių. Už ją gautus pinigus išleisi, o žemės nebebus."
+   },
+   {
+    "title": "Valakais matuota",
+    "text": "Nuo XVI amžiaus Valakų reformos ūkis buvo matuojamas valakais, apie dvidešimt hektarų. Kiekvienas pardautas rėžis mažino ne tik lauką, bet ir vaikų ateitį."
+   },
+   {
+    "title": "Literatūros žemė",
+    "text": "Vinco Mykolaičio-Putino romane „Sukilėliai“ ir Žemaitės apsakymuose dėl žemės ginčijamasi, tuokiamasi ir verkiama."
+   }
+  ],
+  "today": "Klausiame draugo, kuris sėdi susigūžęs ir neatsako į juokus.",
+  "examples": [
+   "Ko sėdi kaip žemę pardavęs?",
+   "Po pralaimėjimo aistruoliai ėjo namo kaip žemę pardavę."
+  ],
+  "quiz": {
+   "question": "Kas yra valakas?",
+   "choices": [
+    "Senas žemės matas",
+    "Žemės mokestis",
+    "Arklių rinka"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-muse-kandes",
+  "expression": "Kaip musę kandęs",
+  "meaning": "Keistas, paniuręs, nekalbus be aiškios priežasties.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Liaudies kalba",
+  "hook": "Kas čia kam įkando?",
+  "story": [
+   {
+    "title": "Nesmagi burna",
+    "text": "Įkąsti musę galima tik netyčia, kartu su duona ar barščiais. Žmogus po to tyli, raukosi ir nenori aiškinti, kas nutiko."
+   },
+   {
+    "title": "Kitur kanda musė",
+    "text": "Prancūzai klausia atvirkščiai: kokia musė tau įgėlė? Lietuviai dar turi ir gylį, nuo kurio karvės pasileidžia per pievą uodegas iškėlusios."
+   },
+   {
+    "title": "Kilmė neužrašyta",
+    "text": "Kas pirmas taip pasakė, neaišku. Posakis laikosi vien dėl veido išraiškos, kurią kiekvienas iškart įsivaizduoja."
+   }
+  ],
+  "today": "Sakome apie žmogų, kuris šiandien kažkoks ne savas, o klausiamas tik numoja ranka.",
+  "examples": [
+   "Kas jam? Vaikšto kaip musę kandęs.",
+   "Nuo ryto visi kaip musę kandę, gal dėl oro."
+  ],
+  "quiz": {
+   "question": "Ko karvės bijo labiau už muses?",
+   "choices": [
+    "Gylio",
+    "Bitės",
+    "Uodo"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-ne-pyragai",
+  "expression": "Nekokie pyragai",
+  "meaning": "Reikalai prasti, gyvenimas nelengvas.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kaimo virtuvė",
+  "hook": "Kodėl apie bėdas kalbame pyragais?",
+  "story": [
+   {
+    "title": "Šventinis kepinys",
+    "text": "Kasdien ant stalo buvo juoda ruginė duona. Baltas kvietinis pyragas kepdavo tik per Velykas, Kalėdas ar vestuves."
+   },
+   {
+    "title": "Pyragas kaip laimė",
+    "text": "Todėl pyragas tapo gero gyvenimo matu. Jei „ne pyragai“, vadinasi, kasdienybė su visais jos rūpesčiais."
+   },
+   {
+    "title": "Velykų stalas",
+    "text": "Šventei kepdavo ir aukštą bobą, kuriai reikėjo krūvos kiaušinių. Virtuvėje tada net vaikščioti stengdavosi tyliai, kad tešla nesukristų."
+   }
+  ],
+  "today": "Tinka sveikatai, orui, finansams ir rungtynių rezultatui.",
+  "examples": [
+   "Su pinigais šį mėnesį nekokie pyragai.",
+   "Tarnyba kalnuose – čia tau ne pyragai."
+  ],
+  "quiz": {
+   "question": "Iš kokių miltų kepta kasdienė duona?",
+   "choices": [
+    "Ruginių",
+    "Kukurūzų",
+    "Kvietinių"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-ozio-ragas",
+  "expression": "Suriesti į ožio ragą",
+  "meaning": "Priversti paklusti, visiškai palaužti.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kaimo gyvenimas",
+  "hook": "Ką galima sulenkti kaip ragą?",
+  "story": [
+   {
+    "title": "Kietas ir kreivas",
+    "text": "Ožio ragas auga lenktas, bet tiesiog rankomis jo nesulenksi. Tą, kurį kažkas suriečia į ragą, tikrai įveikė didelė jėga."
+   },
+   {
+    "title": "Ragas minkštėja karštyje",
+    "text": "Šukų ir sagų meistrai žinojo gudrybę: įkaitintas ragas tampa minkštas ir formuojamas. Atvėsęs jis vėl kietas."
+   },
+   {
+    "title": "Ožragis",
+    "text": "Iš ožio rago darydavo ir muzikos instrumentą, ožragį. Juo grodavo piemenys."
+   }
+  ],
+  "today": "Taip grasinama varžovams, pavaldiniams, o kartais ir savo tingumui.",
+  "examples": [
+   "Čempionams nepavyko mūsų suriesti į ožio ragą.",
+   "Naujas direktorius per mėnesį visus suriečia į ožio ragą."
+  ],
+  "quiz": {
+   "question": "Kas yra ožragis?",
+   "choices": [
+    "Ožio pašaras",
+    "Muzikos instrumentas",
+    "Medžioklinis peilis"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-is-ozio-pieno",
+  "expression": "Naudos kaip iš ožio pieno",
+  "meaning": "Jokios naudos.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Kas bando melžti ožį?",
+  "story": [
+   {
+    "title": "Du kvailiai",
+    "text": "Senovės graikų filosofui Demonaktui priskiriamas pokštas. Išgirdęs du žmones kvailai ginčijantis, jis tarė, kad vienas melžia ožį, o kitas laiko po juo rėtį."
+   },
+   {
+    "title": "Pasakojo Lukianas",
+    "text": "Istoriją II amžiuje užrašė satyrikas Lukianas, o ožio melžimas minimas ir Vergilijaus eklogose. Melžti ožį ilgam tapo beprasmybės ženklu."
+   },
+   {
+    "title": "Lietuviškai trumpiau",
+    "text": "Lietuviai dar priduria: „nei pieno, nei vilnos“. Ožys kvepia, bado tvorą ir suėda kopūstus."
+   }
+  ],
+  "today": "Sakome apie patarėjus, prietaisus ir susirinkimus, iš kurių nieko neišeina.",
+  "examples": [
+   "Iš tokio padėjėjo naudos kaip iš ožio pieno.",
+   "Senas dulkių siurblys ūžia, bet naudos kaip iš ožio pieno."
+  ],
+  "quiz": {
+   "question": "Kas užrašė pokštą apie melžiamą ožį?",
+   "choices": [
+    "Homeras",
+    "Lukianas",
+    "Seneka"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-smetonos-laikai",
+  "expression": "Smetonos laikai",
+  "meaning": "Tarpukario Lietuva; senas geras metas (dažnai su šypsena).",
+  "level": 3,
+  "theme": "court",
+  "era": "1918–1940 m.",
+  "hook": "Kieno vardu vadiname visą epochą?",
+  "story": [
+   {
+    "title": "Prezidentas",
+    "text": "Antanas Smetona buvo pirmasis Lietuvos prezidentas. Į valdžią jis grįžo po 1926 m. gruodžio perversmo ir išsilaikė iki 1940 m. sovietų okupacijos."
+   },
+   {
+    "title": "Visas laikotarpis",
+    "text": "„Prie Smetonos“ dabar reiškia beveik viską, kas vyko tarpukariu: lito gimimą, Kauno modernizmą, sviestą ir bekoną eksportui. Net tai, prie ko pats Smetona neprisilietė."
+   },
+   {
+    "title": "Šviesa ir šešėlis",
+    "text": "Sovietmečiu šie žodžiai tyliai priminė prarastą valstybę. Istorikai primena ir kitą pusę: cenzūrą, uždraustas partijas, paleistą Seimą."
+   }
+  ],
+  "today": "Sakome apie seną baldą, gerą receptą arba apie tvarką, kurios neva buvo daugiau.",
+  "examples": [
+   "Šita spinta dar iš Smetonos laikų.",
+   "Senelis sakydavo, kad prie Smetonos kiaušiniai buvo didesni."
+  ],
+  "quiz": {
+   "question": "Kas įvyko 1926 m. gruodį?",
+   "choices": [
+    "Karinis perversmas",
+    "Paskelbta nepriklausomybė",
+    "Įvestas litas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-imkit-mane-ir-skaitykit",
+  "expression": "Imkit mane ir skaitykit",
+  "meaning": "Kvietimas skaityti; pirmosios lietuviškos knygos žodžiai.",
+  "level": 3,
+  "theme": "church",
+  "era": "1547 m.",
+  "hook": "Kokia knyga prakalbo pati?",
+  "story": [
+   {
+    "title": "Knyga kreipiasi",
+    "text": "1547 m. Karaliaučiuje pasirodė Martyno Mažvydo „Katekizmas“, pirmoji spausdinta lietuviška knyga. Eiliuotoje prakalboje kalba ji pati: „Broliai seserys, imkit mane ir skaitykit.“"
+   },
+   {
+    "title": "Paslėptas vardas",
+    "text": "Prakalbos eilučių pradinės raidės slepia lotynišką autoriaus vardą, Martinus Masvidius. Tokia eilėraščio gudrybė vadinama akrostichu, o pastebėta ji tik XX amžiuje."
+   },
+   {
+    "title": "Du egzemploriai",
+    "text": "Iš viso tiražo išliko vos keli egzemplioriai. Vienas saugomas Vilniaus universiteto bibliotekoje."
+   }
+  ],
+  "today": "Šiais žodžiais pradedamos parodos, knygų mugės ir skaitymo šventės.",
+  "examples": [
+   "Ant bibliotekos durų užrašyta: „Imkit mane ir skaitykit.“",
+   "Padovanojau romaną su prierašu: imkit mane ir skaitykit."
+  ],
+  "quiz": {
+   "question": "Kur išspausdintas Mažvydo „Katekizmas“?",
+   "choices": [
+    "Karaliaučiuje",
+    "Vilniuje",
+    "Kaune"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-stiprybe-is-praeities",
+  "expression": "Semtis stiprybės iš praeities",
+  "meaning": "Ieškoti jėgų savo istorijoje.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1898 m.",
+  "hook": "Kuri giesmė išmokė mus semti stiprybę?",
+  "story": [
+   {
+    "title": "Kudirkos eilutės",
+    "text": "„Iš praeities Tavo sūnūs te stiprybę semia“, – parašė Vincas Kudirka. „Tautiška giesmė“ 1898 m. išspausdinta žurnale „Varpas“."
+   },
+   {
+    "title": "Gydytojas ir varpininkas",
+    "text": "Kudirka buvo gydytojas, sirgo džiova ir mirė sulaukęs vos keturiasdešimties. Himnu jo giesmė tapo jau nepriklausomoje Lietuvoje."
+   },
+   {
+    "title": "Praeitis kaip šulinys",
+    "text": "Veiksmažodis „semti“ paverčia istoriją šuliniu: nuleidi kibirą ir geri. Sovietmečiu giesmė buvo draudžiama, o 1988 m. vėl suskambo viešai."
+   }
+  ],
+  "today": "Eilutė seniai gyvena be natų: kalbose, straipsniuose, net sporto rūbinėje.",
+  "examples": [
+   "Sunkią akimirką semiamės stiprybės iš praeities.",
+   "Komanda sėmėsi stiprybės iš praeities ir žiūrėjo senas rungtynes."
+  ],
+  "quiz": {
+   "question": "Kuriame žurnale 1898 m. išspausdinta giesmė?",
+   "choices": [
+    "„Aušroje“",
+    "„Apžvalgoje“",
+    "„Varpe“"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-uz-juru-mariu",
+  "expression": "Už jūrų marių",
+  "meaning": "Labai toli.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Pasakų kalba",
+  "hook": "Kuo skiriasi jūra nuo marių?",
+  "story": [
+   {
+    "title": "Pasakos formulė",
+    "text": "Pasakose karalaitė, laimė ar auksinis obuolys visada yra už jūrų marių. Du beveik vienodi žodžiai padaro kelią dvigubai ilgesnį."
+   },
+   {
+    "title": "Dvi vandens rūšys",
+    "text": "Dabar jūra yra Baltija, o marios – tai, kas nuo jos atskirta, kaip Kuršių marios už Neringos kopų. Senojoje kalboje mariomis vadino ir pačią jūrą."
+   },
+   {
+    "title": "Kelias be grįžimo",
+    "text": "XIX amžiaus pabaigoje už jūrų marių išvykdavo jau tikri žmonės. Tūkstančiai lietuvių išplaukė į Pensilvanijos anglies kasyklas ir Čikagos skerdyklas."
+   }
+  ],
+  "today": "Sakome apie toli gyvenančius artimuosius, svajonių keliones ir siuntinius, kurie vis neateina.",
+  "examples": [
+   "Vaikai gyvena už jūrų marių, bet skambina kas vakarą.",
+   "Tokių batų reikėtų ieškoti už jūrų marių."
+  ],
+  "quiz": {
+   "question": "Kas skiria Kuršių marias nuo Baltijos?",
+   "choices": [
+    "Kopų ruožas",
+    "Užtvanka",
+    "Kalnai"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-siaudo-griebiasi",
+  "expression": "Skęstantis ir šiaudo griebiasi",
+  "meaning": "Nevilties valandą tinka bet kokia pagalba.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Europos patarlė",
+  "hook": "Ar šiaudas gali išgelbėti?",
+  "story": [
+   {
+    "title": "Silpniausia atrama",
+    "text": "Šiaudas plūduriuoja, bet žmogaus neišlaikys. Skęstantis tai žino, tik ranka griebia greičiau už protą."
+   },
+   {
+    "title": "Sena mintis",
+    "text": "Panašų vaizdą 1534 m. Londono Taueryje aprašė kalinamas Tomas Moras: skęstantis stveria bet kokį pagalį. Šiaudas patarlėje įsitvirtino vėliau."
+   },
+   {
+    "title": "Kuo šiaudas geras",
+    "text": "Kaime šiaudas buvo ir stogas, ir patalas, ir Kalėdų sodas po lubomis. Tik valtimi jis niekad nebuvo."
+   }
+  ],
+  "today": "Sakome apie paskutinį bandymą, kuriuo ir patys nelabai tikime.",
+  "examples": [
+   "Kreipėsi net į būrėją – skęstantis ir šiaudo griebiasi.",
+   "Paskutinę minutę metė iš aikštės vidurio, juk skęstantis ir šiaudo griebiasi."
+  ],
+  "quiz": {
+   "question": "Kur kalėjo Tomas Moras?",
+   "choices": [
+    "Taueryje",
+    "Bastilijoje",
+    "Venecijoje"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-nei-silta-nei-salta",
+  "expression": "Nei šilta, nei šalta",
+  "meaning": "Visiškai vis tiek.",
+  "level": 1,
+  "theme": "church",
+  "era": "I amžius",
+  "hook": "Kam nepatiko drungnas vanduo?",
+  "story": [
+   {
+    "title": "Laiškas Laodikėjai",
+    "text": "Biblijos Apreiškime Jonui priekaištaujama Laodikėjos bendruomenei: nesi nei šaltas, nei karštas, esi drungnas. Tokį Dievas žada išspjauti."
+   },
+   {
+    "title": "Miesto vanduo",
+    "text": "Laodikėja stovėjo netoli karštųjų Hierapolio versmių. Vanduo ją pasiekdavo jau drungnas, tad palyginimą gyventojai turėjo suprasti iškart."
+   },
+   {
+    "title": "Kasdienė prasmė",
+    "text": "Lietuviškas posakis galėjo atsirasti ir be Biblijos, iš paprasto pojūčio. Kas nei šildo, nei šaldo, to tiesiog nejunti."
+   }
+  ],
+  "today": "Atsakome, kai naujiena, kuri jaudina kitus, mums nieko nereiškia.",
+  "examples": [
+   "Man nuo jų pažadų nei šilta, nei šalta.",
+   "Laimėjo ar pralaimėjo – jam nei šilta, nei šalta."
+  ],
+  "quiz": {
+   "question": "Kokia pavadinta Laodikėjos bendruomenė?",
+   "choices": [
+    "Drungna",
+    "Verdanti",
+    "Ledinė"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-jauti-uz-ragu",
+  "expression": "Griebti jautį už ragų",
+  "meaning": "Drąsiai imtis sunkiausio darbo.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Europos posakis",
+  "hook": "Už ko dar galima griebti jautį?",
+  "story": [
+   {
+    "title": "Pavojingiausia vieta",
+    "text": "Jautis bado ragais, tad jų griebiasi arba drąsuolis, arba tas, kuris neturi kito kelio. Įvaldęs ragus, įvaldai ir jautį."
+   },
+   {
+    "title": "Kretos akrobatai",
+    "text": "Knoso rūmų freskoje jaunuoliai šokinėja per jautį, o viena figūra laiko jį už ragų. Paveikslui daugiau kaip trys tūkstančiai metų."
+   },
+   {
+    "title": "Heraklis tame pačiame krašte",
+    "text": "Graikų mitas pasakoja, kad ir Heraklis Kretos jautį sugavo plikomis rankomis. Tai buvo vienas iš dvylikos jo žygių."
+   }
+  ],
+  "today": "Raginame nebesukti ratų ir pradėti nuo sunkiausio skambučio.",
+  "examples": [
+   "Metas griebti jautį už ragų ir pasikalbėti atvirai.",
+   "Ji griebė jautį už ragų ir pati paskambino direktoriui."
+  ],
+  "quiz": {
+   "question": "Kur rasta freska su šuoliais per jautį?",
+   "choices": [
+    "Knose",
+    "Romoje",
+    "Atėnuose"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-suns-balsas",
+  "expression": "Šuns balsas į dangų neina",
+  "meaning": "Piktos kalbos nieko nereiškia.",
+  "level": 1,
+  "theme": "church",
+  "era": "Liaudies išmintis",
+  "hook": "Ko negirdi dangus?",
+  "story": [
+   {
+    "title": "Dvi pusės",
+    "text": "Dangus čia yra Dievo buveinė. Malda pakyla, o piktas lojimas lieka kieme."
+   },
+   {
+    "title": "Šuo mato daugiau",
+    "text": "Šuo lietuvių tikėjimuose nebuvo menkas gyvūnas. Sakyta, kad naktį jis mato vėles ir kaukia, kai prie namų artėja mirtis."
+   },
+   {
+    "title": "Ramybės patarlė",
+    "text": "Lenkai sako beveik taip pat. Visi ragina to paties: nesiginčyti su tuo, kas tik loja."
+   }
+  ],
+  "today": "Guodžiame žmogų, kurį kas nors apkalbėjo ar prakeikė.",
+  "examples": [
+   "Neimk į širdį, šuns balsas į dangų neina.",
+   "Tegu rašo komentarus, šuns balsas į dangų neina."
+  ],
+  "quiz": {
+   "question": "Ką, pasak tikėjimų, naktį mato šuo?",
+   "choices": [
+    "Žvaigždes",
+    "Vėles",
+    "Lobius"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-obuolys-nuo-obels",
+  "expression": "Obuolys nuo obels netoli rieda",
+  "meaning": "Vaikai panašūs į tėvus.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Liaudies išmintis",
+  "hook": "Kiek toli gali nuriedėti obuolys?",
+  "story": [
+   {
+    "title": "Sodo fizika",
+    "text": "Obuolys krinta po savo medžiu, nebent augtų ant kalvos. Vokiečiai, lenkai ir latviai tai pastebėjo tokiais pat žodžiais."
+   },
+   {
+    "title": "Genetika prieštarauja",
+    "text": "Pasėta obuolio sėkla beveik niekada neužaugina tokios pat obels. Veislę išlaiko tik skiepijimas."
+   },
+   {
+    "title": "Sodininkas iš Rojaus",
+    "text": "Aukštaitijoje, Rojaus vienkiemyje, pomologas Adomas Hrebnickis surinko šimtus obelų veislių. Vaikai į tėvus, pasirodo, panašesni už obuolius."
+   }
+  ],
+  "today": "Sakome ir su pasididžiavimu, ir su atodūsiu.",
+  "examples": [
+   "Groja kaip tėvas – obuolys nuo obels netoli rieda.",
+   "Ir užsispyrimas tas pats: obuolys nuo obels netoli rieda."
+  ],
+  "quiz": {
+   "question": "Kaip išlaikoma obels veislė?",
+   "choices": [
+    "Laistant",
+    "Skiepijant",
+    "Sėjant sėklas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-vilko-nesersi",
+  "expression": "Kiek vilko nešersi, jis vis į mišką žiūri",
+  "meaning": "Prigimties nepakeisi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Liaudies išmintis",
+  "hook": "Ar vilką galima prisijaukinti dubenėliu mėsos?",
+  "story": [
+   {
+    "title": "Sotus, bet svetimas",
+    "text": "Vilkas gali valgyti iš rankos ir vis tiek stebėti pamiškę. Patarlė kalba apie ilgesį, kurio nenumalšina jokia porcija."
+   },
+   {
+    "title": "Pasakėčia apie vilkiukus",
+    "text": "Ezopui priskiriama pasakėčia, kurioje piemuo augina vilkiukus kartu su šunimis. Užaugę jie saugo bandą, bet patys ir pasiima savo dalį."
+   },
+   {
+    "title": "O kaip šuo?",
+    "text": "Šuo kilo iš senovinių vilkų, tik tam prireikė tūkstančių metų. Vienos žiemos prie krosnies per maža."
+   }
+  ],
+  "today": "Sakome apie žmogų, kuris, kad ir kaip lepinamas, grįžta prie senų įpročių.",
+  "examples": [
+   "Atlyginimą pakėlė, o ji vis tiek išėjo: kiek vilko nešersi, jis vis į mišką žiūri.",
+   "Žadėjo neberūkyti, bet kiek vilko nešersi, jis vis į mišką žiūri."
+  ],
+  "quiz": {
+   "question": "Ką pasakėčioje augina piemuo?",
+   "choices": [
+    "Lapiukus",
+    "Vilkiukus",
+    "Meškiukus"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-svecias-i-namus",
+  "expression": "Svečias į namus – Dievas į namus",
+  "meaning": "Svečią reikia priimti kuo geriausiai.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vaišingumo paprotys",
+  "hook": "Kodėl svečias sodinamas krikštasuolėje?",
+  "story": [
+   {
+    "title": "Garbės vieta",
+    "text": "Lietuvio troboje svečią sodindavo krikštasuolėje, šventajame kampe po paveikslais. Ten pat sėdėdavo jaunieji ir maldininkai."
+   },
+   {
+    "title": "Pats Dievas elgeta",
+    "text": "Sakmėse Dievas vaikšto po žemę apsirengęs seneliu elgeta. Kas jį priima, tam pilnėja aruodai, o šykštuolis lieka tuščiomis rankomis."
+   },
+   {
+    "title": "Duona ir druska",
+    "text": "Atvykusį pasitikdavo duona ir druska. Tokį pat posakį apie svečią turi ir lenkai: „Gość w dom, Bóg w dom“."
+   }
+  ],
+  "today": "Sakome atidarydami duris, net jei šaldytuve liko tik sviestas ir agurkas.",
+  "examples": [
+   "Užeikit, užeikit, svečias į namus – Dievas į namus!",
+   "Močiutė visada kepdavo daugiau, nes svečias į namus – Dievas į namus."
+  ],
+  "quiz": {
+   "question": "Kaip sakmėse atrodo žeme vaikštantis Dievas?",
+   "choices": [
+    "Kaip senelis elgeta",
+    "Kaip baltas žirgas",
+    "Kaip karys"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-lasas-po-laso",
+  "expression": "Lašas po lašo ir akmenį pratašo",
+  "meaning": "Kantrybė įveikia ir kiečiausią kliūtį.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Antika",
+  "hook": "Kas stipresnis: vanduo ar akmuo?",
+  "story": [
+   {
+    "title": "Ovidijaus lašas",
+    "text": "„Gutta cavat lapidem“, lašas skobia akmenį, rašė Ovidijus. Tada jis gyveno tremtyje prie Juodosios jūros ir kantrybės jam reikėjo daug."
+   },
+   {
+    "title": "Vėlesnis priedas",
+    "text": "Viduramžiais prie eilutės prikurtas tęsinys: ne jėga, o dažnu kritimu. Tokį sakinį mokiniai kaldavo mintinai šimtmečius."
+   },
+   {
+    "title": "Lietuviškas rimas",
+    "text": "Mūsų patarlė pasirūpino ir skambesiu: „lašo – pratašo“. Ji pati įkrinta į atmintį kaip lašas."
+   }
+  ],
+  "today": "Drąsiname tuos, kurie mokosi kalbos, groti ar taupyti po truputį.",
+  "examples": [
+   "Po dešimt žodžių per dieną: lašas po lašo ir akmenį pratašo.",
+   "Raštus siuntė dvejus metus, juk lašas po lašo ir akmenį pratašo."
+  ],
+  "quiz": {
+   "question": "Kur Ovidijus parašė eilutę apie lašą?",
+   "choices": [
+    "Egipte",
+    "Tremtyje prie Juodosios jūros",
+    "Romos teatre"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-devynis-kartus-matuok",
+  "expression": "Devynis kartus matuok, dešimtą kirpk",
+  "meaning": "Prieš darydamas gerai apgalvok.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Siuvėjų patirtis",
+  "hook": "Kiek kartų reikia pamatuoti, kad neapsiriktum?",
+  "story": [
+   {
+    "title": "Audeklas brangus",
+    "text": "Namų drobę ausdavo visą žiemą: linus reikėjo išrauti, išminti, suverpti. Vienas neteisingas kirpimas, ir mėnesių darbas nueidavo niekais."
+   },
+   {
+    "title": "Matai prie savęs",
+    "text": "Matuota sprindžiais ir uolektimis, taigi savo ranka. Rankos skirtingos, tad pamatuoti dar kartą tikrai buvo verta."
+   },
+   {
+    "title": "Devyni ar septyni?",
+    "text": "Rusai tą patį daro septynis kartus. Lietuviai pasirinko devynis, mylimiausią savo pasakų ir dainų skaičių."
+   }
+  ],
+  "today": "Patarimas prieš perkant namą, siunčiant laišką ar kerpant kirpčiukus.",
+  "examples": [
+   "Neskubėk pasirašyti: devynis kartus matuok, dešimtą kirpk.",
+   "Prieš gręždami sieną prisiminkime: devynis kartus matuok, dešimtą kirpk."
+  ],
+  "quiz": {
+   "question": "Kas yra sprindis?",
+   "choices": [
+    "Lino siūlas",
+    "Siuvimo žirklės",
+    "Atstumas tarp ištiestų pirštų galų"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-varna-varnai",
+  "expression": "Varna varnai akies nekerta",
+  "meaning": "Savi savų neskriaudžia ir dengia vienas kitą.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Dėl ko susitaria varnos?",
+  "story": [
+   {
+    "title": "Romėnų varnos",
+    "text": "Rašytojas Makrobijus V amžiaus pradžioje šį posakį jau mini kaip visiems žinomą. Paukštis, kuris lesa akis svetimiems, savo giminės nepaliečia."
+   },
+   {
+    "title": "Varnos ir varnai",
+    "text": "Lietuvių kalba skiria pilkąją varną ir didelį juodą varną, kranklį. Patarlei tiko varna, nes ji visada sukasi būry."
+   },
+   {
+    "title": "Iš gamtos į teismą",
+    "text": "Netrukus patarlė persikėlė pas pareigūnus, ponus ir teisėjus. Ji sako ne apie draugystę, o apie bendrą interesą."
+   }
+  ],
+  "today": "Sakome, kai viena įstaiga tiria kitą ir, žinoma, nieko neranda.",
+  "examples": [
+   "Skundą nagrinėjo jo paties kolegos, o varna varnai akies nekerta.",
+   "Partijos vėl susitarė: varna varnai akies nekerta."
+  ],
+  "quiz": {
+   "question": "Kaip kitaip vadinamas juodasis varnas?",
+   "choices": [
+    "Kuosa",
+    "Kovas",
+    "Kranklys"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-vanduo-nuo-zasies",
+  "expression": "Kaip vanduo nuo žąsies",
+  "meaning": "Jokio poveikio, visai nerūpi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kaimo gyvenimas",
+  "hook": "Kodėl žąsis niekada nesušlampa?",
+  "story": [
+   {
+    "title": "Riebi plunksna",
+    "text": "Žąsis snapu ima riebalus iš liaukos prie uodegos ir jais tepa plunksnas. Vanduo ant jų susitraukia į rutuliukus ir nurieda."
+   },
+   {
+    "title": "Žąsys Lietuvoje",
+    "text": "Žąsų laikyta beveik kiekviename kieme: mėsai, pūkams, rašomajai plunksnai. Rudenį per šventą Martyną žąsis atsidurdavo ant stalo."
+   },
+   {
+    "title": "Užkalbėjimas",
+    "text": "Rytų slavai taip ir užkalbėdavo maudomą vaiką: kaip nuo žąsies vanduo, taip nuo jo ligos. Lietuviai posakį dažniau taiko barniams."
+   }
+  ],
+  "today": "Sakome, kai pastabos, baudos ir maldavimai nurieda net nesudrėkinę.",
+  "examples": [
+   "Bari, prašai, o jam kaip vanduo nuo žąsies.",
+   "Kritika nuo jos nubėga kaip vanduo nuo žąsies."
+  ],
+  "quiz": {
+   "question": "Kuo žąsis tepa plunksnas?",
+   "choices": [
+    "Medumi",
+    "Riebalais iš liaukos",
+    "Dumblu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-zirniai-i-siena",
+  "expression": "Kaip žirniai į sieną",
+  "meaning": "Kalbi, o niekas negirdi.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kaimo gyvenimas",
+  "hook": "Kas lieka, kai į sieną beri žirnius?",
+  "story": [
+   {
+    "title": "Barškesys be naudos",
+    "text": "Sauja sausų žirnių garsiai barkšteli į sieną ir nubyra ant grindų. Triukšmo daug, o siena stovi kaip stovėjusi."
+   },
+   {
+    "title": "Seniausia ankštis",
+    "text": "Žirniai, viena seniausių Lietuvos kultūrų, buvo kasdienis maistas ir Kūčių stalo valgis. Užgavėnėms juos virdavo su kiaulės galva."
+   },
+   {
+    "title": "Romėnai sutiktų",
+    "text": "Lotynai turėjo savo variantą: pasakoti kurčiam. Vokiečiai žirnius meta taip pat, kaip ir mes."
+   }
+  ],
+  "today": "Dažniausiai taip dūsauja mokytojai, tėvai ir tie, kas prašo išjungti šviesą.",
+  "examples": [
+   "Sakiau šimtą kartų, bet kaip žirniai į sieną.",
+   "Mano patarimai jam – kaip žirniai į sieną."
+  ],
+  "quiz": {
+   "question": "Prie kurio šventinio stalo tradiciškai valgomi žirniai?",
+   "choices": [
+    "Sekminių",
+    "Kūčių",
+    "Joninių"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-is-tuscio-i-kiaura",
+  "expression": "Pilstyti iš tuščio į kiaurą",
+  "meaning": "Dirbti ar kalbėti visiškai be naudos.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Antika",
+  "hook": "Kokia bausmė laukė penkiasdešimties seserų?",
+  "story": [
+   {
+    "title": "Danaidės",
+    "text": "Graikų mite Danaidės nužudė savo vyrus pirmąją vestuvių naktį. Hade jos amžinai pila vandenį į kiaurą indą."
+   },
+   {
+    "title": "Lietuviškas dvigubas niekas",
+    "text": "Mūsų posakis dar griežtesnis: čia ir pirmas indas jau tuščias. Tuštuma keliauja į skylę."
+   },
+   {
+    "title": "Kubilai ir rėčiai",
+    "text": "Kaime kiauras kibiras buvo tikra bėda. Kubilius taisydavo lankus, o išdžiūvusį indą mirkydavo, kad šulai išbrinktų."
+   }
+  ],
+  "today": "Puikiai apibūdina posėdį, po kurio paskiriamas kitas posėdis.",
+  "examples": [
+   "Dvi valandas pilstėme iš tuščio į kiaurą.",
+   "Gana pilstyti iš tuščio į kiaurą, balsuokime."
+  ],
+  "quiz": {
+   "question": "Ką Hade veikia Danaidės?",
+   "choices": [
+    "Pila vandenį į kiaurą indą",
+    "Ridena akmenį",
+    "Verpia siūlą"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-katinas-kose",
+  "expression": "Kaip katinas apie karštą košę",
+  "meaning": "Sukiotis aplink reikalą, bet neprieiti prie esmės.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Europos posakis",
+  "hook": "Ko laukia katinas prie dubens?",
+  "story": [
+   {
+    "title": "Kvepia, bet degina",
+    "text": "Katinas labai nori košės, tačiau žino, kad nusvils nosį. Todėl eina ratu, paragauja iš krašto ir vėl atsitraukia."
+   },
+   {
+    "title": "Kaimynų katinai",
+    "text": "Taip sako ir vokiečiai, ir latviai, ir estai. Košė ilgai buvo kasdienis Šiaurės Europos valgis, tad katinų netrūko."
+   },
+   {
+    "title": "Košės paslaptis",
+    "text": "Miežinių kruopų košę lietuviai gardindavo spirgučiais. Dėl jų sukiotis buvo tikrai verta."
+   }
+  ],
+  "today": "Sakome, kai pašnekovas dešimt minučių kalba apie orą, nors atėjo skolintis pinigų.",
+  "examples": [
+   "Nevaikščiok kaip katinas apie karštą košę, sakyk tiesiai.",
+   "Politikai sukosi apie šį klausimą kaip katinas apie karštą košę."
+  ],
+  "quiz": {
+   "question": "Kas yra spirgučiai?",
+   "choices": [
+    "Kepinti lašinių gabaliukai",
+    "Džiovintos uogos",
+    "Virti žirniai"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-tyli-kiaule",
+  "expression": "Tyli kiaulė gilią šaknį knisa",
+  "meaning": "Tylenis gali nuveikti ar sumanyti daugiausia.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Kaimo gyvenimas",
+  "hook": "Ką ten knisa tyli kiaulė?",
+  "story": [
+   {
+    "title": "Garsas ir darbas",
+    "text": "Kiaulė, kuri žviegia prie vartų, dar nieko neiškniso. Pavojingesnė ta, kurios negirdėti: ji jau darže."
+   },
+   {
+    "title": "Knyslė",
+    "text": "Kiaulės snukis, knyslė, yra ir nosis, ir kastuvas. Ja kiaulė užuodžia gilę po lapais ir šaknį po žeme."
+   },
+   {
+    "title": "Tylūs vandenys",
+    "text": "Kitos tautos tą patį sako apie tylų vandenį, kuris gilus arba griauna krantus. Lietuviams užteko pasižiūrėti į savo kiemą."
+   }
+  ],
+  "today": "Skamba ir kaip pagyrimas darbščiam tyleniui, ir kaip įspėjimas jo saugotis.",
+  "examples": [
+   "Niekas jo nepastebėjo, o jis laimėjo konkursą: tyli kiaulė gilią šaknį knisa.",
+   "Saugokis jos, tyli kiaulė gilią šaknį knisa."
+  ],
+  "quiz": {
+   "question": "Kas yra knyslė?",
+   "choices": [
+    "Kiaulės snukis",
+    "Lovys",
+    "Kiaulės ausis"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-is-adatos-vezima",
+  "expression": "Iš adatos vežimą priskaldyti",
+  "meaning": "Labai perdėti, iš menkniekio padaryti didelį reikalą.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Liaudies išmintis",
+  "hook": "Kiek malkų yra vienoje adatoje?",
+  "story": [
+   {
+    "title": "Skaldytojo stebuklas",
+    "text": "Įsivaizduok: paimi plonytę adatą, užsimoji kirviu ir priskaldai pilną vežimą malkų. Tokie sugebėjimai priklauso tik plepiams."
+   },
+   {
+    "title": "Dramblys iš musės",
+    "text": "Kitos kalbos perdeda kitaip. Satyrikas Lukianas II amžiuje rašė apie tuos, kurie iš musės padaro dramblį, ir lietuviai šį variantą taip pat pažįsta."
+   },
+   {
+    "title": "Kodėl adata",
+    "text": "Adata buvo mažiausias daiktas namuose, vežimas – vienas didžiausių. Tarp jų telpa visas gandų kelias nuo tvarto iki bažnyčios."
+   }
+  ],
+  "today": "Sakome apie skandalus, kurie prasideda nuo vieno neatsakyto laiško.",
+  "examples": [
+   "Vėlavau penkias minutes, o jis iš adatos vežimą priskaldė.",
+   "Žurnalistai moka iš adatos vežimą priskaldyti."
+  ],
+  "quiz": {
+   "question": "Ką perdėdami didina Lukiano plepiai?",
+   "choices": [
+    "Musę",
+    "Adatą",
+    "Pelę"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-zvirblis-rankoje",
+  "expression": "Geriau žvirblis rankoje negu briedis girioje",
+  "meaning": "Mažas tikras dalykas geriau už didelį abejotiną.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Liaudies išmintis",
+  "hook": "Kodėl lietuviai žvirblį lygina su briedžiu?",
+  "story": [
+   {
+    "title": "Nuo karvelio iki briedžio",
+    "text": "Vokiečiai žvirblį lygina su balandžiu ant stogo, anglai – su dviem paukščiais krūme. Lietuviams to per maža: jie renkasi ilgakojį girios milžiną."
+   },
+   {
+    "title": "Girių karalius",
+    "text": "Briedis sveria kelis šimtus kilogramų ir dingsta pelkėje be garso. Neringoje jis kartais išeina tiesiai į kelią."
+   },
+   {
+    "title": "Sena lotyniška mintis",
+    "text": "Viduramžiais Europoje kartota lotyniška eilutė: vienas paukštis rankoje vertesnis už du miške. Lietuviškas rimas „rankoje – girioje“ ją padarė savą."
+   }
+  ],
+  "today": "Pravartu prisiminti prieš atsisakant tikro darbo dėl neaiškaus pažado.",
+  "examples": [
+   "Imk šitą butą, geriau žvirblis rankoje negu briedis girioje.",
+   "Pasirašėme mažesnę sutartį: geriau žvirblis rankoje negu briedis girioje."
+  ],
+  "quiz": {
+   "question": "Su kuo žvirblį lygina vokiečiai?",
+   "choices": [
+    "Su balandžiu ant stogo",
+    "Su žąsimi tvenkinyje",
+    "Su ereliu uoloje"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-sventieji-puodus",
+  "expression": "Ne šventieji puodus lipdo",
+  "meaning": "Kiekvienas gali išmokti, nereikia bijoti.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Puodžių amatas",
+  "hook": "Kas gi lipdo puodus, jei ne šventieji?",
+  "story": [
+   {
+    "title": "Molis ir ratas",
+    "text": "Puodžius žiedžia puodą ant sukamojo rato ir degina krosnyje. Iš šalies tai atrodo kaip stebuklas, bet rankos purvinos, o meistras – toks pat žmogus."
+   },
+   {
+    "title": "Juodoji keramika",
+    "text": "Dzūkijoje, aplink Merkinę, puodžiai garsėjo juodąja keramika. Spalvą duoda ne dažai, o dūmai uždarytoje krosnyje be oro."
+   },
+   {
+    "title": "Dievai pas kaimynus",
+    "text": "Rusai sako, kad puodus degina ne dievai. Prasmė ta pati: pirmasis puodas kreivas visiems."
+   }
+  ],
+  "today": "Padrąsiname tą, kuris dvejoja prieš naują darbą, instrumentą ar kalbą.",
+  "examples": [
+   "Pabandyk iškepti pati, ne šventieji puodus lipdo.",
+   "Programuoti išmoksi, ne šventieji puodus lipdo."
+  ],
+  "quiz": {
+   "question": "Iš kur juodosios keramikos spalva?",
+   "choices": [
+    "Iš anglies dažų",
+    "Iš durpių",
+    "Iš dūmų"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-devyni-amatai",
+  "expression": "Devyni amatai, dešimtas badas",
+  "meaning": "Kas griebiasi visko, nieko nemoka gerai.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Amatininkų pasaulis",
+  "hook": "Kodėl dešimtasis amatas yra badas?",
+  "story": [
+   {
+    "title": "Pameistrys ir meistras",
+    "text": "Miestuose amato mokydavosi ilgus metus: pirma mokinys, paskui pameistrys, galiausiai meistras. Cechas prižiūrėjo, kad niekas nesikištų į svetimą darbą."
+   },
+   {
+    "title": "Šokinėtojo dalia",
+    "text": "Kas kasmet keitė darbą, niekada nepasiekdavo meistro vardo. Klientai eidavo pas kitą, o dubuo likdavo tuščias."
+   },
+   {
+    "title": "Skaičius prieš skaičių",
+    "text": "Panašiai sako lenkai ir vokiečiai, tik jų skaičiai kitokie. Lietuviai ir čia pasirinko devynis."
+   }
+  ],
+  "today": "Šiandien patarlė ginčijasi su tais, kurie giria lankstumą ir penkias profesijas.",
+  "examples": [
+   "Ir fotografuoja, ir remontuoja, ir prekiauja: devyni amatai, dešimtas badas.",
+   "Pasirink vieną kryptį, nes devyni amatai, dešimtas badas."
+  ],
+  "quiz": {
+   "question": "Kas prižiūrėjo amatininkus miestuose?",
+   "choices": [
+    "Cechas",
+    "Vienuolynas",
+    "Seimas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-meska-girioje",
+  "expression": "Dar meška girioje, o skūrą jau lupa",
+  "meaning": "Dalytis tuo, ko dar neturi.",
+  "level": 2,
+  "theme": "farm",
+  "era": "XV amžius",
+  "hook": "Kas pardavė gyvos meškos kailį?",
+  "story": [
+   {
+    "title": "Imperatoriaus pasakėčia",
+    "text": "Metraštininkas Filipas de Kominas pasakoja, kad XV amžiuje imperatorius Frydrichas III prancūzų pasiuntiniams vietoj atsakymo papasakojo istoriją. Trys draugai pažadėjo atsilyginti nesumedžiotos meškos kailiu."
+   },
+   {
+    "title": "Meškos patarimas",
+    "text": "Pasakėčioje meška vieną draugą parverčia, apuosto ir palieka. Paskui jis sako kitiems: meška man pašnibždėjo nepardavinėti kailio, kol ji gyva."
+   },
+   {
+    "title": "Lietuviškos meškos",
+    "text": "Meškos kailis buvo brangi prekė. Pasakojama net apie Smurgainių meškų akademiją, kurioje žvėris mokė šokti."
+   }
+  ],
+  "today": "Sakome, kai laimėjimas dar tik loterijos bilietas, o pinigai jau padalyti.",
+  "examples": [
+   "Premijos dar nėra, o jis perka automobilį: dar meška girioje, o skūrą jau lupa.",
+   "Neskirstykime ministerijų, dar meška girioje, o skūrą jau lupa."
+  ],
+  "quiz": {
+   "question": "Kas pasiuntiniams papasakojo apie mešką?",
+   "choices": [
+    "Vytautas",
+    "Frydrichas III",
+    "Napoleonas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-penktas-ratas",
+  "expression": "Penktas ratas",
+  "meaning": "Nereikalingas, trukdantis žmogus ar daiktas.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Viduramžiai",
+  "hook": "Kam vežimui dar vienas ratas?",
+  "story": [
+   {
+    "title": "Keturių užtenka",
+    "text": "Lietuviškas vežimas rieda ant keturių ratų. Penktas nieko neveža, tik braška ir sunkina arkliui kelią."
+   },
+   {
+    "title": "Seniai pastebėta",
+    "text": "Palyginimą viduramžiais jau žinojo vokiečių ir lotynų raštai. XI amžiuje jį užrašė mokytojas Egbertas iš Lježo."
+   },
+   {
+    "title": "Atsarginis ratas",
+    "text": "Automobiliai patarlę šiek tiek sugadino: penktas ratas bagažinėje kartais išgelbsti kelionę."
+   }
+  ],
+  "today": "Taip jaučiasi žmogus, atsidūręs vakarienėje su įsimylėjėlių pora.",
+  "examples": [
+   "Einu namo, nenoriu būti penktas ratas.",
+   "Tame projekte jaučiausi kaip penktas ratas vežime."
+  ],
+  "quiz": {
+   "question": "Kas XI amžiuje užrašė šį palyginimą?",
+   "choices": [
+    "Dantė",
+    "Erazmas",
+    "Egbertas iš Lježo"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-pagaliai-i-ratus",
+  "expression": "Kaišioti pagalius į ratus",
+  "meaning": "Tyčia trukdyti.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Vežimų laikai",
+  "hook": "Kaip lengviausia sustabdyti vežimą?",
+  "story": [
+   {
+    "title": "Stipinų spąstai",
+    "text": "Įkišk kuolą tarp stipinų, ir ratas užstrigs. Greitai važiuojant gali lūžti ir stipinai, ir ašis."
+   },
+   {
+    "title": "Iš naudos į piktumą",
+    "text": "Nuokalnėje vežikai patys taip stabdydavo ratą, kad vežimas neužliptų ant arklio. Pavojinga tampa tada, kai pagalį kiša kitas."
+   },
+   {
+    "title": "Visos Europos pagaliai",
+    "text": "Prancūzai, rusai ir lenkai turi tą patį posakį. Visur keliai buvo prasti, o pavyduoliai panašūs."
+   }
+  ],
+  "today": "Šiandien pagaliai popieriniai: pažymos, skundai, neatsakyti laiškai.",
+  "examples": [
+   "Savivaldybė vis kaišioja pagalius į ratus.",
+   "Nekaišiok man pagalių į ratus, jei pats neprisidedi."
+  ],
+  "quiz": {
+   "question": "Kas yra stipinai?",
+   "choices": [
+    "Rato virbai tarp ašies ir lanko",
+    "Vežimo šonai",
+    "Arklio pavalkai"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-kiausinis-vista",
+  "expression": "Kiaušinis vištą moko",
+  "meaning": "Nepatyręs aiškina patyrusiam.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Ko kiaušinis galėtų pamokyti vištą?",
+  "story": [
+   {
+    "title": "Kiaulė ir Minerva",
+    "text": "Romėnai sakydavo „sus Minervam“: kiaulė moko Minervą, išminties deivę. Posakį vartojo Ciceronas."
+   },
+   {
+    "title": "Iš šventyklos į vištidę",
+    "text": "Lietuviai, kaip ir rusai bei lenkai, scenarijų perkėlė arčiau namų. Kiaušinis dar neišsirito, o jau turi nuomonę apie perėjimą."
+   },
+   {
+    "title": "Kas teisus?",
+    "text": "Graikai dar klausė, kas buvo pirmiau, višta ar kiaušinis. Plutarchas apie tai rašė visai rimtai."
+   }
+  ],
+  "today": "Sakome jaunesniam patarėjui, bet pastaruoju metu telefonus nustatinėja būtent kiaušiniai.",
+  "examples": [
+   "Vairuoju trisdešimt metų, o jis man aiškina – kiaušinis vištą moko.",
+   "Nemokyk manęs, kiaušinis vištą moko!"
+  ],
+  "quiz": {
+   "question": "Kokią deivę romėnų posakyje moko kiaulė?",
+   "choices": [
+    "Venerą",
+    "Junoną",
+    "Minervą"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-dramblio-kaulo-bokstas",
+  "expression": "Dramblio kaulo bokštas",
+  "meaning": "Atsiribojimas nuo gyvenimo savo minčių pasaulyje.",
+  "level": 3,
+  "theme": "church",
+  "era": "1837 m.",
+  "hook": "Kaip meilės giesmės kaklas virto mokslininkų būstu?",
+  "story": [
+   {
+    "title": "Giesmių giesmė",
+    "text": "Biblijos Giesmių giesmėje jaunikis giria mylimąją: „Tavo kaklas – tarsi dramblio kaulo bokštas.“ Vėliau šiuo vardu Švč. Mergelės Marijos litanijoje kreiptasi į Dievo Motiną."
+   },
+   {
+    "title": "Kritiko metafora",
+    "text": "1837 m. prancūzų kritikas Sent Bevas parašė, kad poetas Alfredas de Vinji dar prieš vidudienį grįžtąs į savo dramblio kaulo bokštą. Grožio ženklas tapo vienatvės ženklu."
+   },
+   {
+    "title": "Universitetų adresas",
+    "text": "XX amžiuje bokštas prilipo prie mokslininkų. Jame daug knygų, bet langai toli nuo gatvės."
+   }
+  ],
+  "today": "Priekaištaujame ekspertams, kurie apie kainas kalba neužsukę į parduotuvę.",
+  "examples": [
+   "Metas išlipti iš dramblio kaulo bokšto ir paklausti žmonių.",
+   "Rašytoja niekada nesislėpė dramblio kaulo bokšte."
+  ],
+  "quiz": {
+   "question": "Kam Sent Bevas pritaikė šį vaizdą?",
+   "choices": [
+    "Alfredui de Vinji",
+    "Viktorui Hugo",
+    "Volterui"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-pakisti-kiaule",
+  "expression": "Pakišti kiaulę",
+  "meaning": "Slapta iškrėsti kam nors bjaurų pokštą, pakenkti.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kaimynų kalbos",
+  "hook": "Kuo bloga dovana yra kiaulė?",
+  "story": [
+   {
+    "title": "Iš slavų kalbų",
+    "text": "Lietuvių posakis turi tikslius atitikmenis: lygiai taip pat sako lenkai („podłożyć świnię“) ir rusai. Tikriausiai tai vertinys, išverstas žodis po žodžio."
+   },
+   {
+    "title": "Spėjimas apie svečią",
+    "text": "Kartais aiškinama, kad kiauliena padėta tam, kuriam ją valgyti draudžia tikėjimas. Istorija dažnai kartojama, bet patikimų įrodymų jai nėra."
+   },
+   {
+    "title": "Kiaulės vardas",
+    "text": "Vargu ar kaltas pats gyvulys. Kiaulė ūkyje buvo turtas, tačiau kalboje ji beveik visada reiškia ką nors negražaus."
+   }
+  ],
+  "today": "Dabar kiaulė pakišama sutarties pastaboje mažomis raidėmis.",
+  "examples": [
+   "Partneriai mums pakišo kiaulę paskutinę dieną.",
+   "Nepasitikėk juo, gali pakišti kiaulę."
+  ],
+  "quiz": {
+   "question": "Iš kur šis posakis greičiausiai atėjo?",
+   "choices": [
+    "Iš anglų kalbos",
+    "Iš lotynų kalbos",
+    "Iš slavų kalbų"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-kate-maise",
+  "expression": "Pirkti katę maiše",
+  "meaning": "Pirkti neapžiūrėjus.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Senieji turgūs",
+  "hook": "Ką pirkėjas tikėjosi rasti maiše?",
+  "story": [
+   {
+    "title": "Paršelis kruta",
+    "text": "Turguje paršelius ir triušius parduodavo maišuose. Pirkėjas matė tik, kad kažkas viduje juda."
+   },
+   {
+    "title": "Katė laisvėje",
+    "text": "Pasakojama, kad sukčiai vietoj paršelio įkišdavo katę. Kas maišą atrišdavo tik namie, tas likdavo ir be paršelio, ir be katės."
+   },
+   {
+    "title": "Ulenšpygelio pokštas",
+    "text": "Vokiečių liaudies knygoje apie Ulenšpygelį šis pasiuva katę į kiškio kailį ir parduoda kailiadirbiams. Ir jie nusiperka „kiškį“ maiše."
+   }
+  ],
+  "today": "Perspėjame apie butus iš nuotraukų ir automobilius be bandomojo važiavimo.",
+  "examples": [
+   "Pirma apžiūrėk, nepirk katės maiše.",
+   "Užsakyti baldus internetu – vis tiek kaip pirkti katę maiše."
+  ],
+  "quiz": {
+   "question": "Kam Ulenšpygelis parduoda katę?",
+   "choices": [
+    "Vienuoliams",
+    "Kailiadirbiams",
+    "Kepėjams"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-uzvirti-kose",
+  "expression": "Užvirti košę",
+  "meaning": "Sukelti sunkiai išsprendžiamą maišatį.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Kaimo virtuvė",
+  "hook": "Kas turi suvalgyti blogai išvirtą košę?",
+  "story": [
+   {
+    "title": "Paprastas receptas",
+    "text": "Košę verda visi, bet ji lengvai prisvyla ir bėga per kraštus. Tirštas katilas sunkiai valdomas, kaip ir kivirčas."
+   },
+   {
+    "title": "Antroji dalis",
+    "text": "Posakis turi tęsinį: pats užvirei košę, pats ir srėbk. Kitaip tariant, už pasekmes atsako virėjas."
+   },
+   {
+    "title": "Košės garbė",
+    "text": "Košė buvo šventas valgis. Kūčių naktį ant stalo dėdavo kūčią, grūdus su medumi, o jų paragauti palikdavo ir vėlėms."
+   }
+  ],
+  "today": "Šiandien košę užverda gandai, skubotos reformos ir vienas neatsargus komentaras.",
+  "examples": [
+   "Na ir užvirei košę su tuo laišku!",
+   "Jie užvirė košę, o srėbti teks mums."
+  ],
+  "quiz": {
+   "question": "Iš ko daroma kūčia?",
+   "choices": [
+    "Iš bulvių ir grietinės",
+    "Iš grūdų ir medaus",
+    "Iš miltų ir kiaušinių"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-kabinti-makaronus",
+  "expression": "Kabinti makaronus",
+  "meaning": "Meluoti, pasakoti nebūtus dalykus.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "XX amžiaus antra pusė",
+  "hook": "Kaip makaronai atsidūrė ant ausų?",
+  "story": [
+   {
+    "title": "Kaimynų lapša",
+    "text": "Rusų šnekamojoje kalboje XX amžiaus antroje pusėje paplito posakis „kabinti lakštinius ant ausų“. Lietuviai lakštinius pakeitė makaronais ir ausis dažnai praleidžia."
+   },
+   {
+    "title": "Kodėl ausys?",
+    "text": "Melas įeina pro ausis. Jei jo labai daug, dalis, matyt, pakimba išorėje."
+   },
+   {
+    "title": "Lakštiniai buvo sava",
+    "text": "Lietuviškoje virtuvėje iš tešlos juostelių virti lakštiniai su pienu. Makaronų pavadinimas atkeliavo iš Italijos."
+   }
+  ],
+  "today": "Sakome tam, kieno pasiteisinimas per ilgas ir per skanus.",
+  "examples": [
+   "Nekabink man makaronų, autobusas atvažiavo laiku.",
+   "Pardavėjas valandą kabino makaronus apie nuolaidas."
+  ],
+  "quiz": {
+   "question": "Iš kurios šalies atkeliavo žodis „makaronai“?",
+   "choices": [
+    "Iš Graikijos",
+    "Iš Italijos",
+    "Iš Kinijos"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-muilinti-akis",
+  "expression": "Muilinti akis",
+  "meaning": "Apgaudinėti, nukreipti dėmesį nuo tiesos.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kaimynų kalbos",
+  "hook": "Kodėl muilas trukdo matyti?",
+  "story": [
+   {
+    "title": "Peršti ir nematai",
+    "text": "Patekus muilo į akis, jos užsimerkia pačios. Tą minutę aplinkui gali vykti kas tik nori."
+   },
+   {
+    "title": "Lenkiškas brolis",
+    "text": "Lenkai sako lygiai taip pat: „mydlić oczy“. Posakis galėjo pereiti iš vienos kalbos į kitą per šimtmečius bendros valstybės."
+   },
+   {
+    "title": "Namų muilas",
+    "text": "Kaime muilą virdavo patys, iš taukų ir pelenų šarmo. Jis buvo aitrus, tad akys jį tikrai prisimindavo."
+   }
+  ],
+  "today": "Tinka ataskaitoms, kuriose daug spalvotų diagramų ir nė vieno skaičiaus.",
+  "examples": [
+   "Nustok muilinti akis ir parodyk sąskaitą.",
+   "Reklama muilina akis: nuolaida galioja tik vienai prekei."
+  ],
+  "quiz": {
+   "question": "Iš ko kaime virdavo muilą?",
+   "choices": [
+    "Iš molio ir smėlio",
+    "Iš vaško ir medaus",
+    "Iš taukų ir šarmo"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-makaras-versiai",
+  "expression": "Kur Makaras veršių neganė",
+  "meaning": "Labai toli, kur niekas neina savo noru.",
+  "level": 3,
+  "theme": "court",
+  "era": "Rusų posakis",
+  "hook": "Kas buvo Makaras ir kur jo veršiai?",
+  "story": [
+   {
+    "title": "Vargšas Makaras",
+    "text": "Makaras atėjo iš rusų kalbos. Rusų priežodžiuose jis vis tas pats vargšas valstietis, ant kurio galvos krinta visi kankorėžiai."
+   },
+   {
+    "title": "Prasčiausios ganyklos",
+    "text": "Beturtis savo veršius ginė toliausiai, į niekam nereikalingą žemę. Vieta, kur net jis neganė, turėjo būti pasaulio pakraštys."
+   },
+   {
+    "title": "Tremties šešėlis",
+    "text": "Carinėje Rusijoje taip kalbėta ir apie tremtį. Vladimiras Korolenka savo garsųjį Makarą apgyvendino Jakutijoje, kur pats buvo ištremtas."
+   }
+  ],
+  "today": "Sakome apie tolimus komandiruočių miestus ir pasiklydusius lagaminus.",
+  "examples": [
+   "Lagaminas nukeliavo ten, kur Makaras veršių neganė.",
+   "Jį išsiuntė dirbti, kur Makaras veršių neganė."
+  ],
+  "quiz": {
+   "question": "Kur Korolenka apgyvendino savo Makarą?",
+   "choices": [
+    "Kryme",
+    "Karelijoje",
+    "Jakutijoje"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-siaudine-nasle",
+  "expression": "Šiaudinė našlė",
+  "meaning": "Žmona, kurios vyras laikinai išvykęs.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Vokiečių kalba",
+  "hook": "Kuo dėti šiaudai?",
+  "story": [
+   {
+    "title": "Vertinys iš vokiečių",
+    "text": "Vokiečiai sako „Strohwitwe“, o lietuviškas vertinys šiaudus perėmė kartu su našle. Yra ir šiaudinis našlys, kuris viryklę atranda antrą dieną."
+   },
+   {
+    "title": "Šiaudų patalas",
+    "text": "Kaip šiaudai čia pateko, ginčijamasi. Galbūt kalbama apie šiaudinį čiužinį, ant kurio viena lieka miegoti žmona."
+   },
+   {
+    "title": "Netikra našlė",
+    "text": "Kitas aiškinimas paprastesnis: šiaudinis reiškia netikras, kaip šiaudinė lėlė. Vyras juk gyvas, tik komandiruotėje."
+   }
+  ],
+  "today": "Dabar vartojama su šypsena, kai sutuoktinis savaitei išvažiuoja žvejoti ar į konferenciją.",
+  "examples": [
+   "Šią savaitę ji šiaudinė našlė, tad kviečia draugus vakarienės.",
+   "Brolis dabar šiaudinis našlys ir minta koldūnais."
+  ],
+  "quiz": {
+   "question": "Iš kurios kalbos atėjo posakis?",
+   "choices": [
+    "Iš vokiečių",
+    "Iš latvių",
+    "Iš prancūzų"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-pusti-migla",
+  "expression": "Pūsti miglą į akis",
+  "meaning": "Tyčia klaidinti gražiomis kalbomis.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Ką romėnai pardavinėjo prie rūmų?",
+  "story": [
+   {
+    "title": "Dūmų pardavėjai",
+    "text": "Romėnų poetas Marcialis mini žmones, kurie prie imperatoriaus rūmų pardavinėja dūmus, tai yra tuščius pažadus užtarti. Dūmai ir migla gimininga prekė."
+   },
+   {
+    "title": "Rūke dingsta keliai",
+    "text": "Lietuvoje, ypač prie Nemuno ir pelkių, rudenį rūkas paslepia net bažnyčios bokštą. Tada lengva eiti ne į tą pusę."
+   },
+   {
+    "title": "Pūtėjas",
+    "text": "Lietuviškas posakis kaltina ne orą, o žmogų. Miglą kažkas pučia, ir daro tai tyčia."
+   }
+  ],
+  "today": "Sakome apie sudėtingus terminus, kuriais dangstomas paprastas „ne“.",
+  "examples": [
+   "Nepūsk miglos į akis, ar bus pinigų, ar nebus?",
+   "Konsultantai dvi valandas pūtė miglą į akis."
+  ],
+  "quiz": {
+   "question": "Ką, pasak Marcialio, pardavinėjo apgavikai?",
+   "choices": [
+    "Šešėlius",
+    "Dūmus",
+    "Vandenį"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-karo-kirvis",
+  "expression": "Užkasti karo kirvį",
+  "meaning": "Susitaikyti, baigti vaidą.",
+  "level": 1,
+  "theme": "war",
+  "era": "XVII–XVIII amžius",
+  "hook": "Kas iš tikrųjų kasė kirvį į žemę?",
+  "story": [
+   {
+    "title": "Po medžio šaknimis",
+    "text": "Šiaurės Amerikos irokėzų padavimas pasakoja, kad penkios tautos sudarė sąjungą ir ginklus palaidojo po Taikos medžiu, balta pušimi."
+   },
+   {
+    "title": "Sutartys su kolonistais",
+    "text": "Apie užkastus kirvius XVII amžiuje jau rašė ir Anglijos kolonistai. Kirvis buvo ginklas ir ženklas: iškasei jį, vadinasi, vėl kariauji."
+   },
+   {
+    "title": "Kelias per romanus",
+    "text": "Į Europą posakį atnešė nuotykių knygos, ypač Džeimso Fenimoro Kuperio romanai. Lietuvių vaikai juos skaitė su žibintuvėliu po antklode."
+   }
+  ],
+  "today": "Dabar kirvius užkasa kaimynai, buvę sutuoktiniai ir konkuruojančios įmonės.",
+  "examples": [
+   "Po dešimties metų broliai pagaliau užkasė karo kirvį.",
+   "Siūlau užkasti karo kirvį ir išgerti kavos."
+  ],
+  "quiz": {
+   "question": "Koks medis irokėzams buvo Taikos medis?",
+   "choices": [
+    "Klevas",
+    "Balta pušis",
+    "Ąžuolas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-mesti-pirstine",
+  "expression": "Mesti pirštinę",
+  "meaning": "Iššaukti varžytis ar ginčytis.",
+  "level": 2,
+  "theme": "war",
+  "era": "Viduramžiai",
+  "hook": "Kodėl metama būtent pirštinė?",
+  "story": [
+   {
+    "title": "Riterio ranka",
+    "text": "Viduramžių riteriui pirštinė atstojo jo ranką ir žodį. Numesta priešininkui po kojų, ji reiškė: kviečiu kautis."
+   },
+   {
+    "title": "Pakelti ar palikti",
+    "text": "Kas pirštinę pakeldavo, tas iššūkį priimdavo. Paprotys vėliau persikėlė į bajorų dvikovas, kurias Lietuvoje draudė, bet vis tiek rengė."
+   },
+   {
+    "title": "Šilerio pirštinė",
+    "text": "Friedricho Šilerio baladėje dama numeta pirštinę tarp liūtų ir tigrų. Riteris ją atneša ir sviedžia damai į veidą."
+   }
+  ],
+  "today": "Šiandien pirštinę meta debatuose, virtuvės laidose ir krepšinio aikštėje.",
+  "examples": [
+   "Jauna įmonė metė pirštinę rinkos milžinams.",
+   "Mečiau pirštinę broliui: kas greičiau perplauks ežerą?"
+  ],
+  "quiz": {
+   "question": "Ką reiškė pakelti numestą pirštinę?",
+   "choices": [
+    "Priimti iššūkį",
+    "Pasipiršti",
+    "Atsiprašyti"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-pyro-pergale",
+  "expression": "Pyro pergalė",
+  "meaning": "Pergalė, kainavusi per brangiai.",
+  "level": 2,
+  "theme": "war",
+  "era": "279 m. pr. Kr.",
+  "hook": "Kaip galima laimėti ir vis tiek pralaimėti?",
+  "story": [
+   {
+    "title": "Karalius iš Epyro",
+    "text": "Epyro karalius Pyras išsikėlė į Italiją kautis su Romos legionais. Su savimi jis atsivežė ir dramblių."
+   },
+   {
+    "title": "Mūšis prie Auskulo",
+    "text": "279 m. pr. Kr. prie Auskulo jis laimėjo, bet neteko daugybės geriausių karių. Plutarchas perduoda jo žodžius: dar viena tokia pergalė, ir mes visiškai žuvę."
+   },
+   {
+    "title": "Kas laimėjo iš tikrųjų",
+    "text": "Romėnai surinko naujų karių, o Pyrui jų paimti nebuvo iš kur. Po kelerių metų jis paliko Italiją."
+   }
+  ],
+  "today": "Sakome apie laimėtą bylą, kurios advokatai suvalgė visą turtą.",
+  "examples": [
+   "Teismą laimėjo, bet tai buvo Pyro pergalė.",
+   "Trys traumos už vieną tašką – tikra Pyro pergalė."
+  ],
+  "quiz": {
+   "question": "Kur karaliavo Pyras?",
+   "choices": [
+    "Kartaginoje",
+    "Spartoje",
+    "Epyre"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-rubikonas",
+  "expression": "Peržengti Rubikoną",
+  "meaning": "Žengti žingsnį, po kurio nebėra kelio atgal.",
+  "level": 2,
+  "theme": "war",
+  "era": "49 m. pr. Kr.",
+  "hook": "Kodėl mažas upelis sukėlė karą?",
+  "story": [
+   {
+    "title": "Draudžiama riba",
+    "text": "Rubikonas skyrė Cezario valdomą Galiją nuo Italijos. Karvedys neturėjo teisės jo peržengti su kariuomene."
+   },
+   {
+    "title": "Kauliukas mestas",
+    "text": "49 m. pr. Kr. sausį Julijus Cezaris perėjo upelį su vienu legionu. Pasak Svetonijaus, jis tarė: kauliukas mestas. Prasidėjo pilietinis karas."
+   },
+   {
+    "title": "Kur tas upelis?",
+    "text": "Ilgai ginčytasi, kuri upė buvo tikrasis Rubikonas. 1932 m. senasis vardas oficialiai grąžintas nedidelei upei netoli Riminio."
+   }
+  ],
+  "today": "Taip sakome apie atsistatydinimą, vestuves arba bilietą į vieną pusę.",
+  "examples": [
+   "Išsiuntus tą laišką, Rubikonas buvo peržengtas.",
+   "Tapybai ji paliko teisę ir taip peržengė savo Rubikoną."
+  ],
+  "quiz": {
+   "question": "Ką, pasak Svetonijaus, tarė Cezaris?",
+   "choices": [
+    "Kauliukas mestas",
+    "Atėjau, pamačiau, nugalėjau",
+    "Ir tu, Brutai"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-trojos-arklys",
+  "expression": "Trojos arklys",
+  "meaning": "Dovana ar pagalba, slepianti priešą.",
+  "level": 1,
+  "theme": "war",
+  "era": "Graikų mitai",
+  "hook": "Kas sėdėjo medinio arklio pilve?",
+  "story": [
+   {
+    "title": "Dešimt metų prie sienų",
+    "text": "Graikai dešimt metų nesėkmingai apgulė Troją. Tada Odisėjas sugalvojo gudrybę: pastatyti milžinišką medinį arklį ir apsimesti išplaukus."
+   },
+   {
+    "title": "Naktis mieste",
+    "text": "Trojėnai arklį įsitraukė pro vartus. Naktį iš jo išlipo kariai ir atidarė miestą savo kariuomenei."
+   },
+   {
+    "title": "Įspėjimas neišgirstas",
+    "text": "Vergilijaus „Eneidoje“ žynys Laokoontas įspėja: bijau graikų, net dovanas nešančių. Juo niekas nepatikėjo."
+   }
+  ],
+  "today": "Dabar arklys dažnai atkeliauja elektroniniu paštu: Trojos arkliais vadinamos ir kenkėjiškos programos.",
+  "examples": [
+   "Nemokama programėlė pasirodė esanti Trojos arklys.",
+   "Naujasis partneris tapo Trojos arkliu įmonėje."
+  ],
+  "quiz": {
+   "question": "Kas sugalvojo medinį arklį?",
+   "choices": [
+    "Odisėjas",
+    "Hektoras",
+    "Paris"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-achilo-kulnas",
+  "expression": "Achilo kulnas",
+  "meaning": "Silpnoji, pažeidžiama vieta.",
+  "level": 1,
+  "theme": "war",
+  "era": "Graikų mitai",
+  "hook": "Kodėl vienas kulnas liko sausas?",
+  "story": [
+   {
+    "title": "Maudynės Stikse",
+    "text": "Pasakojama, kad jūrų deivė Tetidė panardino mažąjį Achilą į požemio upę Stiksą. Kūnas tapo nesužeidžiamas, tik kulnas, už kurio ji laikė, liko sausas."
+   },
+   {
+    "title": "Pario strėlė",
+    "text": "Prie Trojos į tą vietą pataikė Pario strėlė, kurią nukreipė Apolonas. Didžiausias graikų karžygys žuvo."
+   },
+   {
+    "title": "Homeras tyli",
+    "text": "„Iliadoje“ apie kulną nėra nė žodžio. Šią istoriją žinome iš gerokai vėlesnių autorių, pirmiausia Stacijaus."
+   }
+  ],
+  "today": "Kiekvienas jį turi: matematiką, saldumynus ar anglų kalbos prielinksnius.",
+  "examples": [
+   "Baudos metimai – mūsų komandos Achilo kulnas.",
+   "Mano Achilo kulnas – šokoladas."
+  ],
+  "quiz": {
+   "question": "Kurioje upėje buvo maudomas Achilas?",
+   "choices": [
+    "Stikse",
+    "Letoje",
+    "Nile"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-nusiplauti-rankas",
+  "expression": "Nusiplauti rankas",
+  "meaning": "Atsisakyti atsakomybės.",
+  "level": 1,
+  "theme": "church",
+  "era": "I amžius",
+  "hook": "Kas plovė rankas miniai matant?",
+  "story": [
+   {
+    "title": "Vietininko sprendimas",
+    "text": "Evangelija pagal Matą pasakoja, kaip Romos vietininkas Poncijus Pilotas matė minią, reikalaujančią Jėzaus mirties."
+   },
+   {
+    "title": "Dubuo vandens",
+    "text": "Jis paėmė vandens, nusiplovė rankas ir pasakė esąs nekaltas dėl šio kraujo. Paskui vis dėlto atidavė Jėzų nukryžiuoti."
+   },
+   {
+    "title": "Gestas prieš jį patį",
+    "text": "Rankų plovimas turėjo rodyti švarią sąžinę. Istorija jį pavertė bailumo ženklu."
+   }
+  ],
+  "today": "Sakome, kai kas nors pasitraukia tą akimirką, kai reikia prisiimti kaltę.",
+  "examples": [
+   "Projektas žlugo, o vadovas nusiplovė rankas.",
+   "Negali tiesiog nusiplauti rankų, juk pats pasirašei."
+  ],
+  "quiz": {
+   "question": "Kuris evangelistas pasakoja apie plaunamas rankas?",
+   "choices": [
+    "Morkus",
+    "Lukas",
+    "Matas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-netikintis-tomas",
+  "expression": "Netikintis Tomas",
+  "meaning": "Žmogus, kuris netiki, kol nepamato pats.",
+  "level": 1,
+  "theme": "church",
+  "era": "I amžius",
+  "hook": "Ko Tomas norėjo paliesti pirštu?",
+  "story": [
+   {
+    "title": "Jo ten nebuvo",
+    "text": "Kai prisikėlęs Jėzus pasirodė mokiniams, apaštalo Tomo kambaryje nebuvo. Jis pareiškė nepatikėsiąs, kol neįleis piršto į vinių žaizdas."
+   },
+   {
+    "title": "Po aštuonių dienų",
+    "text": "Jėzus atėjo dar kartą ir pakvietė jį paliesti. Tomas tik ištarė: „Mano Viešpats ir mano Dievas!“"
+   },
+   {
+    "title": "Karavadžo pirštas",
+    "text": "Apie 1601–1602 m. Karavadžas nutapė, kaip Tomas pirštu tyrinėja žaizdą. Evangelija apie patį prisilietimą nieko nesako."
+   }
+  ],
+  "today": "Dabar tokie žmonės prašo ekrano nuotraukos arba čekio.",
+  "examples": [
+   "Mūsų netikintis Tomas pats nuėjo patikrinti skaitiklio.",
+   "Nebūk netikintis Tomas, tikrai laimėjome."
+  ],
+  "quiz": {
+   "question": "Kas nutapė Tomą, liečiantį žaizdą?",
+   "choices": [
+    "Rafaelis",
+    "Rubensas",
+    "Karavadžas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-atpirkimo-ozys",
+  "expression": "Atpirkimo ožys",
+  "meaning": "Žmogus, kuriam suverčiama svetima kaltė.",
+  "level": 2,
+  "theme": "church",
+  "era": "Senasis Testamentas",
+  "hook": "Kur išvarydavo ožį su visomis kaltėmis?",
+  "story": [
+   {
+    "title": "Permaldavimo diena",
+    "text": "Kunigų knygoje aprašyta, kaip per Permaldavimo dieną vyriausiasis kunigas rinkdavosi du ožius. Vienas buvo aukojamas, kitas liko gyvas."
+   },
+   {
+    "title": "Kelias į dykumą",
+    "text": "Gyvajam uždėdavo ant galvos rankas ir išpažindavo tautos nuodėmes. Tada ožį išvarydavo į dykumą, kad išsineštų jas su savimi."
+   },
+   {
+    "title": "Nuo apeigos iki kabineto",
+    "text": "Vėliau ožiu tapo žmogus, dažniausiai silpniausias grupėje. Istorikai taip aiškina ir raganų teismus."
+   }
+  ],
+  "today": "Sakome apie tą, kurį atleidžia pirmą, nors kaltų buvo daugiau.",
+  "examples": [
+   "Buhalterė tapo atpirkimo ožiu.",
+   "Neieškokime atpirkimo ožio, klydome visi."
+  ],
+  "quiz": {
+   "question": "Kas laukė gyvojo ožio?",
+   "choices": [
+    "Jį parduodavo",
+    "Jį grąžindavo bandai",
+    "Jį išvarydavo į dykumą"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-i-kanosa",
+  "expression": "Eiti į Kanosą",
+  "meaning": "Nusižeminti ir prašyti atleidimo.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077 m.",
+  "hook": "Kas tris dienas stovėjo sniege basas?",
+  "story": [
+   {
+    "title": "Karalius prie vartų",
+    "text": "1077 m. sausį Vokietijos karalius Henrikas IV atvyko prie Kanosos pilies Italijoje. Popiežius Grigalius VII buvo jį atskyręs nuo Bažnyčios."
+   },
+   {
+    "title": "Trys dienos šaltyje",
+    "text": "Pasak paties popiežiaus laiško, karalius tris dienas stovėjo prie vartų basas ir vilnoniu drabužiu. Tada buvo įleistas ir gavo atleidimą."
+   },
+   {
+    "title": "Bismarko žodžiai",
+    "text": "1872 m. Otas fon Bismarkas ginče su Bažnyčia pareiškė: „Į Kanosą mes neisime.“ Nuo tada pilies vardas skamba politikoje."
+   }
+  ],
+  "today": "Taip vadiname nemalonų vizitą pas tą, kurio neseniai nenorėjome nė matyti.",
+  "examples": [
+   "Ministrui teko eiti į Kanosą ir atsiprašyti mokytojų.",
+   "Paskambinsiu, bet į Kanosą neisiu."
+  ],
+  "quiz": {
+   "question": "Kuris popiežius priėmė Henriką IV?",
+   "choices": [
+    "Urbonas II",
+    "Grigalius VII",
+    "Inocentas III"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-perlai-kiaulems",
+  "expression": "Berti perlus kiaulėms",
+  "meaning": "Duoti vertingą dalyką tam, kas jo neįvertins.",
+  "level": 2,
+  "theme": "church",
+  "era": "I amžius",
+  "hook": "Kodėl kiaulei nerūpi perlai?",
+  "story": [
+   {
+    "title": "Kalno pamokslas",
+    "text": "Evangelijoje pagal Matą Jėzus sako: neduokite šventų dalykų šunims ir nebarstykite savo perlų kiaulėms, kad jos nesutryptų jų kojomis."
+   },
+   {
+    "title": "Didžiausia brangenybė",
+    "text": "Senovėje perlai buvo tarp brangiausių daiktų pasaulyje. Juos rinko nardytojai Raudonojoje jūroje ir Persijos įlankoje."
+   },
+   {
+    "title": "Lietuviški perlai",
+    "text": "Perlų rasta ir Lietuvos upeliuose: juos augino perluotė, didelis gėlavandenis moliuskas, dabar visoje Europoje labai retas."
+   }
+  ],
+  "today": "Sakome po koncerto, per kurį pusė salės žiūrėjo į telefonus.",
+  "examples": [
+   "Pasakoti jam apie poeziją – berti perlus kiaulėms.",
+   "Gero vyno jiems nepilk, nebark perlų kiaulėms."
+  ],
+  "quiz": {
+   "question": "Kas yra perluotė?",
+   "choices": [
+    "Vandens augalas",
+    "Žuvis",
+    "Gėlavandenis moliuskas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-vilkas-avies-kailyje",
+  "expression": "Vilkas avies kailyje",
+  "meaning": "Piktadarys, apsimetantis geruoju.",
+  "level": 1,
+  "theme": "church",
+  "era": "I amžius",
+  "hook": "Ką slepia minkšta vilna?",
+  "story": [
+   {
+    "title": "Įspėjimas dėl pranašų",
+    "text": "Evangelijoje pagal Matą perspėjama saugotis netikrų pranašų, kurie ateina avių kailyje, o viduje yra plėšrūs vilkai."
+   },
+   {
+    "title": "Pasakėčia su bloga pabaiga",
+    "text": "Ezopui priskiriama pasakėčia apie vilką, užsimetusį avies kailį. Vakare piemuo išsirinko būtent šią avį vakarienei."
+   },
+   {
+    "title": "Simboliai prie simbolių",
+    "text": "Krikščionių mene avis reiškia tikintįjį, o geras piemuo – Kristų. Vilkas ten visada ateina iš tamsos."
+   }
+  ],
+  "today": "Taip vadiname mandagų apgaviką, malonų iki pirmosios sąskaitos.",
+  "examples": [
+   "Naujasis kaimynas pasirodė esąs vilkas avies kailyje.",
+   "Saugokis tokių pasiūlymų, tai vilkas avies kailyje."
+  ],
+  "quiz": {
+   "question": "Kas pasakėčioje atsitiko vilkui?",
+   "choices": [
+    "Jis pabėgo",
+    "Jį papjovė vakarienei",
+    "Jis tapo piemeniu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-duobe-kitam",
+  "expression": "Kas kitam duobę kasa, pats į ją įkrinta",
+  "meaning": "Pikti kėslai atsisuka prieš patį sumanytoją.",
+  "level": 1,
+  "theme": "church",
+  "era": "Senasis Testamentas",
+  "hook": "Kas iškasė pirmąją duobę?",
+  "story": [
+   {
+    "title": "Patarlių knyga",
+    "text": "Mintis paimta iš Biblijos: Patarlių knyga sako, kad kasantis duobę į ją įkris, o ritantį akmenį jis pats užgrius."
+   },
+   {
+    "title": "Hamano kartuvės",
+    "text": "Esteros knygoje dvariškis Hamanas pastato aukštas kartuves Mordechajui. Galiausiai pakariamas ant jų pats."
+   },
+   {
+    "title": "Medžiotojų duobės",
+    "text": "Lietuvoje užmaskuotomis duobėmis gaudydavo vilkus. Tamsoje į tokią galėjo įsmukti ir pats kasėjas."
+   }
+  ],
+  "today": "Sakome be didelės užuojautos, kai skundikas pats pakliūva į bėdą.",
+  "examples": [
+   "Norėjo mane apskųsti, o atleido jį: kas kitam duobę kasa, pats į ją įkrinta.",
+   "Neregzk intrigų, kas kitam duobę kasa, pats į ją įkrinta."
+  ],
+  "quiz": {
+   "question": "Kam Hamanas statė kartuves?",
+   "choices": [
+    "Mordechajui",
+    "Danieliui",
+    "Esterai"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-damoklo-kardas",
+  "expression": "Damoklo kardas",
+  "meaning": "Nuolat gresiantis pavojus.",
+  "level": 3,
+  "theme": "court",
+  "era": "IV amžius pr. Kr.",
+  "hook": "Ant ko kabojo kardas virš puotos stalo?",
+  "story": [
+   {
+    "title": "Pavydus dvariškis",
+    "text": "Damoklas nesiliovė gyręs Sirakūzų tirono Dionisijaus laimės. Šis pasiūlė pačiam jos paragauti ir pasodino į valdovo vietą."
+   },
+   {
+    "title": "Vienas ašutas",
+    "text": "Puotos įkarštyje Damoklas pakėlė akis: virš galvos ant vieno arklio ašuto kabojo nuogas kardas. Ir maistas, ir muzika iškart neteko skonio."
+   },
+   {
+    "title": "Cicerono pamoka",
+    "text": "Istoriją išsaugojo Ciceronas „Tuskulo pokalbiuose“. Jis klausia, ar gali būti laimingas žmogus, kuriam visada kas nors gresia."
+   }
+  ],
+  "today": "Taip kabo neišspręstos bylos, paskolos ir laukiami tyrimų atsakymai.",
+  "examples": [
+   "Bauda virš įmonės kabo kaip Damoklo kardas.",
+   "Egzaminas visą vasarą kabojo kaip Damoklo kardas."
+  ],
+  "quiz": {
+   "question": "Ant ko kabojo kardas?",
+   "choices": [
+    "Ant grandinės",
+    "Ant šilko juostos",
+    "Ant arklio ašuto"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-gordijaus-mazgas",
+  "expression": "Perkirsti Gordijaus mazgą",
+  "meaning": "Sudėtingą reikalą išspręsti vienu ryžtingu veiksmu.",
+  "level": 2,
+  "theme": "court",
+  "era": "333 m. pr. Kr.",
+  "hook": "Kaip atrišti mazgą be galų?",
+  "story": [
+   {
+    "title": "Karaliaus vežimas",
+    "text": "Frygijos sostinėje Gordijone stovėjo senas vežimas. Jo jungas buvo pririštas tokiu mazgu, kad nesimatė galų. Pranašauta, kad jį atrišęs valdys Aziją."
+   },
+   {
+    "title": "Kardas arba kaištis",
+    "text": "333 m. pr. Kr. mazgą pamatė Aleksandras Makedonietis. Dažniausiai pasakojama, kad jis kirto kardu."
+   },
+   {
+    "title": "Kita versija",
+    "text": "Karo žygių dalyvis Aristobulas tvirtino kitaip: Aleksandras ištraukė kaištį ir taip rado virvės galą. Patarlei labiau patiko kardas."
+   }
+  ],
+  "today": "Giriame žmogų, kuris po mėnesio posėdžių priima sprendimą per minutę.",
+  "examples": [
+   "Vadovė perkirto Gordijaus mazgą ir atšaukė abu projektus.",
+   "Kas nors turi perkirsti šį Gordijaus mazgą."
+  ],
+  "quiz": {
+   "question": "Kas laukė atrišusio mazgą?",
+   "choices": [
+    "Azijos valdžia",
+    "Nemirtingumas",
+    "Auksas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-sizifo-darbas",
+  "expression": "Sizifo darbas",
+  "meaning": "Sunkus darbas, kuris niekada nesibaigia.",
+  "level": 2,
+  "theme": "trade",
+  "era": "Antika",
+  "hook": "Kas ritina akmenį ir po šiai dienai?",
+  "story": [
+   {
+    "title": "Gudriausias žmogus",
+    "text": "Korinto karalius Sizifas apgavo pačią mirtį, vienuose pasakojimuose net surakino ją grandinėmis. Dievai to neatleido."
+   },
+   {
+    "title": "Akmuo ir kalnas",
+    "text": "„Odisėjoje“ jis požemyje stumia į kalną didžiulį akmenį. Prie pat viršūnės akmuo nurieda žemyn, ir viskas prasideda iš naujo."
+   },
+   {
+    "title": "Laimingas Sizifas",
+    "text": "1942 m. Alberas Kamiu parašė, kad Sizifą reikia įsivaizduoti laimingą. Akmuo juk yra jo paties."
+   }
+  ],
+  "today": "Taip vadiname indų plovimą, lapų grėbimą per vėją ir pašto dėžutės tvarkymą.",
+  "examples": [
+   "Tvarkyti vaikų kambarį – Sizifo darbas.",
+   "Kova su biurokratija jam atrodė Sizifo darbas."
+  ],
+  "quiz": {
+   "question": "Kas siūlė įsivaizduoti Sizifą laimingą?",
+   "choices": [
+    "Alberas Kamiu",
+    "Platonas",
+    "Homeras"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-augijo-arklides",
+  "expression": "Augijo arklidės",
+  "meaning": "Baisiai apleista vieta ar seniai netvarkomi reikalai.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Kaip per vieną dieną išvalyti trisdešimties metų mėšlą?",
+  "story": [
+   {
+    "title": "Karaliaus gėda",
+    "text": "Elidės karalius Augijas laikė tūkstančius galvijų, bet tvartų niekada nevalė. Pasakojama, kad mėšlas kaupėsi trisdešimt metų."
+   },
+   {
+    "title": "Dvi upės",
+    "text": "Tai buvo vienas iš dvylikos Heraklio žygių. Karžygys pravertė sieną ir nukreipė per tvartus Alfėjo ir Penėjo upes."
+   },
+   {
+    "title": "Neapmokėta sąskaita",
+    "text": "Augijas pažadėtą atlygį sumokėti atsisakė. Heraklis vėliau sugrįžo jau su kariuomene."
+   }
+  ],
+  "today": "Šiandien Augijo arklidės būna archyvuose, garažuose ir įstaigų finansuose.",
+  "examples": [
+   "Naujas direktorius rado tikras Augijo arklides.",
+   "Pavasarį kuopėme sandėliuko Augijo arklides."
+  ],
+  "quiz": {
+   "question": "Kuo Heraklis išvalė tvartus?",
+   "choices": [
+    "Ugnimi",
+    "Vėju",
+    "Upių vandeniu"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-scile-charibde",
+  "expression": "Tarp Scilės ir Charibdės",
+  "meaning": "Tarp dviejų vienodų pavojų.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Antika",
+  "hook": "Ką rinktis: šešias galvas ar verpetą?",
+  "story": [
+   {
+    "title": "Sąsiaurio pabaisos",
+    "text": "„Odisėjoje“ laivas turi praplaukti pro siaurą tarpą. Vienoje pusėje tūno Scilė su šešiomis galvomis, kitoje Charibdė tris kartus per dieną praryja jūrą."
+   },
+   {
+    "title": "Kirkės patarimas",
+    "text": "Burtininkė Kirkė pataria laikytis arčiau Scilės: geriau netekti šešių vyrų negu viso laivo. Odisėjas taip ir padaro."
+   },
+   {
+    "title": "Kur tai yra?",
+    "text": "Jau senovėje pabaisos sietos su Mesinos sąsiauriu tarp Italijos ir Sicilijos. Srovės ir sūkuriai ten tikri."
+   }
+  ],
+  "today": "Sakome, kai abi išeitys blogos, o stovėti vietoje negalima.",
+  "examples": [
+   "Vyriausybė atsidūrė tarp Scilės ir Charibdės: kelti mokesčius ar skolintis.",
+   "Tarp darbo ir studijų ji plaukė kaip tarp Scilės ir Charibdės."
+  ],
+  "quiz": {
+   "question": "Kiek vyrų Scilė pagriebė iš Odisėjo laivo?",
+   "choices": [
+    "Tris",
+    "Dvylika",
+    "Šešis"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-ariadnes-siulas",
+  "expression": "Ariadnės siūlas",
+  "meaning": "Tai, kas padeda rasti kelią painioje padėtyje.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antika",
+  "hook": "Kaip išeiti iš labirinto?",
+  "story": [
+   {
+    "title": "Pabaisa po rūmais",
+    "text": "Kretos karalius Minojas labirinte laikė Minotaurą, pusiau žmogų, pusiau jautį. Atėnai turėjo siųsti jam jaunuolius."
+   },
+   {
+    "title": "Kamuolys prie durų",
+    "text": "Karaliaus duktė Ariadnė pamilo Tesėją ir įdavė jam siūlų kamuolį. Jis pririšo galą prie įėjimo, nugalėjo pabaisą ir siūlu grįžo."
+   },
+   {
+    "title": "Nedėkingas herojus",
+    "text": "Meilės istorija baigėsi prastai: Tesėjas Ariadnę paliko Nakso saloje. Ten ją rado dievas Dionisas."
+   }
+  ],
+  "today": "Šiandien toks siūlas būna geras vadovėlis, žemėlapis ar kantrus kolega.",
+  "examples": [
+   "Šis dienoraštis istorikei tapo Ariadnės siūlu.",
+   "Ieškau Ariadnės siūlo mokesčių taisyklėse."
+  ],
+  "quiz": {
+   "question": "Kur Tesėjas paliko Ariadnę?",
+   "choices": [
+    "Nakso saloje",
+    "Atėnuose",
+    "Itakoje"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-krokodilo-asaros",
+  "expression": "Krokodilo ašaros",
+  "meaning": "Apsimestinis gailestis.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Viduramžiai",
+  "hook": "Ar krokodilas tikrai verkia valgydamas?",
+  "story": [
+   {
+    "title": "Viduramžių žvėrynai",
+    "text": "Senuose pasakojimuose krokodilas suėda žmogų ir paskui jo gailisi. XIV amžiuje apie tai rašė ir garsioji Džono Mandevilio kelionių knyga."
+   },
+   {
+    "title": "Pamokslų pavyzdys",
+    "text": "Pamokslininkams istorija patiko: taip verkia veidmainis, kuris gailisi tik iš išorės. Vėliau ją savo dramose paminėjo Šekspyras."
+   },
+   {
+    "title": "Biologų atsakymas",
+    "text": "2007 m. mokslininkai nufilmavo ėdančius krokodilų giminaičius, kaimanus ir aligatorius. Daugeliui akys iš tiesų drėko, bet ne iš liūdesio."
+   }
+  ],
+  "today": "Sakome, kai kaltininkas prieš kameras šluostosi sausas akis.",
+  "examples": [
+   "Nustok lieti krokodilo ašaras, niekas nepatikės.",
+   "Per atsisveikinimą jis išspaudė kelias krokodilo ašaras."
+  ],
+  "quiz": {
+   "question": "Ką mokslininkai nufilmavo 2007 m.?",
+   "choices": [
+    "Miegančius krokodilus",
+    "Ėdančius kaimanus",
+    "Verkiančius dramblius"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-gulbes-giesme",
+  "expression": "Gulbės giesmė",
+  "meaning": "Paskutinis kūrėjo darbas ar pasirodymas.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antika",
+  "hook": "Ar gulbė gieda prieš mirtį?",
+  "story": [
+   {
+    "title": "Apolono paukštė",
+    "text": "Graikai tikėjo, kad gulbė visą gyvenimą tyli ir tik prieš mirtį pragysta nuostabiausiu balsu. Ji buvo skirta Apolonui, muzikos dievui."
+   },
+   {
+    "title": "Sokrato paguoda",
+    "text": "Platono „Faidone“ Sokratas mirties dieną aiškina, kad gulbės gieda ne iš sielvarto. Jos džiaugiasi keliaujančios pas savo dievą."
+   },
+   {
+    "title": "Šuberto giesmės",
+    "text": "1829 m. leidėjas paskutines Franco Šuberto dainas išleido pavadinimu „Gulbės giesmė“. Kompozitorius jau buvo miręs."
+   }
+  ],
+  "today": "Sakome apie atsisveikinimo koncertą, paskutinį romaną arba paskutinį karjeros metimą.",
+  "examples": [
+   "Šis vaidmuo tapo aktoriaus gulbės giesme.",
+   "Paskutinis albumas buvo grupės gulbės giesmė."
+  ],
+  "quiz": {
+   "question": "Kieno dainos išleistos pavadinimu „Gulbės giesmė“?",
+   "choices": [
+    "Šuberto",
+    "Vagnerio",
+    "Šopeno"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-duonos-ir-zaidimu",
+  "expression": "Duonos ir žaidimų",
+  "meaning": "Pigios pramogos, kuriomis nuraminama minia.",
+  "level": 2,
+  "theme": "stage",
+  "era": "II amžius",
+  "hook": "Ko, pasak poeto, tenorėjo Roma?",
+  "story": [
+   {
+    "title": "Pikta satyra",
+    "text": "Juvenalis dešimtojoje satyroje dejuoja: tauta, kadaise dalijusi valdžią ir legionus, dabar geidžia tik dviejų dalykų, „panem et circenses“."
+   },
+   {
+    "title": "Grūdai ir vežimai",
+    "text": "Tai nebuvo vien žodžiai. Romos piliečiams dalyti nemokami grūdai, o Didžiajame cirke vežimų lenktynes stebėjo minios."
+   },
+   {
+    "title": "Kam tai naudinga",
+    "text": "Sotus ir pramogaujantis žmogus rečiau klausia, kas valdo. Juvenalis barė ne imperatorių, o pačius piliečius."
+   }
+  ],
+  "today": "Citatą prisimename prieš rinkimus, kai staiga padaugėja nemokamų koncertų.",
+  "examples": [
+   "Vietoj reformų – duonos ir žaidimų.",
+   "Miesto šventė per krizę daug kam priminė duoną ir žaidimus."
+  ],
+  "quiz": {
+   "question": "Kas parašė šiuos žodžius?",
+   "choices": [
+    "Horacijus",
+    "Neronas",
+    "Juvenalis"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-karalius-nuogas",
+  "expression": "O karalius nuogas!",
+  "meaning": "Akivaizdi tiesa, kurios visi bijo ištarti.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1837 m.",
+  "hook": "Kodėl tiesą pasakė tik vaikas?",
+  "story": [
+   {
+    "title": "Nematomas audinys",
+    "text": "1837 m. Hansas Kristianas Andersenas išspausdino pasaką apie du sukčius. Jie apsimetė audžią drabužį, kurio nemato kvailiai ir netinkami tarnauti."
+   },
+   {
+    "title": "Eisena per miestą",
+    "text": "Visi gyrė audinį, kad tik neatrodytų kvaili. Galiausiai mažas vaikas sušuko, kad karalius nieko nevilki."
+   },
+   {
+    "title": "Ispaniška kilmė",
+    "text": "Siužetą Andersenas rado sename ispanų rinkinyje, kurį XIV amžiuje sudarė Chuanas Manuelis. Vaiko šūksnį jis pridėjo pats."
+   }
+  ],
+  "today": "Sakome, kai kas nors pagaliau garsiai ištaria, kad brangus projektas neveikia.",
+  "examples": [
+   "Per posėdį praktikantas ištarė tai, ką visi galvojo: o karalius nuogas!",
+   "Kritikas parašė, kad karalius nuogas."
+  ],
+  "quiz": {
+   "question": "Kas pasakoje pasako tiesą?",
+   "choices": [
+    "Ministras",
+    "Karalienė",
+    "Vaikas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-vejo-malunai",
+  "expression": "Kovoti su vėjo malūnais",
+  "meaning": "Kautis su įsivaizduojamu ar neįveikiamu priešu.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1605 m.",
+  "hook": "Kas palaikė malūną milžinu?",
+  "story": [
+   {
+    "title": "Trisdešimt milžinų",
+    "text": "1605 m. išspausdintame Servanteso romane Don Kichotas pamato lygumoje kelias dešimtis malūnų ir palaiko juos milžinais."
+   },
+   {
+    "title": "Sparno smūgis",
+    "text": "Ietis įstringa sparne, ir riteris su Rosinantu nurieda žeme. Sančas Pansa buvo įspėjęs, bet išgirdo, kad nieko neišmano apie nuotykius."
+   },
+   {
+    "title": "Lietuvos malūnai",
+    "text": "Vėjo malūnų XIX amžiuje buvo pilna ir Lietuva, ypač Žemaitija ir Šiaurės lygumos. Kovoti su jais niekas nebandė, mat ten maldavo miltus."
+   }
+  ],
+  "today": "Sakome apie vienišą kovą su taisyklėmis, gandais ar pašto robotu.",
+  "examples": [
+   "Rašyti jiems skundus – tai kovoti su vėjo malūnais.",
+   "Ji kovojo su vėjo malūnais ir vis dėlto išsaugojo parką."
+  ],
+  "quiz": {
+   "question": "Kas buvo Rosinantas?",
+   "choices": [
+    "Milžinas",
+    "Don Kichoto arklys",
+    "Malūnininkas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-pirmuoju-smuiku",
+  "expression": "Groti pirmuoju smuiku",
+  "meaning": "Vadovauti, būti svarbiausiam.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Orkestrų laikai",
+  "hook": "Kas vadovavo orkestrui, kai nebuvo dirigento?",
+  "story": [
+   {
+    "title": "Smičius vietoj batutos",
+    "text": "XVIII amžiuje orkestrui dažnai vadovaudavo pirmasis smuikininkas arba kas nors prie klavesino. Dirigentas su batuta įsitvirtino tik XIX amžiuje."
+   },
+   {
+    "title": "Koncertmeisteris",
+    "text": "Ir šiandien pirmasis smuikas, koncertmeisteris, orkestre sėdi arčiausiai dirigento. Jam po koncerto dirigentas pirmam spaudžia ranką."
+   },
+   {
+    "title": "Styginių kvartetas",
+    "text": "Kvartete pirmasis smuikas dažniausiai veda melodiją. Vieną pirmųjų lietuviškų kvartetų parašė Mikalojus Konstantinas Čiurlionis, studijuodamas Leipcige."
+   }
+  ],
+  "today": "Tinka šeimai, vyriausybei ir virtuvei per Kūčias.",
+  "examples": [
+   "Derybose pirmuoju smuiku grojo ji.",
+   "Jis pratęs groti pirmuoju smuiku, tad patarimų neklauso."
+  ],
+  "quiz": {
+   "question": "Kaip vadinamas pirmasis orkestro smuikininkas?",
+   "choices": [
+    "Solistas",
+    "Kapelmeisteris",
+    "Koncertmeisteris"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-svetima-dudele",
+  "expression": "Šokti pagal svetimą dūdelę",
+  "meaning": "Klusniai vykdyti kito valią.",
+  "level": 1,
+  "theme": "stage",
+  "era": "V amžius pr. Kr.",
+  "hook": "Kas grojo žuvims dūdele?",
+  "story": [
+   {
+    "title": "Karalius ir žuvys",
+    "text": "Istorikas Herodotas pasakoja, kaip Persijos karalius Kyras atsakė pavėlavusiems graikams. Žvejas grojo žuvims dūdele, tikėdamasis, kad jos pačios išeis į krantą."
+   },
+   {
+    "title": "Šokis tinkle",
+    "text": "Žuvys nešoko, tad jis paėmė tinklą. Tinkle jos pradėjo šokinėti, o žvejas tarė: dabar jau nustokite, kai grojau, nenorėjote."
+   },
+   {
+    "title": "Lietuviškos dūdelės",
+    "text": "Pas mus piemenys grodavo lamzdeliu ir birbyne, o vestuvėse muzikantas tikrai valdė visus: kol jis grojo, tol šoko."
+   }
+  ],
+  "today": "Sakome apie žmogų, kuris savo nuomonę pakeičia sulig viršininko skambučiu.",
+  "examples": [
+   "Nebešoksiu pagal jo dūdelę.",
+   "Laikraštis seniai šoka pagal savininko dūdelę."
+  ],
+  "quiz": {
+   "question": "Kas papasakojo istoriją apie žveją?",
+   "choices": [
+    "Kserksas",
+    "Kyras",
+    "Leonidas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-rugscios-vynuoges",
+  "expression": "Rūgščios vynuogės",
+  "meaning": "Apsimestinė panieka tam, ko negali gauti.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Antika",
+  "hook": "Kodėl lapei vynuogės pasirodė rūgščios?",
+  "story": [
+   {
+    "title": "Per aukštai",
+    "text": "Ezopo pasakėčioje lapė šokinėja prie aukštai kabančių vynuogių. Nepasiekusi nueina ir burba, kad jos dar neprinokusios."
+   },
+   {
+    "title": "Kelias per Europą",
+    "text": "Pasakėčią lotyniškai perpasakojo Fedras, prancūziškai – Lafontenas. Lietuviškai pasakėčias pirmasis ėmė kurti Kristijonas Donelaitis, bet jo lapė susitinka gandrą."
+   },
+   {
+    "title": "Psichologų radinys",
+    "text": "XX amžiuje mokslininkai šiam triukui davė vardą: kognityvinis disonansas. Lengviau pakeisti nuomonę nei pripažinti nesėkmę."
+   }
+  ],
+  "today": "Sakome tam, kas negavęs bilietų pareiškia, kad koncertas ir taip būtų prastas.",
+  "examples": [
+   "Sako, kad to darbo nė nenorėjo – rūgščios vynuogės.",
+   "Tai tik rūgščios vynuogės, pats būtum važiavęs."
+  ],
+  "quiz": {
+   "question": "Ką Donelaičio pasakėčioje sutinka lapė?",
+   "choices": [
+    "Varną",
+    "Vilką",
+    "Gandrą"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-meskos-paslauga",
+  "expression": "Meškos paslauga",
+  "meaning": "Pagalba, kuri tik pakenkia.",
+  "level": 2,
+  "theme": "farm",
+  "era": "XVII amžius",
+  "hook": "Kaip meška nubaidė musę?",
+  "story": [
+   {
+    "title": "Sodininko draugas",
+    "text": "Lafontenas 1678 m. paskelbė pasakėčią apie vienišą sodininką ir mešką. Jie susidraugavo, ir meška saugojo miegančio žmogaus ramybę."
+   },
+   {
+    "title": "Akmuo prieš musę",
+    "text": "Ant sodininko nosies nutūpė musė. Meška sviedė akmenį, musę užmušė, o kartu suskaldė ir galvą draugui."
+   },
+   {
+    "title": "Kelias iš Rytų",
+    "text": "Istorija dar senesnė: panašių pasakojimų yra Indijoje ir Persijoje. Mūsų krašte ji paplito per Ivano Krylovo pasakėčią „Atsiskyrėlis ir meška“."
+   }
+  ],
+  "today": "Dėmesio: tai ne didelė, o pražūtinga paslauga, nors kartais posakis vartojamas klaidingai.",
+  "examples": [
+   "Parašydamas už sūnų rašinį, padarei jam meškos paslaugą.",
+   "Tokia reklama – tikra meškos paslauga miestui."
+  ],
+  "quiz": {
+   "question": "Ką meška norėjo nubaidyti?",
+   "choices": [
+    "Vagį",
+    "Musę",
+    "Varną"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-dovanotam-arkliui",
+  "expression": "Dovanotam arkliui į dantis nežiūrima",
+  "meaning": "Dovanos nekritikuok.",
+  "level": 1,
+  "theme": "trade",
+  "era": "IV amžius",
+  "hook": "Ką galima sužinoti iš arklio dantų?",
+  "story": [
+   {
+    "title": "Dantys vietoj paso",
+    "text": "Arklio amžių žinovai nustato iš dantų: metams bėgant, jie dyla ir ilgėja. Turguje pirkėjas pirmiausia atverdavo nasrus."
+   },
+   {
+    "title": "Šventojo Jeronimo patarlė",
+    "text": "Apie 400-uosius metus šventasis Jeronimas jau rašė, kad dovanoto arklio dantų netinka apžiūrinėti. Jis pats tai vadino liaudies patarle."
+   },
+   {
+    "title": "Arklių kraštas",
+    "text": "Lietuvoje arklys buvo šeimos narys ir turtas. Žemaitukai, nedideli ištvermingi žirgai, minimi dar kryžiuočių laikais."
+   }
+  ],
+  "today": "Pravartu prisiminti, gavus trečią vienodą puodelį.",
+  "examples": [
+   "Spalva keista, bet dovanotam arkliui į dantis nežiūrima.",
+   "Imk dviratį, dovanotam arkliui į dantis nežiūrima."
+  ],
+  "quiz": {
+   "question": "Kas yra žemaitukas?",
+   "choices": [
+    "Senas saikas",
+    "Lietuviška žirgų veislė",
+    "Balnas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-balta-varna",
+  "expression": "Balta varna",
+  "meaning": "Žmogus, ryškiai besiskiriantis iš kitų.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Antika",
+  "hook": "Ar baltų varnų iš tiesų yra?",
+  "story": [
+   {
+    "title": "Retesnis už baltą varną",
+    "text": "Romėnų satyrikas Juvenalis apie laimės kūdikį rašė, kad toks retesnis už baltą varną. Baltumas čia reiškė neįtikėtiną retenybę."
+   },
+   {
+    "title": "Kodėl Apolonas supyko",
+    "text": "Ovidijaus „Metamorfozėse“ varnas kadaise buvo baltas. Už blogą žinią supykęs Apolonas jį nudažė juodai."
+   },
+   {
+    "title": "Gamtoje pasitaiko",
+    "text": "Baltų varnų būna: tai albinosai arba leucistiniai paukščiai, kuriems trūksta pigmento. Būrys jų dažnai nepriima."
+   }
+  ],
+  "today": "Kam tai priekaištas, o kam garbės ženklas.",
+  "examples": [
+   "Tarp teisininkų ji su gitara buvo balta varna.",
+   "Mokykloje jaučiausi kaip balta varna."
+  ],
+  "quiz": {
+   "question": "Kokios spalvos varnas buvo iš pradžių, pasak Ovidijaus?",
+   "choices": [
+    "Pilkas",
+    "Baltas",
+    "Raudonas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lt-drumstame-vandenyje",
+  "expression": "Žvejoti drumstame vandenyje",
+  "meaning": "Naudotis sąmyšiu savo labui.",
+  "level": 2,
+  "theme": "sea",
+  "era": "424 m. pr. Kr.",
+  "hook": "Kada geriausiai kimba unguriai?",
+  "story": [
+   {
+    "title": "Ungurių gaudytojas",
+    "text": "Aristofano komedijoje „Raiteliai“, suvaidintoje 424 m. pr. Kr., politikas palyginamas su ungurių žveju. Kol vanduo ramus, jis nieko nepagauna."
+   },
+   {
+    "title": "Sudrumstas dumblas",
+    "text": "Užtat, kai sumaišo dumblą, laimikis geras. Taip poetas pašiepė Kleoną, galingą Atėnų demagogą."
+   },
+   {
+    "title": "Lietuviški unguriai",
+    "text": "Kuršių mariose ungurius gaudė ištisi kaimai, o rūkytas ungurys iki šiol yra pamario pasididžiavimas. Drumsti marių niekam nereikėjo, tai padaro vėjas."
+   }
+  ],
+  "today": "Sakome apie tuos, kurie per krizes staiga praturtėja.",
+  "examples": [
+   "Per karą atsirado žvejojančių drumstame vandenyje.",
+   "Jam naudinga painiava, jis mėgsta žvejoti drumstame vandenyje."
+  ],
+  "quiz": {
+   "question": "Ką pašiepė Aristofanas?",
+   "choices": [
+    "Sokratą",
+    "Periklį",
+    "Kleoną"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lt-pauksciu-pieno",
+  "expression": "Tik paukščių pieno betrūksta",
+  "meaning": "Visko yra, net per daug.",
+  "level": 3,
+  "theme": "kitchen",
+  "era": "Antika",
+  "hook": "Kur pamelžti paukštį?",
+  "story": [
+   {
+    "title": "Pažadas iš debesų",
+    "text": "Aristofano komedijoje „Paukščiai“ (414 m. pr. Kr.) paukščiai žmonėms žada sveikatą, turtą, šventes ir net paukščių pieno."
+   },
+   {
+    "title": "Neįmanomas skanėstas",
+    "text": "Romėnams paukščių pienas reiškė tai, ko už jokius pinigus nenupirksi. Geografas Strabonas mini posakį apie derlingą Samo salą: ten net paukščiai duoda pieną."
+   },
+   {
+    "title": "Saldainis",
+    "text": "XX amžiuje svajonė pateko į dėžutę: 1936 m. Varšuvoje Jano Vedelio įmonė pagamino šokoladu aplietus saldainius „Ptasie mleczko“."
+   }
+  ],
+  "today": "Sakome apie vaišių stalą, kuriam lūžta kojos nuo lėkščių.",
+  "examples": [
+   "Per vestuves tik paukščių pieno betrūko.",
+   "Viešbutyje yra viskas, tik paukščių pieno betrūksta."
+  ],
+  "quiz": {
+   "question": "Kurioje komedijoje žadama paukščių pieno?",
+   "choices": [
+    "„Paukščiai“",
+    "„Debesys“",
+    "„Varlės“"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lt-kalk-gelezi",
+  "expression": "Kalk geležį, kol karšta",
+  "meaning": "Pasinaudok proga, kol ji nepraėjo.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Kalvių amatas",
+  "hook": "Kiek laiko kalvis turi pagalvoti?",
+  "story": [
+   {
+    "title": "Kelios akimirkos",
+    "text": "Iš žaizdro ištraukta geležis švyti ir klauso plaktuko. Atvėsusi ji tik žvanga, tad kalvis dirba greitai ir be kalbų."
+   },
+   {
+    "title": "Dievas kalvis",
+    "text": "Senas metraščio intarpas mini baltų dievą Teliavelį, kuris nukalė saulę ir užmetė ją į dangų. Kalviui priklausė ypatinga pagarba."
+   },
+   {
+    "title": "Visos Europos kalvė",
+    "text": "Posakį turi vokiečiai, prancūzai, anglai ir lenkai. Kalvė stovėjo kiekviename didesniame kaime, tad aiškinti nieko nereikėjo."
+   }
+  ],
+  "today": "Raginame skambinti, siūlyti ir pirkti bilietus dabar, o ne kitą savaitę.",
+  "examples": [
+   "Jie susidomėjo, tad kalk geležį, kol karšta.",
+   "Paprašyk paaukštinimo šiandien, kalk geležį, kol karšta."
+  ],
+  "quiz": {
+   "question": "Ką, pasak metraščio, nukalė Teliavelis?",
+   "choices": [
+    "Kardą",
+    "Mėnulį",
+    "Saulę"
+   ],
+   "answer": 2
+  }
+ }
+]

@@ -52,6 +52,7 @@ import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSEyebrow
+import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.dsCard
 import com.vikstudios.bovary.ui.sans
 import kotlinx.coroutines.launch
@@ -83,7 +84,7 @@ internal fun FriendsSection(modifier: Modifier = Modifier) {
     Column(modifier.animateContentSize(), Arrangement.spacedBy(10.dp)) {
         if (SocialService.pendingRequests.isNotEmpty()) RequestsCard(SocialService.pendingRequests, answering, { a, b -> respond(a, b) })
         HandleCard()
-        ActionButton(duelText("friends.add.title"), icon = Icons.Filled.PersonAdd) {
+        DSPrimaryButton(duelText("friends.add.title"), icon = Icons.Filled.PersonAdd) {
             Haptics.tap()
             Nav.present(Sheet.AddFriend)
         }

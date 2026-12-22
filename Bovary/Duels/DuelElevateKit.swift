@@ -189,7 +189,7 @@ struct DuelVersusCard: View {
                 }
             VStack(spacing: 6) {
                 HStack(spacing: 6) {
-                    Text("@\(handle)")
+                    Text(atHandle(handle))
                         .font(DS.title(.title3, .bold))
                         .foregroundStyle(onSky ? Color.white : DS.ink)
                         .lineLimit(1)

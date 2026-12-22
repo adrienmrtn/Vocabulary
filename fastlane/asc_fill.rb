@@ -19,7 +19,7 @@ NOTES = <<~TEXT.strip.freeze
 
   Every day, a member without a subscription reads one free lesson and sees a few words. The subscription (Bovary Premium) removes the daily limit and opens every lesson, topic and game. The offer appears at the end of the onboarding, with a close button. When it is closed, a lower yearly price is offered, and stays available for 24 hours from the crown on the home page.
 
-  Duels: a member plays seven questions against a friend or another reader. When nobody is free, the opponent is played by the app. There is no chat.
+  Duels: a member plays four rounds of five questions against a friend or another reader. When nobody is free, the opponent is played by the app. There is no chat.
 
   To delete all data: Profile > gear > Settings > Delete my data. It erases the data on our servers and on the device, with or without an account.
 

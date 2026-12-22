@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
@@ -36,19 +35,27 @@ import com.vikstudios.bovary.data.duels.DuelAccount
 import com.vikstudios.bovary.data.duels.DuelService
 import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.data.tr
-import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.DSSecondaryButton
+import com.vikstudios.bovary.ui.duels.kit.DuelWaitingDots
 import com.vikstudios.bovary.ui.onboarding.findActivity
+import com.vikstudios.bovary.ui.onboarding.kit.MascotDisc
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import kotlinx.coroutines.launch
 
+/** While the server answers: Emma, and nothing that looks broken. */
+@Composable
+internal fun DuelsLoading() = Centered {
+    MascotDisc("wave", 170.dp)
+    DuelWaitingDots()
+}
+
 /** The page could not be read and nothing is kept to show. */
 @Composable
 internal fun DuelsFailed(onRetry: () -> Unit) = Centered {
-    FitImage("mascot_think", Modifier.size(120.dp))
+    MascotDisc("think", 170.dp)
     Text(duelText("duel.load.failed"), style = sans(17, FontWeight.Medium), color = DS.inkSecondary, textAlign = TextAlign.Center)
     DuelService.homeError?.let {
         SelectionContainer { Text(it, style = sans(12), color = DS.inkTertiary, textAlign = TextAlign.Center, maxLines = 3) }
@@ -80,7 +87,7 @@ internal fun DuelsSignIn() {
 
     Box {
         Centered {
-            FitImage("mascot_wave", Modifier.size(130.dp))
+            MascotDisc("wave", 180.dp)
             Text(duelText("duel.signin.title"), style = slab(20), color = DS.ink, textAlign = TextAlign.Center,
                 modifier = Modifier.semantics { heading() })
             Text(duelText("duel.signin.body"), style = sans(17), color = DS.inkSecondary, textAlign = TextAlign.Center)

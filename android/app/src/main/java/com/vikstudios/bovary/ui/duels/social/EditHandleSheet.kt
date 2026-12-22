@@ -29,6 +29,7 @@ import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSOptionState
+import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.sans
 import kotlinx.coroutines.launch
 
@@ -72,6 +73,6 @@ fun EditHandleSheet() {
             Text(it, style = sans(13, FontWeight.Medium), color = DS.danger,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
         }
-        ActionButton(duelText("friends.handle.save"), busy = saving, enabled = cleanHandle(draft).isNotEmpty(), onClick = { save() })
+        DSPrimaryButton(duelText("friends.handle.save"), busy = saving, enabled = cleanHandle(draft).isNotEmpty(), onClick = { save() })
     }
 }

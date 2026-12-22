@@ -18,7 +18,8 @@ import androidx.compose.ui.unit.sp
 /**
  * A text that shrinks to fit its width rather than being cut, down to
  * `minScale` of its size (`.minimumScaleFactor` on iOS). Past that it ends
- * with an ellipsis.
+ * with an ellipsis. On several lines, a word is never split while the text can
+ * still shrink; a compound may break after its hyphen ("Dostojewski-Liga").
  */
 @Composable
 fun FitText(
@@ -31,24 +32,26 @@ fun FitText(
     textAlign: TextAlign = TextAlign.Center,
 ) {
     val measurer = rememberTextMeasurer()
+    val shown = if (maxLines > 1) text.replace("-", "-\u200B") else text
     val alignment = if (textAlign == TextAlign.Start) Alignment.CenterStart else Alignment.Center
     BoxWithConstraints(modifier, contentAlignment = alignment) {
         val width = constraints.maxWidth
         val bounded = constraints.hasBoundedWidth
-        val size = remember(text, style, width, maxLines) {
+        val size = remember(shown, style, width, maxLines) {
             val full = style.fontSize.value
             if (!bounded || full.isNaN()) return@remember full
             var current = full
             val smallest = full * minScale
             while (current > smallest) {
-                val result = measurer.measure(text, style.copy(fontSize = current.sp), maxLines = maxLines,
+                val result = measurer.measure(shown, style.copy(fontSize = current.sp), maxLines = maxLines,
                     softWrap = maxLines > 1, constraints = Constraints(maxWidth = width))
-                if (!result.hasVisualOverflow) break
+                val splitsWord = maxLines > 1 && result.multiParagraph.intrinsics.minIntrinsicWidth > width
+                if (!result.hasVisualOverflow && !splitsWord) break
                 current -= 1f
             }
             maxOf(current, smallest)
         }
-        Text(text, style = if (size.isNaN()) style else style.copy(fontSize = size.sp), color = color,
+        Text(shown, style = if (size.isNaN()) style else style.copy(fontSize = size.sp), color = color,
             maxLines = maxLines, softWrap = maxLines > 1, overflow = TextOverflow.Ellipsis, textAlign = textAlign)
     }
 }

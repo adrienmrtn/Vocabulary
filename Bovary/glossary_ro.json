@@ -156,7 +156,8 @@
  },
  {
   "terms": [
-   "stoicii"
+   "stoicii",
+   "stoici"
   ],
   "title": "Stoicii",
   "text": "Filozofi apăruți la Atena pe la 300 î.Hr. Învățau să deosebești ce depinde de tine de ce nu depinde. Numele vine de la „stoa”, porticul unde se adunau."
@@ -365,7 +366,10 @@
  },
  {
   "terms": [
-   "slavona"
+   "slavona",
+   "slavon",
+   "slavonul",
+   "slavonă"
   ],
   "title": "Slavona",
   "text": "Limba slavă a bisericii și a cancelariei, folosită în Țările Române până în secolul al XVII-lea. Din ea avem „vreme”, „taină”, „slujbă”."
@@ -440,7 +444,9 @@
   "terms": [
    "domni greci din Fanar",
    "Domnii fanarioți",
-   "epoca fanariotă"
+   "epoca fanariotă",
+   "domniilor fanariote",
+   "domnilor fanarioți"
   ],
   "title": "Epoca fanariotă",
   "text": "Timpul dintre 1711-1716 și 1821, când sultanul punea domni în Moldova și Țara Românească dintre grecii bogați din Fanar, un cartier al Constantinopolului.",
@@ -1483,5 +1489,2341 @@
   ],
   "title": "Cucuta",
   "text": "Plantă otrăvitoare cu flori albe, care seamănă cu pătrunjelul. La Atena, sucul ei servea la execuții: paralizează trupul începând cu picioarele."
+ },
+ {
+  "terms": [
+   "cântec de jale"
+  ],
+  "title": "Cântecul de jale",
+  "text": "Alături de doina de dor și de cea de haiducie, unul dintre vechile cântece de singurătate ale românilor. Fiecare îl potrivea după sufletul lui, fără măsură fixă."
+ },
+ {
+  "terms": [
+   "slava veche"
+  ],
+  "title": "Slava veche",
+  "text": "Limba în care frații Chiril și Metodiu au tradus Biblia, în secolul al IX-lea. Pentru ea s-a inventat un alfabet nou, glagolitic, înlocuit curând de cel chirilic."
+ },
+ {
+  "terms": [
+   "latina populară",
+   "latină populară"
+  ],
+  "title": "Latina populară",
+  "text": "Latina vorbită de soldați, negustori și țărani, din care s-a născut româna. Poeții spuneau equus, oamenii de rând caballus: de aici, „cal”."
+ },
+ {
+  "terms": [
+   "Edward Everett",
+   "Everett"
+  ],
+  "title": "Edward Everett",
+  "text": "Om politic american (1794-1865), guvernator, rector la Harvard, secretar de stat. Era vestit pentru discursurile de două ore, pe care le rostea din memorie."
+ },
+ {
+  "terms": [
+   "Memorialului Lincoln"
+  ],
+  "title": "Memorialul Lincoln",
+  "text": "Templu de marmură inaugurat la Washington în 1922, cu o statuie a lui Lincoln așezat. Cele treizeci și șase de coloane sunt statele Uniunii din anul morții lui."
+ },
+ {
+  "terms": [
+   "scadențele"
+  ],
+  "title": "Scadența",
+  "text": "Ziua în care trebuie plătită o datorie. Vine din italiană, limba bancherilor medievali, de la verbul care înseamnă „a cădea”: termenul „cade” într-o anumită zi."
+ },
+ {
+  "terms": [
+   "Mancini"
+  ],
+  "title": "Antonio Mancini",
+  "text": "Pictor italian (1852-1930), care a început cu copiii străzii din Napoli. Punea culoarea atât de gros, încât lipea uneori în ea bucăți de sticlă sau de metal."
+ },
+ {
+  "terms": [
+   "mijloace de fermecat"
+  ],
+  "title": "Manganon",
+  "text": "Cuvântul grecesc numea și farmecul, și o mașină de război care arunca pietre. Amândouă făceau, prin iscusință, ceea ce omul singur nu putea."
+ },
+ {
+  "terms": [
+   "Breton"
+  ],
+  "title": "Jules Breton",
+  "text": "Pictor francez (1827-1906) al satului și al câmpului. „Cântecul ciocârliei”, cu o țărancă la răsărit de soare, a ajuns unul dintre cele mai iubite tablouri din Chicago."
+ },
+ {
+  "terms": [
+   "Frances Dana Gage"
+  ],
+  "title": "Frances Dana Gage",
+  "text": "Scriitoare din Ohio (1808-1884), mamă a opt copii, luptătoare împotriva sclaviei și pentru votul femeilor. La Akron, în 1851, chiar ea prezida adunarea."
+ },
+ {
+  "terms": [
+   "Akron"
+  ],
+  "title": "Akron",
+  "text": "Oraș din Ohio, cu nume luat din grecescul ákron, „punct înalt”. În secolul XX i s-a spus capitala mondială a cauciucului, după fabricile lui de anvelope.",
+  "map": {
+   "lat": 41.08,
+   "lon": -81.52,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Akron"
+  }
+ },
+ {
+  "terms": [
+   "Capitoliul din Washington"
+  ],
+  "title": "Capitoliul din Washington",
+  "text": "Sediul Congresului american. Poartă numele colinei sacre a Romei, iar cupola lui, care pare de marmură, e din fontă vopsită în alb."
+ },
+ {
+  "terms": [
+   "Eminescu"
+  ],
+  "title": "Mihai Eminescu",
+  "text": "Poet (1850-1889), născut Eminovici. A lăsat vreo cincisprezece mii de pagini de manuscris, dar în timpul vieții i s-a tipărit un singur volum de versuri."
+ },
+ {
+  "terms": [
+   "Codrii Vlăsiei"
+  ],
+  "title": "Codrii Vlăsiei",
+  "text": "Pădure uriașă care acoperea odinioară câmpia din jurul Bucureștilor. Haiducii și tâlharii pândeau acolo drumurile; azi mai rămân petice, ca la Snagov.",
+  "map": {
+   "lat": 44.62,
+   "lon": 26.15,
+   "radius_km": 25,
+   "span_km": 350,
+   "label": "Codrii Vlăsiei"
+  }
+ },
+ {
+  "terms": [
+   "diftong"
+  ],
+  "title": "Diftongul",
+  "text": "Două sunete rostite într-o singură silabă: „oa” din „soare”, „ea” din „seară”. Grecii l-au numit „cel cu două glasuri”. Româna e foarte bogată în diftongi."
+ },
+ {
+  "terms": [
+   "Daumier"
+  ],
+  "title": "Honoré Daumier",
+  "text": "Desenator și pictor francez (1808-1879), autor a vreo patru mii de litografii satirice. Fiindcă îl arătase pe rege ca pe un uriaș care înghite bani, a făcut șase luni de închisoare."
+ },
+ {
+  "terms": [
+   "Matham"
+  ],
+  "title": "Jacob Matham",
+  "text": "Gravor olandez din Haarlem (1571-1631). A învățat meseria de la tatăl său vitreg, Hendrick Goltzius, unul dintre cei mai mari gravori ai vremii."
+ },
+ {
+  "terms": [
+   "zeflemeaua"
+  ],
+  "title": "Zeflemeaua",
+  "text": "Luare în râs ușoară, cu zâmbetul pe buze; cuvântul vine din turcă. Cine o practică din obicei e un zeflemist, personaj nelipsit din cafenelele lui Caragiale."
+ },
+ {
+  "terms": [
+   "Jupiter Stator"
+  ],
+  "title": "Jupiter Stator",
+  "text": "„Cel care oprește”: zeul care îi ținea pe romani să nu fugă din luptă. Legenda spune că Romulus i-a făgăduit un templu când oastea lui dădea înapoi."
+ },
+ {
+  "terms": [
+   "Cesare Maccari"
+  ],
+  "title": "Cesare Maccari",
+  "text": "Pictor din Siena (1840-1919). Fresca lui cu Catilina rămas singur pe bancă se află în mai toate manualele de latină, cu tot cu greșelile ei."
+ },
+ {
+  "terms": [
+   "Curia"
+  ],
+  "title": "Curia",
+  "text": "Clădirea din For în care se aduna de obicei Senatul. Cea care se vede azi la Roma e mai târzie: s-a păstrat fiindcă în secolul al VII-lea a devenit biserică."
+ },
+ {
+  "terms": [
+   "stenogramă"
+  ],
+  "title": "Stenografia",
+  "text": "Scriere rapidă, cu semne prescurtate. La romani, inventatorul ei era socotit Tiro, sclavul eliberat și secretarul lui Cicero; semnele lui au fost folosite până în Evul Mediu."
+ },
+ {
+  "terms": [
+   "gravura",
+   "gravură",
+   "Gravura"
+  ],
+  "title": "Gravura",
+  "text": "Desen săpat în lemn sau în metal, dat cu cerneală și tipărit pe hârtie. Înainte de fotografie, așa ajungeau în casele oamenilor tablourile, orașele și știrile lumii."
+ },
+ {
+  "terms": [
+   "Redon"
+  ],
+  "title": "Odilon Redon",
+  "text": "Pictor francez (1840-1916). Ani la rând a desenat aproape numai în negru, ochi și capete plutitoare; după cincizeci de ani a trecut la pasteluri cu flori strălucitoare."
+ },
+ {
+  "terms": [
+   "sârbocroată"
+  ],
+  "title": "Sârbocroata",
+  "text": "Numele dat limbii comune a sârbilor, croaților, bosniacilor și muntenegrenilor în vremea Iugoslaviei. Azi fiecare țară îi spune altfel, dar oamenii se înțeleg fără tălmaci."
+ },
+ {
+  "terms": [
+   "Moirele"
+  ],
+  "title": "Moirele",
+  "text": "Cloto toarce firul vieții, Lahesis îl măsoară, Atropos îl taie. De numele celei din urmă, „cea de neînduplecat”, amintește otrava mătrăgunei: atropina."
+ },
+ {
+  "terms": [
+   "singularis"
+  ],
+  "title": "Singularis",
+  "text": "Același cuvânt latinesc a dat în franceză „sanglier”, mistrețul: la început i se spunea „porcul singuratic”, fiindcă masculul bătrân trăiește departe de turmă."
+ },
+ {
+  "terms": [
+   "Eclesiast",
+   "Ecclesiastului"
+  ],
+  "title": "Eclesiastul",
+  "text": "Carte a Bibliei, pusă pe seama regelui Solomon, dar scrisă mult mai târziu. Din ea vine și vorba „nimic nou sub soare”."
+ },
+ {
+  "terms": [
+   "clepsidre"
+  ],
+  "title": "Clepsidra",
+  "text": "La început era un ceas cu apă: numele grecesc înseamnă „hoața de apă”. La Atena măsura timpul avocaților. Ceasul cu nisip a apărut abia în Evul Mediu."
+ },
+ {
+  "terms": [
+   "calendar astronomic"
+  ],
+  "title": "Efemeridele",
+  "text": "Tabele care spun unde se va afla fiecare planetă, zi de zi. Marinarii își aflau cu ele locul pe mare; Columb a luat la drum tabelele lui Regiomontanus."
+ },
+ {
+  "terms": [
+   "Frederick Douglass",
+   "Douglass"
+  ],
+  "title": "Frederick Douglass",
+  "text": "Născut sclav, a învățat să citească pe ascuns și a devenit scriitor și orator (c. 1818-1895). A fost cel mai fotografiat american al secolului său și aproape niciodată nu zâmbea în poze."
+ },
+ {
+  "terms": [
+   "Rochester"
+  ],
+  "title": "Rochester",
+  "text": "Oraș din statul New York, lângă lacul Ontario. Aici au locuit Frederick Douglass și Susan B. Anthony, prieteni și, uneori, adversari.",
+  "map": {
+   "lat": 43.16,
+   "lon": -77.61,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Rochester"
+  }
+ },
+ {
+  "terms": [
+   "Declarația de independență"
+  ],
+  "title": "Declarația de independență",
+  "text": "Textul prin care cele treisprezece colonii americane s-au rupt de Londra, la 4 iulie 1776. „Toți oamenii sunt creați egali”, scria Jefferson, stăpân de sclavi."
+ },
+ {
+  "terms": [
+   "aboliționismului"
+  ],
+  "title": "Aboliționismul",
+  "text": "Mișcarea pentru desființarea sclaviei. Marea Britanie a abolit-o în colonii în 1833, Țările Române și-au eliberat ultimii robi în 1856, Statele Unite în 1865."
+ },
+ {
+  "terms": [
+   "estompează"
+  ],
+  "title": "Estompa",
+  "text": "Sul mic de hârtie sau de piele, ascuțit la capăt, cu care desenatorul întinde cărbunele ca să șteargă marginile. De la el vine verbul „a estompa”."
+ },
+ {
+  "terms": [
+   "ursuz"
+  ],
+  "title": "Ursuz",
+  "text": "Nu vine de la urs. În turcă, uğursuz înseamnă „fără noroc, de rău augur”: omul posac era, mai întâi, cel care aducea ghinion."
+ },
+ {
+  "terms": [
+   "specere"
+  ],
+  "title": "Specere",
+  "text": "Verbul latinesc al privitului a lăsat o familie mare: spectacol, aspect, respect, perspectivă. A respecta înseamnă, la origine, a întoarce privirea spre cineva."
+ },
+ {
+  "terms": [
+   "loqui"
+  ],
+  "title": "Loqui",
+  "text": "Din acest verb latinesc vin și locutor, colocviu, ventriloc. Ultimul e „cel care vorbește din burtă”, cum credeau cei vechi despre prezicători."
+ },
+ {
+  "terms": [
+   "Porus"
+  ],
+  "title": "Porus",
+  "text": "Rege din Punjab, învins de Alexandru în 326 î.Hr. pe râul Hidaspe. Lupta pe un elefant uriaș. După această bătălie, macedonenii obosiți au refuzat să meargă mai departe."
+ },
+ {
+  "terms": [
+   "Alexandru cel Mare"
+  ],
+  "title": "Alexandru cel Mare",
+  "text": "Rege al Macedoniei (356-323 î.Hr.), elev al lui Aristotel. În doisprezece ani a cucerit lumea de la Nil la Indus; a murit la Babilon, la treizeci și doi de ani."
+ },
+ {
+  "terms": [
+   "Aristotel"
+  ],
+  "title": "Aristotel",
+  "text": "Filosof grec (384-322 î.Hr.), elev al lui Platon. A scris despre logică, animale, politică și teatru; în Evul Mediu i se spunea simplu „Filosoful”."
+ },
+ {
+  "terms": [
+   "Bruegel"
+  ],
+  "title": "Pieter Bruegel cel Bătrân",
+  "text": "Pictor flamand (c. 1525-1569), maestru al mulțimilor de țărani. În gravura lui, alchimistul își topește ultimul ban, în timp ce copiii caută mâncare în dulapul gol."
+ },
+ {
+  "terms": [
+   "Alchimiștii"
+  ],
+  "title": "Alchimiștii",
+  "text": "Căutau piatra filosofală, care ar fi prefăcut metalele în aur. N-au găsit-o, dar ne-au lăsat alambicul, acizii tari și multe dintre gesturile chimiei."
+ },
+ {
+  "terms": [
+   "nimiipuu"
+  ],
+  "title": "Nimiipuu",
+  "text": "„Poporul”, cum își spun singuri cei numiți de francezi Nez Percé, „nasuri străpunse”. Erau crescători vestiți de cai pătați, strămoșii rasei Appaloosa."
+ },
+ {
+  "terms": [
+   "Nelson Miles"
+  ],
+  "title": "Nelson Miles",
+  "text": "Ofițer american (1839-1925), fost vânzător într-o prăvălie din Boston. A condus războaie împotriva mai multor popoare indiene și a ajuns comandantul întregii armate."
+ },
+ {
+  "terms": [
+   "Charles Erskine Scott Wood"
+  ],
+  "title": "Charles Erskine Scott Wood",
+  "text": "Locotenent (1852-1944), apoi avocat și poet. A părăsit armata, a devenit prietenul lui Joseph și și-a trimis fiul să stea cu el vara, în rezervație."
+ },
+ {
+  "terms": [
+   "cozonac"
+  ],
+  "title": "Cozonacul",
+  "text": "Prăjitura din aluat dospit a marilor sărbători. Numele vine din greacă, iar regula bunicilor e aspră: cât crește aluatul, nimeni nu deschide ușa."
+ },
+ {
+  "terms": [
+   "prispă"
+  ],
+  "title": "Prispa",
+  "text": "Terasa joasă de lut din fața casei țărănești, sub streașină. Acolo se torcea, se dormea vara și se vedea tot ce trece pe uliță."
+ },
+ {
+  "terms": [
+   "Evanghelia după Luca",
+   "Evanghelia lui Luca"
+  ],
+  "title": "Evanghelistul Luca",
+  "text": "Tradiția spune că a fost medic. Numai Evanghelia lui povestește despre fiul risipitor și despre bunul samaritean. E socotit ocrotitorul pictorilor."
+ },
+ {
+  "terms": [
+   "protagonist"
+  ],
+  "title": "Protagonistul",
+  "text": "În teatrul grec era „primul luptător”, adică primul actor la concurs. De aceea unii strâmbă din nas la „protagonistul principal”: primul e unul singur."
+ },
+ {
+  "terms": [
+   "talent"
+  ],
+  "title": "Talentul",
+  "text": "La început era o greutate de argint, cam douăzeci și șase de kilograme la Atena. În Evanghelie, un slujitor îl îngroapă în loc să-l înmulțească: de aici sensul de dar."
+ },
+ {
+  "terms": [
+   "verb ipotetic"
+  ],
+  "title": "Cuvintele reconstruite",
+  "text": "Lingviștii refac forme pe care nu le-a scris nimeni, comparând limbile urmașe. În dicționare le pun înainte un asterisc, ca avertisment."
+ },
+ {
+  "terms": [
+   "ape tămăduitoare"
+  ],
+  "title": "Apele termale",
+  "text": "Romanii făcuseră deja băi în Dacia, la Herculane, unde îi mulțumeau pe piatră lui Hercule și zeilor sănătății. Apa iese acolo fierbinte din munte."
+ },
+ {
+  "terms": [
+   "câinele de vânătoare"
+  ],
+  "title": "Nasul câinelui",
+  "text": "Un câine are în jur de două sute de milioane de celule pentru miros, omul doar câteva milioane. Fiecare nară miroase separat, așa că știe din ce parte vine urma."
+ },
+ {
+  "terms": [
+   "lunetă"
+  ],
+  "title": "Luneta",
+  "text": "A apărut în Olanda în 1608. Un an mai târziu, Galilei și-a făcut una mai bună, a îndreptat-o spre cer și a văzut munți pe Lună și sateliți în jurul lui Jupiter."
+ },
+ {
+  "terms": [
+   "spadasinul"
+  ],
+  "title": "Spadasinul",
+  "text": "Luptător cu spada, din italianul spadaccino. În secolele al XVI-lea și al XVII-lea, unii își închiriau îndemânarea pentru duelurile altora."
+ },
+ {
+  "terms": [
+   "perigeul"
+  ],
+  "title": "Perigeul",
+  "text": "Când luna plină cade aproape de perigeu, pare ceva mai mare și mai luminoasă, iar ziarele scriu despre „superlună”. Diferența de distanță trece de patruzeci de mii de kilometri."
+ },
+ {
+  "terms": [
+   "melița"
+  ],
+  "title": "Melița",
+  "text": "Unealtă de lemn cu care se zdrobeau tulpinile de cânepă, ca să rămână firul. Făcea un zgomot neîncetat: de aceea despre cineva vorbăreț se spune că melițează."
+ },
+ {
+  "terms": [
+   "baștină"
+  ],
+  "title": "Baștina",
+  "text": "La început era moșia moștenită de la tată. De la pământul familiei, cuvântul a trecut la locul de unde se trage un om sau un popor."
+ },
+ {
+  "terms": [
+   "pe război"
+  ],
+  "title": "Războiul de țesut",
+  "text": "N-are nimic a face cu armele: e vorba slavă pentru unealta de lucru. Stătea iarna în odaia cea mare, iar covorul de zestre se năștea acolo, rând cu rând."
+ },
+ {
+  "terms": [
+   "plastilină"
+  ],
+  "title": "Plastilina",
+  "text": "Pastă de modelat care nu se usucă, inventată la sfârșitul secolului al XIX-lea pentru sculptori. Copiii au primit-o curând în dar și n-au mai dat-o înapoi."
+ },
+ {
+  "terms": [
+   "lagune"
+  ],
+  "title": "Lagunele de la Marea Neagră",
+  "text": "Golfuri închise încet de nisip. Cea mai mare din România e Razim, pe care grecii o știau golf deschis: cetatea Histria, azi pe malul lacului Sinoe, avea port la mare.",
+  "map": {
+   "lat": 44.85,
+   "lon": 28.95,
+   "radius_km": 30,
+   "span_km": 400,
+   "label": "Lagunele Razim-Sinoe"
+  }
+ },
+ {
+  "terms": [
+   "negoț cu sare"
+  ],
+  "title": "Drumul sării",
+  "text": "Sarea păstra carnea și brânza, așa că valora cât banii. Țările Române o tăiau din ocne și o trimiteau cu carele și cu plutele peste Dunăre și în Ungaria."
+ },
+ {
+  "terms": [
+   "liste de proscrieri",
+   "proscrierilor",
+   "proscris"
+  ],
+  "title": "Proscrierea",
+  "text": "La Roma, listă afișată de cetățeni scoși în afara legii: oricine îi putea ucide, iar averea lor era confiscată. A inventat-o Sulla, în 82 î.Hr."
+ },
+ {
+  "terms": [
+   "triumvirii",
+   "triumvirilor",
+   "Triumvirii"
+  ],
+  "title": "Triumvirii",
+  "text": "„Trei bărbați” care își împart puterea. Octavian, Antoniu și Lepidus au primit-o prin lege în 43 î.Hr.; după doisprezece ani, doar unul mai conta."
+ },
+ {
+  "terms": [
+   "lictorilor",
+   "lictorii"
+  ],
+  "title": "Lictorii",
+  "text": "Garda magistraților romani. Purtau pe umăr fasciile, un mănunchi de nuiele cu o secure: semnul puterii de a biciui și de a ucide."
+ },
+ {
+  "terms": [
+   "Appian"
+  ],
+  "title": "Appian",
+  "text": "Istoric grec din Alexandria, secolul al II-lea d.Hr. A povestit războaiele Romei, inclusiv pe cele dintre romani; pentru multe întâmplări e izvorul principal."
+ },
+ {
+  "terms": [
+   "Quintilian"
+  ],
+  "title": "Quintilian",
+  "text": "Profesor de retorică născut în Spania, în secolul I, primul plătit de stat la Roma. În manualul lui cerea ca elevii să nu fie bătuți."
+ },
+ {
+  "terms": [
+   "medicii empirici"
+  ],
+  "title": "Medicii empirici",
+  "text": "Școală apărută la Alexandria în secolul al III-lea î.Hr. Spuneau că pe bolnav îl interesează ce îl vindecă, nu de ce se digeră mâncarea."
+ },
+ {
+  "terms": [
+   "Euclid"
+  ],
+  "title": "Euclid",
+  "text": "Matematician grec din Alexandria, în jurul anului 300 î.Hr. „Elementele” lui au fost manual de geometrie peste două mii de ani, aproape neschimbate."
+ },
+ {
+  "terms": [
+   "lichenul"
+  ],
+  "title": "Lichenii",
+  "text": "Trăiesc pe piatră goală, în deșert și în Antarctica. Unii cresc sub un milimetru pe an și pot avea mii de ani. Din ei se scotea odinioară turnesolul din laborator."
+ },
+ {
+  "terms": [
+   "Fizicienii"
+  ],
+  "title": "Inerția în fizică",
+  "text": "Kepler i-a dat numele, crezând că planetele sunt „leneșe” și trebuie împinse. Newton a pus lucrurile la punct: un corp lăsat în pace își vede singur de drum."
+ },
+ {
+  "terms": [
+   "măscăriciul"
+  ],
+  "title": "Măscăriciul",
+  "text": "Omul plătit să facă haz la curte. Purta adesea clopoței și avea voie să-i spună domnului, râzând, ce sfetnicii nu îndrăzneau."
+ },
+ {
+  "terms": [
+   "boierii",
+   "boier",
+   "boierești"
+  ],
+  "title": "Boierii",
+  "text": "Marii stăpâni de pământ din Moldova și Țara Românească, cu ranguri și dregătorii. Rangul se vedea și după înălțimea căciulii. Titlurile au fost desființate în 1858."
+ },
+ {
+  "terms": [
+   "galantuomo"
+  ],
+  "title": "Regele galantuomo",
+  "text": "Așa i se spunea lui Victor Emanuel al II-lea, primul rege al Italiei unite: omul de cuvânt care nu a retras Constituția când au făcut-o ceilalți principi."
+ },
+ {
+  "terms": [
+   "soldat al flotei"
+  ],
+  "title": "Leventul de pe corabie",
+  "text": "Pe galerele otomane, levenții erau soldați de marină, adesea foști pirați din Mediterana. Cazarma lor a dat numele unui cartier din Istanbul, Levent."
+ },
+ {
+  "terms": [
+   "neogreacă",
+   "Neogreaca",
+   "neogreaca",
+   "neogrecescul"
+  ],
+  "title": "Neogreaca",
+  "text": "Greaca vorbită după Bizanț. În secolul al XVIII-lea era limba boierilor și a Academiei domnești din București; de atunci ne-au rămas „lefter”, „nostim”, „plictisi”."
+ },
+ {
+  "terms": [
+   "cibernetică"
+  ],
+  "title": "Cibernetica",
+  "text": "Știința comenzii și a controlului, botezată de Norbert Wiener în 1948 după cârmaciul grecilor. Medicul român Ștefan Odobleja publicase idei înrudite încă din 1938."
+ },
+ {
+  "terms": [
+   "han"
+  ],
+  "title": "Hanul",
+  "text": "Curte cu odăi, grajduri și pivniță, unde se opreau negustorii cu carele. La București, Hanul lui Manuc, din 1808, primește și azi oaspeți."
+ },
+ {
+  "terms": [
+   "ceai de tei"
+  ],
+  "title": "Teiul",
+  "text": "Florile lui se culeg în iunie, pe vreme uscată, și se beau iarna, pentru somn și răceală. La Iași, un tei argintiu bătrân e numit teiul lui Eminescu."
+ },
+ {
+  "terms": [
+   "pretexte"
+  ],
+  "title": "Pretextul",
+  "text": "În latină, praetextum era ceea ce se țesea în față, ca o podoabă. Pretextul e, prin urmare, o margine frumoasă care ascunde stofa."
+ },
+ {
+  "terms": [
+   "nubes"
+  ],
+  "title": "Nubes",
+  "text": "În latină, „nor”. Cei vechi îl apropiau de nubere, „a se mărita”, fiindcă mireasa se acoperea cu un văl. De la nubere vin „nupțial” și „nubil”."
+ },
+ {
+  "terms": [
+   "detectiv"
+  ],
+  "title": "Detectivul",
+  "text": "Unul dintre primii din lume a fost francezul Vidocq, fost ocnaș, care a condus poliția de siguranță din Paris și apoi și-a deschis, în 1833, un birou particular."
+ },
+ {
+  "terms": [
+   "Richmond"
+  ],
+  "title": "Richmond",
+  "text": "Capitala Virginiei. Biserica St. John, unde a vorbit Henry, stă încă pe deal, iar vara actorii rostesc acolo discursul în fața publicului.",
+  "map": {
+   "lat": 37.54,
+   "lon": -77.43,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Richmond"
+  }
+ },
+ {
+  "terms": [
+   "Deșteaptă-te, române"
+  ],
+  "title": "„Deșteaptă-te, române”",
+  "text": "Poezia lui Andrei Mureșanu din 1848, cântată pe o melodie mai veche. Interzisă în primele decenii comuniste, a răsunat în decembrie 1989 și e de atunci imnul României."
+ },
+ {
+  "terms": [
+   "Joseph Addison"
+  ],
+  "title": "Joseph Addison",
+  "text": "Scriitor englez (1672-1719), întemeietor al revistei „The Spectator”. Piesa lui despre Cato îi plăcea atât de mult lui Washington, încât a pus-o în scenă pentru soldații săi."
+ },
+ {
+  "terms": [
+   "Ieremia"
+  ],
+  "title": "Ieremia",
+  "text": "Profet din Ierusalim, secolele VII-VI î.Hr. A prevestit căderea orașului și a fost luat drept trădător. De la plângerile lui avem cuvântul „ieremiadă”."
+ },
+ {
+  "terms": [
+   "Lexington"
+  ],
+  "title": "Lexington",
+  "text": "Sat de lângă Boston. În zorii zilei de 19 aprilie 1775 s-au tras aici primele focuri ale războiului de independență. Nimeni nu știe cine a tras întâi.",
+  "map": {
+   "lat": 42.45,
+   "lon": -71.23,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Lexington"
+  }
+ },
+ {
+  "terms": [
+   "Cumae"
+  ],
+  "title": "Cumae",
+  "text": "Una dintre cele mai vechi colonii grecești din Italia, lângă Napoli. Se vizitează și azi un coridor lung, săpat în stâncă, numit peștera Sibilei.",
+  "map": {
+   "lat": 40.85,
+   "lon": 14.05,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Cumae"
+  }
+ },
+ {
+  "terms": [
+   "Tarquinius"
+  ],
+  "title": "Tarquinius cel Trufaș",
+  "text": "Ultimul rege al Romei, alungat, după tradiție, în 509 î.Hr. De atunci, romanii n-au mai suferit cuvântul „rege”, nici când îi conducea un împărat."
+ },
+ {
+  "terms": [
+   "neinițiați"
+  ],
+  "title": "Inițiații",
+  "text": "La Eleusis, lângă Atena, cei primiți în misterele zeiței Demetra jurau să nu spună ce au văzut. Au tăcut atât de bine, încât nici azi nu știm."
+ },
+ {
+  "terms": [
+   "fatum"
+  ],
+  "title": "Fatum",
+  "text": "Soarta rostită de zei. Pluralul, fata, a ajuns în latina târzie numele unei zeițe a destinului, iar din el francezii au făcut fée, zâna."
+ },
+ {
+  "terms": [
+   "iederă"
+  ],
+  "title": "Iedera",
+  "text": "Rămâne verde iarna și nu se desprinde de sprijinul ei, de aceea a devenit semnul credinței în dragoste. Grecii îi făceau din ea cunună lui Dionysos, zeul vinului."
+ },
+ {
+  "terms": [
+   "iese din matcă"
+  ],
+  "title": "Matca",
+  "text": "Albia unui râu, dar și regina albinelor. Cuvântul slav din care vine înseamnă „mamă”: locul din care se nasc toate."
+ },
+ {
+  "terms": [
+   "Predica de pe Munte"
+  ],
+  "title": "Predica de pe Munte",
+  "text": "Capitolele 5-7 din Evanghelia după Matei. Din ea vin Tatăl nostru, „sarea pământului” și îndemnul de a întoarce și celălalt obraz."
+ },
+ {
+  "terms": [
+   "flux și reflux"
+  ],
+  "title": "Mareele",
+  "text": "Marea urcă și coboară de două ori pe zi, trasă de Lună și de Soare. În Marea Neagră diferența e de câțiva centimetri; în Canada, în golful Fundy, trece de cincisprezece metri."
+ },
+ {
+  "terms": [
+   "albanezul",
+   "albaneză",
+   "Albaneza"
+  ],
+  "title": "Albaneza",
+  "text": "Limbă indo-europeană fără surori apropiate. Are cu româna câteva zeci de cuvinte vechi comune, ca „mazăre”, „viezure”, „brad”, urme ale unui trecut balcanic împărțit."
+ },
+ {
+  "terms": [
+   "o stână"
+  ],
+  "title": "Stâna",
+  "text": "Gospodăria de vară a ciobanilor, sus la pășune. Baciul face brânza și ține socoteala laptelui fiecărui stăpân de oi, odinioară pe un răboj de lemn crestat."
+ },
+ {
+  "terms": [
+   "stirps"
+  ],
+  "title": "Stirps",
+  "text": "Din același cuvânt vine „a extirpa”: a scoate cu tot cu rădăcină. Grădinarii o făceau cu buruienile, înainte să o facă chirurgii."
+ },
+ {
+  "terms": [
+   "har"
+  ],
+  "title": "Harul",
+  "text": "În greacă, cháris era și grația, și darul, și mulțumirea. De la ea vin Haritele, cele trei Grații, dar și „carismă” și „euharistie”."
+ },
+ {
+  "terms": [
+   "Siberia"
+  ],
+  "title": "Siberia",
+  "text": "Partea asiatică a Rusiei, mai mare decât Europa. Loc de exil pentru țari, apoi pentru Stalin: în 1949 au fost trimise acolo și mii de familii din Basarabia.",
+  "map": {
+   "lat": 60.0,
+   "lon": 100.0,
+   "radius_km": 1800,
+   "span_km": 7000,
+   "label": "Siberia"
+  }
+ },
+ {
+  "terms": [
+   "strigăte și târguieli"
+  ],
+  "title": "Strigătele orașului",
+  "text": "Fiecare negustor ambulant avea melodia lui. În vechiul București, oltenii treceau cu cobilița pe umăr și strigau zarzavat, pește sau iaurt pe străzile încă adormite."
+ },
+ {
+  "terms": [
+   "streașină"
+  ],
+  "title": "Streașina",
+  "text": "Marginea acoperișului, care apără pereții de ploaie. Rândunica își face acolo cuibul din lut, iar la țară se spune că strici norocul casei dacă îl dărâmi."
+ },
+ {
+  "terms": [
+   "Hokusai"
+  ],
+  "title": "Hokusai",
+  "text": "Artist japonez (1760-1849). A făcut „Marele val” trecut de șaptezeci de ani și spunea că abia la o sută zece fiecare punct desenat de el va fi viu."
+ },
+ {
+  "terms": [
+   "Muntele Fuji"
+  ],
+  "title": "Muntele Fuji",
+  "text": "Cel mai înalt munte al Japoniei, 3776 de metri, un vulcan tăcut din 1707. Pelerinii îl urcă noaptea, vara, ca să vadă răsăritul de pe creastă.",
+  "map": {
+   "lat": 35.36,
+   "lon": 138.73,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Muntele Fuji"
+  }
+ },
+ {
+  "terms": [
+   "Republica Romană"
+  ],
+  "title": "Republica Romană din 1849",
+  "text": "Stat de numai cinci luni, condus de Giuseppe Mazzini și de alți doi triumviri. Constituția ei, votată sub bombe, a inspirat-o pe cea italiană din 1948."
+ },
+ {
+  "terms": [
+   "Gianicolo",
+   "Janiculum"
+  ],
+  "title": "Gianicolo",
+  "text": "Deal de pe malul drept al Tibrului, la Roma. Azi are statuile lui Garibaldi și a Anitei, călare, iar la amiază un tun trage o dată pentru ora exactă.",
+  "map": {
+   "lat": 41.89,
+   "lon": 12.46,
+   "radius_km": 0,
+   "span_km": 60,
+   "label": "Gianicolo"
+  }
+ },
+ {
+  "terms": [
+   "Anita"
+  ],
+  "title": "Anita Garibaldi",
+  "text": "Braziliancă (1821-1849), călăreață îndrăzneață. A luptat alături de el în America de Sud și l-a urmat la Roma, deși era însărcinată."
+ },
+ {
+  "terms": [
+   "Trevelyan"
+  ],
+  "title": "G. M. Trevelyan",
+  "text": "Istoric englez (1876-1962). Ca să-și scrie cărțile despre Garibaldi, a refăcut pe jos drumul retragerii acestuia prin munții Italiei."
+ },
+ {
+  "terms": [
+   "San Marino"
+  ],
+  "title": "San Marino",
+  "text": "Cea mai veche republică din lume, după propria tradiție: întemeiată în 301 de un pietrar dalmat. Are 61 de kilometri pătrați.",
+  "map": {
+   "lat": 43.94,
+   "lon": 12.46,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "San Marino"
+  }
+ },
+ {
+  "terms": [
+   "Asclepios"
+  ],
+  "title": "Asclepios",
+  "text": "Zeul grec al medicinii. Bolnavii dormeau în templul lui și așteptau leacul în vis. Toiagul lui cu un șarpe e și azi semnul medicilor."
+ },
+ {
+  "terms": [
+   "parohie"
+  ],
+  "title": "Parohia",
+  "text": "Comunitatea din jurul unei biserici. Cuvântul grecesc, paroikía, însemna „ședere printre străini”: primii creștini se socoteau doar în trecere pe pământ."
+ },
+ {
+  "terms": [
+   "hiat"
+  ],
+  "title": "Hiatul",
+  "text": "Două vocale vecine care nu se topesc într-o silabă, ca în „a-er”. În latină, hiatus însemna „gură căscată”, chiar ce faci când le rostești."
+ },
+ {
+  "terms": [
+   "refren"
+  ],
+  "title": "Refrenul",
+  "text": "Versul care se întoarce după fiecare strofă. Vine, prin franceză, dintr-un verb latinesc care însemna „a frânge”: cântecul se rupe mereu în același loc."
+ },
+ {
+  "terms": [
+   "lushootseed"
+  ],
+  "title": "Lushootseed",
+  "text": "Limba popoarelor de la Puget Sound, din jurul orașului Seattle. Ultimii care o învățaseră din leagăn au murit; azi se predă din nou, după înregistrări."
+ },
+ {
+  "terms": [
+   "Isaac Stevens"
+  ],
+  "title": "Isaac Stevens",
+  "text": "Primul guvernator al Teritoriului Washington (1818-1862), inginer militar. În ceva mai mult de un an a impus popoarelor indiene un șir de tratate; a murit în războiul civil."
+ },
+ {
+  "terms": [
+   "căi ferate transcontinentale"
+  ],
+  "title": "Calea ferată transcontinentală",
+  "text": "Două șantiere pornite din capete opuse s-au întâlnit la 10 mai 1869 la Promontory, în Utah. Ultimul piron era de aur și a fost scos imediat."
+ },
+ {
+  "terms": [
+   "prosopopee"
+  ],
+  "title": "Prosopopeea",
+  "text": "Figură prin care vorbesc morții, absenții sau lucrurile. În „Scrisoarea III”, Eminescu îl cheamă pe Țepeș; în fabule, vorbesc până și uneltele."
+ },
+ {
+  "terms": [
+   "Duwamish"
+  ],
+  "title": "Duwamish",
+  "text": "Popor de pe coasta unde se află azi Seattle. Trăia din somon și scoici, în case lungi din lemn de cedru. Guvernul federal nu îl recunoaște ca trib.",
+  "map": {
+   "lat": 47.6,
+   "lon": -122.33,
+   "radius_km": 30,
+   "span_km": 900,
+   "label": "Ținutul Duwamish"
+  }
+ },
+ {
+  "terms": [
+   "Socrate"
+  ],
+  "title": "Socrate",
+  "text": "Filosof atenian (c. 470-399 î.Hr.), fiu de moașă. Spunea că face aceeași meserie ca mama lui: îi ajută pe oameni să-și nască gândurile."
+ },
+ {
+  "terms": [
+   "Erasmus din Rotterdam"
+  ],
+  "title": "Erasmus",
+  "text": "Umanist olandez (c. 1466-1536), autorul „Elogiului nebuniei”. Când avea bani, își cumpăra întâi cărți grecești și abia apoi haine."
+ },
+ {
+  "terms": [
+   "pledoarie"
+  ],
+  "title": "Pledoaria",
+  "text": "Cuvântarea avocatului. La Atena, acuzatul vorbea singur, dar putea cumpăra discursul gata scris de la un logograf, care îl potrivea după felul lui de a fi."
+ },
+ {
+  "terms": [
+   "Epictet"
+  ],
+  "title": "Epictet",
+  "text": "Filosof stoic (c. 50-135), născut sclav și șchiop. Spunea că pe oameni nu-i tulbură lucrurile, ci părerile lor despre lucruri."
+ },
+ {
+  "terms": [
+   "filipica"
+  ],
+  "title": "Filipica",
+  "text": "Discurs de atac, după cele rostite de Demostene împotriva regelui Filip al Macedoniei. Cicero le-a dat același nume discursurilor contra lui Antoniu și a plătit cu viața."
+ },
+ {
+  "terms": [
+   "Amendamentului al Paisprezecelea"
+  ],
+  "title": "Amendamentul al Paisprezecelea",
+  "text": "Adaos la Constituția americană, din 1868: cine se naște în Statele Unite e cetățean, iar legea îi apără pe toți la fel. A fost scris pentru foștii sclavi."
+ },
+ {
+  "terms": [
+   "silogism"
+  ],
+  "title": "Silogismul",
+  "text": "Raționament studiat de Aristotel. Exemplul de școală: toți oamenii sunt muritori, Socrate e om, deci Socrate e muritor."
+ },
+ {
+  "terms": [
+   "Curtea Supremă"
+  ],
+  "title": "Curtea Supremă",
+  "text": "Cea mai înaltă instanță a Statelor Unite: poate anula o lege contrară Constituției. Judecătorii, nouă din 1869, rămân în funcție pe viață."
+ },
+ {
+  "terms": [
+   "Traducătorii Bibliei în greacă"
+  ],
+  "title": "Septuaginta",
+  "text": "Biblia tradusă în greacă la Alexandria, din secolul al III-lea î.Hr. Legenda spune că șaptezeci și doi de învățați, lucrând separat, au scris exact același text."
+ },
+ {
+  "terms": [
+   "economie strânsă"
+  ],
+  "title": "Briciul lui Ockham",
+  "text": "Principiul parcimoniei în știință: între două explicații la fel de bune, alege-o pe cea mai simplă. Poartă numele unui călugăr englez din secolul al XIV-lea."
+ },
+ {
+  "terms": [
+   "sapă o inscripție"
+  ],
+  "title": "Inscripțiile romane",
+  "text": "Literele se pictau întâi cu pensula, apoi se tăiau cu dalta și se umpleau cu roșu. Cele de pe Columna lui Traian sunt și azi model pentru literele tipărite."
+ },
+ {
+  "terms": [
+   "epitaful"
+  ],
+  "title": "Epitaful",
+  "text": "Text pe un mormânt. În satul Săpânța, din Maramureș, crucile albastre povestesc în versuri, cu haz, viața celui îngropat, cu tot cu păcatele lui."
+ },
+ {
+  "terms": [
+   "Leonid Dimov"
+  ],
+  "title": "Leonid Dimov",
+  "text": "Poet (1926-1987), născut la Ismail. Construia vise în versuri perfect rimate, cu dulciuri, tramvaie și mașinării ciudate. A fost, cu Țepeneag, în fruntea grupului oniric."
+ },
+ {
+  "terms": [
+   "Dumitru Țepeneag"
+  ],
+  "title": "Dumitru Țepeneag",
+  "text": "Prozator și șahist, născut în 1937. În 1975, Ceaușescu i-a retras cetățenia prin decret; stabilit la Paris, a început să scrie și în franceză."
+ },
+ {
+  "terms": [
+   "Thomas Kuhn"
+  ],
+  "title": "Thomas Kuhn",
+  "text": "Fizician american devenit istoric al științei (1922-1996). Cartea lui din 1962 a făcut din „paradigmă” un cuvânt la modă; el însuși s-a plâns că e folosit oricum."
+ },
+ {
+  "terms": [
+   "maghiară",
+   "maghiarul"
+  ],
+  "title": "Maghiara",
+  "text": "Limbă înrudită cu finlandeza, adusă în Câmpia Panonică pe la anul 900. Vecinătatea a dat românei cuvinte de bază: „oraș”, „gând”, „chip”, „seamă”."
+ },
+ {
+  "terms": [
+   "convenientia"
+  ],
+  "title": "Convenientia",
+  "text": "Din aceeași potrivire latinească vin „convenabil” și „convenție”. Căsătoria de conveniență e cea în care se potrivesc averile, nu neapărat oamenii."
+ },
+ {
+  "terms": [
+   "visarea cu ochii deschiși"
+  ],
+  "title": "Visătorul singuratic",
+  "text": "Rousseau și-a numit ultima carte „Visările unui hoinar singuratic”. Își nota gândurile pe cărți de joc, în plimbările de lângă Paris, și n-a apucat să o termine."
+ },
+ {
+  "terms": [
+   "Sorbona"
+  ],
+  "title": "Sorbona",
+  "text": "Universitatea din Paris, pornită în 1257 de la un colegiu pentru studenți săraci al teologului Robert de Sorbon. Aici și-au luat diplomele mulți tineri români."
+ },
+ {
+  "terms": [
+   "McKinley"
+  ],
+  "title": "William McKinley",
+  "text": "Al douăzeci și cincilea președinte american. În septembrie 1901, la Buffalo, un anarhist l-a împușcat în timp ce strângea mâini; a murit după opt zile."
+ },
+ {
+  "terms": [
+   "Smithsonian"
+  ],
+  "title": "Smithsonian",
+  "text": "Cel mai mare ansamblu de muzee din lume, la Washington. A fost plătit din averea lăsată de James Smithson, un savant englez care nu pusese niciodată piciorul în America."
+ },
+ {
+  "terms": [
+   "Richard Nixon"
+  ],
+  "title": "Richard Nixon",
+  "text": "Singurul președinte american care a demisionat, în 1974, după scandalul Watergate: oamenii lui își spionaseră adversarii, iar el încercase să ascundă totul."
+ },
+ {
+  "terms": [
+   "arabă",
+   "arabul"
+  ],
+  "title": "Cuvintele arabe",
+  "text": "Multe au ajuns la noi prin turcă: „cafea”, „hal”, „musafir”, „raft”. Altele au venit prin știința Europei: „algebră”, „alcool”, „zenit”, „cifră”."
+ },
+ {
+  "terms": [
+   "turcă",
+   "turcescul",
+   "turcesc"
+  ],
+  "title": "Cuvintele turcești",
+  "text": "Au intrat în română mai ales între secolele XV și XIX, cu negoțul, bucătăria și curtea domnească: „cafea”, „dulap”, „perdea”, „chibrit”, „mușama”."
+ },
+ {
+  "terms": [
+   "limbă mediteraneană"
+  ],
+  "title": "Calmul marinarilor",
+  "text": "„Calm” pare să vină din grecescul kaûma, „arșiță”: ora de amiază când vântul cade, marea stă, iar corabia așteaptă în soare."
+ },
+ {
+  "terms": [
+   "sufragetelor"
+  ],
+  "title": "Sufragetele",
+  "text": "Porecla a născocit-o în 1906 un ziar londonez, ca să-și râdă de ele. Militantele au luat-o ca pe un steag și și-au pus-o titlu de revistă."
+ },
+ {
+  "terms": [
+   "Emily Davison"
+  ],
+  "title": "Emily Davison",
+  "text": "Militantă engleză (1872-1913). La derby-ul de la Epsom a intrat pe pistă, în fața calului regelui, și a murit după patru zile. Avea în buzunar biletul de întoarcere."
+ },
+ {
+  "terms": [
+   "Lloyd George"
+  ],
+  "title": "David Lloyd George",
+  "text": "Om politic galez (1863-1945), ministru de finanțe în 1913, apoi prim-ministru în război. Era pentru votul femeilor, dar sufragetelor li se părea că se mișcă prea încet."
+ },
+ {
+  "terms": [
+   "Ion Creangă",
+   "Creangă"
+  ],
+  "title": "Ion Creangă",
+  "text": "Povestitor din Humulești (1837-1889), diacon dat afară din preoție fiindcă mergea la teatru și își tăiase coada. A scris la îndemnul prietenului său Eminescu."
+ },
+ {
+  "terms": [
+   "nebula"
+  ],
+  "title": "Nebula",
+  "text": "Latinii numeau așa ceața și norul. Astronomii au păstrat cuvântul pentru norii uriași de gaz dintre stele: în nebuloasa Orion se nasc sori chiar acum."
+ },
+ {
+  "terms": [
+   "bulgară",
+   "bulgarul"
+  ],
+  "title": "Bulgara",
+  "text": "Limba slavă vecină de la sud de Dunăre. Ca româna și albaneza, își pune articolul la sfârșitul cuvântului, lucru rar în Europa."
+ },
+ {
+  "terms": [
+   "Nehru"
+  ],
+  "title": "Jawaharlal Nehru",
+  "text": "Primul prim-ministru al Indiei libere (1889-1964). A petrecut în total vreo nouă ani în închisorile britanice, unde a scris o istorie a lumii în scrisori către fiica lui, Indira."
+ },
+ {
+  "terms": [
+   "Stafford Cripps",
+   "misiunea Cripps"
+  ],
+  "title": "Stafford Cripps",
+  "text": "Ministru britanic (1889-1952), avocat strălucit și vegetarian. Despre oferta lui din 1942, i se atribuie lui Gandhi vorba: un cec cu dată viitoare la o bancă în faliment."
+ },
+ {
+  "terms": [
+   "dominion"
+  ],
+  "title": "Dominionul",
+  "text": "Țară din Imperiul Britanic care se conducea singură, dar îl păstra pe rege: Canada, Australia, Noua Zeelandă. India voia mai mult decât atât."
+ },
+ {
+  "terms": [
+   "Robert Burns"
+  ],
+  "title": "Robert Burns",
+  "text": "Poetul național al Scoției (1759-1796), fiu de fermier. Pe 25 ianuarie, scoțienii îi recită versurile la cină, înainte să taie tradiționalul haggis."
+ },
+ {
+  "terms": [
+   "Mantra"
+  ],
+  "title": "Mantra",
+  "text": "Silabă, vers sau rugăciune repetată, în hinduism și budism. În sanscrită, cuvântul e legat de minte: o unealtă pentru gând."
+ },
+ {
+  "terms": [
+   "viceregele"
+  ],
+  "title": "Viceregele Indiei",
+  "text": "Reprezentantul Coroanei britanice, cu puteri de monarh. Palatul lui din New Delhi are vreo 340 de încăperi și e azi reședința președintelui Indiei."
+ },
+ {
+  "terms": [
+   "Timișoara"
+  ],
+  "title": "Timișoara",
+  "text": "Oraș din Banat, printre primele din Europa cu străzi luminate electric, în 1884. La 20 decembrie 1989 a fost declarat primul oraș liber de comunism din România.",
+  "map": {
+   "lat": 45.75,
+   "lon": 21.23,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Timișoara"
+  }
+ },
+ {
+  "terms": [
+   "László Tőkés"
+  ],
+  "title": "László Tőkés",
+  "text": "Pastor reformat, născut la Cluj în 1952. Enoriașii s-au adunat în jurul casei lui ca să nu fie mutat cu forța; li s-au alăturat români, sârbi, germani din oraș."
+ },
+ {
+  "terms": [
+   "Zidului Berlinului"
+  ],
+  "title": "Zidul Berlinului",
+  "text": "A tăiat orașul în două din august 1961 până la 9 noiembrie 1989. În seara aceea, un purtător de cuvânt a anunțat din greșeală că granița se deschide imediat."
+ },
+ {
+  "terms": [
+   "febris"
+  ],
+  "title": "Febris",
+  "text": "La Roma, febra era o zeiță, cu temple unde bolnavii lăsau amulete. Oamenii i se rugau nu ca să vină, ci ca să stea departe."
+ },
+ {
+  "terms": [
+   "moșiile",
+   "unei moșii"
+  ],
+  "title": "Moșia",
+  "text": "Pământul moștenit, din neam în neam: cuvântul vine de la „moș”, strămoșul. Mai târziu a însemnat domeniul boierului, lucrat de țărani."
+ },
+ {
+  "terms": [
+   "lada de zestre"
+  ],
+  "title": "Lada de zestre",
+  "text": "Ladă de lemn crestată cu sori și rozete, adesea din fag. O făceau meșteri de la munte; la nuntă trecea prin sat în car, deschisă, ca să se vadă ce are fata."
+ },
+ {
+  "terms": [
+   "zaruri"
+  ],
+  "title": "Zarurile",
+  "text": "Se găsesc în morminte vechi de peste patru mii de ani. Numele ne-a venit prin turcă; din aceeași familie orientală pare să se tragă și „hazard”."
+ },
+ {
+  "terms": [
+   "Crepuscul"
+  ],
+  "title": "Crepusculul",
+  "text": "Astronomii îl împart în trei: civil, când încă poți citi afară; nautic, când se mai vede orizontul mării; astronomic, până la noaptea deplină."
+ },
+ {
+  "terms": [
+   "rostrum",
+   "rostra"
+  ],
+  "title": "Rostra",
+  "text": "Tribuna din Forul roman, împodobită cu ciocurile corăbiilor luate de la Antium în 338 î.Hr. Tot acolo au fost expuse capul și mâinile lui Cicero."
+ },
+ {
+  "terms": [
+   "tulburelul"
+  ],
+  "title": "Tulburelul",
+  "text": "Vinul tânăr, încă nelimpezit, care abia a terminat de fiert. Se bea toamna, cu pastramă de oaie și mămăligă, și se urcă la cap mai repede decât pare."
+ },
+ {
+  "terms": [
+   "strădanie"
+  ],
+  "title": "Strădania",
+  "text": "Din vechea slavă, unde rădăcina însemna suferință, chin. Limbile leagă adesea efortul de durere: și „muncă” a însemnat la început chin."
+ },
+ {
+  "terms": [
+   "Toiagul"
+  ],
+  "title": "Toiagul",
+  "text": "Bățul de drum al pelerinului și al ciobanului, bun de sprijin, de măsurat apa și de speriat câinii. În Biblie, toiagul lui Moise se preface în șarpe."
+ },
+ {
+  "terms": [
+   "cornul abundenței"
+  ],
+  "title": "Cornul abundenței",
+  "text": "Cornul caprei Amalteea, care l-a alăptat pe Zeus copil. Rupt din greșeală, s-ar fi umplut mereu cu orice își dorea cel care îl ținea."
+ },
+ {
+  "terms": [
+   "scurtă maximă"
+  ],
+  "title": "Maxima",
+  "text": "Gând închis într-o singură frază. Maestrul genului e ducele de La Rochefoucauld, care scria în 1665 că virtuțile noastre sunt, de cele mai multe ori, vicii deghizate."
+ },
+ {
+  "terms": [
+   "mageuein"
+  ],
+  "title": "Magii",
+  "text": "Preoți ai vechilor perși, tălmaci de vise și de stele. Grecii au făcut din numele lor cuvântul „magie”, iar Evanghelia îi trimite cu daruri la Betleem."
+ },
+ {
+  "terms": [
+   "stejarul și trestia"
+  ],
+  "title": "Stejarul și trestia",
+  "text": "Fabulă a lui Esop, rescrisă de La Fontaine. Stejarul își plânge vecina plăpândă; vine furtuna, trestia se îndoaie, iar el e smuls din rădăcini."
+ },
+ {
+  "terms": [
+   "fânului"
+  ],
+  "title": "Mirosul de fân",
+  "text": "Vine mai ales de la cumarină, o substanță care apare când iarba se usucă. Parfumierii au folosit-o încă din secolul al XIX-lea."
+ },
+ {
+  "terms": [
+   "Philip Galle"
+  ],
+  "title": "Philip Galle",
+  "text": "Gravor și editor olandez (1537-1612), stabilit la Anvers. A tipărit gravuri după Bruegel și a răspândit prin Europa imagini cu învățătură."
+ },
+ {
+  "terms": [
+   "pilda semănătorului"
+  ],
+  "title": "Pilda semănătorului",
+  "text": "Una dintre parabolele lui Iisus: aceeași sămânță cade pe drum, pe piatră, între spini și în pământ bun. Numai acolo rodește, chiar însutit."
+ },
+ {
+  "terms": [
+   "semafor"
+  ],
+  "title": "Semaforul",
+  "text": "Din greacă, „purtător de semne”. Primul semafor de stradă, cu gaz, a fost pus la Londra în 1868 și a explodat după câteva săptămâni."
+ },
+ {
+  "terms": [
+   "argat"
+  ],
+  "title": "Argatul",
+  "text": "Slugă la curtea unui gospodar, plătită cu anul. Cuvântul vine din greacă, unde ergátēs era pur și simplu „cel care muncește”."
+ },
+ {
+  "terms": [
+   "ucenicie"
+  ],
+  "title": "Ucenicia",
+  "text": "Băiatul intra la meșter pe la doisprezece ani, întâi la măturat, apoi la lucru. După câțiva ani ajungea calfă, iar breasla îi cerea o piesă de probă ca să-l facă meșter."
+ },
+ {
+  "terms": [
+   "Olăritul"
+  ],
+  "title": "Olăritul",
+  "text": "La Horezu, în Vâlcea, farfuriile se decorează cu un corn de vită și cu un băț cu sârmă; motivul cel mai iubit e cocoșul. Din 2012, ceramica de aici e în patrimoniul UNESCO."
+ },
+ {
+  "terms": [
+   "Slavici"
+  ],
+  "title": "Ioan Slavici",
+  "text": "Prozator ardelean (1848-1925), autorul „Morii cu noroc”. L-a cunoscut pe Eminescu la Viena, l-a îndemnat să lucreze și l-a găzduit la București."
+ },
+ {
+  "terms": [
+   "Sisif"
+  ],
+  "title": "Sisif",
+  "text": "Rege al Corintului care a păcălit de două ori moartea. Zeii l-au pedepsit să urce la nesfârșit un bolovan pe un deal: aproape de vârf, piatra se rostogolește înapoi."
+ },
+ {
+  "terms": [
+   "cu clopoței și pene"
+  ],
+  "title": "Nebunii de carnaval",
+  "text": "Clopoțeii cusuți pe scufie îi vesteau de departe pe bufoni. Cât ținea carnavalul, lumea stătea cu susul în jos, iar nebunul era rege."
+ },
+ {
+  "terms": [
+   "dulceață"
+  ],
+  "title": "Dulceața",
+  "text": "Oaspetele primea o linguriță de dulceață, un pahar cu apă rece și apoi cafeaua. Călătorii străini din secolul al XIX-lea descriu ritualul în toate casele boierești."
+ },
+ {
+  "terms": [
+   "lăutarii"
+  ],
+  "title": "Lăutarii",
+  "text": "Muzicanți de nuntă și de curte, cei mai mulți romi, care cântau după ureche. La Paris, în 1889, Angheluș Dinicu a uimit publicul Expoziției cu „Ciocârlia”."
+ },
+ {
+  "terms": [
+   "vechilor cronici"
+  ],
+  "title": "Cronicile",
+  "text": "Primele mari povestiri istorice în română, din secolul al XVII-lea. Grigore Ureche, Miron Costin și Ion Neculce erau boieri și scriau despre domni pe care îi slujiseră."
+ },
+ {
+  "terms": [
+   "saloanele"
+  ],
+  "title": "Salonul literar",
+  "text": "În Parisul secolului al XVIII-lea, o doamnă primea în aceeași zi a săptămânii scriitori, savanți și nobili. Acolo se făceau reputații, uneori dintr-o singură replică."
+ },
+ {
+  "terms": [
+   "Monet"
+  ],
+  "title": "Claude Monet",
+  "text": "Pictor francez (1840-1926). La cincisprezece ani câștiga bani frumoși la Le Havre din caricaturi ale notabililor, expuse în vitrina unui magazin de rame."
+ },
+ {
+  "terms": [
+   "abis"
+  ],
+  "title": "Abisul",
+  "text": "Din greacă, „fără fund”. Cel mai adânc loc cunoscut al oceanului, groapa Marianelor, are aproape unsprezece kilometri: Everestul ar încăpea întreg."
+ },
+ {
+  "terms": [
+   "Mecca"
+  ],
+  "title": "Mecca",
+  "text": "Oraș din Arabia Saudită, unde s-a născut Mahomed. Orice musulman care poate trebuie să ajungă acolo o dată în viață și să înconjoare Kaaba de șapte ori.",
+  "map": {
+   "lat": 21.42,
+   "lon": 39.83,
+   "radius_km": 0,
+   "span_km": 2500,
+   "label": "Mecca"
+  }
+ },
+ {
+  "terms": [
+   "amanet"
+  ],
+  "title": "Amanetul",
+  "text": "Din turcă și, mai departe, din arabă, unde însemna încredere, lucru dat în pază. Rădăcina e înrudită cu a cuvântului „amin”."
+ },
+ {
+  "terms": [
+   "Luceafărul, astrul"
+  ],
+  "title": "Luceafărul",
+  "text": "Planeta Venus, cel mai strălucitor punct de pe cer după Soare și Lună. Apare fie seara, fie dimineața; multă vreme oamenii au crezut că sunt două stele."
+ },
+ {
+  "terms": [
+   "Demiurg"
+  ],
+  "title": "Demiurgul",
+  "text": "La greci era meșteșugarul care lucrează pentru obște. Platon i-a dat numele zeului care a făurit lumea, așa cum un olar dă formă lutului."
+ },
+ {
+  "terms": [
+   "călător german"
+  ],
+  "title": "Richard Kunisch",
+  "text": "Călător prin Țara Românească, a publicat în 1861, la Berlin, amintiri de drum. Printre ele, basmul „Fata în grădina de aur”, din care s-a născut „Luceafărul”."
+ },
+ {
+  "terms": [
+   "Blaga"
+  ],
+  "title": "Lucian Blaga",
+  "text": "Poet și filosof (1895-1961). Până la patru ani n-a vorbit deloc. După 1948, regimul comunist i-a luat catedra de la Cluj și l-a făcut bibliotecar."
+ },
+ {
+  "terms": [
+   "Lancrăm"
+  ],
+  "title": "Lancrăm",
+  "text": "Satul natal al lui Lucian Blaga, lângă Sebeș. Poetul îi iubea numele, care îi amintea de cuvântul „lacrimă”. E înmormântat acolo, lângă biserică.",
+  "map": {
+   "lat": 45.98,
+   "lon": 23.55,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Lancrăm"
+  }
+ },
+ {
+  "terms": [
+   "Academia Română"
+  ],
+  "title": "Academia Română",
+  "text": "Întemeiată în 1866 ca societate literară, cu sarcina de a face o ortografie, un dicționar și o gramatică. Dicționarul cel mare a fost încheiat abia în 2010."
+ },
+ {
+  "terms": [
+   "Arghezi"
+  ],
+  "title": "Tudor Arghezi",
+  "text": "Poet (1880-1967), pe numele adevărat Ion N. Theodorescu. A fost călugăr la Cernica, ceasornicar și închis de două ori pentru articolele lui."
+ },
+ {
+  "terms": [
+   "Baudelaire"
+  ],
+  "title": "Charles Baudelaire",
+  "text": "Poet francez (1821-1867). Pentru „Florile răului” a fost judecat în 1857 și amendat; șase poezii au rămas interzise în Franța până în 1949."
+ },
+ {
+  "terms": [
+   "Nichita Stănescu",
+   "Stănescu"
+  ],
+  "title": "Nichita Stănescu",
+  "text": "Poet din Ploiești (1933-1983), cel mai iubit al generației lui. A vorbit despre „necuvinte” și a murit la cincizeci de ani, într-o noapte de decembrie."
+ },
+ {
+  "terms": [
+   "dezgheț"
+  ],
+  "title": "Dezghețul",
+  "text": "Anii de după 1960, când cenzura s-a mai înmuiat și au reapărut autori interziși. A durat puțin: în 1971, Ceaușescu a strâns din nou șurubul prin tezele din iulie."
+ },
+ {
+  "terms": [
+   "Coloana fără sfârșit"
+  ],
+  "title": "Coloana fără sfârșit",
+  "text": "Ridicată la Târgu Jiu în 1938, pentru soldații căzuți în Primul Război Mondial. În anii 1950, autoritățile au vrut s-o dărâme cu tractorul; n-a cedat.",
+  "map": {
+   "lat": 45.04,
+   "lon": 23.29,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Târgu Jiu"
+  }
+ },
+ {
+  "terms": [
+   "Brâncuși"
+  ],
+  "title": "Constantin Brâncuși",
+  "text": "Sculptor (1876-1957). În 1926, vama americană i-a taxat „Pasărea” ca obiect de metal, nu ca artă; a mers la proces și a câștigat."
+ },
+ {
+  "terms": [
+   "Hobița"
+  ],
+  "title": "Hobița",
+  "text": "Sat din Gorj, la poalele munților, unde s-a născut Brâncuși. Pe porțile și pe stâlpii caselor de acolo se văd romburile care amintesc de Coloană.",
+  "map": {
+   "lat": 45.06,
+   "lon": 23.05,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Hobița"
+  }
+ },
+ {
+  "terms": [
+   "Marin Preda"
+  ],
+  "title": "Marin Preda",
+  "text": "Prozator (1922-1980). A publicat al doilea volum din „Moromeții” la doisprezece ani după primul. A murit la Mogoșoaia, la puțin timp după ultimul roman."
+ },
+ {
+  "terms": [
+   "colectivizării"
+  ],
+  "title": "Colectivizarea",
+  "text": "Între 1949 și 1962, statul comunist le-a luat țăranilor pământul și l-a trecut în gospodării colective. Zeci de mii au fost arestați fiindcă s-au împotrivit."
+ },
+ {
+  "terms": [
+   "Gărzii de Fier"
+  ],
+  "title": "Garda de Fier",
+  "text": "Mișcarea fascistă și antisemită întemeiată de Corneliu Zelea Codreanu. A atras și intelectuali tineri, a ucis doi prim-miniștri și a guvernat câteva luni, în 1940-1941."
+ },
+ {
+  "terms": [
+   "Rinocerii"
+  ],
+  "title": "„Rinocerii”",
+  "text": "Jucată prima dată în 1959, în Germania. La București s-a montat în 1964, cu Radu Beligan în rolul lui Bérenger, pe când autorul trăia în exil."
+ },
+ {
+  "terms": [
+   "Shakespeare"
+  ],
+  "title": "William Shakespeare",
+  "text": "Dramaturg englez (1564-1616), fiu de mănușar. Ne-au rămas vreo treizeci și șapte de piese și numai șase semnături, scrise de fiecare dată altfel."
+ },
+ {
+  "terms": [
+   "Leon Levițchi"
+  ],
+  "title": "Leon Levițchi",
+  "text": "Anglist și traducător (1918-1991). Împreună cu Dan Duțescu l-a tradus pe Shakespeare vers cu vers și a scris dicționare folosite de generații întregi."
+ },
+ {
+  "terms": [
+   "Galilei"
+  ],
+  "title": "Galileo Galilei",
+  "text": "Savant italian (1564-1642). Pentru că susținea că Pământul se învârte, Inchiziția l-a condamnat în 1633; a rămas închis în casa lui până la moarte."
+ },
+ {
+  "terms": [
+   "René Descartes"
+  ],
+  "title": "René Descartes",
+  "text": "Filosof și matematician francez (1596-1650). Îi plăcea să gândească dimineața, în pat. Chemat de regina Suediei la lecții de la ora cinci, a murit în prima iarnă."
+ },
+ {
+  "terms": [
+   "formă fixă de origine spaniolă"
+  ],
+  "title": "Glosa",
+  "text": "Poetul ia o strofă și o explică vers cu vers: fiecare strofă nouă se încheie cu unul dintre versurile ei. Spaniolii o cultivau din secolul al XV-lea."
+ },
+ {
+  "terms": [
+   "Iosif Vulcan"
+  ],
+  "title": "Iosif Vulcan",
+  "text": "Scriitor din Oradea (1841-1907). În revista lui, „Familia”, a debutat Eminescu la șaisprezece ani; numele cel nou i l-a pus fără să-l întrebe."
+ },
+ {
+  "terms": [
+   "sufler"
+  ],
+  "title": "Suflerul",
+  "text": "Omul care le șoptește actorilor replicile uitate, dintr-o cușcă ascunsă la marginea scenei. Numele vine de la „a sufla”."
+ },
+ {
+  "terms": [
+   "șezători"
+  ],
+  "title": "Șezătoarea",
+  "text": "Seară de iarnă în care femeile torceau împreună, iar flăcăii veneau să le vadă. Se cânta, se glumea și se spuneau basme, ca lucrul să meargă mai repede."
+ },
+ {
+  "terms": [
+   "Bacovia"
+  ],
+  "title": "George Bacovia",
+  "text": "Poet (1881-1957), născut Vasiliu, la Bacău. Și-a luat numele de la vechea denumire latinească a orașului. Cânta la vioară și spunea că aude culorile."
+ },
+ {
+  "terms": [
+   "Alecsandri"
+  ],
+  "title": "Vasile Alecsandri",
+  "text": "Poet, dramaturg și diplomat (1821-1890). A cules balade, a scris „Pasteluri” și a iubit-o pe Elena Negri, pentru care a compus „Steluța”."
+ },
+ {
+  "terms": [
+   "Geneza"
+  ],
+  "title": "Geneza",
+  "text": "Prima carte a Bibliei, numită la noi și Facerea. Lumea e făcută în șase zile; în a șaptea, Dumnezeu se odihnește."
+ },
+ {
+  "terms": [
+   "Viața românească"
+  ],
+  "title": "„Viața românească”",
+  "text": "Revistă întemeiată la Iași în 1906, condusă de criticul Garabet Ibrăileanu. Acolo publicau Sadoveanu și Topârceanu; Ibrăileanu citea manuscrisele noaptea."
+ },
+ {
+  "terms": [
+   "Ion C. Brătianu"
+  ],
+  "title": "Ion C. Brătianu",
+  "text": "Om politic (1821-1891), revoluționar la 1848. L-a adus pe Carol I din Germania în 1866 și a condus guvernul în Războiul de Independență."
+ },
+ {
+  "terms": [
+   "legionari"
+  ],
+  "title": "Asasinarea lui Iorga",
+  "text": "La 27 noiembrie 1940, un grup de legionari l-a ridicat pe Iorga din vila lui de la Sinaia și l-a împușcat la marginea unui drum. Zeci de universități au pus steagul în bernă."
+ },
+ {
+  "terms": [
+   "Iorga"
+  ],
+  "title": "Nicolae Iorga",
+  "text": "Istoric din Botoșani (1871-1940). Profesor universitar la douăzeci și trei de ani, scria la mai multe lucrări deodată și citea în vreo zece limbi."
+ },
+ {
+  "terms": [
+   "Anecdota"
+  ],
+  "title": "Anecdota",
+  "text": "Din greacă, „lucru nepublicat”. Așa s-a numit cartea secretă a lui Procopius, plină de bârfe despre împăratul Iustinian și soția lui, Teodora."
+ },
+ {
+  "terms": [
+   "leneșului"
+  ],
+  "title": "Povestea unui om leneș",
+  "text": "La Creangă, leneșul e dus la spânzurătoare de săteni. O cucoană îi oferă posmagi, iar el întreabă dacă sunt muiați. Aflând că nu, merge mai departe spre ștreang."
+ },
+ {
+  "terms": [
+   "punți și poduri"
+  ],
+  "title": "Podul lui Apollodor",
+  "text": "Cel mai vestit pod de pe Dunăre, ridicat lângă Drobeta în 103-105 pentru Traian. Avea peste un kilometru. La ape mici se mai văd picioarele lui de piatră.",
+  "map": {
+   "lat": 44.62,
+   "lon": 22.67,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Drobeta"
+  }
+ },
+ {
+  "terms": [
+   "Cămașa tradițională"
+  ],
+  "title": "Cămașa cu altiță",
+  "text": "Ia se croia fără risipă, din dreptunghiuri. În 1940, Matisse a pictat „La Blouse roumaine”; meșteșugul altiței a intrat în patrimoniul UNESCO în 2022."
+ },
+ {
+  "terms": [
+   "șină de fier"
+  ],
+  "title": "Șina roții",
+  "text": "Fierarul o încălzea până la roșu, o punea pe roata de lemn și turna apă. Fierul se strângea și ținea toate spițele la un loc, fără niciun cui."
+ },
+ {
+  "terms": [
+   "istețul Pepelea"
+  ],
+  "title": "Pepelea",
+  "text": "Frate bun cu Păcală: amândoi fac pe proștii ca să-i păcălească pe bogați. Alecsandri l-a pus să iubească o fată de împărat în „Sânziana și Pepelea”."
+ },
+ {
+  "terms": [
+   "porumb"
+  ],
+  "title": "Porumbul",
+  "text": "Venit din America, a ajuns la noi în secolul al XVII-lea; tradiția leagă răspândirea lui de Șerban Cantacuzino. Mămăliga a înlocuit repede terciul de mei."
+ },
+ {
+  "terms": [
+   "e pisica"
+  ],
+  "title": "Pisica din casă",
+  "text": "S-a apropiat de om acum vreo zece mii de ani, când primele hambare au adus șoareci. În Egipt, familia își rădea sprâncenele când îi murea pisica."
+ },
+ {
+  "terms": [
+   "târgurile de altădată"
+  ],
+  "title": "Târgurile",
+  "text": "Se țineau la zile de sfinți, pe câmp, cu vite, oale și comedii. La Drăgaica din Buzău, în iunie, veneau odinioară negustori de peste munți."
+ },
+ {
+  "terms": [
+   "lingura"
+  ],
+  "title": "Lingura de lemn",
+  "text": "Rudarii o ciopleau din tei, plop sau paltin. La masa joasă cu trei picioare se mânca dintr-un singur blid, dar fiecare cu lingura lui."
+ },
+ {
+  "terms": [
+   "poartă obraznic"
+  ],
+  "title": "Obraznic",
+  "text": "Vine de la „obraz”: cel care își scoate obrazul în față, fără sfială. „A avea obraz” e, dimpotrivă, a avea rușine."
+ },
+ {
+  "terms": [
+   "ultima clipă a vieții"
+  ],
+  "title": "Ticăitul din perete",
+  "text": "Tot „ceasul morții” se numește și un mic cariu. Bate cu capul în lemn ca să-și cheme perechea, iar cei care vegheau un bolnav îl luau drept semn rău."
+ },
+ {
+  "terms": [
+   "Țânțarul"
+  ],
+  "title": "Țânțarul",
+  "text": "Numai femela înțeapă: are nevoie de sânge pentru ouă. Masculul bea nectar. Bate din aripi de sute de ori pe secundă, de aici bâzâitul."
+ },
+ {
+  "terms": [
+   "porecla"
+  ],
+  "title": "Porecla",
+  "text": "Multe nume de familie românești au început ca porecle: Lungu, Cârnu, Ciungu, Guraliuc. În satele cu mulți Popa, poștașul se descurcă și azi după ele."
+ },
+ {
+  "terms": [
+   "O nucă aruncată"
+  ],
+  "title": "Nucul",
+  "text": "Sub el nu crește aproape nimic: frunzele și rădăcinile lasă în pământ o substanță care oprește alte plante. Bătrânii spun că nici omul nu trebuie să doarmă la umbra lui."
+ },
+ {
+  "terms": [
+   "boii sau caii"
+  ],
+  "title": "Boii de jug",
+  "text": "Mai înceți decât caii, dar mai puternici și mulțumiți cu paie. Se înjugau totdeauna perechi, fiecare de aceeași parte, și răspundeau la nume."
+ },
+ {
+  "terms": [
+   "vatră"
+  ],
+  "title": "Focul din vatră",
+  "text": "Seara, jarul se învelea în cenușă, ca să fie viu dimineața. Pâinea se cocea sub țest, un clopot de lut încins, acoperit cu spuză."
+ },
+ {
+  "terms": [
+   "folclor"
+  ],
+  "title": "Folclorul",
+  "text": "Cuvântul e englezesc și destul de nou: l-a propus în 1846 William Thoms, din folk, „popor”, și lore, „știință”. Până atunci se spunea „antichități populare”."
+ },
+ {
+  "terms": [
+   "lumea satului"
+  ],
+  "title": "Muzeul Satului",
+  "text": "Deschis la București în 1936 de sociologul Dimitrie Gusti. Casele au fost demontate la ele acasă, aduse cu trenul și cu carul și ridicate din nou pe malul lacului Herăstrău."
+ },
+ {
+  "terms": [
+   "instantaneu"
+  ],
+  "title": "Clipa",
+  "text": "O clipire ține cam o treime de secundă, iar omul clipește de vreo cincisprezece ori pe minut. De la ea ne vine măsura celui mai scurt timp: clipa."
+ },
+ {
+  "terms": [
+   "ajunge la os"
+  ],
+  "title": "Osul",
+  "text": "Osul însuși simte puțin; doare pielița care îl îmbracă, periostul, plină de nervi. Un adult are 206 oase, un nou-născut mult mai multe, care se sudează cu vârsta."
+ },
+ {
+  "terms": [
+   "leac popular"
+  ],
+  "title": "Leacul de cap",
+  "text": "Se puneau pe frunte felii de cartof crud sau o cârpă muiată în oțet, legată strâns. Răceala și strânsoarea ușurau durerea, măcar pentru o vreme."
+ },
+ {
+  "terms": [
+   "prins cu minciuna"
+  ],
+  "title": "Detectorul de minciuni",
+  "text": "Pus la punct în California, în 1921, măsoară pulsul, respirația și transpirația. Arată emoția, nu minciuna: un nevinovat speriat îl poate păcăli."
+ },
+ {
+  "terms": [
+   "mustrare"
+  ],
+  "title": "Mustrarea",
+  "text": "Vine din latinescul monstrare, „a arăta”: cine mustră arată cu degetul greșeala. E rudă, așadar, cu „demonstrație”."
+ },
+ {
+  "terms": [
+   "târgurile medievale"
+  ],
+  "title": "Till Eulenspiegel",
+  "text": "Poznașul german din cărțile populare le-a vândut blănarilor din Leipzig o pisică vie, cusută într-o blană de iepure. Au aflat când au asmuțit câinii după ea."
+ },
+ {
+  "terms": [
+   "un străin"
+  ],
+  "title": "Străinul",
+  "text": "Din latinescul extraneus, „cel din afară”. Același cuvânt a dat în franceză étranger și étrange: cine vine din altă parte pare și ciudat."
+ },
+ {
+  "terms": [
+   "bâlci"
+  ],
+  "title": "Bâlciul",
+  "text": "Târg cu dulciuri, tiribombe și scamatori. Cuvântul vine din maghiarul búcsú, care însemna întâi iertarea păcatelor, apoi hramul bisericii și petrecerea de după."
+ },
+ {
+  "terms": [
+   "teatrul de marionete"
+  ],
+  "title": "Marioneta",
+  "text": "Numele francez înseamnă „Mărioara”, poate de la figurinele Fecioarei. La București, păpușa Țăndărică a ajuns atât de iubită, încât un teatru îi poartă numele."
+ },
+ {
+  "terms": [
+   "credința populară"
+  ],
+  "title": "Fereastra deschisă",
+  "text": "În multe sate, când moare cineva se deschide fereastra și se acoperă oglinzile, ca sufletul să-și găsească drumul și să nu se rătăcească în casă."
+ },
+ {
+  "terms": [
+   "talpă"
+  ],
+  "title": "Talpa",
+  "text": "Tot așa se numește grinda groasă pe care se ridică o casă de lemn. De aici „talpa țării”: țăranii, cei pe care se sprijinea totul."
+ },
+ {
+  "terms": [
+   "chiuiau"
+  ],
+  "title": "Strigătura",
+  "text": "La horă și la nuntă, flăcăii chiuie și strigă versuri scurte, cu haz și cu săgeți pentru vecini. Cine e luat în vizor trebuie să răspundă tot în rime."
+ },
+ {
+  "terms": [
+   "entuziasm"
+  ],
+  "title": "Entuziasmul",
+  "text": "La greci era starea celui care are un zeu în el: preoteasa, poetul sau bacanta. Zeul s-a retras, avântul a rămas."
+ },
+ {
+  "terms": [
+   "bosumflat"
+  ],
+  "title": "Bosumflat",
+  "text": "Româna are o colecție întreagă pentru supărarea fără vorbe: bosumflat, îmbufnat, țâfnos, cu botul lăsat. Toate o pun pe față, la vedere, în buze sau în nas."
+ },
+ {
+  "terms": [
+   "limbi romanice"
+  ],
+  "title": "Limbile romanice",
+  "text": "Urmașele latinei: portugheza, spaniola, catalana, franceza, italiana, româna și altele mai mici. Româna e singura mare rămasă departe de surori, printre slavi și maghiari."
+ },
+ {
+  "terms": [
+   "arma taurului"
+  ],
+  "title": "Săritorii peste tauri",
+  "text": "O frescă din palatul de la Cnosos, în Creta, veche de vreo 3500 de ani, arată un acrobat care trece peste spinarea taurului, în timp ce altcineva îl ține de coarne."
+ },
+ {
+  "terms": [
+   "nicovala de jos"
+  ],
+  "title": "Nicovala din ureche",
+  "text": "Ciocanul și nicovala se numesc și două oscioare din urechea noastră, urmate de scăriță, cel mai mic os din corp. Duc sunetul de la timpan mai departe."
+ },
+ {
+  "terms": [
+   "primirea oaspeților"
+  ],
+  "title": "Pâinea și sarea",
+  "text": "Oaspetele de seamă e întâmpinat cu un colac și cu sare pe un ștergar. Rupe o bucată, o înmoaie și gustă: de atunci, casa îi datorează ocrotire."
+ },
+ {
+  "terms": [
+   "de la munte"
+  ],
+  "title": "Transhumanța",
+  "text": "Ciobanii din Mărginimea Sibiului coborau toamna cu mii de oi până în bălțile Dunării și în Dobrogea, sute de kilometri pe jos, și urcau din nou primăvara."
+ },
+ {
+  "terms": [
+   "atotștiința zeilor"
+  ],
+  "title": "Ospățul lui Tantal",
+  "text": "Ca să vadă dacă zeii știu totul, și-a gătit propriul fiu, pe Pelops. Au priceput toți, în afară de Demetra, care gustase deja din umăr. Pelops a fost înviat, cu un umăr de fildeș."
+ },
+ {
+  "terms": [
+   "Cărțile medievale"
+  ],
+  "title": "Călătoriile lui Mandeville",
+  "text": "Cea mai citită carte de drum a Evului Mediu, pe la 1360. Vorbea despre oameni fără cap și crocodili care plâng; autorul probabil nu călătorise aproape deloc."
+ },
+ {
+  "terms": [
+   "porci"
+  ],
+  "title": "Porcarul din parabolă",
+  "text": "Pentru ascultătorii evrei ai lui Iisus era ultima treaptă a căderii: porcul e un animal necurat, iar fiul ajunge să râvnească la hrana lui."
+ },
+ {
+  "terms": [
+   "Ieșirii"
+  ],
+  "title": "Ieșirea",
+  "text": "A doua carte a Bibliei, numită și Exodul. Povestește cum Moise îi scoate pe israeliți din Egipt; drumul prin pustiu ține patruzeci de ani."
+ },
+ {
+  "terms": [
+   "slavii",
+   "Slavii"
+  ],
+  "title": "Slavii",
+  "text": "S-au așezat în Balcani și la Dunăre în secolele VI-VII. O parte dintre ei au fost asimilați de vorbitorii de română; au lăsat nume de râuri ca Bistrița și Ialomița."
+ },
+ {
+  "terms": [
+   "doinele"
+  ],
+  "title": "Doina",
+  "text": "Cântec liric de dor sau de jale, prelungit și ornamentat după starea celui care cântă. Din 2009 se află în patrimoniul imaterial UNESCO."
+ },
+ {
+  "terms": [
+   "Retoromana"
+  ],
+  "title": "Retoromana",
+  "text": "Limbă romanică din munții Elveției, a patra limbă națională a țării. O vorbesc mai puțin de o sută de mii de oameni, în mai multe variante."
+ },
+ {
+  "terms": [
+   "Domine Deus"
+  ],
+  "title": "Ziua Domnului",
+  "text": "Din același dominus latinesc vine și „duminică”: dies dominica, ziua Domnului. „Domn” a ajuns să însemne pe rând stăpân, voievod și, azi, orice bărbat salutat pe stradă."
+ },
+ {
+  "terms": [
+   "Severin"
+  ],
+  "title": "Banatul de Severin",
+  "text": "Provincie de graniță a regatului maghiar, întemeiată prin 1230 la Dunăre. Turnul care a dat numele orașului Turnu Severin se mai vede și azi, în ruine.",
+  "map": {
+   "lat": 44.63,
+   "lon": 22.65,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Severin"
+  }
+ },
+ {
+  "terms": [
+   "borș"
+  ],
+  "title": "Borșul",
+  "text": "Lichid acru din tărâțe de grâu lăsate să fermenteze în apă caldă. În Moldova, cuvântul numește și ciorba întreagă. Se lucra pe vremuri cu un vas numai pentru el."
+ },
+ {
+  "terms": [
+   "persanul",
+   "persană"
+  ],
+  "title": "Cuvintele persane",
+  "text": "Unele au ajuns la noi prin turcă, altele prin limbile Europei: „bazar”, „șah”, „pijama”. „Paradis” e tot persan la origine și însemna grădină împrejmuită."
+ },
+ {
+  "terms": [
+   "frunze de viță"
+  ],
+  "title": "Frunzele de viță",
+  "text": "Se culeg în mai și iunie, cât sunt fragede, și se pun la saramură pentru iarnă. Același fel de mâncare se găsește din Grecia până în Armenia."
+ },
+ {
+  "terms": [
+   "Balcani"
+  ],
+  "title": "Balcanii",
+  "text": "Peninsula de la sud de Dunăre și Sava. Numele vine dintr-un cuvânt turcesc pentru munte împădurit; l-a impus geografilor o greșeală de pe la 1800.",
+  "map": {
+   "lat": 42.7,
+   "lon": 23.5,
+   "radius_km": 500,
+   "span_km": 2200,
+   "label": "Balcani"
+  }
+ },
+ {
+  "terms": [
+   "slavul"
+  ],
+  "title": "Cuvintele slave",
+  "text": "Vin din conviețuirea cu slavii și, mai târziu, din limba bisericii. Româna a luat de la ei și cuvinte ale inimii: „iubi”, „drag”, „prieten”, „nădejde”."
+ },
+ {
+  "terms": [
+   "Păstorii valahi"
+  ],
+  "title": "Valahii din Carpați",
+  "text": "Între secolele al XIV-lea și al XVII-lea, păstori porniți din părțile românești au urcat cu oile până în Polonia și Moravia. O regiune cehă se numește și azi Valahia Moravă."
+ },
+ {
+  "terms": [
+   "fochistul"
+  ],
+  "title": "Fochistul",
+  "text": "Omul care aruncă lopata de cărbuni în cazan. Pe locomotivele mari trecea prin mâna lui câte o tonă de cărbune sau mai mult pe oră."
+ },
+ {
+  "terms": [
+   "barabule"
+  ],
+  "title": "Barabula",
+  "text": "Numele pare să vină de la Brandenburg, ținutul german de unde s-a răspândit cartoful spre est, trecut prin gura polonezilor și a ucrainenilor."
+ },
+ {
+  "terms": [
+   "Banat"
+  ],
+  "title": "Banatul",
+  "text": "Ținut dintre Mureș, Tisa, Dunăre și Carpați. După 1718, austriecii au secat mlaștinile și au adus coloniști germani, sârbi, bulgari, cehi. După 1918 a fost împărțit.",
+  "map": {
+   "lat": 45.5,
+   "lon": 21.3,
+   "radius_km": 90,
+   "span_km": 700,
+   "label": "Banat"
+  }
+ },
+ {
+  "terms": [
+   "Ordinul Dragonului"
+  ],
+  "title": "Ordinul Dragonului",
+  "text": "Ordin cavaleresc întemeiat în 1408 de Sigismund de Luxemburg împotriva turcilor și a ereticilor. Semnul lui era un dragon încolăcit, cu crucea pe spate."
+ },
+ {
+  "terms": [
+   "Vlad Țepeș"
+  ],
+  "title": "Vlad Țepeș",
+  "text": "Domn al Țării Românești în secolul al XV-lea, de trei ori la tron. În 1462 a atacat noaptea tabăra sultanului. Bram Stoker i-a luat numele, în 1897, pentru vampirul său."
+ },
+ {
+  "terms": [
+   "UNESCO"
+  ],
+  "title": "UNESCO",
+  "text": "Organizația ONU pentru educație, știință și cultură, cu sediul la Paris. Lista patrimoniului imaterial cuprinde lucruri care nu se pot atinge: cântece, meșteșuguri, obiceiuri."
+ },
+ {
+  "terms": [
+   "păcurar"
+  ],
+  "title": "Păcurarul",
+  "text": "Cuvântul se aude încă în Transilvania și Maramureș, unde în colindele vechi apar „trei păcurari”. Vine de la pecus, „vită”, ca și „pecuniar”: turma era avere."
+ },
+ {
+  "terms": [
+   "motan"
+  ],
+  "title": "Motanul",
+  "text": "Culoarea ține de sex: pisicile în trei culori sunt aproape toate femele, iar roșcații sunt de cele mai multe ori motani. Explicația stă în cromozomul X."
+ },
+ {
+  "terms": [
+   "anima"
+  ],
+  "title": "Anima",
+  "text": "În latină, suflarea care ține viața. De aici vin „animal”, ființa care respiră, și „a anima”. În română, doar inima a ajuns să o adăpostească."
+ },
+ {
+  "terms": [
+   "îngrășau gâștele"
+  ],
+  "title": "Ficatul de gâscă",
+  "text": "Romanii învățaseră de la greci și de la egipteni. Plinius îi atribuie gurmandului Apicius ideea de a îngrășa cu smochine și scroafele."
+ },
+ {
+  "terms": [
+   "Evreii plecați din România"
+  ],
+  "title": "Plecarea pe jos",
+  "text": "În jurul anului 1900, sărăcia și legile care le refuzau cetățenia i-au împins la drum. Unii, numiți fusgeyers, au mers pe jos până la porturi, cântând și dând spectacole."
+ },
+ {
+  "terms": [
+   "ceasul de mână"
+  ],
+  "title": "Ceasul de mână",
+  "text": "A fost multă vreme o bijuterie de doamnă. Bărbații l-au adoptat în tranșeele Primului Război Mondial, unde nu aveau timp să scoată ceasul din buzunar."
+ },
+ {
+  "terms": [
+   "Mușchiul verde"
+  ],
+  "title": "Mușchiul de pădure",
+  "text": "N-are rădăcini: bea prin frunze. Uscat de tot, reînvie după câteva minute de ploaie. Nu crește numai spre nord, cum se spune, ci oriunde e umbră și umezeală."
+ },
+ {
+  "terms": [
+   "substrat",
+   "substratul dacic"
+  ],
+  "title": "Substratul",
+  "text": "Ce a rămas în română din limba vorbită înaintea romanilor. Nimeni n-a scris în dacă o carte; se bănuiesc vreo sută de cuvinte, ca „mal”, „mânz”, „copac”."
+ },
+ {
+  "terms": [
+   "cellarius"
+  ],
+  "title": "Chelarul",
+  "text": "Același cuvânt latinesc a ajuns la noi și prin mănăstiri: chelarul e călugărul care ține cheile cămării și împarte bucatele."
+ },
+ {
+  "terms": [
+   "distilată"
+  ],
+  "title": "Distilarea",
+  "text": "Alcoolul fierbe la 78 de grade, apa la 100: încălzite împreună, alcoolul urcă primul. Vaporii se răcesc într-o țeavă. Țăranii știau fără termometru, după gust și spumă."
+ },
+ {
+  "terms": [
+   "Erdély"
+  ],
+  "title": "Numele Transilvaniei",
+  "text": "Germanii îi spun altfel: Siebenbürgen, „șapte cetăți”, după orașele sașilor. Cele șapte turnuri de pe stema României amintesc de ele."
+ },
+ {
+  "terms": [
+   "servatoria"
+  ],
+  "title": "Ziua păzită",
+  "text": "Cine lucra într-o zi de sărbătoare supăra sfântul: se spunea că Sfântul Ilie arde fânul cosit de ziua lui. Unele zile le păzeau numai femeile, altele numai bărbații."
+ },
+ {
+  "terms": [
+   "basmele românești"
+  ],
+  "title": "Basmele românești",
+  "text": "Petre Ispirescu, tipograf din București, le-a cules și le-a publicat în secolul al XIX-lea. „Tinerețe fără bătrânețe” se încheie ca niciun altul: eroul își întâlnește moartea."
+ },
+ {
+  "terms": [
+   "magister"
+  ],
+  "title": "Magister",
+  "text": "Stăpân, îndrumător, dascăl. Din el vin „maestru”, „meșter”, „magistrat” și chiar „mistral”, vântul stăpânitor din sudul Franței."
+ },
+ {
+  "terms": [
+   "lucrum"
+  ],
+  "title": "Lucrum",
+  "text": "La Pompei, un negustor își pusese în pardoseala casei urarea „Salve lucru”: „bun venit, câștigule”. Din același cuvânt avem „lucrativ”."
+ },
+ {
+  "terms": [
+   "romi"
+  ],
+  "title": "Romii",
+  "text": "Popor cu originea în nordul Indiei, ajuns la noi în secolul al XIV-lea. În Țările Române au fost robi ai domniei, ai boierilor și ai mănăstirilor până la 1855-1856."
+ },
+ {
+  "terms": [
+   "calatio"
+  ],
+  "title": "Calendele",
+  "text": "Romanii „chemau”, calare, poporul în prima zi a lunii, ca să anunțe sărbătorile. De aici calendae, „calendar” și, după mulți, „colindă” și „corindă”."
+ },
+ {
+  "terms": [
+   "karabion"
+  ],
+  "title": "Karabion",
+  "text": "Aceeași familie grecească a dat și „caravelă”, corabia ușoară a lui Columb. Kárabos însemna la început crab sau gândac: vasul semăna cu un animal cu coajă."
+ },
+ {
+  "terms": [
+   "walhaz"
+  ],
+  "title": "Walhaz",
+  "text": "Vechiul cuvânt germanic pentru „străini” se ascunde și în englezescul walnut, „nucă străină”: nuca venită din ținuturile romane."
+ },
+ {
+  "terms": [
+   "Ptolemeu"
+  ],
+  "title": "Ptolemeu",
+  "text": "Învățat din Alexandria, secolul al II-lea. „Geografia” lui dădea coordonatele a mii de locuri, printre care multe din Dacia; hărțile s-au refăcut după ea în Renaștere."
+ },
+ {
+  "terms": [
+   "polonezul hetman"
+  ],
+  "title": "Hatmanii cazacilor",
+  "text": "Același titlu îl purtau conducătorii aleși ai cazacilor de pe Nipru. Cel mai cunoscut, Bogdan Hmelnițki, și-a însurat fiul cu fata domnului Moldovei, Vasile Lupu."
+ },
+ {
+  "terms": [
+   "cartierul de periferie"
+  ],
+  "title": "Mahalalele Bucureștilor",
+  "text": "La început, mahala era orice cartier, strâns în jurul bisericii care îi dădea numele. Orașul avea aproape o sută. Caragiale a făcut din ele o lume întreagă."
+ },
+ {
+  "terms": [
+   "Vatra satului"
+  ],
+  "title": "Vatra satului",
+  "text": "Locul unde stau casele, spre deosebire de ogoare și de pășuni. Cuvântul care numește locul focului a cuprins astfel toată așezarea."
+ },
+ {
+  "terms": [
+   "zimbru"
+  ],
+  "title": "Zimbrul",
+  "text": "Cel mai mare animal de uscat al Europei, până la o tonă. A dispărut de la noi în secolul al XIX-lea și trăiește din nou liber în Carpați. E pe stema Moldovei."
+ },
+ {
+  "terms": [
+   "Dragoș"
+  ],
+  "title": "Dragoș",
+  "text": "Voievod din Maramureș, trimis de regele Ungariei să conducă ținutul de la est de Carpați, la mijlocul secolului al XIV-lea. Cronicile au făcut din drumul lui o vânătoare."
+ },
+ {
+  "terms": [
+   "Miron Costin"
+  ],
+  "title": "Miron Costin",
+  "text": "Cronicar moldovean (1633-1691), școlit la iezuiți în Polonia. A scris „De neamul moldovenilor” și un poem despre soartă. A fost decapitat din ordinul domnului Constantin Cantemir."
+ },
+ {
+  "terms": [
+   "Istros"
+  ],
+  "title": "Istros",
+  "text": "Numele grecesc al Dunării de Jos. După el și-au botezat coloniștii din Milet cetatea Histria, întemeiată în secolul al VII-lea î.Hr. pe țărmul Dobrogei."
  }
 ]

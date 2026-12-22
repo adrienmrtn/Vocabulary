@@ -33,6 +33,7 @@ import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCheckBadge
 import com.vikstudios.bovary.ui.duels.kit.DSOptionState
+import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.dsPopIn
 import com.vikstudios.bovary.ui.sans
 import kotlinx.coroutines.delay
@@ -87,7 +88,7 @@ fun AddFriendSheet() {
             }
         }
         CodeActions()
-        ActionButton(duelText("friends.request.send"), busy = sending,
+        DSPrimaryButton(duelText("friends.request.send"), busy = sending,
             enabled = cleanHandle(draft).isNotEmpty() && feedback?.success != true, onClick = { add() })
     }
 }

@@ -392,7 +392,7 @@ struct FriendProfileView: View {
             }
             .dsPopIn(delay: 0.1)
             VStack(alignment: .leading, spacing: 3) {
-                Text("@\(profile.handle)")
+                Text(atHandle(profile.handle))
                     .font(DS.title(.title3, .heavy))
                     .foregroundStyle(DS.ink)
                     .lineLimit(1)
@@ -753,7 +753,7 @@ struct FriendsSection: View {
         HStack(spacing: 12) {
             AvatarCircle(avatarId: nil, initial: String(request.handle.prefix(1)).uppercased(with: Translations.locale), size: 38)
 
-            Text("@\(request.handle)")
+            Text(atHandle(request.handle))
                 .font(DS.sans(.subheadline, .bold))
                 .foregroundStyle(DS.ink)
                 .lineLimit(1)

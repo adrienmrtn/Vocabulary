@@ -51,12 +51,6 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.ColorFilter
-import androidx.compose.ui.graphics.ColorMatrix
-import androidx.compose.ui.graphics.Paint
-import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
-import androidx.compose.ui.draw.drawWithContent
-import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -89,7 +83,6 @@ import com.vikstudios.bovary.ui.duels.kit.DSCountUp
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.DSSecondaryButton
 import com.vikstudios.bovary.ui.duels.kit.DuelAvatar
-import com.vikstudios.bovary.ui.duels.kit.DuelCrown
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
 import com.vikstudios.bovary.ui.duels.kit.DuelPalette
 import com.vikstudios.bovary.ui.duels.kit.DuelProgressBar
@@ -97,6 +90,8 @@ import com.vikstudios.bovary.ui.duels.kit.DuelTheme
 import com.vikstudios.bovary.ui.duels.kit.DuelTrophyCount
 import com.vikstudios.bovary.ui.duels.kit.dsCard
 import com.vikstudios.bovary.ui.duels.kit.dsPopIn
+import com.vikstudios.bovary.ui.duels.kit.saturation
+import com.vikstudios.bovary.ui.duels.social.atHandle
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import com.vikstudios.bovary.ui.tracked
@@ -177,10 +172,10 @@ fun DuelResultView(
                 val decided = revealed && !summary.draw
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Face(player.avatarId, player.initial, "@${player.handle}", decided && won, decided && !won)
+                        Face(player.avatarId, player.initial, atHandle(player.handle), decided && won, decided && !won)
                         Text("$shownMine – $shownTheirs", style = slab(34).copy(fontFeatureSettings = "tnum"), color = DS.ink, maxLines = 1,
                             modifier = Modifier.semantics { contentDescription = "${summary.playerScore} – ${summary.opponentScore}" })
-                        Face(opponent.avatarId, opponent.initial, "@${opponent.handle} ${opponent.flag}".trim(), decided && !won, decided && won)
+                        Face(opponent.avatarId, opponent.initial, "${atHandle(opponent.handle)} ${opponent.flag}".trim(), decided && !won, decided && won)
                     }
                 }
                 Column(rising.dsCard(padding = 16.dp), Arrangement.spacedBy(10.dp), Alignment.CenterHorizontally) {
@@ -230,7 +225,7 @@ private fun Headline(summary: DuelSummary, won: Boolean, modifier: Modifier) {
     Column(modifier.fillMaxWidth().semantics(mergeDescendants = true) { liveRegion = LiveRegionMode.Polite }, Arrangement.spacedBy(6.dp),
         Alignment.CenterHorizontally) {
         // Emma takes the news with the player.
-        FitImage(if (won) "mascot_cheer" else if (summary.draw) "mascot_wave" else "mascot_think", Modifier.size(96.dp))
+        FitImage(if (won) "mascot_cheer" else if (summary.draw) "mascot_wave" else "mascot_think", Modifier.size(128.dp))
         Text(title, style = slab(34), color = DS.ink, textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
         val detail = when {
             summary.forfeit -> duelText("duel.friend.left", opponent.handle)
@@ -248,23 +243,13 @@ private fun Headline(summary: DuelSummary, won: Boolean, modifier: Modifier) {
 private fun RowScope.Face(avatarId: String?, initial: String, name: String, crowned: Boolean, faded: Boolean) {
     val scale by animateFloatAsState(if (crowned) 1.06f else 1f, spring(0.6f, 200f), label = "winner")
     val colour by animateFloatAsState(if (faded) 0f else 1f, tween(400), label = "colour")
-    Column(Modifier.weight(1f).padding(top = 20.dp), Arrangement.spacedBy(4.dp), Alignment.CenterHorizontally) {
+    Column(Modifier.weight(1f).padding(top = 24.dp), Arrangement.spacedBy(4.dp), Alignment.CenterHorizontally) {
         Box(Modifier.scale(scale), Alignment.TopCenter) {
             DuelAvatar(avatarId, initial, Modifier.saturation(colour).alpha(0.7f + 0.3f * colour), size = 76.dp,
                 ring = if (crowned) DuelPalette.saffron else DS.hairline, ringWidth = if (crowned) 3.dp else 1.5.dp)
-            if (crowned) DuelCrown(Modifier.offset(y = (-20).dp).dsPopIn().size(26.dp))
+            if (crowned) FitImage("bonus_crown", Modifier.offset(y = (-24).dp).dsPopIn().size(38.dp, 30.dp))
         }
         FitText(name, sans(13, FontWeight.Bold), DS.ink, minScale = 0.6f)
-    }
-}
-
-/** From grey (0) to its own colours (1). */
-private fun Modifier.saturation(amount: Float): Modifier = if (amount >= 1f) this else drawWithContent {
-    val paint = Paint().apply { colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(amount) }) }
-    drawIntoCanvas { canvas ->
-        canvas.saveLayer(Rect(Offset.Zero, size), paint)
-        drawContent()
-        canvas.restore()
     }
 }
 
@@ -330,7 +315,7 @@ private fun Trophies(result: DuelResult, home: DuelHome?, won: Boolean, revealed
             Text(DuelFormat.leagueName(league), style = sans(13, FontWeight.Bold), color = DS.ink, modifier = Modifier.weight(1f))
             if (next != null) DuelTrophyCount(next.minTrophies, size = 13)
         }
-        DuelProgressBar(gauge, tint = DuelPalette.saffron, track = DS.ink.copy(alpha = 0.12f), height = 8.dp)
+        DuelProgressBar(gauge)
         Text(if (next == null) duelText("duel.league.top")
             else duelText("duel.league.toNext", max(next.minTrophies - trophies, 0), DuelFormat.leagueName(next)),
             style = sans(13), color = DS.inkSecondary)

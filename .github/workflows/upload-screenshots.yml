@@ -1,6 +1,6 @@
 name: App Store screenshots
 
-# Started by hand from the Actions tab. It draws the seven screenshots of every
+# Started by hand from the Actions tab. It draws the eight screenshots of every
 # language the app teaches, keeps them as a downloadable artifact and, unless
 # "upload" is unticked, replaces the screenshots of the chosen version in App
 # Store Connect, making that version if it is not there yet. Nothing is

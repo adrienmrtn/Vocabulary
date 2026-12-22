@@ -17,11 +17,15 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case danish = "da"
     case norwegian = "nb"
     case finnish = "fi"
+    case estonian = "et"
+    case latvian = "lv"
+    case lithuanian = "lt"
     case polish = "pl"
     case czech = "cs"
     case slovak = "sk"
     case slovenian = "sl"
     case croatian = "hr"
+    case bulgarian = "bg"
     case hungarian = "hu"
     case romanian = "ro"
     case greek = "el"
@@ -52,11 +56,15 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .danish: return ("Dansk", "🇩🇰", "da-DK")
         case .norwegian: return ("Norsk", "🇳🇴", "nb-NO")
         case .finnish: return ("Suomi", "🇫🇮", "fi-FI")
+        case .estonian: return ("Eesti", "🇪🇪", "et-EE")
+        case .latvian: return ("Latviešu", "🇱🇻", "lv-LV")
+        case .lithuanian: return ("Lietuvių", "🇱🇹", "lt-LT")
         case .polish: return ("Polski", "🇵🇱", "pl-PL")
         case .czech: return ("Čeština", "🇨🇿", "cs-CZ")
         case .slovak: return ("Slovenčina", "🇸🇰", "sk-SK")
         case .slovenian: return ("Slovenščina", "🇸🇮", "sl-SI")
         case .croatian: return ("Hrvatski", "🇭🇷", "hr-HR")
+        case .bulgarian: return ("Български", "🇧🇬", "bg-BG")
         case .hungarian: return ("Magyar", "🇭🇺", "hu-HU")
         case .romanian: return ("Română", "🇷🇴", "ro-RO")
         case .greek: return ("Ελληνικά", "🇬🇷", "el-GR")

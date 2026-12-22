@@ -17,10 +17,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.EmojiEvents
-import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -30,11 +28,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathMeasure
@@ -50,10 +45,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.data.IconOptions
 import com.vikstudios.bovary.data.duels.Avatars
-import com.vikstudios.bovary.data.duels.DuelLeague
 import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.data.localized
 import com.vikstudios.bovary.ui.Haptics
+import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.sans
@@ -64,10 +59,10 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-/** The trophy, in saffron, for the counters. */
+/** The trophy of the kit, for the counters. */
 @Composable
 fun DuelTrophyIcon(modifier: Modifier = Modifier, size: Dp = 16.dp) {
-    Icon(Icons.Filled.EmojiEvents, null, modifier.size(size * 1.2f), tint = DuelPalette.saffron)
+    FitImage("obj_trophy", modifier.size(size * 1.25f))
 }
 
 /** The trophy and a number of them, written as the language writes numbers. `size` is the text's. */
@@ -97,34 +92,16 @@ fun DuelAvatar(avatarId: String?, initial: String, modifier: Modifier = Modifier
     }
 }
 
-private val leagueObjects = listOf("obj_book", "obj_quill", "obj_letter", "obj_rose", "obj_idea", "obj_openbook",
-    "obj_lorgnette", "obj_bubble", "obj_magnifier", "obj_books", "obj_flame")
-
-/** The object of the kit that stands for a league. */
-fun leagueObject(position: Int): String =
-    if (position >= 30) "obj_trophy" else leagueObjects[(max(position, 1) - 1) % leagueObjects.size]
-
-/** The ground of a league: its colour in a gradient, and its object on the trailing side. */
-@Composable
-fun DuelLeagueBackdrop(league: DuelLeague?, modifier: Modifier = Modifier, thumb: Boolean = false) {
-    val color = duelColor(league?.accentHex)
-    Box(modifier.clipToBounds().background(Color.White)
-        .background(Brush.linearGradient(listOf(color, color.copy(alpha = 0.72f))))) {
-        FitImage(leagueObject(league?.position ?: 1), Modifier.align(Alignment.TopEnd)
-            .padding(top = if (thumb) 12.dp else 30.dp, end = if (thumb) 60.dp else 18.dp)
-            .size(if (thumb) 70.dp else 120.dp).alpha(0.9f))
-    }
-}
-
 /** The gauge towards the next league (saffron, the colour of the trophies). */
 @Composable
 fun DuelProgressBar(progress: Float, modifier: Modifier = Modifier, tint: Color = DuelPalette.saffron,
-                    track: Color = Color.White.copy(alpha = 0.28f), height: Dp = 10.dp,
+                    track: Color = Palette.line, height: Dp = 12.dp,
                     /** Off for a clock, which already moves a little at each frame. */
                     animated: Boolean = true) {
     val shown by animateFloatAsState(progress.coerceIn(0f, 1f), if (animated) tween(600) else snap(), label = "gauge")
     Box(modifier.fillMaxWidth().height(height).clip(CircleShape).background(track)) {
-        Box(Modifier.fillMaxHeight().fillMaxWidth(shown).clip(CircleShape).background(tint))
+        // Never less than a round dot.
+        Box(Modifier.fillMaxHeight().widthIn(min = height).fillMaxWidth(shown).clip(CircleShape).background(tint))
     }
 }
 

@@ -5,13 +5,10 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -23,6 +20,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
@@ -46,6 +44,7 @@ import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.DSSecondaryButton
+import com.vikstudios.bovary.ui.duels.kit.DuelFacingPage
 import com.vikstudios.bovary.ui.duels.kit.DuelFriendEntry
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
 import com.vikstudios.bovary.ui.duels.kit.DuelPalette
@@ -270,43 +269,49 @@ private fun Lobby(flow: DuelFriendFlow, onClose: () -> Unit) {
     // The countdown runs for both players: leaving is asked for in the game.
     BackHandler(enabled = flow.step == LobbyStep.COUNTDOWN) {}
     val handle = flow.friend?.handle ?: flow.target?.handle.orEmpty()
-    Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(duelText("duel.friend.title").capitals(), style = sans(12, FontWeight.Bold).tracked(1.2), color = DS.accent,
-            textAlign = TextAlign.Center, modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = 20.dp).semantics { heading() })
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(vertical = 12.dp), Arrangement.Center,
-            Alignment.CenterHorizontally) {
+    val player = flow.player
+    DuelFacingPage(
+        header = {
+            Text(duelText("duel.friend.title").capitals(), style = sans(12, FontWeight.Bold).tracked(1.2), color = Color.White,
+                textAlign = TextAlign.Center, modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = 20.dp).semantics { heading() })
+        },
+        opponent = { avatar ->
             Box(contentAlignment = Alignment.TopCenter) {
                 // The challenge has left: waves around the friend until they answer.
-                if (waiting && flow.target != null) DuelPulseRings(Modifier.size(104.dp))
-                DuelVersusCard(flow.friend?.avatarId ?: flow.target?.avatarId, handle.initial(), handle,
-                    trophies = flow.friend?.trophies, ring = DuelPalette.saffron, online = flow.friendOnline && waiting)
+                if (waiting && flow.target != null) DuelPulseRings(Modifier.size(avatar), Color.White)
+                DuelVersusCard(flow.friend?.avatarId ?: flow.target?.avatarId, handle.initial(), handle, trophies = flow.friend?.trophies,
+                    ring = DuelPalette.saffron, online = flow.friendOnline && waiting, size = avatar, onSky = true)
             }
-            Badge(flow, Modifier.padding(vertical = 26.dp))
-            val player = flow.player
-            DuelVersusCard(player.avatarId, player.initial, player.handle, trophies = flow.me?.trophies)
-        }
-        Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(bottom = 24.dp).heightIn(min = 40.dp)
-            .semantics { liveRegion = LiveRegionMode.Polite }, Arrangement.spacedBy(14.dp), Alignment.CenterHorizontally) {
-            when (flow.step) {
-                LobbyStep.WAITING -> if (flow.target != null) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Text(duelText("duel.game.waiting", handle), style = sans(15, FontWeight.SemiBold), color = DS.inkSecondary,
-                            textAlign = TextAlign.Center, modifier = Modifier.weight(1f, fill = false))
-                        DuelWaitingDots(color = DS.inkSecondary, size = 5.dp)
-                    }
-                    DSSecondaryButton(duelText("duel.friend.cancel"), onClick = onClose)
+        },
+        badge = { Badge(flow) },
+        player = { DuelVersusCard(player.avatarId, player.initial, player.handle, trophies = flow.me?.trophies, size = it) },
+        footer = { LobbyFooter(flow, handle, onClose) },
+    )
+}
+
+@Composable
+private fun LobbyFooter(flow: DuelFriendFlow, handle: String, onClose: () -> Unit) {
+    Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(bottom = 24.dp).heightIn(min = 40.dp)
+        .semantics { liveRegion = LiveRegionMode.Polite }, Arrangement.spacedBy(14.dp), Alignment.CenterHorizontally) {
+        when (flow.step) {
+            LobbyStep.WAITING -> if (flow.target != null) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(duelText("duel.game.waiting", handle), style = sans(15, FontWeight.SemiBold), color = DS.inkSecondary,
+                        textAlign = TextAlign.Center, modifier = Modifier.weight(1f, fill = false))
+                    DuelWaitingDots(color = DS.inkSecondary, size = 5.dp)
                 }
-                LobbyStep.FAILED -> {
-                    Text(duelText(flow.failureKey, handle), style = sans(17, FontWeight.SemiBold), color = DS.ink,
-                        textAlign = TextAlign.Center)
-                    DSPrimaryButton(duelText("common.close")) {
-                        DuelHaptics.tap()
-                        onClose()
-                    }
-                }
-                LobbyStep.COUNTDOWN -> Text(duelText("duel.friend.ready"), style = sans(15, FontWeight.Bold), color = DS.accent,
+                DSSecondaryButton(duelText("duel.friend.cancel"), onClick = onClose)
+            }
+            LobbyStep.FAILED -> {
+                Text(duelText(flow.failureKey, handle), style = sans(17, FontWeight.SemiBold), color = DS.ink,
                     textAlign = TextAlign.Center)
+                DSPrimaryButton(duelText("common.close")) {
+                    DuelHaptics.tap()
+                    onClose()
+                }
             }
+            LobbyStep.COUNTDOWN -> Text(duelText("duel.friend.ready"), style = sans(15, FontWeight.Bold), color = DS.accent,
+                textAlign = TextAlign.Center)
         }
     }
 }
@@ -315,10 +320,10 @@ private fun String.initial() = take(1).uppercase(Translations.language.locale)
 
 /** The disc in the middle: the seconds the friend has left to answer, then 3, 2, 1. */
 @Composable
-private fun Badge(flow: DuelFriendFlow, modifier: Modifier) {
+private fun Badge(flow: DuelFriendFlow) {
     val deadline = flow.deadline.takeIf { flow.step == LobbyStep.WAITING }
     if (deadline == null) {
-        DuelVersusBadge(modifier.scale(if (flow.step == LobbyStep.COUNTDOWN) 1.12f else 1f), flow.countdown, counting = true,
+        DuelVersusBadge(Modifier.scale(if (flow.step == LobbyStep.COUNTDOWN) 1.12f else 1f), flow.countdown, counting = true,
             muted = flow.step == LobbyStep.FAILED)
         return
     }
@@ -329,5 +334,5 @@ private fun Badge(flow: DuelFriendFlow, modifier: Modifier) {
             delay(250)
         }
     }
-    DuelVersusBadge(modifier, ceil((deadline - now) / 1000.0).toInt().coerceAtLeast(0))
+    DuelVersusBadge(number = ceil((deadline - now) / 1000.0).toInt().coerceAtLeast(0))
 }

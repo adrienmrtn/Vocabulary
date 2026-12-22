@@ -1,0 +1,213 @@
+[
+ {
+  "word": "Igatsus",
+  "level": 0,
+  "definition": "Tugev soov millegi või kellegi järele, kes on kaugel või kadunud."
+ },
+ {
+  "word": "Kahemõtteline",
+  "level": 0,
+  "definition": "Selline, mida saab mõista mitut moodi."
+ },
+ {
+  "word": "Põgus",
+  "level": 0,
+  "definition": "Lühike ja kiiresti mööduv."
+ },
+ {
+  "word": "Pedantne",
+  "level": 0,
+  "definition": "Iga pisiasjaga väga täpne."
+ },
+ {
+  "word": "Säästlik",
+  "level": 0,
+  "definition": "Selline, kes kasutab raha ja asju läbimõeldult."
+ },
+ {
+  "word": "Lakooniline",
+  "level": 1,
+  "definition": "Lühike ja tabav: öeldud nii väheste sõnadega kui võimalik.",
+  "etymology": "Kreeka sõnast lakōnikós, „lakoonialik”. Lakoonia on maakond Lõuna-Kreekas. Selle tähtsaim linn oli Sparta, kus peeti lugu napist kõnest.",
+  "story": "4. sajandil eKr ähvardas Makedoonia kuningas Philippos II, Aleksander Suure isa, Spartat: kui ta Lakooniasse tungib, teeb ta linna maatasa. Plutarchose järgi saatsid spartalased vastuseks ainsa sõna: „Kui.”",
+  "example": "Kolmeleheküljelisele kirjale tuli lakooniline vastus: „Sobib.”",
+  "tip": "Lakooniline ei ole sama mis napisõnaline. Napisõnaline inimene räägib vähe, lakooniline ütlus tabab väheste sõnadega asja tuuma."
+ },
+ {
+  "word": "Sõnulseletamatu",
+  "level": 1,
+  "definition": "Nii suur, ilus või valus, et seda ei saa sõnadega väljendada.",
+  "etymology": "Kokku pandud sõnadest „sõnul” ehk sõnadega ja „seletamatu”. Lõpp -matu ütleb, et midagi ei saa teha.",
+  "story": "Jeruusalemma templis tohtis juudi pärimuse järgi Jumala nime valjusti öelda vaid ülempreester, ja sedagi lepituspäeval. Vagad juudid ei ütle seda tänini. Kui nad jõuavad tekstis nime nelja täheni, loevad nad selle asemel Adonai, „Issand”.",
+  "example": "Kui ta venda elusana nägi, valdas teda sõnulseletamatu rõõm.",
+  "tip": "Sobib suurte tunnete ja elamuste juurde: sõnulseletamatu ilu, kurbus, kergendus. Pisiasjade kohta kõlab see liialdusena.",
+  "parts": [
+   {
+    "word": "sõnul",
+    "note": "Vana kõnepruugi vorm: sõnadega, sõnade abil."
+   },
+   {
+    "word": "seletamatu",
+    "note": "Mida ei saa seletada. Sama lõpp on sõnades „uskumatu” ja „unustamatu”."
+   }
+  ],
+  "join": "+"
+ },
+ {
+  "word": "Taunima",
+  "level": 1,
+  "definition": "Halvaks panema, hukka mõistma.",
+  "etymology": "Keeleuuendaja Johannes Aaviku loodud sõna 20. sajandi algusest. Eeskujuks võis olla soome „tuomita”, hukka mõistma, kuid kindel see pole.",
+  "story": "Aavik leidis, et eesti keelest on puudu lühikesi ja täpseid sõnu. Neid, mida ta mujalt ei leidnud, tegi ta ise. 1921. aastal ilmus tema „Uute sõnade sõnastik” umbes 4000 sõnaga. Osa neist unustati, aga relv, roim ja taunima on alles.",
+  "example": "Raamatukogu taunib lehtede väljarebimist, ükskõik kui ilus pilt seal ka poleks.",
+  "tip": "Taunima on ametlikum ja jahedam kui laitma. Tavaliselt taunitakse tegu või hoiakut: valetamist, vägivalda, hoolimatust."
+ },
+ {
+  "word": "Sükofant",
+  "level": 1,
+  "definition": "Pealekaebaja ja laimaja, kes süüdistab teisi omakasu pärast. Tänapäeval ka lipitseja.",
+  "etymology": "Kreeka sõnast sykophántēs, mis koosneb sõnadest sŷkon, „viigimari”, ja phaínein, „näitama”. Sõna-sõnalt: viigimarjade näitaja.",
+  "story": "Vanas Ateenas polnud riiklikku süüdistajat, kohtusse võis kaevata iga kodanik. Mõned tegid sellest elukutse: nad ähvardasid rikkaid kohtuga ja võtsid vaikimise eest raha. Miks just viigimari? Seda ei teadnud kindlalt isegi vanad kreeklased.",
+  "example": "Juht oli end ümbritsenud sükofantidega, kes kandsid talle kolleegide peale keelt.",
+  "tip": "Haruldane, raamatulik ja terav sõna. Argikeeles öeldakse pealekaebaja, laimaja või lipitseja.",
+  "parts": [
+   {
+    "word": "sŷkon",
+    "note": "Kreeka keeles viigimari, vana Atika üks tähtsamaid vilju."
+   },
+   {
+    "word": "phaínein",
+    "note": "Näitama, päevavalgele tooma. Sama tüvi on sõnas „fenomen”."
+   }
+  ],
+  "join": "+"
+ },
+ {
+  "word": "Efemeerne",
+  "level": 1,
+  "definition": "Väga lühiajaline: kaob peaaegu niipea, kui on tekkinud.",
+  "etymology": "Kreeka sõnast ephḗmeros, „üheks päevaks”: epí, „peal, ajal”, ja hēméra, „päev”.",
+  "story": "Soojal suveõhtul tõuseb jõelt parv ühepäevikuid. Vastsena on nad elanud vees kuid või isegi aastaid. Tiivulisena ei söö nad enam midagi: nad paarituvad, munevad ja surevad, sageli ööpäeva jooksul. Teaduses kannab see putukaselts nime Ephemeroptera.",
+  "example": "Kuulsus sotsiaalmeedias on efemeerne: esmaspäeval teavad sind kõik, reedel mitte keegi.",
+  "tip": "Raamatulik sõna, mis sobib kuulsuse, moe ja kunsti kohta. Argikeeles piisab sõnadest põgus või üürike.",
+  "parts": [
+   {
+    "word": "epí",
+    "note": "Kreeka eessõna: peal, ajal. Leiad selle ka sõnadest „epideemia” ja „epiloog”."
+   },
+   {
+    "word": "hēméra",
+    "note": "Kreeka keeles päev. Efemeerne kestab niisiis ühe päeva jagu."
+   }
+  ],
+  "join": "+"
+ },
+ {
+  "word": "Petrikoor",
+  "level": 2,
+  "definition": "Mõnus maalähedane lõhn, mis tõuseb, kui kuivale maale sajab vihma.",
+  "etymology": "Kreeka sõnadest pétra, „kivi”, ja ikhṓr, vedelik, mis müütides voolab jumalate soontes vere asemel.",
+  "story": "Austraalia teadlased Isabel Bear ja Richard Thomas uurisid, miks vihm lõhnab. Nad eraldasid kuivadest kividest kollaka õli, mis koguneb põua ajal ja vabaneb vihmaga. 1964. aastal andsid nad lõhnale ajakirjas Nature nime petrichor: kivi veri.",
+  "example": "Pärast äikest avas ta akna ja hingas sisse petrikoori.",
+  "tip": "Sõna on noor ja vähe tuntud. Vestluses tasub kohe lisada: see lõhn pärast vihma.",
+  "parts": [
+   {
+    "word": "pétra",
+    "note": "Kivi, kalju. Sama tüvi on nimes Peeter ja sõnas „petrooleum”, kiviõli."
+   },
+   {
+    "word": "ikhṓr",
+    "note": "Kreeka jumalate veri. Nii saigi vihmalõhnast kivi veri."
+   }
+  ],
+  "join": "+",
+  "image": "petrichor",
+  "image_caption": "Vihm langeb maale: just nüüd tõuseb lõhn · Yuna Izmaya, CC BY-SA 4.0"
+ },
+ {
+  "word": "Ataraksia",
+  "level": 2,
+  "definition": "Sügav hingerahu, mida ei kõiguta hirm ega häda.",
+  "etymology": "Kreeka sõnast ataraxía, „häirimatus”: a- tähendab „ilma” ja tarakhḗ „segadus, rahutus”.",
+  "story": "Filosoof Pyrrhon oli laeval, kui tõusis torm. Kaasreisijad olid hirmust endast väljas. Tema näitas neile põrsast, kes sõi tekil rahulikult edasi: nii peaks end hoidma ka tark. Epikuros otsis sama rahu oma aias Ateenas, sõprade, leiva ja vee juures.",
+  "example": "Kolimise segaduses istus ta kastide keskel ja luges, täielikus ataraksias.",
+  "tip": "See pole ükskõiksus. Ükskõiksele ei lähe miski korda, ataraksias inimene näeb tormi ja jääb rahulikuks.",
+  "parts": [
+   {
+    "word": "a-",
+    "note": "Kreeka eesliide „ilma”, nagu sõnades „aatom”, jagamatu, ja „apaatia”, tundetus."
+   },
+   {
+    "word": "tarakhḗ",
+    "note": "Segadus, rahutus, sogaseks aetud vesi. Ataraksia on hing, mille vesi on selge ja vaikne."
+   }
+  ],
+  "join": "+",
+  "image": "epicurus",
+  "image_caption": "Epikuros, filosoof, kes pidas hingerahu hea elu aluseks"
+ },
+ {
+  "word": "Penikoorem",
+  "level": 2,
+  "definition": "Vana teemõõt: seitse versta ehk umbes seitse ja pool kilomeetrit.",
+  "etymology": "Algusosa „peni” on vana sõna koera kohta. „Koorem” võib olla rahvapärane ümbertõlgendus: soome sugulassõna peninkulma seletatakse kaugusega, kuhu kostab koera haukumine.",
+  "story": "Tuulevaikne õhtu ajal, mil teeviitu polnud. Rändaja seisab metsaserval ja kuulatab. Kaugelt kostab koera haukumist: seal on talu, tuli ja öömaja. Nii võiski koer aidata teed mõõta. Hiljem sai mõõt kindla pikkuse, seitse versta.",
+  "example": "Lähima poeni on siit hea penikoorem maad.",
+  "tip": "Tänapäeval kasutatakse sõna muinasjuttudes ja naljatades. Kes kiiresti edasi jõuab, sel on seitsmepenikoormasaapad.",
+  "parts": [
+   {
+    "word": "peni",
+    "note": "Vana sõna koera kohta. Soome keeles on kutsikas tänini „penikka”."
+   },
+   {
+    "word": "koorem",
+    "note": "Vankritäis, raske last. Siin arvatavasti hiljem tekkinud tõlgendus, sest algul võis jutt olla kuulmisest."
+   }
+  ],
+  "join": "+"
+ },
+ {
+  "word": "Palimpsest",
+  "level": 2,
+  "definition": "Käsikiri, millelt vana tekst on maha kraabitud, et kirjutada peale uus. Ülekantult: miski, kus vanad kihid läbi kumavad.",
+  "etymology": "Kreeka sõnast palímpsēstos, „uuesti kraabitud”: pálin, „uuesti”, ja psên, „kraapima”.",
+  "story": "Pärgament oli kallis. Nii kraapis üks kirjutaja 13. sajandil vana raamatu puhtaks ja kirjutas sinna palved. 1906. aastal uuris Taani teadlane Johan Ludvig Heiberg palveraamatut Konstantinoopolis ja tundis palvete all ära Archimedese teosed. Üht neist oli peetud kadunuks.",
+  "example": "Tallinna vanalinn on palimpsest, kus iga sajand on kirjutanud eelmise peale.",
+  "tip": "Sõna kasutatakse sageli ülekantult linnade, seinte ja mälu kohta, kui uue kihi all aimub vana.",
+  "parts": [
+   {
+    "word": "pálin",
+    "note": "Uuesti, tagasi. Sama tüvi on sõnas „palindroom”, mida saab lugeda mõlemat pidi."
+   },
+   {
+    "word": "psên",
+    "note": "Kraapima, hõõruma. Nii sai pärgamendilehe uuesti tühjaks."
+   }
+  ],
+  "join": "+",
+  "image": "archimedes_palimpsest",
+  "image_caption": "Archimedese palimpsesti leht: palvete all paistab vanem tekst · Matthew Kon"
+ },
+ {
+  "word": "Hapax",
+  "level": 2,
+  "definition": "Sõna, mis esineb ühes teoses või terves keeles ainult ühe korra.",
+  "etymology": "Lühend kreeka väljendist hápax legómenon, „üks kord öeldud”.",
+  "story": "Piiblis käsib Jumal Noal ehitada laeva gofer-puust. Seda sõna pole Piiblis kusagil mujal, seega ei tea keegi kindlalt, mis puust on jutt. Tõlkijad on oletanud küpressi, seedrit ja vaigust puitu.",
+  "example": "Tõlkija jäi hapax’i juures toppama: polnud ühtki teist lauset, millega seda võrrelda.",
+  "tip": "Keeleteaduse sõna, sageli täiskujul hapax legomenon. See ei tähenda lihtsalt haruldast sõna, vaid sõna, mis on kirja pandud ainult ühe korra.",
+  "parts": [
+   {
+    "word": "hápax",
+    "note": "Kreeka määrsõna: üks kord."
+   },
+   {
+    "word": "legómenon",
+    "note": "„Öeldud”, tegusõnast légein, „ütlema”. Sellega on suguluses lógos, „sõna, kõne”."
+   }
+  ],
+  "join": "+",
+  "image": "noahs_ark",
+  "image_caption": "Noa laev ja sinna sisenevad loomad, nagu neid kujutles maalikunstnik · Edward Hicks"
+ }
+]

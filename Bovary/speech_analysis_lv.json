@@ -1,0 +1,1866 @@
+{
+ "speeches": {
+  "lincoln-gettysburg": {
+   "before": "No 1863. gada 1. līdz 3. jūlijam ģenerāļa Lī vadītā dienvidnieku armija mēģināja uzvarēt karā ziemeļnieku zemē un pie Getisbergas tika atsista. Laukos palika tūkstošiem mirušo seklos kapos. Vietējais advokāts Deivids Vilss nopirka zemi, lai kritušos ziemeļniekus apglabātu cienīgi.\n\nLinkolnam ir arī citas raizes. Karš plosa pašus ziemeļus, Ņujorku satricinājuši nemieri pret iesaukšanu armijā, un **pēc gada gaidāmas vēlēšanas**.",
+   "devices": [
+    {
+     "name": "Trikolons",
+     "line": "tautas vara, tautas īstenota, tautas labā",
+     "what": "Trīs līdzīgi veidoti posmi cits aiz cita.",
+     "effect": "Vārds „tauta” atgriežas trīsreiz kā bungu sitiens. Kapsētā gaidītu runu par mirušajiem, bet Linkolns beidz ar tiem, kas dzīvo un valda."
+    },
+    {
+     "name": "Anafora",
+     "line": "mēs nevaram veltīt — mēs nevaram iesvētīt — mēs nevaram darīt svētu",
+     "what": "Vairāki posmi pēc kārtas sākas ar tiem pašiem vārdiem.",
+     "effect": "Viņš ir uzaicināts šo zemi iesvētīt un trīsreiz saka, ka to nespēj. Savu vietu ceremonijā viņš atdod karavīriem: viņi to jau ir izdarījuši."
+    },
+    {
+     "name": "Antitēze",
+     "line": "kas šeit atdeva savu dzīvību, lai šī nācija varētu dzīvot",
+     "what": "Vienā teikumā aci pret aci nostāda pretstatus.",
+     "effect": "Dažos vārdos saskaras nāve un dzīvība. Ģimenēm, kas stāv pie kapiem, zaudējumam tiek dota jēga: tā ir cena par dzīvi, kas lielāka par viņu tuvinieku dzīvi."
+    },
+    {
+     "name": "Arhaisms",
+     "line": "Pirms četrreiz divdesmit un septiņiem gadiem",
+     "what": "Apzināti lietots senatnīgs izteiciens.",
+     "effect": "Četrreiz divdesmit un septiņi ir 87 gadi, un tā cilvēka mūžu skaita angļu Bībele. Skaitlis ved atpakaļ pie 1776. gada un solījuma, ka visi ir vienlīdzīgi, nevis pie konstitūcijas, kas pieļāva verdzību."
+    }
+   ],
+   "after": "Laikraksti runu vērtēja pēc savas partijas: Čikāgā to nosauca par muļķīgu un ūdeņainu. Linkolnu 1864. gadā ievēlēja vēlreiz, viņš sagaidīja uzvaru, un 1865. gada aprīlī viņu nogalināja. Saglabājušies pieci viņa paša rakstīti eksemplāri, un visi mazliet atšķiras. Teksts iekalts ==Linkolna memoriālā Vašingtonā==, un amerikāņu bērni to joprojām mācās no galvas."
+  },
+  "truth-akron": {
+   "before": "1851. gadā neviena amerikāniete nevar vēlēt, un precētai sievietei nepieder gandrīz nekas: viņas alga un bērni pieder vīram. Kopš pirmās sieviešu tiesību sanāksmes Senekafolsā pagājuši tikai trīs gadi. Gadu iepriekš jauns likums licis pat brīvajiem štatiem izdot atpakaļ no verdzības izbēgušos.\n\nTrūta ceļo viena, ratos, no pilsētas uz pilsētu. Daudzās zālēs viņa ir **vienīgā melnādainā sieviete un vienīgā, kas kādam piederējusi**.",
+   "devices": [
+    {
+     "name": "Uzskaitījums",
+     "line": "Esmu arusi un pļāvusi, lobījusi kukurūzu, cirtusi malku un pļāvusi sienu",
+     "what": "Cits aiz cita sakrauti viena veida vārdi.",
+     "effect": "Pieci darbi, pieci darbības vārdi, it kā diena nekad nebeigtos. Garīdznieki spriež par sievieti vispār, bet viņa parāda, ko ar savām rokām paveikusi viena sieviete."
+    },
+    {
+     "name": "Retorisks jautājums",
+     "line": "vai kāds vīrietis var izdarīt vairāk?",
+     "what": "Jautājums, uz kuru visi jau zina atbildi.",
+     "effect": "Vīriem zālē klusībā jāatbild, un atbilde ir „nē”. Viņai nav vajadzīga teorija par vienlīdzību. Pietiek ar apartu lauku."
+    },
+    {
+     "name": "Salīdzinājums",
+     "line": "Es varu nest tikpat daudz kā jebkurš vīrietis un arī ēst tikpat daudz, ja vien dabūju",
+     "what": "Vienu mēro ar otru, punktu pa punktam.",
+     "effect": "Vārdi „kā jebkurš vīrietis” atgriežas kā svari, uz kuriem viņa liek vienu atsvaru pēc otra. Tad ar smaidu iezogas izsalkums: strādājusi viņa kā vīrietis, bet barota tā netika."
+    },
+    {
+     "name": "Metonīmija",
+     "line": "Es esmu sieviešu tiesības",
+     "what": "Vienu lietu nosauc ar citas, cieši saistītas lietas vārdu.",
+     "effect": "Viņa nesaka, ka atbalsta sieviešu tiesības: viņa *ir* šīs tiesības, uz savām kājām, visu priekšā. Izteiciens ir savāds, un tieši tāpēc to nevar aizmirst."
+    }
+   ],
+   "after": "Klātesošie atcerējās spēcīgu brīdi, bet ne visi vienus un tos pašus vārdus. Trūta turpināja lasīt lekcijas, aicināja melnādainos karavīrus ziemeļnieku armijā un 1864. gadā satika Linkolnu. Balsstiesības visā valstī amerikānietes ieguva 1920. gadā, trīsdesmit septiņus gadus pēc viņas nāves. Vistuvāk tai dienai ir Robinsona teksts; ==slavenais piedziedājums pievienots 1863. gadā==."
+  },
+  "cicero-catiline": {
+   "before": "Katilina nāk no senas patriciešu dzimtas un slīkst parādos. Viņš kandidēja uz konsula amatu un zaudēja Ciceronam, jaunpienācējam, kura ģimenē neviens nekad nebija ieņēmis augstu amatu. 63. gadā p. m. ē. viņš mēģina vēlreiz, sola atcelt parādus un atkal zaudē.\n\nTad viņš gatavo sacelšanos: Etrūrijā, uz ziemeļiem no Romas, pulcējas karaspēks, bet pilsētā plānoti ugunsgrēki. Senāts konsuliem piešķīris pilnu varu. Tomēr **sodīt pilsoni ar nāvi bez tiesas ir pret likumu**, un Cicerons to zina.",
+   "devices": [
+    {
+     "name": "Apostrofa",
+     "line": "Cik ilgi, Katilina, tu vēl izmantosi mūsu pacietību?",
+     "what": "Runātājs novēršas no klausītājiem, lai uzrunātu vienu cilvēku.",
+     "effect": "Nav ne sveiciena, ne parastās uzrunas „senatori”. Uzbrukums sākas ar pirmo vārdu, un visas galvas pagriežas pret vienu solu."
+    },
+    {
+     "name": "Retorisks jautājums",
+     "line": "Vai tu nejūti, ka tavi plāni ir atklāti?",
+     "what": "Jautājums bez gaidītas atbildes, jo atbilde jau ir skaidra.",
+     "effect": "Viņš tos šauj citu pēc cita, neatstājot pauzi atbildei. Lai ierunātos, Katilinam būtu jāpārtrauc konsuls, bet klusēt nozīmē atzīties."
+    },
+    {
+     "name": "Anafora",
+     "line": "ne nakts sardze Palatīnā, ne pilsētas patruļas, ne tautas bailes",
+     "what": "Katrs virknes posms sākas ar to pašu vārdu.",
+     "effect": "Latīniski tas ir *nihil*, „nekas”, kas atskan sešas reizes. Katrs sitiens atgādina kādu jau veiktu drošības soli: saraksts skan kā pārmetums un reizē brīdina, ka pilsēta tiek sargāta."
+    },
+    {
+     "name": "Eksklamācija",
+     "line": "Ak laiki, ak tikumi!",
+     "what": "Spriedumu pārtrauc sašutuma sauciens.",
+     "effect": "*O tempora, o mores!* Īstais kauns nav viens noziedznieks, bet laikmets, kas ļauj viņam te sēdēt. Arī senatori, kas vilcinājās rīkoties, saņem savu daļu vainas."
+    }
+   ],
+   "after": "Katilina mēģināja atbildēt, viņu pārkliedza, un tajā pašā naktī viņš aizbrauca. Decembrī Cicerons bez tiesas lika nožņaugt piecus viņa līdzzinātājus. Viņu godināja kā tēvzemes tēvu, bet piecus gadus vēlāk **tieši šo nāvessodu dēļ izraidīja trimdā**. Runu viņš publicēja 60. gadā p. m. ē., visticamāk, noslīpētu. Kopš tā laika to lasa skolās, un ==„O tempora, o mores” vēl šodien saka ar smaidu, žēlojoties par mūsdienām==."
+  },
+  "hugo-misere": {
+   "before": "1848. gada februārī revolūcija padzina karali, un jaunā republika solīja darbu visiem. Jūnijā, kad slēdza valsts darbnīcas, kas strādniekus uzturēja, Parīze sacēlās, un armija nogalināja tūkstošiem cilvēku. Gadu vēlāk sapulcē valda konservatīvie, kas nabadzību uzskata par likteni un ikvienu, kas to piemin, par nemiera cēlāju.\n\nIgo ir ievēlēts viņu pusē. Todien viņš runā **pret savu nometni**.",
+   "devices": [
+    {
+     "name": "Koncesija (piekāpšanās)",
+     "line": "es nepiederu pie tiem, kas tic, ka šajā pasaulē var izskaust ciešanas",
+     "what": "Vispirms pretiniekam kaut ko atzīst, lai pēc tam varētu doties uz priekšu.",
+     "effect": "Labējie gaida sapņotāju. Atzīdams, ka ciešanas nekad neizzudīs, viņš atņem tiem labāko argumentu, **pirms kāds paspēj to izmantot**."
+    },
+    {
+     "name": "Antitēze",
+     "line": "ciešanas ir dievišķs likums […] postu var iznīcināt",
+     "what": "Divas domas nostāda aci pret aci, lai viena izceltu otru.",
+     "effect": "Ciešanas nāk no Dieva, posts nāk no cilvēkiem. Visa runa dzīvo spraugā starp diviem vārdiem, ko visi jauca."
+    },
+    {
+     "name": "Korekcija",
+     "line": "es nesaku: samazināt, mazināt, ierobežot, norobežot; es saku: iznīcināt",
+     "what": "Izmēģina vairākus vārdus un tos atmet, lai pareizais trāpītu stiprāk.",
+     "effect": "Viņš nosauc visus pussoļus, par kuriem kolēģi varētu balsot, un citu pēc cita izmet. Pēc četriem bailīgiem vārdiem „iznīcināt” krīt kā āmurs."
+    },
+    {
+     "name": "Analoģija",
+     "line": "posts var pazust, kā ir pazudusi lepra",
+     "what": "Vienu lietu paskaidro ar līdzību citai, ko klausītāji jau pazīst.",
+     "effect": "Arī lepru reiz uzskatīja par mūžīgu un debesu sūtītu, un Francijā tā izzuda. Ja var beigties miesas slimība, kāpēc lai nebeigtos sabiedrības slimība?"
+    }
+   ],
+   "after": "Labējie kliedz, kreisie aplaudē, un Igo no vecajiem sabiedrotajiem attālinās uz visiem laikiem. Pēc diviem gadiem viņš pretojas Luija Napoleona Bonaparta apvērsumam un dodas trimdā, kas ilgst deviņpadsmit gadus. Tur, Gērnsijas salā, viņš pabeidz romānu, kas šo runu aiznes tālāk: ==„Nožēlojamie”, 1862. gads==."
+  },
+  "danton-audace": {
+   "before": "1792. gada aprīlī Francija pieteica karu Austrijai, un viss gāja greizi: liela daļa virsnieku bija muižnieki un aizbēga uz ārzemēm. Jūlijā prūšu karaspēka vadītājs Braunšveigas hercogs draudēja iznīcināt Parīzi, ja kaut kas notiks ar karaļa ģimeni. Parīzieši 10. augustā atbildēja, ieņemot karaļa pili.\n\nLuijs XVI ir gūsteknis, un īsti nevalda neviens. Iekšlietu ministrs grib pārcelties uz Luāru. Dantons, liela auguma vīrs ar rētainu seju un varenu balsi, saskaņā ar vēlākiem stāstiem **ataicinājis uz Parīzi savu māti un bērnus**, lai parādītu, ka paliek.",
+   "devices": [
+    {
+     "name": "Gradācija",
+     "line": "drosmi, vēl drosmi, vienmēr drosmi",
+     "what": "Vārdus sakārto tā, ka katrs solis sniedzas tālāk par iepriekšējo.",
+     "effect": "Nobijusies zāle dabū ritmu, kurā soļot. Vārds ir viens un tas pats deputātiem, brīvprātīgajiem un viņam pašam: vajadzīgs nav plāns, bet noskaņojums."
+    },
+    {
+     "name": "Atkārtojums",
+     "line": "de l'audace, encore de l'audace, toujours de l'audace",
+     "what": "Apzināti vēlreiz pasaka to pašu vārdu.",
+     "effect": "Franču vārds ir īss, atvērts un viegli izkliedzams, ar šņācošu galu. Trīsreiz pateikts skaļākajā balsī visā sapulcē, tas nav jāskaidro, un to uz ielas var nodot tālāk."
+    },
+    {
+     "name": "Korekcija",
+     "line": "nav trauksmes signāls; tas aicina uzbrukt tēvzemes ienaidniekiem",
+     "what": "Noraida vienu nozīmi, lai uzspiestu citu.",
+     "effect": "Zvans skanēs tik un tā, un cilvēki drebēs. Viņš jau iepriekš izlemj, ko tie dzirdēs: nevis „slēpies”, bet „uzbrūc”. Bailes maina virzienu."
+    }
+   ],
+   "after": "Sapulce nobalsoja par to, ko viņš lūdza: katram pilsonim jādienē vai jāatdod savs ierocis. Prūšus 20. septembrī apturēja pie Valmī, un drīz pēc tam pasludināja republiku. Dantons neko nedarīja, lai apturētu slaktiņus cietumos, un to viņam pārmet līdz šai dienai. 1794. gada aprīlī revolūcija viņu nosūtīja uz giljotīnu; stāsta, ka viņš ==lūdzis bendi parādīt tautai viņa galvu==. Runas teksts nāk no laikraksta atreferējuma."
+  },
+  "elizabeth-tilbury": {
+   "before": "Spānijas karalis Filips II reiz bija precējies ar Elizabetes pusmāsu un nesa Anglijas karaļa titulu. Tagad viņš grib valsti atgriezt katoļu baznīcā. 1587. gada februārī Elizabete lika nocirst galvu savai sāncensei katolietei Marijai Stjuartei, un Filips izšķīrās.\n\nAnglijai nav pastāvīgas armijas. Vīri Tilberijā ir zemnieki un amatnieki, slikti apbruņoti, daži nav pat saņēmuši algu. Padomnieki baidās, ka **kāds no viņiem varētu būt uzpirkts karalieni nošaut**, un lūdz viņu nestaigāt karavīru vidū.",
+   "devices": [
+    {
+     "name": "Prolepse",
+     "line": "Es zinu, ka man ir tikai vājas un trauslas sievietes miesa",
+     "what": "Runātājs pats pasaka klausītāju iebildumu, pirms to dara citi.",
+     "effect": "Vārdi ir skarbāki par jebko, ko uzdrošinātos kāds karavīrs. Kad tos pateikusi pati karaliene, pie nometnes ugunskuriem vairs nav ko čukstēt."
+    },
+    {
+     "name": "Antitēze",
+     "line": "vājas un trauslas sievietes miesa; bet man ir karaļa sirds un spars",
+     "what": "Divas pretējas domas liktas divās līdzīgās pusēs.",
+     "effect": "Miesa pret sirdi, sieviete pret karali. Pirmā puse ir tas, ko viņi redz, otrā ir tas, kam jātic, un mazais „bet” teikumu apgriež."
+    },
+    {
+     "name": "Sinekdoha",
+     "line": "karaļa sirds un spars",
+     "what": "Visu cilvēku nosauc ar kādu viņa daļu.",
+     "effect": "Oriģinālā karalis sarucis līdz diviem orgāniem, kuros, kā toreiz domāja, mīt drosme. Ja viņai ir tie, viņai ir viss, kas karalī svarīgs. Pārējais ir tikai apģērbs."
+    },
+    {
+     "name": "Uzskaitījums",
+     "line": "par savu Dievu, par savu valsti, par savu tautu, savu godu un savas asinis",
+     "what": "Loceklis pievienots loceklim, lai summa augtu.",
+     "effect": "Saraksts nokāpj no debesīm uz zemi, no Dieva līdz viņas pašas asinīm „pīšļos”. Karaliene piedāvā mirt tajos pašos dubļos, kur viņi, un kārtu atšķirība pazūd."
+    }
+   ],
+   "after": "Nometni izformēja pēc dažām dienām, un tūkstošiem jūrnieku, kas bija glābuši valsti, ostās nomira no slimībām, daudzi bez algas. Elizabete valdīja līdz 1603. gadam. Vārdus iespieda tikai 1654. gadā pēc kapelāna Leonela Šārpa vēstules. Daudzi vēsturnieki domā, ka tie ir tuvi teiktajam, bet ==nav neviena tajā dienā veikta pieraksta==."
+  },
+  "douglass-fourth": {
+   "before": "Lasīt Duglass iemācījās slepus, pret saimnieka gribu. Kad viņš 1845. gadā publicēja savu dzīvesstāstu, viņš nosauca bijušo saimnieku vārdā un bija spiests doties uz Lielbritāniju, lai viņu nesagūstītu. Tur draugi viņam nopirka brīvību par 711 dolāriem.\n\n1852. gada pavasarī „Krusttēva Toma būda”, romāns par verdzību, tiek pirkts nebijušā ātrumā. Tuvojas vēlēšanas, un **abas lielās partijas ir solījušas verdzību neaiztikt**.",
+   "devices": [
+    {
+     "name": "Antitēze",
+     "line": "jūsu daudzinātā brīvība — bezdievīga patvaļa",
+     "what": "Divas pretējas domas nostādītas aci pret aci.",
+     "effect": "Katram skaistajam svētku vārdam seko tā otrā puse, kā apgriežot monētu. Klausītāji dzird paši savus vārdus atgriežamies pārvērstus."
+    },
+    {
+     "name": "Anafora",
+     "line": "jūsu nacionālā diženība — uzpūsta iedomība; jūsu gaviles ir tukšas un bezsirdīgas",
+     "what": "Katrs virknes posms sākas ar to pašu vārdu.",
+     "effect": "„Jūsu” atkārtojas atkal un atkal. Viņš nevienu nelamā, tikai visu atdod īpašniekam. Katrs „jūsu” aizved viņu soli tālāk no svētkiem."
+    },
+    {
+     "name": "Uzkrāšana",
+     "line": "tikai skaļas frāzes, krāpšana, viltus, bezdievība un liekulība",
+     "what": "Bez pauzes sakrauti vienas saimes vārdi.",
+     "effect": "Pieci lietvārdi krīt aizvien ātrāk, gluži kā sprediķī pret grēku. Kad pienāk „liekulība”, uz apsūdzēto sola jau sēž baznīcas, kas verdzību aizstāv."
+    },
+    {
+     "name": "Jautājums un atbilde",
+     "line": "Kas Amerikas vergam ir jūsu Ceturtais jūlijs? Es atbildu",
+     "what": "Jautājumu uzdod, lai uz to pats atbildētu.",
+     "effect": "Ilgi viņš ir slavējis valsts dibinātājus, un zāle jūtas ērti. Jautājums zem kājām atver lūku. Neviens nepaspēj atbildēt pirms viņa."
+    }
+   ],
+   "after": "Zāle ilgi aplaudēja, un turpat uz vietas pasūtīja simtiem eksemplāru. Pilsoņu kara laikā Duglass aicināja armijā melnādainos karavīrus, arī divus savus dēlus, un ar Linkolnu strīdējās aci pret aci. Viņš nomira 1895. gadā, slavens, savā mājā kalnā pie Vašingtonas. Katru jūliju cilvēki ==šo runu publiski lasa priekšā==, un to darījuši arī viņa pēcteči."
+  },
+  "jaures-jeunesse": {
+   "before": "Šis dienvidnieks no Tarnas kā labākais izturēja iestājeksāmenu Francijas prasīgākajā augstskolā. Viņš aizstāvēja streikojošos kalnračus Karmo, netālu no Albī, un 1898. gadā zaudēja deputāta vietu, daļēji tāpēc, ka bija nostājies kapteiņa Dreifusa pusē.\n\nKopš 1902. gada viņš atkal ir parlamentā un ir Deputātu palātas viceprezidents. Nacionālistu prese viņu sauc par nodevēju, jo viņš uzdrošinās cerēt uz **mieru ar Vāciju**.",
+   "devices": [
+    {
+     "name": "Anafora",
+     "line": "Drosme ir mīlēt dzīvi […] Drosme ir meklēt patiesību un to pateikt",
+     "what": "Vairāki teikumi sākas ar tiem pašiem vārdiem.",
+     "effect": "Viņš te bija skolotājs, un atkārtojums darbojas kā diktāts: zēni to varētu pierakstīt. Vārds „drosme”, ko parasti taupa karavīriem, klusi dabū jaunu saimnieku."
+    },
+    {
+     "name": "Antitēze",
+     "line": "iet pretī ideālam un saprast īstenību",
+     "what": "Divas pretējas domas noliktas blakus.",
+     "effect": "Sapņotājs paturētu pirmo pusi, ciniķis otro. Viņš skolēniem lūdz turēt abas reizē, un tā ir grūtākā daļa."
+    },
+    {
+     "name": "Personifikācija",
+     "line": "triumfējošo, garāmejošo melu likumam",
+     "what": "Lietai vai idejai piešķir dzīvas būtnes izturēšanos.",
+     "effect": "Meli iet garām triumfā kā uzvarētājs parādes priekšgalā, un pūlis klanās. Klātesošie domā par viltotajiem papīriem, ar kuriem notiesāja Dreifusu. Viņš nevienu nesauc vārdā."
+    },
+    {
+     "name": "Trīsdaļīgs ritms",
+     "line": "ar savu dvēseli, savu muti un savām rokām",
+     "what": "Izteiciens veidots trijos līdzīgos sitienos.",
+     "effect": "Vispirms tas, ko domājam, tad tas, ko sakām, beigās tas, kam aplaudējam. Trijos soļos viņš parāda, kā krietns cilvēks galu galā gavilē kopā ar pūli."
+    }
+   ],
+   "after": "Vietējā prese bija dalīta, un nacionālisti ņirgājās. Nākamajā gadā Žoress nodibināja laikrakstu *L'Humanité*. Viņa slepkavu Raulu Vilēnu 1919. gadā attaisnoja, un tiesas izdevumus piesprieda segt Žoresa atraitnei. 1924. gadā viņa zārku pārveda uz Panteonu, un to pavadīja Karmo kalnrači. ==Reta ir Francijas pilsēta, kurā nav ielas vai skolas ar viņa vārdu.=="
+  },
+  "joseph-surrender": {
+   "before": "1855. gada līgums nepersiem atstāja lielāko daļu viņu zemes. Tad tur atrada zeltu, un 1863. gadā jauns līgums atņēma deviņas desmitdaļas. Džozefa tēvs atteicās to parakstīt un uz nāves gultas lika dēlam apsolīt, ka viņš ieleju nekad nepārdos.\n\n1877. gada maijā ģenerālis Hovards pēdējām grupām dod trīsdesmit dienas, lai aizietu. Daži jauni, bēdu pārņemti vīri nogalina kolonistus, un atnāk armija. Ceļā nepersi to vairākkārt sakauj, bet pie Bigholas rītausmā **karavīri šauj uz teltīm, kur cilvēki guļ**.",
+   "devices": [
+    {
+     "name": "Paratakse",
+     "line": "Es esmu noguris no cīņas. Mūsu virsaiši ir nogalināti; Lukingglass ir miris",
+     "what": "Īsi teikumi nolikti blakus bez saistītājvārdiem.",
+     "effect": "Fakti krīt cits pēc cita kā akmeņi ūdenī. Nav ne žēlabu, ne apsūdzības: virsnieki, kas klausās, apsūdzību var pielikt paši."
+    },
+    {
+     "name": "Epifora",
+     "line": "Lukingglass ir miris, Tuhulhulsote ir miris. Visi vecie ir miruši",
+     "what": "Vairāki posmi pēc kārtas beidzas ar vienu un to pašu vārdu.",
+     "effect": "„Ir miris” aizver katru posmu kā durvis. Viņš min vārdus, nevis skaitļus. Karavīriem tie bija mērķi, viņa mutē tie kļūst par cilvēkiem."
+    },
+    {
+     "name": "Kāpums uz mazāko",
+     "line": "mazie bērni salst nost",
+     "what": "Pēdējā vietā noliek to, kas sver visvairāk.",
+     "effect": "Virsaiši, vecie, jaunie un tad bērni. Varas ziņā saraksts iet lejup, sāpju ziņā augšup. Pēc tam neviens vairs nevar runāt par godu un karogiem."
+    },
+    {
+     "name": "Svinīgs solījums",
+     "line": "No vietas, kur tagad stāv saule, es vairs nekad necīnīšos",
+     "what": "Runātājs sevi publiski saista ar vārdiem, ko atpakaļ vairs neņem.",
+     "effect": "Viņš zvēr pie saules, ko redz visi. Angļu izteiciens *no more forever* ir savāds, un šis savādums to ir paturējis dzīvu."
+    }
+   ],
+   "after": "Džozefam bija solīts, ka viņa ļaudis atgriezīsies mājās. Viņus aizsūtīja uz Kanzasu, tad uz tagadējo Oklahomu, un daudzi nomira no slimībām. 1879. gadā viņš Vašingtonā aizstāvēja savu tautu politiķu priekšā, un viņam aplaudēja. 1885. gadā izdzīvojušie drīkstēja atgriezties ziemeļrietumos, bet ne Valovas ielejā. Viņš nomira 1904. gadā; stāsta, ka ārsts par cēloni nosaucis ==salauztu sirdi==."
+  },
+  "antony-caesar": {
+   "before": "1599. gadā Temzas dienvidu krastā nupat atvērts teātris „Globuss”. Karalienei Elizabetei ir sešdesmit pieci gadi, bērnu viņai nav, un mantinieku viņa nenosauc; par to pat runāt ir bīstami. Tāpēc luga par valdnieka slepkavību un haosu pēc tās nav gluži par Romu vien.\n\nStāstu Šekspīrs ņem no Plūtarha, kas bija pieejams angļu tulkojumā. Plūtarhs saka tikai to, ka Antonijs pūli aizkustināja un parādīja asiņaino togu. **Vārdi viņam jāizdomā pašam.**",
+   "devices": [
+    {
+     "name": "Trīskārša uzruna",
+     "line": "Draugi, romieši, tautieši",
+     "what": "Trīs uzrunas pēc kārtas.",
+     "effect": "Angliski vārdi *friends, Romans, countrymen* kļūst aizvien garāki: viena, divas, trīs zilbes. Bruts bija sācis ar „romieši”. Antonijs priekšgalā liek „draugi”, un pūlis ir viņa pusē, pirms viņš vispār kaut ko pateicis."
+    },
+    {
+     "name": "Ironija",
+     "line": "Jo Bruts ir godavīrs",
+     "what": "Saka vienu un ļauj saprast pretējo.",
+     "effect": "Viņš solīja neuzbrukt un arī neuzbrūk. Uzslava, vienmēr tā pati, atgriežas pēc katra fakta, kas to atspēko, līdz vārds „godavīrs” ir sapuvis."
+    },
+    {
+     "name": "Antitēze",
+     "line": "Ļaunums, ko cilvēks dara, dzīvo ilgāk par viņu; labais bieži vien ar kauliem kapā guļ",
+     "what": "Divas pretējas domas divās līdzīgās rindās.",
+     "effect": "Viņš izliekas samierinājies, ka Cēzaru atcerēsies ar viņa kļūdām. Pūlis grib būt taisnīgs un tūlīt sāk meklēt labo, ko tūdaļ apraks."
+    },
+    {
+     "name": "Noliegums",
+     "line": "es nāku Cēzaru glabāt, nevis slavēt",
+     "what": "Paziņo, ka nedarīs to, ko tūlīt darīs.",
+     "effect": "Sazvērnieki, kas klausās, nomierinās. Pēc tam viņš Cēzaru slavē bez pārtraukuma, un neviens nevar pateikt, kad viņš to sācis."
+    }
+   ],
+   "after": "Lugā pūlis skrien pa ielām, dedzina namus un saplosa nevainīgu dzejnieku tikai tāpēc, ka viņam ir tāds pats vārds kā vienam no slepkavām. Vēsturē sazvērniekiem bija jābēg, un Bruts divus gadus vēlāk nomira pie Filipiem. Šveiciešu ceļotājs Tomass Platers 1599. gada septembrī Londonā redzēja lugu par Cēzaru, ļoti iespējams, tieši šo. To ==joprojām māca kā manipulācijas paraugstundu==."
+  },
+  "pericles-funeral": {
+   "before": "Perikls zina, ka uz sauszemes Sparta ir stiprāka. Tāpēc visus lauku iedzīvotājus viņš ir ievedis aiz pilsētas mūriem un tīrumus atstājis ienaidniekam. No mūriem zemnieki ir noskatījušies, kā spartieši izcērt viņu vīnogulājus un dedzina viņu mājas.\n\nĢimenes guļ tempļos un torņos. **Daudzi grib vai nu cīnīties, vai slēgt mieru, un vaino viņu.** Gadiem ilgi viņu ievēlē atkal un atkal, bet nekas nesaka, ka tā būs arī nākamreiz.",
+   "devices": [
+    {
+     "name": "Antitēze",
+     "line": "to pārvalda nevis nedaudzu, bet daudzu labā",
+     "what": "Divi pretstati nolikti abās pusēs vārdiem „nevis… bet”.",
+     "effect": "Nedaudzie ir Sparta, kur valda šaurs loks. Nenosaucis ienaidnieku, viņš savu pilsētu nosaka kā tā pretmetu un sērotājiem dod pusi, ar kuru lepoties."
+    },
+    {
+     "name": "Hiperbola",
+     "line": "slavenu vīru kaps ir visa zeme",
+     "what": "Patiesību izstiepj, lai varētu sajust tās mērogu.",
+     "effect": "Ģimenes stāv dažu ciprešu šķirstu priekšā. Vienā rindā kapsētas mūris pazūd, un kaps kļūst tik plašs kā pasaule."
+    },
+    {
+     "name": "Salīdzinājums",
+     "line": "mēs drīzāk esam paraugs citiem nekā viņu atdarinātāji",
+     "what": "Sevi noliek blakus citiem, lai spriestu.",
+     "effect": "Pat sērotāji mazliet iztaisno muguru. Viņš karu pasniedz kā kaut kā vienreizēja aizstāvēšanu, un glaimi dara savu darbu."
+    }
+   ],
+   "after": "Nākamajā vasarā pārpildītajā pilsētā ienāca mēris un nogalināja varbūt ceturto daļu iedzīvotāju, arī abus Perikla dēlus. Atēnieši viņam uzlika naudassodu, pēc tam pasauca atpakaļ; 429. gadā p. m. ē. slimība paņēma arī viņu. 404. gadā Atēnas padevās. Getisbergā 1863. gadā Edvards Everets sāka tieši ar šīm bērēm. Pirmā pasaules kara laikā ==rindas no runas bija lasāmas Londonas autobusos==. Mums ir tikai Tūkidida versija."
+  },
+  "socrates-apology": {
+   "before": "404. gadā p. m. ē. Atēnas zaudēja ilgo karu ar Spartu. Uzvarētāji pie varas iecēla trīsdesmit vīrus, kas dažos mēnešos nogalināja ap 1500 pilsoņu, un viņu vadonis Kritijs reiz bija Sokrata pavadonis. Demokrātija ir atgriezusies, un amnestija aizliedz tiesāt par tiem notikumiem.\n\nTāpēc apsūdzība runā tikai par dieviem un jaunatni. Turklāt komēdija jau gadu desmitiem izsmej baskājaino vīru, kas uz ielas aptur garāmgājējus. **Daudzi tiesneši par viņu smējušies jau kopš bērnības.**",
+   "devices": [
+    {
+     "name": "Paradokss",
+     "line": "ko nezinu, par to arī nedomāju, ka zinu",
+     "what": "Apgalvojums, kas šokē veselo saprātu un izrādās patiess.",
+     "effect": "Gudrākais būtu tas, kurš zina, kur beidzas viņa zināšanas. Tiesnešiem tā ir mācība, ko viņi nav lūguši."
+    },
+    {
+     "name": "Ironija",
+     "line": "Liekas, ka es tomēr tieši šajā mazajā ziņā esmu gudrāks par viņu",
+     "what": "Izliekas sakām maz, lai klausītājs pats izmērītu, cik daudz ir domāts.",
+     "effect": "„Liekas”, „mazajā ziņā”: viņš pats sevi samazina. Bet aiz pieticīgajiem vārdiem ietekmīgs politiķis izrādījies mazāk gudrs par vīru bez apaviem."
+    },
+    {
+     "name": "Sentence",
+     "line": "Dzīvi bez pārbaudīšanas cilvēkam nav vērts dzīvot",
+     "what": "Vispārīga patiesība vienā īsā teikumā.",
+     "effect": "Sokrats iztēlojas piedāvājumu: apklusti un dzīvo. Atbilde ietilpst vienā rindā. Pārstāt jautāt viņam nozīmētu vairs nebūt cilvēkam."
+    }
+   ],
+   "after": "Draugi sarūpēja bēgšanu; viņš atteicās, jo visu mūžu bija klausījis pilsētas likumiem. Pēc mēneša cietumā viņš izdzēra suņstobra indi, līdz pēdējam runādams ar draugiem par dvēseli. Platons, kam bija ap divdesmit astoņiem gadiem, atteicās no politikas un visu mūžu lika Sokratam runāt savos dialogos. Vēlāk stāstīja, ka atēnieši to nožēlojuši. ==Filozofija savu stāstu joprojām bieži sāk ar šo dienu.=="
+  },
+  "hortensia-forum": {
+   "before": "43. gada p. m. ē. novembrī trīs vīri savu savienību padarīja oficiālu, un Forumā parādījās saraksti. Vārds uz baltas tāfeles nozīmēja, ka cilvēku drīkst nogalināt ikviens un par to saņemt atlīdzību, bet viņa māja pāriet valstij. Pēc Apiāna, sarakstos nonāca ap trīs simti senatoru, un viens no pirmajiem mira Cicerons.\n\nTaču mirušo mājas pirkt uzdrošinās retais, un nauda nenāk. **Karavīri gaida algu.** Paliek atraitnes un meitas.",
+   "devices": [
+    {
+     "name": "Dilemma",
+     "line": "Ja sievietes ir vainīgas, lai triumviri viņas pasludina ārpus likuma tāpat kā viņu vīrus. Ja viņas nav vainīgas, viņas nedrīkst sodīt",
+     "what": "Pretiniekam atstāj divas izejas, un abas ir aizsprostotas.",
+     "effect": "Lai atbildētu, triumviriem vai nu jānosauc vecas kundzes par valsts ienaidniecēm, vai jāatzīst, ka viņi aplaupa nevainīgas. Pūlis redz aizveramies abas durvis."
+    },
+    {
+     "name": "Retorisks jautājums",
+     "line": "Kāpēc lai mēs maksātu nodokļus, ja mums nav daļas ne godos",
+     "what": "Jautājums, kurā jau ir atbilde.",
+     "effect": "Lūgumraksts lūgtu žēlastību. Jautājums prasa pamatojumu, un varenākajiem Romas vīriem publiski nav, ko teikt."
+    },
+    {
+     "name": "Uzskaitījums",
+     "line": "ne godos, ne karaspēka vadībā, ne valsts lietās",
+     "what": "Veseluma daļas nosauc citu pēc citas.",
+     "effect": "Viņa uzskaita visu, kas sievietēm ir slēgts. Katrs vārds ir aizcirstas durvis, un kara rēķins pēkšņi izskatās absurds."
+    }
+   ],
+   "after": "42. gada oktobrī triumviru karaspēks pie Filipiem sakāva Brutu un Kasiju. Tad viņi vērsās cits pret citu, un Oktaviāns, beidzot viens, kļuva par imperatoru Augustu. Nākamā gadsimta rakstnieks teica, ka meitā atkal elpojis viņas tēvs. Ap 1361. gadu Bokačo viņai veltīja nodaļu grāmatā par slavenām sievietēm, un ==tā viņa nonāca pie šīs lapas gleznotāja==."
+  },
+  "tariq-sea": {
+   "before": "Mazāk nekā astoņdesmit gados arābu lielvalsts izpletusies no Arābijas līdz Atlantijas okeānam. Pāri ūdenim ir vestgotu karaliste; šī ģermāņu tauta Spānijā valda kopš Rietumromas sabrukuma. Ap 710. gadu karalis nomirst, troni ieņem Roderihs, un daļa dižciltīgo viņu neatzīst.\n\nKad Tāriks izkāpj krastā, Roderihs esot tālu ziemeļos un karojot ar baskiem. **Ar sašķeltu karaspēku viņš steidzas uz dienvidiem.** Tārikam aiz muguras ir šaurums, un papildspēki ir tālu.",
+   "devices": [
+    {
+     "name": "Retorisks jautājums",
+     "line": "Ak ļaudis, kur lai bēg?",
+     "what": "Jautājums, uz kuru nav iespējama atbilde.",
+     "effect": "Katrs vīrs meklē izeju un neatrod. Karavadonim nav jāsaka, ka atkāpties nevar: viņi to nupat ir atklājuši paši."
+    },
+    {
+     "name": "Paralēlisms",
+     "line": "Jūra ir aiz jums, un ienaidnieks ir jūsu priekšā",
+     "what": "To pašu uzbūvi atkārto ar citiem vārdiem.",
+     "effect": "Teikums ir uzbūvēts kā slazds: no vienas puses ūdens, no otras vīri. Arābu valodā abas puses sasaucas un atbild viena otrai. Gandrīz var redzēt šauro smilšu strēli."
+    },
+    {
+     "name": "Zvērests",
+     "line": "zvēru pie Dieva, jums nav palicis nekas cits kā stingrība un izturība",
+     "what": "Dievu piesauc par liecinieku teiktajam.",
+     "effect": "Pēc divām aizvērtām durvīm viņš atver vienīgās, kas palikušas. Tās ved uz priekšu, un aiz tām ir īpašība, nevis vieta: turēties."
+    }
+   ],
+   "after": "Dažos gados iekaroja lielāko daļu pussalas. Tārika priekšnieks Mūsa steidzās viņam pakaļ, kā stāsta, skaudīgs par panākumiem. Abus atsauca uz Damasku, un Tāriks no vēstures pazūd. Musulmaņu vara Spānijā beidzās līdz ar Granadas krišanu 1492. gadā, un no tās mums palika Kordovas mošeja un Alhambra. ==Paaudžu paaudzēm arābu skolēni šīs rindas mācījušies no galvas==, lai kas tās būtu sarakstījis."
+  },
+  "luther-worms": {
+   "before": "Viss sākās 1517. gadā ar protestu pret indulgencēm, apliecībām, ko baznīca pārdeva un kam vajadzēja saīsināt sodu par grēkiem pēc nāves. Iespiedmašīnas protestu dažās nedēļās iznēsāja pa visu Vāciju. 1520. gada jūnijā pāvests Luteram deva sešdesmit dienas, lai pakļautos; decembrī viņš pāvesta bullu studentu acu priekšā iemeta ugunī.\n\nCeļš uz Vormsu ir triumfs, un katrā pieturā sanāk pūlis. **Ķeizara ļaudis no viņa grib vienu vienīgu vārdu: *revoco*, es atsaucu.**",
+   "devices": [
+    {
+     "name": "Dalīšana",
+     "line": "visas grāmatas nav viena veida",
+     "what": "Jautājumu sadala daļās, lai uz katru atbildētu atsevišķi.",
+     "effect": "Viņam prasīja „jā” vai „nē”. Tiesu viņš pārvērš par lekciju: lai viņu notiesātu, sapulcei grāmatas būtu jāatver un jāapspriež kaudzi pēc kaudzes."
+    },
+    {
+     "name": "Metafora",
+     "line": "esmu Dieva vārda gūstā",
+     "what": "Par vienu lietu runā tā, it kā tā būtu cita.",
+     "effect": "Apsūdzētais zālē saka, ka jau ir gūsteknis, un viņa kungs ir lielāks par ķeizaru. Neviens zemes tiesnesis nevar viņu ne atbrīvot, ne noturēt."
+    },
+    {
+     "name": "Dubultojums",
+     "line": "es nevaru un negribu neko atsaukt",
+     "what": "Divus tuvus vārdus savieno, lai tie stiprinātu viens otru.",
+     "effect": "„Nevaru” viens pats skanētu pēc vājuma, „negribu” pēc lepnības. Kopā tie neatstāj ne spraugas kompromisam."
+    },
+    {
+     "name": "Nosacījums",
+     "line": "Ja mani nepārliecina Rakstu liecības vai skaidri prāta pamatojumi",
+     "what": "Piekrīt piekāpties, bet tikai ar paša izvirzītiem noteikumiem.",
+     "effect": "Viņš izklausās atvērts: pārlieciniet mani. Taču tiesnešus viņš izraudzījies pats, Bībeli un prātu, un izlaidis abus, kas sēž zālē: baznīcu un impēriju."
+    }
+   ],
+   "after": "Jaunais ķeizars nākamajā dienā paziņoja, ka viens mūks nevar būt gudrāks par tūkstoš gadiem kristietības. Lutera Jaunā Derība 1522. gada septembrī dažās nedēļās izgāja ap trīs tūkstošos eksemplāru un palīdzēja veidot jauno vācu rakstu valodu. Rietumu kristietība sašķēlās, un reliģiskie kari Eiropu plosīja vairāk nekā gadsimtu. ==Tiesības sekot savai sirdsapziņai bieži izved no šīs zāles==, kaut Luters tās neatzina visiem."
+  },
+  "vieira-fish": {
+   "before": "Lisabonā Vieira bija karaļa iemīļots sludinātājs un viņa slepenais sūtnis Parīzē un Hāgā, un ienaidniekus viņš ieguva ik uz soļa. Uz Maraņonu viņš devās 1652. gada beigās kā misionārs. Tur ekspedīcijas brauc augšup pa upēm un ved atpakaļ važās kaltus pirmiedzīvotājus, aizbildinoties, ka „izpērk” viņus no ienaidniekiem.\n\nPirmajā gavēnī viņš kolonistiem no kanceles pateica, ka tie dzīvo nāves grēkā. Viņi solīja laboties. **Nekas nemainījās.**",
+   "devices": [
+    {
+     "name": "Alegorija",
+     "line": "lielie ēd mazos",
+     "what": "Vienu tēlu tur no sākuma līdz galam, un katram sīkumam ir otra nozīme.",
+     "effect": "Sākumā kolonisti drīkst smieties, jo runa taču ir par zivīm. Tad katrs pazīst kaimiņu un beigās pats sevi. Iebilst nozīmētu atzīties."
+    },
+    {
+     "name": "Apostrofa",
+     "line": "Pirmais, kas mani jūsos, zivis, sarūgtina",
+     "what": "Uzrunā kādu, kura nav klāt vai kurš nevar atbildēt.",
+     "effect": "„Jūs” viņš saka zivīm un skatās uz soliem. Tur sēdošie kļūst par lieciniekiem rājienam, kas domāts viņiem, un ir zaudējuši tiesības atbildēt."
+    },
+    {
+     "name": "Gradācija",
+     "line": "Tas ir liels apkaunojums, bet apstākļi to dara vēl lielāku",
+     "what": "Soli pa solim kāpj uz spēcīgāko vietu.",
+     "effect": "Viņš ļauj domāt, ka ļaunākais jau dzirdēts, un uzkāpj vēl vienu pakāpienu. Vārds „apkaunojums” sagatavo ausi patiesībai par sabiedrību: lielie un mazie."
+    },
+    {
+     "name": "Metafora",
+     "line": "Jūs esat zemes sāls",
+     "what": "Vienu lietu nosauc ar citas, līdzīgas lietas vārdu.",
+     "effect": "Sāls ēdienu pasargā no pūšanas. Ja pilsēta pūst par spīti sludinātājiem, viņš saka, tad vai nu sāls nesāla, vai zeme neļaujas sālīties."
+    }
+   ],
+   "after": "1655. gada likums pirmiedzīvotāju ciemus nodeva jezuītu aizsardzībā, un kolonisti to nekad nepiedeva. Portugālē inkvizīcija Vieiru par viņa pareģojumiem divus gadus turēja cietumā. Viņa līdzcietībai bija robežas: paverdzinātos afrikāņus viņš mierināja, bet ar viņu verdzību samierinājās. Dzejnieks Fernandu Pesoa viņu nosauca par ==portugāļu valodas imperatoru==, un šo sprediķi joprojām lasa skolā."
+  },
+  "henry-liberty": {
+   "before": "1773. gada decembrī Bostonas kolonisti angļu tējas kravu labāk iemeta ostā, nekā maksāja tējas nodokli. Londona ostu slēdza un sūtīja karaspēku. Nākamajā rudenī divpadsmit kolonijas sanāca Filadelfijā un rakstīja karalim, bet gaidītās atbildes nav.\n\nVirdžīnija ir lielākā no tām. Ja tā apbruņosies, sekos pārējās. Par nodevēju Henriju sauca jau pirms desmit gadiem kādas runas dēļ. **Vākt karavīrus bez gubernatora ziņas ir dumpis**, un par dumpi draud karātavas.",
+   "devices": [
+    {
+     "name": "Viltus alternatīva",
+     "line": "dodiet man brīvību vai dodiet man nāvi",
+     "what": "Visu izvēli sašaurina līdz divām iespējām, un vienu no tām neviens negrib.",
+     "effect": "Delegāti bija atnākuši spriest par lūgumrakstu. Dažos vārdos starp brīvu cilvēku un līķi vairs nekā nav. Pat piesardzība sāk ost pēc gļēvuma."
+    },
+    {
+     "name": "Retorisks jautājums",
+     "line": "Vai dzīve ir tik dārga vai miers tik salds, ka tie jāpērk par važu un verdzības cenu?",
+     "what": "Jautājums, uz kuru godam atbilde ir tikai viena.",
+     "effect": "Dzīve un miers: viņš paņem divus labākos mēreno argumentus un tiem piekar cenu zīmi. Tā pateikts, neviens vairs neatzīsies, ka domājis maksāt."
+    },
+    {
+     "name": "Alūzija",
+     "line": "Kungi var saukt: „Miers, miers!”, bet miera nav",
+     "what": "Iepin vārdus no teksta, ko visi pazīst.",
+     "effect": "Tas ir pravietis Jeremija, kas nosoda viltus mierinātājus. Baznīcā, starp ļaudīm, kas Bībeli zina no galvas, mērenie pēkšņi attopas nepareizajā lomā."
+    },
+    {
+     "name": "Pravietiskā tagadne",
+     "line": "Karš patiesībā jau ir sācies!",
+     "what": "Par gaidāmo runā, it kā tas jau būtu noticis.",
+     "effect": "Neviens šāviens vēl nav atskanējis. Pārceldams karu uz tagadni, viņš maina jautājumu: vairs nejautā, vai cīnīties, bet kāpēc mēs te vēl stāvam."
+    }
+   ],
+   "after": "Priekšlikumu pieņēma ar dažu balsu pārsvaru. 1776. gadā Henrijs kļuva par pirmo neatkarīgās Virdžīnijas gubernatoru, un daži zemessargi uz medību krekliem uzšuva „Brīvība vai nāve”. Vēlāk viņš iebilda pret ASV konstitūciju, jo uzskatīja, ka tā valstij dod par daudz varas. Vārdus pārņēma arī tie, par kuriem viņš nebija domājis: ==par savu brīvību tos sauca gan verdzības pretinieki, gan sufražistes==."
+  },
+  "mirabeau-bayonets": {
+   "before": "Karaliste ir bankrotējusi, un maize tik dārga nav bijusi gadu desmitiem. Lai ieviestu jaunus nodokļus, Luijs XVI sasaucis Ģenerālštatus, garīdzniecības, muižniecības un visu pārējo sapulci, kas nebija sanākusi kopš 1614. gada. Sešas nedēļas tā strīdas, kā balsot: pēc kārtām, un tad uzvar priviliģētie, vai pēc galvām, un tad iespējas ir trešajai kārtai.\n\n20. jūnijā deputāti savu zāli atrada aizslēgtu. **Ap Parīzi pulcējas pulki, daudzi no tiem ārzemnieku.**",
+   "devices": [
+    {
+     "name": "Metonīmija",
+     "line": "tikai durkļu spēka priekšā",
+     "what": "Lietu nosauc ar priekšmetu, kas ar to cieši saistīts.",
+     "effect": "Viņš nesaka „armija”, jo tas varētu skanēt godpilni. Viņš nosauc asmeni šautenes galā. Karaļa autoritāte sarūk līdz tēraudam, kas pavērsts pret neapbruņotiem vīriem."
+    },
+    {
+     "name": "Antitēze",
+     "line": "mēs šeit esam pēc tautas gribas un ka mūs no šejienes izraus tikai ar durkļu spēku",
+     "what": "Divas pretējas domas divās teikuma pusēs.",
+     "effect": "Vienā pusē griba, otrā ierocis. Vienā teikumā varas avots ir pārcēlies: tā vairs nenāk no karaļa lejup, tā nāk no nācijas augšup."
+    },
+    {
+     "name": "Pavēle",
+     "line": "Ejiet un sakiet tiem, kas jūs sūtījuši",
+     "what": "Pavēles izteiksme apmaina lomas.",
+     "effect": "Marķīzs atnāca nodot pavēli. Viņš aiziet ar pavēli rokās kā kalps, ko sūta atpakaļ ar ziņu, un to redz simtiem liecinieku."
+    }
+   ],
+   "after": "Kad Luijam XVI paziņoja par atteikumu, viņš esot nopūties: nu ko, lai paliek. Pēc trim nedēļām Parīze ieņēma Bastīliju. Mirabo nomira 1791. gada aprīlī, viņu apraudāja milzīgi pūļi, un viņš bija pirmais, ko apglabāja Panteonā. Tad atrada dokumentus: viņš bija ==slepus saņēmis naudu no karaļa==. 1794. gadā viņa pīšļus no Panteona izvāca."
+  },
+  "robespierre-death-penalty": {
+   "before": "Monarhijas laikā likums nogalināja par ļoti daudziem noziegumiem, un katru citādi pēc kārtas: muižniekam zobens, vienkāršam cilvēkam virve, laupītājam rats, uz kura viņam publiski lauza kaulus. Kalpu varēja pakārt par zādzību no sava kunga.\n\n1764. gadā jauns milānietis Čezāre Bekarija nelielā grāmatā jautāja, ar kādām tiesībām valsts nogalina. To izlasīja visa Eiropa. Tomēr sapulcē **vairums deputātu baidās, ka bez ešafota noziegumiem nebūs robežu**.",
+   "devices": [
+    {
+     "name": "Oksimorons",
+     "line": "juridiskas slepkavības",
+     "what": "Savieno divus vārdus, kas viens otram ir pretrunā.",
+     "effect": "Tiesa par slepkavību soda, un te tā to pastrādā pati. Daudzi deputāti ir juristi, un viņu pašu amats pēkšņi nonāk uz apsūdzēto sola."
+    },
+    {
+     "name": "Antitēze",
+     "line": "Es nāku lūgt nevis dievus, bet likumdevējus",
+     "what": "Divus vārdus pretstata ar „nevis… bet”.",
+     "effect": "Atēnieši varēja tikai lūgties. Vīri viņa priekšā var balsot. Līdzjūtību viņš padara par pienākumu un piemet pārmetuma pieskaņu: jums nav attaisnojuma."
+    },
+    {
+     "name": "Paralēlisms",
+     "line": "Uzvarētāju, kas nogalina sagūstītus ienaidniekus, sauc par barbaru! Pieaugušais, kas nokauj bērnu, kuru varētu atbruņot un sodīt, šķiet briesmonis!",
+     "what": "Atkārto to pašu teikuma uzbūvi, lai satuvinātu divus gadījumus.",
+     "effect": "Divas ainas, divi spriedumi, kurus neviens neapstrīd. Trešais, valsts un tās gūsteknis, pat nav jāizsaka: klausītājs spriedumu jau ir pasludinājis pats."
+    },
+    {
+     "name": "Metafora",
+     "line": "asins likumus",
+     "what": "Vienu lietu apraksta ar citas lietas tēlu.",
+     "effect": "Tintes vietā nāk asinis. Kodekss, ko viņi klusā zālē raksta pantu pēc panta, ir notraipīts, vēl pirms tas iespiests."
+    }
+   ],
+   "after": "Drīz pēc tam sapulce nāvessodu paturēja. Lai tas visiem būtu vienāds, izvēlējās galvas nociršanu, un ierīci, kas saistīta ar daktera Gijotēna vārdu, pirmoreiz lietoja 1792. gada aprīlī. Terora laikā, kurā Robespjēram bija viena no galvenajām lomām, uz nāvi notiesāja gandrīz septiņpadsmit tūkstošus cilvēku. Kad Francija par to strīdējās 1908. un 1981. gadā, ==nāvessoda pretinieki šo runu atcerējās, un katrreiz ar zināmu neērtību==."
+  },
+  "napoleon-fontainebleau": {
+   "before": "1812. gadā Napoleons zaudēja vienu armiju Krievijā; tās kreisais spārns toreiz stāvēja arī pie Rīgas. 1813. gadā viņš zaudēja otru pie Leipcigas. 1814. gada pirmajos mēnešos Šampaņā viņš ar mazu pulku uzvarēja kauju pēc kaujas, bet visur reizē būt nevarēja. Kamēr viņš skatījās citur, sabiedrotie devās uz Parīzi.\n\nFontenblo maršali viņam pateica, ka armija klausīs saviem ģenerāļiem, nevis viņam. Aprīļa naktī **viņš norija indi, ko bija nēsājis līdzi kopš Krievijas; tā bija par vecu, un viņš izdzīvoja**.",
+   "devices": [
+    {
+     "name": "Sinekdoha",
+     "line": "ļaujiet man apskaut vismaz jūsu karogu!",
+     "what": "Daļa stājas veseluma vietā.",
+     "effect": "Visus vīrus apskaut viņš nevar, tāpēc apskauj to vienu, kas pieder viņiem visiem. Raud norūdīti karavīri: katrs no viņiem nupat ir turēts viņa rokās."
+    },
+    {
+     "name": "Apostrofa",
+     "line": "Ardievu, mani bērni!",
+     "what": "Klausītājus uzrunā tieši, ar viņiem izraudzītu vārdu.",
+     "effect": "Sākumā „karavīri”, vidū „draugi”, beigās „mani bērni”. Ģenerālis ir kļuvis par tēvu, un tēvu nepamet."
+    },
+    {
+     "name": "Attaisnojums",
+     "line": "visas mūsu intereses esmu upurējis tēvzemes interesēm",
+     "what": "Sakāvi pasniedz kā paša izvēli.",
+     "effect": "No troņa viņu piespieda atteikties, bet viņa versijā viņš sevi atdod pats. „Mūsu lieta nebija zaudēta”: karavīri var iet mājās, nejuzdamies sakauti."
+    },
+    {
+     "name": "Antitēze",
+     "line": "ja esmu piekritis sevi pārdzīvot, tad tikai tāpēc, lai vēl kalpotu jūsu slavai",
+     "what": "Vienā domā blakus nolikta dzīve un nāve.",
+     "effect": "Par indi zina tikai tuvākie. Viņiem šis teikums ir atzīšanās. Pārējiem tas ir solījums: viņš uzrakstīs viņu stāstu."
+    }
+   ],
+   "after": "Ceļā uz piekrasti pūļi viņu lamāja, un, lai tiktu cauri, viņam nācās uzvilkt svešu uniformu. No Elbas viņš atgriezās, valdīja simt dienas un 1815. gada jūnijā pie Vaterlo zaudēja uz visiem laikiem. Svētās Helēnas salā viņš izdarīja apsolīto un diktēja savas atmiņas. Pagalmu ==joprojām sauc par Atvadu pagalmu==."
+  },
+  "bolivar-angostura": {
+   "before": "Bolivars piedzima bagātā ģimenē Karakasā un agri palika bārenis. 1805. gadā Romā viņš zvērēja atbrīvot savu dzimteni. Divreiz viņš ieņēma Karakasu, un divreiz viņu padzina. Trimdā Jamaikā un pēc tam Haiti viņu izglāba Haiti prezidents Aleksandrs Petions: viņš deva kuģus un šautenes ar vienu nosacījumu, **atbrīvot vergus**.\n\n1819. gadā viņa rokās ir maz kas vairāk par līdzenumiem un lielo upi. Vietējie kara vadoņi klausa, kad viņiem tas izdevīgi. Viņam vajadzīgs likums, kas stāv pār viņiem un arī pār viņu pašu.",
+   "devices": [
+    {
+     "name": "Sentence",
+     "line": "Tumsonīga tauta ir akls pašas iznīcības ierocis",
+     "what": "Vispārīga patiesība vienā īsā teikumā.",
+     "effect": "Neviens ienaidnieks nav nosaukts, pat ne Spānija. Briesmas ir mājās, starp rītdienas brīvajiem pilsoņiem, un deputātiem tiek atgādināts, ka uzvara vien neko neatrisina."
+    },
+    {
+     "name": "Metafora",
+     "line": "Tikumība un apgaismība ir republikas poli",
+     "what": "Par vienu lietu runā tā, it kā tā būtu cita.",
+     "effect": "Zeme griežas ap diviem poliem. Atņem vienu, un tā nomaldās. Ar tikumiem bez zināšanām vai zināšanām bez tikumiem nepietiktu."
+    },
+    {
+     "name": "Atkārtojums",
+     "line": "tikumība un apgaismība ir mūsu pirmās vajadzības",
+     "what": "Tos pašus vārdus apzināti atkārto.",
+     "effect": "Pāris atgriežas, un teikums no „republikas” pāriet uz „mūsu”. Vispārīgs princips kļūst par rītdienas pirmo darbu, vēl pirms armijas un naudas."
+    },
+    {
+     "name": "Hiasms",
+     "line": "tauta pierod viņam klausīt, un viņš pierod tai pavēlēt",
+     "what": "Divas atbilstošas domas sakrusto kā burtu X.",
+     "effect": "Slazds aizveras no abām pusēm reizē. Neviens nav bijis ļauns, pietika ar ieradumu. Viņš runā par tirāniem, un arī par sevi."
+    }
+   ],
+   "after": "Tajā pašā vasarā Bolivars savu noplīsušo armiju pārveda pāri salam Andu pārejās, pārsteidza spāņus un atbrīvoja Bogotu. Vēlāk viņš atbrīvoja zemes, kur tagad ir Kolumbija, Venecuēla, Ekvadora, Peru un Bolīvija. Taču viņa lielā republika sabruka, un 1830. gadā ceļā uz trimdu viņš nomira ar tuberkulozi. Viņam piedēvē rūgtus vārdus, ka viņš „aris jūru”. ==*Moral y luces* Venecuēlas skolās joprojām mācās.=="
+  },
+  "garibaldi-rome": {
+   "before": "1848. gada novembrī nemieri pāvestu piespieda bēgt no Romas vienkārša priestera drēbēs. Romieši vispārējās vīriešu vēlēšanās ievēlēja sapulci un pasludināja republiku. Brīvprātīgie ieradās no visas Itālijas, viņu vidū Garibaldi, jūrnieks, kas partizānu karu iemācījies Dienvidamerikā.\n\n30. aprīlī viņš frančus no mūriem padzina. Viņi atgriezās ar aplenkuma lielgabaliem un trīsdesmit tūkstošiem vīru. **Daži vadoņi grib mirt ielās, bet viņš karu grib iznest ārpus pilsētas.**",
+   "devices": [
+    {
+     "name": "Antitēze",
+     "line": "Es nepiedāvāju ne algu, ne mājokli, ne pārtiku; es piedāvāju badu, slāpes",
+     "what": "Atteikto noliek pret doto.",
+     "effect": "Darbības vārds „piedāvāt” nemainās, un tieši tur ir trieciens. Piedāvā parasti dāvanu, un viņš piedāvā badu. Kas par šo joku pasmejas, tas jau ir pieteicies."
+    },
+    {
+     "name": "Uzskaitījums",
+     "line": "badu, slāpes, piespiedu maršus, kaujas un nāvi",
+     "what": "Lietas nosauc citu pēc citas bez komentāra.",
+     "effect": "To var lasīt kā karavīra dienas pēc kārtas: tukšs vēders, ceļš, cīņa, beigas. Viņš neko nav noklusējis, un neviens vēlāk nevarēs teikt, ka ir piekrāpts."
+    },
+    {
+     "name": "Izaicinājums",
+     "line": "Kas mīl tēvzemi, lai seko man",
+     "what": "Lūgumu pārvērš par rakstura pārbaudi.",
+     "effect": "Viņš nevienam nepavēl un nevienu nesauc vārdā. Bet kas paliek laukumā, tas tagad zina, ko tas par viņu saka, un kaimiņš to zina arī."
+    }
+   ],
+   "after": "Garibaldi piekrasti sasniedza gandrīz viens un aizbēga; Ņujorkā viņš strādāja sveču fabrikā. 1860. gadā viņš ar aptuveni tūkstoš brīvprātīgajiem sarkanos kreklos izkāpa Sicīlijā, iekaroja Itālijas dienvidus un nodeva tos karalim. 1871. gadā Roma kļuva par galvaspilsētu. ==Gandrīz katrā Itālijas pilsētā ir Garibaldi iela vai laukums==, un politiķi šo paņēmienu atdarina vēl šodien: vadonis sola tikai grūtības."
+  },
+  "seattle-1854": {
+   "before": "1851. gadā Pjūdžeta līča slapjā pludmalē izkāpa apmēram divdesmit amerikāņu kolonistu. Sietls, karavadonis, kas bija kļuvis par katoli, viņus uzņēma, tirgojās ar viņiem un zvejoja viņiem blakus. Bakas un citas ienācēju atnestas slimības jau bija iztukšojušas veselus ciemus.\n\n1853. gadā apgabals kļuva par atsevišķu teritoriju. Tās gubernatoram Aizekam Stīvensam bija jāatrod arī ceļš dzelzceļam. **Zemi viņš gribēja ātri**, līgumu pēc līguma.",
+   "devices": [
+    {
+     "name": "Prozopopeja",
+     "line": "Mirušie, es teicu? Nāves nav, ir tikai pasauļu maiņa",
+     "what": "Liek runāt cilvēkam, kura nav klāt vai kurš ir miris.",
+     "effect": "Balts ārsts vārdus aizdod mirušam virsaitim, un tas savukārt runā mirušo vārdā. Teikums ir skaists, un varbūt tāpēc tik maz ļaužu jautāja, kurš turēja spalvu."
+    },
+    {
+     "name": "Salīdzinājums",
+     "line": "kā rīta migla bēg no rīta saules",
+     "what": "Divas lietas salīdzina ar tādu vārdu kā „kā” vai „līdzīgi”.",
+     "effect": "Iekarošana kļūst par saullēktu: maiga, dabiska, bez vainīgā. 1887. gada kolonistiem šis tēls ļoti derēja, un tā ir norāde uz to, kurš rakstīja."
+    },
+    {
+     "name": "Antitēze",
+     "line": "Diena un nakts nevar mājot kopā",
+     "what": "Divus pretstatus noliek aci pret aci.",
+     "effect": "Divas tautas kļūst par divām debess pusēm, kas nekad nesatiekas. Īstenībā tās dzīvoja blakus, un daudzas ģimenes bija jauktas."
+    },
+    {
+     "name": "Paškorekcija",
+     "line": "nav bezspēcīgi. Mirušie, es teicu? Nāves nav",
+     "what": "Izliekas vārdu paņemam atpakaļ, lai to aizstātu ar stiprāku.",
+     "effect": "Šķiet, runātājs domā skaļi. Uz mirkli lasītājs dzird dzīvu balsi, kaut lapa uzrakstīta trīsdesmit trīs gadus vēlāk."
+    }
+   ],
+   "after": "1855. gadā sākās karš, un Sietls savus ļaudis no tā paturēja malā. 1865. gadā pilsēta, kas nes viņa vārdu, izdeva noteikumu, kas pirmiedzīvotājiem liedza tajā dzīvot. Neīstais teikums ar plakātiem un 70. gadu vides kustību apceļoja pasauli. Duvamiši ==gadu desmitiem lūdz ASV valdībai viņus atzīt par cilti==."
+  },
+  "anthony-vote": {
+   "before": "Entonija ir kvēkera meita un bijusī skolotāja, kas pieradusi ceļot jebkādā laikā ar petīciju pilnu koferi. 1869. gadā viņas kustība sašķēlās: jaunais labojums aizsargāja melnādaino vīriešu balsstiesības un par sievietēm klusēja. Viņa jutās nodota un dažkārt to izteica neglītos vārdos.\n\nViņas nometnes juristi atraduši citu ceļu. **Ja nu konstitūcija, tāda, kāda tā ir, sievietēm balsstiesības jau dod?** Kādai tikai jāpamēģina. Kad maršals viņu nāk apcietināt, viņa izstiepj rokas roku dzelžiem.",
+   "devices": [
+    {
+     "name": "Ironiska piebilde",
+     "line": "par it kā izdarītu noziegumu",
+     "what": "Pasaka mazāk, lai sadzirdētu vairāk.",
+     "effect": "Pēc vārda „noziegums” seko visparastākā pilsoņa rīcība. Strādā plaisa starp abiem: nākamie zvērinātie smaida, vēl pirms pierādījums sācies."
+    },
+    {
+     "name": "Aplamo atbilžu izslēgšana",
+     "line": "ne mēs, baltie vīriešu kārtas pilsoņi; arī ne mēs, vīriešu kārtas pilsoņi; bet mēs, visa tauta",
+     "what": "Aplamās atbildes svītro citu pēc citas, līdz paliek pareizā.",
+     "effect": "Viņa nolasa teikumu, ko zina katrs amerikānis, un pieliek vārdus, kuru tajā nav. Skaļi izteikti, tie ir absurdi. Dibinātāji rakstīja „tauta”, tātad tauta tai arī jābūt."
+    },
+    {
+     "name": "Siloģisms",
+     "line": "Tātad, būdamas personas, sievietes ir pilsones",
+     "what": "No diviem jau atzītiem apgalvojumiem izsecina trešo.",
+     "effect": "„Tātad” ir mazākais un bīstamākais vārds. Kas divreiz pamājis, tam tagad jāpamāj trešo reizi."
+    },
+    {
+     "name": "Antitēze",
+     "line": "nevis lai brīvības svētības dotu, bet lai tās nodrošinātu",
+     "what": "Divus darbības vārdus noliek vienu pret otru.",
+     "effect": "Doto var liegt vai atņemt. Nodrošinātais jau bija tavs. Viņa neprasa dāvanu, viņa prasa savu īpašumu."
+    }
+   ],
+   "after": "Tiesnesis viņu par nesamaksāto sodu cietumā nesūtīja, un tā viņai bija grūtāk pārsūdzēt. Vēlēšanu ierēdņus, kas sievietēm bija ļāvuši balsot, uz īsu laiku ieslodzīja, un Ročesteras sievietes viņiem nesa ēst. 1979. gadā viņa bija pirmā īstā, vēsturiskā sieviete uz apgrozībā laistas ASV monētas. Vēlēšanu dienās ==ļaudis pie viņas kapa joprojām līmē uzlīmes „Es nobalsoju”==."
+  },
+  "michel-trial": {
+   "before": "Parīze bija izturējusi aplenkuma ziemu, ēdot žurkas un sava zooloģiskā dārza ziloņus, līdz 1871. gada janvārī Francija padevās Prūsijai. Martā valdība mēģināja atgūt lielgabalus Monmartras kalnā. Starp karavīriem un lielgabaliem nostājās sievietes, viņu vidū Luīze Mišela, un karavīri atteicās šaut.\n\nSekoja septiņdesmit divas komūnas dienas, un pēdējā nedēļa bija slaktiņš. **Apcietināja desmitiem tūkstošu cilvēku**, un kara tiesas sēdēja gadiem.",
+   "devices": [
+    {
+     "name": "Provokācija",
+     "line": "Ja neesat gļēvuļi, nogaliniet mani!",
+     "what": "Izaicina pretinieku izdarīt to, ar ko viņš draud.",
+     "effect": "Virsnieki drosmi nēsā uz uniformas. Viņa nāves spriedumu pārvērš par šīs drosmes pārbaudi un atņem tiem gan žēlastības prieku, gan bardzības lepnumu."
+    },
+    {
+     "name": "Paralēlisms",
+     "line": "Es negribu aizstāvēties, es negribu, lai mani aizstāv",
+     "what": "Atkārto teikuma uzbūvi un maina vienu daļu.",
+     "effect": "Ne viņa pati, ne kāds cits. Divas durvis, pa kurām tiesā parasti ielaiž mazliet žēlsirdības, aizveras viena pēc otras."
+    },
+    {
+     "name": "Metonīmija",
+     "line": "tiesības tikai uz drusku svina",
+     "what": "Nosauc materiālu vai rīku pašas lietas vietā.",
+     "effect": "„Drusku svina” saka par lodēm: par savu nāvi viņa runā kā par nelielu devu, ko sadala. Viņa grib savu tiesu."
+    },
+    {
+     "name": "Draudi",
+     "line": "Ja atstāsiet mani dzīvu, es nebeigšu saukt pēc atriebības",
+     "what": "Paziņo, kas sekos, ja otrs nepiekāpsies.",
+     "effect": "Parasts ieslodzītais sola laboties. Viņa tiesnešus brīdina, cik maksā žēlastība. Tas ir arī solījums, un viņa to turēja abpus okeānam."
+    }
+   ],
+   "after": "Jaunkaledonijā viņa mācīja kanakus, vāca viņu teikas un 1878. gadā nostājās viņu sacelšanās pusē, kamēr vairums izsūtīto to nedarīja. Francijā viņa atkal kāpa tribīnēs. 1888. gadā kāds vīrs viņai iešāva galvā, un viņa liecināja viņam par labu. 1905. gada janvārī viņas zārkam sekoja milzīgi pūļi. ==Viņas vārdu tagad nes daudzas Francijas skolas.=="
+  },
+  "zola-jury": {
+   "before": "1894. gadā apkopēja, kas strādāja franču izlūkdienestam, no Vācijas vēstniecības atnesa saplēstu zīmīti. Kāds franču armijā pārdeva noslēpumus. Rokraksts attāli atgādināja kapteini Alfrēdu Dreifusu, ebreju štābā, kur ebrejus nemīlēja.\n\n1896. gadā apakšpulkvedis Pikārs atrada īsto autoru, majoru Esterhāzi. Armija Pikāru aizsūtīja tālu prom. 1898. gada 11. janvārī **Esterhāzi vienbalsīgi attaisnoja**, un pēc divām dienām Zolā deva triecienu.",
+   "devices": [
+    {
+     "name": "Epifora",
+     "line": "es zvēru, ka Dreifuss ir nevainīgs. Un pie saviem četrdesmit darba gadiem, pie cieņas, ko šis darbs man varējis dot, es zvēru, ka Dreifuss ir nevainīgs",
+     "what": "Vairāki teikumi beidzas ar tiem pašiem vārdiem.",
+     "effect": "Katrs teikums sākas citur un nonāk vienā vietā kā ielas, kas satek laukumā. Jautājumu tiesnesis aizliedza, bet atbilde atskan atkal un atkal."
+    },
+    {
+     "name": "Gradācija",
+     "line": "šīs tiesas priekšā, kas pārstāv cilvēku taisnību, jūsu priekšā, zvērināto kungi, kas esat pašas nācijas balss, visas Francijas priekšā, visas pasaules priekšā",
+     "what": "Elementi sakārtoti no mazākā uz lielāko.",
+     "effect": "Tiesas zāles sienas krīt cita pēc citas. Divpadsmit parastiem pilsoņiem pēkšņi pār plecu skatās visa pasaule."
+    },
+    {
+     "name": "Anafora",
+     "line": "Es par to galvoju ar savu dzīvību, es par to galvoju ar savu godu",
+     "what": "Katrs posms sākas ar tiem pašiem vārdiem.",
+     "effect": "Divas likmes nonāk uz galda cita pēc citas, kā spēlmanis bīda savus žetonus. Pūlis ārā labprāt paņemtu pirmo."
+    },
+    {
+     "name": "Klusas beigas",
+     "line": "ja Dreifuss nav nevainīgs! Viņš ir nevainīgs",
+     "what": "Pēc lielas kustības liek pavisam īsu teikumu.",
+     "effect": "Balss kāpusi caur lāstiem un zvērestiem un tad visu noliek. Trīs vārdi bez rotājuma. Faktam nav jākliedz."
+    }
+   ],
+   "after": "1898. gada augustā pierādīja, ka viens no galvenajiem dokumentiem ir viltots; tā autoru apakšpulkvedi Anrī atrada kamerā ar pārgrieztu rīkli. Dreifusu 1899. gadā tiesāja vēlreiz, atkal notiesāja un pēc tam apžēloja. Zolā 1902. gadā nomira no aizsprostota skursteņa tvana, un daudzi domāja par slepkavību. Kad 1908. gadā viņa pīšļus ienesa Panteonā, ==kāds žurnālists šāva uz Dreifusu un ievainoja viņu rokā==."
+  },
+  "roosevelt-arena": {
+   "before": "Rūzvelts bija slimīgs bērns ar astmu un savu ķermeni uzcēla ar gribasspēku: bokss, rančo Mežonīgajos Rietumos, trieciens Kubā 1898. gadā. Četrdesmit divu gadu vecumā viņš kļuva par jaunāko prezidentu ASV vēsturē, cīnījās ar lielajiem monopoliem un saņēma Nobela Miera prēmiju.\n\nAmatu viņš nodeva draugam Taftam, un ceļojumā pienāk ziņas, kas viņu pēcteci rāda pārāk piesardzīgu. Amerikā **daži jau jautā, vai viņš nekandidēs vēlreiz**. Viņš saka, ka runā par pilsoni vispār, bet daudzi dzird viņu runājam par sevi.",
+   "devices": [
+    {
+     "name": "Izvērsta metafora",
+     "line": "cilvēkam, kas patiesi ir arēnā, kura seju izķēmo putekļi un sviedri, un asinis",
+     "what": "Viens tēls izvilkts cauri visam fragmentam.",
+     "effect": "Smiltis var gandrīz saost. Zinātnieki bija atnākuši klausīties politikas teoriju un attopas, vērojot gladiatoru. Pilsonis vairs nav abstrakcija."
+    },
+    {
+     "name": "Antitēze",
+     "line": "Svarīgs nav kritiķis […] Nopelns pieder cilvēkam, kas patiesi ir arēnā",
+     "what": "Pretstata divus tēlus: vienu noraida, otru godina.",
+     "effect": "Kritiķis dabū dažas rindas, cīnītājs visu pārējo. Jau vieta, kas katram atvēlēta, pasaka, kurš ir vairāk vērts."
+    },
+    {
+     "name": "Anafora",
+     "line": "kurš drosmīgi cīnās; kurš kļūdās, kurš atkal un atkal nesasniedz mērķi",
+     "what": "Katrs teikuma posms sākas ar to pašu vārdu.",
+     "effect": "„Kurš” atgriežas kā elpa cilvēkam, kas ceļas kājās. Pats teikums negrib apstāties, tāpat kā tā varonis."
+    },
+    {
+     "name": "Polisindetons",
+     "line": "putekļi un sviedri, un asinis",
+     "what": "Atkārto saikli tur, kur pietiktu ar komatu.",
+     "effect": "Katrs „un” sejai uzliek vēl vienu kārtu. Ar komatiem tas būtu saraksts, bet tā lasītājs paspēj redzēt, kā krājas traipi."
+    }
+   ],
+   "after": "Kāds Parīzes laikraksts lekciju esot licis iespiest Francijas skolotājiem. 1912. gadā Rūzvelts patiešām atkal izgāja arēnā: viņš kandidēja no jaunas partijas, Milvoki viņam iešāva krūtīs, un viņš runāja vairāk nekā stundu, pirms devās uz slimnīcu. Vēlēšanas viņš zaudēja. Stāsta, ka Nelsons Mandela 1995. gadā šīs rindas iedevis Dienvidāfrikas regbija izlases kapteinim. ==Sportisti un uzņēmumu vadītāji tās joprojām karina pie sienas.=="
+  },
+  "pankhurst-freedom": {
+   "before": "Četrdesmit gadus britu sievietes lūdza pieklājīgi: petīcijas, sapulces, komisijās aprakti likumprojekti. 1903. gadā Pankhērsta ar meitām Mančestrā nodibināja jaunu savienību ar devīzi „Darbi, nevis vārdi”. Cietumā badastreikotājas tur ciet un baro ar cauruli, ko iebīda degunā.\n\n1913. gada jūnijā Epsomas derbijā **Emīliju Deivisoni nāvīgi notrieca karaļa zirgs**. Oktobrī, kad Pankhērsta ieradās Ņujorkā, viņu aizturēja Elisa salā kā nevēlamu personu, un tad viņu tomēr ielaida.",
+   "devices": [
+    {
+     "name": "Metafora",
+     "line": "karavīrs, kas uz laiku atstājis kaujas lauku",
+     "what": "Cilvēku nosauc ar citu tēlu.",
+     "effect": "Eleganti ģērbtā kundze tribīnē pārvēršas par virsnieku atvaļinājumā. Izsisti logi vairs nav huligānisms, tie kļūst par kara darbību ar saviem noteikumiem."
+    },
+    {
+     "name": "Dilemma",
+     "line": "jāizvēlas starp brīvības došanu mums un nāves došanu mums",
+     "what": "Pretiniekam atstāj tikai divas izejas, un abas maksā dārgi.",
+     "effect": "Atslēga ir ieslodzītās rokās. Ja viņa ēdīs, uzvarēs valdība. Kamēr viņa neēd, valdībai jāizlemj, vai sieviete mirs."
+    },
+    {
+     "name": "Starpspraudums",
+     "line": "dīvaini, ka tas vispār jāpaskaidro",
+     "what": "Teikuma vidū iesprauž personisku piezīmi.",
+     "effect": "Neliela, sausa britu pauze. Publika pasmaida un reizē jūtas mazliet vainīga: amerikāņiem, dumpja bērniem, to vajadzēja saprast pašiem."
+    },
+    {
+     "name": "Alūzija",
+     "line": "starp brīvības došanu mums un nāves došanu mums",
+     "what": "Atbalso slavenu tekstu, ko klausītāji zina.",
+     "effect": "Patriku Henriju amerikāņu bērni mācījās skolā. Viņai tas nav jānosauc vārdā: aplaudējot savam varonim, klausītāji jau sākuši aplaudēt viņai."
+    }
+   ],
+   "after": "Uz mājām viņa aizveda ap 20 000 dolāru, un Plimutā viņu apcietināja turpat uz kuģa. Kad sākās karš, viņa savus spēkus nodeva valdības rīcībā, un viņas meitu pacifisti Silviju tas sašutināja. Viņa nomira 1928. gada jūnijā sešdesmit deviņu gadu vecumā. 1930. gadā pie parlamenta atklāja viņas pieminekli, un ==spēlēja Londonas policijas orķestris, tās pašas policijas, kas viņu tik bieži bija apcietinājusi==."
+  },
+  "unamuno-salamanca": {
+   "before": "Unamuno nevienā nometnē ilgi nepalika. Diktators Primo de Rivera viņu 1924. gadā izsūtīja uz Kanāriju salām. Viņš atgriezās triumfā, 1931. gadā apsveica republiku un tad no tās novērsās. Kad sacēlās ģenerāļi, viņš ticēja, ka tie atjaunos kārtību, un ziedoja naudu.\n\nTad sāka pazust viņa draugi. Salamankas mēru, ārstu, nošāva jūlija beigās. Augustā Granadā nogalināja dzejnieku Federiko Garsiju Lorku. **Unamuno devās pie Franko aizlūgt par ieslodzītajiem un neko nepanāca.**",
+   "devices": [
+    {
+     "name": "Paronomāzija",
+     "line": "Venceréis, pero no convenceréis",
+     "what": "Satuvina divus līdzīgi skanošus vārdus.",
+     "effect": "Auss gaida to pašu vārdu un saņem citu. Uzvarētāji dzird, kā viņu triumfs kļūst par zilbi garāks un pārvēršas neveiksmē. To atceras, vienreiz dzirdot."
+    },
+    {
+     "name": "Antitēze",
+     "line": "Jūs uzvarēsiet […] Bet jūs nepārliecināsiet",
+     "what": "Divas domas nostāda abpus vārdam „bet”.",
+     "effect": "Vispirms viņš atzīst visu, karu un nākotni. Zāle var tikai piekrist. Tad pienāk „bet”, un uzvarētais vairs nav daudz vērts."
+    },
+    {
+     "name": "Pravietiska nākotne",
+     "line": "Jūs uzvarēsiet, jo jums ir vairāk nekā pietiekami rupja spēka",
+     "what": "Par gaidāmo runā kā par neapšaubāmu.",
+     "effect": "Nav ne „ja”, ne „varbūt”. Vecs vīrs viens pats virsniekiem par viņu uzvaru runā kā vēsturnieks un jau par to spriež."
+    },
+    {
+     "name": "Indīga uzslava",
+     "line": "vairāk nekā pietiekami rupja spēka",
+     "what": "Kompliments, kas patiesībā ir pārmetums.",
+     "effect": "„Vairāk nekā pietiekami” saka par to, kā ir par daudz. Tradīcijas saglabātajā versijā karavīrus atzīst par stipriem un tūlīt parāda, ka nekas cits viņi nav."
+    }
+   ],
+   "after": "1937. gada 1. janvārī viņa bēres pārņēma Falanga, fašistu partija, un tās biedri nesa zārku. Franko Spāniju pārvaldīja līdz 1975. gadam. Aina, kas pamatos ir patiesa un daļēji pārrakstīta, kļuva par simbolu domai, kas stājas pretī spēkam, un Alehandro Amenabars 2019. gadā par to uzņēma filmu. Pilsētas dome, kas viņu 1936. gada oktobrī svītroja, ==vietu viņam atdeva tikai 2011. gadā==."
+  },
+  "gandhi-quit-india": {
+   "before": "Kad 1939. gadā Lielbritānija iesaistījās karā, tā līdzi paņēma Indiju, nejautādama nevienam ievēlētam indietim. Tās armijās dienēs vairāk nekā divi miljoni indiešu. 1942. gada sākumā krita Singapūra un Ranguna, bēgļi pār kalniem gāja atpakaļ, un līdzi tiem aizgāja arī britu spožums.\n\nČērčils impēriju atlaist negrasījās. Strīdējās arī par Gandiju: **Neru svārstījās, vai vājināt cīņu pret fašismu**, un Džinnas Musulmaņu līga, kas gribēja atsevišķu valsti, palika malā.",
+   "devices": [
+    {
+     "name": "Sauklis",
+     "line": "Šī mantra ir: „Darīt vai mirt”",
+     "what": "Visu nodomu saspiež formulā, ko var atkārtot.",
+     "effect": "„Mantra” ir reliģisks vārds. Tas ir izteiciens, ko skaita, līdz tas kļūst par daļu no tevis. Politiska pavēle iegūst lūgšanas svaru, un neviena policija to nevar konfiscēt."
+    },
+    {
+     "name": "Alternatīva",
+     "line": "Mēs vai nu atbrīvosim Indiju, vai mirsim, to mēģinot",
+     "what": "Nākotni sašaurina līdz diviem iznākumiem.",
+     "effect": "Cietums, kompromiss un pacietība no teikuma ir pazuduši. Abi iznākumi skar viņu pašu un viņa ļaudis, un neviens neapdraud kāda angļa dzīvību."
+    },
+    {
+     "name": "Hiperbola",
+     "line": "lai to pauž katra jūsu elpa",
+     "what": "Pārsniedz iespējamo, lai parādītu prasības mērogu.",
+     "effect": "Neviens par ideju nedomā ar katru elpas vilcienu. Tēls prasa vairāk nekā balsojumu, tas prasa dzīvesveidu. Turklāt šāds sauklis neko nemaksā, un katram tas ir pa rokai."
+    },
+    {
+     "name": "Metafora",
+     "line": "Iespiediet to savās sirdīs",
+     "what": "Par ideju runā kā par zīmi, ko iespiež matērijā.",
+     "effect": "Vadītājus ieslodzīs un avīzēm aizbāzīs muti, un viņš to zina. Vienīgā spiestuve, ko nevar atņemt, ir tā, ko viņš te apraksta."
+    }
+   ],
+   "after": "Pūļi grieza telegrāfa vadus un izrāva sliedes. Policija un armija šāva, un gāja bojā vairāk nekā tūkstotis cilvēku. Ieslodzījumā Gandijam blakus nomira viņa sekretārs un vēlāk viņa sieva Kasturba. Sacelšanos sagrāva, bet Londona saprata, ka valsti ilgi vairs nenoturēs. Neatkarība atnāca kopā ar zemes sadalīšanu, un gāja bojā simtiem tūkstošu cilvēku, varbūt pat miljons. 1948. gada 30. janvārī ==Gandiju nošāva hinduistu ekstrēmists==."
+  },
+  "lv-neatkariba-1918": {
+   "before": "Latviešu zemes karā bija sadalītas ar fronti, simtiem tūkstošu cilvēku bija bēgļu gaitās, un strēlnieki cīnījās tālu no mājām. Jau 1917. gada rudenī Valkā bija izveidojusies Latviešu pagaidu nacionālā padome, bet Rīgā darbojās Demokrātiskais bloks. Par to, kurš drīkst runāt tautas vārdā, ilgi nebija vienošanās.\n\n1918. gada 11. novembrī Rietumu frontē apklust ieroči, un tajā pašā dienā Lielbritānija *de facto* atzīst Latviešu pagaidu nacionālo padomi. **Logs ir atvērts uz īsu brīdi**, jo no austrumiem tuvojas Sarkanā armija.",
+   "devices": [
+    {
+     "name": "Performatīvs",
+     "line": "ir patstāvīga, neatkarīga, demokrātiski-republikāniska valsts",
+     "what": "Izteikums, kas pats ir darbība.",
+     "effect": "Tagadnes „ir” apgalvo to, kā vēl gandrīz nav. Taču tas, kas valsti nosauc visu priekšā un vārdā, dod tai pirmo pierādījumu."
+    },
+    {
+     "name": "Uzskaitījums",
+     "line": "patstāvīga, neatkarīga, demokrātiski-republikāniska",
+     "what": "Vairākas īpašības nosauktas citu pēc citas.",
+     "effect": "Pirmie divi vārdi runā uz āru: nevienam nepiederam. Trešais runā uz iekšu un pasaka, kā šeit valdīs. Brīvība un iekārta ielikta vienā elpas vilcienā."
+    },
+    {
+     "name": "Precizējums iekavās",
+     "line": "(Kurzeme, Vidzeme un Latgale)",
+     "what": "Vispārīgu vārdu tūlīt paskaidro ar konkrētiem.",
+     "effect": "„Etnogrāfiskās robežas” ir jurista vārdi, bet Kurzemi, Vidzemi un Latgali pazīst katrs. Karte ieskanas teikumā, un tās daļas, ko šķīra vecās guberņu robežas, nostājas līdzās."
+    }
+   ],
+   "after": "Janvāra sākumā Rīgu ieņēma lielinieki, un Pagaidu valdība atkāpās uz Liepāju, kur kādu laiku glābiņu rada uz kuģa „Saratov”. Neatkarības karš beidzās ar miera līgumu ar Padomju Krieviju 1920. gada 11. augustā. Starptautisku atzīšanu *de iure* Latvija saņēma 1921. gada 26. janvārī, un 1922. gada 15. februārī pieņēma Satversmi. ==18. novembris ir Latvijas Republikas proklamēšanas diena.=="
+  },
+  "lv-ulmanis-1940": {
+   "before": "1939. gada 23. augustā Vācija un Padomju Savienība Molotova un Ribentropa pakta slepenajā protokolā sadalīja Austrumeiropu. Oktobrī Latvija bija spiesta parakstīt līgumu par padomju karabāzēm Kurzemē. 1940. gada 15. jūnija naktī padomju vienības uzbruka Latvijas robežsargiem Masļenkos un citur, nogalināja vairākus cilvēkus un aizveda gūstekņus.\n\nSaeimas vairs nebija: Ulmanis to bija padzinis 1934. gada 15. maijā, un partijas bija aizliegtas. **Lēmumu pieņēma pavisam šaurs loks**, un sabiedrība par ultimātu uzzināja, kad tas jau bija pieņemts.",
+   "devices": [
+    {
+     "name": "Paralēlisms",
+     "line": "Es palikšu savā vietā, jūs palieciet savās",
+     "what": "Divas teikuma puses uzbūvētas vienādi.",
+     "effect": "Prezidents un tauta nolikti blakus kā divi soļi. Simetrija rada kārtības sajūtu dienā, kad kārtība brūk."
+    },
+    {
+     "name": "Eifēmisms",
+     "line": "draudzīgām attiecībām",
+     "what": "Smagu lietu nosauc ar vieglāku vārdu.",
+     "effect": "Tanki uz ielām un vārds „draudzīgām” vienā vakarā: klausītājam pašam jāizlemj, kam ticēt, savām acīm vai radio."
+    },
+    {
+     "name": "Noklusējums",
+     "line": "Tas notiek ar valdības ziņu un piekrišanu",
+     "what": "Svarīgāko atstāj nepateiktu.",
+     "effect": "„Piekrišana” noklusē, kādos apstākļos tā dota: pēc ultimāta, dažu stundu laikā."
+    }
+   ],
+   "after": "1940. gada jūlijā notika vēlēšanas ar vienu vienīgu atļautu sarakstu, un augustā Latviju iekļāva Padomju Savienībā. 1941. gada 14. jūnijā izsūtīja vairāk nekā piecpadsmit tūkstošus iedzīvotāju. Ulmani apcietināja, un 1942. gada 20. septembrī viņš nomira cietumā Krasnovodskā, tagadējā Turkmenistānā. Viņa kapa vieta nav zināma. ==17. jūnijs ir Latvijas Republikas okupācijas diena.=="
+  },
+  "lv-vulfsons-1988": {
+   "before": "1987. gada 14. jūnijā grupa „Helsinki-86” pie Brīvības pieminekļa nolika ziedus izsūtīto piemiņai, un pie tā sanāca tūkstošiem cilvēku. Gadu agrāk žurnālists Dainis Īvāns un inženieris Artūrs Snips bija uzrakstījuši pret Daugavpils hidroelektrostaciju, un ļaudis ieraudzīja, ka protests var uzvarēt.\n\nPaktu starp Hitleru un Staļinu pasaule pazina jau sen, bet padomju vara slepenos protokolus noliedza. **Skaļi pateikt patiesību Rīgā joprojām nozīmēja riskēt ar darbu un varbūt ar brīvību.**",
+   "devices": [
+    {
+     "name": "Precīza nosaukšana",
+     "line": "varmācīga okupācija",
+     "what": "Lietu nosauc tās īstajā vārdā, bez aizsega.",
+     "effect": "„Okupācija” ir starptautisko tiesību termins. Ar to 1940. gads no vēstures grāmatas pārceļas uz tiesas zāli."
+    },
+    {
+     "name": "Epitets",
+     "line": "varmācīga",
+     "what": "Īpašības vārds, kas lietvārdam pievieno attieksmi vai svaru.",
+     "effect": "Okupācija jau pati ir vardarbība. Īpašības vārds aizslēdz pēdējās durvis tiem, kas gribētu teikt, ka karaspēku taču ielaida ar piekrišanu."
+    },
+    {
+     "name": "Tabu laušana",
+     "line": "okupācija",
+     "what": "Publiski izsaka vārdu, par ko ir norunāts klusēt.",
+     "effect": "Kad vārds vienreiz ir atskanējis no oficiālas tribīnes, to vairs nevar paņemt atpakaļ. Pārējiem kļūst vieglāk to atkārtot."
+    }
+   ],
+   "after": "Pēc runas Pugo viņam esot metis: „Tu nogalināji Padomju Latviju!” Vārdu apturēt vairs nevarēja: 1988. gada oktobrī nodibināja Latvijas Tautas fronti, un 1989. gada 23. augustā, pakta piecdesmitajā gadadienā, cilvēki sadevās rokās Baltijas ceļā no Tallinas līdz Viļņai. 1990. gada 4. maijā Augstākā padome ar 138 balsīm pieņēma deklarāciju par neatkarības atjaunošanu, un ==Vulfsons bija viens no tās deputātiem==. Viņš nomira 2004. gadā."
+  },
+  "lv-vike-freiberga-2001": {
+   "before": "Pirmie Vispārējie latviešu dziedāšanas svētki notika Rīgā 1873. gadā. Kopš tā laika tie pārdzīvojuši impēriju, karus, okupācijas un trimdu, un 20. gadsimta 80. gadu beigās dziesma kļuva par politisku spēku. Šo laiku sauc par **dziesmoto revolūciju**.\n\nVīķe-Freiberga dzimusi Rīgā 1937. gadā un 1944. gada beigās ar ģimeni bēga uz Vāciju, tad dzīvoja Marokā un Kanādā. Latvijā viņa atgriezās 1998. gadā, un 1999. gada vasarā Saeima viņu ievēlēja par prezidenti, pirmo sievieti šajā amatā.",
+   "devices": [
+    {
+     "name": "Anafora",
+     "line": "Mēs esam stipri! Mēs esam diženi! Mēs esam raženi! Mēs esam skaisti!",
+     "what": "Vairāki teikumi sākas ar tiem pašiem vārdiem.",
+     "effect": "Sākumu pēc pirmās reizes zina visi, tāpēc tūkstoši var runāt reizē. Vārds „mēs” atkārtojas, līdz tas patiešām ir viens „mēs”."
+    },
+    {
+     "name": "Kopīga skandēšana",
+     "line": "Mēs esam stipri!",
+     "what": "Klausītāji runu izsaka kopā ar runātāju.",
+     "effect": "Uzruna pārstāj būt apsveikums no skatuves. Cilvēki uz brīdi kļūst par tās autoriem, un pašiem savus vārdus noliegt ir grūtāk."
+    },
+    {
+     "name": "Anadiploze",
+     "line": "Mēs zinām, ko mēs gribam! Un ko mēs gribam, to mēs varam!",
+     "what": "Viena teikuma beigas atkārtojas nākamā sākumā.",
+     "effect": "Vārds „gribam” savieno abus teikumus kā ķēdes posms. No zināšanas nonāk pie gribas, no gribas pie varēšanas."
+    }
+   ],
+   "after": "Vārdi aizceļoja tālāk par estrādi: tos citēja, atkārtoja un reizēm mīļi parodēja. 2002. gadā NATO Latviju uzaicināja pievienoties, un 2004. gadā Latvija iestājās gan NATO, gan Eiropas Savienībā. Vīķe-Freiberga prezidentes amatā palika līdz 2007. gadam. ==Latviešu, lietuviešu un igauņu dziesmu svētku tradīcija kopš 2003. gada ir UNESCO atzīts nemateriālais mantojums.=="
+  }
+ },
+ "pictures": {
+  "lesson_gettysburg": {
+   "title": "Linkolns pūlī Getisbergā",
+   "intro": "Šī fotogrāfija uzņemta pašā runas dienā, 1863. gada 19. novembrī, no pūļa aizmugures. Tomēr gandrīz deviņdesmit gadus neviens nepamanīja, kas tajā redzams. Tikai 1952. gadā arhīviste Džozefīna Koba palielināja plati un atrada tajā Linkolnu.",
+   "details": [
+    {
+     "title": "Kailā galva",
+     "text": "Te viņš ir: šaura, bārdaina seja, bez cepures, acis nolaistas. Viņš ir viens no visgrūtāk pamanāmajiem cilvēkiem attēlā. Slavenākais orators Amerikas vēsturē ir bāls plankums, uz plates dažus milimetrus plats, pazudis starp garākiem vīriem."
+    },
+    {
+     "title": "Garais vīrs ar lenti",
+     "text": "Bārdaino vīru cilindrā parasti atpazīst kā Vordu Hilu Lamonu, Linkolna draugu un miesassargu, kas vadīja ceremoniju. Gaišā josla pār krūtīm ir rīkotāju zīme. Mūsu acs vispirms aizķeras pie viņa, un tā Linkolns mums paslīd garām."
+    },
+    {
+     "title": "Viesi uz paaugstinājuma",
+     "text": "Galvas iezīmējas pret tukšajām debesīm, jo šie vīri stāv uz zemas platformas. Baltās lentes nēsā kārtības uzraugi. Pameklē labajā pusē zēnu: viņa seja ir viena no nedaudzajām, kas skaidri pagriezta pret kameru."
+    },
+    {
+     "title": "Cepures, kas kļūst par miglu",
+     "text": "Jo tuvāk pūlis, jo vairāk tas izplūst. Platei vajadzēja ilgu ekspozīciju, un viss, kas kustējās, atstāja švīku: cepures, pleci, rokas. Asas ir to cilvēku sejas, kuri nejauši palika mierā."
+    },
+    {
+     "title": "Karogs, kas nokarājas",
+     "text": "Garais, tumšais apveids virs cepurēm ir karogs, kas ļengani karājas kātā. Tam blakus kaili zari: ir novembris. Nekas te neatgādina triumfu, un tas arī nebija triumfs. Karavīru kapus vēl aizvien pildīja."
+    },
+    {
+     "title": "Mugura ceļā",
+     "text": "Lielākais stāvs ir vīrs no mugurpuses, izplūdis. Fotogrāfam nebija īpašas vietas: viņš strādāja aiz publikas kā viens no skatītājiem. Mēs stāvam tur, kur stāvēja parasts klausītājs, par tālu, lai sadzirdētu katru vārdu."
+    }
+   ],
+   "closing": "Nav zināma neviena fotogrāfija, kurā Linkolns tajā dienā runātu: viņš runāja apmēram divas minūtes. Attēls rāda to pašu, ko saka runa: tautu, kurā prezidents ir tikai viena galva starp citām."
+  },
+  "lesson_truth": {
+   "title": "Sodžornera Trūta fotostudijā",
+   "intro": "Portrets tapis Rendala fotostudijā ap 1870. gadu, gandrīz divdesmit gadus pēc runas Ekronā. Trūtai tad bija ap septiņdesmit vai mazliet vairāk. Nekas te nav nejaušs: viņa pati izvēlējās, kā izskatīties, un šādus attēlus pārdeva, lai samaksātu par savām kampaņām.",
+   "details": [
+    {
+     "title": "Skatiens, kas neatkāpjas",
+     "text": "Viņa skatās tieši objektīvā, galva mazliet piešķiebta, lūpas ciet. Nav ne smaida, kas gribētu patikt, ne skumju, kas gribētu aizkustināt. Gaisma krīt no vienas puses un izceļ vaigu kaulus un pieres līnijas: tā ir cilvēka seja, nevis idejas seja."
+    },
+    {
+     "title": "Baltā šalle",
+     "text": "Gaišākais visā attēlā ir šī šalle, tik balta, ka audums gandrīz pazūd. Kopā ar vienkāršo aubi tā atgādina kvēkeru sieviešu apģērbu. Trūta atteicās gan no greznības, gan no skrandām: viņa sevi parāda kā cienījamu, brīvu sievieti."
+    },
+    {
+     "title": "Roka, kas strādājusi",
+     "text": "Roka atdusas uz kleitas, plata, dzīslaina, stipriem kauliņiem. Trūta strādāja uz lauka kopš bērnības, sākumā verdzībā Ņujorkas štatā. Runas pierakstos viņas arguments ir tāds pats kā šī roka: esmu arusi un pļāvusi, kurš mani sauks par vāju?"
+    },
+    {
+     "title": "Kamīns, kas, visticamāk, ir uzgleznots",
+     "text": "Aplūko plauktus, vāzes un kamīna bārkstis: tie ir plakani un mazliet izplūduši. Visticamāk, tas ir gleznots fons, kādi studijās bija ierasti. Uz vienu ekspozīciju tas ikvienam uzdāvina mājīgu viesistabu."
+    },
+    {
+     "title": "Kokā grebtā galva",
+     "text": "Krēsla atzveltnes augšā pār viņas plecu raugās maza, kokā grebta seja. Tronim līdzīgais sēdeklis ir studijas mēbele, un to izmantoja visi klienti. Tas piešķir svaru un nostāda viņu tā cilvēka vietā, kurš pieņem viesus, nevis apkalpo."
+    }
+   ],
+   "closing": "Zem agrākiem portretiem viņa lika iespiest: „Es pārdodu ēnu, lai uzturētu miesu.” Rakstīt viņa neprata, viņas runu pārrakstīja citi, taču varu pār savu attēlu viņa no rokām neizlaida."
+  },
+  "lesson_cicero": {
+   "title": "Cicerona krūšutēls",
+   "intro": "Cicerons pret Katilinu runāja 63. gadā p. m. ē., četrdesmit trīs gadu vecumā. Krūšutēls seko antīkajam viņa portreta tipam, bet tas ir vēlāka tēlnieka Cicerons: tumšs, pulēts akmens, kuplas drapērijas, krāsains postaments. Lielo oratoru redzam tādu, kādu to gribēja redzēt vēlāki gadsimti.",
+   "details": [
+    {
+     "title": "Savilktā piere",
+     "text": "Gaisma iezīmē pieres izciļņus un abas grumbas starp uzacīm. Republikas laika romiešu portretos šādas zīmes mīlēja: grumbas nozīmēja pieredzi un nopietnību. Tā ir seja cilvēkam, kurš apsver to, ko tūlīt teiks."
+    },
+    {
+     "title": "Acis bez zīlītēm",
+     "text": "Acis ir gludas, bez varavīksnenes un zīlītes. Daudziem antīkiem marmoriem tās bija uzkrāsotas, un krāsa ir zudusi. Te tukšā acs rada attālumu: tā raugās uz kaut ko, bet mēs šo skatienu nekad nesatiksim."
+    },
+    {
+     "title": "Galva, kas pagriežas",
+     "text": "Ķermenis ir pret mums, galva pagriezta sānis, un kakla cīpslas saspringst. Kustība piestāv cilvēkam, kas kādu uzrunā. Arī runā viss atkarīgs no viena pagrieziena: Cicerons pamet senatorus un runā tikai uz Katilinu."
+    },
+    {
+     "title": "Saspraude uz pleca",
+     "text": "Audums uz pleca savilkts zem apaļas saspraudes. Toga, pilsoņa apģērbs senātā, turējās pati savās krokās, un sakta tai nebija vajadzīga. Saspraustu apmetni nēsāja karavīri un ceļotāji. Tēlniekam cildenas krokas bija svarīgākas par precizitāti."
+    },
+    {
+     "title": "Divi akmeņi",
+     "text": "Salīdzini gludo, vienmērīgi melno galvu ar ķermeni, ko šķērso gaišas dzīslas un plankumi. Atšķirība liek domāt par diviem atsevišķiem gabaliem. Mierīgais akmens atstāts sejai, kur dzīsla izskatītos pēc rētas, bet dzīvais izmantots audumam."
+    },
+    {
+     "title": "Sarkanais postaments",
+     "text": "Krūšutēls stāv uz sarkana marmora pēdas ar baltām dzīslām. Šāda patika pret krāsainiem akmeņiem piederas jauno laiku kolekcionāru pilīm un bibliotēkām. Tur Ciceronam bija vieta starp grāmatām kā latīņu prozas meistaram."
+    }
+   ],
+   "closing": "Krūšutēls mums dod oratoru akmenī, mierīgu un mēmu. Tas slēpj to, kas biedēja Katilinu: balsi un roku, kas rāda ar pirkstu. No tā palicis tikai pirmais teikums."
+  },
+  "lesson_hugo": {
+   "title": "Viktors Igo, galvu rokā atspiedis",
+   "intro": "Etjēna Karžā uzņemtais portrets publicēts 1876. gadā slaveno parīziešu sērijā. Igo ir septiņdesmit četri gadi. Mūsu nodarbības runa ir no 1849. gada, kad viņam bija četrdesmit septiņi, bez bārdas un bez trimdas. Mēs redzam veco vīru, bet dzirdam jaunāko.",
+   "details": [
+    {
+     "title": "Gaisma uz pieres",
+     "text": "Pret vienkāršo pelēko fonu gaisma krīt uz pieres un baltajiem matiem, bet pārējo atstāj tumsā. Gan cienītāji, gan karikatūristi Igo augsto pieri padarīja par ģēnija zīmi. Fotogrāfs dara to pašu ar parastu studijas gaismu."
+    },
+    {
+     "title": "Roka pie deniņiem",
+     "text": "Pirksti spiežas deniņos, galva uz tiem atbalstās. Tā ir sena domātāja un melanholiķa poza, ko gleznotāji atkārtojuši gadsimtiem. Tā bija arī noderīga: atbalstīta galva ekspozīcijas laikā palika mierā."
+    },
+    {
+     "title": "Nogurušās acis",
+     "text": "Acis raugās lejup, mums garām, zem smagiem plakstiem, ar maisiņiem zem tām. Līdz 1876. gadam Igo bija zaudējis sievu un trīs no četriem pieaugušajiem bērniem un deviņpadsmit gadus pavadījis trimdā. Pravieša tēls parāda arī to, cik šie gadi maksājuši."
+    },
+    {
+     "title": "Baltā bārda",
+     "text": "Bārdā ass ir katrs matiņš. 1849. gadā Igo bija gludi skuvies: bārda radās trimdā un mainīja viņa tēlu. No politiķa frakā iznāca patriarhs, ko Francija iespieda pastkartēs, uz šķīvjiem un kalendāros."
+    },
+    {
+     "title": "Pulksteņa ķēde",
+     "text": "Tumšo vesti šķērso tieva, gaiša līnija: kabatas pulksteņa ķēde. Tas ir vienīgais, kas viņam spīd. Nav ne ordeņa, ne lentītes, kaut viņš bija Francijas akadēmijas loceklis un senators. Viņš nāk kā privātpersona, melnās drēbēs kā visi."
+    },
+    {
+     "title": "Uz kā balstās elkonis",
+     "text": "Ēnā lejā pa kreisi roka atspiežas pret kaut ko biezu ar diviem spīdīgiem metāla punktiem: izskatās pēc lielas, vecas grāmatas ar aizdarēm vai stūru apkalumiem. Tā ir neasa un viegli nepamanāma, bet tieši tā notur visu pozu."
+    }
+   ],
+   "closing": "Attēls mums dod pieminekli, mierīgu un nogurušu. Tas slēpj 1849. gada cīnītāju, kuru pārtrauca paša sabiedrotie, kad viņš teica, ka postu var iznīcināt."
+  },
+  "lesson_danton": {
+   "title": "Dantons Klāsensa gravīrā",
+   "intro": "Gravēts portrets, ko pārdeva grafikas veikalos un glabāja albumos. To parakstījis L. A. Klāsenss, gravieris no Nīderlandes zemēm. Revolūcijas laikā sejas ceļoja tieši tā, uz papīra. Kad Dantons 1792. gadā aicināja uz drosmi, viņam bija trīsdesmit divi gadi.",
+   "details": [
+    {
+     "title": "Augšup paceltās acis",
+     "text": "Dantons uz mums neskatās. Galva pagriezta, acis vērstas augšup un prom, it kā viņš atbildētu kādam galerijā. Tā laika mākslinieki šādu skatienu deva oratoriem un iedvesmotiem cilvēkiem. Tas saka: šis redz tālāk par zāli."
+    },
+    {
+     "title": "Seja, ko viņš neslēpa",
+     "text": "Seja ir plata, ar biezām lūpām un smagu žokli. Dantonu bija iezīmējuši bērnības nelaimes gadījumi un bakas, un viņš jokoja, ka viņa neglītums biedē. Gravieris spēku saglabā, bet rētas gandrīz pilnīgi nogludina."
+    },
+    {
+     "title": "Atvērtā apkakle",
+     "text": "Krekls ir atpogāts un kakls brīvs, lai gan kungam pieklātos sasiets kaklauts. Uz abām pusēm krīt krokota mežģīne. Kails kakls liek domāt par vīru, kas runā skaļi un kam nav laika ceremonijām. Laikabiedri visvairāk atcerējās viņa vareno balsi."
+    },
+    {
+     "title": "Pūderētie mati",
+     "text": "Mati ir pūderēti un virs auss sarullēti vecās monarhijas modē. Likumus revolūcija mainīja ātrāk nekā frizūras. Ielas vadonis bija arī advokāts, un ģērbās viņš joprojām kā advokāts."
+    },
+    {
+     "title": "Attēls no punktiem",
+     "text": "Pienāc tuvāk: sejā un svārkos gandrīz nav līniju, tikai tūkstošiem sīku punktiņu. Tā ir punktējuma gravīra, ko cienīja par maigu ādu un ēnām. Ietvaram gravieris maina paņēmienu un velk taisnas svītras, tāpēc portrets šķiet vēl apaļāks."
+    },
+    {
+     "title": "Vārds akmenī",
+     "text": "Ietvars atdarina akmens ovālu ar plāksni, gluži kā piemineklim. Zem malas sīkiem burtiem gravieris parakstījies ar vārdu „sculp.”, kas ir saīsinājums no latīņu „iegravēja”. Papīrs izliekas par marmoru, kaut pašu vīru bieži sauca par nodevēju."
+    }
+   ],
+   "closing": "Mierīgs ovāls cilvēkam, kas bija vētra. Gravīra saglabā skatienu un atvērto apkakli. Balsi tā nevar dot, un tā nesaka arī, ka 1794. gada aprīlī, deviņpadsmit mēnešus pēc runas, Dantonu giljotinēja."
+  },
+  "lesson_elizabeth": {
+   "title": "Krispeina de Pases Elizabete I",
+   "intro": "Krispeins de Pase šo portretu iegravēja 1603. gadā pēc Aizeka Olivera zīmējuma, kad Elizabete bija tikko mirusi sešdesmit deviņu gadu vecumā. Runa Tilberijā ir piecpadsmit gadus vecāka. Tas ir gan portrets, gan kapa piemineklis: latīņu teksti par viņu runā pagātnē.",
+   "details": [
+    {
+     "title": "Maza seja milzīgā apkaklē",
+     "text": "Seja aizņem pavisam nelielu lapas daļu. Ap to plešas mežģīņu apkakle, pērles, kronis un divi lieli marles spārni ar rotātām malām. Karalienes īsto vecumu gandrīz nevar nolasīt: valda tērps, un sieviete tajā gandrīz pazūd."
+    },
+    {
+     "title": "Kleita kā bruņas",
+     "text": "Kleitu vienmērīgās rindās klāj akmeņi un pērles, gluži kā bruņu plāksnes. Leģenda par krūšu bruņām Tilberijā nav vajadzīga. Miesa, ko viņa nosauca par vāju un trauslu, te pilnīgi paslēpta zem varas zīmēm."
+    },
+    {
+     "title": "Zemu turētais scepteris",
+     "text": "Labā roka scepteri tur brīvi, ar galu uz augšu, gluži kā spieķi. Otrā rokā ir valsts ābols, Dieva dotas varas zīme. Tie ir kronēšanas priekšmeti. Tādus pašus turēja karaļi, un tieši par to te ir runa."
+    },
+    {
+     "title": "Zobens un grāmata",
+     "text": "Uz galda atvērta Bībele ar uzrakstu „Verbum Dei”, Dieva vārds. Pār to pārlikts zobens, uz kura asmens lasāms „Iustitia”, taisnīgums. Karalienei, kas teica, ka pati ņems rokās ieročus, zobens ir pa rokai, bet ne rokā."
+    },
+    {
+     "title": "„Vienmēr tā pati”",
+     "text": "Zem karaļnama ģerboņa rakstīta viņas devīze „Semper eadem”, vienmēr tā pati. Latīņu vārda galotne ir sieviešu dzimtē. Tieši zem tās uzraksts vēsta, ka viņa dzimusi Griničā 1533. gadā: nemainīgai devīzei blakus nolikts datums."
+    },
+    {
+     "title": "Datums, kas paslēpts vārdā",
+     "text": "„Mortua anno MIserICorDIæ”: viņa mira žēlastības gadā. Paskaties uz lielajiem burtiem vārdā: M, I, I, C, D, I. Ja tos nolasa kā romiešu ciparus un saskaita, iznāk 1603, viņas nāves gads."
+    }
+   ],
+   "closing": "Izlasi latīņu pantus apakšā: viņai esot jaunavas seja un tērps, bet vīrišķīgs gars, kas pārsniedz viņas dzimumu. Arī 1603. gadā attēls atkārto to pašu argumentu, ko viņa izmantoja Tilberijā."
+  },
+  "lesson_douglass": {
+   "title": "Frederiks Duglass futrālī",
+   "intro": "Tas ir priekšmets, ko var paņemt rokā: apsudrabota metāla plāksne futrālī plaukstas lielumā. Semjuels Dž. Millers to izgatavoja Ekronā, Ohaio štatā, starp 1847. un 1852. gadu. Tas ir tik tuvu 1852. gada runai, ka tieši šādu seju redzēja publika Ročesterā.",
+   "details": [
+    {
+     "title": "Sarauktās uzacis",
+     "text": "Piere savilkta, mute cieši ciet, skatiens nekustīgs. Duglasam nepatika smaidošās, paklausīgās sejas, kādas baltie mākslinieki piešķīra melnādainiem cilvēkiem. Viņš nolēma, ka kamera nekad nenoķers viņu viņiem uzsmaidām. Šī bardzība ir apzināta."
+    },
+    {
+     "title": "Ģērbies kā līdzīgs",
+     "text": "Balts krekls, augsta apkakle, sasiets kaklauts un veste ar lapu rakstu. No verdzības viņš bija izbēdzis 1838. gadā, pirms mazāk nekā piecpadsmit gadiem. Kunga apģērbs ir daļa no viņa argumenta: paskaties uz mani un pasaki, ka es neesmu pilsonis."
+    },
+    {
+     "title": "Gaismas zīmēti mati",
+     "text": "Katra cirta noķer savu gaismas punktu. Dagerotipam nav ne papīra, ne negatīva: attēls guļ tieši uz pulēta sudraba, un tāpēc tas ir tik ass. Tas arī nozīmē, ka šī plāksne ir vienīgā. Otras tādas nav, ir tikai tās fotogrāfijas."
+    },
+    {
+     "title": "Samtā iespiests vārds",
+     "text": "Uz oderes divās mazās lentēs lasāms „S. J. Miller” un „Akron, O.”: fotogrāfs futrālī reklamē sevi. Ekrona ir arī pilsēta, kur 1851. gadā runāja Sodžornera Trūta. Cīņa pret verdzību un cīņa par sieviešu tiesībām gāja pa tiem pašiem ceļiem."
+    },
+    {
+     "title": "Ietvars kā dārglietai",
+     "text": "Zeltīts ietvars, spiesta apmale, sarkana maliņa, ādas futrālis: tā glabāja mīļu seju, aizvērtu, kabatā vai uz galda. Ielikt starp ģimenes dārgajiem portretiem cilvēku, kurš reiz bija ierakstīts kā īpašums, jau bija apgalvojums."
+    },
+    {
+     "title": "Laika pēdas",
+     "text": "Pa kreisi no ovāla ir tumšs traips un daži sīki plankumi. Sudraba virsma gaisā apsūb, un viens pieskāriens attēlu var izdzēst. Tāpēc plāksne dzīvo aiz stikla. Tik stipra seja turas uz kaut kā ļoti trausla."
+    }
+   ],
+   "closing": "Duglass kļuva par vienu no visvairāk fotografētajiem sava gadsimta amerikāņiem un par attēliem arī rakstīja. Viņš zināja, ka portrets uz apvainojumu var atbildēt bez vārdiem. Šis slēpj tikai viņa balsi."
+  },
+  "lesson_jaures": {
+   "title": "Anrī Manuela fotografētais Žans Žoress",
+   "intro": "Anrī Manuelam 20. gadsimta sākumā Parīzē bija pazīstama portretu studija, kur viņš fotografēja politiķus un māksliniekus. Runa Albī skolēniem ir no 1903. gada, kad Žoresam bija četrdesmit trīs gadi. Portrets pieder viņa dzīves pēdējam desmitam vai mazliet vairāk.",
+   "details": [
+    {
+     "title": "Skatiens sānis",
+     "text": "Žoress uz mums neskatās. Gaišās acis zem biezajām uzacīm vērstas pret gaismu. Šāds skatiens tālumā valstsvīriem bija pieņemts, bet te tas paliek mierīgs: nav ne sarauktas pieres, ne paslieta zoda. Šķiet, mēs iztraucējam cilvēku, kas seko savai domai."
+    },
+    {
+     "title": "Bārda matiņu pa matiņam",
+     "text": "Gaisma izceļ katru bārdas matiņu, brūnu un sirmu juku jukām. Karikatūristiem vairāk nevajadzēja: četrstūraina bārda un plats augums. Tā atgādināja arī skolotāju, un Žoress patiešām bija mācījis filozofiju Albī skolā."
+    },
+    {
+     "title": "No tumsas uz gaismu",
+     "text": "Fons aiz viņa mainās: pa kreisi melns, pa labi gandrīz balts. Gaišā fona puse sastop sejas ēnas pusi, tumšais pakausis sastop tumsu. Ar šo seno studijas paņēmienu galva izceļas kā skulptūra."
+    },
+    {
+     "title": "Svārki bez sīkumiem",
+     "text": "Attēla apakšējā puse ir gandrīz melna: ne pogu, ne roku, ne rotājumu. Fotogrāfs ir atņēmis oratora lielo rīku, žestu. Laikabiedri viņu apraksta ar rokām kustībā un dūri, kas sit takti. Te runāt atstāta tikai galva."
+    },
+    {
+     "title": "„Député”",
+     "text": "Augšā lasāms „Jean Jaurès, Député”, tas ir, deputāts. Šāds iespiests uzraksts pieder pārdošanai domātam attēlam: vēlētāji politiķu portretus pirka, tāpat kā mēs šodien viņiem sekojam ekrānā. Amats ir nosaukts, partija nav."
+    },
+    {
+     "title": "Nosvītrots un labots numurs",
+     "text": "Stūrī kāds uzrakstījis numuru, to nosvītrojis un sācis no jauna. Tā ir arhīva pēda: šo eksemplāru glabāja ziņu aģentūra Ņujorkā. Franču sociālists bija kļuvis par seju, kas amerikāņu avīzēm varēja ievajadzēties jebkurā brīdī."
+    }
+   ],
+   "closing": "Portretā vairāk ir domātāja nekā oratora. Tas ir tuvu Albī vārdiem: meklēt patiesību un to pateikt. Beigas tas nerāda: 1914. gada 31. jūlijā viņu nogalināja Parīzes kafejnīcā."
+  },
+  "lesson_joseph": {
+   "title": "Edvarda Kērtisa fotografētais virsaitis Džozefs",
+   "intro": "Edvards Kērtiss virsaiti Džozefu fotografēja 1903. gadā, divdesmit sešus gadus pēc padošanās. Džozefam bija ap sešdesmit trim gadiem, un nākamajā gadā viņš nomira, joprojām tālu no savas ielejas. Attēlu Kērtiss iekļāva milzīgajā darbā par Ziemeļamerikas pirmiedzīvotājiem.",
+   "details": [
+    {
+     "title": "Seja pavisam tuvu",
+     "text": "Kērtiss kameru pievirza tuvu un seju izgaismo no vienas puses. Redzama katra līnija: pieres krokas, maisiņi zem acīm, lejup vilkta mute. Fons atstāts tukšs, un nekas nesaka, kur mēs esam. Svarīga ir tikai šī seja."
+    },
+    {
+     "title": "Acis, kas sastop mūsējās",
+     "text": "Acis nav vienādi izgaismotas: viena ir gaišāka, otra slīgst ēnā. Viņš skatās tieši uz mums, bez dusmām un bez lūguma. Te bieži salasa vārdus „mana sirds ir slima un skumja”, bet šo teikumu atnesam mēs, fotogrāfija to nesaka."
+    },
+    {
+     "title": "Augšup saslietie mati",
+     "text": "Mati virs pieres saķemmēti augstu un atpakaļ. Nepersu vidū šo sasukājumu saistīja ar tiem, kas turējās pie senās ticības un rezervātā negribēja kļūt par kristīgiem zemkopjiem. Arī 1903. gadā to nēsāt bija veids, kā pateikt „nē”."
+    },
+    {
+     "title": "Gliemežvāku diski",
+     "text": "No gredzeniem pie ausīm karājas divi lieli, balti gliemežvāku diski. Klusā okeāna gliemežvāki tirdzniecībā ceļoja tālu iekšzemē no tautas pie tautas. Šīs rotas stāsta par bagātu, sakaru pilnu pasauli. Publika bija gaidījusi redzēt tikai postu."
+    },
+    {
+     "title": "Krelļu rindas",
+     "text": "Krelļu virtenes krīt vairāk nekā desmit lokos un tver tikpat daudz gaismas kā seja. Kopā ar kažokādas sloksnēm abās pusēs tās viņu ietver gandrīz kā svinību mantija. Kameras priekšā viņš nācis, ģērbies svinīgam brīdim."
+    },
+    {
+     "title": "Ko uzraksts nepasaka",
+     "text": "Malā rakstīts „Chief Joseph – Nez Percé” un nekas vairāk: ne vietas, ne dzimšanas gada, ne vārda par izsūtīšanu. Sīkiem burtiem citviet ir plates numurs, autortiesību atzīme un iespiedējs. Attēls bija prece, un piederēja tas fotogrāfam."
+    }
+   ],
+   "closing": "Kērtiss gribēja fiksēt to, ko sauca par izzūdošu rasi, un viņa maigie brūnie toņi vēsturei piešķir likteņa izskatu. Taču nekas nebija izzudis pats no sevis: Džozefs joprojām lūdza Vašingtonai savu zemi."
+  },
+  "lesson_caesar": {
+   "title": "Kamučīni zīmētā Cēzara nāve",
+   "intro": "18. gadsimta 90. gados Romā jaunais Kamučīni gatavoja milzīgu gleznu par Cēzara slepkavību. Šī ir darba lapa ar spalvu un lavējumu. Šekspīra luga ir divus gadsimtus vecāka, pats notikums astoņpadsmit. Mēs redzam mākslinieku, kas meklē savu ainu.",
+   "details": [
+    {
+     "title": "Cēzars vidū",
+     "text": "Galvā viņam lapu vainags, viņš pa pusei piecēlies no sēdekļa, rokas izplestas uz abām pusēm. Ar vienu viņš atgrūž kādu vīru, otra ceļas pretī duncim. Ķermenis lapas vidū veido krustu: uz to ved visas zīmējuma līnijas."
+    },
+    {
+     "title": "Duncis gaisā",
+     "text": "Asmens pacelts virs paša uzbrucēja galvas pret tukšu papīru, lai to neviens nepalaistu garām. Kamučīni izvēlas mirkli pirms dūriena. Nav ne brūces, ne asiņu: šausmas gleznotājs atstāj mūsu iztēlei, kā to darīja antīkās traģēdijas."
+    },
+    {
+     "title": "Vilnis no kreisās puses",
+     "text": "Sazvērnieki nāk kā viena masa, noliekušies uz priekšu, aiz viņiem pacelts vēl viens asmens. Togas zīmētas garās, paralēlās līknēs, kas aci ved pa labi. Rokas atkārtojas kā ritms, un pulks kustas, it kā tam būtu viens ķermenis."
+    },
+    {
+     "title": "Vīrs, kas atraujas",
+     "text": "Pa labi vecāks bārdains vīrs sēdeklī atmetas atpakaļ, rokas atplestas. Viņš nepalīdz un nesit. Antīkie autori raksta, ka lielākā daļa senatoru par sazvērestību nezināja un sēdēja, bailēs sastinguši. Te attēla skatītājs atrod savu līdzinieku."
+    },
+    {
+     "title": "Statuja, kas vēro",
+     "text": "Uz augsta postamenta virs uzbrucējiem stāv kails varonis. Antīkie autori stāsta, ka Cēzars krita pie Pompeja, sava uzvarētā sāncenša, statujas. Zīmējums, visticamāk, sagatavo šo rūgto sīkumu: mirušais ienaidnieks no augšas noskatās uz savu uzvaru."
+    },
+    {
+     "title": "Statujas trijos vilcienos",
+     "text": "Paskaties uz nišām: katrai statujai pietiek ar dažām ātrām līnijām, un arkas pat nav vienādas. Citur lavējums jau izvieto ēnas. Roka vēl domā. Pabeigtajā gleznā viss būs gluds, un šī steiga būs pazudusi."
+    }
+   ],
+   "closing": "Viena vīra te trūkst: Marka Antonija, kuru sazvērnieki bija aizkavējuši ar sarunu aiz durvīm. Šekspīra lugā tieši viņš pūlim parādīs to, ko šis zīmējums rāda mums: brūces un vīrus, kas tās cirta."
+  },
+  "lesson_s_pericles": {
+   "title": "Perikls runā Filipa fon Folca gleznā",
+   "intro": "Runa teikta 431. gadā p. m. ē. Minhenes gleznotājs Filips fon Folcs to iztēlojās 1852. gadā, un mēs redzam gleznas fotogrāfiju, ko pārdeva kādus divdesmit piecus gadus vēlāk. Trīs laikmeti uzklāti cits uz cita, un mūsējais ir ceturtais.",
+   "details": [
+    {
+     "title": "Bruņucepure un roka",
+     "text": "Perikls stāv augstāk par visiem, viena roka izstiepta pār pūli, otra uz krūtīm. Bruņucepure nāk no antīkajiem krūšutēliem, kas viņu vienmēr rāda ar to. Plūtarhs apgalvo, ka mākslinieki tā slēpuši viņa galvas neparasto garumu."
+    },
+    {
+     "title": "Pilsēta kā arguments",
+     "text": "Aiz pūļa paceļas Akropole ar lielajiem vārtiem, Partenonu un bronzas Atēnu ar šķēpu. Runā Perikls pilsētu slavē pirms kritušajiem. Gleznotājs to pārvērš telpā: roka rāda tieši uz celtnēm."
+    },
+    {
+     "title": "Tie, kas nepiekrīt",
+     "text": "Pa kreisi vīrs tumšā apmetnī izstiepj roku un rāda ar pirkstu; citi sarauc pieri, un kāds karavīrs paceļ roku. Ne visi viņu apbrīno. Karš bija viņa politika, un daudzi viņu par to vainoja. Folcs glezno strīdu."
+    },
+    {
+     "title": "Klausītāji labajā pusē",
+     "text": "Te neviens nekliedz. Viens zodu atspiedis plaukstā, cits sakrustojis rokas, jauneklis lapu vainagā puskails sēž uz kāpnēm. Ar šīm pozām gleznotājs parāda visus klausīšanās veidus: apsvērt, šaubīties, sapņot."
+    },
+    {
+     "title": "Milzu seja",
+     "text": "Apakšā pa kreisi guļ milzīga marmora galva, tai blakus vīrs ar kaltu. Partenona tēlnieki strādā publikas vidū. Tukšās acis raugās ārā no gleznas pāri dzīvo galvām, un tā ir lielāka par ikvienu no viņiem."
+    },
+    {
+     "title": "Rotas uz zemes",
+     "text": "Notupies vīrs iegremdē roku platā traukā un izceļ krelļu virteni; ap viņu guļ audumi, trauki un dārglietas. Gleznotājs to nepaskaidro. Taču priekšplānā tās tver gaismu un atgādina, ka pilsēta bija bagāta un ka tās sabiedrotie maksāja."
+    }
+   ],
+   "closing": "Pameklē mirušos: nav neviena šķirsta, un neviens neraud. Apglabāja kapsētā aiz mūriem. Folcs ir paturējis Atēnu slavu un izlaidis to, kāpēc runa vispār bija vajadzīga."
+  },
+  "lesson_s_socrates": {
+   "title": "Sokrata nāve Dāvida gleznā",
+   "intro": "Dāvids to gleznoja Parīzē 1787. gadā, divus gadus pirms revolūcijas un vairāk nekā divus tūkstošus gadu pēc notikuma. Redzama Sokrata pēdējā stunda, apmēram mēnesi pēc tiesas, kurā viņš teica mūsu nodarbības runu. Avots ir Platona „Faidons”.",
+   "details": [
+    {
+     "title": "Paceltais pirksts",
+     "text": "Sokrats turpina mācīt. Platons raksta, ka pēdējo dienu viņš pavadījis, pierādot, ka dvēsele nemirst, un pirksts rāda augšup. Septiņdesmitgadīgam vīram Dāvids piešķir atlēta krūtis: pats ķermenis saka, ka viņš nav uzveikts."
+    },
+    {
+     "title": "Atstarpe virs kausa",
+     "text": "Otra roka atvērta virs indes kausa un tam vēl nepieskaras. Viņš pat uz to neskatās. Visa glezna griežas ap šiem dažiem centimetriem tumšas sienas. Nāvi viņš paņems tā, kā sarunājoties kaut ko paņem no galda."
+    },
+    {
+     "title": "Vīrs, kas nespēj skatīties",
+     "text": "Jaunais vīrs sarkanajā apģērbā ir atnesis indi. Viņš pasniedz kausu, pagriež muguru un ar roku aizklāj acis. Raud cietuma kalps, bet notiesātais ir mierīgs. Viņam Dāvids atdod spēcīgāko krāsu gleznā."
+    },
+    {
+     "title": "Platons, vecs un klāt neesošs",
+     "text": "Gultas kājgalī ar noliektu galvu sēž vecs vīrs pelēkā, viņam blakus rullis un tintnīca: Platons. Īstenībā viņam bija ap divdesmit astoņiem gadiem, un viņš raksta, ka todien esot slimojis. Dāvids glezno autoru, kas atcerēsies, it kā aina nāktu no viņa prāta."
+    },
+    {
+     "title": "Roka uz ceļgala",
+     "text": "Kritons, vecais draugs, tur Sokratu aiz kājas un raugās augšup uz viņu. Viņš bija piedāvājis bēgšanu, un Sokrats atteicās. Šis tvēriens ir pēdējais mēģinājums viņu noturēt. Aiz viņa citi aizsedz seju vai atspiežas pret sienu."
+    },
+    {
+     "title": "Ģimene uz kāpnēm",
+     "text": "Dziļumā aiz arkas pa pakāpieniem kāpj mazi stāvi, un viens atskatās. Tā ir ģimene, aizsūtīta prom, lai asaras netraucētu sarunu. Gandrīz visi viņus nepamana: filozofa mājinieki uzgleznoti kā sīkums."
+    }
+   ],
+   "closing": "Uz grīdas guļ atvērta ķēde: viņš jau ir brīvs, saka glezna. Tā viņu padara par marmora varoni. Tiesas Sokrats bija neveiklāks un smieklīgāks vīrs, kas nemitējās atkārtot, ko nezina."
+  },
+  "lesson_s_hortensia": {
+   "title": "Robinē Testāra Hortensija",
+   "intro": "Hortensija Romā runāja 42. gadā p. m. ē. Robinē Testārs, franču galma gleznotājs, viņu iztēlojās ap 1490. gadu, ilustrējot Bokačo grāmatu par slavenām sievietēm. Romiešus viņš ģērbj drēbēs, kādas ik dienu redzēja sev apkārt.",
+   "details": [
+    {
+     "title": "Augšup pavērstā seja",
+     "text": "Viņa paceļ zodu pret vīriem augšā, un viņas vaigu krāso smalkas, sarkanas līnijas. Mute ir pavērta: viņa runā. Gleznotājs viņai piešķīris skaidrāko profilu visā ainā, lai mēs zinātu, kam šis attēls pieder."
+    },
+    {
+     "title": "Rokas, kas pierāda",
+     "text": "Pašā vidū pret kailo mūri izceļas divas lielas, atvērtas plaukstas. Viduslaiku attēlos runā rokas: šis žests pieder cilvēkam, kas izklāsta lietu. Viņai nav ne papīra, ne ieroča."
+    },
+    {
+     "title": "Trīs vīri pie malas",
+     "text": "Tie ir triumviri, trīs Romas kungi. Slīpā mala viņus novieto virs sievietēm, un skatieni vērsti lejup. Taču viņi iespiesti stūrī, un pirksti ieķērušies malā. Varas vieta izskatās neērtāka par vietu lejā."
+    },
+    {
+     "title": "Roka pie mutes",
+     "text": "Trešais vīrs ar roku aizsedz muti. Pārsteigums, apmulsums, čuksts? Gleznotājs to nesaka. Blakus sievietei, kas runā, viņš nolicis varenu vīru, kas klusē. Vēsture piekrīt: daļēji viņiem nācās piekāpties."
+    },
+    {
+     "title": "Sievietes aiz viņas",
+     "text": "Durvīs stāv vēl divas sievietes, pa pusei aizsegtas ar lielo, zilo kapuci. Viņas pārstāv tās tūkstoš četri simti, kam bija jāmaksā. Vienai ap acīm ir pelēkas ēnas, un viņa šķiet noraizējusies, otra vēro ar mierīgu seju. Hortensija nav viena."
+    },
+    {
+     "title": "Raksti, kas spīd cauri",
+     "text": "Paskaties uz pelēko mūri: tur parādās burtu rindas, kas skrien otrādi. Tas nav uzraksts. Tas ir teksts pergamenta otrā pusē, kas pēc pieciem gadsimtiem spīd cauri. Attēls ir grāmatas lapa, un stāsts burtiski stāv aiz tā."
+    }
+   ],
+   "closing": "Sermuļāda un kleitas Romai neder, bet izkārtojums ir pareizs: vara augšā, sieviete lejā, un starp viņiem tikai viņas rokas un balss. Forums ar pūli attēlā ir izlaists."
+  },
+  "lesson_s_tariq": {
+   "title": "Teodora Hozemana iztēlotais Tāriks",
+   "intro": "Teodors Hozemans bija ilustrators Berlīnē 19. gadsimta vidū. Tārika attēlu viņš nekad nebija redzējis, jo tāda nav: viņus šķir vairāk nekā vienpadsmit gadsimtu. Lasītājiem viņš deva to, ko tie gaidīja no Austrumu iekarotāja: krāšņumu un cildenumu.",
+   "details": [
+    {
+     "title": "Bruņucepure kā no teātra",
+     "text": "No bruņucepures, ko aptin turbāns, izslejas divi zelta spārni. No 711. gada karaspēka nekas tamlīdzīgs nav zināms. Hozemans sajauc antīko varoni, bruņinieku un skatuves Austrumus. Tērps stāsta par 19. gadsimta Berlīni, nevis par Ziemeļāfriku."
+    },
+    {
+     "title": "Līkais zobens",
+     "text": "Paceltais asmens ir garākā līnija attēlā un ved aci ārā no tā. Eiropas attēlos līks zobens ir parastā Austrumu zīme. 711. gadā arābu un berberu zobeni bija taisni, un līkie izplatījās gadsimtus vēlāk."
+    },
+    {
+     "title": "Vairogs kā saule",
+     "text": "Apaļais vairogs ir gaišākais plankums, gandrīz pašā vidū. Mākslinieks labi prata savu tehniku: melns, graudains krīts ēnām, tad pa virsu līdzenas krāsas, dzeltena, sarkana un zaļa. Metāls šķiet spīdam, kaut papīrs ir blāvs."
+    },
+    {
+     "title": "Zirgs, kas klanās",
+     "text": "Zirgs izliec kaklu un tur galvu zemu zem zelta un sarkaniem pušķiem. Tas soļo lēni, kamēr jātnieks izpilda savu lielo žestu. Šāds parādes solis nāk no karaļu jātnieku portretiem, ko Eiropas mākslinieki zināja no galvas."
+    },
+    {
+     "title": "Pelēkais karaspēks",
+     "text": "Aiz zirga karavīri izkūst zilpelēkos putekļos: šķēpi, bruņucepures, zirgu muguras. Hozemans tos zīmē ātri un gandrīz bez krāsas. Paņēmiens paceļ varoni, bet parāda arī, kā darbojas leģenda: viens vārds paliek, pārējie kļūst par miglu."
+    },
+    {
+     "title": "Pakalni, bet jūras nav",
+     "text": "Paskaties uz apvārsni: gaiši pakalni no vienas malas līdz otrai. Slavenais teikums saka „jūra ir aiz jums”, bet te nav ne jūras, ne kuģa, ne šauruma. Mākslinieks ilustrē iekarotāju. Varbūt runu viņš nekad nebija lasījis."
+    }
+   ],
+   "closing": "Attēlam un runai ir kas kopīgs: abus ilgi pēc Tārika radīja ļaudis, kam bija vajadzīgs varonis. Vienīgais, kas tēlu saista ar cilvēku, ir viens iespiests vārds zem attēla: „Tarik”."
+  },
+  "lesson_s_luther": {
+   "title": "Lūkasa Krānaha Luters",
+   "intro": "Lūkass Krānahs, Saksijas galma gleznotājs, dzīvoja vienā pilsētā ar Luteru un viņu labi pazina. Gravīru viņš radīja 1520. gadā, dažus mēnešus pirms Vormsas. Šoreiz mums ir runātāja seja, zīmēta pēc dabas un gandrīz runas laikā.",
+   "details": [
+    {
+     "title": "Acis zem uzacīm",
+     "text": "Acis guļ dziļi zem spēcīgas pieres krokas un skatās mums garām. Krānahs neglaimo: vaigi iekrituši, kauli redzami. Tas ir vīrs ap trīsdesmit sešiem gadiem, kas gavē un par daudz strādā. Vēlāk Vācija iepazina krietni tuklāku Luteru."
+    },
+    {
+     "title": "Matu gredzens",
+     "text": "Galvvidus noskūts, un ap to stiepjas īsu sprogu vainags. Tā ir tonzūra, mūka zīme. 1520. gadā Luters jau drukātos rakstos uzbrūk pāvestam, bet joprojām nēsā matus un tērpu, kādus prasa ordenis, ko viņš drīz pametīs."
+    },
+    {
+     "title": "Aizvērtā mute",
+     "text": "Lūpas ir stingras, un kaktiņš mazliet savilkts. Ap tām Krānahs liek sīkus punktus un īsas, izliektas svītras, un āda šķiet dzīva. Šī mute lūgs vienu dienu pārdomām un pēc tam atteiksies jebko atsaukt."
+    },
+    {
+     "title": "Gandrīz tukšais tērps",
+     "text": "Platā kapuce un pleci ir tikai iezīmēti: apveids, dažas ēnas, pārējais ir balts papīrs. Viss darbs ielikts galvā. Lielā, gaišā auduma masa kalpo kā krūšutēla pamats, un pret to seja kļūst tumšāka un spēcīgāka."
+    },
+    {
+     "title": "Divu attēlu sacensība",
+     "text": "Latīņu teksts saka, ka Luters pats izteicis sava prāta mūžīgo tēlu, bet Lūkass tikai mirstīgos vaibstus. Tas ir skaists mākslinieka paklanījums: ja gribi īsto portretu, lasi grāmatas. Zem tā ir 1520. gads un spārnota čūska, viņa zīme."
+    },
+    {
+     "title": "Spoks malā",
+     "text": "Pa kreisi no pieres redzamas noklīdušas līnijas: slīpa švīka, dažas cirtas. Tie nav netīrumi. Šķiet, Krānahs uz tās pašas vara plates izmēģināja mazu galvu un tad to nodzēsa, bet ne līdz galam."
+    }
+   ],
+   "closing": "Iespējams, portrets izskatījās pārāk ietiepīgs: drīz parādījās cits, kur Luters ir maigāks un ar grāmatu rokā. Šis ir tuvāk Vormsai. Kalsns vīrs viens ar savu pārliecību."
+  },
+  "lesson_s_vieira2": {
+   "title": "Veronezes svētais Antonijs un zivis",
+   "intro": "Šo leģendu Veroneze uzgleznoja Venēcijā ap 1580. gadu. Vieira par to pašu stāstu sprediķoja Brazīlijā 1654. gadā, un nav zināms, ka viņš gleznu būtu redzējis. Kopīgs viņiem ir svētais, jūra un viltība: runāt uz zivīm, lai dzirdētu cilvēki.",
+   "details": [
+    {
+     "title": "Svētais pret debesīm",
+     "text": "Antonijs stāv viens uz klints, izgriezts pret mākoņiem. Ķermenis liecas kā loks: kājas uz vienu pusi, roka uz otru. Viņa tērpa pelēkais ir nabadzīgākā krāsa gleznā, un tā nolikta augstākajā vietā."
+    },
+    {
+     "title": "Pirksts, kas rāda",
+     "text": "Plauksta atraujas no ķermeņa un apstājas virs tukša ūdens. Tai paklausa visa glezna, gan sejas, gan rokas. Tas ir žests oratoram, kas maina klausītājus: jūs neklausāties, tad es runāšu uz viņām."
+    },
+    {
+     "title": "Baltās lilijas",
+     "text": "Mūka pleca priekšā izslejas baltu liliju zars. Lilija ir tīrības zīme un viena no svētā Antonija no Padujas parastajām pazīšanās zīmēm. 1580. gada skatītājam zieds bija tikpat skaidrs kā uzrakstīts vārds."
+    },
+    {
+     "title": "Krāsainais pūlis",
+     "text": "Sarkans apmetnis, dzeltenais, rozā zīds, kaila mugura, balti turbāni: te Venēcijas gleznotājs ir savās mājās. Austrumnieciskās drēbes tā laika acīs iezīmē ļaudis, kam patiesā ticība sveša. Tie ir tie, kas negribēja klausīties, un tagad viņi blenž."
+    },
+    {
+     "title": "Tumšā puse",
+     "text": "Gandrīz puse audekla ir jūra, gandrīz melna, ar gaišiem plankumiem uz virsmas. Zivis grūti atrast, un krāsas laika gaitā, visticamāk, kļuvušas tumšākas. Kompozīcija ir drosmīga: sprediķa īstie klausītāji ir milzīgs tukšums."
+    },
+    {
+     "title": "Otrs mūks",
+     "text": "Aiz pūļa noskatās otrs mūks tādā pašā pelēkā tērpā, ko pret tumšo nogāzi viegli nepamanīt. Laikam tas ir svētā pavadonis. Viņš stāv tur, kur sludinātājs reti paskatās: aiz publikas. Tālumā pret gaismu iezīmējas pilsētas torņi."
+    }
+   ],
+   "closing": "Leģendā zivis ir labas un kauns jājūt cilvēkiem. Vieira iet tālāk: viņa zivis aprij cita citu, lielās mazās, un kolonistiem solos bija jāpazīst pašiem sevi."
+  },
+  "lesson_s_henry": {
+   "title": "„Dodiet man brīvību” Currier & Ives litogrāfijā",
+   "intro": "Ņujorkas izdevēji Currier & Ives pārdeva lētas krāsainas bildes, ko karināt mājās pie sienas. Šī iznāca 1876. gadā, ASV simtajā dzimšanas dienā. Runa ir no 1775. gada. Tolaik ainu neviens neuzzīmēja, tāpat kā neviens nepierakstīja vārdus.",
+   "details": [
+    {
+     "title": "Roka un dūre",
+     "text": "Viena roka uzsviesta pret griestiem, otra savilkta uz krūtīm. Abas teikuma puses kļuvušas par diviem žestiem: augšā brīvība, pie sirds dzīvība, ko viņš piedāvā. Garie, brūnie svārki viņu atšķir no visiem zilajiem."
+    },
+    {
+     "title": "Roku mežs",
+     "text": "Roku ceļ visi: attēlā reizē redzami aplausi un zvērests. Atmiņa te visu sakārtojusi. Balsojums, kas sekoja, bija ļoti līdzīgs, un liecinieki pēc pēdējiem vārdiem atcerējās drīzāk dziļu klusumu nekā gaviles."
+    },
+    {
+     "title": "Vīrs, kas nekustas",
+     "text": "Pa kreisi sēž vīrs violetā apmetnī, plauksta uz galda, lūpas ciet. Visā satraukumā viens viņš paliek mierā. Māksliniekam viņš bija vajadzīgs: kustība izskatās spēcīgāka blakus cilvēkam, kas tajā nepiedalās."
+    },
+    {
+     "title": "Papīrs uz galda",
+     "text": "Zem kāda delegāta plaukstas guļ lapa, un pirmais vārds tajā šķiet „Resolved”, „nolemts”. Henrijs patiešām aizstāvēja lēmumprojektu: Virdžīnijai jāgatavo aizsardzība. Attēls atceras, ka šis sauciens vispirms bija arguments balsojumam."
+    },
+    {
+     "title": "Protokols, kura nebija",
+     "text": "Pie galda atbalstīti biezi papīri ar uzrakstu „Proceedings of the Virginia Assembly”. Tie liek domāt, ka viss tika pierakstīts. Īstenībā runas pieraksta nav: citēto tekstu atjaunoja Viljams Vērts un iespieda 1817. gadā."
+    },
+    {
+     "title": "Baznīca, kas kļuvusi par pili",
+     "text": "Paskaties augšup: kolonnas, sarkans aizkars, galerija ar skatītājiem. Sapulce notika vienkāršā koka baznīcā Ričmondā, ko tagad sauc par Svētā Jāņa baznīcu. Pēc simt gadiem valsts dzimšanai šķita vajadzīga krāšņāka skatuve."
+    }
+   ],
+   "closing": "Paraksts šos vārdus sauc par „revolūcijas kaujas saucienu”. Attēls rāda to, ko amerikāņi gribēja atcerēties 1876. gadā, un 1775. gada diena tajā paliek paslēpta. Tas pats sakāms par runas tekstu."
+  },
+  "lesson_s_mirabeau": {
+   "title": "Aleksandra Evarista Fragonāra Mirabo",
+   "intro": "Aina notika 1789. gada 23. jūnijā. Fragonārs, slavenā gleznotāja dēls, pie tās ķērās ap 1830. gadu, tūlīt pēc citas revolūcijas. Jaunais parlaments savai zālei meklēja tieši šā brīža gleznu, un konkursā piedalījās vairāki mākslinieki.",
+   "details": [
+    {
+     "title": "Vīrs kreisajā pusē",
+     "text": "Mirabo izslejas pāri soliem, ģērbies melnā, roka taisna kā barjera. Fragonārs viņu nenoliek vidū: viņš ir malā, pret gaišu mūri, kas izgriež profilu. Žestam jāšķērso visa telpa."
+    },
+    {
+     "title": "Sūtnis baltā",
+     "text": "Viņam pretī gaišā apmetnī stāv marķīzs de Drē-Brezē, karaļa sūtīts. Roku izstiepj arī viņš. Divi žesti sarunājas pāri pūļa galvām. Viņam ir skaistāks tērps un gaisma, bet neviens viņam vairs neklausa."
+    },
+    {
+     "title": "Gaismas stars",
+     "text": "Zāli no labā augšējā stūra uz kreiso apakšējo šķērso saules stars. Tas pārslīd pāri karaļa sūtnim un beidzas deputātu pusē. Iespējams, gleznotājs gribēja, lai gaisma nostājas vienā pusē. Vismaz debates tā padara līdzīgas negaisam."
+    },
+    {
+     "title": "Tumšs apveids logā",
+     "text": "Lielo pusapaļo logu aizsedz melna masa, un tās galā ir kas līdzīgs kronim. Laikam tas ir karaļa troņa baldahīns pretgaismā. Karalis ir aizgājis, un viņa vieta tagad ir ēna dienas priekšā."
+    },
+    {
+     "title": "Cepures, soli, kājas",
+     "text": "Priekšplānā viss ir kustībā: viens atliecas un vicina cepuri, citi griežas vai kāpj pāri soliem. Ota ir ātra un daudzas sejas atstāj nepabeigtas. Trešajai kārtai bija likts ģērbties melnā, un šis melnums kļūst par masu, par spēku."
+    },
+    {
+     "title": "Sīkie liecinieki",
+     "text": "Augstu starp kolonnām lejup skatās divi vai trīs pavisam mazi stāvi. Tie rāda zāles mērogu, ko gleznotājs padara milzīgu. Tie arī atgādina, ka debatēm sekoja publika: šeit teiktais ātri nonāca Parīzes ielās."
+    }
+   ],
+   "closing": "Mirabo atbildes versijas atšķiras. Glezna no šīs grūtības izvairās, jo tajā nav vārdu. Tā patur to, par ko visi vienisprātis: viens vīrs piecēlās, izstiepa roku un neaizgāja."
+  },
+  "lesson_s_robespierre": {
+   "title": "Robespjērs ap trīsdesmit diviem gadiem",
+   "intro": "Portretu ap 1790. gadu gleznojis nezināms mākslinieks, īsi pirms 1791. gada 30. maija runas pret nāvessodu. Robespjērs bija Arrasas deputāts, nedaudz pāri trīsdesmit. Lai viņu ieraudzītu tā laika acīm, uz brīdi jāaizmirst, kas nāca vēlāk.",
+   "details": [
+    {
+     "title": "Smaida ēna",
+     "text": "Mutes kaktiņi mazliet paceļas, un acis mūs vērīgi uzlūko. Gaisma ir maiga. Mēs šajā sejā meklējam terora vīru un neatrodam. Tā ir portreta mācība: seja nākotni neizpauž."
+    },
+    {
+     "title": "Pūderētie mati",
+     "text": "Mati sānos saritināti un balti pūderēti, un daļa saplūst ar tumšo fonu. Šo rūpīgo stilu Robespjērs paturēja līdz galam, kad daudzi revolucionāri no tā jau bija atteikušies. Ienaidnieki par viņa kārtīgumu smējās, bet tas bija sava veida disciplīna."
+    },
+    {
+     "title": "Ar mīlestību gleznots kaklauts",
+     "text": "Baltais audums sasiets lielā pušķī un krīt krokās. Gleznotājs seko katrai krokai, un tā ir gaišākā un brīvākā vieta gleznā. Deputāts dzīvoja no savas algas, drēbju viņam bija maz, bet tām bija jābūt nevainojamām."
+    },
+    {
+     "title": "Svītras uz svītrām",
+     "text": "Svārkiem ir smalkas, brūnas svītras, vestei zem tiem dzeltenas un tumšas, un atloki ir ļoti plati. Tā ir 1790. gada jaunākā mode. Revolūcijai vēl nebija savas uniformas: šis stingrais jurists ģērbjas kā elegants jauneklis."
+    },
+    {
+     "title": "Apkārt nekā",
+     "text": "Fons ir vienkārši brūna tumsa: ne grāmatas, ne galda, ne runas rokās. Daudzi deputāti labprāt ļāvās gleznoties ar sava darba rīkiem. Te ir tikai cilvēks, un smagais zelta ietvars klusumu ap viņu padara vēl lielāku."
+    }
+   ],
+   "closing": "Jaunais vīrs ietvarā prasīja, lai valsts nekad nenogalinātu. Pēc trim gadiem uz giljotīnu bija aizgājuši daudzi, un 1794. gada 28. jūlijā uz tās nomira arī viņš. Portrets zina tikai pirmo teikumu."
+  },
+  "lesson_s_napoleon": {
+   "title": "Atvadas Fontenblo Orasa Vernē gleznā",
+   "intro": "Napoleons atvadījās 1814. gada 20. aprīlī. Orass Vernē ainu uzgleznoja 1825. gadā, kad karaļi bija atgriezušies un trīskrāsu karogs Francijā bija aizliegts. Gleznotājs bija liels imperatora cienītājs, un to var redzēt.",
+   "details": [
+    {
+     "title": "Divas sejas blakus",
+     "text": "Ģenerālis Petī tur Napoleonu ap vidu, un viņa sirmā galva gandrīz skar imperatora galvu. Viena seja ir aizkustināta, otra šķiet izcirsta akmenī. Napoleons uz viņu neskatās, viņš jau raugās uz karogu. Un tomēr šajā vienā vīrā viņš apskauj visus pārējos."
+    },
+    {
+     "title": "Atvērtā plauksta",
+     "text": "Imperatora kreisā roka šķērso gleznas vidu un beidzas ar atvērtu plaukstu. Tā prasa karogu un reizē kaut ko atdod. Visa runa ir šajā pārejā no vārdiem uz žestu: visus viņš apskaut nevar, tāpēc noskūpstīs ērgli."
+    },
+    {
+     "title": "Ērglis un trīs krāsas",
+     "text": "Kāta galā spīd mazais, zeltītais ērglis, kādu Napoleons deva katram pulkam. Zem tā zīds, smags no zelta burtiem. 1825. gadā karaļa karogs bija balts: uzgleznot trīs krāsas tik spilgti nozīmēja politisku rīcību."
+    },
+    {
+     "title": "Karavīrs, kas slēpj acis",
+     "text": "Vīrs, kas nes karogu, to tur ar vienu roku un ar otru aizsedz seju. Gvardes grenadierim nebija lemts raudāt. Asaras Vernē mums nerāda, un tieši tāpēc tās kļūst spēcīgākas."
+    },
+    {
+     "title": "Cepure uz zemes",
+     "text": "Tukšajā vietā mūsu priekšā putekļos viena pati guļ melna cepure. Laikam tā nokritusi ģenerālim, kad viņš metās uz priekšu, jo viņš ir kailu galvu. Maza nekārtība ceremonijā stāsta, ka šīs jūtas neviens nebija plānojis."
+    },
+    {
+     "title": "Sarkanie svārki malā",
+     "text": "Pašā labajā malā stāv vīrs sarkanā britu uniformā ar tumšu saiti ap galvu. Sabiedrotie bija atsūtījuši virsniekus, kam Napoleons jāpavada uz Elbu; brits Nīls Kempbels nupat bija ievainots galvā. Ģimenes ainā te ir apsargs."
+    }
+   ],
+   "closing": "Leģendas labā glezna darījusi tikpat daudz kā runa. Par sakāvi, mirušajiem un nogurušo valsti tā klusē. Un pēc nepilna gada tas, kurš aizgāja, atgriezās."
+  },
+  "lesson_s_bolivar": {
+   "title": "Hosē Hila de Kastro Bolivars",
+   "intro": "Hosē Hils de Kastro, Limā dzimis gleznotājs ar afrikāņu saknēm, portretēja neatkarības vadoņus. Te ir Bolivars 1825. gadā, varas virsotnē, desmit gadus pēc trimdā rakstītās Jamaikas vēstules un sešus gadus pēc Angosturas runas.",
+   "details": [
+    {
+     "title": "Kalsna, modra seja",
+     "text": "Mati no pieres jau atkāpjas, vaigos ir rievas, acis plati atvērtas un vērstas uz mums. Viņam ir ap četrdesmit diviem gadiem. Par portretu, kas tajā gadā tapa Limā, Bolivars rakstīja, ka tas ir vislielākajā mērā precīzs un līdzīgs. Tātad varoņa maskas te nav, ir noguris cilvēks."
+    },
+    {
+     "title": "Zelta lapas",
+     "text": "Katra izšuvuma lapa gleznota atsevišķi, gandrīz plakana, ar skaidru malu. Hils de Kastro nāca no baznīcu glezniecības pasaules, kur svēto godina ar zeltu un rakstu. Tādu pašu pacietību viņš velta republikas ģenerālim."
+    },
+    {
+     "title": "Paslēptā roka",
+     "text": "Labā roka saliekta, un plauksta pazūd svārkos. Šo pozu eiropieši pazina no Napoleona portretiem, kaut tā ir vecāka par viņu. Napoleona spožumu Bolivars bija redzējis Parīzē, un viņš to apbrīnoja un tam neuzticējās."
+    },
+    {
+     "title": "Zobens mierā",
+     "text": "Cimdotā roka atspiežas pret zobenu zelta makstī, un tās gals iziet no gleznas. Ierocis kalpo par balstu. Karš ir gandrīz uzvarēts, un paliek grūtākais darbs, par ko viņš runāja Angosturā: dot jaunajām valstīm likumus."
+    },
+    {
+     "title": "Grīda, kas ceļas",
+     "text": "Rozā un zilās flīzes kāpj uz mūsu pusi un negrib gulēt līdzeni, un zābaki šķiet stāvam uz purngaliem. Akadēmiskajiem perspektīvas likumiem gleznotājs nesekoja. Iespaids ir savāds un spēcīgs: cilvēks peld ārpus jebkuras īstas vietas, ass kā izgriezums."
+    },
+    {
+     "title": "Viens piesis",
+     "text": "Pie viena zābaka papēža ir mazs zelta piesis. Otram no priekšas tāds nav redzams. Tas ir sīks atgādinājums par viņa dzīvi: tūkstošiem kilometru zirga mugurā pa līdzenumiem un pāri Andiem, starp divām runām."
+    }
+   ],
+   "closing": "Gleznā nav ne ainavas, ne kaujas, ne pūļa. Tajā ir viens cilvēks zeltā. Tieši par to viņš Angosturā brīdināja: nekas nav tik bīstams kā ilgi atstāt varu viena pilsoņa rokās."
+  },
+  "lesson_s_garibaldi": {
+   "title": "Garibaldi Romā tautas grafikā",
+   "intro": "Šis nezināma autora attēls tapis pēc notikumiem, kad Garibaldi jau bija leģenda, plašai publikai un par zemu cenu. Tas nerāda 1849. gada 2. jūlija runu, bet kaujas pirms tās, kad Romas republika turējās pret franču karaspēku.",
+   "details": [
+    {
+     "title": "Jātnieks, kas aizpilda debesis",
+     "text": "Zirgs slejas pakaļkājās, zobens iziet no attēla, un pret gaišajām debesīm iezīmējas spalvām rotāta cepure. Viņam mugurā ir pončo no Dienvidamerikas, kur viņš cīnījās gadiem. Seja ir mierīga, kamēr viss apkārt kustas."
+    },
+    {
+     "title": "Sarkanie krekli",
+     "text": "Brīvprātīgajiem ir sarkani krekli, bet bikses un cepures visādas: svītras, salmi, naģenes. Tikai krekls viņus padara par karaspēku. Krāsa nāk no Garibaldi gadiem Urugvajā, un iespiedējs to atkārto pa visu lapu, lai mēs viņa vīrus vienmēr atrastu."
+    },
+    {
+     "title": "Otra puse",
+     "text": "Pa kreisi pretiniekam ir zili svārki, sarkanas bikses, augstas cepures un pilnas mugursomas. Tie ir franči, atsūtīti atgriezt pāvestu. Uniforma no viņiem izveido vienu bloku, bet katram brīvprātīgajam ir savs apveids. Attēls savu pusi ir izvēlējies."
+    },
+    {
+     "title": "Jātnieks aizmugurē",
+     "text": "Viņiem seko tumšādains jātnieks sarkanā apmetnī un cepurē ar pīķi rokā. Viņš atgādina Andreu Agiaru, brīvlaistu vergu no Urugvajas un tuvu Garibaldi cīņubiedru, kas krita Romā 1849. gada jūnija beigās. Tautas attēli viņu neaizmirsa."
+    },
+    {
+     "title": "Kupols saulrietā",
+     "text": "Virs kokiem oranžās debesīs paceļas Svētā Pētera bazilika. Tā saka, kur mēs esam un kas ir likts uz spēles: pāvesta pilsēta, kas grib kļūt par tautas galvaspilsētu. Laukumā šīs baznīcas priekšā Garibaldi izteica savu piedāvājumu."
+    },
+    {
+     "title": "Vīrs uz zemes",
+     "text": "Apakšā, citiem zem kājām, ir kritis karavīrs zilā un sarkanā, un viņa seja nav redzama. Acs pār viņu aizslīd pie varoņa. Un tomēr tieši te ir runas saraksta beigas: bads, slāpes, piespiedu marši, kaujas un nāve."
+    }
+   ],
+   "closing": "Attēls pārdod slavu: krāsas, drosmi, lielisku zirgu. Runa darīja pretējo un solīja tikai ciešanas. Nākamajā dienā Roma krita, un Itālijai tā pievienojās pēc divdesmit viena gada."
+  },
+  "lesson_s_seattle": {
+   "title": "E. M. Semisa fotografētais virsaitis Sietls",
+   "intro": "Tā ir vienīgā zināmā fotogrāfija ar virsaiti, kura vārdu nes pilsēta. E. M. Semiss to uzņēma savā studijā Sietlā 1864. gadā, desmit gadus pēc īstās runas un divus gadus pirms vecā vīra nāves. Viss pārējais, kas mums no viņa ir, izgājis cauri citu rokām.",
+   "details": [
+    {
+     "title": "Aizvērtās acis",
+     "text": "Acis ir ciet vai gandrīz ciet. Varbūt viņš pamirkšķināja, varbūt gaisma bija par spilgtu: to mēs nezinām. Ļaudīm tas traucēja, un dažās vēlākās kopijās viņam piezīmēja atvērtas acis. Viņa seju pēc tam laboja tāpat kā viņa vārdus."
+    },
+    {
+     "title": "Rokas",
+     "text": "Rokas guļ viena uz otras, lielas un rievainas. Poza ir vienkārša, bez paslieta zoda un spalvām, ko klienti gaidīja no „virsaiša”. Viņš vadīja sukvamišus un duvamišus, kanoe, zivju un lielu koka māju tautu."
+    },
+    {
+     "title": "Pītā cepure",
+     "text": "Klēpī guļ plata, koniska cepure, smalki pīta; var izsekot pinuma apļiem. Šādas sakņu vai mizas cepures sargāja no Klusā okeāna piekrastes lietus. Tas ir precīzākais priekšmets attēlā un runā pretī neīstajai runai ar tās prēriju bizoniem."
+    },
+    {
+     "title": "Grieķu vāze",
+     "text": "Lielā, gaišā vāze uz postamenta ir studijas priekšmets, kam katram klientam jāpiešķir antīks cēlums. Blakus cepurei un segai tā izskatās aizņemta, tāpat kā greznās viktoriāniskās frāzes, ko 1887. gadā viņam mutē ielika laikraksts."
+    },
+    {
+     "title": "Tievais, baltais spieķis",
+     "text": "Starp ceļiem stāv gaišs spieķis. Visur tu to neatradīsi: ap 1907. gadu tēlnieks Džeimss Vēns attēlu lika palielināt un retušēt, un spieķis, vāze un aizkars pazuda. Te vēl ir nesakoptā versija, tuvāk tai dienai studijā."
+    }
+   ],
+   "closing": "Viena fotogrāfija, vairākas reizes retušēta, un viena runa, pārrakstīta vismaz trīsreiz. Ko viņš teica 1854. gadā, fotogrāfija nepasaka. Taču tā dod to, kā trūkst slavenajam citātam: īstu cilvēku no īstas vietas."
+  },
+  "lesson_s_anthony": {
+   "title": "Napoleona Sarona fotografētā Sūzena B. Entonija",
+   "intro": "Napoleons Sarons, aktieru un slavenību fotogrāfs Ņujorkā, portretu uzņēma ap 1870. gadu. Entonijai tad bija apmēram piecdesmit. Drīz pēc tam, 1872. gadā, viņa nobalsoja, viņu apcietināja, un viņa gāja no ciema uz ciemu skaidrot, kāpēc tas nav noziegums.",
+   "details": [
+    {
+     "title": "Acis, kas nepozē",
+     "text": "Kamerā viņa neskatās. Acis aiz smalkajām brillēm ir nolaistas, it kā viņa lasītu vai domātu. Sarons bija slavens ar teatrālām pozām, bet te izvēlējās pretējo. Entonija gribēja, lai viņu uztver nopietni, un mēs redzam viņu domājam."
+    },
+    {
+     "title": "Brilles",
+     "text": "Ietvari ir tik tievi, ka gandrīz pazūd ādā. Daudzi pirms portreta brilles noņēma, un sievietes jo īpaši. Viņa savas patur. Tās pieder cilvēkam, kas strādāja ar likumiem, vēstulēm un rēķinu grāmatām."
+    },
+    {
+     "title": "Mežģīnes",
+     "text": "Pār tumšo kleitu divās lielās lapās krīt plata, balta mežģīņu apkakle. Pretinieki mīlēja teikt, ka sievietes, kas grib vēlēt, vairs nav sievietes. Uz to Entonija atbildēja arī ar apģērbu: tumšs, rūpīgs, ar šo vienu gaišo rotu."
+    },
+    {
+     "title": "Mierīgās rokas",
+     "text": "Viena roka uzlikta uz otras blakus tam, kas izskatās pēc grāmatas vai papīriem. Rokas neko neuzsver un neko nelūdz. Tikpat mierīga ir viņas runa: viņa skaļi nolasa konstitūciju un izdara secinājumu."
+    },
+    {
+     "title": "Pilns vārds",
+     "text": "Paraksts stiepjas pāri visam platumam ar stingru B vidū. Parakstītu portretu varēja pārdot vai dāvināt atbalstītājiem. Vārds te ir svarīgs: ar to viņa 1872. gada novembrī ierakstījās vēlētāju sarakstā, un to pašu tiesa ierakstīja apsūdzībā."
+    }
+   ],
+   "closing": "Ovāls un mežģīnes mums rāda rāmu kundzi. Tie slēpj sodu, apvainojumus un tūkstošiem ceļā nobrauktu kilometru. Viņa nomira 1906. gadā, un amerikānietes visā valstī balsstiesības ieguva 1920. gadā."
+  },
+  "lesson_s_michel": {
+   "title": "Luīze Mišela cietumā",
+   "intro": "Ernests Apērs 1871. gadā Versaļā fotografēja Parīzes komūnas ieslodzītos gan varas iestādēm, gan pārdošanai. Luīzei Mišelai bija četrdesmit viens gads, un viņa gaidīja tiesu. Portrets tapis ne vairāk kā dažus mēnešus pirms viņa izaicināja savus tiesnešus.",
+   "details": [
+    {
+     "title": "Skatiens",
+     "text": "Ķermenis pagriezts sānis, bet acis atgriežas pie mums. Tās ir gaišas, plati atvērtas un mierīgas, ar ēnām apakšā. Viņa tās nenolaiž un nelūdz. Uz kameru viņa skatās tā, kā skatīsies uz kara tiesas virsniekiem."
+    },
+    {
+     "title": "Vaļējie mati",
+     "text": "Mati brīvi krīt līdz pleciem, nelīdzeni un savēlušies. 1871. gadā cienījama sieviete matus sasprauda. Iespējams, tur vainīgs cietums, bet attēlu pircējiem šādi mati bija mežonīgas dabas pierādījums. Šodien tajos lasām brīvību."
+    },
+    {
+     "title": "Sakrustotās rokas",
+     "text": "Rokas sakrustotas pār ķermeni, viena plauksta atvērta zem elkoņa. Tā ir atpūtas un atteikuma poza. Tiesā viņa teica: „Es negribu aizstāvēties.” Nekas attēlā to nepasaka labāk par šīm rokām, kas neko nepiedāvā."
+    },
+    {
+     "title": "Skolotājas kleita",
+     "text": "Pogu rinda, mazliet mežģīņu pie kakla, neliela rota uz krūtīm: viņa ģērbusies vienkārši un rūpīgi. Luīze Mišela bija skolotāja Monmartrā. Kleita atceras skolotāju, bet uzraksts zina tikai noziedznieci."
+    },
+    {
+     "title": "Vārdi ar tinti",
+     "text": "Apakšā kāds uzrakstījis „chef des incendiaires”, dedzinātāju vadone. Komūnas pēdējās dienās Parīze dega, un baumas apsūdzēja sievietes. Portretā uguns nav. Visa apsūdzība ir rokrakstā."
+    },
+    {
+     "title": "Krēsla stūris",
+     "text": "Aiz viņas pret kailu sienu redzama vienkārša krēsla atzveltne. Nav ne aizkara, ne kolonnas, ne citu studijas mēbeļu. Tā izskatās pēc policijas lietas, un ir zināms, ka Apērs no šādiem portretiem salika neīstas komūnas ainas."
+    }
+   ],
+   "closing": "Attēlam bija jāparāda vainīgā. Tā kā viņa objektīvā raugās bez bailēm, tas kļuvis par varones portretu. Viņa prasīja nāvi, un tiesneši viņu aizsūtīja uz Jaunkaledoniju."
+  },
+  "lesson_s_zola": {
+   "title": "Zolā prāva žurnālā *Le Monde illustré*",
+   "intro": "Lapa ir ziņu attēls: prāva sākās 1898. gada 7. februārī, un šis numurs datēts ar 12. februāri. Parakstā teikts, ka zīmēts pēc dabas. Mēs esam tiesas zālē, pirms Zolā zvērinātajiem nolasa savu paziņojumu; tas notiks 21. februārī.",
+   "details": [
+    {
+     "title": "Advokāts stāvus",
+     "text": "Fernāns Laborī, Zolā advokāts, noliecas uz priekšu un met roku pret tiesnešiem. Melnais talārs ir tumšākais laukums zīmējuma augšdaļā. Darbību mākslinieks atdod viņam: šobrīd runā aizstāvība, un rakstniekam jāgaida."
+    },
+    {
+     "title": "Zolā klausās",
+     "text": "Pirmais no trim sēdošajiem ir Zolā, un viņu nosauc paraksts: izteikts profils, īsa, tumša bārda, rokas pie margām. Melnais četrstūris virs matiem nav viņa cepure, tā ir cepure, ko tur Laborī. „Es apsūdzu” autors te ir cilvēks, kas klausās un liecas uz priekšu."
+    },
+    {
+     "title": "Abi pārējie",
+     "text": "Viņam blakus paraksts min Perānu, laikraksta *L'Aurore* atbildīgo izdevēju, un Ernestu Voānu, tā direktoru ar sirmo bārdu. Tiesāja ne tikai rakstnieku, bet arī avīzi. Atklāto vēstuli tā bija iespiedusi ap trīssimt tūkstošos eksemplāru."
+    },
+    {
+     "title": "Galva rokā",
+     "text": "Pie paaugstinātā galda vīrs talārā vaigu atspiedis plaukstā. Garlaicība, nogurums, neuzticība? Pret šo noslēgto seju stiepjas advokāta roka. Tiesa bija nolēmusi, ka pašu Dreifusa lietu minēt nedrīkst, un te ir tā siena."
+    },
+    {
+     "title": "Skats pār pleciem",
+     "text": "Lapas apakšu aizpilda muguras, talāri un advokātu cepures, zīmētas lielas un tumšas. Maltests mūs nosēdina pūlī, uz pārāk zema sola, un mēs cenšamies kaut ko redzēt. 1898. gada lasītājs prāvā nenoraudzījās no malas, viņš tajā bija iespiests."
+    },
+    {
+     "title": "Ļaudis aizmugurē",
+     "text": "Pie sienas rinda aiz rindas slejas sejas, un starp tām ir formastērpos ģērbti sargi. Prāva pievilka milzīgus pūļus, un ārā kliedza pret Zolā un pret ebrejiem. Zīmējums troksni atstāj aiz durvīm: te visi tikai skatās."
+    }
+   ],
+   "closing": "Tā, kurš ir vissvarīgākais, attēlā nav. Nevainīgais Alfrēds Dreifuss bija gūsteknis Velna salā un par prāvu nezināja. Zolā atzina par vainīgu, bet Dreifusu attaisnoja 1906. gadā."
+  },
+  "lesson_s_roosevelt": {
+   "title": "Rūzvelts Parīzē, 1910",
+   "intro": "Parīze, 1910. gada 21. aprīlis. Teodors Rūzvelts, kas pirms gada atstājis amatu, apceļo Eiropu. Aģentūras Rol fotogrāfs notver šo izbraukšanu automobilī divas dienas pirms Sorbonnas lekcijas, kurā viņš slavēja cilvēku arēnā.",
+   "details": [
+    {
+     "title": "Vīri uz kāpnēm",
+     "text": "No nama nāk trīs vīri cilindros un tumšos mēteļos. Paraksts min Rūzveltu, bet nepasaka, kurš viņš ir. Neviens nepozē un uz mums neskatās: tas ir preses attēls, uzņemts dažās sekundēs starp durvīm un automobili."
+    },
+    {
+     "title": "Mētelis ar divām pogu rindām",
+     "text": "Arī šim vīram ir cilindrs, bet divas spīdīgu pogu rindas viņu nodod: tā ir sulaiņa livreja. Viņš stāv pie atvērtām automobiļa durvīm, gatavs tās aizvērt. Ātri uzmetot aci, sulainis un viesis izskatās vienādi."
+    },
+    {
+     "title": "Šoferis pie stūres",
+     "text": "Šoferis noliecies pār stūri un aizņemts ar svirām. Pasažieriem ir slēgta kabīne un polsterēta āda, bet viņa paša vieta ir zem klajas debess. Virsbūve joprojām atdarina zirgu karieti, pat ar lielajiem sānu lukturiem."
+    },
+    {
+     "title": "Sejas aiz stikla",
+     "text": "No laukuma aiz stiklota priekšnama noskatās trīs vīri ar baltām krekla krūtīm un tumšiem svārkiem. Laikam tie ir mājas kalpotāji. Bijušo prezidentu te uzņem kā valsts galvu, un mājas ļaudis iznākuši redzēt viņu aizbraucam."
+    },
+    {
+     "title": "Sargs un izplūdums",
+     "text": "Kreisajā stūrī stāv vīrs uniformā ar naģeni un baltu cimdu. Tumšais, vertikālais izplūdums pār viņu ir kaut kas pavisam tuvu objektīvam. Šķiet, fotogrāfs strādāja aiz kāda šķēršļa, varbūt aiz vārtiem."
+    },
+    {
+     "title": "Plaisa stiklā",
+     "text": "Melnā līnija pāri visam attēlam uz ielas nekad nebija. Attēls uzņemts uz stikla plates, un stikls ir ieplīsis. Tumšajā malā apakšā redzami numuri un rokraksts, ar ko aģentūra plati ielika arhīvā."
+    }
+   ],
+   "closing": "Attēlā ir ceremonija: spodrinātas kāpnes, kājslauķi, sulaiņi. Lekcija slavēja pretējo, seju, ko izķēmo putekļi un sviedri, un asinis. Šī teikuma autors ceļoja lielās ērtībās."
+  },
+  "lesson_s_pankhurst": {
+   "title": "Emelīna Pankhērsta, 1913",
+   "intro": "Matcenes studijas portrets no Čikāgas, datēts ar 1913. gada novembri: tieši tajā mēnesī Emelīna Pankhērsta runāja Hartfordā. Viņai bija piecdesmit pieci gadi, Lielbritānijā viņai bija piespriesti trīs gadi spaidu darbu, un brīva viņa bija tikai uz laiku.",
+   "details": [
+    {
+     "title": "Mierīgs skatiens",
+     "text": "Ķermenis pagriezts sānis, bet galva pavērsta pret mums. Lūpas ciet, smaida nav. Maiga gaisma no kreisās puses parāda smalkās līnijas ap acīm. Viņa ne lūdz, ne draud, un tāds pats miers ir arī runā."
+    },
+    {
+     "title": "Mežģīnes, nevis bruņas",
+     "text": "Tā laika avīzes sufražistes mīlēja zīmēt spalgas un nesievišķīgas. Viņa rāda pretējo: rakstainas mežģīnes, caurspīdīgas piedurknes, kārtīgas mazu, tumšu pogu rindas. Rūpīgi ģērbties bija arī veids, kā atbildēt karikatūrai."
+    },
+    {
+     "title": "Rokas mierā",
+     "text": "Rokas brīvi guļ klēpī un tur kaut ko mazu un tumšu, ko grūti saskatīt. Gara aukla ar gaišām krellēm ved aci lejup pie tām. Nekas nesaka, ka šīs rokas pieder sievietei, kas cietumā bija badojusies."
+    },
+    {
+     "title": "Krēsls kā tronis",
+     "text": "Augstā atzveltne, vītie stabiņi un grebtās lapas pieder krēslam senā stilā, parastai studijas mēbelei. Tā tumšā masa viņu ietver no vienas puses un viņai piešķir drīzāk tiesneses nekā notiesātās stāju."
+    },
+    {
+     "title": "Tukša telpa",
+     "text": "Pa labi ir tikai miglains fons un gaiša paneļu siena, abi neasi. Ne karoga, ne lentes, ne lozunga. Bez paraksta par viņas lietu neko neuzminētu: viss atstāts sejai."
+    }
+   ],
+   "closing": "Hartfordā viņa teica, ka ir karavīrs, kas uz laiku atstājis kaujas lauku. Portrets rāda viņas stratēģijas otru pusi: cienījamu kundzi, ko grūti iztēloties kamerā."
+  },
+  "lesson_s_unamuno": {
+   "title": "Unamuno 1925. gadā",
+   "intro": "Parīzes preses aģentūra Meurisse Migelu de Unamuno fotografēja 1925. gadā. Viņam bija ap sešdesmit, un viņš dzīvoja trimdā pēc uzbrukumiem Primo de Riveras diktatūrai. No ceremonijas Salamankā šo attēlu šķir vienpadsmit gadi.",
+   "details": [
+    {
+     "title": "Divi mazi apļi",
+     "text": "Tievas, apaļas brilles sēž ļoti tumšu acu priekšā. Cepures mala pieri atstāj ēnā, tāpēc gaisma krīt uz degunu un bārdu, bet acis raugās no pustumsas. Viņš skatās tieši objektīvā bez jebkādas laipnības zīmes."
+    },
+    {
+     "title": "Iespiestā cepure",
+     "text": "Mīkstais filcs iespiests ar roku, un iedobe pat nav vidū. Platais, melnais apveids ir spēcīgākā forma attēlā. Tā ir cepure cilvēkam, kas daudz staigā. Ierēdnis, kurš gaida sveicienu, tādu nenēsātu."
+    },
+    {
+     "title": "Apkakle bez kaklasaites",
+     "text": "Pār tumšo, līdz kaklam aizpogāto apģērbu guļ divi balti stūri, un kaklasaites nav. Tā Unamuno ģērbās gadiem, un ļaudis viņu bieži salīdzināja ar protestantu mācītāju. Tā bija viņa personīgā uniforma, un viņš tai palika uzticīgs."
+    },
+    {
+     "title": "Poga aiz pogas",
+     "text": "Seko mazajām, spīdīgajām pogām lejup: taisna, stingra līnija starp platajiem mēteļa atlokiem. Nav ne rotājuma, ne pulksteņa ķēdes, ne lentītes. Melnā masa balto bārdu un apkakli izceļ vēl vairāk."
+    },
+    {
+     "title": "Akmens aiz viņa",
+     "text": "Fons ir mūris no lieliem blokiem ar dziļām šuvēm. Horizontālās līnijas skrien uz viņu un apstājas pie pleciem. Laikam tas bija vienkārši tuvākais mūris, bet tas viņam piešķir ko līdzīgu piemineklim, stūrainu un grūti izkustināmu."
+    }
+   ],
+   "closing": "Attēlā ir vīrs, kas jau pieradis maksāt par to, ko teicis. 1936. gadā viņš militāro dumpi vispirms atbalstīja un tad publiski runāja pret to. Šo domu maiņu neviena fotogrāfija nevar parādīt."
+  },
+  "lesson_s_gandhi": {
+   "title": "Gandijs raksta, Neru noliecas",
+   "intro": "Bombeja, 1942. gada augusts. Džavāharlāls Neru baltā cepurītē un Mohandāss Gandijs sēž uz grīdas sesijā, kas nobalsoja par rezolūciju „Atstājiet Indiju”. Pie šīs pašas sesijas pieder Gandija runa, un pēc dažām stundām abus apcietināja.",
+   "details": [
+    {
+     "title": "Acis pie lapas",
+     "text": "Septiņdesmit divus gadus vecais Gandijs neskatās augšup. Tieva briļļu kājiņa šķērso deniņus, un spilgta gaisma krīt uz noskūto galvu un kailo plecu. Pārpildītas sapulces vidū viņš izskatās viens ar savu lapu."
+    },
+    {
+     "title": "Zīmulis un bloks",
+     "text": "Uz turieni ved viss: abas sejas vērstas uz šo bloku. Zīmuli viņš tur taisni un ar otru roku lapas pietur uz ceļa. Mēs nevaram izlasīt ne vārda. Fotogrāfija rāda rakstīšanas darbu, un vēsts paliek apslēpta."
+    },
+    {
+     "title": "Baltā cepurīte",
+     "text": "Neru galvā ir vienkārša, salocīta cepurīte, ko nacionālās kustības atbalstītāji padarīja par savu zīmi. Tā šūta no mājās austa auduma, un to nēsāt nozīmēja atteikties no britu audumiem. Gaisma to te izdedzinājusi gandrīz tīri baltu."
+    },
+    {
+     "title": "Roka uz paklāja",
+     "text": "Lai pievirzītos tuvāk, Neru svaru balsta uz vienas izplestas plaukstas. Oficiālam portretam šādu pozu neviens neizvēlētos. Starp pirkstiem redzams pītā paklāja raksts: vadītāji sēž uz zemes kā visi."
+    },
+    {
+     "title": "Nogrieztie ļaudis",
+     "text": "Malās redzamas piedurknes, ceļi un balti audumi, bet nevienas citas veselas sejas. Fotogrāfs pievirzījās diviem vīriem pūļa vidū. Pati sapulce ar tūkstošiem klausītāju palika ārpus kadra."
+    },
+    {
+     "title": "Caurums kopijā",
+     "text": "Baltais aplis stūrī ainai nepieder. Tas izskatās pēc papīrā izsista cauruma, lai kopiju varētu iešūt, un ap attēlu ir gaiša mala. Mēs skatāmies uz biroja eksemplāru, gadiem cilātu un glabātu."
+    }
+   ],
+   "closing": "Tās nakts slavenākie vārdi bija īsi: darīt vai mirt. Attēls rāda, cik klusa var būt gatavošanās: divi vīri un zīmulis. To, kas nāca pēc tam, tas slēpj: cietumu abiem vēl pirms saullēkta."
+  }
+ }
+}

@@ -66,6 +66,7 @@ import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelAvatar
 import com.vikstudios.bovary.ui.duels.kit.DuelPalette
 import com.vikstudios.bovary.ui.duels.kit.DuelTheme
+import com.vikstudios.bovary.ui.duels.social.atHandle
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.tracked
 import kotlin.math.PI
@@ -90,7 +91,7 @@ fun DuelScoreBlock(model: DuelGameModel, player: DuelPlayerIdentity, modifier: M
                 ScoreSide(player.avatarId, player.initial, duelText("duel.you"), model.playerScore, DS.accent, isPlayer = true,
                     answered = model.playerLocked && answering, scored = point?.player)
                 TimerRing(model)
-                ScoreSide(opponent.avatarId, opponent.initial, "@${opponent.handle}", model.opponentScore, DuelPalette.saffron,
+                ScoreSide(opponent.avatarId, opponent.initial, atHandle(opponent.handle), model.opponentScore, DuelPalette.saffron,
                     isPlayer = false, answered = model.opponentAnswered && answering, scored = point?.opponent)
             }
             Spacer(Modifier.fillMaxWidth().height(1.dp).background(DuelTheme.scoreRule))

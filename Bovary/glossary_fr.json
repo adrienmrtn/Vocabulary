@@ -478,7 +478,8 @@
  },
  {
   "terms": [
-   "chanoines"
+   "chanoines",
+   "chanoine"
   ],
   "title": "Le chanoine",
   "text": "Un prêtre attaché à une cathédrale. Avec ses confrères, il chante les offices, gère les biens et forme le conseil de l'évêque."
@@ -1582,5 +1583,3310 @@
   ],
   "title": "Le dauphin",
   "text": "Le titre du fils aîné du roi de France, héritier du trône. Il venait d'une province, le Dauphiné, cédée à la France en 1349."
+ },
+ {
+  "terms": [
+   "Cumes"
+  ],
+  "title": "Cumes",
+  "text": "L'une des plus anciennes colonies grecques d'Italie, fondée au VIIIe siècle av. J.-C. sur la côte de Campanie. On y visite toujours un long couloir taillé dans la roche, dit antre de la Sibylle.",
+  "map": {
+   "lat": 40.848,
+   "lon": 14.054,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Cumes"
+  }
+ },
+ {
+  "terms": [
+   "Capitole"
+  ],
+  "title": "Le Capitole",
+  "text": "La plus sacrée des sept collines de Rome, avec le grand temple de Jupiter. Les généraux victorieux y montaient en cortège. Le mot a donné le Capitole de Washington.",
+  "map": {
+   "lat": 41.893,
+   "lon": 12.483,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Capitole"
+  }
+ },
+ {
+  "terms": [
+   "Lincoln Memorial"
+  ],
+  "title": "Le Lincoln Memorial",
+  "text": "Un temple de marbre blanc, à Washington, inauguré en 1922. Lincoln y est assis, haut de près de six mètres, face à un long bassin. Ses 36 colonnes comptent les États de l'Union à sa mort.",
+  "map": {
+   "lat": 38.889,
+   "lon": -77.05,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Lincoln Memorial"
+  }
+ },
+ {
+  "terms": [
+   "Mahalia Jackson"
+  ],
+  "title": "Mahalia Jackson",
+  "text": "La reine du gospel (1911-1972), née à La Nouvelle-Orléans. Elle a toujours refusé de chanter du blues, et accompagnait souvent les réunions de Martin Luther King."
+ },
+ {
+  "terms": [
+   "épiphore"
+  ],
+  "title": "L'épiphore",
+  "text": "Le procédé inverse de l'anaphore : c'est la fin des phrases qui se répète. « Du peuple, par le peuple, pour le peuple » en est l'exemple le plus connu."
+ },
+ {
+  "terms": [
+   "ateliers nationaux"
+  ],
+  "title": "Les ateliers nationaux",
+  "text": "Des chantiers ouverts à Paris en 1848 pour donner du travail aux chômeurs, surtout du terrassement. Plus de cent mille hommes s'y inscrivirent avant leur suppression."
+ },
+ {
+  "terms": [
+   "Guernesey"
+  ],
+  "title": "Guernesey",
+  "text": "Une île anglo-normande, au large du Cotentin. Hugo y vécut quinze ans à Hauteville House, qu'il décora lui-même, et écrivait debout dans une pièce vitrée face à la mer.",
+  "map": {
+   "lat": 49.455,
+   "lon": -2.58,
+   "radius_km": 8,
+   "span_km": 500,
+   "label": "Guernesey"
+  }
+ },
+ {
+  "terms": [
+   "Babylone"
+  ],
+  "title": "Babylone",
+  "text": "La grande cité de Mésopotamie, sur l'Euphrate, au sud de l'actuelle Bagdad. Ses scribes écrivaient en pressant un roseau taillé dans l'argile fraîche.",
+  "map": {
+   "lat": 32.54,
+   "lon": 44.42,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Babylone"
+  }
+ },
+ {
+  "terms": [
+   "Gettysburg"
+  ],
+  "title": "Gettysburg",
+  "text": "Une petite ville de Pennsylvanie. La bataille de juillet 1863 fut la plus meurtrière de la guerre de Sécession, et le Nord y brisa l'invasion du général Lee.",
+  "map": {
+   "lat": 39.83,
+   "lon": -77.23,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Gettysburg"
+  }
+ },
+ {
+  "terms": [
+   "guerre de Sécession"
+  ],
+  "title": "La guerre de Sécession",
+  "text": "La guerre civile américaine, de 1861 à 1865, entre le Nord et onze États du Sud qui voulaient quitter l'Union pour conserver l'esclavage. Elle fit au moins 620 000 morts."
+ },
+ {
+  "terms": [
+   "Edward Everett"
+  ],
+  "title": "Edward Everett",
+  "text": "Pasteur, professeur de grec, gouverneur du Massachusetts, puis président de Harvard (1794-1865). Il récitait de mémoire des discours de deux heures."
+ },
+ {
+  "terms": [
+   "abolitionnistes",
+   "abolitionniste"
+  ],
+  "title": "Les abolitionnistes",
+  "text": "Ceux qui luttaient pour supprimer l'esclavage. La France l'abolit une première fois en 1794, Napoléon le rétablit en 1802, et il fallut attendre 1848 pour la fin définitive."
+ },
+ {
+  "terms": [
+   "Seneca Falls"
+  ],
+  "title": "Seneca Falls",
+  "text": "Une petite ville de l'État de New York. En juillet 1848, une centaine de participants y signèrent une déclaration calquée sur celle de 1776 : « tous les hommes et les femmes sont créés égaux ».",
+  "map": {
+   "lat": 42.91,
+   "lon": -76.8,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Seneca Falls"
+  }
+ },
+ {
+  "terms": [
+   "Rabelais"
+  ],
+  "title": "François Rabelais",
+  "text": "Moine, puis médecin et romancier du XVIe siècle, père de Gargantua et de Pantagruel. La Sorbonne condamna ses livres. On lui doit la formule « rire est le propre de l'homme »."
+ },
+ {
+  "terms": [
+   "Valmy"
+  ],
+  "title": "Valmy",
+  "text": "Un village de la Marne. Le 20 septembre 1792, sous un moulin, les canons français y arrêtèrent les Prussiens. Goethe, qui suivait l'ennemi, dit y avoir vu commencer une nouvelle époque.",
+  "map": {
+   "lat": 49.08,
+   "lon": 4.77,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Valmy"
+  }
+ },
+ {
+  "terms": [
+   "Tuileries"
+  ],
+  "title": "Les Tuileries",
+  "text": "Le palais des rois à Paris, à côté du Louvre, bâti à la place d'anciennes fabriques de tuiles. Incendié en 1871, il a disparu ; son jardin est resté.",
+  "map": {
+   "lat": 48.8638,
+   "lon": 2.3265,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Tuileries"
+  }
+ },
+ {
+  "terms": [
+   "tocsin"
+  ],
+  "title": "Le tocsin",
+  "text": "La sonnerie de cloche, rapide et répétée, qui annonçait un incendie ou une invasion. Dans toute la France, il sonna encore le 1er août 1914 pour la mobilisation."
+ },
+ {
+  "terms": [
+   "Archimède"
+  ],
+  "title": "Archimède",
+  "text": "Savant grec de Syracuse, au IIIe siècle av. J.-C. Il calcula une valeur de pi, étudia les leviers et la poussée de l'eau, et fut tué par un soldat romain à la prise de la ville."
+ },
+ {
+  "terms": [
+   "parchemin"
+  ],
+  "title": "Le parchemin",
+  "text": "Une peau d'animal préparée pour écrire. Le mot vient de Pergame, ville grecque d'Asie Mineure, qui passait dans l'Antiquité pour l'avoir inventé."
+ },
+ {
+  "terms": [
+   "La Case de l'oncle Tom"
+  ],
+  "title": "La Case de l'oncle Tom",
+  "text": "Le roman de Harriet Beecher Stowe, paru en 1852. Il raconte le sort d'esclaves vendus et séparés des leurs, et fit pleurer l'Amérique du Nord comme l'Europe."
+ },
+ {
+  "terms": [
+   "rébus"
+  ],
+  "title": "Le rébus",
+  "text": "Une devinette en images : on nomme les dessins et l'on entend une phrase. À la Renaissance, des marchands et des nobles en faisaient leur enseigne ou leur devise."
+ },
+ {
+  "terms": [
+   "lac de Tibériade"
+  ],
+  "title": "Le lac de Tibériade",
+  "text": "Un lac d'eau douce du nord d'Israël, traversé par le Jourdain, à environ 210 mètres sous le niveau de la mer. Les Évangiles l'appellent aussi mer de Galilée.",
+  "map": {
+   "lat": 32.82,
+   "lon": 35.59,
+   "radius_km": 12,
+   "span_km": 500,
+   "label": "Lac de Tibériade"
+  }
+ },
+ {
+  "terms": [
+   "Noyon"
+  ],
+  "title": "Noyon",
+  "text": "Une petite ville de Picardie, dans l'Oise. Charlemagne y fut couronné roi des Francs en 768, et Jean Calvin y naquit en 1509.",
+  "map": {
+   "lat": 49.58,
+   "lon": 3.0,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Noyon"
+  }
+ },
+ {
+  "terms": [
+   "reliques"
+  ],
+  "title": "Les reliques",
+  "text": "Les restes d'un saint, os, cheveux ou vêtements, que les fidèles venaient vénérer. Au Moyen Âge, elles attiraient tant de pèlerins qu'on allait jusqu'à les voler."
+ },
+ {
+  "terms": [
+   "quatre humeurs"
+  ],
+  "title": "Les quatre humeurs",
+  "text": "Le sang, le flegme, la bile jaune et la bile noire. Pour les anciens médecins, la santé était leur équilibre. Il nous en reste la bonne et la mauvaise humeur."
+ },
+ {
+  "terms": [
+   "Empire byzantin"
+  ],
+  "title": "L'Empire byzantin",
+  "text": "La moitié orientale de l'Empire romain, qui survécut mille ans à Rome. On y parlait grec, mais ses habitants se disaient Romains. Constantinople tomba en 1453."
+ },
+ {
+  "terms": [
+   "psautier"
+  ],
+  "title": "Le psautier",
+  "text": "Le livre des cent cinquante psaumes de la Bible. Au Moyen Âge, c'était souvent le seul livre d'une maison noble, et les enfants y apprenaient à lire."
+ },
+ {
+  "terms": [
+   "riz sauvage"
+  ],
+  "title": "Le riz sauvage",
+  "text": "Une graminée aquatique d'Amérique du Nord, au grain long et noir. Les Ojibwés le récoltent en canoë, en battant les tiges au-dessus de la coque."
+ },
+ {
+  "terms": [
+   "Rimbaud"
+  ],
+  "title": "Arthur Rimbaud",
+  "text": "Poète né à Charleville en 1854. Il écrivit toute son œuvre avant vingt et un ans environ, puis se tut et partit faire du commerce en Arabie et en Éthiopie."
+ },
+ {
+  "terms": [
+   "amulette"
+  ],
+  "title": "L'amulette",
+  "text": "Un petit objet que l'on porte sur soi pour écarter le mal. Contre la fièvre, on écrivait abracadabra en triangle, une lettre de moins à chaque ligne, pour que la fièvre diminue de même."
+ },
+ {
+  "terms": [
+   "Alfred Jarry",
+   "Jarry"
+  ],
+  "title": "Alfred Jarry",
+  "text": "Écrivain né à Laval (1873-1907), grand cycliste et buveur d'absinthe. Il inventa la 'pataphysique, « science des solutions imaginaires », et finit par parler comme son Père Ubu."
+ },
+ {
+  "terms": [
+   "kafkaïen"
+  ],
+  "title": "Kafkaïen",
+  "text": "D'après Franz Kafka, écrivain de Prague (1883-1924). Dans Le Procès, un homme est arrêté un matin et ne saura jamais de quoi on l'accuse."
+ },
+ {
+  "terms": [
+   "araméen"
+  ],
+  "title": "L'araméen",
+  "text": "Une langue sémitique, proche de l'hébreu, longtemps commune à tout le Proche-Orient. C'était celle de Jésus. Quelques villages de Syrie la parlent encore."
+ },
+ {
+  "terms": [
+   "Le Bourgeois gentilhomme"
+  ],
+  "title": "Le Bourgeois gentilhomme",
+  "text": "Une comédie-ballet de Molière et Lully, créée à Chambord devant Louis XIV en 1670. Un riche bourgeois y prend des leçons pour devenir un homme de qualité."
+ },
+ {
+  "terms": [
+   "bagne"
+  ],
+  "title": "Le bagne",
+  "text": "Le lieu où l'on purgeait les travaux forcés, d'abord dans les ports comme Toulon et Brest, puis en Guyane. Le mot vient de l'italien bagno, « bain »."
+ },
+ {
+  "terms": [
+   "Mânes"
+  ],
+  "title": "Les Mânes",
+  "text": "Chez les Romains, les âmes des morts, honorées comme des dieux. En février, les familles portaient sur les tombes du sel, du pain et des violettes."
+ },
+ {
+  "terms": [
+   "orfèvre"
+  ],
+  "title": "L'orfèvre",
+  "text": "L'artisan qui travaille l'or et l'argent. Le mot réunit or et l'ancien français fèvre, « forgeron », que l'on retrouve dans les noms Lefèvre et Lefebvre."
+ },
+ {
+  "terms": [
+   "Étrurie",
+   "étrusque",
+   "Étrusques"
+  ],
+  "title": "L'Étrurie",
+  "text": "Le pays des Étrusques, à peu près la Toscane d'aujourd'hui. Ils donnèrent des rois à Rome. On lit leur alphabet sans peine, mais on comprend mal leur langue.",
+  "map": {
+   "lat": 42.7,
+   "lon": 11.7,
+   "radius_km": 110,
+   "span_km": 900,
+   "label": "Étrurie"
+  }
+ },
+ {
+  "terms": [
+   "Tite-Live"
+  ],
+  "title": "Tite-Live",
+  "text": "Historien romain né à Padoue, contemporain d'Auguste. Il raconta Rome depuis sa fondation en 142 livres. Il nous en reste 35."
+ },
+ {
+  "terms": [
+   "Ménélas"
+  ],
+  "title": "Ménélas",
+  "text": "Roi de Sparte et frère d'Agamemnon. Quand sa femme Hélène partit avec Pâris, il réunit les chefs grecs, liés par serment, et ce fut la guerre de Troie."
+ },
+ {
+  "terms": [
+   "Platon"
+  ],
+  "title": "Platon",
+  "text": "Philosophe d'Athènes (vers 428-348 av. J.-C.), élève de Socrate et maître d'Aristote. Il écrivit en dialogues, et fonda une école, l'Académie, dans un jardin hors des murs."
+ },
+ {
+  "terms": [
+   "Himère"
+  ],
+  "title": "Himère",
+  "text": "Une cité grecque de la côte nord de la Sicile. En 480 av. J.-C., les Grecs y écrasèrent les Carthaginois, qui se vengèrent en rasant la ville en 409.",
+  "map": {
+   "lat": 37.97,
+   "lon": 13.82,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Himère"
+  }
+ },
+ {
+  "terms": [
+   "marmiton"
+  ],
+  "title": "Le marmiton",
+  "text": "Le plus jeune aide de cuisine, celui qui récurait les marmites et tournait la broche. Au-dessus de lui venaient les commis, puis les cuisiniers."
+ },
+ {
+  "terms": [
+   "Montaigne"
+  ],
+  "title": "Michel de Montaigne",
+  "text": "Écrivain (1533-1592) et maire de Bordeaux. Dans la tour de son château, il écrivit les Essais, où il se prend lui-même pour sujet. Le latin fut sa première langue."
+ },
+ {
+  "terms": [
+   "Boileau"
+  ],
+  "title": "Nicolas Boileau",
+  "text": "Poète et critique (1636-1711), ami de Molière et de Racine. On cite toujours son Art poétique : « Ce que l'on conçoit bien s'énonce clairement »."
+ },
+ {
+  "terms": [
+   "Asclépios"
+  ],
+  "title": "Asclépios",
+  "text": "Dieu grec de la médecine, l'Esculape des Romains. Dans ses sanctuaires, les malades dormaient en attendant un rêve qui les guérisse. Son bâton au serpent est resté l'emblème des médecins."
+ },
+ {
+  "terms": [
+   "Linné"
+  ],
+  "title": "Carl von Linné",
+  "text": "Naturaliste suédois (1707-1778). Il donna à chaque être vivant un nom latin en deux mots, genre et espèce. Nous lui devons Homo sapiens."
+ },
+ {
+  "terms": [
+   "oued"
+  ],
+  "title": "L'oued",
+  "text": "Un cours d'eau d'Afrique du Nord ou d'Arabie, à sec la plupart du temps. Un orage lointain peut le remplir en quelques minutes. En arabe, wâdî veut dire « vallée »."
+ },
+ {
+  "terms": [
+   "Daumier"
+  ],
+  "title": "Honoré Daumier",
+  "text": "Dessinateur et peintre (1808-1879). Il publia environ 4 000 lithographies dans les journaux. Pour avoir montré Louis-Philippe en Gargantua, il passa six mois enfermé."
+ },
+ {
+  "terms": [
+   "Jeremy Bentham"
+  ],
+  "title": "Jeremy Bentham",
+  "text": "Philosophe et juriste anglais (1748-1832), qui jugeait une loi au bonheur qu'elle procure. Selon son vœu, son squelette habillé est conservé dans une université de Londres."
+ },
+ {
+  "terms": [
+   "Rossini"
+  ],
+  "title": "Gioachino Rossini",
+  "text": "Compositeur italien (1792-1868), auteur du Barbier de Séville. Après trente-neuf opéras, il cessa d'en écrire à trente-sept ans. Gourmand célèbre, il a laissé son nom à un tournedos."
+ },
+ {
+  "terms": [
+   "Delacroix"
+  ],
+  "title": "Eugène Delacroix",
+  "text": "Peintre romantique (1798-1863), auteur de La Liberté guidant le peuple. Il tint aussi un Journal, l'un des plus beaux qu'un peintre ait écrits."
+ },
+ {
+  "terms": [
+   "Stendhal"
+  ],
+  "title": "Stendhal",
+  "text": "Nom de plume de Henri Beyle (1783-1842), né à Grenoble, auteur du Rouge et le Noir. Il prit ce nom, croit-on, à Stendal, une ville d'Allemagne."
+ },
+ {
+  "terms": [
+   "houle"
+  ],
+  "title": "La houle",
+  "text": "De longues vagues régulières, nées d'un vent qui souffle parfois à des milliers de kilomètres. La mer peut donc onduler fortement par temps calme."
+ },
+ {
+  "terms": [
+   "chêne rouvre"
+  ],
+  "title": "Le chêne rouvre",
+  "text": "Le grand chêne des collines, aussi appelé chêne sessile, car ses glands n'ont presque pas de queue. On en fait des tonneaux et on en fit des navires. Il peut vivre plus de cinq siècles."
+ },
+ {
+  "terms": [
+   "Aristarque de Samos"
+  ],
+  "title": "Aristarque de Samos",
+  "text": "Astronome grec du IIIe siècle av. J.-C. Il plaça le Soleil au centre et fit tourner la Terre autour, quelque dix-huit siècles avant Copernic."
+ },
+ {
+  "terms": [
+   "Peiresc"
+  ],
+  "title": "Nicolas-Claude Fabri de Peiresc",
+  "text": "Savant d'Aix-en-Provence (1580-1637), curieux de tout. Il écrivit des milliers de lettres à toute l'Europe et observa le premier la nébuleuse d'Orion."
+ },
+ {
+  "terms": [
+   "Manet"
+  ],
+  "title": "Édouard Manet",
+  "text": "Peintre parisien (1832-1883), auteur du Déjeuner sur l'herbe et d'Olympia, deux scandales en deux ans. Il ouvrit la voie aux impressionnistes sans exposer avec eux."
+ },
+ {
+  "terms": [
+   "sanskrit"
+  ],
+  "title": "Le sanskrit",
+  "text": "La langue savante et sacrée de l'Inde ancienne. À la fin du XVIIIe siècle, on remarqua sa parenté avec le grec et le latin : la famille indo-européenne était trouvée."
+ },
+ {
+  "terms": [
+   "grimoire"
+  ],
+  "title": "Le grimoire",
+  "text": "Un livre de magie, plein de formules et de signes. Le mot est une déformation de grammaire : pour qui ne savait pas lire, un livre de latin était déjà un livre de sorcier."
+ },
+ {
+  "terms": [
+   "alchimistes",
+   "alchimiste"
+  ],
+  "title": "Les alchimistes",
+  "text": "Ils cherchaient à changer le plomb en or et à guérir tous les maux. Ils ont échoué, mais ont légué à la chimie ses fourneaux, ses cornues et le bain-marie."
+ },
+ {
+  "terms": [
+   "Bruegel"
+  ],
+  "title": "Pieter Bruegel l'Ancien",
+  "text": "Peintre flamand du XVIe siècle (mort en 1569). Il a peint des noces de village, des proverbes et des hivers. Ses fils et petits-fils furent peintres à leur tour."
+ },
+ {
+  "terms": [
+   "Galien"
+  ],
+  "title": "Galien",
+  "text": "Médecin grec de Pergame, au IIe siècle. Il soigna des gladiateurs, puis des empereurs à Rome. L'Europe et le monde arabe suivirent ses livres pendant plus de mille ans."
+ },
+ {
+  "terms": [
+   "Hogarth"
+  ],
+  "title": "William Hogarth",
+  "text": "Peintre et graveur anglais (1697-1764). Il racontait des histoires en séries de tableaux, comme La Carrière d'un libertin, où un héritier finit à l'asile en huit scènes."
+ },
+ {
+  "terms": [
+   "El Greco"
+  ],
+  "title": "El Greco",
+  "text": "« Le Grec », de son vrai nom Domenikos Theotokopoulos (1541-1614). Né en Crète, il s'installa à Tolède et y peignit des saints étirés comme des flammes."
+ },
+ {
+  "terms": [
+   "cabriolet"
+  ],
+  "title": "Le cabriolet",
+  "text": "Une voiture légère à deux roues et à capote, tirée par un cheval. Elle sautait tant sur les pavés qu'on lui trouva un air de cabriole. L'automobile décapotable a repris le nom."
+ },
+ {
+  "terms": [
+   "arbre de Jessé"
+  ],
+  "title": "L'arbre de Jessé",
+  "text": "L'arbre généalogique du Christ, d'après une prophétie d'Isaïe. Jessé était le père du roi David. Le vitrail de Chartres, au XIIe siècle, en est l'un des plus beaux."
+ },
+ {
+  "terms": [
+   "Pline l'Ancien"
+  ],
+  "title": "Pline l'Ancien",
+  "text": "Savant romain du Ier siècle, auteur d'une Histoire naturelle en 37 livres. Il mourut en 79, en s'approchant du Vésuve en éruption."
+ },
+ {
+  "terms": [
+   "concussion"
+  ],
+  "title": "La concussion",
+  "text": "Le délit d'un agent public qui réclame plus que ce qui est dû, un impôt par exemple. Le latin concutere voulait dire « secouer » : on secoue le contribuable pour en tirer de l'argent."
+ },
+ {
+  "terms": [
+   "pourpre"
+  ],
+  "title": "La pourpre",
+  "text": "Une teinture tirée d'un coquillage de Méditerranée, le murex. Il en fallait des milliers pour teindre un manteau, si bien que la couleur devint celle des empereurs."
+ },
+ {
+  "terms": [
+   "sceptre"
+  ],
+  "title": "Le sceptre",
+  "text": "Le bâton d'or que tient un roi, signe de son pouvoir. En grec, skêptron était un simple bâton d'appui : chez Homère, celui qui parle à l'assemblée le prend en main."
+ },
+ {
+  "terms": [
+   "denrées"
+  ],
+  "title": "Les denrées",
+  "text": "Aujourd'hui, les marchandises qui se mangent. Au Moyen Âge, une denrée était la quantité de marchandise que l'on avait pour un denier."
+ },
+ {
+  "terms": [
+   "miasme"
+  ],
+  "title": "Le miasme",
+  "text": "L'air corrompu que l'on accusait de donner les maladies, près des marais et des ordures. En grec, miasma veut dire « souillure ». Les microbes l'ont remplacé à la fin du XIXe siècle."
+ },
+ {
+  "terms": [
+   "furtif"
+  ],
+  "title": "Furtif",
+  "text": "Du latin furtum, « le vol ». Le furet est de la même famille : son nom latin voulait dire « petit voleur »."
+ },
+ {
+  "terms": [
+   "Aléatoire"
+  ],
+  "title": "Aléatoire",
+  "text": "Du latin alea, le jeu de dés. C'est le mot que l'on prête à César au passage du Rubicon : alea jacta est, « le dé est jeté »."
+ },
+ {
+  "terms": [
+   "Matamore"
+  ],
+  "title": "Matamore",
+  "text": "Le soldat fanfaron de L'Illusion comique, de Corneille. Il se vante de renverser les murailles d'un seul mot, et court se cacher dès qu'un valet élève la voix."
+ },
+ {
+  "terms": [
+   "Callot"
+  ],
+  "title": "Jacques Callot",
+  "text": "Graveur lorrain (1592-1635), né à Nancy. Il a gravé des bouffons, des mendiants et Les Misères de la guerre, souvent sur des plaques grandes comme la main."
+ },
+ {
+  "terms": [
+   "Hannibal"
+  ],
+  "title": "Hannibal",
+  "text": "Général de Carthage (247-vers 183 av. J.-C.). Parti d'Espagne avec des éléphants, il passa les Alpes et tint l'Italie quinze ans sans pouvoir prendre Rome."
+ },
+ {
+  "terms": [
+   "lac Trasimène"
+  ],
+  "title": "Le lac Trasimène",
+  "text": "Un grand lac peu profond d'Ombrie, au cœur de l'Italie. Environ quinze mille Romains moururent sur sa rive en 217 av. J.-C.",
+  "map": {
+   "lat": 43.13,
+   "lon": 12.1,
+   "radius_km": 8,
+   "span_km": 700,
+   "label": "Lac Trasimène"
+  }
+ },
+ {
+  "terms": [
+   "Van Gogh"
+  ],
+  "title": "Vincent Van Gogh",
+  "text": "Peintre néerlandais (1853-1890). Il ne peignit que dix ans et laissa plus de 800 toiles. Augustine Roulin, son modèle à Arles, était la femme d'un employé des postes."
+ },
+ {
+  "terms": [
+   "rivière de diamants"
+  ],
+  "title": "La rivière de diamants",
+  "text": "Un collier de diamants posés l'un contre l'autre, presque sans monture visible, pour que l'œil ne voie qu'un courant de lumière. Dans La Parure, Maupassant en fait le malheur d'une vie."
+ },
+ {
+  "terms": [
+   "droit romain"
+  ],
+  "title": "Le droit romain",
+  "text": "Les lois et les avis des juristes de Rome, réunis au VIe siècle sur ordre de l'empereur Justinien. Redécouverts à Bologne au Moyen Âge, ils ont nourri notre Code civil."
+ },
+ {
+  "terms": [
+   "Monsieur Jourdain"
+  ],
+  "title": "Monsieur Jourdain",
+  "text": "Le héros du Bourgeois gentilhomme, fils d'un marchand de drap, qui rêve d'être noble. Il découvre qu'il parle en prose depuis plus de quarante ans, « sans que j'en susse rien », dit-il."
+ },
+ {
+  "terms": [
+   "martre"
+  ],
+  "title": "La martre",
+  "text": "Un petit carnassier des forêts, cousin de la fouine et de la zibeline. Sa fourrure fut un luxe, et ses poils servent encore aux pinceaux d'aquarelle."
+ },
+ {
+  "terms": [
+   "mules"
+  ],
+  "title": "Les mules",
+  "text": "Nées d'un âne et d'une jument. Elles ont le pied sûr de l'un et la taille de l'autre, vivent longtemps, et ne peuvent presque jamais avoir de petits."
+ },
+ {
+  "terms": [
+   "saunier"
+  ],
+  "title": "Le saunier",
+  "text": "Il récolte le sel en laissant l'eau de mer s'évaporer dans des bassins d'argile. Le faux saunier, lui, passait du sel en contrebande sous l'Ancien Régime, pour éviter la gabelle."
+ },
+ {
+  "terms": [
+   "Quentin Metsys"
+  ],
+  "title": "Quentin Metsys",
+  "text": "Peintre d'Anvers (1466-1530). On raconte qu'il était forgeron et qu'il changea de métier par amour. Il aimait peindre les vieillards grotesques et les changeurs d'argent."
+ },
+ {
+  "terms": [
+   "Cyclades"
+  ],
+  "title": "Les Cyclades",
+  "text": "Un archipel grec de la mer Égée, avec Naxos, Santorin et Mykonos. Délos, au centre, était sacrée : c'est là qu'Apollon serait né.",
+  "map": {
+   "lat": 37.05,
+   "lon": 25.2,
+   "radius_km": 80,
+   "span_km": 900,
+   "label": "Cyclades"
+  }
+ },
+ {
+  "terms": [
+   "diaspora"
+  ],
+  "title": "La diaspora",
+  "text": "Le mot grec fut d'abord celui des Juifs dispersés hors de Judée. On l'emploie maintenant pour tout peuple éparpillé : Arméniens, Grecs, Chinois, Libanais."
+ },
+ {
+  "terms": [
+   "Orphée"
+  ],
+  "title": "Orphée",
+  "text": "Le poète de Thrace dont le chant charmait les bêtes et les arbres. Sa femme Eurydice mourut d'une morsure de serpent. Il se retourna trop tôt et la perdit une seconde fois."
+ },
+ {
+  "terms": [
+   "Robert Macaire"
+  ],
+  "title": "Robert Macaire",
+  "text": "Un bandit de mélodrame que l'acteur Frédérick Lemaître rendit drôle. Daumier en fit une centaine de planches : tour à tour banquier, avocat, médecin, toujours voleur."
+ },
+ {
+  "terms": [
+   "paludisme"
+  ],
+  "title": "Le paludisme",
+  "text": "Une maladie due à un parasite que transmet la piqûre d'un moustique, l'anophèle. Le nom vient du latin palus, « le marais ». On ne découvrit le rôle du moustique qu'à la fin du XIXe siècle."
+ },
+ {
+  "terms": [
+   "Indes orientales"
+  ],
+  "title": "Les Indes orientales",
+  "text": "L'ancien nom de l'Asie du Sud et du Sud-Est, d'où venaient poivre, indigo et cotonnades. On disait « orientales » parce que Colomb avait pris l'Amérique pour les Indes."
+ },
+ {
+  "terms": [
+   "pierre philosophale"
+  ],
+  "title": "La pierre philosophale",
+  "text": "La substance que cherchaient les alchimistes. Elle devait changer les métaux en or et prolonger la vie. Personne ne l'a jamais trouvée."
+ },
+ {
+  "terms": [
+   "Marsile Ficin"
+  ],
+  "title": "Marsile Ficin",
+  "text": "Prêtre et philosophe de Florence (1433-1499). Cosme de Médicis lui donna une maison et des manuscrits grecs. Il fut le premier à traduire tout Platon en latin."
+ },
+ {
+  "terms": [
+   "Prud'hon"
+  ],
+  "title": "Pierre-Paul Prud'hon",
+  "text": "Peintre né à Cluny (1758-1823), fils d'un tailleur de pierre. Il dessinait à la craie noire et blanche sur papier bleu, et fit le portrait de Joséphine."
+ },
+ {
+  "terms": [
+   "affranchir"
+  ],
+  "title": "Affranchir",
+  "text": "Rendre libre un esclave. À Rome, l'affranchi prenait le nom de son ancien maître, et ses enfants naissaient citoyens. Nos lettres affranchies sont celles qui circulent librement, port payé."
+ },
+ {
+  "terms": [
+   "Millais"
+  ],
+  "title": "John Everett Millais",
+  "text": "Peintre anglais (1829-1896), l'un des fondateurs du mouvement préraphaélite. Pour son Ophélie, le modèle posa dans une baignoire et y attrapa froid."
+ },
+ {
+  "terms": [
+   "Caustique",
+   "caustique"
+  ],
+  "title": "Caustique",
+  "text": "Du grec kaustikos, « qui brûle ». La soude caustique ronge la peau. L'encaustique et l'holocauste sont de la même famille."
+ },
+ {
+  "terms": [
+   "creuset"
+  ],
+  "title": "Le creuset",
+  "text": "Un petit vase qui résiste au feu, où l'on fait fondre les métaux. Par image, c'est aussi un lieu où des peuples ou des idées se mélangent."
+ },
+ {
+  "terms": [
+   "maquignons"
+  ],
+  "title": "Les maquignons",
+  "text": "Les marchands de chevaux, réputés pour rajeunir une vieille bête en lui limant les dents ou en lui teignant le poil. Un maquignonnage est une affaire douteuse."
+ },
+ {
+  "terms": [
+   "édiles curules"
+  ],
+  "title": "Les édiles",
+  "text": "À Rome, les magistrats chargés des rues, des marchés et des jeux. Curule était le nom de leur siège pliant, orné d'ivoire. On appelle encore édiles les élus d'une ville."
+ },
+ {
+  "terms": [
+   "pamphlets"
+  ],
+  "title": "Le pamphlet",
+  "text": "Un petit écrit violent contre une personne ou un pouvoir. Le mot nous vient de l'anglais, qui l'avait tiré de Pamphilet, nom d'un petit livre latin sur l'amour, très lu au Moyen Âge."
+ },
+ {
+  "terms": [
+   "Diderot"
+  ],
+  "title": "Denis Diderot",
+  "text": "Écrivain et philosophe (1713-1784). Il dirigea l'Encyclopédie pendant plus de vingt ans et inventa presque la critique d'art, avec ses Salons."
+ },
+ {
+  "terms": [
+   "Vikings"
+  ],
+  "title": "Les Vikings",
+  "text": "Marins venus du Danemark, de Norvège et de Suède. En 911, leur chef Rollon reçut les terres autour de Rouen. Les « hommes du Nord » lui donnèrent leur nom : la Normandie."
+ },
+ {
+  "terms": [
+   "Jan Steen"
+  ],
+  "title": "Jan Steen",
+  "text": "Peintre hollandais de Leyde (1626-1679), fils de brasseur, qui tint lui-même une taverne. Il s'est souvent peint au milieu de ses fêtes, en train de rire."
+ },
+ {
+  "terms": [
+   "trictrac"
+  ],
+  "title": "Le trictrac",
+  "text": "Un jeu de dés et de pions, cousin du backgammon, très joué sous l'Ancien Régime. Son nom imite le bruit des dés et des pièces sur le bois."
+ },
+ {
+  "terms": [
+   "Géricault"
+  ],
+  "title": "Théodore Géricault",
+  "text": "Peintre romantique (1791-1824), auteur du Radeau de la Méduse. Fou de chevaux et de sport, il mourut à trente-deux ans, après plusieurs chutes de cheval."
+ },
+ {
+  "terms": [
+   "Moreau le Jeune"
+  ],
+  "title": "Moreau le Jeune",
+  "text": "Jean-Michel Moreau (1741-1814), dessinateur et graveur. Ses scènes de la vie élégante montrent, robe après robe et meuble après meuble, le monde d'avant la Révolution."
+ },
+ {
+  "terms": [
+   "Lexington"
+  ],
+  "title": "Lexington",
+  "text": "Un bourg proche de Boston. Le 19 avril 1775, à l'aube, des miliciens y firent face aux soldats du roi sur la pelouse commune. Personne ne sait qui a tiré le premier.",
+  "map": {
+   "lat": 42.447,
+   "lon": -71.225,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Lexington"
+  }
+ },
+ {
+  "terms": [
+   "suffragettes"
+  ],
+  "title": "Les suffragettes",
+  "text": "Les militantes anglaises qui, à partir de 1903, réclamèrent le vote par l'action directe : vitres brisées, chaînes aux grilles, grèves de la faim en prison."
+ },
+ {
+  "terms": [
+   "Jérémie"
+  ],
+  "title": "Jérémie",
+  "text": "Prophète de Jérusalem, vers 600 av. J.-C. Il annonça la ruine de la ville, et on le jeta dans une citerne pour le faire taire. Son nom a donné les jérémiades."
+ },
+ {
+  "terms": [
+   "Épinal"
+  ],
+  "title": "Épinal",
+  "text": "Ville des Vosges, célèbre pour ses images en couleurs vives, vendues par des colporteurs dans toute la France. Une « image d'Épinal » est depuis un cliché naïf.",
+  "map": {
+   "lat": 48.17,
+   "lon": 6.45,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Épinal"
+  }
+ },
+ {
+  "terms": [
+   "Corneille"
+  ],
+  "title": "Pierre Corneille",
+  "text": "Poète dramatique, né à Rouen (1606-1684), auteur du Cid et d'Horace. Avant ses tragédies, il écrivit surtout des comédies."
+ },
+ {
+  "terms": [
+   "sociétés d'émulation"
+  ],
+  "title": "Les sociétés d'émulation",
+  "text": "Celle d'Abbeville est entrée dans l'histoire. Boucher de Perthes y présenta au XIXe siècle des silex taillés, preuve que l'homme était bien plus vieux qu'on ne le croyait."
+ },
+ {
+  "terms": [
+   "psaume"
+  ],
+  "title": "Le psaume",
+  "text": "Un poème chanté de la Bible. Il y en a cent cinquante, attribués par la tradition au roi David. En grec, psalmos désigne un air joué sur un instrument à cordes."
+ },
+ {
+  "terms": [
+   "Constantin Guys"
+  ],
+  "title": "Constantin Guys",
+  "text": "Dessinateur (1802-1892) et reporter de guerre en Crimée. Baudelaire fit de lui « le peintre de la vie moderne ». Il avait demandé que son nom ne soit pas imprimé."
+ },
+ {
+  "terms": [
+   "Saint Augustin"
+  ],
+  "title": "Saint Augustin",
+  "text": "Évêque africain et Père de l'Église (354-430). Dans les Confessions, il raconte sa jeunesse agitée et sa prière d'alors : « Donne-moi la chasteté, mais pas tout de suite. »"
+ },
+ {
+  "terms": [
+   "Hippone"
+  ],
+  "title": "Hippone",
+  "text": "Une ville romaine d'Afrique, aujourd'hui Annaba, en Algérie. Augustin y mourut en 430, pendant que les Vandales assiégeaient les murs.",
+  "map": {
+   "lat": 36.88,
+   "lon": 7.75,
+   "radius_km": 0,
+   "span_km": 1100,
+   "label": "Hippone"
+  }
+ },
+ {
+  "terms": [
+   "association du quartier"
+  ],
+  "title": "L'association",
+  "text": "En France, deux personnes suffisent pour en fonder une, sans demander d'autorisation. C'est la loi du 1er juillet 1901, d'où le nom d'« association loi de 1901 »."
+ },
+ {
+  "terms": [
+   "Un faucon"
+  ],
+  "title": "Le faucon",
+  "text": "Un rapace taillé pour la vitesse : le faucon pèlerin dépasse 300 kilomètres à l'heure quand il pique sur un oiseau. À la chasse, on préférait la femelle, plus grande."
+ },
+ {
+  "terms": [
+   "Pierrot"
+  ],
+  "title": "Pierrot",
+  "text": "Né de la comédie italienne, en blouse blanche et visage enfariné. Au XIXe siècle, le mime Deburau en fit, sur le boulevard du Temple à Paris, un amoureux muet et malheureux."
+ },
+ {
+  "terms": [
+   "Alexandrie"
+  ],
+  "title": "Alexandrie",
+  "text": "Ville d'Égypte fondée par Alexandre le Grand en 331 av. J.-C. Sa Bibliothèque voulait réunir tous les livres du monde, et son phare fut l'une des Sept Merveilles.",
+  "map": {
+   "lat": 31.2,
+   "lon": 29.92,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Alexandrie"
+  }
+ },
+ {
+  "terms": [
+   "scepticisme"
+  ],
+  "title": "Le scepticisme",
+  "text": "L'école grecque de Pyrrhon : puisque toute thèse a sa thèse contraire, mieux vaut suspendre son jugement. On y gagnait, disait-on, la tranquillité de l'âme."
+ },
+ {
+  "terms": [
+   "aumône"
+  ],
+  "title": "L'aumône",
+  "text": "Le don fait à un pauvre par charité. Le mot vient du grec eleêmosynê, « pitié », très raccourci par l'usage."
+ },
+ {
+  "terms": [
+   "Copernic"
+  ],
+  "title": "Nicolas Copernic",
+  "text": "Chanoine et astronome (1473-1543), né à Toruń. Il attendit la fin de sa vie pour publier le livre qui fait tourner la Terre autour du Soleil."
+ },
+ {
+  "terms": [
+   "héraut"
+  ],
+  "title": "Le héraut",
+  "text": "Au Moyen Âge, l'officier qui portait les messages, déclarait la guerre et annonçait les tournois. Il devait connaître tous les blasons. À ne pas confondre avec un héros."
+ },
+ {
+  "terms": [
+   "Vallès"
+  ],
+  "title": "Jules Vallès",
+  "text": "Écrivain et journaliste (1832-1885). Il fonda Le Cri du peuple, siégea à la Commune de 1871 et dut s'exiler à Londres. Sa trilogie, L'Enfant, Le Bachelier, L'Insurgé, raconte sa vie."
+ },
+ {
+  "terms": [
+   "navette"
+  ],
+  "title": "La navette",
+  "text": "La petite pièce de bois, en forme de barque, qui porte le fil d'un bord à l'autre du tissu. À force d'aller et venir, elle a donné son nom à nos bus et même aux vaisseaux de l'espace."
+ },
+ {
+  "terms": [
+   "Aldegrever"
+  ],
+  "title": "Heinrich Aldegrever",
+  "text": "Graveur et orfèvre allemand du XVIe siècle, installé à Soest, en Westphalie. Il admirait tant Dürer qu'il signait d'un monogramme imité du sien."
+ },
+ {
+  "terms": [
+   "rentier"
+  ],
+  "title": "Le rentier",
+  "text": "Celui qui vit de ses loyers ou de ses placements, sans travailler. Au XIXe siècle, avec une monnaie stable, c'était un état avoué, que l'on inscrivait sur les registres."
+ },
+ {
+  "terms": [
+   "pourpoint"
+  ],
+  "title": "Le pourpoint",
+  "text": "Une veste d'homme courte, rembourrée et ajustée, portée du Moyen Âge à Louis XIII. On y attachait les chausses par des lacets. Le tissu était « pourpoint », c'est-à-dire piqué."
+ },
+ {
+  "terms": [
+   "gladiateur",
+   "gladiateurs"
+  ],
+  "title": "Les gladiateurs",
+  "text": "Des combattants d'arène, esclaves ou volontaires, nommés d'après le glaive, gladius. Ils coûtaient cher à former : beaucoup de combats s'arrêtaient avant la mort."
+ },
+ {
+  "terms": [
+   "Dürer"
+  ],
+  "title": "Albrecht Dürer",
+  "text": "Peintre et graveur de Nuremberg (1471-1528). Il se peignit à plusieurs reprises, chose rare alors, et grava un rhinocéros qu'il n'avait jamais vu."
+ },
+ {
+  "terms": [
+   "Bossuet"
+  ],
+  "title": "Bossuet",
+  "text": "Évêque de Meaux (1627-1704) et prédicateur de la cour de Louis XIV. Ses oraisons funèbres passent pour un sommet de la prose française : « Madame se meurt, Madame est morte ! »"
+ },
+ {
+  "terms": [
+   "Fontenelle"
+  ],
+  "title": "Fontenelle",
+  "text": "Écrivain né à Rouen, neveu de Corneille (1657-1757). Il expliqua l'astronomie à une marquise imaginaire dans un livre à succès, et mourut un mois avant ses cent ans."
+ },
+ {
+  "terms": [
+   "Mme de Tencin"
+  ],
+  "title": "Mme de Tencin",
+  "text": "Ancienne religieuse, romancière, reine d'un salon parisien (1682-1749). Elle abandonna à sa naissance un fils sur les marches d'une église : le futur savant d'Alembert."
+ },
+ {
+  "terms": [
+   "Troyon"
+  ],
+  "title": "Constant Troyon",
+  "text": "Peintre né à Sèvres (1810-1865), où il débuta en décorant de la porcelaine. Un voyage en Hollande, devant les vaches de Paulus Potter, décida de sa carrière."
+ },
+ {
+  "terms": [
+   "Courbet"
+  ],
+  "title": "Gustave Courbet",
+  "text": "Peintre d'Ornans (1819-1877), chef de file du réalisme. Accusé d'avoir fait abattre la colonne Vendôme pendant la Commune, il finit ses jours en Suisse."
+ },
+ {
+  "terms": [
+   "faubourg"
+  ],
+  "title": "Le faubourg",
+  "text": "Le quartier hors de l'enceinte. L'ancien français disait forsborc, « bourg du dehors ». On n'a plus compris le mot, et l'on y a mis l'adjectif faux."
+ },
+ {
+  "terms": [
+   "Code civil"
+  ],
+  "title": "Le Code civil",
+  "text": "Promulgué par Bonaparte le 21 mars 1804, il donna à toute la France les mêmes lois sur la famille et la propriété. Stendhal disait en lire des pages pour trouver le ton juste."
+ },
+ {
+  "terms": [
+   "Abraham Bosse",
+   "Chez Bosse"
+  ],
+  "title": "Abraham Bosse",
+  "text": "Graveur né à Tours (vers 1604-1676). Ses quelque 1 500 planches montrent la France de Louis XIII chez elle : boutiques, noces, écoles, repas."
+ },
+ {
+  "terms": [
+   "Waterloo"
+  ],
+  "title": "Waterloo",
+  "text": "Un bourg de Belgique, au sud de Bruxelles. Napoléon y fut battu par Wellington et par les Prussiens de Blücher, arrivés en fin de journée. Cent jours après son retour, tout était fini.",
+  "map": {
+   "lat": 50.68,
+   "lon": 4.41,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Waterloo"
+  }
+ },
+ {
+  "terms": [
+   "créole"
+  ],
+  "title": "Le créole",
+  "text": "Une langue née du contact entre maîtres et esclaves dans les colonies. Ceux des Antilles et de La Réunion ont des mots surtout français et une grammaire à eux."
+ },
+ {
+  "terms": [
+   "La Tour"
+  ],
+  "title": "Georges de La Tour",
+  "text": "Peintre lorrain (1593-1652), célèbre pour ses scènes éclairées d'une seule bougie. Oublié pendant plus de deux siècles, il fut redécouvert à partir de 1915."
+ },
+ {
+  "terms": [
+   "Henri II"
+  ],
+  "title": "Henri II",
+  "text": "Roi de France de 1547 à 1559, mari de Catherine de Médicis. Il mourut en juillet 1559, l'œil percé par un éclat de lance dans un tournoi à Paris."
+ },
+ {
+  "terms": [
+   "Horace"
+  ],
+  "title": "Horace",
+  "text": "Poète latin (65-8 av. J.-C.), fils d'un affranchi. Il refusa d'être le secrétaire d'Auguste pour garder ses loisirs. On lui doit carpe diem, « cueille le jour »."
+ },
+ {
+  "terms": [
+   "Du côté de chez Swann"
+  ],
+  "title": "Du côté de chez Swann",
+  "text": "Le premier volume d'À la recherche du temps perdu. Refusé par plusieurs éditeurs, il parut en 1913 aux frais de Marcel Proust. C'est là que se trouve la madeleine."
+ },
+ {
+  "terms": [
+   "Monte-Cristo"
+  ],
+  "title": "Le Comte de Monte-Cristo",
+  "text": "Le roman d'Alexandre Dumas, paru en feuilleton de 1844 à 1846. Un marin emprisonné à tort s'évade du château d'If, trouve un trésor et se venge de ceux qui l'ont trahi."
+ },
+ {
+  "terms": [
+   "Élisée"
+  ],
+  "title": "Élisée",
+  "text": "Prophète d'Israël au IXe siècle av. J.-C., héritier d'Élie, dont il ramassa le manteau. La Bible raconte que deux ourses sortirent du bois et déchirèrent quarante-deux des garçons."
+ },
+ {
+  "terms": [
+   "Évangile de Luc"
+  ],
+  "title": "L'Évangile de Luc",
+  "text": "Le troisième des quatre Évangiles. La tradition fait de Luc un médecin. Lui seul raconte le bon Samaritain et le fils prodigue."
+ },
+ {
+  "terms": [
+   "hamacs"
+  ],
+  "title": "Le hamac",
+  "text": "Un mot des Taïnos, peuple des Antilles, rapporté par les Espagnols. Les marins l'adoptèrent vite : il suit le roulis au lieu de jeter le dormeur à terre."
+ },
+ {
+  "terms": [
+   "pied de nez"
+  ],
+  "title": "Le pied de nez",
+  "text": "Le pouce sur le bout du nez, les doigts écartés qui remuent. Le geste est connu dans une grande partie de l'Europe, et Bruegel le montrait déjà au XVIe siècle."
+ },
+ {
+  "terms": [
+   "racine germanique",
+   "langues germaniques",
+   "origine germanique"
+  ],
+  "title": "Les langues germaniques",
+  "text": "L'allemand, l'anglais, le néerlandais, les langues scandinaves. Le français doit aux Francs plusieurs centaines de mots : guerre, jardin, bleu, gagner."
+ },
+ {
+  "terms": [
+   "métier à tisser"
+  ],
+  "title": "Le métier à tisser",
+  "text": "Il tend les fils de la chaîne et ouvre un passage à la navette. En 1801, le Lyonnais Jacquard le commanda par des cartes perforées, lointaines aïeules de l'ordinateur."
+ },
+ {
+  "terms": [
+   "exorde"
+  ],
+  "title": "L'exorde",
+  "text": "Le début d'un discours, où l'orateur gagne l'attention et la bienveillance. Son pendant, à la fin, est la péroraison."
+ },
+ {
+  "terms": [
+   "coing"
+  ],
+  "title": "Le coing",
+  "text": "Un fruit jaune et duveteux, très parfumé, que l'on mange cuit. La gelée de coing portugaise, marmelada, a donné notre mot marmelade."
+ },
+ {
+  "terms": [
+   "chartreux"
+  ],
+  "title": "Les chartreux",
+  "text": "Un ordre fondé par saint Bruno en 1084 dans les Alpes. Chaque moine vit presque toujours seul et en silence dans sa petite maison. La liqueur verte aide à les faire vivre."
+ },
+ {
+  "terms": [
+   "Frans Hals"
+  ],
+  "title": "Frans Hals",
+  "text": "Peintre de Haarlem (vers 1582-1666). Il posait la couleur par touches vives et visibles, et savait saisir un rire. Manet et Van Gogh l'admiraient."
+ },
+ {
+  "terms": [
+   "Janicule"
+  ],
+  "title": "Le Janicule",
+  "text": "Une longue colline de Rome, sur la rive droite du Tibre. Une statue équestre de Garibaldi s'y dresse, et un canon y tire chaque jour à midi.",
+  "map": {
+   "lat": 41.8917,
+   "lon": 12.4611,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Janicule"
+  }
+ },
+ {
+  "terms": [
+   "Pie IX"
+  ],
+  "title": "Pie IX",
+  "text": "Pape de 1846 à 1878, le plus long règne attesté d'un pape. Il proclama l'infaillibilité pontificale en 1870, l'année même où il perdit Rome."
+ },
+ {
+  "terms": [
+   "louvoyer"
+  ],
+  "title": "Louvoyer",
+  "text": "Un terme de marine : avancer contre le vent en zigzag, un coup d'un bord, un coup de l'autre. Il vient de lof, le côté du navire tourné vers le vent."
+ },
+ {
+  "terms": [
+   "litote"
+  ],
+  "title": "La litote",
+  "text": "Dire moins pour faire entendre plus. L'exemple des manuels est de Corneille : « Va, je ne te hais point », dit Chimène à Rodrigue, qu'elle aime."
+ },
+ {
+  "terms": [
+   "Claude Lorrain"
+  ],
+  "title": "Claude Lorrain",
+  "text": "Claude Gellée (vers 1600-1682), né en Lorraine, passa sa vie à Rome. Il peignit des ports et des campagnes au soleil levant ou couchant. Turner voulut être accroché à côté de lui."
+ },
+ {
+  "terms": [
+   "Robert Fulton"
+  ],
+  "title": "Robert Fulton",
+  "text": "Ingénieur américain (1765-1815). Il essaya son sous-marin, le Nautilus, en France vers 1800, puis lança sur l'Hudson, en 1807, le premier bateau à vapeur rentable."
+ },
+ {
+  "terms": [
+   "cuirassier"
+  ],
+  "title": "Le cuirassier",
+  "text": "Un cavalier lourd, casqué, la poitrine couverte d'acier, monté sur un grand cheval. On le lançait en masse pour rompre l'ennemi. Il portait encore sa cuirasse en août 1914."
+ },
+ {
+  "terms": [
+   "Charlemagne"
+  ],
+  "title": "Charlemagne",
+  "text": "Roi des Francs, couronné empereur à Rome le jour de Noël 800. Il régnait de l'Èbre à l'Elbe. Son biographe Éginhard dit qu'il essaya tard d'apprendre à écrire, sans grand succès."
+ },
+ {
+  "terms": [
+   "Fragonard"
+  ],
+  "title": "Jean-Honoré Fragonard",
+  "text": "Peintre né à Grasse (1732-1806), auteur des Hasards heureux de l'escarpolette. La Révolution emporta sa clientèle, et il mourut presque oublié."
+ },
+ {
+  "terms": [
+   "lettre de change"
+  ],
+  "title": "La lettre de change",
+  "text": "Un ordre écrit de payer une somme à une date donnée, dans une autre ville. Les marchands italiens du Moyen Âge évitaient ainsi de voyager avec des sacs d'or."
+ },
+ {
+  "terms": [
+   "h est aspiré",
+   "h aspiré"
+  ],
+  "title": "Le h aspiré",
+  "text": "Il ne se prononce plus, mais empêche la liaison. Jadis on l'entendait. Haut vient du latin altus, qui n'en a pas : il l'a pris au mot des Francs de même sens."
+ },
+ {
+  "terms": [
+   "Winslow Homer"
+  ],
+  "title": "Winslow Homer",
+  "text": "Peintre américain (1836-1910). Il dessina d'abord la guerre de Sécession pour les journaux, puis s'installa face à l'océan, sur la côte du Maine."
+ },
+ {
+  "terms": [
+   "trombe"
+  ],
+  "title": "La trombe",
+  "text": "Une colonne d'air tourbillonnante qui descend d'un nuage jusqu'à la mer et soulève l'eau à sa base. D'où partir « en trombe »."
+ },
+ {
+  "terms": [
+   "bateleur"
+  ],
+  "title": "Le bateleur",
+  "text": "L'artiste des foires, jongleur, dresseur ou faiseur de tours, qui travaillait sur une place. C'est la première carte du tarot de Marseille."
+ },
+ {
+  "terms": [
+   "boniment"
+  ],
+  "title": "Le boniment",
+  "text": "Le discours du marchand ou du forain pour attirer le client. Le mot vient de l'argot bonir, « raconter », en dire de bonnes."
+ },
+ {
+  "terms": [
+   "Caravage"
+  ],
+  "title": "Le Caravage",
+  "text": "Michelangelo Merisi (1571-1610), peintre de l'ombre et de la lumière crue. Il tua un homme à Rome en 1606 et passa le reste de sa courte vie en fuite."
+ },
+ {
+  "terms": [
+   "glas"
+  ],
+  "title": "Le glas",
+  "text": "La sonnerie lente qui annonce une mort. Selon les paroisses, le nombre de coups disait si c'était un homme, une femme ou un enfant. Le mot vient du latin classicum, une sonnerie de trompette."
+ },
+ {
+  "terms": [
+   "albâtre"
+  ],
+  "title": "L'albâtre",
+  "text": "Une pierre tendre et blanche, qui laisse passer un peu de lumière. On la polit sans peine, ce qui l'a fait choisir pour les tombeaux. Les poètes l'ont prêtée à la peau."
+ },
+ {
+  "terms": [
+   "Démosthène"
+  ],
+  "title": "Démosthène",
+  "text": "Orateur d'Athènes (384-322 av. J.-C.), ennemi acharné de Philippe de Macédoine. On raconte qu'il guérit son défaut de parole en s'exerçant avec des cailloux dans la bouche."
+ },
+ {
+  "terms": [
+   "notaire"
+  ],
+  "title": "Le notaire",
+  "text": "L'officier public qui donne force aux contrats, aux testaments et aux ventes de maisons. Le notarius romain était un scribe qui prenait des notes rapides."
+ },
+ {
+  "terms": [
+   "Chardin"
+  ],
+  "title": "Jean Siméon Chardin",
+  "text": "Peintre parisien (1699-1779), maître des choses modestes : une raie, une cruche, des pêches. Diderot s'étonnait qu'on ne comprenne rien à cette « magie »."
+ },
+ {
+  "terms": [
+   "houx"
+  ],
+  "title": "Le houx",
+  "text": "Un arbuste aux feuilles piquantes et aux baies rouges en hiver. Les feuilles du haut, hors de portée des bêtes, perdent souvent leurs épines."
+ },
+ {
+  "terms": [
+   "Dante"
+  ],
+  "title": "Dante Alighieri",
+  "text": "Poète de Florence (1265-1321). Banni de sa ville, il écrivit en exil La Divine Comédie, voyage par l'Enfer, le Purgatoire et le Paradis. L'italien lui doit beaucoup."
+ },
+ {
+  "terms": [
+   "Doré"
+  ],
+  "title": "Gustave Doré",
+  "text": "Dessinateur né à Strasbourg (1832-1883). Il illustra la Bible, Dante, Cervantès et les contes de Perrault. Notre image du Petit Chaperon rouge lui doit beaucoup."
+ },
+ {
+  "terms": [
+   "corbillard"
+  ],
+  "title": "Le corbillard",
+  "text": "Au XVIe siècle, c'était un bateau qui reliait Corbeil à Paris. Le nom passa à un grand carrosse, puis à la voiture des morts."
+ },
+ {
+  "terms": [
+   "crieurs publics"
+  ],
+  "title": "Le crieur public",
+  "text": "Il annonçait au tambour ou à la cloche les ordonnances, les ventes et les objets perdus. Dans les villages français, le garde champêtre l'a remplacé jusqu'au XXe siècle."
+ },
+ {
+  "terms": [
+   "scolastiques"
+  ],
+  "title": "Les scolastiques",
+  "text": "Les maîtres des universités médiévales, dont Thomas d'Aquin. Ils voulaient accorder la foi et Aristote, en pesant sur chaque question le pour et le contre."
+ },
+ {
+  "terms": [
+   "procureur"
+  ],
+  "title": "Le procureur",
+  "text": "Le magistrat qui accuse au nom de la société. On l'appelle parfois « le parquet » : ses prédécesseurs se tenaient au sol, dans un petit parc clos, et non sur l'estrade des juges."
+ },
+ {
+  "terms": [
+   "normande ou picarde"
+  ],
+  "title": "Le normand et le picard",
+  "text": "Dans ces parlers du Nord, on disait cat pour chat et castel pour château. Les hommes de Guillaume le Conquérant les ont portés en Angleterre, d'où l'anglais castle."
+ },
+ {
+  "terms": [
+   "Greuze"
+  ],
+  "title": "Jean-Baptiste Greuze",
+  "text": "Peintre né à Tournus (1725-1805), qui fit pleurer Paris avec ses drames de famille : pères paralytiques, fils ingrats, fiancées de village. Diderot l'adorait."
+ },
+ {
+  "terms": [
+   "Académie française",
+   "L'Académie"
+  ],
+  "title": "L'Académie française",
+  "text": "Fondée par Richelieu en 1635 pour veiller sur la langue. Ses quarante membres, les « immortels », portent l'épée et l'habit vert. Leur dictionnaire en est à la neuvième édition."
+ },
+ {
+  "terms": [
+   "Paul Poiret"
+  ],
+  "title": "Paul Poiret",
+  "text": "Couturier parisien (1879-1944), fils d'un marchand de drap. Il lança des robes droites, des turbans et le premier parfum de couturier. La mode l'oublia, et il mourut dans la gêne."
+ },
+ {
+  "terms": [
+   "une fée"
+  ],
+  "title": "La fée",
+  "text": "Le mot vient du latin fata, les déesses du destin. C'est pourquoi les fées se penchent sur les berceaux : elles disent ce que sera la vie de l'enfant."
+ },
+ {
+  "terms": [
+   "Médée"
+  ],
+  "title": "Médée",
+  "text": "Magicienne de Colchide, au bord de la mer Noire. Par amour pour Jason, elle l'aida à voler la Toison d'or et trahit son père. Il la quitta pour la fille du roi de Corinthe."
+ },
+ {
+  "terms": [
+   "Euripide"
+  ],
+  "title": "Euripide",
+  "text": "Le plus jeune des trois grands tragiques grecs, mort en 406 av. J.-C. Il écrivit environ 90 pièces, dont une vingtaine subsistent. Médée n'obtint que le troisième prix."
+ },
+ {
+  "terms": [
+   "Énée"
+  ],
+  "title": "Énée",
+  "text": "Prince troyen, fils de Vénus. Il quitta Troie en flammes, son vieux père sur le dos. Virgile en fait, dans l'Énéide, l'ancêtre des Romains."
+ },
+ {
+  "terms": [
+   "Virgile"
+  ],
+  "title": "Virgile",
+  "text": "Poète latin né près de Mantoue (70-19 av. J.-C.). Mourant, il demanda qu'on brûle l'Énéide, qu'il jugeait inachevée. Auguste refusa."
+ },
+ {
+  "terms": [
+   "lithographie"
+  ],
+  "title": "La lithographie",
+  "text": "Inventée en Allemagne vers 1796 par Aloys Senefelder. On dessine au crayon gras sur une pierre, on mouille, et l'encre n'accroche que le gras. Les journaux satiriques en vécurent."
+ },
+ {
+  "terms": [
+   "Madame Bovary"
+  ],
+  "title": "Madame Bovary",
+  "text": "Le roman de Flaubert, paru en 1857 et poursuivi en justice pour outrage aux mœurs. Emma, femme d'un médecin de campagne, veut vivre comme dans les livres. Flaubert y travailla près de cinq ans."
+ },
+ {
+  "terms": [
+   "Flaubert"
+  ],
+  "title": "Gustave Flaubert",
+  "text": "Romancier normand (1821-1880). Il pouvait passer une semaine sur deux pages, et criait ses phrases dans son « gueuloir » pour entendre si elles sonnaient juste."
+ },
+ {
+  "terms": [
+   "soins palliatifs"
+  ],
+  "title": "Les soins palliatifs",
+  "text": "Ils visent à soulager plutôt qu'à guérir. Leur pionnière, l'infirmière et médecin Cicely Saunders, ouvrit à Londres en 1967 un hospice devenu un modèle."
+ },
+ {
+  "terms": [
+   "palindromes",
+   "palindrome"
+  ],
+  "title": "Le palindrome",
+  "text": "Un mot ou une phrase qui se lit dans les deux sens : kayak, radar, « Ésope reste ici et se repose ». Georges Perec en a écrit un de plus de mille mots."
+ },
+ {
+  "terms": [
+   "Icare"
+  ],
+  "title": "Icare",
+  "text": "Fils de Dédale, le bâtisseur du Labyrinthe de Crète. Ils s'échappèrent avec des ailes de plumes et de cire. Icare monta trop haut, la cire fondit, et il tomba dans la mer."
+ },
+ {
+  "terms": [
+   "chiffonnier"
+  ],
+  "title": "Le chiffonnier",
+  "text": "Il fouillait la nuit les ordures de Paris avec une hotte et un crochet. Les chiffons servaient à faire le papier. En 1883, le préfet Poubelle lui compliqua la vie."
+ },
+ {
+  "terms": [
+   "caricature"
+  ],
+  "title": "La caricature",
+  "text": "De l'italien caricare, « charger » : on charge un trait, un nez, un ventre. Philipon dessina en 1831 Louis-Philippe se changeant en poire, et toute la France rit."
+ },
+ {
+  "terms": [
+   "confesseur"
+  ],
+  "title": "Le confesseur",
+  "text": "Le prêtre qui écoute les péchés et donne l'absolution. Il est tenu à un secret absolu. Ceux des rois avaient l'oreille du pouvoir, et on les courtisait."
+ },
+ {
+  "terms": [
+   "philtre"
+  ],
+  "title": "Le philtre",
+  "text": "Une boisson magique qui rend amoureux. Tristan et Iseut en boivent un par erreur sur le bateau. Le mot vient du grec philein, « aimer »."
+ },
+ {
+  "terms": [
+   "vicomte"
+  ],
+  "title": "Le vicomte",
+  "text": "Un titre de noblesse, entre le comte et le baron. À l'origine, le vicecomes était simplement celui qui remplaçait le comte."
+ },
+ {
+  "terms": [
+   "Moïse"
+  ],
+  "title": "Moïse",
+  "text": "Le prophète qui, dans la Bible, conduit les Hébreux hors d'Égypte et reçoit la Loi au Sinaï. Il voit la Terre promise de loin, mais meurt avant d'y entrer."
+ },
+ {
+  "terms": [
+   "Cupidon"
+  ],
+  "title": "Cupidon",
+  "text": "Le dieu romain de l'amour, fils de Vénus, l'Éros des Grecs. Il a deux sortes de flèches, dit Ovide : la pointe d'or fait aimer, celle de plomb fait fuir."
+ },
+ {
+  "terms": [
+   "Sorbonne"
+  ],
+  "title": "La Sorbonne",
+  "text": "Un collège fondé à Paris vers 1257 par Robert de Sorbon, chapelain de Saint Louis, pour des étudiants pauvres. Il devint le nom de l'université elle-même.",
+  "map": {
+   "lat": 48.8485,
+   "lon": 2.3435,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Sorbonne"
+  }
+ },
+ {
+  "terms": [
+   "Springboks"
+  ],
+  "title": "Les Springboks",
+  "text": "L'équipe de rugby d'Afrique du Sud, nommée d'après une gazelle. Longtemps symbole de l'apartheid, elle gagna la Coupe du monde 1995 sous les yeux de Mandela, qui en portait le maillot."
+ },
+ {
+  "terms": [
+   "changeur"
+  ],
+  "title": "Le changeur",
+  "text": "Le marchand qui échangeait les monnaies et vérifiait leur poids à la balance. Il travaillait sur un banc, banca en italien : de là vient la banque."
+ },
+ {
+  "terms": [
+   "frégate"
+  ],
+  "title": "La frégate",
+  "text": "Un navire de guerre à trois mâts, plus léger et plus rapide que les grands vaisseaux de ligne. On l'employait pour éclairer la flotte et chasser les corsaires."
+ },
+ {
+  "terms": [
+   "Hatchepsout"
+  ],
+  "title": "Hatchepsout",
+  "text": "L'une des rares femmes à avoir régné comme pharaon, au XVe siècle av. J.-C. Elle se faisait représenter avec la fausse barbe des rois. Son successeur fit marteler son nom."
+ },
+ {
+  "terms": [
+   "entrée en Russie"
+  ],
+  "title": "La campagne de Russie",
+  "text": "En juin 1812, Napoléon passa le Niémen avec plus de 400 000 hommes. Moscou fut prise et brûla. La faim, le froid et les cosaques détruisirent l'armée pendant la retraite."
+ },
+ {
+  "terms": [
+   "tabatières"
+  ],
+  "title": "La tabatière",
+  "text": "Une petite boîte pour le tabac à priser, d'or, d'écaille ou d'émail. Au XVIIIe siècle, on en changeait selon la saison, et les rois en offraient aux ambassadeurs."
+ },
+ {
+  "terms": [
+   "Montgolfier"
+  ],
+  "title": "Les frères Montgolfier",
+  "text": "Joseph et Étienne, fils d'un papetier d'Annonay, en Ardèche. Ils croyaient que la fumée faisait monter leur ballon : c'était l'air chaud, plus léger que l'air froid."
+ },
+ {
+  "terms": [
+   "commedia dell'arte"
+  ],
+  "title": "La commedia dell'arte",
+  "text": "Le théâtre italien de métier, né au XVIe siècle : des masques, des types fixes comme Arlequin ou Pantalone, et un simple canevas sur lequel les acteurs improvisaient."
+ },
+ {
+  "terms": [
+   "Sylla"
+  ],
+  "title": "Sylla",
+  "text": "Général romain (138-78 av. J.-C.). Il marcha sur Rome avec son armée, se fit dictateur, afficha des listes d'ennemis à tuer, puis abdiqua de lui-même et se retira à la campagne."
+ },
+ {
+  "terms": [
+   "auteurs chrétiens",
+   "latin chrétien",
+   "latin des chrétiens"
+  ],
+  "title": "Le latin chrétien",
+  "text": "Celui des premiers croyants de Rome et d'Afrique, puis de saint Jérôme, qui traduisit la Bible vers 400. Il donna un sens nouveau à de vieux mots : foi, grâce, péché, salut."
+ },
+ {
+  "terms": [
+   "Balzac"
+  ],
+  "title": "Honoré de Balzac",
+  "text": "Romancier né à Tours (1799-1850). La Comédie humaine réunit près de 90 œuvres, où les mêmes personnages reviennent. Il écrivait la nuit, en robe de moine, à force de café."
+ },
+ {
+  "terms": [
+   "roue de Fortune"
+  ],
+  "title": "La roue de Fortune",
+  "text": "La déesse Fortune, les yeux bandés, fait tourner une roue où montent et tombent les rois. On la sculptait sur les cathédrales. Elle est restée dans le tarot."
+ },
+ {
+  "terms": [
+   "dandy"
+  ],
+  "title": "Le dandy",
+  "text": "Un homme qui fait de l'élégance une discipline. Le modèle est l'Anglais George Brummell, qui passait des heures à nouer sa cravate et mourut ruiné à Caen."
+ },
+ {
+  "terms": [
+   "Sargent"
+  ],
+  "title": "John Singer Sargent",
+  "text": "Peintre américain né à Florence (1856-1925), portraitiste du grand monde. À Paris, en 1884, la bretelle tombée de sa Madame X fit scandale, et il partit pour Londres."
+ },
+ {
+  "terms": [
+   "Rembrandt"
+  ],
+  "title": "Rembrandt",
+  "text": "Peintre et graveur né à Leyde (1606-1669). Il se représenta plus de quatre-vingts fois, du jeune homme au vieillard. Riche, puis ruiné, il mourut pauvre à Amsterdam."
+ },
+ {
+  "terms": [
+   "Code pénal"
+  ],
+  "title": "Le Code pénal",
+  "text": "La loi qui définit les crimes et les peines. Celui de Napoléon, de 1810, servit jusqu'en 1994. La peine de mort en était sortie en 1981."
+ },
+ {
+  "terms": [
+   "Requiem"
+  ],
+  "title": "Le requiem",
+  "text": "La messe des morts, d'après son premier mot latin. Mozart mourut en 1791 sans achever le sien, commandé par un inconnu qui voulait le faire passer pour son œuvre."
+ },
+ {
+  "terms": [
+   "Fénelon"
+  ],
+  "title": "Fénelon",
+  "text": "Archevêque de Cambrai (1651-1715) et précepteur du petit-fils de Louis XIV. Son roman Télémaque, qui prêche la paix et la simplicité, passa pour une critique du roi."
+ },
+ {
+  "terms": [
+   "Degas"
+  ],
+  "title": "Edgar Degas",
+  "text": "Peintre et sculpteur parisien (1834-1917). Il aimait les danseuses, les courses et les repasseuses. Une seule de ses sculptures fut exposée de son vivant : la petite danseuse au vrai tutu."
+ },
+ {
+  "terms": [
+   "pot-de-vin"
+  ],
+  "title": "Le pot-de-vin",
+  "text": "Au XVe siècle, un pourboire, de quoi boire un verre. On l'ajoutait au prix d'un marché. Peu à peu, la somme grossit et se donna sous la table."
+ },
+ {
+  "terms": [
+   "allegro"
+  ],
+  "title": "Allegro",
+  "text": "Sur une partition, le mot demande un tempo vif. Les compositeurs du monde entier écrivent ces indications en italien, langue de la musique depuis le XVIIe siècle."
+ },
+ {
+  "terms": [
+   "Brouwer"
+  ],
+  "title": "Adriaen Brouwer",
+  "text": "Peintre flamand mort en 1638, vers trente-deux ans. Il peignait des fumeurs, des buveurs et des grimaces. Rubens et Rembrandt collectionnaient ses tableaux."
+ },
+ {
+  "terms": [
+   "beffroi"
+  ],
+  "title": "Le beffroi",
+  "text": "La tour d'une ville du Nord, avec sa cloche et ses guetteurs. La posséder était un privilège de commune libre, face au clocher de l'église et au donjon du seigneur."
+ },
+ {
+  "terms": [
+   "Charles Le Brun"
+  ],
+  "title": "Charles Le Brun",
+  "text": "Peintre (1619-1690), maître du décor de Versailles et de la galerie des Glaces. Il dirigea aussi la manufacture des Gobelins."
+ },
+ {
+  "terms": [
+   "Auguste"
+  ],
+  "title": "Auguste",
+  "text": "Octave, petit-neveu et héritier de Jules César, premier empereur romain (63 av. J.-C.-14). Il se vantait d'avoir trouvé une Rome de briques et d'en laisser une de marbre."
+ },
+ {
+  "terms": [
+   "Galilée a été condamné",
+   "Galilée et Copernic"
+  ],
+  "title": "Galilée",
+  "text": "Savant de Pise (1564-1642). Avec sa lunette, il vit les lunes de Jupiter. En 1633, l'Inquisition l'obligea à renier le mouvement de la Terre et l'assigna à résidence."
+ },
+ {
+  "terms": [
+   "Descartes"
+  ],
+  "title": "René Descartes",
+  "text": "Philosophe et mathématicien né en Touraine (1596-1650). Il aimait rester au lit le matin. La reine de Suède le fit lever à cinq heures pour ses leçons, et il mourut d'une pneumonie cet hiver-là."
+ },
+ {
+  "terms": [
+   "Elseneur"
+  ],
+  "title": "Elseneur",
+  "text": "Un port du Danemark, face à la Suède. Le château de Kronborg y percevait un péage sur les navires du détroit. Rien ne prouve que Shakespeare y soit allé.",
+  "map": {
+   "lat": 56.04,
+   "lon": 12.62,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Elseneur"
+  }
+ },
+ {
+  "terms": [
+   "Ophélie"
+  ],
+  "title": "Ophélie",
+  "text": "La fille de Polonius, aimée puis rejetée par Hamlet. Elle devient folle et se noie parmi les fleurs. Les peintres du XIXe siècle ne se sont pas lassés de cette scène."
+ },
+ {
+  "terms": [
+   "Pascal"
+  ],
+  "title": "Blaise Pascal",
+  "text": "Savant et écrivain né à Clermont (1623-1662). On lui doit aussi l'une des premières lignes de transport public : des carrosses à cinq sols, ouverts à Paris en 1662."
+ },
+ {
+  "terms": [
+   "libertins",
+   "libertin"
+  ],
+  "title": "Les libertins",
+  "text": "Au XVIIe siècle, des esprits libres, qui doutaient des dogmes de l'Église. Le sens de débauché l'a emporté ensuite : on soupçonnait leurs mœurs autant que leurs idées."
+ },
+ {
+  "terms": [
+   "probabilités"
+  ],
+  "title": "Les probabilités",
+  "text": "Elles naissent en 1654, dans des lettres entre Pascal et Fermat. Un joueur leur avait demandé comment partager les mises d'une partie interrompue."
+ },
+ {
+  "terms": [
+   "Lisbonne"
+  ],
+  "title": "Lisbonne",
+  "text": "La capitale du Portugal, à l'embouchure du Tage. Après le séisme de 1755, le marquis de Pombal rebâtit la ville basse en rues droites, avec des charpentes prévues pour plier.",
+  "map": {
+   "lat": 38.71,
+   "lon": -9.14,
+   "radius_km": 0,
+   "span_km": 1000,
+   "label": "Lisbonne"
+  }
+ },
+ {
+  "terms": [
+   "Leibniz"
+  ],
+  "title": "Leibniz",
+  "text": "Philosophe et mathématicien de Leipzig (1646-1716). Il inventa le calcul infinitésimal en même temps que Newton, et les deux camps se disputèrent longtemps cette gloire."
+ },
+ {
+  "terms": [
+   "Voltaire"
+  ],
+  "title": "Voltaire",
+  "text": "François-Marie Arouet (1694-1778), écrivain, historien, homme d'affaires. Deux fois embastillé, il finit seigneur de Ferney et se battit pour réhabiliter Jean Calas, condamné à tort."
+ },
+ {
+  "terms": [
+   "Rousseau"
+  ],
+  "title": "Jean-Jacques Rousseau",
+  "text": "Écrivain et philosophe né à Genève (1712-1778). Il gagna sa vie en copiant de la musique. L'auteur de l'Émile, un traité d'éducation, avait mis ses cinq enfants aux Enfants-Trouvés."
+ },
+ {
+  "terms": [
+   "arsenic"
+  ],
+  "title": "L'arsenic",
+  "text": "Le poison favori des romans et des héritiers : l'oxyde blanc n'a presque aucun goût. En 1836, le chimiste Marsh trouva comment en déceler des traces dans un corps."
+ },
+ {
+  "terms": [
+   "Hippolyte Taine"
+  ],
+  "title": "Hippolyte Taine",
+  "text": "Philosophe et historien (1828-1893). Il expliquait les œuvres par trois causes : la race, le milieu et le moment."
+ },
+ {
+  "terms": [
+   "Mark Twain"
+  ],
+  "title": "Mark Twain",
+  "text": "Samuel Clemens (1835-1910), auteur de Tom Sawyer et de Huckleberry Finn. Son nom de plume est un cri de pilote du Mississippi : « deux brasses », assez d'eau pour passer."
+ },
+ {
+  "terms": [
+   "Kipling"
+  ],
+  "title": "Rudyard Kipling",
+  "text": "Écrivain anglais né à Bombay (1865-1936). Il fut le premier auteur de langue anglaise à recevoir le prix Nobel, en 1907, et reste le plus jeune lauréat de littérature."
+ },
+ {
+  "terms": [
+   "Maurois"
+  ],
+  "title": "André Maurois",
+  "text": "Écrivain normand (1885-1967), interprète auprès de l'armée anglaise en 1914. Il en tira Les Silences du colonel Bramble, où paraît sa version très libre du poème."
+ },
+ {
+  "terms": [
+   "Wittgenstein"
+  ],
+  "title": "Ludwig Wittgenstein",
+  "text": "Philosophe né à Vienne (1889-1951), fils d'un maître de l'acier. Il donna son immense héritage, fut jardinier et instituteur, et bâtit une maison pour sa sœur."
+ },
+ {
+  "terms": [
+   "Camus"
+  ],
+  "title": "Albert Camus",
+  "text": "Écrivain (1913-1960), gardien de but dans sa jeunesse, rédacteur en chef du journal clandestin Combat. Il mourut dans un accident de voiture, un billet de train dans la poche."
+ },
+ {
+  "terms": [
+   "Sartre"
+  ],
+  "title": "Jean-Paul Sartre",
+  "text": "Philosophe et écrivain (1905-1980), figure de l'existentialisme. En 1964, il refusa le prix Nobel de littérature : un écrivain, disait-il, ne doit pas devenir une institution."
+ },
+ {
+  "terms": [
+   "mis à l'index"
+  ],
+  "title": "L'Index",
+  "text": "La liste des livres interdits aux catholiques, tenue par Rome de 1559 à 1966. Montaigne, Descartes, Hugo et Flaubert y figurèrent. Nous en gardons l'expression « mettre à l'index »."
+ },
+ {
+  "terms": [
+   "Le Cid"
+  ],
+  "title": "Le Cid",
+  "text": "La tragi-comédie de Corneille, créée en 1637. Son héros a existé : Rodrigo Díaz de Vivar, chevalier de Castille au XIe siècle. Cid vient de l'arabe sayyid, « seigneur »."
+ },
+ {
+  "terms": [
+   "Racine"
+  ],
+  "title": "Jean Racine",
+  "text": "Poète tragique (1639-1699), orphelin élevé à Port-Royal. Il écrivit Phèdre avec un vocabulaire très réduit, puis quitta le théâtre pour devenir historien du roi."
+ },
+ {
+  "terms": [
+   "Molière"
+  ],
+  "title": "Molière",
+  "text": "Jean-Baptiste Poquelin (1622-1673), fils d'un tapissier du roi, auteur, acteur et chef de troupe. Pris de malaise en jouant Le Malade imaginaire, il mourut quelques heures plus tard."
+ },
+ {
+  "terms": [
+   "chiasme"
+  ],
+  "title": "Le chiasme",
+  "text": "Quatre termes disposés en miroir, ABBA. Le nom vient de la lettre grecque khi, qui s'écrit X : reliez les mots qui se répondent, et vous tracez une croix."
+ },
+ {
+  "terms": [
+   "La Boétie"
+  ],
+  "title": "Étienne de La Boétie",
+  "text": "Magistrat et écrivain né à Sarlat (1530-1563). Très jeune, il écrivit le Discours de la servitude volontaire : un tyran n'a que le pouvoir qu'on lui donne."
+ },
+ {
+  "terms": [
+   "Anaxagore"
+  ],
+  "title": "Anaxagore",
+  "text": "Philosophe grec du Ve siècle av. J.-C., ami de Périclès. Il soutint que le Soleil était une pierre brûlante, et non un dieu, et dut quitter Athènes."
+ },
+ {
+  "terms": [
+   "Lavoisier"
+  ],
+  "title": "Antoine Lavoisier",
+  "text": "Chimiste (1743-1794), qui donna son nom à l'oxygène. Il était aussi fermier général, donc percepteur d'impôts, et la Révolution le guillotina pour cela."
+ },
+ {
+  "terms": [
+   "Zola"
+  ],
+  "title": "Émile Zola",
+  "text": "Romancier (1840-1902), auteur des vingt volumes des Rougon-Macquart. Il mourut asphyxié par sa cheminée. Accident ou vengeance, on n'a jamais su."
+ },
+ {
+  "terms": [
+   "Dreyfus"
+  ],
+  "title": "Alfred Dreyfus",
+  "text": "Officier alsacien (1859-1935). Dégradé dans la cour de l'École militaire, il passa plus de quatre ans à l'île du Diable. Réhabilité, il servit encore pendant la Grande Guerre."
+ },
+ {
+  "terms": [
+   "Clemenceau"
+  ],
+  "title": "Georges Clemenceau",
+  "text": "Médecin, journaliste et homme d'État (1841-1929), dit « le Tigre ». Il mena la France à la victoire de 1918. Il était l'ami intime de Claude Monet."
+ },
+ {
+  "terms": [
+   "Vichy"
+  ],
+  "title": "Vichy",
+  "text": "Ville d'eaux de l'Allier. De 1940 à 1944, le régime du maréchal Pétain, qui collabora avec l'Allemagne, s'y installa dans les hôtels des curistes.",
+  "map": {
+   "lat": 46.13,
+   "lon": 3.43,
+   "radius_km": 0,
+   "span_km": 700,
+   "label": "Vichy"
+  }
+ },
+ {
+  "terms": [
+   "variole",
+   "petite vérole"
+  ],
+  "title": "La variole",
+  "text": "Une maladie très contagieuse, qui laissait des cicatrices sur le visage et tuait près d'un malade sur trois. Louis XV en mourut. C'est la première maladie humaine éradiquée, en 1980."
+ },
+ {
+  "terms": [
+   "Saint-Exupéry"
+  ],
+  "title": "Antoine de Saint-Exupéry",
+  "text": "Aviateur et écrivain né à Lyon (1900-1944), pilote de l'Aéropostale. L'épave de son avion a été identifiée en 2004 au large de Marseille."
+ },
+ {
+  "terms": [
+   "lac du Bourget"
+  ],
+  "title": "Le lac du Bourget",
+  "text": "Le plus grand lac naturel entièrement français, en Savoie, au pied du mont du Chat. C'est lui que chante Le Lac : « Ô temps, suspends ton vol ! »",
+  "map": {
+   "lat": 45.73,
+   "lon": 5.87,
+   "radius_km": 9,
+   "span_km": 500,
+   "label": "Lac du Bourget"
+  }
+ },
+ {
+  "terms": [
+   "Lamartine"
+  ],
+  "title": "Alphonse de Lamartine",
+  "text": "Poète et homme politique né à Mâcon (1790-1869). En février 1848, il fit garder le drapeau tricolore contre le drapeau rouge. Il finit sa vie accablé de dettes."
+ },
+ {
+  "terms": [
+   "Furies",
+   "Érinyes"
+  ],
+  "title": "Les Furies",
+  "text": "Les Érinyes des Grecs, qui poursuivaient les meurtriers de leur propre famille. Par prudence, on les appelait aussi Euménides, « les Bienveillantes »."
+ },
+ {
+  "terms": [
+   "Marie-Antoinette"
+  ],
+  "title": "Marie-Antoinette",
+  "text": "Archiduchesse d'Autriche, mariée à quatorze ans au futur Louis XVI. Guillotinée le 16 octobre 1793, elle avait demandé pardon au bourreau pour lui avoir marché sur le pied."
+ },
+ {
+  "terms": [
+   "Beaumarchais"
+  ],
+  "title": "Beaumarchais",
+  "text": "Horloger, musicien, agent secret et auteur du Barbier de Séville (1732-1799). Il livra des armes aux insurgés américains et fonda la première société des auteurs."
+ },
+ {
+  "terms": [
+   "Baudelaire"
+  ],
+  "title": "Charles Baudelaire",
+  "text": "Poète et critique parisien (1821-1867). Six poèmes des Fleurs du mal, interdits en 1857, ne furent réhabilités par la justice qu'en 1949."
+ },
+ {
+  "terms": [
+   "T. S. Eliot"
+  ],
+  "title": "T. S. Eliot",
+  "text": "Poète né à Saint-Louis, aux États-Unis, devenu anglais (1888-1965). Il travaillait dans une banque quand il écrivit La Terre vaine. Ses poèmes sur les chats ont donné la comédie musicale Cats."
+ },
+ {
+  "terms": [
+   "Jersey"
+  ],
+  "title": "Jersey",
+  "text": "La plus grande des îles Anglo-Normandes, à une vingtaine de kilomètres du Cotentin. Hugo y fit tourner les tables et crut converser avec les esprits.",
+  "map": {
+   "lat": 49.21,
+   "lon": -2.13,
+   "radius_km": 9,
+   "span_km": 500,
+   "label": "Jersey"
+  }
+ },
+ {
+  "terms": [
+   "pair de France"
+  ],
+  "title": "Le pair de France",
+  "text": "Un membre de la chambre haute, de 1814 à 1848, nommé par le roi. Le titre remonte au Moyen Âge : les pairs, du latin par, « égal », ne pouvaient être jugés que par leurs égaux."
+ },
+ {
+  "terms": [
+   "Ésope"
+  ],
+  "title": "Ésope",
+  "text": "Fabuliste grec, qui aurait été esclave au VIe siècle av. J.-C. On ne sait presque rien de lui. La Fontaine lui doit la cigale, le renard et le chêne."
+ },
+ {
+  "terms": [
+   "Montesquieu"
+  ],
+  "title": "Montesquieu",
+  "text": "Magistrat et philosophe (1689-1755), né au château de La Brède, près de Bordeaux. Il se fit connaître par les Lettres persanes et vendait lui-même le vin de ses vignes."
+ },
+ {
+  "terms": [
+   "alexandrin",
+   "L'alexandrin"
+  ],
+  "title": "L'alexandrin",
+  "text": "Le vers de douze syllabes, coupé en deux moitiés de six. Il tire son nom d'un Roman d'Alexandre du XIIe siècle, qui racontait les exploits d'Alexandre le Grand."
+ },
+ {
+  "terms": [
+   "Cyrano de Bergerac"
+  ],
+  "title": "Cyrano de Bergerac",
+  "text": "Soldat et écrivain (1619-1655), né à Paris et non en Gascogne. Il raconta un voyage dans la Lune. En 1897, Edmond Rostand en fit le héros au grand nez."
+ },
+ {
+  "terms": [
+   "écus"
+  ],
+  "title": "L'écu",
+  "text": "Une monnaie d'or, puis d'argent, marquée du bouclier du roi, l'écu. Au temps de Molière, il valait trois livres. Cinq cents écus faisaient une petite fortune."
+ },
+ {
+  "terms": [
+   "Helvétius"
+  ],
+  "title": "Helvétius",
+  "text": "Philosophe (1715-1771) et fermier général. Dans De l'esprit, il explique toute conduite par l'intérêt et le plaisir. Le pape, la Sorbonne et le Parlement le condamnèrent."
+ },
+ {
+  "terms": [
+   "18 Brumaire"
+  ],
+  "title": "Le 18 Brumaire",
+  "text": "Le 9 novembre 1799 dans le calendrier révolutionnaire. Bonaparte renversa le Directoire et devint Premier consul. Brumaire était le mois des brumes."
+ },
+ {
+  "terms": [
+   "Sainte-Hélène"
+  ],
+  "title": "Sainte-Hélène",
+  "text": "Une île britannique perdue dans l'Atlantique sud, à près de 1 900 kilomètres de l'Afrique. Napoléon y vécut prisonnier de 1815 à sa mort, en 1821.",
+  "map": {
+   "lat": -15.95,
+   "lon": -5.7,
+   "radius_km": 9,
+   "span_km": 5000,
+   "label": "Sainte-Hélène"
+  }
+ },
+ {
+  "terms": [
+   "Matisse"
+  ],
+  "title": "Henri Matisse",
+  "text": "Peintre (1869-1954). Clerc d'avoué, il découvrit la peinture à vingt ans, en convalescence. Vieux et malade, il découpait des papiers de couleur depuis son lit."
+ },
+ {
+  "terms": [
+   "fauvisme"
+  ],
+  "title": "Le fauvisme",
+  "text": "Une peinture aux couleurs pures et violentes. En 1905, devant une statue sage entourée de ces toiles, un critique s'écria : « Donatello chez les fauves ! »"
+ },
+ {
+  "terms": [
+   "Leipzig"
+  ],
+  "title": "Leipzig",
+  "text": "Ville de Saxe. En octobre 1813, environ un demi-million d'hommes s'y battirent pendant quatre jours. C'est la plus grande bataille d'Europe avant 1914.",
+  "map": {
+   "lat": 51.34,
+   "lon": 12.37,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Leipzig"
+  }
+ },
+ {
+  "terms": [
+   "Talleyrand"
+  ],
+  "title": "Talleyrand",
+  "text": "Évêque, puis ministre et diplomate (1754-1838). Il servit la Révolution, Napoléon, puis trois rois. Boiteux, brillant et vénal, il sauva les intérêts de la France vaincue au congrès de Vienne."
+ },
+ {
+  "terms": [
+   "Fouché"
+  ],
+  "title": "Joseph Fouché",
+  "text": "Ministre de la Police de Napoléon (1759-1820), craint pour ses fiches et ses espions. Ancien élu de la Convention, il avait voté la mort de Louis XVI, puis servit son frère."
+ },
+ {
+  "terms": [
+   "Paul Valéry"
+  ],
+  "title": "Paul Valéry",
+  "text": "Poète né à Sète (1871-1945), auteur du Cimetière marin. Il se levait avant l'aube pour noter ses pensées, et remplit ainsi plus de 250 cahiers."
+ },
+ {
+  "terms": [
+   "Sénèque"
+  ],
+  "title": "Sénèque",
+  "text": "Philosophe stoïcien et auteur de tragédies, né à Cordoue. Il fut le précepteur de Néron, qui lui ordonna de se tuer en 65."
+ },
+ {
+  "terms": [
+   "Thésée"
+  ],
+  "title": "Thésée",
+  "text": "Le roi légendaire d'Athènes, qui tua le Minotaure. Ariane l'avait aidé avec un fil à dérouler dans le Labyrinthe. Il l'abandonna sur une île et épousa plus tard sa sœur, Phèdre."
+ },
+ {
+  "terms": [
+   "Verlaine"
+  ],
+  "title": "Paul Verlaine",
+  "text": "Poète né à Metz (1844-1896). En 1873, à Bruxelles, il tira sur Rimbaud et le blessa au poignet, ce qui lui valut deux ans de prison."
+ },
+ {
+  "terms": [
+   "parnassiens"
+  ],
+  "title": "Les parnassiens",
+  "text": "Des poètes des années 1860, autour de Leconte de Lisle. Las des confidences romantiques, ils voulaient des vers impeccables et froids comme le marbre : l'art pour l'art."
+ },
+ {
+  "terms": [
+   "édit de Nantes"
+  ],
+  "title": "L'édit de Nantes",
+  "text": "Signé en 1598, il permit aux protestants de célébrer leur culte en certains lieux et leur laissa des places fortes. Louis XIV le révoqua en 1685, et plus de 150 000 d'entre eux quittèrent la France."
+ },
+ {
+  "terms": [
+   "Ligue catholique"
+  ],
+  "title": "La Ligue catholique",
+  "text": "Le parti des catholiques intransigeants, mené par les ducs de Guise et soutenu par l'Espagne. En 1588, il chassa le roi Henri III de Paris derrière des barricades."
+ },
+ {
+  "terms": [
+   "Sully"
+  ],
+  "title": "Sully",
+  "text": "Ministre d'Henri IV (1559-1641), protestant resté fidèle à sa foi. Il redressa les finances et disait : « Labourage et pâturage sont les deux mamelles dont la France est alimentée. »"
+ },
+ {
+  "terms": [
+   "Leyde"
+  ],
+  "title": "Leyde",
+  "text": "Ville de Hollande, fière de son université fondée en 1575. On y imprimait des livres interdits ailleurs. Rembrandt y est né.",
+  "map": {
+   "lat": 52.16,
+   "lon": 4.49,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Leyde"
+  }
+ },
+ {
+  "terms": [
+   "miches"
+  ],
+  "title": "La miche",
+  "text": "Un gros pain rond, à la croûte épaisse, qui se gardait une semaine ou plus. On en trempait les tranches rassises dans la soupe. La baguette ne s'est imposée qu'au XXe siècle."
+ },
+ {
+  "terms": [
+   "matelots"
+  ],
+  "title": "Le matelot",
+  "text": "Le mot vient sans doute du moyen néerlandais mattenoot, « compagnon de couche ». Deux marins partageaient le même hamac : quand l'un veillait, l'autre dormait."
+ },
+ {
+  "terms": [
+   "personnes de qualité"
+  ],
+  "title": "Les personnes de qualité",
+  "text": "Sous l'Ancien Régime, les nobles. « Les gens de qualité savent tout sans avoir jamais rien appris », dit un valet de Molière dans Les Précieuses ridicules."
+ },
+ {
+  "terms": [
+   "cierge"
+  ],
+  "title": "Le cierge",
+  "text": "Une longue chandelle d'église, en cire d'abeille. La cire coûtait bien plus cher que le suif des chandelles ordinaires, et sentait meilleur."
+ },
+ {
+  "terms": [
+   "voilier"
+  ],
+  "title": "Le voilier",
+  "text": "Les grands navires à voiles carrées remontaient très mal contre le vent. Quand il soufflait vers la terre, ils n'avaient que leurs ancres pour ne pas être drossés sur les rochers."
+ },
+ {
+  "terms": [
+   "rubis"
+  ],
+  "title": "Le rubis",
+  "text": "Une pierre rouge, du même minéral que le saphir, le corindon. Un peu de chrome suffit à changer la couleur. Les plus célèbres viennent de Birmanie."
+ },
+ {
+  "terms": [
+   "latin tardif",
+   "bas latin"
+  ],
+  "title": "Le latin tardif",
+  "text": "Le latin écrit à partir du IIIe siècle environ, quand la langue parlée s'éloignait déjà de Cicéron. Beaucoup de mots français en viennent, plutôt que du latin des classiques."
+ },
+ {
+  "terms": [
+   "loups"
+  ],
+  "title": "Les loups",
+  "text": "Il y en avait encore plusieurs milliers en France vers 1800. Exterminés dans les années 1930, ils sont revenus d'eux-mêmes d'Italie en 1992, par le Mercantour."
+ },
+ {
+  "terms": [
+   "drap de luxe"
+  ],
+  "title": "Le drap",
+  "text": "Une étoffe de laine que l'on foulait dans l'eau jusqu'à ne plus voir les fils. Les villes de Flandre, puis Elbeuf et Sedan, en ont tiré leur richesse."
+ },
+ {
+  "terms": [
+   "tailleur"
+  ],
+  "title": "Le tailleur",
+  "text": "L'artisan qui coupe et coud les vêtements sur mesure. Il travaillait sur sa table, jambes croisées, pour garder l'étoffe propre. D'où « s'asseoir en tailleur »."
+ },
+ {
+  "terms": [
+   "convive"
+  ],
+  "title": "Le convive",
+  "text": "Du latin convivere, « vivre ensemble ». Selon l'érudit romain Varron, un bon repas en compte au moins trois, comme les Grâces, et au plus neuf, comme les Muses."
+ },
+ {
+  "terms": [
+   "infanterie"
+  ],
+  "title": "L'infanterie",
+  "text": "Les soldats à pied. Le mot vient de l'italien infante, « jeune homme », celui qui servait à pied, sans cheval ni armure de chevalier."
+ },
+ {
+  "terms": [
+   "foire"
+  ],
+  "title": "La foire",
+  "text": "Un grand marché de plusieurs jours, tenu à la fête d'un saint. Au XIIIe siècle, les foires de Champagne attiraient des marchands de Flandre et d'Italie."
+ },
+ {
+  "terms": [
+   "héron"
+  ],
+  "title": "Le héron",
+  "text": "Un oiseau de marais, gris, au cou replié en vol. La Fontaine en a peint un trop difficile, qui dédaigne la carpe et la tanche, et finit par souper d'un limaçon."
+ },
+ {
+  "terms": [
+   "sa doublure"
+  ],
+  "title": "La doublure",
+  "text": "L'acteur qui apprend le rôle d'un autre pour le remplacer. Il attend souvent toute une saison en coulisses. Le mot est celui du vêtement : on double une étoffe."
+ },
+ {
+  "terms": [
+   "La soupe au lait"
+  ],
+  "title": "La soupe",
+  "text": "Au départ, le mot désignait la tranche de pain sur laquelle on versait le bouillon. C'est pourquoi l'on dit encore « trempé comme une soupe »."
+ },
+ {
+  "terms": [
+   "une épingle"
+  ],
+  "title": "L'épingle",
+  "text": "Un objet longtemps précieux, qu'on offrait aux jeunes filles. En 1776, Adam Smith la prit pour exemple : à dix ouvriers se partageant dix-huit gestes, on en faisait des milliers par jour."
+ },
+ {
+  "terms": [
+   "sillon"
+  ],
+  "title": "Le sillon",
+  "text": "La tranchée que la charrue ouvre dans la terre. En latin, sortir du sillon, lira, se disait delirare : c'est l'origine de notre verbe délirer."
+ },
+ {
+  "terms": [
+   "dupe",
+   "duperie"
+  ],
+  "title": "La dupe",
+  "text": "Le mot vient de la huppe, un bel oiseau à crête qui passait pour stupide. Au XVe siècle, dans l'argot des voleurs, son nom désignait déjà celui qu'on trompe."
+ },
+ {
+  "terms": [
+   "syphilis"
+  ],
+  "title": "La syphilis",
+  "text": "Une maladie vénérienne apparue en Europe vers 1495. Elle porte le nom de Syphilus, berger puni par Apollon dans un poème du médecin italien Fracastor, paru en 1530."
+ },
+ {
+  "terms": [
+   "escrime"
+  ],
+  "title": "L'escrime",
+  "text": "L'art de l'épée, enseigné par des maîtres d'armes. Ses commandements sont restés français partout dans le monde : « En garde ! Prêts ? Allez ! »"
+ },
+ {
+  "terms": [
+   "fermes"
+  ],
+  "title": "La ferme",
+  "text": "Du latin firmare, « rendre sûr ». C'était d'abord un contrat, une terre louée contre un loyer fixé d'avance. Le mot est passé du bail aux bâtiments."
+ },
+ {
+  "terms": [
+   "domestiques"
+  ],
+  "title": "Les domestiques",
+  "text": "Du latin domus, « la maison ». Vers 1900, la France en comptait près d'un million, surtout des femmes venues de la campagne, logées sous les toits."
+ },
+ {
+  "terms": [
+   "Au moulin ou au four"
+  ],
+  "title": "Le four et le moulin",
+  "text": "Au Moyen Âge, ils appartenaient souvent au seigneur. Les paysans devaient y cuire et y moudre, en payant. On faisait la queue, et l'on ne pouvait être « au four et au moulin »."
+ },
+ {
+  "terms": [
+   "Picardie"
+  ],
+  "title": "La Picardie",
+  "text": "Une ancienne province du nord de la France, autour d'Amiens. Le picard, langue sœur du français, y est encore parlé. Plus au nord, on l'appelle ch'ti.",
+  "map": {
+   "lat": 49.9,
+   "lon": 2.7,
+   "radius_km": 70,
+   "span_km": 900,
+   "label": "Picardie"
+  }
+ },
+ {
+  "terms": [
+   "forgeron"
+  ],
+  "title": "Le forgeron",
+  "text": "Il jugeait la chaleur du fer à sa couleur, du rouge sombre au blanc. Son patron est saint Éloi. Dans beaucoup de villages, il arrachait aussi les dents."
+ },
+ {
+  "terms": [
+   "cochons de lait"
+  ],
+  "title": "Le cochon de lait",
+  "text": "Un porcelet encore nourri par sa mère, que l'on rôtit entier. Le proverbe anglais jumeau dit d'ailleurs : acheter un cochon dans un sac, a pig in a poke."
+ },
+ {
+  "terms": [
+   "comédien"
+  ],
+  "title": "Le comédien",
+  "text": "Sous l'Ancien Régime, l'Église l'excommuniait. En 1673, il fallut l'intervention du roi pour que Molière fût enterré au cimetière, et ce fut de nuit."
+ },
+ {
+  "terms": [
+   "calendrier"
+  ],
+  "title": "Le calendrier",
+  "text": "Des calendes, le premier jour du mois chez les Romains, celui où l'on réglait ses dettes. Les Grecs n'en avaient pas : renvoyer aux « calendes grecques », c'est ne jamais payer."
+ },
+ {
+  "terms": [
+   "Salon"
+  ],
+  "title": "Le Salon",
+  "text": "La grande exposition de peinture de Paris, ouverte à partir de 1667. Elle doit son nom au Salon carré du Louvre. Un jury y faisait et défaisait les carrières."
+ },
+ {
+  "terms": [
+   "traiteurs"
+  ],
+  "title": "Les traiteurs",
+  "text": "Le métier qui avait le droit de vendre des ragoûts et de préparer noces et banquets. Rôtisseurs, pâtissiers et charcutiers avaient chacun leur corporation, et se surveillaient de près."
+ },
+ {
+  "terms": [
+   "bure"
+  ],
+  "title": "La bure",
+  "text": "Une étoffe de laine rude, souvent laissée dans sa couleur naturelle. Les moines, franciscains et capucins surtout, en faisaient leur robe."
+ },
+ {
+  "terms": [
+   "Valais"
+  ],
+  "title": "Le Valais",
+  "text": "Un canton suisse, le long de la haute vallée du Rhône, entre Berne et l'Italie. On y parle français à l'ouest et allemand à l'est.",
+  "map": {
+   "lat": 46.2,
+   "lon": 7.6,
+   "radius_km": 55,
+   "span_km": 500,
+   "label": "Valais"
+  }
+ },
+ {
+  "terms": [
+   "L'Encyclopédie"
+  ],
+  "title": "L'Encyclopédie",
+  "text": "Dirigée par Diderot et d'Alembert, elle parut de 1751 à 1772 : 28 volumes, dont 11 de planches. Le roi la fit interdire deux fois, sans l'arrêter."
+ },
+ {
+  "terms": [
+   "maréchal-ferrant"
+  ],
+  "title": "Le maréchal-ferrant",
+  "text": "L'artisan qui ferre les chevaux. Son nom, venu des Francs, voulait dire « valet des chevaux ». Le même mot, à la cour, a fini par nommer le maréchal de France."
+ },
+ {
+  "terms": [
+   "bastion"
+  ],
+  "title": "Le bastion",
+  "text": "Un ouvrage en pointe, qui avance devant un rempart. Les canons placés dessus prenaient l'assaillant de côté. Vauban en a couvert les frontières de Louis XIV."
+ },
+ {
+  "terms": [
+   "cosaques"
+  ],
+  "title": "Les cosaques",
+  "text": "Des cavaliers libres des steppes d'Ukraine et du sud de la Russie, qui servaient le tsar. En 1814, ils campèrent sur les Champs-Élysées, à la stupeur des Parisiens."
+ },
+ {
+  "terms": [
+   "Kippfenster"
+  ],
+  "title": "La fenêtre à bascule",
+  "text": "De kippen, « basculer », et Fenster, « fenêtre », venu du latin fenestra. L'allemand a emprunté la fenêtre au latin et l'anglais, window, aux Vikings : « l'œil du vent »."
+ },
+ {
+  "terms": [
+   "contrôleur général des Finances"
+  ],
+  "title": "Le contrôleur général",
+  "text": "Le ministre des Finances des rois de France, de Colbert à la Révolution. La place était risquée : au XVIIIe siècle, on en changeait souvent au bout d'un an ou deux."
+ },
+ {
+  "terms": [
+   "préfet de la Seine"
+  ],
+  "title": "Le préfet de la Seine",
+  "text": "Il gouvernait Paris au nom de l'État, car la ville n'eut presque jamais de maire de 1800 à 1977. Le plus célèbre fut Haussmann, qui perça la ville de larges avenues."
+ },
+ {
+  "terms": [
+   "Antoine Louis"
+  ],
+  "title": "Antoine Louis",
+  "text": "Chirurgien né à Metz (1723-1792), secrétaire de l'Académie de chirurgie. Il fit essayer sa machine sur des moutons, puis sur des cadavres, avant sa première exécution, en avril 1792."
+ },
+ {
+  "terms": [
+   "François Mansart"
+  ],
+  "title": "François Mansart",
+  "text": "Architecte parisien (1598-1666), auteur du château de Maisons. Il était si exigeant qu'il faisait démolir et recommencer. Son petit-neveu, Hardouin-Mansart, agrandit Versailles."
+ },
+ {
+  "terms": [
+   "mots bretons"
+  ],
+  "title": "Le breton",
+  "text": "Une langue celtique, sœur du gallois. Elle n'est pas un reste du gaulois : des Bretons de l'île l'ont apportée vers les Ve et VIe siècles, en traversant la Manche."
+ },
+ {
+  "terms": [
+   "Gênes"
+  ],
+  "title": "Gênes",
+  "text": "Port d'Italie, longtemps république de marchands et de banquiers, rivale de Venise. Christophe Colomb y est né.",
+  "map": {
+   "lat": 44.41,
+   "lon": 8.93,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Gênes"
+  }
+ },
+ {
+  "terms": [
+   "Nîmes"
+  ],
+  "title": "Nîmes",
+  "text": "Ville du Gard, célèbre pour ses arènes romaines. Au XVIIIe siècle, elle vivait de la soie et des étoffes.",
+  "map": {
+   "lat": 43.84,
+   "lon": 4.36,
+   "radius_km": 0,
+   "span_km": 800,
+   "label": "Nîmes"
+  }
+ },
+ {
+  "terms": [
+   "guerre de Trente Ans"
+  ],
+  "title": "La guerre de Trente Ans",
+  "text": "De 1618 à 1648, une guerre de religion devenue guerre d'Europe, surtout en Allemagne. La faim et les épidémies y tuèrent plus que les armes, des millions de personnes en tout."
+ },
+ {
+  "terms": [
+   "Indes occidentales"
+  ],
+  "title": "Les Indes occidentales",
+  "text": "Le nom donné à l'Amérique, que Christophe Colomb prit pour l'Asie en 1492. Il mourut en 1506, toujours persuadé d'avoir atteint les Indes."
+ },
+ {
+  "terms": [
+   "Tupi-Guarani"
+  ],
+  "title": "Les Tupi-Guarani",
+  "text": "Un ensemble de peuples d'Amérique du Sud, du Brésil au Paraguay. Leurs langues nous ont donné ananas, jaguar, tapir et piranha."
+ },
+ {
+  "terms": [
+   "khôl"
+  ],
+  "title": "Le khôl",
+  "text": "Le fard noir des yeux, porté en Égypte depuis les pharaons, par les hommes comme par les femmes. On lui prêtait la vertu de protéger du soleil et des maladies."
+ },
+ {
+  "terms": [
+   "Paracelse"
+  ],
+  "title": "Paracelse",
+  "text": "Médecin suisse (1493-1541), voyageur et querelleur. Il brûla en public un livre de médecine ancienne. On lui doit l'idée que c'est la dose qui fait le poison."
+ },
+ {
+  "terms": [
+   "mathématiciens indiens"
+  ],
+  "title": "Les mathématiciens indiens",
+  "text": "En 628, Brahmagupta donna des règles pour calculer avec zéro et les nombres négatifs. Nos chiffres, dits arabes, viennent aussi de l'Inde."
+ },
+ {
+  "terms": [
+   "makhzan"
+  ],
+  "title": "Le Makhzen",
+  "text": "Au Maroc, le même mot, « l'entrepôt », a fini par désigner l'État lui-même : l'endroit où le sultan gardait l'impôt et les réserves de grain."
+ },
+ {
+  "terms": [
+   "CGT"
+  ],
+  "title": "La CGT",
+  "text": "La Confédération générale du travail, syndicat fondé à Limoges en 1895. Elle lutta d'abord pour la journée de huit heures, obtenue en 1919."
+ },
+ {
+  "terms": [
+   "Cordoue"
+  ],
+  "title": "Cordoue",
+  "text": "Ville d'Andalousie, capitale du califat au Xe siècle, alors l'une des plus grandes cités d'Europe. Sa mosquée aux centaines de colonnes est devenue cathédrale.",
+  "map": {
+   "lat": 37.88,
+   "lon": -4.78,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Cordoue"
+  }
+ },
+ {
+  "terms": [
+   "toge"
+  ],
+  "title": "La toge",
+  "text": "Le vêtement du citoyen romain : un demi-cercle de laine de cinq ou six mètres, lourd et difficile à draper seul. Les étrangers n'avaient pas le droit de la porter."
+ },
+ {
+  "terms": [
+   "brigue"
+  ],
+  "title": "La brigue",
+  "text": "L'art d'obtenir une place par des manœuvres et des appuis. À Rome, un candidat offrait des banquets, des jeux et parfois de l'argent, malgré des lois toujours plus sévères."
+ },
+ {
+  "terms": [
+   "Horace Walpole"
+  ],
+  "title": "Horace Walpole",
+  "text": "Écrivain anglais (1717-1797), fils d'un premier ministre. Il bâtit près de Londres un faux château médiéval et écrivit Le Château d'Otrante, premier roman gothique."
+ },
+ {
+  "terms": [
+   "Ceylan"
+  ],
+  "title": "Ceylan",
+  "text": "L'île du sud de l'Inde, appelée Sri Lanka depuis 1972. Les Arabes, les Portugais, les Hollandais et les Anglais y cherchèrent la cannelle, puis le thé.",
+  "map": {
+   "lat": 7.8,
+   "lon": 80.7,
+   "radius_km": 180,
+   "span_km": 2500,
+   "label": "Ceylan"
+  }
+ },
+ {
+  "terms": [
+   "bile noire"
+  ],
+  "title": "La bile noire",
+  "text": "L'une des quatre humeurs des anciens médecins, froide et sèche, logée dans la rate. Aucun anatomiste ne l'a jamais trouvée. L'anglais dit encore spleen, « la rate », pour le vague à l'âme."
+ },
+ {
+  "terms": [
+   "ivraie"
+  ],
+  "title": "L'ivraie",
+  "text": "Une graminée, Lolium temulentum, que le tri moderne des semences a presque fait disparaître. Son poison vient d'un champignon qui vit dans le grain."
+ },
+ {
+  "terms": [
+   "Ponson du Terrail"
+  ],
+  "title": "Ponson du Terrail",
+  "text": "Romancier dauphinois (1829-1871). On lui prête, sans doute à tort, des phrases écrites trop vite comme : « Il avait la main froide comme celle d'un serpent. »"
+ },
+ {
+  "terms": [
+   "mythologie grecque"
+  ],
+  "title": "La mythologie grecque",
+  "text": "Aucun livre sacré ne la fixait. Chaque ville racontait ses dieux à sa façon, et les poètes, Homère et Hésiode en tête, ont choisi pour nous."
+ },
+ {
+  "terms": [
+   "bénéfice sine cura animarum",
+   "le bénéfice"
+  ],
+  "title": "Le bénéfice ecclésiastique",
+  "text": "Un revenu, le plus souvent tiré de terres, attaché à une fonction d'Église. Certains prélats en cumulaient une dizaine sans jamais voir leurs paroisses."
+ },
+ {
+  "terms": [
+   "Vénus"
+  ],
+  "title": "Vénus",
+  "text": "La déesse romaine de l'amour, l'Aphrodite des Grecs. La famille de Jules César prétendait descendre d'elle par Énée. Sa planète est l'astre le plus brillant après le Soleil et la Lune."
+ },
+ {
+  "terms": [
+   "pierres précieuses"
+  ],
+  "title": "Les pierres précieuses",
+  "text": "Les joailliers n'en comptent que quatre : le diamant, le rubis, le saphir et l'émeraude. Les autres, de l'améthyste à la topaze, sont dites « pierres fines »."
+ },
+ {
+  "terms": [
+   "Jacques Chirac"
+  ],
+  "title": "Jacques Chirac",
+  "text": "Président de la République de 1995 à 2007 et longtemps maire de Paris (1932-2019). Il cachait volontiers sa passion pour les arts d'Asie et d'Afrique, qui a donné le musée du quai Branly."
+ },
+ {
+  "terms": [
+   "drogman"
+  ],
+  "title": "Le drogman",
+  "text": "L'interprète des ambassades à Constantinople. Sous Louis XIV, la France fit former de jeunes garçons, les « jeunes de langue », à l'arabe, au turc et au persan."
+ },
+ {
+  "terms": [
+   "pierre noire",
+   "pierre de touche"
+  ],
+  "title": "La pierre de touche",
+  "text": "Un jaspe ou un schiste noir, utilisé dès l'Antiquité. Une goutte d'acide sur le trait complète l'essai : l'or pur résiste, le faux s'efface."
+ },
+ {
+  "terms": [
+   "Till Eulenspiegel"
+  ],
+  "title": "Till l'Espiègle",
+  "text": "Un farceur que la tradition fait naître près de Brunswick et mourir de la peste vers 1350. Richard Strauss en tira un poème symphonique en 1895."
+ },
+ {
+  "terms": [
+   "Sardaigne"
+  ],
+  "title": "La Sardaigne",
+  "text": "La deuxième île de la Méditerranée, italienne, au sud de la Corse. Elle est semée de milliers de nuraghes, des tours de pierre vieilles de plus de trois mille ans.",
+  "map": {
+   "lat": 40.1,
+   "lon": 9.05,
+   "radius_km": 130,
+   "span_km": 1200,
+   "label": "Sardaigne"
+  }
+ },
+ {
+  "terms": [
+   "Hélène, épouse de Ménélas",
+   "mal d'Hélène"
+  ],
+  "title": "Hélène",
+  "text": "Fille de Zeus, changé en cygne, et de Léda, elle serait née d'un œuf. Tous les rois grecs voulurent l'épouser. C'est « le visage qui lança mille navires », écrit l'Anglais Marlowe."
+ },
+ {
+  "terms": [
+   "icônes"
+  ],
+  "title": "Les icônes",
+  "text": "Des images saintes peintes sur bois, vénérées par les chrétiens d'Orient. Le peintre prie et jeûne avant de commencer, et ne signe pas : on dit qu'il « écrit » l'icône."
+ },
+ {
+  "terms": [
+   "plaidant en latin",
+   "plaide alors en latin"
+  ],
+  "title": "Le latin au tribunal",
+  "text": "Il régna longtemps dans les cours et les universités. En 1539, François Ier imposa le français dans les actes de justice, par l'ordonnance de Villers-Cotterêts."
+ },
+ {
+  "terms": [
+   "cadets"
+  ],
+  "title": "Le cadet",
+  "text": "Dans beaucoup de régions, l'aîné héritait presque tout, et les cadets se faisaient soldats ou prêtres. Le mot est gascon : capdet, « chef », car ces jeunes nobles arrivaient à la cour en capitaines."
+ },
+ {
+  "terms": [
+   "Ligue agraire"
+  ],
+  "title": "La Ligue agraire",
+  "text": "Fondée en Irlande en 1879, au temps de Charles Parnell. Elle voulait que les paysans deviennent propriétaires du sol, alors aux mains de quelques milliers de familles."
+ },
+ {
+  "terms": [
+   "mercenaire",
+   "mercenaires"
+  ],
+  "title": "Le mercenaire",
+  "text": "Un soldat qui se bat pour qui le paie. Les Suisses furent les plus recherchés d'Europe. La garde du pape, en habit rayé, en est le dernier souvenir."
+ },
+ {
+  "terms": [
+   "sabbat"
+  ],
+  "title": "Le sabbat",
+  "text": "Le septième jour, celui du repos dans la Bible. Chez les juifs, il commence le vendredi au coucher du soleil. L'hébreu shabbat vient d'un verbe qui veut dire « cesser »."
+ },
+ {
+  "terms": [
+   "Janvier"
+  ],
+  "title": "Janvier",
+  "text": "Le mois de Janus, dieu romain des portes et des commencements. Il avait deux visages, l'un tourné vers l'an passé, l'autre vers celui qui vient."
+ },
+ {
+  "terms": [
+   "Jules César"
+  ],
+  "title": "Jules César",
+  "text": "Général et dictateur romain (100-44 av. J.-C.), conquérant de la Gaule. Il fut tué en plein Sénat aux ides de mars. Son nom a donné kaiser et tsar."
+ },
+ {
+  "terms": [
+   "petite souris"
+  ],
+  "title": "La souris",
+  "text": "Les bouchers ont gardé l'image : la « souris d'agneau » est le petit muscle rond, au bout du gigot, contre l'os."
+ },
+ {
+  "terms": [
+   "moustiquaire"
+  ],
+  "title": "La moustiquaire",
+  "text": "Le voile qui protège le lit. Dans la Bible, celle du général Holopherne est de pourpre et d'or, et Judith la décroche après l'avoir décapité. L'anglais canopy en vient aussi."
+ },
+ {
+  "terms": [
+   "souffleurs de verre"
+  ],
+  "title": "Les souffleurs de verre",
+  "text": "Ils gonflent au bout d'une canne une boule de verre en fusion. À Murano, près de Venise, les maîtres verriers n'avaient pas le droit de partir : on craignait pour leurs secrets."
+ },
+ {
+  "terms": [
+   "esclaves grecs"
+  ],
+  "title": "Les esclaves grecs",
+  "text": "Souvent plus instruits que leurs maîtres, ils enseignaient, soignaient, tenaient les comptes. Horace l'a dit : « La Grèce conquise a conquis son farouche vainqueur. »"
+ },
+ {
+  "terms": [
+   "schola"
+  ],
+  "title": "La schola",
+  "text": "À Rome, la schola cantorum était l'école des chantres du pape. Le mot a voyagé partout : school en anglais, Schule en allemand, escuela en espagnol."
+ },
+ {
+  "terms": [
+   "trois premiers arts"
+  ],
+  "title": "Les arts libéraux",
+  "text": "Il y en avait sept. Après le trivium, celui des mots, venait le quadrivium, celui des nombres : arithmétique, géométrie, musique et astronomie."
+ },
+ {
+  "terms": [
+   "Louis Pasteur"
+  ],
+  "title": "Louis Pasteur",
+  "text": "Savant né à Dole (1822-1895), qui n'était pas médecin mais chimiste. En 1885, il sauva de la rage le petit Joseph Meister, mordu quatorze fois."
+ },
+ {
+  "terms": [
+   "belvédère"
+  ],
+  "title": "Le belvédère",
+  "text": "Un pavillon ou une terrasse d'où la vue porte loin. L'italien belvedere veut dire « belle vue »."
+ },
+ {
+  "terms": [
+   "persan"
+  ],
+  "title": "Le persan",
+  "text": "La langue de l'Iran, écrite en lettres arabes, mais parente du français et du grec. Elle nous a donné bazar, caravane, pyjama et, dit-on, paradis."
+ },
+ {
+  "terms": [
+   "broché"
+  ],
+  "title": "Le livre broché",
+  "text": "Un livre dont les cahiers sont cousus ou collés sous une simple couverture de papier. Autrefois, l'acheteur le portait ensuite chez son relieur."
+ },
+ {
+  "terms": [
+   "goudron"
+  ],
+  "title": "Le goudron",
+  "text": "Une matière noire et collante, tirée du bois ou de la houille. L'arabe qatrân a donné le mot. Avant les routes, il servait à étancher la coque des navires."
+ },
+ {
+  "terms": [
+   "Kent"
+  ],
+  "title": "Le Kent",
+  "text": "Le comté du sud-est de l'Angleterre, face à Calais, avec Douvres et Canterbury. On l'appelle « le jardin de l'Angleterre » pour ses vergers et son houblon.",
+  "map": {
+   "lat": 51.2,
+   "lon": 0.75,
+   "radius_km": 45,
+   "span_km": 600,
+   "label": "Kent"
+  }
+ },
+ {
+  "terms": [
+   "Marie Stuart"
+  ],
+  "title": "Marie Stuart",
+  "text": "Reine d'Écosse à six jours, reine de France à seize ans, bientôt veuve (1542-1587). Sa cousine Élisabeth Ire la garda prisonnière dix-huit ans, puis la fit décapiter."
+ },
+ {
+  "terms": [
+   "cloppus"
+  ],
+  "title": "Clopiner",
+  "text": "La même racine latine a laissé clopin-clopant, « en boitillant », et éclopé. Le verbe clocher, « boiter », est de la famille."
+ },
+ {
+  "terms": [
+   "provençal",
+   "En provençal"
+  ],
+  "title": "Le provençal",
+  "text": "Une forme de l'occitan, la langue du Midi et des troubadours. Frédéric Mistral écrivait en provençal et reçut le prix Nobel de littérature en 1904."
+ },
+ {
+  "terms": [
+   "tutelle"
+  ],
+  "title": "La tutelle",
+  "text": "La protection légale d'un enfant sans parents. En 1917, la France créa les « pupilles de la Nation » pour les orphelins de la guerre : l'État les adoptait. Camus en fut un."
+ },
+ {
+  "terms": [
+   "Catherine de Médicis"
+  ],
+  "title": "Catherine de Médicis",
+  "text": "Florentine (1519-1589), reine de France, mère de trois rois. Elle tint le royaume pendant les guerres de Religion. La Saint-Barthélemy, en 1572, a noirci son nom."
+ },
+ {
+  "terms": [
+   "peur de Pan"
+  ],
+  "title": "Pan",
+  "text": "Le dieu grec des bergers. La nymphe Syrinx, pour lui échapper, se changea en roseaux : il en coupa quelques-uns, les lia, et ce fut la flûte de Pan."
+ },
+ {
+  "terms": [
+   "nymphe"
+  ],
+  "title": "Les nymphes",
+  "text": "De jeunes déesses des sources, des bois et des montagnes. Celles des arbres, les hamadryades, mouraient avec leur chêne. Leur nom, nymphê, voulait dire aussi « la jeune mariée »."
+ },
+ {
+  "terms": [
+   "Héra"
+  ],
+  "title": "Héra",
+  "text": "Sœur et épouse de Zeus, déesse du mariage, la Junon des Romains. Toujours trompée, toujours furieuse, elle poursuivit de sa colère les amantes de son mari et leurs enfants."
+ },
+ {
+  "terms": [
+   "Minotaure"
+  ],
+  "title": "Le Minotaure",
+  "text": "Un monstre à corps d'homme et à tête de taureau, enfermé en Crète. Athènes devait lui livrer sept garçons et sept filles, jusqu'à ce que Thésée le tue."
+ },
+ {
+  "terms": [
+   "psychanalyse"
+  ],
+  "title": "La psychanalyse",
+  "text": "La méthode de Sigmund Freud, médecin à Vienne : allongé, le patient dit tout ce qui lui vient à l'esprit. Freud a aussi pris Œdipe aux Grecs."
+ },
+ {
+  "terms": [
+   "condensateurs"
+  ],
+  "title": "Les condensateurs",
+  "text": "De minuscules pièces qui emmagasinent un peu d'électricité et la rendent d'un coup. Leur tantale vient en grande partie d'Afrique centrale, d'un minerai appelé coltan."
+ },
+ {
+  "terms": [
+   "Vulcano"
+  ],
+  "title": "Vulcano",
+  "text": "Une petite île volcanique au nord de la Sicile, dans l'archipel des Éoliennes. Sa dernière éruption remonte à 1888-1890, mais son cratère sent toujours le soufre.",
+  "map": {
+   "lat": 38.4,
+   "lon": 14.96,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Vulcano"
+  }
+ },
+ {
+  "terms": [
+   "Mercator"
+  ],
+  "title": "Gérard Mercator",
+  "text": "Géographe flamand (1512-1594). Sa projection de 1569 garde les angles, ce qui servit les marins, mais grossit les terres du Nord : le Groenland y paraît aussi grand que l'Afrique."
+ },
+ {
+  "terms": [
+   "astrologues"
+  ],
+  "title": "Les astrologues",
+  "text": "Ils lisaient le destin dans la position des astres. Le métier se mêlait à la science : Kepler, qui trouva les lois du mouvement des planètes, dressait aussi des horoscopes."
+ },
+ {
+  "terms": [
+   "mauvaise étoile"
+  ],
+  "title": "La mauvaise étoile",
+  "text": "On croyait le sort écrit dans le ciel de la naissance. Le mot malotru en vient : le latin male astrucus voulait dire « né sous un mauvais astre »."
+ },
+ {
+  "terms": [
+   "sidus"
+  ],
+  "title": "Sidus",
+  "text": "Le mot latin pour l'astre ou la constellation. Il a donné sidéral. Être sidéré, à l'origine, c'était être frappé d'un coup par l'influence funeste d'un astre."
+ },
+ {
+  "terms": [
+   "Junon"
+  ],
+  "title": "Junon",
+  "text": "La reine des dieux romains. En 390 av. J.-C., raconte-t-on, les oies sacrées de son temple du Capitole réveillèrent la garde et sauvèrent la citadelle des Gaulois."
+ },
+ {
+  "terms": [
+   "jeu d'échecs"
+  ],
+  "title": "Le jeu d'échecs",
+  "text": "Né en Inde vers le VIe siècle, il passa par la Perse et les Arabes. La dame était d'abord un conseiller, le vizir, et n'avançait que d'une case."
+ },
+ {
+  "terms": [
+   "chancelier de l'Échiquier"
+  ],
+  "title": "Le chancelier de l'Échiquier",
+  "text": "Le ministre des Finances britannique, logé au 11, Downing Street. Le jour du budget, il montre aux photographes une mallette rouge."
+ },
+ {
+  "terms": [
+   "poètes latins"
+  ],
+  "title": "Les poètes latins",
+  "text": "Lucrèce, Catulle, Virgile, Horace, Ovide. Ils vécurent presque tous au Ier siècle av. J.-C. Leurs vers ne riment pas : ils alternent syllabes longues et brèves."
+ },
+ {
+  "terms": [
+   "Hippocrate"
+  ],
+  "title": "Hippocrate",
+  "text": "Médecin grec de l'île de Cos (vers 460-370 av. J.-C.). Il cherchait aux maladies des causes naturelles, et non la colère des dieux. Les médecins prêtent encore serment en son nom."
+ },
+ {
+  "terms": [
+   "avoir du cœur"
+  ],
+  "title": "Avoir du cœur",
+  "text": "« Rodrigue, as-tu du cœur ? » demande don Diègue à son fils dans Le Cid. Il ne parle pas de bonté : il veut savoir s'il est brave."
+ },
+ {
+  "terms": [
+   "dénouement"
+  ],
+  "title": "Le dénouement",
+  "text": "Le moment où l'intrigue se dénoue, comme un nœud. Au théâtre grec, un dieu descendait parfois d'une grue pour tout régler : le deus ex machina."
+ },
+ {
+  "terms": [
+   "Évangiles"
+  ],
+  "title": "Les Évangiles",
+  "text": "Les quatre récits de la vie de Jésus, attribués à Matthieu, Marc, Luc et Jean, écrits en grec au Ier siècle. Euangelion veut dire « bonne nouvelle »."
+ },
+ {
+  "terms": [
+   "choses de la cité"
+  ],
+  "title": "La cité",
+  "text": "En grec, polis : une ville, ses terres et ses citoyens, qui se gouvernaient eux-mêmes. Les affaires de la polis ont donné notre mot politique."
+ },
+ {
+  "terms": [
+   "théâtre athénien"
+  ],
+  "title": "Le théâtre athénien",
+  "text": "On jouait au printemps, en plein air, pour les fêtes de Dionysos, devant plus de dix mille spectateurs. Des hommes masqués tenaient tous les rôles, et un jury donnait un prix."
+ },
+ {
+  "terms": [
+   "Saint Fiacre",
+   "saint Fiacre"
+  ],
+  "title": "Saint Fiacre",
+  "text": "Il fonda un ermitage près de Meaux. L'évêque lui promit, dit la légende, tout le terrain qu'il pourrait entourer en un jour : la terre s'ouvrit d'elle-même sous sa bêche."
+ },
+ {
+  "terms": [
+   "chapelier"
+  ],
+  "title": "Le chapelier",
+  "text": "Il feutrait le poil de lièvre ou de castor avec du mercure, dont les vapeurs attaquaient les nerfs. Les Anglais disent « fou comme un chapelier », et Alice en rencontre un."
+ },
+ {
+  "terms": [
+   "Karel Čapek"
+  ],
+  "title": "Karel Čapek",
+  "text": "Écrivain tchèque (1890-1938), auteur de R.U.R. et de La Guerre des salamandres. Il se moquait des dictateurs et mourut quelques mois avant l'entrée des nazis à Prague."
+ },
+ {
+  "terms": [
+   "corvée"
+  ],
+  "title": "La corvée",
+  "text": "Des journées de travail non payées, dues au seigneur ou au roi, par exemple pour refaire les routes. La Révolution l'abolit. Le mot est resté pour toute tâche pénible."
+ },
+ {
+  "terms": [
+   "grec chaos"
+  ],
+  "title": "Le chaos",
+  "text": "Chez le poète grec Hésiode, ce qui exista en premier : non pas un désordre, mais un vide béant, d'où sortirent la Terre, la Nuit et l'Amour."
+ },
+ {
+  "terms": [
+   "Bagdad"
+  ],
+  "title": "Bagdad",
+  "text": "Capitale de l'Irak, fondée en 762 par le calife al-Mansour. Aux IXe et Xe siècles, on y traduisit en arabe une grande partie de la science grecque.",
+  "map": {
+   "lat": 33.32,
+   "lon": 44.37,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Bagdad"
+  }
+ },
+ {
+  "terms": [
+   "zèle"
+  ],
+  "title": "Le zèle",
+  "text": "Du grec zêlos, « ardeur ». On prête à Talleyrand ce conseil aux jeunes diplomates : « Surtout, pas trop de zèle ! »"
+ },
+ {
+  "terms": [
+   "sarcophage"
+  ],
+  "title": "Le sarcophage",
+  "text": "Un cercueil de pierre. Pline l'Ancien parle d'une roche d'Assos, en Asie Mineure, qui consumait les corps en quarante jours, dents exceptées : la pierre « mangeuse de chair »."
+ },
+ {
+  "terms": [
+   "Alphonse Laveran"
+  ],
+  "title": "Alphonse Laveran",
+  "text": "Médecin militaire (1845-1922). Il vit le parasite à Constantine, en Algérie, dans le sang d'un soldat. Il reçut le prix Nobel de médecine en 1907."
+ },
+ {
+  "terms": [
+   "Cybèle"
+  ],
+  "title": "Cybèle",
+  "text": "La Grande Mère, déesse de Phrygie, sur un char tiré par des lions. Rome l'accueillit en 204 av. J.-C., pendant la guerre contre Hannibal, sous la forme d'une pierre noire."
+ },
+ {
+  "terms": [
+   "grognard"
+  ],
+  "title": "Le grognard",
+  "text": "Un vieux soldat de la Garde de Napoléon. L'Empereur les aurait nommés ainsi parce qu'ils se plaignaient de tout, mais marchaient toujours : « Ils grognaient, et le suivaient toujours. »"
+ },
+ {
+  "terms": [
+   "Thomas More"
+  ],
+  "title": "Thomas More",
+  "text": "Humaniste et chancelier d'Angleterre (1478-1535). Il refusa de reconnaître Henri VIII comme chef de l'Église et fut décapité. Les catholiques l'ont fait saint."
  }
 ]

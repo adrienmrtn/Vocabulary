@@ -117,7 +117,7 @@ struct DuelOptionButton: View {
         if showsOpponent {
             HStack(spacing: 6) {
                 if !compact && !playerRevealed && !opponentHandle.isEmpty {
-                    Text("@\(opponentHandle)")
+                    Text(atHandle(opponentHandle))
                         .font(DS.sans(.caption, .bold))
                         .foregroundStyle(tagColor)
                         .lineLimit(1)

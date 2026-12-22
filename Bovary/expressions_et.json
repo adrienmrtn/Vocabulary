@@ -1,0 +1,3332 @@
+[
+ {
+  "id": "et-tasa-souad",
+  "expression": "Tasa sõuad, kaugele jõuad",
+  "meaning": "Rahulikult ja püsivalt tegutsedes jõuad kindlamini sihile.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Vanasõna",
+  "hook": "Miks võidab pikal veeteel see, kes ei rabele?",
+  "story": [
+   {
+    "title": "Aerude rütm",
+    "text": "Rannarahvas teadis, et pikka vahemaad ei sõuta ühe hooga. Kes alguses kõik jõu välja paneb, istub poolel teel tühjade kätega paadis."
+   },
+   {
+    "title": "Saarte ja lahtede maa",
+    "text": "Eestil on üle kahe tuhande saare ja laiu. Enne mootoreid käidi naabersaarel, kirikus ja heinamaal sageli aerude jõul, ja ühtlane tõmme viis kõige kaugemale."
+   },
+   {
+    "title": "Riim aitab meeles pidada",
+    "text": "„Sõuad” ja „jõuad” kõlavad kokku nagu kaks aerulööki. Sama mõtet tunneb ka itaallane, kes ütleb, et tasa minnes jõuab kaugele."
+   }
+  ],
+  "today": "Tänapäeval lohutatakse sellega algajat, kiirustajat ja igaüht, kelle töö edeneb pikkamisi.",
+  "examples": [
+   "Ära muretse, et esimene peatükk võttis kuu aega: tasa sõuad, kaugele jõuad.",
+   "Õpin iga päev viis uut sõna. Tasa sõuad, kaugele jõuad."
+  ],
+  "quiz": {
+   "question": "Millist tööd vanasõna kujutab?",
+   "choices": [
+    "Künd",
+    "Sõudmine",
+    "Ketramine"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kabi-ei-kuku",
+  "expression": "Käbi ei kuku kännust kaugele",
+  "meaning": "Laps sarnaneb oma vanematega, nii heas kui ka halvas.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Mis ühendab metsaalust ja perekonna nägusid?",
+  "story": [
+   {
+    "title": "Raske vili",
+    "text": "Käbi on raske ja kukub enamasti otse puu alla. Seemned poevad lahti ja uus kuusk kasvab vana kõrvale."
+   },
+   {
+    "title": "Miks just känd?",
+    "text": "Vanas keelepruugis võis känd tähendada ka kasvava puu tüve alumist osa. Tänane lugeja näeb vaimusilmas pigem saetud kändu ja imestab, kust käbi üldse kukkus."
+   },
+   {
+    "title": "Naabrite õunad",
+    "text": "Sakslased ja venelased räägivad samas loos õunast ja õunapuust. Eesti versioon kasvab metsas, nagu metsarahvale kohane."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii naeratades, kui poeg vaidleb täpselt nagu isa või tütar laulab nagu ema.",
+  "examples": [
+   "Tütar ehitab juba kolmandat paati: käbi ei kuku kännust kaugele.",
+   "Isa hilines alati ja poeg hilineb ka. Käbi ei kuku kännust kaugele."
+  ],
+  "quiz": {
+   "question": "Mis kukub saksa keeles samas vanasõnas?",
+   "choices": [
+    "Õun",
+    "Tammetõru",
+    "Pähkel"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-valget-laeva-ootama",
+  "expression": "Valget laeva ootama",
+  "meaning": "Lootma, et pääste tuleb ise, ilma omapoolse vaevata.",
+  "level": 1,
+  "theme": "sea",
+  "era": "1861",
+  "hook": "Mida ootasid inimesed 1861. aasta kevadel Lasnamäe paekaldal?",
+  "story": [
+   {
+    "title": "Prohvet Maltsvet",
+    "text": "Juhan Leinberg, keda tunti prohvet Maltsveti nime all, kogus 19. sajandi keskel enda ümber usklikke talupoegi. Ta jutlustas karsket elu ja kutsus rahvast paremale maale, Krimmi."
+   },
+   {
+    "title": "Lasnamäel",
+    "text": "1861. aasta kevadel tuli osa tema järgijaid Tallinna lähedale Lasnamäele. Nad vaatasid merele ja ootasid valget laeva, mis pidi nad tõotatud maale viima. Laeva ei tulnud."
+   },
+   {
+    "title": "Kirjandusse",
+    "text": "Eduard Vilde kirjutas loost romaani „Prohvet Maltsvet” ja Aino Kallas novelli. Nii sai valgest laevast sümbol, mida tunneb iga eestlane."
+   }
+  ],
+  "today": "Tänapäeval ootab valget laeva see, kes loodab lotovõidule, rikkale investorile või imele.",
+  "examples": [
+   "Kui tahad ettevõtet päästa, siis lõpeta valge laeva ootamine.",
+   "Kogu küla istus ja ootas valget laeva, aga koolimaja parandasid lõpuks kolm lapsevanemat."
+  ],
+  "quiz": {
+   "question": "Kuhu valge laev pidi ootajad viima?",
+   "choices": [
+    "Ameerikasse",
+    "Tõotatud maale",
+    "Rootsi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-porsast-kotis",
+  "expression": "Põrsast kotis ostma",
+  "meaning": "Midagi ostma või vastu võtma seda enne vaatamata.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Vanad laadad",
+  "hook": "Mida tark laadaline enne maksmist alati tegi?",
+  "story": [
+   {
+    "title": "Vingerdav kaup",
+    "text": "Laadal müüdi põrsaid sageli kotis, sest lahtine põrsas on kiire jooksja. Ostja kuulis ruiget ja pidi müüja sõna uskuma."
+   },
+   {
+    "title": "Pettuse lugu",
+    "text": "Mitmes Euroopa keeles räägitakse, et petised panid põrsa asemele kassi. Sakslane ostabki kotis kassi, inglane aga põrsa nagu meie."
+   },
+   {
+    "title": "Õpetus",
+    "text": "Ava kott enne, kui rahakoti avad. See tarkus on vanem kui ükski tarbijakaitse."
+   }
+  ],
+  "today": "Tänapäeval ostab põrsast kotis see, kes tellib kauba ühe udupildi järgi või kirjutab lepingule alla lugemata.",
+  "examples": [
+   "Ära osta põrsast kotis, käi korterit enne vaatamas.",
+   "Kasutatud auto osutus põrsaks kotis."
+  ],
+  "quiz": {
+   "question": "Mis loom on sama väljendi saksa versioonis?",
+   "choices": [
+    "Kass",
+    "Jänes",
+    "Kukk"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-igal-oinal",
+  "expression": "Igal oinal oma mihklipäev",
+  "meaning": "Igaüht tabab kord see, mis ta on ära teeninud või mis paratamatult tuleb.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Rahvakalender",
+  "hook": "Miks ei oodanud üks koduloom sügist sugugi rõõmuga?",
+  "story": [
+   {
+    "title": "29. september",
+    "text": "Mihklipäevaks oli vili koristatud ja kari hakkas laudaellu jõudma. Suvine tööaeg sai läbi ja sulased said palga kätte."
+   },
+   {
+    "title": "Lambaliha laual",
+    "text": "Mihklipäeval tapeti tavaliselt oinas ja pere sõi värsket liha. Oina jaoks lõppes hea elu kindlal kuupäeval."
+   },
+   {
+    "title": "Kahe varjundiga",
+    "text": "Üks ütleb seda ülekohtutegija kohta: küll sinu kord ka tuleb. Teine mõtleb lihtsalt, et miski ei kesta igavesti."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii, kui kaua karistamata jäänud petis lõpuks vahele jääb.",
+  "examples": [
+   "Kümme aastat hoidis ta maksudest kõrvale, aga igal oinal oma mihklipäev.",
+   "Meister kaotas esimest korda. Noh, igal oinal oma mihklipäev."
+  ],
+  "quiz": {
+   "question": "Mis kuupäeval on mihklipäev?",
+   "choices": [
+    "24. juunil",
+    "10. novembril",
+    "29. septembril"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-oma-silm",
+  "expression": "Oma silm on kuningas",
+  "meaning": "Kõige kindlam on asja ise oma silmaga vaadata.",
+  "level": 1,
+  "theme": "court",
+  "era": "Vanasõna",
+  "hook": "Kes on kõige ülem tunnistaja?",
+  "story": [
+   {
+    "title": "Kuulujutt ja nägemine",
+    "text": "Kuuldu läheb suust suhu ja kasvab. Kes ise kohal käis, ei pea kellegi juttu uskuma ega ümber lükkama."
+   },
+   {
+    "title": "Kõrgeim kohus",
+    "text": "Kuninga otsus oli viimane, selle peale enam edasi ei kaevatud. Vanasõna annab sama võimu sinu silmale."
+   },
+   {
+    "title": "Rooma sugulane",
+    "text": "Juba rooma näitekirjanik Plautus kirjutas, et üks silmaga nägija on rohkem väärt kui kümme kuulajat."
+   }
+  ],
+  "today": "Tänapäeval sobib see öelda enne korterivaatamist, reisi ja iga internetist leitud imelugu.",
+  "examples": [
+   "Müüja kiitis maja taevani, aga oma silm on kuningas ja me sõitsime kohale.",
+   "Uskusin alles siis, kui nägin: oma silm on kuningas."
+  ],
+  "quiz": {
+   "question": "Kes kirjutas, et üks nägija on väärt kümmet kuulajat?",
+   "choices": [
+    "Plautus",
+    "Homeros",
+    "Caesar"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-uheksa-ametit",
+  "expression": "Üheksa ametit, kümnes nälg",
+  "meaning": "Kes hakkab korraga kõigega tegelema, ei ela ühestki ära.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Vanasõna",
+  "hook": "Miks istus paljude oskustega mees tühja kõhuga laua taga?",
+  "story": [
+   {
+    "title": "Külameister",
+    "text": "Vanas külas oskas mõni mees natuke puutööd, natuke sepatööd ja natuke pilli mängida. Kui ühtki tööd korralikult ei õpitud, ei tahtnud keegi ka korralikult maksta."
+   },
+   {
+    "title": "Kümnes tuleb kutsumata",
+    "text": "Arvud loevad lugu nagu naljajuttu: üheksa ametit valis inimene ise, kümnes tuli omal jõul."
+   },
+   {
+    "title": "Lähedased sugulased",
+    "text": "Saksa keeles on ametite arv sageli teine, aga häda sama. Lätlastel on peaaegu samasugune ütlus üheksa ameti ja kümnenda näljaga."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii inimesele, kes on korraga fotograaf, maakler, treener ja kokk.",
+  "examples": [
+   "Õpi üks asi selgeks: üheksa ametit, kümnes nälg.",
+   "Vanaema vaatas mu visiitkaarti ja ohkas: üheksa ametit, kümnes nälg."
+  ],
+  "quiz": {
+   "question": "Mis on vanasõnas kümnes amet?",
+   "choices": [
+    "Kerjamine",
+    "Nälg",
+    "Laiskus"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-leiba-luusse",
+  "expression": "Leiba luusse laskma",
+  "meaning": "Pärast sööki veidi puhkama või uinakut tegema.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Taluelu",
+  "hook": "Kuhu lõunasöök pärast lauast tõusmist läks?",
+  "story": [
+   {
+    "title": "Pikk tööpäev",
+    "text": "Heinaajal tõusti enne päikest ja töötati pimedani. Kõige kuumemal ajal pärast lõunat heideti korraks pikali, tihti sinnasamasse heinakaare varju."
+   },
+   {
+    "title": "Leib teeb tugevaks",
+    "text": "Leib tähendas ka sööki üldse. Rahvalik pilt laseb jõul aeglaselt kehasse vajuda, sügavale kontidesse, kus seda tööks vaja läheb."
+   },
+   {
+    "title": "Auga ära teenitud",
+    "text": "Väljendis pole hukkamõistu. Leiba lasi luusse see, kes oli hommikul juba tublisti teinud."
+   }
+  ],
+  "today": "Tänapäeval sobib see igale lõunauinakule, eriti pühapäeval pärast ema praadi.",
+  "examples": [
+   "Pärast suppi heitis vanaisa diivanile leiba luusse laskma.",
+   "Ära helista kell üks, siis lasen leiba luusse."
+  ],
+  "quiz": {
+   "question": "Mida tähendas leib vanas keeles laiemalt?",
+   "choices": [
+    "Raha",
+    "Põldu",
+    "Toitu üldse"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-moisa-kois",
+  "expression": "Mõisa köis, las lohiseb",
+  "meaning": "Võõra vara pärast pole mõtet vaeva näha (öeldakse hooletuse kohta).",
+  "level": 2,
+  "theme": "farm",
+  "era": "Teoorjuse aeg",
+  "hook": "Miks jättis sulane kalli tarbeasja tolmu sisse vedelema?",
+  "story": [
+   {
+    "title": "Võõras vara",
+    "text": "Sajandeid tegid eesti talupojad tööd mõisa põllul. Vili läks mõisahärra aita ja tööriistad kuulusid samuti mõisale."
+   },
+   {
+    "title": "Vaikne vastupanu",
+    "text": "Kui koorma küljest rippus köis maas, võis selle üles tõsta. Aga köis oli mõisa oma, las lohiseb. Talupoja väike kättemaks ei maksnud talle midagi."
+   },
+   {
+    "title": "Teine elu",
+    "text": "Nõukogude ajal kõlas ütlus jälle väga tuttavalt, kui jutt käis kolhoosi või tehase varast. Kõigi oma tundus olevat ei kellegi oma."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii etteheitena, kui kontoris põlevad öö läbi tuled või rendiautot ei säästeta.",
+  "examples": [
+   "Keegi ei parandanud lekkivat kraani: mõisa köis, las lohiseb.",
+   "Suhtumine „mõisa köis, las lohiseb” maksab linnale igal aastal terve varanduse."
+  ],
+  "quiz": {
+   "question": "Kellele köis selles ütluses kuulub?",
+   "choices": [
+    "Mõisale",
+    "Sulasele",
+    "Kirikule"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-tallinn-valmis",
+  "expression": "Tallinn ei saa kunagi valmis",
+  "meaning": "Linna ehitatakse lõputult; mõni töö ei lõpe iialgi.",
+  "level": 1,
+  "theme": "court",
+  "era": "Tallinna legend",
+  "hook": "Mida tuleb vastata väikesele hallile vanamehele, kes linnavärava taga küsib?",
+  "story": [
+   {
+    "title": "Vanake järvest",
+    "text": "Tallinna kohal paekaldal on Ülemiste järv, mis asub linnast kõrgemal. Legendi järgi elab seal Ülemiste vanake."
+   },
+   {
+    "title": "Ohtlik küsimus",
+    "text": "Aeg-ajalt tuleb ta linna juurde ja küsib, kas Tallinn on juba valmis. Kui keegi vastaks jah, laseks ta järve vee linnale peale."
+   },
+   {
+    "title": "Õige vastus",
+    "text": "Seepärast tuleb alati öelda, et ehitustööd on veel pooleli. Tallinlased on seda juhist väga kohusetundlikult täitnud."
+   }
+  ],
+  "today": "Tänapäeval räägivad nii taksojuhid iga üleskaevatud tänava juures.",
+  "examples": [
+   "Jälle on tänav lahti kaevatud. Pole parata, Tallinn ei saa kunagi valmis.",
+   "Meie köögiremont on nagu Tallinn, see ei saa kunagi valmis."
+  ],
+  "quiz": {
+   "question": "Mis juhtuks, kui linn valmis saaks?",
+   "choices": [
+    "Vanake uputaks linna",
+    "Vanake koliks linna",
+    "Linn läheks põlema"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-ukskord-me-voidame",
+  "expression": "Ükskord me võidame niikuinii",
+  "meaning": "Kindel usk, et õige asi jääb lõpuks peale.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1988",
+  "hook": "Kes ütles sajatuhandelise rahvahulga ees lause, mida mäletab terve põlvkond?",
+  "story": [
+   {
+    "title": "Laulev revolutsioon",
+    "text": "1988. aasta suvel laulis rahvas Tallinna lauluväljakul öölauludel keelatud laule. Kunstnik Heinz Valk pani toimuvale nime: laulev revolutsioon."
+   },
+   {
+    "title": "Eestimaa laul",
+    "text": "11. septembril 1988 kogunes samale väljakule tohutu hulk inimesi, sageli räägitakse kolmesajast tuhandest. Valk lõpetas oma kõne lausega: „Ükskord me võidame niikuinii!”"
+   },
+   {
+    "title": "Kolm aastat hiljem",
+    "text": "20. augustil 1991 taastas Eesti iseseisvuse. Lause oli täide läinud ja jäi keelde elama."
+   }
+  ],
+  "today": "Tänapäeval hüütakse seda staadionil, koosolekul ja köögilaua taga, vahel tõsiselt, vahel muigega.",
+  "examples": [
+   "Kaotasime 0 : 5, aga ükskord me võidame niikuinii.",
+   "Naabrid protestisid raie vastu aastaid ja kordasid: ükskord me võidame niikuinii."
+  ],
+  "quiz": {
+   "question": "Kes lause lauluväljakul ütles?",
+   "choices": [
+    "Lennart Meri",
+    "Heinz Valk",
+    "Gustav Ernesaks"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-pogene-vaba-laps",
+  "expression": "Põgene, vaba laps",
+  "meaning": "Üleskutse vabadusse pageda, sageli naljatades.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1969",
+  "hook": "Millise ratsafilmi laul jäi terve rahva suhu?",
+  "story": [
+   {
+    "title": "Viimne reliikvia",
+    "text": "Grigori Kromanovi film „Viimne reliikvia” esilinastus 1970. aasta kevadel. Lugu põhineb Eduard Bornhöhe jutustusel „Vürst Gabriel ehk Pirita kloostri viimsed päevad”."
+   },
+   {
+    "title": "Laul",
+    "text": "Muusika filmile tegid Uno ja Tõnu Naissoo ning laule esitas Peeter Tooma. Paul-Eerik Rummo sõnad rääkisid vabadusest nii, et saalis istujad mõistsid ka ridade vahelt."
+   },
+   {
+    "title": "Lendlause",
+    "text": "Nõukogude ajal kõlas üleskutse põgeneda ootamatult julgelt. Filmist läks rahvasuhu mitu lauset, aga see on kõige tuntum."
+   }
+  ],
+  "today": "Tänapäeval hõigatakse seda koolikella helisedes, pühade eel ja sõbrale, kes igavalt peolt minema hiilib.",
+  "examples": [
+   "Kell on viis ja kontor tühi. Põgene, vaba laps!",
+   "„Põgene, vaba laps,” sosistas ta, kui koosolek kolmandat tundi venis."
+  ],
+  "quiz": {
+   "question": "Kelle jutustusel film põhineb?",
+   "choices": [
+    "Oskar Lutsu",
+    "Eduard Bornhöhe",
+    "Juhan Liivi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kui-arno",
+  "expression": "Kui Arno isaga koolimajja jõudis, olid tunnid juba alanud",
+  "meaning": "Öeldakse muigega hilinemise kohta.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1912",
+  "hook": "Millise lausega algab eestlaste armastatuim kooliraamat?",
+  "story": [
+   {
+    "title": "Kevade",
+    "text": "Nii algab Oskar Lutsu „Kevade”, mille esimene osa ilmus 1912. aastal. Kirjastajat ei leidunud ja noor autor andis raamatu esialgu ise välja."
+   },
+   {
+    "title": "Paunvere",
+    "text": "Koolimaja eeskuju oli Palamuse kihelkonnakool, kus Luts ise õppis. Arno, Teele, Toots ja Kiir on eestlastele nagu vanad klassikaaslased."
+   },
+   {
+    "title": "Film",
+    "text": "1969. aastal valmis Arvo Kruusemendi film. Selle järel teadsid lauset peast ka need, kes raamatut polnud lahti teinud."
+   }
+  ],
+  "today": "Tänapäeval tsiteerib seda igaüks, kes astub uksest sisse viis minutit pärast algust.",
+  "examples": [
+   "Vaatasin kella ja mõtlesin: kui Arno isaga koolimajja jõudis, olid tunnid juba alanud.",
+   "Buss hilines. Noh, kui Arno isaga koolimajja jõudis, olid tunnid juba alanud."
+  ],
+  "quiz": {
+   "question": "Mis teosest lause pärineb?",
+   "choices": [
+    "„Kevade”",
+    "„Tõde ja õigus”",
+    "„Rehepapp”"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-jatku-leiba",
+  "expression": "Jätku leiba!",
+  "meaning": "Vana viis soovida sööjale head isu ja jätkuvat toitu.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Talukombed",
+  "hook": "Mida ütles külaline, kes sattus peresse söögi ajal?",
+  "story": [
+   {
+    "title": "Soov uksel",
+    "text": "Kes astus sisse siis, kui pere sõi, tervitas lauda sooviga, et leiba jätkuks. Vastuseks öeldi sageli „Jätku tarvis!”."
+   },
+   {
+    "title": "Leib oli püha",
+    "text": "Mahakukkunud leivatükk võeti üles ja anti sellele suud. Ikaldusaastad olid õpetanud, et täis leivakast pole iseenesestmõistetav."
+   },
+   {
+    "title": "Vana sooviv vorm",
+    "text": "„Jätku” on tegusõna „jätkuma” vana sooviv vorm. Samamoodi räägivad „elagu” ja „tulgu”."
+   }
+  ],
+  "today": "Tänapäeval kõlab see pidulikumalt kui „head isu” ja sobib hästi rukkileiva kõrvale.",
+  "examples": [
+   "„Jätku leiba!” ütles naaber ja istus ise ka laua taha.",
+   "Pulmalauas tõusis vanaisa püsti ja soovis noorpaarile: „Jätku leiba!”"
+  ],
+  "quiz": {
+   "question": "Mida vastati sellele soovile?",
+   "choices": [
+    "„Jumalaga!”",
+    "„Tere tulemast!”",
+    "„Jätku tarvis!”"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-kus-viga-naed",
+  "expression": "Kus viga näed laita, seal tule ja aita",
+  "meaning": "Kes märkab puudust, see aidaku seda ka parandada.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Mida öelda inimesele, kes ainult arvustab?",
+  "story": [
+   {
+    "title": "Kerge ja raske",
+    "text": "Teise tööd laita on lihtne, selleks piisab ühest pilgust. Vanasõna annab laitjale kohe tööriista kätte."
+   },
+   {
+    "title": "Algriim ja lõppriim",
+    "text": "„Laita” ja „aita” seovad kaks poolt kokku. Regilaulu maal jäi hästi kõlav lause kergesti meelde."
+   },
+   {
+    "title": "Talguvaim",
+    "text": "Külas tehti suured tööd koos ja viltune katus oli ka naabri mure. Kes nägi, see aitas."
+   }
+  ],
+  "today": "Tänapäeval sobib see koosolekule, remondile ja veebikommentaaridesse.",
+  "examples": [
+   "Kui sulle menüü ei meeldi, tule kööki: kus viga näed laita, seal tule ja aita.",
+   "Meie külaseltsi reegel on lihtne: kus viga näed laita, seal tule ja aita."
+  ],
+  "quiz": {
+   "question": "Mida vanasõna laitjalt ootab?",
+   "choices": [
+    "Vaikimist",
+    "Abi",
+    "Vabandust"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-uheksa-korda",
+  "expression": "Üheksa korda mõõda, üks kord lõika",
+  "meaning": "Kaalu enne hoolega, siis tegutse.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Käsitöö",
+  "hook": "Miks jäi rätsepa käär nii kauaks õhku?",
+  "story": [
+   {
+    "title": "Kallis riie",
+    "text": "Kodus kootud kangas tähendas pikki talveõhtuid vokil ja telgedel. Valest kohast lõigatud riiet enam terveks ei saa."
+   },
+   {
+    "title": "Üheksa kui palju",
+    "text": "Eesti rahvaluules on üheksa sageli „väga palju”: nõiarohtu tehti üheksast taimest ja muinasjutus tuleb minna üheksa maa ja mere taha."
+   },
+   {
+    "title": "Naabrite arvud",
+    "text": "Venelane mõõdab seitse korda ja inglane kõigest kaks. Eesti meister on neist kõige ettevaatlikum."
+   }
+  ],
+  "today": "Tänapäeval kehtib see laudade saagimisel, juuste lõikamisel ja lahkumisavalduse kirjutamisel.",
+  "examples": [
+   "Enne kui seina maha võtad, üheksa korda mõõda, üks kord lõika.",
+   "Üheksa korda mõõda, üks kord lõika, õpetas isa ja andis mulle pliiatsi."
+  ],
+  "quiz": {
+   "question": "Mitu korda mõõdab venelane samas vanasõnas?",
+   "choices": [
+    "Kolm",
+    "Seitse",
+    "Kümme"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-hommik-targem",
+  "expression": "Hommik on õhtust targem",
+  "meaning": "Tähtsat otsust on parem teha puhanud peaga.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Kes annab head nõu, kuigi ta midagi ei ütle?",
+  "story": [
+   {
+    "title": "Une järel",
+    "text": "Väsinuna tundub mure suurem ja lahendus kaugemal. Hommikul on sama mure alles, aga sina oled teine."
+   },
+   {
+    "title": "Muinasjutu nõuanne",
+    "text": "Vene muinasjuttudes lausub Vassilissa Tark oma murelikule mehele sama lause ja saadab ta magama. Sakslane soovitab asja üle magada."
+   },
+   {
+    "title": "Ka teadus noogutab",
+    "text": "Uni aitab mälul päeva jooksul õpitut kinnistada. Vanarahvas jõudis samale järeldusele kogemuse kaudu."
+   }
+  ],
+  "today": "Tänapäeval meenutatakse seda enne vihase kirja saatmist.",
+  "examples": [
+   "Ära vasta talle täna, hommik on õhtust targem.",
+   "Me ei jõudnud kokkuleppele ja läksime koju, sest hommik on õhtust targem."
+  ],
+  "quiz": {
+   "question": "Mida soovitab sakslane samas olukorras?",
+   "choices": [
+    "Asja üle magada",
+    "Külma vett juua",
+    "Metsa minna"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-julge-hundi",
+  "expression": "Julge hundi rind on rasvane",
+  "meaning": "Kes julgeb, see ka võidab.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Milline kiskja läheb talvel täis kõhuga magama?",
+  "story": [
+   {
+    "title": "Hunt lauda ümber",
+    "text": "Hunt oli karjakasvataja hirm, kuid rahvasuu oskas temas ka head näha. Arg hunt jäi metsa ja nägi nälga."
+   },
+   {
+    "title": "Rasv kui rikkus",
+    "text": "Vanas talus tähendas rasv jõukust ja jõudu. Rasvane rind oli kiitus, mida ei öeldud solvamiseks."
+   },
+   {
+    "title": "Kaval kiitus",
+    "text": "Vergiliuse „Aeneises” seisab samuti, et õnn soosib julgeid. Eesti vanasõna lisab sinna metsa, külma ja lihalõhna."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii enne tööintervjuud, tantsule kutsumist ja külma vette hüppamist.",
+  "examples": [
+   "Küsi palka juurde, julge hundi rind on rasvane!",
+   "Ta kandideeris esimesena ja saigi koha. Julge hundi rind on rasvane."
+  ],
+  "quiz": {
+   "question": "Keda soosib roomlaste ütluse järgi õnn?",
+   "choices": [
+    "Tarku",
+    "Noori",
+    "Julgeid"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-vihma-kaest",
+  "expression": "Vihma käest räästa alla",
+  "meaning": "Ühest hädast teise, sageli veel hullemasse.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Talumaja",
+  "hook": "Kus saab varjuotsija kõige märjemaks?",
+  "story": [
+   {
+    "title": "Õlgkatuse serv",
+    "text": "Räästas on katuse alumine äär. Vihmaga voolab kogu õlgkatuse vesi just sealt alla."
+   },
+   {
+    "title": "Halb varjupaik",
+    "text": "Kes jookseb vihma eest seina äärde ja jääb sammu võrra väljapoole, saab ühe vihmapiisa asemel terve joa kaela."
+   },
+   {
+    "title": "Tuttav pilt",
+    "text": "Sakslane satub samamoodi vihmast räästa alla. Inglane kukub samas olukorras pannilt tulle."
+   }
+  ],
+  "today": "Tänapäeval jõuab vihma käest räästa alla see, kes vahetab halva töökoha veel halvema vastu.",
+  "examples": [
+   "Kolisime lärmakast majast ära ja sattusime vihma käest räästa alla: uus naaber mängib trummi.",
+   "Uus laen vana katteks on sageli tee vihma käest räästa alla."
+  ],
+  "quiz": {
+   "question": "Mis on räästas?",
+   "choices": [
+    "Aida uks",
+    "Katuse alumine äär",
+    "Kaevu rake"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-pada-soimab",
+  "expression": "Pada sõimab katelt, ühed mustad mõlemad",
+  "meaning": "Inimene heidab teisele ette viga, mis on tal endalgi.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Rehetoa kolle",
+  "hook": "Kes kahest tahmasest naabrist oli puhtam?",
+  "story": [
+   {
+    "title": "Lahtise tule kohal",
+    "text": "Vanasti rippusid pada ja katel lahtise tule kohal. Suits ja tahm värvisid mõlemad ühtmoodi mustaks."
+   },
+   {
+    "title": "Tüli koldel",
+    "text": "Rahvasuu pani köögiriistad rääkima ja lasi mustal potil teist mustaks sõimata. Lõpp on kohtuotsus: ühed mustad mõlemad."
+   },
+   {
+    "title": "Üle Euroopa",
+    "text": "Sama pilt on olemas inglise, saksa ja hispaania keeles. Hispaania „Don Quijotes” sõimab pann katelt."
+   }
+  ],
+  "today": "Tänapäeval sobib see poliitilisse väitlusse ja õdede-vendade tülisse.",
+  "examples": [
+   "Tema süüdistab mind hilinemises! Pada sõimab katelt, ühed mustad mõlemad.",
+   "Kaks erakonda vahetasid etteheiteid ja pealtvaataja muigas: pada sõimab katelt."
+  ],
+  "quiz": {
+   "question": "Millest nõud mustaks läksid?",
+   "choices": [
+    "Tahmast",
+    "Mullast",
+    "Roostest"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-kirvest-kaevu",
+  "expression": "Kirvest kaevu viskama",
+  "meaning": "Lootust kaotama ja alla andma.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Talutöö",
+  "hook": "Millist tööriista ei tohi meeleheites käest anda?",
+  "story": [
+   {
+    "title": "Talu tähtsaim riist",
+    "text": "Kirvega raiuti palgid, lõhuti küttepuud ja tahuti tööriistad. Raud oli kallis ja kirvest hoiti hoolega."
+   },
+   {
+    "title": "Kadunud igaveseks",
+    "text": "Sügavast kaevust rasket kirvest kergesti kätte ei saa. Kes ta sinna viskab, on otsustanud, et tööd enam ei tule."
+   },
+   {
+    "title": "Soome vennad",
+    "text": "Ka soomlased viskavad kirve kaevu, kui lootus kaob. Mõlemal pool Soome lahte öeldakse seda enamasti keelava lausena."
+   }
+  ],
+  "today": "Tänapäeval julgustatakse sellega väsinud üliõpilast, sportlast ja leiutajat.",
+  "examples": [
+   "Üks ebaõnnestunud eksam pole põhjus kirvest kaevu visata.",
+   "Me ei visanud kirvest kaevu ja kolmas katse õnnestus."
+  ],
+  "quiz": {
+   "question": "Kes kasutab peaaegu sama väljendit?",
+   "choices": [
+    "Poolakad",
+    "Hispaanlased",
+    "Soomlased"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-harga-sarvest",
+  "expression": "Härga sarvest, meest sõnast",
+  "meaning": "Antud sõna seob inimest ja seda tuleb pidada.",
+  "level": 2,
+  "theme": "court",
+  "era": "Vana õigus",
+  "hook": "Millega sai siduda inimest ilma köieta?",
+  "story": [
+   {
+    "title": "Kaks sidet",
+    "text": "Härja sai kinni võtta sarvist või siduda sarvist köiega. Inimese puhul piisas lubadusest."
+   },
+   {
+    "title": "Suuline leping",
+    "text": "Aeg, mil enamik lepinguid tehti kirjata, vajas usaldust. Kaup löödi käega kinni ja tunnistajad kuulsid sõnu pealt."
+   },
+   {
+    "title": "Prantsuse jurist",
+    "text": "Peaaegu sama lause pani 1607. aastal kirja prantsuse jurist Antoine Loysel: härgi seotakse sarvist, inimesi sõnadest. Meie vanasõna kuulub samasse suurde perre."
+   }
+  ],
+  "today": "Tänapäeval meenutatakse seda sõbrale, kes lubas kolimisel aidata ja nüüd kõhkleb.",
+  "examples": [
+   "Sa ju lubasid: härga sarvest, meest sõnast!",
+   "Ta pidas kokkuleppest kinni ka kahjuga, sest härga sarvest, meest sõnast."
+  ],
+  "quiz": {
+   "question": "Mis seob vanasõnas inimest?",
+   "choices": [
+    "Raha",
+    "Sõna",
+    "Köis"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kuidas-kula",
+  "expression": "Kuidas küla koerale, nõnda koer külale",
+  "meaning": "Teised kohtlevad sind nii, nagu sina neid.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Miks haukus üks penigi ainult mõnda möödujat?",
+  "story": [
+   {
+    "title": "Külavahel",
+    "text": "Vanas külas jooksid koerad vabalt ringi. Kes viskas konti, seda tervitati saba liputades, ja kes viskas kiviga, seda haugatusega."
+   },
+   {
+    "title": "Peegel",
+    "text": "Koer ei pea juttu ega valeta. Seepärast on ta hea peegel: külaelanik nägi tema käitumises omaenda tegu."
+   },
+   {
+    "title": "Metsa vastus",
+    "text": "Teine tuntud vanasõna räägib samast asjast kaja abil: kuidas metsa hüüad, nõnda vastu kostab. Sama kaja tunnevad ka sakslased ja venelased."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii ülemusele, kes imestab töötajate jaheduse üle.",
+  "examples": [
+   "Ta ei tervitanud kunagi ja nüüd ei tervita teda keegi. Kuidas küla koerale, nõnda koer külale.",
+   "Ole klienditeenindajaga lahke: kuidas küla koerale, nõnda koer külale."
+  ],
+  "quiz": {
+   "question": "Mis vastab hüüdjale teises tuntud vanasõnas?",
+   "choices": [
+    "Mets",
+    "Meri",
+    "Mägi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-suur-tukk",
+  "expression": "Suur tükk ajab suu lõhki",
+  "meaning": "Ahnus või liiga suur ettevõtmine lõpeb halvasti.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Ühine laud",
+  "hook": "Mis juhtus sööjaga, kes tahtis teistest rohkem?",
+  "story": [
+   {
+    "title": "Ühest kausist",
+    "text": "Talupere sõi kaua ühisest kausist, igaüks oma puulusikaga. Ahne ampsaja jäi kõigile silma."
+   },
+   {
+    "title": "Naljakas karistus",
+    "text": "Karistus tuleb vanasõnas söögi enda käest. Keegi ei pea ahnitsejat noomima, tükk teeb seda ise."
+   },
+   {
+    "title": "Paras suutäis",
+    "text": "Tarkus ei keela süüa, ta soovitab võtta parajalt. Suurest leivast saab jagu viilhaaval."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii firma kohta, mis ostab üles kolm konkurenti korraga ja läheb pankrotti.",
+  "examples": [
+   "Võta alguses üks aine vähem, suur tükk ajab suu lõhki.",
+   "Nad tahtsid ehitada kõrgeima maja, aga suur tükk ajab suu lõhki."
+  ],
+  "quiz": {
+   "question": "Millest sõi talupere vanasti sageli koos?",
+   "choices": [
+    "Leivalabidalt",
+    "Ühisest kausist",
+    "Pütist"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-hambad-varna",
+  "expression": "Hambaid varna riputama",
+  "meaning": "Söömata jääma; söögist loobuma, sest seda pole.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Kitsad ajad",
+  "hook": "Kuhu pandi söögiriistad, kui süüa polnud?",
+  "story": [
+   {
+    "title": "Varn seinas",
+    "text": "Varn on puust nagi või pulk, mille otsa riputati riided ja tööriistad. Mida parajasti vaja polnud, see läks varna."
+   },
+   {
+    "title": "Must huumor",
+    "text": "Kui leivakast oli tühi, polnud ka hammastele tööd. Rahvas naljatas, et need võib teiste asjade kõrvale riputada."
+   },
+   {
+    "title": "Kevadine nälg",
+    "text": "Kõige raskem oli kevad, kui vana vili hakkas otsa saama ja uus alles tärkas. Nali aitas selle aja üle elada."
+   }
+  ],
+  "today": "Tänapäeval riputab hambad varna see, kes jõuab kohvikusse pärast köögi sulgemist või alustab ranget dieeti.",
+  "examples": [
+   "Enne palgapäeva tuli hambad varna riputada.",
+   "Pood on kinni ja külmkapp tühi, täna riputame hambad varna."
+  ],
+  "quiz": {
+   "question": "Mis on varn?",
+   "choices": [
+    "Leivakast",
+    "Ahjusuu",
+    "Puust nagi"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-janest-soitma",
+  "expression": "Jänest sõitma",
+  "meaning": "Ühissõidukis piletita sõitma.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Raudteeaeg",
+  "hook": "Milline metsloom ei osta kunagi piletit?",
+  "story": [
+   {
+    "title": "Pikad kõrvad",
+    "text": "Jänes on hirmunud, valvas ja alati põgenemisvalmis. Täpselt nii istub bussis inimene, kellel piletit pole."
+   },
+   {
+    "title": "Vene ja eesti jänesed",
+    "text": "Vene keeles on „jänes” samuti piletita sõitja ja eesti keeles tuntakse sama kujundit. Sakslane sõidab hoopis mustalt."
+   },
+   {
+    "title": "Kontroll tuleb",
+    "text": "Kui kontrolör uksest sisse astub, hüppab jänes teisest välja. Vahel ta siiski ei jõua."
+   }
+  ],
+  "today": "Tänapäeval kasutatakse sõna ajalehtedes ja isegi ametlikes üleskutsetes: ära ole jänes, osta pilet.",
+  "examples": [
+   "Tudengina sõitis ta kaks peatust jänest ja jäi kohe vahele.",
+   "Jänest sõita tuleb lõpuks kallim kui kuupilet."
+  ],
+  "quiz": {
+   "question": "Kuidas sõidab piletita sakslane?",
+   "choices": [
+    "Mustalt",
+    "Salaja",
+    "Tasuta"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-kaua-tehtud",
+  "expression": "Kaua tehtud kaunikene",
+  "meaning": "Asi, mille valmimine võttis kaua aega; öeldakse kiitvalt või muigega.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Rahvasuu",
+  "hook": "Mida vastata, kui keegi kurdab, et tellimus hilineb?",
+  "story": [
+   {
+    "title": "Helisev lause",
+    "text": "Algriim teeb ütlusest väikese laulu: kaua ja kaunis algavad ühtemoodi. Regilauludes kõlavad sõnad kokku samal viisil."
+   },
+   {
+    "title": "Kiitus ja vabandus",
+    "text": "Hea vaip, kapp või pitsrätt nõudis aega ja see oli näha. Sama lause päästis meistri ka siis, kui töö oli lihtsalt unarusse jäänud."
+   },
+   {
+    "title": "Kaunikene",
+    "text": "Liide „-kene” teeb kauni veel väiksemaks ja armsamaks. Pahandada on sellise sõna peale raske."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii hilinenud remondi, raamatu või koogi kohta.",
+  "examples": [
+   "Kaheksa aastat kudus ta seda vaipa: kaua tehtud kaunikene.",
+   "Uus sild avati lõpuks. Noh, kaua tehtud kaunikene."
+  ],
+  "quiz": {
+   "question": "Mis võte teeb ütluse kõlavaks?",
+   "choices": [
+    "Küsimus",
+    "Algriim",
+    "Võõrsõna"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-nui-neljaks",
+  "expression": "Olgu või nui neljaks",
+  "meaning": "Iga hinna eest, maksku mis maksab.",
+  "level": 1,
+  "theme": "war",
+  "era": "Rahvasuu",
+  "hook": "Kui kindel on inimene, kellel pole oma relvast kahju?",
+  "story": [
+   {
+    "title": "Hea tugev nui",
+    "text": "Nui on jäme puust löögiriist. Et see neljaks tükiks puruneks, ei tohi lööja jõudu säästa. Kalevipoeg lõi vaenlasi hoopis laudadega, siili nõuandel serviti."
+   },
+   {
+    "title": "Kust see tuleb?",
+    "text": "Kindlat seletust ütluse sünni kohta pole. Sõnad ise pakuvad selge pildi: teen ära, isegi kui riist käes puruneb."
+   },
+   {
+    "title": "Kõla teeb oma töö",
+    "text": "„Nui” ja „neljaks” algavad sama häälikuga ja lause lõpeb nagu hoop. Seepärast mõjub see palju tugevamini kui „kindlasti”."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii tähtaja, maratoni või kontserdipiletite kohta.",
+  "examples": [
+   "Olgu või nui neljaks, aga jaaniõhtul oleme saarel.",
+   "Ta otsustas ülikooli lõpetada, olgu või nui neljaks."
+  ],
+  "quiz": {
+   "question": "Mitmeks tükiks nui läheb?",
+   "choices": [
+    "Kaheks",
+    "Seitsmeks",
+    "Neljaks"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-hane-selga",
+  "expression": "Nagu hane selga vesi",
+  "meaning": "Ei avalda mingit mõju; noomitus ei loe midagi.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Taluõu",
+  "hook": "Kes jääb kuivaks ka paduvihmas?",
+  "story": [
+   {
+    "title": "Rasvane sulestik",
+    "text": "Veelind määrib nokaga sulgedele rasu, mida eritab nääre sabajuure lähedal. Vesi veereb sulgedelt tilkadena maha."
+   },
+   {
+    "title": "Noomitus veereb maha",
+    "text": "Nii juhtub ka hea nõuga, mida keegi kuulda ei taha. Sõnad jõuavad kohale, aga sisse ei imbu."
+   },
+   {
+    "title": "Eri linnud",
+    "text": "Venelased, sakslased ja inglased näevad samal pildil hane või parti. Lind vahetub, vesi jookseb ikka maha."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii teismelise, ülemuse ja kangekaelse naabri kohta.",
+  "examples": [
+   "Kõik hoiatused olid talle nagu hane selga vesi.",
+   "Palusin tal muusikat vaiksemaks keerata, aga see oli nagu hane selga vesi."
+  ],
+  "quiz": {
+   "question": "Miks hane suled märjaks ei saa?",
+   "choices": [
+    "Need on rasuga kaetud",
+    "Need on õõnsad",
+    "Need on väga lühikesed"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-tuult-tallama",
+  "expression": "Tuult tallama",
+  "meaning": "Sihitult ringi kolama ja mitte midagi tegema.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Rahvasuu",
+  "hook": "Mis töö see on, millest ühtki jälge järele ei jää?",
+  "story": [
+   {
+    "title": "Tallamine kui töö",
+    "text": "Tallates sai teha päris asju: talluti õlesavi ja heinakoormat. Töö lõpus oli tulemus jala all tunda."
+   },
+   {
+    "title": "Ainult õhk",
+    "text": "Kes tallab tuult, liigutab jalgu samamoodi, aga jala all pole midagi. Päeva lõpuks on ta väsinud ja tühjade kätega."
+   },
+   {
+    "title": "Tuuletallaja",
+    "text": "Väljendist sai ka nimetus inimesele: tuuletallaja on muretu logeleja. Sõnas on laitust, aga ka natuke kadedust."
+   }
+  ],
+  "today": "Tänapäeval tallab tuult see, kes veedab päeva kaubanduskeskuses või telefoni kerides.",
+  "examples": [
+   "Terve suve tallas ta tuult ja sügisel imestas, kuhu raha jäi.",
+   "Aitab tuule tallamisest, tule appi puid laduma!"
+  ],
+  "quiz": {
+   "question": "Kes on tuuletallaja?",
+   "choices": [
+    "Purjetaja",
+    "Logeleja",
+    "Mölder"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-pussi-poosasse",
+  "expression": "Püssi põõsasse viskama",
+  "meaning": "Enne lõppu alla andma, võitlusest loobuma.",
+  "level": 1,
+  "theme": "war",
+  "era": "Sõjakeel",
+  "hook": "Mida tegi sõdur, kes enam võitu ei uskunud?",
+  "story": [
+   {
+    "title": "Raske koorem",
+    "text": "Põgenevale sõdurile oli raske musket tülikas. Põõsasse visatuna ei takistanud see jooksmist ega reetnud, kellega on tegemist."
+   },
+   {
+    "title": "Saksa keelest",
+    "text": "Sakslane viskab püssi vilja sisse. Eesti keeles maandus relv põõsasse, kust seda on täpselt sama raske üles leida."
+   },
+   {
+    "title": "Kirves ja püss",
+    "text": "Eesti keeles on allaandmiseks kaks tööriista: talumees viskab kirve kaevu, sõdur püssi põõsasse."
+   }
+  ],
+  "today": "Tänapäeval räägitakse nii spordis, äris ja eksamiteks õppides.",
+  "examples": [
+   "Kaks väravat kaotusseisus ei visanud meeskond püssi põõsasse.",
+   "Ära viska püssi põõsasse, sul on veel nädal aega."
+  ],
+  "quiz": {
+   "question": "Kuhu viskab püssi sakslane?",
+   "choices": [
+    "Jõkke",
+    "Vilja sisse",
+    "Kaevu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-puru-silma",
+  "expression": "Puru silma ajama",
+  "meaning": "Kedagi petma, tähelepanu tõe pealt kõrvale juhtima.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Rahvasuu",
+  "hook": "Kuidas teha nii, et ostja viga ei märkaks?",
+  "story": [
+   {
+    "title": "Pime hetk",
+    "text": "Kui silma satub puru, hakkab see vett jooksma ja inimene ei näe hetke jooksul midagi. Petisele sellest piisab."
+   },
+   {
+    "title": "Vana võte",
+    "text": "Rooma kirjanik Gellius räägib samuti tolmu ajamisest silma ette. Kaklejad on liiva kasutanud sama kaua, kui on kakeldud."
+   },
+   {
+    "title": "Ilus puru",
+    "text": "Tänapäeva puru on tihti kena vaadata: läikiv pakend, suured arvud ja keerulised sõnad."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii reklaami, valimislubaduste ja kahtlaste vabanduste kohta.",
+  "examples": [
+   "Ära aja mulle puru silma, ma nägin arvet ise.",
+   "Uhke esitlus ajas komisjonile puru silma ja puudused jäid märkamata."
+  ],
+  "quiz": {
+   "question": "Kes ajab väljendis puru silma?",
+   "choices": [
+    "Tuul",
+    "Sepp",
+    "Petis"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-ninapidi-vedama",
+  "expression": "Ninapidi vedama",
+  "meaning": "Kedagi petma ja teda oma tahtmist mööda juhtima.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Laadaplatsid",
+  "hook": "Miks kuuletus hiiglaslik karu väikesele mehele?",
+  "story": [
+   {
+    "title": "Rõngas ninas",
+    "text": "Rändavad karutantsitajad panid karule rõnga ninna ja talutasid teda keti otsas. Nina on hell ja loom läks sinna, kuhu tõmmati."
+   },
+   {
+    "title": "Pullid ka",
+    "text": "Sama võtet kasutati pullidega. Kõige tugevam loom laudas käis rõnga järel nagu tall."
+   },
+   {
+    "title": "Vana kujund",
+    "text": "Kreeka kirjanik Lukianos kasutas ninast vedamist petmise kohta juba 2. sajandil."
+   }
+  ],
+  "today": "Tänapäeval veab ninapidi petis, kaval laps ja mõnikord ka kassipoeg.",
+  "examples": [
+   "Müüja vedas meid ninapidi terve kuu.",
+   "Kas sa ei märka, et ta veab sind ninapidi?"
+  ],
+  "quiz": {
+   "question": "Mille abil karu talutati?",
+   "choices": [
+    "Rõngaga ninas",
+    "Paelaga käpas",
+    "Kellaga kaelas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-labi-sormede",
+  "expression": "Läbi sõrmede vaatama",
+  "meaning": "Eksimust märkama, aga sellest mitte välja tegema.",
+  "level": 1,
+  "theme": "court",
+  "era": "Vana kõnekujund",
+  "hook": "Millal nägi valvur kõike ega näinud midagi?",
+  "story": [
+   {
+    "title": "Käsi silmade ees",
+    "text": "Kes paneb käe silmade ette, võib öelda, et ei näinud. Sõrmede vahelt paistab siiski kõik kätte."
+   },
+   {
+    "title": "Saksa eeskuju",
+    "text": "Saksa keeles on sama väljend kirjas juba 16. sajandil, seda kasutas ka Martin Luther."
+   },
+   {
+    "title": "Leebus või lohakus",
+    "text": "Heatahtlik õpetaja vaatab väikest viga läbi sõrmede. Kui sama teeb ametnik suure pettusega, on asi hoopis kurjem."
+   }
+  ],
+  "today": "Tänapäeval vaadatakse läbi sõrmede hilinemist, kiiruseületamist ja nurgas söödud kommi.",
+  "examples": [
+   "Seekord vaatan su hilinemist läbi sõrmede.",
+   "Linn vaatas ebaseaduslikku prügimäge aastaid läbi sõrmede."
+  ],
+  "quiz": {
+   "question": "Mida teeb inimene, kes vaatab läbi sõrmede?",
+   "choices": [
+    "Uurib hoolega",
+    "Ei tee veast välja",
+    "Nutab salaja"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-uhe-vitsaga",
+  "expression": "Kõiki ühe vitsaga lööma",
+  "meaning": "Kõiki ühtmoodi kohtlema või hindama, erinevusi arvestamata.",
+  "level": 1,
+  "theme": "court",
+  "era": "Vana koolikord",
+  "hook": "Miks sai ka süütu poiss vanasti samal ajal nahutada?",
+  "story": [
+   {
+    "title": "Vits tares ja koolis",
+    "text": "Vits oli kaua tavaline karistusvahend nii kodus kui ka koolis. Süüdlast otsida oli tülikam kui kogu kampa karistada."
+   },
+   {
+    "title": "Ebaõiglane mõõt",
+    "text": "Väljend ei räägi enam ihuhoopidest. See hoiatab hinnangu eest, mis surub väga erinevad inimesed ühte patta."
+   },
+   {
+    "title": "Kivi ja tera",
+    "text": "Ausam oleks eraldada sõklad teradest. Seegi pilt on eesti keeles tuttav, ainult et rehepeksust ja Piiblist."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii, kui räägitakse kõigist noortest, poliitikutest või turistidest korraga.",
+  "examples": [
+   "Kõiki õpetajaid ei saa ühe vitsaga lüüa.",
+   "Kriitik lõi terve põlvkonna kirjanikke ühe vitsaga."
+  ],
+  "quiz": {
+   "question": "Mille eest väljend hoiatab?",
+   "choices": [
+    "Laiskuse eest",
+    "Üldistamise eest",
+    "Vaesuse eest"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kopikat-ei-korja",
+  "expression": "Kes kopikat ei korja, see rublat ei saa",
+  "meaning": "Väikesest säästust kasvab suur.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Tsaariaeg",
+  "hook": "Miks kummardus rikas kaupmees väikese vaskraha järele?",
+  "story": [
+   {
+    "title": "Vene raha",
+    "text": "19. sajandil maksti Eestis rublade ja kopikatega. Sada kopikat tegi ühe rubla ja iga üksik münt oli samm selle poole."
+   },
+   {
+    "title": "Kopikas odaga",
+    "text": "Kopikas sai oma nime odast: vanal mündil oli ratsanik, oda käes. Oda on vene keeles „kopjo”."
+   },
+   {
+    "title": "Pennid ja kroonid",
+    "text": "Sakslane kogus samas vanasõnas penne ja taalreid. Raha on vahetunud, vanasõna on kõik need ajad üle elanud."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii kliendikaardi, taara ja hoiupõrsa kohta.",
+  "examples": [
+   "Viisin pudelid tagasi: kes kopikat ei korja, see rublat ei saa.",
+   "Vanaisa keeras tule kustu ja ütles: kes kopikat ei korja, see rublat ei saa."
+  ],
+  "quiz": {
+   "question": "Millest sai kopikas nime?",
+   "choices": [
+    "Kopast",
+    "Kroonist",
+    "Odast"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-kes-tood-ei-tee",
+  "expression": "Kes ei tööta, see ei pea ka sööma",
+  "meaning": "Igaüks peab oma ülalpidamise nimel vaeva nägema.",
+  "level": 2,
+  "theme": "church",
+  "era": "1. sajand",
+  "hook": "Millise lausega nõustusid nii apostel kui ka bolševik?",
+  "story": [
+   {
+    "title": "Pauluse kiri",
+    "text": "Teises kirjas tessalooniklastele noomitakse neid, kes ei tee midagi. Kes ei taha tööd teha, ärgu ka söögu, seisab seal."
+   },
+   {
+    "title": "Nõukogude seadus",
+    "text": "Peaaegu sama lause pandi 1936. aasta Nõukogude Liidu konstitutsiooni 12. artiklisse. Piiblit seal muidugi ei mainitud."
+   },
+   {
+    "title": "Väike vahe",
+    "text": "Paulus räägib neist, kes ei taha. Haigete ja nõrkade kohta see lause mõeldud ei olnud."
+   }
+  ],
+  "today": "Tänapäeval kõlab see kõige sagedamini naljana, kui keegi istub lauda enne kartulite koorimist.",
+  "examples": [
+   "Tule koori porgandeid: kes ei tööta, see ei pea ka sööma!",
+   "Loosungi „Kes ei tööta, see ei pea ka sööma” all seisis tühi poelett."
+  ],
+  "quiz": {
+   "question": "Kust mõte pärineb?",
+   "choices": [
+    "„Kalevipojast”",
+    "Pauluse kirjast",
+    "Rooma õigusest"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-karu-nahka",
+  "expression": "Karu nahka enne ei müüda, kui karu käes",
+  "meaning": "Ära arvesta kasuga, mida sul veel pole.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Jahimehed",
+  "hook": "Mida lubasid kaks noormeest kõrtsmikule liiga vara?",
+  "story": [
+   {
+    "title": "Aisopose jälgedes",
+    "text": "La Fontaine’i valmis müüvad kaks sõpra naha enne jahti. Kui karu päriselt tuleb, ronib üks puu otsa ja teine viskub surnut teeseldes maha."
+   },
+   {
+    "title": "Karu sosin",
+    "text": "Karu nuusutab lamajat ja läheb minema. Sõber küsib, mida ta kõrva sosistas. „Et nahka ei tohi müüa enne, kui karu on maas.”"
+   },
+   {
+    "title": "Eesti metsas",
+    "text": "Eestis elab karusid praegugi sadu. Vanasõna pole siin kunagi ainult raamatutarkus olnud."
+   }
+  ],
+  "today": "Tänapäeval hoiatatakse nii seda, kes kulutab preemia ära enne lepingu allkirjastamist.",
+  "examples": [
+   "Lepingut pole veel sõlmitud ja karu nahka enne ei müüda, kui karu käes.",
+   "Ära telli uut autot, karu nahka enne ei müüda, kui karu käes."
+  ],
+  "quiz": {
+   "question": "Kelle valmis müüakse nahka liiga vara?",
+   "choices": [
+    "Krõlovi",
+    "La Fontaine’i",
+    "Kreutzwaldi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-vaga-vesi",
+  "expression": "Vaga vesi, sügav põhi",
+  "meaning": "Vaiksel inimesel võib olla rikas ja ootamatu sisemaailm.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Mida ei maksa vaikse jõekääru juures unustada?",
+  "story": [
+   {
+    "title": "Kärestik ja võrendik",
+    "text": "Madalas kärestikus vesi vuliseb ja vahutab. Sügavas võrendikus on pind sile, kuid põhja ei ulatu keegi."
+   },
+   {
+    "title": "Kiitus või hoiatus",
+    "text": "Vaga tähendab siin vaikset. Üks kiidab nii tagasihoidlikku tarka, teine hoiatab inimese eest, kes oma plaane ei avalda."
+   },
+   {
+    "title": "Kaugelt tulnud",
+    "text": "Rooma ajaloolane Curtius Rufus paneb sama mõtte Baktria vanasõnana kirja: sügavaimad jõed voolavad kõige vaiksemalt."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii kolleegi kohta, kes aasta aega vaikis ja võitis siis luulekonkursi.",
+  "examples": [
+   "Ta räägib vähe, aga vaga vesi, sügav põhi.",
+   "Keegi ei teadnud, et vaikne naaber on malemeister. Vaga vesi, sügav põhi."
+  ],
+  "quiz": {
+   "question": "Mida tähendab siin sõna „vaga”?",
+   "choices": [
+    "Vaikne",
+    "Külm",
+    "Püha"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-korvi-andma",
+  "expression": "Korvi andma",
+  "meaning": "Kosilast või ettepanekut tagasi lükkama.",
+  "level": 1,
+  "theme": "court",
+  "era": "Kosjakombed",
+  "hook": "Mida sai armunud rüütel, keda keegi ei tahtnud?",
+  "story": [
+   {
+    "title": "Korv akna all",
+    "text": "Saksa vanades lugudes tõmmati austaja korviga neiu akna juurde üles. Kui teda ei tahetud, oli korvi põhi nõrk ja kosilane kukkus."
+   },
+   {
+    "title": "Põhjata korv",
+    "text": "Hiljem olevat soovimatule kosilasele saadetud lihtsalt põhjata korv. Vastus oli selge ka ilma ühegi sõnata."
+   },
+   {
+    "title": "Eesti keeles",
+    "text": "Saksa keelest tuli väljend meilegi. Vanas Eestis võis kosilane äraütlemisest aru saada ka sellest, et tema kosjaviina vastu ei võetud."
+   }
+  ],
+  "today": "Tänapäeval saab korvi nii armunu kui ka firma, kelle pakkumine tagasi lükatakse.",
+  "examples": [
+   "Ta kutsus mind tantsima ja ma andsin talle korvi.",
+   "Linn andis arendajale korvi ja park jäi alles."
+  ],
+  "quiz": {
+   "question": "Mis juhtus korviga vanades saksa lugudes?",
+   "choices": [
+    "See uppus",
+    "Selle põhi purunes",
+    "See varastati"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-viies-ratas",
+  "expression": "Viies ratas vankri all",
+  "meaning": "Üleliigne inimene, keda keegi ei vaja.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vankrite aeg",
+  "hook": "Miks ei muuda lisaosa sõitu paremaks?",
+  "story": [
+   {
+    "title": "Neljast piisab",
+    "text": "Neljarattaline vanker liigub siis, kui kõik rattad veerevad. Veel üks ainult lohiseks kaasas ja raskendaks hobuse tööd."
+   },
+   {
+    "title": "Vana võrdlus",
+    "text": "Saksa luules võrreldi üleliigset inimest viienda rattaga juba keskajal. Sama pilti tunneb suur osa Euroopast."
+   },
+   {
+    "title": "Varuratas",
+    "text": "Auto pakiruumis on viies ratas väga teretulnud. Väljendit pole see vahetus siiski kõigutanud."
+   }
+  ],
+  "today": "Tänapäeval tunneb end nii see, kes satub kahe paariga ühte lauda.",
+  "examples": [
+   "Tundsin end nende seltskonnas nagu viies ratas vankri all.",
+   "Uus osakond ei tahtnud olla viies ratas vankri all."
+  ],
+  "quiz": {
+   "question": "Mis on väljendi järgi viies ratas?",
+   "choices": [
+    "Tähtsaim",
+    "Üleliigne",
+    "Kiireim"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kaks-karbest",
+  "expression": "Kahte kärbest ühe hoobiga tabama",
+  "meaning": "Ühe teoga korraga kaks asja ära tegema.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Rahvasuu",
+  "hook": "Kui palju saab ära teha ainsa käeliigutusega?",
+  "story": [
+   {
+    "title": "Rätsep ja kärbsed",
+    "text": "Vendade Grimmide muinasjutus lööb rätsep ühe hoobiga seitse kärbest ja õmbleb selle uhkelt vööle. Meie lepime kahega."
+   },
+   {
+    "title": "Kärbes või jänes",
+    "text": "Inglane tabab ühe kiviga kaht lindu ja venelane laseb ühe pauguga kaks jänest. Eestlane jahib kärbseid nagu sakslanegi."
+   },
+   {
+    "title": "Kokkuhoid",
+    "text": "Väljend kiidab nutikust, mis hoiab aega ja vaeva kokku."
+   }
+  ],
+  "today": "Tänapäeval tabab kaks kärbest see, kes sõidab tööle rattaga ja saab trenni samal ajal tehtud.",
+  "examples": [
+   "Tõin lapse koolist ja ostsin leiba, nii tabasin kaht kärbest ühe hoobiga.",
+   "Rongis õppides tabad kahte kärbest ühe hoobiga."
+  ],
+  "quiz": {
+   "question": "Mitu kärbest lõi Grimmide rätsep?",
+   "choices": [
+    "Kaks",
+    "Viis",
+    "Seitse"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-kassi-pole-kodus",
+  "expression": "Kui kassi pole kodus, on hiirtel pidu",
+  "meaning": "Järelevalveta teevad kõik, mida tahavad.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Vanasõna",
+  "hook": "Kes tantsivad köögis, kui valvur on ära?",
+  "story": [
+   {
+    "title": "Majavalvur",
+    "text": "Kass hoidis aidas vilja ja liha hiirte eest. Kui ta õuele läks, tulid urgudest välja need, kes seni vagusi istusid."
+   },
+   {
+    "title": "Rõõmus pilt",
+    "text": "Vanasõna pole hiirte peale kuigi pahane. Peo kirjeldus rõõmustab igaüht, kellel on kunagi olnud range ülemus."
+   },
+   {
+    "title": "Euroopa hiired",
+    "text": "Prantslaste, inglaste ja hollandlaste hiired käituvad täpselt samuti: kassi pole, algab tants."
+   }
+  ],
+  "today": "Tänapäeval sobib see klassile, kust õpetaja hetkeks välja läheb.",
+  "examples": [
+   "Ülemus sõitis puhkusele ja kontor tühjenes lõunaks. Kui kassi pole kodus, on hiirtel pidu.",
+   "Vanemad läksid teatrisse ja lapsed sõid kommid ära: kui kassi pole kodus, on hiirtel pidu."
+  ],
+  "quiz": {
+   "question": "Mida hoidis kass hiirte eest?",
+   "choices": [
+    "Vilja ja liha",
+    "Mett ja vaha",
+    "Villa ja lina"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-linnupiim",
+  "expression": "Ainult linnupiimast on puudu",
+  "meaning": "Kõike on külluses, midagi head pole puudu.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Antiik",
+  "hook": "Mida ei leidu isegi kõige rikkama peolaualt?",
+  "story": [
+   {
+    "title": "Teatris",
+    "text": "Aristophanese komöödias „Linnud” (414 eKr) lubavad linnud inimestele õnne, rikkust ja koguni lindude piima."
+   },
+   {
+    "title": "Võimatu maiuspala",
+    "text": "Linnud ei lüpsa. Seepärast sai linnupiimast sõna kõige haruldasema hõrgutise kohta, mida raha eest ei saa."
+   },
+   {
+    "title": "Magusas poes",
+    "text": "20. sajandil tehti linnupiimast siiski kommid ja tort. Nimi lubab ka vahusele täidisele taevalikku maitset."
+   }
+  ],
+  "today": "Tänapäeval kiidetakse nii juubelilauda või hotelli hommikusööki.",
+  "examples": [
+   "Laud oli lookas, ainult linnupiimast oli puudu.",
+   "Vanaema külmkapis on kõike, ainult linnupiimast on puudu."
+  ],
+  "quiz": {
+   "question": "Millises komöödias linnupiimast räägitakse?",
+   "choices": [
+    "„Pilved”",
+    "„Linnud”",
+    "„Konnad”"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-eestlase-toit",
+  "expression": "Eestlase lemmiktoit on teine eestlane",
+  "meaning": "Muigega meie kadedusest ja vastastikusest nokkimisest.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "20. sajand",
+  "hook": "Mida naljatavad eestlased iseenda kohta kõige sagedamini?",
+  "story": [
+   {
+    "title": "Eneseiroonia",
+    "text": "Lause pärit on teadmata, kuid seda tsiteeritakse ajalehtedes ja koosolekutel nagu vanasõna. Eestlane räägib seda alati teistest eestlastest."
+   },
+   {
+    "title": "Kadedus naabri vastu",
+    "text": "Jutt käib kadedusest, mis lööb välja siis, kui naabril läheb hästi. Andrese ja Pearu tülid Tammsaare „Tões ja õiguses” on sellest tuttav näide."
+   },
+   {
+    "title": "Laulupeol teisiti",
+    "text": "Samad inimesed seisavad iga viie aasta järel lauluväljakul õlg õla kõrval. Nali on naljakas ka seepärast, et see pole kogu tõde."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii, kui kommentaarid mõne eduka kaasmaalase kohta mürgiseks lähevad.",
+  "examples": [
+   "Lugesin kommentaare ja ohkasin: eestlase lemmiktoit on teine eestlane.",
+   "Kaks koori vaidlesid lava pärast. Eestlase lemmiktoit on teine eestlane."
+  ],
+  "quiz": {
+   "question": "Millisest tundest nali räägib?",
+   "choices": [
+    "Hirmust",
+    "Kadedusest",
+    "Igatsusest"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kes-teisele-auku",
+  "expression": "Kes teisele auku kaevab, see ise sisse kukub",
+  "meaning": "Kes teisele kurja kavandab, saab ise kannatada.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vana Testament",
+  "hook": "Kelle jaoks oli lõks lõpuks parajalt sügav?",
+  "story": [
+   {
+    "title": "Õpetussõnad",
+    "text": "Õpetussõnade raamatus seisab, et kes kaevab augu, langeb ise sellesse, ja kes veeretab kivi, selle peale veereb see tagasi."
+   },
+   {
+    "title": "Jahimehe auk",
+    "text": "Suurt looma püüti kaetud auguga. Kui kaevaja koha unustas või pimedas eksis, oli ta omaenda saak."
+   },
+   {
+    "title": "Haamani võllas",
+    "text": "Piibli Estri raamatus laseb Haaman püstitada võlla vaenlasele ja puuakse ise selle otsa. Lugu on vanasõna mõttega täpselt sama."
+   }
+  ],
+  "today": "Tänapäeval sobib see intrigandile, kelle enda kirjad avalikuks tulevad.",
+  "examples": [
+   "Ta levitas kuulujutte ja kaotas ise koha: kes teisele auku kaevab, see ise sisse kukub.",
+   "Ära riku tema mainet, sest kes teisele auku kaevab, see ise sisse kukub."
+  ],
+  "quiz": {
+   "question": "Millises raamatus vanasõna mõte on kirjas?",
+   "choices": [
+    "Õpetussõnades",
+    "„Iliases”",
+    "Koraanis"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-tao-rauda",
+  "expression": "Tao rauda, kuni see on kuum",
+  "meaning": "Kasuta soodsat hetke kohe ära.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Sepikoda",
+  "hook": "Miks ei saanud sepp töö ajal juttu ajada?",
+  "story": [
+   {
+    "title": "Paar hetke",
+    "text": "Ääsist võetud raud hõõgub ja annab haamrile järele. Mõne aja pärast tumeneb see ja tuleb uuesti tulle panna."
+   },
+   {
+    "title": "Külasepp",
+    "text": "Sepikoda oli küla tähtis koht, kuid tuleohu pärast ehitati see teistest majadest eemale. Sealt tulid hobuserauad, noad ja adraterad."
+   },
+   {
+    "title": "Ajatu nõu",
+    "text": "Sama vanasõna on tuttav peaaegu igas Euroopa keeles, sest sepatöö käis kõikjal ühtmoodi."
+   }
+  ],
+  "today": "Tänapäeval kehtib see enampakkumisel, läbirääkimistel ja siis, kui laps lubab ise tuba koristada.",
+  "examples": [
+   "Kliendid on huvitatud, tao rauda, kuni see on kuum!",
+   "Ta küsis palka juurde kohe pärast edu ja tagus rauda, kuni see oli kuum."
+  ],
+  "quiz": {
+   "question": "Kus rauda kuumutati?",
+   "choices": [
+    "Rehes",
+    "Ääsil",
+    "Aidas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-koik-pole-kuld",
+  "expression": "Kõik pole kuld, mis hiilgab",
+  "meaning": "Välimus võib petta.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Keskaeg",
+  "hook": "Mida leidsid kullaotsijad, kes rõõmustasid liiga vara?",
+  "story": [
+   {
+    "title": "Kassikuld",
+    "text": "Püriit läigib kollaselt ja on paljusid petnud. Eesti keeles kutsutakse sellist petlikku läiget kassikullaks."
+   },
+   {
+    "title": "Vana hoiatus",
+    "text": "Keskaja ladina luules öeldi, et kõike, mis kullana särab, ei maksa kullaks pidada."
+   },
+   {
+    "title": "Shakespeare’i laegas",
+    "text": "„Veneetsia kaupmehes” avab kosilane kuldse laeka ja leiab sealt pealuu koos kirjaga, mis algab sama vanasõnaga."
+   }
+  ],
+  "today": "Tänapäeval meenutatakse seda liiga soodsa pakkumise ja liiga täiusliku profiilipildi juures.",
+  "examples": [
+   "Korter oli kena, kuid seinad hallitasid: kõik pole kuld, mis hiilgab.",
+   "Filtriga pilt on ilus, aga kõik pole kuld, mis hiilgab."
+  ],
+  "quiz": {
+   "question": "Mis mineraal petab kullaotsijat?",
+   "choices": [
+    "Püriit",
+    "Kvarts",
+    "Graniit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-parem-varblane",
+  "expression": "Parem varblane peos kui tuvi katusel",
+  "meaning": "Väike kindel asi on parem kui suur ebakindel.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Kumb lind on rohkem väärt, kas väike või suur?",
+  "story": [
+   {
+    "title": "Peotäis linnuliha",
+    "text": "Vaene inimene sõi ka väikseid linde. Varblasest sai napi suutäie, aga tuvi katusel ei andnud midagi."
+   },
+   {
+    "title": "Linnuvahetus",
+    "text": "Inglasel on üks lind peos ja kaks põõsas. Venelane peab peos tihast ja vaatab taevas kurge."
+   },
+   {
+    "title": "Teine arvamus",
+    "text": "Kes ainult varblastega lepib, ei saa kunagi tuvi. Seepärast vaieldakse selle vanasõnaga peaaegu sama palju, kui seda kasutatakse."
+   }
+  ],
+  "today": "Tänapäeval arutletakse nii kindla palga ja oma ettevõtte vahel valides.",
+  "examples": [
+   "Võtsin pakutud koha vastu, sest parem varblane peos kui tuvi katusel.",
+   "Parem varblane peos kui tuvi katusel, mõtles ta ja müüs aktsiad maha."
+  ],
+  "quiz": {
+   "question": "Mis lindu vaatab taevas venelane?",
+   "choices": [
+    "Kotkast",
+    "Kurge",
+    "Luike"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kus-suitsu",
+  "expression": "Kus suitsu, seal tuld",
+  "meaning": "Kuulujutul on enamasti mingi põhjus.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vanasõna",
+  "hook": "Mis reetis metsas peitupugenud inimesed?",
+  "story": [
+   {
+    "title": "Märk kaugelt",
+    "text": "Suits tõuseb puulatvadest kõrgemale ja paistab kilomeetrite taha. Kes seda nägi, teadis, et keegi on läheduses."
+   },
+   {
+    "title": "Suitsutare maal",
+    "text": "Vanas rehielamus polnud korstnat ja suits läks välja uksest. Suitsu ja tule seos oli igal õhtul silma all."
+   },
+   {
+    "title": "Ettevaatust",
+    "text": "Vanasõna on hea uurija, aga halb kohtunik. Mõnikord ajab suitsu lihtsalt see, kellele meeldib segadus."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii pärast kolmandat ühesugust kuulujuttu.",
+  "examples": [
+   "Minister eitab kõike, aga kus suitsu, seal tuld.",
+   "Räägitakse, et tehas suletakse. Kus suitsu, seal tuld."
+  ],
+  "quiz": {
+   "question": "Mis vanas rehielamus puudus?",
+   "choices": [
+    "Kolle",
+    "Uks",
+    "Korsten"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-ei-liha-ega-kala",
+  "expression": "Ei liha ega kala",
+  "meaning": "Ebamäärane, ilma kindla iseloomu või seisukohata.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Paastuajad",
+  "hook": "Mida ei osanud kokk ühegi roa alla kirjutada?",
+  "story": [
+   {
+    "title": "Kaks lauda",
+    "text": "Kristlik paast jagas toidud kaheks. Liha oli keelatud, kala lubatud, nii et igal suutäiel oli oma kindel koht."
+   },
+   {
+    "title": "Kolmas võimalus",
+    "text": "Mis polnud kumbki, jäi kahe laua vahele. Usupuhastuse ajal on nii iseloomustatud ka kõhklejaid, kes ei asunud kummagi kiriku poolele."
+   },
+   {
+    "title": "Isegi maitse",
+    "text": "Väljend kirjeldab hästi ka lahjat suppi. Midagi nagu oleks, aga nimetada ei oska."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii kompromissi, filmi või kõne kohta, mis kedagi ei puuduta.",
+  "examples": [
+   "Uus seadus ei ole liha ega kala.",
+   "Lõpplahendus oli ei liha ega kala, kõik kehitasid õlgu."
+  ],
+  "quiz": {
+   "question": "Mis oli paastu ajal lubatud?",
+   "choices": [
+    "Kala",
+    "Sealiha",
+    "Vorst"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-seitsmes-taevas",
+  "expression": "Seitsmendas taevas olema",
+  "meaning": "Ülimalt õnnelik olema.",
+  "level": 1,
+  "theme": "church",
+  "era": "Antiikaja taevas",
+  "hook": "Kui kõrgele viib suur rõõm?",
+  "story": [
+   {
+    "title": "Taevasfäärid",
+    "text": "Vanas maailmapildis ümbritsesid Maad läbipaistvad sfäärid. Kuul, Päikesel ja viiel tuntud planeedil oli igaühel oma, kokku seitse."
+   },
+   {
+    "title": "Kõige ülemine",
+    "text": "Juudi ja islami pärimuses on samuti seitse taevast. Kõige kõrgemal, Jumalale kõige lähemal, on seitsmes."
+   },
+   {
+    "title": "Vikerkaare arv",
+    "text": "Seitse oli paljudele rahvastele täiuslik arv: seitse päeva, seitse imet, seitse tarka."
+   }
+  ],
+  "today": "Tänapäeval on seitsmendas taevas värsked vanemad, armunud ja olümpiavõitjad.",
+  "examples": [
+   "Kui kiri ülikoolist tuli, oli ta seitsmendas taevas.",
+   "Vanaisa on lapselapse sünnist saadik seitsmendas taevas."
+  ],
+  "quiz": {
+   "question": "Mitu sfääri oli Kuul, Päikesel ja planeetidel kokku?",
+   "choices": [
+    "Viis",
+    "Seitse",
+    "Üheksa"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-nool-heinakuhjas",
+  "expression": "Nõela heinakuhjast otsima",
+  "meaning": "Midagi peaaegu leidmatut otsima.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Heinamaa",
+  "hook": "Miks oli väike terav ese talus nii suur kaotus?",
+  "story": [
+   {
+    "title": "Kallis nõel",
+    "text": "Metallist nõel oli kunagi kallis ja seda hoiti nõelakojas. Heinte sees näeb see välja nagu üks kõrs tuhandete hulgas."
+   },
+   {
+    "title": "Tõestatud lootusetus",
+    "text": "Vanem ladinakeelne versioon räägib nõelast heinakoormas või heintes. Seda leidub juba keskaja lõpu kirjutistes."
+   },
+   {
+    "title": "Magnet aitab",
+    "text": "Tänapäeval oleks otsing magnetiga üsna lihtne. Väljendile pole see leiutis midagi teinud."
+   }
+  ],
+  "today": "Tänapäeval otsib nõela heinakuhjast see, kes püüab leida üht kirja kümne tuhande hulgast.",
+  "examples": [
+   "Kadunud kõrvarõngast rannast otsida on nagu nõela heinakuhjast otsida.",
+   "Odava üürikorteri leidmine on nagu nõela heinakuhjast otsimine."
+  ],
+  "quiz": {
+   "question": "Mis teeks nõela leidmise lihtsamaks?",
+   "choices": [
+    "Reha",
+    "Magnet",
+    "Latern"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-katt-tulle",
+  "expression": "Kätt tulle panema",
+  "meaning": "Kellegi eest kindlalt vastutama.",
+  "level": 2,
+  "theme": "court",
+  "era": "Jumalakohus",
+  "hook": "Kuidas tõestas kahtlusalune keskajal, et ta räägib tõtt?",
+  "story": [
+   {
+    "title": "Tuleproov",
+    "text": "Keskajal pidi kahtlusalune mõnikord kandma hõõguvat rauda. Kui haav paari päeva pärast ilusti paranes, loeti ta süütuks."
+   },
+   {
+    "title": "Mucius Scaevola",
+    "text": "Rooma ajaloolane Livius räägib Gaius Muciusest, kes pistis vaenlase kuninga ees parema käe tulle, et näidata oma kartmatust."
+   },
+   {
+    "title": "Ainult sõnades",
+    "text": "Tänapäeva inimene lubab käe tulle panna sõbra aususe nimel. Keegi õnneks tõestust ei nõua."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii soovituskirjas ja kohtusaali ukse taga.",
+  "examples": [
+   "Tema aususe eest panen käe tulle.",
+   "Ma ei paneks selle arvutuse eest kätt tulle."
+  ],
+  "quiz": {
+   "question": "Mida pidi kahtlusalune tuleproovil kandma?",
+   "choices": [
+    "Kuuma kivi",
+    "Hõõguvat rauda",
+    "Põlevat küünalt"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-samas-paadis",
+  "expression": "Samas paadis istuma",
+  "meaning": "Ühises olukorras olema ja ühist saatust jagama.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Antiik",
+  "hook": "Miks ei saa keegi tormis naabri hädast eemale jääda?",
+  "story": [
+   {
+    "title": "Ühine põhi",
+    "text": "Kui ühe istuja all on auk, vajuvad kõik. Tormis pole paadis võõraid muresid."
+   },
+   {
+    "title": "Cicero kirjas",
+    "text": "Rooma riigimees Cicero kirjutab ühes kirjas samuti ühisest laevast, kus sõitjate saatus on sama."
+   },
+   {
+    "title": "Rannaküla tarkus",
+    "text": "Rannaküla mehed teadsid seda ilma ladina keeletagi. Merel hoiti kokku ka naabriga, kellega kodus tülitseti."
+   }
+  ],
+  "today": "Tänapäeval meenutavad seda juhid kriisi ajal, vahel ka need, kelle enda paat on palju suurem.",
+  "examples": [
+   "Me istume kõik samas paadis, nii et lõpetame tüli.",
+   "Üürnikud mõistsid, et istuvad majaomanikuga samas paadis."
+  ],
+  "quiz": {
+   "question": "Kes kirjutas ühisest laevast oma kirjas?",
+   "choices": [
+    "Cicero",
+    "Aisopos",
+    "Seneca"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-ukskord-algab-aega",
+  "expression": "Aga ükskord algab aega",
+  "meaning": "Lootus, et kord saabub parem ja vabam aeg.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Rahvuseepos",
+  "hook": "Millise lootusega lõpeb „Kalevipoeg”?",
+  "story": [
+   {
+    "title": "Põrguväravas",
+    "text": "Eepose lõpus istub Kalevipoeg hobuse seljas põrgu väravas ja valvab Vanapaganat. Käsi on tal kinni kaljus."
+   },
+   {
+    "title": "Viimased read",
+    "text": "„Aga ükskord algab aega, kus kõik piirud kahel otsal lausa lähvad lõkendama,” kirjutab Kreutzwald. Tuli vabastab käe ja Kalev jõuab koju, et tuua oma lastele õnne."
+   },
+   {
+    "title": "Rahva lootus",
+    "text": "Eepos ilmus aastatel 1857–1861 õpetatud väljaandena ja 1862 rahvaraamatuna. Ärkamisajal loeti lõppu kui lubadust kogu rahvale."
+   }
+  ],
+  "today": "Tänapäeval tsiteeritakse seda rida pidukõnes ja pika ootuse järel ka naljaga pooleks.",
+  "examples": [
+   "Rongiliiklus taastub kevadel. Aga ükskord algab aega!",
+   "„Aga ükskord algab aega,” ütles kõneleja ja saal teadis, kuidas read edasi lähevad."
+  ],
+  "quiz": {
+   "question": "Kuhu jääb Kalevipoeg eepose lõpus valvama?",
+   "choices": [
+    "Tallinna linnusesse",
+    "Põrgu väravasse",
+    "Peipsi kaldale"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-tee-tood",
+  "expression": "Tee tööd ja näe vaeva, siis tuleb ka armastus",
+  "meaning": "Kõik hea, ka armastus, sünnib pika pingutuse järel.",
+  "level": 2,
+  "theme": "farm",
+  "era": "„Tõde ja õigus”",
+  "hook": "Mida vastas isa pojale, kes tundis, et kodutalus on midagi puudu?",
+  "story": [
+   {
+    "title": "Vargamäe",
+    "text": "A. H. Tammsaare „Tões ja õiguses” rajab Andres soisele Vargamäele talu. Ta teeb seda ränga tööga ja nõuab sama kõigilt teistelt."
+   },
+   {
+    "title": "Pikk vaidlus",
+    "text": "Lause käib läbi isa ja poja jutust. Poeg vastab talle kibedalt, et tööd on tehtud ja vaeva nähtud, aga armastust pole tulnud."
+   },
+   {
+    "title": "Pooleks tsiteeritud",
+    "text": "Pidukõnes jäetakse poja vastus sageli ära ja lause kõlab nagu lihtne õpetus. Romaanis on see valus küsimus."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii talgutel ja remonditolmus, tihti kergelt muiates.",
+  "examples": [
+   "Kartulimaa ääres lohutas ta mind: tee tööd ja näe vaeva, siis tuleb ka armastus.",
+   "Tee tööd ja näe vaeva, siis tuleb ka armastus, seisis köögis rätiku peal."
+  ],
+  "quiz": {
+   "question": "Mis on Andrese talu nimi?",
+   "choices": [
+    "Vargamäe",
+    "Paunvere",
+    "Kõrboja"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-kaed-puhtaks",
+  "expression": "Käsi puhtaks pesema",
+  "meaning": "Oma vastutusest lahti ütlema.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. sajand",
+  "hook": "Kes küsis enne tähtsat kohtuotsust vett?",
+  "story": [
+   {
+    "title": "Maavalitseja",
+    "text": "Matteuse evangeeliumis näeb Rooma maavalitseja Pontius Pilatus, et rahvahulk nõuab Jeesuse surma ja rahutus kasvab."
+   },
+   {
+    "title": "Vesi ja sõnad",
+    "text": "Ta võttis vett, pesi rahva ees käsi ja ütles, et on selle verest süüta. Seejärel andis ta Jeesuse siiski risti lüüa."
+   },
+   {
+    "title": "Žest, mis süüdistab",
+    "text": "Käte pesemine pidi näitama puhtust. Lugeja silmis sai sellest argpükslikkuse märk."
+   }
+  ],
+  "today": "Tänapäeval peseb käsi puhtaks juht, kes ajab läbikukkumise alluvate kaela.",
+  "examples": [
+   "Kui projekt läbi kukkus, pesi juhatus käed puhtaks.",
+   "Sa kirjutasid ka alla, ära nüüd käsi puhtaks pese."
+  ],
+  "quiz": {
+   "question": "Kes pesi evangeeliumis käsi?",
+   "choices": [
+    "Herodes",
+    "Pontius Pilatus",
+    "Kaifas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-patuoinas",
+  "expression": "Patuoinaks tegema",
+  "meaning": "Süütut inimest teiste süüs süüdistama.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vana Testament",
+  "hook": "Kelle seljas läks kogu rahva süü kõrbesse?",
+  "story": [
+   {
+    "title": "Kaks sikku",
+    "text": "Moosese kolmandas raamatus toodi lepituspäeval preestri ette kaks sikku. Üks ohverdati, teine jäi ellu."
+   },
+   {
+    "title": "Koorem pähe",
+    "text": "Ülempreester pani käed sikule pähe ja tunnistas selle kohal rahva patud. Siis viidi loom kõrbesse ja lasti lahti."
+   },
+   {
+    "title": "Oinas või sikk",
+    "text": "Eesti keeles sai sikust oinas. Süüd polnud kummalgi."
+   }
+  ],
+  "today": "Tänapäeval on patuoinas treener, praktikant või see, kes parasjagu puudub.",
+  "examples": [
+   "Meeskond kaotas ja treenerist tehti patuoinas.",
+   "Ära tee mind patuoinaks, otsustasime ju koos."
+  ],
+  "quiz": {
+   "question": "Kuhu viidi patte kandev loom?",
+   "choices": [
+    "Kõrbesse",
+    "Templisse",
+    "Mere äärde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-uskmatu-toomas",
+  "expression": "Uskmatu Toomas",
+  "meaning": "Inimene, kes ei usu enne, kui on ise näinud.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. sajand",
+  "hook": "Kes tahtis imet sõrmega katsuda?",
+  "story": [
+   {
+    "title": "Puuduja",
+    "text": "Johannese evangeeliumi järgi ei olnud Toomast teiste jüngritega, kui ülestõusnud Jeesus neile ilmus. Kuuldud juttu ta ei uskunud."
+   },
+   {
+    "title": "Tingimus",
+    "text": "Ta ütles, et ei usu, enne kui näeb naelte jälgi ja saab panna käe Jeesuse küljesse. Kaheksa päeva pärast kutsus Jeesus teda seda tegema."
+   },
+   {
+    "title": "Caravaggio lõuend",
+    "text": "Itaalia maalija Caravaggio kujutas hetke nii, et sõrm on tõepoolest haavas. Pildilt on raske pilku ära pöörata."
+   }
+  ],
+  "today": "Tänapäeval kutsutakse nii sõpra, kes nõuab igale loole fotot või linki.",
+  "examples": [
+   "Uskmatu Toomas nagu sa oled, vaata siis ise järele!",
+   "Ta oli uskmatu Toomas ja kontrollis kõik arvud üle."
+  ],
+  "quiz": {
+   "question": "Kes maalis Tooma ja Jeesuse kohtumise?",
+   "choices": [
+    "Rembrandt",
+    "Dürer",
+    "Caravaggio"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-kadunud-poeg",
+  "expression": "Kadunud poeg",
+  "meaning": "Inimene, kes pärast eksimusi koju või omade juurde naaseb.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. sajand",
+  "hook": "Kelle auks tapeti nuumvasikas?",
+  "story": [
+   {
+    "title": "Pärandus",
+    "text": "Luuka evangeeliumis küsib noorem poeg oma päranduse kätte ja raiskab selle võõral maal. Näljahäda ajal karjatab ta sigu."
+   },
+   {
+    "title": "Isa jookseb vastu",
+    "text": "Poeg läheb koju ja tahab paluda sulase kohta. Isa näeb teda juba kaugelt, jookseb vastu ja käsib teha peo."
+   },
+   {
+    "title": "Vanem vend",
+    "text": "Kodus tööd rüganud vend solvub. Isa selgitab talle, miks tuleb rõõmustada: vend oli kadunud ja on leitud."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii naeratades ka selle kohta, kes ilmub pärast aastaid klassikokkutulekule.",
+  "examples": [
+   "Kadunud poeg jõudis jõuludeks koju ja ema keetis kohe kohvi.",
+   "Endine mängija naasis klubisse nagu kadunud poeg."
+  ],
+  "quiz": {
+   "question": "Keda karjatas poeg võõral maal?",
+   "choices": [
+    "Lambaid",
+    "Kitsi",
+    "Sigu"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-hiiobi-sonum",
+  "expression": "Hiiobi sõnum",
+  "meaning": "Väga halb uudis.",
+  "level": 2,
+  "theme": "church",
+  "era": "Vana Testament",
+  "hook": "Kelle ukse taha tuli ühel päeval neli käskjalga järjest?",
+  "story": [
+   {
+    "title": "Õnnelik mees",
+    "text": "Hiiob oli jõukas ja jumalakartlik. Tal oli seitse poega, kolm tütart ja tuhandeid loomi."
+   },
+   {
+    "title": "Neli käskjalga",
+    "text": "Üks käskjalg polnud veel lõpetanud, kui saabus järgmine. Härjad röövitud, lambad põlenud, kaamelid viidud ja lapsed maja rusude all."
+   },
+   {
+    "title": "Miks?",
+    "text": "Hiiobi raamat küsib, miks kannatab õiglane inimene. Kerget vastust see lugejale ei anna."
+   }
+  ],
+  "today": "Tänapäeval toob Hiiobi sõnumi arst, pank või ilmateade enne pulmi.",
+  "examples": [
+   "Kirjas oli Hiiobi sõnum: tehas pannakse kinni.",
+   "Keegi ei tahtnud olla see, kes Hiiobi sõnumi edasi annab."
+  ],
+  "quiz": {
+   "question": "Mitu käskjalga Hiiobi juurde jõudis?",
+   "choices": [
+    "Kaks",
+    "Neli",
+    "Seitse"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-parlid-sigade-ette",
+  "expression": "Pärleid sigade ette heitma",
+  "meaning": "Väärtuslikku pakkuma neile, kes seda ei hinda.",
+  "level": 1,
+  "theme": "church",
+  "era": "Mäejutlus",
+  "hook": "Kellele ei maksa ehteid näidata?",
+  "story": [
+   {
+    "title": "Mäejutlus",
+    "text": "Matteuse evangeeliumis hoiatab Jeesus, et püha ei tohi anda koertele ega heita pärleid sigade ette, sest need tallavad kõik jalge alla."
+   },
+   {
+    "title": "Kallid pärlid",
+    "text": "Antiikajal maksid pärlid terve varanduse. Siga polnud juutide jaoks puhas loom, nii et vastuolu oli võimalikult suur."
+   },
+   {
+    "title": "Bruegeli maal",
+    "text": "Flaami maalija Pieter Bruegel vanem pani 1559. aastal ühele pildile kümneid vanasõnu. Roosid heidetakse seal samuti sigade ette."
+   }
+  ],
+  "today": "Tänapäeval ohkab nii esineja, kelle publik telefoni vahib.",
+  "examples": [
+   "Lugeda neile luuletusi oli nagu pärleid sigade ette heita.",
+   "Ära heida pärleid sigade ette, nad ei kuula sind."
+  ],
+  "quiz": {
+   "question": "Kust väljend pärineb?",
+   "choices": [
+    "Mäejutlusest",
+    "„Iliasest”",
+    "Laulude raamatust"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-huudja-haal",
+  "expression": "Hüüdja hääl kõrbes",
+  "meaning": "Hoiatus või üleskutse, mida keegi kuulda ei võta.",
+  "level": 2,
+  "theme": "church",
+  "era": "Piibel",
+  "hook": "Kes kõneles tühjuses ja leidis lõpuks siiski kuulajad?",
+  "story": [
+   {
+    "title": "Prohvet Jesaja",
+    "text": "Jesaja raamatus kuulutab hääl, et kõrbes tuleb valmistada Issandale teed. Algtekstis võib sõna „kõrbes” kuuluda just tee juurde."
+   },
+   {
+    "title": "Ristija Johannes",
+    "text": "Evangeeliumid näevad selles hääles Ristija Johannest, kes jutlustas Jordani ääres kõrbes ning sõi rohutirtse ja metsmett."
+   },
+   {
+    "title": "Tähendus muutus",
+    "text": "Johannest tuldi hulgakaupa kuulama. Hilisem keelepruuk mõtleb aga häält, millele vastab ainult liiv."
+   }
+  ],
+  "today": "Tänapäeval räägitakse nii teadlastest, kelle hoiatusi aastaid ei kuulatud.",
+  "examples": [
+   "Tema hoiatused kõlasid nagu hüüdja hääl kõrbes.",
+   "Kümme aastat oli ta hüüdja hääl kõrbes, siis tuli üleujutus."
+  ],
+  "quiz": {
+   "question": "Mida sõi Ristija Johannes?",
+   "choices": [
+    "Leiba ja kala",
+    "Rohutirtse ja mett",
+    "Viigimarju"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-juuda-suudlus",
+  "expression": "Juuda suudlus",
+  "meaning": "Reetmine sõpruse varjus.",
+  "level": 2,
+  "theme": "church",
+  "era": "1. sajand",
+  "hook": "Milline õrn märk näitas sõduritele, keda kinni võtta?",
+  "story": [
+   {
+    "title": "Kokkulepitud märk",
+    "text": "Matteuse evangeeliumis lubab Juudas ülempreestritele, et see, keda ta suudleb, ongi õige mees. Tasuks sai ta kolmkümmend hõbeseeklit."
+   },
+   {
+    "title": "Öö aias",
+    "text": "Öösel astus ta Ketsemani aias Jeesuse juurde, tervitas teda ja andis suud. Tavaline õpetaja tervitus muutus vahistamise märguandeks."
+   },
+   {
+    "title": "Giotto fresko",
+    "text": "Padovas maalis Giotto stseeni 14. sajandi alguses. Kaks nägu on lähestikku ja nende ümber turritavad tõrvikud ja odad."
+   }
+  ],
+  "today": "Tänapäeval räägitakse nii kolleegist, kes kiidab silma ees ja kaebab selja taga.",
+  "examples": [
+   "Tema õnnitlus osutus Juuda suudluseks.",
+   "Avalik kallistus kahe poliitiku vahel oli tõeline Juuda suudlus."
+  ],
+  "quiz": {
+   "question": "Kui palju maksti Juudasele?",
+   "choices": [
+    "Kümme kuldmünti",
+    "Sada denaari",
+    "Kolmkümmend hõbeseeklit"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-paabeli-segadus",
+  "expression": "Paabeli segadus",
+  "meaning": "Suur segadus, eriti paljude keelte või arvamuste tõttu.",
+  "level": 2,
+  "theme": "church",
+  "era": "Vana Testament",
+  "hook": "Miks jäi maailma kõrgeim torn pooleli?",
+  "story": [
+   {
+    "title": "Üks keel",
+    "text": "Moosese esimeses raamatus räägivad kõik inimesed üht keelt. Nad otsustavad ehitada linna ja torni, mille tipp ulatub taevasse."
+   },
+   {
+    "title": "Segatud keeled",
+    "text": "Jumal segab nende keeled ja töömehed ei mõista enam üksteist. Ehitus jääb seisma ja rahvas hajub üle maa."
+   },
+   {
+    "title": "Päris torn",
+    "text": "Paabel on Babüloni piiblinimi. Seal seisis hiiglaslik astmiktempel Etemenanki, mis võis loole eeskujuks olla."
+   }
+  ],
+  "today": "Tänapäeval valitseb Paabeli segadus rahvusvahelises lennujaamas ja rühmavestluses.",
+  "examples": [
+   "Koosolekul räägiti viies keeles ja tekkis täielik Paabeli segadus.",
+   "Uued juhendid tekitasid kontoris Paabeli segaduse."
+  ],
+  "quiz": {
+   "question": "Mis linna piiblinimi on Paabel?",
+   "choices": [
+    "Babüloni",
+    "Ninive",
+    "Jeruusalemma"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-kuldvasikas",
+  "expression": "Kuldvasikat kummardama",
+  "meaning": "Raha ja rikkust kõigest muust kõrgemaks pidama.",
+  "level": 2,
+  "theme": "church",
+  "era": "Vana Testament",
+  "hook": "Mida tegi rahvas kõrvarõngastest, kui juht liiga kauaks mäele jäi?",
+  "story": [
+   {
+    "title": "Mäe all",
+    "text": "Mooses viibis Siinai mäel nelikümmend päeva. Rahvas kaotas kannatuse ja nõudis endale nähtavat jumalat."
+   },
+   {
+    "title": "Sulatatud ehted",
+    "text": "Aaron kogus kokku kuldsed kõrvarõngad ja valas neist vasika. Selle ümber söödi, joodi ja tantsiti."
+   },
+   {
+    "title": "Purustatud lauad",
+    "text": "Kui Mooses tagasi tuli ja tantsu nägi, viskas ta käsulauad maha katki. Vasika põletas ta ära ja jahvatas pulbriks."
+   }
+  ],
+  "today": "Tänapäeval räägitakse nii börsihullusest ja luksuskaupade järjekordadest.",
+  "examples": [
+   "Raamat pilkab seltskonda, kes kummardab kuldvasikat.",
+   "Kuldvasikat kummardades unustati, milleks raha üldse vaja oli."
+  ],
+  "quiz": {
+   "question": "Millest kuldvasikas valati?",
+   "choices": [
+    "Müntidest",
+    "Ehetest",
+    "Karikatest"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-hunt-lambanahas",
+  "expression": "Hunt lambanahas",
+  "meaning": "Ohtlik inimene, kes näib leebe ja heatahtlik.",
+  "level": 1,
+  "theme": "church",
+  "era": "Mäejutlus",
+  "hook": "Kes hiilis karja hulka võõras kasukas?",
+  "story": [
+   {
+    "title": "Valeprohvetid",
+    "text": "Matteuse evangeeliumis käsib Jeesus hoiduda valeprohvetitest, kes tulevad lambarõivais, aga seespidi on röövellikud hundid."
+   },
+   {
+    "title": "Viljast tuntakse",
+    "text": "Samas antakse ka nõu, kuidas neid ära tunda: nende viljast. Vaata tegu, ära kuula ainult juttu."
+   },
+   {
+    "title": "Hilisem valm",
+    "text": "Aisopose nime all räägitakse valmi hundist, kes varjas end lambanahas nii hästi, et karjane tappis ta õhtusöögiks. See versioon on kirja pandud alles keskajal või hiljem."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii lahke petturi kohta, kes helistab vanainimestele.",
+  "examples": [
+   "Viisakas nõustaja osutus hundiks lambanahas.",
+   "Ole ettevaatlik, ta on hunt lambanahas."
+  ],
+  "quiz": {
+   "question": "Mille järgi soovitab evangeelium hunti ära tunda?",
+   "choices": [
+    "Hääle järgi",
+    "Vilja järgi",
+    "Jälgede järgi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kingitud-hobune",
+  "expression": "Kingitud hobuse suhu ei vaadata",
+  "meaning": "Kingituse kallal ei maksa norida.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Hobulaadad",
+  "hook": "Mida ei sobi teha, kui saad kingiks kalli looma?",
+  "story": [
+   {
+    "title": "Hambad räägivad",
+    "text": "Hobuse vanus on näha hammastest, sest need kuluvad ja muudavad aastatega kuju. Laadal avati looma suu enne, kui hinnast räägiti."
+   },
+   {
+    "title": "Kingitus on teine asi",
+    "text": "Kes kontrollib kingitust samamoodi, näitab kinkijale, et arvab temast halba. Viisakas inimene tänab."
+   },
+   {
+    "title": "Kirikuisa Hieronymus",
+    "text": "Juba 4. sajandil nimetas Hieronymus seda ladina keeles tuntud vanasõnaks."
+   }
+  ],
+  "today": "Tänapäeval meenub see siis, kui tädi kingib kolmandat aastat järjest ühesugused sokid.",
+  "examples": [
+   "Vana jalgratas kriuksub, aga kingitud hobuse suhu ei vaadata.",
+   "Võtsin diivani tänuga vastu, sest kingitud hobuse suhu ei vaadata."
+  ],
+  "quiz": {
+   "question": "Mida saab teada hobuse hammastest?",
+   "choices": [
+    "Tõu",
+    "Vanuse",
+    "Kiiruse"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-krokodillipisarad",
+  "expression": "Krokodillipisaraid valama",
+  "meaning": "Kahetsust või kurbust teesklema.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Keskaeg",
+  "hook": "Milline kiskja nutab vana jutu järgi oma saaki süües?",
+  "story": [
+   {
+    "title": "Rändurite jutt",
+    "text": "Keskaja raamatutes räägiti, et krokodill nutab, kui ta inimest sööb. 14. sajandil levitas lugu edasi „John Mandeville’i reisid”."
+   },
+   {
+    "title": "Laval",
+    "text": "Shakespeare’i „Othellos” ütleb mees, et iga naise pisar muutuks maa peal krokodilliks. Nii kinnistus kujund kirjandusse."
+   },
+   {
+    "title": "Mida ütleb teadus",
+    "text": "Krokodillil on pisaranäärmed ja söömise ajal võivad silmad tõesti vahutada. Kurbusega pole sellel midagi pistmist."
+   }
+  ],
+  "today": "Tänapäeval valab krokodillipisaraid firma, kes koondab ja saadab samal ajal kaastundliku kirja.",
+  "examples": [
+   "Ära vala krokodillipisaraid, sa ise tahtsid seda.",
+   "Süüdlane valas kohtus krokodillipisaraid."
+  ],
+  "quiz": {
+   "question": "Millises näidendis räägitakse krokodillipisaratest?",
+   "choices": [
+    "„Othellos”",
+    "„Hamletis”",
+    "„Faustis”"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-karuteene",
+  "expression": "Karuteenet osutama",
+  "meaning": "Hea tahtega hoopis kahju tegema.",
+  "level": 1,
+  "theme": "stage",
+  "era": "1678",
+  "hook": "Kuidas aitas karu oma sõbrast ühe kärbse eemale?",
+  "story": [
+   {
+    "title": "Valm",
+    "text": "Prantsuse kirjaniku La Fontaine’i valmis on aednikul sõbraks karu. Kui mees magab, ajab karu temast kärbseid eemale."
+   },
+   {
+    "title": "Kivi",
+    "text": "Üks kärbes istub visalt ninale. Karu viskab seda suure kiviga, tabab täpselt ning tapab nii kärbse kui ka sõbra."
+   },
+   {
+    "title": "Õpetus",
+    "text": "Miski pole ohtlikum kui rumal sõber, lõpetab La Fontaine, tark vaenlane oleks parem. Lugu ise on pärit Idamaadelt."
+   }
+  ],
+  "today": "Tänapäeval osutab karuteene vanem, kes teeb lapse eest kõik kodutööd ära.",
+  "examples": [
+   "Sa osutasid talle karuteene, kui tema vead kinni mätsisid.",
+   "Liigne kiitus võib algajale karuteeneks osutuda."
+  ],
+  "quiz": {
+   "question": "Millega karu kärbest lõi?",
+   "choices": [
+    "Käpaga",
+    "Kiviga",
+    "Oksaga"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-kuldne-kesktee",
+  "expression": "Kuldne kesktee",
+  "meaning": "Mõistlik mõõt kahe äärmuse vahel.",
+  "level": 2,
+  "theme": "court",
+  "era": "Antiik",
+  "hook": "Kus kõndis Rooma luuletaja, kes kartis nii torme kui ka karisid?",
+  "story": [
+   {
+    "title": "Horatius",
+    "text": "1. sajandil eKr kirjutas Horatius sellest, kes armastab kuldset keskmikku: ta ei ela lagunenud onnis ega kadestatavas lossis."
+   },
+   {
+    "title": "Laev merel",
+    "text": "Luuletus algab merel. Ära trügi alati avamerele, aga ära tormi kartuses ka liiga kalda ligi hoia, õpetab ta sõpra."
+   },
+   {
+    "title": "Aristotelese voorus",
+    "text": "Kolm sajandit varem kirjeldas Aristoteles voorust kui keskkohta. Julgus asub arguse ja hulljulguse vahel."
+   }
+  ],
+  "today": "Tänapäeval otsitakse kuldset keskteed eelarves, kasvatuses ja soola lisamisel.",
+  "examples": [
+   "Range ja leebe kasvatuse vahel leidsid nad kuldse kesktee.",
+   "Töös ja puhkuses tasub otsida kuldset keskteed."
+  ],
+  "quiz": {
+   "question": "Kes kirjutas luuletuse kuldsest keskmikust?",
+   "choices": [
+    "Vergilius",
+    "Horatius",
+    "Ovidius"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-damoklese-mook",
+  "expression": "Damoklese mõõk",
+  "meaning": "Pidevalt pea kohal rippuv oht.",
+  "level": 2,
+  "theme": "court",
+  "era": "4. sajand eKr",
+  "hook": "Mis rikkus ühe õukondlase uhke õhtusöögi?",
+  "story": [
+   {
+    "title": "Kade õukondlane",
+    "text": "Damokles kiitis Sürakuusa türanni Dionysiose õnne. Valitseja pakkus talle võimalust olla üks õhtu tema asemel."
+   },
+   {
+    "title": "Hobusejõhv",
+    "text": "Pidulauas nägi Damokles enda pea kohal teravat mõõka, mida hoidis üksainus hobusejõhv. Toit ei maitsenud enam ja ta palus luba lahkuda."
+   },
+   {
+    "title": "Cicero jutustab",
+    "text": "Lugu on meieni jõudnud Cicero kaudu. Tema tahtis öelda, et kes elab hirmus, ei saa olla õnnelik."
+   }
+  ],
+  "today": "Tänapäeval ripub Damoklese mõõk selle kohal, kes ootab koondamisteadet või analüüsi vastust.",
+  "examples": [
+   "Võlg rippus pere kohal nagu Damoklese mõõk.",
+   "Koondamine on töötajate jaoks Damoklese mõõk."
+  ],
+  "quiz": {
+   "question": "Mis mõõka hoidis?",
+   "choices": [
+    "Hobusejõhv",
+    "Raudkett",
+    "Kuldniit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-achilleuse-kand",
+  "expression": "Achilleuse kand",
+  "meaning": "Tugeva inimese või asja ainus nõrk koht.",
+  "level": 1,
+  "theme": "war",
+  "era": "Kreeka müüt",
+  "hook": "Miks jäi võitmatu sõdalase kehal üks koht kaitseta?",
+  "story": [
+   {
+    "title": "Styxi vesi",
+    "text": "Merejumalanna Thetis kastis oma poja Achilleuse allilmajõkke Styxi, et teha ta haavamatuks. Kand jäi ema pihku ja vesi seda ei puutunud."
+   },
+   {
+    "title": "Parise nool",
+    "text": "Trooja sõjas tabas Parise nool teda just sinna. Apollon olevat noolt juhtinud."
+   },
+   {
+    "title": "Hilisem lisandus",
+    "text": "Homeros haavamatust kannast ei räägi. Selles kujus on lugu teada Rooma ajast, näiteks luuletaja Statiuselt."
+   }
+  ],
+  "today": "Tänapäeval nimetatakse nii iga suure plaani nõrka lüli, anatoomias aga kannakõõlust.",
+  "examples": [
+   "Meeskonna Achilleuse kand on kaitse.",
+   "Matemaatika oli tema Achilleuse kand."
+  ],
+  "quiz": {
+   "question": "Millisest kohast hoidis Thetis poega?",
+   "choices": [
+    "Käest",
+    "Kannast",
+    "Juustest"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-trooja-hobune",
+  "expression": "Trooja hobune",
+  "meaning": "Kingitus või abi, mille sees on peidus oht.",
+  "level": 1,
+  "theme": "war",
+  "era": "Kreeka müüt",
+  "hook": "Mida tõmbasid linlased rõõmuga väravast sisse?",
+  "story": [
+   {
+    "title": "Kümme aastat",
+    "text": "Kreeklased piirasid Troojat kümme aastat ega saanud linna kätte. Siis soovitas Odysseus kavalust."
+   },
+   {
+    "title": "Puust loom",
+    "text": "Laevad purjetasid näiliselt minema ja rannale jäi suur puust hobune. Troojalased vedasid selle linna ja öösel ronisid sõdurid kõhust välja."
+   },
+   {
+    "title": "Vergiliuse hoiatus",
+    "text": "„Aeneises” hoiatab preester Laokoon, et ta kardab kreeklasi ka siis, kui need kingitusi toovad. Teda ei kuulatud."
+   }
+  ],
+  "today": "Tänapäeval on Trooja hobune ka arvutiprogramm, mis näib kasulik ja avab kurjategijale tagaukse.",
+  "examples": [
+   "Tasuta programm oli Trooja hobune ja varastas paroolid.",
+   "Vastased nägid lisapunktis Trooja hobust."
+  ],
+  "quiz": {
+   "question": "Kelle kavalus see oli?",
+   "choices": [
+    "Odysseuse",
+    "Achilleuse",
+    "Parise"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-gordioni-solm",
+  "expression": "Gordioni sõlme läbi raiuma",
+  "meaning": "Keerulist asja ühe julge liigutusega lahendama.",
+  "level": 3,
+  "theme": "war",
+  "era": "333 eKr",
+  "hook": "Kuidas avada sidet, mille otsi pole näha?",
+  "story": [
+   {
+    "title": "Vana vanker",
+    "text": "Früügia linnas Gordionis seisis vanker, mille ike oli kinni seotud keerulise sõlmega. Ennustuse järgi pidi selle avajast saama Aasia valitseja."
+   },
+   {
+    "title": "Aleksander Suur",
+    "text": "Aastal 333 eKr jõudis linna noor Makedoonia kuningas. Tuntuima loo järgi võttis ta mõõga ja raius sõlme läbi."
+   },
+   {
+    "title": "Teine versioon",
+    "text": "Aristobulose jutu järgi tõmbas Aleksander hoopis välja pulga, mis sõlme koos hoidis. Mõõk on lihtsalt parem jutt."
+   }
+  ],
+  "today": "Tänapäeval raiub Gordioni sõlme see, kes lõpetab kümme aastat kestnud vaidluse ühe otsusega.",
+  "examples": [
+   "Uus direktor raius Gordioni sõlme läbi ja müüs hoone maha.",
+   "Kohus raius selle Gordioni sõlme lõpuks läbi."
+  ],
+  "quiz": {
+   "question": "Kelleks pidi sõlme avaja saama?",
+   "choices": [
+    "Früügia preestriks",
+    "Aasia valitsejaks",
+    "Ateena kohtunikuks"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-sisyphose-too",
+  "expression": "Sisyphose töö",
+  "meaning": "Lõputu ja tulemuseta töö.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Kreeka müüt",
+  "hook": "Miks ei jõudnud üks kaval kuningas kunagi mäetippu?",
+  "story": [
+   {
+    "title": "Surma petja",
+    "text": "Korintose kuningas Sisyphos pettis jumalaid ja aheldas ühe loo järgi isegi Surma. Karistus tuli vastav."
+   },
+   {
+    "title": "Kivi",
+    "text": "Allilmas pidi ta veeretama rasket kivi mäest üles. Tipu lähedal veeres see iga kord alla tagasi."
+   },
+   {
+    "title": "Camus",
+    "text": "1942. aastal kirjutas Albert Camus Sisyphosest essee. Selle lõpus palub ta meil kujutleda Sisyphost õnnelikuna."
+   }
+  ],
+  "today": "Tänapäeval nimetatakse nii tuisus lume rookimist ja väikelaste toa koristamist.",
+  "examples": [
+   "Lehtede riisumine tormi ajal on Sisyphose töö.",
+   "Andmebaasi parandamine osutus Sisyphose tööks."
+  ],
+  "quiz": {
+   "question": "Millisena palub Camus Sisyphost kujutleda?",
+   "choices": [
+    "Väsinuna",
+    "Vihasena",
+    "Õnnelikuna"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-pyrrhose-voit",
+  "expression": "Pyrrhose võit",
+  "meaning": "Võit, mille hind on liiga suur.",
+  "level": 3,
+  "theme": "war",
+  "era": "279 eKr",
+  "hook": "Milline võitja ehmus omaenda võidust?",
+  "story": [
+   {
+    "title": "Kuningas kreeklaste maalt",
+    "text": "Epeirose valitseja Pyrrhos läks 280. aastal eKr Itaaliasse roomlaste vastu. Tal olid kaasas ka sõjaelevandid."
+   },
+   {
+    "title": "Asculum",
+    "text": "Aasta hiljem võitis ta Asculumi lahingu, kuid kaotas suure osa parimatest meestest. Plutarchose järgi ütles ta, et veel üks selline võit, ja me oleme hukas."
+   },
+   {
+    "title": "Pikk mälu",
+    "text": "Rooma sai kogu aeg uusi sõdureid juurde, Pyrrhos oli kodust kaugel. Mõne aasta pärast läks ta koju tagasi."
+   }
+  ],
+  "today": "Tänapäeval räägitakse nii kohtuasjast, mille kulud ületavad saadud summa.",
+  "examples": [
+   "Streik lõppes Pyrrhose võiduga, sest ettevõte läks pankrotti.",
+   "See oli Pyrrhose võit: matš käes, aga kolm mängijat vigastatud."
+  ],
+  "quiz": {
+   "question": "Mis loomad olid Pyrrhosel kaasas?",
+   "choices": [
+    "Elevandid",
+    "Kaamelid",
+    "Lõvid"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-pandora-laegas",
+  "expression": "Pandora laegast avama",
+  "meaning": "Tegema midagi, millest saab alguse terve rida hädasid.",
+  "level": 2,
+  "theme": "court",
+  "era": "Kreeka müüt",
+  "hook": "Mis jäi põhja, kui kõik muu oli välja lennanud?",
+  "story": [
+   {
+    "title": "Zeusi kättemaks",
+    "text": "Prometheus varastas inimestele tule. Karistuseks lasid jumalad valmistada kauni Pandora ja saatsid ta inimeste juurde."
+   },
+   {
+    "title": "Kaas lahti",
+    "text": "Pandora avas anuma ning vaev ja haigused lendasid maailma laiali. Ainult lootus jäi serva alla kinni."
+   },
+   {
+    "title": "Laegas oli savinõu",
+    "text": "Hesiodos kirjutas suurest savinõust. Laekaks sai see 16. sajandil, kui Erasmus Rotterdamist nimetas seda ladina keeles karbiks."
+   }
+  ],
+  "today": "Tänapäeval räägitakse nii uutest tehnoloogiatest ja perekonna vanadest saladustest.",
+  "examples": [
+   "Ühe küsimusega avas ajakirjanik Pandora laeka.",
+   "Ära hakka pärandusest rääkima, see on Pandora laegas."
+  ],
+  "quiz": {
+   "question": "Mis anumasse alles jäi?",
+   "choices": [
+    "Tarkus",
+    "Lootus",
+    "Armastus"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-augeiase-tallid",
+  "expression": "Augeiase talle puhastama",
+  "meaning": "Kaua kogunenud mustust või korralagedust likvideerima.",
+  "level": 3,
+  "theme": "farm",
+  "era": "Kreeka müüt",
+  "hook": "Kuidas sai üks päev läbi kolmekümne aasta sõnnik?",
+  "story": [
+   {
+    "title": "Tuhanded härjad",
+    "text": "Elise kuningas Augeias pidas tohutut karja, mille talle polnud kolmkümmend aastat puhastatud. Heraklesele anti selleks üks päev."
+   },
+   {
+    "title": "Kaks jõge",
+    "text": "Herakles juhtis tallidest läbi Alpheiose ja Peneiose jõe. Vesi tegi töö ära ja kangelane ei määrinud käsigi."
+   },
+   {
+    "title": "Palgata töö",
+    "text": "Kuningas keeldus lubatud tasu maksmast. Hiljem tuli Herakles tagasi ja võttis talt võimu."
+   }
+  ],
+  "today": "Tänapäeval puhastab Augeiase talle uus juht, kes leiab eest aastatepikkuse segaduse.",
+  "examples": [
+   "Uus raamatupidaja pidi puhastama tõelisi Augeiase talle.",
+   "Garaaži koristamine oli nagu Augeiase tallide puhastamine."
+  ],
+  "quiz": {
+   "question": "Mille abil Herakles tallid puhastas?",
+   "choices": [
+    "Hobuste",
+    "Tuule",
+    "Jõgede"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-ariadne-long",
+  "expression": "Ariadne lõng",
+  "meaning": "Juhtmõte, mis aitab keerulisest olukorrast välja.",
+  "level": 3,
+  "theme": "court",
+  "era": "Kreeka müüt",
+  "hook": "Mis tõi kangelase pimedatest käikudest tagasi valguse kätte?",
+  "story": [
+   {
+    "title": "Labürint",
+    "text": "Kreeta kuninga Minose labürindis elas Minotauros, pooleldi inimene, pooleldi härg. Ateena pidi talle noori ohvriks saatma."
+   },
+   {
+    "title": "Lõngakera",
+    "text": "Kuningatütar Ariadne armus Theseusse ja andis talle lõngakera. Kangelane kinnitas otsa ukse külge, tappis koletise ja leidis tee tagasi."
+   },
+   {
+    "title": "Kurb järg",
+    "text": "Theseus jättis Ariadne Naxose saarele maha. Seal leidis ta endale jumaliku kaasa, veinijumal Dionysose."
+   }
+  ],
+  "today": "Tänapäeval nimetatakse nii head sisukorda, mälestust või nõu, mis aitab segaduses suunda hoida.",
+  "examples": [
+   "Vanaisa päevik oli Ariadne lõng, mis viis mind suguvõsa looni.",
+   "Selles seaduste rägastikus on vaja Ariadne lõnga."
+  ],
+  "quiz": {
+   "question": "Kes elas labürindis?",
+   "choices": [
+    "Minotauros",
+    "Medusa",
+    "Kerberos"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-scylla-charybdis",
+  "expression": "Scylla ja Charybdise vahel",
+  "meaning": "Kahe võrdselt suure ohu vahel.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Homerose „Odüsseia”",
+  "hook": "Kumb on hullem, kas kuue peaga koletis või merekeeris?",
+  "story": [
+   {
+    "title": "Kitsas väin",
+    "text": "„Odüsseias” peab Odysseus läbima väina. Ühel kaljul varitseb kuue peaga Scylla, teisel pool neelab Charybdis merevett."
+   },
+   {
+    "title": "Valik",
+    "text": "Nõid Kirke soovitab hoida Scylla poole: parem kaotada kuus meest kui terve laev. Nii ka läheb."
+   },
+   {
+    "title": "Messina",
+    "text": "Hiljem hakati koletisi otsima Messina väinast Itaalia ja Sitsiilia vahel. Seal on tõepoolest tugevad hoovused ja keerised."
+   }
+  ],
+  "today": "Tänapäeval on selles väinas valitsus, kes peab valima võla ja maksutõusu vahel.",
+  "examples": [
+   "Ettevõte purjetas Scylla ja Charybdise vahel: kas koondada või laenata.",
+   "Tundsin end nagu Scylla ja Charybdise vahel ja vaikisin."
+  ],
+  "quiz": {
+   "question": "Kelle nõu järgi Odysseus tegutses?",
+   "choices": [
+    "Kirke",
+    "Penelope",
+    "Athena"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-rubico",
+  "expression": "Rubicot ületama",
+  "meaning": "Tegema otsustavat sammu, millest tagasiteed pole.",
+  "level": 3,
+  "theme": "war",
+  "era": "49 eKr",
+  "hook": "Miks võis väikese jõe ületamine alustada sõda?",
+  "story": [
+   {
+    "title": "Keelatud piir",
+    "text": "Rubico oli väike jõgi Itaalia põhjaosas. Väejuht ei tohtinud üle selle oma sõjaväega Itaaliasse tulla."
+   },
+   {
+    "title": "Liisk on langenud",
+    "text": "Jaanuaris 49 eKr läks Julius Caesar leegioniga üle jõe. Suetoniuse järgi ütles ta: „Liisk on langenud.”"
+   },
+   {
+    "title": "Kodusõda",
+    "text": "Algas sõda Pompeiuse vastu ja lõppes Caesari võiduga. Rooma vabariik enam endisel kujul ei taastunud."
+   }
+  ],
+  "today": "Tänapäeval ületab Rubico see, kes esitab lahkumisavalduse või avaldab salajased kirjad.",
+  "examples": [
+   "Lepingule alla kirjutades ületas ta Rubico.",
+   "Parlament ületas Rubico ja kuulutas välja iseseisvuse."
+  ],
+  "quiz": {
+   "question": "Mida ütles Caesar Suetoniuse järgi?",
+   "choices": [
+    "„Tulin, nägin, võitsin”",
+    "„Liisk on langenud”",
+    "„Ka sina, mu poeg?”"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-canossa",
+  "expression": "Canossasse minema",
+  "meaning": "Alandlikult andeks paluma ja vastasele järele andma.",
+  "level": 3,
+  "theme": "church",
+  "era": "1077",
+  "hook": "Kes seisis talvel kolm päeva lossivärava taga?",
+  "story": [
+   {
+    "title": "Kuningas ja paavst",
+    "text": "Saksa kuningas Heinrich IV tülitses paavst Gregorius VII-ga selle üle, kes tohib piiskoppe ametisse seada. Paavst pani ta kirikuvande alla."
+   },
+   {
+    "title": "Lumes",
+    "text": "1077. aasta jaanuaris tuli Heinrich Canossa lossi juurde Itaalias. Kroonikate järgi ootas ta kolm päeva paljajalu patukahetseja rüüs."
+   },
+   {
+    "title": "Bismarck",
+    "text": "1872. aastal ütles kantsler Bismarck riigipäeval: „Canossasse me ei lähe.” Sellest ajast tunneb väljendit kogu Euroopa."
+   }
+  ],
+  "today": "Tänapäeval läheb Canossasse poliitik, kes palub andestust endiselt partnerilt.",
+  "examples": [
+   "Pärast skandaali pidi juht Canossasse minema.",
+   "Ta oli liiga uhke, et Canossasse minna."
+  ],
+  "quiz": {
+   "question": "Kes ütles, et Canossasse ei minda?",
+   "choices": [
+    "Napoleon",
+    "Luther",
+    "Bismarck"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-luigelaul",
+  "expression": "Luigelaul",
+  "meaning": "Kunstniku või tegija viimane suur töö.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Antiik",
+  "hook": "Kes laulab vana uskumuse järgi kõige kaunimalt enne surma?",
+  "story": [
+   {
+    "title": "Sokratese seletus",
+    "text": "Platoni „Phaidonis” ütleb Sokrates, et luiged laulavad enne surma rõõmust, sest nad lähevad oma jumala Apolloni juurde."
+   },
+   {
+    "title": "Luik ja teadus",
+    "text": "Meie kühmnokk-luik on üsna vaikne, aga laululuik trompetab valjusti. Surma eel ilusamat laulu pole siiski kinnitatud."
+   },
+   {
+    "title": "Schubert",
+    "text": "Pärast Franz Schuberti surma andis kirjastaja tema viimased laulud välja pealkirjaga „Luigelaul”."
+   }
+  ],
+  "today": "Tänapäeval nimetatakse nii viimast filmi, rolli või hooaega.",
+  "examples": [
+   "See roll jäi suure näitleja luigelauluks.",
+   "Romaan osutus kirjaniku luigelauluks."
+  ],
+  "quiz": {
+   "question": "Kelle viimased laulud ilmusid pealkirjaga „Luigelaul”?",
+   "choices": [
+    "Mozarti",
+    "Schuberti",
+    "Tobiase"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-loviosa",
+  "expression": "Lõviosa saama",
+  "meaning": "Kõige suuremat osa endale saama.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Aisopose valm",
+  "hook": "Kuidas jagas saaki see, kellel olid kõige teravamad hambad?",
+  "story": [
+   {
+    "title": "Ühine jaht",
+    "text": "Aisopose valmis käivad lõvi ja teised loomad koos jahil. Saak jagatakse osadeks ja lõvi hakkab neid ükshaaval endale nõudma."
+   },
+   {
+    "title": "Osa osa järel",
+    "text": "Esimese saab ta kuningana, teise tugevamana ja kolmanda ühe jahilisena. Neljandat ärgu keegi puudutagugi."
+   },
+   {
+    "title": "Rooma õiguses",
+    "text": "Juristid nimetavad lõvilepinguks tänini kokkulepet, kus üks saab kogu kasu ja teine kannab kahju."
+   }
+  ],
+  "today": "Tänapäeval tähendab lõviosa lihtsalt suurimat osa, olgu eelarvest või koogist.",
+  "examples": [
+   "Lõviosa rahast läks hoone kütmiseks.",
+   "Lõviosa tööst tegi ära tema üksi."
+  ],
+  "quiz": {
+   "question": "Kui palju saaki sai lõvi valmis?",
+   "choices": [
+    "Pool",
+    "Veerandi",
+    "Kõik"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "et-hapud-viinamarjad",
+  "expression": "Hapud viinamarjad",
+  "meaning": "Kättesaamatu asja halvustamine, et pettumust varjata.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Aisopose valm",
+  "hook": "Mida ütles rebane, kes ei ulatunud kobarani?",
+  "story": [
+   {
+    "title": "Rebane hüppab",
+    "text": "Aisopose valmis näeb näljane rebane kõrgel rippuvaid marju. Ta hüppab, aga ei ulatu."
+   },
+   {
+    "title": "Vabandus",
+    "text": "Minnes ütleb ta, et marjad on nagunii toored. Nii jääb uhkus alles, kuigi kõht on tühi."
+   },
+   {
+    "title": "Psühholoogid nõus",
+    "text": "20. sajandil kirjeldas Leon Festinger, kuidas me muudame oma hinnanguid, et sisemist vastuolu leevendada. Rebane tegi sedasama."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii inimese kohta, kes kritiseerib tööd, mida ta ise ei saanud.",
+  "examples": [
+   "Ta laidab auhinda, aga need on hapud viinamarjad.",
+   "Hapud viinamarjad, mõtlesin ma, kui ta minu reisi maha tegi."
+  ],
+  "quiz": {
+   "question": "Milline loom marjadeni ei ulatunud?",
+   "choices": [
+    "Karu",
+    "Rebane",
+    "Siil"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-loorberitele",
+  "expression": "Loorberitele puhkama jääma",
+  "meaning": "Varasema eduga rahulduma ja enam mitte pingutama.",
+  "level": 1,
+  "theme": "court",
+  "era": "Antiik",
+  "hook": "Miks on võidupärg halb padi?",
+  "story": [
+   {
+    "title": "Apolloni puu",
+    "text": "Loorber oli jumal Apolloni püha puu. Delfis peetud Pythia mängudel sai võitja loorberipärja."
+   },
+   {
+    "title": "Rooma triumf",
+    "text": "Triumfirongkäigus kandis loorberit ka võidukas väejuht. Pärg meenutas suurt tegu, kuid närtsis nagu iga teine oks."
+   },
+   {
+    "title": "Puhkus venib",
+    "text": "Algul võis loorberitel puhkamine tähendada ka ausalt ära teenitud rahu. Hiljem sai sellest etteheide."
+   }
+  ],
+  "today": "Tänapäeval hoiatatakse nii meistrit, kelle konkurendid harjutavad hommikust õhtuni.",
+  "examples": [
+   "Pärast esimest edukat raamatut ei jäänud ta loorberitele puhkama.",
+   "Võitsite mullu, aga ärge jääge loorberitele puhkama!"
+  ],
+  "quiz": {
+   "question": "Kelle püha puu oli loorber?",
+   "choices": [
+    "Zeusi",
+    "Apolloni",
+    "Poseidoni"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "et-leiba-ja-tsirkust",
+  "expression": "Leiba ja tsirkust",
+  "meaning": "Odav viis rahvast rahul hoida: toit ja meelelahutus.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Rooma keisririik",
+  "hook": "Mida jagasid keisrid, et linnarahvas ei nuriseks?",
+  "story": [
+   {
+    "title": "Juvenalis",
+    "text": "Rooma satiirik Juvenalis kurtis 2. sajandi alguses, et rahvas, kes kunagi valis väejuhte, soovib nüüd ainult kaht asja: leiba ja tsirkust."
+   },
+   {
+    "title": "Vili",
+    "text": "Rooma vaesemad kodanikud said riigilt tasuta vilja. Hiljem jagati juba küpsetatud leiba."
+   },
+   {
+    "title": "Võidusõit",
+    "text": "Tsirkus tähendas siin hobukaarikute võidusõitu. Suurimale rajale, Circus Maximusele, mahtus üle saja tuhande vaataja."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii suurürituse kohta, mis tuleb kahtlaselt täpselt enne valimisi.",
+  "examples": [
+   "Linn lubas ilutulestikku ja tasuta suppi: leiba ja tsirkust.",
+   "Leiba ja tsirkust ei jätku kauaks, kui koole pole."
+  ],
+  "quiz": {
+   "question": "Mida tähendas tsirkus Juvenalise ajal?",
+   "choices": [
+    "Kaarikute võidusõitu",
+    "Klounide etendust",
+    "Teatrit"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "et-tuuleveskitega",
+  "expression": "Tuuleveskitega võitlema",
+  "meaning": "Väljamõeldud vaenlase vastu võitlema või lootusetut võitlust pidama.",
+  "level": 2,
+  "theme": "stage",
+  "era": "1605",
+  "hook": "Keda ründas rüütel, kes oli liiga palju romaane lugenud?",
+  "story": [
+   {
+    "title": "Hiiglased",
+    "text": "Miguel de Cervantese „Don Quijote” esimene osa ilmus 1605. aastal. Peategelane näeb väljal kolmekümmet või neljakümmet hiiglast."
+   },
+   {
+    "title": "Tiivad",
+    "text": "Kannupoiss Sancho Panza ütleb, et need on veskid. Rüütel kihutab ikkagi odaga peale ja tiib paiskab ta koos hobusega maha."
+   },
+   {
+    "title": "Naeruväärne ja üllas",
+    "text": "Osa lugejaid naerab, teised näevad meest, kes ei loobu ideaalist. Saaremaa Angla tuulikute juures on hea selle üle järele mõelda."
+   }
+  ],
+  "today": "Tänapäeval öeldakse nii inimese kohta, kes vaidleb asjadega, mida pole olemas.",
+  "examples": [
+   "Vaielda tundmatutega internetis on nagu tuuleveskitega võidelda.",
+   "Ta võitles bürokraatia vastu nagu tuuleveskitega, aga võitis."
+  ],
+  "quiz": {
+   "question": "Kes hoiatas Don Quijotet?",
+   "choices": [
+    "Dulcinea",
+    "Sancho Panza",
+    "Rocinante"
+   ],
+   "answer": 1
+  }
+ }
+]

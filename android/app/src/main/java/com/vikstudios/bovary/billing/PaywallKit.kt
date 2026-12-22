@@ -113,6 +113,10 @@ fun ChunkyButton(
     shadow: Color = Palette.blueDark,
     text: Color = Color.White,
     enabled: Boolean = true,
+    /** Off where the action fires a haptic of its own. */
+    haptic: Boolean = true,
+    /** An icon or a wheel, before the title. */
+    leading: (@Composable () -> Unit)? = null,
     onClick: () -> Unit,
 ) {
     val interaction = remember { MutableInteractionSource() }
@@ -122,20 +126,22 @@ fun ChunkyButton(
     Box(
         modifier
             .fillMaxWidth()
+            // Around the lip too, which a layer of the button's own size would cut.
+            .graphicsLayer { this.alpha = alpha }
             .padding(bottom = 5.dp)
             .height(58.dp)
-            .graphicsLayer { this.alpha = alpha }
             .clickable(interaction, indication = null, enabled = enabled, role = Role.Button) {
-                Haptics.tap()
+                if (haptic) Haptics.tap()
                 onClick()
             },
     ) {
         Box(Modifier.matchParentSize().offset(y = 5.dp).clip(CircleShape).background(shadow))
-        Box(Modifier.matchParentSize().offset(y = sink).clip(CircleShape).background(fill),
-            contentAlignment = Alignment.Center) {
+        Row(Modifier.matchParentSize().offset(y = sink).clip(CircleShape).background(fill).padding(horizontal = 18.dp),
+            Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
+            leading?.invoke()
             BasicText(title, style = sans(19, FontWeight.Bold).copy(color = text, textAlign = TextAlign.Center),
                 maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 13.sp, maxFontSize = 19.sp),
-                modifier = Modifier.padding(horizontal = 18.dp))
+                modifier = Modifier.weight(1f, fill = false))
         }
     }
 }

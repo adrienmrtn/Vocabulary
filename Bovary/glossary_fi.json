@@ -65,7 +65,8 @@
  },
  {
   "terms": [
-   "päivänkorentoja"
+   "päivänkorentoja",
+   "päivänkorennot"
   ],
   "title": "Päivänkorento",
   "text": "Pieni hentosiipinen hyönteinen, jolla on pitkät pyrstösukaset. Toukat elävät vedessä, mutta aikuinen elää vain tunteja tai muutaman päivän."
@@ -455,7 +456,8 @@
  },
  {
   "terms": [
-   "Aristoteles"
+   "Aristoteles",
+   "Aristoteleen"
   ],
   "title": "Aristoteles",
   "text": "Kreikkalainen filosofi (384–322 eaa.), Platonin oppilas ja Aleksanteri Suuren opettaja. Hän kirjoitti kaikesta, logiikasta kaloihin."
@@ -520,7 +522,8 @@
  },
  {
   "terms": [
-   "Lukianos"
+   "Lukianos",
+   "Lukianoksen"
   ],
   "title": "Lukianos",
   "text": "Kreikaksi kirjoittanut pilkkakirjailija 100-luvulta, syntynyt nykyisen Turkin itäosassa. Hän kertoi muun muassa matkasta Kuuhun."
@@ -851,7 +854,8 @@
  },
  {
   "terms": [
-   "pappilan"
+   "pappilan",
+   "Pappilassa"
   ],
   "title": "Pappila",
   "text": "Papin virkatalo maatiloineen. Se oli pitäjän suurimpia taloja, ja sen mailla asui usein torppareita."
@@ -938,7 +942,9 @@
  {
   "terms": [
    "talvisodan",
-   "Talvisota"
+   "Talvisota",
+   "Talvisodan",
+   "Talvisodassa"
   ],
   "title": "Talvisota",
   "text": "Sota Suomen ja Neuvostoliiton välillä 30.11.1939–13.3.1940. Suomi säilyi itsenäisenä mutta menetti noin kymmenesosan alueestaan."
@@ -967,7 +973,8 @@
  {
   "terms": [
    "kalevalamitassa",
-   "kalevalamitan"
+   "kalevalamitan",
+   "Kalevalamittaiset"
   ],
   "title": "Kalevalamitta",
   "text": "Vanha suomalainen runomitta: säkeessä on tavallisesti kahdeksan tavua, sanat alkavat usein samalla äänteellä ja asia sanotaan toiseen kertaan eri sanoin."
@@ -1251,5 +1258,2482 @@
    "span_km": 1300,
    "label": "Karjala"
   }
+ },
+ {
+  "terms": [
+   "itämerensuomalaiseen",
+   "itämerensuomalainen",
+   "itämerensuomalaista"
+  ],
+  "title": "Itämerensuomalaiset kielet",
+  "text": "Suomen lähimmät sukukielet Itämeren ympärillä: muun muassa viro, karjala, vepsä, vatja, inkeroinen ja liivi. Viimeinen liiviä äidinkielenään puhunut kuoli vuonna 2013 Kanadassa."
+ },
+ {
+  "terms": [
+   "Kantasuomessa"
+  ],
+  "title": "Kantasuomi",
+  "text": "Kieli, josta suomi, viro ja niiden lähisukulaiset ovat kehittyneet. Siitä ei ole säilynyt riviäkään tekstiä: tutkijat ovat päätelleet sen sanat vertaamalla nykykieliä toisiinsa."
+ },
+ {
+  "terms": [
+   "germaanisesta",
+   "Germaanisissa",
+   "germaanisena",
+   "germaanisten",
+   "germaaninen",
+   "germaanista",
+   "germaanisia",
+   "germaaniset"
+  ],
+  "title": "Germaaniset kielet",
+  "text": "Kieliryhmä, johon kuuluvat muun muassa ruotsi, saksa ja englanti. Suomi lainasi germaaneilta sanoja jo yli kaksituhatta vuotta sitten, ja osa niistä on suomessa säilynyt vanhassa asussaan."
+ },
+ {
+  "terms": [
+   "balttilaiseksi",
+   "balttilaisesta",
+   "balttilaisista",
+   "balttilaisena",
+   "balttilaiseen",
+   "balttilainen"
+  ],
+  "title": "Balttilaiset kielet",
+  "text": "Liettua, latvia ja jo sammuneet sukulaiset, kuten muinaispreussi. Suomeen on lainattu balttilaisilta yli sata sanaa, muun muassa hammas, heinä ja lohi."
+ },
+ {
+  "terms": [
+   "karjalassa",
+   "karjalasta",
+   "karjalan"
+  ],
+  "title": "Karjalan kieli",
+  "text": "Suomen lähin sukukieli, jota puhutaan Venäjän Karjalassa ja Suomessa. Vanhin tunnettu itämerensuomalainen teksti, tuohelle piirretty loitsu 1200-luvulta, on lähellä karjalaa."
+ },
+ {
+  "terms": [
+   "virossa",
+   "viroksi",
+   "Virossa",
+   "viron"
+  ],
+  "title": "Viron kieli",
+  "text": "Suomen sukukieli, jota puhuu noin miljoona ihmistä. Tutun näköiset sanat voivat pettää: viron hallitus tarkoittaa hometta ja raamat mitä tahansa kirjaa."
+ },
+ {
+  "terms": [
+   "vatjassa"
+  ],
+  "title": "Vatja",
+  "text": "Inkerissä, Suomenlahden etelärannalla, puhuttu itämerensuomalainen kieli. Se on melkein kadonnut: viimeisiä puhujia on vain muutama."
+ },
+ {
+  "terms": [
+   "inkeroisessa",
+   "inkeroisesta"
+  ],
+  "title": "Inkeroinen",
+  "text": "Inkerinmaan pieni itämerensuomalainen kieli, lähellä karjalaa ja suomea. Puhujia on enää hyvin vähän, mutta inkeroisilta kerättiin aikoinaan runsaasti vanhoja kansanrunoja."
+ },
+ {
+  "terms": [
+   "vepsässä"
+  ],
+  "title": "Vepsä",
+  "text": "Itämerensuomalainen kieli, jota puhutaan Äänisen ja Laatokan välisillä seuduilla Venäjällä. Vepsäläisten arvellaan esiintyvän jo tuhat vuotta vanhoissa kronikoissa."
+ },
+ {
+  "terms": [
+   "lyydissä"
+  ],
+  "title": "Lyydi",
+  "text": "Pieni kieli Venäjän Karjalassa, karjalan ja vepsän välissä. Osa tutkijoista pitää sitä karjalan murteena, osa omana kielenään."
+ },
+ {
+  "terms": [
+   "mordvassa",
+   "mordvasta",
+   "mordvan"
+  ],
+  "title": "Mordva",
+  "text": "Suomen kaukaisempi sukukieli Volgan mutkassa Venäjällä. Mordvaa on oikeastaan kaksi kieltä, ersä ja mokša, joiden puhujat eivät helposti ymmärrä toisiaan."
+ },
+ {
+  "terms": [
+   "saamelainen",
+   "saamesta",
+   "saamessa",
+   "saamen"
+  ],
+  "title": "Saamen kielet",
+  "text": "Suomen sukukieliä, joita puhutaan Norjassa, Ruotsissa, Suomessa ja Kuolan niemimaalla. Kieliä on yhdeksän, ja kolmea niistä puhutaan Suomessa: pohjois-, inarin- ja koltansaamea.",
+  "map": {
+   "lat": 69.0,
+   "lon": 26.0,
+   "radius_km": 350,
+   "span_km": 1500,
+   "label": "Saamen kielet"
+  }
+ },
+ {
+  "terms": [
+   "marista"
+  ],
+  "title": "Mari",
+  "text": "Volgan mutkassa puhuttu suomen etäsukukieli, vanhalta nimeltään tšeremissi. Moni mari on säilyttänyt esi-isiensä uskon ja kokoontuu yhä rukoilemaan pyhiin lehtoihin."
+ },
+ {
+  "terms": [
+   "astevaihtelusta",
+   "astevaihteluksi"
+  ],
+  "title": "Astevaihtelu",
+  "text": "Suomen konsonanttien tapa heiketä taivutuksessa: katu, kadun; tupa, tuvan; kukka, kukan. Suomea oppiva törmää siihen lähes joka lauseessa, äidinkielinen puhuja tuskin huomaa sitä."
+ },
+ {
+  "terms": [
+   "vokaalisointu"
+  ],
+  "title": "Vokaalisointu",
+  "text": "Suomen sääntö, jonka vuoksi a, o ja u eivät viihdy samassa sanassa ä:n, ö:n ja y:n kanssa. Siksi sanotaan talossa mutta kylässä. Sama ilmiö tunnetaan unkarissa ja turkissa."
+ },
+ {
+  "terms": [
+   "diftongilla"
+  ],
+  "title": "Diftongi",
+  "text": "Kahden eri vokaalin liitto samassa tavussa, kuten sanoissa tie, yö ja koira. Sana tulee kreikasta ja tarkoittaa kahta ääntä. Suomessa diftongeja on poikkeuksellisen paljon, lähes parikymmentä."
+ },
+ {
+  "terms": [
+   "uudissana"
+  ],
+  "title": "Uudissana",
+  "text": "Tietoisesti sepitetty sana. 1800-luvulla suomeen tehtiin niitä tuhansittain, jotta kielellä voisi puhua tieteestä ja valtiosta: silloin syntyivät muun muassa tiede, taide ja sähkö."
+ },
+ {
+  "terms": [
+   "uralilainen"
+  ],
+  "title": "Uralilaiset kielet",
+  "text": "Kielikunta, johon kuuluvat suomi, viro, saame, unkari ja monta pientä kieltä Venäjällä. Sillä ei ole tunnettua sukulaisuutta ruotsiin, saksaan tai venäjään."
+ },
+ {
+  "terms": [
+   "suomalais-ugrilaiseen",
+   "suomalais-ugrilaisten"
+  ],
+  "title": "Suomalais-ugrilaiset kielet",
+  "text": "Kieliryhmä suomesta unkariin ja Siperian Obille asti. Suomen ja unkarin yhteisiä vanhoja sanoja ovat muun muassa käsi ja kéz sekä kala ja hal."
+ },
+ {
+  "terms": [
+   "indoeurooppalaista"
+  ],
+  "title": "Indoeurooppalaiset kielet",
+  "text": "Maailman puhutuin kielikunta: siihen kuuluvat niin englanti, latina ja venäjä kuin persia ja hindikin. Suomi ei kuulu siihen, mutta on lainannut siitä sanoja tuhansien vuosien ajan."
+ },
+ {
+  "terms": [
+   "indoiranilaisesta",
+   "indoiranilaisiin",
+   "indoiranilaisten"
+  ],
+  "title": "Indoiranilaiset kielet",
+  "text": "Kieliryhmä, josta polveutuvat muun muassa hindi, persia ja kurdi. Sen varhaisia puhujia asui aroilla lähellä suomalais-ugrilaisia kansoja, ja suomeen jäivät heiltä esimerkiksi sata ja vasara."
+ },
+ {
+  "terms": [
+   "Sanskritiksi",
+   "sanskritissa",
+   "sanskritiksi",
+   "sanskritin"
+  ],
+  "title": "Sanskrit",
+  "text": "Muinaisen Intian pyhien tekstien ja oppineiden kieli. Kun eurooppalaiset tutkijat huomasivat 1700-luvulla sen muistuttavan kreikkaa ja latinaa, syntyi ajatus kielten yhteisestä kantaäidistä."
+ },
+ {
+  "terms": [
+   "murteellisesta",
+   "Länsimurteissa",
+   "murreverbeistä",
+   "murteellisen",
+   "murresanan",
+   "murteissa",
+   "Murteiden"
+  ],
+  "title": "Suomen murteet",
+  "text": "Murteet jaetaan länsi- ja itämurteisiin. Raja kuuluu saunassakin: koivuinen saunakimppu on lännessä vihta ja idässä vasta."
+ },
+ {
+  "terms": [
+   "johtimeen",
+   "johdin",
+   "Johdin"
+  ],
+  "title": "Johdin",
+  "text": "Kielen rakennuspala, joka tekee sanasta uuden sanan: kirja, kirjasto, kirjailija, kirjallinen. Johtimien ansiosta suomi saa yhdestä kantasanasta kymmeniä muita."
+ },
+ {
+  "terms": [
+   "Synonyymeja",
+   "synonyymeja",
+   "synonyymit"
+  ],
+  "title": "Synonyymi",
+  "text": "Sana, joka tarkoittaa lähes samaa kuin toinen. Nimi tulee kreikasta ja tarkoittaa samannimistä. Täysiä synonyymeja on vähän, sillä melkein aina sävy tai käyttöpaikka eroaa."
+ },
+ {
+  "terms": [
+   "Kantasanaa",
+   "kantasana"
+  ],
+  "title": "Kantasana",
+  "text": "Sana, josta muita sanoja on johdettu. Kirja on sanojen kirjasto, kirjuri ja kirjava kantasana, vaikka viimeisestä sitä ei heti huomaa."
+ },
+ {
+  "terms": [
+   "Puhekielessä",
+   "puhekielessä",
+   "puhekieltä"
+  ],
+  "title": "Puhekieli",
+  "text": "Arkinen suomi, joka eroaa kirjoitetusta tavallista enemmän: minä on mä, me menemme on me mennään ja hän on usein se. Siksi kirjasta suomea oppinut hämmentyy ensimmäisessä bussissa."
+ },
+ {
+  "terms": [
+   "Kirjakielessä",
+   "kirjakielessä",
+   "kirjakielinen",
+   "kirjakieleen",
+   "kirjakielen"
+  ],
+  "title": "Suomen kirjakieli",
+  "text": "Se alkoi Mikael Agricolan kirjoista 1540-luvulla ja nojasi pitkään länsimurteisiin. Nykyinen kirjakieli syntyi 1800-luvulla, kun mukaan otettiin itämurteiden sanoja ja muotoja."
+ },
+ {
+  "terms": [
+   "kuvailevalta",
+   "kuvaileva"
+  ],
+  "title": "Kuvaileva sana",
+  "text": "Sana, jonka äänteet maalaavat sitä, mitä se tarkoittaa: köpöttää, lörpötellä, vilistä. Suomessa niitä on poikkeuksellisen paljon, ja puhujat keksivät niitä yhä lisää."
+ },
+ {
+  "terms": [
+   "sananlaskuja",
+   "sananlaskua",
+   "Sananlasku",
+   "sananlasku"
+  ],
+  "title": "Sananlasku",
+  "text": "Kansan suussa hioutunut lause, jolla ei ole tekijää. Suomalaisia sananlaskuja on kerätty arkistoihin satojatuhansia muistiinpanoja, ja monet niistä ovat yhteisiä koko Euroopalle."
+ },
+ {
+  "terms": [
+   "Lainasanoilla",
+   "lainasanaksi",
+   "lainasana"
+  ],
+  "title": "Lainasana",
+  "text": "Toisesta kielestä otettu sana. Lainaa ei makseta takaisin, ja se unohtuu pian lainaksi: suomessa muun muassa äiti, leipä, hammas ja kuningas ovat tulleet muualta."
+ },
+ {
+  "terms": [
+   "adjektiivista",
+   "adjektiivilla",
+   "adjektiivissa",
+   "adjektiivi",
+   "Adjektiivi"
+  ],
+  "title": "Adjektiivi",
+  "text": "Laatusana, kuten punainen tai hidas. Suomessa adjektiivi taipuu pääsanansa mukana: punaisessa talossa, punaisista taloista. Sukukieli unkari ei vaivaudu, vaan jättää sen samassa paikassa taivuttamatta."
+ },
+ {
+  "terms": [
+   "adverbista",
+   "adverbi"
+  ],
+  "title": "Adverbi",
+  "text": "Sana, joka kertoo miten, milloin tai missä: hiljaa, eilen, kotona. Moni suomen adverbi on vanhan sijamuodon jäänne, joka on irronnut taivutuksesta omaksi sanakseen."
+ },
+ {
+  "terms": [
+   "partitiivi"
+  ],
+  "title": "Partitiivi",
+  "text": "Suomen sija, jolla kerrotaan osasta tai keskeneräisestä: juon kahvia, luen kirjaa. Yksi pääte ratkaisee, luinko kirjan loppuun vai jäikö se kesken."
+ },
+ {
+  "terms": [
+   "genetiivissä"
+  ],
+  "title": "Genetiivi",
+  "text": "Omistamisen sija, jonka pääte on suomessa n: talon, enteen. Sillä syntyvät myös loputtomat ketjut, kuten talon omistajan veljen koiran nimi."
+ },
+ {
+  "terms": [
+   "sukukielissä"
+  ],
+  "title": "Sukukieli",
+  "text": "Kieli, joka on kehittynyt samasta kantakielestä kuin toinen. Suomen lähimpiä sukukieliä ovat karjala ja viro, kaukaisimpia unkari ja Siperian samojedikielet."
+ },
+ {
+  "terms": [
+   "muinaisskandinaavin",
+   "skandinaavisista",
+   "skandinaavisten",
+   "skandinaavinen"
+  ],
+  "title": "Skandinaaviset kielet",
+  "text": "Ruotsi, tanska, norja, islanti ja fääri, jotka kaikki polveutuvat viikinkien kielestä. Islanti on muuttunut vähiten: islantilaiset lukevat keskiajan saagoja melko vaivatta."
+ },
+ {
+  "terms": [
+   "Muinaisruotsissa",
+   "muinaisruotsista",
+   "muinaisruotsin"
+  ],
+  "title": "Muinaisruotsi",
+  "text": "Ruotsin kieli noin vuosina 1225–1526. Silloin suomeen tulivat monet kirkon, kaupan ja hallinnon sanat, sillä Suomi oli osa Ruotsin valtakuntaa."
+ },
+ {
+  "terms": [
+   "muinaisnorjan",
+   "Muinaisnorjan"
+  ],
+  "title": "Muinaisnorja",
+  "text": "Viikinkiajan ja keskiajan Norjassa ja Islannissa puhuttu kieli. Sillä kirjoitettiin saagat ja Eddan jumaltarut 1200-luvun Islannissa."
+ },
+ {
+  "terms": [
+   "muinaisvenäjän"
+  ],
+  "title": "Muinaisvenäjä",
+  "text": "Itäslaavien keskiaikainen kieli, josta venäjä, ukraina ja valkovenäjä ovat kehittyneet. Novgorodin maaperästä on löydetty yli tuhat sillä tuohelle raaputettua kirjettä."
+ },
+ {
+  "terms": [
+   "kantagermaanin"
+  ],
+  "title": "Kantagermaani",
+  "text": "Germaanisten kielten yhteinen esimuoto noin kahdentuhannen vuoden takaa. Siitä ei ole kirjoitettuja tekstejä, joten suomeen lainatut sanat ovat sen tutkijoille kuin meripihkaan jääneitä hyönteisiä."
+ },
+ {
+  "terms": [
+   "Goottiksi",
+   "Goottin"
+  ],
+  "title": "Goottin kieli",
+  "text": "Kadonnut germaaninen kieli. Se tunnetaan ennen kaikkea piispa Wulfilan raamatunkäännöksestä 300-luvulta. Hänen kerrotaan jättäneen pois Kuninkaiden kirjat, etteivät gootit innostuisi sotimaan enempää."
+ },
+ {
+  "terms": [
+   "alasaksasta",
+   "alasaksan",
+   "alasaksa"
+  ],
+  "title": "Alasaksa",
+  "text": "Pohjois-Saksan kieli ja keskiajalla Itämeren kauppiaiden yhteinen puheenparsi. Ruotsi on siltä täynnä lainoja, ja suomeenkin tuli sen kautta kaupan ja käsityön sanoja."
+ },
+ {
+  "terms": [
+   "slaavilaisena",
+   "slaaveja",
+   "slaavi"
+  ],
+  "title": "Slaavit",
+  "text": "Euroopan suurin kansojen ryhmä: muun muassa venäläiset, puolalaiset, tšekit ja serbit. Suomen vanhimpia slaavilaisia lainoja ovat risti, pappi ja ikkuna."
+ },
+ {
+  "terms": [
+   "Liettuaksi",
+   "liettuaksi",
+   "Liettuan"
+  ],
+  "title": "Liettua",
+  "text": "Balttilainen kieli Itämeren rannalla, indoeurooppalaisista kielistä yksi vanhakantaisimmista. Sen sanoissa kuuluu yhä muotoja, joita muualla näkee vain muinaisissa teksteissä.",
+  "map": {
+   "lat": 55.3,
+   "lon": 23.9,
+   "radius_km": 170,
+   "span_km": 1000,
+   "label": "Liettua"
+  }
+ },
+ {
+  "terms": [
+   "vartalosta",
+   "vartaloa",
+   "vartalo"
+  ],
+  "title": "Vartalo (kielioppi)",
+  "text": "Sanan osa, johon päätteet liitetään. Sanan vesi vartalo on vede- tai vete-: veden, vetenä. Siksi suomalaista sanaa on joskus vaikea löytää sanakirjasta."
+ },
+ {
+  "terms": [
+   "jäljittelevästä",
+   "jäljittelevä"
+  ],
+  "title": "Onomatopoeia",
+  "text": "Sana, joka matkii ääntä: kukkua, suhista, kolista. Nimi on kreikkaa ja tarkoittaa sanan tekemistä. Kukko sanoo suomeksi kukkokiekuu, englanniksi cock-a-doodle-doo."
+ },
+ {
+  "terms": [
+   "takaperoisjohdos"
+  ],
+  "title": "Takaperoisjohdos",
+  "text": "Sana, joka on syntynyt väärin päin: lyhyempi sana on tehty pidemmästä. Yleensä kieli lisää päätteen, tässä se on leikattu pois."
+ },
+ {
+  "terms": [
+   "kieltosanan"
+  ],
+  "title": "Kieltosana",
+  "text": "Suomessa ei on verbi, joka taipuu persoonissa: en, et, ei, emme. Useimmissa Euroopan kielissä kieltosana pysyy aina samana, mutta suomeksi jokainen kieltää omassa muodossaan."
+ },
+ {
+  "terms": [
+   "subjektina"
+  ],
+  "title": "Subjekti",
+  "text": "Lauseen tekijä, kuten koira lauseessa koira haukkuu. Suomessa sen voi usein jättää pois: sanalla menen on tekijä jo päätteessä."
+ },
+ {
+  "terms": [
+   "yhdysjohdos"
+  ],
+  "title": "Yhdysjohdos",
+  "text": "Sana, joka on yhtä aikaa yhdyssana ja johdos, kuten sinisilmäinen. Sanaa silmäinen ei käytetä yksin, joten osat ovat tarttuneet toisiinsa samalla kertaa."
+ },
+ {
+  "terms": [
+   "Manetin"
+  ],
+  "title": "Édouard Manet",
+  "text": "Ranskalainen maalari (1832–1883), jonka kuvat järkyttivät Pariisia. Hän maalasi oman aikansa ihmisiä ilman kaunistelua ja raivasi tietä impressionisteille."
+ },
+ {
+  "terms": [
+   "Cameronin"
+  ],
+  "title": "Julia Margaret Cameron",
+  "text": "Englantilainen valokuvaaja (1815–1879), joka sai ensimmäisen kameransa 48-vuotiaana lahjaksi tyttäreltään. Arvostelijat moittivat hänen kuviaan epäteräviksi, mutta epäterävyys oli hänen tapansa näyttää ihminen."
+ },
+ {
+  "terms": [
+   "Vallottonin"
+  ],
+  "title": "Félix Vallotton",
+  "text": "Sveitsiläis-ranskalainen taiteilija (1865–1925). Hän teki puupiirroksesta uudelleen modernin taiteen: suuria mustia ja valkoisia pintoja, tuskin yhtään harmaata."
+ },
+ {
+  "terms": [
+   "Jungfrau-vuorta"
+  ],
+  "title": "Jungfrau",
+  "text": "Vuorenhuippu Sveitsin Alpeilla, 4 158 metriä. Nimi tarkoittaa neitoa. Ensimmäiset kiipeäjät pääsivät huipulle vuonna 1811, ja nykyään juna vie lähelle sitä.",
+  "map": {
+   "lat": 46.54,
+   "lon": 7.96,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Jungfrau"
+  }
+ },
+ {
+  "terms": [
+   "Redonin"
+  ],
+  "title": "Odilon Redon",
+  "text": "Ranskalainen taiteilija (1840–1916), joka teki vuosikymmeniä unenomaisia, hiilenmustia kuvia. Vasta viisikymppisenä hän siirtyi väreihin ja maalasi hehkuvia kukkia."
+ },
+ {
+  "terms": [
+   "Israëlsin"
+  ],
+  "title": "Jozef Israëls",
+  "text": "Hollantilainen maalari (1824–1911), joka kuvasi kalastajien ja talonpoikien arkea. Nuori Vincent van Gogh ihaili häntä suuresti."
+ },
+ {
+  "terms": [
+   "Renoirin"
+  ],
+  "title": "Auguste Renoir",
+  "text": "Ranskalainen impressionisti (1841–1919), aikansa valon ja ihon maalari. Vanhana nivelreuma vei käsien voiman, mutta hän maalasi elämänsä loppuun asti."
+ },
+ {
+  "terms": [
+   "Sorollan"
+  ],
+  "title": "Joaquín Sorolla",
+  "text": "Espanjalainen maalari (1863–1923), joka teki työtään mieluiten rannalla täydessä auringossa. Joidenkin hänen maalaustensa pinnasta on löytynyt Valencian rannan hiekkaa."
+ },
+ {
+  "terms": [
+   "Claude Monet'n"
+  ],
+  "title": "Claude Monet",
+  "text": "Ranskalainen impressionisti (1840–1926). Hän maalasi samaa aihetta eri tunteina ja eri säässä, koska valo teki siitä joka kerta uuden kuvan."
+ },
+ {
+  "terms": [
+   "Sandvikasta"
+  ],
+  "title": "Sandvika",
+  "text": "Paikkakunta Oslon lähellä Norjassa. Claude Monet vietti seudulla talven 1895 ja maalasi lunta ulkona pakkasessa.",
+  "map": {
+   "lat": 59.89,
+   "lon": 10.53,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Sandvika"
+  }
+ },
+ {
+  "terms": [
+   "Rembrandtin"
+  ],
+  "title": "Rembrandt",
+  "text": "Hollantilainen maalari (1606–1669), varjon ja vanhojen kasvojen mestari. Hän maalasi ja piirsi itsensä kymmeniä kertoja nuoruudesta kuolinvuoteensa asti."
+ },
+ {
+  "terms": [
+   "Edvard Munch"
+  ],
+  "title": "Edvard Munch",
+  "text": "Norjalainen taiteilija (1863–1944), Huudon tekijä. Hän palasi samoihin aiheisiin yhä uudestaan: rakkauteen, kateuteen, sairauteen ja kuolemaan."
+ },
+ {
+  "terms": [
+   "Gallen-Kallelan"
+  ],
+  "title": "Akseli Gallen-Kallela",
+  "text": "Suomalainen taiteilija (1865–1931), jonka maalauksista Kalevalan sankarit ovat saaneet kasvonsa. Hän suunnitteli itse erämaa-ateljeensa Kalelan Ruovedelle, kauas kaupungeista."
+ },
+ {
+  "terms": [
+   "Dürerin"
+  ],
+  "title": "Albrecht Dürer",
+  "text": "Nürnbergiläinen taiteilija (1471–1528), kaiverruksen ylivoimainen taituri. Hän teki myös kuulun kuvan sarvikuonosta, jota ei ollut koskaan nähnyt."
+ },
+ {
+  "terms": [
+   "Harunobun"
+  ],
+  "title": "Suzuki Harunobu",
+  "text": "Japanilainen puupiirrostaiteilija (k. 1770). Hänen 1760-luvun kuvansa olivat ensimmäisiä, jotka painettiin monella värillä, jokainen väri omalta puulaataltaan."
+ },
+ {
+  "terms": [
+   "Préault"
+  ],
+  "title": "Auguste Préault",
+  "text": "Ranskalainen romantiikan ajan kuvanveistäjä (1809–1879). Hänen Hiljaisuutensa on tehty hautamuistomerkiksi Pariisin Père-Lachaisen hautausmaalle."
+ },
+ {
+  "terms": [
+   "Vasarin"
+  ],
+  "title": "Giorgio Vasari",
+  "text": "Italialainen maalari ja arkkitehti (1511–1574). Hänet muistetaan ennen kaikkea kirjasta, jossa hän kertoi renessanssin taiteilijoiden elämän ja juorut siinä sivussa."
+ },
+ {
+  "terms": [
+   "Isenbrantin"
+  ],
+  "title": "Adriaen Isenbrant",
+  "text": "Flaamilainen maalari, joka työskenteli Bruggessa 1500-luvun alkupuolella. Hän ei tiettävästi signeerannut yhtään teosta, joten hänen maalauksensa on tunnistettu vain tyylistä."
+ },
+ {
+  "terms": [
+   "Pieters"
+  ],
+  "title": "Evert Pieters",
+  "text": "Hollantilainen maalari (1856–1932), joka kuvasi köyhien perheiden hämäriä tupia. Valo tulee hänen kuviinsa usein yhdestä ikkunasta."
+ },
+ {
+  "terms": [
+   "Apelleen"
+  ],
+  "title": "Apelles",
+  "text": "Antiikin Kreikan kuuluisin maalari 300-luvulta eaa., Aleksanteri Suuren suosikki. Yhtään hänen maalauksistaan ei ole säilynyt, vain kertomukset niistä."
+ },
+ {
+  "terms": [
+   "Renessanssin"
+  ],
+  "title": "Renessanssi",
+  "text": "Euroopan aikakausi noin 1300-luvulta 1500-luvulle, jolloin oppineet ja taiteilijat innostuivat uudelleen antiikista. Sana on ranskaa ja tarkoittaa uudestisyntymistä."
+ },
+ {
+  "terms": [
+   "puupiirroksen",
+   "puupiirros"
+  ],
+  "title": "Puupiirros",
+  "text": "Kuva, joka kaiverretaan puulaattaan ja painetaan paperille. Koholle jätetyt kohdat ottavat värin, pois veistetyt jäävät valkoisiksi. Tekniikka syntyi Kiinassa yli tuhat vuotta sitten."
+ },
+ {
+  "terms": [
+   "Etsauksessa",
+   "etsaus"
+  ],
+  "title": "Etsaus",
+  "text": "Kuva, jonka viivat syövytetään hapolla metallilaattaan. Taiteilija piirtää vain vahapintaan, happo tekee raskaan työn. Siksi viiva on vapaampi kuin kaiverruksessa."
+ },
+ {
+  "terms": [
+   "Vedoksen",
+   "vedos"
+  ],
+  "title": "Vedos",
+  "text": "Laatalta tai kiveltä paperille painettu kuva. Samasta laatasta voi ottaa monta vedosta, ja jokainen niistä on alkuperäinen teos, ei jäljennös."
+ },
+ {
+  "terms": [
+   "Akvarellin"
+  ],
+  "title": "Akvarelli",
+  "text": "Vesiväreillä tehty maalaus, italian sanasta acqua, vesi. Valkoista ei yleensä maalata: se on paperia, jonka maalari on malttanut jättää rauhaan."
+ },
+ {
+  "terms": [
+   "miniatyyrissä"
+  ],
+  "title": "Miniatyyri",
+  "text": "Pieni, tarkka maalaus, usein käsikirjoituksen sivulla. Nimi ei tule pienuudesta vaan latinan sanasta minium, punainen lyijyväri, jolla kirjojen alkukirjaimia koristeltiin."
+ },
+ {
+  "terms": [
+   "reliefissä"
+  ],
+  "title": "Reliefi",
+  "text": "Kuva, joka kohoaa taustastaan mutta ei irtoa siitä. Kolikon kuningas on matala reliefi, temppelin friisin ratsastajat jo melkein patsaita."
+ },
+ {
+  "terms": [
+   "lasimosaiikki"
+  ],
+  "title": "Mosaiikki",
+  "text": "Pienistä kivi- tai lasipaloista koottu kuva. Roomalaiset peittivät sillä lattioita, bysanttilaiset kirkkojen kultaisia holveja. Palaset asetettiin vinoon, jotta ne välkkyisivät kynttilänvalossa."
+ },
+ {
+  "terms": [
+   "Akronissa"
+  ],
+  "title": "Akron",
+  "text": "Kaupunki Ohiossa Yhdysvalloissa. Truthin puheen aikaan 1851 se oli pieni kanavakaupunki, myöhemmin siitä tuli maailman rengasteollisuuden pääkaupunki.",
+  "map": {
+   "lat": 41.08,
+   "lon": -81.52,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Akron"
+  }
+ },
+ {
+  "terms": [
+   "Anti-Slavery Bugle"
+  ],
+  "title": "Anti-Slavery Bugle",
+  "text": "Orjuutta vastustanut viikkolehti, joka ilmestyi Ohiossa vuosina 1845–1861. Bugle tarkoittaa merkinantotorvea: lehden oli määrä herättää."
+ },
+ {
+  "terms": [
+   "retorinen kysymys"
+  ],
+  "title": "Retorinen kysymys",
+  "text": "Kysymys, johon ei odoteta vastausta, koska vastaus on jo kysymyksessä. Kuulija vastaa mielessään itse, ja omaa vastaustaan on vaikea kiistää."
+ },
+ {
+  "terms": [
+   "kieltojohtimesta"
+  ],
+  "title": "Kieltojohdin",
+  "text": "Suomen pääte -ton tai -tön, joka ottaa pois: koditon, sanaton, pilvetön. Sama pääte sopii melkein mihin tahansa nimisanaan, joten puutteita voi nimetä loputtomasti."
+ },
+ {
+  "terms": [
+   "Mikael Agricolan",
+   "Mikael Agricola",
+   "Agricolalla",
+   "Agricola"
+  ],
+  "title": "Mikael Agricola",
+  "text": "Turun piispa ja suomen kirjakielen isä (n. 1510–1557). Hän suomensi Uuden testamentin 1548 ja joutui keksimään sanoja asioille, joista suomeksi ei ollut kirjoitettu. Hän kuoli rauhanmatkalta palatessaan."
+ },
+ {
+  "terms": [
+   "Aleksis Kivenkin",
+   "Aleksis Kiven",
+   "Aleksis Kivi",
+   "Kiveä",
+   "Kiven",
+   "Kivi"
+  ],
+  "title": "Aleksis Kivi",
+  "text": "Suomen kansalliskirjailija (1834–1872). Seitsemän veljestä haukuttiin ilmestyessään lyttyyn, ja Kivi kuoli köyhänä 38-vuotiaana. Hänen syntymäpäiväänsä 10. lokakuuta liputetaan suomalaiselle kirjallisuudelle."
+ },
+ {
+  "terms": [
+   "Seitsemän veljestä"
+  ],
+  "title": "Seitsemän veljestä",
+  "text": "Aleksis Kiven romaani vuodelta 1870. Jukolan veljekset pakenevat lukkarin lukuläksyjä metsään ja palaavat vuosien päästä aikuisina. Kielentutkija August Ahlqvist leimasi kirjan häpeäpilkuksi."
+ },
+ {
+  "terms": [
+   "Karkurit"
+  ],
+  "title": "Karkurit",
+  "text": "Aleksis Kiven näytelmä vuodelta 1867. Siinä kaksi vihamielistä sukua saa nuorten rakkauden melkein mahdottomaksi, vähän kuin Romeossa ja Juliassa."
+ },
+ {
+  "terms": [
+   "Kullervoa",
+   "Kullervo"
+  ],
+  "title": "Kullervo",
+  "text": "Kalevalan traagisin hahmo: orjaksi myyty, kaltoin kohdeltu nuorukainen, jonka kosto tuhoaa lopulta hänet itsensä. J. R. R. Tolkien sai hänestä aineksia omaan tarustoonsa."
+ },
+ {
+  "terms": [
+   "Juhani Ahon",
+   "Juhani Aho",
+   "Aho"
+  ],
+  "title": "Juhani Aho",
+  "text": "Kirjailija (1861–1921), joka eli suomeksi kirjoittamalla ensimmäisten joukossa. Hän kuvasi tarkasti uuden ajan tulon Savoon ja oli intohimoinen perhokalastaja."
+ },
+ {
+  "terms": [
+   "Papin tyttäressä"
+  ],
+  "title": "Papin tytär",
+  "text": "Juhani Ahon romaani vuodelta 1885. Elli haluaisi kiivetä torniin, lukea ja nähdä maailmaa, mutta häntä kasvatetaan vain vaimoksi."
+ },
+ {
+  "terms": [
+   "Elias Lönnrot"
+  ],
+  "title": "Elias Lönnrot",
+  "text": "Piirilääkäri ja kielimies (1802–1884). Hän vaelsi jalkaisin ja hiihtäen Karjalassa keräämässä runoja ja kokosi niistä Kalevalan. Hän keksi myös sanoja, kuten kirjallisuus."
+ },
+ {
+  "terms": [
+   "Reinhold von Becker"
+  ],
+  "title": "Reinhold von Becker",
+  "text": "Turkulainen historioitsija ja kielimies (1788–1858), joka perusti Turun Wiikko-Sanomat vuonna 1820. Hän innosti oppilaansa Elias Lönnrotin tutkimaan kansanrunoja."
+ },
+ {
+  "terms": [
+   "Teuvo Pakkalan"
+  ],
+  "title": "Teuvo Pakkala",
+  "text": "Oululainen kirjailija (1862–1925), joka kuvasi laitakaupungin köyhiä perheitä ja erityisesti lapsia. Suuri yleisö tuntee hänet iloisesta näytelmästä Tukkijoella."
+ },
+ {
+  "terms": [
+   "Linnankosken"
+  ],
+  "title": "Johannes Linnankoski",
+  "text": "Kirjailija (1869–1913), oikealta nimeltään Vihtori Peltonen. Hänen romaaninsa Laulu tulipunaisesta kukasta kertoo tukkilaisesta, joka hurmaa tytön joka kylässä."
+ },
+ {
+  "terms": [
+   "J. V. Snellmanin",
+   "J. V. Snellman"
+  ],
+  "title": "J. V. Snellman",
+  "text": "Filosofi, lehtimies ja senaattori (1806–1881). Hänen ansiostaan suomi pääsi virkakieleksi ruotsin rinnalle, ja hän toimi maan oman markan puolesta. Hänen syntymäpäivänsä 12. toukokuuta on suomalaisuuden päivä."
+ },
+ {
+  "terms": [
+   "Sibeliuksen",
+   "Sibelius"
+  ],
+  "title": "Jean Sibelius",
+  "text": "Suomen kuuluisin säveltäjä (1865–1957). Viimeiset kolmekymmentä vuottaan hän ei julkaissut juuri mitään, ja kahdeksannen sinfonian hän luultavasti poltti kotonaan Ainolassa."
+ },
+ {
+  "terms": [
+   "Kalevalasta",
+   "Kalevalassa",
+   "Kalevalan"
+  ],
+  "title": "Kalevala",
+  "text": "Suomen kansalliseepos, jonka Elias Lönnrot kokosi kansanrunoista. Ensimmäinen laitos ilmestyi 1835 ja nykyinen, lähes 23 000 säkeen Kalevala vuonna 1849."
+ },
+ {
+  "terms": [
+   "Väinämöinen"
+  ],
+  "title": "Väinämöinen",
+  "text": "Kalevalan vanha tietäjä, joka voittaa vastustajansa laulamalla. Hän rakentaa kanteleen hauen leukaluusta ja soittaa niin, että metsän eläimetkin tulevat kuulemaan ja kaikki itkevät."
+ },
+ {
+  "terms": [
+   "Ilmarinen"
+  ],
+  "title": "Ilmarinen",
+  "text": "Kalevalan seppä, joka takoi taivaankannenkin. Kun hänen vaimonsa kuoli, hän takoi itselleen uuden kullasta ja hopeasta, mutta se jäi vieressä kylmäksi."
+ },
+ {
+  "terms": [
+   "Tuonelan joutsen"
+  ],
+  "title": "Tuonelan joutsen",
+  "text": "Musta virta erottaa elävät vainajista, ja joutsen ui sillä. Sibelius antoi linnulle äänen vuonna 1895: hänen sävelrunossaan sitä esittää yksinäinen englannintorvi."
+ },
+ {
+  "terms": [
+   "Manalan",
+   "Manala"
+  ],
+  "title": "Manala",
+  "text": "Kuolleiden maa, Tuonelan toinen nimi. Sanan on selitetty syntyneen ilmauksesta maan ala, siis maan alla oleva paikka."
+ },
+ {
+  "terms": [
+   "runonlaulajilta",
+   "runonlaulajien",
+   "runonlaulajan"
+  ],
+  "title": "Runonlaulajat",
+  "text": "Miehiä ja naisia, jotka osasivat ulkoa tuhansia säkeitä vanhoja runoja. Inkeriläiseltä Larin Paraskelta kirjoitettiin muistiin yli 32 000 säettä, enemmän kuin koko Kalevalassa on."
+ },
+ {
+  "terms": [
+   "tietäjien"
+  ],
+  "title": "Tietäjä",
+  "text": "Kylän mies tai nainen, joka paransi sairaita ja karkotti pahaa loitsuilla. Tietäjän piti tuntea vaivan synty: kun raudan synnyn osasi lausua, raudan tekemä haava totteli."
+ },
+ {
+  "terms": [
+   "loitsija",
+   "loitsuin",
+   "loitsun"
+  ],
+  "title": "Loitsu",
+  "text": "Sanat, joilla uskottiin olevan voimaa. Suomessa loitsittiin runomitassa verta tyrehtymään, karhua pysymään poissa ja olutta käymään. Tuhansia loitsuja on tallella arkistoissa."
+ },
+ {
+  "terms": [
+   "Kirke"
+  ],
+  "title": "Kirke",
+  "text": "Odysseian noita, joka juotti Odysseuksen miehille taikajuomaa ja muutti heidät sioiksi. Odysseus itse säästyi yrtin avulla, ja lopulta hän viipyi saarella vuoden."
+ },
+ {
+  "terms": [
+   "Odysseuksen"
+  ],
+  "title": "Odysseus",
+  "text": "Ithakan kuningas, Troijan puuhevosen keksijä. Homeroksen Odysseia kertoo hänen kotimatkastaan, joka kesti kymmenen vuotta."
+ },
+ {
+  "terms": [
+   "Louis-Napoléon Bonaparten"
+  ],
+  "title": "Napoleon III",
+  "text": "Napoleon I:n veljenpoika. Hänet valittiin Ranskan presidentiksi 1848, mutta hän kaappasi vallan 1851 ja julistautui vuotta myöhemmin keisariksi. Victor Hugo kutsui häntä Napoleon pieneksi."
+ },
+ {
+  "terms": [
+   "Guernseyn"
+  ],
+  "title": "Guernsey",
+  "text": "Englannin kanaalin saari lähellä Ranskan rannikkoa. Victor Hugo asui siellä maanpaossa viisitoista vuotta ja kirjoitti aamuisin seisaaltaan lasihuoneessa, josta näki merelle.",
+  "map": {
+   "lat": 49.45,
+   "lon": -2.58,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Guernsey"
+  }
+ },
+ {
+  "terms": [
+   "Spitaali"
+  ],
+  "title": "Spitaali",
+  "text": "Lepra, bakteerin aiheuttama tauti, joka tuhoaa ihoa ja hermoja. Keskiajalla sairastuneet eristettiin omiin taloihinsa. Bakteerin löysi norjalainen Hansen 1873, ja nykyään tauti paranee lääkkeillä."
+ },
+ {
+  "terms": [
+   "kansalliskokoukseen"
+  ],
+  "title": "Ranskan kansalliskokous",
+  "text": "Kansan valitsema edustajisto. Vallankumouksesta 1789 asti konservatiivit istuivat puhemiehestä katsoen oikealla ja radikaalit vasemmalla. Siitä tulevat politiikan oikeisto ja vasemmisto."
+ },
+ {
+  "terms": [
+   "pakkanen"
+  ],
+  "title": "Pakkanen",
+  "text": "Suomessa lämpötila alle nollan. Kylmin mittaustulos, –51,5 astetta, on Kittilän Pokasta tammikuulta 1999. Kovassa pakkasessa nenäkarvat jäätyvät ja lumi narisee kengän alla."
+ },
+ {
+  "terms": [
+   "mehiläisestä"
+  ],
+  "title": "Mehiläinen",
+  "text": "Hunajaa keräävä yhteiskuntahyönteinen. Yksi työmehiläinen ehtii lyhyen elämänsä aikana tuottaa hunajaa vain murto-osan teelusikallista. Hyvän mesipaikan se neuvoo toisille tanssimalla."
+ },
+ {
+  "terms": [
+   "buuannut"
+  ],
+  "title": "Buuaus",
+  "text": "Yleisön tapa näyttää tyytymättömyytensä. Sana on tullut englannista, jossa boo matki jo varhain lehmän ammuntaa. Oopperassa buuataan yhä ohjaajille ja joskus tenoreillekin."
+ },
+ {
+  "terms": [
+   "valssi"
+  ],
+  "title": "Valssi",
+  "text": "Kolmijakoinen paritanssi, joka valloitti Wienin 1700-luvun lopulla. Sitä pidettiin aluksi säädyttömänä, koska tanssijat pitivät toisistaan kiinni koko ajan."
+ },
+ {
+  "terms": [
+   "ekstaasia"
+  ],
+  "title": "Ekstaasi",
+  "text": "Tila, jossa ihminen on kuin poissa itsestään. Sitä sana kreikassa tarkoittaakin: ulkona seisomista. Mystikot etsivät ekstaasia rukouksesta, šamaanit rummun äänestä."
+ },
+ {
+  "terms": [
+   "Kriitikon"
+  ],
+  "title": "Kriitikko",
+  "text": "Taiteen ammattimainen arvioija. Sana tulee kreikan verbistä krinein, erottaa ja tuomita. Samaa juurta on kriisi, ratkaiseva käänne, jota lääkärit odottivat sairaudessa."
+ },
+ {
+  "terms": [
+   "Rochesterissa",
+   "Rochesterin"
+  ],
+  "title": "Rochester",
+  "text": "Kaupunki New Yorkin osavaltiossa Ontariojärven rannalla. 1800-luvulla se oli orjuuden vastustajien ja naisasialiikkeen keskus: Frederick Douglass ja Susan B. Anthony asuivat siellä ja olivat ystäviä.",
+  "map": {
+   "lat": 43.16,
+   "lon": -77.61,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Rochester"
+  }
+ },
+ {
+  "terms": [
+   "Marylandissa"
+  ],
+  "title": "Maryland",
+  "text": "Yhdysvaltain itärannikon osavaltio, jossa orjuus oli laillista vuoteen 1864. Raja vapaaseen Pennsylvaniaan oli lähellä, ja moni yritti sen yli öisin.",
+  "map": {
+   "lat": 39.0,
+   "lon": -76.7,
+   "radius_km": 120,
+   "span_km": 1200,
+   "label": "Maryland"
+  }
+ },
+ {
+  "terms": [
+   "antiteesiksi",
+   "antiteesi"
+  ],
+  "title": "Antiteesi",
+  "text": "Kaksi vastakohtaa rinnakkain samassa muodossa: moni on kutsuttu, harva valittu. Antiikin puhujat rakastivat keinoa, koska toinen puolisko tuntuu vastaavan ensimmäiseen jo ennen kuin se on sanottu."
+ },
+ {
+  "terms": [
+   "pamfletiksi"
+  ],
+  "title": "Pamfletti",
+  "text": "Ohut kiistakirjoitus, halpa painaa ja nopea levittää. Nimi tulee keskiajan latinankielisestä rakkausrunosta Pamphilus, joka oli niin suosittu, että pienet kirjaset saivat siitä nimensä."
+ },
+ {
+  "terms": [
+   "impulssi"
+  ],
+  "title": "Impulssi",
+  "text": "Äkillinen yllyke, latinan sanasta impulsus, työntö. Fysiikassa impulssi on voimaa kerrottuna ajalla, ja hermostossa se on sähköinen viesti, joka kulkee jopa sata metriä sekunnissa."
+ },
+ {
+  "terms": [
+   "ironinen",
+   "ironiaa",
+   "ironian",
+   "Ironiaa"
+  ],
+  "title": "Ironia",
+  "text": "Sanotaan yhtä ja tarkoitetaan toista. Kreikan eirōn oli komedian ovela tyyppi, joka tekeytyi tyhmemmäksi kuin oli. Sokrateen tapaa kysellä tietämättömänä sanotaan yhä ironiaksi."
+ },
+ {
+  "terms": [
+   "Nyanssi"
+  ],
+  "title": "Nyanssi",
+  "text": "Vivahde, ranskan sanasta nuance. Taustalla on sana nue, pilvi: pilvissä väri vaihtuu toiseksi ilman, että rajaa voi osoittaa."
+ },
+ {
+  "terms": [
+   "pääskyjen"
+  ],
+  "title": "Pääsky",
+  "text": "Muuttolintu, joka talvehtii Afrikassa ja saalistaa hyönteisiä lennossa. Ennen sadetta hyönteiset lentävät usein matalalla, ja pääskyt seuraavat niitä. Vanhassa uskomuksessa on siis perää."
+ },
+ {
+  "terms": [
+   "iltaruskon",
+   "aamurusko"
+  ],
+  "title": "Rusko",
+  "text": "Taivaan punerrus auringon noustessa ja laskiessa. Valo kulkee silloin pitkän matkan ilmakehässä, sininen siroaa pois ja punainen jää jäljelle."
+ },
+ {
+  "terms": [
+   "Raamatun suomennoksissa",
+   "raamatunsuomennosten"
+  ],
+  "title": "Raamatun suomennokset",
+  "text": "Agricola suomensi Uuden testamentin 1548, ja koko Raamattu ilmestyi suomeksi 1642. Uusia suomennoksia on tehty 1933/38 ja 1992. Moni arkinen sanonta on kotoisin niiden sivuilta."
+ },
+ {
+  "terms": [
+   "salossa"
+  ],
+  "title": "Lippusalko",
+  "text": "Korkea tanko, johon lippu nostetaan. Suomessa se nousee liputuspäivinä kello kahdeksan ja lasketaan auringonlaskun aikaan. Juhannuksena lippu saa liehua koko valoisan yön."
+ },
+ {
+  "terms": [
+   "pizzaa"
+  ],
+  "title": "Pizza",
+  "text": "Napolilaisten köyhien katuruoka, joka valloitti maailman. Sana pizza löytyy jo latinankielisestä vuokrasopimuksesta vuodelta 997: vuokraan kuului kaksitoista pizzaa joulupäivänä."
+ },
+ {
+  "terms": [
+   "harha-askel"
+  ],
+  "title": "Harha-askel",
+  "text": "Väärään suuntaan otettu askel, kuvaannollisesti moraalinen virhe. Ranskan faux pas on sama kuva, mutta siinä kyse on yleensä seurapiirien nolosta kömmähdyksestä."
+ },
+ {
+  "terms": [
+   "Piikivi"
+  ],
+  "title": "Piikivi",
+  "text": "Kova, lasimaisesti lohkeava kivi, josta iskettiin teriä. Suomen kallioperässä sitä ei juuri ole, joten kivikauden ihmiset hankkivat sitä vaihtokaupalla etelästä ja idästä. Tavallisempi terä täällä oli kvartsia."
+ },
+ {
+  "terms": [
+   "kivikauden"
+  ],
+  "title": "Kivikausi",
+  "text": "Ihmiskunnan pisin aika, jolloin työkalut tehtiin kivestä, luusta ja puusta. Suomessa se alkoi noin 11 000 vuotta sitten, kun ensimmäiset ihmiset tulivat vetäytyvän jään jälkeen."
+ },
+ {
+  "terms": [
+   "pohatta"
+  ],
+  "title": "Pohatta",
+  "text": "Rikas ja vaikutusvaltainen mies, usein vähän ivallisesti. Sana on laina venäjän rikasta merkitsevästä sanasta bogatyi. Se on tuttu sanoista öljypohatta ja teollisuuspohatta."
+ },
+ {
+  "terms": [
+   "Warwickin linna"
+  ],
+  "title": "Warwickin linna",
+  "text": "Keskiaikainen linna Avonjoen rannalla Englannissa. Vilhelm Valloittaja antoi rakentaa paikalle ensimmäisen puulinnoituksen vuonna 1068.",
+  "map": {
+   "lat": 52.28,
+   "lon": -1.585,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Warwickin linna"
+  }
+ },
+ {
+  "terms": [
+   "äyräseen"
+  ],
+  "title": "Äyräs",
+  "text": "Joen tai puron jyrkkä reuna. Kun vesi nousee äyräidensä yli, alkaa tulva. Sana kuuluu yhä sääuutisissa joka kevät."
+ },
+ {
+  "terms": [
+   "Vinttikoira"
+  ],
+  "title": "Vinttikoira",
+  "text": "Kapea ja pitkäraajainen koira, joka metsästää näköaistinsa varassa eikä haistelemalla. Nopeimmat juoksevat yli 60 kilometriä tunnissa."
+ },
+ {
+  "terms": [
+   "Riikinkukko"
+  ],
+  "title": "Riikinkukko",
+  "text": "Intian metsistä kotoisin oleva kanalintu. Koiraan pyrstöhöyhenissä ei ole sinistä eikä vihreää väriainetta: loisto syntyy, kun höyhenen hienorakenne taittaa valoa."
+ },
+ {
+  "terms": [
+   "Kapakasta"
+  ],
+  "title": "Kapakka",
+  "text": "Yksinkertainen juomapaikka. Sana on lainattu venäjästä, jossa kabak oli tsaarin viinakauppa. Suomessa kapakoista on lakeja 1600-luvulta asti, eikä kaikkia ole noudatettu."
+ },
+ {
+  "terms": [
+   "Beethovenin"
+  ],
+  "title": "Ludwig van Beethoven",
+  "text": "Saksalainen säveltäjä (1770–1827). Hän alkoi menettää kuuloaan alle kolmikymppisenä ja oli viimeisinä vuosinaan lähes täysin kuuro, mutta sävelsi silti yhdeksännen sinfoniansa."
+ },
+ {
+  "terms": [
+   "pathos"
+  ],
+  "title": "Pathos",
+  "text": "Kreikan sana tunteelle ja kärsimykselle. Aristoteleelle se oli yksi puhujan kolmesta keinosta: vakuuta luonteellasi, järjelläsi tai kuulijan tunteilla."
+ },
+ {
+  "terms": [
+   "virsiin"
+  ],
+  "title": "Virsi",
+  "text": "Kirkossa yhdessä laulettava laulu. Ensimmäisen suomenkielisen virsikirjan toimitti Jaakko Finno 1580-luvulla. Sana tarkoitti ennen kaikkea laulua, siksi puhutaan myös itkuvirsistä."
+ },
+ {
+  "terms": [
+   "siirtolohkare"
+  ],
+  "title": "Siirtolohkare",
+  "text": "Kivenjärkäle, jonka jääkauden jää on kantanut mukanaan kaukaa ja jättänyt sulaessaan paikalleen. Ennen kuin jääkausi tunnettiin, lohkareiden selitettiin olevan jättiläisten heittämiä."
+ },
+ {
+  "terms": [
+   "Hiidenvesi"
+  ],
+  "title": "Hiidenvesi",
+  "text": "Suuri järvi Lohjan ja Vihdin välillä Uudellamaalla. Hiiden nimiä on Suomessa satoja: vuoria, kiviä, järviä ja hiidenkirnuja, joissa jään sulamisvesi pyöritti kiviä.",
+  "map": {
+   "lat": 60.37,
+   "lon": 24.17,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Hiidenvesi"
+  }
+ },
+ {
+  "terms": [
+   "hunajaa",
+   "hunaja"
+  ],
+  "title": "Hunaja",
+  "text": "Mehiläisten kukkamedestä väkevöimä varasto talven varalle. Se on niin sokerista ja hapanta, etteivät pieneliöt viihdy siinä. Siksi hunaja säilyy vuosikausia, eikä kiteytyminenkään pilaa sitä."
+ },
+ {
+  "terms": [
+   "kalmistoa",
+   "kalmisto"
+  ],
+  "title": "Kalmisto",
+  "text": "Vanha hautapaikka, usein ajalta ennen kristinuskoa. Vainajan mukaan pantiin tavaroita, ja niistä arkeologit lukevat, mitä ihmiset omistivat ja kenen kanssa he kävivät kauppaa."
+ },
+ {
+  "terms": [
+   "koski"
+  ],
+  "title": "Koski",
+  "text": "Joen kohta, jossa vesi putoaa ja kuohuu. Koskia laskettiin tervaveneillä, niissä uitettiin tukkeja, ja lopulta suurimmat valjastettiin sähköksi. Imatrankoski vapautetaan nykyään vain esityksiä varten."
+ },
+ {
+  "terms": [
+   "iugum"
+  ],
+  "title": "Iugum",
+  "text": "Latinan ies. Voitettu sotajoukko saatettiin pakottaa kulkemaan kumarassa keihäistä tehdyn ikeen alta. Siitä tulee verbi subjugare, alistaa."
+ },
+ {
+  "terms": [
+   "Leskenlehti"
+  ],
+  "title": "Leskenlehti",
+  "text": "Keltakukkainen kevään ensimmäisiä kasveja ojanpientareilla. Kukka nousee paljaasta maasta, ja lehdet tulevat vasta kun kukinta on ohi. Kansa keitti siitä yskänlääkettä."
+ },
+ {
+  "terms": [
+   "saarnoissa"
+  ],
+  "title": "Saarna",
+  "text": "Papin puhe jumalanpalveluksessa. 1600- ja 1700-luvulla saarnat kestivät niin pitkään, että kirkossa kulki unilukkari, joka herätti nukkujat pitkällä kepillä."
+ },
+ {
+  "terms": [
+   "Freud"
+  ],
+  "title": "Sigmund Freud",
+  "text": "Wieniläinen lääkäri (1856–1939), psykoanalyysin isä. Breuerin potilas Anna O. antoi hoidolle osuvimman nimen: puheparannus."
+ },
+ {
+  "terms": [
+   "Murhenäytelmän",
+   "murhenäytelmä"
+  ],
+  "title": "Murhenäytelmä",
+  "text": "Tragedia, joka syntyi Ateenassa 400-luvulle eaa. tultaessa. Kreikan sana tragōidia tarkoittaa ilmeisesti pukkilaulua, eikä kukaan tiedä varmasti, miksi."
+ },
+ {
+  "terms": [
+   "Erinyksiä"
+  ],
+  "title": "Erinykset",
+  "text": "Kreikan kostonjumalattaret, jotka ajoivat takaa sukulaisensa surmannutta. Aiskhyloksen näytelmässä he saavat Ateenassa uuden tehtävän ja muuttuvat kaupungin suojelijoiksi."
+ },
+ {
+  "terms": [
+   "juoruista",
+   "fama"
+  ],
+  "title": "Fama",
+  "text": "Latinan sana huhulle ja maineelle. Vergilius kuvasi Faman hirviönä, joka kasvaa kulkiessaan ja jolla on jokaisen höyhenen alla silmä, kieli ja korva. Englannin fame on samaa sanaa."
+ },
+ {
+  "terms": [
+   "Shakespearen"
+  ],
+  "title": "William Shakespeare",
+  "text": "Englantilainen näytelmäkirjailija (1564–1616), kirjoitti Hamletin, Macbethin ja noin 35 muuta näytelmää. Ajankuvasta hän ei välittänyt: hänen Böömissään on merenranta."
+ },
+ {
+  "terms": [
+   "Brutus ja Cassius"
+  ],
+  "title": "Brutus ja Cassius",
+  "text": "Roomalaiset senaattorit, jotka johtivat Caesarin murhaa 15. maaliskuuta 44 eaa. He hävisivät sodan Caesarin perillisille ja surmasivat itsensä kaksi vuotta myöhemmin Filippoissa."
+ },
+ {
+  "terms": [
+   "pleonasmi"
+  ],
+  "title": "Pleonasmi",
+  "text": "Turha sana, joka sanoo jo sanotun: märkä vesi, etukäteisvaroitus. Nimi tulee kreikan ylimäärää tarkoittavasta sanasta. Runossa se voi olla tyylikeino, virkakirjeessä harvoin."
+ },
+ {
+  "terms": [
+   "logos"
+  ],
+  "title": "Logos",
+  "text": "Kreikan sana, joka tarkoittaa puhetta, järkeä ja sanaa yhtä aikaa. Johanneksen evankeliumi alkaa sillä: alussa oli Sana. Samaa juurta on logiikka ja jokainen logia-loppuinen tiede."
+ },
+ {
+  "terms": [
+   "Orwellin"
+  ],
+  "title": "George Orwell",
+  "text": "Englantilainen kirjailija (1903–1950), oikealta nimeltään Eric Blair. Animal Farm eli Eläinten vallankumous pilkkasi Stalinin Neuvostoliittoa, ja usea kustantaja hylkäsi sen ennen vuotta 1945."
+ },
+ {
+  "terms": [
+   "Agora"
+  ],
+  "title": "Agora",
+  "text": "Kreikkalaisen kaupungin tori, jossa käytiin kauppaa, oikeutta ja politiikkaa. Ateenan agoralla Sokrates pysäytteli ihmisiä kysymyksillään. Julkisen paikan pelko, agorafobia, on saanut siitä nimensä."
+ },
+ {
+  "terms": [
+   "tamburiinia"
+  ],
+  "title": "Tamburiini",
+  "text": "Käsirumpu, jonka kehässä helisee pieniä metallilevyjä. Sellaista soitettiin jo antiikin juhlissa Dionysoksen ja Kybelen kunniaksi."
+ },
+ {
+  "terms": [
+   "kunnianloukkaukseksi"
+  ],
+  "title": "Kunnianloukkaus",
+  "text": "Rikos, jossa toisesta levitetään valheellista tai halventavaa. Suomessa siitä voi saada sakkoa tai törkeimmissä tapauksissa vankeutta. Entisaikaan kunniasta käytiin oikeutta jo kovista sanoista markkinoilla."
+ },
+ {
+  "terms": [
+   "kahvipöydässä",
+   "kahvikuppi",
+   "kahvia"
+  ],
+  "title": "Kahvi",
+  "text": "Suomalaiset kuuluvat maailman ahkerimpiin kahvinjuojiin. 1700-luvulla Ruotsin valtakunta kielsi kahvin useaan kertaan turhana ylellisyytenä, eikä mikään kielto pitänyt."
+ },
+ {
+  "terms": [
+   "lehtisessä"
+  ],
+  "title": "Arkkiveisu",
+  "text": "Halpa yhden paperiarkin painate, jota myytiin markkinoilla ja kadunkulmissa. Siinä oli laulu, pilajuttu tai murhakertomus ja karkea kuva. Meksikossa saman alan mestareita oli kuvan tekijä Manuel Manilla."
+ },
+ {
+  "terms": [
+   "erakkoa",
+   "erakko"
+  ],
+  "title": "Erakko",
+  "text": "Ihminen, joka on vetäytynyt yksinäisyyteen rukoilemaan. Ensimmäiset kristityt erakot asuivat Egyptin autiomaassa 200-luvulla. Tunnetuin heistä, Antonius, kävi kertomuksen mukaan jatkuvaa taistelua kiusauksia vastaan."
+ },
+ {
+  "terms": [
+   "kesähelteellä"
+  ],
+  "title": "Helle",
+  "text": "Suomessa päivä on hellepäivä, kun lämpötila nousee yli 25 asteen. Ennätys on 37,2 astetta, mitattu Liperissä heinäkuussa 2010."
+ },
+ {
+  "terms": [
+   "lushootseedin"
+  ],
+  "title": "Lushootseed",
+  "text": "Puget Soundin rannikon alkuperäiskansojen kieli Yhdysvaltain luoteiskulmassa. Viimeiset sen lapsena oppineet ovat kuolleet, mutta kieltä opetetaan taas kouluissa ja äänitteistä."
+ },
+ {
+  "terms": [
+   "prosopopoeiaksi"
+  ],
+  "title": "Prosopopoeia",
+  "text": "Puhetaidon keino, jossa poissaoleva, vainaja tai vaikkapa kaupunki pannaan puhumaan. Kreikkalainen nimi tarkoittaa kasvojen tekemistä: puhuja pukee naamion ylleen."
+ },
+ {
+  "terms": [
+   "Point Elliottin"
+  ],
+  "title": "Point Elliott",
+  "text": "Paikka Puget Soundin rannalla, nykyisessä Mukilteossa Seattlen pohjoispuolella. Vuoden 1855 sopimuksessa kansat luovuttivat maansa mutta pitivät oikeuden kalastaa. Siihen vedotaan oikeudessa yhä.",
+  "map": {
+   "lat": 47.95,
+   "lon": -122.3,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Point Elliott"
+  }
+ },
+ {
+  "terms": [
+   "filologi"
+  ],
+  "title": "Filologi",
+  "text": "Vanhojen tekstien ja kielten tutkija. Kreikan sana tarkoittaa sanojen rakastajaa. Filologi vertaa käsikirjoituksia ja kysyy, mitä kirjoittaja todella sanoi ja mitä muut ovat lisänneet."
+ },
+ {
+  "terms": [
+   "Isorokko"
+  ],
+  "title": "Isorokko",
+  "text": "Virustauti, joka tappoi Amerikan alkuperäiskansoista valtavan osan, koska heillä ei ollut siihen vastustuskykyä. Se on ainoa ihmisen tauti, joka on hävitetty kokonaan: viimeiset tapaukset olivat 1970-luvulla."
+ },
+ {
+  "terms": [
+   "sirottaa"
+  ],
+  "title": "Valon sironta",
+  "text": "Ilman molekyylit heittävät sinistä valoa sivuun enemmän kuin punaista. Siksi taivas on sininen. Mitä kauempana vuori on, sitä enemmän sinistä ilmaa on katsojan ja vuoren välissä."
+ },
+ {
+  "terms": [
+   "majakka"
+  ],
+  "title": "Majakka",
+  "text": "Merenkulkijan valo. Antiikin kuuluisin seisoi Aleksandrian Faroksen saarella. Suomen ensimmäinen majakka rakennettiin Utön saarelle 1753, ja ennen sähköä valoa vartioi majakanvartija perheineen."
+ },
+ {
+  "terms": [
+   "kehtolauluun",
+   "kehtolaulu"
+  ],
+  "title": "Kehtolaulu",
+  "text": "Laulu, jolla lapsi keinutetaan uneen. Vanhoissa suomalaisissa kehtolauluissa toivotaan joskus lasta Tuonelaan turvaan: köyhän äidin laulu oli lempeä, mutta sen sanat saattoivat olla synkkiä."
+ },
+ {
+  "terms": [
+   "Susan B. Anthony"
+  ],
+  "title": "Susan B. Anthony",
+  "text": "Yhdysvaltalainen naisasianainen (1820–1906), joka kiersi maata puhumassa yli viisikymmentä vuotta. Hänen kasvonsa painettiin dollarin kolikkoon vuonna 1979."
+ },
+ {
+  "terms": [
+   "syllogismiksi"
+  ],
+  "title": "Syllogismi",
+  "text": "Aristoteleen päättelyn malli: kaikki ihmiset ovat kuolevaisia, Sokrates on ihminen, siis Sokrates on kuolevainen. Jos kaksi ensimmäistä ovat totta, kolmatta ei voi väistää."
+ },
+ {
+  "terms": [
+   "Korkein oikeus"
+  ],
+  "title": "Yhdysvaltain korkein oikeus",
+  "text": "Yhdeksän tuomaria, joiden tulkinta perustuslaista on viimeinen sana. Vuoden 1875 tapauksessa Minor vastaan Happersett tuomioistuin päätti yksimielisesti, ettei kansalaisuus tuo äänioikeutta."
+ },
+ {
+  "terms": [
+   "limonadille"
+  ],
+  "title": "Limonadi",
+  "text": "Nimi tulee sitruunasta: ranskan limonade oli sitruunavettä. Pariisin limonadinmyyjillä oli 1600-luvulla oma ammattikuntansa. Kuplat lisättiin vasta 1700-luvun lopulla."
+ },
+ {
+  "terms": [
+   "valkolakki"
+  ],
+  "title": "Valkolakki",
+  "text": "Ylioppilaan lakki, jossa on musta reuna ja kultainen lyyra. Se otettiin käyttöön 1870-luvulla. Vappuaattona Helsingissä lakin saa myös Havis Amandan patsas."
+ },
+ {
+  "terms": [
+   "kardemummaa"
+  ],
+  "title": "Kardemumma",
+  "text": "Inkiväärin sukuinen Etelä-Intian mauste. Pohjolassa sitä pannaan pullaan, Arabian niemimaalla kahviin. Maku on pienissä mustissa siemenissä, ei vihreässä kodassa."
+ },
+ {
+  "terms": [
+   "kuutamossa",
+   "kuutamoyö"
+  ],
+  "title": "Kuutamo",
+  "text": "Kuu ei hohda itse, vaan heijastaa Auringon valoa, ja senkin huonosti: sen pinta on tumma kuin asfaltti. Silti täysikuu lumisella järvellä riittää melkein lukemiseen."
+ },
+ {
+  "terms": [
+   "kauppakaupungeissa"
+  ],
+  "title": "Hansa",
+  "text": "Keskiajan kauppakaupunkien liitto, jota johti Lyypekki. Siihen kuuluivat muun muassa Tallinna, Riika ja Visby. Hansalaivat toivat Turkuun suolaa ja veivät turkiksia ja kuivattua kalaa."
+ },
+ {
+  "terms": [
+   "Kotilot"
+  ],
+  "title": "Kotilo",
+  "text": "Nilviäinen, joka kantaa kuorta selässään ja liikkuu yhdellä jalalla oman limansa päällä. Vauhtia kertyy muutama metri tunnissa. Kuivuuden tullen se sulkee kuorensa ja odottaa."
+ },
+ {
+  "terms": [
+   "Nuotio"
+  ],
+  "title": "Nuotio",
+  "text": "Eränkävijän tuli. Yön yli palaa parhaiten rakovalkea: kaksi kelohonkaa päällekkäin ja kapea rako välissä. Se lämmittää nukkujaa tuntikausia lähes ilman vartiointia."
+ },
+ {
+  "terms": [
+   "saaristokylästä"
+  ],
+  "title": "Saaristo",
+  "text": "Suomen lounaisrannikolla on yksi maailman saaririkkaimmista merialueista, kymmeniätuhansia saaria ja luotoja. Maa kohoaa jääkauden jäljiltä yhä, joten uusia luotoja nousee merestä koko ajan.",
+  "map": {
+   "lat": 60.2,
+   "lon": 21.9,
+   "radius_km": 60,
+   "span_km": 500,
+   "label": "Saaristo"
+  }
+ },
+ {
+  "terms": [
+   "almuja"
+  ],
+  "title": "Almu",
+  "text": "Köyhälle annettu lahja. Sana tulee kreikan laupeutta merkitsevästä sanasta eleēmosynē, joka on kutistunut matkalla kielestä toiseen kahteen tavuun."
+ },
+ {
+  "terms": [
+   "melankolia"
+  ],
+  "title": "Melankolia",
+  "text": "Kreikan sana tarkoittaa mustaa sappea. Antiikin lääkärit uskoivat, että sitä oli surumielisissä liikaa. Oppi neljästä ruumiinnesteestä hallitsi lääketiedettä lähes kaksituhatta vuotta."
+ },
+ {
+  "terms": [
+   "jalopeuraksi"
+  ],
+  "title": "Jalopeura",
+  "text": "Leijonan nimi vanhoissa suomalaisissa raamatuissa. Peura tarkoitti ennen metsäneläintä yleensä, joten leijona oli jalo peto. Metsäpeuran kanssa sillä ei ole muuta yhteistä."
+ },
+ {
+  "terms": [
+   "lintuharrastaja"
+  ],
+  "title": "Lintuharrastus",
+  "text": "Suomessa on havaittu lähes viisisataa lintulajia. Innokkaimmat harrastajat, bongarit, ajavat yön yli nähdäkseen eksyneen harvinaisuuden. Sana bongari tulee ruotsin sanasta bong, kuitti."
+ },
+ {
+  "terms": [
+   "purjelaiva"
+  ],
+  "title": "Purjelaiva",
+  "text": "Maailman viimeinen suurten purjelaivojen laivasto kuului maarianhaminalaiselle Gustaf Eriksonille. Hänen aluksensa kuljettivat vehnää Australiasta Eurooppaan vielä 1940-luvulla."
+ },
+ {
+  "terms": [
+   "Gandhia"
+  ],
+  "title": "Mahatma Gandhi",
+  "text": "Intian vapausliikkeen johtaja (1869–1948), lakimies, joka kehräsi itse vaatteensa. Hän istui vankilassa yhteensä monta vuotta. Kunnianimi Mahatma tarkoittaa suurta sielua."
+ },
+ {
+  "terms": [
+   "Burman"
+  ],
+  "title": "Burma",
+  "text": "Nykyinen Myanmar Intian itäpuolella. Britit hallitsivat sitä 1800-luvulta, Japani valtasi sen 1942, ja se itsenäistyi 1948.",
+  "map": {
+   "lat": 21.0,
+   "lon": 96.0,
+   "radius_km": 500,
+   "span_km": 3000,
+   "label": "Burma"
+  }
+ },
+ {
+  "terms": [
+   "Bombayssa"
+  ],
+  "title": "Bombay",
+  "text": "Intian suurin kaupunki, vuodesta 1995 viralliselta nimeltään Mumbai. Portugalilaiset luovuttivat sen saaret Englannin kuninkaalle 1661 prinsessan myötäjäisinä.",
+  "map": {
+   "lat": 18.96,
+   "lon": 72.81,
+   "radius_km": 0,
+   "span_km": 2500,
+   "label": "Bombay"
+  }
+ },
+ {
+  "terms": [
+   "Robert Burns"
+  ],
+  "title": "Robert Burns",
+  "text": "Skotlannin kansallisrunoilija (1759–1796), maanviljelijän poika. Hänen muistokseen syödään 25. tammikuuta haggista, ja hänen runoaan Auld Lang Syne lauletaan uutenavuotena ympäri maailman."
+ },
+ {
+  "terms": [
+   "Hindustaninkielinen",
+   "hindustaniksi"
+  ],
+  "title": "Hindustani",
+  "text": "Pohjois-Intian yhteinen puhekieli, josta hindi ja urdu ovat syntyneet. Puhuttuina ne ymmärtävät toisiaan, mutta hindiä kirjoitetaan intialaisin ja urdua arabialaisin kirjaimin."
+ },
+ {
+  "terms": [
+   "Mantra"
+  ],
+  "title": "Mantra",
+  "text": "Sanskritin sana pyhälle sanalle tai lauseelle, jota toistetaan mielessä tai ääneen. Vanhimmat mantrat ovat Veda-kirjoissa, yli kolmentuhannen vuoden takaa."
+ },
+ {
+  "terms": [
+   "lootuksenlehteä"
+  ],
+  "title": "Lootus",
+  "text": "Aasian lammikoiden vesikasvi, buddhalaisuuden puhtauden vertauskuva: se nousee mudasta tahrattomana. Lehden pinta hylkii vettä niin hyvin, että pisara vierii pois ja vie lian mukanaan."
+ },
+ {
+  "terms": [
+   "höyrylaiva"
+  ],
+  "title": "Höyrylaiva",
+  "text": "Alus, jota liikuttaa höyrykone. Suomen ensimmäinen, Ilmarinen, lähti Saimaan alueen vesille 1833. Savonlinnan ja Kuopion laivat veivät sekä matkustajia, halkoja että voita."
+ },
+ {
+  "terms": [
+   "haamu"
+  ],
+  "title": "Haamu",
+  "text": "Vainajan hahmo, joka näyttäytyy eläville. Hamletin isän haamu kulkee Helsingørin linnan muurilla ja vaatii kostoa. Perimätiedon mukaan Shakespeare esitti juuri sitä osaa itse."
+ },
+ {
+  "terms": [
+   "vainu",
+   "Vainu"
+  ],
+  "title": "Vainu",
+  "text": "Eläimen hajuaisti, joka johdattaa saaliin jäljille. Koiran nenässä on satoja miljoonia hajuaistinsoluja, ihmisellä vain muutamia miljoonia."
+ },
+ {
+  "terms": [
+   "Aleksanteri Suuri"
+  ],
+  "title": "Aleksanteri Suuri",
+  "text": "Makedonian kuningas (356–323 eaa.), joka valloitti Persian ja eteni Intiaan asti. Hän löysi vihollisensa Dareioksen tämän omien miesten surmaamana ja hautasi hänet kuninkaan tavoin."
+ },
+ {
+  "terms": [
+   "kohtalottaret"
+  ],
+  "title": "Kohtalottaret",
+  "text": "Kreikan moirat: Klotho kehrää elämän langan, Lakhesis mittaa sen ja Atropos katkaisee. Edes Zeus ei mielellään sekaantunut heidän työhönsä."
+ },
+ {
+  "terms": [
+   "Laakeriseppele"
+  ],
+  "title": "Laakeriseppele",
+  "text": "Apollon puun oksista punottu seppele, jolla kruunattiin runoilijoita ja voittoisia sotapäälliköitä. Laakerinmarjoista on johdettu myös laureaatti, kuten nobelistia joskus kutsutaan."
+ },
+ {
+  "terms": [
+   "seppä"
+  ],
+  "title": "Seppä",
+  "text": "Kylän raudan taitaja, joka teki naulat, hevosenkengät ja kirveet. Tulen kanssa työskentelevää miestä pidettiin vähän tietäjänä. Sana tarkoitti ennen kaikkea taituria: puuseppä, runoseppä."
+ },
+ {
+  "terms": [
+   "omenatarha"
+  ],
+  "title": "Omenatarha",
+  "text": "Tarhaomenan villi kantamuoto kasvaa Keski-Aasian vuorilla. Siementä kylvämällä ei saa samaa lajiketta, joten hyvä omenapuu jatkuu vain varttamalla: jokainen on oksa jostakin vanhemmasta puusta."
+ },
+ {
+  "terms": [
+   "venäjän murteista"
+  ],
+  "title": "Venäjän murteet",
+  "text": "Suomen itäinen naapurikieli on antanut arkisia sanoja, usein suoraan torilta ja kylistä: tavara, lusikka ja kapusta. Itämurteissa niitä on eniten."
+ },
+ {
+  "terms": [
+   "uhmaikä"
+  ],
+  "title": "Uhmaikä",
+  "text": "Kahden kolmen vuoden iässä lapsi huomaa olevansa oma ihmisensä, jolla on oma tahto. Kehityspsykologit pitävät ein harjoittelua tärkeänä, vaikka kaupan kassajonossa se ei siltä tunnu."
+ },
+ {
+  "terms": [
+   "lampi"
+  ],
+  "title": "Lampi",
+  "text": "Järveä pienempi seisova vesi. Virallista rajaa ei ole: jokin lampi on suurempi kuin moni järveksi nimetty. Metsien pimeitä suolampia on pidetty pohjattomina."
+ },
+ {
+  "terms": [
+   "aisoissa"
+  ],
+  "title": "Aisat",
+  "text": "Kärryjen tai reen kaksi pitkää puuta, joiden väliin hevonen valjastetaan. Ne pitävät vedon suorana. Joka pysyy aisoissa, tekee mitä pitää, ja joka hyppää aisan yli, on uskoton."
+ },
+ {
+  "terms": [
+   "pondus"
+  ],
+  "title": "Pondus",
+  "text": "Latinan sana painolle. Se kulki germaanien kautta suomen punnaksi, ja siitä tulevat myös englannin pound ja ranskan pondérer, punnita. Suomessa painoa mitattiin ennen nauloissa, ja yksi naula oli noin 425 grammaa."
+ },
+ {
+  "terms": [
+   "hehkulamppu"
+  ],
+  "title": "Hehkulamppu",
+  "text": "Lamppu, jossa ohut lanka hehkuu ilmattomassa kuvussa. Edison sai omansa kestämään 1879. Suomen ensimmäiset sähkövalot syttyivät Finlaysonin tehtaassa Tampereella jo keväällä 1882."
+ },
+ {
+  "terms": [
+   "tammet"
+  ],
+  "title": "Tammi",
+  "text": "Jalopuu, joka voi elää satoja vuosia ja kasvaa Suomessa villinä vain lounaisrannikon tuntumassa. Ruotsin vallan aikana tammet kuuluivat kruunulle, koska niistä rakennettiin sotalaivoja."
+ },
+ {
+  "terms": [
+   "kaihoisa"
+  ],
+  "title": "Kaihoisa",
+  "text": "Hiljaisen ikävän sävyttämä. Se on suomalaisen tangon perustunne: Unto Monosen Satumaassa laulaja kaipaa maahan aavan meren tuolla puolen eikä pääse sinne koskaan."
+ },
+ {
+  "terms": [
+   "Enkelin"
+  ],
+  "title": "Enkeli",
+  "text": "Jumalan sanansaattaja. Kreikan angelos tarkoitti aivan tavallista viestinviejää, ennen kuin sana sai siivet. Siivet ilmestyivät enkeleille kristillisessä taiteessa vasta 300-luvun lopulla."
+ },
+ {
+  "terms": [
+   "liioitteleva"
+  ],
+  "title": "Hyperbola",
+  "text": "Liioittelu tyylikeinona: olen odottanut sata vuotta. Kuulija ei pidä sitä valheena, koska molemmat tietävät pelin säännöt. Kreikan sana tarkoittaa yli heittämistä."
+ },
+ {
+  "terms": [
+   "välirauhan"
+  ],
+  "title": "Välirauha",
+  "text": "Syyskuun 19. päivänä 1944 Moskovassa allekirjoitettu sopimus päätti jatkosodan. Suomi luovutti Karjalan ja Petsamon, maksoi sotakorvaukset tavarana ja joutui ajamaan saksalaiset pois Lapista."
+ },
+ {
+  "terms": [
+   "valvontakomissio"
+  ],
+  "title": "Valvontakomissio",
+  "text": "Liittoutuneiden elin, joka valvoi Helsingissä välirauhan ehtoja 1944–1947. Käytännössä se oli neuvostoliittolainen, ja sen päämaja oli hotelli Tornissa keskellä kaupunkia."
+ },
+ {
+  "terms": [
+   "Helkavirtensä"
+  ],
+  "title": "Helkavirret",
+  "text": "Eino Leinon runokokoelma vuodelta 1903. Hän kirjoitti kansanrunon mitalla mutta omista tunteistaan. Nimi viittaa Sääksmäen Ritvalan helkaan, tyttöjen ikivanhaan kevätkulkueeseen."
+ },
+ {
+  "terms": [
+   "synestesia"
+  ],
+  "title": "Synestesia",
+  "text": "Aistit sekoittuvat: ääni on pehmeä, väri huutaa. Runossa se on tyylikeino, mutta jotkut ihmiset todella näkevät kirjaimet tai sävelet väreinä."
+ },
+ {
+  "terms": [
+   "ruisrääkkä"
+  ],
+  "title": "Ruisrääkkä",
+  "text": "Heinikossa piilotteleva lintu, jonka narisevan äänen kuulee kesäyönä mutta jota tuskin koskaan näkee. Se kävelee mieluummin kuin lentää, ja silti se muuttaa talveksi Afrikkaan."
+ },
+ {
+  "terms": [
+   "alkusointua"
+  ],
+  "title": "Alkusointu",
+  "text": "Sanat alkavat samalla äänteellä: vaka vanha Väinämöinen. Suomalainen kansanruno ei tarvinnut loppusointuja, koska alkusointu piti säkeen koossa ja auttoi muistamaan sen."
+ },
+ {
+  "terms": [
+   "Sortovuosien"
+  ],
+  "title": "Sortovuodet",
+  "text": "Vuodet 1899–1905 ja 1908–1917, jolloin Venäjä yritti karsia Suomen itsehallinnon. Puoli miljoonaa suomalaista allekirjoitti vastalauseen kahdessa viikossa, mutta keisari ei ottanut lähetystöä vastaan."
+ },
+ {
+  "terms": [
+   "Tuu-tikki"
+  ],
+  "title": "Tuu-tikki",
+  "text": "Muumilaakson rauhallinen talviasukas, jolla on raitapaita, puukko ja pipo. Esikuva oli graafikko Tuulikki Pietilä, Tove Janssonin elämänkumppani yli neljäkymmentä vuotta."
+ },
+ {
+  "terms": [
+   "Vänrikki Stoolin"
+  ],
+  "title": "Vänrikki Stoolin tarinat",
+  "text": "Runebergin runokokoelma vuosilta 1848 ja 1860. Vanha sotilas kertoo ylioppilaalle Suomen sodasta, jonka Ruotsi hävisi 1808–1809. Runot tekivät häviäjistä sankareita."
+ },
+ {
+  "terms": [
+   "Fredrik Pacius",
+   "Paciuksen"
+  ],
+  "title": "Fredrik Pacius",
+  "text": "Hampurissa syntynyt säveltäjä (1809–1891), Helsingin yliopiston musiikinopettaja. Samaa sävelmää laulaa myös Viro: se on sen kansallislaulu Mu isamaa, mu õnn ja rõõm."
+ },
+ {
+  "terms": [
+   "Kumpulan"
+  ],
+  "title": "Kumpula",
+  "text": "Vanha kartano ja nykyinen Helsingin kaupunginosa. Ylioppilaiden kevätjuhlassa sen niityllä kuultiin Maamme-laulu ensi kerran toukokuussa 1848.",
+  "map": {
+   "lat": 60.21,
+   "lon": 24.965,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Kumpula"
+  }
+ },
+ {
+  "terms": [
+   "Paavo Cajanderin"
+  ],
+  "title": "Paavo Cajander",
+  "text": "Runoilija ja kääntäjä (1846–1913), joka suomensi melkein kaikki Shakespearen näytelmät. Työhön kului yli kolmekymmentä vuotta."
+ },
+ {
+  "terms": [
+   "apostrofi"
+  ],
+  "title": "Apostrofi (tyylikeino)",
+  "text": "Puhuja kääntyy suoraan jonkun poissaolevan tai mykän puoleen: oi maa, oi kuolema. Kreikan sana tarkoittaa poiskääntymistä, siis yleisöstä jonnekin muualle."
+ },
+ {
+  "terms": [
+   "Galilei"
+  ],
+  "title": "Galileo Galilei",
+  "text": "Italialainen tähtitieteilijä (1564–1642). Roomassa hänet pakotettiin 1633 perumaan väite, että Maa kiertää Aurinkoa, ja hän eli loppuikänsä kotiarestissa. Descartes jätti silloin oman maailmaselityksensä julkaisematta."
+ },
+ {
+  "terms": [
+   "Ekhnatonin"
+  ],
+  "title": "Ekhnaton",
+  "text": "Egyptin faarao 1300-luvulla eaa. Hän hylkäsi vanhat jumalat Aurinkokiekon, Atonin, vuoksi ja rakensi sille uuden pääkaupungin. Kuoleman jälkeen hänen nimensä hakattiin pois muistomerkeistä."
+ },
+ {
+  "terms": [
+   "Punaisenmeren"
+  ],
+  "title": "Punainenmeri",
+  "text": "Afrikan ja Arabian välinen kapea meri. Nimen syytä ei tiedetä: se voi johtua punertavasta levästä tai vanhasta tavasta nimetä ilmansuuntia väreillä, jolloin punainen oli etelä.",
+  "map": {
+   "lat": 21.0,
+   "lon": 38.0,
+   "radius_km": 700,
+   "span_km": 3500,
+   "label": "Punainenmeri"
+  }
+ },
+ {
+  "terms": [
+   "Finlandia-talossa"
+  ],
+  "title": "Finlandia-talo",
+  "text": "Alvar Aallon valkoinen konsertti- ja kongressitalo Töölönlahden rannalla, valmis 1971. Sen italialainen marmori alkoi käpristyä Suomen pakkasissa, ja koko julkisivu on jouduttu vaihtamaan kahdesti."
+ },
+ {
+  "terms": [
+   "suomettumisesta"
+  ],
+  "title": "Suomettuminen",
+  "text": "Saksalaisten 1960-luvulla yleistämä sana Finnlandisierung. Se tarkoittaa pientä maata, joka pysyy vapaana mutta varoo sanojaan ison naapurin vuoksi. Suomessa sana koettiin loukkaukseksi."
+ },
+ {
+  "terms": [
+   "Václav Havel"
+  ],
+  "title": "Václav Havel",
+  "text": "Näytelmäkirjailija (1936–2011), joka istui vankilassa mielipiteidensä vuoksi. Joulukuussa 1989, samettivallankumouksen lopuksi, hänestä tuli Tšekkoslovakian presidentti."
+ },
+ {
+  "terms": [
+   "Berliiniin",
+   "Berliinin"
+  ],
+  "title": "Berliinin muuri",
+  "text": "Itä-Saksa rakensi muurin elokuussa 1961 estääkseen omia kansalaisiaan lähtemästä länteen. Se jakoi kaupungin 28 vuotta. Portit avautuivat 9. marraskuuta 1989, osittain väärin ymmärretyn tiedotteen vuoksi.",
+  "map": {
+   "lat": 52.52,
+   "lon": 13.4,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Berliinin muuri"
+  }
+ },
+ {
+  "terms": [
+   "Naton",
+   "Nato"
+  ],
+  "title": "Nato",
+  "text": "Pohjois-Atlantin puolustusliitto, perustettu 1949. Sen viides artikla sanoo, että hyökkäys yhtä vastaan on hyökkäys kaikkia vastaan. Siihen on vedottu kerran, syyskuussa 2001."
+ },
+ {
+  "terms": [
+   "olympiastadionin"
+  ],
+  "title": "Helsingin olympiastadion",
+  "text": "Valkoinen funkisrakennus, jonka torni on 72 metriä korkea. Se rakennettiin vuoden 1940 kisoihin, jotka sota perui. Olympiatuli syttyi siellä vasta 1952, ja viestin toi stadionille Paavo Nurmi."
+ },
+ {
+  "terms": [
+   "sivistyneistö"
+  ],
+  "title": "Sivistyneistö",
+  "text": "Koulutettu säätyläistö: papit, virkamiehet ja opettajat. Heidän kotikielensä oli Suomessa 1800-luvulle asti ruotsi. Vuonna 1906 kymmenettuhannet vaihtoivat ruotsinkielisen sukunimensä suomalaiseen."
+ },
+ {
+  "terms": [
+   "maistraatin"
+  ],
+  "title": "Maistraatti",
+  "text": "Kaupungin hallitus ja oikeus Ruotsin ja Venäjän ajan Suomessa: pormestari ja raatimiehet, jotka kokoontuivat raatihuoneella. Sana tulee latinan sanasta magistratus, viranomainen."
+ },
+ {
+  "terms": [
+   "Viipurin"
+  ],
+  "title": "Viipuri",
+  "text": "Karjalan pääkaupunki Suomenlahden perukassa, vanha linna- ja kauppakaupunki, jossa puhuttiin ainakin suomea, ruotsia, saksaa ja venäjää. Suomi menetti sen Neuvostoliitolle 1944.",
+  "map": {
+   "lat": 60.71,
+   "lon": 28.73,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Viipuri"
+  }
+ },
+ {
+  "terms": [
+   "kaupungistunut"
+  ],
+  "title": "Suuri muutto",
+  "text": "1960- ja 1970-luvulla Suomi muuttui maatalousmaasta kaupunkien maaksi harvinaisen nopeasti. Satojatuhansia lähti kotikylistään etelän lähiöihin ja Ruotsin autotehtaisiin."
+ },
+ {
+  "terms": [
+   "Linuxin",
+   "Linux"
+  ],
+  "title": "Linux",
+  "text": "Vapaa käyttöjärjestelmän ydin, jota kuka tahansa saa lukea, muuttaa ja jakaa. Sen tunnuseläin on pingviini. Maailman kaikki viisisataa nopeinta supertietokonetta toimivat sillä."
+ },
+ {
+  "terms": [
+   "Abu Dhabin"
+  ],
+  "title": "Abu Dhabi",
+  "text": "Arabiemiraattien pääkaupunki Persianlahden saarella. Yas Marinan rata avattiin 2009, ja kisa alkaa siellä auringonlaskussa ja päättyy valonheittimien alla.",
+  "map": {
+   "lat": 24.47,
+   "lon": 54.4,
+   "radius_km": 0,
+   "span_km": 1200,
+   "label": "Abu Dhabi"
+  }
+ },
+ {
+  "terms": [
+   "mäkihyppääjä",
+   "mäkihypyssä"
+  ],
+  "title": "Mäkihyppy",
+  "text": "Laji, joka syntyi Norjassa 1800-luvun alussa. Hyppääjä lähtee mäestä noin yhdeksänkymmenen kilometrin tuntivauhdilla ja liitää suksien päällä jalkapallokentän mitan."
+ },
+ {
+  "terms": [
+   "kansakoulun",
+   "Kansakoulu"
+  ],
+  "title": "Kansakoulu",
+  "text": "Suomen kaikille avoin alkeiskoulu, jonka suunnitteli pappi Uno Cygnaeus. Asetus annettiin 1866. Käsityöt kuuluivat opetukseen alusta asti, mitä muualla maailmassa tultiin ihmettelemään."
+ },
+ {
+  "terms": [
+   "Nobelin"
+  ],
+  "title": "Nobelin kirjallisuuspalkinto",
+  "text": "Ruotsin akatemian vuodesta 1901 jakama palkinto. Sillanpää sai sen marraskuussa 1939, ja talvisota alkoi muutaman viikon päästä. Hän on yhä ainoa suomalainen, joka on saanut juuri kirjallisuuden Nobelin."
+ },
+ {
+  "terms": [
+   "mäkitupalaisen"
+  ],
+  "title": "Mäkitupalainen",
+  "text": "Mökkiläinen, joka asui toisen maalla ja maksoi siitä työllä. Peltoa oli perunamaan verran. Torppari viljeli jo pientä tilaa, mäkitupalainen eli päiväpalkasta."
+ },
+ {
+  "terms": [
+   "pettuleipää"
+  ],
+  "title": "Pettuleipä",
+  "text": "Männyn kuoren alta otetusta nilasta jauhettua leipää, johon sekoitettiin sen verran viljaa kuin oli. Se täytti vatsan nälkävuosina, mutta ravitsi heikosti ja maistui kitkerältä."
+ },
+ {
+  "terms": [
+   "agitaattorit"
+  ],
+  "title": "Agitaattori",
+  "text": "Puolueen kiertävä puhuja, joka innosti väkeä äänestämään ja järjestäytymään. Vuosina 1906 ja 1907 heitä tuli syrjäisimpiinkin kyliin, joissa politiikasta ei ollut ennen kuultu."
+ },
+ {
+  "terms": [
+   "Suomussalmella"
+  ],
+  "title": "Suomussalmi",
+  "text": "Kainuun pitäjä itärajan tuntumassa. Kianto rakensi sinne kotinsa Turjanlinnan. Joulukuussa 1939 pitäjässä käytiin yksi talvisodan tunnetuimmista taisteluista.",
+  "map": {
+   "lat": 64.88,
+   "lon": 28.9,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Suomussalmi"
+  }
+ },
+ {
+  "terms": [
+   "tasa-arvon päivä"
+  ],
+  "title": "Minna Canthin päivä",
+  "text": "Suomessa liputetaan 19. maaliskuuta Minna Canthille ja tasa-arvolle. Canth sai virallisen liputuspäivän vuonna 2007 ensimmäisenä suomalaisena naisena."
+ },
+ {
+  "terms": [
+   "Kuopiolainen"
+  ],
+  "title": "Kuopio",
+  "text": "Savon kaupunki Kallaveden rannalla. Minna Canth piti siellä lankakauppaa, elätti seitsemän lastaan ja kokosi salonkiinsa nuoret kirjailijat Juhani Ahosta alkaen.",
+  "map": {
+   "lat": 62.89,
+   "lon": 27.68,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Kuopio"
+  }
+ },
+ {
+  "terms": [
+   "siasta säkissä"
+  ],
+  "title": "Pig in a poke",
+  "text": "Näin sama sanonta kuuluu englanniksi. Poke on vanha sana säkille, ja siitä on tehty pikkusäkki, pocket, tasku. Itse poke elää enää lähinnä tässä sanonnassa."
+ },
+ {
+  "terms": [
+   "siima"
+  ],
+  "title": "Siima",
+  "text": "Ongen lanka. Se punottiin ennen hevosen häntäjouhista, mieluiten vaaleista, jotta kala ei näkisi sitä. Nailon syrjäytti jouhet vasta toisen maailmansodan jälkeen."
+ },
+ {
+  "terms": [
+   "muurahaiskekoa"
+  ],
+  "title": "Muurahaiskeko",
+  "text": "Kekomuurahaisten pesä havunneulasista ja risuista. Suuri osa siitä on maan alla. Keko toimii kuin talo, jossa on ilmanvaihto ja keskuslämmitys, ja sama pesä voi olla asuttu vuosikymmeniä."
+ },
+ {
+  "terms": [
+   "talonpoikaistalossa"
+  ],
+  "title": "Tupa",
+  "text": "Talonpoikaistalon suuri huone, jossa koko väki söi, nukkui ja teki käsitöitä saman uunin lämmössä. Pöydän päässä istui isäntä, ja jokaisella oli paikkansa penkillä."
+ },
+ {
+  "terms": [
+   "Hevoskaupoissa"
+  ],
+  "title": "Hevoskauppa",
+  "text": "Kauppa, jossa kumpikin epäili toista. Ostaja katsoi hevosen iän hampaista, ja myyjä keksi syyn ontumiselle. Siksi hevoskauppa tarkoittaa yhä kovaa tinkimistä, myös politiikassa."
+ },
+ {
+  "terms": [
+   "karille"
+  ],
+  "title": "Kari",
+  "text": "Vedenalainen tai juuri pinnan rikkova kallio, laivan pahin vihollinen. Suomen rannikko on niitä täynnä, joten vaarallisilla väylillä käytettiin luotseja jo Ruotsin vallan aikana."
+ },
+ {
+  "terms": [
+   "Abigail"
+  ],
+  "title": "Abigail",
+  "text": "Rikkaan ja töykeän Nabalin viisas vaimo Vanhassa testamentissa. Hän lepytti kostoretkellä olevan Daavidin ruualla ja puheella. Nabalin kuoltua Daavid kosi häntä."
+ },
+ {
+  "terms": [
+   "aitaan"
+  ],
+  "title": "Riukuaita",
+  "text": "Vanha suomalainen aita kuusen riu'uista ja seipäistä. Nauloja ei tarvittu: vitsakset väännettiin tuoreesta kuusesta tai katajasta. Aita piti lehmät metsässä ja poissa pellolta."
+ },
+ {
+  "terms": [
+   "teroitettiin"
+  ],
+  "title": "Tahko",
+  "text": "Pyörivä hiekkakivi, jolla teroitettiin kirveet ja viikatteet. Yksi väänsi kampea, toinen painoi terää, ja vettä valutettiin päälle. Kammen vääntäminen oli lasten inhotuin työ."
+ },
+ {
+  "terms": [
+   "Sotakielessä"
+  ],
+  "title": "Tuli (sotakieli)",
+  "text": "Ampumista kutsutaan tuleksi, koska vanhat aseet todella sytytettiin palavalla sytyttimellä eli luntulla. Siitä jäivät kieleen tulitauko, tulilinja ja tulikaste."
+ },
+ {
+  "terms": [
+   "oikealla kädellä",
+   "oikeaa kättä"
+  ],
+  "title": "Oikea käsi",
+  "text": "Noin joka kymmenes ihminen on vasenkätinen. Heidät pakotettiin pitkään syömään ja kirjoittamaan oikealla. Oikea tarkoittaa suomeksi sekä suuntaa että sitä, mikä on oikein."
+ },
+ {
+  "terms": [
+   "elantoa"
+  ],
+  "title": "Elanto",
+  "text": "Toimeentulo, se millä eletään. Vuonna 1905 helsinkiläiset työläiset perustivat Elanto-nimisen osuuskunnan leipomaan hyvää ja puhdasta leipää, kun kauppojen leipä oli huonoa."
+ },
+ {
+  "terms": [
+   "Kaivoon"
+  ],
+  "title": "Kaivo",
+  "text": "Talon vesilähde, jonka paikan näytti usein kaivonkatsoja: hän kulki pajunoksa käsissään ja uskoi sen painuvan alas suonen kohdalla. Vettä nostettiin vintillä, pitkällä vipuvarrella."
+ },
+ {
+  "terms": [
+   "Suomen talvessa"
+  ],
+  "title": "Suomen talvi",
+  "text": "Lapissa lumi peittää maan noin puolet vuodesta, ja Utsjoella aurinko pysyy poissa lähes kaksi kuukautta. Etelässäkin joulukuun päivä on vajaan kuuden tunnin mittainen."
+ },
+ {
+  "terms": [
+   "Kansansadussa"
+  ],
+  "title": "Kansansatu",
+  "text": "Suullisesti kulkenut kertomus. Samat sadut tunnetaan Irlannista Intiaan, ja suomalainen Antti Aarne laati niille vuonna 1910 luettelon numeroineen. Tutkijat käyttävät sen jatkajaa yhä."
+ },
+ {
+  "terms": [
+   "kärpäslätkän"
+  ],
+  "title": "Kärpäslätkä",
+  "text": "Verkkolätkä keksittiin Yhdysvalloissa vuoden 1900 tienoilla. Lätkän on oltava reikäinen: umpinainen levy työntää edellään ilmaa, ja kärpänen tuntee sen ajoissa."
+ },
+ {
+  "terms": [
+   "Kissa vartioi"
+  ],
+  "title": "Kissa",
+  "text": "Kissa kesyyntyi Lähi-idässä noin 10 000 vuotta sitten, kun viljavarastot houkuttelivat hiiriä ja hiiret kissoja. Se muutti ihmisten luo oikeastaan itse, työpaikan perässä."
+ },
+ {
+  "terms": [
+   "Vihainen härkä"
+  ],
+  "title": "Härkä",
+  "text": "Vetohärkänä kastroitu, siitoshärkänä arvaamaton. Härkä ei erota punaista: härkätaistelussa sitä ärsyttää viitan liike, ei väri."
+ },
+ {
+  "terms": [
+   "nyrkkeilijä"
+  ],
+  "title": "Nyrkkeily",
+  "text": "Nykyiset säännöt käsineineen ja kolmen minuutin erineen ovat vuodelta 1867 ja saivat nimensä Queensberryn markiisista. Ennen pyyhettä luovuttamisen merkkinä heitettiin kehään pesusieni."
+ },
+ {
+  "terms": [
+   "Matteuksen"
+  ],
+  "title": "Matteuksen evankeliumi",
+  "text": "Uuden testamentin ensimmäinen kirja. Siinä on vuorisaarna, josta suomeen on jäänyt sanonta toisensa jälkeen: maan suola, silmä silmästä, kynttilä vakan alla ja helmet sioille."
+ },
+ {
+  "terms": [
+   "islamilainen"
+  ],
+  "title": "Taivasmatka",
+  "text": "Islamilaisen perinteen mukaan Muhammad matkasi yhdessä yössä Mekasta Jerusalemiin ja nousi sieltä seitsemän taivaan läpi. Jokaisessa häntä tervehti aiempi profeetta."
+ },
+ {
+  "terms": [
+   "uskomuksen"
+  ],
+  "title": "Nimen mahti",
+  "text": "Vaarallista ei pitänyt mainita nimeltä, ettei se kuulisi ja tulisi. Siksi sudesta puhuttiin hukkana ja karhusta otsona. Sama varovaisuus tunnetaan suuressa osassa maailmaa."
+ },
+ {
+  "terms": [
+   "Saarnaajasta"
+  ],
+  "title": "Saarnaajan kirja",
+  "text": "Vanhan testamentin mietiskelevä kirja, josta ovat turhuuksien turhuus ja ei mitään uutta auringon alla. Heprealainen nimi on Kohelet, kokoonkutsuja."
+ },
+ {
+  "terms": [
+   "varvun"
+  ],
+  "title": "Varpu",
+  "text": "Matala, puuvartinen kasvi, kuten mustikka, puolukka ja kanerva. Varvut peittävät suomalaisen metsän pohjan. Mustikka pudottaa lehtensä syksyllä, puolukka pitää ne vihreinä lumen alla."
+ },
+ {
+  "terms": [
+   "kolmas jalka"
+  ],
+  "title": "Sfinksin arvoitus",
+  "text": "Kreikkalaisessa tarussa Sfinksi kysyi, mikä kulkee aamulla neljällä, päivällä kahdella ja illalla kolmella jalalla. Vastaus on ihminen. Kolmas jalka on vanhuksen keppi, ja sen arvasi Oidipus."
+ },
+ {
+  "terms": [
+   "Kahden tikun"
+  ],
+  "title": "Tikku",
+  "text": "Ohut puunsäle. Tulitikku on 1800-luvun keksintö: ensimmäiset syttyivät mihin tahansa ja joskus taskussa. Ruotsalaiset siirsivät fosforin rasian kylkeen ja tekivät varmuustikusta maailmanmenestyksen."
+ },
+ {
+  "terms": [
+   "Tuhansien järvien maassa"
+  ],
+  "title": "Tuhansien järvien maa",
+  "text": "Suomessa on laskettu 187 888 vähintään viiden aarin kokoista järveä ja lampea. Ne ovat jääkauden jättämiä painanteita, ja useimmat ovat hyvin matalia."
+ },
+ {
+  "terms": [
+   "lempeä tapa sanoa"
+  ],
+  "title": "Kiertoilmaus",
+  "text": "Suomalainen keksii järjettömyydelle aina uuden kuvan: kaikki muumit eivät ole laaksossa, kaikki inkkarit eivät ole kanootissa. Kaavaan voi lisätä omansa, ja jokainen ymmärtää."
+ },
+ {
+  "terms": [
+   "eksyy"
+  ],
+  "title": "Metsänpeitto",
+  "text": "Vanhan uskomuksen mukaan metsä saattoi kätkeä kulkijan: tutut paikat näyttivät vierailta eikä huuto kuulunut. Siitä pääsi kääntämällä takin nurin tai vaihtamalla kengät väärään jalkaan."
+ },
+ {
+  "terms": [
+   "Villainen"
+  ],
+  "title": "Villa",
+  "text": "Lampaan karva, josta kehrätään lankaa. Kuidut ovat kiharia ja pidättävät ilmaa, siksi villa lämmittää. Se voi imeä kolmanneksen painostaan kosteutta tuntumatta märältä."
+ },
+ {
+  "terms": [
+   "Herne"
+  ],
+  "title": "Herne",
+  "text": "Vanhimpia viljelykasveja, tuttu jo kivikauden Lähi-idästä. Suomessa hernekeittoa syödään torstaisin, luultavasti keskiajan peruina: rasvainen ateria kantoi yli perjantain paaston."
+ },
+ {
+  "terms": [
+   "pyykille"
+  ],
+  "title": "Pyykki",
+  "text": "Vaatteet pestiin ennen lipeässä, jota saatiin koivun tuhkasta ja kuumasta vedestä. Suuri pyykki tehtiin vain muutaman kerran vuodessa ja huuhdottiin järvessä, talvellakin avannossa."
+ },
+ {
+  "terms": [
+   "Ellu"
+  ],
+  "title": "Ellu",
+  "text": "Kutsumamuoto nimistä kuten Elli, Ellen tai Elina. Sanonnan Ellusta on tarjottu montakin selitystä, mutta yhtäkään emäntää ei ole löytynyt, vain hänen vapaasti kulkevat kanansa."
+ },
+ {
+  "terms": [
+   "potkuun"
+  ],
+  "title": "Potkut",
+  "text": "Erottaminen työstä. Suomessa ja Ruotsissa työntekijä saa potkut, Englannissa säkin eli get the sack. Selityksen mukaan työkalusäkki annettiin mukaan, kun mies lähti."
+ },
+ {
+  "terms": [
+   "kukaan ei puhu"
+  ],
+  "title": "Norsu olohuoneessa",
+  "text": "Englannin kuva samasta asiasta on norsu huoneessa: kaikki näkevät sen, kukaan ei mainitse sitä. Suomalaisille riitti kissa, mutta se pitää sentään nostaa pöydälle."
+ },
+ {
+  "terms": [
+   "kirkonkellon"
+  ],
+  "title": "Kirkonkello",
+  "text": "Pronssista valettu kello, joka kutsui kirkkoon ja soi myös tulipalon ja vainajan merkiksi. Suomessa kellot ripustettiin usein erilliseen puiseen kellotapuliin kirkon viereen."
+ },
+ {
+  "terms": [
+   "Suolainen"
+  ],
+  "title": "Suola",
+  "text": "Suomen kylmässä meressä ei ole tarpeeksi suolaa keitettäväksi, joten se tuotiin laivoilla aina Espanjasta ja Portugalista asti. Ilman sitä kala ja liha eivät säilyneet yli talven."
+ },
+ {
+  "terms": [
+   "tieverkosto"
+  ],
+  "title": "Rooman tiet",
+  "text": "Roomalaiset kivesivät noin 80 000 kilometriä valtateitä. Matkat mitattiin mailin välein pystytetyistä kivistä, ja Rooman forumilla seisoi kullattu virstanpylväs, johon teiden sanottiin päättyvän.",
+  "map": {
+   "lat": 41.89,
+   "lon": 12.48,
+   "radius_km": 0,
+   "span_km": 3000,
+   "label": "Rooman tiet"
+  }
+ },
+ {
+  "terms": [
+   "Matkakertomusten"
+  ],
+  "title": "John Mandevillen matkat",
+  "text": "1300-luvun matkakirja, joka levisi kymmenille kielille. Siinä krokotiilit syövät ihmisiä itkien ja toiset kansat kantavat kasvojaan rinnassaan. Kirjoittaja tuskin kävi missään näistä paikoista."
+ },
+ {
+  "terms": [
+   "Sadussa"
+  ],
+  "title": "Karhu ja puutarhuri",
+  "text": "Satu on Jean de La Fontainen kirjasta 1600-luvulta ja sitä ennen idästä. Yksinäinen puutarhuri ystävystyy karhun kanssa. Opetus: viisas vihollinen on parempi kuin tyhmä ystävä."
+ },
+ {
+  "terms": [
+   "Jauhoja"
+  ],
+  "title": "Riisikoe",
+  "text": "Intiasta ja Kiinasta kerrotaan, että epäillylle annettiin suuhun kuivaa riisiä. Jos se jäi kuivaksi, hän oli syyllinen: pelko vie syljen. Euroopassa samaa tehtiin kuivalla leivällä."
+ },
+ {
+  "terms": [
+   "viljamitan"
+  ],
+  "title": "Vakka",
+  "text": "Kannellinen puuastia, jolla mitattiin viljaa ja säilytettiin tavaraa. Vakka-Suomi Uudenkaupungin seudulla on saanut nimensä vakkojen tekijöistä. Vakka kantensa valitsee, sanotaan pariskunnista."
+ },
+ {
+  "terms": [
+   "laastia"
+  ],
+  "title": "Laasti",
+  "text": "Hiekan, veden ja kalkin tai sementin seos. Kalkkilaasti ei oikeastaan kuivu vaan kivettyy: se imee ilmasta hiilidioksidia ja muuttuu vuosien mittaan takaisin kalkkikiveksi."
+ },
+ {
+  "terms": [
+   "emojeja"
+  ],
+  "title": "Emoji",
+  "text": "Japanin sanoista e, kuva, ja moji, kirjain. Samankaltaisuus englannin sanan emotion kanssa on sattumaa. Ensimmäiset laajasti levinneet emojit tehtiin japanilaisiin puhelimiin 1990-luvun lopussa."
+ },
+ {
+  "terms": [
+   "Kustaa Vaasa"
+  ],
+  "title": "Kustaa Vaasa",
+  "text": "Ruotsin kuningas 1523–1560, joka irrotti maan Tanskasta ja kirkon Roomasta. Helsinkiin hän käski muuttaa Porvoon, Tammisaaren, Rauman ja Ulvilan porvareita, jotka eivät olisi halunneet."
+ },
+ {
+  "terms": [
+   "Hälsinglandista"
+  ],
+  "title": "Hälsingland",
+  "text": "Keski-Ruotsin maakunta Pohjanlahden rannalla. Se tunnetaan suurista puutaloista, joiden juhlasalit talonpojat koristelivat maalauksin vain muutamaa juhlaa varten.",
+  "map": {
+   "lat": 61.6,
+   "lon": 16.5,
+   "radius_km": 70,
+   "span_km": 900,
+   "label": "Hälsingland"
+  }
+ },
+ {
+  "terms": [
+   "paastosta"
+  ],
+  "title": "Paasto",
+  "text": "Pääsiäistä edeltävät neljäkymmentä päivää, joina ei syöty lihaa eikä munia. Laskiainen oli viimeinen tilaisuus syödä kunnolla, ja siksi silloin tarjotaan yhä pullaa ja hernekeittoa."
+ },
+ {
+  "terms": [
+   "Johannes Kastajan"
+  ],
+  "title": "Johannes Kastaja",
+  "text": "Erämaan saarnaaja, joka eli heinäsirkoilla ja villihunajalla ja kastoi Jeesuksen Jordanissa. Hänen syntymäjuhlansa sijoitettiin puoli vuotta ennen joulua, siis keskikesälle."
+ },
+ {
+  "terms": [
+   "kokot"
+  ],
+  "title": "Kokko",
+  "text": "Juhannuksena poltettava suuri tuli, usein järven tai meren rannalla. Perinne tulee Itä-Suomesta: lännessä pystytettiin juhannussalko ja kokkoa poltettiin pääsiäisenä noitien karkottamiseksi."
+ },
+ {
+  "terms": [
+   "Nuutinpäivänä"
+  ],
+  "title": "Nuutinpäivä",
+  "text": "Tammikuun 13. päivä, jolloin joulu lopetettiin. Nuuttipukit kiersivät taloissa nahat nurin päällä vaatimassa loppuja joulun oluista. Länsi-Suomessa tapa elää yhä paikoin."
+ },
+ {
+  "terms": [
+   "Korvatunturilla"
+  ],
+  "title": "Korvatunturi",
+  "text": "486-metrinen tunturi Savukoskella, aivan Venäjän rajalla. Muodoltaan se muistuttaa korvia, ja niin joulupukin kerrottiin kuulevan sieltä maailman lasten toiveet.",
+  "map": {
+   "lat": 68.07,
+   "lon": 29.32,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Korvatunturi"
+  }
+ },
+ {
+  "terms": [
+   "Nälkävuosina"
+  ],
+  "title": "Suuret nälkävuodet",
+  "text": "Vuosina 1866–1868 halla ja kylmä kevät veivät sadon. Suomessa kuoli noin 150 000 ihmistä, lähes joka kymmenes. Se on Länsi-Euroopan viimeinen suuri rauhanajan nälänhätä."
+ },
+ {
+  "terms": [
+   "laskemista"
+  ],
+  "title": "Pykäläpuu",
+  "text": "Ennen kynää laskettiin puukeppiin veistetyillä lovilla: päivätyöt, velat ja tervatynnyrit. Kun keppi halkaistiin kahtia, kumpikaan osapuoli ei voinut lisätä pykäliä toisen tietämättä."
+ },
+ {
+  "terms": [
+   "pyöriäisen",
+   "pyöriäinen"
+  ],
+  "title": "Pyöriäinen",
+  "text": "Itämeren ainoa valas, alle kahden metrin mittainen ja ujo. Sen hengityksen puhahdus muistuttaa vähän röhkäisyä. Varsinaisella Itämerellä pyöriäisiä on enää muutamia satoja."
+ },
+ {
+  "terms": [
+   "Levi Strauss"
+  ],
+  "title": "Levi Strauss",
+  "text": "Baijerissa syntynyt kauppias (1829–1902), joka myi kankaita San Franciscossa. Räätäli Jacob Davis keksi vahvistaa taskut kupariniiteillä, mutta tarvitsi patenttimaksuun kumppanin."
+ },
+ {
+  "terms": [
+   "paloviinaa"
+  ],
+  "title": "Paloviina",
+  "text": "Poltettu eli tislattu viina, ruotsiksi brännvin. Suomessa sitä keitettiin talonpoikien kodeissa, kunnes kotipoltto kiellettiin 1866. Kustaa III oli yrittänyt tehdä viinasta kruunun yksinoikeuden."
+ },
+ {
+  "terms": [
+   "säädyn"
+  ],
+  "title": "Neljä säätyä",
+  "text": "Aateliset, papit, porvarit ja talonpojat, jotka kokoontuivat valtiopäiville kukin omaan saliinsa. Suurin osa kansasta, kuten torpparit, rengit ja tehtaan väki, ei kuulunut mihinkään säätyyn."
+ },
+ {
+  "terms": [
+   "Kolmikymmenvuotisessa"
+  ],
+  "title": "Kolmikymmenvuotinen sota",
+  "text": "Uskonnosta alkanut ja vallasta jatkunut sota, joka hävitti Saksaa 1618–1648. Ruotsin kuningas Kustaa II Aadolf kaatui siinä Lützenissä 1632 hyökätessään sumussa ratsuväen kärjessä."
+ },
+ {
+  "terms": [
+   "peijaiset"
+  ],
+  "title": "Karhunpeijaiset",
+  "text": "Karhulle pidetyt hautajaiset ja häät samassa juhlassa. Liha syötiin, laulut laulettiin ja kallo ripustettiin pyhään mäntyyn, jotta karhu syntyisi uudelleen eikä kantaisi kaunaa."
+ },
+ {
+  "terms": [
+   "Amonin"
+  ],
+  "title": "Amon",
+  "text": "Theban jumala, josta tuli Egyptin mahtavin. Hänen autiomaan temppelissään Siwassa kävi myös Aleksanteri Suuri, jonka papit tervehtivät jumalan poikana. Myös ammoniakki on saanut Amonista nimensä.",
+  "map": {
+   "lat": 29.2,
+   "lon": 25.52,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Amon"
+  }
+ },
+ {
+  "terms": [
+   "paganus"
+  ],
+  "title": "Paganus",
+  "text": "Latinan sana kyläläiselle, sanasta pagus, maaseutupiiri. Toisen selityksen mukaan se oli sotilaiden sana siviileille: kristityt pitivät itseään Kristuksen sotilaina ja muita siviileinä."
  }
 ]

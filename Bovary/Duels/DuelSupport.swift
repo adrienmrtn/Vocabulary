@@ -970,8 +970,11 @@ enum DuelLeagueNames {
         "borges", "camus", "bovary",
     ]
 
-    /// The scripts other than Latin: every name.
+    /// The scripts other than Latin, and the languages that respell every name.
     private static let table: [String: [String]] = [
+        "bg": ["Езоп", "Омир", "Сафо", "Вергилий", "Овидий", "Мурасаки", "Данте", "Петрарка", "Чосър", "Рабле", "Монтен", "Сервантес", "Шекспир", "Молиер", "Лафонтен", "Гьоте", "Остин", "Пушкин", "Балзак", "Юго", "Андерсен", "Дикенс", "Бодлер", "Достоевски", "Толстой", "Флобер", "Улф", "Борхес", "Камю", "Bovary"],
+        "lv": ["Ezops", "Homērs", "Sapfo", "Vergilijs", "Ovidijs", "Murasaki", "Dante", "Petrarka", "Čosers", "Rablē", "Monteņs", "Servantess", "Šekspīrs", "Moljērs", "Lafontēns", "Gēte", "Ostina", "Puškins", "Balzaks", "Igo", "Andersens", "Dikenss", "Bodlērs", "Dostojevskis", "Tolstojs", "Flobērs", "Vulfa", "Borhess", "Kamī", "Bovary"],
+        "lt": ["Ezopo", "Homero", "Sapfo", "Vergilijaus", "Ovidijaus", "Murasaki", "Dantės", "Petrarkos", "Čoserio", "Rablė", "Montenio", "Servanteso", "Šekspyro", "Moljero", "Lafonteno", "Gėtės", "Ostin", "Puškino", "Balzako", "Hugo", "Anderseno", "Dikenso", "Bodlero", "Dostojevskio", "Tolstojaus", "Flobero", "Vulf", "Borcheso", "Kamiu", "Bovary"],
         "ru": ["Эзоп", "Гомер", "Сапфо", "Вергилий", "Овидий", "Мурасаки", "Данте", "Петрарка", "Чосер", "Рабле",
                "Монтень", "Сервантес", "Шекспир", "Мольер", "Лафонтен", "Гёте", "Остин", "Пушкин", "Бальзак",
                "Гюго", "Андерсен", "Диккенс", "Бодлер", "Достоевский", "Толстой", "Флобер", "Вулф", "Борхес",
@@ -1003,37 +1006,40 @@ enum DuelLeagueNames {
 
     /// The Latin-script languages: only the names that change from one language to another.
     private static let latin: [String: [String: String]] = [
-        "aesop": ["fr": "Ésope", "es": "Esopo", "de": "Äsop", "pt-BR": "Esopo", "pt-PT": "Esopo", "it": "Esopo",
+        "aesop": ["et": "Aisopos", "fr": "Ésope", "es": "Esopo", "de": "Äsop", "pt-BR": "Esopo", "pt-PT": "Esopo", "it": "Esopo",
                   "tr": "Ezop", "pl": "Ezop", "ro": "Esop", "nl": "Aesopus", "sv": "Aisopos", "hu": "Aiszóposz",
                   "cs": "Ezop", "da": "Æsop", "nb": "Æsop", "hr": "Ezop", "sl": "Ezop", "sk": "Ezop", "fi": "Aisopos"],
-        "homer": ["fr": "Homère", "es": "Homero", "pt-BR": "Homero", "pt-PT": "Homero", "it": "Omero",
+        "homer": ["et": "Homeros", "fr": "Homère", "es": "Homero", "pt-BR": "Homero", "pt-PT": "Homero", "it": "Omero",
                   "tr": "Homeros", "nl": "Homerus", "sv": "Homeros", "hu": "Homérosz", "cs": "Homér", "sk": "Homér",
                   "fi": "Homeros"],
         "sappho": ["es": "Safo", "pt-BR": "Safo", "pt-PT": "Safo", "it": "Saffo", "pl": "Safona", "sv": "Sapfo",
                    "hu": "Szapphó", "cs": "Sapfó", "da": "Sapfo", "nb": "Sapfo", "hr": "Sapfo", "sl": "Sapfo",
                    "sk": "Sapfo", "fi": "Sapfo"],
-        "virgil": ["fr": "Virgile", "es": "Virgilio", "de": "Vergil", "pt-BR": "Virgílio", "pt-PT": "Virgílio",
+        "virgil": ["et": "Vergilius", "fr": "Virgile", "es": "Virgilio", "de": "Vergil", "pt-BR": "Virgílio", "pt-PT": "Virgílio",
                    "it": "Virgilio", "tr": "Vergilius", "pl": "Wergiliusz", "ro": "Vergiliu", "nl": "Vergilius",
                    "sv": "Vergilius", "hu": "Vergilius", "cs": "Vergilius", "da": "Vergil", "nb": "Vergil",
                    "hr": "Vergilije", "sl": "Vergil", "sk": "Vergílius", "fi": "Vergilius"],
-        "ovid": ["fr": "Ovide", "es": "Ovidio", "pt-BR": "Ovídio", "pt-PT": "Ovídio", "it": "Ovidio",
+        "ovid": ["et": "Ovidius", "fr": "Ovide", "es": "Ovidio", "pt-BR": "Ovídio", "pt-PT": "Ovídio", "it": "Ovidio",
                  "tr": "Ovidius", "pl": "Owidiusz", "ro": "Ovidiu", "nl": "Ovidius", "sv": "Ovidius", "hu": "Ovidius",
                  "cs": "Ovidius", "hr": "Ovidije", "sk": "Ovídius", "fi": "Ovidius"],
-        "petrarch": ["fr": "Pétrarque", "es": "Petrarca", "de": "Petrarca", "pt-BR": "Petrarca", "pt-PT": "Petrarca",
+        "petrarch": ["et": "Petrarca", "fr": "Pétrarque", "es": "Petrarca", "de": "Petrarca", "pt-BR": "Petrarca", "pt-PT": "Petrarca",
                      "it": "Petrarca", "tr": "Petrarca", "pl": "Petrarka", "ro": "Petrarca", "nl": "Petrarca",
                      "sv": "Petrarca", "hu": "Petrarca", "cs": "Petrarca", "da": "Petrarca", "nb": "Petrarca",
                      "hr": "Petrarca", "sl": "Petrarca", "sk": "Petrarca", "fi": "Petrarca"],
-        "pushkin": ["fr": "Pouchkine", "de": "Puschkin", "pt-BR": "Púchkin", "it": "Puškin", "tr": "Puşkin",
+        "pushkin": ["et": "Puškin", "fr": "Pouchkine", "de": "Puschkin", "pt-BR": "Púchkin", "it": "Puškin", "tr": "Puşkin",
                     "pl": "Puszkin", "ro": "Pușkin", "nl": "Poesjkin", "sv": "Pusjkin", "hu": "Puskin", "cs": "Puškin",
                     "da": "Pusjkin", "nb": "Pusjkin", "hr": "Puškin", "sl": "Puškin", "sk": "Puškin", "fi": "Puškin"],
-        "dostoevsky": ["fr": "Dostoïevski", "es": "Dostoyevski", "de": "Dostojewski", "pt-BR": "Dostoiévski",
+        "dostoevsky": ["et": "Dostojevski", "fr": "Dostoïevski", "es": "Dostoyevski", "de": "Dostojewski", "pt-BR": "Dostoiévski",
                        "pt-PT": "Dostoiévski", "it": "Dostoevskij", "tr": "Dostoyevski", "pl": "Dostojewski",
                        "ro": "Dostoievski", "nl": "Dostojevski", "sv": "Dostojevskij", "hu": "Dosztojevszkij",
                        "cs": "Dostojevskij", "da": "Dostojevskij", "nb": "Dostojevskij", "hr": "Dostojevski",
                        "sl": "Dostojevski", "sk": "Dostojevskij", "fi": "Dostojevski"],
-        "tolstoy": ["fr": "Tolstoï", "es": "Tolstói", "de": "Tolstoi", "pt-BR": "Tolstói", "pt-PT": "Tolstói",
+        "tolstoy": ["et": "Tolstoi", "fr": "Tolstoï", "es": "Tolstói", "de": "Tolstoi", "pt-BR": "Tolstói", "pt-PT": "Tolstói",
                     "it": "Tolstoj", "pl": "Tołstoj", "ro": "Tolstoi", "nl": "Tolstoj", "sv": "Tolstoj",
                     "hu": "Tolsztoj", "cs": "Tolstoj", "da": "Tolstoj", "nb": "Tolstoj", "hr": "Tolstoj",
                     "sl": "Tolstoj", "sk": "Tolstoj", "fi": "Tolstoi"],
     ]
 }
+
+/// "@anna", kept from left to right inside a text in Arabic or Hebrew.
+func atHandle(_ handle: String) -> String { "\u{2066}@\(handle)\u{2069}" }

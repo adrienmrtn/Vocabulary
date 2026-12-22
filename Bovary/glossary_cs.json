@@ -853,7 +853,8 @@
  },
  {
   "terms": [
-   "Faidrově"
+   "Faidrově",
+   "Faedrově"
   ],
   "title": "Faidros",
   "text": "Římský bajkař z 1. století, propuštěnec císaře Augusta. Převedl Ezopovy bajky do úhledných latinských veršů a přidal vlastní."
@@ -892,7 +893,8 @@
    "husitskou",
    "husitské",
    "husité",
-   "Husité"
+   "Husité",
+   "husitských"
   ],
   "title": "Husité",
   "text": "Stoupenci Jana Husa v Čechách 15. století. Chtěli přijímání z kalicha pro všechny a chudší církev. Porazili pět křížových výprav."
@@ -1468,5 +1470,2108 @@
   ],
   "title": "Lidové milice",
   "text": "Ozbrojené oddíly z dělníků, podřízené přímo komunistické straně. V únoru 1948 pochodovaly Prahou, zrušeny byly roku 1989."
+ },
+ {
+  "terms": [
+   "dřevořezu"
+  ],
+  "title": "Japonský dřevořez",
+  "text": "Na barevném dřevořezu pracoval celý tým: malíř nakreslil předlohu, řezbář vyryl pro každou barvu zvláštní desku a tiskař je na papír přitiskl jednu po druhé. V 19. století je sbírali Monet i van Gogh."
+ },
+ {
+  "terms": [
+   "Staročeská",
+   "Staročeské",
+   "staročeská",
+   "staročeské",
+   "staročeského",
+   "staročeskému",
+   "staročeštině",
+   "staré češtině",
+   "staré češtiny",
+   "Stará čeština"
+  ],
+  "title": "Stará čeština",
+  "text": "Tak se říká češtině zhruba do konce 15. století. Měla ještě minulý čas aorist, tvary jako nesech, tedy nesl jsem, a dvojné číslo pro dvě osoby nebo věci. Jeho zbytkem jsou dnešní tvary oči, uši nebo rukama."
+ },
+ {
+  "terms": [
+   "Praslovanské",
+   "Praslovanský",
+   "praslovanské",
+   "praslovanského",
+   "praslovanském",
+   "praslovanskému",
+   "praslovanský",
+   "praslovanským",
+   "praslovanštiny",
+   "praslovanštině"
+  ],
+  "title": "Praslovanština",
+  "text": "Společný prajazyk všech Slovanů, který nikdo nezapsal. Jazykovědci ho skládají zpětně z porovnání češtiny, ruštiny, polštiny a dalších jazyků, a proto před jeho slova píšou hvězdičku."
+ },
+ {
+  "terms": [
+   "lichotníky"
+  ],
+  "title": "Lichotník",
+  "text": "Řek Theofrastos popsal lichotníka už ve 4. století před naším letopočtem: sbírá svému patronovi smítka z pláště a směje se jeho vtipům tak, že si musí cpát plášť do úst."
+ },
+ {
+  "terms": [
+   "Gettysburgu"
+  ],
+  "title": "Gettysburg",
+  "text": "Městečko v Pensylvánii, kde se od 1. do 3. července 1863 odehrála nejkrvavější bitva americké občanské války. Severní armáda tu zastavila vpád generála Leeho.",
+  "map": {
+   "lat": 39.83,
+   "lon": -77.23,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Gettysburg"
+  }
+ },
+ {
+  "terms": [
+   "Edward Everett",
+   "Everett"
+  ],
+  "title": "Edward Everett",
+  "text": "Nejslavnější řečník své doby, bývalý rektor Harvardu, senátor i ministr zahraničí. Dvouhodinový projev tehdy nikoho nepřekvapil: publikum ho od slavnostního řečníka čekalo."
+ },
+ {
+  "terms": [
+   "občanskou válkou"
+  ],
+  "title": "Americká občanská válka",
+  "text": "Válka mezi severními a jižními státy v letech 1861 až 1865. Zahynulo v ní nejméně 620 tisíc vojáků, víc než v kterékoli jiné válce v amerických dějinách. Většinu z nich nezabily kulky, ale nemoci."
+ },
+ {
+  "terms": [
+   "národního obrození",
+   "obrozenci"
+  ],
+  "title": "Národní obrození",
+  "text": "Hnutí, které od konce 18. století vracelo češtinu do knih, škol a divadel. Josef Jungmann při práci na překladech a slovníku doplňoval chybějící slova výpůjčkami z polštiny a ruštiny."
+ },
+ {
+  "terms": [
+   "kázně",
+   "kázeň"
+  ],
+  "title": "Kázeň",
+  "text": "Slovo patří ke slovesu kázat. Kdo kázal, ten nejdřív ukazoval a poučoval, potom i přikazoval. Kázeň i kázání jsou tak blízcí příbuzní."
+ },
+ {
+  "terms": [
+   "Akronu"
+  ],
+  "title": "Akron",
+  "text": "Město v Ohiu, které v roce 1851 hostilo sjezd za práva žen v kostele. O pár desítek let později se proslavilo úplně jinak, jako světové město pneumatik.",
+  "map": {
+   "lat": 41.08,
+   "lon": -81.52,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Akron"
+  }
+ },
+ {
+  "terms": [
+   "Frances Dana Gageová",
+   "Gageová"
+  ],
+  "title": "Frances Dana Gageová",
+  "text": "Spisovatelka a bojovnice proti otroctví, která sjezdu v Akronu předsedala. Její verze řeči vyšla až po dvanácti letech, a přesto se právě ona dostala do učebnic."
+ },
+ {
+  "terms": [
+   "uprchlé otroky"
+  ],
+  "title": "Uprchlí otroci",
+  "text": "Zákon z roku 1850 trestal i toho, kdo uprchlíkovi dal najíst. Tajné síti úkrytů, která přesto vedla lidi na sever a do Kanady, se říkalo podzemní železnice."
+ },
+ {
+  "terms": [
+   "Příslovce",
+   "příslovce"
+  ],
+  "title": "Příslovce",
+  "text": "Slovo, které stojí při slovese, a odtud má i jméno. Čeští gramatici ho složili podle latinského adverbium, kde ad znamená při a verbum slovo i sloveso."
+ },
+ {
+  "terms": [
+   "sarkastický"
+  ],
+  "title": "Sarkasmus",
+  "text": "Řecké sarkazein znamenalo rvát maso, třeba jako psi. Odtud se význam přenesl na slova, která se do druhého zakousnou."
+ },
+ {
+  "terms": [
+   "důtka"
+  ],
+  "title": "Důtka",
+  "text": "Úřední pokárání, které se zapisuje a po čase může být vymazáno. V množném čísle jsou důtky něco jiného: krátký bič z několika řemínků."
+ },
+ {
+  "terms": [
+   "karikatuře"
+  ],
+  "title": "Karikatura",
+  "text": "Italské caricare znamená naložit, přetížit. Karikaturista tak přidává tváři na váze: vezme nos nebo bradu a naloží na ně víc, než unesou."
+ },
+ {
+  "terms": [
+   "leptu"
+  ],
+  "title": "Lept",
+  "text": "Tisková technika, při které nekreslí síla, ale kyselina. Umělec ryje jehlou do vosku na měděné desce a kyselina se zakousne do kovu všude, kde ho jehla odkryla."
+ },
+ {
+  "terms": [
+   "Winslow Homer"
+  ],
+  "title": "Winslow Homer",
+  "text": "Americký malíř moře, rybářů a venkova, z velké části samouk. Začínal jako kreslíř novin, pro které zachycoval vojáky v občanské válce, a poslední desetiletí strávil o samotě na skalnatém pobřeží Maine."
+ },
+ {
+  "terms": [
+   "aureus"
+  ],
+  "title": "Aureus",
+  "text": "Římská zlatá mince, jejíž jméno znamená prostě zlatý. Za Augusta vážila asi osm gramů a platila za 25 stříbrných denárů. Když císaři potřebovali peníze, razili ji čím dál lehčí."
+ },
+ {
+  "terms": [
+   "Armanda de Melun"
+  ],
+  "title": "Armand de Melun",
+  "text": "Šlechtic a katolický poslanec, který chodil osobně po chudých čtvrtích Paříže a zakládal dobročinné spolky. Právě jeho návrh vedl k zákonu, který obcím dovolil zasáhnout proti nezdravým bytům."
+ },
+ {
+  "terms": [
+   "cholera"
+  ],
+  "title": "Cholera",
+  "text": "Nemoc ze znečištěné vody dorazila do Evropy kolem roku 1830 a vracela se ve vlnách. V Paříži roku 1849 zabila téměř dvacet tisíc lidí, nejvíc v chudých a přelidněných ulicích."
+ },
+ {
+  "terms": [
+   "Bídníci"
+  ],
+  "title": "Bídníci",
+  "text": "Román z roku 1862 o galejníkovi Jeanu Valjeanovi, odsouzeném za ukradený chléb. Patří k nejdelším románům vůbec a jeho muzikálová verze se hraje po celém světě."
+ },
+ {
+  "terms": [
+   "Guernsey"
+  ],
+  "title": "Guernsey",
+  "text": "Ostrov v Lamanšském průlivu, který patří britské koruně, ale leží blíž Francii. Hugo tu žil patnáct let a psal vestoje v prosklené místnosti pod střechou s výhledem na moře.",
+  "map": {
+   "lat": 49.45,
+   "lon": -2.58,
+   "radius_km": 8,
+   "span_km": 500,
+   "label": "Guernsey"
+  }
+ },
+ {
+  "terms": [
+   "malomocenství"
+  ],
+  "title": "Malomocenství",
+  "text": "Dnes se říká lepra. Ve středověku museli nemocní žít za hradbami a ohlašovat se klapačkou nebo zvonkem. Bakterii objevil roku 1873 Nor Hansen a dnes se nemoc léčí antibiotiky."
+ },
+ {
+  "terms": [
+   "smyčcem"
+  ],
+  "title": "Smyčec",
+  "text": "Na prut jsou napjaté žíně z koňského ocasu. Samy by po struně tiše klouzaly, a proto se potírají kalafunou, tvrdou pryskyřicí z jehličnanů. Teprve ta strunu zachytí a rozezní."
+ },
+ {
+  "terms": [
+   "gótštině",
+   "gótského"
+  ],
+  "title": "Gótština",
+  "text": "Nejstarší germánský jazyk, z kterého se dochoval delší text. Ve 4. století do něj biskup Wulfila přeložil bibli a sestavil pro ni vlastní písmo. Nejkrásnější opis je psán stříbrem na purpurovém pergamenu."
+ },
+ {
+  "terms": [
+   "Aldegrever"
+  ],
+  "title": "Heinrich Aldegrever",
+  "text": "Německý rytec 16. století z vestfálského města Soest. Patřil k takzvaným malým mistrům, kteří ryli neuvěřitelně podrobné obrázky na destičky velké jako hrací karta."
+ },
+ {
+  "terms": [
+   "marnost nad marnost"
+  ],
+  "title": "Marnost nad marnost",
+  "text": "Začátek biblické knihy Kazatel. Hebrejské slovo hevel, které se překládá jako marnost, znamená doslova vánek nebo dech: něco, co cítíš, ale neudržíš."
+ },
+ {
+  "terms": [
+   "zvukomalebné",
+   "zvukomalebný"
+  ],
+  "title": "Zvukomalebná slova",
+  "text": "Slova, která napodobují zvuk toho, co označují: bručet, šumět, kukačka. Každý jazyk slyší po svém: český kohout volá kykyryký, francouzský cocorico a anglický cock-a-doodle-doo."
+ },
+ {
+  "terms": [
+   "dřevorytu"
+  ],
+  "title": "Dřevoryt",
+  "text": "Tisk ze dřevěné desky, z níž řezbář odstraní všechno, co má zůstat bílé. Obraz se dal vložit do tiskařského lisu spolu s písmeny, a proto první tištěné knihy ilustrovaly právě dřevoryty."
+ },
+ {
+  "terms": [
+   "Rádžasthánu"
+  ],
+  "title": "Rádžasthán",
+  "text": "Země králů, dnes stát na západě Indie s pouští Thár. Maharadžové tu stavěli pevnosti na skalách a u dvora chovali malíře i ochočené gepardy, s nimiž lovili antilopy.",
+  "map": {
+   "lat": 26.6,
+   "lon": 73.8,
+   "radius_km": 300,
+   "span_km": 2500,
+   "label": "Rádžasthán"
+  }
+ },
+ {
+  "terms": [
+   "prekérní"
+  ],
+  "title": "Prekérní",
+  "text": "Latinské precarius znamenalo získaný prosbou. Co máme jen na prosbu, to nám mohou kdykoli vzít, a tak se ze slova stalo označení pro nejisté postavení."
+ },
+ {
+  "terms": [
+   "Ironie",
+   "ironie",
+   "ironický",
+   "ironického"
+  ],
+  "title": "Ironie",
+  "text": "Řecky eironeia, předstíraná nevědomost. V komedii byl eirón chytrák, který se dělal hloupější, než je, a chvastouna nakonec porazil. Mistrem ironie byl Sókratés se svými nevinnými otázkami."
+ },
+ {
+  "terms": [
+   "strýc",
+   "Strýc"
+  ],
+  "title": "Strýc",
+  "text": "Staří Čechové měli dvě slova: strýc byl bratr otce, ujec bratr matky. Stejně se lišily jejich ženy, stryna a ujčina. Dnes jméno po otcovské straně zahrnulo obě rodiny."
+ },
+ {
+  "terms": [
+   "melancholický"
+  ],
+  "title": "Melancholie",
+  "text": "Řecky doslova černá žluč. Starověcí lékaři věřili, že náladu řídí čtyři tělesné šťávy, a kdo měl nadbytek té černé, byl prý zádumčivý."
+ },
+ {
+  "terms": [
+   "Goya"
+  ],
+  "title": "Francisco Goya",
+  "text": "Španělský dvorní malíř, který po těžké nemoci v šestačtyřiceti letech ohluchl. Portrétoval krále, ale pro sebe ryl čarodějnice, šílence a válečné hrůzy."
+ },
+ {
+  "terms": [
+   "Disparates"
+  ],
+  "title": "Disparates",
+  "text": "Poslední Goyův cyklus leptů, na kterém pracoval kolem roku 1819. Za svého života ho nevydal, vyšel až roku 1864, šestatřicet let po jeho smrti, a smysl některých listů dodnes nikdo nezná."
+ },
+ {
+  "terms": [
+   "etymologie",
+   "etymologové",
+   "Etymologové",
+   "jazykovědci",
+   "jazykovědců"
+  ],
+  "title": "Etymologie",
+  "text": "Nauka o původu slov. Řecké etymon znamená pravý smysl. Jazykovědci sledují pravidelné změny hlásek, a proto umějí ukázat, že podobná slova příbuzná nejsou a nepodobná ano."
+ },
+ {
+  "terms": [
+   "Fajjúmu"
+  ],
+  "title": "Fajjúm",
+  "text": "Oáza jihozápadně od Káhiry. V hrobech se tu dochovaly stovky portrétů z římské doby, malovaných voskem na dřevo a přiložených k mumiím. Dívají se nám do očí i po dvou tisících let.",
+  "map": {
+   "lat": 29.31,
+   "lon": 30.84,
+   "radius_km": 30,
+   "span_km": 900,
+   "label": "Fajjúm"
+  }
+ },
+ {
+  "terms": [
+   "vavřínu"
+  ],
+  "title": "Vavřín",
+  "text": "Strom, jehož listy známe z kuchyně jako bobkový list. Řekové jím věnčili vítězné básníky a sportovce, Římané triumfující vojevůdce. Odtud rčení usnout na vavřínech."
+ },
+ {
+  "terms": [
+   "slabikotvorné"
+  ],
+  "title": "Slabikotvorné r",
+  "text": "Čeština umí postavit slabiku na samotném r nebo l. Věta Strč prst skrz krk tak nemá jedinou samohlásku, a přesto má čtyři slabiky a cizinci ji zkoušejí jako jazykolam."
+ },
+ {
+  "terms": [
+   "Horolezci",
+   "horolezcích"
+  ],
+  "title": "Horolezectví",
+  "text": "Za jeho počátek se obvykle pokládá výstup na Mont Blanc v roce 1786. Vystoupili na něj lovec krystalů a lékař, bez lan a bez cepínů, jen s dlouhými holemi."
+ },
+ {
+  "terms": [
+   "ukolébavkou",
+   "ukolébavka"
+  ],
+  "title": "Ukolébavka",
+  "text": "Jedna z nejstarších známých ukolébavek je vyrytá do babylonské hliněné tabulky staré asi čtyři tisíce let. Nijak nekonejší: vyčítá dítěti, že pláčem vzbudilo domácího boha."
+ },
+ {
+  "terms": [
+   "předpona",
+   "předponou",
+   "předponu",
+   "předpony",
+   "Předpona"
+  ],
+  "title": "Předpona",
+  "text": "Část slova před kořenem, která umí otočit celý význam. Z jediného jít udělá čeština přijít, odejít, zajít, předejít nebo sejít. Slovo samo má předponu také: před-pona je to, co se připne dopředu."
+ },
+ {
+  "terms": [
+   "Ptáčník"
+  ],
+  "title": "Ptáčník",
+  "text": "Řemeslník, který chytal zpěvné ptáky do sítí a ok nebo na lep, větvičky potřené lepkavou hmotou třeba ze jmelí. Nejslavnějším ptáčníkem je Papageno z Mozartovy Kouzelné flétny."
+ },
+ {
+  "terms": [
+   "intrikách",
+   "intriky",
+   "intriku"
+  ],
+  "title": "Intrika",
+  "text": "Z latinského intricare, zaplést, zamotat. Tricae byly drobné překážky a nesnáze. Kdo intrikuje, ten druhým zamotává cestu, a stejný obraz má i divadelní zápletka."
+ },
+ {
+  "terms": [
+   "zdrobnělina",
+   "Zdrobnělina"
+  ],
+  "title": "Zdrobnělina",
+  "text": "Čeština zdrobňuje i nadvakrát: kniha, knížka, knížečka. U některých slov jsme už na zdrobnělinu zapomněli. Vidlička byla kdysi prostě malá vidle."
+ },
+ {
+  "terms": [
+   "Boleslav Chrabrý",
+   "Boleslav I."
+  ],
+  "title": "Boleslav Chrabrý",
+  "text": "Polský kníže, který v letech 1003 a 1004 vládl i v Praze, než ho odtud vyhnali. Korunovat se dal až roku 1025, několik týdnů nebo měsíců před smrtí."
+ },
+ {
+  "terms": [
+   "veterán"
+  ],
+  "title": "Veterán",
+  "text": "Římský legionář se jím stal zhruba po pětadvaceti letech služby. Dostal za to půdu nebo peníze a z osad vysloužilců vyrostla řada dnešních evropských měst, třeba španělská Mérida."
+ },
+ {
+  "terms": [
+   "vetešník"
+  ],
+  "title": "Vetešník",
+  "text": "Obchodník se starými věcmi. Vykupoval obnošené šaty, nábytek i hadry, z nichž se dělal papír. Slovo veteš je příbuzné s latinským vetus, starý."
+ },
+ {
+  "terms": [
+   "indoevropského"
+  ],
+  "title": "Indoevropština",
+  "text": "Domnělý předek většiny evropských jazyků i perštiny a hindštiny, starý zhruba pět až šest tisíc let. Proto si jsou podobná slova matka, latinsky mater a staroindicky mátá."
+ },
+ {
+  "terms": [
+   "šafář"
+  ],
+  "title": "Šafář",
+  "text": "Správce, který na panském dvoře dohlížel na čeládku, dobytek a zásoby. Zodpovídal se pánovi a lidé si na něj často stěžovali víc než na pána samého."
+ },
+ {
+  "terms": [
+   "Spanilá jízda",
+   "spanilá jízda"
+  ],
+  "title": "Spanilé jízdy",
+  "text": "Tak husité nazývali svá tažení za hranice ve 20. a 30. letech 15. století. Šířili na nich i manifesty s výkladem své víry a v roce 1433 došla jedna výprava až k Baltskému moři."
+ },
+ {
+  "terms": [
+   "sirotek"
+  ],
+  "title": "Sirotek",
+  "text": "Když roku 1424 zemřel Jan Žižka, začala si část jeho vojska říkat sirotci, protože přišla o otce. Pod tímto jménem bojovala dalších deset let."
+ },
+ {
+  "terms": [
+   "vzácné slovo"
+  ],
+  "title": "Epiúsios",
+  "text": "Řecké slovo z Otčenáše, které se mimo tuto modlitbu skoro nevyskytuje. Vykládá se jako každodenní, zítřejší nebo potřebný k životu. Svatý Jeroným ho v jednom z evangelií přeložil dokonce jako nadpodstatný."
+ },
+ {
+  "terms": [
+   "litevštině"
+  ],
+  "title": "Litevština",
+  "text": "Z živých indoevropských jazyků patří k těm, které uchovaly nejvíc starých tvarů. Jazykovědci ji proto srovnávají s latinou i sanskrtem, ačkoli její první kniha vyšla až roku 1547."
+ },
+ {
+  "terms": [
+   "latiny",
+   "latině",
+   "latina",
+   "Latina",
+   "latinsky",
+   "Latinsky"
+  ],
+  "title": "Latina",
+  "text": "Jazyk Říma, který po pádu říše nezmizel, ale stal se řečí církve, vědy a úřadů. Na uherském sněmu byla úředním jazykem ještě do roku 1844."
+ },
+ {
+  "terms": [
+   "rektore"
+  ],
+  "title": "Rektor",
+  "text": "Hlava univerzity, latinsky ten, kdo řídí. Oslovuje se Vaše Magnificence a při slavnostech před ním pedel nese žezlo. Rektorem pražské univerzity byl i Jan Hus."
+ },
+ {
+  "terms": [
+   "třetí pád"
+  ],
+  "title": "Pád",
+  "text": "Slovo je přesný překlad latinského casus a řeckého ptósis, tedy padání. Staří gramatici si první pád představovali jako vzpřímený a ostatní jako odkloněné od něj."
+ },
+ {
+  "terms": [
+   "nachový"
+  ],
+  "title": "Nach",
+  "text": "Královská červenofialová barva starověku se získávala z mořských plžů ostranek. Na gram barviva jich padly tisíce, a tak nachový plášť stál celé jmění a v Římě ho směl nosit jen císař."
+ },
+ {
+  "terms": [
+   "Jiskra"
+  ],
+  "title": "Jiskra",
+  "text": "Jiskra od křesadla je drobounký úlomek oceli, který se při úderu oddělil a rozžhavil. Lidé ji chytali do troudu, vysušené houby, a teprve z něj rozfoukali oheň."
+ },
+ {
+  "terms": [
+   "žezlo"
+  ],
+  "title": "Žezlo",
+  "text": "Ozdobná hůl, znak panovnické moci. Vyvinulo se z obyčejné hole, o niž se vládce opíral. České královské žezlo z 16. století zdobí safíry, spinely a perly."
+ },
+ {
+  "terms": [
+   "Virginii",
+   "Virginie"
+  ],
+  "title": "Patrick Henry a Virginie",
+  "text": "Nejstarší a nejlidnatější z britských osad v Americe. Žila z tabáku, na jehož plantážích pracovali otroci. Pocházeli z ní čtyři z prvních pěti amerických prezidentů.",
+  "map": {
+   "lat": 37.5,
+   "lon": -78.6,
+   "radius_km": 200,
+   "span_km": 1200,
+   "label": "Virginie"
+  }
+ },
+ {
+  "terms": [
+   "bostonském pití čaje"
+  ],
+  "title": "Bostonské pití čaje",
+  "text": "V prosinci 1773 vtrhli osadníci, někteří převlečení za Mohawky, na tři lodě a naházeli do přístavu 342 beden čaje. Protestovali tak proti dani, o které nemohli rozhodovat."
+ },
+ {
+  "terms": [
+   "Addisonův Cato"
+  ],
+  "title": "Addisonův Cato",
+  "text": "Anglická tragédie o Římanovi, který raději zemřel, než by se poddal Caesarovi. V amerických osadách ji znal kdekdo a Washington ji nechal hrát svým vojákům v táboře ve Valley Forge."
+ },
+ {
+  "terms": [
+   "Jeremiáše"
+  ],
+  "title": "Jeremiáš",
+  "text": "Biblický prorok, který předpověděl zkázu Jeruzaléma a za svá varování skončil ve vězení i v bahnité jámě. Podle jeho nářků vzniklo slovo jeremiáda."
+ },
+ {
+  "terms": [
+   "Lexingtonu"
+  ],
+  "title": "Lexington",
+  "text": "Městečko u Bostonu, kde 19. dubna 1775 padly první výstřely americké války za nezávislost. Kdo vystřelil jako první, se nikdy nezjistilo.",
+  "map": {
+   "lat": 42.45,
+   "lon": -71.23,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Lexington"
+  }
+ },
+ {
+  "terms": [
+   "kmín"
+  ],
+  "title": "Kmín",
+  "text": "Slovo k nám došlo přes němčinu, latinu a řečtinu až ze semitských jazyků, kde znělo podobně jako kammun. Do českého chleba patří tak samozřejmě, že cizince jeho vůně překvapí."
+ },
+ {
+  "terms": [
+   "Čpavek",
+   "čpavek"
+  ],
+  "title": "Čpavek",
+  "text": "Mezinárodně amoniak, podle egyptského boha Amona. U jeho chrámu v libyjské poušti se ve starověku sbírala sůl, z níž se dá uvolnit. Dnes se z něj vyrábí většina umělých hnojiv."
+ },
+ {
+  "terms": [
+   "Ostadeho"
+  ],
+  "title": "Adriaen van Ostade",
+  "text": "Holandský malíř 17. století z Haarlemu, který celý život zobrazoval venkovany v hospodách a před chalupami. Zprvu z nich dělal hrubé rváče, ve stáří spokojené a důstojné rodiny."
+ },
+ {
+  "terms": [
+   "terči",
+   "terče"
+  ],
+  "title": "Terč",
+  "text": "Ve staré češtině to byl malý kulatý štít, který kryl bojovníka. Teprve když se na podobná kola začalo cvičně střílet, stal se ze štítu cíl."
+ },
+ {
+  "terms": [
+   "Le Peletier de Saint-Fargeau",
+   "Louis-Michel Le Peletier"
+  ],
+  "title": "Le Peletier",
+  "text": "Bohatý šlechtic, který se přidal k revoluci a chtěl zrušit trest smrti. V lednu 1793 přesto hlasoval pro popravu krále a v předvečer popravy ho za to v restauraci probodl bývalý královský strážce."
+ },
+ {
+  "terms": [
+   "Artois"
+  ],
+  "title": "Artois",
+  "text": "Kraj na severu Francie s hlavním městem Arrasem, kde se Robespierre narodil a pracoval jako advokát. Podle něj se jmenuje artéská studna, z níž voda tryská sama.",
+  "map": {
+   "lat": 50.3,
+   "lon": 2.6,
+   "radius_km": 45,
+   "span_km": 700,
+   "label": "Artois"
+  }
+ },
+ {
+  "terms": [
+   "Beccarii"
+  ],
+  "title": "Cesare Beccaria",
+  "text": "Milánský právník, který ve šestadvaceti letech vydal útlou knihu O zločinech a trestech. Tvrdil v ní, že od zločinu odrazuje jistota trestu, ne jeho krutost."
+ },
+ {
+  "terms": [
+   "gilotina",
+   "gilotinován"
+  ],
+  "title": "Gilotina",
+  "text": "Doktor Guillotin ji nevynalezl, jen v roce 1789 žádal stejnou a rychlou smrt pro všechny stavy. Stroj postavil německý výrobce cembal Tobias Schmidt."
+ },
+ {
+  "terms": [
+   "Farma zvířat"
+  ],
+  "title": "Farma zvířat",
+  "text": "Bajka z roku 1945 o prasatech, která vyženou farmáře a začnou vládnout hůř než on. Několik nakladatelů ji odmítlo, protože Stalin byl tehdy spojencem Británie."
+ },
+ {
+  "terms": [
+   "záclonu"
+  ],
+  "title": "Namalovaná záclona",
+  "text": "Podle Plinia soutěžili malíři Zeuxis a Parrhasios. Zeuxis namaloval hrozny, k nimž slétli ptáci, a pak chtěl odhrnout záclonu ze soupeřova obrazu. Ta však byla namalovaná, a tak prohrál."
+ },
+ {
+  "terms": [
+   "Muž bolestí"
+  ],
+  "title": "Muž bolestí",
+  "text": "Obraz Krista s ranami, který neukazuje žádnou scénu z evangelia, ale vybízí k tichému soucitu. Jméno pochází z proroka Izaiáše a námět byl nejoblíbenější v pozdním středověku."
+ },
+ {
+  "terms": [
+   "Fontainebleau"
+  ],
+  "title": "Fontainebleau",
+  "text": "Zámek asi šedesát kilometrů od Paříže, který užívali francouzští králové po osm staletí. Napoleon mu říkal dům věků a dal si v něm zařídit trůnní sál.",
+  "map": {
+   "lat": 48.4,
+   "lon": 2.7,
+   "radius_km": 0,
+   "span_km": 500,
+   "label": "Fontainebleau"
+  }
+ },
+ {
+  "terms": [
+   "Elbu",
+   "Elbě"
+  ],
+  "title": "Elba",
+  "text": "Ostrov mezi Itálií a Korsikou, který dostal Napoleon v roce 1814 jako malé císařství. Za necelý rok stihl postavit silnice, oživit železné doly a utéct.",
+  "map": {
+   "lat": 42.78,
+   "lon": 10.28,
+   "radius_km": 14,
+   "span_km": 700,
+   "label": "Elba"
+  }
+ },
+ {
+  "terms": [
+   "Vernetově",
+   "Vernet"
+  ],
+  "title": "Horace Vernet",
+  "text": "Malíř bitev z rodiny, v níž malovali už otec a dědeček. Při práci prý neskicoval a na obří plátna maloval rovnou zpaměti."
+ },
+ {
+  "terms": [
+   "Stará garda"
+  ],
+  "title": "Stará garda",
+  "text": "Napoleonova vybraná pěchota. Přijímala jen vojáky vysoké postavy s nejméně deseti lety služby a několika taženími za sebou. Medvědí čepice jim přidávaly další desítky centimetrů."
+ },
+ {
+  "terms": [
+   "sladu"
+  ],
+  "title": "Slad",
+  "text": "Naklíčené a usušené obilí, většinou ječmen. Při klíčení se škrob začne měnit v cukr, a proto zrno zesládne. Tmavší pražení dává tmavší pivo."
+ },
+ {
+  "terms": [
+   "Trampové"
+  ],
+  "title": "Tramping",
+  "text": "České hnutí víkendových tuláků s kytarou a ohněm, inspirované kovbojkami a skauty. První osada vznikla kolem roku 1918 u Vltavy a jmenovala se Tábor řvavých, později Ztracená naděje."
+ },
+ {
+  "terms": [
+   "biblické češtině"
+  ],
+  "title": "Biblická čeština",
+  "text": "Bible kralická, kterou v letech 1579 až 1594 vydala Jednota bratrská, byla prvním českým překladem celé bible z původních jazyků. Její jazyk se stal na staletí vzorem spisovné češtiny."
+ },
+ {
+  "terms": [
+   "Středohornoněmecké",
+   "středohornoněmeckého",
+   "středohornoněmčině",
+   "střední horní němčiny"
+  ],
+  "title": "Středohornoněmčina",
+  "text": "Němčina zhruba z let 1050 až 1350, jazyk Písně o Nibelunzích a rytířské poezie. Právě tehdy přicházeli do Čech němečtí osadníci a řemeslníci a s nimi i stovky slov."
+ },
+ {
+  "terms": [
+   "lunapark"
+  ],
+  "title": "Lunapark",
+  "text": "První Luna Park otevřeli roku 1903 na Coney Islandu v New Yorku. Jméno měl podle vzducholodi Luna z atrakce, která návštěvníky vozila na předstíraný výlet na Měsíc."
+ },
+ {
+  "terms": [
+   "Sudičky"
+  ],
+  "title": "Sudičky",
+  "text": "Podle pověstí chodí tři, stejně jako řecké moiry, z nichž jedna nit života přede, druhá odměřuje a třetí stříhá. Rodiče jim v noci nechávali na stole něco k jídlu, aby byly mírné."
+ },
+ {
+  "terms": [
+   "Červec"
+  ],
+  "title": "Červec",
+  "text": "Drobný hmyz, který se sbíral z kořenů rostlin a sušil na červené barvivo. Vytlačila ho košenila, jeho příbuzná z amerických kaktusů, a tou se některé potraviny barví dodnes."
+ },
+ {
+  "terms": [
+   "pranostiky"
+  ],
+  "title": "Pranostika",
+  "text": "Lidová předpověď počasí spojená se dnem v roce, třeba Medardova kápě, čtyřicet dní kape. Slovo je zkomolené řecké prognostikon, tedy prognóza."
+ },
+ {
+  "terms": [
+   "Královský hvozd"
+  ],
+  "title": "Královský hvozd",
+  "text": "Šumavský pomezní les mezi Nýrskem a Železnou Rudou. Svobodní sedláci, kterým se říkalo Králováci, tu měli zvláštní výsady a za ně strážili hranici.",
+  "map": {
+   "lat": 49.2,
+   "lon": 13.2,
+   "radius_km": 15,
+   "span_km": 300,
+   "label": "Královský hvozd"
+  }
+ },
+ {
+  "terms": [
+   "císař v plné zbroji"
+  ],
+  "title": "Maxmilián I.",
+  "text": "Dřevoryt Hanse Burgkmaira z roku 1508 ukazuje císaře Maxmiliána I., kterému se říkalo poslední rytíř. Své pověsti pomáhal i tiskem: dával si vyrábět obrazy a knihy o vlastních činech."
+ },
+ {
+  "terms": [
+   "eposu"
+  ],
+  "title": "Epos",
+  "text": "Dlouhá báseň o hrdinech, řecky prostě slovo nebo vyprávění. Nejstarší známý, Epos o Gilgamešovi, je zapsaný klínovým písmem na hliněných tabulkách."
+ },
+ {
+  "terms": [
+   "bohatýr"
+  ],
+  "title": "Bohatýr",
+  "text": "Hrdina ruských bylin, jako Ilja Muromec, který podle pověsti do třiatřiceti let seděl na peci a pak přemáhal nepřátele. Slovo pochází z jazyků stepních jezdců, z tvaru jako bagatur."
+ },
+ {
+  "terms": [
+   "comes"
+  ],
+  "title": "Comes",
+  "text": "Průvodce císaře, z něhož se v pozdním Římě stal vysoký úředník. Z tohoto slova pochází francouzský comte i anglický count, tedy hrabě."
+ },
+ {
+  "terms": [
+   "kalk"
+  ],
+  "title": "Kalk",
+  "text": "Slovo přeložené z cizího jazyka po částech, jako když se obkreslí obrázek přes průsvitný papír. Francouzské calque znamená právě takový obtah. Kalk je i mrakodrap z anglického skyscraper."
+ },
+ {
+  "terms": [
+   "Seattle"
+  ],
+  "title": "Seattle",
+  "text": "Náčelník Suquamišů a Duwamišů, narozený kolem roku 1786. Jméno města je zjednodušený přepis: v jeho jazyce znělo přibližně Si'ahl a osadníci ho neuměli vyslovit."
+ },
+ {
+  "terms": [
+   "Pugetova zálivu"
+  ],
+  "title": "Pugetův záliv",
+  "text": "Rozvětvená mořská zátoka na severozápadě USA, plná ostrovů a lososů. Zdejší lidé stavěli dlouhé domy z cedrových prken a cestovali na kánoích, ne na koních.",
+  "map": {
+   "lat": 47.6,
+   "lon": -122.45,
+   "radius_km": 50,
+   "span_km": 900,
+   "label": "Pugetův záliv"
+  }
+ },
+ {
+  "terms": [
+   "Ted Perry"
+  ],
+  "title": "Ted Perry",
+  "text": "Texaský učitel filmu, který napsal scénář pro baptistickou televizi. Podpis pod svou nejslavnější řeč nedostal a desítky let marně vysvětloval, že náčelník nic takového neřekl."
+ },
+ {
+  "terms": [
+   "lushootseedštině"
+  ],
+  "title": "Lushootseedština",
+  "text": "Jazyk kmenů kolem Pugetova zálivu. Poslední rodilí mluvčí zemřeli na začátku 21. století, ale díky starým nahrávkám se dnes znovu učí ve školkách a ve školách."
+ },
+ {
+  "terms": [
+   "Rochesteru",
+   "Rochester"
+  ],
+  "title": "Rochester",
+  "text": "Město ve státě New York u jezera Ontario. Žil tu i Frederick Douglass, uprchlý otrok a vydavatel novin, přítel Susan B. Anthonyové. Jejich sochy dnes v parku spolu pijí čaj.",
+  "map": {
+   "lat": 43.16,
+   "lon": -77.61,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Rochester"
+  }
+ },
+ {
+  "terms": [
+   "čtrnáctý dodatek"
+  ],
+  "title": "Čtrnáctý dodatek",
+  "text": "Vznikl po občanské válce, aby bývalí otroci byli plnoprávnými občany. Ve své druhé části poprvé vnesl do americké ústavy slovo muž, a to ženy rozhněvalo."
+ },
+ {
+  "terms": [
+   "preambuli"
+  ],
+  "title": "Preambule",
+  "text": "Úvod ústavy, latinsky to, co kráčí vpředu. Ta americká začíná slovy My, lid a má jedinou větu o 52 slovech."
+ },
+ {
+  "terms": [
+   "hudci"
+  ],
+  "title": "Hudec",
+  "text": "Lidový muzikant, hlavně houslista. Slovo patří ke starému slovesu housti, hrát na strunný nástroj, a z téže rodiny jsou housle, hudba i housti ve smyslu stále opakovat svou."
+ },
+ {
+  "terms": [
+   "ohnout hřbet pod jhem"
+  ],
+  "title": "Kaudinské soutěsky",
+  "text": "Roku 321 před naším letopočtem uvěznili Samnité římské vojsko v horské soutěsce. Život mu darovali, ale každý voják musel beze zbraně projít sehnutý pod jhem z oštěpů."
+ },
+ {
+  "terms": [
+   "hladomorna"
+  ],
+  "title": "Hladomorna",
+  "text": "Kobka na dně hradní věže, do níž se vězeň spouštěl na laně otvorem ve stropě. Dveře často vůbec neměla. Mnohé z dnešních hladomoren byly ovšem původně jen sklepy a sýpky."
+ },
+ {
+  "terms": [
+   "barokní"
+  ],
+  "title": "Baroko",
+  "text": "Portugalské barroco byla nepravidelná perla. Slovem baroko se pak v 18. století posmívali přehnanému slohu, který ohýbal zdi a točil sloupy. Posměch vyprchal a jméno zůstalo."
+ },
+ {
+  "terms": [
+   "pálené hlíny"
+  ],
+  "title": "Terakota",
+  "text": "Italsky vypálená země. Hlína je levná a poddajná, a tak sochař zachytí i otisky vlastních prstů. Z terakoty je i osm tisíc vojáků v hrobce prvního čínského císaře."
+ },
+ {
+  "terms": [
+   "tísňovém volání"
+  ],
+  "title": "Tísňové volání",
+  "text": "První číslo pro nouzová volání na světě, 999, zavedl roku 1937 Londýn po požáru, ke kterému se svědek nemohl dovolat. Jednotné evropské číslo je 112."
+ },
+ {
+  "terms": [
+   "ornitologové"
+  ],
+  "title": "Ornitolog",
+  "text": "Znalec ptáků, z řeckého ornis, pták. Ptáky počítá hlavně za úsvitu, kdy zpívají nejvíc, a mnohé pozná jen po hlase. Kroužky na nohou mu prozradí, kam až letěli."
+ },
+ {
+  "terms": [
+   "oázu v poušti"
+  ],
+  "title": "Fata morgana",
+  "text": "Světlo se ohýbá na rozhraní teplého a studeného vzduchu, takže poutník vidí na písku modrý obraz oblohy a má ho za vodu. Jméno má jev podle víly Morgany z artušovských pověstí."
+ },
+ {
+  "terms": [
+   "marnotratném synu"
+  ],
+  "title": "Marnotratný syn",
+  "text": "Podobenství z Lukášova evangelia: syn prohýří dědictví, skončí u vepřů a vrátí se domů. Otec mu běží naproti a dá zabít vykrmené tele. Starší bratr se hněvá a konec zůstává otevřený."
+ },
+ {
+  "terms": [
+   "Los"
+  ],
+  "title": "Los",
+  "text": "Tacitus popsal, jak losovali Germáni: rozřezali větev ovocného stromu na dílky, označili je znaky a rozházeli po bílé látce. Kněz pak tři zvedl a vyložil jejich smysl."
+ },
+ {
+  "terms": [
+   "Smithsonův ústav"
+  ],
+  "title": "Smithsonův ústav",
+  "text": "Největší muzejní soustava na světě sídlí ve Washingtonu, ale založil ji odkazem Angličan James Smithson, který v Americe nikdy nebyl. Roosevelt pro ni z Afriky přivezl tisíce exemplářů."
+ },
+ {
+  "terms": [
+   "Sorbonně"
+  ],
+  "title": "Sorbonna",
+  "text": "Pařížská kolej, kterou ve 13. století založil kněz Robert de Sorbon pro chudé studenty bohosloví. Jméno koleje časem přešlo na celou pařížskou univerzitu."
+ },
+ {
+  "terms": [
+   "amfiteátru"
+  ],
+  "title": "Amfiteátr",
+  "text": "Řecky divadlo z obou stran, protože diváci seděli kolem dokola. Do římského Kolosea se jich vešlo asi padesát tisíc a písek zakrýval výtahy, které zvedaly šelmy z podzemí."
+ },
+ {
+  "terms": [
+   "McKinleyho"
+  ],
+  "title": "William McKinley",
+  "text": "Americký prezident, kterého v září 1901 postřelil anarchista na výstavě v Buffalu. Na výstavě se předváděl i nový rentgen, ale lékaři se ho k hledání kulky použít neodvážili."
+ },
+ {
+  "terms": [
+   "Christianii"
+  ],
+  "title": "Christiania",
+  "text": "Starší jméno norského Osla. Po požáru roku 1624 dal král Kristián IV. město postavit znovu a pojmenoval ho po sobě. Původní název se vrátil roku 1925.",
+  "map": {
+   "lat": 59.91,
+   "lon": 10.75,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Oslo"
+  }
+ },
+ {
+  "terms": [
+   "Madona pokory"
+  ],
+  "title": "Madona pokory",
+  "text": "Tento typ obrazu se rozšířil v Itálii ve 14. století. Marie sedí přímo na zemi, a není to náhoda: latinské humilitas, pokora, je odvozené od humus, země."
+ },
+ {
+  "terms": [
+   "palačinku"
+  ],
+  "title": "Palačinka",
+  "text": "Její jméno obešlo půl Evropy. Z latinského placenta, koláč, je rumunská plăcintă, z ní maďarská palacsinta a teprve odtud česká palačinka."
+ },
+ {
+  "terms": [
+   "bystřici"
+  ],
+  "title": "Bystřice",
+  "text": "Tak se jmenují desítky řek a obcí od Čech po Slovinsko. Slované tím říkali jen to, co viděli: voda tu teče prudce. V Rakousku z téhož jména vznikl Feistritz."
+ },
+ {
+  "terms": [
+   "Souhlásky"
+  ],
+  "title": "Spodoba",
+  "text": "Souhlásky se v češtině přizpůsobují té následující. Píšeme prosba a říkáme prozba, píšeme sbor a říkáme zbor. Odborně se tomu říká asimilace znělosti."
+ },
+ {
+  "terms": [
+   "polárník"
+  ],
+  "title": "Polárník",
+  "text": "Český fyzik František Běhounek letěl roku 1928 se vzducholodí Italia k severnímu pólu. Po jejím ztroskotání přežil několik týdnů na ledové kře v červeném stanu, než přišla pomoc."
+ },
+ {
+  "terms": [
+   "Néhrú"
+  ],
+  "title": "Džaváharlál Néhrú",
+  "text": "Gándhího spojenec, vzdělaný v Cambridgi. Ve vězení, kde strávil dohromady asi devět let, psal své dceři dopisy o dějinách světa. Roku 1947 se stal prvním předsedou vlády Indie."
+ },
+ {
+  "terms": [
+   "hindustánsky",
+   "Hindustánsky"
+  ],
+  "title": "Hindustánština",
+  "text": "Společná hovorová řeč severní Indie. Když se píše indickým písmem dévanágarí, říká se jí hindština, a když arabským, urdština. Gándhí doufal, že spojí hinduisty i muslimy."
+ },
+ {
+  "terms": [
+   "Robert Burns"
+  ],
+  "title": "Robert Burns",
+  "text": "Skotský básník a syn chudého nájemce. Psal ve skotštině písně, které znají i ti, kdo jeho jméno nikdy neslyšeli: na Silvestra se po celém světě zpívá jeho Auld Lang Syne."
+ },
+ {
+  "terms": [
+   "Púně"
+  ],
+  "title": "Púna",
+  "text": "Město na jihovýchod od Bombaje. Palác Aga Chána tu původně nechal postavit bohatý princ, aby dal práci lidem postiženým hladomorem. Dnes je Gándhího památníkem.",
+  "map": {
+   "lat": 18.52,
+   "lon": 73.86,
+   "radius_km": 0,
+   "span_km": 900,
+   "label": "Púna"
+  }
+ },
+ {
+  "terms": [
+   "Marx"
+  ],
+  "title": "Karl Marx",
+  "text": "Německý filozof, který většinu života strávil v londýnském exilu a psal v čítárně Britského muzea. Nemocná játra si jezdil léčit do Karlových Varů, celkem třikrát."
+ },
+ {
+  "terms": [
+   "Lech Wałęsa"
+  ],
+  "title": "Lech Wałęsa",
+  "text": "Elektrikář z gdaňských loděnic, který roku 1980 přelezl plot, postavil se do čela stávky a založil Solidaritu. O deset let později byl polským prezidentem."
+ },
+ {
+  "terms": [
+   "Kapitolu"
+  ],
+  "title": "Kapitol",
+  "text": "Sídlo amerického Kongresu ve Washingtonu. Jméno má podle římského pahorku s Jupiterovým chrámem. Kopuli dokončili uprostřed občanské války a je z litiny, i když vypadá jako mramor."
+ },
+ {
+  "terms": [
+   "pitoreskní"
+  ],
+  "title": "Pitoreskní",
+  "text": "Z italského pittoresco, po způsobu malířů. V 18. století jezdili angličtí turisté krajinou s tmavým zrcátkem, ve kterém výhled vypadal jako starý obraz."
+ },
+ {
+  "terms": [
+   "Diogenés"
+  ],
+  "title": "Diogenés",
+  "text": "Řecký filozof, který žil ve velké hliněné nádobě a pohrdal majetkem. Když se ho Alexandr Veliký zeptal, co by si přál, požádal ho, aby mu ustoupil ze slunce."
+ },
+ {
+  "terms": [
+   "váhu",
+   "miska vah",
+   "na misky"
+  ],
+  "title": "Váhy",
+  "text": "Staří Egypťané věřili, že po smrti leží na jedné misce srdce člověka a na druhé pírko bohyně pravdy Maat. Kdo měl srdce těžší než pírko, toho čekala nestvůra Ammit."
+ },
+ {
+  "terms": [
+   "příčestí"
+  ],
+  "title": "Příčestí",
+  "text": "Tvar slovesa, který se chová i jako přídavné jméno. Jméno to vystihuje: příčestí má podíl na obojím. Je to překlad latinského participium, od participare, účastnit se."
+ },
+ {
+  "terms": [
+   "uchvatitel"
+  ],
+  "title": "Uchvatitel",
+  "text": "Ten, kdo se zmocní trůnu bez práva, cizím slovem uzurpátor. Shakespeare z něj udělal postavu: jeho Macbeth zabije krále ve spánku a sám už nikdy klidně neusne."
+ },
+ {
+  "terms": [
+   "porcelán"
+  ],
+  "title": "Porcelán",
+  "text": "Italsky porcellana, podle lesklé mořské mušle. Čína tajemství střežila tisíc let. V Evropě ho kolem roku 1708 odhalili Tschirnhaus a Böttger, kterého saský kurfiřt věznil, aby mu vyráběl zlato."
+ },
+ {
+  "terms": [
+   "pýcha"
+  ],
+  "title": "Pýcha",
+  "text": "První ze sedmi hlavních hříchů. Papež Řehoř Veliký ji pokládal za kořen všech ostatních. Na obrazech bývá žena se zrcadlem a za ní páv."
+ },
+ {
+  "terms": [
+   "opětovací"
+  ],
+  "title": "Opětovací sloveso",
+  "text": "Čeština umí slovesem říct, že se něco děje znovu a znovu: nosit a nosívat, chodit a chodívat. V lidové řeči se přípona dá i zdvojit, chodívávat, a znamená to dávno a často."
+ },
+ {
+  "terms": [
+   "předložkou"
+  ],
+  "title": "Předložka",
+  "text": "Slovo, které stojí před jménem, doslova předložené. Čeština má i předložky bez samohlásky: k, s, v, z. Vyslovují se dohromady s dalším slovem, a cizinec je proto často přeslechne."
+ },
+ {
+  "terms": [
+   "großzügig"
+  ],
+  "title": "Großzügig",
+  "text": "Doslova s velkými tahy. Podobně kreslí i jiné jazyky: kdo se nezabývá drobnostmi, ten má široké gesto. V němčině se tak říká i vzdušnému bytu s velkými pokoji."
+ },
+ {
+  "terms": [
+   "lidská důstojnost"
+  ],
+  "title": "Lidská důstojnost",
+  "text": "Slovem o ní začíná Všeobecná deklarace lidských práv z roku 1948: Všichni lidé rodí se svobodní a sobě rovní co do důstojnosti a práv."
+ },
+ {
+  "terms": [
+   "parapet",
+   "parapetu"
+  ],
+  "title": "Parapet",
+  "text": "Italské parapetto chrání prsa: petto je hruď. Původně to byla zídka na hradbách, za kterou se kryl střelec. Teprve později se tak začalo říkat desce pod oknem."
+ },
+ {
+  "terms": [
+   "Monetově"
+  ],
+  "title": "Claude Monet",
+  "text": "Malíř, který dal jménem svého obrazu Imprese, východ slunce název celému impresionismu. Týž motiv maloval třeba dvacetkrát, pokaždé v jiném světle."
+ },
+ {
+  "terms": [
+   "staré horní němčiny"
+  ],
+  "title": "Stará horní němčina",
+  "text": "Nejstarší zapsaná podoba němčiny, zhruba z let 750 až 1050. Slova z ní přebírali už předkové Čechů, například díky a chvíle."
+ },
+ {
+  "terms": [
+   "lípou"
+  ],
+  "title": "Lípa",
+  "text": "Strom Slovanů se z ní stal roku 1848 na Slovanském sjezdu v Praze, jako protějšek německého dubu. Lipové listy jsou na prezidentské standartě i na českých mincích."
+ },
+ {
+  "terms": [
+   "statku",
+   "statek"
+  ],
+  "title": "Statek",
+  "text": "Slovo znamenalo jakýkoli majetek, i peníze a šaty. Teprve později se zúžilo na dvůr s poli a chlévy. Podobně se zboží kdysi říkalo celému panství."
+ },
+ {
+  "terms": [
+   "dumy"
+  ],
+  "title": "Dumy",
+  "text": "Dlouhé zpěvy o kozácích, tureckém zajetí a útěcích na svobodu. Zpívali je kobzaři, potulní a často slepí hudebníci, kteří se doprovázeli na strunný nástroj zvaný kobza nebo bandura."
+ },
+ {
+  "terms": [
+   "Renoirově"
+  ],
+  "title": "Auguste Renoir",
+  "text": "Francouzský impresionista, který se vyučil malířem porcelánu. Ve stáří měl ruce zkroucené revmatismem a štětec mu museli do dlaně vkládat, a přesto maloval téměř do posledního dne."
+ },
+ {
+  "terms": [
+   "myšlenkové ponoření"
+  ],
+  "title": "Myslitel",
+  "text": "Nejznámější přemýšlející socha měla být původně Dante. Auguste Rodin ji navrhl jako malou postavu nad Bránu pekel a teprve pak ji zvětšil a osamostatnil."
+ },
+ {
+  "terms": [
+   "Karel Hynek Mácha"
+  ],
+  "title": "Karel Hynek Mácha",
+  "text": "Básník a vášnivý chodec, který došel pěšky až do Itálie. Zemřel v Litoměřicích a pohřbili ho v den, kdy se měl ženit. V roce 1939 ho za účasti davů převezli na Vyšehrad."
+ },
+ {
+  "terms": [
+   "Petřín"
+  ],
+  "title": "Petřín",
+  "text": "Kopec nad Malou Stranou, kde Máchova socha od Myslbeka stojí od roku 1912. O kus výš je rozhledna z roku 1891, menší příbuzná Eiffelovy věže.",
+  "map": {
+   "lat": 50.083,
+   "lon": 14.395,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Petřín"
+  }
+ },
+ {
+  "terms": [
+   "Litoměřicích"
+  ],
+  "title": "Litoměřice",
+  "text": "Biskupské město nad Labem uprostřed vinic. Mácha tu nastoupil jako praktikant k advokátovi a po několika týdnech, krátce potom, co pomáhal hasit požár, náhle zemřel.",
+  "map": {
+   "lat": 50.53,
+   "lon": 14.13,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Litoměřice"
+  }
+ },
+ {
+  "terms": [
+   "litotes"
+  ],
+  "title": "Litotes",
+  "text": "Řečnická figura, která něco řekne popřením opaku: není hloupý místo je chytrý. Řecky znamená prostotu. Češi ji milují v běžné řeči, stačí odpověď není to špatné."
+ },
+ {
+  "terms": [
+   "Václav Havel"
+  ],
+  "title": "Václav Havel",
+  "text": "Dramatik, kterému komunistický stát zakázal hrát i publikovat, a tak nějaký čas valil sudy v trutnovském pivovaru. Tu zkušenost proměnil ve hru Audience a ve vězení strávil celkem asi pět let."
+ },
+ {
+  "terms": [
+   "propagandy"
+  ],
+  "title": "Propaganda",
+  "text": "Jméno pochází od církevního úřadu, který roku 1622 zřídil papež: Congregatio de propaganda fide, sbor pro šíření víry. Zlý zvuk slovo získalo až ve 20. století."
+ },
+ {
+  "terms": [
+   "Franz Kafka",
+   "Kafka"
+  ],
+  "title": "Franz Kafka",
+  "text": "Pražský spisovatel, který za života vydal jen několik tenkých knížek. Příteli Maxi Brodovi uložil, aby všechny rukopisy spálil. Brod neposlechl a zachránil tak Proces i Zámek."
+ },
+ {
+  "terms": [
+   "Oskaru Pollakovi"
+  ],
+  "title": "Oskar Pollak",
+  "text": "Kafkův spolužák z gymnázia, který se stal historikem barokního umění v Římě. Do první světové války se přihlásil dobrovolně a roku 1915 padl na italské frontě."
+ },
+ {
+  "terms": [
+   "Hebbela"
+  ],
+  "title": "Friedrich Hebbel",
+  "text": "Německý dramatik 19. století, syn chudého zedníka. Od dvaadvaceti let si vedl deník, a právě ten, přes tisíc osm set stran, četl mladý Kafka jedním dechem."
+ },
+ {
+  "terms": [
+   "úrazové pojišťovně"
+  ],
+  "title": "Úrazová pojišťovna",
+  "text": "Kafka tu pracoval čtrnáct let a kolegové si ho vážili. Psal odborné zprávy, například o tom, jak upravit hoblovací stroje, aby dělníkům neusekávaly prsty."
+ },
+ {
+  "terms": [
+   "Helsinkách"
+  ],
+  "title": "Helsinky 1952",
+  "text": "Na jediné olympiádě vyhrál Zátopek běh na 5 a 10 kilometrů i maraton, což nikdo jiný nedokázal. Ve stejný den jako jeho druhé zlato získala zlato v oštěpu i jeho žena Dana.",
+  "map": {
+   "lat": 60.17,
+   "lon": 24.94,
+   "radius_km": 0,
+   "span_km": 1400,
+   "label": "Helsinky"
+  }
+ },
+ {
+  "terms": [
+   "maratonu"
+  ],
+  "title": "Maraton",
+  "text": "Podle pověsti běžel posel z bitvy u Marathónu do Athén, zvolal Zvítězili jsme! a zemřel. Dnešní délka 42,195 kilometru je z Londýna 1908, kde se startovalo u hradu Windsor."
+ },
+ {
+  "terms": [
+   "Bohumil Hrabal"
+  ],
+  "title": "Bohumil Hrabal",
+  "text": "Doktor práv, který byl výpravčím, ocelářem, baličem papíru i kulisákem. Z hovorů v hospodách skládal nekonečné věty. Zemřel roku 1997 po pádu z okna nemocnice, kde prý krmil holuby."
+ },
+ {
+  "terms": [
+   "sběrně"
+  ],
+  "title": "Sběrna papíru",
+  "text": "V padesátých letech končily ve sběrnách celé knihovny z klášterů a zabavených bytů. Hrabal tu lisoval balíky a z hromad vytahoval knihy, které měly zmizet."
+ },
+ {
+  "terms": [
+   "Božena Němcová"
+  ],
+  "title": "Božena Němcová",
+  "text": "Spisovatelka, která sbírala i pohádky, mezi nimi O dvanácti měsíčkách. Zemřela v bídě v roce 1862 a pohřeb jí vypravili vlastenci. Její tvář je na pětisetkorunové bankovce."
+ },
+ {
+  "terms": [
+   "Ratibořicích"
+  ],
+  "title": "Ratibořice",
+  "text": "Zámek v údolí Úpy u České Skalice, letní sídlo vévodkyně Kateřiny Zaháňské, předobrazu paní kněžny. Okolí se dnes podle knihy říká Babiččino údolí.",
+  "map": {
+   "lat": 50.42,
+   "lon": 16.05,
+   "radius_km": 0,
+   "span_km": 350,
+   "label": "Ratibořice"
+  }
+ },
+ {
+  "terms": [
+   "Karel Jaromír Erben"
+  ],
+  "title": "Karel Jaromír Erben",
+  "text": "Archivář města Prahy, který dvacet let sbíral lidové písně, říkadla a pohádky. Díky němu známe Zlatovlásku i Dlouhého, Širokého a Bystrozrakého."
+ },
+ {
+  "terms": [
+   "Polednice"
+  ],
+  "title": "Polednice",
+  "text": "Bytost, která podle pověr chodila v pravé poledne a trestala ty, kdo v žáru pracovali na poli. V Erbenově baladě ji zoufalá matka přivolá na křičící dítě. Antonín Dvořák z ní udělal symfonickou báseň."
+ },
+ {
+  "terms": [
+   "mateřídouška",
+   "mateřídoušce"
+  ],
+  "title": "Mateřídouška",
+  "text": "Drobná voňavá bylina ze suchých strání, příbuzná tymiánu. V jejím jméně je slyšet matka i duše, a právě o tom vypráví stará pověst, kterou Erben zveršoval."
+ },
+ {
+  "terms": [
+   "Stavovském divadle"
+  ],
+  "title": "Stavovské divadlo",
+  "text": "Pražské divadlo z roku 1783, na jehož průčelí stojí Patriae et Musis, vlasti a múzám. Mozart tu v říjnu 1787 sám dirigoval první představení Dona Giovanniho.",
+  "map": {
+   "lat": 50.086,
+   "lon": 14.424,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Stavovské divadlo"
+  }
+ },
+ {
+  "terms": [
+   "Fidlovačka"
+  ],
+  "title": "Fidlovačka",
+  "text": "Dřevěná ševcovská pomůcka na hlazení podrážek a podle ní i jarní slavnost pražských ševců v Nuslích. Tylova hra brzy zapadla, ale její píseň si lidé zpívali dál."
+ },
+ {
+  "terms": [
+   "František Škroup"
+  ],
+  "title": "František Škroup",
+  "text": "Skladatel první české opery Dráteník z roku 1826, v níž sám zpíval hlavní roli. Zemřel daleko od domova, který zhudebnil: jako kapelník německé opery v Rotterdamu."
+ },
+ {
+  "terms": [
+   "Libuše"
+  ],
+  "title": "Libuše",
+  "text": "Bájná kněžna, která si za muže zvolila oráče Přemysla. Dala postavit hrad na místě, kde tesař opracovával práh, a předpověděla, že sláva města se dotkne hvězd."
+ },
+ {
+  "terms": [
+   "Josef Wenzig"
+  ],
+  "title": "Josef Wenzig",
+  "text": "Spisovatel a ředitel první české reálky v Praze. Libreta k Daliborovi i Libuši napsal německy a do češtiny je musel převést jeho žák Ervín Špindler."
+ },
+ {
+  "terms": [
+   "Národního divadla",
+   "Národní divadlo"
+  ],
+  "title": "Národní divadlo",
+  "text": "Stavělo se z darů, na které přispíval císař i vesnické spolky. Základní kameny přivezli z památných míst, mimo jiné z Řípu, a nad oponou stojí heslo Národ sobě.",
+  "map": {
+   "lat": 50.081,
+   "lon": 14.413,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Národní divadlo"
+  }
+ },
+ {
+  "terms": [
+   "Viktor Dyk"
+  ],
+  "title": "Viktor Dyk",
+  "text": "Básník, autor novely Krysař a po roce 1918 také poslanec. Zemřel v roce 1931 při koupání v moři u ostrova Lopud nedaleko Dubrovníku."
+ },
+ {
+  "terms": [
+   "Tomáš Baťa"
+  ],
+  "title": "Tomáš Baťa",
+  "text": "Syn ševcovského rodu ze Zlína, který po cestě do Ameriky zavedl výrobu na páse. Pro dělníky stavěl cihlové domky se zahradou. Roku 1932 zahynul, když se jeho letadlo zřítilo v mlze."
+ },
+ {
+  "terms": [
+   "Járy Cimrmana"
+  ],
+  "title": "Jára Cimrman",
+  "text": "Český génius, který nikdy nežil. Vymysleli ho v 60. letech autoři pražského divadla. V anketě o Největšího Čecha roku 2005 vedl, dokud nebyl vyřazen, protože není skutečný."
+ },
+ {
+  "terms": [
+   "Kolja"
+  ],
+  "title": "Kolja",
+  "text": "Film z roku 1996 o stárnoucím violoncellistovi, kterému zůstane na krku pětiletý ruský chlapec. Hlavní roli hraje scenárista Zdeněk Svěrák a režíroval jeho syn Jan. Získal Oscara."
+ },
+ {
+  "terms": [
+   "se máslo začalo rozpouštět"
+  ],
+  "title": "Kdy taje máslo",
+  "text": "Máslo měkne a taje kolem 32 až 35 stupňů, tedy těsně pod teplotou lidského těla. Proto se rozplývá na jazyku a proto by pod kloboukem opravdu dlouho nevydrželo."
+ },
+ {
+  "terms": [
+   "Angličané prase"
+  ],
+  "title": "A pig in a poke",
+  "text": "Anglicky se říká to buy a pig in a poke. Poke je staré slovo pro pytel a jeho zdrobnělinou je pocket, kapsa. Kdo v Anglii pustí kočku z pytle, prozradí tajemství."
+ },
+ {
+  "terms": [
+   "smuteční hosté"
+  ],
+  "title": "Kar",
+  "text": "Smuteční hostina po pohřbu. Slovo je z němčiny, kde staré kar znamenalo zármutek a nářek. Stejný kořen má německý Karfreitag, Velký pátek."
+ },
+ {
+  "terms": [
+   "národopisci"
+  ],
+  "title": "Národopis",
+  "text": "Věda o životě a zvycích lidu. Národopisnou výstavu, která roku 1895 přivezla do Prahy celé chalupy, kroje a obřady, vidělo přes dva miliony lidí."
+ },
+ {
+  "terms": [
+   "pastí na myši"
+  ],
+  "title": "Past na myši",
+  "text": "Pružinovou pastičku, jakou známe dodnes, si dal roku 1894 patentovat William Hooker z Illinois. Vynálezci se ji snaží vylepšit stále znovu, a přesto se prodává skoro beze změny."
+ },
+ {
+  "terms": [
+   "rozsudku smrti"
+  ],
+  "title": "Kat Jan Mydlář",
+  "text": "Nejznámější český kat. V červnu 1621 popravil na Staroměstském náměstí sedmadvacet účastníků povstání: čtyřiadvacet jich sťal mečem a tři oběsil. Kati bydleli stranou a lidé se jich štítili."
+ },
+ {
+  "terms": [
+   "znehybní"
+  ],
+  "title": "Tanatóza",
+  "text": "Předstírání smrti u zvířat, pojmenované podle řeckého boha smrti Thanata. Kromě brouků ji ovládá i vačice, která přitom vyplázne jazyk a začne zapáchat."
+ },
+ {
+  "terms": [
+   "orchestru"
+  ],
+  "title": "Orchestr",
+  "text": "V řeckém divadle byla orchéstra kruhové místo, kde tančil a zpíval sbor. Slovo pochází od slovesa tančit. Hudebníkům začalo patřit, až když je v opeře posadili před jeviště."
+ },
+ {
+  "terms": [
+   "rozžhavené"
+  ],
+  "title": "Barva žhavého železa",
+  "text": "Kovář nepotřeboval teploměr, stačila mu barva. Tmavě rudé železo má kolem 700 stupňů, oranžové kolem 950 a bílé už skoro hoří. Proto bývá v kovárnách šero, aby byl odstín vidět."
+ },
+ {
+  "terms": [
+   "Žalmy"
+  ],
+  "title": "Žalmy",
+  "text": "Sto padesát biblických písní, z nichž mnohé tradice připisuje králi Davidovi. Zpívaly se za doprovodu strun, a odtud mají i jméno: řecky psalmos je brnkání."
+ },
+ {
+  "terms": [
+   "svatý obrázek"
+  ],
+  "title": "Svatý kout",
+  "text": "Roh světnice šikmo naproti peci, kde nad jídelním stolem visely obrázky svatých a kříž. Bylo to čestné místo domu, sedával pod ním hospodář."
+ },
+ {
+  "terms": [
+   "ozvěnu"
+  ],
+  "title": "Echó",
+  "text": "Řecká nymfa, kterou bohyně Héra potrestala za žvanění: mohla už jen opakovat konec cizích slov. Ze zármutku nad Narkissem se rozplynula, až z ní zbyl jen hlas."
+ },
+ {
+  "terms": [
+   "nápadníka do okna"
+  ],
+  "title": "Vergilius v koši",
+  "text": "Středověk vyprávěl, že se i slavný římský básník Vergilius dal nachytat: dívka ho v koši vytáhla do půli věže a tam ho nechala viset. Ráno se mu smál celý Řím."
+ },
+ {
+  "terms": [
+   "hrdlo sevře"
+  ],
+  "title": "Globus",
+  "text": "Lékaři pro pocit koule v krku opravdu mají jméno, globus, latinsky koule. Není v něm nic, co by se dalo polknout, a vzniká často právě při dojetí nebo úzkosti."
+ },
+ {
+  "terms": [
+   "prchal před pronásledovateli"
+  ],
+  "title": "Řeka jako hranice",
+  "text": "Rýn a Dunaj byly po staletí hranicí římské říše a menší řeky dělily jednotlivá panství. Kdo přeplaval, ocitl se tam, kde už pánovi drábové neměli právo zatýkat."
+ },
+ {
+  "terms": [
+   "několik sfér"
+  ],
+  "title": "Nebeské sféry",
+  "text": "Podle starých hvězdářů obíhalo Zemi sedm průhledných koulí, do nichž byly vsazeny Měsíc, Merkur, Venuše, Slunce, Mars, Jupiter a Saturn. Jejich pohyb prý vydával hudbu."
+ },
+ {
+  "terms": [
+   "Zelí"
+  ],
+  "title": "Zelí",
+  "text": "Kysané zelí vydrží celou zimu a uchová si vitamin C. Kapitán James Cook ho vozil na lodích proti kurdějím, a aby ho námořníci jedli, dával ho nejdřív podávat důstojníkům."
+ },
+ {
+  "terms": [
+   "Matoušově evangeliu"
+  ],
+  "title": "Kázání na hoře",
+  "text": "Pátá až sedmá kapitola Matoušova evangelia. Kromě vlka v rouše beránčím odtud pocházejí i Otčenáš, sůl země, perly sviním a druhá tvář."
+ },
+ {
+  "terms": [
+   "hrobů věrných psů"
+  ],
+  "title": "Psí hrob ve Wintersteinu",
+  "text": "V durynské vesnici Winterstein stojí opravdu náhrobek psa Stutzela, který v 17. století nosil milostné dopisy. Místní věří, že rčení pochází odtud, jisté to ale není."
+ },
+ {
+  "terms": [
+   "cedí komára"
+  ],
+  "title": "Komár a velbloud",
+  "text": "Přísní farizeové cedili víno přes plátno, aby nespolkli nečistý hmyz. V aramejštině, kterou Ježíš mluvil, byla ta věta slovní hříčka: komár a velbloud zněli podobně, galma a gamla."
+ },
+ {
+  "terms": [
+   "podemílá břehy"
+  ],
+  "title": "Meandr",
+  "text": "V zákrutu teče voda rychleji u vnějšího břehu a ukusuje ho, u vnitřního ukládá písek. Klička se tak pořád zvětšuje. Jméno má podle klikaté řeky Maiandros v Malé Asii."
+ },
+ {
+  "terms": [
+   "Kupka sena"
+  ],
+  "title": "Kupky sena",
+  "text": "Claude Monet jich v letech 1890 a 1891 namaloval na poli za svým domem kolem pětadvaceti, v mlze, ve sněhu i při západu slunce. Jedna z nich se roku 2019 vydražila za 110 milionů dolarů."
+ },
+ {
+  "terms": [
+   "svatém Jiří"
+  ],
+  "title": "Svatý Jiří",
+  "text": "Voják a mučedník, který podle legendy zabil draka. Na jeho svátek, 24. dubna, se platily úroky a vyháněl dobytek a prý teprve tehdy vylézají hadi a štíři."
+ },
+ {
+  "terms": [
+   "hrozný pokrm"
+  ],
+  "title": "Pelops",
+  "text": "Tantalův syn, kterého otec rozsekal a předložil bohům k večeři. Ti to poznali, chlapce oživili a rameno, které roztržitě snědla Démétér, mu nahradili slonovinovým. Jmenuje se po něm Peloponés."
+ },
+ {
+  "terms": [
+   "Wurst"
+  ],
+  "title": "Jde o klobásu",
+  "text": "V němčině má klobása i opačné rčení: když jde o klobásu, es geht um die Wurst, jde o všechno. Na poutích totiž bývala výhrou pro nejlepšího v soutěži."
+ },
+ {
+  "terms": [
+   "knihy o dalekých zemích"
+  ],
+  "title": "Cestopis pana Mandevilla",
+  "text": "Bestseller 14. století popisuje plačící krokodýly i lidi s hlavou na prsou. Autor asi nikdy necestoval dál než do knihovny. Do češtiny ho kolem roku 1400 přeložil Vavřinec z Březové."
+ },
+ {
+  "terms": [
+   "böhmische Dörfer"
+  ],
+  "title": "Böhmische Dörfer",
+  "text": "Obrat je v němčině doložený už koncem 16. století. Jména jako Zbraslav nebo Říčany byla pro Němce nečitelná. Angličan v téže situaci řekne podle Shakespeara, že je to pro něj řečtina."
+ },
+ {
+  "terms": [
+   "Braniborska"
+  ],
+  "title": "Braniborsko",
+  "text": "Země kolem Berlína. Ve 14. století ji koupil Karel IV. a čtyřicet let patřila k zemím České koruny. V 18. století tu pruský král Fridrich II. sedlákům pěstování brambor nařizoval.",
+  "map": {
+   "lat": 52.4,
+   "lon": 13.0,
+   "radius_km": 110,
+   "span_km": 900,
+   "label": "Braniborsko"
+  }
+ },
+ {
+  "terms": [
+   "Paradeiser",
+   "pomidor"
+  ],
+  "title": "Zlaté jablko",
+  "text": "První rajčata v Evropě byla nejspíš žlutá, odtud italské jméno zlaté jablko. Dlouho se pěstovala jen na okrasu, protože jako příbuzná rulíku a durmanu budila strach z otravy."
+ },
+ {
+  "terms": [
+   "knedlo-vepřo-zelo"
+  ],
+  "title": "Knedlo-vepřo-zelo",
+  "text": "Zkratka tří slov, jakou mohl vymyslet jen číšník ve spěchu. Trojice působí věčně, ale chudší lidé jedli po staletí hlavně kaše a maso mívali na stole v neděli a ve svátek."
+ },
+ {
+  "terms": [
+   "frites"
+  ],
+  "title": "Frites",
+  "text": "O smažené brambory se přou Belgičané a Francouzi. Belgie je smaží nadvakrát a ve stáncích zvaných friterie nebo frietkot, které si zapsala mezi své kulturní dědictví."
+ },
+ {
+  "terms": [
+   "Dačicích"
+  ],
+  "title": "Dačice",
+  "text": "Město na jihu Čech blízko Moravy a Rakouska. Kostku cukru, bílou žulovou krychli, tu mají jako pomník poblíž míst, kde stával Radův cukrovar.",
+  "map": {
+   "lat": 49.08,
+   "lon": 15.44,
+   "radius_km": 0,
+   "span_km": 350,
+   "label": "Dačice"
+  }
+ },
+ {
+  "terms": [
+   "cukrové homole"
+  ],
+  "title": "Cukrová homole",
+  "text": "Cukr se dřív prodával v tvrdých kuželech vysokých i přes metr, které se štípaly sekáčkem a kleštičkami. Podle tvaru homole se jmenuje i hora Cukrová homole nad Rio de Janeirem."
+ },
+ {
+  "terms": [
+   "pesach"
+  ],
+  "title": "Pesach",
+  "text": "Židovský svátek na památku odchodu z Egypta. Při večeři se jí nekvašený chléb macesy, protože uprchlíci nestihli nechat těsto vykynout, a hořké byliny na památku otroctví."
+ },
+ {
+  "terms": [
+   "naléval víno"
+  ],
+  "title": "Arcičíšník",
+  "text": "Číšník mohl být i král. Český panovník měl od středověku titul nejvyššího číšníka Svaté říše římské a při korunovační hostině měl císaři podat pohár vína."
+ },
+ {
+  "terms": [
+   "špitál"
+  ],
+  "title": "Hospitale",
+  "text": "Z latinského hospes, host i hostitel, vznikl špitál, hotel, hostel i hospic. Středověké špitály bývaly u klášterů a braly pod střechu nejen nemocné, ale také poutníky a chudé."
+ },
+ {
+  "terms": [
+   "berylu",
+   "Beryl"
+  ],
+  "title": "Beryl",
+  "text": "Minerál, jehož čistá podoba je průhledná jako sklo. Stačí ale stopa chromu a je z něj zelený smaragd, stopa železa a vznikne modrý akvamarín."
+ },
+ {
+  "terms": [
+   "Koh-i-noor"
+  ],
+  "title": "Koh-i-noor",
+  "text": "Persky hora světla, jméno indického diamantu, který dnes zdobí britskou korunu. Českobudějovická firma tak roku 1890 pojmenovala svou nejlepší tužku a natřela ji žlutě. Napodobil ji celý svět."
+ },
+ {
+  "terms": [
+   "zákonné právo"
+  ],
+  "title": "Placená dovolená",
+  "text": "Československo patřilo k prvním zemím, kde ji měli ze zákona všichni zaměstnanci. Zákon platil od roku 1925 a po roce služby dával nejméně šest dní."
+ },
+ {
+  "terms": [
+   "capsa"
+  ],
+  "title": "Capsa",
+  "text": "Římská capsa byla kulatá krabice na svitky, kterou za synem zámožné rodiny nosil do školy otrok. Od ní pocházejí i kapsle a anglické case, pouzdro."
+ },
+ {
+  "terms": [
+   "skauty",
+   "skauti"
+  ],
+  "title": "Skaut",
+  "text": "Anglicky zvěd. Hnutí založil roku 1907 generál Baden-Powell a do Čech ho přivezl tělocvikář Antonín Svojsík. Zakázali ho nacisté a dvakrát i komunisté, ale pokaždé se vrátilo."
+ },
+ {
+  "terms": [
+   "nůší"
+  ],
+  "title": "Nůše",
+  "text": "Proutěný koš na zádech. Krkonošští nosiči v nůších a na krosnách vynášeli zásoby až na Sněžku, někdy i kolem sta kilogramů najednou. Poslední z nich chodili ještě ve 20. století."
+ },
+ {
+  "terms": [
+   "Jáchymově"
+  ],
+  "title": "Jáchymov",
+  "text": "Krušnohorské město, kde se po stříbře našel ještě větší poklad. Z odpadu zdejší rudy získala Marie Curie-Skłodowská roku 1898 stopy polonia a radia.",
+  "map": {
+   "lat": 50.37,
+   "lon": 12.91,
+   "radius_km": 0,
+   "span_km": 400,
+   "label": "Jáchymov"
+  }
+ },
+ {
+  "terms": [
+   "povstání 1830–1831"
+  ],
+  "title": "Listopadové povstání",
+  "text": "Polské povstání proti carovi začalo ve Varšavě vzpourou mladých kadetů. Trvalo deset měsíců a po porážce šly přes Čechy a Německo tisíce uprchlíků, které lidé vítali jako hrdiny."
+ },
+ {
+  "terms": [
+   "Romové"
+  ],
+  "title": "Romové",
+  "text": "Podle jazyka, který je příbuzný s hindštinou, pocházejí ze severní Indie. Do střední Evropy přišli na počátku 15. století a ochranný list jim dal Zikmund, král uherský a český."
+ },
+ {
+  "terms": [
+   "Henri Murger"
+  ],
+  "title": "Henri Murger",
+  "text": "Syn pařížského krejčího a domovníka, který sám žil v podkroví bez topení. Příběhy svých přátel tiskl na pokračování v novinách a Puccini z nich roku 1896 udělal operu Bohéma."
+ },
+ {
+  "terms": [
+   "Damaškem"
+  ],
+  "title": "Damašek",
+  "text": "Jedno z nejstarších trvale obydlených měst na světě. Kromě švestky podle něj máme i damašek, látku se vzorem viditelným ve světle, a damascénskou ocel s vlnitou kresbou.",
+  "map": {
+   "lat": 33.51,
+   "lon": 36.29,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Damašek"
+  }
+ },
+ {
+  "terms": [
+   "Koledníci"
+  ],
+  "title": "Koledníci",
+  "text": "Slovo koleda pochází z latinského calendae, prvního dne v měsíci. V Římě se o lednových kalendách chodilo s přáním a dostávaly se dárky. V Čechách se koleduje o Vánocích i o Velikonocích."
+ },
+ {
+  "terms": [
+   "čtyřicetidenním půstem"
+  ],
+  "title": "Čtyřicetidenní půst",
+  "text": "Trvá od Popeleční středy do Velikonoc a připomíná čtyřicet dní, kdy se Ježíš postil na poušti. Nejedlo se maso, vejce ani mléčné, a proto se na masopust všechno dojídalo."
+ },
+ {
+  "terms": [
+   "srpu"
+  ],
+  "title": "Srp",
+  "text": "Jeden z nejstarších zemědělských nástrojů. První srpy měly místo čepele řadu pazourků zasazených do dřeva nebo kosti a na pazourku dodnes poznáme lesk od nařezaných stébel."
+ },
+ {
+  "terms": [
+   "Germáni, kteří tu žili"
+  ],
+  "title": "Markomani",
+  "text": "Germánský kmen, který na začátku našeho letopočtu pod králem Marobudem ovládl Čechy. Jméno znamená muži z pomezí. Samo jméno Bohemia je ještě starší, po keltských Bójích."
+ },
+ {
+  "terms": [
+   "Má vlast"
+  ],
+  "title": "Má vlast",
+  "text": "Cyklus šesti symfonických básní. Smetana ho začal psát v roce, kdy úplně ohluchl, takže Vltavu nikdy neslyšel. Hraje se každý rok 12. května na zahájení Pražského jara."
+ },
+ {
+  "terms": [
+   "vřídlo"
+  ],
+  "title": "Vřídlo",
+  "text": "Karlovarský gejzír stříká až dvanáct metrů vysoko a každou minutu vydá kolem dvou tisíc litrů vody. Minerály z ní potáhnou papírovou růži ponořenou do proudu kamenným povlakem.",
+  "map": {
+   "lat": 50.22,
+   "lon": 12.88,
+   "radius_km": 0,
+   "span_km": 350,
+   "label": "Karlovy Vary"
+  }
+ },
+ {
+  "terms": [
+   "městě Hall"
+  ],
+  "title": "Schwäbisch Hall",
+  "text": "Švábské město, které zbohatlo na soli: slovo hall v názvech míst na sůl často ukazuje. Na jeho haléřích byla ruka a kříž, a tak je lidé poznali i beze čtení.",
+  "map": {
+   "lat": 49.11,
+   "lon": 9.74,
+   "radius_km": 0,
+   "span_km": 600,
+   "label": "Schwäbisch Hall"
+  }
+ },
+ {
+  "terms": [
+   "privatizace"
+  ],
+  "title": "Kuponová privatizace",
+  "text": "V 90. letech si mohl každý dospělý občan za tisíc korun pořídit knížku s kupony a vyměnit je za akcie státních podniků. Zapojilo se kolem šesti milionů lidí."
+ },
+ {
+  "terms": [
+   "Ornithorhynchus"
+  ],
+  "title": "Ptakopysk a vědci",
+  "text": "Když do Londýna dorazila roku 1798 první kůže, vědec George Shaw měl podezření na žert a hledal stehy, jimiž by byl zobák přišitý. Zvíře klade vejce, a přesto kojí mláďata."
+ },
+ {
+  "terms": [
+   "Kancléř"
+  ],
+  "title": "Kancléř",
+  "text": "Nejvyšší úředník středověkého vládce, který opatroval jeho pečeť. V Německu a Rakousku je to dnes předseda vlády, v Česku jen vedoucí prezidentovy kanceláře."
+ },
+ {
+  "terms": [
+   "Plastická trhavina"
+  ],
+  "title": "Plastická trhavina",
+  "text": "Dá se hníst jako plastelína a nárazem ani ohněm nevybuchne, potřebuje rozbušku. Semtex vyvinul chemik Stanislav Brebera, nejdřív pro potřeby armády."
+ },
+ {
+  "terms": [
+   "Jehudovi Löwovi"
+  ],
+  "title": "Jehuda Löw",
+  "text": "Pražský rabín, matematik a filozof, zvaný Maharal. V roce 1592 ho přijal císař Rudolf II. a o čem mluvili, se nikdo nedozvěděl. Na jeho hrob na Starém židovském hřbitově lidé kladou lístky s přáním."
+ },
+ {
+  "terms": [
+   "německého práva"
+  ],
+  "title": "Německé právo",
+  "text": "Pravidla, podle nichž si noví osadníci od 12. a 13. století zařizovali vsi a města: pevný plat místo roboty, vlastní soud a dědičná půda. Česká města se dělila na okruh magdeburský a norimberský."
+ },
+ {
+  "terms": [
+   "confirmation"
+  ],
+  "title": "Konfirmace",
+  "text": "Protestanté mezi svátosti biřmování nepočítají a místo něj mají konfirmaci, slavnost, při níž čtrnáctiletí sami potvrdí víru, do které je jako miminka pokřtili."
+ },
+ {
+  "terms": [
+   "Daumierově"
+  ],
+  "title": "Honoré Daumier",
+  "text": "Pařížský kreslíř, který za karikaturu krále Ludvíka Filipa jako obra požírajícího daně seděl půl roku ve vězení. Vytvořil asi čtyři tisíce litografií, většinou pro noviny."
+ },
+ {
+  "terms": [
+   "Callot"
+  ],
+  "title": "Jacques Callot",
+  "text": "Lotrinský rytec 17. století, který na desku velkou jako dlaň dokázal vyrýt stovky postav. Proslavil se obléháními i cyklem o hrůzách války, který později inspiroval Goyu."
+ },
+ {
+  "terms": [
+   "ostrově Ré"
+  ],
+  "title": "Ostrov Ré",
+  "text": "Plochý ostrov před přístavem La Rochelle. Roku 1627 se tu francouzská posádka tři měsíce bránila anglickému vojsku vévody z Buckinghamu, známého ze Tří mušketýrů.",
+  "map": {
+   "lat": 46.2,
+   "lon": -1.42,
+   "radius_km": 14,
+   "span_km": 700,
+   "label": "Ostrov Ré"
+  }
+ },
+ {
+  "terms": [
+   "Rouvièra"
+  ],
+  "title": "Philibert Rouvière",
+  "text": "Herec, který byl zároveň malířem a svého Hamleta si navrhl podle obrazů Delacroixe. Zemřel v říjnu 1865, dřív než Manet dokončil jeho velký portrét v této roli."
+ },
+ {
+  "terms": [
+   "Nabokov"
+  ],
+  "title": "Vladimir Nabokov",
+  "text": "Ruský emigrant, který psal rusky a potom anglicky a proslavil se románem Lolita. Vedle toho byl uznávaným znalcem motýlů a několik druhů popsal."
+ },
+ {
+  "terms": [
+   "Hrůzy války"
+  ],
+  "title": "Hrůzy války",
+  "text": "Cyklus dvaaosmdesáti leptů o Napoleonově vpádu do Španělska. K několika Goya připsal: To jsem viděl. Za života je nikomu neukázal, vyšly až pětatřicet let po jeho smrti."
+ },
+ {
+  "terms": [
+   "Frithově"
+  ],
+  "title": "William Powell Frith",
+  "text": "Oblíbený malíř viktoriánské Anglie. Jeho Den derby, plný stovek postav, museli na výstavě chránit zábradlím a policistou, tak se před ním tlačili lidé."
+ },
+ {
+  "terms": [
+   "Innessově"
+  ],
+  "title": "George Inness",
+  "text": "Americký krajinář 19. století. V pozdních obrazech nechával tvary rozplývat v mlze a soumraku, protože podle švédského mystika Swedenborga věřil, že příroda je závoj duchovního světa."
+ },
+ {
+  "terms": [
+   "Berthe Morisot"
+  ],
+  "title": "Berthe Morisot",
+  "text": "Jedna ze zakladatelek impresionismu. Vystavovala skoro na všech jejich výstavách, chyběla jen jednou, když se jí narodila dcera. V úmrtním listě přesto stojí: bez povolání."
+ },
+ {
+  "terms": [
+   "Boschův triptych"
+  ],
+  "title": "Hieronymus Bosch",
+  "text": "Kolem roku 1500 namaloval nahé lidičky mezi obřími jahodami a ptáky a vedle nich peklo s nástroji, na nichž se mučí hudebníci. Co tím chtěl říct, se vědci přou dodnes."
+ },
+ {
+  "terms": [
+   "Santiago"
+  ],
+  "title": "Santiago de Compostela",
+  "text": "Město ve Španělsku, kde má být pohřben apoštol Jakub. Poutníci nosí mušli hřebenatku a stezky z celé Evropy jsou jí označené. Jedna vede i z Prahy.",
+  "map": {
+   "lat": 42.88,
+   "lon": -8.54,
+   "radius_km": 0,
+   "span_km": 1500,
+   "label": "Santiago de Compostela"
+  }
+ },
+ {
+  "terms": [
+   "Svatou Horu"
+  ],
+  "title": "Svatá Hora",
+  "text": "Barokní poutní místo nad Příbramí s milostnou soškou Panny Marie. Aby poutníci došli suchou nohou, postavili jim z města kryté schodiště dlouhé přes čtyři sta metrů.",
+  "map": {
+   "lat": 49.69,
+   "lon": 14.02,
+   "radius_km": 0,
+   "span_km": 300,
+   "label": "Svatá Hora"
+  }
+ },
+ {
+  "terms": [
+   "Canterbury",
+   "Chaucerovi"
+  ],
+  "title": "Canterburské povídky",
+  "text": "Geoffrey Chaucer nechal ve 14. století asi třicet poutníků vyprávět si cestou k hrobu Tomáše Becketa. Rytíř, mlynář i řádová sestra mluví každý po svém a kniha pomohla prosadit angličtinu v literatuře."
+ },
+ {
+  "terms": [
+   "Venuše"
+  ],
+  "title": "Venuše",
+  "text": "Po Slunci a Měsíci nejjasnější těleso na obloze. Starověk měl hvězdu večerní a jitřní za dvě různé, než si všiml, že nikdy nesvítí obě. Den na ní trvá déle než rok."
+ },
+ {
+  "terms": [
+   "továrně na umělé lidi"
+  ],
+  "title": "Premiéra R.U.R.",
+  "text": "Zkratka znamená Rossumovi univerzální roboti. Hra měla premiéru v roce 1921 a během několika let se hrála v New Yorku, Londýně i Tokiu. Čapkovi roboti nejsou z plechu, ale z umělé tkáně."
+ },
+ {
+  "terms": [
+   "malířského stojanu"
+  ],
+  "title": "Josef Čapek",
+  "text": "Karlův bratr, malíř a autor Povídání o pejskovi a kočičce. Za karikatury Hitlera ho nacisté zatkli hned první den války a zemřel v Bergen-Belsenu krátce před osvobozením."
+ },
+ {
+  "terms": [
+   "Otto Wichterle"
+  ],
+  "title": "Otto Wichterle",
+  "text": "Chemik, který první čočky odlil o Vánocích 1961 doma v kuchyni. Přístroj poháněl motorek z dynama na kolo. Stát potom patent prodal do Ameriky a on z něj téměř nic neměl."
+ },
+ {
+  "terms": [
+   "Jan Svatopluk Presl",
+   "Presl"
+  ],
+  "title": "Jan Svatopluk Presl",
+  "text": "Lékař a přírodovědec, který vymýšlel česká slova pro celou přírodu. Od něj nebo z jeho knih máme i tuleně, klokana a tučňáka. Slova si bral i z polštiny a ruštiny."
+ },
+ {
+  "terms": [
+   "Lavoisier"
+  ],
+  "title": "Lavoisier",
+  "text": "Francouzský zakladatel moderní chemie, který spletl jen jednu věc: kyslík v každé kyselině není. Jako výběrčí daní skončil roku 1794 pod gilotinou."
+ },
+ {
+  "terms": [
+   "zemský sněm"
+  ],
+  "title": "Zemský sněm",
+  "text": "Scházeli se na něm páni, rytíři a zástupci královských měst. Usnesení se zapisovala do zemských desk, úředních knih, které roku 1541 shořely při velkém požáru Malé Strany a Hradu."
+ },
+ {
+  "terms": [
+   "fraška"
+  ],
+  "title": "Mastičkář",
+  "text": "Nejstarší dochovaná hra v češtině ze 14. století. Hrála se o Velikonocích: tři Marie jdou koupit masti na Ježíšovo tělo a podvodný prodavač se svým sluhou kolem nich spustí hrubé žerty."
  }
 ]

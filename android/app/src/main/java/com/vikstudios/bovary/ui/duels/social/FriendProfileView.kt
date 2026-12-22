@@ -1,6 +1,5 @@
 package com.vikstudios.bovary.ui.duels.social
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -11,11 +10,9 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
@@ -38,7 +35,6 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.semantics
@@ -47,7 +43,6 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.data.League
 import com.vikstudios.bovary.data.Translations
-import com.vikstudios.bovary.data.capitals
 import com.vikstudios.bovary.data.duels.DuelFormat
 import com.vikstudios.bovary.data.duels.DuelLiveService
 import com.vikstudios.bovary.data.duels.DuelService
@@ -64,18 +59,18 @@ import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.relative
 import com.vikstudios.bovary.ui.duels.kit.DS
+import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.DSSecondaryButton
 import com.vikstudios.bovary.ui.duels.kit.DuelFriendEntry
 import com.vikstudios.bovary.ui.duels.kit.DuelFriendPresenter
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
-import com.vikstudios.bovary.ui.duels.kit.DuelLeagueBackdrop
+import com.vikstudios.bovary.ui.duels.kit.DuelLeagueBadge
 import com.vikstudios.bovary.ui.duels.kit.DuelTrophyCount
 import com.vikstudios.bovary.ui.duels.kit.dsCard
 import com.vikstudios.bovary.ui.duels.kit.dsPopIn
 import com.vikstudios.bovary.ui.duels.kit.dsStagger
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
-import com.vikstudios.bovary.ui.tracked
 import java.time.Instant
 import java.util.Locale
 import kotlinx.coroutines.launch
@@ -191,7 +186,7 @@ private fun languageNote(profile: FriendProfile): String? {
 @Composable
 private fun Challenge(profile: FriendProfile, modifier: Modifier = Modifier) {
     Column(modifier.fillMaxWidth(), Arrangement.spacedBy(8.dp), Alignment.CenterHorizontally) {
-        ActionButton(duelText("duel.friend.challenge"), icon = Icons.Filled.Bolt) {
+        DSPrimaryButton(duelText("duel.friend.challenge"), icon = Icons.Filled.Bolt) {
             DuelHaptics.countdown(final = true)
             DuelFriendPresenter.present(DuelFriendEntry.Challenge(profile.userId, profile.handle, profile.avatarId))
         }
@@ -207,16 +202,12 @@ private fun Challenge(profile: FriendProfile, modifier: Modifier = Modifier) {
 private fun DuelRecord(profile: FriendProfile, modifier: Modifier = Modifier) {
     val league = DuelService.home?.leagueAt(profile.leaguePosition)
     Column(modifier, Arrangement.spacedBy(8.dp)) {
-        Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(DS.radius)).heightIn(min = 96.dp).semantics(mergeDescendants = true) {}) {
-            DuelLeagueBackdrop(league, Modifier.matchParentSize(), thumb = true)
-            Box(Modifier.matchParentSize().background(DS.ink.copy(alpha = 0.45f)))
-            Row(Modifier.align(Alignment.Center).fillMaxWidth().padding(16.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-                Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) {
-                    Text(duelText("tab.duels").capitals(), style = sans(12, FontWeight.Bold).tracked(0.8), color = Color.White)
-                    FitText(if (league != null) DuelFormat.leagueName(league) else duelText("duel.league.position", profile.leaguePosition),
-                        slab(20, FontWeight.ExtraBold), Color.White, minScale = 0.6f, textAlign = TextAlign.Start)
-                }
-                DuelTrophyCount(profile.trophies, size = 20, color = Color.White)
+        Row(Modifier.dsCard(padding = 14.dp).semantics(mergeDescendants = true) {}, Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+            DuelLeagueBadge(profile.leaguePosition, size = 64.dp)
+            Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) {
+                FitText(if (league != null) DuelFormat.leagueName(league) else duelText("duel.league.position", profile.leaguePosition),
+                    slab(20), DS.ink, minScale = 0.7f, maxLines = 2, textAlign = TextAlign.Start)
+                DuelTrophyCount(profile.trophies, size = 16)
             }
         }
         Column(Modifier.dsCard(padding = 0.dp).padding(horizontal = 16.dp, vertical = 2.dp)) {

@@ -72,7 +72,7 @@ enum Fonts {
     /// even instead of each letter falling back on its own.
     static var useSystem: Bool {
         switch Translations.language {
-        case .greek, .russian, .hebrew, .arabic, .japanese, .chinese, .korean: return true
+        case .greek, .russian, .bulgarian, .hebrew, .arabic, .japanese, .chinese, .korean: return true
         default: return false
         }
     }
@@ -127,9 +127,9 @@ enum Quotes {
         switch Translations.language {
         case .french: return ("\u{AB}\u{00A0}", "\u{00A0}\u{BB}")
         case .english, .portugueseBrazil, .turkish: return ("\u{201C}", "\u{201D}")
-        case .german, .czech, .slovak, .slovenian, .croatian: return ("\u{201E}", "\u{201C}")
+        case .german, .czech, .slovak, .slovenian, .croatian, .lithuanian, .bulgarian: return ("\u{201E}", "\u{201C}")
         case .danish: return ("\u{BB}", "\u{AB}")
-        case .polish, .romanian, .hungarian, .dutch: return ("\u{201E}", "\u{201D}")
+        case .polish, .romanian, .hungarian, .dutch, .estonian, .latvian: return ("\u{201E}", "\u{201D}")
         case .swedish, .finnish: return ("\u{201D}", "\u{201D}")
         case .spanish, .italian, .portuguesePortugal, .norwegian, .russian, .greek, .arabic:
             return ("\u{AB}", "\u{BB}")

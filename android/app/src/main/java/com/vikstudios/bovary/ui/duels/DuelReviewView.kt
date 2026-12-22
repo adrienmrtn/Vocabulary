@@ -51,6 +51,7 @@ import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelAvatar
 import com.vikstudios.bovary.ui.duels.kit.RoundIconButton
 import com.vikstudios.bovary.ui.duels.kit.dsCard
+import com.vikstudios.bovary.ui.duels.social.atHandle
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import com.vikstudios.bovary.ui.tracked
@@ -121,7 +122,7 @@ private fun ReviewCard(entry: DuelReviewEntry, questionCount: Int, player: DuelP
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             AnswerRow(player.avatarId, player.initial, duelText("duel.you"),
                 answerText(question, entry.mine?.c, entry.mine?.v), entry.iAnswered, entry.playerPoint)
-            AnswerRow(opponent.avatarId, opponent.initial, "@${opponent.handle}",
+            AnswerRow(opponent.avatarId, opponent.initial, atHandle(opponent.handle),
                 answerText(question, entry.theirs?.choice, entry.theirs?.value), entry.theyAnswered, entry.opponentPoint)
         }
     }

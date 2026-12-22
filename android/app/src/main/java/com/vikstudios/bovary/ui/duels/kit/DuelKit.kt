@@ -2,28 +2,22 @@ package com.vikstudios.bovary.ui.duels.kit
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.keyframes
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
-import androidx.compose.foundation.interaction.collectIsPressedAsState
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
-import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -45,6 +39,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.billing.ChunkyButton
 import com.vikstudios.bovary.data.capitals
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
@@ -76,7 +71,7 @@ object DS {
     val dangerTint = Color(0xFFFBE6E4)
     val warm = Palette.sunYellow
 
-    val radius = 16.dp
+    val radius = 20.dp
     val radiusSmall = 12.dp
 
     val xs = 6.dp
@@ -86,9 +81,11 @@ object DS {
     val xl = 28.dp
 }
 
-/** The colours of the leagues, the trophies and the play screen (`DuelPalette`, `DuelTheme`). */
+/** The colours of the trophies and the play screen (`DuelPalette`, `DuelTheme`). */
 object DuelPalette {
     val saffron = Palette.sunYellow
+    /** The lip under what is yellow. */
+    val saffronDark = Color(0xFFC98900)
     val coral = Palette.coral
     val navy = Palette.brandBlue
     val cream = Palette.mist
@@ -97,24 +94,20 @@ object DuelPalette {
     /** The label of a round that is not being played. */
     val faint = Color(0xFFB0A8A2)
 
-    /** Secondary text on a league's colour. */
+    /** Secondary text on the blue sky. */
     val onArtSecondary = Color.White.copy(alpha = 0.86f)
 
     val confetti = listOf(saffron, coral, navy, Palette.lagoon, Palette.skyLight)
 }
 
-/** "#1A3A6B"; an unreadable value gives the navy of the duels. */
-fun duelColor(hex: String?): Color {
-    val value = hex.orEmpty().trim { it in "# " }.takeIf { it.length == 6 }?.toLongOrNull(16) ?: 0x1A3A6B
-    return Color(0xFF000000 or value)
-}
-
-/** A white card with a crisp border and a small lip. */
-fun Modifier.dsCard(radius: Dp = DS.radius, fill: Color = DS.surface, padding: Dp = DS.l, lip: Boolean = true): Modifier {
+/** A white card with a crisp border and a small lip; both blue for the one that is the member's. */
+fun Modifier.dsCard(radius: Dp = DS.radius, fill: Color = DS.surface, padding: Dp = DS.l, lip: Boolean = true,
+                    mine: Boolean = false): Modifier {
     val shape = RoundedCornerShape(radius)
-    return this.fillMaxWidth().background(if (lip) DS.hairline else Color.Transparent, shape)
+    val line = if (mine) DS.accent else DS.hairline
+    return this.fillMaxWidth().background(if (lip) line else Color.Transparent, shape)
         .padding(bottom = if (lip) 2.dp else 0.dp)
-        .background(fill, shape).border(1.5.dp, DS.hairline, shape).padding(padding)
+        .background(fill, shape).border(if (mine) 2.5.dp else 1.5.dp, line, shape).padding(padding)
 }
 
 enum class DSOptionState { IDLE, SELECTED, CORRECT, WRONG, DIMMED }
@@ -139,37 +132,33 @@ fun Modifier.dsOptionCard(state: DSOptionState = DSOptionState.IDLE, radius: Dp 
         .background(fill, shape).border(1.5.dp, border, shape)
 }
 
-/** The big blue button of the duels, on its darker lip. The title is already translated; the caller picks the haptic. */
+/**
+ * The main button of the duels: the app's own (`ChunkyButton`), with an icon before its title, or a wheel while
+ * something is on its way. The title is already translated; the caller picks the haptic.
+ */
 @Composable
-fun DSPrimaryButton(title: String, modifier: Modifier = Modifier, fill: Color = DS.accent, foreground: Color = Color.White,
-                    enabled: Boolean = true, icon: ImageVector? = null, onClick: () -> Unit) {
-    val interaction = remember { MutableInteractionSource() }
-    val pressed by interaction.collectIsPressedAsState()
-    val drop by animateDpAsState(if (pressed) 3.dp else 0.dp, label = "press")
-    val shape = RoundedCornerShape(DS.radius)
-    Box(modifier.fillMaxWidth().graphicsLayer { alpha = if (enabled) 1f else 0.45f }) {
-        Box(Modifier.matchParentSize().padding(top = 3.dp)
-            .background(if (fill == DS.accent) Palette.blueDark else fill.copy(alpha = 0.75f), shape))
-        Row(Modifier.padding(bottom = 3.dp).offset(y = drop).fillMaxWidth().clip(shape).background(fill)
-            .clickable(interaction, ripple(), enabled, role = Role.Button, onClick = onClick)
-            .padding(horizontal = 12.dp, vertical = 17.dp),
-            Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
-            if (icon != null) Icon(icon, null, tint = foreground, modifier = Modifier.size(18.dp))
-            Text(title, style = sans(17, FontWeight.Bold), color = foreground, textAlign = TextAlign.Center, maxLines = 2,
-                overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-        }
+fun DSPrimaryButton(title: String, modifier: Modifier = Modifier, fill: Color = DS.accent, edge: Color = Palette.blueDark,
+                    foreground: Color = Color.White, enabled: Boolean = true, icon: ImageVector? = null, busy: Boolean = false,
+                    onClick: () -> Unit) {
+    val leading: (@Composable () -> Unit)? = when {
+        busy -> { -> CircularProgressIndicator(Modifier.size(18.dp), color = foreground, strokeWidth = 2.dp) }
+        icon != null -> { -> Icon(icon, null, tint = foreground, modifier = Modifier.size(20.dp)) }
+        else -> null
     }
+    ChunkyButton(title, modifier, fill, edge, foreground, enabled, haptic = false, leading = leading) { if (!busy) onClick() }
 }
 
+/** The second button: the same pill, white with a line and a pale lip. */
 @Composable
 fun DSSecondaryButton(title: String, modifier: Modifier = Modifier, foreground: Color = DS.ink, enabled: Boolean = true,
                       onClick: () -> Unit) {
-    val shape = RoundedCornerShape(DS.radius)
-    Text(title, style = sans(17, FontWeight.SemiBold), color = foreground, textAlign = TextAlign.Center, maxLines = 2,
-        overflow = TextOverflow.Ellipsis,
-        modifier = modifier.fillMaxWidth().graphicsLayer { alpha = if (enabled) 1f else 0.45f }.clip(shape)
-            .background(DS.surface).border(1.5.dp, DS.hairline, shape)
-            .clickable(enabled, role = Role.Button) { Haptics.tap(); onClick() }.padding(16.dp))
+    Box(modifier.fillMaxWidth().graphicsLayer { alpha = if (enabled) 1f else 0.45f }.background(DS.hairline, CircleShape)
+        .padding(bottom = 3.dp).clip(CircleShape).background(DS.surface).border(1.5.dp, DS.hairline, CircleShape)
+        .clickable(enabled, role = Role.Button) { Haptics.tap(); onClick() }.heightIn(min = 52.dp)
+        .padding(horizontal = 18.dp, vertical = 8.dp), contentAlignment = Alignment.Center) {
+        Text(title, style = sans(17, FontWeight.Bold), color = foreground, textAlign = TextAlign.Center, maxLines = 2,
+            overflow = TextOverflow.Ellipsis)
+    }
 }
 
 /** A round grey button with an icon; `label` (already translated) is read by TalkBack. */
@@ -182,20 +171,16 @@ fun RoundIconButton(icon: ImageVector, label: String, modifier: Modifier = Modif
     }
 }
 
-/** A small heading in capitals (`DSEyebrow`, and `DuelSectionTitle` with `inkSecondary` and size 12). */
+/** A small heading in capitals. */
 @Composable
-fun DSEyebrow(text: String, modifier: Modifier = Modifier, color: Color = DS.accent, size: Int = 11) {
-    Text(text.capitals(), modifier, style = sans(size, FontWeight.Bold).tracked(0.9), color = color)
+fun DSEyebrow(text: String, modifier: Modifier = Modifier, color: Color = DS.accent) {
+    Text(text.capitals(), modifier, style = sans(11, FontWeight.Bold).tracked(0.9), color = color)
 }
 
-/** A heading for a section of the page, with an optional quieter detail. */
+/** The title of a section of the duel pages, in the face of the page titles. */
 @Composable
-fun DuelSectionHeader(title: String, modifier: Modifier = Modifier, detail: String? = null) {
-    Row(modifier.fillMaxWidth().heightIn(min = 28.dp).semantics(mergeDescendants = true) { heading() },
-        horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(title, style = slab(20), color = DS.ink, modifier = Modifier.weight(1f, fill = false))
-        if (detail != null) Text(detail, style = slab(20), color = DS.inkSecondary, maxLines = 1)
-    }
+fun DuelSectionTitle(title: String, modifier: Modifier = Modifier) {
+    Text(title, modifier.semantics { heading() }, style = slab(20), color = DS.ink)
 }
 
 // Motion

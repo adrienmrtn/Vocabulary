@@ -127,7 +127,7 @@ struct DuelReviewView: View {
                 answerRow(
                     avatarId: opponent.avatarId,
                     initial: opponent.initial,
-                    name: "@\(opponent.handle)",
+                    name: atHandle(opponent.handle),
                     text: theirText(entry),
                     answered: entry.theyAnswered,
                     point: entry.opponentPoint

@@ -211,7 +211,7 @@ struct DuelResultView: View {
             face(
                 avatarId: player.avatarId,
                 initial: player.initial,
-                name: "@\(player.handle)",
+                name: atHandle(player.handle),
                 crowned: revealed && won && !summary.draw,
                 faded: revealed && !won && !summary.draw
             )
@@ -227,7 +227,7 @@ struct DuelResultView: View {
             face(
                 avatarId: opponent.avatarId,
                 initial: opponent.initial,
-                name: "@\(opponent.handle) \(opponent.flag)",
+                name: "\(atHandle(opponent.handle)) \(opponent.flag)",
                 crowned: revealed && !won && !summary.draw,
                 faded: revealed && won && !summary.draw
             )

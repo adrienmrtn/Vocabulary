@@ -1328,7 +1328,7 @@ struct WordTestRankingPage: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .opacity(shown ? 1 : 0)
                 HStack(spacing: 10) {
-                    FitImage(name: "iso_trophy")
+                    FitImage(name: "obj_trophy")
                         .frame(width: 40, height: 40)
                         .accessibilityHidden(true)
                     Text(tr("Learn new words every day to join the top 10%!"))

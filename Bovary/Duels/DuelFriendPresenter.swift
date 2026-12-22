@@ -128,7 +128,7 @@ struct DuelInviteBannerView: View {
             HStack(spacing: 12) {
                 DuelAvatar(avatarId: invite.from.avatarId, initial: invite.from.initial, size: 46, ring: DuelPalette.saffron, ringWidth: 3)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("@\(invite.from.handle)")
+                    Text(atHandle(invite.from.handle))
                         .font(DS.sans(.headline, .bold))
                         .foregroundStyle(DS.ink)
                         .lineLimit(1)

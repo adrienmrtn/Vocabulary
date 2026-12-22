@@ -117,13 +117,19 @@ jobs:
             NAME=expression_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen expression
           done
           # Chinese and Korean: system CJK font, no letter spacing.
-          for L in zh-Hans ko; do
+          for L in zh-Hans ko lv et lt bg; do
             NAME=words_$L shoot -screenshotTab 0 -appLanguage $L
             NAME=explore_$L shoot -screenshotTab 1 -appLanguage $L
             NAME=lesson_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen lesson
             NAME=lessonend_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen lessonend
             NAME=curiosity_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen curiosity
             NAME=duels_$L shoot -screenshotTab 3 -appLanguage $L
+          done
+          for L in lv et lt bg; do
+            NAME=trialready_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen trialready
+            NAME=trialpaywall_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen trialpaywall
+            NAME=expressiondemo1_$L shoot -screenshotTab 0 -appLanguage $L -screenshotScreen expressiondemo -screenshotStage 1
+            NAME=duelgame_$L shoot -screenshotTab 3 -appLanguage $L -screenshotScreen duelgame
           done
           for N in duelhome duelroad duelleague duelsubject duelgame duelpromotion; do
             NAME=${N}_fr shoot -screenshotTab 3 -appLanguage fr -screenshotScreen $N
@@ -215,8 +221,8 @@ jobs:
             sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
             emit "shots/$n.jpg"
           done
-          # A few onboarding pages in Hebrew, Arabic, Chinese and Korean.
-          for L in he ar zh-Hans ko; do
+          # A few onboarding pages in eight languages.
+          for L in he ar zh-Hans ko lv et lt bg; do
             for i in 2 3 6 7 13 18 22 23 25 27 30 32 40; do
               xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
               xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded NO -appLanguage $L -onboardingStep $i

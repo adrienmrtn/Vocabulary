@@ -150,7 +150,7 @@ struct DuelGameView: View {
                 DuelScoreSide(
                     avatarId: opponent.avatarId,
                     initial: opponent.initial,
-                    name: "@\(opponent.handle)",
+                    name: atHandle(opponent.handle),
                     score: model.opponentScore,
                     tint: DuelPalette.saffron,
                     scoreColor: DS.inkTertiary,

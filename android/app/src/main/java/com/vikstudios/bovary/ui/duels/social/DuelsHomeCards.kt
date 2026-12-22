@@ -30,9 +30,6 @@ import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
-import androidx.compose.material.icons.outlined.Bolt
-import androidx.compose.material.icons.outlined.EmojiEvents
-import androidx.compose.material.icons.outlined.LocalFireDepartment
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
@@ -52,7 +49,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -80,18 +76,16 @@ import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCountUp
-import com.vikstudios.bovary.ui.duels.kit.DSEyebrow
+import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
 import com.vikstudios.bovary.ui.duels.kit.DuelFriendEntry
 import com.vikstudios.bovary.ui.duels.kit.DuelFriendPresenter
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
 import com.vikstudios.bovary.ui.duels.kit.DuelPalette
+import com.vikstudios.bovary.ui.duels.kit.DuelSectionTitle
 import com.vikstudios.bovary.ui.duels.kit.DuelTrophyCount
 import com.vikstudios.bovary.ui.duels.kit.DuelTrophyIcon
 import com.vikstudios.bovary.ui.duels.kit.dsCard
 import com.vikstudios.bovary.ui.sans
-
-@Composable
-private fun CardTitle(key: String) = DSEyebrow(duelText(key), color = DS.inkSecondary, size = 12)
 
 /** Bovary invites to the duel, says what the last one was about, and the button starts the next. */
 @Composable
@@ -112,7 +106,7 @@ internal fun PlayBlock(modifier: Modifier = Modifier) {
                 }
             }
         }
-        ActionButton(duelText("duel.play"), Modifier.beating(), Icons.Filled.Bolt) {
+        DSPrimaryButton(duelText("duel.play"), Modifier.beating(), icon = Icons.Filled.Bolt) {
             DuelHaptics.countdown(final = true)
             Nav.present(Sheet.DuelGame)
         }
@@ -143,7 +137,7 @@ private val statValue get() = sans(16, FontWeight.Bold)
 @Composable
 internal fun DuelStats(profile: DuelProfile, modifier: Modifier = Modifier) {
     Column(modifier, Arrangement.spacedBy(8.dp)) {
-        CardTitle("duel.stats.title")
+        DuelSectionTitle(duelText("duel.stats.title"))
         Column(Modifier.dsCard(padding = 16.dp), Arrangement.spacedBy(12.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
                 WinRateRing(profile)
@@ -151,9 +145,9 @@ internal fun DuelStats(profile: DuelProfile, modifier: Modifier = Modifier) {
             }
             Hairline()
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                StatCell(Icons.Outlined.LocalFireDepartment, DuelPalette.saffron, "duel.stats.streak", profile.winStreak)
-                StatCell(Icons.Outlined.Bolt, DS.accent, "duel.stats.bestStreak", profile.bestWinStreak)
-                StatCell(Icons.Outlined.EmojiEvents, DuelPalette.saffron, "duel.stats.best", profile.bestTrophies)
+                StatCell("obj_flame", "duel.stats.streak", profile.winStreak)
+                StatCell("bonus_boost", "duel.stats.bestStreak", profile.bestWinStreak)
+                StatCell("obj_trophy", "duel.stats.best", profile.bestTrophies)
             }
         }
     }
@@ -220,9 +214,9 @@ private fun RowScope.Legend(color: Color, value: Int, label: String) {
 }
 
 @Composable
-private fun RowScope.StatCell(icon: ImageVector, tint: Color, label: String, value: Int) {
+private fun RowScope.StatCell(art: String, label: String, value: Int) {
     Column(Modifier.weight(1f).semantics(mergeDescendants = true) {}, Arrangement.spacedBy(3.dp), Alignment.CenterHorizontally) {
-        Icon(icon, null, tint = tint, modifier = Modifier.size(20.dp))
+        FitImage(art, Modifier.size(28.dp))
         DSCountUp(value, durationMs = 600, style = statValue, haptics = false)
         Text(duelText(label), style = sans(11), color = DS.inkSecondary, textAlign = TextAlign.Center, maxLines = 2,
             overflow = TextOverflow.Ellipsis)
@@ -235,7 +229,7 @@ private fun RowScope.StatCell(icon: ImageVector, tint: Color, label: String, val
 internal fun FriendsTrophies(home: DuelHome, modifier: Modifier = Modifier) {
     val table = DuelService.leaderboard
     Column(modifier, Arrangement.spacedBy(8.dp)) {
-        CardTitle("duel.friends.title")
+        DuelSectionTitle(duelText("duel.friends.title"))
         Column(Modifier.dsCard(padding = 8.dp), Arrangement.spacedBy(4.dp)) {
             if (table.none { !it.isMe }) {
                 Text(tr("Add a friend below to compare your trophies and challenge them."), style = sans(13), color = DS.inkSecondary,
@@ -270,8 +264,8 @@ private fun TrophyRow(rank: Int, entry: DuelLeaderboardEntry, home: DuelHome) {
             IconButton({
                 DuelHaptics.countdown(final = true)
                 DuelFriendPresenter.present(DuelFriendEntry.Challenge(entry.userId, entry.handle, entry.avatarId))
-            }, Modifier.size(48.dp).padding(2.dp).background(DuelPalette.saffron, CircleShape).semantics { contentDescription = challenge }) {
-                Icon(Icons.Filled.Bolt, null, tint = DuelPalette.night, modifier = Modifier.size(20.dp))
+            }, Modifier.size(48.dp).padding(2.dp).background(DS.accent, CircleShape).semantics { contentDescription = challenge }) {
+                Icon(Icons.Filled.Bolt, null, tint = Color.White, modifier = Modifier.size(20.dp))
             }
         }
     }
@@ -288,7 +282,7 @@ internal fun RecentDuels(matches: List<DuelRecentMatch>, kept: Set<String>, modi
     val shown = matches.take(limit)
     val more = shown.size < matches.size
     Column(modifier, Arrangement.spacedBy(8.dp)) {
-        CardTitle("duel.recent.title")
+        DuelSectionTitle(duelText("duel.recent.title"))
         Column(Modifier.dsCard(padding = 0.dp).padding(horizontal = 16.dp, vertical = 2.dp).animateContentSize()) {
             shown.forEachIndexed { index, match ->
                 if (index > 0) Hairline()

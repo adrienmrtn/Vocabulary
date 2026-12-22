@@ -1982,6 +1982,8 @@ struct ManifestoPage: View {
         "da": ("mest nyttige", "enkleste"), "de": ("Nützlichste", "Einfachste"), "el": ("πιο χρήσιμο", "πιο απλό"),
         "es": ("más útil", "más sencillo"), "fi": ("hyödyllisin", "helpoin"), "fr": ("plus utile", "plus simple"),
         "he": ("הכי שימושי", "הכי פשוט"), "hr": ("najkorisnije", "najjednostavnije"),
+        "lv": ("visnoderīgākais", "visvienkāršākais"), "et": ("kõige kasulikum", "kõige lihtsam"),
+        "lt": ("naudingiausia", "paprasčiausia"), "bg": ("най-полезното", "най-лесното"),
         "hu": ("leghasznosabb", "legegyszerűbb"), "it": ("più utile", "più semplice"), "ja": ("役に立ち", "シンプル"),
         "nb": ("nyttigste", "enkleste"), "nl": ("nuttigste", "makkelijkste"), "pl": ("najprzydatniejsza", "najprostsza"),
         "pt-BR": ("mais útil", "mais simples"), "pt-PT": ("mais útil", "mais simples"),
@@ -2123,6 +2125,7 @@ struct LanguagesPage: View {
         .portugueseBrazil: "olá", .portuguesePortugal: "olá", .dutch: "hallo", .swedish: "hej",
         .danish: "hej", .norwegian: "hei", .finnish: "hei", .polish: "cześć", .czech: "ahoj",
         .slovak: "ahoj", .slovenian: "živjo", .croatian: "bok", .hungarian: "szia", .romanian: "salut",
+        .estonian: "tere", .latvian: "sveiki", .lithuanian: "labas", .bulgarian: "здравей",
         .greek: "γεια", .russian: "привет", .turkish: "merhaba", .arabic: "مرحبا", .hebrew: "שלום",
         .japanese: "こんにちは", .chinese: "你好", .korean: "안녕하세요"
     ]
@@ -2483,7 +2486,7 @@ struct DictionaryPage: View {
 
 // MARK: - Challenge your friends
 
-/// Duels in the onboarding: two players, a podium, and Bovary as referee.
+/// Duels in the onboarding: a cup, a crown and a flame, and Bovary as referee.
 struct FriendsDuelPage: View {
     let next: () -> Void
 
@@ -2491,16 +2494,16 @@ struct FriendsDuelPage: View {
         OnboardingPage(cta: "Continue", next: next) {
             VStack(spacing: 18) {
                 ZStack {
-                    FitImage(name: "iso_podium")
+                    FitImage(name: "obj_trophy")
                         .frame(maxWidth: 220, maxHeight: 220)
                         .modifier(Pop(delay: 0.05))
                     HStack {
-                        FitImage(name: "iso_medal_promotion")
+                        FitImage(name: "bonus_crown")
                             .frame(width: 70, height: 70)
                             .rotationEffect(.degrees(-10))
                             .modifier(Pop(delay: 0.35))
                         Spacer()
-                        FitImage(name: "iso_flame")
+                        FitImage(name: "obj_flame")
                             .frame(width: 64, height: 64)
                             .rotationEffect(.degrees(8))
                             .modifier(Pop(delay: 0.5))

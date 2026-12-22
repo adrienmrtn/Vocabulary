@@ -129,7 +129,7 @@ struct DuelMatchmakingView: View {
             if let opponent = match?.opponent, step == .found {
                 VStack(spacing: 6) {
                     HStack(spacing: 6) {
-                        Text("@\(opponent.handle)")
+                        Text(atHandle(opponent.handle))
                             .font(DS.title(.title3, .bold))
                             .foregroundStyle(.white)
                             .lineLimit(1)

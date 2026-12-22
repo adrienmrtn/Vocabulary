@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
@@ -106,7 +105,7 @@ fun DuelsHomeView() {
             account == null && !DuelAccount.isBootstrapping -> DuelsSignIn()
             account != null && home != null -> DuelsPage(home, gain, scroll)
             account != null && DuelService.homeFailed -> DuelsFailed { scope.launch { refreshDuels() } }
-            else -> CircularProgressIndicator(Modifier.align(Alignment.Center), color = DS.accent)
+            else -> DuelsLoading()
         }
     }
 }

@@ -1296,9 +1296,11 @@ private struct StreakPage: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 0) {
-                    FillImage(name: "iso_flame")
+                    FitImage(name: "obj_flame")
+                        .padding(28)
                         .frame(maxWidth: .infinity)
                         .frame(height: 260)
+                        .background(Color.brandBlue.opacity(0.1))
                         .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
                         .accessibilityHidden(true)
                         .padding(.top, OnboardingLayout.top)

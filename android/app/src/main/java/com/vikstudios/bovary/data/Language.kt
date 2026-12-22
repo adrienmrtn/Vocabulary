@@ -38,11 +38,15 @@ enum class AppLanguage(
     DANISH("da", "Dansk", "🇩🇰", "da-DK"),
     NORWEGIAN("nb", "Norsk", "🇳🇴", "nb-NO"),
     FINNISH("fi", "Suomi", "🇫🇮", "fi-FI"),
+    ESTONIAN("et", "Eesti", "🇪🇪", "et-EE"),
+    LATVIAN("lv", "Latviešu", "🇱🇻", "lv-LV"),
+    LITHUANIAN("lt", "Lietuvių", "🇱🇹", "lt-LT"),
     POLISH("pl", "Polski", "🇵🇱", "pl-PL"),
     CZECH("cs", "Čeština", "🇨🇿", "cs-CZ"),
     SLOVAK("sk", "Slovenčina", "🇸🇰", "sk-SK"),
     SLOVENIAN("sl", "Slovenščina", "🇸🇮", "sl-SI"),
     CROATIAN("hr", "Hrvatski", "🇭🇷", "hr-HR"),
+    BULGARIAN("bg", "Български", "🇧🇬", "bg-BG"),
     HUNGARIAN("hu", "Magyar", "🇭🇺", "hu-HU"),
     ROMANIAN("ro", "Română", "🇷🇴", "ro-RO"),
     GREEK("el", "Ελληνικά", "🇬🇷", "el-GR"),
@@ -66,7 +70,7 @@ enum class AppLanguage(
     /** Figtree only draws Latin letters. */
     val drawsOwnLetters: Boolean
         get() = when (this) {
-            GREEK, RUSSIAN, HEBREW, ARABIC, JAPANESE, CHINESE, KOREAN -> false
+            GREEK, RUSSIAN, BULGARIAN, HEBREW, ARABIC, JAPANESE, CHINESE, KOREAN -> false
             else -> true
         }
 
@@ -194,9 +198,9 @@ object Quotes {
             AppLanguage.ENGLISH, AppLanguage.PORTUGUESE_BRAZIL, AppLanguage.TURKISH, AppLanguage.CHINESE,
             AppLanguage.KOREAN, AppLanguage.SPANISH_LATAM -> "\u201C" to "\u201D"
             AppLanguage.GERMAN, AppLanguage.CZECH, AppLanguage.SLOVAK, AppLanguage.SLOVENIAN,
-            AppLanguage.CROATIAN -> "\u201E" to "\u201C"
+            AppLanguage.CROATIAN, AppLanguage.LITHUANIAN, AppLanguage.BULGARIAN -> "\u201E" to "\u201C"
             AppLanguage.DANISH -> "\u00BB" to "\u00AB"
-            AppLanguage.POLISH, AppLanguage.ROMANIAN, AppLanguage.HUNGARIAN, AppLanguage.DUTCH -> "\u201E" to "\u201D"
+            AppLanguage.ESTONIAN, AppLanguage.LATVIAN, AppLanguage.POLISH, AppLanguage.ROMANIAN, AppLanguage.HUNGARIAN, AppLanguage.DUTCH -> "\u201E" to "\u201D"
             AppLanguage.SWEDISH, AppLanguage.FINNISH -> "\u201D" to "\u201D"
             AppLanguage.SPANISH, AppLanguage.ITALIAN, AppLanguage.PORTUGUESE_PORTUGAL, AppLanguage.NORWEGIAN,
             AppLanguage.RUSSIAN, AppLanguage.GREEK, AppLanguage.ARABIC -> "\u00AB" to "\u00BB"

@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "mazvydas",
+   "author": "Martynas Mažvydas",
+   "text": "Broliai seserys, imkit mane ir skaitykit.",
+   "source": "Katekizmas, 1547"
+  },
+  {
+   "id": "donelaitis",
+   "author": "Kristijonas Donelaitis",
+   "text": "Jau saulelė vėl atkopdama budino svietą.",
+   "source": "Metai, išleista 1818"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Mano kalbos ribos reiškia mano pasaulio ribas.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Skirtumas tarp beveik tinkamo ir tinkamo žodžio – tai skirtumas tarp jonvabalio ir žaibo.",
+   "source": "Laiškas, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Blogai įvardyti dalykus – tai didinti pasaulio nelaimę.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Mąstau, vadinasi, esu.",
+   "author": "René Descartes · 1637",
+   "explain": "Dekartas abejoja viskuo, net savo kūnu. Lieka viena: pati abejonė įrodo, kad kažkas mąsto."
+  },
+  {
+   "text": "Būti ar nebūti – štai klausimas.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Atėjau, pamačiau, nugalėjau.",
+   "author": "Julijus Cezaris · 47 m. pr. Kr."
+  }
+ ]
+}

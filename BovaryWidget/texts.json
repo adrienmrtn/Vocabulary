@@ -110,5 +110,21 @@
  "es-419": {
   "name": "Palabra del día",
   "summary": "Una palabra nueva cada día, con su significado."
+ },
+ "et": {
+  "name": "Päeva sõna",
+  "summary": "Iga päev uus sõna koos tähendusega."
+ },
+ "lv": {
+  "name": "Dienas vārds",
+  "summary": "Katru dienu jauns vārds ar tā nozīmi."
+ },
+ "lt": {
+  "name": "Dienos žodis",
+  "summary": "Kasdien naujas žodis ir jo reikšmė."
+ },
+ "bg": {
+  "name": "Дума на деня",
+  "summary": "Всеки ден нова дума с нейното значение."
  }
 }

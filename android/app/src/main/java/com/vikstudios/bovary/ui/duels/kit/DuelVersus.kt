@@ -33,10 +33,10 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalDensity
@@ -47,7 +47,7 @@ import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.reducedMotion
-import com.vikstudios.bovary.ui.sans
+import com.vikstudios.bovary.ui.duels.social.atHandle
 import com.vikstudios.bovary.ui.slab
 import kotlin.math.PI
 import kotlin.math.cos
@@ -66,7 +66,6 @@ object DuelTheme {
     val stripIdle = Palette.line
     val stripRight = DS.success
     val stripWrong = DS.danger
-    val scrim = Palette.ink
     val confetti = listOf(DuelPalette.saffron, DuelPalette.coral, DS.accent, stripRight, Palette.plum)
 }
 
@@ -128,7 +127,7 @@ fun DuelPulseRings(modifier: Modifier = Modifier, color: Color = DS.accent) {
     }
 }
 
-/** The disc between two players: "VS", then a number (the seconds left to answer, or 3, 2, 1). */
+/** The yellow disc between two players, on its darker lip: "VS", then a number (the seconds left to answer, or 3, 2, 1). */
 @Composable
 fun DuelVersusBadge(
     modifier: Modifier = Modifier,
@@ -142,15 +141,18 @@ fun DuelVersusBadge(
     // Drawn at its own size whatever the text size: the disc does not grow.
     val scale = LocalDensity.current.fontScale
     fun fitted(share: Float) = (size.value * share / scale).sp
-    Box(modifier.size(size).background(if (muted) DS.hairline else DS.accent, CircleShape), Alignment.Center) {
+    Box(modifier.size(size).drawBehind {
+        drawCircle(if (muted) DS.inkTertiary else DuelPalette.saffronDark, center = center + Offset(0f, 5.dp.toPx()))
+        drawCircle(if (muted) DS.hairline else DuelPalette.saffron)
+    }, Alignment.Center) {
         AnimatedContent(number, transitionSpec = {
             if (counting && targetState != null && !reducedMotion) {
                 (scaleIn(tween(220), initialScale = 2.2f) + fadeIn(tween(160))) togetherWith fadeOut(tween(90))
             } else fadeIn(tween(120)) togetherWith fadeOut(tween(90))
         }, contentAlignment = Alignment.Center, label = "versus") { value ->
-            Text(value?.toString() ?: "VS", style = sans(20, FontWeight.Bold).copy(
-                fontSize = fitted(if (value == null) 0.32f else if (counting) 0.5f else 0.42f), fontFeatureSettings = "tnum"),
-                color = if (muted && value == null) DS.inkSecondary else Color.White)
+            Text(value?.toString() ?: "VS", style = slab(20, FontWeight.ExtraBold).copy(
+                fontSize = fitted(if (value == null) 0.34f else if (counting) 0.5f else 0.42f), fontFeatureSettings = "tnum"),
+                color = if (muted && value == null) DS.inkSecondary else DS.ink)
         }
     }
 }
@@ -161,48 +163,29 @@ fun DuelOnlineDot(modifier: Modifier = Modifier, size: Dp = 12.dp) {
     Box(modifier.size(size).background(DS.success, CircleShape).border(maxOf(size * 0.16f, 1.5.dp), DS.surface, CircleShape))
 }
 
-/** A player's name, flag and trophies, under the avatar. */
+/** A player's name, flag and trophies, under the avatar; white on the blue sky. */
 @Composable
-fun DuelVersusLabels(handle: String, modifier: Modifier = Modifier, suffix: String = "", trophies: Int? = null) {
+fun DuelVersusLabels(handle: String, modifier: Modifier = Modifier, suffix: String = "", trophies: Int? = null,
+                     onSky: Boolean = false) {
     Column(modifier, Arrangement.spacedBy(6.dp), Alignment.CenterHorizontally) {
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-            FitText("@$handle", slab(20), DS.ink, Modifier.weight(1f, fill = false), minScale = 0.7f)
+            FitText(atHandle(handle), slab(20), if (onSky) Color.White else DS.ink, Modifier.weight(1f, fill = false), minScale = 0.7f)
             if (suffix.isNotEmpty()) Text(suffix, fontSize = 20.sp)
         }
-        if (trophies != null) DuelTrophyCount(trophies, color = DS.inkSecondary)
+        if (trophies != null) DuelTrophyCount(trophies, color = if (onSky) Color.White else DS.inkSecondary)
     }
 }
 
 /** A player facing another: the ringed avatar, the name and the trophies. */
 @Composable
 fun DuelVersusCard(avatarId: String?, initial: String, handle: String, modifier: Modifier = Modifier, trophies: Int? = null,
-                   ring: Color = DS.accent, online: Boolean = false) {
+                   ring: Color = DS.accent, online: Boolean = false, size: Dp = 104.dp, onSky: Boolean = false) {
     Column(modifier.fillMaxWidth().padding(horizontal = 24.dp), Arrangement.spacedBy(12.dp), Alignment.CenterHorizontally) {
         Box {
-            DuelAvatar(avatarId, initial, size = 104.dp, ring = ring, ringWidth = 4.dp)
+            DuelAvatar(avatarId, initial, size = size, ring = ring, ringWidth = 4.dp)
             if (online) DuelOnlineDot(Modifier.align(Alignment.BottomEnd).offset((-4).dp, (-4).dp), 20.dp)
         }
-        DuelVersusLabels(handle, trophies = trophies)
-    }
-}
-
-/** The crown of the winner. */
-@Composable
-fun DuelCrown(modifier: Modifier = Modifier, color: Color = DuelPalette.saffron) {
-    Canvas(modifier.size(28.dp, 21.dp)) {
-        val (w, h) = size
-        val crown = Path().apply {
-            moveTo(w * 0.12f, h * 0.92f)
-            lineTo(w * 0.04f, h * 0.24f)
-            lineTo(w * 0.30f, h * 0.50f)
-            lineTo(w * 0.50f, h * 0.06f)
-            lineTo(w * 0.70f, h * 0.50f)
-            lineTo(w * 0.96f, h * 0.24f)
-            lineTo(w * 0.88f, h * 0.92f)
-            close()
-        }
-        drawPath(crown, color)
-        drawPath(crown, color, style = Stroke(2.dp.toPx(), join = androidx.compose.ui.graphics.StrokeJoin.Round))
+        DuelVersusLabels(handle, trophies = trophies, onSky = onSky)
     }
 }
 

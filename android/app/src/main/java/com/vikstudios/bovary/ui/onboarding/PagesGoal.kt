@@ -77,7 +77,7 @@ import com.vikstudios.bovary.data.localized
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
-import com.vikstudios.bovary.ui.components.FillImage
+import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.OnboardingFooter
 import com.vikstudios.bovary.ui.components.OnboardingLayout
 import com.vikstudios.bovary.ui.components.WeekDays
@@ -316,8 +316,8 @@ internal fun StreakPage(next: () -> Unit) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
             .padding(horizontal = OnboardingLayout.side), horizontalAlignment = Alignment.CenterHorizontally) {
             // The flame, as a picture in a rounded frame.
-            FillImage("iso_flame", Modifier.padding(top = OnboardingLayout.top).reveal(phase >= 1).fillMaxWidth()
-                .height(260.dp).clip(RoundedCornerShape(28.dp)).clearAndSetSemantics {})
+            FitImage("obj_flame", Modifier.padding(top = OnboardingLayout.top).reveal(phase >= 1).fillMaxWidth()
+                .height(260.dp).background(Palette.brandBlue.copy(alpha = 0.1f), RoundedCornerShape(28.dp)).padding(28.dp).clearAndSetSemantics {})
             Text(if (name.isEmpty()) tr("Your learning starts today") else tr("%@, your learning starts today", name), style = slab(30).copy(lineHeight = 37.sp),
                 color = Palette.ink, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 22.dp).reveal(phase >= 2))
             Column(Modifier.padding(top = 22.dp).reveal(phase >= 3).fillMaxWidth()

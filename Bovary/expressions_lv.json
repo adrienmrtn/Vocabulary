@@ -1,0 +1,3080 @@
+[
+ {
+  "id": "lv-pakart-zobus-vadzi",
+  "expression": "Pakārt zobus vadzī",
+  "meaning": "Palikt bez ēdiena, ciest badu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Senā lauku sēta",
+  "hook": "Kas zobiem darāms pie sienas koka tapas?",
+  "story": [
+   {
+    "title": "Tapa sienā",
+    "text": "Vadzis ir koka tapa, ko dzina guļbaļķu sienā. Pie tā kāra sakas, grožus, izkaptis un drēbes, tas ir, visu, ko pašlaik nevajag."
+   },
+   {
+    "title": "Zobi bez darba",
+    "text": "Ja klētis ir tukša, arī zobi kļūst par lieku darbarīku. Tos var pakārt vadzī blakus zirga sakām un gaidīt nākamo ražu."
+   },
+   {
+    "title": "Pavasara bads",
+    "text": "Visgrūtāk zemnieku sētā gāja pavasarī, kad vecā labība bija apēsta, bet jaunā vēl nebija nogatavojusies. Tad joks par zobiem vadzī bija pavisam tuvu patiesībai."
+   }
+  ],
+  "today": "Mūsdienās zobus vadzī pakar tie, kam ledusskapis ir tukšs vai alga vēl tālu.",
+  "examples": [
+   "Ja neaiziesim uz veikalu, vakarā nāksies pakārt zobus vadzī.",
+   "Pirms algas dienas studenti bija gatavi pakārt zobus vadzī."
+  ],
+  "quiz": {
+   "question": "Kas ir vadzis?",
+   "choices": [
+    "Maizes abra",
+    "Zirga pakavs",
+    "Koka tapa sienā"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-aiziet-pa-skuju-taku",
+  "expression": "Aiziet pa skuju taku",
+  "meaning": "Nomirt; pārnestā nozīmē: iet bojā, izputēt.",
+  "level": 2,
+  "theme": "church",
+  "era": "Bēru paraža",
+  "hook": "Kāpēc pēdējo ceļu kaisīja ar zaļiem zariem?",
+  "story": [
+   {
+    "title": "Zaļš ceļš",
+    "text": "Latviešu bērēs ceļu no mājām un pie kapa mēdza izkaisīt ar egļu skujām. Mūžzaļais koks pavadīja cilvēku arī tad, kad viss cits bija nobiris."
+   },
+   {
+    "title": "No bērēm uz sarunu",
+    "text": "Kurš redzēja skujas pie vārtiem, saprata visu bez vārdiem: šajās mājās ir bēres. Tā paraža kļuva par klusinātu vārdu nāvei."
+   }
+  ],
+  "today": "Tagad pa skuju taku aiziet arī uzņēmumi, plāni un nauda. Par tuviniekiem tā labāk nesaki: izteiciens skan skarbi.",
+  "examples": [
+   "Bez jauniem pasūtījumiem darbnīca var aiziet pa skuju taku.",
+   "Pēc krīzes ne viens vien veikals bija spiests aiziet pa skuju taku."
+  ],
+  "quiz": {
+   "question": "Ar ko bērēs kaisīja ceļu?",
+   "choices": [
+    "Ar rudzu graudiem",
+    "Ar bērzu lapām",
+    "Ar egļu skujām"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-naudas-ka-spalu",
+  "expression": "Naudas kā spaļu",
+  "meaning": "Ļoti daudz naudas.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Linu laiki",
+  "hook": "Kāpēc bagātību salīdzina ar linu atkritumiem?",
+  "story": [
+   {
+    "title": "Ko atstāj lini",
+    "text": "Lai iegūtu šķiedru, linus mērcēja, žāvēja un mīstīja. Stiebra cietā daļa saplīsa sīkos gabaliņos, un tie ir spaļi."
+   },
+   {
+    "title": "Kaudžu kaudzes",
+    "text": "Pēc talkas spaļu bija pilna rija. Neviens tos neskaitīja un netaupīja. Tieši tāpēc tie labi noderēja par mēru cilvēkam, kam naudas ir bez skaita."
+   },
+   {
+    "title": "Linu zeme",
+    "text": "Lini gadsimtiem bija viens no svarīgākajiem zemnieku peļņas avotiem un viena no lielākajām Rīgas ostas precēm."
+   }
+  ],
+  "today": "Tā saka par ļoti turīgiem ļaudīm, parasti ar vieglu skaudības devu balsī.",
+  "examples": [
+   "Viņiem naudas kā spaļu, bet dāvina lietotu lampu.",
+   "Ja man būtu naudas kā spaļu, es atjaunotu vecvecāku māju."
+  ],
+  "quiz": {
+   "question": "No kā rodas spaļi?",
+   "choices": [
+    "No rudziem",
+    "No kaņepju eļļas",
+    "No liniem"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-devini-amati",
+  "expression": "Deviņi amati, desmitais bads",
+  "meaning": "Kas ķeras pie daudziem darbiem, tas no neviena kārtīgi nepārtiek.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Sakāmvārds",
+  "hook": "Kāpēc deviņi amati var pabarot sliktāk nekā viens?",
+  "story": [
+   {
+    "title": "Amats prasa gadus",
+    "text": "Pilsētās amatu mācījās ilgi: vispirms par mācekli, tad par zelli, un tikai pēc pārbaudes darba kļuva par meistaru. Kas visu laiku sāka no gala, līdz meistaram netika."
+   },
+   {
+    "title": "Kāpēc deviņi",
+    "text": "Deviņi ir latviešu folkloras mīļskaitlis. Dziesmās un pasakās ir deviņi brāļi, deviņi kalni un velns ar deviņām galvām. Te tas vienkārši nozīmē „ļoti daudz”."
+   },
+   {
+    "title": "Desmitais viesis",
+    "text": "Aiz deviņiem amatiem rindā nostājas desmitais: bads. Līdzīgi brīdina arī vācieši, poļi un igauņi, tikai katrs ar savu skaitli."
+   }
+  ],
+  "today": "To saka cilvēkam, kurš katru gadu sāk ko jaunu. Šodien to mēdz arī apstrīdēt: vairākas prasmes reizēm izglābj.",
+  "examples": [
+   "Viņš ir gan pavārs, gan šoferis, gan mūziķis: deviņi amati, desmitais bads.",
+   "Mamma tikai nopūtās: „Deviņi amati, desmitais bads.”"
+  ],
+  "quiz": {
+   "question": "Ko šeit nozīmē skaitlis deviņi?",
+   "choices": [
+    "Ļoti daudz",
+    "Tieši deviņus gadus",
+    "Nelaimi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-vilku-piemin",
+  "expression": "Vilku piemin, vilks klāt",
+  "meaning": "Tā saka, kad ierodas tieši tas, par kuru runā.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Senie ticējumi",
+  "hook": "Kāpēc ganam nebija brīv teikt vārdu „vilks”?",
+  "story": [
+   {
+    "title": "Bīstams vārds",
+    "text": "Senos ticējumos vārds un tā īpašnieks ir cieši saistīti. Kas skaļi sauc zvēru, tas to pasauc arī patiešām. Sevišķi uzmanīgi bija gani."
+   },
+   {
+    "title": "Citi vārdi",
+    "text": "Tāpēc vilku saudzīgi sauca citādi: par pelēci, mežaini vai meža vīru. Tādi apvārdi bija arī lācim."
+   },
+   {
+    "title": "Kaimiņu rados",
+    "text": "Romieši teica *lupus in fabula*, „vilks stāstā”. Angļi un vācieši vilka vietā piesauc velnu."
+   }
+  ],
+  "today": "Mūsdienās vilks parasti ir kolēģis, kurš ienāk tieši tad, kad par viņu runā.",
+  "examples": [
+   "Vilku piemin, vilks klāt: mēs tieši runājām par tevi!",
+   "Tikko teicu, ka Jānis kavējas. Vilku piemin, vilks klāt."
+  ],
+  "quiz": {
+   "question": "Kā latvieši saudzīgi sauca vilku?",
+   "choices": [
+    "Par ķepaini",
+    "Par garausi",
+    "Par pelēci"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-dzit-velnu",
+  "expression": "Dzīt velnu",
+  "meaning": "Jokoties, muļķoties, ālēties.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Tautas pasakas",
+  "hook": "Kāpēc latviešu velns ir vairāk smieklīgs nekā baiss?",
+  "story": [
+   {
+    "title": "Velns no pasakas",
+    "text": "Latviešu pasakās velns bieži ir liels, stiprs un lētticīgs. Gudrs puisis viņu apved ap stūri gan derībās, gan zemes darbos."
+   },
+   {
+    "title": "Purva kaimiņš",
+    "text": "Šis velns mīt purvā, ezerā vai zem akmens, un cilvēks ar viņu runā kā ar kaimiņu. No tāda tēla viegli iznāk joki."
+   },
+   {
+    "title": "Kas ko dzen",
+    "text": "Kā tieši radies pats izteiciens, droši nav zināms. Skaidrs ir noskaņojums: kas dzen velnu, tas trako un nedomā neko nopietni."
+   }
+  ],
+  "today": "Velnu dzen bērni pirms miega un pieaugušie labā kompānijā. Reizēm tā saka arī pārmetoši: beidz jokus un runā nopietni.",
+  "examples": [
+   "Klase visu stundu bija gatava dzīt velnu, un skolotāja beigās smējās līdzi.",
+   "Beidz dzīt velnu un pasaki, kur noliki atslēgas!"
+  ],
+  "quiz": {
+   "question": "Kāds latviešu pasakās bieži ir velns?",
+   "choices": [
+    "Mazs un kautrīgs",
+    "Stiprs, bet lētticīgs",
+    "Vecs un gudrs"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-pupu-mizas",
+  "expression": "Runāt pupu mizas",
+  "meaning": "Runāt niekus, muļķības.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Lauku virtuve",
+  "hook": "Ko pupas atstāj galdā, kad labākais jau apēsts?",
+  "story": [
+   {
+    "title": "Barība un čaumala",
+    "text": "Cūkpupas Latvijā audzē ļoti sen, vēl pirms kartupeļiem tās bija ikdienas ēdiens. Pupu ēd, bet mizu met laukā."
+   },
+   {
+    "title": "Vārdi bez kodola",
+    "text": "Pupu mizas ir tas, kas paliek, kad vērtīgais izņemts. Tāda ir arī runa, kurā nav nekā, ko paņemt līdzi."
+   }
+  ],
+  "today": "Tā draudzīgi vai dusmīgi noraida tukšas valodas, baumas un aplamus solījumus.",
+  "examples": [
+   "Nevajag runāt pupu mizas, līgums vēl nav parakstīts.",
+   "Viņš prot stundu runāt pupu mizas un ne reizi nesarkt."
+  ],
+  "quiz": {
+   "question": "Kādas pupas Latvijā auga jau pirms kartupeļiem?",
+   "choices": [
+    "Sojas pupas",
+    "Cūkpupas",
+    "Kafijas pupiņas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-riga-gatava",
+  "expression": "Rīga nekad nebūs gatava",
+  "meaning": "Darbam pilsētā un dzīvē nav gala.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Rīgas teika",
+  "hook": "Kas notiks, ja rīdzinieks atbildēs „jā”?",
+  "story": [
+   {
+    "title": "Jautājums no ūdens",
+    "text": "Teika stāsta, ka reizi simt gados no Daugavas iznāk ūdens gars un jautā pirmajam sastaptajam: „Vai Rīga jau gatava?”"
+   },
+   {
+    "title": "Pareizā atbilde",
+    "text": "Jāatbild, ka Rīga vēl nav gatava un tur vēl daudz ko celt. Ja kāds pateiks, ka gatava, pilsēta tajā pašā brīdī nogrims Daugavā."
+   },
+   {
+    "title": "Mierinājums būvlaukumā",
+    "text": "Teikai ir vairāki varianti, bet mācība tajos viena: pilsēta dzīvo, kamēr to ceļ. Tāpēc sastatnes rīdziniekam ir gandrīz laba zīme."
+   }
+  ],
+  "today": "Izteicienu dzirdēsi katru reizi, kad kārtējo ielu atkal uzrok. Tas der arī dzīvoklim, kurā remonts nebeidzas.",
+  "examples": [
+   "Atkal slēgts tilts? Neko darīt, Rīga nekad nebūs gatava.",
+   "Mūsu mājas remonts ir kā teikā: Rīga nekad nebūs gatava."
+  ],
+  "quiz": {
+   "question": "Kas notiks, ja atbildēs, ka Rīga ir gatava?",
+   "choices": [
+    "Tā pārvērtīsies zeltā",
+    "Tā nogrims Daugavā",
+    "Tajā iestāsies mūžīga ziema"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-papardes-ziedu",
+  "expression": "Meklēt papardes ziedu",
+  "meaning": "Jāņu naktī divatā doties mežā; arī meklēt kaut ko neiespējamu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Jāņu nakts",
+  "hook": "Kā var atrast ziedu, kas nekad nezied?",
+  "story": [
+   {
+    "title": "Augs bez ziediem",
+    "text": "Paparde vairojas ar sporām, un ziedu tai nav. Botāniķis to zina visu gadu. Jāņu naktī to izliekas nezinām visi."
+   },
+   {
+    "title": "Laimes zieds",
+    "text": "Ticējums stāsta, ka paparde uzzied tikai šajā naktī. Kas ziedu atrod, tam atklājas apslēptas mantas un viss nākamais."
+   },
+   {
+    "title": "Otrs iemesls",
+    "text": "Jaunajiem pāriem ziedu meklēšana bija labs iemesls pazust no ugunskura gaismas. Tāpēc uz jautājumu, vai zieds atrasts, parasti atbild ar smaidu."
+   }
+  ],
+  "today": "Jāņos to saka ar mājienu, citās dienās par sapni, kuram nav cerību piepildīties.",
+  "examples": [
+   "Pēc pusnakts viņi abi aizgāja meklēt papardes ziedu.",
+   "Lēts dzīvoklis centrā? Tas ir tas pats, kas meklēt papardes ziedu."
+  ],
+  "quiz": {
+   "question": "Kā vairojas paparde?",
+   "choices": [
+    "Ar sporām",
+    "Ar sēklām",
+    "Ar sīpoliem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-dot-pirti",
+  "expression": "Sadot pirti",
+  "meaning": "Stipri sabārt vai nopērt; pārliecinoši uzvarēt.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Lauku pirts",
+  "hook": "Kāpēc karsta pirts var būt arī sods?",
+  "story": [
+   {
+    "title": "Slota un garš",
+    "text": "Latviešu pirtī karstā garā peras ar bērza slotu. Tas ir veselīgi un patīkami, bet no malas izskatās pēc kārtīga pēriena."
+   },
+   {
+    "title": "Divas nozīmes",
+    "text": "Vārds „pērt” der gan pirtī, gan sodot. Tieši uz šīs divdomības turas joks: sadot pirti var arī bez ūdens un tvaika."
+   },
+   {
+    "title": "Cienījama telpa",
+    "text": "Pirtī ne tikai mazgājās, bet arī dzemdēja un dziedināja. Ticējumi aizliedza tajā lamāties un trokšņot."
+   }
+  ],
+  "today": "Pirti sadod priekšnieks padotajiem vai viena sporta komanda otrai.",
+  "examples": [
+   "Treneris pēc zaudējuma solīja sadot pirti visai komandai.",
+   "Mūsējie prata sadot pirti pat čempioniem."
+  ],
+  "quiz": {
+   "question": "Ar ko peras latviešu pirtī?",
+   "choices": [
+    "Ar bērza slotu",
+    "Ar linu dvieli",
+    "Ar egļu čiekuriem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-list-ka-pa-janiem",
+  "expression": "Līst kā pa Jāņiem",
+  "meaning": "Līst ilgi un stipri.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Vasaras saulgrieži",
+  "hook": "Kāpēc par lietu runā tieši Jāņos?",
+  "story": [
+   {
+    "title": "Slapjie svētki",
+    "text": "Jāņus svin 23. un 24. jūnijā, kad vasara Latvijā bieži vēl nav iesilusi. Lietus pie ugunskura ir gandrīz tikpat pierasts kā siers un alus."
+   },
+   {
+    "title": "Ko atceras",
+    "text": "Sausus Jāņus aizmirst, bet slapjos piemin gadiem. Tā svētku lietus kļuva par mēru visiem citiem lietiem."
+   },
+   {
+    "title": "Līgo jebkurā laikā",
+    "text": "Ticējums saka: kas Jāņu nakti guļ, tas guļ visu vasaru. Tāpēc līgotāji paliek pie uguns arī zem lietussarga."
+   }
+  ],
+  "today": "Tā var teikt jebkurā gadalaikā, kad aiz loga gāž un nerimstas.",
+  "examples": [
+   "Ārā līst kā pa Jāņiem, ņem lietussargu!",
+   "Oktobris, bet līst kā pa Jāņiem."
+  ],
+  "quiz": {
+   "question": "Kurā mēnesī svin Jāņus?",
+   "choices": [
+    "Jūnijā",
+    "Jūlijā",
+    "Augustā"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-ievarit-putru",
+  "expression": "Ievārīt putru",
+  "meaning": "Radīt sarežģītas nepatikšanas.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Lauku virtuve",
+  "hook": "Kurš izstrebj putru, ko neviens negrib?",
+  "story": [
+   {
+    "title": "Ikdienas ēdiens",
+    "text": "Putra zemnieku galdā bija gan rītos, gan vakaros: no miežiem, auzām vai grūbām. Izmest to nebija pieņemts."
+   },
+   {
+    "title": "Atbildība par katlu",
+    "text": "Tāpēc likums bija vienkāršs: pats ievārīji, pats arī izstreb. Līdzīgs sakāmvārds jau senatnē bija romiešiem, un viduslaikos tas izplatījās pa Eiropu."
+   }
+  ],
+  "today": "Putru ievāra ar neapdomīgu solījumu, baumām vai steigā parakstītu papīru.",
+  "examples": [
+   "Ar vienu vēstuli viņš pamanījās ievārīt putru visai nodaļai.",
+   "Tu pats gribēji ievārīt putru, tagad arī izstreb."
+  ],
+  "quiz": {
+   "question": "Kas jādara tam, kurš putru ievārījis?",
+   "choices": [
+    "Jāaicina ciemiņi",
+    "Pašam jāizstrebj",
+    "Jāievāra vēlreiz"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-kad-pucei-aste",
+  "expression": "Kad pūcei aste ziedēs",
+  "meaning": "Nekad.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Tautas joks",
+  "hook": "Kurā gadalaikā zied pūces aste?",
+  "story": [
+   {
+    "title": "Neiespējamais kalendārs",
+    "text": "Katrai tautai ir savs datums, kas nepienāk. Krievi gaida, kad uz kalna iesvilpsies vēzis, bet angļi, kad cūkas sāks lidot."
+   },
+   {
+    "title": "Zars bez pumpuriem",
+    "text": "Latvietis skatās uz pūci. Tā sēž uz zara nekustīgi, pelēkbrūna kā miza, un var noturēt to par koka daļu. Tikai pumpuru uz šī zara nebūs."
+   }
+  ],
+  "today": "Ar šo jokaino datumu atbild uz solījumiem, kam neviens netic.",
+  "examples": [
+   "Viņš parādu atdos, kad pūcei aste ziedēs.",
+   "Istabu tu sakopsi laikam tad, kad pūcei aste ziedēs."
+  ],
+  "quiz": {
+   "question": "Ko nozīmē šis „datums”?",
+   "choices": [
+    "Ļoti drīz",
+    "Nekad",
+    "Pavasarī"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-niere-taukos",
+  "expression": "Dzīvot kā nierei taukos",
+  "meaning": "Dzīvot pārticīgi un bez rūpēm.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Cūku bēres",
+  "hook": "Kurš orgāns dzīvo vismīkstāk?",
+  "story": [
+   {
+    "title": "Ko redz virtuvē",
+    "text": "Kas kādreiz sadalījis kautu cūku, to ir redzējis: nieres guļ biezā, baltā tauku kārtā. Tur ir mīksti, silti un droši."
+   },
+   {
+    "title": "Tauki kā bagātība",
+    "text": "Lauku sētā tauki nebija nekas nosodāms. Speķis klētī nozīmēja, ka ziemā badu necietīs. Tāpēc niere taukos ir labklājības aina."
+   },
+   {
+    "title": "Cūku bēres",
+    "text": "Tā joprojām sauc rudens vai ziemas kaušanas dienu, kad kaimiņi nāca palīgā un mājup devās ar gaļas tiesu."
+   }
+  ],
+  "today": "Tā saka par labi iekārtotu dzīvi, reizēm ar skaudību, reizēm ar prieku.",
+  "examples": [
+   "Pie vecmāmiņas laukos mēs varējām dzīvot kā nierei taukos.",
+   "Kaķis šajā mājā prot dzīvot kā nierei taukos."
+  ],
+  "quiz": {
+   "question": "Ko sauc par cūku bērēm?",
+   "choices": [
+    "Bēdīgu pasaku",
+    "Cūkas kaušanas dienu",
+    "Gadatirgus beigas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-zakpastala",
+  "expression": "Zaķa pastala",
+  "meaning": "Bailīgs cilvēks, gļēvulis.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Vecie apavi",
+  "hook": "Kādus apavus valkātu zaķis?",
+  "story": [
+   {
+    "title": "Vienkāršākie apavi",
+    "text": "Pastalas darināja no viena ādas gabala, ko savilka ap pēdu ar auklu. Tās bija vieglas, klusas un piemērotas ātrai skriešanai."
+   },
+   {
+    "title": "Bailīgais skrējējs",
+    "text": "Zaķis pasakās un sakāmvārdos ir bailīgākais no zvēriem. Zaķa pastalās apauts cilvēks tātad grib tikai vienu: laisties lapās."
+   }
+  ],
+  "today": "Mūsdienās vārdu bieži raksta kopā, „zaķpastala”, un lieto pa pusei jokojot, piemēram, pie auksta ezera.",
+  "examples": [
+   "Neesi zaķa pastala, lec ūdenī!",
+   "Viņš izrādījās zaķa pastala un paslēpās aiz citu mugurām."
+  ],
+  "quiz": {
+   "question": "No kā darināja pastalas?",
+   "choices": [
+    "No lūkiem",
+    "No ādas",
+    "No filca"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-ka-pa-sviestu",
+  "expression": "Iet kā pa sviestu",
+  "meaning": "Veikties viegli un gludi.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Piena kambaris",
+  "hook": "Kāpēc labam darbam vajag drusku tauku?",
+  "story": [
+   {
+    "title": "Slidens ceļš",
+    "text": "Sviests smērē pannu, maizi un arī vecas durvju eņģes. Kur ir tauki, tur nekas neķeras un nečīkst."
+   },
+   {
+    "title": "Dārga manta",
+    "text": "Sviestu kūla ar rokām, un to bieži taupīja tirgum vai svētkiem. Darbs, kas iet kā pa sviestu, tātad ir gan viegls, gan svinīgs."
+   }
+  ],
+  "today": "Tā saka par eksāmenu, remontu vai sarunu, kurā nekas neaizķeras.",
+  "examples": [
+   "Pirmajā dienā visam vajadzēja iet kā pa sviestu, un tā arī notika.",
+   "Jaunajā darbā viss sāka iet kā pa sviestu."
+  ],
+  "quiz": {
+   "question": "Kā agrāk ieguva sviestu?",
+   "choices": [
+    "To vārīja katlā",
+    "To spieda no sēklām",
+    "To kūla ar rokām"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-kaki-maisa",
+  "expression": "Pirkt kaķi maisā",
+  "meaning": "Pirkt kaut ko nepārbaudītu un riskēt tikt apmānītam.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Senie gadatirgi",
+  "hook": "Kas maisā kustējās patiesībā?",
+  "story": [
+   {
+    "title": "Prece maisā",
+    "text": "Tirgū sivēnus mēdza pārdot maisā. Pircējam bija jātic, ka tur kustas un kviec tieši tas, par ko viņš maksā."
+   },
+   {
+    "title": "Blēdība",
+    "text": "Skaidrojums, kas pazīstams daudzās Eiropas valodās, stāsta: blēži sivēna vietā maisā ielika kaķi. Kas maisu atvēra tikai mājās, tas piedzīvoja rūgtu pārsteigumu."
+   },
+   {
+    "title": "Kaimiņi piekrīt",
+    "text": "Par kaķi maisā runā arī vācieši, poļi un krievi. Angļi tajā pašā maisā liek sivēnu."
+   }
+  ],
+  "today": "Kaķi maisā pērk tas, kurš tic skaistām bildēm sludinājumā un neko neapskata klātienē.",
+  "examples": [
+   "Pirms līguma visu apskati, lai nav jāpērk kaķis maisā.",
+   "Auto bez pārbaudes? Tas nozīmē pirkt kaķi maisā."
+  ],
+  "quiz": {
+   "question": "Ko pircējs cerēja atrast maisā?",
+   "choices": [
+    "Zosi",
+    "Sivēnu",
+    "Trusi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-dabut-kurviti",
+  "expression": "Dabūt kurvīti",
+  "meaning": "Saņemt atteikumu, parasti mīlestībā.",
+  "level": 1,
+  "theme": "court",
+  "era": "Bruņinieku stāsti",
+  "hook": "Kāpēc noraidītais mājās nes grozu?",
+  "story": [
+   {
+    "title": "Grozs pie loga",
+    "text": "Vācu stāstos dāma mīļoto uzvilka pie sava loga grozā. Ja viņš nepatika, grozam varēja būt vājš dibens, un pielūdzējs nokrita zemē."
+   },
+   {
+    "title": "Mazāks un pieklājīgāks",
+    "text": "Vēlāk grozs palika tikai kā zīme: noraidītajam sūtīja vai pasniedza kurvīti bez dibena. Tā to skaidro vācu izteicienam *einen Korb bekommen*."
+   },
+   {
+    "title": "Līdz deju zālei",
+    "text": "Latviešu valodā, kur vācu ietekme bija liela, kurvīti dabū arī uz deju grīdas. To tur iedod ar vienu „paldies, nē”."
+   }
+  ],
+  "today": "Kurvīti šodien dabū gan pielūdzēji, gan darba meklētāji un pat valdības partneri.",
+  "examples": [
+   "Viņš uzlūdza kaimiņieni un baidījās dabūt kurvīti.",
+   "Labāk dabūt kurvīti nekā visu mūžu minēt."
+  ],
+  "quiz": {
+   "question": "No kuras valodas kaimiņiem nāk stāsts par grozu?",
+   "choices": [
+    "No somu",
+    "No spāņu",
+    "No vācu"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-lauvas-tiesa",
+  "expression": "Lauvas tiesa",
+  "meaning": "Lielākā daļa no kaut kā.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Ezopa fabulas",
+  "hook": "Kā lauva sadalīja medījumu ar draugiem?",
+  "story": [
+   {
+    "title": "Kopīgas medības",
+    "text": "Ezopa fabulā lauva iet medībās kopā ar citiem dzīvniekiem. Kad pienāk laiks dalīt, viņš paņem visu: vienu daļu kā ķēniņš, otru kā mednieks un pārējo ar draudiem."
+   },
+   {
+    "title": "Tiesa nozīmē daļa",
+    "text": "Vārds „tiesa” te nav tiesnešu nams. Senākā valodā tas nozīmēja arī pienākošos daļu, tāpat kā cūku bērēs kaimiņam deva gaļas tiesu."
+   },
+   {
+    "title": "Nozīme sarūk",
+    "text": "Fabulā lauva paņem visu. Mūsdienu lauva ir pieticīgāks: viņam pietiek ar lielāko gabalu."
+   }
+  ],
+  "today": "Vārdu bieži dzirdēsi ziņās: lauvas tiesu paņem nodokļi, īre vai lielākais uzņēmums.",
+  "examples": [
+   "Lauvas tiesa budžeta aizgāja jumta remontam.",
+   "Svētku kūkas lauvas tiesa tika bērniem."
+  ],
+  "quiz": {
+   "question": "Cik lauva paņēma pašā fabulā?",
+   "choices": [
+    "Visu",
+    "Pusi",
+    "Ceturto daļu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-zimet-velnu",
+  "expression": "Zīmēt velnu pie sienas",
+  "meaning": "Priekšlaikus runāt par ļaunāko un to it kā pieaicināt.",
+  "level": 1,
+  "theme": "church",
+  "era": "Reformācijas laiks",
+  "hook": "Kāpēc velnam nevajag portreta?",
+  "story": [
+   {
+    "title": "Attēls, kas pasauc",
+    "text": "Senāk ticēja, ka vārds un attēls var atvilināt to, ko tie rāda. Tāpēc velnu labāk nezīmēt pat jokojot."
+   },
+   {
+    "title": "Luters",
+    "text": "Līdzīgu teicienu lietoja Mārtiņš Luters 16. gadsimtā: velns atnāks tāpat, viņu nevajag aicināt. Latviešiem teiciens, visticamāk, nācis no vācu valodas."
+   }
+  ],
+  "today": "Tā mierina cilvēku, kurš pirms ārsta, eksāmena vai ceļojuma iztēlojas tikai nelaimes.",
+  "examples": [
+   "Nevajag zīmēt velnu pie sienas, analīzes vēl nav gatavas.",
+   "Viņa mēdz zīmēt velnu pie sienas pirms katra lidojuma."
+  ],
+  "quiz": {
+   "question": "Kurš reformators lietoja līdzīgu teicienu?",
+   "choices": [
+    "Žans Kalvins",
+    "Mārtiņš Luters",
+    "Jans Huss"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-laca-pakalpojums",
+  "expression": "Lāča pakalpojums",
+  "meaning": "Labi domāta palīdzība, kas nodara ļaunumu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "17.–19. gadsimta fabulas",
+  "hook": "Kā lācis gribēja aizbaidīt mušu?",
+  "story": [
+   {
+    "title": "Muša uz pieres",
+    "text": "Žana de Lafontēna fabulā lācis sargā drauga miegu. Lai aizdzītu mušu, viņš met akmeni un trāpa draugam pa galvu."
+   },
+   {
+    "title": "Krilova lācis",
+    "text": "Krievu fabulists Ivans Krilovs 19. gadsimta sākumā to pārstāstīja par vientuļnieku un lāci. Krievu valodas ceļā izteiciens kļuva pazīstams arī Latvijā."
+   },
+   {
+    "title": "Labā griba",
+    "text": "Fabulas morāle ir skarba: neprātīgs draugs var būt bīstamāks par prātīgu ienaidnieku."
+   }
+  ],
+  "today": "Lāča pakalpojumu izdara tas, kurš bez jautāšanas „palīdz”, un pēc tam viss jātaisa no jauna.",
+  "examples": [
+   "Izmazgājot vilnas džemperi karstā ūdenī, viņš izdarīja man lāča pakalpojumu.",
+   "Pārāk liela slava jaunam māksliniekam var būt lāča pakalpojums."
+  ],
+  "quiz": {
+   "question": "Ko lācis meta mušai?",
+   "choices": [
+    "Akmeni",
+    "Medus podu",
+    "Cepuri"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-kal-dzelzi",
+  "expression": "Kal dzelzi, kamēr karsta",
+  "meaning": "Izmanto izdevību, kamēr tā nav garām.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Kalēja smēde",
+  "hook": "Cik ilgi dzelzs gaida kalēju?",
+  "story": [
+   {
+    "title": "Kvēlojošs mirklis",
+    "text": "Uz laktas dzelzs ir paklausīga tikai tik ilgi, kamēr kvēlo. Pēc brīža tā sacietē, un gabals jāliek atpakaļ ēzē."
+   },
+   {
+    "title": "Kalējs dainās",
+    "text": "Kalējs latviešu tautasdziesmās kaļ pat debesīs, un ogles birst Daugavā. Cieņa pret šo amatu bija gandrīz mītiska."
+   },
+   {
+    "title": "Senā gudrība",
+    "text": "Teiciens pazīstams visā Eiropā, un līdzīgus vārdus zināja jau romieši."
+   }
+  ],
+  "today": "To saka, kad saruna aizgājusi labi un lēmums jāpieņem tūlīt.",
+  "examples": [
+   "Viņi piekrita tikties šodien, tāpēc kal dzelzi, kamēr karsta!",
+   "Pircējs ir ieinteresēts. Kal dzelzi, kamēr karsta."
+  ],
+  "quiz": {
+   "question": "Uz kā kalējs kaļ dzelzi?",
+   "choices": [
+    "Uz ēzes",
+    "Uz celma",
+    "Uz laktas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-vavere-riteni",
+  "expression": "Griezties kā vāverei ritenī",
+  "meaning": "Būt nemitīgi aizņemtam, reizēm bez redzama rezultāta.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Krilova fabula",
+  "hook": "Kurp skrien vāvere, kas paliek uz vietas?",
+  "story": [
+   {
+    "title": "Rotaļa būrī",
+    "text": "Kādreiz vāveres turēja būros ar grozāmu riteni. Zvēriņš skrēja, ritenis griezās, bet apkārtne nemainījās."
+   },
+   {
+    "title": "Ziņnesis bez ziņas",
+    "text": "Ivana Krilova fabulā vāvere lepojas, ka strādā par kurjeru pie liela kunga un nav laika pat paēst. Strazds redz, ka viņa visu laiku skrien pie tā paša loga."
+   }
+  ],
+  "today": "Vāvere ritenī ir katrs, kam starp darbu, bērniem un veikalu nepaliek brīvas minūtes.",
+  "examples": [
+   "Pirms svētkiem man nākas griezties kā vāverei ritenī.",
+   "Vecāki bija spiesti griezties kā vāverei ritenī, lai visu paspētu."
+  ],
+  "quiz": {
+   "question": "Kas vāveri ritenī vēro Krilova fabulā?",
+   "choices": [
+    "Lapsa",
+    "Ezis",
+    "Strazds"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-davatam-zirgam",
+  "expression": "Dāvātam zirgam zobos neskatās",
+  "meaning": "Dāvanu nekritizē, lai kāda tā būtu.",
+  "level": 1,
+  "theme": "trade",
+  "era": "4. gadsimts",
+  "hook": "Ko zirga zobi izstāsta pircējam?",
+  "story": [
+   {
+    "title": "Pase mutē",
+    "text": "Zirga vecumu nosaka pēc zobiem: ar gadiem tie nodilst un maina formu. Tirgū gudrs pircējs vispirms atvēra zirgam muti."
+   },
+   {
+    "title": "Svētais Hieronīms",
+    "text": "Ap 400. gadu Bībeles tulkotājs Hieronīms teicienu piemin kā jau pazīstamu sakāmvārdu. Tātad tas ir vēl vecāks."
+   },
+   {
+    "title": "Pieklājība",
+    "text": "Pārdotu zirgu drīkst pārbaudīt. Ja zirgu dāvina, skatīties zobos nozīmē meklēt, cik lēta ir otra labestība."
+   }
+  ],
+  "today": "To atceras, atverot jau trešo vienādo vāzi.",
+  "examples": [
+   "Džemperis ir oranžs, bet dāvātam zirgam zobos neskatās.",
+   "Dators ir vecs, tomēr dāvātam zirgam zobos neskatās."
+  ],
+  "quiz": {
+   "question": "Ko var noteikt pēc zirga zobiem?",
+   "choices": [
+    "Vecumu",
+    "Ātrumu",
+    "Šķirni"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-azi-par-darznieku",
+  "expression": "Iecelt āzi par dārznieku",
+  "meaning": "Uzticēt darbu tieši tam, kurš tajā nodarīs vislielāko postu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "16. gadsimts",
+  "hook": "Kurš dārznieks apēd visu dārzu?",
+  "story": [
+   {
+    "title": "Negausis",
+    "text": "Āzis neizvēlas. Tas apgrauž kāpostus, rozes un arī jauno ābelīšu mizu. Vaļā atstāti dārza vārti ir viņa svētki."
+   },
+   {
+    "title": "Sena līdzība",
+    "text": "Vācu valodā āzis par dārznieku kļuva jau 16. gadsimtā, un līdzīgi saka arī citi kaimiņi. Pamācība der katram laikam: pirms uzticies, paskaties, ko kurš ēd."
+   }
+  ],
+  "today": "Tā saka, kad naudu ļauj glabāt izšķērdētājam vai drošību uztic pārkāpējam.",
+  "examples": [
+   "Uzticēt viņam kasi nozīmē iecelt āzi par dārznieku.",
+   "Komisija pamanījās iecelt āzi par dārznieku."
+  ],
+  "quiz": {
+   "question": "Ko āzis izdara dārzā?",
+   "choices": [
+    "Visu aplaista",
+    "Visu izravē",
+    "Visu apgrauž"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-vilks-avju-ada",
+  "expression": "Vilks avju ādā",
+  "meaning": "Cilvēks, kurš zem laipnas ārienes slēpj ļaunus nodomus.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Kā pazīt avi ar pārāk gariem zobiem?",
+  "story": [
+   {
+    "title": "Kalna sprediķis",
+    "text": "Mateja evaņģēlijā Jēzus brīdina no viltus praviešiem: viņi nāk avju drēbēs, bet iekšēji ir plēsīgi vilki. Pazīt viņus varot pēc augļiem."
+   },
+   {
+    "title": "Pārģērbtais vilks",
+    "text": "Vēlāk izplatījās arī fabula par vilku, kas ietinās avs ādā un ganījās kopā ar ganāmpulku. Beigās gans viņu nokāva kā avi."
+   }
+  ],
+  "today": "Tā sauc krāpniekus, kas zvana ar maigu balsi un lūdz pateikt kodus.",
+  "examples": [
+   "Laipnais konsultants izrādījās vilks avju ādā.",
+   "Uzmanies, viņš ir vilks avju ādā."
+  ],
+  "quiz": {
+   "question": "Pēc kā, sacīts evaņģēlijā, var pazīt viltus praviešus?",
+   "choices": [
+    "Pēc drēbēm",
+    "Pēc balss",
+    "Pēc augļiem"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-rita-stundai",
+  "expression": "Rīta stundai zelts mutē",
+  "meaning": "Agrs darbs nes vislielāko labumu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Sakāmvārds",
+  "hook": "Kāpēc rīts smaida ar zelta zobiem?",
+  "story": [
+   {
+    "title": "Vācu un latīņu pēdas",
+    "text": "Tas pats vāciski ir *Morgenstund hat Gold im Mund*. Bieži to saista ar latīņu vārdu spēli: *aurora* ir rītausma, *aurum* ir zelts."
+   },
+   {
+    "title": "Rasa un izkapts",
+    "text": "Laukos nekādu latīņu spēli nevajadzēja. Zāli pļāva saullēktā, kad tā slapja no rasas un izkapts slīd viegli. Dienas vidū tas pats darbs bija divreiz smagāks."
+   }
+  ],
+  "today": "Ar šo teikumu ceļas agrie putni un ar to moka tos, kuri vislabāk domā naktī.",
+  "examples": [
+   "Celies, rīta stundai zelts mutē!",
+   "Viņa raksta no pieciem rītā un saka, ka rīta stundai zelts mutē."
+  ],
+  "quiz": {
+   "question": "Ko latīniski nozīmē *aurum*?",
+   "choices": [
+    "Rīts",
+    "Zelts",
+    "Mute"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-nenosauta-laca",
+  "expression": "Pārdot nenošauta lāča ādu",
+  "meaning": "Rīkoties ar peļņu, kuras vēl nav.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Ezopa fabulas loks",
+  "hook": "Ko lācis pačukstēja medniekam ausī?",
+  "story": [
+   {
+    "title": "Pārsteidzīgi mednieki",
+    "text": "Fabulā divi vīri pārdod ādu lācim, kas vēl staigā pa mežu. Kad lācis nāk pretī, viens uzkāpj kokā, otrs krīt zemē un izliekas miris."
+   },
+   {
+    "title": "Padoms ausī",
+    "text": "Lācis viņu apošņā un aiziet. „Ko viņš tev teica?” jautā draugs no koka. „Lai nepārdodu lāča ādu, pirms lācis nav nošauts.”"
+   },
+   {
+    "title": "Lafontēns",
+    "text": "Šādu stāstu 17. gadsimtā pārstāstīja Žans de Lafontēns, bet pats joks bija zināms jau agrāk."
+   }
+  ],
+  "today": "Lāča ādu pārdod tas, kurš iztērē prēmiju pirms tās saņemšanas.",
+  "examples": [
+   "Nevajag pārdot nenošauta lāča ādu, līgums vēl nav parakstīts.",
+   "Komanda sāka svinēt un pārdot nenošauta lāča ādu jau puslaikā."
+  ],
+  "quiz": {
+   "question": "Kā viens mednieks fabulā izglābās no lāča?",
+   "choices": [
+    "Ielēca upē",
+    "Izlikās miris",
+    "Iededza uguni"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-vilks-paedis",
+  "expression": "Vilks paēdis, un kaza dzīva",
+  "meaning": "Risinājums, kas apmierina abas puses.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Sena mīkla",
+  "hook": "Kā laivā pārcelt vilku, kazu un kāpostu?",
+  "story": [
+   {
+    "title": "Mīkla pie upes",
+    "text": "Laivā ir vieta tikai vienam. Vilku nedrīkst atstāt ar kazu, bet kazu ar kāpostu. Šādu uzdevumu Eiropā zina jau no agrajiem viduslaikiem."
+   },
+   {
+    "title": "Atrisinājums",
+    "text": "Vispirms pārved kazu. Tad ved pārējos, bet kazu vienreiz ņem atpakaļ. Beigās visi ir otrā krastā un neviens nav apēsts."
+   },
+   {
+    "title": "Sarunu māksla",
+    "text": "Sakāmvārdā kāposts ir pazudis, bet doma palikusi: izdarīt tā, lai neviens nezaudē."
+   }
+  ],
+  "today": "Tā saka par gudru kompromisu ģimenē, darbā vai politikā.",
+  "examples": [
+   "Strādāsim no mājām divas dienas: vilks paēdis, un kaza dzīva.",
+   "Meklējam līgumu, kurā vilks paēdis, un kaza dzīva."
+  ],
+  "quiz": {
+   "question": "Ko mīklā ved pāri vispirms?",
+   "choices": [
+    "Kazu",
+    "Vilku",
+    "Kāpostu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-no-musas-ziloni",
+  "expression": "Pataisīt mušu par ziloni",
+  "meaning": "Stipri pārspīlēt kādu sīkumu.",
+  "level": 1,
+  "theme": "stage",
+  "era": "2. gadsimts",
+  "hook": "Kurš grieķis uzslavēja mušu?",
+  "story": [
+   {
+    "title": "Slavas dziesma mušai",
+    "text": "Grieķu rakstnieks Lūkiāns 2. gadsimtā ar nopietnu seju sacerēja „Mušas slavinājumu”. Tajā muša ir drosmīga, skaista un gudra."
+   },
+   {
+    "title": "Beigu joks",
+    "text": "Noslēgumā viņš apstājas, lai, kā saka sakāmvārds, nepataisītu mušu par ziloni. Tātad izteiciens jau tad bija visiem zināms."
+   }
+  ],
+  "today": "Tā saka, kad no viena aizmirsta sveiciena izaug nedēļu gara apvainošanās.",
+  "examples": [
+   "Tā ir tikai skramba, nevajag pataisīt mušu par ziloni.",
+   "Avīzes prot pataisīt mušu par ziloni."
+  ],
+  "quiz": {
+   "question": "Kurš sacerēja „Mušas slavinājumu”?",
+   "choices": [
+    "Homērs",
+    "Ezops",
+    "Lūkiāns"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-krona-maize",
+  "expression": "Būt kroņa maizē",
+  "meaning": "Dienēt armijā; dzīvot no valsts apgādības.",
+  "level": 3,
+  "theme": "war",
+  "era": "19. gadsimts",
+  "hook": "Kas cepa maizi zaldātiem?",
+  "story": [
+   {
+    "title": "Kronis ir valsts",
+    "text": "Vārds „kronis” cariskajā Krievijā apzīmēja arī valsti: bija kroņa zeme, kroņa skola un kroņa degvīns. Kroņa maize tātad ir valsts dots uzturs."
+   },
+   {
+    "title": "Garais dienests",
+    "text": "Rekrūšus Vidzemē un Kurzemē ņēma kopš 18. gadsimta beigām. Dienests sākumā ilga divdesmit piecus gadus, un daudzi mājās vairs neatgriezās."
+   },
+   {
+    "title": "Rūgta garoza",
+    "text": "Tautasdziesmās par karavīriem maize un asaras bieži stāv līdzās. Kroņa maize bija droša, bet dārgi pirkta."
+   }
+  ],
+  "today": "Mūsdienās to saka jokojot par karadienestu vai darbu valsts iestādē.",
+  "examples": [
+   "Vectēvs divus gadus bija kroņa maizē.",
+   "Pēc skolas brālis nolēma būt kroņa maizē un iestājās armijā."
+  ],
+  "quiz": {
+   "question": "Ko vecajā izteicienā nozīmē „kronis”?",
+   "choices": [
+    "Valsti",
+    "Maiznieku",
+    "Kāzas"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-zem-tupeles",
+  "expression": "Būt zem tupeles",
+  "meaning": "Pilnīgi pakļauties savai sievai vai vīram.",
+  "level": 1,
+  "theme": "court",
+  "era": "Vecais mājas joks",
+  "hook": "Kas mājās nēsā varu uz kājas?",
+  "story": [
+   {
+    "title": "Kāja kā zīme",
+    "text": "Uzlikt kādam kāju nozīmēja uzvarēt. Vācu kāzu ticējumos teikts, ka mājās valdīs tas, kurš pirmais uzmīs otram uz kājas."
+   },
+   {
+    "title": "Mājas zābaks",
+    "text": "Tupele ir mājas apavs, ko valkāja saimniece. Vīrs zem tupeles tāpēc ir vīrs, kurš virtuvē neko neizlemj."
+   }
+  ],
+  "today": "Agrāk to teica tikai par vīriem. Mūsdienās joks der jebkuram, kurš bez atļaujas neko neuzdrošinās.",
+  "examples": [
+   "Draugi viņu ķircina, ka viņš ir zem tupeles.",
+   "Neviens negrib būt zem tupeles, bet kopā izlemt ir vieglāk."
+  ],
+  "quiz": {
+   "question": "Kas ir tupele?",
+   "choices": [
+    "Galvassega",
+    "Mājas apavs",
+    "Virtuves trauks"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-pie-koka",
+  "expression": "Pieklauvēt pie koka",
+  "meaning": "Pasargāt labu ziņu no nelaimes.",
+  "level": 1,
+  "theme": "church",
+  "era": "Sens ticējums",
+  "hook": "Kuru mēs pamodinām, klauvējot pie galda?",
+  "story": [
+   {
+    "title": "Daudz skaidrojumu",
+    "text": "Vieni to saista ar koku gariem, citi ar Kristus krusta koku, vēl citi ar bērnu ķeršanas spēlēm. Drošu pierādījumu nav nevienam."
+   },
+   {
+    "title": "Vecs klusēšanas likums",
+    "text": "Skaidra ir tikai doma: par laimi nedrīkst runāt pārāk skaļi. Latvietis vēl trīsreiz nospļaujas pār kreiso plecu, lai būtu drošāk."
+   }
+  ],
+  "today": "Tā darām, kad pasakām, ka sen neesam slimojuši vai ka mašīna vēl ne reizi nav salūzusi.",
+  "examples": [
+   "Ziema bija bez gripas, jāpieklauvē pie koka!",
+   "Viss iet labi, bet labāk pieklauvēt pie koka."
+  ],
+  "quiz": {
+   "question": "Kas par ticējuma izcelsmi ir droši zināms?",
+   "choices": [
+    "To izdomāja jūrnieki",
+    "To aizsāka Romas ķeizars",
+    "Droša skaidrojuma nav"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-turet-ikskus",
+  "expression": "Turēt īkšķus",
+  "meaning": "Vēlēt kādam veiksmi.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Vecs ticējums",
+  "hook": "Kāpēc draugam palīdz tavs īkšķis?",
+  "story": [
+   {
+    "title": "Īkšķis dūrē",
+    "text": "Kustība ir vienkārša: īkšķi ieliek dūrē un cieši saspiež. Tā dara arī vācieši un poļi, bet angļi tā vietā sakrusto pirkstus."
+   },
+   {
+    "title": "Neskaidra sākotne",
+    "text": "Vieni domā par aizturētu ļauno garu, citi atceras gladiatoru cīņas Romā. Pierādījumu trūkst, tāpēc drošāk ir teikt, ka ticējums ir vecs."
+   }
+  ],
+  "today": "Īkšķus tur eksāmenos, operācijās un hokeja spēles pēdējās minūtēs.",
+  "examples": [
+   "Rīt man intervija, turi īkšķus!",
+   "Visa ģimene sola turēt īkšķus."
+  ],
+  "quiz": {
+   "question": "Ko tādā pašā brīdī dara angļi?",
+   "choices": [
+    "Aizver acis",
+    "Sakrusto pirkstus",
+    "Uzliek cepuri"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-laimes-krekla",
+  "expression": "Dzimis laimes krekliņā",
+  "meaning": "Cilvēks, kuram allaž veicas.",
+  "level": 2,
+  "theme": "church",
+  "era": "Dzemdību ticējumi",
+  "hook": "Kāds krekls bērnam ir jau pirms dzimšanas?",
+  "story": [
+   {
+    "title": "Plāna plēve",
+    "text": "Retu reizi bērns piedzimst ar augļa apvalka daļu uz galvas vai pleciem. Daudzās zemēs to uzskatīja par laimes zīmi un pat izžāvēja un glabāja."
+   },
+   {
+    "title": "Jūrnieku amulets",
+    "text": "Anglijā ticēja, ka šāda plēvīte pasargā no noslīkšanas. Tāpēc jūrnieki bija gatavi par to maksāt labu naudu."
+   },
+   {
+    "title": "Laimas tiesa",
+    "text": "Latviešu dainās bērna mūžu nolemj Laima. Kam viņa dāvina krekliņu, tam nav ko raudāt."
+   }
+  ],
+  "today": "Tā saka par cilvēku, kurš nokavē lidmašīnu un tieši tāpēc satiek savu mūža mīlestību.",
+  "examples": [
+   "Viņš ir dzimis laimes krekliņā: izkāpa no avārijas bez skrambas.",
+   "Māsa atkal laimēja loterijā, laikam dzimusi laimes krekliņā."
+  ],
+  "quiz": {
+   "question": "Kas dainās nolemj cilvēka mūžu?",
+   "choices": [
+    "Pērkons",
+    "Jumis",
+    "Laima"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-gari-nagi",
+  "expression": "Gari nagi",
+  "meaning": "Tieksme zagt.",
+  "level": 2,
+  "theme": "court",
+  "era": "Zagļu vārds",
+  "hook": "Ko par zagli pateica pirkstu gali?",
+  "story": [
+   {
+    "title": "Roka, kas sniedzas",
+    "text": "Ar garu nagu var aizķert un pievilkt to, kas tev nepieder. Latviešiem tāpēc zaglis ir garnadzis, bet vācieši runā par gariem pirkstiem."
+   },
+   {
+    "title": "Vārds ar smaidu",
+    "text": "„Garnadzis” skan maigāk nekā „zaglis”. To bieži lieto par sīkzagļiem un avīžu virsrakstos."
+   }
+  ],
+  "today": "Mūsdienās ar gariem nagiem brīdina tūristus tramvajā un tirgū.",
+  "examples": [
+   "Uzmani somu, šajā tramvajā dažam ir gari nagi.",
+   "Darbnīcā pazuda instrumenti: kādam ir gari nagi."
+  ],
+  "quiz": {
+   "question": "Kas ir garnadzis?",
+   "choices": [
+    "Manikīrs",
+    "Zaglis",
+    "Vanags"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-kreiso-kaju",
+  "expression": "Izkāpt no gultas ar kreiso kāju",
+  "meaning": "Jau no rīta būt sliktā garastāvoklī.",
+  "level": 1,
+  "theme": "church",
+  "era": "Romiešu ticējums",
+  "hook": "Kura kāja sabojā visu dienu?",
+  "story": [
+   {
+    "title": "Labā un kreisā",
+    "text": "Romiešiem kreisā puse bieži nozīmēja ļaunu zīmi. Pār slieksni labāk bija kāpt ar labo kāju. Latīņu *sinister*, „kreisais”, daudzās valodās kļuva par vārdu ļaunumam."
+   },
+   {
+    "title": "Labs vārds labai pusei",
+    "text": "Arī latviešu valoda ir pusē labajai: labā roka ir gluži burtiski laba. Kreisajai palika neveiklība un vaina par sliktu rītu."
+   }
+  ],
+  "today": "Par to pajautā kolēģim, kurš jau deviņos no rīta uz visiem kurn.",
+  "examples": [
+   "Tu šorīt esi izkāpis no gultas ar kreiso kāju?",
+   "Priekšniece laikam izkāpa no gultas ar kreiso kāju."
+  ],
+  "quiz": {
+   "question": "Ko latīniski nozīmē *sinister*?",
+   "choices": [
+    "Rīts",
+    "Gulta",
+    "Kreisais"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-acis-darba",
+  "expression": "Acis darba izbijās, rokas darba nebijās",
+  "meaning": "Darbs izskatās briesmīgs tikai līdz brīdim, kad to sāk.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Latviešu daina",
+  "hook": "Kura ķermeņa daļa ir drošsirdīgāka: acis vai rokas?",
+  "story": [
+   {
+    "title": "Dainas rindas",
+    "text": "Šis teiciens skan kā tautasdziesma, un tā arī ir: vienmērīgs ritms, atkārtojums un pretstats. To dziedāja un teica garos darbos."
+   },
+   {
+    "title": "Acis pret rokām",
+    "text": "Acis redz visu lauku uzreiz un nobīstas. Rokas redz tikai nākamo kūlīti. Tāpēc rokas darbu pabeidz."
+   },
+   {
+    "title": "Krievu radinieks",
+    "text": "Krievu sakāmvārds saka gandrīz to pašu: „acis baidās, bet rokas dara”."
+   }
+  ],
+  "today": "To der pateikt sev, stāvot pie pārvākšanās kastu kalna.",
+  "examples": [
+   "Desmit kartupeļu vagas? Acis darba izbijās, rokas darba nebijās.",
+   "Atver dokumentu un sāc: acis darba izbijās, rokas darba nebijās."
+  ],
+  "quiz": {
+   "question": "Kāpēc rokas nenobīstas?",
+   "choices": [
+    "Tās ir stiprākas",
+    "Tās strādā naktī",
+    "Tās redz tikai nākamo soli"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-devinreiz-nomeri",
+  "expression": "Deviņreiz nomēri, vienreiz nogriez",
+  "meaning": "Pirms neatgriezeniska soļa visu rūpīgi pārdomā.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Drēbnieku gudrība",
+  "hook": "Kura kļūda ar adatu vairs nav labojama?",
+  "story": [
+   {
+    "title": "Šķēres neatgriež",
+    "text": "Pašaustu vadmalu darināja ilgi un ar lielu pūli. Nepareizi nogriezts gabals nozīmēja zaudētu darbu, ko nevarēja nopirkt no jauna."
+   },
+   {
+    "title": "Septiņi vai deviņi",
+    "text": "Mēra dažādi: krievi un daži latvieši saka „septiņreiz”, bet mūsu teiciens bieži skaita līdz deviņiem. Vācietim un anglim pietiek ar divām reizēm."
+   }
+  ],
+  "today": "Teiciens der ne tikai drēbniekam, bet arī pirms kredīta vai tetovējuma.",
+  "examples": [
+   "Pirms pārdod dzīvokli, deviņreiz nomēri, vienreiz nogriez.",
+   "Galdnieks vienmēr saka: deviņreiz nomēri, vienreiz nogriez."
+  ],
+  "quiz": {
+   "question": "No kā šūts vadmalas apģērbs?",
+   "choices": [
+    "No ādas",
+    "No zīda",
+    "No vilnas auduma"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-darbs-dara",
+  "expression": "Darbs dara darītāju",
+  "meaning": "Prasmi iegūst strādājot.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Sakāmvārds",
+  "hook": "Vai meistars veido darbu, vai darbs veido meistaru?",
+  "story": [
+   {
+    "title": "Trīs reizes viens vārds",
+    "text": "„Darbs”, „dara”, „darītājs”: valodas izjūtā visi trīs turas kopā kā brāļi. Tāpēc teikums paliek atmiņā jau pirmajā reizē."
+   },
+   {
+    "title": "Mācekļa ceļš",
+    "text": "Vērpt, pļaut vai kalt neviens nemācījās no grāmatas. Bērns stāvēja blakus, sākumā darīja greizi un pamazām arvien labāk."
+   },
+   {
+    "title": "Citu tautu meistari",
+    "text": "Romieši teica *fabricando fit faber*: kaļot kļūst par kalēju. Tieši tā pati doma."
+   }
+  ],
+  "today": "To atgādina iesācējam, kuram pirmā kūka nav izdevusies.",
+  "examples": [
+   "Pirmā maize sanāca cieta, bet darbs dara darītāju.",
+   "Raksti katru dienu, darbs dara darītāju."
+  ],
+  "quiz": {
+   "question": "Par ko kļūst kaļot, kā teica romieši?",
+   "choices": [
+    "Par kalēju",
+    "Par bagātnieku",
+    "Par kareivi"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-karsta-putra",
+  "expression": "Iet kā kaķis ap karstu putru",
+  "meaning": "Runāt aplinkus un nepateikt galveno.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Lauku virtuve",
+  "hook": "Kāpēc kaķis neēd, lai gan ir izsalcis?",
+  "story": [
+   {
+    "title": "Deguns pie bļodas",
+    "text": "Putra smaržo pēc piena un sviesta, bet deg mēlē. Kaķis met lokus ap bļodu un nekur neaiziet."
+   },
+   {
+    "title": "Ziemeļu kaķi",
+    "text": "Tāpat staigā vācu, zviedru un somu kaķis. Teiciens Baltijas jūras krastos ir kopīgs, un līdzīgu aprakstu 16. gadsimtā lietoja arī Luters."
+   }
+  ],
+  "today": "Tā dara tas, kurš pusstundu runā par laikapstākļiem, lai palūgtu naudu.",
+  "examples": [
+   "Pasaki tieši un neej kā kaķis ap karstu putru!",
+   "Viņš visu vakaru gāja kā kaķis ap karstu putru."
+  ],
+  "quiz": {
+   "question": "Kāpēc kaķis neēd uzreiz?",
+   "choices": [
+    "Putra ir skāba",
+    "Kaķis nav izsalcis",
+    "Putra ir karsta"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-zile-roka",
+  "expression": "Labāk zīle rokā nekā mednis kokā",
+  "meaning": "Drošs mazumiņš ir labāks par lielu, bet nedrošu ieguvumu.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Mednieku gudrība",
+  "hook": "Kāpēc mazs putniņš uzvar lielu?",
+  "story": [
+   {
+    "title": "Svari",
+    "text": "Zīle sver ap divdesmit gramiem, medņu gailis var svērt ap četriem kilogramiem. Tomēr mednis ir piesardzīgs putns, un no koka tas aizlido pirmais."
+   },
+   {
+    "title": "Katrai zemei savs putns",
+    "text": "Vācietis rokā tur zvirbuli un uz jumta redz balodi. Somam rokā ir mežirbe. Latvietis izvēlējies zīli un medni, un tie turklāt jauki rīmējas."
+   }
+  ],
+  "today": "Tā saka, izvēloties drošu darbu, nevis spožu solījumu.",
+  "examples": [
+   "Ņem šo piedāvājumu: labāk zīle rokā nekā mednis kokā.",
+   "Viņa neriskēja, jo labāk zīle rokā nekā mednis kokā."
+  ],
+  "quiz": {
+   "question": "Kuru putnu vācietis tur rokā?",
+   "choices": [
+    "Zīli",
+    "Zvirbuli",
+    "Balodi"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-kaka-nav-majas",
+  "expression": "Kad kaķa nav mājās, peles danco pa galdu",
+  "meaning": "Bez uzraudzības visi dara, ko grib.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Sakāmvārds",
+  "hook": "Kurš dejo, kad saimnieks aizbrauc?",
+  "story": [
+   {
+    "title": "Klēts sargs",
+    "text": "Zemnieka mājās kaķis bija darbinieks: tas sargāja labību no pelēm. Diena bez kaķa pelēm bija svētki."
+   },
+   {
+    "title": "Visā Eiropā",
+    "text": "Peles dejo arī franču, vācu un itāliešu sakāmvārdā. Latīņu valodā līdzīgu domu pierakstīja jau viduslaikos."
+   }
+  ],
+  "today": "To saka, kad priekšnieks ir atvaļinājumā un birojs jau trijos kļūst tukšs.",
+  "examples": [
+   "Skolotāja izgāja, un klasē sākās troksnis: kad kaķa nav mājās, peles danco pa galdu.",
+   "Vecāki aizbrauca uz laukiem. Kad kaķa nav mājās, peles danco pa galdu."
+  ],
+  "quiz": {
+   "question": "Ko kaķis sargāja zemnieka sētā?",
+   "choices": [
+    "Labību",
+    "Vistas",
+    "Vārtus"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-baltais-zvirbulis",
+  "expression": "Balts zvirbulis",
+  "meaning": "Cilvēks, kurš izceļas un neiederas pulkā; retums.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Senie autori",
+  "hook": "Kurš putns nevar paslēpties savā barā?",
+  "story": [
+   {
+    "title": "Rets, bet īsts",
+    "text": "Balti zvirbuļi patiešām eksistē. Krāsas viela spalvās pietrūkst iedzimtas īpatnības dēļ, un tādu putnu vanags ierauga pirmo."
+   },
+   {
+    "title": "Romas baltā vārna",
+    "text": "Romiešu dzejnieks Juvenāls par retumu rakstīja: retāks par baltu vārnu. Krievi un poļi joprojām runā par vārnu, bet latviešiem gadījies zvirbulis."
+   }
+  ],
+  "today": "Balts zvirbulis var būt gan izstumtais, gan tas, kurš uzdrošinās domāt citādi.",
+  "examples": [
+   "Klasē viņš bija balts zvirbulis, jo lasīja dzeju.",
+   "Tehnoloģiju uzņēmumā filozofs ir balts zvirbulis."
+  ],
+  "quiz": {
+   "question": "Kuru baltu putnu piemin Juvenāls?",
+   "choices": [
+    "Zvirbuli",
+    "Stārķi",
+    "Vārnu"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-ne-visi-majas",
+  "expression": "Nav visi mājās",
+  "meaning": "Nebūt pie pilna prāta.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Mājas līdzība",
+  "hook": "Kāda māja paliek tukša, kad pazūd prāts?",
+  "story": [
+   {
+    "title": "Galva kā māja",
+    "text": "Šajā jokā galva ir māja, bet prāta spējas ir tās iemītnieki. Ja kāds aizgājis, durvis atvērtas un saruna kļūst dīvaina."
+   },
+   {
+    "title": "Tāda pati māja citur",
+    "text": "Līdzīgi saka vācieši, krievi un somi. Latvietis var arī jautāt vēl īsāk: „Tev visi mājās?”"
+   }
+  ],
+  "today": "Lieto draudzīgi, ja kāds janvārī iet peldēties. Par slimu cilvēku tā nesaka.",
+  "examples": [
+   "Peldēt decembrī? Tev laikam nav visi mājās!",
+   "Kaimiņam nav visi mājās, viņš trijos naktī urbj sienas."
+  ],
+  "quiz": {
+   "question": "Kas šajā izteicienā ir „māja”?",
+   "choices": [
+    "Sirds",
+    "Galva",
+    "Vēders"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-neticigais-toms",
+  "expression": "Neticīgais Toms",
+  "meaning": "Cilvēks, kurš netic, kamēr pats nav redzējis.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Kāpēc apustulis gribēja pieskarties brūcēm?",
+  "story": [
+   {
+    "title": "Tas, kura nebija",
+    "text": "Jāņa evaņģēlijs stāsta, ka Toma nebija klāt, kad augšāmceltais Jēzus pirmoreiz parādījās mācekļiem. Draugu stāstam viņš neticēja."
+   },
+   {
+    "title": "Pierādījums",
+    "text": "Viņš gribēja redzēt naglu rētas un likt tajās pirkstu. Pēc astoņām dienām Jēzus viņu aicināja to darīt, un Toms atzina: „Mans Kungs un mans Dievs!”"
+   }
+  ],
+  "today": "Neticīgais Toms ir tas, kurš prasa fotogrāfiju, čeku un vēl vienu liecinieku.",
+  "examples": [
+   "Es esmu neticīgais Toms, parādi man to zivi!",
+   "Pat neticīgais Toms atzina, ka zāles palīdzējušas."
+  ],
+  "quiz": {
+   "question": "Kurš evaņģēlijs stāsta par Toma šaubām?",
+   "choices": [
+    "Marka",
+    "Lūkas",
+    "Jāņa"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-bedri-rok",
+  "expression": "Kas citam bedri rok, pats tajā iekrīt",
+  "meaning": "Ļauns nodoms beigās vēršas pret pašu ļaundari.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Salamana pamācības",
+  "hook": "Kurš iekrita bedrē, ko raka citam?",
+  "story": [
+   {
+    "title": "Mednieku lamatas",
+    "text": "Senie mednieki raka bedres, pārklāja ar zariem un gaidīja zvēru. Kas vietu aizmirsa, varēja iegāzties pats."
+   },
+   {
+    "title": "Bībeles vārdi",
+    "text": "Salamana pamācībās teikts: kas rok bedri, tas pats tajā iekritīs, un kas veļ akmeni, tam tas uzvelsies. Teiciens ir gandrīz visās Eiropas valodās."
+   }
+  ],
+  "today": "To atceras, kad intrigants pats zaudē amatu.",
+  "examples": [
+   "Viltus sūdzība nāca gaismā: kas citam bedri rok, pats tajā iekrīt.",
+   "Neizplati baumas, jo kas citam bedri rok, pats tajā iekrīt."
+  ],
+  "quiz": {
+   "question": "Ko vēl, izņemot bedres racēju, piemin Salamana pamācības?",
+   "choices": [
+    "Akmens vēlēju",
+    "Zivju zvejnieku",
+    "Sienas krāsotāju"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-mazgat-rokas",
+  "expression": "Mazgāt rokas nevainībā",
+  "meaning": "Atteikties no atbildības par notikušo.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Kurš tiesnesis lūdza ūdeni sprieduma vietā?",
+  "story": [
+   {
+    "title": "Pilāts un pūlis",
+    "text": "Mateja evaņģēlijā Romas pārvaldnieks Poncijs Pilāts redz, ka pūlis prasa Jēzus nāvi. Viņš ņem ūdeni, mazgā rokas un saka, ka nav vainīgs."
+   },
+   {
+    "title": "Vārdi no psalma",
+    "text": "„Nevainībā” nāk no citas Bībeles vietas. 26. psalmā lūdzējs saka, ka mazgā rokas nevainībā. Pilātam tas ir ērts žests, dziedātājam patiess."
+   }
+  ],
+  "today": "Rokas nevainībā mazgā amatpersona, kura „tikai parakstīja”.",
+  "examples": [
+   "Kad tilts sāka plaisāt, visi steidza mazgāt rokas nevainībā.",
+   "Tu nevari mazgāt rokas nevainībā, tu arī balsoji."
+  ],
+  "quiz": {
+   "question": "Kurš Mateja evaņģēlijā mazgāja rokas?",
+   "choices": [
+    "Karalis Hērods",
+    "Poncijs Pilāts",
+    "Apustulis Pēteris"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-liet-ar-sietu",
+  "expression": "Smelt ūdeni ar sietu",
+  "meaning": "Darīt darbu, kam nevar būt rezultāta.",
+  "level": 2,
+  "theme": "kitchen",
+  "era": "Grieķu mīts",
+  "hook": "Kuras māsas mūžīgi lej ūdeni caurumos?",
+  "story": [
+   {
+    "title": "Danaīdas",
+    "text": "Grieķu mītā Danaja meitas kāzu naktī nogalina savus vīrus. Par sodu viņas pazemē mūžīgi nes ūdeni caurā traukā."
+   },
+   {
+    "title": "Sietā palika tikai lāses",
+    "text": "Latviešu pasakās un mīklās siets un ūdens arī nesader kopā. Lai uzdevums izdotos, vajag viltību: piemēram, sasaldēt ūdeni ledū."
+   }
+  ],
+  "today": "Tā saka par cīņu ar e-pastiem vai par putekļiem remonta laikā.",
+  "examples": [
+   "Slaucīt lapas vējā ir kā smelt ūdeni ar sietu.",
+   "Strīdēties ar viņu nozīmē smelt ūdeni ar sietu."
+  ],
+  "quiz": {
+   "question": "Kā sietā var ienest ūdeni?",
+   "choices": [
+    "Kā ledu",
+    "Kā putas",
+    "Naktī"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-grekazis",
+  "expression": "Būt par grēkāzi",
+  "meaning": "Uzņemties vainu par citu grēkiem.",
+  "level": 1,
+  "theme": "church",
+  "era": "Vecā Derība",
+  "hook": "Kurš tuksnesī aiznesa visas tautas grēkus?",
+  "story": [
+   {
+    "title": "Divi āži",
+    "text": "Trešajā Mozus grāmatā Salīdzināšanas dienā izrauga divus āžus. Vienu upurē, bet otram priesteris uzliek rokas un visas tautas pārkāpumus."
+   },
+   {
+    "title": "Ceļš prom",
+    "text": "Otro āzi aizdzina tuksnesī. Tas aiznesa grēkus, lai gan pats nebija neko nodarījis."
+   }
+  ],
+  "today": "Grēkāzis ir ērts: kad atrasts viens vainīgais, pārējie var gulēt mierīgi.",
+  "examples": [
+   "Praktikants negribēja būt par grēkāzi priekšnieka kļūdai.",
+   "Kādam atkal nāksies būt par grēkāzi."
+  ],
+  "quiz": {
+   "question": "Kurp aizdzina āzi?",
+   "choices": [
+    "Uz templi",
+    "Uz tirgu",
+    "Uz tuksnesi"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-ahilleja-papedis",
+  "expression": "Ahilleja papēdis",
+  "meaning": "Stipra cilvēka vienīgā vājā vieta.",
+  "level": 1,
+  "theme": "war",
+  "era": "Grieķu mīts",
+  "hook": "Kur varonis palika sauss?",
+  "story": [
+   {
+    "title": "Stiksas ūdeņi",
+    "text": "Vēlā teiksmas versijā māte Tetīda zīdaini iemērc pazemes upē Stiksā, lai viņš kļūtu neievainojams. Papēdis, aiz kura viņa turēja, palika sauss."
+   },
+   {
+    "title": "Parīda bulta",
+    "text": "Trojas karā bulta trāpīja tieši tur. Homēra „Iliādā” par to vēl nav ne vārda, šo stāstu pierakstīja krietni vēlāk."
+   }
+  ],
+  "today": "Tāds papēdis ir gan komandām, gan datorprogrammām.",
+  "examples": [
+   "Vārtsarga Ahilleja papēdis ir zemi metieni.",
+   "Saldumi ir mans Ahilleja papēdis."
+  ],
+  "quiz": {
+   "question": "Kurā upē Tetīda iemērca dēlu?",
+   "choices": [
+    "Stiksā",
+    "Nīlā",
+    "Tibrā"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-septitas-debesis",
+  "expression": "Būt septītajās debesīs",
+  "meaning": "Būt bezgala laimīgam.",
+  "level": 1,
+  "theme": "church",
+  "era": "Senā debesu karte",
+  "hook": "Cik stāvu ir debesīm?",
+  "story": [
+   {
+    "title": "Sfēra virs sfēras",
+    "text": "Senie zvaigžņu pētnieki virs Zemes redzēja septiņus klejojošus spīdekļus: Mēnesi, Merkuru, Venēru, Sauli, Marsu, Jupiteru un Saturnu. Katram piederēja sava debesu sfēra."
+   },
+   {
+    "title": "Augšējais stāvs",
+    "text": "Septiņas debesis pazīst arī jūdu un islāma tradīcija. Septītās ir visaugstākās un vistuvāk Dievam."
+   }
+  ],
+  "today": "Tur nonāk iemīlējušies, jaunie vecāki un tie, kuriem piezvanījuši ar labu ziņu.",
+  "examples": [
+   "Kad piedzima meita, viņi bija septītajās debesīs.",
+   "Es būtu septītajās debesīs, ja mani pieņemtu."
+  ],
+  "quiz": {
+   "question": "Kurš no šiem piederēja pie senajiem septiņiem spīdekļiem?",
+   "choices": [
+    "Neptūns",
+    "Urāns",
+    "Saturns"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-gordija-mezgls",
+  "expression": "Pārcirst Gordija mezglu",
+  "meaning": "Sarežģītu problēmu atrisināt ar vienu drosmīgu soli.",
+  "level": 2,
+  "theme": "war",
+  "era": "333. gads p. m. ē.",
+  "hook": "Ko darīt ar mezglu, kam neredz galus?",
+  "story": [
+   {
+    "title": "Rati templī",
+    "text": "Frīģijas pilsētā Gordijā stāvēja rati, piesieti ar neizprotamu mezglu. Pareģojums solīja: kas to atraisīs, tas valdīs pār Āziju."
+   },
+   {
+    "title": "Zobens vai tapa",
+    "text": "Aleksandrs Lielais, kā stāsta slavenākā versija, mezglu pārcirta ar zobenu. Cits senais autors apgalvo, ka viņš vienkārši izvilka tapu."
+   }
+  ],
+  "today": "Tā saka, kad ilgu strīdu beidz viens lēmums.",
+  "examples": [
+   "Direktore nolēma pārcirst Gordija mezglu un apvienoja abas nodaļas.",
+   "Kādam beidzot jāpārcērt Gordija mezgls."
+  ],
+  "quiz": {
+   "question": "Ko solīja pareģojums?",
+   "choices": [
+    "Mūžīgu jaunību",
+    "Karaļa meitu",
+    "Varu pār Āziju"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-perles-cukam",
+  "expression": "Kaisīt pērles cūkām",
+  "meaning": "Dot ko vērtīgu tiem, kuri to neprot novērtēt.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Ko cūka dara ar pērli?",
+  "story": [
+   {
+    "title": "Kalna sprediķis",
+    "text": "Mateja evaņģēlijā Jēzus saka: nekaisiet savas pērles cūkām priekšā, lai tās tās nesamin ar kājām un pagriezušās nesaplosa jūs pašus."
+   },
+   {
+    "title": "Dārgākais no jūras",
+    "text": "Senajā Romā pērles bija vienas no dārgākajām rotām. Cūkai tās nav pat garšīgas, un tieši tur ir salīdzinājuma asums."
+   }
+  ],
+  "today": "Teiciens ir augstprātīgs, tāpēc to labāk lietot par situāciju, nevis par cilvēkiem.",
+  "examples": [
+   "Lasīt viņam dzeju ir tas pats, kas kaisīt pērles cūkām.",
+   "Viņa vairs negribēja kaisīt pērles cūkām un pārtrauca lekciju."
+  ],
+  "quiz": {
+   "question": "Kur atrodams šis teiciens?",
+   "choices": [
+    "Homēra „Odisejā”",
+    "Ezopa fabulā",
+    "Mateja evaņģēlijā"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-augeja-stalli",
+  "expression": "Augeja staļļi",
+  "meaning": "Ļoti netīra vai sen nesakārtota vieta.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Grieķu mīts",
+  "hook": "Kā vienā dienā izmēzt gadiem krātus mēslus?",
+  "story": [
+   {
+    "title": "Piektais vai sestais darbs",
+    "text": "Ķēniņam Augejam piederēja milzīgi ganāmpulki, bet staļļus neviens nemēza trīsdesmit gadus. Hēraklam tie bija jāiztīra vienā dienā."
+   },
+   {
+    "title": "Upes spēks",
+    "text": "Dakšas viņš neņēma. Hērakls caur staļļiem palaida divu upju, Alfeja un Peneja, ūdeni, un tas visu aiznesa."
+   }
+  ],
+  "today": "Tā mēdz saukt gan pusaudža istabu, gan nesakārtotas finanses.",
+  "examples": [
+   "Tēva garāža ir īsti Augeja staļļi.",
+   "Jaunā vadība sola iztīrīt šos Augeja staļļus."
+  ],
+  "quiz": {
+   "question": "Ar ko Hērakls iztīrīja staļļus?",
+   "choices": [
+    "Ar uguni",
+    "Ar dakšām",
+    "Ar upju ūdeni"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-pazudusais-dels",
+  "expression": "Pazudušais dēls",
+  "meaning": "Cilvēks, kurš pēc maldiem atgriežas mājās.",
+  "level": 1,
+  "theme": "church",
+  "era": "Lūkas evaņģēlijs",
+  "hook": "Kas sagaidīja dēlu, kurš visu bija iztērējis?",
+  "story": [
+   {
+    "title": "Līdzība",
+    "text": "Lūkas evaņģēlijā jaunākais dēls izprasa savu mantojuma tiesu, svešumā to notrallina un beigās gana cūkas. Kad viņš pārnāk, tēvs skrien viņam pretī un liek kaut baroto teļu."
+   },
+   {
+    "title": "Blaumaņa Krustiņš",
+    "text": "Rūdolfs Blaumanis savā lugā „Pazudušais dēls” 1893. gadā stāstu pārcēla uz latviešu lauku māju. Viņa Krustiņam laimīgu beigu nav."
+   }
+  ],
+  "today": "Šodien tā sauc gan aizklīdušus radus, gan uzbrucēju, kurš atgriežas vecajā komandā.",
+  "examples": [
+   "Pēc desmit gadiem Anglijā pazudušais dēls atgriezās Kuldīgā.",
+   "Vecmāmiņa klāja galdu, it kā mājās nāktu pazudušais dēls."
+  ],
+  "quiz": {
+   "question": "Kurš 1893. gadā uzrakstīja lugu „Pazudušais dēls”?",
+   "choices": [
+    "Rainis",
+    "Rūdolfs Blaumanis",
+    "Ādolfs Alunāns"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-sizifa-darbs",
+  "expression": "Sīzifa darbs",
+  "meaning": "Smags darbs bez beigām un rezultāta.",
+  "level": 1,
+  "theme": "trade",
+  "era": "Grieķu mīts",
+  "hook": "Kāpēc akmens vienmēr noripo atpakaļ?",
+  "story": [
+   {
+    "title": "Viltnieka sods",
+    "text": "Korintas ķēniņš Sīzifs vairākkārt piemānīja dievus un pat pašu nāvi. Pazemē viņam mūžīgi jāveļ kalnā akmens, kas pie virsotnes noripo lejā."
+   },
+   {
+    "title": "Laimīgais Sīzifs",
+    "text": "Albērs Kamī 1942. gadā par viņu uzrakstīja eseju. Tā beidzas ar slavenu domu, ka Sīzifs jāiztēlojas laimīgs."
+   }
+  ],
+  "today": "Mazgāt logus blakus būvlaukumam ir gandrīz tas pats.",
+  "examples": [
+   "Ravēt šo dobi ir Sīzifa darbs.",
+   "Sakārtot bērnistabu lietainā dienā ir Sīzifa darbs."
+  ],
+  "quiz": {
+   "question": "Kurš rakstnieks iztēlojās Sīzifu laimīgu?",
+   "choices": [
+    "Viktors Igo",
+    "Albērs Kamī",
+    "Francs Kafka"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-babeles-jukas",
+  "expression": "Bābeles valodu jukas",
+  "meaning": "Troksnis un juceklis, kurā cits citu nesaprot.",
+  "level": 2,
+  "theme": "church",
+  "era": "Pirmā Mozus grāmata",
+  "hook": "Kāpēc celtnieki pēkšņi vairs nesapratās?",
+  "story": [
+   {
+    "title": "Tornis līdz debesīm",
+    "text": "Pirmajā Mozus grāmatā cilvēki runā vienā valodā un ceļ torni līdz debesīm. Dievs sajauc viņu valodu, un celtne paliek nepabeigta."
+   },
+   {
+    "title": "Vārda skaidrojums",
+    "text": "Bībele nosaukumu saista ar ebreju vārdu „sajaukt”. Pašā Babilonijā pilsētas vārdu saprata kā „dieva vārti”."
+   }
+  ],
+  "today": "Tā saka par sapulci, kurā katrs runā savu, vai lidostu atvaļinājumu laikā.",
+  "examples": [
+   "Lidostā valdīja īstas Bābeles valodu jukas.",
+   "Bez tulka sarunas pārvērtās par Bābeles valodu jukām."
+  ],
+  "quiz": {
+   "question": "Kas notika ar celtnieku valodu?",
+   "choices": [
+    "To sajauca",
+    "To aizliedza",
+    "To pierakstīja"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-pandoras-lade",
+  "expression": "Atvērt Pandoras lādi",
+  "meaning": "Izraisīt veselu nelaimju virkni.",
+  "level": 1,
+  "theme": "kitchen",
+  "era": "Hēsioda poēma",
+  "hook": "Kas palika lādes dibenā?",
+  "story": [
+   {
+    "title": "Dievu dāvana",
+    "text": "Hēsiods stāsta, ka dievi radīja Pandoru un katrs viņai deva kādu dāvanu. Viņa atvēra lielu trauku, un pasaulē izlidoja slimības un rūpes."
+   },
+   {
+    "title": "Lāde vai pods",
+    "text": "Senajā tekstā ir māla pods, *pithos*. Lādīte radās 16. gadsimtā, un vainu parasti uzveļ humānista Erasma tulkojumam."
+   },
+   {
+    "title": "Pēdējā",
+    "text": "Kad vāks aizkrita, iekšā palika cerība. Vai tas ir mierinājums vai vēl viena mānīšana, par to strīdas joprojām."
+   }
+  ],
+  "today": "Tā saka par jautājumu, pēc kura ģimenes svinības vairs nav glābjamas.",
+  "examples": [
+   "Runāt par mantojumu nozīmēja atvērt Pandoras lādi.",
+   "Baidos atvērt Pandoras lādi, tāpēc klusēju."
+  ],
+  "quiz": {
+   "question": "Kas palika traukā?",
+   "choices": [
+    "Mīlestība",
+    "Cerība",
+    "Zelts"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-svece-zem-pura",
+  "expression": "Likt sveci zem pūra",
+  "meaning": "Slēpt savas spējas vai labos darbus.",
+  "level": 2,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Kāpēc sveci nevajag apsegt ar mucu?",
+  "story": [
+   {
+    "title": "Gaisma mājā",
+    "text": "Kalna sprediķī Jēzus saka, ka sveci neiededz, lai to liktu zem pūra, bet gan lukturī, lai tā spīd visiem, kas ir namā."
+   },
+   {
+    "title": "Kas ir pūrs",
+    "text": "Senais pūrs bija labības mērs un trauks, ar ko mērīja graudus. Tas pats vārds nozīmē arī līgavas sagatavoto mantu. Zem graudu trauka svece nodziest, bet pūra lādē gluži otrādi: tur slēpa skaistākos cimdus."
+   }
+  ],
+  "today": "Tā mudina kautrīgu cilvēku parādīt, ko viņš prot.",
+  "examples": [
+   "Tu lieliski dziedi, neliec sveci zem pūra!",
+   "Pieteikumā raksti drosmīgi, nevajag likt sveci zem pūra."
+  ],
+  "quiz": {
+   "question": "Ko mērīja ar pūru?",
+   "choices": [
+    "Labību",
+    "Audumu",
+    "Ceļu"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-ariadnes-pavediens",
+  "expression": "Ariadnes pavediens",
+  "meaning": "Norāde, kas palīdz izkļūt no sarežģītas situācijas.",
+  "level": 3,
+  "theme": "stage",
+  "era": "Grieķu mīts",
+  "hook": "Kā diega kamols uzvarēja labirintu?",
+  "story": [
+   {
+    "title": "Krētas labirints",
+    "text": "Tēsejs devās uz Krētu nogalināt Mīnotauru. No labirinta vēl neviens nebija izkļuvis, taču ķēniņa meita Ariadne iedeva varonim diega kamolu."
+   },
+   {
+    "title": "Ceļš atpakaļ",
+    "text": "Pavedienu piesēja pie ieejas un atritināja ejot. Pēc cīņas Tēsejs sekoja diegam līdz pat durvīm."
+   }
+  ],
+  "today": "Tāds pavediens ir laba piezīme vai padoms jaunā pilsētā.",
+  "examples": [
+   "Vectēva dienasgrāmata kļuva par Ariadnes pavedienu dzimtas vēsturē.",
+   "Šis saraksts ir mans Ariadnes pavediens."
+  ],
+  "quiz": {
+   "question": "Kas dzīvoja labirintā?",
+   "choices": [
+    "Kiklops",
+    "Hidra",
+    "Mīnotaurs"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-skabarga-balkis",
+  "expression": "Redzēt skabargu cita acī",
+  "meaning": "Pamanīt sīkas kļūdas citos, bet ne lielas sevī.",
+  "level": 1,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Kas ir lielāks par skabargu, bet grūtāk pamanāms?",
+  "story": [
+   {
+    "title": "Galdnieka joks",
+    "text": "Mateja evaņģēlijā Jēzus jautā: ko tu redzi skabargu sava brāļa acī, bet baļķi savā acī nepamani? Aina ir tīši neiespējama."
+   },
+   {
+    "title": "Secība",
+    "text": "Tālāk seko padoms: vispirms izvelc baļķi no savas acs, tad redzēsi skaidri un varēsi palīdzēt citam."
+   }
+  ],
+  "today": "Tas noder pirms katra dusmīga komentāra internetā.",
+  "examples": [
+   "Viegli redzēt skabargu cita acī un nepamanīt savu baļķi.",
+   "Kritiķis prata redzēt skabargu cita acī, bet pats kavēja katru termiņu."
+  ],
+  "quiz": {
+   "question": "Ko Jēzus liek izvilkt vispirms?",
+   "choices": [
+    "Baļķi no savas acs",
+    "Skabargu no brāļa acs",
+    "Naglu no koka"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-skilla-haribda",
+  "expression": "Starp Skillu un Haribdu",
+  "meaning": "Starp diviem vienlīdz lieliem draudiem.",
+  "level": 3,
+  "theme": "sea",
+  "era": "Homēra „Odiseja”",
+  "hook": "Kuru briesmoni izvēlēties šaurumā?",
+  "story": [
+   {
+    "title": "Divas jūras briesmas",
+    "text": "Skillai ir sešas galvas, un tā ķer jūrniekus no klints. Haribda pretējā pusē iesūc ūdeni kopā ar kuģiem."
+   },
+   {
+    "title": "Odiseja izvēle",
+    "text": "Odisejs paklausa burvei Kirkei un kuģo tuvāk Skillai: labāk zaudēt sešus vīrus nekā visus. Vēlāk šo vietu saistīja ar Mesīnas šaurumu."
+   }
+  ],
+  "today": "Tā jūtas vadītājs, kuram draud gan zaudējumi, gan streiks.",
+  "examples": [
+   "Budžets spiež mūs lavierēt starp Skillu un Haribdu.",
+   "Starp Skillu un Haribdu viņš izvēlējās mazāko ļaunumu."
+  ],
+  "quiz": {
+   "question": "Cik galvu ir Skillai?",
+   "choices": [
+    "Trīs",
+    "Deviņas",
+    "Sešas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-judasa-skupsts",
+  "expression": "Jūdasa skūpsts",
+  "meaning": "Nodevība, kas izskatās pēc draudzības.",
+  "level": 2,
+  "theme": "church",
+  "era": "1. gadsimts",
+  "hook": "Kā sargi tumsā pazina īsto cilvēku?",
+  "story": [
+   {
+    "title": "Norunātā zīme",
+    "text": "Ģetzemanes dārzā Jūdass sargiem bija norādījis zīmi: kuru es skūpstīšu, tas ir viņš. Sveiciens kļuva par nodevību."
+   },
+   {
+    "title": "Trīsdesmit sudrabgabali",
+    "text": "Pēc Mateja evaņģēlija Jūdass par to saņēma trīsdesmit sudrabgabalus. Vēlāk viņš nožēloja un aizmeta naudu templī."
+   }
+  ],
+  "today": "Tā dēvē laipnību, kurai seko dūriens mugurā.",
+  "examples": [
+   "Uzslava pirms atlaišanas izrādījās Jūdasa skūpsts.",
+   "Partneru apskāviens bija īsts Jūdasa skūpsts."
+  ],
+  "quiz": {
+   "question": "Kur Jūdass nodeva Jēzu?",
+   "choices": [
+    "Pie Sinaja kalna",
+    "Ģetzemanes dārzā",
+    "Nācaretē"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-damokla-zobens",
+  "expression": "Damokla zobens",
+  "meaning": "Draudi, kas pastāvīgi karājas virs galvas.",
+  "level": 2,
+  "theme": "court",
+  "era": "4. gadsimts p. m. ē.",
+  "hook": "Kāpēc galminiekam pazuda ēstgriba?",
+  "story": [
+   {
+    "title": "Skaudīgais galminieks",
+    "text": "Sirakūzu valdnieks Dionīsijs ļāva savam glaimotājam Damoklam vienu dienu baudīt ķēniņa dzīvi. Galds bija bagāts un gulta zeltīta."
+   },
+   {
+    "title": "Viens zirga astrs",
+    "text": "Tad Damokls ieraudzīja virs galvas zobenu, kas karājās vienā zirga astrā. Stāstu mums saglabāja Cicerons."
+   }
+  ],
+  "today": "Damokla zobens ir kredīts, tiesas prāva vai neizdarīts mājasdarbs.",
+  "examples": [
+   "Parāds virs ģimenes karājās kā Damokla zobens.",
+   "Termiņš ir mans Damokla zobens."
+  ],
+  "quiz": {
+   "question": "Kas turēja zobenu?",
+   "choices": [
+    "Zirga astrs",
+    "Zīda diegs",
+    "Zelta ķēde"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-trojas-zirgs",
+  "expression": "Trojas zirgs",
+  "meaning": "Dāvana vai palīdzība, kas slēpj ļaunu nolūku.",
+  "level": 1,
+  "theme": "war",
+  "era": "Trojas karš",
+  "hook": "Kas sēdēja koka zirga vēderā?",
+  "story": [
+   {
+    "title": "Grieķu viltība",
+    "text": "Pēc desmit gadu aplenkuma grieķi izlikās aizbraucam un atstāja milzīgu koka zirgu. Trojieši to ieveda pilsētā kā uzvaras zīmi."
+   },
+   {
+    "title": "Nakts",
+    "text": "Naktī no zirga izkāpa slēptie karavīri un atvēra vārtus. Visplašāk to apraksta Vergilijs „Eneīdā”, kur skan arī brīdinājums par grieķiem, kas nes dāvanas."
+   }
+  ],
+  "today": "Datorpasaulē par Trojas zirgu sauc programmu, kas izliekas derīga.",
+  "examples": [
+   "Bezmaksas programma bija Trojas zirgs.",
+   "Vai šis piedāvājums nav Trojas zirgs?"
+  ],
+  "quiz": {
+   "question": "Kurš plaši aprakstīja koka zirgu „Eneīdā”?",
+   "choices": [
+    "Horācijs",
+    "Hēsiods",
+    "Vergilijs"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-zelta-viduscels",
+  "expression": "Zelta vidusceļš",
+  "meaning": "Saprātīgs mērs starp divām galējībām.",
+  "level": 1,
+  "theme": "court",
+  "era": "1. gadsimts p. m. ē.",
+  "hook": "Kurš dzejnieks vidu pārklāja ar zeltu?",
+  "story": [
+   {
+    "title": "Horācijs",
+    "text": "Romiešu dzejnieks Horācijs vienā odā slavē *aurea mediocritas*, zelta vidējību: kas to mīl, nedzīvo ne graustā, ne pilī, ko visi apskauž."
+   },
+   {
+    "title": "Aristotelis",
+    "text": "Doma ir vecāka. Aristotelim drosme atrodas starp gļēvulību un pārdrošību, un tikumi vispār mīt pa vidu."
+   }
+  ],
+  "today": "Vidusceļu meklē vecāki, kuri negrib ne visu aizliegt, ne visu atļaut.",
+  "examples": [
+   "Starp darbu un atpūtu jāatrod zelta vidusceļš.",
+   "Zelta vidusceļš ir garlaicīgs, bet drošs."
+  ],
+  "quiz": {
+   "question": "Kurš slavēja zelta vidējību odā?",
+   "choices": [
+    "Homērs",
+    "Ovidijs",
+    "Horācijs"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-pirra-uzvara",
+  "expression": "Pirra uzvara",
+  "meaning": "Uzvara, kas maksā vairāk, nekā dod.",
+  "level": 2,
+  "theme": "war",
+  "era": "279. gads p. m. ē.",
+  "hook": "Kurš karalis nobijās no savas uzvaras?",
+  "story": [
+   {
+    "title": "Uzvara pie Auskulas",
+    "text": "Ēpīras karalis Pirrs 279. gadā p. m. ē. sakāva romiešus, bet zaudēja lielu daļu savu labāko karavīru."
+   },
+   {
+    "title": "Slavenie vārdi",
+    "text": "Plūtarhs stāsta, ka uz apsveikumiem viņš atbildējis: vēl viena tāda uzvara, un mēs būsim pagalam."
+   }
+  ],
+  "today": "Pirra uzvara ir iegūta tiesa, par kuru advokātam jāatdod viss.",
+  "examples": [
+   "Strīdā uzvarēju, bet draugu zaudēju: īsta Pirra uzvara.",
+   "Streiks beidzās ar Pirra uzvaru."
+  ],
+  "quiz": {
+   "question": "Pret ko karoja Pirrs?",
+   "choices": [
+    "Pret romiešiem",
+    "Pret persiešiem",
+    "Pret ēģiptiešiem"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-krokodila-asaras",
+  "expression": "Krokodila asaras",
+  "meaning": "Liekulīgas skumjas.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Viduslaiku stāsti",
+  "hook": "Vai krokodils raud par savu upuri?",
+  "story": [
+   {
+    "title": "Ceļotāju stāsti",
+    "text": "Viduslaikos stāstīja, ka krokodils cilvēku apēd un pēc tam apraud. Stāsts šķita brīnišķīgs piemērs liekulībai."
+   },
+   {
+    "title": "Bioloģija",
+    "text": "Krokodilam asaras patiešām ir, un ēdot tās mēdz izplūst. Taču tās mitrina acis, un ar bēdām tām nav sakara."
+   }
+  ],
+  "today": "Tādas asaras lej politiķis, kurš žēlo slēgtu skolu pēc tam, kad pats par to nobalsojis.",
+  "examples": [
+   "Netici, tās ir krokodila asaras.",
+   "Viņš lēja krokodila asaras, bet mantojumu paņēma."
+  ],
+  "quiz": {
+   "question": "Kāpēc krokodilam ir asaras?",
+   "choices": [
+    "Tam žēl upura",
+    "Tam sāp zobi",
+    "Tās mitrina acis"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-rubikons",
+  "expression": "Pāriet Rubikonu",
+  "meaning": "Pieņemt lēmumu, no kura vairs nav ceļa atpakaļ.",
+  "level": 2,
+  "theme": "war",
+  "era": "49. gads p. m. ē.",
+  "hook": "Kāpēc maza upīte mainīja Romas likteni?",
+  "story": [
+   {
+    "title": "Aizliegtā robeža",
+    "text": "Rubikons šķīra Gallijas provinci no Itālijas. Karavadonis ar karaspēku pāri nedrīkstēja: tas nozīmēja sacelšanos."
+   },
+   {
+    "title": "Kauliņi",
+    "text": "Jūlijs Cēzars 49. gada janvārī p. m. ē. upīti šķērsoja. Svētonijs viņam piedēvē vārdus, ka kauliņi ir mesti. Sākās pilsoņu karš."
+   }
+  ],
+  "today": "Savu Rubikonu pāriet, uzrakstot atlūgumu vai pārdodot māju.",
+  "examples": [
+   "Parakstot līgumu, viņi zināja, ka pāriet Rubikonu.",
+   "Grūtākais ir pāriet Rubikonu, tālāk viss notiek pats."
+  ],
+  "quiz": {
+   "question": "Kurš pārgāja Rubikonu?",
+   "choices": [
+    "Hannibāls",
+    "Jūlijs Cēzars",
+    "Nērons"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-gulbja-dziesma",
+  "expression": "Gulbja dziesma",
+  "meaning": "Mākslinieka pēdējais lielais darbs.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Sengrieķu ticējums",
+  "hook": "Vai gulbis pirms nāves dzied?",
+  "story": [
+   {
+    "title": "Skaistākā dziesma",
+    "text": "Senie grieķi ticēja, ka gulbis visu mūžu klusē un tikai pirms nāves nodzied. Platona dialogā „Faidons” Sokrats to skaidro ar prieku, nevis bēdām."
+   },
+   {
+    "title": "Balss dabā",
+    "text": "Paugurknābja gulbis nav mēms, tas šņāc un klusi rūc. Ziemeļu gulbis savukārt skaļi taurē, un Latvijā dzirdami abi."
+   }
+  ],
+  "today": "Tā sauc pēdējo albumu, pēdējo lomu vai pēdējo spēli.",
+  "examples": [
+   "Šī loma kļuva par aktiera gulbja dziesmu.",
+   "Otrais romāns izrādījās viņas gulbja dziesma."
+  ],
+  "quiz": {
+   "question": "Kurā dialogā Sokrats runā par gulbjiem?",
+   "choices": [
+    "„Faidonā”",
+    "„Valstī”",
+    "„Dzīrēs”"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-gaisa-pilis",
+  "expression": "Celt gaisa pilis",
+  "meaning": "Sapņot par nerealizējamām lietām.",
+  "level": 1,
+  "theme": "court",
+  "era": "Sena līdzība",
+  "hook": "Uz kādiem pamatiem stāv gaisa pils?",
+  "story": [
+   {
+    "title": "Bez pamatiem",
+    "text": "Jau svētais Augustīns brīdināja nebūvēt gaisā, tas ir, bez pamatiem. Franču viduslaiku dzejā tādas pilis cēla Spānijā."
+   },
+   {
+    "title": "Gaismas pils",
+    "text": "Latviešiem ir arī otrs tēls. Ausekļa dzejolī „Gaismas pils” nogrimusi pils atkal pacelsies. Šo sapni tauta uztvēra nopietni, un tagad tā sauc arī Nacionālās bibliotēkas ēku."
+   }
+  ],
+  "today": "Gaisa pilis ceļ pirms loterijas izlozes un jaunas mīlestības sākumā.",
+  "examples": [
+   "Beidz celt gaisa pilis un sāc krāt.",
+   "Mums patika vakaros celt gaisa pilis."
+  ],
+  "quiz": {
+   "question": "Kurš sacerēja dzejoli „Gaismas pils”?",
+   "choices": [
+    "Rainis",
+    "Auseklis",
+    "Veidenbaums"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-plinte-krumos",
+  "expression": "Mest plinti krūmos",
+  "meaning": "Priekšlaikus padoties, atmest visam ar roku.",
+  "level": 1,
+  "theme": "war",
+  "era": "Karavīru vārds",
+  "hook": "Kurp bēga kareivis bez ieroča?",
+  "story": [
+   {
+    "title": "Smags slogs",
+    "text": "Plinte bija gara un smaga. Kas gribēja aizbēgt no kaujas, tas to nosvieda krūmos un metās prom."
+   },
+   {
+    "title": "Vācu labība",
+    "text": "Vācieši savu plinti met labībā: *die Flinte ins Korn werfen*. Pats vārds „plinte” arī nācis no vāciešu *Flinte*, kas savukārt saistīts ar krama aizdedzi."
+   }
+  ],
+  "today": "Tā mudina neatkāpties pēc pirmās neveiksmes.",
+  "examples": [
+   "Viens noraidījums nav iemesls mest plinti krūmos!",
+   "Maratona trīsdesmitajā kilometrā gribējās mest plinti krūmos."
+  ],
+  "quiz": {
+   "question": "Kur savu plinti met vācieši?",
+   "choices": [
+    "Upē",
+    "Akā",
+    "Labībā"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-labie-zviedru-laiki",
+  "expression": "Labie zviedru laiki",
+  "meaning": "Pagātne, kas atmiņās šķiet labāka, nekā tā bija.",
+  "level": 2,
+  "theme": "court",
+  "era": "17. gadsimts",
+  "hook": "Vai zviedru laiki patiešām bija labi?",
+  "story": [
+   {
+    "title": "Skolas un Bībele",
+    "text": "Zviedrija Vidzemi ieguva 17. gadsimta 20. gados. Tās laikā atvēra Tērbatas universitāti, dibināja zemnieku skolas, un 1694. gadā iznāca pilnā Bībele latviešu valodā Ernsta Glika tulkojumā."
+   },
+   {
+    "title": "Otra puse",
+    "text": "Zemnieks tomēr palika atkarīgs no muižas, nodokļi bija lieli, un beigās nāca bads, karš un mēris. Vēlākās atmiņas daudz ko nogludināja."
+   },
+   {
+    "title": "Salīdzinājums",
+    "text": "Pēc Lielā Ziemeļu kara nāca vēl smagāki dzimtbūšanas gadi. Pret tiem iepriekšējie laiki šķita gaiši."
+   }
+  ],
+  "today": "Vārdus lieto gan nopietni, gan ar vieglu ironiju par visu, kas „agrāk bija labāk”.",
+  "examples": [
+   "Vectēvs stāsta par savu jaunību kā par labajiem zviedru laikiem.",
+   "Kad kafija maksāja santīmus, tie nu bija labie zviedru laiki!"
+  ],
+  "quiz": {
+   "question": "Kurš iztulkoja 1694. gadā izdoto Bībeli?",
+   "choices": [
+    "Gothards Frīdrihs Stenders",
+    "Garlībs Merķelis",
+    "Ernsts Gliks"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-silkes-muca",
+  "expression": "Kā siļķes mucā",
+  "meaning": "Ļoti cieši saspiesti cilvēki.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Ostas tirgus",
+  "hook": "Kurš gan ceļoja ciešāk nekā pasažieri tramvajā?",
+  "story": [
+   {
+    "title": "Muca un sāls",
+    "text": "Siļķes sālīja un lika koka mucās cieši vienu pie otras. Jo mazāk tukšas vietas, jo labāk zivis glabājās un jo vairāk vienā kuģī varēja aizvest."
+   },
+   {
+    "title": "Hanzas prece",
+    "text": "Sālīta siļķe barojusi pusi Eiropas, sevišķi gavēnī, kad gaļu neēda. Arī Latvijas zemnieka galdā siļķe ar kartupeļiem ilgi bija ierasta maltīte."
+   }
+  ],
+  "today": "Tagad mucas vietā ir koncerts, lifts vai pēdējais vilciens uz Jūrmalu karstā dienā.",
+  "examples": [
+   "Vilcienā uz Jūrmalu stāvējām kā siļķes mucā.",
+   "Divistabu dzīvoklī viņi dzīvoja kā siļķes mucā."
+  ],
+  "quiz": {
+   "question": "Kāpēc siļķes sālīja?",
+   "choices": [
+    "Lai tās būtu smagākas",
+    "Lai tās mainītu krāsu",
+    "Lai tās nebojātos"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-pirma-vijole",
+  "expression": "Spēlēt pirmo vijoli",
+  "meaning": "Būt noteicējam.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Stīgu kvartets",
+  "hook": "Kurš kvartetā dod zīmi sākt?",
+  "story": [
+   {
+    "title": "Četri mūziķi",
+    "text": "Stīgu kvartetā ir divas vijoles, alts un čells. Pirmajai vijolei bieži uzticēta melodija, un pēc tās elpas sāk pārējie."
+   },
+   {
+    "title": "Haidna laiks",
+    "text": "Žanru 18. gadsimtā izveidoja Jozefs Haidns. Viņa kvartetos ar laiku runāt sāka visi četri, bet izteiciens palika pie vecās kārtības."
+   }
+  ],
+  "today": "Pirmo vijoli var spēlēt gan ministrs, gan trīsgadīgs bērns.",
+  "examples": [
+   "Šajā ģimenē pirmo vijoli spēlē vecmāmiņa.",
+   "Viņam patīk spēlēt pirmo vijoli katrā sapulcē."
+  ],
+  "quiz": {
+   "question": "Cik vijoļu ir stīgu kvartetā?",
+   "choices": [
+    "Viena",
+    "Trīs",
+    "Divas"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-viena-laiva",
+  "expression": "Sēdēt vienā laivā",
+  "meaning": "Atrasties vienādā stāvoklī un dalīt vienu likteni.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Romiešu vēstules",
+  "hook": "Ko nedrīkst darīt neviens no laivas?",
+  "story": [
+   {
+    "title": "Kopīgs dibens",
+    "text": "Laivā nav svarīgi, kurš ir bagātāks. Ja viens tajā izurbj caurumu, slapji būs visi."
+   },
+   {
+    "title": "Cicerons",
+    "text": "Vienu kuģi kā kopīga likteņa zīmi savās vēstulēs piemin jau Cicerons. Zvejnieku ciematos Kurzemes krastā to saprata bez latīņu valodas."
+   }
+  ],
+  "today": "Tā atgādina strīdniekiem, ka jāairē uz vienu pusi.",
+  "examples": [
+   "Nestrīdēsimies, mēs visi sēžam vienā laivā.",
+   "Īrnieki un namīpašnieks šoreiz sēdēja vienā laivā."
+  ],
+  "quiz": {
+   "question": "Kurš romietis runāja par vienu kuģi?",
+   "choices": [
+    "Nērons",
+    "Cicerons",
+    "Trajāns"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-divi-kresli",
+  "expression": "Sēdēt uz diviem krēsliem",
+  "meaning": "Mēģināt izpatikt divām pusēm.",
+  "level": 2,
+  "theme": "stage",
+  "era": "Senā Roma",
+  "hook": "Kurš aktieris atcirta Ciceronam?",
+  "story": [
+   {
+    "title": "Vieta teātrī",
+    "text": "Cēzars piespieda dzejnieku Labēriju pašu uzstāties savā lugā. Kad viņš pēc tam gāja garām, Cicerons atteicās pavirzīties: esot pārāk šauri."
+   },
+   {
+    "title": "Atbilde",
+    "text": "„Brīnums, ka tev šauri,” Labērijs atteica, „tu taču parasti sēdi uz diviem krēsliem.” Visi zināja, ka Cicerons svārstās starp Cēzaru un Pompeju. Stāstu saglabājis Makrobijs."
+   }
+  ],
+  "today": "Tā pārmet politiķiem un draugiem, kuri strīdā piekrīt abiem.",
+  "examples": [
+   "Ilgi sēdēt uz diviem krēsliem nevar, izvēlies!",
+   "Partija mēģināja sēdēt uz diviem krēsliem un zaudēja vēlētājus."
+  ],
+  "quiz": {
+   "question": "Kurš tā atcirta Ciceronam?",
+   "choices": [
+    "Makrobijs",
+    "Pompejs",
+    "Labērijs"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-pilnas-buras",
+  "expression": "Ar pilnām burām",
+  "meaning": "Ātri, ar pilnu spēku.",
+  "level": 2,
+  "theme": "sea",
+  "era": "Buru laiki",
+  "hook": "Kad kapteinis lika pacelt visu audumu?",
+  "story": [
+   {
+    "title": "Labs vējš",
+    "text": "Vētrā buras satin, bezvējā tās karājas ļenganas. Pilnas tās ir tikai tad, kad vējš pūš īsti un kapteinis tam uzticas."
+   },
+   {
+    "title": "Ainažu jūrskola",
+    "text": "19. gadsimtā Krišjānis Valdemārs aicināja latviešus un igauņus uz jūru. 1864. gadā Ainažos atvēra jūrskolu, un piekrastes ļaudis sāka būvēt savus kuģus."
+   }
+  ],
+  "today": "Tā saka par uzņēmumu, kas aug, vai studijām, kas beidzot patīk.",
+  "examples": [
+   "Pēc brīvdienām projekts ar pilnām burām devās uz priekšu.",
+   "Viņa ar pilnām burām metās jaunajā darbā."
+  ],
+  "quiz": {
+   "question": "Kur 1864. gadā atvēra jūrskolu?",
+   "choices": [
+    "Ainažos",
+    "Liepājā",
+    "Kolkā"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-pec-stabules",
+  "expression": "Dancot pēc cita stabules",
+  "meaning": "Paklausīgi darīt, ko liek cits.",
+  "level": 1,
+  "theme": "stage",
+  "era": "Ezopa fabula",
+  "hook": "Kāpēc zivis nedejoja, kad zvejnieks spēlēja?",
+  "story": [
+   {
+    "title": "Zvejnieks un zivis",
+    "text": "Ezopa fabulā zvejnieks krastā spēlē stabuli un gaida, ka zivis iznāks dancot. Neviena nenāk. Viņš iemet tīklu, un nu tās krastā lēkā. „Kad es spēlēju, jūs nedejojāt,” viņš saka."
+   },
+   {
+    "title": "Ganu instruments",
+    "text": "Stabule ir viens no senākajiem latviešu pūšamajiem instrumentiem. Pēc tās patiešām dancoja, tāpēc aina Latvijā bija viegli saprotama."
+   }
+  ],
+  "today": "Tā saka par iestādi vai cilvēku bez savas gribas.",
+  "examples": [
+   "Es negribu dancot pēc cita stabules.",
+   "Visa padome sāka dancot pēc viena uzņēmēja stabules."
+  ],
+  "quiz": {
+   "question": "Kas ir stabule?",
+   "choices": [
+    "Stīgu instruments",
+    "Bungas",
+    "Pūšamais instruments"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-slicejs-salmins",
+  "expression": "Ķerties pie salmiņa",
+  "meaning": "Izmantot pat visniecīgāko cerību.",
+  "level": 1,
+  "theme": "sea",
+  "era": "Sens sakāmvārds",
+  "hook": "Vai salms var noturēt slīcēju?",
+  "story": [
+   {
+    "title": "Pilnais teiciens",
+    "text": "Slīcējs ķeras arī pie salmiņa. Neviens nesaka, ka tas palīdz: runa ir par roku, kas tver visu, ko redz."
+   },
+   {
+    "title": "Arī Anglijā",
+    "text": "Līdzīgu teikumu 16. gadsimtā lietoja Tomass Mors, kad pats cietumā gaidīja spriedumu. Teiciens zināms gandrīz visā Eiropā."
+   }
+  ],
+  "today": "Tā dara fani pēdējā spēles minūtē un cilvēki, kuri netic ārsta vārdam.",
+  "examples": [
+   "Viņš bija gatavs ķerties pie salmiņa un zvanīja pat bijušajam šefam.",
+   "Bez pierādījumiem advokātam atlika ķerties pie salmiņa."
+  ],
+  "quiz": {
+   "question": "Kurš anglis cietumā lietoja līdzīgu teikumu?",
+   "choices": [
+    "Tomass Mors",
+    "Viljams Šekspīrs",
+    "Frānsiss Drēks"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-lauzt-skepus",
+  "expression": "Lauzt šķēpus",
+  "meaning": "Karsti strīdēties.",
+  "level": 2,
+  "theme": "war",
+  "era": "Bruņinieku turnīri",
+  "hook": "Kad salauzts ierocis bija laba zīme?",
+  "story": [
+   {
+    "title": "Turnīrs",
+    "text": "Divi bruņinieki auļoja viens otram pretī ar koka šķēpiem. Ja trāpījums bija labs, šķēps salūza. Pēc salauztajiem šķēpiem skaitīja punktus."
+   },
+   {
+    "title": "No laukuma uz galdu",
+    "text": "Kad turnīri beidzās, šķēpi palika valodā. Tagad tos lauž ar vārdiem, un neviens nekrīt no zirga."
+   }
+  ],
+  "today": "Šķēpus lauž par jaunu tiltu, skolu slēgšanu un kartupeļu salātu recepti.",
+  "examples": [
+   "Par pieminekli deputāti lauza šķēpus divas dienas.",
+   "Nav vērts lauzt šķēpus par sīkumiem."
+  ],
+  "quiz": {
+   "question": "Ko turnīrā skaitīja punktos?",
+   "choices": [
+    "Zirga soļus",
+    "Salauztos šķēpus",
+    "Karoga krāsas"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-klusie-udeni",
+  "expression": "Klusie ūdeņi ir dziļi",
+  "meaning": "Mierīgs cilvēks var slēpt spēcīgas jūtas vai domas.",
+  "level": 1,
+  "theme": "sea",
+  "era": "1. gadsimts",
+  "hook": "Kāpēc klusākā upe ir bīstamākā?",
+  "story": [
+   {
+    "title": "Upes likums",
+    "text": "Seklā vietā ūdens čalo pār akmeņiem. Kur dziļš, tur virsma ir gluda un gandrīz kustības nav redzams."
+   },
+   {
+    "title": "Aleksandra laikabiedri",
+    "text": "Romiešu vēsturnieks Kvints Kurcijs Rufs to raksta kā austrumu tautu sakāmvārdu: dziļākās upes tek ar mazāko troksni."
+   },
+   {
+    "title": "Daugava zina",
+    "text": "Daugavas plostnieki baidījās no krācēm, bet atvari bija viltīgāki, jo tos nevarēja dzirdēt."
+   }
+  ],
+  "today": "Tā saka par klusu kolēģi, kurš ballītē visus pārsteidz ar dziesmu.",
+  "examples": [
+   "Viņa runā maz, bet klusie ūdeņi ir dziļi.",
+   "Kas to būtu domājis? Klusie ūdeņi ir dziļi."
+  ],
+  "quiz": {
+   "question": "Kur upe čalo visskaļāk?",
+   "choices": [
+    "Atvarā",
+    "Seklumā",
+    "Dziļumā"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-lielgabals-zvirbuli",
+  "expression": "Šaut ar lielgabalu uz zvirbuļiem",
+  "meaning": "Izmantot pārāk lielus līdzekļus sīkai lietai.",
+  "level": 1,
+  "theme": "war",
+  "era": "Artilērijas laiki",
+  "hook": "Kas paliek no zvirbuļa pēc lielgabala šāviena?",
+  "story": [
+   {
+    "title": "Nesamērīgs cīnītājs",
+    "text": "Zvirbuļi laukā apēda graudus, un zemnieks tos dzina prom ar putnubiedēkli. Lielgabals būtu iznīcinājis arī pašu lauku."
+   },
+   {
+    "title": "Plašs loks",
+    "text": "Tā saka vācieši, krievi un citi kaimiņi. Tiesnešiem šis tēls patīk, jo tas labi izskaidro samērīgumu."
+   }
+  ],
+  "today": "Tā var nosaukt desmit lappušu noteikumus par vienas kafijas krūzes mazgāšanu.",
+  "examples": [
+   "Tiesāties par diviem eiro nozīmē šaut ar lielgabalu uz zvirbuļiem.",
+   "Slēgt visu ielu bija kā šaut ar lielgabalu uz zvirbuļiem."
+  ],
+  "quiz": {
+   "question": "Ar ko zemnieks biedēja zvirbuļus?",
+   "choices": [
+    "Ar uguni",
+    "Ar putnubiedēkli",
+    "Ar stabuli"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-pirmais-mal",
+  "expression": "Kas pirmais brauc, tas pirmais maļ",
+  "meaning": "Kas atnāk agrāk, tam ir priekšroka.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Dzirnavu tiesības",
+  "hook": "Kāds likums valdīja dzirnavu rindā?",
+  "story": [
+   {
+    "title": "Rinda pie dzirnavām",
+    "text": "Rudenī visi veda maltuvē jauno labību reizē. Dzirnavakmeņi bija vieni, rati daudzi, un strīdu netrūka."
+   },
+   {
+    "title": "Rakstīts likums",
+    "text": "Jau 13. gadsimtā vācu tiesību grāmatā „Sakšu spogulis” teikts: kas pirmais nonāk dzirnavās, tam pirmajam jāmaļ. Likums pārvērtās par sakāmvārdu."
+   }
+  ],
+  "today": "Tagad tas attiecas uz biļetēm, stāvvietām un pēdējo pīrāgu.",
+  "examples": [
+   "Biļešu ir maz: kas pirmais brauc, tas pirmais maļ.",
+   "Istabas neizdala iepriekš, kas pirmais brauc, tas pirmais maļ."
+  ],
+  "quiz": {
+   "question": "Kurā tiesību grāmatā rakstīts šis likums?",
+   "choices": [
+    "„Livonijas hronikā”",
+    "„Zilajā grāmatā”",
+    "„Sakšu spogulī”"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-trejdevinas-zemes",
+  "expression": "Aiz trejdeviņām zemēm",
+  "meaning": "Ļoti tālu.",
+  "level": 1,
+  "theme": "court",
+  "era": "Tautas pasakas",
+  "hook": "Cik valstu jāšķērso līdz pasakas pilij?",
+  "story": [
+   {
+    "title": "Trīs reiz deviņi",
+    "text": "Trejdeviņi ir divdesmit septiņi. Skaitļi trīs un deviņi folklorā ir spēcīgi, bet kopā tie nozīmē tālumu, ko neviens nav izmērījis."
+   },
+   {
+    "title": "Kur tas atrodas",
+    "text": "Aiz trejdeviņām zemēm dzīvo princese stikla kalnā, un tur dodas trešais tēva dēls, kuru visi sauc par muļķīti."
+   },
+   {
+    "title": "Arī buramvārdos",
+    "text": "Ar trejdeviņiem vārdiem apvārdoja slimības. Zāļu liķierim, kas pazīstams kā „trejdeviņi”, nosaukums aizņemts turpat."
+   }
+  ],
+  "today": "Tā saka par darbavietu pilsētas otrā galā vai draugu Austrālijā.",
+  "examples": [
+   "Mans brālis dzīvo aiz trejdeviņām zemēm, Jaunzēlandē.",
+   "Autobusa pietura ir kā aiz trejdeviņām zemēm."
+  ],
+  "quiz": {
+   "question": "Cik ir trejdeviņi?",
+   "choices": [
+    "Trīsdesmit deviņi",
+    "Divpadsmit",
+    "Divdesmit septiņi"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lv-abols-abele",
+  "expression": "Ābols nekrīt tālu no ābeles",
+  "meaning": "Bērni līdzinās vecākiem.",
+  "level": 1,
+  "theme": "farm",
+  "era": "Sakāmvārds",
+  "hook": "Cik tālu aizripo ābols?",
+  "story": [
+   {
+    "title": "Dārza novērojums",
+    "text": "Nogatavojies ābols krīt taisni lejā un paliek zālē zem zariem. Tikai kalnā augoša ābele savus ābolus aizsūta tālāk."
+   },
+   {
+    "title": "Pārsteigums sēklā",
+    "text": "Botāniķis pasmaidītu: no ābola sēklas izaugusi ābele reti ir tāda pati kā māte. Tāpēc šķirnes saglabā, potējot zarus."
+   }
+  ],
+  "today": "To saka gan ar lepnumu, gan ar nopūtu, atkarībā no ābola.",
+  "examples": [
+   "Arī dēls kļuva par ārstu: ābols nekrīt tālu no ābeles.",
+   "Tikpat spītīga kā tēvs, ābols nekrīt tālu no ābeles."
+  ],
+  "quiz": {
+   "question": "Kā saglabā ābeļu šķirni?",
+   "choices": [
+    "Sējot sēklas",
+    "Potējot",
+    "Laistot"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-avizu-pile",
+  "expression": "Avīžu pīle",
+  "meaning": "Nepatiesa vai izdomāta ziņa presē.",
+  "level": 2,
+  "theme": "trade",
+  "era": "19. gadsimta prese",
+  "hook": "Kā putns iekļuva redakcijā?",
+  "story": [
+   {
+    "title": "Franču pīle",
+    "text": "Franciski *canard* ir gan pīle, gan nepatiess stāsts. Senāks izteiciens runā par pīles pārdošanu pa pusei, tas ir, par apmānīšanu."
+   },
+   {
+    "title": "Vairāki stāsti",
+    "text": "Par nosaukumu ir daudz anekdošu, piemēram, par pīli, kas apēdusi savas biedrenes. Vācu presē pīle kļuva pierasta 19. gadsimtā, un no turienes tā aizpeldēja arī līdz Latvijai."
+   }
+  ],
+  "today": "Tagad pīles vairojas sociālajos tīklos daudz ātrāk nekā avīzēs.",
+  "examples": [
+   "Ziņa par sniegu jūlijā izrādījās avīžu pīle.",
+   "Vispirms pārbaudi, vai tā nav avīžu pīle."
+  ],
+  "quiz": {
+   "question": "Ko franciski nozīmē *canard*?",
+   "choices": [
+    "Avīzi",
+    "Pīli",
+    "Spalvu"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "lv-varna-varnai",
+  "expression": "Vārna vārnai acī neknābj",
+  "meaning": "Savējie savējos nesoda un nenodod.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Antīks sakāmvārds",
+  "hook": "Kāpēc plēsīgs knābis reizēm ir saudzīgs?",
+  "story": [
+   {
+    "title": "Asais knābis",
+    "text": "Vārna ēd visu un maitai bieži sāk ar acīm. Tomēr citai vārnai tā acis neaiztiek. Tā vismaz apgalvo sakāmvārds."
+   },
+   {
+    "title": "Romiešu vārna",
+    "text": "Latīniski to 5. gadsimtā pierakstīja Makrobijs. Līdzīgi runā vācieši un krievi, tikai krievu putns ir krauklis."
+   }
+  ],
+  "today": "Tā kurn, kad iestāde pati izmeklē sevi un nekādu pārkāpumu neatrod.",
+  "examples": [
+   "Komisija attaisnoja kolēģi: vārna vārnai acī neknābj.",
+   "No viņiem palīdzību negaidi, vārna vārnai acī neknābj."
+  ],
+  "quiz": {
+   "question": "Kurš putns krievu sakāmvārdā ieņem vārnas vietu?",
+   "choices": [
+    "Krauklis",
+    "Vanags",
+    "Pūce"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "lv-kult-salmus",
+  "expression": "Kult tukšus salmus",
+  "meaning": "Runāt vai strādāt bez jebkāda labuma.",
+  "level": 2,
+  "theme": "farm",
+  "era": "Rijas darbi",
+  "hook": "Ko var izkult no kūļa, kurā vairs nav graudu?",
+  "story": [
+   {
+    "title": "Darbs rijā",
+    "text": "Labību rijā žāvēja un naktīs kūla ar spriguļiem. Graudi izbira, salmi palika pakaišiem un jumtam."
+   },
+   {
+    "title": "Otrā reize",
+    "text": "Kas tos pašus salmus kuļ vēlreiz, tam sviedri līst tāpat, bet klētī nekā nav. Darbs izskatās īsts, tikai rezultāta trūkst."
+   },
+   {
+    "title": "Kaimiņu rijas",
+    "text": "Tukšus salmus kuļ arī vācieši, poļi un krievi. Kur auga rudzi, tur šo ainu saprata bez paskaidrojuma."
+   }
+  ],
+  "today": "Tā var raksturot sapulci, pēc kuras norunā nākamo sapulci.",
+  "examples": [
+   "Divas stundas komisija kūla tukšus salmus.",
+   "Beigsim kult tukšus salmus un pieņemsim lēmumu."
+  ],
+  "quiz": {
+   "question": "Ar ko rijā kūla labību?",
+   "choices": [
+    "Ar izkaptīm",
+    "Ar spriguļiem",
+    "Ar dzirnavakmeņiem"
+   ],
+   "answer": 1
+  }
+ }
+]

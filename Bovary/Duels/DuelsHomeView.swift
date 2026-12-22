@@ -670,7 +670,7 @@ struct DuelsHomeView: View {
                     }
                 }
             VStack(alignment: .leading, spacing: 1) {
-                Text("@\(entry.handle)")
+                Text(atHandle(entry.handle))
                     .font(.jakarta(size: 14, weight: .bold))
                     .foregroundStyle(DS.ink)
                     .lineLimit(1)
@@ -776,7 +776,7 @@ struct DuelsHomeView: View {
         return HStack(spacing: 10) {
             AvatarCircle(avatarId: match.opponent.avatarId, initial: match.opponent.initial, size: 36)
             VStack(alignment: .leading, spacing: 1) {
-                Text("@\(match.opponent.handle) \(match.opponent.flag)")
+                Text("\(atHandle(match.opponent.handle)) \(match.opponent.flag)")
                     .font(.jakarta(size: 14, weight: .bold))
                     .foregroundStyle(DS.ink)
                     .lineLimit(1)

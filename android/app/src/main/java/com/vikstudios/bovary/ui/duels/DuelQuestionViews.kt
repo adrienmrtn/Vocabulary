@@ -61,6 +61,7 @@ import com.vikstudios.bovary.data.duels.DuelOpponent
 import com.vikstudios.bovary.data.duels.DuelQuestion
 import com.vikstudios.bovary.data.duels.DuelQuestionKind
 import com.vikstudios.bovary.data.duels.duelText
+import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCheckBadge
@@ -72,6 +73,7 @@ import com.vikstudios.bovary.ui.duels.kit.dsOptionCard
 import com.vikstudios.bovary.ui.duels.kit.dsPopIn
 import com.vikstudios.bovary.ui.duels.kit.dsShake
 import com.vikstudios.bovary.ui.duels.kit.dsStagger
+import com.vikstudios.bovary.ui.duels.social.atHandle
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 
@@ -159,7 +161,7 @@ private fun OptionButton(state: DuelQuestionState, index: Int, text: String, com
     val outcome = listOfNotNull(
         duelText("duel.game.correct").takeIf { card == DSOptionState.CORRECT },
         duelText("duel.you").takeIf { mine && state.revealed },
-        "@${state.opponent.handle}".takeIf { theirs },
+        atHandle(state.opponent.handle).takeIf { theirs },
     ).joinToString(", ")
     Row(modifier.dsOptionCard(card).clip(RoundedCornerShape(DS.radius))
         .clickable(enabled = card == DSOptionState.IDLE, role = Role.Button, onClick = onClick)
@@ -173,7 +175,7 @@ private fun OptionButton(state: DuelQuestionState, index: Int, text: String, com
         if (theirs) {
             Row(Modifier.dsPopIn().clearAndSetSemantics {}, Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
                 if (!compact && !mine) {
-                    Text("@${state.opponent.handle}", style = sans(12, FontWeight.Bold), color = tag, maxLines = 1,
+                    Text(atHandle(state.opponent.handle), style = sans(12, FontWeight.Bold), color = tag, maxLines = 1,
                         overflow = TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 90.dp))
                 }
                 DuelAvatar(state.opponent.avatarId, state.opponent.initial, size = 26.dp, ring = DuelPalette.saffron, ringWidth = 2.dp)
@@ -235,7 +237,7 @@ fun DuelSliderAnswer(state: DuelQuestionState, onSlide: (Double) -> Unit, onNudg
             }
         } else {
             DSPrimaryButton(duelText(if (state.locked) "duel.game.locked" else "duel.game.lock"),
-                fill = if (state.locked) DS.accentTint else DS.accent,
+                fill = if (state.locked) DS.accentTint else DS.accent, edge = if (state.locked) DS.hairline else Palette.blueDark,
                 foreground = if (state.locked) DS.inkSecondary else Color.White, enabled = !state.locked, onClick = onLock)
         }
     }

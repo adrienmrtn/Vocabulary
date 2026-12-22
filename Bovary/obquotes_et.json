@@ -1,0 +1,52 @@
+{
+ "manifesto": [
+  {
+   "id": "peterson",
+   "author": "Kristjan Jaak Peterson",
+   "text": "Kas siis selle maa keel laulutuules ei või taevani tõustes üles igavikku omale otsida?",
+   "source": "Kuu, 1818"
+  },
+  {
+   "id": "kreutzwald",
+   "author": "Friedrich Reinhold Kreutzwald",
+   "text": "Laena mulle kannelt, Vanemuine! Kaunis lugu mõlgub meeles.",
+   "source": "Kalevipoeg, 1857"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludwig Wittgenstein",
+   "text": "Minu keele piirid tähendavad minu maailma piire.",
+   "source": "Tractatus, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Mark Twain",
+   "text": "Peaaegu õige sõna ja õige sõna vahe on nagu jaaniussi ja välgu vahe.",
+   "source": "Kiri, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "kafka",
+   "author": "Franz Kafka",
+   "text": "Raamat peab olema kirves meie sees jäätunud mere jaoks.",
+   "source": "Kiri, 1904",
+   "portrait": "portrait_kafka"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Mõtlen, järelikult olen olemas.",
+   "author": "René Descartes · 1637",
+   "explain": "Descartes kahtleb kõiges, isegi oma kehas. Üks asi jääb püsima: kahtlus ise tõestab, et keegi mõtleb."
+  },
+  {
+   "text": "Olla või mitte olla, selles on küsimus.",
+   "author": "William Shakespeare · 1603"
+  },
+  {
+   "text": "Tulin, nägin, võitsin.",
+   "author": "Julius Caesar · 47 eKr"
+  }
+ ]
+}

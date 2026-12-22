@@ -365,7 +365,7 @@ internal fun DictionaryPage(next: () -> Unit) {
     }
 }
 
-/** Duels in the onboarding: a podium, a medal and a flame, and Bovary as referee. */
+/** Duels in the onboarding: a cup, a crown and a flame, and Bovary as referee. */
 @Composable
 internal fun FriendsDuelPage(next: () -> Unit) {
     OnboardingPage(cta = "Continue", next = next) {
@@ -373,10 +373,10 @@ internal fun FriendsDuelPage(next: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(18.dp)) {
             Box(Modifier.widthIn(max = 300.dp).fillMaxWidth().height(220.dp).clearAndSetSemantics {},
                 contentAlignment = Alignment.Center) {
-                FitImage("iso_podium", Modifier.pop(0.05).size(220.dp))
-                FitImage("iso_medal_promotion", Modifier.align(Alignment.CenterStart).offset(y = (-40).dp).rotate(-10f)
+                FitImage("obj_trophy", Modifier.pop(0.05).size(220.dp))
+                FitImage("bonus_crown", Modifier.align(Alignment.CenterStart).offset(y = (-40).dp).rotate(-10f)
                     .pop(0.35).size(70.dp))
-                FitImage("iso_flame", Modifier.align(Alignment.CenterEnd).offset(y = (-40).dp).rotate(8f).pop(0.5).size(64.dp))
+                FitImage("obj_flame", Modifier.align(Alignment.CenterEnd).offset(y = (-40).dp).rotate(8f).pop(0.5).size(64.dp))
             }
             Row(Modifier.rise(0.15).clearAndSetSemantics {}, verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)) {

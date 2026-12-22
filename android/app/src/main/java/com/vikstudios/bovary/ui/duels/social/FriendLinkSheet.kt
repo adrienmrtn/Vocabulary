@@ -61,7 +61,7 @@ fun FriendLinkSheet(handle: String) {
         if (feedback?.success == true) {
             DSPrimaryButton(duelText("common.close"), Modifier.padding(top = 8.dp)) { Nav.dismiss(Sheet.FriendLink(handle)) }
         } else {
-            ActionButton(duelText("friends.request.send"), Modifier.padding(top = 8.dp), busy = sending) {
+            DSPrimaryButton(duelText("friends.request.send"), Modifier.padding(top = 8.dp), busy = sending) {
                 sending = true
                 scope.launch {
                     val result = requestFriend(handle)

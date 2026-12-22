@@ -270,7 +270,7 @@ struct FriendQRScannerSheet: View {
             case .sending(let handle):
                 VStack(spacing: 14) {
                     ProgressView().tint(DS.accent)
-                    Text("@\(handle)")
+                    Text(atHandle(handle))
                         .font(DS.title(.title3, .heavy))
                         .foregroundStyle(DS.ink)
                 }
@@ -296,7 +296,7 @@ struct FriendQRScannerSheet: View {
                     .foregroundStyle(DS.danger)
                     .dsPopIn()
             }
-            Text("@\(handle)")
+            Text(atHandle(handle))
                 .font(DS.title(.title3, .heavy))
                 .foregroundStyle(DS.ink)
                 .lineLimit(1)

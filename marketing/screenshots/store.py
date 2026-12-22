@@ -1,4 +1,4 @@
-"""The App Store screenshots in the app's picture-led look: seven pages per
+"""The App Store screenshots in the app's picture-led look: eight pages per
 language, written to marketing/screenshots/out/<code>/ for render.js, which
 saves them as PNG (430 x 932 at 3x: 1290 x 2796).
 
@@ -7,8 +7,9 @@ saves them as PNG (430 x 932 at 3x: 1290 x 2796).
   3 speeches  Martin Luther King, and two of the speeches the app teaches
   4 lesson    a lesson being read
   5 practice  the quick quiz
-  6 streak    the statistics
-  7 widget    the word of the day on the Home Screen
+  6 duel      two players facing each other
+  7 streak    the statistics
+  8 widget    the word of the day on the Home Screen
 
 Where the texts come from:
 - the lessons shown are the language's own (Bovary/lessons_<code>.json), with
@@ -24,8 +25,7 @@ Where the texts come from:
     python3 marketing/screenshots/store.py --play   the Google Play set
 
 The Google Play set (play.py widens it to what Google Play accepts) leaves out
-what the Android app does not have: the widget page, and the level and the
-medals on the statistics.
+what the Android app does not have: the widget page.
 """
 import html
 import json
@@ -78,6 +78,7 @@ p {{ margin: 0 }}
 .sky i {{ position: absolute; border-radius: 50%; background: {PINK} }}
 .sky h1 {{ position: absolute; inset-inline-start: 24px; top: 84px; color: #fff }}
 .head {{ word-break: keep-all; overflow-wrap: break-word; position: absolute; left: 26px; right: 26px; top: 64px; z-index: 3; text-align: center; font-size: 43px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em }}
+.head:lang(ja) {{ word-break: auto-phrase; line-break: strict }}
 """
 
 # Shrinks a headline until it holds in its box, then says the page is ready.
@@ -161,10 +162,10 @@ def phone(inner, x=None, top=268, height=709, rot=0, rtl=False):
             f'background: #000"></i>{inner}</div>')
 
 
-def headline(text, code, color=INK, accent=BLUE, limit=190):
+def headline(text, code, color=INK, accent=BLUE, limit=170):
     first, second = text.split("|")
     gap = "<br>" if code in ("ja", "zh-Hans") else " "  # no spaces to break at
-    return (f'<div class="head" dir="{"rtl" if code in RTL else "ltr"}" data-fit="{limit}" style="color: {color}">{e(first)}{gap}'
+    return (f'<div class="head" lang="{code}" dir="{"rtl" if code in RTL else "ltr"}" data-fit="{limit}" style="color: {color}">{e(first)}{gap}'
             f'<span style="color: {accent}">{e(second)}</span></div>')
 
 
@@ -230,7 +231,7 @@ def quiz_screen(v, tr):
 </div><div class="foot"><div class="btn">{e(v["exactly"])}</div></div></div>"""
 
 
-def stats_screen(v, tr, android=False):
+def stats_screen(v, tr):
     days = "".join(
         f'<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px">'
         f'<span style="font-size: 11px; font-weight: 600; color: {MUTED}">{e(v[f"d{i}"])}</span>'
@@ -257,6 +258,29 @@ def stats_screen(v, tr, android=False):
 <div class="card" style="flex: none"><span class="cap" style="font-size: 12px; color: {BLUE}">{e(tr("This week"))}</span>
 <div style="font-size: 24px; font-weight: 700; padding: 2px 0 12px">454 XP</div>
 <div style="display: flex; gap: 10px; align-items: flex-end; height: 100px">{bars}</div></div></div>{tabbar(tr, 4)}</div>"""
+
+
+def duel_screen(v):
+    """The two players facing each other: the sky above, white below."""
+    code = "es" if v["code"] == "es-419" else v["code"]
+    text = {key: row.get(v["code"]) or row.get(code) or row["en"]
+            for key, row in json.loads((APP / "Duels" / "duel_strings.json").read_text()).items()}
+    def player(avatar, name, ground, trophies, color):
+        return (f'<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; color: {color}">'
+                f'<img src="{old.asset(avatar)}" alt="" style="width: 128px; height: 128px; border-radius: 64px; object-fit: cover; '
+                f'border: 5px solid {YELLOW}; background: {ground}">'
+                f'<span dir="ltr" style="font-size: 24px; font-weight: 700">@{name}</span>'
+                f'<span style="display: flex; align-items: center; gap: 6px; font-size: 18px; font-weight: 600">'
+                f'<img src="{old.asset("obj_trophy")}" alt="" style="height: 24px">{trophies}</span></div>')
+    return f"""<div class="scr" style="padding-top: 0">
+<div style="position: relative; flex: none; height: 424px; background: {SKY}; clip-path: path('M0 0H390V396Q190 440 0 392Z')">
+<i style="position: absolute; width: 86px; height: 30px; border-radius: 15px; background: {SKY_LIGHT}; left: 292px; top: 96px"></i>
+<i style="position: absolute; width: 60px; height: 24px; border-radius: 12px; background: {SKY_LIGHT}; left: 24px; top: 250px"></i>
+<div style="padding: 66px 20px 26px; text-align: center; color: #fff; font-size: 26px; font-weight: 700">{e(text["duel.match.found"])}</div>
+{player("char_bovary", "emma", MIST, 1240, "#fff")}</div>
+<div style="position: absolute; left: 153px; top: 372px; width: 84px; height: 84px; border-radius: 42px; background: {YELLOW}; border: 5px solid #fff; box-shadow: 0 5px 0 #D98F00; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700">VS</div>
+<div style="flex: 1; padding-top: 64px">{player("char_austen", "jane", "#F9A8D4", 1265, INK)}</div>
+<div style="text-align: center; font-size: 24px; font-weight: 700; color: {BLUE}; padding: 0 24px 120px">{e(text["duel.friend.ready"])}</div></div>"""
 
 
 def home_screen(v):
@@ -311,7 +335,7 @@ def wall_board(words, t, code):
         f'<div style="position: relative; height: 228px; border-radius: 24px; overflow: hidden; background: {MIST} url({picture(x["cover"])}) center 25%/cover; '
         f'box-shadow: 0 10px 24px rgba(45, 44, 43, .22)"><span class="tag" style="position: absolute; left: 10px; bottom: 10px; background: #fff; '
         f'font-size: 15px; padding: 5px 12px; max-width: 170px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{e(x["title"])}</span></div>'
-        for x in words[:9])
+        for x in [x for x in words if x["cover"]][:9])
     return board(CREAM, f"""{headline(t["s_story"], code)}
 <div dir="ltr" style="position: absolute; left: -88px; top: 300px; width: 606px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; transform: rotate(-8deg); transform-origin: 50% 0">{tiles}</div>""")
 
@@ -321,7 +345,7 @@ def lessons_of(code):
 
 
 def collect(code):
-    """Everything the seven boards show, in one language."""
+    """Everything the boards show, in one language."""
     lang = old.Language(code)
     v = old.collect(lang)
     v["code"] = code
@@ -350,7 +374,9 @@ def boards(code, play=False):
         "lesson": board(MIST, f"""{circle("#fff", 220, 300, 170)}{circle("#fff", 160, -70, 120)}{headline(t["s_lesson"], code)}{phone(lesson_screen(words[0], v, tr), rtl=rtl)}"""),
         "practice": board(CREAM, f"""{circle(MIST, 260, 280, 120)}{circle(MIST, 180, -80, 200)}{headline(t["s_practice"], code, limit=120)}
 {drop("mascot_cheer", 300, 176, 110, 8)}{phone(quiz_screen(v, tr), top=262, rtl=rtl)}"""),
-        "streak": board(MIST, f"""{circle("#fff", 200, -80, 140)}{circle("#fff", 150, 340, 60)}{headline(t["s_streak"], code)}{phone(stats_screen(v, tr, android=play), rtl=rtl)}"""),
+        "duel": board(SKY, f"""{circle(SKY_LIGHT, 200, -90, 520)}{circle(SKY_LIGHT, 170, 340, 610)}{headline(t["s_duel"], code, "#fff", YELLOW)}
+{phone(duel_screen(v), rtl=rtl)}"""),
+        "streak": board(MIST, f"""{circle("#fff", 200, -80, 140)}{circle("#fff", 150, 340, 60)}{headline(t["s_streak"], code)}{phone(stats_screen(v, tr), rtl=rtl)}"""),
         "widget": board(CREAM, f"""{circle(MIST, 240, 280, 130)}{circle(MIST, 170, -70, 190)}{headline(t["s_widget"], code)}{phone(home_screen(v), rtl=rtl)}"""),
     }
     if play:

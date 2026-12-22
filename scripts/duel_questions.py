@@ -47,7 +47,8 @@ CONTENT = ROOT / "Bovary"
 MIGRATIONS = ROOT / "supabase" / "migrations"
 
 LANGS = ["en", "fr", "es", "de", "pt-BR", "pt-PT", "it", "tr", "pl", "ro", "nl", "el", "sv",
-         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "ko", "es-419"]
+         "hu", "cs", "da", "nb", "ru", "hr", "sl", "sk", "ar", "he", "fi", "ja", "zh-Hans", "ko", "es-419",
+         "et", "lv", "lt", "bg"]
 
 SEED_FILE = "20261221130100_duel_seed.sql"
 POOL_PREFIX = "202612211302"  # + two digits per language
@@ -474,7 +475,8 @@ def build(lang):
 # MARK: - The Practice exercises as duel questions
 
 QUOTE_PAIRS = {"fr": ("« ", " »"), "de": ("„", "“"), "ja": ("「", "」"), "pl": ("„", "”"), "cs": ("„", "“"),
-               "sk": ("„", "“"), "sl": ("»", "«"), "hr": ("„", "“"), "hu": ("„", "”"), "ro": ("„", "”"),
+               "sk": ("„", "“"), "sl": ("»", "«"), "hr": ("„", "“"), "et": ("„", "”"), "lv": ("„", "”"), "lt": ("„", "“"), "bg": ("„", "“"),
+               "hu": ("„", "”"), "ro": ("„", "”"),
                "ru": ("«", "»"), "el": ("«", "»"), "es": ("«", "»"), "pt-PT": ("«", "»"), "it": ("«", "»"),
                "nb": ("«", "»"), "da": ("»", "«"), "sv": ("”", "”"), "fi": ("”", "”"), "tr": ("“", "”"),
                "ar": ("«", "»"), "he": ("„", "”")}

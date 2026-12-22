@@ -1,0 +1,53 @@
+{
+ "manifesto": [
+  {
+   "id": "rainis",
+   "author": "Rainis",
+   "text": "Pastāvēs, kas pārvērtīsies.",
+   "source": "Zelta zirgs, 1909"
+  },
+  {
+   "id": "wittgenstein",
+   "author": "Ludvigs Vitgenšteins",
+   "text": "Manas valodas robežas nozīmē manas pasaules robežas.",
+   "source": "Loģiski filozofisks traktāts, 1921",
+   "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "twain",
+   "author": "Marks Tvens",
+   "text": "Starpība starp gandrīz īsto vārdu un īsto vārdu ir tāda pati kā starp jāņtārpiņu un zibeni.",
+   "source": "Vēstule, 1888",
+   "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albērs Kamī",
+   "text": "Nepareizi nosaukt lietas nozīmē vairot pasaules nelaimi.",
+   "source": "1944",
+   "portrait": "portrait_camus"
+  },
+  {
+   "id": "kafka",
+   "author": "Francs Kafka",
+   "text": "Grāmatai jābūt cirvim, kas pārcērt aizsalušo jūru mūsos.",
+   "source": "Vēstule, 1904",
+   "portrait": "portrait_kafka"
+  }
+ ],
+ "quotations": [
+  {
+   "text": "Es domāju, tātad es esmu.",
+   "author": "Renē Dekarts · 1637",
+   "explain": "Dekarts šaubās par visu, pat par savu ķermeni. Viens tomēr paliek: pati šaubīšanās pierāda, ka kāds domā."
+  },
+  {
+   "text": "Būt vai nebūt? Tāds ir jautājums.",
+   "author": "Viljams Šekspīrs · 1603"
+  },
+  {
+   "text": "Atnācu, ieraudzīju, uzvarēju.",
+   "author": "Jūlijs Cēzars · 47. g. p. m. ē."
+  }
+ ]
+}
