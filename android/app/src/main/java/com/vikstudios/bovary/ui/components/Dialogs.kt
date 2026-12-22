@@ -52,14 +52,20 @@ fun WithMenu(
         indication = androidx.compose.material3.ripple(),
         onLongClick = { Haptics.select(); open = true }, onClick = { onClick?.invoke() })) {
         content()
-        DropdownMenu(open, onDismissRequest = { open = false }, containerColor = Color.White) {
-            items.forEach { (title, icon, action) ->
-                DropdownMenuItem(
-                    text = { Text(tr(title), color = if (icon == Icons.Filled.Delete) Palette.bad else Palette.ink) },
-                    leadingIcon = icon?.let { { Icon(it, null, tint = if (it == Icons.Filled.Delete) Palette.bad else Palette.ink) } },
-                    onClick = { open = false; action() },
-                )
-            }
+        ActionMenu(open, items) { open = false }
+    }
+}
+
+/** The menu itself, for a row that opens it from its own long press. */
+@Composable
+fun ActionMenu(open: Boolean, items: List<Triple<String, ImageVector?, () -> Unit>>, onDismiss: () -> Unit) {
+    DropdownMenu(open, onDismissRequest = onDismiss, containerColor = Color.White) {
+        items.forEach { (title, icon, action) ->
+            DropdownMenuItem(
+                text = { Text(tr(title), color = if (icon == Icons.Filled.Delete) Palette.bad else Palette.ink) },
+                leadingIcon = icon?.let { { Icon(it, null, tint = if (it == Icons.Filled.Delete) Palette.bad else Palette.ink) } },
+                onClick = { onDismiss(); action() },
+            )
         }
     }
 }

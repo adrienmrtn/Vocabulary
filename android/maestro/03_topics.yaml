@@ -1,15 +1,15 @@
-# The Topics tab: the free topic, then a locked one (the offer shows).
+# The Explore tab: the free topic, then a locked one (the offer shows).
 appId: com.vikstudios.bovary
 ---
 - launchApp
 - runFlow:
     file: common/wait_for.yaml
     env:
-      TEXT: "Topics"
-- tapOn: "Topics"
+      TEXT: "Explore"
+- tapOn: "Explore"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
-    visible: "Explore topics"
+    visible: "Word stories|Favorites"
     timeout: 5000
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml

@@ -37,7 +37,7 @@ import com.vikstudios.bovary.ui.serif
 fun openTopic(topic: Topic, destination: Screen) {
     if (topic.isLocked(Subscriptions.isPremium)) {
         Haptics.tap()
-        Nav.present(Sheet.Offer(source = "topic"))
+        Nav.present(Sheet.Offer(source = "topic_lock"))
     } else {
         Nav.push(destination)
     }
