@@ -13,7 +13,7 @@ on:
       runner:
         description: "Mac to build on; try the other one when none is free"
         type: choice
-        options: [macos-15, macos-15-intel]
+        options: [macos-15, macos-26, macos-15-intel]
         default: macos-15
 
 jobs:
