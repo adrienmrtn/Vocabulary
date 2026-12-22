@@ -1,0 +1,42 @@
+{
+ "name": "Bovary: õpi uusi sõnu",
+ "subtitle": "Kõned, tsitaadid ja väljendid",
+ "keywords": "sõnavara,eesti keel,haruldased sõnad,ütlused,vanasõnad,etümoloogia,kirjandus,ajalugu,viktoriin,mäng",
+ "promo": "Uus: duellid teiste lugejatega, suured kõned rida-realt lahti seletatud ja igas õppetunnis mõisted, mida saab puudutada.",
+ "play_title": "Bovary: õpi uusi sõnu",
+ "play_short": "Haruldased sõnad, suured kõned, kuulsad tsitaadid: väljendu iga päev paremini.",
+ "intro": "Bovaryga ei pea sa enam sõnu otsima. Paarist minutist päevas piisab, et avastada tabav sõna, suur kõne, kuulus tsitaat või mõne väljendi tõeline lugu, sinu oma keeles.",
+ "bullets_title": "MIDA SA SIIT LEIAD",
+ "bullets": [
+  "Haruldased ja kasulikud sõnad sinu tasemele, koos tähenduse, häälduse, näite ja päritoluga.",
+  "Suured kõned, ümber jutustatud ja lahti seletatud: taust, kõnevõtted ja see, mis edasi sai.",
+  "Kuulsad tsitaadid: kes neid ütles, millal ja mida need tegelikult tähendavad.",
+  "Väljendid, mida kasutad iga päev, ja kust need pärit on.",
+  "Keerulised mõisted on alla joonitud: puuduta mõistet ja näed selgitust, vahel ka pilti või kaarti.",
+  "Duellid sõprade või teiste lugejatega, koos liigade ja nõuannetega, mis aitavad areneda.",
+  "Viktoriinid ja mängud, et loetu meelde jääks."
+ ],
+ "ios_extra": "Päeva sõna sinu ava- ja lukustuskuval, vidinate abil.",
+ "free": "Bovaryt saab iga päev tasuta kasutada, päevase piirangu ulatuses. Bovary Premium avab kõik õppetunnid, sõnad ja mängud ilma piiranguteta.",
+ "ios_sub": "Tellimus pikeneb automaatselt, kui seda ei tühistata vähemalt 24 tundi enne perioodi lõppu. Saad tellimust hallata või selle tühistada igal ajal App Store’i seadetes.",
+ "play_sub": "Saad tellimuse tühistada igal ajal Google Play seadetes.",
+ "terms": "Kasutustingimused",
+ "privacy": "Privaatsuspoliitika",
+ "whats_new": [
+  "Duellid on saanud uue välimuse.",
+  "Igas õppetunnis mõisted, mida puudutada: selgitus, pilt, kaart.",
+  "Rohkem kõnesid, tsitaate ja väljendeid.",
+  "Neli uut keelt: bulgaaria, eesti, läti ja leedu.",
+  "Sujuvam lugemine ja palju väikesi parandusi."
+ ],
+ "screens": {
+  "s_word": "Iga päev üks uus sõna.|Sinu oma kogu eluks.",
+  "s_story": "Igal sõnal on oma lugu.|Piltides jutustatud.",
+  "s_speeches": "Kõned, mis|muutsid ajalugu.",
+  "s_speeches_line": "Loe neid. Mõista neid. Tsiteeri neid.",
+  "s_lesson": "Viis minutit.|Üks sõna, mis jääb meelde.",
+  "s_practice": "Harjuta, kuni|jääb külge.",
+  "s_streak": "Iga päev natuke.|Vaata, kuidas koguneb.",
+  "s_widget": "Õpi ilma|rakendust avamata."
+ }
+}

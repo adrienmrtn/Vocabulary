@@ -17,11 +17,13 @@ COPYRIGHT = "2026 Vik Studios SAS".freeze
 NOTES = <<~TEXT.strip.freeze
   Bovary works without an account. Signing in with Apple or Google is optional (Profile > gear > Settings) and only backs up the member's progress.
 
-  The subscription (Bovary Premium) unlocks nine of the ten topics: in the feed's filters (the three dots on the home page), in the Topics tab and in the games on a topic. Everything else is free. The offer appears at the end of the onboarding. When it is closed, a lower yearly price is offered, and stays available for 24 hours from the crown on the home page.
+  Every day, a member without a subscription reads one free lesson and sees a few words. The subscription (Bovary Premium) removes the daily limit and opens every lesson, topic and game. The offer appears at the end of the onboarding, with a close button. When it is closed, a lower yearly price is offered, and stays available for 24 hours from the crown on the home page.
+
+  Duels: a member plays seven questions against a friend or another reader. When nobody is free, the opponent is played by the app. There is no chat.
 
   To delete all data: Profile > gear > Settings > Delete my data. It erases the data on our servers and on the device, with or without an account.
 
-  Notifications are optional and local: each one shows a word and its definition.
+  Notifications are optional: words of the day at the times the member chooses, a reminder the day before a free trial ends, and news of a duel.
 TEXT
 
 def token

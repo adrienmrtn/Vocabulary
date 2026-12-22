@@ -23,6 +23,14 @@ For _fastlane_ installation instructions, see [Installing _fastlane_](https://do
 
 Upload the screenshots in fastlane/screenshots to App Store Connect
 
+### ios upload_texts
+
+```sh
+[bundle exec] fastlane ios upload_texts
+```
+
+Send every text of the App Store page (fastlane/metadata, written by marketing/listing_build.py); nothing is sent for review
+
 ### ios upload_names
 
 ```sh

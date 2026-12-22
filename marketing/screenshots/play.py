@@ -32,6 +32,7 @@ LOCALES = {
     "hr": "hr", "hu": "hu-HU", "it": "it-IT", "ja": "ja-JP", "nl-NL": "nl-NL",
     "no": "no-NO", "pl": "pl-PL", "pt-BR": "pt-BR", "pt-PT": "pt-PT", "ro": "ro",
     "ru": "ru-RU", "sk": "sk", "sl-SI": "sl", "sv": "sv-SE", "tr": "tr-TR",
+    "es-MX": "es-419", "ko": "ko-KR", "zh-Hans": "zh-CN", "bg": "bg", "et": "et", "lv": "lv", "lt": "lt",
 }
 
 

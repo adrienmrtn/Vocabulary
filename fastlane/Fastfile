@@ -36,7 +36,7 @@ platform :ios do
     # marketing/screenshots/build_data.py) and the regional ones render.js copies.
     languages = %w[
       ar-SA cs da de-DE el en-AU en-CA en-GB en-US es-ES es-MX fi fr-FR he hr hu
-      it ja nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr
+      it ja ko nl-NL no pl pt-BR pt-PT ro ru sk sl-SI sv tr zh-Hans
     ]
 
     # The version to put them on: APP_VERSION, else the app's MARKETING_VERSION
@@ -57,6 +57,26 @@ platform :ios do
       skip_binary_upload: true,
       skip_metadata: true,
       skip_app_version_update: false,
+      submit_for_review: false,
+      run_precheck_before_submit: false,
+      force: true
+    )
+  end
+
+  desc "Send every text of the App Store page (fastlane/metadata, written by marketing/listing_build.py); nothing is sent for review"
+  lane :upload_texts do
+    api_key = asc_api_key
+    project = ["../project.yml", "project.yml"].find { |path| File.exist?(path) }
+    version = ENV["APP_VERSION"].to_s.strip
+    version = File.read(project)[/MARKETING_VERSION: "?([\d.]+)/, 1] if version.empty?
+    UI.user_error!("No app version: set APP_VERSION") if version.to_s.empty?
+    deliver(
+      api_key: api_key,
+      app_version: version,
+      metadata_path: "./fastlane/metadata",
+      skip_binary_upload: true,
+      skip_screenshots: true,
+      skip_metadata: false,
       submit_for_review: false,
       run_precheck_before_submit: false,
       force: true

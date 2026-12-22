@@ -1,0 +1,42 @@
+{
+ "name": "Bovary: aprende palabras",
+ "subtitle": "Discursos y frases célebres",
+ "keywords": "vocabulario,cultura general,citas,expresiones,etimología,literatura,diccionario,oratoria,dichos,quiz",
+ "promo": "Nuevo: duelos contra otros lectores, grandes discursos explicados línea por línea y términos que puedes tocar en cada lección.",
+ "play_title": "Bovary: aprende palabras",
+ "play_short": "Palabras raras, grandes discursos y frases célebres: habla mejor cada día.",
+ "intro": "Con Bovary ya no te van a faltar las palabras. Con unos minutos al día descubres un término preciso, un gran discurso, una frase célebre o la verdadera historia de una expresión, en tu propio idioma.",
+ "bullets_title": "LO QUE VAS A ENCONTRAR",
+ "bullets": [
+  "Palabras poco comunes y útiles, adaptadas a tu nivel, con su significado, pronunciación, ejemplo y origen.",
+  "Grandes discursos, contados y explicados: el contexto, los recursos retóricos y lo que pasó después.",
+  "Frases célebres: quién las dijo, cuándo y qué significan en realidad.",
+  "Las expresiones que usas todos los días y de dónde vienen.",
+  "Los términos difíciles aparecen subrayados: toca uno para ver su definición, a veces con una imagen o un mapa.",
+  "Duelos contra tus amigos u otros lectores, con ligas y consejos para mejorar.",
+  "Cuestionarios y juegos para que lo que lees se te quede grabado."
+ ],
+ "ios_extra": "Tu palabra del día en la pantalla de inicio y en la pantalla bloqueada, con los widgets.",
+ "free": "Puedes usar Bovary gratis todos los días, dentro de un límite diario. Bovary Premium desbloquea todas las lecciones, palabras y juegos, sin límites.",
+ "ios_sub": "La suscripción se renueva automáticamente a menos que se cancele al menos 24 horas antes de que termine el período. Puedes administrarla o cancelarla en cualquier momento en la configuración del App Store.",
+ "play_sub": "Puedes cancelar la suscripción en cualquier momento en la configuración de Google Play.",
+ "terms": "Términos de uso",
+ "privacy": "Política de privacidad",
+ "whats_new": [
+  "Duelos con un nuevo diseño.",
+  "Términos que puedes tocar en cada lección: definición, imagen, mapa.",
+  "Más discursos, frases y expresiones.",
+  "Cuatro idiomas nuevos: búlgaro, estonio, letón y lituano.",
+  "Una lectura más fluida y muchas correcciones menores."
+ ],
+ "screens": {
+  "s_word": "Una palabra nueva al día.|Tuya para siempre.",
+  "s_story": "Cada palabra tiene su historia.|Contada en imágenes.",
+  "s_speeches": "Los discursos que|cambiaron la historia.",
+  "s_speeches_line": "Léelos. Entiéndelos. Cítalos.",
+  "s_lesson": "Cinco minutos.|Una palabra que se te queda.",
+  "s_practice": "Practica hasta|que se te grabe.",
+  "s_streak": "Un poco todos los días.|Mira cómo suma.",
+  "s_widget": "Aprende sin siquiera|abrir la app."
+ }
+}

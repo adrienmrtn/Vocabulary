@@ -1,0 +1,42 @@
+{
+ "name": "Bovary: mokykis naujų žodžių",
+ "subtitle": "Kalbos, citatos, reti žodžiai",
+ "keywords": "žodynas,lietuvių kalba,posakiai,frazeologizmai,etimologija,literatūra,istorija,viktorina,žaidimas",
+ "promo": "Nauja: dvikovos su kitais skaitytojais, didžiosios kalbos, paaiškintos eilutė po eilutės, ir sąvokos, kurias gali paliesti kiekvienoje pamokoje.",
+ "play_title": "Bovary: mokykis naujų žodžių",
+ "play_short": "Reti žodžiai, didžiosios kalbos, garsios citatos: kasdien kalbėk vis geriau.",
+ "intro": "Su Bovary nebereikės ieškoti žodžių. Pakanka kelių minučių per dieną, kad atrastum taiklų žodį, didžią kalbą, garsią citatą ar tikrąją posakio istoriją savo gimtąja kalba.",
+ "bullets_title": "KĄ ČIA RASI",
+ "bullets": [
+  "Reti ir naudingi žodžiai pagal tavo lygį: reikšmė, tarimas, pavyzdys ir kilmė.",
+  "Didžiosios kalbos, papasakotos ir paaiškintos: aplinkybės, retorinės priemonės ir kas nutiko vėliau.",
+  "Garsios citatos: kas jas pasakė, kada ir ką jos iš tiesų reiškia.",
+  "Posakiai, kuriuos vartoji kasdien, ir iš kur jie atsirado.",
+  "Sudėtingos sąvokos pabrauktos: paliesk ir pamatysi paaiškinimą, kartais su paveikslėliu ar žemėlapiu.",
+  "Dvikovos su draugais ar kitais skaitytojais, su lygomis ir patarimais, kaip tobulėti.",
+  "Viktorinos ir žaidimai, kad tai, ką skaitai, įsimintų."
+ ],
+ "ios_extra": "Dienos žodis pradžios ir užrakinimo ekranuose su valdikliais.",
+ "free": "Bovary gali naudotis nemokamai kasdien, neviršijant dienos limito. Bovary Premium atveria visas pamokas, žodžius ir žaidimus be apribojimų.",
+ "ios_sub": "Prenumerata atnaujinama automatiškai, jei neatšaukiama likus bent 24 valandoms iki laikotarpio pabaigos. Ją valdyti ar atšaukti gali bet kada App Store nustatymuose.",
+ "play_sub": "Prenumeratą gali atšaukti bet kada Google Play nustatymuose.",
+ "terms": "Naudojimo sąlygos",
+ "privacy": "Privatumo politika",
+ "whats_new": [
+  "Nauja dvikovų išvaizda.",
+  "Sąvokos, kurias gali paliesti kiekvienoje pamokoje: paaiškinimas, paveikslėlis, žemėlapis.",
+  "Daugiau kalbų, citatų ir posakių.",
+  "Keturios naujos kalbos: bulgarų, estų, latvių ir lietuvių.",
+  "Sklandesnis skaitymas ir daug smulkių pataisymų."
+ ],
+ "screens": {
+  "s_word": "Kasdien naujas žodis.|Tavo visam gyvenimui.",
+  "s_story": "Kiekvienas žodis turi istoriją.|Papasakotą vaizdais.",
+  "s_speeches": "Kalbos, kurios|pakeitė istoriją.",
+  "s_speeches_line": "Skaityk jas. Suprask jas. Cituok jas.",
+  "s_lesson": "Penkios minutės.|Žodis, kurį įsiminsi.",
+  "s_practice": "Kartok, kol|įsimins.",
+  "s_streak": "Kasdien po truputį.|Žiūrėk, kaip kaupiasi.",
+  "s_widget": "Mokykis net|neatidarius programėlės."
+ }
+}

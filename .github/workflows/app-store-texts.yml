@@ -1,0 +1,43 @@
+# Checks the store texts and, when asked, sends the App Store's: name, subtitle,
+# keywords, promotional text, description and release notes of every language.
+# Run it by hand; it never submits anything for review.
+name: App Store texts
+
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: Send the texts to App Store Connect
+        type: boolean
+        default: false
+      version:
+        description: App Store version to put them on (empty for the app's MARKETING_VERSION in project.yml)
+        type: string
+        default: ""
+
+concurrency: app-store-texts
+
+jobs:
+  texts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write the texts again and check their lengths
+        run: |
+          python3 marketing/listing_build.py
+          git diff --exit-code fastlane/metadata
+      - uses: ruby/setup-ruby@v1
+        if: inputs.upload
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Send to App Store Connect
+        if: inputs.upload
+        run: bundle exec fastlane ios upload_texts
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APP_VERSION: ${{ inputs.version }}

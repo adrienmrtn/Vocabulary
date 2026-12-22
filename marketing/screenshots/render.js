@@ -14,6 +14,7 @@ const LOCALES = {
   en: 'en-US', fr: 'fr-FR', es: 'es-ES', it: 'it', de: 'de-DE', 'pt-BR': 'pt-BR', 'pt-PT': 'pt-PT',
   nl: 'nl-NL', sv: 'sv', da: 'da', nb: 'no', fi: 'fi', pl: 'pl', cs: 'cs', sk: 'sk', sl: 'sl-SI',
   hr: 'hr', hu: 'hu', ro: 'ro', el: 'el', ru: 'ru', tr: 'tr', ar: 'ar-SA', he: 'he', ja: 'ja',
+  ko: 'ko', 'zh-Hans': 'zh-Hans', 'es-419': 'es-MX', bg: 'bg', et: 'et', lv: 'lv', lt: 'lt',
 };
 const pages = path.join(__dirname, 'out');
 const out = path.join(__dirname, '..', '..', 'fastlane', 'screenshots');
@@ -29,6 +30,8 @@ const wanted = process.argv.slice(2);
   for (const [code, locale] of Object.entries(LOCALES)) {
     if (wanted.length && !wanted.includes(code)) continue;
     const folder = path.join(pages, code);
+    // Google Play's own languages are only built for its set (store.py --play).
+    if (!fs.existsSync(folder) && ['bg', 'et', 'lv', 'lt'].includes(code)) continue;
     if (!fs.existsSync(folder)) { problems.push(`no pages for ${code}: run build.py first`); continue; }
     fs.rmSync(path.join(out, locale), { recursive: true, force: true });
     fs.mkdirSync(path.join(out, locale), { recursive: true });
@@ -42,7 +45,7 @@ const wanted = process.argv.slice(2);
   }
   await browser.close();
   // Regional App Store languages the app has no catalogue of their own for take the nearest set.
-  const copies = { 'en-AU': 'en-US', 'en-CA': 'en-US', 'en-GB': 'en-US', 'es-MX': 'es-ES' };
+  const copies = { 'en-AU': 'en-US', 'en-CA': 'en-US', 'en-GB': 'en-US' };
   for (const [to, from] of Object.entries(copies)) {
     if (fs.existsSync(path.join(out, from))) {
       fs.rmSync(path.join(out, to), { recursive: true, force: true });

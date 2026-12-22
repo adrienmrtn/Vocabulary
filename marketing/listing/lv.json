@@ -1,0 +1,42 @@
+{
+ "name": "Bovary: mācies jaunus vārdus",
+ "subtitle": "Runas, citāti un reti vārdi",
+ "keywords": "vārdu krājums,latviešu valoda,izteicieni,teicieni,etimoloģija,literatūra,vēsture,viktorīna,spēle",
+ "promo": "Jaunums: dueļi ar citiem lasītājiem, izcilas runas ar skaidrojumu rindu pa rindai un jēdzieni, kuriem pieskarties katrā nodarbībā.",
+ "play_title": "Bovary: mācies jaunus vārdus",
+ "play_short": "Reti vārdi, izcilas runas, slaveni citāti: izsakies labāk, ik dienu pa druskai.",
+ "intro": "Ar Bovary tev vairs nebūs jāmeklē vārdi. Pietiek ar dažām minūtēm dienā, lai atklātu trāpīgu vārdu, izcilu runu, slavenu citātu vai kāda izteiciena patieso stāstu savā valodā.",
+ "bullets_title": "KO TU ŠEIT ATRADĪSI",
+ "bullets": [
+  "Reti un noderīgi vārdi tavam līmenim: nozīme, izruna, piemērs un izcelsme.",
+  "Izcilas runas, izstāstītas un izskaidrotas: konteksts, izteiksmes līdzekļi un tas, kas notika pēc tam.",
+  "Slaveni citāti: kas tos teica, kad un ko tie patiesībā nozīmē.",
+  "Izteicieni, ko lieto ik dienu, un to izcelsme.",
+  "Sarežģīti jēdzieni ir pasvītroti: pieskaries, lai redzētu skaidrojumu, dažreiz ar attēlu vai karti.",
+  "Dueļi ar draugiem vai citiem lasītājiem, ar līgām un padomiem, kā augt.",
+  "Viktorīnas un spēles, lai izlasītais paliktu atmiņā."
+ ],
+ "ios_extra": "Dienas vārds sākuma ekrānā un bloķēšanas ekrānā, izmantojot logrīkus.",
+ "free": "Bovary var lietot bez maksas katru dienu, ievērojot dienas limitu. Bovary Premium atver visas nodarbības, vārdus un spēles bez ierobežojumiem.",
+ "ios_sub": "Abonements tiek atjaunots automātiski, ja vien to neatceļ vismaz 24 stundas pirms perioda beigām. Abonementu vari pārvaldīt vai atcelt jebkurā laikā App Store iestatījumos.",
+ "play_sub": "Abonementu vari atcelt jebkurā laikā Google Play iestatījumos.",
+ "terms": "Lietošanas noteikumi",
+ "privacy": "Privātuma politika",
+ "whats_new": [
+  "Dueļiem ir jauns izskats.",
+  "Jēdzieni, kuriem pieskarties katrā nodarbībā: skaidrojums, attēls, karte.",
+  "Vairāk runu, citātu un izteicienu.",
+  "Četras jaunas valodas: bulgāru, igauņu, latviešu un lietuviešu.",
+  "Raitāka lasīšana un daudz sīku labojumu."
+ ],
+ "screens": {
+  "s_word": "Ik dienu jauns vārds.|Tavs uz mūžu.",
+  "s_story": "Katram vārdam ir stāsts.|Izstāstīts attēlos.",
+  "s_speeches": "Runas, kas|mainīja vēsturi.",
+  "s_speeches_line": "Lasi tās. Izproti tās. Citē tās.",
+  "s_lesson": "Piecas minūtes.|Vārds, kas paliek atmiņā.",
+  "s_practice": "Vingrinies, līdz|iesēžas atmiņā.",
+  "s_streak": "Ik dienu pa druskai.|Skaties, kā krājas.",
+  "s_widget": "Mācies, pat|neatverot lietotni."
+ }
+}

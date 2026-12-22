@@ -39,13 +39,16 @@ APP, ASSETS, OUT, RTL, LOCALES = old.APP, old.ASSETS, old.OUT, old.RTL, old.LOCA
 ART = old.HERE / "art"
 PICTURES = "https://ybufanypeamzxnsqsvzf.supabase.co/storage/v1/object/public/lessons/"
 W, H = 430, 932
-INK, MUTED, BLUE, BLUE_DARK, SKY, SKY_LIGHT = "#2D2C2B", "#5C5753", "#0061EF", "#0045B5", "#0B74E5", "#4D9DF2"
-CREAM, MIST, MIST_LIGHT, YELLOW, PINK = "#F9F4F2", "#DCEBFF", "#EAF2FF", "#FFB000", "#FFD3E4"
+INK, MUTED, BLUE, BLUE_DARK, SKY, SKY_LIGHT = "#2D2C2B", "#5C5753", "#3259AE", "#22408A", "#3A62B8", "#6F8FD6"
+CREAM, MIST, MIST_LIGHT, YELLOW, PINK = "#F9F4F2", "#DEE7F8", "#EEF3FC", "#FFB000", "#FFD3E4"
 FONTS = ("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700"
          "&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600;700"
-         "&family=Noto+Sans+Hebrew:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap")
-SANS = "Figtree, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', 'Noto Sans JP', system-ui, sans-serif"
-QUOTE = "Georgia, 'Times New Roman', 'Noto Sans Arabic', 'Noto Sans Hebrew', 'Noto Sans JP', serif"
+         "&family=Noto+Sans+Hebrew:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700"
+         "&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap")
+SANS = "Figtree, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Hebrew', var(--cjk), system-ui, sans-serif"
+QUOTE = "Georgia, 'Times New Roman', 'Noto Sans Arabic', 'Noto Sans Hebrew', var(--cjk), serif"
+# Chinese, Japanese and Korean share characters: each language draws them its own way.
+CJK = {"ko": "'Noto Sans KR'", "zh-Hans": "'Noto Sans SC'"}
 
 CSS = f"""
 body {{ margin: 0 }}
@@ -74,7 +77,7 @@ p {{ margin: 0 }}
 .sky {{ flex: none; height: 196px; margin-top: -54px; background: {SKY}; position: relative; overflow: hidden; clip-path: path("M0 0H390V170Q190 122 0 180Z") }}
 .sky i {{ position: absolute; border-radius: 50%; background: {PINK} }}
 .sky h1 {{ position: absolute; inset-inline-start: 24px; top: 84px; color: #fff }}
-.head {{ position: absolute; left: 26px; right: 26px; top: 64px; z-index: 3; text-align: center; font-size: 43px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em }}
+.head {{ word-break: keep-all; overflow-wrap: break-word; position: absolute; left: 26px; right: 26px; top: 64px; z-index: 3; text-align: center; font-size: 43px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em }}
 """
 
 # Shrinks a headline until it holds in its box, then says the page is ready.
@@ -123,18 +126,18 @@ TICK = '<path d="M5 12.5l4.5 4.5L19 7.5"></path>'
 CROSS = '<path d="M6 6l12 12M18 6L6 18"></path>'
 HEART = '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path>'
 SHARE = '<path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"></path>'
-TABS = [("tab_words", '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path>'),
-        ("tab_topics", '<rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect>'
-                       '<rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect>'),
-        ("tab_practice", '<path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11.5V16c2 2 10 2 12 0v-4.5"></path>'),
-        ("tab_stats", '<path d="M6 20v-6M12 20V5M18 20v-9"></path>'),
-        ("tab_profile", '<circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path>')]
+TABS = [("Words", '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path>'),
+        ("Explore", '<rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect>'
+                    '<rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect>'),
+        ("Practice", '<path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11.5V16c2 2 10 2 12 0v-4.5"></path>'),
+        ("Duels", '<path d="M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M7 6H4c0 3 1 5 3.5 5M17 6h3c0 3-1 5-3.5 5M12 14v5M8 20h8"></path>'),
+        ("Profile", '<circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path>')]
 
 
-def tabbar(v, selected):
+def tabbar(tr, selected):
     return '<div class="tabbar">' + "".join(
         f'<div class="{"on" if i == selected else ""}">{icon(path, INK if i == selected else "#6B6661", 22, 2.4 if i == selected else 2)}'
-        f'{e(v[key])}</div>' for i, (key, path) in enumerate(TABS)) + "</div>"
+        f'{e(tr(key))}</div>' for i, (key, path) in enumerate(TABS)) + "</div>"
 
 
 def progress(share):
@@ -160,7 +163,7 @@ def phone(inner, x=None, top=268, height=709, rot=0, rtl=False):
 
 def headline(text, code, color=INK, accent=BLUE, limit=190):
     first, second = text.split("|")
-    gap = "<br>" if code == "ja" else " "  # Japanese has no spaces to break at
+    gap = "<br>" if code in ("ja", "zh-Hans") else " "  # no spaces to break at
     return (f'<div class="head" dir="{"rtl" if code in RTL else "ltr"}" data-fit="{limit}" style="color: {color}">{e(first)}{gap}'
             f'<span style="color: {accent}">{e(second)}</span></div>')
 
@@ -176,8 +179,8 @@ def title_size(word, big=46):
 # The screens.
 
 def feed_screen(lesson, v, tr):
-    tag = old.upper(tr("Word"), v["code"])
-    said = f'<div style="font-size: 15px; color: {MUTED}; padding-top: 2px">/{e(lesson["pronunciation"])}/</div>' \
+    tag = old.upper(tr("Word of the day"), v["code"])
+    said = f'<div style="font-size: 15px; color: {MUTED}; padding-top: 2px">/{e(lesson["pronunciation"].strip("/ "))}/</div>' \
         if lesson.get("pronunciation") else ""
     round_button = lambda path, y: (
         f'<span style="position: absolute; inset-inline-end: 16px; top: {y}px; width: 46px; height: 46px; border-radius: 23px; '
@@ -185,15 +188,15 @@ def feed_screen(lesson, v, tr):
         f'{icon(path, INK, 20, 2.2)}</span>')
     return f"""<div class="scr" style="padding-top: 0">
 <div style="position: relative; flex: none; height: 372px">
-<img src="{picture(lesson["cover"])}" alt="" style="width: 390px; height: 372px; object-fit: cover; object-position: center 25%; clip-path: path('M0 0H390V346Q190 298 0 356Z')">
+<img src="{picture(lesson["cover"])}" alt="" style="width: 390px; height: 372px; object-fit: cover; object-position: center 12%; clip-path: path('M0 0H390V346Q190 298 0 356Z')">
 {round_button(HEART, 236)}{round_button(SHARE, 292)}</div>
 <div class="body" style="padding-top: 0; gap: 8px">
 <span class="tag" style="letter-spacing: .06em; font-size: 12px">{e(tag)}</span>
-<div><div style="font-size: 15px; color: {MUTED}">{e(lesson["hand"])}</div>
+<div>
 <h1 style="font-size: {title_size(lesson["title"])}px; line-height: 1.1">{e(lesson["title"])}</h1>{said}</div>
 <p style="font-size: 16px; line-height: 1.45">{rich(lesson["hook"])}</p></div>
-<div class="foot" style="padding-bottom: 14px"><div class="btn">{e(tr("Start"))}</div></div>
-{tabbar(v, 0)}</div>"""
+<div class="foot" style="padding-bottom: 14px"><div class="btn">{e(tr("Discover its story"))}</div></div>
+{tabbar(tr, 0)}</div>"""
 
 
 def lesson_screen(lesson, v, tr):
@@ -203,9 +206,9 @@ def lesson_screen(lesson, v, tr):
     texts = [s["text"] for s in steps[at + 1:] if s["type"] == "text"][:4]
     return f"""<div class="scr">{progress(.45)}
 <div class="body" style="gap: 16px">
-<img src="{picture(lesson["cover"])}" alt="" style="display: block; width: 100%; height: 150px; flex: none; object-fit: cover; object-position: center 25%; border-radius: 24px">
+<img src="{picture(lesson["cover"])}" alt="" style="display: block; width: 100%; height: 150px; flex: none; object-fit: cover; object-position: center 12%; border-radius: 24px">
 <div style="background: {MIST_LIGHT}; border-radius: 24px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; flex: none">
-<span class="cap" style="font-size: 11px; color: #0050C8">{e(word.get("kicker", ""))}</span>
+<span class="cap" style="font-size: 11px; color: #22408A">{e(word.get("kicker", ""))}</span>
 <span style="font-size: {title_size(word["word"], 42)}px; font-weight: 600; line-height: 1.15; color: {BLUE_DARK}">{e(word["word"])}</span>
 <span style="font-size: 14px; color: {MUTED}">{e(word.get("meta", ""))}</span></div>
 {"".join(f'<p style="font-size: 17px; line-height: 1.5">{rich(t)}</p>' for t in texts)}</div>
@@ -229,40 +232,31 @@ def quiz_screen(v, tr):
 
 def stats_screen(v, tr, android=False):
     days = "".join(
-        f'<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px">'
+        f'<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px">'
+        f'<span style="font-size: 11px; font-weight: 600; color: {MUTED}">{e(v[f"d{i}"])}</span>'
         f'<span style="width: 30px; height: 30px; border-radius: 15px; display: flex; align-items: center; justify-content: center; '
-        + (f'background: {YELLOW}">{icon(TICK, INK, 14, 3)}' if i <= 5 else 'background: #fff; box-shadow: inset 0 0 0 2px #E4DAD4">')
-        + f'</span><span style="font-size: 11px; font-weight: 600; color: {MUTED}">{e(v[f"d{i}"])}</span></div>' for i in range(1, 8))
-    count = lambda number, label, name: (
-        f'<div style="border-radius: 18px; background: {CREAM}; overflow: hidden"><img src="{old.asset(name)}" alt="" '
-        f'style="display: block; width: 100%; height: 60px; object-fit: cover"><div style="padding: 8px 12px 10px">'
-        f'<div style="font-size: 24px; font-weight: 700; line-height: 1.1">{number}</div>'
-        f'<div style="font-size: 13px; color: {MUTED}; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{e(label)}</div></div></div>')
-    medal = lambda label, name: (
-        f'<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">'
-        f'<img src="{old.asset(name)}" alt="" style="width: 58px; height: 58px; border-radius: 16px; object-fit: cover">'
-        f'<span style="font-size: 11px; font-weight: 500">{e(label)}</span></div>')
-    test = (f'''<div class="card" style="display: flex; align-items: center; gap: 14px; flex: none">
-<img src="{old.asset("iso_perfection")}" alt="" style="width: 64px; height: 64px; border-radius: 18px; object-fit: cover">
-<div style="flex: 1"><div style="font-size: 20px; font-weight: 600; line-height: 1.2">{e(tr("Take a test"))}</div>
-<div style="font-size: 14px; color: {MUTED}; padding-top: 2px">{e(tr("Ten questions, a mix of all games"))}</div></div></div>''')
-    # Levels and medals are not in the Android app: its statistics offer a test.
-    extra = test if android else f"""<div class="card" style="display: flex; align-items: center; gap: 14px; flex: none"><div style="flex: 1"><span class="cap" style="font-size: 11px; color: #0050C8">{e(v["tier_line"])}</span>
-<div style="font-size: 26px; font-weight: 600; line-height: 1.2">{e(v["tier_name"])}</div></div>
-<img src="{old.asset("iso_tier_lamp")}" alt="" style="width: 76px; height: 76px; border-radius: 20px; object-fit: cover"></div>
-<div class="card" style="flex: none"><div style="font-size: 18px; font-weight: 600; padding-bottom: 12px">{e(v["medals"])}</div>
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px">{medal(v["m1"], "iso_medal_first_word")}{medal(v["m2"], "iso_medal_streak_7")}{medal(v["m4"], "iso_medal_words_100")}</div></div>"""
+        f'background: {BLUE}">{icon(TICK, "#fff", 14, 3)}</span></div>' for i in range(1, 8))
+    figure = lambda value, label, name: (
+        f'<div style="border-radius: 18px; background: {CREAM}; padding: 12px 10px; display: flex; align-items: center; gap: 10px; min-width: 0">'
+        f'<span style="width: 44px; height: 44px; flex: none; border-radius: 22px; background: {MIST}; display: flex; align-items: center; '
+        f'justify-content: center"><img src="{old.asset(name)}" alt="" style="width: 34px; height: 34px; object-fit: contain"></span>'
+        f'<span style="min-width: 0"><b style="display: block; font-size: 20px; line-height: 1.1">{e(str(value))}</b>'
+        f'<span style="display: block; font-size: 12px; line-height: 1.2; padding-top: 2px">{e(tr(label))}</span></span></div>')
+    figures = [(tr("%@ min", 312), "Time learning", "obj_lorgnette"), (1840, "XP earned", "bonus_boost"), (96, "Words learned", "obj_openbook"),
+               (31, "Lessons read", "obj_book"), (42, "Words anchored", "obj_idea"), (12, "Goals reached", "bonus_trophy")]
+    week = [46, 62, 38, 80, 58, 96, 74]
+    bars = "".join(f'<div style="flex: 1; height: {h}px; border-radius: 6px; background: {BLUE if i == 6 else "#BFCDEB"}"></div>'
+                   for i, h in enumerate(week))
     return f"""<div class="scr">
-<div class="sky"><i style="width: 70px; height: 26px; border-radius: 13px; background: {SKY_LIGHT}; left: 250px; top: 62px"></i>
-<i style="width: 120px; height: 120px; left: -30px; top: 132px"></i><i style="width: 110px; height: 110px; left: 290px; top: 138px"></i>
-<h1>{e(v["tab_stats"])}</h1></div>
-<div class="body" style="padding-top: 0; gap: 14px">
-<div class="card" style="display: flex; flex-direction: column; gap: 12px; flex: none">
-<div style="display: flex; align-items: center; gap: 14px"><img src="{old.asset("iso_flame")}" alt="" style="width: 64px; height: 64px; border-radius: 18px; object-fit: cover">
-<div><span class="cap" style="color: #C24E00">{e(v["streak_tag"])}</span><div style="font-size: 34px; font-weight: 700; line-height: 1.1">{e(v["streak_days"])}</div></div></div>
+<div class="body" style="gap: 12px; padding: 18px 18px 0"><h1 style="font-size: 26px; padding: 0 4px 4px">{e(tr("Statistics"))}</h1>
+<div class="card" style="display: flex; flex-direction: column; gap: 16px; flex: none">
+<div style="display: flex; align-items: center; gap: 14px"><img src="{old.asset("obj_flame")}" alt="" style="width: 58px; height: 64px; object-fit: contain">
+<div><span class="cap" style="color: #C24E00">{e(tr("Your streak"))}</span><div style="font-size: 34px; font-weight: 700; line-height: 1.1">{e(v["streak_days"])}</div></div></div>
 <div style="display: flex">{days}</div></div>
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; flex: none">{count(248, v["read"], "iso_literature")}{count(31, v["favorited"], "iso_favorites")}{count(17, v["saved"], "iso_collections")}</div>
-{extra}</div>{tabbar(v, 3)}</div>"""
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; flex: none">{"".join(figure(*f) for f in figures[1:5])}{figure(*figures[0])}{figure(*figures[5])}</div>
+<div class="card" style="flex: none"><span class="cap" style="font-size: 12px; color: {BLUE}">{e(tr("This week"))}</span>
+<div style="font-size: 24px; font-weight: 700; padding: 2px 0 12px">454 XP</div>
+<div style="display: flex; gap: 10px; align-items: flex-end; height: 100px">{bars}</div></div></div>{tabbar(tr, 4)}</div>"""
 
 
 def home_screen(v):
@@ -293,7 +287,7 @@ def speeches_board(lessons, t, code, rtl):
     def card(lesson_id, cut):
         lesson = by_id[lesson_id]
         return (f'<div dir="{"rtl" if rtl else "ltr"}" style="display: flex; gap: 12px; align-items: center; background: #fff; border-radius: 22px; '
-                f'padding: 12px 16px 12px 12px; box-shadow: 0 8px 18px rgba(0, 69, 181, .14)">'
+                f'padding: 12px 16px 12px 12px; box-shadow: 0 8px 18px rgba(34, 64, 138, .18)">'
                 f'<span style="width: 58px; height: 58px; border-radius: 18px; flex: none; background: {MIST}; overflow: hidden; display: flex; '
                 f'align-items: flex-end; justify-content: center"><img src="{old.asset(cut)}" alt="" style="height: 62px"></span>'
                 f'<span style="display: flex; flex-direction: column; gap: 3px; min-width: 0">'
@@ -307,7 +301,7 @@ def speeches_board(lessons, t, code, rtl):
 <img src="{old.asset("cut_king")}" alt="" style="position: absolute; left: 50%; margin-left: -150px; top: 262px; height: 400px; {sticker}">
 <div dir="ltr" style="position: absolute; z-index: 5; left: 226px; top: 262px; transform: rotate(5deg); background: #fff; border-radius: 20px; padding: 10px 16px; font-family: {QUOTE}; font-style: italic; font-size: 21px; box-shadow: 0 8px 18px rgba(0, 0, 0, .18)">“I have a dream.”</div>
 <span dir="ltr" class="tag" style="position: absolute; z-index: 6; left: 36px; top: 604px; font-size: 14px; padding: 5px 12px">Martin Luther King · 1963</span>
-<div style="position: absolute; left: 0; right: 0; top: 650px; bottom: 0; background: linear-gradient(rgba(11, 116, 229, 0), {SKY} 70%); z-index: 6"></div>
+<div style="position: absolute; left: 0; right: 0; top: 650px; bottom: 0; background: linear-gradient(rgba(58, 98, 184, 0), {SKY} 70%); z-index: 6"></div>
 <div style="position: absolute; left: 22px; right: 22px; top: 668px; display: flex; flex-direction: column; gap: 10px; z-index: 7">{card("lincoln-gettysburg", "cut_lincoln")}{card("truth-akron", "cut_truth")}</div>
 <div dir="{"rtl" if rtl else "ltr"}" data-fit="44" style="position: absolute; left: 20px; right: 20px; top: 876px; text-align: center; z-index: 8; color: #fff; font-size: 17px; font-weight: 600; line-height: 1.25">{e(t["s_speeches_line"])}</div>""")
 
@@ -371,7 +365,7 @@ def page(code, body, width=W, height=H):
 <head>
 <meta charset="utf-8">
 <link rel="stylesheet" href="{html.escape(FONTS)}">
-<style>{CSS}</style>
+<style>:root {{ --cjk: {CJK.get(code, "'Noto Sans JP'")} }}{CSS}</style>
 </head>
 <body>
 <div id="shot" style="width: {width}px; height: {height}px; position: relative; overflow: hidden">
@@ -385,7 +379,9 @@ def page(code, body, width=W, height=H):
 
 def main():
     play = "--play" in sys.argv
-    for code in [a for a in sys.argv[1:] if a != "--play"] or list(LOCALES):
+    # The App Store has no page in the languages of PLAY_ONLY.
+    every = [c for c in LOCALES if play or c not in old.PLAY_ONLY]
+    for code in [a for a in sys.argv[1:] if a != "--play"] or every:
         folder = OUT / code
         shutil.rmtree(folder, ignore_errors=True)
         folder.mkdir(parents=True)

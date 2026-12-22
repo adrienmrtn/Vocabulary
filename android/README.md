@@ -48,7 +48,7 @@ Actions → **Android release** → Run workflow. It runs the tests, builds the
 signed bundle with R8, keeps it as an artifact and sends it to the **internal**
 track with fastlane supply (`fastlane android internal`). Choose `draft` while
 the app has never been published. Tick "metadata" to also send the store texts
-from `fastlane/metadata/android`, written by `tools/play_metadata.py`.
+from `fastlane/metadata/android`, written by `marketing/listing_build.py` (texts in `marketing/listing`).
 
 Google Play requires the very first bundle of a new app to be uploaded by hand
 in Play Console; the workflow takes over from the second one.

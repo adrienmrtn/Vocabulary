@@ -39,8 +39,11 @@ LOCALES = {
     "pt-BR": "pt-BR", "pt-PT": "pt-PT", "nl": "nl-NL", "sv": "sv", "da": "da",
     "nb": "no", "fi": "fi", "pl": "pl", "cs": "cs", "sk": "sk", "sl": "sl-SI",
     "hr": "hr", "hu": "hu", "ro": "ro", "el": "el", "ru": "ru", "tr": "tr",
-    "ar": "ar-SA", "he": "he", "ja": "ja",
+    "ar": "ar-SA", "he": "he", "ja": "ja", "ko": "ko", "zh-Hans": "zh-Hans", "es-419": "es-MX",
+    # Google Play only: the App Store has no page in these languages.
+    "bg": "bg", "et": "et", "lv": "lv", "lt": "lt",
 }
+PLAY_ONLY = {"bg", "et", "lv", "lt"}
 RTL = {"ar", "he"}
 
 # The screenshots, in their App Store order.
@@ -76,6 +79,13 @@ NAMES = {
     "ar": "ليلى يوسف مريم سامي عمر نور آدم",
     "he": "נועה איתי מאיה אלכס יונתן תמר אריאל",
     "ja": "さくら 蓮 結衣 葵 陽翔 美咲 大和",
+    "ko": "서연 민준 지우 하늘 도윤 수아 지호",
+    "zh-Hans": "雨桐 浩宇 欣怡 子涵 梓轩 诗涵 宇航",
+    "es-419": "Valentina Santiago Camila Álex Mateo Lucía Diego",
+    "bg": "Мария Георги Елена Алекс Никола София Димитър",
+    "et": "Mia Rasmus Liisa Alex Oskar Eliise Kaspar",
+    "lv": "Anna Roberts Elza Alekss Gustavs Marta Jānis",
+    "lt": "Emilija Lukas Austėja Aleksas Jonas Gabija Matas",
 }
 
 # English keeps the words of the screenshots drawn by hand for it.
@@ -149,7 +159,9 @@ class Language:
 
     def tr(self, key, *values):
         text = self.strings.get(key, key)
-        for value in values:
+        # A translation may name the values in another order: %1$@, %2$@.
+        for number, value in enumerate(values, 1):
+            text = re.sub(rf"%{number}\$(?:@|lld)", str(value), text)
             text = text.replace("%@", str(value), 1)
         return text
 
