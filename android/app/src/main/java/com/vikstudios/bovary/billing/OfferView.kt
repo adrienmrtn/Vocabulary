@@ -306,7 +306,7 @@ private fun Pitch(pitch: String, trialDays: Int?, modifier: Modifier) {
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy((-12).dp)) {
             listOf("iso_debate", "obj_bubble", "iso_medal_expression").forEachIndexed { index, art ->
-                Box(Modifier.pop(0.05 + index * 0.08).size(74.dp).clip(CircleShape).background(Palette.mist)
+                Box(Modifier.pop(0.05 + index * 0.08).size(74.dp).clip(CircleShape).background(Palette.mint)
                     .border(4.dp, Color.White, CircleShape), contentAlignment = Alignment.Center) {
                     FitImage(art, Modifier.size(48.dp))
                 }

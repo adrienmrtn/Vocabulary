@@ -195,7 +195,7 @@ private fun TaughtRow(art: String, title: String, on: Boolean) {
     Row(Modifier.fillMaxWidth().graphicsLayer {
         alpha = 0.35f + 0.65f * level.coerceIn(0f, 1f)
         translationX = 18.dp.toPx() * (1 - level) * (if (rtl) -1 else 1)
-    }.clip(shape).background(if (on) Palette.mist else Color.White)
+    }.clip(shape).background(if (on) Palette.mint else Color.White)
         .border(1.5.dp, if (on) Color.Transparent else Palette.line, shape)
         .padding(horizontal = 16.dp, vertical = 10.dp).semantics(mergeDescendants = true) {},
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {

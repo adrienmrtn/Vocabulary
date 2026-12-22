@@ -184,7 +184,8 @@ private fun GiftHeading(days: Int) {
 private fun GiftContents() {
     val shape = RoundedCornerShape(24.dp)
     Row(Modifier.fillMaxWidth().softShadow(14.dp, shape, 0.1f).background(Color.White, shape)
-        .padding(horizontal = 14.dp, vertical = 16.dp).semantics(mergeDescendants = true) {}) {
+        .padding(horizontal = 14.dp, vertical = 16.dp).semantics(mergeDescendants = true) {},
+        horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         gifts.forEach { (art, title) ->
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(6.dp)) {

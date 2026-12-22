@@ -235,8 +235,10 @@ private fun SourceTile(option: String, on: Boolean, modifier: Modifier, onClick:
                 }
             }
             Box(Modifier.heightIn(min = 38.dp), contentAlignment = Alignment.TopCenter) {
-                FitText(tr(option), sans(13, FontWeight.SemiBold), if (on) Palette.deepTeal else Palette.ink,
-                    smallest = 0.8f, maxLines = 2, textAlign = TextAlign.Center)
+                // Two lines only where there is a space to break at.
+                val name = tr(option)
+                FitText(name, sans(13, FontWeight.SemiBold), if (on) Palette.deepTeal else Palette.ink, smallest = 0.6f,
+                    maxLines = if (' ' in name) 2 else 1, textAlign = TextAlign.Center)
             }
         }
         Tick(on, 20.dp, Modifier.align(Alignment.TopEnd).padding(6.dp))

@@ -349,7 +349,7 @@ internal fun WordTestRankingPage(next: () -> Unit) {
                 color = Palette.ink, textAlign = TextAlign.Center, modifier = Modifier.reveal(shown))
             Row(Modifier.reveal(shown).fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Palette.blueTint).padding(14.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                FitImage("iso_trophy", Modifier.size(40.dp), ground = Palette.blueTint)
+                FitImage("iso_trophy", Modifier.size(40.dp))
                 Text(tr("Learn new words every day to join the top 10%!"), style = sans(17, FontWeight.Bold),
                     color = Palette.brandBlue, modifier = Modifier.weight(1f))
             }

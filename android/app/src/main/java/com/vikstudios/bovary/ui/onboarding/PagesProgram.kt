@@ -163,7 +163,7 @@ internal fun LoadingPage(next: () -> Unit) {
         }
         Column(Modifier.padding(top = 24.dp).padding(horizontal = 6.dp).fillMaxWidth()) {
             steps.forEachIndexed { index, (step, icon) ->
-                Row(Modifier.heightIn(min = 42.dp), verticalAlignment = Alignment.CenterVertically,
+                Row(Modifier.heightIn(min = 42.dp).padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     StepMark(index, done, progress)
                     FitImage(icon, Modifier.size(28.dp).graphicsLayer { alpha = if (index <= done) 1f else 0.35f })

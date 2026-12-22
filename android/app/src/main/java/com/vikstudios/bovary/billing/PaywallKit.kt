@@ -151,7 +151,7 @@ fun SecuredLine(modifier: Modifier = Modifier) {
     }
 }
 
-/** The mist band the button of an offer sits on: it reaches 12 dp past the page's margins. */
+/** The pale blue band the button of an offer sits on: it reaches 12 dp past the page's margins. */
 @Composable
 fun OfferBand(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Box(modifier.layout { measurable, constraints ->
@@ -159,7 +159,7 @@ fun OfferBand(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
         val placeable = measurable.measure(constraints.copy(maxWidth = constraints.maxWidth + extra * 2,
             minWidth = constraints.minWidth + extra * 2))
         layout(placeable.width - extra * 2, placeable.height) { placeable.place(-extra, 0) }
-    }.background(Palette.mist, RoundedCornerShape(24.dp)).padding(horizontal = 16.dp, vertical = 14.dp)) {
+    }.background(Palette.mint, RoundedCornerShape(24.dp)).padding(horizontal = 16.dp, vertical = 14.dp)) {
         content()
     }
 }
@@ -203,7 +203,7 @@ fun RowScope.OfferLink(title: String, onClick: () -> Unit) {
         contentAlignment = Alignment.Center,
     ) {
         BasicText(tr(title), style = sans(13).copy(color = Palette.muted, textAlign = TextAlign.Center), maxLines = 1,
-            autoSize = TextAutoSize.StepBased(minFontSize = 10.sp, maxFontSize = 13.sp))
+            autoSize = TextAutoSize.StepBased(minFontSize = 8.sp, maxFontSize = 13.sp))
     }
 }
 
@@ -218,14 +218,17 @@ fun OfferFooter(onRestore: () -> Unit, modifier: Modifier = Modifier, last: (@Co
         // Google Play wants the renewal said plainly next to the purchase.
         Text(tr("Renews automatically. Cancel anytime in Google Play."), style = sans(12), color = Palette.muted,
             textAlign = TextAlign.Center, modifier = Modifier.padding(horizontal = 12.dp).padding(top = 10.dp))
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 6.dp).padding(top = 2.dp).heightIn(min = 48.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            OfferLink("Restore", onRestore)
-            OfferLink("Terms & Conditions") { context.openLink(Links.TERMS) }
-            if (last != null) last() else OfferLink("Privacy Policy") { context.openLink(Links.PRIVACY) }
+        // Three links on one line: they stop growing with the text size before they are cut.
+        LimitedText(1.1f) {
+            Row(
+                Modifier.fillMaxWidth().padding(horizontal = 6.dp).padding(top = 2.dp).heightIn(min = 48.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                OfferLink("Restore", onRestore)
+                OfferLink("Terms & Conditions") { context.openLink(Links.TERMS) }
+                if (last != null) last() else OfferLink("Privacy Policy") { context.openLink(Links.PRIVACY) }
+            }
         }
     }
 }
@@ -319,7 +322,7 @@ fun PremiumFeatures(items: List<PremiumFeature> = premiumFeatures, stagger: Doub
             Row(Modifier.rise(stagger + index * 0.06).fillMaxWidth().padding(vertical = 9.dp)
                 .semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Box(Modifier.size(48.dp).clip(RoundedCornerShape(14.dp)).background(Palette.mist),
+                Box(Modifier.size(48.dp).clip(RoundedCornerShape(14.dp)).background(Palette.mint),
                     contentAlignment = Alignment.Center) { FitImage(item.art, Modifier.size(34.dp)) }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                     Text(tr(item.title), style = sans(16, FontWeight.Bold), color = Palette.ink)
@@ -398,11 +401,12 @@ fun WelcomeDiscount(
                 // again above the button.
                 val density = LocalDensity.current
                 var ticket by remember { mutableIntStateOf(0) }
-                val room = maxHeight - with(density) { ticket.toDp() } - 16.dp
+                val room = maxHeight - with(density) { ticket.toDp() } - 32.dp
                 val fitting = listOf(200.dp, 140.dp, 96.dp).firstOrNull { it * 0.87f <= room }
                 val side = fitting ?: 96.dp
                 Column(Modifier.fillMaxSize()) {
-                    Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(vertical = 8.dp),
+                    Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())
+                        .padding(top = 8.dp, bottom = 24.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(side * -0.13f, Alignment.CenterVertically)) {
                         Image(painterResource(R.drawable.mascot_gift), contentDescription = null,

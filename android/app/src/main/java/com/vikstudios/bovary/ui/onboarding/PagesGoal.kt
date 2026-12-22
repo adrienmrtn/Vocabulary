@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -24,6 +25,7 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -83,10 +85,12 @@ import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reveal
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.hand
+import com.vikstudios.bovary.ui.onboarding.kit.FitText
 import com.vikstudios.bovary.ui.onboarding.kit.Mascot
 import com.vikstudios.bovary.ui.onboarding.kit.OnboardingPage
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
+import kotlin.math.max
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
@@ -109,16 +113,16 @@ internal fun WeeklyGoalPage(weekly: Int, setWeekly: (Int) -> Unit, next: () -> U
         subtitle = tr("Even ten words a week add up.")) {
         Column(Modifier.fillMaxWidth().rise(0.15), horizontalAlignment = Alignment.CenterHorizontally) {
             Row(Modifier.padding(top = 18.dp), verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(22.dp)) {
+                horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 RoundStep(Icons.Filled.Remove, "Fewer words") { change(-5) }
-                Column(Modifier.size(190.dp).clip(CircleShape).background(Palette.blueTint),
+                Column(Modifier.weight(1f, fill = false).widthIn(max = 190.dp).aspectRatio(1f).clip(CircleShape).background(Palette.blueTint),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
                     AnimatedContent(weekly, transitionSpec = { fadeIn(tween(120)) togetherWith fadeOut(tween(120)) },
                         label = "weekly") { value ->
                         Text("$value", style = hand(92), color = Palette.brandBlue)
                     }
-                    Text(tr("words\na week").replace("\n", " "), style = sans(16, FontWeight.Bold), color = Palette.deepTeal,
-                        textAlign = TextAlign.Center, modifier = Modifier.offset(y = (-10).dp))
+                    FitText(tr("words\na week").replace("\n", " "), sans(16, FontWeight.Bold), Palette.deepTeal,
+                        Modifier.offset(y = (-10).dp).padding(horizontal = 12.dp), smallest = 0.7f)
                 }
                 RoundStep(Icons.Filled.Add, "More words") { change(5) }
             }
