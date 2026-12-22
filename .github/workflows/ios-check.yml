@@ -77,6 +77,10 @@ jobs:
           NAME=lessonmark_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonStep 5
           NAME=lessonbravo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonBravo 1
           NAME=lesson_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen lessonend
+          NAME=contextspeech_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonID hugo-misere -screenshotLessonStep 2
+          NAME=contextspeech_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen lessonend -screenshotLessonID lincoln-gettysburg -screenshotLessonStep 2
+          NAME=contextspeech_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen lessonend -screenshotLessonID cicero-catiline -screenshotLessonStep 2
+          NAME=contextquote_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonID quote-caesar-veni -screenshotLessonStep 1
           NAME=lessonremote_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lesson -screenshotLessonID effroi
           NAME=lessonremoteread_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessonend -screenshotLessonID effroi
           NAME=lesson_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen lesson
@@ -122,6 +126,16 @@ jobs:
           NAME=trialwait_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialwait
           NAME=trialexit_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen trialexit
           NAME=expressiondemo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo
+          NAME=expressiondemo1_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo -screenshotStage 1
+          NAME=expressiondemo2_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo -screenshotStage 2
+          NAME=expressiondemo3_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo -screenshotStage 3
+          NAME=lessondemo1_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessondemo -screenshotStage 1
+          NAME=lessondemo2_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessondemo -screenshotStage 2
+          NAME=expressiondemo1_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen expressiondemo -screenshotStage 1
+          NAME=expressiondemo2_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen expressiondemo -screenshotStage 2
+          NAME=expressiondemo1_ja shoot -screenshotTab 0 -appLanguage ja -screenshotScreen expressiondemo -screenshotStage 1
+          NAME=glossary_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen glossary -screenshotTerm Berry
+          NAME=glossarypic_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen glossary -screenshotTerm quilles
           NAME=expressiondemo_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen expressiondemo
           # The splash, caught while it shows, then the first onboarding page.
           xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true

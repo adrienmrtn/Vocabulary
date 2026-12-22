@@ -1739,7 +1739,7 @@
   "kind": "speech",
   "title": "Czwartego lipca jest wasze, nie moje",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Zaproszono go na święto narodowe. Przyjął zaproszenie i ani razu nie powiedział „nasze”. **Cała mowa mieści się w odległości między „wy” a „ja”.**",
+  "hook": "Zaproszono go na święto narodowe. Przyjął zaproszenie i ani razu nie powiedział „nasze święto”. **Cała mowa mieści się w odległości między „wy” a „ja”.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -5013,7 +5013,7 @@
    },
    {
     "type": "text",
-    "text": "Wiosną 1791 Zgromadzenie Ustawodawcze pisze od nowa prawo karne. Sprawozdawca Le Peletier de Saint-Fargeau proponuje zniesienie kary śmierci w prawie wszystkich przypadkach, a Robespierre, trzydziestotrzyletni deputowany z Artois, chce pójść dalej i znieść ją całkowicie."
+    "text": "Wiosną 1791 Zgromadzenie Konstytucyjne pisze od nowa prawo karne. Sprawozdawca Le Peletier de Saint-Fargeau proponuje zniesienie kary śmierci w prawie wszystkich przypadkach, a Robespierre, trzydziestotrzyletni deputowany z Artois, chce pójść dalej i znieść ją całkowicie."
    },
    {
     "type": "text",
@@ -11078,7 +11078,7 @@
    },
    {
     "type": "text",
-    "text": "Wiersz śpiewała Łucja Prus, a później między innymi Kayah. Zna go każdy, nawet kto nie czyta poezji."
+    "text": "Wiersz śpiewała Łucja Prus, a później Kora z zespołem Maanam. Zna go każdy, nawet kto nie czyta poezji."
    },
    {
     "type": "text",
@@ -11107,18 +11107,18 @@
   "id": "quote-pl-szymborska-sprawdzono",
   "kind": "quote",
   "title": "Tyle wiemy o sobie",
-  "hand": "Wisława Szymborska, 1962",
+  "hand": "Wisława Szymborska, 1957",
   "hook": "Nauczycielka wbiega do płonącego budynku po dzieci. **Szymborska pisze o niej wiersz.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "SŁYNNY CYTAT · 1962",
+    "kicker": "SŁYNNY CYTAT · 1957",
     "title": "Tyle wiemy o sobie"
    },
    {
     "type": "text",
-    "text": "Ludwika Wawrzyńska, nauczycielka z Warszawy, w 1961 roku ratuje dzieci z pożaru. Umiera od poparzeń."
+    "text": "Ludwika Wawrzyńska, nauczycielka z Warszawy, w lutym 1955 roku ratuje dzieci z pożaru. Wkrótce potem umiera od poparzeń."
    },
    {
     "type": "text",
@@ -11127,7 +11127,7 @@
    {
     "type": "text",
     "text": "Pyta, czy my sami byśmy wbiegli do ognia.",
-    "note": "Wisława Szymborska, „Minuta ciszy po Ludwice Wawrzyńskiej”, *Sól*, 1962."
+    "note": "Wisława Szymborska, „Minuta ciszy po Ludwice Wawrzyńskiej”, *Wołanie do Yeti*, 1957."
    },
    {
     "type": "quote",
@@ -11245,7 +11245,7 @@
   "id": "quote-pl-rej-gesi",
   "kind": "quote",
   "title": "Polacy nie gęsi",
-  "hand": "Mikołaj Rej, 1568",
+  "hand": "Mikołaj Rej, 1562",
   "hook": "Szlachcic broni języka polskiego przed łaciną. **Jego wers stał się przysłowiem.**",
   "cover": "lesson_p_rej",
   "steps": [
@@ -11257,7 +11257,7 @@
    },
    {
     "type": "title",
-    "kicker": "SŁYNNY CYTAT · 1568",
+    "kicker": "SŁYNNY CYTAT · 1562",
     "title": "Polacy nie gęsi"
    },
    {
@@ -11271,7 +11271,7 @@
    {
     "type": "text",
     "text": "W jednym z wierszy ostro to uzasadnia.",
-    "note": "Mikołaj Rej, *Apoftegmata*, w: *Zwierciadło*, 1568."
+    "note": "Mikołaj Rej, „Do tego, co czytał”, *Zwierzyniec*, 1562."
    },
    {
     "type": "quote",
@@ -11678,7 +11678,7 @@
   "kind": "quote",
   "title": "Niech się dzieje wola nieba",
   "hand": "Aleksander Fredro, 1834",
-  "hook": "Dwaj sąsiedzi kłócą się o mur. **Komedia kończy się zdaniem, które zna każdy.**",
+  "hook": "Dwaj sąsiedzi kłócą się o mur. **Jeden z nich ma ulubione powiedzonko, które zna każdy.**",
   "cover": "lesson_p_fredro",
   "steps": [
    {
@@ -11702,8 +11702,8 @@
    },
    {
     "type": "text",
-    "text": "Ostatnie słowa wypowiadają wszyscy razem.",
-    "note": "Aleksander Fredro, *Zemsta*, 1834, zakończenie."
+    "text": "Przez całą sztukę Rejent powtarza z pokorną miną to samo powiedzonko.",
+    "note": "Aleksander Fredro, *Zemsta*, 1834."
    },
    {
     "type": "quote",
@@ -11711,11 +11711,11 @@
    },
    {
     "type": "text",
-    "text": "Morał to **sentencja** z rymem. ==Brzmi pobożnie, ale w ustach kłótników jest komiczny.=="
+    "text": "To **sentencja** z rymem. ==Brzmi pobożnie, ale w ustach zawziętego kłótnika jest komiczna.=="
    },
    {
     "type": "text",
-    "text": "Z *Zemsty* pochodzi też Papkin i jego „Mocium panie”."
+    "text": "Cześnik ma swoje powiedzonko: „Mocium panie”. Z *Zemsty* pochodzi też Papkin, samochwała i tchórz."
    },
    {
     "type": "text",
@@ -12380,7 +12380,7 @@
    },
    {
     "type": "text",
-    "text": "Akcja dzieje się w Troi, ale chodzi o Polskę. Senator wylicza grzechy państwa:",
+    "text": "Akcja dzieje się w Troi, ale chodzi o Polskę. Ulisses, poseł grecki, wylicza grzechy państwa:",
     "note": "Jan Kochanowski, *Odprawa posłów greckich*, 1578."
    },
    {

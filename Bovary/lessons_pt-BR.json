@@ -1777,7 +1777,7 @@
   "kind": "speech",
   "title": "Este 4 de Julho é seu, não meu",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Convidam um ex-escravizado para discursar na festa nacional da liberdade. Ele aceita, fala um dia depois e não diz “nosso” nenhuma vez. **A distância entre “seu” e “meu” é o discurso inteiro.**",
+  "hook": "Convidam um ex-escravizado para discursar na festa nacional da liberdade. Ele aceita, fala um dia depois e não diz “nossa festa” nenhuma vez. **A distância entre “seu” e “meu” é o discurso inteiro.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -10715,11 +10715,11 @@
    },
    {
     "type": "text",
-    "text": "Estoril, Portugal, 1939. Vinicius de Moraes, poeta e diplomata, escreve o *Soneto de fidelidade*."
+    "text": "Estoril, Portugal, 1939. Vinicius de Moraes, jovem poeta surpreendido pela guerra quando estudava na Inglaterra, escreve o *Soneto de fidelidade*."
    },
    {
     "type": "text",
-    "text": "Mais tarde ele será o Vinicius da bossa nova, parceiro de Tom Jobim em *Garota de Ipanema*."
+    "text": "Mais tarde ele será diplomata e o Vinicius da bossa nova, parceiro de Tom Jobim em *Garota de Ipanema*."
    },
    {
     "type": "text",
@@ -11235,7 +11235,7 @@
   "id": "quote-camoes-fogo-br",
   "kind": "quote",
   "title": "Amor é fogo que arde sem se ver",
-  "hand": "Luís de Camões, 1595",
+  "hand": "Luís de Camões, 1598",
   "hook": "Um soneto que define o amor com uma série de contradições. **E Renato Russo o cantou para uma geração inteira.**",
   "cover": "obj_flame",
   "steps": [
@@ -11246,7 +11246,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO FAMOSA · 1595",
+    "kicker": "CITAÇÃO FAMOSA · 1598",
     "title": "Amor é fogo que arde sem se ver"
    },
    {
@@ -11255,12 +11255,12 @@
    },
    {
     "type": "text",
-    "text": "Eles são publicados depois de sua morte, em 1595, nas *Rimas*."
+    "text": "Eles só saem em livro depois de sua morte, nas *Rimas*, de 1595. Este aparece na segunda edição, em 1598."
    },
    {
     "type": "text",
     "text": "Em 1989, a Legião Urbana musicou trechos desse soneto, junto com a Primeira Carta aos Coríntios, na canção *Monte Castelo*.",
-    "note": "Luís de Camões, *Rimas*, 1595 · Legião Urbana, «Monte Castelo», 1989."
+    "note": "Luís de Camões, *Rimas*, 2ª edição, 1598 · Legião Urbana, «Monte Castelo», 1989."
    },
    {
     "type": "quote",
@@ -11342,7 +11342,7 @@
   "kind": "quote",
   "title": "Eu passarinho!",
   "hand": "Mário Quintana, 1978",
-  "hook": "Um poeta gaúcho é recusado pela Academia Brasileira de Letras. **Responde com quatro versos e um trocadilho genial.**",
+  "hook": "Um poeta gaúcho fala dos que atrapalham seu caminho. **Bastam quatro versos e um trocadilho genial.**",
   "cover": "obj_rose",
   "steps": [
    {
@@ -11361,7 +11361,7 @@
    },
    {
     "type": "text",
-    "text": "Ele não perdeu o bom humor. Escreveu um poema curto contra os que o criticavam."
+    "text": "Muita gente lê um poema curto dele como resposta a essas derrotas. O texto, porém, não cita ninguém, e serve para qualquer desafeto."
    },
    {
     "type": "text",
@@ -11382,7 +11382,7 @@
    },
    {
     "type": "text",
-    "text": "Hoje o verso é um dos mais citados da poesia brasileira, bem mais que os nomes dos que foram eleitos no lugar dele."
+    "text": "Hoje o verso é um dos mais citados da poesia brasileira."
    },
    {
     "type": "text",
@@ -11609,8 +11609,8 @@
   "id": "nabuco-abolicionismo",
   "kind": "speech",
   "title": "A característica nacional",
-  "hand": "Joaquim Nabuco, 1883",
-  "hook": "Um deputado pernambucano, filho de senhor de engenho, escreve em Londres um livro contra a escravidão. **Diz que ela marcará o Brasil por muito tempo depois de abolida.**",
+  "hand": "Joaquim Nabuco, 1900",
+  "hook": "Doze anos depois da Lei Áurea, um dos vencedores da abolição escreve suas memórias. **E avisa que a escravidão não acabou com a lei.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -11621,7 +11621,7 @@
    },
    {
     "type": "title",
-    "kicker": "GRANDE DISCURSO · 1883",
+    "kicker": "GRANDE TEXTO · 1900",
     "title": "A característica nacional"
    },
    {
@@ -11630,24 +11630,24 @@
    },
    {
     "type": "text",
-    "text": "Joaquim Nabuco, deputado por Pernambuco, perdeu a reeleição por causa da sua campanha abolicionista. Em Londres, escreve *O Abolicionismo*."
+    "text": "Joaquim Nabuco, deputado por Pernambuco, perdeu a reeleição por causa da sua campanha abolicionista. Em Londres, escreve *O Abolicionismo*, seu grande livro de combate."
    },
    {
     "type": "text",
-    "text": "O livro não é só um apelo moral. Nabuco analisa como a escravidão contamina tudo: a economia, a política, o trabalho livre, a própria ideia de nação."
+    "text": "Em 13 de maio de 1888, a Lei Áurea extingue a escravidão. Em 1900, Nabuco publica suas memórias, *Minha formação*. No capítulo «Massangana», volta ao engenho pernambucano onde cresceu, entre pessoas escravizadas."
    },
    {
     "type": "quote",
     "quote": "«A escravidão permanecerá por muito tempo como a característica nacional do Brasil.»",
-    "text": "A frase é uma profecia: ==a lei pode acabar com o cativeiro, mas não apaga sozinha as suas marcas==."
+    "text": "A frase é um aviso: ==a lei pode acabar com o cativeiro, mas não apaga sozinha as suas marcas==."
    },
    {
     "type": "text",
-    "text": "Para Nabuco, a abolição deve vir acompanhada de educação e de acesso à terra para os libertos. Essa segunda parte não aconteceu."
+    "text": "Para Nabuco, a abolição devia vir acompanhada de educação e de acesso à terra para os libertos. Essa segunda parte não aconteceu."
    },
    {
     "type": "text",
-    "text": "Cinco anos depois, em 13 de maio de 1888, a Lei Áurea extingue a escravidão no Brasil."
+    "text": "A abolição já tinha doze anos quando ele publicou a frase. Os libertos continuavam sem terra, sem escola e sem indenização."
    },
    {
     "type": "text",
@@ -12250,8 +12250,8 @@
   "id": "quote-castroalves-navio",
   "kind": "quote",
   "title": "Senhor Deus dos desgraçados",
-  "hand": "Castro Alves, 1869",
-  "hook": "Um estudante de vinte e dois anos descreve um navio negreiro. **O poema é um grito contra a escravidão.**",
+  "hand": "Castro Alves, 1868",
+  "hook": "Um estudante de vinte e um anos descreve um navio negreiro. **O poema é um grito contra a escravidão.**",
   "cover": "lesson_truth",
   "steps": [
    {
@@ -12262,7 +12262,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO FAMOSA · 1869",
+    "kicker": "CITAÇÃO FAMOSA · 1868",
     "title": "Senhor Deus dos desgraçados"
    },
    {
@@ -12271,7 +12271,7 @@
    },
    {
     "type": "text",
-    "text": "Em 1869 escreve «O Navio Negreiro». O tráfico de africanos tinha sido proibido em 1850, mas a escravidão continuava."
+    "text": "Em 1868, em São Paulo, escreve «O Navio Negreiro». O tráfico de africanos tinha sido proibido em 1850, mas a escravidão continuava."
    },
    {
     "type": "text",
@@ -12724,7 +12724,7 @@
   "id": "quote-darcy-fracassei",
   "kind": "quote",
   "title": "Os fracassos são minhas vitórias",
-  "hand": "Darcy Ribeiro, anos 1990",
+  "hand": "Darcy Ribeiro, século XX",
   "hook": "Um antropólogo faz o balanço da sua vida. **Enumera tudo o que não conseguiu fazer e se declara vencedor.**",
   "cover": "lesson_epitaphe",
   "steps": [
@@ -12736,7 +12736,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO FAMOSA · ANOS 1990",
+    "kicker": "CITAÇÃO FAMOSA · SÉCULO XX",
     "title": "Os fracassos são minhas vitórias"
    },
    {
@@ -12745,7 +12745,7 @@
    },
    {
     "type": "text",
-    "text": "No fim da vida, já doente, resume a sua trajetória numa frase que se tornou célebre."
+    "text": "Num balanço que se tornou célebre, resume a sua trajetória. Costuma-se dizer que o fez na Sorbonne, em Paris, ao receber um título de doutor honoris causa, mas a data não é segura."
    },
    {
     "type": "quote",

@@ -358,6 +358,7 @@ struct ExpressionStoryView: View {
         }
         .background(Color.cream.ignoresSafeArea())
         .foregroundStyle(Color.ink)
+        .glossaryNotes()
         .onAppear {
             opened = Date()
             Analytics.track("expression_story_opened", ["id": item.id, "level": item.level])
@@ -462,7 +463,7 @@ struct ExpressionStoryView: View {
                             .font(.serif(22))
                             .fixedSize(horizontal: false, vertical: true)
                     }
-                    Text(chapter.text)
+                    Text(Glossary.link(chapter.text))
                         .font(.serif(19, weight: .medium))
                         .lineSpacing(4)
                         .foregroundStyle(Color.ink.opacity(0.88))

@@ -157,22 +157,22 @@
   "id": "sanmartin-libres",
   "kind": "speech",
   "title": "Seamos libres, lo demás no importa nada",
-  "hand": "José de San Martín, 1816",
-  "hook": "Un congreso duda en declarar la independencia. **Un general impaciente lo resume en una frase.**",
+  "hand": "José de San Martín, 1819",
+  "hook": "Un ejército sin paga ni uniformes. **Un general le pide seguir con una sola frase.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "GRAN FRASE · 1816",
+    "kicker": "GRAN FRASE · 1819",
     "title": "Seamos libres, lo demás no importa nada"
    },
    {
     "type": "text",
-    "text": "1816. Las Provincias Unidas del Río de la Plata llevan seis años gobernándose solas, pero todavía no se han declarado independientes."
+    "text": "1819. Las Provincias Unidas del Río de la Plata son independientes desde hace tres años, y San Martín ya ha cruzado los Andes para liberar Chile."
    },
    {
     "type": "text",
-    "text": "En Tucumán se reúne un congreso. Desde Mendoza, donde prepara el cruce de los Andes, José de San Martín presiona a los diputados para que se decidan."
+    "text": "Ahora prepara la campaña del Perú, pero falta dinero para todo. En una orden a sus soldados les dice que, si hace falta, pelearán sin uniforme."
    },
    {
     "type": "quote",
@@ -181,11 +181,11 @@
    },
    {
     "type": "text",
-    "text": "La tradición la sitúa en esos meses, aunque su redacción exacta y la ocasión precisa se discuten. Lo seguro es su insistencia por carta en que se declarara la independencia."
+    "text": "Se atribuye a la orden general del 27 de julio de 1819. El texto se conoce por copias, y su redacción exacta se discute."
    },
    {
     "type": "text",
-    "text": "El congreso la proclamó el 9 de julio de 1816. ==El imperativo en primera persona del plural, «seamos»==, incluye al que habla: es una **exhortación**, no una orden."
+    "text": "==El imperativo en primera persona del plural, «seamos»==, incluye al que habla: es una **exhortación**, no una orden."
    }
   ]
  },
@@ -230,7 +230,7 @@
   "kind": "speech",
   "title": "Las ideas no se matan",
   "hand": "Domingo F. Sarmiento, 1840",
-  "hook": "Un joven escribe una frase en francés en una roca antes de huir a Chile. **Así empieza uno de los libros fundamentales de Argentina.**",
+  "hook": "Un joven escribe una frase en francés con carbón antes de huir a Chile. **Así empieza uno de los libros fundamentales de Argentina.**",
   "cover": "",
   "steps": [
    {
@@ -244,7 +244,7 @@
    },
    {
     "type": "text",
-    "text": "Según cuenta él mismo en la introducción de *Facundo* (1845), antes de partir escribió en una piedra una frase en francés: *On ne tue point les idées*."
+    "text": "Según cuenta él mismo en la introducción de *Facundo* (1845), antes de partir escribió con carbón una frase en francés: *On ne tue point les idées*."
    },
    {
     "type": "quote",
@@ -253,7 +253,7 @@
    },
    {
     "type": "text",
-    "text": "La frase no era suya: Sarmiento la atribuye a otro autor francés, y los estudiosos discuten de quién era. Lo importante es el gesto: dejar una idea grabada donde el poder no podía borrarla."
+    "text": "La frase no era suya: Sarmiento la atribuye a otro autor francés, y los estudiosos discuten de quién era. Lo importante es el gesto: dejar una idea escrita donde el poder no podía borrarla."
    },
    {
     "type": "text",
@@ -403,7 +403,7 @@
    },
    {
     "type": "text",
-    "text": "Su discurso, *Hacia la ciudad espléndida*, recuerda un viaje juvenil a caballo por la cordillera y la solidaridad de los arrieros que lo acogieron."
+    "text": "Su discurso, *Hacia la ciudad espléndida*, recuerda su huida a caballo por la cordillera, en 1949, y la solidaridad de los arrieros que lo acogieron."
    },
    {
     "type": "text",
@@ -809,7 +809,7 @@
   "kind": "speech",
   "title": "Qué es el Cuatro de Julio para el esclavo",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Le piden que hable en la fiesta nacional y acepta, pero un día tarde. **En todo el discurso no dice ni una sola vez «nuestro».**",
+  "hook": "Le piden que hable en la fiesta nacional y acepta, pero un día tarde. **Y de esa fiesta nunca dice «nuestra».**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -858,11 +858,11 @@
    },
    {
     "type": "text",
-    "text": "Fíjate en lo que falta: Douglass nunca dice «nuestro». Ni una vez, en un discurso larguísimo."
+    "text": "Fíjate en lo que falta: Douglass nunca llama «nuestra» a esa fiesta, en un discurso larguísimo."
    },
    {
     "type": "text",
-    "text": "El público no era hostil, era una sociedad abolicionista. Por eso pesa más que no le conceda ni un pronombre compartido."
+    "text": "El público no era hostil, era una sociedad abolicionista. Por eso pesa más que no quiera compartir con él esa fiesta."
    },
    {
     "type": "text",
@@ -3219,7 +3219,7 @@
    },
    {
     "type": "text",
-    "text": "1635. Se publica *La vida es sueño*, de Pedro Calderón de la Barca."
+    "text": "Hacia 1635. Pedro Calderón de la Barca escribe *La vida es sueño*, impresa al año siguiente."
    },
    {
     "type": "text",
@@ -4136,7 +4136,7 @@
    },
    {
     "type": "text",
-    "text": "Zaragoza, 1647. Baltasar Gracián publica el *Oráculo manual y arte de prudencia*: trescientos aforismos para triunfar en el mundo."
+    "text": "Huesca, 1647. Baltasar Gracián publica el *Oráculo manual y arte de prudencia*: trescientos aforismos para triunfar en el mundo."
    },
    {
     "type": "text",

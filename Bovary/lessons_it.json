@@ -1815,7 +1815,7 @@
   "kind": "speech",
   "title": "Il Quattro Luglio, per lo schiavo",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Lo invitano a celebrare la festa nazionale, e lui accetta. **Ma in tutto il discorso non dice mai «nostro».**",
+  "hook": "Lo invitano a celebrare la festa nazionale, e lui accetta. **Ma di quella festa non dice mai «nostra».**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -1860,7 +1860,7 @@
    },
    {
     "type": "text",
-    "text": "Nel testo non compare mai un «noi» che includa l'oratore e la sala. Lui sta da un lato, il pubblico dall'altro, anche se il pubblico gli è amico."
+    "text": "Non parla mai della festa con un «noi» che includa l'oratore e la sala. Lui sta da un lato, il pubblico dall'altro, anche se il pubblico gli è amico."
    },
    {
     "type": "text",
@@ -6429,7 +6429,7 @@
    },
    {
     "type": "text",
-    "text": "Prima del processo tiene la stessa conferenza in tutti i ventinove distretti postali della contea di Monroe, quella da cui verranno scelti i giurati, e poi anche in quella di Ontario."
+    "text": "Prima del processo tiene la stessa conferenza, che ha per titolo una domanda («È un crimine per una cittadina degli Stati Uniti votare?»), in tutti i ventinove distretti postali della contea di Monroe, quella da cui verranno scelti i giurati, e poi anche in quella di Ontario."
    },
    {
     "type": "text",
@@ -6973,7 +6973,7 @@
    },
    {
     "type": "text",
-    "text": "==Alla terza volta la sala conosce la chiusa prima che venga pronunciata.== Le sei parole suonano come un verdetto già emesso, letto dall'imputato al posto dei giurati."
+    "text": "==Alla terza volta la sala conosce la chiusa prima che venga pronunciata.== Le cinque parole suonano come un verdetto già emesso, letto dall'imputato al posto dei giurati."
    },
    {
     "type": "text",
@@ -11318,7 +11318,7 @@
    },
    {
     "type": "text",
-    "text": "Il nome è diventato un **antonomasia**: «un Carneade» è una persona di cui nessuno ha mai sentito parlare."
+    "text": "Il nome è diventato un'**antonomasia**: «un Carneade» è una persona di cui nessuno ha mai sentito parlare."
    },
    {
     "type": "text",
@@ -11454,7 +11454,7 @@
    },
    {
     "type": "text",
-    "text": "Roma, 22 giugno 1633. Galileo Galilei, settant'anni, si inginocchia davanti all'Inquisizione."
+    "text": "Roma, 22 giugno 1633. Galileo Galilei, sessantanove anni, si inginocchia davanti all'Inquisizione."
    },
    {
     "type": "text",
@@ -11512,7 +11512,7 @@
    },
    {
     "type": "text",
-    "text": "Ma l'Italia ha firmato un armistizio con l'Austria. Il governo gli ordina di lasciare il territorio conquistato."
+    "text": "Ma l'Italia sta trattando un armistizio con l'Austria, che sarà firmato il 12 agosto. Il governo gli ordina di lasciare il territorio conquistato."
    },
    {
     "type": "text",
@@ -11619,12 +11619,12 @@
    },
    {
     "type": "text",
-    "text": "La poesia più breve diventerà la più famosa. Vincerà il Nobel nel 1959."
+    "text": "Gli ultimi tre versi di una poesia, *Solitudini*, sono così forti che nel 1942 li pubblica da soli. Diventeranno i suoi più famosi. Vincerà il Nobel nel 1959."
    },
    {
     "type": "text",
     "text": "Sono tre versi in tutto.",
-    "note": "Salvatore Quasimodo, «Ed è subito sera», *Acque e terre*, 1930."
+    "note": "Salvatore Quasimodo, *Acque e terre*, 1930; poesia autonoma in *Ed è subito sera*, 1942."
    },
    {
     "type": "quote",
@@ -12126,7 +12126,7 @@
    },
    {
     "type": "text",
-    "text": "Il corso dura poco: pochi mesi dopo, il governo napoleonico sopprime la cattedra di eloquenza."
+    "text": "Il corso dura solo pochi mesi: il governo napoleonico sopprime la cattedra di eloquenza."
    },
    {
     "type": "text",
@@ -12317,7 +12317,7 @@
    },
    {
     "type": "text",
-    "text": "Il 30 maggio, alla prima seduta della nuova Camera, il segretario del Partito socialista unitario, Giacomo Matteotti, chiede la parola."
+    "text": "Il 30 maggio, nei primi giorni della nuova Camera, il segretario del Partito socialista unitario, Giacomo Matteotti, chiede la parola."
    },
    {
     "type": "text",
@@ -12732,7 +12732,7 @@
   "id": "quote-ariosto-donne",
   "kind": "quote",
   "title": "Le donne, i cavallier, l'arme, gli amori",
-  "hand": "Ludovico Ariosto, 1516",
+  "hand": "Ludovico Ariosto, 1532",
   "hook": "Il primo verso di un poema cavalleresco annuncia tutto il programma. **Prima di tutto vengono le donne.**",
   "cover": "lesson_pretendants",
   "steps": [
@@ -12744,12 +12744,12 @@
    },
    {
     "type": "title",
-    "kicker": "CITAZIONE CELEBRE · 1516",
+    "kicker": "CITAZIONE CELEBRE · 1532",
     "title": "Le donne, i cavallier, l'arme, gli amori"
    },
    {
     "type": "text",
-    "text": "Ludovico Ariosto lavora alla corte degli Este, a Ferrara. Nel 1516 pubblica la prima edizione dell'*Orlando furioso*, continuazione di un poema di Boiardo."
+    "text": "Ludovico Ariosto lavora alla corte degli Este, a Ferrara. Nel 1516 pubblica la prima edizione dell'*Orlando furioso*, continuazione di un poema di Boiardo. Poi lo corregge per sedici anni: il celebre inizio, in questa forma, è dell'edizione del 1532."
    },
    {
     "type": "text",
@@ -12996,7 +12996,7 @@
   "id": "quote-pascoli-aquilone",
   "kind": "quote",
   "title": "Qualcosa di nuovo, anzi d'antico",
-  "hand": "Giovanni Pascoli, 1897",
+  "hand": "Giovanni Pascoli, 1900",
   "hook": "Un poeta sente nell'aria un'aria di primavera. **E capisce che il nuovo è un ritorno.**",
   "cover": "lesson_figues",
   "steps": [
@@ -13008,7 +13008,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAZIONE CELEBRE · FINE OTTOCENTO",
+    "kicker": "CITAZIONE CELEBRE · 1900",
     "title": "Qualcosa di nuovo, anzi d'antico"
    },
    {
@@ -13017,7 +13017,7 @@
    },
    {
     "type": "text",
-    "text": "Nei *Primi poemetti*, usciti alla fine dell'Ottocento, c'è *L'aquilone*. Il poeta, adulto, ritrova una sensazione dell'infanzia."
+    "text": "Nell'edizione del 1900 dei *Poemetti*, più tardi ribattezzati *Primi poemetti*, c'è *L'aquilone*. Il poeta, adulto, ritrova una sensazione dell'infanzia."
    },
    {
     "type": "quote",

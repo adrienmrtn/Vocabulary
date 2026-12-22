@@ -1740,7 +1740,7 @@
   "kind": "speech",
   "title": "Bu Dört Temmuz sizin, benim değil",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Ulusal bayramı kutlamaya çağırılır. Gelir, konuşur ve bir kez bile “bizim” demez. **Bütün konuşma, “siz” ile “ben” arasındaki mesafeye sığar.**",
+  "hook": "Ulusal bayramı kutlamaya çağırılır. Gelir, konuşur ve bir kez bile “bizim bayramımız” demez. **Bütün konuşma, “siz” ile “ben” arasındaki mesafeye sığar.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -10550,11 +10550,11 @@
    },
    {
     "type": "text",
-    "text": "1920'lerin sonu ve 1930'ların başı. Türkiye Cumhuriyeti birkaç yaşında; ülke yıllar süren savaşlardan yorgun."
+    "text": "Nisan 1931. Ülke seçime gidiyor. Türkiye Cumhuriyeti yedi yaşında ve yıllar süren savaşların yorgunluğunu hâlâ taşıyor."
    },
    {
     "type": "text",
-    "text": "Atatürk, 1931'deki yurt gezileri sırasında bu ilkeyi dile getirir. Söz, Cumhuriyet'in dış politikasının özeti olur."
+    "text": "Mustafa Kemal, 20 Nisan 1931'de partisi adına millete bir bildiri yayımlar ve bu ilkeyi orada dile getirir. Söz, Cumhuriyet'in dış politikasının özeti olur."
    },
    {
     "type": "text",
@@ -10572,7 +10572,7 @@
    {
     "type": "text",
     "text": "“Sulh” Arapça kökenli eski bir kelime; bugün “barış” diyoruz. Ama söz, eski hâliyle hafızalara kazındı.",
-    "note": "Atatürk'ün Söylev ve Demeçleri, Türk Tarih Kurumu."
+    "note": "Cumhuriyet Halk Fırkası adına millete beyanname, 20 Nisan 1931."
    },
    {
     "type": "text",
@@ -10743,7 +10743,7 @@
    },
    {
     "type": "text",
-    "text": "“Henüz Vakit Varken Gülüm” başlıklı şiirlerden biri, umut üzerine kurulu."
+    "text": "Her gece saat dokuzla on arasında onu düşüneceğine söz vermiştir. “Saat 21-22 Şiirleri” böyle doğar; bu şiirin tarihi 24 Eylül 1945."
    },
    {
     "type": "text",
@@ -10760,7 +10760,7 @@
    {
     "type": "text",
     "text": "Bu bir **paradoks**: en güzel şey, henüz yaşanmamış olan. Hapisteki biri için bu, umudun ta kendisi.",
-    "note": "Nâzım Hikmet, “Henüz Vakit Varken Gülüm”, 1945."
+    "note": "Nâzım Hikmet, “Piraye İçin Yazılmış Saat 21-22 Şiirleri”, 24 Eylül 1945."
    },
    {
     "type": "text",
@@ -11054,13 +11054,13 @@
   "id": "quote-sait-faik-sevmek",
   "kind": "quote",
   "title": "Bir insanı sevmekle başlar her şey",
-  "hand": "Sait Faik Abasıyanık, 1953",
-  "hook": "Burgazada'da yaşayan bir öykücü. **Yazmayı bıraktığı anda, bir cümleyle yeniden başlıyor.**",
+  "hand": "Sait Faik Abasıyanık, 1954",
+  "hook": "Burgazada'da yaşayan bir öykücü. **Yalnızlığı anlatırken her şeyin başına sevgiyi koyuyor.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "ÜNLÜ SÖZ · 1953",
+    "kicker": "ÜNLÜ SÖZ · 1954",
     "title": "Bir insanı sevmekle başlar her şey"
    },
    {
@@ -11069,15 +11069,15 @@
    },
    {
     "type": "text",
-    "text": "“Haritada Bir Nokta” öyküsünde anlatıcı, yazmayı bırakmaya karar verir. Yazmasa deli olacağını anlar."
+    "text": "“Alemdağ'da Var Bir Yılan” öyküsünde anlatıcı, soğuk ve kalabalık bir şehirde yapayalnız dolaşır, bir dostun hayaline tutunur."
    },
    {
     "type": "text",
-    "text": "Öykünün ortasında bu basit cümle durur."
+    "text": "Bütün bu yalnızlığın içinde şu basit cümle durur."
    },
    {
     "type": "quote",
-    "quote": "“**Bir insanı sevmekle başlıyordu her şey.**”"
+    "quote": "“**Bir insanı sevmekle başlar her şey.**”"
    },
    {
     "type": "text",
@@ -11086,7 +11086,7 @@
    {
     "type": "text",
     "text": "Bu, bir **genelleme**: tek bir yaşantıdan bütün hayata dair bir sonuç çıkarmak.",
-    "note": "Sait Faik Abasıyanık, “Haritada Bir Nokta”, Alemdağ'da Var Bir Yılan, 1954."
+    "note": "Sait Faik Abasıyanık, “Alemdağ'da Var Bir Yılan”, aynı adlı kitapta, 1954."
    },
    {
     "type": "text",
@@ -11576,11 +11576,11 @@
    },
    {
     "type": "text",
-    "text": "57. Alay'ın komutanı Yarbay Mustafa Kemal, geri çekilen askerlerle karşılaşır. Cephaneleri yoktur."
+    "text": "19. Tümen'in komutanı Yarbay Mustafa Kemal, geri çekilen askerlerle karşılaşır. Cephaneleri yoktur."
    },
    {
     "type": "text",
-    "text": "Onlara süngü taktırıp yere yatırır. Düşman da durur. Sonra alayına taarruz emri verir."
+    "text": "Onlara süngü taktırıp yere yatırır. Düşman da durur. Sonra yetişen 57. Alay'a taarruz emri verir."
    },
    {
     "type": "quote",
@@ -12264,13 +12264,13 @@
   "id": "quote-akif-canakkale",
   "kind": "quote",
   "title": "Ey şehid oğlu şehid",
-  "hand": "Mehmet Âkif Ersoy, 1915–1917",
+  "hand": "Mehmet Âkif Ersoy, 1924",
   "hook": "İstiklal Marşı'nın şairi Çanakkale'nin ölülerine **mezar taşı yerine bir şiir** diker.",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "ÜNLÜ SÖZ · 1915–1917",
+    "kicker": "ÜNLÜ SÖZ · 1924",
     "title": "Ey şehid oğlu şehid"
    },
    {
@@ -12293,7 +12293,7 @@
    {
     "type": "text",
     "text": "Şiir, okullarda ve törenlerde okunur. Bazen en büyük övgü, sözün yetmediğini söylemektir.",
-    "note": "Mehmet Âkif Ersoy, «Çanakkale Şehitlerine», «Safahat»."
+    "note": "Mehmet Âkif Ersoy, «Çanakkale Şehitlerine», «Âsım» («Safahat», altıncı kitap), 1924."
    }
   ]
  },

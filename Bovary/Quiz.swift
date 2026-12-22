@@ -20,6 +20,8 @@ struct QuoteItem: Identifiable, Hashable {
     let when: String
     /// The lesson's hook and first paragraph: the story behind the words.
     let story: String
+    /// Where it was said and the work it comes from: "Paris · Le Cid, acte II".
+    var origin: String = ""
 }
 
 /// The quotation lessons of the language being learned, turned into what a
@@ -74,7 +76,9 @@ enum QuoteBank {
         let hook = plain(lesson.hook)
         let story = [hook, first].filter { !$0.isEmpty }.joined(separator: "\n\n")
         return QuoteItem(id: lesson.id, text: text, translation: translation,
-                         author: author, when: when, story: story)
+                         author: author, when: when, story: story,
+                         origin: [lesson.context?.place, lesson.context?.work]
+                             .compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " · "))
     }
 
     /// Whether a text is written without spaces between words (Japanese, Chinese).
@@ -508,6 +512,12 @@ struct QuoteRevealCard: View {
             Text(quote.when.isEmpty ? "— \(quote.author)" : "— \(quote.author), \(quote.when)")
                 .font(.figtree(16, .bold))
                 .foregroundStyle(Color.ink)
+            if !quote.origin.isEmpty {
+                Text(quote.origin)
+                    .font(.figtree(14))
+                    .foregroundStyle(Color.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
             if !quote.story.isEmpty {
                 VStack(alignment: .leading, spacing: 8) {
                     Divider().overlay(Color.line)

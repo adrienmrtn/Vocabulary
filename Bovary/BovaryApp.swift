@@ -179,6 +179,17 @@ struct MainTabView: View {
                 Color.cream.ignoresSafeArea()
                 ExpressionDemoPage(next: {})
             }
+        case "lessondemo":
+            ZStack {
+                Color.cream.ignoresSafeArea()
+                LessonDemoPage(next: {})
+            }
+        case "glossary":
+            // "-screenshotTerm Berry" shows the card of that term.
+            let wanted = UserDefaults.standard.string(forKey: "screenshotTerm") ?? ""
+            if let entry = Glossary.all.first(where: { $0.terms.contains(wanted) }) ?? Glossary.all.first {
+                GlossaryCard(entry: entry)
+            }
         default: EmptyView()
         }
     }

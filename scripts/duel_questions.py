@@ -170,6 +170,13 @@ def source_author(source):
     return clean(re.split(r"\s*[,،、，]\s*", source)[0]) or None
 
 
+def setting(lesson):
+    """'Victor Hugo, 1849 · Assemblée législative, Paris': shown once a question is answered."""
+    context = lesson.get("context") or {}
+    parts = [clean(lesson.get("hand")), clean(context.get("place")), clean(context.get("work"))]
+    return " · ".join(p for p in parts if p) or None
+
+
 ASSETS = CONTENT / "Assets.xcassets"
 
 
@@ -383,7 +390,7 @@ def build(lang):
     speakers = sorted({who for _, _, who, _ in speeches if who})
     speech_titles = [t for _, t, _, _ in speeches]
     for l, title, who, year in speeches:
-        hand = clean(l.get("hand"))
+        hand = setting(l)
         if year:
             pool.slider(l["id"], "speeches", "speech_year", 4, title, year, detail=who, explanation=hand)
             # A second date question, on the quote of the speech.
@@ -416,7 +423,7 @@ def build(lang):
         quote_lessons.append((l, text, who, year))
     quote_authors = sorted({who for _, _, who, _ in quote_lessons if who} | set(authors) | set(speakers))
     for l, text, who, year in quote_lessons:
-        hand = clean(l.get("hand"))
+        hand = setting(l)
         if who:
             pool.choice(l["id"], "quotes", "quote_author", 3, text, who, quote_authors, explanation=hand)
             rng = pool.rng(l["id"] + "|tf")
@@ -624,7 +631,7 @@ def build_exercises(pool, lang, words, lessons, expressions):
     words_in_lines = [t.strip(".,;:!?…«»“”„\"'") for *_, line in speeches if line for t in line.split()]
     words_in_lines = [x for x in words_in_lines if len(x) >= 5] + [x for x in lemmas if " " not in x]
     for l, title, who, line in speeches:
-        hand = clean(l.get("hand"))
+        hand = setting(l)
         if not line or len(line) > 220:
             continue
         rng = pool.rng(l["id"] + "|sgap")

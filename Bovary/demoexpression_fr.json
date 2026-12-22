@@ -1,8 +1,13 @@
 {
  "expression": "Faire chou blanc",
- "meaning": "Échouer complètement, revenir sans rien.",
- "origin": "L'explication la plus citée vient du jeu de quilles : dans le Berry, on prononçait « coup » comme « chou », et un « coup blanc » était un lancer qui ne renversait aucune quille. L'origine reste discutée.",
- "story": "Imaginez la partie de quilles au village : la boule roule, frôle les quilles… et n'en touche aucune. Le coup est « blanc », vide. Le chou n'a jamais rien eu à voir là-dedans.",
+ "meaning": "Échouer complètement : on a cherché, on a essayé, et on repart les mains vides.",
+ "parts": [
+  {"word": "Coup blanc", "note": "Au jeu de quilles, un lancer qui ne renverse rien. « Blanc » veut dire « pour rien », comme dans un examen blanc ou un tir à blanc."},
+  {"word": "Chou blanc", "note": "Le même coup, prononcé à la façon du Berry, où « coup » se disait à peu près « chou »."}
+ ],
+ "join": "→",
+ "origin": "C'est l'explication la plus souvent donnée. Les spécialistes restent prudents, car les preuves anciennes manquent. Une chose est sûre : le légume n'y est pour rien.",
+ "story": "Un dimanche, au village. Neuf quilles de bois attendent au bout de l'allée. Le joueur s'élance, la boule roule, frôle la première… et passe à côté de toutes les autres.\n\nCoup blanc : zéro point, on se moque un peu, au suivant. Avec l'accent du pays, le coup est devenu chou. Puis on a oublié les quilles, et gardé l'expression.",
  "example": "Les enquêteurs ont fouillé toute la maison, mais ils ont fait chou blanc.",
- "tip": "Expression familière mais correcte : on « fait chou blanc », on ne « fait pas un chou blanc »."
+ "tip": "On dit « faire chou blanc », sans article : jamais « faire un chou blanc ». C'est familier, mais on le lit aussi dans les journaux."
 }
