@@ -47,7 +47,8 @@ sealed interface Sheet {
     data class SaveToCollection(val lemma: String) : Sheet
     /**
      * The offer. With `discountFirst`, the lower price shows first while its 24 hours last.
-     * `source` says where it was opened from, for the analytics; `pitch`, at a gate, what Premium opens there.
+     * `source` says where it was opened from, for the analytics. `pitch` is
+     * the key of the sentence that says what opens, for a gate that has one.
      */
     data class Offer(val discountFirst: Boolean = false, val source: String = "unknown", val pitch: String? = null) : Sheet
     data object FeedOptions : Sheet

@@ -54,7 +54,7 @@ data class WeekDay(val label: String, val done: Boolean)
 
 object WeekDays {
     /** The row shown in onboarding: a first day done, the week ahead. Labels are keys. */
-    val firstDay = listOf("Tu", "We", "Th", "Fr", "Sa", "Su", "Mo").mapIndexed { index, label ->
+    val firstDay get() = listOf("Tu", "We", "Th", "Fr", "Sa", "Su", "Mo").mapIndexed { index, label ->
         WeekDay(tr(label), index == 0)
     }
 
