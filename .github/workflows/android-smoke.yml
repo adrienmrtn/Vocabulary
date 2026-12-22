@@ -102,7 +102,7 @@ jobs:
         run: |
           rm -rf "$RUNNER_TEMP/results" && mkdir -p "$RUNNER_TEMP/results"
           cp -r smoke/. "$RUNNER_TEMP/results/" 2>/dev/null || true
-          cp "$RUNNER_TEMP/mapping.txt" "$RUNNER_TEMP/results/" 2>/dev/null || true
+          gzip -c "$RUNNER_TEMP/mapping.txt" > "$RUNNER_TEMP/results/mapping.txt.gz" 2>/dev/null || true
           find ~/.maestro/tests -name '*.png' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
           find ~/.maestro/tests -name 'maestro.log' -exec cp {} "$RUNNER_TEMP/results/" \; 2>/dev/null || true
           cd "$RUNNER_TEMP/results"
