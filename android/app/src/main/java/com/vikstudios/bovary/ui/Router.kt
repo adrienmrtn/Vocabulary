@@ -118,7 +118,8 @@ fun SheetContent(sheet: Sheet) {
     when (sheet) {
         is Sheet.WordDetail -> WordDetailView(sheet.word)
         is Sheet.SaveToCollection -> SaveToCollectionSheet(sheet.lemma)
-        is Sheet.Offer -> OfferView(onContinue = close, discountFirst = sheet.discountFirst, source = sheet.source)
+        is Sheet.Offer -> OfferView(onContinue = close, discountFirst = sheet.discountFirst, source = sheet.source,
+            pitch = sheet.pitch)
         Sheet.FeedOptions -> FeedSheet()
         Sheet.AddWord -> AddWordSheet()
         is Sheet.ExpressionStory -> ExpressionStoryView(sheet.idiom, close)
