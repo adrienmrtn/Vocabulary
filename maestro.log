@@ -1,0 +1,257 @@
+21:26:22.201 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+21:26:22.201 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+21:26:22.202 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:26:22.202 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:26:22.202 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.vikstudios.bovary" RUNNING
+21:26:22.728 [DEBUG] maestro.Maestro.setPermissionInternal: Failed to set permission com.android.vending.BILLING for app com.vikstudios.bovary: shell command failed (exit -1): 
+Exception occurred while executing 'grant':
+java.lang.IllegalArgumentException: Unknown permission com.android.vending.BILLING
+	at com.android.server.permission.access.permission.PermissionService.setRuntimePermissionGranted(PermissionService.kt:911)
+	at com.android.server.permission.access.permission.PermissionService.access$setRuntimePermissionGranted(PermissionService.kt:108)
+	at com.android.server.permission.access.permission.PermissionService.setRuntimePermissionGranted(PermissionService.kt:809)
+	at com.android.server.permission.access.permission.PermissionService.setRuntimePermissionGranted$default(PermissionService.kt:714)
+	at com.android.server.permission.access.permission.PermissionService.grantRuntimePermission(PermissionService.kt:676)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:585)
+	at android.permission.PermissionManager.grantRuntimePermissionInternal(PermissionManager.java:679)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:642)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2690)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:316)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onShellCommand(PackageManagerService.java:6561)
+	at android.os.Binder.shellCommand(Binder.java:1230)
+	at android.os.Binder.onTransact(Binder.java:1043)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4620)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6545)
+	at android.os.Binder.execTransactInternal(Binder.java:1505)
+	at android.os.Binder.execTransact(Binder.java:1444)
+
+21:26:22.816 [DEBUG] maestro.Maestro.setPermissionInternal: Failed to set permission com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE for app com.vikstudios.bovary: shell command failed (exit -1): 
+Exception occurred while executing 'grant':
+java.lang.IllegalArgumentException: Unknown permission com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+	at com.android.server.permission.access.permission.PermissionService.setRuntimePermissionGranted(PermissionService.kt:911)
+	at com.android.server.permission.access.permission.PermissionService.access$setRuntimePermissionGranted(PermissionService.kt:108)
+	at com.android.server.permission.access.permission.PermissionService.setRuntimePermissionGranted(PermissionService.kt:809)
+	at com.android.server.permission.access.permission.PermissionService.setRuntimePermissionGranted$default(PermissionService.kt:714)
+	at com.android.server.permission.access.permission.PermissionService.grantRuntimePermission(PermissionService.kt:676)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:585)
+	at android.permission.PermissionManager.grantRuntimePermissionInternal(PermissionManager.java:679)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:642)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2690)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:316)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onShellCommand(PackageManagerService.java:6561)
+	at android.os.Binder.shellCommand(Binder.java:1230)
+	at android.os.Binder.onTransact(Binder.java:1043)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4620)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6545)
+	at android.os.Binder.execTransactInternal(Binder.java:1505)
+	at android.os.Binder.execTransact(Binder.java:1444)
+
+21:26:22.816 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.vikstudios.bovary
+21:26:22.816 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.vikstudios.bovary app during launch
+21:26:23.137 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.vikstudios.bovary" COMPLETED
+21:26:23.137 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run common/wait_for.yaml RUNNING
+21:26:23.138 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+21:26:23.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+21:26:23.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:26:23.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:26:23.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Repeat while "${TEXT}" is not visible (up to 12 times) RUNNING
+21:26:24.011 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run anr.yaml RUNNING
+21:26:24.011 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:26:24.011 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:26:24.011 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when "Pixel Launcher isn't responding" is visible RUNNING
+21:26:30.182 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:26:30.183 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when "Pixel Launcher isn't responding" is visible SKIPPED
+21:26:30.183 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when ".*isn't responding" is visible RUNNING
+21:26:30.274 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:26:30.274 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when ".*isn't responding" is visible SKIPPED
+21:26:30.274 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run anr.yaml COMPLETED
+21:26:30.274 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that (Optional) "${TEXT}" is visible RUNNING
+21:26:30.331 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that (Optional) "${TEXT}" is visible COMPLETED
+21:26:30.351 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Repeat while "${TEXT}" is not visible (up to 12 times) COMPLETED
+21:26:30.351 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "${TEXT}" is visible RUNNING
+21:26:30.379 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "${TEXT}" is visible COMPLETED
+21:26:30.379 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run common/wait_for.yaml COMPLETED
+21:26:30.379 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "Practice" RUNNING
+21:26:30.402 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Practice, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[488,2287][591,2321], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=488, y=2287, width=103, height=34))
+21:26:31.571 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+21:26:31.572 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (539, 2304) using hierarchy based logic for wait
+21:26:32.388 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+21:26:32.388 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "Practice" COMPLETED
+21:26:32.388 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run common/anr.yaml RUNNING
+21:26:32.388 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:26:32.388 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:26:32.388 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when "Pixel Launcher isn't responding" is visible RUNNING
+21:26:39.447 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:26:39.447 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when "Pixel Launcher isn't responding" is visible SKIPPED
+21:26:39.447 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when ".*isn't responding" is visible RUNNING
+21:26:39.556 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:26:39.556 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when ".*isn't responding" is visible SKIPPED
+21:26:39.556 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run common/anr.yaml COMPLETED
+21:26:39.556 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "Play level 1" is visible RUNNING
+21:26:39.571 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "Play level 1" is visible COMPLETED
+21:26:39.571 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+21:26:39.572 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+21:26:39.572 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:26:39.572 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:26:39.829 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:26:39.829 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:26:40.171 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+21:26:40.171 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run common/anr.yaml RUNNING
+21:26:40.171 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:26:40.171 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:26:40.171 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when "Pixel Launcher isn't responding" is visible RUNNING
+21:26:47.196 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:26:47.196 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when "Pixel Launcher isn't responding" is visible SKIPPED
+21:26:47.196 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when ".*isn't responding" is visible RUNNING
+21:26:47.311 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:26:47.311 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when ".*isn't responding" is visible SKIPPED
+21:26:47.311 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run common/anr.yaml COMPLETED
+21:26:47.311 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_01_practice RUNNING
+21:26:47.312 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:26:47.312 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:26:47.579 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_01_practice COMPLETED
+21:26:47.579 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Scroll vertically RUNNING
+21:26:47.579 [ INFO] maestro.Maestro.scrollVertical: Scrolling vertically
+21:26:48.332 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Scroll vertically COMPLETED
+21:26:48.332 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_02_practice_middle RUNNING
+21:26:48.333 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:26:48.333 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:26:48.528 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_02_practice_middle COMPLETED
+21:26:48.528 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Scroll vertically RUNNING
+21:26:48.528 [ INFO] maestro.Maestro.scrollVertical: Scrolling vertically
+21:26:49.253 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Scroll vertically COMPLETED
+21:26:49.253 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_03_practice_bottom RUNNING
+21:26:49.253 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:26:49.254 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:26:49.633 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_03_practice_bottom COMPLETED
+21:26:49.633 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Scrolling UP until "Play level 1" is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled RUNNING
+21:26:50.192 [ WARN] maestro.orchestra.Orchestra.scrollUntilVisible: Error: maestro.MaestroException$ElementNotFound: Element not found: Text matching regex: Play level 1
+21:26:50.194 [ INFO] maestro.Maestro.swipeFromCenter: Swiping DOWN from center
+21:26:51.001 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Scrolling try count: 0, DeviceWidth: 1080, DeviceWidth: 2400
+21:26:51.001 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Element bounds: Bounds(x=470, y=342, width=214, height=53)
+21:26:51.001 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Visibility Percent: 1.0
+21:26:51.001 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Command centerElement: ScrollUntilVisibleCommand(selector=ElementSelector(textRegex=Play level 1, idRegex=null, size=null, below=null, above=null, leftOf=null, rightOf=null, containsChild=null, containsDescendants=null, traits=null, index=null, enabled=null, optional=false, selected=null, checked=null, focused=null, childOf=null, css=null), direction=UP, scrollDuration=601, visibilityPercentage=100, timeout=20000, waitToSettleTimeoutMs=null, centerElement=false, originalSpeedValue=40, label=null, optional=false).centerElement
+21:26:51.001 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: visibilityPercentageNormalized: 1.0
+21:26:51.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Scrolling UP until "Play level 1" is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled COMPLETED
+21:26:51.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "Play level 1" RUNNING
+21:26:51.018 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Play level 1, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[470,342][684,395], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=470, y=342, width=214, height=53))
+21:26:52.183 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+21:26:52.184 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (577, 368) using hierarchy based logic for wait
+21:26:53.001 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+21:26:53.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "Play level 1" COMPLETED
+21:26:53.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run common/anr.yaml RUNNING
+21:26:53.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:26:53.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:26:53.001 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when "Pixel Launcher isn't responding" is visible RUNNING
+21:27:00.012 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:27:00.013 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when "Pixel Launcher isn't responding" is visible SKIPPED
+21:27:00.013 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when ".*isn't responding" is visible RUNNING
+21:27:00.113 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:27:00.113 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when ".*isn't responding" is visible SKIPPED
+21:27:00.113 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run common/anr.yaml COMPLETED
+21:27:00.114 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that id: answer is visible RUNNING
+21:27:00.122 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that id: answer is visible COMPLETED
+21:27:00.122 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+21:27:00.123 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+21:27:00.123 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:00.123 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:00.269 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:00.270 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:00.477 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+21:27:00.477 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_04_question RUNNING
+21:27:00.478 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:27:00.478 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:00.605 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_04_question COMPLETED
+21:27:00.605 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: answer, Index: 0 RUNNING
+21:27:00.655 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=answer, clickable=true, bounds=[53,1140][1027,1287], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.view.View, important-for-accessibility=true, error=}, children=[TreeNode(attributes={text=To encourage something to grow or develop, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[100,1188][980,1239], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), TreeNode(attributes={text=, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[53,1140][1027,1287], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.Button, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false)], clickable=true, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=53, y=1140, width=974, height=147))
+21:27:02.023 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+21:27:02.024 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (540, 1213) using hierarchy based logic for wait
+21:27:02.925 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+21:27:02.925 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: answer, Index: 0 COMPLETED
+21:27:02.925 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "Continue" is visible RUNNING
+21:27:03.217 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "Continue" is visible COMPLETED
+21:27:03.217 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_05_answer RUNNING
+21:27:03.217 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:27:03.217 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:03.392 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_05_answer COMPLETED
+21:27:03.392 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "Continue" RUNNING
+21:27:03.444 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Continue, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[441,2201][639,2258], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=441, y=2201, width=198, height=57))
+21:27:04.609 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+21:27:04.610 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (540, 2229) using hierarchy based logic for wait
+21:27:04.886 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+21:27:04.886 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "Continue" COMPLETED
+21:27:04.886 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+21:27:04.886 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+21:27:04.886 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:04.886 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:05.030 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:05.030 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:05.255 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+21:27:05.255 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "Close" RUNNING
+21:27:05.266 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=, accessibilityText=Close, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=true, bounds=[22,153][148,279], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.Button, important-for-accessibility=true, error=}, children=[], clickable=true, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=22, y=153, width=126, height=126))
+21:27:06.425 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+21:27:06.425 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (85, 216) using hierarchy based logic for wait
+21:27:06.662 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+21:27:06.662 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "Close" COMPLETED
+21:27:06.662 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+21:27:06.663 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+21:27:06.663 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:06.663 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:06.828 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:06.829 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:07.114 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+21:27:07.114 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run common/anr.yaml RUNNING
+21:27:07.114 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:27:07.114 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:27:07.114 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when "Pixel Launcher isn't responding" is visible RUNNING
+21:27:14.217 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:27:14.217 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when "Pixel Launcher isn't responding" is visible SKIPPED
+21:27:14.217 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when ".*isn't responding" is visible RUNNING
+21:27:14.330 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:27:14.330 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when ".*isn't responding" is visible SKIPPED
+21:27:14.330 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run common/anr.yaml COMPLETED
+21:27:14.330 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_06_practice_again RUNNING
+21:27:14.331 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:27:14.331 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:14.510 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_06_practice_again COMPLETED
+21:27:14.510 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "Duels" RUNNING
+21:27:14.565 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={text=Duels, accessibilityText=, hintText=, ignoreBoundsFiltering=false, resource-id=, clickable=false, bounds=[715,2287][784,2321], enabled=true, focused=false, checked=false, scrollable=false, selected=false, class=android.widget.TextView, important-for-accessibility=true, error=}, children=[], clickable=false, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=715, y=2287, width=69, height=34))
+21:27:15.727 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+21:27:15.727 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Tapping at (749, 2304) using hierarchy based logic for wait
+21:27:16.095 [ INFO] maestro.Maestro.hierarchyBasedTap-ogj28Uc: Something has changed in the UI judging by view hierarchy. Proceed.
+21:27:16.095 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "Duels" COMPLETED
+21:27:16.095 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end within 8000 ms RUNNING
+21:27:16.095 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 8000
+21:27:16.095 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:16.095 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:16.293 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:16.293 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:17.135 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:17.135 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:17.252 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+21:27:17.252 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:17.478 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end within 8000 ms COMPLETED
+21:27:17.478 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run common/anr.yaml RUNNING
+21:27:17.478 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+21:27:17.478 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+21:27:17.478 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when "Pixel Launcher isn't responding" is visible RUNNING
+21:27:24.574 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:27:24.575 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when "Pixel Launcher isn't responding" is visible SKIPPED
+21:27:24.575 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Run flow when ".*isn't responding" is visible RUNNING
+21:27:24.683 [ INFO] maestro.orchestra.Orchestra.executeSubflowCommands: [Command execution subflow] CommandSkipped: null
+21:27:24.683 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run flow when ".*isn't responding" is visible SKIPPED
+21:27:24.683 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Run common/anr.yaml COMPLETED
+21:27:24.683 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_07_duels RUNNING
+21:27:24.683 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:27:24.683 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:24.811 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_07_duels COMPLETED
+21:27:24.811 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Scroll vertically RUNNING
+21:27:24.812 [ INFO] maestro.Maestro.scrollVertical: Scrolling vertically
+21:27:25.502 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Scroll vertically COMPLETED
+21:27:25.502 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot 04_08_duels_bottom RUNNING
+21:27:25.503 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+21:27:25.503 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+21:27:25.671 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot 04_08_duels_bottom COMPLETED

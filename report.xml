@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="test" tests="8" failures="0" time="2850.428" timestamp="2026-12-22T20:44:49">
+    <testcase id="00_launch" name="00_launch" classname="00_launch" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/00_launch.yaml" time="23.204" timestamp="2026-12-22T20:44:49" status="SUCCESS"/>
+    <testcase id="01_onboarding" name="01_onboarding" classname="01_onboarding" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/01_onboarding.yaml" time="1958.127" timestamp="2026-12-22T20:45:12" status="SUCCESS"/>
+    <testcase id="02_home" name="02_home" classname="02_home" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/02_home.yaml" time="383.606" timestamp="2026-12-22T21:17:50" status="SUCCESS"/>
+    <testcase id="03_topics" name="03_topics" classname="03_topics" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/03_topics.yaml" time="127.498" timestamp="2026-12-22T21:24:14" status="SUCCESS"/>
+    <testcase id="04_practice_stats" name="04_practice_stats" classname="04_practice_stats" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/04_practice_stats.yaml" time="63.623" timestamp="2026-12-22T21:26:22" status="SUCCESS"/>
+    <testcase id="05_profile_settings" name="05_profile_settings" classname="05_profile_settings" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/05_profile_settings.yaml" time="203.984" timestamp="2026-12-22T21:27:25" status="SUCCESS"/>
+    <testcase id="06_delete_data" name="06_delete_data" classname="06_delete_data" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/06_delete_data.yaml" time="72.778" timestamp="2026-12-22T21:30:49" status="SUCCESS"/>
+    <testcase id="07_relaunch" name="07_relaunch" classname="07_relaunch" file="/home/runner/work/Vocabulary/Vocabulary/android/maestro/07_relaunch.yaml" time="17.301" timestamp="2026-12-22T21:32:02" status="SUCCESS"/>
+  </testsuite>
+</testsuites>
