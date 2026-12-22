@@ -41,19 +41,19 @@
     },
     {
      "name": "Polissíndeto",
-     "line": "Lavrei e ceifei e debulhei e rachei lenha e segei",
+     "line": "Eu arei e colhi e debulhei e rachei lenha e ceifei",
      "what": "Repetir a conjunção “e” entre todos os elementos de uma lista.",
      "effect": "Cada “e” acrescenta um dia de trabalho. A frase cansa de propósito, e quem a ouve sente nos ombros o que ela carregou durante trinta anos."
     },
     {
      "name": "Paralelismo",
-     "line": "Tenho tanto músculo como qualquer homem e posso trabalhar tanto como qualquer homem",
+     "line": "Tenho tanto músculo quanto qualquer homem e posso trabalhar tanto quanto qualquer homem",
      "what": "Construir duas frases segundo o mesmo molde.",
      "effect": "A medida é sempre o homem, e ela a iguala de cada vez. A igualdade não é pedida como um favor: já está provada pelo corpo."
     },
     {
      "name": "Humor",
-     "line": "comer tanto também, se o conseguir",
+     "line": "comer tanto também, se conseguir",
      "what": "Fazer sorrir no meio de um assunto grave.",
      "effect": "A frase provoca o riso e logo a seguir o incômodo: comer tanto como um homem, sim, mas só quando havia comida. A escravidão entra assim, sem ser nomeada."
     }
@@ -95,7 +95,7 @@
    "devices": [
     {
      "name": "Concessão",
-     "line": "Não sou, senhores, dos que creem que se possa suprimir o sofrimento neste mundo",
+     "line": "Não sou, senhores, dos que acreditam que se possa suprimir o sofrimento neste mundo",
      "what": "Dar primeiro razão ao adversário num ponto, para avançar melhor depois.",
      "effect": "A direita espera um sonhador. Ao reconhecer que o sofrimento nunca acabará, Hugo lhe tira o melhor argumento **antes que ela o use**."
     },
@@ -131,15 +131,15 @@
     },
     {
      "name": "Correção",
-     "line": "não é um sinal de alarme: é a carga contra os inimigos da pátria",
+     "line": "não é um sinal de alarme: é o ataque contra os inimigos da pátria",
      "what": "Negar uma palavra para pôr outra no lugar.",
      "effect": "O toque dos sinos mete medo. Danton muda o sentido dele numa frase: o mesmo som deixa de anunciar o perigo e passa a mandar avançar."
     },
     {
      "name": "Metáfora militar",
-     "line": "a carga contra os inimigos da pátria",
+     "line": "o ataque contra os inimigos da pátria",
      "what": "Falar de uma coisa como se fosse outra, sem dizer “como”.",
-     "effect": "A carga é o assalto da cavalaria ou da infantaria. Os deputados sentados nos bancos e os habitantes nas ruas são tratados como soldados já em movimento."
+     "effect": "O ataque é coisa de cavalaria ou de infantaria. Os deputados sentados nos bancos e os habitantes nas ruas são tratados como soldados já em movimento."
     },
     {
      "name": "Primeira pessoa do plural",
@@ -161,7 +161,7 @@
     },
     {
      "name": "Epanortose",
-     "line": "de um rei, e de um rei de Inglaterra",
+     "line": "de um rei, e de um rei da Inglaterra",
      "what": "Retomar uma palavra para a corrigir ou reforçar.",
      "effect": "“Um rei” parecia bastar. O acréscimo faz subir a parada e arrasta os soldados consigo: a coragem dela é a do país deles."
     },
@@ -185,13 +185,13 @@
    "devices": [
     {
      "name": "Interrogação retórica",
-     "line": "O que é, para o escravo americano, o vosso 4 de Julho?",
+     "line": "O que é, para o escravo americano, o vosso Quatro de Julho?",
      "what": "Uma pergunta feita para provocar, a que o próprio orador responde.",
      "effect": "O público veio celebrar. Uma só pergunta muda o ponto de vista: a festa passa a ser vista da senzala, e deixa de ser a mesma."
     },
     {
      "name": "Paralelismo",
-     "line": "a vossa liberdade tão gabada, uma licença ímpia; a vossa grandeza nacional, uma vaidade inchada",
+     "line": "a vossa liberdade tão alardeada, uma licença ímpia; a vossa grandeza nacional, uma vaidade inchada",
      "what": "Construir várias frases segundo o mesmo molde.",
      "effect": "De cada vez, uma palavra nobre e o seu contrário, separados por uma vírgula. Os orgulhos do país caem em série, ao ritmo de um martelo."
     },
@@ -203,7 +203,7 @@
     },
     {
      "name": "Enumeração",
-     "line": "mera bazófia, fraude, engano, impiedade e hipocrisia",
+     "line": "mera bravata, fraude, engano, impiedade e hipocrisia",
      "what": "Alinhar uma série de palavras sem parar.",
      "effect": "Cinco acusações de seguida, da simples fanfarronice à mentira religiosa. A lista não deixa ao ouvinte nenhuma pausa para se desculpar."
     },
@@ -257,7 +257,7 @@
     },
     {
      "name": "Frases curtas justapostas",
-     "line": "Está frio e não temos cobertores; as criancinhas morrem de frio",
+     "line": "Está frio e não temos cobertores; as criancinhas estão morrendo de frio",
      "what": "Pôr fatos simples lado a lado, sem os explicar.",
      "effect": "Os vencedores esperam a declaração de um chefe de guerra. Recebem um pai que conta cobertores. A razão da derrota são as crianças, não as balas."
     },
@@ -293,13 +293,13 @@
     },
     {
      "name": "Negação fingida",
-     "line": "venho sepultar César, não louvá-lo",
+     "line": "venho enterrar César, não louvá-lo",
      "what": "Anunciar que não se fará aquilo que se vai fazer.",
      "effect": "A multidão detesta César nesse momento, e a frase a tranquiliza. Vai se seguir um longo elogio, contado como simples recordação."
     },
     {
      "name": "Antítese",
-     "line": "O mal que os homens fazem sobrevive-lhes; o bem fica muitas vezes enterrado com os seus ossos",
+     "line": "O mal que os homens fazem sobrevive a eles; o bem muitas vezes é enterrado com seus ossos",
      "what": "Pôr frente a frente duas ideias contrárias.",
      "effect": "Parece uma verdade geral, quase um provérbio. Na realidade planta uma dúvida: e se houvesse, neste caixão, um bem que estamos prestes a esquecer?"
     }
@@ -317,13 +317,13 @@
     },
     {
      "name": "Definição",
-     "line": "O seu nome é democracia",
+     "line": "Seu nome é democracia",
      "what": "Dizer o que uma palavra significa.",
      "effect": "A palavra junta em grego “povo” e “poder”, e os adversários a usavam como crítica. Ele agarra nela diante de toda a cidade e faz dela um título de nobreza."
     },
     {
      "name": "Metáfora",
-     "line": "têm a terra inteira por sepulcro",
+     "line": "têm a terra inteira como sepultura",
      "what": "Falar de uma coisa como se fosse outra, sem dizer “como”.",
      "effect": "As famílias têm diante dos olhos um túmulo pequeno. Péricles o alarga até o horizonte: os seus filhos ficam na memória de todos, e não debaixo de uma pedra."
     },
@@ -341,7 +341,7 @@
    "devices": [
     {
      "name": "Paradoxo",
-     "line": "o que não sei, também não julgo saber",
+     "line": "o que não sei, também não penso saber",
      "what": "Uma ideia que parece se contradizer e no entanto é justa.",
      "effect": "O mais sábio seria aquele que conhece a sua ignorância. Os jurados ouvem ao mesmo tempo uma lição de modéstia e uma provocação: e vocês, sabem que não sabem?"
     },
@@ -359,9 +359,9 @@
     },
     {
      "name": "Antítese",
-     "line": "o que não sei, também não julgo saber",
+     "line": "o que não sei, também não penso saber",
      "what": "Opor duas ideias próximas para mostrar a diferença.",
-     "effect": "Saber e julgar que se sabe: toda a sua filosofia está neste intervalo. Foi por passar a vida a medi-lo nos outros que acabou no tribunal."
+     "effect": "Saber e pensar que se sabe: toda a sua filosofia está neste intervalo. Foi por passar a vida a medi-lo nos outros que acabou no tribunal."
     }
    ],
    "after": "Declarado culpado por uma maioria curta, propõe como “castigo” ser alimentado pela cidade como um campeão. Os jurados, ofendidos, votam a morte. Espera um mês na prisão, **recusa a fuga que os amigos prepararam** e bebe a cicuta, um veneno. Não escreveu nada. Platão, que tinha uns 28 anos, passou o resto da vida a fazê-lo falar, e a filosofia ocidental parte dali."
@@ -401,7 +401,7 @@
    "devices": [
     {
      "name": "Condição",
-     "line": "A menos que seja convencido por testemunhos da Escritura",
+     "line": "A menos que eu seja convencido por testemunhos da Escritura",
      "what": "Aceitar uma coisa, mas só se outra se verificar.",
      "effect": "Parece uma abertura: provem-me e eu cedo. Na verdade, muda o juiz. Já não é o papa nem o imperador quem decide, é o texto que cada um pode ler."
     },
@@ -413,7 +413,7 @@
     },
     {
      "name": "Gradação",
-     "line": "não posso nem quero retratar-me de nada",
+     "line": "não posso nem quero me retratar de nada",
      "what": "Dispor os elementos por ordem crescente.",
      "effect": "“Não posso” seria uma desculpa. “Nem quero” fecha a porta. E “de nada” tira aos negociadores a esperança de um meio-termo."
     },
@@ -431,7 +431,7 @@
    "devices": [
     {
      "name": "Interrogação retórica",
-     "line": "Porque ficamos aqui parados? O que desejam os cavalheiros? O que pretendem?",
+     "line": "Por que ficamos aqui parados? O que desejam os cavalheiros? O que pretendem?",
      "what": "Uma pergunta que acusa em vez de pedir informação.",
      "effect": "Três perguntas de seguida, sem deixar tempo para responder. Os prudentes, tratados de “cavalheiros”, parecem de repente homens sentados enquanto outros se batem."
     },
@@ -467,7 +467,7 @@
     },
     {
      "name": "Antítese",
-     "line": "pela vontade do povo […] senão pelo poder das baionetas",
+     "line": "pela vontade do povo […] pelo poder das baionetas",
      "what": "Pôr frente a frente duas ideias contrárias.",
      "effect": "De um lado o direito, do outro a força. A frase tira ao rei a legitimidade e lhe deixa só as armas. É a revolução inteira em duas metades."
     },
@@ -491,9 +491,9 @@
    "devices": [
     {
      "name": "Oxímoro",
-     "line": "assassínios jurídicos",
+     "line": "assassinatos jurídicos",
      "what": "Juntar duas palavras que se contradizem.",
-     "effect": "O assassínio é o crime que a lei castiga. Colar-lhe “jurídicos” é acusar o juiz e o carrasco do mesmo ato que condenam."
+     "effect": "O assassinato é o crime que a lei castiga. Colar-lhe “jurídicos” é acusar o juiz e o carrasco do mesmo ato que condenam."
     },
     {
      "name": "Antítese",
@@ -509,7 +509,7 @@
     },
     {
      "name": "Comparação",
-     "line": "Um homem feito que degola uma criança que pode desarmar e punir parece um monstro",
+     "line": "Um homem feito que degola uma criança que ele pode desarmar e punir parece um monstro",
      "what": "Aproximar duas situações para as fazer julgar da mesma forma.",
      "effect": "Diante do Estado, o acusado preso é tão fraco como uma criança. O castigo deixa de parecer coragem ou justiça e passa a parecer covardia."
     }
@@ -611,7 +611,7 @@
    "devices": [
     {
      "name": "Antítese",
-     "line": "O dia e a noite não podem habitar juntos",
+     "line": "O dia e a noite não podem morar juntos",
      "what": "Pôr frente a frente duas ideias contrárias.",
      "effect": "Não acusa ninguém: descreve uma lei da natureza. A separação dos dois povos se torna tão inevitável como a manhã, e por isso mais triste."
     },
@@ -623,13 +623,13 @@
     },
     {
      "name": "Paradoxo",
-     "line": "estas margens fervilharão dos mortos invisíveis da minha tribo",
+     "line": "estas praias fervilharão com os mortos invisíveis da minha tribo",
      "what": "Uma ideia que parece se contradizer.",
      "effect": "Os vivos partiram e as praias estão cheias. Os colonos compram um terreno que julgam vazio, e o chefe os avisa de que nunca lá estarão sozinhos."
     },
     {
      "name": "Correção",
-     "line": "Mortos, disse eu? Não há morte, apenas uma mudança de mundos",
+     "line": "Mortos, eu disse? Não existe morte, apenas uma mudança de mundos",
      "what": "Voltar atrás numa palavra para a substituir por outra.",
      "effect": "O orador finge se ter enganado. O lamento muda de sentido no último instante, e quem parecia vencido passa a falar de mais alto do que o vencedor."
     }
@@ -653,13 +653,13 @@
     },
     {
      "name": "Correção",
-     "line": "não nós, os cidadãos homens brancos; nem ainda nós, os cidadãos homens; mas nós, o povo inteiro",
+     "line": "não nós, os cidadãos homens brancos; nem mesmo nós, os cidadãos homens; mas nós, o povo inteiro",
      "what": "Afastar duas respostas para impor a terceira.",
      "effect": "O círculo se alarga a cada passo: brancos, homens, todos. Quem quiser excluir as mulheres tem de acrescentar palavras que não estão na lei."
     },
     {
      "name": "Antítese",
-     "line": "não para dar as bênçãos da liberdade, mas para as garantir",
+     "line": "não para dar as bênçãos da liberdade, mas para garanti-las",
      "what": "Pôr frente a frente duas ideias próximas para mostrar a diferença.",
      "effect": "Dar é um favor, garantir é uma obrigação. O Estado não ofereceu a liberdade às mulheres, logo não a pode recusar."
     }
@@ -671,7 +671,7 @@
    "devices": [
     {
      "name": "Anáfora",
-     "line": "Não quero defender-me, não quero ser defendida",
+     "line": "Não quero me defender, não quero ser defendida",
      "what": "Repetir as mesmas palavras no começo de cada frase.",
      "effect": "Um processo precisa de uma defesa. Ao recusá-la duas vezes, tira aos juízes o papel de árbitros: já não julgam, só podem matar ou ceder."
     },
@@ -683,13 +683,13 @@
     },
     {
      "name": "Sinédoque",
-     "line": "todo o coração que bate pela liberdade",
+     "line": "todo coração que bate pela liberdade",
      "what": "Nomear uma parte da pessoa ou da coisa em vez do todo.",
      "effect": "O coração está no lugar da pessoa, e é também o alvo do pelotão. Fala dela, de Ferré e de todos os fuzilados, sem dizer um nome."
     },
     {
      "name": "Desafio",
-     "line": "Se não forem uns covardes, matem-me!",
+     "line": "Se vocês não são covardes, matem-me!",
      "what": "Provocar o adversário para o pôr em dificuldade.",
      "effect": "Os oficiais só têm duas saídas, e perdem em ambas: matá-la é lhe obedecer, poupá-la é aceitar o insulto."
     }
@@ -731,19 +731,19 @@
    "devices": [
     {
      "name": "Metáfora prolongada",
-     "line": "na arena, cujo rosto está manchado de pó, suor e sangue",
+     "line": "na arena, cujo rosto está manchado de poeira, suor e sangue",
      "what": "Desenvolver uma mesma imagem ao longo de várias frases.",
      "effect": "A vida pública se torna um combate de gladiadores. O público da Sorbonne, bem vestido e sentado, percebe de repente que está nas bancadas."
     },
     {
      "name": "Antítese",
-     "line": "Não é o crítico que conta […] O mérito pertence ao homem que está de facto na arena",
+     "line": "Não é o crítico que conta […] O mérito pertence ao homem que está de fato na arena",
      "what": "Pôr frente a frente duas ideias contrárias.",
      "effect": "De um lado quem aponta, do outro quem tenta. Falando a professores e estudantes, cujo ofício é julgar, a frase é uma provocação amável."
     },
     {
      "name": "Anáfora",
-     "line": "que luta com valentia; que erra, que fica aquém uma e outra vez",
+     "line": "que luta com valentia; que erra, que falha repetidas vezes",
      "what": "Repetir a mesma palavra no começo de cada elemento.",
      "effect": "Os “que” caem como golpes, e o herói os recebe: luta, erra, falha, recomeça. O retrato inclui os fracassos em vez de os esconder."
     },
@@ -767,19 +767,19 @@
     },
     {
      "name": "Alusão",
-     "line": "entre dar-nos a liberdade ou dar-nos a morte",
+     "line": "entre nos dar a liberdade ou nos dar a morte",
      "what": "Recordar uma frase célebre sem a nomear.",
      "effect": "Os americanos aprenderam na escola as palavras de Patrick Henry contra os ingleses. Se eram heroicas na boca dele, como podem ser um crime na boca de uma mulher?"
     },
     {
      "name": "Dilema",
-     "line": "Poremos o inimigo na posição de ter de escolher",
+     "line": "Vamos colocar o inimigo na posição de ter que escolher",
      "what": "Deixar ao adversário apenas duas saídas.",
      "effect": "O governo pode ceder ou deixar morrer mulheres diante do mundo inteiro. A greve de fome vira a força do Estado contra ele próprio."
     },
     {
      "name": "Ironia",
-     "line": "parece estranho que seja preciso explicá-lo",
+     "line": "parece estranho que seja preciso explicar isso",
      "what": "Dizer com calma uma coisa que devia escandalizar.",
      "effect": "Num país nascido de uma revolta, ninguém pede a um homem que justifique a sua luta pela liberdade. O reparo, feito de passagem, põe a sala do lado dela."
     }
@@ -821,13 +821,13 @@
     },
     {
      "name": "Vocabulário religioso",
-     "line": "Eis um mantra, um mantra curto, que vos dou",
+     "line": "Eis um mantra, um mantra curto, que dou a vocês",
      "what": "Usar numa causa palavras de outro domínio.",
      "effect": "O mantra é uma fórmula que se repete para rezar. A política entra assim na vida diária de quem não lê jornais: basta uma frase, dita até ficar."
     },
     {
      "name": "Hipérbole",
-     "line": "deixar que cada respiração vossa lhe dê expressão",
+     "line": "deixar que cada respiração sua lhe dê expressão",
      "what": "Exagerar para dar mais força à ideia.",
      "effect": "Respira-se sem pensar, milhares de vezes por dia. É essa constância que ele pede, e não uma explosão de cólera numa só noite."
     },
@@ -2041,6 +2041,29 @@
     }
    ],
    "closing": "As palavras mais famosas dessa noite foram curtas: agir ou morrer. A imagem mostra como a preparação podia ser silenciosa, dois homens e um lápis. Esconde o que veio a seguir: a prisão dos dois antes de o sol nascer."
+  },
+  "lesson_p_rui_barbosa": {
+   "title": "Rui Barbosa em seus últimos anos",
+   "intro": "Esta fotografia, atribuída a F. Diaz, mostra o jurista Rui Barbosa na velhice. Ele escreveu a Oração aos Moços para os formandos de Direito de São Paulo em 1920 e 1921, doente demais para lê-la em pessoa, e morreu em março de 1923.",
+   "details": [
+    {
+     "title": "Os olhos atrás das lentes",
+     "text": "Os óculos pequenos se apoiam no nariz, sem hastes visíveis. Atrás deles, os olhos encaram a câmera, com uma sobrancelha mais alta que a outra. O rosto é estreito e seco. É o olhar de quem passou a vida lendo."
+    },
+    {
+     "title": "O triângulo da camisa",
+     "text": "O colarinho alto, a gravata branca e a camisa formam um só triângulo claro que aponta para baixo. O resto é um paletó preto sem detalhes. É roupa de cerimônia, própria de um senador ou de um advogado. Nada aqui quer parecer descontraído."
+    },
+    {
+     "title": "O nome no canto",
+     "text": "À esquerda, sobre o fundo, há um nome escrito em branco. Os estúdios assinavam assim os retratos, como faziam os pintores. A fotografia vira um produto com autor, que podia ser impresso, vendido e dado de presente."
+    },
+    {
+     "title": "Poeira e um longo risco",
+     "text": "Pontinhos brancos cobrem o paletó, e uma linha fina o atravessa de lado a lado. São marcas do tempo e da impressão. A imagem foi copiada mais de uma vez, e cada cópia levou um pouco da sua suavidade."
+    }
+   ],
+   "closing": "Ele parece um juiz, e o discurso pergunta como deve ser um bom juiz. O que o retrato não pode mostrar é a ternura daquele texto, a despedida de estudantes que a doença o impediu de encontrar."
   }
  }
 }
