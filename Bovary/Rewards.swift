@@ -303,11 +303,28 @@ struct HandwrittenWords: View {
     var color: Color = .white.opacity(0.1)
     var size: CGFloat = 40
 
-    private static let words = ["serene", "candid", "vivid", "ponder", "zeal", "lucid",
+    private static let english = ["serene", "candid", "vivid", "ponder", "zeal", "lucid",
                                 "witty", "bold", "subtle", "yearn", "quaint", "brisk",
                                 "novel", "humble", "frugal", "swift", "naive", "elusive"]
 
+    /// In the member's language: the words of its test, short enough to scatter.
+    private static func words(in language: String) -> [String] {
+        if let cache, cache.language == language { return cache.words }
+        struct Entry: Decodable { let word: String }
+        var found: [String] = []
+        if language != "en", let url = Bundle.main.url(forResource: "testwords_\(language)", withExtension: "json"),
+           let data = try? Data(contentsOf: url), let entries = try? JSONDecoder().decode([Entry].self, from: data) {
+            found = entries.map(\.word).filter { $0.count <= 11 && !$0.contains(" ") }
+        }
+        let words = found.count < 6 ? english : found
+        cache = (language, words)
+        return words
+    }
+
+    private static var cache: (language: String, words: [String])?
+
     var body: some View {
+        let words = Self.words(in: Translations.language.rawValue)
         GeometryReader { proxy in
             let columns = 3
             let rows = Int(proxy.size.height / 120) + 1
@@ -315,7 +332,7 @@ struct HandwrittenWords: View {
                 let column = index % columns
                 let row = index / columns
                 let jitter = CGFloat((index * 37) % 40) - 20
-                Text(verbatim: Self.words[index % Self.words.count])
+                Text(verbatim: words[index % words.count])
                     .font(.hand(size + CGFloat((index * 7) % 14)))
                     .foregroundStyle(color)
                     .rotationEffect(.degrees(Double((index * 53) % 24) - 12))

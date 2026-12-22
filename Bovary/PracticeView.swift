@@ -98,7 +98,7 @@ struct PracticeView: View {
         } label: {
             PracticeFeatureCard(
                 kicker: tr("Spaced review"),
-                title: tr("%@ words to review", "\(due)"),
+                title: due == 1 ? tr("1 word to review") : tr("%@ words to review", "\(due)"),
                 detail: tr("Recall them now, just before they slip away: that's what makes them stay."),
                 art: "obj_magnifier",
                 cta: tr("Review now"),

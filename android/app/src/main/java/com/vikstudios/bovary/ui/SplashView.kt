@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.ui.onboarding.WordTest
 
 /** How long the splash stays before it fades out (1.4 s on iOS, RootView in BovaryApp.swift). */
 const val SPLASH_MILLIS = 1400L
@@ -86,11 +87,18 @@ fun SplashView() {
     }
 }
 
+private val ENGLISH_WORDS = listOf("serene", "candid", "vivid", "ponder", "zeal", "lucid", "witty", "bold", "subtle",
+    "yearn", "quaint", "brisk", "novel", "humble", "frugal", "swift", "naive", "elusive")
+
 /** Words written by hand, scattered and tilted, behind a coloured page. */
 @Composable
 fun HandwrittenWords(color: Color = Color.White.copy(alpha = 0.1f), size: Int = 40, modifier: Modifier = Modifier) {
-    val words = listOf("serene", "candid", "vivid", "ponder", "zeal", "lucid", "witty", "bold", "subtle", "yearn",
-        "quaint", "brisk", "novel", "humble", "frugal", "swift", "naive", "elusive")
+    // In the member's language: the words of its test, short enough to scatter.
+    val words = remember(Translations.language) {
+        val found = if (Translations.language.code == "en") emptyList()
+            else WordTest.cards.map { it.word }.filter { it.length <= 11 && ' ' !in it }
+        if (found.size < 6) ENGLISH_WORDS else found
+    }
     BoxWithConstraints(modifier.clearAndSetSemantics {}) {
         val columns = 3
         val rows = (maxHeight.value / 120).toInt() + 1

@@ -82,7 +82,7 @@ private fun WaitingWordsCard(modifier: Modifier = Modifier) {
     if (due == 0) return MissedCard(modifier)
     PracticeFeatureCard(
         kicker = tr("Spaced review"),
-        title = tr("%@ words to review", "$due"),
+        title = if (due == 1) tr("1 word to review") else tr("%@ words to review", "$due"),
         detail = tr("Recall them now, just before they slip away: that's what makes them stay."),
         art = "obj_magnifier", cta = tr("Review now"), tint = Palette.plum, modifier = modifier,
     ) { play(GameMode.REVIEW) }
