@@ -2,7 +2,15 @@ package com.vikstudios.bovary.data
 
 import androidx.compose.runtime.mutableStateOf
 import com.vikstudios.bovary.ui.components.LessonText
+import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
+import kotlinx.serialization.json.JsonDecoder
+import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
 import java.util.Locale
 
 // The lessons, as on iOS (`Lessons.swift`): a word or a great speech told
@@ -24,6 +32,9 @@ data class Lesson(
     /** The picture of the page in the feed. */
     val cover: String = "",
     val steps: List<LessonStep> = emptyList(),
+    /** When, where, in what work and before whom: speeches and quotations. */
+    @Serializable(with = LessonContextSerializer::class)
+    val context: LessonContext? = null,
 ) {
     val isWord: Boolean get() = kind == WORD
 
@@ -72,6 +83,39 @@ data class Lesson(
         const val SPEECH = "speech"
         const val QUOTE = "quote"
     }
+}
+
+/** The setting of a speech or a quotation. A fact nobody is sure of is left out. */
+data class LessonContext(
+    /** "9 juillet 1849", or the year a book came out. */
+    val date: String? = null,
+    /** "Assemblée législative, Paris". */
+    val place: String? = null,
+    /** The work a quotation comes from, or the occasion of a speech. */
+    val work: String? = null,
+    /** Who was listening, or who it was written to. */
+    val audience: String? = null,
+    /** Two sentences: who speaks, what is happening, what is at stake. */
+    val scene: String? = null,
+) {
+    val isEmpty: Boolean get() = listOfNotNull(date, place, work, audience, scene).isEmpty()
+
+    /** "9 juillet 1849 · Assemblée législative, Paris", for a single line. */
+    val line: String get() = listOfNotNull(date, place).joinToString(" · ")
+}
+
+/** Reads what it can of a context: one that is badly written never costs the whole file of lessons. */
+internal object LessonContextSerializer : KSerializer<LessonContext?> {
+    override val descriptor = JsonElement.serializer().descriptor
+
+    override fun deserialize(decoder: Decoder): LessonContext? {
+        val fields = (decoder as JsonDecoder).decodeJsonElement() as? JsonObject ?: return null
+        fun text(key: String) = (fields[key] as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+        return LessonContext(text("date"), text("place"), text("work"), text("audience"), text("scene"))
+            .takeUnless { it.isEmpty }
+    }
+
+    override fun serialize(encoder: Encoder, value: LessonContext?) = error("Lessons are only read")
 }
 
 /**
@@ -210,14 +254,18 @@ object LessonProgress {
 
 /**
  * The passages of a lesson as it is read: a word begins with its entry of the
- * catalogue ("intro"), a speech ends with the speech itself ("speech").
+ * catalogue ("intro"), a speech or a quotation gives its setting after its
+ * title ("context"), and a speech ends with the speech itself ("speech").
  */
 object LessonIntro {
-    fun steps(lesson: Lesson): List<LessonStep> = when (lesson.kind) {
-        Lesson.SPEECH ->
-            if (SpeechText.has(lesson)) lesson.steps + LessonStep(type = "speech", text = lesson.id) else lesson.steps
-        Lesson.WORD -> listOfNotNull(intro(lesson)) + lesson.steps
-        else -> lesson.steps
+    fun steps(lesson: Lesson): List<LessonStep> {
+        if (lesson.isWord) return listOfNotNull(intro(lesson)) + lesson.steps
+        val told = lesson.steps.toMutableList()
+        // Its setting right after its title, before the story begins.
+        if (lesson.context != null) told.add(told.indexOfFirst { it.type == "title" } + 1, LessonStep(type = "context"))
+        // A speech ends with the speech itself, to read after its story.
+        if (lesson.kind == Lesson.SPEECH && SpeechText.has(lesson)) told += LessonStep(type = "speech", text = lesson.id)
+        return told
     }
 
     private fun intro(lesson: Lesson): LessonStep? {
@@ -257,8 +305,23 @@ data class SpeechText(
     val languageName: String
         get() {
             val locale = Translations.language.locale
-            return Locale.forLanguageTag(lang).getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) }
+            fun name(code: String) = Locale.forLanguageTag(code).getDisplayLanguage(locale)
+            // A system that does not know Ancient Greek says Greek.
+            val known = name(lang).takeIf { it.isNotEmpty() && it != lang } ?: if (lang == "grc") name("el") else lang
+            return known.replaceFirstChar { it.titlecase(locale) }
         }
+
+    /** The member's language is the original's ("pt" for pt-BR and pt-PT). */
+    fun isReadIn(member: String): Boolean =
+        lang == member || lang.startsWith("$member-") || member.startsWith("$lang-")
+
+    /** The translation to show under the original, none when the member reads the original's own language. */
+    fun translation(member: String): String? {
+        if (isReadIn(member)) return null
+        val written = translations.orEmpty()
+        // pt-BR and pt-PT share a translation when only one is written.
+        return written[member] ?: written.entries.sortedBy { it.key }.firstOrNull { it.key.startsWith(member.take(2)) }?.value
+    }
 
     companion object {
         private val all: Map<String, SpeechText> by lazy {

@@ -2,11 +2,11 @@ package com.vikstudios.bovary
 
 import com.vikstudios.bovary.data.AppLanguage
 import com.vikstudios.bovary.data.Catalog
+import com.vikstudios.bovary.data.Curiosity
 import com.vikstudios.bovary.data.Dice
 import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.FeedFilter
 import com.vikstudios.bovary.data.FeedItem
-import com.vikstudios.bovary.data.FeedQuiz
 import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.Word
@@ -52,51 +52,51 @@ class FeedTest {
         assertEquals(20, feed.size)
     }
 
-    @Test fun aLessonStandsForItsWordAndAGreatSpeechComesAfterTheThird() {
-        val words = catalogue(8)
-        val told = mapOf("word1" to Lesson("word1"), "word5" to Lesson("word5"))
-        val stories = listOf(Lesson("speech-a", kind = "speech"), Lesson("speech-b", kind = "speech"))
-        val items = FeedItem.lessons(words, stories) { told[it] }
-        val keys = items.map { it.key }
-        assertEquals(listOf("word0", "lesson:word1", "word2", "lesson:speech-a", "word3", "word4", "lesson:word5",
-            "word6", "word7"), keys)
-        // Never after the last word.
-        assertEquals("lesson:speech-a", FeedItem.lessons(words.take(4), stories) { null }[3].key)
-        assertEquals(3, FeedItem.lessons(words.take(3), stories) { null }.size)
+    private fun kinds(items: List<FeedItem>) = items.joinToString("") {
+        when (it.base) {
+            is FeedItem.OfWord -> "w"
+            is FeedItem.OfLesson -> "l"
+            is FeedItem.OfIdiom -> "e"
+            is FeedItem.OfCuriosity -> "c"
+            is FeedItem.Again -> "+"
+        }
     }
 
-    @Test fun somethingToPlayWithComesAfterEverySecondWord() {
-        Catalog.use(catalogue(60))
-        val words = Catalog.all.take(8)
-        val idioms = listOf(idiom("a"), idiom("b"))
-        val items = FeedItem.layout(words, idioms, history = emptySet())
-        val kinds = items.map {
-            when (it) {
-                is FeedItem.OfWord -> "w"
-                is FeedItem.OfIdiom -> "e"
-                is FeedItem.OfQuiz -> if (it.quiz.kind == FeedQuiz.Kind.GUESS) "g" else "r"
-                is FeedItem.OfLesson -> "l"
-                is FeedItem.OfCuriosity -> "c"
-                is FeedItem.Again -> "+"
-            }
-        }
-        assertEquals(listOf("w", "w", "g", "w", "w", "e", "w", "w", "r", "w", "w"), kinds)
-        // The question asks back a word just seen; the word to guess is a new one.
-        assertEquals(words[4], (items[8] as FeedItem.OfQuiz).quiz.word)
-        assertTrue((items[2] as FeedItem.OfQuiz).quiz.word !in words)
+    @Test fun storiesExpressionsAndQuestionsComeInAmongTheWords() {
+        val words = catalogue(20)
+        val told = mapOf("word1" to Lesson("word1"))
+        val stories = List(5) { Lesson("speech-$it", kind = Lesson.SPEECH) }
+        val idioms = List(5) { idiom("$it") }
+        val questions = List(5) { Curiosity("$it", "Why $it?") }
+        val items = FeedItem.layout(words, stories, idioms, questions) { told[it] }
+        // Questions after the words 1, 7, 13, 19; stories after 3, 9, 15; expressions after 5, 10, 15.
+        assertEquals("wclwlwwewwcwwlwewwwcwwlewwwwcw", kinds(items))
+        assertEquals("lesson:word1", items[2].key)
         assertEquals(items.size, items.map { it.key }.toSet().size)
     }
 
-    @Test fun aQuestionAlwaysHasTheSameThreeChoicesWithTheAnswerAmongThem() {
-        Catalog.use(catalogue(60))
-        val word = Catalog.all[7]
-        for (kind in FeedQuiz.Kind.entries) {
-            val quiz = FeedQuiz(3, word, kind)
-            assertEquals(3, quiz.options.size)
-            assertEquals(3, quiz.options.toSet().size)
-            assertTrue(quiz.answer in quiz.options)
-            assertEquals(quiz.options, FeedQuiz(3, word, kind).options)
-        }
+    @Test fun nothingComesAfterTheLastWordNorFromEmptyLists() {
+        val stories = listOf(Lesson("speech", kind = Lesson.SPEECH))
+        assertEquals(3, FeedItem.layout(catalogue(3), stories, listOf(idiom("a")), emptyList()) { null }.size)
+        assertEquals("wwwwwwww", kinds(FeedItem.layout(catalogue(8), emptyList(), emptyList(), emptyList()) { null }))
+    }
+
+    @Test fun thePagesAddedBelowGoRoundEveryListAndKeepKeysOfTheirOwn() {
+        val words = catalogue(4)
+        val stories = List(2) { Lesson("speech-$it", kind = Lesson.SPEECH) }
+        val idioms = List(3) { idiom("$it") }
+        val questions = List(3) { Curiosity("$it", "Why $it?") }
+        val tail = FeedItem.Tail(story = 1, idiom = 2, curiosity = 0)
+        val first = tail.next(words, stories, idioms, questions) { null }
+        assertEquals("wcwwlwwewwlcwwlwe".length, first.size)
+        assertEquals("wcwwlwwewlwcwwlwe", kinds(first))
+        assertEquals("lesson:speech-1#5", first[4].key)
+        assertEquals("idiom:2#8", first[7].key)
+        val both = first + tail.next(words, stories, idioms, questions) { null }
+        assertEquals(both.size, both.map { it.key }.toSet().size)
+        // The words go on where the first batch stopped.
+        assertEquals("word2", (both[first.size].base as FeedItem.OfWord).word.text)
+        assertTrue(tail.next(emptyList(), stories, idioms, questions) { null }.isEmpty())
     }
 
     @Test fun theDiceRollTheSameWayForTheSameText() {

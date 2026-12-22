@@ -12,10 +12,6 @@ sealed interface FeedItem {
         override val key: String get() = IDIOM_PREFIX + idiom.id
     }
 
-    data class OfQuiz(val quiz: FeedQuiz) : FeedItem {
-        override val key: String get() = QUIZ_PREFIX + quiz.slot
-    }
-
     /** A word or a great speech told with pictures. */
     data class OfLesson(val lesson: Lesson) : FeedItem {
         override val key: String get() = LESSON_PREFIX + lesson.id
@@ -43,50 +39,72 @@ sealed interface FeedItem {
         /** The page that ends the feed of a free member for the day. */
         const val GATE_KEY = "gate:feed"
         const val IDIOM_PREFIX = "idiom:"
-        const val QUIZ_PREFIX = "quiz:"
         const val LESSON_PREFIX = "lesson:"
 
-        /**
-         * The feed of a language that has lessons, as on iOS: the words, each
-         * as its illustrated lesson when it has one, and a great speech after
-         * the third word, the ninth, the fifteenth. Never after the last word.
-         */
-        fun lessons(words: List<Word>, stories: List<Lesson>, told: (String) -> Lesson?): List<FeedItem> {
-            val result = mutableListOf<FeedItem>()
-            val pending = ArrayDeque(stories)
-            words.forEachIndexed { index, word ->
-                val lesson = told(word.text)
-                result.add(if (lesson != null) OfLesson(lesson) else OfWord(word))
-                val shown = index + 1
-                if (shown >= words.size) return@forEachIndexed
-                if (shown % 6 == 3) pending.removeFirstOrNull()?.let { result.add(OfLesson(it)) }
-            }
-            return result
-        }
+        /** The page of a word: its illustrated lesson when it has one. */
+        private fun page(word: Word, told: (String) -> Lesson?): FeedItem = told(word.text)?.let(::OfLesson) ?: OfWord(word)
 
         /**
-         * The words, and after every second one something to play with, in
-         * turn: a new word to guess, an expression and its story, a question
-         * on a word seen a moment ago, another expression. Never after the last word.
+         * Today's words, each as its illustrated lesson when it has one, and
+         * among them a great speech or a quotation after the third word, the
+         * ninth, the fifteenth; an expression after every fifth; a question
+         * after the first, the seventh, the thirteenth. Never after the last word.
          */
-        fun layout(words: List<Word>, idioms: List<Idiom>, history: Set<String>): List<FeedItem> {
-            val result = mutableListOf<FeedItem>()
-            val pending = ArrayDeque(idioms)
-            val excluded = words.map { it.text }.toMutableSet().apply { addAll(history) }
-            words.forEachIndexed { index, word ->
-                result.add(OfWord(word))
+        fun layout(
+            words: List<Word>,
+            stories: List<Lesson>,
+            idioms: List<Idiom>,
+            curiosities: List<Curiosity>,
+            told: (String) -> Lesson?,
+        ): List<FeedItem> {
+            val pendingStories = ArrayDeque(stories)
+            val pendingIdioms = ArrayDeque(idioms)
+            val pendingQuestions = ArrayDeque(curiosities)
+            return words.flatMapIndexed { index, word ->
                 val shown = index + 1
-                if (shown % 2 != 0 || shown >= words.size) return@forEachIndexed
-                when ((shown / 2 - 1) % 4) {
-                    0 -> FeedQuiz.fresh(index, excluded)?.let { fresh ->
-                        excluded.add(fresh.text)
-                        result.add(OfQuiz(FeedQuiz(index, fresh, FeedQuiz.Kind.GUESS)))
-                    }
-                    2 -> if (index >= 1) result.add(OfQuiz(FeedQuiz(index, words[index - 1], FeedQuiz.Kind.RECALL)))
-                    else -> pending.removeFirstOrNull()?.let { result.add(OfIdiom(it)) }
-                }
+                val between = shown < words.size
+                listOfNotNull(
+                    page(word, told),
+                    if (between && shown % 6 == 3) pendingStories.removeFirstOrNull()?.let(::OfLesson) else null,
+                    if (between && shown % 5 == 0) pendingIdioms.removeFirstOrNull()?.let(::OfIdiom) else null,
+                    if (between && shown % 6 == 1) pendingQuestions.removeFirstOrNull()?.let(::OfCuriosity) else null,
+                )
             }
-            return result
+        }
+    }
+
+    /**
+     * The pages added below today's, a batch at a time, so the feed never
+     * ends. It goes round each list from where today's pages stopped, and
+     * numbers what it adds.
+     */
+    class Tail(private var story: Int = 0, private var idiom: Int = 0, private var curiosity: Int = 0) {
+        private var serial = 0
+        private var word = 0
+
+        fun next(
+            words: List<Word>,
+            stories: List<Lesson>,
+            idioms: List<Idiom>,
+            curiosities: List<Curiosity>,
+            told: (String) -> Lesson?,
+        ): List<FeedItem> {
+            if (words.isEmpty()) return emptyList()
+            val added = mutableListOf<FeedItem>()
+            fun add(item: FeedItem) = added.add(Again(item, ++serial))
+            repeat(BATCH) { step ->
+                add(page(words[word++ % words.size], told))
+                if (step % 3 == 2 && stories.isNotEmpty()) add(OfLesson(stories[story++ % stories.size]))
+                // A question about a word, twice in ten pages, away from the stories.
+                if (step % 6 == 0 && curiosities.isNotEmpty()) add(OfCuriosity(curiosities[curiosity++ % curiosities.size]))
+                // An expression of the language every five pages or so, unread ones first.
+                if (step % 5 == 4 && idioms.isNotEmpty()) add(OfIdiom(idioms[idiom++ % idioms.size]))
+            }
+            return added
+        }
+
+        private companion object {
+            const val BATCH = 10
         }
     }
 }

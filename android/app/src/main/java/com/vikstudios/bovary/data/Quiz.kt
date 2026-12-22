@@ -24,6 +24,8 @@ data class QuoteItem(
     val date: String,
     /** The lesson's hook and first paragraph: the story behind the words. */
     val story: String,
+    /** Where it was said and the work it comes from: "Paris · Le Cid, acte II". */
+    val origin: String = "",
 )
 
 /** The quotation lessons of the language being learned, turned into what a question needs. */
@@ -59,7 +61,8 @@ object QuoteBank {
         if (author.isEmpty()) return null
         val first = lesson.steps.firstOrNull { it.type == "text" }?.text?.let(::plain).orEmpty()
         val story = listOf(plain(lesson.hook), first).filter { it.isNotEmpty() }.joinToString("\n\n")
-        return QuoteItem(lesson.id, text, translation, author, if (dated) tail else "", story)
+        return QuoteItem(lesson.id, text, translation, author, if (dated) tail else "", story,
+            listOfNotNull(lesson.context?.place, lesson.context?.work).joinToString(" · "))
     }
 
     /** Whether a text is written without spaces between words (Japanese, Chinese). */
