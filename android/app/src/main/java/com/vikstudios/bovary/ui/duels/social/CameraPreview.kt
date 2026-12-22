@@ -17,9 +17,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.google.zxing.PlanarYUVLuminanceSource
+import java.util.concurrent.Executors
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.awaitCancellation
-import java.util.concurrent.Executors
 
 /** What the camera sees; `onCode` gets the text of each QR code, on the main thread. */
 @Composable

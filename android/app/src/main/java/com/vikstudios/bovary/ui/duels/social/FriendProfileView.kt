@@ -4,9 +4,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -76,9 +76,9 @@ import com.vikstudios.bovary.ui.duels.kit.dsStagger
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import com.vikstudios.bovary.ui.tracked
-import kotlinx.coroutines.launch
 import java.time.Instant
 import java.util.Locale
+import kotlinx.coroutines.launch
 
 /**
  * A friend's page: who they are and whether they are here, the challenge,

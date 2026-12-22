@@ -72,9 +72,9 @@ import com.vikstudios.bovary.ui.duels.kit.DuelTrophyCount
 import com.vikstudios.bovary.ui.duels.kit.dsStagger
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.tracked
-import kotlinx.coroutines.delay
 import kotlin.math.abs
 import kotlin.math.min
+import kotlinx.coroutines.delay
 
 private val gap = 12.dp
 private val rowHeight = 110.dp

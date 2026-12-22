@@ -3,7 +3,6 @@ package com.vikstudios.bovary.ui.duels.social
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -22,9 +21,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -34,23 +35,30 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.repeatOnLifecycle
 import com.vikstudios.bovary.data.duels.DuelAccount
+import com.vikstudios.bovary.data.duels.DuelAdvice
 import com.vikstudios.bovary.data.duels.DuelHome
 import com.vikstudios.bovary.data.duels.DuelLeagueGain
+import com.vikstudios.bovary.data.duels.DuelRecentMatch
+import com.vikstudios.bovary.data.duels.DuelReviewEntry
+import com.vikstudios.bovary.data.duels.DuelReviewStore
 import com.vikstudios.bovary.data.duels.DuelService
 import com.vikstudios.bovary.data.duels.SocialService
+import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.ScreenHeader
+import com.vikstudios.bovary.ui.duels.DuelAdviceCard
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
 import com.vikstudios.bovary.ui.duels.kit.DuelTrophyCount
 import com.vikstudios.bovary.ui.duels.kit.dsStagger
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.launch
-import androidx.compose.runtime.snapshotFlow
+import kotlinx.coroutines.withContext
 
 /** Reads the whole page again: the account first, then trophies, friends and requests. */
 private suspend fun refreshDuels() {
@@ -102,10 +110,24 @@ fun DuelsHomeView() {
     }
 }
 
+/** What this phone kept of the last duels: the answers to advise from, and the games that can be read again. */
+private data class KeptDuels(val latest: List<DuelReviewEntry> = emptyList(), val matches: Set<String> = emptySet()) {
+    companion object {
+        fun read(recent: List<DuelRecentMatch>) =
+            KeptDuels(DuelReviewStore.latest(5), recent.map { it.matchId }.filter(DuelReviewStore::has).toSet())
+    }
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun DuelsPage(home: DuelHome, gain: HeroGain?, scroll: ScrollState) {
     val scope = rememberCoroutineScope()
+    // The answers of the last duels, kept on this phone: read again after each game.
+    val gameOpen = Nav.sheets.any { it.sheet == Sheet.DuelGame || it.sheet is Sheet.DuelFriendGame }
+    val kept by produceState(KeptDuels(), home.recent, gameOpen) {
+        if (!gameOpen) value = withContext(Dispatchers.IO) { KeptDuels.read(home.recent) }
+    }
+    val advice = remember(kept) { DuelAdvice(kept.latest).takeIf { it.items.isNotEmpty() } }
     var refreshing by remember { mutableStateOf(false) }
     val pull = rememberPullToRefreshState()
     PullToRefreshBox(refreshing, onRefresh = {
@@ -129,7 +151,11 @@ private fun DuelsPage(home: DuelHome, gain: HeroGain?, scroll: ScrollState) {
             DuelStats(home.profile, Modifier.padding(top = 24.dp).dsStagger(2))
             FriendsTrophies(home, Modifier.padding(top = 24.dp).dsStagger(3))
             FriendsSection(Modifier.padding(top = 12.dp).dsStagger(3))
-            if (home.recent.isNotEmpty()) RecentDuels(home.recent, Modifier.padding(top = 24.dp).dsStagger(4))
+            if (advice != null) {
+                DuelAdviceCard(advice, "home", Modifier.padding(top = 24.dp).dsStagger(4), limit = 3,
+                    note = tr("From the mistakes of your last duels."))
+            }
+            if (home.recent.isNotEmpty()) RecentDuels(home.recent, kept.matches, Modifier.padding(top = 24.dp).dsStagger(4))
         }
     }
 }

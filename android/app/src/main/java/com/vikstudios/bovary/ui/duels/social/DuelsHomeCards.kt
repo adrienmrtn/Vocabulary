@@ -26,6 +26,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
@@ -52,12 +53,14 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.duels.DuelFormat
 import com.vikstudios.bovary.data.duels.DuelHome
 import com.vikstudios.bovary.data.duels.DuelLeaderboardEntry
@@ -280,7 +283,7 @@ private const val RECENT_PAGE = 5
 
 /** Five games at first, five more at each "See more"; once all are shown the button folds the list. */
 @Composable
-internal fun RecentDuels(matches: List<DuelRecentMatch>, modifier: Modifier = Modifier) {
+internal fun RecentDuels(matches: List<DuelRecentMatch>, kept: Set<String>, modifier: Modifier = Modifier) {
     var limit by rememberSaveable { mutableIntStateOf(RECENT_PAGE) }
     val shown = matches.take(limit)
     val more = shown.size < matches.size
@@ -289,7 +292,7 @@ internal fun RecentDuels(matches: List<DuelRecentMatch>, modifier: Modifier = Mo
         Column(Modifier.dsCard(padding = 0.dp).padding(horizontal = 16.dp, vertical = 2.dp).animateContentSize()) {
             shown.forEachIndexed { index, match ->
                 if (index > 0) Hairline()
-                RecentRow(match)
+                RecentRow(match, opens = match.matchId in kept)
             }
             if (matches.size > RECENT_PAGE) {
                 Hairline()
@@ -306,8 +309,9 @@ internal fun RecentDuels(matches: List<DuelRecentMatch>, modifier: Modifier = Mo
     }
 }
 
+/** `opens`: the duel was played on this phone, its questions can be read again. */
 @Composable
-private fun RecentRow(match: DuelRecentMatch) {
+private fun RecentRow(match: DuelRecentMatch, opens: Boolean) {
     val outcome = duelText(when {
         match.abandoned -> "duel.result.abandoned"
         match.won -> "duel.result.victory"
@@ -315,7 +319,12 @@ private fun RecentRow(match: DuelRecentMatch) {
     })
     // The member's score first, whichever way the language reads.
     val score = "\u2066${match.playerScore} – ${match.opponentScore}\u2069"
-    Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}.padding(vertical = 10.dp), Arrangement.spacedBy(10.dp),
+    val open = if (!opens) Modifier else Modifier.clickable(role = Role.Button) {
+        DuelHaptics.tap()
+        Analytics.track("duel_history_opened")
+        Nav.present(Sheet.DuelReview(match))
+    }
+    Row(Modifier.fillMaxWidth().then(open).semantics(mergeDescendants = true) {}.padding(vertical = 10.dp), Arrangement.spacedBy(10.dp),
         Alignment.CenterVertically) {
         FriendAvatar(match.opponent.avatarId, match.opponent.handle, 36.dp)
         Column(Modifier.weight(1f), Arrangement.spacedBy(1.dp)) {
@@ -332,6 +341,9 @@ private fun RecentRow(match: DuelRecentMatch) {
                 else -> DS.inkTertiary
             })
             DuelTrophyIcon(size = 12.dp)
+        }
+        if (opens) {
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = DS.inkTertiary, modifier = Modifier.size(18.dp))
         }
     }
 }
