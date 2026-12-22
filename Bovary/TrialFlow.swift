@@ -456,6 +456,8 @@ private struct GiftBox: View {
                 .fill(RadialGradient(colors: [Color(hex: 0xFFF1C9), Color.sunYellow.opacity(0.55), Color.sunYellow.opacity(0)],
                                      center: .center, startRadius: 2, endRadius: 84))
                 .frame(width: 172, height: 130)
+                // Screened: light on the navy walls instead of a muddy yellow veil.
+                .blendMode(.screen)
                 .offset(y: -44)
                 .opacity(opened ? 1 : 0)
             lid
