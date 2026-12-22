@@ -2,6 +2,7 @@ package com.vikstudios.bovary.ui.duels.kit
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.snap
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
@@ -118,8 +119,10 @@ fun DuelLeagueBackdrop(league: DuelLeague?, modifier: Modifier = Modifier, thumb
 /** The gauge towards the next league (saffron, the colour of the trophies). */
 @Composable
 fun DuelProgressBar(progress: Float, modifier: Modifier = Modifier, tint: Color = DuelPalette.saffron,
-                    track: Color = Color.White.copy(alpha = 0.28f), height: Dp = 10.dp) {
-    val shown by animateFloatAsState(progress.coerceIn(0f, 1f), tween(600), label = "gauge")
+                    track: Color = Color.White.copy(alpha = 0.28f), height: Dp = 10.dp,
+                    /** Off for a clock, which already moves a little at each frame. */
+                    animated: Boolean = true) {
+    val shown by animateFloatAsState(progress.coerceIn(0f, 1f), if (animated) tween(600) else snap(), label = "gauge")
     Box(modifier.fillMaxWidth().height(height).clip(CircleShape).background(track)) {
         Box(Modifier.fillMaxHeight().fillMaxWidth(shown).clip(CircleShape).background(tint))
     }
