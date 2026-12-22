@@ -2053,8 +2053,8 @@
   "example": "Besinna dig innan du skickar det där arga brevet.",
   "synonyms": [
    "betänka",
-   "eftertänka",
-   "överväga"
+   "överväga",
+   "sansa sig"
   ],
   "origin": "Lån från lågtyska besinnen, till sinne.",
   "quote": "—Jag vet bara ett att råda, svarade slutligen bergmästaren, efter att ett ögonblick ha besinnat sig.",
@@ -2091,7 +2091,7 @@
   "definition": "Ge nya krafter åt kropp eller själ",
   "example": "Ett dopp i sjön vederkvicker efter en dag i stadens hetta.",
   "synonyms": [
-   "uppfriska",
+   "pigga upp",
    "styrka",
    "stärka"
   ],
@@ -2463,8 +2463,7 @@
   "example": "”Det har jag alltid sagt”, påpekade han med förnumstig min.",
   "synonyms": [
    "snusförnuftig",
-   "lillgammal",
-   "klok"
+   "lillgammal"
   ],
   "origin": "Lån från lågtyska vornumstich ’förnuftig’ (tyska vernünftig); i svenskan har ordet fått en ironisk klang.",
   "quote": "—Jag kunde nog se det, sade hon och nickade förnumstigt.",
@@ -2755,8 +2754,7 @@
   "example": "Ängen stod i sin fulla fägring veckan före midsommar.",
   "synonyms": [
    "skönhet",
-   "prakt",
-   "grannlåt"
+   "prakt"
   ],
   "origin": "Bildat till fager ’vacker’, fornsvenska fagher; känt inte minst från sommarpsalmen Den blomstertid nu kommer.",
   "quote": "Klemens hade förlorat sin fägring och därmed allt, som fängslade henne vid honom.",
@@ -2797,7 +2795,7 @@
    "tröst",
    "hugsvalelse"
   ],
-  "origin": "Av fornsvenska lisa ’lindring’; ett nordiskt ord vars vidare släktskap är oviss.",
+  "origin": "Av fornsvenska lisa ’lindring, lättnad’; det vidare ursprunget är omdiskuterat.",
   "quote": "Blir det dig till någon lisa, så tag gärna hämnd på mig.",
   "quote_source": "Verner von Heidenstam, Folkungaträdet",
   "topics": [
@@ -2868,7 +2866,7 @@
   "level": 3,
   "part_of_speech": "subst. en",
   "ipa": "klɛˈnuːd",
-  "definition": "Mycket dyrbart föremål; högt skattad skatt",
+  "definition": "Mycket dyrbart föremål; något som värderas högt",
   "example": "Farmors brosch är familjens käraste klenod.",
   "synonyms": [
    "dyrgrip",
@@ -3125,7 +3123,7 @@
   "example": "Det är lätt att hemfalla åt önsketänkande när läget är svårt.",
   "synonyms": [
    "förfalla",
-   "hänge"
+   "hänge sig"
   ],
   "origin": "Sammansatt av hem och falla; ursprungligen en rättsterm, ’falla tillbaka till ägaren’, efter tyska heimfallen.",
   "quote": "Han var till börden överliggare vid universitetet och hade hemfallit åt litteraturen av brist.",
@@ -3257,7 +3255,8 @@
   "definition": "Inte alls; på inget sätt",
   "example": "Det var ingalunda första gången han kom för sent.",
   "synonyms": [
-   "ingaledes",
+   "inte alls",
+   "på intet vis",
    "omöjligen"
   ],
   "origin": "Av fornsvenska inga lund ’på intet sätt’, där lund betyder ’sätt, vis’ (jfr någorlunda och lynne).",
@@ -3309,14 +3308,15 @@
   "lemma": "enträgen",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈɛ̂ntrɛːɡɛn",
+  "ipa": "ˈɛnːˌtrɛːɡɛn",
   "definition": "Ihärdigt bönfallande, envis i sina böner",
   "example": "Efter hans enträgna böner gick hon med på att stanna.",
   "synonyms": [
    "envis",
-   "påstridig"
+   "påstridig",
+   "ihärdig"
   ],
-  "origin": "Från lågtyska eindrechtig, besläktat med dräga, dra.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3328,7 +3328,7 @@
   "lemma": "ömsint",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈœ̂msɪnt",
+  "ipa": "ˈœmːˌsɪnt",
   "definition": "Kärleksfull och varsam",
   "example": "Hon strök ömsint över barnets hår.",
   "synonyms": [
@@ -3347,7 +3347,7 @@
   "lemma": "förnöjsam",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "fœˈnœjsam",
+  "ipa": "fœˈɳœjːsam",
   "definition": "Nöjd med lite",
   "example": "Farfar var förnöjsam och klagade aldrig.",
   "synonyms": [
@@ -3365,7 +3365,7 @@
   "lemma": "hågkomst",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈhoːɡkɔmst",
+  "ipa": "ˈhoːɡˌkɔmst",
   "definition": "Minne av något",
   "example": "Hans hågkomster från kriget fyllde tre band.",
   "synonyms": [
@@ -3391,7 +3391,7 @@
    "präktig",
    "imponerande"
   ],
-  "origin": "Av ståt, prakt, från lågtyska staat.",
+  "origin": "Av ståt ’prakt’, från lågtyska stāt.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3403,14 +3403,14 @@
   "lemma": "tråna",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈtrôːna",
+  "ipa": "ˈtroːna",
   "definition": "Längta intensivt, försmäkta",
   "example": "Hon trånade efter sin älskade som var till sjöss.",
   "synonyms": [
    "längta",
    "försmäkta"
   ],
-  "origin": "Fornsvenska trana; besläktat med tyska trachten, sträva.",
+  "origin": "Av fornsvenska trana; troligen besläktat med trå ’längta’.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3422,14 +3422,14 @@
   "lemma": "vidlyftig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈviːdlʏftɪɡ",
+  "ipa": "ˈviːdˌlʏftɪɡ",
   "definition": "Omfattande, eller äventyrlig och riskabel",
   "example": "Företaget gav sig in i vidlyftiga affärer.",
   "synonyms": [
    "omfattande",
    "riskabel"
   ],
-  "origin": "Lån från lågtyska widluftig, rymlig.",
+  "origin": "Lån från lågtyskan; jfr tyska weitläufig ’vidsträckt, omfattande’.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3458,14 +3458,14 @@
   "lemma": "högtravande",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈhøːɡtraːvandɛ",
+  "ipa": "ˈhøːɡˌtrɑːvandɛ",
   "definition": "Uppblåst och svulstig i stilen",
   "example": "Talet var högtravande och tomt.",
   "synonyms": [
    "svulstig",
    "bombastisk"
   ],
-  "origin": "Av hög och trava: som går på höga styltor.",
+  "origin": "Efter tyska hochtrabend, egentligen om en häst som travar med högt lyfta ben.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3477,7 +3477,7 @@
   "lemma": "tvärsäker",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈtvæːrsɛːkɛr",
+  "ipa": "ˈtvæːrˌsɛːkɛr",
   "definition": "Överdrivet säker på sin sak",
   "example": "Han var tvärsäker trots att han hade fel.",
   "synonyms": [
@@ -3496,7 +3496,7 @@
   "lemma": "skenhelig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈɧeːnheːlɪɡ",
+  "ipa": "ˈɧeːnˌheːlɪɡ",
   "definition": "Som låtsas vara from eller god",
   "example": "Hans skenheliga ursäkt övertygade ingen.",
   "synonyms": [
@@ -3515,7 +3515,7 @@
   "lemma": "inställsam",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈɪnstɛlsam",
+  "ipa": "ˈɪnːˌstɛlːsam",
   "definition": "Fjäskande, som vill ställa sig in",
   "example": "Den nya medarbetaren var lite för inställsam.",
   "synonyms": [
@@ -3534,7 +3534,7 @@
   "lemma": "sorgfällig",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "ˈsɔrjfɛlɪɡ",
+  "ipa": "ˈsɔrjˌfɛlːɪɡ",
   "definition": "Mycket noggrann",
   "example": "Hon förde en sorgfällig dagbok i fyrtio år.",
   "synonyms": [
@@ -3552,14 +3552,14 @@
   "lemma": "angelägen",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈanjɛlɛːɡɛn",
+  "ipa": "ˈanːjɛˌlɛːɡɛn",
   "definition": "Viktig, eller ivrig att få något gjort",
   "example": "Det är angeläget att vi svarar i dag.",
   "synonyms": [
    "viktig",
    "ivrig"
   ],
-  "origin": "Från lågtyska angelegen, av liggande nära.",
+  "origin": "Från lågtyska angelegen, egentligen ’som ligger nära’.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3589,12 +3589,13 @@
   "lemma": "glädjedödare",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈɡlɛːdjɛdøːdarɛ",
+  "ipa": "ˈɡlɛːdjɛˌdøːdarɛ",
   "definition": "Person som förstör stämningen",
   "example": "Var inte en glädjedödare, kom och dansa.",
   "synonyms": [
+   "dysterkvist",
    "surpuppa",
-   "bakåtsträvare"
+   "tråkmåns"
   ],
   "origin": "Av glädje och dödare.",
   "quote": "",
@@ -3607,11 +3608,11 @@
   "lemma": "tidsanda",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈtiːdsanda",
-  "definition": "Det som präglar en epok",
+  "ipa": "ˈtiːdsˌanda",
+  "definition": "De tankar och stämningar som präglar en epok",
   "example": "Romanen fångar sextiotalets tidsanda.",
   "synonyms": [
-   "zeitgeist"
+   "tidens anda"
   ],
   "origin": "Översättning av tyska Zeitgeist.",
   "quote": "",
@@ -3625,14 +3626,14 @@
   "lemma": "framsynthet",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈframsʏnthɛt",
+  "ipa": "ˈframːˌsyːntheːt",
   "definition": "Förmåga att förutse och planera",
   "example": "Tack vare hennes framsynthet hade staden vattenreserver.",
   "synonyms": [
    "förutseende",
    "klokhet"
   ],
-  "origin": "Av fram och syn.",
+  "origin": "Till framsynt, av fram och syn.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3644,12 +3645,12 @@
   "lemma": "längtansfull",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈlɛŋtansfʉl",
+  "ipa": "ˈlɛŋːtansˌfɵlː",
   "definition": "Full av längtan",
   "example": "Han kastade en längtansfull blick mot havet.",
   "synonyms": [
    "trånande",
-   "sentimental"
+   "trängtande"
   ],
   "origin": "Av längtan och full.",
   "quote": "",
@@ -3669,7 +3670,7 @@
    "charm",
    "behag"
   ],
-  "origin": "Av tjusa, förtrolla, med oklart ursprung.",
+  "origin": "Till tjusa, fornsvenska kiusa ’förhäxa’; jfr förtjusa.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3681,7 +3682,7 @@
   "lemma": "övermåttan",
   "level": 2,
   "part_of_speech": "adv.",
-  "ipa": "ˈøːvɛrmɔtan",
+  "ipa": "ˈøːvɛrˌmɔtːan",
   "definition": "Utomordentligt, i överdriven grad",
   "example": "Han var övermåttan nöjd med sig själv.",
   "synonyms": [
@@ -3699,7 +3700,7 @@
   "lemma": "emellanåt",
   "level": 1,
   "part_of_speech": "adv.",
-  "ipa": "ɛˈmɛlanoːt",
+  "ipa": "ɛˈmɛlːanˌoːt",
   "definition": "Ibland, då och då",
   "example": "Emellanåt hörde man en uggla.",
   "synonyms": [
@@ -3736,7 +3737,7 @@
   "lemma": "förleda",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "fœˈleːda",
+  "ipa": "fœrˈleːda",
   "definition": "Locka någon att göra fel",
   "example": "Han lät sig förledas av löften om pengar.",
   "synonyms": [
@@ -3792,13 +3793,13 @@
   "level": 2,
   "part_of_speech": "verb",
   "ipa": "ˈsmɵsla",
-  "definition": "Göra något i hemlighet, fuska",
+  "definition": "Göra eller föra något i smyg",
   "example": "Han smusslade in godis i bion.",
   "synonyms": [
    "fiffla",
    "smyga"
   ],
-  "origin": "Från lågtyska smuggeln, smuggla.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3809,14 +3810,14 @@
   "lemma": "svassa",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈsvasa",
-  "definition": "Gå och visa sig mallig",
+  "ipa": "ˈsvasːa",
+  "definition": "Gå omkring på ett självmedvetet och tillgjort sätt",
   "example": "Han svassade omkring i sin nya kostym.",
   "synonyms": [
    "kråma sig",
    "stoltsera"
   ],
-  "origin": "Ljudhärmande, ursprung oklart.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3831,10 +3832,11 @@
   "definition": "Smickra och ställa sig in",
   "example": "Han fjäskade för chefen hela dagen.",
   "synonyms": [
-   "inställsamt smickra",
-   "krusa"
+   "krusa",
+   "krypa",
+   "lisma"
   ],
-  "origin": "Ursprung oklart, belagt från 1700-talet.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3853,7 +3855,7 @@
    "viska",
    "ryktas"
   ],
-  "origin": "Ljudhärmande, besläktat med dialektord för mummel.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3864,7 +3866,7 @@
   "lemma": "harang",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "haˈraŋ",
+  "ipa": "haˈraŋː",
   "definition": "Långt och tröttsamt tal",
   "example": "Han höll en harang om ungdomens förfall.",
   "synonyms": [
@@ -3883,7 +3885,7 @@
   "lemma": "flärd",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "flæːrd",
+  "ipa": "flæːɖ",
   "definition": "Ytlig prakt och fåfänga",
   "example": "Hon föraktade hovets flärd.",
   "synonyms": [
@@ -3920,7 +3922,7 @@
   "lemma": "tvehågsen",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "ˈtveːhoːɡsɛn",
+  "ipa": "ˈtveːˌhoːɡsɛn",
   "definition": "Tveksam, kluven",
   "example": "Hon var tvehågsen inför flytten.",
   "synonyms": [
@@ -3939,7 +3941,7 @@
   "lemma": "hädanefter",
   "level": 2,
   "part_of_speech": "adv.",
-  "ipa": "ˈhɛːdanɛftɛr",
+  "ipa": "ˈhɛːdanˌɛftɛr",
   "definition": "Från och med nu",
   "example": "Hädanefter stänger butiken klockan sex.",
   "synonyms": [
@@ -3957,7 +3959,7 @@
   "lemma": "ränksmidare",
   "level": 3,
   "part_of_speech": "subst. en",
-  "ipa": "ˈrɛŋksmiːdarɛ",
+  "ipa": "ˈrɛŋkˌsmiːdarɛ",
   "definition": "Person som smider intriger",
   "example": "Hovet var fullt av ränksmidare.",
   "synonyms": [
@@ -3976,7 +3978,7 @@
   "lemma": "trångsynt",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈtrɔŋsʏːnt",
+  "ipa": "ˈtrɔŋːˌsyːnt",
   "definition": "Inskränkt och fördomsfull",
   "example": "Byn ansågs trångsynt av de unga.",
   "synonyms": [
@@ -3995,7 +3997,7 @@
   "lemma": "vidsynt",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈviːdsʏːnt",
+  "ipa": "ˈviːdˌsyːnt",
   "definition": "Fördomsfri och öppen",
   "example": "En vidsynt lärare uppmuntrade olika åsikter.",
   "synonyms": [
@@ -4014,12 +4016,12 @@
   "lemma": "spefull",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈspeːfʉl",
+  "ipa": "ˈspeːˌfɵlː",
   "definition": "Hånfull, gäckande",
   "example": "Han fick ett spefullt leende till svar.",
   "synonyms": [
    "hånfull",
-   "ironisk"
+   "försmädlig"
   ],
   "origin": "Av spe, hån, och full.",
   "quote": "",
@@ -4124,7 +4126,7 @@
   "definition": "Tiden då isen bryter upp på sjöar och älvar",
   "example": "Byborna slår vad om vilken dag islossningen kommer.",
   "synonyms": [
-   "isbrytning"
+   "isgång"
   ],
   "origin": "Av is och lossning, till lossa.",
   "quote": "",
@@ -4153,7 +4155,7 @@
   "lemma": "rännil",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈrɛnˌiːl",
+  "ipa": "ˈrɛnːˌiːl",
   "definition": "Mycket smal ström av rinnande vatten",
   "example": "En rännil av smältvatten letade sig ner längs berget.",
   "synonyms": [
@@ -4225,7 +4227,7 @@
   "lemma": "bränning",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈbrɛnɪŋ",
+  "ipa": "ˈbrɛnːɪŋ",
   "definition": "Våg som bryts mot grund eller strand",
   "example": "Vi hörde bränningarna långt innan vi såg havet.",
   "synonyms": [
@@ -4243,7 +4245,7 @@
   "lemma": "gungfly",
   "level": 3,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈɡɵŋˌflyː",
+  "ipa": "ˈɡɵŋːˌflyː",
   "definition": "Sank, gungande mark av växter ovanpå vatten eller dy",
   "example": "Guiden varnade oss för gungflyet runt tjärnens kant.",
   "synonyms": [
@@ -4260,7 +4262,7 @@
   "lemma": "rimfrost",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈrɪmˌfrɔst",
+  "ipa": "ˈrɪmːˌfrɔst",
   "definition": "Tunt vitt lager av iskristaller på kalla ytor",
   "example": "Rimfrosten hade ritat ormbunkar på köksfönstret.",
   "synonyms": [
@@ -4277,7 +4279,7 @@
   "lemma": "solgass",
   "level": 2,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈsuːlˌɡas",
+  "ipa": "ˈsuːlˌɡasː",
   "definition": "Stark, brännande solhetta",
   "example": "De plockade jordgubbar i solgasset hela förmiddagen.",
   "synonyms": [
@@ -4312,7 +4314,7 @@
   "lemma": "lummig",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈlɵmɪɡ",
+  "ipa": "ˈlɵmːɪɡ",
   "definition": "Som har tätt och rikt bladverk",
   "example": "Gatan kantades av lummiga lindar.",
   "synonyms": [
@@ -4385,7 +4387,7 @@
   "lemma": "mylla",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈmʏla",
+  "ipa": "ˈmʏlːa",
   "definition": "Lös, bördig jord",
   "example": "Han kramade en näve mylla för att känna om den var fuktig nog.",
   "synonyms": [
@@ -4403,13 +4405,13 @@
   "lemma": "brittsommar",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈbrɪtˌsɔmar",
+  "ipa": "ˈbrɪtːˌsɔmːar",
   "definition": "Period av varmt och vackert väder på hösten",
   "example": "Brittsommaren lockade ut folk på uteserveringarna i oktober.",
   "synonyms": [
    "indiansommar"
   ],
-  "origin": "Efter Birgittadagen, den heliga Birgittas dag den 7 oktober.",
+  "origin": "Efter den heliga Birgittas (Brittas) dag den 7 oktober.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -4474,7 +4476,7 @@
   "lemma": "vindfälle",
   "level": 3,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈvɪndˌfɛlɛ",
+  "ipa": "ˈvɪndˌfɛlːɛ",
   "definition": "Träd som blåsten har vält",
   "example": "Stigen var spärrad av ett vindfälle efter höststormen.",
   "synonyms": [
@@ -4508,7 +4510,7 @@
   "lemma": "norrsken",
   "level": 1,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈnɔrˌɧeːn",
+  "ipa": "ˈnɔrːˌɧeːn",
   "definition": "Fladdrande ljus på natthimlen i norr",
   "example": "De släckte billyktorna och såg norrskenet böja sig över fjället.",
   "synonyms": [
@@ -4526,7 +4528,7 @@
   "lemma": "bedarra",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "bɛˈdara",
+  "ipa": "bɛˈdarːa",
   "definition": "Avta i styrka, om vind och storm",
   "example": "Vi väntade i hamnen tills blåsten hade bedarrat.",
   "synonyms": [
@@ -4577,7 +4579,7 @@
   "lemma": "fjällvidd",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈfjɛlˌvɪd",
+  "ipa": "ˈfjɛlːˌvɪdː",
   "definition": "Stor öppen yta ovanför trädgränsen",
   "example": "Efter en vecka på fjällvidden kändes stationen i Abisko som en storstad.",
   "synonyms": [
@@ -4775,7 +4777,7 @@
   "lemma": "kartlägga",
   "level": 1,
   "part_of_speech": "verb",
-  "ipa": "ˈkɑːʈˌlɛɡa",
+  "ipa": "ˈkɑːʈˌlɛɡːa",
   "definition": "Undersöka och beskriva grundligt",
   "example": "Hon har kartlagt varenda brunn i socknen.",
   "synonyms": [
@@ -4831,7 +4833,7 @@
   "lemma": "felkälla",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈfeːlˌɕɛla",
+  "ipa": "ˈfeːlˌɕɛlːa",
   "definition": "Omständighet som kan göra ett resultat missvisande",
   "example": "Den största felkällan var att alla deltagare kände varandra.",
   "synonyms": [],
@@ -4864,7 +4866,7 @@
   "lemma": "jämvikt",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈjɛmˌvɪkt",
+  "ipa": "ˈjɛmːˌvɪkt",
   "definition": "Läge där motsatta krafter uppväger varandra",
   "example": "Sjön är åter i jämvikt sedan utsläppen upphörde.",
   "synonyms": [
@@ -4923,8 +4925,7 @@
   "definition": "Tala ett språk bristfälligt och med möda",
   "example": "Han rådbråkade italienska så att kyparen log och svarade på engelska.",
   "synonyms": [
-   "stappla",
-   "bryta på"
+   "stappla"
   ],
   "origin": "Egentligen om straffet att krossas på hjul, från lågtyska radebraken.",
   "quote": "",
@@ -4956,7 +4957,7 @@
   "lemma": "avstickare",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈɑːvˌstɪkarɛ",
+  "ipa": "ˈɑːvˌstɪkːarɛ",
   "definition": "Kort tur vid sidan av den planerade vägen",
   "example": "På väg till Kalmar gjorde vi en avstickare till ett glasbruk.",
   "synonyms": [
@@ -5011,7 +5012,7 @@
   "lemma": "anhalt",
   "level": 3,
   "part_of_speech": "subst. en",
-  "ipa": "ˈanˌhalt",
+  "ipa": "ˈanːˌhalt",
   "definition": "Mindre plats där tåg eller resande gör uppehåll",
   "example": "Tåget stannade vid en anhalt utan vare sig bänk eller biljettautomat.",
   "synonyms": [
@@ -5083,7 +5084,7 @@
   "lemma": "luffa",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈlɵfa",
+  "ipa": "ˈlɵfːa",
   "definition": "Vandra eller resa omkring på enkelt vis",
   "example": "Som nittonåring luffade han genom Grekland med en filt och en bok.",
   "synonyms": [
@@ -5118,7 +5119,7 @@
   "lemma": "smultronställe",
   "level": 1,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈsmɵltrɔnˌstɛlɛ",
+  "ipa": "ˈsmɵltrɔnˌstɛlːɛ",
   "definition": "Undangömd plats som någon håller särskilt kär",
   "example": "Kaféet bakom kyrkan är vårt smultronställe i stan.",
   "synonyms": [
@@ -5261,7 +5262,7 @@
   "lemma": "fjärran",
   "level": 1,
   "part_of_speech": "adv.",
-  "ipa": "ˈfjæran",
+  "ipa": "ˈfjærːan",
   "definition": "Långt bort",
   "example": "Fjärran hördes klockorna från en by vi ännu inte såg.",
   "synonyms": [
@@ -5315,7 +5316,7 @@
   "lemma": "kringresande",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "ˈkrɪŋˌreːsandɛ",
+  "ipa": "ˈkrɪŋːˌreːsandɛ",
   "definition": "Som reser runt från plats till plats",
   "example": "En kringresande fotograf tog den enda bild vi har av farfars far.",
   "synonyms": [
@@ -5332,7 +5333,7 @@
   "lemma": "angöra",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈanˌjœːra",
+  "ipa": "ˈanːˌjœːra",
   "definition": "Lägga till vid eller styra in mot land eller hamn",
   "example": "Kaptenen vågade inte angöra bryggan i den hårda sidvinden.",
   "synonyms": [
@@ -5349,7 +5350,7 @@
   "lemma": "vilsekommen",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈvɪlsɛˌkɔmɛn",
+  "ipa": "ˈvɪlsɛˌkɔmːɛn",
   "definition": "Som har gått vilse eller hamnat fel",
   "example": "En vilsekommen turist stod mitt i vår trädgård med kartan upp och ner.",
   "synonyms": [
@@ -5457,7 +5458,7 @@
   "lemma": "företagsam",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈfœːrɛtɑːɡˌsam",
+  "ipa": "ˈfœːrɛˌtɑːɡsam",
   "definition": "Som gärna tar initiativ och sätter i gång saker",
   "example": "Företagsamma elever sålde kaffe utanför vallokalen.",
   "synonyms": [
@@ -5533,7 +5534,7 @@
   "lemma": "upphandla",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈɵpˌhandla",
+  "ipa": "ˈɵpːˌhandla",
   "definition": "Köpa in varor eller tjänster efter anbud",
   "example": "Kommunen ska upphandla ny skolmat nästa år.",
   "synonyms": [
@@ -5551,7 +5552,7 @@
   "lemma": "anbud",
   "level": 2,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈanˌbʉːd",
+  "ipa": "ˈanːˌbʉːd",
   "definition": "Skriftligt erbjudande att utföra eller leverera något för ett visst pris",
   "example": "Tre firmor lämnade anbud på taket, och ingen hade räknat rätt.",
   "synonyms": [
@@ -5624,7 +5625,7 @@
   "lemma": "hushålla",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈhʉːsˌhɔla",
+  "ipa": "ˈhʉːsˌhɔlːa",
   "definition": "Använda något sparsamt och klokt",
   "example": "Under torkan fick vi hushålla med vattnet.",
   "synonyms": [
@@ -5662,7 +5663,7 @@
   "lemma": "ocker",
   "level": 3,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈɔkɛr",
+  "ipa": "ˈɔkːɛr",
   "definition": "Utlåning mot orimligt hög ränta",
   "example": "Trettio procents ränta är inget annat än ocker.",
   "synonyms": [
@@ -5698,7 +5699,7 @@
   "lemma": "mellanhand",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈmɛlanˌhand",
+  "ipa": "ˈmɛlːanˌhand",
   "definition": "Den som förmedlar mellan två parter",
   "example": "Bönderna säljer direkt på torget för att slippa mellanhänder.",
   "synonyms": [
@@ -5716,7 +5717,7 @@
   "lemma": "skuldsatt",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈskɵldˌsat",
+  "ipa": "ˈskɵldˌsatː",
   "definition": "Tyngd av lån som ska betalas",
   "example": "Gården var så skuldsatt att inte ens hönsen ägdes av bonden.",
   "synonyms": [
@@ -5822,7 +5823,7 @@
   "lemma": "beting",
   "level": 3,
   "part_of_speech": "subst. ett",
-  "ipa": "bɛˈtɪŋ",
+  "ipa": "bɛˈtɪŋː",
   "definition": "Bestämd mängd arbete som ska utföras",
   "example": "Hans dagliga beting var två sidor text före lunch.",
   "synonyms": [
@@ -5874,7 +5875,7 @@
   "lemma": "vederlägga",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈveːdɛrˌlɛɡa",
+  "ipa": "ˈveːdɛrˌlɛɡːa",
   "definition": "Bevisa att ett påstående är fel",
   "example": "Hon vederlade ryktet med en enda gammal räkning.",
   "synonyms": [
@@ -5893,7 +5894,7 @@
   "lemma": "invändning",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈɪnˌvɛndnɪŋ",
+  "ipa": "ˈɪnːˌvɛndnɪŋ",
   "definition": "Skäl som man anför mot något",
   "example": "Min enda invändning är att planen kräver sol hela veckan.",
   "synonyms": [
@@ -5984,7 +5985,7 @@
   "lemma": "munhuggas",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈmɵnˌhɵɡas",
+  "ipa": "ˈmɵnːˌhɵɡːas",
   "definition": "Gräla med vassa repliker",
   "example": "Syskonen munhöggs om fjärrkontrollen ända till läggdags.",
   "synonyms": [
@@ -6129,7 +6130,7 @@
   "lemma": "tillspetsad",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈtɪlˌspɛtsad",
+  "ipa": "ˈtɪlːˌspɛtsad",
   "definition": "Avsiktligt skarp och överdriven",
   "example": "Kolumnens tillspetsade rubrik gav fler läsare än själva resonemanget.",
   "synonyms": [
@@ -6202,7 +6203,7 @@
   "lemma": "skiljaktighet",
   "level": 3,
   "part_of_speech": "subst. en",
-  "ipa": "ˈɧɪlˌjaktɪɡheːt",
+  "ipa": "ˈɧɪlːˌjaktɪɡheːt",
   "definition": "Olikhet, särskilt i åsikter",
   "example": "Trots alla skiljaktigheter enades nämnden före midnatt.",
   "synonyms": [
@@ -6262,7 +6263,7 @@
   "example": "Hon lirkade tills både låset och tonåringen öppnade sig.",
   "synonyms": [
    "locka",
-   "lisma"
+   "övertala"
   ],
   "origin": "",
   "quote": "",
@@ -6312,7 +6313,7 @@
   "lemma": "uppvigla",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈɵpˌviːɡla",
+  "ipa": "ˈɵpːˌviːɡla",
   "definition": "Hetsa till uppror",
   "example": "Han anklagades för att ha uppviglat matroserna mot kaptenen.",
   "synonyms": [
@@ -6385,7 +6386,7 @@
   "lemma": "sporra",
   "level": 1,
   "part_of_speech": "verb",
-  "ipa": "ˈspɔra",
+  "ipa": "ˈspɔrːa",
   "definition": "Ge kraft och lust att anstränga sig",
   "example": "Motgången sporrade laget till sin bästa säsong på åratal.",
   "synonyms": [
@@ -6626,7 +6627,7 @@
   "lemma": "sammanjämka",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈsamanˌjɛmka",
+  "ipa": "ˈsamːanˌjɛmka",
   "definition": "Föra olika viljor till en medelväg",
   "example": "Ordföranden lyckades sammanjämka två helt oförenliga förslag.",
   "synonyms": [
@@ -6777,7 +6778,7 @@
   "lemma": "rättfram",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈrɛtˌfram",
+  "ipa": "ˈrɛtːˌframː",
   "definition": "Öppen och utan omsvep",
   "example": "På en rättfram fråga vill jag ha ett rättframt svar.",
   "synonyms": [
@@ -6814,7 +6815,7 @@
   "lemma": "långsint",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈlɔŋˌsɪnt",
+  "ipa": "ˈlɔŋːˌsɪnt",
   "definition": "Som länge bär på gammal förargelse",
   "example": "Han är så långsint att han ännu minns vem som tog sista bullen 1987.",
   "synonyms": [
@@ -6851,7 +6852,7 @@
   "lemma": "tafatt",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈtɑːˌfat",
+  "ipa": "ˈtɑːˌfatː",
   "definition": "Osäker och klumpig i sitt sätt",
   "example": "Han gav henne en tafatt kram på perrongen.",
   "synonyms": [
@@ -6889,7 +6890,7 @@
   "lemma": "lillgammal",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈlɪlˌɡamal",
+  "ipa": "ˈlɪlːˌɡamːal",
   "definition": "Som är barn men beter sig vuxet",
   "example": "Den lillgamla flickan frågade om bolåneräntan.",
   "synonyms": [
@@ -6924,7 +6925,7 @@
   "lemma": "barmhärtig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "barmˈhæʈɪɡ",
+  "ipa": "barmˈhæʈːɪɡ",
   "definition": "Full av medlidande och villig att hjälpa",
   "example": "En barmhärtig granne skottade vår uppfart när jag brutit benet.",
   "synonyms": [
@@ -6943,7 +6944,7 @@
   "lemma": "rättrådig",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "ˈrɛtˌroːdɪɡ",
+  "ipa": "ˈrɛtːˌroːdɪɡ",
   "definition": "Som alltid vill handla rätt och rättvist",
   "example": "Byn sörjde den rättrådiga domaren.",
   "synonyms": [
@@ -7054,7 +7055,7 @@
   "lemma": "upprymd",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈɵpˌrʏmd",
+  "ipa": "ˈɵpːˌrʏmd",
   "definition": "Glad och uppsluppen",
   "example": "Upprymda av segern sjöng de hela vägen hem.",
   "synonyms": [
@@ -7199,7 +7200,7 @@
   "lemma": "ömhet",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈœmˌheːt",
+  "ipa": "ˈœmːˌheːt",
   "definition": "Mjuk och varm tillgivenhet",
   "example": "Hon strök med ömhet över den slitna bokpärmen.",
   "synonyms": [
@@ -7217,7 +7218,7 @@
   "lemma": "folkvett",
   "level": 1,
   "part_of_speech": "subst. ett",
-  "ipa": "ˈfɔlkˌvɛt",
+  "ipa": "ˈfɔlkˌvɛtː",
   "definition": "Vanligt gott uppförande",
   "example": "Det är rent folkvett att torka av bordet efter sig.",
   "synonyms": [
@@ -7290,7 +7291,7 @@
   "lemma": "allemansrätt",
   "level": 1,
   "part_of_speech": "subst. en",
-  "ipa": "ˈalɛmansˌrɛt",
+  "ipa": "ˈalːɛmansˌrɛtː",
   "definition": "Allas rätt att röra sig fritt i naturen",
   "example": "Allemansrätten låter oss tälta en natt men inte skräpa ner.",
   "synonyms": [],
@@ -7380,7 +7381,7 @@
   "lemma": "allmoge",
   "level": 3,
   "part_of_speech": "subst. en",
-  "ipa": "ˈalˌmuːɡɛ",
+  "ipa": "ˈalːˌmuːɡɛ",
   "definition": "Äldre tiders bondebefolkning",
   "example": "Allmogens målade skåp säljs nu dyrt på auktion.",
   "synonyms": [
@@ -7397,7 +7398,7 @@
   "lemma": "sinnebild",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈsɪnɛˌbɪld",
+  "ipa": "ˈsɪnːɛˌbɪld",
   "definition": "Bild som står för något abstrakt",
   "example": "Duvan är en sinnebild för fred.",
   "synonyms": [
@@ -7450,7 +7451,7 @@
   "lemma": "knapphändig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈknapˌhɛndɪɡ",
+  "ipa": "ˈknapːˌhɛndɪɡ",
   "definition": "Alltför kort och ofullständig",
   "example": "Bruksanvisningen var så knapphändig att hyllan blev en bänk.",
   "synonyms": [
@@ -7599,7 +7600,7 @@
   "lemma": "vattendelare",
   "level": 2,
   "part_of_speech": "subst. en",
-  "ipa": "ˈvatɛnˌdeːlarɛ",
+  "ipa": "ˈvatːɛnˌdeːlarɛ",
   "definition": "Höjdsträckning som skiljer vattenområden åt; bildligt avgörande skiljelinje",
   "example": "Folkomröstningen blev en vattendelare i partiets historia.",
   "synonyms": [
@@ -7617,7 +7618,7 @@
   "lemma": "ovidkommande",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈuːviːdˌkɔmandɛ",
+  "ipa": "ˈuːviːdˌkɔmːandɛ",
   "definition": "Som inte har med saken att göra",
   "example": "Hans skostorlek är fullständigt ovidkommande för bygglovet.",
   "synonyms": [

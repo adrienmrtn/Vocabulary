@@ -4,10 +4,6 @@
 
 
 INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, question, detail, options, correct_index, image_url, image_credit, slider_min, slider_max, slider_step, correct_value, explanation, active) VALUES
-  ('ja:w_pairs:word_pair:道草', 'ja', 2, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["牽強付会 — 商売", "旅愁 — 下準備", "循環 — 端麗", "道草 — 寄り道"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '道草 ≈ 寄り道', true),
-  ('ja:w_used:well_used:湯治', 'ja', 4, 'true_false', 'w_used', 'well_used', '路地裏から、「湯治」を帯びたギターの音が流れてきた。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '湯治: 温泉に入って、病気や傷を治すこと', true),
-  ('ja:w_better:say_better:餞別', 'ja', 5, 'mcq', 'w_better', 'say_better', '赴任する同僚に、「はなむけ」として万年筆を贈った。', NULL, '["粛々", "跋扈", "朝凪", "餞別"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '赴任する同僚に、餞別として万年筆を贈った。', true),
-  ('ja:w_used:well_used:餞別', 'ja', 3, 'true_false', 'w_used', 'well_used', '赴任する同僚に、「餞別」として万年筆を贈った。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '餞別: 遠くへ旅立つ人や転任する人に贈る、金銭や品物', true),
   ('ja:w_pairs:word_pair:餞別', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["恍惚 — ひときわ", "餞別 — はなむけ", "道草 — 逆らう", "漂泊 — 拒絶"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '餞別 ≈ はなむけ', true),
   ('ja:w_better:say_better:はなむけ', 'ja', 7, 'mcq', 'w_better', 'say_better', '恩師は卒業生に、「餞別」の言葉を短く述べた。', NULL, '["木枯らし", "はなむけ", "臨界", "行間"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '恩師は卒業生に、はなむけの言葉を短く述べた。', true),
   ('ja:w_used:well_used:はなむけ', 'ja', 6, 'true_false', 'w_used', 'well_used', '彼の「はなむけ」は有名で、客に茶も出さないという。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, 'はなむけ: 旅立つ人や門出を迎える人に贈る品や言葉', true),
@@ -48,7 +44,7 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_odd:odd_one:周遊', 'ja', 5, 'mcq', 'w_odd', 'odd_one', '', NULL, '["回遊", "周遊", "遍歴", "普遍"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '周遊 ≈ 回遊, 遍歴 · 普遍', true),
   ('ja:w_better:say_better:周遊', 'ja', 5, 'mcq', 'w_better', 'say_better', '定年を迎えた夫婦は、三か月かけて瀬戸内を「遍歴」した。', NULL, '["黄昏", "周遊", "面影", "倹約"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '定年を迎えた夫婦は、三か月かけて瀬戸内を周遊した。', true),
   ('ja:w_used:well_used:周遊', 'ja', 3, 'true_false', 'w_used', 'well_used', '定年を迎えた夫婦は、三か月かけて瀬戸内を「周遊」した。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '周遊: 各地を旅して回ること', true),
-  ('ja:w_pairs:word_pair:周遊', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["周遊 — 回遊", "切磋琢磨 — 懐柔", "梢 — 放浪", "殺し文句 — 休む"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '周遊 ≈ 回遊, 遍歴', true),
+  ('ja:w_pairs:word_pair:周遊', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["周遊 — 回遊", "切磋琢磨 — 懐柔", "梢 — 放浪する", "殺し文句 — 休む"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '周遊 ≈ 回遊, 遍歴', true),
   ('ja:w_better:say_better:最果て', 'ja', 3, 'mcq', 'w_better', 'say_better', '「果て」の駅に降り立つと、海鳴りが聞こえた。', NULL, '["扇動", "杜撰", "最果て", "贖う"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '最果ての駅に降り立つと、海鳴りが聞こえた。', true),
   ('ja:w_used:well_used:最果て', 'ja', 1, 'true_false', 'w_used', 'well_used', '「最果て」の駅に降り立つと、海鳴りが聞こえた。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '最果て: これより先はないという、いちばん端の土地', true),
   ('ja:w_pairs:word_pair:最果て', 'ja', 2, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["風土 — 進む", "最果て — 果て", "糾弾 — 全国各地", "跋扈 — 理法"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '最果て ≈ 果て', true),
@@ -63,7 +59,7 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_odd:odd_one:辣腕', 'ja', 7, 'mcq', 'w_odd', 'odd_one', '', NULL, '["凄腕", "敏腕", "辣腕", "喫緊"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '辣腕 ≈ 敏腕, 凄腕 · 喫緊', true),
   ('ja:w_better:say_better:辣腕', 'ja', 7, 'mcq', 'w_better', 'say_better', '「凄腕」の弁護士が加わり、交渉は一気に動きだした。', NULL, '["遍路", "邂逅", "辣腕", "倦む"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '辣腕の弁護士が加わり、交渉は一気に動きだした。', true),
   ('ja:w_used:well_used:辣腕', 'ja', 6, 'true_false', 'w_used', 'well_used', '軽妙「辣腕」な文章を書く。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '辣腕: ためらわずに的確に物事を処理する、すぐれた能力のあること', true),
-  ('ja:w_pairs:word_pair:辣腕', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["閑寂 — 特に", "喫緊 — 号泣", "辣腕 — 敏腕", "粋 — 考慮"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '辣腕 ≈ 敏腕, 凄腕', true),
+  ('ja:w_pairs:word_pair:辣腕', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["閑寂 — 特に", "喫緊 — むせび泣き", "辣腕 — 敏腕", "粋 — 考慮"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '辣腕 ≈ 敏腕, 凄腕', true),
   ('ja:w_better:say_better:採算', 'ja', 3, 'mcq', 'w_better', 'say_better', '「収支」が合わないという理由で、路線の廃止が決まった。', NULL, '["流離う", "金継ぎ", "安堵", "採算"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '採算が合わないという理由で、路線の廃止が決まった。', true),
   ('ja:w_used:well_used:採算', 'ja', 2, 'true_false', 'w_used', 'well_used', '新聞は一面で、企業の隠蔽体質を「採算」した。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '採算: 収入と支出のつり合い。また、利益が出るかどうかの見込み', true),
   ('ja:w_pairs:word_pair:採算', 'ja', 2, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["木漏れ日 — 充満", "採算 — 収支", "風呂敷 — 林", "塩梅 — 最初"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '採算 ≈ 収支', true),
@@ -72,7 +68,7 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_odd:odd_one:目利き', 'ja', 5, 'mcq', 'w_odd', 'odd_one', '', NULL, '["鑑定", "鑑識", "目利き", "小春日和"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '目利き ≈ 鑑定, 鑑識 · 小春日和', true),
   ('ja:w_better:say_better:目利き', 'ja', 5, 'mcq', 'w_better', 'say_better', '市場では、魚の「鑑識」で知られる仲買人が一目置かれていた。', NULL, '["仮説", "目利き", "斟酌", "船出"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '市場では、魚の目利きで知られる仲買人が一目置かれていた。', true),
   ('ja:w_used:well_used:目利き', 'ja', 4, 'true_false', 'w_used', 'well_used', '偶然の一致を予言と呼ぶのは、「目利き」にすぎない。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '目利き: 品物の良し悪しや真偽を見分けること。また、それができる人', true),
-  ('ja:w_pairs:word_pair:目利き', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["趣 — 薄ら氷", "周遊 — 一般", "木枯らし — 哀願", "目利き — 鑑定"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '目利き ≈ 鑑定, 鑑識', true),
+  ('ja:w_pairs:word_pair:目利き', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["趣 — 春の氷", "周遊 — 一般", "木枯らし — 哀願", "目利き — 鑑定"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '目利き ≈ 鑑定, 鑑識', true),
   ('ja:w_odd:odd_one:布石', 'ja', 5, 'mcq', 'w_odd', 'odd_one', '', NULL, '["糾弾", "布石", "下準備", "伏線"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '布石 ≈ 下準備, 伏線 · 糾弾', true),
   ('ja:w_better:say_better:布石', 'ja', 5, 'mcq', 'w_better', 'say_better', 'この提携は、海外進出への「伏線」と見られている。', NULL, '["機微", "布石", "牽強付会", "帰納"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, 'この提携は、海外進出への布石と見られている。', true),
   ('ja:w_used:well_used:布石', 'ja', 4, 'true_false', 'w_used', 'well_used', '聴衆は「布石」として、最後の一音に聴き入った。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '布石: 将来に備えて、あらかじめ整えておく手はず', true),
@@ -92,7 +88,7 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_odd:odd_one:暗礁', 'ja', 5, 'mcq', 'w_odd', 'odd_one', '', NULL, '["障害", "暗礁", "難関", "漸進"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '暗礁 ≈ 障害, 難関 · 漸進', true),
   ('ja:w_better:say_better:暗礁', 'ja', 5, 'mcq', 'w_better', 'say_better', '合併交渉は、社名をめぐって「難関」に乗り上げた。', NULL, '["邂逅", "入道雲", "暗礁", "微睡む"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '合併交渉は、社名をめぐって暗礁に乗り上げた。', true),
   ('ja:w_used:well_used:暗礁', 'ja', 4, 'true_false', 'w_used', 'well_used', '部長の「暗礁」で、会議の日程が変更された。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '暗礁: 海中に隠れて見えない岩。また、進行を妨げる思わぬ障害', true),
-  ('ja:w_pairs:word_pair:暗礁', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["本音 — 通り雨", "暗礁 — 障害", "面影 — 休む", "余波 — うとうと"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '暗礁 ≈ 障害, 難関', true),
+  ('ja:w_pairs:word_pair:暗礁', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["本音 — 通り雨", "暗礁 — 障害", "面影 — 休む", "余波 — うとうとする"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '暗礁 ≈ 障害, 難関', true),
   ('ja:w_odd:odd_one:刷新', 'ja', 3, 'mcq', 'w_odd', 'odd_one', '', NULL, '["革新", "一新", "採算", "刷新"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '刷新 ≈ 一新, 革新 · 採算', true),
   ('ja:w_better:say_better:刷新', 'ja', 3, 'mcq', 'w_better', 'say_better', '新社長は就任早々、人事の「革新」に踏み切った。', NULL, '["雲海", "刷新", "牽強付会", "風情"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '新社長は就任早々、人事の刷新に踏み切った。', true),
   ('ja:w_used:well_used:刷新', 'ja', 1, 'true_false', 'w_used', 'well_used', '新社長は就任早々、人事の「刷新」に踏み切った。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '刷新: 古いものを除き、すっかり新しくすること', true),
@@ -148,7 +144,7 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_odd:odd_one:反駁', 'ja', 7, 'mcq', 'w_odd', 'odd_one', '', NULL, '["反駁", "腹案", "論駁", "反論"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '反駁 ≈ 反論, 論駁 · 腹案', true),
   ('ja:w_better:say_better:反駁', 'ja', 7, 'mcq', 'w_better', 'say_better', '彼は一つひとつ数字を挙げて、批判に「論駁」した。', NULL, '["憎悪", "旅情", "反駁", "蹉跌"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '彼は一つひとつ数字を挙げて、批判に反駁した。', true),
   ('ja:w_used:well_used:反駁', 'ja', 5, 'true_false', 'w_used', 'well_used', '彼は一つひとつ数字を挙げて、批判に「反駁」した。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '反駁: 他人の主張や批判に対して、論じ返すこと', true),
-  ('ja:w_pairs:word_pair:反駁', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["曲解 — 糸口", "啓発 — 放浪", "蛇足 — 寂寞", "反駁 — 反論"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '反駁 ≈ 反論, 論駁', true),
+  ('ja:w_pairs:word_pair:反駁', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["曲解 — 糸口", "啓発 — 放浪する", "蛇足 — 寂寞", "反駁 — 反論"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '反駁 ≈ 反論, 論駁', true),
   ('ja:w_used:well_used:論破', 'ja', 3, 'true_false', 'w_used', 'well_used', '相手を「論破」しても、心までは動かせない。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '論破: 議論で相手の説を打ち破ること', true),
   ('ja:w_odd:odd_one:是非', 'ja', 3, 'mcq', 'w_odd', 'odd_one', '', NULL, '["是非", "善悪", "趣", "可否"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '是非 ≈ 善悪, 可否 · 趣', true),
   ('ja:w_better:say_better:是非', 'ja', 3, 'mcq', 'w_better', 'say_better', '制度の「可否」をめぐって、議論は深夜まで続いた。', NULL, '["遍路", "嚆矢", "靄", "是非"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '制度の是非をめぐって、議論は深夜まで続いた。', true),
@@ -203,14 +199,14 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_used:well_used:侃々諤々', 'ja', 5, 'true_false', 'w_used', 'well_used', '編集会議では、題名をめぐって「侃々諤々」の議論が交わされた。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '侃々諤々: 遠慮なく意見を述べ、盛んに議論するさま', true),
   ('ja:w_used:well_used:喝破', 'ja', 6, 'true_false', 'w_used', 'well_used', '明け方の港は「喝破」に沈み、船の汽笛だけが聞こえてきた。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '喝破: 隠れた真実や本質を見抜いて、はっきりと言い切ること', true),
   ('ja:w_used:well_used:反証', 'ja', 4, 'true_false', 'w_used', 'well_used', '相手を「反証」しても、心までは動かせない。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '反証: 相手の主張や仮説が誤りであると示すこと。また、その証拠', true),
-  ('ja:w_better:say_better:懐柔', 'ja', 7, 'mcq', 'w_better', 'say_better', '反対派の「籠絡」に、幹事長みずからが動いた。', NULL, '["物の哀れ", "飽和", "懐柔", "無常"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '反対派の懐柔に、幹事長みずからが動いた。', true)
-ON CONFLICT (id) DO UPDATE SET level = EXCLUDED.level, kind = EXCLUDED.kind, subject = EXCLUDED.subject, prompt = EXCLUDED.prompt, question = EXCLUDED.question, detail = EXCLUDED.detail, options = EXCLUDED.options, correct_index = EXCLUDED.correct_index, image_url = EXCLUDED.image_url, image_credit = EXCLUDED.image_credit, slider_min = EXCLUDED.slider_min, slider_max = EXCLUDED.slider_max, slider_step = EXCLUDED.slider_step, correct_value = EXCLUDED.correct_value, explanation = EXCLUDED.explanation, active = true;
-
-INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, question, detail, options, correct_index, image_url, image_credit, slider_min, slider_max, slider_step, correct_value, explanation, active) VALUES
+  ('ja:w_better:say_better:懐柔', 'ja', 7, 'mcq', 'w_better', 'say_better', '反対派の「籠絡」に、幹事長みずからが動いた。', NULL, '["物の哀れ", "飽和", "懐柔", "無常"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '反対派の懐柔に、幹事長みずからが動いた。', true),
   ('ja:w_used:well_used:懐柔', 'ja', 5, 'true_false', 'w_used', 'well_used', '反対派の「懐柔」に、幹事長みずからが動いた。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '懐柔: うまく扱って、自分の思いどおりに従わせること', true),
   ('ja:w_pairs:word_pair:懐柔', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["蛇足 — 焦り", "我慢 — はにかみ", "懐柔 — 籠絡", "入道雲 — 体面"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '懐柔 ≈ 籠絡', true),
   ('ja:w_odd:odd_one:籠絡', 'ja', 7, 'mcq', 'w_odd', 'odd_one', '', NULL, '["懐柔", "籠絡", "気品", "丸め込み"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '籠絡 ≈ 懐柔, 丸め込み · 気品', true),
-  ('ja:w_better:say_better:籠絡', 'ja', 7, 'mcq', 'w_better', 'say_better', '甘い言葉に「丸め込み」され、彼は印鑑を押してしまった。', NULL, '["手腕", "籠絡", "共生", "草いきれ"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '甘い言葉に籠絡され、彼は印鑑を押してしまった。', true),
+  ('ja:w_better:say_better:籠絡', 'ja', 7, 'mcq', 'w_better', 'say_better', '甘い言葉に「丸め込み」され、彼は印鑑を押してしまった。', NULL, '["手腕", "籠絡", "共生", "草いきれ"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '甘い言葉に籠絡され、彼は印鑑を押してしまった。', true)
+ON CONFLICT (id) DO UPDATE SET level = EXCLUDED.level, kind = EXCLUDED.kind, subject = EXCLUDED.subject, prompt = EXCLUDED.prompt, question = EXCLUDED.question, detail = EXCLUDED.detail, options = EXCLUDED.options, correct_index = EXCLUDED.correct_index, image_url = EXCLUDED.image_url, image_credit = EXCLUDED.image_credit, slider_min = EXCLUDED.slider_min, slider_max = EXCLUDED.slider_max, slider_step = EXCLUDED.slider_step, correct_value = EXCLUDED.correct_value, explanation = EXCLUDED.explanation, active = true;
+
+INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, question, detail, options, correct_index, image_url, image_credit, slider_min, slider_max, slider_step, correct_value, explanation, active) VALUES
   ('ja:w_used:well_used:籠絡', 'ja', 6, 'true_false', 'w_used', 'well_used', '一瞬の「籠絡」ののち、彼は辞表を差し出した。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '籠絡: 人をうまく言いくるめて、自分の思うままに操ること', true),
   ('ja:w_pairs:word_pair:籠絡', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["籠絡 — 懐柔", "肝煎り — 迷う", "方便 — 説く", "語弊 — 振り返る"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '籠絡 ≈ 懐柔, 丸め込み', true),
   ('ja:w_odd:odd_one:鼓舞', 'ja', 5, 'mcq', 'w_odd', 'odd_one', '', NULL, '["激励", "直談判", "発奮", "鼓舞"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '鼓舞 ≈ 激励, 発奮 · 直談判', true),
@@ -229,14 +225,14 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_odd:odd_one:嘆願', 'ja', 7, 'mcq', 'w_odd', 'odd_one', '', NULL, '["秘境", "陳情", "嘆願", "請願"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '嘆願 ≈ 陳情, 請願 · 秘境', true),
   ('ja:w_better:say_better:嘆願', 'ja', 7, 'mcq', 'w_better', 'say_better', '校舎の保存を求める「請願」に、五千人の署名が集まった。', NULL, '["漂泊", "嘆願", "本末転倒", "葛藤"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '校舎の保存を求める嘆願に、五千人の署名が集まった。', true),
   ('ja:w_used:well_used:嘆願', 'ja', 5, 'true_false', 'w_used', 'well_used', '校舎の保存を求める「嘆願」に、五千人の署名が集まった。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '嘆願: 事情を詳しく述べ、熱心に願い出ること', true),
-  ('ja:w_pairs:word_pair:嘆願', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["嘆願 — 陳情", "忖度 — 拒絶", "道中 — 丁寧", "兆候 — 豪語"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '嘆願 ≈ 陳情, 請願', true),
+  ('ja:w_pairs:word_pair:嘆願', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["嘆願 — 陳情", "忖度 — 拒絶", "道中 — 丁寧", "兆候 — 豪語する"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '嘆願 ≈ 陳情, 請願', true),
   ('ja:w_odd:odd_one:進言', 'ja', 5, 'mcq', 'w_odd', 'odd_one', '', NULL, '["建言", "進言", "圧巻", "具申"]'::jsonb, 2, NULL, NULL, NULL, NULL, NULL, NULL, '進言 ≈ 具申, 建言 · 圧巻', true),
   ('ja:w_better:say_better:進言', 'ja', 5, 'mcq', 'w_better', 'say_better', '若い社員の「建言」が、撤退の判断を早めた。', NULL, '["循環", "説き伏せる", "水掛け論", "進言"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '若い社員の進言が、撤退の判断を早めた。', true),
   ('ja:w_used:well_used:進言', 'ja', 3, 'true_false', 'w_used', 'well_used', '若い社員の「進言」が、撤退の判断を早めた。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '進言: 目上の人に、自分の意見を申し述べること', true),
   ('ja:w_pairs:word_pair:進言', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["懐手 — 着飾る", "哀愁 — 怪しい", "刷新 — 平凡", "進言 — 具申"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '進言 ≈ 具申, 建言', true),
   ('ja:w_odd:odd_one:諫める', 'ja', 7, 'mcq', 'w_odd', 'odd_one', '', NULL, '["紡ぐ", "諫める", "諫言する", "忠告する"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '諫める ≈ 忠告する, 諫言する · 紡ぐ', true),
   ('ja:w_used:well_used:諫める', 'ja', 6, 'true_false', 'w_used', 'well_used', '静かな図書館では、不思議と勉強が「諫める」。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '諫める: 主に目上の人に、過ちや欠点を改めるように言う', true),
-  ('ja:w_pairs:word_pair:諫める', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["諫める — 忠告する", "和む — 俤", "凌ぐ — 寛大", "慮る — 一新"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '諫める ≈ 忠告する, 諫言する', true),
+  ('ja:w_pairs:word_pair:諫める', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["諫める — 忠告する", "和む — 名残", "凌ぐ — 寛大", "慮る — 一新"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '諫める ≈ 忠告する, 諫言する', true),
   ('ja:w_better:say_better:直談判', 'ja', 3, 'mcq', 'w_better', 'say_better', '家賃の値上げに納得できず、大家に「直接交渉」した。', NULL, '["甘え", "直談判", "ひたむき", "旅籠"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '家賃の値上げに納得できず、大家に直談判した。', true),
   ('ja:w_used:well_used:直談判', 'ja', 2, 'true_false', 'w_used', 'well_used', '小さな無人駅の古い時計が、いっそう「直談判」を誘った。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '直談判: 人を間に立てず、相手と直接に交渉すること', true),
   ('ja:w_pairs:word_pair:直談判', 'ja', 2, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["斟酌 — 旅心", "推敲 — 往還", "妥結 — 仲立ち", "直談判 — 直接交渉"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '直談判 ≈ 直接交渉', true),
@@ -256,6 +252,10 @@ INSERT INTO public.duel_questions (id, lang, level, kind, subject, prompt, quest
   ('ja:w_pairs:word_pair:感化', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["積ん読 — 見下す", "端緒 — 反論", "風土 — 台風", "感化 — 影響"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '感化 ≈ 影響, 薫陶', true),
   ('ja:w_used:well_used:喚起', 'ja', 3, 'true_false', 'w_used', 'well_used', '熱中症への注意を「喚起」する放送が、朝から流れている。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '喚起: 呼びかけて、注意や自覚などを呼び起こすこと', true),
   ('ja:w_better:say_better:扇動', 'ja', 7, 'mcq', 'w_better', 'say_better', '根拠のない書き込みが、群衆を「アジテーション」した。', NULL, '["扇動", "積ん読", "老舗", "詭弁"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '根拠のない書き込みが、群衆を扇動した。', true),
-  ('ja:w_used:well_used:扇動', 'ja', 6, 'true_false', 'w_used', 'well_used', 'この手帳には、のちの発明の「扇動」がすでに記されている。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '扇動: 人々の感情をあおり、ある行動を起こすように仕向けること', true)
+  ('ja:w_used:well_used:扇動', 'ja', 6, 'true_false', 'w_used', 'well_used', 'この手帳には、のちの発明の「扇動」がすでに記されている。', NULL, '["#well_used", "#misused"]'::jsonb, 1, NULL, NULL, NULL, NULL, NULL, NULL, '扇動: 人々の感情をあおり、ある行動を起こすように仕向けること', true),
+  ('ja:w_pairs:word_pair:扇動', 'ja', 6, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["閾値 — 驟雨", "雪解け — 達観", "邂逅 — 継承", "扇動 — アジテーション"]'::jsonb, 3, NULL, NULL, NULL, NULL, NULL, NULL, '扇動 ≈ アジテーション', true),
+  ('ja:w_better:say_better:啓発', 'ja', 5, 'mcq', 'w_better', 'say_better', '市は防災の「啓蒙」のため、劇の上演を企画した。', NULL, '["啓発", "暗礁", "無常", "啄む"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '市は防災の啓発のため、劇の上演を企画した。', true),
+  ('ja:w_used:well_used:啓発', 'ja', 3, 'true_false', 'w_used', 'well_used', '市は防災の「啓発」のため、劇の上演を企画した。', NULL, '["#well_used", "#misused"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '啓発: 人が気づかずにいることを教え示し、理解を深めさせること', true),
+  ('ja:w_pairs:word_pair:啓発', 'ja', 4, 'mcq', 'w_pairs', 'word_pair', '', NULL, '["啓発 — 啓蒙", "一期一会 — 遠回し", "憂い — 精巧", "新緑 — 淡泊"]'::jsonb, 0, NULL, NULL, NULL, NULL, NULL, NULL, '啓発 ≈ 啓蒙', true)
 ON CONFLICT (id) DO UPDATE SET level = EXCLUDED.level, kind = EXCLUDED.kind, subject = EXCLUDED.subject, prompt = EXCLUDED.prompt, question = EXCLUDED.question, detail = EXCLUDED.detail, options = EXCLUDED.options, correct_index = EXCLUDED.correct_index, image_url = EXCLUDED.image_url, image_credit = EXCLUDED.image_credit, slider_min = EXCLUDED.slider_min, slider_max = EXCLUDED.slider_max, slider_step = EXCLUDED.slider_step, correct_value = EXCLUDED.correct_value, explanation = EXCLUDED.explanation, active = true;
 
