@@ -1,12 +1,6 @@
 {
  "manifesto": [
   {
-   "id": "yunus",
-   "author": "Yunus Emre",
-   "text": "Söz ola kese savaşı, söz ola kestire başı.",
-   "source": "13. yüzyıl"
-  },
-  {
    "id": "ataturk",
    "author": "Mustafa Kemal Atatürk",
    "text": "Millî his ile dil arasındaki bağ çok kuvvetlidir.",
@@ -33,6 +27,13 @@
    "text": "Neredeyse doğru sözcükle doğru sözcük arasındaki fark, ateş böceği ile yıldırım arasındaki farktır.",
    "source": "Mektup, 1888",
    "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "Nesneleri yanlış adlandırmak, dünyanın mutsuzluğuna mutsuzluk katmaktır.",
+   "source": "1944",
+   "portrait": "portrait_camus"
   }
  ],
  "quotations": [

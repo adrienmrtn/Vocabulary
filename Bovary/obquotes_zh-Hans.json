@@ -8,16 +8,11 @@
    "portrait": "portrait_confucius"
   },
   {
-   "id": "liuxie",
-   "author": "刘勰",
-   "text": "情者文之经，辞者理之纬。",
-   "source": "《文心雕龙·情采》"
-  },
-  {
    "id": "dufu",
    "author": "杜甫",
    "text": "为人性僻耽佳句，语不惊人死不休。",
-   "source": "《江上值水如海势聊短述》"
+   "source": "《江上值水如海势聊短述》",
+   "portrait": "portrait_dufu"
   },
   {
    "id": "wittgenstein",
@@ -32,6 +27,13 @@
    "text": "几乎恰当的词与恰当的词之间的差别，就是萤火虫与闪电之间的差别。",
    "source": "书信，1888",
    "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "阿尔贝·加缪",
+   "text": "用错名称，就是给世界增添不幸。",
+   "source": "1944",
+   "portrait": "portrait_camus"
   }
  ],
  "quotations": [

@@ -4,7 +4,8 @@
    "id": "sejong",
    "author": "세종대왕",
    "text": "나라의 말이 중국과 달라 문자와 서로 통하지 아니하므로",
-   "source": "《훈민정음》 서문, 1446"
+   "source": "《훈민정음》 서문, 1446",
+   "portrait": "portrait_sejong"
   },
   {
    "id": "jusigyeong",
@@ -12,12 +13,6 @@
    "text": "말과 글이 거칠면 그 나라 사람의 뜻과 일도 다 거칠어지고, 말과 글이 다스려지면 뜻과 일도 다 다스려진다.",
    "source": "「한나라말」, 1910",
    "portrait": "portrait_jusigyeong"
-  },
-  {
-   "id": "sowol",
-   "author": "김소월",
-   "text": "나 보기가 역겨워 가실 때에는 말없이 고이 보내 드리우리다",
-   "source": "「진달래꽃」, 1925"
   },
   {
    "id": "wittgenstein",
@@ -32,6 +27,13 @@
    "text": "거의 맞는 단어와 꼭 맞는 단어의 차이는 반딧불과 번갯불의 차이다.",
    "source": "편지, 1888",
    "portrait": "portrait_twain"
+  },
+  {
+   "id": "camus",
+   "author": "알베르 카뮈",
+   "text": "사물을 잘못 부르는 것은 세상의 불행을 더하는 일이다.",
+   "source": "1944",
+   "portrait": "portrait_camus"
   }
  ],
  "quotations": [

@@ -4,7 +4,8 @@
    "id": "stanescu",
    "author": "Nichita Stănescu",
    "text": "Limba română este patria mea.",
-   "source": "1933–1983"
+   "source": "1933–1983 · Portret: Paul Mecet Ciuciumiș, CC BY-SA 3.0",
+   "portrait": "portrait_stanescu"
   },
   {
    "id": "mateevici",
@@ -21,17 +22,18 @@
    "portrait": "portrait_blaga"
   },
   {
-   "id": "cioran",
-   "author": "Emil Cioran",
-   "text": "Nu locuim într-o țară, locuim într-o limbă.",
-   "source": "Mărturisiri și anateme, 1987"
-  },
-  {
    "id": "wittgenstein",
    "author": "Ludwig Wittgenstein",
    "text": "Limitele limbajului meu înseamnă limitele lumii mele.",
    "source": "Tractatus, 1921",
    "portrait": "portrait_wittgenstein"
+  },
+  {
+   "id": "camus",
+   "author": "Albert Camus",
+   "text": "A numi greșit lucrurile înseamnă a adăuga la nefericirea lumii.",
+   "source": "1944",
+   "portrait": "portrait_camus"
   }
  ],
  "quotations": [
