@@ -11,6 +11,10 @@ name: Android release
 on:
   workflow_dispatch:
     inputs:
+      send:
+        description: Send it to the internal track (otherwise the bundle is only built and kept)
+        type: boolean
+        default: true
       metadata:
         description: Also send the store texts in fastlane/metadata/android
         type: boolean
@@ -67,6 +71,7 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
       - name: Send to the internal track
+        if: inputs.send
         env:
           PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
           SEND_METADATA: ${{ inputs.metadata }}
