@@ -29,7 +29,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
@@ -43,6 +45,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.ToolbarButton
+import com.vikstudios.bovary.ui.components.ActionMenu
 import com.vikstudios.bovary.ui.components.AddButton
 import com.vikstudios.bovary.ui.components.ChoiceMark
 import com.vikstudios.bovary.ui.components.ChoicePill
@@ -132,8 +135,13 @@ fun CollectionScreen(id: String) {
         }) {
         items(words.size, key = { words[it].text }) { index ->
             val word = words[index]
-            WithMenu(listOf(Triple("Remove from collection", Icons.Filled.Delete) { UserStore.remove(word.text, id) })) {
-                WordRow(word)
+            var open by remember { mutableStateOf(false) }
+            // The row's own long press: a menu around it would never hear one, as the row takes the touch.
+            Box {
+                WordRow(word, onLongClick = { Haptics.select(); open = true })
+                ActionMenu(open, listOf(Triple("Remove from collection", Icons.Filled.Delete) {
+                    UserStore.remove(word.text, id)
+                })) { open = false }
             }
         }
     }
@@ -167,11 +175,11 @@ fun SaveToCollectionSheet(lemma: String) {
             verticalArrangement = Arrangement.spacedBy(10.dp)) {
             UserStore.state.collections.forEach { collection ->
                 val on = UserStore.isSaved(lemma, collection.id)
-                ChoicePill(tr(collection.name), Modifier.semantics { selected = on }.pressable {
+                ChoicePill(tr(collection.name), Modifier.semantics { role = Role.Checkbox; selected = on }.pressable {
                     Haptics.select()
                     UserStore.toggleSaved(lemma, collection.id)
-                }, hint = count(collection.words.size), fill = if (on) Palette.blueTint else Color.White,
-                    stroke = if (on) Palette.brandBlue else Palette.line, strokeWidth = if (on) 2.dp else 1.5.dp) {
+                }, hint = count(collection.words.size), fill = if (on) Palette.blueTint else Palette.mist,
+                    stroke = if (on) Palette.brandBlue else Color.Transparent, strokeWidth = if (on) 2.dp else 1.5.dp) {
                     ChoiceMark(on, multiple = true)
                 }
             }

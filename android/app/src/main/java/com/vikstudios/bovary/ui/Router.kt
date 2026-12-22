@@ -87,6 +87,7 @@ fun ScreenContent(screen: Screen) {
     LaunchedEffect(screen) { analyticsName(screen)?.let { Analytics.screen(it) } }
     when (screen) {
         Screen.History -> HistoryScreen()
+        Screen.HistoryTest -> HistoryScreen(startInTest = true)
         Screen.Themes -> ThemesScreen()
         Screen.Favorites -> FavoritesScreen()
         Screen.Collections -> CollectionsScreen()

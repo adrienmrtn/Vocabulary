@@ -5,7 +5,6 @@ import androidx.compose.runtime.Composable
 import com.vikstudios.bovary.billing.Subscriptions
 import com.vikstudios.bovary.data.GameMode
 import com.vikstudios.bovary.data.Topic
-import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.ScreenFrame
@@ -27,11 +26,11 @@ fun TopicScreen(slug: String) {
         // No button when there is nothing to ask.
         if (GameMode.canPlay(words)) {
             item {
-                PrimaryButton(if (words.size == 1) tr("Practice this word") else tr("Practice these %@ words", "${words.size}")) {
+                PrimaryButton(if (words.size == 1) "Practice this word" else "Practice these words") {
                     Nav.push(Screen.Game(GameMode.SHUFFLE.id, topic.name, words.map { it.text }, topic.slug))
                 }
             }
         }
-        items(words.size, key = { words[it].text }) { WordRow(words[it]) }
+        items(words.size, key = { words[it].text }) { WordRow(words[it], showsRead = true) }
     }
 }

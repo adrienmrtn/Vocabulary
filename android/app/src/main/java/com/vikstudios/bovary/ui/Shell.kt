@@ -66,6 +66,7 @@ import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
@@ -170,6 +171,16 @@ fun MainTabs() {
         Nav.present(Sheet.FriendLink(link))
     }
 
+    // A list stays where it was left while another screen or tab covers it; a screen popped is forgotten.
+    val saved = rememberSaveableStateHolder()
+    val alive = Nav.stacks.flatMapIndexed { index, screens -> screens.map { "$index/$it" } }.toSet()
+    val known = remember { mutableSetOf<String>() }
+    LaunchedEffect(alive) {
+        (known - alive).forEach { saved.removeState(it) }
+        known.clear()
+        known += alive
+    }
+
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         // A game fills the screen, above the gesture bar. The feed runs under the
         // floating bar, whose room each of its pages keeps free; every other
@@ -195,7 +206,9 @@ fun MainTabs() {
                 },
                 label = "screen",
             ) { (shownTab, screen) ->
-                if (screen == null) TabRoot(shownTab) else ScreenContent(screen)
+                saved.SaveableStateProvider(if (screen == null) "$shownTab" else "$shownTab/$screen") {
+                    if (screen == null) TabRoot(shownTab) else ScreenContent(screen)
+                }
             }
         }
         // Since 1.0.2 the tabs are switched by a floating bar of Bovary's own.

@@ -13,6 +13,8 @@ import com.vikstudios.bovary.ui.duels.kit.DuelFriendEntry
 /** A screen pushed above a tab's first screen, as a NavigationLink does on iOS. */
 sealed interface Screen {
     data object History : Screen
+    /** The history, opened on its cards ("Test me"). */
+    data object HistoryTest : Screen
     data object Themes : Screen
     data object Favorites : Screen
     data object Collections : Screen
@@ -25,7 +27,7 @@ sealed interface Screen {
     data object Language : Screen
     /** A game. `pool` names the words asked about; null is the whole catalogue. */
     data class Game(val mode: String, val title: String, val pool: List<String>? = null, val topic: String? = null) : Screen
-    /** What was already read, by kind ("words", "stories", "speeches", "quotes", "expressions", "curiosities"). */
+    /** What was already read in a section of Explore ("words", "speeches", "quotes", "expressions"). */
     data class ReadArchive(val kind: String) : Screen
     /** The path of levels. */
     data object Levels : Screen
@@ -48,9 +50,10 @@ sealed interface Sheet {
     data class SaveToCollection(val lemma: String) : Sheet
     /**
      * The offer. With `discountFirst`, the lower price shows first while its 24 hours last.
-     * `source` says where it was opened from, for the analytics.
+     * `source` says where it was opened from, for the analytics. `pitch` is
+     * the key of the sentence that says what opens, for a gate that has one.
      */
-    data class Offer(val discountFirst: Boolean = false, val source: String = "unknown") : Sheet
+    data class Offer(val discountFirst: Boolean = false, val source: String = "unknown", val pitch: String? = null) : Sheet
     data object FeedOptions : Sheet
     data object AddWord : Sheet
     /** The story of an expression of the feed, told one chapter at a time. */
