@@ -90,7 +90,7 @@
  "Already read": "Ya leído",
  "Amazing! Let's test how many words you know...": "¡Genial! Veamos cuántas palabras conoces…",
  "American": "Americana",
- "An active subscription is not cancelled by this: manage it in your Apple ID settings.": "Esto no cancela una suscripción activa: gestiónala en los configuración de tu cuenta de Apple.",
+ "An active subscription is not cancelled by this: manage it in your Apple ID settings.": "Esto no cancela una suscripción activa: gestiónala en la configuración de tu cuenta de Apple.",
  "An article or a blog": "Un artículo o un blog",
  "And how to make it yours.": "Y cómo hacerla tuya.",
  "And many more levels after these.": "Y muchos niveles más después de estos.",
@@ -766,10 +766,10 @@
  "You'll only see this price once.": "Solo verás este precio una vez.",
  "You're charged %@ for the year, unless you cancel before.": "Se te cobra %@ por el año, salvo que canceles antes.",
  "You've come to the right place.": "Estás en el lugar adecuado.",
- "Your Bovary subscription starts today. You can cancel anytime in your App Store settings.": "Tu suscripción a Bovary empieza hoy. Puedes cancelarla cuando quieras en los configuración del App Store.",
- "Your Bovary subscription starts today. You can cancel anytime in your Google Play settings.": "Tu suscripción a Bovary empieza hoy. Puedes cancelarla cuando quieras en los configuración de Google Play.",
- "Your Bovary subscription starts tomorrow. You can cancel anytime in your App Store settings.": "Tu suscripción a Bovary empieza mañana. Puedes cancelarla cuando quieras en los configuración del App Store.",
- "Your Bovary subscription starts tomorrow. You can cancel anytime in your Google Play settings.": "Tu suscripción a Bovary empieza mañana. Puedes cancelarla cuando quieras en los configuración de Google Play.",
+ "Your Bovary subscription starts today. You can cancel anytime in your App Store settings.": "Tu suscripción a Bovary empieza hoy. Puedes cancelarla cuando quieras en la configuración del App Store.",
+ "Your Bovary subscription starts today. You can cancel anytime in your Google Play settings.": "Tu suscripción a Bovary empieza hoy. Puedes cancelarla cuando quieras en la configuración de Google Play.",
+ "Your Bovary subscription starts tomorrow. You can cancel anytime in your App Store settings.": "Tu suscripción a Bovary empieza mañana. Puedes cancelarla cuando quieras en la configuración del App Store.",
+ "Your Bovary subscription starts tomorrow. You can cancel anytime in your Google Play settings.": "Tu suscripción a Bovary empieza mañana. Puedes cancelarla cuando quieras en la configuración de Google Play.",
  "Your Vocabulary": "Tu vocabulario",
  "Your day, word by word": "Tu día, palabra a palabra",
  "Your feed": "Tu feed",
@@ -1218,5 +1218,8 @@
  "The whole picture again": "De nuevo, la imagen entera",
  "Stylistic devices": "Recursos estilísticos",
  "How it came to this": "Cómo se llegó hasta aquí",
- "What happened next": "Qué pasó después"
+ "What happened next": "Qué pasó después",
+ "An active subscription is not cancelled by this: manage it in Google Play.": "Esto no cancela una suscripción activa: adminístrala en Google Play.",
+ "Themes, reminders, voices, icon": "Temas, recordatorios, voces, ícono",
+ "%@ h": "%@ h"
 }
