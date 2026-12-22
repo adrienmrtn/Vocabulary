@@ -43,6 +43,15 @@ def simplify(points):
     return [points[i] for i in sorted(keep)]
 
 
+def unroll(points):
+    """A land cut by the date line goes past 180 degrees rather than across the whole map."""
+    out = [points[0]]
+    for x, y in points[1:]:
+        out.append((x + 360 * round((out[-1][0] - x) / 360), y))
+    # Antarctica goes around the pole: it has no such line.
+    return out if abs(out[-1][0] - out[0][0]) < 1 else points
+
+
 def holds(points, place):
     x, y = place
     sides = zip(points, points[1:] + points[:1])
@@ -71,6 +80,7 @@ def main(countries, codes):
             for index in polygon[0]:
                 line = arcs[index] if index >= 0 else arcs[~index][::-1]
                 points += line[1:] if points else line
+            points = unroll(points)
             whole = [(round(x * 100), round(y * 100)) for x, y in points]
             whole = [p for i, p in enumerate(whole) if i == 0 or p != whole[i - 1]]
             if len(whole) < 4:

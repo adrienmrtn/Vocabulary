@@ -85,6 +85,9 @@ class GlossaryTest {
         assertEquals("FR", atlas.countryAt(46.95, 2.05))
         assertEquals("JP", atlas.countryAt(35.0, 135.75))
         assertEquals("LS", atlas.countryAt(-29.4, 27.8))
+        // On both sides of the date line.
+        assertEquals("RU", atlas.countryAt(67.5, 178.0))
+        assertEquals("RU", atlas.countryAt(66.0, -173.0))
         assertNull(atlas.countryAt(45.0, -30.0))
         assertEquals("France", Atlas.countryName("FR", java.util.Locale.FRENCH))
     }

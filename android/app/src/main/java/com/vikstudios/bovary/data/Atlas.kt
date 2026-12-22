@@ -34,7 +34,9 @@ class Atlas(val lands: List<Land>) {
 
     /** The two letters of the country a place is in; the smallest outline wins, for a country inside another. */
     fun countryAt(lat: Double, lon: Double): String? =
-        lands.filter { it.holds(lat, lon) }.minByOrNull { (it.east - it.west) * (it.north - it.south) }?.country
+        // A land cut by the date line goes past 180 degrees.
+        lands.filter { it.holds(lat, lon) || it.holds(lat, lon + 360) || it.holds(lat, lon - 360) }
+            .minByOrNull { (it.east - it.west) * (it.north - it.south) }?.country
 
     companion object {
         private var kept: Atlas? = null
