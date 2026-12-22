@@ -2,7 +2,8 @@ name: Android release
 
 # Started by hand from the Actions tab. It builds the signed Android App Bundle
 # and sends it to the internal testing track of Google Play with fastlane
-# supply. Nothing goes to production. The keystore never lives in the
+# supply. Production is reached only by naming, in production_run, the run whose
+# signed and tested bundle must be released. The keystore never lives in the
 # repository: it comes from the secrets below and is deleted after the build.
 #
 # Secrets: ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS,
@@ -24,11 +25,41 @@ on:
         type: choice
         options: [draft, completed]
         default: draft
+      production_run:
+        description: Id of the run whose signed bundle goes to production (nothing is built then)
+        type: string
+        default: ""
 
 concurrency: android-release
 
 jobs:
+  production:
+    if: inputs.production_run != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: bovary-release-aab
+          path: ${{ runner.temp }}/bundle
+          run-id: ${{ inputs.production_run }}
+          github-token: ${{ github.token }}
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Release to production
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          AAB_PATH: ${{ runner.temp }}/bundle/app-release.aab
+        run: bundle exec fastlane android production
+
   release:
+    if: inputs.production_run == ''
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
