@@ -895,6 +895,12 @@ enum WordTest {
         var antonym: String? = nil
         /// How to use it well: a nuance, a trap, a register.
         var tip: String? = nil
+        /// Its roots, each with its meaning, and how they join ("+" or "→").
+        var parts: [WordPiece] = []
+        var join: String? = nil
+        /// A picture of the thing itself, without its "note_" prefix.
+        var image: String? = nil
+        var imageCaption: String? = nil
 
         /// Whether the lesson to try has a page on how to use the word.
         var hasUsage: Bool { example != nil || !synonyms.isEmpty || tip != nil }
@@ -915,6 +921,10 @@ enum WordTest {
         let synonyms: [String]?
         let antonym: String?
         let tip: String?
+        let parts: [WordPiece]?
+        let join: String?
+        let image: String?
+        let image_caption: String?
     }
 
     /// The keys the answers are saved under, one per level (read by the profile page).
@@ -933,7 +943,9 @@ enum WordTest {
                 Card(id: entry.word, word: entry.word, reading: entry.reading,
                      level: min(max(entry.level, 0), 2), lesson: lesson(for: entry.word),
                      definition: entry.definition, etymology: entry.etymology, story: entry.story,
-                     example: entry.example, synonyms: entry.synonyms ?? [], antonym: entry.antonym, tip: entry.tip)
+                     example: entry.example, synonyms: entry.synonyms ?? [], antonym: entry.antonym, tip: entry.tip,
+                     parts: entry.parts ?? [], join: entry.join,
+                     image: entry.image, imageCaption: entry.image_caption)
             }
         }
         if result.isEmpty { result = fallback }
@@ -1474,7 +1486,8 @@ struct LessonIntroPage: View {
 struct LessonDemoPage: View {
     let next: () -> Void
 
-    @State private var stage = 0
+    /// CI screenshots can open a given step: -screenshotStage 2
+    @State private var stage = UserDefaults.standard.integer(forKey: "screenshotStage")
 
     /// The word of the test the demo is told on, with its own definition,
     /// etymology and story, in the member's language.
@@ -1559,10 +1572,9 @@ struct LessonDemoPage: View {
                                         removal: .opacity))
             }
             .scrollIndicators(.hidden)
-            .contentShape(Rectangle())
-            .onTapGesture(perform: advance)
             OnboardingFooter(cta: footer, action: advance)
         }
+        .glossaryNotes()
         .task {
             // Nothing to try without a lesson: the page steps aside.
             if card == nil && lesson == nil { next() }
@@ -1693,8 +1705,13 @@ struct LessonDemoPage: View {
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 6)
             }
+            if let card, !card.parts.isEmpty {
+                WordPieces(pieces: card.parts, join: card.join)
+            }
             section(nil, icon: "obj_quill", text: etymology?.text ?? definition ?? "", tint: Color.mist)
                 .rise(0.35)
+            GlossaryHint(texts: [etymology?.text, card?.parts.map(\.note).joined(separator: " ")])
+                .rise(0.45)
         }
     }
 
@@ -1704,7 +1721,10 @@ struct LessonDemoPage: View {
             Text(tr("The story behind it"))
                 .font(.slab(26))
                 .rise(0.02)
-            if let cover = picture?.asset ?? lesson?.cover, !cover.isEmpty {
+            if let name = card?.image, let own = UIImage(named: "note_\(name)") {
+                CaptionedPicture(image: own, caption: card?.imageCaption)
+                    .rise(0.1)
+            } else if let cover = picture?.asset ?? lesson?.cover, !cover.isEmpty {
                 Color.mist
                     .overlay(LessonPicture(name: cover, fill: true))
                     .clipped()
@@ -1722,10 +1742,12 @@ struct LessonDemoPage: View {
                     .accessibilityHidden(true)
                     .rise(0.1)
             }
-            Text(LessonText.styled(storyText, size: 19))
+            Text(Glossary.link(LessonText.styled(storyText, size: 19)))
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
                 .rise(0.25)
+            GlossaryHint(texts: [storyText])
+                .rise(0.35)
         }
     }
 
@@ -1743,7 +1765,7 @@ struct LessonDemoPage: View {
                         .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                 }
-                Text(LessonText.styled(text, size: 18))
+                Text(Glossary.link(LessonText.styled(text, size: 18)))
                     .lineSpacing(5)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -1796,6 +1818,17 @@ struct DemoExpression: Decodable {
     let story: String?
     let example: String?
     let tip: String?
+    /// What makes it click: the first form and what it became, or its words one by one.
+    let parts: [WordPiece]?
+    let join: String?
+    /// A picture of the thing at the heart of it, without its "note_" prefix.
+    let image: String?
+    let image_caption: String?
+
+    /// The question its story opens with, when the catalogue tells it too.
+    var hook: String? {
+        ExpressionCatalog.all.first { $0.expression.lowercased() == expression.lowercased() }?.hook
+    }
 
     private static var cache: (language: String, value: DemoExpression?)?
 
@@ -1832,7 +1865,8 @@ struct DemoExpression: Decodable {
 struct ExpressionDemoPage: View {
     let next: () -> Void
 
-    @State private var stage = 0
+    /// CI screenshots can open a given step: -screenshotStage 2
+    @State private var stage = UserDefaults.standard.integer(forKey: "screenshotStage")
 
     private let expression = DemoExpression.current
 
@@ -1885,10 +1919,9 @@ struct ExpressionDemoPage: View {
                                         removal: .opacity))
             }
             .scrollIndicators(.hidden)
-            .contentShape(Rectangle())
-            .onTapGesture(perform: advance)
             OnboardingFooter(cta: footer, action: advance)
         }
+        .glossaryNotes()
         .task {
             // Nothing to tell in this language: the page steps aside.
             if expression == nil { next() }
@@ -1930,6 +1963,10 @@ struct ExpressionDemoPage: View {
             .modifier(Pop(delay: 0.05))
             card(tr("What it means"), icon: "obj_openbook", text: expression.meaning, tint: Color.blueTint)
                 .rise(0.25)
+            if let hook = expression.hook {
+                EmmaSays(pose: .think, text: hook, height: 120)
+                    .rise(0.45)
+            }
         }
     }
 
@@ -1938,8 +1975,13 @@ struct ExpressionDemoPage: View {
             Text(tr("Where it comes from"))
                 .font(.slab(26))
                 .rise(0.02)
+            if let parts = expression.parts, !parts.isEmpty {
+                WordPieces(pieces: parts, join: expression.join)
+            }
             card(nil, icon: "obj_quill", text: expression.origin ?? "", tint: Color.mist)
-                .rise(0.2)
+                .rise(0.4)
+            GlossaryHint(texts: [expression.origin, expression.parts?.map(\.note).joined(separator: " ")])
+                .rise(0.5)
         }
     }
 
@@ -1948,17 +1990,24 @@ struct ExpressionDemoPage: View {
             Text(tr("The story behind it"))
                 .font(.slab(26))
                 .rise(0.02)
-            Image("obj_lorgnette")
-                .resizable()
-                .scaledToFit()
-                .frame(height: 110)
-                .frame(maxWidth: .infinity)
-                .accessibilityHidden(true)
-                .rise(0.1)
-            Text(LessonText.styled(expression.story ?? "", size: 19))
+            if let name = expression.image, let picture = UIImage(named: "note_\(name)") {
+                CaptionedPicture(image: picture, caption: expression.image_caption)
+                    .rise(0.1)
+            } else {
+                Image("obj_lorgnette")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 110)
+                    .frame(maxWidth: .infinity)
+                    .accessibilityHidden(true)
+                    .rise(0.1)
+            }
+            Text(Glossary.link(LessonText.styled(expression.story ?? "", size: 19)))
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
                 .rise(0.25)
+            GlossaryHint(texts: [expression.story])
+                .rise(0.35)
         }
     }
 
@@ -2030,7 +2079,7 @@ struct ExpressionDemoPage: View {
                         .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                 }
-                Text(LessonText.styled(text, size: 18))
+                Text(Glossary.link(LessonText.styled(text, size: 18)))
                     .lineSpacing(5)
                     .fixedSize(horizontal: false, vertical: true)
             }

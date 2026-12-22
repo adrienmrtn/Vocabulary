@@ -1756,7 +1756,7 @@
   "kind": "speech",
   "title": "Este 4 de Julho é vosso, não meu",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Convidam-no para celebrar a festa nacional. Ele aceita e não diz uma única vez «nosso». **O discurso inteiro cabe na distância entre «vós» e «eu».**",
+  "hook": "Convidam-no para celebrar a festa nacional. Ele aceita e não diz uma única vez «a nossa festa». **O discurso inteiro cabe na distância entre «vós» e «eu».**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -10632,7 +10632,7 @@
   "id": "quote-camoes-fogo",
   "kind": "quote",
   "title": "Amor é fogo que arde sem se ver",
-  "hand": "Luís de Camões, 1595",
+  "hand": "Luís de Camões, 1598",
   "hook": "Catorze versos para definir o amor, e nenhuma definição aguenta. **Camões descreve-o só com contradições.**",
   "cover": "obj_flame",
   "steps": [
@@ -10643,7 +10643,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO CÉLEBRE · 1595",
+    "kicker": "CITAÇÃO CÉLEBRE · 1598",
     "title": "Amor é fogo que arde sem se ver"
    },
    {
@@ -10652,12 +10652,12 @@
    },
    {
     "type": "text",
-    "text": "Morre pobre em Lisboa, em 1580. Os sonetos só são reunidos e publicados em 1595, nas *Rimas*."
+    "text": "Morre pobre em Lisboa, em 1580. Os poemas líricos só são reunidos em livro em 1595, nas *Rimas*. Este soneto aparece na segunda edição, em 1598."
    },
    {
     "type": "text",
-    "text": "Um deles tenta dizer o que é o amor.",
-    "note": "Luís de Camões, *Rimas*, 1595."
+    "text": "Catorze versos que tentam dizer o que é o amor.",
+    "note": "Luís de Camões, *Rimas*, 2.ª edição, 1598."
    },
    {
     "type": "quote",
@@ -11221,7 +11221,7 @@
   "id": "quote-florbela-poeta",
   "kind": "quote",
   "title": "Ser poeta é ser mais alto",
-  "hand": "Florbela Espanca, 1930",
+  "hand": "Florbela Espanca, 1931",
   "hook": "Uma poeta alentejana define o que é ser poeta. **E não pede licença a ninguém.**",
   "cover": "obj_rose",
   "steps": [
@@ -11232,7 +11232,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO CÉLEBRE · 1930",
+    "kicker": "CITAÇÃO CÉLEBRE · 1931",
     "title": "Ser poeta é ser mais alto"
    },
    {
@@ -11245,7 +11245,7 @@
    },
    {
     "type": "text",
-    "text": "*Charneca em Flor*, publicado pouco depois, contém o soneto *Ser Poeta*.",
+    "text": "*Charneca em Flor*, publicado em janeiro de 1931, contém o soneto *Ser Poeta*.",
     "note": "Florbela Espanca, «Ser Poeta», *Charneca em Flor*, 1931."
    },
    {
@@ -11649,7 +11649,7 @@
   "id": "quote-regio-porai",
   "kind": "quote",
   "title": "Não vou por aí!",
-  "hand": "José Régio, 1926",
+  "hand": "José Régio, 1925",
   "hook": "Todos lhe dizem para onde ir. **O poeta responde com uma recusa que se tornou um hino da teimosia.**",
   "cover": "lesson_p_regio",
   "steps": [
@@ -11661,12 +11661,12 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO CÉLEBRE · 1926",
+    "kicker": "CITAÇÃO CÉLEBRE · 1925",
     "title": "Não vou por aí!"
    },
    {
     "type": "text",
-    "text": "1926. José Régio, um dos fundadores da revista *Presença*, publica *Poemas de Deus e do Diabo*."
+    "text": "1925. José Régio, que dois anos depois será um dos fundadores da revista *Presença*, publica o seu primeiro livro, *Poemas de Deus e do Diabo*."
    },
    {
     "type": "text",
@@ -11675,7 +11675,7 @@
    {
     "type": "text",
     "text": "Começa com o convite deles: «Vem por aqui», dizem-lhe alguns, com olhos doces.",
-    "note": "José Régio, «Cântico Negro», *Poemas de Deus e do Diabo*, 1926."
+    "note": "José Régio, «Cântico Negro», *Poemas de Deus e do Diabo*, 1925."
    },
    {
     "type": "quote",
@@ -11811,7 +11811,7 @@
   "kind": "speech",
   "title": "Os ladrões de maior calibre",
   "hand": "Padre António Vieira, 1655",
-  "hook": "Diante dos homens mais poderosos do reino, um jesuíta prega sobre os ladrões. **Mas não fala dos que roubam bolsas.**",
+  "hook": "Numa igreja de Lisboa, um jesuíta prega sobre os ladrões. **Mas não fala dos que roubam bolsas.**",
   "cover": "lesson_s_vieira",
   "steps": [
    {
@@ -11831,7 +11831,7 @@
    },
    {
     "type": "text",
-    "text": "Na Igreja da Misericórdia de Lisboa, perante a corte e os magistrados, prega o *Sermão do Bom Ladrão*."
+    "text": "Na Igreja da Misericórdia de Lisboa, prega o *Sermão do Bom Ladrão*. Diz logo que o sermão ficaria melhor na Capela Real, porque o assunto toca aos reis."
    },
    {
     "type": "text",
@@ -12775,8 +12775,8 @@
   "id": "quote-sophia-cantata",
   "kind": "quote",
   "title": "Vemos, ouvimos e lemos",
-  "hand": "Sophia de Mello Breyner Andresen, 1972",
-  "hook": "Uma poetisa escreve um canto contra a indiferença. **Numa vigília numa igreja de Lisboa, é cantado contra a guerra colonial.**",
+  "hand": "Sophia de Mello Breyner Andresen, 1970",
+  "hook": "Uma poetisa escreve um canto contra a indiferença. **Escrito para uma vigília, torna-se um hino dos católicos contra a guerra colonial.**",
   "cover": "lesson_encensoir",
   "steps": [
    {
@@ -12787,7 +12787,7 @@
    },
    {
     "type": "title",
-    "kicker": "CITAÇÃO CÉLEBRE · 1972",
+    "kicker": "CITAÇÃO CÉLEBRE · GRAVADA EM 1970",
     "title": "Vemos, ouvimos e lemos"
    },
    {
@@ -12796,7 +12796,7 @@
    },
    {
     "type": "text",
-    "text": "A sua «Cantata da Paz» foi musicada e cantada pelo padre Francisco Fanhais."
+    "text": "A sua «Cantata da Paz» foi escrita para uma vigília pela paz. O padre Francisco Fanhais cantou-a e gravou-a em disco em 1970."
    },
    {
     "type": "quote",
@@ -12805,11 +12805,11 @@
    },
    {
     "type": "text",
-    "text": "O canto está ligado à vigília de católicos na Capela do Rato, em Lisboa, na passagem de ano de 1972 para 1973, contra a guerra nas colónias."
+    "text": "O protesto continuou. A 30 de dezembro de 1972, um grupo de católicos começou uma vigília e uma greve de fome na Capela do Rato, em Lisboa, contra a guerra nas colónias."
    },
    {
     "type": "text",
-    "text": "A polícia interrompeu a vigília e prendeu vários participantes."
+    "text": "No dia seguinte, a polícia entrou na capela e prendeu vários participantes."
    },
    {
     "type": "text",

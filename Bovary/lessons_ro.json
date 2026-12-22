@@ -1712,7 +1712,7 @@
   "kind": "speech",
   "title": "Acest Patru Iulie este al vostru",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Este invitat să sărbătorească ziua națională, iar el nu spune nici măcar o dată „al nostru”. **Tot discursul stă în distanța dintre „voi” și „eu”.**",
+  "hook": "Este invitat să sărbătorească ziua națională, iar el nu spune nici măcar o dată „sărbătoarea noastră”. **Tot discursul stă în distanța dintre „voi” și „eu”.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -4735,7 +4735,7 @@
    },
    {
     "type": "text",
-    "text": "Cu șase zile mai devreme, deputații s-au proclamat Adunare Națională, iar pe 20 iunie au rostit Jurământul din Sala de Tenis. Azi dimineață, Ludovic al XVI-lea le-a anulat hotărârile și le-a poruncit să stea separat, pe stări."
+    "text": "Cu șase zile mai devreme, deputații s-au proclamat Adunare Națională, iar pe 20 iunie au rostit Jurământul din Sala Jocului cu Mingea. Azi dimineață, Ludovic al XVI-lea le-a anulat hotărârile și le-a poruncit să stea separat, pe stări."
    },
    {
     "type": "text",
@@ -6376,7 +6376,7 @@
  {
   "id": "anthony-vote",
   "kind": "speech",
-  "title": "E crimă pentru o cetățeană a Statelor Unite să voteze",
+  "title": "E crimă pentru o cetățeană a Statelor Unite să voteze?",
   "hand": "Susan B. Anthony, 1873",
   "hook": "Arestată pentru că a votat, ea nu pledează, ci anunță că va dovedi. **Dovada are trei rânduri, iar procesul s-a pierdut pe rândul pe care nu-l scrisese.**",
   "cover": "lesson_s_anthony",
@@ -6390,7 +6390,7 @@
    {
     "type": "title",
     "kicker": "MARE DISCURS · ÎNCEPUTUL LUI 1873",
-    "title": "E crimă pentru o cetățeană să voteze"
+    "title": "E crimă pentru o cetățeană să voteze?"
    },
    {
     "type": "text",
@@ -6973,7 +6973,7 @@
    },
    {
     "type": "text",
-    "text": "Zola moare în septembrie 1902. Dreyfus e reabilitat de Curtea de Casație pe 12 iulie 1906, la patru ani după moartea lui, iar cenușa scriitorului ajunge la Panthéon în 1908. Garanția pusă pe masă nu a fost pierdută niciodată."
+    "text": "Zola moare în septembrie 1902. Dreyfus e reabilitat de Curtea de Casație pe 12 iulie 1906, la patru ani după moartea lui, iar rămășițele scriitorului ajung la Panthéon în 1908. Garanția pusă pe masă nu a fost pierdută niciodată."
    }
   ]
  },
@@ -7454,7 +7454,7 @@
    },
    {
     "type": "quote",
-    "quote": "„…le vom pune pe adversare în situația de a alege între a ne da libertatea sau a ne da moartea.”",
+    "quote": "„…îl vom pune pe dușman în situația de a alege între a ne da libertatea sau a ne da moartea.”",
     "text": "Încheierea aceleiași cuvântări, în traducerea noastră. Verbul „a da” rămâne în ambele jumătăți."
    },
    {
@@ -11820,7 +11820,7 @@
    },
    {
     "type": "text",
-    "text": "Roma, 22 iunie 1633. Galileo Galilei, la șaptezeci de ani, îngenunchează în fața Inchiziției."
+    "text": "Roma, 22 iunie 1633. Galileo Galilei, la șaizeci și nouă de ani, îngenunchează în fața Inchiziției."
    },
    {
     "type": "text",
@@ -12088,7 +12088,7 @@
    },
    {
     "type": "text",
-    "text": "Fiecare strofă începe cu aceeași întrebare:",
+    "text": "Poemul se deschide cu o întrebare:",
     "note": "Mihai Eminescu, *Ce-ți doresc eu ție, dulce Românie*, 1867."
    },
    {
@@ -12217,23 +12217,23 @@
   "id": "quote-ro-caragiale-pupat",
   "kind": "quote",
   "title": "Pupat toți piața endependenții",
-  "hand": "Ion Luca Caragiale, 1884",
-  "hook": "O comedie despre alegeri și șantaj. **Finalul transformă împăcarea politică în farsă.**",
+  "hand": "Ion Luca Caragiale, 1899",
+  "hook": "O ceartă de provincie povestită numai prin telegrame. **Ultima depeșă transformă împăcarea în farsă.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "CITAT CELEBRU · 1884",
+    "kicker": "CITAT CELEBRU · 1899",
     "title": "Pupat toți piața endependenții"
    },
    {
     "type": "text",
-    "text": "În *O scrisoare pierdută*, politicienii unui oraș de provincie se ceartă pentru o scrisoare compromițătoare."
+    "text": "În schița *Telegrame*, notabilii unui oraș de provincie se bat și se reclamă unii pe alții la București, din depeșă în depeșă."
    },
    {
     "type": "text",
-    "text": "La final toți se împacă. Cetățeanul turmentat rezumă greșit, dar perfect:",
-    "note": "Ion Luca Caragiale, *O scrisoare pierdută*, actul IV, 1884."
+    "text": "La final toți se împacă. Ultima telegramă rezumă greșit, dar perfect:",
+    "note": "Ion Luca Caragiale, *Telegrame*, 1899, în volumul *Momente*, 1901."
    },
    {
     "type": "quote",
@@ -12578,7 +12578,7 @@
   "kind": "quote",
   "title": "Pe aici nu se trece!",
   "hand": "Mărășești, 1917",
-  "hook": "Vara anului 1917, ultimul colț al țării libere. **Patru cuvinte devin deviza armatei.**",
+  "hook": "Vara anului 1917, ultimul colț al țării libere. **Cinci cuvinte devin deviza armatei.**",
   "cover": "",
   "steps": [
    {

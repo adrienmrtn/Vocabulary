@@ -41,12 +41,14 @@ struct Lesson: Identifiable, Decodable, Hashable {
     /// The picture of the page in the feed, a name in the asset catalogue.
     let cover: String
     let steps: [LessonStep]
+    /// When, where, in what work and before whom: speeches and quotations.
+    let context: LessonContext?
 
     static func == (a: Lesson, b: Lesson) -> Bool { a.id == b.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
 
     private enum CodingKeys: String, CodingKey {
-        case id, kind, title, pronunciation, hand, hook, cover, steps
+        case id, kind, title, pronunciation, hand, hook, cover, steps, context
     }
 
     /// Tolerant: a lesson with no picture (a quotation by a writer of whom we
@@ -61,6 +63,7 @@ struct Lesson: Identifiable, Decodable, Hashable {
         hook = (try container.decodeIfPresent(String.self, forKey: .hook)) ?? ""
         cover = (try container.decodeIfPresent(String.self, forKey: .cover)) ?? ""
         steps = (try container.decodeIfPresent([LessonStep].self, forKey: .steps)) ?? []
+        context = try? container.decodeIfPresent(LessonContext.self, forKey: .context)
     }
 
     /// No picture to show: the cover is set in type instead.
@@ -94,6 +97,25 @@ struct Lesson: Identifiable, Decodable, Hashable {
             lead = "\(title) (\(hand))\n\(plainHook)"
         }
         return "\(lead)\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)"
+    }
+}
+
+/// The setting of a speech or a quotation. A fact nobody is sure of is left out.
+struct LessonContext: Decodable, Hashable {
+    /// "9 juillet 1849", or the year a book came out.
+    var date: String?
+    /// "Assemblée législative, Paris".
+    var place: String?
+    /// The work a quotation comes from, or the occasion of a speech.
+    var work: String?
+    /// Who was listening, or who it was written to.
+    var audience: String?
+    /// Two sentences: who speaks, what is happening, what is at stake.
+    var scene: String?
+
+    /// "9 juillet 1849 · Assemblée législative, Paris", for a single line.
+    var line: String {
+        [date, place].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " · ")
     }
 }
 
@@ -689,6 +711,7 @@ struct LessonView: View {
                 "seconds": Int(Date().timeIntervalSince(opened))
             ])
         }
+        .glossaryNotes()
         .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
@@ -787,6 +810,15 @@ struct LessonView: View {
         case "split": splitBlock(step)
         case "quote": quoteBlock(step)
         case "speech": SpeechReading(lesson: lesson)
+        case "context":
+            if let context = lesson.context { LessonContextCard(context: context, kind: lesson.kind) }
+        case "before": SpeechHistory(title: "How it came to this", symbol: "clock.arrow.circlepath", text: step.text ?? "")
+        case "after": SpeechHistory(title: "What happened next", symbol: "arrow.turn.down.right", text: step.text ?? "")
+        case "devices": SpeechDevices(devices: SpeechAnalysis.of(lesson)?.devices ?? [])
+        case "explore":
+            if let asset = step.asset, let picture = SpeechAnalysis.picture(asset) {
+                PictureExplorer(asset: asset, picture: picture.text, spots: picture.spots)
+            }
         case "quiz": quizBlock(step, index: index)
         case "mould": mouldBlock(step, index: index)
         default: paragraph(step)
@@ -794,7 +826,7 @@ struct LessonView: View {
     }
 
     private func prose(_ source: String) -> some View {
-        Text(LessonText.styled(source, size: 18))
+        Text(Glossary.link(LessonText.styled(source, size: 18)))
             .lineSpacing(7)
             .fixedSize(horizontal: false, vertical: true)
     }
@@ -1266,12 +1298,30 @@ enum LessonIntro {
     private static var cache: [String: [LessonStep]] = [:]
 
     static func steps(of lesson: Lesson) -> [LessonStep] {
-        // A speech ends with the speech itself, to read after its story.
-        if lesson.kind == .speech {
-            guard SpeechText.has(lesson) else { return lesson.steps }
-            return lesson.steps + [LessonStep(type: "speech", text: lesson.id)]
+        if lesson.kind != .word {
+            var told = lesson.steps
+            // Its setting right after its title, before the story begins.
+            if lesson.context != nil {
+                let title = told.firstIndex { $0.type == "title" }
+                told.insert(LessonStep(type: "context"), at: title.map { $0 + 1 } ?? 0)
+            }
+            guard lesson.kind == .speech else { return told }
+            // A speech goes further: how it came to this and its picture detail
+            // by detail before the story, then its devices, the speech itself to
+            // read, and what happened next.
+            let analysis = SpeechAnalysis.of(lesson)
+            var opening: [LessonStep] = []
+            if let before = analysis?.before { opening.append(LessonStep(type: "before", text: before)) }
+            if SpeechAnalysis.picture(lesson.cover) != nil {
+                opening.append(LessonStep(type: "explore", asset: lesson.cover))
+            }
+            let start = told.firstIndex { $0.type == "context" } ?? told.firstIndex { $0.type == "title" }
+            told.insert(contentsOf: opening, at: start.map { $0 + 1 } ?? 0)
+            if let devices = analysis?.devices, !devices.isEmpty { told.append(LessonStep(type: "devices")) }
+            if SpeechText.has(lesson) { told.append(LessonStep(type: "speech", text: lesson.id)) }
+            if let after = analysis?.after { told.append(LessonStep(type: "after", text: after)) }
+            return told
         }
-        guard lesson.kind == .word else { return lesson.steps }
         let key = Translations.language.rawValue + "|" + lesson.id
         if let kept = cache[key] { return kept }
         var result = lesson.steps
@@ -1298,6 +1348,81 @@ enum LessonIntro {
     }
 }
 
+
+// MARK: - The setting of a speech or a quotation
+
+/// When and where the words were said, in what work or on what occasion and
+/// before whom, then the scene in two sentences.
+struct LessonContextCard: View {
+    let context: LessonContext
+    let kind: Lesson.Kind
+
+    private struct Fact: Identifiable {
+        let symbol: String
+        let label: String
+        let value: String
+        var id: String { label }
+    }
+
+    private var facts: [Fact] {
+        let all: [(String, String, String?)] = [
+            ("calendar", "Date", context.date),
+            ("mappin.and.ellipse", "Place", context.place),
+            (kind == .speech ? "building.columns" : "book.closed", kind == .speech ? "Occasion" : "Source", context.work),
+            ("person.2", "Audience", context.audience)
+        ]
+        return all.compactMap { symbol, label, value in
+            guard let value, !value.isEmpty else { return nil }
+            return Fact(symbol: symbol, label: label, value: value)
+        }
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text(tr("Context").uppercased(with: Translations.locale))
+                .font(.figtree(12, .bold))
+                .scriptTracking(0.8)
+                .foregroundStyle(Color.brandBlue)
+                .accessibilityAddTraits(.isHeader)
+            ForEach(facts) { fact in
+                HStack(alignment: .top, spacing: 12) {
+                    Image(systemName: fact.symbol)
+                        .font(.system(size: 15, weight: .semibold))
+                        .foregroundStyle(Color.brandBlue)
+                        .frame(width: 34, height: 34)
+                        .background(Circle().fill(Color.blueTint))
+                        .accessibilityHidden(true)
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(tr(fact.label))
+                            .font(.figtree(12, .semibold))
+                            .foregroundStyle(Color.muted)
+                        Text(fact.value)
+                            .font(.figtree(16, .semibold))
+                            .foregroundStyle(Color.ink)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .accessibilityElement(children: .combine)
+            }
+            if let scene = context.scene, !scene.isEmpty {
+                if !facts.isEmpty { Divider().overlay(Color.line) }
+                Text(Glossary.link(scene))
+                    .font(.figtree(16))
+                    .foregroundStyle(Color.ink)
+                    .lineSpacing(5)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(20)
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Color.white))
+        .overlay(
+            RoundedRectangle(cornerRadius: 24, style: .continuous)
+                .stroke(Color.line, lineWidth: 1.5)
+        )
+    }
+}
 
 // MARK: - Reading the speech
 
@@ -1406,6 +1531,13 @@ struct SpeechReading: View {
                         .font(.figtree(15, .semibold))
                         .foregroundStyle(Color.muted)
                         .multilineTextAlignment(.center)
+                }
+                if let line = lesson.context?.line, !line.isEmpty {
+                    Text(line)
+                        .font(.figtree(14))
+                        .foregroundStyle(Color.muted)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             }
             .frame(maxWidth: .infinity)

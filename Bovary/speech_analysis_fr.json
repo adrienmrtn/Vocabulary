@@ -1,0 +1,35 @@
+{
+ "speeches": {
+  "hugo-misere": {
+   "before": "En 1848, la révolution a chassé le roi et la République a promis du travail à tous. Mais en juin, les ouvriers parisiens se soulèvent contre la fermeture des ateliers nationaux ; la répression fait des milliers de morts. Un an plus tard, l'Assemblée est dominée par les conservateurs, qui voient dans la pauvreté une fatalité, et dans ceux qui en parlent des agitateurs.\n\nHugo a été élu dans leurs rangs. Ce jour-là, il parle donc **contre son propre camp**.",
+   "devices": [
+    {
+     "name": "La concession",
+     "line": "Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde",
+     "what": "Accorder d'abord un point à l'adversaire, pour mieux avancer ensuite.",
+     "effect": "La droite l'attend en rêveur. En reconnaissant que la souffrance ne disparaîtra jamais, il lui retire son meilleur argument **avant même qu'elle s'en serve**."
+    },
+    {
+     "name": "L'antithèse",
+     "line": "la souffrance est une loi divine ; […] détruire la misère",
+     "what": "Opposer deux idées en les plaçant face à face.",
+     "effect": "La souffrance vient de Dieu, la misère vient des hommes. Toute la pensée du discours tient dans l'écart entre ces deux mots que l'on confondait."
+    },
+    {
+     "name": "Le parallélisme",
+     "line": "Je ne suis pas de ceux qui… mais je suis de ceux qui…",
+     "what": "Reprendre la même construction dans deux phrases voisines.",
+     "effect": "L'oreille reconnaît la tournure et n'entend que ce qui change : le « ne… pas » qui tombe. La négation devient un engagement."
+    },
+    {
+     "name": "La gradation",
+     "line": "qui pensent et qui affirment",
+     "what": "Ranger des mots du plus faible au plus fort.",
+     "effect": "Penser est une opinion, affirmer est un acte public. En deux verbes, il passe de l'homme qui réfléchit au député qui s'engage."
+    }
+   ],
+   "after": "Le discours fait scandale à droite et Hugo s'éloigne pour de bon de ses anciens alliés. Deux ans plus tard, il s'oppose au coup d'État de Louis-Napoléon Bonaparte et part pour dix-neuf ans d'exil. C'est là, à Guernesey, qu'il termine le roman qui prolonge ce discours : ==*Les Misérables*, en 1862==."
+  }
+ },
+ "pictures": {}
+}

@@ -638,6 +638,8 @@ enum ExploreEra: String, CaseIterable, Hashable {
             }
         }
         guard let year else { return .undated }
+        // "前684年": before our era, in Chinese and Japanese.
+        if text.contains("前\(year)") { return .antiquity }
         switch year {
         case ..<500: return .antiquity
         case ..<1600: return .medieval

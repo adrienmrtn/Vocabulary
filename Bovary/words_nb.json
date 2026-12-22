@@ -640,7 +640,7 @@
   "lemma": "smigre",
   "level": 1,
   "part_of_speech": "verb",
-  "ipa": "ˈsmɪɡrə",
+  "ipa": "ˈsmiːɡrə",
   "definition": "Rose for å behage eller oppnå noe",
   "example": "Du trenger ikke smigre meg for å få låne bilen.",
   "synonyms": [
@@ -719,9 +719,8 @@
   "definition": "Klare seg uten",
   "example": "Kaffen om morgenen er noe jeg nødig vil unnvære.",
   "synonyms": [
-   "savne",
    "forsake",
-   "mangle"
+   "klare seg uten"
   ],
   "origin": "Fra dansk undvære, trolig etter middelnedertysk untberen (tysk entbehren), med etterleddet tilpasset verbet være.",
   "quote": "",
@@ -1368,7 +1367,7 @@
   "lemma": "sirlig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈsɪrlɪ",
+  "ipa": "ˈsiːɭɪ",
   "definition": "Fin, nett og omhyggelig utført",
   "example": "Brevet var skrevet med sirlig håndskrift på tykt papir.",
   "synonyms": [
@@ -1425,7 +1424,7 @@
   "lemma": "hovmodig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈhɔvˌmuːdɪ",
+  "ipa": "ˈhoːvˌmuːdɪ",
   "definition": "Som ser ned på andre og tror for godt om seg selv",
   "example": "Det hovmodige svaret hans gjorde hele forsamlingen sint.",
   "synonyms": [
@@ -2019,7 +2018,7 @@
    "tendens",
    "forkjærlighet"
   ],
-  "origin": "Av tilbøyelig, egentlig «som bøyer seg mot noe»; jf. tysk Zuneigung.",
+  "origin": "Av tilbøyelig, egentlig «som bøyer seg mot noe»; jf. tysk Neigung, til neigen «bøye».",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -2460,7 +2459,7 @@
   "lemma": "maktpåliggende",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "ˈmɑktpoˌlɪɡənə",
+  "ipa": "ˈmɑktpoːˌlɪɡənə",
   "definition": "Svært viktig og presserende",
   "example": "Det er maktpåliggende for oss å få avtalen på plass før jul.",
   "synonyms": [
@@ -2637,7 +2636,7 @@
   "lemma": "fandenivoldsk",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "ˈfɑːnɪˌvɔlsk",
+  "ipa": "ˈfɑːnənɪˌvɔlsk",
   "definition": "Vilt uredd og hensynsløs, ofte på en smittende måte",
   "example": "Han satte utfor bakken med en fandenivoldsk glede.",
   "synonyms": [
@@ -3010,7 +3009,7 @@
   "level": 3,
   "part_of_speech": "subst. m.",
   "ipa": "ˈkɑnəˌstøːpər",
-  "definition": "Person som fører seg klokt om politikk uten å forstå den",
+  "definition": "Person som snakker selvsikkert om politikk uten å ha greie på det",
   "example": "På kafeen satt de lokale kannestøperne og løste verdens problemer.",
   "synonyms": [
    "bedreviter",
@@ -3028,7 +3027,7 @@
   "lemma": "ordgyteri",
   "level": 3,
   "part_of_speech": "subst. n.",
-  "ipa": "ˈuːrjyːtəˌriː",
+  "ipa": "uːrjyːtəˈriː",
   "definition": "Flom av tomme fraser",
   "example": "Talen var ti minutter innhold og femti minutter ordgyteri.",
   "synonyms": [
@@ -3302,7 +3301,7 @@
   "lemma": "trassig",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈtrɑsːi",
+  "ipa": "ˈtrɑsɪ",
   "definition": "Sta og uvillig til å gi seg",
   "example": "Den trassige toåringen ville ikke ha på seg jakken.",
   "synonyms": [
@@ -3320,14 +3319,14 @@
   "lemma": "gretten",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈɡrɛtːən",
+  "ipa": "ˈɡrɛtən",
   "definition": "Sur og misfornøyd",
   "example": "Han er alltid gretten før kaffen.",
   "synonyms": [
    "sur",
    "grinete"
   ],
-  "origin": "Av gammelnorsk gráta, gråte; jamfør grine.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3346,7 +3345,7 @@
    "kraftig",
    "staselig"
   ],
-  "origin": "Fra lavtysk stolt.",
+  "origin": "Fra lavtysk; opprinnelig samme ord som stolt.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3364,7 +3363,7 @@
    "varm",
    "underfundig"
   ],
-  "origin": "Fra norrønt hlýr, varm, beslektet med ly.",
+  "origin": "Opprinnelsen er usikker; ordet kan være beslektet med ly og norrønt hlýr «varm».",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3376,12 +3375,13 @@
   "lemma": "smålig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈsmoːli",
+  "ipa": "ˈsmoːlɪ",
   "definition": "Gjerrig og trangsynt",
   "example": "Det var smålig å kreve tilbake fem kroner.",
   "synonyms": [
    "gjerrig",
-   "kleinlig"
+   "gnien",
+   "knuslete"
   ],
   "origin": "Av små.",
   "quote": "",
@@ -3445,17 +3445,18 @@
   ]
  },
  {
-  "lemma": "veltilpass",
+  "lemma": "oppglødd",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈvɛltilpɑs",
-  "definition": "Som har det godt",
-  "example": "Gjestene følte seg veltilpass.",
+  "ipa": "ˈɔpˌɡlœd",
+  "definition": "Ivrig og begeistret for noe",
+  "example": "Hun kom oppglødd hjem fra sin første korøvelse.",
   "synonyms": [
-   "komfortabel",
-   "fornøyd"
+   "begeistret",
+   "ivrig",
+   "entusiastisk"
   ],
-  "origin": "Av vel og til pass.",
+  "origin": "Av opp og gløde.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3503,7 +3504,7 @@
   "lemma": "ettergivende",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈɛtːərˌjiːvənə",
+  "ipa": "ˈɛtərˌjiːvənə",
   "definition": "Som gir etter for lett",
   "example": "Foreldrene var for ettergivende.",
   "synonyms": [
@@ -3521,7 +3522,7 @@
   "lemma": "påståelig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "poːˈstoːəli",
+  "ipa": "poːˈstoːəlɪ",
   "definition": "Som står hardnakket på sitt",
   "example": "Han var påståelig selv om han tok feil.",
   "synonyms": [
@@ -3541,7 +3542,7 @@
   "level": 2,
   "part_of_speech": "adj.",
   "ipa": "ˈskɑmløːs",
-  "definition": "Uten skam",
+  "definition": "Frekk og uten respekt for det sømmelige",
   "example": "Det var en skamløs løgn.",
   "synonyms": [
    "frekk",
@@ -3576,7 +3577,7 @@
   "lemma": "døgnvill",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈdœɡnvil",
+  "ipa": "ˈdœʏnˌvɪl",
   "definition": "Forvirret om tid etter reise eller nattarbeid",
   "example": "Etter flyturen var hun helt døgnvill.",
   "synonyms": [
@@ -3594,14 +3595,14 @@
   "lemma": "kos",
   "level": 1,
   "part_of_speech": "subst. m.",
-  "ipa": "koːs",
+  "ipa": "kuːs",
   "definition": "Hygge; kjærtegn",
-  "example": "Vi hadde det skikkelig kos i hytta.",
+  "example": "Vi fyrte i peisen og hadde kos på hytta hele helga.",
   "synonyms": [
    "hygge",
    "trivsel"
   ],
-  "origin": "Fra koselig, av kose seg.",
+  "origin": "Av verbet kose (seg); jf. koselig.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3613,7 +3614,7 @@
   "lemma": "allemannsretten",
   "level": 2,
   "part_of_speech": "subst. m.",
-  "ipa": "ˈɑlːəmɑnsˌrɛtːən",
+  "ipa": "ˈɑləmɑnsˌrɛtən",
   "definition": "Retten alle har til å ferdes i naturen",
   "example": "Allemannsretten lar deg telte i skogen.",
   "synonyms": [
@@ -3632,7 +3633,7 @@
   "level": 1,
   "part_of_speech": "subst. m.",
   "ipa": "ˈmɑːtpɑkə",
-  "definition": "Smørbrød pakket i papir til lunsj",
+  "definition": "Brødskiver pakket i papir til lunsj",
   "example": "Han spiste matpakken på toppen av fjellet.",
   "synonyms": [
    "niste"
@@ -3650,7 +3651,7 @@
   "part_of_speech": "subst. m.",
   "ipa": "ˈmuːtbɑkə",
   "definition": "Bakke oppover; motgang",
-  "example": "Livet er full av motbakker.",
+  "example": "Livet er fullt av motbakker.",
   "synonyms": [
    "motgang",
    "oppoverbakke"
@@ -3667,7 +3668,7 @@
   "lemma": "utepils",
   "level": 1,
   "part_of_speech": "subst. m.",
-  "ipa": "ˈʉːtəpils",
+  "ipa": "ˈʉːtəpɪls",
   "definition": "Øl drukket ute, gjerne den første om våren",
   "example": "Sola skinte, og vi tok årets første utepils.",
   "synonyms": [],
@@ -3701,7 +3702,7 @@
   "lemma": "spetakkel",
   "level": 2,
   "part_of_speech": "subst. n.",
-  "ipa": "speˈtɑkːəl",
+  "ipa": "speˈtɑkəl",
   "definition": "Bråk og leven",
   "example": "Ungene laget spetakkel i hagen.",
   "synonyms": [
@@ -3719,7 +3720,7 @@
   "lemma": "ståhei",
   "level": 1,
   "part_of_speech": "subst. n.",
-  "ipa": "stoːˈhæi",
+  "ipa": "stoːˈhæɪ",
   "definition": "Oppstyr og mas",
   "example": "Hvorfor all denne ståheien?",
   "synonyms": [
@@ -3792,7 +3793,7 @@
   "lemma": "dugnadsånd",
   "level": 2,
   "part_of_speech": "subst. m.",
-  "ipa": "ˈdʉɡnɑdsɔn",
+  "ipa": "ˈdʉːɡnɑdsˌɔn",
   "definition": "Vilje til frivillig fellesarbeid",
   "example": "Dugnadsånden reddet festivalen.",
   "synonyms": [
@@ -3810,7 +3811,7 @@
   "lemma": "forbløffe",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "fɔrˈbløfːə",
+  "ipa": "fɔrˈbløfə",
   "definition": "Overraske sterkt",
   "example": "Resultatet forbløffet alle.",
   "synonyms": [
@@ -3828,7 +3829,7 @@
   "lemma": "gremme",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈɡrɛmːə",
+  "ipa": "ˈɡrɛmə",
   "definition": "Ergre seg, sørge (gremme seg)",
   "example": "Han gremmet seg over tapet.",
   "synonyms": [
@@ -3846,7 +3847,7 @@
   "lemma": "trosse",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈtrɔsːə",
+  "ipa": "ˈtrɔsə",
   "definition": "Gå imot, ikke bry seg om",
   "example": "De trosset stormen og dro ut.",
   "synonyms": [
@@ -3864,7 +3865,7 @@
   "lemma": "smiske",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈsmiskə",
+  "ipa": "ˈsmɪskə",
   "definition": "Smigre for å oppnå noe",
   "example": "Han smisket for sjefen.",
   "synonyms": [
@@ -3885,7 +3886,7 @@
   "part_of_speech": "verb",
   "ipa": "ˈskʉlkə",
   "definition": "Utebli fra skolen",
-  "example": "De skulket matteleksen.",
+  "example": "De skulket mattetimen.",
   "synonyms": [
    "skofte",
    "pjekke"
@@ -3908,7 +3909,7 @@
    "krangle",
    "småkrangle"
   ],
-  "origin": "Lydmalende.",
+  "origin": "Trolig lydmalende.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3955,7 +3956,7 @@
   "lemma": "dagdrømme",
   "level": 1,
   "part_of_speech": "verb",
-  "ipa": "ˈdɑːɡdrœmːə",
+  "ipa": "ˈdɑːɡdrœmə",
   "definition": "Drømme med åpne øyne",
   "example": "Han dagdrømte gjennom hele timen.",
   "synonyms": [
@@ -3973,7 +3974,7 @@
   "lemma": "attpåtil",
   "level": 2,
   "part_of_speech": "adv.",
-  "ipa": "ɑtpoːˈtil",
+  "ipa": "ɑtpoːˈtɪl",
   "definition": "Dessuten, i tillegg",
   "example": "Han kom for sent og glemte attpåtil gaven.",
   "synonyms": [
@@ -3991,7 +3992,7 @@
   "lemma": "hittil",
   "level": 2,
   "part_of_speech": "adv.",
-  "ipa": "hitˈtil",
+  "ipa": "ˈhɪtɪl",
   "definition": "Til nå",
   "example": "Hittil har ingen klaget.",
   "synonyms": [
@@ -4143,7 +4144,7 @@
  {
   "lemma": "skodde",
   "level": 2,
-  "part_of_speech": "subst. m.",
+  "part_of_speech": "subst. f.",
   "ipa": "ˈskɔdə",
   "definition": "Tett tåke",
   "example": "Skodda la seg så tjukk at vi måtte følge gjerdet hjem.",
@@ -4548,7 +4549,7 @@
   "lemma": "vitebegjærlig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈviːtəbəˌjæːɭɪ",
+  "ipa": "ˈviːtəbeˌjæːɭɪ",
   "definition": "Ivrig etter å lære",
   "example": "Den vitebegjærlige jenta skrudde fra hverandre radioen og nesten sammen igjen.",
   "synonyms": [
@@ -4784,7 +4785,7 @@
   "lemma": "bestanddel",
   "level": 2,
   "part_of_speech": "subst. m.",
-  "ipa": "bəˈstɑnˌdeːl",
+  "ipa": "beˈstɑnˌdeːl",
   "definition": "Del som inngår i en helhet",
   "example": "Tålmodighet er den viktigste bestanddelen i godt surdeigsbrød.",
   "synonyms": [
@@ -4976,7 +4977,7 @@
   "lemma": "losji",
   "level": 2,
   "part_of_speech": "subst. n.",
-  "ipa": "luˈʃiː",
+  "ipa": "luˈʂiː",
   "definition": "Midlertidig sted å bo eller sove",
   "example": "De fant losji hos en enke ved torget.",
   "synonyms": [
@@ -5086,7 +5087,7 @@
   "lemma": "skyss",
   "level": 1,
   "part_of_speech": "subst. m.",
-  "ipa": "ʃʏs",
+  "ipa": "ʂʏs",
   "definition": "Transport for reisende",
   "example": "Melkebilen gav oss skyss de siste kilometerne.",
   "synonyms": [
@@ -5355,7 +5356,7 @@
   "lemma": "severdighet",
   "level": 1,
   "part_of_speech": "subst. m.",
-  "ipa": "səˈværdɪˌheːt",
+  "ipa": "seˈværdɪˌheːt",
   "definition": "Noe som er verdt å se på en reise",
   "example": "Stedets eneste severdighet er en melkerampe med eget skilt.",
   "synonyms": [
@@ -5736,7 +5737,7 @@
   "lemma": "yrkesstolthet",
   "level": 1,
   "part_of_speech": "subst. m.",
-  "ipa": "ˈyrkəsˌstɔltheːt",
+  "ipa": "ˈʏrkəsˌstɔltheːt",
   "definition": "Stolthet over å gjøre jobben sin godt",
   "example": "Av ren yrkesstolthet pusset snekkeren også baksiden.",
   "synonyms": [
@@ -5759,7 +5760,7 @@
   "example": "Veterinæren hadde et eget håndlag med sky hester.",
   "synonyms": [
    "ferdighet",
-   "teft"
+   "behendighet"
   ],
   "origin": "Av hånd og lag.",
   "quote": "",
@@ -5773,7 +5774,7 @@
   "lemma": "betrodd",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "bəˈtrɔd",
+  "ipa": "beˈtrɔd",
   "definition": "Som har fått ansvar fordi andre stoler på en",
   "example": "Hun var den eneste betrodde med nøkkel til arkivet.",
   "synonyms": [
@@ -6056,7 +6057,7 @@
   "lemma": "bestride",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "bəˈstriːdə",
+  "ipa": "beˈstriːdə",
   "definition": "Hevde at noe ikke er sant eller riktig",
   "example": "Ingen bestrider at hytta trenger nytt tak.",
   "synonyms": [
@@ -6111,7 +6112,7 @@
   "lemma": "belegg",
   "level": 2,
   "part_of_speech": "subst. n.",
-  "ipa": "bəˈlɛɡ",
+  "ipa": "beˈlɛɡ",
   "definition": "Kilde eller bevis som støtter en påstand",
   "example": "Det finnes ikke belegg for at vikingene hadde horn på hjelmen.",
   "synonyms": [
@@ -6185,7 +6186,7 @@
   "lemma": "ordskifte",
   "level": 2,
   "part_of_speech": "subst. n.",
-  "ipa": "ˈuːrˌʃɪftə",
+  "ipa": "ˈuːrˌʂɪftə",
   "definition": "Utveksling av meninger, gjerne offentlig",
   "example": "Et saklig ordskifte om rovdyr er sjeldnere enn rovdyrene selv.",
   "synonyms": [
@@ -6406,7 +6407,7 @@
   "lemma": "motmæle",
   "level": 3,
   "part_of_speech": "subst. n.",
-  "ipa": "ˈmuːtˌmæːlə",
+  "ipa": "ˈmuːtˌmɛːlə",
   "definition": "Svar der man forsvarer seg eller sier imot",
   "example": "Etter tretti års taushet tok hun endelig til motmæle.",
   "synonyms": [
@@ -6592,7 +6593,7 @@
   "lemma": "tilskynde",
   "level": 3,
   "part_of_speech": "verb",
-  "ipa": "ˈtɪlˌʃʏnə",
+  "ipa": "ˈtɪlˌʂʏnə",
   "definition": "Gi noen lyst eller grunn til å handle",
   "example": "Ordningen skal tilskynde folk til å sykle til jobben.",
   "synonyms": [
@@ -6779,7 +6780,7 @@
   "lemma": "skjønnmale",
   "level": 2,
   "part_of_speech": "verb",
-  "ipa": "ˈʃœnˌmɑːlə",
+  "ipa": "ˈʂœnˌmɑːlə",
   "definition": "Framstille som bedre enn det er",
   "example": "Årsrapporten skjønnmaler et elendig kvartal.",
   "synonyms": [
@@ -6817,7 +6818,7 @@
   "lemma": "besindig",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "bəˈsɪndɪ",
+  "ipa": "beˈsɪndɪ",
   "definition": "Rolig og ettertenksom, også under press",
   "example": "En besindig nødsentral reddet livet hans.",
   "synonyms": [
@@ -6889,7 +6890,7 @@
   "lemma": "belest",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "bəˈleːst",
+  "ipa": "beˈleːst",
   "definition": "Som har lest mye",
   "example": "Den belesne vaktmesteren siterte Ibsen mens han byttet lyspærer.",
   "synonyms": [
@@ -6908,7 +6909,7 @@
   "lemma": "verdensvant",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈværdənsˌvɑnt",
+  "ipa": "ˈvæɖənsˌvɑnt",
   "definition": "Trygg i omgang med mennesker og fremmede steder",
   "example": "Hun nikket verdensvant til hovmesteren og snublet i teppet.",
   "synonyms": [
@@ -7091,7 +7092,7 @@
   "lemma": "beklemt",
   "level": 3,
   "part_of_speech": "adj.",
-  "ipa": "bəˈklɛmt",
+  "ipa": "beˈklɛmt",
   "definition": "Trykket og urolig til sinns",
   "example": "En beklemt stillhet la seg over middagsbordet.",
   "synonyms": [
@@ -7218,7 +7219,7 @@
   "lemma": "folkeskikk",
   "level": 1,
   "part_of_speech": "subst. m.",
-  "ipa": "ˈfɔlkəˌʃɪk",
+  "ipa": "ˈfɔlkəˌʂɪk",
   "definition": "Alminnelig god oppførsel",
   "example": "Det er folkeskikk å hilse på folk man møter på fjellet.",
   "synonyms": [
@@ -7343,7 +7344,7 @@
   "lemma": "lignelse",
   "level": 2,
   "part_of_speech": "subst. m.",
-  "ipa": "ˈliːɡnəlsə",
+  "ipa": "ˈlɪŋnəlsə",
   "definition": "Kort fortelling som forklarer noe ved sammenligning",
   "example": "Treneren brukte en lignelse om maur og en sukkerbit.",
   "synonyms": [
@@ -7472,7 +7473,7 @@
   "lemma": "hverdagslig",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈværdɑːksˌlɪ",
+  "ipa": "ˈvæːɖɑːkslɪ",
   "definition": "Som hører det vanlige livet til",
   "example": "Romanen gjør de mest hverdagslige ting merkelige, selv oppvasken.",
   "synonyms": [

@@ -1822,7 +1822,7 @@
   "kind": "speech",
   "title": "Din fjärde juli, inte min",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Han blev bjuden att tala på nationaldagen och tackade ja. **Under hela talet säger han aldrig ”vår”.**",
+  "hook": "Han blev bjuden att tala på nationaldagen och tackade ja. **Han kallar aldrig dagen för ”vår”.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -2375,7 +2375,7 @@
   "kind": "speech",
   "title": "Jag ska aldrig mer strida",
   "hand": "Chief Joseph, 1877",
-  "hook": "Efter en flykt på mer än tusen mil talar en man i meningar på fem, sex ord. **Ingenting binder ihop dem, och det är hela konsten.**",
+  "hook": "Efter en flykt på nästan tvåhundra mil talar en man i korta, nakna meningar. **Ingenting binder ihop dem, och det är hela konsten.**",
   "cover": "lesson_joseph",
   "steps": [
    {
@@ -2395,7 +2395,7 @@
    },
    {
     "type": "text",
-    "text": "Omkring 750 människor, de flesta inte krigare, gör en reträtt på nästan fyra månader. Sträckan är ungefär 1 900 kilometer, tusen mil."
+    "text": "Omkring 750 människor, de flesta inte krigare, gör en reträtt på nästan fyra månader. Sträckan är ungefär 1 900 kilometer, 190 mil."
    },
    {
     "type": "text",
@@ -2412,7 +2412,7 @@
    },
    {
     "type": "text",
-    "text": "Räkna orden i varje mening: fem, sex, fyra. Det står inget ”eftersom”, inget ”därför”, bara fakta efter fakta, lagda sida vid sida."
+    "text": "Räkna orden i varje mening: åtta, sedan fem. Det står inget ”eftersom”, inget ”därför”, bara fakta efter fakta, lagda sida vid sida."
    },
    {
     "type": "text",
@@ -11012,7 +11012,7 @@
   "kind": "quote",
   "title": "Politik är att vilja",
   "hand": "Olof Palme, 1964",
-  "hook": "En ung minister talar på en partikongress. **Tre ord blir hans politiska credo.**",
+  "hook": "En ung minister talar på en kongressfest. **Fyra ord blir hans politiska credo.**",
   "cover": "lesson_p_palme",
   "steps": [
    {
@@ -11028,7 +11028,7 @@
    },
    {
     "type": "text",
-    "text": "Olof Palme är 37 år och konsultativt statsråd när han talar på den socialdemokratiska kongressen 1964."
+    "text": "Olof Palme är 37 år och konsultativt statsråd när han talar på en kongressfest i Stockholms stadshus i maj 1964."
    },
    {
     "type": "text",
@@ -11037,7 +11037,7 @@
    {
     "type": "text",
     "text": "Han blev statsminister 1969 och mördades 1986 på Sveavägen.",
-    "note": "Olof Palme, tal på SAP:s partikongress, 1964."
+    "note": "Olof Palme, tal i Blå hallen, 12 maj 1964. I manuset: ”Politik – kamrater – det är att vilja något.”"
    },
    {
     "type": "quote",
@@ -11299,13 +11299,13 @@
   "id": "quote-sv-transtromer-sanningar",
   "kind": "quote",
   "title": "Två sanningar",
-  "hand": "Tomas Tranströmer, 1966",
+  "hand": "Tomas Tranströmer, 1970",
   "hook": "Nobelpristagarens bilder är små och exakta. **Här möts två sanningar.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "KÄNT CITAT · 1966",
+    "kicker": "KÄNT CITAT · 1970",
     "title": "Två sanningar"
    },
    {
@@ -11319,7 +11319,7 @@
    {
     "type": "text",
     "text": "I \"Preludier\" skriver han om mötet mellan det inre och det yttre.",
-    "note": "Tomas Tranströmer, \"Preludier\", i *Klanger och spår*, 1966."
+    "note": "Tomas Tranströmer, \"Preludier\", i *Mörkerseende*, 1970."
    },
    {
     "type": "quote",
@@ -11920,7 +11920,7 @@
   "kind": "speech",
   "title": "Herr Hitler är en förolämpning",
   "hand": "Torgny Segerstedt, 1933",
-  "hook": "Fyra dagar efter att Hitler blivit rikskansler skriver en göteborgsk redaktör sju ord. **Han slutar inte skriva förrän han dör 1945.**",
+  "hook": "Fyra dagar efter att Hitler blivit rikskansler skriver en göteborgsk redaktör fem ord. **Han slutar inte skriva förrän han dör 1945.**",
   "cover": "",
   "steps": [
    {
@@ -11938,8 +11938,8 @@
    },
    {
     "type": "text",
-    "text": "Segerstedt skriver en ledare som börjar med en mening som ingen glömmer.",
-    "note": "Torgny Segerstedt, ledare i Göteborgs Handels- och Sjöfartstidning, 3 februari 1933."
+    "text": "Segerstedt tar upp Hitler i sin dagliga spalt. Där står en mening som ingen glömmer.",
+    "note": "Torgny Segerstedt, spalten ”I dag” i Göteborgs Handels- och Sjöfartstidning, 3 februari 1933."
    },
    {
     "type": "quote",
@@ -12222,7 +12222,7 @@
    },
    {
     "type": "text",
-    "text": "Kellgren var en av de skarpaste pennorna under den gustavianska tiden och medgrundare av Svenska Akademien-epokens litterära smak."
+    "text": "Kellgren var en av de skarpaste pennorna under den gustavianska tiden och en av Svenska Akademiens första ledamöter."
    },
    {
     "type": "text",
@@ -12463,23 +12463,23 @@
   "id": "quote-sv-boye-i-rorelse",
   "kind": "quote",
   "title": "Det är vägen som är mödan värd",
-  "hand": "Karin Boye, 1922",
+  "hand": "Karin Boye, 1927",
   "hook": "En ung poet skriver om att vara på väg. **Hennes slutrad har blivit ett motto för resenärer.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "KÄNT CITAT · 1922",
+    "kicker": "KÄNT CITAT · 1927",
     "title": "Det är vägen som är mödan värd"
    },
    {
     "type": "text",
-    "text": "Karin Boye debuterade 1922 med diktsamlingen Moln."
+    "text": "Karin Boye debuterade 1922, som student. Fem år senare kom hennes tredje diktsamling, Härdarna."
    },
    {
     "type": "text",
     "text": "I dikten I rörelse hyllar hon törsten, längtan och resan mer än målet.",
-    "note": "Karin Boye, I rörelse, i Moln, 1922."
+    "note": "Karin Boye, I rörelse, i Härdarna, 1927."
    },
    {
     "type": "quote",
@@ -12491,7 +12491,7 @@
    },
    {
     "type": "text",
-    "text": "==Ett av de mest citerade svenska verserna om att inte stanna.=="
+    "text": "==En av de mest citerade svenska verserna om att inte stanna.=="
    }
   ]
  },
@@ -12715,13 +12715,13 @@
   "id": "quote-sv-lagerkvist-skymmer",
   "kind": "quote",
   "title": "Det är vackrast när det skymmer",
-  "hand": "Pär Lagerkvist, 1921",
+  "hand": "Pär Lagerkvist, 1919",
   "hook": "En poet som ofta skrev om ångest skriver en dikt om skymningens ljus. **Den är en av de mest älskade svenska dikterna.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "KÄNT CITAT · 1921",
+    "kicker": "KÄNT CITAT · 1919",
     "title": "Det är vackrast när det skymmer"
    },
    {
@@ -12731,7 +12731,7 @@
    {
     "type": "text",
     "text": "Hans tidiga dikter var mörka. Den här är ljus och stilla.",
-    "note": "Pär Lagerkvist, Den lyckliges väg, 1921."
+    "note": "Pär Lagerkvist, Kaos, 1919."
    },
    {
     "type": "quote",
@@ -12743,7 +12743,7 @@
    },
    {
     "type": "text",
-    "text": "==Dikten tonsätts och läses ofta vid begravningar och bröllop.=="
+    "text": "==Dikten har tonsatts och läses ofta vid begravningar och bröllop.=="
    }
   ]
  },

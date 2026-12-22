@@ -51,6 +51,13 @@ struct DuelResultView: View {
                     headline
                     faces
                     trophyCard
+                    if !summary.review.isEmpty {
+                        DuelAdviceCard(advice: DuelAdvice(summary.review), source: "result", limit: 3)
+                            .opacity(revealed ? 1 : 0)
+                            .offset(y: revealed ? 0 : 40)
+                            .disabled(!revealed)
+                            .accessibilityHidden(!revealed)
+                    }
                     reviewButton
                 }
                 .padding(.horizontal, 24)

@@ -521,7 +521,10 @@ struct LevelPlayView: View {
             } else if finished {
                 LevelResultView(level: level, results: results, stars: LevelStore.stars(mistakes: mistakes),
                                 earned: earned, replay: replay,
-                                words: questions.prefix(results.count).compactMap(\.word),
+                                // A question on a quotation has no word: each word keeps its own mark.
+                                words: zip(questions, results).compactMap { question, right in
+                                    question.word.map { ($0, right) }
+                                },
                                 onNext: { start(replay ? LevelStore.shared.current : level + 1) },
                                 onRetry: { start(level) },
                                 onClose: onClose)
@@ -910,7 +913,7 @@ struct LevelResultView: View {
     let stars: Int
     let earned: Int
     var replay: Bool = false
-    let words: [Word]
+    let words: [(word: Word, right: Bool)]
     let onNext: () -> Void
     let onRetry: () -> Void
     let onClose: () -> Void
@@ -1000,14 +1003,14 @@ struct LevelResultView: View {
                                 .foregroundStyle(Color.muted)
                             ForEach(Array(words.enumerated()), id: \.offset) { item in
                                 HStack(spacing: 10) {
-                                    Image(systemName: results.indices.contains(item.offset) && results[item.offset]
+                                    Image(systemName: item.element.right
                                           ? "checkmark.circle.fill" : "arrow.counterclockwise.circle.fill")
-                                        .foregroundStyle(results.indices.contains(item.offset) && results[item.offset]
+                                        .foregroundStyle(item.element.right
                                                          ? Color.lagoon : Color.coral)
                                     VStack(alignment: .leading, spacing: 1) {
-                                        Text(item.element.text)
+                                        Text(item.element.word.text)
                                             .font(.serif(18))
-                                        Text(item.element.meaning)
+                                        Text(item.element.word.meaning)
                                             .font(.system(size: 13))
                                             .foregroundStyle(Color.muted)
                                             .lineLimit(1)

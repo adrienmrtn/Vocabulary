@@ -10,6 +10,9 @@ struct DuelReviewView: View {
     let questionCount: Int
     let player: DuelPlayerIdentity
     let opponent: DuelOpponent
+    /// Opened from the history: what to study comes first. The end of a duel
+    /// has already said it.
+    var showsAdvice = false
     let onClose: () -> Void
 
     var body: some View {
@@ -20,6 +23,9 @@ struct DuelReviewView: View {
                 header
                 ScrollView {
                     LazyVStack(spacing: 12) {
+                        if showsAdvice {
+                            DuelAdviceCard(advice: DuelAdvice(entries), source: "history", limit: 6)
+                        }
                         ForEach(entries) { entry in
                             card(entry)
                         }

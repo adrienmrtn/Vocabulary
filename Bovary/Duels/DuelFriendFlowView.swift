@@ -338,6 +338,7 @@ struct DuelFriendFlowView: View {
     }
 
     private func finish(_ summary: DuelSummary) {
+        DuelReviewStore.save(summary)
         self.summary = summary
         stage = .result
     }

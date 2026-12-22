@@ -21,6 +21,10 @@ struct DuelsHomeView: View {
     @State private var playPulse = false
     /// Nombre de parties montrées dans « Derniers duels » : cinq, puis cinq de plus à la demande.
     @State private var recentShown = DuelsHomeView.recentPage
+    /// What the last duels say to study; nil before the first one.
+    @State private var advice: DuelAdvice?
+    /// A past duel opened from the history, question by question.
+    @State private var reviewed: DuelRecentMatch?
     /// L'anneau de réussite se dessine à la première apparition des statistiques.
     @State private var statsRevealed = false
     /// Au retour d'une victoire, la carte de ligue montre ces valeurs le temps que la jauge se
@@ -110,6 +114,18 @@ struct DuelsHomeView: View {
             DuelFlowView(handle: handle, avatarId: Avatars.mine, service: service)
                 .bovaryColorScheme()
         }
+        .fullScreenCover(item: $reviewed) { match in
+            DuelReviewView(
+                entries: DuelReviewStore.entries(of: match.matchId),
+                questionCount: 20,
+                player: DuelPlayerIdentity(handle: handle, avatarId: Avatars.mine,
+                                           trophies: service.home?.profile.trophies ?? 0),
+                opponent: match.opponent,
+                showsAdvice: true,
+                onClose: { reviewed = nil }
+            )
+            .bovaryColorScheme()
+        }
         // bovary-app.com/friend/<handle> opened from outside: the request, ready to send.
         .sheet(item: $links.pending) { target in
             FriendLinkSheet(handle: target.handle) {
@@ -120,7 +136,15 @@ struct DuelsHomeView: View {
         }
     }
 
+    /// Reads the last duels kept on the device.
+    private func readAdvice() {
+        let entries = DuelReviewStore.latest(5)
+        let read = DuelAdvice(entries)
+        advice = read.items.isEmpty ? nil : read
+    }
+
     private func refresh() async {
+        readAdvice()
         if !auth.isSignedIn {
             await AuthService.shared.ensureSignedIn()
         }
@@ -162,6 +186,11 @@ struct DuelsHomeView: View {
                     }
                     .padding(.top, 12)
                     .dsStagger(3)
+                    if let advice {
+                        DuelAdviceCard(advice: advice, source: "home", limit: 3, note: tr("From the mistakes of your last duels."))
+                            .padding(.top, 24)
+                            .dsStagger(4)
+                    }
                     if !home.recent.isEmpty {
                         recentSection(home.recent)
                             .padding(.top, 24)
@@ -711,7 +740,19 @@ struct DuelsHomeView: View {
                     if index > 0 {
                         Rectangle().fill(DS.hairline).frame(height: 1)
                     }
-                    recentRow(match)
+                    if DuelReviewStore.has(match.matchId) {
+                        Button {
+                            DuelHaptics.tap()
+                            Analytics.track("duel_history_opened")
+                            reviewed = match
+                        } label: {
+                            recentRow(match, opens: true)
+                                .contentShape(Rectangle())
+                        }
+                        .buttonStyle(PressableStyle(scale: 0.98, haptic: false))
+                    } else {
+                        recentRow(match, opens: false)
+                    }
                 }
                 if canExpand || canCollapse {
                     Rectangle().fill(DS.hairline).frame(height: 1)
@@ -740,7 +781,8 @@ struct DuelsHomeView: View {
         }
     }
 
-    private func recentRow(_ match: DuelRecentMatch) -> some View {
+    /// `opens`: the duel was played on this device, its questions can be read again.
+    private func recentRow(_ match: DuelRecentMatch, opens: Bool) -> some View {
         let outcomeKey = match.abandoned ? "duel.result.abandoned" : (match.won ? "duel.result.victory" : "duel.result.defeat")
         let deltaText = match.trophiesDelta > 0 ? "+\(match.trophiesDelta)" : "\(match.trophiesDelta)"
         return HStack(spacing: 10) {
@@ -764,6 +806,12 @@ struct DuelsHomeView: View {
                     .monospacedDigit()
                     .foregroundStyle(match.trophiesDelta > 0 ? DS.success : (match.trophiesDelta < 0 ? DS.danger : DS.inkTertiary))
                 DuelTrophyIcon(size: 12)
+            }
+            if opens {
+                Image(systemName: "chevron.forward")
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(DS.inkTertiary)
+                    .accessibilityHidden(true)
             }
         }
         .padding(.vertical, 10)

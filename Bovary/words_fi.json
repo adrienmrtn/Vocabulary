@@ -242,7 +242,7 @@
    "napakka",
    "painokas"
   ],
-  "origin": "Johdos sanasta ponsi, joka on vanhaa omaperäistä sanastoa ja merkitsee muun muassa varren päätä ja pontta.",
+  "origin": "Johdos sanasta ponsi ’varren pää; voima, tarmo’.",
   "quote": "Mutta kylläpä hän huomasi pontevain lauseittensa menneen hukkaan, kun vastaus viimein saapui.",
   "quote_source": "Kauppis-Heikki, Aliina",
   "topics": [
@@ -281,7 +281,7 @@
    "koruton",
    "hillitty"
   ],
-  "origin": "Verbin vaatia kielteinen johdos: sananmukaisesti ’se, joka ei vaadi’. Vaatia on luultavasti vanha germaaninen laina.",
+  "origin": "Verbin vaatia kielteinen johdos: sananmukaisesti ’se, joka ei vaadi’.",
   "quote": "Vaatimaton ja yksinkertainen sen tulisi olla, niin ettei sitä ensi silmäyksellä huomattaisi.",
   "quote_source": "Juhani Aho, Papin rouva",
   "topics": [
@@ -524,7 +524,7 @@
   "level": 1,
   "part_of_speech": "subst.",
   "ipa": "ˈhæmæræ",
-  "definition": "Puolipimeä vuorokauden vaihtuessa, valon ja pimeän raja",
+  "definition": "Illan tai aamun puolipimeä, valon ja pimeän raja",
   "example": "Illan hämärässä pihapiirin ääriviivat pehmenivät ja äänet hiljenivät.",
   "synonyms": [
    "hämy",
@@ -910,7 +910,7 @@
   "part_of_speech": "verbi",
   "ipa": "ˈrohjetɑ",
   "definition": "Uskaltaa tehdä jotakin arveluttavaa",
-  "example": "En tahtonut rohjeta kysyä, mitä kirjeessä oikeastaan luki.",
+  "example": "En rohjennut kysyä, mitä kirjeessä oikeastaan luki.",
   "synonyms": [
    "uskaltaa",
    "tohtia",
@@ -1622,7 +1622,7 @@
    "ekstaasi",
    "huuma"
   ],
-  "origin": "Johdos sanasta hurma, joka on vanha itämerensuomalainen sana; virossa sen vastine merkitsee verta.",
+  "origin": "Johdos sanasta hurma.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -1736,7 +1736,7 @@
   "example": "Lasten riemu ensilumesta kuului pihalta sisälle asti.",
   "synonyms": [
    "ilo",
-   "ihastus",
+   "riemastus",
    "onni"
   ],
   "origin": "Vanha itämerensuomalainen sana (viron rõõm); mahdollisesti kuvailevaa alkuperää.",
@@ -1932,7 +1932,7 @@
    "torua",
    "ojentaa"
   ],
-  "origin": "Laina viron verbistä nuhtlema ’rangaista’.",
+  "origin": "Sukua viron verbille nuhtlema ’rangaista’.",
   "quote": "Sentähdenpä, suutari, rohkenen sanoa sinulle muutaman sanan, rohkenen nuhdella sinua kiittämättömyydestä häntä kohtaan, jolta kaikki hyvyys tulee.",
   "quote_source": "Aleksis Kivi, Nummisuutarit",
   "topics": [
@@ -2541,7 +2541,7 @@
   "lemma": "sulous",
   "level": 3,
   "part_of_speech": "subst.",
-  "ipa": "ˈsulous",
+  "ipa": "ˈsulo.us",
   "definition": "Viehättävä kauneus ja lempeä miellyttävyys",
   "example": "Tanssijan liikkeiden sulous sai katsojat pidättämään henkeään.",
   "synonyms": [
@@ -2564,8 +2564,7 @@
   "definition": "Joen tyyni, hitaasti virtaava kohta; rauhallinen vaihe",
   "example": "Kosken alla joki levenee suvannoksi, jossa lohet lepäävät.",
   "synonyms": [
-   "tyven",
-   "lepokohta"
+   "tyven"
   ],
   "origin": "Mahdollisesti johdos sanasta syvä tai laina saamesta; alkuperä ei ole varma.",
   "quote": "Olen jo kotvan aikaa istunut herttaisessa paikassa suvannon rannalla korkeiden koivujen ja ikivanhojen haapojen alla.",
@@ -2640,7 +2639,7 @@
   "part_of_speech": "subst.",
   "ipa": "ˈsɑnɑmˌpɑrsi",
   "definition": "Vakiintunut kansanomainen sanonta tai sananlasku",
-  "example": "Vanha sananparsi neuvoo katsomaan ennen kuin hyppää.",
+  "example": "Vanha sananparsi neuvoo, ettei pidä nuolaista ennen kuin tipahtaa.",
   "synonyms": [
    "sananlasku",
    "sanonta",
@@ -2684,7 +2683,7 @@
   "synonyms": [
    "toimettomuus",
    "laiskottelu",
-   "vapaus"
+   "joutenolo"
   ],
   "origin": "Johdos adjektiivista joutilas, joka pohjautuu verbiin joutaa ’ehtiä, olla vapaa’.",
   "quote": "He yllyttivät kansaa papistoa ja esivaltaa vastaan, kylvivät riitaa ja eripuraisuutta perheisiin ja viettelivät joutilaisuuteen ja työttömyyteen.",
@@ -3225,7 +3224,7 @@
    "täysin",
    "perin"
   ],
-  "origin": "Johdos sanasta tyvi: sananmukaisesti ’tyveä myöten’. Kirjakielessä vuodesta 1798.",
+  "origin": "",
   "quote": "Tytön ja hänen suhteesta toisiinsa ei Henrik sentään parhaalla tahdollakaan saanut mitään urkituksi, kun tahtoi pitää näitä asioita tyystin salassa kaikilta.",
   "quote_source": "Arvid Järnefelt, Veljekset",
   "topics": [
@@ -3329,7 +3328,7 @@
   "lemma": "häilyvä",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈhæilyʋæ",
+  "ipa": "ˈhæi̯lyʋæ",
   "definition": "Epävakaa, vaihteleva",
   "example": "Hänen mielipiteensä olivat häilyviä.",
   "synonyms": [
@@ -3367,7 +3366,7 @@
   "lemma": "herkkäuskoinen",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈherkːæˌuskoinen",
+  "ipa": "ˈherkːæˌuskoi̯nen",
   "definition": "Liian helposti uskova",
   "example": "Herkkäuskoinen mies uskoi huijarin tarinan.",
   "synonyms": [
@@ -3403,7 +3402,7 @@
   "lemma": "jääräpäinen",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈjæːræˌpæinen",
+  "ipa": "ˈjæːræˌpæi̯nen",
   "definition": "Itsepäinen, joustamaton",
   "example": "Jääräpäinen isoisä ei suostunut lääkäriin.",
   "synonyms": [
@@ -3421,7 +3420,7 @@
   "lemma": "vaitelias",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈʋɑiteliɑs",
+  "ipa": "ˈʋɑi̯teliɑs",
   "definition": "Vähäpuheinen",
   "example": "Vaitelias mies istui nurkassa.",
   "synonyms": [
@@ -3439,8 +3438,8 @@
   "lemma": "suurpiirteinen",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈsuːrˌpiːrteinen",
-  "definition": "Ei takerru yksityiskohtiin; antelias",
+  "ipa": "ˈsuːrˌpiːrtei̯nen",
+  "definition": "Yksityiskohtiin takertumaton; antelias",
   "example": "Hän oli suurpiirteinen eikä laskenut kuluja.",
   "synonyms": [
    "avarakatseinen",
@@ -3457,12 +3456,12 @@
   "lemma": "turhamainen",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈturhɑˌmɑinen",
+  "ipa": "ˈturhɑmɑi̯nen",
   "definition": "Omaa ulkonäköään ihaileva",
   "example": "Turhamainen prinssi katsoi peiliin koko päivän.",
   "synonyms": [
    "itserakas",
-   "koppava"
+   "keikarimainen"
   ],
   "origin": "Johdos sanasta turha.",
   "quote": "",
@@ -3500,7 +3499,7 @@
    "sitkeä",
    "itsepintainen"
   ],
-  "origin": "Johdos sanasta sinni, sisu; murteellinen.",
+  "origin": "Johdos sanasta sinni ’sisu, sitkeys’.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3516,7 +3515,7 @@
   "example": "Veljekset olivat leppymättömiä vihollisia.",
   "synonyms": [
    "sovittamaton",
-   "katkera"
+   "heltymätön"
   ],
   "origin": "Johdos verbistä leppyä.",
   "quote": "",
@@ -3537,7 +3536,7 @@
    "ainutlaatuinen",
    "erinomainen"
   ],
-  "origin": "Johdos sanasta verrata.",
+  "origin": "Samaa juurta kuin vertaa ja verrata: sananmukaisesti ’vailla vertaa’.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3548,7 +3547,7 @@
   "lemma": "mieto",
   "level": 2,
   "part_of_speech": "adj.",
-  "ipa": "ˈmieto",
+  "ipa": "ˈmie̯to",
   "definition": "Lievä, ei voimakas",
   "example": "Hän joi mietoa teetä.",
   "synonyms": [
@@ -3566,7 +3565,7 @@
   "lemma": "haaveilla",
   "level": 1,
   "part_of_speech": "verbi",
-  "ipa": "ˈhɑːʋeilːɑ",
+  "ipa": "ˈhɑːʋei̯lːɑ",
   "definition": "Unelmoida",
   "example": "Hän haaveili matkasta Lappiin.",
   "synonyms": [
@@ -3584,12 +3583,12 @@
   "lemma": "epäröidä",
   "level": 2,
   "part_of_speech": "verbi",
-  "ipa": "ˈepæröidæ",
+  "ipa": "ˈepærøi̯dæ",
   "definition": "Empiä, olla epävarma",
   "example": "Hän epäröi hetken ennen hyppyä.",
   "synonyms": [
    "empiä",
-   "aristella"
+   "arkailla"
   ],
   "origin": "Johdos sanasta epä-.",
   "quote": "",
@@ -3638,7 +3637,7 @@
   "lemma": "rientää",
   "level": 2,
   "part_of_speech": "verbi",
-  "ipa": "ˈrientæː",
+  "ipa": "ˈrie̯ntæː",
   "definition": "Kiiruhtaa",
   "example": "Hän riensi auttamaan.",
   "synonyms": [
@@ -3663,7 +3662,7 @@
    "miettiä",
    "tuumia"
   ],
-  "origin": "Alun perin: pohtia viljaa eli erottaa jyvät akanoista.",
+  "origin": "Alun perin viljan puhdistamista merkinnyt sana: pohtimella erotettiin jyvät akanoista.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3675,7 +3674,7 @@
   "lemma": "kaihota",
   "level": 3,
   "part_of_speech": "verbi",
-  "ipa": "ˈkɑihotɑ",
+  "ipa": "ˈkɑi̯hotɑ",
   "definition": "Ikävöidä haikeasti",
   "example": "Hän kaihosi lapsuutensa kesiä.",
   "synonyms": [
@@ -3694,7 +3693,7 @@
   "lemma": "liioitella",
   "level": 1,
   "part_of_speech": "verbi",
-  "ipa": "ˈliːoitelːɑ",
+  "ipa": "ˈliːoi̯telːɑ",
   "definition": "Paisutella",
   "example": "Älä liioittele, ei se niin vaarallista ollut.",
   "synonyms": [
@@ -3712,7 +3711,7 @@
   "lemma": "mielistellä",
   "level": 2,
   "part_of_speech": "verbi",
-  "ipa": "ˈmielistelːæ",
+  "ipa": "ˈmie̯listelːæ",
   "definition": "Imarrella hyötyä toivoen",
   "example": "Hän mielisteli johtajaa.",
   "synonyms": [
@@ -3821,14 +3820,14 @@
   "lemma": "kateus",
   "level": 1,
   "part_of_speech": "subst.",
-  "ipa": "ˈkɑteus",
-  "definition": "Halu saada toisen omaisuus tai menestys",
+  "ipa": "ˈkɑte.us",
+  "definition": "Mielipaha toisen menestyksestä tai omaisuudesta",
   "example": "Kateus on suomalaisten kansallistauti, sanotaan.",
   "synonyms": [
    "kaunaisuus",
-   "mustasukkaisuus"
+   "kadehtiminen"
   ],
-  "origin": "Johdos verbistä kadehtia.",
+  "origin": "Johdos sanasta kade; samaa juurta on verbi kadehtia.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3840,8 +3839,8 @@
   "lemma": "revontulet",
   "level": 1,
   "part_of_speech": "subst.",
-  "ipa": "ˈreʋontulet",
-  "definition": "Taivaalla näkyvät valoilmiöt",
+  "ipa": "ˈreʋonˌtulet",
+  "definition": "Pohjoisella yötaivaalla leimuavat värikkäät valoilmiöt",
   "example": "Lapissa näimme revontulet.",
   "synonyms": [
    "aurora borealis"
@@ -3892,13 +3891,13 @@
   "level": 2,
   "part_of_speech": "subst.",
   "ipa": "ˈhɑŋki",
-  "definition": "Kova lumen pinta",
+  "definition": "Maata peittävä, usein pinnaltaan kovettunut lumi",
   "example": "Keväthangilla hiihdetään.",
   "synonyms": [
-   "kantohanki",
-   "lumi"
+   "lumipeite",
+   "kantohanki"
   ],
-  "origin": "Vanha suomalais-ugrilainen sana.",
+  "origin": "Vanha itämerensuomalainen sana; vrt. viron hang.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -3909,11 +3908,11 @@
   "lemma": "jokamiehenoikeus",
   "level": 2,
   "part_of_speech": "subst.",
-  "ipa": "ˈjokɑˌmiehenˌoikeus",
+  "ipa": "ˈjokɑˌmie̯henˌoi̯ke.us",
   "definition": "Jokaisen oikeus liikkua luonnossa",
   "example": "Jokamiehenoikeus sallii marjastuksen metsässä.",
   "synonyms": [
-   "luonnossa liikkumisen oikeus"
+   "jokaisenoikeus"
   ],
   "origin": "Käännöslaina ruotsin allemansrätt-sanasta.",
   "quote": "",
@@ -3927,7 +3926,7 @@
   "lemma": "löyly",
   "level": 1,
   "part_of_speech": "subst.",
-  "ipa": "ˈløyly",
+  "ipa": "ˈløy̯ly",
   "definition": "Kiukaasta nouseva kuuma höyry",
   "example": "Hän heitti lisää löylyä.",
   "synonyms": [
@@ -3976,7 +3975,7 @@
   "lemma": "hiljattain",
   "level": 2,
   "part_of_speech": "adv.",
-  "ipa": "ˈhiljɑtːɑin",
+  "ipa": "ˈhiljɑtːɑi̯n",
   "definition": "Äskettäin",
   "example": "Hän muutti hiljattain Tampereelle.",
   "synonyms": [
@@ -4052,9 +4051,9 @@
   "part_of_speech": "subst.",
   "ipa": "ˈrou̯tɑ",
   "definition": "Maaperän jäätyminen tai jäätynyt maakerros",
-  "example": "Routa nostatti pihatien laatat niin, ettei portti enää sulkeutunut.",
+  "example": "Routa nosti pihatien laattoja niin, ettei portti enää sulkeutunut.",
   "synonyms": [],
-  "origin": "Samaa juurta on verbi roudata merkityksessä ’jäätyä’.",
+  "origin": "",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -4697,7 +4696,7 @@
   "part_of_speech": "subst.",
   "ipa": "ˈperimæ",
   "definition": "Eliön geenien kokonaisuus",
-  "example": "Suden perimästä löytyi jälkiä koirista vain muutamasta yksilöstä.",
+  "example": "Suden ja koiran perimä on lähes sama, mutta luonne ei.",
   "synonyms": [
    "genomi",
    "geenistö"
@@ -4891,17 +4890,16 @@
   ]
  },
  {
-  "lemma": "oirehdus",
+  "lemma": "oirehtia",
   "level": 3,
-  "part_of_speech": "subst.",
-  "ipa": "ˈoi̯rehdus",
-  "definition": "Lievä tai alkava oire",
-  "example": "Lääkäri piti rintapistoa stressin oirehduksena.",
+  "part_of_speech": "verbi",
+  "ipa": "ˈoi̯rehtiɑ",
+  "definition": "Ilmentää sairautta tai muuta ongelmaa tietyin merkein",
+  "example": "Rasittunut polvi alkoi oirehtia heti ensimmäisellä lenkillä.",
   "synonyms": [
-   "oire",
-   "enne"
+   "oireilla"
   ],
-  "origin": "Johdos verbistä oirehtia, joka pohjautuu sanaan oire.",
+  "origin": "Johdos sanasta oire.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -5294,7 +5292,7 @@
   "lemma": "kotiutua",
   "level": 1,
   "part_of_speech": "verbi",
-  "ipa": "ˈkotiutuɑ",
+  "ipa": "ˈkotiu̯tuɑ",
   "definition": "Tottua uuteen paikkaan niin, että se tuntuu kodilta",
   "example": "Kissa kotiutui uuteen asuntoon nopeammin kuin me.",
   "synonyms": [
@@ -6124,7 +6122,7 @@
    "hyvitellä",
    "tyynnytellä"
   ],
-  "origin": "Johdos verbistä leppyä.",
+  "origin": "Johdos verbistä lepyttää, joka on samaa juurta kuin leppyä.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -6428,7 +6426,7 @@
   "lemma": "puolueeton",
   "level": 1,
   "part_of_speech": "adj.",
-  "ipa": "ˈpuo̯lueˌeton",
+  "ipa": "ˈpuo̯luˌeːton",
   "definition": "Kenenkään puolelle asettumaton",
   "example": "Riitaan pyydettiin puolueeton sovittelija naapurikunnasta.",
   "synonyms": [
@@ -6544,7 +6542,7 @@
   "synonyms": [
    "välittää"
   ],
-  "origin": "Johdos verbistä sopia.",
+  "origin": "Johdos verbistä sovittaa, joka pohjautuu verbiin sopia.",
   "quote": "",
   "quote_source": "",
   "topics": [
@@ -6931,7 +6929,7 @@
   "lemma": "apeus",
   "level": 2,
   "part_of_speech": "subst.",
-  "ipa": "ˈɑpeus",
+  "ipa": "ˈɑpe.us",
   "definition": "Alakuloinen, surumielinen mieliala",
   "example": "Sunnuntai-illan apeus helpotti, kun ystävä soitti.",
   "synonyms": [

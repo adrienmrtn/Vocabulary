@@ -1846,7 +1846,7 @@
   "kind": "speech",
   "title": "A július negyedike a tiétek, nem az enyém",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Meghívták, hogy az ország ünnepén beszéljen, ő pedig el is vállalta. **De egyszer sem mondta ki azt, hogy „mi”, „a mi”.**",
+  "hook": "Meghívták, hogy az ország ünnepén beszéljen, ő pedig el is vállalta. **De egyszer sem mondta azt, hogy „a mi ünnepünk”.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -3445,7 +3445,7 @@
    },
    {
     "type": "text",
-    "text": "Pénz kell nekik a Brutus és Cassius elleni háborúhoz. Ezért rendeletet adnak ki: **ezeregyszáznégyszáz leggazdagabb asszonynak** meg kell becsültetnie a vagyonát, és annyit kell befizetnie, amennyit ők megszabnak."
+    "text": "Pénz kell nekik a Brutus és Cassius elleni háborúhoz. Ezért rendeletet adnak ki: **az ezernégyszáz leggazdagabb asszonynak** meg kell becsültetnie a vagyonát, és annyit kell befizetnie, amennyit ők megszabnak."
    },
    {
     "type": "text",
@@ -4259,7 +4259,7 @@
    },
    {
     "type": "text",
-    "text": "Száz évvel később a szent ünnepén, 1654. június 13-án Maranhão tartományban, São Luísban, Brazília északi partján, António Vieira áll a szószéken. A padokban a telepesek ülnek."
+    "text": "Négyszáz évvel később a szent ünnepén, 1654. június 13-án Maranhão tartományban, São Luísban, Brazília északi partján, António Vieira áll a szószéken. A padokban a telepesek ülnek."
    },
    {
     "type": "image",
@@ -8269,7 +8269,7 @@
    },
    {
     "type": "text",
-    "text": "Nagy kilép az erkélyre, és a megszokott párt-megszólítással kezd: „Elvtársak!” A tömeg visszakiált:"
+    "text": "Nagy végül megszólal az Országházból, és a megszokott párt-megszólítással kezd: „Elvtársak!” A tömeg visszakiált:"
    },
    {
     "type": "quote",
@@ -10948,7 +10948,7 @@
    },
    {
     "type": "text",
-    "text": "Petőfi a Nemzeti Múzeum előtt és a város több pontján is elszavalja új versét. A tömeg együtt mondja a refrént."
+    "text": "Petőfi a város több pontján is elszavalja új versét, a hagyomány szerint a Nemzeti Múzeum lépcsőjén is. A tömeg együtt mondja a refrént."
    },
    {
     "type": "text",
@@ -11006,7 +11006,7 @@
    },
    {
     "type": "quote",
-    "quote": "„**Szabadság, szerelem!\nE kettő kell nekem.**\nSzerelmemért föláldozom\nAz életet,\nSzerelmemért föláldozom\nA szerelmet.”"
+    "quote": "„**Szabadság, szerelem!\nE kettő kell nekem.**\nSzerelmemért föláldozom\nAz életet,\nSzabadságért föláldozom\nSzerelmemet.”"
    },
    {
     "type": "text",
@@ -11553,7 +11553,7 @@
    {
     "type": "text",
     "text": "A párok — „erő és hatalom”, „idő és szerencse” — egyensúlyt teremtenek: a mondat úgy hangzik, mint egy törvény.",
-    "note": "Deák Ferenc, első felirati javaslat, 1861. május 13."
+    "note": "Deák Ferenc, felirati javaslat, 1861."
    },
    {
     "type": "text",
@@ -12447,7 +12447,7 @@
   "kind": "quote",
   "title": "A koncentrációs táborok boldogságáról",
   "hand": "Kertész Imre, 1975",
-  "hook": "Egy kamasz megjárja Auschwitzot és Buchenwaldot. **A regény utolsó mondata megdöbbenti az olvasót.**",
+  "hook": "Egy kamasz megjárja Auschwitzot és Buchenwaldot. **A regény zárlata megdöbbenti az olvasót.**",
   "cover": "",
   "steps": [
    {
@@ -12462,7 +12462,7 @@
    {
     "type": "text",
     "text": "Hazatérve azt mondja, legközelebb erről kell majd beszélnie:",
-    "note": "Kertész Imre, *Sorstalanság*, 1975, utolsó mondat."
+    "note": "Kertész Imre, *Sorstalanság*, 1975, a regény zárlata."
    },
    {
     "type": "quote",
@@ -12482,13 +12482,13 @@
   "id": "quote-hu-juhasz-anna",
   "kind": "quote",
   "title": "Milyen volt szőkesége",
-  "hand": "Juhász Gyula, 1926",
+  "hand": "Juhász Gyula, 1912",
   "hook": "Egy színésznő, akit a költő évtizedekig szeretett. **És már a hajszínére sem emlékszik.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "HÍRES IDÉZET · 1926",
+    "kicker": "HÍRES IDÉZET · 1912",
     "title": "Milyen volt szőkesége"
    },
    {
@@ -12498,7 +12498,7 @@
    {
     "type": "text",
     "text": "Az egyik így kezdődik:",
-    "note": "Juhász Gyula, *Anna örök*, 1926."
+    "note": "Juhász Gyula, *Milyen volt…*, 1912."
    },
    {
     "type": "quote",
@@ -12510,7 +12510,7 @@
    },
    {
     "type": "text",
-    "text": "A vers zárósora: „Anna örök“."
+    "text": "Tizennégy évvel később újabb nagy verset írt hozzá: ennek már a címe is *Anna örök*."
    }
   ]
  },

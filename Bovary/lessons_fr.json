@@ -1030,7 +1030,7 @@
     "kind": "speech",
     "title": "Ce 4 Juillet est le vôtre",
     "hand": "Frederick Douglass, 1852",
-    "hook": "On l'invite à célébrer la fête nationale. Il accepte, et ne dit pas une seule fois « notre ». **Tout le discours tient dans la distance entre « vous » et « moi ».**",
+    "hook": "On l'invite à célébrer la fête nationale. Il accepte, et ne dit pas une seule fois « notre fête ». **Tout le discours tient dans la distance entre « vous » et « moi ».**",
     "cover": "lesson_douglass",
     "steps": [
       {
@@ -14500,7 +14500,7 @@
       },
       {
         "type": "text",
-        "text": "Paris, mai 1944, quelques semaines avant la Libération. On joue pour la première fois *Huis clos*, de Jean-Paul Sartre."
+        "text": "Paris, mai 1944, quelques jours avant le débarquement de Normandie. On joue pour la première fois *Huis clos*, de Jean-Paul Sartre."
       },
       {
         "type": "text",
@@ -14839,7 +14839,7 @@
     "id": "quote-montaigne-lui",
     "kind": "quote",
     "title": "Parce que c'était lui",
-    "hand": "Michel de Montaigne, 1580",
+    "hand": "Michel de Montaigne, 1595",
     "hook": "Montaigne essaie d'expliquer pourquoi il aimait tant son ami. **Il finit par avouer qu'il n'y a pas d'explication, et ajoute la phrase à la main, dans la marge.**",
     "cover": "obj_letter",
     "steps": [
@@ -14850,7 +14850,7 @@
       },
       {
         "type": "title",
-        "kicker": "CITATION CÉLÈBRE · 1580",
+        "kicker": "CITATION CÉLÈBRE · 1595",
         "title": "Parce que c'était lui"
       },
       {
@@ -14859,11 +14859,11 @@
       },
       {
         "type": "text",
-        "text": "Montaigne ne s'en remettra jamais vraiment. Dans ses *Essais*, il consacre un chapitre entier à l'amitié."
+        "text": "Montaigne ne s'en remettra jamais vraiment. Dans ses *Essais*, parus en 1580, il consacre un chapitre entier à l'amitié. La phrase célèbre n'y est pas encore."
       },
       {
         "type": "text",
-        "text": "Il cherche ce qui les liait. Sur son propre exemplaire, il ajoute d'abord « parce que c'était lui », puis, d'une autre encre, la suite.",
+        "text": "Des années plus tard, il cherche encore ce qui les liait. Dans la marge de son propre exemplaire, il ajoute d'abord « parce que c'était lui », puis, d'une autre encre, la suite. On l'imprime en 1595, après sa mort.",
         "note": "Montaigne, *Essais*, livre I, chapitre 28, « De l'amitié » · exemplaire de Bordeaux."
       },
       {
@@ -15071,7 +15071,7 @@
       },
       {
         "type": "text",
-        "text": "2 septembre 1792. Longwy et Verdun sont tombés. L'armée prussienne avance vers Paris."
+        "text": "2 septembre 1792. Longwy est tombée, et Verdun est sur le point de céder. L'armée prussienne avance vers Paris."
       },
       {
         "type": "text",
@@ -15378,7 +15378,7 @@
     "id": "quote-beaumarchais-blamer",
     "kind": "quote",
     "title": "La liberté de blâmer",
-    "hand": "Beaumarchais, 1778",
+    "hand": "Beaumarchais, 1784",
     "hook": "La devise du *Figaro* vient d'une comédie qui a fait trembler la monarchie. **Un valet y donne une leçon de presse libre.**",
     "cover": "lesson_p_beaumarchais",
     "steps": [
@@ -15390,12 +15390,12 @@
       },
       {
         "type": "title",
-        "kicker": "CITATION CÉLÈBRE · 1778",
+        "kicker": "CITATION CÉLÈBRE · 1784",
         "title": "La liberté de blâmer"
       },
       {
         "type": "text",
-        "text": "1778. Beaumarchais termine *Le Mariage de Figaro*. Louis XVI la lit et la juge dangereuse. Il en interdit la représentation pendant six ans."
+        "text": "Vers 1780, Beaumarchais a fini *Le Mariage de Figaro*. Louis XVI se fait lire la pièce, la juge dangereuse et l'interdit. Il faut attendre 1784 pour que le public la voie enfin."
       },
       {
         "type": "text",
@@ -15449,7 +15449,7 @@
       },
       {
         "type": "text",
-        "text": "1857. *Les Fleurs du mal* paraissent. Six mois plus tard, Baudelaire est condamné pour outrage à la morale publique."
+        "text": "1857. *Les Fleurs du mal* paraissent. Deux mois plus tard, Baudelaire est condamné pour outrage à la morale publique."
       },
       {
         "type": "text",
@@ -16220,7 +16220,7 @@
       },
       {
         "type": "text",
-        "text": "Le roseau vient peut-être de la fable de La Fontaine, ou d'un fonds plus ancien : la Bible compare déjà les faibles à des roseaux. Pascal en fait une image de la pensée."
+        "text": "L'image du roseau est très ancienne : Ésope l'opposait déjà aux grands arbres, et la Bible compare les faibles à des roseaux. Pascal en fait une image de la pensée."
       },
       {
         "type": "text",
@@ -16678,7 +16678,7 @@
       },
       {
         "type": "text",
-        "text": "Elle est souvent prêtée à Talleyrand, ou à Fouché, le ministre de la Police. Les historiens l'attribuent le plus souvent au député Antoine Boulay de la Meurthe. ==On ne sait pas qui l'a dite le premier.=="
+        "text": "Elle est souvent prêtée à Talleyrand, ou à Fouché, l'ancien ministre de la Police. Les historiens l'attribuent le plus souvent au député Antoine Boulay de la Meurthe. ==On ne sait pas qui l'a dite le premier.=="
       },
       {
         "type": "text",
@@ -17098,7 +17098,7 @@
       },
       {
         "type": "text",
-        "text": "D'où la méthode : quatre règles simples pour bien conduire sa raison. Le livre mènera, quatre parties plus loin, au fameux « je pense, donc je suis »."
+        "text": "D'où la méthode : quatre règles simples pour bien conduire sa raison. Le livre mènera, dans sa quatrième partie, au fameux « je pense, donc je suis »."
       }
     ]
   }

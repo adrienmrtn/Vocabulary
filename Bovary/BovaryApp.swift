@@ -123,7 +123,7 @@ struct MainTabView: View {
         case "levels": LevelPathView()
         case "levelresult":
             LevelResultView(level: 4, results: [true, true, false, true, true, true, false, true], stars: 2,
-                            earned: 60, words: Array(Catalog.all.prefix(8)),
+                            earned: 60, words: Catalog.all.prefix(8).enumerated().map { ($0.element, $0.offset != 2) },
                             onNext: {}, onRetry: {}, onClose: { shot = nil })
         case "feedquiz":
             FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)], kind: .recall),
@@ -178,6 +178,41 @@ struct MainTabView: View {
             ZStack {
                 Color.cream.ignoresSafeArea()
                 ExpressionDemoPage(next: {})
+            }
+        case "lessondemo":
+            ZStack {
+                Color.cream.ignoresSafeArea()
+                LessonDemoPage(next: {})
+            }
+        case "speechmore":
+            // "-screenshotLessonID hugo-misere": what goes further than its story.
+            let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID") ?? ""
+            if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) {
+                ScrollView {
+                    VStack(spacing: 20) {
+                        if UserDefaults.standard.integer(forKey: "screenshotStage") == 0,
+                           let picture = SpeechAnalysis.picture(lesson.cover) {
+                            PictureExplorer(asset: lesson.cover, picture: picture.text, spots: picture.spots)
+                        }
+                        if let analysis = SpeechAnalysis.of(lesson) {
+                            SpeechHistory(title: "How it came to this", symbol: "clock.arrow.circlepath", text: analysis.before ?? "")
+                            SpeechDevices(devices: analysis.devices ?? [])
+                        }
+                    }
+                    .padding(20)
+                }
+            }
+        case "dueladvice":
+            DuelReviewView(entries: DuelReviewEntry.samples, questionCount: 20,
+                           player: DuelPlayerIdentity(handle: "you", avatarId: nil, trophies: 0),
+                           opponent: DuelOpponent(handle: "emma", countryCode: "FR", avatarId: nil, trophies: 0, leaguePosition: 1),
+                           showsAdvice: true, onClose: {})
+                .environment(LanguageManager.shared)
+        case "glossary":
+            // "-screenshotTerm Berry" shows the card of that term.
+            let wanted = UserDefaults.standard.string(forKey: "screenshotTerm") ?? ""
+            if let entry = Glossary.all.first(where: { $0.terms.contains(wanted) }) ?? Glossary.all.first {
+                GlossaryCard(entry: entry)
             }
         default: EmptyView()
         }

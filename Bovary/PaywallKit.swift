@@ -144,6 +144,9 @@ struct OfferHeadline: View {
     var size: CGFloat = 31
 
     private var line: AttributedString {
+        // The amount and its currency stay on one line.
+        let price = price.replacingOccurrences(of: " ", with: "\u{00A0}")
+        let monthly = monthly?.replacingOccurrences(of: " ", with: "\u{00A0}")
         var rest: String
         if let monthly {
             rest = tr(" then %@ per year (%@/mo)", price, monthly)

@@ -1733,7 +1733,7 @@
   "kind": "speech",
   "title": "Tento čtvrtý červenec je váš, ne můj",
   "hand": "Frederick Douglass, 1852",
-  "hook": "Pozvou ho, aby oslavil státní svátek. Přijme, a ani jednou neřekne „náš“. **Celý projev se vejde do vzdálenosti mezi „vy“ a „já“.**",
+  "hook": "Pozvou ho, aby oslavil státní svátek. Přijme, a ani jednou neřekne „náš svátek“. **Celý projev se vejde do vzdálenosti mezi „vy“ a „já“.**",
   "cover": "lesson_douglass",
   "steps": [
    {
@@ -10659,7 +10659,7 @@
    {
     "type": "text",
     "text": "Heslo o pravdě a lásce zaznívá na náměstích a provází ho po celý život.",
-    "note": "Václav Havel, projevy na Václavském náměstí, listopad 1989."
+    "note": "Václav Havel, projevy z listopadu a prosince 1989."
    },
    {
     "type": "quote",
@@ -11575,7 +11575,7 @@
    },
    {
     "type": "text",
-    "text": "Tento překlad pochází od Josefa Václava Sládka. Každý další překladatel s ním zápasí."
+    "text": "Hamleta přeložila do češtiny řada básníků a právě s touto větou zápasil každý z nich."
    },
    {
     "type": "text",
@@ -11919,23 +11919,23 @@
   "id": "quote-cs-dyk-zeme-mluvi",
   "kind": "quote",
   "title": "Opustíš-li mne",
-  "hand": "Viktor Dyk, 1918",
+  "hand": "Viktor Dyk, 1921",
   "hook": "Mluví sama země. **Dva verše, které se liší jediným slovem.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "SLAVNÝ CITÁT · 1918",
+    "kicker": "SLAVNÝ CITÁT · 1921",
     "title": "Opustíš-li mne"
    },
    {
     "type": "text",
-    "text": "Básník Viktor Dyk byl za války vězněn ve Vídni. Ve sbírce o válce dává hlas samotné vlasti."
+    "text": "Básník Viktor Dyk byl za války vězněn ve Vídni. V básni, kterou zařadil do sbírky *Okno*, dává hlas samotné vlasti."
    },
    {
     "type": "text",
     "text": "Země mluví k člověku, který ji chce opustit:",
-    "note": "Viktor Dyk, *Země mluví*, 1918."
+    "note": "Viktor Dyk, „Země mluví“, sbírka *Okno*, 1921."
    },
    {
     "type": "quote",
@@ -12299,7 +12299,7 @@
    },
    {
     "type": "text",
-    "text": "Sloveso ==vyvrbit se== Werich zřejmě vymyslel: věci se vyvinou samy, jako vrba vyraší."
+    "text": "Sloveso ==vyvrbit se== zní jako kouzelné slovo: věci se vyvinou samy, jako když vyraší vrba."
    },
    {
     "type": "text",
@@ -12311,23 +12311,23 @@
   "id": "quote-cs-sverak-marecku",
   "kind": "quote",
   "title": "Marečku, podejte mi pero!",
-  "hand": "Kulový blesk, 1978",
-  "hook": "Komedie o stěhování, při kterém se celá Praha snaží vyměnit byty. **Učitel diktuje a jeden žák stále nemá pero.**",
+  "hand": "Oldřich Lipský, 1976",
+  "hook": "Mistr z továrny se po letech vrací do školních lavic. **Obyčejná prosba o pero dala filmu název.**",
   "cover": "",
   "steps": [
    {
     "type": "title",
-    "kicker": "SLAVNÝ CITÁT · 1978",
+    "kicker": "SLAVNÝ CITÁT · 1976",
     "title": "Marečku, podejte mi pero!"
    },
    {
     "type": "text",
-    "text": "Ve filmu *Kulový blesk* Zdeňka Svěráka a Ladislava Smoljaka hraje Svěrák učitele, který zároveň řeší stěhování."
+    "text": "Scénář napsali Ladislav Smoljak a Zdeněk Svěrák, natočil ho Oldřich Lipský. Mistr Kroupa, kterého hraje Jiří Sovák, si má doplnit vzdělání a začne chodit do večerní školy."
    },
    {
     "type": "text",
-    "text": "Při diktátu se obrací na žáka:",
-    "note": "Zdeněk Svěrák a Ladislav Smoljak, *Kulový blesk*, 1978."
+    "text": "Dospělí v lavicích se brzy chovají jako školáci. A ve třídě padne prosba:",
+    "note": "*Marečku, podejte mi pero!*, režie Oldřich Lipský, scénář Ladislav Smoljak a Zdeněk Svěrák, 1976."
    },
    {
     "type": "quote",
@@ -12335,11 +12335,11 @@
    },
    {
     "type": "text",
-    "text": "Věta se stala ==kultovní hláškou== a říká se, když něco nefunguje."
+    "text": "Věta se stala ==kultovní hláškou== a lidé ji s úsměvem říkají, když si chtějí půjčit něco na psaní."
    },
    {
     "type": "text",
-    "text": "Svěrák je i autorem Járy Cimrmana a scénáře k oscarovému filmu *Kolja*."
+    "text": "Svěrák je i spoluautorem Járy Cimrmana a scénáře k oscarovému filmu *Kolja*."
    }
   ]
  }

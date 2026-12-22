@@ -357,5 +357,6 @@ final class DuelService {
         homeFailed = false
         homeUserId = nil
         defaults.removeObject(forKey: Self.homeCacheKey)
+        DuelReviewStore.clear()
     }
 }
