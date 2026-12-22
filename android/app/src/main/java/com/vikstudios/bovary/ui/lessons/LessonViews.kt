@@ -72,6 +72,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.data.Glossary
 import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.LessonIntro
 import com.vikstudios.bovary.data.LessonProgress
@@ -83,8 +84,10 @@ import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
+import com.vikstudios.bovary.ui.components.GlossaryNotes
 import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.components.rise
@@ -158,7 +161,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
         }
     }
 
-    LessonDirection {
+    LessonDirection { GlossaryNotes {
         Box(Modifier.fillMaxSize().background(Color.White)) {
             if (cheering) {
                 LessonBravo(lesson, close)
@@ -194,7 +197,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
                 }
             }
         }
-    }
+    } }
 }
 
 /** The way out, and how far into the lesson the member is. */
@@ -219,6 +222,7 @@ private fun LessonHeader(revealed: Int, count: Int, close: () -> Unit) {
 
 @Composable
 private fun Passage(lesson: Lesson, step: LessonStep, index: Int, picked: MutableMap<Int, Int>, topic: MutableMap<Int, Int>) {
+    if (SpeechAnalysisPassage(lesson, step)) return
     when (step.type) {
         "intro" -> IntroBlock(step)
         "context" -> lesson.context?.let { LessonContextCard(it, lesson.kind) }
@@ -237,12 +241,12 @@ private fun Passage(lesson: Lesson, step: LessonStep, index: Int, picked: Mutabl
 
 @Composable
 private fun Prose(source: String, modifier: Modifier = Modifier) {
-    Text(LessonText.styled(source), style = sans(18).copy(lineHeight = 28.sp), color = Palette.ink, modifier = modifier)
+    Text(remember(source) { Glossary.link(LessonText.styled(source)) }, style = sans(18).copy(lineHeight = 28.sp), color = Palette.ink, modifier = modifier)
 }
 
 @Composable
 private fun Small(source: String) {
-    Text(LessonText.styled(source), style = sans(13).copy(lineHeight = 18.sp), color = Palette.muted)
+    Text(remember(source) { Glossary.link(LessonText.styled(source)) }, style = sans(13).copy(lineHeight = 18.sp), color = Palette.muted)
 }
 
 @Composable

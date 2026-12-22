@@ -273,7 +273,7 @@ object LessonIntro {
         if (lesson.context != null) told.add(told.indexOfFirst { it.type == "title" } + 1, LessonStep(type = "context"))
         // A speech ends with the speech itself, to read after its story.
         if (lesson.kind == Lesson.SPEECH && SpeechText.has(lesson)) told += LessonStep(type = "speech", text = lesson.id)
-        return told
+        return SpeechAnalysis.enrich(lesson, told)
     }
 
     private fun intro(lesson: Lesson): LessonStep? {

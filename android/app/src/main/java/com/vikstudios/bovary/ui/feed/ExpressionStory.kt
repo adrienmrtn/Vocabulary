@@ -76,6 +76,7 @@ import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.data.ExpressionProgress
+import com.vikstudios.bovary.data.Glossary
 import com.vikstudios.bovary.data.Idiom
 import com.vikstudios.bovary.data.Quotes
 import com.vikstudios.bovary.data.capitals
@@ -83,9 +84,11 @@ import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
+import com.vikstudios.bovary.ui.components.GlossaryNotes
 import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.card
+import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
@@ -133,7 +136,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
         tops[chaptersShown - 1]?.let { scroll.animateScrollTo((chaptersTop + it).toInt(), tween(500)) }
     }
 
-    Column(Modifier.fillMaxSize().background(Palette.cream)) {
+    GlossaryNotes { Column(Modifier.fillMaxSize().background(Palette.cream)) {
         StoryHeader(steps, done, onClose)
         Column(
             Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)
@@ -161,7 +164,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
                 }
             }
         }
-    }
+    } }
 }
 
 /** The way out, and how far into the story the member is. */
@@ -195,7 +198,7 @@ internal fun ChapterCard(number: Int, chapter: Idiom.Chapter, modifier: Modifier
             Text(chapter.title, style = serif(22).copy(lineHeight = 28.sp), color = Palette.ink,
                 modifier = Modifier.semantics { heading() })
         }
-        Text(LessonText.styled(chapter.text), style = serif(19, bold = false).copy(lineHeight = 28.sp),
+        Text(remember(chapter) { Glossary.link(LessonText.styled(chapter.text)) }, style = serif(19, bold = false).copy(lineHeight = 28.sp),
             color = Palette.ink.copy(alpha = 0.88f))
     }
 }

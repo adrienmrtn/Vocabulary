@@ -47,6 +47,7 @@ import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Sheet
+import com.vikstudios.bovary.ui.components.GlossaryNotes
 import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.card
@@ -84,7 +85,7 @@ fun CuriosityAnswerView(curiosity: Curiosity, onClose: () -> Unit) {
         tops[shown - 1]?.let { scroll.animateScrollTo(it.toInt(), tween(500)) }
     }
 
-    Column(Modifier.fillMaxSize().background(Palette.cream)) {
+    GlossaryNotes { Column(Modifier.fillMaxSize().background(Palette.cream)) {
         StoryHeader(chapters.size, shown, onClose)
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)
             .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 48.dp)) {
@@ -110,7 +111,7 @@ fun CuriosityAnswerView(curiosity: Curiosity, onClose: () -> Unit) {
                 }
             }
         }
-    }
+    } }
 }
 
 /** What to remember, the word the question is about, and the way out. */
