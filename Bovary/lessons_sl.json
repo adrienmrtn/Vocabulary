@@ -13165,5 +13165,362 @@
    "work": "Slovenska ljudska pesem",
    "scene": "Avtor ni znan, pesem je šla od pevca do pevca in se pri tem spreminjala. Poje človek, ki se vrne na kraj svoje mladosti in po njem išče poti, po katerih je nekoč hodil."
   }
+ },
+ {
+  "id": "quote-sl-brizinski-spomeniki",
+  "kind": "quote",
+  "title": "Glagolite po naz redka zloueza",
+  "hand": "Brižinski spomeniki, okoli 1000",
+  "hook": "Med latinskimi listi škofovske knjige se skriva drug jezik. **To je najstarejše ohranjeno besedilo v slovenščini.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · OKOLI LETA 1000",
+    "title": "Glagolite po naz redka zloueza"
+   },
+   {
+    "type": "text",
+    "text": "Pred tisoč leti je duhovnik potreboval besedilo za spoved ljudi, ki latinsko niso znali."
+   },
+   {
+    "type": "text",
+    "text": "Prvi od treh zapisov se začne z navodilom vernikom:",
+    "note": "*Brižinski spomeniki*, I, okoli leta 1000. Zapisano v latinici."
+   },
+   {
+    "type": "quote",
+    "quote": "« Glagolite po naz redka zloueza »",
+    "text": "Govorite za nami teh nekaj besed."
+   },
+   {
+    "type": "text",
+    "text": "Črka **z** tu pogosto stoji za naš s: ==*zloueza* so „slovesa“, torej besede==."
+   },
+   {
+    "type": "text",
+    "text": "Rokopis hrani Bavarska državna knjižnica v Münchnu."
+   }
+  ],
+  "context": {
+   "date": "okoli leta 1000",
+   "place": "Freising (Brižinje), Bavarska",
+   "work": "Brižinski spomeniki, prvi zapis",
+   "audience": "Verniki pri skupni spovedi",
+   "scene": "Rokopis je pripadal škofiji Freising, po naše Brižinje, ki je imela posesti tudi v slovenskih krajih. Duhovnik bere po delih, ljudje ponavljajo za njim in spoved razumejo."
+  }
+ },
+ {
+  "id": "quote-sl-levstik-krpan",
+  "kind": "quote",
+  "title": "Močilar mi je časi kaj razkladal",
+  "hand": "Fran Levstik, 1858",
+  "hook": "Star sosed pripoveduje o močnem tihotapcu s kobilico. **Tako se začne najbolj znana slovenska povest.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 1858",
+    "title": "Močilar mi je časi kaj razkladal"
+   },
+   {
+    "type": "text",
+    "text": "Martin Krpan z Vrha pri Sveti Trojici tovori „angleško sol“, dokler ga cesar ne pokliče na Dunaj, da premaga velikana Brdavsa."
+   },
+   {
+    "type": "text",
+    "text": "Levstik zgodbo prepusti domačemu pripovedovalcu:",
+    "note": "Fran Levstik, *Martin Krpan z Vrha*, 1858."
+   },
+   {
+    "type": "quote",
+    "quote": "« Močilar mi je časi kaj razkladal od nekdanjih časov, kako so ljudje živeli »"
+   },
+   {
+    "type": "text",
+    "text": "**Časi** pomeni „včasih“, *razkladati* pa „pripovedovati“. ==Povest zveni, kot bi sedeli ob peči.=="
+   },
+   {
+    "type": "text",
+    "text": "Krpan je na dvoru pameten in raven, zato mu tam nihče ni kos."
+   }
+  ],
+  "context": {
+   "date": "1858",
+   "place": "Celovec (kraj izida)",
+   "work": "Martin Krpan z Vrha",
+   "audience": "Bralci Slovenskega glasnika",
+   "scene": "Levstik istega leta v „Popotovanju iz Litije do Čateža“ svetuje, naj slovenska proza raste iz ljudskega govora. S Krpanom v reviji „Slovenski glasnik“ takoj pokaže, kako se to naredi."
+  }
+ },
+ {
+  "id": "quote-sl-gregorcic-dolzan",
+  "kind": "quote",
+  "title": "Dolžan ni samo, kar veleva mu stan",
+  "hand": "Simon Gregorčič, 1882",
+  "hook": "Pesnik in duhovnik vpraša, koliko smo dolžni drugim. **Njegov odgovor nima izgovorov.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 1882",
+    "title": "Dolžan ni samo, kar veleva mu stan"
+   },
+   {
+    "type": "text",
+    "text": "Simon Gregorčič je služboval na Tolminskem in Vipavskem. Prva zbirka *Poezije* ga je proslavila čez noč."
+   },
+   {
+    "type": "text",
+    "text": "V pesmi *Življenje ni praznik* zapiše:",
+    "note": "Simon Gregorčič, *Življenje ni praznik*, *Poezije*, 1882."
+   },
+   {
+    "type": "quote",
+    "quote": "« Dolžan ni samo, kar veleva mu stan, / kar more, to mož je storiti dolžan! »"
+   },
+   {
+    "type": "text",
+    "text": "**Stan** je tu poklic in položaj. ==Mera dolžnosti je to, kar zmoremo.=="
+   },
+   {
+    "type": "text",
+    "text": "Verza sta postala pregovorna in ju ljudje navajajo tudi brez pesnikovega imena."
+   }
+  ],
+  "context": {
+   "date": "1882",
+   "place": "Ljubljana (kraj izida)",
+   "work": "Življenje ni praznik, Poezije",
+   "scene": "Zbirka izide spomladi 1882 v Ljubljani in je kmalu razprodana. Kritik Fran Levec jo pozdravi kot „zlato knjigo“, del duhovščine pa v njej išče nevarne misli."
+  }
+ },
+ {
+  "id": "quote-sl-cankar-hlapci",
+  "kind": "quote",
+  "title": "Narod si bo pisal sodbo sam",
+  "hand": "Ivan Cankar, 1910",
+  "hook": "Učitelj ostane sam, ko drugi čez noč zamenjajo prepričanje. **Njegov stavek danes stoji na transparentih.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 1910",
+    "title": "Narod si bo pisal sodbo sam"
+   },
+   {
+    "type": "text",
+    "text": "Drama *Hlapci* se dogaja po volitvah. Zmaga druga stranka in skoraj vsa šola hitro spremeni mnenje, le učitelj Jerman ne."
+   },
+   {
+    "type": "text",
+    "text": "Jerman verjame, da o ljudeh ne bodo odločali ne gosposka ne duhovniki:",
+    "note": "Ivan Cankar, *Hlapci*, 1910."
+   },
+   {
+    "type": "quote",
+    "quote": "« Narod si bo pisal sodbo sam »"
+   },
+   {
+    "type": "text",
+    "text": "**Sodba** je tu usoda. ==Beseda *sam* na koncu nosi vso težo.=="
+   },
+   {
+    "type": "text",
+    "text": "Cankar je bil hkrati oster in nežen: nihče Slovencev ni tako karal in nihče jim ni tako zaupal."
+   }
+  ],
+  "context": {
+   "date": "1910",
+   "place": "Ljubljana (kraj izida)",
+   "work": "Hlapci",
+   "scene": "Oblast igro takoj prepove, zato jo ljudje lahko berejo, videti pa je ne morejo. Na oder pride šele leta 1919, nekaj mesecev po avtorjevi smrti."
+  }
+ },
+ {
+  "id": "quote-sl-kosovel-bori",
+  "kind": "quote",
+  "title": "Bori, bori v tihi grozi",
+  "hand": "Srečko Kosovel, okoli 1925",
+  "hook": "Mlad pesnik gleda drevesa domačega Krasa. **Besedo ponavlja, dokler se ne zgosti v gozd.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 20. LETA 20. STOLETJA",
+    "title": "Bori, bori v tihi grozi"
+   },
+   {
+    "type": "text",
+    "text": "Srečko Kosovel je odraščal v Tomaju na Krasu. Po prvi svetovni vojni je pokrajina pripadla Italiji in slovenščino so izrivali iz šol."
+   },
+   {
+    "type": "text",
+    "text": "Pesem *Bori* se začne:",
+    "note": "Srečko Kosovel, *Bori*, izšlo po pesnikovi smrti."
+   },
+   {
+    "type": "quote",
+    "quote": "« Bori, bori v tihi grozi »"
+   },
+   {
+    "type": "text",
+    "text": "Ponavljanje je tudi **zvočna slika**: ==temni o in r zvenita kot veter v krošnjah==."
+   },
+   {
+    "type": "text",
+    "text": "Kosovel je umrl leta 1926, star dvaindvajset let. Za njim je ostalo več kot tisoč pesmi."
+   }
+  ],
+  "context": {
+   "date": "20. leta 20. stoletja",
+   "place": "Kras",
+   "work": "Bori",
+   "scene": "Kosovel študira v Ljubljani, na dom pa misli s strahom. V drevesih, ki molče kljubujejo burji, vidi svoje bližnje in ljudi, ki pod tujo oblastjo ne smejo govoriti na glas."
+  }
+ },
+ {
+  "id": "quote-sl-zupancic-poet-dolg",
+  "kind": "quote",
+  "title": "Veš, poet, svoj dolg?",
+  "hand": "Oton Župančič, 1941",
+  "hook": "Okupirana Ljubljana, nepodpisana pesem v ilegalnem časopisu. **Prvo vprašanje pesnik zastavi samemu sebi.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 1941",
+    "title": "Veš, poet, svoj dolg?"
+   },
+   {
+    "type": "text",
+    "text": "Leta 1941 je Oton Župančič najuglednejši živi slovenski pesnik. Ob okupaciji bi lahko molčal."
+   },
+   {
+    "type": "text",
+    "text": "Napiše pesem, ki se začne z vprašanjem:",
+    "note": "Oton Župančič, *Veš, poet, svoj dolg?*, 1941."
+   },
+   {
+    "type": "quote",
+    "quote": "« Veš, poet, svoj dolg? »"
+   },
+   {
+    "type": "text",
+    "text": "Štiri besede in trije kratki sunki. ==Dolg pomeni dolžnost: pesnik mora spregovoriti, ko drugi ne smejo.=="
+   },
+   {
+    "type": "text",
+    "text": "Danes vprašanje velja vsakomur, ki ima glas in publiko."
+   }
+  ],
+  "context": {
+   "date": "1941",
+   "place": "Ljubljana",
+   "work": "Veš, poet, svoj dolg?",
+   "audience": "Bralci ilegalnega tiska",
+   "scene": "Jeseni 1941 „Slovenski poročevalec“, glasilo Osvobodilne fronte, pesem natisne brez avtorjevega imena in pod drugim naslovom, „Pojte za menoj“. Končni naslov ji pesnik da pozneje."
+  }
+ },
+ {
+  "id": "quote-sl-kucan-sanje",
+  "kind": "quote",
+  "title": "Nocoj so dovoljene sanje",
+  "hand": "Milan Kučan, 1991",
+  "hook": "Nova država praznuje svojo prvo noč. **Predsednik že ve, da bo jutro težko.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 1991",
+    "title": "Nocoj so dovoljene sanje"
+   },
+   {
+    "type": "text",
+    "text": "25. junija 1991 Slovenija razglasi samostojnost. Naslednji večer se ljudje zberejo pred parlamentom v Ljubljani."
+   },
+   {
+    "type": "text",
+    "text": "Milan Kučan sklene govor z besedami:",
+    "note": "Milan Kučan, govor ob razglasitvi samostojnosti, 26. 6. 1991."
+   },
+   {
+    "type": "quote",
+    "quote": "« Nocoj so dovoljene sanje. Jutri je nov dan. »"
+   },
+   {
+    "type": "text",
+    "text": "Dva kratka stavka, *nocoj* in *jutri*. ==Prvi praznuje, drugi opozarja.=="
+   },
+   {
+    "type": "text",
+    "text": "Že naslednje jutro so po cestah peljali tanki. Vojna je trajala deset dni."
+   }
+  ],
+  "context": {
+   "date": "26. junij 1991",
+   "place": "Trg republike, Ljubljana",
+   "work": "Govor ob razglasitvi samostojnosti",
+   "audience": "Množica na trgu in gledalci pred televizorji",
+   "scene": "Nad trgom prvič dvignejo novo zastavo in posadijo lipo. Med slavjem prihajajo novice o premikih jugoslovanske vojske, a množica ostane in poje."
+  }
+ },
+ {
+  "id": "quote-sl-horacij-carpe",
+  "kind": "quote",
+  "title": "Carpe diem",
+  "hand": "Horacij, 23 pr. n. št.",
+  "hook": "Dve besedi z majic in tetovaž. **Horacij je mislil na nekaj tišjega od zabave.**",
+  "cover": "lesson_p_horace",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_horace",
+    "alt": "Portret: Horacij",
+    "caption": "Horacij · Anton von Werner · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "ZNAMENIT NAVEDEK · 23 PR. N. ŠT.",
+    "title": "Carpe diem"
+   },
+   {
+    "type": "text",
+    "text": "Rim, okoli leta 23 pr. n. št. Pesnik Horacij objavi *Ode*."
+   },
+   {
+    "type": "text",
+    "text": "V eni od njih nagovori mlado žensko, Levkonojo. Ta bi od astrologov rada izvedela, koliko časa ji je še ostalo."
+   },
+   {
+    "type": "text",
+    "text": "Horacij ji svetuje, naj neha spraševati: medtem ko govorimo, čas beži.",
+    "note": "Horacij, *Ode*, I, 11."
+   },
+   {
+    "type": "quote",
+    "quote": "« Carpe diem, quam minimum credula postero. »",
+    "text": "Utrgaj dan in čim manj zaupaj jutrišnjemu."
+   },
+   {
+    "type": "text",
+    "text": "Glagol **carpe** pomeni „utrgaj“, kot sadež ali cvetlico. ==Dan je zrel in ne bo čakal.=="
+   },
+   {
+    "type": "text",
+    "text": "To je **metafora**: dneva ne moremo utrgati, je pa kratek kot sadež na veji."
+   },
+   {
+    "type": "text",
+    "text": "Danes opazi eno drobno stvar, dokler je še tu."
+   }
+  ],
+  "context": {
+   "date": "23 pr. n. št.",
+   "place": "Rim",
+   "work": "Ode, I, 11",
+   "audience": "Levkonoja, mlada ženska",
+   "scene": "Horacij se je v državljanski vojni boril na strani poražencev, pozneje pa pod Avgustom našel mir in posestvo v sabinskih gričih. Ve, kako hitro se življenje obrne, in to pove ob vinu."
+  }
  }
 ]

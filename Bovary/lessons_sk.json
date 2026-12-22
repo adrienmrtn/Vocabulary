@@ -13904,5 +13904,621 @@
    "audience": "Návštevníci výstavy",
    "scene": "Warhol, syn rusínskych prisťahovalcov, má v Štokholme svoju prvú veľkú európsku výstavu v múzeu. Výrok stojí v jej katalógu, hoci o tom, či ho naozaj vymyslel on sám, sa dodnes vedú spory."
   }
+ },
+ {
+  "id": "quote-sk-rastislav-ucitel",
+  "kind": "quote",
+  "title": "Nemáme takého učiteľa",
+  "hand": "Knieža Rastislav, 862",
+  "hook": "Veľkomoravské knieža píše cisárovi do Carihradu. **Nežiada zlato ani vojsko, žiada učiteľa.**",
+  "cover": "lesson_p_cyril_methodius",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_cyril_methodius",
+    "alt": "Konštantín a Metod",
+    "caption": "Konštantín a Metod · Jan Matejko · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 862",
+    "title": "Nemáme takého učiteľa"
+   },
+   {
+    "type": "text",
+    "text": "Rastislav vládne Veľkej Morave. Kresťanstvo tu šíria kňazi z cudziny, ktorým ľudia nerozumejú."
+   },
+   {
+    "type": "text",
+    "text": "Posolstvo cisárovi Michalovi III. zachytil *Život Konštantína*:",
+    "note": "*Život Konštantína*, 9. storočie, preklad zo staroslovienčiny."
+   },
+   {
+    "type": "quote",
+    "quote": "« Nemáme takého učiteľa, ktorý by nám v našom jazyku vysvetlil pravú kresťanskú vieru. »"
+   },
+   {
+    "type": "text",
+    "text": "Dôležité sú slová ==v našom jazyku==. Z tejto prosby vzišla slovanská písomnosť."
+   },
+   {
+    "type": "text",
+    "text": "Cisár poslal bratov Konštantína a Metoda. Konštantín pre Slovanov zostavil písmo, hlaholiku."
+   }
+  ],
+  "context": {
+   "date": "862",
+   "place": "Veľká Morava",
+   "work": "Život Konštantína",
+   "audience": "Byzantský cisár Michal III.",
+   "scene": "Rastislav sa najprv obrátil na Rím, no bez úspechu. Potrebuje cirkev, ktorá nebude závisieť od Východofranskej ríše, a tak hľadá pomoc na opačnej strane Európy."
+  }
+ },
+ {
+  "id": "quote-sk-sladkovic-marina",
+  "kind": "quote",
+  "title": "Nemožno mi ťa neľúbiť",
+  "hand": "Andrej Sládkovič, 1846",
+  "hook": "Študent sa zaľúbi do dievčaťa z Banskej Štiavnice, no jej rodina rozhodne inak. **On odpovie jednou z najkrajších básní o láske.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1846",
+    "title": "Nemožno mi ťa neľúbiť"
+   },
+   {
+    "type": "text",
+    "text": "Andrej Sládkovič učil v Banskej Štiavnici deti v rodine Márie Pischlovej. Zaľúbili sa, no Mária sa vydala za bohatšieho."
+   },
+   {
+    "type": "text",
+    "text": "V básni *Marína* vyratúva, čoho všetkého sa dokáže vzdať. Potom dodá:",
+    "note": "Andrej Sládkovič, *Marína*, 1846."
+   },
+   {
+    "type": "quote",
+    "quote": "« Nemožno mi ťa neľúbiť! »"
+   },
+   {
+    "type": "text",
+    "text": "Celá strofa opakuje ==možno mi==, až kým ju posledný verš neprevráti na *nemožno*."
+   },
+   {
+    "type": "text",
+    "text": "Dva zápory vedľa seba dávajú najsilnejšie áno."
+   }
+  ],
+  "context": {
+   "date": "1846",
+   "place": "Pešť (miesto vydania)",
+   "work": "„Marína“",
+   "audience": "Mária Pischlová",
+   "scene": "Sládkovič študuje teológiu v nemeckom Halle, keď sa z domova dozvie, že Máriu vydávajú. Báseň píše v čerstvo uzákonenej štúrovskej slovenčine a spája v nej lásku k žene s láskou k vlasti."
+  }
+ },
+ {
+  "id": "quote-sk-sladkovic-detvan",
+  "kind": "quote",
+  "title": "Stojí vysoká, divá Poľana",
+  "hand": "Andrej Sládkovič, 1853",
+  "hook": "Vrch, dedina a mládenec, ktorý sa nebojí ani kráľa. **Celý príbeh stráži jedna hora.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1853",
+    "title": "Stojí vysoká, divá Poľana"
+   },
+   {
+    "type": "text",
+    "text": "Hrdinom básne *Detvan* je Martin z Detvy, silný a priamy chlapec, ktorý zabije sokola kráľa Mateja."
+   },
+   {
+    "type": "text",
+    "text": "Báseň sa začína pohľadom na hory:",
+    "note": "Andrej Sládkovič, *Detvan*, 1853."
+   },
+   {
+    "type": "quote",
+    "quote": "« Stojí vysoká, divá Poľana, / mať stará ohromných stínov »"
+   },
+   {
+    "type": "text",
+    "text": "To je **personifikácia**: ==z hory sa stáva matka celého kraja==. *Stín* je starší tvar slova „tieň“."
+   },
+   {
+    "type": "text",
+    "text": "Martin kráľovi všetko povie po pravde a vstúpi do jeho Čierneho pluku."
+   }
+  ],
+  "context": {
+   "date": "1853",
+   "place": "Detva, Podpoľanie (dejisko)",
+   "work": "„Detvan“",
+   "scene": "Štúrovci hľadajú hrdinu, na ktorom by ukázali, aký je slovenský ľud. Sládkovič ho nachádza na lazoch pod Poľanou a opisuje aj jeho kroj, fujaru a reč."
+  }
+ },
+ {
+  "id": "quote-sk-botto-janosik",
+  "kind": "quote",
+  "title": "Horí ohník, horí",
+  "hand": "Ján Botto, 1862",
+  "hook": "Na tmavom vrchu svieti jediné svetlo. **Okolo neho sedí Jánošíkova družina.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1862",
+    "title": "Horí ohník, horí"
+   },
+   {
+    "type": "text",
+    "text": "Ján Botto bol povolaním zememerač. Najznámejšou jeho skladbou je *Smrť Jánošíkova*."
+   },
+   {
+    "type": "text",
+    "text": "Prvý spev otvára tento obraz:",
+    "note": "Ján Botto, *Smrť Jánošíkova*, 1862."
+   },
+   {
+    "type": "quote",
+    "quote": "« Horí ohník, horí na Kráľovej holi. / Ktože ho nakládol? Dvanásti sokoli. »"
+   },
+   {
+    "type": "text",
+    "text": "Otázka a odpoveď znejú ako ľudová pieseň. ==Sokoli sú zbojníci, slobodní ako vtáky.=="
+   },
+   {
+    "type": "text",
+    "text": "Skutočného Jánošíka popravili v Liptovskom Svätom Mikuláši roku 1713."
+   }
+  ],
+  "context": {
+   "date": "1862",
+   "work": "„Smrť Jánošíkova“",
+   "audience": "Čitatelia almanachu „Lipa“",
+   "scene": "Báseň vychádza v almanachu „Lipa“, krátko po páde Bachovho absolutizmu. Čitatelia v príbehu zbojníka, ktorého zradili a uväznili, spoznávajú aj vlastnú túžbu po slobode."
+  }
+ },
+ {
+  "id": "quote-sk-hviezdoslav-hajnikova-zena",
+  "kind": "quote",
+  "title": "Pozdravujem vás, lesy, hory",
+  "hand": "Pavol Országh Hviezdoslav, 1886",
+  "hook": "Právnik zatvorí spisy a odíde do lesa. **Najznámejší pozdrav slovenskej literatúry patrí stromom.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1886",
+    "title": "Pozdravujem vás, lesy, hory"
+   },
+   {
+    "type": "text",
+    "text": "Pavol Országh Hviezdoslav bol advokátom v oravskom Námestove. Písal popri práci."
+   },
+   {
+    "type": "text",
+    "text": "Skladba *Hájnikova žena* sa začína pozdravom:",
+    "note": "Pavol Országh Hviezdoslav, *Hájnikova žena*, 1886."
+   },
+   {
+    "type": "quote",
+    "quote": "« Pozdravujem vás, lesy, hory, / z tej duše pozdravujem vás! »"
+   },
+   {
+    "type": "text",
+    "text": "Básnik sa prihovára lesu ako starému priateľovi. ==*Z tej duše* znamená z celého srdca.=="
+   },
+   {
+    "type": "text",
+    "text": "Hájnik Michal Čajka a jeho žena Hanka potom v tom istom lese prežijú lásku, zločin i odpustenie."
+   }
+  ],
+  "context": {
+   "date": "1884 – 1886",
+   "place": "Námestovo, Orava",
+   "work": "„Hájnikova žena“",
+   "scene": "Hviezdoslav prichádza do hôr unavený ľuďmi a verí, že ho príroda uzdraví. Až po tomto vyznaní sa začne príbeh hájnikovej ženy, ktorá sa bráni násiliu panského syna."
+  }
+ },
+ {
+  "id": "quote-sk-kukucin-bacik",
+  "kind": "quote",
+  "title": "Keď báčik z Chochoľova umrie",
+  "hand": "Martin Kukučín, 1890",
+  "hook": "Muž bez peňazí má veľkú nádej: bohatého strýka. **Kukučínov názov vystihol všetkých, čo žijú z očakávania.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1890",
+    "title": "Keď báčik z Chochoľova umrie"
+   },
+   {
+    "type": "text",
+    "text": "Zeman Aduš Domanický rád sľubuje a nerád pracuje. Dôverčivý obchodník Ondrej Tráva mu dá preddavok na obilie."
+   },
+   {
+    "type": "text",
+    "text": "Obilie neprichádza, zato výhovorka je vždy poruke. Prezrádza ju už názov poviedky:",
+    "note": "Martin Kukučín, *Keď báčik z Chochoľova umrie*, 1890."
+   },
+   {
+    "type": "quote",
+    "quote": "« Keď báčik z Chochoľova umrie »"
+   },
+   {
+    "type": "text",
+    "text": "Vedľajšia veta bez hlavnej: ==to podstatné si musíme domyslieť==."
+   },
+   {
+    "type": "text",
+    "text": "Kukučín, vlastným menom Matej Bencúr, bol lekár. Pôsobil v Dalmácii aj v Južnej Amerike."
+   }
+  ],
+  "context": {
+   "date": "1890",
+   "work": "„Keď báčik z Chochoľova umrie“",
+   "scene": "Zemania sú už šľachtou iba podľa mena a zo starej slávy im ostali rozpadnuté kúrie. Kukučín sa Adušovi smeje, no nenávidieť ho nevie, a čitateľ je na tom rovnako."
+  }
+ },
+ {
+  "id": "quote-sk-tatarka-demon",
+  "kind": "quote",
+  "title": "Démon súhlasu",
+  "hand": "Dominik Tatarka, 1956",
+  "hook": "Spisovateľ, ktorý kedysi prikyvoval, sa postaví pred zrkadlo. **Dve slová pomenovali celú dobu.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1956",
+    "title": "Démon súhlasu"
+   },
+   {
+    "type": "text",
+    "text": "V päťdesiatych rokoch sa v Československu verejne hlasovalo jednomyseľne, aj proti vlastnému svedomiu."
+   },
+   {
+    "type": "text",
+    "text": "Dominik Tatarka o tom napísal satiru s názvom:",
+    "note": "Dominik Tatarka, *Démon súhlasu*, časopisecky 1956, knižne 1963."
+   },
+   {
+    "type": "quote",
+    "quote": "« Démon súhlasu »"
+   },
+   {
+    "type": "text",
+    "text": "Súhlas býva slušný a príjemný. ==Spojenie s démonom ukazuje, čo sa stane, keď človek prestane myslieť sám.=="
+   },
+   {
+    "type": "text",
+    "text": "Po roku 1968 zmizli Tatarkove knihy z knižníc. On sám neskôr podpísal Chartu 77."
+   }
+  ],
+  "context": {
+   "date": "1956",
+   "place": "Bratislava",
+   "work": "„Démon súhlasu“",
+   "audience": "Čitatelia „Kultúrneho života“",
+   "scene": "Vo februári 1956 Chruščov v Moskve priznal Stalinove zločiny a strach na chvíľu povolil. Tatarka v „Kultúrnom živote“ opisuje literárne schôdze, na ktorých všetci súhlasia a nikto neverí."
+  }
+ },
+ {
+  "id": "quote-sk-hoffman-slubili",
+  "kind": "quote",
+  "title": "Sľúbili sme si lásku",
+  "hand": "Ivan Hoffman, 1989",
+  "hook": "Pesničkár s gitarou pred plným námestím. **Z vety, ktorú začul v dave, vznikla pieseň revolúcie.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1989",
+    "title": "Sľúbili sme si lásku"
+   },
+   {
+    "type": "text",
+    "text": "V novembri 1989 sa na bratislavskom Námestí SNP stretávajú tisíce ľudí a žiadajú slobodu."
+   },
+   {
+    "type": "text",
+    "text": "Ivan Hoffman im zahrá pieseň, ktorú práve napísal:",
+    "note": "Ivan Hoffman, *Sľúbili sme si lásku*, 1989."
+   },
+   {
+    "type": "quote",
+    "quote": "« Sľúbili sme si lásku »"
+   },
+   {
+    "type": "text",
+    "text": "Jednoduchá veta v prvej osobe množného čísla. ==Sľub zaväzuje aj toho, kto ho spieva.=="
+   },
+   {
+    "type": "text",
+    "text": "Pieseň sa dodnes spieva na zhromaždeniach k výročiu 17. novembra."
+   }
+  ],
+  "context": {
+   "date": "november 1989",
+   "place": "Námestie SNP, Bratislava",
+   "work": "Sľúbili sme si lásku",
+   "audience": "Účastníci novembrových zhromaždení",
+   "scene": "Hoffman patril k pesničkárom, ktorých režim nemal rád a verejne hrať im sťažoval. Zrazu spieva pred zaplneným námestím a ľudia, čo sa predtým nepoznali, sa k nemu pridávajú."
+  }
+ },
+ {
+  "id": "quote-sk-po-nabrezi",
+  "kind": "quote",
+  "title": "Po nábreží koník beží",
+  "hand": "Slovenská ľudová pieseň",
+  "hook": "Čierny kôň beží popri vode a nikto na ňom nesedí. **Stačia štyri slová a už klopkajú kopytá.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · ĽUDOVÁ PIESEŇ",
+    "title": "Po nábreží koník beží"
+   },
+   {
+    "type": "text",
+    "text": "Kôň patrí v ľudových piesňach k mládencovi, k ceste aj k vojne."
+   },
+   {
+    "type": "text",
+    "text": "V tejto rýchlej piesni beží sám:",
+    "note": "Slovenská ľudová pieseň."
+   },
+   {
+    "type": "quote",
+    "quote": "« Po nábreží koník beží, / koník vraný »"
+   },
+   {
+    "type": "text",
+    "text": "**Vraný** znamená čierny a hovorí sa tak najmä o koňoch. ==Rým *nábreží – beží* udáva rytmus cvalu.=="
+   },
+   {
+    "type": "text",
+    "text": "Pieseň sa ľahko učí, preto ju poznajú aj deti v škole."
+   }
+  ],
+  "context": {
+   "work": "Slovenská ľudová pieseň",
+   "scene": "Autora ani čas vzniku nepoznáme, pieseň sa šírila ústnym podaním. S vysťahovalcami sa dostala aj za oceán, kde ju nahrali na gramofónovú platňu už začiatkom 20. storočia."
+  }
+ },
+ {
+  "id": "quote-sk-king-sen",
+  "kind": "quote",
+  "title": "Mám sen",
+  "hand": "Martin Luther King, 1963",
+  "hook": "Kazateľ pred Lincolnovým pamätníkom odloží poznámky. **Speváčka naňho zavolá, aby hovoril o sne.**",
+  "cover": "lesson_king",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_king",
+    "alt": "Martin Luther King hovorí pred radom mikrofónov",
+    "caption": "Martin Luther King na tribúne, Washington, 28. 8. 1963 · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1963",
+    "title": "Mám sen"
+   },
+   {
+    "type": "text",
+    "text": "28. augusta 1963 sa vo Washingtone zíde 250 000 ľudí za rovnaké práva Afroameričanov."
+   },
+   {
+    "type": "text",
+    "text": "King číta pripravený prejav. Gospelová speváčka Mahalia Jacksonová naňho zavolá: „Povedz im o tom sne, Martin!“"
+   },
+   {
+    "type": "text",
+    "text": "King odloží papier a pokračuje spamäti.",
+    "note": "Martin Luther King, prejav vo Washingtone, 28. 8. 1963."
+   },
+   {
+    "type": "quote",
+    "quote": "« I have a dream. »",
+    "text": "Mám sen."
+   },
+   {
+    "type": "text",
+    "text": "Vetu opakuje na začiatku viacerých myšlienok, a to je **anafora**. ==Opakovanie mení prejav na pieseň.=="
+   },
+   {
+    "type": "text",
+    "text": "Najznámejšia časť prejavu v pripravenom texte nebola."
+   },
+   {
+    "type": "text",
+    "text": "Keď budeš hovoriť pred ľuďmi, zopakuj jednu vetu. Zapamätajú si ju."
+   }
+  ],
+  "context": {
+   "date": "28. august 1963",
+   "place": "Lincolnov pamätník, Washington",
+   "work": "Pochod na Washington za prácu a slobodu",
+   "audience": "Asi 250 000 ľudí",
+   "scene": "Kongres rokuje o zákone o občianskych právach a na Juhu polícia ešte v máji púšťala na demonštrantov psy. Mladý baptistický kazateľ vystupuje medzi poslednými, po dlhom a horúcom dni."
+  }
+ },
+ {
+  "id": "quote-sk-churchill-krv",
+  "kind": "quote",
+  "title": "Krv, drina, slzy a pot",
+  "hand": "Winston Churchill, 1940",
+  "hook": "Nový britský premiér vystúpi v najhoršej chvíli. **Nesľúbi ľuďom nič pekné.**",
+  "cover": "lesson_p_churchill",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_churchill",
+    "alt": "Portrét: Winston Churchill",
+    "caption": "Winston Churchill · Cecil Beaton · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1940",
+    "title": "Krv, drina, slzy a pot"
+   },
+   {
+    "type": "text",
+    "text": "13. mája 1940 Churchill prvý raz hovorí v Dolnej snemovni ako premiér. Nemecko útočí na Francúzsko."
+   },
+   {
+    "type": "text",
+    "text": "Niektorí politici by radšej vyjednávali. On chce bojovať."
+   },
+   {
+    "type": "text",
+    "text": "Jeho ponuka je krátka a krutá.",
+    "note": "Winston Churchill, prejav v Dolnej snemovni, 13. 5. 1940."
+   },
+   {
+    "type": "quote",
+    "quote": "« I have nothing to offer but blood, toil, tears and sweat. »",
+    "text": "Nemôžem ponúknuť nič iné než krv, drinu, slzy a pot."
+   },
+   {
+    "type": "text",
+    "text": "Je to **vymenovanie** štyroch vecí. ==Úprimnosť o cene presvedčí viac než sľuby.=="
+   },
+   {
+    "type": "text",
+    "text": "Dnes výrok často skracujeme na „krv, pot a slzy“."
+   },
+   {
+    "type": "text",
+    "text": "Keď vedieš ľudí, povedz im pravdu o tom, čo ich čaká."
+   }
+  ],
+  "context": {
+   "date": "13. máj 1940",
+   "place": "Dolná snemovňa, Westminsterský palác, Londýn",
+   "work": "Prvý prejav vo funkcii premiéra",
+   "audience": "Poslanci Dolnej snemovne",
+   "scene": "Churchill je v úrade tri dni a žiada dôveru pre koaličnú vládu. Mnohí vo vlastnej strane mu neveria a nemecké tanky v tej istej chvíli prerážajú front na rieke Máze."
+  }
+ },
+ {
+  "id": "quote-sk-herakleitos",
+  "kind": "quote",
+  "title": "Všetko plynie",
+  "hand": "Herakleitos, okolo 500 pr. Kr.",
+  "hook": "Filozof z Efezu písal tak záhadne, že ho prezývali Temný. **Z jeho učenia si svet pamätá dve slová.**",
+  "cover": "lesson_p_heraclitus",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_heraclitus",
+    "alt": "Portrét: Herakleitos",
+    "caption": "Herakleitos · Johannes Moreelse · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · OKOLO 500 PR. KR.",
+    "title": "Všetko plynie"
+   },
+   {
+    "type": "text",
+    "text": "Herakleitos žil v Efeze. Z jeho knihy sa zachovali iba zlomky."
+   },
+   {
+    "type": "text",
+    "text": "Učil, že všetko sa neprestajne mení."
+   },
+   {
+    "type": "text",
+    "text": "Platón jeho myšlienku vyjadril obrazom rieky: do tej istej rieky nevstúpiš dva razy.",
+    "note": "Platón, *Kratylos*, 402a · Simplikios, komentár k Aristotelovi."
+   },
+   {
+    "type": "quote",
+    "quote": "« Πάντα ῥεῖ. »",
+    "text": "Všetko plynie."
+   },
+   {
+    "type": "text",
+    "text": "Dve slová a v nich celá filozofia. ==Presné znenie je neskoršie, myšlienka je Herakleitova.=="
+   },
+   {
+    "type": "text",
+    "text": "Rieka je **metafora** času."
+   },
+   {
+    "type": "text",
+    "text": "Keď ťa vystraší zmena, spomeň si na rieku: tečie, a predsa ostáva riekou."
+   }
+  ],
+  "context": {
+   "date": "okolo 500 pr. Kr.",
+   "place": "Efez, Malá Ázia",
+   "work": "Platón, Kratylos, 402a",
+   "scene": "Mysliteľ zo vznešeného rodu píše krátke, hádankovité vety a na spoluobčanov sa pozerá zvysoka. Slávny výrok medzi zachovanými zlomkami nie je, jeho učenie ním zhrnuli neskorší autori."
+  }
+ },
+ {
+  "id": "quote-sk-berliner",
+  "kind": "quote",
+  "title": "Ich bin ein Berliner",
+  "hand": "John F. Kennedy, 1963",
+  "hook": "Americký prezident v meste rozdelenom múrom. **Výslovnosť štyroch nemeckých slov si zapísal na lístok.**",
+  "cover": "lesson_p_kennedy",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_kennedy",
+    "alt": "Portrét: John F. Kennedy",
+    "caption": "John F. Kennedy · Aaron Shikler · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "SLÁVNY CITÁT · 1963",
+    "title": "Ich bin ein Berliner"
+   },
+   {
+    "type": "text",
+    "text": "26. júna 1963 je John F. Kennedy v Západnom Berlíne, necelé dva roky po postavení múru."
+   },
+   {
+    "type": "text",
+    "text": "Pred radnicou ho počúva vyše 400 000 ľudí."
+   },
+   {
+    "type": "text",
+    "text": "Chce im povedať, že nie sú sami.",
+    "note": "John F. Kennedy, prejav pred radnicou Schöneberg, 26. 6. 1963."
+   },
+   {
+    "type": "quote",
+    "quote": "« Ich bin ein Berliner. »",
+    "text": "Som Berlínčan."
+   },
+   {
+    "type": "text",
+    "text": "Rečník sa jednou vetou postaví medzi svojich poslucháčov. ==Cudzinec hovorí ich jazykom.=="
+   },
+   {
+    "type": "text",
+    "text": "Vtip, že povedal „som šiška“, je mýtus. Veta je gramaticky správna."
+   },
+   {
+    "type": "text",
+    "text": "Keď chceš niekoho podporiť, skús to povedať jeho rečou."
+   }
+  ],
+  "context": {
+   "date": "26. jún 1963",
+   "place": "Radnica Schöneberg, Západný Berlín",
+   "work": "Prejav pred radnicou Schöneberg",
+   "audience": "Vyše 400 000 Berlínčanov",
+   "scene": "Západný Berlín je ostrov uprostred východného Nemecka a jeho obyvatelia sa boja, že ich spojenci obetujú. Kennedy prichádza na námestie krátko po tom, čo múr videl na vlastné oči."
+  }
  }
 ]

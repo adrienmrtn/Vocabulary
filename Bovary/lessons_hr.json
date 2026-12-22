@@ -12183,5 +12183,621 @@
    "work": "Jama, I. pjevanje",
    "scene": "Pjesnik je krajem 1942. sa starim Vladimirom Nazorom otišao u partizane i poemu piše među borcima i ranjenicima. Govor prepušta žrtvi ustaškog pokolja, koja sama pripovijeda što joj je učinjeno."
   }
+ },
+ {
+  "id": "quote-hr-bascanska-ploca",
+  "kind": "quote",
+  "title": "Zvonimir, kralj hrvatski",
+  "hand": "Bašćanska ploča, oko 1100.",
+  "hook": "Kamena ploča u podu crkvice na Krku. **Na njoj je hrvatsko ime prvi put zapisano na hrvatskom.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · OKO 1100.",
+    "title": "Zvonimir, kralj hrvatski"
+   },
+   {
+    "type": "text",
+    "text": "Opat Držiha dao je u kamen uklesati zapis o zemlji koju je kralj darovao crkvi svete Lucije u Jurandvoru kraj Baške."
+   },
+   {
+    "type": "text",
+    "text": "Darovatelj je u glagoljskom natpisu naveden punim naslovom:",
+    "note": "Bašćanska ploča, oko 1100., današnjim pravopisom."
+   },
+   {
+    "type": "quote",
+    "quote": "« Zvonimir, kralj hrvatski »"
+   },
+   {
+    "type": "text",
+    "text": "To je ==prvi poznati spomen hrvatskog imena na hrvatskom jeziku==."
+   },
+   {
+    "type": "text",
+    "text": "Izvornik se čuva u Hrvatskoj akademiji znanosti i umjetnosti u Zagrebu, a u Jurandvoru stoji kopija."
+   }
+  ],
+  "context": {
+   "date": "oko 1100.",
+   "place": "Crkva sv. Lucije, Jurandvor na Krku",
+   "work": "Bašćanska ploča",
+   "scene": "Kralj Zvonimir je mrtav, a redovnici žele da se njegov dar ne zaboravi i ne ospori. Zato imena svjedoka uklesuju u kamen, i to na svom jeziku i svojim pismom, glagoljicom."
+  }
+ },
+ {
+  "id": "quote-hr-lucic-vila",
+  "kind": "quote",
+  "title": "Jur nijedna na svit vila",
+  "hand": "Hanibal Lucić, 16. stoljeće",
+  "hook": "Hvarski plemić hvali ljepotu svoje gospe. **Sve druge vile mogu odmah odustati.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 16. STOLJEĆE",
+    "title": "Jur nijedna na svit vila"
+   },
+   {
+    "type": "text",
+    "text": "Hanibal Lucić živio je na Hvaru i pisao ljubavne pjesme po uzoru na talijanske petrarkiste."
+   },
+   {
+    "type": "text",
+    "text": "Najpoznatija od njih počinje ovako:",
+    "note": "Hanibal Lucić, *Skladanja izvarsnih pisan razlicih*, Venecija, 1556."
+   },
+   {
+    "type": "quote",
+    "quote": "« Jur nijedna na svit vila / lipotom se već ne slavi »"
+   },
+   {
+    "type": "text",
+    "text": "Riječ **jur** znači „već“, a *svit* i *lipota* su ikavski oblici. ==Vila je ovdje lijepa žena.=="
+   },
+   {
+    "type": "text",
+    "text": "U nastavku saznajemo zašto: svu je hvalu pokupila ona koja je opčinila pjesnikovo srce."
+   }
+  ],
+  "context": {
+   "date": "16. stoljeće (tiskano 1556.)",
+   "place": "Hvar; tiskano u Veneciji",
+   "work": "Skladanja izvarsnih pisan razlicih",
+   "scene": "Lucić je mnoge mladenačke stihove sam uništio, a za života ništa nije objavio. Zbirku je tri godine nakon očeve smrti dao tiskati njegov sin Antun, i tako je pjesma preživjela."
+  }
+ },
+ {
+  "id": "quote-hr-frankopan-navik",
+  "kind": "quote",
+  "title": "Navik on živi ki zgine pošteno",
+  "hand": "Fran Krsto Frankopan, 17. stoljeće",
+  "hook": "Mladi plemić piše stihove i odlazi na stratište. **Jedan njegov stih nadživio je cijeli rod.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 17. STOLJEĆE",
+    "title": "Navik on živi ki zgine pošteno"
+   },
+   {
+    "type": "text",
+    "text": "Fran Krsto Frankopan bio je pjesnik i ratnik, posljednji iz moćnog roda Frankopana. Zbog urote protiv cara Leopolda osuđen je na smrt."
+   },
+   {
+    "type": "text",
+    "text": "U njegovoj rukopisnoj ostavštini ostao je i poziv u boj sa stihom:",
+    "note": "Fran Krsto Frankopan, *Pozvanje na vojsku*, 17. stoljeće."
+   },
+   {
+    "type": "quote",
+    "quote": "« Navik on živi ki zgine pošteno »"
+   },
+   {
+    "type": "text",
+    "text": "**Navik** znači „zauvijek“, a *ki* „koji“: ==zauvijek živi onaj tko časno pogine==."
+   },
+   {
+    "type": "text",
+    "text": "Pogubljen je 30. travnja 1671. zajedno s Petrom Zrinskim, mužem svoje sestre Katarine."
+   }
+  ],
+  "context": {
+   "date": "17. stoljeće",
+   "work": "Pozvanje na vojsku",
+   "scene": "Pjesme su Frankopanu zaplijenili s ostalim papirima i one dva stoljeća leže u bečkom arhivu. Kad ih u 19. stoljeću napokon pronađu, Hrvati uz urotnika upoznaju i pjesnika."
+  }
+ },
+ {
+  "id": "quote-hr-mazuranic-cengic",
+  "kind": "quote",
+  "title": "Boj se onoga tko je viko",
+  "hand": "Ivan Mažuranić, 1846.",
+  "hook": "Moćnik muči zarobljenike, a oni ne puste ni glasa. **Pjesnik zna koga se tada treba bojati.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1846.",
+    "title": "Boj se onoga tko je viko"
+   },
+   {
+    "type": "text",
+    "text": "Spjev *Smrt Smail-age Čengića* pripovijeda o silniku koji muči raju i skuplja harač, dok ga ne stigne osveta."
+   },
+   {
+    "type": "text",
+    "text": "Kad zarobljenici umru bez jauka, slijedi upozorenje:",
+    "note": "Ivan Mažuranić, *Smrt Smail-age Čengića*, 1846."
+   },
+   {
+    "type": "quote",
+    "quote": "« Boj se onoga / tko je viko / bez golema / mrijet jada! »"
+   },
+   {
+    "type": "text",
+    "text": "**Viko** znači „navikao“. ==Tko mirno umire, njega se više ničim ne može zastrašiti.=="
+   },
+   {
+    "type": "text",
+    "text": "Mažuranić je 1873. postao prvi hrvatski ban pučanin."
+   }
+  ],
+  "context": {
+   "date": "1846.",
+   "place": "Zagreb",
+   "work": "Smrt Smail-age Čengića",
+   "audience": "Čitatelji almanaha „Iskra“",
+   "scene": "Mladi odvjetnik iz Karlovca piše za almanah „Iskra“ o događaju iz 1840., kad je Smail-aga ubijen u Crnoj Gori. Od novinske vijesti nastaje ep o svakoj tiraniji."
+  }
+ },
+ {
+  "id": "quote-hr-preradovic-jezik",
+  "kind": "quote",
+  "title": "O jeziku, rode, da ti pojem",
+  "hand": "Petar Preradović, 1860.",
+  "hook": "Carski časnik u školi je gotovo zaboravio materinski jezik. **Poslije mu je napisao najpoznatiju odu.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1860.",
+    "title": "O jeziku, rode, da ti pojem"
+   },
+   {
+    "type": "text",
+    "text": "Petar Preradović školovao se u vojnoj akademiji u Bečkom Novom Mjestu i prve je pjesme pisao na njemačkom."
+   },
+   {
+    "type": "text",
+    "text": "Hrvatskom se vratio kao mlad časnik. Pjesma *Rodu o jeziku* počinje:",
+    "note": "Petar Preradović, *Rodu o jeziku*, 1860."
+   },
+   {
+    "type": "quote",
+    "quote": "« O jeziku, rode, da ti pojem, / o jeziku milom tvom i mojem! »"
+   },
+   {
+    "type": "text",
+    "text": "**Rod** je ovdje narod, a *pojem* znači „pjevam“. ==Jezik je ono što pjesnik i čitatelj imaju zajedničko.=="
+   },
+   {
+    "type": "text",
+    "text": "Preradovićeva unuka Paula napisala je tekst austrijske himne."
+   }
+  ],
+  "context": {
+   "date": "1860.",
+   "work": "Rodu o jeziku",
+   "scene": "Bečki apsolutizam upravo popušta, a njemački se povlači iz hrvatskih ureda i škola. Časnik carske vojske u tom trenutku podsjeća svoje sunarodnjake na ono što im nitko ne može oduzeti."
+  }
+ },
+ {
+  "id": "quote-hr-kranjcevic-moj-dom",
+  "kind": "quote",
+  "title": "Ja domovinu imam",
+  "hand": "Silvije Strahimir Kranjčević, kraj 19. stoljeća",
+  "hook": "Učitelj iz Senja živi daleko od rodnog grada. **Domovinu nosi na jedinom sigurnom mjestu.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · KRAJ 19. STOLJEĆA",
+    "title": "Ja domovinu imam"
+   },
+   {
+    "type": "text",
+    "text": "Silvije Strahimir Kranjčević rođen je u Senju, a radni je vijek proveo kao učitelj u Bosni."
+   },
+   {
+    "type": "text",
+    "text": "Njegova pjesma *Moj dom* počinje priznanjem:",
+    "note": "Silvije Strahimir Kranjčević, *Moj dom*, kraj 19. stoljeća."
+   },
+   {
+    "type": "quote",
+    "quote": "« Ja domovinu imam; tek u srcu je nosim »"
+   },
+   {
+    "type": "text",
+    "text": "Riječ ==tek== nosi cijeli stih: domovina postoji, ali samo u pjesnikovu srcu."
+   },
+   {
+    "type": "text",
+    "text": "Pjesmu je kasnije uglazbio Fran Lhotka."
+   }
+  ],
+  "context": {
+   "date": "kraj 19. stoljeća",
+   "work": "Moj dom",
+   "scene": "Kranjčevića su kao učitelja premještali iz mjesta u mjesto, od Mostara i Livna do Sarajeva. Domoljubnih pjesama tada ima mnogo i glasne su; ova govori tiho, u prvom licu."
+  }
+ },
+ {
+  "id": "quote-hr-matos-utjeha-kose",
+  "kind": "quote",
+  "title": "Gledo sam te sinoć",
+  "hand": "Antun Gustav Matoš, početak 20. stoljeća",
+  "hook": "Pjesnik u snu vidi mrtvu dragu. **Jedino njezina kosa još izgleda živo.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · POČETAK 20. STOLJEĆA",
+    "title": "Gledo sam te sinoć"
+   },
+   {
+    "type": "text",
+    "text": "Antun Gustav Matoš pobjegao je iz vojske i godinama živio u Beogradu, Ženevi i Parizu. Iz Francuske je donio ljubav prema strogom, zvučnom sonetu."
+   },
+   {
+    "type": "text",
+    "text": "*Utjeha kose* počinje kratkim, isprekidanim rečenicama:",
+    "note": "Antun Gustav Matoš, *Utjeha kose*, početak 20. stoljeća."
+   },
+   {
+    "type": "quote",
+    "quote": "« Gledo sam te sinoć. U snu. Tužnu. Mrtvu. »"
+   },
+   {
+    "type": "text",
+    "text": "Svaka točka je zastoj daha. ==Zadnja riječ otkriva ono što prve tri tek slute.=="
+   },
+   {
+    "type": "text",
+    "text": "Na kraju kosa progovori i tješi ga: u smrti se sniva."
+   }
+  ],
+  "context": {
+   "date": "početak 20. stoljeća",
+   "work": "Utjeha kose",
+   "scene": "Odar stoji u dvorani punoj cvijeća i svijeća, a pjesnik ne plače. Gleda i čudi se. Matoš tako u hrvatsku liriku unosi ozračje koje je upoznao čitajući Baudelairea i Poea."
+  }
+ },
+ {
+  "id": "quote-hr-nazor-cvrcak",
+  "kind": "quote",
+  "title": "I cvrči, cvrči cvrčak",
+  "hand": "Vladimir Nazor, 1910.",
+  "hook": "Podne na otoku, vrućina i jedan uporni svirač. **U ovom se stihu cvrčak doista čuje.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1910.",
+    "title": "I cvrči, cvrči cvrčak"
+   },
+   {
+    "type": "text",
+    "text": "Vladimir Nazor odrastao je na Braču, među borovima i maslinama."
+   },
+   {
+    "type": "text",
+    "text": "Pjesma *Cvrčak* počinje usred ljetne žege:",
+    "note": "Vladimir Nazor, *Cvrčak*, zbirka *Lirika*, 1910."
+   },
+   {
+    "type": "quote",
+    "quote": "« I cvrči, cvrči cvrčak na čvoru crne smrče »"
+   },
+   {
+    "type": "text",
+    "text": "To je **onomatopeja**: ==glasovi č, c i r oponašaju cvrčanje==."
+   },
+   {
+    "type": "text",
+    "text": "Pročitaj stih naglas i ubrzaj. Teško ga je izgovoriti bez smijeha."
+   }
+  ],
+  "context": {
+   "date": "1910.",
+   "work": "Cvrčak, zbirka Lirika",
+   "scene": "Mnogi pjesnici tog vremena pišu o umoru i melankoliji. Nazor slavi sunce, more i snagu, pa mu i sitni kukac postaje pjesnik koji podnevu pjeva svoj ditiramb."
+  }
+ },
+ {
+  "id": "quote-hr-brlic-hlapic",
+  "kind": "quote",
+  "title": "Malen kao lakat, veseo kao ptica",
+  "hand": "Ivana Brlić-Mažuranić, 1913.",
+  "hook": "Dječak bez roditelja kreće u svijet s parom čizmica. **Autorici je dovoljno pet usporedbi da ga zavolimo.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1913.",
+    "title": "Malen kao lakat, veseo kao ptica"
+   },
+   {
+    "type": "text",
+    "text": "Hlapić je postolarski šegrt kod strogog majstora Mrkonje. Jedne noći pobjegne i sedam dana putuje svijetom."
+   },
+   {
+    "type": "text",
+    "text": "Na početku romana upoznajemo ga ovako:",
+    "note": "Ivana Brlić-Mažuranić, *Čudnovate zgode šegrta Hlapića*, 1913."
+   },
+   {
+    "type": "quote",
+    "quote": "« malen kao lakat, veseo kao ptica, hrabar kao Kraljević Marko, mudar kao knjiga, a dobar kao sunce »"
+   },
+   {
+    "type": "text",
+    "text": "Pet **usporedbi** u jednom dahu. ==Počinju od tijela, a završavaju dobrotom.=="
+   },
+   {
+    "type": "text",
+    "text": "Autorica je više puta bila predložena za Nobelovu nagradu za književnost."
+   }
+  ],
+  "context": {
+   "date": "1913.",
+   "place": "Zagreb",
+   "work": "Čudnovate zgode šegrta Hlapića",
+   "audience": "Djeca",
+   "scene": "Ivana Brlić-Mažuranić, unuka bana i pjesnika Ivana Mažuranića, živi u Brodu na Savi i ima brojnu djecu. Priče je počela pisati za njih, a roman o šegrtu čitaju i njihovi praunuci."
+  }
+ },
+ {
+  "id": "quote-hr-simic-opomena",
+  "kind": "quote",
+  "title": "Čovječe, pazi",
+  "hand": "Antun Branko Šimić, 1920.",
+  "hook": "Pjesnik od dvadeset i jedne godine opominje sve nas. **Dovoljna mu je jedna rečenica bez ukrasa.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1920.",
+    "title": "Čovječe, pazi"
+   },
+   {
+    "type": "text",
+    "text": "Antun Branko Šimić objavio je za života samo jednu zbirku pjesama, *Preobraženja*. Odbacio je rimu i pravilan stih."
+   },
+   {
+    "type": "text",
+    "text": "Pjesma *Opomena* počinje:",
+    "note": "Antun Branko Šimić, *Opomena*, zbirka *Preobraženja*, 1920."
+   },
+   {
+    "type": "quote",
+    "quote": "« Čovječe pazi / da ne ideš malen / ispod zvijezda! »"
+   },
+   {
+    "type": "text",
+    "text": "Pjesnik nam se obraća izravno, kao da nas je uhvatio za rukav. ==Biti malen znači zaboraviti da smo dio svemira.=="
+   },
+   {
+    "type": "text",
+    "text": "Šimić je umro od tuberkuloze 1925., u dvadeset i sedmoj godini."
+   }
+  ],
+  "context": {
+   "date": "1920.",
+   "place": "Zagreb",
+   "work": "Opomena, zbirka Preobraženja",
+   "scene": "Rat je završio, a u Zagrebu mladi ekspresionisti pokreću časopise i svađaju se sa starijima. Šimić je zbog svojih časopisa napustio gimnaziju i živi vrlo oskudno, samo od pisanja."
+  }
+ },
+ {
+  "id": "quote-hr-tadijanovic-dugo-u-noc",
+  "kind": "quote",
+  "title": "Dugo u noć",
+  "hand": "Dragutin Tadijanović, 1931.",
+  "hook": "Zima, selo i žena koja radi dok svi spavaju. **Sin je se sjeća u nekoliko tihih stihova.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1931.",
+    "title": "Dugo u noć"
+   },
+   {
+    "type": "text",
+    "text": "Dragutin Tadijanović rođen je u selu Rastušju kod Slavonskog Broda. O majci i zavičaju pisao je cijeli život, a doživio je sto i jednu godinu."
+   },
+   {
+    "type": "text",
+    "text": "Jedna od njegovih najpoznatijih pjesama počinje:",
+    "note": "Dragutin Tadijanović, zbirka *Lirika*, 1931."
+   },
+   {
+    "type": "quote",
+    "quote": "« Dugo u noć, u zimsku bijelu noć / moja mati bijelo platno tka »"
+   },
+   {
+    "type": "text",
+    "text": "Bijela je noć i bijelo je platno. ==Ponovljena riječ spaja snijeg s majčinim rukama.=="
+   },
+   {
+    "type": "text",
+    "text": "Ritam stiha podsjeća na jednoličan rad tkalačkog stana."
+   }
+  ],
+  "context": {
+   "date": "1931.",
+   "place": "Zagreb",
+   "work": "Dugo u noć, u zimsku bijelu noć",
+   "scene": "Tadijanović je student u Zagrebu i u velikom gradu piše o onome što je ostavio kod kuće. Prva zbirka izlazi mu 1931. i odmah pokazuje glas kojem ne trebaju velike riječi."
+  }
+ },
+ {
+  "id": "quote-hr-krleza-nigdar",
+  "kind": "quote",
+  "title": "Nigdar ni tak bilo",
+  "hand": "Miroslav Krleža, 1936.",
+  "hook": "Kmetovi, glad i batine, a jedan glas sliježe ramenima. **Najpoznatija hrvatska utjeha napisana je na kajkavskom.**",
+  "cover": "",
+  "steps": [
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 1936.",
+    "title": "Nigdar ni tak bilo"
+   },
+   {
+    "type": "text",
+    "text": "U *Baladama Petrice Kerempuha* Krleža pripovijeda o stoljećima seljačke patnje, jezikom starih kajkavskih knjiga."
+   },
+   {
+    "type": "text",
+    "text": "U baladi *Khevenhiller* ponavlja se:",
+    "note": "Miroslav Krleža, *Khevenhiller*, zbirka *Balade Petrice Kerempuha*, 1936."
+   },
+   {
+    "type": "quote",
+    "quote": "« Nigdar ni tak bilo / da ni nekak bilo »"
+   },
+   {
+    "type": "text",
+    "text": "To jest: nikad nije tako bilo da nije nekako bilo. ==Utjeha i gorka šala u istoj rečenici.=="
+   },
+   {
+    "type": "text",
+    "text": "Danas je izgovaramo kad plan propadne, a život ide dalje."
+   }
+  ],
+  "context": {
+   "date": "1936.",
+   "place": "Ljubljana",
+   "work": "Khevenhiller, zbirka Balade Petrice Kerempuha",
+   "scene": "Krleža, tada najutjecajniji lijevi pisac u zemlji, uzima lik pučkog lakrdijaša i pušta ga da govori umjesto kmetova. Knjiga izlazi u Ljubljani, u godinama kad se Europa sprema za novi rat."
+  }
+ },
+ {
+  "id": "quote-hr-horacije-carpe",
+  "kind": "quote",
+  "title": "Carpe diem",
+  "hand": "Horacije, 23. pr. Kr.",
+  "hook": "Dvije riječi s majica i tetovaža. **Horacije je mislio na nešto tiše od zabave.**",
+  "cover": "lesson_p_horace",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_horace",
+    "alt": "Portret: Horacije",
+    "caption": "Horacije · Anton von Werner · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · 23. PR. KR.",
+    "title": "Carpe diem"
+   },
+   {
+    "type": "text",
+    "text": "Rim, oko 23. pr. Kr. Pjesnik Horacije objavljuje *Ode*."
+   },
+   {
+    "type": "text",
+    "text": "U jednoj se obraća mladoj ženi, Leukonoji. Ona od astrologa želi doznati koliko će još živjeti."
+   },
+   {
+    "type": "text",
+    "text": "Horacije joj savjetuje da prestane pitati: dok razgovaramo, vrijeme bježi.",
+    "note": "Horacije, *Ode*, I, 11."
+   },
+   {
+    "type": "quote",
+    "quote": "« Carpe diem, quam minimum credula postero. »",
+    "text": "Uberi dan i što manje vjeruj sutrašnjici."
+   },
+   {
+    "type": "text",
+    "text": "Glagol **carpe** znači „uberi“, kao voće ili cvijet. ==Dan je zreo i neće čekati.=="
+   },
+   {
+    "type": "text",
+    "text": "To je **metafora**: dan se ne može ubrati, ali je kratak kao plod na grani."
+   },
+   {
+    "type": "text",
+    "text": "Danas primijeti jednu sitnicu dok je još tu."
+   }
+  ],
+  "context": {
+   "date": "23. pr. Kr.",
+   "place": "Rim",
+   "work": "Ode, I, 11",
+   "audience": "Leukonoja, mlada žena",
+   "scene": "Horacije se u građanskom ratu borio na strani poraženih, a poslije je pod Augustom našao mir i imanje u sabinskim brdima. Zna koliko se brzo sudbina okrene, pa savjet daje uz vino."
+  }
+ },
+ {
+  "id": "quote-hr-delfi-spoznaj",
+  "kind": "quote",
+  "title": "Spoznaj samoga sebe",
+  "hand": "Apolonov hram u Delfima",
+  "hook": "Natpis na ulazu u najslavnije grčko proročište. **Zvuči kao savjet, a bio je i upozorenje.**",
+  "cover": "lesson_p_delphi",
+  "steps": [
+   {
+    "type": "image",
+    "asset": "lesson_p_delphi",
+    "alt": "Apolonov hram u Delfima",
+    "caption": "Apolonov hram u Delfima · CC BY-SA 3.0 · Wikimedia Commons"
+   },
+   {
+    "type": "title",
+    "kicker": "POZNATI CITAT · STARA GRČKA",
+    "title": "Spoznaj samoga sebe"
+   },
+   {
+    "type": "text",
+    "text": "Stoljećima Grci dolaze u Delfe pitati Apolonovu proročicu Pitiju za savjet prije rata, braka ili putovanja."
+   },
+   {
+    "type": "text",
+    "text": "Na ulazu u hram čitaju kratke izreke."
+   },
+   {
+    "type": "text",
+    "text": "Pripisivali su ih Sedmorici mudraca iz 6. st. pr. Kr., ali pravi autor nije poznat.",
+    "note": "Natpis na Apolonovu hramu, spominje ga i Pauzanija."
+   },
+   {
+    "type": "quote",
+    "quote": "« Γνῶθι σεαυτόν. »",
+    "text": "Spoznaj samoga sebe."
+   },
+   {
+    "type": "text",
+    "text": "U Delfima je to vjerojatno značilo: ==sjeti se da si čovjek, a ne bog==."
+   },
+   {
+    "type": "text",
+    "text": "Sokrat je izreci dao novi smisao: ispitaj svoj život i vlastito neznanje."
+   },
+   {
+    "type": "text",
+    "text": "Prije nego što zatražiš savjet, zapitaj se što već znaš."
+   }
+  ],
+  "context": {
+   "place": "Apolonov hram, Delfi",
+   "work": "Natpis na ulazu u hram",
+   "audience": "Hodočasnici koji dolaze u proročište",
+   "scene": "Gradovi i kraljevi šalju ovamo izaslanike s darovima i jednim pitanjem za boga. Prije odgovora svatko mora proći pokraj dviju riječi koje pitanje vraćaju njemu samome."
+  }
  }
 ]
