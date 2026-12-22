@@ -93,12 +93,6 @@ fun FitColumn(modifier: Modifier = Modifier, content: @Composable ColumnScope.()
     }
 }
 
-/** The small arrow at the foot of a question page: there is more below. */
-@Composable
-fun MoreBelow(color: Color, modifier: Modifier = Modifier) {
-    Icon(Icons.Filled.KeyboardArrowDown, null, tint = color.copy(alpha = 0.45f), modifier = modifier.size(34.dp))
-}
-
 /**
  * The sign that more waits below: a chevron that bobs, and while the member
  * is new to the feed, a line that says so. Always the same height, so the

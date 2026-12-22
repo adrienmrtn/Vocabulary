@@ -6,11 +6,11 @@ import android.speech.tts.TextToSpeech
 import android.view.HapticFeedbackConstants
 import android.view.View
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
@@ -131,6 +131,9 @@ val TextUnitZero: TextUnit = 0.sp
 
 /** The word-feed themes of `LibraryScreens.swift`. */
 data class AppTheme(val name: String, val ground: Color, val text: Color) {
+    /** The white theme, the default: the brand's blues stand on it. */
+    val isPlain: Boolean get() = name == "White"
+
     companion object {
         val all = listOf(
             AppTheme("White", Color.White, Color(0xFF2D2C2B)),

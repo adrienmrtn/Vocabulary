@@ -327,11 +327,11 @@ private fun IntroBlock(step: LessonStep) {
     }
 }
 
-/** A bar in the brand's blue down the leading side of a card, drawn so it takes the height of what the card holds. */
-fun Modifier.leadingBar(inset: Dp): Modifier = drawBehind {
+/** A bar down the leading side of a card, drawn so it takes the height of what the card holds. */
+fun Modifier.leadingBar(inset: Dp, color: Color = Palette.brandBlue): Modifier = drawBehind {
     val wide = 4.dp.toPx()
     val x = if (layoutDirection == LayoutDirection.Rtl) size.width - wide else 0f
-    drawRoundRect(Palette.brandBlue, Offset(x, inset.toPx()), Size(wide, size.height - 2 * inset.toPx()), CornerRadius(wide / 2))
+    drawRoundRect(color, Offset(x, inset.toPx()), Size(wide, size.height - 2 * inset.toPx()), CornerRadius(wide / 2))
 }
 
 /**

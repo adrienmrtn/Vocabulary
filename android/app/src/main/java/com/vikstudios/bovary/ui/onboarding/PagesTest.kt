@@ -59,6 +59,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -189,8 +190,8 @@ internal fun WordTestPage(next: () -> Unit) {
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            AnswerButton("I don't know", filled = false, Modifier.weight(1f)) { answer(false) }
-            AnswerButton("I know it", filled = true, Modifier.weight(1f)) { answer(true) }
+            AnswerButton("I don't know", filled = false, Modifier.weight(1f).testTag("test_unknown")) { answer(false) }
+            AnswerButton("I know it", filled = true, Modifier.weight(1f).testTag("test_known")) { answer(true) }
         }
     }
 }

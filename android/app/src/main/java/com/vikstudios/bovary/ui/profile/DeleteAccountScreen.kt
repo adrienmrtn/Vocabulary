@@ -84,7 +84,7 @@ fun DeleteAccountScreen() {
         Text(tr(if (account) "Deleting your account erases your account, your words, collections, history and progress, on this device and on our servers. It cannot be undone."
             else "You are not signed in, so there is no account to delete. You can still erase your words, history and progress, on this device and on our servers."),
             style = sans(16), color = Palette.muted)
-        // Erasing an account does not cancel what Google Play charges: the way there is one tap away.
+        Text(tr("An active subscription is not cancelled by this: manage it in Google Play."), style = sans(14), color = Palette.muted)
         Group(null) {
             SettingsRow(Icons.Filled.CreditCard, "Manage subscription", RowEnd.LINK) { context.open(Subscriptions.manageUrl(context.packageName)) }
         }

@@ -73,7 +73,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
@@ -148,13 +147,10 @@ fun MainTabs() {
     BackHandler(enabled = Nav.sheets.isNotEmpty() || stack.isNotEmpty()) { Nav.back() }
     val activity = androidx.compose.ui.platform.LocalContext.current.findActivity()
     LaunchedEffect(Unit) { activity?.let { ReviewPrompt.maybeAsk(it) } }
-    // The word feed is drawn on its theme's colour, often a dark one: the
-    // system bars' icons turn light over it, dark everywhere else.
     val feedRoot = tab == 0 && stack.isEmpty()
-    val darkGround = feedRoot && AppTheme.at(Settings.theme.value).ground.luminance() < 0.5f
-    // A lesson's picture runs under the status bar alone, until a sheet covers it.
-    val underPicture = feedRoot && FeedBars.darkOnTop && Nav.sheets.isEmpty()
-    SystemBarIcons(darkContent = !darkGround && !underPicture, darkNavigation = !darkGround || underPicture)
+    // The feed's pictures run under the status bar, until a sheet covers them: its icons turn
+    // light over a dark one. The navigation bar stands on the white tab bar.
+    SystemBarIcons(darkContent = !(feedRoot && FeedBars.darkOnTop && Nav.sheets.isEmpty()))
     val whole = stack.lastOrNull() is Screen.Game || !TabBarState.visible
 
     // What follows the app coming and going: the week's league, the medals, the friends' green dot.
@@ -366,10 +362,12 @@ fun ScreenFrame(
     title: String,
     modifier: Modifier = Modifier,
     showBack: Boolean = true,
+    /** As tall as its content, for a sheet that is (`Sheet.compact`). */
+    compact: Boolean = false,
     actions: @Composable RowScope.() -> Unit = {},
     content: @Composable BoxScope.() -> Unit,
 ) {
-    Column(modifier.fillMaxSize().background(Palette.cream)) {
+    Column(modifier.then(if (compact) Modifier.fillMaxWidth() else Modifier.fillMaxSize()).background(Palette.cream)) {
         Row(Modifier.fillMaxWidth().statusBarsPaddingIfRoot().heightIn(min = 64.dp)
             .padding(start = if (showBack) 4.dp else 20.dp, end = 8.dp),
             verticalAlignment = Alignment.CenterVertically) {
@@ -385,7 +383,7 @@ fun ScreenFrame(
                 modifier = Modifier.weight(1f).padding(vertical = 8.dp).semantics { heading() })
             Row(horizontalArrangement = Arrangement.End, verticalAlignment = Alignment.CenterVertically, content = actions)
         }
-        Box(Modifier.weight(1f).fillMaxWidth(), content = content)
+        Box(Modifier.weight(1f, fill = !compact).fillMaxWidth(), content = content)
     }
 }
 

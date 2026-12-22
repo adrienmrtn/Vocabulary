@@ -1,4 +1,5 @@
-# Practice: the page from top to bottom, then the first question of a level, which is never the board.
+# Practice: the page from top to bottom, then the first question of a level,
+# which is never the board; then the Duels tab.
 appId: com.vikstudios.bovary
 ---
 - launchApp
@@ -42,3 +43,12 @@ appId: com.vikstudios.bovary
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 04_06_practice_again
+# Duels: their home, or the way to an account when the silent one could not be
+# made. No game is started here: it would play on the real server.
+- tapOn: "Duels"
+- waitForAnimationToEnd:
+    timeout: 8000
+- runFlow: common/anr.yaml
+- takeScreenshot: 04_07_duels
+- scroll
+- takeScreenshot: 04_08_duels_bottom

@@ -1,23 +1,34 @@
 package com.vikstudios.bovary.ui.feed
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.WorkspacePremium
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -35,6 +46,8 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.card
+import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.softShadow
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
@@ -79,7 +92,7 @@ internal fun FeedGatePage(theme: AppTheme) {
             textAlign = TextAlign.Center, modifier = Modifier.padding(top = 22.dp).semantics { heading() })
         Text(tr("You have read today's %@ free cards.", FreeAllowance.PAGES_PER_DAY.localized()), style = sans(17),
             color = theme.text.copy(alpha = 0.7f), textAlign = TextAlign.Center, modifier = Modifier.padding(top = 12.dp))
-        FeedPill("Unlock Bovary", theme, Modifier.padding(top = 28.dp), leading = Icons.Filled.WorkspacePremium) {
+        GatePill(theme, Modifier.padding(top = 28.dp)) {
             Analytics.track("gate_unlock_tapped", mapOf("gate" to "feed"))
             Nav.present(Sheet.Offer(discountFirst = true, source = "home_crown"))
         }
@@ -100,4 +113,18 @@ private fun MidnightCountdown(format: String, color: Color, modifier: Modifier) 
     }
     Text(tr(format, left), style = sans(15, FontWeight.SemiBold).copy(fontFeatureSettings = "tnum"), color = color,
         textAlign = TextAlign.Center, modifier = modifier)
+}
+
+/** The way to the offer, in the colours of the feed's theme. */
+@Composable
+private fun GatePill(theme: AppTheme, modifier: Modifier, onClick: () -> Unit) {
+    val ink = if (theme.isPlain) Color.White else theme.ground
+    Row(modifier.heightIn(min = 56.dp).softShadow(8.dp, CircleShape, 0.25f).clip(CircleShape)
+        .background(if (theme.isPlain) Palette.brandBlue else theme.text).semantics { role = Role.Button }
+        .pressable(haptic = true, onClick = onClick).padding(horizontal = 30.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Icon(Icons.Filled.WorkspacePremium, null, tint = ink, modifier = Modifier.size(20.dp))
+        Text(tr("Unlock Bovary"), style = sans(18, FontWeight.SemiBold), color = ink, maxLines = 2, textAlign = TextAlign.Center,
+            modifier = Modifier.weight(1f, fill = false))
+    }
 }

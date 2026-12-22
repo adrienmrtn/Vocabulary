@@ -9,8 +9,8 @@ appId: com.vikstudios.bovary
 - tapOn: "Profile"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
-    visible: "Customize the app"
-    timeout: 5000
+    visible: "Settings"
+    timeout: 10000
 - tapOn: "Settings"
 - waitForAnimationToEnd
 - scrollUntilVisible:
@@ -46,13 +46,18 @@ appId: com.vikstudios.bovary
 - runFlow: common/anr.yaml
 - takeScreenshot: 06_03_favorites_empty
 - back
+- waitForAnimationToEnd
 - tapOn: "Collections"
 - waitForAnimationToEnd
 - assertNotVisible: "Weekend"
 - runFlow: common/anr.yaml
 - takeScreenshot: 06_04_collections_empty
 - back
-- tapOn: "Stats"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Statistics"
+    direction: DOWN
+- tapOn: "Statistics"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 06_05_stats_empty

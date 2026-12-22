@@ -4,8 +4,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
@@ -170,8 +170,9 @@ fun CollectionScreen(id: String) {
 @Composable
 fun SaveToCollectionSheet(lemma: String) {
     var asking by remember { mutableStateOf(false) }
-    ScreenFrame("Add to a collection", showBack = false, actions = { ToolbarButton("Done") { Nav.dismiss() } }) {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
+    // As tall as its rows, no more: a long list scrolls. (22 dp more for the handle above.)
+    ScreenFrame("Add to a collection", Modifier.heightIn(max = 458.dp), showBack = false, compact = true, actions = { ToolbarButton("Done") { Nav.dismiss() } }) {
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)) {
             UserStore.state.collections.forEach { collection ->
                 val on = UserStore.isSaved(lemma, collection.id)

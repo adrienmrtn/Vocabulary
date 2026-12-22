@@ -86,8 +86,8 @@ object LessonPictures {
     /** The drawable shipped with the app under this name, if any. */
     fun resource(name: String): Int? = if (safe(name)) Images.find(name) else null
 
-    /** A drawing of Bovary's kit (a scene, an object, Emma), shown whole on a soft ground. */
-    fun isKitArt(name: String): Boolean = name.startsWith("scene_") || name.startsWith("obj_") || name.startsWith("mascot_")
+    /** A drawing of Bovary's kit (a scene, a topic, an object, Emma), shown whole on a soft ground. */
+    fun isKitArt(name: String): Boolean = listOf("scene_", "iso_", "obj_", "mascot_").any { name.startsWith(it) }
 
     /** The picture is on the device: shipped, in memory, or already fetched. */
     fun has(context: Context, name: String): Boolean =

@@ -38,7 +38,7 @@ Every placeholder (`Placeholder("...")`) has its final name, parameters and rout
 - `Modifier.card()`, `.pressable { }`, `.rise(delay)`, `.pop(delay)`, `.reveal(shown)`, `.skyBackdrop()`, `.softShadow(...)`.
 - `PrimaryButton(key) { }`, `ChoicePill`, `LinkRow`, `ImageRow`, `LockBadge()`, `SectionTitle(key)`, `CardLabel(key)`, `WordRow(word)`, `ListScreen`, `NameDialog`, `ConfirmDialog`, `WithMenu`.
 - `FitText(text, style, color, maxLines)` shrinks to fit. `FitImage(name, modifier)` / `FillImage(name)` take any iOS picture by its name (`Images.find(name)` is null when absent).
-- `FeedArt.art(word)`, `FeedArt.tint(word)`, `FeedArtTile(art)`, `BovaryNote(text, pose)`, `BovaryLines`, `MedalBadge(medal, size, locked)`, `FlameView(day)`, `WeekRow(items)`.
+- `FeedArt.art(word)`, `MedalBadge(medal, size, locked)`, `FlameView(day)`, `WeekRow(items)`.
 - `ConfettiOnce()` over the page; `reducedMotion` before any loop or travel.
 - Duels: `ui/duels/kit` (`DS`, `dsCard()`, `dsOptionCard(state)`, `DSPrimaryButton`, `DSSecondaryButton`, `RoundIconButton`, `DuelAvatar`, `DuelTrophyCount`, `DuelLeagueBackdrop`, `DuelProgressBar`, `DSCountUp`, `DuelHaptics`, `duelColor(hex)`).
 - `Haptics.tap/page/select/success/heavy/error()`.

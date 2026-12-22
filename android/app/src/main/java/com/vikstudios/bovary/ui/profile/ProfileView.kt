@@ -85,7 +85,7 @@ fun ProfileView() {
         Column(Modifier.rise(0.16).fillMaxWidth().card()) {
             ProfileRow("bonus_trophy", "Statistics", detail = "XP, lessons, time spent and your week") { Nav.push(Screen.Statistics) }
             RowLine()
-            ProfileRow("iso_themes", "Customize the app") { Nav.push(Screen.Customize) }
+            ProfileRow("iso_themes", "Customize the app", detail = "Themes, reminders, voices, icon") { Nav.push(Screen.Customize) }
         }
     }
 }

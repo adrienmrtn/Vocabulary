@@ -17,6 +17,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.CalendarMonth
+import androidx.compose.material.icons.filled.Group
 import androidx.compose.material.icons.filled.Place
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -37,6 +38,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.vikstudios.bovary.data.Glossary
 import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.data.LessonContext
 import com.vikstudios.bovary.data.SpeechText
@@ -47,8 +49,8 @@ import com.vikstudios.bovary.data.trCapitals
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.Divider
 import com.vikstudios.bovary.ui.components.FitImage
+import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.hand
-import androidx.compose.material.icons.filled.Group
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import com.vikstudios.bovary.ui.tracked
@@ -89,7 +91,7 @@ internal fun LessonContextCard(context: LessonContext, kind: String) {
         }
         context.scene?.let {
             if (facts.isNotEmpty()) Divider()
-            Text(it, style = sans(16).copy(lineHeight = 24.sp), color = Palette.ink)
+            Text(remember(it) { Glossary.link(it) }, style = sans(16).copy(lineHeight = 24.sp), color = Palette.ink)
         }
     }
 }

@@ -37,6 +37,7 @@ import com.vikstudios.bovary.data.Lesson
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.lessons.LessonPictures
+import com.vikstudios.bovary.ui.lessons.coverArt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -80,11 +81,11 @@ private object LessonThumbs {
 /** The cover of a lesson in a list: its picture, a drawing of the kit, or the blue ground of a lesson without a picture. */
 @Composable
 internal fun LessonThumb(lesson: Lesson) {
-    val name = lesson.cover
+    val name = lesson.coverArt
     Box(Modifier.size(side).clip(RoundedCornerShape(16.dp)).clearAndSetSemantics { }) {
         when {
             name.isEmpty() -> TypeThumb(lesson)
-            listOf("scene_", "obj_", "mascot_").any { name.startsWith(it) } ->
+            LessonPictures.isKitArt(name) ->
                 FitImage(name, Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Palette.blueTint, Palette.mint)))
                     .padding(8.dp))
             else -> PictureThumb(name)

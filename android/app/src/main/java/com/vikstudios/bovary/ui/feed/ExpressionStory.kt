@@ -75,9 +75,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.ExpressionProgress
 import com.vikstudios.bovary.data.Glossary
 import com.vikstudios.bovary.data.Idiom
+import com.vikstudios.bovary.data.League
 import com.vikstudios.bovary.data.Quotes
 import com.vikstudios.bovary.data.capitals
 import com.vikstudios.bovary.data.tr
@@ -103,13 +105,14 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 
 /**
- * The story of an expression, told one chapter at a time: each tap brings
- * the next, the bar on top fills, and a question closes it.
+ * The story of an expression: first a guess at what it means, then the story,
+ * told one chapter at a time. Each tap brings the next, the bar on top fills, and a question closes it.
  * (`ExpressionStoryView` on iOS.)
  */
 @Composable
 fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
-    var chaptersShown by rememberSaveable(item.id) { mutableIntStateOf(1) }
+    // None at first: the member guesses the meaning before the story begins.
+    var chaptersShown by rememberSaveable(item.id) { mutableIntStateOf(0) }
     var picked by rememberSaveable(item.id) { mutableStateOf<Int?>(null) }
     val allShown = chaptersShown >= item.story.size
     // The chapters, then the question: what the bar on top counts.
@@ -123,7 +126,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
     DisposableEffect(item.id) {
         val opened = System.currentTimeMillis()
         Analytics.track("expression_story_opened", mapOf("id" to item.id, "level" to item.level))
-        if (item.story.size <= 1) ExpressionProgress.markRead(item.id)
+        if (item.story.isEmpty()) ExpressionProgress.markRead(item.id)
         onDispose {
             Analytics.track("expression_story_closed", mapOf("id" to item.id, "chapters" to shownNow,
                 "seconds" to ((System.currentTimeMillis() - opened) / 1000).toInt()))
@@ -131,7 +134,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
     }
     // A new chapter comes to the top of the page.
     LaunchedEffect(chaptersShown) {
-        if (chaptersShown <= 1) return@LaunchedEffect
+        if (chaptersShown == 0) return@LaunchedEffect
         delay(150)
         tops[chaptersShown - 1]?.let { scroll.animateScrollTo((chaptersTop + it).toInt(), tween(500)) }
     }
@@ -144,7 +147,8 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(18.dp),
         ) {
             Hero(item)
-            Column(Modifier.onGloballyPositioned { chaptersTop = it.positionInParent().y },
+            Guess(item)
+            if (chaptersShown > 0) Column(Modifier.onGloballyPositioned { chaptersTop = it.positionInParent().y },
                 verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 item.story.take(chaptersShown).forEachIndexed { index, chapter ->
                     ChapterCard(index + 1, chapter,
@@ -154,7 +158,8 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
             if (allShown) {
                 After(item, picked, Modifier.rise(), onPick = { picked = it }, onClose = onClose)
             } else {
-                PrimaryButton("Continue the story", Modifier.padding(top = 4.dp), haptic = false) {
+                PrimaryButton(if (chaptersShown == 0) "Read the story" else "Continue the story",
+                    Modifier.padding(top = 4.dp).testTag("story_next"), haptic = false) {
                     Haptics.page()
                     chaptersShown += 1
                     if (chaptersShown >= item.story.size) {
@@ -222,6 +227,33 @@ private fun Hero(item: Idiom) {
         if (item.hook.isNotEmpty()) {
             Text(item.hook, style = serif(20, bold = false).copy(lineHeight = 27.sp).readingItalic(),
                 color = Palette.ink.copy(alpha = 0.75f))
+        }
+    }
+}
+
+/** "What do you think it means?": three meanings to choose from, before the story tells the right one. */
+@Composable
+private fun Guess(item: Idiom) {
+    val (options, answer) = remember(item.id) { ExpressionCatalog.choices(item) }
+    var picked by rememberSaveable(item.id) { mutableStateOf<Int?>(null) }
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(tr("What do you think it means?"), style = sans(18, FontWeight.SemiBold), color = Palette.ink)
+        Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+            options.forEachIndexed { index, option ->
+                AnswerRow(
+                    option, revealed = picked != null, isAnswer = index == answer, isPicked = index == picked,
+                    ink = Palette.ink, idleFill = Color.White, idleStroke = Palette.line,
+                    style = sans(16, FontWeight.Medium), modifier = Modifier.testTag("expression_answer"),
+                ) {
+                    if (picked == null) {
+                        val right = index == answer
+                        if (right) Haptics.success() else Haptics.error()
+                        picked = index
+                        if (right) League.add(5)
+                        Analytics.track("expression_guessed", mapOf("id" to item.id, "right" to right))
+                    }
+                }
+            }
         }
     }
 }

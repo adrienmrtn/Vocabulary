@@ -1,0 +1,11 @@
+# Waits for the page that shows ${TEXT}, lets it settle and keeps its picture as ${SHOT}.
+appId: com.vikstudios.bovary
+---
+- runFlow:
+    file: wait_for.yaml
+    env:
+      TEXT: ${TEXT}
+- waitForAnimationToEnd:
+    timeout: 5000
+- runFlow: anr.yaml
+- takeScreenshot: ${SHOT}

@@ -98,7 +98,7 @@ sealed interface Sheet {
         }
 
     /** As tall as what it shows, as a `.medium` sheet on iOS. */
-    val compact: Boolean get() = this == GoalPicker
+    val compact: Boolean get() = this == GoalPicker || this is SaveToCollection
 }
 
 /**

@@ -1,0 +1,13 @@
+# A page with one button: its picture as ${SHOT}, then ${BUTTON} until ${TEXT} is gone.
+appId: com.vikstudios.bovary
+---
+- runFlow:
+    file: see.yaml
+    env:
+      TEXT: ${TEXT}
+      SHOT: ${SHOT}
+- runFlow:
+    file: tap_until_gone.yaml
+    env:
+      PAGE: ${TEXT}
+      BUTTON: ${BUTTON}

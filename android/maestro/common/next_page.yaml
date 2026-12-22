@@ -1,0 +1,11 @@
+# Turns one page of the feed. The swipe covers more than half the page, so the
+# feed turns whatever speed the emulator gives it.
+appId: com.vikstudios.bovary
+---
+- swipe:
+    start: "50%, 82%"
+    end: "50%, 12%"
+    duration: 300
+- waitForAnimationToEnd:
+    timeout: 4000
+- runFlow: anr.yaml

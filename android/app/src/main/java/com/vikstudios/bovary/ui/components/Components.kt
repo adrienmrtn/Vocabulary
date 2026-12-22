@@ -391,7 +391,7 @@ fun Modifier.skyBackdrop(): Modifier = drawBehind {
     val w = size.width
     val h = size.height
     // Mirrored with the text in a right-to-left language, so the streak stays clear of the date.
-    scale(if (layoutDirection == LayoutDirection.Rtl) -1f else 1f, 1f) { clipPath(arcBottom(size, 30.dp.toPx(), 10.dp.toPx())) {
+    scale(if (layoutDirection == LayoutDirection.Rtl) -1f else 1f, 1f) { clipPath(arcBottom(size, 30.dp.toPx())) {
         drawRect(Palette.skyBlue)
         drawRoundRect(Palette.skyLight, Offset(w - 135.dp.toPx(), 13.dp.toPx()), Size(70.dp.toPx(), 26.dp.toPx()),
             CornerRadius(13.dp.toPx()))
@@ -402,9 +402,9 @@ fun Modifier.skyBackdrop(): Modifier = drawBehind {
 }
 
 /** A rectangle whose bottom edge curves up in the middle (`ArcBottom` on iOS). */
-fun arcBottom(size: Size, rise: Float, drop: Float): Path = Path().apply {
+fun arcBottom(size: Size, rise: Float): Path = Path().apply {
     lineTo(size.width, 0f)
-    lineTo(size.width, size.height - drop)
+    lineTo(size.width, size.height)
     quadraticTo(size.width / 2, size.height - rise * 1.6f, 0f, size.height)
     close()
 }

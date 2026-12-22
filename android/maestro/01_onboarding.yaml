@@ -1,6 +1,7 @@
-# The whole onboarding of 1.0.2, page by page, from a fresh install to the
-# main tabs (the flow of OnboardingStep.flow). Maestro brings the launcher to
-# the front between flows, so every flow launches the app itself.
+# The whole onboarding, page by page, from a fresh install to the main tabs
+# (the flow of OnboardingStep.flow), with a picture of every page. Maestro
+# brings the launcher to the front between flows, so every flow launches the
+# app itself.
 appId: com.vikstudios.bovary
 ---
 # Once more if the emulator drops the connection while the app's data is cleared.
@@ -18,179 +19,341 @@ appId: com.vikstudios.bovary
       TEXT: "Get started"
 # "Log in" opens the sign-in sheet; the system back closes it.
 - tapOn: "Log in"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "Welcome back"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_00_login
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: "Welcome back"
+      SHOT: "01_00_login"
 - back
-- extendedWaitUntil:
-    visible: "Get started"
-    timeout: 10000
-- waitForAnimationToEnd
-- tapOn: "Get started"
-# Language: the emulator is in English, English stays chosen.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Which language do you want to enrich\\?.*"
-    timeout: 10000
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_01_language
-# Another language rebuilds every screen: the onboarding must stay on this page.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: "Get started"
+      SHOT: "01_01_welcome"
+      BUTTON: "Get started"
+# Language: another one rebuilds every screen, and the onboarding must stay on this page.
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Which language do you want to enrich\\?.*"
+      SHOT: "01_02_language"
 - tapOn: "Français"
-- extendedWaitUntil:
-    visible: ".*Quelle langue veux-tu enrichir.*"
-    timeout: 10000
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Quelle langue veux-tu enrichir.*"
+      SHOT: "01_02b_language_fr"
 - assertNotVisible: "Get started"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_01b_language_fr
 - tapOn: "English"
-- extendedWaitUntil:
-    visible: ".*Which language do you want to enrich\\?.*"
-    timeout: 10000
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*You've come to the right place\\..*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_02_right_place
-- tapOn: "Continue"
-# Age
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*How old are you\\?.*"
-    timeout: 10000
-- tapOn: "25 to 34"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_03_age
-# The system back goes to the previous page, and the answer is still there on return.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Which language do you want to enrich\\?.*"
+      SHOT: "01_02c_language_en"
+      BUTTON: "Continue"
+# Bovary introduces herself, one line per page.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Hi, I'm Bovary!.*"
+      SHOT: "01_03_hello_1"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*I'm the heroine of one of the great novels.*"
+      SHOT: "01_04_hello_2"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*And every day, I'll help you discover.*"
+      SHOT: "01_05_hello_3"
+      BUTTON: "Hi Bovary!"
+# What the app is for.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Discover the secrets of your language every day.*"
+      SHOT: "01_06_secrets"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Bovary is all the richness of your language, in your pocket.*"
+      SHOT: "01_07_pocket"
+      BUTTON: "Continue"
+# The quotations on black: one per tap, anywhere on the page.
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Here's why we created Bovary.*"
+      SHOT: "01_08_why"
+- repeat:
+    times: 14
+    while:
+      notVisible: "Relive the speeches that changed history"
+    commands:
+      - runFlow: common/anr.yaml
+      - takeScreenshot: 01_08b_why_last
+      - tapOn:
+          point: "50%, 70%"
+      - waitForAnimationToEnd:
+          timeout: 2500
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Relive the speeches that changed history.*"
+      SHOT: "01_09_speeches"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Famous quotes, finally explained.*"
+      SHOT: "01_10_quotations"
+      BUTTON: "Continue"
+# The questions.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*I'm going to ask you a few questions.*"
+      SHOT: "01_11_questions"
+      BUTTON: "Let's go"
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*How old are you\\?.*"
+      SHOT: "01_12_age"
+# The system back goes to the page before; the way forward finds the question again.
 - back
-- extendedWaitUntil:
-    visible: ".*You've come to the right place\\..*"
-    timeout: 10000
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_03b_back_to_right_place
-- tapOn: "Continue"
-- extendedWaitUntil:
-    visible: ".*How old are you\\?.*"
-    timeout: 10000
-- tapOn: "Continue"
-# Gender
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Which option represents you best\\?.*"
-    timeout: 10000
-- tapOn: "Prefer not to say"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_04_gender
-- tapOn: "Continue"
-# Where the member heard of Bovary
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*How did you hear about Bovary\\?.*"
-    timeout: 10000
-- tapOn: ".*A friend or family member.*"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_04b_source
-- tapOn: "Continue"
-# Name
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*What do you want to be called\\?.*"
-    timeout: 10000
-- waitForAnimationToEnd
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*I'm going to ask you a few questions.*"
+      SHOT: "01_12b_back"
+      BUTTON: "Let's go"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*How old are you\\?.*"
+      ANSWER: "25 to 34"
+      SHOT: "01_13_age_ticked"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*Which of these describes you best\\?.*"
+      ANSWER: "Prefer not to say"
+      SHOT: "01_14_gender"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*How did you hear about Bovary\\?.*"
+      ANSWER: "A friend or family member"
+      SHOT: "01_15_source"
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: ".*What do you want to be called\\?.*"
+- waitForAnimationToEnd:
+    timeout: 5000
+# The field has the focus already.
 - tapOn: "Your name"
 - inputText: "Max"
 - runFlow: common/anr.yaml
-- takeScreenshot: 01_05_name
-- tapOn: "Continue"
-# Hello: Bovary greets the member by name.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Delighted, Max\\..*"
-    timeout: 10000
-- assertVisible: ".*I'm Bovary\\..*"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_06_hello
-- tapOn: "Let's get acquainted"
-# Weekly goal
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*How many words do you want to learn per week\\?.*"
-    timeout: 10000
-- tapOn: "More words"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_07_weekly
-- tapOn: "Continue"
-# A year
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*With me, in a year.*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_08_year
-- tapOn: "Continue"
-# Daily cards: as many as the featured word has.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Here is your word of the day\\..*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_09_daily_1
-- tapOn: "And that's not all"
-- repeat:
-    times: 4
-    while:
-      notVisible: "All that, every day\\?"
-    commands:
-      - waitForAnimationToEnd
-      - takeScreenshot: 01_09_daily_more
-      - tapOn: "What else\\?"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_09_daily_last
-- tapOn: "All that, every day\\?"
-# Streak: plays itself; the button only works once it is over.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Create a consistent daily learning routine.*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_10_streak
+- takeScreenshot: 01_16_name
 - runFlow:
     file: common/tap_until_gone.yaml
     env:
-      PAGE: ".*Create a consistent daily learning routine.*"
+      PAGE: ".*What do you want to be called\\?.*"
       BUTTON: "Continue"
-# Habit
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*What would help you keep it up\\?.*"
-    timeout: 10000
-- tapOn: "Tracking my progress"
-- tapOn: "Getting regular reminders"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_11_habit
-- tapOn: "Continue"
-# Notifications: one page, the system's request, allowed.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Get words throughout the day.*"
-    timeout: 10000
-- assertVisible: "Not now"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_12_notifications
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*How would you rate your vocabulary\\?.*"
+      ANSWER: "Intermediate.*"
+      SHOT: "01_17_level"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*How often do you meet words you don't know\\?.*"
+      ANSWER: "Occasionally.*"
+      SHOT: "01_18_encounter"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*Which sounds most like you\\?.*"
+      ANSWER: "Get by but want to improve.*"
+      SHOT: "01_19_describe"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*When do you most miss the right word\\?.*"
+      ANSWER: "When writing"
+      SHOT: "01_20_weakest"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*never search for your words again.*"
+      SHOT: "01_21_help"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*With Bovary, you can also read books without ever reaching.*"
+      SHOT: "01_22_dictionary"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*What would you like to explore\\?.*"
+      ANSWER: "Literature"
+      SHOT: "01_23_topics"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*What drives your curiosity\\?.*"
+      ANSWER: "I'm a lifelong learner"
+      SHOT: "01_24_curiosity"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*How many books do you read a year\\?.*"
+      SHOT: "01_25_books"
+      BUTTON: "Continue"
+# The word test: ten words known, five not.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Now, let's see where you stand in vocabulary..*"
+      SHOT: "01_26_test_1"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Fifteen words. Just tell me.*"
+      SHOT: "01_27_test_2"
+      BUTTON: "Start the test"
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Do you know this word\\?.*"
+      SHOT: "01_28_test_card"
+- repeat:
+    times: 10
+    commands:
+      - runFlow: common/anr.yaml
+      - tapOn:
+          id: "test_known"
+          retryTapIfNoChange: false
+- takeScreenshot: 01_28b_test_middle
+- repeat:
+    times: 10
+    while:
+      visible: "Do you know this word\\?"
+    commands:
+      - runFlow: common/anr.yaml
+      - tapOn:
+          id: "test_unknown"
+          optional: true
+          retryTapIfNoChange: false
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Bravo, Max!.*"
+      SHOT: "01_29_test_score"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*You're in the top .* of Bovary readers.*"
+      SHOT: "01_30_ranking"
+      BUTTON: "Continue"
+# The two lessons to try.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: "Let's see how .* one of my lessons.*|You knew every word!.*"
+      SHOT: "01_31_lesson_intro"
+      BUTTON: "Show me"
+- runFlow:
+    file: common/demo_lesson.yaml
+    env:
+      TEXT: ".*Your first lesson.*"
+      BRAVO: ".*One more word in your pocket!.*"
+      SHOT: "01_32_lesson"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*I also teach you the meaning of the expressions.*"
+      SHOT: "01_33_expressions_1"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Ones you've surely heard.*"
+      SHOT: "01_34_expressions_2"
+      BUTTON: "Show me"
+- runFlow:
+    file: common/demo_lesson.yaml
+    env:
+      TEXT: ".*Your first expression.*"
+      BRAVO: ".*One more expression in your pocket!.*"
+      SHOT: "01_35_expression"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*You can also challenge your friends.*"
+      SHOT: "01_36_friends"
+      BUTTON: "Continue"
+# The program.
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*That's how you'll learn from now on..*"
+      SHOT: "01_37_program_1"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*Before we finish, let's build your program..*"
+      SHOT: "01_38_program_2"
+      BUTTON: "Build my program"
+- runFlow:
+    file: common/wait_for.yaml
+    env:
+      TEXT: ".*How many words do you want to learn per week\\?.*"
+- tapOn: "More words"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*How many words do you want to learn per week\\?.*"
+      SHOT: "01_39_weekly"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*With me, in a year.*"
+      SHOT: "01_40_year"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*your learning starts today.*"
+      SHOT: "01_41_streak"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/question.yaml
+    env:
+      TEXT: ".*What would help you stick with it\\?.*"
+      ANSWER: "Tracking my progress"
+      SHOT: "01_42_habit"
+# Notifications: one page, then the system's request, allowed.
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Get words throughout the day.*"
+      SHOT: "01_43_notifications"
 - tapOn: "Allow and Save|Continue"
-- runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible:
       id: "com.android.permissioncontroller:id/permission_allow_button"
@@ -201,299 +364,96 @@ appId: com.vikstudios.bovary
       visible:
         id: "com.android.permissioncontroller:id/permission_allow_button"
     commands:
-      - takeScreenshot: 01_13_permission
+      - takeScreenshot: 01_43b_permission
       - tapOn:
           id: "com.android.permissioncontroller:id/permission_allow_button"
-# Theme
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Which theme would you like to start with\\?.*"
-    timeout: 10000
-- tapOn: "Night"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_14_theme
-- tapOn: "Continue"
-# Shelves
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Let's fill your shelves\\..*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_15_shelves
-- tapOn: "Continue"
-# Questions
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Which topics are you interested in\\?.*"
-    timeout: 10000
-- tapOn: "Literature"
-- tapOn: "Nature"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_16_topics
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*What drives your curiosity\\?.*"
-    timeout: 10000
-- tapOn: "I'm a lifelong learner"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_17_curiosity
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*What's your vocabulary level\\?.*"
-    timeout: 10000
-- tapOn: "Intermediate.*"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_18_level
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Do you often encounter words you don't know\\?.*"
-    timeout: 10000
-- tapOn: "Occasionally.*"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_19_encounter
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*How would you describe your vocabulary\\?.*"
-    timeout: 10000
-- tapOn: "Get by but want to improve.*"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_20_describe
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Where does your vocabulary feel weakest\\?.*"
-    timeout: 10000
-- tapOn: "When writing"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_21_weakest
-- tapOn: "Continue"
-# The word test
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Let's see where you stand\\..*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_22_test_intro
-- tapOn: "Let's go"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "(?i).*round 1 of 3.*"
-    timeout: 10000
-- assertVisible: ".*Tick the words you know\\..*"
-- tapOn: "Genuine"
-- tapOn: "Whisper"
-- tapOn: "Borrow"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_23_test_1
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "(?i).*round 2 of 3.*"
-    timeout: 10000
-- tapOn: "Morose"
-- tapOn: "Impeccable"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_24_test_2
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "(?i).*round 3 of 3.*"
-    timeout: 10000
-- tapOn: "None of these"
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_25_test_3
-- tapOn: "Continue"
-# Loading, then the profile
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Your profile is ready.*"
-    timeout: 20000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_26_loading
-- tapOn: "See my profile"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Bravo, Max!.*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_27_profile
+# The rating is asked here where there is Google Play; this emulator has none.
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Bovary was made by language lovers, for language lovers..*"
+      SHOT: "01_44_made_by"
+- runFlow:
+    file: common/tap_until_gone.yaml
+    env:
+      PAGE: ".*Bovary was made by language lovers, for language lovers..*"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: "See my program"
+      SHOT: "01_45_loading"
+      BUTTON: "See my program"
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: ".*Your program is ready, Max!.*"
+      SHOT: "01_46_profile"
 - scroll
 - runFlow: common/anr.yaml
-- takeScreenshot: 01_27b_profile_bottom
+- takeScreenshot: 01_46b_profile_bottom
 - tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*A few minutes a day change everything\\..*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_28_growth
-- tapOn: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*I can teach you the languages you're learning, too\\..*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_29_languages
-- tapOn: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*A few minutes a day change everything..*"
+      SHOT: "01_47_growth"
+      BUTTON: "Continue"
+- runFlow:
+    file: common/page.yaml
+    env:
+      TEXT: ".*I can teach you the languages you're learning, too..*"
+      SHOT: "01_48_languages"
+      BUTTON: "Continue"
 # Account: the buttons show; no account here.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "Continue without an account"
-    timeout: 10000
-- assertVisible: ".*Save your progress.*"
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: "Continue without an account"
+      SHOT: "01_49_account"
+- assertVisible: "Save your progress"
 - assertVisible: "Continue with Google"
 - assertNotVisible: "Continue with Apple"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_30_account
-- tapOn: "Continue without an account"
-# Benefits and manifesto: written word by word; a tap finishes the writing, the next one goes on.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Speak more eloquently.*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_31_benefits
 - runFlow:
     file: common/tap_until_gone.yaml
     env:
-      PAGE: ".*Speak more eloquently.*"
-      BUTTON: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*Vocabulary is the most useful thing you can learn.*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_32_manifesto_1
+      PAGE: ".*Save your progress.*"
+      BUTTON: "Continue without an account"
+# The end: thanks, the gift of the free trial, then the offer. The emulator has
+# no Google Play plans: the offer says so, and closing it brings no lower price.
 - runFlow:
-    file: common/tap_until_gone.yaml
+    file: common/page.yaml
     env:
-      PAGE: ".*Vocabulary is the most useful thing you can learn.*"
+      TEXT: ".*Thanks for all these answers.*"
+      SHOT: "01_50_thanks"
       BUTTON: "Continue"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*That's why we built Bovary.*"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_33_manifesto_2
 - runFlow:
-    file: common/tap_until_gone.yaml
+    file: common/see.yaml
     env:
-      PAGE: ".*That's why we built Bovary.*"
-      BUTTON: "Continue"
-# The trial, one step: the gift, the reminder, how it works, then the offer.
-# The emulator has no Google Play plans: the trial pages show the usual three
-# days, the offer has no price, and closing it brings no lower price.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: ".*I have a surprise for you\\..*"
-    timeout: 15000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_34_trial_gift
+      TEXT: "Open my surprise"
+      SHOT: "01_51_gift"
+- tapOn: "Open my surprise"
 - runFlow:
-    file: common/tap_until_gone.yaml
+    file: common/page.yaml
     env:
-      PAGE: ".*I have a surprise for you\\..*"
-      BUTTON: "Continue"
-- extendedWaitUntil:
-    visible: ".*We'll remind you 1 day before your free trial ends.*"
-    timeout: 8000
-    optional: true
+      TEXT: "Claim my gift"
+      SHOT: "01_51b_gift_open"
+      BUTTON: "Claim my gift"
 - runFlow:
-    when:
-      visible: ".*We'll remind you 1 day before your free trial ends.*"
-    commands:
-      - waitForAnimationToEnd
-      - runFlow: common/anr.yaml
-      - takeScreenshot: 01_35_trial_reminder
-      - runFlow:
-          file: common/tap_until_gone.yaml
-          env:
-            PAGE: ".*We'll remind you 1 day before your free trial ends.*"
-            BUTTON: "Continue"
-      # Asked here only if the notifications page did not.
-      - runFlow:
-          when:
-            visible:
-              id: "com.android.permissioncontroller:id/permission_allow_button"
-          commands:
-            - tapOn:
-                id: "com.android.permissioncontroller:id/permission_allow_button"
-- extendedWaitUntil:
-    visible: ".*How your free trial works.*"
-    timeout: 8000
-    optional: true
-- runFlow:
-    when:
-      visible: ".*How your free trial works.*"
-    commands:
-      - waitForAnimationToEnd
-      - runFlow: common/anr.yaml
-      - takeScreenshot: 01_36_trial_timeline
-      - runFlow:
-          file: common/tap_until_gone.yaml
-          env:
-            PAGE: ".*How your free trial works.*"
-            BUTTON: "Continue"
-# The offer: the trial's own, or the plain one when no trial can be given.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "Restore"
-    timeout: 15000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_37_offer
-# The other plans, in a sheet (empty here); the system back closes it.
-- runFlow:
-    when:
-      visible: "View other plans"
-    commands:
-      - tapOn: "View other plans"
-      - extendedWaitUntil:
-          visible: "Choose your plan"
-          timeout: 10000
-      - waitForAnimationToEnd
-      - runFlow: common/anr.yaml
-      - takeScreenshot: 01_37b_other_plans
-      - back
-      - extendedWaitUntil:
-          notVisible: "Choose your plan"
-          timeout: 10000
-      - waitForAnimationToEnd
-# The close button shows after eight seconds.
+    file: common/see.yaml
+    env:
+      TEXT: "Restore"
+      SHOT: "01_52_offer"
+# The close button shows after seven seconds; the system back does the same.
 - extendedWaitUntil:
     visible: "Close"
     timeout: 15000
     optional: true
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_38_offer_close
-# The system back leaves the offer as its close button does.
+- takeScreenshot: 01_52b_offer_close
 - runFlow: common/close_offer.yaml
-- runFlow:
-    when:
-      visible: ".*Welcome discount.*"
-    commands:
-      - takeScreenshot: 01_38b_exit_discount
-      - runFlow: common/close_offer.yaml
 # "Welcome to Bovary", then the tabs.
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "Topics"
-    timeout: 15000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 01_40_tabs
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: "Explore"
+      SHOT: "01_53_tabs"

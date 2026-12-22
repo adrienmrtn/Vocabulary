@@ -1,6 +1,5 @@
 package com.vikstudios.bovary.ui.feed
 
-import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
@@ -9,7 +8,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.pager.VerticalPager
@@ -25,11 +23,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
-import androidx.compose.ui.draw.scale
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
@@ -63,7 +57,6 @@ import com.vikstudios.bovary.ui.lessons.LessonEnd
 import com.vikstudios.bovary.ui.lessons.LessonPage
 import com.vikstudios.bovary.ui.lessons.LessonPictures
 import io.github.jan.supabase.postgrest.from
-import kotlin.math.absoluteValue
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -122,12 +115,12 @@ private object FeedMemory {
         // The first page counts among the day's pages without being scrolled to.
         items.firstOrNull()?.let { FreeAllowance.reached(it.key) }
         // The first pictures are fetched before the feed is looked at.
-        LessonPictures.prefetch(covers(0).take(6))
+        LessonPictures.prefetch(covers(0, 6))
         loaded = key
         position = 0
         page = 0
         opened = null
-        FeedBars.lesson = (items.firstOrNull() as? FeedItem.OfLesson)?.lesson
+        FeedBars.page = items.firstOrNull()
         words.firstOrNull()?.let { UserStore.markSeen(it.text) }
     }
 
@@ -149,8 +142,9 @@ private object FeedMemory {
         Analytics.track("feed_extended", mapOf("pages" to items.size))
     }
 
-    /** The pictures of the lessons from a place of the feed on. */
-    fun covers(from: Int): List<String> = items.drop(from).mapNotNull { (it.base as? FeedItem.OfLesson)?.lesson?.cover }
+    /** The next pictures to fetch from a place of the feed on: the drawings of the kit are in the app. */
+    fun covers(from: Int, count: Int): List<String> = items.asSequence().drop(from).map { it.cover }
+        .filter { it.isNotEmpty() && !LessonPictures.isKitArt(it) }.take(count).toList()
 }
 
 /**
@@ -195,9 +189,7 @@ fun WordsView() {
             key(memory.loaded) { Feed(theme) }
         }
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Crossfade(FeedBars.lesson != null && memory.words.isNotEmpty(), animationSpec = tween(250), label = "bar") { onPicture ->
-                if (onPicture) LessonTopBar() else TopBar(theme, filterId, memory.position, memory.words.size)
-            }
+            TopBar(filterId, memory.position, memory.words.size)
             // The day before the free trial ends, and on its last day.
             TrialEndingBanner(Modifier.padding(horizontal = 16.dp))
         }
@@ -225,7 +217,7 @@ private fun Feed(theme: AppTheme) {
     val hint = memory.swipes.value < 3
 
     LaunchedEffect(pager) {
-        snapshotFlow { (latest[pager.currentPage]?.base as? FeedItem.OfLesson)?.lesson }.collect { FeedBars.lesson = it }
+        snapshotFlow { latest[pager.currentPage] }.collect { FeedBars.page = it }
     }
     LaunchedEffect(pager) {
         var first = true
@@ -253,34 +245,20 @@ private fun Feed(theme: AppTheme) {
     VerticalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1,
         key = { pages[it]?.key ?: FeedItem.GATE_KEY }) { index ->
         val item = pages[index]
-        // A lesson is a picture: it slides whole, as a video would.
-        val flat = item?.base is FeedItem.OfLesson
-        Box(
-            Modifier.fillMaxSize().graphicsLayer {
-                val offset = if (flat) 0f
-                else (pager.currentPage - index + pager.currentPageOffsetFraction).absoluteValue.coerceIn(0f, 1f)
-                alpha = 1f - 0.75f * offset
-                val scale = 1f - 0.1f * offset
-                scaleX = scale
-                scaleY = scale
-            },
-            contentAlignment = Alignment.Center,
-        ) {
-            when (val shown = item?.base) {
-                null -> FeedGatePage(theme)
-                is FeedItem.OfWord -> WordPage(shown.word, theme, first = index == 0, hint = hint)
-                is FeedItem.OfIdiom -> ExpressionPage(shown.idiom, theme) {
-                    memory.open(item.key, Sheet.ExpressionStory(shown.idiom))
-                }
-                is FeedItem.OfCuriosity -> CuriosityPage(shown.curiosity, theme) {
-                    reveal(shown.curiosity, item.key, premium = !gated)
-                }
-                is FeedItem.OfLesson -> LessonPage(shown.lesson, hint = hint,
-                    lemma = shown.lesson.id.takeIf { shown.lesson.isWord && Catalog.word(it) != null }) {
-                    memory.open(item.key, Sheet.LessonReader(shown.lesson))
-                }
-                is FeedItem.Again -> Unit
+        when (val shown = item?.base) {
+            null -> FeedGatePage(theme)
+            is FeedItem.OfWord -> WordCard(shown.word, theme, hint)
+            is FeedItem.OfIdiom -> ExpressionPage(shown.idiom, theme, hint) {
+                memory.open(item.key, Sheet.ExpressionStory(shown.idiom))
             }
+            is FeedItem.OfCuriosity -> CuriosityPage(shown.curiosity, theme, hint) {
+                reveal(shown.curiosity, item.key, premium = !gated)
+            }
+            is FeedItem.OfLesson -> LessonPage(shown.lesson, theme, hint = hint,
+                lemma = shown.lesson.id.takeIf { shown.lesson.isWord && Catalog.word(it) != null }) {
+                memory.open(item.key, Sheet.LessonReader(shown.lesson))
+            }
+            is FeedItem.Again -> Unit
         }
     }
 }
@@ -299,7 +277,7 @@ private fun land(item: FeedItem?, page: Int, arriving: Boolean) {
         if (memory.swipes.value < 3) memory.swipes.value += 1
     }
     // The pictures of the pages that follow are fetched while this one is read.
-    LessonPictures.prefetch(memory.covers(page + 1).take(5))
+    LessonPictures.prefetch(memory.covers(page + 1, 5))
     // Near the bottom, more pages come: the feed has no end.
     if (page >= memory.items.size - 4) memory.extend()
     val lemma = when (val shown = item.base) {
