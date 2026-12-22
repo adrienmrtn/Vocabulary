@@ -1133,7 +1133,7 @@
    },
    {
     "title": "Hile",
-    "text": "Masaldaki dönüşümler ve tuzaklar yüzünden \"Ali Cengiz oyunu\", hile ve dolaplarla dolu işleri anlatmaya başladı."
+    "text": "Masaldaki dönüşümler ve tuzaklar yüzünden \"Ali Cengiz oyunu\", hile ve dolaplarla dolu işleri anlatmaya başladı. Adın aslının \"Âl-i Cengiz\", yani Cengiz soyu olduğu da söylenir."
    }
   ],
   "today": "Bugün kurnazca çevrilen dolaplar için kullanılır.",
@@ -1949,16 +1949,16 @@
   "meaning": "Köklü alışkanlıklar kolay değişmez.",
   "level": 3,
   "theme": "court",
-  "era": "Osmanlı dönemi",
+  "era": "18. yüzyıl",
   "hook": "Kâni ile Yani kimdir?",
   "story": [
    {
-    "title": "İsim değişikliği",
-    "text": "Söz, Yani adlı bir Rumun Müslüman olup Kâni adını almasına dair anlatılan bir hikâyeye dayanır. Kırk yıl Yani olarak yaşamış kişi, adını değiştirse de eski alışkanlıklarını sürdürür."
+    "title": "Şair Kâni",
+    "text": "Rivayete göre söz, 18. yüzyıl şairi Tokatlı Ebubekir Kâni'nindir. Eflak'tayken Hristiyan olması istenince \"Kırk yıllık Kâni, olur mu Yani?\" demiş. Yani, yaygın bir Rum adıdır."
    },
    {
     "title": "Tersi de doğru",
-    "text": "Söz çoğu zaman tersine söylenir: \"Kırk yıllık Yani, olur mu Kâni?\" Her iki biçim de yaygındır ve hikâyenin ayrıntıları kaynağa göre değişir."
+    "text": "Söz tersine de söylenir: \"Kırk yıllık Yani, olur mu Kâni?\" Her iki biçimde de anlam aynıdır: insan bunca yıldan sonra değişmez."
    }
   ],
   "today": "Bugün yaşı ilerlemiş birinin kökten değişemeyeceğini anlatır.",
@@ -2044,16 +2044,16 @@
  },
  {
   "id": "tr-ates-olsa-cirmu-kadar",
-  "expression": "Ateş olsa cürmü kadar yer yakar",
+  "expression": "Ateş olsa cirmi kadar yer yakar",
   "meaning": "Etkisiz kişi büyük zarar veremez.",
   "level": 3,
   "theme": "farm",
   "era": "Halk dili",
-  "hook": "Cürüm burada ne anlama gelir?",
+  "hook": "Cirim ne demek, cürümle ilgisi var mı?",
   "story": [
    {
-    "title": "Cürüm: hacim",
-    "text": "Bu sözde \"cürüm\" suç değil, eski anlamıyla hacim, büyüklük demektir. Küçük bir kıvılcım ancak kendi büyüklüğü kadar yer yakar."
+    "title": "Cirim: hacim",
+    "text": "Arapça kökenli \"cirim\", hacim, büyüklük demektir. Halk ağzında çoğu zaman suç anlamındaki \"cürüm\" ile karıştırılıp \"cürmü kadar\" denir. Küçük bir kıvılcım ancak kendi büyüklüğü kadar yer yakar."
    },
    {
     "title": "Önemsiz tehdit",
@@ -2062,11 +2062,11 @@
   ],
   "today": "Bugün etkisiz bir kişinin tehditlerini küçümsemek için söylenir.",
   "examples": [
-   "Bırak kızsın; ateş olsa cürmü kadar yer yakar.",
-   "O küçük blog ne yazsa umurumda değil, cürmü kadar yer yakar."
+   "Bırak kızsın; ateş olsa cirmi kadar yer yakar.",
+   "O küçük blog ne yazsa umurumda değil, ateş olsa cirmi kadar yer yakar."
   ],
   "quiz": {
-   "question": "Bu sözde \"cürüm\" ne demektir?",
+   "question": "Bu sözde \"cirim\" ne demektir?",
    "choices": [
     "Suç",
     "Hacim, büyüklük",
@@ -2247,7 +2247,7 @@
   ],
   "today": "Acı bir tecrübeden sonra alınan ders için kullanılır.",
   "examples": [
-   "Bu kaza bana kulağıma küpe oldu.",
+   "Bu kaza kulağıma küpe oldu.",
    "Babamın öğüdü kulağıma küpe olmuştur."
   ],
   "quiz": {
@@ -2501,7 +2501,7 @@
    },
    {
     "title": "Örtmece",
-    "text": "Ölümden doğrudan söz etmemek için kullanılan bir **örtmece**dir."
+    "text": "Ölümden doğrudan söz etmemek için kullanılan bir örtmecedir."
    }
   ],
   "today": "Ölümden dolaylı ve biraz şakayla söz etmek için kullanılır.",
@@ -2595,7 +2595,7 @@
  },
  {
   "id": "tr-davul-dengi",
-  "expression": "Davul bile dengi dengine",
+  "expression": "Davul bile dengi dengine çalar",
   "meaning": "Evlilikte ve ortaklıkta denk insanlar bir araya gelmeli.",
   "level": 2,
   "theme": "stage",
@@ -2617,8 +2617,8 @@
   ],
   "today": "Uyumlu çiftler ya da ortaklıklar için söylenir.",
   "examples": [
-   "Davul bile dengi dengine, ikisi çok iyi anlaşıyor.",
-   "Babam, davul bile dengi dengine, derdi."
+   "Davul bile dengi dengine çalar, ikisi çok iyi anlaşıyor.",
+   "Babam, davul bile dengi dengine çalar, derdi."
   ],
   "quiz": {
    "question": "Atasözü ne öğütler?",
@@ -2937,7 +2937,7 @@
   "story": [
    {
     "title": "Dal ve kavuk",
-    "text": "Bir açıklamaya göre «dal» çıplak, «kavuk» sarık demektir. Dalkavuk, başı açık eğlendirici demektir."
+    "text": "Bir açıklamaya göre «dal» çıplak demektir, «kavuk» ise üzerine sarık sarılan başlıktır. Dalkavuk, kavuğunu sarıksız giyen eğlendirici demektir."
    },
    {
     "title": "Konaklarda",
@@ -2954,9 +2954,9 @@
    "Dalkavukluk etme, açık konuş."
   ],
   "quiz": {
-   "question": "«Kavuk» ne demektir?",
+   "question": "«Kavuk» nedir?",
    "choices": [
-    "Sarık",
+    "Başlık",
     "Ayakkabı",
     "Kemer"
    ],

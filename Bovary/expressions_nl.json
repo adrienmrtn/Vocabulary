@@ -972,7 +972,7 @@
   "story": [
    {
     "title": "De riem",
-    "text": "Een riem is een gordel. Daaronder zit de borst, met het hart."
+    "text": "De riem is hier waarschijnlijk de draagriem die een soldaat schuin over de borst droeg. Daaronder klopt het hart."
    },
    {
     "title": "De moed",
@@ -1079,19 +1079,19 @@
   "level": 2,
   "theme": "trade",
   "era": "17e eeuw",
-  "hook": "Een oud woord voor een streek.",
+  "hook": "Een nepvogel voor een valk.",
   "story": [
    {
     "title": "De loer",
-    "text": "Een loer was vroeger een streek, een list."
+    "text": "Een bekende uitleg komt uit de valkerij: de loer was een bundel veren waarmee de valkenier zijn valk teruglokte."
    },
    {
     "title": "Draaien",
-    "text": "Een loer draaien betekent: een gemene streek uithalen."
+    "text": "De valkenier draaide de loer aan een koord rond. De valk dacht een prooi te zien, maar werd beetgenomen."
    },
    {
     "title": "Vandaag",
-    "text": "Wie je een loer draait, bedriegt je. De precieze herkomst van het woord loer is onzeker."
+    "text": "Wie je een loer draait, bedriegt je. De precieze herkomst van de uitdrukking is onzeker."
    }
   ],
   "today": "Iemand draait je een loer als hij je oplicht.",
@@ -1100,9 +1100,9 @@
    "Pas op dat ze je geen loer draaien."
   ],
   "quiz": {
-   "question": "Wat betekende loer vroeger?",
+   "question": "Wat was de loer in de valkerij?",
    "choices": [
-    "Een streek",
+    "Een lokvogel van veren",
     "Een hond",
     "Een munt"
    ],
@@ -1215,7 +1215,7 @@
    "choices": [
     "Een big",
     "Een kip",
-    "Een konijn"
+    "Een gans"
    ],
    "answer": 0
   }
@@ -1231,7 +1231,7 @@
   "story": [
    {
     "title": "De kat",
-    "text": "Een kat die door honden wordt achternagezeten, vlucht de boom in en wacht af."
+    "text": "Een kat die door honden wordt achternagezeten, vlucht de boom in. Wie haar wil hebben, moet blijven kijken tot ze eruit komt."
    },
    {
     "title": "Het kattenknuppelen",
@@ -1248,11 +1248,11 @@
    "De nieuwe collega keek eerst de kat uit de boom."
   ],
   "quiz": {
-   "question": "Wat doet de kat in de boom?",
+   "question": "Wat moet je doen als de kat in de boom zit?",
    "choices": [
-    "Afwachten",
-    "Eten",
-    "Slapen"
+    "Geduldig afwachten",
+    "Hard roepen",
+    "De boom omhakken"
    ],
    "answer": 0
   }
@@ -1276,7 +1276,7 @@
    },
    {
     "title": "Vandaag",
-    "text": "Wie roet in het eten gooit, verpest bewust andermans plannen."
+    "text": "Wie roet in het eten gooit, verpest andermans plannen."
    }
   ],
   "today": "Je gooit roet in het eten als je iemands plannen dwarsboomt.",
@@ -1338,19 +1338,19 @@
   "level": 2,
   "theme": "war",
   "era": "17e eeuw",
-  "hook": "Het Franse leger had een slechte naam.",
+  "hook": "Een zwierige slag met de zweep.",
   "story": [
    {
-    "title": "De Franse soldaten",
-    "text": "In de 17e eeuw trokken Franse legers herhaaldelijk door de Nederlanden."
+    "title": "De zweep",
+    "text": "Waarschijnlijk komt de uitdrukking uit de rijkunst: de Franse slag was een losse, zwierige slag met de zweep."
    },
    {
-    "title": "De haast",
-    "text": "Ze hadden de naam snel en slordig te werk te gaan. Het Rampjaar 1672 maakte de Fransen nog minder geliefd."
+    "title": "Van zwierig naar slordig",
+    "text": "Wat los en zwierig ging, leek ook vluchtig. Zo kreeg de Franse slag de klank van half werk."
    },
    {
     "title": "Vandaag",
-    "text": "De precieze herkomst is onzeker. Iets met de Franse slag doen, is iets haastig afraffelen."
+    "text": "Vaak denkt men aan haastige Franse soldaten, maar daar is geen bewijs voor. Iets met de Franse slag doen, is iets haastig afraffelen."
    }
   ],
   "today": "Je doet iets met de Franse slag als je het slordig afwerkt.",
@@ -1359,11 +1359,11 @@
    "Dat schilderwerk is met de Franse slag gedaan."
   ],
   "quiz": {
-   "question": "In welk jaar vielen de Fransen de Republiek binnen?",
+   "question": "Waarmee werd de Franse slag waarschijnlijk oorspronkelijk gegeven?",
    "choices": [
-    "1672",
-    "1588",
-    "1815"
+    "Met de zweep",
+    "Met de sabel",
+    "Met de hamer"
    ],
    "answer": 0
   }
@@ -1412,19 +1412,19 @@
   "level": 2,
   "theme": "court",
   "era": "Middeleeuwen",
-  "hook": "Het hakblok van de beul.",
+  "hook": "Het hakblok van de beul?",
   "story": [
    {
     "title": "Het blok",
-    "text": "Bij een onthoofding moest de veroordeelde zijn hoofd op het hakblok leggen."
+    "text": "Vaak denkt men aan de onthoofding, waarbij de veroordeelde zijn hoofd op het hakblok moest leggen."
    },
    {
     "title": "Geen uitweg",
-    "text": "Voor het blok staan betekende: geen uitweg meer."
+    "text": "Voor het blok staan zou dan betekenen: geen uitweg meer."
    },
    {
     "title": "Vandaag",
-    "text": "Wie je voor het blok zet, dwingt je tot een onmiddellijke beslissing."
+    "text": "Zeker is die herkomst niet. Wie je voor het blok zet, dwingt je tot een onmiddellijke beslissing."
    }
   ],
   "today": "Je zet iemand voor het blok als je hem dwingt te kiezen.",
@@ -1433,7 +1433,7 @@
    "De vakbond zet de directie voor het blok."
   ],
   "quiz": {
-   "question": "Wat is het blok?",
+   "question": "Wat is het blok volgens deze uitleg?",
    "choices": [
     "Het hakblok van de beul",
     "Een stuk speelgoed",
@@ -1490,7 +1490,7 @@
   "story": [
    {
     "title": "De zon",
-    "text": "De zon staat nooit in het noorden. Met de noorderzon vertrekken is dus vertrekken in het donker, 's nachts."
+    "text": "Bij ons schijnt de zon nooit in het noorden: daar staat ze om middernacht, onder de horizon. Met de noorderzon vertrekken is dus vertrekken in het donker, 's nachts."
    },
    {
     "title": "De schuldenaar",
@@ -1507,9 +1507,9 @@
    "De penningmeester vertrok met de noorderzon met de kas."
   ],
   "quiz": {
-   "question": "Waarom bestaat de noorderzon niet?",
+   "question": "Waarom zie je bij ons nooit een noorderzon?",
    "choices": [
-    "De zon staat nooit in het noorden",
+    "In het noorden staat de zon onder de horizon",
     "Het is altijd bewolkt",
     "Het noorden heeft geen dag"
    ],
@@ -1638,7 +1638,7 @@
   "story": [
    {
     "title": "De bloemen",
-    "text": "Bij feestelijke gelegenheden zette men bloemen buiten, voor het huis."
+    "text": "Een gangbare uitleg: bij feestelijke gelegenheden zette men bloemen buiten, voor het huis."
    },
    {
     "title": "Het feest",
@@ -1646,7 +1646,7 @@
    },
    {
     "title": "Herkomst",
-    "text": "Een andere uitleg verwijst naar 'blommen', een oud woord voor pret maken. De herkomst is niet zeker."
+    "text": "Bewezen is die uitleg niet. Wie de bloemetjes buiten zet, viert uitbundig feest."
    }
   ],
   "today": "Je zet de bloemetjes buiten als je groots feestviert.",
@@ -1723,7 +1723,7 @@
     "text": "Wie iemand de wind van voren geeft, wijst hem scherp terecht."
    }
   ],
-  "today": "Je geeft iemand de wind van voren als je hem flink uitscheldt.",
+  "today": "Je geeft iemand de wind van voren als je hem flink de waarheid zegt.",
   "examples": [
    "De trainer gaf de spelers de wind van voren.",
    "Ze kreeg van haar baas de wind van voren."
@@ -1782,7 +1782,7 @@
   "level": 2,
   "theme": "sea",
   "era": "17e eeuw",
-  "hook": "Een boot die je weg duwt van de kade.",
+  "hook": "Een boot die je wegduwt van de kade.",
   "story": [
    {
     "title": "De kade",
@@ -1897,7 +1897,7 @@
   "story": [
    {
     "title": "Het kaartspel",
-    "text": "Bij kaartspellen zoals bridge speel je je hand over als je meer slagen biedt dan je kunt halen."
+    "text": "Bij kaartspellen zoals bridge overspeel je je hand als je meer slagen biedt dan je kunt halen."
    },
    {
     "title": "De overmoed",
@@ -1911,7 +1911,7 @@
   "today": "Je overspeelt je hand als je te hoog inzet.",
   "examples": [
    "De vakbond heeft zijn hand overspeeld.",
-   "Met die eisen speelde hij zijn hand over."
+   "Met die eisen overspeelde hij zijn hand."
   ],
   "quiz": {
    "question": "Uit welk domein komt de uitdrukking?",
@@ -2119,7 +2119,7 @@
   "story": [
    {
     "title": "Het rad",
-    "text": "Op kermissen stonden draaiende rad-spellen, waarmee gokkers werden afgeleid en bedrogen."
+    "text": "Volgens een bekende uitleg stonden op kermissen draaiende raderen, waarmee gokkers werden afgeleid en bedrogen."
    },
    {
     "title": "De afleiding",
@@ -2136,7 +2136,7 @@
    "Laat je geen rad voor ogen draaien."
   ],
   "quiz": {
-   "question": "Waar stond het rad?",
+   "question": "Waar stond het rad volgens deze uitleg?",
    "choices": [
     "Op de kermis",
     "In de kerk",
@@ -2747,8 +2747,8 @@
   "hook": "Waarom een os en een ezel?",
   "story": [
    {
-    "title": "Uit het Frans",
-    "text": "De uitdrukking komt van het Franse sauter du coq à l'âne, van de haan op de ezel springen."
+    "title": "Ook in het Frans",
+    "text": "Het Frans kent een verwant beeld: sauter du coq à l'âne, van de haan op de ezel springen."
    },
    {
     "title": "Geen verband",
@@ -2765,11 +2765,11 @@
    "Sorry, ik spring van de os op de ezel."
   ],
   "quiz": {
-   "question": "Uit welke taal komt de uitdrukking?",
+   "question": "Van welk dier springt men in het Frans op de ezel?",
    "choices": [
-    "Frans",
-    "Duits",
-    "Latijn"
+    "De haan",
+    "Het paard",
+    "De koe"
    ],
    "answer": 0
   }
@@ -2813,7 +2813,7 @@
  },
  {
   "id": "nl-zout-op-slakken-leggen",
-  "expression": "Zout op slakken leggen",
+  "expression": "Op alle slakken zout leggen",
   "meaning": "Muggenziften, op kleinigheden letten.",
   "level": 2,
   "theme": "kitchen",
@@ -2825,8 +2825,8 @@
     "text": "Strooi je zout op een slak, dan krimpt die ineen. Dat is een klein, nutteloos en gemeen gedoe."
    },
    {
-    "title": "Andere uitleg",
-    "text": "Er wordt ook gezegd dat het gaat om lettertekens: “slakken” zijn dan kleine krulletjes in het schrift."
+    "title": "Slak voor slak",
+    "text": "Wie elke slak in de tuin apart met zout bestrooit, is eindeloos bezig met iets onbenulligs."
    },
    {
     "title": "Pietluttig",
@@ -2835,8 +2835,8 @@
   ],
   "today": "Je zegt het tegen iemand die overdreven kritisch is.",
   "examples": [
-   "Ga nou geen zout op slakken leggen, het is een prima tekst.",
-   "De recensent legt zout op elke slak."
+   "Ga nou niet op alle slakken zout leggen, het is een prima tekst.",
+   "De recensent legt op alle slakken zout."
   ],
   "quiz": {
    "question": "Wat betekent de uitdrukking?",
@@ -2924,7 +2924,7 @@
  },
  {
   "id": "nl-de-spaanse-benauwdheid-krijgen",
-  "expression": "De Spaanse benauwdheid krijgen",
+  "expression": "Het Spaans benauwd krijgen",
   "meaning": "Erg bang of benauwd worden.",
   "level": 2,
   "theme": "war",
@@ -2937,17 +2937,17 @@
    },
    {
     "title": "Angst",
-    "text": "De Spaanse benauwdheid was de angst voor hen."
+    "text": "Volgens een veelgehoorde uitleg was wie het Spaans benauwd kreeg, bang voor hen."
    },
    {
     "title": "Herinnering",
-    "text": "Zo bewaart een uitdrukking een stuk geschiedenis."
+    "text": "Bewezen is dat niet, maar zo bewaart de uitdrukking misschien een stuk geschiedenis."
    }
   ],
   "today": "Je zegt het als je plotseling in paniek raakt.",
   "examples": [
-   "Toen ik mijn sleutels niet vond, kreeg ik de Spaanse benauwdheid.",
-   "Hij kreeg de Spaanse benauwdheid toen de lift bleef steken."
+   "Toen ik mijn sleutels niet vond, kreeg ik het Spaans benauwd.",
+   "Hij kreeg het Spaans benauwd toen de lift bleef steken."
   ],
   "quiz": {
    "question": "Welke gebeurtenis maakte Spaanse soldaten gevreesd?",
@@ -2961,7 +2961,7 @@
  },
  {
   "id": "nl-een-pyrrusoverwinning",
-  "expression": "Een Pyrrusoverwinning",
+  "expression": "Een pyrrusoverwinning",
   "meaning": "Een overwinning die zoveel kost dat ze op een nederlaag lijkt.",
   "level": 2,
   "theme": "war",
@@ -2983,11 +2983,11 @@
   ],
   "today": "Je gebruikt het voor een dure winst.",
   "examples": [
-   "De rechtszaak was een Pyrrusoverwinning: gewonnen, maar failliet.",
-   "De overname bleek een Pyrrusoverwinning."
+   "De rechtszaak was een pyrrusoverwinning: gewonnen, maar failliet.",
+   "De overname bleek een pyrrusoverwinning."
   ],
   "quiz": {
-   "question": "Wie versloeg Pyrrus?",
+   "question": "Wie werden bij Asculum door Pyrrus verslagen?",
    "choices": [
     "De Romeinen",
     "De Grieken",

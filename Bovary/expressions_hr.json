@@ -436,7 +436,7 @@
   "quiz": {
    "question": "Od čega se, među ostalim, pravio ptičji lijepak?",
    "choices": [
-    "Od borove smole",
+    "Od voska",
     "Od meda",
     "Od bobica bijele imele"
    ],
@@ -798,7 +798,7 @@
     "text": "Izraz se najčešće rabi za život u tuđini ili u službi kod drugih. Kruh se ondje zarađuje, ali gorko i s mukom."
    }
   ],
-  "today": "Kruh sa sedam kora jedu radnici na teškim poslovima, iseljenici i svi koji svaku kunu zarađuju znojem.",
+  "today": "Kruh sa sedam kora jedu radnici na teškim poslovima, iseljenici i svi koji svaki euro zarađuju znojem.",
   "examples": [
    "Dvadeset godina jeo je kruh sa sedam kora po gradilištima.",
    "Tko nije jeo kruh sa sedam kora, ne zna cijeniti dom."
@@ -898,7 +898,7 @@
   "story": [
    {
     "title": "Star obraz",
-    "text": "Već je grčki pisac Lukijan u šaljivoj pohvali muhi napisao da od muhe pravi slona."
+    "text": "Već je grčki pisac Lukijan šaljivu pohvalu muhi završio riječima da ne želi, kako kaže poslovica, od muhe praviti slona."
    },
    {
     "title": "Po Europi",
@@ -935,7 +935,7 @@
    },
    {
     "title": "Drugdje",
-    "text": "Englezi jednim kamenom ubijaju dvije ptice, Nijemci dvije muhe jednim pljeskom."
+    "text": "Englezi jednim kamenom ubijaju dvije ptice, Nijemci dvije muhe jednom muhalicom."
    }
   ],
   "today": "Kažemo o spretnom rješenju dvaju zadataka odjednom.",
@@ -1270,7 +1270,7 @@
   ],
   "today": "Kažemo kad se spletka okrene protiv autora.",
   "examples": [
-   "Htio je ocrniti kolegu, a otpustili su njega.",
+   "Htio je ocrniti kolegu, a otpustili su njega: tko drugome jamu kopa, sam u nju pada.",
    "Ne kuj spletke, tko drugome jamu kopa, sam u nju pada."
   ],
   "quiz": {
@@ -1278,7 +1278,7 @@
    "choices": [
     "Iz Biblije",
     "Iz Ezopa",
-    "Iz Judite"
+    "Iz Ilijade"
    ],
    "answer": 0
   }
@@ -2267,11 +2267,11 @@
   "level": 2,
   "theme": "stage",
   "era": "Antika",
-  "hook": "Što je bilo u posudi koju žena nije smjela otvoriti?",
+  "hook": "Što je bilo u posudi koju je otvorila prva žena?",
   "story": [
    {
     "title": "Dar bogova",
-    "text": "Prema Heziodu Zeus je na zemlju poslao Pandoru s posudom koju nije smjela otvoriti."
+    "text": "Prema Heziodu Zeus je ljudima za kaznu poslao Pandoru, prvu ženu. S njom je stigla i posuda puna zala."
    },
    {
     "title": "Znatiželja",
@@ -2349,7 +2349,7 @@
    },
    {
     "title": "Okrutna mjera",
-    "text": "Kome je bio kraći, istezao mu je udove. Kome dulji, odsijecao mu ih je."
+    "text": "Tko je bio kraći od postelje, tomu je istezao udove. Tko je bio dulji, tomu ih je odsijecao."
    },
    {
     "title": "Kraj",

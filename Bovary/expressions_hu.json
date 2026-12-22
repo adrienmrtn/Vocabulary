@@ -43,7 +43,7 @@
   "level": 1,
   "theme": "war",
   "era": "1541",
-  "hook": "Milyen leves volt az, amely után elveszett Buda?",
+  "hook": "Milyen leves volt az, amely után a monda szerint elveszett Buda?",
   "story": [
    {
     "title": "Vendégség a táborban",
@@ -51,11 +51,11 @@
    },
    {
     "title": "A fekete ital",
-    "text": "A hagyomány szerint a lakoma végén azt mondták nekik, hogy hátra van még a feketeleves, vagyis a kávé, amelyet a magyarok akkor még alig ismertek. Közben a török katonák csellel megszállták Budát."
+    "text": "A monda szerint a lakoma végén azt mondták nekik, hogy hátra van még a feketeleves, vagyis a kávé. A kávé azonban akkor a törököknél is újdonság volt, így a történet aligha igaz. Buda viszont valóban elesett: közben a török katonák csellel megszállták."
    },
    {
     "title": "Fogság",
-    "text": "Török Bálintot nem engedték haza: Konstantinápolyba vitték, és a Héttorony börtönében halt meg. A feketeleves így a csapda és a rossz hír jelképe lett."
+    "text": "Török Bálintot nem engedték haza: Konstantinápolyba vitték, és a Héttorony börtönében halt meg. A feketeleves a csapda és a rossz hír jelképe lett."
    }
   ],
   "today": "Ma akkor mondjuk, ha a nehezebb rész, a számla vagy a kínos beszélgetés még csak ezután jön.",
@@ -64,10 +64,10 @@
    "Ne örülj korán, hátra van még a feketeleves."
   ],
   "quiz": {
-   "question": "Mi volt valójában a feketeleves?",
+   "question": "Mi volt a monda szerint a feketeleves?",
    "choices": [
     "Babgulyás",
-    "Vérleves",
+    "Lencseleves",
     "Kávé"
    ],
    "answer": 2
@@ -97,7 +97,7 @@
   ],
   "today": "Ma arra mondjuk, aki vitában, alkuban vagy családi ügyben egy jottányit sem hajlandó engedni.",
   "examples": [
-   "Nagyapa a vasárnapi ebéd időpontjából nem enged a negyvennyolcból.",
+   "Nagyapa a vasárnapi ebéd időpontját illetően nem enged a negyvennyolcból.",
    "A szakszervezet nem enged a negyvennyolcból."
   ],
   "quiz": {
@@ -347,7 +347,7 @@
    },
    {
     "title": "Kirepült sulyok",
-    "text": "Aki túl nagyot csapott, vagy nem fogta elég erősen, annak kirepült a kezéből a sulyok, és elvitte a víz. A túlzott lendületnek kára lett."
+    "text": "A szokásos magyarázat szerint aki túl nagyot csapott, vagy nem fogta elég erősen, annak kirepült a kezéből a sulyok, és elvitte a víz. A túlzott lendületnek kára lett."
    },
    {
     "title": "Szavak lendülete",
@@ -659,7 +659,7 @@
    "question": "Mit nem kellett fizetniük a nemeseknek?",
    "choices": [
     "Kocsmai számlát",
-    "Hídvámot",
+    "Cselédbért",
     "Adót"
    ],
    "answer": 2
@@ -1067,7 +1067,7 @@
    },
    {
     "title": "Az ügyes megoldás",
-    "text": "A közmondás az olyan helyzetet dicséri, amikor sikerül mindkét fél kedvére tenni. Ugyanez a kép él az orosz nyelvben is: „и волки сыты, и овцы целы”."
+    "text": "A közmondás az olyan helyzetet dicséri, amikor sikerül mindkét fél kedvére tenni. Az orosz hasonló képpel él: ott a farkasok is jóllaknak, és a juhok is épen maradnak."
    }
   ],
   "today": "Ma kompromisszumokra mondjuk, ahol senki sem veszít.",
@@ -1087,16 +1087,16 @@
  },
  {
   "id": "hu-eg-a-kezeben-a-munka",
-  "expression": "Ég a kezében a munka",
+  "expression": "Ég a keze alatt a munka",
   "meaning": "Gyorsan és ügyesen dolgozik.",
   "level": 1,
   "theme": "trade",
   "era": "Népi szólás",
-  "hook": "Hogyan éghet valakinek a kezében a munka?",
+  "hook": "Hogyan éghet valakinek a keze alatt a munka?",
   "story": [
    {
     "title": "A tűz képe",
-    "text": "A tűz gyors és megállíthatatlan. Ha a munka „ég” valakinek a kezében, olyan sebesen halad, mint a lángok."
+    "text": "A tűz gyors és megállíthatatlan. Ha a munka „ég” valakinek a keze alatt, olyan sebesen halad, mint a lángok."
    },
    {
     "title": "Dicséret",
@@ -1105,8 +1105,8 @@
   ],
   "today": "Ma a gyorsan és jól dolgozó emberre mondjuk.",
   "examples": [
-   "Az új kolléga keze alatt ég a munka.",
-   "Nagymamámnak égett a kezében a munka, egy nap alatt kenyeret sütött és varrt."
+   "Az új kollégának ég a keze alatt a munka.",
+   "Nagymamámnak égett a keze alatt a munka: egy nap alatt kenyeret sütött és varrt."
   ],
   "quiz": {
    "question": "Milyen hangvételű a szólás?",
@@ -1318,7 +1318,7 @@
  },
  {
   "id": "hu-haromszor-veri-vissza",
-  "expression": "Háromszor veri vissza",
+  "expression": "Háromszor veri ezt kenden Ludas Matyi vissza",
   "meaning": "Bosszút áll, és többszörösen visszafizeti a sérelmet.",
   "level": 2,
   "theme": "stage",
@@ -1327,17 +1327,17 @@
   "story": [
    {
     "title": "Ludas Matyi",
-    "text": "Fazekas Mihály „Ludas Matyi” című elbeszélő költeményében (1804, nyomtatásban 1815) a szegény libapásztort Döbrögi földesúr megveri és elveszi a libáit."
+    "text": "Fazekas Mihály „Ludas Matyi” című elbeszélő költeményében (1804, nyomtatásban 1815) a szegény legényt Döbrögi földesúr megvereti, és elveszi a libáit."
    },
    {
     "title": "A háromszoros bosszú",
-    "text": "Matyi megfogadja, hogy háromszor veri vissza a verést, és három álruhában be is tartja. A mű a magyar irodalom egyik legnépszerűbb története."
+    "text": "Matyi megfogadja, hogy háromszor veri vissza a verést, és álruhával, csellel be is tartja. A mű a magyar irodalom egyik legnépszerűbb története."
    }
   ],
   "today": "Ma a sérelmet többszörösen visszafizető emberre mondjuk.",
   "examples": [
-   "Vigyázz vele, Ludas Matyiként háromszor veri vissza.",
-   "A csapat háromszor verte vissza a vereséget a visszavágón."
+   "Most ti nyertetek, de háromszor veri ezt kenden Ludas Matyi vissza!",
+   "A kikapott csapat csak ennyit üzent: háromszor veri ezt kenden Ludas Matyi vissza."
   ],
   "quiz": {
    "question": "Ki írta a Ludas Matyit?",
@@ -2230,7 +2230,7 @@
   "level": 3,
   "theme": "church",
   "era": "1077",
-  "hook": "Miért állt egy császár három napig a hóban?",
+  "hook": "Miért állt egy király három napig a hóban?",
   "story": [
    {
     "title": "Viszály",
@@ -2253,7 +2253,7 @@
   "quiz": {
    "question": "Hol várakozott Henrik?",
    "choices": [
-    "Canossa várában",
+    "Canossa vára előtt",
     "Rómában",
     "Aachenben"
    ],
@@ -2456,7 +2456,7 @@
   "story": [
    {
     "title": "Az istenek ajándéka",
-    "text": "Hésziodosz szerint Zeusz egy edénnyel küldte a földre Pandórát, amelyet tilos volt kinyitnia."
+    "text": "Hésziodosz szerint Zeusz küldte a földre Pandórát, az első asszonyt. A közismert változatban egy edényt is kapott, amelyet tilos volt kinyitnia."
    },
    {
     "title": "Kíváncsiság",
@@ -2497,7 +2497,7 @@
    },
    {
     "title": "Gombolyag",
-    "text": "Ariadné királylány egy gombolyag fonalat adott Thészeusznak, aki maga után tekerte."
+    "text": "Ariadné királylány egy gombolyag fonalat adott Thészeusznak, aki útközben letekerte maga mögött."
    },
    {
     "title": "Út vissza",
@@ -2567,7 +2567,7 @@
   "story": [
    {
     "title": "Szoros",
-    "text": "Homérosz *Odüsszeiá*jában Odüsszeusznak egy szoroson kell átkelnie, ahol az egyik oldalon a hatfejű Szkülla les."
+    "text": "Homérosz Odüsszeiájában Odüsszeusznak egy szoroson kell átkelnie, ahol az egyik oldalon a hatfejű Szkülla les."
    },
    {
     "title": "Örvény",
@@ -2645,7 +2645,7 @@
    },
    {
     "title": "Szókratész",
-    "text": "Platón *Phaidón*jában Szókratész azt mondja, a hattyúk örömükben énekelnek, mert istenükhöz mennek."
+    "text": "Platón Phaidónjában Szókratész azt mondja, a hattyúk örömükben énekelnek, mert istenükhöz mennek."
    },
    {
     "title": "Utolsó mű",
@@ -2678,7 +2678,7 @@
   "story": [
    {
     "title": "Szatíra",
-    "text": "Iuvenalis gúnyolódott, hogy a római nép már csak két dolgot akar: kenyeret és cirkuszi játékokat."
+    "text": "Juvenalis gúnyolódott, hogy a római nép már csak két dolgot akar: kenyeret és cirkuszi játékokat."
    },
    {
     "title": "Osztogatás",

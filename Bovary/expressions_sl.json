@@ -473,7 +473,7 @@
   "quiz": {
    "question": "Iz česa so med drugim delali ptičji lim?",
    "choices": [
-    "Iz smrekove smole",
+    "Iz voska",
     "Iz medu",
     "Iz jagod bele omele"
    ],
@@ -881,7 +881,7 @@
    "question": "Proti komu se je bojeval kralj Pir?",
    "choices": [
     "Proti Perzijcem",
-    "Proti Kartažanom",
+    "Proti Egipčanom",
     "Proti Rimljanom"
    ],
    "answer": 2
@@ -898,7 +898,7 @@
   "story": [
    {
     "title": "Star obraz",
-    "text": "Že grški pisec Lukijan je v šaljivem hvalospevu muhi zapisal, da iz muhe dela slona. Najmanjše in največje bitje sta postala par."
+    "text": "Že grški pisec Lukijan je šaljivi hvalospev muhi sklenil z besedami, da noče, kot pravi pregovor, iz muhe delati slona. Najmanjše in največje bitje sta postala par."
    },
    {
     "title": "Po Evropi",
@@ -1388,12 +1388,12 @@
   "meaning": "Iz spora dveh ima korist tretji.",
   "level": 1,
   "theme": "court",
-  "era": "Antični Rim",
+  "era": "Latinski rek",
   "hook": "Kdo ima korist od tujega prepira?",
   "story": [
    {
     "title": "Latinska modrost",
-    "text": "Rimljani so rekli duobus litigantibus tertius gaudet: ko se pravdata dva, se tretji veseli."
+    "text": "Latinski rek pravi duobus litigantibus tertius gaudet: ko se pravdata dva, se tretji veseli."
    },
    {
     "title": "Politika",
@@ -1459,7 +1459,7 @@
   "story": [
    {
     "title": "Deveta nadloga",
-    "text": "Knjiga Exodus opisuje deset nadlog, ki jih je Bog poslal nad Egipt. Deveta je bila tema, tako gosta, da se jo je dalo otipati, trajala pa je tri dni."
+    "text": "Druga Mojzesova knjiga opisuje deset nadlog, ki jih je Bog poslal nad Egipt. Deveta je bila tema, tako gosta, da se jo je dalo otipati, trajala pa je tri dni."
    },
    {
     "title": "V vsakdanji govor",
@@ -1521,7 +1521,7 @@
   "level": 1,
   "theme": "kitchen",
   "era": "Ljudska modrost",
-  "hook": "Zakaj zgodnji vstajalec nima lakote?",
+  "hook": "Zakaj zgodnji vstajalec ni nikoli lačen?",
   "story": [
    {
     "title": "Ritem vasi",
@@ -1934,11 +1934,11 @@
    "Pomagaj mi, v škripcih sem."
   ],
   "quiz": {
-   "question": "Kaj je pravi izvor izraza?",
+   "question": "Kaj vemo o izvoru izraza?",
    "choices": [
-    "Povsem jasen",
+    "Je povsem jasen",
     "Ni povsem jasen",
-    "Angleški"
+    "Je angleški"
    ],
    "answer": 1
   }
@@ -2267,11 +2267,11 @@
   "level": 2,
   "theme": "stage",
   "era": "Antika",
-  "hook": "Kaj je bilo v posodi, ki je ženska ni smela odpreti?",
+  "hook": "Kaj je bilo v posodi, ki jo je odprla prva ženska?",
   "story": [
    {
     "title": "Dar bogov",
-    "text": "Po Heziodu je Zevs poslal na zemljo Pandoro s posodo, ki je ni smela odpreti."
+    "text": "Po Heziodu je Zevs ljudem za kazen poslal Pandoro, prvo žensko. Z njo je prišla tudi posoda, polna zla."
    },
    {
     "title": "Radovednost",
@@ -2349,7 +2349,7 @@
    },
    {
     "title": "Kruta mera",
-    "text": "Kdor je bil krajši, mu je raztegnil ude. Kdor daljši, mu jih je odsekal."
+    "text": "Kdor je bil krajši od postelje, temu je raztegnil ude. Kdor je bil daljši, temu jih je odsekal."
    },
    {
     "title": "Konec",
@@ -2623,9 +2623,9 @@
   "quiz": {
    "question": "Kaj je storil oče?",
    "choices": [
-    "Priredil gostijo",
-    "Ga je nagnal",
-    "Ga poslal delat"
+    "Priredil je gostijo",
+    "Nagnal ga je",
+    "Poslal ga je delat"
    ],
    "answer": 0
   }
@@ -2830,7 +2830,7 @@
    },
    {
     "title": "Junaki",
-    "text": "Butalski policaj, župan in meščani nosijo svetlobo v vrečah in sejejo sol."
+    "text": "Butalci sejejo sol, njihov policaj pa zaman lovi razbojnika Cefizlja."
    },
    {
     "title": "Pregovor",

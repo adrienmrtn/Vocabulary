@@ -51,7 +51,7 @@
    },
    {
     "title": "Mitten im Wald zu Ende",
-    "text": "Wer einem solchen Weg folgte, weil er für eine Straße gehalten wurde, stand irgendwann zwischen Baumstümpfen und Reisig. Es ging nicht weiter, man musste umkehren."
+    "text": "Wer einem solchen Weg folgte, weil er ihn für eine Straße hielt, stand irgendwann zwischen Baumstümpfen und Reisig. Es ging nicht weiter, man musste umkehren."
    },
    {
     "title": "Ein Philosoph",
@@ -468,7 +468,7 @@
   "today": "Für jede öffentliche Demütigung, etwa einen Politiker, der zurückrudern muss.",
   "examples": [
    "Für den Minister war die Entschuldigung ein Gang nach Canossa.",
-   "Ich gehe ihm nicht nach Canossa hinterher."
+   "Ich habe mich entschuldigt, aber nach Canossa gehe ich nicht."
   ],
   "quiz": {
    "question": "Wer sagte „Nach Canossa gehen wir nicht“?",
@@ -687,7 +687,7 @@
     "text": "Die neuere Forschung sieht die Verantwortung eher bei den Juristen, die den Text bearbeitet hatten. Der Drucker hat nur gedruckt, doch sein Name blieb hängen."
    }
   ],
-  "today": "Für entstellte Zitate, verunglückte Übersetzungen und verbalhornte Namen.",
+  "today": "Für entstellte Zitate, verunglückte Übersetzungen und verballhornte Namen.",
   "examples": [
    "Der Liedtext wurde im Bierzelt kräftig verballhornt.",
    "Er verballhornt jeden Fachbegriff."
@@ -972,7 +972,7 @@
   "story": [
    {
     "title": "Der eigene Löffel",
-    "text": "Im Mittelalter besaß jeder seinen eigenen Löffel, oft das einzige persönliche Besteck."
+    "text": "Im Mittelalter besaßen viele ihren eigenen Löffel, neben dem Messer oft das einzige persönliche Besteck."
    },
    {
     "title": "Das Erbe",
@@ -989,11 +989,11 @@
    "So schnell gebe ich den Löffel nicht ab!"
   ],
   "quiz": {
-   "question": "Was besaß im Mittelalter jeder für sich?",
+   "question": "Welches Besteck wurde nach dem Tod weitergegeben?",
    "choices": [
-    "Einen Löffel",
-    "Eine Gabel",
-    "Ein Messer"
+    "Der Löffel",
+    "Die Gabel",
+    "Die Suppenkelle"
    ],
    "answer": 0
   }
@@ -1198,7 +1198,7 @@
    },
    {
     "title": "Das Schlachtfeld",
-    "text": "Die Formel blieb im Soldatenjargon erhalten: Wer im Gras liegt und hineinbeißt, ist gefallen."
+    "text": "Das Bild lag im Krieg nahe: Wer im Gras liegt und hineinbeißt, ist gefallen. Ob die deutsche Wendung direkt auf Homer zurückgeht, ist nicht gesichert."
    },
    {
     "title": "Heute",
@@ -1305,7 +1305,7 @@
   "story": [
    {
     "title": "Der Vogelleim",
-    "text": "Vogelfänger bestrichen Zweige mit klebrigem Leim, der Leimrute."
+    "text": "Vogelfänger bestrichen Zweige, die sogenannten Leimruten, mit klebrigem Leim."
    },
    {
     "title": "Die Falle",
@@ -1319,7 +1319,7 @@
   "today": "Man geht jemandem auf den Leim, wenn man sich täuschen lässt.",
   "examples": [
    "Viele sind dem Betrüger auf den Leim gegangen.",
-   "Auf diesen Trick gehe ich nicht mehr auf den Leim."
+   "Diesem Schwindler gehe ich nicht mehr auf den Leim."
   ],
   "quiz": {
    "question": "Was war eine Leimrute?",
@@ -1379,7 +1379,7 @@
   "story": [
    {
     "title": "Die Übergabe",
-    "text": "Beim Kauf eines Grundstücks überreichte man im Mittelalter symbolisch einen grünen Zweig oder eine Erdscholle mit Zweig."
+    "text": "Eine verbreitete Erklärung: Beim Kauf eines Grundstücks überreichte man im Mittelalter symbolisch einen grünen Zweig oder eine Erdscholle mit Zweig."
    },
    {
     "title": "Der Besitz",
@@ -1396,7 +1396,7 @@
    "So kommen wir auf keinen grünen Zweig."
   ],
   "quiz": {
-   "question": "Wofür stand der grüne Zweig?",
+   "question": "Wofür stand der grüne Zweig laut dieser Erklärung?",
    "choices": [
     "Für die Übergabe von Grundbesitz",
     "Für den Frühling",
@@ -1531,7 +1531,7 @@
    },
    {
     "title": "Die Fabel",
-    "text": "Eine Erklärung verweist auf eine Fabel: Der Fuchs riecht den Braten, der als Köder in der Falle liegt, und meidet sie."
+    "text": "Eine Erklärung verweist auf eine Fabel: Ein Bauer lädt ein Tier zum Essen ein, doch an der Tür riecht es den Braten eines Artgenossen und kehrt um."
    },
    {
     "title": "Heute",
@@ -1544,11 +1544,11 @@
    "Die Kinder haben den Braten gerochen: eine Überraschungsparty!"
   ],
   "quiz": {
-   "question": "Wer riecht den Braten in der Fabel?",
+   "question": "Was riecht das Tier in der Fabel?",
    "choices": [
-    "Der Fuchs",
-    "Der Bär",
-    "Der Hase"
+    "Einen gebratenen Artgenossen",
+    "Frisches Brot",
+    "Den Jagdhund"
    ],
    "answer": 0
   }
@@ -1585,7 +1585,7 @@
    "choices": [
     "Mit Wasser",
     "Mit Milch",
-    "Mit Honig"
+    "Mit Bier"
    ],
    "answer": 0
   }
@@ -1786,11 +1786,11 @@
   "story": [
    {
     "title": "Das Schlachtfest",
-    "text": "Beim Schlachten auf dem Hof erhielt jeder Helfer seinen Anteil am Fleisch und Fett."
+    "text": "Eine verbreitete Erklärung: Beim Schlachten auf dem Hof erhielt jeder Helfer seinen Anteil am Fleisch und Fett."
    },
    {
     "title": "Der Anteil",
-    "text": "Sein Fett wegbekommen hieß zunächst: seinen Teil bekommen."
+    "text": "Sein Fett wegbekommen hieß demnach zunächst: seinen Teil bekommen."
    },
    {
     "title": "Ironie",
@@ -1803,7 +1803,7 @@
    "Keine Sorge, der bekommt noch sein Fett weg."
   ],
   "quiz": {
-   "question": "Wann bekam man ursprünglich sein Fett?",
+   "question": "Wann bekam man laut dieser Erklärung sein Fett?",
    "choices": [
     "Beim Schlachtfest",
     "Beim Gottesdienst",
@@ -2311,8 +2311,8 @@
     "text": "Eine andere Deutung erinnert daran, dass in die Wurst alles kommt, was übrig bleibt: Sie ist das Gegenteil von wählerisch."
    },
    {
-    "title": "Wurst und Käse",
-    "text": "In Berlin sagt man auch „Das ist mir Wurscht“ oder „Wurst wie Käse“. Belegt ist die Wendung seit dem 19. Jahrhundert."
+    "title": "Wurst und wurscht",
+    "text": "Vor allem im Süden sagt man „Das ist mir wurscht“. Belegt ist die Wendung seit dem 19. Jahrhundert."
    }
   ],
   "today": "Locker und umgangssprachlich, für Dinge, die einen nicht kümmern.",
@@ -2452,7 +2452,7 @@
   "story": [
    {
     "title": "Der Ritterschlag",
-    "text": "Ein Knappe wurde nach Jahren des Dienens zum Ritter geschlagen. Dabei erhielt er goldene oder silberne Sporen."
+    "text": "Ein Knappe wurde nach Jahren des Dienens zum Ritter geschlagen. Dabei legte man ihm Sporen an, oft goldene."
    },
    {
     "title": "Zeichen des Standes",
@@ -2674,7 +2674,7 @@
   "story": [
    {
     "title": "Ein Hohlmaß",
-    "text": "Ein Scheffel war ein Gefäß zum Messen von Getreide, groß wie ein Eimer."
+    "text": "Ein Scheffel war ein Gefäß zum Messen von Getreide, je nach Region unterschiedlich groß."
    },
    {
     "title": "Die Bergpredigt",
@@ -3196,7 +3196,7 @@
    },
    {
     "title": "Süße Worte",
-    "text": "Honig ist seit der Antike das Bild für süße, schmeichelnde Rede. Schon Homer nennt den Redner Nestor süßer als Honig."
+    "text": "Honig ist seit der Antike das Bild für süße, schmeichelnde Rede. Schon bei Homer fließt dem Redner Nestor die Rede süßer als Honig von der Zunge."
    },
    {
     "title": "Nicht Mund, sondern Maul",
@@ -3331,7 +3331,7 @@
  },
  {
   "id": "de-pleite-gehen",
-  "expression": "Pleite gehen",
+  "expression": "Pleitegehen",
   "meaning": "Zahlungsunfähig werden.",
   "level": 1,
   "theme": "trade",

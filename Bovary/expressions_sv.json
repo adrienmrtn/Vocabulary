@@ -14,7 +14,7 @@
    },
    {
     "title": "Den längre formen",
-    "text": "Talesättet har en längre form: det är ingen ko på isen så länge rumpan är på land. Så länge bakdelen är kvar på stranden kan kon backa och ingen skada är skedd."
+    "text": "Talesättet har en längre form: det är ingen ko på isen så länge rumpan är i land. Så länge bakdelen är kvar på stranden kan kon backa och ingen skada är skedd."
    },
    {
     "title": "Lugn i stormen",
@@ -30,7 +30,7 @@
    "question": "Hur lyder den längre formen av talesättet?",
    "choices": [
     "… så länge bonden ser på",
-    "… så länge rumpan är på land",
+    "… så länge rumpan är i land",
     "… så länge isen är tjock"
    ],
    "answer": 1
@@ -532,7 +532,7 @@
    },
    {
     "title": "Julottan",
-    "text": "Kyrkan förlade gudstjänster till denna tidiga stund. Julottan, ottesången på juldagens morgon, hölls tidigt i mörkret, och folk åkte dit i mörkret med facklor."
+    "text": "Kyrkan förlade gudstjänster till denna tidiga stund. Julottan, gudstjänsten på juldagens morgon, hölls före gryningen, och folk åkte dit i mörkret med facklor."
    },
    {
     "title": "Morgonpigg",
@@ -610,7 +610,7 @@
    },
    {
     "title": "Rättarting",
-    "text": "Rättarting var ett vanligt ting där man dömde. Tillsammans blev orden en högtidlig formel för en grundlig uppgörelse."
+    "text": "Även rättarting var ett ting där man dömde i kungens namn. Tillsammans blev orden en högtidlig formel för en grundlig uppgörelse."
    }
   ],
   "today": "Om stränga utfrågningar och uppgörelser, ofta med en ironisk ton.",
@@ -860,7 +860,7 @@
   "hook": "Vad är en sordin, och hur dämpar den glädjen?",
   "story": [
    {
-    "title": "Ett musikinstrument",
+    "title": "En dämpare",
     "text": "En sordin är en dämpare för musikinstrument. På en fiol sätts den på stallet och gör tonen svagare och mattare; i en trumpet sätts den i klockan."
    },
    {
@@ -1360,11 +1360,11 @@
   "story": [
    {
     "title": "Fabeln",
-    "text": "Aisopos och La Fontaine berättade om jägare som sålde skinnet av en björn innan de fångat den."
+    "text": "La Fontaine berättade 1668 om två vänner som sålde skinnet av en björn innan de fångat den."
    },
    {
     "title": "Varning",
-    "text": "Björnen kom undan och jägarna satt kvar med en skuld."
+    "text": "När björnen dök upp blev de skräckslagna, och affären gick om intet."
    }
   ],
   "today": "Vi varnar för att glädjas för tidigt.",
@@ -1375,7 +1375,7 @@
   "quiz": {
    "question": "Vem berättade fabeln?",
    "choices": [
-    "Aisopos och La Fontaine",
+    "La Fontaine",
     "Astrid Lindgren",
     "Bröderna Grimm"
    ],
@@ -1652,16 +1652,16 @@
   "meaning": "Misstänka att något är fel.",
   "level": 2,
   "theme": "farm",
-  "era": "Folkligt språk",
-  "hook": "Vad har ugglor i mossen att göra med misstankar?",
+  "era": "Från danskan",
+  "hook": "Var det verkligen ugglor?",
   "story": [
    {
-    "title": "Signaler i natten",
-    "text": "Enligt en förklaring härmade rövare och tjuvskyttar ugglans rop för att signalera till varandra i skogen. Den som hörde ugglor i mossen anade fara."
+    "title": "Vargar, inte ugglor",
+    "text": "Uttrycket kommer från danskan. Ursprungligen var det ulve, vargar, i mossen, och ordet kunde i dansk dialekt låta nästan som ugglor."
    },
    {
-    "title": "Osäkert",
-    "text": "Förklaringen är populär men osäker. Uttrycket är i alla fall typiskt svenskt."
+    "title": "Vargen försvann",
+    "text": "När vargarna försvann från Danmark blev orden obegripliga, och vargarna blev ugglor. Så kom uttrycket till svenskan."
    }
   ],
   "today": "Vi säger det när vi misstänker något skumt.",
@@ -1670,11 +1670,11 @@
    "Revisorn anade ugglor i mossen."
   ],
   "quiz": {
-   "question": "Vad gjorde rövarna enligt förklaringen?",
+   "question": "Vilket djur fanns ursprungligen i mossen?",
    "choices": [
-    "Sjöng",
-    "Härmade ugglan",
-    "Tände eld"
+    "Räven",
+    "Vargen",
+    "Björnen"
    ],
    "answer": 1
   }
@@ -2119,7 +2119,7 @@
   "story": [
    {
     "title": "Rävens rykte",
-    "text": "Räven är listans symbol i europeisk folktro, från Mikael Räv i medeltida djurfabler."
+    "text": "Räven är listans symbol i europeisk folktro, från de medeltida djurfablernas räv till Mickel Räv i sagorna."
    },
    {
     "title": "Oklart ursprung",
@@ -2155,8 +2155,8 @@
     "text": "Den tyske munken Thomas Murner använde bilden 1512 i satiren Narrenbeschwörung."
    },
    {
-    "title": "Gemensamt bad",
-    "text": "Förr badade hela familjen i samma vatten. Det sista barnet kunde nästan försvinna i det grumliga vattnet."
+    "title": "En modern myt",
+    "text": "Det berättas att hela familjen badade i samma vatten, så grumligt att ett barn kunde försvinna i det. Det är en modern myt; bilden är bara en överdrift."
    }
   ],
   "today": "Används i debatter om reformer som går för långt.",
@@ -2345,7 +2345,7 @@
   "meaning": "Offentligt be om ursäkt och krypa till korset.",
   "level": 2,
   "theme": "stage",
-  "era": "Sent 1900-tal",
+  "era": "2000-talet",
   "hook": "Varför just en pudel?",
   "story": [
    {
@@ -2354,7 +2354,7 @@
    },
    {
     "title": "Modern politik",
-    "text": "Uttrycket blev vanligt i svensk politik och media mot slutet av 1900-talet. Exakt vem som myntade det är oklart."
+    "text": "Uttrycket blev vanligt i svensk politik och media i början av 2000-talet. Exakt vem som myntade det är omtvistat."
    }
   ],
   "today": "Om offentliga ursäkter, ofta efter skandaler.",
@@ -2474,7 +2474,7 @@
  {
   "id": "sv-ha-is-i-magen",
   "expression": "Ha is i magen",
-  "meaning": "Vara lugn och kallsinnig under press.",
+  "meaning": "Behålla lugnet under press.",
   "level": 1,
   "theme": "war",
   "era": "1900-talet",
@@ -2990,7 +2990,7 @@
    "Det var en pyrrhusseger för bolaget."
   ],
   "quiz": {
-   "question": "Vem besegrade Pyrrhus?",
+   "question": "Vilka vann Pyrrhus över vid Asculum?",
    "choices": [
     "Romarna",
     "Perserna",

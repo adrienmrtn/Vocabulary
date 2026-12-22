@@ -27,14 +27,14 @@
   "era": "Lumea satului",
   "hook": "Ce se bătea, de fapt, în piuă?",
   "story": [
-   {"title": "Piua", "text": "Piua era o instalație țărănească pusă în mișcare de apă, în care se băteau țesăturile de lână ca să se îndesească. Așa se obțineau dimia și postavul gros pentru hainele de iarnă."},
+   {"title": "Piua", "text": "Piua era o instalație țărănească pusă în mișcare de apă, în care se băteau țesăturile de lână ca să se îndesească. Așa se obțineau dimia și postavul gros. Tot piuă se numea și vasul în care se pisau boabele."},
    {"title": "Fără stofă", "text": "Ciocanele de lemn loveau neîncetat. Dacă în piuă n-ai fi pus decât apă, zgomotul ar fi fost același, dar din atâta bătaie nu ieșea nimic."},
    {"title": "Vorbă multă", "text": "Imaginea s-a mutat la vorbă: cel care bate apa în piuă face mult zgomot și repetă aceleași lucruri fără niciun rezultat."}
   ],
   "today": "O spunem despre ședințe lungi, discuții care se învârt în cerc sau explicații de prisos.",
   "examples": ["Două ore am bătut apa în piuă și n-am hotărât nimic.", "Nu mai bate apa în piuă, am înțeles de prima dată."],
   "quiz": {"question": "Ce se bătea în piuă?",
-           "choices": ["Grâul", "Strugurii", "Țesăturile de lână"],
+           "choices": ["Untul", "Strugurii", "Țesăturile de lână"],
            "answer": 2}
  },
  {
@@ -313,13 +313,13 @@
   "hook": "Cine a fost Pazvante și de ce i se pomenește vremea?",
   "story": [
    {"title": "Pașa de la Vidin", "text": "Osman Pazvantoglu a fost pașa de la Vidin, pe malul bulgăresc al Dunării. La sfârșitul secolului al XVIII-lea s-a răsculat împotriva sultanului și și-a făcut acolo un fel de stăpânire proprie."},
-   {"title": "Prădăciunile", "text": "În jurul anului 1800, cetele lui au trecut de mai multe ori Dunărea și au prădat sate și târguri din Oltenia și din Țara Românească. Lumea le-a ținut minte cu groază."},
+   {"title": "Prădăciunile", "text": "În jurul anului 1800, cetele lui au trecut de mai multe ori Dunărea și au prădat sate și târguri din Oltenia și din restul Țării Românești. Lumea le-a ținut minte cu groază."},
    {"title": "Pazvante Chiorul", "text": "Poreclit Chiorul, Pazvante a rămas în limbă ca simbol al unor vremuri haotice și primitive. A spune că ceva e de pe vremea lui Pazvante înseamnă că e vechi și depășit."}
   ],
   "today": "O spunem despre aparatura învechită, despre metode depășite sau despre obiceiuri care nu mai au ce căuta azi.",
   "examples": ["Calculatorul din secretariat e de pe vremea lui Pazvante.", "Aici se lucrează ca pe vremea lui Pazvante."],
-  "quiz": {"question": "Al cărui oraș pașă a fost Pazvante?",
-           "choices": ["Al Vidinului", "Al Silistrei", "Al Belgradului"],
+  "quiz": {"question": "În ce oraș a fost pașă Pazvante?",
+           "choices": ["La Vidin", "La Silistra", "La Belgrad"],
            "answer": 0}
  },
  {
@@ -412,7 +412,7 @@
    {"title": "Alte păreri", "text": "Unii etnologi observă că un ort era prea puțin pentru o înmormântare și văd în el mai degrabă un dar simbolic. Oricum ar fi, a da ortul popii a rămas un fel glumeț de a spune că cineva a murit."}
   ],
   "today": "O spunem, cu umor negru, despre oameni, dar și despre mașini sau aparate care au încetat să funcționeze.",
-  "examples": ["Bătrânul Dacia a dat ortul popii pe autostradă.", "Mai aveam puțin și dădeam ortul popii de frică."],
+  "examples": ["Bătrâna Dacia a dat ortul popii pe autostradă.", "Mai aveam puțin și dădeam ortul popii de frică."],
   "quiz": {"question": "Ce înseamnă cuvântul german Ort, de la care vine ortul?",
            "choices": ["Sfert", "Argint", "Ban"],
            "answer": 0}
@@ -618,7 +618,7 @@
    },
    {
     "title": "Purtarea",
-    "text": "A-ți lua nasul la purtare înseamnă că nasul tău „se poartă” urât, adică tu te porți obraznic."
+    "text": "Originea exactă a expresiei nu e sigură, dar sensul e limpede: cine își ia nasul la purtare întrece măsura și se poartă obraznic."
    },
    {
     "title": "Astăzi",
@@ -1206,7 +1206,7 @@
   "story": [
    {
     "title": "Chiulul",
-    "text": "„Chiul” vine, după cele mai multe dicționare, din turcescul „kul”, care înseamnă rob sau slujitor."
+    "text": "„Chiul” vine, după cele mai multe dicționare, din turcă. Cuvântul de la care a pornit este însă discutat."
    },
    {
     "title": "Sensul",
@@ -1420,7 +1420,7 @@
  {
   "id": "ro-a-fi-cu-sufletul-la-gura",
   "expression": "A fi cu sufletul la gură",
-  "meaning": "A fi gâfâit sau foarte emoționat.",
+  "meaning": "A gâfâi, a avea răsuflarea tăiată sau a fi foarte emoționat.",
   "level": 1,
   "theme": "church",
   "era": "Folclor",
@@ -1439,7 +1439,7 @@
     "text": "Ești cu sufletul la gură când ești emoționat sau fără suflare."
    }
   ],
-  "today": "E cu sufletul la gură cine e gâfâit sau foarte agitat.",
+  "today": "E cu sufletul la gură cine abia mai răsuflă sau e foarte agitat.",
   "examples": [
    "A ajuns cu sufletul la gură la gară.",
    "Am așteptat cu sufletul la gură rezultatul."
@@ -1983,7 +1983,7 @@
   "story": [
    {
     "title": "Darul zeilor",
-    "text": "După Hesiod, Zeus a trimis-o pe Pandora pe pământ cu un vas pe care nu avea voie să-l deschidă."
+    "text": "După Hesiod, Zeus a trimis-o pe Pandora printre oameni. În varianta cunoscută azi, avea un vas pe care nu avea voie să-l deschidă."
    },
    {
     "title": "Curiozitatea",
@@ -2645,7 +2645,7 @@
   "level": 3,
   "theme": "church",
   "era": "1077",
-  "hook": "De ce a stat un împărat trei zile în zăpadă?",
+  "hook": "De ce a stat un rege trei zile în zăpadă?",
   "story": [
    {
     "title": "Conflictul",
