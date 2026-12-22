@@ -1,0 +1,28 @@
+# A lesson of the onboarding, read down one page: each tap on "Continue" brings
+# the next passage, "Finish" the bravo ${BRAVO}. Pictures: ${SHOT}_1, _2…, ${SHOT}_bravo.
+appId: com.vikstudios.bovary
+---
+- evalScript: ${output.passage = 1}
+- runFlow:
+    file: see.yaml
+    env:
+      TEXT: ${TEXT}
+      SHOT: ${SHOT + '_1'}
+- repeat:
+    times: 8
+    while:
+      notVisible: "Finish"
+    commands:
+      - runFlow: anr.yaml
+      - tapOn: "Continue"
+      - waitForAnimationToEnd:
+          timeout: 3000
+      - evalScript: ${output.passage = output.passage + 1}
+      - takeScreenshot: ${SHOT + '_' + output.passage}
+- tapOn: "Finish"
+- runFlow:
+    file: page.yaml
+    env:
+      TEXT: ${BRAVO}
+      SHOT: ${SHOT + '_bravo'}
+      BUTTON: "Continue"

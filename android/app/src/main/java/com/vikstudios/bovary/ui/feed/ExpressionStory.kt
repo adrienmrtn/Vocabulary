@@ -1,6 +1,5 @@
 package com.vikstudios.bovary.ui.feed
 
-import android.content.Intent
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
@@ -33,6 +32,7 @@ import androidx.compose.foundation.shape.GenericShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.FormatQuote
 import androidx.compose.material.icons.filled.Share
@@ -51,49 +51,68 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.R
 import com.vikstudios.bovary.analytics.Analytics
+import com.vikstudios.bovary.data.ExpressionCatalog
 import com.vikstudios.bovary.data.ExpressionProgress
+import com.vikstudios.bovary.data.Glossary
 import com.vikstudios.bovary.data.Idiom
-import com.vikstudios.bovary.data.Translations
+import com.vikstudios.bovary.data.League
+import com.vikstudios.bovary.data.Quotes
+import com.vikstudios.bovary.data.capitals
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
+import com.vikstudios.bovary.ui.components.FitImage
+import com.vikstudios.bovary.ui.components.GlossaryNotes
+import com.vikstudios.bovary.ui.components.LessonText
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.card
+import com.vikstudios.bovary.ui.components.link
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
+import com.vikstudios.bovary.ui.onboarding.kit.TagPill
+import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
+import com.vikstudios.bovary.ui.slab
+import com.vikstudios.bovary.ui.tracked
+import kotlin.math.min
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
 
 /**
- * The story of an expression, told one chapter at a time: each tap brings
- * the next, the bar on top fills, and a question closes it.
+ * The story of an expression: first a guess at what it means, then the story,
+ * told one chapter at a time. Each tap brings the next, the bar on top fills, and a question closes it.
  * (`ExpressionStoryView` on iOS.)
  */
 @Composable
 fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
-    var chaptersShown by rememberSaveable(item.id) { mutableIntStateOf(1) }
+    // None at first: the member guesses the meaning before the story begins.
+    var chaptersShown by rememberSaveable(item.id) { mutableIntStateOf(0) }
     var picked by rememberSaveable(item.id) { mutableStateOf<Int?>(null) }
     val allShown = chaptersShown >= item.story.size
     // The chapters, then the question: what the bar on top counts.
@@ -107,7 +126,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
     DisposableEffect(item.id) {
         val opened = System.currentTimeMillis()
         Analytics.track("expression_story_opened", mapOf("id" to item.id, "level" to item.level))
-        if (item.story.size <= 1) ExpressionProgress.markRead(item.id)
+        if (item.story.isEmpty()) ExpressionProgress.markRead(item.id)
         onDispose {
             Analytics.track("expression_story_closed", mapOf("id" to item.id, "chapters" to shownNow,
                 "seconds" to ((System.currentTimeMillis() - opened) / 1000).toInt()))
@@ -115,57 +134,32 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
     }
     // A new chapter comes to the top of the page.
     LaunchedEffect(chaptersShown) {
-        if (chaptersShown <= 1) return@LaunchedEffect
+        if (chaptersShown == 0) return@LaunchedEffect
         delay(150)
         tops[chaptersShown - 1]?.let { scroll.animateScrollTo((chaptersTop + it).toInt(), tween(500)) }
     }
 
-    Column(Modifier.fillMaxSize().background(Palette.cream)) {
-        // The way out, and how far into the story the member is.
-        Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 10.dp),
-            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-            val close = tr("Close")
-            Box(Modifier.size(40.dp).semantics { contentDescription = close }.clip(CircleShape).background(Color.White)
-                .border(1.dp, Palette.line, CircleShape).pressable { Haptics.tap(); onClose() },
-                contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp))
-            }
-            Row(Modifier.weight(1f), horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-                repeat(maxOf(steps, 1)) { index ->
-                    val fill by animateColorAsState(if (index < done) item.color else Palette.line, tween(300), label = "step")
-                    Box(Modifier.weight(1f).height(6.dp).clip(CircleShape).background(fill))
-                }
-            }
-        }
+    GlossaryNotes { Column(Modifier.fillMaxSize().background(Palette.cream)) {
+        StoryHeader(steps, done, onClose)
         Column(
             Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll)
                 .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 48.dp),
             verticalArrangement = Arrangement.spacedBy(18.dp),
         ) {
             Hero(item)
-            Column(Modifier.onGloballyPositioned { chaptersTop = it.positionInParent().y },
+            Guess(item)
+            if (chaptersShown > 0) Column(Modifier.onGloballyPositioned { chaptersTop = it.positionInParent().y },
                 verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 item.story.take(chaptersShown).forEachIndexed { index, chapter ->
-                    Column(
-                        Modifier.fillMaxWidth().rise().card(18.dp).padding(18.dp)
-                            .onGloballyPositioned { tops[index] = it.positionInParent().y },
-                        verticalArrangement = Arrangement.spacedBy(10.dp),
-                    ) {
-                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Box(Modifier.size(28.dp).clip(CircleShape).background(item.color), contentAlignment = Alignment.Center) {
-                                Text("${index + 1}", style = sans(14, FontWeight.Bold), color = Color.White)
-                            }
-                            Text(chapter.title, style = serif(22), color = Palette.ink)
-                        }
-                        Text(chapter.text, style = serif(19, bold = false).copy(lineHeight = 28.sp),
-                            color = Palette.ink.copy(alpha = 0.88f))
-                    }
+                    ChapterCard(index + 1, chapter,
+                        Modifier.onGloballyPositioned { tops[index] = it.positionInParent().y })
                 }
             }
             if (allShown) {
                 After(item, picked, Modifier.rise(), onPick = { picked = it }, onClose = onClose)
             } else {
-                PrimaryButton("Continue the story", Modifier.padding(top = 4.dp), haptic = false) {
+                PrimaryButton(if (chaptersShown == 0) "Read the story" else "Continue the story",
+                    Modifier.padding(top = 4.dp).testTag("story_next"), haptic = false) {
                     Haptics.page()
                     chaptersShown += 1
                     if (chaptersShown >= item.story.size) {
@@ -175,44 +169,125 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
                 }
             }
         }
+    } }
+}
+
+/** The way out, and how far into the story the member is. */
+@Composable
+internal fun StoryHeader(steps: Int, done: Int, onClose: () -> Unit) {
+    Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 20.dp, top = 6.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+        val close = tr("Close")
+        Box(Modifier.size(48.dp).semantics { contentDescription = close; role = Role.Button }.clip(CircleShape)
+            .background(Color.White).border(1.dp, Palette.line, CircleShape).pressable { Haptics.tap(); onClose() },
+            contentAlignment = Alignment.Center) {
+            Icon(Icons.Filled.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp))
+        }
+        Row(Modifier.weight(1f).clearAndSetSemantics { }, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+            repeat(maxOf(steps, 1)) { index ->
+                val fill by animateColorAsState(if (index < done) Palette.brandBlue else Palette.line, tween(300), label = "step")
+                Box(Modifier.weight(1f).height(6.dp).background(fill, CircleShape))
+            }
+        }
+    }
+}
+
+/** One chapter of a story or of an answer, numbered. Its text marks foreign words and titles in *italics*. */
+@Composable
+internal fun ChapterCard(number: Int, chapter: Idiom.Chapter, modifier: Modifier = Modifier) {
+    Column(modifier.fillMaxWidth().rise().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(28.dp).background(Palette.brandBlue, CircleShape), contentAlignment = Alignment.Center) {
+                Text("$number", style = sans(14, FontWeight.Bold), color = Color.White, maxLines = 1)
+            }
+            Text(chapter.title, style = serif(22).copy(lineHeight = 28.sp), color = Palette.ink,
+                modifier = Modifier.semantics { heading() })
+        }
+        Text(remember(chapter) { Glossary.link(LessonText.styled(chapter.text)) }, style = serif(19, bold = false).copy(lineHeight = 28.sp),
+            color = Palette.ink.copy(alpha = 0.88f))
     }
 }
 
 @Composable
 private fun Hero(item: Idiom) {
-    Column(Modifier.rise().padding(bottom = 6.dp).semantics(mergeDescendants = true) { heading() },
-        verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Column(Modifier.rise().padding(bottom = 6.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            IconDisc(item.icon, item.color, 46.dp)
+            FitImage(item.art, Modifier.size(50.dp).background(Palette.blueTint, CircleShape).padding(7.dp))
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 if (item.era.isNotEmpty()) {
-                    Text(item.era.uppercase(Translations.language.locale),
-                        style = sans(12, FontWeight.Bold).copy(letterSpacing = 1.2.sp), color = item.color)
+                    Text(item.era.capitals(), style = sans(12, FontWeight.Bold).tracked(1.2), color = Palette.brandBlue)
                 }
                 Text(tr(when (item.level) { 1 -> "Everyday"; 2 -> "Refined"; else -> "Rare" }),
                     style = sans(13, FontWeight.SemiBold), color = Palette.muted)
             }
         }
-        Text(item.expression, style = serif(38), color = Palette.ink)
-        Text(item.meaning, style = serif(19, bold = false), color = Palette.ink.copy(alpha = 0.72f))
+        TagPill(tr("Expression"), fill = Palette.blueTint)
+        Text(Quotes.ensure(item.expression), style = slab(32).copy(lineHeight = 39.sp), color = Palette.ink,
+            modifier = Modifier.semantics { heading() })
+        if (item.hook.isNotEmpty()) {
+            Text(item.hook, style = serif(20, bold = false).copy(lineHeight = 27.sp).readingItalic(),
+                color = Palette.ink.copy(alpha = 0.75f))
+        }
     }
 }
 
-/** What the expression means today, examples, the closing question, and the ways out. */
+/** "What do you think it means?": three meanings to choose from, before the story tells the right one. */
+@Composable
+private fun Guess(item: Idiom) {
+    val (options, answer) = remember(item.id) { ExpressionCatalog.choices(item) }
+    var picked by rememberSaveable(item.id) { mutableStateOf<Int?>(null) }
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(tr("What do you think it means?"), style = sans(18, FontWeight.SemiBold), color = Palette.ink)
+        Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+            options.forEachIndexed { index, option ->
+                AnswerRow(
+                    option, revealed = picked != null, isAnswer = index == answer, isPicked = index == picked,
+                    ink = Palette.ink, idleFill = Color.White, idleStroke = Palette.line,
+                    style = sans(16, FontWeight.Medium), modifier = Modifier.testTag("expression_answer"),
+                ) {
+                    if (picked == null) {
+                        val right = index == answer
+                        if (right) Haptics.success() else Haptics.error()
+                        picked = index
+                        if (right) League.add(5)
+                        Analytics.track("expression_guessed", mapOf("id" to item.id, "right" to right))
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** The small title of a card, with its icon. */
+@Composable
+internal fun CardHeading(icon: ImageVector, title: String) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        Icon(icon, null, tint = Palette.brandBlue, modifier = Modifier.size(16.dp))
+        Text(tr(title), style = sans(13, FontWeight.Bold), color = Palette.brandBlue, modifier = Modifier.semantics { heading() })
+    }
+}
+
+/** What the expression means, examples, the closing question, and the ways out. */
 @Composable
 private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -> Unit, onClose: () -> Unit) {
     val context = LocalContext.current
     Column(modifier, verticalArrangement = Arrangement.spacedBy(18.dp)) {
-        Column(Modifier.fillMaxWidth().card(18.dp).padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Icon(Icons.Filled.FormatQuote, null, tint = item.color, modifier = Modifier.size(16.dp))
-                Text(tr("Today"), style = sans(13, FontWeight.Bold), color = item.color)
+        Column(Modifier.fillMaxWidth().background(Palette.blueTint, RoundedCornerShape(20.dp)).padding(18.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            CardHeading(Icons.AutoMirrored.Filled.MenuBook, "What it means")
+            Text(item.meaning, style = slab(21).copy(lineHeight = 27.sp), color = Palette.ink)
+            if (item.today.isNotEmpty()) {
+                Text(item.today, style = serif(18, bold = false).copy(lineHeight = 25.sp), color = Palette.ink.copy(alpha = 0.8f))
             }
-            Text(item.today, style = serif(19, bold = false), color = Palette.ink)
-            item.examples.forEach { example ->
-                Row(Modifier.padding(top = 2.dp).height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Box(Modifier.width(3.dp).fillMaxHeight().clip(CircleShape).background(item.color))
-                    Text(example, style = serif(18, bold = false).copy(fontStyle = FontStyle.Italic), color = Palette.ink)
+        }
+        if (item.examples.isNotEmpty()) {
+            Column(Modifier.fillMaxWidth().card().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                CardHeading(Icons.Filled.FormatQuote, "In a sentence")
+                item.examples.forEach { example ->
+                    Row(Modifier.padding(top = 2.dp).height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Box(Modifier.width(3.dp).fillMaxHeight().background(Palette.brandBlue, CircleShape))
+                        Text(example, style = serif(18, bold = false).copy(lineHeight = 25.sp).readingItalic(), color = Palette.ink)
+                    }
                 }
             }
         }
@@ -247,12 +322,12 @@ private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -
             }
         }
         Row(
-            Modifier.fillMaxWidth().height(52.dp).clip(CircleShape).background(Color.White)
+            Modifier.fillMaxWidth().heightIn(min = 52.dp).clip(CircleShape).background(Color.White)
                 .border(1.5.dp, Palette.line, CircleShape)
                 .pressable {
-                    val text = "${item.expression} — ${item.meaning}\n\n${item.story.firstOrNull()?.text ?: ""}"
-                    val intent = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
-                    context.startActivity(Intent.createChooser(intent, null))
+                    Haptics.tap()
+                    context.shareText("${Quotes.wrap(item.expression)}\n${item.meaning}\n\n" +
+                        "${LessonText.plain(item.story.firstOrNull()?.text ?: "")}\n\n$invitation")
                 },
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
@@ -266,9 +341,9 @@ private fun After(item: Idiom, picked: Int?, modifier: Modifier, onPick: (Int) -
 
 /** Emma's three moods at the end of a story. */
 enum class EmmaPose(val image: Int) {
-    THINK(R.drawable.emma_think),
-    CHEER(R.drawable.emma_cheer),
-    KIND(R.drawable.emma_kind),
+    THINK(R.drawable.mascot_think),
+    CHEER(R.drawable.mascot_cheer),
+    KIND(R.drawable.mascot_zen),
 }
 
 /** The little point of Emma's bubble, towards her. */

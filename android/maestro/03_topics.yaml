@@ -1,15 +1,16 @@
-# The Topics tab: the free topic, then a locked one (the offer shows).
+# The Explore tab: the free topic, a locked one (the offer shows), the
+# shortcuts, then the other three sections.
 appId: com.vikstudios.bovary
 ---
 - launchApp
 - runFlow:
     file: common/wait_for.yaml
     env:
-      TEXT: "Topics"
-- tapOn: "Topics"
+      TEXT: "Explore"
+- tapOn: "Explore"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
-    visible: "Explore topics"
+    visible: "Word stories|Favorites"
     timeout: 5000
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
@@ -65,3 +66,20 @@ appId: com.vikstudios.bovary
 - runFlow: common/anr.yaml
 - takeScreenshot: 03_08_own_words
 - back
+- waitForAnimationToEnd
+# Speeches, quotes and expressions
+- tapOn: "Speeches"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 03_09_speeches
+- tapOn: "Quotes"
+- waitForAnimationToEnd
+- takeScreenshot: 03_10_quotes
+- tapOn: "Expressions"
+- waitForAnimationToEnd
+- takeScreenshot: 03_11_expressions
+- tapOn:
+    text: "Words"
+    index: 0
+- waitForAnimationToEnd
+- takeScreenshot: 03_12_words_again

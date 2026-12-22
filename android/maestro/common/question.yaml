@@ -1,0 +1,22 @@
+# A question of the onboarding: ticks ${ANSWER}, keeps the picture as ${SHOT}, then goes on.
+appId: com.vikstudios.bovary
+---
+- runFlow:
+    file: wait_for.yaml
+    env:
+      TEXT: ${TEXT}
+- waitForAnimationToEnd:
+    timeout: 5000
+- scrollUntilVisible:
+    element: ${ANSWER}
+    direction: DOWN
+- tapOn: ${ANSWER}
+- waitForAnimationToEnd:
+    timeout: 3000
+- runFlow: anr.yaml
+- takeScreenshot: ${SHOT}
+- runFlow:
+    file: tap_until_gone.yaml
+    env:
+      PAGE: ${TEXT}
+      BUTTON: "Continue"

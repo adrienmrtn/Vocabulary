@@ -1,6 +1,5 @@
 package com.vikstudios.bovary.data
 
-import com.vikstudios.bovary.ui.lessons.LessonCatalog
 
 /**
  * One way to narrow the feed. Every filter reads what the catalogue already
@@ -47,7 +46,7 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
                     Topic.all.firstOrNull { it.name == name }?.slug
                 }.toSet(),
                 seen = store.history.map { it.lemma }.toSet(),
-                today = Catalog.feed.firstOrNull()?.takeIf { today -> pool.any { it.text == today.text } },
+                today = Catalog.wordOfTheDay(),
             )
         }
         val seen = store.history.map { it.lemma }.toSet()
@@ -108,8 +107,8 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
         /**
          * The unfiltered feed: twenty words of the member's difficulty, those
          * never seen first, then those of the topics they chose. The order
-         * changes each day and stays the same all day. Today's word, the one
-         * the widget shows, opens the feed when it fits.
+         * changes each day and stays the same all day. The word of the day
+         * opens the feed whatever its level: it is the same for everyone.
          */
         fun everyday(
             all: List<Word>,
@@ -133,10 +132,22 @@ data class FeedFilter(val kind: Kind, val name: String, val icon: String) {
                 .sortedWith(compareByDescending<IndexedValue<Word>> { rank(it.value) }.thenBy { it.index })
                 .map { it.value }
                 .take(20)
-            if (today != null && (level == 0 || today.level == level)) {
+            if (today != null) {
                 result = (listOf(today) + result.filter { it.text != today.text }).take(20)
             }
             return result
+        }
+
+        /**
+         * What follows today's words, so the feed never ends: the other words
+         * told as lessons (those never seen first), then every other word of
+         * the catalogue. Dealt in a new order each day, the same all day.
+         */
+        fun endless(excluding: Set<String>, day: Long = Days.todayOrdinal()): List<Word> {
+            val seen = UserStore.state.history.map { it.lemma }.toSet()
+            val (told, plain) = Catalog.all.filter { it.text !in excluding }.partition { LessonCatalog.word(it.text) != null }
+            val (known, fresh) = WordPicker.deal(told, day).partition { it.text in seen }
+            return (fresh + known + WordPicker.deal(plain, day)).ifEmpty { WordPicker.deal(Catalog.all, day) }
         }
 
         /**

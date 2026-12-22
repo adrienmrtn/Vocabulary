@@ -1,36 +1,47 @@
-# The Words tab: the feed, a word's story, favourite, bookmark, the feed's
-# options, the crown, then down the feed: a question and an expression with its story.
+# The Words tab: the first card of the feed and what it opens, like, bookmark,
+# the feed's options, the crown, then down the feed: a picture of each page,
+# an expression with its guess and its story, and a question with its answer.
 appId: com.vikstudios.bovary
 ---
 - launchApp
-- runFlow:
-    file: common/wait_for.yaml
-    env:
-      TEXT: "Discover its story"
+- extendedWaitUntil:
+    visible:
+      id: "feed_open"
+    timeout: 60000
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_01_feed
-# The word's story
-- tapOn: "Discover its story"
+# The card's button: the lesson of the word, or its page when it has none.
+- tapOn:
+    id: "feed_open"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_02_story
+- runFlow:
+    when:
+      visible: "Continue"
+    commands:
+      - tapOn: "Continue"
+      - waitForAnimationToEnd:
+          timeout: 3000
+      - takeScreenshot: 02_02b_story_next
 - scroll
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_03_story_bottom
 - back
 - waitForAnimationToEnd
-- assertVisible: "Discover its story"
-# Favourite
-- tapOn: "Favorite"
+- assertVisible:
+    id: "feed_open"
+# Like: the word's own favorite.
+- tapOn: "Like"
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_04_favorited
+- takeScreenshot: 02_04_liked
 # Bookmark: a new collection
 - tapOn: "Add to a collection"
 - runFlow: common/anr.yaml
 - extendedWaitUntil:
     visible: "New collection"
-    timeout: 5000
+    timeout: 10000
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_05_collection_sheet
 - tapOn: "New collection"
@@ -99,99 +110,100 @@ appId: com.vikstudios.bovary
 - takeScreenshot: 02_12_crown_offer
 - runFlow: common/close_offer.yaml
 - waitForAnimationToEnd
-- assertVisible: "Discover its story"
+- assertVisible:
+    id: "feed_open"
 - runFlow: common/anr.yaml
 - takeScreenshot: 02_13_back_home
-# Down the feed: a second word, then a question after every second word.
-# The swipes cover more than half the page, so the feed turns whatever speed
-# the emulator gives them (a short directional swipe left it on the first word).
-- swipe:
-    start: "50%, 82%"
-    end: "50%, 12%"
-    duration: 300
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_14_feed_second
+# Down the feed: one card for every kind of page, each with its picture.
+- evalScript: ${output.card = 1}
 - repeat:
-    times: 6
-    while:
-      notVisible: "Guess what it means:|You saw it a moment ago. Which word means:"
+    times: 5
     commands:
-      - swipe:
-          start: "50%, 82%"
-          end: "50%, 12%"
-          duration: 300
-      - waitForAnimationToEnd
-      - runFlow: common/anr.yaml
-- assertVisible: "Guess what it means:|You saw it a moment ago. Which word means:"
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_15_quiz
-- tapOn:
-    id: "feed_answer"
-    index: 0
-- extendedWaitUntil:
-    visible: "Exactly!|Almost. Now you know it."
-    timeout: 5000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_16_quiz_answered
-# An expression: a guess, then its story, chapter by chapter, and its question.
+      - runFlow: common/next_page.yaml
+      - evalScript: ${output.card = output.card + 1}
+      - takeScreenshot: ${'02_14_feed_' + output.card}
+# An expression: its story opens on a guess, then goes chapter by chapter.
 - repeat:
     times: 8
     while:
-      notVisible: "What do you think it means\\?"
+      notVisible: "Read the story"
     commands:
-      - swipe:
-          start: "50%, 82%"
-          end: "50%, 12%"
-          duration: 300
-      - waitForAnimationToEnd
-      - runFlow: common/anr.yaml
-- assertVisible: "What do you think it means\\?"
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_17_expression
+      - runFlow: common/next_page.yaml
+- assertVisible: "Read the story"
+- assertNotVisible: "What do you think it means\\?"
+- takeScreenshot: 02_15_expression
+- tapOn:
+    id: "feed_open"
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: "What do you think it means\\?"
+      SHOT: "02_16_expression_guess"
 - tapOn:
     id: "expression_answer"
     index: 0
 - waitForAnimationToEnd:
     timeout: 3000
 - runFlow: common/anr.yaml
-- takeScreenshot: 02_18_expression_guessed
-- tapOn: "Read the story"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "Continue the story|Done"
-    timeout: 10000
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_19_expression_story
+- takeScreenshot: 02_17_expression_guessed
+- evalScript: ${output.chapter = 0}
 - repeat:
-    times: 8
+    times: 14
     while:
-      visible: "Continue the story"
+      notVisible: "Done"
     commands:
-      - tapOn: "Continue the story"
-      - waitForAnimationToEnd:
-          timeout: 3000
       - runFlow: common/anr.yaml
-- runFlow: common/anr.yaml
+      - runFlow:
+          when:
+            visible:
+              id: "story_next"
+          commands:
+            - tapOn:
+                id: "story_next"
+            - waitForAnimationToEnd:
+                timeout: 3000
+            - evalScript: ${output.chapter = output.chapter + 1}
+            - takeScreenshot: ${'02_18_chapter_' + output.chapter}
+      - runFlow:
+          when:
+            visible:
+              id: "story_answer"
+          commands:
+            - tapOn:
+                id: "story_answer"
+                index: 0
+            - waitForAnimationToEnd:
+                timeout: 3000
+            - takeScreenshot: 02_19_expression_quiz
+      # What comes next may be under the fold.
+      - runFlow:
+          when:
+            notVisible:
+              id: "story_next"
+          commands:
+            - scroll
 - takeScreenshot: 02_20_expression_story_end
+- tapOn: "Done"
+# The feed goes on to the next page by itself.
+- waitForAnimationToEnd
+- assertVisible:
+    id: "feed_open"
+- takeScreenshot: 02_21_feed_moved_on
+# A question, when one comes before the end of the day's pages.
+- repeat:
+    times: 7
+    while:
+      notVisible: "Discover the answer"
+    commands:
+      - runFlow: common/next_page.yaml
+- takeScreenshot: 02_22_question
 - runFlow:
     when:
-      visible:
-        id: "story_answer"
+      visible: "Discover the answer"
     commands:
       - tapOn:
-          id: "story_answer"
-          index: 0
-      - waitForAnimationToEnd:
-          timeout: 3000
-      - takeScreenshot: 02_21_expression_quiz
-- scrollUntilVisible:
-    element: "Done"
-    direction: DOWN
-- tapOn: "Done"
-- waitForAnimationToEnd
-- assertVisible: "Already read"
-- runFlow: common/anr.yaml
-- takeScreenshot: 02_22_expression_read
+          id: "feed_open"
+      - waitForAnimationToEnd
+      - runFlow: common/anr.yaml
+      - takeScreenshot: 02_23_answer
+      - back

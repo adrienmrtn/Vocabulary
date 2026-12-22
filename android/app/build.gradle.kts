@@ -35,7 +35,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = setting("BOVARY_VERSION_CODE", "10").toInt()
-        versionName = "1.1"
+        versionName = "1.2"
 
         // Public values, meant to ship in the app.
         buildConfigField("String", "REVENUECAT_KEY", "\"${setting("REVENUECAT_ANDROID_KEY", "goog_fWGYUIBstRyMnTeMorKpRfgpdGE")}\"")
@@ -109,11 +109,9 @@ abstract class CopyBovaryAssets : DefaultTask() {
         val out = outputDir.get().asFile
         out.deleteRecursively()
         out.mkdirs()
-        val files = source.get().asFile.listFiles().orEmpty().filter {
-            it.name.endsWith(".json") &&
-                (it.name.startsWith("words") || it.name.startsWith("strings_") || it.name.startsWith("expressions_") ||
-                    it.name.startsWith("lessons_") || it.name == "featured.json")
-        }
+        // Every catalogue the app loads sits at the top of `Bovary/`, but for the duels' own texts.
+        val root = source.get().asFile
+        val files = root.listFiles().orEmpty().filter { it.name.endsWith(".json") } + root.resolve("Duels/duel_strings.json")
         check(files.any { it.name == "words.json" }) { "Bovary/words.json is missing" }
         files.forEach { it.copyTo(out.resolve(it.name), overwrite = true) }
     }
@@ -148,22 +146,30 @@ abstract class CopyBovaryResources : DefaultTask() {
         ).forEach { (file, name) -> root.resolve("Fonts/$file.ttf").copyTo(font.resolve("$name.ttf")) }
 
         val drawable = out.resolve("drawable-nodpi").apply { mkdirs() }
-        root.resolve("Assets.xcassets").listFiles().orEmpty()
-            .filter { it.name.endsWith(".imageset") }
+        val names = sortedSetOf<String>()
+        // Folders of the catalogue included. Android names are lower case only: see `Images.res`.
+        root.resolve("Assets.xcassets").walkTopDown()
+            .filter { it.isDirectory && it.name.endsWith(".imageset") }
             .forEach { set ->
-                val name = set.name.removeSuffix(".imageset")
+                val name = set.name.removeSuffix(".imageset").lowercase().replace('-', '_')
                 val picture = set.listFiles().orEmpty().firstOrNull {
                     it.extension.lowercase() in setOf("png", "jpg", "jpeg")
                 } ?: return@forEach
                 val extension = if (picture.extension.lowercase() == "png") "png" else "jpg"
                 picture.copyTo(drawable.resolve("$name.$extension"))
+                names += name
             }
+        // The pictures are looked up by name, which the resource shrinker cannot see.
+        out.resolve("raw").apply { mkdirs() }.resolve("keep.xml").writeText(
+            "<resources xmlns:tools=\"http://schemas.android.com/tools\"\n    tools:keep=\"" +
+                names.map { it.substringBefore('_') }.distinct().joinToString(",") { "@drawable/${it}_*" } + "\" />\n"
+        )
 
-        // The launcher icon: the iOS app icon (Bovary, the ink drop, on mint), whole
-        // within the part of the adaptive icon a launcher always shows.
+        // The launcher icon: the iOS app icon, whole within the part of the
+        // adaptive icon a launcher always shows, on the blue of its own ground.
         root.resolve("Assets.xcassets/AppIcon.appiconset/AppIcon.png").copyTo(drawable.resolve("app_icon.png"))
         out.resolve("values").apply { mkdirs() }.resolve("icon_colors.xml").writeText(
-            "<resources>\n    <color name=\"icon_background\">#E3FAF7</color>\n</resources>\n"
+            "<resources>\n    <color name=\"icon_background\">#3259AE</color>\n</resources>\n"
         )
         out.resolve("drawable").apply { mkdirs() }.resolve("icon_foreground.xml").writeText(
             """
@@ -228,6 +234,12 @@ dependencies {
     implementation(libs.googleid)
     implementation(libs.play.review)
     implementation(libs.facebook.core)
+
+    // The friends' QR code: drawn and read by zxing, seen by CameraX.
+    implementation(libs.zxing.core)
+    implementation(libs.camera.camera2)
+    implementation(libs.camera.lifecycle)
+    implementation(libs.camera.view)
 
     testImplementation(libs.junit)
     testImplementation(libs.coroutines.test)

@@ -54,7 +54,7 @@ data class WeekDay(val label: String, val done: Boolean)
 
 object WeekDays {
     /** The row shown in onboarding: a first day done, the week ahead. Labels are keys. */
-    val firstDay = listOf("Tu", "We", "Th", "Fr", "Sa", "Su", "Mo").mapIndexed { index, label ->
+    val firstDay get() = listOf("Tu", "We", "Th", "Fr", "Sa", "Su", "Mo").mapIndexed { index, label ->
         WeekDay(tr(label), index == 0)
     }
 
@@ -140,7 +140,7 @@ fun FlameView(day: Int, lit: Boolean = true, modifier: Modifier = Modifier) {
         }
         Text(
             "$day",
-            fontFamily = Fonts.alegreya, fontWeight = FontWeight.Bold, fontSize = (side * 0.24f).sp,
+            fontFamily = Fonts.family, fontWeight = FontWeight.Bold, fontSize = (side * 0.24f).sp,
             color = if (lit) Color.White else Color(0xFFA9B4C6),
             style = androidx.compose.ui.text.TextStyle(
                 shadow = Shadow(Color(0xFF9A2E00).copy(alpha = 0.9f * catch.coerceIn(0f, 1f)), Offset(0f, side * 0.03f), 0f)),

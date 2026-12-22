@@ -1,5 +1,6 @@
 package com.vikstudios.bovary.ui.components
 
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.Spring
@@ -14,7 +15,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
-import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -37,12 +37,10 @@ import androidx.compose.foundation.shape.GenericShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.RadioButtonChecked
-import androidx.compose.material.icons.filled.RadioButtonUnchecked
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material3.Icon
-import androidx.compose.material3.ripple
 import androidx.compose.material3.Text
+import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -52,19 +50,23 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.RoundRect
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
-import androidx.compose.ui.geometry.CornerRadius
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.drawscope.clipPath
-import androidx.compose.ui.layout.layout
+import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
@@ -75,15 +77,21 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.vikstudios.bovary.data.IconOptions
+import com.vikstudios.bovary.data.Translations
+import com.vikstudios.bovary.data.capitals
 import com.vikstudios.bovary.data.tr
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Images
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
+import com.vikstudios.bovary.ui.tracked
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -163,7 +171,7 @@ fun Modifier.pressable(
 }
 
 /** The warm grey card, with no line around it (`.card()` on iOS). */
-fun Modifier.card(radius: Dp = 20.dp): Modifier {
+fun Modifier.card(radius: Dp = 18.dp): Modifier {
     val shape = RoundedCornerShape(radius)
     return this.clip(shape).background(Palette.mist, shape)
 }
@@ -217,6 +225,8 @@ fun ChoicePill(
     hint: String? = null,
     /** An emoji drawn before the text, such as a flag. */
     emoji: String? = null,
+    /** A picture drawn before the text, such as a flag, by its iOS name. */
+    image: String? = null,
     fill: Color = Palette.mist,
     stroke: Color = Color.Transparent,
     strokeWidth: Dp = 2.dp,
@@ -237,6 +247,7 @@ fun ChoicePill(
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         if (emoji != null) Text(emoji, fontSize = 24.sp)
+        if (image != null) FitImage(image, Modifier.size(30.dp))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(text, style = sans(17, if (hint == null) FontWeight.Medium else FontWeight.SemiBold),
                 color = Palette.ink, maxLines = 3)
@@ -248,16 +259,15 @@ fun ChoicePill(
     }
 }
 
-/** The radio button or tick at the end of a choice. Its size never changes. */
+/** A disc (a rounded square for several answers), filled blue with a white tick once chosen. Its size never changes. */
 @Composable
 fun ChoiceMark(on: Boolean, multiple: Boolean = false) {
-    val icon = when {
-        on && multiple -> Icons.Filled.CheckCircle
-        on -> Icons.Filled.RadioButtonChecked
-        else -> Icons.Filled.RadioButtonUnchecked
+    val shape = RoundedCornerShape(if (multiple) 8.dp else 13.dp)
+    val fill by animateColorAsState(if (on) Palette.brandBlue else Color.White, tween(150), label = "mark")
+    Box(Modifier.size(26.dp).background(fill, shape).border(2.dp, if (on) Palette.brandBlue else Palette.lip, shape),
+        contentAlignment = Alignment.Center) {
+        if (on) Icon(Icons.Filled.Check, contentDescription = null, tint = Color.White, modifier = Modifier.size(16.dp))
     }
-    Icon(icon, contentDescription = null, tint = if (on) Palette.brandBlue else Palette.markOff,
-        modifier = Modifier.size(26.dp))
 }
 
 /** An illustration that fills its frame, cropped, whatever the image's own size. */
@@ -267,12 +277,23 @@ fun FillImage(name: String, modifier: Modifier = Modifier) {
         modifier = modifier)
 }
 
-/** A drawing shown whole inside its frame, never cropped: the isometric drawings, which sit on white. */
+/** A drawing shown whole inside its frame, never cropped. The illustrations have soft corners that follow their size. */
 @Composable
 fun FitImage(name: String, modifier: Modifier = Modifier, ground: Color? = null) {
+    val painter = painterResource(Images.res(name))
+    val corners = if (name.startsWith("iso_")) Modifier.softCorners(painter.intrinsicSize) else Modifier
     // On a tinted ground the white of the drawing takes the ground's colour.
-    Image(painterResource(Images.res(name)), contentDescription = null, contentScale = ContentScale.Fit,
-        modifier = modifier, colorFilter = ground?.let { ColorFilter.tint(it, BlendMode.Multiply) })
+    Image(painter, contentDescription = null, contentScale = ContentScale.Fit,
+        modifier = modifier.then(corners), colorFilter = ground?.let { ColorFilter.tint(it, BlendMode.Multiply) })
+}
+
+/** Rounds the picture itself, wherever it is fitted in the middle of its frame (`SoftSquare` on iOS). */
+private fun Modifier.softCorners(picture: Size): Modifier = drawWithContent {
+    val scale = minOf(size.width / picture.width, size.height / picture.height)
+    val fitted = Size(picture.width * scale, picture.height * scale)
+    val corner = Offset((size.width - fitted.width) / 2, (size.height - fitted.height) / 2)
+    val outline = RoundRect(Rect(corner, fitted), CornerRadius(minOf(fitted.width, fitted.height) * 0.22f))
+    clipPath(Path().apply { addRoundRect(outline) }) { this@drawWithContent.drawContent() }
 }
 
 /** A character on a background: the app icon, as drawn in the app. */
@@ -316,13 +337,26 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
         modifier = modifier.fillMaxWidth().padding(top = 8.dp).semantics { heading() })
 }
 
+/** Today, in the app's language: "Monday 7 December". */
+fun todayLine(): String {
+    val locale = Translations.language.locale
+    val pattern = android.text.format.DateFormat.getBestDateTimePattern(locale, "EEEEdMMMM")
+    return LocalDate.now().format(DateTimeFormatter.ofPattern(pattern, locale))
+}
+
 /**
- * The top of a tab: its title in white on a blue sky with pink clouds, cut by
- * an arc at the bottom, with room for a button on the trailing side. It runs
- * from edge to edge and under the status bar, past the column's own margins.
+ * The top of a tab: today's date and the title in white on a blue sky with
+ * pink clouds, cut by an arc at the bottom, with room for a button on the
+ * trailing side. It runs from edge to edge and under the status bar, past the
+ * column's own margins.
  */
 @Composable
-fun ScreenHeader(title: String, trailing: @Composable () -> Unit = {}) {
+fun ScreenHeader(
+    title: String,
+    /** A small line above the title, already translated; null for none. */
+    eyebrow: String? = remember { todayLine() },
+    trailing: @Composable () -> Unit = {},
+) {
     val bleed = 20.dp
     Box(
         Modifier
@@ -331,34 +365,48 @@ fun ScreenHeader(title: String, trailing: @Composable () -> Unit = {}) {
                 val extra = bleed.roundToPx() * 2
                 val wide = constraints.maxWidth + extra
                 val placeable = measurable.measure(constraints.copy(minWidth = wide, maxWidth = wide))
-                layout(constraints.maxWidth, placeable.height) { placeable.place(-bleed.roundToPx(), 0) }
+                // The arc overlaps the page a little.
+                layout(constraints.maxWidth, placeable.height - 8.dp.roundToPx()) { placeable.place(-bleed.roundToPx(), 0) }
             }
-            .drawBehind {
-                val w = size.width
-                val h = size.height
-                val sky = Path().apply {
-                    moveTo(0f, 0f)
-                    lineTo(w, 0f)
-                    lineTo(w, h - 26.dp.toPx())
-                    quadraticTo(w * 0.49f, h - 74.dp.toPx(), 0f, h - 16.dp.toPx())
-                    close()
-                }
-                clipPath(sky) {
-                    drawRect(Palette.skyBlue)
-                    drawRoundRect(Palette.skyLight, Offset(w * 0.64f, h * 0.30f), Size(70.dp.toPx(), 26.dp.toPx()),
-                        CornerRadius(13.dp.toPx()))
-                    drawCircle(Palette.cloud, 60.dp.toPx(), Offset(30.dp.toPx(), h - 4.dp.toPx()))
-                    drawCircle(Palette.cloud, 55.dp.toPx(), Offset(w - 45.dp.toPx(), h - 3.dp.toPx()))
-                    drawCircle(Palette.cloud, 45.dp.toPx(), Offset(w + 5.dp.toPx(), h - 31.dp.toPx()))
-                }
-            },
+            .skyBackdrop(),
     ) {
-        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 24.dp, end = 20.dp, top = 22.dp, bottom = 58.dp),
-            verticalAlignment = Alignment.CenterVertically) {
-            Text(tr(title), style = serif(30), color = Color.White, modifier = Modifier.weight(1f).semantics { heading() })
+        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = 20.dp, end = 20.dp, top = 14.dp, bottom = 62.dp),
+            verticalAlignment = Alignment.Bottom) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                if (eyebrow != null) {
+                    Text(eyebrow.capitals(), style = sans(12, FontWeight.SemiBold).tracked(1.2),
+                        color = Color.White.copy(alpha = 0.8f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                FitText(tr(title), serif(32), Color.White, Modifier.semantics { heading() }, minScale = 0.7f,
+                    textAlign = TextAlign.Start)
+            }
+            Spacer(Modifier.width(8.dp))
             trailing()
         }
     }
+}
+
+/** The blue sky of a tab header: a paler streak, pink clouds on the lower corners, and a curve where it meets the page. */
+fun Modifier.skyBackdrop(): Modifier = drawBehind {
+    val w = size.width
+    val h = size.height
+    // Mirrored with the text in a right-to-left language, so the streak stays clear of the date.
+    scale(if (layoutDirection == LayoutDirection.Rtl) -1f else 1f, 1f) { clipPath(arcBottom(size, 30.dp.toPx())) {
+        drawRect(Palette.skyBlue)
+        drawRoundRect(Palette.skyLight, Offset(w - 135.dp.toPx(), 13.dp.toPx()), Size(70.dp.toPx(), 26.dp.toPx()),
+            CornerRadius(13.dp.toPx()))
+        drawCircle(Palette.cloud, 60.dp.toPx(), Offset(30.dp.toPx(), h + 6.dp.toPx()))
+        drawCircle(Palette.cloud, 55.dp.toPx(), Offset(w - 45.dp.toPx(), h + 8.dp.toPx()))
+        drawCircle(Palette.cloud, 45.dp.toPx(), Offset(w + 5.dp.toPx(), h - 16.dp.toPx()))
+    } }
+}
+
+/** A rectangle whose bottom edge curves up in the middle (`ArcBottom` on iOS). */
+fun arcBottom(size: Size, rise: Float): Path = Path().apply {
+    lineTo(size.width, 0f)
+    lineTo(size.width, size.height)
+    quadraticTo(size.width / 2, size.height - rise * 1.6f, 0f, size.height)
+    close()
 }
 
 // Onboarding kit (OnboardingKit.swift)

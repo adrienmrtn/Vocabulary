@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="cream">#FFFFFF</color>
-    <color name="brand_blue">#209D90</color>
+    <color name="brand_blue">#3259AE</color>
 
     <style name="Theme.Bovary" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/cream</item>
@@ -10,7 +10,7 @@
         <item name="android:windowLightStatusBar">true</item>
     </style>
 
-    <!-- The window before the first frame: the teal of the splash (SplashView), so nothing flashes. -->
+    <!-- The window before the first frame: the blue of the splash (SplashView), so nothing flashes. -->
     <style name="Theme.Bovary.Starting" parent="Theme.Bovary">
         <item name="android:windowBackground">@color/brand_blue</item>
         <item name="android:windowLightStatusBar">false</item>

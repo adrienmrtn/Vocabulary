@@ -13,7 +13,6 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import com.vikstudios.bovary.MainActivity
 import com.vikstudios.bovary.R
-import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Settings
 import com.vikstudios.bovary.data.tr
@@ -83,7 +82,7 @@ object Notifications {
     fun createChannels(context: Context) {
         val manager = context.getSystemService(NotificationManager::class.java) ?: return
         manager.createNotificationChannel(
-            NotificationChannel(WORDS_CHANNEL, tr("Reminders"), NotificationManager.IMPORTANCE_DEFAULT))
+            NotificationChannel(WORDS_CHANNEL, tr("Notifications"), NotificationManager.IMPORTANCE_DEFAULT))
         runCatching { manager.deleteNotificationChannel(TRIAL_CHANNEL) }
     }
 
@@ -139,7 +138,7 @@ object Notifications {
 
     @android.annotation.SuppressLint("MissingPermission")
     internal fun showWord(context: Context, serial: Long, slot: Int) {
-        val words = Catalog.all
+        val words = WordPool.current()
         if (words.isEmpty() || !allowed(context)) return
         createChannels(context)
         val word = words[WordPlan.Entry(0, slot, 0, serial).wordIndex(words.size)]

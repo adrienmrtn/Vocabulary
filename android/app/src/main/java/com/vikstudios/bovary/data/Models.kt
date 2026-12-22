@@ -65,6 +65,16 @@ object WordPicker {
         return (0 until minOf(size, count)).map { all[((start + it.toLong() * step) % count).toInt()] }
     }
 
+    /** Every item of a list, in an order that turns each day and stays the same all day. */
+    fun <T> deal(all: List<T>, day: Long): List<T> {
+        val count = all.size
+        if (count <= 1) return all
+        var step = 31
+        while (gcd(step, count) != 1) step++
+        val start = ((day * 7) % count).toInt()
+        return (0 until count).map { all[((start + it.toLong() * step) % count).toInt()] }
+    }
+
     /** The first word of the day's feed: the widget's word. */
     fun <T> wordOfTheDay(all: List<T>, day: Long): T? =
         if (all.isEmpty()) null else all[((day * 20) % all.size).toInt()]
@@ -84,9 +94,13 @@ object WordPicker {
      * order. Words the bundle does not know go last, in alphabetical order.
      */
     fun orderLike(downloaded: List<Word>, bundled: List<Word>): List<Word> {
+        // Words the app ships that the download does not have yet stay: an
+        // update can bring words before they are published online.
+        val known = downloaded.map { it.text }.toSet()
+        val merged = downloaded + bundled.filter { it.text !in known }
         val rank = HashMap<String, Int>()
         bundled.forEachIndexed { position, word -> rank.putIfAbsent(word.text, position) }
-        return downloaded.sortedWith { first, second ->
+        return merged.sortedWith { first, second ->
             val a = rank[first.text]
             val b = rank[second.text]
             when {
@@ -133,6 +147,19 @@ object Catalog {
         byLemma = list.associateBy { it.text }
         todaysFeed = null
     }
+
+    /** The lemmas of the bundled file, in its order: the list the word of the day is picked from. */
+    private var bundledLemmas: List<String> = emptyList()
+
+    /**
+     * The word of the day: one word for everyone, the same all day, which
+     * changes at local midnight. Picked in the bundled list and not in a
+     * downloaded catalogue, whose length may differ. As on iOS.
+     */
+    fun wordOfTheDay(day: Long = Days.todayOrdinal()): Word =
+        WordPicker.wordOfTheDay(bundledLemmas, day)?.let { word(it) } ?: WordPicker.wordOfTheDay(all, day) ?: fallback
+
+    fun isWordOfTheDay(lemma: String): Boolean = wordOfTheDay().text == lemma
 
     /** Called when the member changes language. */
     fun reload() {
@@ -200,6 +227,7 @@ object Catalog {
     private fun load(language: AppLanguage): List<Word> {
         val context = context ?: return listOf(fallback)
         val bundled = bundled(context, language)
+        bundledLemmas = bundled.map { it.text }
         val downloaded = runCatching {
             json.decodeFromString<List<Word>>(cacheFile(context, language).readText())
         }.getOrDefault(emptyList())
@@ -258,6 +286,19 @@ object Links {
     const val TERMS = "https://vikstudios.com/bovary/terms"
     const val PRIVACY = "https://vikstudios.com/bovary"
     const val SUPPORT = "https://vikstudios.com/bovary/support"
+
+    /** A new idea for the app, written to the team. */
+    const val SUGGEST = "mailto:support@vikstudios.com?subject=Bovary%20-%20Feature%20suggestion"
+
+    /** The ambassadors' programme of the studio. */
+    const val AMBASSADOR = "https://join.vikstudios.com"
+
+    /** The link shared with a word: it leads to the app. */
+    const val SHARE = "https://taap.it/bovary"
+
+    // The studio's other apps.
+    const val SOPHIA = "https://taap.it/sophia.culture"
+    const val ARTURA = "https://taap.it/artura"
 }
 
 /** The characters and backgrounds a member can combine into an app icon. */
@@ -276,13 +317,13 @@ object IconOptions {
     )
 
     val backgrounds = listOf(
-        Background("Mint", 0xFFE3FAF7),
+        Background("Mint", 0xFFEAF2FF),
         Background("Cream", 0xFFFFF8F4),
         Background("Coral", 0xFFF54B40),
         Background("Mustard", 0xFFFAB128),
         Background("Lime", 0xFFE4F06A),
         Background("Purple", 0xFF762C89),
-        Background("Teal", 0xFF1F8A8C),
+        Background("Teal", 0xFF0061EF),
         Background("Pink", 0xFFF9A8D4),
     )
 }
@@ -298,6 +339,7 @@ data class VoiceOption(val id: String, val name: String) {
                 )
                 AppLanguage.FRENCH -> listOf(VoiceOption("fr-FR", "France"), VoiceOption("fr-CA", "Canada"))
                 AppLanguage.SPANISH -> listOf(VoiceOption("es-ES", "Spain"), VoiceOption("es-MX", "Mexico"))
+                AppLanguage.SPANISH_LATAM -> listOf(VoiceOption("es-MX", "Mexico"), VoiceOption("es-US", "United States"))
                 // One voice: it is named after the language itself.
                 else -> listOf(VoiceOption(language.defaultVoice, language.displayName))
             }

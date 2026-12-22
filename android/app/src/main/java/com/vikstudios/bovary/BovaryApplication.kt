@@ -13,7 +13,6 @@ import com.vikstudios.bovary.billing.Subscriptions
 import kotlinx.coroutines.launch
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.Prefs
-import com.vikstudios.bovary.data.ReviewStore
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.ui.Speaker
@@ -31,8 +30,7 @@ class BovaryApplication : Application() {
         Prefs.init(this)
         Translations.init(this)
         Catalog.init(this)
-        UserStore.load()
-        ReviewStore.load()
+        UserStore.loadAll()
         DiscountWindow.load()
         Speaker.init(this)
         // Before RevenueCat, which is given the install id.

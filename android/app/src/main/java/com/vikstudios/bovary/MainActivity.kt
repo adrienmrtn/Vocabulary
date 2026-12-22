@@ -27,6 +27,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.duels.DuelLinkInbox
 import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.ui.Haptics
@@ -44,7 +45,10 @@ class MainActivity : ComponentActivity() {
         setContent { App() }
         Backend.handle(intent)
         // Not again when the activity is only recreated (a rotation keeps the same intent).
-        if (savedInstanceState == null) trackNotification(intent)
+        if (savedInstanceState == null) {
+            DuelLinkInbox.take(intent?.dataString)
+            trackNotification(intent)
+        }
     }
 
     /** The sign-in link brings the member back here (singleTask). */
@@ -52,6 +56,7 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         Backend.handle(intent)
+        DuelLinkInbox.take(intent.dataString)
         trackNotification(intent)
     }
 

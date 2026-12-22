@@ -1,4 +1,5 @@
-# Profile and Settings, each row; "Delete my data" is left to the next flow.
+# Profile, "Customize the app", then Settings, each row; "Delete my data" is
+# left to the next flow.
 appId: com.vikstudios.bovary
 ---
 - launchApp
@@ -7,43 +8,78 @@ appId: com.vikstudios.bovary
     env:
       TEXT: "Profile"
 - tapOn: "Profile"
-- runFlow: common/anr.yaml
-- extendedWaitUntil:
-    visible: "Customize the app"
-    timeout: 5000
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: "Settings"
+      SHOT: "05_01_profile"
+- scrollUntilVisible:
+    element: "See all"
+    direction: DOWN
+- tapOn: "See all"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 05_01_profile
-- tapOn: "Reminders"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 05_02_reminders
-- scroll
-- runFlow: common/anr.yaml
-- takeScreenshot: 05_03_reminders_bottom
+- takeScreenshot: 05_02_medals
 - back
-- tapOn: "Voices"
 - waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 05_04_voices
-- back
-- assertNotVisible: "Home Screen widgets"
-- assertNotVisible: "App icon"
-- tapOn: "Themes"
-- waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 05_06_themes
-- back
 - scrollUntilVisible:
     element: "History"
     direction: DOWN
-- runFlow: common/anr.yaml
-- takeScreenshot: 05_09_profile_bottom
 - tapOn: "History"
 - waitForAnimationToEnd
 - runFlow: common/anr.yaml
-- takeScreenshot: 05_10_history
+- takeScreenshot: 05_03_history
 - back
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Statistics"
+    direction: DOWN
+- tapOn: "Statistics"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_04_statistics
+- scroll
+- takeScreenshot: 05_04b_statistics_bottom
+- back
+- waitForAnimationToEnd
+# Themes, notifications, voices and the icon
+- scrollUntilVisible:
+    element: "Customize the app"
+    direction: DOWN
+- takeScreenshot: 05_05_profile_bottom
+- tapOn: "Customize the app"
+- runFlow:
+    file: common/see.yaml
+    env:
+      TEXT: "App icon"
+      SHOT: "05_06_customize"
+- assertNotVisible: "Home Screen widgets"
+- tapOn: "Themes"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_07_themes
+- back
+- waitForAnimationToEnd
+- tapOn: "Notifications"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_08_notifications
+- back
+- waitForAnimationToEnd
+- tapOn: "Voices"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_09_voices
+- back
+- waitForAnimationToEnd
+- tapOn: "App icon"
+- waitForAnimationToEnd
+- runFlow: common/anr.yaml
+- takeScreenshot: 05_10_app_icon
+- back
+- waitForAnimationToEnd
+- back
+- waitForAnimationToEnd
 # Settings
 - scrollUntilVisible:
     element: "Settings"
@@ -57,18 +93,7 @@ appId: com.vikstudios.bovary
 - runFlow: common/anr.yaml
 - takeScreenshot: 05_12_language
 - back
-- tapOn: "Reminders"
 - waitForAnimationToEnd
-- runFlow: common/anr.yaml
-- takeScreenshot: 05_13_settings_reminders
-- back
-- tapOn: "Voices"
-- waitForAnimationToEnd
-- back
-- tapOn: "Themes"
-- waitForAnimationToEnd
-- back
-- assertNotVisible: "App icon"
 - scrollUntilVisible:
     element: "Continue with Google"
     direction: DOWN

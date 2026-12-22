@@ -7,6 +7,11 @@
     <!-- The advertising id, for Meta's ads (MetaAds.kt). Declared in Play Console > App content. -->
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
 
+    <!-- To scan a friend's code; asked for on that page only. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
     <queries>
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
@@ -65,6 +70,27 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="bovary" android:host="login-callback" />
+            </intent-filter>
+            <!-- A friend's link or a challenge: bovary-app.com/friend/<handle>, bovary://duel/<handle> (DuelLinks). -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="bovary-app.com" />
+                <data android:host="www.bovary-app.com" />
+                <data android:pathPrefix="/friend/" />
+                <data android:pathPrefix="/add-friend/" />
+                <data android:pathPrefix="/duel/" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="bovary" />
+                <data android:host="friend" />
+                <data android:host="add-friend" />
+                <data android:host="duel" />
             </intent-filter>
         </activity>
 
