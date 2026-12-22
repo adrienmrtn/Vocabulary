@@ -295,6 +295,7 @@ enum LessonText {
 /// meaning at once; the story is kept for the lesson itself.
 struct LessonPage: View {
     let lesson: Lesson
+    var theme: AppTheme = AppTheme.at(0)
     /// The word of the dictionary this lesson tells: its heart is then the
     /// word's own favorite.
     var lemma: String? = nil
@@ -303,7 +304,10 @@ struct LessonPage: View {
     var hint: Bool = false
     /// The room kept free at the bottom for the floating tab bar.
     var bottomRoom: CGFloat = 110
+    /// Puts the word in a collection.
+    var save: (() -> Void)? = nil
     let open: () -> Void
+    @ObservedObject private var store = UserStore.shared
     @State private var liked = false
 
     private var isWord: Bool { lesson.kind == .word }
@@ -311,188 +315,77 @@ struct LessonPage: View {
     /// Only one word a day is the word of the day: the one the widget shows.
     private var isWordOfTheDay: Bool { isWord && Catalog.isWordOfTheDay(lesson.id) }
 
-    var body: some View {
-        GeometryReader { proxy in
-            VStack(alignment: .leading, spacing: 0) {
-                // The picture runs edge to edge under the status bar and ends
-                // on a curve; like and share sit on its lower corner.
-                LessonCover(name: lesson.cover, lesson: lesson)
-                    .frame(width: proxy.size.width, height: proxy.size.height * 0.5)
-                    .clipped()
-                    .clipShape(ArcBottom())
-                    .accessibilityHidden(true)
-                    .overlay(alignment: .bottomTrailing) {
-                        rail
-                            .padding(.trailing, 16)
-                            .padding(.bottom, 26)
-                    }
-                texts
-                    .contentShape(Rectangle())
-                    .onTapGesture {
-                        Haptics.tap()
-                        begin("card")
-                    }
-                    .padding(.horizontal, 24)
-                    .padding(.top, 2)
-                Spacer(minLength: 8)
-                Button {
-                    Haptics.tap()
-                    begin("button")
-                } label: {
-                    HStack(spacing: 8) {
-                        Text(tr("Start"))
-                            .font(.figtree(17, .semibold))
-                        Image(systemName: "play.fill")
-                            .font(.system(size: 11, weight: .bold))
-                    }
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 56)
-                    .background(PillGround())
-                    .padding(.bottom, 3)
-                    .contentShape(Capsule())
-                }
-                .buttonStyle(PressStyle())
-                .padding(.horizontal, 24)
-                ScrollHint(text: hint ? tr("Swipe up for more words") : nil)
-                    .padding(.top, 10)
-                    // The tab bar sits below.
-                    .padding(.bottom, bottomRoom)
-            }
-            .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
+    private var badge: FeedCard<LessonCover, AnyView>.Badge {
+        switch lesson.kind {
+        case .word:
+            return isWordOfTheDay ? .init(text: tr("Word of the day"), art: "obj_idea", ground: .sunYellow)
+                                  : .init(text: tr(lesson.kind.label), art: lesson.kind.art)
+        case .speech: return .init(text: tr(lesson.kind.label), art: lesson.kind.art, ground: .cloud)
+        case .quote: return .init(text: tr(lesson.kind.label), art: lesson.kind.art, ground: .bMint)
         }
-        .background(Color.white)
+    }
+
+    var body: some View {
+        FeedCard<LessonCover, AnyView>(
+            theme: theme,
+            badge: badge,
+            // A word needs no line above it: the badge says what it is.
+            kicker: isWord ? nil : lesson.hand,
+            // A quotation stands between the language's quotation marks.
+            title: lesson.kind == .quote ? Quotes.ensure(lesson.title) : lesson.title,
+            titleSize: isWord ? 38 : 30,
+            titleLines: isWord ? 1 : 2,
+            cta: tr("Start"),
+            hint: hint,
+            bottomRoom: bottomRoom,
+            liked: liked,
+            like: toggleLike,
+            saved: lemma.map { store.isSaved($0) } ?? false,
+            save: lemma == nil ? nil : save,
+            shareText: lesson.shareText,
+            onShare: {
+                Analytics.track("lesson_shared", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": "feed"])
+                Rewards.shared.noteShare()
+            },
+            open: { source in
+                Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": source])
+                open()
+            },
+            cover: { LessonCover(name: lesson.cover, lesson: lesson) },
+            extra: { AnyView(lines) })
         .onAppear {
             LessonPictures.prepare(lesson)
-            if let lemma {
-                liked = UserStore.shared.isFavorite(lemma)
-            } else {
-                liked = LessonProgress.isLiked(lesson.id)
-            }
+            liked = lemma.map { store.isFavorite($0) } ?? LessonProgress.isLiked(lesson.id)
         }
-        .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
-    private func begin(_ source: String) {
-        Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": source])
-        open()
+    @ViewBuilder
+    private var lines: some View {
+        if let pronunciation = lesson.pronunciation, !pronunciation.isEmpty {
+            Text(pronunciation)
+                .font(.figtree(16, .medium))
+                .opacity(0.65)
+                .padding(.top, -6)
+        }
+        if let definition = lesson.definition {
+            // The meaning first, in a word or two: the story waits in the lesson.
+            FeedMeaning(text: definition, theme: theme)
+        } else {
+            Text(LessonText.styled(lesson.hook, size: 16, strong: theme.text))
+                .lineSpacing(4)
+                .fixedSize(horizontal: false, vertical: true)
+        }
     }
 
-    /// The badge over the title: the kind of lesson, with its kit drawing.
-    private var badge: some View {
-        let label = isWordOfTheDay ? "Word of the day" : lesson.kind.label
-        let ground: Color
-        switch lesson.kind {
-        case .word: ground = isWordOfTheDay ? Color.sunYellow : Color.blueTint
-        case .speech: ground = Color.cloud
-        case .quote: ground = Color.bMint
+    private func toggleLike() {
+        liked.toggle()
+        if liked { Haptics.success() } else { Haptics.tap() }
+        if let lemma {
+            if store.isFavorite(lemma) != liked { store.toggleFavorite(lemma) }
+        } else {
+            LessonProgress.setLiked(lesson.id, liked)
         }
-        return HStack(spacing: 6) {
-            Image(isWordOfTheDay ? "obj_idea" : lesson.kind.art)
-                .resizable()
-                .scaledToFit()
-                .frame(width: 20, height: 20)
-                .accessibilityHidden(true)
-            Text(tr(label).uppercased(with: Translations.locale))
-                .font(.figtree(12, .bold))
-                .scriptTracking(0.8)
-                .foregroundStyle(Color.ink)
-                .lineLimit(1)
-        }
-        .padding(.leading, 8)
-        .padding(.trailing, 12)
-        .frame(height: 28)
-        .background(Capsule().fill(ground))
-    }
-
-    private var texts: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            badge
-            VStack(alignment: .leading, spacing: 0) {
-                // A word needs no line above it: the badge says what it is.
-                if !isWord {
-                    Text(lesson.hand)
-                        .font(.figtree(15))
-                        .foregroundStyle(Color.muted)
-                }
-                // A quotation stands between the language's quotation marks.
-                Text(verbatim: lesson.kind == .quote ? Quotes.ensure(lesson.title) : lesson.title)
-                    .font(.slab(isWord ? 38 : 30))
-                    .foregroundStyle(Color.ink)
-                    .lineLimit(isWord ? 1 : 2)
-                    .minimumScaleFactor(0.5)
-                    .accessibilityAddTraits(.isHeader)
-                if let pronunciation = lesson.pronunciation, !pronunciation.isEmpty {
-                    Text(pronunciation)
-                        .font(.figtree(16, .medium))
-                        .foregroundStyle(Color.muted)
-                        .padding(.top, 2)
-                }
-            }
-            if let definition = lesson.definition {
-                // The meaning first, in a word or two: the story waits in the lesson.
-                Text(definition)
-                    .font(.figtree(19, .medium))
-                    .foregroundStyle(Color.ink)
-                    .lineSpacing(3)
-                    .lineLimit(4)
-                    .minimumScaleFactor(0.8)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.horizontal, 16)
-                    .padding(.vertical, 12)
-                    .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.blueTint))
-                    .overlay(alignment: .leading) {
-                        Capsule().fill(Color.brandBlue).frame(width: 4).padding(.vertical, 10)
-                    }
-                Text(tr("Tap Start to discover its story"))
-                    .font(.figtree(14))
-                    .foregroundStyle(Color.muted)
-            } else {
-                Text(LessonText.styled(lesson.hook, size: 16, strong: .ink))
-                    .foregroundStyle(Color.ink)
-                    .lineSpacing(4)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-    }
-
-    /// Like and share, on the trailing side as on a video feed.
-    private var rail: some View {
-        VStack(spacing: 14) {
-            Button {
-                liked.toggle()
-                if liked { Haptics.success() } else { Haptics.tap() }
-                if let lemma {
-                    if UserStore.shared.isFavorite(lemma) != liked { UserStore.shared.toggleFavorite(lemma) }
-                } else {
-                    LessonProgress.setLiked(lesson.id, liked)
-                }
-                Analytics.track("lesson_liked", ["id": lesson.id, "liked": liked])
-            } label: {
-                Image(systemName: liked ? "heart.fill" : "heart")
-                    .font(.system(size: 20, weight: .semibold))
-                    .foregroundStyle(liked ? Color.accentPink : Color.ink)
-                    .frame(width: 46, height: 46)
-                    .background(Circle().fill(Color.white).shadow(color: .black.opacity(0.2), radius: 7, y: 4))
-                    .contentShape(Circle())
-                    .scaleEffect(liked ? 1.08 : 1)
-                    .animation(.spring(response: 0.3, dampingFraction: 0.55), value: liked)
-            }
-            .buttonStyle(PressStyle())
-            .accessibilityLabel(tr("Like"))
-            .accessibilityAddTraits(liked ? [.isSelected, .isButton] : .isButton)
-            ShareLink(item: lesson.shareText) {
-                Image(systemName: "square.and.arrow.up")
-                    .font(.system(size: 19, weight: .semibold))
-                    .foregroundStyle(Color.ink)
-                    .frame(width: 46, height: 46)
-                    .background(Circle().fill(Color.white).shadow(color: .black.opacity(0.2), radius: 7, y: 4))
-                    .contentShape(Circle())
-            }
-            .accessibilityLabel(tr("Share"))
-        }
+        Analytics.track("lesson_liked", ["id": lesson.id, "liked": liked])
     }
 }
 
@@ -544,24 +437,32 @@ struct LessonCover: View {
     var lesson: Lesson? = nil
 
     static func isKitArt(_ name: String) -> Bool {
-        name.hasPrefix("scene_") || name.hasPrefix("obj_") || name.hasPrefix("mascot_")
+        name.hasPrefix("scene_") || name.hasPrefix("iso_") || name.hasPrefix("obj_") || name.hasPrefix("mascot_")
     }
 
     var body: some View {
-        if name.isEmpty, let lesson {
+        if name.isEmpty, let lesson, lesson.kind == .word {
+            // A word without a picture of its own: the drawing of its topic.
+            drawing(Catalog.word(for: lesson.id).map { FeedArt.art(for: $0) } ?? "obj_openbook")
+        } else if name.isEmpty, let lesson {
             TypeCover(lesson: lesson, compact: compact)
         } else if Self.isKitArt(name) {
-            ZStack {
-                LinearGradient(colors: [Color.blueTint, Color.bMint], startPoint: .top, endPoint: .bottom)
-                Image(name)
-                    .resizable()
-                    .scaledToFit()
-                    .padding(.horizontal, compact ? 8 : 36)
-                    .padding(.top, compact ? 8 : 54)
-                    .padding(.bottom, compact ? 8 : 30)
-            }
+            drawing(name)
         } else {
             LessonPicture(name: name, fill: true)
+        }
+    }
+
+    /// Under the feed's buttons and above the curve, so nothing covers it.
+    private func drawing(_ art: String) -> some View {
+        ZStack {
+            LinearGradient(colors: [Color.blueTint, Color.bMint], startPoint: .top, endPoint: .bottom)
+            Image(art)
+                .resizable()
+                .scaledToFit()
+                .padding(.horizontal, compact ? 8 : 80)
+                .padding(.top, compact ? 8 : 116)
+                .padding(.bottom, compact ? 8 : 48)
         }
     }
 }
@@ -603,9 +504,11 @@ struct TypeCover: View {
                             .foregroundStyle(Color.white.opacity(0.75))
                     }
                 }
-                .padding(.horizontal, 28)
-                .padding(.top, 70)
-                .padding(.bottom, 44)
+                .padding(.leading, 24)
+                // Clear of the feed's buttons, above and on the trailing side.
+                .padding(.trailing, 84)
+                .padding(.top, 112)
+                .padding(.bottom, 48)
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
             }
         }

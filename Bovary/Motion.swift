@@ -124,13 +124,13 @@ struct ConfettiOnce: View {
         ZStack {
             if !over, !reduceMotion {
                 PathConfettiBurst(colors: [.brandBlue, .skyLight, .accentPink, .sunYellow, Color(hex: 0xE2574C)],
-                                  pieceCount: 110, duration: 2.6, origin: origin)
+                                  pieceCount: 110, origin: origin)
             }
         }
         .allowsHitTesting(false)
         .accessibilityHidden(true)
         .task {
-            guard (try? await Task.sleep(nanoseconds: 2_800_000_000)) != nil else { return }
+            guard (try? await Task.sleep(nanoseconds: UInt64(PathConfettiBurst.life * 1_000_000_000))) != nil else { return }
             over = true
         }
     }

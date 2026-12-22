@@ -702,77 +702,81 @@ extension Int {
 
 // MARK: - Confetti
 
+/// Paper that shoots up, slows down in the air and flutters to the bottom of
+/// the screen. Each piece fades as it nears the bottom, so the burst ends
+/// piece by piece and never all at once in mid-air.
 struct PathConfettiBurst: View {
     var colors: [Color]
     var pieceCount: Int = 90
-    var duration: Double = 2.6
+    /// Kept for its callers: the longest a piece may stay.
+    var duration: Double = 4.2
     var origin: CGPoint = CGPoint(x: 0.5, y: 0.35)
 
+    /// The time the slowest piece needs to be gone.
+    static let life: Double = 5
+
     private struct Piece {
-        let angle: Double
-        let speed: Double
+        let vx: Double
+        let vy: Double
+        let fall: Double
         let spin: Double
+        let turn: Double
         let size: CGSize
-        let colorIndex: Int
-        let drift: Double
-        let delay: Double
+        let color: Int
+        let phase: Double
+        let sway: Double
     }
 
     @State private var pieces: [Piece] = []
-    @State private var startDate = Date()
+    @State private var start: Date?
 
-    private static let gravity: Double = 950
+    /// How quickly the air stops a piece.
+    private static let drag: Double = 2.4
 
     var body: some View {
         TimelineView(.animation(minimumInterval: 1.0 / 60.0, paused: false)) { timeline in
             Canvas { context, size in
-                let elapsed = timeline.date.timeIntervalSince(startDate)
-                guard elapsed < duration, !colors.isEmpty else { return }
-                let fade = elapsed > duration - 0.6 ? max(0, (duration - elapsed) / 0.6) : 1
-                let start = CGPoint(x: size.width * origin.x, y: size.height * origin.y)
-
+                guard let start, !colors.isEmpty else { return }
+                let time = timeline.date.timeIntervalSince(start)
+                guard time > 0, time < Self.life else { return }
+                let from = CGPoint(x: size.width * origin.x, y: size.height * origin.y)
+                let slowed = (1 - exp(-Self.drag * time)) / Self.drag
                 for piece in pieces {
-                    let life = elapsed - piece.delay
-                    guard life > 0 else { continue }
-                    let vx = cos(piece.angle) * piece.speed
-                    let vy = sin(piece.angle) * piece.speed
-                    let x = start.x + vx * life * 0.9 + sin(life * 3 + piece.drift) * 10
-                    let y = start.y + vy * life + 0.5 * Self.gravity * life * life
-                    guard y < size.height + 24 else { continue }
-
-                    var pieceContext = context
-                    pieceContext.opacity = fade
-                    pieceContext.translateBy(x: x, y: y)
-                    pieceContext.rotate(by: .radians(piece.spin * life))
-                    let rect = CGRect(
-                        x: -piece.size.width / 2,
-                        y: -piece.size.height / 2,
-                        width: piece.size.width,
-                        height: piece.size.height
-                    )
-                    pieceContext.fill(
-                        Path(roundedRect: rect, cornerRadius: 1.5),
-                        with: .color(colors[piece.colorIndex % colors.count])
-                    )
+                    let x = from.x + piece.vx * slowed + sin(time * 2.4 + piece.phase) * piece.sway * min(1, time)
+                    let y = from.y + piece.fall * time + (piece.vy - piece.fall) * slowed
+                    // Gone softly over the last fifth of the screen.
+                    let fade = min(1, max(0, (size.height * 0.98 - y) / (size.height * 0.2)))
+                    guard fade > 0 else { continue }
+                    var paper = context
+                    paper.opacity = fade * min(1, (Self.life - time) / 0.8)
+                    paper.translateBy(x: x, y: y)
+                    paper.rotate(by: .radians(piece.phase + piece.spin * time))
+                    // Seen from the side as it turns.
+                    paper.scaleBy(x: 1, y: max(0.15, abs(cos(piece.turn * time + piece.phase))))
+                    let rect = CGRect(x: -piece.size.width / 2, y: -piece.size.height / 2,
+                                      width: piece.size.width, height: piece.size.height)
+                    paper.fill(Path(roundedRect: rect, cornerRadius: 1.5),
+                               with: .color(colors[piece.color % colors.count]))
                 }
             }
         }
+        .ignoresSafeArea()
         .allowsHitTesting(false)
         .accessibilityHidden(true)
         .onAppear {
-            startDate = Date()
-            let colorCount = max(colors.count, 1)
+            // Once: coming back to the page does not throw it again.
+            guard start == nil else { return }
             pieces = (0..<pieceCount).map { _ in
-                Piece(
-                    angle: Double.random(in: (-Double.pi * 0.95)...(-Double.pi * 0.05)),
-                    speed: Double.random(in: 280...680),
-                    spin: Double.random(in: -9...9),
-                    size: CGSize(width: Double.random(in: 6...11), height: Double.random(in: 4...8)),
-                    colorIndex: Int.random(in: 0..<colorCount),
-                    drift: Double.random(in: 0...(Double.pi * 2)),
-                    delay: Double.random(in: 0...0.12)
-                )
+                let angle = Double.random(in: (-Double.pi * 0.92)...(-Double.pi * 0.08))
+                let speed = Double.random(in: 350...1150)
+                return Piece(vx: cos(angle) * speed, vy: sin(angle) * speed,
+                             fall: Double.random(in: 210...360),
+                             spin: Double.random(in: -2.5...2.5), turn: Double.random(in: 3...8),
+                             size: CGSize(width: Double.random(in: 7...12), height: Double.random(in: 5...9)),
+                             color: Int.random(in: 0..<max(colors.count, 1)),
+                             phase: Double.random(in: 0...(Double.pi * 2)), sway: Double.random(in: 4...16))
             }
+            start = Date()
         }
     }
 }

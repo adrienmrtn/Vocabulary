@@ -157,57 +157,65 @@ enum ExpressionProgress {
 
 // MARK: - Feed page
 
-/// An expression in the home feed: the question it raises, a guess at what
-/// it means, then the way into its story.
+/// An expression in the feed, on the same card as the lessons. The guess at
+/// its meaning waits at the top of its story.
 struct ExpressionPage: View {
     let item: Idiom
     let theme: AppTheme
+    var hint = false
     /// The room kept free at the bottom for the tab bar.
-    var bottomRoom: CGFloat = 92
+    var bottomRoom: CGFloat = 110
     let open: () -> Void
+    @State private var liked = false
 
+    private var read: Bool { ExpressionProgress.read.contains(item.id) }
+
+    var body: some View {
+        FeedCard(theme: theme,
+                 badge: .init(text: tr("Expression"), art: "obj_bubble", ground: .cloud),
+                 kicker: item.era,
+                 // An expression is said, so it stands between the language's quotation marks.
+                 title: Quotes.ensure(item.expression),
+                 cta: tr(read ? "Already read" : "Read the story"),
+                 ctaSymbol: read ? "checkmark" : "book.fill",
+                 hint: hint, bottomRoom: bottomRoom,
+                 liked: liked,
+                 like: {
+                     liked.toggle()
+                     if liked { Haptics.success() } else { Haptics.tap() }
+                     LessonProgress.setLiked("idiom:" + item.id, liked)
+                     Analytics.track("expression_liked", ["id": item.id, "liked": liked])
+                 },
+                 shareText: "\(Quotes.wrap(item.expression))\n\(item.meaning)\n\n\(tr("Learn a new word every day with Bovary")) \(Links.share.absoluteString)",
+                 onShare: {
+                     Analytics.track("expression_shared", ["id": item.id, "source": "feed"])
+                     Rewards.shared.noteShare()
+                 },
+                 open: { _ in open() },
+                 cover: { LessonCover(name: IdiomTheme.art(item.theme)) },
+                 extra: {
+                     Text(item.hook)
+                         .font(.figtree(18))
+                         .opacity(0.8)
+                         .lineSpacing(3)
+                         .lineLimit(4)
+                         .minimumScaleFactor(0.8)
+                 })
+        .onAppear { liked = LessonProgress.isLiked("idiom:" + item.id) }
+    }
+}
+
+/// "What do you think it means?": three meanings to choose from, before the
+/// story tells the right one.
+private struct ExpressionGuess: View {
+    let item: Idiom
     @State private var picked: Int?
-    @State private var bob = false
 
     var body: some View {
         let choices = ExpressionCatalog.choices(for: item)
-        VStack(spacing: 0) {
-            Spacer(minLength: 60)
-            FeedArtTile(art: IdiomTheme.art(item.theme),
-                        tint: theme.name == "White" ? FeedArt.tint(theme: item.theme) : theme.text.opacity(0.12),
-                        size: 92)
-                .padding(.bottom, 12)
-            HStack(spacing: 8) {
-                Text(tr("Expression").uppercased(with: Translations.locale))
-                    .font(.system(size: 12, weight: .bold))
-                    .scriptTracking(2)
-                Text(verbatim: "·")
-                Text(item.era.uppercased(with: Translations.locale))
-                    .font(.system(size: 12, weight: .bold))
-                    .scriptTracking(1)
-                    .lineLimit(1)
-            }
-            .opacity(0.6)
-            // An expression is said, so it stands between the language's quotation marks.
-            Text(verbatim: Quotes.ensure(item.expression))
-                .font(.serif(31))
-                .multilineTextAlignment(.center)
-                .minimumScaleFactor(0.6)
-                .lineLimit(3)
-                .padding(.top, 14)
-            Text(item.hook)
-                .font(.serif(19, weight: .medium))
-                .readingItalic()
-                .multilineTextAlignment(.center)
-                .lineLimit(3)
-                .minimumScaleFactor(0.8)
-                .opacity(0.75)
-                .padding(.top, 10)
-
+        VStack(alignment: .leading, spacing: 12) {
             Text(tr("What do you think it means?"))
-                .font(.system(size: 15, weight: .semibold))
-                .opacity(0.7)
-                .padding(.top, 24)
+                .font(.figtree(18, .semibold))
             VStack(spacing: 9) {
                 ForEach(Array(choices.options.enumerated()), id: \.offset) { index, option in
                     Button {
@@ -238,63 +246,27 @@ struct ExpressionPage: View {
                         .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
                             .fill(fill(index, answer: choices.answer)))
                         .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                            .strokeBorder(theme.text.opacity(picked == nil ? 0.22 : 0), lineWidth: 1.5))
+                            .strokeBorder(Color.line.opacity(picked == nil ? 1 : 0), lineWidth: 1.5))
                         .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                     }
                     .buttonStyle(PressStyle())
                     .disabled(picked != nil)
                 }
             }
-            .padding(.top, 12)
-
-            Button {
-                Haptics.tap()
-                open()
-            } label: {
-                HStack(spacing: 9) {
-                    Image(systemName: ExpressionProgress.read.contains(item.id) ? "checkmark" : "book.fill")
-                        .font(.system(size: 15, weight: .semibold))
-                    Text(tr(ExpressionProgress.read.contains(item.id) ? "Already read" : "Read the story"))
-                        .font(.system(size: 17, weight: .semibold))
-                }
-                .foregroundStyle(theme.ground)
-                .padding(.horizontal, 26)
-                .frame(height: 52)
-                .background(Capsule().fill(theme.text))
-                .contentShape(Capsule())
-            }
-            .buttonStyle(PressStyle())
-            .scaleEffect(picked != nil && bob ? 1.05 : 1)
-            .padding(.top, 20)
-
-            Spacer(minLength: 16)
-            Image(systemName: "chevron.compact.down")
-                .font(.system(size: 26, weight: .semibold))
-                .opacity(0.45)
-                .padding(.bottom, bottomRoom)
-                .accessibilityHidden(true)
         }
-        .foregroundStyle(theme.text)
-        .padding(.horizontal, 26)
-        .onChange(of: picked) { _, value in
-            guard value != nil else { return }
-            // Once the guess is made, the story button calls softly.
-            withAnimation(.easeInOut(duration: 0.8).repeatForever(autoreverses: true).delay(0.5)) {
-                bob = true
-            }
-        }
+        .foregroundStyle(Color.ink)
     }
 
     private func fill(_ index: Int, answer: Int) -> Color {
-        guard let picked else { return theme.text.opacity(0.06) }
+        guard let picked else { return .white }
         if index == answer { return .lagoon }
-        return index == picked ? .coral : theme.text.opacity(0.06)
+        return index == picked ? .coral : .white
     }
 
     private func textColor(_ index: Int, answer: Int) -> Color {
-        guard let picked else { return theme.text }
+        guard let picked else { return .ink }
         if index == answer || index == picked { return .white }
-        return theme.text.opacity(0.5)
+        return Color.ink.opacity(0.5)
     }
 }
 
@@ -307,7 +279,8 @@ struct ExpressionStoryView: View {
     /// Every chapter at once: for the screenshots taken by CI.
     var openAll = false
     @Environment(\.dismiss) private var dismiss
-    @State private var chaptersShown = 1
+    /// None at first: the member guesses the meaning before the story begins.
+    @State private var chaptersShown = 0
     @State private var picked: Int?
     @State private var heroIn = false
     @State private var opened = Date()
@@ -324,13 +297,14 @@ struct ExpressionStoryView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 18) {
                         hero
+                        ExpressionGuess(item: item)
                         chapters
                         if allShown {
                             after
                                 .id("after")
                                 .transition(.opacity.combined(with: .move(edge: .bottom)))
                         } else {
-                            PrimaryButton(title: "Continue the story", haptic: false) {
+                            PrimaryButton(title: chaptersShown == 0 ? "Read the story" : "Continue the story", haptic: false) {
                                 Haptics.page()
                                 withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
                                     chaptersShown += 1
@@ -363,7 +337,7 @@ struct ExpressionStoryView: View {
             opened = Date()
             Analytics.track("expression_story_opened", ["id": item.id, "level": item.level])
             withAnimation(.spring(response: 0.7, dampingFraction: 0.8)) { heroIn = true }
-            if item.story.count <= 1 { ExpressionProgress.markRead(item.id) }
+            if item.story.isEmpty { ExpressionProgress.markRead(item.id) }
             if openAll { chaptersShown = item.story.count }
         }
         .onDisappear {

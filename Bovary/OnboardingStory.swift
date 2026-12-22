@@ -1481,13 +1481,102 @@ struct LessonIntroPage: View {
     }
 }
 
-/// A short lesson to try, in four taps: the word and what it means first,
-/// then where it comes from, then the story behind it, then a word of praise.
+/// A lesson of the onboarding, read exactly as the lessons of the app: one
+/// page from top to bottom, each tap bringing the next passage under those
+/// already read. The last tap says bravo, with its confetti.
+struct DemoReading<Praise: View>: View {
+    /// Already translated: "Your first lesson".
+    let tag: String
+    let passages: [AnyView]
+    @ViewBuilder let praise: () -> Praise
+    let done: () -> Void
+
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    /// CI screenshots can open further down: -screenshotStage 2
+    @State private var revealed = min(1 + UserDefaults.standard.integer(forKey: "screenshotStage"), 99)
+    @State private var cheering = false
+
+    private var count: Int { passages.count }
+
+    private var reveal: Animation {
+        reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.55, dampingFraction: 0.84)
+    }
+
+    var body: some View {
+        GeometryReader { geo in
+            ScrollViewReader { reader in
+                VStack(spacing: 0) {
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 30) {
+                            TagPill(text: tag)
+                                .padding(.bottom, -14)
+                            ForEach(0..<min(revealed, count), id: \.self) { index in
+                                VStack(alignment: .leading, spacing: 0) {
+                                    // What the scroll aims at: the top of the passage.
+                                    Color.clear.frame(height: 0).id("step\(index)")
+                                    passages[index]
+                                }
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .transition(reduceMotion ? .opacity : .opacity.combined(with: .offset(y: 18)))
+                            }
+                        }
+                        .padding(.horizontal, OnboardingLayout.side)
+                        .padding(.top, 18)
+                        // Room under the last passage, so it can rise on the page.
+                        .padding(.bottom, revealed > 1 ? geo.size.height * 0.6 : OnboardingLayout.gap)
+                    }
+                    .scrollIndicators(.hidden)
+                    OnboardingFooter(cta: revealed >= count ? "Finish" : "Continue") { advance(reader) }
+                }
+                .onAppear {
+                    guard revealed > 1 else { return }
+                    if revealed > count { cheering = true }
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                        reader.scrollTo("step\(min(revealed, count) - 1)", anchor: UnitPoint(x: 0.5, y: 0.1))
+                    }
+                }
+            }
+        }
+        .glossaryNotes()
+        .overlay {
+            if cheering {
+                VStack(spacing: 0) {
+                    Spacer(minLength: 0)
+                    praise()
+                        .padding(.horizontal, OnboardingLayout.side)
+                    Spacer(minLength: 0)
+                    OnboardingFooter(cta: "Continue", action: done)
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color.white.ignoresSafeArea())
+                .overlay { ConfettiOnce() }
+                .transition(.opacity)
+            }
+        }
+    }
+
+    private func advance(_ reader: ScrollViewProxy) {
+        guard !cheering else { return }
+        if revealed >= count {
+            withAnimation(.easeOut(duration: 0.25)) { cheering = true }
+            return
+        }
+        Haptics.page()
+        let target = revealed
+        withAnimation(reveal) { revealed += 1 }
+        // Once the passage is in the page, bring it up, the end of the one before still in sight.
+        DispatchQueue.main.async {
+            withAnimation(reveal) {
+                reader.scrollTo("step\(target)", anchor: UnitPoint(x: 0.5, y: 0.14))
+            }
+        }
+    }
+}
+
+/// A short lesson to try: the word and what it means first, then where it
+/// comes from, the story behind it, how to use it, then a word of praise.
 struct LessonDemoPage: View {
     let next: () -> Void
-
-    /// CI screenshots can open a given step: -screenshotStage 2
-    @State private var stage = UserDefaults.standard.integer(forKey: "screenshotStage")
 
     /// The word of the test the demo is told on, with its own definition,
     /// etymology and story, in the member's language.
@@ -1529,65 +1618,29 @@ struct LessonDemoPage: View {
     /// The page on how to use the word, when the test word comes with one.
     private var usage: WordTest.Card? { card?.hasUsage == true ? card : nil }
 
-    /// What each step shows, in order.
-    private enum Stage { case meaning, origin, story, usage, praise }
-    private var order: [Stage] {
-        usage == nil ? [.meaning, .origin, .story, .praise] : [.meaning, .origin, .story, .usage, .praise]
+    /// What each tap brings, in order.
+    private var passages: [AnyView] {
+        var result = [AnyView(definitionView)]
+        if etymology != nil { result.append(AnyView(etymologyView)) }
+        result.append(AnyView(story))
+        if usage != nil { result.append(AnyView(usageView)) }
+        return result
     }
-    private var stages: Int { order.count }
-    private var current: Stage { order[min(stage, order.count - 1)] }
 
     var body: some View {
-        VStack(spacing: 0) {
-            HStack(spacing: 6) {
-                ForEach(0..<stages, id: \.self) { dot in
-                    Capsule()
-                        .fill(dot <= stage ? Color.brandBlue : Color.line)
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 5)
+        Group {
+            if card != nil || lesson != nil {
+                DemoReading(tag: tr("Your first lesson"), passages: passages, praise: { praise }) {
+                    Analytics.track("onboarding_lesson_demo_done", ["id": card?.id ?? lesson?.id ?? ""])
+                    next()
                 }
+            } else {
+                Color.clear
             }
-            .padding(.horizontal, OnboardingLayout.side)
-            .padding(.top, 6)
-            .animation(.easeOut(duration: 0.3), value: stage)
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    if card != nil || lesson != nil {
-                        TagPill(text: tr("Your first lesson"))
-                        switch current {
-                        case .meaning: definitionView
-                        case .origin: etymologyView
-                        case .story: story
-                        case .usage: usageView
-                        case .praise: praise
-                        }
-                    }
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, OnboardingLayout.side)
-                .padding(.top, 18)
-                .padding(.bottom, OnboardingLayout.gap)
-                .id(stage)
-                .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
-                                        removal: .opacity))
-            }
-            .scrollIndicators(.hidden)
-            OnboardingFooter(cta: footer, action: advance)
         }
-        .glossaryNotes()
         .task {
             // Nothing to try without a lesson: the page steps aside.
             if card == nil && lesson == nil { next() }
-        }
-    }
-
-    private var footer: String {
-        switch current {
-        case .meaning: return "Where does it come from?"
-        case .origin: return "And its story?"
-        case .story: return usage == nil ? "Got it" : "How do I use it?"
-        case .usage: return "Got it"
-        case .praise: return "Continue"
         }
     }
 
@@ -1795,16 +1848,6 @@ struct LessonDemoPage: View {
         }
         .onAppear { Haptics.success() }
     }
-
-    private func advance() {
-        if stage >= stages - 1 {
-            Analytics.track("onboarding_lesson_demo_done", ["id": card?.id ?? lesson?.id ?? ""])
-            next()
-            return
-        }
-        Haptics.page()
-        withAnimation(.spring(response: 0.45, dampingFraction: 0.88)) { stage += 1 }
-    }
 }
 
 // MARK: - An expression to try
@@ -1865,76 +1908,32 @@ struct DemoExpression: Decodable {
 struct ExpressionDemoPage: View {
     let next: () -> Void
 
-    /// CI screenshots can open a given step: -screenshotStage 2
-    @State private var stage = UserDefaults.standard.integer(forKey: "screenshotStage")
-
     private let expression = DemoExpression.current
 
-    private enum Stage { case meaning, origin, story, usage, praise }
-
-    private var order: [Stage] {
-        guard let expression else { return [] }
-        var result: [Stage] = [.meaning]
-        if expression.origin != nil { result.append(.origin) }
-        if expression.story != nil { result.append(.story) }
-        if expression.example != nil || expression.tip != nil { result.append(.usage) }
-        result.append(.praise)
+    /// What each tap brings, in order.
+    private func passages(_ expression: DemoExpression) -> [AnyView] {
+        var result = [AnyView(meaningView(expression))]
+        if expression.origin != nil { result.append(AnyView(originView(expression))) }
+        if expression.story != nil { result.append(AnyView(storyView(expression))) }
+        if expression.example != nil || expression.tip != nil { result.append(AnyView(usageView(expression))) }
         return result
     }
 
-    private var current: Stage { order.isEmpty ? .praise : order[min(stage, order.count - 1)] }
-
     var body: some View {
-        VStack(spacing: 0) {
-            HStack(spacing: 6) {
-                ForEach(order.indices, id: \.self) { dot in
-                    Capsule()
-                        .fill(dot <= stage ? Color.brandBlue : Color.line)
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 5)
+        Group {
+            if let expression {
+                DemoReading(tag: tr("Your first expression"), passages: passages(expression),
+                            praise: { praise(expression) }) {
+                    Analytics.track("onboarding_expression_demo_done", ["expression": expression.expression])
+                    next()
                 }
+            } else {
+                Color.clear
             }
-            .padding(.horizontal, OnboardingLayout.side)
-            .padding(.top, 6)
-            .animation(.easeOut(duration: 0.3), value: stage)
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    if let expression {
-                        TagPill(text: tr("Your first expression"))
-                        switch current {
-                        case .meaning: meaningView(expression)
-                        case .origin: originView(expression)
-                        case .story: storyView(expression)
-                        case .usage: usageView(expression)
-                        case .praise: praise(expression)
-                        }
-                    }
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, OnboardingLayout.side)
-                .padding(.top, 18)
-                .padding(.bottom, OnboardingLayout.gap)
-                .id(stage)
-                .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
-                                        removal: .opacity))
-            }
-            .scrollIndicators(.hidden)
-            OnboardingFooter(cta: footer, action: advance)
         }
-        .glossaryNotes()
         .task {
             // Nothing to tell in this language: the page steps aside.
             if expression == nil { next() }
-        }
-    }
-
-    private var footer: String {
-        guard stage < order.count - 1 else { return "Continue" }
-        switch order[stage + 1] {
-        case .origin: return "Where does this expression come from?"
-        case .story: return "And its story?"
-        case .usage: return "How do I use it?"
-        default: return "Got it"
         }
     }
 
@@ -2088,16 +2087,6 @@ struct ExpressionDemoPage: View {
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(tint))
-    }
-
-    private func advance() {
-        if stage >= order.count - 1 {
-            Analytics.track("onboarding_expression_demo_done", ["expression": expression?.expression ?? ""])
-            next()
-            return
-        }
-        Haptics.page()
-        withAnimation(.spring(response: 0.45, dampingFraction: 0.88)) { stage += 1 }
     }
 }
 

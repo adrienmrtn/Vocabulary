@@ -592,7 +592,9 @@ struct SaveToCollectionSheet: View {
             }
         }
         .tint(Color.brandBlue)
-        .presentationDetents([.medium, .large])
+        // As tall as its rows, no more: a long list scrolls.
+        .presentationDetents([.height(min(480, 120 + 66 * CGFloat(store.state.collections.count + 1)))])
+        .presentationDragIndicator(.visible)
     }
 
     private func row(_ collection: WordCollection) -> some View {

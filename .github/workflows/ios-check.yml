@@ -142,6 +142,14 @@ jobs:
           NAME=speechdevices_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen speechmore -screenshotLessonID hugo-misere -screenshotStage 1
           NAME=glossary_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen glossary -screenshotTerm Berry
           NAME=glossarypic_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen glossary -screenshotTerm quilles
+          NAME=lessondemo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessondemo
+          NAME=lessondemobravo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessondemo -screenshotStage 9
+          NAME=wordcard_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen wordcard
+          NAME=wordcard_ko shoot -screenshotTab 0 -appLanguage ko -screenshotScreen wordcard
+          NAME=savesheet_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen savesheet
+          WAIT=3 NAME=bravo_a shoot -screenshotScreen bravo
+          WAIT=4 NAME=bravo_b shoot -screenshotScreen bravo
+          WAIT=5 NAME=bravo_c shoot -screenshotScreen bravo
           NAME=expressiondemo_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen expressiondemo
           # The splash, caught while it shows, then the first onboarding page.
           xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
