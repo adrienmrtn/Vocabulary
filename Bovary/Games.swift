@@ -20,22 +20,6 @@ enum GameMode: String, Identifiable {
     /// The words missed lately, in games, levels and duels.
     case missed
 
-    /// The exercises, in the order of their grid.
-    static let exercises: [GameMode] = [.define, .rightWord, .oddOne, .fillGap, .sayBetter,
-                                        .wellUsed, .trueOrFalse, .wellSaid, .quotes, .pair]
-
-    /// The exercises the language has the material for: the quotations need
-    /// enough of them, with enough different authors, and the expressions a few.
-    static var playableExercises: [GameMode] {
-        exercises.filter { mode in
-            switch mode {
-            case .quotes: return QuoteBank.playable
-            case .wellSaid: return ExpressionCatalog.all.count >= 4
-            default: return Catalog.all.count >= 4
-            }
-        }
-    }
-
     /// The slips a warm-up forgives before it ends.
     static let warmupSlips = 3
 
