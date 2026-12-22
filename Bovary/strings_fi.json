@@ -879,7 +879,6 @@
  "Well said?": "Hyvin sanottu?",
  "Pairs": "Parit",
  "I also teach you the meaning of the expressions of your language.": "Opetan sinulle myös kielesi sanontojen merkityksen.",
- "Ones you've surely heard, without always knowing where they come from.": "Niitä olet varmasti kuullut, vaikket aina tiedä, mistä ne tulevat.",
  "Your first expression": "Ensimmäinen sanontasi",
  "One more expression in your pocket!": "Taas yksi sanonta taskussasi!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ on nyt sinun. Joka päivä Bovary kertoo, mistä käyttämäsi sanonnat tulevat.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Ystävien kaksintaistelut pelataan yhdellä kielellä. @%@ pelaa kielellä %@.",
  "Points this week": "Pisteet tällä viikolla",
  "Words read": "Luetut sanat",
- "Your next story is ready": "Seuraava tarinasi on valmis",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Olet lukenut päivän ilmaisen tarinan. Avaa kaikki tarinat Bovary Premiumilla.",
- "Unlock Bovary to read the next card": "Avaa Bovary ja lue seuraava kortti",
  "You have read today's %@ free cards.": "Olet lukenut päivän %@ ilmaista korttia.",
  "Unlock Bovary": "Avaa Bovary",
  "Nothing to review": "Ei kerrattavaa",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ min",
  "Goal: %@ XP a day": "Tavoite: %@ XP päivässä",
  "Explore": "Tutki",
- "Unlock all stories": "Avaa kaikki tarinat",
  "or come back in %@": "tai palaa, kun aikaa on kulunut %@",
  "New cards in %@": "Uusia kortteja: %@",
  "Review": "Kertaus",
@@ -1221,5 +1216,8 @@
  "What happened next": "Mitä sitten tapahtui",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Tämä ei peru voimassa olevaa tilausta: hallitse sitä Google Playssa.",
  "Themes, reminders, voices, icon": "Teemat, muistutukset, äänet, kuvake",
- "%@ h": "%@ t"
+ "%@ h": "%@ t",
+ "You've reached today's limit. Unlock everything!": "Päivän raja on täynnä. Avaa kaikki!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Olet lukenut päivän ilmaisen oppitunnin. Avaa kaikki puheet, sitaatit ja sanonnat!",
+ "You've read today's two free words. Unlock them all!": "Olet lukenut päivän kaksi ilmaista sanaa. Avaa ne kaikki!"
 }

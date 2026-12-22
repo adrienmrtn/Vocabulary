@@ -879,7 +879,6 @@
  "Well said?": "说得好吗？",
  "Pairs": "配对",
  "I also teach you the meaning of the expressions of your language.": "我还会教你母语中俗语的含义。",
- "Ones you've surely heard, without always knowing where they come from.": "那些你一定听过，却未必知道出处的说法。",
  "Your first expression": "你的第一个俗语",
  "One more expression in your pocket!": "口袋里又多了一个俗语！",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@现在属于你了。每天，Bovary 都会告诉你所用俗语的来历。",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "好友对决只用一种语言进行。@%@ 使用的语言是%@。",
  "Points this week": "本周积分",
  "Words read": "已读词语",
- "Your next story is ready": "你的下一个故事准备好了",
- "You have read today's free story. Unlock every story with Bovary Premium.": "你已读完今天的免费故事。开通 Bovary Premium，解锁全部故事。",
- "Unlock Bovary to read the next card": "解锁 Bovary，阅读下一张卡片",
  "You have read today's %@ free cards.": "你已读完今天的 %@ 张免费卡片。",
  "Unlock Bovary": "解锁 Bovary",
  "Nothing to review": "没有需要复习的词",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ 分钟",
  "Goal: %@ XP a day": "目标：每天 %@ XP",
  "Explore": "探索",
- "Unlock all stories": "解锁全部故事",
  "or come back in %@": "或 %@ 后再来",
  "New cards in %@": "%@ 后有新卡片",
  "Review": "复习",
@@ -1221,5 +1216,8 @@
  "What happened next": "后来发生了什么",
  "An active subscription is not cancelled by this: manage it in Google Play.": "这不会取消有效的订阅：请在 Google Play 中管理。",
  "Themes, reminders, voices, icon": "主题、提醒、声音、图标",
- "%@ h": "%@小时"
+ "%@ h": "%@小时",
+ "You've reached today's limit. Unlock everything!": "今天的额度已用完。解锁全部内容！",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "你已读完今天的免费课程。解锁全部演讲、名言和成语！",
+ "You've read today's two free words. Unlock them all!": "你已读完今天的两个免费词语。解锁全部词语！"
 }

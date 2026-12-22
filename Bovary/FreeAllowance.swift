@@ -1,15 +1,23 @@
 import SwiftUI
 
-/// What a member without Premium gets each day: one answer to a question of
-/// the feed, and fifteen pages of the feed. Both come back at local midnight.
-/// Kept on this device.
+/// What a member without Premium gets each day: one course (a speech, a
+/// quotation, an expression or the answer to a question), two words, and
+/// fifteen pages of the feed. All of it comes back at local midnight. Kept on
+/// this device.
 enum FreeAllowance {
-    /// Answers to questions a free member may discover each day.
-    static let storiesPerDay = 1
+    /// What can be opened from a page: each kind has its count for the day.
+    enum Kind: String {
+        case course, word
+
+        var perDay: Int { self == .course ? 1 : 2 }
+        fileprivate var key: String { self == .course ? "freeStoriesToday" : "freeWordsToday" }
+        /// The offer shown once the day's count is spent.
+        var limit: DailyLimit { self == .course ? .course : .word }
+    }
+
     /// Pages of the home feed a free member may reach each day.
     static let pagesPerDay = 15
 
-    private static let storiesKey = "freeStoriesToday"
     private static let pagesKey = "freePagesToday"
     private static let dayKey = "freeAllowanceDay"
 
@@ -22,31 +30,32 @@ enum FreeAllowance {
         let defaults = UserDefaults.standard
         guard defaults.integer(forKey: dayKey) != today else { return }
         defaults.set(today, forKey: dayKey)
-        defaults.removeObject(forKey: storiesKey)
+        defaults.removeObject(forKey: Kind.course.key)
+        defaults.removeObject(forKey: Kind.word.key)
         defaults.removeObject(forKey: pagesKey)
     }
 
-    // MARK: Stories
+    // MARK: Courses and words
 
-    /// The answers discovered today.
-    static var storiesToday: [String] {
+    /// What was opened today, of one kind.
+    static func opened(_ kind: Kind) -> [String] {
         fresh()
-        return UserDefaults.standard.stringArray(forKey: storiesKey) ?? []
+        return UserDefaults.standard.stringArray(forKey: kind.key) ?? []
     }
 
-    /// Whether this answer may be opened: always with Premium, and always
-    /// for one already discovered.
-    static func mayOpenStory(_ id: String, premium: Bool) -> Bool {
-        if premium || CuriosityProgress.read.contains(id) { return true }
-        let opened = storiesToday
-        return opened.contains(id) || opened.count < storiesPerDay
+    /// Opens one more, or says no: what was opened today, or read before,
+    /// stays open.
+    static func open(_ kind: Kind, id: String, read: Bool) -> Bool {
+        let before = opened(kind)
+        if read || before.contains(id) { return true }
+        guard before.count < kind.perDay else { return false }
+        UserDefaults.standard.set(before + [id], forKey: kind.key)
+        return true
     }
 
-    static func openStory(_ id: String) {
-        var opened = storiesToday
-        guard !opened.contains(id) else { return }
-        opened.append(id)
-        UserDefaults.standard.set(opened, forKey: storiesKey)
+    /// The same for a lesson: a word is a word, everything else a course.
+    static func open(_ lesson: Lesson) -> Bool {
+        open(lesson.kind == .word ? .word : .course, id: lesson.id, read: LessonProgress.read.contains(lesson.id))
     }
 
     // MARK: Feed pages
@@ -79,7 +88,8 @@ enum FreeAllowance {
     /// Forget it all, with the rest of the member's data.
     static func reset() {
         let defaults = UserDefaults.standard
-        defaults.removeObject(forKey: storiesKey)
+        defaults.removeObject(forKey: Kind.course.key)
+        defaults.removeObject(forKey: Kind.word.key)
         defaults.removeObject(forKey: pagesKey)
         defaults.removeObject(forKey: dayKey)
     }
@@ -116,57 +126,39 @@ struct MidnightCountdown: View {
     }
 }
 
-// MARK: - The second answer of the day
+// MARK: - What the offer says when a day's count is spent
 
-/// Shown when a free member asks for a second answer the same day: the next
-/// story waits, with Premium, or tomorrow.
-struct StoryGateSheet: View {
-    let item: Curiosity
-    let unlock: () -> Void
-    @Environment(\.dismiss) private var dismiss
+/// A limit of the day, reached: the offer opens with its own words.
+enum DailyLimit: String, Identifiable {
+    case feed, course, word
 
-    var body: some View {
-        VStack(spacing: 0) {
-            Image(EmmaPose.cheer.rawValue)
-                .resizable()
-                .scaledToFit()
-                .frame(height: 150)
-                .padding(.top, 30)
-                .accessibilityHidden(true)
-            Text(tr("Your next story is ready"))
-                .font(.slab(28))
-                .multilineTextAlignment(.center)
-                .padding(.top, 18)
-            Text(item.question)
-                .font(.serif(19, weight: .medium))
-                .readingItalic()
-                .multilineTextAlignment(.center)
-                .foregroundStyle(Color.ink.opacity(0.75))
-                .lineLimit(3)
-                .padding(.top, 10)
-            Text(tr("You have read today's free story. Unlock every story with Bovary Premium."))
-                .font(.figtree(16))
-                .foregroundStyle(Color.muted)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(.top, 14)
-            Spacer(minLength: 20)
-            PrimaryButton(title: "Unlock all stories") {
-                Analytics.track("gate_unlock_tapped", ["gate": "story", "id": item.id])
-                unlock()
-            }
-            MidnightCountdown(format: "or come back in %@")
-                .font(.figtree(15, .semibold))
-                .foregroundStyle(Color.muted)
-                .padding(.top, 14)
-                .padding(.bottom, 12)
+    var id: String { rawValue }
+
+    /// Keys of the strings files.
+    var pitch: String {
+        switch self {
+        case .feed: return "You've reached today's limit. Unlock everything!"
+        case .course: return "You've read today's free lesson. Unlock every speech, quote and expression!"
+        case .word: return "You've read today's two free words. Unlock them all!"
         }
-        .foregroundStyle(Color.ink)
-        .padding(.horizontal, 24)
-        .frame(maxWidth: .infinity)
-        .background(Color.cream.ignoresSafeArea())
-        .onAppear {
-            Analytics.track("story_gate_shown", ["id": item.id])
+    }
+
+    var art: [String] {
+        switch self {
+        case .feed: return ["iso_debate", "iso_unlock", "iso_words"]
+        case .course: return ["iso_debate", "obj_bubble", "iso_medal_expression"]
+        case .word: return ["iso_words", "obj_openbook", "obj_quill"]
+        }
+    }
+
+    var source: String { "limit_\(rawValue)" }
+}
+
+extension View {
+    /// Opens the offer over the page when a limit of the day is reached.
+    func dailyLimitOffer(_ limit: Binding<DailyLimit?>) -> some View {
+        fullScreenCover(item: limit) { reached in
+            OfferView(onContinue: { limit.wrappedValue = nil }, source: reached.source, limit: reached)
         }
     }
 }
@@ -190,7 +182,7 @@ struct FeedGatePage: View {
                 .scaledToFit()
                 .frame(height: 190)
                 .accessibilityHidden(true)
-            Text(tr("Unlock Bovary to read the next card"))
+            Text(tr(DailyLimit.feed.pitch))
                 .font(.serif(32))
                 .multilineTextAlignment(.center)
                 .minimumScaleFactor(0.7)

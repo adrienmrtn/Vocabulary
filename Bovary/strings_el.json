@@ -879,7 +879,6 @@
  "Well said?": "Καλά ειπωμένο;",
  "Pairs": "Ζευγάρια",
  "I also teach you the meaning of the expressions of your language.": "Σου μαθαίνω επίσης τη σημασία των εκφράσεων της γλώσσας σου.",
- "Ones you've surely heard, without always knowing where they come from.": "Αυτές που σίγουρα έχεις ακούσει, χωρίς να ξέρεις πάντα από πού προέρχονται.",
  "Your first expression": "Η πρώτη σου έκφραση",
  "One more expression in your pocket!": "Ακόμη μία έκφραση στην τσέπη σου!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "Το «%@» είναι πλέον δικό σου. Κάθε μέρα, η Bovary σού λέει από πού προέρχονται οι εκφράσεις που χρησιμοποιείς.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Οι μονομαχίες μεταξύ φίλων παίζονται σε μία γλώσσα. Γλώσσα του @%@: %@.",
  "Points this week": "Πόντοι αυτή την εβδομάδα",
  "Words read": "Λέξεις που διάβασες",
- "Your next story is ready": "Η επόμενη ιστορία σου είναι έτοιμη",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Διάβασες τη σημερινή δωρεάν ιστορία. Ξεκλείδωσε όλες τις ιστορίες με το Bovary Premium.",
- "Unlock Bovary to read the next card": "Ξεκλείδωσε το Bovary για να διαβάσεις την επόμενη κάρτα",
  "You have read today's %@ free cards.": "Διάβασες τις %@ δωρεάν κάρτες της ημέρας.",
  "Unlock Bovary": "Ξεκλείδωσε το Bovary",
  "Nothing to review": "Τίποτα για επανάληψη",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ λεπτά",
  "Goal: %@ XP a day": "Στόχος: %@ XP τη μέρα",
  "Explore": "Εξερεύνηση",
- "Unlock all stories": "Ξεκλείδωσε όλες τις ιστορίες",
  "or come back in %@": "ή έλα ξανά σε %@",
  "New cards in %@": "Νέες κάρτες σε %@",
  "Review": "Επανάληψη",
@@ -1221,5 +1216,8 @@
  "What happened next": "Τι έγινε μετά",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Αυτό δεν ακυρώνει μια ενεργή συνδρομή: διαχειρίσου την στο Google Play.",
  "Themes, reminders, voices, icon": "Θέματα, υπενθυμίσεις, φωνές, εικονίδιο",
- "%@ h": "%@ ώ."
+ "%@ h": "%@ ώ.",
+ "You've reached today's limit. Unlock everything!": "Έφτασες το όριο της ημέρας. Ξεκλείδωσέ τα όλα!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Διάβασες το σημερινό δωρεάν μάθημα. Ξεκλείδωσε όλους τους λόγους, τα αποφθέγματα και τις εκφράσεις!",
+ "You've read today's two free words. Unlock them all!": "Διάβασες τις δύο δωρεάν λέξεις της ημέρας. Ξεκλείδωσέ τες όλες!"
 }

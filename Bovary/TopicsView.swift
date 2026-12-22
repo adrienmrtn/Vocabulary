@@ -20,6 +20,8 @@ struct TopicsView: View {
     /// brings the offer instead (and, closed, the welcome gift).
     @ObservedObject private var subscriptions = Subscriptions.shared
     @State private var gated = false
+    /// The day's two free words are read: the offer it opens.
+    @State private var limit: DailyLimit?
 
     private let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
     private let shortcuts: [(title: String, image: String)] = [
@@ -92,6 +94,7 @@ struct TopicsView: View {
             .fullScreenCover(item: $idiom, onDismiss: { idiomsRead = ExpressionProgress.read }) { item in
                 ExpressionStoryView(item: item)
             }
+            .dailyLimitOffer($limit)
             .fullScreenCover(isPresented: $gated) {
                 OfferView(onContinue: { gated = false }, source: "explore_gate",
                           pitch: "Unlock every speech, quote and expression to cultivate yourself with Bovary Premium")
@@ -370,6 +373,12 @@ struct TopicsView: View {
     private func open(_ lesson: Lesson, source: String) {
         Haptics.tap()
         if lesson.kind != .word, gate(lesson.id, kind: lesson.kind.rawValue, read: readIDs) { return }
+        // Two words a day without Premium, here as in the feed.
+        if lesson.kind == .word, subscriptions.gated, !FreeAllowance.open(lesson) {
+            Analytics.track("gate_shown", ["gate": "limit", "kind": "word", "id": lesson.id])
+            limit = .word
+            return
+        }
         Analytics.track("lesson_opened", ["id": lesson.id, "kind": lesson.kind.rawValue, "source": source])
         reading = lesson
     }

@@ -879,7 +879,6 @@
  "Well said?": "İyi söylenmiş mi?",
  "Pairs": "Eşler",
  "I also teach you the meaning of the expressions of your language.": "Sana dilinin deyimlerinin anlamını da öğretiyorum.",
- "Ones you've surely heard, without always knowing where they come from.": "Mutlaka duyduğun ama nereden geldiğini her zaman bilmediğin deyimleri.",
  "Your first expression": "İlk deyimin",
  "One more expression in your pocket!": "Cebinde bir deyim daha!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ artık senin. Bovary her gün, kullandığın deyimlerin nereden geldiğini anlatır.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Arkadaş düelloları tek bir dilde oynanır. @%@ adlı oyuncunun dili: %@.",
  "Points this week": "Bu haftaki puan",
  "Words read": "Okunan kelime",
- "Your next story is ready": "Sıradaki hikâyen hazır",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Bugünün ücretsiz hikâyesini okudun. Bovary Premium ile tüm hikâyelerin kilidini aç.",
- "Unlock Bovary to read the next card": "Sonraki kartı okumak için Bovary’nin kilidini aç",
  "You have read today's %@ free cards.": "Bugünkü %@ ücretsiz kartını okudun.",
  "Unlock Bovary": "Bovary’nin kilidini aç",
  "Nothing to review": "Tekrar edilecek bir şey yok",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ dk",
  "Goal: %@ XP a day": "Hedef: günde %@ XP",
  "Explore": "Keşfet",
- "Unlock all stories": "Tüm hikâyelerin kilidini aç",
  "or come back in %@": "ya da şu süre sonra gel: %@",
  "New cards in %@": "Yeni kartlar: %@",
  "Review": "Tekrar",
@@ -1221,5 +1216,8 @@
  "What happened next": "Sonra ne oldu",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Bu işlem aktif bir aboneliği iptal etmez: aboneliğini Google Play'den yönet.",
  "Themes, reminders, voices, icon": "Temalar, hatırlatıcılar, sesler, simge",
- "%@ h": "%@ sa."
+ "%@ h": "%@ sa.",
+ "You've reached today's limit. Unlock everything!": "Bugünkü sınırına ulaştın. Her şeyin kilidini aç!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Bugünün ücretsiz dersini okudun. Tüm konuşmaların, alıntıların ve deyimlerin kilidini aç!",
+ "You've read today's two free words. Unlock them all!": "Bugünkü iki ücretsiz kelimeni okudun. Hepsinin kilidini aç!"
 }

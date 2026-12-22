@@ -185,25 +185,25 @@ enum LessonCatalog {
     }
 
     /// Today's order: the lessons that are not a word of the dictionary (the
-    /// great speeches and the quotations) turn by one each day, those not read
-    /// yet first.
+    /// great speeches and the quotations, one after the other) turn by one each
+    /// day, those not read yet first.
     static func today() -> [Lesson] {
         let known = Set(Catalog.all.map(\.text))
         let stories = all.filter { $0.kind != .word || !known.contains($0.id) }
-        // A quotation after every second speech, so a day brings both.
-        var quotes = ArraySlice(stories.filter { $0.kind == .quote })
-        var lessons: [Lesson] = []
-        for (index, story) in stories.filter({ $0.kind != .quote }).enumerated() {
-            lessons.append(story)
-            if index % 2 == 1, let quote = quotes.popFirst() { lessons.append(quote) }
-        }
-        lessons.append(contentsOf: quotes)
-        guard lessons.count > 1 else { return lessons }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        let shift = day % lessons.count
-        let turned = Array(lessons[shift...] + lessons[..<shift])
         let read = LessonProgress.read
-        return turned.filter { !read.contains($0.id) } + turned.filter { read.contains($0.id) }
+        func turned(_ list: [Lesson]) -> [Lesson] {
+            guard list.count > 1 else { return list }
+            let shift = day % list.count
+            let turn = Array(list[shift...] + list[..<shift])
+            return turn.filter { !read.contains($0.id) } + turn.filter { read.contains($0.id) }
+        }
+        // A speech opens the day, then a quotation, and so on: each day brings both.
+        let speeches = turned(stories.filter { $0.kind != .quote })
+        let quotes = turned(stories.filter { $0.kind == .quote })
+        return (0..<max(speeches.count, quotes.count)).flatMap { index in
+            [index < speeches.count ? speeches[index] : nil, index < quotes.count ? quotes[index] : nil].compactMap { $0 }
+        }
     }
 }
 
@@ -524,8 +524,8 @@ struct TypeCover: View {
 // MARK: The lesson, read
 
 /// A lesson read from top to bottom. Each tap on the button brings the next
-/// passage under the ones already read and brings it up to the upper third
-/// of the screen; nothing is ever replaced.
+/// passage under the ones already read, and the page glides just enough to
+/// show it (`ReadingScroll`); nothing is ever replaced.
 struct LessonView: View {
     let lesson: Lesson
     /// Every passage at once: for the screenshots taken by CI.
@@ -541,6 +541,7 @@ struct LessonView: View {
     @State private var topic: [Int: Int] = [:]
     @State private var opened = Date()
     @State private var cheering = false
+    @StateObject private var scroll = ReadingScroll()
 
     /// The passages: for a word, its meaning and the word at work first, then
     /// the story the lesson tells.
@@ -557,43 +558,24 @@ struct LessonView: View {
         return step.type == "quiz" && picked[index] != step.answer
     }
 
-    private var reveal: Animation {
-        reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.55, dampingFraction: 0.84)
-    }
-
     var body: some View {
-        GeometryReader { geo in
-            VStack(spacing: 0) {
-                header
-                ScrollViewReader { reader in
-                    ScrollView {
-                        VStack(alignment: .leading, spacing: 20) {
-                            ForEach(0..<min(revealed, count), id: \.self) { index in
-                                VStack(alignment: .leading, spacing: 0) {
-                                    // What the scroll aims at: the top of the passage.
-                                    Color.clear.frame(height: 0).id("step\(index)")
-                                    passage(index)
-                                }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .transition(entrance(steps[index]))
-                            }
-                        }
-                        .padding(.horizontal, 24)
-                        .padding(.top, 12)
-                        // Room under the last passage, so it can rise to the upper third.
-                        .padding(.bottom, max(160, geo.size.height * 0.85))
-                    }
-                    .scrollIndicators(.hidden)
-                    .overlay(alignment: .bottom) { footer(reader) }
-                    .onAppear {
-                        // CI screenshots can open the lesson further down: -screenshotLessonStep 9
-                        guard openAll, let step = UserDefaults.standard.string(forKey: "screenshotLessonStep") else { return }
-                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
-                            reader.scrollTo("step\(step)", anchor: .top)
-                        }
+        VStack(spacing: 0) {
+            header
+            ScrollView {
+                VStack(alignment: .leading, spacing: 20) {
+                    ForEach(0..<min(revealed, count), id: \.self) { index in
+                        passage(index)
+                            .readingPassage(index, in: scroll, still: reduceMotion || openAll)
                     }
                 }
+                .padding(.horizontal, 24)
+                .padding(.top, 12)
+                // Room under the last passage for the button.
+                .padding(.bottom, 140)
+                .readingContent(scroll)
             }
+            .scrollIndicators(.hidden)
+            .overlay(alignment: .bottom) { footer }
         }
         .background(Color.white.ignoresSafeArea())
         .foregroundStyle(Color.ink)
@@ -608,7 +590,13 @@ struct LessonView: View {
         }
         .onAppear {
             opened = Date()
+            scroll.still = reduceMotion
+            ReadingScroll.tapForScreenshots(advance)
             if openAll { revealed = count }
+            // CI screenshots can open the lesson further down: -screenshotLessonStep 9
+            if openAll, let step = UserDefaults.standard.string(forKey: "screenshotLessonStep").flatMap(Int.init) {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { scroll.jump(to: step) }
+            }
             // CI screenshots can show the end of a lesson: -screenshotLessonBravo 1
             if openAll, UserDefaults.standard.string(forKey: "screenshotLessonBravo") != nil { cheering = true }
         }
@@ -620,19 +608,17 @@ struct LessonView: View {
                 "seconds": Int(Date().timeIntervalSince(opened))
             ])
         }
+        // What a right or wrong answer says comes into view by itself.
+        .onChange(of: picked) { scroll.follow(revealed - 1) }
         .glossaryNotes()
         .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
     }
 
-    private func entrance(_ step: LessonStep) -> AnyTransition {
-        if reduceMotion { return .opacity }
-        if step.type == "image" {
-            return .opacity.combined(with: .offset(y: 18)).combined(with: .scale(scale: 0.97))
+    private func advance() {
+        if scroll.readOn() {
+            Haptics.page()
+            return
         }
-        return .opacity.combined(with: .offset(y: 18))
-    }
-
-    private func advance(_ reader: ScrollViewProxy) {
         guard !locked else { return }
         Haptics.page()
         if finished {
@@ -640,17 +626,11 @@ struct LessonView: View {
             withAnimation(.easeOut(duration: 0.25)) { cheering = true }
             return
         }
-        let target = revealed
-        withAnimation(reveal) { revealed += 1 }
+        scroll.follow(revealed)
+        revealed += 1
         if revealed >= count {
             LessonProgress.markRead(lesson.id)
             Analytics.track("lesson_finished", ["id": lesson.id, "kind": lesson.kind.rawValue])
-        }
-        // Once the passage is in the page, bring it up to 38 % of the height.
-        DispatchQueue.main.async {
-            withAnimation(reveal) {
-                reader.scrollTo("step\(target)", anchor: UnitPoint(x: 0.5, y: 0.38))
-            }
         }
     }
 
@@ -688,21 +668,12 @@ struct LessonView: View {
     }
 
     /// The button that brings the next passage, on a white fade over the text.
-    private func footer(_ reader: ScrollViewProxy) -> some View {
-        PrimaryButton(title: locked ? "Pick the right sentence" : (finished ? "Finish" : "Continue"),
-                      enabled: !locked, haptic: false) {
-            advance(reader)
+    private var footer: some View {
+        ReadingFooter(title: scroll.moreBelow ? "Continue"
+                        : (locked ? "Pick the right sentence" : (finished ? "Finish" : "Continue")),
+                      enabled: scroll.moreBelow || !locked, scroll: scroll) {
+            advance()
         }
-        .padding(.horizontal, 24)
-        .padding(.top, 28)
-        .padding(.bottom, 10)
-        .background(
-            LinearGradient(stops: [
-                .init(color: .white.opacity(0), location: 0),
-                .init(color: .white, location: 0.38)
-            ], startPoint: .top, endPoint: .bottom)
-            .ignoresSafeArea(edges: .bottom)
-        )
     }
 
     // MARK: Passages
@@ -735,7 +706,7 @@ struct LessonView: View {
     }
 
     private func prose(_ source: String) -> some View {
-        Text(Glossary.link(LessonText.styled(source, size: 18)))
+        Text(Glossary.link(LessonText.styled(source, size: 18), size: 18))
             .lineSpacing(7)
             .fixedSize(horizontal: false, vertical: true)
     }
@@ -1317,7 +1288,7 @@ struct LessonContextCard: View {
             }
             if let scene = context.scene, !scene.isEmpty {
                 if !facts.isEmpty { Divider().overlay(Color.line) }
-                Text(Glossary.link(scene))
+                Text(Glossary.link(scene, size: 16))
                     .font(.figtree(16))
                     .foregroundStyle(Color.ink)
                     .lineSpacing(5)

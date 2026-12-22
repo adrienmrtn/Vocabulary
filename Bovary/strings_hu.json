@@ -879,7 +879,6 @@
  "Well said?": "Jól mondta?",
  "Pairs": "Párok",
  "I also teach you the meaning of the expressions of your language.": "A nyelved kifejezéseinek jelentésére is megtanítalak.",
- "Ones you've surely heard, without always knowing where they come from.": "Azokra, amelyeket biztosan hallottál már, de nem mindig tudod, honnan erednek.",
  "Your first expression": "Az első kifejezésed",
  "One more expression in your pocket!": "Egy újabb kifejezés a zsebedben!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ most már a tiéd. Bovary minden nap elmeséli, honnan erednek a kifejezések, amelyeket használsz.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "A barátok közti párbajok egy nyelven zajlanak. @%@ ezen a nyelven játszik: %@.",
  "Points this week": "E heti pontok",
  "Words read": "Elolvasott szavak",
- "Your next story is ready": "Kész a következő történeted",
- "You have read today's free story. Unlock every story with Bovary Premium.": "A mai ingyenes történetet már elolvastad. Nyisd meg az összes történetet a Bovary Premiummal.",
- "Unlock Bovary to read the next card": "Oldd fel a Bovaryt a következő kártyához",
  "You have read today's %@ free cards.": "Elolvastad a mai %@ ingyenes kártyát.",
  "Unlock Bovary": "Bovary feloldása",
  "Nothing to review": "Nincs mit ismételni",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ perc",
  "Goal: %@ XP a day": "Cél: napi %@ XP",
  "Explore": "Felfedezés",
- "Unlock all stories": "Összes történet feloldása",
  "or come back in %@": "vagy gyere vissza ennyi idő múlva: %@",
  "New cards in %@": "Új kártyák: %@",
  "Review": "Ismétlés",
@@ -1221,5 +1216,8 @@
  "What happened next": "Mi történt azután",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Ez nem mondja le az aktív előfizetést: azt a Google Playben kezelheted.",
  "Themes, reminders, voices, icon": "Témák, emlékeztetők, hangok, ikon",
- "%@ h": "%@ ó"
+ "%@ h": "%@ ó",
+ "You've reached today's limit. Unlock everything!": "Elérted a mai keretedet. Oldj fel mindent!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "A mai ingyenes leckét már elolvastad. Oldd fel az összes beszédet, idézetet és kifejezést!",
+ "You've read today's two free words. Unlock them all!": "A mai két ingyenes szót már elolvastad. Oldd fel az összeset!"
 }

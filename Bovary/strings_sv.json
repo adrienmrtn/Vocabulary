@@ -879,7 +879,6 @@
  "Well said?": "Väl sagt?",
  "Pairs": "Paret",
  "I also teach you the meaning of the expressions of your language.": "Jag lär dig också vad uttrycken i ditt språk betyder.",
- "Ones you've surely heard, without always knowing where they come from.": "Sådana du säkert har hört, utan att alltid veta var de kommer ifrån.",
  "Your first expression": "Ditt första uttryck",
  "One more expression in your pocket!": "Ännu ett uttryck i fickan!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ är nu ditt. Varje dag berättar Bovary var uttrycken du använder kommer ifrån.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Dueller mellan vänner spelas på ett språk. @%@ spelar på %@.",
  "Points this week": "Poäng den här veckan",
  "Words read": "Lästa ord",
- "Your next story is ready": "Din nästa berättelse är klar",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Du har läst dagens gratisberättelse. Lås upp alla berättelser med Bovary Premium.",
- "Unlock Bovary to read the next card": "Lås upp Bovary för att läsa nästa kort",
  "You have read today's %@ free cards.": "Du har läst dagens %@ gratiskort.",
  "Unlock Bovary": "Lås upp Bovary",
  "Nothing to review": "Inget att repetera",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ min",
  "Goal: %@ XP a day": "Mål: %@ XP om dagen",
  "Explore": "Utforska",
- "Unlock all stories": "Lås upp alla berättelser",
  "or come back in %@": "eller kom tillbaka om %@",
  "New cards in %@": "Nya kort om %@",
  "Review": "Repetition",
@@ -1221,5 +1216,8 @@
  "What happened next": "Vad som hände sedan",
  "An active subscription is not cancelled by this: manage it in Google Play.": "En aktiv prenumeration avslutas inte av detta: hantera den i Google Play.",
  "Themes, reminders, voices, icon": "Teman, påminnelser, röster, symbol",
- "%@ h": "%@ h"
+ "%@ h": "%@ h",
+ "You've reached today's limit. Unlock everything!": "Du har nått dagens gräns. Lås upp allt!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Du har läst dagens gratislektion. Lås upp alla tal, citat och uttryck!",
+ "You've read today's two free words. Unlock them all!": "Du har läst dagens två gratisord. Lås upp alla!"
 }

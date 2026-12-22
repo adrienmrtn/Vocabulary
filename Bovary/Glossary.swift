@@ -96,7 +96,8 @@ enum Glossary {
     static func hasTerm(_ text: String) -> Bool { !matches(in: text).isEmpty }
 
     /// The same text with its hard terms underlined and tappable.
-    static func link(_ source: AttributedString) -> AttributedString {
+    /// `size` is that of the text around them.
+    static func link(_ source: AttributedString, size: CGFloat) -> AttributedString {
         let plain = String(source.characters)
         var text = source
         for match in matches(in: plain) {
@@ -106,12 +107,15 @@ enum Glossary {
             let upper = text.characters.index(lower, offsetBy: length)
             text[lower..<upper].link = URL(string: "\(scheme):\(match.entry)")
             text[lower..<upper].foregroundColor = Color.brandBlue
-            text[lower..<upper].underlineStyle = Text.LineStyle(pattern: .dot, color: Color.brandBlue)
+            // Bold, underlined, on a touch of blue: it reads as something to tap.
+            text[lower..<upper].font = Font.figtree(size, .bold)
+            text[lower..<upper].underlineStyle = Text.LineStyle(pattern: .solid, color: Color.brandBlue)
+            text[lower..<upper].backgroundColor = Color.brandBlue.opacity(0.1)
         }
         return text
     }
 
-    static func link(_ source: String) -> AttributedString { link(AttributedString(source)) }
+    static func link(_ source: String, size: CGFloat) -> AttributedString { link(AttributedString(source), size: size) }
 }
 
 /// Opens the card of a term tapped anywhere in the view.
@@ -273,7 +277,7 @@ struct WordPieces: View {
                         .font(.slab(24))
                         .foregroundStyle(last ? Color.brandBlue : Color.ink)
                         .fixedSize(horizontal: false, vertical: true)
-                    Text(Glossary.link(piece.note))
+                    Text(Glossary.link(piece.note, size: 17))
                         .font(.figtree(17))
                         .foregroundStyle(Color.ink)
                         .lineSpacing(4)

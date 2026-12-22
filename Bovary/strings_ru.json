@@ -879,7 +879,6 @@
  "Well said?": "Хорошо сказано?",
  "Pairs": "Пары",
  "I also teach you the meaning of the expressions of your language.": "Я учу тебя и значению выражений твоего языка.",
- "Ones you've surely heard, without always knowing where they come from.": "Тех, что ты точно слышал, не всегда зная, откуда они взялись.",
  "Your first expression": "Твоё первое выражение",
  "One more expression in your pocket!": "Ещё одно выражение в твоём кармане!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ теперь твоё. Каждый день Bovary рассказывает, откуда пришли выражения, которые ты используешь.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Дуэли между друзьями проходят на одном языке. Язык @%@: %@.",
  "Points this week": "Очки за неделю",
  "Words read": "Прочитано слов",
- "Your next story is ready": "Твоя следующая история готова",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Бесплатная история на сегодня прочитана. Открой все истории с Bovary Premium.",
- "Unlock Bovary to read the next card": "Открой Bovary, чтобы прочитать следующую карточку",
  "You have read today's %@ free cards.": "Бесплатные карточки на сегодня прочитаны: %@.",
  "Unlock Bovary": "Открыть Bovary",
  "Nothing to review": "Повторять нечего",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ мин",
  "Goal: %@ XP a day": "Цель: %@ XP в день",
  "Explore": "Обзор",
- "Unlock all stories": "Открыть все истории",
  "or come back in %@": "или возвращайся через %@",
  "New cards in %@": "Новые карточки через %@",
  "Review": "Повторение",
@@ -1221,5 +1216,8 @@
  "What happened next": "Что было дальше",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Активная подписка при этом не отменяется: управляй ею в Google Play.",
  "Themes, reminders, voices, icon": "Темы, напоминания, голоса, иконка",
- "%@ h": "%@ ч"
+ "%@ h": "%@ ч",
+ "You've reached today's limit. Unlock everything!": "Лимит на сегодня исчерпан. Открой всё!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Бесплатный урок на сегодня прочитан. Открой все речи, цитаты и выражения!",
+ "You've read today's two free words. Unlock them all!": "Два бесплатных слова на сегодня прочитаны. Открой все слова!"
 }

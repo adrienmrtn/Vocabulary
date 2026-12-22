@@ -213,35 +213,39 @@ struct CuriosityAnswerView: View {
     @State private var shown = 1
     @State private var detail: Word?
     @State private var opened = Date()
+    @StateObject private var scroll = ReadingScroll()
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var allShown: Bool { shown >= item.answer.count }
 
     var body: some View {
         VStack(spacing: 0) {
             header
-            ScrollViewReader { reader in
-                ScrollView {
-                    VStack(alignment: .leading, spacing: 18) {
-                        hero
-                        chapters
-                        if allShown {
-                            after
-                                .transition(.opacity.combined(with: .move(edge: .bottom)))
-                        } else {
-                            next(reader)
-                        }
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    hero
+                    chapters
+                    if allShown {
+                        after
+                            .readingPassage(item.answer.count, in: scroll, still: reduceMotion)
                     }
-                    .padding(.horizontal, 20)
-                    .padding(.top, 8)
-                    .padding(.bottom, 48)
                 }
-                .scrollIndicators(.hidden)
+                .padding(.horizontal, 20)
+                .padding(.top, 8)
+                .padding(.bottom, 140)
+                .readingContent(scroll)
+            }
+            .scrollIndicators(.hidden)
+            .overlay(alignment: .bottom) {
+                ReadingFooter(title: allShown && !scroll.moreBelow ? "Done" : "Continue",
+                              ground: .cream, scroll: scroll) { advance() }
             }
         }
         .background(Color.cream.ignoresSafeArea())
         .foregroundStyle(Color.ink)
         .onAppear {
             opened = Date()
+            scroll.still = reduceMotion
             if openAll { shown = item.answer.count }
             if item.answer.count <= 1 { CuriosityProgress.markRead(item.id) }
         }
@@ -258,24 +262,16 @@ struct CuriosityAnswerView: View {
         }
     }
 
-    private func next(_ reader: ScrollViewProxy) -> some View {
-        PrimaryButton(title: "Continue", haptic: false) {
-            Haptics.page()
-            withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
-                shown += 1
-            }
-            if shown >= item.answer.count {
-                CuriosityProgress.markRead(item.id)
-                Analytics.track("curiosity_finished", ["id": item.id])
-            }
-            let target = shown - 1
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
-                withAnimation(.easeInOut(duration: 0.5)) {
-                    reader.scrollTo("answer\(target)", anchor: .top)
-                }
-            }
+    private func advance() {
+        Haptics.page()
+        if scroll.readOn() { return }
+        if allShown { return dismiss() }
+        scroll.follow(shown)
+        shown += 1
+        if shown >= item.answer.count {
+            CuriosityProgress.markRead(item.id)
+            Analytics.track("curiosity_finished", ["id": item.id])
         }
-        .padding(.top, 4)
     }
 
     private var header: some View {
@@ -322,8 +318,7 @@ struct CuriosityAnswerView: View {
         VStack(alignment: .leading, spacing: 12) {
             ForEach(Array(item.answer.prefix(shown).enumerated()), id: \.offset) { index, chapter in
                 CuriosityChapterCard(number: index + 1, chapter: chapter)
-                    .id("answer\(index)")
-                    .transition(.asymmetric(insertion: .opacity.combined(with: .offset(y: 24)), removal: .opacity))
+                    .readingPassage(index, in: scroll, still: reduceMotion)
             }
         }
     }
@@ -346,7 +341,6 @@ struct CuriosityAnswerView: View {
             if let word = item.related {
                 relatedWord(word)
             }
-            PrimaryButton(title: "Done") { dismiss() }
         }
     }
 

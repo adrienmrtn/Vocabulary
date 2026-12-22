@@ -31,6 +31,9 @@ final class Subscriptions: ObservableObject {
     }
 
     @Published private(set) var isPremium = false
+    /// RevenueCat has said whether the member subscribes (kept from the last
+    /// launch when offline): before that, nothing is locked.
+    @Published private(set) var statusKnown = false
     @Published private(set) var main: Offering?
     @Published private(set) var discount: Offering?
     /// Whether the member can still get the free trial. Apple grants it once.
@@ -38,6 +41,9 @@ final class Subscriptions: ObservableObject {
     /// When the member's free trial ends and the paid subscription starts, while
     /// it is running and set to renew: the home page says so the day before.
     @Published private(set) var trialEndsAt: Date?
+
+    /// A member without Premium, once that is known: the free day has its limits.
+    var gated: Bool { !isPremium && (statusKnown || main != nil) }
 
     var isConfigured: Bool { !Self.apiKey.isEmpty }
 
@@ -208,6 +214,7 @@ final class Subscriptions: ObservableObject {
 
     @MainActor
     private func apply(_ info: CustomerInfo) {
+        defer { if !statusKnown { statusKnown = true } }
         let entitlement = info.entitlements[Self.entitlement]
         let active = entitlement?.isActive == true
         let period: String?

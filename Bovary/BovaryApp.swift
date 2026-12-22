@@ -196,6 +196,10 @@ struct MainTabView: View {
                 Color.cream.ignoresSafeArea()
                 LessonDemoPage(next: {})
             }
+        case "limit":
+            // "-screenshotLimit word": the offer once a limit of the day is reached.
+            let wanted = UserDefaults.standard.string(forKey: "screenshotLimit") ?? ""
+            OfferView(onContinue: {}, source: "screenshot", limit: DailyLimit(rawValue: wanted) ?? .feed)
         case "speechmore":
             // "-screenshotLessonID hugo-misere": what goes further than its story.
             let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID") ?? ""

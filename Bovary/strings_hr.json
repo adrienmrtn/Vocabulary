@@ -879,7 +879,6 @@
  "Well said?": "Dobro rečeno?",
  "Pairs": "Parovi",
  "I also teach you the meaning of the expressions of your language.": "Učim te i značenju izraza tvog jezika.",
- "Ones you've surely heard, without always knowing where they come from.": "Onih koje si sigurno čuo, a da nisi uvijek znao odakle potječu.",
  "Your first expression": "Tvoj prvi izraz",
  "One more expression in your pocket!": "Još jedan izraz u tvom džepu!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ je sada tvoj. Svaki dan ti Bovary priča odakle potječu izrazi koje koristiš.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Dvoboji među prijateljima igraju se na jednom jeziku. @%@ igra na jeziku: %@.",
  "Points this week": "Bodovi ovaj tjedan",
  "Words read": "Pročitane riječi",
- "Your next story is ready": "Tvoja sljedeća priča je spremna",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Današnja besplatna priča već je pročitana. Otključaj sve priče uz Bovary Premium.",
- "Unlock Bovary to read the next card": "Otključaj Bovary i pročitaj sljedeću karticu",
  "You have read today's %@ free cards.": "Današnje besplatne kartice već su pročitane: %@.",
  "Unlock Bovary": "Otključaj Bovary",
  "Nothing to review": "Nema ničega za ponavljanje",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ min",
  "Goal: %@ XP a day": "Cilj: %@ XP dnevno",
  "Explore": "Istraži",
- "Unlock all stories": "Otključaj sve priče",
  "or come back in %@": "ili se vrati za %@",
  "New cards in %@": "Nove kartice za %@",
  "Review": "Ponavljanje",
@@ -1221,5 +1216,8 @@
  "What happened next": "Što je bilo poslije",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Ovime se ne otkazuje aktivna pretplata: upravljaj njome u Google Playu.",
  "Themes, reminders, voices, icon": "Teme, podsjetnici, glasovi, ikona",
- "%@ h": "%@ h"
+ "%@ h": "%@ h",
+ "You've reached today's limit. Unlock everything!": "Dosegnut je današnji limit. Otključaj sve!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Današnja besplatna lekcija već je pročitana. Otključaj sve govore, citate i izraze!",
+ "You've read today's two free words. Unlock them all!": "Današnje dvije besplatne riječi već su pročitane. Otključaj ih sve!"
 }

@@ -879,7 +879,6 @@
  "Well said?": "Gut gesagt?",
  "Pairs": "Das Paar",
  "I also teach you the meaning of the expressions of your language.": "Ich bringe dir auch die Bedeutung der Redewendungen deiner Sprache bei.",
- "Ones you've surely heard, without always knowing where they come from.": "Die du bestimmt schon gehört hast, ohne immer zu wissen, woher sie kommen.",
  "Your first expression": "Deine erste Redewendung",
  "One more expression in your pocket!": "Eine Redewendung mehr in der Tasche!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ gehört jetzt dir. Jeden Tag erzählt dir Bovary, woher die Redewendungen kommen, die du benutzt.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Duelle unter Freunden werden in einer Sprache gespielt. @%@ spielt auf %@.",
  "Points this week": "Punkte diese Woche",
  "Words read": "Gelesene Wörter",
- "Your next story is ready": "Deine nächste Geschichte ist bereit",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Du hast die kostenlose Geschichte von heute gelesen. Schalte mit Bovary Premium alle Geschichten frei.",
- "Unlock Bovary to read the next card": "Schalte Bovary frei, um die nächste Karte zu lesen",
  "You have read today's %@ free cards.": "Du hast deine %@ kostenlosen Karten für heute gelesen.",
  "Unlock Bovary": "Bovary freischalten",
  "Nothing to review": "Nichts zu wiederholen",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ Min.",
  "Goal: %@ XP a day": "Ziel: %@ XP am Tag",
  "Explore": "Entdecken",
- "Unlock all stories": "Alle Geschichten freischalten",
  "or come back in %@": "oder komm in %@ wieder",
  "New cards in %@": "Neue Karten in %@",
  "Review": "Wiederholung",
@@ -1221,5 +1216,8 @@
  "What happened next": "Was danach geschah",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Ein aktives Abo wird dadurch nicht gekündigt: Verwalte es in Google Play.",
  "Themes, reminders, voices, icon": "Themes, Erinnerungen, Stimmen, Symbol",
- "%@ h": "%@ Std."
+ "%@ h": "%@ Std.",
+ "You've reached today's limit. Unlock everything!": "Du hast dein Tageslimit erreicht. Schalte alles frei!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Du hast deine kostenlose Lektion für heute gelesen. Schalte alle Reden, Zitate und Redewendungen frei!",
+ "You've read today's two free words. Unlock them all!": "Du hast deine zwei kostenlosen Wörter für heute gelesen. Schalte alle frei!"
 }

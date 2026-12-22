@@ -121,7 +121,7 @@ struct PictureExplorer: View {
                     .font(.slab(24))
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityAddTraits(.isHeader)
-                Text(Glossary.link(text))
+                Text(Glossary.link(text, size: 17))
                     .font(.figtree(17))
                     .lineSpacing(5)
                     .fixedSize(horizontal: false, vertical: true)
@@ -257,12 +257,12 @@ struct SpeechDevices: View {
                         .overlay(alignment: .leading) {
                             Capsule().fill(Color.sunYellow).frame(width: 4)
                         }
-                    Text(Glossary.link(device.what))
+                    Text(Glossary.link(device.what, size: 15))
                         .font(.figtree(15))
                         .foregroundStyle(Color.muted)
                         .lineSpacing(4)
                         .fixedSize(horizontal: false, vertical: true)
-                    Text(Glossary.link(LessonText.styled(device.effect, size: 17)))
+                    Text(Glossary.link(LessonText.styled(device.effect, size: 17), size: 17))
                         .lineSpacing(5)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -287,7 +287,7 @@ struct SpeechHistory: View {
                 .font(.figtree(15, .bold))
                 .foregroundStyle(Color.brandBlue)
                 .accessibilityAddTraits(.isHeader)
-            Text(Glossary.link(LessonText.styled(text, size: 18)))
+            Text(Glossary.link(LessonText.styled(text, size: 18), size: 18))
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
         }

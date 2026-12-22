@@ -128,7 +128,6 @@ jobs:
           NAME=expressiondemo_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo
           NAME=expressiondemo1_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo -screenshotStage 1
           NAME=expressiondemo2_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo -screenshotStage 2
-          NAME=expressiondemo3_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen expressiondemo -screenshotStage 3
           NAME=lessondemo1_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessondemo -screenshotStage 1
           NAME=lessondemo2_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen lessondemo -screenshotStage 2
           NAME=expressiondemo1_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen expressiondemo -screenshotStage 1
@@ -136,6 +135,21 @@ jobs:
           NAME=expressiondemo1_ja shoot -screenshotTab 0 -appLanguage ja -screenshotScreen expressiondemo -screenshotStage 1
           NAME=dueladvice_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen dueladvice
           NAME=dueladvice_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen dueladvice
+          for L in feed course word; do NAME=limit_$L shoot -screenshotTab 0 -appLanguage fr -screenshotScreen limit -screenshotLimit $L; done
+          NAME=limit_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen limit -screenshotLimit course
+          # Lessons read by themselves, filmed: each tap must glide, never jump.
+          film() {
+            xcrun simctl terminate "$DEVICE" com.vikstudios.bovary || true
+            xcrun simctl io "$DEVICE" recordVideo --codec h264 --force "shots/$NAME.mp4" & REC=$!
+            sleep 1
+            xcrun simctl launch "$DEVICE" com.vikstudios.bovary -hasOnboarded YES -screenshotTab 0 -appLanguage fr "$@"
+            sleep 20
+            kill -INT $REC; wait $REC || true
+          }
+          NAME=film_word film -screenshotScreen lessonread -screenshotTaps 9
+          NAME=film_story film -screenshotScreen story -screenshotTaps 9
+          NAME=film_demo film -screenshotScreen lessondemo -screenshotTaps 5
+          NAME=film_expression film -screenshotScreen expressiondemo -screenshotTaps 4
           NAME=speechpicture_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen speechmore -screenshotLessonID hugo-misere
           NAME=speechdetail_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen speechmore -screenshotLessonID hugo-misere -screenshotSpot 1
           NAME=speechdetail_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen speechmore -screenshotLessonID mirabeau-bayonets -screenshotSpot 2
@@ -181,6 +195,9 @@ jobs:
               sips -Z 700 -s format jpeg -s formatOptions 50 "shots/$n.png" --out "shots/$n.jpg" >/dev/null
             done
           done
-          for f in shots/*.jpg; do
+          for f in shots/film_*.mp4; do
+            avconvert --source "$f" --preset PresetLowQuality --output "${f%.mp4}.small.mov" --replace && mv "${f%.mp4}.small.mov" "$f"
+          done
+          for f in shots/*.jpg shots/film_*.mp4; do
             echo "SHOT-BEGIN $(basename $f)"; base64 -i "$f" | fold -w 4000; echo "SHOT-END"
           done

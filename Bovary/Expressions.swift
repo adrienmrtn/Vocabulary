@@ -284,6 +284,8 @@ struct ExpressionStoryView: View {
     @State private var picked: Int?
     @State private var heroIn = false
     @State private var opened = Date()
+    @StateObject private var scroll = ReadingScroll()
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var allShown: Bool { chaptersShown >= item.story.count }
     /// The chapters, then the question: what the bar on top counts.
@@ -293,48 +295,39 @@ struct ExpressionStoryView: View {
     var body: some View {
         VStack(spacing: 0) {
             header
-            ScrollViewReader { reader in
-                ScrollView {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
                     VStack(alignment: .leading, spacing: 18) {
                         hero
                         ExpressionGuess(item: item)
-                        chapters
-                        if allShown {
-                            after
-                                .id("after")
-                                .transition(.opacity.combined(with: .move(edge: .bottom)))
-                        } else {
-                            PrimaryButton(title: chaptersShown == 0 ? "Read the story" : "Continue the story", haptic: false) {
-                                Haptics.page()
-                                withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) {
-                                    chaptersShown += 1
-                                }
-                                if chaptersShown >= item.story.count {
-                                    ExpressionProgress.markRead(item.id)
-                                    Analytics.track("expression_story_finished", ["id": item.id])
-                                }
-                                let target = chaptersShown - 1
-                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
-                                    withAnimation(.easeInOut(duration: 0.5)) {
-                                        reader.scrollTo("chapter\(target)", anchor: .top)
-                                    }
-                                }
-                            }
-                            .padding(.top, 4)
-                        }
                     }
-                    .padding(.horizontal, 20)
-                    .padding(.top, 8)
-                    .padding(.bottom, 48)
+                    .readingPassage(0, in: scroll)
+                    chapters
+                    if allShown {
+                        after
+                            .readingPassage(item.story.count + 1, in: scroll, still: reduceMotion)
+                    }
                 }
-                .scrollIndicators(.hidden)
+                .padding(.horizontal, 20)
+                .padding(.top, 8)
+                .padding(.bottom, 140)
+                .readingContent(scroll)
+            }
+            .scrollIndicators(.hidden)
+            .overlay(alignment: .bottom) {
+                ReadingFooter(title: allShown ? (scroll.moreBelow ? "Continue" : "Done")
+                                : (chaptersShown == 0 ? "Read the story" : "Continue the story"),
+                              ground: .cream, scroll: scroll) { advance() }
             }
         }
         .background(Color.cream.ignoresSafeArea())
         .foregroundStyle(Color.ink)
         .glossaryNotes()
+        .onChange(of: picked) { scroll.follow(item.story.count + 1) }
         .onAppear {
             opened = Date()
+            scroll.still = reduceMotion
+            ReadingScroll.tapForScreenshots(advance)
             Analytics.track("expression_story_opened", ["id": item.id, "level": item.level])
             withAnimation(.spring(response: 0.7, dampingFraction: 0.8)) { heroIn = true }
             if item.story.isEmpty { ExpressionProgress.markRead(item.id) }
@@ -346,6 +339,18 @@ struct ExpressionStoryView: View {
                 "chapters": chaptersShown,
                 "seconds": Int(Date().timeIntervalSince(opened))
             ])
+        }
+    }
+
+    private func advance() {
+        Haptics.page()
+        if scroll.readOn() { return }
+        if allShown { return dismiss() }
+        chaptersShown += 1
+        scroll.follow(chaptersShown)
+        if chaptersShown >= item.story.count {
+            ExpressionProgress.markRead(item.id)
+            Analytics.track("expression_story_finished", ["id": item.id])
         }
     }
 
@@ -437,7 +442,7 @@ struct ExpressionStoryView: View {
                             .font(.serif(22))
                             .fixedSize(horizontal: false, vertical: true)
                     }
-                    Text(Glossary.link(chapter.text))
+                    Text(Glossary.link(chapter.text, size: 19))
                         .font(.serif(19, weight: .medium))
                         .lineSpacing(4)
                         .foregroundStyle(Color.ink.opacity(0.88))
@@ -446,8 +451,7 @@ struct ExpressionStoryView: View {
                 .padding(18)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .card()
-                .id("chapter\(index)")
-                .transition(.asymmetric(insertion: .opacity.combined(with: .offset(y: 24)), removal: .opacity))
+                .readingPassage(index + 1, in: scroll, still: reduceMotion)
             }
         }
     }
@@ -505,7 +509,6 @@ struct ExpressionStoryView: View {
                 .overlay(Capsule().stroke(Color.line, lineWidth: 1.5))
             }
             .buttonStyle(PressStyle())
-            PrimaryButton(title: "Done") { dismiss() }
         }
     }
 

@@ -879,7 +879,6 @@
  "Well said?": "Bien dit ?",
  "Pairs": "Le duo",
  "I also teach you the meaning of the expressions of your language.": "Je t’apprends aussi le sens des expressions de ta langue.",
- "Ones you've surely heard, without always knowing where they come from.": "Celles que tu as forcément entendues, sans toujours savoir d’où elles viennent.",
  "Your first expression": "Ta première expression",
  "One more expression in your pocket!": "Une expression de plus dans ta poche !",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ est désormais à toi. Chaque jour, Bovary te raconte d’où viennent les expressions que tu emploies.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Les duels entre amis se jouent dans une seule langue. @%@ joue en %@.",
  "Points this week": "Points cette semaine",
  "Words read": "Mots lus",
- "Your next story is ready": "Ta prochaine histoire est prête",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Tu as lu l’histoire gratuite du jour. Débloque toutes les histoires avec Bovary Premium.",
- "Unlock Bovary to read the next card": "Débloque Bovary pour lire la carte suivante",
  "You have read today's %@ free cards.": "Tu as lu tes %@ cartes gratuites du jour.",
  "Unlock Bovary": "Débloquer Bovary",
  "Nothing to review": "Rien à réviser",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ min",
  "Goal: %@ XP a day": "Objectif : %@ XP par jour",
  "Explore": "Explorer",
- "Unlock all stories": "Débloquer toutes les histoires",
  "or come back in %@": "ou reviens dans %@",
  "New cards in %@": "Nouvelles cartes dans %@",
  "Review": "Révision",
@@ -1221,5 +1216,8 @@
  "What happened next": "Ce qui s’est passé ensuite",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Cela n’annule pas un abonnement actif : gère-le dans Google Play.",
  "Themes, reminders, voices, icon": "Thèmes, rappels, voix, icône",
- "%@ h": "%@ h"
+ "%@ h": "%@ h",
+ "You've reached today's limit. Unlock everything!": "Tu as atteint ta limite du jour. Débloque tout !",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Tu as lu ta leçon gratuite du jour. Débloque tous les discours, citations et expressions !",
+ "You've read today's two free words. Unlock them all!": "Tu as lu tes deux mots gratuits du jour. Débloque-les tous !"
 }

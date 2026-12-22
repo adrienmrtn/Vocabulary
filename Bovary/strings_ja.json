@@ -879,7 +879,6 @@
  "Well said?": "うまい言い方？",
  "Pairs": "ペア",
  "I also teach you the meaning of the expressions of your language.": "あなたの言語の慣用句の意味も教えます。",
- "Ones you've surely heard, without always knowing where they come from.": "きっと聞いたことがあるのに、由来はよく知らないものばかり。",
  "Your first expression": "はじめての慣用句",
  "One more expression in your pocket!": "慣用句がまたひとつ、あなたのものに！",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "「%@」はもうあなたのもの。Bovaryが毎日、あなたが使う慣用句の由来を教えます。",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "友だちとの対戦は1つの言語で行います。@%@さんの言語は%@です。",
  "Points this week": "今週のポイント",
  "Words read": "読んだ言葉",
- "Your next story is ready": "次の物語の準備ができました",
- "You have read today's free story. Unlock every story with Bovary Premium.": "今日の無料の物語は読み終わりました。Bovary Premiumですべての物語を読もう。",
- "Unlock Bovary to read the next card": "Bovaryを解放して次のカードを読もう",
  "You have read today's %@ free cards.": "今日の無料カード%@枚を読み終わりました。",
  "Unlock Bovary": "Bovaryを解放",
  "Nothing to review": "復習する言葉はありません",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@分",
  "Goal: %@ XP a day": "目標：1日%@ XP",
  "Explore": "探す",
- "Unlock all stories": "すべての物語を解放",
  "or come back in %@": "または%@後にまた来てね",
  "New cards in %@": "新しいカードまで%@",
  "Review": "復習",
@@ -1221,5 +1216,8 @@
  "What happened next": "その後",
  "An active subscription is not cancelled by this: manage it in Google Play.": "有効なサブスクリプションはこれでは解約されません。Google Playで管理してください。",
  "Themes, reminders, voices, icon": "テーマ、リマインダー、音声、アイコン",
- "%@ h": "%@時間"
+ "%@ h": "%@時間",
+ "You've reached today's limit. Unlock everything!": "今日の上限に達しました。すべて解放しよう！",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "今日の無料レッスンは読み終わりました。すべての演説、名言、慣用句を解放しよう！",
+ "You've read today's two free words. Unlock them all!": "今日の無料の2語は読み終わりました。すべての言葉を解放しよう！"
 }

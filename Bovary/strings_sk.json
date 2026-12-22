@@ -879,7 +879,6 @@
  "Well said?": "Dobre povedané?",
  "Pairs": "Dvojice",
  "I also teach you the meaning of the expressions of your language.": "Učím ťa aj význam výrazov tvojho jazyka.",
- "Ones you've surely heard, without always knowing where they come from.": "Tých, ktoré si určite počul, hoci nie vždy vieš, odkiaľ pochádzajú.",
  "Your first expression": "Tvoj prvý výraz",
  "One more expression in your pocket!": "Ďalší výraz vo vrecku!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ je teraz tvoj. Každý deň ti Bovary rozpráva, odkiaľ pochádzajú výrazy, ktoré používaš.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "Duely medzi priateľmi sa hrajú v jednom jazyku. @%@ hrá v jazyku: %@.",
  "Points this week": "Body tento týždeň",
  "Words read": "Prečítané slová",
- "Your next story is ready": "Tvoj ďalší príbeh je pripravený",
- "You have read today's free story. Unlock every story with Bovary Premium.": "Dnešný bezplatný príbeh už máš prečítaný. Odomkni všetky príbehy s Bovary Premium.",
- "Unlock Bovary to read the next card": "Odomkni Bovary a prečítaj si ďalšiu kartu",
  "You have read today's %@ free cards.": "Dnešné bezplatné karty už máš prečítané: %@.",
  "Unlock Bovary": "Odomknúť Bovary",
  "Nothing to review": "Nič na opakovanie",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ min",
  "Goal: %@ XP a day": "Cieľ: %@ XP denne",
  "Explore": "Objavuj",
- "Unlock all stories": "Odomknúť všetky príbehy",
  "or come back in %@": "alebo sa vráť o %@",
  "New cards in %@": "Nové karty o %@",
  "Review": "Opakovanie",
@@ -1221,5 +1216,8 @@
  "What happened next": "Čo sa stalo potom",
  "An active subscription is not cancelled by this: manage it in Google Play.": "Aktívne predplatné sa tým nezruší: spravuj ho v Google Play.",
  "Themes, reminders, voices, icon": "Témy, pripomienky, hlasy, ikona",
- "%@ h": "%@ h"
+ "%@ h": "%@ h",
+ "You've reached today's limit. Unlock everything!": "Dnešný limit je vyčerpaný. Odomkni všetko!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "Dnešnú bezplatnú lekciu už máš prečítanú. Odomkni všetky prejavy, citáty a výrazy!",
+ "You've read today's two free words. Unlock them all!": "Dnešné dve bezplatné slová už máš prečítané. Odomkni všetky!"
 }

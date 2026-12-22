@@ -22,8 +22,8 @@ struct WordsView: View {
     @State private var answer: Curiosity?
     /// How far the endless part of the feed went in the questions.
     @State private var curiosityCursor = 0
-    /// A second answer asked for today without Premium: the gate before it.
-    @State private var storyGate: Curiosity?
+    /// A limit of the day reached without Premium: the offer it opens.
+    @State private var limit: DailyLimit?
     /// The lessons of the day (a word or a great speech, told with pictures),
     /// and the one being read.
     @State private var lessons: [Lesson] = []
@@ -81,6 +81,10 @@ struct WordsView: View {
             guard let raw else { return }
             if raw == FeedItem.gateID {
                 Analytics.track("feed_gate_shown", ["pages": FreeAllowance.pagesToday.count])
+                // The page settles, then the offer opens over it.
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                    if current == FeedItem.gateID, gated { limit = .feed }
+                }
                 return
             }
             FreeAllowance.reached(raw)
@@ -153,15 +157,7 @@ struct WordsView: View {
         .fullScreenCover(item: $answer, onDismiss: answerClosed) { item in
             CuriosityAnswerView(item: item)
         }
-        .sheet(item: $storyGate) { item in
-            StoryGateSheet(item: item) {
-                storyGate = nil
-                // The offer opens once the sheet is down, as from the crown.
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { showOffer = true }
-            }
-            .presentationDetents([.medium, .large])
-            .presentationDragIndicator(.visible)
-        }
+        .dailyLimitOffer($limit)
         .fullScreenCover(item: $lesson, onDismiss: moveOn) { lesson in
             LessonView(lesson: lesson) {
                 completed = openedItem ?? FeedItem.lessonPrefix + lesson.id
@@ -236,10 +232,18 @@ struct WordsView: View {
         moveOn()
     }
 
-    /// A member without Premium, once the plans are known (so a subscriber
-    /// never sees a gate while the app starts).
-    private var gated: Bool {
-        !subscriptions.isPremium && subscriptions.main != nil
+    /// A member without Premium, once that is known (so a subscriber never
+    /// sees a gate while the app starts).
+    private var gated: Bool { subscriptions.gated }
+
+    /// Whether this may be opened today. When the day's count is spent, the
+    /// offer opens in its place.
+    private func allowed(_ kind: FreeAllowance.Kind, id: String, read: Bool) -> Bool {
+        if !gated || FreeAllowance.open(kind, id: id, read: read) { return true }
+        Haptics.tap()
+        Analytics.track("gate_shown", ["gate": "limit", "kind": kind.rawValue, "id": id])
+        limit = kind.limit
+        return false
     }
 
     /// The pages of the feed the member may reach: all of them with Premium,
@@ -264,12 +268,8 @@ struct WordsView: View {
     /// language has one, the answer's own chapters otherwise.
     @discardableResult
     private func reveal(_ item: Curiosity, page: String) -> Bool {
-        // Without Premium, one new answer a day.
-        guard FreeAllowance.mayOpenStory(item.id, premium: !gated) else {
-            storyGate = item
-            return false
-        }
-        FreeAllowance.openStory(item.id)
+        // Without Premium, an answer is the day's one course.
+        guard allowed(.course, id: item.id, read: CuriosityProgress.read.contains(item.id)) else { return false }
         openedItem = page
         if let told = item.story {
             CuriosityProgress.markRead(item.id)
@@ -549,17 +549,22 @@ struct WordsView: View {
                                            hint: swipes < 3,
                                            bottomRoom: room,
                                            save: { saving = Catalog.word(for: entry.id) }) {
+                                    guard allowed(entry.kind == .word ? .word : .course, id: entry.id,
+                                                  read: LessonProgress.read.contains(entry.id)) else { return }
                                     openedItem = item.id
                                     lesson = entry
                                 }
                             case let .word(word):
                                 WordCard(word: word, theme: theme, hint: swipes < 3, bottomRoom: room,
                                          save: { saving = word }) {
+                                    guard allowed(.word, id: word.text, read: false) else { return }
                                     detail = word
                                     Analytics.track("word_detail_opened", ["lemma": word.text, "source": "feed"])
                                 }
                             case let .idiom(idiom):
                                 ExpressionPage(item: idiom, theme: theme, hint: swipes < 3, bottomRoom: room) {
+                                    guard allowed(.course, id: idiom.id,
+                                                  read: ExpressionProgress.read.contains(idiom.id)) else { return }
                                     openedItem = item.id
                                     story = idiom
                                 }
@@ -574,7 +579,7 @@ struct WordsView: View {
                     }
                     // Without Premium, the feed ends after the day's fifteenth page.
                     if shownItems.count < items.count {
-                        FeedGatePage(theme: theme, bottomRoom: room) { showOffer = true }
+                        FeedGatePage(theme: theme, bottomRoom: room) { limit = .feed }
                             .frame(width: proxy.size.width, height: proxy.size.height)
                             .id(FeedItem.gateID)
                     }

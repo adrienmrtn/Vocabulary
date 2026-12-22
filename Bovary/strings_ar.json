@@ -879,7 +879,6 @@
  "Well said?": "هل قيلت جيدًا؟",
  "Pairs": "الأزواج",
  "I also teach you the meaning of the expressions of your language.": "أعلّمك أيضًا معاني التعابير في لغتك.",
- "Ones you've surely heard, without always knowing where they come from.": "تلك التي سمعتها حتمًا، دون أن تعرف دائمًا من أين جاءت.",
  "Your first expression": "تعبيرك الأول",
  "One more expression in your pocket!": "تعبير آخر في جيبك!",
  "%@ is now yours. Every day, Bovary tells you where the expressions you use come from.": "%@ صار لك الآن. كل يوم، يخبرك Bovary من أين جاءت التعابير التي تستعملها.",
@@ -1009,9 +1008,6 @@
  "Duels between friends are played in one language. @%@ plays in %@.": "تُلعب المبارزات بين الأصدقاء بلغة واحدة. لغة @%@ هي %@.",
  "Points this week": "نقاط هذا الأسبوع",
  "Words read": "كلمات مقروءة",
- "Your next story is ready": "قصتك التالية جاهزة",
- "You have read today's free story. Unlock every story with Bovary Premium.": "لقد قرأت قصة اليوم المجانية. افتح كل القصص مع Bovary Premium.",
- "Unlock Bovary to read the next card": "افتح Bovary لقراءة البطاقة التالية",
  "You have read today's %@ free cards.": "لقد قرأت بطاقاتك المجانية لهذا اليوم: %@.",
  "Unlock Bovary": "افتح Bovary",
  "Nothing to review": "لا شيء للمراجعة",
@@ -1094,7 +1090,6 @@
  "%@ min": "%@ د",
  "Goal: %@ XP a day": "الهدف: %@ XP في اليوم",
  "Explore": "استكشف",
- "Unlock all stories": "افتح كل القصص",
  "or come back in %@": "أو عُد بعد %@",
  "New cards in %@": "بطاقات جديدة بعد %@",
  "Review": "مراجعة",
@@ -1221,5 +1216,8 @@
  "What happened next": "ماذا حدث بعد ذلك",
  "An active subscription is not cancelled by this: manage it in Google Play.": "لا يُلغي هذا أي اشتراك نشط: أدِره من Google Play.",
  "Themes, reminders, voices, icon": "السمات والتذكيرات والأصوات والأيقونة",
- "%@ h": "%@ س"
+ "%@ h": "%@ س",
+ "You've reached today's limit. Unlock everything!": "لقد بلغت حدّ اليوم. افتح كل شيء!",
+ "You've read today's free lesson. Unlock every speech, quote and expression!": "لقد قرأت درس اليوم المجاني. افتح كل الخطب والاقتباسات والتعابير!",
+ "You've read today's two free words. Unlock them all!": "لقد قرأت كلمتي اليوم المجانيتين. افتح كل الكلمات!"
 }

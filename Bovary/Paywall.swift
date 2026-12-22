@@ -15,6 +15,9 @@ struct OfferView: View {
     /// For a gate: the line that says what Premium opens there, above the
     /// free days and the list. Nil keeps the regular offer.
     var pitch: String? = nil
+    /// A limit of the day the member has just reached: the offer opens on it,
+    /// with the time left until midnight.
+    var limit: DailyLimit? = nil
 
     @ObservedObject private var subscriptions = Subscriptions.shared
     @State private var showMain = false
@@ -45,7 +48,7 @@ struct OfferView: View {
                 DiscountView(offer: offer, regular: plan, closeLate: onboarding, buy: buy, decline: declineDiscount,
                              other: { showDiscount = false; showMain = true }, restore: restore)
                     .transition(.opacity.combined(with: .scale(scale: 1.04)))
-            } else if pitch != nil {
+            } else if pitch != nil || limit != nil {
                 pitchPage
             } else {
                 page
@@ -143,7 +146,7 @@ struct OfferView: View {
                 ScrollView {
                     VStack(spacing: 16) {
                         HStack(spacing: -12) {
-                            ForEach(Array(["iso_debate", "obj_bubble", "iso_medal_expression"].enumerated()),
+                            ForEach(Array((limit ?? .course).art.enumerated()),
                                     id: \.offset) { item in
                                 FitImage(name: item.element)
                                     .frame(width: 48, height: 48)
@@ -154,12 +157,18 @@ struct OfferView: View {
                             }
                         }
                         .accessibilityHidden(true)
-                        Text(tr(pitch ?? ""))
+                        Text(tr(pitch ?? limit?.pitch ?? ""))
                             .font(.slab(25))
                             .multilineTextAlignment(.center)
                             .frame(maxWidth: .infinity)
                             .fixedSize(horizontal: false, vertical: true)
                             .rise(0.1)
+                        if limit != nil {
+                            MidnightCountdown(format: "or come back in %@")
+                                .font(.figtree(15, .semibold))
+                                .foregroundStyle(Color.muted)
+                                .rise(0.13)
+                        }
                         if let trialDays {
                             Label(tr("Free for %@ days", "\(trialDays)"), systemImage: "gift.fill")
                                 .font(.figtree(16, .bold))
@@ -186,7 +195,7 @@ struct OfferView: View {
                 .modifier(OfferBand())
             } else {
                 Spacer(minLength: 12)
-                Speech(title: tr("Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
+                Speech(title: tr(limit?.pitch ?? "Unlock all of Bovary"), subtitle: tr("Plans are not available right now."),
                        mascot: 96)
                 Spacer(minLength: 12)
                 ChunkyButton(title: tr("Continue"), action: onContinue)

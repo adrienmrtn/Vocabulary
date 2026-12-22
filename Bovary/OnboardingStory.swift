@@ -1495,46 +1495,37 @@ struct DemoReading<Praise: View>: View {
     /// CI screenshots can open further down: -screenshotStage 2
     @State private var revealed = min(1 + UserDefaults.standard.integer(forKey: "screenshotStage"), 99)
     @State private var cheering = false
+    @StateObject private var scroll = ReadingScroll()
 
     private var count: Int { passages.count }
 
-    private var reveal: Animation {
-        reduceMotion ? .easeInOut(duration: 0.2) : .spring(response: 0.55, dampingFraction: 0.84)
-    }
-
     var body: some View {
-        GeometryReader { geo in
-            ScrollViewReader { reader in
-                VStack(spacing: 0) {
-                    ScrollView {
-                        VStack(alignment: .leading, spacing: 30) {
-                            TagPill(text: tag)
-                                .padding(.bottom, -14)
-                            ForEach(0..<min(revealed, count), id: \.self) { index in
-                                VStack(alignment: .leading, spacing: 0) {
-                                    // What the scroll aims at: the top of the passage.
-                                    Color.clear.frame(height: 0).id("step\(index)")
-                                    passages[index]
-                                }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .transition(reduceMotion ? .opacity : .opacity.combined(with: .offset(y: 18)))
-                            }
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 30) {
+                    ForEach(0..<min(revealed, count), id: \.self) { index in
+                        VStack(alignment: .leading, spacing: 16) {
+                            if index == 0 { TagPill(text: tag) }
+                            passages[index]
                         }
-                        .padding(.horizontal, OnboardingLayout.side)
-                        .padding(.top, 18)
-                        // Room under the last passage, so it can rise on the page.
-                        .padding(.bottom, revealed > 1 ? geo.size.height * 0.6 : OnboardingLayout.gap)
-                    }
-                    .scrollIndicators(.hidden)
-                    OnboardingFooter(cta: revealed >= count ? "Finish" : "Continue") { advance(reader) }
-                }
-                .onAppear {
-                    guard revealed > 1 else { return }
-                    if revealed > count { cheering = true }
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-                        reader.scrollTo("step\(min(revealed, count) - 1)", anchor: UnitPoint(x: 0.5, y: 0.1))
+                        .readingPassage(index, in: scroll, still: reduceMotion)
                     }
                 }
+                .padding(.horizontal, OnboardingLayout.side)
+                .padding(.top, 18)
+                .padding(.bottom, 32)
+                .readingContent(scroll)
+            }
+            .scrollIndicators(.hidden)
+            OnboardingFooter(cta: revealed >= count && !scroll.moreBelow ? "Finish" : "Continue") { advance() }
+        }
+        .onAppear {
+            scroll.still = reduceMotion
+            ReadingScroll.tapForScreenshots(advance)
+            guard revealed > 1 else { return }
+            if revealed > count { cheering = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                scroll.jump(to: min(revealed, count) - 1)
             }
         }
         .glossaryNotes()
@@ -1555,26 +1546,24 @@ struct DemoReading<Praise: View>: View {
         }
     }
 
-    private func advance(_ reader: ScrollViewProxy) {
+    private func advance() {
         guard !cheering else { return }
+        if scroll.readOn() {
+            Haptics.page()
+            return
+        }
         if revealed >= count {
             withAnimation(.easeOut(duration: 0.25)) { cheering = true }
             return
         }
         Haptics.page()
-        let target = revealed
-        withAnimation(reveal) { revealed += 1 }
-        // Once the passage is in the page, bring it up, the end of the one before still in sight.
-        DispatchQueue.main.async {
-            withAnimation(reveal) {
-                reader.scrollTo("step\(target)", anchor: UnitPoint(x: 0.5, y: 0.14))
-            }
-        }
+        scroll.follow(revealed)
+        revealed += 1
     }
 }
 
-/// A short lesson to try: the word and what it means first, then where it
-/// comes from, the story behind it, how to use it, then a word of praise.
+/// A short lesson to try, in three taps: the word and what it means, the
+/// pieces it is made of, its story, then a word of praise.
 struct LessonDemoPage: View {
     let next: () -> Void
 
@@ -1615,15 +1604,11 @@ struct LessonDemoPage: View {
         return texts.count > 1 ? ([], texts[1]) : nil
     }
 
-    /// The page on how to use the word, when the test word comes with one.
-    private var usage: WordTest.Card? { card?.hasUsage == true ? card : nil }
-
     /// What each tap brings, in order.
     private var passages: [AnyView] {
         var result = [AnyView(definitionView)]
         if etymology != nil { result.append(AnyView(etymologyView)) }
         result.append(AnyView(story))
-        if usage != nil { result.append(AnyView(usageView)) }
         return result
     }
 
@@ -1670,65 +1655,13 @@ struct LessonDemoPage: View {
                 .modifier(Pop(delay: 0.05))
             section(tr("What it means"), icon: "obj_openbook", text: definition ?? storyText, tint: Color.blueTint)
                 .rise(0.25)
-            if let example = card?.example {
-                quote(example)
-                    .rise(0.4)
-            }
         }
     }
 
-    /// A sentence that uses the word, set like a quotation.
-    private func quote(_ text: String) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(tr("In a sentence").uppercased(with: Translations.locale))
-                .font(.system(size: 12, weight: .bold))
-                .scriptTracking(1.2)
-                .foregroundStyle(Color.brandBlue)
-            Text(text)
-                .font(.figtree(18).readingItalic())
-                .foregroundStyle(Color.ink)
-                .lineSpacing(5)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-        .padding(.vertical, 6)
-        .padding(.leading, 14)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .overlay(alignment: .leading) {
-            Capsule().fill(Color.brandBlue).frame(width: 4)
-        }
-    }
-
-    /// How to use the word: its neighbours, its opposite, and a tip.
-    private var usageView: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            Text(tr("How to use it"))
-                .font(.slab(26))
-                .rise(0.02)
-            if let synonyms = usage?.synonyms, !synonyms.isEmpty {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text(tr("Close in meaning").uppercased(with: Translations.locale))
-                        .font(.system(size: 12, weight: .bold))
-                        .scriptTracking(1.2)
-                        .foregroundStyle(Color.brandBlue)
-                    FlowChips(items: synonyms)
-                }
-                .rise(0.12)
-            }
-            if let antonym = usage?.antonym {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text(tr("The opposite").uppercased(with: Translations.locale))
-                        .font(.system(size: 12, weight: .bold))
-                        .scriptTracking(1.2)
-                        .foregroundStyle(Color.brandBlue)
-                    FlowChips(items: [antonym])
-                }
-                .rise(0.22)
-            }
-            if let tip = usage?.tip {
-                section(tr("Good to know"), icon: "obj_quill", text: tip, tint: Color.mist)
-                    .rise(0.32)
-            }
-        }
+    /// What the member read about where the word comes from.
+    private var originText: String? {
+        if let card, !card.parts.isEmpty { return card.parts.map(\.note).joined(separator: " ") }
+        return etymology?.text
     }
 
     /// Where the word comes from, its pieces laid side by side when the lesson cuts it.
@@ -1736,7 +1669,6 @@ struct LessonDemoPage: View {
         VStack(alignment: .leading, spacing: 16) {
             Text(tr("Where it comes from"))
                 .font(.slab(26))
-                .rise(0.02)
             if let parts = etymology?.parts, !parts.isEmpty {
                 HStack(spacing: 8) {
                     ForEach(Array(parts.enumerated()), id: \.offset) { item, part in
@@ -1761,10 +1693,11 @@ struct LessonDemoPage: View {
             if let card, !card.parts.isEmpty {
                 WordPieces(pieces: card.parts, join: card.join)
             }
-            section(nil, icon: "obj_quill", text: etymology?.text ?? definition ?? "", tint: Color.mist)
-                .rise(0.35)
-            GlossaryHint(texts: [etymology?.text, card?.parts.map(\.note).joined(separator: " ")])
-                .rise(0.45)
+            // The pieces say it all; without them, a few lines do.
+            if card?.parts.isEmpty ?? true {
+                section(nil, icon: "obj_quill", text: etymology?.text ?? definition ?? "", tint: Color.mist)
+            }
+            GlossaryHint(texts: [originText])
         }
     }
 
@@ -1773,10 +1706,8 @@ struct LessonDemoPage: View {
         VStack(alignment: .leading, spacing: 14) {
             Text(tr("The story behind it"))
                 .font(.slab(26))
-                .rise(0.02)
             if let name = card?.image, let own = UIImage(named: "note_\(name)") {
                 CaptionedPicture(image: own, caption: card?.imageCaption)
-                    .rise(0.1)
             } else if let cover = picture?.asset ?? lesson?.cover, !cover.isEmpty {
                 Color.mist
                     .overlay(LessonPicture(name: cover, fill: true))
@@ -1785,7 +1716,6 @@ struct LessonDemoPage: View {
                     .frame(height: 250)
                     .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
                     .accessibilityLabel(picture?.alt ?? "")
-                    .rise(0.1)
             } else {
                 Image("obj_book")
                     .resizable()
@@ -1793,14 +1723,11 @@ struct LessonDemoPage: View {
                     .frame(height: 120)
                     .frame(maxWidth: .infinity)
                     .accessibilityHidden(true)
-                    .rise(0.1)
             }
-            Text(Glossary.link(LessonText.styled(storyText, size: 19)))
+            Text(Glossary.link(LessonText.styled(storyText, size: 19), size: 19))
                 .lineSpacing(6)
                 .fixedSize(horizontal: false, vertical: true)
-                .rise(0.25)
-            GlossaryHint(texts: [storyText], before: [etymology?.text, card?.parts.map(\.note).joined(separator: " ")])
-                .rise(0.35)
+            GlossaryHint(texts: [storyText], before: [originText])
         }
     }
 
@@ -1818,7 +1745,7 @@ struct LessonDemoPage: View {
                         .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                 }
-                Text(Glossary.link(LessonText.styled(text, size: 18)))
+                Text(Glossary.link(LessonText.styled(text, size: 18), size: 18))
                     .lineSpacing(5)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -1868,11 +1795,6 @@ struct DemoExpression: Decodable {
     let image: String?
     let image_caption: String?
 
-    /// The question its story opens with, when the catalogue tells it too.
-    var hook: String? {
-        ExpressionCatalog.all.first { $0.expression.lowercased() == expression.lowercased() }?.hook
-    }
-
     private static var cache: (language: String, value: DemoExpression?)?
 
     static var current: DemoExpression? {
@@ -1902,8 +1824,8 @@ struct DemoExpression: Decodable {
     }
 }
 
-/// A quick lesson on an expression, told like the lesson on a word: what it
-/// means, where it comes from, its story, how to use it, then a word of praise.
+/// A quick lesson on an expression, in two taps: what it means, then where it
+/// comes from, then a word of praise.
 /// Silent: no voice reads it.
 struct ExpressionDemoPage: View {
     let next: () -> Void
@@ -1913,9 +1835,9 @@ struct ExpressionDemoPage: View {
     /// What each tap brings, in order.
     private func passages(_ expression: DemoExpression) -> [AnyView] {
         var result = [AnyView(meaningView(expression))]
-        if expression.origin != nil { result.append(AnyView(originView(expression))) }
-        if expression.story != nil { result.append(AnyView(storyView(expression))) }
-        if expression.example != nil || expression.tip != nil { result.append(AnyView(usageView(expression))) }
+        if expression.origin != nil || expression.parts?.isEmpty == false {
+            result.append(AnyView(originView(expression)))
+        }
         return result
     }
 
@@ -1962,85 +1884,25 @@ struct ExpressionDemoPage: View {
             .modifier(Pop(delay: 0.05))
             card(tr("What it means"), icon: "obj_openbook", text: expression.meaning, tint: Color.blueTint)
                 .rise(0.25)
-            if let hook = expression.hook {
-                EmmaSays(pose: .think, text: hook, height: 120)
-                    .rise(0.45)
-            }
         }
     }
 
+    /// The picture of the thing, then the pieces that make it click.
     private func originView(_ expression: DemoExpression) -> some View {
-        VStack(alignment: .leading, spacing: 16) {
+        let parts = expression.parts ?? []
+        let text = parts.isEmpty ? expression.origin : parts.map(\.note).joined(separator: " ")
+        return VStack(alignment: .leading, spacing: 16) {
             Text(tr("Where it comes from"))
                 .font(.slab(26))
-                .rise(0.02)
-            if let parts = expression.parts, !parts.isEmpty {
+            if let name = expression.image, let picture = UIImage(named: "note_\(name)") {
+                CaptionedPicture(image: picture, caption: expression.image_caption, height: 220)
+            }
+            if parts.isEmpty {
+                card(nil, icon: "obj_quill", text: expression.origin ?? "", tint: Color.mist)
+            } else {
                 WordPieces(pieces: parts, join: expression.join)
             }
-            card(nil, icon: "obj_quill", text: expression.origin ?? "", tint: Color.mist)
-                .rise(0.4)
-            GlossaryHint(texts: [expression.origin, expression.parts?.map(\.note).joined(separator: " ")])
-                .rise(0.5)
-        }
-    }
-
-    private func storyView(_ expression: DemoExpression) -> some View {
-        VStack(alignment: .leading, spacing: 16) {
-            Text(tr("The story behind it"))
-                .font(.slab(26))
-                .rise(0.02)
-            if let name = expression.image, let picture = UIImage(named: "note_\(name)") {
-                CaptionedPicture(image: picture, caption: expression.image_caption)
-                    .rise(0.1)
-            } else {
-                Image("obj_lorgnette")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(height: 110)
-                    .frame(maxWidth: .infinity)
-                    .accessibilityHidden(true)
-                    .rise(0.1)
-            }
-            Text(Glossary.link(LessonText.styled(expression.story ?? "", size: 19)))
-                .lineSpacing(6)
-                .fixedSize(horizontal: false, vertical: true)
-                .rise(0.25)
-            GlossaryHint(texts: [expression.story],
-                         before: [expression.origin, expression.parts?.map(\.note).joined(separator: " ")])
-                .rise(0.35)
-        }
-    }
-
-    /// The expression in a sentence, then a tip on how to use it.
-    private func usageView(_ expression: DemoExpression) -> some View {
-        VStack(alignment: .leading, spacing: 16) {
-            Text(tr("How to use it"))
-                .font(.slab(26))
-                .rise(0.02)
-            if let example = expression.example {
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(tr("In a sentence").uppercased(with: Translations.locale))
-                        .font(.system(size: 12, weight: .bold))
-                        .scriptTracking(1.2)
-                        .foregroundStyle(Color.brandBlue)
-                    Text(example)
-                        .font(.figtree(18).readingItalic())
-                        .foregroundStyle(Color.ink)
-                        .lineSpacing(5)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .padding(.vertical, 6)
-                .padding(.leading, 14)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .overlay(alignment: .leading) {
-                    Capsule().fill(Color.brandBlue).frame(width: 4)
-                }
-                .rise(0.12)
-            }
-            if let tip = expression.tip {
-                card(tr("Good to know"), icon: "obj_idea", text: tip, tint: Color.mist)
-                    .rise(0.25)
-            }
+            GlossaryHint(texts: [text])
         }
     }
 
@@ -2079,7 +1941,7 @@ struct ExpressionDemoPage: View {
                         .scriptTracking(1.2)
                         .foregroundStyle(Color.brandBlue)
                 }
-                Text(Glossary.link(LessonText.styled(text, size: 18)))
+                Text(Glossary.link(LessonText.styled(text, size: 18), size: 18))
                     .lineSpacing(5)
                     .fixedSize(horizontal: false, vertical: true)
             }
