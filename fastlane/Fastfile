@@ -46,6 +46,8 @@ platform :ios do
     version = File.read(project)[/MARKETING_VERSION: "?([\d.]+)/, 1] if version.empty?
     UI.user_error!("No app version: set APP_VERSION") if version.to_s.empty?
     UI.message("Screenshots for version #{version}")
+    missing = languages.select { |language| Dir[File.expand_path("screenshots/#{language}/*.png", __dir__)].empty? }
+    UI.user_error!("No screenshots drawn for #{missing.join(', ')}") unless missing.empty?
 
     # Screenshots only: no binary, no texts, and nothing is sent for review.
     deliver(
@@ -77,6 +79,8 @@ platform :ios do
       skip_binary_upload: true,
       skip_screenshots: true,
       skip_metadata: false,
+      # A version waiting for review cannot be edited: it is withdrawn when asked.
+      reject_if_possible: ENV["WITHDRAW"] == "true",
       submit_for_review: false,
       run_precheck_before_submit: false,
       force: true
