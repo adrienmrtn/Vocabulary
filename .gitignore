@@ -6,6 +6,7 @@ __pycache__/
 
 # App Store screenshots are drawn by marketing/screenshots/render.js
 fastlane/screenshots/
+fastlane/metadata/android/*/images/
 marketing/screenshots/out/
 node_modules/
 fastlane/report.xml

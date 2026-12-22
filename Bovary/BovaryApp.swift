@@ -306,6 +306,8 @@ struct MainTabView: View {
         }
         .sheet(item: Binding(get: { shot.map(ScreenshotScreen.init) }, set: { shot = $0?.id })) { screen in
             NavigationStack { screenshotScreen(screen.id) }
+                .environment(LanguageManager.shared)
+                .environment(AuthService.shared)
         }
         .fullScreenCover(item: $league.outcome) { outcome in
             LeagueOutcomeView(outcome: outcome) { league.outcome = nil }
