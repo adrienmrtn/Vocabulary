@@ -2,6 +2,7 @@ package com.vikstudios.bovary.ui.onboarding
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -12,20 +13,30 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBackIos
+import androidx.compose.material.icons.outlined.Language
+import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateMapOf
@@ -35,235 +46,53 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
-import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
+import androidx.core.view.WindowCompat
 import com.vikstudios.bovary.analytics.AcquisitionSource
 import com.vikstudios.bovary.analytics.Analytics
 import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.billing.Subscriptions
+import com.vikstudios.bovary.billing.Trial
 import com.vikstudios.bovary.data.AppLanguage
+import com.vikstudios.bovary.data.Lesson
+import com.vikstudios.bovary.data.LessonCatalog
+import com.vikstudios.bovary.data.LessonIntro
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.Streak
 import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.tr
+import com.vikstudios.bovary.notify.Notifications
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.SPLASH_MILLIS
 import com.vikstudios.bovary.ui.components.OnboardingLayout
-import com.vikstudios.bovary.ui.onboarding.kit.MessagePage
+import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.lessons.LessonPictures
 import com.vikstudios.bovary.ui.onboarding.kit.OnboardingProgress
 import com.vikstudios.bovary.ui.onboarding.kit.StoryPage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-
-/** One page of the onboarding. The list below is the whole flow, in order (as `OnboardingStep` on iOS). */
-sealed interface OnboardingStep {
-    data object Welcome : OnboardingStep
-    /** Which language to learn. The catalogue and the interface follow at once. */
-    data object Language : OnboardingStep
-    /**
-     * A question. `key` is the name the answer is saved under, whatever the
-     * title shown. `noneOption` adds a last row that stands for "none of the
-     * above" and clears the others.
-     */
-    data class Choice(
-        val key: String, val title: String, val subtitle: String?, val options: List<String>,
-        val multiple: Boolean, val noneOption: String?,
-    ) : OnboardingStep
-    /** Bovary says something, on her own. */
-    data class Message(val title: String, val subtitle: String, val cta: String) : OnboardingStep
-    data object Name : OnboardingStep
-    /** Bovary introduces herself, by the member's name. */
-    data object Hello : OnboardingStep
-    /** What the member will learn: words, then great speeches. */
-    data object LearnWords : OnboardingStep
-    data object LearnSpeeches : OnboardingStep
-    /** "We'll help you", after the question on where words are missing. */
-    data object Help : OnboardingStep
-    /** How many words a week, from 10 to 50, on a slider. */
-    data object WeeklyGoal : OnboardingStep
-    data object Yearly : OnboardingStep
-    data object Streak : OnboardingStep
-    /** The words through the day, and the right to notify (Android 13 and later), with a way to decline. */
-    data object Notifications : OnboardingStep
-    /** A few minutes a day against no routine at all, as two curves. */
-    data object Growth : OnboardingStep
-    /** The other languages Bovary teaches, for someone learning one. */
-    data object Languages : OnboardingStep
-    /** What a richer vocabulary brings, written out word by word. */
-    data object Benefits : OnboardingStep
-    /** In two pages: the conviction first, then the name and the promise. */
-    data class Manifesto(val part: Int) : OnboardingStep
-    /**
-     * The end: the gift of the free trial, the reminder promised, how the
-     * trial goes, then the offer (TrialFlow).
-     */
-    data object Trial : OnboardingStep
-    data object Splash : OnboardingStep
-    data object Loading : OnboardingStep
-    data object Profile : OnboardingStep
-    data object Account : OnboardingStep
-
-    /** A page that only plays and moves on: going back does not stop on it. */
-    val isInterlude: Boolean get() = this == Loading
-
-    /** A page whose sky or picture runs up behind the progress bar, to the top of the screen. */
-    val bleeds: Boolean get() = this == LearnSpeeches || this == Profile
-
-    /** The page's name in the analytics, as on iOS: the question for a question, the title for a message. */
-    val analyticsName: String
-        get() = when (this) {
-            Welcome -> "welcome"
-            Language -> "language"
-            is Choice -> key
-            is Message -> title
-            Name -> "name"
-            Hello -> "hello"
-            LearnWords -> "learn_words"
-            LearnSpeeches -> "learn_speeches"
-            Help -> "help"
-            WeeklyGoal -> "weekly_goal"
-            Yearly -> "yearly"
-            Streak -> "streak"
-            Notifications -> "notifications"
-            Growth -> "growth"
-            Languages -> "languages"
-            Benefits -> "benefits"
-            is Manifesto -> "manifesto_${part + 1}"
-            Trial -> "trial"
-            Splash -> "splash"
-            Loading -> "loading"
-            Profile -> "profile"
-            Account -> "account"
-        }
-
-    companion object {
-        fun single(title: String, options: List<String>, subtitle: String? = null) =
-            Choice(title, title, subtitle, options, multiple = false, noneOption = null)
-
-        fun multi(title: String, options: List<String>, subtitle: String? = "Several answers are fine.") =
-            Choice(title, title, subtitle, options, multiple = true, noneOption = null)
-
-        /** One round of the word test. The answers are saved under `key`. */
-        fun test(key: String, round: String, words: List<String>) =
-            Choice(key, "Tick the words you know.", round, words, multiple = true, noneOption = "None of these")
-
-        /** The quieter line under some answers. */
-        val hints = mapOf(
-            "Beginner" to "I'm going back to basics",
-            "Intermediate" to "I know the everyday words",
-            "Advanced" to "I want rare, precise words",
-            "Struggle to find the right words" to "The right word always comes too late",
-            "Get by but want to improve" to "Decent, nothing more",
-            "Comfortable in most situations" to "I'm after the rare words",
-            "Daily" to "In books, at work, everywhere",
-            "Occasionally" to "Now and then, in a book",
-            "Never" to "Or I no longer notice them",
-        )
-
-        /** The drawing of Bovary and the word on the yellow pill, on each page where she only talks. */
-        val messageLook = mapOf(
-            "You've come to the right place." to ("zen" to "Welcome!"),
-            "Let's fill your shelves." to ("explore" to "Next up"),
-            "Let's see where you stand." to ("cheer" to "Quick test"),
-        )
-
-        /**
-         * The whole flow, as on iOS, without the two pages Android has no
-         * use for: the Home Screen widget and its colour (there is no widget).
-         */
-        val flow: List<OnboardingStep> = listOf(
-            Welcome,
-            Language,
-            Message("You've come to the right place.",
-                "A few questions, then we start.", "Continue"),
-            single("How old are you?", listOf("13 to 17", "18 to 24", "25 to 34", "35 to 44", "45 to 54", "55+"),
-                subtitle = "So I pick words that speak to you."),
-            single("Which option represents you best?", listOf("Female", "Male", "Other", "Prefer not to say")),
-            // Where the member heard of Bovary: the split of the installs by channel (see AcquisitionSource).
-            single(AcquisitionSource.QUESTION, AcquisitionSource.options, subtitle = AcquisitionSource.SUBTITLE),
-            Name,
-            Hello,
-            LearnWords,
-            LearnSpeeches,
-            WeeklyGoal,
-            Yearly,
-            Streak,
-            multi("What would help you keep it up?",
-                listOf("Getting regular reminders", "Tracking my progress", "Personalized quizzes and games")),
-            Notifications,
-            Message("Let's fill your shelves.",
-                "Tell me what you like, I'll pick your words.", "Continue"),
-            // The names of real topics: the feed starts with the ones chosen here.
-            multi("Which topics are you interested in?",
-                listOf("Emotions", "Literature", "Nature", "Science", "Travel", "Business", "Society")),
-            multi("What drives your curiosity?",
-                listOf("Breaking out of my bubble", "Knowing more than others", "I'm a lifelong learner")),
-            single("What's your vocabulary level?", listOf("Beginner", "Intermediate", "Advanced"),
-                subtitle = "Be frank, it stays between us."),
-            single("Do you often encounter words you don't know?", listOf("Daily", "Occasionally", "Never")),
-            single("How would you describe your vocabulary?",
-                listOf("Struggle to find the right words", "Get by but want to improve",
-                    "Comfortable in most situations")),
-            multi("Where does your vocabulary feel weakest?",
-                listOf("At work", "In social conversations", "I always feel confident", "When reading", "When writing")),
-            Help,
-            Message("Let's see where you stand.",
-                "Three rounds of six words. Thirty seconds, no more.", "Let's go"),
-            test("Beginner words", "Round 1 of 3 · everyday words",
-                listOf("Genuine", "Metal", "Squint", "Whisper", "Jumble", "Borrow")),
-            test("Intermediate words", "Round 2 of 3 · literary words",
-                listOf("Morose", "Impeccable", "Squander", "Whet", "Pervasive", "Deportment")),
-            test("Advanced words", "Round 3 of 3 · rare words",
-                listOf("Lucubration", "Quixotic", "Numinous", "Superincumbent", "Callipygian", "Logophile")),
-            Loading,
-            Profile,
-            Growth,
-            Languages,
-            Account,
-            Benefits,
-            Manifesto(0),
-            Manifesto(1),
-            Trial,
-            Splash,
-        )
-
-        /**
-         * No page is skipped any more: the trial pages decide for themselves
-         * what can be promised (TrialFlow).
-         */
-        @Suppress("UNUSED_PARAMETER")
-        fun skipped(step: OnboardingStep): Boolean = false
-
-        /** The page after `index`, past the skipped ones; `steps.size` when the flow is over. */
-        fun nextIndex(index: Int, steps: List<OnboardingStep> = flow): Int {
-            var target = index + 1
-            while (target < steps.size - 1 && skipped(steps[target])) target++
-            return target
-        }
-
-        /** The page before `index`, past the interludes and the skipped ones. No page goes back any more; kept for the tests. */
-        fun previousIndex(index: Int, steps: List<OnboardingStep> = flow): Int {
-            var target = index - 1
-            while (target > 0 && (steps[target].isInterlude || skipped(steps[target]))) target--
-            return maxOf(target, 0)
-        }
-
-        /** The first and the last page stand alone, with no bar. */
-        fun showsBar(index: Int, steps: List<OnboardingStep> = flow): Boolean = index > 0 && index < steps.size - 1
-    }
-}
 
 /**
  * Where the member is in the onboarding, kept outside the composition:
@@ -320,9 +149,8 @@ internal object OnboardingSession {
 
 /**
  * Runs the flow. Pages cross-fade and glide in from the side they come from;
- * there is no swipe. Every page change fires a soft haptic. As on iOS there
- * is no way back: the onboarding only moves forward, and the system back
- * gesture does nothing once past the first page.
+ * there is no swipe. Every page change fires a soft haptic. A chevron, and the
+ * system back, go back one page.
  */
 @Composable
 fun OnboardingView(onFinish: () -> Unit) {
@@ -347,12 +175,14 @@ fun OnboardingView(onFinish: () -> Unit) {
         }
     }
 
-    // The pictures of the wall of words are fetched now, so none is waited for later.
-    val context = LocalContext.current
-    LaunchedEffect(Unit) {
-        val app = context.applicationContext
-        // Reading the lessons file is kept off the main thread.
-        withContext(Dispatchers.IO) { runCatching { prepareWall(app) } }
+    // The pictures of the first lessons of the feed are fetched now, so none is waited for later.
+    // The same goes for the speeches fanned out a few pages on.
+    val language = Translations.language
+    LaunchedEffect(language) {
+        withContext(Dispatchers.IO) {
+            val covers = LessonCatalog.today().take(4) + LessonCatalog.all.filter { it.kind == Lesson.SPEECH }.take(3)
+            LessonPictures.prefetch(covers.map { it.cover })
+        }
     }
 
     // Records the page now on screen, and how long the one before it stayed.
@@ -404,9 +234,7 @@ fun OnboardingView(onFinish: () -> Unit) {
         val weekly = session.weekly
         when (step) {
             is OnboardingStep.Choice -> {
-                val chosen = (session.answers[index] ?: emptySet()).sorted().mapNotNull {
-                    if (it < step.options.size) step.options[it] else step.noneOption
-                }
+                val chosen = (session.answers[index] ?: emptySet()).sorted().mapNotNull { step.options.getOrNull(it) }
                 if (chosen.isNotEmpty()) {
                     UserStore.setOnboarding(step.key, chosen)
                     logAnswer(step.key, chosen, mapOf("multiple" to step.multiple, "options" to step.options.size))
@@ -470,6 +298,16 @@ fun OnboardingView(onFinish: () -> Unit) {
         }
     }
 
+    fun back() {
+        if (session.index == 0 || !settled()) return
+        Haptics.page()
+        val index = session.index
+        Analytics.track("onboarding_back", mapOf("step" to steps[index].analyticsName, "index" to index))
+        focus.clearFocus()
+        keyboard?.hide()
+        session.moveTo(OnboardingStep.previousIndex(index))
+    }
+
     // The trial pages run on their own and say when they are done: no tap to
     // debounce there, only a page that must still be the trial.
     fun trialDone() {
@@ -481,19 +319,21 @@ fun OnboardingView(onFinish: () -> Unit) {
     val isTrial = steps[index] == OnboardingStep.Trial
     val showsBar = OnboardingStep.showsBar(index)
 
-    // No way back: past the first page the system back does nothing; on the first page it
-    // leaves the app as usual. The trial pages handle it themselves.
-    BackHandler(enabled = index > 0 && !launching && !isTrial) {}
+    // On the first page the system back leaves the app as usual. The trial pages, and the
+    // last one, handle it themselves.
+    BackHandler(enabled = index > 0 && !launching && !isTrial) { if (showsBar) back() }
 
-    // The room the status bar and the progress bar take: a page starts under it, unless its
-    // sky or picture runs up behind the bar.
+    // The room the status bar and the progress bar take: a page starts under it.
     val status = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
-    val barHeight = 44.dp
+    val barHeight = 48.dp
+    val dark = steps[index].isDark
+    DarkStatusBar(dark)
 
     // The mint wash of the first page reaches the top of the screen, over the empty bar.
     val wash by animateFloatAsState(if (index == 0) 1f else 0f, tween(380), label = "wash")
 
-    Box(Modifier.fillMaxSize().background(Palette.cream)) {
+    val ground by animateColorAsState(if (dark) Color.Black else Palette.cream, tween(350), label = "ground")
+    Box(Modifier.fillMaxSize().background(ground)) {
         Box(Modifier.fillMaxSize().graphicsLayer { alpha = wash }
             .background(Brush.verticalGradient(0f to Color(0xFFDCEBFF), 0.78f to Color.White)))
         Box(Modifier.fillMaxSize().navigationBarsPadding().imePadding()) {
@@ -515,15 +355,10 @@ fun OnboardingView(onFinish: () -> Unit) {
                     label = "page",
                 ) { shown ->
                     val step = steps[shown]
-                    // The trial fills the whole screen under the status bar; a page that bleeds
-                    // starts at the very top and keeps the room of the bars itself.
-                    val top = when {
-                        step.bleeds -> 0.dp
-                        step == OnboardingStep.Trial -> status
-                        else -> status + barHeight
-                    }
+                    // The trial draws up to the top of the screen, and keeps the room of the status bar itself.
+                    val top = if (step == OnboardingStep.Trial) 0.dp else status + barHeight
                     Box(Modifier.fillMaxSize().padding(top = top)) {
-                        Page(step, shown, status + barHeight, ::next, ::trialDone, onLoggedIn = { returning ->
+                        Page(step, shown, ::next, ::trialDone, onLoggedIn = { returning ->
                             session.loggingIn = false
                             // An account that went through the onboarding before goes
                             // straight to the app; a new one carries on from the start.
@@ -541,18 +376,37 @@ fun OnboardingView(onFinish: () -> Unit) {
             }
             // The trial fills the whole screen, so it has no bar above it.
             if (!isTrial) {
-                // Above the page: a sky or a picture may run up behind it. The bar keeps its
-                // place on every page, so the pages under it never jump.
-                Box(
+                // The bar keeps its place on every page, so the pages under it never jump.
+                Row(
                     Modifier.statusBarsPadding().fillMaxWidth().height(barHeight)
-                        .padding(horizontal = OnboardingLayout.side)
-                        .graphicsLayer { alpha = if (showsBar) 1f else 0f },
-                    contentAlignment = Alignment.Center,
+                        .padding(start = OnboardingLayout.side - 14.dp, end = OnboardingLayout.side)
+                        .graphicsLayer { alpha = if (showsBar) 1f else 0f }
+                        .then(if (showsBar) Modifier else Modifier.clearAndSetSemantics {}),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    OnboardingProgress(index.toFloat() / maxOf(steps.size - 1, 1))
+                    val label = tr("Back")
+                    Box(Modifier.size(48.dp).clip(CircleShape)
+                        .semantics { contentDescription = label; role = Role.Button }
+                        .pressable(enabled = showsBar, onClick = ::back), contentAlignment = Alignment.Center) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBackIos, null, tint = if (dark) Color.White else Palette.ink,
+                            modifier = Modifier.padding(start = 6.dp).size(20.dp))
+                    }
+                    OnboardingProgress(index.toFloat() / maxOf(steps.size - 1, 1), dark = dark)
                 }
             }
         }
+    }
+}
+
+/** The clock and the battery in white over a black page, then back to their usual ink. */
+@Composable
+private fun DarkStatusBar(dark: Boolean) {
+    val view = LocalView.current
+    DisposableEffect(dark) {
+        val window = view.context.findActivity()?.window
+        val controller = window?.let { WindowCompat.getInsetsController(it, view) }
+        controller?.isAppearanceLightStatusBars = !dark
+        onDispose { controller?.isAppearanceLightStatusBars = true }
     }
 }
 
@@ -560,8 +414,6 @@ fun OnboardingView(onFinish: () -> Unit) {
 private fun Page(
     step: OnboardingStep,
     index: Int,
-    /** The height of the status bar and the progress bar, for the pages that run up behind them. */
-    bars: Dp,
     next: () -> Unit,
     trialDone: () -> Unit,
     onLoggedIn: (Boolean) -> Unit,
@@ -574,33 +426,40 @@ private fun Page(
         }
         OnboardingStep.Language -> LanguagePage(next)
         is OnboardingStep.Choice -> ChoicePage(
-            title = step.title, subtitle = step.subtitle,
-            options = step.options + listOfNotNull(step.noneOption), multiple = step.multiple,
-            exclusiveLast = step.noneOption != null,
+            title = step.title, subtitle = step.subtitle, options = step.options, multiple = step.multiple,
             selection = session.answers[index] ?: emptySet(), onSelection = { session.answers[index] = it }, next = next,
         )
-        is OnboardingStep.Message -> {
-            val (pose, accent) = OnboardingStep.messageLook[step.title] ?: ("zen" to "Welcome!")
-            MessagePage(pose, tr(accent), tr(step.title), tr(step.subtitle), step.cta, next)
-        }
+        is OnboardingStep.Talk -> TalkPage(step.lines.map { tr(it) }, step.cta, step.pose, next)
         OnboardingStep.Name -> NamePage(session.name, { session.name = it }, session.name.isNotBlank(), next)
-        OnboardingStep.Hello -> HelloPage(next)
-        OnboardingStep.LearnWords -> LearnWordsPage(next)
-        OnboardingStep.LearnSpeeches -> LearnSpeechesPage(bars, next)
-        OnboardingStep.Help -> StoryPage("art_lectern", tr("The right word, at the right time."), next,
-            tag = tr("We'll help you"),
-            subtitle = tr("At work, in conversation, in writing: you'll stop searching for it."))
+        OnboardingStep.Secrets -> SecretsPage(next)
+        OnboardingStep.Pocket -> ScenePage("scene_armchair", tr("Made for language lovers"),
+            tr("Bovary is all the richness of your language, in your pocket"),
+            tr("We created it for those who love their language."), next)
+        OnboardingStep.Why -> WhyBovaryPage(next)
+        OnboardingStep.Speeches -> SpeechesPage(next)
+        OnboardingStep.Quotations -> QuotationsPage(next)
+        OnboardingStep.Help -> StoryPage("art_lectern",
+            tr("Bovary will help you never search for your words again, and impress the people you talk to."), next,
+            tag = tr("We'll help you"))
+        OnboardingStep.Dictionary -> DictionaryPage(next)
+        OnboardingStep.Books -> BooksPage(next)
+        OnboardingStep.Test -> WordTestPage(next)
+        OnboardingStep.TestScore -> WordTestResultPage(next)
+        OnboardingStep.Ranking -> WordTestRankingPage(next)
+        OnboardingStep.LessonIntro -> LessonIntroPage(next)
+        OnboardingStep.LessonDemo -> LessonDemoPage(next)
+        OnboardingStep.ExpressionDemo -> ExpressionDemoPage(next)
+        OnboardingStep.Friends -> FriendsDuelPage(next)
         OnboardingStep.WeeklyGoal -> WeeklyGoalPage(session.weekly, { session.weekly = it }, next)
         OnboardingStep.Yearly -> YearPage(next)
         OnboardingStep.Streak -> StreakPage(next)
         OnboardingStep.Notifications -> NotificationsPage(next)
+        OnboardingStep.MadeBy -> MadeByPage(next)
         OnboardingStep.Loading -> LoadingPage(next)
-        OnboardingStep.Profile -> ProfilePage(bars, next)
-        OnboardingStep.Account -> AccountPage(next)
+        OnboardingStep.Profile -> ProfilePage(next)
         OnboardingStep.Growth -> GrowthPage(next)
         OnboardingStep.Languages -> LanguagesPage(next)
-        OnboardingStep.Benefits -> BenefitsPage(next)
-        is OnboardingStep.Manifesto -> ManifestoPage(step.part, next)
+        OnboardingStep.Account -> AccountPage(next)
         OnboardingStep.Trial -> TrialFlow(onFinish = trialDone)
         OnboardingStep.Splash -> SplashPage(next)
     }
