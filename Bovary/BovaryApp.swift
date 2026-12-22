@@ -123,7 +123,7 @@ struct MainTabView: View {
         case "levels": LevelPathView()
         case "levelresult":
             LevelResultView(level: 4, results: [true, true, false, true, true, true, false, true], stars: 2,
-                            earned: 60, words: Array(Catalog.all.prefix(8)),
+                            earned: 60, words: Catalog.all.prefix(8).enumerated().map { ($0.element, $0.offset != 2) },
                             onNext: {}, onRetry: {}, onClose: { shot = nil })
         case "feedquiz":
             FeedQuizPage(quiz: FeedQuiz(slot: 4, word: Catalog.all[min(2, Catalog.all.count - 1)], kind: .recall),
