@@ -79,7 +79,6 @@ import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.softShadow
-import com.vikstudios.bovary.ui.feed.IconDisc
 import com.vikstudios.bovary.ui.sans
 
 // The pieces shared by the levels and the games: a question on its page, Emma
@@ -286,4 +285,12 @@ fun Modifier.shake(on: Boolean): Modifier {
         if (on) travel.animateTo(1f, tween(400))
     }
     return graphicsLayer { translationX = 8.dp.toPx() * kotlin.math.sin(travel.value * Math.PI.toFloat() * 4) }
+}
+
+/** A symbol on a soft disc of its colour: the icon of a row or a counter (`IconDisc` on iOS). */
+@Composable
+fun IconDisc(icon: ImageVector, color: Color, size: Dp = 40.dp) {
+    Box(Modifier.size(size).clip(CircleShape).background(color.copy(alpha = 0.12f)), contentAlignment = Alignment.Center) {
+        Icon(icon, null, tint = color, modifier = Modifier.size(size * 0.48f))
+    }
 }

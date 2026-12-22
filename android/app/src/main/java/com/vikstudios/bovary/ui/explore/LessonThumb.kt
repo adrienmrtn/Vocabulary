@@ -53,8 +53,8 @@ private object LessonThumbs {
 
     suspend fun load(context: Context, name: String, pixels: Int): ImageBitmap? {
         memory.get(name)?.let { return it }
-        val id = LessonPictures.resource(context, name)
-        val small = if (id != 0) withContext(Dispatchers.IO) { shipped(context, id, pixels) }
+        val id = LessonPictures.resource(name)
+        val small = if (id != null) withContext(Dispatchers.IO) { shipped(context, id, pixels) }
         else LessonPictures.load(context, name)?.let { full -> withContext(Dispatchers.Default) { reduced(full, pixels) } }
         if (small != null) memory.put(name, small)
         return small
