@@ -90,6 +90,9 @@ sealed interface Sheet {
             is DuelLeaguePreview -> true
             else -> false
         }
+
+    /** As tall as what it shows, as a `.medium` sheet on iOS. */
+    val compact: Boolean get() = this == GoalPicker
 }
 
 /**

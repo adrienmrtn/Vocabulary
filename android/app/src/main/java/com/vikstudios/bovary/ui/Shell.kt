@@ -282,7 +282,7 @@ private fun SheetPanel(entry: Nav.SheetEntry) {
             Column(
                 Modifier
                     .fillMaxWidth()
-                    .fillMaxHeight()
+                    .then(if (entry.sheet.compact) Modifier else Modifier.fillMaxHeight())
                     .offset { IntOffset(0, drag.roundToInt()) }
                     .clip(shape)
                     .background(Palette.cream)
@@ -304,7 +304,7 @@ private fun SheetPanel(entry: Nav.SheetEntry) {
                 ) {
                     Box(Modifier.size(36.dp, 5.dp).clip(CircleShape).background(Palette.line))
                 }
-                Box(Modifier.weight(1f).fillMaxWidth()) {
+                Box(Modifier.weight(1f, fill = !entry.sheet.compact).fillMaxWidth()) {
                     CompositionLocalProvider(LocalInSheet provides true) {
                         val screen = entry.stack.lastOrNull()
                         if (screen != null) ScreenContent(screen) else SheetContent(entry.sheet)
