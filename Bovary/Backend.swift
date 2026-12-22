@@ -120,6 +120,11 @@ final class Backend {
             Subscriptions.shared.identify(userID: id.uuidString.lowercased())
             return
         }
+        // CI opens a page per launch for its screenshots, unsigned, so no session is
+        // ever kept: it must not leave an account behind each time.
+        let launch = UserDefaults.standard
+        guard launch.object(forKey: "screenshotTab") == nil,
+              launch.object(forKey: "onboardingStep") == nil else { return }
         do {
             try await client.auth.signInAnonymously()
             signedIn = true
