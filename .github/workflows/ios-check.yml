@@ -134,6 +134,12 @@ jobs:
           NAME=expressiondemo1_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen expressiondemo -screenshotStage 1
           NAME=expressiondemo2_de shoot -screenshotTab 0 -appLanguage de -screenshotScreen expressiondemo -screenshotStage 2
           NAME=expressiondemo1_ja shoot -screenshotTab 0 -appLanguage ja -screenshotScreen expressiondemo -screenshotStage 1
+          NAME=dueladvice_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen dueladvice
+          NAME=dueladvice_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen dueladvice
+          NAME=speechpicture_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen speechmore -screenshotLessonID hugo-misere
+          NAME=speechdetail_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen speechmore -screenshotLessonID hugo-misere -screenshotSpot 1
+          NAME=speechdetail_ar shoot -screenshotTab 0 -appLanguage ar -screenshotScreen speechmore -screenshotLessonID mirabeau-bayonets -screenshotSpot 2
+          NAME=speechdevices_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen speechmore -screenshotLessonID hugo-misere -screenshotStage 1
           NAME=glossary_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen glossary -screenshotTerm Berry
           NAME=glossarypic_fr shoot -screenshotTab 0 -appLanguage fr -screenshotScreen glossary -screenshotTerm quilles
           NAME=expressiondemo_en shoot -screenshotTab 0 -appLanguage en -screenshotScreen expressiondemo

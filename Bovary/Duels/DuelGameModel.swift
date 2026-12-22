@@ -21,7 +21,7 @@ struct DuelPlayerIdentity: Sendable, Equatable {
 /// ce que l'adversaire a répondu et qui a marqué. Tout est déjà dans l'app à la fin d'une
 /// partie : le script de l'adversaire en duel classé (`DuelBotAnswer`), l'état de la partie
 /// (`DuelFriendState.opponentAnswers`) en duel entre amis.
-struct DuelReviewEntry: Sendable, Equatable, Identifiable {
+struct DuelReviewEntry: Codable, Sendable, Equatable, Identifiable {
     /// Le rang de la question dans la partie (à partir de 0 ; 20 : la question décisive).
     let index: Int
     let question: DuelQuestion

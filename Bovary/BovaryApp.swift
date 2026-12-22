@@ -184,6 +184,30 @@ struct MainTabView: View {
                 Color.cream.ignoresSafeArea()
                 LessonDemoPage(next: {})
             }
+        case "speechmore":
+            // "-screenshotLessonID hugo-misere": what goes further than its story.
+            let wanted = UserDefaults.standard.string(forKey: "screenshotLessonID") ?? ""
+            if let lesson = LessonCatalog.all.first(where: { $0.id == wanted }) {
+                ScrollView {
+                    VStack(spacing: 20) {
+                        if UserDefaults.standard.integer(forKey: "screenshotStage") == 0,
+                           let picture = SpeechAnalysis.picture(lesson.cover) {
+                            PictureExplorer(asset: lesson.cover, picture: picture.text, spots: picture.spots)
+                        }
+                        if let analysis = SpeechAnalysis.of(lesson) {
+                            SpeechHistory(title: "How it came to this", symbol: "clock.arrow.circlepath", text: analysis.before ?? "")
+                            SpeechDevices(devices: analysis.devices ?? [])
+                        }
+                    }
+                    .padding(20)
+                }
+            }
+        case "dueladvice":
+            DuelReviewView(entries: DuelReviewEntry.samples, questionCount: 20,
+                           player: DuelPlayerIdentity(handle: "you", avatarId: nil, trophies: 0),
+                           opponent: DuelOpponent(handle: "emma", countryCode: "FR", avatarId: nil, trophies: 0, leaguePosition: 1),
+                           showsAdvice: true, onClose: {})
+                .environment(LanguageManager.shared)
         case "glossary":
             // "-screenshotTerm Berry" shows the card of that term.
             let wanted = UserDefaults.standard.string(forKey: "screenshotTerm") ?? ""

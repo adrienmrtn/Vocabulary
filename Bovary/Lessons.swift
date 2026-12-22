@@ -812,6 +812,13 @@ struct LessonView: View {
         case "speech": SpeechReading(lesson: lesson)
         case "context":
             if let context = lesson.context { LessonContextCard(context: context, kind: lesson.kind) }
+        case "before": SpeechHistory(title: "How it came to this", symbol: "clock.arrow.circlepath", text: step.text ?? "")
+        case "after": SpeechHistory(title: "What happened next", symbol: "arrow.turn.down.right", text: step.text ?? "")
+        case "devices": SpeechDevices(devices: SpeechAnalysis.of(lesson)?.devices ?? [])
+        case "explore":
+            if let asset = step.asset, let picture = SpeechAnalysis.picture(asset) {
+                PictureExplorer(asset: asset, picture: picture.text, spots: picture.spots)
+            }
         case "quiz": quizBlock(step, index: index)
         case "mould": mouldBlock(step, index: index)
         default: paragraph(step)
@@ -1298,10 +1305,21 @@ enum LessonIntro {
                 let title = told.firstIndex { $0.type == "title" }
                 told.insert(LessonStep(type: "context"), at: title.map { $0 + 1 } ?? 0)
             }
-            // A speech ends with the speech itself, to read after its story.
-            if lesson.kind == .speech, SpeechText.has(lesson) {
-                told.append(LessonStep(type: "speech", text: lesson.id))
+            guard lesson.kind == .speech else { return told }
+            // A speech goes further: how it came to this and its picture detail
+            // by detail before the story, then its devices, the speech itself to
+            // read, and what happened next.
+            let analysis = SpeechAnalysis.of(lesson)
+            var opening: [LessonStep] = []
+            if let before = analysis?.before { opening.append(LessonStep(type: "before", text: before)) }
+            if SpeechAnalysis.picture(lesson.cover) != nil {
+                opening.append(LessonStep(type: "explore", asset: lesson.cover))
             }
+            let start = told.firstIndex { $0.type == "context" } ?? told.firstIndex { $0.type == "title" }
+            told.insert(contentsOf: opening, at: start.map { $0 + 1 } ?? 0)
+            if let devices = analysis?.devices, !devices.isEmpty { told.append(LessonStep(type: "devices")) }
+            if SpeechText.has(lesson) { told.append(LessonStep(type: "speech", text: lesson.id)) }
+            if let after = analysis?.after { told.append(LessonStep(type: "after", text: after)) }
             return told
         }
         let key = Translations.language.rawValue + "|" + lesson.id
