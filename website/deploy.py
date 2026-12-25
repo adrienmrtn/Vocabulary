@@ -7,8 +7,9 @@ that adds it.
 import hashlib
 import json
 import os
+import time
+import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 PUBLIC = Path(__file__).resolve().parent / "public"
@@ -24,17 +25,41 @@ def call(method, path, body=None, headers=None):
         return json.loads(r.read() or b"{}")
 
 
-def send(f):
+files, held = [], {}
+for f in sorted(p for p in PUBLIC.rglob("*") if p.is_file()):
     data = f.read_bytes()
     sha = hashlib.sha1(data).hexdigest()
-    call("POST", "/v2/files", data, {"x-vercel-digest": sha, "Content-Type": "application/octet-stream"})
-    return {"file": f.relative_to(PUBLIC).as_posix(), "sha": sha, "size": len(data)}
+    held[sha] = data
+    files.append({"file": f.relative_to(PUBLIC).as_posix(), "sha": sha, "size": len(data)})
+body = json.dumps({"name": "bovary-site", "target": "production", "files": files,
+                   "projectSettings": {"framework": None, "buildCommand": None, "outputDirectory": None, "installCommand": None}}).encode()
 
 
-with ThreadPoolExecutor(8) as pool:
-    files = list(pool.map(send, sorted(p for p in PUBLIC.rglob("*") if p.is_file())))
-body = {"name": "bovary-site", "project": "bovary-site", "target": "production", "files": files,
-        "projectSettings": {"framework": None, "buildCommand": None, "outputDirectory": None, "installCommand": None}}
-d = call("POST", "/v13/deployments?skipAutoDetectionConfirmation=1", json.dumps(body).encode(),
-         {"Content-Type": "application/json"})
+def deploy():
+    return call("POST", "/v13/deployments?skipAutoDetectionConfirmation=1", body, {"Content-Type": "application/json"})
+
+
+# Vercel names the files it does not have yet: only those are sent, one at a time.
+try:
+    d = deploy()
+except urllib.error.HTTPError as error:
+    text = error.read()
+    missing = json.loads(text)["error"].get("missing", []) if text[:1] == b"{" else None
+    if not missing:
+        raise SystemExit(f"{error.code} {text[:300]}")
+    print(len(missing), "new files")
+    for sha in missing:
+        for last in (False, True):
+            try:
+                call("POST", "/v2/files", held[sha], {"x-vercel-digest": sha, "Content-Type": "application/octet-stream"})
+                break
+            except urllib.error.HTTPError as error:
+                wait = error.headers.get("Retry-After", "")
+                if last or not wait.isdigit():
+                    name = next(f["file"] for f in files if f["sha"] == sha)
+                    raise SystemExit(f"{name}: {error.code} {error.read()[:200]}")
+                print("asked to wait", wait, "s", flush=True)
+                time.sleep(int(wait) + 5)
+        time.sleep(2)  # Faster, and Vercel takes it for an attack.
+    d = deploy()
 print(d.get("id"), d.get("url"), d.get("readyState"), d.get("alias"))
