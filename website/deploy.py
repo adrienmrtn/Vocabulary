@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 PUBLIC = Path(__file__).resolve().parent / "public"
@@ -23,12 +24,15 @@ def call(method, path, body=None, headers=None):
         return json.loads(r.read() or b"{}")
 
 
-files = []
-for f in sorted(p for p in PUBLIC.rglob("*") if p.is_file()):
+def send(f):
     data = f.read_bytes()
     sha = hashlib.sha1(data).hexdigest()
     call("POST", "/v2/files", data, {"x-vercel-digest": sha, "Content-Type": "application/octet-stream"})
-    files.append({"file": f.relative_to(PUBLIC).as_posix(), "sha": sha, "size": len(data)})
+    return {"file": f.relative_to(PUBLIC).as_posix(), "sha": sha, "size": len(data)}
+
+
+with ThreadPoolExecutor(8) as pool:
+    files = list(pool.map(send, sorted(p for p in PUBLIC.rglob("*") if p.is_file())))
 body = {"name": "bovary-site", "project": "bovary-site", "target": "production", "files": files,
         "projectSettings": {"framework": None, "buildCommand": None, "outputDirectory": None, "installCommand": None}}
 d = call("POST", "/v13/deployments?skipAutoDetectionConfirmation=1", json.dumps(body).encode(),

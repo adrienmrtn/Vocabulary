@@ -1,21 +1,6 @@
 {
  "og_locale": "pt_PT",
- "title": "Bovary: aprende uma palavra nova todos os dias · Vocabulário em 1 minuto",
- "description": "Bovary é uma app gratuita para iPhone e Android que enriquece o teu vocabulário com uma palavra por dia. Adivinha o significado, descobre a história por detrás e joga para a fixar. 10 temas, 25 línguas.",
- "nav": [
-  "Como funciona",
-  "Temas",
-  "Jogos",
-  "Perguntas"
- ],
  "get": "Descarrega a app",
- "kicker": "A app de vocabulário · 1 minuto por dia",
- "h1": [
-  "Uma palavra nova,",
-  "todos os dias."
- ],
- "hand": "para quem adora palavras",
- "lead": "Bovary é uma app gratuita para iPhone e Android que enriquece o teu vocabulário, uma palavra de cada vez. Primeiro adivinhas o significado, depois descobres de onde vem a palavra e, por fim, jogos rápidos ajudam-te a fixá-la.",
  "appstore": [
   "Descarregar na",
   "App Store"
@@ -24,128 +9,24 @@
   "Disponível no",
   "Google Play"
  ],
- "facts": [
-  "1 minuto por dia",
-  "10 temas",
-  "25 línguas"
- ],
- "chips": [
-  "efémero",
-  "perspicaz",
-  "saudade",
-  "inefável"
- ],
- "phones_title": "Uma palavra por dia, sempre no teu bolso.",
- "phones": [
-  [
-   "topics",
-   "Escolhe os teus temas"
-  ],
-  [
-   "stories",
-   "A história por detrás"
-  ],
-  [
-   "streak",
-   "O teu progresso"
-  ]
- ],
- "steps_title": "Um minuto, três passos.",
- "steps_lead": "Cada palavra do Bovary é uma pequena adivinha que resolves a caminho do trabalho.",
- "steps": [
-  [
-   "Adivinha",
-   "Cada palavra começa com uma pergunta: o que achas que significa? Tentar adivinhar primeiro ajuda a fixar muito melhor a resposta."
-  ],
-  [
-   "Compreende",
-   "O significado em palavras simples, a pronúncia, um exemplo e a origem. As expressões chegam com a história por detrás delas."
-  ],
-  [
-   "Memoriza",
-   "Sprint, Corrida e Sem falhas: jogos curtos trazem de volta as palavras que aprendeste, mesmo antes de as esqueceres."
-  ]
- ],
- "topics_title": "Dez temas, das emoções à ciência.",
- "topics_lead": "Palavras escolhidas para o teu nível, nos temas que preferires. Emoções é grátis; uma subscrição desbloqueia os outros nove.",
- "words": "palavras",
- "topic_names": {
-  "emotions": "Emoções",
-  "character": "Carácter",
-  "persuasion": "Persuasão",
-  "debate": "Debate",
-  "business": "Negócios",
-  "literature": "Literatura",
-  "science": "Ciência",
-  "nature": "Natureza",
-  "travel": "Viagens",
-  "society": "Sociedade"
- },
- "feat_title": "Pequenos hábitos, progressos reais.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Oito perguntas. Níveis sem fim.",
-   "Três corações, dois minutos: completa a frase, encontra a palavra certa e sobe ao nível seguinte."
-  ],
-  [
-   "widget",
-   "point",
-   "A palavra do dia, no teu ecrã principal.",
-   "Um widget para o ecrã principal e o ecrã bloqueado: aprendes sem sequer abrir a app."
-  ],
-  [
-   "league",
-   "trophy",
-   "Sobe na liga semanal.",
-   "Ganha pontos com cada palavra e cada jogo, e sobe de divisão todas as segundas-feiras."
-  ]
- ],
- "hand_games": "Sprint · Corrida · Sem falhas",
  "faq_title": [
   "Perguntas",
   "frequentes"
  ],
  "faq_more": "Tens outra pergunta?",
- "faq": [
-  [
-   "O que é o Bovary?",
-   "O Bovary é uma app para iPhone e Android que te ajuda a enriquecer o vocabulário, uma palavra de cada vez, em cerca de um minuto por dia. Cada palavra vem com o significado, a pronúncia, um exemplo e a origem, e jogos curtos ajudam-te a memorizá-la."
-  ],
-  [
-   "O Bovary é gratuito?",
-   "Sim. O Bovary é gratuito para descarregar e o tema Emoções é grátis. Uma subscrição opcional desbloqueia os outros nove temas. Os novos subscritores podem começar com um período de avaliação gratuito, e podes cancelar a qualquer momento nas definições da App Store ou do Google Play."
-  ],
-  [
-   "A quem se destina o Bovary?",
-   "A todos os que adoram palavras: estudantes a preparar um exame, profissionais que querem falar e escrever com mais precisão, leitores, escritores e curiosos. As palavras adaptam-se ao teu nível."
-  ],
-  [
-   "Quanto tempo demora?",
-   "Cerca de um minuto por dia para a palavra do dia, e uns minutos se jogares uma partida ou um nível."
-  ],
-  [
-   "Em que línguas está disponível o Bovary?",
-   "A app está disponível em 25 línguas, e as palavras que aprendes estão na língua da tua app: português, inglês, francês, espanhol, alemão, italiano, japonês e muitas outras."
-  ],
-  [
-   "Em que telemóveis funciona o Bovary?",
-   "No iPhone com iOS 17 ou posterior, com widgets para o ecrã principal e o ecrã bloqueado, e em telemóveis Android com Android 8 ou posterior."
-  ],
-  [
-   "Onde fica guardado o meu progresso?",
-   "No teu dispositivo. No Android, também podes iniciar sessão com o Google para encontrares o teu progresso em todos os teus dispositivos."
-  ]
+ "q": [
+  "O que é o Bovary?",
+  "O Bovary é gratuito?",
+  "Em que línguas está disponível o Bovary?",
+  "Em que telemóveis funciona o Bovary?"
  ],
+ "a_phones": "No iPhone com iOS 17 ou posterior, com widgets para o ecrã principal e o ecrã bloqueado, e em telemóveis Android com Android 8 ou posterior.",
  "cta_title": [
   "A tua primeira palavra",
   "está à tua espera."
  ],
- "cta_sub": "Gratuita para descarregar. Um minuto por dia.",
  "qr_title": "Estás num computador?",
  "qr_text": "Lê este código com a câmara do teu telemóvel para obteres a app.",
- "foot_tag": "Uma palavra nova por dia, a história por detrás dela e jogos para a fixar.",
  "foot_app": "A app",
  "foot_help": "Ajuda",
  "foot_lang": "Língua",

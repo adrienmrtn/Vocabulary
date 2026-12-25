@@ -1,21 +1,6 @@
 {
  "og_locale": "fi_FI",
- "title": "Bovary: uusi sana joka päivä · Sanavarasto minuutissa",
- "description": "Bovary on ilmainen iPhone- ja Android-sovellus, joka kartuttaa sanavarastoasi sana päivässä. Arvaa merkitys, lue sanan tarina ja pelaa nopeita pelejä, jotta se jää mieleen. 10 aihetta, 25 kieltä.",
- "nav": [
-  "Näin se toimii",
-  "Aiheet",
-  "Pelit",
-  "UKK"
- ],
  "get": "Lataa sovellus",
- "kicker": "Sanastosovellus · 1 minuutti päivässä",
- "h1": [
-  "Uusi sana",
-  "joka päivä."
- ],
- "hand": "sanoja rakastaville",
- "lead": "Bovary on ilmainen iPhone- ja Android-sovellus, joka kartuttaa sanavarastoasi sana kerrallaan. Ensin arvaat, mitä sana tarkoittaa, sitten selviää, mistä se on peräisin – ja nopeat pelit auttavat muistamaan sen.",
  "appstore": [
   "Lataa",
   "App Storesta"
@@ -24,128 +9,24 @@
   "Saatavana",
   "Google Playssa"
  ],
- "facts": [
-  "1 minuutti päivässä",
-  "10 aihetta",
-  "25 kieltä"
- ],
- "chips": [
-  "haikea",
-  "sinnikäs",
-  "katoavainen",
-  "vilpitön"
- ],
- "phones_title": "Sana päivässä, suoraan taskussasi.",
- "phones": [
-  [
-   "topics",
-   "Valitse aiheesi"
-  ],
-  [
-   "stories",
-   "Tarina sanan takana"
-  ],
-  [
-   "streak",
-   "Edistymisesi"
-  ]
- ],
- "steps_title": "Minuutti, kolme vaihetta.",
- "steps_lead": "Bovary-sana on kuin pieni arvoitus, jonka ratkaiset työmatkalla.",
- "steps": [
-  [
-   "Arvaa",
-   "Jokainen sana alkaa kysymyksellä: mitä luulet sen tarkoittavan? Kun arvaat ensin, vastaus jää paljon paremmin mieleen."
-  ],
-  [
-   "Ymmärrä",
-   "Merkitys selkokielellä, ääntämys, esimerkki ja alkuperä. Sanontojen mukana tulee niiden tarina."
-  ],
-  [
-   "Muista",
-   "Pikapeli, Kiri ja Virheetön: lyhyet pelit palauttavat oppimasi sanat mieleen juuri ennen kuin unohdat ne."
-  ]
- ],
- "topics_title": "Kymmenen aihetta tunteista tieteeseen.",
- "topics_lead": "Tasollesi valittuja sanoja itse valitsemistasi aiheista. Tunteet on ilmainen – tilaus avaa yhdeksän muuta.",
- "words": "sanaa",
- "topic_names": {
-  "emotions": "Tunteet",
-  "character": "Luonne",
-  "persuasion": "Suostuttelu",
-  "debate": "Väittely",
-  "business": "Liike-elämä",
-  "literature": "Kirjallisuus",
-  "science": "Tiede",
-  "nature": "Luonto",
-  "travel": "Matkailu",
-  "society": "Yhteiskunta"
- },
- "feat_title": "Pieniä tapoja, todellista edistystä.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Kahdeksan kysymystä. Loputtomasti tasoja.",
-   "Kolme sydäntä, kaksi minuuttia: täydennä aukko, löydä oikea sana ja nouse seuraavalle tasolle."
-  ],
-  [
-   "widget",
-   "point",
-   "Päivän sana Koti-valikossasi.",
-   "Widget Koti-valikkoon ja lukitusnäytölle, joten opit avaamatta edes sovellusta."
-  ],
-  [
-   "league",
-   "trophy",
-   "Nouse viikon liigassa.",
-   "Kerää pisteitä jokaisesta sanasta ja pelistä, ja nouse ylöspäin joka maanantai."
-  ]
- ],
- "hand_games": "Pikapeli · Kiri · Virheetön",
  "faq_title": [
   "Usein kysytyt",
   "kysymykset"
  ],
  "faq_more": "Onko sinulla muuta kysyttävää?",
- "faq": [
-  [
-   "Mikä Bovary on?",
-   "Bovary on iPhone- ja Android-sovellus, joka auttaa kartuttamaan sanavarastoasi sana kerrallaan, noin minuutissa päivässä. Jokaisen sanan mukana tulevat merkitys, ääntämys, esimerkki ja alkuperä, ja lyhyet pelit auttavat muistamaan sen."
-  ],
-  [
-   "Onko Bovary ilmainen?",
-   "Kyllä. Bovaryn lataaminen on ilmaista, ja Tunteet-aihe on ilmainen. Valinnainen tilaus avaa yhdeksän muuta aihetta. Uudet tilaajat voivat aloittaa ilmaisella kokeilujaksolla, ja voit perua tilauksen milloin tahansa App Storen tai Google Playn asetuksista."
-  ],
-  [
-   "Kenelle Bovary on tarkoitettu?",
-   "Kaikille, jotka rakastavat sanoja: koeviikkoihin valmistautuville opiskelijoille, ammattilaisille, jotka haluavat puhua ja kirjoittaa täsmällisemmin, lukijoille, kirjoittajille ja uteliaille. Sanat mukautuvat tasoosi."
-  ],
-  [
-   "Kauanko siihen menee aikaa?",
-   "Noin minuutti päivässä päivän sanaan ja pari minuuttia lisää, jos pelaat pelin tai tason."
-  ],
-  [
-   "Millä kielillä Bovary on saatavana?",
-   "Sovellus on saatavana 25 kielellä, ja oppimasi sanat ovat sovelluksen kielellä: suomeksi, englanniksi, ranskaksi, espanjaksi, saksaksi, italiaksi, portugaliksi, japaniksi ja monella muulla kielellä."
-  ],
-  [
-   "Millä puhelimilla Bovary toimii?",
-   "iPhonella, jossa on iOS 17 tai uudempi, widgeteillä Koti-valikkoon ja lukitusnäytölle, sekä Android-puhelimilla, joissa on Android 8 tai uudempi."
-  ],
-  [
-   "Mihin edistymiseni tallentuu?",
-   "Laitteellesi. Androidilla voit myös kirjautua Googlella, jolloin edistymisesi on mukanasi kaikilla laitteillasi."
-  ]
+ "q": [
+  "Mikä Bovary on?",
+  "Onko Bovary ilmainen?",
+  "Millä kielillä Bovary on saatavana?",
+  "Millä puhelimilla Bovary toimii?"
  ],
+ "a_phones": "iPhonella, jossa on iOS 17 tai uudempi, widgeteillä Koti-valikkoon ja lukitusnäytölle, sekä Android-puhelimilla, joissa on Android 8 tai uudempi.",
  "cta_title": [
   "Ensimmäinen sanasi",
   "odottaa."
  ],
- "cta_sub": "Ilmainen ladata. Minuutti päivässä.",
  "qr_title": "Oletko tietokoneella?",
  "qr_text": "Skannaa koodi puhelimesi kameralla ja lataa sovellus.",
- "foot_tag": "Uusi sana joka päivä, sen tarina ja pelejä, joiden avulla muistat sen.",
  "foot_app": "Sovellus",
  "foot_help": "Ohjeet",
  "foot_lang": "Kieli",

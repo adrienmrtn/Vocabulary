@@ -1,21 +1,6 @@
 {
  "og_locale": "nb_NO",
- "title": "Bovary: lær et nytt ord hver dag · Ordforråd på 1 minutt",
- "description": "Bovary er en gratis app for iPhone og Android som utvider ordforrådet ditt med ett ord om dagen. Gjett betydningen, les historien bak ordet, og spill raske spill så det setter seg. 10 emner, 25 språk.",
- "nav": [
-  "Slik fungerer det",
-  "Emner",
-  "Spill",
-  "Vanlige spørsmål"
- ],
  "get": "Last ned appen",
- "kicker": "Ordforrådsappen · 1 minutt om dagen",
- "h1": [
-  "Et nytt ord,",
-  "hver dag."
- ],
- "hand": "for deg som elsker ord",
- "lead": "Bovary er en gratis app for iPhone og Android som utvider ordforrådet ditt, ett ord om gangen. Først gjetter du hva ordet betyr, så får du vite hvor det kommer fra – og raske spill hjelper deg å huske det.",
  "appstore": [
   "Last ned fra",
   "App Store"
@@ -24,128 +9,24 @@
   "Tilgjengelig på",
   "Google Play"
  ],
- "facts": [
-  "1 minutt om dagen",
-  "10 emner",
-  "25 språk"
- ],
- "chips": [
-  "vemod",
-  "iherdig",
-  "flyktig",
-  "oppriktig"
- ],
- "phones_title": "Et ord om dagen, rett i lommen.",
- "phones": [
-  [
-   "topics",
-   "Velg emnene dine"
-  ],
-  [
-   "stories",
-   "Historien bak"
-  ],
-  [
-   "streak",
-   "Fremgangen din"
-  ]
- ],
- "steps_title": "Ett minutt, tre steg.",
- "steps_lead": "Et Bovary-ord er som en liten gåte du løser på vei til jobb.",
- "steps": [
-  [
-   "Gjett",
-   "Hvert ord starter med et spørsmål: Hva tror du det betyr? Når du gjetter først, sitter svaret mye bedre."
-  ],
-  [
-   "Forstå",
-   "Betydningen med enkle ord, uttalen, et eksempel og opprinnelsen. Uttrykk kommer med historien bak dem."
-  ],
-  [
-   "Husk",
-   "Sprint, Kappløp og Feilfritt: korte spill henter frem ordene du har lært, rett før du glemmer dem."
-  ]
- ],
- "topics_title": "Ti emner, fra følelser til vitenskap.",
- "topics_lead": "Ord valgt for ditt nivå, innenfor emnene du selv velger. Følelser er gratis – et abonnement låser opp de ni andre.",
- "words": "ord",
- "topic_names": {
-  "emotions": "Følelser",
-  "character": "Karakter",
-  "persuasion": "Overtalelse",
-  "debate": "Debatt",
-  "business": "Næringsliv",
-  "literature": "Litteratur",
-  "science": "Vitenskap",
-  "nature": "Natur",
-  "travel": "Reise",
-  "society": "Samfunn"
- },
- "feat_title": "Små vaner, ekte fremgang.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Åtte spørsmål. Uendelige nivåer.",
-   "Tre hjerter, to minutter: fyll inn det som mangler, finn det riktige ordet, og klatre til neste nivå."
-  ],
-  [
-   "widget",
-   "point",
-   "Dagens ord på Hjem-skjermen.",
-   "En widget for Hjem-skjermen og den låste skjermen, så du lærer uten engang å åpne appen."
-  ],
-  [
-   "league",
-   "trophy",
-   "Klatre i ukens liga.",
-   "Samle poeng med hvert ord og hvert spill, og rykk opp hver mandag."
-  ]
- ],
- "hand_games": "Sprint · Kappløp · Feilfritt",
  "faq_title": [
   "Vanlige",
   "spørsmål"
  ],
  "faq_more": "Har du et annet spørsmål?",
- "faq": [
-  [
-   "Hva er Bovary?",
-   "Bovary er en app for iPhone og Android som hjelper deg å utvide ordforrådet ditt, ett ord om gangen, på omtrent ett minutt om dagen. Hvert ord kommer med betydning, uttale, et eksempel og opprinnelse, og korte spill hjelper deg å huske det."
-  ],
-  [
-   "Er Bovary gratis?",
-   "Ja. Bovary er gratis å laste ned, og emnet Følelser er gratis. Et valgfritt abonnement låser opp de ni andre emnene. Nye abonnenter kan starte med en gratis prøveperiode, og du kan når som helst si opp i innstillingene for App Store eller Google Play."
-  ],
-  [
-   "Hvem er Bovary for?",
-   "For alle som elsker ord: studenter som forbereder seg til eksamen, fagfolk som vil snakke og skrive mer presist, lesere, skribenter og nysgjerrige. Ordene tilpasses ditt nivå."
-  ],
-  [
-   "Hvor lang tid tar det?",
-   "Omtrent ett minutt om dagen for dagens ord, og et par minutter til hvis du spiller et spill eller et nivå."
-  ],
-  [
-   "Hvilke språk finnes Bovary på?",
-   "Appen finnes på 25 språk, og ordene du lærer, er på appens språk: norsk, engelsk, fransk, spansk, tysk, italiensk, portugisisk, japansk og mange flere."
-  ],
-  [
-   "Hvilke telefoner fungerer Bovary på?",
-   "iPhone med iOS 17 eller nyere, med widgeter for Hjem-skjermen og den låste skjermen, og Android-telefoner med Android 8 eller nyere."
-  ],
-  [
-   "Hvor lagres fremgangen min?",
-   "På enheten din. På Android kan du også logge på med Google for å ha fremgangen din med deg på alle enhetene dine."
-  ]
+ "q": [
+  "Hva er Bovary?",
+  "Er Bovary gratis?",
+  "Hvilke språk finnes Bovary på?",
+  "Hvilke telefoner fungerer Bovary på?"
  ],
+ "a_phones": "iPhone med iOS 17 eller nyere, med widgeter for Hjem-skjermen og den låste skjermen, og Android-telefoner med Android 8 eller nyere.",
  "cta_title": [
   "Ditt første ord",
   "venter på deg."
  ],
- "cta_sub": "Gratis å laste ned. Ett minutt om dagen.",
  "qr_title": "Sitter du ved en datamaskin?",
  "qr_text": "Skann koden med telefonkameraet for å laste ned appen.",
- "foot_tag": "Et nytt ord om dagen, historien bak det og spill som hjelper deg å huske det.",
  "foot_app": "Appen",
  "foot_help": "Hjelp",
  "foot_lang": "Språk",

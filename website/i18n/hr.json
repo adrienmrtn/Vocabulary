@@ -1,21 +1,6 @@
 {
  "og_locale": "hr_HR",
- "title": "Bovary: svaki dan nova riječ · Vokabular u 1 minuti",
- "description": "Bovary je besplatna aplikacija za iPhone i Android koja ti svaki dan obogati vokabular jednom riječju. Pogodi značenje, otkrij priču iza nje i igraj kratke igre da je zapamtiš. 10 tema, 25 jezika.",
- "nav": [
-  "Kako funkcionira",
-  "Teme",
-  "Igre",
-  "Česta pitanja"
- ],
  "get": "Preuzmi aplikaciju",
- "kicker": "Aplikacija za vokabular · 1 minuta dnevno",
- "h1": [
-  "Nova riječ",
-  "svaki dan."
- ],
- "hand": "za sve koji vole riječi",
- "lead": "Bovary je besplatna aplikacija za iPhone i Android koja obogaćuje tvoj vokabular, riječ po riječ. Najprije pogađaš što riječ znači, zatim otkriješ odakle dolazi, a kratke igre pomažu ti da je zapamtiš.",
  "appstore": [
   "Preuzmi na",
   "App Storeu"
@@ -24,128 +9,24 @@
   "Nabavi na",
   "Google Play"
  ],
- "facts": [
-  "1 minuta dnevno",
-  "10 tema",
-  "25 jezika"
- ],
- "chips": [
-  "ustrajan",
-  "prolazan",
-  "dihotomija",
-  "sjeta"
- ],
- "phones_title": "Riječ dana, uvijek u tvom džepu.",
- "phones": [
-  [
-   "topics",
-   "Odaberi svoje teme"
-  ],
-  [
-   "stories",
-   "Priča iza riječi"
-  ],
-  [
-   "streak",
-   "Tvoj napredak"
-  ]
- ],
- "steps_title": "Jedna minuta, tri koraka.",
- "steps_lead": "Riječ iz Bovaryja mala je zagonetka koju riješiš na putu do posla.",
- "steps": [
-  [
-   "Pogodi",
-   "Svaka riječ počinje pitanjem: što misliš da znači? Kad najprije pogađaš, odgovor pamtiš puno bolje."
-  ],
-  [
-   "Shvati",
-   "Značenje jednostavnim riječima, izgovor, primjer i podrijetlo. Uz izraze dolazi i priča koja se krije iza njih."
-  ],
-  [
-   "Zapamti",
-   "Sprint, Jurnjava i Bez pogreške: kratke igre vraćaju naučene riječi taman prije nego što ih zaboraviš."
-  ]
- ],
- "topics_title": "Deset tema, od emocija do znanosti.",
- "topics_lead": "Riječi odabrane za tvoju razinu, u temama koje sam biraš. Tema Emocije je besplatna, a pretplata otključava ostalih devet.",
- "words": "riječi",
- "topic_names": {
-  "emotions": "Emocije",
-  "character": "Karakter",
-  "persuasion": "Uvjeravanje",
-  "debate": "Rasprava",
-  "business": "Posao",
-  "literature": "Književnost",
-  "science": "Znanost",
-  "nature": "Priroda",
-  "travel": "Putovanja",
-  "society": "Društvo"
- },
- "feat_title": "Male navike, pravi napredak.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Osam pitanja. Beskrajne razine.",
-   "Tri srca, dvije minute: nadopuni rečenicu, pronađi pravu riječ i prijeđi na sljedeću razinu."
-  ],
-  [
-   "widget",
-   "point",
-   "Riječ dana na tvom početnom zaslonu.",
-   "Widget za početni i zaključani zaslon, pa učiš a da ni ne otvoriš aplikaciju."
-  ],
-  [
-   "league",
-   "trophy",
-   "Penji se u tjednoj ligi.",
-   "Svaka riječ i svaka igra donose ti bodove, a svakog ponedjeljka napreduješ."
-  ]
- ],
- "hand_games": "Sprint · Jurnjava · Bez pogreške",
  "faq_title": [
   "Česta",
   "pitanja"
  ],
  "faq_more": "Imaš još neko pitanje?",
- "faq": [
-  [
-   "Što je Bovary?",
-   "Bovary je aplikacija za iPhone i Android koja ti pomaže obogatiti vokabular, riječ po riječ, u otprilike minuti dnevno. Svaka riječ dolazi sa značenjem, izgovorom, primjerom i podrijetlom, a kratke igre pomažu ti da je zapamtiš."
-  ],
-  [
-   "Je li Bovary besplatan?",
-   "Da. Bovary se besplatno preuzima, a tema Emocije je besplatna. Neobavezna pretplata otključava ostalih devet tema. Novi pretplatnici mogu započeti besplatnim probnim razdobljem, a pretplatu možeš otkazati u bilo kojem trenutku u postavkama App Storea ili Google Playa."
-  ],
-  [
-   "Kome je Bovary namijenjen?",
-   "Svima koji vole riječi: učenicima i studentima koji se pripremaju za ispit, profesionalcima koji žele govoriti i pisati preciznije, čitateljima, piscima i znatiželjnima. Riječi se prilagođavaju tvojoj razini."
-  ],
-  [
-   "Koliko vremena treba?",
-   "Otprilike minutu dnevno za riječ dana i nekoliko minuta ako igraš igru ili razinu."
-  ],
-  [
-   "Na kojim je jezicima Bovary dostupan?",
-   "Aplikacija je dostupna na 25 jezika, a riječi koje učiš na jeziku su tvoje aplikacije: hrvatskom, engleskom, francuskom, španjolskom, njemačkom, talijanskom, portugalskom, japanskom i mnogim drugima."
-  ],
-  [
-   "Na kojim telefonima radi Bovary?",
-   "Na iPhoneu s iOS-om 17 ili novijim, uz widgete za početni i zaključani zaslon, te na telefonima s Androidom 8 ili novijim."
-  ],
-  [
-   "Gdje se sprema moj napredak?",
-   "Na tvom uređaju. Na Androidu se možeš prijaviti i putem Googlea te imati svoj napredak na svim svojim uređajima."
-  ]
+ "q": [
+  "Što je Bovary?",
+  "Je li Bovary besplatan?",
+  "Na kojim je jezicima Bovary dostupan?",
+  "Na kojim telefonima radi Bovary?"
  ],
+ "a_phones": "Na iPhoneu s iOS-om 17 ili novijim, uz widgete za početni i zaključani zaslon, te na telefonima s Androidom 8 ili novijim.",
  "cta_title": [
   "Tvoja prva riječ",
   "već te čeka."
  ],
- "cta_sub": "Besplatno preuzimanje. Jedna minuta dnevno.",
  "qr_title": "Na računalu si?",
  "qr_text": "Skeniraj ovaj kôd kamerom telefona i preuzmi aplikaciju.",
- "foot_tag": "Svaki dan nova riječ, priča iza nje i igre da je zapamtiš.",
  "foot_app": "Aplikacija",
  "foot_help": "Pomoć",
  "foot_lang": "Jezik",

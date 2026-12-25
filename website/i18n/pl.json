@@ -1,21 +1,6 @@
 {
  "og_locale": "pl_PL",
- "title": "Bovary: nowe słowo każdego dnia · Słownictwo w 1 minutę",
- "description": "Bovary to darmowa aplikacja na iPhone’a i Androida, która wzbogaca Twoje słownictwo o jedno słowo dziennie. Zgadnij znaczenie, poznaj historię słowa, a potem zagraj w krótkie gry, żeby zostało w pamięci. 10 tematów, 25 języków.",
- "nav": [
-  "Jak to działa",
-  "Tematy",
-  "Gry",
-  "FAQ"
- ],
  "get": "Pobierz aplikację",
- "kicker": "Aplikacja do nauki słówek · 1 minuta dziennie",
- "h1": [
-  "Nowe słowo",
-  "każdego dnia."
- ],
- "hand": "dla tych, którzy kochają słowa",
- "lead": "Bovary to darmowa aplikacja na iPhone’a i Androida, która wzbogaca Twoje słownictwo – słowo po słowie. Najpierw zgadujesz, co znaczy, potem odkrywasz, skąd pochodzi, a krótkie gry pomagają Ci je zapamiętać.",
  "appstore": [
   "Pobierz w",
   "App Store"
@@ -24,128 +9,24 @@
   "Pobierz z",
   "Google Play"
  ],
- "facts": [
-  "1 minuta dziennie",
-  "10 tematów",
-  "25 języków"
- ],
- "chips": [
-  "ulotny",
-  "nieustępliwy",
-  "dygresja",
-  "przekorny"
- ],
- "phones_title": "Słowo dziennie, zawsze pod ręką.",
- "phones": [
-  [
-   "topics",
-   "Wybierz tematy"
-  ],
-  [
-   "stories",
-   "Historia słowa"
-  ],
-  [
-   "streak",
-   "Twoje postępy"
-  ]
- ],
- "steps_title": "Jedna minuta, trzy kroki.",
- "steps_lead": "Słowo z Bovary to mała zagadka, którą rozwiążesz w drodze do pracy.",
- "steps": [
-  [
-   "Zgadnij",
-   "Każde słowo zaczyna się od pytania: jak myślisz, co ono znaczy? Gdy najpierw zgadujesz, odpowiedź zostaje w pamięci znacznie lepiej."
-  ],
-  [
-   "Zrozum",
-   "Znaczenie wyjaśnione prostymi słowami, wymowa, przykład i pochodzenie. Wyrażeniom towarzyszy ich historia."
-  ],
-  [
-   "Zapamiętaj",
-   "Sprint, Na czas i Bezbłędnie: krótkie gry przypominają poznane słowa tuż przed tym, zanim je zapomnisz."
-  ]
- ],
- "topics_title": "Dziesięć tematów: od emocji po naukę.",
- "topics_lead": "Słowa dobrane do Twojego poziomu, w tematach, które sam wybierzesz. Emocje są za darmo – subskrypcja odblokowuje pozostałe dziewięć.",
- "words": "słów",
- "topic_names": {
-  "emotions": "Emocje",
-  "character": "Charakter",
-  "persuasion": "Perswazja",
-  "debate": "Debata",
-  "business": "Biznes",
-  "literature": "Literatura",
-  "science": "Nauka",
-  "nature": "Przyroda",
-  "travel": "Podróże",
-  "society": "Społeczeństwo"
- },
- "feat_title": "Małe nawyki, prawdziwe postępy.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Osiem pytań. Niekończące się poziomy.",
-   "Trzy serca, dwie minuty: uzupełnij lukę, wskaż właściwe słowo i przejdź na kolejny poziom."
-  ],
-  [
-   "widget",
-   "point",
-   "Słowo dnia na Twoim ekranie początkowym.",
-   "Widżet na ekran początkowy i ekran blokady – uczysz się, nawet nie otwierając aplikacji."
-  ],
-  [
-   "league",
-   "trophy",
-   "Awansuj w tygodniowej lidze.",
-   "Zdobywaj punkty za każde słowo i każdą grę, a w każdy poniedziałek awansuj wyżej."
-  ]
- ],
- "hand_games": "Sprint · Na czas · Bezbłędnie",
  "faq_title": [
   "Najczęściej zadawane",
   "pytania"
  ],
  "faq_more": "Masz inne pytanie?",
- "faq": [
-  [
-   "Czym jest Bovary?",
-   "Bovary to aplikacja na iPhone’a i Androida, która pomaga wzbogacać słownictwo – słowo po słowie, w około minutę dziennie. Każde słowo ma znaczenie, wymowę, przykład i pochodzenie, a krótkie gry pomagają je zapamiętać."
-  ],
-  [
-   "Czy Bovary jest darmowe?",
-   "Tak. Bovary można pobrać za darmo, a temat Emocje jest bezpłatny. Opcjonalna subskrypcja odblokowuje pozostałe dziewięć tematów. Nowi subskrybenci mogą zacząć od bezpłatnego okresu próbnego, a subskrypcję można w każdej chwili anulować w ustawieniach App Store lub Google Play."
-  ],
-  [
-   "Dla kogo jest Bovary?",
-   "Dla każdego, kto kocha słowa: uczniów i studentów przygotowujących się do egzaminu, profesjonalistów, którzy chcą mówić i pisać precyzyjniej, czytelników, piszących i ciekawych świata. Słowa dopasowują się do Twojego poziomu."
-  ],
-  [
-   "Ile czasu to zajmuje?",
-   "Około minuty dziennie na słowo dnia i kilka minut więcej, jeśli zagrasz w grę lub przejdziesz poziom."
-  ],
-  [
-   "W jakich językach jest dostępne Bovary?",
-   "Aplikacja jest dostępna w 25 językach, a słowa, których się uczysz, są w języku aplikacji: polskim, angielskim, francuskim, hiszpańskim, niemieckim, włoskim, portugalskim, japońskim i wielu innych."
-  ],
-  [
-   "Na jakich telefonach działa Bovary?",
-   "Na iPhone’ach z iOS 17 lub nowszym, z widżetami na ekran początkowy i ekran blokady, oraz na telefonach z Androidem 8 lub nowszym."
-  ],
-  [
-   "Gdzie są zapisywane moje postępy?",
-   "Na Twoim urządzeniu. Na Androidzie możesz też zalogować się przez Google, aby mieć swoje postępy na wszystkich urządzeniach."
-  ]
+ "q": [
+  "Czym jest Bovary?",
+  "Czy Bovary jest darmowe?",
+  "W jakich językach jest dostępne Bovary?",
+  "Na jakich telefonach działa Bovary?"
  ],
+ "a_phones": "Na iPhone’ach z iOS 17 lub nowszym, z widżetami na ekran początkowy i ekran blokady, oraz na telefonach z Androidem 8 lub nowszym.",
  "cta_title": [
   "Twoje pierwsze słowo",
   "już czeka."
  ],
- "cta_sub": "Do pobrania za darmo. Minuta dziennie.",
  "qr_title": "Jesteś przy komputerze?",
  "qr_text": "Zeskanuj ten kod aparatem w telefonie, aby pobrać aplikację.",
- "foot_tag": "Nowe słowo każdego dnia, jego historia i gry, dzięki którym je zapamiętasz.",
  "foot_app": "Aplikacja",
  "foot_help": "Pomoc",
  "foot_lang": "Język",

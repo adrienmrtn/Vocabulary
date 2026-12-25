@@ -1,21 +1,6 @@
 {
  "og_locale": "fr_FR",
- "title": "Bovary : un nouveau mot chaque jour · Le vocabulaire en 1 minute",
- "description": "Bovary est une application gratuite pour iPhone et Android qui enrichit votre vocabulaire, un mot par jour. Devinez son sens, découvrez son histoire, puis jouez pour le retenir. 10 thèmes, 25 langues.",
- "nav": [
-  "Comment ça marche",
-  "Thèmes",
-  "Jeux",
-  "FAQ"
- ],
  "get": "Télécharger l’app",
- "kicker": "L’application de vocabulaire · 1 minute par jour",
- "h1": [
-  "Un nouveau mot,",
-  "chaque jour."
- ],
- "hand": "pour celles et ceux qui aiment les mots",
- "lead": "Bovary est une application gratuite pour iPhone et Android qui enrichit votre vocabulaire, un mot à la fois. Vous devinez d’abord son sens, découvrez d’où il vient, puis de petits jeux vous aident à le retenir.",
  "appstore": [
   "Télécharger dans",
   "l’App Store"
@@ -24,128 +9,24 @@
   "Disponible sur",
   "Google Play"
  ],
- "facts": [
-  "1 minute par jour",
-  "10 thèmes",
-  "25 langues"
- ],
- "chips": [
-  "corroborer",
-  "désuet",
-  "dichotomie",
-  "fortuit"
- ],
- "phones_title": "Un mot par jour, dans votre poche.",
- "phones": [
-  [
-   "topics",
-   "Choisissez vos thèmes"
-  ],
-  [
-   "stories",
-   "L’histoire derrière"
-  ],
-  [
-   "streak",
-   "Vos progrès"
-  ]
- ],
- "steps_title": "Une minute, trois étapes.",
- "steps_lead": "Un mot Bovary, c’est une petite énigme qu’on résout dans le métro.",
- "steps": [
-  [
-   "Devinez",
-   "Chaque mot commence par une question : à votre avis, que veut-il dire ? Deviner d’abord aide à bien mieux retenir la réponse."
-  ],
-  [
-   "Comprenez",
-   "Son sens en mots simples, sa prononciation, un exemple et son origine. Les expressions arrivent avec leur histoire."
-  ],
-  [
-   "Retenez",
-   "Sprint, Course et Sans faute : de courts jeux font revenir les mots appris, juste avant que vous ne les oubliiez."
-  ]
- ],
- "topics_title": "Dix thèmes, des émotions aux sciences.",
- "topics_lead": "Des mots choisis pour votre niveau, dans les thèmes qui vous plaisent. Le thème Émotions est gratuit ; un abonnement débloque les neuf autres.",
- "words": "mots",
- "topic_names": {
-  "emotions": "Émotions",
-  "character": "Caractère",
-  "persuasion": "Persuasion",
-  "debate": "Débat",
-  "business": "Affaires",
-  "literature": "Littérature",
-  "science": "Science",
-  "nature": "Nature",
-  "travel": "Voyage",
-  "society": "Société"
- },
- "feat_title": "De petites habitudes, de vrais progrès.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Huit questions. Des niveaux sans fin.",
-   "Trois cœurs, deux minutes : complétez la phrase, trouvez le bon mot, passez au niveau suivant."
-  ],
-  [
-   "widget",
-   "point",
-   "Le mot du jour, sur votre écran d’accueil.",
-   "Un widget pour l’écran d’accueil et l’écran verrouillé : vous apprenez sans même ouvrir l’app."
-  ],
-  [
-   "league",
-   "trophy",
-   "Montez dans la ligue de la semaine.",
-   "Chaque mot et chaque jeu rapportent des points ; montez de division chaque lundi."
-  ]
- ],
- "hand_games": "Sprint · Course · Sans faute",
  "faq_title": [
   "Questions",
   "fréquentes"
  ],
  "faq_more": "Une autre question ?",
- "faq": [
-  [
-   "Qu’est-ce que Bovary ?",
-   "Bovary est une application pour iPhone et Android qui vous aide à enrichir votre vocabulaire, un mot à la fois, en une minute par jour environ. Chaque mot arrive avec son sens, sa prononciation, un exemple et son origine, et de petits jeux vous aident à le retenir."
-  ],
-  [
-   "Bovary est-elle gratuite ?",
-   "Oui. Bovary se télécharge gratuitement et le thème Émotions est gratuit. Un abonnement facultatif débloque les neuf autres thèmes. Les nouveaux abonnés peuvent commencer par un essai gratuit, et l’abonnement s’annule à tout moment dans les réglages de l’App Store ou de Google Play."
-  ],
-  [
-   "À qui s’adresse Bovary ?",
-   "À tous ceux qui aiment les mots : étudiants qui préparent un examen, professionnels qui veulent parler et écrire avec plus de précision, lecteurs, écrivains et curieux. Les mots s’adaptent à votre niveau."
-  ],
-  [
-   "Combien de temps faut-il par jour ?",
-   "Environ une minute pour le mot du jour, et deux ou trois minutes si vous jouez une partie ou un niveau."
-  ],
-  [
-   "En quelles langues Bovary est-elle disponible ?",
-   "L’application existe en 25 langues, et les mots que vous apprenez sont dans la langue de l’app : français, anglais, espagnol, allemand, italien, portugais, japonais et bien d’autres."
-  ],
-  [
-   "Sur quels téléphones Bovary fonctionne-t-elle ?",
-   "Sur iPhone avec iOS 17 ou plus récent, avec des widgets pour l’écran d’accueil et l’écran verrouillé, et sur Android 8 ou plus récent."
-  ],
-  [
-   "Où est enregistrée ma progression ?",
-   "Sur votre appareil. Sur Android, vous pouvez aussi vous connecter avec Google pour retrouver votre progression sur tous vos appareils."
-  ]
+ "q": [
+  "Qu’est-ce que Bovary ?",
+  "Bovary est-elle gratuite ?",
+  "En quelles langues Bovary est-elle disponible ?",
+  "Sur quels téléphones Bovary fonctionne-t-elle ?"
  ],
+ "a_phones": "Sur iPhone avec iOS 17 ou plus récent, avec des widgets pour l’écran d’accueil et l’écran verrouillé, et sur Android 8 ou plus récent.",
  "cta_title": [
-  "Votre premier mot",
-  "vous attend."
+  "Ton premier mot",
+  "t’attend."
  ],
- "cta_sub": "Gratuit à télécharger. Une minute par jour.",
  "qr_title": "Sur un ordinateur ?",
- "qr_text": "Scannez ce code avec l’appareil photo de votre téléphone pour obtenir l’app.",
- "foot_tag": "Un nouveau mot par jour, son histoire, et des jeux pour le retenir.",
+ "qr_text": "Scanne ce code avec l’appareil photo de ton téléphone pour obtenir l’app.",
  "foot_app": "L’app",
  "foot_help": "Aide",
  "foot_lang": "Langue",

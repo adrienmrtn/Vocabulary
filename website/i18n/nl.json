@@ -1,21 +1,6 @@
 {
  "og_locale": "nl_NL",
- "title": "Bovary: elke dag een nieuw woord · Woordenschat in 1 minuut",
- "description": "Bovary is een gratis app voor iPhone en Android die je woordenschat uitbreidt met één woord per dag. Raad de betekenis, ontdek het verhaal erachter en speel zodat het blijft hangen. 10 thema’s, 25 talen.",
- "nav": [
-  "Zo werkt het",
-  "Thema’s",
-  "Spellen",
-  "FAQ"
- ],
  "get": "Download de app",
- "kicker": "De woordenschat-app · 1 minuut per dag",
- "h1": [
-  "Een nieuw woord,",
-  "elke dag."
- ],
- "hand": "voor wie van woorden houdt",
- "lead": "Bovary is een gratis app voor iPhone en Android die je woordenschat uitbreidt, woord voor woord. Eerst raad je de betekenis, dan ontdek je waar het woord vandaan komt, en korte spellen helpen je het te onthouden.",
  "appstore": [
   "Download in de",
   "App Store"
@@ -24,128 +9,24 @@
   "Ontdek het op",
   "Google Play"
  ],
- "facts": [
-  "1 minuut per dag",
-  "10 thema’s",
-  "25 talen"
- ],
- "chips": [
-  "gezellig",
-  "vluchtig",
-  "eigenzinnig",
-  "scherpzinnig"
- ],
- "phones_title": "Elke dag een woord, gewoon in je broekzak.",
- "phones": [
-  [
-   "topics",
-   "Kies je thema’s"
-  ],
-  [
-   "stories",
-   "Het verhaal erachter"
-  ],
-  [
-   "streak",
-   "Je voortgang"
-  ]
- ],
- "steps_title": "Eén minuut, drie stappen.",
- "steps_lead": "Een Bovary-woord is een klein raadsel dat je oplost op weg naar je werk.",
- "steps": [
-  [
-   "Raden",
-   "Elk woord begint met een vraag: wat denk jij dat het betekent? Wie eerst raadt, onthoudt het antwoord veel beter."
-  ],
-  [
-   "Begrijpen",
-   "De betekenis in gewone woorden, de uitspraak, een voorbeeld en de herkomst. Uitdrukkingen krijgen hun verhaal erbij."
-  ],
-  [
-   "Onthouden",
-   "Sprint, Race en Foutloos: korte spellen halen de geleerde woorden terug, net voordat je ze vergeet."
-  ]
- ],
- "topics_title": "Tien thema’s, van emoties tot wetenschap.",
- "topics_lead": "Woorden gekozen voor jouw niveau, in de thema’s die jij kiest. Emoties is gratis; met een abonnement ontgrendel je de negen andere.",
- "words": "woorden",
- "topic_names": {
-  "emotions": "Emoties",
-  "character": "Karakter",
-  "persuasion": "Overtuigen",
-  "debate": "Debat",
-  "business": "Zakelijk",
-  "literature": "Literatuur",
-  "science": "Wetenschap",
-  "nature": "Natuur",
-  "travel": "Reizen",
-  "society": "Maatschappij"
- },
- "feat_title": "Kleine gewoontes, echte vooruitgang.",
- "feats": [
-  [
-   "levels",
-   "think",
-   "Acht vragen. Eindeloze levels.",
-   "Drie hartjes, twee minuten: vul de zin aan, vind het juiste woord en klim naar het volgende level."
-  ],
-  [
-   "widget",
-   "point",
-   "Het woord van de dag, op je beginscherm.",
-   "Een widget voor je beginscherm en toegangsscherm: je leert zonder de app zelfs maar te openen."
-  ],
-  [
-   "league",
-   "trophy",
-   "Klim op in de wekelijkse competitie.",
-   "Verdien punten met elk woord en elk spel, en stijg elke maandag een divisie."
-  ]
- ],
- "hand_games": "Sprint · Race · Foutloos",
  "faq_title": [
   "Veelgestelde",
   "vragen"
  ],
  "faq_more": "Nog een vraag?",
- "faq": [
-  [
-   "Wat is Bovary?",
-   "Bovary is een app voor iPhone en Android die je helpt je woordenschat te verrijken, woord voor woord, in ongeveer een minuut per dag. Elk woord komt met de betekenis, de uitspraak, een voorbeeld en de herkomst, en korte spellen helpen je het te onthouden."
-  ],
-  [
-   "Is Bovary gratis?",
-   "Ja. Bovary is gratis te downloaden en het thema Emoties is gratis. Een optioneel abonnement ontgrendelt de negen andere thema’s. Nieuwe abonnees kunnen beginnen met een gratis proefperiode, en je kunt op elk moment opzeggen via de instellingen van de App Store of Google Play."
-  ],
-  [
-   "Voor wie is Bovary?",
-   "Voor iedereen die van woorden houdt: scholieren en studenten die voor een examen leren, professionals die preciezer willen spreken en schrijven, lezers, schrijvers en nieuwsgierigen. De woorden passen zich aan jouw niveau aan."
-  ],
-  [
-   "Hoeveel tijd kost het?",
-   "Ongeveer een minuut per dag voor het woord van de dag, en een paar minuten als je een spel of een level speelt."
-  ],
-  [
-   "In welke talen is Bovary beschikbaar?",
-   "De app is beschikbaar in 25 talen, en de woorden die je leert zijn in de taal van je app: Nederlands, Engels, Frans, Spaans, Duits, Italiaans, Portugees, Japans en nog veel meer."
-  ],
-  [
-   "Op welke telefoons werkt Bovary?",
-   "Op iPhone met iOS 17 of nieuwer, met widgets voor het beginscherm en het toegangsscherm, en op Android-telefoons met Android 8 of nieuwer."
-  ],
-  [
-   "Waar wordt mijn voortgang bewaard?",
-   "Op je apparaat. Op Android kun je ook inloggen met Google om je voortgang op al je apparaten terug te vinden."
-  ]
+ "q": [
+  "Wat is Bovary?",
+  "Is Bovary gratis?",
+  "In welke talen is Bovary beschikbaar?",
+  "Op welke telefoons werkt Bovary?"
  ],
+ "a_phones": "Op iPhone met iOS 17 of nieuwer, met widgets voor het beginscherm en het toegangsscherm, en op Android-telefoons met Android 8 of nieuwer.",
  "cta_title": [
   "Je eerste woord",
   "wacht op je."
  ],
- "cta_sub": "Gratis te downloaden. Eén minuut per dag.",
  "qr_title": "Op een computer?",
  "qr_text": "Scan deze code met de camera van je telefoon om de app te downloaden.",
- "foot_tag": "Elke dag een nieuw woord, het verhaal erachter en spellen om het te onthouden.",
  "foot_app": "De app",
  "foot_help": "Help",
  "foot_lang": "Taal",
