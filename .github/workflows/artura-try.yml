@@ -39,7 +39,7 @@ jobs:
           onb() { N=$1; shift; raw $N -noSplash YES -onbName Max -onbStep "$@"; }
           BIG="-UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityL"
           new() { local P=$1; shift
-            onb ${P}_gift gift -onbPreviewOffer YES -onbGiftOpen YES "$@"; onb ${P}_notif trialNotif -onbPreviewOffer YES "$@"; onb ${P}_timeline trialTimeline -onbPreviewOffer YES "$@"
+            onb ${P}_gift gift -onbPreviewOffer YES -onbGiftOpen YES "$@"; onb ${P}_daily daily "$@"; onb ${P}_account account "$@"; onb ${P}_notif trialNotif -onbPreviewOffer YES "$@"; onb ${P}_timeline trialTimeline -onbPreviewOffer YES "$@"
             onb ${P}_trial trial -onbPreviewOffer YES "$@"; onb ${P}_notrial trial -onbPreviewOffer YES -onbNoTrial YES "$@"; onb ${P}_noplan trial -noPlans YES "$@"
             onb ${P}_exit trial -onbPreviewOffer YES -onbExitOffer YES "$@"
             one ${P}_plans -paywall plans "$@"; one ${P}_lessonwall -paywall lesson "$@"; one ${P}_quiz -openQuiz YES "$@"
@@ -154,11 +154,7 @@ jobs:
             go $1_lesson -a android.intent.action.VIEW -d artura://artwork/perle
             go $1_plans --es paywall plans; go $1_quizwall --es paywall quiz; go $1_session --es reviewSession YES; }
           adb shell am start -W -n $A/.app.MainActivity --ez noAnalytics true >/dev/null; sleep 40; shot first
-          adb shell wm size 1600x2560; adb shell wm density 320; sleep 5; pages tablet
-          adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es noSplash YES >/dev/null; sleep 11; shot tablet_hello
-          adb shell wm size 2076x2152; adb shell wm density 420; sleep 5; pages fold
-          adb shell wm size 2560x1600; adb shell wm density 320; sleep 5; pages side
-          adb shell wm size reset; adb shell wm density reset; sleep 5; pages phone
+          adb shell wm size reset; adb shell wm density reset; sleep 5
           # The reminder, as its alarm sends it, then a tap with the app closed.
           adb root; sleep 3; adb shell pm grant $A android.permission.POST_NOTIFICATIONS; adb shell am kill $A; adb shell input keyevent HOME; sleep 2
           adb shell am broadcast -n $A/.services.ReminderReceiver --es kind daily; sleep 6; adb shell cmd statusbar expand-notifications; sleep 3; shot reminder
@@ -172,14 +168,14 @@ jobs:
           if r: m=r[-1]; print((int(m[2])+int(m[4]))//2,(int(m[3])+int(m[5]))//2)
           P
           adb shell input tap $(cat tap); sleep 4; }
-          go profile2 --es appTab profile; for i in 1 2 3 4 5; do adb shell input swipe 500 1800 500 500 200; sleep 1; done; shot settings
+          go profile2 --es appTab profile; adb shell input swipe 500 1800 500 600 900; sleep 2; shot settings
           tapon '^[0-9]?[0-9]:[0-9][0-9]'; shot timepicker
           onb() { N=$1; shift; adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es noSplash YES --es onbName Max --es onbStep "$@" >/dev/null; sleep 11; shot $N; }
-          for W in phone "small 720x1280 320" "fold 2076x2152 420" "tablet 1600x2560 320"; do set -- $W; [ -n "$2" ] && { adb shell wm size $2; adb shell wm density $3; sleep 4; }
+          for W in "small 720x1280 320" "fold 2076x2152 420" "tablet 1600x2560 320"; do set -- $W; [ -n "$2" ] && { adb shell wm size $2; adb shell wm density $3; sleep 4; }
             onb onb_$1_gift gift --es onbPreviewOffer YES --es onbGiftOpen YES; onb onb_$1_notif trialNotif --es onbPreviewOffer YES; onb onb_$1_timeline trialTimeline --es onbPreviewOffer YES
             onb onb_$1_trial trial --es onbPreviewOffer YES; onb onb_$1_notrial trial --es onbPreviewOffer YES --es onbNoTrial YES; onb onb_$1_noplan trial
             onb onb_$1_exit trial --es onbPreviewOffer YES --es onbExitOffer YES; tapon '7-day pass'; shot onb_$1_bought
-            onb onb_$1_daily daily; onb onb_$1_account account; done
+            onb onb_$1_daily daily; onb onb_$1_plan plan; onb onb_$1_account account; done
           adb logcat -d | grep -A15 "FATAL EXCEPTION" | head -60
           S
           sed -i 's/^          //' look.sh; which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
@@ -205,3 +201,4 @@ jobs:
 # try 1798485510
 # try 1798487308
 # try 1798489856
+# try 1798490395

@@ -2186,22 +2186,109 @@ index 64d84240..30eeb36c 100644
  
              VStack(spacing: 10) {
 diff --git a/Artura/Onboarding/OnboardingIntro.swift b/Artura/Onboarding/OnboardingIntro.swift
-index 6d4faae4..99faabe2 100644
+index 6d4faae4..c1d78378 100644
 --- a/Artura/Onboarding/OnboardingIntro.swift
 +++ b/Artura/Onboarding/OnboardingIntro.swift
-@@ -121,11 +121,6 @@ struct DailyScreen: View {
-             .padding(.top, 26)
+@@ -100,47 +100,16 @@ struct LanguageScreen: View {
  
-             HStack(spacing: 12) {
+ struct DailyScreen: View {
+     let onNext: () -> Void
++    @State private var short = false
+ 
+     var body: some View {
+         VStack(spacing: 0) {
+-            FloatingWall()
+-                .enter()
+-
+-            VStack(spacing: 12) {
+-                Text(L("One masterpiece a day"))
+-                    .font(.figtree(34, .bold))
+-                    .foregroundStyle(Palette.ink)
+-                    .enter(2)
+-                Text(L("Get cultured without even noticing."))
+-                    .font(.figtree(17))
+-                    .foregroundStyle(Palette.muted)
+-                    .enter(3)
++            if short {
++                FitScroll { VStack(spacing: 0) { announcement }.padding(.bottom, 12) }
++            } else {
++                announcement
++                Spacer(minLength: 16)
+             }
+-            .multilineTextAlignment(.center)
+-            .padding(.horizontal, 24)
+-            .padding(.top, 26)
+-
+-            HStack(spacing: 12) {
 -                proof(value: SocialProof.learners, label: L("people already learning")) {
 -                    Image(systemName: "person.2.fill")
 -                        .font(.system(size: 14, weight: .semibold))
 -                        .foregroundStyle(Palette.blue)
 -                }
-                 proof(value: SocialProof.rating, label: L("average rating")) {
-                     HStack(spacing: 2) {
-                         ForEach(0..<5, id: \.self) { _ in
-@@ -185,20 +180,6 @@ struct PocketMuseumScreen: View {
+-                proof(value: SocialProof.rating, label: L("average rating")) {
+-                    HStack(spacing: 2) {
+-                        ForEach(0..<5, id: \.self) { _ in
+-                            Image(systemName: "star.fill")
+-                                .font(.system(size: 11))
+-                                .foregroundStyle(Palette.yellow)
+-                        }
+-                    }
+-                }
+-            }
+-            .padding(.horizontal, 24)
+-            .padding(.top, 24)
+-            .enter(5)
+-
+-            Spacer(minLength: 16)
+ 
+             Button(L("Continue")) { onNext() }
+                 .buttonStyle(.primary)
+@@ -149,9 +118,44 @@ struct DailyScreen: View {
+         .padding(.top, 8)
+         .padding(.bottom, 16)
+         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
++        .shortScreen($short)
+         .background(Palette.bg)
+     }
+ 
++    @ViewBuilder private var announcement: some View {
++        FloatingWall()
++            .enter()
++
++        VStack(spacing: 12) {
++            Text(L("One masterpiece a day"))
++                .font(.figtree(34, .bold))
++                .foregroundStyle(Palette.ink)
++                .enter(2)
++            Text(L("Get cultured without even noticing."))
++                .font(.figtree(17))
++                .foregroundStyle(Palette.muted)
++                .enter(3)
++        }
++        .multilineTextAlignment(.center)
++        .padding(.horizontal, 24)
++        .padding(.top, 26)
++
++        HStack(spacing: 12) {
++            proof(value: SocialProof.rating, label: L("average rating")) {
++                HStack(spacing: 2) {
++                    ForEach(0..<5, id: \.self) { _ in
++                        Image(systemName: "star.fill")
++                            .font(.system(size: 11))
++                            .foregroundStyle(Palette.yellow)
++                    }
++                }
++            }
++        }
++        .padding(.horizontal, 24)
++        .padding(.top, 24)
++        .enter(5)
++    }
++
+     private func proof<Mark: View>(value: String, label: String, @ViewBuilder mark: () -> Mark) -> some View {
+         VStack(spacing: 4) {
+             mark().frame(height: 16)
+@@ -185,20 +189,6 @@ struct PocketMuseumScreen: View {
      }
  }
  
@@ -2222,7 +2309,7 @@ index 6d4faae4..99faabe2 100644
  // MARK: Quotes: why Artura
  
  struct Quote: Identifiable {
-@@ -284,7 +265,7 @@ struct QuotesScreen: View {
+@@ -284,7 +274,7 @@ struct QuotesScreen: View {
          .padding(.horizontal, 24)
          .padding(.bottom, 16)
          .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
@@ -3161,7 +3248,7 @@ index 1e39ceff..ae61fd4e 100644
              }
              .padding(.horizontal, 18)
 diff --git a/Artura/Onboarding/OnboardingSetup.swift b/Artura/Onboarding/OnboardingSetup.swift
-index 085d3bf8..bfc77c1f 100644
+index 085d3bf8..f97952b6 100644
 --- a/Artura/Onboarding/OnboardingSetup.swift
 +++ b/Artura/Onboarding/OnboardingSetup.swift
 @@ -667,99 +667,6 @@ struct PlanScreen: View {
@@ -3264,14 +3351,79 @@ index 085d3bf8..bfc77c1f 100644
  // MARK: Account
  
  struct AccountScreen: View {
-@@ -777,6 +684,7 @@ struct AccountScreen: View {
+@@ -769,14 +676,16 @@ struct AccountScreen: View {
+     let onNext: () -> Void
+ 
+     @State private var message: String?
++    @State private var short = false
+ 
+     var body: some View {
+         VStack(spacing: 0) {
+             // Grainy illustration at the top, under a tilted arc.
+             ZStack(alignment: .top) {
                  ArtImage(name: "ill_galerie", anchor: UnitPoint(x: 0.5, y: 0.7))
-                     .frame(height: 320)
+-                    .frame(height: 320)
++                    .frame(height: short ? 190 : 320)
                      .clipShape(ArcHeaderShape())
 +                    .bleeds()
                      .ignoresSafeArea(edges: .top)
                  HStack {
                      Button(action: onBack) {
+@@ -795,22 +704,12 @@ struct AccountScreen: View {
+                 .padding(.top, 8)
+             }
+ 
+-            VStack(spacing: 8) {
+-                Text(L("Keep your streak and your collection"))
+-                    .font(.figtree(28, .semibold))
+-                    .foregroundStyle(Palette.ink)
+-                    .fixedSize(horizontal: false, vertical: true)
+-                Text(L("An account so you don't lose anything if you change phones."))
+-                    .font(.aBody)
+-                    .foregroundStyle(Palette.muted)
+-                    .fixedSize(horizontal: false, vertical: true)
++            if short {
++                FitScroll { introduction.padding(.top, 24) }.padding(.top, -24)
++            } else {
++                introduction
++                Spacer(minLength: 16)
+             }
+-            .multilineTextAlignment(.center)
+-            .padding(.horizontal, 24)
+-            .padding(.top, -24)
+-            .enter(1)
+-
+-            Spacer(minLength: 16)
+ 
+             VStack(spacing: 8) {
+                 if let message {
+@@ -842,8 +741,26 @@ struct AccountScreen: View {
+         }
+         .padding(.bottom, 16)
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
++        .shortScreen($short)
+         .background(Palette.bg)
+     }
++
++    private var introduction: some View {
++        VStack(spacing: 8) {
++            Text(L("Keep your streak and your collection"))
++                .font(.figtree(28, .semibold))
++                .foregroundStyle(Palette.ink)
++                .fixedSize(horizontal: false, vertical: true)
++            Text(L("An account so you don't lose anything if you change phones."))
++                .font(.aBody)
++                .foregroundStyle(Palette.muted)
++                .fixedSize(horizontal: false, vertical: true)
++        }
++        .multilineTextAlignment(.center)
++        .padding(.horizontal, 24)
++        .padding(.top, -24)
++        .enter(1)
++    }
+ }
+ 
+ // MARK: - Sign in with Apple / Google
 diff --git a/Artura/Resources/ar.lproj/Localizable.strings b/Artura/Resources/ar.lproj/Localizable.strings
 index 62c695ca..67ffc009 100644
 --- a/Artura/Resources/ar.lproj/Localizable.strings
@@ -8815,27 +8967,77 @@ index 3d5f7693..5ce2a295 100644
      /** True if the launch argument `<key> YES` is present (always false outside debug). */
      fun flag(key: String) = AppDebug.flag(key)
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
-index 4f901688..03ddb1ba 100644
+index 4f901688..4b6edd6a 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingIntro.kt
-@@ -1,5 +1,6 @@
+@@ -1,5 +1,9 @@
  package com.vikstudios.artura.onboarding
  
++import androidx.compose.foundation.layout.ColumnScope
++import com.vikstudios.artura.core.isShortScreen
++import com.vikstudios.artura.core.FitScroll
 +import com.vikstudios.artura.core.bleedingBackground
  import androidx.compose.animation.AnimatedVisibility
  import androidx.compose.animation.core.RepeatMode
  import androidx.compose.animation.core.animateFloat
-@@ -237,9 +238,6 @@ fun DailyScreen(onNext: () -> Unit) {
-             Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp).enter(5.0),
-             horizontalArrangement = Arrangement.spacedBy(12.dp),
-         ) {
+@@ -222,31 +226,35 @@ private fun nameInCurrentLanguage(code: String, selection: String): String? {
+ @Composable
+ fun DailyScreen(onNext: () -> Unit) {
+     Column(Modifier.fillMaxSize().background(Palette.bg).padding(top = 8.dp, bottom = 16.dp)) {
+-        FloatingWall(Modifier.enter())
+-        Column(
+-            Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 26.dp),
+-            horizontalAlignment = Alignment.CenterHorizontally,
+-            verticalArrangement = Arrangement.spacedBy(12.dp),
+-        ) {
+-            Text(L("One masterpiece a day"), style = figtree(34, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center,
+-                modifier = Modifier.enter(2.0))
+-            Text(L("Get cultured without even noticing."), style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center,
+-                modifier = Modifier.enter(3.0))
+-        }
+-        Row(
+-            Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp).enter(5.0),
+-            horizontalArrangement = Arrangement.spacedBy(12.dp),
+-        ) {
 -            Proof(SocialProof.learners, L("people already learning"), Modifier.weight(1f)) {
 -                Icon(Icons.Rounded.People, null, tint = Palette.blue, modifier = Modifier.size(18.dp))
--            }
-             Proof(SocialProof.rating, L("average rating"), Modifier.weight(1f)) {
-                 Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                     repeat(5) { Icon(Icons.Rounded.Star, null, tint = Palette.yellow, modifier = Modifier.size(13.dp)) }
-@@ -276,19 +274,6 @@ fun PocketMuseumScreen(onNext: () -> Unit) {
++        val announcement: @Composable ColumnScope.() -> Unit = {
++            FloatingWall(Modifier.enter())
++            Column(
++                Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 26.dp),
++                horizontalAlignment = Alignment.CenterHorizontally,
++                verticalArrangement = Arrangement.spacedBy(12.dp),
++            ) {
++                Text(L("One masterpiece a day"), style = figtree(34, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center,
++                    modifier = Modifier.enter(2.0))
++                Text(L("Get cultured without even noticing."), style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center,
++                    modifier = Modifier.enter(3.0))
+             }
+-            Proof(SocialProof.rating, L("average rating"), Modifier.weight(1f)) {
+-                Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+-                    repeat(5) { Icon(Icons.Rounded.Star, null, tint = Palette.yellow, modifier = Modifier.size(13.dp)) }
++            Row(
++                Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 24.dp).enter(5.0),
++                horizontalArrangement = Arrangement.spacedBy(12.dp),
++            ) {
++                Proof(SocialProof.rating, L("average rating"), Modifier.weight(1f)) {
++                    Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
++                        repeat(5) { Icon(Icons.Rounded.Star, null, tint = Palette.yellow, modifier = Modifier.size(13.dp)) }
++                    }
+                 }
+             }
+         }
+-        Spacer(Modifier.weight(1f).heightIn(min = 16.dp))
++        if (isShortScreen()) FitScroll(content = announcement)
++        else {
++            announcement()
++            Spacer(Modifier.weight(1f))
++        }
++        Spacer(Modifier.height(16.dp))
+         Box(Modifier.padding(horizontal = 24.dp)) { com.vikstudios.artura.core.PillButton(L("Continue")) { onNext() } }
+     }
+ }
+@@ -276,19 +284,6 @@ fun PocketMuseumScreen(onNext: () -> Unit) {
      )
  }
  
@@ -8855,7 +9057,7 @@ index 4f901688..03ddb1ba 100644
  // MARK: Quotes: why Artura
  
  data class Quote(val image: String, val text: String, val author: String, val role: String) {
-@@ -319,7 +304,7 @@ fun QuotesScreen(onBack: () -> Unit, onNext: () -> Unit) {
+@@ -319,7 +314,7 @@ fun QuotesScreen(onBack: () -> Unit, onNext: () -> Unit) {
          }
      }
  
@@ -9555,18 +9757,20 @@ index 77bcf3e3..93f020b0 100644
      }
  }
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
-index 4f9f7a7b..6a54734d 100644
+index 4f9f7a7b..ac44ab8a 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingSetup.kt
-@@ -1,5 +1,7 @@
+@@ -1,5 +1,9 @@
  package com.vikstudios.artura.onboarding
  
++import com.vikstudios.artura.core.isShortScreen
++import com.vikstudios.artura.core.FitScroll
 +import com.vikstudios.artura.core.findActivity
 +import com.vikstudios.artura.core.bleeds
  import android.Manifest
  import android.app.Activity
  import android.content.ContextWrapper
-@@ -405,9 +407,7 @@ fun MadeByScreen(onNext: () -> Unit) {
+@@ -405,9 +409,7 @@ fun MadeByScreen(onNext: () -> Unit) {
      LaunchedEffect(Unit) {
          if (ratingAsked) return@LaunchedEffect
          delay(500)
@@ -9577,7 +9781,7 @@ index 4f9f7a7b..6a54734d 100644
          ratingAsked = true
          Analytics.track("rating_prompt", mapOf("from" to "onboarding"))
          val manager = ReviewManagerFactory.create(activity)
-@@ -651,97 +651,6 @@ private fun Recap(label: String, value: String) {
+@@ -651,97 +653,6 @@ private fun Recap(label: String, value: String) {
      }
  }
  
@@ -9675,16 +9879,45 @@ index 4f9f7a7b..6a54734d 100644
  // MARK: Account
  
  @Composable
-@@ -751,7 +660,7 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false
+@@ -750,8 +661,8 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false
+ 
      Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding().padding(bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
          // Grainy illustration at the top, under a tilted arc.
-         Box(Modifier.fillMaxWidth().height(320.dp)) {
+-        Box(Modifier.fillMaxWidth().height(320.dp)) {
 -            ArtImage("ill_galerie", Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.7f))
++        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 190.dp else 320.dp)) {
 +            ArtImage("ill_galerie", Modifier.bleeds().fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.7f))
              Box(
                  Modifier.statusBarsPadding().padding(start = 16.dp, top = 8.dp).size(44.dp)
                      .semantics { contentDescription = L("Back") }
-@@ -814,9 +723,7 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () ->
+@@ -762,17 +673,17 @@ fun AccountScreen(onBack: () -> Unit, onNext: () -> Unit, login: Boolean = false
+             }
+         }
+ 
+-        Column(
+-            Modifier.padding(horizontal = 24.dp).offset(y = (-24).dp).enter(1.0),
+-            horizontalAlignment = Alignment.CenterHorizontally,
+-            verticalArrangement = Arrangement.spacedBy(8.dp),
+-        ) {
+-            Text(L("Keep your streak and your collection"), style = figtree(28, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)
+-            Text(L("An account so you don't lose anything if you change phones."), style = AType.body, color = Palette.muted, textAlign = TextAlign.Center)
++        FitScroll(horizontalAlignment = Alignment.CenterHorizontally, lift = 24.dp) {
++            Column(
++                Modifier.padding(horizontal = 24.dp).enter(1.0),
++                horizontalAlignment = Alignment.CenterHorizontally,
++                verticalArrangement = Arrangement.spacedBy(8.dp),
++            ) {
++                Text(L("Keep your streak and your collection"), style = figtree(28, FontWeight.SemiBold), color = Palette.ink, textAlign = TextAlign.Center)
++                Text(L("An account so you don't lose anything if you change phones."), style = AType.body, color = Palette.muted, textAlign = TextAlign.Center)
++            }
+         }
+ 
+-        Spacer(Modifier.weight(1f).heightIn(min = 16.dp))
+-
+         Column(
+             Modifier.padding(horizontal = 24.dp).enter(3.0),
+             horizontalAlignment = Alignment.CenterHorizontally,
+@@ -814,9 +725,7 @@ fun SignInButtons(message: String?, onMessage: (String?) -> Unit, onDone: () ->
          }
          // In the profile, the buttons are in a bottom sheet: its context only wraps the Activity, and a plain
          // cast made the Google button do nothing there. Unwrapped as in MadeByScreen.
@@ -10324,14 +10557,18 @@ index ad13f713..c7206624 100644
      @Test fun giftBoxes() = capture("onb_giftbox") {
 diff --git a/android/app/src/test/java/com/vikstudios/artura/ProTest.kt b/android/app/src/test/java/com/vikstudios/artura/ProTest.kt
 new file mode 100644
-index 00000000..0d2c0efa
+index 00000000..b9c82077
 --- /dev/null
 +++ b/android/app/src/test/java/com/vikstudios/artura/ProTest.kt
-@@ -0,0 +1,60 @@
+@@ -0,0 +1,73 @@
 +package com.vikstudios.artura
 +
++import android.app.Activity
++import android.content.ContextWrapper
++import android.view.ContextThemeWrapper
 +import com.android.billingclient.api.BillingClient.BillingResponseCode
 +import com.android.billingclient.api.Purchase
++import com.vikstudios.artura.core.findActivity
 +import com.vikstudios.artura.data.Profile
 +import com.vikstudios.artura.data.mergeProgress
 +import com.vikstudios.artura.services.ProStore
@@ -10339,8 +10576,10 @@ index 00000000..0d2c0efa
 +import kotlinx.coroutines.runBlocking
 +import org.junit.Assert.assertEquals
 +import org.junit.Assert.assertNull
++import org.junit.Assert.assertSame
 +import org.junit.Test
 +import org.junit.runner.RunWith
++import org.robolectric.Robolectric
 +import org.robolectric.RobolectricTestRunner
 +import java.io.IOException
 +
@@ -10363,6 +10602,13 @@ index 00000000..0d2c0efa
 +        assertEquals(0, TrialOffer.of(plan(null), allowNoTrial = true)?.trialDays)
 +        assertEquals(3, TrialOffer.of(plan(3))?.trialDays)
 +        assertNull(TrialOffer.of(null, allowNoTrial = true))
++    }
++
++    /** In a sheet or a dialog, the context wraps the Activity: the buy button did nothing. */
++    @Test fun theActivityIsFoundBehindItsWrappers() {
++        val activity = Robolectric.buildActivity(Activity::class.java).get()
++        assertSame(activity, ContextWrapper(ContextThemeWrapper(activity, 0)).findActivity())
++        assertNull(activity.applicationContext.findActivity())
 +    }
 +
 +    private val saved = Profile(onboarded = true, completedLessons = listOf("perle"))
@@ -10494,10 +10740,10 @@ index 00000000..6fd46f41
 +}
 diff --git a/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt b/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt
 new file mode 100644
-index 00000000..8759bc43
+index 00000000..c4ec476d
 --- /dev/null
 +++ b/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt
-@@ -0,0 +1,128 @@
+@@ -0,0 +1,132 @@
 +package com.vikstudios.artura
 +
 +import androidx.compose.material3.LocalTextStyle
@@ -10528,6 +10774,8 @@ index 00000000..8759bc43
 +import com.vikstudios.artura.games.GameKind
 +import com.vikstudios.artura.learn.LessonPaywall
 +import com.vikstudios.artura.learn.QuizView
++import com.vikstudios.artura.onboarding.AccountScreen
++import com.vikstudios.artura.onboarding.DailyScreen
 +import com.vikstudios.artura.onboarding.ExitOfferSheet
 +import com.vikstudios.artura.onboarding.PaywallScreen
 +import com.vikstudios.artura.onboarding.GiftScreen
@@ -10606,6 +10854,8 @@ index 00000000..8759bc43
 +    @Test fun exit() = capture("exit", sees = listOf("Get my 7-day pass", "No thanks")) {
 +        ExitOfferSheet(AppGraph.pro, TrialOffer.of(AppGraph.pro.yearlyExtended)!!, 3, "$29.99", 40, "Max", {}, {})
 +    }
++    @Test fun daily() = capture("daily", sees = listOf("Continue")) { DailyScreen {} }
++    @Test fun account() = capture("account", sees = listOf("Continue without an account")) { AccountScreen({}, {}) }
 +    @Test fun gift() = capture("gift", sees = listOf("Open my surprise")) { GiftScreen(TrialOffer.of(AppGraph.pro.yearly)!!) {} }
 +    @Test fun giftOpen() = capture("giftopen", tap = listOf("Open my surprise"), sees = listOf("Claim my gift")) { GiftScreen(TrialOffer.of(AppGraph.pro.yearly)!!) {} }
 +    @Test fun notif() = capture("notif", sees = listOf("Continue")) { TrialNotifScreen(TrialOffer.of(AppGraph.pro.yearly)!!, false, {}) {} }
