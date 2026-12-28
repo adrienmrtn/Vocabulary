@@ -39,51 +39,113 @@ struct FeedCard<Cover: View, Extra: View>: View {
 
     var body: some View {
         GeometryReader { proxy in
-            VStack(alignment: .leading, spacing: 0) {
-                // Half the page; it gives way to a long text down to a third.
-                Color.clear
-                    .overlay { cover() }
-                    // A light veil under the status bar: the time reads on a dark picture.
-                    .overlay(alignment: .top) {
-                        LinearGradient(colors: [Color.white.opacity(0.6), Color.white.opacity(0)],
-                                       startPoint: .top, endPoint: .bottom)
-                            .frame(height: 76)
-                    }
-                    .clipped()
-                    .clipShape(ArcBottom())
-                    .accessibilityHidden(true)
-                    .overlay(alignment: .bottomTrailing) {
-                        rail
-                            .padding(.trailing, 16)
-                            .padding(.bottom, 26)
-                    }
-                    .frame(width: proxy.size.width)
-                    .frame(minHeight: proxy.size.height * 0.34, maxHeight: proxy.size.height * 0.5)
-                texts
-                    .contentShape(Rectangle())
-                    .onTapGesture {
-                        Haptics.tap()
-                        open("card")
-                    }
-                    .padding(.horizontal, 24)
-                    .padding(.top, 2)
-                    .layoutPriority(1)
-                Spacer(minLength: 8)
-                    .layoutPriority(-1)
-                button
-                    .padding(.horizontal, 24)
-                    .layoutPriority(1)
-                ScrollHint(text: hint ? tr("Swipe up for more words") : nil)
-                    .padding(.top, 10)
-                    // The tab bar sits below.
-                    .padding(.bottom, bottomRoom)
-                    .layoutPriority(1)
+            if proxy.size.width > 700, proxy.size.width > proxy.size.height {
+                sideBySide(proxy.size)
+            } else {
+                stacked(proxy.size)
             }
-            .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
         }
         .foregroundStyle(theme.text)
         .background(theme.ground)
         .environment(\.layoutDirection, Translations.language.isRightToLeft ? .rightToLeft : .leftToRight)
+    }
+
+    /// The picture above the words. On a wide page, the words keep to a column.
+    private func stacked(_ size: CGSize) -> some View {
+        VStack(spacing: 0) {
+            // Half the page; it gives way to a long text down to a third.
+            picture
+                .clipShape(ArcBottom())
+                .overlay(alignment: .bottomTrailing) {
+                    railFitting
+                        .padding(.trailing, 16 + WindowRoom.trailing)
+                        .padding(.bottom, 26)
+                }
+                .frame(width: size.width)
+                .frame(minHeight: size.height * 0.34, maxHeight: size.height * 0.5)
+            tappableTexts
+                .padding(.top, 2)
+                .layoutPriority(1)
+            Spacer(minLength: 8)
+                .layoutPriority(-1)
+            foot
+                .layoutPriority(1)
+        }
+        .frame(width: size.width, height: size.height, alignment: .top)
+    }
+
+    /// An iPad on its side, an iPhone unfolded: the picture takes one half of
+    /// the page from top to bottom, the words the other.
+    private func sideBySide(_ size: CGSize) -> some View {
+        HStack(spacing: 0) {
+            picture
+                .overlay(alignment: .bottomTrailing) {
+                    railFitting
+                        .padding(.trailing, 16)
+                        .padding(.bottom, bottomRoom + 6)
+                }
+                .frame(width: size.width * 0.46, height: size.height)
+            VStack(spacing: 0) {
+                // The buttons at the top of the page stay clear of the words.
+                Spacer(minLength: topRoom)
+                tappableTexts
+                    .layoutPriority(1)
+                Spacer(minLength: 16)
+                foot
+            }
+            .padding(.trailing, WindowRoom.trailing)
+            .frame(maxWidth: .infinity)
+        }
+        .frame(width: size.width, height: size.height)
+    }
+
+    private var picture: some View {
+        Color.clear
+            .overlay { cover() }
+            // A light veil under the status bar: the time reads on a dark picture.
+            .overlay(alignment: .top) {
+                LinearGradient(colors: [Color.white.opacity(0.6), Color.white.opacity(0)],
+                               startPoint: .top, endPoint: .bottom)
+                    .frame(height: 76)
+            }
+            .clipped()
+            .accessibilityHidden(true)
+    }
+
+    private var tappableTexts: some View {
+        texts
+            .contentShape(Rectangle())
+            .onTapGesture {
+                Haptics.tap()
+                open("card")
+            }
+            .padding(.horizontal, 24)
+            .frame(maxWidth: 640)
+    }
+
+    private var foot: some View {
+        VStack(spacing: 0) {
+            button
+                .padding(.horizontal, 24)
+                .frame(maxWidth: 640)
+            ScrollHint(text: hint ? tr("Swipe up for more words") : nil)
+                .padding(.top, 10)
+                // The tab bar sits below.
+                .padding(.bottom, bottomRoom)
+        }
+    }
+
+    /// The status bar and the row of buttons laid over the top of the feed.
+    private var topRoom: CGFloat { WindowRoom.insets.top + 60 }
+
+    /// One under the other, or in a row where a short picture would push the
+    /// first under the buttons of the top of the page.
+    private var railFitting: some View {
+        ViewThatFits(in: .vertical) {
+            VStack(spacing: 12) { railButtons }
+            HStack(spacing: 12) { railButtons }
+        }
+        .padding(.top, topRoom)
     }
 
     private var texts: some View {
@@ -148,8 +210,9 @@ struct FeedCard<Cover: View, Extra: View>: View {
     }
 
     /// Like, save and share, on the trailing side as on a video feed.
-    private var rail: some View {
-        VStack(spacing: 12) {
+    @ViewBuilder
+    private var railButtons: some View {
+        Group {
             Button(action: like) {
                 disc(liked ? "heart.fill" : "heart", tint: liked ? .accentPink : .ink)
                     .scaleEffect(liked ? 1.08 : 1)

@@ -2,6 +2,7 @@ package com.vikstudios.bovary.notify
 
 import com.vikstudios.bovary.data.Catalog
 import com.vikstudios.bovary.data.FeedFilter
+import com.vikstudios.bovary.data.LessonCatalog
 import com.vikstudios.bovary.data.Topic
 import com.vikstudios.bovary.data.UserStore
 import com.vikstudios.bovary.data.Word
@@ -20,8 +21,10 @@ object WordPool {
     fun current(): List<Word> {
         val state = UserStore.state
         val answers = state.onboarding[FeedFilter.TOPICS_ANSWER].orEmpty()
+        // Words with an illustrated lesson, which a tap on the notification opens.
+        val told = Catalog.all.filter { LessonCatalog.word(it.text) != null }
         return choose(
-            Catalog.all,
+            if (told.size >= 2 * ENOUGH) told else Catalog.all,
             level = WordDifficulty.level,
             topics = Topic.all.filter { it.name in answers }.map { it.slug }.toSet(),
             seen = state.history.map { it.lemma }.toSet(),

@@ -16,6 +16,7 @@ import com.vikstudios.bovary.R
 import com.vikstudios.bovary.billing.TrialNotice
 import com.vikstudios.bovary.data.Prefs
 import com.vikstudios.bovary.data.Settings
+import com.vikstudios.bovary.data.Translations
 import com.vikstudios.bovary.data.tr
 import java.time.ZoneId
 
@@ -50,6 +51,8 @@ object Notifications {
     /** On the intent a notification opens: which notification ("word-3", "trial") and its word, for the analytics. */
     const val EXTRA_NOTIFICATION = "notification"
     const val EXTRA_LEMMA = "lemma"
+    /** The language its word was shown in. */
+    const val EXTRA_LANGUAGE = "language"
 
     /** Set once the system has asked the member (Android 13 and later): it is never asked again from the app. */
     private const val ASKED_KEY = "notificationsAsked"
@@ -170,7 +173,7 @@ object Notifications {
             Intent(context, MainActivity::class.java)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
                 .putExtra(EXTRA_NOTIFICATION, id)
-                .apply { if (lemma != null) putExtra(EXTRA_LEMMA, lemma) },
+                .apply { if (lemma != null) putExtra(EXTRA_LEMMA, lemma).putExtra(EXTRA_LANGUAGE, Translations.language.code) },
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
 
     @android.annotation.SuppressLint("MissingPermission")

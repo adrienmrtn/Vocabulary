@@ -190,6 +190,7 @@ struct GlossaryCard: View {
         }
         .scrollIndicators(.hidden)
         .background(Color.white.ignoresSafeArea())
+        .wideMargins()
         .presentationDetents(picture == nil && entry.map == nil ? [.height(300), .large] : [.fraction(0.72), .large])
         .presentationDragIndicator(.visible)
         .presentationCornerRadius(28)

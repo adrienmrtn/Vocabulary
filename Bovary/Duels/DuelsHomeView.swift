@@ -74,6 +74,7 @@ struct DuelsHomeView: View {
                 }
             }
             .background(DS.canvas.ignoresSafeArea())
+            .wideMargins()
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(isPresented: $showLeagues) {
                 if let home = service.home {
@@ -115,6 +116,7 @@ struct DuelsHomeView: View {
         .fullScreenCover(isPresented: $showFlow) {
             DuelFlowView(handle: handle, avatarId: Avatars.mine, service: service)
                 .bovaryColorScheme()
+                .wideMargins()
         }
         .fullScreenCover(item: $reviewed) { match in
             DuelReviewView(
@@ -127,6 +129,7 @@ struct DuelsHomeView: View {
                 onClose: { reviewed = nil }
             )
             .bovaryColorScheme()
+            .wideMargins()
         }
         // bovary-app.com/friend/<handle> opened from outside: the request, ready to send.
         .sheet(item: $links.pending) { target in

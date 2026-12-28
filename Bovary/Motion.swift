@@ -144,6 +144,7 @@ struct ScreenHeader<Trailing: View>: View {
     /// A small line above the title, already translated: today's date by default.
     var eyebrow: String? = ScreenHeader.today
     @ViewBuilder let trailing: () -> Trailing
+    @Environment(\.wideEdges) private var edges
 
     /// Today, in the app's language: "Monday 7 December".
     static var today: String {
@@ -172,7 +173,11 @@ struct ScreenHeader<Trailing: View>: View {
         .padding(.top, 14)
         .padding(.bottom, 62)
         .frame(maxWidth: .infinity)
-        .background(SkyBackdrop())
+        .background {
+            SkyBackdrop()
+                .padding(.leading, -edges.leading)
+                .padding(.trailing, -edges.trailing)
+        }
         // The sky runs to the edges of the screen, whatever margins the page has.
         .padding(.horizontal, -ScreenHeader.side)
         .padding(.bottom, -8)
@@ -237,6 +242,7 @@ extension View {
                     .frame(height: 0)
                     .background(Color.skyBlue)
             }
+            .wideMargins(720)
     }
 }
 

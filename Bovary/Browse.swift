@@ -461,6 +461,7 @@ struct RateScreen: View {
             .padding(.bottom, 32)
         }
         .background(Color.cream)
+        .wideMargins()
         .tabBarClearance()
         .navigationTitle(tr("Rate Bovary"))
         .navigationBarTitleDisplayMode(.inline)

@@ -480,7 +480,7 @@ struct DailyPage: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
         }
-        .background(alignment: .topLeading) { NotebookPaper().ignoresSafeArea(edges: .bottom) }
+        .background(alignment: .topLeading) { NotebookPaper().ignoresSafeArea(edges: [.bottom, .horizontal]) }
     }
 
     private func advance() {

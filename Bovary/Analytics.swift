@@ -582,6 +582,11 @@ final class NotificationTracker: NSObject, UNUserNotificationCenterDelegate {
                 "lemma": request.content.userInfo["lemma"] as? String,
                 "action": response.actionIdentifier == UNNotificationDefaultActionIdentifier ? "open" : "dismiss"
             ])
+            // The lesson of the word that was shown.
+            if response.actionIdentifier == UNNotificationDefaultActionIdentifier,
+               let lemma = request.content.userInfo["lemma"] as? String {
+                WordLink.shared.open(lemma, language: request.content.userInfo["language"] as? String)
+            }
         }
         completionHandler()
     }

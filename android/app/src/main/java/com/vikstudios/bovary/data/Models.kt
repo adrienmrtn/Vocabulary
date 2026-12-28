@@ -61,7 +61,7 @@ object WordPicker {
         if (count == 0) return emptyList()
         var step = 37
         while (gcd(step, count) != 1) step++
-        val start = ((day * 20) % count).toInt()
+        val start = ((day * dayStep(count)) % count).toInt()
         return (0 until minOf(size, count)).map { all[((start + it.toLong() * step) % count).toInt()] }
     }
 
@@ -75,9 +75,16 @@ object WordPicker {
         return (0 until count).map { all[((start + it.toLong() * step) % count).toInt()] }
     }
 
+    /** Twenty words further each day, or the next step that goes through the whole list before a word comes back. */
+    fun dayStep(count: Int): Int {
+        var step = 20
+        while (gcd(step, count) != 1) step++
+        return step
+    }
+
     /** The first word of the day's feed: the widget's word. */
     fun <T> wordOfTheDay(all: List<T>, day: Long): T? =
-        if (all.isEmpty()) null else all[((day * 20) % all.size).toInt()]
+        if (all.isEmpty()) null else all[((day * dayStep(all.size)) % all.size).toInt()]
 
     /** Up to twenty words a day among those a filter matches, one after the other. */
     fun <T> window(pool: List<T>, day: Long, size: Int = 20): List<T> {
@@ -154,10 +161,11 @@ object Catalog {
     /**
      * The word of the day: one word for everyone, the same all day, which
      * changes at local midnight. Picked in the bundled list and not in a
-     * downloaded catalogue, whose length may differ. As on iOS.
+     * downloaded catalogue, whose length may differ, and among the words that
+     * have an illustrated lesson. As on iOS.
      */
     fun wordOfTheDay(day: Long = Days.todayOrdinal()): Word =
-        WordPicker.wordOfTheDay(bundledLemmas, day)?.let { word(it) } ?: WordPicker.wordOfTheDay(all, day) ?: fallback
+        WordPicker.wordOfTheDay(bundledLemmas.filter { LessonCatalog.word(it) != null }.ifEmpty { bundledLemmas }, day)?.let { word(it) } ?: WordPicker.wordOfTheDay(all, day) ?: fallback
 
     fun isWordOfTheDay(lemma: String): Boolean = wordOfTheDay().text == lemma
 

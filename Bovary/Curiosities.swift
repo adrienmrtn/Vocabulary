@@ -242,6 +242,7 @@ struct CuriosityAnswerView: View {
             }
         }
         .background(Color.cream.ignoresSafeArea())
+        .wideMargins()
         .foregroundStyle(Color.ink)
         .onAppear {
             opened = Date()

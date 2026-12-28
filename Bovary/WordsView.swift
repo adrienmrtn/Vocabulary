@@ -733,7 +733,7 @@ struct FeedFilter: Identifiable, Hashable {
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
         var step = 37
         while gcd(step, pool.count) != 1 { step += 1 }
-        let start = (day * 20) % pool.count
+        let start = (day * Catalog.dayStep(through: pool.count)) % pool.count
         let dealt = (0..<pool.count).map { pool[(start + $0 * step) % pool.count] }
         let seen = Set(store.state.history.map(\.lemma))
         func rank(_ word: Word) -> Int {
@@ -797,7 +797,7 @@ struct FeedFilter: Identifiable, Hashable {
         }
         guard !pool.isEmpty else { return [] }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        let start = (day * 20) % pool.count
+        let start = (day * Catalog.dayStep(through: pool.count)) % pool.count
         return (0..<min(20, pool.count)).map { pool[(start + $0) % pool.count] }
     }
 }
@@ -885,6 +885,7 @@ struct FeedSheet: View {
                 .padding(.bottom, 24)
             }
             .background(Color.cream)
+            .wideMargins()
             .navigationTitle(tr("Your feed"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -1117,6 +1118,7 @@ struct WordDetailView: View {
             .padding(.bottom, 28)
         }
         .background(Color.white)
+        .wideMargins()
         .trackScreen("word_detail")
     }
 
