@@ -38,9 +38,9 @@ jobs:
             one $1_lesson -openArtwork perle; one $1_plans -paywall plans; one $1_quizwall -paywall quiz; one $1_session -reviewSession YES; raw $1_hello -noSplash YES; }
           onb() { N=$1; shift; raw $N -noSplash YES -onbName Max -onbStep "$@"; }
           BIG="-UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityL"
-          new() { P=$1; shift
+          new() { local P=$1; shift
             onb ${P}_gift gift -onbPreviewOffer YES -onbGiftOpen YES "$@"; onb ${P}_notif trialNotif -onbPreviewOffer YES "$@"; onb ${P}_timeline trialTimeline -onbPreviewOffer YES "$@"
-            onb ${P}_trial trial -onbPreviewOffer YES "$@"; onb ${P}_notrial trial -onbPreviewOffer YES -onbNoTrial YES "$@"; onb ${P}_noplan trial "$@"
+            onb ${P}_trial trial -onbPreviewOffer YES "$@"; onb ${P}_notrial trial -onbPreviewOffer YES -onbNoTrial YES "$@"; onb ${P}_noplan trial -noPlans YES "$@"
             onb ${P}_exit trial -onbPreviewOffer YES -onbExitOffer YES "$@"
             one ${P}_plans -paywall plans "$@"; one ${P}_lessonwall -paywall lesson "$@"; one ${P}_quiz -openQuiz YES "$@"
             for G in zoom chronology palette trueFalse training; do one ${P}_$G -appTab games -openGame $G "$@"; done; }
@@ -204,3 +204,4 @@ jobs:
 # try 1798485124
 # try 1798485510
 # try 1798487308
+# try 1798489856

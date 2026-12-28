@@ -315,7 +315,7 @@ index 00000000..e118ec42
 +}
 diff --git a/Artura/Core/WideLayout.swift b/Artura/Core/WideLayout.swift
 new file mode 100644
-index 00000000..b954f7b5
+index 00000000..42d0e99e
 --- /dev/null
 +++ b/Artura/Core/WideLayout.swift
 @@ -0,0 +1,141 @@
@@ -406,7 +406,7 @@ index 00000000..b954f7b5
 +
 +    func body(content: Content) -> some View {
 +        // Wider than its place, without making the column wider.
-+        content.frame(width: width).frame(maxWidth: .infinity)
++        content.frame(width: width).frame(minWidth: 0, maxWidth: .infinity)
 +    }
 +}
 +
@@ -2065,7 +2065,7 @@ index 3c6368e0..8fa40587 100644
              if PromoCenter.isTestBuild {
                  Text("Tests").font(.aHeading).foregroundStyle(Palette.ink).padding(.top, 4)
 diff --git a/Artura/Onboarding/OnboardingFlow.swift b/Artura/Onboarding/OnboardingFlow.swift
-index 64d84240..c4134aae 100644
+index 64d84240..30eeb36c 100644
 --- a/Artura/Onboarding/OnboardingFlow.swift
 +++ b/Artura/Onboarding/OnboardingFlow.swift
 @@ -2,7 +2,7 @@ import SwiftUI
@@ -2095,7 +2095,7 @@ index 64d84240..c4134aae 100644
 +    /// price alone). Nil until the App Store has answered: the paywall loads it, or says that it is unavailable.
      private var offer: TrialOffer? {
 -        TrialOffer(pro.yearly) ?? TrialOffer(previewDays: 3)
-+        pro.offer(pro.yearly, allowNoTrial: true) ?? OnboardingDebug.previewOffer(days: 3)
++        OnboardingDebug.previewOffer(days: 3) ?? pro.offer(pro.yearly, allowNoTrial: true)
 +    }
 +
 +    /// The gift, the reminder and the timeline tell a free trial: only when there is one.
@@ -2108,7 +2108,7 @@ index 64d84240..c4134aae 100644
      private var extendedOffer: TrialOffer? {
          guard pro.plans.exit != nil else { return nil }
 -        return TrialOffer(pro.yearlyExtended, allowNoTrial: true) ?? TrialOffer(previewDays: 7, gift: true)
-+        return pro.offer(pro.yearlyExtended, allowNoTrial: true) ?? OnboardingDebug.previewOffer(days: 7, gift: true)
++        return OnboardingDebug.previewOffer(days: 7, gift: true) ?? pro.offer(pro.yearlyExtended, allowNoTrial: true)
      }
  
      // MARK: Navigation
@@ -2257,7 +2257,7 @@ index 40fb48cb..600318ed 100644
  
  // MARK: - The character: the Mona Lisa
 diff --git a/Artura/Onboarding/OnboardingPaywall.swift b/Artura/Onboarding/OnboardingPaywall.swift
-index 1e39ceff..ca55880b 100644
+index 1e39ceff..ae61fd4e 100644
 --- a/Artura/Onboarding/OnboardingPaywall.swift
 +++ b/Artura/Onboarding/OnboardingPaywall.swift
 @@ -5,10 +5,33 @@ import StoreKit
@@ -2298,7 +2298,355 @@ index 1e39ceff..ca55880b 100644
  }
  
  private func dayCountWord(_ days: Int) -> String {
-@@ -605,7 +628,8 @@ struct TrialTimelineScreen: View {
+@@ -150,61 +173,30 @@ struct GiftScreen: View {
+     let onNext: () -> Void
+ 
+     @State private var opened = OnboardingDebug.flag("onbGiftOpen")
++    @State private var short = false
+     @State private var wobble = false
+     @State private var twinkle = false
+ 
+     var body: some View {
+         ZStack {
+             RaysBackground()
++                .bleeds()
+                 .opacity(opened ? 1 : 0)
+ 
+             VStack(spacing: 0) {
+-                Group {
+-                    if opened {
+-                        VStack(spacing: 12) {
+-                            Text(L("Before you start, all of Artura is on us."))
+-                                .font(.figtree(32, .bold))
+-                                .foregroundStyle(Palette.ink)
+-                                .fixedSize(horizontal: false, vertical: true)
+-                            Text(L("%@ days, everything unlocked. You'll see, it changes everything.", dayCountWord(offer.trialDays)))
+-                                .font(.figtree(17))
+-                                .foregroundStyle(Palette.muted)
+-                                .fixedSize(horizontal: false, vertical: true)
+-                        }
+-                        .multilineTextAlignment(.center)
+-                        .padding(.top, 36)
+-                        .transition(.opacity.combined(with: .offset(y: 14)))
+-                    } else {
+-                        MascotBubble(mascotSize: 118) {
+-                            VStack(spacing: 6) {
+-                                Text(L("And the best for last…"))
+-                                    .font(.aTitleSmall)
+-                                    .foregroundStyle(Palette.ink)
+-                                Text(L("I have a surprise for you."))
+-                                    .font(.figtree(17))
+-                                    .foregroundStyle(Palette.muted)
+-                            }
++                if short {
++                    FitScroll(alignment: .center) {
++                        VStack(spacing: 0) {
++                            head
++                            box
+                         }
+-                        .padding(.top, 8)
+-                        .transition(.opacity.combined(with: .offset(y: -14)))
+                     }
++                } else {
++                    head
++                    Spacer(minLength: 20)
++                    box
++                    Spacer(minLength: 20)
+                 }
+-                .enter()
+-
+-                Spacer(minLength: 20)
+-
+-                ZStack {
+-                    GiftBox(opened: opened)
+-                        .rotationEffect(.degrees(opened ? 0 : (wobble ? 2.2 : -2.2)), anchor: .bottom)
+-                    sparkle(size: 22, x: -112, y: -70, delay: 0.25)
+-                    sparkle(size: 16, x: 104, y: -96, delay: 0.4)
+-                    sparkle(size: 14, x: 118, y: 6, delay: 0.55)
+-                    sparkle(size: 12, x: -96, y: 30, delay: 0.7)
+-                }
+-                .padding(.top, 60)
+-                .enter(2)
+-
+-                Spacer(minLength: 20)
+ 
+                 Button(opened ? L("Claim my gift") : L("Open my surprise")) {
+                     if opened { onNext() } else { open() }
+@@ -214,7 +206,8 @@ struct GiftScreen: View {
+                 Text(L("No commitment. Cancel anytime."))
+                     .font(.aSmall)
+                     .foregroundStyle(Palette.muted)
+-                    .frame(height: 36)
++                    .multilineTextAlignment(.center)
++                    .frame(minHeight: 36)
+                     .opacity(opened ? 1 : 0)
+             }
+             .padding(.horizontal, 24)
+@@ -222,6 +215,7 @@ struct GiftScreen: View {
+             .padding(.bottom, 4)
+         }
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
++        .shortScreen($short)
+         .background(Palette.bg)
+         .onAppear {
+             withAnimation(.easeInOut(duration: 0.55).repeatForever(autoreverses: true)) { wobble = true }
+@@ -229,6 +223,53 @@ struct GiftScreen: View {
+         }
+     }
+ 
++    private var head: some View {
++        Group {
++            if opened {
++                VStack(spacing: 12) {
++                    Text(L("Before you start, all of Artura is on us."))
++                        .font(.figtree(32, .bold))
++                        .foregroundStyle(Palette.ink)
++                        .fixedSize(horizontal: false, vertical: true)
++                    Text(L("%@ days, everything unlocked. You'll see, it changes everything.", dayCountWord(offer.trialDays)))
++                        .font(.figtree(17))
++                        .foregroundStyle(Palette.muted)
++                        .fixedSize(horizontal: false, vertical: true)
++                }
++                .multilineTextAlignment(.center)
++                .padding(.top, 36)
++                .transition(.opacity.combined(with: .offset(y: 14)))
++            } else {
++                MascotBubble(mascotSize: 118) {
++                    VStack(spacing: 6) {
++                        Text(L("And the best for last…"))
++                            .font(.aTitleSmall)
++                            .foregroundStyle(Palette.ink)
++                        Text(L("I have a surprise for you."))
++                            .font(.figtree(17))
++                            .foregroundStyle(Palette.muted)
++                    }
++                }
++                .padding(.top, 8)
++                .transition(.opacity.combined(with: .offset(y: -14)))
++            }
++        }
++        .enter()
++    }
++
++    private var box: some View {
++        ZStack {
++            GiftBox(opened: opened)
++                .rotationEffect(.degrees(opened ? 0 : (wobble ? 2.2 : -2.2)), anchor: .bottom)
++            sparkle(size: 22, x: -112, y: -70, delay: 0.25)
++            sparkle(size: 16, x: 104, y: -96, delay: 0.4)
++            sparkle(size: 14, x: 118, y: 6, delay: 0.55)
++            sparkle(size: 12, x: -96, y: 30, delay: 0.7)
++        }
++        .padding(.top, 60)
++        .enter(2)
++    }
++
+     private func sparkle(size: CGFloat, x: CGFloat, y: CGFloat, delay: Double) -> some View {
+         Sparkle()
+             .fill(Palette.yellow)
+@@ -356,6 +397,7 @@ struct TrialNotifScreen: View {
+ 
+     /// 0: nothing, 1: the bell, 2: the notification, 3: the texts, 4: the button.
+     @State private var stage = 0
++    @State private var short = false
+     @State private var ring = false
+     @State private var asking = false
+     /// Words of the title already turned bold: they thicken one by one.
+@@ -384,52 +426,14 @@ struct TrialNotifScreen: View {
+ 
+     var body: some View {
+         VStack(spacing: 0) {
+-            Spacer(minLength: 12)
+-
+-            ZStack {
+-                Circle().fill(Palette.mist).frame(width: 190, height: 190)
+-                Image(systemName: "bell.fill")
+-                    .font(.system(size: 84, weight: .semibold))
+-                    .foregroundStyle(Palette.blue)
+-                    .rotationEffect(.degrees(ring ? 14 : -14), anchor: .top)
+-                    .overlay(alignment: .topTrailing) {
+-                        Text("1")
+-                            .font(.figtree(18, .bold))
+-                            .foregroundStyle(.white)
+-                            .frame(width: 34, height: 34)
+-                            .background(Circle().fill(Palette.orange))
+-                            .offset(x: 8, y: -4)
+-                            .scaleEffect(stage >= 2 ? 1 : 0.2)
+-                            .opacity(stage >= 2 ? 1 : 0)
+-                    }
++            if short {
++                FitScroll(alignment: .center) { VStack(spacing: 0) { announcement } }
++            } else {
++                Spacer(minLength: 12)
++                announcement
++                Spacer(minLength: 16)
++                Spacer(minLength: 0)
+             }
+-            .scaleEffect(stage >= 1 ? 1 : 0.7)
+-            .opacity(stage >= 1 ? 1 : 0)
+-            .accessibilityHidden(true)
+-
+-            TrialNotificationPreview(large: true)
+-                .shadow(color: Palette.blueDark.opacity(0.14), radius: 18, y: 8)
+-                .padding(.top, -26)
+-                .opacity(stage >= 2 ? 1 : 0)
+-                .offset(y: stage >= 2 ? 0 : -24)
+-                .accessibilityHidden(true)
+-
+-            VStack(spacing: 12) {
+-                boldingTitle
+-                    .foregroundStyle(Palette.ink)
+-                    .fixedSize(horizontal: false, vertical: true)
+-                    .accessibilityLabel(Self.words.joined(separator: " "))
+-                Text(L("No bad surprises."))
+-                    .font(.figtree(18))
+-                    .foregroundStyle(Palette.muted)
+-            }
+-            .multilineTextAlignment(.center)
+-            .padding(.top, 32)
+-            .opacity(stage >= 3 ? 1 : 0)
+-            .offset(y: stage >= 3 ? 0 : 14)
+-
+-            Spacer(minLength: 16)
+-            Spacer(minLength: 0)
+ 
+             // The button only comes once the animation is over: no way to skip it.
+             Button {
+@@ -445,10 +449,55 @@ struct TrialNotifScreen: View {
+         .padding(.top, 12)
+         .padding(.bottom, 16)
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
++        .shortScreen($short)
+         .background(Palette.bg)
+         .onAppear(perform: play)
+     }
+ 
++    @ViewBuilder private var announcement: some View {
++        ZStack {
++            Circle().fill(Palette.mist).frame(width: 190, height: 190)
++            Image(systemName: "bell.fill")
++                .font(.system(size: 84, weight: .semibold))
++                .foregroundStyle(Palette.blue)
++                .rotationEffect(.degrees(ring ? 14 : -14), anchor: .top)
++                .overlay(alignment: .topTrailing) {
++                    Text("1")
++                        .font(.figtree(18, .bold))
++                        .foregroundStyle(.white)
++                        .frame(width: 34, height: 34)
++                        .background(Circle().fill(Palette.orange))
++                        .offset(x: 8, y: -4)
++                        .scaleEffect(stage >= 2 ? 1 : 0.2)
++                        .opacity(stage >= 2 ? 1 : 0)
++                }
++        }
++        .scaleEffect(stage >= 1 ? 1 : 0.7)
++        .opacity(stage >= 1 ? 1 : 0)
++        .accessibilityHidden(true)
++
++        TrialNotificationPreview(large: true)
++            .shadow(color: Palette.blueDark.opacity(0.14), radius: 18, y: 8)
++            .padding(.top, -26)
++            .opacity(stage >= 2 ? 1 : 0)
++            .offset(y: stage >= 2 ? 0 : -24)
++            .accessibilityHidden(true)
++
++        VStack(spacing: 12) {
++            boldingTitle
++                .foregroundStyle(Palette.ink)
++                .fixedSize(horizontal: false, vertical: true)
++                .accessibilityLabel(Self.words.joined(separator: " "))
++            Text(L("No bad surprises."))
++                .font(.figtree(18))
++                .foregroundStyle(Palette.muted)
++        }
++        .multilineTextAlignment(.center)
++        .padding(.top, 32)
++        .opacity(stage >= 3 ? 1 : 0)
++        .offset(y: stage >= 3 ? 0 : 14)
++    }
++
+     private func play() {
+         withAnimation(.settle.delay(0.3)) { stage = 1 }
+         DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
+@@ -489,34 +538,26 @@ struct TrialTimelineScreen: View {
+ 
+     /// Timeline steps already revealed (0 to 3): they come in one by one, slowly.
+     @State private var revealed = 0
++    @State private var short = false
+     @State private var grow = false
+     @State private var done = false
+ 
+     var body: some View {
+         VStack(spacing: 0) {
+-            VStack(spacing: 10) {
+-                Text(L("How your free trial works"))
+-                    .font(.figtree(30, .bold))
+-                    .foregroundStyle(Palette.ink)
+-                    .multilineTextAlignment(.center)
+-                    .fixedSize(horizontal: false, vertical: true)
+-                HStack(spacing: 8) {
+-                    CheckBadge(color: Palette.green, size: 22)
+-                    Text(L("%@ today", offer.zeroPrice))
+-                        .font(.figtree(17, .bold))
+-                        .foregroundStyle(Palette.ink)
++            if short {
++                FitScroll {
++                    VStack(spacing: 16) {
++                        head
++                        timeline.enter(2)
++                    }
+                 }
++            } else {
++                head
++                Spacer(minLength: 20)
++                timeline.enter(2)
++                Spacer(minLength: 20)
++                Spacer(minLength: 0)
+             }
+-            .padding(.top, 44)
+-            .enter()
+-
+-            Spacer(minLength: 20)
+-
+-            timeline
+-                .enter(2)
+-
+-            Spacer(minLength: 20)
+-            Spacer(minLength: 0)
+ 
+             // The button only comes once the timeline has unfolded: no way to skip it.
+             Button(L("Continue")) { onNext() }
+@@ -528,10 +569,29 @@ struct TrialTimelineScreen: View {
+         .padding(.top, 12)
+         .padding(.bottom, 16)
+         .frame(maxWidth: .infinity, maxHeight: .infinity)
++        .shortScreen($short)
+         .background(Palette.bg)
+         .onAppear(perform: play)
+     }
+ 
++    private var head: some View {
++        VStack(spacing: 10) {
++            Text(L("How your free trial works"))
++                .font(.figtree(30, .bold))
++                .foregroundStyle(Palette.ink)
++                .multilineTextAlignment(.center)
++                .fixedSize(horizontal: false, vertical: true)
++            HStack(spacing: 8) {
++                CheckBadge(color: Palette.green, size: 22)
++                Text(L("%@ today", offer.zeroPrice))
++                    .font(.figtree(17, .bold))
++                    .foregroundStyle(Palette.ink)
++            }
++        }
++        .padding(.top, short ? 24 : 44)
++        .enter()
++    }
++
+     /// The timeline unfolds slowly: the line goes down, each step appears when it reaches it.
+     private func play() {
+         withAnimation(.easeInOut(duration: 3.0).delay(0.7)) { grow = true }
+@@ -605,7 +665,8 @@ struct TrialTimelineScreen: View {
  struct TrialScreen: View {
      @EnvironmentObject private var pro: ProStore
      @EnvironmentObject private var user: UserStore
@@ -2308,7 +2656,7 @@ index 1e39ceff..ca55880b 100644
      /// The same subscription with a longer trial, offered when closing.
      let extendedOffer: TrialOffer?
      /// True if the visitor asked to be reminded the day before the trial ends.
-@@ -616,12 +640,21 @@ struct TrialScreen: View {
+@@ -616,12 +677,21 @@ struct TrialScreen: View {
      @State private var showExitOffer = OnboardingDebug.flag("onbExitOffer")
      @State private var exitOfferSeen = false
      @State private var showPlans = false
@@ -2332,7 +2680,7 @@ index 1e39ceff..ca55880b 100644
          // L: highlighted first half of "Try 3 days for free, then $4.99 per month (billed yearly at $59.99)"
          var free = AttributedString(L(" Try %@ days for free, ", "\(offer.trialDays)"))
          free.foregroundColor = Palette.blue
-@@ -650,36 +683,24 @@ struct TrialScreen: View {
+@@ -650,36 +720,24 @@ struct TrialScreen: View {
              }
              .padding(.leading, 8)
  
@@ -2382,7 +2730,7 @@ index 1e39ceff..ca55880b 100644
  
              VStack(spacing: 6) {
                  if let error = pro.lastError {
-@@ -701,21 +722,25 @@ struct TrialScreen: View {
+@@ -701,21 +759,25 @@ struct TrialScreen: View {
              // The action, on a pale blue band
              VStack(spacing: 0) {
                  Button {
@@ -2414,7 +2762,7 @@ index 1e39ceff..ca55880b 100644
              }
              .padding(.horizontal, 16)
              .padding(.top, 14)
-@@ -723,24 +748,14 @@ struct TrialScreen: View {
+@@ -723,24 +785,14 @@ struct TrialScreen: View {
              .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Palette.mist))
              .padding(.horizontal, 8)
  
@@ -2442,7 +2790,7 @@ index 1e39ceff..ca55880b 100644
          .task {
              try? await Task.sleep(nanoseconds: UInt64(closeDelay * 1_000_000_000))
              withAnimation(.easeInOut(duration: 0.9)) { canClose = true }
-@@ -752,7 +767,7 @@ struct TrialScreen: View {
+@@ -752,7 +804,7 @@ struct TrialScreen: View {
              }, firesPromo: false)
          }
          .sheet(isPresented: $showExitOffer) {
@@ -2451,7 +2799,7 @@ index 1e39ceff..ca55880b 100644
                  ExitOfferSheet(pro: pro, offer: extendedOffer, baseDays: offer.trialDays,
                                 basePrice: offer.yearlyPrice, discount: discount(of: extendedOffer),
                                 firstName: user.profile.firstName,
-@@ -769,8 +784,41 @@ struct TrialScreen: View {
+@@ -769,8 +821,41 @@ struct TrialScreen: View {
          }
      }
  
@@ -2493,7 +2841,7 @@ index 1e39ceff..ca55880b 100644
      private func close() {
          // One last offer before leaving, only once.
          if !presentExitOffer() { leave() }
-@@ -791,7 +839,7 @@ struct TrialScreen: View {
+@@ -791,7 +876,7 @@ struct TrialScreen: View {
      private func presentExitOffer() -> Bool {
          // A special offer that takes the place of the exit offer (see `PromoCenter`).
          if PromoCenter.shared.replacesExitOffer() { return false }
@@ -2502,7 +2850,7 @@ index 1e39ceff..ca55880b 100644
                extendedOffer.trialDays > offer.trialDays || discount(of: extendedOffer) > 0 else { return false }
          exitOfferSeen = true
          Haptics.press()
-@@ -802,14 +850,14 @@ struct TrialScreen: View {
+@@ -802,14 +887,14 @@ struct TrialScreen: View {
  
      /// How much cheaper the gift offer is than the regular yearly price, in percent (0 if it isn't).
      private func discount(of gift: TrialOffer) -> Int {
@@ -2519,7 +2867,7 @@ index 1e39ceff..ca55880b 100644
              showExitOffer = false
              onFinish()
              return
-@@ -872,6 +920,7 @@ struct ExitOfferSheet: View {
+@@ -872,6 +957,7 @@ struct ExitOfferSheet: View {
      @State private var stamped = false
      /// "No thanks" appears after a few seconds.
      @State private var canDecline = false
@@ -2527,7 +2875,7 @@ index 1e39ceff..ca55880b 100644
      private let declineDelay: Double = 3
  
      private var extraDays: Int { max(0, offer.trialDays - baseDays) }
-@@ -885,31 +934,36 @@ struct ExitOfferSheet: View {
+@@ -885,31 +971,36 @@ struct ExitOfferSheet: View {
  
      var body: some View {
          VStack(spacing: 0) {
@@ -2586,7 +2934,7 @@ index 1e39ceff..ca55880b 100644
  
              VStack(spacing: 4) {
                  if let error = pro.lastError {
-@@ -946,10 +1000,11 @@ struct ExitOfferSheet: View {
+@@ -946,10 +1037,11 @@ struct ExitOfferSheet: View {
                      .multilineTextAlignment(.center)
                      .fixedSize(horizontal: false, vertical: true)
              }
@@ -2599,7 +2947,7 @@ index 1e39ceff..ca55880b 100644
          .background(Palette.bg.ignoresSafeArea())
          .task {
              try? await Task.sleep(nanoseconds: UInt64(declineDelay * 1_000_000_000))
-@@ -1007,7 +1062,7 @@ struct ExitOfferSheet: View {
+@@ -1007,7 +1099,7 @@ struct ExitOfferSheet: View {
                          Text(L("%@ days free", "\(offer.trialDays)"))
                              .font(.figtree(30, .bold))
                              .foregroundStyle(Palette.ink)
@@ -2608,7 +2956,7 @@ index 1e39ceff..ca55880b 100644
                              Text(L("%@ days", "\(baseDays)"))
                                  .font(.figtree(16, .medium))
                                  .foregroundStyle(Palette.muted)
-@@ -1021,7 +1076,7 @@ struct ExitOfferSheet: View {
+@@ -1021,7 +1113,7 @@ struct ExitOfferSheet: View {
                                  .frame(height: 20)
                          }
                      }
@@ -2617,7 +2965,7 @@ index 1e39ceff..ca55880b 100644
                          HStack {
                              Text(L("Days 1–%@: your trial", "\(baseDays)"))
                                  .font(.figtree(13, .medium)).foregroundStyle(Palette.blue)
-@@ -1087,7 +1142,9 @@ struct ExitOfferSheet: View {
+@@ -1087,7 +1179,9 @@ struct ExitOfferSheet: View {
          .accessibilityElement(children: .ignore)
          .accessibilityLabel(noTrial
              ? L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -2628,7 +2976,7 @@ index 1e39ceff..ca55880b 100644
              ? L("Visitor pass: %@ days free, then %@ per year instead of %@", "\(offer.trialDays)", offer.yearlyPrice, basePrice)
              : discount > 0
              ? L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "\(offer.trialDays)", "\(baseDays)", offer.yearlyPrice, basePrice)
-@@ -1105,6 +1162,29 @@ private struct Line: Shape {
+@@ -1105,6 +1199,29 @@ private struct Line: Shape {
      }
  }
  
@@ -2658,7 +3006,7 @@ index 1e39ceff..ca55880b 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  struct PaywallScreen: View {
-@@ -1113,6 +1193,7 @@ struct PaywallScreen: View {
+@@ -1113,6 +1230,7 @@ struct PaywallScreen: View {
      /// Closing without subscribing may bring a special offer (see `PromoCenter`); not from inside the onboarding.
      var firesPromo: Bool = true
      @State private var yearlySelected = true
@@ -2666,7 +3014,7 @@ index 1e39ceff..ca55880b 100644
  
      private let benefits = [
          L("Every lesson, as many as you like each day"),
-@@ -1132,7 +1213,7 @@ struct PaywallScreen: View {
+@@ -1132,7 +1250,7 @@ struct PaywallScreen: View {
          VStack(spacing: 0) {
              ZStack(alignment: .topTrailing) {
                  ArtImage(name: "ill_premium", anchor: UnitPoint(x: 0.5, y: 0.4))
@@ -2675,7 +3023,7 @@ index 1e39ceff..ca55880b 100644
                      .clipShape(ArcHeaderShape())
                      .ignoresSafeArea(edges: .top)
                  Button(action: close) {
-@@ -1147,75 +1228,69 @@ struct PaywallScreen: View {
+@@ -1147,75 +1265,69 @@ struct PaywallScreen: View {
                  .accessibilityLabel(L("Close and continue for free"))
                  .padding(.trailing, 16)
                  .padding(.top, 8)
@@ -2712,7 +3060,9 @@ index 1e39ceff..ca55880b 100644
 -                }
 -                .frame(maxWidth: .infinity, alignment: .leading)
 -                .padding(.horizontal, 6)
--
++                        .frame(maxWidth: .infinity, alignment: .leading)
++                        .padding(.horizontal, 6)
+ 
 -                planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.yearly?.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
 -                    yearlySelected = true
 -                }
@@ -2725,9 +3075,7 @@ index 1e39ceff..ca55880b 100644
 -            }
 -            .padding(.horizontal, 24)
 -            .padding(.top, -20)
-+                        .frame(maxWidth: .infinity, alignment: .leading)
-+                        .padding(.horizontal, 6)
- 
+-
 -            Spacer(minLength: 12)
 -
 -            VStack(spacing: 2) {
@@ -2802,7 +3150,7 @@ index 1e39ceff..ca55880b 100644
          .task {
              if pro.products.isEmpty { await pro.loadProducts() }
          }
-@@ -1233,7 +1308,8 @@ struct PaywallScreen: View {
+@@ -1233,7 +1345,8 @@ struct PaywallScreen: View {
                      Text(title).font(.bodyStrong).foregroundStyle(Palette.ink)
                  }
                  Spacer(minLength: 8)
@@ -4833,7 +5181,7 @@ index 00000000..acacc062
 +    }
 +}
 diff --git a/Artura/Services/Services.swift b/Artura/Services/Services.swift
-index c6e0fe26..792da376 100644
+index c6e0fe26..ef9e7130 100644
 --- a/Artura/Services/Services.swift
 +++ b/Artura/Services/Services.swift
 @@ -4,29 +4,71 @@ import UserNotifications
@@ -4999,7 +5347,7 @@ index c6e0fe26..792da376 100644
      private func load(_ set: PlanSet) async {
          do {
 -            products = try await Product.products(for: set.ids.union(PlanSet.builtIn.ids))
-+            let loaded = try await Product.products(for: set.ids.union(PlanSet.builtIn.ids))
++            let loaded: [Product] = try await (AppDebug.flag("noPlans") ? [] : Product.products(for: set.ids.union(PlanSet.builtIn.ids)))
 +            // An empty answer is a failure too: the plans already known stay.
 +            guard !loaded.isEmpty else {
 +                if products.isEmpty { lastError = L("Couldn't load the plans.") }
@@ -6839,19 +7187,20 @@ index 6f3c52e5..4f6f2f93 100644
  "Nothing to review yet" = "还没有要复习的内容";
  "Read your first lesson, and its questions will come back here." = "读完你的第一课，它的题目就会出现在这里。";
 diff --git a/README.md b/README.md
-index 36594083..c40f31a8 100644
+index 36594083..ab277fca 100644
 --- a/README.md
 +++ b/README.md
-@@ -43,7 +43,7 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
+@@ -43,7 +43,8 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
  |---|---|
  | `-onbStep graph` | Démarre l'onboarding à cette étape (nom d'un cas de `OnbStep`) |
  | `-onbName Max` | Prénom utilisé dans les écrans |
 -| `-onbPreviewOffer YES` | Affiche les écrans d'essai avec des prix d'exemple, sans StoreKit |
 +| `-onbPreviewOffer YES` | Affiche les écrans d'essai avec des prix d'exemple, sans StoreKit (`-onbNoTrial YES` : sans essai gratuit) |
++| `-noPlans YES` | L'App Store ne donne aucune offre : écrans « Prix indisponible » |
  | `-onbGiftOpen YES` | Écran cadeau déjà ouvert |
  | `-onbExitOffer YES` | Ouvre l'offre « 7 jours » dès l'écran d'essai |
  | `-onbQuotesShown 3` | Nombre de citations déjà affichées sur l'écran des citations |
-@@ -65,6 +65,8 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
+@@ -65,6 +66,8 @@ Pour ouvrir directement un écran en build Debug, ajouter des arguments de lance
  | `-exploreFilter Museums` | Onglet Explorer sur ce filtre (`Movements`, `Artists`, `Periods`, `Museums`) |
  | `-museumMap YES` | Avec `-appTab explore` : carte des musées ouverte |
  | `-reviewMode practice` | Onglet Review sur « Practice » |
@@ -6860,7 +7209,7 @@ index 36594083..c40f31a8 100644
  | `-reviewSession YES` | Lance directement les cartes du jour |
  | `-profileSheet widget` | Ouvre la page du widget depuis le profil |
  | `-profileScroll bottom` | Profil ouvert en bas de page (réglages) |
-@@ -124,11 +126,10 @@ L'appli ne peut qu'ajouter des lignes ; pour les lire, utiliser le tableau de bo
+@@ -124,11 +127,10 @@ L'appli ne peut qu'ajouter des lignes ; pour les lire, utiliser le tableau de bo
  
  - Déclarer dans App Store Connect (confidentialité) les données d'usage collectées : identifiant de l'appareil et interactions avec l'appli, non liées à l'identité.
  
@@ -8350,7 +8699,7 @@ index e1e1c6d3..bb68aeb7 100644
  
  private fun mail(context: Context, subject: String) {
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt
-index 3d5f7693..ac46f1f4 100644
+index 3d5f7693..5ce2a295 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingFlow.kt
 @@ -1,5 +1,7 @@
@@ -8383,13 +8732,13 @@ index 3d5f7693..ac46f1f4 100644
 -    val offer: TrialOffer? = TrialOffer.of(pro.yearly) ?: TrialOffer.preview(3)
 +    // The yearly plan, with its free trial (0 days: none, the paywall then shows its price alone). Null until Google
 +    // Play has answered: the paywall loads it, or says that it is unavailable.
-+    val offer: TrialOffer? = TrialOffer.of(pro.yearly, allowNoTrial = true) ?: OnboardingDebug.previewOffer(3)
++    val offer: TrialOffer? = OnboardingDebug.previewOffer(3) ?: TrialOffer.of(pro.yearly, allowNoTrial = true)
 +    // The gift, the reminder and the timeline tell a free trial: only when there is one.
 +    val trialOffer = offer?.takeIf { it.trialDays > 0 }
      // Exit offer (the offering's "exit" package, see PlanSet): more free days and/or a lower price. None if the offering has none.
      val extendedOffer: TrialOffer? = if (pro.plans.exit == null) null
 -        else TrialOffer.of(pro.yearlyExtended, allowNoTrial = true) ?: TrialOffer.preview(7, gift = true)
-+        else TrialOffer.of(pro.yearlyExtended, allowNoTrial = true) ?: OnboardingDebug.previewOffer(7, gift = true)
++        else OnboardingDebug.previewOffer(7, gift = true) ?: TrialOffer.of(pro.yearlyExtended, allowNoTrial = true)
  
      fun move(target: OnbStep) {
          Analytics.track("onboarding_step", mapOf(
@@ -8555,7 +8904,7 @@ index ea5734b7..0aa56fc4 100644
              Modifier.padding(horizontal = 24.dp).offset(y = (-28).dp),
              horizontalAlignment = Alignment.CenterHorizontally,
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
-index 77bcf3e3..f7e38da3 100644
+index 77bcf3e3..93f020b0 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
 @@ -1,5 +1,11 @@
@@ -8570,7 +8919,18 @@ index 77bcf3e3..f7e38da3 100644
  import android.app.Activity
  import androidx.compose.animation.core.Animatable
  import androidx.compose.animation.core.FastOutSlowInEasing
-@@ -133,10 +139,9 @@ import kotlin.math.roundToInt
+@@ -16,7 +22,10 @@ import androidx.compose.foundation.background
+ import androidx.compose.foundation.border
+ import androidx.compose.foundation.layout.Arrangement
+ import androidx.compose.foundation.layout.Box
++import androidx.compose.foundation.layout.requiredWidth
++import androidx.compose.ui.platform.LocalConfiguration
+ import androidx.compose.foundation.layout.Column
++import androidx.compose.foundation.layout.ColumnScope
+ import androidx.compose.foundation.layout.ExperimentalLayoutApi
+ import androidx.compose.foundation.layout.FlowRow
+ import androidx.compose.foundation.layout.Row
+@@ -133,10 +142,9 @@ import kotlin.math.roundToInt
  // "no commitment", how the trial works, then the last-minute offer when leaving.
  
  object Legal {
@@ -8584,7 +8944,285 @@ index 77bcf3e3..f7e38da3 100644
  }
  
  private fun dayCountWord(days: Int): String = when (days) {
-@@ -562,11 +567,10 @@ private fun TimelineRow(step: Int, revealed: Int, icon: androidx.compose.ui.grap
+@@ -246,6 +254,29 @@ fun GiftBox(opened: Boolean, modifier: Modifier = Modifier) {
+ 
+ // MARK: - 1 · The surprise, then the gift opening
+ 
++/**
++ * The content above the button of the trial screens: shared out over the height (the weights of the empty room above,
++ * under `head` and below), or, on a small phone or with large text, centred and scrolling.
++ */
++@Composable
++private fun ColumnScope.Fitted(
++    top: Float, bottom: Float, between: Float = 0f, head: @Composable ColumnScope.() -> Unit = {}, content: @Composable ColumnScope.() -> Unit,
++) {
++    if (isShortScreen()) {
++        FitScroll(verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
++            head()
++            content()
++            Spacer(Modifier.height(12.dp))
++        }
++        return
++    }
++    if (top > 0f) Spacer(Modifier.weight(top).heightIn(min = 12.dp))
++    head()
++    if (between > 0f) Spacer(Modifier.weight(between).heightIn(min = 20.dp))
++    content()
++    Spacer(Modifier.weight(bottom).heightIn(min = 16.dp))
++}
++
+ @Composable
+ fun GiftScreen(offer: TrialOffer, onNext: () -> Unit) {
+     var opened by remember { mutableStateOf(OnboardingDebug.flag("onbGiftOpen")) }
+@@ -266,49 +297,48 @@ fun GiftScreen(offer: TrialOffer, onNext: () -> Unit) {
+     }
+ 
+     Box(Modifier.fillMaxSize().background(Palette.bg)) {
+-        RaysBackground(Modifier.graphicsLayer { alpha = o })
++        // As wide as the window on a large screen, where the page is a column.
++        RaysBackground(Modifier.requiredWidth(LocalConfiguration.current.screenWidthDp.dp).graphicsLayer { alpha = o })
+ 
+         Column(
+             Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 4.dp),
+             horizontalAlignment = Alignment.CenterHorizontally,
+         ) {
+-            Box(Modifier.enter()) {
+-                if (opened) {
+-                    Column(
+-                        Modifier.padding(top = 36.dp).graphicsLayer { alpha = o; translationY = (1 - o) * 14.dp.toPx() },
+-                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp),
+-                    ) {
+-                        Text(L("Before you start, all of Artura is on us."), style = figtree(32, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
+-                        Text(L("%@ days, everything unlocked. You'll see, it changes everything.", dayCountWord(offer.trialDays)),
+-                            style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center)
+-                    }
+-                } else {
+-                    MascotBubble(118.dp, Modifier.padding(top = 8.dp)) {
+-                        Text(L("And the best for last…"), style = AType.titleSmall, color = Palette.ink, textAlign = TextAlign.Center)
+-                        Spacer(Modifier.height(6.dp))
+-                        Text(L("I have a surprise for you."), style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center)
++            Fitted(top = 0f, bottom = 1f, between = 1f, head = {
++                Box(Modifier.enter()) {
++                    if (opened) {
++                        Column(
++                            Modifier.padding(top = 36.dp).graphicsLayer { alpha = o; translationY = (1 - o) * 14.dp.toPx() },
++                            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp),
++                        ) {
++                            Text(L("Before you start, all of Artura is on us."), style = figtree(32, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
++                            Text(L("%@ days, everything unlocked. You'll see, it changes everything.", dayCountWord(offer.trialDays)),
++                                style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center)
++                        }
++                    } else {
++                        MascotBubble(118.dp, Modifier.padding(top = 8.dp)) {
++                            Text(L("And the best for last…"), style = AType.titleSmall, color = Palette.ink, textAlign = TextAlign.Center)
++                            Spacer(Modifier.height(6.dp))
++                            Text(L("I have a surprise for you."), style = figtree(17), color = Palette.muted, textAlign = TextAlign.Center)
++                        }
+                     }
+                 }
++            }) {
++                Box(Modifier.padding(top = 60.dp).enter(2.0), contentAlignment = Alignment.Center) {
++                    GiftBox(opened, Modifier.graphicsLayer {
++                        rotationZ = if (opened) 0f else wobble
++                        transformOrigin = TransformOrigin(0.5f, 1f)
++                    })
++                    GiftSparkle(22.dp, -112.dp, -70.dp, 250, opened, twinkle)
++                    GiftSparkle(16.dp, 104.dp, -96.dp, 400, opened, twinkle)
++                    GiftSparkle(14.dp, 118.dp, 6.dp, 550, opened, twinkle)
++                    GiftSparkle(12.dp, -96.dp, 30.dp, 700, opened, twinkle)
++                }
+             }
+ 
+-            Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
+-
+-            Box(Modifier.padding(top = 60.dp).enter(2.0), contentAlignment = Alignment.Center) {
+-                GiftBox(opened, Modifier.graphicsLayer {
+-                    rotationZ = if (opened) 0f else wobble
+-                    transformOrigin = TransformOrigin(0.5f, 1f)
+-                })
+-                GiftSparkle(22.dp, -112.dp, -70.dp, 250, opened, twinkle)
+-                GiftSparkle(16.dp, 104.dp, -96.dp, 400, opened, twinkle)
+-                GiftSparkle(14.dp, 118.dp, 6.dp, 550, opened, twinkle)
+-                GiftSparkle(12.dp, -96.dp, 30.dp, 700, opened, twinkle)
+-            }
+-
+-            Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
+-
+             PillButton(if (opened) L("Claim my gift") else L("Open my surprise")) { if (opened) onNext() else open() }
+-            Box(Modifier.height(36.dp).graphicsLayer { alpha = o }, contentAlignment = Alignment.Center) {
+-                Text(L("No commitment. Cancel anytime."), style = AType.small, color = Palette.muted)
++            Box(Modifier.heightIn(min = 36.dp).graphicsLayer { alpha = o }, contentAlignment = Alignment.Center) {
++                Text(L("No commitment. Cancel anytime."), style = AType.small, color = Palette.muted, textAlign = TextAlign.Center)
+             }
+         }
+     }
+@@ -424,54 +454,52 @@ fun TrialNotifScreen(offer: TrialOffer, reminder: Boolean, onReminderChange: (Bo
+         Modifier.fillMaxSize().background(Palette.bg).systemBarsPadding().padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 16.dp),
+         horizontalAlignment = Alignment.CenterHorizontally,
+     ) {
+-        Spacer(Modifier.weight(1f).heightIn(min = 12.dp))
+-
+-        Box(Modifier.size(190.dp).graphicsLayer { val s = 0.7f + 0.3f * s1; scaleX = s; scaleY = s; alpha = s1 }.clip(CircleShape).background(Palette.mist),
+-            contentAlignment = Alignment.Center) {
+-            Box {
+-                Icon(Icons.Rounded.Notifications, null, tint = Palette.blue,
+-                    modifier = Modifier.size(100.dp).graphicsLayer { rotationZ = ring.value; transformOrigin = TransformOrigin(0.5f, 0f) })
+-                Box(
+-                    Modifier.align(Alignment.TopEnd).offset(x = 8.dp, y = (-4).dp).size(34.dp)
+-                        .graphicsLayer { val s = 0.2f + 0.8f * s2; scaleX = s; scaleY = s; alpha = s2 }
+-                        .clip(CircleShape).background(Palette.orange),
+-                    contentAlignment = Alignment.Center,
+-                ) { Text("1", style = figtree(18, FontWeight.Bold), color = Color.White) }
++        Fitted(top = 1f, bottom = 1f) {
++            Box(Modifier.size(190.dp).graphicsLayer { val s = 0.7f + 0.3f * s1; scaleX = s; scaleY = s; alpha = s1 }.clip(CircleShape).background(Palette.mist),
++                contentAlignment = Alignment.Center) {
++                Box {
++                    Icon(Icons.Rounded.Notifications, null, tint = Palette.blue,
++                        modifier = Modifier.size(100.dp).graphicsLayer { rotationZ = ring.value; transformOrigin = TransformOrigin(0.5f, 0f) })
++                    Box(
++                        Modifier.align(Alignment.TopEnd).offset(x = 8.dp, y = (-4).dp).size(34.dp)
++                            .graphicsLayer { val s = 0.2f + 0.8f * s2; scaleX = s; scaleY = s; alpha = s2 }
++                            .clip(CircleShape).background(Palette.orange),
++                        contentAlignment = Alignment.Center,
++                    ) { Text("1", style = figtree(18, FontWeight.Bold), color = Color.White) }
++                }
+             }
+-        }
+ 
+-        TrialNotificationPreview(
+-            Modifier.offset(y = (-26).dp).graphicsLayer { alpha = s2; translationY = (1 - s2) * -24.dp.toPx() }
+-                .shadow(18.dp, RoundedCornerShape(22.dp), ambientColor = Palette.blueDark.copy(alpha = 0.14f), spotColor = Palette.blueDark.copy(alpha = 0.2f)),
+-            large = true,
+-        )
++            TrialNotificationPreview(
++                Modifier.offset(y = (-26).dp).graphicsLayer { alpha = s2; translationY = (1 - s2) * -24.dp.toPx() }
++                    .shadow(18.dp, RoundedCornerShape(22.dp), ambientColor = Palette.blueDark.copy(alpha = 0.14f), spotColor = Palette.blueDark.copy(alpha = 0.2f)),
++                large = true,
++            )
+ 
+-        Column(
+-            Modifier.padding(top = 6.dp).graphicsLayer { alpha = s3; translationY = (1 - s3) * 14.dp.toPx() },
+-            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp),
+-        ) {
+-            // Each word holds the room of its bold version from the start, so nothing moves:
+-            // the bold version simply fades in over the regular one, word after word.
+-            FlowRow(
+-                Modifier.fillMaxWidth().semantics { contentDescription = words.joinToString(" ") },
+-                horizontalArrangement = Arrangement.spacedBy(7.dp, Alignment.CenterHorizontally),
+-                verticalArrangement = Arrangement.spacedBy(2.dp),
++            Column(
++                Modifier.padding(top = 6.dp).graphicsLayer { alpha = s3; translationY = (1 - s3) * 14.dp.toPx() },
++                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp),
+             ) {
+-                words.forEachIndexed { i, word ->
+-                    val on by animateFloatAsState(if (i < bold) 1f else 0f, tween(320), label = "w$i")
+-                    Box(Modifier.graphicsLayer { val s = 0.97f + 0.03f * on; scaleX = s; scaleY = s }) {
+-                        Text(word, style = figtree(28, FontWeight.Normal), color = Palette.ink, softWrap = false,
+-                            modifier = Modifier.graphicsLayer { alpha = 1 - on })
+-                        Text(word, style = figtree(28, FontWeight.Bold), color = Palette.ink, softWrap = false,
+-                            modifier = Modifier.graphicsLayer { alpha = on })
++                // Each word holds the room of its bold version from the start, so nothing moves:
++                // the bold version simply fades in over the regular one, word after word.
++                FlowRow(
++                    Modifier.fillMaxWidth().semantics { contentDescription = words.joinToString(" ") },
++                    horizontalArrangement = Arrangement.spacedBy(7.dp, Alignment.CenterHorizontally),
++                    verticalArrangement = Arrangement.spacedBy(2.dp),
++                ) {
++                    words.forEachIndexed { i, word ->
++                        val on by animateFloatAsState(if (i < bold) 1f else 0f, tween(320), label = "w$i")
++                        Box(Modifier.graphicsLayer { val s = 0.97f + 0.03f * on; scaleX = s; scaleY = s }) {
++                            Text(word, style = figtree(28, FontWeight.Normal), color = Palette.ink, softWrap = false,
++                                modifier = Modifier.graphicsLayer { alpha = 1 - on })
++                            Text(word, style = figtree(28, FontWeight.Bold), color = Palette.ink, softWrap = false,
++                                modifier = Modifier.graphicsLayer { alpha = on })
++                        }
+                     }
+                 }
++                Text(L("No bad surprises."), style = figtree(18), color = Palette.muted, textAlign = TextAlign.Center)
+             }
+-            Text(L("No bad surprises."), style = figtree(18), color = Palette.muted, textAlign = TextAlign.Center)
+         }
+ 
+-        Spacer(Modifier.weight(1f).heightIn(min = 16.dp))
+-
+         // The button only comes once the animation is over: no way to skip it.
+         // No permission is asked and no notification is scheduled yet (same as iOS): to be set up before release.
+         PillButton(L("Continue"), Modifier.graphicsLayer { alpha = s4 }, enabled = stage >= 4) { onNext() }
+@@ -502,43 +530,41 @@ fun TrialTimelineScreen(offer: TrialOffer, onNext: () -> Unit) {
+         Modifier.fillMaxSize().background(Palette.bg).systemBarsPadding().padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 16.dp),
+         horizontalAlignment = Alignment.CenterHorizontally,
+     ) {
+-        Column(Modifier.padding(top = 44.dp).enter(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+-            Text(L("How your free trial works"), style = figtree(30, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
+-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+-                CheckBadge(Palette.green, 22.dp)
+-                Text(L("%@ today", offer.zeroPrice), style = figtree(17, FontWeight.Bold), color = Palette.ink)
++        Fitted(top = 0f, bottom = 1f, between = 1f, head = {
++            Column(Modifier.padding(top = if (isShortScreen()) 24.dp else 44.dp).enter(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
++                Text(L("How your free trial works"), style = figtree(30, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
++                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
++                    CheckBadge(Palette.green, 22.dp)
++                    Text(L("%@ today", offer.zeroPrice), style = figtree(17, FontWeight.Bold), color = Palette.ink)
++                }
+             }
+-        }
+-
+-        Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
+-
+-        Column(
+-            Modifier.fillMaxWidth().enter(2.0)
+-                // The line connecting the three steps.
+-                .drawBehind {
+-                    val k = density
+-                    val full = (size.height - 80 * k).coerceAtLeast(0f)
+-                    val h = full * grow.value
+-                    if (h > 0f) drawRoundRect(
+-                        Brush.verticalGradient(listOf(Palette.blue, Palette.yellow, Palette.orange), startY = 36 * k, endY = 36 * k + h),
+-                        Offset(18 * k + 16.5f * k, 36 * k), Size(3 * k, h), CornerRadius(1.5f * k))
++        }) {
++            Column(
++                Modifier.fillMaxWidth().enter(2.0)
++                    // The line connecting the three steps.
++                    .drawBehind {
++                        val k = density
++                        val full = (size.height - 80 * k).coerceAtLeast(0f)
++                        val h = full * grow.value
++                        if (h > 0f) drawRoundRect(
++                            Brush.verticalGradient(listOf(Palette.blue, Palette.yellow, Palette.orange), startY = 36 * k, endY = 36 * k + h),
++                            Offset(18 * k + 16.5f * k, 36 * k), Size(3 * k, h), CornerRadius(1.5f * k))
++                    }
++                    .padding(18.dp),
++                verticalArrangement = Arrangement.spacedBy(22.dp),
++            ) {
++                TimelineRow(1, revealed, Icons.Rounded.LockOpen, Palette.blue, Color.White, L("Today"), L("All of Artura unlocks, no limits."))
++                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
++                    TimelineRow(2, revealed, Icons.Rounded.Notifications, Palette.mist, Palette.blue,
++                        L("Day %@ · your reminder", "${maxOf(1, offer.trialDays - 1)}"), L("The day before it ends, we'll let you know."))
++                    val r2 by animateFloatAsState(if (revealed >= 2) 1f else 0f, tween(800, easing = LinearOutSlowInEasing), label = "preview")
++                    TrialNotificationPreview(Modifier.padding(start = 48.dp).graphicsLayer { alpha = r2 })
+                 }
+-                .padding(18.dp),
+-            verticalArrangement = Arrangement.spacedBy(22.dp),
+-        ) {
+-            TimelineRow(1, revealed, Icons.Rounded.LockOpen, Palette.blue, Color.White, L("Today"), L("All of Artura unlocks, no limits."))
+-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+-                TimelineRow(2, revealed, Icons.Rounded.Notifications, Palette.mist, Palette.blue,
+-                    L("Day %@ · your reminder", "${maxOf(1, offer.trialDays - 1)}"), L("The day before it ends, we'll let you know."))
+-                val r2 by animateFloatAsState(if (revealed >= 2) 1f else 0f, tween(800, easing = LinearOutSlowInEasing), label = "preview")
+-                TrialNotificationPreview(Modifier.padding(start = 48.dp).graphicsLayer { alpha = r2 })
++                TimelineRow(3, revealed, Icons.Rounded.Verified, Palette.bg, Palette.orange,
++                    L("Day %@ · Artura Pro", "${offer.trialDays}"), L("%@ per year. Cancel before then, in two taps.", offer.yearlyPrice))
+             }
+-            TimelineRow(3, revealed, Icons.Rounded.Verified, Palette.bg, Palette.orange,
+-                L("Day %@ · Artura Pro", "${offer.trialDays}"), L("%@ per year. Cancel before then, in two taps.", offer.yearlyPrice))
+         }
+ 
+-        Spacer(Modifier.weight(1f).heightIn(min = 20.dp))
+-
+         // The button only comes once the timeline has unfolded: no way to skip it.
+         PillButton(L("Continue"), Modifier.graphicsLayer { alpha = d }, enabled = done) { onNext() }
+     }
+@@ -562,11 +588,10 @@ private fun TimelineRow(step: Int, revealed: Int, icon: androidx.compose.ui.grap
  
  @OptIn(ExperimentalMaterial3Api::class)
  @Composable
@@ -8597,7 +9235,7 @@ index 77bcf3e3..f7e38da3 100644
      val scope = rememberCoroutineScope()
      var canClose by remember { mutableStateOf(false) }
      var showExitOffer by remember { mutableStateOf(OnboardingDebug.flag("onbExitOffer")) }
-@@ -574,13 +578,16 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -574,13 +599,16 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      var showPlans by remember { mutableStateOf(false) }
      /** Delay before the close button appears, in seconds. */
      val closeDelay = 6
@@ -8615,7 +9253,7 @@ index 77bcf3e3..f7e38da3 100644
          val ratio = BigDecimal.ONE - gift.yearlyAmount.divide(offer.yearlyAmount, 6, RoundingMode.HALF_UP)
          return (ratio.toDouble() * 100).roundToInt()
      }
-@@ -591,7 +598,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -591,7 +619,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
          // A special offer that takes the place of the exit offer (see PromoCenter).
          if (PromoCenter.replacesExitOffer()) return false
          val ext = extendedOffer ?: return false
@@ -8624,7 +9262,7 @@ index 77bcf3e3..f7e38da3 100644
          exitOfferSeen = true
          Haptics.press()
          Analytics.track("paywall_viewed", mapOf("kind" to "exit_offer", "product" to (ext.product?.id ?: "preview")))
-@@ -607,12 +614,12 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -607,12 +635,12 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      fun buy(chosen: TrialOffer) {
          val product = chosen.product
          if (product == null) {
@@ -8639,7 +9277,7 @@ index 77bcf3e3..f7e38da3 100644
          scope.launch {
              val ok = pro.purchase(activity, product)
              if (ok) {
-@@ -652,16 +659,28 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -652,16 +680,28 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              ) { Icon(Icons.Rounded.Close, null, tint = Palette.muted.copy(alpha = 0.7f), modifier = Modifier.size(20.dp)) }
          }
  
@@ -8674,7 +9312,7 @@ index 77bcf3e3..f7e38da3 100644
                  // L: highlighted first half of "Try 3 days for free, then $4.99 per month (billed yearly at $59.99)"
                  withStyle(SpanStyle(color = Palette.blue, background = Palette.mist)) { append(L(" Try %@ days for free, ", "${offer.trialDays}")) }
                  // L: second half of the same sentence, after the highlighted "Try 3 days for free,"
-@@ -669,14 +688,15 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -669,14 +709,15 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              }
              Text(line, style = figtree(24, FontWeight.Medium).copy(lineHeight = 36.sp), textAlign = TextAlign.Center,
                  modifier = Modifier.semantics {
@@ -8693,7 +9331,7 @@ index 77bcf3e3..f7e38da3 100644
  
          Column(Modifier.padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center) }
-@@ -691,26 +711,30 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -691,26 +732,30 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              Modifier.padding(horizontal = 8.dp).clip(RoundedCornerShape(24.dp)).background(Palette.mist)
                  .padding(horizontal = 16.dp).padding(top = 14.dp, bottom = 17.dp)
          ) {
@@ -8737,7 +9375,7 @@ index 77bcf3e3..f7e38da3 100644
              }
          }
      }
-@@ -729,7 +753,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -729,7 +774,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
          }
      }
      val ext = extendedOffer
@@ -8746,7 +9384,7 @@ index 77bcf3e3..f7e38da3 100644
          // No swiping the offer away, no back gesture, no tap outside: the only way out is "No thanks".
          ModalBottomSheet(
              onDismissRequest = {},
-@@ -752,10 +776,21 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -752,10 +797,21 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      }
  }
  
@@ -8770,7 +9408,7 @@ index 77bcf3e3..f7e38da3 100644
      }
  }
  
-@@ -831,7 +866,8 @@ fun ExitOfferSheet(
+@@ -831,7 +887,8 @@ fun ExitOfferSheet(
          horizontalAlignment = Alignment.CenterHorizontally,
      ) {
          // The Mona Lisa holds the visitor back: she is the one offering the pass.
@@ -8780,7 +9418,7 @@ index 77bcf3e3..f7e38da3 100644
              Text(title, style = figtree(26, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
              Spacer(Modifier.height(6.dp))
              Text(
-@@ -851,7 +887,8 @@ fun ExitOfferSheet(
+@@ -851,7 +908,8 @@ fun ExitOfferSheet(
                  .semantics {
                      contentDescription = when {
                          noTrial -> L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -8790,7 +9428,7 @@ index 77bcf3e3..f7e38da3 100644
                              L("Visitor pass: %@ days free, then %@ per year instead of %@", "${offer.trialDays}", offer.yearlyPrice, basePrice)
                          discount > 0 ->
                              L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "${offer.trialDays}", "$baseDays", offer.yearlyPrice, basePrice)
-@@ -876,7 +913,7 @@ fun ExitOfferSheet(
+@@ -876,7 +934,7 @@ fun ExitOfferSheet(
                      Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                          Text(L("%@ days free", "${offer.trialDays}"), style = figtree(30, FontWeight.Bold), color = Palette.ink,
                              modifier = Modifier.alignByBaseline())
@@ -8799,7 +9437,7 @@ index 77bcf3e3..f7e38da3 100644
                              Text(L("%@ days", "$baseDays"), style = figtree(16, FontWeight.Medium).copy(textDecoration = TextDecoration.LineThrough),
                                  color = Palette.muted, modifier = Modifier.alignByBaseline())
                          }
-@@ -888,7 +925,7 @@ fun ExitOfferSheet(
+@@ -888,7 +946,7 @@ fun ExitOfferSheet(
                              Box(Modifier.weight(1f).height(20.dp).clip(RoundedCornerShape(7.dp)).background(c))
                          }
                      }
@@ -8808,7 +9446,7 @@ index 77bcf3e3..f7e38da3 100644
                          Row {
                              Text(L("Days 1–%@: your trial", "$baseDays"), style = figtree(13, FontWeight.Medium), color = Palette.blue)
                              Spacer(Modifier.weight(1f).width(8.dp))
-@@ -931,6 +968,7 @@ fun ExitOfferSheet(
+@@ -931,6 +989,7 @@ fun ExitOfferSheet(
          }
  
          Spacer(Modifier.height(10.dp))
@@ -8816,7 +9454,7 @@ index 77bcf3e3..f7e38da3 100644
  
          Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
-@@ -938,7 +976,7 @@ fun ExitOfferSheet(
+@@ -938,7 +997,7 @@ fun ExitOfferSheet(
                  if (pro.isPurchasing) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
                  else Text(if (noTrial) L("Unlock Artura Pro") else L("Get my %@-day pass", "${offer.trialDays}"), style = AType.bodyStrong, color = Color.White)
              }
@@ -8825,7 +9463,7 @@ index 77bcf3e3..f7e38da3 100644
                  contentAlignment = Alignment.Center) {
                  Text(L("No thanks"), style = figtree(15, FontWeight.Medium).copy(textDecoration = TextDecoration.Underline), color = Palette.muted)
              }
-@@ -949,6 +987,18 @@ fun ExitOfferSheet(
+@@ -949,6 +1008,18 @@ fun ExitOfferSheet(
      }
  }
  
@@ -8844,7 +9482,7 @@ index 77bcf3e3..f7e38da3 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  /**
-@@ -981,14 +1031,14 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -981,14 +1052,14 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
  
      fun purchase() {
          val product = selected ?: return
@@ -8861,7 +9499,7 @@ index 77bcf3e3..f7e38da3 100644
              ArtImage("ill_premium", Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.4f))
              Box(
                  Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(end = 16.dp, top = 8.dp).size(44.dp)
-@@ -998,11 +1048,11 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -998,11 +1069,11 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
              ) { Icon(Icons.Rounded.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp)) }
          }
  
@@ -8877,7 +9515,7 @@ index 77bcf3e3..f7e38da3 100644
              Column(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalArrangement = Arrangement.spacedBy(9.dp)) {
                  benefits.forEachIndexed { i, benefit ->
                      Row(Modifier.appearUp(0.06 * i), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-@@ -1016,25 +1066,16 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -1016,25 +1087,16 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
          }
  
@@ -8907,7 +9545,7 @@ index 77bcf3e3..f7e38da3 100644
              }
          }
      }
-@@ -1056,7 +1097,7 @@ private fun PlanRow(title: String, price: String?, badge: String?, selected: Boo
+@@ -1056,7 +1118,7 @@ private fun PlanRow(title: String, price: String?, badge: String?, selected: Boo
              if (badge != null) TagPill(badge)
              Text(title, style = AType.bodyStrong, color = Palette.ink)
          }
@@ -9856,10 +10494,10 @@ index 00000000..6fd46f41
 +}
 diff --git a/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt b/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt
 new file mode 100644
-index 00000000..e310c9f6
+index 00000000..8759bc43
 --- /dev/null
 +++ b/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt
-@@ -0,0 +1,121 @@
+@@ -0,0 +1,128 @@
 +package com.vikstudios.artura
 +
 +import androidx.compose.material3.LocalTextStyle
@@ -9892,7 +10530,10 @@ index 00000000..e310c9f6
 +import com.vikstudios.artura.learn.QuizView
 +import com.vikstudios.artura.onboarding.ExitOfferSheet
 +import com.vikstudios.artura.onboarding.PaywallScreen
++import com.vikstudios.artura.onboarding.GiftScreen
++import com.vikstudios.artura.onboarding.TrialNotifScreen
 +import com.vikstudios.artura.onboarding.TrialScreen
++import com.vikstudios.artura.onboarding.TrialTimelineScreen
 +import com.vikstudios.artura.services.Analytics
 +import com.vikstudios.artura.services.ProStore
 +import com.vikstudios.artura.services.PromoCampaign
@@ -9965,6 +10606,10 @@ index 00000000..e310c9f6
 +    @Test fun exit() = capture("exit", sees = listOf("Get my 7-day pass", "No thanks")) {
 +        ExitOfferSheet(AppGraph.pro, TrialOffer.of(AppGraph.pro.yearlyExtended)!!, 3, "$29.99", 40, "Max", {}, {})
 +    }
++    @Test fun gift() = capture("gift", sees = listOf("Open my surprise")) { GiftScreen(TrialOffer.of(AppGraph.pro.yearly)!!) {} }
++    @Test fun giftOpen() = capture("giftopen", tap = listOf("Open my surprise"), sees = listOf("Claim my gift")) { GiftScreen(TrialOffer.of(AppGraph.pro.yearly)!!) {} }
++    @Test fun notif() = capture("notif", sees = listOf("Continue")) { TrialNotifScreen(TrialOffer.of(AppGraph.pro.yearly)!!, false, {}) {} }
++    @Test fun timeline() = capture("timeline", sees = listOf("Continue")) { TrialTimelineScreen(TrialOffer.of(AppGraph.pro.yearly)!!) {} }
 +    @Test fun paywall() = capture("plans", sees = listOf("Start free trial", "Not now")) { PaywallScreen {} }
 +    @Test fun lessonPaywall() = painting.let { capture("quizwall", sees = listOf("Start free trial", "Leave this lesson")) {
 +        LessonPaywall(it, "The quiz is part of Artura Pro", "Test what you just read about The Starry Night, and remember it for good.",
