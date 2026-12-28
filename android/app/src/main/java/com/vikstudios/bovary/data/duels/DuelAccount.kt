@@ -34,7 +34,8 @@ object DuelAccount {
 
     /** Forgets what belongs to the account before, once it is another one's turn. */
     fun noteAccount() {
-        val current = userId ?: return clear()
+        // No usable session is not another account: without a network, everything stays.
+        val current = userId ?: return if (Backend.isSignedOut) clear() else Unit
         if (shown != null && shown != current) clear()
         shown = current
     }

@@ -33,6 +33,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.repeatOnLifecycle
+import com.vikstudios.bovary.backend.Backend
 import com.vikstudios.bovary.data.duels.DuelAccount
 import com.vikstudios.bovary.data.duels.DuelAdvice
 import com.vikstudios.bovary.data.duels.DuelHome
@@ -63,8 +64,9 @@ import kotlinx.coroutines.withContext
 
 /** Reads the whole page again: the account first, then trophies, friends and requests. */
 private suspend fun refreshDuels() {
-    if (!DuelAccount.ensureSignedIn()) return DuelService.clearLocalState()
+    val signedIn = DuelAccount.ensureSignedIn()
     DuelAccount.noteAccount()
+    if (!signedIn) return
     DuelService.refreshHome()
     DuelService.refreshLeaderboard()
     SocialService.refreshAll()
@@ -103,6 +105,8 @@ fun DuelsHomeView() {
 
     Box(Modifier.fillMaxSize().background(DS.canvas)) {
         when {
+            // Signed in, but the session cannot be renewed without a network.
+            account == null && !DuelAccount.isBootstrapping && !Backend.isSignedOut -> DuelsFailed { scope.launch { refreshDuels() } }
             account == null && !DuelAccount.isBootstrapping -> DuelsSignIn()
             account != null && home != null -> DuelsPage(home, gain, scroll)
             account != null && DuelService.homeFailed -> DuelsFailed { scope.launch { refreshDuels() } }

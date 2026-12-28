@@ -67,8 +67,12 @@ object Backend {
     /** The member closed the sign-in without finishing it. */
     class Cancelled : Exception()
 
-    /** The device holds changes the server has not received, and the account the last push went to. */
-    private const val UNSAVED_KEY = "syncUnsaved"
+    /**
+     * What device and server last agreed on, the server's copy as last read,
+     * and the account both belong to: they tell a removal from an addition.
+     */
+    private const val SENT_KEY = "syncSent"
+    private const val SEEN_KEY = "syncSeen"
     private const val SAVED_USER_KEY = "syncSavedUser"
     private const val REDIRECT = "bovary://login-callback"
 
@@ -92,8 +96,6 @@ object Backend {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var signedIn = false
     private var pending: Job? = null
-    /** Counts the local changes, to tell whether one arrived during a push. */
-    private var changes = 0
 
     /**
      * Goes up each time the account changes (sign-in, sign-out, deletion), so
@@ -102,6 +104,11 @@ object Backend {
     private var generation = 0
     /** The generation whose server copy has been fetched and merged into the device. */
     private var mergedGeneration = -1
+    /**
+     * When that copy was fetched. The app can stay open for days while the
+     * member uses another device: an old copy is fetched again before a push.
+     */
+    private var mergedAt = 0L
 
     /** True once the member has signed in with Google (or, on iOS, Apple). */
     var hasAccount by mutableStateOf(false)
@@ -114,8 +121,20 @@ object Backend {
     /** Set when a sign-in link comes back to the app; the web sign-in waits for it. */
     private val callback = MutableStateFlow(0)
 
-    private fun refreshAccount() {
-        val user = client.auth.currentUserOrNull()
+    /**
+     * True only when the phone holds no session at all. Without a network the
+     * session can be too old to use and yet still be there: the member is not
+     * signed out, and a new anonymous account would take the place of theirs.
+     */
+    val isSignedOut: Boolean get() = client.auth.sessionStatus.value is SessionStatus.NotAuthenticated
+
+    private suspend fun refreshAccount() {
+        val user = when (client.auth.sessionStatus.value) {
+            is SessionStatus.Authenticated -> client.auth.currentUserOrNull()
+            is SessionStatus.NotAuthenticated -> null
+            // Unusable for now, but still on the phone: the account stays shown.
+            else -> runCatching { client.auth.sessionManager.loadSessionOrNull()?.user }.getOrNull() ?: return
+        }
         hasAccount = user != null && user.isAnonymous != true
         accountEmail = if (hasAccount) user?.email?.takeIf { it.isNotEmpty() } else null
     }
@@ -124,7 +143,16 @@ object Backend {
         UserStore.onChange = { scheduleSync() }
         LanguageStore.listeners += { scope.launch { refreshCatalog() } }
         scope.launch {
-            client.auth.sessionStatus.collect { refreshAccount() }
+            var lost = false
+            client.auth.sessionStatus.collect {
+                refreshAccount()
+                if (it is SessionStatus.RefreshFailure) lost = true
+                // The network is back and the session with it: what waited goes out.
+                if (it is SessionStatus.Authenticated && lost) {
+                    lost = false
+                    scheduleSync()
+                }
+            }
         }
         scope.launch {
             refreshCatalog()
@@ -170,7 +198,9 @@ object Backend {
      */
     private suspend fun signInAnonymously() = signingIn.withLock {
         client.auth.sessionStatus.first { it !is SessionStatus.Initializing }
-        if (client.auth.currentSessionOrNull() == null) {
+        if (client.auth.currentSessionOrNull() != null) {
+            signedIn = true
+        } else if (isSignedOut) {
             signedIn = try {
                 client.auth.signInAnonymously()
                 true
@@ -179,7 +209,8 @@ object Backend {
                 false
             }
         } else {
-            signedIn = true
+            // A session that could not be renewed yet: it is kept, and tried again later.
+            signedIn = false
         }
         identifyPurchases()
     }
@@ -233,7 +264,7 @@ object Backend {
         // anonymous account just left, which still owns their ids: with new
         // ids, this account can keep them too.
         UserStore.renewIdentifiers()
-        Prefs.putBool(UNSAVED_KEY, false)
+        forgetSync()
         identifyPurchases()
         Analytics.track("account_connected", mapOf("provider" to name))
         linkPurchases()
@@ -325,14 +356,21 @@ object Backend {
     suspend fun signOut() {
         pending?.cancel()
         generation += 1
-        runCatching { client.auth.signOut() }
-        signedIn = false
-        refreshAccount()
+        leaveSession()
         Analytics.track("account_signed_out")
         Subscriptions.logOut()
         UserStore.renewIdentifiers()
         signInAnonymously()
         scheduleSync()
+    }
+
+    /** Leaves the session on the server when it answers, and on this phone in any case. */
+    private suspend fun leaveSession() {
+        runCatching { client.auth.signOut() }
+        runCatching { client.auth.clearSession() }
+        signedIn = false
+        forgetSync()
+        refreshAccount()
     }
 
     /**
@@ -352,12 +390,16 @@ object Backend {
         pending?.cancel()
         generation += 1
         val hadAccount = hasAccount
-        if (client.auth.currentSessionOrNull() != null) {
+        // A session too old to use is renewed by itself every ten seconds. When it
+        // cannot be, nothing is erased here: the server's copy would stay behind.
+        withTimeoutOrNull(12_000) {
+            client.auth.sessionStatus.first { it is SessionStatus.Authenticated || it is SessionStatus.NotAuthenticated }
+        } ?: throw java.io.IOException("No usable session")
+        if (!isSignedOut) {
             client.postgrest.rpc("delete_account")
-            runCatching { client.auth.signOut() }
-            signedIn = false
-            refreshAccount()
+            leaveSession()
         }
+        forgetSync()
         // The server erased what was collected about this install: the events
         // still waiting and the install id go too, and a fresh id takes over.
         Analytics.forget()
@@ -393,8 +435,15 @@ object Backend {
             // The account changed while the request was out: this copy is not the right one.
             if (current != generation) return false
             val remote = UserStore.json.decodeFromString(UserState.serializer(), text)
-            UserStore.merge(remote)
+            val user = userId
+            val known = user != null && user == Prefs.string(SAVED_USER_KEY)
+            UserStore.merge(remote, if (known) saved(SENT_KEY) else null, if (known) saved(SEEN_KEY) else null)
+            // The device now holds all of the server's copy, but for what it removed.
+            save(remote, SENT_KEY)
+            save(remote, SEEN_KEY)
+            Prefs.putString(SAVED_USER_KEY, user)
             mergedGeneration = current
+            mergedAt = System.currentTimeMillis()
             current == generation
         } catch (error: Exception) {
             if (error is CancellationException) throw error
@@ -403,33 +452,35 @@ object Backend {
         }
     }
 
+    private fun saved(key: String): UserState? = Prefs.string(key)?.let {
+        runCatching { UserStore.json.decodeFromString(UserState.serializer(), it) }.getOrNull()
+    }
+
+    private fun save(state: UserState, key: String) =
+        Prefs.putString(key, UserStore.json.encodeToString(UserState.serializer(), state))
+
+    /** Another account from here on: what was agreed with the last one means nothing to it. */
+    private fun forgetSync() {
+        for (key in listOf(SENT_KEY, SEEN_KEY, SAVED_USER_KEY)) Prefs.putString(key, null)
+    }
+
     /**
      * Everything a sync needs, in order: an account (retried here when the
      * anonymous sign-in failed at launch), the merge with the server's copy
-     * if it has not happened yet for this account, then the push.
+     * if it has not happened lately for this account, then the push. The push
+     * replaces the server's copy, so it must never leave without that merge:
+     * it would erase what the member did on another device.
      */
     private suspend fun sync() {
         if (!signedIn) signInAnonymously()
         if (!signedIn) return
-        if (mergedGeneration != generation) {
-            // Changes made here that never reached the server (offline, or the
-            // app closed too soon) are the latest word for this same account:
-            // they are pushed as they are. Merging first would bring back what
-            // the member has just removed.
-            val user = client.auth.currentUserOrNull()?.id
-            if (SyncRules.pushWithoutMerge(Prefs.bool(UNSAVED_KEY, false), user, Prefs.string(SAVED_USER_KEY))) {
-                mergedGeneration = generation
-            } else if (!mergeRemote()) {
-                return
-            }
-        }
+        val old = kotlin.math.abs(System.currentTimeMillis() - mergedAt) > 300_000
+        if ((mergedGeneration != generation || old) && !mergeRemote()) return
         push()
     }
 
     /** Called after every local change. Waits two seconds so a burst of changes is one request. */
     fun scheduleSync() {
-        Prefs.putBool(UNSAVED_KEY, true)
-        changes += 1
         pending?.cancel()
         pending = scope.launch {
             delay(2_000)
@@ -440,28 +491,15 @@ object Backend {
     private suspend fun push() {
         val current = generation
         if (!signedIn || mergedGeneration != current) return
-        val sent = changes
         val snapshot = UserStore.snapshot()
         try {
             client.postgrest.rpc("sync_user_state", buildJsonObject {
                 put("state", UserStore.json.encodeToJsonElement(UserState.serializer(), snapshot))
             })
-            // Nothing changed while the request was out: the server has it all.
-            if (current == generation && sent == changes) Prefs.putBool(UNSAVED_KEY, false)
-            Prefs.putString(SAVED_USER_KEY, client.auth.currentUserOrNull()?.id)
+            if (current == generation) save(snapshot, SENT_KEY)
         } catch (error: Exception) {
             if (error is CancellationException) throw error
             // Kept locally; the next change retries.
         }
     }
-}
-
-/** The rule that decides whether the server's copy is fetched first. Pure, for the tests. */
-object SyncRules {
-    /**
-     * Unsaved changes made here for this same account are newer than the
-     * server's copy: they are pushed without merging, so a removal stays removed.
-     */
-    fun pushWithoutMerge(unsaved: Boolean, user: String?, savedUser: String?): Boolean =
-        unsaved && user != null && user == savedUser
 }

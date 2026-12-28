@@ -246,8 +246,8 @@ object UserStore {
      * Join the server's copy with what is on the device, keep the result, and
      * return it. Nothing is sent from here: `Backend` pushes afterwards.
      */
-    fun merge(remote: UserState): UserState {
-        val merged = snapshot().merged(remote)
+    fun merge(remote: UserState, sent: UserState? = null, seen: UserState? = null): UserState {
+        val merged = snapshot().merged(remote, sent, seen)
         adopt(merged)
         return merged
     }

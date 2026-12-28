@@ -59,9 +59,17 @@ struct UserState: Codable {
             && review.isEmpty && onboarding.isEmpty && activityDays.isEmpty
     }
 
-    /// This state (the device's) joined with the server's copy. Nothing is
-    /// lost on either side, and merging twice with the same copy changes nothing.
-    func merged(with remote: UserState) -> UserState {
+    /// This state (the device's) joined with the server's copy.
+    ///
+    /// Without `sent` (first meeting with this account) both are added up and
+    /// nothing is lost. With it, a word missing on one side can be told from a
+    /// word added on the other, so removals are kept too:
+    /// - `sent` is what device and server last agreed on. What it holds and the
+    ///   device does not was removed here.
+    /// - `seen` is the server's copy as last read. What it held and the server no
+    ///   longer does was removed on another device. (`sent` alone would not tell:
+    ///   the server leaves out the words it does not know.)
+    func merged(with remote: UserState, sent: UserState? = nil, seen: UserState? = nil) -> UserState {
         var result = self
 
         // Name and answers: the device's when it has them.
@@ -74,50 +82,57 @@ struct UserState: Codable {
             }
         }
 
-        // Settings: the device's, unless it still has the default and the server does not.
-        if theme == 0 {
-            result.theme = remote.theme
-        }
-        if iconCharacter == 0 && iconBackground == 0 {
-            result.iconCharacter = remote.iconCharacter
-            result.iconBackground = remote.iconBackground
+        // Settings: the device's. On a first meeting, the server's if the device still has the default.
+        if sent == nil {
+            if theme == 0 {
+                result.theme = remote.theme
+            }
+            if iconCharacter == 0 && iconBackground == 0 {
+                result.iconCharacter = remote.iconCharacter
+                result.iconBackground = remote.iconBackground
+            }
         }
 
         // Favorites: the device's order, then what only the server has.
-        var knownFavorites = Set(favorites)
-        for lemma in remote.favorites {
-            if knownFavorites.insert(lemma).inserted {
-                result.favorites.append(lemma)
-            }
-        }
+        result.favorites = UserState.join(favorites, remote.favorites, sent: sent?.favorites, seen: seen?.favorites)
 
         // Collections: joined by id; one the device does not know joins the
         // device's collection of the same name, so that signing out and back
         // in (which renews the ids) does not double them.
-        for theirs in remote.collections {
-            var index = result.collections.firstIndex(where: { $0.id == theirs.id })
-            if index == nil {
-                index = collections.firstIndex(where: { $0.name == theirs.name })
-            }
-            if let index {
-                for lemma in theirs.words {
-                    if !result.collections[index].words.contains(lemma) {
-                        result.collections[index].words.append(lemma)
-                    }
+        let kept = Set(UserState.join(collections.map(\.id), remote.collections.map(\.id),
+                                      sent: sent?.collections.map(\.id), seen: seen?.collections.map(\.id)))
+        result.collections = collections.filter { kept.contains($0.id) }
+        let own = result.collections
+        for theirs in remote.collections where kept.contains(theirs.id) {
+            let before = sent?.collections.first(where: { $0.id == theirs.id })
+            if let index = own.firstIndex(where: { $0.id == theirs.id }) {
+                result.collections[index].words = UserState.join(
+                    result.collections[index].words, theirs.words, sent: before?.words,
+                    seen: seen?.collections.first(where: { $0.id == theirs.id })?.words)
+                if let before, before.name == own[index].name {
+                    result.collections[index].name = theirs.name
                 }
+            } else if let index = own.firstIndex(where: { $0.name == theirs.name }) {
+                result.collections[index].words = UserState.join(result.collections[index].words, theirs.words)
             } else {
                 result.collections.append(theirs)
             }
         }
 
         // Own words: joined by id; the same word written the same way is kept once.
-        for theirs in remote.customWords {
-            let known = result.customWords.contains(where: { mine in
-                mine.id == theirs.id
-                    || (mine.word == theirs.word && mine.partOfSpeech == theirs.partOfSpeech
-                        && mine.definition == theirs.definition)
-            })
-            if !known {
+        let keptWords = Set(UserState.join(customWords.map(\.id), remote.customWords.map(\.id),
+                                           sent: sent?.customWords.map(\.id), seen: seen?.customWords.map(\.id)))
+        result.customWords = customWords.filter { keptWords.contains($0.id) }
+        for theirs in remote.customWords where keptWords.contains(theirs.id) {
+            if let index = result.customWords.firstIndex(where: { $0.id == theirs.id }) {
+                // Edited on another device and not here.
+                if result.customWords[index] == sent?.customWords.first(where: { $0.id == theirs.id }) {
+                    result.customWords[index] = theirs
+                }
+            } else if !result.customWords.contains(where: { mine in
+                mine.word == theirs.word && mine.partOfSpeech == theirs.partOfSpeech
+                    && mine.definition == theirs.definition
+            }) {
                 result.customWords.append(theirs)
             }
         }
@@ -129,6 +144,10 @@ struct UserState: Codable {
                 continue
             }
             latest[entry.lemma] = entry.seenAt
+        }
+        // Taken off the history here since the last push.
+        for lemma in Set((sent?.history ?? []).map(\.lemma)).subtracting(history.map(\.lemma)) {
+            latest[lemma] = nil
         }
         var entries: [HistoryEntry] = []
         for (lemma, seenAt) in latest {
@@ -142,18 +161,31 @@ struct UserState: Codable {
         }
         result.history = Array(entries.prefix(500))
 
-        // Review: the higher box.
+        // Review: the box of whichever side moved since the last push (a wrong
+        // answer lowers it), the higher one when both or neither can be told.
         for (lemma, box) in remote.review {
-            if let mine = result.review[lemma], mine >= box {
+            let before = sent?.review[lemma]
+            guard let mine = review[lemma] else {
+                if before == nil { result.review[lemma] = box }
                 continue
             }
-            result.review[lemma] = box
+            if let before, before == box { continue }
+            result.review[lemma] = mine == before ? box : max(mine, box)
         }
 
         // Active days: all of them, in order.
         result.activityDays = Set(activityDays).union(remote.activityDays).sorted()
 
         return result
+    }
+
+    /// The device's list, then what only the server has, without what either side removed.
+    private static func join(_ mine: [String], _ theirs: [String],
+                             sent: [String]? = nil, seen: [String]? = nil) -> [String] {
+        let sent = Set(sent ?? []), seen = Set(seen ?? []), online = Set(theirs)
+        var known = Set(mine)
+        let kept = mine.filter { online.contains($0) || !(sent.contains($0) && seen.contains($0)) }
+        return kept + theirs.filter { !sent.contains($0) && known.insert($0).inserted }
     }
 }
 
@@ -437,8 +469,8 @@ final class UserStore: ObservableObject {
     /// Join the server's copy with what is on the device, keep the result, and
     /// return it. Nothing is sent from here: `Backend` pushes afterwards.
     @discardableResult
-    func merge(_ remote: UserState) -> UserState {
-        let merged = snapshot().merged(with: remote)
+    func merge(_ remote: UserState, sent: UserState? = nil, seen: UserState? = nil) -> UserState {
+        let merged = snapshot().merged(with: remote, sent: sent, seen: seen)
         adopt(merged)
         return merged
     }
