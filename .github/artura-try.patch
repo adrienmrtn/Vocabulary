@@ -1,66 +1,87 @@
-diff --git a/Artura/Review/ReviewDeck.swift b/Artura/Review/ReviewDeck.swift
-index f87f8b1d..cbf9c778 100644
---- a/Artura/Review/ReviewDeck.swift
-+++ b/Artura/Review/ReviewDeck.swift
-@@ -78,7 +78,12 @@ struct ReviewDeck: Identifiable {
+diff --git a/Artura/App/ArturaApp.swift b/Artura/App/ArturaApp.swift
+index cbaed6dc..7d9e1aaa 100644
+--- a/Artura/App/ArturaApp.swift
++++ b/Artura/App/ArturaApp.swift
+@@ -76,7 +76,7 @@ struct RootView: View {
+ 
+     var body: some View {
+         ZStack {
+-            app
++            app.safeAreaInset(edge: .trailing, spacing: 0) { Color.clear.frame(width: AppDebug.flag("fakeSide") ? 62 : 0) }
+             if splash {
+                 SplashView()
+                     .transition(.opacity)
+@@ -167,7 +167,7 @@ struct RootView: View {
+                     .transition(.opacity)
+             }
+         }
+-        .frame(maxWidth: .infinity)
++        .frame(minWidth: 0, maxWidth: .infinity)
+         .background(Palette.bg.ignoresSafeArea())
+         .background { SideReader { side = $0; screenWidth = $1 } }
+         .animation(.gentle, value: user.profile.onboarded)
+diff --git a/Artura/Core/WideLayout.swift b/Artura/Core/WideLayout.swift
+index 42d0e99e..be1d4535 100644
+--- a/Artura/Core/WideLayout.swift
++++ b/Artura/Core/WideLayout.swift
+@@ -39,6 +39,9 @@ private struct EdgeToEdge: ViewModifier {
+         content
+             .environment(\.sideInsets, side)
+             .ignoresSafeArea(.container, edges: .horizontal)
++            // The place given, whatever the content takes: measured on a content too wide, the sides would read
++            // zero, the content would fit again, the sides would come back… without end.
++            .frame(minWidth: AppDebug.flag("oldSide") ? nil : 0, maxWidth: AppDebug.flag("oldSide") ? nil : .infinity)
+             .background { SideReader { insets, _ in side = insets } }
+     }
+ }
+diff --git a/Artura/Feed/HomeFeedView.swift b/Artura/Feed/HomeFeedView.swift
+index fcea22a5..44dd47da 100644
+--- a/Artura/Feed/HomeFeedView.swift
++++ b/Artura/Feed/HomeFeedView.swift
+@@ -170,8 +170,24 @@ struct HomeFeedView: View {
+ 
+     // MARK: Top bar
+ 
++    /// The buttons come closer on a narrow screen (iPhone Duo closed: its clock takes one side). The history, also
++    /// in the library, is the first to go.
+     private var topBar: some View {
+-        HStack(spacing: 8) {
++        ViewThatFits(in: AppDebug.flag("oldSide") ? [] : .horizontal) {
++            bar(spacing: 8)
++            bar(spacing: 3)
++            bar(spacing: 3, history: false)
++        }
++        .padding(.horizontal, 16)
++        .padding(.top, 6)
++        .padding(.bottom, 10)
++        .pageColumn(FeedCard.wideColumn)
++        // Blue header behind the buttons, up to the top of the screen.
++        .background(Palette.sky.ignoresSafeArea(edges: .top))
++    }
++
++    private func bar(spacing: CGFloat, history: Bool = true) -> some View {
++        HStack(spacing: spacing) {
+             barButton(pro.isPro ? "crown.fill" : "crown", label: pro.isPro ? L("Artura Pro is active") : L("Discover Artura Pro"),
+                       tint: pro.isPro ? Palette.yellow : Palette.ink) {
+                 if !pro.isPro { showPaywall = true }
+@@ -184,17 +200,13 @@ struct HomeFeedView: View {
+                 Spacer(minLength: 0)
              }
  
-             // Name the artwork.
--            let otherTitles = all.filter { $0.id != art.id }.shuffled().prefix(3)
-+            // Several artworks share a title (The Kiss, David…): never twice the same one among the answers.
-+            var titles: Set = [art.title]
-+            var otherTitles: [Artwork] = []
-+            for other in all.shuffled() where otherTitles.count < 3 {
-+                if titles.insert(other.title).inserted { otherTitles.append(other) }
+-            barButton("clock.arrow.circlepath", label: L("History")) { sheet = .library(.history) }
++            if history {
++                barButton("clock.arrow.circlepath", label: L("History")) { sheet = .library(.history) }
 +            }
-             if otherTitles.count == 3 {
-                 let options = (otherTitles + [art]).shuffled()
-                 cards.append(ReviewCard(
-diff --git a/android/app/src/main/java/com/vikstudios/artura/review/ReviewDeck.kt b/android/app/src/main/java/com/vikstudios/artura/review/ReviewDeck.kt
-index 1a673e99..e5d4d7da 100644
---- a/android/app/src/main/java/com/vikstudios/artura/review/ReviewDeck.kt
-+++ b/android/app/src/main/java/com/vikstudios/artura/review/ReviewDeck.kt
-@@ -74,7 +74,8 @@ data class ReviewDeck(
-                 }
+             barButton("line.3.horizontal.decrease", label: filter.isActive ? L("Filter, %@ active", "\(filter.count)") : L("Filter"),
+                       badge: filter.count) { sheet = .filter }
+             barButton("magnifyingglass", label: L("Search")) { sheet = .search }
+         }
+-        .padding(.horizontal, 16)
+-        .padding(.top, 6)
+-        .padding(.bottom, 10)
+-        .pageColumn(FeedCard.wideColumn)
+-        // Blue header behind the buttons, up to the top of the screen.
+-        .background(Palette.sky.ignoresSafeArea(edges: .top))
+     }
  
-                 // Name the artwork.
--                val otherTitles = all.filter { it.id != art.id }.shuffled().take(3)
-+                // Several artworks share a title (The Kiss, David…): never twice the same one among the answers.
-+                val otherTitles = all.filter { it.title != art.title }.shuffled().distinctBy { it.title }.take(3)
-                 if (otherTitles.size == 3) {
-                     val options = (otherTitles + art).shuffled()
-                     cards += ReviewCard(
-diff --git a/android/app/src/test/java/com/vikstudios/artura/ReviewDeckTest.kt b/android/app/src/test/java/com/vikstudios/artura/ReviewDeckTest.kt
-new file mode 100644
-index 00000000..29c91157
---- /dev/null
-+++ b/android/app/src/test/java/com/vikstudios/artura/ReviewDeckTest.kt
-@@ -0,0 +1,28 @@
-+package com.vikstudios.artura
-+
-+import com.vikstudios.artura.core.L
-+import com.vikstudios.artura.data.Artwork
-+import com.vikstudios.artura.review.ReviewDeck
-+import org.junit.Assert.assertEquals
-+import org.junit.Assert.assertTrue
-+import org.junit.Test
-+import org.junit.runner.RunWith
-+import org.robolectric.RobolectricTestRunner
-+
-+@RunWith(RobolectricTestRunner::class)
-+class ReviewDeckTest {
-+    /** Klimt, Rodin and Hayez all made a "Kiss": offered together, the right answer was there twice, once marked wrong. */
-+    @Test fun aTitleIsNeverOfferedTwice() {
-+        val all = listOf("The Kiss", "The Kiss", "The Kiss", "David", "David", "Medusa", "Ophelia").mapIndexed { i, title ->
-+            Artwork(id = "$i", title = title, artist = "Artist $i", year = 1900 + i, yearLabel = "${1900 + i}", museum = "", movementId = "m", image = "art_nuit")
-+        }
-+        repeat(50) {
-+            val named = ReviewDeck.practice("", all, all, limit = 100).cards.filter { it.prompt == L("What is this artwork called?") }
-+            assertTrue(named.isNotEmpty())
-+            for (card in named) {
-+                assertEquals(4, card.choices.map { it.title }.toSet().size)
-+                assertTrue(card.choices.any { it.id == card.correct })
-+            }
-+        }
-+    }
-+}
+     private func barButton(_ symbol: String, label: String, tint: Color = Palette.ink, badge: Int = 0,

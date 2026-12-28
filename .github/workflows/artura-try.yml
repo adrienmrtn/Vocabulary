@@ -114,9 +114,10 @@ jobs:
           try() { N=$1; shift; xcrun simctl terminate $D $B 2>/dev/null; O=$(xcrun simctl launch $D $B -demoProfile YES -noSplash YES "$@"); sleep 15; ps -o %cpu= -p ${O##* } | sed "s/^/PROBE $N cpu/"
             xcrun simctl io $D screenshot --display=1 $N.png >/dev/null 2>&1; sips -Z 900 -s format jpeg -s formatOptions 55 $N.png --out $N.jpg >/dev/null; echo "SHOT-BEGIN $N.jpg"; base64 -i $N.jpg | fold -w 4000; echo "SHOT-END"; }
           APP=build/Build/Products/Debug-iphonesimulator/Artura.app
-          make; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D $APP; try warm; try before
-          git apply ../here/.github/artura-try.patch; make; xcrun simctl install $D $APP; try warm2; try after; sample ${O##* } 3 -file s.txt >/dev/null 2>&1; sed -n '/Call graph/,/Total number/p' s.txt | cut -c1-230 | head -260 | sed 's/^/STACK /'
-          for F in noTop noSide noPage noDrift noHint noArt; do try $F -$F YES; done
+          git apply ../here/.github/artura-try.patch; make; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D $APP; try warm
+          try home; ps -o %cpu= -p ${O##* }; sample ${O##* } 3 -file s.txt >/dev/null 2>&1; sed -n '/Call graph/,/Total number/p' s.txt | cut -c1-230 | head -120 | sed 's/^/STACK /'
+          try lesson -openArtwork perle; try plans -paywall plans; try quizwall -paywall quiz; try quiz -openQuiz YES; try explore -appTab explore; try homefr -AppleLanguages "(fr)"; try homeel -AppleLanguages "(el)"
+          git stash -q; make; xcrun simctl install $D $APP; try before
   hang2:
     if: contains(github.event.head_commit.message, '[hangtwo]')
     runs-on: macos-15-intel
@@ -137,9 +138,10 @@ jobs:
           stack() { sample ${O##* } 3 -file s.txt >/dev/null 2>&1; sed -n '/Call graph/,/Total number/p' s.txt | cut -c1-260 | head -220 | sed "s/^/STACK $1 /"; }
           xcrun simctl install $D build/Build/Products/Debug-iphonesimulator/Artura.app
           X="-onbName Max -onbStep trial -onbPreviewOffer YES -onbExitOffer YES"; BIG="-UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibility"
-          try warm; try side0 -demoProfile YES; try side -demoProfile YES -fakeSide YES; stack side
-          try exitL $X ${BIG}L; stack exitL; try exitM $X ${BIG}M; try exitXL $X ${BIG}XL; try exitXXL $X -UIPreferredContentSizeCategoryName UICTContentSizeCategoryXXL
-          for F in noTop noSide noPage noDrift noHint noArt; do try $F -demoProfile YES -fakeSide YES -$F YES; done
+          try warm; try side -demoProfile YES -fakeSide YES; stack side
+          try exitL $X ${BIG}L; stack exitL; try exitM $X ${BIG}M
+          try sidefr -demoProfile YES -fakeSide YES -AppleLanguages "(fr)"; try side0 -demoProfile YES
+          try sideOld -demoProfile YES -fakeSide YES -oldSide YES; stack sideOld
   oldxcode:
     if: contains(github.event.head_commit.message, '[oldxcode]')
     runs-on: macos-15-intel
@@ -255,3 +257,4 @@ jobs:
 # try 1798495532
 # try 1798496698
 # try 1798498026
+# try 1798498469
