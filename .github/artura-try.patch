@@ -1172,7 +1172,7 @@ index b4c81c49..08089254 100644
      }
  
 diff --git a/Artura/Learn/LessonPaywall.swift b/Artura/Learn/LessonPaywall.swift
-index 160aee36..e4c3b02b 100644
+index 160aee36..bf8dbb69 100644
 --- a/Artura/Learn/LessonPaywall.swift
 +++ b/Artura/Learn/LessonPaywall.swift
 @@ -19,6 +19,7 @@ struct LessonPaywall: View {
@@ -1203,7 +1203,7 @@ index 160aee36..e4c3b02b 100644
                  .clipShape(ArcHeaderShape())
                  .overlay(alignment: .bottom) {
                      Image(systemName: "lock.fill")
-@@ -60,104 +61,102 @@ struct LessonPaywall: View {
+@@ -60,104 +61,99 @@ struct LessonPaywall: View {
                  }
                  .ignoresSafeArea(edges: .top)
  
@@ -1349,25 +1349,23 @@ index 160aee36..e4c3b02b 100644
 -                        if pro.isPro {
 -                            Haptics.success()
 -                            onUnlocked()
+-                        }
 +                    TextLinkButton(title: closeTitle) {
 +                        Analytics.track("paywall_closed", ["kind": "lesson", "title": title, "artwork": artwork.id])
 +                        if !pro.isPro { PromoCenter.shared.fire(.afterPaywall, delay: 0.8) }
 +                        onClose()
-+                    }
+                     }
 +                        .opacity(canClose ? 1 : 0)
 +                        .disabled(!canClose)
-+                    Button(L("Restore purchases")) {
++                    LegalLinks(onRestore: {
 +                        Task {
 +                            await pro.restore()
 +                            if pro.isPro {
 +                                Haptics.success()
 +                                onUnlocked()
 +                            }
-                         }
-                     }
-+                    .font(.figtree(12))
-+                    .foregroundStyle(Palette.muted)
-+                    .frame(minHeight: 36)
++                        }
++                    })
                  }
 -                .font(.figtree(12))
 -                .foregroundStyle(Palette.muted)
@@ -1466,7 +1464,7 @@ index aaafd9e4..3a96d1ba 100644
                      .zoomable(artwork)
                  if let caption = block.caption {
 diff --git a/Artura/Learn/QuizView.swift b/Artura/Learn/QuizView.swift
-index 5f25abbe..acb50269 100644
+index 5f25abbe..912a8d9f 100644
 --- a/Artura/Learn/QuizView.swift
 +++ b/Artura/Learn/QuizView.swift
 @@ -7,10 +7,14 @@ struct QuizView: View {
@@ -1490,7 +1488,7 @@ index 5f25abbe..acb50269 100644
              }
 +            .padding(.horizontal, 24)
 +
-+          FitScroll { VStack(alignment: .leading, spacing: 14) {
++          FitScroll(showsEnd: short && selected != nil) { VStack(alignment: .leading, spacing: 14) {
  
              VStack(alignment: .leading, spacing: 8) {
                  TagPill(text: L("Question %@ of %@", "\(index + 1)", "\(artwork.quiz.count)"))
@@ -1866,6 +1864,19 @@ index 7dd2bffd..5c20b9b4 100644
          }
          .padding(.horizontal, 22)
      }
+diff --git a/Artura/Main/SupportSection.swift b/Artura/Main/SupportSection.swift
+index 3c6368e0..8fa40587 100644
+--- a/Artura/Main/SupportSection.swift
++++ b/Artura/Main/SupportSection.swift
+@@ -158,6 +158,8 @@ struct SupportSection: View {
+             .padding(.horizontal, 16)
+             .background(RoundedRectangle(cornerRadius: 16).fill(Palette.card))
+ 
++            LegalLinks()
++
+             // Test builds only (Xcode, TestFlight): opens the special offer whatever the rules say.
+             if PromoCenter.isTestBuild {
+                 Text("Tests").font(.aHeading).foregroundStyle(Palette.ink).padding(.top, 4)
 diff --git a/Artura/Onboarding/OnboardingFlow.swift b/Artura/Onboarding/OnboardingFlow.swift
 index 64d84240..c4134aae 100644
 --- a/Artura/Onboarding/OnboardingFlow.swift
@@ -2059,10 +2070,10 @@ index 40fb48cb..600318ed 100644
  
  // MARK: - The character: the Mona Lisa
 diff --git a/Artura/Onboarding/OnboardingPaywall.swift b/Artura/Onboarding/OnboardingPaywall.swift
-index 1e39ceff..5560f409 100644
+index 1e39ceff..c1445033 100644
 --- a/Artura/Onboarding/OnboardingPaywall.swift
 +++ b/Artura/Onboarding/OnboardingPaywall.swift
-@@ -5,10 +5,9 @@ import StoreKit
+@@ -5,10 +5,33 @@ import StoreKit
  // how the trial works, then the last-minute offer when leaving.
  
  enum Legal {
@@ -2073,10 +2084,34 @@ index 1e39ceff..5560f409 100644
 +    /// Artura's own pages, on the site of Vik Studios (the ones the store listings point to).
 +    static let terms = URL(string: "https://vikstudios.com/artura/terms")
 +    static let privacy = URL(string: "https://vikstudios.com/artura")
++}
++
++/// Terms, privacy policy and, on the paywalls, the button that restores the purchases.
++struct LegalLinks: View {
++    var onRestore: (() -> Void)?
++
++    var body: some View {
++        HStack(spacing: 8) {
++            if let terms = Legal.terms {
++                Link(L("Terms"), destination: terms).frame(maxWidth: .infinity)
++            }
++            if let privacy = Legal.privacy {
++                Link(L("Privacy Policy"), destination: privacy).frame(maxWidth: .infinity)
++            }
++            if let onRestore {
++                Button(L("Restore Purchase"), action: onRestore).frame(maxWidth: .infinity)
++            }
++        }
++        .font(.figtree(13))
++        .foregroundStyle(Palette.muted)
++        .tint(Palette.muted)
++        .multilineTextAlignment(.center)
++        .frame(minHeight: 40)
++    }
  }
  
  private func dayCountWord(_ days: Int) -> String {
-@@ -605,7 +604,8 @@ struct TrialTimelineScreen: View {
+@@ -605,7 +628,8 @@ struct TrialTimelineScreen: View {
  struct TrialScreen: View {
      @EnvironmentObject private var pro: ProStore
      @EnvironmentObject private var user: UserStore
@@ -2086,7 +2121,7 @@ index 1e39ceff..5560f409 100644
      /// The same subscription with a longer trial, offered when closing.
      let extendedOffer: TrialOffer?
      /// True if the visitor asked to be reminded the day before the trial ends.
-@@ -616,12 +616,21 @@ struct TrialScreen: View {
+@@ -616,12 +640,21 @@ struct TrialScreen: View {
      @State private var showExitOffer = OnboardingDebug.flag("onbExitOffer")
      @State private var exitOfferSeen = false
      @State private var showPlans = false
@@ -2110,7 +2145,7 @@ index 1e39ceff..5560f409 100644
          // L: highlighted first half of "Try 3 days for free, then $4.99 per month (billed yearly at $59.99)"
          var free = AttributedString(L(" Try %@ days for free, ", "\(offer.trialDays)"))
          free.foregroundColor = Palette.blue
-@@ -650,36 +659,24 @@ struct TrialScreen: View {
+@@ -650,36 +683,24 @@ struct TrialScreen: View {
              }
              .padding(.leading, 8)
  
@@ -2160,7 +2195,7 @@ index 1e39ceff..5560f409 100644
  
              VStack(spacing: 6) {
                  if let error = pro.lastError {
-@@ -701,21 +698,25 @@ struct TrialScreen: View {
+@@ -701,21 +722,25 @@ struct TrialScreen: View {
              // The action, on a pale blue band
              VStack(spacing: 0) {
                  Button {
@@ -2192,13 +2227,24 @@ index 1e39ceff..5560f409 100644
              }
              .padding(.horizontal, 16)
              .padding(.top, 14)
-@@ -735,12 +736,15 @@ struct TrialScreen: View {
-             .font(.figtree(13))
-             .foregroundStyle(Palette.muted)
-             .tint(Palette.muted)
+@@ -723,24 +748,14 @@ struct TrialScreen: View {
+             .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Palette.mist))
+             .padding(.horizontal, 8)
+ 
+-            HStack(spacing: 0) {
+-                if let terms = Legal.terms {
+-                    Link(L("Terms"), destination: terms).frame(maxWidth: .infinity)
+-                }
+-                if let privacy = Legal.privacy {
+-                    Link(L("Privacy Policy"), destination: privacy).frame(maxWidth: .infinity)
+-                }
+-                Button(L("Restore Purchase")) { restore() }.frame(maxWidth: .infinity)
+-            }
+-            .font(.figtree(13))
+-            .foregroundStyle(Palette.muted)
+-            .tint(Palette.muted)
 -            .frame(height: 40)
-+            .multilineTextAlignment(.center)
-+            .frame(minHeight: 40)
++            LegalLinks(onRestore: restore)
              .padding(.horizontal, 16)
          }
          .padding(.bottom, 4)
@@ -2209,7 +2255,7 @@ index 1e39ceff..5560f409 100644
          .task {
              try? await Task.sleep(nanoseconds: UInt64(closeDelay * 1_000_000_000))
              withAnimation(.easeInOut(duration: 0.9)) { canClose = true }
-@@ -752,7 +756,7 @@ struct TrialScreen: View {
+@@ -752,7 +767,7 @@ struct TrialScreen: View {
              }, firesPromo: false)
          }
          .sheet(isPresented: $showExitOffer) {
@@ -2218,7 +2264,7 @@ index 1e39ceff..5560f409 100644
                  ExitOfferSheet(pro: pro, offer: extendedOffer, baseDays: offer.trialDays,
                                 basePrice: offer.yearlyPrice, discount: discount(of: extendedOffer),
                                 firstName: user.profile.firstName,
-@@ -769,8 +773,41 @@ struct TrialScreen: View {
+@@ -769,8 +784,41 @@ struct TrialScreen: View {
          }
      }
  
@@ -2260,7 +2306,7 @@ index 1e39ceff..5560f409 100644
      private func close() {
          // One last offer before leaving, only once.
          if !presentExitOffer() { leave() }
-@@ -791,7 +828,7 @@ struct TrialScreen: View {
+@@ -791,7 +839,7 @@ struct TrialScreen: View {
      private func presentExitOffer() -> Bool {
          // A special offer that takes the place of the exit offer (see `PromoCenter`).
          if PromoCenter.shared.replacesExitOffer() { return false }
@@ -2269,7 +2315,7 @@ index 1e39ceff..5560f409 100644
                extendedOffer.trialDays > offer.trialDays || discount(of: extendedOffer) > 0 else { return false }
          exitOfferSeen = true
          Haptics.press()
-@@ -802,14 +839,14 @@ struct TrialScreen: View {
+@@ -802,14 +850,14 @@ struct TrialScreen: View {
  
      /// How much cheaper the gift offer is than the regular yearly price, in percent (0 if it isn't).
      private func discount(of gift: TrialOffer) -> Int {
@@ -2286,7 +2332,7 @@ index 1e39ceff..5560f409 100644
              showExitOffer = false
              onFinish()
              return
-@@ -872,6 +909,7 @@ struct ExitOfferSheet: View {
+@@ -872,6 +920,7 @@ struct ExitOfferSheet: View {
      @State private var stamped = false
      /// "No thanks" appears after a few seconds.
      @State private var canDecline = false
@@ -2294,7 +2340,7 @@ index 1e39ceff..5560f409 100644
      private let declineDelay: Double = 3
  
      private var extraDays: Int { max(0, offer.trialDays - baseDays) }
-@@ -885,8 +923,9 @@ struct ExitOfferSheet: View {
+@@ -885,8 +934,9 @@ struct ExitOfferSheet: View {
  
      var body: some View {
          VStack(spacing: 0) {
@@ -2305,7 +2351,7 @@ index 1e39ceff..5560f409 100644
                  VStack(spacing: 6) {
                      Text(title)
                          .font(.figtree(26, .bold))
-@@ -910,6 +949,7 @@ struct ExitOfferSheet: View {
+@@ -910,6 +960,7 @@ struct ExitOfferSheet: View {
                  .enter(2)
  
              Spacer(minLength: 10)
@@ -2313,7 +2359,7 @@ index 1e39ceff..5560f409 100644
  
              VStack(spacing: 4) {
                  if let error = pro.lastError {
-@@ -946,10 +986,11 @@ struct ExitOfferSheet: View {
+@@ -946,10 +997,11 @@ struct ExitOfferSheet: View {
                      .multilineTextAlignment(.center)
                      .fixedSize(horizontal: false, vertical: true)
              }
@@ -2326,7 +2372,7 @@ index 1e39ceff..5560f409 100644
          .background(Palette.bg.ignoresSafeArea())
          .task {
              try? await Task.sleep(nanoseconds: UInt64(declineDelay * 1_000_000_000))
-@@ -1007,7 +1048,7 @@ struct ExitOfferSheet: View {
+@@ -1007,7 +1059,7 @@ struct ExitOfferSheet: View {
                          Text(L("%@ days free", "\(offer.trialDays)"))
                              .font(.figtree(30, .bold))
                              .foregroundStyle(Palette.ink)
@@ -2335,7 +2381,7 @@ index 1e39ceff..5560f409 100644
                              Text(L("%@ days", "\(baseDays)"))
                                  .font(.figtree(16, .medium))
                                  .foregroundStyle(Palette.muted)
-@@ -1021,7 +1062,7 @@ struct ExitOfferSheet: View {
+@@ -1021,7 +1073,7 @@ struct ExitOfferSheet: View {
                                  .frame(height: 20)
                          }
                      }
@@ -2344,7 +2390,7 @@ index 1e39ceff..5560f409 100644
                          HStack {
                              Text(L("Days 1–%@: your trial", "\(baseDays)"))
                                  .font(.figtree(13, .medium)).foregroundStyle(Palette.blue)
-@@ -1087,7 +1128,9 @@ struct ExitOfferSheet: View {
+@@ -1087,7 +1139,9 @@ struct ExitOfferSheet: View {
          .accessibilityElement(children: .ignore)
          .accessibilityLabel(noTrial
              ? L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -2355,7 +2401,7 @@ index 1e39ceff..5560f409 100644
              ? L("Visitor pass: %@ days free, then %@ per year instead of %@", "\(offer.trialDays)", offer.yearlyPrice, basePrice)
              : discount > 0
              ? L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "\(offer.trialDays)", "\(baseDays)", offer.yearlyPrice, basePrice)
-@@ -1105,6 +1148,29 @@ private struct Line: Shape {
+@@ -1105,6 +1159,29 @@ private struct Line: Shape {
      }
  }
  
@@ -2385,7 +2431,7 @@ index 1e39ceff..5560f409 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  struct PaywallScreen: View {
-@@ -1113,6 +1179,7 @@ struct PaywallScreen: View {
+@@ -1113,6 +1190,7 @@ struct PaywallScreen: View {
      /// Closing without subscribing may bring a special offer (see `PromoCenter`); not from inside the onboarding.
      var firesPromo: Bool = true
      @State private var yearlySelected = true
@@ -2393,16 +2439,16 @@ index 1e39ceff..5560f409 100644
  
      private let benefits = [
          L("Every lesson, as many as you like each day"),
-@@ -1132,7 +1199,7 @@ struct PaywallScreen: View {
+@@ -1132,7 +1210,7 @@ struct PaywallScreen: View {
          VStack(spacing: 0) {
              ZStack(alignment: .topTrailing) {
                  ArtImage(name: "ill_premium", anchor: UnitPoint(x: 0.5, y: 0.4))
 -                    .frame(height: 240)
-+                    .frame(height: short ? 150 : 240)
++                    .frame(height: short ? 110 : 240)
                      .clipShape(ArcHeaderShape())
                      .ignoresSafeArea(edges: .top)
                  Button(action: close) {
-@@ -1147,75 +1214,72 @@ struct PaywallScreen: View {
+@@ -1147,75 +1225,69 @@ struct PaywallScreen: View {
                  .accessibilityLabel(L("Close and continue for free"))
                  .padding(.trailing, 16)
                  .padding(.top, 8)
@@ -2437,9 +2483,7 @@ index 1e39ceff..5560f409 100644
 -                }
 -                .frame(maxWidth: .infinity, alignment: .leading)
 -                .padding(.horizontal, 6)
-+                    .frame(maxWidth: .infinity, alignment: .leading)
-+                    .padding(.horizontal, 6)
- 
+-
 -                planRow(title: L("Yearly"), price: pro.yearly.map { L("%@ per year", $0.displayPrice) }, badge: pro.yearly?.trialDays.map { L("%@ days free", "\($0)") }, selected: yearlySelected) {
 -                    yearlySelected = true
 -                }
@@ -2454,7 +2498,9 @@ index 1e39ceff..5560f409 100644
 -            .padding(.top, -20)
 -
 -            Spacer(minLength: 12)
--
++                    .frame(maxWidth: .infinity, alignment: .leading)
++                    .padding(.horizontal, 6)
+ 
 -            VStack(spacing: 2) {
 -                Button {
 -                    purchase()
@@ -2498,7 +2544,7 @@ index 1e39ceff..5560f409 100644
 +                               action: purchase)
 +
 +                    TextLinkButton(title: L("Not now"), action: close)
-+                    Button(L("Restore purchases")) {
++                    LegalLinks(onRestore: {
 +                        Task {
 +                            await pro.restore()
 +                            if pro.isPro {
@@ -2506,10 +2552,8 @@ index 1e39ceff..5560f409 100644
 +                                onClose()
 +                            }
                          }
-                     }
-+                    .font(.figtree(12))
-+                    .foregroundStyle(Palette.muted)
-+                    .frame(minHeight: 44)
+-                    }
++                    })
                  }
 -                .font(.figtree(12))
 -                .foregroundStyle(Palette.muted)
@@ -2529,7 +2573,7 @@ index 1e39ceff..5560f409 100644
          .task {
              if pro.products.isEmpty { await pro.loadProducts() }
          }
-@@ -1233,7 +1297,8 @@ struct PaywallScreen: View {
+@@ -1233,7 +1305,8 @@ struct PaywallScreen: View {
                      Text(title).font(.bodyStrong).foregroundStyle(Palette.ink)
                  }
                  Spacer(minLength: 8)
@@ -7421,12 +7465,13 @@ index 68da819f..b06dbaa6 100644
          AnimatedVisibility(selected != null, enter = buttonEnter) {
              PillButton(if (index >= rounds.size - 1) L("See my score") else L("Next")) { advance() }
 diff --git a/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt b/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt
-index 2c589c87..57406e73 100644
+index 2c589c87..0d63d277 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/learn/LessonPaywall.kt
-@@ -1,5 +1,10 @@
+@@ -1,5 +1,11 @@
  package com.vikstudios.artura.learn
  
++import com.vikstudios.artura.onboarding.LegalLinks
 +import com.vikstudios.artura.onboarding.PlanButton
 +import com.vikstudios.artura.core.isShortScreen
 +import com.vikstudios.artura.core.FitScroll
@@ -7435,7 +7480,7 @@ index 2c589c87..57406e73 100644
  import android.app.Activity
  import androidx.compose.animation.core.animateFloatAsState
  import androidx.compose.animation.core.tween
-@@ -105,7 +110,7 @@ fun LessonPaywall(
+@@ -105,7 +111,7 @@ fun LessonPaywall(
  
      fun purchase() {
          val product = pro.yearly ?: return
@@ -7444,7 +7489,7 @@ index 2c589c87..57406e73 100644
          scope.launch {
              if (pro.purchase(activity, product)) { Haptics.success(); onUnlocked() }
          }
-@@ -113,7 +118,7 @@ fun LessonPaywall(
+@@ -113,7 +119,7 @@ fun LessonPaywall(
  
      Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding(), horizontalAlignment = Alignment.CenterHorizontally) {
          // The painting of the lesson, under the arc
@@ -7453,7 +7498,7 @@ index 2c589c87..57406e73 100644
              ArtImage(artwork.image, Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = artwork.focusPoint)
              Box(
                  Modifier.offset(y = (-12).dp).size(56.dp).clip(CircleShape).background(Palette.blue).border(4.dp, Palette.bg, CircleShape),
-@@ -121,8 +126,9 @@ fun LessonPaywall(
+@@ -121,8 +127,9 @@ fun LessonPaywall(
              ) { Icon(Icons.Rounded.Lock, null, tint = Color.White, modifier = Modifier.size(22.dp)) }
          }
  
@@ -7464,7 +7509,7 @@ index 2c589c87..57406e73 100644
              horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp),
          ) {
              Text(title, style = figtree(28, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
-@@ -131,7 +137,7 @@ fun LessonPaywall(
+@@ -131,7 +138,7 @@ fun LessonPaywall(
          }
  
          Column(
@@ -7473,7 +7518,7 @@ index 2c589c87..57406e73 100644
              verticalArrangement = Arrangement.spacedBy(10.dp),
          ) {
              Text(L("With Artura Pro, you also unlock:"), style = figtree(15, FontWeight.SemiBold), color = Palette.ink)
-@@ -143,19 +149,16 @@ fun LessonPaywall(
+@@ -143,19 +150,16 @@ fun LessonPaywall(
              }
          }
  
@@ -7498,7 +7543,22 @@ index 2c589c87..57406e73 100644
              TextLinkButton(closeTitle, Modifier.graphicsLayer { alpha = closeAlpha }) {
                  if (canClose) {
                      Analytics.track("paywall_closed", mapOf("kind" to "lesson", "title" to title, "artwork" to artwork.id))
-@@ -193,7 +196,7 @@ private fun NextLessonTimer(modifier: Modifier = Modifier) {
+@@ -163,13 +167,11 @@ fun LessonPaywall(
+                     onClose()
+                 }
+             }
+-            Box(Modifier.heightIn(min = 36.dp).pressable {
++            LegalLinks {
+                 scope.launch {
+                     pro.restore()
+                     if (pro.isPro) { Haptics.success(); onUnlocked() }
+                 }
+-            }, contentAlignment = Alignment.Center) {
+-                Text(L("Restore purchases"), style = figtree(12), color = Palette.muted)
+             }
+         }
+     }
+@@ -193,7 +195,7 @@ private fun NextLessonTimer(modifier: Modifier = Modifier) {
          }
      }
      Row(
@@ -7588,7 +7648,7 @@ index a646c9dd..e3cfecd6 100644
          val old = controller?.isAppearanceLightStatusBars
          controller?.isAppearanceLightStatusBars = false
 diff --git a/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt b/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt
-index 77905e1b..6b768cfe 100644
+index 77905e1b..28e015a2 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/learn/QuizView.kt
 @@ -1,5 +1,15 @@
@@ -7630,7 +7690,7 @@ index 77905e1b..6b768cfe 100644
                  )
              }
  
-+            FitScroll(verticalArrangement = Arrangement.spacedBy(14.dp), key = index) {
++            FitScroll(verticalArrangement = Arrangement.spacedBy(14.dp), showsEnd = short && selected != null, key = index) {
              AnimatedContent(
                  targetState = index,
                  transitionSpec = { (slideInHorizontally(tween(240)) { it } + fadeIn(tween(240))) togetherWith fadeOut(tween(200)) },
@@ -8016,7 +8076,7 @@ index 03cc3c19..556d16fc 100644
  }
  
 diff --git a/android/app/src/main/java/com/vikstudios/artura/main/SupportSection.kt b/android/app/src/main/java/com/vikstudios/artura/main/SupportSection.kt
-index e1e1c6d3..4c53d8e2 100644
+index e1e1c6d3..bb68aeb7 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/main/SupportSection.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/main/SupportSection.kt
 @@ -1,5 +1,8 @@
@@ -8028,7 +8088,24 @@ index e1e1c6d3..4c53d8e2 100644
  import android.app.TimePickerDialog
  import android.content.ActivityNotFoundException
  import android.content.Context
-@@ -312,8 +315,12 @@ private fun SettingRow(
+@@ -73,6 +76,7 @@ import com.vikstudios.artura.core.Palette
+ import com.vikstudios.artura.core.figtree
+ import com.vikstudios.artura.core.pressable
+ import com.vikstudios.artura.feed.AppLinks
++import com.vikstudios.artura.onboarding.LegalLinks
+ import com.vikstudios.artura.onboarding.PaywallScreen
+ import com.vikstudios.artura.onboarding.SignInButtons
+ import com.vikstudios.artura.services.SupabaseAuth
+@@ -183,6 +187,8 @@ fun SupportSection() {
+             }
+         }
+ 
++        LegalLinks()
++
+         // Test builds only (debug): opens the special offer whatever the rules say.
+         if (PromoCenter.isTestBuild) {
+             Text("Tests", style = AType.heading, color = Palette.ink, modifier = Modifier.padding(top = 4.dp))
+@@ -312,8 +318,12 @@ private fun SettingRow(
  }
  
  private fun pickTime(context: Context, minutes: Int, onPick: (Int) -> Unit) {
@@ -8249,7 +8326,7 @@ index ea5734b7..0aa56fc4 100644
              Modifier.padding(horizontal = 24.dp).offset(y = (-28).dp),
              horizontalAlignment = Alignment.CenterHorizontally,
 diff --git a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
-index 77bcf3e3..0d1ad835 100644
+index 77bcf3e3..f7e38da3 100644
 --- a/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
 +++ b/android/app/src/main/java/com/vikstudios/artura/onboarding/OnboardingPaywall.kt
 @@ -1,5 +1,11 @@
@@ -8278,7 +8355,7 @@ index 77bcf3e3..0d1ad835 100644
  }
  
  private fun dayCountWord(days: Int): String = when (days) {
-@@ -562,7 +567,7 @@ private fun TimelineRow(step: Int, revealed: Int, icon: androidx.compose.ui.grap
+@@ -562,11 +567,10 @@ private fun TimelineRow(step: Int, revealed: Int, icon: androidx.compose.ui.grap
  
  @OptIn(ExperimentalMaterial3Api::class)
  @Composable
@@ -8287,7 +8364,11 @@ index 77bcf3e3..0d1ad835 100644
      val pro = LocalPro.current
      val user = LocalUser.current
      val context = LocalContext.current
-@@ -574,13 +579,16 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+-    val uri = LocalUriHandler.current
+     val scope = rememberCoroutineScope()
+     var canClose by remember { mutableStateOf(false) }
+     var showExitOffer by remember { mutableStateOf(OnboardingDebug.flag("onbExitOffer")) }
+@@ -574,13 +578,16 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      var showPlans by remember { mutableStateOf(false) }
      /** Delay before the close button appears, in seconds. */
      val closeDelay = 6
@@ -8305,7 +8386,7 @@ index 77bcf3e3..0d1ad835 100644
          val ratio = BigDecimal.ONE - gift.yearlyAmount.divide(offer.yearlyAmount, 6, RoundingMode.HALF_UP)
          return (ratio.toDouble() * 100).roundToInt()
      }
-@@ -591,7 +599,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -591,7 +598,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
          // A special offer that takes the place of the exit offer (see PromoCenter).
          if (PromoCenter.replacesExitOffer()) return false
          val ext = extendedOffer ?: return false
@@ -8314,7 +8395,7 @@ index 77bcf3e3..0d1ad835 100644
          exitOfferSeen = true
          Haptics.press()
          Analytics.track("paywall_viewed", mapOf("kind" to "exit_offer", "product" to (ext.product?.id ?: "preview")))
-@@ -607,12 +615,12 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -607,12 +614,12 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
      fun buy(chosen: TrialOffer) {
          val product = chosen.product
          if (product == null) {
@@ -8329,7 +8410,7 @@ index 77bcf3e3..0d1ad835 100644
          scope.launch {
              val ok = pro.purchase(activity, product)
              if (ok) {
-@@ -652,16 +660,28 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -652,16 +659,28 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              ) { Icon(Icons.Rounded.Close, null, tint = Palette.muted.copy(alpha = 0.7f), modifier = Modifier.size(20.dp)) }
          }
  
@@ -8364,7 +8445,7 @@ index 77bcf3e3..0d1ad835 100644
                  // L: highlighted first half of "Try 3 days for free, then $4.99 per month (billed yearly at $59.99)"
                  withStyle(SpanStyle(color = Palette.blue, background = Palette.mist)) { append(L(" Try %@ days for free, ", "${offer.trialDays}")) }
                  // L: second half of the same sentence, after the highlighted "Try 3 days for free,"
-@@ -669,14 +689,15 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -669,14 +688,15 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              }
              Text(line, style = figtree(24, FontWeight.Medium).copy(lineHeight = 36.sp), textAlign = TextAlign.Center,
                  modifier = Modifier.semantics {
@@ -8383,7 +8464,7 @@ index 77bcf3e3..0d1ad835 100644
  
          Column(Modifier.padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red, textAlign = TextAlign.Center) }
-@@ -691,19 +712,27 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -691,26 +711,30 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
              Modifier.padding(horizontal = 8.dp).clip(RoundedCornerShape(24.dp)).background(Palette.mist)
                  .padding(horizontal = 16.dp).padding(top = 14.dp, bottom = 17.dp)
          ) {
@@ -8413,11 +8494,21 @@ index 77bcf3e3..0d1ad835 100644
          }
  
 -        Row(Modifier.fillMaxWidth().height(40.dp).padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-+        Row(Modifier.fillMaxWidth().heightIn(min = 40.dp).padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-             LegalLink(L("Terms"), Modifier.weight(1f)) { uri.openUri(Legal.terms) }
-             Legal.privacy?.let { url -> LegalLink(L("Privacy Policy"), Modifier.weight(1f)) { uri.openUri(url) } }
-             LegalLink(L("Restore Purchase"), Modifier.weight(1f)) {
-@@ -729,7 +758,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+-            LegalLink(L("Terms"), Modifier.weight(1f)) { uri.openUri(Legal.terms) }
+-            Legal.privacy?.let { url -> LegalLink(L("Privacy Policy"), Modifier.weight(1f)) { uri.openUri(url) } }
+-            LegalLink(L("Restore Purchase"), Modifier.weight(1f)) {
+-                scope.launch {
+-                    pro.restore()
+-                    if (pro.isPro) { Haptics.success(); onFinish() }
+-                }
++        LegalLinks(Modifier.padding(horizontal = 16.dp)) {
++            scope.launch {
++                pro.restore()
++                if (pro.isPro) { Haptics.success(); onFinish() }
+             }
+         }
+     }
+@@ -729,7 +753,7 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
          }
      }
      val ext = extendedOffer
@@ -8426,8 +8517,21 @@ index 77bcf3e3..0d1ad835 100644
          // No swiping the offer away, no back gesture, no tap outside: the only way out is "No thanks".
          ModalBottomSheet(
              onDismissRequest = {},
-@@ -754,8 +783,8 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+@@ -752,10 +776,21 @@ fun TrialScreen(offer: TrialOffer, extendedOffer: TrialOffer?, reminder: Boolean
+     }
+ }
  
++/** Terms, privacy policy and, on the paywalls, the button that restores the purchases. */
++@Composable
++fun LegalLinks(modifier: Modifier = Modifier, onRestore: (() -> Unit)? = null) {
++    val uri = LocalUriHandler.current
++    Row(modifier.fillMaxWidth().heightIn(min = 40.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
++        LegalLink(L("Terms"), Modifier.weight(1f)) { uri.openUri(Legal.terms) }
++        Legal.privacy?.let { url -> LegalLink(L("Privacy Policy"), Modifier.weight(1f)) { uri.openUri(url) } }
++        onRestore?.let { LegalLink(L("Restore Purchase"), Modifier.weight(1f), it) }
++    }
++}
++
  @Composable
  private fun LegalLink(title: String, modifier: Modifier, onClick: () -> Unit) {
 -    Box(modifier.height(40.dp).pressable(onClick = onClick), contentAlignment = Alignment.Center) {
@@ -8437,7 +8541,7 @@ index 77bcf3e3..0d1ad835 100644
      }
  }
  
-@@ -831,7 +860,8 @@ fun ExitOfferSheet(
+@@ -831,7 +866,8 @@ fun ExitOfferSheet(
          horizontalAlignment = Alignment.CenterHorizontally,
      ) {
          // The Mona Lisa holds the visitor back: she is the one offering the pass.
@@ -8447,7 +8551,7 @@ index 77bcf3e3..0d1ad835 100644
              Text(title, style = figtree(26, FontWeight.Bold), color = Palette.ink, textAlign = TextAlign.Center)
              Spacer(Modifier.height(6.dp))
              Text(
-@@ -851,7 +881,8 @@ fun ExitOfferSheet(
+@@ -851,7 +887,8 @@ fun ExitOfferSheet(
                  .semantics {
                      contentDescription = when {
                          noTrial -> L("Visitor pass: %@ per year instead of %@", offer.yearlyPrice, basePrice)
@@ -8457,7 +8561,7 @@ index 77bcf3e3..0d1ad835 100644
                              L("Visitor pass: %@ days free, then %@ per year instead of %@", "${offer.trialDays}", offer.yearlyPrice, basePrice)
                          discount > 0 ->
                              L("Visitor pass: %@ days free instead of %@, then %@ per year instead of %@", "${offer.trialDays}", "$baseDays", offer.yearlyPrice, basePrice)
-@@ -876,7 +907,7 @@ fun ExitOfferSheet(
+@@ -876,7 +913,7 @@ fun ExitOfferSheet(
                      Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                          Text(L("%@ days free", "${offer.trialDays}"), style = figtree(30, FontWeight.Bold), color = Palette.ink,
                              modifier = Modifier.alignByBaseline())
@@ -8466,7 +8570,7 @@ index 77bcf3e3..0d1ad835 100644
                              Text(L("%@ days", "$baseDays"), style = figtree(16, FontWeight.Medium).copy(textDecoration = TextDecoration.LineThrough),
                                  color = Palette.muted, modifier = Modifier.alignByBaseline())
                          }
-@@ -888,7 +919,7 @@ fun ExitOfferSheet(
+@@ -888,7 +925,7 @@ fun ExitOfferSheet(
                              Box(Modifier.weight(1f).height(20.dp).clip(RoundedCornerShape(7.dp)).background(c))
                          }
                      }
@@ -8475,7 +8579,7 @@ index 77bcf3e3..0d1ad835 100644
                          Row {
                              Text(L("Days 1–%@: your trial", "$baseDays"), style = figtree(13, FontWeight.Medium), color = Palette.blue)
                              Spacer(Modifier.weight(1f).width(8.dp))
-@@ -931,6 +962,7 @@ fun ExitOfferSheet(
+@@ -931,6 +968,7 @@ fun ExitOfferSheet(
          }
  
          Spacer(Modifier.height(10.dp))
@@ -8483,7 +8587,7 @@ index 77bcf3e3..0d1ad835 100644
  
          Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
-@@ -938,7 +970,7 @@ fun ExitOfferSheet(
+@@ -938,7 +976,7 @@ fun ExitOfferSheet(
                  if (pro.isPurchasing) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
                  else Text(if (noTrial) L("Unlock Artura Pro") else L("Get my %@-day pass", "${offer.trialDays}"), style = AType.bodyStrong, color = Color.White)
              }
@@ -8492,7 +8596,7 @@ index 77bcf3e3..0d1ad835 100644
                  contentAlignment = Alignment.Center) {
                  Text(L("No thanks"), style = figtree(15, FontWeight.Medium).copy(textDecoration = TextDecoration.Underline), color = Palette.muted)
              }
-@@ -949,6 +981,18 @@ fun ExitOfferSheet(
+@@ -949,6 +987,18 @@ fun ExitOfferSheet(
      }
  }
  
@@ -8511,7 +8615,7 @@ index 77bcf3e3..0d1ad835 100644
  // MARK: - Profile paywall (yearly or monthly choice)
  
  /**
-@@ -981,14 +1025,14 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -981,14 +1031,14 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
  
      fun purchase() {
          val product = selected ?: return
@@ -8524,11 +8628,11 @@ index 77bcf3e3..0d1ad835 100644
  
      Column(Modifier.fillMaxSize().background(Palette.bg).navigationBarsPadding(), horizontalAlignment = Alignment.CenterHorizontally) {
 -        Box(Modifier.fillMaxWidth().height(240.dp)) {
-+        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 140.dp else 240.dp)) {
++        Box(Modifier.fillMaxWidth().height(if (isShortScreen()) 104.dp else 240.dp)) {
              ArtImage("ill_premium", Modifier.fillMaxSize().clip(ArcHeaderShape), anchor = Offset(0.5f, 0.4f))
              Box(
                  Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(end = 16.dp, top = 8.dp).size(44.dp)
-@@ -998,11 +1042,11 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -998,11 +1048,11 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
              ) { Icon(Icons.Rounded.Close, null, tint = Palette.ink, modifier = Modifier.size(20.dp)) }
          }
  
@@ -8544,7 +8648,7 @@ index 77bcf3e3..0d1ad835 100644
              Column(Modifier.fillMaxWidth().padding(horizontal = 6.dp), verticalArrangement = Arrangement.spacedBy(9.dp)) {
                  benefits.forEachIndexed { i, benefit ->
                      Row(Modifier.appearUp(0.06 * i), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-@@ -1016,17 +1060,10 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
+@@ -1016,25 +1066,16 @@ fun PaywallScreen(firesPromo: Boolean = true, onClose: () -> Unit) {
              pro.lastError?.let { Text(it, style = AType.caption, color = Palette.red) }
          }
  
@@ -8563,9 +8667,18 @@ index 77bcf3e3..0d1ad835 100644
 +            // The monthly plan has no free trial.
 +            PlanButton(selected, if (selected?.trialDays == null) L("Continue") else L("Start free trial")) { purchase() }
              TextLinkButton(L("Not now"), onClick = { close() })
-             Box(Modifier.heightIn(min = 44.dp).pressable {
+-            Box(Modifier.heightIn(min = 44.dp).pressable {
++            LegalLinks {
                  scope.launch {
-@@ -1056,7 +1093,7 @@ private fun PlanRow(title: String, price: String?, badge: String?, selected: Boo
+                     pro.restore()
+                     if (pro.isPro) { Haptics.success(); onClose() }
+                 }
+-            }, contentAlignment = Alignment.Center) {
+-                Text(L("Restore purchases"), style = figtree(12), color = Palette.muted)
+             }
+         }
+     }
+@@ -1056,7 +1097,7 @@ private fun PlanRow(title: String, price: String?, badge: String?, selected: Boo
              if (badge != null) TagPill(badge)
              Text(title, style = AType.bodyStrong, color = Palette.ink)
          }
@@ -9344,10 +9457,10 @@ index ad13f713..c7206624 100644
      @Test fun giftBoxes() = capture("onb_giftbox") {
 diff --git a/android/app/src/test/java/com/vikstudios/artura/ProTest.kt b/android/app/src/test/java/com/vikstudios/artura/ProTest.kt
 new file mode 100644
-index 00000000..d39faa72
+index 00000000..0d2c0efa
 --- /dev/null
 +++ b/android/app/src/test/java/com/vikstudios/artura/ProTest.kt
-@@ -0,0 +1,57 @@
+@@ -0,0 +1,60 @@
 +package com.vikstudios.artura
 +
 +import com.android.billingclient.api.BillingClient.BillingResponseCode
@@ -9400,7 +9513,10 @@ index 00000000..d39faa72
 +    }
 +
 +    @Test fun theSavedProgressComesBack() {
-+        assertEquals(saved to emptyList<Profile>(), merge(Profile()) { saved })
++        val (phone, sent) = merge(Profile()) { saved }
++        assertEquals(listOf("perle"), phone.completedLessons)
++        // What is sent back never loses it.
++        assertEquals(sent.map { listOf("perle") }, sent.map { it.completedLessons })
 +        // Nothing saved yet: this phone's progress is.
 +        assertEquals(saved to listOf(saved), merge(saved) { null })
 +    }
@@ -9511,10 +9627,10 @@ index 00000000..6fd46f41
 +}
 diff --git a/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt b/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt
 new file mode 100644
-index 00000000..f4b0c20e
+index 00000000..e310c9f6
 --- /dev/null
 +++ b/android/app/src/test/java/com/vikstudios/artura/SmallCaptures.kt
-@@ -0,0 +1,122 @@
+@@ -0,0 +1,121 @@
 +package com.vikstudios.artura
 +
 +import androidx.compose.material3.LocalTextStyle
@@ -9527,7 +9643,6 @@ index 00000000..f4b0c20e
 +import androidx.compose.ui.test.onLast
 +import androidx.compose.ui.test.assertIsDisplayed
 +import androidx.compose.ui.test.onAllNodesWithText
-+import androidx.compose.ui.test.onFirst
 +import androidx.compose.ui.test.performClick
 +import androidx.test.core.app.ApplicationProvider
 +import com.github.takahirom.roborazzi.captureRoboImage
@@ -9604,7 +9719,7 @@ index 00000000..f4b0c20e
 +        }
 +        rule.mainClock.advanceTimeBy(7000)
 +        tap.forEach { text ->
-+            rule.onAllNodesWithText(text).onFirst().performClick()
++            rule.onAllNodesWithText(text).onLast().performClick()
 +            rule.mainClock.advanceTimeBy(1500)
 +        }
 +        rule.onAllNodes(isRoot()).onLast().captureRoboImage("../captures/small_${name}_$scale$captureSuffix.png")
@@ -9626,7 +9741,7 @@ index 00000000..f4b0c20e
 +        LessonPaywall(it, "The quiz is part of Artura Pro", "Test what you just read about The Starry Night, and remember it for good.",
 +            "Leave this lesson", 0, {}, {}, showsNextLessonTimer = true)
 +    } }
-+    @Test fun promo() = capture("promo", sees = listOf("Get the offer")) {
++    @Test fun promo() = capture("promo", sees = listOf("Get it now")) {
 +        PromoOfferScreen(PromoPresentation(PromoCampaign("test", giftTaps = 0), PromoTrigger.Test, AppGraph.pro.yearlyExtended!!)) {}
 +    }
 +    @Test fun quiz() = painting.let { capture("quiz", tap = listOf(it.quiz[0].options[0]), sees = listOf("Next question")) { QuizView(it, onBack = {}, onFinish = {}) } }
