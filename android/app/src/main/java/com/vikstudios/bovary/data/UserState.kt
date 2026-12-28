@@ -161,16 +161,14 @@ data class UserState(
             activityDays = days,
         )
     }
+}
 
-    private companion object {
-        /** The device's list, then what only the server has, without what either side removed. */
-        fun join(mine: List<String>, theirs: List<String>, sent: List<String>? = null, seen: List<String>? = null): List<String> {
-            val agreed = sent.orEmpty().toSet()
-            val read = seen.orEmpty().toSet()
-            val online = theirs.toSet()
-            val known = mine.toMutableSet()
-            return mine.filter { it in online || it !in agreed || it !in read } +
-                theirs.filter { it !in agreed && known.add(it) }
-        }
-    }
+/** The device's list, then what only the server has, without what either side removed. */
+private fun join(mine: List<String>, theirs: List<String>, sent: List<String>? = null, seen: List<String>? = null): List<String> {
+    val agreed = sent.orEmpty().toSet()
+    val read = seen.orEmpty().toSet()
+    val online = theirs.toSet()
+    val known = mine.toMutableSet()
+    return mine.filter { it in online || it !in agreed || it !in read } +
+        theirs.filter { it !in agreed && known.add(it) }
 }
