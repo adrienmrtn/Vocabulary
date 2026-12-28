@@ -50,6 +50,7 @@ import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.Speaker
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.hand
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -65,7 +66,7 @@ import com.vikstudios.bovary.ui.tracked
 fun WordDetailView(word: Word) {
     LaunchedEffect(word.text) { Analytics.screen("word_detail") }
     Column(
-        Modifier.fillMaxSize().background(Color.White).verticalScroll(rememberScrollState())
+        Modifier.fillMaxSize().background(Color.White).verticalScroll(rememberScrollState()).wideMargins()
             .padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 28.dp),
     ) {
         val close = tr("Close")

@@ -57,6 +57,7 @@ import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelLeagueBadge
 import com.vikstudios.bovary.ui.duels.kit.DuelPalette
@@ -115,7 +116,7 @@ private fun Road(home: DuelHome) {
         arrived = true
         Haptics.tap()
     }
-    Column(Modifier.fillMaxSize().verticalScroll(scroll).padding(horizontal = 24.dp).padding(top = gap, bottom = 28.dp),
+    Column(Modifier.fillMaxSize().verticalScroll(scroll).wideMargins().padding(horizontal = 24.dp).padding(top = gap, bottom = 28.dp),
         Arrangement.spacedBy(gap)) {
         leagues.forEach { league ->
             val place = if (league.position != current) Modifier

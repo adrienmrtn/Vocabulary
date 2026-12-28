@@ -62,6 +62,7 @@ import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.FitText
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCheckBadge
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
@@ -139,7 +140,7 @@ fun ScanFriendCodeSheet() {
         }
     }
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(20.dp),
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(20.dp), Arrangement.spacedBy(20.dp),
         Alignment.CenterHorizontally) {
         SheetHeader(duelText("profile.qr.scan.title"))
         Viewfinder(phase) {

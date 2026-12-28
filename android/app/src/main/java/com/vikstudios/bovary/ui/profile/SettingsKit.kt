@@ -43,13 +43,14 @@ import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.CardLabel
 import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.pressable
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 
 /** The frame of a simple settings screen: a scrolling column on cream. */
 @Composable
 internal fun SimpleScreen(title: String, spacing: Dp = 20.dp, content: @Composable ColumnScope.() -> Unit) {
     ScreenFrame(title) {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 12.dp, bottom = 32.dp),
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(horizontal = 20.dp).padding(top = 12.dp, bottom = 32.dp),
             verticalArrangement = Arrangement.spacedBy(spacing), content = content)
     }
 }

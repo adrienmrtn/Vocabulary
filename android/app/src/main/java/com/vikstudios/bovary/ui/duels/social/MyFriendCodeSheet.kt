@@ -34,6 +34,7 @@ import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.FitText
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.dsCard
 import com.vikstudios.bovary.ui.duels.kit.dsPopIn
@@ -46,7 +47,7 @@ import com.vikstudios.bovary.ui.slab
 fun MyFriendCodeSheet() {
     val handle = SocialService.myHandle
     LaunchedEffect(Unit) { if (handle == null) SocialService.refreshMyHandle() }
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(22.dp),
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(20.dp), Arrangement.spacedBy(22.dp),
         Alignment.CenterHorizontally) {
         SheetHeader(duelText("profile.qr.mine"))
         CodeCard(handle, Modifier.dsStagger(0))

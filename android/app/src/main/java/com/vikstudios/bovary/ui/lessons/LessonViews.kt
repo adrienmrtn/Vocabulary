@@ -95,6 +95,7 @@ import com.vikstudios.bovary.ui.components.readingPassage
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -169,7 +170,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
                 LessonHeader(revealed, count, close)
                 Box(Modifier.weight(1f).fillMaxWidth()) {
                     Column(
-                        Modifier.fillMaxSize().verticalScroll(scroll.state)
+                        Modifier.fillMaxSize().verticalScroll(scroll.state).wideMargins()
                             .padding(horizontal = 24.dp).padding(top = 12.dp, bottom = ReadingRoom),
                         verticalArrangement = Arrangement.spacedBy(20.dp),
                     ) {
@@ -197,7 +198,7 @@ fun LessonView(lesson: Lesson, close: () -> Unit) {
 /** The way out, and how far into the lesson the member is. */
 @Composable
 private fun LessonHeader(revealed: Int, count: Int, close: () -> Unit) {
-    Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(top = 8.dp, bottom = 10.dp),
+    Row(Modifier.fillMaxWidth().wideMargins().padding(horizontal = 20.dp).padding(top = 8.dp, bottom = 10.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
         val label = tr("Close")
         Box(Modifier.size(48.dp).semantics { contentDescription = label; role = Role.Button }.clip(CircleShape)

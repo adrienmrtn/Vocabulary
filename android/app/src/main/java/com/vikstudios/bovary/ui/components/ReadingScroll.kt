@@ -136,7 +136,7 @@ fun ReadingFooter(
 ) {
     Box(modifier.fillMaxWidth().onSizeChanged { scroll.covered = (it.height - 16).coerceAtLeast(0) }
         .background(Brush.verticalGradient(0f to ground.copy(alpha = 0f), 0.38f to ground, 1f to ground))
-        .padding(horizontal = 24.dp).padding(top = 28.dp, bottom = 10.dp)) {
+        .wideMargins().padding(horizontal = 24.dp).padding(top = 28.dp, bottom = 10.dp)) {
         PrimaryButton(title, button, enabled = enabled, haptic = false, onClick = onClick)
     }
 }

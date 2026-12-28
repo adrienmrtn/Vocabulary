@@ -99,6 +99,7 @@ import com.vikstudios.bovary.ui.components.readingPassage
 import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
 import com.vikstudios.bovary.ui.components.softShadow
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.readingItalic
 import com.vikstudios.bovary.ui.sans
@@ -154,7 +155,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
         StoryHeader(steps, done, onClose)
         Box(Modifier.weight(1f).fillMaxWidth()) {
             Column(
-                Modifier.fillMaxSize().verticalScroll(scroll.state)
+                Modifier.fillMaxSize().verticalScroll(scroll.state).wideMargins()
                     .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = ReadingRoom),
                 verticalArrangement = Arrangement.spacedBy(16.dp),
             ) {
@@ -182,7 +183,7 @@ fun ExpressionStoryView(item: Idiom, onClose: () -> Unit) {
 /** The way out, and how far into the story the member is. */
 @Composable
 internal fun StoryHeader(steps: Int, done: Int, onClose: () -> Unit) {
-    Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 20.dp, top = 6.dp, bottom = 6.dp),
+    Row(Modifier.fillMaxWidth().wideMargins().padding(start = 16.dp, end = 20.dp, top = 6.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
         val close = tr("Close")
         Box(Modifier.size(48.dp).semantics { contentDescription = close; role = Role.Button }.clip(CircleShape)

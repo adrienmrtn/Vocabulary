@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.absoluteOffset
 import androidx.compose.foundation.layout.fillMaxSize
@@ -80,6 +79,7 @@ import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.widePadding
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import com.vikstudios.bovary.ui.tracked
@@ -116,7 +116,7 @@ fun LevelPathView() {
                 if (placed) list.animateScrollToItem(current - 1, -above) else list.scrollToItem(current - 1, -above)
                 placed = true
             }
-            LazyColumn(Modifier.fillMaxSize(), list, PaddingValues(start = 20.dp, end = 20.dp, bottom = 40.dp)) {
+            LazyColumn(Modifier.fillMaxSize(), list, widePadding(bottom = 40.dp)) {
                 items(current + 8, key = { it + 1 }) { index ->
                     val level = index + 1
                     val stage = LevelStore.stage(level)

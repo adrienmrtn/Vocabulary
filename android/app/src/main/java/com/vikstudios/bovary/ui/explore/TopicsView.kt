@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
@@ -73,6 +72,7 @@ import com.vikstudios.bovary.ui.components.card
 import com.vikstudios.bovary.ui.components.openTopic
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.widePadding
 import com.vikstudios.bovary.ui.feed.allowed
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
@@ -121,7 +121,7 @@ fun TopicsView() {
     val list = rememberLazyListState()
     Box(Modifier.fillMaxSize().background(Palette.cream)) {
         LazyColumn(Modifier.fillMaxSize().imePadding(), list,
-            contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 24.dp),
+            contentPadding = widePadding(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item("header") { ScreenHeader("Explore") }
             item("sections") {

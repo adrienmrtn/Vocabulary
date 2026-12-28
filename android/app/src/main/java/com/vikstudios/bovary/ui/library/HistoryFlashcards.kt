@@ -63,6 +63,7 @@ import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import com.vikstudios.bovary.ui.slab
@@ -161,7 +162,7 @@ private fun Card(word: Word, revealed: Boolean, reveal: () -> Unit) {
     val turn by animateFloatAsState(if (revealed && !reducedMotion) 360f else 0f, spring(0.8f, 130f), label = "turn")
     val shape = RoundedCornerShape(28.dp)
     // Scrolls only when a long meaning in large letters does not fit.
-    Box(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+    Box(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins()) {
         Column(
             Modifier
                 .fillMaxWidth()
@@ -194,7 +195,7 @@ private fun Card(word: Word, revealed: Boolean, reveal: () -> Unit) {
 
 @Composable
 private fun Finished(known: Int, of: Int) {
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally,
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins(), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(14.dp, Alignment.CenterVertically)) {
         FitImage("mascot_cheer", Modifier.height(200.dp))
         Text(tr("Well done!"), style = serif(30), color = Palette.ink, textAlign = TextAlign.Center)

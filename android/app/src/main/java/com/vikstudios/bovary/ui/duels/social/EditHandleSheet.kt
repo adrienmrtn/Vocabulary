@@ -27,6 +27,7 @@ import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Nav
 import com.vikstudios.bovary.ui.Sheet
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSOptionState
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
@@ -61,7 +62,7 @@ fun EditHandleSheet() {
         }
     }
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(18.dp)) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(20.dp), Arrangement.spacedBy(18.dp)) {
         SheetHeader(duelText("friends.handle.edit.title"))
         Text(duelText("friends.handle.edit.subtitle"), style = sans(15), color = DS.inkSecondary)
         HandleField(draft, if (refusal == null) DSOptionState.IDLE else DSOptionState.WRONG, shake, onDone = { save() }) {

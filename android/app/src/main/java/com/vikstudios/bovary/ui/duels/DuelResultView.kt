@@ -78,6 +78,7 @@ import com.vikstudios.bovary.ui.components.ConfettiOnce
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DSCountUp
 import com.vikstudios.bovary.ui.duels.kit.DSPrimaryButton
@@ -159,7 +160,7 @@ fun DuelResultView(
     }.then(hidden)
     Box(Modifier.fillMaxSize().background(DS.canvas)) {
         val covered = promoted != null || showReview
-        Column(Modifier.fillMaxSize().then(if (covered) Modifier.clearAndSetSemantics {} else Modifier)) {
+        Column(Modifier.fillMaxSize().wideMargins().then(if (covered) Modifier.clearAndSetSemantics {} else Modifier)) {
             Column(Modifier.weight(1f).verticalScroll(rememberScrollState())
                 .padding(start = 24.dp, end = 24.dp, top = 28.dp, bottom = 16.dp), Arrangement.spacedBy(16.dp)) {
                 Headline(summary, won, Modifier.graphicsLayer {

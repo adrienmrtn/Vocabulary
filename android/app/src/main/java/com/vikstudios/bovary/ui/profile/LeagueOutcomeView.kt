@@ -42,6 +42,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 import kotlinx.coroutines.delay
@@ -57,7 +58,7 @@ fun LeagueOutcomeView(outcome: League.Outcome, onClose: () -> Unit) {
         delay(150)
         shown.animateTo(1f, spring(dampingRatio = 0.6f, stiffness = 110f))
     }
-    Column(Modifier.fillMaxSize().padding(24.dp)) {
+    Column(Modifier.fillMaxSize().wideMargins().padding(24.dp)) {
         Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
             Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
             FitImage(if (promoted) "obj_trophy" else if (demoted) "obj_openbook" else "obj_trophy", Modifier.size(210.dp).graphicsLayer {

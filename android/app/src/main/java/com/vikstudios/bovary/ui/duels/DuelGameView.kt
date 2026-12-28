@@ -63,6 +63,7 @@ import com.vikstudios.bovary.data.duels.DuelQuestionKind
 import com.vikstudios.bovary.data.duels.duelText
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.reducedMotion
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelTheme
 import com.vikstudios.bovary.ui.duels.kit.DuelWaitingDots
@@ -86,7 +87,7 @@ fun DuelGameView(model: DuelGameModel, player: DuelPlayerIdentity, onAbandon: ()
     val covered = model.phase == DuelPhase.ROUND_INTRO || model.phase == DuelPhase.SUDDEN_DEATH_INTRO
     Box(Modifier.fillMaxSize().background(DS.canvas)) {
         // Under an announcement, the question is neither read nor tapped.
-        Column(Modifier.fillMaxSize().then(if (covered) Modifier.clearAndSetSemantics {} else Modifier)) {
+        Column(Modifier.fillMaxSize().wideMargins().then(if (covered) Modifier.clearAndSetSemantics {} else Modifier)) {
             TopBar(model) { confirmQuit = true }
             DuelScoreBlock(model, player, Modifier.padding(horizontal = 24.dp).padding(top = 14.dp))
             QuestionArea(model, Modifier.weight(1f))

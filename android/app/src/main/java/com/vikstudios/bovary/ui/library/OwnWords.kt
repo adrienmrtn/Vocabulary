@@ -47,6 +47,7 @@ import com.vikstudios.bovary.ui.components.AddButton
 import com.vikstudios.bovary.ui.components.ListScreen
 import com.vikstudios.bovary.ui.components.WithMenu
 import com.vikstudios.bovary.ui.components.card
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 
@@ -88,7 +89,7 @@ fun AddWordSheet() {
             Nav.dismiss(Sheet.AddWord)
         }
     }) {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)) {
             val colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = Palette.brandBlue, cursorColor = Palette.brandBlue,
                 unfocusedBorderColor = Palette.lip,

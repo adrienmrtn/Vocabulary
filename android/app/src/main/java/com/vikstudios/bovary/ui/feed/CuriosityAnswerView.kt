@@ -59,6 +59,7 @@ import com.vikstudios.bovary.ui.components.pressable
 import com.vikstudios.bovary.ui.components.readingPassage
 import com.vikstudios.bovary.ui.components.rememberReadingScroll
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.onboarding.kit.TagPill
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -99,7 +100,7 @@ fun CuriosityAnswerView(curiosity: Curiosity, onClose: () -> Unit) {
     GlossaryNotes { Column(Modifier.fillMaxSize().background(Palette.cream)) {
         StoryHeader(chapters.size, shown, onClose)
         Box(Modifier.weight(1f).fillMaxWidth()) {
-            Column(Modifier.fillMaxSize().verticalScroll(scroll.state)
+            Column(Modifier.fillMaxSize().verticalScroll(scroll.state).wideMargins()
                 .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = ReadingRoom),
                 verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Column(Modifier.padding(bottom = 10.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {

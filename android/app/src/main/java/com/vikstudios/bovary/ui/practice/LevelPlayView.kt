@@ -29,6 +29,7 @@ import com.vikstudios.bovary.ui.Haptics
 import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitText
 import com.vikstudios.bovary.ui.components.PrimaryButton
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
 import com.vikstudios.bovary.ui.tracked
@@ -58,7 +59,7 @@ fun LevelPlayView(level: Int, onClose: () -> Unit) {
         turn == null -> LevelPage.EMPTY
         else -> LevelPage.PLAY
     }
-    Crossfade(page, Modifier.fillMaxSize().background(Palette.cream), tween(300), label = "level") { shown ->
+    Crossfade(page, Modifier.fillMaxSize().background(Palette.cream).wideMargins(), tween(300), label = "level") { shown ->
         when (shown) {
             LevelPage.OUT_OF_LIVES -> OutOfLivesView(onRefilled = session::refilled, onClose = onClose)
             LevelPage.RESULT -> LevelResultView(session, onClose)

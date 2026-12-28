@@ -31,6 +31,7 @@ import com.vikstudios.bovary.ui.ScreenFrame
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.serif
 
@@ -48,7 +49,7 @@ fun RateScreen() {
         Analytics.screen("rate")
     }
     ScreenFrame("Rate Bovary") {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 20.dp, bottom = 32.dp),
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).wideMargins().padding(horizontal = 24.dp).padding(top = 20.dp, bottom = 32.dp),
             Arrangement.spacedBy(18.dp), Alignment.CenterHorizontally) {
             FitImage("mascot_zen", Modifier.height(230.dp).rise(0.02))
             Row(Modifier.rise(0.06), Arrangement.spacedBy(6.dp)) {

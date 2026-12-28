@@ -46,7 +46,7 @@ fun openTopic(topic: Topic, destination: Screen) {
 /** What a topic kept for subscribers shows to everyone else, wherever it was opened from. */
 @Composable
 fun LockedTopicNotice() {
-    Column(Modifier.fillMaxSize().background(Palette.cream).padding(horizontal = 32.dp),
+    Column(Modifier.fillMaxSize().background(Palette.cream).wideMargins().padding(horizontal = 32.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(20.dp, Alignment.CenterVertically)) {
         Box(Modifier.size(84.dp).clip(CircleShape).background(Palette.blueTint), contentAlignment = Alignment.Center) {
             Icon(Icons.Filled.Lock, null, tint = Palette.brandBlue, modifier = Modifier.size(34.dp))

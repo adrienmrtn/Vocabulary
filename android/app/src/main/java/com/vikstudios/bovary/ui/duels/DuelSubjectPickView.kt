@@ -48,6 +48,7 @@ import com.vikstudios.bovary.ui.Palette
 import com.vikstudios.bovary.ui.components.FitImage
 import com.vikstudios.bovary.ui.components.PrimaryButton
 import com.vikstudios.bovary.ui.components.rise
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.kit.RoundIconButton
 import com.vikstudios.bovary.ui.sans
 import com.vikstudios.bovary.ui.slab
@@ -62,7 +63,7 @@ fun DuelSubjectPickView(onPlay: () -> Unit, onCancel: () -> Unit) {
     }
     Column(Modifier.fillMaxSize()) {
         RoundIconButton(Icons.Filled.Close, duelText("common.close"), Modifier.padding(start = 24.dp, top = 8.dp), onCancel)
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 24.dp),
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).wideMargins().padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 24.dp),
             Arrangement.spacedBy(18.dp)) {
             Row(Modifier.rise(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                 FitImage("mascot_think", Modifier.size(58.dp))

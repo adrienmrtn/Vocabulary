@@ -49,6 +49,7 @@ import com.vikstudios.bovary.ui.Screen
 import com.vikstudios.bovary.ui.Sheet
 import com.vikstudios.bovary.ui.components.ScreenHeader
 import com.vikstudios.bovary.ui.components.StatusBarScrim
+import com.vikstudios.bovary.ui.components.wideMargins
 import com.vikstudios.bovary.ui.duels.DuelAdviceCard
 import com.vikstudios.bovary.ui.duels.kit.DS
 import com.vikstudios.bovary.ui.duels.kit.DuelHaptics
@@ -139,7 +140,7 @@ private fun DuelsPage(home: DuelHome, gain: HeroGain?, scroll: ScrollState) {
         PullToRefreshDefaults.Indicator(pull, refreshing, Modifier.align(Alignment.TopCenter).statusBarsPadding(),
             containerColor = Color.White, color = DS.accent)
     }) {
-        Column(Modifier.fillMaxSize().verticalScroll(scroll).padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
+        Column(Modifier.fillMaxSize().verticalScroll(scroll).wideMargins().padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
             ScreenHeader("Duels") {
                 Box(Modifier.heightIn(min = 36.dp).background(Color.White, CircleShape).border(1.5.dp, Palette.line, CircleShape)
                     .padding(horizontal = 12.dp, vertical = 6.dp), contentAlignment = Alignment.Center) {
