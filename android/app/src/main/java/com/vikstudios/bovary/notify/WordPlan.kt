@@ -1,5 +1,6 @@
 package com.vikstudios.bovary.notify
 
+import com.vikstudios.bovary.data.Days
 import java.time.LocalDate
 import java.time.ZoneId
 import java.time.ZonedDateTime
@@ -24,13 +25,8 @@ object WordPlan {
     /** iOS keeps the next sixty; Android plans one at a time, but the horizon is the same. */
     const val DAYS = 14
 
-    /**
-     * The days of the era as iOS counts them (`ordinality(of: .day, in: .era)`):
-     * the Gregorian calendar of Foundation is Julian before 1582, so 1 January
-     * of year 1 is Julian day 1 721 424 and 1 January 1970 is day 719 165. The
-     * same day then draws the same word on both apps.
-     */
-    private const val ERA_OFFSET = 719_165L
+    /** The days as iOS counts them: the same day then draws the same word on both apps. */
+    private const val ERA_OFFSET = Days.EPOCH_ORDINAL
 
     fun minutes(perDay: Int, start: Int, chosenEnd: Int): List<Int> {
         val count = perDay.coerceIn(1, 30)

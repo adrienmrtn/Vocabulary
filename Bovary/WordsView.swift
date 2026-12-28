@@ -186,7 +186,7 @@ struct WordsView: View {
             filterID = FeedFilter.everything.id
             filter = FeedFilter.everything
         }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         let key = "\(filter.id)|\(day)|\(WordDifficulty.level)"
         // An empty feed is read again: a favorite may have been added meanwhile.
         guard loaded != key || words.isEmpty else { return }
@@ -730,7 +730,7 @@ struct FeedFilter: Identifiable, Hashable {
         // A language with too few words at that level borrows from the others.
         let pool = fitting.count >= 20 ? fitting : taught
         guard !pool.isEmpty else { return [] }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         var step = 37
         while gcd(step, pool.count) != 1 { step += 1 }
         let start = (day * Catalog.dayStep(through: pool.count)) % pool.count
@@ -762,7 +762,7 @@ struct FeedFilter: Identifiable, Hashable {
     static func endless(excluding dealt: Set<String>) -> [Word] {
         let all = Catalog.all
         guard !all.isEmpty else { return [] }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         func shuffled(_ pool: [Word]) -> [Word] {
             guard pool.count > 1 else { return pool }
             var step = 31
@@ -796,7 +796,7 @@ struct FeedFilter: Identifiable, Hashable {
             }
         }
         guard !pool.isEmpty else { return [] }
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         let start = (day * Catalog.dayStep(through: pool.count)) % pool.count
         return (0..<min(20, pool.count)).map { pool[(start + $0) % pool.count] }
     }

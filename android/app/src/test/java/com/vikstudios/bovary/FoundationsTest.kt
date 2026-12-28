@@ -63,8 +63,8 @@ class FoundationsTest {
     }
 
     @Test fun dayNumbersMatchTheIosCalendar() {
-        // 1 January 1970 is day 719 165 of the Gregorian era as Foundation counts it.
-        assertEquals(719_165L, Days.ordinal(LocalDate.of(1970, 1, 1)))
+        // 1 January 1970 is day 719 163, as `DayNumber` counts it on iOS.
+        assertEquals(719_163L, Days.ordinal(LocalDate.of(1970, 1, 1)))
         assertEquals(Days.ordinal(LocalDate.of(2026, 12, 2)) + 1, Days.ordinal(LocalDate.of(2026, 12, 3)))
     }
 

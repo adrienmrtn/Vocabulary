@@ -1,6 +1,17 @@
 import SwiftUI
 import Foundation
 
+/// The number of a day, the same on every phone and on Android: the days since
+/// 1 January of the year 1, at the phone's own clock. Counted here, because the
+/// system's answer changes with its version and with the calendar chosen in the
+/// settings (Japanese, Buddhist…).
+enum DayNumber {
+    static func of(_ date: Date) -> Int {
+        let local = date.timeIntervalSince1970 + Double(TimeZone.current.secondsFromGMT(for: date))
+        return Int((local / 86_400).rounded(.down)) + 719_163
+    }
+}
+
 /// One entry of the catalogue, as stored in the bundled `words.json`.
 struct Word: Identifiable, Hashable, Decodable {
     let text: String
@@ -65,7 +76,7 @@ enum Catalog {
     /// Twenty words for today. The selection changes each day, stays the same all
     /// day, and steps through the catalogue so that levels are mixed.
     static var feed: [Word] {
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         let key = "\(Translations.language.rawValue)-\(day)"
         if let todaysFeed, todaysFeed.key == key {
             return todaysFeed.words
@@ -89,7 +100,7 @@ enum Catalog {
     /// may differ. Keep both rules in step.
     static func wordOfTheDay(on date: Date = Date()) -> Word {
         let lemmas = dayLemmas()
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: date) ?? 0
+        let day = DayNumber.of(date)
         if !lemmas.isEmpty, let found = Self.word(for: lemmas[(day * dayStep(through: lemmas.count)) % lemmas.count]) {
             return found
         }

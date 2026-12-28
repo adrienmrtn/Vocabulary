@@ -36,12 +36,12 @@ data class Word(
 }
 
 /**
- * The day number the iOS app counts with: `Calendar.ordinality(of: .day, in:
- * .era)` on the Gregorian calendar, which is Julian before 1582. Day 1 is
- * 1 January of year 1 (Julian), so 1 January 1970 is day 719 165.
+ * The day number the iOS app counts with (`DayNumber` in Models.swift): the
+ * days since 1 January of the year 1, so 1 January 1970 is day 719 163. The
+ * same day then shows the same word on both apps.
  */
 object Days {
-    const val EPOCH_ORDINAL = 719_165L
+    const val EPOCH_ORDINAL = 719_163L
 
     fun ordinal(date: LocalDate): Long = date.toEpochDay() + EPOCH_ORDINAL
 

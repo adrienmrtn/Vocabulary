@@ -23,7 +23,7 @@ enum FreeAllowance {
 
     /// Today, as the number of the day: the counts start again when it changes.
     private static var today: Int {
-        Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        DayNumber.of(Date())
     }
 
     private static func fresh() {

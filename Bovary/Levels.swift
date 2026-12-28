@@ -1535,7 +1535,7 @@ struct FeedQuiz: Hashable {
     /// A word to guess: one the member has not met, from today's turn of the
     /// catalogue, closest to their level first.
     static func fresh(slot: Int, excluding: Set<String>) -> Word? {
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         let roll = dice("fresh\(day)\(slot)")
         let level = WordDifficulty.level
         let unseen = Catalog.all.filter { !excluding.contains($0.text) && !$0.meaning.isEmpty }

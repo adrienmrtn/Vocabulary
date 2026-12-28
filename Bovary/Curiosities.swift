@@ -81,7 +81,7 @@ enum CuriosityCatalog {
         let items = all
         guard !items.isEmpty else { return [] }
         let read = CuriosityProgress.read
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        let day = DayNumber.of(Date())
         let ranked = items.enumerated().sorted { lhs, rhs in
             func score(_ entry: (offset: Int, element: Curiosity)) -> (Int, Int, Int) {
                 let unread = read.contains(entry.element.id) ? 1 : 0
