@@ -9,7 +9,8 @@ permissions: {contents: read}
 jobs:
   ios:
     if: contains(github.event.head_commit.message, '[ios')
-    runs-on: ${{ contains(github.event.head_commit.message, '[ios15]') && 'macos-15' || 'xcode-27' }}
+    strategy: {fail-fast: false, matrix: {mac: "${{ fromJSON(contains(github.event.head_commit.message, '[iosboth]') && '[\"macos-15\",\"xcode-27\"]' || contains(github.event.head_commit.message, '[ios15]') && '[\"macos-15\"]' || '[\"xcode-27\"]') }}"}}
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -35,13 +36,25 @@ jobs:
           one() { N=$1; shift; raw $N -demoProfile YES -noSplash YES "$@"; }
           all() { one $1_home; one $1_explore -appTab explore; one $1_games -appTab games; one $1_review -appTab review; one $1_profile -appTab profile
             one $1_lesson -openArtwork perle; one $1_plans -paywall plans; one $1_quizwall -paywall quiz; one $1_session -reviewSession YES; raw $1_hello -noSplash YES; }
+          onb() { N=$1; shift; raw $N -noSplash YES -onbName Max -onbStep "$@"; }
+          BIG="-UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityL"
+          new() { P=$1; shift
+            onb ${P}_gift gift -onbPreviewOffer YES -onbGiftOpen YES "$@"; onb ${P}_notif trialNotif -onbPreviewOffer YES "$@"; onb ${P}_timeline trialTimeline -onbPreviewOffer YES "$@"
+            onb ${P}_trial trial -onbPreviewOffer YES "$@"; onb ${P}_notrial trial -onbPreviewOffer YES -onbNoTrial YES "$@"; onb ${P}_noplan trial "$@"
+            onb ${P}_exit trial -onbPreviewOffer YES -onbExitOffer YES "$@"
+            one ${P}_plans -paywall plans "$@"; one ${P}_lessonwall -paywall lesson "$@"; one ${P}_quiz -openQuiz YES "$@"
+            for G in zoom chronology palette trueFalse training; do one ${P}_$G -appTab games -openGame $G "$@"; done; }
           up() { D=$(pick "$1"); echo "$1 $D"; xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null; xcrun simctl install $D "$APP"; one warm; }
           xcrun simctl list devices available | grep -E "iPhone|iPad"
-          PANE=""; up "iPad Pro 11"; all ipad; xcrun simctl shutdown $D
-          PANE=""; up "$(xcrun simctl list devices available | grep -oE 'iPhone 1[78][^(]*' | grep -v Duo | tail -1 | sed 's/ *$//')"; all phone; PHONE=$D
-          echo "PHONE=$PHONE" >> $GITHUB_ENV; echo "APP=$PWD/$APP" >> $GITHUB_ENV
-          xcrun simctl list devices available | grep -q "iPhone Duo" || exit 0
-          PANE="--display=1"; up "iPhone Duo"; all duo
+          P=$(xcrun simctl list devices available | grep -oE 'iPhone 1[78][^(]*' | grep -v Duo | tail -1 | sed 's/ *$//')
+          echo "PHONE=$(pick "$P")" >> $GITHUB_ENV; echo "APP=$PWD/$APP" >> $GITHUB_ENV
+          if [ "${{ matrix.mac }}" = macos-15 ]; then
+            pick "iPhone SE" | grep -q . || xcrun simctl create "iPhone SE" com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation
+            PANE=""; up "iPhone SE"; new se; new sebig $BIG; one se_home; one se_games -appTab games; SE=$D; echo "SE=$SE" >> $GITHUB_ENV; xcrun simctl shutdown $D
+            up "iPad Pro 11"; all ipad; new ipad; onb ipad_daily daily; onb ipad_account account; xcrun simctl shutdown $D
+            up "$P"; all phone; new phone; onb phone_hello2 hello; onb phone_daily daily; onb phone_plan plan; onb phone_account account; onb phone_fr trial -onbPreviewOffer YES -onbNoTrial YES -AppleLanguages "(fr)"; exit 0
+          fi
+          PANE="--display=1"; up "iPhone Duo"; all duo; new duo
           open -a /Applications/Xcode_27.2.app/Contents/Applications/DeviceHub.app; sleep 40
           cat > click.swift <<'S'
           import CoreGraphics
@@ -51,9 +64,9 @@ jobs:
             CGEvent(mouseEventSource: nil, mouseType: t, mouseCursorPosition: p, mouseButton: .left)?.post(tap: .cghidEventTap); usleep(200000)
           }
           S
-          swiftc click.swift -o click; ./click; sleep 8; PANE="--display=3"; all duoopen; xcrun simctl shutdown $D
-          echo "PHONE=$PHONE" >> $GITHUB_ENV; echo "APP=$PWD/$APP" >> $GITHUB_ENV
+          swiftc click.swift -o click; ./click; sleep 8; PANE="--display=3"; all duoopen; new duoopen; onb duoopen_daily daily; onb duoopen_account account; xcrun simctl shutdown $D
       - name: Reminder, tapped with the app closed; iPad on its side
+        if: matrix.mac == 'macos-15'
         run: |
           set +e
           which xcodegen || brew install xcodegen >/dev/null; mkdir probe; cd probe; cp ../here/.github/artura-probe.swift Probe.swift
@@ -79,6 +92,8 @@ jobs:
               d=plistlib.load(open(f,'rb')); s=[x for x in d.get('$objects',[]) if isinstance(x,str)]
               print('PENDING', len([x for x in s if x.startswith('artura.daily')])); print([x for x in s if ' · ' in x])
           P
+          xcrun simctl boot $SE; xcrun simctl bootstatus $SE -b >/dev/null
+          xcodebuild -project Probe.xcodeproj -scheme Probe -destination "id=$SE" -only-testing:Probe/AnswerProbe -resultBundlePath a.xcresult test 2>&1 | grep -E "error:|Test Case|TEST|PROBE"; pics a
           IPAD=$(xcrun simctl list devices available | grep "iPad Pro 11" | tail -1 | grep -oE "[0-9A-F-]{36}")
           xcodebuild -project Probe.xcodeproj -scheme Probe -destination "id=$IPAD" -only-testing:Probe/SidewaysProbe -resultBundlePath s.xcresult test 2>&1 | grep -E "error:|Test Case|TEST"
           pics s
@@ -99,7 +114,7 @@ jobs:
   android:
     if: contains(github.event.head_commit.message, '[android]')
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
         with: {path: here}
@@ -112,7 +127,7 @@ jobs:
           ./gradlew :app:assembleDebug --console=plain -q 2>&1 | grep -v "^w:"; test ${PIPESTATUS[0]} = 0
       - id: tests
         run: |
-          cd artura/android; ./gradlew :app:testDebugUnitTest ${{ contains(github.event.head_commit.message, '[quick]') && '--tests "*WideCaptures*"' || '' }} -Proborazzi.test.record=true --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
+          cd artura/android; ./gradlew :app:testDebugUnitTest ${{ contains(github.event.head_commit.message, '[quick]') && '--tests "*WideCaptures*" --tests "*SmallCaptures*" --tests "*ProTest*" --tests "*ReminderTest*"' || '' }} -Proborazzi.test.record=true --console=plain 2>&1 | grep -E "FAILED|BUILD|tests completed|Error|at com.vik" | head -60; R=${PIPESTATUS[0]}
           python3 - <<'P'
           import glob,re
           t=f=0
@@ -125,7 +140,7 @@ jobs:
           P
           echo "result=$R" >> $GITHUB_OUTPUT
           which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
-          for f in $(find . -name "wide_*.png" -path "*captures*"); do N=$(basename $f .png); convert $f -resize 900x900 -quality 60 x.jpg; echo "SHOT-BEGIN $N.jpg"; base64 -w 4000 x.jpg; echo; echo "SHOT-END"; done
+          for f in $(find . \( -name "wide_*.png" -o -name "small_*.png" \) -path "*captures*"); do N=$(basename $f .png); convert $f -resize 800x800 -quality 50 x.jpg; echo "SHOT-BEGIN $N.jpg"; base64 -w 4000 x.jpg; echo; echo "SHOT-END"; done
       - run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
@@ -150,6 +165,21 @@ jobs:
           adb shell uiautomator dump /sdcard/u.xml >/dev/null; adb pull /sdcard/u.xml >/dev/null
           python3 -c "import re;s=open('u.xml').read();print('PROBE',re.findall(r'text=\"([^\"]*(?: · |waiting)[^\"]*)\"',s));m=re.search(r'waiting\"[^>]*bounds=\"\[(\d+),(\d+)\]\[(\d+),(\d+)\]',s);open('tap','w').write('%d %d'%((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2) if m else '')"
           adb shell am kill $A; adb shell input tap $(cat tap); sleep 14; shot remindertap
+          tapon() { adb shell uiautomator dump /sdcard/u.xml >/dev/null; adb pull /sdcard/u.xml >/dev/null; python3 - "$1" <<'P' > tap
+          import re,sys
+          s=open('u.xml').read(); r=[m for m in re.findall(r'text="([^"]*)"[^>]*?content-desc="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',s) if re.search(sys.argv[1],m[0] or m[1])]
+          sys.stderr.write('PROBE %s %d %s\n'%(sys.argv[1],len(r),[] if r else re.findall(r'text="([^"]+)"',s)[:30]))
+          if r: m=r[-1]; print((int(m[2])+int(m[4]))//2,(int(m[3])+int(m[5]))//2)
+          P
+          adb shell input tap $(cat tap); sleep 4; }
+          go profile2 --es appTab profile; for i in 1 2 3 4 5; do adb shell input swipe 500 1800 500 500 200; sleep 1; done; shot settings
+          tapon '^[0-9]?[0-9]:[0-9][0-9]'; shot timepicker
+          onb() { N=$1; shift; adb shell am force-stop $A; adb shell am start -W -n $A/.app.MainActivity --es noSplash YES --es onbName Max --es onbStep "$@" >/dev/null; sleep 11; shot $N; }
+          for W in phone "small 720x1280 320" "fold 2076x2152 420" "tablet 1600x2560 320"; do set -- $W; [ -n "$2" ] && { adb shell wm size $2; adb shell wm density $3; sleep 4; }
+            onb onb_$1_gift gift --es onbPreviewOffer YES --es onbGiftOpen YES; onb onb_$1_notif trialNotif --es onbPreviewOffer YES; onb onb_$1_timeline trialTimeline --es onbPreviewOffer YES
+            onb onb_$1_trial trial --es onbPreviewOffer YES; onb onb_$1_notrial trial --es onbPreviewOffer YES --es onbNoTrial YES; onb onb_$1_noplan trial
+            onb onb_$1_exit trial --es onbPreviewOffer YES --es onbExitOffer YES; tapon '7-day pass'; shot onb_$1_bought
+            onb onb_$1_daily daily; onb onb_$1_account account; done
           adb logcat -d | grep -A15 "FATAL EXCEPTION" | head -60
           S
           sed -i 's/^          //' look.sh; which convert || (sudo apt-get update -q && sudo apt-get install -yq imagemagick) >/dev/null
@@ -171,3 +201,4 @@ jobs:
 # try 1798481049
 # try 1798481432
 # try 1798482394
+# try 1798485124

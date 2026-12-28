@@ -36,3 +36,23 @@ final class SidewaysProbe: XCTestCase {
         app.launchArguments = ["-noSplash", "YES"]; app.launch(); sleep(8); keep(self, "ipadside-hello")
     }
 }
+
+/// Small phone, large text: after an answer, the way on must be in sight.
+final class AnswerProbe: XCTestCase {
+    func testAnswers() {
+        let app = XCUIApplication(bundleIdentifier: "com.vikstudios.artura")
+        for size in ["L", "AccessibilityL"] {
+            for (name, args, next) in [("quiz", ["-openQuiz", "YES"], "Next question"), ("trueFalse", ["-appTab", "games", "-openGame", "trueFalse"], "Next"),
+                                       ("training", ["-appTab", "games", "-openGame", "training"], "Next")] {
+                app.launchArguments = ["-demoProfile", "YES", "-noSplash", "YES", "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategory" + size] + args
+                app.launch(); sleep(8)
+                let buttons = app.buttons.allElementsBoundByIndex.filter { $0.isHittable }
+                print("PROBE", name, size, buttons.map(\.label))
+                let first = name == "trueFalse" ? app.buttons["True"] : (buttons.last ?? app.buttons.firstMatch)
+                first.tap(); sleep(3); keep(self, "answer-\(size)-" + name)
+                let on = app.buttons[next]
+                print("PROBE next", name, size, on.exists, on.exists && on.isHittable, on.exists ? on.frame : .zero)
+            }
+        }
+    }
+}
