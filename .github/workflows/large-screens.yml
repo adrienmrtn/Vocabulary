@@ -1,0 +1,80 @@
+name: Large screens
+
+# Shows the app on an iPad and on the iPhone Duo's simulator, as it is on the App Store
+# (built with Xcode 26, for the iPhone) and as an app made for every screen (Xcode 27, iPhone and iPad).
+# The pictures are printed, small, in the log. Runs when this file changes, or by hand.
+on:
+  push:
+    branches: ["claude/modest-meitner-6ipcrt"]
+    paths: [".github/workflows/large-screens.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  store-build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"; xcodebuild -version
+          set -o pipefail
+          xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)"
+          tar czf store.tgz -C build/Build/Products/Debug-iphonesimulator Bovary.app
+      - uses: actions/upload-artifact@v4
+        with: {name: store, path: store.tgz, retention-days: 3}
+  look:
+    needs: store-build
+    runs-on: xcode-27
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: store}
+      - name: Build for every screen
+        run: |
+          sudo xcode-select -s /Applications/Xcode_27.2.app; xcodebuild -version
+          mkdir -p store all; tar xzf store.tgz -C store
+          set -o pipefail
+          xcodebuild -project Bovary.xcodeproj -scheme Bovary -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO TARGETED_DEVICE_FAMILY=1,2 build 2>&1 | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+          cp -R build/Build/Products/Debug-iphonesimulator/Bovary.app all/ || true
+      - name: What the simulator can do
+        run: |
+          xcrun simctl list devices available | grep -E "^--|Duo|iPad"
+          xcrun simctl help 2>&1 | head -90; xcrun simctl help io 2>&1 | head -60; xcrun simctl help ui 2>&1 | head -60
+          ls /Applications/Xcode_27.2.app/Contents/Developer/usr/bin | grep -iE "sim|device|hub" || true
+          xcrun devicectl --help 2>&1 | head -40; xcrun devicectl device --help 2>&1 | head -60
+      - name: Pictures
+        run: |
+          pick() { xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          print([x['udid'] for k,v in sorted(d.items()) if 'iOS' in k for x in v if x['name'].startswith('$1')][-1])"; }
+          one() { # device name, its label
+            L=$2
+            D=$(pick "$1"); xcrun simctl boot "$D" || true; xcrun simctl bootstatus "$D" -b >/dev/null
+            xcrun simctl io "$D" enumerate 2>&1 | grep -iE "display|size|class|port" | head -30 || true
+            for V in store all; do
+              [ -d $V/Bovary.app ] || continue
+              xcrun simctl uninstall "$D" com.vikstudios.bovary || true; xcrun simctl install "$D" $V/Bovary.app
+              xcrun simctl launch "$D" com.vikstudios.bovary -hasOnboarded YES >/dev/null; sleep 35
+              shot ${L}_${V}_home -hasOnboarded YES -appLanguage fr -screenshotTab 0
+              shot ${L}_${V}_explore -hasOnboarded YES -appLanguage fr -screenshotTab 1
+              shot ${L}_${V}_practice -hasOnboarded YES -appLanguage fr -screenshotTab 2
+              shot ${L}_${V}_duels -hasOnboarded YES -appLanguage fr -screenshotTab 3
+              shot ${L}_${V}_lesson -hasOnboarded YES -appLanguage fr -screenshotTab 0 -screenshotScreen lessonend
+              shot ${L}_${V}_paywall -hasOnboarded YES -appLanguage fr -screenshotTab 0 -screenshotScreen trialpaywall
+            done
+          }
+          shot() {
+            name=$1; shift
+            xcrun simctl terminate "$D" com.vikstudios.bovary 2>/dev/null || true
+            out=$(xcrun simctl launch "$D" com.vikstudios.bovary "$@"); sleep 8
+            xcrun simctl io "$D" screenshot "$name.png" >/dev/null 2>&1; sips -g pixelWidth -g pixelHeight "$name.png" | tail -2
+            kill -0 "${out##* }" 2>/dev/null && echo "LIVING $name" || echo "DEAD $name"
+            sips -Z 900 -s format jpeg -s formatOptions 55 "$name.png" --out "$name.jpg" >/dev/null
+            echo "SHOT-BEGIN $name.jpg"; base64 -i "$name.jpg" | fold -w 4000; echo "SHOT-END"
+          }
+          one "iPad Pro 11" ipad; one "iPhone Duo" duo
