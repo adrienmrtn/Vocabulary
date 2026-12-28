@@ -315,7 +315,7 @@ index 00000000..e118ec42
 +}
 diff --git a/Artura/Core/WideLayout.swift b/Artura/Core/WideLayout.swift
 new file mode 100644
-index 00000000..42d0e99e
+index 00000000..4f7b049e
 --- /dev/null
 +++ b/Artura/Core/WideLayout.swift
 @@ -0,0 +1,141 @@
@@ -360,7 +360,7 @@ index 00000000..42d0e99e
 +        content
 +            .environment(\.sideInsets, side)
 +            .ignoresSafeArea(.container, edges: .horizontal)
-+            .background { SideReader { insets, _ in side = insets } }
++            .background { SideReader { insets, _ in if !AppDebug.flag("noSide") { side = insets } } }
 +    }
 +}
 +
@@ -544,7 +544,7 @@ index 6cb62a39..ef2e4f44 100644
          accountProvider = nil
          profile.appleUserId = nil
 diff --git a/Artura/Feed/HomeFeedView.swift b/Artura/Feed/HomeFeedView.swift
-index 05a227b3..fcea22a5 100644
+index 05a227b3..e1115f7d 100644
 --- a/Artura/Feed/HomeFeedView.swift
 +++ b/Artura/Feed/HomeFeedView.swift
 @@ -45,7 +45,7 @@ struct HomeFeedView: View {
@@ -564,6 +564,24 @@ index 05a227b3..fcea22a5 100644
                                       onOpen: { course = art })
                                  .frame(width: geo.size.width, height: geo.size.height)
                                  // The next paintings load while this one is on screen: no waiting when scrolling.
+@@ -78,7 +79,7 @@ struct HomeFeedView: View {
+                     .scrollTargetLayout()
+                 }
+                 .scrollTargetBehavior(.paging)
+-                .scrollPosition(id: $current)
++                .scrollPosition(id: AppDebug.flag("noPage") ? .constant(nil) : $current)
+                 .onChange(of: current) { old, new in
+                     // A tick under the finger each time another artwork comes up.
+                     if old != nil, new != nil { Haptics.rigid() }
+@@ -90,7 +91,7 @@ struct HomeFeedView: View {
+                 .id(filter)
+             }
+ 
+-            topBar
++            if !AppDebug.flag("noTop") { topBar }
+         }
+         .background(Palette.bg)
+         .onAppear(perform: buildOrder)
 @@ -114,16 +115,20 @@ struct HomeFeedView: View {
          }
          .fullScreenCover(isPresented: $debugWall) {
@@ -628,7 +646,7 @@ index 05a227b3..fcea22a5 100644
      let onOpen: () -> Void
  
      @State private var burst = false
-@@ -259,118 +270,32 @@ struct FeedCard: View {
+@@ -259,123 +270,157 @@ struct FeedCard: View {
              // Room for the top bar, which floats above the feed.
              Color.clear.frame(height: 68)
  
@@ -704,16 +722,6 @@ index 05a227b3..fcea22a5 100644
 -                    .multilineTextAlignment(.center)
 -                    .lineLimit(2)
 -                    .padding(.top, 2)
--            }
--            .padding(.top, 14)
--
--            Button {
--                onOpen()
--            } label: {
--                HStack(spacing: 8) {
--                    Text(read ? L("Read the story again") : L("Discover the story"))
--                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
--                }
 +                .padding(.top, 16)
 +            } else {
 +                painting
@@ -721,8 +729,29 @@ index 05a227b3..fcea22a5 100644
 +                openButton
 +                actions
              }
+-            .padding(.top, 14)
+ 
+-            Button {
+-                onOpen()
+-            } label: {
+-                HStack(spacing: 8) {
+-                    Text(read ? L("Read the story again") : L("Discover the story"))
+-                    Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
+-                }
+-            }
 -            .buttonStyle(.primary)
 -            .padding(.top, 14)
++            if !AppDebug.flag("noHint") { swipeHint }
++        }
++        .padding(.horizontal, 24)
++        .padding(.bottom, 6)
++        .pageColumn(sideBySide ? Self.wideColumn : 640)
++        .onAppear {
++            guard !reduceMotion, !AppDebug.flag("noDrift") else { return }
++            withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
++            withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { nudge = true }
++        }
++    }
  
 -            HStack(spacing: 18) {
 -                ArtworkShareLink(artwork: artwork) {
@@ -734,7 +763,15 @@ index 05a227b3..fcea22a5 100644
 -                } label: {
 -                    RoundActionLabel(symbol: liked ? "heart.fill" : "heart", tint: liked ? Palette.orange : Palette.ink)
 -                        .scaleEffect(liked ? 1.06 : 1)
--                }
++    private var painting: some View {
++        ArtImage(name: AppDebug.flag("noArt") ? "logo" : artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
++            .frame(minHeight: 160, maxHeight: .infinity)
++            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
++            .overlay(alignment: .topLeading) {
++                if isDaily {
++                    // White pill over the artwork in both appearances.
++                    TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
+                 }
 -                .buttonStyle(.pressable)
 -                .accessibilityLabel(liked ? L("Remove from favorites") : L("Add to favorites"))
 -                Button {
@@ -743,42 +780,6 @@ index 05a227b3..fcea22a5 100644
 -                } label: {
 -                    RoundActionLabel(symbol: saved ? "bookmark.fill" : "bookmark", tint: saved ? Palette.blue : Palette.ink)
 -                        .scaleEffect(saved ? 1.06 : 1)
--                }
--                .buttonStyle(.pressable)
--                .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
--            }
--            .padding(.top, 12)
--
--            // Swipe hint under the first card.
--            Image(systemName: "chevron.compact.up")
--                .font(.system(size: 22, weight: .semibold))
--                .foregroundStyle(Palette.muted)
--                .offset(y: nudge ? -3 : 3)
--                .opacity(showHint ? 0.8 : 0)
--                .frame(height: 22)
--                .padding(.top, 4)
--                .accessibilityHidden(true)
-+            swipeHint
-         }
-         .padding(.horizontal, 24)
-         .padding(.bottom, 6)
-+        .pageColumn(sideBySide ? Self.wideColumn : 640)
-         .onAppear {
-             guard !reduceMotion else { return }
-             withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
-@@ -378,6 +303,126 @@ struct FeedCard: View {
-         }
-     }
- 
-+    private var painting: some View {
-+        ArtImage(name: artwork.image, zoom: drift ? 1.06 : 1, anchor: artwork.focusPoint)
-+            .frame(minHeight: 160, maxHeight: .infinity)
-+            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-+            .overlay(alignment: .topLeading) {
-+                if isDaily {
-+                    // White pill over the artwork in both appearances.
-+                    TagPill(text: L("Artwork of the day"), fill: .white, foreground: Color(hex: 0x0050C8)).padding(12)
-+                }
 +            }
 +            .overlay(alignment: .topTrailing) {
 +                if read {
@@ -791,8 +792,11 @@ index 05a227b3..fcea22a5 100644
 +                    .frame(height: 28)
 +                    .background(Capsule().fill(Palette.green))
 +                    .padding(12)
-+                }
-+            }
+                 }
+-                .buttonStyle(.pressable)
+-                .accessibilityLabel(saved ? L("Remove from saved") : L("Save for later"))
+             }
+-            .padding(.top, 12)
 +            .overlay {
 +                // Heart that pops when the artwork is liked with a double tap.
 +                Image(systemName: "heart.fill")
@@ -816,7 +820,10 @@ index 05a227b3..fcea22a5 100644
 +            .accessibilityHint(L("Opens the painting full screen"))
 +            .accessibilityAddTraits(.isButton)
 +    }
-+
+ 
+-            // Swipe hint under the first card.
+-            Image(systemName: "chevron.compact.up")
+-                .font(.system(size: 22, weight: .semibold))
 +    private var texts: some View {
 +        VStack(spacing: 6) {
 +            Text(artwork.title)
@@ -827,14 +834,25 @@ index 05a227b3..fcea22a5 100644
 +                .minimumScaleFactor(0.8)
 +            Text(artwork.meta)
 +                .font(.figtree(15, .medium))
-+                .foregroundStyle(Palette.muted)
+                 .foregroundStyle(Palette.muted)
+-                .offset(y: nudge ? -3 : 3)
+-                .opacity(showHint ? 0.8 : 0)
+-                .frame(height: 22)
+-                .padding(.top, 4)
+-                .accessibilityHidden(true)
 +            Text(artwork.teaser)
 +                .font(.figtree(15))
 +                .foregroundStyle(Palette.muted)
 +                .multilineTextAlignment(.center)
 +                .lineLimit(sideBySide ? 5 : 2)
 +                .padding(.top, 2)
-+        }
+         }
+-        .padding(.horizontal, 24)
+-        .padding(.bottom, 6)
+-        .onAppear {
+-            guard !reduceMotion else { return }
+-            withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
+-            withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { nudge = true }
 +        .padding(.top, 14)
 +    }
 +
@@ -846,7 +864,7 @@ index 05a227b3..fcea22a5 100644
 +                Text(read ? L("Read the story again") : L("Discover the story"))
 +                Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold))
 +            }
-+        }
+         }
 +        .buttonStyle(.primary)
 +        .padding(.top, 14)
 +    }
@@ -888,11 +906,9 @@ index 05a227b3..fcea22a5 100644
 +            .frame(height: 22)
 +            .padding(.top, 4)
 +            .accessibilityHidden(true)
-+    }
-+
+     }
+ 
      private func likeWithBurst() {
-         Haptics.success()
-         if !liked { user.toggleFavorite(artwork.id) }
 @@ -447,5 +492,6 @@ struct FeedEndCard: View {
              Spacer(minLength: 24)
          }
